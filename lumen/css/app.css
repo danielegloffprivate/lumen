@@ -355,8 +355,6 @@ details.card[open] summary { margin-bottom: .75rem; }
 kbd { font: .75rem ui-monospace, monospace; background: var(--bg-2); border: 1px solid var(--line); border-radius: 5px; padding: .05rem .35rem; color: var(--muted); }
 hr { border: 0; border-top: 1px solid var(--line); margin: 1.25rem 0; }
 
-/* Mega Story extras: echoes, warm-up, Claude-written label */
+/* Mega Story extras: echoes, warm-up, cliffhanger */
 .pill.on { border-color: var(--accent); color: var(--accent); background: rgba(157,140,255,.1); }
-.chip.ai { color: #7fc8ff; border-color: rgba(127,200,255,.35); background: rgba(127,200,255,.08); }
-.ai-notice { margin: .8rem 0; padding: .7rem .9rem; border-radius: 14px; border: 1px solid rgba(127,200,255,.35); background: rgba(127,200,255,.07); line-height: 1.5; }
 .cliff { border-left: 3px solid var(--accent); padding: .2rem 0 .2rem .8rem; font-style: italic; }

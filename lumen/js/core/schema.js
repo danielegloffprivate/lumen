@@ -214,14 +214,13 @@ export function packToTopic(pack) {
   if (!groupsIn.length) throw new Error('No "groups" found in the pack.');
   const sourcesIn = arr(t.sources).length ? arr(t.sources) : [t.source || {}];
   const sources = sourcesIn.map(normSource);
-  // Written by Claude without the learner's material (marked so in the pack): keep the label.
-  const ai = !!t.aiAuthored || sources.some((x) => x.kind === 'claude');
+  if (t.aiAuthored || sources.some((x) => x.kind === 'claude')) throw new Error('This pack was written by Claude without your own material — Lumen only uses blocks made from your material.');
   const topicId = uid();
   const blocks = [];
   const groups = groupsIn.map((g) => {
     const gid = uid();
     const ids = arr(g?.blocks).map((b) => {
-      const lb = normalizeBlock(b, { topicId, groupId: gid, order: blocks.length, id: uid(), ...(ai ? { aiAuthored: true } : {}) }, { sourceCount: sources.length });
+      const lb = normalizeBlock(b, { topicId, groupId: gid, order: blocks.length, id: uid() }, { sourceCount: sources.length });
       blocks.push(lb);
       return lb.id;
     });
@@ -237,7 +236,6 @@ export function packToTopic(pack) {
     subjectId: s(t.subjectId) || null,
     groups,
     createdAt: Date.now(),
-    ...(ai ? { aiAuthored: true } : {}),
   };
   return { topic, blocks };
 }
@@ -251,7 +249,7 @@ export function topicToPack(topic, blocks) {
   return {
     format: 'lumen-pack',
     version: 2,
-    topic: { title: topic.title, emoji: topic.emoji, summary: topic.summary, subjectId: topic.subjectId || undefined, aiAuthored: topic.aiAuthored || undefined, sources: topicSources(topic).map(({ kind, name, url }) => ({ kind, name, url })) },
+    topic: { title: topic.title, emoji: topic.emoji, summary: topic.summary, subjectId: topic.subjectId || undefined, sources: topicSources(topic).map(({ kind, name, url }) => ({ kind, name, url })) },
     groups: topic.groups.map((g) => ({ title: g.title, blocks: g.blockIds.map((id) => byId.get(id)).filter(Boolean).map(strip) })),
   };
 }

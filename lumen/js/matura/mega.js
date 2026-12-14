@@ -10,11 +10,17 @@
 // Around the steps (views/mega.js): a 60-second warm-up on what you did last time, memory echoes
 // (single questions that are due) between steps, and a cliffhanger for tomorrow when the episode is done.
 // A low-energy day can shrink the episode to 5 minutes: warm-up + one scene.
+//
+// ONE story: the whole campaign is one expedition with a fixed cast (Mira the cartographer, Pim her apprentice,
+// the Keepers of the regions — see THE_SAGA in course.js). Inside a subject, blocks come in learning order
+// (easiest first, prerequisites before what builds on them). Claude's course map adds a lead-in per block,
+// an opening for each region and an outro when a block is mastered (shown as the "chronicle").
 import { db } from '../core/db.js';
 import { blockDone, dayKey } from '../core/store.js';
 import { gamesFor } from '../core/registry.js';
 import { computePlan } from './plan.js';
 import { getSettings } from '../core/store.js';
+import { getCourses } from './course.js';
 
 export const STORY_SCENES_PER_EPISODE = 3; // story scenes per step
 const REVIEW_AFTER_DAYS = 3;
@@ -91,7 +97,7 @@ export async function saveCliff(cliff) {
 export function cliffhanger(step) {
   if (!step) return null;
   const { region, title, kind } = step;
-  const setting = step.block?.story?.setting;
+  const setting = step.lead || step.block?.story?.setting;
   const text = {
     story: `Tomorrow the path leads into the ${region}. ${setting || `A new story is waiting: “${title}”.`}`,
     continue: step.nextScene ? `The story of “${title}” isn’t over. Tomorrow, back in the ${region}: “${step.nextScene}”…` : `The story of “${title}” isn’t over. What happens next in the ${region}?`,
@@ -109,7 +115,26 @@ export function cliffhanger(step) {
 export async function startStep(step) {
   const m = await getMega();
   const current = m.current?.date === dayKey() ? { ...m.current, steps: (m.current.steps || 0) + 1 } : m.current;
-  await saveMega({ ...m, legs: (m.legs || 0) + 1, history: [...m.history, step.subject.slot].slice(-12), current });
+  const blocks = step.block?.id ? [...(m.blocks || []).filter((id) => id !== step.block.id), step.block.id].slice(-12) : (m.blocks || []);
+  await saveMega({ ...m, legs: (m.legs || 0) + 1, history: [...m.history, step.subject.slot].slice(-12), blocks, current });
+}
+
+/** Chronicle: the outro of a recently played block that is now mastered and hasn't been told yet. */
+export async function pendingChronicle(prog, blocksById) {
+  const m = await getMega();
+  const told = new Set(m.told || []);
+  const courses = await getCourses();
+  for (const id of [...(m.blocks || [])].reverse()) {
+    const b = blocksById.get(id);
+    if (!b || told.has(id) || !blockDone(prog.get(id), b)) continue;
+    const beat = Object.values(courses).map((c) => c?.blocks?.[id]).find(Boolean);
+    if (beat?.outro) return { id, text: beat.outro, block: b };
+  }
+  return null;
+}
+export async function markTold(id) {
+  const m = await getMega();
+  await saveMega({ ...m, told: [...(m.told || []), id].slice(-200) });
 }
 
 const pickOne = (arr, seed) => arr[Math.abs(seed) % arr.length];
@@ -117,38 +142,49 @@ const pickOne = (arr, seed) => arr[Math.abs(seed) % arr.length];
 function introFor(kind, region, title, n, extra = '') {
   const lines = {
     story: [
-      `You enter the ${region}. A new chapter of “${title}” is waiting.`,
-      `The path leads into the ${region}. Someone there needs your help with “${title}”.`,
+      `Mira unrolls her map: the next blank patch lies in the ${region}. “${title}” — that’s where the path goes.`,
+      `Pim points ahead into the ${region}. “What’s down there?” Mira only nods: “${title}”. Let’s find out.`,
     ],
     continue: [
-      `Back in the ${region} — the story of “${title}” continues.`,
-      `You return to the ${region}. Where were we in “${title}”?`,
+      `Back in the ${region}. Pim is already waiting: “Where did we stop in ‘${title}’?”`,
+      `You return to the ${region}, Mira’s map half inked. The story of “${title}” continues.`,
     ],
     exam: [
-      `The guardians of the ${region} block the way: prove you know “${title}”.`,
-      `A gate in the ${region} only opens for those who pass the test on “${title}”.`,
+      `The Keeper of the ${region} blocks the way. “Show me what you know about ‘${title}’.” Pim holds his breath.`,
+      `A gate in the ${region} only opens for those who pass the Keeper’s test on “${title}”.`,
     ],
     secure: [
-      `To secure the ${region}, solve three exercises in a row on “${title}”.`,
-      `The bridge in the ${region} holds only if your method sits: three in a row on “${title}”.`,
+      `A rope bridge in the ${region}. Mira: “It holds only if your method sits.” Three in a row on “${title}”.`,
+      `Pim wobbles on the bridge of the ${region}. Steady it: three exercises in a row on “${title}”.`,
     ],
     review: [
-      `An old path in the ${region} is getting overgrown — a quick round on “${title}” keeps it clear.`,
-      `Echoes from the ${region}: do you still remember “${title}”? ${extra}`,
+      `Mira frowns: an old path in the ${region} is fading from the map. A quick round on “${title}” keeps it clear.`,
+      `Pim scratches his head: “Wait… how did ‘${title}’ go again?” ${extra}`,
     ],
     material: [
-      `The map of the ${region} is still blank: ${extra}. Let Claude chart it from the official Lernziele — or bring your own notes.`,
+      `Mira’s map of the ${region} is still blank: ${extra}. Bring your notes or a chapter — Lumen turns them into new chapters.`,
     ],
     explain: [
-      `A traveller in the ${region} asks you: what is this actually about? Explain it from “${title}” — in your own words.`,
-      `In the ${region} you meet someone who missed the lesson on “${title}”. Teach it back to them.`,
+      `Pim missed the lesson on “${title}”. By the campfire in the ${region}, he asks you to explain it — in your own words.`,
+      `Mira hands you her pen: “Explain ‘${title}’ so Pim understands it. Two sentences.”`,
     ],
     oral: [
-      `The examiners of the ${region} invite you in. One question, two minutes to think, then you speak.`,
-      `A council in the ${region} wants to hear you: one oral exam question — answer out loud.`,
+      `The Keeper of the ${region} invites you in. One question, two minutes to think, then you speak.`,
+      `A council in the ${region} wants to hear you: one oral exam question — answer out loud. Pim crosses his fingers.`,
     ],
   };
   return pickOne(lines[kind], n);
+}
+
+// The frame story: Claude's lead-in for a new block (plus the region's opening the first time you enter it);
+// the offline lines otherwise.
+function storyIntro(ep, region, n, course, prog) {
+  const beat = ep.block && course?.blocks?.[ep.block.id];
+  if (ep.kind === 'story' && beat?.intro) {
+    const entered = ep.x.st.blocks.some((b) => { const p = prog.get(b.id); return p && (p.storyStep > 0 || p.storyDone); });
+    return `${!entered && course.opening ? `${course.opening} ` : ''}${beat.intro}`;
+  }
+  return introFor(ep.kind, region, ep.title, n, ep.extra);
 }
 
 /**
@@ -158,7 +194,7 @@ function introFor(kind, region, title, n, extra = '') {
 export async function nextStep(ctx, { skip = [], plan: given, mini = false, prefer = null } = {}) {
   const plan = given || await computePlan(ctx);
   if (!plan.ready) return { plan, episode: null };
-  const [mega, settings] = await Promise.all([getMega(), getSettings()]);
+  const [mega, settings, courses] = await Promise.all([getMega(), getSettings(), getCourses()]);
   const scenesPer = mini ? 1 : STORY_SCENES_PER_EPISODE;
   const n = (mega.legs || 0) + 1; // step counter drives the review rhythm
   const last = mega.history.at(-1), before = mega.history.at(-2);
@@ -236,7 +272,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     };
   } else if (material.length) {
     const x = material[0];
-    ep = { kind: 'material', x, title: x.subject.name, label: '🤖 Let Claude write blocks from the Lernziele', href: `#/add?subject=${x.subject.slot}&ai=1`, ownHref: `#/add?subject=${x.subject.slot}`, min: 10, extra: `${x.openLz} Lernziele have no material yet` };
+    ep = { kind: 'material', x, title: x.subject.name, label: 'Add material', href: `#/add?subject=${x.subject.slot}`, min: 10, extra: `${x.openLz} Lernziele have no material yet` };
   }
   if (!ep) return { plan, episode: null };
 
@@ -245,8 +281,9 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     plan,
     episode: {
       n, kind: ep.kind, subject: ep.x.subject, region, title: ep.title, label: ep.label, href: ep.href, min: ep.min,
-      block: ep.block || null, nextScene: ep.nextScene || '', ownHref: ep.ownHref || null,
-      intro: introFor(ep.kind, region, ep.title, n, ep.extra),
+      block: ep.block || null, nextScene: ep.nextScene || '',
+      intro: storyIntro(ep, region, n, courses[ep.x.subject.slot], ctx.prog),
+      lead: ep.block ? courses[ep.x.subject.slot]?.blocks?.[ep.block.id]?.intro || '' : '',
     },
   };
 }

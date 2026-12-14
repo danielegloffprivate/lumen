@@ -1,15 +1,7 @@
 import { h, toast } from '../core/ui.js';
 import { getSourceFile } from '../core/store.js';
 
-const ICONS = { pdf: '📕', url: '🔗', text: '📝', import: '📄', claude: '🤖' };
-
-/** The label on everything Claude wrote from the Lernziele alone (not from the learner's material). */
-export const aiBadge = () => h('span', { class: 'chip ai', title: 'Written by Claude from the official Lernziele — not from your material' }, '🤖 Written by Claude');
-export function aiNotice() {
-  return h('div', { class: 'ai-notice small' },
-    h('b', null, '🤖 Written by Claude — not from your material. '),
-    'Claude wrote this from established textbook knowledge for the official Lernziele. It can make mistakes: if a fact surprises you, check it in your textbook or ask your teacher.');
-}
+const ICONS = { pdf: '📕', url: '🔗', text: '📝', import: '📄' };
 
 /** A card that opens one original source (works offline for stored files). */
 export function sourceButton(topic, src, location) {

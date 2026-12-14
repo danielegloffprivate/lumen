@@ -80,6 +80,7 @@ const SHELL = [
   './js/math/render.js',
   './js/math/templates.js',
   './js/matura/ai.js',
+  './js/matura/course.js',
   './js/matura/mega.js',
   './js/matura/model.js',
   './js/matura/plan.js',

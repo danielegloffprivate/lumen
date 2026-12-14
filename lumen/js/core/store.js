@@ -89,6 +89,14 @@ export async function deleteTopic(id) {
   await db.delMany('sources', [id, ...(topic?.sources || []).map((s) => `${id}:${s.id}`)]);
   await db.del('topics', id);
 }
+// Lumen only uses blocks made from YOUR material. Topics Claude wrote without material (a removed
+// feature, Dec 2026) are deleted wherever they still exist; the deletion syncs to the other devices.
+export const isClaudeWritten = (t) => !!t?.aiAuthored || (t?.sources || []).some((x) => x?.kind === 'claude');
+export async function purgeClaudeWritten() {
+  const bad = (await db.all('topics')).filter(isClaudeWritten);
+  for (const t of bad) await deleteTopic(t.id);
+  return bad.length;
+}
 export async function getSourceFile(topicId, sourceId) {
   // Topics saved before multi-source support stored their one file under the topic id.
   return (await db.get('sources', `${topicId}:${sourceId}`)) || (await db.get('sources', topicId));

@@ -46,6 +46,9 @@ sw.js                 offline cache + updates (file list and version are generat
 - To update the Lernziele when new Richtlinien come out, regenerate the files in `data/lernziele/` (same format) and push.
 
 ## Mega Story: one episode a day
+- **Learning order** (`matura/course.js`): inside a subject, blocks come easiest first but never before the blocks they build on (e.g. derivatives before integrals). Claude reads a subject's blocks once and returns a level 1–5 and the direct prerequisites of each block (kv `course:<slot>`, synced; redone when blocks are added). Without it: each block's own difficulty and the order inside its topic.
+- **One story**: the whole campaign is one expedition with a fixed cast (`THE_SAGA`: Mira the cartographer, Pim her apprentice, the Keepers of the regions). The course map adds a lead-in per block, an opening per region, and an outro when a block is mastered (the "chronicle"). The frame story never teaches facts; all learning content comes from your material.
+- **Only your material**: Lumen never shows blocks Claude wrote without your material. Such topics are deleted on start and after sync (`purgeClaudeWritten`), and such packs are refused on import.
 - **Warm-up** (`views/mega.js`, `core/memory.js` `warmupItems`): each episode starts with 3 quick questions on what you did on your last study day, plus "Previously on…" (last night's cliffhanger).
 - **Memory echoes** (`core/memory.js`): every answered question (story, quiz, Lightning T/F, exams, echoes, Teach it back) is stored per block in kv `mem:<blockId>` (synced, merged per question) with a Leitner box: wrong → tomorrow; right but guessed → soon; right and sure → 3, 7, 14, 30, 60 days. Due questions pop up between Mega Story steps (`views/echo.js`).
 - **Confidence tap** (`core/mc.js`): pick an answer, then "Sure" or "Guessing". Sure-but-wrong is flagged as a surprise and comes back first.
@@ -53,7 +56,6 @@ sw.js                 offline cache + updates (file list and version are generat
 - **5-minute mode**: a low-energy day can start (or shrink) the episode to 5 minutes: warm-up + one scene. It still counts for the streak.
 - **Teach it back** (`games/explain.js`): explain a concept in 2 sentences, typed or spoken (`core/speech.js`). Claude checks it in one line (`ai/coach.js`); offline you compare with the block. Every 5th Mega Story step.
 - **Oral exam practice** (`views/oral.js`, route `#/oral/<slot>`): one question in the subject's real oral format, 2 min prep, spoken answer, grade and feedback from Claude. Also on each subject's Probeprüfung tab; every 8th Mega Story step for subjects with an oral exam.
-- **Blocks by Claude** (`#/add?subject=<slot>&ai=1`): for Lernziele without material, Claude writes blocks from established knowledge (`buildTopic(…, { aiOnly: true })`). Topics and blocks get `aiAuthored: true` and are labelled "🤖 Written by Claude" everywhere; the study plan puts your own material first.
 
 ## Add a minigame
 1. Copy `js/games/quiz.js` to `js/games/mygame.js`, then change `id`, `name`, `available(lb)` and `mount(root, { lb, finish, ui })`.

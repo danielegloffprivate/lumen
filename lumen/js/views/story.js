@@ -5,7 +5,6 @@ import { getBlock, getProgress, updateProgress, logActivity } from '../core/stor
 import { go, query } from '../core/router.js';
 import { mathInput } from '../math/input.js';
 import { figureEl } from './figure.js';
-import { aiBadge } from './common.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 import { recordAnswer, keyFor } from '../core/memory.js';
 
@@ -35,7 +34,6 @@ export default async function storyView(root, { id }) {
   function showIntro() {
     stage.replaceChildren(h('div', { class: 'fade-in stack' },
       h('div', { class: 'section-title' }, lb.title),
-      lb.aiAuthored ? h('div', null, aiBadge()) : null,
       h('h1', null, lb.story.title || lb.title),
       lb.story.setting ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
       h('button', { class: 'btn primary block', onclick: showScene }, 'Begin')));
@@ -45,7 +43,7 @@ export default async function storyView(root, { id }) {
     setDots();
     const sc = scenes[i];
     const body = h('div', { class: 'fade-in stack' },
-      h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}${lb.aiAuthored ? ' · 🤖 written by Claude' : ''}`),
+      h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
       sc.heading ? h('h2', null, sc.heading) : null,
       sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null,
       h('div', { class: 'narration' }, sc.narration.map((t) => h('p', null, rich(t)))));

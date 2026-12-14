@@ -5,11 +5,11 @@ import { getSettings, setSettings, saveTopic, progressMap, getActivity } from '.
 import { db } from '../core/db.js';
 import { computePlan, fmtMin, mergeLzEstimates } from '../matura/plan.js';
 import { packToTopic } from '../core/schema.js';
-import { buildTopic, CLAUDE_SOURCE } from '../ai/pipeline.js';
+import { buildTopic } from '../ai/pipeline.js';
 import { fetchUrlText } from '../ai/claude.js';
 import { GRANULARITY, manualPrompt } from '../ai/prompts.js';
 import { go, query } from '../core/router.js';
-import { loadMatura, subjectState } from '../matura/model.js';
+import { loadMatura } from '../matura/model.js';
 import { lernzieleFor } from '../data/matura.js';
 
 let running = null; // survives navigation so a long generation isn't lost
@@ -34,9 +34,8 @@ async function subjectFromQuery() {
 
 export default async function addView(root) {
   const subject = await subjectFromQuery();
-  root.append(topbar(subject ? `${query().get('ai') === '1' ? 'Blocks by Claude' : 'Add sources'} · ${subject.name}` : 'Add material', { back: subject ? `#/subject/${subject.slot}` : '#/' }));
+  root.append(topbar(subject ? `Add sources · ${subject.name}` : 'Add material', { back: subject ? `#/subject/${subject.slot}` : '#/' }));
   if (running) return showRunning(root);
-  if (subject && query().get('ai') === '1') return aiView(root, subject);
 
   const settings = await getSettings();
   const tabs = [...listSources().map((s) => ({ id: s.id, label: s.label })), { id: 'import', label: 'Import pack' }];
@@ -109,74 +108,6 @@ export default async function addView(root) {
       : 'Add one or more sources — e.g. a book chapter, a documentary transcript and an article on the same subject. They become one topic, and each block links to the sources it draws on.'),
     seg, panel, sourcesBox, options, go_);
   select(current);
-}
-
-const AI_MAX = 12; // Lernziele per run: keeps a run quick and cheap
-
-// No material for some Lernziele: Claude writes the blocks from established knowledge. Always labelled 🤖.
-async function aiView(root, subject) {
-  const settings = await getSettings();
-  const st = await subjectState(subject);
-  const open = st.items.filter((x) => x.status !== 'covered');
-  if (!open.length) {
-    root.append(h('div', { class: 'card center' }, h('div', { style: { fontSize: '2rem' } }, '🎉'), h('p', null, `Every Lernziel of ${subject.name} is covered already.`), h('a', { class: 'btn', href: `#/subject/${subject.slot}` }, 'Back to subject')));
-    return;
-  }
-  const areas = [...new Set(open.map((x) => x.area))];
-  let area = areas.includes(query().get('area')) ? query().get('area') : areas[0];
-  let chosen = new Set();
-  const pick = () => { chosen = new Set(open.filter((x) => x.area === area).slice(0, AI_MAX).map((x) => x.id)); };
-  pick();
-
-  const seg = h('div', { class: 'pills' });
-  const list = h('div', { class: 'stack', style: { gap: '.4rem' } });
-  const count = h('div', { class: 'small muted' });
-  const sizeSel = h('select', { class: 'input' }, Object.entries(GRANULARITY).map(([k, v]) => h('option', { value: k, selected: k === settings.granularity }, `${v.label} (~${v.minutes} min each)`)));
-  const goBtn = h('button', { class: 'btn primary block', style: { minHeight: '56px' } });
-  const selected = () => open.filter((x) => chosen.has(x.id));
-
-  const paint = () => {
-    seg.replaceChildren(...areas.map((a) => h('button', { class: `pill ${a === area ? 'on' : ''}`, onclick: () => { area = a; pick(); paint(); } }, `${a} (${open.filter((x) => x.area === a).length})`)));
-    list.replaceChildren(...open.filter((x) => x.area === area).map((lz) => {
-      const box = h('input', { type: 'checkbox', checked: chosen.has(lz.id), onchange: () => {
-        if (box.checked && chosen.size >= AI_MAX) { box.checked = false; return toast(`At most ${AI_MAX} per run — do the rest in the next run.`); }
-        if (box.checked) chosen.add(lz.id); else chosen.delete(lz.id);
-        paint();
-      } });
-      return h('label', { class: 'card row', style: { padding: '.6rem .8rem', alignItems: 'flex-start', cursor: 'pointer', margin: 0 } }, box,
-        h('span', { class: 'small grow' }, lz.text, lz.status === 'partial' ? h('span', { class: 'chip warn', style: { marginLeft: '.4rem' } }, 'partly covered') : null));
-    }));
-    count.textContent = `${chosen.size} Lernziele selected (max ${AI_MAX} per run).`;
-    goBtn.disabled = !chosen.size;
-    goBtn.textContent = `🤖 Write blocks for ${chosen.size} Lernziele`;
-  };
-  goBtn.addEventListener('click', async () => {
-    if (!settings.apiKey) return toast('This needs your API key (Settings) — or use the free route below.', 'bad');
-    await setSettings({ granularity: sizeSel.value });
-    start(root, [], { granularity: sizeSel.value, focus: '', subject: { ...subject, lernziele: selected() }, aiOnly: true });
-  });
-
-  const freePanel = h('div');
-  root.append(
-    h('div', { class: 'card hero stack' },
-      h('div', { class: 'row', style: { gap: '.6rem' } }, h('span', { style: { fontSize: '1.8rem' } }, '🤖'), h('h2', null, 'Let Claude write the blocks')),
-      h('p', { class: 'small', style: { margin: 0 } }, `You have no material yet for ${open.length} Lernziele of ${subject.name}. Claude can write learning blocks for them from established textbook knowledge — with story, minigames and exam, like your other blocks.`),
-      h('div', { class: 'feedback', style: { margin: 0 } }, h('b', null, 'Clearly labelled'), `These blocks are marked “🤖 Written by Claude” everywhere. They are not from your textbook, and Claude can make mistakes — if a fact surprises you, check it in your textbook or ask your teacher. Your own material always takes priority.`)),
-    h('div', { class: 'section-title' }, 'Which Lernziele?'), seg, list, count,
-    h('div', { class: 'field', style: { marginTop: '1rem' } }, h('label', null, 'Block size'), sizeSel),
-    goBtn,
-    settings.apiKey ? null : h('div', { class: 'small faint', style: { marginTop: '.5rem' } }, '🔑 Needs your Anthropic API key — add it in ', h('a', { href: '#/settings' }, 'Settings'), '.'),
-    h('details', { class: 'card', style: { marginTop: '1rem' } },
-      h('summary', null, '🆓 No API key? Use a Claude chat'),
-      h('ol', { class: 'small muted', style: { paddingLeft: '1.2rem' } },
-        h('li', null, 'Copy the prompt and paste it into a chat at claude.ai.'),
-        h('li', null, 'Paste the JSON Claude replies with below. The blocks are labelled 🤖 too.')),
-      h('button', { class: 'btn block', onclick: async () => {
-        try { await navigator.clipboard.writeText(manualPrompt(sizeSel.value, { ...subject, lernziele: selected() }, true)); toast('Prompt copied', 'good'); } catch { toast('Could not access clipboard', 'bad'); }
-      } }, '📋 Copy prompt'),
-      freePanel));
-  renderImport(freePanel, sizeSel.value, subject, true);
-  paint();
 }
 
 function start(root, sources, opts) {
@@ -261,7 +192,7 @@ function showRunning(root) {
   paint();
 }
 
-function renderImport(panel, granularity, subject, aiOnly = false) {
+function renderImport(panel, granularity, subject) {
   const area = h('textarea', { class: 'input', placeholder: 'Paste the JSON pack here…' });
   const fileIn = h('input', { type: 'file', accept: '.json,application/json', class: 'hidden' });
   fileIn.addEventListener('change', async () => { area.value = await fileIn.files[0].text(); });
@@ -270,11 +201,6 @@ function renderImport(panel, granularity, subject, aiOnly = false) {
     try {
       const raw = area.value.trim().replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '');
       const { topic, blocks } = packToTopic(JSON.parse(raw));
-      if (aiOnly) {
-        topic.aiAuthored = true;
-        topic.sources = [{ ...CLAUDE_SOURCE }];
-        blocks.forEach((b) => { b.aiAuthored = true; b.sources = [{ source: 0, location: '' }]; });
-      }
       if (subject) {
         topic.subjectId = subject.slot;
         const known = new Set(subject.lernziele.map((x) => x.id));

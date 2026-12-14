@@ -2,7 +2,7 @@ import { h, topbar, bar, paragraphs, confirmDialog, toast } from '../core/ui.js'
 import { getTopic, getBlocks, progressMap, getProgress, blockStatus, blockPct, blockDone, deleteTopic } from '../core/store.js';
 import { topicToPack, topicSources } from '../core/schema.js';
 import { go } from '../core/router.js';
-import { sourceList, download, slug, aiNotice, aiBadge } from './common.js';
+import { sourceList, download, slug } from './common.js';
 
 export default async function topicView(root, { id }) {
   const topic = await getTopic(id);
@@ -34,7 +34,6 @@ export default async function topicView(root, { id }) {
       h('div', { class: 'grow' }, paragraphs(topic.summary, 'prose muted'))),
     h('div', { class: 'row spread small muted', style: { margin: '.4rem 0 .5rem' } }, h('span', null, `${done} / ${blocks.length} blocks complete`), h('span', null, `${Math.round(pct * 100)}%`)),
     bar(pct, pct >= 1 ? 'good' : '')));
-  if (topic.aiAuthored) root.append(aiNotice());
 
   // Suggest the next thing to do — removes the "where do I start" friction.
   const next = blocks.find((b) => !blockDone(P(b), b));
@@ -56,7 +55,6 @@ export default async function topicView(root, { id }) {
           h('div', { class: 'emoji' }, b.emoji),
           h('div', { class: 'grow', style: { minWidth: 0 } },
             h('div', { class: 'row spread' }, h('h3', null, b.title), h('span', { class: `chip ${st.cls}` }, st.label)),
-            b.aiAuthored ? h('div', { style: { marginTop: '.3rem' } }, aiBadge()) : null,
             h('div', { style: { marginTop: '.55rem' } }, bar(blockPct(p, b), blockDone(p, b) ? 'good' : ''))))));
     }
     root.append(sec);

@@ -8,6 +8,7 @@
 import { db } from '../core/db.js';
 import { blockDone, needsSecure, dayKey } from '../core/store.js';
 import { subjectState } from './model.js';
+import { orderBlocks, getCourses } from './course.js';
 
 export const MIN = { scene: 2, read: 3, exam: 8, secure: 10, newBlock: 25, addMaterial: 10 };
 export const DEFAULT_PLAN = { bufferDays: 10, studyDays: 6 };
@@ -90,19 +91,15 @@ export async function computePlan({ config, subjects, prog, activity }) {
     partInfo[part] = { part, examDate: exam, deadline, daysLeft, studyDaysLeft: Math.max(0, Math.round(daysLeft * studyShare)), minutes: 0 };
   }
 
-  const allEstimates = await getLzEstimates();
+  const [allEstimates, courses] = await Promise.all([getLzEstimates(), getCourses()]);
 
   const out = [];
   for (const subject of subjects) {
     let st;
     try { st = await subjectState(subject, prog); } catch { continue; }
     // Work through material in the order you added it, blocks in their topic order.
-    // Your own material comes before blocks Claude wrote from the Lernziele alone.
-    const blocks = [...st.blocks].sort((a, b) => {
-      const ta = st.topics.find((t) => t.id === a.topicId)?.createdAt || 0;
-      const tb = st.topics.find((t) => t.id === b.topicId)?.createdAt || 0;
-      return (a.aiAuthored ? 1 : 0) - (b.aiAuthored ? 1 : 0) || ta - tb || a.order - b.order;
-    });
+    // Learning order: easiest first, but never before the blocks it builds on (see course.js).
+    const blocks = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
     let minutes = 0, blocksLeft = 0, next = null;
     for (const b of blocks) {
       const w = blockWork(b, prog.get(b.id));

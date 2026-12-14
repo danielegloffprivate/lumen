@@ -22,6 +22,7 @@ import mega from './views/mega.js';
 import oral from './views/oral.js';
 import { startAutoSync, onSyncedData } from './sync/service.js';
 import { toast } from './core/ui.js';
+import { purgeClaudeWritten } from './core/store.js';
 
 route('/', home);
 route('/matura/setup', maturaSetup);
@@ -47,12 +48,13 @@ if (/access_token=|type=signup|error_description=/.test(location.hash)) {
   setTimeout(() => toast('Email confirmed — now sign in here.', 'good'), 600);
 }
 
-render();
+purgeClaudeWritten().catch(() => 0).then(() => render());
 
 setupUpdates();
 startAutoSync();
 // New data from another device: refresh the screen — but never in the middle of a story, game or exam.
-onSyncedData(() => {
+onSyncedData(async () => {
+  if (await purgeClaudeWritten().catch(() => 0)) return render();
   const base = (location.hash.slice(1) || '/').split('/')[1] || '';
   if (['', 'stats', 'subject', 'topic', 'lb', 'settings', 'sync', 'matura', 'plan', 'mega'].includes(base.split('?')[0])) render();
   else toast('Synced new data from another device');
