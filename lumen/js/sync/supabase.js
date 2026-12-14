@@ -69,14 +69,19 @@ function wrap(sb) {
     },
     /** Quick check that the project is set up (table exists, key valid). */
     async ping() {
-      let error;
-      try { ({ error } = await sb.from('records').select('id', { head: true, count: 'exact' }).limit(1)); } catch {
+      // A normal GET (a HEAD request carries no error text). Before signing in, a correctly set-up
+      // project answers "permission denied" (42501) — that means: table exists and is protected. Good.
+      let res;
+      try { res = await sb.from('records').select('id').limit(1); } catch {
         throw new Error('Can’t reach this project — check the Project URL and your connection.');
       }
-      if (error && /fetch|network/i.test(error.message)) throw new Error('Can’t reach this project — check the Project URL and your connection.');
-      if (error && /does not exist|relation|schema cache/i.test(error.message)) throw new Error('The database table is missing — run supabase/schema.sql in the SQL Editor (step 2 of the guide).');
-      if (error && /api key|apikey|JWT|Invalid/i.test(error.message)) throw new Error('The key was rejected — copy the anon / publishable key again.');
-      if (error && !/permission|row-level/i.test(error.message)) throw new Error(error.message);
+      const { error } = res;
+      if (!error || error.code === '42501' || /permission denied|row-level/i.test(error.message || '')) return;
+      const msg = error.message || '';
+      if (error.code === 'PGRST205' || /schema cache|does not exist|relation/i.test(msg)) throw new Error('The database table is missing — run supabase/schema.sql in the SQL Editor (step 2 of the guide).');
+      if (/api key|apikey|JWT|Invalid/i.test(msg)) throw new Error('The key was rejected — copy the anon / publishable key again.');
+      if (/fetch|network/i.test(msg)) throw new Error('Can’t reach this project — check the Project URL and your connection.');
+      throw new Error(msg || `Unexpected answer from Supabase (status ${res.status}).`);
     },
   };
 }
