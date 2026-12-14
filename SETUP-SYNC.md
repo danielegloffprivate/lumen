@@ -1,0 +1,55 @@
+# Set up sync (about 10 minutes, once)
+
+Sync keeps Lumen the same on your iPad, iPhone and laptop: topics, learning blocks, source PDFs, progress, exams, your Matura setup and Lernziele coverage, trial exams and statistics. It runs on your own free [Supabase](https://supabase.com) project, so your data stays in your account. Your Anthropic API key is never synced.
+
+Supabase sometimes renames menu items. If something here is named slightly differently, look for the closest match.
+
+## 1. Create a free Supabase project
+1. Go to **supabase.com** and sign up (the free plan is enough).
+2. Click **New project**:
+   - **Name:** `lumen`.
+   - **Database password:** pick a strong one. The app doesn't need it.
+   - **Region:** Central EU (Zurich) or Frankfurt.
+3. Wait about a minute until the project is ready.
+
+## 2. Create the database table and file storage
+1. In the left menu, open **SQL Editor**, then **New query**.
+2. Open [`supabase/schema.sql`](supabase/schema.sql) from this repository, copy **everything**, and paste it.
+3. Click **Run**. It should say *Success. No rows returned*.
+
+This creates one table for your data and a private folder for your PDFs. Both are locked so that each account only ever sees its own data.
+
+## 3. Let the confirmation email link back to the app
+1. Open **Authentication → URL Configuration**.
+2. Set **Site URL** to `https://danielegloffprivate.github.io/lumen/`.
+3. Add the same address under **Redirect URLs** and click **Save**.
+
+## 4. Copy the two connection values
+Open **Project Settings → API** (also called *Data API* or *API Keys*) and copy:
+- the **Project URL**, which looks like `https://abcdefgh.supabase.co`;
+- the **anon / publishable** key. This key is meant to be public.
+
+⚠️ Never use the **service_role / secret** key. It bypasses all protection. The app refuses it.
+
+## 5. Connect the first device
+1. In Lumen, open **Settings → Sync between devices**.
+2. Paste the Project URL and the key, then tap **Connect**.
+3. Tap **Create account**, using your email and a password of at least 8 characters.
+4. Open the confirmation email, tap the link, then come back to Lumen and **Sign in**.
+
+Everything already on this device is now uploaded.
+
+## 6. Add your other devices
+1. On the connected device: **Settings → Sync → 📋 Copy connection code**.
+2. Send the code to the other device, for example by AirDrop or in Notes.
+3. On the other device, open Lumen **from its Home Screen icon**, go to **Settings → Sync**, paste the code, tap **Connect**, and **Sign in** with the same email and password.
+
+## How it behaves
+- **When it syncs:** when the app starts, when you open it or switch away, a few seconds after you change something, when you come back online, and every 5 minutes while it's open.
+- **Offline:** you can learn offline. Changes are uploaded when you're back online.
+- **Same thing on two devices:** if you learned the same block on two devices, nothing is lost. Story progress, games, best scores, passed exams and trial attempts are combined. For other edits, such as renaming, the newer change wins.
+- **Deleting:** if you delete a topic on one device, it disappears on the others too.
+- **Erasing a device:** "Erase data on this device" in Settings only clears that device. Your cloud copy stays, and connecting again restores it.
+
+## Free plan limits
+500 MB of database and 1 GB of files. That's thousands of learning blocks and many PDFs. Supabase pauses free projects after about a week without any use. If sync suddenly stops after a long break, open supabase.com and **Restore** the project.

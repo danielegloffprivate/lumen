@@ -1,0 +1,73 @@
+// Supabase as the sync server (your own free project). Loaded only when sync is set up and online.
+// Security: the "anon/publishable" key is meant to be public; row-level security in the database
+// (supabase/schema.sql) makes sure every account only ever sees its own rows and files.
+const SDK = 'https://esm.sh/@supabase/supabase-js@2';
+
+let cache = null; // { url, key, sb }
+
+export async function createSupabaseRemote({ url, key }) {
+  if (cache?.url === url && cache?.key === key) return wrap(cache.sb);
+  const { createClient } = await import(SDK);
+  const sb = createClient(url, key, {
+    auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, storageKey: 'lumen-sync-auth' },
+  });
+  cache = { url, key, sb };
+  return wrap(sb);
+}
+
+const fail = (error) => { if (error) throw new Error(error.message || String(error)); };
+
+function wrap(sb) {
+  return {
+    async user() {
+      const { data } = await sb.auth.getSession();
+      const u = data.session?.user;
+      return u ? { id: u.id, email: u.email } : null;
+    },
+    async signIn(email, password) {
+      const { error } = await sb.auth.signInWithPassword({ email, password });
+      fail(error);
+    },
+    async signUp(email, password, redirectTo) {
+      const { data, error } = await sb.auth.signUp({ email, password, options: { emailRedirectTo: redirectTo } });
+      fail(error);
+      return { needsConfirmation: !data.session };
+    },
+    async signOut() { await sb.auth.signOut(); },
+    async pull(since, limit) {
+      let q = sb.from('records').select('store,id,data,deleted,updated_at,client_updated').order('updated_at', { ascending: true }).limit(limit);
+      if (since) q = q.gt('updated_at', since);
+      const { data, error } = await q;
+      fail(error);
+      return data;
+    },
+    async push(rows, userId) {
+      const { error } = await sb.from('records').upsert(rows.map((r) => ({ ...r, user_id: userId })), { onConflict: 'user_id,store,id' });
+      fail(error);
+    },
+    async upload(path, blob) {
+      const { error } = await sb.storage.from('files').upload(path, blob, { upsert: true, contentType: blob.type || 'application/octet-stream' });
+      fail(error);
+    },
+    async download(path) {
+      const { data, error } = await sb.storage.from('files').download(path);
+      fail(error);
+      return data;
+    },
+    async remove(path) {
+      const { error } = await sb.storage.from('files').remove([path]);
+      fail(error);
+    },
+    /** Quick check that the project is set up (table exists, key valid). */
+    async ping() {
+      let error;
+      try { ({ error } = await sb.from('records').select('id', { head: true, count: 'exact' }).limit(1)); } catch {
+        throw new Error('Can’t reach this project — check the Project URL and your connection.');
+      }
+      if (error && /fetch|network/i.test(error.message)) throw new Error('Can’t reach this project — check the Project URL and your connection.');
+      if (error && /does not exist|relation|schema cache/i.test(error.message)) throw new Error('The database table is missing — run supabase/schema.sql in the SQL Editor (step 2 of the guide).');
+      if (error && /api key|apikey|JWT|Invalid/i.test(error.message)) throw new Error('The key was rejected — copy the anon / publishable key again.');
+      if (error && !/permission|row-level/i.test(error.message)) throw new Error(error.message);
+    },
+  };
+}

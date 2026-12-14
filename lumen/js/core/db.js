@@ -1,9 +1,24 @@
 // Tiny promise wrapper around IndexedDB. Everything the app knows lives here,
 // so it all works offline once a topic has been generated or imported.
+//
+// Sync support: every local write to a synced record stamps it with _mtime (when it changed)
+// and _dirty (not yet uploaded). Deleting a synced record leaves a tombstone, so the deletion
+// reaches the other devices too. Writes made BY the sync engine pass { fromSync: true }.
 
 const DB_NAME = 'lumen';
-const VERSION = 2; // v2: + activity (study log), trials (Matura trial exams)
-export const STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials'];
+const VERSION = 3; // v2: + activity, trials · v3: + tombstones (sync)
+export const STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials', 'tombstones'];
+
+// What travels between devices. Settings (incl. the API key) and sync state never leave the device.
+export const SYNCED_STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials'];
+const kvSynced = (key) => key === 'matura' || key === 'stats' || String(key).startsWith('coverage:');
+export const isSynced = (store, key) => SYNCED_STORES.includes(store) && (store !== 'kv' || kvSynced(key));
+export const keyOf = (store, rec) => (store === 'kv' ? rec.key : rec.id);
+
+const listeners = new Set();
+/** Called (debounced by the caller) after local changes to synced data. */
+export const onLocalChange = (fn) => { listeners.add(fn); return () => listeners.delete(fn); };
+const notify = () => listeners.forEach((fn) => { try { fn(); } catch { /* ignore */ } });
 
 let dbPromise;
 function open() {
@@ -37,6 +52,12 @@ async function run(storeNames, mode, fn) {
 }
 
 const req = (r) => new Promise((res, rej) => { r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+const tombId = (store, key) => `${store}|${key}`;
+
+function stamp(store, value, opts) {
+  if (opts?.fromSync || !isSynced(store, keyOf(store, value))) return value;
+  return { ...value, _mtime: Date.now(), _dirty: 1 };
+}
 
 export const db = {
   async get(store, key) {
@@ -51,18 +72,36 @@ export const db = {
     const d = await open();
     return req(d.transaction(store).objectStore(store).index(index).getAll(value));
   },
-  put(store, value) {
-    return run([store], 'readwrite', (t) => { t.objectStore(store).put(value); });
+  put(store, value, opts) {
+    return this.putMany(store, [value], opts);
   },
-  putMany(store, values) {
-    return run([store], 'readwrite', (t) => { const s = t.objectStore(store); values.forEach((v) => s.put(v)); });
+  async putMany(store, values, opts) {
+    const stamped = values.map((v) => stamp(store, v, opts));
+    const synced = !opts?.fromSync && stamped.some((v) => v._dirty);
+    await run(synced ? [store, 'tombstones'] : [store], 'readwrite', (t) => {
+      const s = t.objectStore(store);
+      stamped.forEach((v) => {
+        s.put(v);
+        if (synced && v._dirty) t.objectStore('tombstones').delete(tombId(store, keyOf(store, v)));
+      });
+    });
+    if (synced) notify();
   },
-  del(store, key) {
-    return run([store], 'readwrite', (t) => { t.objectStore(store).delete(key); });
+  del(store, key, opts) {
+    return this.delMany(store, [key], opts);
   },
-  delMany(store, keys) {
-    return run([store], 'readwrite', (t) => { const s = t.objectStore(store); keys.forEach((k) => s.delete(k)); });
+  async delMany(store, keys, opts) {
+    const synced = !opts?.fromSync && keys.some((k) => isSynced(store, k));
+    await run(synced ? [store, 'tombstones'] : [store], 'readwrite', (t) => {
+      const s = t.objectStore(store);
+      keys.forEach((k) => {
+        s.delete(k);
+        if (synced && isSynced(store, k)) t.objectStore('tombstones').put({ id: tombId(store, k), store, key: k, _mtime: Date.now() });
+      });
+    });
+    if (synced) notify();
   },
+  /** Local-only wipe (no tombstones): used by "Erase data on this device". */
   clear(store) {
     return run([store], 'readwrite', (t) => { t.objectStore(store).clear(); });
   },

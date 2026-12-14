@@ -6,6 +6,7 @@ import { download } from './common.js';
 import { loadDemo, loadMathDemo } from './home.js';
 import { render } from '../core/router.js';
 import { currentVersion } from '../core/update.js';
+import { onSyncStatus } from '../sync/service.js';
 
 let installPrompt = null;
 window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installPrompt = e; });
@@ -13,6 +14,16 @@ window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); inst
 export default async function settingsView(root) {
   const s = await getSettings();
   root.append(topbar('Settings', { back: '#/' }));
+
+  // Sync entry
+  const syncLine = h('div', { class: 'small muted' }, '…');
+  const offSync = onSyncStatus((st) => {
+    syncLine.textContent = { off: 'Off — keep iPad, iPhone and laptop in step', 'signed-out': 'Connected — sign in to start', syncing: 'Syncing…', ok: `On · ${st.email || ''}`, offline: 'Offline — will sync later', error: `Problem: ${st.error || ''}` }[st.state] || '';
+  });
+  root.append(h('a', { class: 'card link', href: '#/sync' },
+    h('div', { class: 'row' }, h('div', { class: 'emoji' }, '☁️'),
+      h('div', { class: 'grow' }, h('h3', null, 'Sync between devices'), syncLine),
+      h('span', { class: 'faint' }, '→'))));
 
   const key = h('input', { class: 'input', type: 'password', value: s.apiKey, placeholder: 'sk-ant-…', autocomplete: 'off', spellcheck: false });
   const model = h('select', { class: 'input' }, MODELS.map((m) => h('option', { value: m.id, selected: m.id === s.model }, m.label)));
@@ -44,8 +55,8 @@ export default async function settingsView(root) {
       h('button', { class: 'btn block', onclick: async () => { await loadMathDemo(); } }, 'Add math demo (quadratische Gleichungen)'),
       h('button', { class: 'btn block', onclick: async () => {
         const data = {};
-        for (const st of STORES.filter((x) => x !== 'sources')) data[st] = await db.all(st);
-        data.kv = data.kv.filter((k) => k.key !== 'settings'); // never export the API key
+        for (const st of STORES.filter((x) => x !== 'sources' && x !== 'tombstones')) data[st] = await db.all(st);
+        data.kv = data.kv.filter((k) => !['settings', 'syncConfig', 'syncState'].includes(k.key)); // never export the API key or sync state
         download(`lumen-backup-${new Date().toISOString().slice(0, 10)}.json`, { format: 'lumen-backup', version: 1, data });
       } }, 'Download backup (progress + topics)'),
       h('button', { class: 'btn block', onclick: () => {
@@ -54,17 +65,18 @@ export default async function settingsView(root) {
           try {
             const b = JSON.parse(await inp.files[0].text());
             if (b.format !== 'lumen-backup') throw new Error('Not a Lumen backup file.');
-            for (const [st, rows] of Object.entries(b.data)) if (STORES.includes(st)) await db.putMany(st, rows);
+            for (const [st, rows] of Object.entries(b.data)) if (STORES.includes(st) && st !== 'tombstones') await db.putMany(st, rows);
             toast('Backup restored', 'good');
           } catch (e) { toast(e.message, 'bad'); }
         });
         inp.click();
       } }, 'Restore backup'),
       h('button', { class: 'btn ghost danger block', onclick: async () => {
-        if (!(await confirmDialog('Erase ALL topics, progress and settings on this device? This cannot be undone.'))) return;
+        if (!(await confirmDialog('Erase ALL topics, progress and settings on THIS device? This cannot be undone here. (If sync is on, your cloud copy stays — connect sync again to get it back.)'))) return;
         for (const st of STORES) await db.clear(st);
-        toast('Everything erased'); location.hash = '/';
-      } }, 'Erase everything'))));
+        try { localStorage.removeItem('lumen-sync-auth'); } catch { /* ignore */ }
+        toast('This device was erased'); location.hash = '/';
+      } }, 'Erase data on this device'))));
 
   const ver = h('span', null, '…');
   currentVersion().then((v) => { ver.textContent = v.replace(/^lumen-/, ''); });
@@ -80,5 +92,6 @@ export default async function settingsView(root) {
         e.currentTarget.disabled = false;
       } }, 'Check now'))));
 
-  root.append(h('p', { class: 'small faint center', style: { marginTop: '2rem' } }, 'Lumen · works offline · your data never leaves this device except when generating with Claude.'));
+  root.append(h('p', { class: 'small faint center', style: { marginTop: '2rem' } }, 'Lumen · works offline · without sync, your data stays on this device (except text sent to Claude when generating).'));
+  return offSync;
 }

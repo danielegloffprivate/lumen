@@ -18,4 +18,7 @@ If you added or removed files, the workflow refreshes the offline file list auto
 ## Install on iPad / iPhone
 Open the GitHub Pages address in **Safari**, then tap **Share → Add to Home Screen**. Always start the app from the Home Screen icon: its data is kept separately from Safari and stays safer there.
 
-Your topics, progress and API key are stored only on the device. They are never in this repository.
+## Sync between devices (optional)
+See [SETUP-SYNC.md](SETUP-SYNC.md). Sync runs on your own free Supabase project; the database setup is in [`supabase/schema.sql`](supabase/schema.sql).
+
+Your topics and progress are stored on the device, and in your Supabase project if sync is on. Your API key never leaves the device. None of your data is ever in this repository.
