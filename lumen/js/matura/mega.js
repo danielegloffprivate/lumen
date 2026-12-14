@@ -1,15 +1,21 @@
-// Mega Story: one campaign through all Matura subjects. You never choose — Lumen does:
+// Mega Story: one campaign through all Matura subjects. You never choose — Lumen does.
+//
+// One EPISODE per day: it lasts until you've done today's minimum from the study plan, plus a bit
+// (EXTRA), so one episode = enough for the day. An episode is a chain of short STEPS:
 //  • the most urgent subject according to your study plan comes first,
 //  • subjects alternate (never the same twice in a row — interleaving helps memory),
-//  • every 3rd episode is a quick review of something you finished a while ago (spaced repetition),
-//  • episodes are short: a few story scenes, an exam, the exercise trainer, or a review round.
+//  • every 3rd step is a quick review of something you finished a while ago (spaced repetition),
+//  • steps are short: a few story scenes, an exam, the exercise trainer, or a review round.
 import { db } from '../core/db.js';
-import { blockDone } from '../core/store.js';
+import { blockDone, dayKey } from '../core/store.js';
 import { gamesFor } from '../core/registry.js';
 import { computePlan } from './plan.js';
 
-export const STORY_SCENES_PER_EPISODE = 3;
+export const STORY_SCENES_PER_EPISODE = 3; // story scenes per step
 const REVIEW_AFTER_DAYS = 3;
+const EXTRA = 1.1;      // "or even a bit more": +10 % over the daily minimum
+const MIN_EPISODE = 10; // minutes
+const BONUS_EPISODE = 15;
 
 // Each subject is a region of the expedition map.
 const REGIONS = {
@@ -20,12 +26,40 @@ const REGIONS = {
 };
 export const regionOf = (subject) => REGIONS[subject.slot] || `${subject.name} Valley`;
 
+// State: { episode: count of daily episodes, legs: count of steps, history: recent subjects,
+//          current: { date, n, goal, startDone, steps, bonus } }
 export async function getMega() {
-  return { episode: 0, history: [], ...((await db.get('kv', 'mega'))?.value || {}) };
+  return { episode: 0, legs: 0, history: [], current: null, ...((await db.get('kv', 'mega'))?.value || {}) };
 }
-async function recordEpisode(slot) {
+const saveMega = (m) => db.put('kv', { key: 'mega', value: m });
+const roundUp5 = (m) => Math.ceil(m); // whole minutes — rounding to 5 inflated small goals far beyond "+10 %"
+
+/** Today's episode: not started yet / running / complete — with its goal in minutes. */
+export async function episodeToday(plan) {
   const m = await getMega();
-  await db.put('kv', { key: 'mega', value: { episode: m.episode + 1, history: [...m.history, slot].slice(-12) } });
+  const done = plan.today.done;
+  const cur = m.current?.date === dayKey() ? m.current : null;
+  if (!cur) {
+    const remaining = plan.today.target - done;
+    const bonus = remaining <= 0;
+    const goal = bonus ? BONUS_EPISODE : Math.max(MIN_EPISODE, roundUp5(remaining * EXTRA));
+    return { state: 'new', n: m.episode + 1, goal, bonus, progress: 0, steps: 0 };
+  }
+  const progress = Math.max(0, done - cur.startDone);
+  return { state: progress >= cur.goal ? 'complete' : 'running', n: cur.n, goal: cur.goal, bonus: cur.bonus, progress, steps: cur.steps };
+}
+
+/** Start today's episode (counts it), fixing its goal so it doesn't drift while you play. */
+export async function beginEpisode(ep, plan) {
+  const m = await getMega();
+  await saveMega({ ...m, episode: m.episode + 1, current: { date: dayKey(), n: m.episode + 1, goal: ep.goal, startDone: plan.today.done, steps: 0, bonus: ep.bonus } });
+}
+
+/** Start one step: remembers the subject (for variety) and counts the step. */
+export async function startStep(step) {
+  const m = await getMega();
+  const current = m.current?.date === dayKey() ? { ...m.current, steps: (m.current.steps || 0) + 1 } : m.current;
+  await saveMega({ ...m, legs: (m.legs || 0) + 1, history: [...m.history, step.subject.slot].slice(-12), current });
 }
 
 const pickOne = (arr, seed) => arr[Math.abs(seed) % arr.length];
@@ -63,11 +97,11 @@ function introFor(kind, region, title, n, extra = '') {
  * The next episode. ctx = { config, subjects, prog, activity }. skip = subject slots to leave out this time.
  * Returns { plan, episode } — episode null when nothing can be done (no material at all).
  */
-export async function nextEpisode(ctx, { skip = [] } = {}) {
-  const plan = await computePlan(ctx);
+export async function nextStep(ctx, { skip = [], plan: given } = {}) {
+  const plan = given || await computePlan(ctx);
   if (!plan.ready) return { plan, episode: null };
   const mega = await getMega();
-  const n = mega.episode + 1;
+  const n = (mega.legs || 0) + 1; // step counter drives the review rhythm
   const last = mega.history.at(-1), before = mega.history.at(-2);
   const variety = (slot) => (slot === last ? 0.15 : slot === before ? 0.6 : 1);
   const allowed = (x) => !skip.includes(x.subject.slot);
@@ -128,5 +162,3 @@ export async function nextEpisode(ctx, { skip = [] } = {}) {
   };
 }
 
-/** Called when you start an episode: counts it and remembers the subject for variety. */
-export const startEpisode = (episode) => recordEpisode(episode.subject.slot);

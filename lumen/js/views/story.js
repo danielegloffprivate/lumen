@@ -129,8 +129,8 @@ export default async function storyView(root, { id }) {
   function episodeBreak() {
     stage.replaceChildren(h('div', { class: 'fade-in stack center', style: { paddingTop: '1rem' } },
       h('div', { style: { fontSize: '2.4rem' } }, '🏁'),
-      h('h1', null, 'Episode complete'),
-      h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” ${scenes.length - i === 1 ? 'is' : 'are'} waiting for a later episode.`),
+      h('h1', null, 'Step complete'),
+      h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” ${scenes.length - i === 1 ? 'is' : 'are'} waiting for a later step.`),
       h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story →'),
       h('button', { class: 'btn ghost block', onclick: () => { playedThisEpisode = -Infinity; showScene(); } }, 'Keep going with this story')));
   }

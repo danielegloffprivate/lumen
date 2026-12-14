@@ -26,7 +26,7 @@ export function blockWork(lb, p = {}) {
   const left = Math.max(0, scenes - (p.storyDone ? scenes : p.storyStep || 0));
   const minutes = (p.storyStep ? 0 : MIN.read) + left * MIN.scene + (p.examPassed ? 0 : MIN.exam) + (needsSecure(lb) && !p.mathSecure ? MIN.secure : 0);
   let step;
-  if (!p.storyDone) step = { kind: 'story', label: p.storyStep ? `Continue the story (${left} scenes left)` : 'Start the story', href: `#/story/${lb.id}`, min: (p.storyStep ? 0 : MIN.read) + left * MIN.scene };
+  if (!p.storyDone) step = { kind: 'story', label: p.storyStep ? `Continue the story (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story', href: `#/story/${lb.id}`, min: (p.storyStep ? 0 : MIN.read) + left * MIN.scene };
   else if (!p.examPassed) step = { kind: 'exam', label: 'Take the block exam', href: `#/exam/lb/${lb.id}`, min: MIN.exam };
   else step = { kind: 'secure', label: 'Exercise trainer: 3 in a row', href: `#/play/${lb.id}/drill`, min: MIN.secure };
   return { minutes, step };

@@ -8,7 +8,8 @@
 //   missing  — nothing in your material teaches it yet.
 // It is mastered when it is covered and every block that covers it is complete (block exam passed).
 // The trial exam unlocks when ALL Lernziele of the subject are mastered.
-import { getMatura, getTopics, getBlocks, progressMap, getCoverage, blockDone } from '../core/store.js';
+import { getMatura, getTopics, progressMap, getCoverage, blockDone } from '../core/store.js';
+import { db, onLocalChange } from '../core/db.js';
 import { subjectsFor, lernzieleFor, DEFAULT_CONFIG } from '../data/matura.js';
 
 export async function loadMatura() {
@@ -16,9 +17,26 @@ export async function loadMatura() {
   return { config, subjects: subjectsFor(config) };
 }
 
+// All topics and blocks, read once and shared by all 12 subjects (instead of 12 separate reads).
+// Short-lived, and dropped as soon as anything is changed locally.
+let snap = null;
+onLocalChange(() => { snap = null; });
+async function snapshot() {
+  if (snap && Date.now() - snap.at < 1500) return snap.data;
+  const data = Promise.all([getTopics(), db.all('blocks')]).then(([topics, blocks]) => {
+    const byTopic = new Map();
+    blocks.forEach((b) => { if (!byTopic.has(b.topicId)) byTopic.set(b.topicId, []); byTopic.get(b.topicId).push(b); });
+    byTopic.forEach((list) => list.sort((a, b) => a.order - b.order));
+    return { topics, byTopic };
+  });
+  snap = { at: Date.now(), data };
+  return data;
+}
+
 export async function subjectBlocks(slot) {
-  const topics = (await getTopics()).filter((t) => t.subjectId === slot);
-  const blocks = (await Promise.all(topics.map((t) => getBlocks(t.id)))).flat();
+  const { topics: all, byTopic } = await snapshot();
+  const topics = all.filter((t) => t.subjectId === slot);
+  const blocks = topics.flatMap((t) => byTopic.get(t.id) || []);
   return { topics, blocks };
 }
 

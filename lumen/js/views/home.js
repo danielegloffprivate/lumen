@@ -1,11 +1,12 @@
 import { h, bar, empty, toast } from '../core/ui.js';
-import { getTopics, getStats, progressMap, getBlocks, blockPct, blockDone, saveTopic, getActivity, dayKey } from '../core/store.js';
+import { getTopics, progressMap, getBlocks, blockPct, blockDone, saveTopic, getActivity } from '../core/store.js';
 import { packToTopic } from '../core/schema.js';
 import { DEMO_PACK } from '../data/demo.js';
 import { DEMO_MATH_PACK } from '../data/demo-math.js';
 import { daysUntil } from '../data/matura.js';
 import { loadMatura, subjectState } from '../matura/model.js';
 import { computePlan, fmtMin } from '../matura/plan.js';
+import { episodeToday } from '../matura/mega.js';
 import { render } from '../core/router.js';
 
 export async function loadDemo() {
@@ -27,31 +28,47 @@ export async function loadMathDemo() {
 }
 
 export default async function home(root) {
-  const [topics, stats, prog, activity, { config, subjects }] = await Promise.all([getTopics(), getStats(), progressMap(), getActivity(), loadMatura()]);
-  const todayMin = Math.round(activity.filter((a) => a.day === dayKey()).reduce((s, a) => s + a.ms, 0) / 60000);
+  const [topics, prog, activity, { config, subjects }] = await Promise.all([getTopics(), progressMap(), getActivity(), loadMatura()]);
   const examDays = [config.dates?.part1, config.dates?.part2].map(daysUntil).filter((d) => d != null && d >= 0);
   const nextExam = examDays.length ? Math.min(...examDays) : null;
 
-  root.append(h('div', { style: { marginBottom: '1.25rem' } }, h('h1', null, 'Lumen'), h('div', { class: 'muted small' }, greeting(stats))));
-  root.append(h('div', { class: 'stats fade-in' },
-    h('div', { class: 'stat' }, h('b', null, `${stats.streak}🔥`), h('span', null, 'day streak')),
-    h('div', { class: 'stat' }, h('b', null, `${todayMin}′`), h('span', null, 'studied today')),
-    h('a', { class: 'stat', href: '#/matura/setup', style: { color: 'inherit' } }, h('b', null, nextExam != null ? nextExam : '—'), h('span', null, nextExam != null ? 'days to Matura' : 'set exam date'))));
+  root.append(h('div', { style: { marginBottom: '1rem' } }, h('h1', null, 'Lumen'), h('div', { class: 'muted small' }, greeting())));
+
+  /* ---- Quick play (link) ---- */
+  if (topics.length) {
+    root.append(h('a', { class: 'card link', href: '#/quick', style: { padding: '.7rem 1rem' } },
+      h('div', { class: 'row', style: { gap: '.6rem' } },
+        h('span', { style: { fontSize: '1.2rem' } }, '⚡'),
+        h('div', { class: 'grow' }, h('b', null, 'Quick play'), h('span', { class: 'small muted' }, ' · 2-minute minigame')),
+        h('span', { class: 'faint' }, '→'))));
+  }
 
   /* ---- Today (study plan) ---- */
-  root.append(await todayCard({ config, subjects, prog, activity }));
+  const plan = await computePlan({ config, subjects, prog, activity });
+  root.append(await todayCard(plan));
 
   /* ---- Matura ---- */
   const matura = h('section', null, h('div', { class: 'row spread' },
     h('div', { class: 'section-title', style: { margin: 0 } }, 'Matura'),
     h('a', { class: 'small', href: '#/matura/setup' }, config.configured ? 'Edit subjects' : '')));
+  if (config.configured) {
+    matura.append(h('a', { class: 'card link', href: '#/matura/setup', style: { marginTop: '.7rem', padding: '.75rem 1rem' } },
+      h('div', { class: 'row', style: { gap: '.7rem' } },
+        h('span', { style: { fontSize: '1.3rem' } }, '⛰️'),
+        nextExam != null
+          ? h('div', { class: 'grow' }, h('b', { style: { fontSize: '1.15rem' } }, `${nextExam} days`), h('span', { class: 'muted' }, ' to Matura'))
+          : h('div', { class: 'grow' }, h('b', null, 'Set your exam date'), h('div', { class: 'small muted' }, 'The countdown and your study plan need it.')),
+        h('span', { class: 'faint' }, '→'))));
+  }
   if (!config.configured) {
     matura.append(h('a', { class: 'card link hero', href: '#/matura/setup', style: { marginTop: '.7rem' } },
       h('div', { class: 'row' }, h('div', { class: 'emoji' }, '🎓'),
         h('div', { class: 'grow' }, h('h2', null, 'Set up your Matura'), h('div', { class: 'small muted' }, 'Pick your 12 subjects (Schwerpunkt-, Ergänzungsfach, languages). Lumen loads the official Lernziele for each.')),
         h('span', { class: 'faint' }, '→'))));
   } else {
-    const states = await Promise.all(subjects.map((s) => subjectState(s, prog).catch(() => null)));
+    // Reuse what the plan already computed; only compute subjects it didn't cover.
+    const fromPlan = new Map((plan.subjects || []).map((x) => [x.subject.slot, x.st]));
+    const states = await Promise.all(subjects.map((s) => fromPlan.get(s.slot) || subjectState(s, prog).catch(() => null)));
     const all = states.filter(Boolean);
     const tot = all.reduce((s, x) => s + x.total, 0);
     const cov = all.reduce((s, x) => s + x.covered, 0);
@@ -80,15 +97,6 @@ export default async function home(root) {
       h('span', null, h('span', { style: { color: 'var(--good)' } }, '▬'), ' mastered')));
   }
   root.append(matura);
-
-  /* ---- Quick play ---- */
-  if (topics.length) {
-    root.append(h('a', { class: 'card link fade-in', href: '#/quick', style: { marginTop: '1.5rem' } },
-      h('div', { class: 'row' },
-        h('div', { class: 'emoji' }, '⚡'),
-        h('div', { class: 'grow' }, h('h2', null, 'Quick play'), h('div', { class: 'muted small' }, '2 minutes. A random minigame from something you’re learning.')),
-        h('span', { class: 'faint' }, '→'))));
-  }
 
   /* ---- Other topics (not linked to a Matura subject) ---- */
   const others = topics.filter((t) => !t.subjectId);
@@ -123,8 +131,7 @@ export const PACE = {
   done: { label: 'All done 🎉', cls: 'good' },
 };
 
-async function todayCard(ctx) {
-  const plan = await computePlan(ctx);
+async function todayCard(plan) {
   if (!plan.ready) {
     return h('section', null, h('a', { class: 'card link', href: '#/matura/setup' },
       h('div', { class: 'row' }, h('div', { class: 'emoji' }, '🗓️'),
@@ -133,6 +140,7 @@ async function todayCard(ctx) {
         h('span', { class: 'faint' }, '→'))));
   }
   const { today, pace } = plan;
+  const ep = await episodeToday(plan);
   const reached = today.done >= today.target;
   const p = PACE[pace.status] || PACE['on-track'];
   return h('section', null,
@@ -143,7 +151,10 @@ async function todayCard(ctx) {
         h('span', { class: `chip ${p.cls}` }, p.label)),
       bar(today.target ? today.done / today.target : 1, reached ? 'good' : ''),
       h('div', { class: 'small muted' }, `${fmtMin(today.done)} of ${fmtMin(today.target)} · keeps you on course to finish ${plan.settings.bufferDays} days before your exam`),
-      h('a', { class: 'btn primary block', href: '#/mega', style: { minHeight: '54px', fontSize: '1.05rem', marginTop: '.3rem' } }, '▶ Mega Story — all subjects, Lumen chooses'),
+      h('a', { class: `btn ${ep.state === 'complete' ? '' : 'primary'} block`, href: '#/mega', style: { minHeight: '54px', fontSize: '1.05rem', marginTop: '.3rem' } },
+        ep.state === 'new' ? `▶ Mega Story — today’s episode (≈ ${fmtMin(ep.goal)})`
+          : ep.state === 'running' ? `▶ Continue Mega Story (${fmtMin(Math.max(0, ep.goal - ep.progress))} left)`
+            : '✓ Today’s episode done · bonus?'),
       today.tasks.length ? h('div', { class: 'small faint center' }, 'or pick a step yourself:') : null,
       today.tasks.length ? h('div', { class: 'stack', style: { marginTop: '.3rem' } }, today.tasks.map((t) => h('a', { class: 'row', href: t.href, style: { color: 'inherit', padding: '.55rem .7rem', borderRadius: '12px', background: 'var(--bg-2)', border: '1px solid var(--line)' } },
         h('span', { style: { fontSize: '1.2rem' } }, t.subject.emoji),
@@ -154,8 +165,7 @@ async function todayCard(ctx) {
       reached && today.tasks.length ? h('div', { class: 'small faint' }, 'Anything more today is a bonus.') : null));
 }
 
-function greeting(stats) {
+function greeting() {
   const hr = new Date().getHours();
-  const part = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
-  return stats.playedToday ? `${part}. Streak safe for today ✓` : `${part}. One small block keeps the streak alive.`;
+  return `${hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening'}.`;
 }
