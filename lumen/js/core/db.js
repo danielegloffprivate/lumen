@@ -11,7 +11,7 @@ export const STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activit
 
 // What travels between devices. Settings (incl. the API key) and sync state never leave the device.
 export const SYNCED_STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials'];
-const kvSynced = (key) => key === 'matura' || key === 'stats' || String(key).startsWith('coverage:');
+const kvSynced = (key) => key === 'matura' || key === 'stats' || key === 'plan' || String(key).startsWith('coverage:');
 export const isSynced = (store, key) => SYNCED_STORES.includes(store) && (store !== 'kv' || kvSynced(key));
 export const keyOf = (store, rec) => (store === 'kv' ? rec.key : rec.id);
 

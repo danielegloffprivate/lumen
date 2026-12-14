@@ -17,6 +17,7 @@ import subject from './views/subject.js';
 import trial from './views/trial.js';
 import stats from './views/stats.js';
 import sync from './views/sync.js';
+import plan from './views/plan.js';
 import { startAutoSync, onSyncedData } from './sync/service.js';
 import { toast } from './core/ui.js';
 
@@ -34,6 +35,7 @@ route('/quick', quick);
 route('/add', add);
 route('/settings', settings);
 route('/sync', sync);
+route('/plan', plan);
 
 // Coming back from the "confirm your email" link: the account is confirmed; continue on the sync screen.
 if (/access_token=|type=signup|error_description=/.test(location.hash)) {
@@ -48,7 +50,7 @@ startAutoSync();
 // New data from another device: refresh the screen — but never in the middle of a story, game or exam.
 onSyncedData(() => {
   const base = (location.hash.slice(1) || '/').split('/')[1] || '';
-  if (['', 'stats', 'subject', 'topic', 'lb', 'settings', 'sync', 'matura'].includes(base.split('?')[0])) render();
+  if (['', 'stats', 'subject', 'topic', 'lb', 'settings', 'sync', 'matura', 'plan'].includes(base.split('?')[0])) render();
   else toast('Synced new data from another device');
 });
 // Ask the browser not to evict our offline data.

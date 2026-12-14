@@ -5,6 +5,7 @@ import { DEMO_PACK } from '../data/demo.js';
 import { DEMO_MATH_PACK } from '../data/demo-math.js';
 import { daysUntil } from '../data/matura.js';
 import { loadMatura, subjectState } from '../matura/model.js';
+import { computePlan, fmtMin } from '../matura/plan.js';
 import { render } from '../core/router.js';
 
 export async function loadDemo() {
@@ -36,6 +37,9 @@ export default async function home(root) {
     h('div', { class: 'stat' }, h('b', null, `${stats.streak}🔥`), h('span', null, 'day streak')),
     h('div', { class: 'stat' }, h('b', null, `${todayMin}′`), h('span', null, 'studied today')),
     h('a', { class: 'stat', href: '#/matura/setup', style: { color: 'inherit' } }, h('b', null, nextExam != null ? nextExam : '—'), h('span', null, nextExam != null ? 'days to Matura' : 'set exam date'))));
+
+  /* ---- Today (study plan) ---- */
+  root.append(await todayCard({ config, subjects, prog, activity }));
 
   /* ---- Matura ---- */
   const matura = h('section', null, h('div', { class: 'row spread' },
@@ -108,6 +112,44 @@ export default async function home(root) {
           bar(pct, pct >= 1 ? 'good' : '')))));
   }
   root.append(sec);
+}
+
+export const PACE = {
+  start: { label: 'Getting started', cls: 'accent' },
+  'on-track': { label: 'On track', cls: 'good' },
+  'slightly-behind': { label: 'A bit behind', cls: 'warn' },
+  behind: { label: 'Behind', cls: 'warn' },
+  overdue: { label: 'Deadline passed', cls: 'warn' },
+  done: { label: 'All done 🎉', cls: 'good' },
+};
+
+async function todayCard(ctx) {
+  const plan = await computePlan(ctx);
+  if (!plan.ready) {
+    return h('section', null, h('a', { class: 'card link', href: '#/matura/setup' },
+      h('div', { class: 'row' }, h('div', { class: 'emoji' }, '🗓️'),
+        h('div', { class: 'grow' }, h('h3', null, 'Your study plan'),
+          h('div', { class: 'small muted' }, plan.reason === 'setup' ? 'Set up your Matura subjects and exam dates — Lumen then tells you exactly how much to do each day.' : 'Enter your exam dates — Lumen then tells you exactly how much to do each day.')),
+        h('span', { class: 'faint' }, '→'))));
+  }
+  const { today, pace } = plan;
+  const reached = today.done >= today.target;
+  const p = PACE[pace.status] || PACE['on-track'];
+  return h('section', null,
+    h('div', { class: 'row spread' }, h('div', { class: 'section-title', style: { margin: 0 } }, 'Today'), h('a', { class: 'small', href: '#/plan' }, 'Full plan →')),
+    h('div', { class: 'card hero stack', style: { marginTop: '.7rem' } },
+      h('div', { class: 'row spread' },
+        h('b', null, reached ? 'Today’s goal reached ✓' : `${fmtMin(Math.max(0, today.target - today.done))} to go today`),
+        h('span', { class: `chip ${p.cls}` }, p.label)),
+      bar(today.target ? today.done / today.target : 1, reached ? 'good' : ''),
+      h('div', { class: 'small muted' }, `${fmtMin(today.done)} of ${fmtMin(today.target)} · keeps you on course to finish ${plan.settings.bufferDays} days before your exam`),
+      today.tasks.length ? h('div', { class: 'stack', style: { marginTop: '.3rem' } }, today.tasks.map((t) => h('a', { class: 'row', href: t.href, style: { color: 'inherit', padding: '.55rem .7rem', borderRadius: '12px', background: 'var(--bg-2)', border: '1px solid var(--line)' } },
+        h('span', { style: { fontSize: '1.2rem' } }, t.subject.emoji),
+        h('div', { class: 'grow', style: { minWidth: 0 } },
+          h('div', { style: { fontWeight: 600 } }, t.label),
+          h('div', { class: 'small muted', style: { overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, `${t.subject.name} · ${t.sub}`)),
+        h('span', { class: 'small faint', style: { whiteSpace: 'nowrap' } }, `~${t.min}′`)))) : null,
+      reached && today.tasks.length ? h('div', { class: 'small faint' }, 'Anything more today is a bonus.') : null));
 }
 
 function greeting(stats) {
