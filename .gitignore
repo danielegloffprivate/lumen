@@ -1,0 +1,16 @@
+# Local / personal
+.claude/settings.local.json
+*.local.json
+.env
+.env.*
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc

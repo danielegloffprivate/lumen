@@ -1,0 +1,117 @@
+import { h, bar, empty, toast } from '../core/ui.js';
+import { getTopics, getStats, progressMap, getBlocks, blockPct, blockDone, saveTopic, getActivity, dayKey } from '../core/store.js';
+import { packToTopic } from '../core/schema.js';
+import { DEMO_PACK } from '../data/demo.js';
+import { DEMO_MATH_PACK } from '../data/demo-math.js';
+import { daysUntil } from '../data/matura.js';
+import { loadMatura, subjectState } from '../matura/model.js';
+import { render } from '../core/router.js';
+
+export async function loadDemo() {
+  const { topic, blocks } = packToTopic(DEMO_PACK);
+  await saveTopic(topic, blocks);
+  toast('Demo topic added', 'good');
+  return topic;
+}
+
+// Math demo: filed under Mathematik when the Matura is set up, otherwise under "Other topics".
+export async function loadMathDemo() {
+  const { topic, blocks } = packToTopic(DEMO_MATH_PACK);
+  const { config } = await loadMatura();
+  if (config.configured) topic.subjectId = 'mathematik';
+  else blocks.forEach((b) => { b.lernziele = []; });
+  await saveTopic(topic, blocks);
+  toast(config.configured ? 'Math demo added to Mathematik' : 'Math demo added', 'good');
+  return topic;
+}
+
+export default async function home(root) {
+  const [topics, stats, prog, activity, { config, subjects }] = await Promise.all([getTopics(), getStats(), progressMap(), getActivity(), loadMatura()]);
+  const todayMin = Math.round(activity.filter((a) => a.day === dayKey()).reduce((s, a) => s + a.ms, 0) / 60000);
+  const examDays = [config.dates?.part1, config.dates?.part2].map(daysUntil).filter((d) => d != null && d >= 0);
+  const nextExam = examDays.length ? Math.min(...examDays) : null;
+
+  root.append(h('div', { style: { marginBottom: '1.25rem' } }, h('h1', null, 'Lumen'), h('div', { class: 'muted small' }, greeting(stats))));
+  root.append(h('div', { class: 'stats fade-in' },
+    h('div', { class: 'stat' }, h('b', null, `${stats.streak}🔥`), h('span', null, 'day streak')),
+    h('div', { class: 'stat' }, h('b', null, `${todayMin}′`), h('span', null, 'studied today')),
+    h('a', { class: 'stat', href: '#/matura/setup', style: { color: 'inherit' } }, h('b', null, nextExam != null ? nextExam : '—'), h('span', null, nextExam != null ? 'days to Matura' : 'set exam date'))));
+
+  /* ---- Matura ---- */
+  const matura = h('section', null, h('div', { class: 'row spread' },
+    h('div', { class: 'section-title', style: { margin: 0 } }, 'Matura'),
+    h('a', { class: 'small', href: '#/matura/setup' }, config.configured ? 'Edit subjects' : '')));
+  if (!config.configured) {
+    matura.append(h('a', { class: 'card link hero', href: '#/matura/setup', style: { marginTop: '.7rem' } },
+      h('div', { class: 'row' }, h('div', { class: 'emoji' }, '🎓'),
+        h('div', { class: 'grow' }, h('h2', null, 'Set up your Matura'), h('div', { class: 'small muted' }, 'Pick your 12 subjects (Schwerpunkt-, Ergänzungsfach, languages). Lumen loads the official Lernziele for each.')),
+        h('span', { class: 'faint' }, '→'))));
+  } else {
+    const states = await Promise.all(subjects.map((s) => subjectState(s, prog).catch(() => null)));
+    const all = states.filter(Boolean);
+    const tot = all.reduce((s, x) => s + x.total, 0);
+    const cov = all.reduce((s, x) => s + x.covered, 0);
+    const mas = all.reduce((s, x) => s + x.mastered, 0);
+    matura.append(h('div', { class: 'card hero', style: { marginTop: '.7rem' } },
+      h('div', { class: 'row spread small' }, h('span', null, 'Lernziele covered by your material'), h('b', null, `${cov} / ${tot}`)),
+      h('div', { style: { margin: '.35rem 0 .7rem' } }, bar(tot ? cov / tot : 0)),
+      h('div', { class: 'row spread small' }, h('span', null, 'Lernziele mastered'), h('b', null, `${mas} / ${tot}`)),
+      h('div', { style: { marginTop: '.35rem' } }, bar(tot ? mas / tot : 0, 'good'))));
+    for (const part of [1, 2]) {
+      matura.append(h('div', { class: 'small faint', style: { margin: '1rem 0 .4rem' } }, `${part}. Teilprüfung`));
+      subjects.forEach((s, k) => {
+        if (s.part !== part) return;
+        const st = states[k];
+        matura.append(h('a', { class: 'card link', href: `#/subject/${s.slot}`, style: { padding: '.8rem 1rem' } },
+          h('div', { class: 'row' },
+            h('div', { class: 'emoji', style: { fontSize: '1.3rem' } }, s.emoji),
+            h('div', { class: 'grow', style: { minWidth: 0 } },
+              h('div', { class: 'row spread' }, h('b', { style: { overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, s.name),
+                st ? h('span', { class: `chip ${st.trialUnlocked ? 'good' : ''}` }, st.trialUnlocked ? 'Probeprüfung ✓' : `${st.covered}/${st.total}`) : h('span', { class: 'chip' }, '?')),
+              st ? h('div', { style: { marginTop: '.5rem', display: 'grid', gap: '3px' } }, bar(st.coveredPct), bar(st.masteredPct, 'good')) : null))));
+      });
+    }
+    matura.append(h('div', { class: 'row small faint', style: { marginTop: '.6rem', gap: '1rem' } },
+      h('span', null, h('span', { style: { color: 'var(--accent)' } }, '▬'), ' covered'),
+      h('span', null, h('span', { style: { color: 'var(--good)' } }, '▬'), ' mastered')));
+  }
+  root.append(matura);
+
+  /* ---- Quick play ---- */
+  if (topics.length) {
+    root.append(h('a', { class: 'card link fade-in', href: '#/quick', style: { marginTop: '1.5rem' } },
+      h('div', { class: 'row' },
+        h('div', { class: 'emoji' }, '⚡'),
+        h('div', { class: 'grow' }, h('h2', null, 'Quick play'), h('div', { class: 'muted small' }, '2 minutes. A random minigame from something you’re learning.')),
+        h('span', { class: 'faint' }, '→'))));
+  }
+
+  /* ---- Other topics (not linked to a Matura subject) ---- */
+  const others = topics.filter((t) => !t.subjectId);
+  const sec = h('section', null, h('div', { class: 'section-title' }, 'Other topics'));
+  if (!others.length) {
+    sec.append(empty('🧩', 'No other topics', 'Material for a Matura subject goes into that subject. Anything else — a documentary, a book — can live here.',
+      h('a', { class: 'btn', href: '#/add' }, '＋ Add material'),
+      h('button', { class: 'btn ghost', onclick: async () => { await loadDemo(); render(); } }, 'Try a demo topic'),
+      h('button', { class: 'btn ghost', onclick: async () => { await loadMathDemo(); render(); } }, 'Try the math demo')));
+  }
+  for (const t of others) {
+    const blocks = await getBlocks(t.id);
+    const pct = blocks.length ? blocks.reduce((s, b) => s + blockPct(prog.get(b.id) || { storyStep: 0 }, b), 0) / blocks.length : 0;
+    const complete = blocks.filter((b) => blockDone(prog.get(b.id), b)).length;
+    sec.append(h('a', { class: 'card link fade-in', href: `#/topic/${t.id}` },
+      h('div', { class: 'row', style: { alignItems: 'flex-start' } },
+        h('div', { class: 'emoji' }, t.emoji),
+        h('div', { class: 'grow' },
+          h('h3', null, t.title),
+          h('div', { class: 'small muted', style: { margin: '.2rem 0 .7rem' } }, `${blocks.length} blocks · ${complete} complete`),
+          bar(pct, pct >= 1 ? 'good' : '')))));
+  }
+  root.append(sec);
+}
+
+function greeting(stats) {
+  const hr = new Date().getHours();
+  const part = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
+  return stats.playedToday ? `${part}. Streak safe for today ✓` : `${part}. One small block keeps the streak alive.`;
+}

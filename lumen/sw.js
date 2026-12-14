@@ -1,0 +1,158 @@
+// Offline support + updates.
+//
+// Every deploy gets its own VERSION (stamped by tools/stamp_sw.py in the GitHub workflow), so the
+// browser sees a changed sw.js, installs the new version in the background, and the app shows
+// "New version available". Tapping Update activates it and reloads — no half-old, half-new state.
+// Topics and progress live in IndexedDB and are never touched by updates.
+//
+// The file list between <files> and </files> is generated: run `python tools/stamp_sw.py lumen`
+// after adding or removing files (the deploy workflow does it automatically).
+
+const VERSION = 'lumen-dev'; // <build>
+const DEV = VERSION.endsWith('-dev');
+
+const SHELL = [
+  // <files>
+  './',
+  './css/app.css',
+  './icons/icon.svg',
+  './index.html',
+  './js/ai/claude.js',
+  './js/ai/pipeline.js',
+  './js/ai/prompts.js',
+  './js/app.js',
+  './js/core/db.js',
+  './js/core/registry.js',
+  './js/core/router.js',
+  './js/core/schema.js',
+  './js/core/store.js',
+  './js/core/ui.js',
+  './js/core/update.js',
+  './js/data/demo-math.js',
+  './js/data/demo.js',
+  './js/data/lernziele/bg-sf.json',
+  './js/data/lernziele/bg.json',
+  './js/data/lernziele/biologie.json',
+  './js/data/lernziele/chemie.json',
+  './js/data/lernziele/deutsch.json',
+  './js/data/lernziele/ef-am.json',
+  './js/data/lernziele/ef-biologie.json',
+  './js/data/lernziele/ef-chemie.json',
+  './js/data/lernziele/ef-geographie.json',
+  './js/data/lernziele/ef-geschichte.json',
+  './js/data/lernziele/ef-philosophie.json',
+  './js/data/lernziele/ef-physik.json',
+  './js/data/lernziele/ef-pp.json',
+  './js/data/lernziele/ef-wr.json',
+  './js/data/lernziele/geographie.json',
+  './js/data/lernziele/geschichte.json',
+  './js/data/lernziele/griechisch.json',
+  './js/data/lernziele/latein.json',
+  './js/data/lernziele/mathematik.json',
+  './js/data/lernziele/musik-sf.json',
+  './js/data/lernziele/musik.json',
+  './js/data/lernziele/physik.json',
+  './js/data/lernziele/sf-bio-chemie.json',
+  './js/data/lernziele/sf-physik-am.json',
+  './js/data/lernziele/sf-ppp.json',
+  './js/data/lernziele/sf-wr.json',
+  './js/data/lernziele/zweitsprache.json',
+  './js/data/matura.js',
+  './js/games/cloze.js',
+  './js/games/drill.js',
+  './js/games/flashcards.js',
+  './js/games/index.js',
+  './js/games/match.js',
+  './js/games/order.js',
+  './js/games/quiz.js',
+  './js/games/truefalse.js',
+  './js/games/worked.js',
+  './js/math/ai.js',
+  './js/math/expr.js',
+  './js/math/input.js',
+  './js/math/photo.js',
+  './js/math/render.js',
+  './js/math/templates.js',
+  './js/matura/ai.js',
+  './js/matura/model.js',
+  './js/sources/index.js',
+  './js/views/add.js',
+  './js/views/block.js',
+  './js/views/common.js',
+  './js/views/exam.js',
+  './js/views/home.js',
+  './js/views/matura-setup.js',
+  './js/views/play.js',
+  './js/views/quick.js',
+  './js/views/settings.js',
+  './js/views/stats.js',
+  './js/views/story.js',
+  './js/views/subject.js',
+  './js/views/topic.js',
+  './js/views/trial.js',
+  './manifest.webmanifest',
+  './vendor/katex/LICENSE',
+  './vendor/katex/fonts/KaTeX_AMS-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Caligraphic-Bold.woff2',
+  './vendor/katex/fonts/KaTeX_Caligraphic-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Fraktur-Bold.woff2',
+  './vendor/katex/fonts/KaTeX_Fraktur-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Main-Bold.woff2',
+  './vendor/katex/fonts/KaTeX_Main-BoldItalic.woff2',
+  './vendor/katex/fonts/KaTeX_Main-Italic.woff2',
+  './vendor/katex/fonts/KaTeX_Main-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Math-BoldItalic.woff2',
+  './vendor/katex/fonts/KaTeX_Math-Italic.woff2',
+  './vendor/katex/fonts/KaTeX_SansSerif-Bold.woff2',
+  './vendor/katex/fonts/KaTeX_SansSerif-Italic.woff2',
+  './vendor/katex/fonts/KaTeX_SansSerif-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Script-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Size1-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Size2-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Size3-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Size4-Regular.woff2',
+  './vendor/katex/fonts/KaTeX_Typewriter-Regular.woff2',
+  './vendor/katex/katex.min.css',
+  './vendor/katex/katex.mjs',
+  // </files>
+];
+
+self.addEventListener('install', (e) => {
+  // cache: 'reload' bypasses the HTTP cache, so a new version never picks up old files.
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' })))));
+  // No skipWaiting here: the new version waits until the user taps "Update" (see js/core/update.js).
+});
+
+self.addEventListener('message', (e) => {
+  if (e.data === 'skipWaiting') self.skipWaiting();
+  if (e.data === 'version') e.ports[0]?.postMessage(VERSION);
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys()
+    .then((keys) => Promise.all(keys.filter((k) => k.startsWith('lumen-') && k !== VERSION).map((k) => caches.delete(k))))
+    .then(() => self.clients.claim()));
+});
+
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.hostname === 'api.anthropic.com') return; // never cache API traffic
+  const sameOrigin = url.origin === self.location.origin;
+  if (!sameOrigin && url.hostname !== 'esm.sh') return;
+
+  e.respondWith(caches.open(VERSION).then(async (cache) => {
+    const key = req.mode === 'navigate' ? './index.html' : req;
+    const cached = await cache.match(key, { ignoreSearch: sameOrigin });
+    const network = () => fetch(req).then((res) => {
+      if (res.ok && req.mode !== 'navigate') cache.put(req, res.clone());
+      return res;
+    });
+    // Released versions: app files are fixed per VERSION, so cache-first is correct and instant.
+    // Dev (local preview) and the SDK from esm.sh: serve cache, refresh in the background.
+    if (cached && sameOrigin && !DEV) return cached;
+    if (cached) { e.waitUntil(network().catch(() => {})); return cached; }
+    return network().catch(() => (req.mode === 'navigate' ? cache.match('./index.html') : Response.error()));
+  }));
+});

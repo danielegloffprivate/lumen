@@ -1,0 +1,41 @@
+// Hash router: works from file servers, GitHub Pages, and offline.
+import { h } from './ui.js';
+
+const routes = [];
+let cleanup = null;
+
+export function route(pattern, handler, { immersive = false } = {}) {
+  const keys = [];
+  const re = new RegExp('^' + pattern.replace(/:(\w+)/g, (_, k) => { keys.push(k); return '([^/?]+)'; }) + '(?:\\?.*)?$');
+  routes.push({ re, keys, handler, immersive });
+}
+
+export const go = (path) => { location.hash = path; };
+export const query = () => new URLSearchParams(location.hash.split('?')[1] || '');
+
+export async function render() {
+  const path = location.hash.slice(1) || '/';
+  const root = document.getElementById('app');
+  for (const r of routes) {
+    const m = path.match(r.re);
+    if (!m) continue;
+    const params = Object.fromEntries(r.keys.map((k, i) => [k, decodeURIComponent(m[i + 1])]));
+    if (typeof cleanup === 'function') { try { cleanup(); } catch { /* ignore */ } }
+    cleanup = null;
+    root.replaceChildren();
+    document.body.classList.toggle('immersive', r.immersive);
+    window.scrollTo(0, 0);
+    try {
+      cleanup = await r.handler(root, params);
+    } catch (e) {
+      console.error(e);
+      root.replaceChildren(h('div', { class: 'card' }, h('h2', null, 'Something went wrong'), h('p', { class: 'muted' }, e.message), h('a', { class: 'btn', href: '#/' }, 'Back to library')));
+    }
+    const base = '/' + (path.split('/')[1] || '').split('?')[0];
+    document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === base));
+    return;
+  }
+  go('/');
+}
+
+window.addEventListener('hashchange', render);

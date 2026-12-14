@@ -1,0 +1,143 @@
+{
+  "id": "ef-am",
+  "title": "Ergänzungsfach Anwendungen der Mathematik",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 8.7, S. 122–123 (Voraussetzung: Mathematik erweitertes Niveau)",
+  "exam": {
+    "written": "",
+    "oral": "15 Min., gleich lange Vorbereitungszeit; Prüfung bezieht sich auf mindestens eines der zwei bei der Anmeldung gewählten Kapitel (von drei); Hilfsmittel erlaubt"
+  },
+  "lernziele": [
+    {
+      "id": "ef-am-01",
+      "area": "Differentialgleichungen",
+      "text": "Erklären, was eine Lösung einer Differentialgleichung und was eine Anfangsbedingung ist",
+      "ext": false
+    },
+    {
+      "id": "ef-am-02",
+      "area": "Differentialgleichungen",
+      "text": "In konkreten Fällen bestätigen, dass eine gegebene Funktion eine Lösung einer Differentialgleichung ist",
+      "ext": false
+    },
+    {
+      "id": "ef-am-03",
+      "area": "Differentialgleichungen",
+      "text": "Lineare Differentialgleichungen erster Ordnung (auch mit nicht konstanten Koeffizienten) in einem Intervall lösen",
+      "ext": false
+    },
+    {
+      "id": "ef-am-04",
+      "area": "Differentialgleichungen",
+      "text": "Für eine Differentialgleichung erster Ordnung mit der Euler'schen Methode eine Näherungslösung finden und das Vorgehen begründen",
+      "ext": false
+    },
+    {
+      "id": "ef-am-05",
+      "area": "Differentialgleichungen",
+      "text": "Für einfache Situationen mit Differentialgleichungen ein mathematisches Modell entwickeln und begründen",
+      "ext": false
+    },
+    {
+      "id": "ef-am-06",
+      "area": "Differentialgleichungen",
+      "text": "Das Richtungsfeld einer Differentialgleichung erster Ordnung aufstellen, erklären wann ein Graph Lösung ist und die Euler-Methode geometrisch interpretieren",
+      "ext": false
+    },
+    {
+      "id": "ef-am-07",
+      "area": "Differentialgleichungen",
+      "text": "Die bei einer Modellberechnung auftretenden Resultate interpretieren",
+      "ext": false
+    },
+    {
+      "id": "ef-am-08",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Die Begriffe Population und Auswahl nach Zufallsprinzip definieren und die Vorteile einer Zufallsauswahl aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "ef-am-09",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Box Plot und Histogramm erklären sowie Mittelwert, Standardabweichung, Median und Quartile berechnen und erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-am-10",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Bei gepaarten Daten das Streudiagramm interpretieren und den Korrelationskoeffizienten berechnen",
+      "ext": false
+    },
+    {
+      "id": "ef-am-11",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Die Methode der kleinsten Quadrate am Beispiel linearer Regression anwenden und begründen",
+      "ext": false
+    },
+    {
+      "id": "ef-am-12",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Das Vertrauensintervall für den Erfolgsparameter der Binomialverteilung mit Rechner oder Normalapproximation berechnen",
+      "ext": false
+    },
+    {
+      "id": "ef-am-13",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Einfache und zusammengesetzte Zinserträge und Zinssätze berechnen (jährlich, monatlich, täglich, momentan)",
+      "ext": false
+    },
+    {
+      "id": "ef-am-14",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Einfache Pläne für Kapitalisierung und Schuldenrückzahlung aufstellen",
+      "ext": false
+    },
+    {
+      "id": "ef-am-15",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Einmaleinlagen bei Lebens- und Todesfallversicherungen (bis 5 Jahre) mit Zinssatz und Sterblichkeitstabelle berechnen und erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-am-16",
+      "area": "Statistik und Finanzmathematik",
+      "text": "Die Schwankung eines Aktienkurses statistisch untersuchen (tägliche Schwankung, Mittelwerte, Varianz, Standardabweichung)",
+      "ext": false
+    },
+    {
+      "id": "ef-am-17",
+      "area": "Algorithmen",
+      "text": "Das Horner-Schema zur Berechnung eines Polynoms oder seiner Ableitung und zur Faktorisierung anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-am-18",
+      "area": "Algorithmen",
+      "text": "Bisektionsmethode und Newton-Methode zur Lösung nichtlinearer Gleichungen anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-am-19",
+      "area": "Algorithmen",
+      "text": "Den euklidischen Algorithmus zur Bestimmung des grössten gemeinsamen Teilers anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-am-20",
+      "area": "Algorithmen",
+      "text": "Den Greedy-Algorithmus von Fibonacci-Sylvester für Stammbruchsummen und Zuteilungsprobleme anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-am-21",
+      "area": "Algorithmen",
+      "text": "Die Gauss-Methode und die Elimination durch Linearkombination bei linearen Gleichungssystemen beschreiben und anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-am-22",
+      "area": "Algorithmen",
+      "text": "Lineare Optimierungsprobleme graphisch und mit dem Simplex-Verfahren lösen",
+      "ext": false
+    }
+  ]
+}

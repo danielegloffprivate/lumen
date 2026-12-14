@@ -1,0 +1,42 @@
+{
+  "id": "zweitsprache",
+  "title": "Zweitsprache (Französisch, Italienisch, Englisch, Spanisch, Russisch)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 2.4, S. 13–16",
+  "exam": {
+    "written": "3 Std., Texterklärung zu einem Text von ca. 700–800 Wörtern; normal: Antworten mind. 330 Wörter, erweitert: zusätzliche Fragen, mind. 430 Wörter; keine Wörterbücher",
+    "oral": "15 Min. (plus gleich lange Vorbereitung): Ausschnitt aus einem gewählten Werk, Zusammenfassung, Einordnung, Fragen; optional Gespräch zu einem vorgegebenen Thema"
+  },
+  "lernziele": [
+    { "id": "zweitsprache-01", "area": "Textverständnis", "text": "Inhalt konkreter und abstrakter Themen in verschiedenen Textsorten, besonders in literarischen Texten, im Wesentlichen verstehen", "ext": false },
+    { "id": "zweitsprache-02", "area": "Textverständnis", "text": "Einen Text in der Zielsprache analysieren und seine Kernideen erkennen", "ext": false },
+    { "id": "zweitsprache-03", "area": "Textverständnis", "text": "Diskussionsbeiträge verschiedener Gesprächsteilnehmer auch zu komplexeren Themen im Wesentlichen verstehen", "ext": false },
+    { "id": "zweitsprache-04", "area": "Texterklärung (schriftlich)", "text": "Fragen zu einem Text von 700–800 Wörtern in der Zielsprache beantworten, ohne Formulierungen wörtlich zu übernehmen", "ext": false },
+    { "id": "zweitsprache-05", "area": "Texterklärung (schriftlich)", "text": "Morphosyntaktische und lexikalische Kenntnisse in der Zielsprache anhand eines Prüfungstextes nachweisen", "ext": false },
+    { "id": "zweitsprache-06", "area": "Texterklärung (schriftlich)", "text": "Einen Text in der Zielsprache interpretieren und sich dabei auf Textelemente beziehen", "ext": false },
+    { "id": "zweitsprache-07", "area": "Texterklärung (schriftlich)", "text": "Sich zur Thematik des Ausgangstexts in der Zielsprache frei schriftlich ausdrücken (Antworten mind. 330 Wörter)", "ext": false },
+    { "id": "zweitsprache-08", "area": "Texterklärung (schriftlich)", "text": "Zusätzliche, für das erweiterte Niveau spezifische Fragen zum Text beantworten und insgesamt mind. 430 Wörter schreiben", "ext": true },
+    { "id": "zweitsprache-09", "area": "Texterklärung (schriftlich)", "text": "Sich auf erweitertem Niveau sprachlich besonders differenziert und korrekt ausdrücken (höhere Ansprüche an den Ausdruck)", "ext": true },
+    { "id": "zweitsprache-10", "area": "Sprachkompetenz", "text": "Den Grundwortschatz der Zielsprache beherrschen und angemessen verwenden", "ext": false },
+    { "id": "zweitsprache-11", "area": "Sprachkompetenz", "text": "Grundlegende morphologische und syntaktische Regeln der Zielsprache kennen und anwenden (Formenbildung, Satzbau)", "ext": false },
+    { "id": "zweitsprache-12", "area": "Sprachkompetenz", "text": "Sich mündlich und schriftlich in der Zielsprache klar, differenziert und korrekt ausdrücken", "ext": false },
+    { "id": "zweitsprache-13", "area": "Sprachkompetenz", "text": "Begründete Meinungen in der Zielsprache vorbringen und den eigenen Standpunkt argumentativ darlegen", "ext": false },
+    { "id": "zweitsprache-14", "area": "Sprachkompetenz", "text": "Spontan und flüssig an einem Gespräch in der Standardsprache mit Muttersprachlern teilnehmen", "ext": false },
+    { "id": "zweitsprache-15", "area": "Sprachkompetenz", "text": "Mit korrekter Aussprache und gutem Sprachfluss sprechen und Wortschatz sowie sprachliche Strukturen differenziert einsetzen", "ext": false },
+    { "id": "zweitsprache-16", "area": "Kultur und Vergleich", "text": "Literarische, kulturelle, geschichtliche und sozioökonomische Kenntnisse zum Verständnis der Denkweise der Zielsprache darlegen", "ext": false },
+    { "id": "zweitsprache-17", "area": "Kultur und Vergleich", "text": "Unterschiede und Entsprechungen zwischen Ziel- und Erstsprache sowie der eigenen sprachlichen und kulturellen Identität feststellen und beurteilen", "ext": false },
+    { "id": "zweitsprache-18", "area": "Literaturprogramm", "text": "Mindestens 3 bedeutende literarische Werke von 3 verschiedenen Autorinnen/Autoren lesen, aus mind. 2 Epochen und 2 Gattungen", "ext": false },
+    { "id": "zweitsprache-19", "area": "Literaturprogramm", "text": "Auf normalem Niveau einen Gesamtumfang von mind. 400 Seiten (Romane, Essays, Theater) erreichen; Ausnahmen bei Gedichtsammlung oder älterer Literatur", "ext": false },
+    { "id": "zweitsprache-20", "area": "Literaturprogramm", "text": "Mindestens 4 bedeutende Werke von 4 verschiedenen Autorinnen/Autoren vertieft kennen (mind. 2 Epochen und 2 Gattungen)", "ext": true },
+    { "id": "zweitsprache-21", "area": "Literaturprogramm", "text": "Auf erweitertem Niveau einen Gesamtumfang von mind. 500 Seiten (Romane, Essays, Theater) erreichen; Ausnahmen bei Gedichtsammlung oder älterer Literatur", "ext": true },
+    { "id": "zweitsprache-22", "area": "Literaturprogramm", "text": "Die Werke aus der gültigen Literaturliste wählen und Autor, Titel, Gattung und Epoche angeben können", "ext": false },
+    { "id": "zweitsprache-23", "area": "Literaturprogramm", "text": "Beziehungen zwischen Werk, Autor/Autorin und seiner/ihrer Zeit herstellen", "ext": false },
+    { "id": "zweitsprache-24", "area": "Literaturprogramm", "text": "Handlung, Charaktere (Figurenpsychologie), Themen und Motive der gewählten Werke beschreiben", "ext": false },
+    { "id": "zweitsprache-25", "area": "Literaturprogramm", "text": "Den geschichtlichen Hintergrund und die Stilmittel der gewählten Werke erläutern", "ext": false },
+    { "id": "zweitsprache-26", "area": "Mündliche Prüfung", "text": "Kurzen Textausschnitt vorlesen und die Kernideen des Ausschnitts zusammenfassen", "ext": false },
+    { "id": "zweitsprache-27", "area": "Mündliche Prüfung", "text": "Den Zusammenhang zwischen Ausschnitt und Gesamtwerk sowie literarischer Strömung herstellen", "ext": false },
+    { "id": "zweitsprache-28", "area": "Mündliche Prüfung", "text": "Fragen zu inhaltlichen und historischen Aspekten des Werks beantworten", "ext": false },
+    { "id": "zweitsprache-29", "area": "Mündliche Prüfung", "text": "Inhaltliche, stilistische und historische Aspekte des Textes erläutern und das Werk in Strömung und Epoche einordnen", "ext": true },
+    { "id": "zweitsprache-30", "area": "Mündliche Prüfung", "text": "Im Gespräch über ein vorgegebenes Thema (Frage, Foto, Zeichnung, Titel) auf Unvorhergesehenes reagieren", "ext": false },
+    { "id": "zweitsprache-31", "area": "Mündliche Prüfung", "text": "Sich im Gespräch aktiv beteiligen, beschreiben und argumentieren", "ext": true }
+  ]
+}

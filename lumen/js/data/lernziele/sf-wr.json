@@ -1,0 +1,551 @@
+{
+  "id": "sf-wr",
+  "title": "Wirtschaft und Recht (Schwerpunktfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 7.3, S. 92–98",
+  "exam": {
+    "written": "3 Std., basiert auf den Kapiteln Unternehmung, Finanz-/Anlageinstrumente, Rechnungswesen und Recht; OR, ZGB und Taschenrechner erlaubt (ohne Notizen)",
+    "oral": "15 Min. (gleich lange Vorbereitung), basiert auf den Kapiteln Arbeit und Beschäftigung, Markt und Wettbewerb, Das Geld und Staatswirtschaft; Fragen auch zu vorgelegten Dokumenten, keine Hilfsmittel"
+  },
+  "lernziele": [
+    {
+      "id": "sf-wr-01",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Arbeit als Produktionsfaktor umschreiben (mündliche Prüfung)",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-02",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Arbeitsproduktivität und Arbeitsentgelt erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-03",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Entwicklung der Arbeitsteilung und ihre sozialen und wirtschaftlichen Folgen umreissen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-04",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Zusammenhang zwischen Wirtschaftsstruktur, Wirtschaftswachstum und Beschäftigung darstellen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-05",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Den Einfluss der Konjunktur auf den Arbeitsmarkt beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-06",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Verschiedene Arbeitszeitmodelle als Möglichkeiten der Flexibilisierung der Arbeit umschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-07",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Strukturell und konjunkturell bedingte Arbeitslosigkeit unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-08",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Grundlagen der Konjunkturtheorie und -politik beschreiben und mit dem Thema Arbeit und Beschäftigung verknüpfen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-09",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Geld- und finanzpolitische Massnahmen zur Bekämpfung der Arbeitslosigkeit beurteilen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-10",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Die Struktur des Arbeitsrechts beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-11",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Nominal- und Realeinkommen unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-12",
+      "area": "Arbeit und Beschäftigung",
+      "text": "Einzel- und Gesamtarbeitsvertrag erläutern und die Akteure (Arbeitgeberverbände, Gewerkschaften) darlegen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-13",
+      "area": "Markt und Wettbewerb",
+      "text": "Funktionieren der Marktformen erläutern sowie Annahmen, Vor- und Nachteile aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-14",
+      "area": "Markt und Wettbewerb",
+      "text": "Das wirtschaftliche Optimum eines Anbieters im vollkommenen Wettbewerb und des Angebotsmonopolisten bestimmen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-15",
+      "area": "Markt und Wettbewerb",
+      "text": "Die Rolle des Wettbewerbs in der Marktwirtschaft kurz- und langfristig beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-16",
+      "area": "Markt und Wettbewerb",
+      "text": "Den Begriff des Wettbewerbs in der liberalen Wirtschaft umschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-17",
+      "area": "Markt und Wettbewerb",
+      "text": "Auswirkungen der Globalisierung des Wettbewerbs für Unternehmen, Konsumenten und Staat darstellen und beurteilen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-18",
+      "area": "Markt und Wettbewerb",
+      "text": "Ziele internationaler Wirtschaftsorganisationen (OECD, WTO) und Zusammenschlüsse (EFTA, EU) beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-19",
+      "area": "Markt und Wettbewerb",
+      "text": "Formen von Marktversagen und Auswirkungen staatlicher Eingriffe in die Preisbildung (auch ökologisch) darstellen und analysieren",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-20",
+      "area": "Markt und Wettbewerb",
+      "text": "Wettbewerbspolitische Regelungen der Schweiz (Verfassung, Kartellgesetz, Binnenmarktgesetz, Preisüberwachung) umschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-21",
+      "area": "Markt und Wettbewerb",
+      "text": "Funktion und Wirkung der Konsumentenorganisationen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-22",
+      "area": "Markt und Wettbewerb",
+      "text": "Den Begriff der Produktivität aus mikro- und makroökonomischer Sicht erläutern",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-23",
+      "area": "Markt und Wettbewerb",
+      "text": "Das einfache Wirtschaftskreislaufmodell inklusive BIP-Begriff und -Zusammensetzung erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-24",
+      "area": "Markt und Wettbewerb",
+      "text": "Planwirtschaft, liberale und soziale Marktwirtschaft beschreiben und vergleichen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-25",
+      "area": "Das Geld",
+      "text": "Entstehung, Formen und Funktionen des Geldes beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-26",
+      "area": "Das Geld",
+      "text": "Ursachen und Folgen von Inflation, Deflation und Stagflation sowie deren Messung (Landesindex der Konsumentenpreise) erläutern und beurteilen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-27",
+      "area": "Das Geld",
+      "text": "Rolle, Organisation und Funktionieren von Kapital- und Devisenmarkt umschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-28",
+      "area": "Das Geld",
+      "text": "Fixe und flexible Wechselkurssysteme unterscheiden und Vor- und Nachteile aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-29",
+      "area": "Das Geld",
+      "text": "Aufgaben einer Zentralbank und insbesondere der Schweizerischen Nationalbank (SNB) umschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-30",
+      "area": "Das Geld",
+      "text": "Das geldpolitische Instrumentarium der SNB darlegen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-31",
+      "area": "Das Geld",
+      "text": "Die Geldmengen (Monetäre Basis, M1, M2, M3) unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-32",
+      "area": "Das Geld",
+      "text": "Die Quantitätstheorie des Geldes und ihre Interpretation durch die Monetaristen darstellen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-33",
+      "area": "Das Geld",
+      "text": "Die aktuelle Geldpolitik der SNB beschreiben und beurteilen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-34",
+      "area": "Das Geld",
+      "text": "Die Rolle des Internationalen Währungsfonds beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-35",
+      "area": "Die Unternehmung",
+      "text": "Den sozioökonomischen Stellenwert von Unternehmungen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-36",
+      "area": "Die Unternehmung",
+      "text": "Anspruchsgruppen der Unternehmung an Beispielen aufzeigen und daraus entstehende Zielkonflikte ermitteln",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-37",
+      "area": "Die Unternehmung",
+      "text": "Struktur von Leitbild, Grundstrategie und Unternehmungskonzept charakterisieren",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-38",
+      "area": "Die Unternehmung",
+      "text": "Rechtsformen (einfache Gesellschaft, Kollektiv-, Kommandit-, Aktiengesellschaft, GmbH, Genossenschaft) anhand der Wahlkriterien vergleichen, z. B. Haftung, Organe, Kapital, Rechtspersönlichkeit",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-39",
+      "area": "Die Unternehmung",
+      "text": "Möglichkeiten der Unternehmensfinanzierung und Grundregeln für das strukturelle und finanzielle Gleichgewicht beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-40",
+      "area": "Die Unternehmung",
+      "text": "Dynamische und statische Investitionsrechnungsverfahren vergleichen und an einfachen Beispielen anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-41",
+      "area": "Die Unternehmung",
+      "text": "Unternehmungen mittels Bilanz- und Erfolgsanalysen bewerten und beurteilen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-42",
+      "area": "Die Unternehmung",
+      "text": "Gründe und Auswirkungen eines Börsengangs beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-43",
+      "area": "Die Unternehmung",
+      "text": "Sozioökonomische Ursachen und Folgen von Unternehmungszusammenschlüssen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-44",
+      "area": "Die Unternehmung",
+      "text": "Marketingbegriffe (Marketingpolitik und -ziele, Marktforschung, Produkt, Preis, Promotion, Distribution) charakterisieren und anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-45",
+      "area": "Finanz- und Anlageinstrumente, Börsen und Finanzmärkte",
+      "text": "Aktien und Obligationen als Wertpapiere sowie Verpflichtungen von Emittent und Zeichner beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-46",
+      "area": "Finanz- und Anlageinstrumente, Börsen und Finanzmärkte",
+      "text": "Die Bedeutung von Aktien und Obligationen als Anlage- und Finanzierungsinstrumente beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-47",
+      "area": "Finanz- und Anlageinstrumente, Börsen und Finanzmärkte",
+      "text": "Aktien- und Obligationenrenditen berechnen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-48",
+      "area": "Finanz- und Anlageinstrumente, Börsen und Finanzmärkte",
+      "text": "Kursbestimmende Faktoren auf den Finanzmärkten beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-49",
+      "area": "Finanz- und Anlageinstrumente, Börsen und Finanzmärkte",
+      "text": "Anlagefonds und Derivate (v. a. Optionen) mit Risiken und Gewinnchancen umschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-50",
+      "area": "Finanz- und Anlageinstrumente, Börsen und Finanzmärkte",
+      "text": "Das Funktionieren der Finanzmärkte und ihre wichtigsten Akteure beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-51",
+      "area": "Finanz- und Anlageinstrumente, Börsen und Finanzmärkte",
+      "text": "Aktuelle Entwicklungen im nationalen und internationalen Finanzwesen analysieren",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-52",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Budgetpolitik des Staates erläutern: Steuersystem, Einnahmen und Ausgaben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-53",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Staatsaufgaben in einer sozialen Marktwirtschaft beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-54",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Rolle des Staates in Raumplanung, Wirtschaft, Bildung und Entwicklung darlegen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-55",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Bedeutung des Staates als Arbeitgeber beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-56",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die schweizerische Landwirtschaftspolitik aus mikro- und makroökonomischer Sicht beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-57",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Vor- und Nachteile der Privatisierung von Staatsunternehmen abwägen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-58",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Entwicklung der Staatsaufgaben und ihre Folgen für die öffentlichen Haushalte beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-59",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Das Spannungsfeld zwischen Ökonomie und Ökologie beschreiben und staatliche Massnahmen vorschlagen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-60",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die schweizerische Umwelt- und Energiepolitik beschreiben und Folgen für Konsumenten und Produzenten bewerten",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-61",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Ein erweitertes Kreislaufmodell entwickeln und die Beziehungen zwischen den Akteuren erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-62",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Makroökonomische Aggregate (Konsum, Ersparnisse, Investitionen) und ihre Beziehungen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-63",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Keynesianische, monetaristische und angebotsorientierte Wirtschaftspolitik erläutern und die aktuelle Wirtschaftspolitik charakterisieren",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-64",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Zahlungsbilanz der Schweiz erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-65",
+      "area": "Rechnungswesen",
+      "text": "Das System der doppelten Buchhaltung anwenden und ein Journal führen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-66",
+      "area": "Rechnungswesen",
+      "text": "Eine Bilanz und Erfolgsrechnung bereinigen, gliedern, interpretieren und Zusammenhänge beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-67",
+      "area": "Rechnungswesen",
+      "text": "Finanzwirtschaftliche Probleme anhand von Liquidität, Rentabilität und Sicherheit einschätzen (Bilanzanalyse)",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-68",
+      "area": "Rechnungswesen",
+      "text": "Abschreibungen (direkt, indirekt, linear, degressiv) verbuchen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-69",
+      "area": "Rechnungswesen",
+      "text": "Zweifelhafte Debitoren (Delkredere), transitorische Aktiven und Passiven, Rückstellungen und stille Reserven im Abschluss behandeln",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-70",
+      "area": "Rechnungswesen",
+      "text": "Geschäftsvorfälle über betrieblichen und ausserbetrieblichen Erfolg sowie Erfolgsbegriffe erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-71",
+      "area": "Rechnungswesen",
+      "text": "Gesetzliche Buchführungsvorschriften auslegen und anwenden: Gründung, Erfolgsverteilung bei Personengesellschaften und Aktiengesellschaft",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-72",
+      "area": "Rechnungswesen",
+      "text": "Kostenarten unterscheiden und zuteilen, BAB mit Kostenstellen- und Kostenträgerrechnung erstellen und interpretieren (Vollkostenrechnung)",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-73",
+      "area": "Rechnungswesen",
+      "text": "Kalkulationen mit fixen und variablen Kosten durchführen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-74",
+      "area": "Rechnungswesen",
+      "text": "Mehrstufige Erfolgsrechnungen aufstellen und auswerten",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-75",
+      "area": "Recht",
+      "text": "Grundzüge des Rechts erläutern: Rechtsquellen, Hierarchie des geschriebenen Rechts, Rechtsgebiete",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-76",
+      "area": "Recht",
+      "text": "Die systematische Falllösungstechnik (Syllogismus) anwenden; Rechtssätze in Tatbestand und Rechtsfolge gliedern und Subsumtion anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-77",
+      "area": "Recht",
+      "text": "Organisation und Verfahren der schweizerischen Rechtspflege in groben Zügen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-78",
+      "area": "Recht",
+      "text": "Mit dem ZGB einfache Fälle zur Rechtspersönlichkeit (Rechts- und Handlungsfähigkeit) methodisch korrekt lösen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-79",
+      "area": "Recht",
+      "text": "Einfache Fälle zum Eherecht, insbesondere Güterstände, lösen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-80",
+      "area": "Recht",
+      "text": "Einfache Fälle zum Erbrecht (u. a. Pflichtteile) lösen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-81",
+      "area": "Recht",
+      "text": "OR Allgemeiner Teil: Vertragsabschluss (Antrag und Annahme) an Fällen anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-82",
+      "area": "Recht",
+      "text": "OR Allgemeiner Teil: Formvorschriften, Irrtum und Nichtigkeit an Fällen anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-83",
+      "area": "Recht",
+      "text": "OR Allgemeiner Teil: Erfüllung, Nicht- und Schlechterfüllung, Erlöschen der Obligationen und Verjährung an Fällen anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-84",
+      "area": "Recht",
+      "text": "Ausservertragliche Haftung (Verschuldens- und Kausalhaftung, ungerechtfertigte Bereicherung) an Fällen anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-85",
+      "area": "Recht",
+      "text": "OR Besonderer Teil: Fälle zum Kaufvertrag lösen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-86",
+      "area": "Recht",
+      "text": "OR Besonderer Teil: Fälle zum Einzelarbeitsvertrag lösen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-87",
+      "area": "Recht",
+      "text": "Das Wesen des Gesamtarbeitsvertrags und die beteiligten Akteure darlegen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-88",
+      "area": "Recht",
+      "text": "OR Besonderer Teil: Fälle zum Mietvertrag lösen",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-89",
+      "area": "Recht",
+      "text": "Die Bundesverfassung als Grundlage der schweizerischen Rechtsordnung beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-wr-90",
+      "area": "Recht",
+      "text": "Grundzüge des Strafgesetzbuches (StGB) darstellen",
+      "ext": false
+    }
+  ]
+}

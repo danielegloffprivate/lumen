@@ -1,0 +1,35 @@
+{
+  "id": "griechisch",
+  "title": "Griechisch",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 2.5, S. 17–20",
+  "exam": {
+    "written": "3 Std., Übersetzung eines Prosatexts ins Deutsche (normal ca. 180, erweitert ca. 200 Wörter; erweitert zusätzlich Interpretationsfragen); Wörterbuch eigener Wahl erlaubt",
+    "oral": "15 Min. (plus gleich lange Vorbereitung): Ausschnitt aus gewähltem Text, Lesen, Übersetzen, Situieren, Erklären; erweitert zusätzlich Spezialthema (max. 5 Min.)"
+  },
+  "lernziele": [
+    { "id": "griechisch-01", "area": "Sprache", "text": "Die griechische Grammatik beherrschen", "ext": false },
+    { "id": "griechisch-02", "area": "Sprache", "text": "Einen angemessenen Wortschatz beherrschen (Grund- und Aufbauwortschatz Klett, rund 1450 Wörter inkl. «Kleine Wörter»)", "ext": false },
+    { "id": "griechisch-03", "area": "Sprache", "text": "Einen lektüreorientierten Aufbauwortschatz anwenden", "ext": false },
+    { "id": "griechisch-04", "area": "Sprache", "text": "Einfachere Ableitungen nach den Gesetzen der Wortbildungslehre erkennen", "ext": false },
+    { "id": "griechisch-05", "area": "Sprache", "text": "Sprachlich-stilistische Eigenheiten eines Textes erkennen und erläutern", "ext": false },
+    { "id": "griechisch-06", "area": "Prosa (schriftlich)", "text": "Einen Prosatext von Xenophon, Platon oder Herodot ins Deutsche übersetzen (so wörtlich wie möglich, so deutsch wie nötig)", "ext": false },
+    { "id": "griechisch-07", "area": "Prosa (schriftlich)", "text": "Fragen zur Interpretation (sprachlich, inhaltlich, kulturhistorisch) eigenständig, logisch klar und nachvollziehbar beantworten", "ext": true },
+    { "id": "griechisch-08", "area": "Poesie (mündlich)", "text": "Insgesamt 600 Verse lesen und kennen: 300 Verse Homer (Odyssee und/oder Ilias)", "ext": false },
+    { "id": "griechisch-09", "area": "Poesie (mündlich)", "text": "300 Verse aus einer oder zwei Tragödien von Aischylos, Sophokles oder Euripides (ohne lyrische Partien) kennen; höchstens 200 davon durch Lyriker ersetzbar", "ext": false },
+    { "id": "griechisch-10", "area": "Poesie (mündlich)", "text": "Verse korrekt lesen und metrische Eigenheiten (Hexameter, Distichen) erkennen und erläutern", "ext": false },
+    { "id": "griechisch-11", "area": "Poesie (mündlich)", "text": "Einen vorbereiteten Textausschnitt treffend ins Deutsche übersetzen und nicht übersetzte Partien zusammenfassen", "ext": false },
+    { "id": "griechisch-12", "area": "Poesie (mündlich)", "text": "Handlung, Charaktere, Themen, historischen Hintergrund und Stilmittel der gelesenen Werke erläutern", "ext": false },
+    { "id": "griechisch-13", "area": "Literaturgeschichte", "text": "Den Text im sprachlichen, kulturellen und historischen Umfeld (Autor, Kontext, literarische Einordnung) situieren", "ext": false },
+    { "id": "griechisch-14", "area": "Literaturgeschichte", "text": "Grundzüge der griechischen Literaturgeschichte der klassischen Zeit (5./4. Jh. v. Chr.) kennen und die Intention des Autors beurteilen", "ext": false },
+    { "id": "griechisch-15", "area": "Literaturgeschichte", "text": "Die Wirkungsgeschichte von Wörtern und Texten verfolgen", "ext": false },
+    { "id": "griechisch-16", "area": "Literaturgeschichte", "text": "Die Durchdringung der europäischen Kultur mit griechischem Gedankengut darlegen und die Leistungen der eigenen Zeit einordnen und relativieren", "ext": false },
+    { "id": "griechisch-17", "area": "Spezialthema (erweitert)", "text": "Ein Spezialthema aus der griechischen Kulturgeschichte wählen und darüber Fragen (max. 5 Min.) beantworten", "ext": true },
+    { "id": "griechisch-18", "area": "Spezialthema (erweitert)", "text": "Spezialthema Epoche und Geschichte: Die mykenische Epoche (Zeit, Fundorte, Kultur); Zeit des Perikles; Alexander der Grosse und der Hellenismus", "ext": true },
+    { "id": "griechisch-19", "area": "Spezialthema (erweitert)", "text": "Spezialthema Staat und Gesellschaft: Demokratische Verfassung Athens (Entstehung, Merkmale, Untergang); Sparta; Frauen; Sklaverei; Wirtschaft und Handel", "ext": true },
+    { "id": "griechisch-20", "area": "Spezialthema (erweitert)", "text": "Spezialthema Heiligtümer, Feste und Kulte: Olympia, Bedeutung Delphis, griechische Feste, Mysterienkulte (z.B. Eleusis)", "ext": true },
+    { "id": "griechisch-21", "area": "Spezialthema (erweitert)", "text": "Spezialthema Architektur: Tempel der Griechen, Akropolis, Theater (Bedeutung, Theaterbau), Profanarchitektur, Milet als Stadt, repräsentative Bauten", "ext": true },
+    { "id": "griechisch-22", "area": "Spezialthema (erweitert)", "text": "Spezialthema Kunst und Mythos: Griechische Plastik, Vasenmalerei, Herakles als zentrale Figur des Mythos", "ext": true },
+    { "id": "griechisch-23", "area": "Spezialthema (erweitert)", "text": "Spezialthema Philosophie: Die Sophisten, Sokrates, die platonische Akademie, die Lehre Epikurs", "ext": true },
+    { "id": "griechisch-24", "area": "Spezialthema (erweitert)", "text": "Spezialthema Medizin: Krankheiten, Seuchen, Epidemien (Ursache und Bekämpfung)", "ext": true }
+  ]
+}

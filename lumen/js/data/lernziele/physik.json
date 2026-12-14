@@ -1,0 +1,317 @@
+{
+  "id": "physik",
+  "title": "Physik (Grundlagenfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 4.6, S. 42–45",
+  "exam": {
+    "written": "80 Min., schriftlich; Taschenrechner, numerische Tafeln und Formelsammlung erlaubt (ohne persönliche Notizen); fächerübergreifende Fragen möglich",
+    "oral": ""
+  },
+  "lernziele": [
+    {
+      "id": "physik-01",
+      "area": "Grundlagen",
+      "text": "Die SI-Grundgrössen und ihre Einheiten für Mechanik, Wärme, Elektrizität, Optik/Wellen und Atomkern angeben",
+      "ext": false
+    },
+    {
+      "id": "physik-02",
+      "area": "Grundlagen",
+      "text": "Mit Einheiten und Dimensionen umgehen und Resultate mit korrekter Anzahl signifikanter Stellen angeben",
+      "ext": false
+    },
+    {
+      "id": "physik-03",
+      "area": "Grundlagen",
+      "text": "Zwischen exakter Rechnung und Abschätzung unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "physik-04",
+      "area": "Grundlagen",
+      "text": "Exponentialschreibweise und Vorsätze (Milli, Mikro, Mega usw.) benützen",
+      "ext": false
+    },
+    {
+      "id": "physik-05",
+      "area": "Mechanik: Kinematik",
+      "text": "Ort, Geschwindigkeit (mittlere, momentane) und Beschleunigung als Skalar und Vektor definieren",
+      "ext": false
+    },
+    {
+      "id": "physik-06",
+      "area": "Mechanik: Kinematik",
+      "text": "Eine Bewegung beschreiben und als Bewegungsdiagramm (Ort, Geschwindigkeit, Beschleunigung über der Zeit) darstellen",
+      "ext": false
+    },
+    {
+      "id": "physik-07",
+      "area": "Mechanik: Kinematik",
+      "text": "Die Formeln der gleichförmigen und der gleichmässig beschleunigten geradlinigen Bewegung anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-08",
+      "area": "Mechanik: Kinematik",
+      "text": "Frequenz, Periodendauer, Winkelgeschwindigkeit und Beschleunigung der gleichförmigen Kreisbewegung definieren und anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-09",
+      "area": "Mechanik: Dynamik",
+      "text": "Die Masse als Mass der Trägheit und der Schwere definieren und mit der Dichte arbeiten",
+      "ext": false
+    },
+    {
+      "id": "physik-10",
+      "area": "Mechanik: Dynamik",
+      "text": "Die Kraft als Vektor definieren und die Newton-Axiome formulieren und anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-11",
+      "area": "Mechanik: Dynamik",
+      "text": "Gewichts-, Feder-, Normal- und Reibungskräfte darstellen und berechnen",
+      "ext": false
+    },
+    {
+      "id": "physik-12",
+      "area": "Mechanik: Dynamik",
+      "text": "Alle auf einen Körper wirkenden Kräfte vektoriell darstellen und benennen",
+      "ext": false
+    },
+    {
+      "id": "physik-13",
+      "area": "Mechanik: Dynamik",
+      "text": "Kräfte und Beschleunigung bei geradlinigen Bewegungen und bei der gleichförmigen Kreisbewegung beschreiben",
+      "ext": false
+    },
+    {
+      "id": "physik-14",
+      "area": "Mechanik: Dynamik",
+      "text": "Den Impuls als Vektor definieren und den Impulserhaltungssatz in eindimensionalen Fällen anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-15",
+      "area": "Mechanik: Dynamik",
+      "text": "Arbeit allgemein und für Schwerekraft, Beschleunigungskraft und Reibungskraft definieren",
+      "ext": false
+    },
+    {
+      "id": "physik-16",
+      "area": "Mechanik: Dynamik",
+      "text": "Kinetische Energie, potentielle Energie der Schwerkraft und der Feder definieren",
+      "ext": false
+    },
+    {
+      "id": "physik-17",
+      "area": "Mechanik: Dynamik",
+      "text": "Den Energieerhaltungssatz darstellen und an einfachen Beispielen anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-18",
+      "area": "Mechanik: Dynamik",
+      "text": "Leistung und Wirkungsgrad definieren",
+      "ext": false
+    },
+    {
+      "id": "physik-19",
+      "area": "Mechanik: Hydrostatik",
+      "text": "Den Druck definieren, damit rechnen und den Schweredruck in Flüssigkeiten berechnen",
+      "ext": false
+    },
+    {
+      "id": "physik-20",
+      "area": "Mechanik: Hydrostatik",
+      "text": "Das Pascalsche Prinzip darlegen und anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-21",
+      "area": "Mechanik: Hydrostatik",
+      "text": "Das Archimedische Gesetz erklären und Kräfte auf ganz oder teilweise eingetauchte Körper berechnen",
+      "ext": false
+    },
+    {
+      "id": "physik-22",
+      "area": "Mechanik: Gravitation",
+      "text": "Das Newtonsche Gravitationsgesetz auf Himmelskörper und Satelliten (nur Kreisbahnen) anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-23",
+      "area": "Mechanik: Gravitation",
+      "text": "Die drei Keplerschen Gesetze formulieren und das dritte auf Kreisbahnen anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-24",
+      "area": "Thermische Phänomene",
+      "text": "Temperatur erklären, Celsius- und Kelvinskala definieren und Messmethoden beschreiben",
+      "ext": false
+    },
+    {
+      "id": "physik-25",
+      "area": "Thermische Phänomene",
+      "text": "Den Unterschied zwischen Temperatur und Wärme erläutern",
+      "ext": false
+    },
+    {
+      "id": "physik-26",
+      "area": "Thermische Phänomene",
+      "text": "Die thermische Ausdehnung von Festkörpern, Flüssigkeiten und Gasen an Beispielen erläutern",
+      "ext": false
+    },
+    {
+      "id": "physik-27",
+      "area": "Thermische Phänomene",
+      "text": "Den Energieerhaltungssatz mit dem Wärmebegriff erweitern und auf Temperatur- und Aggregatszustandsänderungen anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-28",
+      "area": "Thermische Phänomene",
+      "text": "Den ersten und zweiten Hauptsatz der Wärmelehre formulieren und ihre Konsequenzen erläutern",
+      "ext": false
+    },
+    {
+      "id": "physik-29",
+      "area": "Thermische Phänomene",
+      "text": "Die drei Wärmeübertragungsarten beschreiben und in Beispielen identifizieren",
+      "ext": false
+    },
+    {
+      "id": "physik-30",
+      "area": "Thermische Phänomene",
+      "text": "Aggregatszustände und Bedingungen für Zustandsänderungen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "physik-31",
+      "area": "Thermische Phänomene",
+      "text": "Spezifische Wärmekapazität, Schmelz- und Verdampfungswärme definieren",
+      "ext": false
+    },
+    {
+      "id": "physik-32",
+      "area": "Thermische Phänomene",
+      "text": "Den thermischen Gleichgewichtszustand eines Gemisches mit und ohne Aggregatszustandsänderung berechnen",
+      "ext": false
+    },
+    {
+      "id": "physik-33",
+      "area": "Elektrizitätslehre",
+      "text": "Die elektrostatische Kraft nach Coulomb formulieren und berechnen",
+      "ext": false
+    },
+    {
+      "id": "physik-34",
+      "area": "Elektrizitätslehre",
+      "text": "Das elektrische Feld definieren und mit Feldlinien qualitativ darstellen",
+      "ext": false
+    },
+    {
+      "id": "physik-35",
+      "area": "Elektrizitätslehre",
+      "text": "Die elektrische Spannung für homogene Felder definieren und berechnen sowie die Kraft auf eine Ladung im Feld berechnen",
+      "ext": false
+    },
+    {
+      "id": "physik-36",
+      "area": "Elektrizitätslehre",
+      "text": "Die Beziehung zwischen elektrischer Spannung, Arbeit und Energie erklären",
+      "ext": false
+    },
+    {
+      "id": "physik-37",
+      "area": "Elektrizitätslehre",
+      "text": "Die Stromstärke erklären und ihre Messeinheit definieren",
+      "ext": false
+    },
+    {
+      "id": "physik-38",
+      "area": "Elektrizitätslehre",
+      "text": "Das Ohmsche Gesetz auf einfache und verzweigte Stromkreise anwenden und Schaltungen mit korrekten Symbolen skizzieren",
+      "ext": false
+    },
+    {
+      "id": "physik-39",
+      "area": "Elektrizitätslehre",
+      "text": "Mit dem spezifischen Widerstand rechnen",
+      "ext": false
+    },
+    {
+      "id": "physik-40",
+      "area": "Elektrizitätslehre",
+      "text": "Die in einem Stromkreisabschnitt umgesetzte Leistung bestimmen",
+      "ext": false
+    },
+    {
+      "id": "physik-41",
+      "area": "Elektrizitätslehre",
+      "text": "Das Magnetfeld eines geraden stromdurchflossenen Leiters beschreiben und Anwendung bei Elektromagneten erläutern",
+      "ext": false
+    },
+    {
+      "id": "physik-42",
+      "area": "Elektrizitätslehre",
+      "text": "Die Wirkung eines Magnetfelds auf einen stromdurchflossenen Leiter beschreiben und Anwendungen aufzählen",
+      "ext": false
+    },
+    {
+      "id": "physik-43",
+      "area": "Geometrische Optik und Wellen",
+      "text": "Wellenlänge, Frequenz, Wellengeschwindigkeit und Amplitude beschreiben und ihren Zusammenhang formulieren",
+      "ext": false
+    },
+    {
+      "id": "physik-44",
+      "area": "Geometrische Optik und Wellen",
+      "text": "Longitudinale und transversale Wellen unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "physik-45",
+      "area": "Geometrische Optik und Wellen",
+      "text": "Reflexionsgesetz und Brechungsgesetz erklären und anwenden",
+      "ext": false
+    },
+    {
+      "id": "physik-46",
+      "area": "Geometrische Optik und Wellen",
+      "text": "Das Prinzip der Interferenz grundsätzlich und anhand von Beispielen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "physik-47",
+      "area": "Atomkern",
+      "text": "Bestandteile des Atoms und Aufbau des Atomkerns beschreiben und die Notwendigkeit der Kernkraft begründen",
+      "ext": false
+    },
+    {
+      "id": "physik-48",
+      "area": "Atomkern",
+      "text": "Emittierte Teilchen und Tochterkerne bei Alpha-, Beta- und Gamma-Zerfall benennen und im Periodensystem beschreiben",
+      "ext": false
+    },
+    {
+      "id": "physik-49",
+      "area": "Atomkern",
+      "text": "Den Begriff Halbwertszeit anwenden und Abschirmungsmöglichkeiten angeben",
+      "ext": false
+    },
+    {
+      "id": "physik-50",
+      "area": "Ziele: Methoden",
+      "text": "Quantitative Informationen aus Graphen herauslesen und lineare, proportionale, exponentielle und Potenz-Verläufe interpretieren",
+      "ext": false
+    },
+    {
+      "id": "physik-51",
+      "area": "Ziele: Methoden",
+      "text": "Physikalische Gesetze in mathematischer Form formulieren, in Abhängigkeit ihrer Parameter diskutieren und deren Gültigkeitsbedingungen nennen",
+      "ext": false
+    }
+  ]
+}

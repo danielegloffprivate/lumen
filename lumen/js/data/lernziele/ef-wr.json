@@ -1,0 +1,305 @@
+{
+  "id": "ef-wr",
+  "title": "Wirtschaft und Recht (Ergänzungsfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 8.10, S. 130–133",
+  "exam": {
+    "written": "",
+    "oral": "15 Min. (gleich lange Vorbereitung); bezieht sich auf mindestens eines der drei bei der Anmeldung gewählten Kapitel (von vier); Fragen auch zu vorgelegten Dokumenten, keine Hilfsmittel"
+  },
+  "lernziele": [
+    {
+      "id": "ef-wr-01",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Arbeit als Produktionsfaktor umschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-02",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Arbeitsproduktivität und Arbeitsentgelt erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-03",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Entwicklung der Arbeitsteilung und ihre sozialen und wirtschaftlichen Folgen umreissen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-04",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Zusammenhang zwischen Wirtschaftsstruktur, Wirtschaftswachstum und Beschäftigung darstellen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-05",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Verschiedene Arbeitszeitmodelle als Möglichkeiten der Flexibilisierung der Arbeit umschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-06",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Strukturell und konjunkturell bedingte Arbeitslosigkeit unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-07",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Geld- und finanzpolitische Massnahmen zur Bekämpfung der Arbeitslosigkeit beurteilen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-08",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Nominal- und Realeinkommen unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-09",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Die Struktur des Arbeitsrechts beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-10",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Einzel- und Gesamtarbeitsvertrag erläutern und die Akteure (Arbeitgeberverbände, Gewerkschaften) darlegen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-11",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Grundzüge des ZGB (Personen- und Familienrecht) kennen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-12",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Grundzüge des OR (Allgemeiner Teil, Kaufvertrag, Miete) kennen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-13",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Grundzüge des Strafgesetzbuches (StGB) kennen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-14",
+      "area": "Arbeit, Beschäftigung und Leben",
+      "text": "Die Bundesverfassung als Fundament unserer Rechtsordnung kennen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-15",
+      "area": "Markt und Wettbewerb",
+      "text": "Funktionieren der Marktformen erläutern sowie Annahmen, Vor- und Nachteile aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-16",
+      "area": "Markt und Wettbewerb",
+      "text": "Das wirtschaftliche Optimum eines Anbieters im vollkommenen Wettbewerb und des Angebotsmonopolisten bestimmen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-17",
+      "area": "Markt und Wettbewerb",
+      "text": "Die Rolle des Wettbewerbs in der Marktwirtschaft kurz- und langfristig beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-18",
+      "area": "Markt und Wettbewerb",
+      "text": "Den Begriff des Wettbewerbs in der liberalen Wirtschaft umschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-19",
+      "area": "Markt und Wettbewerb",
+      "text": "Auswirkungen der Globalisierung des Wettbewerbs für Unternehmen, Konsumenten und Staat darstellen und beurteilen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-20",
+      "area": "Markt und Wettbewerb",
+      "text": "Ziele internationaler Wirtschaftsorganisationen (OECD, WTO) und Zusammenschlüsse (EFTA, EU) beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-21",
+      "area": "Markt und Wettbewerb",
+      "text": "Formen von Marktversagen und Auswirkungen staatlicher Eingriffe in die Preisbildung (auch ökologisch) darstellen und analysieren",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-22",
+      "area": "Markt und Wettbewerb",
+      "text": "Wettbewerbspolitische Regelungen der Schweiz (Verfassung, Kartellgesetz, Binnenmarktgesetz, Preisüberwachung) umschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-23",
+      "area": "Markt und Wettbewerb",
+      "text": "Funktion und Wirkung der Konsumentenorganisationen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-24",
+      "area": "Markt und Wettbewerb",
+      "text": "Den Begriff der Produktivität aus mikro- und makroökonomischer Sicht erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-25",
+      "area": "Markt und Wettbewerb",
+      "text": "Das einfache Wirtschaftskreislaufmodell inklusive BIP-Begriff und -Zusammensetzung erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-26",
+      "area": "Markt und Wettbewerb",
+      "text": "Planwirtschaft, liberale und soziale Marktwirtschaft beschreiben und vergleichen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-27",
+      "area": "Das Geld",
+      "text": "Entstehung, Formen und Funktionen des Geldes beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-28",
+      "area": "Das Geld",
+      "text": "Ursachen und Folgen von Inflation, Deflation und Stagflation sowie deren Messung (Landesindex der Konsumentenpreise) erläutern und beurteilen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-29",
+      "area": "Das Geld",
+      "text": "Rolle, Organisation und Funktionieren von Kapital- und Devisenmarkt umschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-30",
+      "area": "Das Geld",
+      "text": "Fixe und flexible Wechselkurssysteme unterscheiden und Vor- und Nachteile aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-31",
+      "area": "Das Geld",
+      "text": "Aufgaben einer Zentralbank und insbesondere der Schweizerischen Nationalbank (SNB) umschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-32",
+      "area": "Das Geld",
+      "text": "Das geldpolitische Instrumentarium der SNB darlegen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-33",
+      "area": "Das Geld",
+      "text": "Die Geldmengen (Monetäre Basis, M1, M2, M3) unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-34",
+      "area": "Das Geld",
+      "text": "Die Quantitätstheorie des Geldes und ihre Interpretation durch die Monetaristen darstellen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-35",
+      "area": "Das Geld",
+      "text": "Die aktuelle Geldpolitik der SNB beschreiben und beurteilen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-36",
+      "area": "Das Geld",
+      "text": "Die Rolle des Internationalen Währungsfonds beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-37",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Budgetpolitik des Staates erläutern: Steuersystem, Einnahmen und Ausgaben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-38",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Staatsaufgaben in einer sozialen Marktwirtschaft beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-39",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Rolle des Staates in Raumplanung, Wirtschaft, Bildung und Entwicklung darlegen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-40",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Bedeutung des Staates als Arbeitgeber beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-41",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die schweizerische Landwirtschaftspolitik aus mikro- und makroökonomischer Sicht beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-42",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Vor- und Nachteile der Privatisierung von Staatsunternehmen abwägen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-43",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Entwicklung der Staatsaufgaben und ihre Folgen für die öffentlichen Haushalte beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-44",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Das Spannungsfeld zwischen Ökonomie und Ökologie beschreiben und staatliche Massnahmen vorschlagen",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-45",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die schweizerische Umwelt- und Energiepolitik beschreiben und Folgen für Konsumenten und Produzenten bewerten",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-46",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Ein erweitertes Kreislaufmodell entwickeln und die Beziehungen zwischen den Akteuren erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-47",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Makroökonomische Aggregate (Konsum, Ersparnisse, Investitionen) und ihre Beziehungen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-48",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Keynesianische, monetaristische und angebotsorientierte Wirtschaftspolitik erläutern und die aktuelle Wirtschaftspolitik charakterisieren",
+      "ext": false
+    },
+    {
+      "id": "ef-wr-49",
+      "area": "Staatswirtschaft und Staatshaushalt",
+      "text": "Die Zahlungsbilanz der Schweiz erklären",
+      "ext": false
+    }
+  ]
+}

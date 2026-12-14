@@ -1,0 +1,143 @@
+{
+  "id": "ef-biologie",
+  "title": "Biologie (Ergänzungsfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 8.4, S. 115–116 (3 von 6 Themen wählen)",
+  "exam": {
+    "written": "",
+    "oral": "15 Min. mündlich, 15 Min. Vorbereitung; Prüfung zu einem der bei der Anmeldung gewählten Kapitel; Fragen können Dokumente oder Gegenstände betreffen"
+  },
+  "lernziele": [
+    {
+      "id": "ef-biologie-01",
+      "area": "Antibiotika",
+      "text": "Wirkungsweise und Folgen der Anwendung natürlicher und synthetischer Antibiotika beschreiben (inkl. Resistenzproblem)",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-02",
+      "area": "Antibiotika",
+      "text": "Die wichtigsten Stufen der Entdeckung und Entwicklung der Antibiotika skizzieren",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-03",
+      "area": "Antibiotika",
+      "text": "Auswirkungen des Antibiotika-Einsatzes in der Agrarwirtschaft erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-04",
+      "area": "Antibiotika",
+      "text": "Wirtschaftliche Aspekte der Anwendung von Antibiotika erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-05",
+      "area": "Entwicklungsgang der Evolutionstheorie",
+      "text": "Beiträge von Paläontologie, Anatomie, Biochemie und Embryologie zur Evolutionstheorie darlegen",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-06",
+      "area": "Entwicklungsgang der Evolutionstheorie",
+      "text": "Die verschiedenen Evolutionstheorien vorstellen und erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-07",
+      "area": "Entwicklungsgang der Evolutionstheorie",
+      "text": "Die Position der grossen monotheistischen Religionen gegenüber der Evolutionstheorie beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-08",
+      "area": "Gentechnologie",
+      "text": "Biotechnologische Möglichkeiten der Einflussnahme auf Gene erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-09",
+      "area": "Gentechnologie",
+      "text": "Anwendungen wie Arzneimittelherstellung, Gentherapie, Gerichtsmedizin und Gendiagnostik erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-10",
+      "area": "Gentechnologie",
+      "text": "Probleme der Herstellung transgener Pflanzen und Tiere mit biologischen, wirtschaftlichen und sozialen Aspekten erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-11",
+      "area": "Kohlendioxid und Sauerstoff",
+      "text": "Die biologischen und chemischen Aspekte von Kohlendioxid und Sauerstoff beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-12",
+      "area": "Kohlendioxid und Sauerstoff",
+      "text": "Chemische Reaktionen mit beiden Substanzen darlegen (Photosynthese/Atmung, CO2-Gehalt des Gesteins, Verbrennung)",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-13",
+      "area": "Kohlendioxid und Sauerstoff",
+      "text": "Die Uratmosphäre beschreiben, mit der heutigen vergleichen und die wichtigsten Konzentrationsänderungen von CO2 und O2 in der Erdgeschichte aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-14",
+      "area": "Kohlendioxid und Sauerstoff",
+      "text": "Auswirkungen dieser Konzentrationsänderungen auf die Geschichte der Lebewesen erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-15",
+      "area": "Kohlendioxid und Sauerstoff",
+      "text": "Den Einfluss unserer Lebensweise auf diese Konzentrationsänderungen analysieren (Treibhauseffekt)",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-16",
+      "area": "Homöostase",
+      "text": "Die Bedeutung des homöostatischen Gleichgewichts erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-17",
+      "area": "Homöostase",
+      "text": "Die Regulationsmechanismen von Herz-Kreislauf, Atmung und Wärmehaushalt aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-18",
+      "area": "Homöostase",
+      "text": "An einem Organismus, einer Bevölkerungsgruppe, einem Ökosystem und einer Nahrungskette zeigen, wie Reaktionen und antagonistische Phänomene zu dynamischem Gleichgewicht führen",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-19",
+      "area": "Pest, Grippe und Tuberkulose",
+      "text": "Die Krankheiten, ihre Ursachen und Auswirkungen, Immunreaktionen sowie Bekämpfungs- und Präventionsmittel beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-20",
+      "area": "Pest, Grippe und Tuberkulose",
+      "text": "Die Evolution der Krankheitsbilder erläutern, ihre Veränderung erklären und den heutigen Wissensstand analysieren",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-21",
+      "area": "Pest, Grippe und Tuberkulose",
+      "text": "Auswirkungen auf Bevölkerung und Wirtschaft in verschiedenen Epochen beschreiben und quantifizieren",
+      "ext": false
+    },
+    {
+      "id": "ef-biologie-22",
+      "area": "Pest, Grippe und Tuberkulose",
+      "text": "Vorbeugemassnahmen von Behörden und anderen Organisationen beschreiben und analysieren",
+      "ext": false
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "id": "mathematik",
+  "title": "Mathematik (Grundlagenfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 3.4, S. 24–31 (normales Niveau und erweitertes Niveau)",
+  "exam": {
+    "written": "4 Std., obligatorische und fakultative Probleme; Taschenrechner, Tafeln, Formelsammlung erlaubt; Prüfungen für normales und erweitertes Niveau verschieden",
+    "oral": "15 Min., keine Vorbereitungszeit, keine Hilfsmittel; Entwicklung eines vom Examinator gewählten Themas, Zusatzfragen möglich"
+  },
+  "lernziele": [
+    {
+      "id": "mathematik-01",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Gleichungen und Gleichungssysteme 1. Grades mit einer, zwei oder drei Variablen lösen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-02",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Die Auflösungsformel der quadratischen Gleichung erklären und anwenden",
+      "ext": false
+    },
+    {
+      "id": "mathematik-03",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Die Auflösungsformel der quadratischen Gleichung beweisen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-04",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Polynome zweiten Grades faktorisieren",
+      "ext": false
+    },
+    {
+      "id": "mathematik-05",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Gleichungen lösen, die sich auf quadratische Gleichungen zurückführen lassen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-06",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Gleichungen dritten Grades mithilfe der Polynomdivision lösen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-07",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Ungleichungen mit einer Unbekannten lösen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-08",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Systeme von Ungleichungen mit zwei Variablen graphisch lösen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-09",
+      "area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+      "text": "Formale Gleichungen und Ungleichungen mit Parameterdiskussion lösen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-10",
+      "area": "Algebra: Komplexe Zahlen",
+      "text": "Komplexe Zahlen in algebraischer und trigonometrischer Form darstellen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-11",
+      "area": "Algebra: Komplexe Zahlen",
+      "text": "Rechenoperationen mit komplexen Zahlen in allen Formen definieren, ihre Eigenschaften und die Formel von Moivre darstellen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-12",
+      "area": "Algebra: Komplexe Zahlen",
+      "text": "Komplexe Zahlen in der Gauss'schen Ebene darstellen und Real-/Imaginärteil, Modul und Argument identifizieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-13",
+      "area": "Algebra: Komplexe Zahlen",
+      "text": "Gleichungen in C lösen (2. Grades und zurückführbare Gleichungen wie z^n = a mit a in C)",
+      "ext": true
+    },
+    {
+      "id": "mathematik-14",
+      "area": "Algebra: Komplexe Zahlen",
+      "text": "Operationen in C geometrisch interpretieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-15",
+      "area": "Algebra: Komplexe Zahlen",
+      "text": "Abbildungen z → az+b von C nach C anwenden und geometrisch interpretieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-16",
+      "area": "Analysis: Elementare Funktionen",
+      "text": "Konstante, identische, lineare/affine Funktion, Quadratwurzel-, Potenz- und Betragsfunktion beschreiben und erkennen (Definitionsbereich, Eigenschaften, Graph)",
+      "ext": false
+    },
+    {
+      "id": "mathematik-17",
+      "area": "Analysis: Elementare Funktionen",
+      "text": "sin(x), cos(x), e^x, a^x, ln(x) und log_a(x) beschreiben und ihre Graphen erkennen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-18",
+      "area": "Analysis: Elementare Funktionen",
+      "text": "Die Tangensfunktion tan(x) beschreiben und erkennen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-19",
+      "area": "Analysis: Elementare Funktionen",
+      "text": "Abgewandelte Funktionen f(-x), -f(x), -f(-x), |f(x)|, f(x+k), f(x)+k, k·f(x) graphisch erkennen und darstellen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-20",
+      "area": "Analysis: Elementare Funktionen",
+      "text": "Die abgewandelte Funktion f(|x|) graphisch erkennen und darstellen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-21",
+      "area": "Analysis: Reelle Folgen",
+      "text": "Das Prinzip der vollständigen Induktion erklären und zum Beweis von Sätzen anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-22",
+      "area": "Analysis: Reelle Folgen",
+      "text": "Eine Folge durch allgemeinen Term oder rekursiv definieren, insbesondere arithmetische und geometrische Folgen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-23",
+      "area": "Analysis: Reelle Folgen",
+      "text": "Konvergente Folgen und Grenzwerte definieren und illustrieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-24",
+      "area": "Analysis: Reelle Folgen",
+      "text": "Die Summenformeln der ersten n Terme arithmetischer und geometrischer Folgen darstellen und beweisen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-25",
+      "area": "Analysis: Reelle Folgen",
+      "text": "Die Konvergenz einer geometrischen Folge und der zugehörigen Reihe diskutieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-26",
+      "area": "Analysis: Grenzwerte und Stetigkeit",
+      "text": "Grenzwert- und Stetigkeitsbegriff für Funktionen intuitiv darstellen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-27",
+      "area": "Analysis: Grenzwerte und Stetigkeit",
+      "text": "Grenzwert einer Funktion in einem Punkt und im Unendlichen definieren und erklären",
+      "ext": true
+    },
+    {
+      "id": "mathematik-28",
+      "area": "Analysis: Grenzwerte und Stetigkeit",
+      "text": "Stetigkeit einer Funktion in einem Punkt und in einem Intervall definieren und erklären",
+      "ext": true
+    },
+    {
+      "id": "mathematik-29",
+      "area": "Analysis: Grenzwerte und Stetigkeit",
+      "text": "Grenzwerte von Funktionen bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-30",
+      "area": "Analysis: Grenzwerte und Stetigkeit",
+      "text": "Asymptoten einer Funktion definieren und bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-31",
+      "area": "Analysis: Ableitungen",
+      "text": "Die Umkehrfunktion definieren und Zusammenhänge zwischen Funktion und Umkehrfunktion kennen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-32",
+      "area": "Analysis: Ableitungen",
+      "text": "Die Ableitbarkeit einer Funktion in einem Punkt und in einem Intervall definieren",
+      "ext": false
+    },
+    {
+      "id": "mathematik-33",
+      "area": "Analysis: Ableitungen",
+      "text": "Die graphischen Elemente in der Definition der Ableitung interpretieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-34",
+      "area": "Analysis: Ableitungen",
+      "text": "Summen-, Konstanten-, Produkt- und Quotientenregel erklären",
+      "ext": false
+    },
+    {
+      "id": "mathematik-35",
+      "area": "Analysis: Ableitungen",
+      "text": "Summen-, Produkt-, Quotienten- und Kettenregel sowie die Ableitung der Umkehrfunktion einer Bijektion erklären und beweisen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-36",
+      "area": "Analysis: Ableitungen",
+      "text": "Ableitungen mit der Definition und den Ableitungsregeln inklusive Kettenregel berechnen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-37",
+      "area": "Analysis: Ableitungen",
+      "text": "Die Regel von de l'Hospital darstellen und anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-38",
+      "area": "Analysis: Ableitungen",
+      "text": "Die Beziehung zwischen erster Ableitung und Kurvenverlauf erklären und anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-39",
+      "area": "Analysis: Ableitungen",
+      "text": "Die Beziehung zwischen zweiter Ableitung, Konkavität, Konvexität und Wendepunkt erklären und anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-40",
+      "area": "Analysis: Ableitungen",
+      "text": "Die Ableitung zur Lösung von Optimierungsproblemen anwenden",
+      "ext": false
+    },
+    {
+      "id": "mathematik-41",
+      "area": "Analysis: Ableitungen",
+      "text": "Eine vollständige Kurvendiskussion einer ableitbaren, aus elementaren Funktionen zusammengesetzten Funktion durchführen und den Graphen zeichnen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-42",
+      "area": "Analysis: Ableitungen",
+      "text": "Den Wertebereich einer Funktion bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-43",
+      "area": "Analysis: Ableitungen",
+      "text": "Eine vollständige Kurvendiskussion auch für stückweise definierte Funktionen durchführen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-44",
+      "area": "Analysis: Ableitungen",
+      "text": "Die Gleichung einer Tangente an einen Graphen bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-45",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Den Begriff der Stammfunktion definieren und ihre Eigenschaften anwenden",
+      "ext": false
+    },
+    {
+      "id": "mathematik-46",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Stammfunktionen der elementaren Funktionen und ihrer Abwandlungen (Form f(ax+b)) berechnen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-47",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Die Eigenschaften der Stammfunktion darstellen und beweisen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-48",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Stammfunktionen mit Integrationsregel, Substitution und partieller Integration berechnen und erklären",
+      "ext": true
+    },
+    {
+      "id": "mathematik-49",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Den Integralbegriff intuitiv und als Grenzwert von Summen darstellen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-50",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Das Integral als Riemann'sche Summe präsentieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-51",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Stammfunktionen zur Berechnung von Integralen anwenden",
+      "ext": false
+    },
+    {
+      "id": "mathematik-52",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Den Hauptsatz der Integralrechnung erklären, beweisen und zur Integralberechnung anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-53",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Flächeninhalte zwischen Funktionsgraphen mit der Integralrechnung bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-54",
+      "area": "Analysis: Stammfunktionen und Integrale",
+      "text": "Volumen von Rotationskörpern berechnen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-55",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Trigonometrische Beziehungen im rechtwinkligen Dreieck und den Satz von Pythagoras anwenden",
+      "ext": false
+    },
+    {
+      "id": "mathematik-56",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Sinus, Kosinus und Tangens am Einheitskreis definieren und daraus die Periodizität ablesen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-57",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Fundamentale Beziehungen zwischen trigonometrischen Funktionen gleicher, komplementärer, supplementärer Winkel und Gegenwinkel erklären",
+      "ext": false
+    },
+    {
+      "id": "mathematik-58",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Diese fundamentalen trigonometrischen Beziehungen beweisen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-59",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Die Additionstheoreme erklären",
+      "ext": false
+    },
+    {
+      "id": "mathematik-60",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Die Additionstheoreme beweisen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-61",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Einfache goniometrische Gleichungen des Typs trig(ax+b) = c lösen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-62",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Allgemeine goniometrische Gleichungen lösen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-63",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Den Sinus- und Kosinussatz erklären",
+      "ext": false
+    },
+    {
+      "id": "mathematik-64",
+      "area": "Geometrie: Trigonometrie",
+      "text": "Den Sinus- und Kosinussatz anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-65",
+      "area": "Geometrie: Vektorielle Geometrie",
+      "text": "Vektorbegriff, Vektoraddition, Multiplikation mit Skalar, Linearkombination und kollineare Vektoren darstellen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-66",
+      "area": "Geometrie: Vektorielle Geometrie",
+      "text": "Komplanare Vektoren definieren und anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-67",
+      "area": "Geometrie: Vektorielle Geometrie",
+      "text": "Vektorielle Basen von Ebene und Raum mit Koordinatensystemen in Beziehung setzen, insbesondere orthonormierte Basen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-68",
+      "area": "Geometrie: Vektorielle Geometrie",
+      "text": "Koordinaten des Streckenmittelpunkts, des Dreiecksschwerpunkts und die Norm eines Vektors bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-69",
+      "area": "Geometrie: Vektorielle Geometrie",
+      "text": "Das Skalarprodukt (algebraisch und trigonometrisch) definieren und seine Eigenschaften anwenden",
+      "ext": false
+    },
+    {
+      "id": "mathematik-70",
+      "area": "Geometrie: Vektorielle Geometrie",
+      "text": "Den Winkel zwischen zwei Vektoren berechnen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-71",
+      "area": "Geometrie: Vektorielle Geometrie",
+      "text": "Die Fläche einer einfachen Figur berechnen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-72",
+      "area": "Geometrie: Vektorielle Geometrie",
+      "text": "Vektorprodukt und Spatprodukt definieren, ihre geometrischen Eigenschaften angeben und anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-73",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Parametergleichungen und Normalenform einer Geraden erstellen und Richtungsvektor, Normalenvektor und Steigung bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-74",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Die gegenseitige Lage zweier Geraden diskutieren und den Schnittpunkt berechnen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-75",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Zwischenwinkel zweier Geraden, Abstand Punkt-Gerade und Winkelhalbierende zweier Geraden bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-76",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Die kartesische Kreisgleichung und die Gleichungen ihrer Tangenten erstellen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-77",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Die gegenseitige Lage von Punkten, Geraden und Kreisen bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-78",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Ellipse, Parabel und Hyperbel (Brennpunkte, Leitgeraden, Exzentrizität, Asymptoten) definieren, Eigenschaften darstellen und Mittelpunktsgleichungen herleiten",
+      "ext": true
+    },
+    {
+      "id": "mathematik-79",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Parametergleichungen der Ellipse anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-80",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Die Tangentengleichung in einem Punkt eines Kegelschnitts bestimmen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-81",
+      "area": "Geometrie: Analytische Geometrie der Ebene",
+      "text": "Eigenschaften von Kegelschnitten zur Bestimmung geometrischer Örter anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-82",
+      "area": "Geometrie: Analytische Geometrie des Raumes",
+      "text": "Parametergleichungen von Gerade und Ebene erstellen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-83",
+      "area": "Geometrie: Analytische Geometrie des Raumes",
+      "text": "Punkte, Geraden und Ebenen graphisch darstellen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-84",
+      "area": "Geometrie: Analytische Geometrie des Raumes",
+      "text": "Die gegenseitige Lage von Punkten, Geraden und Ebenen durch Rechnung und Zeichnung bestimmen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-85",
+      "area": "Geometrie: Analytische Geometrie des Raumes",
+      "text": "Parametergleichung und kartesische Gleichung der Ebene erstellen und Richtungs- und Normalenvektor ermitteln",
+      "ext": true
+    },
+    {
+      "id": "mathematik-86",
+      "area": "Geometrie: Analytische Geometrie des Raumes",
+      "text": "Abstände berechnen: zweier Punkte, Punkt-Gerade, Punkt-Ebene und windschiefer Geraden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-87",
+      "area": "Geometrie: Analytische Geometrie des Raumes",
+      "text": "Winkel zwischen zwei Geraden, Gerade und Ebene sowie zwei Ebenen bestimmen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-88",
+      "area": "Geometrie: Analytische Geometrie des Raumes",
+      "text": "Volumen und Oberflächen einfacher Körper berechnen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-89",
+      "area": "Lineare Algebra",
+      "text": "Eine lineare Abbildung erkennen und ihren Kern und Bildraum bestimmen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-90",
+      "area": "Lineare Algebra",
+      "text": "Den Matrixbegriff zur Beschreibung einer linearen Abbildung relativ zu einer Basis anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-91",
+      "area": "Lineare Algebra",
+      "text": "Summe, Skalarvielfaches und Zusammensetzung linearer Abbildungen mit Matrizenoperationen beschreiben",
+      "ext": true
+    },
+    {
+      "id": "mathematik-92",
+      "area": "Lineare Algebra",
+      "text": "Den Begriff der Determinante einer 2x2-Matrix definieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-93",
+      "area": "Lineare Algebra",
+      "text": "Die Umkehrung einer bijektiven linearen Abbildung mit der inversen Matrix beschreiben",
+      "ext": true
+    },
+    {
+      "id": "mathematik-94",
+      "area": "Lineare Algebra",
+      "text": "Eigenwerte und Eigenvektoren einer linearen Abbildung definieren, geometrisch interpretieren und berechnen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-95",
+      "area": "Lineare Algebra",
+      "text": "Die Begriffe an Symmetrien, Rotationen, Ähnlichkeiten, Projektionen, Affinitäten und Zusammensetzungen im R^2 illustrieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-96",
+      "area": "Stochastik: Beschreibende Statistik",
+      "text": "Die Begriffe Population, Bestand und relative Häufigkeit auf einfache Situationen anwenden",
+      "ext": false
+    },
+    {
+      "id": "mathematik-97",
+      "area": "Stochastik: Beschreibende Statistik",
+      "text": "Eine Verteilung mit Kreis-, Stabdiagramm oder Histogramm darstellen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-98",
+      "area": "Stochastik: Beschreibende Statistik",
+      "text": "Mittelwert, Median, Modus, Varianz und Standardabweichung definieren und interpretieren",
+      "ext": false
+    },
+    {
+      "id": "mathematik-99",
+      "area": "Stochastik: Kombinatorik",
+      "text": "Variationen, Kombinationen und Permutationen mit und ohne Wiederholung erkennen, unterscheiden, abzählen und auf einfache Probleme anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-100",
+      "area": "Stochastik: Kombinatorik",
+      "text": "Koeffizienten des Pascal'schen Dreiecks berechnen und mit dem binomischen Lehrsatz anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-101",
+      "area": "Stochastik: Wahrscheinlichkeit",
+      "text": "Zufallsexperiment, Ergebnis, Ereignis und Wahrscheinlichkeit eines Ereignisses erklären",
+      "ext": false
+    },
+    {
+      "id": "mathematik-102",
+      "area": "Stochastik: Wahrscheinlichkeit",
+      "text": "Die Ereignisse nicht-A, A oder B, A und B sowie unabhängige und unvereinbare (disjunkte) Ereignisse definieren",
+      "ext": false
+    },
+    {
+      "id": "mathematik-103",
+      "area": "Stochastik: Wahrscheinlichkeit",
+      "text": "Das sichere und das unmögliche Ereignis definieren",
+      "ext": true
+    },
+    {
+      "id": "mathematik-104",
+      "area": "Stochastik: Wahrscheinlichkeit",
+      "text": "Bedingte Wahrscheinlichkeiten berechnen",
+      "ext": false
+    },
+    {
+      "id": "mathematik-105",
+      "area": "Stochastik: Wahrscheinlichkeit",
+      "text": "Unabhängige Ereignisse und Folgen von Zufallsversuchen erkennen",
+      "ext": true
+    },
+    {
+      "id": "mathematik-106",
+      "area": "Stochastik: Wahrscheinlichkeit",
+      "text": "Einen Ergebnisbaum aufstellen und anwenden",
+      "ext": false
+    },
+    {
+      "id": "mathematik-107",
+      "area": "Stochastik: Zufallsvariablen",
+      "text": "Zufallsvariable, Erwartungswert und Standardabweichung definieren, insbesondere bei der Binomialverteilung",
+      "ext": true
+    },
+    {
+      "id": "mathematik-108",
+      "area": "Stochastik: Zufallsvariablen",
+      "text": "Die Binomialverteilung anwenden",
+      "ext": true
+    },
+    {
+      "id": "mathematik-109",
+      "area": "Stochastik: Zufallsvariablen",
+      "text": "Die Normalverteilung als Näherung der Binomialverteilung kennen",
+      "ext": true
+    }
+  ]
+}

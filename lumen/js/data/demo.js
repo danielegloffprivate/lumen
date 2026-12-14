@@ -1,0 +1,281 @@
+// A small built-in topic so the app can be tried without an API key.
+export const DEMO_PACK = {
+  format: 'lumen-pack',
+  version: 2,
+  topic: {
+    title: 'How Memory Works',
+    emoji: '🧠',
+    summary: 'Why we forget, how to make things stick, and how little your mind can juggle at once. Afterwards you can explain the forgetting curve, spaced repetition and working memory — and use them to study smarter.',
+    sources: [
+      { kind: 'url', name: 'Wikipedia: Forgetting curve', url: 'https://en.wikipedia.org/wiki/Forgetting_curve' },
+      { kind: 'url', name: 'Wikipedia: Spacing effect', url: 'https://en.wikipedia.org/wiki/Spacing_effect' },
+      { kind: 'url', name: 'Wikipedia: Leitner system', url: 'https://en.wikipedia.org/wiki/Leitner_system' },
+      { kind: 'url', name: 'Wikipedia: Working memory', url: 'https://en.wikipedia.org/wiki/Working_memory' },
+    ],
+  },
+  groups: [
+    {
+      title: 'Forgetting and remembering',
+      blocks: [
+        {
+          title: 'The Forgetting Curve',
+          emoji: '📉',
+          sources: [{ source: 1, location: 'History; Description' }, { source: 2, location: 'History (Ebbinghaus)' }],
+          overview: [
+            'Memory fades fast at first, then slower. In the 1880s the German psychologist **Hermann Ebbinghaus** measured this on himself and drew the **forgetting curve**.',
+            'He memorised lists of **nonsense syllables** (like “DAX” or “BOK”) so that old knowledge could not help him. Then he tested how much he still knew after minutes, hours and days.',
+            'Most of the loss happens in the **first hours and days**. Each time you review, the curve gets flatter — you forget more slowly.',
+          ],
+          keyPoints: [
+            'Hermann Ebbinghaus discovered the forgetting curve in the 1880s.',
+            'He published it in 1885 in “Über das Gedächtnis” (Memory).',
+            'He used nonsense syllables so meaning could not help memory.',
+            'Forgetting is steepest right after learning.',
+            'Every review makes the curve flatter.',
+            'His “savings” method: relearning is faster than first learning.',
+          ],
+          story: {
+            title: 'The Professor’s Notebook',
+            setting: 'Berlin, 1880. You are the new assistant of a stubborn young scientist who wants to measure something nobody has measured: forgetting.',
+            scenes: [
+              {
+                heading: 'A strange experiment',
+                narration: ['Hermann Ebbinghaus hands you a stack of cards. Each holds a meaningless syllable: DAX, BOK, YAT. “Real words carry meaning,” he says. “Meaning helps memory. I want **pure** memory.”'],
+                challenge: { prompt: 'Why does Ebbinghaus use nonsense syllables?', options: ['They are faster to read aloud', 'So that prior knowledge and meaning cannot help him remember', 'Because German words were too long', 'To test his eyesight'], answer: 1, explain: 'Nonsense syllables have no meaning, so his results show memory without the help of prior knowledge.' },
+              },
+              {
+                heading: 'The first test',
+                narration: ['He learns a list until he can recite it perfectly. Twenty minutes later you test him. He has already lost a big chunk.', 'An hour later, even more is gone. “Write it down,” he says. “The drop is **steepest at the start**.”'],
+                challenge: { prompt: 'When does forgetting happen fastest?', options: ['Right after learning', 'After about a month', 'At an even rate all the time', 'Only while sleeping'], answer: 0, explain: 'The forgetting curve drops most steeply in the first hours and days after learning.' },
+              },
+              {
+                heading: 'The savings',
+                narration: ['A week later he relearns a list he thought was gone. To your surprise, it takes him **fewer repetitions** than the first time.', '“You see?” he grins. “Something was saved, even if I could not recall it.” He calls this the **savings method**.'],
+                challenge: { prompt: 'What does the savings method measure?', options: ['How much money memory research costs', 'How much faster relearning is than first learning', 'How many syllables fit on a card', 'How long sleep lasts'], answer: 1, explain: 'Savings = the reduction in effort needed to relearn something compared to learning it the first time.' },
+              },
+              {
+                heading: 'Flattening the curve',
+                narration: ['Over the months, you notice a pattern: lists he reviewed several times fade **more slowly** each time. Each review flattens the curve.', 'In 1885 he publishes it all in a book: **“Über das Gedächtnis”**.'],
+                challenge: { prompt: 'What happens to the forgetting curve after each review?', options: ['It gets steeper', 'It gets flatter — you forget more slowly', 'It disappears completely', 'Nothing changes'], answer: 1, explain: 'Repeated reviews slow down forgetting: the curve becomes flatter each time.' },
+              },
+            ],
+            ending: 'You close the notebook. Ebbinghaus showed that forgetting follows a curve: steep at first, gentler later — and that reviewing flattens it. Over a century later, every flashcard app is built on his notebook.',
+          },
+          terms: [
+            { term: 'Forgetting curve', definition: 'Graph showing how memory of learned information declines over time.' },
+            { term: 'Hermann Ebbinghaus', definition: 'German psychologist (1850–1909) who pioneered experimental memory research.' },
+            { term: 'Nonsense syllable', definition: 'Meaningless letter combination like “DAX”, used to study memory without prior knowledge.' },
+            { term: 'Savings method', definition: 'Measuring memory by how much faster relearning is than original learning.' },
+            { term: 'Über das Gedächtnis', definition: 'Ebbinghaus’s 1885 book on memory, where the forgetting curve was published.' },
+          ],
+          facts: [
+            { statement: 'Ebbinghaus experimented mainly on himself.', isTrue: true, explain: 'He was both researcher and test subject.' },
+            { statement: 'Forgetting happens at a constant rate.', isTrue: false, explain: 'It is fastest right after learning, then slows down.' },
+            { statement: 'Ebbinghaus used meaningful poems as test material.', isTrue: false, explain: 'He used nonsense syllables to exclude meaning.' },
+            { statement: 'Reviewing makes the forgetting curve flatter.', isTrue: true, explain: 'Each review slows forgetting.' },
+            { statement: 'The forgetting curve was published in 1885.', isTrue: true, explain: 'In “Über das Gedächtnis”.' },
+            { statement: 'Relearning something forgotten takes as long as learning it the first time.', isTrue: false, explain: 'It is faster — that’s the “savings”.' },
+          ],
+          quiz: [
+            { question: 'Who discovered the forgetting curve?', options: ['Sigmund Freud', 'Hermann Ebbinghaus', 'Ivan Pavlov', 'William James'], answer: 1, explain: 'Hermann Ebbinghaus, in the 1880s.' },
+            { question: 'What material did Ebbinghaus memorise?', options: ['Poems', 'Phone numbers', 'Nonsense syllables', 'Pictures'], answer: 2, explain: 'Syllables like DAX and BOK.' },
+            { question: 'The forgetting curve is steepest…', options: ['…right after learning', '…after a year', '…in the middle', '…never; it is a straight line'], answer: 0, explain: 'Most loss happens early.' },
+            { question: 'What is the “savings method”?', options: ['A way to store notes', 'Measuring faster relearning', 'A budgeting technique', 'Sleeping after studying'], answer: 1, explain: 'Relearning needs fewer repetitions.' },
+            { question: 'What flattens the forgetting curve?', options: ['Coffee', 'Repeated review', 'Reading faster', 'Highlighting'], answer: 1, explain: 'Each review slows forgetting.' },
+          ],
+          cloze: [
+            { sentence: 'Ebbinghaus memorised lists of ___ syllables.', answer: 'nonsense', hint: 'They had no meaning.' },
+            { sentence: 'Forgetting is steepest right ___ learning.', answer: 'after', hint: 'Timing.' },
+            { sentence: 'Relearning is faster than first learning — Ebbinghaus called this ___.', answer: 'savings', hint: 'Like money in a bank.' },
+            { sentence: 'Each review makes the forgetting curve ___.', answer: 'flatter', hint: 'Opposite of steeper.' },
+          ],
+          sequences: [
+            { prompt: 'Put Ebbinghaus’s experiment in order', items: ['Learn a list of nonsense syllables perfectly', 'Wait a set amount of time', 'Test how much is still remembered', 'Relearn the list and count the repetitions needed'] },
+          ],
+          exam: [
+            { question: 'Why would real words have distorted Ebbinghaus’s results?', options: ['They are harder to pronounce', 'Their meaning and associations help memory', 'They take longer to write', 'They were not allowed in experiments'], answer: 1, explain: 'Meaningful material links to existing knowledge, which hides the “pure” forgetting rate.' },
+            { question: 'You learn vocabulary on Monday. When is a review most urgent?', options: ['In a month', 'Within the next day or so', 'Only right before the exam', 'Never — once learned is enough'], answer: 1, explain: 'Forgetting is fastest early, so an early review prevents the biggest loss.' },
+            { question: 'You “forgot” a list but relearn it in half the time. What does this show?', options: ['The memory was fully erased', 'Some memory remained (savings)', 'You learned a different list', 'Memory works backwards'], answer: 1, explain: 'Faster relearning shows that traces of the memory remained.' },
+            { question: 'Which pattern best describes the forgetting curve?', options: ['Linear decline', 'Rapid early drop, then levelling off', 'Slow drop, then a sudden crash', 'Rising over time'], answer: 1, explain: 'Steep at first, then gradually flattening.' },
+            { question: 'What effect does repeated review have over time?', options: ['Each review makes forgetting slower', 'Reviews only help once', 'Reviews speed up forgetting', 'No measurable effect'], answer: 0, explain: 'Each review flattens the curve further.' },
+            { question: 'Which was a weakness of Ebbinghaus’s research?', options: ['He had only one subject: himself', 'He used too many subjects', 'He used computers', 'He measured nothing'], answer: 0, explain: 'A single subject limits how far the results generalise — though they have been replicated since.' },
+          ],
+        },
+        {
+          title: 'Spaced Repetition',
+          emoji: '🔁',
+          sources: [{ source: 2, location: 'Overview; Applications' }, { source: 3, location: 'Method' }],
+          overview: [
+            'Cramming feels productive, but it fades fast. Spreading the same study time over **several sessions** makes memories last much longer. This is the **spacing effect**.',
+            '**Spaced repetition** turns that into a system: review just before you would forget, then wait **longer** each time. The **Leitner system** does it with boxes of flashcards; apps like Anki do it with algorithms such as **SM-2**.',
+            'It works best combined with **active recall** — testing yourself instead of re-reading.',
+          ],
+          keyPoints: [
+            'Spacing effect: spread-out study beats cramming for long-term memory.',
+            'Spaced repetition: review at increasing intervals.',
+            'Leitner system: cards move to later boxes when known, back to box 1 when missed.',
+            'SM-2 (by Piotr Woźniak, SuperMemo) calculates review intervals.',
+            'Active recall (testing yourself) beats re-reading.',
+          ],
+          story: {
+            title: 'The Box Under the Bed',
+            setting: 'Your exam is in three weeks. Your flatmate drags a dusty wooden box from under the bed. “This,” she says, “is how I passed anatomy.”',
+            scenes: [
+              {
+                heading: 'Cramming vs. spacing',
+                narration: ['“Last year I crammed for ten hours the night before,” she says. “Passed. A week later? Gone.”', '“This time I did ten hours too — but **spread over two weeks**. I still remember it.” That’s the **spacing effect**.'],
+                challenge: { prompt: 'Same 10 hours of study. Which plan gives the best long-term memory?', options: ['All 10 hours the night before', 'Spread over two weeks', 'Both are exactly equal', '5 hours, twice in one day'], answer: 1, explain: 'The spacing effect: distributed practice beats massed practice for long-term retention.' },
+              },
+              {
+                heading: 'The boxes',
+                narration: ['Inside are five compartments full of flashcards. “All new cards start in **box 1**. Box 1 I check every day. Box 2 every few days. Box 5 hardly ever.”', '“Know a card? It moves **one box up**. Miss it? Straight back to **box 1**.” This is the **Leitner system**, invented by Sebastian Leitner in the 1970s.'],
+                challenge: { prompt: 'You miss a card that sits in box 4. Where does it go?', options: ['Box 5', 'Stays in box 4', 'Back to box 1', 'Into the bin'], answer: 2, explain: 'In the Leitner system, missed cards go back to the first box to be reviewed often again.' },
+              },
+              {
+                heading: 'The algorithm',
+                narration: ['“Today, apps do the box-shuffling for you,” she says, showing her phone. An algorithm called **SM-2**, created by **Piotr Woźniak** for SuperMemo, calculates when each card is due.', 'Easy cards wait longer and longer. Hard ones come back soon.'],
+                challenge: { prompt: 'What does an algorithm like SM-2 decide?', options: ['Which font to use', 'When each card should be reviewed next', 'How many cards you may create', 'Your exam grade'], answer: 1, explain: 'SM-2 schedules the next review interval for each card based on how well you knew it.' },
+              },
+              {
+                heading: 'Don’t just re-read',
+                narration: ['You start flipping cards — but you peek at the answer first. She snatches the card away. “No! Say the answer **before** you flip.”', '“Trying to pull it out of your head is what makes it stick. That’s **active recall**.”'],
+                challenge: { prompt: 'Which study method uses active recall?', options: ['Re-reading your notes', 'Highlighting the textbook', 'Answering a flashcard before flipping it', 'Listening to a lecture twice'], answer: 2, explain: 'Active recall means retrieving the answer from memory yourself — testing, not re-reading.' },
+              },
+            ],
+            ending: 'Three weeks later you walk into the exam calm. Short, spaced sessions plus honest self-testing beat a panicked all-nighter — and you’ll still remember it next month.',
+          },
+          terms: [
+            { term: 'Spacing effect', definition: 'Learning spread over time is remembered better than the same learning crammed together.' },
+            { term: 'Spaced repetition', definition: 'Reviewing material at increasing intervals, just before it would be forgotten.' },
+            { term: 'Leitner system', definition: 'Flashcard boxes: known cards move up to less frequent boxes, missed ones return to box 1.' },
+            { term: 'SM-2', definition: 'Spaced-repetition scheduling algorithm by Piotr Woźniak, used in SuperMemo and adapted by Anki.' },
+            { term: 'Active recall', definition: 'Retrieving information from memory (self-testing) instead of passively reviewing it.' },
+            { term: 'Massed practice', definition: 'Studying in one long block — cramming.' },
+          ],
+          facts: [
+            { statement: 'Cramming is better than spacing for long-term memory.', isTrue: false, explain: 'Spacing wins for long-term retention.' },
+            { statement: 'In the Leitner system, a missed card goes back to box 1.', isTrue: true, explain: 'So it gets reviewed often again.' },
+            { statement: 'Spaced repetition uses shorter and shorter intervals.', isTrue: false, explain: 'Intervals get longer as you know a card better.' },
+            { statement: 'Re-reading notes is a form of active recall.', isTrue: false, explain: 'Active recall means retrieving from memory, e.g. self-testing.' },
+            { statement: 'SM-2 was created by Piotr Woźniak.', isTrue: true, explain: 'For the SuperMemo software.' },
+            { statement: 'Sebastian Leitner proposed his box system in the 1970s.', isTrue: true, explain: 'In his book “So lernt man lernen”.' },
+          ],
+          quiz: [
+            { question: 'What is the spacing effect?', options: ['Wide line spacing helps reading', 'Spread-out study beats cramming', 'Studying in silence helps', 'Short words are easier'], answer: 1, explain: 'Distributed practice improves long-term retention.' },
+            { question: 'In the Leitner system, a known card…', options: ['…moves one box up', '…goes back to box 1', '…is thrown away', '…stays forever'], answer: 0, explain: 'It moves to a box that is reviewed less often.' },
+            { question: 'Who created the SM-2 algorithm?', options: ['Hermann Ebbinghaus', 'Sebastian Leitner', 'Piotr Woźniak', 'Alan Baddeley'], answer: 2, explain: 'Piotr Woźniak, for SuperMemo.' },
+            { question: 'Which is active recall?', options: ['Highlighting', 'Re-reading', 'Self-quizzing', 'Copying notes'], answer: 2, explain: 'Retrieving from memory.' },
+            { question: 'As you master a card, its review interval…', options: ['…gets longer', '…gets shorter', '…stays fixed', '…is random'], answer: 0, explain: 'Intervals grow with each successful review.' },
+          ],
+          cloze: [
+            { sentence: 'Spreading study over time instead of cramming is called the ___ effect.', answer: 'spacing', hint: 'Space between sessions.' },
+            { sentence: 'In the Leitner system, a missed card returns to box ___.', answer: '1', hint: 'The first one.' },
+            { sentence: 'Testing yourself instead of re-reading is called active ___.', answer: 'recall', hint: 'Pulling it from memory.' },
+            { sentence: 'The SM-2 algorithm was written for the software ___.', answer: 'SuperMemo', hint: 'Super + memory.' },
+          ],
+          sequences: [
+            { prompt: 'Order the Leitner boxes from most to least frequently reviewed', items: ['Box 1 — daily', 'Box 2 — every few days', 'Box 3 — weekly', 'Box 4 — every two weeks', 'Box 5 — rarely'] },
+          ],
+          exam: [
+            { question: 'You have 6 hours to study for an exam in 3 weeks. The best plan?', options: ['6 hours the day before', 'Short sessions spread over the 3 weeks', '3 hours now, 3 hours in a year', 'Re-read the book once'], answer: 1, explain: 'Spacing the same time out gives better long-term retention.' },
+            { question: 'Why does spaced repetition increase intervals over time?', options: ['To save paper', 'Because each review makes forgetting slower', 'Because the exam gets closer', 'To make it harder on purpose only'], answer: 1, explain: 'Each review flattens the forgetting curve, so you can wait longer before the next one.' },
+            { question: 'A card in box 3 is answered correctly. Next it goes to…', options: ['Box 1', 'Box 2', 'Box 4', 'Box 3 again'], answer: 2, explain: 'Correct answers move a card one box up.' },
+            { question: 'Why is active recall more effective than re-reading?', options: ['It takes less effort', 'Retrieving strengthens the memory itself', 'It works only for languages', 'Re-reading damages memory'], answer: 1, explain: 'The act of retrieval strengthens the memory trace (the testing effect).' },
+            { question: 'Which connects spaced repetition to Ebbinghaus?', options: ['Both concern nonsense syllables only', 'Reviews are timed against the forgetting curve', 'Both were invented in the 2000s', 'There is no connection'], answer: 1, explain: 'Spaced repetition schedules reviews to land before you would forget, based on the forgetting curve.' },
+            { question: 'What does an app like Anki automate compared with the Leitner box?', options: ['Writing your cards', 'Scheduling when each card is due', 'Taking the exam', 'Choosing your subject'], answer: 1, explain: 'Algorithms like SM-2 compute the intervals the boxes approximate.' },
+          ],
+        },
+      ],
+    },
+    {
+      title: 'Attention and working memory',
+      blocks: [
+        {
+          title: 'Working Memory',
+          emoji: '🧮',
+          sources: [{ source: 4, location: 'Theories; Capacity' }],
+          overview: [
+            '**Working memory** is your mental workbench: the small space where you hold and juggle information right now — a phone number, the start of this sentence, steps of a sum.',
+            'In **1974 Baddeley and Hitch** described it as a team: a **central executive** that directs attention, a **phonological loop** for sounds and words, and a **visuospatial sketchpad** for images and space. In **2000** Baddeley added the **episodic buffer**, which links it all together and to long-term memory.',
+            'It is tiny. **George Miller** (1956) famously said “seven, plus or minus two” items; later research by **Nelson Cowan** suggests about **four chunks**. **Chunking** — grouping items into meaningful units — is how you cheat that limit.',
+          ],
+          keyPoints: [
+            'Working memory holds and manipulates information for a short time.',
+            'Baddeley & Hitch model (1974): central executive, phonological loop, visuospatial sketchpad.',
+            'Episodic buffer added by Baddeley in 2000.',
+            'Miller (1956): “seven, plus or minus two”.',
+            'Cowan: closer to about 4 chunks.',
+            'Chunking groups items to fit more in.',
+          ],
+          story: {
+            title: 'The Control Room',
+            setting: 'You shrink down and step inside a student’s head during an exam. There is a tiny control room — and it is very crowded.',
+            scenes: [
+              {
+                heading: 'The workbench',
+                narration: ['On a small desk lie the things the student is thinking about **right now**: a formula, the question, a half-finished answer. This desk is **working memory** — short-term space for holding and juggling information.'],
+                challenge: { prompt: 'What is working memory used for?', options: ['Storing childhood memories forever', 'Holding and manipulating information right now', 'Controlling heartbeat', 'Only remembering faces'], answer: 1, explain: 'Working memory is the short-term system for holding and working with current information.' },
+              },
+              {
+                heading: 'The team',
+                narration: ['A manager with a clipboard directs the work — the **central executive**, deciding where attention goes.', 'In one corner someone mutters words on repeat: the **phonological loop**. In another, someone sketches diagrams: the **visuospatial sketchpad**. Baddeley and Hitch drew this team in **1974**.'],
+                challenge: { prompt: 'You repeat a phone number under your breath. Which part is working?', options: ['Visuospatial sketchpad', 'Phonological loop', 'Central executive only', 'Long-term memory'], answer: 1, explain: 'The phonological loop holds sounds and words, often by inner rehearsal.' },
+              },
+              {
+                heading: 'The newcomer',
+                narration: ['A fourth worker joins, binding words, images and old memories into one scene. “Baddeley hired me in **2000**,” she says. “I’m the **episodic buffer**.”'],
+                challenge: { prompt: 'What did Baddeley add to the model in 2000?', options: ['The phonological loop', 'The episodic buffer', 'The central executive', 'The hippocampus'], answer: 1, explain: 'The episodic buffer integrates information across parts and with long-term memory.' },
+              },
+              {
+                heading: 'Too much on the desk',
+                narration: ['The student reads a long number: 4-9-1-7-2-0-3-8-6. Things start falling off the desk. Miller said we hold about **seven, plus or minus two** items; Cowan later argued it’s nearer **four chunks**.', 'Then the student groups it: 491 · 720 · 386. Three **chunks** — everything fits. That trick is **chunking**.'],
+                challenge: { prompt: 'Turning 491720386 into 491-720-386 is an example of…', options: ['Forgetting', 'Chunking', 'Spacing', 'Interference'], answer: 1, explain: 'Chunking groups items into bigger units so more fits in working memory.' },
+              },
+            ],
+            ending: 'You climb out. Working memory is a small, busy team with room for only a few chunks at a time — so give it less to juggle: chunk information, write things down, and do one thing at a time.',
+          },
+          terms: [
+            { term: 'Working memory', definition: 'Limited system that temporarily holds and manipulates information.' },
+            { term: 'Central executive', definition: 'Component that controls attention and coordinates the other parts of working memory.' },
+            { term: 'Phonological loop', definition: 'Holds verbal and auditory information, e.g. by inner rehearsal.' },
+            { term: 'Visuospatial sketchpad', definition: 'Holds visual and spatial information.' },
+            { term: 'Episodic buffer', definition: 'Added in 2000; integrates information across components and with long-term memory.' },
+            { term: 'Chunking', definition: 'Grouping items into meaningful units to remember more.' },
+          ],
+          facts: [
+            { statement: 'Baddeley and Hitch proposed their model in 1974.', isTrue: true, explain: 'The multicomponent model of working memory.' },
+            { statement: 'The episodic buffer was part of the original 1974 model.', isTrue: false, explain: 'It was added in 2000.' },
+            { statement: 'Miller suggested a capacity of about seven, plus or minus two.', isTrue: true, explain: 'In his 1956 paper.' },
+            { statement: 'Cowan argued working memory holds about 20 chunks.', isTrue: false, explain: 'About four chunks.' },
+            { statement: 'The visuospatial sketchpad handles words and sounds.', isTrue: false, explain: 'That is the phonological loop.' },
+            { statement: 'Chunking can increase how much you remember.', isTrue: true, explain: 'Grouping turns many items into fewer units.' },
+          ],
+          quiz: [
+            { question: 'Who proposed the multicomponent model of working memory?', options: ['Miller', 'Baddeley & Hitch', 'Ebbinghaus', 'Cowan'], answer: 1, explain: 'Alan Baddeley and Graham Hitch, 1974.' },
+            { question: 'Which part directs attention?', options: ['Phonological loop', 'Central executive', 'Episodic buffer', 'Visuospatial sketchpad'], answer: 1, explain: 'The central executive.' },
+            { question: 'Picturing the route to your friend’s house uses…', options: ['The phonological loop', 'The visuospatial sketchpad', 'Long-term storage only', 'The savings method'], answer: 1, explain: 'Visual and spatial information.' },
+            { question: 'Miller’s famous number was…', options: ['Three', 'Seven, plus or minus two', 'Twelve', 'Unlimited'], answer: 1, explain: 'From his 1956 paper.' },
+            { question: 'What does chunking do?', options: ['Deletes information', 'Groups items into bigger units', 'Speeds up reading', 'Repeats items aloud'], answer: 1, explain: 'More fits when items are grouped.' },
+          ],
+          cloze: [
+            { sentence: 'The part of working memory that controls attention is the central ___.', answer: 'executive', hint: 'Like a CEO.' },
+            { sentence: 'The phonological ___ stores words and sounds.', answer: 'loop', hint: 'It repeats.' },
+            { sentence: 'Baddeley added the episodic ___ in 2000.', answer: 'buffer', hint: 'A holding space.' },
+            { sentence: 'Grouping items into meaningful units is called ___.', answer: 'chunking', hint: 'Chunks.' },
+          ],
+          sequences: [
+            { prompt: 'Order these events in time', items: ['Ebbinghaus publishes the forgetting curve (1885)', 'Miller’s “seven, plus or minus two” (1956)', 'Baddeley & Hitch working-memory model (1974)', 'Episodic buffer added (2000)'] },
+          ],
+          exam: [
+            { question: 'You do mental arithmetic while someone talks to you, and lose track. Why?', options: ['Long-term memory is full', 'Both tasks compete for limited working memory', 'The episodic buffer is switched off', 'Chunking stopped working'], answer: 1, explain: 'Working memory has very limited capacity; two verbal tasks compete for it.' },
+            { question: 'Which change to the model happened in 2000?', options: ['The loop was removed', 'The episodic buffer was added', 'Capacity was set to 20', 'The sketchpad was renamed'], answer: 1, explain: 'Baddeley added the episodic buffer.' },
+            { question: 'Why does writing a to-do list help people with a busy mind?', options: ['It makes long-term memory bigger', 'It moves items out of limited working memory', 'It trains the phonological loop', 'It has no effect'], answer: 1, explain: 'Externalising information frees working memory for the task itself.' },
+            { question: 'Which is the best example of chunking?', options: ['Reading a list twice', 'Remembering FBI-CIA-NASA instead of 10 separate letters', 'Studying at night', 'Using a highlighter'], answer: 1, explain: 'Letters grouped into known acronyms become 3 chunks.' },
+            { question: 'Compared with Miller, Cowan’s estimate of capacity is…', options: ['Larger', 'Smaller — about four chunks', 'The same', 'Unlimited'], answer: 1, explain: 'Cowan suggests about 4 chunks.' },
+            { question: 'Remembering a map layout and a song lyric at once works better than two lyrics. Why?', options: ['They use different subsystems (sketchpad vs. loop)', 'Maps are easier', 'Songs are stored in long-term memory', 'Coincidence'], answer: 0, explain: 'Visual-spatial and verbal information use separate components, so they interfere less.' },
+          ],
+        },
+      ],
+    },
+  ],
+};

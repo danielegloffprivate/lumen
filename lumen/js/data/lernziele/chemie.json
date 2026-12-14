@@ -1,0 +1,269 @@
+{
+  "id": "chemie",
+  "title": "Chemie (Grundlagenfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 4.5, S. 38–41",
+  "exam": {
+    "written": "80 Min., schriftlich; Taschenrechner, numerische Tafeln und Formelsammlung erlaubt (ohne persönliche Notizen); fächerübergreifende Fragen möglich",
+    "oral": ""
+  },
+  "lernziele": [
+    {
+      "id": "chemie-01",
+      "area": "Stoffe",
+      "text": "Reinstoff, Gemisch, Lösung, homogenes und heterogenes Stoffsystem sowie Phase definieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-02",
+      "area": "Stoffe",
+      "text": "Filtration und Destillation beschreiben und auf der Teilchenebene erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-03",
+      "area": "Stoffe",
+      "text": "Stoffeigenschaften (Löslichkeit, Schmelz- und Siedetemperatur, Härte, Sprödigkeit, Duktilität, Leitfähigkeit) von Ionen-, Molekül-, Atomgitter-Verbindungen und Metallen aus Bindungsart und zwischenmolekularen Kräften interpretieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-04",
+      "area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+      "text": "Das Kern-Hülle-Modell und das Schalenmodell beschreiben",
+      "ext": false
+    },
+    {
+      "id": "chemie-05",
+      "area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+      "text": "Element und Isotope definieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-06",
+      "area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+      "text": "Mit der Ordnungszahl Element, Kernladung und Zahl der Valenzelektronen eines Atoms angeben",
+      "ext": false
+    },
+    {
+      "id": "chemie-07",
+      "area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+      "text": "Atommasse definieren und Metalle von Nichtmetallen unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "chemie-08",
+      "area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+      "text": "Die Ursache der Periodizität der Elementeigenschaften im Periodensystem angeben",
+      "ext": false
+    },
+    {
+      "id": "chemie-09",
+      "area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+      "text": "Die Lewis-Schreibweise der Hauptgruppenatome aufstellen",
+      "ext": false
+    },
+    {
+      "id": "chemie-10",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Das Zustandekommen der kovalenten Bindung (Elektronenpaarbindung) zwischen Nichtmetallatomen erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-11",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Lewis- und Skelett-Formeln einfacher Moleküle zeichnen und die Oktettregel anwenden",
+      "ext": false
+    },
+    {
+      "id": "chemie-12",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Die räumliche Gestalt eines Moleküls mit einem geeigneten Modell angeben",
+      "ext": false
+    },
+    {
+      "id": "chemie-13",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Polarität von Elektronenpaarbindungen und polare Moleküle mithilfe der Elektronegativität erkennen",
+      "ext": false
+    },
+    {
+      "id": "chemie-14",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Wasserstoffbrücken erkennen und ihre Bedeutung am Beispiel Wasser und Molekülen des Lebens aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "chemie-15",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Ladungen wichtiger einatomiger Ionen angeben und daraus Salzformeln ableiten und Salze benennen",
+      "ext": false
+    },
+    {
+      "id": "chemie-16",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Namen und Formeln von Sulfat-, Phosphat-, Nitrat- und Carbonat-Ion nennen",
+      "ext": false
+    },
+    {
+      "id": "chemie-17",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Die Vorgänge beim Lösen eines Salzes qualitativ erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-18",
+      "area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+      "text": "Elektrische Leitfähigkeit und Duktilität der Metalle mit einem einfachen Modell erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-19",
+      "area": "Reaktionen: Stöchiometrie und Energetik",
+      "text": "Mol, Molmasse und molare Konzentration definieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-20",
+      "area": "Reaktionen: Stöchiometrie und Energetik",
+      "text": "Reaktionsgleichungen formulieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-21",
+      "area": "Reaktionen: Stöchiometrie und Energetik",
+      "text": "Bei einfachen Reaktionen molekularer Stoffe abschätzen, ob sie exotherm oder endotherm verlaufen",
+      "ext": false
+    },
+    {
+      "id": "chemie-22",
+      "area": "Reaktionen: Stöchiometrie und Energetik",
+      "text": "Die Wirkung eines Katalysators erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-23",
+      "area": "Reaktionen: Chemisches Gleichgewicht",
+      "text": "Das chemische Gleichgewicht als dynamisches Phänomen erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-24",
+      "area": "Reaktionen: Chemisches Gleichgewicht",
+      "text": "Gleichgewichtsverschiebungen nach Le Châtelier bei Konzentrations-, Druck- und Wärmeänderung voraussagen",
+      "ext": false
+    },
+    {
+      "id": "chemie-25",
+      "area": "Reaktionen: Protolyse",
+      "text": "Säuren und Basen nach Brønsted als Protonenspender und -empfänger definieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-26",
+      "area": "Reaktionen: Protolyse",
+      "text": "Protolysegleichgewichte formulieren und mit der Säure/Base-Tabelle die Gleichgewichtslage bestimmen",
+      "ext": false
+    },
+    {
+      "id": "chemie-27",
+      "area": "Reaktionen: Protolyse",
+      "text": "Den pH-Wert definieren, Hydroniumionen-Konzentrationen angeben und Lösungen starker Säuren und Basen auf der pH-Skala einordnen",
+      "ext": false
+    },
+    {
+      "id": "chemie-28",
+      "area": "Reaktionen: Protolyse",
+      "text": "Die Rolle von pH-Indikatoren qualitativ beschreiben",
+      "ext": false
+    },
+    {
+      "id": "chemie-29",
+      "area": "Reaktionen: Redox-Reaktionen",
+      "text": "Oxidation und Reduktion definieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-30",
+      "area": "Reaktionen: Redox-Reaktionen",
+      "text": "Redoxgleichungen einfacher Vorgänge (Metalle mit Nichtmetallen, Verbrennungen) formulieren und mit Oxidationszahlen identifizieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-31",
+      "area": "Anwendungen: Organische Chemie",
+      "text": "Die Vielfalt der Kohlenstoffverbindungen erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-32",
+      "area": "Anwendungen: Organische Chemie",
+      "text": "Alkane, Alkene, Alkine und Benzol (Namen, einfache Eigenschaften) beschreiben",
+      "ext": false
+    },
+    {
+      "id": "chemie-33",
+      "area": "Anwendungen: Organische Chemie",
+      "text": "Konstitutionsisomerie definieren und an einfachen Beispielen erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-34",
+      "area": "Anwendungen: Organische Chemie",
+      "text": "Funktionelle Gruppen von Alkoholen, Carbonsäuren, Estern, Aminen und Aminosäuren angeben",
+      "ext": false
+    },
+    {
+      "id": "chemie-35",
+      "area": "Anwendungen: Organische Chemie",
+      "text": "Einfachen Molekülen dieser Stoffklassen IUPAC-Namen zuordnen und aus Namen die Lewisformel ableiten",
+      "ext": false
+    },
+    {
+      "id": "chemie-36",
+      "area": "Anwendungen: Organische Chemie",
+      "text": "Substitution (Alkane), Addition (Alkene, inkl. Polymerisation) und Kondensation (Veresterung) ohne Mechanismen formulieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-37",
+      "area": "Anwendungen: Chemie des Lebens",
+      "text": "Die Synthese von Fetten aus Glycerin und Fettsäuren skizzieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-38",
+      "area": "Anwendungen: Chemie des Lebens",
+      "text": "Herstellung und Wirkungsweise von Seifen erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-39",
+      "area": "Anwendungen: Chemie des Lebens",
+      "text": "Den Aufbau von Glucose, Stärke und Cellulose mit einem vereinfachten Modell beschreiben",
+      "ext": false
+    },
+    {
+      "id": "chemie-40",
+      "area": "Anwendungen: Chemie des Lebens",
+      "text": "Die Kondensation von Monosacchariden zu Polysacchariden aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "chemie-41",
+      "area": "Anwendungen: Chemie des Lebens",
+      "text": "Die Strukturformel einer allgemeinen Aminosäure zeichnen und die Peptidbildung mit Lewisformeln formulieren",
+      "ext": false
+    },
+    {
+      "id": "chemie-42",
+      "area": "Anwendungen: Chemie und Umwelt",
+      "text": "Die Herkunft der Luftschadstoffe CO, CO2, SO2, NOx und O3 nennen und die Bildung von saurem Regen erklären",
+      "ext": false
+    },
+    {
+      "id": "chemie-43",
+      "area": "Anwendungen: Chemie und Umwelt",
+      "text": "Die Umweltverträglichkeit der Verbrennung von Stoffen (z.B. PVC, PET) anhand ihrer chemischen Formel beurteilen",
+      "ext": false
+    }
+  ]
+}

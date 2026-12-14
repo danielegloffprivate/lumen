@@ -1,0 +1,173 @@
+{
+  "id": "ef-physik",
+  "title": "Physik (Ergänzungsfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 8.6, S. 120–121 (2 von 4 Themen wählen)",
+  "exam": {
+    "written": "",
+    "oral": "15 Min. mündlich, 15 Min. Vorbereitung; Prüfung zu einem der bei der Anmeldung gewählten Kapitel; Fragen können Dokumente oder Gegenstände betreffen"
+  },
+  "lernziele": [
+    {
+      "id": "ef-physik-01",
+      "area": "Schwingungen, Wellen und Wellenmodell des Lichts",
+      "text": "Harmonische Schwingung und harmonische Oszillatoren (Federpendel, mathematisches und physisches Pendel) mit zugehörigen Differentialgleichungen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-02",
+      "area": "Schwingungen, Wellen und Wellenmodell des Lichts",
+      "text": "Freie, gedämpfte und erzwungene Schwingungen sowie Resonanz erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-03",
+      "area": "Schwingungen, Wellen und Wellenmodell des Lichts",
+      "text": "Den Dopplereffekt erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-04",
+      "area": "Schwingungen, Wellen und Wellenmodell des Lichts",
+      "text": "Harmonische, mechanische, Schall- und elektromagnetische Wellen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-05",
+      "area": "Schwingungen, Wellen und Wellenmodell des Lichts",
+      "text": "Überlagerung und Interferenz, Schwebungen, stehende Wellen, Doppelspalt und dünne Schichten erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-06",
+      "area": "Schwingungen, Wellen und Wellenmodell des Lichts",
+      "text": "Mit dem Prinzip von Huygens Spiegelung, Brechung und Beugung am Spalt erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-07",
+      "area": "Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+      "text": "Impuls als Vektor bei Stossproblemen anwenden (vollkommen elastischer und unelastischer zentraler Stoss)",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-08",
+      "area": "Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+      "text": "Geradlinige und gekrümmte Bewegungen (schiefer Wurf, Kreisbewegung) mit Komponentenzerlegung behandeln",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-09",
+      "area": "Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+      "text": "Arbeit und potentielle Energie bei Feder, Schwerefeld und elektrischem Feld berechnen, auch einfache Fälle mit Linienintegralen",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-10",
+      "area": "Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+      "text": "Moment einer Kraft und Schwerpunkt in der Statik des starren Körpers behandeln",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-11",
+      "area": "Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+      "text": "Trägheitsmoment (Anwendung auf Keplergesetze), Satz von Steiner, Rotationsenergie und Drehimpuls als Vektor anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-12",
+      "area": "Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+      "text": "Druck und Temperatur im kinetischen Gasmodell berechnen und die innere Energie beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-13",
+      "area": "Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+      "text": "Ersten und zweiten Hauptsatz der Wärmelehre und ihre Bedeutung im Alltag erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-14",
+      "area": "Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+      "text": "Wärme-Arbeits-Maschinen, Wärmepumpe und Kältemaschine sowie deren Effizienz in Theorie und Praxis erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-15",
+      "area": "Elektrizität und Magnetismus",
+      "text": "Das elektrische Feld für einfache Ladungsanordnungen vektoriell behandeln und das Gauss'sche Gesetz anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-16",
+      "area": "Elektrizität und Magnetismus",
+      "text": "Ladung und Entladung eines Kondensators beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-17",
+      "area": "Elektrizität und Magnetismus",
+      "text": "Magnetische Feldstärke bei einfachen Stromverteilungen bestimmen (Ampère'sches Gesetz: gerader Draht, Solenoid, Torusspule)",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-18",
+      "area": "Elektrizität und Magnetismus",
+      "text": "Die Bewegung eines geladenen Teilchens im elektrischen und magnetischen Feld beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-19",
+      "area": "Elektrizität und Magnetismus",
+      "text": "Die Kraft auf einen stromdurchflossenen Leiter berechnen",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-20",
+      "area": "Elektrizität und Magnetismus",
+      "text": "Magnetischen Fluss (inkl. einfacher Flächenintegrale) und magnetische Induktion erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-21",
+      "area": "Physik des zwanzigsten Jahrhunderts",
+      "text": "Die spezielle Relativitätstheorie erläutern: Lichtgeschwindigkeit, Zeitdilatation, Längenkontraktion",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-22",
+      "area": "Physik des zwanzigsten Jahrhunderts",
+      "text": "Kinetische Energie relativistischer Teilchen und E = mc² anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-23",
+      "area": "Physik des zwanzigsten Jahrhunderts",
+      "text": "Die Strahlung des Schwarzen Körpers mit Wien'schem Gesetz und Stefan-Boltzmann-Gesetz beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-24",
+      "area": "Physik des zwanzigsten Jahrhunderts",
+      "text": "Impuls und Energie des Photons berechnen",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-25",
+      "area": "Physik des zwanzigsten Jahrhunderts",
+      "text": "Welle-Teilchen-Dualität, Materiewellen und Heisenberg'sche Unschärferelation erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-26",
+      "area": "Physik des zwanzigsten Jahrhunderts",
+      "text": "Das Wasserstoffatom und sein Spektrum nach Bohr beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-physik-27",
+      "area": "Physik des zwanzigsten Jahrhunderts",
+      "text": "Kernfusion und Kernspaltung sowie Bindungsenergie und Massendefekt erklären",
+      "ext": false
+    }
+  ]
+}

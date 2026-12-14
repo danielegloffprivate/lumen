@@ -1,0 +1,455 @@
+{
+  "id": "sf-bio-chemie",
+  "title": "Biologie und Chemie (Schwerpunktfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 7.1, S. 81–86",
+  "exam": {
+    "written": "3 Std.: fächerübergreifender Teil (60 Min., 1/3 der Punkte) und fachspezifischer Teil (120 Min., 2/3); Taschenrechner, Tafeln und Formelsammlungen erlaubt",
+    "oral": "15 Min. (gleich lange Vorbereitung) in gewählter Disziplin Biologie oder Chemie; Aufgaben zu mindestens zwei Themen"
+  },
+  "lernziele": [
+    {
+      "id": "sf-bio-chemie-01",
+      "area": "Ziele und Verknüpfung",
+      "text": "Die Kenntnisse und Fähigkeiten der Grundlagenfächer Biologie und Chemie vertieft anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-02",
+      "area": "Ziele und Verknüpfung",
+      "text": "Vertiefte Kenntnisse über biologische und chemische Vorgänge im menschlichen Körper und in der Umwelt darlegen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-03",
+      "area": "Ziele und Verknüpfung",
+      "text": "Einige moderne Techniken im Zusammenhang mit dem Programm erläutern",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-04",
+      "area": "Ziele und Verknüpfung",
+      "text": "Zusammenhänge zwischen den verschiedenen Kapiteln des Biologie- und Chemieprogramms herstellen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-05",
+      "area": "Ziele und Verknüpfung",
+      "text": "Populärwissenschaftliche Texte zu Biologie und Chemie beurteilen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-06",
+      "area": "Genetik (Biologie)",
+      "text": "Ergebnisse von Kreuzungen bei einfachen Erbgängen interpretieren",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-07",
+      "area": "Genetik (Biologie)",
+      "text": "Kreuzungsergebnisse bei Erbgängen mit Koppelung und Crossing-over interpretieren",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-08",
+      "area": "Genetik (Biologie)",
+      "text": "Chromosomenkarten deuten",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-09",
+      "area": "Genetik (Biologie)",
+      "text": "Den Einfluss des Milieus auf Phänotypen (Modifikationen) erkennen, z. B. Körpergrösse, Zwillinge, Standorteinfluss bei Pflanzen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-10",
+      "area": "Genetik (Biologie)",
+      "text": "Folgen von Mutationen und genetischer Variabilität diskutieren",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-11",
+      "area": "Genetik (Biologie)",
+      "text": "Das Prinzip der Genregulation am Operon-Modell erläutern",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-12",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Die Anatomie des Harnsystems beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-13",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Die Physiologie des Harnsystems entwickeln und erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-14",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Die Regulation von Körpervorgängen durch Hypothalamus, Hypophyse, Schilddrüse (Thyroxin) und Nebennieren (Stress) beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-15",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Entstehung und Weiterleitung von Nervenimpulsen mit Ionenverschiebungen erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-16",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Die Anatomie des Hörorgans beschreiben und die Physiologie des Hörapparates erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-17",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Geruchsinn und Geschmacksinn erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-18",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Die Sinne der Haut beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-19",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Anatomie und Physiologie der quergestreiften Muskeln, des Herzmuskels und der glatten Muskeln beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-20",
+      "area": "Bau und Funktion des menschlichen Körpers (Biologie)",
+      "text": "Anatomie und Physiologie gesunder Organe darlegen; Pathologisches nur zur Erklärung der normalen Funktion einbeziehen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-21",
+      "area": "Beziehungen zwischen Organismen und Umwelt (Biologie)",
+      "text": "Die phylogenetische Verwandtschaft von Organismen durch Vergleich von DNS-Abschnitten aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-22",
+      "area": "Beziehungen zwischen Organismen und Umwelt (Biologie)",
+      "text": "Die Häufigkeitsentwicklung eines Allels unter Selektion oder genetischer Drift mit dem Hardy-Weinberg-Gesetz abschätzen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-23",
+      "area": "Beziehungen zwischen Organismen und Umwelt (Biologie)",
+      "text": "Probleme der Luft-, Gewässer- und Bodenverschmutzung diskutieren",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-24",
+      "area": "Allgemeine Chemie",
+      "text": "Den Aufbau des Periodensystems der Elemente erläutern",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-25",
+      "area": "Allgemeine Chemie",
+      "text": "Den Bau der Atomhülle mit den Unterschalen s, p, d und f erläutern",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-26",
+      "area": "Allgemeine Chemie",
+      "text": "Einfache stöchiometrische Berechnungen durchführen, auch für Reaktionen mit Gasen bei Standardbedingungen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-27",
+      "area": "Reaktionslehre",
+      "text": "Eine Messmethode zur Bestimmung der Reaktionsenthalpie angeben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-28",
+      "area": "Reaktionslehre",
+      "text": "Die Reaktionsenthalpie einfacher Reaktionen aus Bildungsenthalpien berechnen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-29",
+      "area": "Reaktionslehre",
+      "text": "Den freiwilligen Ablauf einer endothermen Reaktion mit der Entropie qualitativ deuten",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-30",
+      "area": "Reaktionslehre",
+      "text": "Den Einfluss von Konzentration, Temperatur und Zerteilungsgrad auf die Reaktionsgeschwindigkeit an Beispielen erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-31",
+      "area": "Reaktionslehre",
+      "text": "Die Wirkung von Katalysatoren, Enzyme eingeschlossen, beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-32",
+      "area": "Reaktionslehre",
+      "text": "Umkehrbarkeit chemischer Reaktionen und Einstellung des chemischen Gleichgewichts an Beispielen erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-33",
+      "area": "Reaktionslehre",
+      "text": "Das Gleichgewicht als dynamisches Phänomen mit gleich schneller Hin- und Rückreaktion erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-34",
+      "area": "Reaktionslehre",
+      "text": "Das Massenwirkungsgesetz formulieren und interpretieren",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-35",
+      "area": "Reaktionslehre",
+      "text": "Das Gleichgewicht schwerlöslicher Salze mit dem Löslichkeitsprodukt beschreiben und daraus die Sättigungskonzentration berechnen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-36",
+      "area": "Protolysen",
+      "text": "Das Massenwirkungsgesetz auf die Autoprotolyse des Wassers anwenden und das Ionenprodukt KW aufstellen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-37",
+      "area": "Protolysen",
+      "text": "Das Massenwirkungsgesetz auf Protolysen beliebiger Säuren und Basen anwenden (pKS- und pKB-Werte)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-38",
+      "area": "Protolysen",
+      "text": "pH-Werte von Lösungen schwacher Säuren und Basen berechnen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-39",
+      "area": "Protolysen",
+      "text": "Die Titration als Messmethode erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-40",
+      "area": "Protolysen",
+      "text": "Aus einer Titrationskurve die Konzentration von Säure bzw. Base berechnen und den pKS-Wert herauslesen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-41",
+      "area": "Protolysen",
+      "text": "Zusammensetzung und Wirkung von Pufferlösungen angeben und ihre Bedeutung für die Umwelt aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-42",
+      "area": "Protolysen",
+      "text": "pH-Werte von Pufferlösungen berechnen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-43",
+      "area": "Redoxreaktionen",
+      "text": "Den Aufbau eines galvanischen Elements zeichnen und die Spannung als Potentialdifferenz der Halbelemente erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-44",
+      "area": "Redoxreaktionen",
+      "text": "Standardpotentiale als Differenz zum Wasserstoff-Halbelement definieren",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-45",
+      "area": "Redoxreaktionen",
+      "text": "Standardpotentiale zur Erklärung von Batterien, Akkumulatoren und Korrosion anwenden",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-46",
+      "area": "Redoxreaktionen",
+      "text": "Die Erscheinung der Elektrolyse beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-47",
+      "area": "Organische Chemie",
+      "text": "Die besonderen Eigenschaften aromatischer Verbindungen mit dem Modell der Mesomerie erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-48",
+      "area": "Organische Chemie",
+      "text": "Alkohole, Carbonsäuren, Ester, Amine, Aminosäuren, Aldehyde, Amide und Ketone erkennen, benennen und ihre charakteristischen Reaktionen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-49",
+      "area": "Organische Chemie",
+      "text": "Cis/Trans-Isomerie und Chiralität an einfachen Beispielen erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-50",
+      "area": "Organische Chemie",
+      "text": "Das Prinzip radikalischer, nucleophiler und elektrophiler organischer Reaktionen darlegen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-51",
+      "area": "Organische Chemie",
+      "text": "Ablauf einer Polymerisation und einer Polykondensation mit Lewis-Formeln erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-52",
+      "area": "Organische Chemie",
+      "text": "Von PE, PVC und PET Monomer und Polymerausschnitt aufzeichnen und Eigenschaften aus der Struktur ableiten",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-53",
+      "area": "Organische Chemie",
+      "text": "Anwendungen von Kunststoffen im Alltag angeben und Möglichkeiten der Beseitigung diskutieren",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-54",
+      "area": "Biochemie",
+      "text": "Primär-, Sekundär- und Tertiärstruktur der Proteine beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-55",
+      "area": "Biochemie",
+      "text": "Intramolekulare Kräfte in Proteinstrukturen benennen und erläutern",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-56",
+      "area": "Biochemie",
+      "text": "Offenkettige und ringförmige Form von Glukose erkennen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-57",
+      "area": "Biochemie",
+      "text": "Die Kondensation von Monosacchariden zu Di- und Polysacchariden erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-58",
+      "area": "Biochemie",
+      "text": "Die Veresterung von Glycerin mit verschiedenen Fettsäuren formelmässig darstellen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-59",
+      "area": "Biochemie",
+      "text": "Die Verseifung von Fetten formelmässig darstellen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-60",
+      "area": "Biochemie",
+      "text": "Struktur und Wirkungsweise von Tensiden beschreiben",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-61",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Phänomene möglichst genau beschreiben und glaubwürdige Hypothesen zu deren Erklärung formulieren",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-62",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Probleme ganzheitlich mit Methoden mehrerer Naturwissenschaften angehen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-63",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Aus populärwissenschaftlichen Publikationen Biologie- und Chemie-Elemente herauslesen, gliedern und verwenden, und Schlussfolgerungen ziehen",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-64",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Kohlenstoff auf unserem Planeten erklären (organische Moleküle, Verbrennung, Kohlenstoffkreislauf, Treibhauseffekt, Energietransfer)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-65",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Sauerstoff auf unserem Planeten erklären (Ursprung, Rolle bei Lebewesen, Verbrennung, Ozon)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-66",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Stickstoff auf unserem Planeten erklären (Stickstoffverbindungen, Dünger, Nahrungskette, Bakterien, Proteine, Verdauung, Synthese)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-67",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Eigenschaften und Bedeutung des Wassers für Lebewesen erklären (Zustände, Kreislauf, Lösungsmittel, Wärmeregulator, Osmose, Transport, pH)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-68",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Anpassung von Individuen und Arten an biotische und abiotische Umweltfaktoren erklären",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-69",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Auswirkungen der biologischen Abbaubarkeit von Molekülen beurteilen (Phosphate, FCKW, Kunststoffe, Erdöllager)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-70",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Enzyme erklären (Katalysatoren, Reaktionsgeschwindigkeit, Funktionsbedingungen)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-71",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Chemische Bindungen und ihre biologische Bedeutung erläutern (Empfindlichkeit von DNS, RNS, ATP, Kohlenmonoxid, Peptidbindung, Ester)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-72",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Blut erklären (Transport, Stoffaustausch, Regulation des Blutdrucks)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-73",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Den Bewegungsapparat erklären (Knochen, Muskeln, chemische Reaktionen, Energie)",
+      "ext": false
+    },
+    {
+      "id": "sf-bio-chemie-74",
+      "area": "Fächerübergreifende Aspekte",
+      "text": "Die Nieren erklären (Regulationsmodell, Osmose, Diffusion, Konzentration, Löslichkeit, aktiver und passiver Transport)",
+      "ext": false
+    }
+  ]
+}

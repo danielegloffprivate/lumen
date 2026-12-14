@@ -1,0 +1,31 @@
+{
+  "id": "sf-ppp",
+  "title": "Philosophie und Pädagogik/Psychologie (Schwerpunktfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 7.4, S. 99–113",
+  "exam": { "written": "3 Std.; interdisziplinärer Teil (ein Drittel der Punkte) und fachspezifischer Teil (Philosophie oder Psychologie/Pädagogik, je das Gegenteil des mündlichen Fachs); jeweils Primärtext mit Verständnisfragen, Begriffsklärungen, Vergleichen", "oral": "15 Min. (plus gleich lange Vorbereitung) in Philosophie oder Psychologie/Pädagogik zu einem gewählten Werk (3 Punkte laut Werkliste); Textausschnitt von ca. einer A4-Seite" },
+  "lernziele": [
+    { "id": "sf-ppp-01", "area": "Wesen des Menschen: Ursprung der Philosophie", "text": "Auf die Frage, was Philosophie sei und wo ihr Ursprung liege, zwei verschiedene Antworten geben", "ext": false },
+    { "id": "sf-ppp-02", "area": "Wesen des Menschen: Ursprung der Philosophie", "text": "In Bezug auf Selbstverständlichkeiten Zweifel anbringen und die entsprechende Haltung bei Sokrates (sokratische Methode, Mäeutik) beschreiben", "ext": false },
+    { "id": "sf-ppp-03", "area": "Wesen des Menschen: Ursprung der Philosophie", "text": "Den methodischen Zweifel von Descartes darlegen", "ext": false },
+    { "id": "sf-ppp-04", "area": "Wesen des Menschen: Ursprung der Philosophie", "text": "Die Fragestellungen erläutern, die bei Platon und Aristoteles zu zwei verschiedenen Arten von Metaphysik führen", "ext": false },
+    { "id": "sf-ppp-05", "area": "Wesen des Menschen: Ursprung der Philosophie", "text": "Auf die Frage, was Ontologie sei, eine mögliche Antwort geben", "ext": false },
+    { "id": "sf-ppp-06", "area": "Wesen des Menschen: Persönlichkeitstheorien", "text": "Einige wichtige Fragestellungen der Psychologie und der Pädagogik formulieren", "ext": false },
+    { "id": "sf-ppp-07", "area": "Wesen des Menschen: Persönlichkeitstheorien", "text": "Behavioristische, psychoanalytische, kognitive und humanistische Persönlichkeitstheorien beschreiben und Unterschiede in Grundlegung und Vorgehensweise zeigen", "ext": false },
+    { "id": "sf-ppp-08", "area": "Möglichkeiten und Grenzen der Erkenntnis: Epistemologie", "text": "Die Erkenntnistheorien von Platon, Aristoteles, Descartes, Kant, Wittgenstein und Popper in den Grundzügen darstellen und voneinander unterscheiden", "ext": false },
+    { "id": "sf-ppp-09", "area": "Möglichkeiten und Grenzen der Erkenntnis: Epistemologie", "text": "Bei der Lektüre eines Textes die Zugehörigkeit zu einer dieser Erkenntnistheorien erkennen und begründen", "ext": false },
+    { "id": "sf-ppp-10", "area": "Möglichkeiten und Grenzen der Erkenntnis: Entwicklung und Pädagogik", "text": "Den Unterschied zwischen präoperativem und formal-operativem Denken in Piagets Entwicklungspsychologie zeigen", "ext": false },
+    { "id": "sf-ppp-11", "area": "Möglichkeiten und Grenzen der Erkenntnis: Entwicklung und Pädagogik", "text": "Erläutern, wie geisteswissenschaftliche Pädagogik (Nohl), Kunstpädagogik (Steiner), Reformpädagogik (Montessori) und empirische Erziehungswissenschaft zu Erkenntnissen kommen", "ext": false },
+    { "id": "sf-ppp-12", "area": "Ich und die Anderen: Ethik", "text": "Deontologie (Kant), eudämonistisches Modell (Aristoteles) und Utilitarismus (Bentham, Mill) als ethische Theorien vergleichen", "ext": false },
+    { "id": "sf-ppp-13", "area": "Ich und die Anderen: Ethik", "text": "Zwei politische Theorien (z. B. Rousseau, Hobbes, Marx, Rawls, Arendt) voneinander abheben und in ihren historischen Bedingungszusammenhang stellen", "ext": false },
+    { "id": "sf-ppp-14", "area": "Ich und die Anderen: Ethik", "text": "Ethische Dilemmata formulieren und ein begründetes moralisches Urteil abgeben", "ext": false },
+    { "id": "sf-ppp-15", "area": "Ich und die Anderen: Sozialpädagogik und Sozialpsychologie", "text": "Gedanken aus Pestalozzis Armenpädagogik (z. B. Stanserbrief) oder von Korczak darlegen und interpretieren", "ext": false },
+    { "id": "sf-ppp-16", "area": "Ich und die Anderen: Sozialpädagogik und Sozialpsychologie", "text": "Anhand eines Gruppenmodells zeigen, wie Rollen, Abgrenzung nach aussen, Entscheidungsfindung sowie Machtverteilung und Machtkontrolle in einer Gruppe funktionieren", "ext": false },
+    { "id": "sf-ppp-17", "area": "Ich und die Anderen: Sozialpädagogik und Sozialpsychologie", "text": "Das Milgram-Experiment und das Gefangenendilemma darstellen und interpretieren", "ext": false },
+    { "id": "sf-ppp-18", "area": "Ich und die Anderen: Sozialpädagogik und Sozialpsychologie", "text": "Eine Kommunikationstheorie vorstellen und auf eine Situation gestörter Kommunikation anwenden", "ext": false },
+    { "id": "sf-ppp-19", "area": "Mündliche Prüfung (Wahlwerk)", "text": "Schlüsselbegriffe, Textstruktur und Argumentationsweise eines Textausschnitts aus dem Wahlwerk zeigen", "ext": false },
+    { "id": "sf-ppp-20", "area": "Mündliche Prüfung (Wahlwerk)", "text": "Hauptgedanken und Absicht des Textausschnitts darlegen und ihn in Gesamtwerk sowie Strömung oder Epoche einordnen", "ext": false },
+    { "id": "sf-ppp-21", "area": "Mündliche Prüfung (Wahlwerk)", "text": "Eine begründete persönliche Beurteilung des Werks vornehmen", "ext": false },
+    { "id": "sf-ppp-22", "area": "Mündliche Prüfung (Wahlwerk)", "text": "Bezüge zwischen Textausschnitt, Werk, Autor/in und zwei weiteren Autor/innen aus dem schriftlichen Programm herstellen", "ext": false },
+    { "id": "sf-ppp-23", "area": "Mündliche Prüfung (Wahlwerk)", "text": "Eine zum gewählten Werk kontrastierende philosophische, pädagogische bzw. psychologische Position darstellen", "ext": false }
+  ]
+}

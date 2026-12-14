@@ -1,0 +1,16 @@
+{
+  "id": "ef-pp",
+  "title": "Pädagogik/Psychologie (Ergänzungsfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 8.1–8.3 und 8.12, S. 114 und 135",
+  "exam": { "written": "", "oral": "15 Min. mündlich mit gleich langer Vorbereitung; Wahlwerk (ein Werk à 2 Punkte oder zwei à 1 Punkt aus der Werkliste), dazu Fragen zu Geschichte der Pädagogik sowie pädagogischen und psychologischen Grundbegriffen; Textausschnitt von ca. einer A4-Seite" },
+  "lernziele": [
+    { "id": "ef-pp-01", "area": "Wahlwerk(e)", "text": "Schlüsselbegriffe, Textstruktur und Argumentationsweise im vorgelegten Textausschnitt des Wahlwerks zeigen", "ext": false },
+    { "id": "ef-pp-02", "area": "Wahlwerk(e)", "text": "Hauptgedanken und Absicht des Textausschnitts darlegen", "ext": false },
+    { "id": "ef-pp-03", "area": "Wahlwerk(e)", "text": "Den Textausschnitt in Kontext des Wahlwerks, Gesamtwerk sowie Strömung oder Epoche einordnen", "ext": false },
+    { "id": "ef-pp-04", "area": "Wahlwerk(e)", "text": "Eine persönliche Beurteilung des Werks vornehmen und begründen", "ext": false },
+    { "id": "ef-pp-05", "area": "Wahlwerk(e)", "text": "Eine zum Wahlwerk kontrastierende psychologische bzw. pädagogische Position darstellen", "ext": false },
+    { "id": "ef-pp-06", "area": "Geschichte der Pädagogik", "text": "Die zentralen Gedanken der Erziehungsmodelle von Comenius, Rousseau, Pestalozzi und Montessori in den grossen Linien darstellen", "ext": false },
+    { "id": "ef-pp-07", "area": "Einführung in die Psychologie", "text": "Wichtige Fragestellungen der Entwicklungs-, Lern-, Persönlichkeits- und Sozialpsychologie formulieren", "ext": false },
+    { "id": "ef-pp-08", "area": "Einführung in die Psychologie", "text": "Unterschiede in Grundlegung und Vorgehensweise zwischen behavioristischem, psychoanalytischem, kognitivem und humanistischem Konzept zeigen", "ext": false }
+  ]
+}

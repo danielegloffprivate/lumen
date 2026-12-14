@@ -1,0 +1,371 @@
+{
+  "id": "biologie",
+  "title": "Biologie (Grundlagenfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 4.4, S. 34–37",
+  "exam": {
+    "written": "80 Min., schriftlich; Taschenrechner, numerische Tafeln und Formelsammlung erlaubt (ohne persönliche Notizen); fächerübergreifende Fragen möglich",
+    "oral": ""
+  },
+  "lernziele": [
+    {
+      "id": "biologie-01",
+      "area": "Zellbiologie und Genetik: Moleküle des Lebenden",
+      "text": "Struktur von Kohlenhydraten, Lipiden und Proteinen beschreiben und ihre Rolle im Metabolismus erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-02",
+      "area": "Zellbiologie und Genetik: Moleküle des Lebenden",
+      "text": "Die Funktionsweise der Enzyme erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-03",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Bau von Prokaryoten- und Eukaryotenzelle anhand licht- und elektronenmikroskopischer Bilder erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-04",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Pflanzliche und tierische Zellen vergleichen und Aufgaben der Zellbestandteile angeben",
+      "ext": false
+    },
+    {
+      "id": "biologie-05",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Zentrale Schritte von Photosynthese, Zellatmung und alkoholischer Gärung schildern und die Gesamtgleichungen angeben",
+      "ext": false
+    },
+    {
+      "id": "biologie-06",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Die Rolle des ATP beschreiben",
+      "ext": false
+    },
+    {
+      "id": "biologie-07",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Semipermeabilität, Diffusion, Osmose und aktiven Transport erklären und ihre Bedeutung für den Zellstoffwechsel erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-08",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Das Prinzip der Oberflächenvergrösserung an Beispielen erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-09",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Phasen und Verlauf von Zellzyklus und Mitose beschreiben",
+      "ext": false
+    },
+    {
+      "id": "biologie-10",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Die Bedeutung der Meiose für die sexuelle Fortpflanzung erklären und Unterschiede zur Mitose angeben",
+      "ext": false
+    },
+    {
+      "id": "biologie-11",
+      "area": "Zellbiologie und Genetik: Die Zelle",
+      "text": "Genommutationen (Trisomien, Monosomien) im Karyogramm erkennen und ihre Bedeutung erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-12",
+      "area": "Zellbiologie und Genetik: Klassische Genetik",
+      "text": "Die Mendel'schen Regeln 1 und 2 angeben und bei monohybriden Erbgängen anwenden",
+      "ext": false
+    },
+    {
+      "id": "biologie-13",
+      "area": "Zellbiologie und Genetik: Klassische Genetik",
+      "text": "Gen, Allel, Genotyp und Phänotyp definieren und korrekt anwenden",
+      "ext": false
+    },
+    {
+      "id": "biologie-14",
+      "area": "Zellbiologie und Genetik: Klassische Genetik",
+      "text": "Monogene Erbkrankheiten nennen und Stammbaumanalysen (autosomale und X-chromosomale Erbgänge) durchführen",
+      "ext": false
+    },
+    {
+      "id": "biologie-15",
+      "area": "Zellbiologie und Genetik: Klassische Genetik",
+      "text": "Die Vererbung des Geschlechts beim Menschen erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-16",
+      "area": "Zellbiologie und Genetik: Klassische Genetik",
+      "text": "Die Mendel'sche Regel 3 bei dihybriden Erbgängen anwenden (ohne Koppelung und Crossing-over)",
+      "ext": false
+    },
+    {
+      "id": "biologie-17",
+      "area": "Zellbiologie und Genetik: Molekulargenetik",
+      "text": "Bestandteile und Struktur der DNA ohne chemische Formeln erklären und die Replikation beschreiben",
+      "ext": false
+    },
+    {
+      "id": "biologie-18",
+      "area": "Zellbiologie und Genetik: Molekulargenetik",
+      "text": "Das Prinzip von Transkription, genetischem Code und Translation erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-19",
+      "area": "Zellbiologie und Genetik: Molekulargenetik",
+      "text": "Zustandekommen und Bedeutung von Genmutationen erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-20",
+      "area": "Zellbiologie und Genetik: Molekulargenetik",
+      "text": "Das Prinzip gentechnischer Verfahren schildern und je ein Beispiel mit Bakterien und Pflanzen angeben",
+      "ext": false
+    },
+    {
+      "id": "biologie-21",
+      "area": "Humanbiologie",
+      "text": "Die Bestandteile der Nahrung nennen sowie Bau und Arbeitsweise der Verdauungsorgane schildern",
+      "ext": false
+    },
+    {
+      "id": "biologie-22",
+      "area": "Humanbiologie",
+      "text": "Morphologie, Aufgaben und Funktionsprinzip des Blutkreislaufs beschreiben (inkl. Blutzellen, Lymphsystem, Blutdruck)",
+      "ext": false
+    },
+    {
+      "id": "biologie-23",
+      "area": "Humanbiologie",
+      "text": "Bau und Arbeitsweise des Atmungssystems schildern",
+      "ext": false
+    },
+    {
+      "id": "biologie-24",
+      "area": "Humanbiologie",
+      "text": "Spezifische und nicht spezifische Abwehrmechanismen beschreiben sowie aktive und passive Immunität unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "biologie-25",
+      "area": "Humanbiologie",
+      "text": "Das Blutgruppensystem AB0 und den Rhesusfaktor erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-26",
+      "area": "Humanbiologie",
+      "text": "Bau und Funktion der Geschlechtsorgane, Befruchtung, Embryonalentwicklung bis zur Blastocyste, Einnistung und Plazenta erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-27",
+      "area": "Humanbiologie",
+      "text": "Verhütungsmassnahmen erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-28",
+      "area": "Humanbiologie",
+      "text": "Funktionsprinzipien von Hormonen an den Beispielen Blutzuckerspiegel und weiblicher Zyklus erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-29",
+      "area": "Humanbiologie",
+      "text": "Die Teile des zentralen Nervensystems nennen, lokalisieren und ihre Funktion beschreiben",
+      "ext": false
+    },
+    {
+      "id": "biologie-30",
+      "area": "Humanbiologie",
+      "text": "Das periphere Nervensystem (sensorische und motorische Nerven) angeben und das vegetative Nervensystem skizzieren",
+      "ext": false
+    },
+    {
+      "id": "biologie-31",
+      "area": "Humanbiologie",
+      "text": "Ein Motoneuron zeichnen und Entstehung sowie Weiterleitung von Nervenimpulsen mit Ionenverschiebungen erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-32",
+      "area": "Humanbiologie",
+      "text": "Das Funktionsprinzip der Synapsen (Neurotransmitter) erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-33",
+      "area": "Humanbiologie",
+      "text": "Reflexe und willkürliche Bewegungen erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-34",
+      "area": "Humanbiologie",
+      "text": "Bau und Funktionsweise des Auges inkl. Fehlerkorrektur und Farbsehschwäche erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-35",
+      "area": "Humanbiologie",
+      "text": "Zusammenhänge zwischen den Systemen und der Gesundheit beschreiben (Ernährung, Vorsorge, Diabetes, Rauchen, AIDS)",
+      "ext": false
+    },
+    {
+      "id": "biologie-36",
+      "area": "Umwelt",
+      "text": "Die Begriffe Biotop, Biozönose und Ökosystem erörtern",
+      "ext": false
+    },
+    {
+      "id": "biologie-37",
+      "area": "Umwelt",
+      "text": "Biotische und abiotische Faktoren diskutieren und ihren Einfluss auf die Biozönose erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-38",
+      "area": "Umwelt",
+      "text": "Die Funktionsweise eines Ökosystems skizzieren sowie biologisches Gleichgewicht und Wechselwirkungen von Biotop und Biozönose erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-39",
+      "area": "Umwelt",
+      "text": "Veränderungen der Populationsdichte diskutieren (Lotka-Volterra-Regeln)",
+      "ext": false
+    },
+    {
+      "id": "biologie-40",
+      "area": "Umwelt",
+      "text": "Pionierpflanzen, Klimax und den Prozess der Sukzession erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-41",
+      "area": "Umwelt",
+      "text": "Das Prinzip von Nahrungsketten und Nahrungsnetzen erläutern (inkl. Parasitismus, Symbiose, Destruenten)",
+      "ext": false
+    },
+    {
+      "id": "biologie-42",
+      "area": "Umwelt",
+      "text": "Die Anreicherung von Substanzen in der Nahrungskette erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-43",
+      "area": "Umwelt",
+      "text": "Die Kreisläufe von Kohlenstoff und Stickstoff beschreiben und den Energiefluss im Ökosystem skizzieren",
+      "ext": false
+    },
+    {
+      "id": "biologie-44",
+      "area": "Umwelt",
+      "text": "Einflüsse des Menschen auf Ökosysteme beurteilen (Belastungen, Landschafts- und Klimaveränderung, neue bzw. transgene Arten)",
+      "ext": false
+    },
+    {
+      "id": "biologie-45",
+      "area": "Lebensformen und Evolution: Übersicht und Prokaryoten",
+      "text": "Die fünf Reiche Prokaryoten, Protisten, Pilze, Pflanzen und Tiere beschreiben und gegeneinander abgrenzen",
+      "ext": false
+    },
+    {
+      "id": "biologie-46",
+      "area": "Lebensformen und Evolution: Übersicht und Prokaryoten",
+      "text": "Die grossen Linien der Evolution, welche die fünf Reiche verbinden, skizzieren",
+      "ext": false
+    },
+    {
+      "id": "biologie-47",
+      "area": "Lebensformen und Evolution: Übersicht und Prokaryoten",
+      "text": "Die Bedeutung der Bakterien als Symbionten, Parasiten und Destruenten erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-48",
+      "area": "Lebensformen und Evolution: Eukaryoten",
+      "text": "Bau und Lebensweise je eines heterotrophen und eines autotrophen Protisten beschreiben",
+      "ext": false
+    },
+    {
+      "id": "biologie-49",
+      "area": "Lebensformen und Evolution: Eukaryoten",
+      "text": "Bau und Lebenszyklus eines Ständerpilzes beschreiben und die Bedeutung der Pilze (Mykorrhiza, Parasiten, Destruenten) erklären",
+      "ext": false
+    },
+    {
+      "id": "biologie-50",
+      "area": "Lebensformen und Evolution: Eukaryoten",
+      "text": "Algen, Moose, Farnpflanzen, Nacktsamer und Bedecktsamer (ein- und zweikeimblättrig) unterscheiden",
+      "ext": false
+    },
+    {
+      "id": "biologie-51",
+      "area": "Lebensformen und Evolution: Eukaryoten",
+      "text": "Bau und Lebensweise der Samenpflanzen beschreiben (Leitgewebe, Blüten, Samen, Früchte)",
+      "ext": false
+    },
+    {
+      "id": "biologie-52",
+      "area": "Lebensformen und Evolution: Eukaryoten",
+      "text": "Hauptmerkmale von Nesseltieren, Ringelwürmern, Arthropoden und Chordatieren beschreiben",
+      "ext": false
+    },
+    {
+      "id": "biologie-53",
+      "area": "Lebensformen und Evolution: Eukaryoten",
+      "text": "Die Hauptmerkmale der fünf Wirbeltierklassen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "biologie-54",
+      "area": "Lebensformen und Evolution: Eukaryoten",
+      "text": "Aufbau und Vermehrung von Viren beschreiben",
+      "ext": false
+    },
+    {
+      "id": "biologie-55",
+      "area": "Lebensformen und Evolution: Evolution",
+      "text": "Zentrale Aussagen von Lamarck, Darwin und der synthetischen Evolutionstheorie diskutieren",
+      "ext": false
+    },
+    {
+      "id": "biologie-56",
+      "area": "Lebensformen und Evolution: Evolution",
+      "text": "Variabilität, Selektion, Gendrift und Isolation erklären und ihre Bedeutung für die Evolution erläutern",
+      "ext": false
+    },
+    {
+      "id": "biologie-57",
+      "area": "Lebensformen und Evolution: Evolution",
+      "text": "Informationen aus Paläontologie, Geologie, vergleichender Anatomie, Embryologie, Molekularbiologie und Verbreitung der Lebewesen als Argumente interpretieren",
+      "ext": false
+    },
+    {
+      "id": "biologie-58",
+      "area": "Lebensformen und Evolution: Evolution",
+      "text": "Wichtige Schritte der Evolution zeitlich einordnen (Leben, Gärung, Photosynthese, Zellatmung, erste Eukaryoten, erste Mehrzeller)",
+      "ext": false
+    },
+    {
+      "id": "biologie-59",
+      "area": "Lebensformen und Evolution: Evolution",
+      "text": "Erläutern, was Pflanzen, Arthropoden und Wirbeltieren den Schritt vom Wasser aufs Festland ermöglicht hat",
+      "ext": false
+    },
+    {
+      "id": "biologie-60",
+      "area": "Lebensformen und Evolution: Evolution",
+      "text": "Die Humanevolution der letzten 4,5 Mio. Jahre in Etappen (aufrechter Gang, Gehirn, Werkzeuge, moderner Mensch) schildern und einordnen",
+      "ext": false
+    }
+  ]
+}

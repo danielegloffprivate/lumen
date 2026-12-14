@@ -1,0 +1,208 @@
+// Add material: pick a source plugin, generate with Claude — or import a pack (free route).
+import { h, topbar, bar, toast } from '../core/ui.js';
+import { listSources } from '../core/registry.js';
+import { getSettings, setSettings, saveTopic } from '../core/store.js';
+import { packToTopic } from '../core/schema.js';
+import { buildTopic } from '../ai/pipeline.js';
+import { fetchUrlText } from '../ai/claude.js';
+import { GRANULARITY, manualPrompt } from '../ai/prompts.js';
+import { go, query } from '../core/router.js';
+import { loadMatura } from '../matura/model.js';
+import { lernzieleFor } from '../data/matura.js';
+
+let running = null; // survives navigation so a long generation isn't lost
+
+// ?subject=<slot> → material for a Matura subject: aimed at its Lernziele, filed under it.
+async function subjectFromQuery() {
+  const slot = query().get('subject');
+  if (!slot) return null;
+  const s = (await loadMatura()).subjects.find((x) => x.slot === slot);
+  if (!s) return null;
+  return { ...s, lernziele: (await lernzieleFor(s)).lernziele };
+}
+
+export default async function addView(root) {
+  const subject = await subjectFromQuery();
+  root.append(topbar(subject ? `Add sources · ${subject.name}` : 'Add material', { back: subject ? `#/subject/${subject.slot}` : '#/' }));
+  if (running) return showRunning(root);
+
+  const settings = await getSettings();
+  const tabs = [...listSources().map((s) => ({ id: s.id, label: s.label })), { id: 'import', label: 'Import pack' }];
+  let current = tabs[0].id;
+  let source = null;     // the source currently being entered in the panel
+  const added = [];      // sources already added to this topic
+  let nextId = 1;
+
+  const seg = h('div', { class: 'seg' });
+  const panel = h('div', { style: { marginTop: '1rem' } });
+  const list = h('div', { class: 'stack' });
+  const addBtn = h('button', { class: 'btn block', disabled: true, style: { marginTop: '.75rem' } }, '＋ Add another source');
+  const sourcesBox = h('div', null, list, addBtn);
+  const options = h('div', { class: 'stack', style: { marginTop: '1.25rem' } });
+  const go_ = h('button', { class: 'btn primary block', disabled: true, style: { marginTop: '1.25rem' } }, '✨ Generate learning blocks');
+
+  const ICON = { pdf: '📕', url: '🔗', text: '📝' };
+  const refresh = () => {
+    list.replaceChildren(...(added.length ? [
+      h('div', { class: 'section-title', style: { margin: '1.25rem 0 0' } }, `Sources in this topic (${added.length})`),
+      ...added.map((src, i) => h('div', { class: 'card fade-in', style: { padding: '.7rem .9rem' } },
+        h('div', { class: 'row' },
+          h('span', { class: 'chip accent' }, i + 1),
+          h('span', null, ICON[src.kind] || '📄'),
+          h('div', { class: 'grow small', style: { overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, src.name),
+          h('button', { class: 'iconbtn', style: { width: '32px', height: '32px' }, 'aria-label': `Remove ${src.name}`, onclick: () => { added.splice(i, 1); refresh(); } }, '✕')))),
+    ] : []));
+    addBtn.disabled = !source;
+    addBtn.textContent = added.length ? '＋ Add this source too' : '＋ Add this source, then add more';
+    const total = added.length + (source ? 1 : 0);
+    go_.disabled = total === 0;
+    go_.textContent = total > 1 ? `✨ Generate from ${total} sources` : '✨ Generate learning blocks';
+  };
+  const takePending = () => {
+    if (!source) return;
+    added.push({ ...source, id: `s${nextId++}` });
+    select(current); // fresh, empty input for the next source
+  };
+  addBtn.addEventListener('click', takePending);
+
+  const sizeSel = h('select', { class: 'input' }, Object.entries(GRANULARITY).map(([k, v]) => h('option', { value: k, selected: k === settings.granularity }, `${v.label} (~${v.minutes} min each)`)));
+  const focus = h('input', { class: 'input', placeholder: 'Optional — e.g. “only chapters 3–5” or “exam focuses on dates”' });
+  options.append(
+    h('div', { class: 'field' }, h('label', null, 'Block size'), sizeSel),
+    h('div', { class: 'field' }, h('label', null, 'Focus'), focus),
+    settings.apiKey ? null : h('div', { class: 'card small' }, '🔑 Generating uses your Anthropic API key — add it in ', h('a', { href: '#/settings' }, 'Settings'), '. No key? Use ', h('a', { href: '#', onclick: (e) => { e.preventDefault(); select('import'); } }, 'Import pack'), ' with a free Claude chat instead.'));
+
+  function select(id) {
+    current = id; source = null;
+    seg.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.id === id));
+    panel.replaceChildren();
+    const isImport = id === 'import';
+    [options, go_, sourcesBox].forEach((el) => el.classList.toggle('hidden', isImport));
+    if (isImport) { renderImport(panel, sizeSel.value, subject); return; }
+    listSources().find((s) => s.id === id).render(panel, (src) => { source = src; refresh(); });
+    refresh();
+  }
+  tabs.forEach((t) => seg.append(h('button', { 'data-id': t.id, onclick: () => select(t.id) }, t.label)));
+
+  go_.addEventListener('click', async () => {
+    if (source) takePending(); // whatever is still in the input counts too
+    if (!added.length) return;
+    await setSettings({ granularity: sizeSel.value });
+    start(root, added.splice(0), { granularity: sizeSel.value, focus: focus.value.trim(), subject });
+  });
+
+  root.append(
+    h('p', { class: 'small muted', style: { margin: '-.5rem 0 1rem' } }, subject
+      ? `Add your material for ${subject.name} — textbook chapters, scripts, documentaries, articles. Lumen builds learning blocks aimed at the ${subject.lernziele.length} official Lernziele and records which ones each block teaches.`
+      : 'Add one or more sources — e.g. a book chapter, a documentary transcript and an article on the same subject. They become one topic, and each block links to the sources it draws on.'),
+    seg, panel, sourcesBox, options, go_);
+  select(current);
+}
+
+function start(root, sources, opts) {
+  const ctrl = new AbortController();
+  running = { log: [], progress: 0, done: null, error: null, ctrl, listeners: new Set() };
+  const emit = () => running?.listeners.forEach((fn) => fn());
+  const step = (m) => { running.log.push(m); emit(); };
+
+  (async () => {
+    try {
+      const ready = [];
+      for (const s of sources) {
+        let src = s;
+        if (src.needsFetch) {
+          step(`Fetching ${src.url}…`);
+          const page = await fetchUrlText(src.url, { signal: ctrl.signal, onStep: step });
+          src = { id: s.id, kind: 'url', name: page.title || src.url, url: src.url, text: page.text };
+          step(`Got ${page.text.split(/\s+/).length.toLocaleString()} words from “${src.name}”.`);
+        }
+        if (src.text && !src.blob && !src.url) src.blob = new Blob([src.text], { type: 'text/plain' });
+        ready.push(src);
+      }
+      const { topic, blocks, failed } = await buildTopic(ready, {
+        ...opts, signal: ctrl.signal, onStep: step,
+        onProgress: (p) => { running.progress = p; emit(); },
+      });
+      // Keep the original files on the device so every source opens offline.
+      const files = ready.filter((s) => s.blob && !s.url).map((s) => ({ sourceId: s.id, blob: s.blob, name: s.name, type: s.blob.type || (s.pdfBase64 ? 'application/pdf' : 'text/plain') }));
+      topic.sources.forEach((ts) => { ts.hasFile = files.some((f) => f.sourceId === ts.id); });
+      await saveTopic(topic, blocks, files);
+      running.done = { topic, failed };
+      step(`Done — ${blocks.length} blocks saved. They now work offline.`);
+    } catch (e) {
+      running.error = ctrl.signal.aborted ? 'Cancelled.' : e.message;
+    }
+    emit();
+  })();
+  showRunning(root);
+}
+
+function showRunning(root) {
+  const r = running;
+  const log = h('div', { class: 'log' });
+  const status = h('div', { class: 'row' });
+  const prog = h('div');
+  const actions = h('div', { class: 'stack' });
+  const card = h('div', { class: 'card stack fade-in' }, status, prog, log, actions);
+  root.append(card);
+
+  const paint = () => {
+    if (!root.isConnected) { r.listeners.delete(paint); return; }
+    prog.replaceChildren(bar(r.progress));
+    log.replaceChildren(...r.log.map((m) => h('div', null, m)));
+    log.scrollTop = log.scrollHeight;
+    if (r.done) {
+      status.replaceChildren(h('div', { style: { fontSize: '1.4rem' } }, '✅'), h('h2', null, r.done.topic.title));
+      actions.replaceChildren(...[
+        r.done.failed.length ? h('div', { class: 'small', style: { color: 'var(--warn)' } }, `${r.done.failed.length} block(s) failed and were skipped.`) : null,
+        h('button', { class: 'btn primary block', onclick: () => { running = null; go(r.done.topic.subjectId ? `/subject/${r.done.topic.subjectId}` : `/topic/${r.done.topic.id}`); } }, r.done.topic.subjectId ? 'Back to subject' : 'Open topic'),
+      ].filter(Boolean));
+    } else if (r.error) {
+      status.replaceChildren(h('div', { style: { fontSize: '1.4rem' } }, '⚠️'), h('h2', null, 'Generation stopped'));
+      actions.replaceChildren(h('div', { class: 'feedback bad' }, r.error), h('button', { class: 'btn block', onclick: () => { running = null; go(`/add?t=${Date.now()}`); } }, 'Back'));
+    } else {
+      status.replaceChildren(h('div', { class: 'spinner' }), h('div', null, h('h2', null, 'Building your learning blocks'), h('div', { class: 'small muted' }, 'A book can take several minutes. You can leave this screen — it keeps running while the app is open.')));
+      actions.replaceChildren(h('button', { class: 'btn ghost danger block', onclick: () => r.ctrl.abort() }, 'Cancel'));
+    }
+  };
+  r.listeners.add(paint);
+  paint();
+}
+
+function renderImport(panel, granularity, subject) {
+  const area = h('textarea', { class: 'input', placeholder: 'Paste the JSON pack here…' });
+  const fileIn = h('input', { type: 'file', accept: '.json,application/json', class: 'hidden' });
+  fileIn.addEventListener('change', async () => { area.value = await fileIn.files[0].text(); });
+
+  const doImport = async () => {
+    try {
+      const raw = area.value.trim().replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '');
+      const { topic, blocks } = packToTopic(JSON.parse(raw));
+      if (subject) {
+        topic.subjectId = subject.slot;
+        const known = new Set(subject.lernziele.map((x) => x.id));
+        blocks.forEach((b) => { b.lernziele = b.lernziele.filter((x) => known.has(x)); });
+      }
+      await saveTopic(topic, blocks);
+      toast(`Imported ${blocks.length} blocks`, 'good');
+      go(`/topic/${topic.id}`);
+    } catch (e) { toast(e instanceof SyntaxError ? 'That is not valid JSON — copy the whole code block.' : e.message, 'bad'); }
+  };
+
+  panel.append(h('div', { class: 'stack' },
+    h('details', { class: 'card' },
+      h('summary', null, '🆓 No API key? Use a Claude chat (free)'),
+      h('ol', { class: 'small muted', style: { paddingLeft: '1.2rem', margin: 0 } },
+        h('li', null, 'Copy the prompt below.'),
+        h('li', null, 'Open a chat at claude.ai, paste it, then attach or paste your material — several sources are fine.'),
+        h('li', null, 'Copy the JSON Claude replies with and paste it here.')),
+      h('button', { class: 'btn block', style: { marginTop: '.8rem' }, onclick: async () => {
+        try { await navigator.clipboard.writeText(manualPrompt(granularity, subject)); toast('Prompt copied', 'good'); } catch { toast('Could not access clipboard', 'bad'); }
+      } }, '📋 Copy prompt'),
+      h('div', { class: 'small faint', style: { marginTop: '.5rem' } }, 'Tip: for a whole book, do one chapter per chat and import each as its own pack.')),
+    area,
+    h('div', { class: 'btn-row' },
+      h('button', { class: 'btn', onclick: () => fileIn.click() }, 'Open .json file'),
+      h('button', { class: 'btn primary', onclick: doImport }, 'Import')),
+    fileIn));
+}

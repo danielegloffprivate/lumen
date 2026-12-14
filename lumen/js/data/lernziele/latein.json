@@ -1,0 +1,35 @@
+{
+  "id": "latein",
+  "title": "Latein",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 2.5, S. 17–21",
+  "exam": {
+    "written": "3 Std., Übersetzung eines Prosatexts ins Deutsche (normal ca. 180, erweitert ca. 200 Wörter; erweitert zusätzlich Interpretationsfragen); Wörterbuch eigener Wahl erlaubt",
+    "oral": "15 Min. (plus gleich lange Vorbereitung): Ausschnitt aus gewähltem Text, Lesen, Übersetzen, Situieren, Erklären; erweitert zusätzlich Spezialthema (max. 5 Min.)"
+  },
+  "lernziele": [
+    { "id": "latein-01", "area": "Sprache", "text": "Die lateinische Grammatik beherrschen", "ext": false },
+    { "id": "latein-02", "area": "Sprache", "text": "Einen angemessenen Wortschatz beherrschen (Grund- und Aufbauwortschatz Klett, rund 1400 Wörter inkl. «Kleine Wörter»)", "ext": false },
+    { "id": "latein-03", "area": "Sprache", "text": "Einen lektüreorientierten Aufbauwortschatz anwenden", "ext": false },
+    { "id": "latein-04", "area": "Sprache", "text": "Einfachere Ableitungen nach den Gesetzen der Wortbildungslehre erkennen", "ext": false },
+    { "id": "latein-05", "area": "Sprache", "text": "Sprachlich-stilistische Eigenheiten eines Textes erkennen und erläutern", "ext": false },
+    { "id": "latein-06", "area": "Prosa (schriftlich)", "text": "Einen Prosatext von Cicero, Sallust, Livius oder Seneca ins Deutsche übersetzen (so wörtlich wie möglich, so deutsch wie nötig)", "ext": false },
+    { "id": "latein-07", "area": "Prosa (schriftlich)", "text": "Fragen zur Interpretation (sprachlich, inhaltlich, kulturhistorisch) eigenständig, logisch klar und nachvollziehbar beantworten", "ext": true },
+    { "id": "latein-08", "area": "Poesie (mündlich)", "text": "Insgesamt 600 Verse lesen und kennen: 400 Verse aus Vergil (Aeneis), Horaz (Oden und Satiren), Ovid (Metamorphosen), mind. je 100 pro Autor", "ext": false },
+    { "id": "latein-09", "area": "Poesie (mündlich)", "text": "200 Verse aus weiteren Autoren (z.B. Lukrez, Catull, Tibull, Properz, Carmina Burana, Hymnen, Sequenzen) oder anderen Werken von Vergil, Horaz, Ovid kennen", "ext": false },
+    { "id": "latein-10", "area": "Poesie (mündlich)", "text": "Verse korrekt lesen und metrische Eigenheiten (Hexameter, Distichen) erkennen und erläutern", "ext": false },
+    { "id": "latein-11", "area": "Poesie (mündlich)", "text": "Einen vorbereiteten Textausschnitt treffend ins Deutsche übersetzen und nicht übersetzte Partien zusammenfassen", "ext": false },
+    { "id": "latein-12", "area": "Poesie (mündlich)", "text": "Handlung, Charaktere, Themen, historischen Hintergrund und Stilmittel der gelesenen Werke erläutern", "ext": false },
+    { "id": "latein-13", "area": "Literaturgeschichte", "text": "Den Text im sprachlichen, kulturellen und historischen Umfeld (Autor, Kontext, literarische Einordnung) situieren", "ext": false },
+    { "id": "latein-14", "area": "Literaturgeschichte", "text": "Grundzüge der römischen Literaturgeschichte der klassischen Zeit (1. Jh. v. Chr., 1. Jh. n. Chr.) kennen und die Intention des Autors beurteilen", "ext": false },
+    { "id": "latein-15", "area": "Literaturgeschichte", "text": "Die Wirkungsgeschichte von Wörtern und Texten verfolgen", "ext": false },
+    { "id": "latein-16", "area": "Literaturgeschichte", "text": "Das sprachliche Weiterleben lateinischer Wörter und die Bedeutung des Lateins für die europäische Kultur erkennen und erläutern", "ext": false },
+    { "id": "latein-17", "area": "Spezialthema (erweitert)", "text": "Ein Spezialthema aus der römischen Kulturgeschichte wählen und darüber Fragen (max. 5 Min.) beantworten", "ext": true },
+    { "id": "latein-18", "area": "Spezialthema (erweitert)", "text": "Spezialthema Frühzeit und Aussenbeziehungen: Anfänge Roms (Mythos und Geschichte), Rom und die Etrusker, Auseinandersetzungen mit Karthago, geistige Auseinandersetzung mit Griechenland", "ext": true },
+    { "id": "latein-19", "area": "Spezialthema (erweitert)", "text": "Spezialthema Politik: Gracchenbrüder (Ziele, Methode, Ergebnis), Ämterlaufbahn (Entwicklung, Bedeutung), Begründung des Prinzipats, römisches Organisationstalent", "ext": true },
+    { "id": "latein-20", "area": "Spezialthema (erweitert)", "text": "Spezialthema Untergang und Religion: Untergang des römischen Reiches, fremde Religionen in Rom, der römische Staat und das Christentum", "ext": true },
+    { "id": "latein-21", "area": "Spezialthema (erweitert)", "text": "Spezialthema Gesellschaft und Alltag: Römische Familie, Frauen im klassischen Rom, Mode, Feste der Römer, Freilassung und Adoption", "ext": true },
+    { "id": "latein-22", "area": "Spezialthema (erweitert)", "text": "Spezialthema Wirtschaft und Technik: Römische Wirtschaft, De re rustica Romana, technische Erfindungen im alten Rom, Astronomie", "ext": true },
+    { "id": "latein-23", "area": "Spezialthema (erweitert)", "text": "Spezialthema Bauten und Städte: Forum Romanum, römisches Theater, römische Triumphbögen (Beispiele, Idee, Geschichte), Pompeji", "ext": true },
+    { "id": "latein-24", "area": "Spezialthema (erweitert)", "text": "Spezialthema Philosophie: Die Stoa und die Stoiker", "ext": true }
+  ]
+}

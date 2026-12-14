@@ -1,0 +1,251 @@
+{
+  "id": "ef-chemie",
+  "title": "Chemie (Ergänzungsfach)",
+  "source": "Richtlinien SMP, gültig ab 1.10.2026, Kap. 8.5, S. 117–119 (3 von 6 Themen wählen)",
+  "exam": {
+    "written": "",
+    "oral": "15 Min. mündlich, 15 Min. Vorbereitung; Prüfung zu einem der bei der Anmeldung gewählten Kapitel; Fragen können Dokumente oder Gegenstände betreffen"
+  },
+  "lernziele": [
+    {
+      "id": "ef-chemie-01",
+      "area": "Thermodynamik",
+      "text": "Den Einfluss von Konzentration, Temperatur und Zerteilungsgrad auf die Reaktionsgeschwindigkeit an Beispielen erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-02",
+      "area": "Thermodynamik",
+      "text": "Die Wirkungsweise von Katalysatoren beschreiben und den Konzentrationsverlauf beteiligter Stoffe während einer Reaktion erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-03",
+      "area": "Thermodynamik",
+      "text": "Eine Messmethode zur Bestimmung der Reaktionsenthalpie angeben",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-04",
+      "area": "Thermodynamik",
+      "text": "Die Reaktionsenthalpie einfacher Reaktionen aus Bildungsenthalpien berechnen",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-05",
+      "area": "Thermodynamik",
+      "text": "Die Entropieänderung bei chemischen Reaktionen qualitativ erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-06",
+      "area": "Thermodynamik",
+      "text": "Umkehrbarkeit chemischer Reaktionen und Einstellung des Gleichgewichts erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-07",
+      "area": "Thermodynamik",
+      "text": "Das Massenwirkungsgesetz für eine gegebene Reaktion formulieren",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-08",
+      "area": "Säure-Base-Reaktionen",
+      "text": "Das Massenwirkungsgesetz auf Protolysen beliebiger Säuren und Basen anwenden (pKS- und pKB-Werte)",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-09",
+      "area": "Säure-Base-Reaktionen",
+      "text": "Das Massenwirkungsgesetz auf die Autoprotolyse des Wassers anwenden und das Ionenprodukt KW aufstellen",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-10",
+      "area": "Säure-Base-Reaktionen",
+      "text": "pH-Werte von Lösungen starker und schwacher Säuren oder Basen berechnen",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-11",
+      "area": "Säure-Base-Reaktionen",
+      "text": "Die Titration als Messmethode erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-12",
+      "area": "Säure-Base-Reaktionen",
+      "text": "Aus der pH-Titrationskurve die Konzentration berechnen und den pKS-Wert herauslesen",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-13",
+      "area": "Säure-Base-Reaktionen",
+      "text": "Zusammensetzung und Wirkung von Pufferlösungen angeben und ihre pH-Werte berechnen",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-14",
+      "area": "Säure-Base-Reaktionen",
+      "text": "Beispiele gepufferter Systeme in der Natur angeben",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-15",
+      "area": "Redox-Reaktionen",
+      "text": "Den Aufbau eines galvanischen Elements zeichnen und die Spannung als Potentialdifferenz der Halbelemente erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-16",
+      "area": "Redox-Reaktionen",
+      "text": "Standardpotentiale als Differenz zum Wasserstoff-Halbelement definieren",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-17",
+      "area": "Redox-Reaktionen",
+      "text": "Aufbau und Funktion von Zink-Manganoxid-Batterie und Blei-Akkumulator aufzeigen",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-18",
+      "area": "Redox-Reaktionen",
+      "text": "Den Ablauf von Elektrolysen zur Metallgewinnung erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-19",
+      "area": "Redox-Reaktionen",
+      "text": "Das Konzept der Oxidationszahlen auf einfache organische Reaktionen anwenden",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-20",
+      "area": "Organische Chemie",
+      "text": "Die Destillation des Rohöls und ihre Produkte beschreiben und Funktion und Bedeutung des Crackens erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-21",
+      "area": "Organische Chemie",
+      "text": "Reaktionen der vollständigen und unvollständigen Verbrennung von Kohlenwasserstoffen aufführen",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-22",
+      "area": "Organische Chemie",
+      "text": "Polymerisation und Polykondensation erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-23",
+      "area": "Organische Chemie",
+      "text": "Monomere sowie Polymerausschnitte von PE, PVC und PET zeichnen und Eigenschaften aus den Strukturen ableiten",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-24",
+      "area": "Organische Chemie",
+      "text": "Alltagsanwendungen von Polymeren angeben und Möglichkeiten ihrer Beseitigung diskutieren",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-25",
+      "area": "Organische Chemie",
+      "text": "Den Mechanismus einer nukleophilen Substitution und einer elektrophilen Addition erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-26",
+      "area": "Organische Chemie",
+      "text": "Die Oxidationsreihe vom Alkohol zum Keton bzw. über das Aldehyd zur Carbonsäure angeben",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-27",
+      "area": "Organische Chemie",
+      "text": "Veresterung und Ester-Hydrolyse beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-28",
+      "area": "Biochemie",
+      "text": "Amid-Bildung und -Hydrolyse beschreiben und den hydro- oder lipophilen Charakter von Aminosäure-Seitenketten erkennen",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-29",
+      "area": "Biochemie",
+      "text": "Das Konzept der Chiralität an einfachen biochemisch relevanten Beispielen erläutern",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-30",
+      "area": "Biochemie",
+      "text": "Primär-, Sekundär- und Tertiärstruktur von Proteinen beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-31",
+      "area": "Biochemie",
+      "text": "Veresterung von Glycerin mit Fettsäuren und Verseifung angeben",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-32",
+      "area": "Biochemie",
+      "text": "Den Strukturunterschied gesättigter und ungesättigter Fette und seine Auswirkung auf den Schmelzpunkt erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-33",
+      "area": "Biochemie",
+      "text": "Struktur und Wirkungsweise von Tensiden erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-34",
+      "area": "Biochemie",
+      "text": "Ringförmige und offenkettige Form der Glucose erkennen und die Kondensation zu Di- und Polysacchariden erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-35",
+      "area": "Atmosphärenchemie",
+      "text": "Den Aufbau der Atmosphäre beschreiben",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-36",
+      "area": "Atmosphärenchemie",
+      "text": "Die Bedingungen für die Entstehung von bodennahem (troposphärischem) Ozon erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-37",
+      "area": "Atmosphärenchemie",
+      "text": "Den Tagesverlauf von NO, NO2 und O3 in Bodennähe erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-38",
+      "area": "Atmosphärenchemie",
+      "text": "Den Abbau der Ozonschicht erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-39",
+      "area": "Atmosphärenchemie",
+      "text": "Den Treibhauseffekt mit den beteiligten Substanzen erklären",
+      "ext": false
+    },
+    {
+      "id": "ef-chemie-40",
+      "area": "Atmosphärenchemie",
+      "text": "Technische und politische Gegenmassnahmen zu bodennahem Ozon, Ozonabbau und Treibhauseffekt diskutieren",
+      "ext": false
+    }
+  ]
+}

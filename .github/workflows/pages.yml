@@ -1,0 +1,38 @@
+# Publishes the app (the lumen/ folder) to GitHub Pages on every push to main.
+# Each deploy gets a unique version, so every installed device shows "New version available".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stamp version and offline file list
+        run: python3 tools/stamp_sw.py lumen --version "$(date -u +%Y%m%d-%H%M)-${GITHUB_SHA::7}"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: lumen
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
