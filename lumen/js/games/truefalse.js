@@ -1,4 +1,5 @@
 // Lightning true/false: a timer per statement, combo streaks. Fast and a bit frantic — on purpose.
+import { recordAnswer, keyFor } from '../core/memory.js';
 const SECONDS = 7;
 
 export default {
@@ -45,6 +46,7 @@ export default {
       clearTimeout(timer);
       const f = items[i];
       const ok = choice === f.isTrue;
+      recordAnswer({ blockId: lb.id, key: keyFor('f', f.statement), ok, sure: null });
       if (ok) { score++; combo++; vibrate(10); } else { combo = 0; missed.push(f); vibrate([25, 30, 25]); statement.classList.add('shake'); setTimeout(() => statement.classList.remove('shake'), 400); }
       const bar = clock.firstChild;
       bar.style.transition = 'none'; bar.style.transform = getComputedStyle(bar).transform;

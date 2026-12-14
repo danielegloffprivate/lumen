@@ -5,7 +5,9 @@ import { getBlock, getProgress, updateProgress, logActivity } from '../core/stor
 import { go, query } from '../core/router.js';
 import { mathInput } from '../math/input.js';
 import { figureEl } from './figure.js';
+import { aiBadge } from './common.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
+import { recordAnswer, keyFor } from '../core/memory.js';
 
 export default async function storyView(root, { id }) {
   const lb = await getBlock(id);
@@ -33,6 +35,7 @@ export default async function storyView(root, { id }) {
   function showIntro() {
     stage.replaceChildren(h('div', { class: 'fade-in stack' },
       h('div', { class: 'section-title' }, lb.title),
+      lb.aiAuthored ? h('div', null, aiBadge()) : null,
       h('h1', null, lb.story.title || lb.title),
       lb.story.setting ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
       h('button', { class: 'btn primary block', onclick: showScene }, 'Begin')));
@@ -42,7 +45,7 @@ export default async function storyView(root, { id }) {
     setDots();
     const sc = scenes[i];
     const body = h('div', { class: 'fade-in stack' },
-      h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
+      h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}${lb.aiAuthored ? ' · 🤖 written by Claude' : ''}`),
       sc.heading ? h('h2', null, sc.heading) : null,
       sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null,
       h('div', { class: 'narration' }, sc.narration.map((t) => h('p', null, rich(t)))));
@@ -98,6 +101,7 @@ export default async function storyView(root, { id }) {
         if (solved) return;
         if (k === answer) {
           solved = true;
+          recordAnswer({ blockId: id, key: keyFor('s', sc.challenge.prompt), ok: firstTry, sure: null });
           btn.classList.add('right', 'pop'); vibrate(15);
           opts.querySelectorAll('button').forEach((b) => { b.disabled = true; });
           fb.replaceChildren(feedback(true, 'Right!', sc.challenge.explain),
@@ -132,6 +136,9 @@ export default async function storyView(root, { id }) {
     stage.replaceChildren(h('div', { class: 'fade-in stack center', style: { paddingTop: '1rem' } },
       h('div', { style: { fontSize: '2.4rem' } }, '🏁'),
       h('h1', null, 'Step complete'),
+      scenes[i]?.heading ? h('div', { class: 'card', style: { textAlign: 'left' } },
+        h('div', { class: 'small faint' }, 'Coming up next…'),
+        h('div', { class: 'narration', style: { fontWeight: 600 } }, `“${scenes[i].heading}”`)) : null,
       h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” ${scenes.length - i === 1 ? 'is' : 'are'} waiting for a later step.`),
       h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story →'),
       h('button', { class: 'btn ghost block', onclick: () => { playedThisEpisode = -Infinity; showScene(); } }, 'Keep going with this story')));

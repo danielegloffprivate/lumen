@@ -97,10 +97,11 @@ export async function computePlan({ config, subjects, prog, activity }) {
     let st;
     try { st = await subjectState(subject, prog); } catch { continue; }
     // Work through material in the order you added it, blocks in their topic order.
+    // Your own material comes before blocks Claude wrote from the Lernziele alone.
     const blocks = [...st.blocks].sort((a, b) => {
       const ta = st.topics.find((t) => t.id === a.topicId)?.createdAt || 0;
       const tb = st.topics.find((t) => t.id === b.topicId)?.createdAt || 0;
-      return ta - tb || a.order - b.order;
+      return (a.aiAuthored ? 1 : 0) - (b.aiAuthored ? 1 : 0) || ta - tb || a.order - b.order;
     });
     let minutes = 0, blocksLeft = 0, next = null;
     for (const b of blocks) {

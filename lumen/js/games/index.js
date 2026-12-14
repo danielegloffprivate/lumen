@@ -10,6 +10,7 @@ import cloze from './cloze.js';
 import order from './order.js';
 import drill from './drill.js';
 import worked from './worked.js';
+import explain from './explain.js';
 
 // Math games first: they appear first on blocks that have exercises.
-[drill, worked, flashcards, quiz, truefalse, match, cloze, order].forEach(registerGame);
+[drill, worked, flashcards, quiz, truefalse, match, cloze, order, explain].forEach(registerGame);

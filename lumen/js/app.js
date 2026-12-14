@@ -19,6 +19,7 @@ import stats from './views/stats.js';
 import sync from './views/sync.js';
 import plan from './views/plan.js';
 import mega from './views/mega.js';
+import oral from './views/oral.js';
 import { startAutoSync, onSyncedData } from './sync/service.js';
 import { toast } from './core/ui.js';
 
@@ -38,6 +39,7 @@ route('/settings', settings);
 route('/sync', sync);
 route('/plan', plan);
 route('/mega', mega);
+route('/oral/:slot', oral, { immersive: true });
 
 // Coming back from the "confirm your email" link: the account is confirmed; continue on the sync screen.
 if (/access_token=|type=signup|error_description=/.test(location.hash)) {

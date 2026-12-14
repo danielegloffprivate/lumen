@@ -13,7 +13,7 @@ export const STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activit
 export const SYNCED_STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials', 'media'];
 // Stores whose records carry a file (blob): synced through file storage, not the table.
 export const BLOB_STORES = ['sources', 'media'];
-const kvSynced = (key) => ['matura', 'stats', 'plan', 'mega'].includes(key) || /^(coverage|lzEstimates):/.test(String(key));
+const kvSynced = (key) => ['matura', 'stats', 'plan', 'mega'].includes(key) || /^(coverage|lzEstimates|mem):/.test(String(key));
 export const isSynced = (store, key) => SYNCED_STORES.includes(store) && (store !== 'kv' || kvSynced(key));
 export const keyOf = (store, rec) => (store === 'kv' ? rec.key : rec.id);
 

@@ -7,6 +7,7 @@ import { loadMatura, subjectState, normalizeTrial, swissGrade } from '../matura/
 import { checkCoverage, extractTrial, manualTrialPrompt } from '../matura/ai.js';
 import { OFFICIAL } from '../data/matura.js';
 import { go, query, render } from '../core/router.js';
+import { aiBadge } from './common.js';
 
 const TABS = [['material', 'Material'], ['lernziele', 'Lernziele'], ['trial', 'Probeprüfung']];
 const STATUS = {
@@ -48,7 +49,8 @@ async function materialTab(body, subject, st, prog) {
   if (!st.topics.length) {
     body.append(h('div', { class: 'card center muted', style: { marginTop: '1rem', padding: '2rem 1rem' } },
       h('div', { style: { fontSize: '2rem' } }, '📚'),
-      h('p', null, 'No material yet. Add your textbook chapters, scripts, documentaries or articles for this subject — Lumen turns them into learning blocks aimed at the official Lernziele.')));
+      h('p', null, 'No material yet. Add your textbook chapters, scripts, documentaries or articles for this subject — Lumen turns them into learning blocks aimed at the official Lernziele.'),
+      h('a', { class: 'btn block', href: `#/add?subject=${subject.slot}&ai=1` }, '🤖 No material? Let Claude write blocks from the Lernziele')));
     return;
   }
   const sec = h('section', null, h('div', { class: 'section-title' }, 'Your material'));
@@ -58,6 +60,7 @@ async function materialTab(body, subject, st, prog) {
     sec.append(h('a', { class: 'card link', href: `#/topic/${t.id}` },
       h('div', { class: 'row' }, h('div', { class: 'emoji' }, t.emoji),
         h('div', { class: 'grow' }, h('h3', null, t.title),
+          t.aiAuthored ? h('div', { style: { marginTop: '.3rem' } }, aiBadge()) : null,
           h('div', { class: 'small muted', style: { margin: '.2rem 0 .6rem' } }, `${blocks.length} blocks · ${blocks.filter((b) => blockDone(prog.get(b.id), b)).length} complete · ${(t.sources || [t.source]).filter(Boolean).length} source(s)`),
           bar(pct, pct >= 1 ? 'good' : '')))));
   }
@@ -66,6 +69,12 @@ async function materialTab(body, subject, st, prog) {
     body.append(h('a', { class: 'card link', href: `#/subject/${subject.slot}?tab=lernziele&filter=open`, style: { marginTop: '1rem' } },
       h('div', { class: 'row' }, h('div', { class: 'emoji' }, '🎯'),
         h('div', { class: 'grow' }, h('b', null, `${st.missing + st.partial} Lernziele not covered yet`), h('div', { class: 'small muted' }, 'See which ones, and what material you still need.')),
+        h('span', { class: 'faint' }, '→'))));
+  }
+  if (st.missing + st.partial > 0) {
+    body.append(h('a', { class: 'card link', href: `#/add?subject=${subject.slot}&ai=1`, style: { marginTop: '.6rem' } },
+      h('div', { class: 'row' }, h('div', { class: 'emoji' }, '🤖'),
+        h('div', { class: 'grow' }, h('b', null, 'No material? Let Claude write the blocks'), h('div', { class: 'small muted' }, 'From the official Lernziele — clearly labelled as written by Claude.')),
         h('span', { class: 'faint' }, '→'))));
   }
 }
@@ -142,6 +151,12 @@ async function trialTab(body, subject, st) {
     h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Real exam format'),
     exam.written ? h('div', null, '✍️ Schriftlich: ', exam.written) : null,
     exam.oral ? h('div', { style: { marginTop: '.3rem' } }, '🗣️ Mündlich: ', exam.oral) : null));
+  // Oral practice is always open — speaking about a topic helps long before the Probeprüfung unlocks.
+  body.append(h('a', { class: 'card link', href: `#/oral/${subject.slot}`, style: { marginTop: '.75rem' } },
+    h('div', { class: 'row' }, h('div', { class: 'emoji' }, '🗣️'),
+      h('div', { class: 'grow' }, h('h3', null, 'Oral exam practice'),
+        h('div', { class: 'small muted' }, exam.oral ? '1 question in the real oral format · speak 2–3 min · grade and feedback' : 'No oral exam here — but answering out loud makes it stick. 1 question, 2–3 min.')),
+      h('span', { class: 'faint' }, '→'))));
 
   if (!st.trialUnlocked) {
     const left = st.total - st.mastered;

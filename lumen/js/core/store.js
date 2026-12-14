@@ -85,6 +85,7 @@ export async function deleteTopic(id) {
   const figureIds = blocks.flatMap((b) => (b.figures || []).map((f) => f.id)).filter(Boolean);
   if (figureIds.length) await db.delMany('media', figureIds);
   await db.delMany('progress', [...blocks.map((b) => b.id), `topic:${id}`]);
+  await db.delMany('kv', blocks.map((b) => `mem:${b.id}`)); // memory echoes of these blocks
   await db.delMany('sources', [id, ...(topic?.sources || []).map((s) => `${id}:${s.id}`)]);
   await db.del('topics', id);
 }

@@ -1,14 +1,19 @@
 // Mega Story hub: today's episode (enough for the day), its next step (chosen for you), and the map.
+// Around the steps: a warm-up at the start, memory echoes between steps, a cliffhanger at the end.
 import { h, topbar, bar, rich } from '../core/ui.js';
-import { progressMap, getActivity } from '../core/store.js';
+import { progressMap, getActivity, dayKey } from '../core/store.js';
 import { loadMatura } from '../matura/model.js';
-import { nextStep, startStep, beginEpisode, episodeToday, regionOf } from '../matura/mega.js';
+import { nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, shrinkEpisode, patchEpisode, saveCliff, cliffhanger, MINI_EPISODE } from '../matura/mega.js';
 import { computePlan, fmtMin } from '../matura/plan.js';
 import { daysUntil } from '../data/matura.js';
+import { dueEchoes, warmupItems, countDue } from '../core/memory.js';
+import { echoRound } from './echo.js';
+import { aiBadge } from './common.js';
 
 const KIND = {
-  story: '📖', continue: '📖', exam: '🛡️', secure: '✏️', review: '🔁', material: '🗺️',
+  story: '📖', continue: '📖', exam: '🛡️', secure: '✏️', review: '🔁', material: '🗺️', explain: '🗣️', oral: '🎙️',
 };
+const ECHOES_PER_BREAK = 3;
 
 export default async function megaView(root) {
   root.append(topbar('Mega Story', { back: '#/' }));
@@ -19,10 +24,49 @@ export default async function megaView(root) {
   root.append(stage);
   const plan = await computePlan(ctx);
 
-  async function go(step, ep) {
-    if (ep.state === 'new') await beginEpisode(ep, plan);
+  // Which region a block belongs to (for echo flavour text).
+  const regionByTopic = new Map();
+  if (plan.ready) plan.subjects.forEach((s) => s.st.topics.forEach((t) => regionByTopic.set(t.id, regionOf(s.subject))));
+
+  const launch = async (step) => {
     await startStep(step);
     location.hash = step.href.slice(1);
+  };
+
+  // Start of the day: begin the episode, then a 60-second warm-up on last time (or due echoes), then the first step.
+  async function start(step, ep, { mini = false } = {}) {
+    await beginEpisode(ep, plan, { mini });
+    const w = await warmupItems(3);
+    let items = w.items;
+    const fromYesterday = items.length > 0;
+    if (!items.length) items = await dueEchoes({ limit: 3 });
+    if (!items.length) return launch(step);
+    const yesterday = dayKey(new Date(Date.now() - 864e5));
+    const when = w.day === yesterday ? 'yesterday' : 'last time';
+    window.scrollTo({ top: 0 });
+    echoRound(stage, items, {
+      icon: '🌅', title: 'Warm-up',
+      intro: `${fromYesterday ? `Before you go on — 60 seconds: what do you still remember from ${when}?` : 'Before you go on — 60 seconds: a few echoes from earlier.'} No peeking: recalling it is what makes it stick.`,
+      doneLabel: `Start Episode ${ep.n} →`,
+      onDone: () => launch(step),
+      onSkip: () => launch(step),
+    });
+  }
+
+  // Between steps: up to 3 memory echoes that are due, then the next step.
+  async function echoBreak(ep) {
+    const items = await dueEchoes({ limit: ep.mini ? 2 : ECHOES_PER_BREAK });
+    if (!items.length) { await patchEpisode({ echoAt: ep.steps }); return false; }
+    const region = regionByTopic.get(items[0].lb.topicId) || 'the expedition';
+    window.scrollTo({ top: 0 });
+    echoRound(stage, items, {
+      icon: '🔔', title: 'Echoes',
+      intro: `On your way, a voice echoes from the ${region}… something you learned before is fading. Catch it before it’s gone.`,
+      doneLabel: 'On to the next step →',
+      onDone: async () => { await patchEpisode({ echoAt: ep.steps }); paint(); },
+      onSkip: async () => { await patchEpisode({ echoAt: ep.steps }); paint(); },
+    });
+    return true;
   }
 
   async function paint() {
@@ -36,8 +80,14 @@ export default async function megaView(root) {
         h('a', { class: 'btn primary', href: '#/matura/setup' }, 'Open Matura setup')));
       return;
     }
-    const ep = await episodeToday(plan);
-    const { episode: step } = await nextStep(ctx, { skip, plan });
+    const [ep, mega] = await Promise.all([episodeToday(plan), getMega()]);
+    // Back from a step: echoes first.
+    if (ep.state === 'running' && ep.steps > (ep.echoAt || 0) && await echoBreak(ep)) return;
+
+    const prefer = ep.state === 'new' && mega.cliff && mega.cliff.date !== dayKey() ? mega.cliff.slot : null;
+    const { episode: step } = await nextStep(ctx, { skip, plan, mini: ep.mini, prefer });
+    const { episode: miniStep } = ep.state === 'new' ? await nextStep(ctx, { skip, plan, mini: true, prefer }) : { episode: null };
+    const due = await countDue();
 
     const days = [config.dates?.part1, config.dates?.part2].map(daysUntil).filter((d) => d != null && d >= 0);
     const summit = days.length ? Math.min(...days) : null;
@@ -48,20 +98,31 @@ export default async function megaView(root) {
     const pct = ep.goal ? Math.min(1, ep.progress / ep.goal) : 0;
     const card = h('div', { class: 'card hero stack fade-in' },
       h('div', { class: 'row spread' },
-        h('div', { class: 'section-title', style: { margin: 0 } }, ep.bonus ? `Episode ${ep.n} · bonus` : `Episode ${ep.n}`),
+        h('div', { class: 'section-title', style: { margin: 0 } }, ep.bonus ? `Episode ${ep.n} · bonus` : ep.mini ? `Episode ${ep.n} · 5-minute` : `Episode ${ep.n}`),
         h('span', { class: 'chip' }, ep.state === 'complete' ? 'Done ✓' : `${fmtMin(ep.state === 'new' ? ep.goal : Math.max(0, ep.goal - ep.progress))} ${ep.state === 'new' ? '' : 'left'}`.trim())));
 
     if (ep.state === 'complete') {
+      // The cliffhanger: what's waiting tomorrow (saved, and recalled at the start of the next episode).
+      const cliff = step ? await saveCliff(cliffhanger(step)) : null;
       card.append(
         h('div', { class: 'center', style: { fontSize: '2.4rem' } }, '🎉'),
         h('h2', { class: 'center' }, 'Episode complete'),
-        h('p', { class: 'center muted' }, ep.bonus ? 'Bonus done — great extra effort.' : `You’ve done enough for today (${fmtMin(ep.progress)} in ${ep.steps} step${ep.steps === 1 ? '' : 's'}). Your plan stays on course.`),
-        bar(1, 'good'));
+        h('p', { class: 'center muted' }, ep.bonus ? 'Bonus done — great extra effort.' : ep.mini ? `5 minutes on a hard day still counts — your streak is safe.` : `You’ve done enough for today (${fmtMin(ep.progress)} in ${ep.steps} step${ep.steps === 1 ? '' : 's'}). Your plan stays on course.`),
+        bar(1, 'good'),
+        cliff ? h('div', { class: 'stack', style: { marginTop: '.6rem' } },
+          h('div', { class: 'section-title', style: { margin: 0 } }, 'To be continued…'),
+          h('p', { class: 'narration cliff', style: { margin: 0 } }, rich(cliff.text))) : null);
+    } else if (ep.state === 'new') {
+      const prev = mega.cliff && mega.cliff.date !== dayKey() ? mega.cliff.text : '';
+      card.append(
+        prev ? h('div', { class: 'stack', style: { gap: '.3rem' } },
+          h('div', { class: 'small faint' }, 'Previously on the expedition…'),
+          h('p', { class: 'narration cliff', style: { margin: 0 } }, rich(prev))) : null,
+        h('div', { class: 'small muted' }, ep.bonus ? 'You already reached today’s goal — this is an optional bonus episode.' : `≈ ${fmtMin(ep.goal)} today: today’s minimum from your study plan plus a little extra. It starts with a 60-second warm-up. Play until the bar is full — then you’ve done enough for today.`),
+        bar(0));
     } else {
       card.append(
-        h('div', { class: 'small muted' }, ep.state === 'new'
-          ? (ep.bonus ? 'You already reached today’s goal — this is an optional bonus episode.' : `≈ ${fmtMin(ep.goal)} today: today’s minimum from your study plan plus a little extra. Play until the bar is full — then you’ve done enough for today.`)
-          : `${fmtMin(ep.progress)} of ${fmtMin(ep.goal)} · step ${ep.steps + 1}`),
+        h('div', { class: 'small muted' }, `${fmtMin(ep.progress)} of ${fmtMin(ep.goal)} · step ${ep.steps + 1}`),
         bar(pct));
     }
 
@@ -74,8 +135,12 @@ export default async function megaView(root) {
           h('div', null, h('h2', null, step.region), h('div', { class: 'small muted' }, step.subject.name))),
         h('p', { class: 'narration', style: { margin: '.2rem 0' } }, rich(step.intro)),
         h('div', { class: 'small' }, `${k} ${step.label}`),
-        h('button', { class: `btn ${ep.state === 'complete' ? '' : 'primary'} block`, style: { minHeight: '56px', fontSize: '1.05rem' }, onclick: () => go(step, ep) },
+        step.block?.aiAuthored ? h('div', null, aiBadge()) : null,
+        h('button', { class: `btn ${ep.state === 'complete' ? '' : 'primary'} block`, style: { minHeight: '56px', fontSize: '1.05rem' }, onclick: () => (ep.state === 'new' ? start(step, ep) : launch(step)) },
           ep.state === 'new' ? '▶ Start today’s episode' : ep.state === 'complete' ? '＋ Bonus step' : '▶ Continue'),
+        step.ownHref ? h('a', { class: 'btn block', href: step.ownHref }, '📚 Add my own material instead') : null,
+        ep.state === 'new' && !ep.bonus && miniStep ? h('button', { class: 'btn block', onclick: () => start(miniStep, ep, { mini: true }) }, `🌧️ Low-energy day? ${MINI_EPISODE}-minute episode`) : null,
+        ep.state === 'running' && !ep.mini && !ep.bonus && ep.goal > MINI_EPISODE ? h('button', { class: 'btn ghost block small', onclick: async () => { await shrinkEpisode(); render(); } }, `🌧️ Running out of energy? Shrink today to ${MINI_EPISODE} minutes`) : null,
         h('button', { class: 'btn ghost block', onclick: () => { skip.push(step.subject.slot); paint(); } }, 'Not now — another subject')));
     } else {
       card.append(h('div', { class: 'stack', style: { marginTop: '.4rem' } },
@@ -83,6 +148,10 @@ export default async function megaView(root) {
         skip.length ? h('button', { class: 'btn', onclick: () => { skip.length = 0; paint(); } }, 'Show the suggestion again') : h('a', { class: 'btn primary', href: '#/' }, 'Go to your subjects')));
     }
     stage.append(card);
+
+    if (due && ep.state !== 'new') {
+      stage.append(h('div', { class: 'small faint center', style: { marginTop: '.6rem' } }, `🔔 ${due} memory echo${due === 1 ? '' : 'es'} due — they pop up between steps.`));
+    }
 
     // ---- Map ----
     const map = h('div', { class: 'grid', style: { gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))' } });
@@ -96,8 +165,9 @@ export default async function megaView(root) {
         h('div', { style: { display: 'grid', gap: '3px', marginTop: '.2rem' } }, bar(covered), bar(mastered, 'good'))));
     }
     stage.append(h('section', null, h('div', { class: 'section-title' }, 'Expedition map'), map,
-      h('p', { class: 'small faint', style: { marginTop: '.8rem' } }, 'One episode a day is enough: it lasts until you’ve done today’s minimum from your study plan plus a little extra. Lumen picks every step — the most urgent subject first, never the same subject twice in a row, and every third step a quick review.')));
+      h('p', { class: 'small faint', style: { marginTop: '.8rem' } }, 'One episode a day is enough: it lasts until you’ve done today’s minimum from your study plan plus a little extra. Lumen picks every step — the most urgent subject first, never the same subject twice in a row, every third step a quick review, and now and then “Teach it back” or an oral exam question. Each episode starts with a 60-second warm-up; between steps, single questions you’re about to forget come back as echoes.')));
   }
 
+  const render = () => paint();
   await paint();
 }

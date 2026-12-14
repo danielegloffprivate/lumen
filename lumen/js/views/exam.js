@@ -7,24 +7,25 @@ import { instantiate, usableTemplates, answerText } from '../math/templates.js';
 import { checkAnswer } from '../math/expr.js';
 import { mathInput } from '../math/input.js';
 import { tex } from '../math/render.js';
+import { recordAnswers, keyFor } from '../core/memory.js';
 
 // Turn every kind of block material into uniform questions: multiple choice, or (math) a fresh exercise to solve.
 function questionsFrom(lb, { exam = Infinity, quiz = 0, facts = 0, cloze = 0, gen = 0 } = {}) {
   const out = [];
-  const tag = (q) => ({ ...q, from: lb.title });
+  const tag = (q) => ({ ...q, from: lb.title, blockId: lb.id });
   const templates = usableTemplates(lb);
   for (let k = 0; k < gen && templates.length; k++) {
     const ex = instantiate(templates[k % templates.length]);
     if (ex) out.push(tag({ prompt: ex.text, exercise: ex, fixed: true, explain: ex.steps.join(' ') }));
   }
-  sample(lb.exam, exam).forEach((q) => out.push(tag({ prompt: q.question, options: q.options, answer: q.answer, explain: q.explain })));
-  sample(lb.quiz, quiz).forEach((q) => out.push(tag({ prompt: q.question, options: q.options, answer: q.answer, explain: q.explain })));
-  sample(lb.facts, facts).forEach((f) => out.push(tag({ prompt: `True or false: ${f.statement}`, options: ['True', 'False'], answer: f.isTrue ? 0 : 1, explain: f.explain, fixed: true })));
+  sample(lb.exam, exam).forEach((q) => out.push(tag({ prompt: q.question, options: q.options, answer: q.answer, explain: q.explain, key: keyFor('x', q.question) })));
+  sample(lb.quiz, quiz).forEach((q) => out.push(tag({ prompt: q.question, options: q.options, answer: q.answer, explain: q.explain, key: keyFor('q', q.question) })));
+  sample(lb.facts, facts).forEach((f) => out.push(tag({ prompt: `True or false: ${f.statement}`, options: ['True', 'False'], answer: f.isTrue ? 0 : 1, explain: f.explain, fixed: true, key: keyFor('f', f.statement) })));
   const pool = [...new Set([...lb.cloze.map((c) => c.answer), ...lb.terms.map((t) => t.term)])];
   sample(lb.cloze, cloze).forEach((c) => {
     const distract = sample(pool.filter((x) => x.toLowerCase() !== c.answer.toLowerCase()), 3);
     if (distract.length < 2) return;
-    out.push(tag({ prompt: `Fill the gap: ${c.sentence}`, options: [c.answer, ...distract], answer: 0, explain: c.hint }));
+    out.push(tag({ prompt: `Fill the gap: ${c.sentence}`, options: [c.answer, ...distract], answer: 0, explain: c.hint, key: keyFor('c', c.sentence) }));
   });
   return out;
 }
@@ -118,6 +119,7 @@ export default async function examView(root, { kind, id }) {
     const score = questions.reduce((s, q, k) => s + (correct(q, answers[k]) ? 1 : 0), 0);
     const pct = score / questions.length;
     const passed = pct >= pass;
+    await recordAnswers(questions.map((q, k) => (q.key ? { blockId: q.blockId, key: q.key, ok: correct(q, answers[k]), sure: null } : null)).filter(Boolean));
     const before = await getProgress(progressId);
     await updateProgress(progressId, (p) => {
       p.examAttempts = (p.examAttempts || 0) + 1;

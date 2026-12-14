@@ -7,6 +7,12 @@ const LEARNER = `The learner has ADHD. Design for that:
 - Everything must be accurate to the source material. Never invent facts that are not supported by it.
 - Write in the same language as the source material (if the sources use different languages, use the language of source 1).`;
 
+// No material of the learner's own: Claude writes from established knowledge. These blocks are labelled in the app.
+const LEARNER_AI = `${LEARNER.split('\n').filter((l) => !/source material|same language/.test(l)).join('\n')}
+- There is NO source material. Teach from well-established textbook knowledge, as taught at Swiss Gymnasien for the Matura.
+- Only state facts you are certain of. Never invent quotes, statistics, page numbers or sources. If something is debated, say so.
+- Write in German. For a language subject (French, English, Italian…) use the target language for texts, examples and quotations.`;
+
 export const GRANULARITY = {
   small: { label: 'More, smaller blocks', minutes: '5–8', hint: 'Prefer many narrow blocks.' },
   balanced: { label: 'Balanced', minutes: '10–15', hint: 'Balance breadth and depth.' },
@@ -15,6 +21,8 @@ export const GRANULARITY = {
 
 export const OUTLINE_SYSTEM = `You turn study material into a course of small "learning blocks".
 ${LEARNER}`;
+export const OUTLINE_SYSTEM_AI = `You plan a course of small "learning blocks" that teaches official learning goals.
+${LEARNER_AI}`;
 
 const sourceList = (names) => names.map((n, i) => `  ${i + 1}. ${n}`).join('\n');
 
@@ -32,8 +40,9 @@ ${lernzieleList(subject.lernziele)}
 Prioritise what these Lernziele require. In each block's "lernziele" list the ids of every Lernziel the block fully teaches from the material (only ids from the list above). Material that serves no Lernziel may be covered briefly or skipped.
 `);
 
-export function outlinePrompt({ granularity = 'balanced', focus = '', names = [], subject = null }) {
+export function outlinePrompt({ granularity = 'balanced', focus = '', names = [], subject = null, aiOnly = false }) {
   const g = GRANULARITY[granularity] || GRANULARITY.balanced;
+  if (aiOnly) return aiOutlinePrompt(g, focus, subject);
   return `Read the attached source material and plan a course.
 ${multiSourceRules(names)}${lernzieleRules(subject)}
 Split it into learning blocks. Each block covers ONE coherent idea and takes about ${g.minutes} minutes to learn. ${g.hint}
@@ -46,6 +55,22 @@ Fields:
 - groups[].blocks[].scope: 2–4 sentences listing exactly which facts, concepts, names, dates and arguments this block must teach.
 - groups[].blocks[].sources: every source this block draws on. source = the source's number (1-based, in the order attached); location = where in that source (chapter, section heading, page range, or timestamp).
 - lernzielEstimates: ${subject ? `for EVERY Lernziel in the list above (whether this material covers it or not), estimate how many minutes an average Matura candidate needs to master it to exam level — learning, practice and a first review — and its difficulty 1 (easy, mostly facts) to 5 (hard: abstract, many steps, lots of practice). Judge difficulty and size realistically: a broad or abstract Lernziel takes far longer than a narrow factual one. Use this material to calibrate how deep the exam goes.` : 'return an empty array.'}`;
+}
+
+function aiOutlinePrompt(g, focus, subject) {
+  return `There is NO source material: the learner has none for these goals yet. Plan a course that teaches exactly these official Lernziele of the Swiss Matura in "${subject.name}", from well-established knowledge:
+${lernzieleList(subject.lernziele)}
+
+Split it into learning blocks. Each block covers ONE coherent idea and takes about ${g.minutes} minutes to learn. ${g.hint}
+Group related blocks by theme (1–4 groups). Together the blocks must fully teach EVERY Lernziel above at Matura level, without overlap.
+${focus ? `\nThe learner asked to focus on: ${focus}\n` : ''}
+Fields:
+- title: a short name for this part of the subject. emoji: one fitting emoji. summary: 2–3 sentences on what the learner will know afterwards.
+- language: the language you write in, e.g. "German".
+- groups[].blocks[].scope: 2–4 sentences listing exactly which facts, concepts, names, dates and arguments this block must teach.
+- groups[].blocks[].sources: return an empty array.
+- groups[].blocks[].lernziele: the ids of the Lernziele (from the list above) the block fully teaches.
+- lernzielEstimates: for EVERY Lernziel above, how many minutes an average Matura candidate needs to master it to exam level (learning, practice, a first review) and its difficulty 1 (easy, mostly facts) to 5 (hard: abstract, many steps).`;
 }
 
 // Figures: Claude names them (source + page + description); the app finds and cuts them out afterwards.
@@ -83,15 +108,19 @@ const refsText =(refs = [], names = []) => refs.map((r) => `${names[r.source - 1
 
 export const BLOCK_SYSTEM = `You write one "learning block" of a study course: a short overview, a story-driven lesson, and material for review minigames and an exam.
 ${LEARNER}`;
+export const BLOCK_SYSTEM_AI = `You write one "learning block" of a study course: a short overview, a story-driven lesson, and material for review minigames and an exam.
+${LEARNER_AI}`;
 
-export function blockPrompt(outline, group, block, index, total, names = [], subject = null, hasVisuals = false) {
+export function blockPrompt(outline, group, block, index, total, names = [], subject = null, hasVisuals = false, aiOnly = false) {
   const lz = subject ? subject.lernziele.filter((x) => (block.lernziele || []).includes(x.id)) : [];
   return `Course: "${outline.title}" — ${outline.summary}
 Group: "${group.title}"
 Write learning block ${index + 1} of ${total}: "${block.title}"
-It must teach exactly this scope (from the attached sources): ${block.scope}
+${aiOnly ? `It must teach exactly this scope: ${block.scope}
+There is no source material — teach it from well-established knowledge. Return "sources": [].
+` : `It must teach exactly this scope (from the attached sources): ${block.scope}
 Where to find it: ${refsText(block.sources, names) || 'see the attached material'}
-${names.length > 1 ? 'Combine what the different sources say about this scope into one coherent lesson.\n' : ''}${lz.length ? `This block prepares for the Swiss Matura in "${subject.name}". It must fully teach these official Lernziele, and the exam questions must test them at Matura level:\n${lernzieleList(lz)}\nIn "lernziele" return the ids of those Lernziele the finished block really teaches.\n` : 'Return an empty "lernziele" array.\n'}
+${names.length > 1 ? 'Combine what the different sources say about this scope into one coherent lesson.\n' : ''}`}${lz.length ? `This block prepares for the Swiss Matura in "${subject.name}". It must fully teach these official Lernziele, and the exam questions must test them at Matura level:\n${lernzieleList(lz)}\nIn "lernziele" return the ids of those Lernziele the finished block really teaches.\n` : 'Return an empty "lernziele" array.\n'}
 Produce:
 - overview: 2–4 short paragraphs. The big picture first, then the details.
 - keyPoints: 4–7 one-line takeaways.
@@ -105,14 +134,18 @@ Produce:
 - cloze: 5–8 sentences, each with the key word or short phrase replaced by "___" (three underscores, exactly once). answer = the missing word(s). hint = a short clue.
 - sequences: 0–2 ordering exercises if the scope has a natural order (process steps, timeline, cause→effect), each with 4–6 items listed in the CORRECT order. Use an empty array if nothing has a natural order.
 - exam: 8–10 harder multiple-choice questions that test understanding and application, not just recall. Do not repeat quiz questions.
-- sources: every source this block actually uses. source = the source's number (1-based); location = as precise as possible (chapter/section/page/timestamp).
-${EFFORT_RULES}${hasVisuals ? FIGURE_RULES : NO_FIGURES}${MATH_RULES}
+${aiOnly ? '' : `- sources: every source this block actually uses. source = the source's number (1-based); location = as precise as possible (chapter/section/page/timestamp).
+`}${EFFORT_RULES}${hasVisuals ? FIGURE_RULES : NO_FIGURES}${MATH_RULES}
 Vary the position of the correct answer across all multiple-choice questions.`;
 }
 
 // For the free, manual route: paste this into any Claude chat together with the material.
-export function manualPrompt(granularity = 'balanced', subject = null) {
+export function manualPrompt(granularity = 'balanced', subject = null, aiOnly = false) {
   const g = GRANULARITY[granularity] || GRANULARITY.balanced;
+  if (aiOnly) {
+    return `${manualPrompt(granularity, subject).replace(/I'm going to give you study material[\s\S]*?Turn it into/, 'I have NO study material for these Lernziele yet. Write the course yourself, from well-established textbook knowledge as taught at Swiss Gymnasien, and turn it into').replace(/\nHere is the material:\n$/, '')}
+There is no material: teach every Lernziel above fully. Only state facts you are certain of; never invent quotes, statistics or sources. Write in German (for a language subject, in the target language). Use "topic.sources": [ { "kind": "claude", "name": "Written by Claude from the official Lernziele", "url": "" } ] and "sources": [] in every block.`;
+  }
   const lz = subject ? `
 This is for the Swiss Matura exam in "${subject.name}". Official Lernziele:
 ${lernzieleList(subject.lernziele)}

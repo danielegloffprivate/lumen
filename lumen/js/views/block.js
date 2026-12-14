@@ -4,7 +4,7 @@ import { tex } from '../math/render.js';
 import { figureEl } from './figure.js';
 import { gamesFor } from '../core/registry.js';
 import { go } from '../core/router.js';
-import { sourceList } from './common.js';
+import { sourceList, aiNotice } from './common.js';
 import { topicSources, blockSources } from '../core/schema.js';
 
 export default async function blockView(root, { id }) {
@@ -15,6 +15,8 @@ export default async function blockView(root, { id }) {
   const scenes = lb.story.scenes.length;
 
   root.append(topbar(`${lb.emoji} ${lb.title}`, { back: `#/topic/${lb.topicId}`, right: h('span', { class: `chip ${st.cls}` }, st.label) }));
+
+  if (lb.aiAuthored) root.append(aiNotice());
 
   // 1 — Story: the main progression
   const storyLabel = p.storyDone ? 'Replay story' : p.storyStep > 0 ? `Continue — scene ${p.storyStep + 1} of ${scenes}` : 'Start the story';
