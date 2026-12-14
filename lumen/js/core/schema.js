@@ -47,6 +47,8 @@ export const OUTLINE_SCHEMA = obj({
       blocks: { type: 'array', items: obj({ title: str, scope: str, sources: sourceRefs, lernziele: strArr }) },
     }),
   },
+  // Matura only: time an average candidate needs per Lernziel of the subject (covered or not) — feeds the study plan.
+  lernzielEstimates: { type: 'array', items: obj({ id: str, minutes: { type: 'integer' }, difficulty: { type: 'integer' } }) },
 });
 
 export const BLOCK_SCHEMA = obj({
@@ -61,7 +63,7 @@ export const BLOCK_SCHEMA = obj({
     setting: str,
     scenes: {
       type: 'array',
-      items: obj({ heading: str, narration: strArr, challenge: obj({ prompt: str, options: strArr, answer: { type: 'integer' }, explain: str, exercise: answerSpec }) }),
+      items: obj({ heading: str, narration: strArr, figure: { type: 'integer' }, challenge: obj({ prompt: str, options: strArr, answer: { type: 'integer' }, explain: str, exercise: answerSpec }) }),
     },
     ending: str,
   }),
@@ -72,6 +74,10 @@ export const BLOCK_SCHEMA = obj({
   sequences: { type: 'array', items: obj({ prompt: str, items: strArr }) },
   exam: { type: 'array', items: mc },
   math: MATH_SCHEMA, // empty arrays for blocks without calculations
+  // Figures from the source material worth showing (diagrams, maps, charts…); located and cut out afterwards.
+  figures: { type: 'array', items: obj({ source: { type: 'integer' }, page: { type: 'integer' }, description: str, caption: str }) },
+  // How hard and how long: lets the study plan weigh difficulty and size, not just counts.
+  effort: obj({ difficulty: { type: 'integer' }, minutes: { type: 'integer' } }),
 });
 
 /* ---------- normalisation: never trust input, AI or pasted ---------- */
@@ -159,8 +165,19 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
     if (!narration.length) return null;
     const challenge = exercise ? { prompt: s(c.prompt ?? c.question), options: [], answer: -1, explain: s(c.explain), exercise }
       : ch ? { prompt: ch.question, options: ch.options, answer: ch.answer, explain: ch.explain } : null;
-    return { heading: s(sc.heading), narration, challenge };
+    const figure = Number.isInteger(sc.figure) && sc.figure >= 0 ? sc.figure : -1;
+    return { heading: s(sc.heading), narration, challenge, figure };
   }).filter(Boolean);
+
+  // Figures: stored ones have an id (already cut out); fresh ones from Claude are requests (source/page/description).
+  const figIn = arr(r.figures);
+  const figures = figIn.filter((f) => f?.id).map((f) => ({ id: s(f.id), caption: s(f.caption), alt: s(f.alt || f.description) }));
+  const figureRequests = figIn.filter((f) => !f?.id && Number.isInteger(+f?.page) && s(f?.description))
+    .map((f) => ({ source: Math.max(0, (parseInt(f.source, 10) || 1) - 1), page: Math.max(1, parseInt(f.page, 10)), description: s(f.description), caption: s(f.caption) }));
+  const eff = r.effort || {};
+  const effort = Number.isFinite(+eff.minutes) && +eff.minutes > 0
+    ? { difficulty: Math.min(5, Math.max(1, parseInt(eff.difficulty, 10) || 3)), minutes: Math.min(240, Math.max(5, Math.round(+eff.minutes))) }
+    : null;
 
   const lb = {
     id: extra.id || r.id || uid(),
@@ -178,7 +195,10 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
     sequences: arr(r.sequences).map((q) => ({ prompt: s(q?.prompt), items: arr(q?.items).map((x) => s(x)).filter(Boolean) })).filter((q) => q.items.length >= 3),
     exam: arr(r.exam).map(normMC).filter(Boolean),
     math: normMath(r.math),
+    figures,
+    effort,
   };
+  if (figureRequests.length) lb._figureRequests = figureRequests; // consumed by the generator, never stored
   return { ...lb, ...extra, id: lb.id };
 }
 

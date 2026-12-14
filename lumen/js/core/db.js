@@ -6,12 +6,14 @@
 // reaches the other devices too. Writes made BY the sync engine pass { fromSync: true }.
 
 const DB_NAME = 'lumen';
-const VERSION = 3; // v2: + activity, trials · v3: + tombstones (sync)
-export const STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials', 'tombstones'];
+const VERSION = 4; // v2: + activity, trials · v3: + tombstones (sync) · v4: + media (figures from your material)
+export const STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials', 'tombstones', 'media'];
 
 // What travels between devices. Settings (incl. the API key) and sync state never leave the device.
-export const SYNCED_STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials'];
-const kvSynced = (key) => ['matura', 'stats', 'plan', 'mega'].includes(key) || String(key).startsWith('coverage:');
+export const SYNCED_STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials', 'media'];
+// Stores whose records carry a file (blob): synced through file storage, not the table.
+export const BLOB_STORES = ['sources', 'media'];
+const kvSynced = (key) => ['matura', 'stats', 'plan', 'mega'].includes(key) || /^(coverage|lzEstimates):/.test(String(key));
 export const isSynced = (store, key) => SYNCED_STORES.includes(store) && (store !== 'kv' || kvSynced(key));
 export const keyOf = (store, rec) => (store === 'kv' ? rec.key : rec.id);
 

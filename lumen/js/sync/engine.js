@@ -4,7 +4,7 @@
 //   push(rows, userId)          upsert rows (server keeps the newer client_updated)
 //   upload(path, blob) / download(path) → Blob / remove(path)
 // The real one is Supabase (sync/supabase.js); tests can pass an in-memory fake.
-import { db, SYNCED_STORES, isSynced, keyOf } from '../core/db.js';
+import { db, SYNCED_STORES, BLOB_STORES, isSynced, keyOf } from '../core/db.js';
 import { mergeRecord } from './merge.js';
 
 const PAGE = 1000;           // rows per pull request
@@ -12,7 +12,10 @@ const MAX_BATCH_ROWS = 200;  // rows per push request
 const MAX_BATCH_BYTES = 1.5e6;
 
 const strip = (rec) => { const { _dirty, _mtime, blob, ...rest } = rec; return rest; };
-const filePath = (uid, id) => `${uid}/${String(id).replace(/[^a-zA-Z0-9_-]/g, '_')}`;
+const safe = (id) => String(id).replace(/[^a-zA-Z0-9_-]/g, '_');
+// Source PDFs keep their original path (already uploaded ones stay valid); figures go into a sub-folder.
+const filePath = (uid, id, store = 'sources') => (store === 'sources' ? `${uid}/${safe(id)}` : `${uid}/${store}/${safe(id)}`);
+const hasBlob = (store) => BLOB_STORES.includes(store);
 
 export async function getSyncState() {
   return { lastPull: null, lastSync: 0, ...((await db.get('kv', 'syncState'))?.value || {}) };
@@ -41,10 +44,10 @@ async function applyRow(remote, row, uid) {
     // Both sides changed: combine, keep it dirty so the combined version is uploaded.
     next = { ...mergeRecord(store, local, incoming), _dirty: 1, _mtime: Math.max(local._mtime || 0, row.client_updated) };
   } else {
-    if (local && (local._mtime || 0) >= row.client_updated && (store !== 'sources' || local.blob)) return false; // already have it
+    if (local && (local._mtime || 0) >= row.client_updated && (!hasBlob(store) || local.blob)) return false; // already have it
     next = { ...incoming, _dirty: 0 };
   }
-  if (store === 'sources') {
+  if (hasBlob(store)) {
     if (local?.blob && local.path === incoming.path && local.size === incoming.size) next.blob = local.blob;
     else if (incoming.path) {
       try { next.blob = await remote.download(incoming.path); } catch { return false; } // retry next time
@@ -90,9 +93,9 @@ async function push(remote, uid) {
       const key = keyOf(store, rec);
       if (!rec._dirty || !isSynced(store, key)) continue;
       let data = strip(rec);
-      if (store === 'sources') {
+      if (hasBlob(store)) {
         if (!rec.blob) continue;
-        const path = filePath(uid, key);
+        const path = filePath(uid, key, store);
         await remote.upload(path, rec.blob);
         data = { ...data, path, size: rec.blob.size };
         await db.put(store, { ...rec, path, size: rec.blob.size }, { fromSync: true });
@@ -104,7 +107,7 @@ async function push(remote, uid) {
   const tombs = await db.all('tombstones');
   for (const t of tombs) {
     rows.push({ store: t.store, id: String(t.key), data: null, deleted: true, client_updated: t._mtime });
-    if (t.store === 'sources') { try { await remote.remove(filePath(uid, t.key)); } catch { /* ignore */ } }
+    if (hasBlob(t.store)) { try { await remote.remove(filePath(uid, t.key, t.store)); } catch { /* ignore */ } }
   }
 
   // Send in batches that stay well below request limits.

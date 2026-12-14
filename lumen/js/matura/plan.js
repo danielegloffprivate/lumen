@@ -1,10 +1,10 @@
 // Study plan: how much to do per day/week so that every learning block is complete
 // `bufferDays` (default 10) before your exam — per Teilprüfung, since they have different dates.
 //
-// Workload is estimated in minutes from what is actually left in each block:
-//   story scenes still to play, the block exam (if not passed), the exercise trainer (math, if not secure).
-// Lernziele that no block covers yet need material you haven't added: those are estimated as
-// extra blocks (based on how many Lernziele your existing blocks of that subject cover on average).
+// Workload in minutes:
+//   blocks — Claude's estimate per block (difficulty + time, made when you upload), minus what you've done;
+//   Lernziele without material — Claude's per-Lernziel estimate (made at every upload for the whole subject).
+// So uploads re-calibrate the plan, and hard/broad topics weigh more than easy/narrow ones.
 import { db } from '../core/db.js';
 import { blockDone, needsSecure, dayKey } from '../core/store.js';
 import { subjectState } from './model.js';
@@ -19,17 +19,49 @@ const day0 = (d = new Date()) => { const x = new Date(d); x.setHours(0, 0, 0, 0)
 const addDays = (d, n) => { const x = new Date(d); x.setDate(x.getDate() + n); return x; };
 const daysBetween = (a, b) => Math.round((day0(b) - day0(a)) / 864e5);
 
-/** What's left in one block, and the next concrete step. */
+export const DEFAULT_LZ_MIN = 20; // per Lernziel, only until Claude has estimated the subject
+
+/**
+ * What's left in one block, and the next concrete step.
+ * With Claude's estimate (lb.effort: difficulty + minutes, made at upload) the remaining work is that
+ * estimate minus what you've done; older blocks without one fall back to fixed per-part minutes.
+ */
 export function blockWork(lb, p = {}) {
   if (blockDone(p, lb)) return null;
   const scenes = lb.story?.scenes?.length || 0;
   const left = Math.max(0, scenes - (p.storyDone ? scenes : p.storyStep || 0));
-  const minutes = (p.storyStep ? 0 : MIN.read) + left * MIN.scene + (p.examPassed ? 0 : MIN.exam) + (needsSecure(lb) && !p.mathSecure ? MIN.secure : 0);
+  const secure = needsSecure(lb);
+  let storyMin, examMin, secureMin;
+  if (lb.effort?.minutes) {
+    const T = lb.effort.minutes;
+    const [ws, we, wm] = secure ? [0.5, 0.2, 0.3] : [0.7, 0.3, 0];
+    storyMin = scenes ? T * ws * (left / scenes) : (p.storyDone ? 0 : T * ws);
+    examMin = T * we;
+    secureMin = T * wm;
+  } else {
+    storyMin = (p.storyStep ? 0 : MIN.read) + left * MIN.scene;
+    examMin = MIN.exam;
+    secureMin = MIN.secure;
+  }
+  const minutes = storyMin + (p.examPassed ? 0 : examMin) + (secure && !p.mathSecure ? secureMin : 0);
+  const r = (m) => Math.max(2, Math.round(m));
   let step;
-  if (!p.storyDone) step = { kind: 'story', label: p.storyStep ? `Continue the story (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story', href: `#/story/${lb.id}`, min: (p.storyStep ? 0 : MIN.read) + left * MIN.scene };
-  else if (!p.examPassed) step = { kind: 'exam', label: 'Take the block exam', href: `#/exam/lb/${lb.id}`, min: MIN.exam };
-  else step = { kind: 'secure', label: 'Exercise trainer: 3 in a row', href: `#/play/${lb.id}/drill`, min: MIN.secure };
+  if (!p.storyDone) step = { kind: 'story', label: p.storyStep ? `Continue the story (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story', href: `#/story/${lb.id}`, min: r(storyMin) };
+  else if (!p.examPassed) step = { kind: 'exam', label: 'Take the block exam', href: `#/exam/lb/${lb.id}`, min: r(examMin) };
+  else step = { kind: 'secure', label: 'Exercise trainer: 3 in a row', href: `#/play/${lb.id}/drill`, min: r(secureMin) };
   return { minutes, step };
+}
+
+/** Claude's per-Lernziel estimates, per subject: { slot: { lzId: { minutes, difficulty } } }. */
+export async function getLzEstimates() {
+  const out = {};
+  (await db.all('kv')).filter((r) => String(r.key).startsWith('lzEstimates:')).forEach((r) => { out[r.key.slice(12)] = r.value || {}; });
+  return out;
+}
+export async function mergeLzEstimates(slot, estimates) {
+  if (!estimates || !Object.keys(estimates).length) return;
+  const cur = (await db.get('kv', `lzEstimates:${slot}`))?.value || {};
+  await db.put('kv', { key: `lzEstimates:${slot}`, value: { ...cur, ...estimates } });
 }
 
 /**
@@ -58,6 +90,8 @@ export async function computePlan({ config, subjects, prog, activity }) {
     partInfo[part] = { part, examDate: exam, deadline, daysLeft, studyDaysLeft: Math.max(0, Math.round(daysLeft * studyShare)), minutes: 0 };
   }
 
+  const allEstimates = await getLzEstimates();
+
   const out = [];
   for (const subject of subjects) {
     let st;
@@ -75,15 +109,29 @@ export async function computePlan({ config, subjects, prog, activity }) {
       minutes += w.minutes; blocksLeft++;
       if (!next) next = { ...w.step, block: b };
     }
-    // Lernziele without material: estimate the blocks still to be created.
+    // Lernziele without (enough) material: Claude's estimate for each one — difficulty and size, not just a count.
+    // Fallbacks: what your blocks in this subject took per Lernziel, else the average of all estimates, else a default.
     const openLz = st.missing + st.partial;
     const tagged = st.blocks.filter((b) => b.lernziele?.length);
     const lzPerBlock = tagged.length ? Math.max(1, tagged.reduce((s, b) => s + b.lernziele.length, 0) / tagged.length) : 3;
     const newBlocks = Math.ceil(openLz / lzPerBlock);
-    minutes += newBlocks * MIN.newBlock;
+    // Each subject only learns from its OWN ratings — maths being hard says nothing about Geschichte.
+    const est = allEstimates[subject.slot] || {};
+    const estVals = Object.values(est);
+    const withEffort = tagged.filter((b) => b.effort?.minutes);
+    const perLzFromBlocks = withEffort.length ? withEffort.reduce((s, b) => s + b.effort.minutes, 0) / withEffort.reduce((s, b) => s + b.lernziele.length, 0) : null;
+    const fallback = estVals.length ? estVals.reduce((s, e) => s + e.minutes, 0) / estVals.length : perLzFromBlocks || DEFAULT_LZ_MIN;
+    let openMinutes = 0, estimated = 0;
+    for (const lz of st.items) {
+      if (lz.status === 'covered') continue;
+      const e = est[lz.id];
+      if (e) estimated++;
+      openMinutes += (e ? e.minutes : fallback) * (lz.status === 'partial' ? 0.5 : 1);
+    }
+    minutes += openMinutes;
     const pi = partInfo[subject.part];
     pi.minutes += minutes;
-    out.push({ subject, st, part: subject.part, minutes, blocksLeft, newBlocks, openLz, next, deadline: pi.deadline, urgency: minutes / Math.max(1, pi.studyDaysLeft) });
+    out.push({ subject, st, part: subject.part, minutes, openMinutes, blocksLeft, newBlocks, openLz, estimated, next, deadline: pi.deadline, urgency: minutes / Math.max(1, pi.studyDaysLeft) });
   }
 
   // Per day: each Teilprüfung spreads its own remaining work over its own study days.
@@ -93,6 +141,9 @@ export async function computePlan({ config, subjects, prog, activity }) {
     minutes: out.reduce((s, x) => s + x.minutes, 0),
     blocksLeft: out.reduce((s, x) => s + x.blocksLeft, 0),
     newBlocks: out.reduce((s, x) => s + x.newBlocks, 0),
+    openMinutes: out.reduce((s, x) => s + x.openMinutes, 0),
+    openLz: out.reduce((s, x) => s + x.openLz, 0),
+    estimatedLz: out.reduce((s, x) => s + x.estimated, 0),
     perDay,
     perWeek: perDay * settings.studyDays,
   };

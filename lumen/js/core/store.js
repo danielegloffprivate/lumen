@@ -82,6 +82,8 @@ export async function saveTopic(topic, blocks, files = []) {
 export async function deleteTopic(id) {
   const [blocks, topic] = await Promise.all([getBlocks(id), getTopic(id)]);
   await db.delMany('blocks', blocks.map((b) => b.id));
+  const figureIds = blocks.flatMap((b) => (b.figures || []).map((f) => f.id)).filter(Boolean);
+  if (figureIds.length) await db.delMany('media', figureIds);
   await db.delMany('progress', [...blocks.map((b) => b.id), `topic:${id}`]);
   await db.delMany('sources', [id, ...(topic?.sources || []).map((s) => `${id}:${s.id}`)]);
   await db.del('topics', id);

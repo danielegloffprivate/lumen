@@ -1,7 +1,9 @@
 // Add material: pick a source plugin, generate with Claude — or import a pack (free route).
 import { h, topbar, bar, toast } from '../core/ui.js';
 import { listSources } from '../core/registry.js';
-import { getSettings, setSettings, saveTopic } from '../core/store.js';
+import { getSettings, setSettings, saveTopic, progressMap, getActivity } from '../core/store.js';
+import { db } from '../core/db.js';
+import { computePlan, fmtMin, mergeLzEstimates } from '../matura/plan.js';
 import { packToTopic } from '../core/schema.js';
 import { buildTopic } from '../ai/pipeline.js';
 import { fetchUrlText } from '../ai/claude.js';
@@ -11,6 +13,15 @@ import { loadMatura } from '../matura/model.js';
 import { lernzieleFor } from '../data/matura.js';
 
 let running = null; // survives navigation so a long generation isn't lost
+
+/** Minutes per study day the plan currently asks for (null if no plan yet). */
+async function dailyEffort() {
+  try {
+    const { config, subjects } = await loadMatura();
+    const plan = await computePlan({ config, subjects, prog: await progressMap(), activity: await getActivity() });
+    return plan.ready ? plan.total.perDay : null;
+  } catch { return null; }
+}
 
 // ?subject=<slot> → material for a Matura subject: aimed at its Lernziele, filed under it.
 async function subjectFromQuery() {
@@ -119,16 +130,20 @@ function start(root, sources, opts) {
         if (src.text && !src.blob && !src.url) src.blob = new Blob([src.text], { type: 'text/plain' });
         ready.push(src);
       }
-      const { topic, blocks, failed } = await buildTopic(ready, {
+      const before = await dailyEffort();
+      const { topic, blocks, media, lernzielEstimates, failed } = await buildTopic(ready, {
         ...opts, signal: ctrl.signal, onStep: step,
         onProgress: (p) => { running.progress = p; emit(); },
       });
       // Keep the original files on the device so every source opens offline.
       const files = ready.filter((s) => s.blob && !s.url).map((s) => ({ sourceId: s.id, blob: s.blob, name: s.name, type: s.blob.type || (s.pdfBase64 ? 'application/pdf' : 'text/plain') }));
       topic.sources.forEach((ts) => { ts.hasFile = files.some((f) => f.sourceId === ts.id); });
+      if (media.length) await db.putMany('media', media);
       await saveTopic(topic, blocks, files);
-      running.done = { topic, failed };
-      step(`Done — ${blocks.length} blocks saved. They now work offline.`);
+      if (opts.subject) await mergeLzEstimates(opts.subject.slot, lernzielEstimates);
+      const after = await dailyEffort();
+      running.done = { topic, failed, effort: before != null && after != null ? { before, after } : null, figures: media.length };
+      step(`Done — ${blocks.length} blocks${media.length ? ` and ${media.length} figures` : ''} saved. They now work offline.`);
     } catch (e) {
       running.error = ctrl.signal.aborted ? 'Cancelled.' : e.message;
     }
@@ -153,7 +168,15 @@ function showRunning(root) {
     log.scrollTop = log.scrollHeight;
     if (r.done) {
       status.replaceChildren(h('div', { style: { fontSize: '1.4rem' } }, '✅'), h('h2', null, r.done.topic.title));
+      const ef = r.done.effort;
       actions.replaceChildren(...[
+        ef ? h('div', { class: 'card hero stack' },
+          h('div', { class: 'section-title', style: { margin: 0 } }, 'Your study plan was updated'),
+          h('div', { style: { fontSize: '1.25rem', fontWeight: 700 } }, `${fmtMin(ef.before)} → ${fmtMin(ef.after)} per study day`),
+          h('div', { class: 'small muted' }, Math.round(ef.after) > Math.round(ef.before)
+            ? 'This material turned out to be more (or harder) than the rough estimate — the plan now counts it with its real difficulty and size.'
+            : Math.round(ef.after) < Math.round(ef.before) ? 'Less than estimated — your daily load went down.' : 'About what the plan expected.'),
+          h('a', { class: 'small', href: '#/plan', onclick: () => { running = null; } }, 'See the full plan →')) : null,
         r.done.failed.length ? h('div', { class: 'small', style: { color: 'var(--warn)' } }, `${r.done.failed.length} block(s) failed and were skipped.`) : null,
         h('button', { class: 'btn primary block', onclick: () => { running = null; go(r.done.topic.subjectId ? `/subject/${r.done.topic.subjectId}` : `/topic/${r.done.topic.id}`); } }, r.done.topic.subjectId ? 'Back to subject' : 'Open topic'),
       ].filter(Boolean));

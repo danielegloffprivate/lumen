@@ -2,7 +2,7 @@
 import { h, topbar, bar, toast } from '../core/ui.js';
 import { progressMap, getActivity } from '../core/store.js';
 import { loadMatura } from '../matura/model.js';
-import { computePlan, setPlanSettings, fmtMin, MIN } from '../matura/plan.js';
+import { computePlan, setPlanSettings, fmtMin, DEFAULT_LZ_MIN } from '../matura/plan.js';
 import { render } from '../core/router.js';
 import { PACE } from './home.js';
 
@@ -39,9 +39,11 @@ export default async function planView(root) {
   // Total work
   root.append(h('section', null, h('div', { class: 'section-title' }, 'What’s left'),
     h('div', { class: 'card small stack' },
-      h('div', null, h('b', null, `${total.blocksLeft} blocks`), ` to finish (≈ ${fmtMin(total.minutes - total.newBlocks * MIN.newBlock)})`),
-      total.newBlocks ? h('div', null, h('b', null, `≈ ${total.newBlocks} more blocks`), ` for Lernziele you have no material for yet (≈ ${fmtMin(total.newBlocks * MIN.newBlock)}) — add material in those subjects so they become real blocks.`) : null,
-      h('div', { class: 'faint' }, `Estimate per block: reading ${MIN.read}′, ${MIN.scene}′ per story scene, exam ${MIN.exam}′, math trainer ${MIN.secure}′. It updates as you go.`))));
+      h('div', null, h('b', null, `${total.blocksLeft} blocks`), ` to finish (≈ ${fmtMin(total.minutes - total.openMinutes)})`),
+      total.openLz ? h('div', null, h('b', null, `${total.openLz} Lernziele`), ` without material yet (≈ ${fmtMin(total.openMinutes)}) — add material in those subjects so they become real blocks.`) : null,
+      h('div', { class: 'faint' }, total.estimatedLz
+        ? `Weighted by difficulty and size: Claude rates every block and every Lernziel when you upload material (${total.estimatedLz} of ${total.openLz} open Lernziele rated so far; subjects without uploads use ≈ ${DEFAULT_LZ_MIN} min per Lernziel). It re-calibrates with every upload.`
+        : `Rough estimate for now (≈ ${DEFAULT_LZ_MIN} min per Lernziel). As soon as you upload material for a subject, Claude rates the difficulty and size of every Lernziel and the plan re-calibrates.`))));
 
   // Per Teilprüfung
   for (const part of activeParts) {
@@ -66,7 +68,7 @@ export default async function planView(root) {
               h('span', null, `${s.subject.emoji} ${s.subject.name}`),
               h('span', { class: 'small muted' }, s.minutes ? `≈ ${fmtMin(perDay)}/day` : '✓ done')),
             h('div', { class: 'small faint', style: { margin: '.2rem 0 .35rem' } },
-              s.minutes ? [s.blocksLeft ? `${s.blocksLeft} blocks left` : '', s.newBlocks ? `≈ ${s.newBlocks} new blocks for ${s.openLz} uncovered Lernziele` : ''].filter(Boolean).join(' · ') : 'All Lernziele mastered'),
+              s.minutes ? [s.blocksLeft ? `${s.blocksLeft} blocks left` : '', s.openLz ? `${s.openLz} Lernziele without material (≈ ${fmtMin(s.openMinutes)}${s.estimated ? ', rated by difficulty' : ', rough'})` : ''].filter(Boolean).join(' · ') : 'All Lernziele mastered'),
             bar(doneShare, doneShare >= 1 ? 'good' : ''));
         }))));
   }

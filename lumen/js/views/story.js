@@ -4,6 +4,7 @@ import { h, dots, rich, feedback, shuffleOptions, vibrate, toast } from '../core
 import { getBlock, getProgress, updateProgress, logActivity } from '../core/store.js';
 import { go, query } from '../core/router.js';
 import { mathInput } from '../math/input.js';
+import { figureEl } from './figure.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 
 export default async function storyView(root, { id }) {
@@ -43,6 +44,7 @@ export default async function storyView(root, { id }) {
     const body = h('div', { class: 'fade-in stack' },
       h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
       sc.heading ? h('h2', null, sc.heading) : null,
+      sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null,
       h('div', { class: 'narration' }, sc.narration.map((t) => h('p', null, rich(t)))));
     stage.replaceChildren(body);
     window.scrollTo({ top: 0 });

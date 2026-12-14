@@ -280,6 +280,16 @@ textarea.input { min-height: 160px; resize: vertical; line-height: 1.5; }
 @keyframes pop { 50% { transform: scale(1.04); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
+/* Figures from your material */
+.figure { margin: 0 0 1rem; background: #fff; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
+.figure img { display: block; width: 100%; max-height: 360px; object-fit: contain; background: #fff; cursor: zoom-in; }
+.figure figcaption { background: var(--card-2); color: var(--muted); font-size: .82rem; padding: .5rem .75rem; }
+.figure.compact img { max-height: 180px; }
+.figures-grid { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.figures-grid .figure { margin: 0; }
+.lightbox { position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,.88); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem; cursor: zoom-out; text-align: center; }
+.lightbox img { max-width: 100%; max-height: 85vh; background: #fff; border-radius: 8px; }
+
 /* Update banner */
 .update-banner {
   position: fixed; z-index: 55; left: 50%; transform: translateX(-50%);

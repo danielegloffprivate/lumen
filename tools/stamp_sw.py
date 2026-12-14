@@ -12,6 +12,8 @@ import sys
 
 SKIP_NAMES = {"sw.js", "README.md", ".DS_Store", "Thumbs.db"}
 SKIP_SUFFIXES = {".md", ".map"}
+# Only needed online (while generating), so not part of the offline download.
+SKIP_DIRS = ("vendor/pdfjs/",)
 
 
 def main() -> int:
@@ -28,6 +30,7 @@ def main() -> int:
         "./" + p.relative_to(root).as_posix()
         for p in root.rglob("*")
         if p.is_file() and p.name not in SKIP_NAMES and p.suffix not in SKIP_SUFFIXES and not any(part.startswith(".") for part in p.relative_to(root).parts)
+        and not p.relative_to(root).as_posix().startswith(SKIP_DIRS)
     )
     block = "\n".join(f"  '{f}'," for f in ["./"] + files)
     src, n = re.subn(r"(  // <files>\n)(.*?)(\n  // </files>)", lambda m: m.group(1) + block + m.group(3), src, flags=re.S)

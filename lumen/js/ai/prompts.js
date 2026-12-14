@@ -44,8 +44,22 @@ Fields:
 - title: the topic's name. emoji: one fitting emoji. summary: 2–3 sentences on what the learner will know afterwards.
 - language: the language of the material, e.g. "English".
 - groups[].blocks[].scope: 2–4 sentences listing exactly which facts, concepts, names, dates and arguments this block must teach.
-- groups[].blocks[].sources: every source this block draws on. source = the source's number (1-based, in the order attached); location = where in that source (chapter, section heading, page range, or timestamp).`;
+- groups[].blocks[].sources: every source this block draws on. source = the source's number (1-based, in the order attached); location = where in that source (chapter, section heading, page range, or timestamp).
+- lernzielEstimates: ${subject ? `for EVERY Lernziel in the list above (whether this material covers it or not), estimate how many minutes an average Matura candidate needs to master it to exam level — learning, practice and a first review — and its difficulty 1 (easy, mostly facts) to 5 (hard: abstract, many steps, lots of practice). Judge difficulty and size realistically: a broad or abstract Lernziel takes far longer than a narrow factual one. Use this material to calibrate how deep the exam goes.` : 'return an empty array.'}`;
 }
+
+// Figures: Claude names them (source + page + description); the app finds and cuts them out afterwards.
+export const FIGURE_RULES = `
+FIGURES: The attached material contains images (diagrams, charts, maps, photos, schematic drawings, tables set as graphics). Where a figure really helps understanding, use it:
+- figures: up to 4 figures from the material that belong to THIS block. source = the source's number (1-based); page = the page number in that PDF (1 for a photo); description = what the figure shows and where it sits on the page, precise enough to find it (e.g. "line chart of the forgetting curve, upper half of the page"); caption = a short caption for the learner in the material's language.
+- story.scenes[].figure: the index (0-based) of the figure in "figures" to show with that scene, or -1. Refer to the figure in the narration ("Look at the diagram: …").
+- Do not invent figures; use only images that really exist in the material. If there are none for this block, return an empty array and -1 everywhere.
+`;
+const NO_FIGURES = '\nFIGURES: return "figures": [] and story.scenes[].figure = -1 (this material has no images).\n';
+
+const EFFORT_RULES = `
+- effort: difficulty 1–5 (1 = easy facts, 5 = hard: abstract, many steps, needs lots of practice) and minutes = realistic total time an average Matura candidate needs to really learn this block (reading, story, exercises, exam, first review). Base it on the difficulty and the amount of content, not on the number of questions.
+`;
 
 // Instructions for blocks that involve calculation (maths, physics, chemistry calculations, statistics…).
 export const MATH_RULES = `
@@ -70,7 +84,7 @@ const refsText =(refs = [], names = []) => refs.map((r) => `${names[r.source - 1
 export const BLOCK_SYSTEM = `You write one "learning block" of a study course: a short overview, a story-driven lesson, and material for review minigames and an exam.
 ${LEARNER}`;
 
-export function blockPrompt(outline, group, block, index, total, names = [], subject = null) {
+export function blockPrompt(outline, group, block, index, total, names = [], subject = null, hasVisuals = false) {
   const lz = subject ? subject.lernziele.filter((x) => (block.lernziele || []).includes(x.id)) : [];
   return `Course: "${outline.title}" — ${outline.summary}
 Group: "${group.title}"
@@ -92,7 +106,7 @@ Produce:
 - sequences: 0–2 ordering exercises if the scope has a natural order (process steps, timeline, cause→effect), each with 4–6 items listed in the CORRECT order. Use an empty array if nothing has a natural order.
 - exam: 8–10 harder multiple-choice questions that test understanding and application, not just recall. Do not repeat quiz questions.
 - sources: every source this block actually uses. source = the source's number (1-based); location = as precise as possible (chapter/section/page/timestamp).
-${MATH_RULES}
+${EFFORT_RULES}${hasVisuals ? FIGURE_RULES : NO_FIGURES}${MATH_RULES}
 Vary the position of the correct answer across all multiple-choice questions.`;
 }
 

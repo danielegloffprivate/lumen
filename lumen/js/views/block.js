@@ -1,6 +1,7 @@
 import { h, topbar, paragraphs, dots, rich } from '../core/ui.js';
 import { getBlock, getTopic, getProgress, blockStatus, needsSecure } from '../core/store.js';
 import { tex } from '../math/render.js';
+import { figureEl } from './figure.js';
 import { gamesFor } from '../core/registry.js';
 import { go } from '../core/router.js';
 import { sourceList } from './common.js';
@@ -31,6 +32,13 @@ export default async function blockView(root, { id }) {
       paragraphs(lb.overview),
       lb.keyPoints.length ? h('details', { open: true }, h('summary', { class: 'small muted', style: { cursor: 'pointer', margin: '.4rem 0' } }, 'Key points'),
         h('ul', { class: 'keypoints' }, lb.keyPoints.map((k) => h('li', null, rich(k))))) : null)));
+
+  // 2a — Figures from the material
+  if (lb.figures?.length) {
+    root.append(h('section', null,
+      h('div', { class: 'section-title' }, 'Figures from your material'),
+      h('div', { class: 'figures-grid' }, lb.figures.map((f) => figureEl(f, { compact: true })))));
+  }
 
   // 2b — Math: formula sheet + exercise security
   if (lb.math?.formulas?.length) {

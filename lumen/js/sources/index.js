@@ -23,8 +23,8 @@ registerSource({
   id: 'file',
   label: 'File',
   render(root, onReady) {
-    const input = h('input', { type: 'file', accept: '.pdf,.txt,.md,.markdown,.srt,.vtt,.html,.htm,.csv,.json', class: 'hidden' });
-    const label = h('div', null, h('div', { style: { fontSize: '1.8rem' } }, '⇪'), h('div', null, 'Drop a file or tap to choose'), h('div', { class: 'small faint' }, 'PDF (books, slides, papers) · TXT · Markdown · SRT/VTT transcripts · HTML'));
+    const input = h('input', { type: 'file', accept: '.pdf,.txt,.md,.markdown,.srt,.vtt,.html,.htm,.csv,.json,image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp', class: 'hidden' });
+    const label = h('div', null, h('div', { style: { fontSize: '1.8rem' } }, '⇪'), h('div', null, 'Drop a file or tap to choose'), h('div', { class: 'small faint' }, 'PDF (books, slides, papers) · photo of a page (JPG/PNG) · TXT · Markdown · SRT/VTT transcripts · HTML'));
     const drop = h('div', { class: 'drop', onclick: () => input.click() }, label);
     const handle = async (file) => {
       if (!file) return;
@@ -33,6 +33,10 @@ registerSource({
         if (/\.pdf$/i.test(file.name) || file.type === 'application/pdf') {
           if (file.size > MAX_PDF) throw new Error('PDF is larger than 30 MB. Split it into parts first.');
           source = { kind: 'pdf', name: file.name, pdfBase64: await toBase64(file), blob: file };
+        } else if (/^image\/(jpeg|png|webp)$/.test(file.type) || /\.(jpe?g|png|webp)$/i.test(file.name)) {
+          // A photo or scan of a page: Claude reads it, and figures on it can be cut out for the stories.
+          if (file.size > 25 * 1024 * 1024) throw new Error('That image is larger than 25 MB.');
+          source = { kind: 'image', name: file.name, blob: file };
         } else if (TEXT_EXT.test(file.name) || file.type.startsWith('text/')) {
           let text = await file.text();
           if (/\.html?$/i.test(file.name)) text = htmlToText(text);
