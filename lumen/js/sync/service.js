@@ -3,7 +3,7 @@
 // background, a few seconds after you change something, and every 5 minutes while open.
 import { db, onLocalChange } from '../core/db.js';
 import { syncWith, getSyncState, setSyncState } from './engine.js';
-import { createSupabaseRemote } from './supabase.js';
+import { createSupabaseRemote, normalizeUrl } from './supabase.js';
 
 const listeners = new Set();
 let status = { state: 'off' }; // off | signed-out | syncing | ok | offline | error
@@ -28,9 +28,10 @@ export function decodeConnection(code) {
   const raw = String(code || '').trim();
   const m = /^lumen-sync:(.+)$/.exec(raw);
   if (!m) throw new Error('That is not a Lumen connection code.');
-  const { url, key } = JSON.parse(atob(m[1]));
-  if (!/^https:\/\/[\w.-]+\.supabase\.co\/?$/.test(url) || !key) throw new Error('The connection code is incomplete.');
-  return { url: url.replace(/\/$/, ''), key };
+  const parsed = JSON.parse(atob(m[1]));
+  const url = normalizeUrl(parsed.url);
+  if (!/^https:\/\/[\w.-]+\.supabase\.co$/.test(url) || !parsed.key) throw new Error('The connection code is incomplete.');
+  return { url, key: parsed.key };
 }
 
 export async function getRemote() {

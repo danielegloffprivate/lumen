@@ -31,6 +31,11 @@ drop trigger if exists records_guard on public.records;
 create trigger records_guard before insert or update on public.records
   for each row execute function public.records_guard();
 
+-- Signed-in users may use the table (row-level security below limits them to their own rows).
+-- Newer Supabase projects don't grant this automatically.
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.records to authenticated;
+
 alter table public.records enable row level security;
 
 drop policy if exists "own records" on public.records;

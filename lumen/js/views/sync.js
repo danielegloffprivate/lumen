@@ -5,7 +5,7 @@ import {
   getSyncConfig, setSyncConfig, getRemote, syncNow, onSyncStatus, signOutSync,
   encodeConnection, decodeConnection,
 } from '../sync/service.js';
-import { createSupabaseRemote } from '../sync/supabase.js';
+import { createSupabaseRemote, normalizeUrl } from '../sync/supabase.js';
 import { setSyncState } from '../sync/engine.js';
 
 const GUIDE = 'https://github.com/danielegloffprivate/lumen/blob/main/SETUP-SYNC.md';
@@ -57,7 +57,7 @@ function connectStep(root) {
         h('div', { class: 'field' }, h('label', null, 'Project URL'), url),
         h('div', { class: 'field' }, h('label', null, 'Public key (anon / publishable)'), key),
         h('button', { class: 'btn primary block', onclick: (e) => {
-          const u = url.value.trim().replace(/\/$/, '');
+          const u = normalizeUrl(url.value);
           if (!/^https:\/\/[\w.-]+\.supabase\.co$/.test(u)) return toast('The URL should look like https://xxxx.supabase.co', 'bad');
           if (key.value.trim().length < 20) return toast('Paste the full key.', 'bad');
           if (/service_role|sb_secret_/.test(key.value)) return toast('That is the SECRET key — never put it in the app. Use the anon / publishable key.', 'bad');

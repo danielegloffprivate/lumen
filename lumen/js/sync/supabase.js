@@ -15,7 +15,16 @@ export async function createSupabaseRemote({ url, key }) {
   return wrap(sb);
 }
 
-const fail = (error) => { if (error) throw new Error(error.message || String(error)); };
+const fail = (error) => {
+  if (!error) return;
+  if (error.code === '42501' || /permission denied for table/i.test(error.message || '')) {
+    throw new Error('The database doesn’t allow access yet — run the two “grant …” lines from supabase/schema.sql in the SQL Editor (see SETUP-SYNC.md, step 2).');
+  }
+  throw new Error(error.message || String(error));
+};
+
+/** Accept the URL however Supabase shows it: …supabase.co, …/rest/v1/, with or without trailing slash. */
+export const normalizeUrl = (u) => String(u || '').trim().replace(/\/(rest|auth|storage)\/v1\/?.*$/i, '').replace(/\/+$/, '');
 
 function wrap(sb) {
   return {

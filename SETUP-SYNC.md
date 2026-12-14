@@ -17,6 +17,12 @@ Supabase sometimes renames menu items. If something here is named slightly diffe
 2. Open [`supabase/schema.sql`](supabase/schema.sql) from this repository, copy **everything**, and paste it.
 3. Click **Run**. It should say *Success. No rows returned*.
 
+If you ran an older version of this script before 14 December 2026, also run these two lines. Newer Supabase projects need them:
+```sql
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.records to authenticated;
+```
+
 This creates one table for your data and a private folder for your PDFs. Both are locked so that each account only ever sees its own data.
 
 ## 3. Let the confirmation email link back to the app
@@ -26,7 +32,7 @@ This creates one table for your data and a private folder for your PDFs. Both ar
 
 ## 4. Copy the two connection values
 Open **Project Settings → API** (also called *Data API* or *API Keys*) and copy:
-- the **Project URL**, which looks like `https://abcdefgh.supabase.co`;
+- the **Project URL**, which looks like `https://abcdefgh.supabase.co`. The form ending in `/rest/v1/` works too;
 - the **anon / publishable** key. This key is meant to be public.
 
 ⚠️ Never use the **service_role / secret** key. It bypasses all protection. The app refuses it.
