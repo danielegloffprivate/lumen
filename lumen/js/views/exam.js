@@ -2,7 +2,7 @@
 // (unlocked when every block is complete). No hints during the exam; full review after.
 import { h, dots, rich, scoreRing, shuffle, sample, shuffleOptions, toast } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, getProgress, updateProgress, logActivity } from '../core/store.js';
-import { go } from '../core/router.js';
+import { go, query } from '../core/router.js';
 import { instantiate, usableTemplates, answerText } from '../math/templates.js';
 import { checkAnswer } from '../math/expr.js';
 import { mathInput } from '../math/input.js';
@@ -54,6 +54,8 @@ export default async function examView(root, { kind, id }) {
     root.append(h('div', { class: 'card' }, h('p', null, 'This block has no exam questions.'), h('a', { class: 'btn', href: back }, 'Back')));
     return;
   }
+  const mega = query().get('mega') === '1'; // started from Mega Story: return there
+  if (mega) back = '#/mega';
   questions = questions.map((q) => (q.fixed ? q : { ...q, ...shuffleOptions(q.options, q.answer) }));
   const answers = new Array(questions.length).fill(null);
   let i = 0;
@@ -152,8 +154,8 @@ export default async function examView(root, { kind, id }) {
         : `${score} of ${questions.length} — you need ${Math.ceil(pass * questions.length)}. Review below, play a minigame, then retry.`),
       wrong.length ? h('div', { class: 'section-title', style: { marginTop: '1.5rem' } }, `Review (${wrong.length})`) : null,
       ...wrong.map(review),
-      h('button', { class: 'btn block', onclick: () => go(`/exam/${kind}/${id}?r=${Date.now()}`) }, 'Retry with new questions'),
-      h('a', { class: `btn block ${passed ? 'primary' : ''}`, href: back }, 'Done')));
+      h('button', { class: 'btn block', onclick: () => go(`/exam/${kind}/${id}?r=${Date.now()}${mega ? '&mega=1' : ''}`) }, 'Retry with new questions'),
+      h('a', { class: `btn block ${passed || mega ? 'primary' : ''}`, href: back }, mega ? 'Continue Mega Story →' : 'Done')));
   }
 
   intro();

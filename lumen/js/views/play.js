@@ -10,7 +10,8 @@ export default async function playView(root, { id, game }) {
   const g = getGame(game);
   if (!lb || !g) return go('/');
   const quick = query().get('quick') === '1';
-  const exit = quick ? '#/' : `#/lb/${id}`;
+  const mega = query().get('mega') === '1'; // started from Mega Story
+  const exit = mega ? '#/mega' : quick ? '#/' : `#/lb/${id}`;
 
   root.append(h('div', { class: 'topbar' },
     h('a', { class: 'iconbtn', href: exit, 'aria-label': 'Close' }, '✕'),
@@ -49,10 +50,11 @@ export default async function playView(root, { id, game }) {
       h('div', { class: 'muted' }, `${score} / ${max} correct`),
       note ? h('div', { class: 'small muted' }, note) : null,
       h('div', { class: 'stack', style: { marginTop: '1.25rem', textAlign: 'left' } },
+        mega ? h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story →') : null,
         quick ? h('a', { class: 'btn primary block', href: `#/quick?t=${Date.now()}` }, '⚡ Next quick round') : null,
-        h('button', { class: `btn block ${quick ? '' : 'primary'}`, onclick: start }, 'Play again'),
-        other ? h('a', { class: 'btn block', href: `#/play/${id}/${other.id}${quick ? '?quick=1' : ''}` }, `Try ${other.icon} ${other.name}`) : null,
-        h('a', { class: 'btn ghost block', href: exit }, 'Done'))));
+        h('button', { class: `btn block ${quick || mega ? '' : 'primary'}`, onclick: start }, 'Play again'),
+        !mega && other ? h('a', { class: 'btn block', href: `#/play/${id}/${other.id}${quick ? '?quick=1' : ''}` }, `Try ${other.icon} ${other.name}`) : null,
+        mega ? null : h('a', { class: 'btn ghost block', href: exit }, 'Done'))));
   }
 
   start();

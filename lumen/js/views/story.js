@@ -2,7 +2,7 @@
 // Progress is saved after every scene, so it's fine to stop any time.
 import { h, dots, rich, feedback, shuffleOptions, vibrate, toast } from '../core/ui.js';
 import { getBlock, getProgress, updateProgress, logActivity } from '../core/store.js';
-import { go } from '../core/router.js';
+import { go, query } from '../core/router.js';
 import { mathInput } from '../math/input.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 
@@ -15,9 +15,14 @@ export default async function storyView(root, { id }) {
   const replay = p.storyDone;
   let sceneStart = Date.now();
   let firstTry = true;
+  // Mega Story episode: play a few scenes, then hand back to the campaign.
+  const mega = query().get('mega') === '1';
+  const episodeScenes = mega ? parseInt(query().get('scenes'), 10) || 0 : 0;
+  let playedThisEpisode = 0;
+  const exit = mega ? '#/mega' : `#/lb/${id}`;
 
   const head = h('div', { class: 'topbar' },
-    h('a', { class: 'iconbtn', href: `#/lb/${id}`, 'aria-label': 'Close' }, '✕'),
+    h('a', { class: 'iconbtn', href: exit, 'aria-label': 'Close' }, '✕'),
     h('div', { class: 'grow' }));
   const stage = h('div');
   root.append(head, stage);
@@ -116,7 +121,18 @@ export default async function storyView(root, { id }) {
       await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i); pp.lastPlayed = Date.now(); });
     }
     if (i >= scenes.length) return finish();
+    playedThisEpisode++;
+    if (episodeScenes && playedThisEpisode >= episodeScenes) return episodeBreak();
     showScene();
+  }
+
+  function episodeBreak() {
+    stage.replaceChildren(h('div', { class: 'fade-in stack center', style: { paddingTop: '1rem' } },
+      h('div', { style: { fontSize: '2.4rem' } }, '🏁'),
+      h('h1', null, 'Episode complete'),
+      h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” ${scenes.length - i === 1 ? 'is' : 'are'} waiting for a later episode.`),
+      h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story →'),
+      h('button', { class: 'btn ghost block', onclick: () => { playedThisEpisode = -Infinity; showScene(); } }, 'Keep going with this story')));
   }
 
   async function finish() {
@@ -131,7 +147,8 @@ export default async function storyView(root, { id }) {
       h('h1', { class: 'center' }, 'Story complete'),
       lb.story.ending ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.ending))) : null,
       h('div', { class: 'card' }, h('div', { class: 'section-title' }, 'Remember'), h('ul', { class: 'keypoints' }, lb.keyPoints.map((k) => h('li', null, rich(k))))),
-      h('a', { class: 'btn primary block', href: `#/exam/lb/${id}` }, 'Take the block exam'),
+      mega ? h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story →') : null,
+      h('a', { class: `btn block ${mega ? '' : 'primary'}`, href: `#/exam/lb/${id}${mega ? '?mega=1' : ''}` }, 'Take the block exam'),
       h('a', { class: 'btn block', href: `#/lb/${id}` }, 'Back to block')));
   }
 

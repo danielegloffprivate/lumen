@@ -143,6 +143,8 @@ async function todayCard(ctx) {
         h('span', { class: `chip ${p.cls}` }, p.label)),
       bar(today.target ? today.done / today.target : 1, reached ? 'good' : ''),
       h('div', { class: 'small muted' }, `${fmtMin(today.done)} of ${fmtMin(today.target)} · keeps you on course to finish ${plan.settings.bufferDays} days before your exam`),
+      h('a', { class: 'btn primary block', href: '#/mega', style: { minHeight: '54px', fontSize: '1.05rem', marginTop: '.3rem' } }, '▶ Mega Story — all subjects, Lumen chooses'),
+      today.tasks.length ? h('div', { class: 'small faint center' }, 'or pick a step yourself:') : null,
       today.tasks.length ? h('div', { class: 'stack', style: { marginTop: '.3rem' } }, today.tasks.map((t) => h('a', { class: 'row', href: t.href, style: { color: 'inherit', padding: '.55rem .7rem', borderRadius: '12px', background: 'var(--bg-2)', border: '1px solid var(--line)' } },
         h('span', { style: { fontSize: '1.2rem' } }, t.subject.emoji),
         h('div', { class: 'grow', style: { minWidth: 0 } },
