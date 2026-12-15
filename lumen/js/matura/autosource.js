@@ -118,12 +118,43 @@ export async function importChatPack(subject, lz, raw) {
   if (a < 0 || b <= a) throw new Error('No JSON found — copy Claude’s whole reply (or its code block).');
   let pack;
   try { pack = JSON.parse(txt.slice(a, b + 1)); } catch { throw new Error('The JSON is incomplete or broken — copy the whole code block. If Claude’s reply was cut off, ask it to “continue”.'); }
+  return importPack(subject, lz, pack, 'chat');
+}
+
+async function importPack(subject, lz, pack, via) {
   const { topic, blocks } = packToTopic(pack);
   if (!topic.sources.some((x) => /^https?:\/\//.test(x.url || ''))) throw new Error('The reply lists no web sources with links. Ask Claude to add the URLs of the sources it used, then paste again.');
   topic.subjectId = subject.slot;
   topic.sources.forEach((x) => { if (x.url) x.kind = 'url'; });
   blocks.forEach((x) => { x.lernziele = [lz.id]; });
-  topic.found = { slot: subject.slot, lz: lz.id, at: Date.now(), why: [], via: 'chat' };
+  topic.found = { slot: subject.slot, lz: lz.id, at: Date.now(), why: [], via };
   await saveTopic(topic, blocks);
   return topic;
+}
+
+/* Ready-made packs shipped with the app (js/data/found/<option>/<lz>.json, listed in js/data/found-index.json):
+   made the same way — best web sources per Lernziel — so switching a Lernziel on costs nothing and is instant.
+   They are fetched only when used (not part of the offline download); once imported they live on the device. */
+let indexP = null;
+const bundledIndex = () => (indexP ||= fetch('js/data/found-index.json').then((r) => (r.ok ? r.json() : {})).catch(() => { indexP = null; return {}; }));
+export async function bundledFor(subject) { return new Set((await bundledIndex())[subject.optionId] || []); }
+
+const importing = new Set();
+/** Import the ready-made packs of these Lernziele (skips ones already imported or in progress). Returns how many were added. */
+export async function importBundled(subject, lernziele) {
+  const have = await bundledFor(subject);
+  const found = await foundBySubject(subject.slot);
+  let n = 0;
+  for (const lz of lernziele) {
+    const k = keyOf(subject.slot, lz.id);
+    if (!have.has(lz.id) || found.has(lz.id) || importing.has(k)) continue;
+    importing.add(k);
+    try {
+      const r = await fetch(`js/data/found/${subject.optionId}/${lz.id}.json`);
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      await importPack(subject, lz, await r.json(), 'bundled');
+      n++;
+    } catch (e) { console.warn('ready-made pack', lz.id, e); } finally { importing.delete(k); }
+  }
+  return n;
 }

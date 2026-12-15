@@ -37,6 +37,7 @@ const SHELL = [
   './js/core/usage.js',
   './js/data/demo-math.js',
   './js/data/demo.js',
+  './js/data/found-index.json',
   './js/data/lernziele/bg-sf.json',
   './js/data/lernziele/bg.json',
   './js/data/lernziele/biologie.json',

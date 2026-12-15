@@ -1,7 +1,7 @@
 // One Matura subject: Material (your sources → blocks), Lernziele (coverage), Probeprüfung (trial exams).
 import { h, topbar, bar, toast, confirmDialog, uid } from '../core/ui.js';
 import { getSettings, setCoverage, getTrials, saveTrial, deleteTrial, progressMap, blockPct, blockDone, getBlocks, getAiSources, setAiSources, aiOn, isFound } from '../core/store.js';
-import { foundBySubject, queueLernziele, cancelJob, clearError, jobOf, onJobs, importChatPack, subjectLanguage } from '../matura/autosource.js';
+import { foundBySubject, queueLernziele, cancelJob, clearError, jobOf, onJobs, importChatPack, subjectLanguage, bundledFor, importBundled } from '../matura/autosource.js';
 import { chatSourcesPrompt } from '../ai/prompts.js';
 import { lernzielEstimate } from '../core/usage.js';
 import { listSources } from '../core/registry.js';
@@ -41,7 +41,7 @@ export default async function subjectView(root, { slot }) {
   root.append(body);
 
   VIA = (await getSettings()).genVia || 'chat';
-  if (tab === 'lernziele') return lernzieleTab(body, subject, st, await getAiSources(), await foundBySubject(slot));
+  if (tab === 'lernziele') { READY = await bundledFor(subject); return lernzieleTab(body, subject, st, await getAiSources(), await foundBySubject(slot)); }
   if (tab === 'trial') return trialTab(body, subject, st);
   return materialTab(body, subject, st, prog);
 }
@@ -85,6 +85,8 @@ async function materialTab(body, subject, st, prog) {
 function lernzieleTab(body, subject, st, aiCfg, found) {
   const settings = getSettings();
   body.append(generateCard(subject, st, aiCfg, found));
+  const want = st.items.filter((x) => READY.has(x.id) && !found.has(x.id) && wanted(subject, x, aiCfg));
+  if (want.length) importBundled(subject, want).then((n) => { if (n) { toast(`Added ${n} ready-made Lernziel${n > 1 ? 'e' : ''}`, 'good'); render(); } });
   const filter = query().get('filter') || 'all';
   const blockById = new Map(st.blocks.map((b) => [b.id, b]));
 
@@ -151,6 +153,8 @@ function lernzieleTab(body, subject, st, aiCfg, found) {
 /* ---------------- Generate with Claude ---------------- */
 // 'chat' = copy a prompt into claude.ai and paste the reply (no API), 'api' = automatic with the API key.
 let VIA = 'chat';
+// Lernziele of this subject with a ready-made pack shipped in the app (free, instant).
+let READY = new Set();
 // A switch = an <input type="checkbox" role="switch">; clicks must not open the Lernziel's details.
 function switchEl(on, label, onchange) {
   const input = h('input', { type: 'checkbox', role: 'switch', class: 'switch', checked: on, 'aria-label': label });
@@ -177,11 +181,12 @@ function generateCard(subject, st, aiCfg, found) {
   const todo = st.items.filter((x) => !ownCovered(x) && !found.has(x.id));
   const nFound = [...found.values()].flat().length;
   const sw = switchEl(allOn, 'Generate with Claude for the whole subject', async (on, el) => {
-    if (on && todo.length && VIA === 'api' && !(await confirmCost(todo.length))) { el.checked = false; return; }
+    const rest = todo.filter((x) => !READY.has(x.id));
+    if (on && rest.length && VIA === 'api' && !(await confirmCost(rest.length))) { el.checked = false; return; }
     const cfg = await getAiSources();
     cfg[slot] = { all: on, lz: {} };
     await setAiSources(cfg);
-    if (on && VIA === 'api') queueLernziele(subject, todo);
+    if (on && VIA === 'api') queueLernziele(subject, rest);
     else st.items.forEach((x) => cancelJob(slot, x.id));
     render();
   });
@@ -195,7 +200,7 @@ function generateCard(subject, st, aiCfg, found) {
             ? `On for all Lernziele${todo.length ? ` · ${todo.length} still to do: under each one, copy the prompt into a claude.ai chat and paste the reply back` : ''}.`
             : `On for all Lernziele${todo.length ? ` · ${todo.length} still to find` : ''}. Claude finds the best sources for each Lernziel your material doesn't cover and makes blocks from them.`)
           : 'Off. Claude can find the best sources for each Lernziel (whole subject here, or one by one below) and make blocks from them. Switched off, all of it is hidden.'),
-        h('div', { class: 'small faint', style: { marginTop: '.25rem' } }, VIA === 'chat' ? 'Via a claude.ai chat — no API cost. ' : 'Via your API key. ', h('a', { href: '#/settings' }, 'Change')),
+        h('div', { class: 'small faint', style: { marginTop: '.25rem' } }, READY.size ? `${READY.size} Lernziele are ready-made (free, instant). Others: ` : '', VIA === 'chat' ? 'via a claude.ai chat — no API cost. ' : 'via your API key. ', h('a', { href: '#/settings' }, 'Change')),
         nFound ? h('div', { class: 'small faint', style: { marginTop: '.3rem' } }, (() => {
           const shown = [...found.entries()].filter(([id]) => aiOn(aiCfg, slot, id)).reduce((n, [, l]) => n + l.length, 0);
           return `${nFound} topic${nFound > 1 ? 's' : ''} from found sources: ${shown} shown, ${nFound - shown} hidden.`;
@@ -206,7 +211,7 @@ function generateCard(subject, st, aiCfg, found) {
 function lzSwitch(subject, lz, aiCfg, found) {
   const on = aiOn(aiCfg, subject.slot, lz.id);
   return h('div', { style: { flex: 'none', paddingTop: '.1rem' } }, switchEl(on, `Generate with Claude: ${lz.text}`, async (now, el) => {
-    const needs = VIA === 'api' && now && !found.has(lz.id) && !jobOf(subject.slot, lz.id);
+    const needs = VIA === 'api' && now && !READY.has(lz.id) && !found.has(lz.id) && !jobOf(subject.slot, lz.id);
     if (needs && !(await confirmCost(1))) { el.checked = false; return; }
     const cfg = await getAiSources();
     const c = cfg[subject.slot] ||= { all: false, lz: {} };
@@ -232,7 +237,9 @@ function lzAiLine(subject, lz, aiCfg, found) {
       line.append(h('span', { class: 'spinner', style: { width: '.8rem', height: '.8rem', marginRight: '.4rem', verticalAlign: '-1px' } }), h('span', { class: 'muted' }, j.msg));
     } else if (topics.length && aiOn(aiCfg, subject.slot, lz.id)) {
       line.append(h('span', { class: 'faint' }, '🔎 ', ...topics.map((t, k) => [k ? ', ' : '', h('a', { href: `#/topic/${t.id}`, onclick: (e) => e.stopPropagation() }, t.title)])));
-    } else if (VIA === 'chat' && aiOn(aiCfg, subject.slot, lz.id) && (lz.status !== 'covered' || aiCfg[subject.slot]?.lz?.[lz.id] === true)) {
+    } else if (wanted(subject, lz, aiCfg) && READY.has(lz.id)) {
+      line.append(h('span', { class: 'muted' }, '✨ Adding the ready-made blocks…'));
+    } else if (VIA === 'chat' && wanted(subject, lz, aiCfg)) {
       line.append(chatControls(subject, lz));
     }
   };
@@ -247,6 +254,9 @@ function lzAiLine(subject, lz, aiCfg, found) {
   });
   return line;
 }
+
+// Switched on, and not already covered by your own material (unless switched on for this Lernziel itself).
+const wanted = (subject, lz, aiCfg) => aiOn(aiCfg, subject.slot, lz.id) && (lz.status !== 'covered' || aiCfg[subject.slot]?.lz?.[lz.id] === true);
 
 // The free route for one Lernziel: copy prompt → claude.ai → paste the reply here.
 function chatControls(subject, lz) {

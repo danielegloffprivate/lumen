@@ -1,0 +1,4133 @@
+[
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-01",
+"area": "Sprachbeherrschung",
+"text": "Sich mündlich klar, treffend und sprachlich angemessen ausdrücken, mit korrekter Aussprache",
+"out": "lumen/js/data/found/deutsch/deutsch-01.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-02",
+"area": "Sprachbeherrschung",
+"text": "Sich schriftlich klar und korrekt ausdrücken und dabei die (neue deutsche) Rechtschreibung sicher anwenden",
+"out": "lumen/js/data/found/deutsch/deutsch-02.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-03",
+"area": "Sprachbeherrschung",
+"text": "Grundregeln der deutschen Sprache (Grammatik, Syntax) kennen und korrekt anwenden",
+"out": "lumen/js/data/found/deutsch/deutsch-03.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-04",
+"area": "Sprachbeherrschung",
+"text": "Einen umfangreichen Wortschatz einsetzen und verschiedene Sprachebenen erkennen und angemessen verwenden",
+"out": "lumen/js/data/found/deutsch/deutsch-04.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-05",
+"area": "Sprachbeherrschung",
+"text": "Hilfsmittel und Nachschlagewerke (z.B. Duden) gezielt gebrauchen",
+"out": "lumen/js/data/found/deutsch/deutsch-05.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-06",
+"area": "Sprachbeherrschung",
+"text": "Die eigene Sprache reflektieren, analysieren und hinterfragen sowie Sinn für Logik in Sprache und Denken zeigen",
+"out": "lumen/js/data/found/deutsch/deutsch-06.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-07",
+"area": "Schriftliche Darstellung",
+"text": "Ein Thema schriftlich zusammenhängend und in folgerichtiger Gedankenführung entwickeln und darstellen",
+"out": "lumen/js/data/found/deutsch/deutsch-07.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-08",
+"area": "Schriftliche Darstellung",
+"text": "Einen Aufsatz klar aufbauen, sodass sich die Teile logisch aneinanderfügen",
+"out": "lumen/js/data/found/deutsch/deutsch-08.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-09",
+"area": "Schriftliche Darstellung",
+"text": "Verschiedene Textsorten (Aufsatzarten, auch literarische Themen) verfassen und je nach Thema wählen",
+"out": "lumen/js/data/found/deutsch/deutsch-09.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-10",
+"area": "Schriftliche Darstellung",
+"text": "Eine treffende, beweiskräftige Argumentation mit passenden Beispielen und Belegen entwickeln",
+"out": "lumen/js/data/found/deutsch/deutsch-10.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-11",
+"area": "Schriftliche Darstellung",
+"text": "Im Thema enthaltene Meinungen beurteilen, gegeneinander abwägen sowie Einwände und Gegenmeinungen formulieren",
+"out": "lumen/js/data/found/deutsch/deutsch-11.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-12",
+"area": "Schriftliche Darstellung",
+"text": "Kulturelle, literarische und geschichtliche Bezüge im Aufsatz präzise und korrekt herstellen",
+"out": "lumen/js/data/found/deutsch/deutsch-12.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-13",
+"area": "Schriftliche Darstellung",
+"text": "Sprachstil dem Thema anpassen und einen reichhaltigen, differenzierten Ausdruck zeigen",
+"out": "lumen/js/data/found/deutsch/deutsch-13.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-14",
+"area": "Mündliche Kompetenzen",
+"text": "Einen Gedanken oder ein Thema mündlich folgerichtig und zusammenhängend darstellen",
+"out": "lumen/js/data/found/deutsch/deutsch-14.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-15",
+"area": "Mündliche Kompetenzen",
+"text": "Sich an verschiedene Kommunikationssituationen anpassen und die Rede des Gesprächspartners respektieren",
+"out": "lumen/js/data/found/deutsch/deutsch-15.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-16",
+"area": "Mündliche Kompetenzen",
+"text": "Auf Fragen, Hinweise und Einwände des Examinators gezielt reagieren und das Prüfungsgespräch aktiv gestalten",
+"out": "lumen/js/data/found/deutsch/deutsch-16.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-17",
+"area": "Mündliche Kompetenzen",
+"text": "Das Vorgehen der Textanalyse zu Beginn der mündlichen Prüfung skizzieren",
+"out": "lumen/js/data/found/deutsch/deutsch-17.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-18",
+"area": "Mündliche Kompetenzen",
+"text": "Die wesentlichen Aspekte eines Textausschnitts mündlich darstellen (Inhalt, Besonderheiten, Stil, Wirkung auf die Leserschaft)",
+"out": "lumen/js/data/found/deutsch/deutsch-18.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-19",
+"area": "Literaturkenntnis",
+"text": "Sechs bedeutende Werke von sechs verschiedenen Autorinnen/Autoren aus drei Epochen und verschiedenen Gattungen genau kennen",
+"out": "lumen/js/data/found/deutsch/deutsch-19.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-20",
+"area": "Literaturkenntnis",
+"text": "Die sechs Werke in der Originalsprache und ungekürzt aus der gültigen Literaturliste Deutsch lesen und bearbeiten",
+"out": "lumen/js/data/found/deutsch/deutsch-20.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-21",
+"area": "Literaturkenntnis",
+"text": "Die gewählten Werke nach Gehalt und Form würdigen",
+"out": "lumen/js/data/found/deutsch/deutsch-21.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-22",
+"area": "Literaturkenntnis",
+"text": "Jedes Werk in das Gesamtwerk des Autors/der Autorin einordnen",
+"out": "lumen/js/data/found/deutsch/deutsch-22.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-23",
+"area": "Literaturkenntnis",
+"text": "Jedes Werk in das Geistesleben seiner Zeit und Epoche einordnen und Bezüge zu literarischen Strömungen und Epochen herstellen",
+"out": "lumen/js/data/found/deutsch/deutsch-23.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-24",
+"area": "Literaturkenntnis",
+"text": "Die verschiedenen Gattungen (z.B. Drama, Roman, Lyrik, Erzählung) der gewählten Werke unterscheiden und charakterisieren",
+"out": "lumen/js/data/found/deutsch/deutsch-24.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-25",
+"area": "Literaturkenntnis",
+"text": "Werke in ihrer Beziehung zur Biografie des Autors/der Autorin betrachten",
+"out": "lumen/js/data/found/deutsch/deutsch-25.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-26",
+"area": "Literaturkenntnis",
+"text": "Philosophische, religiöse, moralische und ästhetische Ideen und Werte eines Werks bestimmen und ihre Darstellung erläutern",
+"out": "lumen/js/data/found/deutsch/deutsch-26.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-27",
+"area": "Literaturkenntnis",
+"text": "Bezüge zu historischen Ereignissen, Mythologie, Religionen und philosophischem sowie politischem Denken herstellen",
+"out": "lumen/js/data/found/deutsch/deutsch-27.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-28",
+"area": "Textanalyse",
+"text": "Einen literarischen Text oder Textausschnitt kritisch lesen und analysieren",
+"out": "lumen/js/data/found/deutsch/deutsch-28.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-29",
+"area": "Textanalyse",
+"text": "Inhalt, wichtigste Themen und Motive eines Textes erfassen und das Wesentliche herausarbeiten",
+"out": "lumen/js/data/found/deutsch/deutsch-29.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-30",
+"area": "Textanalyse",
+"text": "Wortschatz- und Grammatikverwendung sowie formale Eigenheiten eines Textes beschreiben",
+"out": "lumen/js/data/found/deutsch/deutsch-30.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-31",
+"area": "Textanalyse",
+"text": "Rhetorische Figuren und metrische Regeln erkennen und ihre Wirkung auf die Leserschaft deuten",
+"out": "lumen/js/data/found/deutsch/deutsch-31.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-32",
+"area": "Textanalyse",
+"text": "Erzählperspektive und Erzählsituation bestimmen",
+"out": "lumen/js/data/found/deutsch/deutsch-32.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-33",
+"area": "Textanalyse",
+"text": "Handlung, Figuren (Charaktere), Themen, Motive und Stilmittel eines Werks beschreiben",
+"out": "lumen/js/data/found/deutsch/deutsch-33.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-34",
+"area": "Textanalyse",
+"text": "Einen Textausschnitt in den inhaltlichen und thematischen Kontext des Gesamtwerks einordnen",
+"out": "lumen/js/data/found/deutsch/deutsch-34.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-35",
+"area": "Textanalyse",
+"text": "Fragen zu thematischen, literaturgeschichtlichen, psychologischen, philosophischen, stilistischen und historischen Aspekten der Werke beantworten",
+"out": "lumen/js/data/found/deutsch/deutsch-35.json"
+},
+{
+"option": "deutsch",
+"subject": "Deutsch",
+"lang": "German",
+"id": "deutsch-36",
+"area": "Kultur",
+"text": "Kenntnisse über Kultur und Geistesleben der Regionen, in denen Deutsch gesprochen wird, darlegen",
+"out": "lumen/js/data/found/deutsch/deutsch-36.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-01",
+"area": "Textverständnis",
+"text": "Inhalt konkreter und abstrakter Themen in verschiedenen Textsorten, besonders in literarischen Texten, im Wesentlichen verstehen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-01.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-02",
+"area": "Textverständnis",
+"text": "Einen Text in der Zielsprache analysieren und seine Kernideen erkennen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-02.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-03",
+"area": "Textverständnis",
+"text": "Diskussionsbeiträge verschiedener Gesprächsteilnehmer auch zu komplexeren Themen im Wesentlichen verstehen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-03.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-04",
+"area": "Texterklärung (schriftlich)",
+"text": "Fragen zu einem Text von 700–800 Wörtern in der Zielsprache beantworten, ohne Formulierungen wörtlich zu übernehmen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-04.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-05",
+"area": "Texterklärung (schriftlich)",
+"text": "Morphosyntaktische und lexikalische Kenntnisse in der Zielsprache anhand eines Prüfungstextes nachweisen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-05.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-06",
+"area": "Texterklärung (schriftlich)",
+"text": "Einen Text in der Zielsprache interpretieren und sich dabei auf Textelemente beziehen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-06.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-07",
+"area": "Texterklärung (schriftlich)",
+"text": "Sich zur Thematik des Ausgangstexts in der Zielsprache frei schriftlich ausdrücken (Antworten mind. 330 Wörter)",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-07.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-10",
+"area": "Sprachkompetenz",
+"text": "Den Grundwortschatz der Zielsprache beherrschen und angemessen verwenden",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-10.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-11",
+"area": "Sprachkompetenz",
+"text": "Grundlegende morphologische und syntaktische Regeln der Zielsprache kennen und anwenden (Formenbildung, Satzbau)",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-11.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-12",
+"area": "Sprachkompetenz",
+"text": "Sich mündlich und schriftlich in der Zielsprache klar, differenziert und korrekt ausdrücken",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-12.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-13",
+"area": "Sprachkompetenz",
+"text": "Begründete Meinungen in der Zielsprache vorbringen und den eigenen Standpunkt argumentativ darlegen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-13.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-14",
+"area": "Sprachkompetenz",
+"text": "Spontan und flüssig an einem Gespräch in der Standardsprache mit Muttersprachlern teilnehmen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-14.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-15",
+"area": "Sprachkompetenz",
+"text": "Mit korrekter Aussprache und gutem Sprachfluss sprechen und Wortschatz sowie sprachliche Strukturen differenziert einsetzen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-15.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-16",
+"area": "Kultur und Vergleich",
+"text": "Literarische, kulturelle, geschichtliche und sozioökonomische Kenntnisse zum Verständnis der Denkweise der Zielsprache darlegen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-16.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-17",
+"area": "Kultur und Vergleich",
+"text": "Unterschiede und Entsprechungen zwischen Ziel- und Erstsprache sowie der eigenen sprachlichen und kulturellen Identität feststellen und beurteilen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-17.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-18",
+"area": "Literaturprogramm",
+"text": "Mindestens 3 bedeutende literarische Werke von 3 verschiedenen Autorinnen/Autoren lesen, aus mind. 2 Epochen und 2 Gattungen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-18.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-19",
+"area": "Literaturprogramm",
+"text": "Auf normalem Niveau einen Gesamtumfang von mind. 400 Seiten (Romane, Essays, Theater) erreichen; Ausnahmen bei Gedichtsammlung oder älterer Literatur",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-19.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-22",
+"area": "Literaturprogramm",
+"text": "Die Werke aus der gültigen Literaturliste wählen und Autor, Titel, Gattung und Epoche angeben können",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-22.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-23",
+"area": "Literaturprogramm",
+"text": "Beziehungen zwischen Werk, Autor/Autorin und seiner/ihrer Zeit herstellen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-23.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-24",
+"area": "Literaturprogramm",
+"text": "Handlung, Charaktere (Figurenpsychologie), Themen und Motive der gewählten Werke beschreiben",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-24.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-25",
+"area": "Literaturprogramm",
+"text": "Den geschichtlichen Hintergrund und die Stilmittel der gewählten Werke erläutern",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-25.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-26",
+"area": "Mündliche Prüfung",
+"text": "Kurzen Textausschnitt vorlesen und die Kernideen des Ausschnitts zusammenfassen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-26.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-27",
+"area": "Mündliche Prüfung",
+"text": "Den Zusammenhang zwischen Ausschnitt und Gesamtwerk sowie literarischer Strömung herstellen",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-27.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-28",
+"area": "Mündliche Prüfung",
+"text": "Fragen zu inhaltlichen und historischen Aspekten des Werks beantworten",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-28.json"
+},
+{
+"option": "franzoesisch",
+"subject": "Französisch",
+"lang": "French",
+"id": "zweitsprache-30",
+"area": "Mündliche Prüfung",
+"text": "Im Gespräch über ein vorgegebenes Thema (Frage, Foto, Zeichnung, Titel) auf Unvorhergesehenes reagieren",
+"out": "lumen/js/data/found/franzoesisch/zweitsprache-30.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-01",
+"area": "Textverständnis",
+"text": "Inhalt konkreter und abstrakter Themen in verschiedenen Textsorten, besonders in literarischen Texten, im Wesentlichen verstehen",
+"out": "lumen/js/data/found/englisch/zweitsprache-01.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-02",
+"area": "Textverständnis",
+"text": "Einen Text in der Zielsprache analysieren und seine Kernideen erkennen",
+"out": "lumen/js/data/found/englisch/zweitsprache-02.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-03",
+"area": "Textverständnis",
+"text": "Diskussionsbeiträge verschiedener Gesprächsteilnehmer auch zu komplexeren Themen im Wesentlichen verstehen",
+"out": "lumen/js/data/found/englisch/zweitsprache-03.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-04",
+"area": "Texterklärung (schriftlich)",
+"text": "Fragen zu einem Text von 700–800 Wörtern in der Zielsprache beantworten, ohne Formulierungen wörtlich zu übernehmen",
+"out": "lumen/js/data/found/englisch/zweitsprache-04.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-05",
+"area": "Texterklärung (schriftlich)",
+"text": "Morphosyntaktische und lexikalische Kenntnisse in der Zielsprache anhand eines Prüfungstextes nachweisen",
+"out": "lumen/js/data/found/englisch/zweitsprache-05.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-06",
+"area": "Texterklärung (schriftlich)",
+"text": "Einen Text in der Zielsprache interpretieren und sich dabei auf Textelemente beziehen",
+"out": "lumen/js/data/found/englisch/zweitsprache-06.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-07",
+"area": "Texterklärung (schriftlich)",
+"text": "Sich zur Thematik des Ausgangstexts in der Zielsprache frei schriftlich ausdrücken (Antworten mind. 330 Wörter)",
+"out": "lumen/js/data/found/englisch/zweitsprache-07.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-10",
+"area": "Sprachkompetenz",
+"text": "Den Grundwortschatz der Zielsprache beherrschen und angemessen verwenden",
+"out": "lumen/js/data/found/englisch/zweitsprache-10.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-11",
+"area": "Sprachkompetenz",
+"text": "Grundlegende morphologische und syntaktische Regeln der Zielsprache kennen und anwenden (Formenbildung, Satzbau)",
+"out": "lumen/js/data/found/englisch/zweitsprache-11.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-12",
+"area": "Sprachkompetenz",
+"text": "Sich mündlich und schriftlich in der Zielsprache klar, differenziert und korrekt ausdrücken",
+"out": "lumen/js/data/found/englisch/zweitsprache-12.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-13",
+"area": "Sprachkompetenz",
+"text": "Begründete Meinungen in der Zielsprache vorbringen und den eigenen Standpunkt argumentativ darlegen",
+"out": "lumen/js/data/found/englisch/zweitsprache-13.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-14",
+"area": "Sprachkompetenz",
+"text": "Spontan und flüssig an einem Gespräch in der Standardsprache mit Muttersprachlern teilnehmen",
+"out": "lumen/js/data/found/englisch/zweitsprache-14.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-15",
+"area": "Sprachkompetenz",
+"text": "Mit korrekter Aussprache und gutem Sprachfluss sprechen und Wortschatz sowie sprachliche Strukturen differenziert einsetzen",
+"out": "lumen/js/data/found/englisch/zweitsprache-15.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-16",
+"area": "Kultur und Vergleich",
+"text": "Literarische, kulturelle, geschichtliche und sozioökonomische Kenntnisse zum Verständnis der Denkweise der Zielsprache darlegen",
+"out": "lumen/js/data/found/englisch/zweitsprache-16.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-17",
+"area": "Kultur und Vergleich",
+"text": "Unterschiede und Entsprechungen zwischen Ziel- und Erstsprache sowie der eigenen sprachlichen und kulturellen Identität feststellen und beurteilen",
+"out": "lumen/js/data/found/englisch/zweitsprache-17.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-18",
+"area": "Literaturprogramm",
+"text": "Mindestens 3 bedeutende literarische Werke von 3 verschiedenen Autorinnen/Autoren lesen, aus mind. 2 Epochen und 2 Gattungen",
+"out": "lumen/js/data/found/englisch/zweitsprache-18.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-19",
+"area": "Literaturprogramm",
+"text": "Auf normalem Niveau einen Gesamtumfang von mind. 400 Seiten (Romane, Essays, Theater) erreichen; Ausnahmen bei Gedichtsammlung oder älterer Literatur",
+"out": "lumen/js/data/found/englisch/zweitsprache-19.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-22",
+"area": "Literaturprogramm",
+"text": "Die Werke aus der gültigen Literaturliste wählen und Autor, Titel, Gattung und Epoche angeben können",
+"out": "lumen/js/data/found/englisch/zweitsprache-22.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-23",
+"area": "Literaturprogramm",
+"text": "Beziehungen zwischen Werk, Autor/Autorin und seiner/ihrer Zeit herstellen",
+"out": "lumen/js/data/found/englisch/zweitsprache-23.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-24",
+"area": "Literaturprogramm",
+"text": "Handlung, Charaktere (Figurenpsychologie), Themen und Motive der gewählten Werke beschreiben",
+"out": "lumen/js/data/found/englisch/zweitsprache-24.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-25",
+"area": "Literaturprogramm",
+"text": "Den geschichtlichen Hintergrund und die Stilmittel der gewählten Werke erläutern",
+"out": "lumen/js/data/found/englisch/zweitsprache-25.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-26",
+"area": "Mündliche Prüfung",
+"text": "Kurzen Textausschnitt vorlesen und die Kernideen des Ausschnitts zusammenfassen",
+"out": "lumen/js/data/found/englisch/zweitsprache-26.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-27",
+"area": "Mündliche Prüfung",
+"text": "Den Zusammenhang zwischen Ausschnitt und Gesamtwerk sowie literarischer Strömung herstellen",
+"out": "lumen/js/data/found/englisch/zweitsprache-27.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-28",
+"area": "Mündliche Prüfung",
+"text": "Fragen zu inhaltlichen und historischen Aspekten des Werks beantworten",
+"out": "lumen/js/data/found/englisch/zweitsprache-28.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-30",
+"area": "Mündliche Prüfung",
+"text": "Im Gespräch über ein vorgegebenes Thema (Frage, Foto, Zeichnung, Titel) auf Unvorhergesehenes reagieren",
+"out": "lumen/js/data/found/englisch/zweitsprache-30.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-01",
+"area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+"text": "Gleichungen und Gleichungssysteme 1. Grades mit einer, zwei oder drei Variablen lösen",
+"out": "lumen/js/data/found/mathematik/mathematik-01.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-02",
+"area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+"text": "Die Auflösungsformel der quadratischen Gleichung erklären und anwenden",
+"out": "lumen/js/data/found/mathematik/mathematik-02.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-04",
+"area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+"text": "Polynome zweiten Grades faktorisieren",
+"out": "lumen/js/data/found/mathematik/mathematik-04.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-05",
+"area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+"text": "Gleichungen lösen, die sich auf quadratische Gleichungen zurückführen lassen",
+"out": "lumen/js/data/found/mathematik/mathematik-05.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-06",
+"area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+"text": "Gleichungen dritten Grades mithilfe der Polynomdivision lösen",
+"out": "lumen/js/data/found/mathematik/mathematik-06.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-07",
+"area": "Algebra: Gleichungen, Ungleichungen und Systeme",
+"text": "Ungleichungen mit einer Unbekannten lösen",
+"out": "lumen/js/data/found/mathematik/mathematik-07.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-16",
+"area": "Analysis: Elementare Funktionen",
+"text": "Konstante, identische, lineare/affine Funktion, Quadratwurzel-, Potenz- und Betragsfunktion beschreiben und erkennen (Definitionsbereich, Eigenschaften, Graph)",
+"out": "lumen/js/data/found/mathematik/mathematik-16.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-17",
+"area": "Analysis: Elementare Funktionen",
+"text": "sin(x), cos(x), e^x, a^x, ln(x) und log_a(x) beschreiben und ihre Graphen erkennen",
+"out": "lumen/js/data/found/mathematik/mathematik-17.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-19",
+"area": "Analysis: Elementare Funktionen",
+"text": "Abgewandelte Funktionen f(-x), -f(x), -f(-x), |f(x)|, f(x+k), f(x)+k, k·f(x) graphisch erkennen und darstellen",
+"out": "lumen/js/data/found/mathematik/mathematik-19.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-26",
+"area": "Analysis: Grenzwerte und Stetigkeit",
+"text": "Grenzwert- und Stetigkeitsbegriff für Funktionen intuitiv darstellen",
+"out": "lumen/js/data/found/mathematik/mathematik-26.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-29",
+"area": "Analysis: Grenzwerte und Stetigkeit",
+"text": "Grenzwerte von Funktionen bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-29.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-30",
+"area": "Analysis: Grenzwerte und Stetigkeit",
+"text": "Asymptoten einer Funktion definieren und bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-30.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-32",
+"area": "Analysis: Ableitungen",
+"text": "Die Ableitbarkeit einer Funktion in einem Punkt und in einem Intervall definieren",
+"out": "lumen/js/data/found/mathematik/mathematik-32.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-34",
+"area": "Analysis: Ableitungen",
+"text": "Summen-, Konstanten-, Produkt- und Quotientenregel erklären",
+"out": "lumen/js/data/found/mathematik/mathematik-34.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-36",
+"area": "Analysis: Ableitungen",
+"text": "Ableitungen mit der Definition und den Ableitungsregeln inklusive Kettenregel berechnen",
+"out": "lumen/js/data/found/mathematik/mathematik-36.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-40",
+"area": "Analysis: Ableitungen",
+"text": "Die Ableitung zur Lösung von Optimierungsproblemen anwenden",
+"out": "lumen/js/data/found/mathematik/mathematik-40.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-41",
+"area": "Analysis: Ableitungen",
+"text": "Eine vollständige Kurvendiskussion einer ableitbaren, aus elementaren Funktionen zusammengesetzten Funktion durchführen und den Graphen zeichnen",
+"out": "lumen/js/data/found/mathematik/mathematik-41.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-42",
+"area": "Analysis: Ableitungen",
+"text": "Den Wertebereich einer Funktion bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-42.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-44",
+"area": "Analysis: Ableitungen",
+"text": "Die Gleichung einer Tangente an einen Graphen bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-44.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-45",
+"area": "Analysis: Stammfunktionen und Integrale",
+"text": "Den Begriff der Stammfunktion definieren und ihre Eigenschaften anwenden",
+"out": "lumen/js/data/found/mathematik/mathematik-45.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-46",
+"area": "Analysis: Stammfunktionen und Integrale",
+"text": "Stammfunktionen der elementaren Funktionen und ihrer Abwandlungen (Form f(ax+b)) berechnen",
+"out": "lumen/js/data/found/mathematik/mathematik-46.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-49",
+"area": "Analysis: Stammfunktionen und Integrale",
+"text": "Den Integralbegriff intuitiv und als Grenzwert von Summen darstellen",
+"out": "lumen/js/data/found/mathematik/mathematik-49.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-51",
+"area": "Analysis: Stammfunktionen und Integrale",
+"text": "Stammfunktionen zur Berechnung von Integralen anwenden",
+"out": "lumen/js/data/found/mathematik/mathematik-51.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-53",
+"area": "Analysis: Stammfunktionen und Integrale",
+"text": "Flächeninhalte zwischen Funktionsgraphen mit der Integralrechnung bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-53.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-55",
+"area": "Geometrie: Trigonometrie",
+"text": "Trigonometrische Beziehungen im rechtwinkligen Dreieck und den Satz von Pythagoras anwenden",
+"out": "lumen/js/data/found/mathematik/mathematik-55.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-56",
+"area": "Geometrie: Trigonometrie",
+"text": "Sinus, Kosinus und Tangens am Einheitskreis definieren und daraus die Periodizität ablesen",
+"out": "lumen/js/data/found/mathematik/mathematik-56.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-57",
+"area": "Geometrie: Trigonometrie",
+"text": "Fundamentale Beziehungen zwischen trigonometrischen Funktionen gleicher, komplementärer, supplementärer Winkel und Gegenwinkel erklären",
+"out": "lumen/js/data/found/mathematik/mathematik-57.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-59",
+"area": "Geometrie: Trigonometrie",
+"text": "Die Additionstheoreme erklären",
+"out": "lumen/js/data/found/mathematik/mathematik-59.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-61",
+"area": "Geometrie: Trigonometrie",
+"text": "Einfache goniometrische Gleichungen des Typs trig(ax+b) = c lösen",
+"out": "lumen/js/data/found/mathematik/mathematik-61.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-63",
+"area": "Geometrie: Trigonometrie",
+"text": "Den Sinus- und Kosinussatz erklären",
+"out": "lumen/js/data/found/mathematik/mathematik-63.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-65",
+"area": "Geometrie: Vektorielle Geometrie",
+"text": "Vektorbegriff, Vektoraddition, Multiplikation mit Skalar, Linearkombination und kollineare Vektoren darstellen",
+"out": "lumen/js/data/found/mathematik/mathematik-65.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-67",
+"area": "Geometrie: Vektorielle Geometrie",
+"text": "Vektorielle Basen von Ebene und Raum mit Koordinatensystemen in Beziehung setzen, insbesondere orthonormierte Basen",
+"out": "lumen/js/data/found/mathematik/mathematik-67.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-68",
+"area": "Geometrie: Vektorielle Geometrie",
+"text": "Koordinaten des Streckenmittelpunkts, des Dreiecksschwerpunkts und die Norm eines Vektors bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-68.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-69",
+"area": "Geometrie: Vektorielle Geometrie",
+"text": "Das Skalarprodukt (algebraisch und trigonometrisch) definieren und seine Eigenschaften anwenden",
+"out": "lumen/js/data/found/mathematik/mathematik-69.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-70",
+"area": "Geometrie: Vektorielle Geometrie",
+"text": "Den Winkel zwischen zwei Vektoren berechnen",
+"out": "lumen/js/data/found/mathematik/mathematik-70.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-71",
+"area": "Geometrie: Vektorielle Geometrie",
+"text": "Die Fläche einer einfachen Figur berechnen",
+"out": "lumen/js/data/found/mathematik/mathematik-71.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-73",
+"area": "Geometrie: Analytische Geometrie der Ebene",
+"text": "Parametergleichungen und Normalenform einer Geraden erstellen und Richtungsvektor, Normalenvektor und Steigung bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-73.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-74",
+"area": "Geometrie: Analytische Geometrie der Ebene",
+"text": "Die gegenseitige Lage zweier Geraden diskutieren und den Schnittpunkt berechnen",
+"out": "lumen/js/data/found/mathematik/mathematik-74.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-75",
+"area": "Geometrie: Analytische Geometrie der Ebene",
+"text": "Zwischenwinkel zweier Geraden, Abstand Punkt-Gerade und Winkelhalbierende zweier Geraden bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-75.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-76",
+"area": "Geometrie: Analytische Geometrie der Ebene",
+"text": "Die kartesische Kreisgleichung und die Gleichungen ihrer Tangenten erstellen",
+"out": "lumen/js/data/found/mathematik/mathematik-76.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-77",
+"area": "Geometrie: Analytische Geometrie der Ebene",
+"text": "Die gegenseitige Lage von Punkten, Geraden und Kreisen bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-77.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-82",
+"area": "Geometrie: Analytische Geometrie des Raumes",
+"text": "Parametergleichungen von Gerade und Ebene erstellen",
+"out": "lumen/js/data/found/mathematik/mathematik-82.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-83",
+"area": "Geometrie: Analytische Geometrie des Raumes",
+"text": "Punkte, Geraden und Ebenen graphisch darstellen",
+"out": "lumen/js/data/found/mathematik/mathematik-83.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-84",
+"area": "Geometrie: Analytische Geometrie des Raumes",
+"text": "Die gegenseitige Lage von Punkten, Geraden und Ebenen durch Rechnung und Zeichnung bestimmen",
+"out": "lumen/js/data/found/mathematik/mathematik-84.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-96",
+"area": "Stochastik: Beschreibende Statistik",
+"text": "Die Begriffe Population, Bestand und relative Häufigkeit auf einfache Situationen anwenden",
+"out": "lumen/js/data/found/mathematik/mathematik-96.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-97",
+"area": "Stochastik: Beschreibende Statistik",
+"text": "Eine Verteilung mit Kreis-, Stabdiagramm oder Histogramm darstellen",
+"out": "lumen/js/data/found/mathematik/mathematik-97.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-98",
+"area": "Stochastik: Beschreibende Statistik",
+"text": "Mittelwert, Median, Modus, Varianz und Standardabweichung definieren und interpretieren",
+"out": "lumen/js/data/found/mathematik/mathematik-98.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-101",
+"area": "Stochastik: Wahrscheinlichkeit",
+"text": "Zufallsexperiment, Ergebnis, Ereignis und Wahrscheinlichkeit eines Ereignisses erklären",
+"out": "lumen/js/data/found/mathematik/mathematik-101.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-102",
+"area": "Stochastik: Wahrscheinlichkeit",
+"text": "Die Ereignisse nicht-A, A oder B, A und B sowie unabhängige und unvereinbare (disjunkte) Ereignisse definieren",
+"out": "lumen/js/data/found/mathematik/mathematik-102.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-104",
+"area": "Stochastik: Wahrscheinlichkeit",
+"text": "Bedingte Wahrscheinlichkeiten berechnen",
+"out": "lumen/js/data/found/mathematik/mathematik-104.json"
+},
+{
+"option": "mathematik",
+"subject": "Mathematik",
+"lang": "German",
+"id": "mathematik-106",
+"area": "Stochastik: Wahrscheinlichkeit",
+"text": "Einen Ergebnisbaum aufstellen und anwenden",
+"out": "lumen/js/data/found/mathematik/mathematik-106.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-01",
+"area": "Zellbiologie und Genetik: Moleküle des Lebenden",
+"text": "Struktur von Kohlenhydraten, Lipiden und Proteinen beschreiben und ihre Rolle im Metabolismus erläutern",
+"out": "lumen/js/data/found/biologie/biologie-01.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-02",
+"area": "Zellbiologie und Genetik: Moleküle des Lebenden",
+"text": "Die Funktionsweise der Enzyme erklären",
+"out": "lumen/js/data/found/biologie/biologie-02.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-03",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Bau von Prokaryoten- und Eukaryotenzelle anhand licht- und elektronenmikroskopischer Bilder erläutern",
+"out": "lumen/js/data/found/biologie/biologie-03.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-04",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Pflanzliche und tierische Zellen vergleichen und Aufgaben der Zellbestandteile angeben",
+"out": "lumen/js/data/found/biologie/biologie-04.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-05",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Zentrale Schritte von Photosynthese, Zellatmung und alkoholischer Gärung schildern und die Gesamtgleichungen angeben",
+"out": "lumen/js/data/found/biologie/biologie-05.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-06",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Die Rolle des ATP beschreiben",
+"out": "lumen/js/data/found/biologie/biologie-06.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-07",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Semipermeabilität, Diffusion, Osmose und aktiven Transport erklären und ihre Bedeutung für den Zellstoffwechsel erläutern",
+"out": "lumen/js/data/found/biologie/biologie-07.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-08",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Das Prinzip der Oberflächenvergrösserung an Beispielen erklären",
+"out": "lumen/js/data/found/biologie/biologie-08.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-09",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Phasen und Verlauf von Zellzyklus und Mitose beschreiben",
+"out": "lumen/js/data/found/biologie/biologie-09.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-10",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Die Bedeutung der Meiose für die sexuelle Fortpflanzung erklären und Unterschiede zur Mitose angeben",
+"out": "lumen/js/data/found/biologie/biologie-10.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-11",
+"area": "Zellbiologie und Genetik: Die Zelle",
+"text": "Genommutationen (Trisomien, Monosomien) im Karyogramm erkennen und ihre Bedeutung erklären",
+"out": "lumen/js/data/found/biologie/biologie-11.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-12",
+"area": "Zellbiologie und Genetik: Klassische Genetik",
+"text": "Die Mendel'schen Regeln 1 und 2 angeben und bei monohybriden Erbgängen anwenden",
+"out": "lumen/js/data/found/biologie/biologie-12.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-13",
+"area": "Zellbiologie und Genetik: Klassische Genetik",
+"text": "Gen, Allel, Genotyp und Phänotyp definieren und korrekt anwenden",
+"out": "lumen/js/data/found/biologie/biologie-13.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-14",
+"area": "Zellbiologie und Genetik: Klassische Genetik",
+"text": "Monogene Erbkrankheiten nennen und Stammbaumanalysen (autosomale und X-chromosomale Erbgänge) durchführen",
+"out": "lumen/js/data/found/biologie/biologie-14.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-15",
+"area": "Zellbiologie und Genetik: Klassische Genetik",
+"text": "Die Vererbung des Geschlechts beim Menschen erklären",
+"out": "lumen/js/data/found/biologie/biologie-15.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-16",
+"area": "Zellbiologie und Genetik: Klassische Genetik",
+"text": "Die Mendel'sche Regel 3 bei dihybriden Erbgängen anwenden (ohne Koppelung und Crossing-over)",
+"out": "lumen/js/data/found/biologie/biologie-16.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-17",
+"area": "Zellbiologie und Genetik: Molekulargenetik",
+"text": "Bestandteile und Struktur der DNA ohne chemische Formeln erklären und die Replikation beschreiben",
+"out": "lumen/js/data/found/biologie/biologie-17.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-18",
+"area": "Zellbiologie und Genetik: Molekulargenetik",
+"text": "Das Prinzip von Transkription, genetischem Code und Translation erläutern",
+"out": "lumen/js/data/found/biologie/biologie-18.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-19",
+"area": "Zellbiologie und Genetik: Molekulargenetik",
+"text": "Zustandekommen und Bedeutung von Genmutationen erklären",
+"out": "lumen/js/data/found/biologie/biologie-19.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-20",
+"area": "Zellbiologie und Genetik: Molekulargenetik",
+"text": "Das Prinzip gentechnischer Verfahren schildern und je ein Beispiel mit Bakterien und Pflanzen angeben",
+"out": "lumen/js/data/found/biologie/biologie-20.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-21",
+"area": "Humanbiologie",
+"text": "Die Bestandteile der Nahrung nennen sowie Bau und Arbeitsweise der Verdauungsorgane schildern",
+"out": "lumen/js/data/found/biologie/biologie-21.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-22",
+"area": "Humanbiologie",
+"text": "Morphologie, Aufgaben und Funktionsprinzip des Blutkreislaufs beschreiben (inkl. Blutzellen, Lymphsystem, Blutdruck)",
+"out": "lumen/js/data/found/biologie/biologie-22.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-23",
+"area": "Humanbiologie",
+"text": "Bau und Arbeitsweise des Atmungssystems schildern",
+"out": "lumen/js/data/found/biologie/biologie-23.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-24",
+"area": "Humanbiologie",
+"text": "Spezifische und nicht spezifische Abwehrmechanismen beschreiben sowie aktive und passive Immunität unterscheiden",
+"out": "lumen/js/data/found/biologie/biologie-24.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-25",
+"area": "Humanbiologie",
+"text": "Das Blutgruppensystem AB0 und den Rhesusfaktor erläutern",
+"out": "lumen/js/data/found/biologie/biologie-25.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-26",
+"area": "Humanbiologie",
+"text": "Bau und Funktion der Geschlechtsorgane, Befruchtung, Embryonalentwicklung bis zur Blastocyste, Einnistung und Plazenta erklären",
+"out": "lumen/js/data/found/biologie/biologie-26.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-27",
+"area": "Humanbiologie",
+"text": "Verhütungsmassnahmen erläutern",
+"out": "lumen/js/data/found/biologie/biologie-27.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-28",
+"area": "Humanbiologie",
+"text": "Funktionsprinzipien von Hormonen an den Beispielen Blutzuckerspiegel und weiblicher Zyklus erläutern",
+"out": "lumen/js/data/found/biologie/biologie-28.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-29",
+"area": "Humanbiologie",
+"text": "Die Teile des zentralen Nervensystems nennen, lokalisieren und ihre Funktion beschreiben",
+"out": "lumen/js/data/found/biologie/biologie-29.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-30",
+"area": "Humanbiologie",
+"text": "Das periphere Nervensystem (sensorische und motorische Nerven) angeben und das vegetative Nervensystem skizzieren",
+"out": "lumen/js/data/found/biologie/biologie-30.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-31",
+"area": "Humanbiologie",
+"text": "Ein Motoneuron zeichnen und Entstehung sowie Weiterleitung von Nervenimpulsen mit Ionenverschiebungen erklären",
+"out": "lumen/js/data/found/biologie/biologie-31.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-32",
+"area": "Humanbiologie",
+"text": "Das Funktionsprinzip der Synapsen (Neurotransmitter) erklären",
+"out": "lumen/js/data/found/biologie/biologie-32.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-33",
+"area": "Humanbiologie",
+"text": "Reflexe und willkürliche Bewegungen erklären",
+"out": "lumen/js/data/found/biologie/biologie-33.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-34",
+"area": "Humanbiologie",
+"text": "Bau und Funktionsweise des Auges inkl. Fehlerkorrektur und Farbsehschwäche erklären",
+"out": "lumen/js/data/found/biologie/biologie-34.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-35",
+"area": "Humanbiologie",
+"text": "Zusammenhänge zwischen den Systemen und der Gesundheit beschreiben (Ernährung, Vorsorge, Diabetes, Rauchen, AIDS)",
+"out": "lumen/js/data/found/biologie/biologie-35.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-36",
+"area": "Umwelt",
+"text": "Die Begriffe Biotop, Biozönose und Ökosystem erörtern",
+"out": "lumen/js/data/found/biologie/biologie-36.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-37",
+"area": "Umwelt",
+"text": "Biotische und abiotische Faktoren diskutieren und ihren Einfluss auf die Biozönose erläutern",
+"out": "lumen/js/data/found/biologie/biologie-37.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-38",
+"area": "Umwelt",
+"text": "Die Funktionsweise eines Ökosystems skizzieren sowie biologisches Gleichgewicht und Wechselwirkungen von Biotop und Biozönose erläutern",
+"out": "lumen/js/data/found/biologie/biologie-38.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-39",
+"area": "Umwelt",
+"text": "Veränderungen der Populationsdichte diskutieren (Lotka-Volterra-Regeln)",
+"out": "lumen/js/data/found/biologie/biologie-39.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-40",
+"area": "Umwelt",
+"text": "Pionierpflanzen, Klimax und den Prozess der Sukzession erklären",
+"out": "lumen/js/data/found/biologie/biologie-40.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-41",
+"area": "Umwelt",
+"text": "Das Prinzip von Nahrungsketten und Nahrungsnetzen erläutern (inkl. Parasitismus, Symbiose, Destruenten)",
+"out": "lumen/js/data/found/biologie/biologie-41.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-42",
+"area": "Umwelt",
+"text": "Die Anreicherung von Substanzen in der Nahrungskette erklären",
+"out": "lumen/js/data/found/biologie/biologie-42.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-43",
+"area": "Umwelt",
+"text": "Die Kreisläufe von Kohlenstoff und Stickstoff beschreiben und den Energiefluss im Ökosystem skizzieren",
+"out": "lumen/js/data/found/biologie/biologie-43.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-44",
+"area": "Umwelt",
+"text": "Einflüsse des Menschen auf Ökosysteme beurteilen (Belastungen, Landschafts- und Klimaveränderung, neue bzw. transgene Arten)",
+"out": "lumen/js/data/found/biologie/biologie-44.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-45",
+"area": "Lebensformen und Evolution: Übersicht und Prokaryoten",
+"text": "Die fünf Reiche Prokaryoten, Protisten, Pilze, Pflanzen und Tiere beschreiben und gegeneinander abgrenzen",
+"out": "lumen/js/data/found/biologie/biologie-45.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-46",
+"area": "Lebensformen und Evolution: Übersicht und Prokaryoten",
+"text": "Die grossen Linien der Evolution, welche die fünf Reiche verbinden, skizzieren",
+"out": "lumen/js/data/found/biologie/biologie-46.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-47",
+"area": "Lebensformen und Evolution: Übersicht und Prokaryoten",
+"text": "Die Bedeutung der Bakterien als Symbionten, Parasiten und Destruenten erklären",
+"out": "lumen/js/data/found/biologie/biologie-47.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-48",
+"area": "Lebensformen und Evolution: Eukaryoten",
+"text": "Bau und Lebensweise je eines heterotrophen und eines autotrophen Protisten beschreiben",
+"out": "lumen/js/data/found/biologie/biologie-48.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-49",
+"area": "Lebensformen und Evolution: Eukaryoten",
+"text": "Bau und Lebenszyklus eines Ständerpilzes beschreiben und die Bedeutung der Pilze (Mykorrhiza, Parasiten, Destruenten) erklären",
+"out": "lumen/js/data/found/biologie/biologie-49.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-50",
+"area": "Lebensformen und Evolution: Eukaryoten",
+"text": "Algen, Moose, Farnpflanzen, Nacktsamer und Bedecktsamer (ein- und zweikeimblättrig) unterscheiden",
+"out": "lumen/js/data/found/biologie/biologie-50.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-51",
+"area": "Lebensformen und Evolution: Eukaryoten",
+"text": "Bau und Lebensweise der Samenpflanzen beschreiben (Leitgewebe, Blüten, Samen, Früchte)",
+"out": "lumen/js/data/found/biologie/biologie-51.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-52",
+"area": "Lebensformen und Evolution: Eukaryoten",
+"text": "Hauptmerkmale von Nesseltieren, Ringelwürmern, Arthropoden und Chordatieren beschreiben",
+"out": "lumen/js/data/found/biologie/biologie-52.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-53",
+"area": "Lebensformen und Evolution: Eukaryoten",
+"text": "Die Hauptmerkmale der fünf Wirbeltierklassen beschreiben",
+"out": "lumen/js/data/found/biologie/biologie-53.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-54",
+"area": "Lebensformen und Evolution: Eukaryoten",
+"text": "Aufbau und Vermehrung von Viren beschreiben",
+"out": "lumen/js/data/found/biologie/biologie-54.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-55",
+"area": "Lebensformen und Evolution: Evolution",
+"text": "Zentrale Aussagen von Lamarck, Darwin und der synthetischen Evolutionstheorie diskutieren",
+"out": "lumen/js/data/found/biologie/biologie-55.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-56",
+"area": "Lebensformen und Evolution: Evolution",
+"text": "Variabilität, Selektion, Gendrift und Isolation erklären und ihre Bedeutung für die Evolution erläutern",
+"out": "lumen/js/data/found/biologie/biologie-56.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-57",
+"area": "Lebensformen und Evolution: Evolution",
+"text": "Informationen aus Paläontologie, Geologie, vergleichender Anatomie, Embryologie, Molekularbiologie und Verbreitung der Lebewesen als Argumente interpretieren",
+"out": "lumen/js/data/found/biologie/biologie-57.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-58",
+"area": "Lebensformen und Evolution: Evolution",
+"text": "Wichtige Schritte der Evolution zeitlich einordnen (Leben, Gärung, Photosynthese, Zellatmung, erste Eukaryoten, erste Mehrzeller)",
+"out": "lumen/js/data/found/biologie/biologie-58.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-59",
+"area": "Lebensformen und Evolution: Evolution",
+"text": "Erläutern, was Pflanzen, Arthropoden und Wirbeltieren den Schritt vom Wasser aufs Festland ermöglicht hat",
+"out": "lumen/js/data/found/biologie/biologie-59.json"
+},
+{
+"option": "biologie",
+"subject": "Biologie",
+"lang": "German",
+"id": "biologie-60",
+"area": "Lebensformen und Evolution: Evolution",
+"text": "Die Humanevolution der letzten 4,5 Mio. Jahre in Etappen (aufrechter Gang, Gehirn, Werkzeuge, moderner Mensch) schildern und einordnen",
+"out": "lumen/js/data/found/biologie/biologie-60.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-01",
+"area": "Stoffe",
+"text": "Reinstoff, Gemisch, Lösung, homogenes und heterogenes Stoffsystem sowie Phase definieren",
+"out": "lumen/js/data/found/chemie/chemie-01.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-02",
+"area": "Stoffe",
+"text": "Filtration und Destillation beschreiben und auf der Teilchenebene erklären",
+"out": "lumen/js/data/found/chemie/chemie-02.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-03",
+"area": "Stoffe",
+"text": "Stoffeigenschaften (Löslichkeit, Schmelz- und Siedetemperatur, Härte, Sprödigkeit, Duktilität, Leitfähigkeit) von Ionen-, Molekül-, Atomgitter-Verbindungen und Metallen aus Bindungsart und zwischenmolekularen Kräften interpretieren",
+"out": "lumen/js/data/found/chemie/chemie-03.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-04",
+"area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+"text": "Das Kern-Hülle-Modell und das Schalenmodell beschreiben",
+"out": "lumen/js/data/found/chemie/chemie-04.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-05",
+"area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+"text": "Element und Isotope definieren",
+"out": "lumen/js/data/found/chemie/chemie-05.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-06",
+"area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+"text": "Mit der Ordnungszahl Element, Kernladung und Zahl der Valenzelektronen eines Atoms angeben",
+"out": "lumen/js/data/found/chemie/chemie-06.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-07",
+"area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+"text": "Atommasse definieren und Metalle von Nichtmetallen unterscheiden",
+"out": "lumen/js/data/found/chemie/chemie-07.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-08",
+"area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+"text": "Die Ursache der Periodizität der Elementeigenschaften im Periodensystem angeben",
+"out": "lumen/js/data/found/chemie/chemie-08.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-09",
+"area": "Atom- und Bindungslehre: Atommodelle und Periodensystem",
+"text": "Die Lewis-Schreibweise der Hauptgruppenatome aufstellen",
+"out": "lumen/js/data/found/chemie/chemie-09.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-10",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Das Zustandekommen der kovalenten Bindung (Elektronenpaarbindung) zwischen Nichtmetallatomen erklären",
+"out": "lumen/js/data/found/chemie/chemie-10.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-11",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Lewis- und Skelett-Formeln einfacher Moleküle zeichnen und die Oktettregel anwenden",
+"out": "lumen/js/data/found/chemie/chemie-11.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-12",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Die räumliche Gestalt eines Moleküls mit einem geeigneten Modell angeben",
+"out": "lumen/js/data/found/chemie/chemie-12.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-13",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Polarität von Elektronenpaarbindungen und polare Moleküle mithilfe der Elektronegativität erkennen",
+"out": "lumen/js/data/found/chemie/chemie-13.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-14",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Wasserstoffbrücken erkennen und ihre Bedeutung am Beispiel Wasser und Molekülen des Lebens aufzeigen",
+"out": "lumen/js/data/found/chemie/chemie-14.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-15",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Ladungen wichtiger einatomiger Ionen angeben und daraus Salzformeln ableiten und Salze benennen",
+"out": "lumen/js/data/found/chemie/chemie-15.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-16",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Namen und Formeln von Sulfat-, Phosphat-, Nitrat- und Carbonat-Ion nennen",
+"out": "lumen/js/data/found/chemie/chemie-16.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-17",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Die Vorgänge beim Lösen eines Salzes qualitativ erklären",
+"out": "lumen/js/data/found/chemie/chemie-17.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-18",
+"area": "Atom- und Bindungslehre: Chemische Bindung und Stoffklassen",
+"text": "Elektrische Leitfähigkeit und Duktilität der Metalle mit einem einfachen Modell erklären",
+"out": "lumen/js/data/found/chemie/chemie-18.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-19",
+"area": "Reaktionen: Stöchiometrie und Energetik",
+"text": "Mol, Molmasse und molare Konzentration definieren",
+"out": "lumen/js/data/found/chemie/chemie-19.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-20",
+"area": "Reaktionen: Stöchiometrie und Energetik",
+"text": "Reaktionsgleichungen formulieren",
+"out": "lumen/js/data/found/chemie/chemie-20.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-21",
+"area": "Reaktionen: Stöchiometrie und Energetik",
+"text": "Bei einfachen Reaktionen molekularer Stoffe abschätzen, ob sie exotherm oder endotherm verlaufen",
+"out": "lumen/js/data/found/chemie/chemie-21.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-22",
+"area": "Reaktionen: Stöchiometrie und Energetik",
+"text": "Die Wirkung eines Katalysators erklären",
+"out": "lumen/js/data/found/chemie/chemie-22.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-23",
+"area": "Reaktionen: Chemisches Gleichgewicht",
+"text": "Das chemische Gleichgewicht als dynamisches Phänomen erklären",
+"out": "lumen/js/data/found/chemie/chemie-23.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-24",
+"area": "Reaktionen: Chemisches Gleichgewicht",
+"text": "Gleichgewichtsverschiebungen nach Le Châtelier bei Konzentrations-, Druck- und Wärmeänderung voraussagen",
+"out": "lumen/js/data/found/chemie/chemie-24.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-25",
+"area": "Reaktionen: Protolyse",
+"text": "Säuren und Basen nach Brønsted als Protonenspender und -empfänger definieren",
+"out": "lumen/js/data/found/chemie/chemie-25.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-26",
+"area": "Reaktionen: Protolyse",
+"text": "Protolysegleichgewichte formulieren und mit der Säure/Base-Tabelle die Gleichgewichtslage bestimmen",
+"out": "lumen/js/data/found/chemie/chemie-26.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-27",
+"area": "Reaktionen: Protolyse",
+"text": "Den pH-Wert definieren, Hydroniumionen-Konzentrationen angeben und Lösungen starker Säuren und Basen auf der pH-Skala einordnen",
+"out": "lumen/js/data/found/chemie/chemie-27.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-28",
+"area": "Reaktionen: Protolyse",
+"text": "Die Rolle von pH-Indikatoren qualitativ beschreiben",
+"out": "lumen/js/data/found/chemie/chemie-28.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-29",
+"area": "Reaktionen: Redox-Reaktionen",
+"text": "Oxidation und Reduktion definieren",
+"out": "lumen/js/data/found/chemie/chemie-29.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-30",
+"area": "Reaktionen: Redox-Reaktionen",
+"text": "Redoxgleichungen einfacher Vorgänge (Metalle mit Nichtmetallen, Verbrennungen) formulieren und mit Oxidationszahlen identifizieren",
+"out": "lumen/js/data/found/chemie/chemie-30.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-31",
+"area": "Anwendungen: Organische Chemie",
+"text": "Die Vielfalt der Kohlenstoffverbindungen erklären",
+"out": "lumen/js/data/found/chemie/chemie-31.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-32",
+"area": "Anwendungen: Organische Chemie",
+"text": "Alkane, Alkene, Alkine und Benzol (Namen, einfache Eigenschaften) beschreiben",
+"out": "lumen/js/data/found/chemie/chemie-32.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-33",
+"area": "Anwendungen: Organische Chemie",
+"text": "Konstitutionsisomerie definieren und an einfachen Beispielen erklären",
+"out": "lumen/js/data/found/chemie/chemie-33.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-34",
+"area": "Anwendungen: Organische Chemie",
+"text": "Funktionelle Gruppen von Alkoholen, Carbonsäuren, Estern, Aminen und Aminosäuren angeben",
+"out": "lumen/js/data/found/chemie/chemie-34.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-35",
+"area": "Anwendungen: Organische Chemie",
+"text": "Einfachen Molekülen dieser Stoffklassen IUPAC-Namen zuordnen und aus Namen die Lewisformel ableiten",
+"out": "lumen/js/data/found/chemie/chemie-35.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-36",
+"area": "Anwendungen: Organische Chemie",
+"text": "Substitution (Alkane), Addition (Alkene, inkl. Polymerisation) und Kondensation (Veresterung) ohne Mechanismen formulieren",
+"out": "lumen/js/data/found/chemie/chemie-36.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-37",
+"area": "Anwendungen: Chemie des Lebens",
+"text": "Die Synthese von Fetten aus Glycerin und Fettsäuren skizzieren",
+"out": "lumen/js/data/found/chemie/chemie-37.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-38",
+"area": "Anwendungen: Chemie des Lebens",
+"text": "Herstellung und Wirkungsweise von Seifen erklären",
+"out": "lumen/js/data/found/chemie/chemie-38.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-39",
+"area": "Anwendungen: Chemie des Lebens",
+"text": "Den Aufbau von Glucose, Stärke und Cellulose mit einem vereinfachten Modell beschreiben",
+"out": "lumen/js/data/found/chemie/chemie-39.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-40",
+"area": "Anwendungen: Chemie des Lebens",
+"text": "Die Kondensation von Monosacchariden zu Polysacchariden aufzeigen",
+"out": "lumen/js/data/found/chemie/chemie-40.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-41",
+"area": "Anwendungen: Chemie des Lebens",
+"text": "Die Strukturformel einer allgemeinen Aminosäure zeichnen und die Peptidbildung mit Lewisformeln formulieren",
+"out": "lumen/js/data/found/chemie/chemie-41.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-42",
+"area": "Anwendungen: Chemie und Umwelt",
+"text": "Die Herkunft der Luftschadstoffe CO, CO2, SO2, NOx und O3 nennen und die Bildung von saurem Regen erklären",
+"out": "lumen/js/data/found/chemie/chemie-42.json"
+},
+{
+"option": "chemie",
+"subject": "Chemie",
+"lang": "German",
+"id": "chemie-43",
+"area": "Anwendungen: Chemie und Umwelt",
+"text": "Die Umweltverträglichkeit der Verbrennung von Stoffen (z.B. PVC, PET) anhand ihrer chemischen Formel beurteilen",
+"out": "lumen/js/data/found/chemie/chemie-43.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-01",
+"area": "Grundlagen",
+"text": "Die SI-Grundgrössen und ihre Einheiten für Mechanik, Wärme, Elektrizität, Optik/Wellen und Atomkern angeben",
+"out": "lumen/js/data/found/physik/physik-01.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-02",
+"area": "Grundlagen",
+"text": "Mit Einheiten und Dimensionen umgehen und Resultate mit korrekter Anzahl signifikanter Stellen angeben",
+"out": "lumen/js/data/found/physik/physik-02.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-03",
+"area": "Grundlagen",
+"text": "Zwischen exakter Rechnung und Abschätzung unterscheiden",
+"out": "lumen/js/data/found/physik/physik-03.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-04",
+"area": "Grundlagen",
+"text": "Exponentialschreibweise und Vorsätze (Milli, Mikro, Mega usw.) benützen",
+"out": "lumen/js/data/found/physik/physik-04.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-05",
+"area": "Mechanik: Kinematik",
+"text": "Ort, Geschwindigkeit (mittlere, momentane) und Beschleunigung als Skalar und Vektor definieren",
+"out": "lumen/js/data/found/physik/physik-05.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-06",
+"area": "Mechanik: Kinematik",
+"text": "Eine Bewegung beschreiben und als Bewegungsdiagramm (Ort, Geschwindigkeit, Beschleunigung über der Zeit) darstellen",
+"out": "lumen/js/data/found/physik/physik-06.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-07",
+"area": "Mechanik: Kinematik",
+"text": "Die Formeln der gleichförmigen und der gleichmässig beschleunigten geradlinigen Bewegung anwenden",
+"out": "lumen/js/data/found/physik/physik-07.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-08",
+"area": "Mechanik: Kinematik",
+"text": "Frequenz, Periodendauer, Winkelgeschwindigkeit und Beschleunigung der gleichförmigen Kreisbewegung definieren und anwenden",
+"out": "lumen/js/data/found/physik/physik-08.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-09",
+"area": "Mechanik: Dynamik",
+"text": "Die Masse als Mass der Trägheit und der Schwere definieren und mit der Dichte arbeiten",
+"out": "lumen/js/data/found/physik/physik-09.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-10",
+"area": "Mechanik: Dynamik",
+"text": "Die Kraft als Vektor definieren und die Newton-Axiome formulieren und anwenden",
+"out": "lumen/js/data/found/physik/physik-10.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-11",
+"area": "Mechanik: Dynamik",
+"text": "Gewichts-, Feder-, Normal- und Reibungskräfte darstellen und berechnen",
+"out": "lumen/js/data/found/physik/physik-11.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-12",
+"area": "Mechanik: Dynamik",
+"text": "Alle auf einen Körper wirkenden Kräfte vektoriell darstellen und benennen",
+"out": "lumen/js/data/found/physik/physik-12.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-13",
+"area": "Mechanik: Dynamik",
+"text": "Kräfte und Beschleunigung bei geradlinigen Bewegungen und bei der gleichförmigen Kreisbewegung beschreiben",
+"out": "lumen/js/data/found/physik/physik-13.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-14",
+"area": "Mechanik: Dynamik",
+"text": "Den Impuls als Vektor definieren und den Impulserhaltungssatz in eindimensionalen Fällen anwenden",
+"out": "lumen/js/data/found/physik/physik-14.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-15",
+"area": "Mechanik: Dynamik",
+"text": "Arbeit allgemein und für Schwerekraft, Beschleunigungskraft und Reibungskraft definieren",
+"out": "lumen/js/data/found/physik/physik-15.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-16",
+"area": "Mechanik: Dynamik",
+"text": "Kinetische Energie, potentielle Energie der Schwerkraft und der Feder definieren",
+"out": "lumen/js/data/found/physik/physik-16.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-17",
+"area": "Mechanik: Dynamik",
+"text": "Den Energieerhaltungssatz darstellen und an einfachen Beispielen anwenden",
+"out": "lumen/js/data/found/physik/physik-17.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-18",
+"area": "Mechanik: Dynamik",
+"text": "Leistung und Wirkungsgrad definieren",
+"out": "lumen/js/data/found/physik/physik-18.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-19",
+"area": "Mechanik: Hydrostatik",
+"text": "Den Druck definieren, damit rechnen und den Schweredruck in Flüssigkeiten berechnen",
+"out": "lumen/js/data/found/physik/physik-19.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-20",
+"area": "Mechanik: Hydrostatik",
+"text": "Das Pascalsche Prinzip darlegen und anwenden",
+"out": "lumen/js/data/found/physik/physik-20.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-21",
+"area": "Mechanik: Hydrostatik",
+"text": "Das Archimedische Gesetz erklären und Kräfte auf ganz oder teilweise eingetauchte Körper berechnen",
+"out": "lumen/js/data/found/physik/physik-21.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-22",
+"area": "Mechanik: Gravitation",
+"text": "Das Newtonsche Gravitationsgesetz auf Himmelskörper und Satelliten (nur Kreisbahnen) anwenden",
+"out": "lumen/js/data/found/physik/physik-22.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-23",
+"area": "Mechanik: Gravitation",
+"text": "Die drei Keplerschen Gesetze formulieren und das dritte auf Kreisbahnen anwenden",
+"out": "lumen/js/data/found/physik/physik-23.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-24",
+"area": "Thermische Phänomene",
+"text": "Temperatur erklären, Celsius- und Kelvinskala definieren und Messmethoden beschreiben",
+"out": "lumen/js/data/found/physik/physik-24.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-25",
+"area": "Thermische Phänomene",
+"text": "Den Unterschied zwischen Temperatur und Wärme erläutern",
+"out": "lumen/js/data/found/physik/physik-25.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-26",
+"area": "Thermische Phänomene",
+"text": "Die thermische Ausdehnung von Festkörpern, Flüssigkeiten und Gasen an Beispielen erläutern",
+"out": "lumen/js/data/found/physik/physik-26.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-27",
+"area": "Thermische Phänomene",
+"text": "Den Energieerhaltungssatz mit dem Wärmebegriff erweitern und auf Temperatur- und Aggregatszustandsänderungen anwenden",
+"out": "lumen/js/data/found/physik/physik-27.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-28",
+"area": "Thermische Phänomene",
+"text": "Den ersten und zweiten Hauptsatz der Wärmelehre formulieren und ihre Konsequenzen erläutern",
+"out": "lumen/js/data/found/physik/physik-28.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-29",
+"area": "Thermische Phänomene",
+"text": "Die drei Wärmeübertragungsarten beschreiben und in Beispielen identifizieren",
+"out": "lumen/js/data/found/physik/physik-29.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-30",
+"area": "Thermische Phänomene",
+"text": "Aggregatszustände und Bedingungen für Zustandsänderungen beschreiben",
+"out": "lumen/js/data/found/physik/physik-30.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-31",
+"area": "Thermische Phänomene",
+"text": "Spezifische Wärmekapazität, Schmelz- und Verdampfungswärme definieren",
+"out": "lumen/js/data/found/physik/physik-31.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-32",
+"area": "Thermische Phänomene",
+"text": "Den thermischen Gleichgewichtszustand eines Gemisches mit und ohne Aggregatszustandsänderung berechnen",
+"out": "lumen/js/data/found/physik/physik-32.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-33",
+"area": "Elektrizitätslehre",
+"text": "Die elektrostatische Kraft nach Coulomb formulieren und berechnen",
+"out": "lumen/js/data/found/physik/physik-33.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-34",
+"area": "Elektrizitätslehre",
+"text": "Das elektrische Feld definieren und mit Feldlinien qualitativ darstellen",
+"out": "lumen/js/data/found/physik/physik-34.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-35",
+"area": "Elektrizitätslehre",
+"text": "Die elektrische Spannung für homogene Felder definieren und berechnen sowie die Kraft auf eine Ladung im Feld berechnen",
+"out": "lumen/js/data/found/physik/physik-35.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-36",
+"area": "Elektrizitätslehre",
+"text": "Die Beziehung zwischen elektrischer Spannung, Arbeit und Energie erklären",
+"out": "lumen/js/data/found/physik/physik-36.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-37",
+"area": "Elektrizitätslehre",
+"text": "Die Stromstärke erklären und ihre Messeinheit definieren",
+"out": "lumen/js/data/found/physik/physik-37.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-38",
+"area": "Elektrizitätslehre",
+"text": "Das Ohmsche Gesetz auf einfache und verzweigte Stromkreise anwenden und Schaltungen mit korrekten Symbolen skizzieren",
+"out": "lumen/js/data/found/physik/physik-38.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-39",
+"area": "Elektrizitätslehre",
+"text": "Mit dem spezifischen Widerstand rechnen",
+"out": "lumen/js/data/found/physik/physik-39.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-40",
+"area": "Elektrizitätslehre",
+"text": "Die in einem Stromkreisabschnitt umgesetzte Leistung bestimmen",
+"out": "lumen/js/data/found/physik/physik-40.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-41",
+"area": "Elektrizitätslehre",
+"text": "Das Magnetfeld eines geraden stromdurchflossenen Leiters beschreiben und Anwendung bei Elektromagneten erläutern",
+"out": "lumen/js/data/found/physik/physik-41.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-42",
+"area": "Elektrizitätslehre",
+"text": "Die Wirkung eines Magnetfelds auf einen stromdurchflossenen Leiter beschreiben und Anwendungen aufzählen",
+"out": "lumen/js/data/found/physik/physik-42.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-43",
+"area": "Geometrische Optik und Wellen",
+"text": "Wellenlänge, Frequenz, Wellengeschwindigkeit und Amplitude beschreiben und ihren Zusammenhang formulieren",
+"out": "lumen/js/data/found/physik/physik-43.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-44",
+"area": "Geometrische Optik und Wellen",
+"text": "Longitudinale und transversale Wellen unterscheiden",
+"out": "lumen/js/data/found/physik/physik-44.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-45",
+"area": "Geometrische Optik und Wellen",
+"text": "Reflexionsgesetz und Brechungsgesetz erklären und anwenden",
+"out": "lumen/js/data/found/physik/physik-45.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-46",
+"area": "Geometrische Optik und Wellen",
+"text": "Das Prinzip der Interferenz grundsätzlich und anhand von Beispielen beschreiben",
+"out": "lumen/js/data/found/physik/physik-46.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-47",
+"area": "Atomkern",
+"text": "Bestandteile des Atoms und Aufbau des Atomkerns beschreiben und die Notwendigkeit der Kernkraft begründen",
+"out": "lumen/js/data/found/physik/physik-47.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-48",
+"area": "Atomkern",
+"text": "Emittierte Teilchen und Tochterkerne bei Alpha-, Beta- und Gamma-Zerfall benennen und im Periodensystem beschreiben",
+"out": "lumen/js/data/found/physik/physik-48.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-49",
+"area": "Atomkern",
+"text": "Den Begriff Halbwertszeit anwenden und Abschirmungsmöglichkeiten angeben",
+"out": "lumen/js/data/found/physik/physik-49.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-50",
+"area": "Ziele: Methoden",
+"text": "Quantitative Informationen aus Graphen herauslesen und lineare, proportionale, exponentielle und Potenz-Verläufe interpretieren",
+"out": "lumen/js/data/found/physik/physik-50.json"
+},
+{
+"option": "physik",
+"subject": "Physik",
+"lang": "German",
+"id": "physik-51",
+"area": "Ziele: Methoden",
+"text": "Physikalische Gesetze in mathematischer Form formulieren, in Abhängigkeit ihrer Parameter diskutieren und deren Gültigkeitsbedingungen nennen",
+"out": "lumen/js/data/found/physik/physik-51.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-01",
+"area": "Amerikanische Unabhängigkeit",
+"text": "Die amerikanische Geschichte des 17./18. Jh. von den Konflikten zwischen Kolonien und Mutterland über die Unabhängigkeit bis zur Monroedoktrin nachzeichnen",
+"out": "lumen/js/data/found/geschichte/geschichte-01.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-02",
+"area": "Amerikanische Unabhängigkeit",
+"text": "Die USA als erste Demokratie der Neuzeit und frühen Rechtsstaat anhand der amerikanischen Verfassung analysieren",
+"out": "lumen/js/data/found/geschichte/geschichte-02.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-03",
+"area": "Französische Revolution",
+"text": "Den Begriff «Revolution» definieren und Ziele und Akteure der Französischen Revolution mit Bezug auf die Erklärung der Menschen- und Bürgerrechte benennen",
+"out": "lumen/js/data/found/geschichte/geschichte-03.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-04",
+"area": "Französische Revolution",
+"text": "Die neuen Regierungs- und Herrschaftsformen von der absoluten Monarchie abgrenzen und aus dem Gedankengut der Aufklärung herleiten",
+"out": "lumen/js/data/found/geschichte/geschichte-04.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-05",
+"area": "Französische Revolution",
+"text": "Die Phasen der Französischen Revolution unterscheiden und ihre Auswirkungen auf Frankreich und Europa erklären",
+"out": "lumen/js/data/found/geschichte/geschichte-05.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-06",
+"area": "Französische Revolution",
+"text": "Die restaurative Ordnung des Wiener Kongresses aufzeigen",
+"out": "lumen/js/data/found/geschichte/geschichte-06.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-07",
+"area": "Schweizer Revolutionen von 1798 und 1848",
+"text": "Den Weg von der Helvetik zum Bundesstaat nachzeichnen und die Hauptetappen benennen",
+"out": "lumen/js/data/found/geschichte/geschichte-07.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-08",
+"area": "Schweizer Revolutionen von 1798 und 1848",
+"text": "Die Spannungen zwischen kantonalen Traditionen und zentralistischen Bestrebungen erkennen und erläutern",
+"out": "lumen/js/data/found/geschichte/geschichte-08.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-09",
+"area": "Industrialisierung und Soziale Frage",
+"text": "Die Industrialisierung am Beispiel Englands und der Schweiz als Folge technischer Neuerungen darstellen und mit Bürgertum, Verstädterung, Verkehr und veränderten Arbeits- und Lebensbedingungen verbinden",
+"out": "lumen/js/data/found/geschichte/geschichte-09.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-10",
+"area": "Industrialisierung und Soziale Frage",
+"text": "Die kommunistischen Theorien von Karl Marx mit den frühsozialistischen Bestrebungen vergleichen und werten",
+"out": "lumen/js/data/found/geschichte/geschichte-10.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-11",
+"area": "Deutsche Einheit, Einigung Italiens",
+"text": "Die nationalstaatliche Einigung am Beispiel des Deutschen Kaiserreiches und Italiens erörtern",
+"out": "lumen/js/data/found/geschichte/geschichte-11.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-12",
+"area": "Deutsche Einheit, Einigung Italiens",
+"text": "Verfassung und Geschichte des Kaiserreiches als «Demokratie mit grossem Fragezeichen» erklären",
+"out": "lumen/js/data/found/geschichte/geschichte-12.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-13",
+"area": "Deutsche Einheit, Einigung Italiens",
+"text": "Das Bismarck'sche Bündnissystem und die Anfänge des deutschen Sozialstaates erläutern",
+"out": "lumen/js/data/found/geschichte/geschichte-13.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-14",
+"area": "Imperialismus",
+"text": "Triebkräfte und Ziele des Imperialismus darstellen und Strategien und Erfolge der Kolonialmächte vergleichen",
+"out": "lumen/js/data/found/geschichte/geschichte-14.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-15",
+"area": "Imperialismus",
+"text": "Die Stellung der einheimischen Bevölkerung während der Kolonisierung beurteilen",
+"out": "lumen/js/data/found/geschichte/geschichte-15.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-16",
+"area": "Der Erste Weltkrieg",
+"text": "Die Ursachen des Ersten Weltkrieges nachzeichnen, Verlauf und Hauptmerkmale nennen und die Kriegsschuldfrage diskutieren",
+"out": "lumen/js/data/found/geschichte/geschichte-16.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-17",
+"area": "Der Erste Weltkrieg",
+"text": "Die Folgen der Friedensverträge für die Staatenwelt Europas interpretieren und den Völkerbund als Friedensordnung charakterisieren",
+"out": "lumen/js/data/found/geschichte/geschichte-17.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-18",
+"area": "Die Russische Revolution",
+"text": "Die Russischen Revolutionen von 1917 als Versuch deuten, Widersprüche der russischen Gesellschaft zu überwinden, und Ziele und Methoden der politischen Lager aufzeigen",
+"out": "lumen/js/data/found/geschichte/geschichte-18.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-19",
+"area": "Die Russische Revolution",
+"text": "Die bolschewistische Revolution im internationalen Kontext einordnen",
+"out": "lumen/js/data/found/geschichte/geschichte-19.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-20",
+"area": "Die USA nach dem Ersten Weltkrieg",
+"text": "Die Macht der USA nach dem Ersten Weltkrieg und die Prinzipien ihrer Aussenpolitik beurteilen",
+"out": "lumen/js/data/found/geschichte/geschichte-20.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-21",
+"area": "Die USA nach dem Ersten Weltkrieg",
+"text": "Gründe und Auswirkungen der Depression erläutern und den New Deal bzw. die Interventionspolitik Roosevelts als Antwort erklären",
+"out": "lumen/js/data/found/geschichte/geschichte-21.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-22",
+"area": "Totalitarismus (Faschismus, Nationalsozialismus, Stalinismus)",
+"text": "Die totalitären Bewegungen in ihren ideologischen und soziologischen Dimensionen erfassen",
+"out": "lumen/js/data/found/geschichte/geschichte-22.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-23",
+"area": "Totalitarismus (Faschismus, Nationalsozialismus, Stalinismus)",
+"text": "Die Mechanismen der Machtergreifung und der totalitären Machtausübung erkennen",
+"out": "lumen/js/data/found/geschichte/geschichte-23.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-24",
+"area": "Totalitarismus (Faschismus, Nationalsozialismus, Stalinismus)",
+"text": "Den Weg in den Zweiten Weltkrieg aus der nationalsozialistischen Kriegstreiberei herleiten",
+"out": "lumen/js/data/found/geschichte/geschichte-24.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-25",
+"area": "Der Zweite Weltkrieg",
+"text": "Kriegsziele, Verlauf und Ende des Zweiten Weltkriegs in groben Zügen überblicken",
+"out": "lumen/js/data/found/geschichte/geschichte-25.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-26",
+"area": "Der Zweite Weltkrieg",
+"text": "Die Vereinbarungen der Alliierten bei Kriegsende kennen und die UNO als Versuch einer friedlicheren Welt würdigen",
+"out": "lumen/js/data/found/geschichte/geschichte-26.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-27",
+"area": "Die Polarisierung der Welt (Kalter Krieg)",
+"text": "Die grossen Phasen der Ost-West-Auseinandersetzung (Kriege und Entspannung) charakterisieren",
+"out": "lumen/js/data/found/geschichte/geschichte-27.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-28",
+"area": "Die Polarisierung der Welt (Kalter Krieg)",
+"text": "Eine Bilanz des Zusammenbruchs der kommunistischen Welt ziehen",
+"out": "lumen/js/data/found/geschichte/geschichte-28.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-29",
+"area": "Die Dritte Welt",
+"text": "Entkolonisierung und Probleme der Entwicklungsländer diskutieren und ihre Ansprüche im Licht der Bandung-Konferenz aufzeigen",
+"out": "lumen/js/data/found/geschichte/geschichte-29.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-30",
+"area": "Die Dritte Welt",
+"text": "Entwicklungsmodelle und die Wahl der Bündnisfreiheit erläutern",
+"out": "lumen/js/data/found/geschichte/geschichte-30.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-31",
+"area": "Die Schweizer Neutralität",
+"text": "Den Weg der Schweiz zwischen den beiden Weltkriegen beschreiben",
+"out": "lumen/js/data/found/geschichte/geschichte-31.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-32",
+"area": "Die Schweizer Neutralität",
+"text": "Die Neutralitätsdebatte hinsichtlich politischer Stellungen und wirtschaftlicher Verpflichtungen situieren",
+"out": "lumen/js/data/found/geschichte/geschichte-32.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-33",
+"area": "Die Schweizer Neutralität",
+"text": "Den Übergang von der sozialen Konfrontation (Landesstreik) zum sozialen Frieden (Arbeitsfrieden) aufzeigen",
+"out": "lumen/js/data/found/geschichte/geschichte-33.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-34",
+"area": "Staatskunde",
+"text": "Den Bundesstaat und seine Strukturen beschreiben und erklären",
+"out": "lumen/js/data/found/geschichte/geschichte-34.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-35",
+"area": "Staatskunde",
+"text": "Zusammenhänge zwischen der 1848 geschaffenen Staatsform und der geopolitischen Lage der Schweiz herstellen",
+"out": "lumen/js/data/found/geschichte/geschichte-35.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-36",
+"area": "Staatskunde",
+"text": "Direkte, halbdirekte und indirekte Demokratie unterscheiden und die politischen Institutionen der Schweiz darin situieren",
+"out": "lumen/js/data/found/geschichte/geschichte-36.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-37",
+"area": "Staatskunde",
+"text": "Rechte, Pflichten und Freiheiten der Bürgerin und des Bürgers benennen und mit Beispielen illustrieren",
+"out": "lumen/js/data/found/geschichte/geschichte-37.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-38",
+"area": "Staatskunde",
+"text": "Die politisch einflussreichsten Kräfte und Interessengruppen (Parteien, Verbände, Gewerkschaften, Medien) benennen",
+"out": "lumen/js/data/found/geschichte/geschichte-38.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-39",
+"area": "Staatskunde",
+"text": "Die Schritte bei der Entstehung eines Gesetzes nachzeichnen",
+"out": "lumen/js/data/found/geschichte/geschichte-39.json"
+},
+{
+"option": "geschichte",
+"subject": "Geschichte",
+"lang": "German",
+"id": "geschichte-40",
+"area": "Methoden und Ziele",
+"text": "Historische Quellen, Grafiken und Karten selbstständig interpretieren und zwischen Primär- und Sekundärliteratur unterscheiden",
+"out": "lumen/js/data/found/geschichte/geschichte-40.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-01",
+"area": "Methoden und Arbeitsweise",
+"text": "Karten, thematische Karten, Statistiken, Grafiken, Bilder und Texte lesen, vergleichen, erklären und deuten",
+"out": "lumen/js/data/found/geographie/geographie-01.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-02",
+"area": "Methoden und Arbeitsweise",
+"text": "Einen geographischen Raum beschreiben, seine wichtigsten Bestandteile und deren Wechselwirkungen aufzeigen und Phänomene in verschiedenen Massstäben einordnen",
+"out": "lumen/js/data/found/geographie/geographie-02.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-03",
+"area": "Methoden und Arbeitsweise",
+"text": "Geographische Grundlagen anwenden: Lagebestimmung, Distanz, Massstab, Beziehungen, Wandel/Dauer, Geosphäre",
+"out": "lumen/js/data/found/geographie/geographie-03.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-04",
+"area": "Methoden und Arbeitsweise",
+"text": "Den Einfluss des Menschen auf den Raum beurteilen und Daten sowie eigene Schlussfolgerungen kritisch prüfen",
+"out": "lumen/js/data/found/geographie/geographie-04.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-05",
+"area": "Erde als Teil des Sonnensystems",
+"text": "Die Bewegung der Erde und ihre Auswirkungen (Tag, Nacht, Jahreszeiten, Polartag und -nacht) erklären",
+"out": "lumen/js/data/found/geographie/geographie-05.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-06",
+"area": "Erde als Teil des Sonnensystems",
+"text": "Die Auswirkungen der Erdbewegungen auf Vegetation und menschlichen Lebensraum erklären",
+"out": "lumen/js/data/found/geographie/geographie-06.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-07",
+"area": "Aufbau und Veränderungen des Erdinnern und der Erdkruste",
+"text": "Das Schalenmodell der Erde beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-07.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-08",
+"area": "Aufbau und Veränderungen des Erdinnern und der Erdkruste",
+"text": "Die Entstehung der drei Gesteinsarten (Erstarrungsgesteine, Sedimente, Metamorphite) beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-08.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-09",
+"area": "Aufbau und Veränderungen des Erdinnern und der Erdkruste",
+"text": "Die Grundzüge der Plattentektonik (Plattenverschiebungen, Vulkanismus, Erdbeben, Gebirgsbildung) beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-09.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-10",
+"area": "Aufbau und Veränderungen des Erdinnern und der Erdkruste",
+"text": "Erosionsformen durch Wasser, Eis und Wind erkennen und ihre Entstehung erklären",
+"out": "lumen/js/data/found/geographie/geographie-10.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-11",
+"area": "Aufbau und Veränderungen des Erdinnern und der Erdkruste",
+"text": "Die Auswirkungen endogener und exogener Kräfte auf Mensch und Wirtschaft (Naturkatastrophen, Bodenschätze, Standortfaktoren) beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-11.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-12",
+"area": "Grundlagen der Klimageographie",
+"text": "Den Aufbau der Atmosphäre (Eigenschaften, Zirkulation) beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-12.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-13",
+"area": "Grundlagen der Klimageographie",
+"text": "Klimaelemente (Temperatur, Feuchtigkeit, Niederschlag, Druck, Wind) nennen und Karten und Diagramme dazu interpretieren",
+"out": "lumen/js/data/found/geographie/geographie-13.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-14",
+"area": "Grundlagen der Klimageographie",
+"text": "Die grossen Klimazonen beschreiben und ihre Auswirkungen auf Lebens- und Arbeitsweise der Menschen erörtern",
+"out": "lumen/js/data/found/geographie/geographie-14.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-15",
+"area": "Grundlagen der Klimageographie",
+"text": "Den anthropogenen Einfluss (Treibhauseffekt, Ozonproblem) erklären",
+"out": "lumen/js/data/found/geographie/geographie-15.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-16",
+"area": "Bevölkerung",
+"text": "Demographische Grundbegriffe (Geburten- und Sterberate, Bevölkerungswachstum, Alterspyramide, demographische Veränderung, Dichte) nennen und erklären",
+"out": "lumen/js/data/found/geographie/geographie-16.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-17",
+"area": "Bevölkerung",
+"text": "Besondere Merkmale der Industrieländer und der Entwicklungsländer beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-17.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-18",
+"area": "Bevölkerung",
+"text": "Massnahmen der Bevölkerungspolitik (Geburtenkontrolle, Familienplanung) nennen und erläutern",
+"out": "lumen/js/data/found/geographie/geographie-18.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-19",
+"area": "Bevölkerung",
+"text": "Migrationsbegriffe (regionale Mobilität, Migrationsfluss, soziale Mobilität, Push- und Pullfaktoren, Pendel-, Durchgangs-, Freizeitverkehr) anwenden",
+"out": "lumen/js/data/found/geographie/geographie-19.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-20",
+"area": "Bevölkerung",
+"text": "Gründe für Migration mit aktuellen Beispielen belegen und ihre Auswirkungen auf Mensch und Umwelt bewerten",
+"out": "lumen/js/data/found/geographie/geographie-20.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-21",
+"area": "Siedlung",
+"text": "Historische und statistische Kenntnisse über die Stadt darlegen und die funktionale Gliederung anhand einfacher Stadtmodelle erläutern",
+"out": "lumen/js/data/found/geographie/geographie-21.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-22",
+"area": "Siedlung",
+"text": "Standortkonzepte erläutern und anhand einiger Städte erklären",
+"out": "lumen/js/data/found/geographie/geographie-22.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-23",
+"area": "Siedlung",
+"text": "Verstädterungsprozesse seit dem 19. Jahrhundert (Phasen, Ursachen, Standorte, Konsequenzen) nachzeichnen",
+"out": "lumen/js/data/found/geographie/geographie-23.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-24",
+"area": "Siedlung",
+"text": "Typische Stadtmodelle (europäisch, orientalisch, amerikanisch) erklären",
+"out": "lumen/js/data/found/geographie/geographie-24.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-25",
+"area": "Siedlung",
+"text": "Soziale und ökologische Probleme von Städten (Verkehr, Umweltbelastung, Kriminalität) und Beispiele vorgeschlagener oder angewandter Lösungen beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-25.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-26",
+"area": "Die schweizerische Raumplanung",
+"text": "Ziele und Instrumentarium der Raumplanung in der Schweiz erklären sowie Chancen und Grenzen aufzeigen",
+"out": "lumen/js/data/found/geographie/geographie-26.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-27",
+"area": "Die schweizerische Raumplanung",
+"text": "Wichtige Interessenskonflikte in der Raumplanung erkennen und beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-27.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-28",
+"area": "Verkehr, Energie",
+"text": "Wirtschaftliche und ökologische Aspekte der verschiedenen Verkehrsträger aufzeigen und Schwerpunkte der Schweizer Verkehrspolitik erläutern",
+"out": "lumen/js/data/found/geographie/geographie-28.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-29",
+"area": "Verkehr, Energie",
+"text": "Die Energieprobleme (Produktion, Verteilung, Verbrauch, Reserven) erläutern",
+"out": "lumen/js/data/found/geographie/geographie-29.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-30",
+"area": "Verkehr, Energie",
+"text": "Energiequellen der Schweiz und Grundzüge der Schweizer Energiepolitik aufzeigen",
+"out": "lumen/js/data/found/geographie/geographie-30.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-31",
+"area": "Wirtschaft",
+"text": "Die Wirtschaftssektoren definieren und deren Entwicklung beschreiben",
+"out": "lumen/js/data/found/geographie/geographie-31.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-32",
+"area": "Wirtschaft",
+"text": "Die Typen der Agrarwirtschaft (intensiv/extensiv, selbstversorgend, marktorientiert) beschreiben und unterscheiden",
+"out": "lumen/js/data/found/geographie/geographie-32.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-33",
+"area": "Wirtschaft",
+"text": "Merkmale und Entwicklung der Schweizer Landwirtschaft darstellen",
+"out": "lumen/js/data/found/geographie/geographie-33.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-34",
+"area": "Wirtschaft",
+"text": "Typische Merkmale und Einsätze des Welthandels mit Agrarprodukten aufzeigen",
+"out": "lumen/js/data/found/geographie/geographie-34.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-35",
+"area": "Wirtschaft",
+"text": "Auswirkungen der Landwirtschaft auf die Umwelt (Düngereinsatz, Monokulturen, Abholzung tropischer Wälder) bewerten",
+"out": "lumen/js/data/found/geographie/geographie-35.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-36",
+"area": "Wirtschaft",
+"text": "Entwicklung und Struktur von Industrieräumen, deren Standortfaktoren und Umweltauswirkungen erklären",
+"out": "lumen/js/data/found/geographie/geographie-36.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-37",
+"area": "Wirtschaft",
+"text": "Entwicklung und Besonderheiten des Schweizer Tourismus sowie dessen Auswirkungen auf Umwelt und Wirtschaft darlegen",
+"out": "lumen/js/data/found/geographie/geographie-37.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-38",
+"area": "Wirtschaft",
+"text": "Bedeutung und Abhängigkeiten des Welthandels (ausgehend von der Schweiz) und die Verflechtung zwischen Industrie- und Entwicklungsländern darlegen",
+"out": "lumen/js/data/found/geographie/geographie-38.json"
+},
+{
+"option": "geographie",
+"subject": "Geographie",
+"lang": "German",
+"id": "geographie-39",
+"area": "Wirtschaft",
+"text": "Die Globalisierung beschreiben und die Eigenschaften der wichtigsten Welthandelsorganisationen (EU, NAFTA, ASEAN, WTO, IWF) kennen",
+"out": "lumen/js/data/found/geographie/geographie-39.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-01",
+"area": "Musikvortrag",
+"text": "Ein frei gewähltes Stück (Klassik, Jazz, Volksmusik, Unterhaltungsmusik) von 5–8 Min. auf Instrument oder Gesang vortragen",
+"out": "lumen/js/data/found/musik/musik-01.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-02",
+"area": "Musikvortrag",
+"text": "Das Vortragsstück technisch und musikalisch sicher gestalten (Intonation, Rhythmus, Tempo, Dynamik, Agogik, Phrasierung)",
+"out": "lumen/js/data/found/musik/musik-02.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-03",
+"area": "Musikvortrag",
+"text": "Bei Gesang Aussprache und Textverständnis zeigen; bei Improvisation Einfallsreichtum und Bezug zu Thema/Grundmuster zeigen",
+"out": "lumen/js/data/found/musik/musik-03.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-04",
+"area": "Musikvortrag",
+"text": "Formale und kulturelle Aspekte des Vortragsstücks erarbeiten",
+"out": "lumen/js/data/found/musik/musik-04.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-05",
+"area": "Musikvortrag",
+"text": "Die Wahl des Stücks und die eigene Interpretation begründen sowie eigene Vorlieben und Vorbehalte kritisch werten",
+"out": "lumen/js/data/found/musik/musik-05.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-06",
+"area": "Musikalische Grundkenntnisse",
+"text": "Eine einfache Partitur lesen und ein Hörbeispiel mit der Notation in Verbindung bringen",
+"out": "lumen/js/data/found/musik/musik-06.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-07",
+"area": "Musikalische Grundkenntnisse",
+"text": "Tonleitern in Dur und Moll (natürlich, melodisch, harmonisch) sowie Paralleltonarten bilden",
+"out": "lumen/js/data/found/musik/musik-07.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-08",
+"area": "Musikalische Grundkenntnisse",
+"text": "Alle Tonarten mit den zugehörigen Vorzeichen bestimmen",
+"out": "lumen/js/data/found/musik/musik-08.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-09",
+"area": "Musikalische Grundkenntnisse",
+"text": "Intervalle und Akkorde in Dur und Moll benennen und nach Gehör erkennen und singen",
+"out": "lumen/js/data/found/musik/musik-09.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-10",
+"area": "Musikalische Grundkenntnisse",
+"text": "Tonika, Dominante und Leitton erklären und in Beispielen bestimmen",
+"out": "lumen/js/data/found/musik/musik-10.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-11",
+"area": "Musikalische Grundkenntnisse",
+"text": "Einfache (2/4, 3/4, 2/2) und zusammengesetzte (6/8, 9/8) Taktarten unterscheiden und bestimmen",
+"out": "lumen/js/data/found/musik/musik-11.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-12",
+"area": "Formenlehre",
+"text": "Einfache binäre (AB) und ternäre (ABA) Formen erkennen und beschreiben",
+"out": "lumen/js/data/found/musik/musik-12.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-13",
+"area": "Formenlehre",
+"text": "Suite, Liedform, Rondo, Variation, Sonatenform und Fuge in ihren Merkmalen erklären",
+"out": "lumen/js/data/found/musik/musik-13.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-14",
+"area": "Formenlehre",
+"text": "Air, Rezitativ, Oper, Kantate, Sonate, Concerto und Symphonie als Formen der klassischen Musik unterscheiden",
+"out": "lumen/js/data/found/musik/musik-14.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-15",
+"area": "Analyse des Vortragsstücks",
+"text": "Taktarten, Tonarten (inkl. Kirchentonarten) und häufige Tonartenwechsel des Vortragsstücks bestimmen",
+"out": "lumen/js/data/found/musik/musik-15.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-16",
+"area": "Analyse des Vortragsstücks",
+"text": "Haupt- und Nebenthemen sowie die Form des Stücks mit ihren Hauptmerkmalen bestimmen",
+"out": "lumen/js/data/found/musik/musik-16.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-17",
+"area": "Analyse des Vortragsstücks",
+"text": "Charakteristische Strukturen und Stilelemente aufzeigen und erklären, was komponiert und was improvisiert ist",
+"out": "lumen/js/data/found/musik/musik-17.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-18",
+"area": "Analyse des Vortragsstücks",
+"text": "Den Aufbau der eigenen Stimme oder des eigenen Instruments erklären",
+"out": "lumen/js/data/found/musik/musik-18.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-19",
+"area": "Analyse des Vortragsstücks",
+"text": "Komponist/in und musikhistorische Bedeutung des Werks darlegen und das Stück stilistisch-historisch einordnen",
+"out": "lumen/js/data/found/musik/musik-19.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-20",
+"area": "Musikgeschichte",
+"text": "Ein frei gewähltes Kapitel der Musikgeschichte (nicht zum Vortragsstück gehörend) vertieft kennen",
+"out": "lumen/js/data/found/musik/musik-20.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-21",
+"area": "Musikgeschichte",
+"text": "Mittelalter: Gregorianischen Gesang und die Notre-Dame-Epoche beschreiben",
+"out": "lumen/js/data/found/musik/musik-21.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-22",
+"area": "Musikgeschichte",
+"text": "Renaissance: Vokalpolyphonie erklären",
+"out": "lumen/js/data/found/musik/musik-22.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-23",
+"area": "Musikgeschichte",
+"text": "Barock: Entwicklung von Monteverdi bis Bach darstellen",
+"out": "lumen/js/data/found/musik/musik-23.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-24",
+"area": "Musikgeschichte",
+"text": "Klassik: Mozart, Haydn und Beethoven in Stil und Werk charakterisieren",
+"out": "lumen/js/data/found/musik/musik-24.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-25",
+"area": "Musikgeschichte",
+"text": "Romantik: Schubert, Schumann und Berlioz sowie die Symphonie im 19. Jahrhundert charakterisieren",
+"out": "lumen/js/data/found/musik/musik-25.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-26",
+"area": "Musikgeschichte",
+"text": "Die Oper im 19. Jahrhundert (deutsche oder italienische Schule) beschreiben",
+"out": "lumen/js/data/found/musik/musik-26.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-27",
+"area": "Musikgeschichte",
+"text": "Eine nationale Schule des 19. Jahrhunderts (Russland, Tschechoslowakei, Spanien) darstellen",
+"out": "lumen/js/data/found/musik/musik-27.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-28",
+"area": "Musikgeschichte",
+"text": "Drei wichtige Komponisten des frühen 20. Jahrhunderts (Debussy, Strawinsky, Bartók, Schoenberg) einordnen",
+"out": "lumen/js/data/found/musik/musik-28.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-29",
+"area": "Musikgeschichte",
+"text": "Jazz von den Anfängen bis zum Be-bop darstellen",
+"out": "lumen/js/data/found/musik/musik-29.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-30",
+"area": "Musikgeschichte",
+"text": "Eine traditionelle (z.B. Appenzell, Bretagne, neapolitanisch) oder aussereuropäische Volksmusik (z.B. arabisch, Vietnam) beschreiben",
+"out": "lumen/js/data/found/musik/musik-30.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-31",
+"area": "Musikgeschichte",
+"text": "Drei Werke von drei verschiedenen Komponisten gezielt studieren und aufführen",
+"out": "lumen/js/data/found/musik/musik-31.json"
+},
+{
+"option": "musik",
+"subject": "Musik",
+"lang": "German",
+"id": "musik-32",
+"area": "Hörbeispiel",
+"text": "Ein kurzes Hörbeispiel beschreiben, dem Komponisten zuordnen und Stil, Epoche oder Zeitströmung begründen",
+"out": "lumen/js/data/found/musik/musik-32.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-01",
+"area": "Physik: Schwingungen, Wellen und Wellenmodell des Lichts",
+"text": "Harmonische Schwingung und harmonische Oszillatoren (Federpendel, mathematisches und physisches Pendel) beschreiben",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-01.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-02",
+"area": "Physik: Schwingungen, Wellen und Wellenmodell des Lichts",
+"text": "Freie, gedämpfte und erzwungene Schwingungen sowie Resonanz mit den zugehörigen Differentialgleichungen erklären",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-02.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-03",
+"area": "Physik: Schwingungen, Wellen und Wellenmodell des Lichts",
+"text": "Den Dopplereffekt erklären und anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-03.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-04",
+"area": "Physik: Schwingungen, Wellen und Wellenmodell des Lichts",
+"text": "Harmonische Wellen, mechanische Wellen, Schallwellen und elektromagnetische Wellen beschreiben",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-04.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-05",
+"area": "Physik: Schwingungen, Wellen und Wellenmodell des Lichts",
+"text": "Überlagerung von Wellen und Interferenz, Schwebungen, stehende Wellen, Doppelspalt und dünne Schichten erklären",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-05.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-06",
+"area": "Physik: Schwingungen, Wellen und Wellenmodell des Lichts",
+"text": "Das Prinzip von Huygens auf Spiegelung, Brechung und Beugung am Spalt anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-06.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-07",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Impuls als vektorielle Grösse bei Stossproblemen anwenden; vollkommen elastischen und unelastischen zentralen Stoss behandeln",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-07.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-08",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Geradlinige und gekrümmte Bewegung (schiefer Wurf, Kreisbewegung) mit Komponentenzerlegung beschreiben",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-08.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-09",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Arbeit und potentielle Energie beim Spannen einer Feder, im Schwerefeld und im elektrischen Feld berechnen, einfache Fälle mit Linienintegralen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-09.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-10",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Statik des starren Körpers: Moment einer Kraft und Schwerpunkt bestimmen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-10.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-11",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Dynamik des starren Körpers: Trägheitsmoment, Satz von Steiner, Rotationsenergie berechnen und auf die Keplergesetze anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-11.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-12",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Den Drehimpuls als vektorielle Grösse anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-12.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-13",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Druck und Temperatur im kinetischen Gasmodell berechnen und die innere Energie erklären",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-13.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-14",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Ersten und Zweiten Hauptsatz der Wärmelehre und ihre Bedeutung im Alltag erklären",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-14.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-15",
+"area": "Physik: Energie, Impuls und Drehimpuls und ihre Erhaltungssätze, Wärme",
+"text": "Wärme-Arbeits-Maschinen, Wärmepumpe und Kältemaschine sowie deren Effizienz in Theorie und Praxis beschreiben",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-15.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-16",
+"area": "Physik: Elektrizität und Magnetismus",
+"text": "Das elektrische Feld vektoriell für einfache Ladungsanordnungen behandeln und das Gauss'sche Gesetz anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-16.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-17",
+"area": "Physik: Elektrizität und Magnetismus",
+"text": "Ladung und Entladung eines Kondensators beschreiben",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-17.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-18",
+"area": "Physik: Elektrizität und Magnetismus",
+"text": "Magnetische Feldstärke bei einfachen Stromverteilungen mit dem Ampère'schen Gesetz bestimmen (gerader Draht, Solenoid, Torusspule)",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-18.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-19",
+"area": "Physik: Elektrizität und Magnetismus",
+"text": "Die Bewegung eines geladenen Teilchens im elektrischen und magnetischen Feld sowie die Kraft auf einen stromdurchflossenen Leiter beschreiben",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-19.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-20",
+"area": "Physik: Elektrizität und Magnetismus",
+"text": "Magnetischen Fluss (auch mit Flächenintegralen) und magnetische Induktion erklären und berechnen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-20.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-21",
+"area": "Physik: Physik des zwanzigsten Jahrhunderts",
+"text": "Spezielle Relativitätstheorie erklären: Lichtgeschwindigkeit, Zeitdilatation, Längenkontraktion",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-21.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-22",
+"area": "Physik: Physik des zwanzigsten Jahrhunderts",
+"text": "Kinetische Energie relativistischer Teilchen und E = mc^2 anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-22.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-23",
+"area": "Physik: Physik des zwanzigsten Jahrhunderts",
+"text": "Strahlung des Schwarzen Körpers mit Wien'schem Gesetz und Stefan-Boltzmann-Gesetz beschreiben",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-23.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-24",
+"area": "Physik: Physik des zwanzigsten Jahrhunderts",
+"text": "Impuls und Energie des Photons berechnen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-24.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-25",
+"area": "Physik: Physik des zwanzigsten Jahrhunderts",
+"text": "Dualität Welle-Teilchen, Materiewellen und Heisenberg'sche Unschärferelation erklären",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-25.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-26",
+"area": "Physik: Physik des zwanzigsten Jahrhunderts",
+"text": "Das Wasserstoffatom und sein Spektrum nach Bohr beschreiben",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-26.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-27",
+"area": "Physik: Physik des zwanzigsten Jahrhunderts",
+"text": "Kernphysik: Kernfusion und Kernspaltung, Bindungsenergie und Massendefekt erklären",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-27.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-28",
+"area": "Anwendungen der Mathematik: Differentialgleichungen",
+"text": "Erklären, was eine Lösung einer Differentialgleichung und was eine Anfangsbedingung ist",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-28.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-29",
+"area": "Anwendungen der Mathematik: Differentialgleichungen",
+"text": "In konkreten Fällen bestätigen, dass eine gegebene Funktion eine Lösung einer Differentialgleichung ist",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-29.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-30",
+"area": "Anwendungen der Mathematik: Differentialgleichungen",
+"text": "Lineare Differentialgleichungen erster Ordnung (auch mit nicht konstanten Koeffizienten) in einem Intervall lösen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-30.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-31",
+"area": "Anwendungen der Mathematik: Differentialgleichungen",
+"text": "Für eine Differentialgleichung erster Ordnung mit der Euler'schen Methode eine Näherungslösung finden und das Vorgehen begründen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-31.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-32",
+"area": "Anwendungen der Mathematik: Differentialgleichungen",
+"text": "Für einfache Situationen mit Differentialgleichungen ein mathematisches Modell entwickeln und begründen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-32.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-33",
+"area": "Anwendungen der Mathematik: Differentialgleichungen",
+"text": "Das Richtungsfeld einer Differentialgleichung erster Ordnung aufstellen, erklären wann ein Graph Lösung ist und die Euler-Methode geometrisch interpretieren",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-33.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-34",
+"area": "Anwendungen der Mathematik: Differentialgleichungen",
+"text": "Die bei einer Modellberechnung auftretenden Resultate interpretieren",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-34.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-35",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Die Begriffe Population und Auswahl nach Zufallsprinzip definieren und die Vorteile einer Zufallsauswahl aufzeigen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-35.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-36",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Box Plot und Histogramm erklären sowie Mittelwert, Standardabweichung, Median und Quartile berechnen und erklären",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-36.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-37",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Bei gepaarten Daten das Streudiagramm interpretieren und den Korrelationskoeffizienten berechnen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-37.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-38",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Die Methode der kleinsten Quadrate am Beispiel linearer Regression anwenden und begründen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-38.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-39",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Das Vertrauensintervall für den Erfolgsparameter der Binomialverteilung mit Rechner oder Normalapproximation berechnen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-39.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-40",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Einfache und zusammengesetzte Zinserträge und Zinssätze berechnen (jährlich, monatlich, täglich, momentan)",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-40.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-41",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Einfache Pläne für Kapitalisierung und Schuldenrückzahlung aufstellen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-41.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-42",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Einmaleinlagen bei Lebens- und Todesfallversicherungen (bis 5 Jahre) mit Zinssatz und Sterblichkeitstabelle berechnen und erklären",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-42.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-43",
+"area": "Anwendungen der Mathematik: Statistik und Finanzmathematik",
+"text": "Die Schwankung eines Aktienkurses statistisch untersuchen (tägliche Schwankung, Mittelwerte, Varianz, Standardabweichung)",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-43.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-44",
+"area": "Anwendungen der Mathematik: Algorithmen",
+"text": "Das Horner-Schema zur Berechnung eines Polynoms oder seiner Ableitung und zur Faktorisierung anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-44.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-45",
+"area": "Anwendungen der Mathematik: Algorithmen",
+"text": "Bisektionsmethode und Newton-Methode zur Lösung nichtlinearer Gleichungen anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-45.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-46",
+"area": "Anwendungen der Mathematik: Algorithmen",
+"text": "Den euklidischen Algorithmus zur Bestimmung des grössten gemeinsamen Teilers anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-46.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-47",
+"area": "Anwendungen der Mathematik: Algorithmen",
+"text": "Den Greedy-Algorithmus von Fibonacci-Sylvester für Stammbruchsummen und Zuteilungsprobleme anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-47.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-48",
+"area": "Anwendungen der Mathematik: Algorithmen",
+"text": "Die Gauss-Methode und die Elimination durch Linearkombination bei linearen Gleichungssystemen beschreiben und anwenden",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-48.json"
+},
+{
+"option": "sf-physik-am",
+"subject": "Physik und Anwendungen der Mathematik",
+"lang": "German",
+"id": "sf-physik-am-49",
+"area": "Anwendungen der Mathematik: Algorithmen",
+"text": "Lineare Optimierungsprobleme graphisch und mit dem Simplex-Verfahren lösen",
+"out": "lumen/js/data/found/sf-physik-am/sf-physik-am-49.json"
+},
+{
+"option": "ef-pp",
+"subject": "Pädagogik/Psychologie",
+"lang": "German",
+"id": "ef-pp-01",
+"area": "Wahlwerk(e)",
+"text": "Schlüsselbegriffe, Textstruktur und Argumentationsweise im vorgelegten Textausschnitt des Wahlwerks zeigen",
+"out": "lumen/js/data/found/ef-pp/ef-pp-01.json"
+},
+{
+"option": "ef-pp",
+"subject": "Pädagogik/Psychologie",
+"lang": "German",
+"id": "ef-pp-02",
+"area": "Wahlwerk(e)",
+"text": "Hauptgedanken und Absicht des Textausschnitts darlegen",
+"out": "lumen/js/data/found/ef-pp/ef-pp-02.json"
+},
+{
+"option": "ef-pp",
+"subject": "Pädagogik/Psychologie",
+"lang": "German",
+"id": "ef-pp-03",
+"area": "Wahlwerk(e)",
+"text": "Den Textausschnitt in Kontext des Wahlwerks, Gesamtwerk sowie Strömung oder Epoche einordnen",
+"out": "lumen/js/data/found/ef-pp/ef-pp-03.json"
+},
+{
+"option": "ef-pp",
+"subject": "Pädagogik/Psychologie",
+"lang": "German",
+"id": "ef-pp-04",
+"area": "Wahlwerk(e)",
+"text": "Eine persönliche Beurteilung des Werks vornehmen und begründen",
+"out": "lumen/js/data/found/ef-pp/ef-pp-04.json"
+},
+{
+"option": "ef-pp",
+"subject": "Pädagogik/Psychologie",
+"lang": "German",
+"id": "ef-pp-05",
+"area": "Wahlwerk(e)",
+"text": "Eine zum Wahlwerk kontrastierende psychologische bzw. pädagogische Position darstellen",
+"out": "lumen/js/data/found/ef-pp/ef-pp-05.json"
+},
+{
+"option": "ef-pp",
+"subject": "Pädagogik/Psychologie",
+"lang": "German",
+"id": "ef-pp-06",
+"area": "Geschichte der Pädagogik",
+"text": "Die zentralen Gedanken der Erziehungsmodelle von Comenius, Rousseau, Pestalozzi und Montessori in den grossen Linien darstellen",
+"out": "lumen/js/data/found/ef-pp/ef-pp-06.json"
+},
+{
+"option": "ef-pp",
+"subject": "Pädagogik/Psychologie",
+"lang": "German",
+"id": "ef-pp-07",
+"area": "Einführung in die Psychologie",
+"text": "Wichtige Fragestellungen der Entwicklungs-, Lern-, Persönlichkeits- und Sozialpsychologie formulieren",
+"out": "lumen/js/data/found/ef-pp/ef-pp-07.json"
+},
+{
+"option": "ef-pp",
+"subject": "Pädagogik/Psychologie",
+"lang": "German",
+"id": "ef-pp-08",
+"area": "Einführung in die Psychologie",
+"text": "Unterschiede in Grundlegung und Vorgehensweise zwischen behavioristischem, psychoanalytischem, kognitivem und humanistischem Konzept zeigen",
+"out": "lumen/js/data/found/ef-pp/ef-pp-08.json"
+}
+]

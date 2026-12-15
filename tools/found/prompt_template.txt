@@ -1,0 +1,67 @@
+I'm preparing for the Swiss Matura in "{{SUBJECT}}". Help me with exactly ONE official Lernziel:
+{{ID}}: [{{AREA}}] {{TEXT}}
+
+Step 1 — find sources. Use web search and read the pages. Pick the 1–3 BEST sources that teach exactly this Lernziel at Matura level: reputable and precise (Swiss or German school/university material, textbooks, Serlo, Studyflix, LEIFI, Wikipedia for facts, official documents). Prefer sources in {{LANG}}. Read each one in full before using it.
+
+Step 2 — build a "Lumen pack" (JSON for my learning app) ONLY from what those sources say. Never add facts that are not in them. Only what this Lernziel requires; skip everything else in the sources. 1–3 blocks in one group, about 10–15 minutes each. Write in {{LANG}}.
+In topic.sources list exactly the sources you used, each with "kind": "url", its title as "name" and its full "url". In every block set "lernziele": ["{{ID}}"].
+If you have a code or analysis tool, use it to check every number and every worked example before you answer; fix anything that does not check out.
+
+The learner has ADHD. Design for that:
+- Short, concrete sentences. One idea per sentence. No filler, no throat-clearing.
+- Vivid examples and analogies beat abstract definitions.
+- Bold (**like this**) only the 1–3 words per paragraph that carry the key fact.
+- Everything must be accurate to the source material. Never invent facts that are not supported by it.
+- Be precise: every definition, name, date, number and formula must be exactly right. If you are not sure something is correct, leave it out.
+- Write in the same language as the source material (if the sources use different languages, use the language of source 1).
+
+Reply with ONLY one JSON code block in exactly this shape:
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": { "title": "", "emoji": "📚", "summary": "",
+    "sources": [ { "kind": "text", "name": "name of source 1", "url": "" }, { "kind": "url", "name": "name of source 2", "url": "https://…" } ] },
+  "groups": [ { "title": "", "blocks": [ {
+    "title": "", "emoji": "",
+    "sources": [ { "source": 1, "location": "chapter/section/page/timestamp" }, { "source": 2, "location": "" } ],
+    "overview": ["paragraph", "paragraph"],
+    "intro": { "hook": "", "why": "", "goals": ["You can …"] },
+    "keyPoints": ["", ""],
+    "examples": [ { "concept": "", "example": "" } ],
+    "story": { "title": "", "setting": "", "ending": "",
+      "scenes": [ { "heading": "", "narration": ["paragraph"],
+        "challenge": { "prompt": "", "options": ["", "", ""], "answer": 0, "explain": "" } } ] },
+    "terms": [ { "term": "", "definition": "" } ],
+    "facts": [ { "statement": "", "isTrue": true, "explain": "" } ],
+    "quiz": [ { "question": "", "options": ["", "", "", ""], "answer": 0, "explain": "" } ],
+    "cloze": [ { "sentence": "Text with ___ as the gap", "answer": "", "hint": "" } ],
+    "sequences": [ { "prompt": "", "items": ["first", "second", "third", "fourth"] } ],
+    "exam": [ { "question": "", "options": ["", "", "", ""], "answer": 0, "explain": "" } ],
+    "math": { "formulas": [ { "name": "", "latex": "", "explain": "" } ],
+      "workedExamples": [ { "title": "", "problem": "", "result": "",
+        "steps": [ { "explain": "", "work": "", "check": { "prompt": "", "kind": "number", "exprs": ["-3"], "vars": [] } } ] } ],
+      "templates": [ { "id": "t1", "title": "", "skill": "", "difficulty": 2, "text": "Löse $ {a:c}x^2 {b:c+}x {c:+} = 0 $.",
+        "params": [ { "name": "r1", "min": -6, "max": 6, "step": 1, "exclude": [0] } ],
+        "derived": [ { "name": "b", "expr": "-a*(r1+r2)" } ], "constraints": ["r1 < r2"],
+        "answers": [ { "label": "x", "kind": "set", "exprs": ["r1", "r2"], "vars": [], "display": "" } ],
+        "hint": "", "steps": [""] } ] }
+  } ] } ]
+}
+
+MATH / CALCULATION (fill "math" only if the scope involves formulas, calculations or procedures — maths, physics, chemistry calculations, statistics, finance; otherwise return empty arrays for formulas, workedExamples and templates, and exercise.kind "none" everywhere):
+- PRECISION COMES FIRST. Before you write any worked example, exercise, answer key or numeric example, solve it completely yourself and verify the result a second way (substitute back, estimate, or recompute differently). Every number in a step must follow exactly from the step before. Use exact values (fractions, roots, π) unless the task asks for decimals; when you round, say to how many places. Worked examples taken from the material keep its numbers — check them too, and if the material has an error, correct it and say so in that step's explain. (The app double-checks every calculation afterwards; anything wrong is replaced or removed.)
+- Write ALL mathematics in every text field as LaTeX inside $…$ (inline) or $$…$$ (display), e.g. "$f'(x) = 3x^2$". JSON-escape backslashes.
+- The learner must be able to SOLVE exercises, not only recognise facts. Teach the method explicitly: when to use it, the steps, typical mistakes.
+- math.formulas: every key formula/rule of the block. latex WITHOUT $; explain = when to use it, in one sentence.
+- math.workedExamples: 3–5 fully solved exercises, starting with a very easy one and building up step by step to Matura level. problem = the task (LaTeX in $…$). steps (3–8): explain = what is done and why (one sentence); work = the calculation as LaTeX WITHOUT $; check = for each important step a question that makes the learner do that step: kind "number" | "set" (several solutions) | "expression" (a formula in a variable), exprs = the exact correct answer in plain calculator syntax (e.g. "-3", "sqrt(2)/2", "6*x-4"), vars = ["x"] for expressions; use kind "none" (exprs []) for steps without a check. result = the final answer.
+- math.templates: 4–8 exercise templates that together drill EVERY procedure of the block, difficulty 1 (basic) to 3 (Matura exam level) — include at least one easy entry-level template (difficulty 1) per procedure. Every template's steps must be a complete worked solution (the app also shows them as worked examples with fresh numbers). The app fills in random numbers, so one template = unlimited fresh exercises:
+  - text: the task with placeholders, LaTeX in $…$. Placeholders: {p} value · {p:+} signed ("+ 3"/"- 3") · {p:c} coefficient (1 → "", -1 → "-") · {p:c+} signed coefficient ("+ ", "- 3") · {p:frac} as fraction · {=expr} computed from parameters. Example: "Löse $ {a:c}x^2 {b:c+}x {c:+} = 0 $."
+  - params: integer ranges (step 1, or 0.5/0.1 when decimals make sense), exclude unwanted values (often 0). Keep numbers exam-like and small.
+  - derived: values computed in order from params with plain expressions. Design for NICE results: pick the solutions first as params, then derive the coefficients (e.g. params r1, r2, a; derived b = -a*(r1+r2), c = a*r1*r2).
+  - constraints: conditions like "r1 < r2", "a != 0", "isint(x)" — exercises are re-drawn until all hold.
+  - answers: label (e.g. "x", "f'(x)", "A"), kind number | set | expression, exprs in terms of params (for expression: in the variable(s) in vars, e.g. "3*a*x^2+2*b*x"), display = the correct answer as LaTeX with placeholders (needed for expression answers).
+  - hint: the first step to take. steps: the complete worked solution with placeholders, LaTeX in $…$.
+  - Allowed in expressions: + - * / ^ ( ), sqrt, abs, ln, log (base 10) or log(x, b), exp, sin, cos, tan (radians), asin, acos, atan, root(x, n), round(x, d), floor, ceil, min, max, gcd, isint, pi, e. Use "." for decimals. Every name you use must be a param or derived value.
+- story: for calculation topics, at least half of the scene challenges are real exercises: set challenge.exercise = { kind, exprs, vars } with the exact answer, options [] and answer -1. The scene's narration first shows the method on a similar example. Other challenges: exercise.kind "none", exprs [], vars [].
+
+
+Per block: an intro (hook, why it matters, 2–4 goals); 3–6 concrete examples, from the material wherever possible; story with 4–7 scenes where I am the main character, every fact appears in the plot and every scene shows a concrete example, each scene ending in a multiple-choice decision that tests what it just taught; 5–10 terms; 8–12 true/false facts (about half false, plausible); 6–8 quiz questions; 5–8 cloze sentences (exactly one "___"); 0–2 sequences in correct order; 8–10 harder exam questions. "answer" is the 0-based index of the correct option. Vary where the correct answer sits. In each block, "sources" lists every source it draws on: "source" is the 1-based number of the source in topic.sources.
