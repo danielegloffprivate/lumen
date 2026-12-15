@@ -1,0 +1,74 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Extrait, œuvre et mouvement littéraire","emoji":"📚","summary":"Situer un extrait dans l'œuvre entière et dans un mouvement littéraire pendant l'oral.","sources":[
+{"kind":"url","name":"Mouvement littéraire — Wikipédia","url":"https://fr.wikipedia.org/wiki/Mouvement_littéraire"},
+{"kind":"url","name":"Réussir l'explication linéaire de texte à l'oral — Kartable","url":"https://kartable.fr/ressources/francais/methodologie/reussir-lexplication-lineaire-de-texte-a-loral/64358"},
+{"kind":"url","name":"Liste des mouvements littéraires — Wikipédia","url":"https://fr.wikipedia.org/wiki/Liste_des_mouvements_littéraires"}]},
+"groups":[{"title":"Relier l'extrait au tout","blocks":[{
+"title":"De l'extrait à l'œuvre et au mouvement","emoji":"🧭","lernziele":["zweitsprache-27"],
+"sources":[{"source":1,"location":"Définition, Caractéristiques, Manifestes, Succession"},{"source":2,"location":"Introduction, Conclusion"},{"source":3,"location":"Liste par siècle"}],
+"overview":[
+"À l'oral, tu reçois un **extrait** d'une vingtaine de lignes. Le jury veut voir que tu connais aussi l'œuvre, l'auteur, le siècle et le genre. Un extrait seul est comme une pièce de puzzle. Ta tâche : montrer où elle se place dans l'image entière.",
+"L'introduction se fait en quatre temps. D'abord, tu présentes l'auteur et l'œuvre dans leur **contexte historique**. Ensuite, tu indiques la **situation de l'extrait** dans l'œuvre et tu le résumes vite. Puis tu annonces les mouvements du texte. Enfin, tu poses une problématique.",
+"Un **mouvement littéraire** réunit des auteurs et des œuvres qui partagent des traits communs. Il a parfois un manifeste et peut alors s'appeler une « école ». Un **courant** n'a pas d'école organisée, mais garde une unité esthétique et idéologique.",
+"Les mouvements se suivent dans l'histoire. Chacun se définit souvent **en rupture** avec le précédent. Exemple : le romantisme s'oppose au classicisme du XVIIe siècle. Un mouvement dépend aussi de son contexte historique, social, philosophique et culturel.",
+"En conclusion, tu réponds à la problématique. Puis tu fais une **ouverture** vers un autre texte lié à l'extrait. C'est un deuxième moment pour relier ton passage à un ensemble plus large."],
+"intro":{"hook":"Imagine qu'on te montre une seule scène d'un film. Pour l'expliquer, tu dois dire de quel film elle vient, à quel moment elle arrive et de quel genre de cinéma il s'agit.","why":"À l'oral, le jury évalue aussi ta connaissance de l'œuvre, de l'auteur, du siècle et du genre. Relier l'extrait au tout prouve que tu comprends vraiment le texte.","goals":["Tu peux situer un extrait dans l'œuvre dont il vient.","Tu peux définir un mouvement littéraire et le distinguer d'un courant.","Tu peux placer les grands mouvements dans le bon siècle."]},
+"keyPoints":[
+"L'introduction suit quatre temps : œuvre et contexte, situation de l'extrait, mouvements du texte, problématique.",
+"Situer l'extrait, c'est dire où il se trouve dans l'œuvre et le résumer rapidement.",
+"Un mouvement littéraire regroupe des auteurs aux traits communs, parfois autour d'un manifeste.",
+"Un courant a une unité esthétique et idéologique, mais pas d'école structurée.",
+"Chaque mouvement se définit souvent en rupture avec le précédent, comme le romantisme face au classicisme.",
+"La conclusion répond à la problématique, puis ouvre sur un autre texte lié à l'extrait."],
+"examples":[
+{"concept":"Mouvement en rupture","example":"Le romantisme s'oppose au classicisme, apparu au XVIIe siècle. Si ton extrait est romantique, tu peux dire contre quoi il réagit."},
+{"concept":"Manifeste","example":"Le « Manifeste du symbolisme » de Jean Moréas paraît le 18 septembre 1886 dans le supplément littéraire du Figaro."},
+{"concept":"Groupe d'écrivains","example":"Le cercle de Médan se réunit autour d'Émile Zola. Ses membres parlent d'art et se lisent leurs récits entre eux."},
+{"concept":"Mouvement et siècle","example":"L'humanisme appartient au XVIe siècle, le classicisme au XVIIe, les Lumières au XVIIIe, le romantisme et le symbolisme au XIXe."}],
+"story":{"title":"Vingt minutes devant le jury","setting":"Tu passes l'oral de français. L'examinateur te tend un extrait que tu as étudié pendant l'année.","ending":"Tu as relié ton extrait à l'œuvre, au siècle et au mouvement. Le jury voit que tu comprends l'ensemble, pas seulement vingt lignes.",
+"scenes":[
+{"heading":"Le premier mot","narration":["Tu as l'extrait sous les yeux. Tu dois commencer ton introduction. Plusieurs idées se bousculent."],"challenge":{"prompt":"Par quoi commences-tu ton introduction ?","options":["Par les figures de style du premier vers","Par l'auteur et l'œuvre dans leur contexte historique","Par l'ouverture vers un autre texte"],"answer":1,"explain":"Le premier temps de l'introduction replace l'auteur et l'œuvre dans leur contexte historique."}},
+{"heading":"La pièce du puzzle","narration":["Tu as présenté l'auteur et l'œuvre. Maintenant, il faut parler du passage lui-même."],"challenge":{"prompt":"Que fais-tu à cette étape ?","options":["Tu indiques où se trouve l'extrait dans l'œuvre et tu le résumes vite","Tu racontes toute la vie de l'auteur","Tu donnes tout de suite ta conclusion"],"answer":0,"explain":"Le deuxième temps présente l'extrait : sa situation dans l'œuvre et un résumé rapide."}},
+{"heading":"Le bon mot","narration":["Ton auteur fait partie d'un groupe qui a publié un manifeste. Tu veux nommer ce groupe correctement."],"challenge":{"prompt":"Quel mot convient pour un mouvement organisé avec un manifeste ?","options":["Un courant","Un genre","Une école"],"answer":2,"explain":"Un mouvement avec un manifeste peut être qualifié d'« école ». Un courant, lui, n'a pas d'école structurée."}},
+{"heading":"Contre qui ?","narration":["Ton extrait vient d'une œuvre romantique. Tu veux montrer ce que ce mouvement refuse."],"challenge":{"prompt":"À quel mouvement le romantisme s'oppose-t-il selon ta source ?","options":["Au symbolisme","Au classicisme","Au surréalisme"],"answer":1,"explain":"Le romantisme s'oppose au classicisme, apparu au XVIIe siècle."}},
+{"heading":"La dernière minute","narration":["Tu as répondu à ta problématique. Il te reste une minute pour conclure."],"challenge":{"prompt":"Comment termines-tu ?","options":["Tu relis l'extrait à voix haute","Tu annonces les mouvements du texte","Tu ouvres sur un autre texte lié à l'extrait"],"answer":2,"explain":"La conclusion répond à la problématique, puis ouvre sur un autre texte en lien avec l'extrait."}}]},
+"terms":[
+{"term":"Mouvement littéraire","definition":"Ensemble d'auteurs et d'œuvres qui partagent des caractéristiques communes."},
+{"term":"École","definition":"Mouvement organisé, souvent avec une doctrine commune et parfois un manifeste."},
+{"term":"Courant littéraire","definition":"Groupe sans école structurée, mais avec une unité esthétique et idéologique."},
+{"term":"Manifeste","definition":"Texte qui présente le programme d'un mouvement, comme celui du symbolisme en 1886."},
+{"term":"Situation de l'extrait","definition":"La place du passage dans l'œuvre, présentée avec un résumé rapide."},
+{"term":"Problématique","definition":"Question ou projet de lecture qui guide toute l'explication."},
+{"term":"Ouverture","definition":"Fin de la conclusion qui relie l'extrait à un autre texte."}],
+"facts":[
+{"statement":"Le jury évalue aussi la connaissance de l'œuvre, de l'auteur, du siècle et du genre.","isTrue":true,"explain":"La compréhension du passage seul ne suffit pas."},
+{"statement":"Un courant littéraire a toujours une école structurée et un manifeste.","isTrue":false,"explain":"Un courant se distingue justement par l'absence d'école structurée."},
+{"statement":"Le romantisme se définit en partie contre le classicisme.","isTrue":true,"explain":"La source donne cet exemple de rupture entre mouvements."},
+{"statement":"Le Manifeste du symbolisme de Jean Moréas paraît en 1886 dans le Figaro.","isTrue":true,"explain":"Il paraît le 18 septembre 1886 dans le supplément littéraire du Figaro."},
+{"statement":"Le cercle de Médan s'est réuni autour de Victor Hugo.","isTrue":false,"explain":"Le cercle de Médan se réunissait autour d'Émile Zola."},
+{"statement":"Les Lumières sont un mouvement du XVIIe siècle.","isTrue":false,"explain":"Les Lumières appartiennent au XVIIIe siècle."},
+{"statement":"Le mot « classicisme » existait déjà au XVIIe siècle.","isTrue":false,"explain":"Le nom n'apparaît qu'en 1820, bien après le courant lui-même."},
+{"statement":"La Défense et illustration de la langue française de Du Bellay date de 1549.","isTrue":true,"explain":"Elle pourrait être l'un des premiers manifestes."}],
+"quiz":[
+{"question":"Combien de temps compte l'introduction de l'explication linéaire ?","options":["Deux","Trois","Quatre","Six"],"answer":2,"explain":"Œuvre et contexte, situation de l'extrait, mouvements du texte, problématique."},
+{"question":"Que signifie « situer l'extrait » ?","options":["Donner le nombre de lignes","Dire où il se trouve dans l'œuvre et le résumer","Citer toutes les figures de style","Raconter la fin du livre en détail"],"answer":1,"explain":"Situer, c'est indiquer la place du passage dans l'œuvre et le résumer vite."},
+{"question":"Qu'est-ce qui distingue un courant d'un mouvement organisé en école ?","options":["Le courant n'a pas d'école structurée","Le courant n'a aucune unité","Le courant est toujours plus ancien","Le courant n'existe qu'en poésie"],"answer":0,"explain":"Le courant garde une unité esthétique et idéologique, sans école structurée."},
+{"question":"À quel siècle appartient l'humanisme ?","options":["XVIIIe siècle","XIXe siècle","XVIIe siècle","XVIe siècle"],"answer":3,"explain":"L'humanisme apparaît au XVIe siècle, à la Renaissance."},
+{"question":"Quel texte est souvent vu comme le premier manifeste, à cause de son titre ?","options":["La Défense et illustration de la langue française","Le Manifeste du symbolisme de Moréas","Le Serment des Horaces","Un récit du cercle de Médan"],"answer":1,"explain":"Le « Manifeste du symbolisme » (1886) est souvent considéré comme le premier en raison de son titre."},
+{"question":"Que fais-tu après avoir répondu à la problématique en conclusion ?","options":["Tu fais une ouverture vers un autre texte","Tu relis le texte","Tu poses une nouvelle problématique","Tu présentes l'auteur"],"answer":0,"explain":"La conclusion se termine par une ouverture vers un autre texte lié à l'extrait."}],
+"cloze":[
+{"sentence":"Un mouvement littéraire avec un manifeste peut être appelé une ___.","answer":"école","hint":"Comme un lieu où l'on apprend"},
+{"sentence":"Le romantisme s'oppose au ___ du XVIIe siècle.","answer":"classicisme","hint":"Mouvement du XVIIe siècle"},
+{"sentence":"Le Manifeste du symbolisme a été publié en ___.","answer":"1886","hint":"Fin du XIXe siècle"},
+{"sentence":"Le cercle de Médan se réunissait autour d'Émile ___.","answer":"Zola","hint":"Nom de famille en quatre lettres"},
+{"sentence":"La conclusion se termine par une ___ vers un autre texte.","answer":"ouverture","hint":"Le contraire de fermeture"}],
+"sequences":[
+{"prompt":"Remets les quatre temps de l'introduction dans l'ordre.","items":["Présenter l'auteur et l'œuvre dans leur contexte","Situer l'extrait dans l'œuvre et le résumer","Annoncer les mouvements du texte","Formuler la problématique"]}],
+"exam":[
+{"question":"Ton extrait vient du milieu d'un roman. Quelle phrase situe le mieux le passage ?","options":["« Ce texte contient beaucoup d'adjectifs. »","« L'auteur est très connu. »","« Ce passage se trouve au milieu du roman, juste après une scène clé, et montre la réaction du héros. »","« Je vais lire le texte. »"],"answer":2,"explain":"Situer l'extrait, c'est donner sa place dans l'œuvre et résumer vite ce qui s'y passe."},
+{"question":"Ton extrait est romantique. Comment le relier au mouvement de façon utile ?","options":["Dire seulement « c'est du romantisme »","Montrer ce que le texte partage avec le mouvement et ce qu'il refuse du classicisme","Réciter une liste de tous les mouvements","Ne pas parler du mouvement"],"answer":1,"explain":"Un mouvement se définit par des traits communs et souvent par une rupture avec le précédent. Le relier, c'est le montrer dans le texte."},
+{"question":"Un camarade dit : « Le symbolisme est un mouvement du XVIIe siècle. » Que corriges-tu ?","options":["Rien, c'est exact","Il est du XVIe siècle","Il est du XXe siècle uniquement","Il est du XIXe siècle, avec un manifeste en 1886"],"answer":3,"explain":"Le symbolisme est un mouvement du XIXe siècle. Le manifeste de Moréas date de 1886."},
+{"question":"Pourquoi le contexte historique compte-t-il pour relier un extrait à son mouvement ?","options":["Les mouvements sont liés à leur contexte historique, social, philosophique et culturel","Le contexte remplace l'analyse du texte","Les mouvements n'ont aucun lien avec leur époque","Le jury ne pose jamais de questions sur le siècle"],"answer":0,"explain":"La source souligne le lien entre mouvements et contexte de leur époque."},
+{"question":"Ton auteur a fréquenté un groupe d'écrivains qui se lisaient leurs récits et partageaient une même doctrine. Comment le présentes-tu ?","options":["Comme un auteur isolé sans influence","Comme un genre littéraire","Comme membre d'une école, avec une vision et une poétique communes","Comme une ouverture"],"answer":2,"explain":"Un mouvement s'organise souvent en école, avec une doctrine et une poétique communes, comme le cercle de Médan autour de Zola."},
+{"question":"Ton extrait date du XVIIIe siècle. Quel mouvement de ce siècle cites-tu d'abord comme piste ?","options":["Le surréalisme","Les Lumières","Le symbolisme","La Pléiade"],"answer":1,"explain":"Les Lumières sont le mouvement du XVIIIe siècle parmi ces choix. Les autres appartiennent au XVIe, XIXe ou XXe siècle."}]
+}]}]}

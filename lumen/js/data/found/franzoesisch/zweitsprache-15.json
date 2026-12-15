@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Bien prononcer le français : liaisons, voyelles nasales, lettres muettes","emoji":"🗣️","summary":"Les règles de base pour parler français de façon correcte et fluide : quand faire la liaison, comment sonnent les voyelles nasales et quelles lettres finales restent muettes.","sources":[{"kind":"url","name":"Liaison en français — Wikipédia","url":"https://fr.wikipedia.org/wiki/Liaison_en_français"},{"kind":"url","name":"Prononciation du français — Wikipédia","url":"https://fr.wikipedia.org/wiki/Prononciation_du_français"}]},
+"groups":[{"title":"Prononciation et fluidité","blocks":[{
+"title":"Liaisons, nasales et lettres muettes","emoji":"🗣️","lernziele":["zweitsprache-15"],
+"sources":[{"source":1,"location":"Catégories : liaison obligatoire, facultative, interdite"},{"source":2,"location":"Voyelles nasales, schwa, consonnes finales"}],
+"overview":[
+"En français, beaucoup de lettres finales ne se prononcent pas. En général, les consonnes finales **c, d, g, p, r, s, t, x, z** restent muettes. Sauf en cas de liaison.",
+"La **liaison** fait réapparaître une consonne muette. Il faut deux conditions : le premier mot finit par une consonne muette, le deuxième commence par une voyelle. « Les enfants » se dit donc [le zɑ̃fɑ̃].",
+"Il y a trois sortes de liaisons. Les liaisons **obligatoires** : les oublier est une faute. Les liaisons **interdites** : les faire est une faute. Les liaisons **facultatives** : elles rendent la langue plus soignée.",
+"La consonne de liaison peut changer de son. Le **s** et le **x** deviennent [z]. Le **d** devient [t] : « grand homme » se dit [gʁɑ̃t‿ɔm].",
+"Le français standard a **quatre voyelles nasales** : /ɛ̃/ (brin), /œ̃/ (brun), /ɑ̃/ (faisan), /ɔ̃/ (maison). Elles s'écrivent avec une voyelle suivie de n ou m."
+],
+"intro":{"hook":"Tu dis « les haricots » avec un [z] ? Un Français l'entend tout de suite.","why":"Une bonne prononciation rend ton français plus fluide et plus facile à comprendre. À l'oral de la Matura, c'est noté.","goals":["Tu sais distinguer liaisons obligatoires, interdites et facultatives.","Tu sais quel son prend la consonne de liaison.","Tu reconnais les quatre voyelles nasales et les consonnes finales muettes."]},
+"keyPoints":[
+"Les consonnes finales c, d, g, p, r, s, t, x, z sont en général muettes, sauf en liaison.",
+"Liaison obligatoire : déterminant + nom (« un enfant »), pronom + verbe (« nous avons »), préposition d'une syllabe + complément (« sous un abri »).",
+"Liaison interdite : après « et », et devant un h aspiré (« les | haricots »).",
+"Liaison facultative : après « être » (« ils sont incroyables »), après un adverbe (« très aimable »).",
+"En liaison, s et x se prononcent [z], d se prononce [t].",
+"Quatre voyelles nasales : /ɛ̃/ (in, ain), /œ̃/ (un), /ɑ̃/ (an, am), /ɔ̃/ (on, om)."
+],
+"examples":[
+{"concept":"Liaison obligatoire","example":"« vingt euros », « allons-y », « c'est-à-dire », « petit à petit » : on fait toujours la liaison."},
+{"concept":"Liaison interdite","example":"« les | haricots » (h aspiré) et « toi et | elle » : pas de liaison."},
+{"concept":"Changement de son","example":"« les euros » → [lez‿øʁo] ; « grand homme » → [gʁɑ̃t‿ɔm]."},
+{"concept":"Voyelles nasales","example":"« brin » /ɛ̃/, « brun » /œ̃/, « attention » /ɑ̃/ et /ɔ̃/, « maison » /ɔ̃/."}
+],
+"story":{"title":"L'oral de la Matura","setting":"Tu passes ton oral de français. L'examinatrice écoute ta prononciation.","ending":"Tu as fait les bonnes liaisons et évité les pièges. L'examinatrice note : « prononciation claire et fluide ».",
+"scenes":[
+{"heading":"Le début","narration":["Tu commences : « Les enfants de mon village… ». Tu hésites entre deux prononciations."],"challenge":{"prompt":"Comment dis-tu « les enfants » ?","options":["[le ɑ̃fɑ̃], sans liaison","[le zɑ̃fɑ̃], avec un [z]","[le sɑ̃fɑ̃], avec un [s]"],"answer":1,"explain":"Déterminant + nom : liaison obligatoire. Le s se prononce [z]."}},
+{"heading":"Le marché","narration":["Tu racontes : ta grand-mère achète des haricots au marché. Le h de « haricots » est un h aspiré."],"challenge":{"prompt":"Que fais-tu entre « les » et « haricots » ?","options":["Pas de liaison","Liaison en [z]","Liaison en [t]"],"answer":0,"explain":"Devant un h aspiré, la liaison est interdite dans la langue normée."}},
+{"heading":"Le portrait","narration":["Tu décris ton oncle : « C'est un grand homme ». Le d de « grand » est muet d'habitude."],"challenge":{"prompt":"Quel son entends-tu entre « grand » et « homme » ?","options":["[d]","Aucun son","[t]"],"answer":2,"explain":"En liaison, le d se prononce [t] : [gʁɑ̃t‿ɔm]."}},
+{"heading":"Les amis","narration":["Tu parles de deux amis : « Paul et Anne ». Tu veux être fluide, mais correct."],"challenge":{"prompt":"Fais-tu une liaison après « et » ?","options":["Oui, en [t]","Non, jamais","Oui, en [z]"],"answer":1,"explain":"Le t de « et » ne se prononce jamais : liaison interdite."}},
+{"heading":"La conclusion","narration":["Tu conclus : « Mes amis sont très aimables ». Tu veux un style soigné."],"challenge":{"prompt":"La liaison entre « très » et « aimables » est…","options":["obligatoire","interdite","facultative, mais soignée"],"answer":2,"explain":"Après un adverbe, la liaison est facultative. Elle marque un registre soigné."}}
+]},
+"terms":[
+{"term":"liaison","definition":"Consonne muette qui se prononce devant un mot commençant par une voyelle."},
+{"term":"liaison obligatoire","definition":"Liaison qu'on doit toujours faire ; l'oublier est une faute (« un enfant »)."},
+{"term":"liaison interdite","definition":"Liaison qu'on ne doit jamais faire (après « et », devant un h aspiré)."},
+{"term":"liaison facultative","definition":"Liaison possible, typique de la langue soignée (« ils sont incroyables »)."},
+{"term":"h aspiré","definition":"h muet à l'oral mais qui bloque la liaison (« les | haricots »)."},
+{"term":"voyelle nasale","definition":"Voyelle où l'air passe aussi par le nez : /ɛ̃/, /œ̃/, /ɑ̃/, /ɔ̃/."},
+{"term":"schwa","definition":"Le « e muet » /ə/, souvent élidé en fin de mot devant une voyelle."}
+],
+"facts":[
+{"statement":"Dans « les euros », le s de liaison se prononce [z].","isTrue":true,"explain":"S et x deviennent [z] en liaison."},
+{"statement":"Après « et », on fait la liaison en [t].","isTrue":false,"explain":"Le t de « et » ne se prononce jamais."},
+{"statement":"« Nous avons » demande une liaison obligatoire.","isTrue":true,"explain":"Pronom sujet + verbe : liaison obligatoire."},
+{"statement":"Devant un h aspiré, la liaison est obligatoire.","isTrue":false,"explain":"C'est l'inverse : la liaison est interdite."},
+{"statement":"Le français standard a quatre voyelles nasales.","isTrue":true,"explain":"/ɛ̃/, /œ̃/, /ɑ̃/ et /ɔ̃/."},
+{"statement":"Dans « grand homme », le d de liaison se prononce [d].","isTrue":false,"explain":"Il se prononce [t] : [gʁɑ̃t‿ɔm]."},
+{"statement":"En général, le s final d'un mot ne se prononce pas, sauf en liaison.","isTrue":true,"explain":"C'est la règle pour c, d, g, p, r, s, t, x, z finaux."},
+{"statement":"La liaison facultative est surtout typique du français familier.","isTrue":false,"explain":"Elle relève surtout de la langue soignée ; à l'oral familier on l'omet souvent."}
+],
+"quiz":[
+{"question":"Quelle liaison est obligatoire ?","options":["toi et elle","un enfant","les haricots","très aimable"],"answer":1,"explain":"Déterminant + nom : liaison obligatoire."},
+{"question":"Comment se prononce le x de liaison dans « mieux être » ?","options":["[s]","[ks]","[t]","[z]"],"answer":3,"explain":"S et x deviennent [z] en liaison."},
+{"question":"Quelle liaison est interdite ?","options":["les haricots","sous un abri","allons-y","vingt euros"],"answer":0,"explain":"« Haricot » commence par un h aspiré."},
+{"question":"Quelle liaison est facultative ?","options":["nous avons","c'est-à-dire","elle est allée","un enfant"],"answer":2,"explain":"Auxiliaire + participe passé : liaison facultative."},
+{"question":"Quel mot contient la voyelle nasale /œ̃/ ?","options":["brin","brun","maison","faisan"],"answer":1,"explain":"/œ̃/ s'écrit un ou um, comme dans « brun »."},
+{"question":"Quelle graphie donne la voyelle /ɔ̃/ ?","options":["on","an","in","un"],"answer":0,"explain":"/ɔ̃/ s'écrit on ou om, comme dans « maison »."}
+],
+"cloze":[
+{"sentence":"En liaison, le d de « grand » se prononce ___.","answer":"[t]","hint":"Une consonne sourde."},
+{"sentence":"Après le mot « ___ », la liaison est toujours interdite.","answer":"et","hint":"Une conjonction très courte."},
+{"sentence":"Devant un h ___, on ne fait pas de liaison.","answer":"aspiré","hint":"Comme dans « haricot »."},
+{"sentence":"Le français standard compte ___ voyelles nasales.","answer":"quatre","hint":"Entre trois et cinq."},
+{"sentence":"Dans « les enfants », le s de liaison se prononce ___.","answer":"[z]","hint":"Une consonne sonore."}
+],
+"sequences":[],
+"exam":[
+{"question":"Dans « Nous avons des haricots et un oignon », quelle liaison est obligatoire ?","options":["des | haricots","et | un","nous‿avons","aucune"],"answer":2,"explain":"Pronom sujet + verbe : liaison obligatoire. « Des haricots » (h aspiré) et « et un » sont interdites."},
+{"question":"Un élève dit « Paul et‿Anne » avec un [t]. Que lui dis-tu ?","options":["C'est correct en langue soignée.","C'est une faute : le t de « et » ne se prononce jamais.","C'est obligatoire devant un prénom.","Il faut dire [z] à la place."],"answer":1,"explain":"Après « et », la liaison est interdite."},
+{"question":"Tu veux parler de façon soignée. Quelle phrase contient une liaison facultative que tu peux faire ?","options":["Les haricots sont bons.","Toi et elle venez.","Il est très aimable.","Un enfant joue."],"answer":2,"explain":"« Très‿aimable » : adverbe + adjectif, liaison facultative. « Un‿enfant » est obligatoire."},
+{"question":"Pourquoi « allons-y » se prononce-t-il avec un [z] ?","options":["Parce que « y » commence par une consonne.","Parce que c'est une liaison facultative.","Parce que le s final se prononce toujours.","Parce que verbe + « y » demande une liaison obligatoire."],"answer":3,"explain":"Les liaisons avec « en » et « y » et leur verbe sont obligatoires ; le s devient [z]."},
+{"question":"Quel groupe de mots contient deux voyelles nasales différentes ?","options":["attention","maison","brin","brun"],"answer":0,"explain":"« Attention » /a.tɑ̃.sjɔ̃/ contient /ɑ̃/ et /ɔ̃/."},
+{"question":"Dans quelle paire la consonne finale reste muette ?","options":["les‿euros","grand‿homme","les | haricots","vingt‿euros"],"answer":2,"explain":"Devant le h aspiré de « haricots », la liaison est interdite : le s reste muet."}
+]
+}]}]}

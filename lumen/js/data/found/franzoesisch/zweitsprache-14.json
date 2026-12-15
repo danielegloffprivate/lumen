@@ -1,0 +1,97 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Converser spontanément en français","emoji":"🗣️","summary":"Les stratégies d'interaction orale du CECR pour suivre une vraie conversation avec des francophones : prendre la parole, montrer qu'on suit, faire clarifier, compenser un mot manquant.","sources":[
+ {"kind":"url","name":"Kucharczyk (2011) : Franchir l'infranchissable – stratégies d'interaction orale en classe de FLE, Studia Romanica Posnaniensia","url":"https://pressto.amu.edu.pl/index.php/srp/article/download/3124/3104/5884"},
+ {"kind":"url","name":"Cadre européen commun de référence pour les langues – Wikipédia","url":"https://fr.wikipedia.org/wiki/Cadre_européen_commun_de_référence_pour_les_langues"}
+]},
+"groups":[{"title":"L'interaction orale spontanée","blocks":[{
+"title":"Tenir une conversation avec des francophones","emoji":"💬","lernziele":["zweitsprache-14"],
+"sources":[{"source":1,"location":"3. L'interaction orale ; 4. Enseigner les stratégies ; 5. Stratégies sur le marché didactique ; 6. Étude de cas"},{"source":2,"location":"Niveaux communs de référence"}],
+"overview":[
+ "Le **CECR** date de 2001 et vient du Conseil de l'Europe. Il distingue quatre activités : réception, production, **interaction** et médiation. L'interaction y devient une compétence à part entière.",
+ "Dans une interaction, au moins deux personnes échangent. On parle et on écoute **en alternance**. Parfois les deux se chevauchent. Pendant que l'autre parle, on anticipe déjà sa réponse.",
+ "Au niveau **B2**, on communique avec assez de spontanéité et d'aisance pour une interaction normale avec un locuteur natif. Au niveau C1, on parle spontanément sans trop chercher ses mots.",
+ "Le CECR décrit quatre groupes de stratégies d'interaction : **planification, exécution, évaluation, remédiation**. Quand un mot manque, on utilise des stratégies de compensation, par exemple la **paraphrase**.",
+ "Les **phatèmes** sont de petits mots comme « oui », « enfin », « je ne sais pas ». Ils donnent un instant pour réfléchir. Ils montrent aussi qu'on suit et ils aident à garder la parole."
+],
+"intro":{
+ "hook":"Tu es à Lausanne. Ton interlocuteur parle vite. Un mot t'échappe. Tu te tais… ou tu as une stratégie ?",
+ "why":"Une conversation se passe en temps réel. Sans stratégies, tu bloques. Avec elles, tu restes dans l'échange même si ton vocabulaire a des trous.",
+ "goals":["Tu peux nommer les quatre groupes de stratégies d'interaction du CECR.","Tu peux montrer que tu suis et demander une clarification en français.","Tu peux contourner un mot manquant au lieu d'abandonner ton idée."]
+},
+"keyPoints":[
+ "L'interaction alterne production et réception, en temps réel.",
+ "B2 : interaction normale avec un locuteur natif grâce à la spontanéité et à l'aisance.",
+ "Quatre groupes de stratégies : planification, exécution, évaluation, remédiation.",
+ "Faire clarifier et clarifier : on demande une explication quand on ne comprend pas.",
+ "Stratégies de réalisation (paraphrase, généralisation, gestes) plutôt que d'évitement.",
+ "Phatèmes et petites réactions (« Ah bon ? », « En effet ») montrent qu'on suit."
+],
+"examples":[
+ {"concept":"Montrer qu'on suit","example":"Ton amie raconte son week-end. Tu hoches la tête et tu dis : « Ah bon ? Vraiment ? »"},
+ {"concept":"Approuver","example":"Quelqu'un dit que le train est cher. Tu réponds : « En effet, c'est vrai. »"},
+ {"concept":"Paraphrase (stratégie de réalisation)","example":"Tu as oublié « tire-bouchon ». Tu dis : « le truc pour ouvrir une bouteille de vin »."},
+ {"concept":"Phatème pour gagner du temps","example":"On te pose une question difficile. Tu commences par : « Oui, enfin… je ne sais pas, je pense que… »"}
+],
+"story":{
+ "title":"Un soir chez la famille Dubois",
+ "setting":"Tu passes une semaine d'échange à Genève. Au souper, toute la famille parle français, vite et en même temps.",
+ "ending":"À la fin du repas, Madame Dubois te dit que tu parles avec beaucoup d'aisance. Tu n'as pas tout su dire. Mais tu n'as jamais lâché la conversation.",
+ "scenes":[
+  {"heading":"Le récit du père","narration":["Monsieur Dubois raconte une panne de voiture. Tu ne veux pas l'interrompre. Mais tu veux montrer que tu écoutes."],
+   "challenge":{"prompt":"Que fais-tu ?","options":["Tu restes silencieux et immobile.","Tu hoches la tête et tu dis « Ah bon ? Et alors ? »","Tu changes de sujet pour parler de ton école."],"answer":1,"explain":"Un mouvement de tête et une petite réaction comme « Ah bon ? » signalent qu'on suit."}},
+  {"heading":"Un mot inconnu","narration":["La sœur dit qu'elle a raté le « Léman Express ». Tu ne sais pas ce que c'est. Sans ce mot, tu perds le fil."],
+   "challenge":{"prompt":"Quelle stratégie choisis-tu ?","options":["Pardon, c'est quoi, le Léman Express ?","Tu fais semblant d'avoir compris.","Tu passes à l'allemand."],"answer":0,"explain":"C'est la remédiation : faire clarifier. On demande une explication pour pouvoir continuer l'échange."}},
+  {"heading":"Le trou de mémoire","narration":["Tu veux raconter que tu as cassé ton parapluie. Le mot « parapluie » ne vient pas."],
+   "challenge":{"prompt":"Quelle stratégie de réalisation utilises-tu ?","options":["Tu abandonnes ton histoire.","Tu dis seulement « non, rien ».","Tu dis « le truc qu'on ouvre quand il pleut » et tu mimes le geste."],"answer":2,"explain":"Paraphrase et moyens paralinguistiques sont des stratégies de réalisation. Abandonner son idée serait de l'évitement."}},
+  {"heading":"La question piège","narration":["Le fils te demande : « Tu préfères Genève ou Zurich ? » Tu as besoin d'une seconde pour réfléchir."],
+   "challenge":{"prompt":"Comment commences-tu ta réponse ?","options":["Tu attends dix secondes en silence.","« Oui, enfin… je ne sais pas, je dirais que… »","« Next question. »"],"answer":1,"explain":"Les phatèmes donnent un instant de répit et gardent la parole sans silence gênant."}},
+  {"heading":"Ton tour de parler","narration":["La discussion porte sur les voitures en ville. Tout le monde a donné son avis. Personne ne te regarde."],
+   "challenge":{"prompt":"Que fais-tu pour participer ?","options":["Tu prends ton tour : « Moi, je trouve que… »","Tu attends qu'on te pose une question directe.","Tu quittes la table."],"answer":0,"explain":"Prendre son tour est une stratégie d'exécution. Elle fait avancer l'échange."}}
+ ]
+},
+"terms":[
+ {"term":"Interaction","definition":"Échange où au moins deux personnes alternent production et réception, souvent en temps réel."},
+ {"term":"Planification","definition":"Prévoir les schémas possibles de l'échange et repérer ce que l'autre sait ou ne sait pas."},
+ {"term":"Exécution","definition":"Gérer l'échange en cours : prendre son tour, coopérer, demander de l'aide pour formuler."},
+ {"term":"Évaluation","definition":"Contrôler si l'échange suit le schéma prévu et si on atteint son but."},
+ {"term":"Remédiation","definition":"Réparer la communication, par exemple en faisant clarifier ou en clarifiant."},
+ {"term":"Stratégie de réalisation","definition":"Surmonter un obstacle avec ses moyens : paraphrase, généralisation, transfert, création de mots, gestes."},
+ {"term":"Phatème","definition":"Petit mot comme « oui », « enfin » ou « je ne sais pas » qui laisse un instant pour réfléchir."}
+],
+"facts":[
+ {"statement":"Le CECR a été publié en 2001 par le Conseil de l'Europe.","isTrue":true,"explain":"C'est la date et l'éditeur institutionnel du Cadre."},
+ {"statement":"Le CECR traite l'interaction comme une simple partie de la production.","isTrue":false,"explain":"Le CECR en fait une compétence autonome, à côté de la réception et de la production."},
+ {"statement":"Au niveau B2, on peut avoir une interaction normale avec un locuteur natif.","isTrue":true,"explain":"Le descripteur B2 parle de spontanéité et d'aisance rendant possible une interaction normale avec un locuteur natif."},
+ {"statement":"Les stratégies d'évitement sont celles que l'enseignement recommande le plus.","isTrue":false,"explain":"On recommande les stratégies de réalisation, qui gardent le but communicatif."},
+ {"statement":"« Faire clarifier et clarifier » appartient à la remédiation.","isTrue":true,"explain":"La remédiation au niveau linguistique comprend les demandes de clarification."},
+ {"statement":"Dans une interaction orale, production et réception ne se chevauchent jamais.","isTrue":false,"explain":"À l'oral, elles peuvent se chevaucher. L'auditeur prépare déjà sa réponse."},
+ {"statement":"Une mimique ou un mouvement de tête peut suffire à montrer qu'on suit.","isTrue":true,"explain":"On peut réagir sans parler, ou avec de petites expressions comme « Ah oui ? »."},
+ {"statement":"Le CECR distingue seulement deux groupes de stratégies d'interaction.","isTrue":false,"explain":"Il y en a quatre : planification, exécution, évaluation et remédiation."}
+],
+"quiz":[
+ {"question":"Quel niveau du CECR décrit une interaction normale avec un locuteur natif ?","options":["A2","B1","B2","C2"],"answer":2,"explain":"C'est le descripteur B2 : spontanéité et aisance."},
+ {"question":"Quelle expression sert à approuver ?","options":["Ah tiens ?","En effet.","Tu crois ?","Pardon ?"],"answer":1,"explain":"« En effet » approuve. Les autres posent une question ou marquent un doute."},
+ {"question":"Tu ne trouves pas un mot et tu le décris. C'est…","options":["une paraphrase","un évitement","une planification","un faux départ"],"answer":0,"explain":"La paraphrase est une stratégie de réalisation."},
+ {"question":"À quel groupe appartient « prendre son tour » ?","options":["Planification","Évaluation","Remédiation","Exécution"],"answer":3,"explain":"La prise de parole se fait pendant l'exécution de l'échange."},
+ {"question":"À quoi servent les phatèmes ?","options":["À remplacer la grammaire","À gagner un instant pour réfléchir et garder la parole","À terminer la conversation","À corriger l'autre"],"answer":1,"explain":"Ils donnent un répit, montrent qu'on suit et rendent l'échange plus authentique."},
+ {"question":"Quelle est une stratégie d'évitement ?","options":["Mimer un objet","Utiliser un mot plus général","Abandonner ce qu'on voulait dire","Créer un mot"],"answer":2,"explain":"L'évitement modifie ou abandonne le but communicatif."}
+],
+"cloze":[
+ {"sentence":"Au niveau C1, on s'exprime ___ et couramment sans trop chercher ses mots.","answer":"spontanément","hint":"Sans préparation."},
+ {"sentence":"Quand on ne comprend pas, on demande une ___ pour continuer l'échange.","answer":"clarification","hint":"Faire clarifier."},
+ {"sentence":"Décrire un objet dont on a oublié le nom s'appelle une ___.","answer":"paraphrase","hint":"Dire autrement."},
+ {"sentence":"« Oui, enfin, je ne sais pas » sont des exemples de ___.","answer":"phatèmes","hint":"Petits mots de répit."},
+ {"sentence":"Le CECR distingue réception, production, interaction et ___.","answer":"médiation","hint":"Quatrième activité langagière."}
+],
+"sequences":[
+ {"prompt":"Mets les groupes de stratégies d'interaction dans l'ordre où le CECR les présente.","items":["Planification","Exécution","Évaluation","Remédiation"]}
+],
+"exam":[
+ {"question":"Avant un entretien, tu te demandes ce que ton interlocuteur sait déjà du sujet. Quelle stratégie utilises-tu ?","options":["Remédiation","Planification","Évaluation","Évitement"],"answer":1,"explain":"Repérer les lacunes d'information et estimer ce qui est acquis relève de la planification."},
+ {"question":"Après ta question, l'autre parle d'autre chose. Tu remarques que ton but n'est pas atteint. Quelle stratégie est active ?","options":["Évaluation","Planification","Phatème","Généralisation"],"answer":0,"explain":"Contrôler l'effet et le succès de son action, c'est l'évaluation."},
+ {"question":"Tu as oublié « perceuse » et tu dis « un outil ». Quelle stratégie de réalisation est-ce ?","options":["Création de mots","Transfert","Généralisation","Évitement"],"answer":2,"explain":"Remplacer par un mot plus général est une généralisation."},
+ {"question":"Un ami raconte une nouvelle surprenante. Quelle réaction marque un doute ?","options":["C'est possible.","En effet.","C'est vrai.","Tu crois ?"],"answer":3,"explain":"« Tu crois ? » pose une question et marque un doute. Les autres approuvent."},
+ {"question":"Pourquoi l'interaction demande-t-elle plus que recevoir et produire des énoncés ?","options":["Parce qu'on construit un discours commun en temps réel avec l'autre","Parce qu'elle se fait toujours par écrit","Parce qu'elle exclut l'écoute","Parce qu'elle se prépare entièrement à l'avance"],"answer":0,"explain":"Les participants alternent, se chevauchent, anticipent et négocient ensemble le sens."},
+ {"question":"Dans l'étude de Kucharczyk, comment les étudiants utilisaient-ils les phatèmes en français ?","options":["Très souvent et naturellement","Rarement et de façon artificielle","Mieux qu'en polonais","Jamais en jeu de rôle, seulement à l'écrit"],"answer":1,"explain":"Les phatèmes apparaissaient rarement et de manière « scolaire », alors qu'en langue maternelle c'était facile."}
+]
+}]}]}

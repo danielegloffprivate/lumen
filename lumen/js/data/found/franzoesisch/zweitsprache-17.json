@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Comparer langues et cultures","emoji":"🌍","summary":"Repérer ce qui se ressemble et ce qui diffère entre le français, ta langue première et ta propre culture : faux-amis, choc culturel et regard interculturel.","sources":[
+{"kind":"url","name":"Faux-ami — Wikipédia","url":"https://fr.wikipedia.org/wiki/Faux-ami"},
+{"kind":"url","name":"Choc culturel — Wikipédia","url":"https://fr.wikipedia.org/wiki/Choc_culturel"},
+{"kind":"url","name":"Interculturalisme — Wikipédia","url":"https://fr.wikipedia.org/wiki/Interculturalit%C3%A9"}]},
+"groups":[{"title":"Langue cible, langue première et identité","blocks":[{
+"title":"Ressemblances trompeuses et chocs culturels","emoji":"🔍","lernziele":["zweitsprache-17"],
+"sources":[{"source":1,"location":"Définition, types de faux-amis, mots faussement apparentés"},{"source":2,"location":"Définition, phases, choc culturel inversé"},{"source":3,"location":"Interculturalisme et multiculturalisme"}],
+"overview":[
+"Deux langues peuvent avoir des mots presque identiques. Pourtant, leur sens peut être très différent. On appelle ces pièges des **faux-amis**.",
+"Un faux-ami **complet** n'a aucun sens en commun avec son jumeau. Un faux-ami **partiel** partage certains sens, mais pas tous. Il existe aussi des mots qui se ressemblent **par hasard**, sans lien d'origine.",
+"Les différences ne sont pas seulement dans les mots. Quand tu vis dans une culture qui ne t'est pas familière, tu peux ressentir une désorientation : le **choc culturel**. L'anthropologue Kalervo Oberg l'a défini en **1960**.",
+"Le choc peut aussi arriver au retour chez toi : c'est le **choc culturel inversé**. Tu idéalises ton pays et tu crois qu'il n'a pas changé.",
+"Comparer les cultures ne veut pas dire les classer. Dans l'approche **interculturelle**, aucun modèle culturel n'est considéré comme supérieur."],
+"intro":{"hook":"En allemand, « Gift » est du poison. En anglais, « gift » est un cadeau. Un seul mot, deux mondes.","why":"Pour bien parler français, tu dois voir où ta langue première t'aide et où elle te trompe. Et pour comprendre une autre culture, tu dois aussi comprendre ta propre réaction face à elle.","goals":["Tu peux distinguer faux-ami complet, faux-ami partiel et mot faussement apparenté.","Tu peux décrire le choc culturel, ses phases et le choc inversé.","Tu peux comparer deux cultures sans juger l'une supérieure à l'autre."]},
+"keyPoints":[
+"Faux-amis : mots de deux langues qui se ressemblent par la forme mais diffèrent par le sens.",
+"Faux-ami complet : aucun sens commun (anglais actually = « en fait », pas « actuellement »).",
+"Faux-ami partiel : certains sens communs, d'autres non (anglais agenda = agenda, mais aussi ordre du jour).",
+"Un emprunt peut changer de sens dans une langue et devenir un piège pour les apprenants.",
+"Choc culturel : désorientation face à un mode de vie peu familier (Kalervo Oberg, 1960).",
+"Phases : lune de miel, transition (le choc), adaptation, retour ; au retour, un choc inversé est possible."],
+"examples":[
+{"concept":"Faux-ami complet","example":"L'anglais « gratuity » ne veut pas dire « gratuité », mais « pourboire »."},
+{"concept":"Mot faussement apparenté","example":"« Fast » signifie « presque » en allemand, mais « rapide » en anglais. Aucun lien d'origine : c'est un hasard de forme."},
+{"concept":"Faux-ami partiel","example":"L'italien « ricetta » veut dire « recette », mais aussi « ordonnance » chez le médecin."},
+{"concept":"Choc culturel inversé","example":"Après un an à Lyon, tu rentres en Suisse. Tu pensais tout retrouver comme avant. Mais la vie a changé, et tu te sens mal à l'aise."}],
+"story":{"title":"Une année d'échange à Montpellier","setting":"Tu pars en échange dans un lycée en France. Ta langue première est l'allemand, et tu parles aussi anglais.","ending":"Tu rentres avec un œil neuf : tu vois les pièges entre les langues, et tu comprends mieux ta propre culture.","scenes":[
+{"heading":"Le cadeau empoisonné","narration":["Ta famille d'accueil t'offre un cadeau. Tu veux écrire un mot de remerciement.","Tu penses à « gift » en anglais. Mais en allemand, « Gift » est du poison."],"challenge":{"prompt":"Que montre cet exemple ?","options":["Des mots qui se ressemblent par hasard dans deux langues, avec des sens très différents","Un mot français emprunté à l'allemand","Deux mots qui ont exactement le même sens"],"answer":0,"explain":"« Gift » a la même forme en allemand et en anglais, mais signifie « poison » d'un côté et « cadeau » de l'autre."}},
+{"heading":"Le journal du lycée","narration":["Tu participes au journal du lycée. Un ami anglais parle de son « editor ».","Tu traduis par « éditeur ». Ton professeur te corrige."],"challenge":{"prompt":"Quelle est la bonne traduction de l'anglais « editor » ici ?","options":["Éditeur","Rédacteur publicitaire","Directeur de la publication"],"answer":2,"explain":"« Editor » est un faux-ami : il correspond au directeur de la publication, pas à l'éditeur."}},
+{"heading":"La réunion","narration":["Le délégué de classe annonce : « Voici l'agenda de la réunion. »","Il ne parle pas de ton carnet. Il parle de la liste des points à discuter."],"challenge":{"prompt":"Quel type de faux-ami est « agenda » entre l'anglais et le français ?","options":["Un faux-ami complet","Un faux-ami partiel","Un mot transparent sans piège"],"answer":1,"explain":"L'anglais « agenda » peut garder le sens français, mais il signifie aussi programme ou ordre du jour : il partage seulement certains sens."}},
+{"heading":"Le coup de blues","narration":["Les premières semaines, tout te plaît. Le marché, la mer, les cours.","Après deux mois, tout t'énerve. Les horaires, les repas, les blagues que tu ne comprends pas."],"challenge":{"prompt":"Dans quelle phase du choc culturel te trouves-tu maintenant ?","options":["La lune de miel","Le retour","La transition"],"answer":2,"explain":"Après la lune de miel vient la transition : c'est la période qui correspond au choc culturel."}},
+{"heading":"Le retour","narration":["Tu rentres en Suisse. Tu t'attendais à tout retrouver comme avant.","Mais tes amis ont changé, et tu te sens étranger chez toi."],"challenge":{"prompt":"Qu'est-ce qui explique ce malaise ?","options":["Un choc culturel inversé : idéalisation du passé et attentes déçues","Un faux-ami partiel","La lune de miel du retour"],"answer":0,"explain":"Le choc inversé vient du décalage entre tes attentes (rien n'a changé) et la réalité (la vie a évolué)."}}]},
+"terms":[
+{"term":"faux-ami","definition":"Mot d'une langue qui ressemble beaucoup à un mot d'une autre langue par la forme, mais dont le sens diffère."},
+{"term":"faux-ami complet","definition":"Faux-ami dont les sens n'ont aucun point commun avec ceux du mot de l'autre langue (aussi : absolu ou strict)."},
+{"term":"faux-ami partiel","definition":"Faux-ami qui partage certains sens avec le mot de l'autre langue, mais pas tous."},
+{"term":"emprunt","definition":"Mot qu'une langue prend à une autre langue ; son sens peut ensuite évoluer."},
+{"term":"choc culturel","definition":"Désorientation ressentie face à un mode de vie qui n'est pas familier."},
+{"term":"choc culturel inversé","definition":"Choc ressenti en rentrant dans son pays après s'être habitué à une autre culture (aussi : choc de réintégration)."},
+{"term":"interculturalisme","definition":"Approche de la diversité culturelle fondée sur des échanges réciproques, où aucun modèle culturel n'est jugé supérieur."}],
+"facts":[
+{"statement":"L'anglais « actually » signifie « en fait ».","isTrue":true,"explain":"C'est un faux-ami complet : « actuellement » se dit « currently »."},
+{"statement":"En allemand, « Rat » signifie « conseil ».","isTrue":true,"explain":"C'est un mot faussement apparenté au français « rat »."},
+{"statement":"Kalervo Oberg a défini le choc culturel pour la première fois en 1960.","isTrue":true,"explain":"Oberg était un anthropologue canadien."},
+{"statement":"Le choc culturel inversé touche une personne qui rentre dans son pays.","isTrue":true,"explain":"On l'appelle aussi choc de réintégration."},
+{"statement":"Un faux-ami partiel n'a aucun sens en commun avec le mot de l'autre langue.","isTrue":false,"explain":"C'est la définition du faux-ami complet. Le faux-ami partiel partage certains sens."},
+{"statement":"Le néerlandais « openbaar » désigne un bar ouvert.","isTrue":false,"explain":"« Openbaar » signifie « public »."},
+{"statement":"Avec une bonne préparation, on peut éviter complètement le choc culturel.","isTrue":false,"explain":"Il n'existe pas de moyen de le prévenir complètement, car chacun réagit différemment."},
+{"statement":"Dans l'approche interculturelle, la culture majoritaire est considérée comme supérieure.","isTrue":false,"explain":"Au contraire : aucun modèle culturel n'est considéré comme supérieur."}],
+"quiz":[
+{"question":"Comment traduire l'anglais « gratuity » ?","options":["Gratuité","Gratitude","Pourboire","Gratification fiscale"],"answer":2,"explain":"« Gratuity » est un faux-ami complet : il signifie « pourboire »."},
+{"question":"Que signifie « fast » en allemand ?","options":["Presque","Rapide","Jeûne","Fête"],"answer":0,"explain":"En allemand « fast » veut dire « presque » ; en anglais, « rapide »."},
+{"question":"Quelle est la première phase du choc culturel selon le modèle présenté ?","options":["La transition","L'adaptation","Le retour","La lune de miel"],"answer":3,"explain":"L'ordre est : lune de miel, transition, adaptation, retour."},
+{"question":"Quel mot italien signifie à la fois « recette » et « ordonnance » ?","options":["Ricotta","Ricetta","Ricerca","Ricordo"],"answer":1,"explain":"« Ricetta » est un faux-ami partiel avec « recette »."},
+{"question":"Quelles deux attitudes provoquent le choc culturel inversé ?","options":["La curiosité et l'humour","La barrière linguistique et le fossé technologique","L'idéalisation du passé et des attentes irréalistes","La lune de miel et l'adaptation"],"answer":2,"explain":"On idéalise le passé et on suppose que le pays n'a pas changé."},
+{"question":"Comment un emprunt peut-il devenir un faux-ami ?","options":["Le mot emprunté change de sens dans l'une des langues","Le mot est traduit mot à mot","Le mot disparaît de la langue d'origine","Le mot garde exactement le même sens"],"answer":0,"explain":"Une langue emprunte un mot, puis le sens évolue : l'apprenant tombe alors dans le piège."}],
+"cloze":[
+{"sentence":"Des mots de deux langues qui se ressemblent mais n'ont pas le même sens sont des ___.","answer":"faux-amis","hint":"Ils ont l'air sympathiques, mais ils trompent."},
+{"sentence":"En allemand, « Gift » signifie ___.","answer":"poison","hint":"Le contraire d'un cadeau."},
+{"sentence":"Le choc culturel a été défini pour la première fois par Kalervo ___.","answer":"Oberg","hint":"Anthropologue canadien, 1960."},
+{"sentence":"La deuxième phase du choc culturel est la période de ___.","answer":"transition","hint":"Elle suit la lune de miel."},
+{"sentence":"L'anglais « actually » signifie « en ___ ».","answer":"fait","hint":"Pas « actuellement »."}],
+"sequences":[
+{"prompt":"Remets les phases du choc culturel dans l'ordre.","items":["Lune de miel","Transition (choc culturel)","Adaptation","Retour et réadaptation"]}],
+"exam":[
+{"question":"Une élève germanophone écrit en anglais : « My grandmother gave me a gift. » Son ami allemand rit. Pourquoi ?","options":["« Gift » n'existe pas en anglais","En allemand, « Gift » signifie « poison » : la phrase semble dire tout autre chose","Elle aurait dû écrire « present » pour être correcte en anglais","« Gift » est un faux-ami partiel entre anglais et allemand"],"answer":1,"explain":"La phrase anglaise est correcte. Mais pour un germanophone, « Gift » évoque le poison : c'est un mot faussement apparenté."},
+{"question":"Un étudiant traduit « I realized my mistake » par « J'ai réalisé mon erreur ». Que faut-il en penser ?","options":["C'est parfait : « realize » et « réaliser » ont toujours le même sens","C'est impossible en français","C'est un usage critiqué : « réaliser » au sens de « se rendre compte » est calqué sur l'anglais","C'est un faux-ami complet sans aucun sens commun"],"answer":2,"explain":"« Réaliser » au sens de « se rendre compte » est un calque de « to realize » qui a été critiqué ; « Je me suis rendu compte de mon erreur » évite le problème."},
+{"question":"Après six mois au Québec, Lena trouve tout pénible et pense à rentrer. Ses premières semaines étaient enthousiastes. Quelle analyse est la plus juste ?","options":["Elle vit la phase de transition, qui suit la lune de miel","Elle vit un choc culturel inversé","Elle est déjà dans la phase d'adaptation complète","Elle n'est pas en choc culturel, car elle parle français"],"answer":0,"explain":"L'enthousiasme initial est la lune de miel ; la désorientation qui suit correspond à la transition, le choc culturel."},
+{"question":"Tu compares la ponctualité en Suisse et en France pour un exposé. Quelle attitude correspond à l'approche interculturelle ?","options":["Montrer que le modèle suisse est le bon","Éviter toute comparaison pour ne vexer personne","Adopter entièrement le modèle français pour s'intégrer","Décrire les différences sans considérer un modèle comme supérieur"],"answer":3,"explain":"Dans l'approche interculturelle, aucun modèle culturel n'est considéré comme supérieur ; on compare sans hiérarchiser."},
+{"question":"Laquelle de ces paires est un faux-ami complet entre l'anglais et le français ?","options":["agenda / agenda","actually / actuellement","ricetta / recette","to realize / réaliser"],"answer":1,"explain":"« Actually » (= en fait) n'a aucun sens commun avec « actuellement » (= currently). Les autres paires partagent certains sens."},
+{"question":"Marco rentre au Tessin après deux ans à Paris. Il se sent mal, car il croyait que rien n'avait changé. Quel conseil découle le mieux de la source ?","options":["Ignorer ce malaise : il n'existe qu'à l'aller","Se préparer à ce que la vie au pays ait évolué et ne pas idéaliser le passé","Repartir tout de suite à Paris","Parler uniquement français pour garder sa nouvelle identité"],"answer":1,"explain":"Le choc inversé naît de l'idéalisation du passé et de l'attente que rien n'a changé ; en prendre conscience aide à comprendre le malaise."}]
+}]}]}

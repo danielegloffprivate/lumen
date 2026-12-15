@@ -1,0 +1,74 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Décrire une œuvre : intrigue, personnages, thèmes et motifs","emoji":"📚","summary":"Les outils pour parler d'une œuvre du programme de lecture : schéma narratif, types de personnages, psychologie, thème et motif.","sources":[
+{"kind":"url","name":"Personnage de fiction — Wikipédia","url":"https://fr.wikipedia.org/wiki/Personnage_de_fiction"},
+{"kind":"url","name":"Schéma narratif — Wikipédia","url":"https://fr.wikipedia.org/wiki/Sch%C3%A9ma_narratif"},
+{"kind":"url","name":"MOTIF, poétique — Encyclopædia Universalis","url":"https://www.universalis.fr/encyclopedie/motif-poetique/"}]},
+"groups":[{"title":"Analyser les œuvres du programme","blocks":[{
+"title":"Intrigue, personnages, thèmes et motifs","emoji":"🎭","lernziele":["zweitsprache-24"],
+"sources":[{"source":2,"location":"Schéma classique en cinq étapes"},{"source":1,"location":"Rôles, personnage plat et rond, dynamique et statique, psychologie"},{"source":3,"location":"Motif et thème"}],
+"overview":[
+"Pour décrire l'**intrigue**, on utilise le schéma narratif. Il a cinq étapes : situation initiale, élément perturbateur, péripéties, dénouement, situation finale. Le moment le plus intense des péripéties s'appelle le **point culminant**.",
+"Le récit ne suit pas toujours l'ordre chronologique. Une **analepse** est un retour en arrière. Elle explique souvent la psychologie et les actes d'un personnage.",
+"Pour les personnages, on nomme d'abord leur **rôle**. Le protagoniste fait avancer l'intrigue. L'antagoniste s'oppose à lui. L'acolyte le soutient, souvent de façon comique.",
+"Ensuite, on décrit leur profondeur. Selon E. M. Forster (1927), un personnage **rond** est riche et détaillé. Un personnage **plat** se réduit à un seul trait. Un personnage **dynamique** change au cours du récit, un personnage statique reste le même.",
+"Le **thème** est l'idée d'ensemble de l'œuvre. Le **motif** est un élément plus précis qui porte une tension et qui peut revenir. Elizabeth Frenzel résume : le thème est la mélodie entière, le motif n'est qu'un accord."],
+"intro":{"hook":"À l'oral de la Matura, on te demande : « Parlez-nous du personnage principal. » Tu as lu le livre. Mais il te faut les bons mots.","why":"Avec un vocabulaire précis, tu racontes moins et tu analyses plus. C'est exactement ce que l'examen évalue.","goals":["Tu peux résumer l'intrigue d'une œuvre avec les cinq étapes du schéma narratif.","Tu peux classer un personnage (rôle, plat ou rond, dynamique ou statique) et justifier ce choix.","Tu peux distinguer un thème d'un motif dans une œuvre."]},
+"keyPoints":[
+"Schéma narratif : situation initiale → élément perturbateur → péripéties → dénouement → situation finale.",
+"Le protagoniste agit, l'antagoniste s'oppose, l'acolyte soutient.",
+"Personnage rond = complexe ; personnage plat = un seul trait (Forster, 1927).",
+"Personnage dynamique = il change ; personnage statique = il reste le même.",
+"La psychologie d'un personnage, c'est le lecteur qui la construit à partir des indices du texte.",
+"Thème = l'idée d'ensemble ; motif = un élément précis, avec une tension, qui peut revenir (leitmotiv)."],
+"examples":[
+{"concept":"Antagoniste","example":"Javert, dans Les Misérables, s'oppose au héros : c'est un antagoniste classique."},
+{"concept":"Acolyte","example":"Sancho Panza accompagne et soutient Don Quichotte, souvent de manière comique."},
+{"concept":"Personnage dynamique","example":"Elizabeth Bennet change de manière importante au fil du récit."},
+{"concept":"Leitmotiv","example":"Dans Macbeth, le sommeil est régulièrement associé à la mort. Ce motif revient et structure la pièce."}],
+"story":{"title":"La préparation de l'oral","setting":"Tu prépares l'oral de français. Ton livre est ouvert sur la table. Tu t'entraînes avec un camarade.","ending":"Ton camarade sourit : « Tu n'as pas juste raconté l'histoire. Tu l'as analysée. » Tu es prêt pour l'oral.",
+"scenes":[
+{"heading":"Le début du livre","narration":["Ton camarade demande : « Comment commence l'histoire ? »","Au début, tout est calme. Le héros vit sa vie normale. Puis une lettre arrive et tout bascule."],"challenge":{"prompt":"Comment s'appelle l'arrivée de la lettre dans le schéma narratif ?","options":["Le dénouement","L'élément perturbateur","La situation finale"],"answer":1,"explain":"L'élément perturbateur rompt l'équilibre de la situation initiale."}},
+{"heading":"Le retour en arrière","narration":["Au chapitre 5, le récit s'arrête. Le narrateur raconte l'enfance du héros, vingt ans plus tôt.","Cette scène explique pourquoi le héros a si peur de l'abandon."],"challenge":{"prompt":"Quel est le nom de ce procédé ?","options":["Une péripétie","Un point culminant","Une analepse"],"answer":2,"explain":"Une analepse est un retour en arrière. Elle éclaire souvent la psychologie d'un personnage."}},
+{"heading":"Le voisin","narration":["Dans le roman, le voisin est toujours avare. Il ne fait rien d'autre. Il ne change jamais.","Ton camarade demande : « Et lui, c'est quel type de personnage ? »"],"challenge":{"prompt":"Comment décris-tu ce voisin ?","options":["Un personnage plat et statique","Un personnage rond et dynamique","Un protagoniste"],"answer":0,"explain":"Il se réduit à un seul trait (plat) et ne change pas (statique)."}},
+{"heading":"L'héroïne","narration":["L'héroïne est fière au début. Elle juge vite les autres. À la fin, elle reconnaît ses erreurs et change d'attitude.","Le texte montre ses doutes, ses contradictions et ses émotions."],"challenge":{"prompt":"Quelle analyse est la plus juste ?","options":["Personnage plat, car elle a un défaut principal","Personnage rond et dynamique, car elle est complexe et évolue","Personnage statique, car elle reste l'héroïne"],"answer":1,"explain":"Elle est détaillée et complexe (ronde) et elle change au cours du récit (dynamique)."}},
+{"heading":"Le miroir","narration":["Tu remarques un détail. Un miroir apparaît dans cinq scènes clés. Chaque fois, l'héroïne doute d'elle-même.","L'idée générale du roman, c'est la recherche de son identité."],"challenge":{"prompt":"Que sont le miroir et la recherche d'identité ?","options":["Le miroir est le thème, l'identité est le motif","Les deux sont des personnages","Le miroir est un motif récurrent, l'identité est le thème"],"answer":2,"explain":"Le thème est l'idée d'ensemble. Le motif est l'élément précis qui revient : un leitmotiv."}}]},
+"terms":[
+{"term":"schéma narratif","definition":"Les cinq étapes d'un récit : situation initiale, élément perturbateur, péripéties, dénouement, situation finale."},
+{"term":"analepse","definition":"Retour en arrière dans le récit, qui explique souvent la psychologie et les actes des personnages."},
+{"term":"protagoniste","definition":"Personnage qui fait avancer l'intrigue."},
+{"term":"antagoniste","definition":"Personnage qui s'oppose au protagoniste."},
+{"term":"personnage rond / plat","definition":"Rond : riche et détaillé. Plat : réduit à une seule caractéristique (Forster, 1927)."},
+{"term":"thème","definition":"L'idée d'ensemble d'une œuvre, la « mélodie entière » selon Frenzel."},
+{"term":"motif / leitmotiv","definition":"Élément précis qui porte une tension ; s'il revient régulièrement, c'est un leitmotiv."}],
+"facts":[
+{"statement":"Le point culminant se situe pendant les péripéties.","isTrue":true,"explain":"Les péripéties culminent au point culminant, en général vers la fin."},
+{"statement":"Le protagoniste est toujours le narrateur de l'histoire.","isTrue":false,"explain":"Pas forcément : chez Anne Rice, Louis raconte, mais c'est Lestat qui agit."},
+{"statement":"La distinction entre personnage plat et rond vient d'E. M. Forster.","isTrue":true,"explain":"Forster la propose en 1927."},
+{"statement":"Un personnage statique change profondément au cours du récit.","isTrue":false,"explain":"C'est le personnage dynamique qui change. Le statique reste stable."},
+{"statement":"Pour Frenzel, l'amitié en soi n'est pas un motif, mais la preuve de l'amitié en est un.","isTrue":true,"explain":"Un motif doit contenir un conflit ou une tension."},
+{"statement":"Le thème et le motif sont deux mots pour la même chose.","isTrue":false,"explain":"Le thème est la mélodie entière ; le motif n'est qu'un accord."},
+{"statement":"Un récit doit toujours suivre l'ordre chronologique du schéma narratif.","isTrue":false,"explain":"Non : un roman policier peut commencer par l'arrestation, puis revenir au crime."},
+{"statement":"Selon Marie-Laure Ryan et Alan Palmer, le lecteur construit la psychologie des personnages à partir du texte.","isTrue":true,"explain":"La psychologie n'est pas donnée toute faite : le lecteur la reconstruit."}],
+"quiz":[
+{"question":"Quelle étape met un terme aux actions ?","options":["La situation initiale","Les péripéties","Le dénouement","L'élément perturbateur"],"answer":2,"explain":"Le dénouement (élément de résolution) termine les actions."},
+{"question":"Javert s'oppose au héros des Misérables. Quel est son rôle ?","options":["Antagoniste","Acolyte","Narrateur","Mentor"],"answer":0,"explain":"L'antagoniste s'oppose au protagoniste."},
+{"question":"Un personnage réduit à une seule caractéristique est…","options":["rond","dynamique","plat","protagoniste"],"answer":2,"explain":"Selon Forster, le personnage plat se réduit à un trait."},
+{"question":"Quel rôle joue Sancho Panza auprès de Don Quichotte ?","options":["Antagoniste","Acolyte","Obstacle","Narrateur caché"],"answer":1,"explain":"L'acolyte soutient le héros, souvent de manière comique."},
+{"question":"Comment appelle-t-on un motif qui revient régulièrement dans une œuvre ?","options":["Un thème","Une analepse","Un dénouement","Un leitmotiv"],"answer":3,"explain":"Un motif qui revient avec une situation ou un personnage devient un leitmotiv."},
+{"question":"Qu'est-ce qu'un personnage dynamique ?","options":["Un personnage qui change de manière significative","Un personnage très actif physiquement","Un personnage qui apparaît dans plusieurs romans","Un personnage secondaire"],"answer":0,"explain":"Dynamique = il évolue au cours du récit."}],
+"cloze":[
+{"sentence":"L'étape qui rompt l'équilibre du début s'appelle l'élément ___.","answer":"perturbateur","hint":"On l'appelle aussi élément déclencheur."},
+{"sentence":"Un retour en arrière dans le récit est une ___.","answer":"analepse","hint":"Mot commençant par « ana- »."},
+{"sentence":"Le personnage qui s'oppose au protagoniste est l'___.","answer":"antagoniste","hint":"Javert en est un exemple."},
+{"sentence":"Selon Forster, un personnage riche et détaillé est un personnage ___.","answer":"rond","hint":"Le contraire de plat."},
+{"sentence":"Selon Frenzel, le thème offre la mélodie entière, le motif plaque un seul ___.","answer":"accord","hint":"Un terme de musique."}],
+"sequences":[
+{"prompt":"Mets les étapes du schéma narratif dans l'ordre.","items":["Situation initiale","Élément perturbateur","Péripéties","Dénouement","Situation finale"]}],
+"exam":[
+{"question":"Dans un roman, le narrateur raconte la vie d'un ami fascinant, qui prend toutes les décisions importantes. Quelle analyse est correcte ?","options":["Le narrateur est forcément le protagoniste.","L'ami est l'antagoniste, car il n'est pas le narrateur.","Le narrateur et l'ami sont tous deux des acolytes.","L'ami est le protagoniste : il fait avancer l'intrigue, même s'il ne raconte pas."],"answer":3,"explain":"Le protagoniste peut différer de celui qui raconte, comme Lestat et Louis chez Anne Rice."},
+{"question":"Un roman s'ouvre sur un procès, puis raconte le crime qui a mené au procès. Que peux-tu dire ?","options":["Le récit n'est pas chronologique ; le crime est raconté en analepse.","Le roman n'a pas de schéma narratif.","Le procès est forcément la situation finale.","Le crime est un motif."],"answer":0,"explain":"Le schéma narratif n'est pas soumis à la chronologie : le retour en arrière est une analepse."},
+{"question":"Dans une pièce, l'image du feu revient à chaque scène de dispute entre deux frères. L'œuvre parle de la rivalité familiale. Quelle formulation convient le mieux à l'examen ?","options":["Le feu est le thème, la rivalité est un personnage.","Le feu et la rivalité sont deux thèmes identiques.","Le feu est un leitmotiv qui soutient le thème de la rivalité familiale.","La rivalité est une analepse."],"answer":2,"explain":"L'image concrète qui revient est le motif (leitmotiv) ; l'idée d'ensemble est le thème."},
+{"question":"Selon Frenzel, lequel de ces éléments peut être un motif ?","options":["L'amitié en général","La preuve d'amitié qu'un personnage doit donner","Le nom de l'auteur","La date de publication"],"answer":1,"explain":"Un motif doit contenir un conflit ou une tension : la preuve de l'amitié en contient une, l'amitié seule non."},
+{"question":"Un examinateur dit : « La psychologie d'un personnage n'existe pas, c'est de l'encre sur du papier. » Quelle réponse s'appuie sur la théorie ?","options":["Oui, il ne faut jamais parler de psychologie.","Non, l'auteur explique toujours toute la psychologie directement.","La psychologie ne concerne que les personnages plats.","Le lecteur construit la psychologie du personnage à partir des indices du texte."],"answer":3,"explain":"Marie-Laure Ryan et Alan Palmer montrent que le lecteur reconstruit la psychologie à partir du texte."},
+{"question":"Un personnage secondaire est toujours « le bavard » et ne change jamais. Comment l'analyser ?","options":["Plat et statique, il sert surtout le récit.","Rond et dynamique, il motive le récit.","Protagoniste, car on le remarque.","Antagoniste, car il agace le héros."],"answer":0,"explain":"Un seul trait = plat ; pas d'évolution = statique. Les personnages secondaires sont souvent ainsi."}]
+}]}]}

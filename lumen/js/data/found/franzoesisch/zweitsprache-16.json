@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Culture et mentalité françaises","emoji":"🇫🇷","summary":"Langue, État, laïcité et littérature : les repères culturels et historiques qui aident à comprendre la façon de penser en France.","sources":[{"kind":"url","name":"Culture de la France – Wikipédia","url":"https://fr.wikipedia.org/wiki/Culture_de_la_France"},{"kind":"url","name":"Laïcité en France – Wikipédia","url":"https://fr.wikipedia.org/wiki/La%C3%AFcit%C3%A9_en_France"}]},
+"groups":[{"title":"Kultur und Vergleich : la France","blocks":[{
+"title":"Les clés de la mentalité française","emoji":"🗝️","lernziele":["zweitsprache-16"],
+"sources":[{"source":1,"location":"Langue ; Politique culturelle de l'État ; Littérature ; Diffusion de la culture française"},{"source":2,"location":"Définition ; Histoire ; Laïcité et enseignement"}],
+"overview":[
+"En France, la langue est une affaire d'État. En **1539**, l'ordonnance de Villers-Cotterêts fait du français la langue du droit et de l'administration. En 1635, Richelieu fonde l'**Académie française** pour fixer la langue. Ses 40 membres s'appellent les « immortels ».",
+"L'État joue un grand rôle dans la culture. Le **ministère de la Culture** naît au début de la Ve République, avec André Malraux. Dans les années 1990, la France défend l'**exception culturelle** face à la mondialisation. Paris accueille le siège de l'UNESCO.",
+"La **laïcité** est un principe central. La loi du **9 décembre 1905** sépare les Églises et l'État. La République garantit la liberté de conscience. Elle ne reconnaît, ne paie et ne subventionne aucun culte.",
+"L'école porte ces valeurs. Les **lois Jules Ferry** (1881–1886) rendent l'école publique gratuite, obligatoire et laïque. Depuis 2004, les signes religieux ostensibles y sont interdits.",
+"La littérature nourrit l'identité. Au XVIIe siècle, **Molière**, Corneille et Racine dominent le théâtre. Plus tard viennent Victor Hugo, Baudelaire, le surréalisme et l'**existentialisme**."
+],
+"intro":{"hook":"Pourquoi un Français se fâche-t-il quand on remplace « courriel » par « e-mail » ? La réponse remonte à 1539.","why":"À l'oral de la Matura, on attend que tu expliques des attitudes françaises avec des repères historiques et culturels précis.","goals":["Tu peux expliquer pourquoi la langue est une affaire d'État en France.","Tu peux définir la laïcité et citer la loi de 1905.","Tu peux situer quelques grands auteurs et mouvements littéraires."]},
+"keyPoints":[
+"1539 : l'ordonnance de Villers-Cotterêts impose le français dans le droit et l'administration.",
+"1635 : Richelieu fonde l'Académie française ; 40 « immortels » veillent sur la langue.",
+"Depuis 1992, la Constitution dit que la langue de la République est le français.",
+"Loi du 9 décembre 1905 : séparation des Églises et de l'État, liberté de conscience.",
+"Lois Jules Ferry (1881–1886) : école publique gratuite, obligatoire et laïque.",
+"Exception culturelle : l'État protège la culture face à la mondialisation."
+],
+"examples":[
+{"concept":"Langue et État","example":"La loi Toubon de 1994 protège l'usage du français. C'est comme si une loi suisse réglait les mots anglais dans la publicité."},
+{"concept":"Laïcité","example":"Une commune française ne peut pas payer le salaire d'un prêtre. L'article 2 de la loi de 1905 l'interdit."},
+{"concept":"Exception en Alsace-Moselle","example":"En Alsace, le régime concordataire existe encore. Cette région était allemande en 1905, donc la loi ne s'y appliquait pas."},
+{"concept":"Rayonnement culturel","example":"L'Alliance française, l'Institut français, TV5 Monde et RFI diffusent la langue et la culture françaises dans le monde."}
+],
+"story":{"title":"Un semestre d'échange à Lyon","setting":"Tu passes un semestre dans un lycée public à Lyon. Chaque jour, tu découvres une habitude française qui t'étonne.","ending":"À la fin du semestre, tu ne trouves plus les Français bizarres. Tu comprends que leurs habitudes viennent d'une longue histoire de langue, d'État et de laïcité.",
+"scenes":[
+{"heading":"Le mot interdit","narration":["Tu écris « e-mail » dans un devoir. Ta prof corrige en « courriel ». Elle dit que l'État encourage l'enrichissement de la langue française."],"challenge":{"prompt":"Quel texte a fait du français la langue officielle du droit et de l'administration ?","options":["L'ordonnance de Villers-Cotterêts (1539)","La loi Toubon (1994)","La loi de séparation (1905)"],"answer":0,"explain":"François Ier signe l'ordonnance de Villers-Cotterêts en 1539. La loi Toubon date de 1994 et protège l'usage du français."}},
+{"heading":"La croix de ta camarade","narration":["Une élève arrive avec une grande croix visible sur son pull. La CPE lui demande de la retirer pendant les cours."],"challenge":{"prompt":"Sur quelle base la CPE agit-elle ?","options":["La loi de 1905 interdit toute religion en France","La loi de 2004 interdit les signes religieux ostensibles à l'école publique","Le Concordat de 1801"],"answer":1,"explain":"La loi du 15 mars 2004 vise les signes religieux ostensibles dans les écoles publiques. Elle ne concerne pas les écoles privées."}},
+{"heading":"Le cours de morale","narration":["Ton prof d'histoire explique que l'école publique n'enseigne pas la religion. Il cite Jules Ferry."],"challenge":{"prompt":"Qu'ont apporté les lois Jules Ferry (1881–1886) ?","options":["La création de l'Académie française","La séparation des Églises et de l'État","Une école publique gratuite, obligatoire et laïque"],"answer":2,"explain":"Les lois Ferry rendent l'école publique gratuite, obligatoire et laïque. La séparation des Églises et de l'État arrive en 1905."}},
+{"heading":"Le week-end à Strasbourg","narration":["Ton correspondant alsacien te dit que, chez lui, l'État paie encore les ministres de certains cultes."],"challenge":{"prompt":"Pourquoi l'Alsace-Moselle fait-elle exception ?","options":["Elle était allemande en 1905 et a gardé le régime concordataire","Elle a refusé la Constitution de 1958","Elle n'a jamais été française"],"answer":0,"explain":"En 1905, l'Alsace-Moselle était allemande. Après la Première Guerre mondiale, son régime concordataire a été maintenu, confirmé par une loi de 1924."}},
+{"heading":"La sortie au théâtre","narration":["Ta classe va voir une comédie classique du XVIIe siècle. La prof dit que l'auteur est un pilier de la culture française."],"challenge":{"prompt":"Quel auteur de théâtre appartient au XVIIe siècle ?","options":["Ionesco","Molière","Beaumarchais"],"answer":1,"explain":"Molière, Corneille et Racine sont du XVIIe siècle. Beaumarchais est du XVIIIe, Ionesco du XXe (théâtre de l'absurde)."}}
+]},
+"terms":[
+{"term":"Laïcité","definition":"Principe constitutionnel qui sépare le pouvoir politique des organisations religieuses et garantit la liberté de conscience."},
+{"term":"Académie française","definition":"Institution fondée en 1635 par Richelieu pour fixer et normaliser la langue française ; 40 membres."},
+{"term":"Immortels","definition":"Surnom des 40 membres de l'Académie française."},
+{"term":"Exception culturelle","definition":"Position française qui défend la culture et la diversité culturelle face à la mondialisation."},
+{"term":"Concordat","definition":"Accord de 1801 sous Napoléon qui redonne au catholicisme un statut public, sans en faire la religion officielle."},
+{"term":"Francophonie","definition":"Ensemble des pays et institutions qui utilisent et diffusent la langue française, comme l'OIF."}
+],
+"facts":[
+{"statement":"L'ordonnance de Villers-Cotterêts date de 1539.","isTrue":true,"explain":"Elle a été signée par François Ier en 1539."},
+{"statement":"L'Académie française a été fondée par Napoléon en 1803.","isTrue":false,"explain":"Richelieu l'a fondée en 1635. Napoléon l'a seulement recréée en 1803 après sa suppression en 1793."},
+{"statement":"La loi de 1905 garantit la liberté de conscience.","isTrue":true,"explain":"C'est l'article 1 de la loi du 9 décembre 1905."},
+{"statement":"La loi de 1905 permet à l'État de payer les prêtres catholiques.","isTrue":false,"explain":"L'article 2 dit que la République ne salarie et ne subventionne aucun culte."},
+{"statement":"La Constitution de 1958 décrit la France comme une république laïque.","isTrue":true,"explain":"L'article 1 parle d'une république indivisible, laïque, démocratique et sociale."},
+{"statement":"La loi de 2004 sur les signes religieux s'applique aussi aux écoles privées.","isTrue":false,"explain":"Elle vise seulement les écoles publiques."},
+{"statement":"Le siège de l'UNESCO se trouve à Paris.","isTrue":true,"explain":"Paris accueille le siège de l'UNESCO."},
+{"statement":"Le ministère de la Culture a été créé sous Louis XIV.","isTrue":false,"explain":"Il a été créé au début de la Ve République, avec André Malraux."}
+],
+"quiz":[
+{"question":"Qui a fondé l'Académie française ?","options":["François Ier","Napoléon","Richelieu","Jules Ferry"],"answer":2,"explain":"Le cardinal de Richelieu la fonde en 1635, sous Louis XIII."},
+{"question":"Que dit l'article 2 de la loi de 1905 ?","options":["Le catholicisme est religion d'État","La République ne reconnaît, ne salarie ni ne subventionne aucun culte","Les signes religieux sont interdits partout","L'école est obligatoire"],"answer":1,"explain":"L'article 2 met fin au financement public des cultes."},
+{"question":"Quel ministre est lié à la création du ministère de la Culture ?","options":["André Malraux","Jules Ferry","Jacques Toubon","Richelieu"],"answer":0,"explain":"Le ministère naît au début de la Ve République avec André Malraux."},
+{"question":"Depuis quand la Constitution dit-elle que le français est la langue de la République ?","options":["1539","1905","1958","1992"],"answer":3,"explain":"L'article 2 a été modifié le 25 juin 1992 pour l'inscrire."},
+{"question":"Quel mouvement littéraire appartient au XXe siècle ?","options":["La Pléiade","L'existentialisme","La chanson de geste","Le classicisme"],"answer":1,"explain":"Le surréalisme et l'existentialisme marquent le XXe siècle. La Pléiade est du XVIe."},
+{"question":"Quelle institution diffuse la langue française à l'étranger ?","options":["Le Conseil constitutionnel","Le Concordat","L'Alliance française","La CPE"],"answer":2,"explain":"L'Alliance française et l'Institut français diffusent la langue à l'étranger."}
+],
+"cloze":[
+{"sentence":"La loi de séparation des Églises et de l'État date du 9 décembre ___.","answer":"1905","hint":"Début du XXe siècle"},
+{"sentence":"Les membres de l'Académie française sont appelés les ___.","answer":"immortels","hint":"Ils ne meurent jamais… en théorie"},
+{"sentence":"La France défend l'___ culturelle face à la mondialisation.","answer":"exception","hint":"Le contraire de « règle »"},
+{"sentence":"Les lois Jules Ferry rendent l'école gratuite, obligatoire et ___.","answer":"laïque","hint":"Sans religion"},
+{"sentence":"En 1539, l'ordonnance de ___ impose le français dans l'administration.","answer":"Villers-Cotterêts","hint":"Signée par François Ier"}
+],
+"sequences":[
+{"prompt":"Classe ces étapes dans l'ordre chronologique.","items":["Ordonnance de Villers-Cotterêts","Fondation de l'Académie française","Concordat de Napoléon","Loi de séparation des Églises et de l'État"]}
+],
+"exam":[
+{"question":"Un journaliste suisse écrit : « La laïcité française, c'est l'hostilité de l'État envers les religions. » Quelle correction est la plus juste ?","options":["C'est exact, l'État combat les religions","Faux : l'État ne combat pas les religions, il empêche leur influence sur le pouvoir et garantit la liberté de culte","Faux : la France a une religion d'État depuis 1801","C'est exact depuis la loi de 2004"],"answer":1,"explain":"La laïcité sépare le politique et le religieux. Elle garantit la liberté de conscience et le libre exercice des cultes, dans le respect de l'ordre public."},
+{"question":"Tu dois expliquer à l'oral pourquoi les Français tiennent tant à leur langue. Quel argument historique est le plus solide ?","options":["Le français est la seule langue officielle de l'ONU","La langue est réglée par l'État depuis Villers-Cotterêts (1539) et l'Académie française (1635)","Les langues régionales sont interdites par la Constitution","Molière a inventé l'orthographe"],"answer":1,"explain":"Depuis le XVIe siècle, l'État organise la langue. Les langues régionales, elles, font partie du patrimoine depuis 2008."},
+{"question":"Une famille de Metz s'étonne que l'État y finance des cultes. Quelle explication est correcte ?","options":["La loi de 1905 ne s'applique nulle part en Lorraine","La Moselle était allemande en 1905 et a gardé le régime concordataire après 1918","Le Concordat a été rétabli partout en 2004","C'est une erreur administrative"],"answer":1,"explain":"Seule l'Alsace-Moselle a gardé ce régime, pour les cultes catholique, luthérien, réformé et juif."},
+{"question":"Quelle comparaison montre le mieux l'idée d'« exception culturelle » ?","options":["La culture est un produit comme un autre sur le marché","L'État protège et soutient la culture pour défendre la diversité face à la mondialisation","La culture dépend uniquement des régions","Les films étrangers sont interdits en France"],"answer":1,"explain":"La France a défendu à la fin des années 1990 l'exception culturelle et la diversité culturelle."},
+{"question":"Un élève dit : « Avant 1905, la France n'avait aucune laïcité. » Que réponds-tu ?","options":["Il a raison","La Révolution avait déjà affirmé la liberté de conscience et laïcisé l'état civil en 1792","La laïcité vient de la loi de 2004","La laïcité a été inventée par Richelieu"],"answer":1,"explain":"La Déclaration des droits de l'homme (article 10) affirme la liberté de conscience, et l'état civil est laïcisé en 1792."},
+{"question":"Pour un exposé, tu veux classer des dramaturges par siècle. Quelle série est correcte ?","options":["Molière (XVIIe), Beaumarchais (XVIIIe), Ionesco (XXe)","Molière (XVIIIe), Racine (XXe), Hugo (XVIe)","Corneille (XXe), Marivaux (XVIIe), Genet (XIXe)","Ionesco (XVIIe), Molière (XXe), Beaumarchais (XIXe)"],"answer":0,"explain":"Molière est du XVIIe, Beaumarchais du XVIIIe, Ionesco du XXe siècle (théâtre de l'absurde)."}
+]
+}]}]}
