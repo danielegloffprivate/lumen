@@ -29,9 +29,10 @@ export default async function settingsView(root) {
   const key = h('input', { class: 'input', type: 'password', value: s.apiKey, placeholder: 'sk-ant-…', autocomplete: 'off', spellcheck: false });
   const model = h('select', { class: 'input' }, MODELS.map((m) => h('option', { value: m.id, selected: m.id === s.model }, m.label)));
   const small = h('select', { class: 'input' }, [{ id: '', label: 'Same as above' }, ...MODELS.filter((m) => m.id !== 'claude-opus-5-5')].map((m) => h('option', { value: m.id, selected: m.id === (s.smallModel || '') }, m.label)));
+  const via = h('select', { class: 'input' }, [['chat', 'Claude chat — copy & paste, no API cost'], ['api', 'API key — automatic, pay per use']].map(([v, l]) => h('option', { value: v, selected: v === (s.genVia || 'chat') }, l)));
   const pass = h('select', { class: 'input' }, [0.6, 0.7, 0.8, 0.9].map((v) => h('option', { value: v, selected: v === s.passMark }, `${v * 100}%`)));
-  const save = async () => { await setSettings({ apiKey: key.value.trim(), model: model.value, smallModel: small.value, passMark: Number(pass.value) }); };
-  [key, model, small, pass].forEach((el) => el.addEventListener('change', async () => { await save(); toast('Saved'); }));
+  const save = async () => { await setSettings({ apiKey: key.value.trim(), model: model.value, smallModel: small.value, genVia: via.value, passMark: Number(pass.value) }); };
+  [key, model, small, via, pass].forEach((el) => el.addEventListener('change', async () => { await save(); toast('Saved'); }));
   const { thisMonth: u } = await getUsage();
   const read = u ? u.input + u.cacheRead + u.cacheWrite : 0;
   const usageLine = u
@@ -46,6 +47,7 @@ export default async function settingsView(root) {
         h('div', { class: 'small faint' }, 'Stored only on this device. Get one at console.anthropic.com → API keys. You pay per use; a short article costs cents, a whole book more.')),
       h('div', { class: 'field' }, h('label', null, 'Model'), model, h('div', { class: 'small faint' }, 'Writes your learning blocks, finds sources, checks calculations.')),
       h('div', { class: 'field' }, h('label', null, 'Model for small tasks'), small, h('div', { class: 'small faint' }, 'Grading answers, Teach-it-back and oral checks, the Mega Story map, finding figures. A cheaper model here saves tokens on these short checks.')),
+      h('div', { class: 'field' }, h('label', null, '“Generate with Claude” for Lernziele uses'), via, h('div', { class: 'small faint' }, 'Claude chat: Lumen copies a prompt, you paste it into claude.ai and paste the reply back. Uses your Claude subscription instead of the API.')),
       h('div', { class: 'field' }, h('label', null, 'Usage'), usageLine),
       h('button', { class: 'btn', onclick: async (e) => {
         await save(); e.currentTarget.disabled = true;

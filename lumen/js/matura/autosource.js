@@ -8,6 +8,7 @@ import { buildTopic } from '../ai/pipeline.js';
 import { saveTopic, getTopics, getAiSources, aiOn } from '../core/store.js';
 import { db } from '../core/db.js';
 import { uid } from '../core/ui.js';
+import { packToTopic } from '../core/schema.js';
 
 const MAX_BLOCKS_PER_LZ = 3;
 const jobs = new Map(); // `${slot}|${lzId}` -> { slot, lz, subject, state: 'queued'|'search'|'write'|'error', msg, ctrl }
@@ -108,4 +109,21 @@ async function runOne(j) {
   if (ctrl.signal.aborted) return;
   if (media.length) await db.putMany('media', media);
   await saveTopic(topic, blocks, files);
+}
+
+/** The free route: the user pasted the reply of a claude.ai chat (see chatSourcesPrompt). */
+export async function importChatPack(subject, lz, raw) {
+  const txt = String(raw || '');
+  const a = txt.indexOf('{'), b = txt.lastIndexOf('}');
+  if (a < 0 || b <= a) throw new Error('No JSON found — copy Claude’s whole reply (or its code block).');
+  let pack;
+  try { pack = JSON.parse(txt.slice(a, b + 1)); } catch { throw new Error('The JSON is incomplete or broken — copy the whole code block. If Claude’s reply was cut off, ask it to “continue”.'); }
+  const { topic, blocks } = packToTopic(pack);
+  if (!topic.sources.some((x) => /^https?:\/\//.test(x.url || ''))) throw new Error('The reply lists no web sources with links. Ask Claude to add the URLs of the sources it used, then paste again.');
+  topic.subjectId = subject.slot;
+  topic.sources.forEach((x) => { if (x.url) x.kind = 'url'; });
+  blocks.forEach((x) => { x.lernziele = [lz.id]; });
+  topic.found = { slot: subject.slot, lz: lz.id, at: Date.now(), why: [], via: 'chat' };
+  await saveTopic(topic, blocks);
+  return topic;
 }

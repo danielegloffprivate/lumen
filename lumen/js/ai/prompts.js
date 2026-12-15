@@ -118,21 +118,8 @@ ${EFFORT_RULES}${hasVisuals ? FIGURE_RULES : NO_FIGURES}${MATH_RULES}
 Vary the position of the correct answer across all multiple-choice questions.`;
 }
 
-// For the free, manual route: paste this into any Claude chat together with the material.
-export function manualPrompt(granularity = 'balanced', subject = null) {
-  const g = GRANULARITY[granularity] || GRANULARITY.balanced;
-  const lz = subject ? `
-This is for the Swiss Matura exam in "${subject.name}". Official Lernziele:
-${lernzieleList(subject.lernziele)}
-Prioritise these. In every block add "lernziele": ["<ids of the Lernziele the block fully teaches>"].
-` : '';
-  return `${lz}I'm going to give you study material — possibly several sources on the same topic (e.g. a book chapter, a documentary transcript, an article). Turn it into a "Lumen pack": a JSON file for my learning app.
-
-${LEARNER}
-
-Build ONE course from all sources together. Split it into learning blocks of about ${g.minutes} minutes each, grouped by theme. Organise by topic, not by source: if several sources cover the same idea, merge them into one block. Cover everything exam-relevant.
-
-Reply with ONLY one JSON code block in exactly this shape:
+// How a pasted pack must look (used by both chat prompts).
+const PACK_REPLY = `Reply with ONLY one JSON code block in exactly this shape:
 {
   "format": "lumen-pack", "version": 2,
   "topic": { "title": "", "emoji": "📚", "summary": "",
@@ -165,8 +152,42 @@ Reply with ONLY one JSON code block in exactly this shape:
 }
 ${MATH_RULES}
 
-Per block: an intro (hook, why it matters, 2–4 goals); 3–6 concrete examples, from the material wherever possible; story with 4–7 scenes where I am the main character, every fact appears in the plot and every scene shows a concrete example, each scene ending in a multiple-choice decision that tests what it just taught; 5–10 terms; 8–12 true/false facts (about half false, plausible); 6–8 quiz questions; 5–8 cloze sentences (exactly one "___"); 0–2 sequences in correct order; 8–10 harder exam questions. "answer" is the 0-based index of the correct option. Vary where the correct answer sits. In each block, "sources" lists every source it draws on: "source" is the 1-based number of the source in topic.sources.
+Per block: an intro (hook, why it matters, 2–4 goals); 3–6 concrete examples, from the material wherever possible; story with 4–7 scenes where I am the main character, every fact appears in the plot and every scene shows a concrete example, each scene ending in a multiple-choice decision that tests what it just taught; 5–10 terms; 8–12 true/false facts (about half false, plausible); 6–8 quiz questions; 5–8 cloze sentences (exactly one "___"); 0–2 sequences in correct order; 8–10 harder exam questions. "answer" is the 0-based index of the correct option. Vary where the correct answer sits. In each block, "sources" lists every source it draws on: "source" is the 1-based number of the source in topic.sources.`;
+
+// For the free, manual route: paste this into any Claude chat together with the material.
+export function manualPrompt(granularity = 'balanced', subject = null) {
+  const g = GRANULARITY[granularity] || GRANULARITY.balanced;
+  const lz = subject ? `
+This is for the Swiss Matura exam in "${subject.name}". Official Lernziele:
+${lernzieleList(subject.lernziele)}
+Prioritise these. In every block add "lernziele": ["<ids of the Lernziele the block fully teaches>"].
+` : '';
+  return `${lz}I'm going to give you study material — possibly several sources on the same topic (e.g. a book chapter, a documentary transcript, an article). Turn it into a "Lumen pack": a JSON file for my learning app.
+
+${LEARNER}
+
+Build ONE course from all sources together. Split it into learning blocks of about ${g.minutes} minutes each, grouped by theme. Organise by topic, not by source: if several sources cover the same idea, merge them into one block. Cover everything exam-relevant.
+
+${PACK_REPLY}
 
 Here is the material:
+`;
+}
+
+// "Generate with Claude" without the API: paste this into a claude.ai chat (web search on).
+// Claude finds the best sources for ONE Lernziel and builds the pack only from what they say.
+export function chatSourcesPrompt(subject, lz, language = 'German') {
+  return `I'm preparing for the Swiss Matura in "${subject.name}". Help me with exactly ONE official Lernziel:
+${lz.id}: [${lz.area}] ${lz.text}
+
+Step 1 — find sources. Use web search and read the pages. Pick the 1–3 BEST sources that teach exactly this Lernziel at Matura level: reputable and precise (Swiss or German school/university material, textbooks, Serlo, Studyflix, LEIFI, Wikipedia for facts, official documents). Prefer sources in ${language}. Read each one in full before using it.
+
+Step 2 — build a "Lumen pack" (JSON for my learning app) ONLY from what those sources say. Never add facts that are not in them. Only what this Lernziel requires; skip everything else in the sources. 1–3 blocks in one group, about 10–15 minutes each. Write in ${language}.
+In topic.sources list exactly the sources you used, each with "kind": "url", its title as "name" and its full "url". In every block set "lernziele": ["${lz.id}"].
+If you have a code or analysis tool, use it to check every number and every worked example before you answer; fix anything that does not check out.
+
+${LEARNER}
+
+${PACK_REPLY}
 `;
 }

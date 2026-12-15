@@ -9,7 +9,8 @@ export const MODELS = [
   { id: 'claude-haiku-5-5', label: 'Claude Haiku 5.5 — fastest, cheapest' },
 ];
 // smallModel: model for short checks and grading ('' = same as model).
-const DEFAULT_SETTINGS = { apiKey: '', model: 'claude-opus-5-5', smallModel: '', granularity: 'balanced', passMark: 0.8 };
+// genVia: how "Generate with Claude" runs: 'chat' = copy a prompt into claude.ai (no API cost), 'api' = API key.
+const DEFAULT_SETTINGS = { apiKey: '', model: 'claude-opus-5-5', smallModel: '', genVia: 'chat', granularity: 'balanced', passMark: 0.8 };
 
 export async function getSettings() {
   const r = await db.get('kv', 'settings');
