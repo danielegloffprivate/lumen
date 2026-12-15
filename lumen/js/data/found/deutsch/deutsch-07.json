@@ -1,0 +1,78 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Ein Thema schriftlich folgerichtig entwickeln","emoji":"📚","summary":"Wie du ein Thema in einer Erörterung planst, gliederst und Schritt für Schritt schlüssig darstellst.","sources":[{"kind":"url","name":"Erörterung – Wikipedia","url":"https://de.wikipedia.org/wiki/Er%C3%B6rterung"}]},
+"groups":[{"title":"Schriftliche Darstellung","blocks":[{
+"title":"Die Erörterung: vom Stoff zum roten Faden","emoji":"🧭","lernziele":["deutsch-07"],
+"sources":[{"source":1,"location":"Allgemeines Verfahren der Erörterung; Erörterungstypen; Aufbau einer dialektischen Erörterung"}],
+"overview":[
+"Die **Erörterung** ist eine essayistische Textform. Sie arbeitet die Kernaspekte eines Sachverhalts heraus. Diese Kernaspekte heissen **Topoi**. Der Leser soll sich danach ein eigenes Urteil bilden können.",
+"Du gehst in vier Schritten vor. Zuerst sammelst du Stoff (**inventio**). Dann planst du den Aufbau (**dispositio**). Danach gestaltest du die Sprache (elocutio). Zuletzt schreibst du den Text aus.",
+"Jeder Text hat **Einleitung, Hauptteil und Schluss**. Die Einleitung führt zum Thema hin, etwa mit einem aktuellen Anlass oder einem Zitat. Argumente gehören noch nicht hinein.",
+"Ein Argument hat drei Teile: **Behauptung, Begründung, Beleg** oder Beispiel. Belege können Statistiken, Forschungsergebnisse oder Autoritäten sein.",
+"Die Reihenfolge trägt den Leser. In der dialektischen Erörterung kommt zuerst die Gegenposition, dann die eigene These. Bei der eigenen These steigerst du vom schwächsten zum **stärksten Argument**. Das stärkste bleibt am besten im Gedächtnis."
+],
+"intro":{"hook":"Ein Text ohne roten Faden ist wie ein Navi, das jede Abzweigung zufällig ansagt. Du kommst nirgends an.","why":"An der Matura musst du ein Thema zusammenhängend und folgerichtig entwickeln. Ein klarer Aufbau macht deine Gedanken für den Leser nachvollziehbar.","goals":["Du kannst die vier Arbeitsschritte vom Stoff zum fertigen Text nennen.","Du kannst ein Argument aus Behauptung, Begründung und Beleg bauen.","Du kannst Argumente in eine sinnvolle, steigernde Reihenfolge bringen."]},
+"keyPoints":[
+"Die Erörterung arbeitet die Kernaspekte (Topoi) eines Themas heraus, damit der Leser urteilen kann.",
+"Vier Schritte: Stoffsammlung, Planung des Aufbaus, sprachliche Gestaltung, Niederschrift.",
+"Aufbau: Einleitung ohne Argumente, Hauptteil mit Argumenten, Schluss mit Bewertung.",
+"Ein Argument = Behauptung + Begründung + Beleg oder Beispiel.",
+"Lineare Erörterung: eine Richtung, steigernd. Dialektische Erörterung: Pro und Kontra.",
+"Eigene Position: vom schwächsten zum stärksten Argument; die Synthese bietet einen Kompromiss."
+],
+"examples":[
+{"concept":"Stoffsammlung mit W-Fragen","example":"Thema Handyverbot an Schulen: Wer ist betroffen? Was ändert sich? Warum gibt es Streit? Die Antworten sind dein Rohmaterial."},
+{"concept":"Argument in drei Teilen","example":"Behauptung: Ein Handyverbot fördert die Konzentration. Begründung: Ohne Benachrichtigungen wirst du seltener abgelenkt. Beleg: eine Studie zur Ablenkung im Unterricht."},
+{"concept":"Einleitung ohne Argument","example":"Du startest mit einer aktuellen Schlagzeile über ein neues Handyverbot und stellst dann die Frage: Ist ein solches Verbot sinnvoll?"},
+{"concept":"Synthese","example":"Nach Pro und Kontra schlägst du vor: Handys bleiben im Unterricht weg, in der Pause sind sie erlaubt. Das ist eine eingeschränkte These."}
+],
+"story":{"title":"Der Aufsatz in der Maturprüfung","setting":"Du sitzt in der Deutschprüfung. Das Thema lautet: Soll das Stimmrecht ab 16 gelten? Du hast vier Stunden Zeit.","ending":"Dein Text hat einen klaren roten Faden. Der Leser folgt dir vom Anlass bis zum Urteil, ohne sich zu verlaufen.",
+"scenes":[
+{"heading":"Die leere Seite","narration":["Deine Banknachbarin schreibt sofort los. Du bist unsicher. Du erinnerst dich: Die klassische Rhetorik beginnt nicht mit dem Schreiben."],"challenge":{"prompt":"Was machst du zuerst?","options":["Ich schreibe gleich die Einleitung aus.","Ich sammle Aspekte, zum Beispiel mit W-Fragen.","Ich formuliere zuerst den Schluss."],"answer":1,"explain":"Der erste Schritt ist die Stoffsammlung (inventio). Erst danach planst du den Aufbau."}},
+{"heading":"Der Einstieg","narration":["Du hast eine Zeitungsmeldung über eine Abstimmung zum Stimmrechtsalter im Kopf. Gleichzeitig drängt dein bestes Argument aufs Papier."],"challenge":{"prompt":"Was gehört in die Einleitung?","options":["Die Zeitungsmeldung als Anlass und die Fragestellung.","Mein stärkstes Pro-Argument mit Beleg.","Eine Liste aller Argumente."],"answer":0,"explain":"Die Einleitung führt zum Thema hin und nennt die Frage. Argumente gehören nicht in die Einleitung."}},
+{"heading":"Ein Argument bauen","narration":["Du notierst: Jugendliche sind von langfristigen Entscheidungen besonders betroffen. Dann hältst du inne. Ist das schon ein vollständiges Argument?"],"challenge":{"prompt":"Was fehlt noch für ein vollständiges Argument?","options":["Nichts, eine Behauptung reicht.","Nur ein passendes Zitat.","Eine Begründung und ein Beleg oder Beispiel."],"answer":2,"explain":"Ein Argument besteht aus Behauptung, Begründung und Beleg oder Beispiel."}},
+{"heading":"Die Reihenfolge","narration":["Du bist für das Stimmrecht ab 16. Du hast drei eigene Argumente: ein schwaches, ein mittleres und ein sehr starkes."],"challenge":{"prompt":"Wie ordnest du deine eigenen Argumente?","options":["Das stärkste zuerst, dann die schwächeren.","Vom schwächsten zum stärksten.","Zufällig, die Reihenfolge ist egal."],"answer":1,"explain":"Bei der eigenen Position steigerst du zum stärksten Argument. Es bleibt am besten im Gedächtnis."}},
+{"heading":"Das Ende","narration":["Pro und Kontra sind dargestellt. Dir bleiben zwanzig Minuten für den Schluss."],"challenge":{"prompt":"Was gehört in den Schluss?","options":["Ein ganz neues Argument.","Nur eine Wiederholung der Einleitung.","Eine Bewertung der Argumente, deine Position und evtl. ein Ausblick."],"answer":2,"explain":"Im Schluss bewertest du die Argumente, beziehst Position und kannst eine Prognose oder einen Ausblick geben."}}
+]},
+"terms":[
+{"term":"Erörterung","definition":"Essayistische Textform, die die Kernaspekte eines Sachverhalts herausarbeitet, damit Leser urteilen können."},
+{"term":"Topoi","definition":"Die Kernaspekte eines Sachverhalts, die eine Erörterung herausarbeitet."},
+{"term":"inventio","definition":"Stoffsammlung: Das Thema erschliessen und Aspekte sammeln und ordnen."},
+{"term":"dispositio","definition":"Planung des Aufbaus: Die Topoi auf Einleitung, Hauptteil und Schluss verteilen."},
+{"term":"Dialektische Erörterung","definition":"Erörterung, deren Hauptteil in einen Pro- und einen Kontra-Teil gegliedert ist."},
+{"term":"Synthese","definition":"Lösungsvorschlag nach Pro und Kontra, meist ein Kompromiss oder eine eingeschränkte These."}
+],
+"facts":[
+{"statement":"Ein Argument besteht aus Behauptung, Begründung und Beleg oder Beispiel.","isTrue":true,"explain":"Genau diese drei Teile machen ein vollständiges Argument aus."},
+{"statement":"In die Einleitung gehört bereits das stärkste Argument.","isTrue":false,"explain":"Die Einleitung führt nur zum Thema hin. Argumente gehören nicht hinein."},
+{"statement":"Bei der eigenen These endet man mit dem stärksten Argument.","isTrue":true,"explain":"Das stärkste Argument am Ende bleibt am besten im Gedächtnis."},
+{"statement":"Die Stoffsammlung kommt erst nach der Niederschrift.","isTrue":false,"explain":"Die Stoffsammlung (inventio) ist der erste Schritt."},
+{"statement":"Bei der linearen Erörterung kann die Synthese entfallen.","isTrue":true,"explain":"Die Synthese ist vor allem in der dialektischen Erörterung wichtig."},
+{"statement":"Die freie Erörterung braucht immer eine Textvorlage.","isTrue":false,"explain":"Die freie Erörterung behandelt ein Thema ohne Textvorlage. Die textgebundene braucht eine."},
+{"statement":"Die Erörterung geht als Teil der Rhetorik auf Aristoteles zurück.","isTrue":true,"explain":"Sie wird auf seine Schrift Topik zurückgeführt."},
+{"statement":"Die Synthese ist immer eine völlig neue Gegenthese.","isTrue":false,"explain":"Die Synthese ist meist ein Kompromiss oder eine eingeschränkte These."}
+],
+"quiz":[
+{"question":"Was ist das Ziel einer Erörterung?","options":["Eine spannende Geschichte erzählen","Kernaspekte herausarbeiten, damit der Leser urteilen kann","Einen Text Wort für Wort zusammenfassen","Ein Gedicht deuten"],"answer":1,"explain":"Die Erörterung macht die Topoi eines Sachverhalts sichtbar und ermöglicht ein Urteil."},
+{"question":"Welcher Arbeitsschritt verteilt die Topoi auf Einleitung, Hauptteil und Schluss?","options":["inventio","elocutio","dispositio","Niederschrift"],"answer":2,"explain":"Die dispositio ist die Planung des Aufbaus."},
+{"question":"Womit beginnt die Antithese im Hauptteil einer dialektischen Erörterung?","options":["Mit dem stärksten Gegenargument","Mit dem schwächsten Gegenargument","Mit dem Schluss","Mit der Synthese"],"answer":0,"explain":"Teil I, die Gegenposition, beginnt mit dem stärksten Argument."},
+{"question":"Was eignet sich als Beleg?","options":["Eine blosse Meinung","Eine Wiederholung der Behauptung","Eine rhetorische Frage","Eine Statistik oder ein Forschungsergebnis"],"answer":3,"explain":"Belege sind z. B. Statistiken, Forschungsergebnisse, Pressemeldungen oder Autoritäten."},
+{"question":"Wie ist der Hauptteil der dialektischen Erörterung gegliedert?","options":["Nur in Pro-Argumente","In einen Pro- und einen Kontra-Teil","In Einleitung und Schluss","In Zitate und Fragen"],"answer":1,"explain":"Die dialektische Erörterung stellt Pro und Kontra gegenüber."},
+{"question":"Was kann im Schluss stehen?","options":["Neue Argumente ohne Begründung","Nur das Thema als Frage","Bewertung, eigene Position, Ausblick","Eine Inhaltsangabe der Einleitung"],"answer":2,"explain":"Der Schluss bewertet, nimmt Stellung und kann einen Ausblick geben."}
+],
+"cloze":[
+{"sentence":"Die Kernaspekte eines Sachverhalts nennt man ___.","answer":"Topoi","hint":"Griechischer Plural"},
+{"sentence":"Der erste Arbeitsschritt ist die Stoffsammlung, lateinisch ___.","answer":"inventio","hint":"Lateinisch für Finden"},
+{"sentence":"Ein Argument besteht aus Behauptung, ___ und Beleg.","answer":"Begründung","hint":"Das Warum"},
+{"sentence":"Die eigene Position endet mit dem ___ Argument.","answer":"stärksten","hint":"Bleibt am besten im Gedächtnis"},
+{"sentence":"Ein Kompromiss nach Pro und Kontra heisst ___.","answer":"Synthese","hint":"Teil III des Hauptteils"}
+],
+"sequences":[{"prompt":"Bring die Arbeitsschritte der Erörterung in die richtige Reihenfolge.","items":["Stoffsammlung (inventio)","Planung des Aufbaus (dispositio)","Sprachliche Gestaltung (elocutio)","Niederschrift"]}],
+"exam":[
+{"question":"Ein Schüler schreibt: «Schuluniformen sind gut. Viele finden das.» Was ist das Hauptproblem?","options":["Die Einleitung ist zu lang.","Es fehlen eine echte Begründung und ein Beleg.","Das Argument ist zu stark.","Es ist ein Kontra-Argument."],"answer":1,"explain":"Eine Behauptung allein ist kein Argument. Begründung und Beleg fehlen."},
+{"question":"Du bist gegen längere Ladenöffnungszeiten. In welcher Reihenfolge stellst du die dialektische Erörterung dar?","options":["Erst deine Kontra-Argumente, dann die Pro-Argumente","Nur deine Kontra-Argumente","Synthese, dann Pro, dann Kontra","Erst die Pro-Argumente (Gegenposition), dann deine Kontra-Argumente"],"answer":3,"explain":"Zuerst kommt die Gegenposition (Antithese), danach die eigene Position (These)."},
+{"question":"Welche Einleitung passt am besten zum Thema «Sollen Hausaufgaben abgeschafft werden?»","options":["Hausaufgaben stressen, darum weg damit, denn Studien zeigen das.","Ich bin dafür.","Eine aktuelle Umfrage unter Eltern als Anlass, dann die Frage nach dem Sinn von Hausaufgaben.","Zuerst alle Pro- und Kontra-Argumente in Stichworten."],"answer":2,"explain":"Die Einleitung führt über einen Anlass hin und nennt die Frage, ohne Argumente vorwegzunehmen."},
+{"question":"Welcher Satz ist eine Synthese zum Thema Autoverbot in der Innenstadt?","options":["Autos sollen komplett erlaubt bleiben.","Die Innenstadt wird autofrei, Lieferverkehr bleibt zu festen Zeiten erlaubt.","Autos sind laut.","Ein Verbot ist sinnlos, weil es Autos gibt."],"answer":1,"explain":"Eine Synthese ist meist ein Kompromiss oder eine eingeschränkte These."},
+{"question":"Was unterscheidet die textgebundene von der freien Erörterung?","options":["Die textgebundene geht von einer Textvorlage mit strittiger Frage aus.","Die freie hat keinen Schluss.","Die textgebundene hat keine eigene Stellungnahme.","Es gibt keinen Unterschied."],"answer":0,"explain":"Die textgebundene Erörterung gibt zuerst die Gedanken der Vorlage wieder und nimmt dann Stellung."},
+{"question":"Dein Text springt zwischen Argumenten hin und her. Welcher Arbeitsschritt wurde vermutlich vernachlässigt?","options":["elocutio","Niederschrift","inventio","dispositio"],"answer":3,"explain":"Die dispositio plant den Aufbau. Ohne sie fehlt der rote Faden."}
+]
+}]}]}

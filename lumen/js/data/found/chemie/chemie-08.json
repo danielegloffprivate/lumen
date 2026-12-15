@@ -1,0 +1,230 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Warum sich Elementeigenschaften periodisch wiederholen",
+    "emoji": "🔁",
+    "summary": "Die Eigenschaften der Elemente kehren im Periodensystem regelmässig wieder. Die Ursache: Der Bau der Elektronenhülle wiederholt sich. Elemente mit gleich vielen Valenzelektronen verhalten sich chemisch ähnlich.",
+    "sources": [
+      { "kind": "url", "name": "Gesetz der Periodizität (Lernhelfer Schülerlexikon Chemie)", "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/chemie/artikel/gesetz-periodizitaet" },
+      { "kind": "url", "name": "Periodensystem (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Periodensystem" }
+    ]
+  },
+  "groups": [ { "title": "Die Ursache der Periodizität", "blocks": [
+  {
+    "title": "Gleiche Aussenelektronen, gleiches Verhalten",
+    "emoji": "🔁",
+    "lernziele": ["chemie-08"],
+    "sources": [ { "source": 1, "location": "Gesetz der Periodizität; Wertigkeit" }, { "source": 2, "location": "Aufbau der Elektronenhülle; Perioden; Gruppen" } ],
+    "overview": [
+      "Die Eigenschaften der Elemente wiederholen sich in regelmässigen Abständen. Das nennt man **Periodizität**. Schon Mendelejew formulierte dieses Gesetz, damals noch nach der Atommasse geordnet.",
+      "Die Ursache liegt im Bau der Atome: Kernladung und **Elektronenhülle**. Heute ordnet man nach der Ordnungszahl, also der Zahl der Protonen. Im neutralen Atom ist das auch die Zahl der Elektronen.",
+      "Die Elektronen füllen die Schalen in einem sich wiederholenden Muster. Mit jeder neuen Periode beginnt eine neue Schale. So haben Elemente einer Hauptgruppe gleich viele **Valenzelektronen**. Diese Aussenelektronen bestimmen das chemische Verhalten. Darum ähneln sich Elemente derselben Gruppe."
+    ],
+    "intro": {
+      "hook": "Natrium und Kalium sind verschieden schwer, reagieren aber fast gleich. Warum eigentlich?",
+      "why": "Mit dieser einen Idee kannst du das ganze Periodensystem lesen: Wer gleich viele Aussenelektronen hat, verhält sich ähnlich.",
+      "goals": [
+        "Du kannst die Ursache der Periodizität in einem Satz angeben.",
+        "Du kannst aus der Hauptgruppennummer die Zahl der Valenzelektronen ablesen.",
+        "Du kannst erklären, warum mit einer neuen Periode die Eigenschaften sprunghaft wechseln."
+      ]
+    },
+    "keyPoints": [
+      "Ursache der Periodizität: Die Elektronenkonfiguration, besonders die der Aussenschale, wiederholt sich periodisch.",
+      "Das chemische Verhalten wird von den Aussenelektronen (Valenzelektronen) bestimmt.",
+      "Hauptgruppennummer = Zahl der Valenzelektronen (Ausnahme: Helium mit 2 Elektronen in der VIII. Hauptgruppe).",
+      "Eine neue Periode beginnt, wenn Elektronen eine neue, höhere Schale besetzen. Periodennummer = Hauptquantenzahl der äussersten Elektronen.",
+      "Jede Periode endet mit einem Edelgas. Die Periodenlängen sind 2, 8, 8, 18, 18, 32, 32.",
+      "Mendelejew und Meyer ordneten 1869 nach Atommasse, ohne Protonen und Elektronen zu kennen. Heute ordnet man nach der Ordnungszahl."
+    ],
+    "examples": [
+      { "concept": "Alkalimetalle (I. Hauptgruppe)", "example": "Ein Valenzelektron. Sehr reaktiv. Sie bilden einfach positive Ionen wie $\\mathrm{Li^+}$ und $\\mathrm{Na^+}$ und Chloride mit gleicher Formel: LiCl, NaCl, KCl." },
+      { "concept": "Halogene (VII. Hauptgruppe)", "example": "Sieben Valenzelektronen. Sie nehmen ein Elektron auf und bilden $\\mathrm{F^-}$ oder $\\mathrm{Cl^-}$." },
+      { "concept": "Edelgase (VIII. Hauptgruppe)", "example": "Volle Aussenschale mit acht Elektronen (Helium: zwei). Sie gehen kaum Bindungen ein." },
+      { "concept": "Sprung beim Periodenwechsel", "example": "Von Neon zu Natrium ändern sich die Eigenschaften abrupt: Natrium besetzt als erstes Element eine neue Schale mit einem einzigen Elektron." },
+      { "concept": "Schalenkapazität", "example": "Eine Schale fasst höchstens $2n^2$ Elektronen: K = 2, L = 8, M = 18, N = 32." },
+      { "concept": "Mendelejews Vorhersagen", "example": "Aus dem Gesetz der Periodizität sagte er Eigenschaften unbekannter Elemente voraus: Gallium (Eka-Aluminium), Germanium (Eka-Silicium), Scandium (Eka-Bor)." }
+    ],
+    "story": {
+      "title": "Detektivin im Periodensystem",
+      "setting": "Du bist im Chemielabor und sollst herausfinden, warum manche Elemente wie Geschwister wirken.",
+      "ending": "Du hast den Fall gelöst: Die Aussenelektronen sind der Fingerabdruck jedes Elements.",
+      "scenes": [
+        { "heading": "Zwei verdächtige Metalle", "narration": ["Vor dir liegen Natrium und Kalium. Beide sind sehr reaktiv. Beide bilden Chloride mit der Formel XCl.", "Du schaust ins Periodensystem: Beide stehen in der I. Hauptgruppe. Beide haben **ein** Valenzelektron."],
+          "challenge": { "prompt": "Was erklärt ihr ähnliches Verhalten?", "options": ["Gleiche Atommasse", "Gleich viele Valenzelektronen", "Gleich viele Elektronenschalen"], "answer": 1, "explain": "Die Aussenelektronen bestimmen das chemische Verhalten. Natrium und Kalium haben beide eines.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+        { "heading": "Die alte Ordnung", "narration": ["Du liest: 1869 ordneten Mendelejew und Meyer die Elemente nach der Atommasse.", "Sie kannten weder Protonen noch Elektronen. Die eigentliche Ursache blieb ihnen verborgen."],
+          "challenge": { "prompt": "Wonach ordnet man das Periodensystem heute?", "options": ["Nach der Atommasse", "Nach der Dichte", "Nach der Ordnungszahl (Protonenzahl)"], "answer": 2, "explain": "Heute ordnet man nach der Ordnungszahl. Sie gibt die Zahl der Protonen und im neutralen Atom die der Elektronen an.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+        { "heading": "Der Sprung", "narration": ["Neon ist ein reaktionsträges Edelgas. Das nächste Element, Natrium, ist ein heftig reagierendes Metall.", "Der Grund: Bei Natrium beginnt eine **neue Schale**. Dort sitzt nur ein Elektron."],
+          "challenge": { "prompt": "Wann beginnt eine neue Periode?", "options": ["Wenn eine neue, höhere Schale besetzt wird", "Wenn ein Neutron dazukommt", "Nach jeweils acht Elementen, immer"], "answer": 0, "explain": "Eine neue Periode beginnt mit einer neuen Schale. Nicht alle Perioden haben acht Elemente: Die Längen sind 2, 8, 8, 18, 18, 32, 32.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+        { "heading": "Zählen statt raten", "narration": ["Chlor steht in der VII. Hauptgruppe. Also hat es sieben Valenzelektronen.", "Du prüfst eine weitere Probe: Ein Element der IV. Hauptgruppe."],
+          "challenge": { "prompt": "Wie viele Valenzelektronen hat ein Element der IV. Hauptgruppe?", "options": [], "answer": -1, "explain": "Hauptgruppennummer = Zahl der Valenzelektronen, also 4.", "exercise": { "kind": "number", "exprs": ["4"], "vars": [] } } },
+        { "heading": "Wie viel passt in eine Schale?", "narration": ["Eine Schale mit Hauptquantenzahl $n$ fasst höchstens $2n^2$ Elektronen. Für die K-Schale ($n = 1$) sind das $2 \\cdot 1^2 = 2$.", "Jetzt die M-Schale mit $n = 3$."],
+          "challenge": { "prompt": "Wie viele Elektronen fasst die M-Schale ($n = 3$) höchstens?", "options": [], "answer": -1, "explain": "$2 \\cdot 3^2 = 18$.", "exercise": { "kind": "number", "exprs": ["18"], "vars": [] } } },
+        { "heading": "Die Familie der Edlen", "narration": ["Am Ende jeder Periode steht ein Edelgas. Seine Aussenschale ist voll: acht Elektronen, bei Helium zwei.", "Andere Atome streben genau so eine Edelgaskonfiguration an. Alkalimetalle geben dafür ein Elektron ab, Halogene nehmen eines auf."],
+          "challenge": { "prompt": "Welches Ion bildet ein Halogen typischerweise?", "options": ["Ein einfach positives Ion", "Ein einfach negatives Ion", "Gar kein Ion"], "answer": 1, "explain": "Halogene haben sieben Valenzelektronen und nehmen eines auf, z. B. $\\mathrm{Cl^-}$.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+      ]
+    },
+    "terms": [
+      { "term": "Periodizität", "definition": "Die regelmässige Wiederkehr ähnlicher Elementeigenschaften im Periodensystem." },
+      { "term": "Ordnungszahl", "definition": "Zahl der Protonen im Kern; im neutralen Atom gleich der Zahl der Elektronen." },
+      { "term": "Valenzelektronen", "definition": "Die Elektronen der äussersten Schale; sie bestimmen das chemische Verhalten." },
+      { "term": "Periode", "definition": "Waagrechte Zeile; ihre Nummer entspricht der Hauptquantenzahl der äussersten Elektronen." },
+      { "term": "Gruppe", "definition": "Senkrechte Spalte; bei Hauptgruppen gibt die Nummer die Zahl der Valenzelektronen an." },
+      { "term": "Elektronenkonfiguration", "definition": "Die Verteilung der Elektronen auf die Schalen eines Atoms." },
+      { "term": "Edelgaskonfiguration", "definition": "Voll besetzte Aussenschale wie bei einem Edelgas; Atome streben sie durch Abgabe, Aufnahme oder Teilen von Elektronen an." },
+      { "term": "Gesetz der Periodizität", "definition": "Von Mendelejew formuliert: Elementeigenschaften ändern sich periodisch, damals in Abhängigkeit von der Atommasse." }
+    ],
+    "facts": [
+      { "statement": "Elemente derselben Hauptgruppe haben gleich viele Valenzelektronen.", "isTrue": true, "explain": "Darum verhalten sie sich chemisch ähnlich." },
+      { "statement": "Mendelejew erklärte die Periodizität mit der Zahl der Elektronen.", "isTrue": false, "explain": "Er kannte weder Protonen noch Elektronen; er ordnete nach der Atommasse." },
+      { "statement": "Eine neue Periode beginnt, wenn eine neue Elektronenschale besetzt wird.", "isTrue": true, "explain": "Darum ändern sich die Eigenschaften z. B. von Neon zu Natrium abrupt." },
+      { "statement": "Jede Periode enthält genau acht Elemente.", "isTrue": false, "explain": "Die Längen sind 2, 8, 8, 18, 18, 32, 32." },
+      { "statement": "Das chemische Verhalten wird vor allem von den Neutronen bestimmt.", "isTrue": false, "explain": "Entscheidend sind die Aussenelektronen." },
+      { "statement": "Helium steht in der VIII. Hauptgruppe, hat aber nur zwei Elektronen in der Aussenschale.", "isTrue": true, "explain": "Helium ist die Ausnahme der Regel Gruppennummer = Valenzelektronen." },
+      { "statement": "Jede Periode endet mit einem Edelgas.", "isTrue": true, "explain": "Am Periodenende ist die Aussenschale voll besetzt." },
+      { "statement": "Die L-Schale fasst höchstens 18 Elektronen.", "isTrue": false, "explain": "L hat $n = 2$, also $2 \\cdot 2^2 = 8$ Elektronen." },
+      { "statement": "Heute ist das Periodensystem nach der Ordnungszahl geordnet.", "isTrue": true, "explain": "Die Ordnungszahl ist die Protonenzahl." },
+      { "statement": "Alkalimetalle bilden einfach negative Ionen.", "isTrue": false, "explain": "Sie geben ihr eines Valenzelektron ab und bilden einfach positive Ionen." }
+    ],
+    "quiz": [
+      { "question": "Was ist die Ursache für die Periodizität der Elementeigenschaften?", "options": ["Die periodische Wiederkehr gleicher Aussenelektronenkonfigurationen", "Die zunehmende Atommasse", "Die Zahl der Neutronen", "Die Dichte der Elemente"], "answer": 0, "explain": "Die Schalen füllen sich in einem sich wiederholenden Muster; gleiche Aussenelektronen bedeuten ähnliches Verhalten." },
+      { "question": "Wie viele Valenzelektronen hat ein Element der VI. Hauptgruppe?", "options": ["2", "8", "6", "16"], "answer": 2, "explain": "Hauptgruppennummer = Zahl der Valenzelektronen." },
+      { "question": "Was gibt die Periodennummer an?", "options": ["Die Zahl der Valenzelektronen", "Die Hauptquantenzahl der äussersten Elektronen", "Die Zahl der Neutronen", "Die Wertigkeit"], "answer": 1, "explain": "Mit jeder Periode kommt eine neue Schale dazu." },
+      { "question": "Warum bilden LiCl, NaCl und KCl die gleiche Formel?", "options": ["Li, Na und K sind gleich schwer", "Sie stehen in derselben Periode", "Chlor ist ein Edelgas", "Li, Na und K haben je ein Valenzelektron"], "answer": 3, "explain": "Alkalimetalle bilden einfach positive Ionen, weil sie ein Valenzelektron haben." },
+      { "question": "Wonach ordneten Mendelejew und Meyer 1869?", "options": ["Nach der Atommasse", "Nach der Ordnungszahl", "Nach der Elektronenzahl", "Nach der Elektronegativität"], "answer": 0, "explain": "Protonen und Elektronen waren noch unbekannt." },
+      { "question": "Welche Periodenlängen hat das Periodensystem?", "options": ["8, 8, 8, 8, 8, 8, 8", "2, 8, 18, 32, 32, 18, 8", "2, 8, 8, 18, 18, 32, 32", "2, 6, 10, 14"], "answer": 2, "explain": "Von H (1) bis Og (118)." },
+      { "question": "Warum ändern sich die Eigenschaften von Neon zu Natrium sprunghaft?", "options": ["Natrium hat mehr Neutronen", "Bei Natrium wird eine neue Schale besetzt", "Neon ist ein Metall", "Natrium hat acht Valenzelektronen"], "answer": 1, "explain": "Natrium beginnt die 3. Periode mit einem Elektron in einer neuen Schale." }
+    ],
+    "cloze": [
+      { "sentence": "Elemente derselben Hauptgruppe haben gleich viele ___.", "answer": "Valenzelektronen", "hint": "Elektronen der Aussenschale" },
+      { "sentence": "Heute ordnet man das Periodensystem nach der ___.", "answer": "Ordnungszahl", "hint": "Zahl der Protonen" },
+      { "sentence": "Eine neue Periode beginnt, wenn eine neue ___ besetzt wird.", "answer": "Schale", "hint": "Elektronen-..." },
+      { "sentence": "Jede Periode endet mit einem ___.", "answer": "Edelgas", "hint": "volle Aussenschale" },
+      { "sentence": "Mendelejew und Meyer ordneten 1869 nach der ___.", "answer": "Atommasse", "hint": "nicht die Protonenzahl" },
+      { "sentence": "Eine Schale mit Hauptquantenzahl n fasst höchstens ___ Elektronen.", "answer": "2n^2", "hint": "Formel mit n" }
+    ],
+    "sequences": [
+      { "prompt": "Ordne die Perioden nach ihrer Länge, von der 1. bis zur 4. Periode.", "items": ["2 Elemente (H bis He)", "8 Elemente (Li bis Ne)", "8 Elemente (Na bis Ar)", "18 Elemente"] }
+    ],
+    "exam": [
+      { "question": "Welche Aussage erklärt am besten, warum Fluor und Chlor ähnlich reagieren?", "options": ["Beide sind Gase", "Beide haben sieben Valenzelektronen", "Beide stehen in der 2. Periode", "Beide haben gleich viele Schalen"], "answer": 1, "explain": "Beide sind Halogene mit sieben Valenzelektronen; sie bilden $\\mathrm{F^-}$ bzw. $\\mathrm{Cl^-}$." },
+      { "question": "Mendelejew sagte Eka-Silicium voraus. Welches Element ist das?", "options": ["Gallium", "Scandium", "Germanium", "Zinn"], "answer": 2, "explain": "Eka-Aluminium = Gallium, Eka-Silicium = Germanium, Eka-Bor = Scandium." },
+      { "question": "Warum konnten Mendelejew und Meyer die Ursache der Periodizität nicht erklären?", "options": ["Sie kannten den Aufbau des Atoms aus Protonen und Elektronen nicht", "Sie kannten keine Metalle", "Sie hatten keine Atommassen", "Es gab noch keine Gruppen"], "answer": 0, "explain": "Sie arbeiteten mit dem daltonschen Atommodell." },
+      { "question": "Ein Hauptgruppenelement steht in der 3. Periode und hat 2 Valenzelektronen. In welcher Hauptgruppe steht es?", "options": ["III", "I", "VI", "II"], "answer": 3, "explain": "Zahl der Valenzelektronen = Hauptgruppennummer = II." },
+      { "question": "Welche Aussage über Edelgase ist richtig?", "options": ["Sie haben immer acht Elektronen in der Aussenschale, auch Helium", "Sie stehen am Anfang jeder Periode", "Sie haben eine volle Aussenschale und gehen kaum Bindungen ein", "Sie bilden einfach positive Ionen"], "answer": 2, "explain": "Helium hat zwei Aussenelektronen; die anderen acht." },
+      { "question": "Wie viele Elektronen fasst die N-Schale ($n = 4$) höchstens?", "options": ["8", "18", "32", "16"], "answer": 2, "explain": "$2 \\cdot 4^2 = 32$." },
+      { "question": "Warum steigt die maximale Wertigkeit innerhalb jeder Periode wieder von vorne an?", "options": ["Weil die Zahl der Aussenelektronen in jeder Periode wieder von 1 bis 8 steigt", "Weil die Atommasse sinkt", "Weil die Neutronenzahl gleich bleibt", "Weil jede Periode gleich lang ist"], "answer": 0, "explain": "Die maximale Wertigkeit entspricht der Hauptgruppennummer und wiederholt sich in jeder Periode." },
+      { "question": "Welches Ion bildet ein Erdalkalimetall, um Edelgaskonfiguration zu erreichen?", "options": ["Einfach negativ", "Zweifach positiv", "Einfach positiv", "Zweifach negativ"], "answer": 1, "explain": "Erdalkalimetalle geben ihre zwei Valenzelektronen ab." },
+      { "question": "Welche Grösse legt die Stellung eines Elements in Periode und Gruppe fest?", "options": ["Die Dichte", "Die Atommasse allein", "Die Elektronenkonfiguration", "Der Schmelzpunkt"], "answer": 2, "explain": "Perioden und Gruppen ergeben sich aus der Besetzung der Elektronenschalen." }
+    ],
+    "math": { "formulas": [ { "name": "Schalenkapazität", "latex": "z_{max} = 2n^2", "explain": "Höchstzahl der Elektronen in der Schale mit Hauptquantenzahl n." } ], "workedExamples": [], "templates": [] }
+  },
+  {
+    "title": "Trends in Perioden und Gruppen erklären",
+    "emoji": "📉",
+    "lernziele": ["chemie-08"],
+    "sources": [ { "source": 1, "location": "Tendenzen innerhalb einer Periode und Hauptgruppe; Metalle, Nichtmetalle" }, { "source": 2, "location": "Atomradius; Ionisierungsenergie" } ],
+    "overview": [
+      "Nicht nur Ähnlichkeiten wiederholen sich. Auch die **Trends** laufen in jeder Periode gleich ab. Sie folgen aus Kernladung und Schalenaufbau.",
+      "In einer Periode bleiben die Aussenelektronen in derselben Schale. Die **Kernladung** steigt aber pro Element um ein Proton. Der Kern zieht die Elektronen stärker an. Der Atomradius sinkt, die Elektronegativität steigt, der Metallcharakter nimmt ab.",
+      "In einer Gruppe kommt nach unten jeweils eine Schale dazu. Die Aussenelektronen sind weiter vom Kern weg und besser **abgeschirmt**. Der Atomradius steigt, die Ionisierungsenergie sinkt, der Metallcharakter nimmt zu."
+    ],
+    "intro": {
+      "hook": "Kalium hat mehr Protonen als Lithium, gibt sein Aussenelektron aber leichter ab. Klingt paradox?",
+      "why": "Wer Kernladung und Abschirmung versteht, kann Radien, Reaktivität und Metallcharakter vorhersagen, ohne Tabellen auswendig zu lernen.",
+      "goals": [
+        "Du kannst die Trends innerhalb einer Periode mit der steigenden Kernladung erklären.",
+        "Du kannst die Trends innerhalb einer Gruppe mit zusätzlichen Schalen und Abschirmung erklären.",
+        "Du kannst Metalle und Nichtmetalle anhand ihrer Aussenelektronen unterscheiden."
+      ]
+    },
+    "keyPoints": [
+      "Periode, von links nach rechts: Kernladung steigt, Aussenelektronen bleiben in derselben Schale → Atomradius sinkt.",
+      "Periode: Elektronegativität und Elektronenaffinität steigen, Metallcharakter sinkt, Nichtmetallcharakter steigt.",
+      "Periode: Die erste Ionisierungsenergie steigt und ist beim Edelgas am höchsten.",
+      "Gruppe, von oben nach unten: Eine Schale mehr → Atomradius steigt.",
+      "Gruppe: Ionisierungsenergie und Elektronegativität sinken meist, weil die Aussenelektronen weiter weg und besser abgeschirmt sind.",
+      "Oxide wechseln in einer Periode von basisch (Metalloxide) zu sauer (die meisten Nichtmetalloxide)."
+    ],
+    "examples": [
+      { "concept": "Kalium gegen Lithium", "example": "Kalium gibt sein Valenzelektron leichter ab als Lithium, obwohl seine Kernladung höher ist. Die inneren Schalen schirmen es ab." },
+      { "concept": "Metalle links", "example": "Wenige Aussenelektronen, niedrige Ionisierungsenergie, positive Ionen. Bei Hauptgruppenelementen entspricht die Ionenladung der Gruppennummer." },
+      { "concept": "Nichtmetalle rechts", "example": "Viele Aussenelektronen, hohe Ionisierungsenergie, negative Ionen. Ihre Oxide reagieren in Wasser sauer." },
+      { "concept": "Halbmetalle", "example": "In den Hauptgruppen III bis V. Sie bilden wenige Ionen, eher gemeinsame Elektronenpaare. Ihre Oxide können sauer oder basisch sein." },
+      { "concept": "Dacheffekt", "example": "Die Wertigkeit gegenüber Wasserstoff steigt bis zur IV. Hauptgruppe und fällt dann wieder." }
+    ],
+    "story": {
+      "title": "Wettrennen durch die 3. Periode",
+      "setting": "Du wanderst von Natrium bis Argon durch die 3. Periode und beobachtest, wie sich die Atome verändern.",
+      "ending": "Du hast erkannt: Jede Periode spielt dasselbe Muster ab. Darum wiederholen sich die Eigenschaften.",
+      "scenes": [
+        { "heading": "Start bei Natrium", "narration": ["Natrium hat ein Aussenelektron. Es gibt es leicht ab. Natrium ist ein Metall.", "Du gehst ein Element weiter. Ein Proton mehr im Kern, die Aussenschale bleibt dieselbe."],
+          "challenge": { "prompt": "Was passiert mit dem Atomradius von links nach rechts in einer Periode?", "options": ["Er steigt", "Er sinkt", "Er bleibt gleich"], "answer": 1, "explain": "Die steigende Kernladung zieht die Elektronen derselben Schale stärker an.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+        { "heading": "Mitten in der Periode", "narration": ["Bei Silicium triffst du ein Halbmetall. Es bildet eher gemeinsame Elektronenpaare als Ionen.", "Der Metallcharakter hat abgenommen."],
+          "challenge": { "prompt": "Wie verändert sich der Metallcharakter innerhalb einer Periode nach rechts?", "options": ["Er nimmt ab", "Er nimmt zu", "Er schwankt zufällig"], "answer": 0, "explain": "Nach rechts nimmt der Nichtmetallcharakter zu.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+        { "heading": "Chlor, der Elektronenfänger", "narration": ["Chlor hat sieben Aussenelektronen. Es zieht Elektronen stark an und bildet $\\mathrm{Cl^-}$.", "Seine Elektronegativität ist hoch."],
+          "challenge": { "prompt": "Wie verhalten sich Elektronegativität und Elektronenaffinität in einer Periode?", "options": ["Beide sinken", "Beide steigen", "Nur die Masse steigt"], "answer": 1, "explain": "Grund ist die steigende Kernladung bei gleicher Schale.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+        { "heading": "Ziel Argon", "narration": ["Argon hat eine volle Aussenschale. Seine erste Ionisierungsenergie ist in der Periode am höchsten.", "Danach folgt Kalium in einer neuen Schale."],
+          "challenge": { "prompt": "Wo ist die erste Ionisierungsenergie in einer Periode am höchsten?", "options": ["Beim Alkalimetall", "Beim Halbmetall", "Beim Edelgas"], "answer": 2, "explain": "Sie steigt über die Periode und erreicht beim Edelgas ihr Maximum.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+        { "heading": "Abstieg in der Gruppe", "narration": ["Du gehst nun von Lithium nach unten zu Kalium. Mit jeder Stufe kommt eine Schale dazu.", "Das Aussenelektron sitzt weiter weg und ist besser abgeschirmt."],
+          "challenge": { "prompt": "Warum gibt Kalium sein Elektron leichter ab als Lithium?", "options": ["Kalium hat weniger Protonen", "Das Aussenelektron ist weiter weg und durch innere Schalen abgeschirmt", "Kalium ist ein Edelgas"], "answer": 1, "explain": "Trotz höherer Kernladung sinkt die Ionisierungsenergie nach unten.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+        { "heading": "Oxide im Wasser", "narration": ["Am Schluss testest du Oxide. Natriumoxid reagiert mit Wasser zu einem Hydroxid. Die meisten Nichtmetalloxide reagieren sauer."],
+          "challenge": { "prompt": "Wie ändert sich der Charakter der Oxide in einer Periode von links nach rechts?", "options": ["Von sauer zu basisch", "Von basisch zu sauer", "Er bleibt neutral"], "answer": 1, "explain": "Metalloxide sind basisch, die meisten Nichtmetalloxide sauer.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+      ]
+    },
+    "terms": [
+      { "term": "Kernladung", "definition": "Positive Ladung des Kerns; steigt pro Element um ein Proton." },
+      { "term": "Abschirmung", "definition": "Innere Schalen schwächen die Anziehung des Kerns auf die Aussenelektronen." },
+      { "term": "Atomradius", "definition": "Grösse des Atoms; sinkt in der Periode nach rechts, steigt in der Gruppe nach unten." },
+      { "term": "Ionisierungsenergie", "definition": "Energie, die nötig ist, um ein Elektron vom Atom abzutrennen." },
+      { "term": "Elektronegativität", "definition": "Fähigkeit eines Atoms, Bindungselektronen anzuziehen; steigt in der Periode nach rechts." },
+      { "term": "Metallcharakter", "definition": "Neigung, Elektronen abzugeben und positive Ionen zu bilden; nimmt in der Gruppe nach unten zu." },
+      { "term": "Halbmetall", "definition": "Element der Hauptgruppen III bis V mit Eigenschaften zwischen Metall und Nichtmetall." },
+      { "term": "Dacheffekt", "definition": "Die Wertigkeit gegenüber Wasserstoff steigt bis zur IV. Hauptgruppe und fällt danach." }
+    ],
+    "facts": [
+      { "statement": "In einer Periode steigt die Kernladung von Element zu Element um ein Proton.", "isTrue": true, "explain": "Die Aussenelektronen bleiben dabei in derselben Schale." },
+      { "statement": "Der Atomradius nimmt in einer Periode von links nach rechts zu.", "isTrue": false, "explain": "Er nimmt ab, weil die Kernladung steigt." },
+      { "statement": "In einer Gruppe steigt der Atomradius nach unten.", "isTrue": true, "explain": "Pro Stufe kommt eine Schale dazu." },
+      { "statement": "Die Ionisierungsenergie steigt in einer Gruppe nach unten.", "isTrue": false, "explain": "Sie sinkt meist, weil die Aussenelektronen weiter weg und besser abgeschirmt sind." },
+      { "statement": "Metalle haben wenige Aussenelektronen und eine niedrige Ionisierungsenergie.", "isTrue": true, "explain": "Darum bilden sie positive Ionen." },
+      { "statement": "Nichtmetalloxide reagieren in Wasser meist basisch.", "isTrue": false, "explain": "Die meisten reagieren sauer; Metalloxide basisch." },
+      { "statement": "Der Metallcharakter nimmt in einer Hauptgruppe nach unten zu.", "isTrue": true, "explain": "Schwerere Elemente zeigen eher metallische Eigenschaften." },
+      { "statement": "Halbmetalle stehen in den Hauptgruppen I und II.", "isTrue": false, "explain": "Sie stehen in den Hauptgruppen III bis V." },
+      { "statement": "Die Elektronegativität steigt in einer Periode nach rechts.", "isTrue": true, "explain": "Die stärkere Kernladung zieht Elektronen stärker an." },
+      { "statement": "Kalium gibt sein Valenzelektron schwerer ab als Lithium.", "isTrue": false, "explain": "Leichter, wegen grösserem Abstand und Abschirmung." }
+    ],
+    "quiz": [
+      { "question": "Warum sinkt der Atomradius innerhalb einer Periode?", "options": ["Die Zahl der Schalen nimmt ab", "Die Kernladung steigt bei gleicher Aussenschale", "Die Atommasse sinkt", "Die Neutronen ziehen die Elektronen an"], "answer": 1, "explain": "Mehr Protonen ziehen die Elektronen derselben Schale stärker an." },
+      { "question": "Warum steigt der Atomradius in einer Gruppe nach unten?", "options": ["Pro Stufe kommt eine Elektronenschale dazu", "Die Kernladung sinkt", "Die Valenzelektronen werden weniger", "Die Elektronegativität steigt"], "answer": 0, "explain": "Zusätzliche Schalen machen das Atom grösser." },
+      { "question": "Wo stehen die Metalle im Periodensystem?", "options": ["Rechts oben", "Nur in der VIII. Hauptgruppe", "Links", "Nur in der 1. Periode"], "answer": 2, "explain": "Metalle mit wenigen Aussenelektronen stehen links." },
+      { "question": "Welche Ladung hat das Ion eines Hauptgruppenmetalls der II. Hauptgruppe?", "options": ["2−", "1+", "3+", "2+"], "answer": 3, "explain": "Die Ionenladung entspricht der Gruppennummer." },
+      { "question": "Was ist Abschirmung?", "options": ["Innere Schalen schwächen die Kernanziehung auf die Aussenelektronen", "Neutronen blockieren Protonen", "Ein Edelgas schützt andere Atome", "Die Aussenschale ist voll"], "answer": 0, "explain": "Darum sinkt die Ionisierungsenergie in der Gruppe nach unten." },
+      { "question": "Welche Oxide reagieren mit Wasser zu Hydroxiden?", "options": ["Die meisten Nichtmetalloxide", "Metalloxide", "Edelgasoxide", "Halbmetalloxide immer"], "answer": 1, "explain": "Metalloxide sind basisch." },
+      { "question": "Was beschreibt der Dacheffekt?", "options": ["Atomradius steigt immer", "Wertigkeit gegenüber Wasserstoff steigt bis Hauptgruppe IV und fällt dann", "Elektronegativität fällt in der Periode", "Edelgase bilden ein Dach"], "answer": 1, "explain": "Die maximale Wertigkeit entspricht dagegen der Hauptgruppennummer." }
+    ],
+    "cloze": [
+      { "sentence": "In einer Periode steigt die ___, während die Aussenelektronen in derselben Schale bleiben.", "answer": "Kernladung", "hint": "Protonen" },
+      { "sentence": "In einer Gruppe nimmt der Atomradius nach unten ___.", "answer": "zu", "hint": "mehr Schalen" },
+      { "sentence": "Innere Schalen ___ die Aussenelektronen vom Kern ab.", "answer": "schirmen", "hint": "Abschirmung" },
+      { "sentence": "Die erste Ionisierungsenergie ist in einer Periode beim ___ am höchsten.", "answer": "Edelgas", "hint": "letztes Element der Periode" },
+      { "sentence": "Metalle bilden ___ Ionen.", "answer": "positive", "hint": "sie geben Elektronen ab" },
+      { "sentence": "Halbmetalle stehen in den Hauptgruppen III bis ___.", "answer": "V", "hint": "römische Zahl" }
+    ],
+    "sequences": [
+      { "prompt": "Ordne nach steigendem Atomradius innerhalb der I. Hauptgruppe.", "items": ["Lithium", "Natrium", "Kalium", "Rubidium"] }
+    ],
+    "exam": [
+      { "question": "Welche Kombination beschreibt den Trend in einer Periode von links nach rechts richtig?", "options": ["Radius steigt, Elektronegativität sinkt", "Radius sinkt, Elektronegativität steigt", "Radius sinkt, Metallcharakter steigt", "Radius steigt, Ionisierungsenergie steigt"], "answer": 1, "explain": "Steigende Kernladung bei gleicher Schale." },
+      { "question": "Kalium hat eine höhere Kernladung als Lithium. Trotzdem ist seine Ionisierungsenergie kleiner. Warum?", "options": ["Kalium hat weniger Elektronen", "Das Aussenelektron ist weiter vom Kern und stärker abgeschirmt", "Lithium ist ein Edelgas", "Kalium hat mehr Valenzelektronen"], "answer": 1, "explain": "Zusätzliche Schalen überwiegen die höhere Kernladung." },
+      { "question": "Welches Element der 3. Periode hat den grössten Atomradius?", "options": ["Argon", "Chlor", "Silicium", "Natrium"], "answer": 3, "explain": "Am Periodenanfang ist die Kernladung am kleinsten." },
+      { "question": "Warum verlaufen die Trends in jeder Periode nach dem gleichen Muster?", "options": ["Weil in jeder Periode eine neue Schale von 1 bis zur vollen Aussenschale gefüllt wird", "Weil alle Perioden gleich lang sind", "Weil die Atommasse konstant bleibt", "Weil es nur acht Elemente gibt"], "answer": 0, "explain": "Das wiederkehrende Auffüllen der Aussenschale verursacht die Periodizität." },
+      { "question": "Welche Aussage zu Nichtmetallen ist richtig?", "options": ["Sie stehen links", "Sie haben eine niedrige Ionisierungsenergie", "Sie haben viele Aussenelektronen und bilden negative Ionen", "Ihre Oxide sind meist basisch"], "answer": 2, "explain": "Ihre Oxide reagieren meist sauer." },
+      { "question": "Wie verändert sich die Elektronegativität in einer Hauptgruppe nach unten?", "options": ["Sie steigt stark", "Sie bleibt gleich", "Sie sinkt meist", "Sie wird null"], "answer": 2, "explain": "Grösserer Abstand und Abschirmung schwächen die Anziehung." },
+      { "question": "Welche Oxide liefert ein Element ganz links in einer Periode?", "options": ["Saure Oxide", "Basische Oxide", "Keine Oxide", "Immer neutrale Oxide"], "answer": 1, "explain": "Metalloxide bilden mit Wasser Hydroxide." },
+      { "question": "Wo ist der Nichtmetallcharakter innerhalb einer Gruppe am stärksten?", "options": ["Bei den schwersten Elementen", "Bei den leichtesten Elementen", "In der Mitte", "Überall gleich"], "answer": 1, "explain": "Der Metallcharakter nimmt nach unten zu." }
+    ],
+    "math": { "formulas": [], "workedExamples": [], "templates": [] }
+  }
+  ] } ]
+}

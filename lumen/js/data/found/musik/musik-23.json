@@ -1,0 +1,72 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Barock: von Monteverdi bis Bach","emoji":"🎻","summary":"Die Barockmusik von etwa 1600 bis 1750: neue Stile, neue Gattungen, drei Phasen – von Monteverdis Orfeo bis zu Bachs Tod.","sources":[
+{"kind":"url","name":"Barockmusik – Wikipedia","url":"https://de.wikipedia.org/wiki/Barockmusik"},
+{"kind":"url","name":"Claudio Monteverdi – Wikipedia","url":"https://de.wikipedia.org/wiki/Claudio_Monteverdi"},
+{"kind":"url","name":"Johann Sebastian Bach – Wikipedia","url":"https://de.wikipedia.org/wiki/Johann_Sebastian_Bach"}]},
+"groups":[{"title":"Barock: Entwicklung von Monteverdi bis Bach","blocks":[{
+"title":"Barock: Von Monteverdi bis Bach","emoji":"🎻","lernziele":["musik-23"],
+"sources":[{"source":1,"location":"Begriff, Merkmale, Phasen, Gattungen"},{"source":2,"location":"Leben und Werk"},{"source":3,"location":"Leben, Stationen, Einflüsse"}],
+"overview":[
+"Die Barockmusik dauert etwa von **1600 bis 1750**. Sie beginnt in Italien mit der Erfindung von Monodie und Oper. Als Endpunkt gilt oft der Tod von **Bach 1750**.",
+"Das Wort «barock» war zuerst ein **Schimpfwort**. Es soll von einer unregelmässigen, «warzigen» Perle kommen. Erst im 19. Jahrhundert wurde es zum neutralen Epochennamen.",
+"Das wichtigste Merkmal ist der **Generalbass** (Basso continuo). Ein Akkordinstrument wie Cembalo, Orgel oder Theorbe spielt die Harmonien. Ein Bassinstrument wie Gambe, Cello oder Fagott spielt die Basslinie. Deshalb heisst die Epoche auch «Generalbasszeitalter».",
+"Die Kirchentonarten schrumpfen auf **Dur und Moll**. Tonika, Dominante und Subdominante ordnen die Harmonik. Musik soll Gefühle darstellen: die **Affektdarstellung**.",
+"Die Entwicklung läuft in drei Phasen: **Frühbarock** um 1600 (Monteverdi, Schütz), **Hochbarock** ab etwa 1640 (Corelli, Lully, Purcell) und **Spätbarock** ab etwa 1690 (Vivaldi, Händel, Telemann, Bach)."],
+"intro":{"hook":"Stell dir vor: Ein Komponist bricht absichtlich die Regeln – und erfindet damit eine neue Epoche. Das war Monteverdi um 1600.","why":"Barock ist ein Kernkapitel der Musikgeschichte. Oper, Konzert, Dur und Moll – vieles, was du heute hörst, beginnt hier.","goals":["Du kannst die Epoche zeitlich einordnen (ca. 1600–1750).","Du kannst die drei Phasen mit typischen Komponisten nennen.","Du kannst zentrale Merkmale wie Generalbass, Monodie und seconda pratica erklären."]},
+"keyPoints":[
+"Barock: ca. 1600 bis 1750; Ende oft mit Bachs Tod 1750 gleichgesetzt.",
+"Start in Italien mit Monodie (Solostimme mit Begleitung) und Oper.",
+"Generalbass: Akkordinstrument plus Bassinstrument begleiten durchgehend.",
+"Prima pratica = regelhafte Polyphonie; seconda pratica = Textausdruck steht über den Regeln.",
+"Kirchentonarten werden zu Dur und Moll; Tonika, Dominante, Subdominante ordnen die Harmonik.",
+"Phasen: Frühbarock (Monteverdi, Schütz), Hochbarock ab ca. 1640 (Corelli, Lully, Purcell), Spätbarock ab ca. 1690 (Vivaldi, Händel, Bach)."],
+"examples":[
+{"concept":"Seconda pratica","example":"Monteverdi verteidigt im Vorwort seines 5. Madrigalbuchs seine kühnen Harmonien gegen den Kritiker Artusi. Der Text und sein Ausdruck sind wichtiger als die alten Satzregeln."},
+{"concept":"Frühe Oper","example":"Monteverdis «L'Orfeo» wird am 24. Februar 1607 in Mantua uraufgeführt. Seine letzte Oper «L'incoronazione di Poppea» folgt 1642 in Venedig."},
+{"concept":"Concerto grosso","example":"Eine kleine Solistengruppe (Concertino) wechselt sich mit dem ganzen Orchester (Tutti) ab – wie ein Gespräch zwischen einer Band und einem Chor. Die Form entsteht im späten 17. Jahrhundert."},
+{"concept":"Stile mischen im Spätbarock","example":"Bach schreibt Vivaldi-Konzerte für Tasteninstrument um (z. B. BWV 972), studiert Orgelwerke von Buxtehude und hört in Celle französische Hofmusik."}],
+"story":{"title":"Zeitreise durch 150 Jahre Barock","setting":"Du bist Musikreporter mit einer Zeitmaschine. Deine Reise führt von Mantua 1607 bis Leipzig 1750.","ending":"Du landest 1750 in Leipzig. Bach ist gestorben – und mit ihm endet die Epoche, die mit Monteverdi begann.","scenes":[
+{"heading":"Mantua, 1607","narration":["Du sitzt im Hof der Gonzaga. Auf der Bühne singt Orfeo allein. Unter ihm spielen nur ein Cembalo und ein Bassinstrument.","Der Text ist klar verständlich. Keine dichte Vielstimmigkeit mehr."],"challenge":{"prompt":"Wie nennt man diesen Stil – eine Solostimme mit Begleitung?","options":["Monodie","Fuge","Ricercar"],"answer":0,"explain":"Monodie ist eine Solostimme mit Begleitung. Sie steht am Anfang des Barock, zusammen mit der Oper."}},
+{"heading":"Ein Streit um Regeln","narration":["Du triffst den Kritiker Artusi. Er schimpft: Monteverdis Harmonien seien viel zu modern.","Monteverdi antwortet: Der Ausdruck des Textes zählt mehr als die alten Regeln."],"challenge":{"prompt":"Welchen Begriff prägt Monteverdi für seine Haltung?","options":["Prima pratica","Basso seguente","Seconda pratica"],"answer":2,"explain":"Die seconda pratica stellt den Textausdruck über die Regeln. Monteverdi nennt sie im Vorwort zu seinem 5. Madrigalbuch."}},
+{"heading":"Venedig, Markusdom","narration":["Es ist 1613. Monteverdi wird Kapellmeister am Markusdom. Er bleibt dort bis zu seinem Tod 1643.","Im Markusdom hörst du die Begleitung: Orgel für die Akkorde, ein Bassinstrument für die Basslinie."],"challenge":{"prompt":"Was beschreibt diese Begleitung?","options":["Concertino","Generalbass","Ritornell"],"answer":1,"explain":"Der Generalbass (Basso continuo) besteht aus einem Akkord- und einem Bassinstrument. Er prägt die Zeit von 1600 bis 1750."}},
+{"heading":"Rom, um 1690","narration":["Du hörst Musik von Corelli. Eine kleine Gruppe Solisten spielt. Dann setzt das ganze Orchester ein. Dann wieder die Solisten.","Dieses Wechselspiel zieht sich durch das ganze Stück."],"challenge":{"prompt":"Welche Gattung hörst du?","options":["Concerto grosso","Oratorium","Madrigal"],"answer":0,"explain":"Im Concerto grosso wechseln Concertino (Solistengruppe) und Tutti ab. Die Form entsteht im späten 17. Jahrhundert."}},
+{"heading":"Leipzig, 1723","narration":["Bach wird Thomaskantor in Leipzig. Vorher war er Hofkapellmeister in Köthen.","Auf seinem Pult liegen Abschriften: Konzerte von Vivaldi, Orgelwerke von Buxtehude."],"challenge":{"prompt":"Was zeigen diese Abschriften über Bach?","options":["Er kannte nur deutsche Musik.","Er lehnte die italienische Musik ab.","Er studierte italienische und deutsche Vorbilder."],"answer":2,"explain":"Bach schrieb Vivaldi-Konzerte um und studierte Buxtehude. Dazu kam die französische Hofmusik aus Celle."}}]},
+"terms":[
+{"term":"Generalbass (Basso continuo)","definition":"Durchgehende Begleitung aus einem Akkordinstrument (z. B. Cembalo, Orgel) und einem Bassinstrument (z. B. Cello, Gambe)."},
+{"term":"Monodie","definition":"Solostimme oder Soloinstrument mit Begleitung; entsteht um 1600 in Italien."},
+{"term":"Prima pratica","definition":"Der ältere, regelhafte polyphone Satzstil."},
+{"term":"Seconda pratica","definition":"Stil, in dem der Textausdruck über den Satzregeln steht; Begriff von Monteverdi."},
+{"term":"Affektdarstellung","definition":"Darstellung bestimmter Gefühlszustände mit festen musikalischen Figuren."},
+{"term":"Concerto grosso","definition":"Gattung, in der eine Solistengruppe (Concertino) und das ganze Orchester (Tutti) abwechseln."},
+{"term":"Concertato","definition":"Zusammenwirken unterschiedlicher Instrumental- und Vokalgruppen."}],
+"facts":[
+{"statement":"Als Endpunkt des Barock gilt oft der Tod von J. S. Bach 1750.","isTrue":true,"explain":"Die Epoche reicht bis etwa zur Mitte des 18. Jahrhunderts; Bachs Tod 1750 dient oft als Grenze."},
+{"statement":"Monteverdis «L'Orfeo» wurde 1607 in Mantua uraufgeführt.","isTrue":true,"explain":"Die Uraufführung war am 24. Februar 1607 in Mantua."},
+{"statement":"Das Wort «barock» war von Anfang an ein lobender Begriff für klare, schlichte Musik.","isTrue":false,"explain":"Es war zuerst abwertend gemeint – für das Gegenteil von schlicht und melodiös."},
+{"statement":"Monteverdi war ab 1613 Kapellmeister am Markusdom in Venedig.","isTrue":true,"explain":"Er blieb dort bis zu seinem Tod 1643."},
+{"statement":"Im Barock wurden die Kirchentonarten auf Dur und Moll reduziert.","isTrue":true,"explain":"Tonika, Dominante und Subdominante ordnen nun die Harmonik."},
+{"statement":"Bach war ab 1723 Hofkapellmeister in Köthen.","isTrue":false,"explain":"In Köthen war er 1717–1723. Ab 1723 war er Thomaskantor in Leipzig."},
+{"statement":"Lully gilt als typischer Vertreter des Frühbarock in Deutschland.","isTrue":false,"explain":"Lully gehört zum Hochbarock in Frankreich. Frühbarocker Deutscher ist Heinrich Schütz."},
+{"statement":"Der Begriff «seconda pratica» stammt von Bach.","isTrue":false,"explain":"Monteverdi verwendete ihn im Vorwort zu seinem 5. Madrigalbuch, im Streit mit Artusi."}],
+"quiz":[
+{"question":"Welche Zeitspanne umfasst die Barockmusik ungefähr?","options":["1450–1600","1600–1750","1750–1820","1820–1900"],"answer":1,"explain":"Sie beginnt um 1600 mit Monodie und Oper und endet um 1750."},
+{"question":"Welche Instrumente bilden typischerweise den Generalbass?","options":["Zwei Violinen","Trompete und Pauke","Akkordinstrument und Bassinstrument","Nur Singstimmen"],"answer":2,"explain":"Etwa Cembalo, Orgel oder Theorbe plus Gambe, Cello oder Fagott."},
+{"question":"Welche Monteverdi-Oper wurde 1642 in Venedig uraufgeführt?","options":["L'Orfeo","Dafne","Marienvesper","L'incoronazione di Poppea"],"answer":3,"explain":"Poppea kam 1642 in Venedig heraus. L'Orfeo stammt von 1607, die Marienvesper ist keine Oper."},
+{"question":"Wer gehört zum Frühbarock?","options":["Heinrich Schütz","Antonio Vivaldi","Georg Friedrich Händel","Georg Philipp Telemann"],"answer":0,"explain":"Schütz übertrug den italienischen Stil nach Deutschland. Die anderen gehören zum Spätbarock."},
+{"question":"Was bedeutet «Affektdarstellung»?","options":["Exakte Notation der Tempi","Darstellung von Gefühlszuständen mit musikalischen Figuren","Verbot von Dissonanzen","Improvisation ohne Noten"],"answer":1,"explain":"Bestimmte Figuren standen für bestimmte Gefühle – eine Art gemeinsames Vokabular."},
+{"question":"Wo war Bach von 1723 bis 1750 tätig?","options":["Weimar","Köthen","Leipzig","Arnstadt"],"answer":2,"explain":"Er war Thomaskantor in Leipzig und starb dort 1750."}],
+"cloze":[
+{"sentence":"Wegen der durchgehenden Begleitung heisst der Barock auch ___.","answer":"Generalbasszeitalter","hint":"Riemann prägte diesen Namen."},
+{"sentence":"Monteverdi verteidigte seine Musik gegen den Kritiker ___.","answer":"Artusi","hint":"Er fand Monteverdis Harmonien zu modern."},
+{"sentence":"Im Concerto grosso wechseln Concertino und ___ ab.","answer":"Tutti","hint":"Das ganze Orchester"},
+{"sentence":"Monteverdis Marienvesper erschien im Jahr ___.","answer":"1610","hint":"Drei Jahre nach dem Orfeo"},
+{"sentence":"Vivaldi verwendete in seinen Konzerten die ___form.","answer":"Ritornell","hint":"Ein wiederkehrender Tutti-Abschnitt"}],
+"sequences":[{"prompt":"Ordne die Ereignisse chronologisch.","items":["Uraufführung von L'Orfeo in Mantua (1607)","Monteverdi wird Kapellmeister am Markusdom (1613)","Bach widmet die Brandenburgischen Konzerte (1721)","Bach wird Thomaskantor in Leipzig (1723)","Bachs Tod in Leipzig (1750)"]}],
+"exam":[
+{"question":"Ein Komponist stellt den Ausdruck eines Textes bewusst über die Satzregeln und nimmt harte Dissonanzen in Kauf. Welcher Begriff und welche Person passen?","options":["Prima pratica – Palestrina","Seconda pratica – Monteverdi","Seconda pratica – Bach","Affektenlehre – Corelli"],"answer":1,"explain":"Monteverdi prägte «seconda pratica» im Streit mit Artusi. Die prima pratica ist der ältere, regelhafte Stil."},
+{"question":"Warum gilt Monteverdi als Schlüsselfigur für den Übergang zum Barock?","options":["Er erfand das Concerto grosso.","Er führte die Zwölftontechnik ein.","Sein Werk markiert die Wende von der Renaissance zum Barock, etwa mit früher Oper und seconda pratica.","Er schrieb die erste Sinfonie."],"answer":2,"explain":"Er verbindet Madrigaltradition mit neuen Formen wie Oper und dem textbetonten Stil."},
+{"question":"Du hörst ein Stück: eine Solostimme, darunter Cembalo und Cello, die Akkorde nach einer Bassstimme ergänzen. Welche Merkmale erkennst du?","options":["Monodie mit Generalbass","Fuge mit Tutti","Gregorianischer Choral","Concerto grosso ohne Begleitung"],"answer":0,"explain":"Solostimme mit Begleitung = Monodie; Akkord- plus Bassinstrument = Generalbass."},
+{"question":"Welche Zuordnung von Komponist, Land und Phase ist richtig?","options":["Purcell – Italien – Frühbarock","Lully – Frankreich – Hochbarock","Schütz – England – Spätbarock","Vivaldi – Deutschland – Frühbarock"],"answer":1,"explain":"Lully prägte im Hochbarock einen französischen Stil mit Betonung des Tanzes. Purcell war Engländer, Schütz Deutscher im Frühbarock, Vivaldi Italiener im Spätbarock."},
+{"question":"Was zeigt der Vergleich von Monteverdi (um 1600) und Bach (um 1750) über die Entwicklung der Epoche?","options":["Der Generalbass verschwindet schon um 1620.","Die Musik kehrt zu den Kirchentonarten zurück.","Die Oper wird im Spätbarock verboten.","Aus neuen italienischen Anfängen wird ein Stil, in dem Komponisten Einflüsse verschiedener Länder aufnehmen."],"answer":3,"explain":"Der Barock beginnt in Italien. Im Spätbarock verbinden Komponisten wie Händel, Telemann und Couperin nationale Stile; Bach studierte italienische, französische und deutsche Vorbilder."},
+{"question":"Welche Aussage zur Harmonik im Barock ist korrekt?","options":["Die Kirchentonarten werden auf Dur und Moll reduziert, geordnet durch Tonika, Dominante und Subdominante.","Es gibt nur noch die dorische Tonart.","Harmonik spielt keine Rolle mehr, nur noch Rhythmus.","Die Zwölftonreihe ersetzt die Tonarten."],"answer":0,"explain":"Dur-Moll-Tonalität mit den drei Hauptfunktionen ist ein zentrales Merkmal des Barock."}]
+}]}]}

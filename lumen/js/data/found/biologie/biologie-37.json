@@ -1,0 +1,289 @@
+{
+  "format": "lumen-pack",
+  "version": 2,
+  "topic": {
+    "title": "Biotische und abiotische Faktoren und die Biozönose",
+    "emoji": "🌿",
+    "summary": "Welche unbelebten und belebten Umweltfaktoren auf Lebewesen wirken, wie Toleranzkurven funktionieren und wie Beziehungen zwischen Arten die Biozönose prägen.",
+    "sources": [
+      { "kind": "url", "name": "Abiotische Umweltfaktoren – Wikipedia", "url": "https://de.wikipedia.org/wiki/Abiotische_Umweltfaktoren" },
+      { "kind": "url", "name": "Ökologische Potenz – Wikipedia", "url": "https://de.wikipedia.org/wiki/%C3%96kologische_Potenz" },
+      { "kind": "url", "name": "Biotische Faktoren • Definition, Tabelle und Beispiele · Studyflix", "url": "https://studyflix.de/biologie-schueler/biotische-faktoren-2451" }
+    ]
+  },
+  "groups": [
+    {
+      "title": "Umweltfaktoren und ihre Wirkung auf die Biozönose",
+      "blocks": [
+        {
+          "title": "Abiotische Faktoren und Toleranz",
+          "emoji": "🌡️",
+          "lernziele": ["biologie-37"],
+          "sources": [
+            { "source": 1, "location": "Definition, Liste der Faktoren, Temperatur" },
+            { "source": 2, "location": "Toleranzkurve, euryök/stenök, physiologische vs. ökologische Potenz, Zeigerarten" },
+            { "source": 3, "location": "Abschnitt Abiotische Faktoren, Biotop" }
+          ],
+          "overview": [
+            "**Abiotische Faktoren** sind Umweltfaktoren, an denen keine Lebewesen sichtbar beteiligt sind. Beispiele: Temperatur, Licht, Wasser, pH-Wert, Salzgehalt, Wind. Zusammen bilden sie den unbelebten Teil eines Ökosystems, das **Biotop**.",
+            "Jede Art erträgt einen Faktor nur in einem bestimmten Bereich. Das zeigt die **Toleranzkurve**: Optimum in der Mitte, Pessimum an den Rändern, Minimum und Maximum als Grenzen. Arten mit breitem Bereich heissen euryök, mit engem Bereich stenök.",
+            "Ob eine Art in einer Biozönose vorkommt, hängt nicht nur von den abiotischen Faktoren ab. **Konkurrenz** verschiebt den Bereich, den eine Art tatsächlich besiedelt. Darum unterscheidet man physiologische und ökologische Potenz."
+          ],
+          "intro": {
+            "hook": "Warum lebt die Forelle nur in kühlen Bächen, die Waldkiefer aber auf trockenem Sand und im Moor?",
+            "why": "Abiotische Faktoren entscheiden, welche Arten an einem Ort überhaupt leben können. Damit bestimmen sie die Zusammensetzung der Biozönose.",
+            "goals": [
+              "Du kannst abiotische Faktoren nennen und in Gruppen ordnen.",
+              "Du kannst eine Toleranzkurve mit Optimum, Pessimum, Minimum und Maximum erklären.",
+              "Du kannst euryöke und stenöke Arten mit Beispielen unterscheiden.",
+              "Du kannst erklären, warum physiologische und ökologische Potenz verschieden sind."
+            ]
+          },
+          "keyPoints": [
+            "Abiotisch = unbelebt: Klima, Licht, Wasser, Boden, Relief, Feuer, chemische und mechanische Faktoren.",
+            "Die abiotischen Faktoren bilden zusammen das Biotop.",
+            "Zu hohe oder zu tiefe Temperatur bremst oder stoppt den Stoffwechsel: Kälte- oder Hitzestarre, schliesslich Kälte- oder Hitzetod.",
+            "Toleranzkurve: Optimum = höchste Vitalität und Fortpflanzung; Pessimum = keine Fortpflanzung, kein wirksames Wachstum; Minimum und Maximum = Grenzen des Überlebens.",
+            "Euryök = breiter Toleranzbereich (Waldkiefer, Löwenzahn). Stenök = enger Toleranzbereich (Forelle, Koala).",
+            "Physiologische Potenz: im Experiment ohne Konkurrenz. Ökologische Potenz: der Bereich, den die Art unter Konkurrenz wirklich besiedelt.",
+            "Stenöke Arten eignen sich als Zeigerarten für bestimmte Biotope."
+          ],
+          "examples": [
+            { "concept": "Thermische Faktoren", "example": "Strahlung, Luft- und Bodentemperatur gehören zum Klima und wirken auf jedes Lebewesen." },
+            { "concept": "Relief", "example": "Ein steiler Südhang bekommt länger und stärker Sonne als ein Nordhang. Eine Wetterseite ist dem Wind stärker ausgesetzt." },
+            { "concept": "Stenotherm", "example": "Die Forelle überlebt nur in einem bestimmten Bereich der Wassertemperatur." },
+            { "concept": "Euryök", "example": "Die Waldkiefer wächst auf trockenen Sandböden und auch an feuchten Moorstandorten." },
+            { "concept": "Stenophag", "example": "Der Koala frisst nur Eukalyptusblätter. Bei der Nahrung ist er stenök." },
+            { "concept": "Zeigerarten", "example": "Bestimmte Pflanzen zeigen den Salzgehalt oder den Säuregrad eines Gewässers an." }
+          ],
+          "story": {
+            "title": "Feldtag am Bach",
+            "setting": "Du begleitest eine Gruppe, die einen Bach, einen Südhang und ein Moor untersucht.",
+            "ending": "Am Abend weisst du: Die unbelebte Umwelt legt fest, wer hier leben kann. Die Konkurrenz entscheidet mit, wer wirklich da ist.",
+            "scenes": [
+              {
+                "heading": "Das Messset",
+                "narration": ["Du packst Thermometer, pH-Streifen und Lichtmesser aus. Alles misst Dinge ohne Leben: Temperatur, Säuregrad, Licht."],
+                "challenge": { "prompt": "Was misst du gerade?", "options": ["Biotische Faktoren", "Abiotische Faktoren", "Die Biozönose"], "answer": 1, "explain": "Temperatur, pH und Licht sind unbelebte, also abiotische Faktoren.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Zwei Hänge",
+                "narration": ["Der Südhang ist trocken und heiss. Der Nordhang bleibt kühl. Hangrichtung und Steilheit verändern, wie lange und wie stark die Sonne scheint."],
+                "challenge": { "prompt": "Zu welcher Gruppe abiotischer Faktoren gehören Hangrichtung und Steilheit?", "options": ["Relief", "Chemische Faktoren", "Feuer"], "answer": 0, "explain": "Hangrichtung, Hangneigung und Lage zur Umgebung gehören zum Relief.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Die Forelle",
+                "narration": ["Im kühlen Oberlauf findest du Forellen. Weiter unten, wo das Wasser wärmer ist, fehlen sie. Die Forelle erträgt nur einen engen Temperaturbereich."],
+                "challenge": { "prompt": "Wie nennt man die Forelle bezüglich Temperatur?", "options": ["Eurytherm", "Stenotherm", "Stenophag"], "answer": 1, "explain": "Steno = eng, -therm = Temperatur. Die Forelle ist stenotherm.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Die Toleranzkurve",
+                "narration": ["Du zeichnest für die Forelle eine Kurve: Vitalität gegen Temperatur. In der Mitte ist sie am höchsten. Zu den Rändern hin wächst sie kaum noch und pflanzt sich nicht fort. Ausserhalb der Grenzen stirbt sie."],
+                "challenge": { "prompt": "Wie heisst die Zone nahe den Grenzen, in der keine Fortpflanzung mehr möglich ist?", "options": ["Optimum", "Präferendum", "Pessimum"], "answer": 2, "explain": "Im Pessimum ist weder Fortpflanzung noch wirksames Wachstum möglich.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Kiefer im Moor",
+                "narration": ["Im Moor steht eine Waldkiefer. Du kennst sie auch von trockenen Sandböden. Sie erträgt eine sehr grosse Spanne an Bodenfeuchte."],
+                "challenge": { "prompt": "Was beschreibt die Waldkiefer am besten?", "options": ["Euryök bezüglich Bodenfeuchte", "Stenök bezüglich Bodenfeuchte", "Stenohalin"], "answer": 0, "explain": "Ein breiter Toleranzbereich heisst euryök.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Labor gegen Natur",
+                "narration": ["Im Gewächshaus wächst eine Pflanze ohne Nachbarn bei vielen Feuchtewerten gut. Draussen findest du sie nur in einem Teil davon. Andere Arten verdrängen sie."],
+                "challenge": { "prompt": "Der Bereich, den die Art draussen unter Konkurrenz besiedelt, ist die …", "options": ["physiologische Potenz", "ökologische Potenz", "Präferendum"], "answer": 1, "explain": "Die ökologische Potenz gilt unter Konkurrenz. Die physiologische Potenz wird ohne Konkurrenz im Experiment gemessen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Abiotische Faktoren", "definition": "Umweltfaktoren, an denen Lebewesen nicht sichtbar beteiligt sind, z. B. Temperatur, Licht, Wasser, pH-Wert." },
+            { "term": "Biotop", "definition": "Der Lebensraum, gebildet aus den abiotischen Faktoren." },
+            { "term": "Toleranzkurve", "definition": "Darstellung, wie ein Organismus auf die Stärke eines Umweltfaktors reagiert; auch Gedeihkurve." },
+            { "term": "Optimum", "definition": "Punkt der grössten Vitalität und Fortpflanzung." },
+            { "term": "Präferendum", "definition": "Bereich um das Optimum, in dem der Organismus ohne Konkurrenz bevorzugt lebt." },
+            { "term": "Pessimum", "definition": "Zonen nahe den Grenzen; weder Fortpflanzung noch wirksames Wachstum möglich." },
+            { "term": "Minimum / Maximum", "definition": "Kritische Grenzwerte (Kardinalpunkte) des Toleranzbereichs; ausserhalb kein Überleben." },
+            { "term": "Euryök", "definition": "Mit breitem Toleranzbereich gegenüber einem Faktor (eurypotent)." },
+            { "term": "Stenök", "definition": "Mit engem Toleranzbereich gegenüber einem Faktor (stenopotent)." },
+            { "term": "Ökologische Potenz", "definition": "Bereich eines Umweltfaktors, in dem eine Art unter Konkurrenz tatsächlich vorkommt." }
+          ],
+          "facts": [
+            { "statement": "Licht ist ein abiotischer Faktor.", "isTrue": true, "explain": "Licht ist unbelebt. Es dient als Energiequelle und Reiz und ist für die Fotosynthese nötig." },
+            { "statement": "Der pH-Wert des Wassers ist ein biotischer Faktor.", "isTrue": false, "explain": "Der pH-Wert ist ein chemischer, also abiotischer Faktor." },
+            { "statement": "Feuer zählt zu den abiotischen Faktoren.", "isTrue": true, "explain": "Viele Organismen sind an wiederkehrende Brände angepasst." },
+            { "statement": "Im Pessimum pflanzt sich ein Organismus am besten fort.", "isTrue": false, "explain": "Das gilt für das Optimum. Im Pessimum ist keine Fortpflanzung möglich." },
+            { "statement": "Ausserhalb von Minimum und Maximum kann ein Organismus nicht überleben.", "isTrue": true, "explain": "Minimum und Maximum begrenzen den Toleranzbereich." },
+            { "statement": "Der Löwenzahn hat eine breite Toleranz gegenüber Bodenbedingungen.", "isTrue": true, "explain": "Er gilt als euryöke Art." },
+            { "statement": "Der Koala ist euryphag.", "isTrue": false, "explain": "Er frisst nur Eukalyptusblätter und ist damit stenophag." },
+            { "statement": "Die physiologische Potenz misst man unter Konkurrenz im Freiland.", "isTrue": false, "explain": "Sie wird im Experiment ohne Konkurrenz gemessen. Unter Konkurrenz spricht man von ökologischer Potenz." },
+            { "statement": "Stenöke Arten eignen sich als Zeigerarten.", "isTrue": true, "explain": "Ihr Vorkommen ist typisch für bestimmte Biotope." },
+            { "statement": "Zu tiefe Temperatur kann zur Kältestarre führen.", "isTrue": true, "explain": "Der Stoffwechsel wird eingeschränkt oder hört ganz auf." }
+          ],
+          "quiz": [
+            { "question": "Welcher Faktor ist abiotisch?", "options": ["Konkurrenz um Licht", "Bodentemperatur", "Parasitismus", "Räuber"], "answer": 1, "explain": "Bodentemperatur ist ein thermischer, unbelebter Faktor." },
+            { "question": "Was gehört zu den hygrischen Faktoren?", "options": ["Strahlung", "Niederschlag", "Blitz", "Hangneigung"], "answer": 1, "explain": "Hygrische Faktoren betreffen Feuchte: Luftfeuchte, Niederschlag, Schneedecke." },
+            { "question": "Was ist das Optimum?", "options": ["Die Grenze des Überlebens", "Der Punkt grösster Vitalität und Fortpflanzung", "Die Zone ohne Fortpflanzung", "Der Bereich unter Konkurrenz"], "answer": 1, "explain": "Am Optimum sind Vitalität und Fortpflanzung am grössten." },
+            { "question": "Welches Tier ist ein Beispiel für eine stenotherme Art?", "options": ["Ratte", "Schwein", "Forelle", "Löwenzahn"], "answer": 2, "explain": "Die Forelle lebt nur in bestimmten Wassertemperaturen." },
+            { "question": "Wofür steht die Endung -halin?", "options": ["Temperatur", "Salzgehalt", "Nahrung", "Wassertiefe"], "answer": 1, "explain": "Euryhalin und stenohalin beziehen sich auf den Salzgehalt." },
+            { "question": "Was ist ein mechanischer abiotischer Faktor?", "options": ["Schneelast", "CO₂-Gehalt", "Humusgehalt", "Grundwasserstand"], "answer": 0, "explain": "Wind, räumliche Enge und Schneelast sind mechanische Faktoren." },
+            { "question": "Warum weicht die ökologische Potenz oft von der physiologischen ab?", "options": ["Wegen Messfehlern", "Wegen Konkurrenz durch andere Arten", "Weil das Licht fehlt", "Weil Tiere wandern"], "answer": 1, "explain": "Unter Konkurrenz besiedelt eine Art oft nur einen Teil ihres physiologisch möglichen Bereichs." }
+          ],
+          "cloze": [
+            { "sentence": "Die abiotischen Faktoren bilden zusammen das ___.", "answer": "Biotop", "hint": "Lebensraum" },
+            { "sentence": "Der Punkt grösster Vitalität auf der Toleranzkurve heisst ___.", "answer": "Optimum", "hint": "lat. das Beste" },
+            { "sentence": "Eine Art mit breitem Toleranzbereich nennt man ___.", "answer": "euryök", "hint": "eury = breit" },
+            { "sentence": "Die Forelle ist ___, weil sie nur bestimmte Wassertemperaturen erträgt.", "answer": "stenotherm", "hint": "steno + Temperatur" },
+            { "sentence": "Zu hohe Temperatur kann zur ___ und schliesslich zum Hitzetod führen.", "answer": "Hitzestarre", "hint": "Gegenstück zur Kältestarre" },
+            { "sentence": "Stenöke Arten dienen als ___, weil sie typisch für bestimmte Biotope sind.", "answer": "Zeigerarten", "hint": "Sie zeigen etwas an." }
+          ],
+          "sequences": [
+            { "prompt": "Ordne die Bereiche der Toleranzkurve vom unteren Grenzwert bis zur Mitte.", "items": ["Minimum", "Pessimum", "Präferendum", "Optimum"] }
+          ],
+          "exam": [
+            { "question": "Eine Pflanze wächst im Gewächshaus ohne Nachbarn von trocken bis nass. Im Freiland kommt sie nur an trockenen Stellen vor. Beste Erklärung?", "options": ["Ihre physiologische Potenz ist kleiner als die ökologische.", "Konkurrenz engt ihre ökologische Potenz ein.", "Sie ist stenök bezüglich Bodenfeuchte.", "Im Freiland fehlt Licht."], "answer": 1, "explain": "Die ökologische Potenz (unter Konkurrenz) kann deutlich enger sein als die physiologische." },
+            { "question": "Welche Aussage zur Toleranzkurve ist korrekt?", "options": ["Im Pessimum ist die Fortpflanzung maximal.", "Minimum und Maximum heissen auch Kardinalpunkte.", "Das Präferendum liegt ausserhalb des Toleranzbereichs.", "Das Optimum liegt am Rand der Kurve."], "answer": 1, "explain": "Minimum und Maximum sind die Kardinalpunkte, die den Toleranzbereich begrenzen." },
+            { "question": "Warum ist ein stenökes Lebewesen ein guter Bioindikator?", "options": ["Es kommt überall vor.", "Sein Vorkommen ist typisch für bestimmte Bedingungen.", "Es frisst alles.", "Es erträgt jede Temperatur."], "answer": 1, "explain": "Weil es nur unter engen Bedingungen lebt, verrät sein Vorkommen diese Bedingungen." },
+            { "question": "Welche Paarung ist richtig?", "options": ["Klima – Humusgehalt", "Boden – Korngrösse", "Relief – CO₂-Gehalt", "Mechanisch – Strahlung"], "answer": 1, "explain": "Korngrösse, Humusgehalt und Ausgangsgestein gehören zum Faktor Boden." },
+            { "question": "Ein Südhang und ein Nordhang tragen verschiedene Pflanzen. Welcher abiotische Faktor erklärt das am direktesten?", "options": ["Relief, das Sonneneinstrahlung und Temperatur verändert", "Parasitismus", "Konkurrenz um Partner", "Feuer"], "answer": 0, "explain": "Die Hangrichtung bestimmt Dauer und Stärke der Sonneneinstrahlung." },
+            { "question": "Ratten und Schweine fressen sehr Verschiedenes. Wie nennt man das?", "options": ["Stenophag", "Euryphag", "Stenohalin", "Eurytherm"], "answer": 1, "explain": "Eury = breit, -phag = Nahrung." },
+            { "question": "Was passiert mit einem Organismus, wenn die Temperatur weit unter sein Minimum fällt?", "options": ["Er erreicht sein Optimum.", "Der Stoffwechsel kommt zum Erliegen, es droht der Kältetod.", "Er wird euryök.", "Nichts, Temperatur ist biotisch."], "answer": 1, "explain": "Ausserhalb des Toleranzbereichs ist kein Überleben möglich." },
+            { "question": "Welche Eigenschaft zeigen stenöke Arten laut Toleranzkurve?", "options": ["Niedrige Vitalität im Optimum", "Hohe Vitalität im Optimum, die ausserhalb schnell abfällt", "Gleiche Vitalität überall", "Kein Optimum"], "answer": 1, "explain": "Stenöke Arten sind im Optimum sehr vital, fallen ausserhalb aber rasch ab." },
+            { "question": "Wie beeinflussen abiotische Faktoren die Biozönose am grundlegendsten?", "options": ["Sie legen fest, welche Arten an einem Ort überhaupt überleben können.", "Sie bestimmen, wer mit wem in Symbiose lebt.", "Sie ersetzen die Konkurrenz.", "Sie wirken nur auf Pflanzen."], "answer": 0, "explain": "Jede Art braucht Werte innerhalb ihres Toleranzbereichs. Arten ausserhalb fehlen in der Biozönose." }
+          ],
+          "math": { "formulas": [], "workedExamples": [], "templates": [] }
+        },
+        {
+          "title": "Biotische Faktoren in der Biozönose",
+          "emoji": "🦊",
+          "lernziele": ["biologie-37"],
+          "sources": [
+            { "source": 3, "location": "Definition, Tabelle, Beziehungen, Nahrungsbeziehungen, Selektionsfaktoren" }
+          ],
+          "overview": [
+            "**Biotische Faktoren** sind Einflüsse der belebten Umwelt. Es sind die Beziehungen zwischen Lebewesen in einem Ökosystem. Sie wirken auf Wachstum, Überleben und Fortpflanzung.",
+            "Man teilt sie nach den beteiligten Arten ein: **intraspezifisch** (innerhalb einer Art) oder **interspezifisch** (zwischen Arten). Und nach der Wirkung: Vorteil (+), Nachteil (−) oder neutral (0).",
+            "Die **Biozönose** ist die Gemeinschaft aller Lebewesen eines Ökosystems. Biotische Faktoren wirken in ihr. Sie stehen in Wechselwirkung mit den abiotischen Faktoren."
+          ],
+          "intro": {
+            "hook": "Löwe und Hyäne jagen dieselbe Beute. Wer verliert, muss ausweichen. Warum?",
+            "why": "Wer in einer Biozönose lebt, hängt nicht nur von Temperatur oder Wasser ab, sondern auch von Konkurrenten, Räubern, Parasiten und Partnern.",
+            "goals": [
+              "Du kannst biotische Faktoren als intra- oder interspezifisch einordnen.",
+              "Du kannst Beziehungen mit +/−/0 beschreiben.",
+              "Du kannst erklären, wie Konkurrenz und Räuber-Beute-Beziehungen Populationen beeinflussen.",
+              "Du kannst Nahrungsbeziehungen mit Produzenten, Konsumenten und Destruenten beschreiben."
+            ]
+          },
+          "keyPoints": [
+            "Konkurrenz (−/−): gleiche Ressourcen wie Nahrung, Licht, Wasser, Nistplätze, Reviere, Partner. Intra- und interspezifisch.",
+            "Symbiose (+/+): Madenhacker entfernt Parasiten vom Elefanten.",
+            "Parasitismus (+/−): Parasit profitiert, Wirt wird geschädigt. Zecke, Kuckuck.",
+            "Räuber-Beute (+/−): Die Lotka-Volterra-Regeln beschreiben die Schwankungen der Populationen.",
+            "Kommensalismus (+/0), Amensalismus (0/−), Parabiose (+/+).",
+            "Bei interspezifischer Konkurrenz kann die schwächere Art in eine andere ökologische Nische ausweichen.",
+            "Nahrungsbeziehungen: Produzenten, Konsumenten, Destruenten."
+          ],
+          "examples": [
+            { "concept": "Interspezifische Konkurrenz", "example": "Löwen und Hyänen konkurrieren in der Savanne um Beute." },
+            { "concept": "Intraspezifische Konkurrenz", "example": "Löwenmännchen kämpfen um Weibchen." },
+            { "concept": "Kommensalismus", "example": "Geier fressen Aas von Tieren, die sie nicht selbst getötet haben." },
+            { "concept": "Amensalismus", "example": "Grosse Säugetiere zertrampeln kleine Pflanzen und Insekten." },
+            { "concept": "Parabiose", "example": "Vögel fressen Insekten, die von Rindern angelockt werden. Die Rinder werden dadurch weniger geplagt." },
+            { "concept": "Soziale Verbände", "example": "Ein Fischschwarm wirkt grösser. Bei einem Angriff überleben mehr Tiere." }
+          ],
+          "story": {
+            "title": "Eine Woche in der Savanne",
+            "setting": "Du begleitest eine Forschungsgruppe und notierst, wie die Lebewesen aufeinander wirken.",
+            "ending": "Du siehst: Jede Art in der Biozönose ist Teil eines Netzes aus Vorteilen und Nachteilen.",
+            "scenes": [
+              {
+                "heading": "Streit um die Beute",
+                "narration": ["Ein Löwenrudel und Hyänen streiten um ein Gnu. Beide wollen dieselbe Nahrung. Beide verlieren dabei Kraft."],
+                "challenge": { "prompt": "Welche Beziehung beobachtest du?", "options": ["Interspezifische Konkurrenz (−/−)", "Symbiose (+/+)", "Kommensalismus (+/0)"], "answer": 0, "explain": "Zwei Arten nutzen dieselbe Ressource. Das ist interspezifische Konkurrenz.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Der Putzservice",
+                "narration": ["Auf einem Elefanten sitzt ein Madenhacker. Er pickt Parasiten von der Haut und frisst sie. Der Elefant ist die Plagegeister los."],
+                "challenge": { "prompt": "Wie beschreibst du diese Beziehung?", "options": ["+/−", "+/+", "0/−"], "answer": 1, "explain": "Beide profitieren. Das ist Symbiose.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Die Geier",
+                "narration": ["Nach dem Festmahl der Löwen landen Geier. Sie fressen die Reste. Den Löwen nützt oder schadet das nicht mehr."],
+                "challenge": { "prompt": "Welche Beziehung ist das?", "options": ["Amensalismus", "Kommensalismus", "Parasitismus"], "answer": 1, "explain": "Eine Art profitiert, die andere bleibt unbeeinflusst: +/0.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Die Herde zieht vorbei",
+                "narration": ["Eine Elefantenherde läuft über eine Wiese. Kleine Pflanzen und Insekten werden zertreten. Für die Elefanten ändert sich nichts."],
+                "challenge": { "prompt": "Welches Vorzeichenpaar passt?", "options": ["0/−", "+/0", "−/−"], "answer": 0, "explain": "Eine Art wird geschädigt, die andere ist unbeeinflusst: Amensalismus.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Jäger und Gejagte",
+                "narration": ["Die Gruppe zeigt dir Zähldaten. Gibt es viele Räuber, sinkt die Zahl der Beutetiere. Dann fehlt den Räubern Nahrung und ihr Wachstum wird gebremst."],
+                "challenge": { "prompt": "Welche Regeln beschreiben diese Schwankungen?", "options": ["Mendelsche Regeln", "Lotka-Volterra-Regeln", "Minimumgesetz"], "answer": 1, "explain": "Die Lotka-Volterra-Regeln beschreiben die Populationsschwankungen von Räuber und Beute.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Wer frisst wen?",
+                "narration": ["Am letzten Tag skizzierst du eine Nahrungskette: Gras, Hase, Fuchs. Pilze und Bakterien bauen tote Lebewesen ab."],
+                "challenge": { "prompt": "Welche Rolle haben Pilze und Bakterien hier?", "options": ["Produzenten", "Konsumenten", "Destruenten"], "answer": 2, "explain": "Destruenten zersetzen tote Organismen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Biotische Faktoren", "definition": "Einflüsse der belebten Umwelt, also Beziehungen zwischen Lebewesen." },
+            { "term": "Biozönose", "definition": "Gemeinschaft aller Lebewesen in einem Ökosystem." },
+            { "term": "Intraspezifisch", "definition": "Zwischen Individuen derselben Art." },
+            { "term": "Interspezifisch", "definition": "Zwischen Individuen verschiedener Arten." },
+            { "term": "Konkurrenz", "definition": "Nutzung derselben Ressourcen; Nachteil für beide (−/−)." },
+            { "term": "Symbiose", "definition": "Beziehung mit Vorteil für beide Arten (+/+)." },
+            { "term": "Parasitismus", "definition": "Der Parasit profitiert, der meist viel grössere Wirt wird geschädigt (+/−)." },
+            { "term": "Kommensalismus", "definition": "Eine Art profitiert, die andere bleibt unbeeinflusst (+/0)." },
+            { "term": "Amensalismus", "definition": "Eine Art wird geschädigt, die andere bleibt unbeeinflusst (0/−)." },
+            { "term": "Destruenten", "definition": "Zersetzer toter Organismen, z. B. Pilze, Bakterien, Regenwürmer." }
+          ],
+          "facts": [
+            { "statement": "Konkurrenz gibt es sowohl innerhalb einer Art als auch zwischen Arten.", "isTrue": true, "explain": "Konkurrenz ist intra- und interspezifisch." },
+            { "statement": "Bei der Symbiose hat eine Art einen Nachteil.", "isTrue": false, "explain": "Bei der Symbiose profitieren beide (+/+)." },
+            { "statement": "Der Kuckuck ist ein Beispiel für Parasitismus.", "isTrue": true, "explain": "Er legt seine Eier in fremde Nester." },
+            { "statement": "Beim Kommensalismus werden beide Partner geschädigt.", "isTrue": false, "explain": "Eine Art profitiert, die andere bleibt unbeeinflusst (+/0)." },
+            { "statement": "Bei interspezifischer Konkurrenz kann die schwächere Art in eine andere ökologische Nische ausweichen.", "isTrue": true, "explain": "So weicht sie dem Druck der stärkeren Art aus." },
+            { "statement": "Licht kann bei Pflanzen eine umkämpfte Ressource sein.", "isTrue": true, "explain": "Pflanzen konkurrieren vor allem auch um Licht." },
+            { "statement": "Krankheitserreger stehen in einer +/+-Beziehung zu ihrem Wirt.", "isTrue": false, "explain": "Bakterien, Pilze und Viren schädigen den Wirt (+/−)." },
+            { "statement": "Produzenten sind Tiere, die Pflanzen fressen.", "isTrue": false, "explain": "Produzenten sind Pflanzen. Pflanzenfresser sind Konsumenten." },
+            { "statement": "Biotische und abiotische Faktoren beeinflussen sich gegenseitig.", "isTrue": true, "explain": "Sie stehen in Wechselwirkung." },
+            { "statement": "Bei der Parabiose wirken die Arten direkt aufeinander ein.", "isTrue": false, "explain": "Beide profitieren, ohne sich direkt zu beeinflussen." }
+          ],
+          "quiz": [
+            { "question": "Welche Beziehung hat das Vorzeichenpaar +/−?", "options": ["Symbiose", "Konkurrenz", "Räuber-Beute", "Kommensalismus"], "answer": 2, "explain": "Der Räuber profitiert, die Beute verliert." },
+            { "question": "Zwei Löwenmännchen kämpfen um ein Weibchen. Das ist …", "options": ["interspezifische Konkurrenz", "intraspezifische Konkurrenz", "Parasitismus", "Amensalismus"], "answer": 1, "explain": "Gleiche Art, gleiche Ressource: intraspezifische Konkurrenz." },
+            { "question": "Welches Beispiel zeigt Kommensalismus?", "options": ["Zecke am Hund", "Geier am Aas", "Madenhacker auf Elefant", "Löwe und Hyäne"], "answer": 1, "explain": "Der Geier profitiert, der Jäger der Beute bleibt unbeeinflusst (+/0)." },
+            { "question": "Warum bilden Fische Schwärme?", "options": ["Zum Schutz", "Wegen Parasitismus", "Um Licht zu teilen", "Aus Amensalismus"], "answer": 0, "explain": "Der Schwarm wirkt grösser, bei Angriffen überleben mehr Tiere." },
+            { "question": "Was beschreibt Mimese?", "options": ["Harmloses Tier ahmt gefährliches nach", "Nachahmung von Gegenständen der Umgebung", "Grelle Warnfarben", "Gruppenbildung"], "answer": 1, "explain": "Bei der Mimese ahmt ein Tier Objekte aus der Umgebung nach." },
+            { "question": "Wer gehört zu den Destruenten?", "options": ["Hase", "Fuchs", "Regenwurm", "Gras"], "answer": 2, "explain": "Pilze, Bakterien und Regenwürmer zersetzen tote Organismen." },
+            { "question": "Was sind biotische Selektionsfaktoren?", "options": ["Temperatur und Licht", "Wechselwirkungen, die den Fortpflanzungserfolg beeinflussen", "Nur Krankheiten", "Bodeneigenschaften"], "answer": 1, "explain": "Sie wirken auf die Fitness und damit auf Evolution und Populationsentwicklung." }
+          ],
+          "cloze": [
+            { "sentence": "Die Gemeinschaft aller Lebewesen eines Ökosystems heisst ___.", "answer": "Biozönose", "hint": "Gegenstück zum Biotop" },
+            { "sentence": "Konkurrenz zwischen verschiedenen Arten nennt man ___.", "answer": "interspezifisch", "hint": "inter = zwischen" },
+            { "sentence": "Bei der ___ profitieren beide Arten.", "answer": "Symbiose", "hint": "+/+" },
+            { "sentence": "Die ___-Regeln beschreiben Populationsschwankungen von Räuber und Beute.", "answer": "Lotka-Volterra", "hint": "Zwei Namen" },
+            { "sentence": "Ein harmloses Tier, das ein gefährliches nachahmt, nutzt ___.", "answer": "Mimikry", "hint": "Nicht Mimese" },
+            { "sentence": "Pflanzen stehen als ___ am Anfang der Nahrungskette.", "answer": "Produzenten", "hint": "Sie stellen her." }
+          ],
+          "sequences": [
+            { "prompt": "Ordne die Nahrungskette vom Produzenten zum Endglied.", "items": ["Gras", "Hase", "Fuchs"] }
+          ],
+          "exam": [
+            { "question": "In einem Gebiet nehmen die Räuber stark zu. Was folgt nach den Lotka-Volterra-Regeln zuerst?", "options": ["Die Beute nimmt zu.", "Die Beutepopulation sinkt.", "Die Räuber wandern sofort ab.", "Nichts ändert sich."], "answer": 1, "explain": "Viele Räuber reduzieren die Beute. Das begrenzt danach das Wachstum der Räuber." },
+            { "question": "Welche Paarung von Beziehung und Vorzeichen ist falsch?", "options": ["Parasitismus +/−", "Amensalismus 0/−", "Kommensalismus +/0", "Konkurrenz +/+"], "answer": 3, "explain": "Konkurrenz ist −/−." },
+            { "question": "Ein Parasit ist meist …", "options": ["viel grösser als sein Wirt", "viel kleiner als sein Wirt", "gleich gross wie sein Wirt", "ein Produzent"], "answer": 1, "explain": "Der Parasit ist in der Regel viel kleiner als der Wirt." },
+            { "question": "Bei Paradiesvögeln tanzen die Männchen auffällig. Welcher Prozess steckt dahinter?", "options": ["Sexuelle Selektion durch Partnerwahl der Weibchen", "Amensalismus", "Parabiose", "Kommensalismus"], "answer": 0, "explain": "Weibchen wählen Männchen nach Merkmalen; das führt zu Sexualdimorphismus." },
+            { "question": "Wie wirkt interspezifische Konkurrenz auf die Zusammensetzung der Biozönose?", "options": ["Sie hat keinen Einfluss.", "Die schwächere Art kann in eine andere ökologische Nische ausweichen.", "Beide Arten profitieren.", "Sie wirkt nur auf Pflanzen."], "answer": 1, "explain": "Konkurrenz verdrängt oder verschiebt Arten und verändert so die Biozönose." },
+            { "question": "Grelle Farben eines giftigen Tieres sind …", "options": ["Tarntracht", "Warntracht", "Mimese", "Parabiose"], "answer": 1, "explain": "Warntracht warnt Räuber vor Giftigkeit." },
+            { "question": "Warum sind Krankheitserreger ein biotischer Faktor mit grosser Wirkung?", "options": ["Sie sammeln sich in Reservoiren, von denen neue Infektionen ausgehen.", "Sie sind Produzenten.", "Sie helfen dem Wirt.", "Sie sind abiotisch."], "answer": 0, "explain": "Reservoire können Menschen, Tiere, Pflanzen oder ganze Biotope sein." },
+            { "question": "Welche Aussage zu Biotop, Biozönose und Faktoren stimmt?", "options": ["Biotische Faktoren bilden das Biotop.", "Abiotische Faktoren bilden das Biotop, biotische Faktoren wirken in der Biozönose.", "Biozönose und Biotop sind dasselbe.", "Abiotische und biotische Faktoren sind unabhängig."], "answer": 1, "explain": "Das Biotop ist der unbelebte Teil, die Biozönose die Lebensgemeinschaft; beide wirken aufeinander." },
+            { "question": "Vögel fressen Insekten, die Rinder anlocken; die Rinder werden weniger geplagt. Das ist …", "options": ["Parasitismus", "Parabiose", "Amensalismus", "Konkurrenz"], "answer": 1, "explain": "Beide profitieren, ohne sich direkt zu beeinflussen: Parabiose." }
+          ],
+          "math": { "formulas": [], "workedExamples": [], "templates": [] }
+        }
+      ]
+    }
+  ]
+}

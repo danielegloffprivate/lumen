@@ -1,0 +1,1054 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Einfluss des Menschen auf den Raum beurteilen und Daten kritisch prüfen",
+  "emoji": "🌍",
+  "summary": "Wie stark der Mensch die Erde verändert (Anthropozän-Debatte) und wie du Statistiken und eigene Schlussfolgerungen kritisch prüfst.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Anthropozän – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Anthropoz%C3%A4n"
+   },
+   {
+    "kind": "url",
+    "name": "M 03.05 „Wie liest man eine Statistik?“ – bpb.de",
+    "url": "https://www.bpb.de/lernen/angebote/grafstat/klassencheckup/46358/m-03-05-wie-liest-man-eine-statistik/"
+   },
+   {
+    "kind": "url",
+    "name": "Scheinkorrelation – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Scheinkorrelation"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Mensch, Raum und Daten",
+   "blocks": [
+    {
+     "title": "Den Einfluss des Menschen auf den Raum beurteilen: das Anthropozän",
+     "emoji": "🌍",
+     "lernziele": [
+      "geographie-04"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Begriff, Geschichte, Auswirkungen, Beginn, Kritik"
+      }
+     ],
+     "overview": [
+      "Der Mensch verändert die Erde so stark, dass Forschende über ein **eigenes Erdzeitalter** diskutieren: das **Anthropozän**. Der Name kommt aus dem Griechischen: ánthropos = Mensch, kainós = neu.",
+      "Um den Einfluss des Menschen zu **beurteilen**, brauchst du Belege aus vielen Bereichen: Klima, Artenvielfalt, Meere, Küsten, Böden, Rohstoffe. Und du musst prüfen, wie gut diese Belege sind und wo der Begriff an Grenzen stösst.",
+      "Im März 2024 hat die **Internationale Kommission für Stratigraphie** (ICS) das Anthropozän als offizielle Epoche **abgelehnt**. Der Begriff lebt aber als Schlagwort weiter. Genau diese Spannung musst du beurteilen können."
+     ],
+     "intro": {
+      "hook": "Stell dir vor, Geologinnen bohren in 100 000 Jahren in einen See. Finden sie dort eine Schicht, die nur der Mensch erzeugt hat?",
+      "why": "An der Matura sollst du den Einfluss des Menschen auf den Raum nicht nur aufzählen, sondern mit Belegen gewichten und auch Gegenargumente nennen.",
+      "goals": [
+       "You can erklären, was der Begriff Anthropozän meint und wer ihn bekannt gemacht hat.",
+       "You can menschliche Einflüsse auf Klima, Artenvielfalt, Meere und Landoberfläche mit Belegen nennen.",
+       "You can die vorgeschlagenen Startdaten und den Entscheid von 2024 einordnen.",
+       "You can Kritik am Begriff aus Natur- und Sozialwissenschaften wiedergeben und abwägen."
+      ]
+     },
+     "keyPoints": [
+      "Anthropozän = vorgeschlagene Epoche, in der der Mensch einer der **Hauptfaktoren** für biologische, geologische und atmosphärische Prozesse ist.",
+      "Paul **Crutzen** und Eugene F. Stoermer brachten den Begriff **2000** in die Wissenschaft; 2002 sprach Crutzen in Nature von einer „Geologie der Menschheit“.",
+      "Belege: Klimaerwärmung, CO₂ über 400 ppm (März 2015), Artensterben, steigender Meeresspiegel, Überfischung, neue Minerale, Mikroplastik in Sedimenten.",
+      "Vorgeschlagene Startpunkte: 1610, um 1800 (Industrialisierung), 16. Juli 1945 (Atomtest) und 1950; die Arbeitsgruppe schlug 2023 **1950** vor.",
+      "Am 6. März 2024 lehnte die ICS eine neue Epoche ab: Der Startpunkt erfasse den menschlichen Einfluss nicht vollständig.",
+      "Kritik: Der Mensch werde als **einheitliche Menschheit** dargestellt, obwohl Pro-Kopf-Emissionen um den Faktor 1000 und mehr auseinandergehen; der Einfluss beginnt regional und schrittweise."
+     ],
+     "examples": [
+      {
+       "concept": "Klima",
+       "example": "Laut IPCC (AR5) ist es äusserst wahrscheinlich, dass mehr als die Hälfte der Erwärmung von 1951 bis 2010 menschengemacht ist."
+      },
+      {
+       "concept": "Meere",
+       "example": "Der Meeresspiegel stieg 1993–2014 um 3,2 mm pro Jahr, 50 % schneller als im Schnitt des 20. Jahrhunderts. Die Ozeane nahmen über 90 % der zusätzlichen Wärme auf."
+      },
+      {
+       "concept": "Küsten und Landoberfläche",
+       "example": "Strände wurden zwischen 1986 und 2008 weltweit im Schnitt rund 40 m schmaler. Bergbau, Landumwandlung und Bodenversiegelung formen die Oberfläche um."
+      },
+      {
+       "concept": "Artenvielfalt",
+       "example": "Die Brutvögel der europäischen Agrarlandschaft nahmen 1980–2009 um fast 50 % ab."
+      },
+      {
+       "concept": "Ressourcen",
+       "example": "Der Erdüberlastungstag rückte vom 19. Dezember (1987) auf den 8. August (2016) vor."
+      },
+      {
+       "concept": "Neue Stoffe in Gesteinen",
+       "example": "Von 5208 bekannten Mineralen (2017) gehen 208 auf den Menschen zurück, vor allem auf Bergbau."
+      }
+     ],
+     "story": {
+      "title": "Die Bohrkern-Konferenz",
+      "setting": "Du bist Jungforscherin an einer Konferenz über das Anthropozän. Du sollst am Ende eine begründete Einschätzung abgeben.",
+      "ending": "Dein Fazit: Der menschliche Einfluss ist gut belegt, aber ob er eine eigene geologische Epoche rechtfertigt, ist umstritten. Genau das heisst beurteilen.",
+      "scenes": [
+       {
+        "heading": "Der Name",
+        "narration": [
+         "Am Empfang liest du auf dem Plakat: „Anthropozän: ánthropos + kainós“. Ein Kollege erklärt: Gemeint ist ein Zeitalter, in dem der Mensch einer der Hauptfaktoren für Prozesse auf der Erde ist."
+        ],
+        "challenge": {
+         "prompt": "Wer brachte den Begriff im Jahr 2000 in die wissenschaftliche Debatte?",
+         "options": [
+          "Antonio Stoppani",
+          "Paul Crutzen und Eugene F. Stoermer",
+          "Jan Zalasiewicz allein"
+         ],
+         "answer": 1,
+         "explain": "Crutzen und Stoermer führten den Begriff 2000 ein. Stoppani sprach schon 1873 von einer „anthropozoischen Ära“, Zalasiewicz leitete ab 2009 die Arbeitsgruppe.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Klimakurve",
+        "narration": [
+         "Im ersten Vortrag zeigt jemand die CO₂-Kurve. Im März 2015 lag der globale Wert erstmals über 400 ppm. Der IPCC (AR5) hält es für äusserst wahrscheinlich, dass mehr als 50 % der Erwärmung 1951–2010 vom Menschen stammen."
+        ],
+        "challenge": {
+         "prompt": "Wie formulierst du diesen Befund korrekt?",
+         "options": [
+          "Der Mensch hat die gesamte Erwärmung seit 1951 sicher allein verursacht.",
+          "Mehr als die Hälfte der Erwärmung 1951–2010 ist äusserst wahrscheinlich menschengemacht.",
+          "Der menschliche Anteil an der Erwärmung ist unbekannt."
+         ],
+         "answer": 1,
+         "explain": "Gute Beurteilung übernimmt auch die Unsicherheitsangabe der Quelle: „äusserst wahrscheinlich“ und „mehr als 50 %“.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Meer und Küste",
+        "narration": [
+         "Eine Ozeanografin zeigt: Der Meeresspiegel stieg 1993–2014 um 3,2 mm pro Jahr. Die Ozeane speicherten über 90 % der zusätzlichen Wärme, ihr Sauerstoff sank seit 1960 um etwa 2 %."
+        ],
+        "challenge": {
+         "prompt": "Welche Aussage passt zu diesen Daten?",
+         "options": [
+          "Der Anstieg war 50 % schneller als im Schnitt des 20. Jahrhunderts.",
+          "Der Meeresspiegel ist seit 1993 gesunken.",
+          "Die Ozeane nahmen kaum zusätzliche Wärme auf."
+         ],
+         "answer": 0,
+         "explain": "Die Quelle nennt 3,2 mm pro Jahr, 50 % schneller als der Durchschnitt des 20. Jahrhunderts.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Leben unter Druck",
+        "narration": [
+         "Nach der Pause geht es um Arten. Die IUCN schätzt die heutige Aussterberate auf das 1000- bis 10 000-Fache der natürlichen Hintergrundrate. Dazu kommt Artenverschleppung, etwa die Asiatische Tigermücke oder die Chinesische Wollhandkrabbe."
+        ],
+        "challenge": {
+         "prompt": "Was ist ein Beispiel für Artenverschleppung durch den Menschen?",
+         "options": [
+          "Rückgang der Brutvögel",
+          "Chinesische Wollhandkrabbe auf einem neuen Kontinent",
+          "Anstieg des Meeresspiegels"
+         ],
+         "answer": 1,
+         "explain": "Verschleppung heisst: Der Mensch transportiert Arten in neue Räume.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wann beginnt es?",
+        "narration": [
+         "Eine Diskussion entbrennt über den Beginn. Vorschläge: 1610, um 1800 mit der Industrialisierung, der Atomtest vom 16. Juli 1945 und 1950. 2023 schlug die Arbeitsgruppe 1950 vor, mit radioaktivem Fallout als Marker und einem Bohrkern aus dem Crawford Lake in Kanada."
+        ],
+        "challenge": {
+         "prompt": "Welchen Marker wählte die Arbeitsgruppe 2023 für den Beginn 1950?",
+         "options": [
+          "Radioaktiven Fallout",
+          "Den Beginn der Landwirtschaft",
+          "Die Erfindung der Dampfmaschine"
+         ],
+         "answer": 0,
+         "explain": "Radionuklide aus Atomtests finden sich weltweit in Proben; der Kern stammt aus dem Crawford Lake.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Entscheid",
+        "narration": [
+         "Am Schluss liest die Moderatorin vor: Am 6. März 2024 lehnte die ICS das Anthropozän als neue Epoche ab. Kritiker aus den Sozialwissenschaften sagen zudem, der Begriff verschleiere Ungleichheit, weil Pro-Kopf-Emissionen um den Faktor 1000 und mehr variieren."
+        ],
+        "challenge": {
+         "prompt": "Welche Einschätzung ist am besten begründet?",
+         "options": [
+          "Der Mensch hat keinen messbaren Einfluss auf die Erde.",
+          "Der Einfluss ist breit belegt, doch eine formale Epoche wurde abgelehnt und der Begriff ist umstritten.",
+          "Das Anthropozän ist seit 2024 offiziell gültig."
+         ],
+         "answer": 1,
+         "explain": "Eine Beurteilung verbindet Belege mit Gegenargumenten und dem Stand der Fachdebatte.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Anthropozän",
+       "definition": "Vorgeschlagene Erdepoche, in der der Mensch einer der Hauptfaktoren für biologische, geologische und atmosphärische Prozesse ist."
+      },
+      {
+       "term": "Holozän",
+       "definition": "Die bereits anerkannte geologische Epoche, in der wir offiziell leben."
+      },
+      {
+       "term": "ICS",
+       "definition": "Internationale Kommission für Stratigraphie; sie lehnte 2024 das Anthropozän als neue Epoche ab."
+      },
+      {
+       "term": "Stratigraphie",
+       "definition": "Fachgebiet, das über die Einteilung der Erdzeitalter (z. B. Holozän) entscheidet."
+      },
+      {
+       "term": "Erdüberlastungstag",
+       "definition": "Kennzahl für die Übernutzung von Ressourcen; rückte von 19. Dezember (1987) auf 8. August (2016) vor."
+      },
+      {
+       "term": "Artenverschleppung",
+       "definition": "Der Mensch transportiert Arten in neue Räume, z. B. die Asiatische Tigermücke."
+      },
+      {
+       "term": "Bodenversiegelung",
+       "definition": "Böden werden bebaut oder abgedichtet; ein Beispiel für die Umgestaltung der Oberfläche."
+      },
+      {
+       "term": "Plastiglomerat",
+       "definition": "Plastikhaltiges Material, das wie Mikroplastik in Sedimenten gefunden wird; Beleg für menschliche Spuren."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Das Wort Anthropozän verbindet griechisch ánthropos (Mensch) und kainós (neu).",
+       "isTrue": true,
+       "explain": "So erklärt die Quelle die Wortherkunft."
+      },
+      {
+       "statement": "Die ICS hat das Anthropozän 2024 als offizielle Epoche anerkannt.",
+       "isTrue": false,
+       "explain": "Am 6. März 2024 wurde der Vorschlag abgelehnt."
+      },
+      {
+       "statement": "Im März 2015 lag die globale CO₂-Konzentration erstmals über 400 ppm.",
+       "isTrue": true,
+       "explain": "Dieser Wert wird als Beleg für menschlichen Einfluss genannt."
+      },
+      {
+       "statement": "Die Ozeane nahmen weniger als die Hälfte der zusätzlichen Wärme auf.",
+       "isTrue": false,
+       "explain": "Es waren über 90 %."
+      },
+      {
+       "statement": "Antonio Stoppani sprach schon 1873 von einer „anthropozoischen Ära“.",
+       "isTrue": true,
+       "explain": "Die Idee ist also älter als der Begriff von 2000."
+      },
+      {
+       "statement": "Alle Forschenden sind sich einig, dass das Anthropozän 1800 begann.",
+       "isTrue": false,
+       "explain": "Es gibt mehrere Vorschläge: 1610, um 1800, 1945, 1950."
+      },
+      {
+       "statement": "Lichtverschmutzung betrifft laut Quelle rund 80 % der Weltbevölkerung.",
+       "isTrue": true,
+       "explain": "In Europa und den USA sind es 99 %."
+      },
+      {
+       "statement": "Kritiker sagen, der Begriff stelle alle Menschen als gleich verantwortlich dar.",
+       "isTrue": true,
+       "explain": "Die Pro-Kopf-Emissionen unterscheiden sich um den Faktor 1000 und mehr."
+      },
+      {
+       "statement": "Laut FAO (2012) waren nur rund 3 % der Fischbestände überfischt.",
+       "isTrue": false,
+       "explain": "Es waren knapp 30 %, weitere rund 60 % an der Grenze."
+      },
+      {
+       "statement": "Der Erdüberlastungstag rückte von 1987 bis 2016 nach hinten im Kalender.",
+       "isTrue": false,
+       "explain": "Er rückte nach vorne: vom 19. Dezember auf den 8. August."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was bedeutet „Anthropozän“?",
+       "options": [
+        "Zeitalter der Dinosaurier",
+        "Zeitalter, in dem der Mensch ein Hauptfaktor für Erdprozesse ist",
+        "Die letzte Eiszeit",
+        "Ein Gesteinstyp"
+       ],
+       "answer": 1,
+       "explain": "Der Begriff beschreibt den Menschen als prägende Kraft."
+      },
+      {
+       "question": "Wer leitete ab 2009 die Arbeitsgruppe zum Anthropozän?",
+       "options": [
+        "Paul Crutzen",
+        "Hubert Markl",
+        "Jan Zalasiewicz",
+        "Antonio Stoppani"
+       ],
+       "answer": 2,
+       "explain": "Jan Zalasiewicz leitete die Arbeitsgruppe."
+      },
+      {
+       "question": "Welches Startdatum schlug die Arbeitsgruppe 2023 formell vor?",
+       "options": [
+        "1610",
+        "1800",
+        "1950",
+        "2000"
+       ],
+       "answer": 2,
+       "explain": "1950, mit radioaktivem Fallout als Marker."
+      },
+      {
+       "question": "Warum lehnte die ICS 2024 die neue Epoche ab?",
+       "options": [
+        "Es gebe keinen menschlichen Einfluss.",
+        "Der Startpunkt erfasse den ganzen Umfang des menschlichen Einflusses nicht.",
+        "Das Holozän sei schon vorbei.",
+        "Es fehlten Bohrkerne."
+       ],
+       "answer": 1,
+       "explain": "Der vorgeschlagene Startpunkt wurde als ungeeignet beurteilt."
+      },
+      {
+       "question": "Welcher Befund betrifft die Landoberfläche direkt?",
+       "options": [
+        "Strände wurden 1986–2008 rund 40 m schmaler.",
+        "Methan hält mehr Wärme zurück als CO₂.",
+        "Ozeansauerstoff sank um 2 %.",
+        "Lichtverschmutzung betrifft 80 % der Menschen."
+       ],
+       "answer": 0,
+       "explain": "Küstenveränderung ist eine räumliche Veränderung der Oberfläche."
+      },
+      {
+       "question": "Welche Kritik kommt aus den Erdwissenschaften?",
+       "options": [
+        "Der Begriff sei zu poetisch.",
+        "Es fehle ein weltweit klar bestimmbarer Beginn.",
+        "Der Mensch habe zu wenig Einfluss auf das Klima.",
+        "Es gebe zu viele Minerale."
+       ],
+       "answer": 1,
+       "explain": "Der Einfluss wuchs schrittweise und regional verschieden."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Crutzen und Stoermer führten den Begriff Anthropozän im Jahr ___ in die Wissenschaft ein.",
+       "answer": "2000",
+       "hint": "Jahrtausendwende"
+      },
+      {
+       "sentence": "Am 6. März 2024 lehnte die ___ das Anthropozän als neue Epoche ab.",
+       "answer": "ICS",
+       "hint": "Abkürzung der Stratigraphie-Kommission"
+      },
+      {
+       "sentence": "Die Ozeane nahmen über ___ % der zusätzlichen Wärme auf.",
+       "answer": "90",
+       "hint": "fast alles"
+      },
+      {
+       "sentence": "Für den Beginn 1950 diente radioaktiver ___ als Marker.",
+       "answer": "Fallout",
+       "hint": "Folge von Atomtests"
+      },
+      {
+       "sentence": "Die offiziell anerkannte Epoche, in der wir leben, heisst ___.",
+       "answer": "Holozän",
+       "hint": "endet auf -zän"
+      },
+      {
+       "sentence": "Crutzen sprach 2002 von einer „Geologie der ___“.",
+       "answer": "Menschheit",
+       "hint": "wer ist der Akteur?"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Stationen der Begriffsgeschichte zeitlich.",
+       "items": [
+        "Stoppani: „anthropozoische Ära“ (1873)",
+        "Crutzen und Stoermer: Anthropozän (2000)",
+        "Arbeitsgruppe unter Zalasiewicz gegründet (2009)",
+        "Formeller Vorschlag mit Beginn 1950 (2023)",
+        "ICS lehnt neue Epoche ab (2024)"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welche Aussage beurteilt den menschlichen Einfluss am ausgewogensten?",
+       "options": [
+        "Der Mensch prägt die Erde messbar, aber ob dies eine formale Epoche rechtfertigt, ist fachlich umstritten.",
+        "Der Mensch prägt die Erde nur lokal.",
+        "Weil die ICS ablehnte, ist der Einfluss widerlegt.",
+        "Die Zahlen sind so klar, dass keine Kritik nötig ist."
+       ],
+       "answer": 0,
+       "explain": "Der Entscheid von 2024 betrifft die Stratigraphie, nicht die Belege für den Einfluss."
+      },
+      {
+       "question": "Warum ist „die Menschheit“ als Verursacherin laut Kritikern problematisch?",
+       "options": [
+        "Weil es keine Emissionen gibt",
+        "Weil Verantwortung ungleich verteilt ist; Pro-Kopf-Emissionen variieren um den Faktor 1000 und mehr",
+        "Weil nur Tiere die Umwelt verändern",
+        "Weil der Begriff zu jung ist"
+       ],
+       "answer": 1,
+       "explain": "Die Kritik betont Ungleichheit, etwa zwischen Globalem Norden und Süden."
+      },
+      {
+       "question": "Was zeigt die Angabe, dass 208 von 5208 Mineralen auf den Menschen zurückgehen?",
+       "options": [
+        "Menschen hinterlassen Spuren sogar im Gestein.",
+        "Der Mensch hat die meisten Minerale erzeugt.",
+        "Minerale entstehen nur durch Bergbau.",
+        "Minerale sind kein Thema der Geologie."
+       ],
+       "answer": 0,
+       "explain": "Etwa 4 % der damals bekannten Minerale sind menschenbedingt, vor allem durch Bergbau."
+      },
+      {
+       "question": "Welcher Vorschlag für den Beginn ist mit dem Bevölkerungseinbruch in Amerika und weniger CO₂ verbunden?",
+       "options": [
+        "1610",
+        "1800",
+        "1945",
+        "1950"
+       ],
+       "answer": 0,
+       "explain": "Geologen aus Leeds schlugen 2015 das Jahr 1610 vor."
+      },
+      {
+       "question": "Was sagt die Deutsche Stratigraphische Kommission zum Konzept?",
+       "options": [
+        "Es gehört eher in die Geoethik als in stratigraphische Tabellen.",
+        "Es soll sofort eingeführt werden.",
+        "Es ersetzt das Holozän.",
+        "Es ist reine Fiktion."
+       ],
+       "answer": 0,
+       "explain": "Sie sieht wenig Nutzen als formale Einheit."
+      },
+      {
+       "question": "Welcher Wert zeigt Übernutzung von Ressourcen?",
+       "options": [
+        "Erdüberlastungstag am 8. August 2016",
+        "Meeresspiegel +3,2 mm pro Jahr",
+        "40 m schmalere Strände",
+        "Mikroplastik in der Tiefsee"
+       ],
+       "answer": 0,
+       "explain": "Der Erdüberlastungstag misst den Ressourcenverbrauch."
+      },
+      {
+       "question": "Welche Aussage zur Fischerei stimmt laut FAO 2012 und späteren Daten?",
+       "options": [
+        "Knapp 30 % der Bestände überfischt, 2022 erstmals mehr Fisch aus Aquakultur als aus Wildfang",
+        "Alle Bestände sind gesund",
+        "Aquakultur spielt keine Rolle",
+        "Über 90 % sind überfischt"
+       ],
+       "answer": 0,
+       "explain": "Das sind die Werte der Quelle."
+      },
+      {
+       "question": "Was macht eine gute geographische Beurteilung des menschlichen Einflusses aus?",
+       "options": [
+        "Nur eindrückliche Zahlen sammeln",
+        "Belege aus mehreren Bereichen nennen, Unsicherheiten angeben und Gegenpositionen abwägen",
+        "Nur die eigene Meinung vertreten",
+        "Nur eine Quelle verwenden"
+       ],
+       "answer": 1,
+       "explain": "Beurteilen heisst: Belege gewichten und Kritik einbeziehen."
+      },
+      {
+       "question": "Welcher Einfluss beschreibt die Ausbreitung von Krankheiten?",
+       "options": [
+        "Krankheitserreger verbreiten sich durch Flugreisen schneller; Zoonosen können durch veränderte Ökosysteme begünstigt werden.",
+        "Krankheiten verschwinden durch Globalisierung.",
+        "Krankheiten haben nichts mit Raum zu tun.",
+        "Nur Tiere erkranken."
+       ],
+       "answer": 0,
+       "explain": "Auch das zählt die Quelle zu den menschlichen Einflüssen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    },
+    {
+     "title": "Daten und eigene Schlussfolgerungen kritisch prüfen",
+     "emoji": "🔍",
+     "lernziele": [
+      "geographie-04"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Tabellen, Diagramme, Fallstricke, Fehlerquellen"
+      },
+      {
+       "source": 3,
+       "location": "Definition, Beispiele, Korrelation und Kausalität"
+      }
+     ],
+     "overview": [
+      "Zahlen wirken **objektiv**. Doch verzerrte Darstellung oder fehlende Angaben können deine Wahrnehmung lenken, oft sogar unabsichtlich.",
+      "Prüfe jede Statistik in Schritten: Titel und Achsen, **absolute oder relative** Werte, Startwert der y-Achse, Quelle und Alter der Daten, Stichprobengrösse N.",
+      "Der wichtigste Denkfehler: **Korrelation ist nicht Kausalität**. Zwei Grössen können zusammen steigen, weil eine dritte Grösse beide beeinflusst. Das prüfst du auch bei deinen **eigenen** Schlüssen."
+     ],
+     "intro": {
+      "hook": "In Regionen mit mehr Storchenpaaren gibt es mehr Geburten. Bringt also der Storch die Kinder?",
+      "why": "In der Geographie arbeitest du ständig mit Karten, Tabellen und Diagrammen. Wer Fehlerquellen kennt, fällt nicht auf Täuschungen herein und zieht selbst saubere Schlüsse.",
+      "goals": [
+       "You can Tabellen und Diagramme Schritt für Schritt lesen.",
+       "You can typische Fehlerquellen bei Erhebung, Darstellung und Deutung erkennen.",
+       "You can Korrelation von Kausalität unterscheiden und Drittvariablen suchen.",
+       "You can eigene Schlussfolgerungen auf Übergeneralisierung prüfen."
+      ]
+     },
+     "keyPoints": [
+      "Statistiken entstehen meist aus empirischer Forschung: Vollerhebung (z. B. Volkszählung), repräsentative Studien, Umfragen, Langzeitbeobachtung, Inhaltsanalyse.",
+      "Unterscheide **absolute** Zahlen (Mengen, Häufigkeiten) von **relativen** Zahlen (bezogen auf eine Bezugsgruppe).",
+      "Beginnt die y-Achse nicht bei null, wirkt ein Anstieg viel **grösser**, als er ist.",
+      "Die **Quelle** verrät Glaubwürdigkeit und Alter der Daten; N nennt die Zahl der Befragten.",
+      "Fehlerquellen: ungeeignete Stichprobe, ungleich zusammengefasste Kategorien, falsche Bezugsgrösse, Median mit Mittelwert verwechselt, Übergeneralisierung.",
+      "**Scheinkorrelation**: Zwei Grössen hängen statistisch zusammen, aber nicht ursächlich, z. B. wegen einer Drittvariable."
+     ],
+     "examples": [
+      {
+       "concept": "Scheinkorrelation",
+       "example": "Störche und Geburten korrelieren in mehreren Regionen Europas. Erklärung: Auf dem Land nisten mehr Störche und Familien haben dort eher mehr Kinder. Jerzy Neyman brachte das Beispiel 1952."
+      },
+      {
+       "concept": "Korrelation statt Kausalität",
+       "example": "In einem Land sind Bierkonsum pro Kopf und PISA-Ergebnisse beide höher als in einem anderen. Daraus folgt nicht, dass Bier die Leistung beeinflusst."
+      },
+      {
+       "concept": "Ungeeignete Stichprobe",
+       "example": "Wer nur die zehn besten Schülerinnen und Schüler zum Klassenklima befragt, erhält kein Bild der ganzen Klasse."
+      },
+      {
+       "concept": "Falsche Bezugsgrösse",
+       "example": "„41 % aller Befragten“ ist falsch, wenn sich der Wert nur auf die Frauen bezieht."
+      },
+      {
+       "concept": "Übergeneralisierung",
+       "example": "Ergebnisse einer Klassenumfrage gelten nicht für die ganze Schule oder Jahrgangsstufe."
+      },
+      {
+       "concept": "Scheinregression bei Zeitreihen",
+       "example": "Zwei Zeitreihen mit gemeinsamem Trend können signifikant zusammenhängen, ohne dass es einen logischen Grund gibt."
+      }
+     ],
+     "story": {
+      "title": "Die Maturaarbeit über Landflucht",
+      "setting": "Du schreibst eine Arbeit über Siedlungen und Bevölkerung. Deine Betreuerin prüft jede Grafik, die du einreichst.",
+      "ending": "Deine Arbeit überzeugt, weil du nicht nur Daten zeigst, sondern ihre Grenzen offenlegst und deine Schlüsse vorsichtig formulierst.",
+      "scenes": [
+       {
+        "heading": "Die erste Tabelle",
+        "narration": [
+         "Du findest eine Tabelle zu Zuzügen in Gemeinden. Zuerst liest du Titel, Spaltenköpfe und Zeilenbeschriftungen. Dann fragst du: Sind das absolute Zahlen oder Prozentwerte?"
+        ],
+        "challenge": {
+         "prompt": "Was ist eine relative Zahl?",
+         "options": [
+          "Ein Wert, bezogen auf eine Bezugsgruppe, z. B. Prozent der Gesamtbevölkerung",
+          "Die blosse Anzahl Zuzüge",
+          "Eine geschätzte Zahl ohne Quelle"
+         ],
+         "answer": 0,
+         "explain": "Relative Zahlen setzen Werte ins Verhältnis zu einer Bezugsgruppe.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das steile Diagramm",
+        "narration": [
+         "Ein Balkendiagramm zeigt einen dramatischen Anstieg. Du schaust auf die y-Achse: Sie beginnt nicht bei null, sondern zeigt nur einen Ausschnitt."
+        ],
+        "challenge": {
+         "prompt": "Was bewirkt eine y-Achse, die nicht bei null beginnt?",
+         "options": [
+          "Sie lässt Unterschiede kleiner wirken.",
+          "Sie lässt einen Anstieg viel grösser wirken, als er ist.",
+          "Sie hat keinen Einfluss."
+         ],
+         "answer": 1,
+         "explain": "Ein abgeschnittener Massstab ist eine typische visuelle Verzerrung.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die eigene Umfrage",
+        "narration": [
+         "Du befragst nur die Leute in deinem Lieblingscafé, ob sie aufs Land ziehen möchten. Deine Betreuerin runzelt die Stirn: Die Stichprobe passt nicht zur Frage."
+        ],
+        "challenge": {
+         "prompt": "Welcher Fehler liegt vor?",
+         "options": [
+          "Ungeeignete Stichprobe",
+          "Median und Mittelwert verwechselt",
+          "Y-Achse abgeschnitten"
+         ],
+         "answer": 0,
+         "explain": "Wie bei den zehn besten Schülern: Eine einseitige Gruppe sagt wenig über die Gesamtheit.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Störche auf dem Land",
+        "narration": [
+         "Du entdeckst: Wo mehr Störche nisten, werden mehr Kinder geboren. Dann erinnerst du dich: In ländlichen Gebieten gibt es sowohl mehr Storchennester als auch eher mehr Kinder pro Familie."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst dieser Zusammenhang?",
+         "options": [
+          "Kausalität",
+          "Scheinkorrelation mit einer Drittvariable (ländlicher Raum)",
+          "Vollerhebung"
+         ],
+         "answer": 1,
+         "explain": "Die Korrelation ist echt, aber die Ursache fehlt; deshalb wäre „Scheinkausalität“ eigentlich treffender.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zwei Kurven im Gleichschritt",
+        "narration": [
+         "Zwei Zeitreihen steigen beide über Jahrzehnte an und korrelieren stark. Du liest: Granger und Newbold zeigten 1974, dass sogar unabhängige Zufallsreihen korreliert wirken können, wenn sie einen Trend haben."
+        ],
+        "challenge": {
+         "prompt": "Was folgerst du für deine Arbeit?",
+         "options": [
+          "Ein gemeinsamer Trend beweist eine Ursache.",
+          "Ein gemeinsamer Trend kann einen Zusammenhang vortäuschen; ich brauche eine logische Begründung.",
+          "Zeitreihen darf man nie vergleichen."
+         ],
+         "answer": 1,
+         "explain": "Das nennt man Scheinregression.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Fazit",
+        "narration": [
+         "Zum Schluss willst du schreiben: „Alle Jugendlichen der Schweiz wollen in die Stadt.“ Deine Daten stammen aber aus einer einzigen Klasse."
+        ],
+        "challenge": {
+         "prompt": "Wie formulierst du dein Fazit korrekt?",
+         "options": [
+          "Alle Jugendlichen der Schweiz wollen in die Stadt.",
+          "In der befragten Klasse wollte die Mehrheit in die Stadt; für andere Gruppen ist das nicht belegt.",
+          "Die Umfrage beweist, dass das Land ausstirbt."
+         ],
+         "answer": 1,
+         "explain": "Übergeneralisierung vermeiden: Nenne immer die befragte Gruppe.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Absolute Zahl",
+       "definition": "Menge oder Häufigkeit, z. B. 250 Zuzüge."
+      },
+      {
+       "term": "Relative Zahl",
+       "definition": "Wert im Verhältnis zu einer Bezugsgruppe, meist der Gesamtheit, z. B. Prozent."
+      },
+      {
+       "term": "N (Grundgesamtheit der Befragung)",
+       "definition": "Anzahl der befragten Personen oder erfassten Fälle."
+      },
+      {
+       "term": "Vollerhebung",
+       "definition": "Alle Fälle werden erfasst, z. B. bei einer Volkszählung."
+      },
+      {
+       "term": "Stichprobe",
+       "definition": "Ausgewählter Teil, der für die Gesamtheit stehen soll; ungeeignete Stichproben verfälschen Ergebnisse."
+      },
+      {
+       "term": "Korrelation",
+       "definition": "Statistischer Zusammenhang zwischen zwei Grössen; sagt nichts über Ursache und Wirkung."
+      },
+      {
+       "term": "Kausalität",
+       "definition": "Ursache-Wirkungs-Beziehung zwischen zwei Grössen."
+      },
+      {
+       "term": "Scheinkorrelation",
+       "definition": "Korrelation ohne ursächlichen Zusammenhang, durch Zufall oder einen indirekten Zusammenhang (z. B. Drittvariable)."
+      },
+      {
+       "term": "Cum hoc ergo propter hoc",
+       "definition": "Denkfehler: „mit diesem, also wegen diesem“ – aus gemeinsamem Auftreten wird auf eine Ursache geschlossen."
+      },
+      {
+       "term": "Median",
+       "definition": "Ein statistischer Mittelwert-Begriff, der nicht mit dem arithmetischen Mittel verwechselt werden darf."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Eine Korrelation beweist eine Ursache-Wirkungs-Beziehung.",
+       "isTrue": false,
+       "explain": "Korrelation und Kausalität sind verschiedene Dinge."
+      },
+      {
+       "statement": "Eine y-Achse, die nicht bei null beginnt, kann einen Anstieg übertrieben wirken lassen.",
+       "isTrue": true,
+       "explain": "Das ist eine typische visuelle Verzerrung."
+      },
+      {
+       "statement": "Irreführende Statistiken entstehen immer absichtlich.",
+       "isTrue": false,
+       "explain": "Sie können auch unabsichtlich entstehen."
+      },
+      {
+       "statement": "Median und arithmetisches Mittel sind dasselbe.",
+       "isTrue": false,
+       "explain": "Sie dürfen nicht verwechselt werden."
+      },
+      {
+       "statement": "Die Quelle einer Statistik gibt Hinweise auf Glaubwürdigkeit und Alter der Daten.",
+       "isTrue": true,
+       "explain": "Deshalb immer die Quelle prüfen."
+      },
+      {
+       "statement": "Ergebnisse einer Klassenumfrage gelten automatisch für die ganze Schule.",
+       "isTrue": false,
+       "explain": "Das wäre Übergeneralisierung."
+      },
+      {
+       "statement": "Das Storch-Geburten-Beispiel lässt sich mit dem ländlichen Raum als Drittvariable erklären.",
+       "isTrue": true,
+       "explain": "Dort gibt es mehr Störche und eher kinderreichere Familien."
+      },
+      {
+       "statement": "Moderne Manipulation verändert vor allem die Zahlen selbst.",
+       "isTrue": false,
+       "explain": "Häufiger werden Zahlen ungünstig kombiniert oder falsch dargestellt."
+      },
+      {
+       "statement": "Prozentangaben können bei kleinen Zahlen besser aussehen, als sie sind.",
+       "isTrue": true,
+       "explain": "Prozente können Informationen verbergen."
+      },
+      {
+       "statement": "Bei Zeitreihen mit gemeinsamem Trend kann ein Zusammenhang erscheinen, der logisch nicht begründbar ist.",
+       "isTrue": true,
+       "explain": "Das nennt man Scheinregression."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Womit beginnst du beim Lesen einer Tabelle?",
+       "options": [
+        "Mit der grössten Zahl",
+        "Mit Titel, Spaltenköpfen und Zeilenbeschriftungen",
+        "Mit dem Fazit des Autors",
+        "Mit dem Durchschnitt"
+       ],
+       "answer": 1,
+       "explain": "Sie zeigen, welche Fragen und Antworten die Daten abbilden."
+      },
+      {
+       "question": "Was gibt N an?",
+       "options": [
+        "Den Mittelwert",
+        "Die Zahl der Befragten bzw. Fälle",
+        "Das Jahr der Erhebung",
+        "Die Fehlerquote"
+       ],
+       "answer": 1,
+       "explain": "N ist wichtig, um die Aussagekraft einzuschätzen."
+      },
+      {
+       "question": "Welches Beispiel zeigt eine falsche Bezugsgrösse?",
+       "options": [
+        "„41 % aller Befragten“, obwohl der Wert nur für Frauen gilt",
+        "Eine abgeschnittene y-Achse",
+        "Eine Umfrage nur unter den Besten",
+        "Eine Volkszählung"
+       ],
+       "answer": 0,
+       "explain": "Achte besonders bei Kreuztabellen auf die Bezugsbasis."
+      },
+      {
+       "question": "Was ist eine Drittvariable?",
+       "options": [
+        "Eine Grösse, die zwei andere gleichzeitig beeinflusst",
+        "Die dritte Spalte einer Tabelle",
+        "Ein Rechenfehler",
+        "Ein Diagrammtyp"
+       ],
+       "answer": 0,
+       "explain": "Sie kann eine Scheinkorrelation erzeugen."
+      },
+      {
+       "question": "Welche Erhebungsmethode erfasst alle Fälle?",
+       "options": [
+        "Telefonumfrage",
+        "Repräsentative Studie",
+        "Vollerhebung",
+        "Inhaltsanalyse"
+       ],
+       "answer": 2,
+       "explain": "Beispiel: Volkszählung."
+      },
+      {
+       "question": "Warum ist „Scheinkausalität“ laut Quelle eigentlich der treffendere Begriff?",
+       "options": [
+        "Weil die Korrelation echt ist, nur die Ursache fehlt",
+        "Weil es keine Korrelation gibt",
+        "Weil Kausalität immer falsch ist",
+        "Weil Störche selten sind"
+       ],
+       "answer": 0,
+       "explain": "Der Zusammenhang besteht statistisch, aber nicht ursächlich."
+      },
+      {
+       "question": "Was ist Übergeneralisierung?",
+       "options": [
+        "Ergebnisse auf eine grössere Gruppe übertragen, die nicht befragt wurde",
+        "Zu viele Diagramme zeigen",
+        "Prozent statt absolute Werte nutzen",
+        "Eine Quelle angeben"
+       ],
+       "answer": 0,
+       "explain": "Beispiel: Klassenumfrage auf ganze Schule übertragen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Korrelation ist nicht ___.",
+       "answer": "Kausalität",
+       "hint": "Ursache-Wirkung"
+      },
+      {
+       "sentence": "Beginnt die y-Achse nicht bei ___, wirkt ein Anstieg grösser.",
+       "answer": "null",
+       "hint": "Startwert"
+      },
+      {
+       "sentence": "Eine Korrelation ohne ursächlichen Zusammenhang heisst ___.",
+       "answer": "Scheinkorrelation",
+       "hint": "Schein..."
+      },
+      {
+       "sentence": "Werte im Verhältnis zu einer Bezugsgruppe sind ___ Zahlen.",
+       "answer": "relative",
+       "hint": "Gegenteil von absolut"
+      },
+      {
+       "sentence": "Den lateinischen Denkfehler nennt man cum hoc ergo propter ___.",
+       "answer": "hoc",
+       "hint": "gleiches Wort wie vorher"
+      },
+      {
+       "sentence": "Wer nur die zehn besten Schüler befragt, wählt eine ungeeignete ___.",
+       "answer": "Stichprobe",
+       "hint": "Auswahl der Befragten"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Bring den Statistik-Check für ein Diagramm in eine sinnvolle Reihenfolge.",
+       "items": [
+        "Titel und Achsen lesen",
+        "Absolute oder relative Werte klären",
+        "Startwert der y-Achse prüfen",
+        "Quelle, Alter der Daten und N prüfen",
+        "Schlussfolgerung auf Korrelation vs. Kausalität und Übergeneralisierung prüfen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Eine Grafik zeigt: Gemeinden mit mehr Strassenkilometern haben mehr Einwohner. Welche Schlussfolgerung ist methodisch sauber?",
+       "options": [
+        "Strassen locken Einwohner an.",
+        "Es besteht eine Korrelation; ob eine Ursache vorliegt, muss mit Drittvariablen und Begründung geprüft werden.",
+        "Einwohner bauen immer Strassen.",
+        "Der Zusammenhang ist sicher zufällig."
+       ],
+       "answer": 1,
+       "explain": "Aus Korrelation allein folgt keine Kausalität."
+      },
+      {
+       "question": "Warum kann das Storch-Beispiel eine Scheinkorrelation sein, obwohl die Zahlen stimmen?",
+       "options": [
+        "Weil die Zahlen gefälscht sind",
+        "Weil der ländliche Raum beide Grössen beeinflusst",
+        "Weil Störche keine Nester bauen",
+        "Weil Geburten nicht gezählt werden"
+       ],
+       "answer": 1,
+       "explain": "Ein indirekter Zusammenhang über eine Drittvariable."
+      },
+      {
+       "question": "Ein Text fasst drei Antwortoptionen in einer Gruppe und nur zwei in einer anderen zusammen. Welcher Fehler ist das?",
+       "options": [
+        "Fehler bei der Datenaufbereitung: ungleiche Gruppierung",
+        "Ungeeignete Stichprobe",
+        "Abgeschnittene Achse",
+        "Übergeneralisierung"
+       ],
+       "answer": 0,
+       "explain": "So entsteht eine falsche Gleichwertigkeit."
+      },
+      {
+       "question": "Welche fehlende Angabe mindert die Aussagekraft einer Umfrage NICHT direkt?",
+       "options": [
+        "Die befragte Gruppe",
+        "Der genaue Wortlaut der Frage",
+        "Der Zeitpunkt der Erhebung",
+        "Die Schriftart der Grafik"
+       ],
+       "answer": 3,
+       "explain": "Gruppe, Wortlaut und Zeitpunkt nennt die Quelle als wichtige Kontextangaben."
+      },
+      {
+       "question": "Was zeigten Granger und Newbold 1974?",
+       "options": [
+        "Unabhängige Zufallsreihen können korreliert erscheinen.",
+        "Störche bringen Kinder.",
+        "Median und Mittel sind gleich.",
+        "Volkszählungen sind fehlerfrei."
+       ],
+       "answer": 0,
+       "explain": "Das ist die Grundlage der Scheinregression."
+      },
+      {
+       "question": "Was bedeutet das Zitat von Noelle-Neumann sinngemäss?",
+       "options": [
+        "Statistik macht Informierte stärker; „mit Statistik kann man alles beweisen“ gilt nur für die, die nicht genau hinsehen.",
+        "Man soll keiner Statistik trauen.",
+        "Statistik ist immer objektiv.",
+        "Statistik ist nutzlos."
+       ],
+       "answer": 0,
+       "explain": "Kritisches Lesen schützt vor Täuschung."
+      },
+      {
+       "question": "Du hast in deiner Klasse eine Umfrage gemacht. Welche Formulierung ist korrekt?",
+       "options": [
+        "„Die Schweizer Jugend denkt …“",
+        "„In der befragten Klasse (N = 24) gaben … an.“",
+        "„Alle Schüler denken …“",
+        "„Es ist bewiesen, dass …“"
+       ],
+       "answer": 1,
+       "explain": "Gruppe und N nennen verhindert Übergeneralisierung."
+      },
+      {
+       "question": "Welche Aussage über Prozentangaben ist richtig?",
+       "options": [
+        "Prozente zeigen immer die ganze Wahrheit.",
+        "Prozente können Informationen verbergen und bei kleinen Zahlen besser aussehen.",
+        "Prozente sind absolute Zahlen.",
+        "Prozente brauchen keine Bezugsgrösse."
+       ],
+       "answer": 1,
+       "explain": "Prüfe immer, worauf sich die Prozente beziehen und wie gross N ist."
+      },
+      {
+       "question": "Welche Methode nennt die Quelle zum Umgang mit Scheinkorrelationen?",
+       "options": [
+        "Drittvariablenkontrolle, z. B. mit partiellen Korrelationskoeffizienten",
+        "Grafik vergrössern",
+        "Mehr Prozente berechnen",
+        "Die y-Achse abschneiden"
+       ],
+       "answer": 0,
+       "explain": "Man kontrolliert Störfaktoren, die beide Grössen beeinflussen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    }
+   ]
+  }
+ ]
+}

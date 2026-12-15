@@ -1,0 +1,1066 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Aufbau der Atmosphäre und globale Zirkulation",
+  "emoji": "🌍",
+  "summary": "Zusammensetzung und Stockwerke der Atmosphäre mit ihrem Temperaturverlauf, dazu das Drei-Zellen-Modell der planetarischen Zirkulation.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Erdatmosphäre – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Erdatmosph%C3%A4re"
+   },
+   {
+    "kind": "url",
+    "name": "Der Aufbau der Erdatmosphäre – Planet Wissen",
+    "url": "https://www.planet-wissen.de/natur/klima/erdatmosphaere/pwieaufbaudererdatmosphaere100.html"
+   },
+   {
+    "kind": "url",
+    "name": "Atmosphärische Zirkulation – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Atmosph%C3%A4rische_Zirkulation"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Aufbau der Atmosphäre",
+   "blocks": [
+    {
+     "title": "Stockwerke der Atmosphäre: Schichten und Eigenschaften",
+     "emoji": "🧅",
+     "lernziele": [
+      "geographie-12"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Zusammensetzung; Schichtung; Grenze zum Weltraum"
+      },
+      {
+       "source": 2,
+       "location": "Troposphäre bis Exosphäre"
+      }
+     ],
+     "overview": [
+      "Die Atmosphäre ist eine **Gashülle** um die Erde. Trockene Luft besteht aus rund 78 % Stickstoff, 21 % Sauerstoff und knapp 1 % Argon. CO₂ macht nur etwa 0,04 % aus.",
+      "Die Atmosphäre ist in **Stockwerke** gegliedert: Troposphäre, Stratosphäre, Mesosphäre, Thermosphäre, Exosphäre. Das wichtigste Merkmal zur Abgrenzung ist, wie sich die **Temperatur** mit der Höhe ändert.",
+      "Unten wird es mit der Höhe kälter (Troposphäre), dann wärmer (Stratosphäre, wegen Ozon), dann wieder kälter (Mesosphäre), dann extrem heiss (Thermosphäre). Die Grenzflächen heissen Tropopause, Stratopause und Mesopause."
+     ],
+     "intro": {
+      "hook": "Ein Flugzeug fliegt auf 11 km Höhe. Draussen sind es weit unter minus 40 °C. Doch noch höher oben wird es plötzlich wieder wärmer. Warum?",
+      "why": "Der Aufbau der Atmosphäre erklärt, wo Wetter entsteht, warum uns die Ozonschicht schützt und wo Sternschnuppen verglühen. Er ist die Basis der ganzen Klimageographie.",
+      "goals": [
+       "Du kannst die Zusammensetzung der Luft nennen.",
+       "Du kannst die fünf Stockwerke in der richtigen Reihenfolge mit Höhen nennen.",
+       "Du kannst den Temperaturverlauf jeder Schicht beschreiben und begründen.",
+       "Du kannst jeder Schicht typische Merkmale zuordnen."
+      ]
+     },
+     "keyPoints": [
+      "Trockene Luft: 78,08 % Stickstoff, 20,95 % Sauerstoff, 0,93 % Argon, CO₂ rund 0,04 %. Wasserdampf schwankt zwischen fast 0 und etwa 4 %.",
+      "Troposphäre: vom Boden bis rund 17 km (Tropen) bzw. 7–8 km (Pole). Hier ist das Wetter und fast der ganze Wasserdampf.",
+      "In der Troposphäre sinkt die Temperatur im Mittel um 6,5 °C pro 1000 m. An der Obergrenze bis etwa −80 °C.",
+      "Die Troposphäre enthält 80–90 % der gesamten Luftmasse.",
+      "Stratosphäre (bis ca. 50 km): Temperatur steigt von etwa −80 °C auf 0 °C, weil Ozon UV-Strahlung absorbiert und in Wärme umwandelt.",
+      "Mesosphäre (bis ca. 80–85 km): kälteste Schicht, bis −100 °C. Hier verglühen Meteore als Sternschnuppen.",
+      "Thermosphäre (bis ca. 500 km): über 1700 °C, aber die Luft ist so dünn, dass man die Hitze nicht spüren würde. Die ISS kreist auf rund 400 km.",
+      "Exosphäre: äusserste Schicht. Die Atmosphäre geht ohne scharfe Grenze in den Weltraum über."
+     ],
+     "examples": [
+      {
+       "concept": "Temperaturabnahme in der Troposphäre",
+       "example": "Steigst du 2000 m höher, wird es im Mittel um rund 13 °C kälter (2 × 6,5 °C)."
+      },
+      {
+       "concept": "Tropopause liegt unterschiedlich hoch",
+       "example": "Ein Linienflugzeug auf 10–12 km fliegt über den Tropen in der Troposphäre, über Polargebieten aber schon in der Stratosphäre."
+      },
+      {
+       "concept": "Ozonschicht als UV-Filter",
+       "example": "Ozon in etwa 20–45 km Höhe schluckt UV-Strahlung. Diese Energie heizt die Stratosphäre auf."
+      },
+      {
+       "concept": "Mesosphäre",
+       "example": "Eine Sternschnuppe ist ein Staub- oder Gesteinsteilchen, das in der Mesosphäre verglüht."
+      },
+      {
+       "concept": "Heiss, aber nicht spürbar",
+       "example": "In der Thermosphäre ist es über 1700 °C heiss. Die Teilchen sind aber so selten, dass sie kaum zusammenstossen."
+      }
+     ],
+     "story": {
+      "title": "Ballonfahrt ins All",
+      "setting": "Du startest mit einem Forschungsballon und später einer Rakete vom Boden aus und misst unterwegs die Luft.",
+      "ending": "Auf 500 km blickst du zurück: fünf Stockwerke, jedes mit eigenem Temperaturverlauf. Du hast den Aufbau der Atmosphäre erflogen.",
+      "scenes": [
+       {
+        "heading": "Probe am Boden",
+        "narration": [
+         "Dein Messgerät analysiert die trockene Luft am Startplatz. Fast vier Fünftel sind ein Gas, gut ein Fünftel ein zweites. CO₂ ist nur eine winzige Spur."
+        ],
+        "challenge": {
+         "prompt": "Welches Gas macht rund 78 % der trockenen Luft aus?",
+         "options": [
+          "Sauerstoff",
+          "Stickstoff",
+          "Argon"
+         ],
+         "answer": 1,
+         "explain": "Stickstoff: 78,08 %. Sauerstoff hat 20,95 %, Argon 0,93 %.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Durch die Wolken",
+        "narration": [
+         "Du steigst. Wolken ziehen vorbei, es regnet unter dir. Alle 1000 m zeigt das Thermometer im Mittel 6,5 °C weniger."
+        ],
+        "challenge": {
+         "prompt": "In welcher Schicht bist du gerade?",
+         "options": [
+          "Troposphäre",
+          "Stratosphäre",
+          "Mesosphäre"
+         ],
+         "answer": 0,
+         "explain": "Wetter und fast der ganze Wasserdampf liegen in der Troposphäre.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Wende",
+        "narration": [
+         "Bei etwa −80 °C hört die Abkühlung auf. Über dir wird es wärmer. Dein Sensor meldet viel Ozon. Die UV-Strahlung nimmt ab."
+        ],
+        "challenge": {
+         "prompt": "Warum wird es in der Stratosphäre mit der Höhe wärmer?",
+         "options": [
+          "Weil dort mehr Wasserdampf ist",
+          "Weil Ozon UV-Strahlung absorbiert und in Wärme umwandelt",
+          "Weil die Luft dort dichter ist"
+         ],
+         "answer": 1,
+         "explain": "Ozon wandelt UV-Strahlung in Wärme um. Die Temperatur steigt bis etwa 0 °C.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Eiskalt und Sternschnuppen",
+        "narration": [
+         "Ab etwa 50 km steigt die Rakete weiter. Es wird wieder kälter, bis −100 °C. Neben dir verglüht ein Staubteilchen als Sternschnuppe."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst diese kälteste Schicht?",
+         "options": [
+          "Thermosphäre",
+          "Mesosphäre",
+          "Exosphäre"
+         ],
+         "answer": 1,
+         "explain": "Die Mesosphäre reicht bis etwa 80–85 km und ist mit bis −100 °C die kälteste Schicht.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Heiss und leer",
+        "narration": [
+         "Über der Mesopause meldet der Sensor über 1700 °C. Trotzdem wird deine Kapsel nicht gegrillt. In der Ferne kreist die ISS auf rund 400 km."
+        ],
+        "challenge": {
+         "prompt": "Warum spürt man die hohe Temperatur der Thermosphäre kaum?",
+         "options": [
+          "Weil die Luft extrem dünn ist und Teilchen selten zusammenstossen",
+          "Weil dort Ozon kühlt",
+          "Weil es dort keine Sonnenstrahlung gibt"
+         ],
+         "answer": 0,
+         "explain": "Die Teilchen legen mehrere Kilometer zurück, bevor sie zusammenstossen. Deshalb wird kaum Wärme übertragen.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Übergang ins All",
+        "narration": [
+         "Ab etwa 500 km beginnt die Exosphäre. Gasmoleküle entweichen hier in den Weltraum. Eine scharfe Grenze findest du nicht."
+        ],
+        "challenge": {
+         "prompt": "Welche Linie nutzt die FAI als Grenze zum Weltraum?",
+         "options": [
+          "Die Tropopause bei 12 km",
+          "Die Kármán-Linie bei etwa 100 km",
+          "Die Exobase bei 10 000 km"
+         ],
+         "answer": 1,
+         "explain": "Die FAI setzt die Grenze bei der Kármán-Linie, etwa 100 km. Die NASA nutzt die Mesopause bei etwa 80 km.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Troposphäre",
+       "definition": "Unterste Schicht bis rund 17 km (Tropen) bzw. 7–8 km (Pole); Wetter, Wasserdampf, Temperatur sinkt mit der Höhe."
+      },
+      {
+       "term": "Tropopause",
+       "definition": "Obergrenze der Troposphäre; dort bis etwa −80 °C."
+      },
+      {
+       "term": "Stratosphäre",
+       "definition": "Schicht bis etwa 50 km; Temperatur steigt wegen der Ozonschicht an."
+      },
+      {
+       "term": "Ozonschicht",
+       "definition": "Bereich mit viel Ozon in der Stratosphäre (über mittleren Breiten etwa 20–45 km), der UV-Strahlung absorbiert."
+      },
+      {
+       "term": "Mesosphäre",
+       "definition": "Schicht bis etwa 80–85 km; kälteste Schicht (bis −100 °C), Meteore verglühen."
+      },
+      {
+       "term": "Thermosphäre",
+       "definition": "Schicht bis etwa 500 km; über 1700 °C bei extrem dünner Luft; Umlaufbahn der ISS."
+      },
+      {
+       "term": "Exosphäre",
+       "definition": "Äusserste Schicht; Gase entweichen in den Weltraum, fliessender Übergang ins All."
+      },
+      {
+       "term": "Homosphäre",
+       "definition": "Bereich bis etwa 90 km, in dem das Gasgemisch recht gleichmässig ist."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Troposphäre ist über den Tropen höher als über den Polen.",
+       "isTrue": true,
+       "explain": "Etwa 17 km über den Tropen, nur 7–8 km über den Polen."
+      },
+      {
+       "statement": "In der Stratosphäre sinkt die Temperatur mit der Höhe.",
+       "isTrue": false,
+       "explain": "Sie steigt, von etwa −80 °C auf 0 °C, wegen der UV-Absorption durch Ozon."
+      },
+      {
+       "statement": "Die Troposphäre enthält 80–90 % der Luftmasse.",
+       "isTrue": true,
+       "explain": "Der grösste Teil der Luft liegt im untersten Stockwerk."
+      },
+      {
+       "statement": "CO₂ macht etwa 4 % der trockenen Luft aus.",
+       "isTrue": false,
+       "explain": "CO₂ hat nur rund 0,04 %. Bis 4 % kann der Wasserdampf erreichen."
+      },
+      {
+       "statement": "Die Mesosphäre ist die kälteste Schicht.",
+       "isTrue": true,
+       "explain": "Dort sinkt die Temperatur bis etwa −100 °C."
+      },
+      {
+       "statement": "Sternschnuppen verglühen in der Troposphäre.",
+       "isTrue": false,
+       "explain": "Meteore verglühen in der Mesosphäre."
+      },
+      {
+       "statement": "In der Thermosphäre ist es über 1700 °C heiss.",
+       "isTrue": true,
+       "explain": "Die Luft ist aber so dünn, dass man die Hitze kaum spüren würde."
+      },
+      {
+       "statement": "Die Atmosphäre endet an einer scharfen Obergrenze.",
+       "isTrue": false,
+       "explain": "Sie geht allmählich in den Weltraum über."
+      },
+      {
+       "statement": "Die Temperatur sinkt in der Troposphäre im Mittel um 6,5 °C pro 100 m.",
+       "isTrue": false,
+       "explain": "Es sind 6,5 °C pro 1000 m."
+      },
+      {
+       "statement": "Argon ist das dritthäufigste Gas der trockenen Luft.",
+       "isTrue": true,
+       "explain": "Nach Stickstoff und Sauerstoff, mit 0,93 %."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Reihenfolge ist von unten nach oben richtig?",
+       "options": [
+        "Troposphäre – Mesosphäre – Stratosphäre – Thermosphäre",
+        "Troposphäre – Stratosphäre – Mesosphäre – Thermosphäre",
+        "Stratosphäre – Troposphäre – Mesosphäre – Exosphäre",
+        "Troposphäre – Thermosphäre – Stratosphäre – Mesosphäre"
+       ],
+       "answer": 1,
+       "explain": "Tropo, Strato, Meso, Thermo, Exo."
+      },
+      {
+       "question": "Wo spielt sich das Wetter ab?",
+       "options": [
+        "Stratosphäre",
+        "Mesosphäre",
+        "Troposphäre",
+        "Thermosphäre"
+       ],
+       "answer": 2,
+       "explain": "Dort liegt fast der gesamte Wasserdampf."
+      },
+      {
+       "question": "Wie viel Sauerstoff enthält trockene Luft?",
+       "options": [
+        "78,08 %",
+        "0,93 %",
+        "20,95 %",
+        "0,04 %"
+       ],
+       "answer": 2,
+       "explain": "Sauerstoff: 20,95 %."
+      },
+      {
+       "question": "Bis in welche Höhe reicht die Stratosphäre ungefähr?",
+       "options": [
+        "12 km",
+        "50 km",
+        "85 km",
+        "500 km"
+       ],
+       "answer": 1,
+       "explain": "Die Stratopause liegt bei etwa 50 km."
+      },
+      {
+       "question": "In welcher Schicht kreist die ISS?",
+       "options": [
+        "Thermosphäre",
+        "Mesosphäre",
+        "Stratosphäre",
+        "Exosphäre"
+       ],
+       "answer": 0,
+       "explain": "Die ISS fliegt auf rund 400 km, also in der Thermosphäre."
+      },
+      {
+       "question": "Welche Temperatur kann an der Obergrenze der Troposphäre herrschen?",
+       "options": [
+        "0 °C",
+        "−20 °C",
+        "−80 °C",
+        "+1700 °C"
+       ],
+       "answer": 2,
+       "explain": "An der Tropopause bis etwa −80 °C."
+      },
+      {
+       "question": "Wie heisst die Grenzfläche zwischen Mesosphäre und Thermosphäre?",
+       "options": [
+        "Tropopause",
+        "Stratopause",
+        "Mesopause",
+        "Exobase"
+       ],
+       "answer": 2,
+       "explain": "Die Mesopause liegt bei etwa 80–85 km."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die unterste Schicht der Atmosphäre heisst ___.",
+       "answer": "Troposphäre",
+       "hint": "Hier gibt es Wetter."
+      },
+      {
+       "sentence": "In der Troposphäre sinkt die Temperatur im Mittel um ___ °C pro 1000 m.",
+       "answer": "6,5",
+       "hint": "Eine Zahl zwischen 6 und 7."
+      },
+      {
+       "sentence": "Die Ozonschicht absorbiert ___-Strahlung und erwärmt so die Stratosphäre.",
+       "answer": "UV",
+       "hint": "Zwei Buchstaben."
+      },
+      {
+       "sentence": "Mit bis zu −100 °C ist die ___ die kälteste Schicht.",
+       "answer": "Mesosphäre",
+       "hint": "Mittleres Stockwerk."
+      },
+      {
+       "sentence": "Trockene Luft besteht zu 78,08 % aus ___.",
+       "answer": "Stickstoff",
+       "hint": "Chemisches Zeichen N."
+      },
+      {
+       "sentence": "Die äusserste Schicht der Atmosphäre heisst ___.",
+       "answer": "Exosphäre",
+       "hint": "Exo = aussen."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schichten von unten nach oben.",
+       "items": [
+        "Troposphäre",
+        "Stratosphäre",
+        "Mesosphäre",
+        "Thermosphäre",
+        "Exosphäre"
+       ]
+      },
+      {
+       "prompt": "Ordne die Grenzflächen von unten nach oben.",
+       "items": [
+        "Tropopause",
+        "Stratopause",
+        "Mesopause"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Ort am Boden hat 15 °C. Welche Temperatur ist in 3000 m Höhe darüber im Mittel zu erwarten?",
+       "options": [
+        "−4,5 °C",
+        "−15 °C",
+        "12 °C",
+        "−0,5 °C"
+       ],
+       "answer": 0,
+       "explain": "3 × 6,5 °C = 19,5 °C weniger: 15 − 19,5 = −4,5 °C."
+      },
+      {
+       "question": "Welche Aussage erklärt den Temperaturanstieg in der Stratosphäre richtig?",
+       "options": [
+        "Wärme steigt vom Boden auf",
+        "Ozon wandelt absorbierte UV-Strahlung in Wärme um",
+        "Die Luft wird dichter",
+        "Wasserdampf kondensiert"
+       ],
+       "answer": 1,
+       "explain": "Die UV-Absorption durch Ozon heizt die Stratosphäre."
+      },
+      {
+       "question": "Ein Flugzeug fliegt auf 11 km Höhe über dem Nordpol. Wo ist es?",
+       "options": [
+        "In der Troposphäre",
+        "In der Stratosphäre",
+        "In der Mesosphäre",
+        "In der Thermosphäre"
+       ],
+       "answer": 1,
+       "explain": "Über den Polen liegt die Tropopause bei nur 7–8 km."
+      },
+      {
+       "question": "Nach welchem Merkmal grenzt man die Stockwerke vor allem ab?",
+       "options": [
+        "Nach der Farbe des Himmels",
+        "Nach dem Temperaturverlauf mit der Höhe",
+        "Nach dem Stickstoffanteil",
+        "Nach der Windrichtung"
+       ],
+       "answer": 1,
+       "explain": "Jede Schicht hat einen eigenen Temperaturverlauf; an den Pausen kehrt er sich um."
+      },
+      {
+       "question": "Warum gibt es oberhalb der Troposphäre kaum Wolken?",
+       "options": [
+        "Weil es dort zu warm ist",
+        "Weil fast der ganze Wasserdampf in der Troposphäre liegt",
+        "Weil dort kein Sauerstoff ist",
+        "Weil dort Ozon fehlt"
+       ],
+       "answer": 1,
+       "explain": "In der Stratosphäre gibt es fast keinen Wasserdampf."
+      },
+      {
+       "question": "Welche Kombination aus Schicht und Temperaturverlauf ist falsch?",
+       "options": [
+        "Troposphäre – nimmt ab",
+        "Stratosphäre – nimmt zu",
+        "Mesosphäre – nimmt zu",
+        "Thermosphäre – nimmt zu"
+       ],
+       "answer": 2,
+       "explain": "In der Mesosphäre nimmt die Temperatur ab, bis etwa −100 °C."
+      },
+      {
+       "question": "Wie gross ist die Masse der Atmosphäre im Vergleich zur Erde?",
+       "options": [
+        "Etwa ein Hundertstel",
+        "Etwa ein Tausendstel",
+        "Knapp ein Millionstel",
+        "Etwa die Hälfte"
+       ],
+       "answer": 2,
+       "explain": "Rund 5,15 · 10¹⁸ kg, knapp ein Millionstel der Erdmasse."
+      },
+      {
+       "question": "Welche Grenze zum Weltraum verwendet die NASA?",
+       "options": [
+        "Die Kármán-Linie bei 100 km",
+        "Die Mesopause bei etwa 80 km",
+        "Die Tropopause",
+        "Die Exobase bei 600 km"
+       ],
+       "answer": 1,
+       "explain": "Die NASA nutzt die Mesopause bei etwa 80 km, die FAI die Kármán-Linie."
+      },
+      {
+       "question": "Was ist typisch für die Thermosphäre?",
+       "options": [
+        "Hohe Temperatur bei extrem dünner Luft",
+        "Höchste Luftdichte",
+        "Ozonmaximum",
+        "Wettergeschehen"
+       ],
+       "answer": 0,
+       "explain": "Über 1700 °C, aber kaum Teilchenstösse."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    },
+    {
+     "title": "Die planetarische Zirkulation: drei Zellen pro Halbkugel",
+     "emoji": "🌀",
+     "lernziele": [
+      "geographie-12"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Grobe und gemässigte Vereinfachung; ITC; Hadley-, Ferrel-, Polarzelle; Rossbreiten; Polarfront"
+      }
+     ],
+     "overview": [
+      "Die Sonne erwärmt den **Äquator** viel stärker als die Pole. Am Äquator steigt warme Luft auf: Tiefdruck. An den Polen sinkt kalte Luft ab: Hochdruck. Dieser Druckunterschied treibt die Winde an.",
+      "Wegen der Erddrehung entstehen pro Halbkugel **drei Zellen**: Hadley-Zelle, Ferrel-Zelle und Polarzelle. Am Boden ergeben sie drei Windsysteme: Passate, Westwinde und polare Ostwinde.",
+      "Die **Corioliskraft** lenkt die Winde ab. Darum weht der Passat auf der Nordhalbkugel aus Nordost, auf der Südhalbkugel aus Südost."
+     ],
+     "intro": {
+      "hook": "Segelschiffe nutzten jahrhundertelang zuverlässige Winde über den Ozean. Andere Gebiete waren gefürchtet, weil dort oft kein Wind wehte. Beides folgt aus einem einzigen Muster.",
+      "why": "Die globale Zirkulation erklärt, wo es Regenwald, Wüsten und wechselhaftes Westwindwetter gibt. Sie verbindet Strahlung, Luftdruck und Wind.",
+      "goals": [
+       "Du kannst erklären, warum die Atmosphäre zirkuliert.",
+       "Du kannst die drei Zellen mit Breitenlagen beschreiben.",
+       "Du kannst ITC, Rossbreiten, Westwindzone und Polarfront einordnen.",
+       "Du kannst die Windrichtung von Passat und Westwinden begründen."
+      ]
+     },
+     "keyPoints": [
+      "Antrieb: ungleiche Erwärmung. Äquator warm (aufsteigende Luft, Tief), Pole kalt (absinkende Luft, Hoch).",
+      "Pro Halbkugel drei Zellen und drei Bodenwinde: Passate (niedere Breiten), Westwinde (mittlere Breiten), polare Ostwinde.",
+      "ITC: Tiefdruckrinne am Äquator, wo die Passate zusammenströmen. Aufsteigende Luft, Gewitter, windarmer Kalmengürtel.",
+      "Die ITC wandert mit dem Sonnenstand: über Atlantik und Pazifik etwa 13° N im Nordsommer, etwa 3° N im Nordwinter.",
+      "Hadley-Zelle: sehr stabil, Passate wehen ganzjährig. Oben strömt der Antipassat polwärts zurück.",
+      "Um 30° sinkt Luft ab: subtropischer Hochdruckgürtel, die windarmen Rossbreiten.",
+      "Ferrel-Zelle: Westwindzone, die instabilste Zelle. Bei 60–70° treffen warme Westwinde auf kalte polare Ostwinde: Polarfront mit Tiefdruckgebieten.",
+      "Polarzelle: geschlossener Kreislauf mit polarer Hochdruckkappe."
+     ],
+     "examples": [
+      {
+       "concept": "Corioliskraft",
+       "example": "Die äquatorwärts strömende Luft wird auf der Nordhalbkugel zum Nordost-Passat, auf der Südhalbkugel zum Südost-Passat."
+      },
+      {
+       "concept": "Rossbreiten",
+       "example": "Um 30° war oft Flaute. Der Legende nach starben auf Segelschiffen Pferde oder wurden geschlachtet, als die Vorräte knapp wurden."
+      },
+      {
+       "concept": "Wandernde ITC",
+       "example": "Über dem Indischen Ozean liegt die ITC im Nordwinter bei etwa 10° S. Im Sommer geht sie in das südasiatische Monsuntief über."
+      },
+      {
+       "concept": "Roaring Forties",
+       "example": "Auf der Südhalbkugel bremst weniger Land die Westwinde. Darum sind sie um 40° S besonders stark."
+      },
+      {
+       "concept": "Polarfront",
+       "example": "An der Polarfront entstehen Tiefdruckgebiete, die mit den Westwinden ostwärts ziehen. Die Front schlängelt sich in 4–6 Wellen (Rossby-Wellen)."
+      }
+     ],
+     "story": {
+      "title": "Mit dem Segelboot vom Äquator zum Pol",
+      "setting": "Du segelst auf der Nordhalbkugel vom Äquator nach Norden und beobachtest Wind und Wetter.",
+      "ending": "Am Pol angekommen, kennst du alle drei Zellen. Jede Windzone hast du am eigenen Segel gespürt.",
+      "scenes": [
+       {
+        "heading": "Gewitter am Äquator",
+        "narration": [
+         "Die Sonne steht fast senkrecht. Heisse, feuchte Luft steigt auf. Jeden Nachmittag gibt es Gewitter. Der Wind ist schwach."
+        ],
+        "challenge": {
+         "prompt": "Wo bist du?",
+         "options": [
+          "In den Rossbreiten",
+          "In der Innertropischen Konvergenzzone (ITC)",
+          "An der Polarfront"
+         ],
+         "answer": 1,
+         "explain": "In der ITC strömen die Passate zusammen, die Luft steigt auf: Kalmengürtel mit Gewittern.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zuverlässiger Wind",
+        "narration": [
+         "Etwas weiter nördlich bläht sich dein Segel. Der Wind kommt Tag für Tag aus derselben Richtung. Er weht Richtung Äquator, wird aber abgelenkt."
+        ],
+        "challenge": {
+         "prompt": "Aus welcher Richtung weht dieser Passat auf der Nordhalbkugel?",
+         "options": [
+          "Nordost",
+          "Südost",
+          "West"
+         ],
+         "answer": 0,
+         "explain": "Die Corioliskraft lenkt ihn ab: Nordost-Passat.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Flaute bei 30°",
+        "narration": [
+         "Um 30° N erschlafft der Wind. Der Himmel ist klar, die Luft trocken. Hier sinkt Luft ab und erwärmt sich."
+        ],
+        "challenge": {
+         "prompt": "Welcher Druck herrscht hier?",
+         "options": [
+          "Tiefdruck",
+          "Hochdruck (subtropischer Hochdruckgürtel)",
+          "Wechselnder Druck an einer Front"
+         ],
+         "answer": 1,
+         "explain": "Absinkende Luft bildet den subtropischen Hochdruckgürtel, die Rossbreiten.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wechselhaft im Westen",
+        "narration": [
+         "Nördlich von etwa 35° kommt der Wind nun aus Westen. Tiefs ziehen vorbei, das Wetter wechselt ständig."
+        ],
+        "challenge": {
+         "prompt": "In welcher Zelle bist du jetzt?",
+         "options": [
+          "Hadley-Zelle",
+          "Ferrel-Zelle",
+          "Polarzelle"
+         ],
+         "answer": 1,
+         "explain": "Die Ferrel-Zelle bringt die Westwinde und ist die instabilste Zelle.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Kalt trifft warm",
+        "narration": [
+         "Bei etwa 60° prallen milde Westwinde auf eisige Luft aus dem Norden. Ein Tief nach dem anderen entsteht."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst diese Zone?",
+         "options": [
+          "Polarfront",
+          "Kalmengürtel",
+          "Antipassat"
+         ],
+         "answer": 0,
+         "explain": "An der Polarfront bei 60–70° entstehen Tiefdruckgebiete (Zyklogenese).",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Am Pol",
+        "narration": [
+         "Ganz im Norden sinkt kalte Luft ab. Der Wind kommt aus Osten. Das Wetter ist stabil."
+        ],
+        "challenge": {
+         "prompt": "Was liegt über dem Pol?",
+         "options": [
+          "Eine Tiefdruckrinne",
+          "Eine polare Hochdruckkappe",
+          "Die ITC"
+         ],
+         "answer": 1,
+         "explain": "Die Polarzelle bildet eine stabile polare Hochdruckkappe; am Boden wehen polare Ostwinde.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Planetarische Zirkulation",
+       "definition": "Vereinfachtes Modell der grossräumigen Luftströmungen der Erde."
+      },
+      {
+       "term": "Innertropische Konvergenzzone (ITC)",
+       "definition": "Tiefdruckrinne nahe dem Äquator, in der die Passate zusammenströmen und Luft aufsteigt."
+      },
+      {
+       "term": "Hadley-Zelle",
+       "definition": "Sehr stabile Zelle zwischen ITC und Subtropen; am Boden Passate, oben Antipassat."
+      },
+      {
+       "term": "Passat",
+       "definition": "Beständiger Wind in den niederen Breiten; Nordost-Passat (N-Halbkugel), Südost-Passat (S-Halbkugel)."
+      },
+      {
+       "term": "Rossbreiten",
+       "definition": "Windschwache Hochdruckzone um 30°, wo Luft absinkt und sich erwärmt."
+      },
+      {
+       "term": "Ferrel-Zelle",
+       "definition": "Instabile Zelle der mittleren Breiten mit Westwinden."
+      },
+      {
+       "term": "Polarfront",
+       "definition": "Grenze bei 60–70°, wo warme Westwinde auf kalte polare Ostwinde treffen; hier entstehen Tiefs."
+      },
+      {
+       "term": "Polarzelle",
+       "definition": "Geschlossene Zelle mit polaren Ostwinden und einer polaren Hochdruckkappe."
+      },
+      {
+       "term": "Corioliskraft",
+       "definition": "Durch die Erddrehung bewirkte Ablenkung der Winde."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Sonne erwärmt den Äquator stärker als die Pole.",
+       "isTrue": true,
+       "explain": "Das ist der Antrieb der Zirkulation."
+      },
+      {
+       "statement": "Am Äquator sinkt Luft ab und bildet Hochdruck.",
+       "isTrue": false,
+       "explain": "Am Äquator steigt warme Luft auf: Tiefdruckrinne (ITC)."
+      },
+      {
+       "statement": "Pro Halbkugel gibt es drei Zirkulationszellen.",
+       "isTrue": true,
+       "explain": "Hadley-, Ferrel- und Polarzelle."
+      },
+      {
+       "statement": "Der Passat weht auf der Nordhalbkugel aus Südost.",
+       "isTrue": false,
+       "explain": "Auf der Nordhalbkugel aus Nordost; Südost gilt für die Südhalbkugel."
+      },
+      {
+       "statement": "Um 30° Breite sinkt Luft ab.",
+       "isTrue": true,
+       "explain": "Dort liegt der subtropische Hochdruckgürtel."
+      },
+      {
+       "statement": "Die Hadley-Zelle ist die instabilste Zelle.",
+       "isTrue": false,
+       "explain": "Die Hadley-Zelle ist sehr stabil; die instabilste ist die Ferrel-Zelle."
+      },
+      {
+       "statement": "Die ITC liegt das ganze Jahr genau auf dem Äquator.",
+       "isTrue": false,
+       "explain": "Sie wandert mit dem Sonnenstand, z. B. über dem Atlantik zwischen etwa 3° N und 13° N."
+      },
+      {
+       "statement": "An der Polarfront entstehen Tiefdruckgebiete.",
+       "isTrue": true,
+       "explain": "Sie ziehen mit den Westwinden nach Osten."
+      },
+      {
+       "statement": "Auf der Südhalbkugel sind die Westwinde stärker, weil weniger Land sie bremst.",
+       "isTrue": true,
+       "explain": "Beispiel: die Roaring Forties um 40° S."
+      },
+      {
+       "statement": "Würde sich die Erde viel langsamer drehen, wären die Hadley-Zellen kleiner.",
+       "isTrue": false,
+       "explain": "Sie würden weiter Richtung Pole reichen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was treibt die planetarische Zirkulation an?",
+       "options": [
+        "Die Erdanziehung",
+        "Die ungleiche Erwärmung durch die Sonne",
+        "Die Meeresströmungen",
+        "Das Ozon"
+       ],
+       "answer": 1,
+       "explain": "Der Äquator wird viel stärker erwärmt als die Pole."
+      },
+      {
+       "question": "Welche Windsysteme gibt es am Boden von Äquator zu Pol?",
+       "options": [
+        "Westwinde – Passate – polare Ostwinde",
+        "Passate – Westwinde – polare Ostwinde",
+        "Polare Ostwinde – Passate – Westwinde",
+        "Passate – polare Ostwinde – Westwinde"
+       ],
+       "answer": 1,
+       "explain": "Niedere Breiten Passate, mittlere Breiten Westwinde, Polargebiet Ostwinde."
+      },
+      {
+       "question": "Wo liegen die Rossbreiten?",
+       "options": [
+        "Um 0°",
+        "Um 30°",
+        "Um 60°",
+        "Um 90°"
+       ],
+       "answer": 1,
+       "explain": "Im subtropischen Hochdruckgürtel um 30°."
+      },
+      {
+       "question": "Wie heisst die obere, polwärts gerichtete Rückströmung der Hadley-Zelle?",
+       "options": [
+        "Antipassat",
+        "Polarfront",
+        "Jetstream",
+        "Monsun"
+       ],
+       "answer": 0,
+       "explain": "Der Antipassat."
+      },
+      {
+       "question": "Wo bildet sich die Polarfront?",
+       "options": [
+        "Bei 10–20°",
+        "Bei 30–35°",
+        "Bei 60–70°",
+        "Am Pol"
+       ],
+       "answer": 2,
+       "explain": "Bei 60–70° treffen Westwinde und polare Ostwinde aufeinander."
+      },
+      {
+       "question": "Was passiert in der ITC?",
+       "options": [
+        "Luft sinkt ab, es ist trocken",
+        "Passate strömen zusammen, Luft steigt auf, häufig Gewitter",
+        "Westwinde treffen auf Ostwinde",
+        "Es bildet sich eine Hochdruckkappe"
+       ],
+       "answer": 1,
+       "explain": "Horizontale Winde werden zu aufsteigender Luft."
+      },
+      {
+       "question": "Wodurch werden die Passate abgelenkt?",
+       "options": [
+        "Durch die Corioliskraft",
+        "Durch das Ozon",
+        "Durch die Gezeiten",
+        "Durch die Tropopause"
+       ],
+       "answer": 0,
+       "explain": "Die Erddrehung lenkt die Strömung ab."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Am Äquator steigt warme Luft auf und bildet eine ___.",
+       "answer": "Tiefdruckrinne",
+       "hint": "Gegenteil von Hochdruckgürtel."
+      },
+      {
+       "sentence": "Die Zelle zwischen ITC und Subtropen heisst ___-Zelle.",
+       "answer": "Hadley",
+       "hint": "Englischer Name, beginnt mit H."
+      },
+      {
+       "sentence": "Um 30° Breite liegt der subtropische ___.",
+       "answer": "Hochdruckgürtel",
+       "hint": "Absinkende Luft."
+      },
+      {
+       "sentence": "Die Ferrel-Zelle bringt in den mittleren Breiten ___.",
+       "answer": "Westwinde",
+       "hint": "Windrichtung aus Westen."
+      },
+      {
+       "sentence": "Auf der Südhalbkugel weht der Passat aus ___.",
+       "answer": "Südost",
+       "hint": "Spiegelbild zum Nordost-Passat."
+      },
+      {
+       "sentence": "Tiefs an der Polarfront ziehen mit den Westwinden nach ___.",
+       "answer": "Osten",
+       "hint": "Himmelsrichtung."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Zonen auf der Nordhalbkugel vom Äquator zum Pol.",
+       "items": [
+        "ITC",
+        "Passatzone (Hadley-Zelle)",
+        "Rossbreiten / subtropischer Hochdruckgürtel",
+        "Westwindzone (Ferrel-Zelle)",
+        "Polarfront",
+        "Polare Hochdruckkappe"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Warum sinkt die Luft um 30° Breite ab?",
+       "options": [
+        "Weil sie dort stark abgekühlt wird",
+        "Weil die Erdoberfläche polwärts zusammenläuft und die Luft unter der Tropopause nicht weiter kann",
+        "Wegen der Ozonschicht",
+        "Weil dort die ITC liegt"
+       ],
+       "answer": 1,
+       "explain": "Die Quelle nennt die polwärtige Konvergenz der Erdoberfläche; die Luft kann unter der Tropopause nicht weiter."
+      },
+      {
+       "question": "Wieso ist es in den Rossbreiten trocken?",
+       "options": [
+        "Absinkende Luft erwärmt sich und ihre relative Feuchte sinkt",
+        "Aufsteigende Luft kühlt ab",
+        "Es gibt dort keine Sonne",
+        "Starke Westwinde trocknen die Luft"
+       ],
+       "answer": 0,
+       "explain": "Absinkende Luft erwärmt sich, die relative Feuchte nimmt ab."
+      },
+      {
+       "question": "Warum gilt die Ferrel-Zelle als die instabilste?",
+       "options": [
+        "Weil dort keine Winde wehen",
+        "Weil an der Polarfront warme und kalte Luft aufeinandertreffen und die Front in Wellen mäandriert",
+        "Weil sie am Äquator liegt",
+        "Weil sie keine Corioliskraft kennt"
+       ],
+       "answer": 1,
+       "explain": "Rossby-Wellen und Tiefs machen sie instabil."
+      },
+      {
+       "question": "Wo liegt die ITC über dem Indischen Ozean im Nordwinter?",
+       "options": [
+        "Bei etwa 13° N",
+        "Bei etwa 3° N",
+        "Bei etwa 10° S",
+        "Genau am Äquator"
+       ],
+       "answer": 2,
+       "explain": "Nur über dem Indischen Ozean liegt sie dann südlich des Äquators, bei etwa 10° S."
+      },
+      {
+       "question": "Was geschieht mit dem Südost-Passat, wenn die ITC nördlich des Äquators liegt?",
+       "options": [
+        "Er hört auf",
+        "Er überquert den Äquator und dreht zu einem Südwestwind",
+        "Er wird zum Nordost-Passat",
+        "Er steigt in die Stratosphäre auf"
+       ],
+       "answer": 1,
+       "explain": "Nach dem Überqueren des Äquators dreht er zum Südwestwind."
+      },
+      {
+       "question": "Warum ist die Hadley-Zelle für Seefahrer so wertvoll?",
+       "options": [
+        "Sie ist sehr stabil, die Passate wehen ganzjährig",
+        "Sie bringt Stürme",
+        "Sie hat keinen Wind",
+        "Sie wechselt täglich die Richtung"
+       ],
+       "answer": 0,
+       "explain": "Die Stabilität sorgt für zuverlässige Passate."
+      },
+      {
+       "question": "Wie wirkt sich laut Quelle die Klimaerwärmung auf die Westwindzone aus?",
+       "options": [
+        "Der Temperaturunterschied wird kleiner, der Jetstream schwächer, mehr Kaltluftvorstösse und Extremwetter",
+        "Der Jetstream wird stärker",
+        "Die Ferrel-Zelle verschwindet",
+        "Die ITC wandert zum Pol"
+       ],
+       "answer": 0,
+       "explain": "Ein schwächerer Temperaturgradient schwächt den Jetstream."
+      },
+      {
+       "question": "Welche Windrichtung hat der Antipassat in der Höhe auf der Nordhalbkugel?",
+       "options": [
+        "Nordost",
+        "Südwest",
+        "Südost",
+        "Nordwest"
+       ],
+       "answer": 1,
+       "explain": "Nordhalbkugel Südwest, Südhalbkugel Nordwest."
+      },
+      {
+       "question": "Wie erklärt das Modell, dass es drei statt einer Zelle pro Halbkugel gibt?",
+       "options": [
+        "Durch die Ozonschicht",
+        "Durch die tatsächliche Rotation der Erde",
+        "Durch die Verteilung von Land und Meer",
+        "Durch Vulkane"
+       ],
+       "answer": 1,
+       "explain": "Bei sehr langsamer Rotation reichte die Hadley-Zelle bis nahe an die Pole; die Erddrehung erzeugt zwei weitere Zellen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    }
+   ]
+  }
+ ]
+}

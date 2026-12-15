@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Belege für die Evolution","emoji":"🦴","summary":"Wie Fossilien, Gesteinsschichten, Körperbau, Embryonen, DNA und die Verbreitung der Lebewesen als Argumente für die Evolution gelesen werden.","sources":[{"kind":"url","name":"Evolution – Wikipedia","url":"https://de.wikipedia.org/wiki/Evolution"}]},
+"groups":[{"title":"Evolution: Argumente aus sechs Bereichen","blocks":[{
+"title":"Indizien für die Evolution interpretieren","emoji":"🔍","lernziele":["biologie-57"],
+"sources":[{"source":1,"location":"Fossile Überlieferung; Homologie; Analogie; Vergleichende Embryonalentwicklung; Vergleichende Biogeographie"}],
+"overview":[
+"Evolution sieht man selten direkt. Man schliesst auf sie aus **Indizien**. Sie kommen aus sechs Bereichen: Fossilien, Gesteinsschichten, Körperbau, Embryonen, Moleküle und Verbreitung.",
+"**Fossilien** zeigen Übergangsformen. Archaeopteryx steht zwischen Dinosauriern und Vögeln. Tiktaalik steht zwischen Fischen und Landwirbeltieren. Die Gesteinsschichten ordnen Fossilien zeitlich: tiefer heisst älter. Radiometrische Methoden liefern das absolute Alter.",
+"Im Körperbau zählen **homologe** Merkmale. Sie haben denselben Grundbauplan, weil sie vom gleichen Vorfahren stammen. **Analoge** Merkmale sehen nur ähnlich aus, weil sie dieselbe Aufgabe erfüllen. Sie zeigen Anpassung, keine Verwandtschaft. Rudimente wie Beckenreste beim Wal verraten Vorfahren mit Beinen.",
+"Frühe **Embryonen** verwandter Arten ähneln sich stärker als die Erwachsenen. Alle Wirbeltierembryonen bilden Kiemenspalten. In der **DNA** zeigen ähnliche Sequenzen und funktionslose Pseudogene Verwandtschaft an.",
+"Die **Verbreitung** der Arten erzählt Geschichte. Darwinfinken entstanden auf den Galápagos-Inseln aus einer Ausgangsart. Lemuren überlebten nur auf Madagaskar, obwohl sie früher auch anderswo lebten."
+],
+"intro":{"hook":"Ein Wal hat winzige Beckenknochen tief im Körper. Wozu braucht ein Tier ohne Beine Beinknochen? Gar nicht. Aber seine Vorfahren brauchten sie.","why":"An der Matura musst du Befunde lesen und sagen, wofür sie sprechen. Das gelingt nur, wenn du jedes Indiz einem Bereich zuordnen und richtig deuten kannst.","goals":["Du kannst die sechs Bereiche der Evolutionsbelege nennen und je ein Beispiel geben.","Du kannst Homologie von Analogie unterscheiden.","Du kannst einen neuen Befund als Argument für gemeinsame Abstammung deuten."]},
+"keyPoints":[
+"Übergangsformen wie Archaeopteryx und Tiktaalik verbinden grosse Tiergruppen.",
+"Tiefere Gesteinsschichten sind älter; radiometrische Methoden geben das absolute Alter.",
+"Homologe Organe = gleicher Grundbauplan, gemeinsamer Vorfahr. Analoge Organe = gleiche Funktion, kein Verwandtschaftsbeleg.",
+"Rudimente und Pseudogene sind funktionslose Reste aus der Vorfahrenzeit.",
+"Frühe Embryonen verwandter Arten ähneln sich stärker als die erwachsenen Tiere.",
+"Inselarten wie die Darwinfinken zeigen Artbildung aus einer Ausgangsart."
+],
+"examples":[
+{"concept":"Übergangsform","example":"Tiktaalik zeigt Merkmale von Fischen und von Landwirbeltieren. Er steht in der Reihe mit Panderichthys und Ichthyostega."},
+{"concept":"Analogie","example":"Die Grabhand des Maulwurfs besteht aus Knochen, die Grabschaufel der Maulwurfsgrille aus Chitin. Gleiche Aufgabe, verschiedener Bauplan."},
+{"concept":"Embryologie","example":"Bartenwal-Embryonen bilden Zahnanlagen. Die erwachsenen Tiere haben keine Zähne. Das spricht für bezahnte Vorfahren."},
+{"concept":"Biogeographie","example":"Auf den Galápagos-Inseln entstanden durch adaptive Radiation 14 Darwinfinken-Arten. Sie unterscheiden sich vor allem im Schnabel."}
+],
+"story":{"title":"Die Indizien-Detektivin","setting":"Du hilfst im Naturkundemuseum. Die Kuratorin legt dir Befund um Befund hin. Bei jedem fragt sie: Wofür spricht das?","ending":"Alle Befunde liegen sortiert vor dir. Jeder Bereich erzählt dieselbe Geschichte: gemeinsame Abstammung. Die Kuratorin nickt zufrieden.","scenes":[
+{"heading":"Der Vogel mit Zähnen","narration":["Ein Abguss liegt auf dem Tisch. Das Tier hat Federn und Flügel. Es hat aber auch Zähne und einen langen Knochenschwanz. Das ist Archaeopteryx."],"challenge":{"prompt":"Wie deutest du diesen Fund?","options":["Als Analogie zwischen Vogel und Reptil","Als Übergangsform zwischen Dinosauriern und Vögeln","Als Rudiment eines modernen Vogels"],"answer":1,"explain":"Archaeopteryx vereint Merkmale beider Gruppen. Solche Mosaikformen sind Übergangsformen."}},
+{"heading":"Zwei Grabwerkzeuge","narration":["Neben einem Maulwurf liegt eine Maulwurfsgrille. Beide haben breite Grabschaufeln. Beim Maulwurf sind es Knochen. Bei der Grille ist es Chitin."],"challenge":{"prompt":"Was zeigt diese Ähnlichkeit?","options":["Anpassung an eine ähnliche Lebensweise","Eine enge Verwandtschaft der beiden","Einen gemeinsamen Grundbauplan"],"answer":0,"explain":"Verschiedene Baupläne mit gleicher Funktion sind analog. Sie belegen Anpassung, nicht Verwandtschaft."}},
+{"heading":"Knochen im Wal","narration":["Ein Bartenwal-Skelett hängt an der Decke. Mitten im Rumpf liegen kleine Knochenreste. Es sind Reste von Hinterbeinen."],"challenge":{"prompt":"Wie nennst du solche Strukturen und was belegen sie?","options":["Analogien, sie belegen gleiche Lebensweise","Atavismen, sie belegen Zufall","Rudimente, sie belegen Vorfahren mit Beinen"],"answer":2,"explain":"Rudimente sind rückgebildete, funktionslose Reste. Sie zeigen, dass die Vorfahren das Organ noch nutzten."}},
+{"heading":"Embryonen im Glas","narration":["Drei Gläser mit frühen Embryonen: Fisch, Huhn, Mensch. Alle drei zeigen Kiemenspalten am Hals."],"challenge":{"prompt":"Welche Deutung passt?","options":["Menschen atmen als Embryo durch Kiemen","Frühe Embryonen verwandter Arten ähneln sich, das spricht für gemeinsame Vorfahren","Die Embryonen wiederholen die erwachsenen Vorfahren exakt"],"answer":1,"explain":"Nach von Baer ähneln sich frühe Stadien verwandter Arten. Haeckels strenge Wiederholung der Erwachsenenformen gilt als zu stark vereinfacht."}},
+{"heading":"Inselvögel","narration":["Zum Schluss eine Karte der Galápagos-Inseln. Dort leben 14 Finkenarten. Ihre Schnäbel sind sehr verschieden. Auf dem Festland gibt es sie nicht."],"challenge":{"prompt":"Was ist die beste Erklärung?","options":["Jede Art wurde einzeln vom Festland eingeflogen","Die Arten sind analog entstanden","Eine Ausgangsart hat sich durch adaptive Radiation aufgespalten"],"answer":2,"explain":"Die Darwinfinken sind Entstehungsendemiten. Sie gingen aus einer Vorgängerart hervor und besetzten verschiedene Nischen."}}
+]},
+"terms":[
+{"term":"Übergangsform","definition":"Fossil mit Merkmalen von zwei Tiergruppen, z. B. Archaeopteryx oder Tiktaalik."},
+{"term":"Homologie","definition":"Ähnlichkeit durch gleichen Grundbauplan, zurückzuführen auf einen gemeinsamen Vorfahren."},
+{"term":"Analogie","definition":"Ähnlichkeit durch gleiche Funktion bei verschiedenem Bauplan; Zeichen von Anpassung, nicht Verwandtschaft."},
+{"term":"Rudiment","definition":"Rückgebildetes, funktionsloses Organ, das bei Vorfahren noch eine Funktion hatte."},
+{"term":"Pseudogen","definition":"Funktionsloser Rest eines früheren Gens im Genom."},
+{"term":"Endemit","definition":"Art, die nur in einem bestimmten Gebiet vorkommt, z. B. Darwinfinken auf Galápagos."},
+{"term":"Adaptive Radiation","definition":"Aufspaltung einer Ausgangsart in viele Arten, die verschiedene Nischen besetzen."}
+],
+"facts":[
+{"statement":"Tiktaalik gilt als Übergangsform zwischen Fischen und Landwirbeltieren.","isTrue":true,"explain":"Er steht in der Reihe Panderichthys, Tiktaalik, Ichthyostega."},
+{"statement":"Analoge Organe sind ein starker Beleg für enge Verwandtschaft.","isTrue":false,"explain":"Analoge Organe zeigen nur Anpassung an ähnliche Aufgaben."},
+{"statement":"Bartenwal-Embryonen bilden Zahnanlagen.","isTrue":true,"explain":"Die Erwachsenen haben keine Zähne; das deutet auf bezahnte Vorfahren."},
+{"statement":"Haeckels biogenetische Grundregel gilt heute unverändert.","isTrue":false,"explain":"Sie gilt als zu stark vereinfacht. Ähnlich sind frühe Embryonalstadien, nicht die Erwachsenenformen der Vorfahren."},
+{"statement":"In ungestörten Gesteinsschichten liegen ältere Schichten tiefer.","isTrue":true,"explain":"Das ist das Prinzip der Stratigraphie."},
+{"statement":"Lemuren lebten schon immer nur auf Madagaskar.","isTrue":false,"explain":"Im Tertiär lebten sie auch in Nordamerika und Eurasien. Madagaskar ist ein Rückzugsgebiet."},
+{"statement":"Kakteen in Amerika und Wolfsmilchgewächse in Afrika sind eng verwandt, weil sie ähnlich aussehen.","isTrue":false,"explain":"Sie sind nur ähnlich angepasst, nicht verwandt."},
+{"statement":"Pseudogene sind ein molekularer Hinweis auf gemeinsame Abstammung.","isTrue":true,"explain":"Sie sind funktionslose Reste früherer Gene, ähnlich wie Rudimente."}
+],
+"quiz":[
+{"question":"Welches Fossil gilt als Übergangsform zwischen Dinosauriern und Vögeln?","options":["Tiktaalik","Ichthyostega","Archaeopteryx","Cloudina"],"answer":2,"explain":"Archaeopteryx hat Federn und Reptilienmerkmale."},
+{"question":"Was kennzeichnet homologe Organe?","options":["Gleicher Grundbauplan durch gemeinsamen Vorfahren","Gleiche Funktion bei verschiedenem Bau","Fehlende Funktion","Gleiche Farbe"],"answer":0,"explain":"Homologie beruht auf gemeinsamer Abstammung."},
+{"question":"Wozu dienen radiometrische Methoden?","options":["Zur relativen Reihenfolge der Schichten","Zur Bestimmung des absoluten Alters","Zum Vergleich von Embryonen","Zum Zählen von Arten"],"answer":1,"explain":"Sie liefern absolute Datierungen von Gestein und Fossilien."},
+{"question":"Welches Beispiel ist ein Rudiment?","options":["Grabschaufel der Maulwurfsgrille","Schnabel des Darwinfinken","Flügel von Archaeopteryx","Hinterbeinreste bei Riesenschlangen"],"answer":3,"explain":"Die Reste haben keine Funktion mehr und zeigen vierbeinige Vorfahren."},
+{"question":"Wer erkannte, dass frühe Embryonen verwandter Arten sich stärker ähneln als die Erwachsenen?","options":["Karl Ernst von Baer","Charles Darwin","Ernst Haeckel","Francis Crick"],"answer":0,"explain":"Diese Beobachtung stammt von Karl Ernst von Baer."},
+{"question":"Warum überlebten Lemuren auf Madagaskar?","options":["Sie entstanden nur dort","Sie wurden dort vor konkurrenzstärkeren Affen geschützt","Sie wanderten erst vor Kurzem ein","Sie sind analog zu Affen"],"answer":1,"explain":"Madagaskar schützte sie vor den Trockennasenaffen; sie sind Reliktendemiten."}
+],
+"cloze":[
+{"sentence":"Organe mit gleichem Grundbauplan, aber eventuell verschiedener Funktion, nennt man ___.","answer":"homolog","hint":"Gegenteil von analog"},
+{"sentence":"Archaeopteryx ist eine ___ zwischen Dinosauriern und Vögeln.","answer":"Übergangsform","hint":"Mosaik aus zwei Gruppen"},
+{"sentence":"Funktionslose Reste früherer Gene im Genom heissen ___.","answer":"Pseudogene","hint":"\"falsche\" Gene"},
+{"sentence":"Alle Wirbeltierembryonen bilden ___ aus.","answer":"Kiemenspalten","hint":"Erbe der Fischvorfahren"},
+{"sentence":"Die Darwinfinken entstanden durch adaptive ___.","answer":"Radiation","hint":"Auffächerung in viele Nischen"}
+],
+"sequences":[
+{"prompt":"Ordne die Fossilien vom Fisch zum Landwirbeltier.","items":["Panderichthys","Tiktaalik","Ichthyostega","heutige Landwirbeltiere"]}
+],
+"exam":[
+{"question":"Ein Forscher findet bei einer Schlangenart kleine Beckenknochen ohne Funktion. Welche Aussage ist am besten begründet?","options":["Die Knochen sind analog zu Vogelbeinen","Die Schlange stammt von Vorfahren mit Beinen ab","Die Knochen entstehen neu für spätere Beine","Der Befund sagt nichts über Abstammung"],"answer":1,"explain":"Funktionslose Reste sind Rudimente und verweisen auf Vorfahren, bei denen das Organ funktionierte."},
+{"question":"Wirbelsäule und Lungen der Säugetiere ähneln denen anderer Wirbeltiere. Die Grabhand des Maulwurfs ähnelt der Grabschaufel der Maulwurfsgrille. Welche Deutung stimmt?","options":["Beides sind Homologien","Beides sind Analogien","Wirbelsäule und Lungen sind homolog; Grabhand und Grabschaufel sind analog","Wirbelsäule und Lungen sind analog; Grabhand und Grabschaufel sind homolog"],"answer":2,"explain":"Gleiche Grundstruktur durch gemeinsame Vorfahren = Homologie. Gleiche Funktion bei verschiedenem Bauplan (Knochen vs. Chitin) = Analogie."},
+{"question":"Ein Fossil liegt in einer tieferen Schicht als ein anderes, ungestört. Was folgt daraus?","options":["Es ist wahrscheinlich älter","Es ist wahrscheinlich jünger","Beide sind gleich alt","Man braucht keine weiteren Methoden"],"answer":0,"explain":"Nach der Stratigraphie liegen ältere Schichten unten. Für das absolute Alter braucht man radiometrische Methoden."},
+{"question":"Bartenwale haben als Erwachsene keine Zähne, ihre Embryonen aber Zahnanlagen. Welcher Bereich liefert hier das Argument?","options":["Biogeographie","Paläontologie","Geologie","Embryologie"],"answer":3,"explain":"Der Befund stammt aus der Embryonalentwicklung und spricht für bezahnte Vorfahren."},
+{"question":"Warum sind Kakteen und afrikanische Wolfsmilchgewächse kein Beleg für gemeinsame Abstammung?","options":["Weil sie auf verschiedenen Kontinenten wachsen","Weil ihre Ähnlichkeit auf Anpassung an ähnliche Bedingungen beruht","Weil Pflanzen nicht evolvieren","Weil sie keine DNA besitzen"],"answer":1,"explain":"Ihre Ähnlichkeit ist analog: gleiche Lebensbedingungen, kein gemeinsamer Bauplan."},
+{"question":"Eine Insel ist rund 5 Millionen Jahre alt. Dort leben viele nah verwandte Vogelarten, die es sonst nirgends gibt. Welche Interpretation ist am stärksten?","options":["Sie stammen von einer eingewanderten Ausgangsart ab und haben sich aufgespalten","Jede Art wanderte getrennt ein","Die Arten sind Reliktendemiten aus dem Tertiär","Die Ähnlichkeit ist rein analog"],"answer":0,"explain":"Wie bei den Darwinfinken spricht das für Entstehungsendemiten durch adaptive Radiation."}
+]
+}]}]}

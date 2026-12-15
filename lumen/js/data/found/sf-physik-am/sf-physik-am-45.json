@@ -1,0 +1,481 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Bisektion und Newton-Verfahren",
+  "emoji": "🎯",
+  "summary": "Nichtlineare Gleichungen $f(x) = 0$ numerisch lösen: mit der Bisektion (Intervall halbieren) und dem Newton-Verfahren (Tangente an den Graphen).",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Bisektion – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Bisektion"
+   },
+   {
+    "kind": "url",
+    "name": "Newton-Verfahren – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Newton-Verfahren"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Nullstellen numerisch finden",
+   "blocks": [
+    {
+     "title": "Bisektion: das Intervall halbieren",
+     "emoji": "✂️",
+     "lernziele": ["sf-physik-am-45"],
+     "sources": [
+      { "source": 1, "location": "Einleitung; Beispiel; Laufzeit und Konvergenz (kontinuierlicher Fall); Vor- und Nachteile" }
+     ],
+     "overview": [
+      "Viele Gleichungen wie $x^3 - x - 1 = 0$ kann man nicht mit einer Formel lösen. Man schreibt sie als $f(x) = 0$ und sucht eine **Nullstelle** von $f$ näherungsweise.",
+      "Die **Bisektion** braucht zwei Dinge: $f$ ist auf $[a; b]$ **stetig**, und $f(a) \\cdot f(b) < 0$ (Vorzeichenwechsel). Dann liegt nach dem **Zwischenwertsatz** dazwischen eine Nullstelle.",
+      "Ablauf: Mitte $c = \\frac{a+b}{2}$ berechnen. Ist $f(a) \\cdot f(c) < 0$, liegt die Nullstelle links: $b$ wird zu $c$. Sonst wird $a$ zu $c$. Dann wiederholen.",
+      "Jeder Schritt **halbiert** das Intervall. Nach $n$ Schritten ist es nur noch $\\frac{b-a}{2^n}$ lang. Man hört auf, wenn die Länge kleiner als die gewünschte Genauigkeit $\\varepsilon$ ist.",
+      "Vorteil: Das Verfahren ist **zuverlässig**, auch mit weit entfernten Startwerten. Nachteil: Es ist **langsamer** als das Newton-Verfahren."
+     ],
+     "intro": {
+      "hook": "Zahlenraten zwischen 1 und 1000: Wer immer die Mitte rät (500, 750, 625, …), findet die 512 in 10 Versuchen. Wer von 1 aufwärts zählt, braucht 512 Versuche.",
+      "why": "Genau dieses Halbieren löst Gleichungen, für die es keine Formel gibt – sicher und mit planbarer Schrittzahl.",
+      "goals": [
+       "Du kannst prüfen, ob die Bisektion auf einem Intervall anwendbar ist.",
+       "Du kannst Bisektionsschritte durchführen und das neue Intervall angeben.",
+       "Du kannst berechnen, wie viele Schritte für eine Genauigkeit $\\varepsilon$ nötig sind."
+      ]
+     },
+     "keyPoints": [
+      "Voraussetzung: $f$ stetig auf $[a; b]$ und $f(a) \\cdot f(b) < 0$.",
+      "Mitte: $c = \\frac{a+b}{2}$.",
+      "Ist $f(a) \\cdot f(c) < 0$, wird $b := c$, sonst $a := c$.",
+      "Nach $n$ Schritten hat das Intervall die Länge $\\frac{b-a}{2^n}$.",
+      "Für Genauigkeit $\\varepsilon$ braucht man etwa $\\log_2\\left(\\frac{b-a}{\\varepsilon}\\right)$ Schritte.",
+      "Abbruch, sobald die Intervalllänge kleiner als $\\varepsilon$ ist.",
+      "Funktioniert auch bei mehrfachen Nullstellen und schlechten Startwerten, ist aber langsamer als quadratisch konvergente Verfahren."
+     ],
+     "examples": [
+      { "concept": "Zahlenraten", "example": "Zahl zwischen 1 und 1000 ist 512. Mitte raten: 500, 750, 625, 562, 531, 515, 507, 511, 513, 512 – zehn Versuche." },
+      { "concept": "Vorzeichenwechsel", "example": "$f(x) = x^2 - 2$: $f(1) = -1 < 0$, $f(2) = 2 > 0$. Also liegt in $[1; 2]$ eine Nullstelle, nämlich $\\sqrt{2}$." },
+      { "concept": "Ein Schritt", "example": "Für $x^2 - 2$ auf $[1; 2]$: $c = 1.5$, $f(1.5) = 0.25 > 0$. Neues Intervall: $[1; 1.5]$." },
+      { "concept": "Schrittzahl", "example": "Von $[1; 2]$ auf Länge unter $0.001$: Man braucht $2^n > 1000$, also $n = 10$ (denn $2^{10} = 1024$)." },
+      { "concept": "Kein Vorzeichenwechsel", "example": "$f(x) = x^2$ auf $[-1; 1]$: $f(-1) = f(1) = 1$. Die Bisektion kann hier nicht starten, obwohl $x = 0$ eine Nullstelle ist." }
+     ],
+     "story": {
+      "title": "Die Suche nach der Wurzel",
+      "setting": "Du sitzt mit deiner Kollegin Mira vor einem Taschenrechner, dessen Wurzeltaste kaputt ist. Ihr wollt $\\sqrt{2}$ trotzdem finden.",
+      "ending": "Nach vier Halbierungen wisst ihr: $\\sqrt{2}$ liegt zwischen $1.375$ und $1.4375$. Mit mehr Schritten wird es beliebig genau.",
+      "scenes": [
+       {
+        "heading": "Die Gleichung",
+        "narration": ["Mira sagt: «$\\sqrt{2}$ ist die positive Lösung von $x^2 = 2$. Also suchen wir die Nullstelle von $f(x) = x^2 - 2$.»", "Du prüfst: $f(1) = -1$ und $f(2) = 2$. Die Vorzeichen sind verschieden."],
+        "challenge": { "prompt": "Warum liegt sicher eine Nullstelle in $[1; 2]$?", "options": ["Weil $f$ stetig ist und $f(1) \\cdot f(2) < 0$ (Zwischenwertsatz)", "Weil $f(1) < f(2)$", "Weil $1$ und $2$ ganze Zahlen sind"], "answer": 0, "explain": "Eine stetige Funktion mit Vorzeichenwechsel muss dazwischen die x-Achse kreuzen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+       },
+       {
+        "heading": "Die erste Mitte",
+        "narration": ["Ihr nehmt die Mitte: $c = \\frac{1+2}{2} = 1.5$. Dann $f(1.5) = 2.25 - 2 = 0.25$."],
+        "challenge": { "prompt": "Berechne $f(1.25)$ für $f(x) = x^2 - 2$.", "options": [], "answer": -1, "explain": "$1.25^2 = 1.5625$, also $f(1.25) = -0.4375$.", "exercise": { "kind": "number", "exprs": ["-0.4375"], "vars": [] } }
+       },
+       {
+        "heading": "Links oder rechts?",
+        "narration": ["$f(1) < 0$ und $f(1.5) > 0$. Der Vorzeichenwechsel liegt also in der linken Hälfte.", "Neues Intervall: $[1; 1.5]$. Mitte: $1.25$ mit $f(1.25) = -0.4375 < 0$."],
+        "challenge": { "prompt": "Welches Intervall kommt nach dem Schritt mit $c = 1.25$?", "options": ["$[1; 1.25]$", "$[1.25; 1.5]$", "$[1.5; 2]$"], "answer": 1, "explain": "$f(1.25) < 0$ und $f(1.5) > 0$: Der Wechsel liegt rechts von $1.25$.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+       },
+       {
+        "heading": "Weiter halbieren",
+        "narration": ["Mitte von $[1.25; 1.5]$ ist $1.375$, $f(1.375) = -0.109375 < 0$. Neues Intervall $[1.375; 1.5]$.", "Mitte $1.4375$, $f(1.4375) = 0.06640625 > 0$. Neues Intervall $[1.375; 1.4375]$."],
+        "challenge": { "prompt": "Wie lang ist das Intervall $[1.375; 1.4375]$?", "options": [], "answer": -1, "explain": "$1.4375 - 1.375 = 0.0625 = \\frac{1}{2^4}$: vier Halbierungen von Länge 1.", "exercise": { "kind": "number", "exprs": ["0.0625"], "vars": [] } }
+       },
+       {
+        "heading": "Wie lange noch?",
+        "narration": ["Mira will $\\sqrt{2}$ auf ein Intervall kürzer als $0.001$ eingrenzen.", "Nach $n$ Schritten ist die Länge $\\frac{1}{2^n}$. Ihr braucht $2^n > 1000$."],
+        "challenge": { "prompt": "Wie viele Schritte braucht ihr mindestens?", "options": [], "answer": -1, "explain": "$2^9 = 512 < 1000$, aber $2^{10} = 1024 > 1000$. Also 10 Schritte.", "exercise": { "kind": "number", "exprs": ["10"], "vars": [] } }
+       }
+      ]
+     },
+     "terms": [
+      { "term": "Bisektion", "definition": "Verfahren, das ein Intervall mit Vorzeichenwechsel immer wieder halbiert, um eine Nullstelle einzugrenzen." },
+      { "term": "Nullstelle", "definition": "Stelle $x$ mit $f(x) = 0$; Lösung der Gleichung $f(x) = 0$." },
+      { "term": "Stetigkeit", "definition": "Der Graph hat keine Sprünge; Voraussetzung für die Bisektion." },
+      { "term": "Vorzeichenwechsel", "definition": "$f(a)$ und $f(b)$ haben verschiedene Vorzeichen, also $f(a) \\cdot f(b) < 0$." },
+      { "term": "Zwischenwertsatz", "definition": "Eine stetige Funktion mit Vorzeichenwechsel auf $[a; b]$ hat dort eine Nullstelle." },
+      { "term": "Mittelpunkt", "definition": "$c = \\frac{a+b}{2}$, die Stelle, an der das Intervall geteilt wird." },
+      { "term": "Abbruchkriterium", "definition": "Regel, wann man aufhört: hier, wenn die Intervalllänge kleiner als $\\varepsilon$ ist." },
+      { "term": "Genauigkeit $\\varepsilon$", "definition": "Gewünschte maximale Länge des Intervalls, in dem die Nullstelle liegt." }
+     ],
+     "facts": [
+      { "statement": "Für die Bisektion muss $f(a) \\cdot f(b) < 0$ gelten.", "isTrue": true, "explain": "Ohne Vorzeichenwechsel ist keine Nullstelle garantiert." },
+      { "statement": "Die Bisektion braucht die Ableitung von $f$.", "isTrue": false, "explain": "Sie braucht nur Funktionswerte; die Ableitung braucht das Newton-Verfahren." },
+      { "statement": "Nach jedem Schritt ist das Intervall halb so lang.", "isTrue": true, "explain": "Man behält immer eine der beiden Hälften." },
+      { "statement": "Nach $n$ Schritten hat das Intervall die Länge $\\frac{b-a}{n}$.", "isTrue": false, "explain": "Richtig ist $\\frac{b-a}{2^n}$." },
+      { "statement": "Die Bisektion ist schneller als das Newton-Verfahren.", "isTrue": false, "explain": "Bei einfachen Nullstellen ist sie langsamer als quadratisch konvergente Verfahren." },
+      { "statement": "Die Bisektion funktioniert auch, wenn der Startbereich weit von der Nullstelle beginnt.", "isTrue": true, "explain": "Sie braucht nur Stetigkeit und Vorzeichenwechsel." },
+      { "statement": "Bei $f(x) = x^2$ auf $[-1; 1]$ kann man die Bisektion direkt anwenden.", "isTrue": false, "explain": "$f(-1) = f(1) = 1$: Es gibt keinen Vorzeichenwechsel." },
+      { "statement": "Ist $f(a) \\cdot f(c) < 0$, liegt die Nullstelle in $[a; c]$.", "isTrue": true, "explain": "Dort findet der Vorzeichenwechsel statt." },
+      { "statement": "Mehrfache Nullstellen machen die Bisektion unbrauchbar.", "isTrue": false, "explain": "Mehrfache Nullstellen bremsen klassische Verfahren, die Bisektion aber nicht (solange es einen Vorzeichenwechsel gibt)." },
+      { "statement": "Von Länge 1 bis unter $0.001$ braucht man 10 Halbierungen.", "isTrue": true, "explain": "$2^{10} = 1024 > 1000$, $2^9 = 512$ reicht nicht." }
+     ],
+     "quiz": [
+      { "question": "Was ist die Mitte von $[2; 3]$?", "options": ["$2.25$", "$2.5$", "$5$", "$1$"], "answer": 1, "explain": "$\\frac{2+3}{2} = 2.5$." },
+      { "question": "$f(1) = -1$, $f(1.5) = 0.875$, $f(2) = 5$. Wo geht es weiter?", "options": ["$[1.5; 2]$", "$[1; 2]$", "$[1; 1.5]$", "$[0; 1]$"], "answer": 2, "explain": "Der Vorzeichenwechsel liegt zwischen $1$ und $1.5$." },
+      { "question": "Welche Voraussetzung ist für die Bisektion NICHT nötig?", "options": ["$f$ stetig", "$f(a) \\cdot f(b) < 0$", "$f$ differenzierbar", "Ein Startintervall $[a; b]$"], "answer": 2, "explain": "Eine Ableitung wird nicht gebraucht." },
+      { "question": "Startintervall Länge 4. Wie lang ist es nach 3 Schritten?", "options": ["$0.5$", "$1$", "$\\frac{4}{3}$", "$0.25$"], "answer": 0, "explain": "$\\frac{4}{2^3} = 0.5$." },
+      { "question": "Wann bricht man die Bisektion ab?", "options": ["Wenn $f(c) > 0$", "Nach genau 3 Schritten", "Wenn die Ableitung null ist", "Wenn die Intervalllänge kleiner als $\\varepsilon$ ist"], "answer": 3, "explain": "Das ist das übliche Abbruchkriterium." },
+      { "question": "Welcher Satz garantiert eine Nullstelle bei Vorzeichenwechsel?", "options": ["Satz des Pythagoras", "Zwischenwertsatz", "Satz von Vieta", "Mittelwertsatz der Statistik"], "answer": 1, "explain": "Der Zwischenwertsatz für stetige Funktionen." }
+     ],
+     "cloze": [
+      { "sentence": "Bei der Bisektion wird das Intervall in jedem Schritt ___.", "answer": "halbiert", "hint": "Durch 2 geteilt." },
+      { "sentence": "Die Mitte von $[a; b]$ ist $c = $ ___.", "answer": "(a+b)/2", "hint": "Durchschnitt der Grenzen." },
+      { "sentence": "Die Funktion muss auf $[a; b]$ ___ sein.", "answer": "stetig", "hint": "Keine Sprünge." },
+      { "sentence": "Nach $n$ Schritten ist die Intervalllänge $\\frac{b-a}{\\text{___}}$.", "answer": "2^n", "hint": "Zweierpotenz." },
+      { "sentence": "Bei $f(a) \\cdot f(b) < 0$ spricht man von einem ___.", "answer": "Vorzeichenwechsel", "hint": "Plus auf der einen, minus auf der anderen Seite." }
+     ],
+     "sequences": [
+      { "prompt": "Ordne die Schritte der Bisektion.", "items": ["Vorzeichenwechsel $f(a) \\cdot f(b) < 0$ prüfen", "Mitte $c = \\frac{a+b}{2}$ berechnen", "Hälfte mit Vorzeichenwechsel behalten", "Abbruchkriterium prüfen, sonst wiederholen"] }
+     ],
+     "exam": [
+      { "question": "$f(x) = x^3 - x - 1$ auf $[1; 2]$. Was ist $f(1.5)$?", "options": ["$0.875$", "$-0.875$", "$1.375$", "$0.375$"], "answer": 0, "explain": "$3.375 - 1.5 - 1 = 0.875$." },
+      { "question": "Gleiche Funktion: Intervall nach zwei Schritten (Mitten $1.5$ und $1.25$, $f(1.25) = -0.296875$)?", "options": ["$[1; 1.25]$", "$[1.5; 2]$", "$[1.25; 1.5]$", "$[1; 1.5]$"], "answer": 2, "explain": "$f(1.25) < 0 < f(1.5)$." },
+      { "question": "Wie viele Schritte braucht man von $[0; 3]$ bis zu einer Länge unter $0.01$?", "options": ["$8$", "$9$", "$10$", "$300$"], "answer": 1, "explain": "$2^n > 300$: $2^8 = 256$ reicht nicht, $2^9 = 512$ schon." },
+      { "question": "Ein Intervall der Länge $2$ wird 5-mal halbiert. Welche Länge bleibt?", "options": ["$0.4$", "$0.125$", "$0.0625$", "$0.03125$"], "answer": 2, "explain": "$\\frac{2}{32} = 0.0625$." },
+      { "question": "Welche Aussage über $f(x) = x^2 - 4$ auf $[-3; 3]$ stimmt?", "options": ["Bisektion kann direkt starten", "Es gibt keine Nullstelle", "Kein Vorzeichenwechsel an den Rändern, obwohl es Nullstellen gibt", "$f(-3) \\cdot f(3) < 0$"], "answer": 2, "explain": "$f(-3) = f(3) = 5$, aber $\\pm 2$ sind Nullstellen." },
+      { "question": "Warum bleibt die Bisektion auch bei schlechten Startwerten zuverlässig?", "options": ["Sie nutzt die Tangente", "Sie hält die Nullstelle immer im Intervall eingeschlossen", "Sie rät zufällig", "Sie braucht keine Funktionswerte"], "answer": 1, "explain": "Der Vorzeichenwechsel bleibt in jedem Schritt erhalten." },
+      { "question": "Für $\\varepsilon = 0.001$ und Länge 1 braucht die Bisektion 10 Schritte. Wie viele für Länge 2?", "options": ["$20$", "$10$", "$12$", "$11$"], "answer": 3, "explain": "$2^n > 2000$: $2^{11} = 2048$." },
+      { "question": "Mit der Bisektion auf $[0; 1]$ wird $\\sqrt{0.5}$ gesucht. Welche Funktion passt?", "options": ["$f(x) = x^2 - 0.5$", "$f(x) = x - 0.5$", "$f(x) = x^2 + 0.5$", "$f(x) = 2x$"], "answer": 0, "explain": "Nullstelle von $x^2 - 0.5$ in $[0; 1]$ ist $\\sqrt{0.5}$." }
+     ],
+     "math": {
+      "formulas": [
+       { "name": "Mittelpunkt", "latex": "c = \\frac{a+b}{2}", "explain": "In jedem Schritt die Teilungsstelle des Intervalls." },
+       { "name": "Auswahlregel", "latex": "f(a) \\cdot f(c) < 0 \\Rightarrow b := c,\\quad \\text{sonst } a := c", "explain": "Bestimmt, welche Hälfte die Nullstelle enthält." },
+       { "name": "Intervalllänge", "latex": "L_n = \\frac{b-a}{2^n}", "explain": "Länge nach $n$ Halbierungen." },
+       { "name": "Schrittzahl", "latex": "n \\approx \\log_2\\left(\\frac{b-a}{\\varepsilon}\\right)", "explain": "Wie viele Schritte für Genauigkeit $\\varepsilon$ nötig sind (aufrunden)." }
+      ],
+      "workedExamples": [
+       {
+        "title": "Ein Bisektionsschritt",
+        "problem": "Führe für $f(x) = x^2 - 2$ auf $[1; 2]$ einen Bisektionsschritt aus.",
+        "result": "Neues Intervall $[1; 1.5]$.",
+        "steps": [
+         { "explain": "Vorzeichenwechsel prüfen.", "work": "f(1) = -1 < 0,\\quad f(2) = 2 > 0", "check": { "prompt": "Berechne $f(1) \\cdot f(2)$.", "kind": "number", "exprs": ["-2"], "vars": [] } },
+         { "explain": "Mitte berechnen.", "work": "c = \\frac{1+2}{2} = 1.5", "check": { "prompt": "Wie gross ist $c$?", "kind": "number", "exprs": ["1.5"], "vars": [] } },
+         { "explain": "Funktionswert in der Mitte berechnen.", "work": "f(1.5) = 2.25 - 2 = 0.25", "check": { "prompt": "Berechne $f(1.5)$.", "kind": "number", "exprs": ["0.25"], "vars": [] } },
+         { "explain": "$f(1) < 0 < f(1.5)$: Der Wechsel liegt links, also wird $b := 1.5$.", "work": "[1;\\ 1.5]", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } }
+        ]
+       },
+       {
+        "title": "Vier Schritte für $\\sqrt{2}$",
+        "problem": "Grenze $\\sqrt{2}$ mit vier Bisektionsschritten für $f(x) = x^2 - 2$ auf $[1; 2]$ ein.",
+        "result": "$\\sqrt{2} \\in [1.375; 1.4375]$",
+        "steps": [
+         { "explain": "Schritt 1 (siehe oben).", "work": "f(1.5) = 0.25 > 0 \\Rightarrow [1;\\ 1.5]", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+         { "explain": "Schritt 2: Mitte $1.25$.", "work": "f(1.25) = 1.5625 - 2 = -0.4375 < 0 \\Rightarrow [1.25;\\ 1.5]", "check": { "prompt": "Berechne $f(1.25)$.", "kind": "number", "exprs": ["-0.4375"], "vars": [] } },
+         { "explain": "Schritt 3: Mitte $1.375$.", "work": "f(1.375) = 1.890625 - 2 = -0.109375 < 0 \\Rightarrow [1.375;\\ 1.5]", "check": { "prompt": "Berechne $f(1.375)$.", "kind": "number", "exprs": ["-0.109375"], "vars": [] } },
+         { "explain": "Schritt 4: Mitte $1.4375$.", "work": "f(1.4375) = 2.06640625 - 2 = 0.06640625 > 0 \\Rightarrow [1.375;\\ 1.4375]", "check": { "prompt": "Welche Zahl ist die neue rechte Grenze?", "kind": "number", "exprs": ["1.4375"], "vars": [] } },
+         { "explain": "Kontrolle über die Länge: vier Halbierungen von Länge 1.", "work": "\\frac{1}{2^4} = 0.0625 = 1.4375 - 1.375", "check": { "prompt": "Wie lang ist das Intervall jetzt?", "kind": "number", "exprs": ["0.0625"], "vars": [] } }
+        ]
+       },
+       {
+        "title": "Eine Gleichung ohne Lösungsformel",
+        "problem": "Löse $x^3 - x - 1 = 0$ näherungsweise mit vier Bisektionsschritten auf $[1; 2]$.",
+        "result": "Die Lösung liegt in $[1.3125; 1.375]$.",
+        "steps": [
+         { "explain": "Funktion definieren und Vorzeichenwechsel prüfen.", "work": "f(x) = x^3 - x - 1,\\quad f(1) = -1,\\quad f(2) = 5", "check": { "prompt": "Berechne $f(2)$.", "kind": "number", "exprs": ["5"], "vars": [] } },
+         { "explain": "Mitte $1.5$.", "work": "f(1.5) = 3.375 - 1.5 - 1 = 0.875 > 0 \\Rightarrow [1;\\ 1.5]", "check": { "prompt": "Berechne $f(1.5)$.", "kind": "number", "exprs": ["0.875"], "vars": [] } },
+         { "explain": "Mitte $1.25$.", "work": "f(1.25) = 1.953125 - 1.25 - 1 = -0.296875 < 0 \\Rightarrow [1.25;\\ 1.5]", "check": { "prompt": "Berechne $f(1.25)$.", "kind": "number", "exprs": ["-0.296875"], "vars": [] } },
+         { "explain": "Mitte $1.375$.", "work": "f(1.375) = 2.599609375 - 1.375 - 1 = 0.224609375 > 0 \\Rightarrow [1.25;\\ 1.375]", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+         { "explain": "Mitte $1.3125$.", "work": "f(1.3125) \\approx -0.0515 < 0 \\Rightarrow [1.3125;\\ 1.375]", "check": { "prompt": "Welche Zahl ist die neue linke Grenze?", "kind": "number", "exprs": ["1.3125"], "vars": [] } }
+        ]
+       },
+       {
+        "title": "Schrittzahl planen",
+        "problem": "Wie viele Bisektionsschritte braucht man auf $[1; 2]$, bis das Intervall kürzer als $\\varepsilon = 0.001$ ist?",
+        "result": "$10$ Schritte",
+        "steps": [
+         { "explain": "Länge nach $n$ Schritten aufschreiben.", "work": "L_n = \\frac{2-1}{2^n} = \\frac{1}{2^n}", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+         { "explain": "Bedingung aufstellen.", "work": "\\frac{1}{2^n} < 0.001 \\iff 2^n > 1000", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+         { "explain": "Zweierpotenzen vergleichen: $2^9 = 512$ ist zu klein.", "work": "2^{10} = 1024 > 1000", "check": { "prompt": "Wie viele Schritte braucht man mindestens?", "kind": "number", "exprs": ["10"], "vars": [] } },
+         { "explain": "Kontrolle mit dem Logarithmus: aufrunden.", "work": "\\log_2(1000) \\approx 9.97 \\Rightarrow n = 10", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "b1", "title": "Bisektionsschritt bei $x^2 - a$", "skill": "Mitte, Funktionswert und neues Intervall bestimmen", "difficulty": 1,
+        "text": "Führe für $f(x) = x^2 - {a}$ auf $[{l}; {r}]$ einen Bisektionsschritt aus. Gib die Mitte $c$, den Wert $f(c)$ und die neue linke Grenze an.",
+        "params": [ { "name": "l", "min": 1, "max": 6, "step": 1 }, { "name": "a", "min": 2, "max": 48, "step": 1 } ],
+        "derived": [ { "name": "r", "expr": "l+1" }, { "name": "c", "expr": "l+0.5" }, { "name": "fc", "expr": "c^2-a" }, { "name": "fl", "expr": "l^2-a" }, { "name": "fr", "expr": "r^2-a" }, { "name": "nl", "expr": "l+0.5*min(1,max(0,ceil(-fc)))" }, { "name": "nr", "expr": "nl+0.5" } ],
+        "constraints": ["l^2 < a", "a < (l+1)^2"],
+        "answers": [ { "label": "c", "kind": "number", "exprs": ["c"], "vars": [], "display": "{c}" }, { "label": "f(c)", "kind": "number", "exprs": ["fc"], "vars": [], "display": "{fc}" }, { "label": "neue linke Grenze", "kind": "number", "exprs": ["nl"], "vars": [], "display": "{nl}" } ],
+        "hint": "Mitte $c = \\frac{a+b}{2}$ berechnen und das Vorzeichen von $f(c)$ prüfen.",
+        "steps": ["Vorzeichenwechsel: $f({l}) = {fl} < 0$, $f({r}) = {fr} > 0$.", "Mitte: $c = \\frac{{l} + {r}}{2} = {c}$.", "$f({c}) = {c}^2 - {a} = {fc}$.", "Ist $f(c) < 0$, wird $c$ die neue linke Grenze, sonst die neue rechte Grenze.", "Neues Intervall: $[{nl}; {nr}]$."]
+       },
+       {
+        "id": "b2", "title": "Intervalllänge nach $n$ Schritten", "skill": "Länge $\\frac{b-a}{2^n}$ berechnen", "difficulty": 1,
+        "text": "Ein Startintervall hat die Länge ${w}$. Wie lang ist es nach ${n}$ Bisektionsschritten?",
+        "params": [ { "name": "w", "min": 1, "max": 8, "step": 1 }, { "name": "n", "min": 2, "max": 8, "step": 1 } ],
+        "derived": [ { "name": "p", "expr": "2^n" }, { "name": "L", "expr": "w/2^n" } ],
+        "constraints": [],
+        "answers": [ { "label": "L", "kind": "number", "exprs": ["L"], "vars": [], "display": "{L}" } ],
+        "hint": "Jeder Schritt halbiert die Länge.",
+        "steps": ["Formel: $L_n = \\frac{b-a}{2^n}$.", "$2^{{n}} = {p}$.", "$L = \\frac{{w}}{{p}} = {L}$."]
+       },
+       {
+        "id": "b3", "title": "Nötige Schrittzahl", "skill": "Schrittzahl für Genauigkeit $\\varepsilon$ bestimmen", "difficulty": 2,
+        "text": "Wie viele Bisektionsschritte braucht man mindestens, damit ein Intervall der Länge ${w}$ kürzer als $\\varepsilon = {eps}$ wird?",
+        "params": [ { "name": "w", "min": 1, "max": 4, "step": 1 }, { "name": "k", "min": 1, "max": 3, "step": 1 } ],
+        "derived": [ { "name": "eps", "expr": "10^(-k)" }, { "name": "q", "expr": "w*10^k" }, { "name": "n", "expr": "ceil(log(q, 2))" }, { "name": "p", "expr": "2^n" }, { "name": "pm", "expr": "2^(n-1)" } ],
+        "constraints": [],
+        "answers": [ { "label": "n", "kind": "number", "exprs": ["n"], "vars": [], "display": "{n}" } ],
+        "hint": "Bedingung $\\frac{w}{2^n} < \\varepsilon$, also $2^n > \\frac{w}{\\varepsilon}$.",
+        "steps": ["$\\frac{{w}}{2^n} < {eps} \\iff 2^n > {q}$.", "$2^{{=n-1}} = {pm}$ ist noch zu klein.", "$2^{{n}} = {p} > {q}$.", "Also braucht man ${n}$ Schritte."]
+       },
+       {
+        "id": "b4", "title": "Bisektionsschritt bei $x^3 - a$", "skill": "Bisektion bei einer Kubikwurzel", "difficulty": 2,
+        "text": "Führe für $f(x) = x^3 - {a}$ auf $[{l}; {r}]$ einen Bisektionsschritt aus. Gib $f(c)$ und die neue linke Grenze an.",
+        "params": [ { "name": "l", "min": 1, "max": 4, "step": 1 }, { "name": "a", "min": 2, "max": 124, "step": 1 } ],
+        "derived": [ { "name": "r", "expr": "l+1" }, { "name": "c", "expr": "l+0.5" }, { "name": "fc", "expr": "c^3-a" }, { "name": "fl", "expr": "l^3-a" }, { "name": "fr", "expr": "r^3-a" }, { "name": "nl", "expr": "l+0.5*min(1,max(0,ceil(-fc)))" }, { "name": "nr", "expr": "nl+0.5" } ],
+        "constraints": ["l^3 < a", "a < (l+1)^3"],
+        "answers": [ { "label": "f(c)", "kind": "number", "exprs": ["fc"], "vars": [], "display": "{fc}" }, { "label": "neue linke Grenze", "kind": "number", "exprs": ["nl"], "vars": [], "display": "{nl}" } ],
+        "hint": "Mitte $c = {c}$, dann $c^3 - {a}$ berechnen.",
+        "steps": ["Vorzeichenwechsel: $f({l}) = {fl} < 0$, $f({r}) = {fr} > 0$.", "Mitte: $c = {c}$.", "$f({c}) = {c}^3 - {a} = {fc}$.", "Ist $f(c) < 0$, wird $c$ neue linke Grenze, sonst neue rechte Grenze.", "Neues Intervall: $[{nl}; {nr}]$."]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Newton-Verfahren: mit Tangenten zur Nullstelle",
+     "emoji": "📐",
+     "lernziele": ["sf-physik-am-45"],
+     "sources": [
+      { "source": 2, "location": "Konstruktion am Graphen; Erstes Beispiel; Beispiele für Nicht-Konvergenz; Lokale quadratische Konvergenz; Berechnung der Quadratwurzel; Berechnung der Kubikwurzel" }
+     ],
+     "overview": [
+      "Das **Newton-Verfahren** ersetzt $f$ an der Stelle $x_n$ durch die **Tangente**. Die Nullstelle der Tangente ist die nächste, bessere Näherung $x_{n+1}$.",
+      "Aus der Tangente $t(x) = f(x_n) + f'(x_n)(x - x_n)$ und $t(x) = 0$ folgt die Formel $x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}$.",
+      "Man braucht eine **differenzierbare** Funktion, einen guten **Startwert** $x_0$ und $f'(x_n) \\neq 0$ (sonst teilt man durch null).",
+      "Konvergiert das Verfahren und ist $f'$ an der Nullstelle nicht null, ist es **quadratisch** konvergent: Die Zahl der richtigen Stellen verdoppelt sich etwa pro Schritt.",
+      "Aber: Das Verfahren ist nur **lokal** konvergent. Bei schlechtem Startwert kann es pendeln, weglaufen oder eine andere Nullstelle finden."
+     ],
+     "intro": {
+      "hook": "Mit nur zwei Schritten von $1.5$ aus liefert Newton $\\sqrt{2} \\approx 1.414216$ – die Bisektion bräuchte dafür viel mehr Schritte.",
+      "why": "Das Newton-Verfahren ist der schnellste Standardweg, Gleichungen wie $\\cos(x) = x^3$ oder Wurzeln numerisch zu lösen.",
+      "goals": [
+       "Du kannst die Newton-Formel für eine gegebene Funktion aufstellen.",
+       "Du kannst Newton-Schritte von Hand berechnen.",
+       "Du erkennst, wann das Verfahren versagen kann, und vergleichst es mit der Bisektion."
+      ]
+     },
+     "keyPoints": [
+      "Iteration: $x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}$.",
+      "Geometrisch: Nullstelle der Tangente im Punkt $(x_n, f(x_n))$.",
+      "Voraussetzungen: $f$ differenzierbar, $f'(x_n) \\neq 0$, Startwert nahe der Nullstelle.",
+      "Quadratische Konvergenz bei einfacher Nullstelle: Stellenzahl verdoppelt sich etwa.",
+      "Bei mehrfachen Nullstellen nur linear schnell.",
+      "Für $f(x) = x^2 - a$ ergibt sich das Heron-Verfahren $x_{n+1} = \\frac{1}{2}\\left(x_n + \\frac{a}{x_n}\\right)$.",
+      "Mögliche Probleme: Pendeln (z. B. $x^3 - 2x + 2$ mit Start $0$), Weglaufen, falsche Nullstelle."
+     ],
+     "examples": [
+      { "concept": "Wurzel aus 2", "example": "$f(x) = x^2 - 2$, $x_0 = 1.5$: $x_1 = \\frac{17}{12} \\approx 1.416667$, $x_2 = \\frac{577}{408} \\approx 1.414216$. Exakt: $\\sqrt{2} \\approx 1.414214$." },
+      { "concept": "Heron-Verfahren", "example": "Für $\\sqrt{a}$: $x_{n+1} = \\frac{1}{2}\\left(x_n + \\frac{a}{x_n}\\right)$. Es konvergiert für jedes $a \\geq 0$ und jeden Startwert $x_0 \\neq 0$." },
+      { "concept": "Kubikwurzel", "example": "Für $f(x) = x^3 - a$: $x_{n+1} = \\frac{1}{3}\\left(2x_n + \\frac{a}{x_n^2}\\right)$." },
+      { "concept": "Pendeln", "example": "$f(x) = x^3 - 2x + 2$ mit $x_0 = 0$: $x_1 = 1$, $x_2 = 0$, $x_3 = 1$, … Es kommt nie an." },
+      { "concept": "Gleichung $\\cos(x) = x^3$", "example": "Mit $f(x) = \\cos(x) - x^3$ und $x_0 = 0.5$ konvergiert Newton gegen etwa $0.865474$." }
+     ],
+     "story": {
+      "title": "Tangenten-Sprünge",
+      "setting": "Mira hat genug vom langsamen Halbieren. Sie zeigt dir eine schnellere Methode: an den Graphen eine Tangente legen und dorthin springen, wo sie die x-Achse schneidet.",
+      "ending": "Ihr habt $\\sqrt{2}$ und $\\sqrt{10}$ in wenigen Schritten sehr genau – und wisst, wann man lieber zur Bisektion greift.",
+      "scenes": [
+       {
+        "heading": "Die Idee",
+        "narration": ["Am Punkt $(x_n, f(x_n))$ legt ihr die Tangente an. Wo sie die x-Achse trifft, liegt $x_{n+1}$.", "Aus $f(x_n) + f'(x_n)(x - x_n) = 0$ folgt $x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}$."],
+        "challenge": { "prompt": "Was braucht das Newton-Verfahren, was die Bisektion nicht braucht?", "options": ["Ein Intervall mit Vorzeichenwechsel", "Die Ableitung $f'$", "Nur ganze Zahlen"], "answer": 1, "explain": "Newton teilt durch $f'(x_n)$, braucht also die Ableitung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+       },
+       {
+        "heading": "Erster Sprung",
+        "narration": ["$f(x) = x^2 - 2$, $f'(x) = 2x$, Start $x_0 = 1.5$.", "$f(1.5) = 0.25$, $f'(1.5) = 3$. Also $x_1 = 1.5 - \\frac{0.25}{3} = \\frac{17}{12} \\approx 1.4167$."],
+        "challenge": { "prompt": "Heron für $\\sqrt{10}$ mit $x_0 = 3$: Berechne $x_1 = \\frac{1}{2}\\left(3 + \\frac{10}{3}\\right)$.", "options": [], "answer": -1, "explain": "$\\frac{1}{2} \\cdot \\frac{19}{3} = \\frac{19}{6} \\approx 3.1667$.", "exercise": { "kind": "number", "exprs": ["19/6"], "vars": [] } }
+       },
+       {
+        "heading": "Stellen verdoppeln",
+        "narration": ["Zweiter Schritt für $\\sqrt{2}$: $x_2 = \\frac{577}{408} \\approx 1.414216$.", "Der Fehler war nach $x_1$ etwa $0.0025$, nach $x_2$ nur noch etwa $0.000002$. Die richtigen Stellen haben sich etwa verdoppelt."],
+        "challenge": { "prompt": "Wie nennt man dieses schnelle Verhalten?", "options": ["lineare Konvergenz", "Divergenz", "quadratische Konvergenz"], "answer": 2, "explain": "Bei einfacher Nullstelle konvergiert Newton quadratisch.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+       },
+       {
+        "heading": "Newton-Formel aufstellen",
+        "narration": ["Für $f(x) = x^3 - x - 1$ gilt $f'(x) = 3x^2 - 1$.", "Also $x_{n+1} = x_n - \\frac{x_n^3 - x_n - 1}{3x_n^2 - 1}$. Mit $x_0 = 1.5$: $f(1.5) = 0.875$, $f'(1.5) = 5.75$."],
+        "challenge": { "prompt": "Berechne $x_1 = 1.5 - \\frac{0.875}{5.75}$ (exakt als Bruch oder Dezimalzahl).", "options": [], "answer": -1, "explain": "$x_1 = \\frac{31}{23} \\approx 1.347826$.", "exercise": { "kind": "number", "exprs": ["31/23"], "vars": [] } }
+       },
+       {
+        "heading": "Die Falle",
+        "narration": ["Mira probiert $f(x) = x^3 - 2x + 2$ mit $x_0 = 0$. $f(0) = 2$, $f'(0) = -2$, also $x_1 = 1$.", "Dann $f(1) = 1$, $f'(1) = 1$, also $x_2 = 0$. Ihr seid wieder am Anfang."],
+        "challenge": { "prompt": "Was passiert, wenn ihr weiterrechnet?", "options": ["Es pendelt ewig zwischen $0$ und $1$", "Es konvergiert nach 10 Schritten", "Es findet die Nullstelle $x = 0$"], "answer": 0, "explain": "Das ist ein stabiler Zyklus; Newton ist nur lokal konvergent.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+       }
+      ]
+     },
+     "terms": [
+      { "term": "Newton-Verfahren", "definition": "Iteratives Verfahren, das $x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}$ berechnet, um eine Nullstelle anzunähern." },
+      { "term": "Tangente", "definition": "Gerade $t(x) = f(x_n) + f'(x_n)(x - x_n)$, die $f$ an der Stelle $x_n$ linearisiert." },
+      { "term": "Startwert $x_0$", "definition": "Erste Näherung, mit der die Iteration beginnt; sollte nahe der Nullstelle liegen." },
+      { "term": "Iteration", "definition": "Wiederholtes Anwenden derselben Rechenvorschrift auf das letzte Ergebnis." },
+      { "term": "quadratische Konvergenz", "definition": "Der Fehler wird pro Schritt etwa quadriert; die richtigen Stellen verdoppeln sich ungefähr." },
+      { "term": "lokale Konvergenz", "definition": "Konvergenz ist nur garantiert, wenn der Startwert schon nahe der Nullstelle liegt." },
+      { "term": "Heron-Verfahren", "definition": "Newton für $x^2 - a$: $x_{n+1} = \\frac{1}{2}\\left(x_n + \\frac{a}{x_n}\\right)$." },
+      { "term": "Newton-Operator", "definition": "Die Abbildung $N_f(x) = x - \\frac{f(x)}{f'(x)}$, die man wiederholt anwendet." }
+     ],
+     "facts": [
+      { "statement": "Die Newton-Formel lautet $x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}$.", "isTrue": true, "explain": "Nullstelle der Tangente im Punkt $x_n$." },
+      { "statement": "Das Newton-Verfahren konvergiert für jeden Startwert.", "isTrue": false, "explain": "Es ist nur lokal konvergent." },
+      { "statement": "Ist $f'(x_n) = 0$, kann man den Newton-Schritt nicht ausführen.", "isTrue": true, "explain": "Man müsste durch null teilen; die Tangente ist waagrecht." },
+      { "statement": "Bei einer einfachen Nullstelle konvergiert Newton linear.", "isTrue": false, "explain": "Dort ist die Konvergenz quadratisch; linear wird sie bei mehrfachen Nullstellen." },
+      { "statement": "Für $f(x) = x^2 - a$ ist der Newton-Schritt $\\frac{1}{2}\\left(x_n + \\frac{a}{x_n}\\right)$.", "isTrue": true, "explain": "$x - \\frac{x^2 - a}{2x} = \\frac{x^2 + a}{2x}$." },
+      { "statement": "Newton braucht ein Intervall mit Vorzeichenwechsel.", "isTrue": false, "explain": "Newton braucht einen Startwert und die Ableitung, kein Intervall." },
+      { "statement": "Bei $x^3 - 2x + 2$ mit Start $0$ pendelt Newton zwischen $0$ und $1$.", "isTrue": true, "explain": "$x_1 = 1$, $x_2 = 0$, usw." },
+      { "statement": "Newton findet immer die Nullstelle, die dem Startwert am nächsten liegt.", "isTrue": false, "explain": "Es kann auch gegen eine andere Nullstelle laufen." },
+      { "statement": "Bei quadratischer Konvergenz verdoppelt sich die Zahl der richtigen Stellen etwa pro Schritt.", "isTrue": true, "explain": "Der Fehler wird ungefähr quadriert." },
+      { "statement": "Bei der Kubikwurzel lautet der Newton-Schritt $\\frac{1}{3}\\left(2x_n + \\frac{a}{x_n^2}\\right)$.", "isTrue": true, "explain": "$x - \\frac{x^3 - a}{3x^2} = \\frac{2x^3 + a}{3x^2}$." }
+     ],
+     "quiz": [
+      { "question": "Was ist $x_{n+1}$ geometrisch?", "options": ["Der Scheitelpunkt von $f$", "Die Nullstelle der Tangente in $x_n$", "Die Mitte eines Intervalls", "Der Wendepunkt"], "answer": 1, "explain": "Newton linearisiert $f$ durch die Tangente." },
+      { "question": "Newton-Schritt für $f(x) = x^2 - 5$ ab $x_0 = 2$?", "options": ["$2.5$", "$2$", "$2.25$", "$2.2$"], "answer": 2, "explain": "$2 - \\frac{-1}{4} = 2.25$." },
+      { "question": "Wann darf man den Newton-Schritt nicht ausführen?", "options": ["Wenn $f'(x_n) = 0$", "Wenn $f(x_n) < 0$", "Wenn $x_n < 0$", "Wenn $x_n$ eine Bruchzahl ist"], "answer": 0, "explain": "Dann wäre der Nenner null." },
+      { "question": "Welches Verfahren ist meist schneller, wenn es konvergiert?", "options": ["Bisektion", "Zahlenraten", "Newton-Verfahren", "Beide gleich"], "answer": 2, "explain": "Newton konvergiert quadratisch, die Bisektion halbiert nur." },
+      { "question": "Was bedeutet «lokal konvergent»?", "options": ["Es konvergiert nur für Polynome", "Es konvergiert nur bei Startwerten nahe einer Nullstelle sicher", "Es konvergiert immer", "Es konvergiert nur in der Schweiz"], "answer": 1, "explain": "Gute Startwerte sind nötig." },
+      { "question": "Heron mit $a = 10$, $x_0 = 3$: $x_1 = $?", "options": ["$\\frac{10}{3}$", "$3.5$", "$\\frac{13}{6}$", "$\\frac{19}{6}$"], "answer": 3, "explain": "$\\frac{1}{2}\\left(3 + \\frac{10}{3}\\right) = \\frac{19}{6}$." },
+      { "question": "Wie schnell konvergiert Newton bei einer mehrfachen Nullstelle?", "options": ["Nur linear", "Quadratisch", "Gar nicht", "Kubisch"], "answer": 0, "explain": "Bei mehrfachen Nullstellen sinkt die Ordnung auf linear." }
+     ],
+     "cloze": [
+      { "sentence": "Das Newton-Verfahren nutzt in jedem Schritt die ___ an den Graphen.", "answer": "Tangente", "hint": "Gerade, die den Graphen berührt." },
+      { "sentence": "Im Nenner der Newton-Formel steht die ___ $f'(x_n)$.", "answer": "Ableitung", "hint": "Steigung." },
+      { "sentence": "Bei einfacher Nullstelle ist die Konvergenz ___.", "answer": "quadratisch", "hint": "Ordnung 2." },
+      { "sentence": "Newton für $x^2 - a$ heisst auch ___-Verfahren.", "answer": "Heron", "hint": "Antiker Mathematiker." },
+      { "sentence": "Das Newton-Verfahren ist nur ___ konvergent.", "answer": "lokal", "hint": "Startwert muss nahe sein." },
+      { "sentence": "Für $f(x) = x^2 - 2$ und $x_0 = 1.5$ ist $x_1 = \\frac{17}{\\text{___}}$.", "answer": "12", "hint": "$1.5 - \\frac{0.25}{3}$." }
+     ],
+     "sequences": [
+      { "prompt": "Ordne die Schritte eines Newton-Schritts.", "items": ["$f(x_n)$ berechnen", "$f'(x_n)$ berechnen", "$x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}$ ausrechnen", "Prüfen, ob das Ergebnis genau genug ist"] }
+     ],
+     "exam": [
+      { "question": "Newton-Schritt für $f(x) = x^3 - x - 1$ ab $x_0 = 1.5$?", "options": ["$\\frac{31}{23}$", "$\\frac{3}{2}$", "$\\frac{23}{17}$", "$1.25$"], "answer": 0, "explain": "$1.5 - \\frac{0.875}{5.75} = \\frac{31}{23} \\approx 1.3478$." },
+      { "question": "Welche Iterationsvorschrift gehört zu $f(x) = x^2 - 7$?", "options": ["$x - \\frac{x^2 - 7}{x}$", "$\\frac{1}{2}\\left(x + \\frac{7}{x}\\right)$", "$\\frac{1}{2}(x + 7)$", "$x - 2x$"], "answer": 1, "explain": "Heron: $x - \\frac{x^2 - 7}{2x} = \\frac{x^2 + 7}{2x}$." },
+      { "question": "$f(x) = x^3 - 2x + 2$, $x_0 = 1$. Was ist $x_1$?", "options": ["$1$", "$-1$", "$0$", "$2$"], "answer": 2, "explain": "$1 - \\frac{1}{1} = 0$." },
+      { "question": "Newton für $x^3 - 8$ ab $x_0 = 1$: $x_1 = $?", "options": ["$2$", "$3.33$", "$\\frac{8}{3}$", "$\\frac{10}{3}$"], "answer": 3, "explain": "$\\frac{1}{3}\\left(2 + \\frac{8}{1}\\right) = \\frac{10}{3}$." },
+      { "question": "Warum kann Newton bei $f(x) = x^2 - 4$ mit $x_0 = 0$ nicht starten?", "options": ["$f(0) = 0$", "$f'(0) = 0$", "$f$ ist nicht stetig", "Es gibt keine Nullstelle"], "answer": 1, "explain": "$f'(x) = 2x$ ist bei $0$ null: Division durch null." },
+      { "question": "Ein Newton-Fehler ist $10^{-3}$. Ungefähr welcher Fehler folgt bei quadratischer Konvergenz?", "options": ["$10^{-4}$", "$10^{-6}$", "$10^{-3}$", "$2 \\cdot 10^{-3}$"], "answer": 1, "explain": "Der Fehler wird etwa quadriert: $(10^{-3})^2 = 10^{-6}$." },
+      { "question": "Welche Kombination ist in der Praxis sinnvoll?", "options": ["Nur Newton mit beliebigem Startwert", "Bisektion für eine grobe Eingrenzung, dann Newton für die schnelle Verfeinerung", "Bisektion ohne Vorzeichenwechsel", "Newton mit $f'(x_0) = 0$"], "answer": 1, "explain": "Bisektion ist zuverlässig, Newton schnell, braucht aber einen guten Startwert." },
+      { "question": "Welche Gleichung löst man mit $f(x) = \\cos(x) - x^3$?", "options": ["$\\cos(x) = x^3$", "$\\cos(x) = 0$", "$x^3 = 0$", "$\\cos(x) = -x^3$"], "answer": 0, "explain": "$f(x) = 0 \\iff \\cos(x) = x^3$." },
+      { "question": "Heron für $\\sqrt{10}$: $x_1 = \\frac{19}{6}$. Was ist $x_2$?", "options": ["$\\frac{721}{228}$", "$\\frac{19}{6}$", "$\\frac{60}{19}$", "$\\frac{361}{114}$"], "answer": 0, "explain": "$\\frac{1}{2}\\left(\\frac{19}{6} + \\frac{60}{19}\\right) = \\frac{721}{228} \\approx 3.162281$." }
+     ],
+     "math": {
+      "formulas": [
+       { "name": "Newton-Iteration", "latex": "x_{n+1} = x_n - \\frac{f(x_n)}{f'(x_n)}", "explain": "Grundformel für jeden Newton-Schritt, solange $f'(x_n) \\neq 0$." },
+       { "name": "Tangente", "latex": "t(x) = f(x_n) + f'(x_n)(x - x_n)", "explain": "Ihre Nullstelle ist die nächste Näherung." },
+       { "name": "Heron (Quadratwurzel)", "latex": "x_{n+1} = \\frac{1}{2}\\left(x_n + \\frac{a}{x_n}\\right)", "explain": "Newton für $f(x) = x^2 - a$, berechnet $\\sqrt{a}$." },
+       { "name": "Kubikwurzel", "latex": "x_{n+1} = \\frac{1}{3}\\left(2x_n + \\frac{a}{x_n^2}\\right)", "explain": "Newton für $f(x) = x^3 - a$, berechnet $\\sqrt[3]{a}$." }
+      ],
+      "workedExamples": [
+       {
+        "title": "$\\sqrt{2}$ mit Newton",
+        "problem": "Berechne mit dem Newton-Verfahren für $f(x) = x^2 - 2$ und $x_0 = 1.5$ die Näherungen $x_1$ und $x_2$.",
+        "result": "$x_1 = \\frac{17}{12} \\approx 1.416667$, $x_2 = \\frac{577}{408} \\approx 1.414216$",
+        "steps": [
+         { "explain": "Ableitung bestimmen.", "work": "f'(x) = 2x", "check": { "prompt": "Gib $f'(x)$ an.", "kind": "expression", "exprs": ["2*x"], "vars": ["x"] } },
+         { "explain": "Werte bei $x_0 = 1.5$ berechnen.", "work": "f(1.5) = 0.25,\\quad f'(1.5) = 3", "check": { "prompt": "Berechne $f(1.5)$.", "kind": "number", "exprs": ["0.25"], "vars": [] } },
+         { "explain": "Newton-Schritt ausführen.", "work": "x_1 = 1.5 - \\frac{0.25}{3} = \\frac{17}{12} \\approx 1.416667", "check": { "prompt": "Berechne $x_1$.", "kind": "number", "exprs": ["17/12"], "vars": [] } },
+         { "explain": "Zweiter Schritt, einfacher mit Heron: $x_2 = \\frac{1}{2}\\left(x_1 + \\frac{2}{x_1}\\right)$.", "work": "x_2 = \\frac{1}{2}\\left(\\frac{17}{12} + \\frac{24}{17}\\right) = \\frac{577}{408} \\approx 1.414216", "check": { "prompt": "Berechne $x_2$.", "kind": "number", "exprs": ["577/408"], "vars": [] } },
+         { "explain": "Kontrolle: $\\sqrt{2} \\approx 1.414214$; $x_2^2 \\approx 2.000006$.", "work": "x_2 - \\sqrt{2} \\approx 0.000002", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } }
+        ]
+       },
+       {
+        "title": "Heron für $\\sqrt{10}$",
+        "problem": "Berechne $\\sqrt{10}$ mit dem Heron-Verfahren und $x_0 = 3$ (zwei Schritte).",
+        "result": "$x_2 = \\frac{721}{228} \\approx 3.162281$",
+        "steps": [
+         { "explain": "Formel aufstellen.", "work": "x_{n+1} = \\frac{1}{2}\\left(x_n + \\frac{10}{x_n}\\right)", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+         { "explain": "Erster Schritt.", "work": "x_1 = \\frac{1}{2}\\left(3 + \\frac{10}{3}\\right) = \\frac{19}{6} \\approx 3.166667", "check": { "prompt": "Berechne $x_1$.", "kind": "number", "exprs": ["19/6"], "vars": [] } },
+         { "explain": "Zweiter Schritt: $\\frac{10}{19/6} = \\frac{60}{19}$.", "work": "x_2 = \\frac{1}{2}\\left(\\frac{19}{6} + \\frac{60}{19}\\right) = \\frac{721}{228} \\approx 3.162281", "check": { "prompt": "Berechne $x_2$.", "kind": "number", "exprs": ["721/228"], "vars": [] } },
+         { "explain": "Kontrolle: $\\sqrt{10} \\approx 3.162278$, der Fehler ist nur noch etwa $0.000003$.", "work": "x_2^2 \\approx 10.00002", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } }
+        ]
+       },
+       {
+        "title": "Eine Gleichung dritten Grades",
+        "problem": "Löse $x^3 - x - 1 = 0$ mit Newton ab $x_0 = 1.5$ (zwei Schritte, auf 4 Dezimalen).",
+        "result": "$x_2 \\approx 1.3252$ (Nullstelle $\\approx 1.3247$)",
+        "steps": [
+         { "explain": "Funktion und Ableitung.", "work": "f(x) = x^3 - x - 1,\\quad f'(x) = 3x^2 - 1", "check": { "prompt": "Gib $f'(x)$ an.", "kind": "expression", "exprs": ["3*x^2-1"], "vars": ["x"] } },
+         { "explain": "Werte bei $1.5$.", "work": "f(1.5) = 0.875,\\quad f'(1.5) = 5.75", "check": { "prompt": "Berechne $f'(1.5)$.", "kind": "number", "exprs": ["5.75"], "vars": [] } },
+         { "explain": "Erster Schritt.", "work": "x_1 = 1.5 - \\frac{0.875}{5.75} = \\frac{31}{23} \\approx 1.3478", "check": { "prompt": "Berechne $x_1$.", "kind": "number", "exprs": ["31/23"], "vars": [] } },
+         { "explain": "Zweiter Schritt mit $x_1 \\approx 1.347826$.", "work": "f(x_1) \\approx 0.100682,\\quad f'(x_1) \\approx 4.449905,\\quad x_2 \\approx 1.3252", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+         { "explain": "Vergleich mit der Bisektion: Diese hatte nach vier Schritten erst $[1.3125; 1.375]$.", "work": "x_3 \\approx 1.3247", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } }
+        ]
+       },
+       {
+        "title": "Wenn Newton pendelt",
+        "problem": "Führe für $f(x) = x^3 - 2x + 2$ mit $x_0 = 0$ zwei Newton-Schritte aus.",
+        "result": "$x_1 = 1$, $x_2 = 0$: Das Verfahren pendelt.",
+        "steps": [
+         { "explain": "Ableitung.", "work": "f'(x) = 3x^2 - 2", "check": { "prompt": "Gib $f'(x)$ an.", "kind": "expression", "exprs": ["3*x^2-2"], "vars": ["x"] } },
+         { "explain": "Erster Schritt bei $0$.", "work": "x_1 = 0 - \\frac{2}{-2} = 1", "check": { "prompt": "Berechne $x_1$.", "kind": "number", "exprs": ["1"], "vars": [] } },
+         { "explain": "Zweiter Schritt bei $1$: $f(1) = 1$, $f'(1) = 1$.", "work": "x_2 = 1 - \\frac{1}{1} = 0", "check": { "prompt": "Berechne $x_2$.", "kind": "number", "exprs": ["0"], "vars": [] } },
+         { "explain": "Man ist wieder bei $x_0$: ein Zyklus. Lösung: anderen Startwert wählen oder erst mit Bisektion eingrenzen.", "work": "0 \\to 1 \\to 0 \\to 1 \\to \\dots", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "n1", "title": "Heron-Schritt", "skill": "Einen Newton-Schritt für $x^2 - a$ ausführen", "difficulty": 1,
+        "text": "Berechne mit dem Newton-Verfahren für $f(x) = x^2 - {a}$ und dem Startwert $x_0 = {x0}$ die Näherung $x_1$.",
+        "params": [ { "name": "x0", "min": 2, "max": 6, "step": 1 }, { "name": "a", "min": 2, "max": 40, "step": 1 } ],
+        "derived": [ { "name": "fx", "expr": "x0^2-a" }, { "name": "d", "expr": "2*x0" }, { "name": "q", "expr": "a/x0" }, { "name": "x1", "expr": "(x0+q)/2" } ],
+        "constraints": ["a != x0^2", "isint(q)"],
+        "answers": [ { "label": "x_1", "kind": "number", "exprs": ["x1"], "vars": [], "display": "{x1}" } ],
+        "hint": "$f'(x) = 2x$; dann $x_1 = x_0 - \\frac{f(x_0)}{f'(x_0)}$.",
+        "steps": ["$f({x0}) = {x0}^2 - {a} = {fx}$, $f'({x0}) = {d}$.", "$x_1 = {x0} - \\frac{{fx}}{{d}}$.", "Kontrolle mit Heron: $x_1 = \\frac{1}{2}\\left({x0} + \\frac{{a}}{{x0}}\\right) = \\frac{1}{2}({x0} + {q}) = {x1}$."]
+       },
+       {
+        "id": "n2", "title": "Iterationsformel für $x^2 - a$", "skill": "Newton-Formel aufstellen", "difficulty": 1,
+        "text": "Stelle für $f(x) = x^2 - {a}$ die Newton-Iteration auf: Gib $N(x) = x - \\frac{f(x)}{f'(x)}$ an.",
+        "params": [ { "name": "a", "min": 2, "max": 20, "step": 1, "exclude": [4, 9, 16] } ],
+        "derived": [],
+        "constraints": [],
+        "answers": [ { "label": "N(x)", "kind": "expression", "exprs": ["x-(x^2-a)/(2*x)"], "vars": ["x"], "display": "x - \\frac{x^2 - {a}}{2x}" } ],
+        "hint": "Leite zuerst ab: $f'(x) = 2x$.",
+        "steps": ["$f'(x) = 2x$.", "$N(x) = x - \\frac{x^2 - {a}}{2x}$.", "Vereinfacht: $N(x) = \\frac{1}{2}\\left(x + \\frac{{a}}{x}\\right)$ (Heron)."]
+       },
+       {
+        "id": "n3", "title": "Newton-Schritt bei einem kubischen Polynom", "skill": "Newton-Schritt mit $f$ und $f'$ ausführen", "difficulty": 2,
+        "text": "Führe für $f(x) = x^3 {p:c+}x {q:+}$ ab $x_0 = {x0}$ einen Newton-Schritt aus. Gib $x_1$ an (exakt oder auf 4 Dezimalen).",
+        "params": [ { "name": "x0", "min": 1, "max": 3, "step": 1 }, { "name": "p", "min": -5, "max": 5, "step": 1, "exclude": [0] }, { "name": "q", "min": -6, "max": 6, "step": 1, "exclude": [0] } ],
+        "derived": [ { "name": "fx", "expr": "x0^3+p*x0+q" }, { "name": "d", "expr": "3*x0^2+p" }, { "name": "x1", "expr": "x0-fx/d" }, { "name": "x1r", "expr": "round(x1,4)" } ],
+        "constraints": ["d != 0", "fx != 0"],
+        "answers": [ { "label": "x_1", "kind": "number", "exprs": ["x1"], "vars": [], "display": "{x1r}" } ],
+        "hint": "$f'(x) = 3x^2 {p:+}$.",
+        "steps": ["$f'(x) = 3x^2 {p:+}$.", "$f({x0}) = {fx}$, $f'({x0}) = {d}$.", "$x_1 = {x0} - \\frac{{fx}}{{d}} \\approx {x1r}$."]
+       },
+       {
+        "id": "n4", "title": "Iterationsformel für $x^3 - a$", "skill": "Newton-Formel für die Kubikwurzel aufstellen", "difficulty": 2,
+        "text": "Stelle für $f(x) = x^3 - {a}$ die Newton-Iteration $N(x) = x - \\frac{f(x)}{f'(x)}$ auf.",
+        "params": [ { "name": "a", "min": 2, "max": 30, "step": 1, "exclude": [8, 27] } ],
+        "derived": [],
+        "constraints": [],
+        "answers": [ { "label": "N(x)", "kind": "expression", "exprs": ["x-(x^3-a)/(3*x^2)"], "vars": ["x"], "display": "x - \\frac{x^3 - {a}}{3x^2}" } ],
+        "hint": "$f'(x) = 3x^2$.",
+        "steps": ["$f'(x) = 3x^2$.", "$N(x) = x - \\frac{x^3 - {a}}{3x^2}$.", "Vereinfacht: $N(x) = \\frac{1}{3}\\left(2x + \\frac{{a}}{x^2}\\right)$."]
+       },
+       {
+        "id": "n5", "title": "Kubikwurzel: ein Schritt", "skill": "Newton-Schritt für $x^3 - a$", "difficulty": 3,
+        "text": "Berechne mit Newton für $f(x) = x^3 - {a}$ ab $x_0 = {x0}$ die Näherung $x_1$.",
+        "params": [ { "name": "x0", "min": 1, "max": 4, "step": 1 }, { "name": "a", "min": 2, "max": 70, "step": 1 } ],
+        "derived": [ { "name": "fx", "expr": "x0^3-a" }, { "name": "d", "expr": "3*x0^2" }, { "name": "x1", "expr": "(2*x0+a/x0^2)/3" }, { "name": "x1r", "expr": "round(x1,4)" } ],
+        "constraints": ["a != x0^3", "isint(a/x0^2)"],
+        "answers": [ { "label": "x_1", "kind": "number", "exprs": ["x1"], "vars": [], "display": "{x1r}" } ],
+        "hint": "$x_1 = \\frac{1}{3}\\left(2x_0 + \\frac{a}{x_0^2}\\right)$.",
+        "steps": ["$f({x0}) = {fx}$, $f'({x0}) = {d}$.", "$x_1 = {x0} - \\frac{{fx}}{{d}}$.", "Kontrolle: $\\frac{1}{3}\\left(2 \\cdot {x0} + \\frac{{a}}{{x0}^2}\\right) \\approx {x1r}$."]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

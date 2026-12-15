@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Die grossen Klimazonen und der Mensch","emoji":"🌍","summary":"Tropen, Subtropen, Mittelbreiten und Polarzone: Merkmale, Vegetation und wie das Klima Wirtschafts- und Lebensformen begrenzt.","sources":[
+{"kind":"url","name":"Klimazone – Wikipedia","url":"https://de.wikipedia.org/wiki/Klimazone"},
+{"kind":"url","name":"Ökozone – Wikipedia","url":"https://de.wikipedia.org/wiki/Ökozone"},
+{"kind":"url","name":"Diskussion der ATLAS-Karte Subsistenz (Universität Zürich)","url":"https://www.worlddevelopment.uzh.ch/dam/jcr:00000000-4e87-1193-ffff-ffffbea7d923/inf-subsist-disk.pdf"}]},
+"groups":[{"title":"Klimazonen und Lebensweise","blocks":[{
+"title":"Die vier Klimazonen und ihre Folgen für den Menschen","emoji":"🌡️","lernziele":["geographie-14"],
+"sources":[{"source":1,"location":"Solare und thermische Zonen"},{"source":2,"location":"Die Ökozonen"},{"source":3,"location":"Subsistenztypen A–K"}],
+"overview":[
+"Klimazonen sind gedachte Gürtel, die **parallel zu den Breitenkreisen** um die Erde laufen. Man grenzt sie mit Mittelwerten aus mindestens 30 Jahren ab. Es gibt vier klassische Zonen: **Tropen, Subtropen, Mittelbreiten, Polarzone**.",
+"Die **Tropen** reichen bis zu den Wendekreisen bei rund 23,5°. Sie sind frostfrei. Tag und Nacht unterscheiden sich stärker als die Jahreszeiten: ein **Tageszeitenklima**. Innen wächst Regenwald, nach aussen folgen Savannen und Wüsten.",
+"Die **Subtropen** liegen etwa zwischen 23,5° und 45°. Die Sommer sind heiss, die Winter mässig warm. Den grössten Teil nehmen **heisse Wüsten** ein. An Küsten gibt es winterfeuchte Hartlaubgebiete wie am Mittelmeer.",
+"Die **Mittelbreiten** haben vier deutliche Jahreszeiten, Westwinde und **regelmässigen Winterfrost**. Die boreale Nadelwaldzone gibt es nur im Norden. Die **Polarzone** hat Polartag, Polarnacht, Eiswüsten und baumlose Tundra.",
+"Das Klima **begrenzt**, wie Menschen wirtschaften. Es bestimmt die Wirtschaftsform aber nicht allein. Kultur, Technik und Macht spielen mit. Unter ähnlichem Klima findet man deshalb **verschiedene Lebensweisen**."],
+"intro":{"hook":"Warum ziehen Hirten in der Mongolei mit ihren Herden umher, während Bauern in Japan dasselbe Feld jedes Jahr bewässern?","why":"Klimazonen erklären, wo Wald, Wüste oder Eis vorkommen. Damit verstehst du, warum Menschen dort so leben und arbeiten, wie sie es tun.","goals":["Du kannst die vier grossen Klimazonen mit Lage und Merkmalen beschreiben.","Du kannst typische Wirtschaftsformen wie Brandrodung, Nomadismus oder Transhumanz einer Zone zuordnen.","Du kannst erörtern, warum das Klima die Lebensweise begrenzt, aber nicht allein bestimmt."]},
+"keyPoints":[
+"Klimazonen verlaufen parallel zu den Breitenkreisen und beruhen auf Daten aus mindestens 30 Jahren.",
+"Tropen: frostfrei, Tageszeitenklima, Regenwald innen, Savannen und Wüsten am Rand.",
+"Subtropen: heisse Sommer, mässig warme Winter, grösstenteils heisse Wüsten.",
+"Mittelbreiten: vier Jahreszeiten, Westwinde, regelmässiger Winterfrost.",
+"Polarzone: Polartag und Polarnacht, Eiswüsten, baumlose Tundra.",
+"Natürliche Bedingungen wirken als Grenzen; Kultur, Technik und Macht prägen die Lebensweise mit."],
+"examples":[
+{"concept":"Brandrodung in den Tropen","example":"Ein Feld wird abgebrannt und 1–2 Jahre bebaut. Die Asche düngt. Dann wächst wieder Wald, und das Dorf zieht mit der Zeit weiter – so z. B. traditionell in Zaire."},
+{"concept":"Hirtennomadismus in Trockengebieten","example":"Die Masai in Kenia und Tansania leben von ihren Herden. Getreide tauschen sie bei sesshaften Ackerbauern ein."},
+{"concept":"Bewässerung in der Wüste","example":"Die Drawa-Shluh in Südmarokko ziehen in bewässerten Oasen Dattelpalmen."},
+{"concept":"Transhumanz in den Alpen","example":"Im Sommer zieht ein Teil des Dorfes mit dem Vieh auf die Alp. Das Dorf selbst bleibt fest bewohnt."}],
+"story":{"title":"Eine Reise vom Äquator zum Pol","setting":"Du begleitest ein Forschungsteam, das von den Tropen bis in die Arktis reist und überall fragt: Wie leben die Menschen hier?","ending":"Zurück in der Schweiz weisst du: Jede Zone setzt Grenzen. Wie Menschen damit umgehen, hängt aber auch von ihrer Kultur und Technik ab.",
+"scenes":[
+{"heading":"Im Regenwald","narration":["Du stehst in einem immerfeuchten Regenwald. Ein Bauer zeigt dir ein frisch abgebranntes Stück Wald.","Er sagt: Nach zwei Ernten lassen wir das Feld wieder zuwachsen."],"challenge":{"prompt":"Warum lässt er das Feld nach kurzer Zeit liegen?","options":["Der Boden speichert kaum Nährstoffe und verarmt ohne Düngung rasch.","Im Regenwald ist es im Winter zu kalt zum Anbauen.","Der Regen fällt nur alle paar Jahre."],"answer":0,"explain":"Die Böden der immerfeuchten Tropen speichern kaum Nährstoffe. Nur die Asche düngt kurz, danach braucht es eine lange Brache."}},
+{"heading":"In der Steppe","narration":["Weiter nördlich triffst du Khalkha-Mongolen. Sie leben vor allem von ihren Herden.","Ackerbau gibt es auch, aber er ist wenig wichtig."],"challenge":{"prompt":"Welche Wirtschaftsform siehst du hier?","options":["Wanderfeldbau mit Brandrodung","Hirtennomadismus mit zusätzlichem Anbau","Intensiver Nassreisbau"],"answer":1,"explain":"Bei Hirtennomadismus mit zusätzlichem Anbau steht die Viehzucht im Zentrum. Diese Form ist laut Quelle die bedeutendste Subsistenzform überhaupt."}},
+{"heading":"In der Oase","narration":["In Südmarokko ist es heiss und trocken. Trotzdem stehen hier grüne Dattelpalmen.","Wasser kommt aus Brunnen und kleinen Kanälen."],"challenge":{"prompt":"Was macht hier dauerhaften Anbau möglich?","options":["Regelmässiger Winterfrost","Brandrodung des Waldes","Bewässerung"],"answer":2,"explain":"In der Trockenzone erlaubt nur Bewässerung festen Anbau. Die Drawa-Shluh nutzen dafür bewässerte Oasen."}},
+{"heading":"Auf der Alp","narration":["Zurück in den Alpen siehst du im Juli Kühe auf einer hohen Weide.","Ein Teil der Dorfbevölkerung ist mit dem Vieh hochgezogen. Im Herbst geht es zurück ins Dorf."],"challenge":{"prompt":"Wie heisst diese Form der Viehhaltung?","options":["Transhumanz","Vollnomadismus","Sesshafte Viehzucht"],"answer":0,"explain":"Bei Transhumanz ziehen nur Teile der Gruppe saisonal mit den Tieren. Die Siedlung bleibt fest."}},
+{"heading":"In der Arktis","narration":["Am Ende erreichst du die Tundra. Es gibt keine Bäume. Im Winter geht die Sonne wochenlang nicht auf.","Weiter polwärts liegt nur noch Eis."],"challenge":{"prompt":"Welches Merkmal gehört zur Polarzone?","options":["Zweimal im Jahr Sonne im Zenit","Polarnacht und baumlose Tundra","Hartlaubwälder an der Küste"],"answer":1,"explain":"Die Polarzone hat Polartag, Polarnacht, Eiswüsten und baumlose Tundren."}}]},
+"terms":[
+{"term":"Klimazone","definition":"Gedachter Gürtel parallel zu den Breitenkreisen mit ähnlichen klimatischen Bedingungen."},
+{"term":"Tageszeitenklima","definition":"Klima der Tropen: Temperaturunterschiede zwischen Tag und Nacht sind grösser als zwischen den Jahreszeiten."},
+{"term":"Schwend- und Feldbau (Brandrodung)","definition":"Extensive Landwirtschaft: Felder werden abgebrannt, 1–2 Jahre bebaut und dann lange brach gelassen."},
+{"term":"Hirtennomadismus","definition":"Lebensform, bei der Menschen mit ihren Herden umherziehen und vor allem von Viehzucht leben."},
+{"term":"Transhumanz","definition":"Halbsesshafte Weidewirtschaft: Nur ein Teil der Gruppe zieht saisonal mit dem Vieh auf Sommer- oder Winterweiden."},
+{"term":"Boreale Zone","definition":"Kaltgemässigte Zone mit Nadelwäldern, die nur auf der Nordhalbkugel vorkommt."},
+{"term":"Tundra","definition":"Baumlose Vegetation der polaren und subpolaren Zone."}],
+"facts":[
+{"statement":"Die Tropen sind frostfrei.","isTrue":true,"explain":"Frostfreiheit ist ein Hauptmerkmal der thermischen Tropen."},
+{"statement":"Die boreale Nadelwaldzone kommt auf beiden Halbkugeln gleich häufig vor.","isTrue":false,"explain":"Die boreale Zone gibt es nur auf der Nordhalbkugel."},
+{"statement":"Heisse Wüsten nehmen den grössten Teil der Subtropen ein.","isTrue":true,"explain":"So beschreibt es die Quelle zu den thermischen Subtropen."},
+{"statement":"In den Tropen sind die Unterschiede zwischen Sommer und Winter grösser als zwischen Tag und Nacht.","isTrue":false,"explain":"Umgekehrt: Die Tropen haben ein Tageszeitenklima."},
+{"statement":"In den Mittelbreiten tritt Winterfrost regelmässig auf.","isTrue":true,"explain":"Regelmässiger Frost im Winter und vier Jahreszeiten prägen die Mittelbreiten."},
+{"statement":"Das Klima allein legt fest, welche Wirtschaftsform eine Gesellschaft hat.","isTrue":false,"explain":"Das Klima wirkt als Grenze. Kultur, Technik und Machtverhältnisse bestimmen mit."},
+{"statement":"Bei Transhumanz zieht die ganze Gruppe dauerhaft umher.","isTrue":false,"explain":"Nur Teile der Gruppe ziehen saisonal mit dem Vieh; feste Siedlungen bleiben."},
+{"statement":"Böden der immerfeuchten Tropen speichern kaum Nährstoffe.","isTrue":true,"explain":"Das Tonmineral Kaolinit hält wenig Nährstoffe. Ackerbau ohne Düngung laugt den Boden rasch aus."}],
+"quiz":[
+{"question":"Bei welcher Breite liegen ungefähr die Wendekreise?","options":["45°","23,5°","66,5°","10°"],"answer":1,"explain":"Die Wendekreise liegen bei 23°26′, also rund 23,5°."},
+{"question":"Welche Vegetation ist typisch für die Polarzone?","options":["Hartlaubwald","Feuchtsavanne","Lorbeerwald","Baumlose Tundra"],"answer":3,"explain":"In der Polarzone gibt es Eiswüsten und baumlose Tundren."},
+{"question":"Wie lange wird ein Feld beim Schwend- und Feldbau meist bebaut?","options":["Ein bis zwei Jahre","Zehn Jahre","Dauerhaft jedes Jahr","Nur einen Monat"],"answer":0,"explain":"Nach ein bis zwei (höchstens drei) Jahren wird das Feld sich selbst überlassen."},
+{"question":"Wovon leben die Masai traditionell?","options":["Bewässertem Reisanbau","Fischfang","Hirtennomadismus und Handel mit Ackerbauern","Brandrodung"],"answer":2,"explain":"Die Masai sind Hirtennomaden ohne eigenen Anbau und handeln mit sesshaften Bantu-Bauern."},
+{"question":"Welche Winde prägen die Mittelbreiten ganzjährig?","options":["Passate","Westwinde","Polare Ostwinde","Monsunwinde"],"answer":1,"explain":"In den Mittelbreiten wehen ganzjährig Westwinde."},
+{"question":"Wo liegen die winterfeuchten Hartlaubgebiete der Subtropen meist?","options":["Küstennah, z. B. am Mittelmeer","Am Äquator","Rund um die Pole","Nur im Inneren der Kontinente"],"answer":0,"explain":"Hartlaubgebiete liegen meist küstennah, etwa im Mittelmeerraum oder in Kalifornien."}],
+"cloze":[
+{"sentence":"Klimazonen verlaufen parallel zu den ___.","answer":"Breitenkreisen","hint":"Linien auf dem Globus, die den Äquator nachzeichnen"},
+{"sentence":"In den Tropen herrscht ein ___, weil Tag und Nacht stärker schwanken als die Jahreszeiten.","answer":"Tageszeitenklima","hint":"Gegenteil von Jahreszeitenklima"},
+{"sentence":"Beim Schwend- und Feldbau düngt die ___ den Boden für kurze Zeit.","answer":"Asche","hint":"Rückstand nach dem Brand"},
+{"sentence":"Wenn im Sommer nur ein Teil des Dorfes mit dem Vieh auf die Alp zieht, nennt man das ___.","answer":"Transhumanz","hint":"Halbsesshafte Weidewirtschaft"},
+{"sentence":"Die kaltgemässigte Nadelwaldzone heisst auch ___ Zone.","answer":"boreale","hint":"Kommt nur auf der Nordhalbkugel vor"}],
+"sequences":[{"prompt":"Ordne die Klimazonen vom Äquator zum Pol.","items":["Tropen","Subtropen","Mittelbreiten","Polarzone"]}],
+"exam":[
+{"question":"In zwei Regionen mit sehr ähnlichem Klima leben Menschen völlig verschieden. Wie erklärst du das?","options":["Eine der beiden Klimamessungen muss falsch sein.","Die Wirtschaftsform hängt neben dem Klima auch von Kultur, Technik und Macht ab.","Klima hat keinerlei Einfluss auf die Lebensweise.","Die Menschen sind kürzlich eingewandert."],"answer":1,"explain":"Natürliche Bedingungen wirken als Grenzen. Innerhalb dieser Grenzen entscheiden soziokulturelle Faktoren mit."},
+{"question":"Warum müssen Dörfer von Schwendbauern von Zeit zu Zeit verlegt werden?","options":["Wegen regelmässigem Winterfrost","Weil der Staat es vorschreibt","Weil die Felder nach kurzer Zeit erschöpft sind und neue Flächen gerodet werden müssen","Weil die Regenzeit jedes Jahr ausfällt"],"answer":2,"explain":"Ohne Düngung lässt die Fruchtbarkeit rasch nach. Neue Felder liegen oft weiter weg, darum ist die Siedlungsweise halbsesshaft."},
+{"question":"Eine Familie in Saudiarabien lebt zu über 65 % von Viehzucht und tauscht Nahrung bei Bauern ein. Welcher Typ passt?","options":["Transhumanz","Sesshafte Viehzucht","Intensiver Regenfeldbau","Hirtennomadismus ohne Anbau"],"answer":3,"explain":"Hirtennomaden ohne Anbau leben zu über 65 % von Viehzucht und handeln mit Nahrungsproduzenten."},
+{"question":"Wie dürfte sich die Klimaerwärmung auf die Klimazonen auswirken?","options":["Sie verschieben sich überwiegend polwärts und in grössere Höhen.","Sie verschieben sich Richtung Äquator.","Sie bleiben unverändert.","Die Tropen verschwinden vollständig."],"answer":0,"explain":"Die menschengemachte Erwärmung verschiebt die Zonen meist nach Norden bzw. nach oben. Das bedroht Tier- und Pflanzenpopulationen."},
+{"question":"Warum ist in den heissen Trockengebieten der Subtropen fester Ackerbau meist nur mit Bewässerung möglich?","options":["Weil es dort regelmässig friert","Weil der Niederschlag sehr spärlich ist","Weil die Böden zu nährstoffreich sind","Weil Polarnacht herrscht"],"answer":1,"explain":"Wüsten erhalten wenig Niederschlag. Oasen wie jene der Drawa-Shluh funktionieren nur dank Bewässerung."},
+{"question":"Was unterscheidet Transhumanz in den Alpen vom Vollnomadismus?","options":["Bei Transhumanz gibt es keine Tiere.","Transhumanz kommt nur in den Tropen vor.","Bei Transhumanz bleiben feste Siedlungen; nur ein Teil zieht saisonal mit.","Vollnomaden betreiben immer Bewässerung."],"answer":2,"explain":"Transhumanz ist halbsesshaft: Das Dorf bleibt, ein Teil der Bevölkerung zieht im Sommer auf die Alpweiden."}]
+}]}]}

@@ -1,0 +1,71 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Die Dritte Welt: Entkolonisierung und Bandung","emoji":"🌍","summary":"Wie die Kolonien nach 1945 unabhängig wurden, welche Probleme die neuen Staaten hatten und was sie 1955 in Bandung forderten.","sources":[
+{"kind":"url","name":"Dekolonisation – Wikipedia","url":"https://de.wikipedia.org/wiki/Dekolonisation"},
+{"kind":"url","name":"Bandung-Konferenz – Wikipedia","url":"https://de.wikipedia.org/wiki/Bandung-Konferenz"},
+{"kind":"url","name":"Dritte Welt – Wikipedia","url":"https://de.wikipedia.org/wiki/Dritte_Welt"}]},
+"groups":[{"title":"Entkolonisierung und Dritte Welt","blocks":[{
+"title":"Entkolonisierung, Entwicklungsländer und die Bandung-Konferenz","emoji":"✊","lernziele":["geschichte-29"],
+"sources":[{"source":1,"location":"Ursachen, Asien, Afrika, Folgen"},{"source":2,"location":"Teilnehmer, Ziele, Schlusscommuniqué"},{"source":3,"location":"Herkunft, Kalter Krieg, Merkmale"}],
+"overview":[
+"Nach dem Zweiten Weltkrieg zerfielen die Kolonialreiche. Dieser Prozess heisst **Dekolonisation**. Zwischen den 1940er Jahren und 2002 wurden rund **120 Kolonien** und abhängige Gebiete unabhängig.",
+"Asien machte den Anfang. **Indien** wurde 1947 unabhängig, nach dem Kampf von Gandhi und dem Indischen Nationalkongress. Afrika folgte später. 1960 gilt als **Afrikanisches Jahr**, Algerien löste sich 1962 von Frankreich.",
+"Die Unabhängigkeit löste nicht alle Probleme. Die Kolonialgrenzen nahmen **keine Rücksicht** auf ethnische Siedlungsräume. Oft folgten Einparteienherrschaft, Militärmacht und wirtschaftliche **Abhängigkeit** von der alten Kolonialmacht.",
+"Der Franzose Alfred Sauvy prägte 1952 den Begriff **Dritte Welt**. Gemeint waren Staaten, die weder zum Westen (Erste Welt) noch zum Ostblock (Zweite Welt) gehörten.",
+"Im April 1955 trafen sich **29 Staaten** Asiens und Afrikas in **Bandung** (Indonesien). Sie verurteilten Kolonialismus und Rassismus und forderten Souveränität und Nichteinmischung."],
+"intro":{"hook":"Stell dir vor: Die Hälfte der Weltbevölkerung sitzt an einem Tisch – und keine einzige Grossmacht ist eingeladen. Genau das passierte 1955 in Bandung.","why":"Viele heutige Konflikte und die Kluft zwischen reichen und armen Ländern haben ihre Wurzeln in der Kolonialzeit und ihrem Ende.","goals":["Du kannst Ursachen und Etappen der Entkolonisierung erklären.","Du kannst typische Probleme der neuen Staaten diskutieren.","Du kannst die Forderungen der Bandung-Konferenz 1955 aufzeigen."]},
+"keyPoints":[
+"Der Zweite Weltkrieg schwächte die Kolonialmächte finanziell, politisch und militärisch.",
+"Indien wurde 1947 unabhängig, 1960 war das Afrikanische Jahr, Algerien folgte 1962.",
+"Willkürliche Kolonialgrenzen führten zu ethnischen Konflikten, die oft bis heute andauern.",
+"Viele Ex-Kolonien blieben als Entwicklungsländer wirtschaftlich von der alten Kolonialmacht abhängig.",
+"„Dritte Welt“ meinte ursprünglich Staaten ausserhalb von West- und Ostblock (Sauvy, 1952).",
+"Bandung 1955: 29 Staaten aus Asien und Afrika verurteilten Kolonialismus, Rassismus und Einmischung von aussen."],
+"examples":[
+{"concept":"Willkürliche Grenzen","example":"Stell dir vor, jemand zieht mit dem Lineal Grenzen durch dein Quartier. Deine Familie landet in zwei Staaten, der verfeindete Nachbar im selben. So entstanden viele Grenzen in Afrika."},
+{"concept":"Abhängigkeit nach der Unabhängigkeit","example":"Ein Land hat eine eigene Flagge und Regierung. Doch Handel, Sprache und Wirtschaft bleiben eng an die frühere Kolonialmacht gebunden."},
+{"concept":"Dritte Welt","example":"Wie der Dritte Stand in der Französischen Revolution: die benachteiligte Mehrheit, die endlich Gewicht verlangt. Daran knüpfte Sauvy 1952 an."},
+{"concept":"Bandung-Prinzip Nichteinmischung","example":"Kein Staat soll sich in die inneren Angelegenheiten eines anderen einmischen. Die Teilnehmer wollten auch keinen Bündnissen beitreten, die nur Grossmächten dienen."}],
+"story":{"title":"Reise durch die Entkolonisierung","setting":"Du bist junge Journalistin oder junger Journalist und berichtest von 1947 bis 1962 aus Asien und Afrika.","ending":"Du hast gesehen: Die Flagge zu wechseln war der leichtere Teil. Der Weg zu echter Selbstbestimmung blieb lang.","scenes":[
+{"heading":"Delhi, 1947","narration":["Jubel auf den Strassen. Britisch-Indien wird unabhängig.","Jahrzehntelang hat die Bewegung um Gandhi und den Indischen Nationalkongress dafür gekämpft."],"challenge":{"prompt":"Welcher Faktor hat die Kolonialmächte nach 1945 besonders geschwächt?","options":["Der Zweite Weltkrieg","Die Französische Revolution","Der Zerfall der Sowjetunion"],"answer":0,"explain":"Im Zweiten Weltkrieg konnten die Kolonialmächte ihre Kontrolle finanziell, politisch und militärisch kaum noch sichern."}},
+{"heading":"Ein Lineal und eine Landkarte","narration":["In einem afrikanischen Dorf erzählt dir ein Lehrer: Die Grenze trennt sein Volk in zwei Staaten.","Gleichzeitig muss er mit einer rivalisierenden Gruppe einen Staat teilen."],"challenge":{"prompt":"Was ist die typische Folge solcher Grenzen?","options":["Schnelles Wirtschaftswachstum","Ethnische Konflikte","Sofortige Demokratie"],"answer":1,"explain":"Die Grenzen nahmen keine Rücksicht auf ethnische Siedlungsräume. Das löste Konflikte aus, die oft bis heute andauern."}},
+{"heading":"Bandung, April 1955","narration":["Sukarno eröffnet die Konferenz. Im Saal sitzen Nehru, Zhou Enlai und Nasser.","29 Staaten aus Asien und Afrika vertreten über die Hälfte der Weltbevölkerung."],"challenge":{"prompt":"Was verurteilt das Schlusscommuniqué ausdrücklich?","options":["Die Gründung der UNO","Den Welthandel","Den Kolonialismus in allen Formen"],"answer":2,"explain":"Das Communiqué verurteilte den Kolonialismus „und alle seine Manifestationen“ sowie die Rassentrennung in Südafrika."}},
+{"heading":"Zwischen den Blöcken","narration":["Ein Delegierter sagt dir: Wir wollen weder Washington noch Moskau folgen.","Ihr Land soll selbst entscheiden."],"challenge":{"prompt":"Welche Haltung passt zu den Bandung-Staaten?","options":["Keine Bündnisse, die nur Grossmächten dienen","Beitritt zum Warschauer Pakt","Beitritt zur NATO"],"answer":0,"explain":"Die Teilnehmer lehnten kollektive Verteidigungsbündnisse ab, die Sonderinteressen der Grossmächte dienten."}},
+{"heading":"Algier, 1962","narration":["Algerien ist frei von Frankreich. Zwei Jahre zuvor wurden viele afrikanische Staaten unabhängig.","Doch die Wirtschaft hängt weiter stark an der früheren Kolonialmacht."],"challenge":{"prompt":"Welches Jahr gilt als Afrikanisches Jahr?","options":["1947","1960","1955"],"answer":1,"explain":"1960 wurden die meisten afrikanischen Staaten unabhängig. Deshalb heisst es Afrikanisches Jahr."}}]},
+"terms":[
+{"term":"Dekolonisation","definition":"Ablösung von kolonialer Herrschaft und die Entwicklungen nach der Unabhängigkeit. Begriff von Moritz Julius Bonn, 1932."},
+{"term":"Dritte Welt","definition":"Von Alfred Sauvy 1952 geprägt. Ursprünglich Staaten, die weder zum Westen noch zum Ostblock gehörten. Später Sammelbegriff für wenig entwickelte Länder."},
+{"term":"Bandung-Konferenz","definition":"Treffen von 29 Staaten Asiens und Afrikas vom 18. bis 24. April 1955 in Bandung, Indonesien."},
+{"term":"Entwicklungsländer","definition":"Heute üblicher Begriff für Länder mit geringem Entwicklungsstand. Er hat „Dritte Welt“ weitgehend ersetzt."},
+{"term":"Blockfreie Staaten","definition":"Staaten, die sich keinem Block im Kalten Krieg anschlossen. Ihre Bewegung wurde 1961 gegründet."},
+{"term":"Afrikanisches Jahr","definition":"1960, als die meisten afrikanischen Staaten unabhängig wurden."}],
+"facts":[
+{"statement":"Indien wurde 1947 unabhängig.","isTrue":true,"explain":"Die Bewegung um Gandhi und den Indischen Nationalkongress führte 1947 zur Unabhängigkeit."},
+{"statement":"An der Bandung-Konferenz nahmen 29 Staaten teil.","isTrue":true,"explain":"Vertreten waren 29 Staaten aus Asien und Afrika."},
+{"statement":"Die Kolonialgrenzen in Afrika folgten genau den ethnischen Siedlungsräumen.","isTrue":false,"explain":"Im Gegenteil: Sie nahmen keine Rücksicht darauf und lösten Konflikte aus."},
+{"statement":"Alfred Sauvy prägte 1952 den Begriff „Dritte Welt“.","isTrue":true,"explain":"Er verwendete „Tiers Monde“ erstmals am 14. August 1952."},
+{"statement":"Die USA und die Sowjetunion waren Gastgeber der Bandung-Konferenz.","isTrue":false,"explain":"Gastgeber waren Indonesien, Pakistan, Indien, Birma und Ceylon."},
+{"statement":"Algerien wurde 1962 von Frankreich unabhängig.","isTrue":true,"explain":"Algerien folgte 1962, nach dem Afrikanischen Jahr 1960."},
+{"statement":"Nach der Unabhängigkeit endeten alle Bindungen an die alten Kolonialmächte.","isTrue":false,"explain":"Politische, kulturelle und wirtschaftliche Bindungen blieben vielfach bestehen."},
+{"statement":"Die Bewegung der Blockfreien Staaten entstand bereits 1945.","isTrue":false,"explain":"Sie wurde 1961 gegründet, sechs Jahre nach Bandung."}],
+"quiz":[
+{"question":"Wo fand die Konferenz von 1955 statt?","options":["Kairo","Delhi","Bandung, Indonesien","Algier"],"answer":2,"explain":"Die Konferenz tagte vom 18. bis 24. April 1955 in Bandung, Indonesien."},
+{"question":"Wer eröffnete die Bandung-Konferenz?","options":["Sukarno","Gandhi","Nkrumah","Mao Zedong"],"answer":0,"explain":"Der indonesische Präsident Sukarno eröffnete die Konferenz."},
+{"question":"Woran knüpfte der Begriff „Dritte Welt“ an?","options":["An die Dritte Republik","An den Dritten Stand von Sieyès","An den Dritten Weltkrieg","An das Dritte Reich"],"answer":1,"explain":"Sauvy bezog sich auf den Dritten Stand der Französischen Revolution."},
+{"question":"Welches Problem prägte viele neue Staaten politisch?","options":["Zu viele Parteien bis heute","Abschaffung des Militärs","Einparteienherrschaft und starke Rolle des Militärs","Rückkehr zur Monarchie überall"],"answer":2,"explain":"Mehrparteiensysteme wurden oft zu Einparteienherrschaften, das Militär wurde zum Machtfaktor."},
+{"question":"Welches Thema stand NICHT auf der Bandung-Agenda?","options":["Wirtschaftliche Zusammenarbeit","Menschenrechte und Selbstbestimmung","Weltfrieden","Gründung einer Militärallianz mit der NATO"],"answer":3,"explain":"Die Teilnehmer lehnten Bündnisse ab, die Sonderinteressen der Grossmächte dienten."},
+{"question":"Welcher Begriff hat „Dritte Welt“ im Alltag weitgehend ersetzt?","options":["Kolonien","Entwicklungsländer","Industriestaaten","Zweite Welt"],"answer":1,"explain":"„Entwicklungsländer“ ist heute der übliche Begriff, daneben „Globaler Süden“."}],
+"cloze":[
+{"sentence":"1960 gilt als das ___ Jahr.","answer":"Afrikanische","hint":"Kontinent"},
+{"sentence":"Die Bandung-Konferenz fand im Jahr ___ statt.","answer":"1955","hint":"Zehn Jahre nach Kriegsende"},
+{"sentence":"Der Begriff „Dritte Welt“ stammt von Alfred ___.","answer":"Sauvy","hint":"Französischer Demograf"},
+{"sentence":"Indien wurde im Jahr ___ unabhängig.","answer":"1947","hint":"Kurz nach dem Zweiten Weltkrieg"},
+{"sentence":"Die Erste Welt war der Westen, die Zweite Welt der ___.","answer":"Ostblock","hint":"Sowjetunion und Verbündete"}],
+"sequences":[{"prompt":"Ordne chronologisch.","items":["Sauvy prägt den Begriff „Dritte Welt“ (1952)","Bandung-Konferenz (1955)","Afrikanisches Jahr (1960)","Gründung der Bewegung der Blockfreien Staaten (1961)"]}],
+"exam":[
+{"question":"Ein Staat ist seit 1960 unabhängig, exportiert aber vor allem in die frühere Kolonialmacht und nutzt deren Sprache in der Verwaltung. Wie lässt sich das einordnen?","options":["Als Beweis für vollständige Selbstbestimmung","Als fortbestehende Abhängigkeit trotz politischer Unabhängigkeit","Als Beitritt zum Ostblock","Als Folge der Bandung-Konferenz"],"answer":1,"explain":"Viele Ex-Kolonien blieben politisch, kulturell und wirtschaftlich an die alte Kolonialmacht gebunden."},
+{"question":"Warum passen die Forderungen von Bandung besonders gut zu den Erfahrungen der Kolonialzeit?","options":["Weil die Teilnehmer Kolonien behalten wollten","Weil sie Rassentrennung förderten","Weil Souveränität und Nichteinmischung genau das waren, was ihnen unter Kolonialherrschaft fehlte","Weil sie den Grossmächten mehr Macht geben wollten"],"answer":2,"explain":"Wer fremdbestimmt war, fordert Achtung der Souveränität, territorialen Integrität und Nichteinmischung."},
+{"question":"Ein Bürgerkrieg zwischen zwei Volksgruppen bricht in einem jungen afrikanischen Staat aus. Welche koloniale Ursache ist am plausibelsten?","options":["Grenzen ohne Rücksicht auf ethnische Siedlungsräume","Zu frühe Industrialisierung","Die Gründung der Gruppe der 77","Der Unabhängigkeitskrieg der USA"],"answer":0,"explain":"Willkürliche Grenzen fassten Gruppen zusammen oder trennten sie. Das löste oft Konflikte aus."},
+{"question":"Weshalb verlor der Begriff „Dritte Welt“ nach 1990 seine politische Grundlage?","options":["Weil alle Länder reich wurden","Weil die UNO ihn verbot","Weil Bandung wiederholt wurde","Weil der Ost-West-Konflikt endete und damit die Erste und Zweite Welt als Gegenpole"],"answer":3,"explain":"Der Begriff setzte zwei Blöcke voraus. Mit dem Ende des Ost-West-Konflikts fiel diese Grundlage weg."},
+{"question":"Welche Aussage beschreibt die Bedeutung Bandungs am treffendsten?","options":["Erste interkontinentale Versammlung asiatischer und afrikanischer Staaten gegen Kolonialismus","Gründung der NATO","Friedensvertrag nach dem Zweiten Weltkrieg","Treffen der Kolonialmächte zur Aufteilung Afrikas"],"answer":0,"explain":"Bandung war die erste interkontinentale Versammlung dieser Staaten und eine Plattform gegen Kolonialismus."},
+{"question":"Welche Ursache trieb laut Forschung Unabhängigkeitsbewegungen besonders an?","options":["Lokale Eliten mit vollen Aufstiegschancen","Lokale Eliten, die in der Kolonialverwaltung nur untere Posten erhielten","Die Weltbank","Mao Zedongs Theorie der drei Welten"],"answer":1,"explain":"Einheimische Eliten ohne Aufstiegschancen in der Kolonialverwaltung wurden zu Trägern der Bewegungen."}]
+}]}]}

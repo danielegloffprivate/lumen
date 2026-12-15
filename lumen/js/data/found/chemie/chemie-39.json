@@ -1,0 +1,276 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Glucose, Stärke und Cellulose",
+    "emoji": "🌾",
+    "summary": "Ein Baustein, zwei Polymere: Glucose als Ring mit α- und β-Form, Stärke aus α-Glucose (Amylose und Amylopektin) und Cellulose aus β-Glucose – und warum dieser kleine Unterschied über Kartoffel oder Holz entscheidet.",
+    "sources": [
+      { "kind": "url", "name": "Glucose – Wikipedia", "url": "https://de.wikipedia.org/wiki/Glucose" },
+      { "kind": "url", "name": "Polysaccharide • Lebensmittel, Beispiele · Studyflix", "url": "https://studyflix.de/chemie/polysaccharide-2395" },
+      { "kind": "url", "name": "Cellulose – Wikipedia", "url": "https://de.wikipedia.org/wiki/Cellulose" }
+    ]
+  },
+  "groups": [ {
+    "title": "Glucose und ihre Polymere",
+    "blocks": [
+      {
+        "title": "Glucose: von der Kette zum Ring",
+        "emoji": "💍",
+        "lernziele": ["chemie-39"],
+        "sources": [ { "source": 1, "location": "Struktur, Halbacetal, Anomere, Mutarotation" } ],
+        "overview": [
+          "Glucose hat die Summenformel **C6H12O6**. In der offenen Kette trägt sie eine Aldehydgruppe. Darum ist sie eine **Aldohexose**: Aldehyd plus sechs C-Atome.",
+          "In Wasser liegt Glucose fast nur als **Ring** vor. Der Ring hat sechs Glieder: fünf C-Atome und ein O-Atom. Diese Ringform heisst **Pyranose**. Nur etwa 0,25 % bleiben offenkettig.",
+          "Beim Ringschluss entsteht ein **Halbacetal**. Das C-Atom 1 wird dabei zu einem neuen Stereozentrum. Seine OH-Gruppe kann nach unten oder nach oben zeigen. So entstehen zwei Formen: **α-Glucose** und **β-Glucose**.",
+          "In der Haworth-Projektion gilt: OH an C1 unten = α, OH an C1 oben = β. Merkhilfe: **„HochBett“** – hoch heisst Beta. Anders gesagt: Bei α steht das OH an C1 auf der Gegenseite der CH2OH-Gruppe, bei β auf derselben Seite.",
+          "Die beiden Formen wandeln sich in Wasser über die offene Kette ineinander um. Im Gleichgewicht sind es etwa 36 % α und 63,9 % β. Diese Umwandlung heisst **Mutarotation**."
+        ],
+        "intro": {
+          "hook": "Kartoffel und Baumwolle bestehen aus demselben Zucker. Der Unterschied steckt in einer einzigen OH-Gruppe.",
+          "why": "Wer α- und β-Glucose sicher unterscheidet, versteht sofort, warum Stärke essbar ist und Cellulose nicht.",
+          "goals": [
+            "Du kannst die Kettenform und die Ringform der Glucose beschreiben.",
+            "Du kannst α- und β-Glucose in der Haworth-Projektion unterscheiden.",
+            "Du kannst erklären, was beim Ringschluss passiert (Halbacetal, neues Stereozentrum an C1)."
+          ]
+        },
+        "keyPoints": [
+          "Glucose: C6H12O6, eine Aldohexose (Aldehydgruppe, 6 C-Atome).",
+          "In Wasser: rund 99,75 % Ringform (Pyranose), nur etwa 0,25 % offene Kette.",
+          "Pyranose-Ring: sechs Glieder, davon fünf C und ein O.",
+          "Ringschluss = Halbacetalbildung; C1 wird neues Stereozentrum.",
+          "α: OH an C1 unten (Gegenseite zu CH2OH). β: OH an C1 oben (gleiche Seite wie CH2OH).",
+          "Gleichgewicht in Wasser: etwa 36 % α, 63,9 % β (Mutarotation über die offene Kette)."
+        ],
+        "examples": [
+          { "concept": "Aldohexose", "example": "„Aldo“ steht für die Aldehydgruppe der offenen Kette, „hexose“ für die sechs C-Atome von C6H12O6." },
+          { "concept": "Pyranose", "example": "Denk an einen Sechseck-Ring, in dem eine Ecke kein C, sondern ein O ist: fünf C plus ein O." },
+          { "concept": "α oder β", "example": "Zeichnung: OH an C1 zeigt nach oben → „HochBett“ → β-Glucose. Zeigt es nach unten → α-Glucose." },
+          { "concept": "Gleichgewicht", "example": "Von 1000 Glucose-Molekülen in Wasser sind im Mittel etwa 360 α-Ringe, etwa 639 β-Ringe und nur wenige offene Ketten." },
+          { "concept": "Mutarotation", "example": "Reine α-Glucose dreht polarisiertes Licht um +112,2°, reine β-Glucose um +17,5°. In Wasser pendelt sich der Wert bei etwa +52,7° ein." }
+        ],
+        "story": {
+          "title": "Die Zucker-Detektivin",
+          "setting": "Du bist Praktikantin in einem Lebensmittellabor. Heute sollst du Glucose genau verstehen, bevor du Stärke und Cellulose untersuchst.",
+          "ending": "Du kannst jetzt jede Glucose-Zeichnung lesen. Morgen geht es an die Polymere.",
+          "scenes": [
+            {
+              "heading": "Die Formel auf dem Etikett",
+              "narration": ["Auf der Dose steht C6H12O6. Die Laborleiterin fragt: Welche funktionelle Gruppe hat die offene Kette? Du erinnerst dich: Glucose ist eine Aldohexose."],
+              "challenge": { "prompt": "Welche Gruppe macht Glucose zur Aldo-hexose?", "options": ["Eine Ketogruppe", "Eine Aldehydgruppe", "Eine Carboxygruppe"], "answer": 1, "explain": "„Aldo“ steht für die Aldehydgruppe der offenen Kettenform.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Was schwimmt im Becherglas?",
+              "narration": ["Du löst Glucose in Wasser. Fast alle Moleküle schliessen sich zu einem Ring. Nur etwa 0,25 % bleiben offene Ketten."],
+              "challenge": { "prompt": "Wie ist der Pyranose-Ring der Glucose aufgebaut?", "options": ["Sechs C-Atome", "Fünf C-Atome und ein O-Atom", "Vier C-Atome und ein O-Atom"], "answer": 1, "explain": "Der Pyranose-Ring hat sechs Glieder: fünf C und ein O.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Ein neues Stereozentrum",
+              "narration": ["Beim Ringschluss bildet sich ein Halbacetal. Dabei wird C1 zu einem neuen Stereozentrum. Seine OH-Gruppe kann zwei Richtungen haben."],
+              "challenge": { "prompt": "Welches C-Atom wird beim Ringschluss zum neuen Stereozentrum?", "options": ["C6", "C1", "C4"], "answer": 1, "explain": "C1 (das frühere Aldehyd-C) wird zum neuen Stereozentrum – daraus entstehen α- und β-Form.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Skizze an der Tafel",
+              "narration": ["An der Tafel steht ein Haworth-Ring. Die OH-Gruppe an C1 zeigt nach oben, auf dieselbe Seite wie die CH2OH-Gruppe. Du denkst an „HochBett“."],
+              "challenge": { "prompt": "Welche Form ist gezeichnet?", "options": ["α-Glucose", "β-Glucose", "Offene Kette"], "answer": 1, "explain": "OH an C1 oben (gleiche Seite wie CH2OH) = β-Glucose.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Das Polarimeter",
+              "narration": ["Du misst frisch gelöste reine α-Glucose: +112,2°. Nach einiger Zeit liegt der Wert bei etwa +52,7°. Die Formen wandeln sich über die offene Kette ineinander um, bis etwa 36 % α und 63,9 % β vorliegen."],
+              "challenge": { "prompt": "Wie heisst diese Umwandlung?", "options": ["Hydrolyse", "Kondensation", "Mutarotation"], "answer": 2, "explain": "Die Änderung des Drehwerts durch α/β-Umwandlung heisst Mutarotation.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Glucose", "definition": "Einfachzucker mit der Summenformel C6H12O6; Baustein von Stärke, Glykogen und Cellulose." },
+          { "term": "Aldohexose", "definition": "Zucker mit Aldehydgruppe (in der offenen Kette) und sechs C-Atomen." },
+          { "term": "Pyranose", "definition": "Sechsgliedrige Ringform eines Zuckers aus fünf C-Atomen und einem O-Atom." },
+          { "term": "Halbacetal", "definition": "Struktur, die beim Ringschluss der Glucose entsteht; dabei wird C1 zum neuen Stereozentrum." },
+          { "term": "Anomere", "definition": "Die beiden Ringformen α und β, die sich nur in der Stellung der OH-Gruppe an C1 unterscheiden." },
+          { "term": "α-Glucose", "definition": "OH an C1 zeigt in der Haworth-Projektion nach unten, also auf die Gegenseite der CH2OH-Gruppe." },
+          { "term": "β-Glucose", "definition": "OH an C1 zeigt in der Haworth-Projektion nach oben, also auf dieselbe Seite wie die CH2OH-Gruppe." },
+          { "term": "Mutarotation", "definition": "Änderung des optischen Drehwerts, weil sich α- und β-Glucose in Lösung über die offene Kette ineinander umwandeln." }
+        ],
+        "facts": [
+          { "statement": "Glucose hat die Summenformel C6H12O6.", "isTrue": true, "explain": "Das ist die Summenformel der Glucose." },
+          { "statement": "In Wasser liegt Glucose überwiegend als offene Kette vor.", "isTrue": false, "explain": "Nur etwa 0,25 % sind offenkettig, rund 99,75 % liegen als Pyranose-Ring vor." },
+          { "statement": "Der Pyranose-Ring enthält fünf C-Atome und ein O-Atom.", "isTrue": true, "explain": "Sechs Ringglieder: fünf C, ein O." },
+          { "statement": "Bei α-Glucose zeigt die OH-Gruppe an C1 in der Haworth-Projektion nach oben.", "isTrue": false, "explain": "Oben ist β („HochBett“), unten ist α." },
+          { "statement": "Beim Ringschluss entsteht ein Halbacetal.", "isTrue": true, "explain": "Die Ringbildung ist eine Halbacetalbildung." },
+          { "statement": "α- und β-Glucose können sich in Wasser nicht ineinander umwandeln.", "isTrue": false, "explain": "Sie wandeln sich über die offene Kette ineinander um (Mutarotation)." },
+          { "statement": "Im Gleichgewicht liegt in Wasser mehr β- als α-Glucose vor.", "isTrue": true, "explain": "Etwa 63,9 % β gegenüber etwa 36 % α." },
+          { "statement": "Bei β-Glucose steht das OH an C1 auf derselben Seite wie die CH2OH-Gruppe.", "isTrue": true, "explain": "Gleiche Seite = β, Gegenseite = α." },
+          { "statement": "Glucose ist eine Ketohexose.", "isTrue": false, "explain": "Glucose hat eine Aldehydgruppe, sie ist eine Aldohexose." },
+          { "statement": "Beim Ringschluss wird C6 zum neuen Stereozentrum.", "isTrue": false, "explain": "Das neue Stereozentrum ist C1." }
+        ],
+        "quiz": [
+          { "question": "Wie viel Prozent der Glucose liegen in Wasser etwa als offene Kette vor?", "options": ["0,25 %", "36 %", "50 %", "99,75 %"], "answer": 0, "explain": "Nur etwa 0,25 %; der Rest liegt als Pyranose-Ring vor." },
+          { "question": "Woran erkennst du β-Glucose in der Haworth-Projektion?", "options": ["CH2OH zeigt nach unten", "OH an C1 zeigt nach unten", "OH an C1 zeigt nach oben", "Der Ring hat fünf Glieder"], "answer": 2, "explain": "„HochBett“: OH an C1 oben = β." },
+          { "question": "Welche Aussage zur Pyranose stimmt?", "options": ["Sechsring aus sechs C-Atomen", "Sechsring aus fünf C und einem O", "Fünfring aus vier C und einem O", "Offene Kette mit Aldehydgruppe"], "answer": 1, "explain": "Pyranose = Sechsring mit fünf C und einem O." },
+          { "question": "Was entsteht chemisch beim Ringschluss der Glucose?", "options": ["Ein Ester", "Ein Halbacetal", "Eine Peptidbindung", "Ein Keton"], "answer": 1, "explain": "Die Ringbildung ist eine Halbacetalbildung." },
+          { "question": "Wie sind α- und β-Glucose im Gleichgewicht in Wasser etwa verteilt?", "options": ["50 % / 50 %", "63,9 % α / 36 % β", "36 % α / 63,9 % β", "11 % α / 89 % β"], "answer": 2, "explain": "Etwa 36 % α und 63,9 % β." },
+          { "question": "Worin unterscheiden sich α- und β-Glucose?", "options": ["In der Summenformel", "In der Stellung der OH-Gruppe an C1", "In der Anzahl C-Atome", "In der Ringgrösse"], "answer": 1, "explain": "Nur die OH-Gruppe am anomeren C1 steht anders." },
+          { "question": "Welchen Drehwert erreicht eine Glucoselösung im Gleichgewicht etwa?", "options": ["+112,2°", "+17,5°", "+52,7°", "0°"], "answer": 2, "explain": "Reines α: +112,2°, reines β: +17,5°, Gleichgewicht: etwa +52,7°." }
+        ],
+        "cloze": [
+          { "sentence": "Die Summenformel der Glucose lautet ___.", "answer": "C6H12O6", "hint": "6 C, 12 H, 6 O" },
+          { "sentence": "Die sechsgliedrige Ringform der Glucose heisst ___.", "answer": "Pyranose", "hint": "Fünf C und ein O" },
+          { "sentence": "Beim Ringschluss entsteht ein ___.", "answer": "Halbacetal", "hint": "Halb-…" },
+          { "sentence": "Zeigt das OH an C1 nach oben, liegt ___-Glucose vor.", "answer": "β", "hint": "„HochBett“" },
+          { "sentence": "Die Umwandlung von α- in β-Glucose in Lösung heisst ___.", "answer": "Mutarotation", "hint": "Der Drehwert ändert sich" },
+          { "sentence": "Weil die offene Kette eine Aldehydgruppe hat, ist Glucose eine ___.", "answer": "Aldohexose", "hint": "Aldo + 6 C" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne den Weg von α- zu β-Glucose in Wasser.", "items": ["α-Glucose (Ring, OH an C1 unten)", "Ring öffnet sich", "Offene Kette mit Aldehydgruppe", "Ring schliesst sich wieder (Halbacetal)", "β-Glucose (Ring, OH an C1 oben)"] }
+        ],
+        "exam": [
+          { "question": "Ein Ring zeigt an C1 eine OH-Gruppe auf der Gegenseite der CH2OH-Gruppe. Welche Form ist das?", "options": ["β-Glucose", "α-Glucose", "Offene Glucose", "Furanose"], "answer": 1, "explain": "Gegenseite zur CH2OH-Gruppe = α." },
+          { "question": "Warum gibt es überhaupt eine α- und eine β-Form?", "options": ["Weil Glucose zwei Aldehydgruppen hat", "Weil beim Ringschluss C1 zum neuen Stereozentrum wird", "Weil der Ring entweder fünf oder sechs Glieder hat", "Weil CH2OH oben oder unten stehen kann"], "answer": 1, "explain": "Das neue Stereozentrum an C1 erlaubt zwei Stellungen der OH-Gruppe." },
+          { "question": "Welche Aussage zur Glucose in Wasser ist richtig?", "options": ["Sie ist zu 99,75 % offenkettig", "α- und β-Form liegen getrennt und stabil vor", "Beide Ringformen stehen über die offene Kette im Gleichgewicht", "Es liegt nur α-Glucose vor"], "answer": 2, "explain": "α und β wandeln sich über die offene Kette ineinander um." },
+          { "question": "Frisch gelöste reine β-Glucose hat einen Drehwert von +17,5°. Was passiert mit der Zeit?", "options": ["Er bleibt bei +17,5°", "Er sinkt auf 0°", "Er steigt auf etwa +52,7°", "Er steigt auf +112,2°"], "answer": 2, "explain": "Durch Mutarotation stellt sich der Gleichgewichtswert von etwa +52,7° ein." },
+          { "question": "Welche Ringglieder hat die Pyranose-Form der Glucose?", "options": ["6 C", "5 C + 1 O", "4 C + 1 O", "5 C + 1 N"], "answer": 1, "explain": "Fünf C-Atome und ein O-Atom." },
+          { "question": "Welche Merkhilfe passt zur Haworth-Projektion?", "options": ["„HochBett“: OH an C1 oben = β", "„HochAlpha“: OH an C1 oben = α", "CH2OH oben = α", "CH2OH unten = β"], "answer": 0, "explain": "„HochBett“: hoch = Beta." },
+          { "question": "Welche Form überwiegt im Gleichgewicht in Wasser?", "options": ["α-Pyranose", "β-Pyranose", "Offene Kette", "Furanose"], "answer": 1, "explain": "β-Pyranose mit etwa 63,9 %." },
+          { "question": "Welche funktionelle Gruppe der offenen Kette ist am Ringschluss beteiligt und macht C1 zum Stereozentrum?", "options": ["Die Aldehydgruppe an C1", "Die CH2OH-Gruppe an C6", "Eine Carboxygruppe", "Eine Aminogruppe"], "answer": 0, "explain": "Das Aldehyd-C1 wird beim Halbacetal-Ringschluss zum neuen Stereozentrum." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Stärke und Cellulose: α gegen β",
+        "emoji": "🥔",
+        "lernziele": ["chemie-39"],
+        "sources": [
+          { "source": 2, "location": "Stärke, Glykogen, Cellulose, Verdaulichkeit" },
+          { "source": 3, "location": "Aufbau, Eigenschaften, Verdauung, Vergleich mit Stärke" },
+          { "source": 1, "location": "Glucose als Baustein von Polysacchariden" }
+        ],
+        "overview": [
+          "Stärke und Cellulose sind **Polysaccharide**: lange Ketten aus vielen Glucose-Einheiten. Die Einheiten sind über **glycosidische Bindungen** verknüpft. Bei jeder Verknüpfung wird Wasser abgespalten (Kondensation).",
+          "**Stärke** ist der Energiespeicher der Pflanzen. Sie besteht aus etwa 20 % **Amylose** und etwa 80 % **Amylopektin**. Amylose ist unverzweigt und durch **α-1,4**-Bindungen verknüpft. Sie bildet eine Helix (Schraube).",
+          "**Amylopektin** ist verzweigt. Es hat α-1,4-Bindungen in der Kette und **α-1,6**-Bindungen an den Verzweigungen. Das tierische Speicher-Polysaccharid Glykogen ist ähnlich gebaut, aber noch stärker verzweigt.",
+          "**Cellulose** besteht aus β-Glucose. Die Einheiten sind durch **β-1,4**-Bindungen zu langen, unverzweigten Ketten verknüpft, oft mehrere tausend Einheiten lang. Die Ketten liegen parallel und sind durch **Wasserstoffbrücken** verbunden. Sie bilden Mikrofibrillen – reissfeste Fasern.",
+          "Darum unterscheiden sich die Aufgaben: Stärke ist Speicher, Cellulose ist **Stützmaterial** der pflanzlichen Zellwand (etwa die Hälfte ihrer Masse). Menschen spalten α-Bindungen mit Amylasen. **Cellulasen** für β-1,4-Bindungen fehlen uns, darum ist Cellulose für uns ein Ballaststoff."
+        ],
+        "intro": {
+          "hook": "Ein Brötchen gibt dir Energie, ein Blatt Papier nicht – obwohl beide fast nur aus Glucose bestehen.",
+          "why": "Der Vergleich Stärke–Cellulose ist ein Klassiker: Er zeigt, wie die Struktur die Eigenschaften bestimmt.",
+          "goals": [
+            "Du kannst Amylose, Amylopektin und Cellulose mit Baustein und Bindungstyp beschreiben.",
+            "Du kannst erklären, warum Stärke eine Helix bildet und Cellulose parallele Fasern.",
+            "Du kannst begründen, warum Menschen Stärke verdauen, Cellulose aber nicht."
+          ]
+        },
+        "keyPoints": [
+          "Polysaccharide = viele Glucose-Einheiten, verknüpft über glycosidische Bindungen (Kondensation, Wasser wird abgespalten).",
+          "Amylose (ca. 20 % der Stärke): unverzweigt, α-1,4, Helix.",
+          "Amylopektin (ca. 80 % der Stärke): verzweigt, α-1,4 plus α-1,6 an den Verzweigungen.",
+          "Glykogen: Speicher bei Mensch und Tier, wie Amylopektin gebaut, aber stärker verzweigt.",
+          "Cellulose: β-Glucose, β-1,4, unverzweigt, parallele Ketten mit Wasserstoffbrücken → Mikrofibrillen.",
+          "Menschen haben Amylasen (spalten α-Bindungen), aber keine Cellulasen (β-1,4) → Cellulose ist Ballaststoff."
+        ],
+        "examples": [
+          { "concept": "Amylose als Helix", "example": "Stell dir eine Wendeltreppe aus Glucose-Stufen vor. In diese Schraube kann sich Iod einlagern – daher die Blaufärbung beim Iodtest auf Stärke." },
+          { "concept": "Amylopektin als Baum", "example": "Eine Hauptkette mit α-1,4-Bindungen, und alle paar Stellen zweigt über eine α-1,6-Bindung ein Ast ab." },
+          { "concept": "Cellulose als Seil", "example": "Viele gerade Ketten liegen nebeneinander wie Fäden in einem Seil. Wasserstoffbrücken halten sie zusammen. So entstehen reissfeste Fasern, etwa in Baumwolle oder Holz." },
+          { "concept": "Verdauung", "example": "Kartoffelstärke wird im Körper per Hydrolyse in Glucose zerlegt. Salatblätter liefern dagegen Cellulose, die weitgehend unverdaut als Ballaststoff durch den Darm geht." },
+          { "concept": "Löslichkeit", "example": "Cellulose ist in Wasser praktisch unlöslich – darum zerfällt ein Baumwoll-T-Shirt in der Waschmaschine nicht." }
+        ],
+        "story": {
+          "title": "Kartoffel gegen Baumwolle",
+          "setting": "Im Lebensmittellabor liegen zwei Proben: Kartoffelstärke und ein Baumwollfaden. Du sollst ihren Aufbau erklären.",
+          "ending": "Dein Bericht ist klar: gleicher Baustein, andere Bindung – völlig andere Eigenschaften.",
+          "scenes": [
+            {
+              "heading": "Der gemeinsame Baustein",
+              "narration": ["Beide Proben werden mit starker Säure und Wasser zerlegt. Am Ende findest du in beiden Fällen dasselbe Monomer. Die Glucose-Einheiten waren über glycosidische Bindungen verknüpft, die unter Wasserabspaltung entstanden sind."],
+              "challenge": { "prompt": "Wie entsteht eine glycosidische Bindung?", "options": ["Durch Kondensation, Wasser wird abgespalten", "Durch Addition von Wasser", "Durch Oxidation der Glucose"], "answer": 0, "explain": "Die Glucose-Einheiten werden unter Wasserabspaltung (Kondensation) verknüpft; die Spaltung mit Wasser ist die Hydrolyse.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Zwei Sorten Stärke",
+              "narration": ["Die Kartoffelstärke trennst du in zwei Anteile. Etwa 20 % sind unverzweigte Ketten mit α-1,4-Bindungen. Etwa 80 % sind verzweigt, mit zusätzlichen α-1,6-Bindungen."],
+              "challenge": { "prompt": "Wie heisst der verzweigte Hauptanteil der Stärke?", "options": ["Amylose", "Amylopektin", "Cellulose"], "answer": 1, "explain": "Amylopektin (ca. 80 %) ist verzweigt; Amylose (ca. 20 %) ist unverzweigt.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die blaue Schraube",
+              "narration": ["Du tropfst Iodlösung auf die Stärke. Die Amylose-Ketten sind zu einer Helix gewunden. Iod lagert sich direkt in diese Schraube ein."],
+              "challenge": { "prompt": "Warum kann Iod direkt an Amylose binden?", "options": ["Weil Amylose eine Helix bildet", "Weil Amylose β-1,4-Bindungen hat", "Weil Amylose stark verzweigt ist"], "answer": 0, "explain": "Die α-1,4-verknüpfte Amylose bildet eine Helix, in die sich Iod einlagert.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der Baumwollfaden",
+              "narration": ["Unter dem Mikroskop siehst du feine Fasern. Ihre Ketten bestehen aus β-Glucose, verknüpft über β-1,4-Bindungen, unverzweigt und oft mehrere tausend Einheiten lang. Parallele Ketten sind über Wasserstoffbrücken zu Mikrofibrillen verbunden."],
+              "challenge": { "prompt": "Was hält die parallelen Cellulose-Ketten zusammen?", "options": ["α-1,6-Bindungen", "Wasserstoffbrücken", "Iod-Einlagerungen"], "answer": 1, "explain": "Wasserstoffbrücken verbinden die parallelen Ketten zu Mikrofibrillen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Frage der Kantine",
+              "narration": ["Der Kantinenchef fragt: Warum macht Salat kaum satt, Kartoffeln aber schon? Menschen besitzen Amylasen für α-Bindungen. Enzyme für β-1,4-Bindungen, die Cellulasen, fehlen."],
+              "challenge": { "prompt": "Warum ist Cellulose für Menschen ein Ballaststoff?", "options": ["Sie enthält keine Glucose", "Uns fehlen Cellulasen, die β-1,4-Bindungen spalten", "Sie ist zu stark verzweigt"], "answer": 1, "explain": "Ohne Cellulasen können wir die β-1,4-Bindungen nicht spalten.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Speicher oder Stütze?",
+              "narration": ["Zum Schluss ordnest du die Funktionen. Stärke speichert in Pflanzen Energie, Glykogen tut das bei Mensch und Tier. Cellulose ist der Hauptbestandteil der pflanzlichen Zellwand, etwa die Hälfte ihrer Masse."],
+              "challenge": { "prompt": "Welches Polysaccharid dient Pflanzen als Stützmaterial?", "options": ["Glykogen", "Stärke", "Cellulose"], "answer": 2, "explain": "Cellulose bildet das stützende Gerüst der pflanzlichen Zellwand.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Polysaccharid", "definition": "Vielfachzucker aus vielen Monosaccharid-Einheiten, z. B. Stärke, Glykogen, Cellulose." },
+          { "term": "Glycosidische Bindung", "definition": "Bindung zwischen zwei Zucker-Einheiten; entsteht durch Kondensation (Wasserabspaltung)." },
+          { "term": "Amylose", "definition": "Unverzweigter Stärkeanteil (ca. 20 %) aus α-1,4-verknüpfter Glucose; bildet eine Helix." },
+          { "term": "Amylopektin", "definition": "Verzweigter Stärkeanteil (ca. 80 %) mit α-1,4-Bindungen und α-1,6-Bindungen an den Verzweigungen." },
+          { "term": "Glykogen", "definition": "Speicher-Polysaccharid bei Mensch und Tier; wie Amylopektin gebaut, aber stärker verzweigt." },
+          { "term": "Cellulose", "definition": "Unverzweigtes Polysaccharid aus β-1,4-verknüpfter β-Glucose; Hauptbestandteil pflanzlicher Zellwände." },
+          { "term": "Cellobiose", "definition": "Aus zwei Glucose-Einheiten bestehender Grundbaustein, der sich in der Cellulose wiederholt." },
+          { "term": "Mikrofibrille", "definition": "Bündel paralleler Cellulose-Ketten, durch Wasserstoffbrücken zu festen Fasern verbunden." },
+          { "term": "Cellulase", "definition": "Enzym, das β-1,4-Bindungen spaltet; dem Menschen fehlt es." },
+          { "term": "Amylase", "definition": "Enzym des Menschen, das die α-Bindungen der Stärke spaltet." }
+        ],
+        "facts": [
+          { "statement": "Stärke und Cellulose bestehen beide aus Glucose-Einheiten.", "isTrue": true, "explain": "Der Baustein ist bei beiden Glucose; verschieden ist die Verknüpfung." },
+          { "statement": "Amylose ist stark verzweigt.", "isTrue": false, "explain": "Amylose ist unverzweigt; verzweigt ist Amylopektin." },
+          { "statement": "Amylopektin enthält α-1,6-Bindungen an den Verzweigungsstellen.", "isTrue": true, "explain": "Kette: α-1,4; Verzweigungen: α-1,6." },
+          { "statement": "Cellulose ist durch α-1,4-Bindungen verknüpft.", "isTrue": false, "explain": "Cellulose hat β-1,4-Bindungen." },
+          { "statement": "Amylopektin macht etwa 80 % der Stärke aus.", "isTrue": true, "explain": "Etwa 80 % Amylopektin und 20 % Amylose." },
+          { "statement": "Cellulose-Ketten sind verzweigt wie Glykogen.", "isTrue": false, "explain": "Cellulose-Ketten sind unverzweigt." },
+          { "statement": "Parallele Cellulose-Ketten werden durch Wasserstoffbrücken zusammengehalten.", "isTrue": true, "explain": "So entstehen Mikrofibrillen." },
+          { "statement": "Menschen können Cellulose mit Amylasen vollständig verdauen.", "isTrue": false, "explain": "Amylasen spalten nur α-Bindungen; Cellulasen für β-1,4 fehlen uns." },
+          { "statement": "Glykogen ist stärker verzweigt als Stärke.", "isTrue": true, "explain": "Glykogen ist noch stärker verzweigt als Amylopektin bzw. Stärke." },
+          { "statement": "Cellulose ist gut wasserlöslich.", "isTrue": false, "explain": "Cellulose ist in Wasser praktisch unlöslich." },
+          { "statement": "Amylose bildet eine Helix, in die sich Iod einlagern kann.", "isTrue": true, "explain": "Darum färbt sich Stärke mit Iod direkt." }
+        ],
+        "quiz": [
+          { "question": "Welche Bindung verknüpft die Glucose-Einheiten der Amylose?", "options": ["β-1,4", "α-1,6", "α-1,4", "β-1,6"], "answer": 2, "explain": "Amylose: unverzweigt, α-1,4." },
+          { "question": "Welche Bindung findet man an den Verzweigungen des Amylopektins?", "options": ["α-1,6", "β-1,4", "α-1,4", "Wasserstoffbrücken"], "answer": 0, "explain": "Verzweigungen entstehen über α-1,6-Bindungen." },
+          { "question": "Aus welchem Glucose-Anomer ist Cellulose aufgebaut?", "options": ["α-Glucose", "β-Glucose", "Offenkettige Glucose", "Gemisch 50:50"], "answer": 1, "explain": "Cellulose besteht aus β-D-Glucose-Einheiten." },
+          { "question": "Welche Funktion hat Cellulose in Pflanzen?", "options": ["Energiespeicher", "Stützmaterial der Zellwand", "Enzym", "Transport von Wasser"], "answer": 1, "explain": "Cellulose ist Hauptbestandteil der Zellwand (etwa die Hälfte ihrer Masse)." },
+          { "question": "Warum ist Cellulose für Menschen unverdaulich?", "options": ["Sie ist zu kurz", "Uns fehlen Cellulasen für β-1,4-Bindungen", "Sie enthält Stickstoff", "Sie ist zu stark verzweigt"], "answer": 1, "explain": "Ohne Cellulasen können β-1,4-Bindungen nicht gespalten werden." },
+          { "question": "Wie ist Stärke etwa zusammengesetzt?", "options": ["80 % Amylose, 20 % Amylopektin", "20 % Amylose, 80 % Amylopektin", "50 % Cellulose, 50 % Amylose", "100 % Amylose"], "answer": 1, "explain": "Etwa 20 % Amylose und 80 % Amylopektin." },
+          { "question": "Was entsteht, wenn sich parallele Cellulose-Ketten zusammenlagern?", "options": ["Helices", "Mikrofibrillen", "Glykogen-Körner", "Halbacetale"], "answer": 1, "explain": "Parallele Ketten bilden über Wasserstoffbrücken Mikrofibrillen." }
+        ],
+        "cloze": [
+          { "sentence": "Amylose ist unverzweigt und durch ___-Bindungen verknüpft.", "answer": "α-1,4", "hint": "alpha, C1 zu C4" },
+          { "sentence": "Die Verzweigungen im Amylopektin entstehen durch ___-Bindungen.", "answer": "α-1,6", "hint": "alpha, C1 zu C6" },
+          { "sentence": "Cellulose besteht aus Glucose-Einheiten mit ___-Bindungen.", "answer": "β-1,4", "hint": "beta, C1 zu C4" },
+          { "sentence": "Parallele Cellulose-Ketten werden durch ___ zusammengehalten.", "answer": "Wasserstoffbrücken", "hint": "Schwächer als kovalente Bindungen" },
+          { "sentence": "Dem Menschen fehlen ___, um Cellulose zu spalten.", "answer": "Cellulasen", "hint": "Enzymname endet auf -ase" },
+          { "sentence": "Das Speicher-Polysaccharid bei Mensch und Tier heisst ___.", "answer": "Glykogen", "hint": "Noch stärker verzweigt als Stärke" },
+          { "sentence": "Glycosidische Bindungen entstehen durch ___, dabei wird Wasser abgespalten.", "answer": "Kondensation", "hint": "Gegenteil der Hydrolyse" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne den Aufbau der Cellulose vom Kleinen zum Grossen.", "items": ["β-Glucose", "β-1,4-verknüpfte Cellulose-Kette", "Parallele Ketten mit Wasserstoffbrücken (Mikrofibrille)", "Pflanzliche Zellwand"] }
+        ],
+        "exam": [
+          { "question": "Stärke und Cellulose haben denselben Baustein. Worin liegt der entscheidende strukturelle Unterschied?", "options": ["In der Kettenlänge allein", "In der Art der glycosidischen Bindung: α bei Stärke, β bei Cellulose", "Cellulose enthält Fructose", "Stärke enthält Stickstoff"], "answer": 1, "explain": "Stärke: α-Bindungen (α-1,4/α-1,6); Cellulose: β-1,4." },
+          { "question": "Ein Polysaccharid ist unverzweigt, α-1,4-verknüpft und färbt sich mit Iod. Was ist es?", "options": ["Cellulose", "Amylopektin", "Amylose", "Glykogen"], "answer": 2, "explain": "Unverzweigt + α-1,4 + Helix mit Iodeinlagerung = Amylose." },
+          { "question": "Welche Kombination beschreibt Amylopektin richtig?", "options": ["Unverzweigt, β-1,4", "Verzweigt, α-1,4 und α-1,6", "Unverzweigt, α-1,6", "Verzweigt, β-1,4 und β-1,6"], "answer": 1, "explain": "Amylopektin: Kette α-1,4, Verzweigungen α-1,6." },
+          { "question": "Warum eignet sich Cellulose als Gerüstsubstanz?", "options": ["Sie bildet Helices, die Enzyme leicht erreichen", "Unverzweigte parallele Ketten bilden über Wasserstoffbrücken feste Mikrofibrillen", "Sie ist gut wasserlöslich", "Sie ist stark verzweigt"], "answer": 1, "explain": "Parallele Ketten + Wasserstoffbrücken = reissfeste Fasern." },
+          { "question": "Warum eignet sich Stärke gut als Energiespeicher?", "options": ["Ihre α-Bindungen sind für Enzyme gut spaltbar, so wird Glucose freigesetzt", "Sie ist in Wasser völlig unspaltbar", "Sie besteht aus β-Glucose", "Sie bildet Mikrofibrillen"], "answer": 0, "explain": "Amylasen spalten α-Bindungen; Stärke wird per Hydrolyse zu Glucose abgebaut." },
+          { "question": "Wie unterscheidet sich Glykogen von Amylopektin?", "options": ["Glykogen hat β-Bindungen", "Glykogen ist unverzweigt", "Glykogen ist stärker verzweigt", "Glykogen enthält keine Glucose"], "answer": 2, "explain": "Gleiches Bauprinzip (α-1,4 und α-1,6), aber stärker verzweigt." },
+          { "question": "Welcher Vorgang zerlegt Stärke im Körper in Glucose?", "options": ["Kondensation", "Hydrolyse", "Mutarotation", "Halbacetalbildung"], "answer": 1, "explain": "Enzyme spalten die glycosidischen Bindungen unter Wasseraufnahme (Hydrolyse)." },
+          { "question": "Warum färbt sich Cellulose mit Iod nicht wie Stärke?", "options": ["Sie enthält keine Glucose", "Sie bildet keine Helix, sondern eine flache, flächige Anordnung", "Sie ist zu kurz", "Sie ist wasserlöslich"], "answer": 1, "explain": "Iod lagert sich in die Amylose-Helix ein; Cellulose bildet keine solche Schraube." },
+          { "question": "Welche Aussage über Cellulose ist falsch?", "options": ["Sie ist Hauptbestandteil pflanzlicher Zellwände", "Ihre Ketten sind unverzweigt", "Menschen spalten sie mit Amylasen zu Glucose", "Sie ist in Wasser praktisch unlöslich"], "answer": 2, "explain": "Amylasen spalten nur α-Bindungen; Cellulose hat β-1,4-Bindungen." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

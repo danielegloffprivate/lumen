@@ -1,0 +1,258 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Einen geographischen Raum beschreiben, Wechselwirkungen aufzeigen, Massstäbe einordnen",
+    "emoji": "🗺️",
+    "summary": "Wie du einen Raum abgrenzt, seine Geofaktoren und gesellschaftlichen Faktoren erfasst, ihre Wechselwirkungen erklärst und Phänomene auf der passenden Massstabsebene (lokal bis global) einordnest.",
+    "sources": [
+      { "kind": "url", "name": "Raumanalyse – Studyflix (Erdkunde)", "url": "https://studyflix.de/erdkunde/raumanalyse-6965" },
+      { "kind": "url", "name": "Geoökosystem – Wikipedia", "url": "https://de.wikipedia.org/wiki/Geoökosystem" },
+      { "kind": "url", "name": "Geographic levels – Wikipedia", "url": "https://en.wikipedia.org/wiki/Geographic_levels" }
+    ]
+  },
+  "groups": [ { "title": "Raum beschreiben und einordnen", "blocks": [
+    {
+      "title": "Einen Raum beschreiben und seine Wechselwirkungen aufzeigen",
+      "emoji": "🧩",
+      "lernziele": ["geographie-02"],
+      "sources": [ { "source": 1, "location": "Raumanalyse: Vorgehen in 6 Schritten, Beschreibung vs. Analyse" }, { "source": 2, "location": "Definition Geoökosystem" } ],
+      "overview": [
+        "Ein Raum ist mehr als eine Liste von Merkmalen. Er besteht aus **Geofaktoren** wie Klima, Gestein, Boden, Relief und Biosphäre. Dazu kommen **gesellschaftliche Faktoren** wie Bevölkerungsdichte, Infrastruktur und Siedlungen.",
+        "Diese Faktoren wirken aufeinander ein. Aus dem Zusammenspiel der Geofaktoren entsteht ein **Geoökosystem**. Es ist ein Ausschnitt der Geosphäre und ein sehr komplexes Netz von Wechselwirkungen.",
+        "Beschreiben heisst: Merkmale nennen. Zum Beispiel: «Es gibt viel Wald.» **Analysieren** heisst: zeigen, wie die Merkmale zusammenhängen. Zum Beispiel: «Das Klima begünstigt bestimmte Baumarten.»",
+        "Eine Raumanalyse folgt einer **Leitfrage**. Du untersuchst nur die Faktoren, die für den Raum und die Frage wichtig sind."
+      ],
+      "intro": {
+        "hook": "Warum wachsen im Schwarzwald so viele Tannen? Eine einzige Frage – und schon brauchst du Klima, Boden, Relief und den Menschen, um sie zu beantworten.",
+        "why": "An der Matura sollst du einen Raum nicht nur aufzählen, sondern erklären: Was hängt womit zusammen, und warum?",
+        "goals": [
+          "Du kannst einen Raum abgrenzen und seine wichtigsten Geofaktoren und gesellschaftlichen Faktoren nennen.",
+          "Du kannst den Unterschied zwischen Beschreibung und Analyse erklären.",
+          "Du kannst Wechselwirkungen zwischen Faktoren in einer Kausalkette darstellen.",
+          "Du kannst die sechs Schritte einer Raumanalyse in der richtigen Reihenfolge anwenden."
+        ]
+      },
+      "keyPoints": [
+        "Geofaktoren: Klima, Gestein, Boden, Relief, Biosphäre, Zeit.",
+        "Gesellschaftliche Faktoren: Bevölkerungsdichte, Infrastruktur, Siedlungen.",
+        "Das Zusammenwirken der Geofaktoren ergibt ein Geoökosystem – einen Ausschnitt der Geosphäre.",
+        "Geoelemente wirken im Modell als Speicher, Regler oder Prozesse.",
+        "Reale Geoökosysteme sind vom Menschen stark verändert; in Modellen kann man prüfen, wie weit er als Störfaktor wirkt.",
+        "Beschreibung nennt Merkmale, Analyse erklärt Zusammenhänge.",
+        "Eine Kausalkette zeigt, wie eine Wirkung zur Ursache der nächsten wird.",
+        "Nur die Faktoren untersuchen, die für Raum und Leitfrage relevant sind."
+      ],
+      "examples": [
+        { "concept": "Wechselwirkung Relief → Siedlung", "example": "Das Relief beeinflusst, wo Siedlungen liegen." },
+        { "concept": "Wechselwirkung Klima → Vegetation", "example": "Das Klima begünstigt bestimmte Baumarten – etwa bei der Frage nach den vielen Tannen im Schwarzwald." },
+        { "concept": "Kausalkette", "example": "Wärmere Temperaturen → das Eis der Antarktis schmilzt. Der Klimawandel selbst hängt wiederum von anderen Faktoren ab." },
+        { "concept": "Natur und Nutzung", "example": "Ein Weinberg ist besonders dicht bepflanzt, oder ein Wald wird von einer Hauptstrasse durchquert." },
+        { "concept": "Leitfrage mit Teilfrage", "example": "Leitfrage: Welche Möglichkeiten hat Tansania, seine Bevölkerung mit eigenen Ressourcen zu ernähren? Teilfrage: Welches landwirtschaftliche Potenzial hat Tansania?" }
+      ],
+      "story": {
+        "title": "Mission Raumanalyse",
+        "setting": "Du bekommst eine Aufgabe: Analysiere eine Region. Du hast Karten, Grafiken, Fotos und Texte – aber noch keinen Plan.",
+        "ending": "Deine Analyse beantwortet die Leitfrage klar, zeigt die Zusammenhänge und ist kritisch geprüft. Mission erfüllt.",
+        "scenes": [
+          {
+            "heading": "Schritt 1: Wo hört mein Raum auf?",
+            "narration": ["Zuerst grenzt du den Untersuchungsraum ab. Das geht über angrenzende Meere, Nachbarländer und Städte, umgebende Gebirge oder die Lage im Gradnetz.", "Danach notierst du Merkmale: Klima, Boden, Oberfläche, Gestein, Bevölkerungsdichte und Infrastruktur."],
+            "challenge": { "prompt": "Womit grenzt du einen Untersuchungsraum NICHT sinnvoll ab?", "options": ["Mit umgebenden Gebirgen", "Mit der Lage im Gradnetz", "Mit der Lieblingsfarbe der Bewohner", "Mit angrenzenden Meeren"], "answer": 2, "explain": "Abgrenzen kannst du über Meere, Nachbarländer und Städte, Gebirge oder das Gradnetz.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Schritt 2 und 3: Die Leitfrage",
+            "narration": ["Du formulierst eine Leitfrage, zum Beispiel: «Welche Herausforderungen hat Kalifornien durch den Klimawandel?»", "Dann zerlegst du sie: Welche Geofaktoren, welche gesellschaftlichen Faktoren, welche Wechselwirkungen und welche zeitliche Entwicklung sind wichtig?"],
+            "challenge": { "prompt": "Welche Faktoren untersuchst du?", "options": ["Alle Geofaktoren, die es gibt, gleich ausführlich", "Nur die Faktoren, die für den Raum und die Leitfrage relevant sind", "Nur das Klima"], "answer": 1, "explain": "Man muss nicht jeden Geofaktor abdecken – nur die, die für Region und Leitfrage zählen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Beschreiben oder analysieren?",
+            "narration": ["In deinem Entwurf steht: «In der Region gibt es viel Wald.» Das ist eine Beschreibung.", "Eine Analyse zeigt den Zusammenhang: «Das Klima begünstigt bestimmte Baumarten.»"],
+            "challenge": { "prompt": "Welcher Satz ist eine Analyse?", "options": ["Es gibt viele Siedlungen.", "Das Relief beeinflusst, wo Siedlungen liegen.", "Die Region hat Berge."], "answer": 1, "explain": "Nur dieser Satz verknüpft zwei Faktoren (Relief und Siedlung) und erklärt einen Zusammenhang.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Schritt 4 und 5: Zusammenhänge zeigen",
+            "narration": ["Du beantwortest die Leitfrage in einem klar gegliederten Text. Eine Mindmap hilft dir beim Ordnen.", "Für die Zusammenhänge baust du eine Kausalkette: Wärmere Temperaturen → Eis der Antarktis schmilzt. Karten, Grafiken, Diagramme und Fotos unterstützen dich."],
+            "challenge": { "prompt": "Was zeichnet eine Kausalkette aus?", "options": ["Jede Wirkung wird zur Ursache der nächsten.", "Sie listet Faktoren alphabetisch auf.", "Sie enthält nur eine einzige Ursache ohne Folge."], "answer": 0, "explain": "In einer Kausalkette wird jede Wirkung zur Ursache des nächsten Glieds.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Schritt 6: Reflexion",
+            "narration": ["Zum Schluss prüfst du deine Quellen auf Fehler und Glaubwürdigkeit.", "Du fragst: Ist die Leitfrage klar beantwortet? Ist der Raum richtig abgegrenzt? Lassen sich die Ergebnisse auf andere Räume übertragen?"],
+            "challenge": { "prompt": "Welche Frage gehört in die Reflexion?", "options": ["Wie viele Seiten hat mein Atlas?", "Lassen sich die Ergebnisse auf andere Räume übertragen?", "Welche Farbe hat die Karte?"], "answer": 1, "explain": "Die Reflexion prüft Quellen, Beantwortung der Leitfrage, Abgrenzung und Übertragbarkeit.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          }
+        ]
+      },
+      "terms": [
+        { "term": "Raumanalyse", "definition": "Untersuchung eines abgegrenzten Raums und seiner Struktur; zeigt, wie natürliche Bedingungen und menschliche Nutzung zusammenhängen." },
+        { "term": "Geofaktoren", "definition": "Natürliche Bestandteile eines Raums, z. B. Klima, Gestein, Boden, Relief, Biosphäre und Zeit." },
+        { "term": "Gesellschaftliche Faktoren", "definition": "Vom Menschen geprägte Bestandteile eines Raums, z. B. Bevölkerungsdichte, Infrastruktur und Siedlungen." },
+        { "term": "Geoökosystem", "definition": "System, das aus dem Zusammenwirken der Geofaktoren entsteht; ein Ausschnitt der Geosphäre." },
+        { "term": "Geoelemente", "definition": "Grundbausteine im Modell eines Geoökosystems; sie wirken als Speicher, Regler oder Prozesse." },
+        { "term": "Wechselwirkung", "definition": "Gegenseitige Beeinflussung von Faktoren, z. B. Relief und Lage von Siedlungen." },
+        { "term": "Leitfrage", "definition": "Übergeordnete Frage, die der Raumanalyse einen roten Faden gibt; kann in Teilfragen zerlegt werden." },
+        { "term": "Kausalkette", "definition": "Abfolge, in der jede Wirkung zur Ursache der nächsten wird." }
+      ],
+      "facts": [
+        { "statement": "Bei einer Raumanalyse muss man immer alle Geofaktoren gleich ausführlich untersuchen.", "isTrue": false, "explain": "Man untersucht nur die Faktoren, die für Region und Leitfrage relevant sind." },
+        { "statement": "«Es gibt viel Wald» ist eine Beschreibung, keine Analyse.", "isTrue": true, "explain": "Der Satz nennt nur ein Merkmal und erklärt keinen Zusammenhang." },
+        { "statement": "Ein Geoökosystem entsteht aus dem Zusammenwirken der Geofaktoren.", "isTrue": true, "explain": "So wird es definiert; es ist ein Ausschnitt der Geosphäre." },
+        { "statement": "Geoökosysteme sind so einfach, dass man sie ohne Modelle vollständig beschreiben kann.", "isTrue": false, "explain": "Sie sind so komplex, dass nur Modelle ihre Strukturen und Prozesse beschreiben können." },
+        { "statement": "Reale Geoökosysteme sind vom Menschen stark verändert.", "isTrue": true, "explain": "Modelle können den Menschen einbeziehen, um zu prüfen, wie weit er als Störfaktor wirkt." },
+        { "statement": "Bevölkerungsdichte ist ein natürlicher Geofaktor wie das Gestein.", "isTrue": false, "explain": "Bevölkerungsdichte gehört zu den gesellschaftlichen Faktoren." },
+        { "statement": "Die Leitfrage wird erst ganz am Schluss der Raumanalyse formuliert.", "isTrue": false, "explain": "Sie wird früh bestimmt (Schritt 2), direkt nach der Abgrenzung des Raums." },
+        { "statement": "In der Reflexion prüft man die Quellen auf Fehler und Glaubwürdigkeit.", "isTrue": true, "explain": "Das ist Schritt 6 der Raumanalyse." },
+        { "statement": "Geoelemente wirken im Modell als Speicher, Regler oder Prozesse.", "isTrue": true, "explain": "So beschreibt das Modell des Geoökosystems seine Grundbausteine." },
+        { "statement": "Widersprüche zwischen den Quellen lässt man in der Antwort einfach stehen.", "isTrue": false, "explain": "Widersprüche klärt man vor dem Beantworten, sonst wird die Antwort unklar." }
+      ],
+      "quiz": [
+        { "question": "Was ist der erste Schritt einer Raumanalyse?", "options": ["Leitfrage beantworten", "Untersuchungsraum abgrenzen", "Reflexion", "Zusammenhänge darstellen"], "answer": 1, "explain": "Zuerst wird der Raum abgegrenzt, dann die Leitfrage bestimmt." },
+        { "question": "Welcher ist ein gesellschaftlicher Faktor?", "options": ["Relief", "Boden", "Infrastruktur", "Gestein"], "answer": 2, "explain": "Infrastruktur, Bevölkerungsdichte und Siedlungen sind gesellschaftliche Faktoren." },
+        { "question": "Was ist ein Geoökosystem?", "options": ["Eine Karte eines Ökosystems", "Ein Ausschnitt der Geosphäre, der aus dem Zusammenwirken der Geofaktoren entsteht", "Ein einzelner Geofaktor", "Eine Liste von Städten"], "answer": 1, "explain": "Es ist das System aus den zusammenwirkenden Geofaktoren." },
+        { "question": "Welche Aussage ist eine Analyse?", "options": ["Die Region ist hügelig.", "Es gibt viele Tannen.", "Das Klima begünstigt bestimmte Baumarten.", "Es gibt eine Hauptstrasse."], "answer": 2, "explain": "Sie erklärt einen Zusammenhang zwischen zwei Faktoren." },
+        { "question": "Welches Hilfsmittel wird zum Ordnen der Gedanken beim Beantworten der Leitfrage empfohlen?", "options": ["Eine Mindmap", "Ein Würfel", "Ein Kompass", "Ein Stundenplan"], "answer": 0, "explain": "Eine Mindmap hilft beim Strukturieren." },
+        { "question": "Welche Rolle kann der Mensch im Modell eines Geoökosystems spielen?", "options": ["Er kommt nie vor.", "Man prüft, wie weit er als Störfaktor wirkt.", "Er ist das einzige Geoelement.", "Er ersetzt das Klima."], "answer": 1, "explain": "Modelle können den menschlichen Einfluss einbeziehen, um ihn als Störfaktor zu prüfen." },
+        { "question": "Welche Gruppe gehört in Schritt 3 «Leitfrage analysieren» zu den zu untersuchenden Bereichen?", "options": ["Nur Klima", "Geofaktoren, gesellschaftliche Faktoren, Wechselwirkungen, zeitliche Entwicklung", "Nur Quellenkritik", "Nur Infrastruktur"], "answer": 1, "explain": "Alle vier Bereiche werden zuerst einzeln, dann gemeinsam untersucht." }
+      ],
+      "cloze": [
+        { "sentence": "Das Zusammenwirken der Geofaktoren ergibt ein ___.", "answer": "Geoökosystem", "hint": "Geo… + Ökosystem" },
+        { "sentence": "Eine Raumanalyse wird von einer ___ geleitet.", "answer": "Leitfrage", "hint": "Sie gibt den roten Faden." },
+        { "sentence": "In einer ___ wird jede Wirkung zur Ursache der nächsten.", "answer": "Kausalkette", "hint": "Ursache → Wirkung → …" },
+        { "sentence": "Das ___ beeinflusst, wo Siedlungen liegen.", "answer": "Relief", "hint": "Oberflächenform: Berge, Täler" },
+        { "sentence": "Ein Geoökosystem ist ein Ausschnitt der ___.", "answer": "Geosphäre", "hint": "Geo…sphäre" },
+        { "sentence": "Geoelemente wirken als Speicher, ___ oder Prozesse.", "answer": "Regler", "hint": "Sie steuern etwas." }
+      ],
+      "sequences": [
+        { "prompt": "Bringe die Schritte der Raumanalyse in die richtige Reihenfolge.", "items": ["Untersuchungsraum abgrenzen", "Leitfrage bestimmen", "Leitfrage analysieren", "Leitfrage beantworten", "Zusammenhänge darstellen", "Reflexion"] }
+      ],
+      "exam": [
+        { "question": "Eine Schülerin schreibt: «Im Gebiet gibt es Berge, Wald und drei Dörfer.» Was fehlt für eine Analyse?", "options": ["Mehr Merkmale", "Die Erklärung, wie die Merkmale zusammenhängen", "Eine längere Einleitung", "Nichts"], "answer": 1, "explain": "Eine Analyse zeigt Zusammenhänge, z. B. wie das Relief die Lage der Dörfer beeinflusst." },
+        { "question": "Leitfrage: «Wie hat sich die Agrarstruktur Spaniens entwickelt?» Welcher Faktorbereich ist hier besonders wichtig?", "options": ["Zeitliche Faktoren / historische Entwicklung", "Nur das Gestein", "Nur die Lage im Gradnetz", "Keiner"], "answer": 0, "explain": "Eine Frage nach Entwicklung verlangt die zeitliche Dimension." },
+        { "question": "Warum braucht man Modelle, um Geoökosysteme zu beschreiben?", "options": ["Weil sie zu klein sind", "Weil ihr Netz von Wechselwirkungen sehr komplex ist", "Weil sie keine Geofaktoren haben", "Weil sie nicht real existieren"], "answer": 1, "explain": "Die hohe Komplexität lässt sich nur über Modelle erfassen, die Regelmässigkeiten abbilden." },
+        { "question": "Welche Kette ist eine korrekte Kausalkette aus dem Material?", "options": ["Eis schmilzt → Temperaturen steigen", "Wärmere Temperaturen → Eis der Antarktis schmilzt", "Tannen → Klima", "Siedlung → Relief entsteht"], "answer": 1, "explain": "Die Erwärmung ist die Ursache, das Abschmelzen die Wirkung." },
+        { "question": "Du findest zwei Quellen mit widersprüchlichen Zahlen. Was tust du?", "options": ["Beide stehen lassen", "Die Widersprüche vor dem Beantworten klären", "Die Leitfrage ändern", "Den Raum neu abgrenzen"], "answer": 1, "explain": "Ungeklärte Widersprüche machen die Antwort unklar." },
+        { "question": "Was gehört NICHT zu den Merkmalen, die du nach der Abgrenzung notierst?", "options": ["Klima", "Gesteinsart", "Infrastruktur", "Die Note der letzten Prüfung"], "answer": 3, "explain": "Notiert werden Klima, Boden, Oberfläche, Gestein, Bevölkerungsdichte, Infrastruktur." },
+        { "question": "Welche Aussage über Geofaktoren und Mensch ist richtig?", "options": ["Der Mensch hat keinen Einfluss auf Geoökosysteme.", "Reale Geoökosysteme sind vom Menschen stark verändert.", "Geofaktoren wirken nie aufeinander.", "Nur der Mensch ist ein Geofaktor."], "answer": 1, "explain": "Reale Geoökosysteme sind stark vom Menschen verändert." },
+        { "question": "Welche Hilfsmittel eignen sich, um Zusammenhänge (Schritt 5) darzustellen?", "options": ["Karten, Grafiken, Diagramme, Fotos", "Nur Fliesstext ohne Gliederung", "Gar keine", "Nur Tabellen mit Namen"], "answer": 0, "explain": "Visuelle Mittel machen die Ergebnisse klarer." },
+        { "question": "Welche Teilfrage passt zur Leitfrage «Welche Möglichkeiten hat Tansania, seine Bevölkerung mit eigenen Ressourcen zu ernähren?»", "options": ["Welches landwirtschaftliche Potenzial hat Tansania?", "Wie hoch ist der höchste Berg Europas?", "Wann wurde der Atlas gedruckt?", "Welche Farbe hat die Flagge?"], "answer": 0, "explain": "Die Teilfrage zielt direkt auf einen Teil der Leitfrage." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    },
+    {
+      "title": "Phänomene auf Massstabsebenen einordnen",
+      "emoji": "🔍",
+      "lernziele": ["geographie-02"],
+      "sources": [ { "source": 3, "location": "Levels, Examples, Uses" }, { "source": 1, "location": "Beispiele Kausalkette und Leitfragen" } ],
+      "overview": [
+        "Geographen untersuchen Räume auf verschiedenen **Massstabsebenen** (englisch: geographic levels oder scales of analysis). Sie beschreiben die Grösse des untersuchten Gebiets.",
+        "Die üblichen Ebenen sind: **lokal** (Stadt oder Gemeinde), **regional** (Region, Bundesstaat, Provinz), **national** (ein Land), **kontinental** (ein Kontinent) und **global** (die ganze Welt). Dazu kommt die fluviale Ebene: Flusseinzugsgebiete, etwa in Studien zur Verschmutzung.",
+        "Der Wechsel zwischen Ebenen zeigt, wie Menschen von ihrer Umwelt betroffen sind – von lokal bis global. Er macht verborgene Muster, Verbindungen sowie Ursachen und Folgen sichtbar.",
+        "Die Grenzen sind nicht immer klar. Der Nahe Osten oder Westafrika werden mal als kontinental, mal als regional eingestuft."
+      ],
+      "intro": {
+        "hook": "Eine Weltkarte, eine Karte der USA mit ihren Bundesstaaten, eine Karte von Texas mit seinen Countys: dreimal Geographie, dreimal ein anderer Blick.",
+        "why": "Wer ein Phänomen auf der richtigen Ebene einordnet, sieht Ursachen und Folgen klarer und vereinfacht nicht zu stark.",
+        "goals": [
+          "Du kannst die Massstabsebenen lokal, regional, national, kontinental, global und fluvial unterscheiden.",
+          "Du kannst Räume und Phänomene einer passenden Ebene zuordnen.",
+          "Du kannst erklären, warum der Wechsel zwischen Ebenen Erkenntnisse bringt."
+        ]
+      },
+      "keyPoints": [
+        "Lokal: Stadt oder Gemeinde.",
+        "Regional: Region, Bundesstaat oder Provinz – kleiner als national.",
+        "National: ein Land. Kontinental: ein Kontinent. Global: die ganze Welt.",
+        "Fluvial: Flusseinzugsgebiete, vor allem in Verschmutzungsstudien.",
+        "Mehrländer-Räume wie der Nahe Osten passen schlecht: kein Kontinent, aber grösser als ein Land.",
+        "Ebenenwechsel zeigt Muster, Verbindungen, Ursachen und Folgen und verhindert zu starke Vereinfachung."
+      ],
+      "examples": [
+        { "concept": "Global und kontinental", "example": "Eine Weltkarte, die die Kontinente zeigt." },
+        { "concept": "National und regional", "example": "Die USA mit ihren Bundesstaaten und Regionen." },
+        { "concept": "Regional und lokal", "example": "Der Bundesstaat Texas mit seinen Countys." },
+        { "concept": "Fluviale Ebene", "example": "Ein Flusseinzugsgebiet als Untersuchungsraum in einer Verschmutzungsstudie." },
+        { "concept": "Unklare Ebene", "example": "Westafrika: grösser als ein Land, aber kein Kontinent – mal «regional», mal «kontinental» eingestuft." }
+      ],
+      "story": {
+        "title": "Zoom durch die Ebenen",
+        "setting": "Du arbeitest an einer Ausstellung über Raum und Massstab. Für jede Wand brauchst du die richtige Karte.",
+        "ending": "Deine Ausstellung zoomt sauber von global bis lokal – und zeigt, dass manche Räume zwischen den Ebenen liegen.",
+        "scenes": [
+          {
+            "heading": "Wand 1: Die ganze Welt",
+            "narration": ["Die erste Wand zeigt eine Weltkarte mit den Kontinenten.", "Sie deckt die globale und die kontinentale Ebene ab."],
+            "challenge": { "prompt": "Welche Ebene umfasst die ganze Welt?", "options": ["Lokal", "Global", "Regional"], "answer": 1, "explain": "Global = die ganze Welt.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Wand 2: Ein Land und seine Teile",
+            "narration": ["Hier hängt die Karte der USA mit ihren Bundesstaaten.", "Das Land selbst ist die nationale Ebene, die Bundesstaaten die regionale."],
+            "challenge": { "prompt": "Ein Bundesstaat wie Texas gehört zu welcher Ebene?", "options": ["Regional", "Global", "Kontinental"], "answer": 0, "explain": "Regional = Region, Bundesstaat oder Provinz.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Wand 3: Ganz nah",
+            "narration": ["Texas mit seinen Countys führt dich bis zur lokalen Ebene.", "Lokal bedeutet meist eine Stadt oder Gemeinde."],
+            "challenge": { "prompt": "Was ist typischerweise die lokale Ebene?", "options": ["Ein Kontinent", "Eine Stadt oder Gemeinde", "Ein Land"], "answer": 1, "explain": "Lokal = kleines Gebiet, meist Stadt oder Gemeinde.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Wand 4: Der Fluss",
+            "narration": ["Eine Forscherin will zeigen, wie sich Verschmutzung entlang eines Flusses ausbreitet.", "Sie wählt nicht Länder- oder Gemeindegrenzen, sondern das Flusseinzugsgebiet."],
+            "challenge": { "prompt": "Wie heisst diese Ebene?", "options": ["Fluvial", "National", "Global"], "answer": 0, "explain": "Die fluviale Ebene umfasst Flusseinzugsgebiete, oft in Verschmutzungsstudien.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Wand 5: Der schwierige Fall",
+            "narration": ["Zum Schluss willst du den Nahen Osten einordnen.", "Er ist kein Kontinent, aber grösser als ein Land. Die regionale Ebene liegt jedoch unter der nationalen."],
+            "challenge": { "prompt": "Was gilt für den Nahen Osten?", "options": ["Er ist eindeutig lokal.", "Er wird mal als kontinental, mal als regional eingestuft – beides passt schlecht.", "Er ist eindeutig ein Land."], "answer": 1, "explain": "Mehrländer-Räume passen schlecht in das Schema; selten wird dafür «international» verwendet.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          }
+        ]
+      },
+      "terms": [
+        { "term": "Massstabsebene", "definition": "Kategorie für die Grösse eines untersuchten Gebiets (engl. geographic level, scale of analysis)." },
+        { "term": "Lokale Ebene", "definition": "Kleines Gebiet, meist eine Stadt oder Gemeinde." },
+        { "term": "Regionale Ebene", "definition": "Grösseres Gebiet, meist eine Region, ein Bundesstaat oder eine Provinz; kleiner als ein Land." },
+        { "term": "Nationale Ebene", "definition": "Ein einzelnes Land." },
+        { "term": "Kontinentale Ebene", "definition": "Ein Kontinent." },
+        { "term": "Globale Ebene", "definition": "Die ganze Welt." },
+        { "term": "Fluviale Ebene", "definition": "Flusseinzugsgebiete; vor allem in Studien zur Verschmutzung verwendet." }
+      ],
+      "facts": [
+        { "statement": "Die regionale Ebene ist kleiner als die nationale.", "isTrue": true, "explain": "Regional = Region, Bundesstaat, Provinz innerhalb eines Landes." },
+        { "statement": "Die fluviale Ebene umfasst Flusseinzugsgebiete.", "isTrue": true, "explain": "Sie wird u. a. in Verschmutzungsstudien verwendet." },
+        { "statement": "Westafrika lässt sich immer eindeutig der kontinentalen Ebene zuordnen.", "isTrue": false, "explain": "Es wird mal als kontinental, mal als regional eingestuft; beides passt schlecht." },
+        { "statement": "Die lokale Ebene meint meist ein ganzes Land.", "isTrue": false, "explain": "Lokal meint meist eine Stadt oder Gemeinde." },
+        { "statement": "Der Wechsel zwischen Ebenen kann verborgene Muster und Ursachen sichtbar machen.", "isTrue": true, "explain": "Er gibt einen breiteren oder detaillierteren Blick." },
+        { "statement": "Massstabsebenen spielen bei Klimamodellen keine Rolle.", "isTrue": false, "explain": "Sie helfen gerade, Grösse und Wirkung von Phänomenen wie Klimamodellen oder Katastrophen zu beschreiben." },
+        { "statement": "Eine Karte von Texas mit seinen Countys verbindet die regionale und die lokale Ebene.", "isTrue": true, "explain": "Texas ist ein Bundesstaat (regional), die Countys sind lokal." },
+        { "statement": "Der Begriff «international scale» ist für Mehrländer-Räume weit verbreitet.", "isTrue": false, "explain": "Er wird gelegentlich verwendet, ist aber nicht weit verbreitet." },
+        { "statement": "Massstabsebenen helfen, komplexe Themen nicht zu stark zu vereinfachen.", "isTrue": true, "explain": "Das ist einer der genannten Nutzen." }
+      ],
+      "quiz": [
+        { "question": "Welche Ebene beschreibt ein einzelnes Land?", "options": ["Lokal", "Regional", "National", "Global"], "answer": 2, "explain": "National = ein Land." },
+        { "question": "Welche Karte verbindet globale und kontinentale Ebene?", "options": ["Texas mit Countys", "Weltkarte mit Kontinenten", "USA mit Bundesstaaten", "Stadtplan"], "answer": 1, "explain": "Eine Weltkarte mit Kontinenten zeigt beide Ebenen." },
+        { "question": "Wofür wird die fluviale Ebene vor allem genannt?", "options": ["Verschmutzungsstudien", "Wahlen", "Tourismus", "Sport"], "answer": 0, "explain": "Flusseinzugsgebiete werden u. a. in Verschmutzungsstudien untersucht." },
+        { "question": "Warum passt der Nahe Osten schlecht zur regionalen Ebene?", "options": ["Weil er zu klein ist", "Weil er grösser als ein Land ist, die regionale Ebene aber unter der nationalen liegt", "Weil er ein Kontinent ist", "Weil er eine Gemeinde ist"], "answer": 1, "explain": "Er umfasst mehrere Länder." },
+        { "question": "Was bringt der Wechsel zwischen Massstabsebenen?", "options": ["Nichts", "Er zeigt Muster, Verbindungen, Ursachen und Folgen", "Er ersetzt die Leitfrage", "Er macht Karten bunter"], "answer": 1, "explain": "Er ermöglicht einen breiteren oder detaillierteren Blick." },
+        { "question": "Eine Provinz gehört zu welcher Ebene?", "options": ["Kontinental", "Regional", "Global", "Fluvial"], "answer": 1, "explain": "Regional = Region, Bundesstaat oder Provinz." }
+      ],
+      "cloze": [
+        { "sentence": "Die ___ Ebene umfasst die ganze Welt.", "answer": "globale", "hint": "Globus" },
+        { "sentence": "Eine Stadt oder Gemeinde liegt auf der ___ Ebene.", "answer": "lokalen", "hint": "Ort" },
+        { "sentence": "Flusseinzugsgebiete bilden die ___ Ebene.", "answer": "fluviale", "hint": "lat. fluvius = Fluss" },
+        { "sentence": "Ein Bundesstaat wie Texas gehört zur ___ Ebene.", "answer": "regionalen", "hint": "Region" },
+        { "sentence": "Ein einzelnes Land entspricht der ___ Ebene.", "answer": "nationalen", "hint": "Nation" }
+      ],
+      "sequences": [
+        { "prompt": "Ordne die Ebenen vom kleinsten zum grössten Gebiet.", "items": ["Lokal", "Regional", "National", "Kontinental", "Global"] }
+      ],
+      "exam": [
+        { "question": "Du untersuchst, wie Schadstoffe von einer Fabrik flussabwärts verteilt werden. Welche Ebene ist am passendsten?", "options": ["Fluvial", "Kontinental", "Global", "National"], "answer": 0, "explain": "Flusseinzugsgebiete (fluviale Ebene) werden u. a. für Verschmutzungsstudien genutzt." },
+        { "question": "Welche Aussage über Massstabsebenen ist richtig?", "options": ["Jeder Raum lässt sich genau einer Ebene zuordnen.", "Mehrländer-Räume wie Westafrika lassen sich nicht sauber zuordnen.", "Die regionale Ebene ist grösser als die nationale.", "Es gibt nur lokal und global."], "answer": 1, "explain": "Solche Räume sind kein Kontinent, aber grösser als ein Land." },
+        { "question": "Warum ist der Ebenenwechsel für die Mensch-Umwelt-Beziehung nützlich?", "options": ["Er zeigt, wie Menschen auf verschiedenen Ebenen von ihrer Umwelt betroffen sind.", "Er macht die Umwelt unwichtig.", "Er funktioniert nur für Städte.", "Er verhindert Vergleiche."], "answer": 0, "explain": "So sieht man Betroffenheit von lokal bis global." },
+        { "question": "Welche Kombination ist korrekt?", "options": ["Kontinent – lokal", "Gemeinde – global", "Land – national", "Welt – regional"], "answer": 2, "explain": "Land = nationale Ebene." },
+        { "question": "Wofür verwenden Geographen Massstabsebenen NICHT laut Material?", "options": ["Untersuchungsgebiet wählen", "Orte vergleichen", "Daten darstellen", "Gesteinsalter messen"], "answer": 3, "explain": "Genannt werden: Gebiet wählen, vergleichen, menschliche Aktivität mit Umwelt verknüpfen, Vereinfachung vermeiden, Daten darstellen." },
+        { "question": "Eine Karte der USA mit ihren Bundesstaaten zeigt welche Ebenen?", "options": ["Global und kontinental", "National und regional", "Regional und lokal", "Nur fluvial"], "answer": 1, "explain": "USA = national, Bundesstaaten = regional." },
+        { "question": "Welcher Begriff wird gelegentlich für Mehrländer-Räume verwendet?", "options": ["International scale", "Local scale", "Fluvial scale", "Micro scale"], "answer": 0, "explain": "«International scale» kommt vor, ist aber nicht weit verbreitet." },
+        { "question": "Welche Leitfrage aus dem Raumanalyse-Material bewegt sich auf regionaler Ebene (Bundesstaat)?", "options": ["Welche Herausforderungen hat Kalifornien durch den Klimawandel?", "Wie hat sich die Agrarstruktur Spaniens entwickelt?", "Wie viele Kontinente gibt es?", "Wie gross ist die Erde?"], "answer": 0, "explain": "Kalifornien ist ein Bundesstaat der USA, also regionale Ebene; Spanien wäre national." },
+        { "question": "Das Abschmelzen des Antarktis-Eises durch wärmere Temperaturen – auf welcher Ebene liegt die Ursache Klimawandel?", "options": ["Lokal", "Global", "Fluvial", "Regional"], "answer": 1, "explain": "Der Klimawandel betrifft die ganze Welt; die Folge zeigt sich an einem Kontinent." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    }
+  ] } ]
+}

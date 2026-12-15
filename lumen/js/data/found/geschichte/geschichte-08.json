@@ -1,0 +1,78 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Schweizer Revolutionen 1798 und 1848","emoji":"📚","summary":"Kantone gegen Zentrale: vom Einheitsstaat der Helvetik bis zum Bundesstaat von 1848.","sources":[{"kind":"url","name":"Helvetische Republik – Wikipedia","url":"https://de.wikipedia.org/wiki/Helvetische_Republik"},{"kind":"url","name":"Sonderbundskrieg – Wikipedia","url":"https://de.wikipedia.org/wiki/Sonderbundskrieg"}]},
+"groups":[{"title":"Kantone gegen Zentralstaat","blocks":[{
+"title":"1798 und 1848: Kantone gegen Zentrale","emoji":"⚖️","lernziele":["geschichte-08"],
+"sources":[{"source":1,"location":"Revolution und Franzoseneinfall; Kampf um die Staatsordnung; Staatsstreiche"},{"source":2,"location":"Hintergrund; Sonderbund; Bundesverfassung von 1848"}],
+"overview":[
+"Zwei Mal wurde die Schweiz grundlegend umgebaut: **1798** und **1848**. Beide Male ging es um dieselbe Frage. Wer hat das Sagen: die einzelnen Kantone oder eine starke Zentrale?",
+"1798 besetzten französische Truppen die Schweiz. Bern fiel am 5. März. Am 12. April entstand in Aarau die **Helvetische Republik**. Sie war ein Einheitsstaat nach Pariser Vorbild, mit einem zentralen Direktorium.",
+"Viele Orte wehrten sich gegen diese Zentrale. Die Innerschweiz kämpfte unter **Alois von Reding**. Nidwalden wurde im September 1798 brutal niedergeschlagen. Danach stritten **Unitarier** (für den Einheitsstaat) und **Föderalisten** (für starke Kantone) in mehreren Staatsstreichen.",
+"Nach 1830 flammte der Streit neu auf. Liberale und Radikale wollten einen zentralen **Bundesstaat**. Katholisch-Konservative pochten auf die **Souveränität der Kantone** und schlossen sich im Sonderbund zusammen. Der Sonderbundskrieg im November 1847 entschied den Konflikt.",
+"Die **Bundesverfassung** von 1848 war ein Mittelweg. Der Bund bekam Armee, Zoll, Post und Münzen. Die Kantone blieben im **Ständerat** vertreten und behielten eigene Verfassungen."
+],
+"intro":{"hook":"Stell dir vor, deine Gemeinde wird über Nacht abgeschafft und von einer fremden Hauptstadt aus regiert. Genau so fühlten sich 1798 viele Innerschweizer.","why":"Der Streit Kanton gegen Zentrale prägt die Schweiz bis heute. Ohne ihn verstehst du weder den Föderalismus noch das Zweikammer-Parlament.","goals":["Du kannst erklären, warum der Einheitsstaat von 1798 auf Widerstand stiess.","Du kannst die Konfliktparteien von 1798 und 1847 zuordnen.","Du kannst zeigen, wie die Verfassung von 1848 Kantone und Bund ausbalancierte."]},
+"keyPoints":[
+"1798: Frankreich erzwingt die Helvetische Republik, einen zentralistischen Einheitsstaat.",
+"Widerstand kam vor allem aus der Innerschweiz; Nidwalden wurde im September 1798 niedergeschlagen.",
+"Unitarier wollten den Einheitsstaat, Föderalisten starke Kantone; mehrere Staatsstreiche folgten.",
+"Nach 1830: Liberale/Radikale wollten einen Bundesstaat, Konservative die Kantonssouveränität.",
+"Der Sonderbundskrieg (3.–29. November 1847) endete mit dem Sieg der eidgenössischen Armee unter Dufour.",
+"1848: Bundesstaat als Kompromiss – zentrale Bundesaufgaben, aber Kantone im Ständerat."
+],
+"examples":[
+{"concept":"Zentralismus 1798","example":"Uri, Schwyz, Zug und Unterwalden wurden zum einzigen Kanton Waldstätte zusammengelegt. So verloren die Landkantone politisches Gewicht."},
+{"concept":"Kantonale Tradition","example":"Graubünden lehnte den Anschluss an die Helvetische Republik im Juli 1798 per Referendum ab."},
+{"concept":"Föderalistischer Gegenentwurf","example":"Die Verfassung von Malmaison 1801 war formal ein Einheitsstaat, hatte aber 17 Kantone und eine Tagsatzung – ein Sieg der Föderalisten."},
+{"concept":"Kompromiss 1848","example":"Wie bei einem Verein mit Dachverband: Der Bund regelt Post, Zoll und Münzen, die Kantone behalten ihre eigenen Verfassungen und eine Stimme im Ständerat."}
+],
+"story":{"title":"Zwischen Kanton und Bund","setting":"Du reist als junger Schreiber durch die Schweiz zwischen 1798 und 1848.","ending":"Du erlebst, wie aus dem erzwungenen Einheitsstaat ein Bundesstaat wird, der Kantone und Zentrale verbindet.","scenes":[
+{"heading":"Aarau, April 1798","narration":["Französische Truppen stehen im Land. In Aarau rufen Abgeordnete die Helvetische Republik aus.","Ein Bauer aus Schwyz schimpft: Seine Landsgemeinde soll nichts mehr zu sagen haben."],"challenge":{"prompt":"Was stört den Bauern am neuen Staat am meisten?","options":["Die Macht wandert von den Kantonen zu einer Zentrale.","Die Steuern werden ganz abgeschafft.","Der Kanton Schwyz wird an Österreich verkauft."],"answer":0,"explain":"Die Helvetische Republik war ein Einheitsstaat. Kantonale Selbstbestimmung trat zurück."}},
+{"heading":"Nidwalden, September 1798","narration":["Jeder Bürger soll einen Eid auf die Verfassung schwören. In Nidwalden weigern sich viele.","Französische Truppen schlagen den Aufstand am 9. September hart nieder."],"challenge":{"prompt":"Wofür steht dieser Aufstand?","options":["Für den Wunsch nach mehr Zentralismus","Für Widerstand kantonaler Traditionen gegen die neue Zentrale","Für einen Krieg gegen Österreich"],"answer":1,"explain":"Die Innerschweizer verteidigten ihre alte Ordnung gegen den Einheitsstaat."}},
+{"heading":"Bern, Oktober 1801","narration":["Wieder ein Staatsstreich. Diesmal übernehmen die Föderalisten die Macht.","Alois von Reding wird Erster Landammann."],"challenge":{"prompt":"Was wollen die Föderalisten?","options":["Einen französischen König","Die Abschaffung aller Kantone","Mehr Macht für die Kantone"],"answer":2,"explain":"Föderalisten setzten auf starke Kantone, Unitarier auf den Einheitsstaat."}},
+{"heading":"Luzern, November 1847","narration":["Die Sonderbundskantone wollen ihre Souveränität verteidigen. Dufours Armee rückt mit fast 100'000 Mann vor.","Am 24. November kapituliert Luzern."],"challenge":{"prompt":"Welche Seite vertritt hier die zentralistischen Bestrebungen?","options":["Die Tagsatzungsmehrheit mit Dufours Armee","Der Sonderbund","Österreich"],"answer":0,"explain":"Liberale und Radikale strebten einen Bundesstaat an. Der Sonderbund pochte auf die Kantonssouveränität."}},
+{"heading":"Bern, November 1848","narration":["Die erste Bundesversammlung tritt zusammen. Sie hat zwei Kammern.","Im Ständerat sitzen die Vertreter der Kantone, im Nationalrat die des Volkes."],"challenge":{"prompt":"Warum gilt dieser Aufbau als Kompromiss?","options":["Er schafft die Kantone endgültig ab.","Er gibt dem Bund Aufgaben, lässt den Kantonen aber eine eigene Kammer.","Er überlässt alle Macht der Tagsatzung."],"answer":1,"explain":"Der Bund wurde gestärkt, doch die Kantone blieben über den Ständerat beteiligt."}}
+]},
+"terms":[
+{"term":"Helvetische Republik","definition":"Zentralistischer Einheitsstaat, 1798 unter französischem Druck gegründet, bis 1803."},
+{"term":"Unitarier","definition":"Anhänger des Einheitsstaats während der Helvetik."},
+{"term":"Föderalisten","definition":"Anhänger starker, eigenständiger Kantone."},
+{"term":"Sonderbund","definition":"Bündnis katholisch-konservativer Kantone ab Dezember 1845 gegen liberale Tagsatzungsbeschlüsse."},
+{"term":"Staatenbund","definition":"Lockerer Zusammenschluss souveräner Staaten, wie die Eidgenossenschaft unter dem Bundesvertrag von 1815."},
+{"term":"Bundesstaat","definition":"Fester Staat mit Zentralgewalt und Gliedstaaten; 1848 ohne Austrittsrecht der Kantone."},
+{"term":"Ständerat","definition":"Kammer der Bundesversammlung, in der die Kantone vertreten sind."}
+],
+"facts":[
+{"statement":"Die Helvetische Republik wurde am 12. April 1798 in Aarau konstituiert.","isTrue":true,"explain":"121 Deputierte riefen sie dort aus."},
+{"statement":"Die Innerschweiz begrüsste die Helvetische Republik einstimmig.","isTrue":false,"explain":"Uri, Schwyz, Zug und Nidwalden leisteten bewaffneten Widerstand."},
+{"statement":"Die Verfassung von Malmaison 1801 galt als Sieg der Föderalisten.","isTrue":true,"explain":"Sie sah 17 Kantone und eine Tagsatzung vor."},
+{"statement":"Der Sonderbundskrieg dauerte mehrere Jahre.","isTrue":false,"explain":"Er dauerte vom 3. bis 29. November 1847."},
+{"statement":"Vorbild der Bundesverfassung von 1848 war die Verfassung der USA.","isTrue":true,"explain":"Auch das Zweikammersystem lehnt sich daran an."},
+{"statement":"Nach 1848 durften Kantone aus dem Bund austreten.","isTrue":false,"explain":"Der Bundesstaat kannte kein Austrittsrecht."},
+{"statement":"Der Bundesrat von 1848 war eine siebenköpfige Kollegialbehörde.","isTrue":true,"explain":"Er ersetzte den wechselnden Vorort."},
+{"statement":"Alle Kantone nahmen die Bundesverfassung 1848 an.","isTrue":false,"explain":"6½ Kantone lehnten ab, 15½ nahmen an."}
+],
+"quiz":[
+{"question":"Wer erzwang 1798 die Helvetische Republik?","options":["Österreich","Frankreich","Preussen","Grossbritannien"],"answer":1,"explain":"Französische Truppen besetzten die Schweiz; die Verfassung kam aus Paris."},
+{"question":"Wer führte 1798 den Widerstand der Innerschweiz an?","options":["Peter Ochs","Guillaume-Henri Dufour","Alois von Reding","Frédéric-César de Laharpe"],"answer":2,"explain":"Reding kapitulierte am 4. Mai 1798 ehrenvoll."},
+{"question":"Was wollten die Unitarier?","options":["Einen zentralen Einheitsstaat","Die Rückkehr zur Alten Eidgenossenschaft","Den Anschluss an Österreich","Die Auflösung der Schweiz"],"answer":0,"explain":"Unitarier standen für Zentralismus, Föderalisten für die Kantone."},
+{"question":"Worauf beriefen sich die Sonderbundskantone?","options":["Auf die Helvetische Verfassung","Auf die US-Verfassung","Auf einen Papstbefehl","Auf die Souveränität der Kantone"],"answer":3,"explain":"Sie stützten sich auf den Bundesvertrag von 1815."},
+{"question":"Wer vertritt seit 1848 im Parlament die Kantone?","options":["Der Nationalrat","Der Ständerat","Der Bundesrat","Das Bundesgericht"],"answer":1,"explain":"Der Nationalrat vertritt das Volk, der Ständerat die Kantone."},
+{"question":"Welche Aufgabe ging 1848 an den Bund?","options":["Die kantonalen Verfassungen schreiben","Die Gemeindewahlen durchführen","Zoll, Post und Münzwesen","Die Kirchen verwalten"],"answer":2,"explain":"Dazu kamen Aussenpolitik und die Organisation des Bundesheeres."}
+],
+"cloze":[
+{"sentence":"Die Helvetische Republik war ein zentralistischer ___.","answer":"Einheitsstaat","hint":"Gegenteil von Bundesstaat"},
+{"sentence":"Gegner des Einheitsstaats nannte man ___.","answer":"Föderalisten","hint":"Sie wollten starke Kantone."},
+{"sentence":"Die eidgenössische Armee im Sonderbundskrieg führte General ___.","answer":"Dufour","hint":"Guillaume-Henri …"},
+{"sentence":"Die Tagsatzung erklärte die Bundesverfassung am 12. September ___ für angenommen.","answer":"1848","hint":"Revolutionsjahr in Europa"},
+{"sentence":"Im ___ sind die Kantone vertreten.","answer":"Ständerat","hint":"Zweite Kammer neben dem Nationalrat"}
+],
+"sequences":[{"prompt":"Ordne chronologisch.","items":["Gründung der Helvetischen Republik in Aarau","Verfassung von Malmaison","Sonderbundskrieg","Erste Bundesversammlung in Bern"]}],
+"exam":[
+{"question":"Warum fassten die Behörden 1798 Uri, Schwyz, Zug und Unterwalden zum Kanton Waldstätte zusammen?","options":["Um die Verwaltung zu verbilligen","Um das politische Gewicht der Landkantone zu verringern","Weil die Kantone es verlangten","Um Österreich zu besänftigen"],"answer":1,"explain":"Die Zusammenlegung schwächte die widerspenstigen Landkantone gegenüber der Zentrale."},
+{"question":"Welche Aussage beschreibt die Helvetik am besten?","options":["Ein freiwilliger Bund gleichberechtigter Kantone","Eine Rückkehr zur Alten Eidgenossenschaft","Ein Bundesstaat nach US-Vorbild","Ein von aussen erzwungener Zentralstaat mit dauerndem Streit zwischen Unitariern und Föderalisten"],"answer":3,"explain":"Frankreich setzte den Einheitsstaat durch; danach folgten mehrere Staatsstreiche."},
+{"question":"Warum verschärfte die Jesuitenberufung in Luzern den Konflikt der 1840er-Jahre?","options":["Sie konfessionalisierte den Streit und führte zu Freischarenzügen.","Sie beendete den Aargauer Klosterstreit.","Sie stärkte die Helvetische Republik.","Sie führte zur sofortigen Bundesverfassung."],"answer":0,"explain":"Radikale Freischaren zogen 1844 und 1845 gegen Luzern; die Fronten verhärteten sich."},
+{"question":"Wie stellte die Verfassung von 1848 sicher, dass kleine Kantone nicht untergingen?","options":["Durch ein Austrittsrecht","Durch die Abschaffung des Nationalrats","Durch den Ständerat als Vertretung der Kantone","Durch Vetorecht jedes Kantons im Bundesrat"],"answer":2,"explain":"Im Ständerat zählen die Kantone, nicht die Einwohnerzahl."},
+{"question":"Warum nannte Alfred Kölz die Annahme der Verfassung 1848 «revolutionär»?","options":["Weil sie mit Gewalt in Paris beschlossen wurde","Weil man die Revisionsregeln des Bundesvertrags missachtete und vom Prinzip der Kantonsgleichheit zum Mehrheitsprinzip überging","Weil der Bundesrat abgeschafft wurde","Weil alle Kantone ablehnten"],"answer":1,"explain":"Formell hätte der Bundesvertrag von 1815 Einstimmigkeit der Kantone verlangt."},
+{"question":"Was haben 1798 und 1848 gemeinsam?","options":["Beide Male war Frankreich die treibende Kraft.","Beide Male wurden die Kantone abgeschafft.","Beide Male siegten die Föderalisten vollständig.","Beide Male stand die Frage im Zentrum: Kantonssouveränität oder starke Zentrale?"],"answer":3,"explain":"1798 siegte zunächst der Zentralismus von aussen, 1848 entstand ein Kompromiss von innen."}
+]
+}]}]}

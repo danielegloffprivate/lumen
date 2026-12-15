@@ -1,0 +1,157 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Musikvortrag: Aussprache beim Singen und Improvisation","emoji":"🎤","summary":"Wie du beim Singen den Text verständlich machst und wie du beim Improvisieren einfallsreich bleibst, ohne Thema und Grundmuster zu verlieren.","sources":[
+{"kind":"url","name":"Improvisation (Musik) – Wikipedia","url":"https://de.wikipedia.org/wiki/Improvisation_(Musik)"},
+{"kind":"url","name":"Eine gute Artikulation beim Singen – bonedo","url":"https://www.bonedo.de/artikel/einzelansicht/eine-gute-artikulation-beim-singen.html"}]},
+"groups":[{"title":"Musikvortrag: Gesang und Improvisation","blocks":[
+{
+"title":"Gesang: Aussprache und Textverständnis","emoji":"🗣️","lernziele":["musik-03"],
+"sources":[{"source":2,"location":"Abschnitte 3–10"}],
+"overview":[
+"Beim Singen zählt nicht nur der Ton. Das Publikum soll auch den **Text** verstehen.",
+"Die Basis ist die **Aussprache** der Sprache, in der du singst. Erst wenn du sie kennst, kannst du an der Artikulation feilen.",
+"**Konsonanten** bilden den Rahmen der Wörter. Bleibt dieser Rahmen stabil, bleibt der Text verständlich, auch bei Verzierungen.",
+"**Vokale** färbst du mit Zunge, Lippen, Kiefer und Kehlkopf heller oder dunkler. Der weiche Gaumen verändert den Klang von nasal bis oral.",
+"Live helfen **Mimik und Gestik**, den Inhalt zu zeigen. Im Studio fehlt dieser Kanal, dort muss die Aussprache allein tragen."
+],
+"intro":{"hook":"Stell dir vor: Du singst ein Lied voller Gefühl, aber niemand versteht ein Wort. Die Botschaft ist weg.","why":"Im Musikvortrag wird bewertet, ob du den Text verständlich und sinnvoll vermittelst. Das kannst du gezielt üben.","goals":["Du kannst erklären, warum Sprachkenntnis vor der Artikulation kommt.","Du kannst die Rolle von Konsonanten und Vokalen für die Verständlichkeit beschreiben.","Du kannst Übungen nennen, mit denen du deine Aussprache verbesserst."]},
+"keyPoints":[
+"Zuerst die Aussprache der Gesangssprache kennen, dann an der Artikulation arbeiten.",
+"Konsonanten sind der Rahmen: Bei Riffs müssen sie stabil bleiben.",
+"Nuscheln am Wortende macht den Text unverständlich.",
+"Innerhalb eines Songs nicht zwischen britischem und amerikanischem Englisch wechseln.",
+"Undeutliche Artikulation ist im Pop nur als bewusstes Stilmittel sinnvoll.",
+"Mimik, Gestik und Körpersprache helfen live, den Textinhalt zu vermitteln."
+],
+"examples":[
+{"concept":"Britisch vs. amerikanisch","example":"„matter“: Britisch klingt das Doppel-t wie ein deutsches t. Amerikanisch klingt es eher wie ein d, also „madder“."},
+{"concept":"Helles vs. dunkles l","example":"„love“ oder „bell“: Britisch ein leichtes, helles l, amerikanisch ein dunkles, dickes l."},
+{"concept":"Perkussive Phrase","example":"In einer rhythmischen Stelle kürzt du die Vokale. Die Konsonanten sprichst du präzise und kraftvoll. Die Phrase klingt wie ein Schlagzeug."},
+{"concept":"Bewusster Stil","example":"Herbert Grönemeyer und Bob Dylan artikulieren eigenwillig. Das wirkt als Markenzeichen, weil es bewusst eingesetzt wird."}
+],
+"story":{"title":"Dein Auftritt im Probenraum","setting":"Du bereitest ein englisches Lied für den Musikvortrag vor. Deine Lehrerin hört bei der Probe zu.","ending":"Bei der Prüfung verstehen alle deinen Text. Deine Lehrerin nickt: klare Konsonanten, einheitliche Aussprache, echte Botschaft.","scenes":[
+{"heading":"Der erste Durchlauf","narration":["Du singst den Refrain. Die Wortenden verschwinden, aus „feel“ wird fast nur „fee“.","Deine Lehrerin fragt: „Worum geht es in dem Lied?“ Die Mitschüler zucken mit den Schultern."],"challenge":{"prompt":"Was ist das Hauptproblem?","options":["Du nuschelst die Wortenden, der Text geht verloren.","Du singst zu hoch.","Das Lied ist zu lang."],"answer":0,"explain":"Nuscheln am Wortende kann cool klingen, ist aber sinnlos, wenn niemand den Text versteht."}},
+{"heading":"Zwei Englisch-Varianten","narration":["In Strophe 1 singst du „matter“ mit hartem t. In Strophe 2 rutscht dir „madder“ heraus."],"challenge":{"prompt":"Was solltest du tun?","options":["Beide Varianten mischen, das wirkt lebendig.","Eine Variante wählen und im ganzen Song dabei bleiben.","Das Wort ganz weglassen."],"answer":1,"explain":"Innerhalb eines Gesangs soll man nicht zwischen britischer und amerikanischer Aussprache wechseln."}},
+{"heading":"Das Riff","narration":["Am Schluss umspielst du einen Ton mit einem langen Riff. Dabei verschwimmt das Wort komplett."],"challenge":{"prompt":"Woran hältst du dich fest, damit das Wort verständlich bleibt?","options":["An möglichst offenen Vokalen.","An einem lauteren Einsatz.","An stabilen Konsonanten als Rahmen."],"answer":2,"explain":"Beim Riffen passt sich die Artikulation der Melodie an. Die Konsonanten müssen als Rahmen stabil bleiben."}},
+{"heading":"Üben zu Hause","narration":["Du willst deine Artikulation verbessern, hast aber keine Lust auf trockene Zungenbrecher."],"challenge":{"prompt":"Welche Übung passt?","options":["Dich aufnehmen und verschiedene Varianten vergleichen.","Nur noch leise singen.","Den Text gar nicht mehr anschauen."],"answer":0,"explain":"Sich selbst aufnehmen und Varianten ausprobieren ist eine empfohlene Übung, ebenso Vorbilder analysieren."}},
+{"heading":"Auf der Bühne","narration":["Bei der Prüfung steht das Publikum direkt vor dir. Im Lied geht es um Abschied."],"challenge":{"prompt":"Was hilft live zusätzlich, den Inhalt zu vermitteln?","options":["Ein lauteres Mikrofon.","Mimik, Gestik und Körpersprache.","Schneller singen."],"answer":1,"explain":"Mimik, Gestik und Körpersprache unterstützen live die Vermittlung des Textinhalts."}}
+]},
+"terms":[
+{"term":"Artikulation","definition":"Das Formen von Lauten mit Zunge, Lippen, Zähnen, Gaumen und Kiefer."},
+{"term":"Aussprache","definition":"Wie Laute in einer bestimmten Sprache klingen. Grundlage für jede Artikulationsarbeit."},
+{"term":"Konsonanten","definition":"Laute wie k, t, s, l. Sie bilden den stabilen Rahmen eines Wortes."},
+{"term":"Vokale","definition":"Laute wie a, e, o. Ihren Klang färbst du heller oder dunkler."},
+{"term":"Riff","definition":"Umspielen eines Tons mit mehreren Tönen auf einer Silbe."},
+{"term":"Phrasierung","definition":"Wie du eine musikalische Phrase gestaltest, auch rhythmisch über die Artikulation."},
+{"term":"Weicher Gaumen","definition":"Durch Heben oder Senken verändert er den Klang von nasal bis oral."}
+],
+"facts":[
+{"statement":"Man sollte die Aussprache der Gesangssprache kennen, bevor man an der Artikulation feilt.","isTrue":true,"explain":"Sprachkenntnis ist laut Quelle die Basis."},
+{"statement":"Innerhalb eines Songs britisch und amerikanisch zu mischen, wird empfohlen.","isTrue":false,"explain":"Man soll in einem Gesang bei einer Variante bleiben."},
+{"statement":"Bei Riffs müssen die Konsonanten als Rahmen stabil bleiben.","isTrue":true,"explain":"Sonst leidet die Verständlichkeit."},
+{"statement":"Undeutliche Artikulation ist im Pop immer ein Fehler.","isTrue":false,"explain":"Bewusst eingesetzt kann sie ein Stilmittel sein."},
+{"statement":"Im Studio fällt Mimik als Vermittlungskanal weg.","isTrue":true,"explain":"Dort muss die sprachliche Artikulation allein überzeugen."},
+{"statement":"Gleiche Buchstaben klingen in allen Sprachen gleich.","isTrue":false,"explain":"Vokale und Konsonanten werden je nach Sprache anders geformt."},
+{"statement":"Für perkussive Phrasen werden Vokale kürzer und Konsonanten präziser.","isTrue":true,"explain":"So wirkt die Phrase rhythmischer."},
+{"statement":"Die klassische Gesangstechnik ist das beste Vorbild für jeden Popsong.","isTrue":false,"explain":"Sie zielt auf ein einheitliches Klangideal und taugt für Pop nur eingeschränkt."}
+],
+"quiz":[
+{"question":"Was ist der erste Schritt zu guter Artikulation?","options":["Hohe Töne üben","Die Aussprache der Gesangssprache kennen","Lauter singen","Mehr Riffs einbauen"],"answer":1,"explain":"Erst die Aussprache, dann die Artikulation."},
+{"question":"Welche Laute bilden den Rahmen eines Wortes?","options":["Vokale","Pausen","Atemgeräusche","Konsonanten"],"answer":3,"explain":"Konsonanten sind der stabile Rahmen."},
+{"question":"Wie klingt „matter“ im amerikanischen Englisch?","options":["Eher wie „madder“","Mit hartem deutschem t","Ganz ohne t","Wie „matta“ mit langem a"],"answer":0,"explain":"Amerikanisch klingt das Doppel-t wie ein d."},
+{"question":"Wann ist undeutliches Singen im Pop vertretbar?","options":["Wenn man den Text vergessen hat","Nie","Wenn es bewusst als Stilmittel eingesetzt wird","Nur im Studio"],"answer":2,"explain":"Entscheidend ist der bewusste Einsatz."},
+{"question":"Womit färbst du Vokale heller oder dunkler?","options":["Nur mit der Lautstärke","Mit Zunge, Lippen, Kiefer und Kehlkopf","Nur mit dem Atem","Mit dem Tempo"],"answer":1,"explain":"Diese Artikulatoren verändern die Vokalfarbe."},
+{"question":"Was hilft live zusätzlich beim Textverständnis?","options":["Hall-Effekt","Mimik und Gestik","Schnelleres Tempo","Leiseres Singen"],"answer":1,"explain":"Körpersprache vermittelt Inhalte mit."}
+],
+"cloze":[
+{"sentence":"Beim Riffen müssen die ___ als Rahmen stabil bleiben.","answer":"Konsonanten","hint":"k, t, s …"},
+{"sentence":"Nuscheln am ___ macht englische Texte oft unverständlich.","answer":"Wortende","hint":"Wo das Wort aufhört"},
+{"sentence":"Im Studio fehlt der visuelle Kanal, deshalb muss die ___ allein überzeugen.","answer":"Artikulation","hint":"Formen der Laute"},
+{"sentence":"Durch Heben oder Senken des weichen ___ ändert sich der Klang von nasal bis oral.","answer":"Gaumens","hint":"Oben im Mund"},
+{"sentence":"Für perkussive Phrasen werden die ___ kürzer gesungen.","answer":"Vokale","hint":"a, e, i, o, u"}
+],
+"sequences":[{"prompt":"Bring die Schritte zu besserer Aussprache in eine sinnvolle Reihenfolge.","items":["Aussprache der Gesangssprache lernen","Konsonanten langsam sprechen und spüren","Vorbilder anhören und analysieren","Sich aufnehmen und Varianten vergleichen"]}],
+"exam":[
+{"question":"Du singst ein deutsches Lied, aber deine Phrasierung wird als „undeutsch“ kritisiert. Welche Überlegung ist am sinnvollsten?","options":["Phrasierung ist egal, nur Töne zählen.","Prüfen, ob der Text trotz deiner Phrasierung verständlich bleibt und ob du sie bewusst einsetzt.","Sofort auf Englisch wechseln.","Alle Konsonanten weglassen."],"answer":1,"explain":"Eigenwillige Artikulation ist erlaubt, wenn sie bewusst ist und der Text ankommt."},
+{"question":"In einem Riff verschwimmt dein Wort. Welche Korrektur ist am wirksamsten?","options":["Längere Vokale","Konsonanten am Anfang und Ende klar setzen","Mehr Töne ins Riff packen","Lauter atmen"],"answer":1,"explain":"Stabile Konsonanten halten das Wort verständlich."},
+{"question":"Du nimmst ein Lied im Studio auf. Was ändert sich gegenüber dem Live-Auftritt?","options":["Mimik wird wichtiger.","Die Aussprache muss ohne Körpersprache überzeugen.","Konsonanten werden unwichtig.","Man darf Sprachvarianten mischen."],"answer":1,"explain":"Im Studio fehlt der visuelle Kanal."},
+{"question":"Eine Mitschülerin singt amerikanisches Englisch, aber ein britisch helles l in „bell“. Was ist dein Rat?","options":["Das ist ideal.","Bei einer Variante bleiben, also hier ein dunkles l.","Das l ganz weglassen.","Das Wort auf Deutsch singen."],"answer":1,"explain":"Amerikanisch klingt das l dunkel. Varianten nicht mischen."},
+{"question":"Ein rhythmischer Rap-ähnlicher Teil klingt matschig. Was hilft?","options":["Vokale verlängern","Vokale kürzen, Konsonanten präzise und kraftvoll","Leiser singen","Ohne Text summen"],"answer":1,"explain":"So wird die Phrase perkussiv und klar."},
+{"question":"Warum taugt die klassische Technik nur bedingt für Pop?","options":["Sie benutzt keine Vokale.","Sie zielt auf ein einheitliches Klangideal.","Sie ist zu leise.","Sie verbietet Konsonanten."],"answer":1,"explain":"Das einheitliche Klangideal passt nicht zu jedem Popstil."}
+]
+},
+{
+"title":"Improvisation: Einfallsreichtum mit Bezug zum Grundmuster","emoji":"🎹","lernziele":["musik-03"],
+"sources":[{"source":1,"location":"Allgemeines, Historische Entwicklung, Jazz, Rock"}],
+"overview":[
+"Bei einer **Improvisation** entsteht die Musik während des Spielens. Sie ist vorher nicht oder kaum notiert.",
+"Frei heisst nicht beliebig. Meist liegt ein **Gerüst** zugrunde: eine Akkordfolge oder eine Melodie.",
+"Im Barock spielte man nach dem **Generalbass**. Der bezifferte Bass gab Basslinie und Akkorde vor.",
+"Im Jazz ist Improvisation ein Kernmerkmal. Im **Bebop** wurde das Spiel über Akkordfolgen sehr komplex.",
+"Ein Bild aus Jazz und Rock: **Licks** sind das Vokabular, Harmonielehre ist die Grammatik."
+],
+"intro":{"hook":"Improvisieren ist wie ein Gespräch: Du erfindest die Sätze spontan, aber die Grammatik bleibt.","why":"Im Musikvortrag zeigst du, dass du Ideen hast und trotzdem hörbar beim Thema oder Grundmuster bleibst.","goals":["Du kannst Improvisation definieren.","Du kannst typische Grundmuster nennen, über die improvisiert wird.","Du kannst erklären, woher Ideen für eine Improvisation kommen."]},
+"keyPoints":[
+"Improvisation entsteht während der Ausführung aus spontanem Einfall.",
+"Meist bildet eine Akkordfolge oder eine Melodie das Gerüst.",
+"Im Barock improvisierte man über einen bezifferten Bass (Generalbass).",
+"Ein Thema kann aus dem Spiel heraus entstehen und variiert werden.",
+"Quellen für Ideen: vorgefertigte Licks, im Spiel gefundene Wendungen und Zitate.",
+"Free Jazz versucht ein voraussetzungsloses Spiel – ein Extremfall."
+],
+"examples":[
+{"concept":"Generalbass","example":"Ein Cembalist sieht nur die Basslinie mit Ziffern. Daraus erfindet er die Akkorde und Verzierungen live."},
+{"concept":"Akkordfolge im Jazz","example":"Charlie Parker improvisierte im Bebop über komplexe Akkordfolgen. Seine Soli stehen heute transkribiert im „Omnibook“."},
+{"concept":"Thema und Variation","example":"In Beethovens Fantasie op. 77 entsteht ein Thema aus dem freien Spiel und wird dann variiert."},
+{"concept":"Kadenz","example":"Im Solokonzert war die Kadenz ursprünglich improvisiert. Später schrieben Mozart und Beethoven sie zunehmend aus."}
+],
+"story":{"title":"Dein Solo im Combo-Test","setting":"Du spielst im Musikvortrag ein Solo über eine feste Akkordfolge. Die Band begleitet dich.","ending":"Dein Solo klingt frisch, aber man hört jederzeit, wo ihr in der Form seid. Genau das ist gefragt.","scenes":[
+{"heading":"Die Vorgabe","narration":["Die Band spielt eine Akkordfolge in Schleife. Du sollst darüber improvisieren."],"challenge":{"prompt":"Was ist hier dein Grundmuster?","options":["Die Akkordfolge","Die Lautstärke der Band","Die Länge deines Solos"],"answer":0,"explain":"Meist bildet eine Akkordfolge oder Melodie das Gerüst der Improvisation."}},
+{"heading":"Die Ideenkiste","narration":["Dir fällt nichts ein. Du erinnerst dich an eine kurze Phrase, die du oft geübt hast."],"challenge":{"prompt":"Was ist so eine geübte Phrase im Jazz- und Rockjargon?","options":["Eine Kadenz","Ein Lick","Ein Bordun"],"answer":1,"explain":"Licks sind das Vokabular der Improvisation."}},
+{"heading":"Ein Zitat","narration":["Du baust kurz die Melodie des Stücks ins Solo ein und veränderst sie dann."],"challenge":{"prompt":"Was zeigst du damit?","options":["Dass du das Stück nicht kennst","Bezug zum Thema plus eigene Idee","Dass du keine Akkorde brauchst"],"answer":1,"explain":"Zitate und Varianten des Themas verbinden Einfall mit Bezug zum Thema."}},
+{"heading":"Der Ausreisser","narration":["Ein Mitschüler spielt danach völlig frei, ohne jeden Bezug zur Akkordfolge."],"challenge":{"prompt":"Wie nennt man voraussetzungsloses Improvisieren als Stilrichtung?","options":["Bebop","Generalbass","Free Jazz"],"answer":2,"explain":"Free Jazz versucht ein voraussetzungsloses Spiel. Im Prüfungsauftrag ist aber Bezug zum Grundmuster gefragt."}}
+]},
+"terms":[
+{"term":"Improvisation","definition":"Musik, die während der Ausführung entsteht und vorher nicht oder kaum notiert ist."},
+{"term":"Generalbass","definition":"Bezifferter Bass im Barock, der Basslinie und Akkorde vorgibt."},
+{"term":"Kadenz (im Solokonzert)","definition":"Solistische Passage, ursprünglich improvisiert, später oft ausgeschrieben."},
+{"term":"Lick","definition":"Kurze, eingeübte Phrase – das Vokabular der Improvisation."},
+{"term":"Bordun","definition":"Gehaltener Begleitton, im Mittelalter meist über dem Grundton."},
+{"term":"Diminution","definition":"Verzierende Auflösung einer Melodie in kleinere Notenwerte, typisch in der Renaissance."},
+{"term":"Scat","definition":"Lautmalerisches Singen im Jazz, das Instrumente nachahmt."}
+],
+"facts":[
+{"statement":"Improvisierte Musik ist vorher nicht oder kaum notiert.","isTrue":true,"explain":"Sie entsteht während der Ausführung."},
+{"statement":"Im Barock war vorbereitete Literatur bei Organistenprüfungen besonders erwünscht.","isTrue":false,"explain":"Sie war verpönt, geprüft wurde auch das Improvisieren von Fugen."},
+{"statement":"Charlie Parker gilt als Wegbereiter des Bebop.","isTrue":true,"explain":"Im Bebop wurde das Spiel über Akkordfolgen sehr komplex."},
+{"statement":"Die Kadenz im Solokonzert war von Anfang an immer ausgeschrieben.","isTrue":false,"explain":"Sie war zunächst improvisiert."},
+{"statement":"Johann Sebastian Bach war für seine Orgelimprovisation berühmt.","isTrue":true,"explain":"Bekannt ist auch der Wettstreit mit Louis Marchand."},
+{"statement":"Im Free Jazz liegt immer eine feste Akkordfolge zugrunde.","isTrue":false,"explain":"Free Jazz versucht ein voraussetzungsloses Spiel."},
+{"statement":"Liturgisches Improvisieren ist bis heute ein Hauptfach der Kirchenmusik.","isTrue":true,"explain":"Orgelimprovisation hat eine lebendige Tradition."},
+{"statement":"Im New-Orleans-Jazz improvisierte immer nur ein Musiker gleichzeitig.","isTrue":false,"explain":"Mindestens sechs Musiker konnten gleichzeitig improvisieren."}
+],
+"quiz":[
+{"question":"Was bildet in europäischer Musik und Jazz meist das Gerüst einer Improvisation?","options":["Eine Akkordfolge oder Melodie","Nur der Rhythmus","Der Text","Die Lautstärke"],"answer":0,"explain":"Harmonisches Gerüst oder Melodie."},
+{"question":"Was gab der bezifferte Bass im Barock vor?","options":["Nur das Tempo","Den Gesangstext","Basslinie und Akkorde","Die Instrumentierung"],"answer":2,"explain":"Darüber wurde improvisiert."},
+{"question":"Was sind nach Peter Autschbach Licks?","options":["Die Grammatik","Das Vokabular","Die Form","Die Harmonielehre"],"answer":1,"explain":"Harmonielehre ist die Grammatik."},
+{"question":"Welche Quelle für Ideen nennt Autschbach NICHT?","options":["Vorgefertigte Licks","Im Spiel gefundene Wendungen","Zitate","Würfeln der Töne"],"answer":3,"explain":"Genannt werden Licks, Wendungen und Zitate."},
+{"question":"In welchem Jazzstil erreichte das Improvisieren über Akkordfolgen hohe Komplexität?","options":["Free Jazz","Bebop","Scat","Gamelan"],"answer":1,"explain":"Bebop mit Charlie Parker."},
+{"question":"Wie strukturieren arabische, türkische und indische Musik Improvisationen?","options":["Durch Generalbass","Durch Tonleitermodelle und rhythmische Muster","Durch ausgeschriebene Kadenzen","Gar nicht"],"answer":1,"explain":"Modelle und Muster bilden das Gerüst."}
+],
+"cloze":[
+{"sentence":"Im Barock improvisierte man über den ___.","answer":"Generalbass","hint":"Bezifferter Bass"},
+{"sentence":"Licks sind das Vokabular, ___ ist die Grammatik.","answer":"Harmonielehre","hint":"Lehre von den Akkorden"},
+{"sentence":"Die Soli von Charlie Parker sind im ___ transkribiert.","answer":"Omnibook","hint":"Sammlung von 1978"},
+{"sentence":"Im ___ versucht man ein voraussetzungsloses Spiel.","answer":"Free Jazz","hint":"Freiester Jazzstil"},
+{"sentence":"Die ___ im Solokonzert war zunächst improvisiert.","answer":"Kadenz","hint":"Solostelle vor dem Schluss"}
+],
+"sequences":[],
+"exam":[
+{"question":"Du improvisierst über eine Akkordfolge. Was zeigt am besten Einfallsreichtum UND Bezug zum Grundmuster?","options":["Eine Tonleiter auf und ab spielen","Das Thema zitieren und dann über die Akkorde variieren","Völlig frei ohne Akkordbezug spielen","Ein ausgeschriebenes Solo auswendig vortragen"],"answer":1,"explain":"Zitat plus Variation verbindet Idee und Bezug."},
+{"question":"Warum war die Fantasiermaschine von 1752 für die Improvisation interessant?","options":["Sie sollte Improvisationen aufzeichnen.","Sie ersetzte den Generalbass.","Sie komponierte Kadenzen.","Sie stimmte Orgeln."],"answer":0,"explain":"Johann Friedrich Unger wollte Improvisationen festhalten. Sie setzte sich nicht durch."},
+{"question":"Bei „So What“ (Miles Davis, 1959) wird analysiert, wer wie frei spielt. Welche Aussage passt?","options":["Bass und Klavier sind am freiesten.","Die Melodie ist am freiesten, Bass und Klavier variieren nur minimal.","Alle spielen exakt gleich.","Niemand improvisiert."],"answer":1,"explain":"Bass und Klavier bewegen sich nur in der Mikrovarianz."},
+{"question":"Wie kann ein Thema in einer Improvisation entstehen, laut Beispiel Beethoven op. 77?","options":["Es wird vorher notiert.","Es entsteht aus dem spontanen Spiel und wird dann variiert.","Es wird aus einem Lehrbuch kopiert.","Es entsteht nur im Generalbass."],"answer":1,"explain":"Das Thema eignet sich danach zur Variation."},
+{"question":"Was unterscheidet Free Jazz von einer Prüfungsimprovisation mit Grundmuster?","options":["Free Jazz verzichtet auf ein vorgegebenes Gerüst.","Free Jazz nutzt immer den Generalbass.","Free Jazz ist komplett notiert.","Es gibt keinen Unterschied."],"answer":0,"explain":"Free Jazz versucht voraussetzungsloses Spiel."},
+{"question":"Wie lernten Jazzmusiker ursprünglich improvisieren?","options":["Nur aus Lehrbüchern","Durch Zuhören und Nachspielen","Durch Generalbassprüfungen","Gar nicht, sie spielten nur Noten"],"answer":1,"explain":"Erst später kamen Transkriptionen und Lick-Sammlungen dazu."}
+]
+}
+]}]}

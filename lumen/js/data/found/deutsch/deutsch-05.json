@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Duden und Nachschlagewerke gezielt nutzen","emoji":"📚","summary":"Wie du das richtige Nachschlagewerk wählst, Wörter unter ihrer Grundform findest und weisst, welche Regeln heute wirklich gelten.","sources":[{"kind":"url","name":"Duden – Wikipedia","url":"https://de.wikipedia.org/wiki/Duden"},{"kind":"url","name":"Lemma (Lexikographie) – Wikipedia","url":"https://de.wikipedia.org/wiki/Lemma_(Lexikographie)"}]},
+"groups":[{"title":"Hilfsmittel gezielt gebrauchen","blocks":[{
+"title":"Duden & Co.: schnell das Richtige finden","emoji":"🔎","lernziele":["deutsch-05"],
+"sources":[{"source":1,"location":"Duden-Reihe, Rechtschreibreform, Duden online"},{"source":2,"location":"Definition, Zitierform, Lemmatisierung"}],
+"overview":[
+"Der **Duden** ist zuerst ein Rechtschreibwörterbuch. Der Name ist so bekannt, dass viele jedes Rechtschreibwörterbuch einfach „Duden“ nennen.",
+"Unter der Marke gibt es eine Reihe mit **12 Bänden**. Band 1 ist der Rechtschreibduden. Andere Bände behandeln Grammatik, Fremdwörter, Aussprache, Herkunft, Synonyme oder Zweifelsfälle. Wer die Frage kennt, wählt den passenden Band.",
+"Ein Wörterbuch ordnet Wörter unter ihrer **Grundform** ein. Diese Grundform heisst Lemma oder Stichwort. Nomen stehen im Nominativ Singular, Verben im Infinitiv. „trifft“ suchst du also unter „treffen“.",
+"Seit der Reform von 1996 gilt die **amtliche Regelung** des Rats für deutsche Rechtschreibung. Der Duden setzt sie um, ist aber nicht mehr selbst die Norm. Andere Wörterbücher wie der Wahrig haben grundsätzlich den gleichen Rang.",
+"Gibt es zwei erlaubte Schreibungen, markiert der Duden eine **Empfehlung**, etwa „Fantasie“ statt „Phantasie“. Duden online ist seit 2011 kostenlos und zeigt auch Aussprache, Herkunft, Synonyme und Flexionstabellen."
+],
+"intro":{"hook":"Du schreibst „Phantasie“ in deinen Aufsatz. Ist das falsch? Ein Blick ins richtige Nachschlagewerk klärt das in zehn Sekunden.","why":"An der Matura musst du Zweifel schnell und sicher klären. Das klappt nur, wenn du weisst, wo und unter welcher Form du suchen musst.","goals":["Du kannst für eine Sprachfrage den passenden Duden-Band wählen.","Du kannst ein Wort auf seine Grundform (Lemma) zurückführen und so finden.","Du kannst erklären, welche Rechtschreibregeln heute verbindlich sind."]},
+"keyPoints":[
+"Der Duden ist ein Rechtschreibwörterbuch; die Reihe umfasst 12 Bände.",
+"Band 1 = Rechtschreibung, Band 4 = Grammatik, Band 5 = Fremdwörter, Band 9 = Zweifelsfälle.",
+"Das Lemma ist die Grundform, unter der ein Wort im Nachschlagewerk steht.",
+"Nomen sucht man im Nominativ Singular, Verben im Infinitiv.",
+"Seit 1996 ist die amtliche Regelung massgebend, nicht der Duden selbst.",
+"Bei zwei erlaubten Schreibungen zeigt die Dudenempfehlung die bevorzugte Variante."
+],
+"examples":[
+{"concept":"Grundform finden","example":"„traf“, „treffe“, „trifft“ und „treffen“ stehen alle unter dem Lemma „treffen“."},
+{"concept":"Nomen im Singular","example":"„Mäuse“ findest du in einem normalen Wörterbuch unter „Maus“."},
+{"concept":"Passender Band","example":"Woher kommt ein Wort? Das klärt Band 7, das Herkunftswörterbuch."},
+{"concept":"Dudenempfehlung","example":"„Fantasie“ und „Phantasie“ sind beide erlaubt. Der Duden empfiehlt „Fantasie“."}
+],
+"story":{"title":"Die Nacht vor der Abgabe","setting":"Du sitzt am Schreibtisch. Morgen musst du deinen Maturaaufsatz abgeben. Neben dir liegen der Laptop und das Regal mit Nachschlagewerken.","ending":"Um Mitternacht ist der Text sauber. Du hast nicht geraten, sondern gezielt nachgeschlagen.","scenes":[
+{"heading":"Das Verb im Präteritum","narration":["Du hast geschrieben: „Sie traf eine Entscheidung.“ Du willst die Bedeutung von „traf“ genau prüfen.","Im Wörterbuch steht aber kein Eintrag „traf“."],"challenge":{"prompt":"Unter welchem Stichwort suchst du?","options":["traf","treffen","Treffer"],"answer":1,"explain":"Verben stehen im Infinitiv. „traf“ ist eine Form des Lemmas „treffen“."}},
+{"heading":"Der Fremdwort-Zweifel","narration":["In deinem Text steht ein Fremdwort. Du verstehst seine Bedeutung nicht ganz.","Auf dem Regal stehen mehrere Duden-Bände."],"challenge":{"prompt":"Welchen Band nimmst du?","options":["Band 3, das Bildwörterbuch","Band 12, Zitate und Aussprüche","Band 5, das Fremdwörterbuch"],"answer":2,"explain":"Band 5 ist das Fremdwörterbuch. Dort stehen Fremdwörter mit ihrer Bedeutung."}},
+{"heading":"Zwei Schreibungen","narration":["Du schreibst „Phantasie“. Deine Kollegin sagt, das sei falsch.","Duden online zeigt dir zwei erlaubte Varianten."],"challenge":{"prompt":"Was stimmt?","options":["Beide sind erlaubt, der Duden empfiehlt „Fantasie“.","Nur „Phantasie“ ist erlaubt.","Nur „Fantasie“ ist erlaubt."],"answer":0,"explain":"Bei amtlich zugelassenen Varianten gibt der Duden eine Empfehlung. „Phantasie“ ist nicht falsch."}},
+{"heading":"Der Streit um die Regel","narration":["Ein Kollege meint: „Was im Duden steht, ist Gesetz.“","Du willst wissen, wer die Rechtschreibung heute festlegt."],"challenge":{"prompt":"Was antwortest du?","options":["Der Duden allein bestimmt die Regeln.","Massgebend ist die amtliche Regelung des Rats für deutsche Rechtschreibung.","Jede Schule legt eigene Regeln fest."],"answer":1,"explain":"Seit der Reform von 1996 ist das Dudenmonopol gebrochen. Die amtliche Regelung gilt."}},
+{"heading":"Die Mehrzahl","narration":["Du suchst die Bedeutung von „Mäuse“ in einem allgemeinen Wörterbuch.","Unter „Mäuse“ findest du nichts."],"challenge":{"prompt":"Wo schaust du nach?","options":["Unter „Mäusen“","Unter „Mäuse“ in einem anderen Band","Unter „Maus“"],"answer":2,"explain":"Nomen stehen im Nominativ Singular. Die Grundform ist „Maus“."}}
+]},
+"terms":[
+{"term":"Lemma","definition":"Grundform eines Wortes, unter der es im Nachschlagewerk steht; auch Stichwort genannt."},
+{"term":"Zitierform","definition":"Die per Konvention festgelegte Form, mit der man ein Wort nennt, z. B. der Infinitiv bei Verben."},
+{"term":"Lemmatisierung","definition":"Rückführung der gebeugten Formen auf eine Grundform und Ordnen der Lemmata."},
+{"term":"Lemmastrecke","definition":"Eine Folge unmittelbar aufeinanderfolgender Lemmata."},
+{"term":"Dudenempfehlung","definition":"Vom Duden bevorzugte Schreibung, wenn amtlich mehrere Varianten erlaubt sind."},
+{"term":"Amtliche Regelung","definition":"Vom Rat für deutsche Rechtschreibung erarbeitetes Regelwerk; seit 1996 massgebend statt des Dudens."}
+],
+"facts":[
+{"statement":"Verben stehen im Wörterbuch im Infinitiv.","isTrue":true,"explain":"Im Deutschen ist der Infinitiv die Zitierform der Verben, z. B. „träumen“."},
+{"statement":"Band 1 der Duden-Reihe ist die Grammatik.","isTrue":false,"explain":"Band 1 ist die Rechtschreibung. Die Grammatik ist Band 4."},
+{"statement":"Seit 1996 ist der Duden nicht mehr selbst die verbindliche Norm.","isTrue":true,"explain":"Mit der Reform wurde das Dudenmonopol gebrochen; massgebend ist die amtliche Regelung."},
+{"statement":"Nomen sucht man im Wörterbuch im Plural.","isTrue":false,"explain":"Nomen stehen im Nominativ Singular, also „Maus“ statt „Mäuse“."},
+{"statement":"Duden online ist seit 2011 kostenlos nutzbar.","isTrue":true,"explain":"Seit dem 2. Mai 2011 ist das Angebot auf duden.de kostenlos."},
+{"statement":"Der Wahrig hat nach 1996 grundsätzlich weniger Gewicht als der Duden.","isTrue":false,"explain":"Alternative Wörterbücher wie der Wahrig haben prinzipiell den gleichen Stellenwert."},
+{"statement":"Das Herkunftswörterbuch ist Band 7 der Duden-Reihe.","isTrue":true,"explain":"Band 7 ist das Herkunftswörterbuch."},
+{"statement":"Bei zwei erlaubten Schreibungen ist die nicht empfohlene Variante ein Fehler.","isTrue":false,"explain":"Beide Varianten sind amtlich zugelassen. Die Empfehlung zeigt nur die bevorzugte."}
+],
+"quiz":[
+{"question":"Was ist ein Lemma?","options":["Eine Abkürzung im Wörterbuch","Die Grundform, unter der ein Wort im Nachschlagewerk steht","Ein Beispielsatz zu einem Wort","Die Herkunft eines Wortes"],"answer":1,"explain":"Das Lemma ist die Grundform bzw. das Stichwort eines Eintrags."},
+{"question":"Unter welchem Lemma steht „trifft“?","options":["trifft","Treffen","getroffen","treffen"],"answer":3,"explain":"Verben werden im Infinitiv aufgeführt: „treffen“."},
+{"question":"Welcher Duden-Band hilft bei sprachlichen Zweifelsfällen?","options":["Band 9","Band 2","Band 6","Band 11"],"answer":0,"explain":"Band 9 ist das Wörterbuch der sprachlichen Zweifelsfälle."},
+{"question":"Wer erarbeitet die heute verbindlichen Rechtschreibregeln?","options":["Der Dudenverlag","Der Verein Deutsche Sprache","Der Rat für deutsche Rechtschreibung","Jede Kantonsschule"],"answer":2,"explain":"Der Duden beruht auf den amtlichen Regeln des Rats für deutsche Rechtschreibung."},
+{"question":"Du suchst ein Wort mit ähnlicher Bedeutung. Welcher Band passt?","options":["Band 6, Aussprachewörterbuch","Band 8, Synonymwörterbuch","Band 7, Herkunftswörterbuch","Band 3, Bildwörterbuch"],"answer":1,"explain":"Synonyme, also Wörter mit ähnlicher Bedeutung, stehen in Band 8."},
+{"question":"Was zeigt Duden online laut Verlag neben der Schreibung?","options":["Nur die Worttrennung","Übersetzungen in viele Sprachen","Gebrauch, Aussprache, Herkunft und Synonyme","Nur Zitate berühmter Personen"],"answer":2,"explain":"Duden online bietet Hinweise zu Gebrauch, Aussprache, Herkunft und Synonymen sowie Flexionstabellen."}
+],
+"cloze":[
+{"sentence":"Verben stehen im Wörterbuch im ___.","answer":"Infinitiv","hint":"Grundform wie „träumen“"},
+{"sentence":"Nomen stehen im Wörterbuch im Nominativ ___.","answer":"Singular","hint":"Einzahl"},
+{"sentence":"Die Grundform eines Wortes im Nachschlagewerk heisst ___.","answer":"Lemma","hint":"Auch Stichwort genannt"},
+{"sentence":"Der Duden empfiehlt die Schreibung ___ statt „Phantasie“.","answer":"Fantasie","hint":"Mit F"},
+{"sentence":"Die Grammatik ist Band ___ der Duden-Reihe.","answer":"4","hint":"Eine Zahl zwischen 1 und 12"}
+],
+"sequences":[
+{"prompt":"Ordne die Duden-Bände nach ihrer Bandnummer, beginnend mit der kleinsten.","items":["Die deutsche Rechtschreibung","Die Grammatik","Das Fremdwörterbuch","Das Wörterbuch der sprachlichen Zweifelsfälle"]}
+],
+"exam":[
+{"question":"In einem Text steht „Die Kinder träumten von Mäusen.“ Unter welchen Lemmata findest du „träumten“ und „Mäusen“?","options":["träumten und Mäusen","träumen und Mäuse","Traum und Mäusen","träumen und Maus"],"answer":3,"explain":"Verben stehen im Infinitiv (träumen), Nomen im Nominativ Singular (Maus)."},
+{"question":"Eine Lehrperson streicht „Phantasie“ als Fehler an. Wie argumentierst du korrekt?","options":["Beide Schreibungen sind amtlich zugelassen; „Fantasie“ ist nur die Dudenempfehlung.","„Phantasie“ ist die einzige richtige Schreibung.","Der Duden ist seit 1996 abgeschafft.","Die Schreibung ist frei wählbar, es gibt keine Regeln."],"answer":0,"explain":"Bei amtlich zugelassenen Varianten markiert der Duden nur eine bevorzugte Form."},
+{"question":"Du willst wissen, wie ein Fremdwort betont und ausgesprochen wird. Welcher Band ist am gezieltesten?","options":["Band 2, Stilwörterbuch","Band 6, Aussprachewörterbuch","Band 10, Bedeutungswörterbuch","Band 12, Zitate und Aussprüche"],"answer":1,"explain":"Für Aussprache ist Band 6, das Aussprachewörterbuch, gemacht."},
+{"question":"Ein Mitschüler sagt: „Wenn Wahrig und Duden verschieden sind, gilt immer der Duden.“ Was stimmt?","options":["Richtig, der Duden ist seit 1955 überall verbindlich.","Richtig, weil der Duden das älteste Wörterbuch ist.","Falsch, massgebend ist die amtliche Regelung; beide Wörterbücher haben grundsätzlich gleichen Rang.","Falsch, es gilt immer der Wahrig."],"answer":2,"explain":"Seit 1996 entscheidet die amtliche Regelung; das Dudenmonopol ist gebrochen."},
+{"question":"In einem Universalwörterbuch suchst du „Maus“ im Sinn des Eingabegeräts. Wie ist dieser Eintrag laut Quelle typischerweise benannt?","options":["Mäuse","Maus (Computer)","Computermäuse","Maus²"],"answer":1,"explain":"In einem Universalwörterbuch wird die Bedeutung zur Unterscheidung ergänzt, etwa „Maus (Computer)“."},
+{"question":"Du hast „traf“, „treffe“, „trifft“ und „treffen“ im Text. Wie viele verschiedene Lemmata sind das?","options":["Eines","Zwei","Drei","Vier"],"answer":0,"explain":"Alle vier Formen lassen sich auf das eine Lemma „treffen“ zurückführen."}
+]
+}]}]}

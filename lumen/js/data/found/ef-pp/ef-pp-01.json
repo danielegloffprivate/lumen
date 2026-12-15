@@ -1,0 +1,1013 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Wahlwerk: Schlüsselbegriffe, Textstruktur und Argumentationsweise zeigen",
+  "emoji": "🔍",
+  "summary": "Wie du einen vorgelegten Textausschnitt erschliesst: Schlüsselbegriffe markieren, Sinnabschnitte gliedern und die Argumentationsweise (Aufbau, Argumenttypen, Scheinargumente, linear oder dialektisch) zeigen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Fünf-Schritt-Lesemethode | bpb.de",
+    "url": "https://www.bpb.de/lernen/methoden/46808/fuenf-schritt-lesemethode/"
+   },
+   {
+    "kind": "url",
+    "name": "Argumentationsstruktur • So analysierst du Argumente richtig! · Studyflix",
+    "url": "https://studyflix.de/deutsch/argumentationsstruktur-5787"
+   },
+   {
+    "kind": "url",
+    "name": "Argumenttypen • Argumentationstypen erkennen mit Beispielen · Studyflix",
+    "url": "https://studyflix.de/deutsch/argumenttypen-3120"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Einen Textausschnitt analysieren",
+   "blocks": [
+    {
+     "title": "Schlüsselbegriffe finden und die Textstruktur zeigen",
+     "emoji": "🔑",
+     "lernziele": [
+      "ef-pp-01"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Die fünf Schritte; Hinweise zum Markieren"
+      },
+      {
+       "source": 2,
+       "location": "Analyseschritte; Aufbau einer Argumentationsanalyse"
+      }
+     ],
+     "overview": [
+      "Bevor du einen Textausschnitt aus deinem Wahlwerk beurteilst, musst du ihn **erschliessen**. Die Fünf-Schritt-Lesemethode gibt dir dafür eine feste Reihenfolge: Überblick, genau lesen, markieren, gliedern, Hauptaussagen formulieren.",
+      "**Schlüsselbegriffe** sind die zentralen Wörter, an denen der Inhalt hängt. Du markierst nur Kernaussagen, nicht ganze Sätze, und kreist die Schlüsselbegriffe zusätzlich ein.",
+      "Die **Textstruktur** zeigst du, indem du den Ausschnitt in Sinnabschnitte teilst. Jeder Abschnitt bekommt eine knappe Überschrift, die seinen Inhalt wiedergibt. Am Ende formulierst du die Thesen des Textes in eigenen Worten."
+     ],
+     "intro": {
+      "hook": "Ein Text ohne Markierungen ist wie eine Stadt ohne Strassenschilder. Mit Schlüsselbegriffen und Sinnabschnitten baust du dir die Schilder selbst.",
+      "why": "In der Prüfung bekommst du einen Ausschnitt aus deinem Wahlwerk vorgelegt. Wer zuerst sauber erschliesst, kann danach Aufbau und Argumentation sicher zeigen.",
+      "goals": [
+       "Du kannst die fünf Schritte der Lesemethode in der richtigen Reihenfolge anwenden.",
+       "Du kannst Schlüsselbegriffe gezielt markieren, statt alles anzustreichen.",
+       "Du kannst einen Ausschnitt in Sinnabschnitte gliedern und diese treffend benennen."
+      ]
+     },
+     "keyPoints": [
+      "Schritt 1: Überblick verschaffen – Titel, Zwischenüberschriften und Hervorhebungen beachten; notieren, welche Fragen der Text beantworten dürfte.",
+      "Schritt 2: Genau lesen – unbekannte Wörter nachschlagen, unklare Stellen mit einem Fragezeichen kennzeichnen.",
+      "Schritt 3: Nur Kernaussagen markieren; Schlüsselbegriffe zusätzlich einkreisen.",
+      "Schritt 4: In Sinnabschnitte gliedern und jedem Abschnitt eine knappe Überschrift geben.",
+      "Schritt 5: Die Hauptaussagen (Thesen) in eigenen Worten schriftlich festhalten.",
+      "Erst nach dieser Erschliessung sind Beurteilung, Kritik oder Interpretation sinnvoll.",
+      "In der schriftlichen Analyse nennst du in der Einleitung Titel, Autor, Erscheinungsjahr, Textart und Thema."
+     ],
+     "examples": [
+      {
+       "concept": "Überblick verschaffen",
+       "example": "Bei einem Buch liest du zuerst das Inhaltsverzeichnis. So weisst du, wo dein Ausschnitt im Werk steht."
+      },
+      {
+       "concept": "Sparsam markieren",
+       "example": "Statt eine ganze Seite gelb zu färben, markierst du nur die zwei Sätze mit der Kernaussage und kreist drei Fachbegriffe ein."
+      },
+      {
+       "concept": "Unklare Stelle",
+       "example": "Ein Satz bleibt auch beim zweiten Lesen dunkel: Du setzt ein Fragezeichen an den Rand und klärst ihn später."
+      },
+      {
+       "concept": "Sinnabschnitt benennen",
+       "example": "Ein Abschnitt beschreibt ein Problem, der nächste schlägt eine Lösung vor. Überschriften: «Problem» und «Lösungsvorschlag»."
+      },
+      {
+       "concept": "Hauptaussage in eigenen Worten",
+       "example": "Du schreibst die These des Autors so um, dass sie ohne Fachjargon verständlich ist – so prüfst du, ob du sie wirklich verstanden hast."
+      }
+     ],
+     "story": {
+      "title": "Der Ausschnitt auf dem Prüfungstisch",
+      "setting": "Mündliche Maturprüfung. Vor dir liegt eine Seite aus deinem Wahlwerk und ein Stift. Du hast Vorbereitungszeit.",
+      "ending": "Du gehst in die Prüfung mit einer gegliederten, sparsam markierten Seite und kannst die Struktur des Ausschnitts in Ruhe zeigen.",
+      "scenes": [
+       {
+        "heading": "Erst der Überblick",
+        "narration": [
+         "Du willst sofort losmarkieren. Dann erinnerst du dich: Zuerst überfliegst du den Text und achtest auf Titel, Zwischenüberschriften und Hervorhebungen. Du notierst, welche Fragen der Text wohl beantwortet."
+        ],
+        "challenge": {
+         "prompt": "Was tust du im ersten Schritt?",
+         "options": [
+          "Alle Fremdwörter nachschlagen",
+          "Den Text überfliegen und auf Überschriften und Hervorhebungen achten",
+          "Die Thesen in eigenen Worten aufschreiben"
+         ],
+         "answer": 1,
+         "explain": "Schritt 1 ist der Überblick. Nachschlagen gehört zu Schritt 2, Thesen formulieren zu Schritt 5.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Genau lesen",
+        "narration": [
+         "Jetzt liest du Satz für Satz. Ein Fachwort kennst du nicht, du notierst es. Ein Satz bleibt unklar – du setzt ein Fragezeichen an den Rand."
+        ],
+        "challenge": {
+         "prompt": "Wie kennzeichnest du eine unverständliche Passage?",
+         "options": [
+          "Mit einem Fragezeichen",
+          "Gar nicht, du überspringst sie",
+          "Du markierst sie gelb als Kernaussage"
+         ],
+         "answer": 0,
+         "explain": "Unverständliche Stellen werden beim genauen Lesen mit einem Fragezeichen gekennzeichnet.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Textmarker",
+        "narration": [
+         "Dein Banknachbar hat die halbe Seite gelb. Du markierst nur zwei Kernaussagen und kreist die zentralen Begriffe ein. So springen die Schlüsselbegriffe sofort ins Auge."
+        ],
+        "challenge": {
+         "prompt": "Was gilt beim Markieren?",
+         "options": [
+          "Jeden wichtigen Satz vollständig markieren",
+          "Nur Kernaussagen markieren und Schlüsselbegriffe zusätzlich einkreisen",
+          "Nur Überschriften markieren"
+         ],
+         "answer": 1,
+         "explain": "Nur Kernaussagen werden markiert, Schlüsselbegriffe werden zusätzlich eingekreist.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Gliederung",
+        "narration": [
+         "Du ziehst Striche zwischen die Sinnabschnitte. Jeder Abschnitt bekommt eine kurze Überschrift am Rand, zum Beispiel «These», «Begründung», «Gegenposition»."
+        ],
+        "challenge": {
+         "prompt": "Wie soll eine Abschnittsüberschrift sein?",
+         "options": [
+          "Möglichst knapp und inhaltlich treffend",
+          "Ein wörtliches Zitat aus dem Abschnitt",
+          "Eine persönliche Bewertung"
+         ],
+         "answer": 0,
+         "explain": "Jeder Sinnabschnitt bekommt eine möglichst knappe Überschrift, die seinen Inhalt wiedergibt.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Hauptaussage",
+        "narration": [
+         "Zum Schluss schreibst du die zentrale These des Ausschnitts in einem eigenen Satz auf. Erst jetzt beginnst du, über Kritik und Bewertung nachzudenken."
+        ],
+        "challenge": {
+         "prompt": "Warum bewertest du erst am Schluss?",
+         "options": [
+          "Weil Bewertung verboten ist",
+          "Weil Beurteilung und Kritik erst nach der Erschliessung sinnvoll sind",
+          "Weil die Zeit sonst nicht reicht"
+         ],
+         "answer": 1,
+         "explain": "Laut Methode ist Beurteilung, Kritik oder Interpretation erst nach der systematischen Erschliessung sinnvoll.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Schlüsselbegriff",
+       "definition": "Zentrales Wort eines Textes, das beim Markieren zusätzlich eingekreist wird."
+      },
+      {
+       "term": "Kernaussage",
+       "definition": "Die wichtigste Aussage einer Textstelle; nur sie wird markiert, nicht jeder Satz."
+      },
+      {
+       "term": "Sinnabschnitt",
+       "definition": "Inhaltlich zusammengehörender Teil eines Textes, dem man eine knappe Überschrift gibt."
+      },
+      {
+       "term": "Fünf-Schritt-Lesemethode",
+       "definition": "Methode zur Texterschliessung: Überblick, genau lesen, markieren, gliedern, Hauptaussagen formulieren."
+      },
+      {
+       "term": "These",
+       "definition": "Zentrale Aussage des Textes; kann eine Behauptung, ein Werturteil, eine Empfehlung oder eine Forderung sein."
+      },
+      {
+       "term": "Einleitung (Analyse)",
+       "definition": "Teil der Analyse, der Titel, Autor, Erscheinungsjahr, Textart und Thema nennt."
+      },
+      {
+       "term": "Exzerpieren",
+       "definition": "Weiterführende Methode, für die die Fünf-Schritt-Lesemethode die Grundlage bildet."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Beim Markieren soll man möglichst ganze Sätze anstreichen.",
+       "isTrue": false,
+       "explain": "Markiert werden nur Kernaussagen, nicht ganze Sätze."
+      },
+      {
+       "statement": "Schlüsselbegriffe werden zusätzlich eingekreist.",
+       "isTrue": true,
+       "explain": "So heben sie sich von den markierten Kernaussagen ab."
+      },
+      {
+       "statement": "Im ersten Schritt achtet man besonders auf Titel, Zwischenüberschriften und Hervorhebungen.",
+       "isTrue": true,
+       "explain": "Das ist der Überblick (Schritt 1)."
+      },
+      {
+       "statement": "Unbekannte Wörter überspringt man am besten.",
+       "isTrue": false,
+       "explain": "Man schreibt sie heraus und schlägt sie nach."
+      },
+      {
+       "statement": "Jeder Sinnabschnitt erhält eine möglichst knappe Überschrift.",
+       "isTrue": true,
+       "explain": "Das gehört zu Schritt 4, Gliedern."
+      },
+      {
+       "statement": "Die Hauptaussagen formuliert man am besten als wörtliches Zitat.",
+       "isTrue": false,
+       "explain": "Die Thesen werden in eigenen Worten formuliert."
+      },
+      {
+       "statement": "Interpretation und Kritik sind erst nach der Erschliessung sinnvoll.",
+       "isTrue": true,
+       "explain": "Die Methode schafft die Grundlage für jede Beurteilung."
+      },
+      {
+       "statement": "Die These eines Textes steht immer im ersten Satz.",
+       "isTrue": false,
+       "explain": "Manchmal steht sie erst im Hauptteil."
+      },
+      {
+       "statement": "Geübte Lesende können Gliedern und Markieren in einem Durchgang erledigen.",
+       "isTrue": true,
+       "explain": "Das wird für Geübtere ausdrücklich erlaubt."
+      },
+      {
+       "statement": "Die Einleitung einer Analyse enthält schon die Bewertung der Argumente.",
+       "isTrue": false,
+       "explain": "Die Bewertung gehört in den Schluss; die Einleitung nennt Titel, Autor, Jahr, Textart und Thema."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welcher Schritt kommt direkt nach dem genauen Lesen?",
+       "options": [
+        "Überblick verschaffen",
+        "Markieren und hervorheben",
+        "Hauptaussagen formulieren",
+        "Gliedern"
+       ],
+       "answer": 1,
+       "explain": "Reihenfolge: Überblick, genau lesen, markieren, gliedern, Hauptaussagen formulieren."
+      },
+      {
+       "question": "Was macht man mit Schlüsselbegriffen?",
+       "options": [
+        "Man streicht sie durch",
+        "Man ersetzt sie durch Synonyme",
+        "Man kreist sie zusätzlich ein",
+        "Man ignoriert sie"
+       ],
+       "answer": 2,
+       "explain": "Schlüsselbegriffe werden zusätzlich zur Markierung eingekreist."
+      },
+      {
+       "question": "Was liest man bei einem Buch im Überblicksschritt zuerst?",
+       "options": [
+        "Das Inhaltsverzeichnis",
+        "Das letzte Kapitel",
+        "Das Register",
+        "Den Klappentext"
+       ],
+       "answer": 0,
+       "explain": "Bei einem Buch liest man zuerst das Inhaltsverzeichnis."
+      },
+      {
+       "question": "Womit zeigst du die Textstruktur am direktesten?",
+       "options": [
+        "Mit einer Liste aller Fremdwörter",
+        "Mit Sinnabschnitten und knappen Überschriften",
+        "Mit einer persönlichen Stellungnahme",
+        "Mit der Anzahl der Absätze"
+       ],
+       "answer": 1,
+       "explain": "Gliedern in Sinnabschnitte mit Überschriften macht den Aufbau sichtbar."
+      },
+      {
+       "question": "Was gehört in die Einleitung einer Analyse?",
+       "options": [
+        "Bewertung der Argumente",
+        "Alle Zitate",
+        "Gegenargumente",
+        "Titel, Autor, Erscheinungsjahr, Textart und Thema"
+       ],
+       "answer": 3,
+       "explain": "Die Einleitung nennt die wichtigsten Fakten zum Text."
+      },
+      {
+       "question": "Warum formuliert man die These in eigenen Worten?",
+       "options": [
+        "Um zu prüfen, ob man sie wirklich verstanden hat",
+        "Weil Zitate verboten sind",
+        "Damit der Text länger wird",
+        "Um sie abzuschwächen"
+       ],
+       "answer": 0,
+       "explain": "Das Umformulieren zeigt, ob man die These verstanden hat."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Markiert werden nur ___, nicht ganze Sätze.",
+       "answer": "Kernaussagen",
+       "hint": "die wichtigsten Aussagen"
+      },
+      {
+       "sentence": "Wichtige Schlüsselbegriffe werden zusätzlich ___.",
+       "answer": "eingekreist",
+       "hint": "mit einem Kreis"
+      },
+      {
+       "sentence": "Unverständliche Passagen kennzeichnet man mit einem ___.",
+       "answer": "Fragezeichen",
+       "hint": "Satzzeichen"
+      },
+      {
+       "sentence": "Im vierten Schritt teilt man den Text in ___ ein.",
+       "answer": "Sinnabschnitte",
+       "hint": "inhaltliche Einheiten"
+      },
+      {
+       "sentence": "Im fünften Schritt formuliert man die ___ in eigenen Worten.",
+       "answer": "Hauptaussagen",
+       "hint": "auch: Thesen"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Bringe die Schritte der Fünf-Schritt-Lesemethode in die richtige Reihenfolge.",
+       "items": [
+        "Übersicht verschaffen",
+        "Genaues Lesen",
+        "Markieren und hervorheben",
+        "Gliedern und zusammenfassen",
+        "Hauptaussagen formulieren"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Eine Schülerin markiert fast den ganzen Ausschnitt. Was ist das Hauptproblem?",
+       "options": [
+        "Sie hat zu wenige Farben benutzt",
+        "Kernaussagen und Schlüsselbegriffe heben sich nicht mehr ab",
+        "Sie hätte zuerst die Thesen schreiben müssen",
+        "Markieren gehört nicht zur Methode"
+       ],
+       "answer": 1,
+       "explain": "Markiert werden nur Kernaussagen; sonst geht die Orientierung verloren."
+      },
+      {
+       "question": "Was ist der Zweck der Fünf-Schritt-Lesemethode?",
+       "options": [
+        "Texte schneller auswendig lernen",
+        "Texte selbständig und systematisch erschliessen",
+        "Texte stilistisch verbessern",
+        "Texte kürzen"
+       ],
+       "answer": 1,
+       "explain": "Die Methode hilft, Texte selbständig und konzentriert zu erschliessen."
+      },
+      {
+       "question": "Für welche weiteren Methoden bildet die Fünf-Schritt-Lesemethode die Grundlage?",
+       "options": [
+        "Für Rechnen und Schätzen",
+        "Für Rollenspiel und Debatte",
+        "Für Exzerpieren und Textanalyse",
+        "Für Gedichtvortrag"
+       ],
+       "answer": 2,
+       "explain": "Sie ist die Grundlage für Exzerpieren und Textanalyse."
+      },
+      {
+       "question": "Was notierst du bereits im Überblicksschritt?",
+       "options": [
+        "Welche Fragen der Text beantworten dürfte",
+        "Die Bewertung des Autors",
+        "Alle Gegenargumente",
+        "Die Zeilenzahl"
+       ],
+       "answer": 0,
+       "explain": "Vorab notiert man, welche Fragen der Text voraussichtlich beantwortet."
+      },
+      {
+       "question": "Was gehört in den Hauptteil einer Argumentationsanalyse?",
+       "options": [
+        "Nur die Inhaltsangabe",
+        "Argumentationsstruktur und sprachliche Mittel, mit Zitaten belegt",
+        "Nur die eigene Meinung",
+        "Biografie des Autors"
+       ],
+       "answer": 1,
+       "explain": "Im Hauptteil werden Struktur und Sprache analysiert und mit Zitaten belegt."
+      },
+      {
+       "question": "Was gehört in den Schluss einer Argumentationsanalyse?",
+       "options": [
+        "Titel und Erscheinungsjahr",
+        "Neue Zitate",
+        "Liste der Fremdwörter",
+        "Kernthese zusammenfassen und Überzeugungskraft bewerten"
+       ],
+       "answer": 3,
+       "explain": "Im Schluss fasst man die Kernthese zusammen und bewertet Struktur und Argumente."
+      },
+      {
+       "question": "Welche Formen kann eine These annehmen?",
+       "options": [
+        "Nur Fragen",
+        "Behauptung, Werturteil, Empfehlung oder Forderung",
+        "Nur Zahlen und Fakten",
+        "Nur Zitate von Autoritäten"
+       ],
+       "answer": 1,
+       "explain": "Eine These kann Behauptung, Werturteil, Empfehlung oder Forderung sein."
+      },
+      {
+       "question": "Worauf achtest du beim Sammeln der Argumente laut Analyseschritten unter anderem?",
+       "options": [
+        "Auf Schriftart und Seitenzahl",
+        "Auf Wirkungsabsicht, Sprache, Fachbegriffe und Leseransprache",
+        "Auf den Preis des Buches",
+        "Auf die Länge der Absätze"
+       ],
+       "answer": 1,
+       "explain": "Geprüft werden Wirkungsabsicht, Sprache, Fachbegriffe, Leseransprache und sprachliche Mittel."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    },
+    {
+     "title": "Die Argumentationsweise zeigen",
+     "emoji": "⚖️",
+     "lernziele": [
+      "ef-pp-01"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Merkmale; Funktionen von Argumenten; Arten der Argumentationsstruktur; Analyseschritte"
+      },
+      {
+       "source": 3,
+       "location": "Aufbau eines Arguments; seriöse Argumentationstypen; Scheinargumente"
+      }
+     ],
+     "overview": [
+      "Die **Argumentationsweise** zeigt, wie ein Autor seine These stützt. Ein Argument hat einen festen Aufbau: **Behauptung**, Begründung, Beispiel.",
+      "Begründungen lassen sich nach Typ einordnen: Fakten, Autoritäten, Normen, Analogien, Widerlegung der Gegenseite oder logische Plausibilität. Daneben gibt es **Scheinargumente**, die nichts belegen.",
+      "Auch der Gesamtaufbau zählt: Eine **lineare** Argumentation bringt nur Pro- oder nur Kontra-Argumente. Eine **dialektische** stellt beide Seiten gegenüber."
+     ],
+     "intro": {
+      "hook": "Zwei Texte vertreten dieselbe These. Der eine überzeugt, der andere nicht. Der Unterschied liegt in der Argumentationsweise.",
+      "why": "Im vorgelegten Ausschnitt musst du nicht nur sagen, was der Autor meint, sondern wie er dich davon überzeugen will.",
+      "goals": [
+       "Du kannst These, Begründung und Beispiel in einem Argument unterscheiden.",
+       "Du kannst sechs seriöse Argumenttypen und vier Scheinargumente erkennen.",
+       "Du kannst entscheiden, ob ein Text linear oder dialektisch argumentiert."
+      ]
+     },
+     "keyPoints": [
+      "Aufbau eines Arguments: Behauptung (These), Begründung, Beispiel.",
+      "Faktenargument: stützt sich auf nachgewiesene, belegbare Tatsachen.",
+      "Autoritätsargument: beruft sich auf Experten oder anerkannte Organisationen.",
+      "Normatives Argument: beruft sich auf gesellschaftliche Werte und anerkannte Normen.",
+      "Analogisierendes Argument: vergleicht mit einem ähnlichen Bereich.",
+      "Indirektes Argument: greift die Gegenposition auf und widerlegt sie.",
+      "Plausibilitätsargument: begründet durch eine logische, gut nachvollziehbare Schlussfolgerung.",
+      "Scheinargumente: Drohung (ad baculum), Mitleid (ad misericordiam), Mehrheit (ad populum), persönlicher Angriff (ad hominem).",
+      "Linear = nur Pro oder nur Kontra; dialektisch = Pro und Kontra gegenübergestellt."
+     ],
+     "examples": [
+      {
+       "concept": "Faktenargument",
+       "example": "Die weltweite Durchschnittstemperatur ist seit 1850 nachweislich um etwa 1 °C gestiegen."
+      },
+      {
+       "concept": "Autoritätsargument",
+       "example": "Der Weltklimarat (IPCC) rechnet bis 2100 mit einem weiteren Anstieg."
+      },
+      {
+       "concept": "Analogisierendes Argument",
+       "example": "Die bisherigen Klimamassnahmen wirken wie eine Wasserpistole gegen ein brennendes Haus."
+      },
+      {
+       "concept": "Indirektes Argument",
+       "example": "Gegner nennen die Sonne als Ursache. Die Sonneneinstrahlung sinkt aber seit 1960, die Temperatur steigt trotzdem."
+      },
+      {
+       "concept": "Argumentum ad hominem",
+       "example": "«Der Vorredner hat keine Ahnung, also glaubt ihm nicht» – angegriffen wird die Person, nicht das Argument."
+      },
+      {
+       "concept": "Gegenargument entkräften",
+       "example": "Ein Autor nennt einen Einwand nur, um ihn danach zu schwächen. Das notierst du als Teil seiner Strategie."
+      }
+     ],
+     "story": {
+      "title": "Der Detektiv der Argumente",
+      "setting": "Du bereitest deinen Ausschnitt vor. Die Struktur steht. Jetzt untersuchst du jedes Argument wie ein Detektiv.",
+      "ending": "Du kannst in der Prüfung jedes Argument benennen und zeigen, wie der Autor dich überzeugen will.",
+      "scenes": [
+       {
+        "heading": "Das Skelett eines Arguments",
+        "narration": [
+         "Du nimmst den ersten Abschnitt. Zuerst eine Behauptung, dann ein «weil», dann ein konkreter Fall. Behauptung, Begründung, Beispiel – das Skelett ist komplett."
+        ],
+        "challenge": {
+         "prompt": "Aus welchen drei Teilen besteht ein Argument?",
+         "options": [
+          "Einleitung, Hauptteil, Schluss",
+          "Behauptung, Begründung, Beispiel",
+          "These, Antithese, Synthese"
+         ],
+         "answer": 1,
+         "explain": "Ein Argument besteht aus Behauptung (These), Begründung und Beispiel.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zahlen auf dem Tisch",
+        "narration": [
+         "Der Autor stützt sich auf eine belegbare Messreihe. Eine nachgewiesene Tatsache – das ist ein Faktenargument."
+        ],
+        "challenge": {
+         "prompt": "Ein Autor schreibt: «Seit 1850 ist die Temperatur nachweislich um etwa 1 °C gestiegen.» Welcher Typ?",
+         "options": [
+          "Normatives Argument",
+          "Analogisierendes Argument",
+          "Faktenargument"
+         ],
+         "answer": 2,
+         "explain": "Nachgewiesene, belegbare Tatsachen kennzeichnen das Faktenargument.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Stimme der Experten",
+        "narration": [
+         "Im nächsten Satz zitiert der Autor eine anerkannte Fachorganisation. Er leiht sich deren Glaubwürdigkeit."
+        ],
+        "challenge": {
+         "prompt": "Welcher Argumenttyp beruft sich auf Experten?",
+         "options": [
+          "Autoritätsargument",
+          "Plausibilitätsargument",
+          "Argumentum ad populum"
+         ],
+         "answer": 0,
+         "explain": "Das Autoritätsargument beruft sich auf Experten oder anerkannte Organisationen.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Gegner im Text",
+        "narration": [
+         "Plötzlich zitiert der Autor die Gegenseite – und widerlegt sie gleich danach. Du notierst: Gegenargument genannt und entkräftet."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst ein Argument, das die Gegenposition aufgreift und widerlegt?",
+         "options": [
+          "Indirektes Argument",
+          "Normatives Argument",
+          "Argumentum ad baculum"
+         ],
+         "answer": 0,
+         "explain": "Das indirekte Argument greift Positionen der Gegenseite auf und widerlegt sie.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Ein fauler Trick",
+        "narration": [
+         "In einem Zitat steht: «Das macht doch jeder so.» Keine Begründung, nur der Hinweis auf die Mehrheit."
+        ],
+        "challenge": {
+         "prompt": "Welches Scheinargument ist das?",
+         "options": [
+          "Argumentum ad misericordiam",
+          "Argumentum ad populum",
+          "Argumentum ad hominem"
+         ],
+         "answer": 1,
+         "explain": "Ad populum behauptet, die Mehrheit sei dieser Meinung.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Gesamtbau",
+        "narration": [
+         "Du schaust auf alle Abschnitte. Der Autor bringt Pro-Argumente, dann Kontra-Argumente, und wägt sie gegeneinander ab."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst dieser Aufbau?",
+         "options": [
+          "Linear",
+          "Dialektisch",
+          "Chronologisch"
+         ],
+         "answer": 1,
+         "explain": "Die dialektische Argumentation stellt Pro und Kontra gegenüber.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Argument",
+       "definition": "Begründung mit festem Aufbau aus Behauptung, Begründung und Beispiel."
+      },
+      {
+       "term": "Faktenargument",
+       "definition": "Stützt die These mit nachgewiesenen, belegbaren Tatsachen."
+      },
+      {
+       "term": "Autoritätsargument",
+       "definition": "Beruft sich auf Experten oder anerkannte Organisationen."
+      },
+      {
+       "term": "Normatives Argument",
+       "definition": "Argumentiert mit gesellschaftlichen Werten und anerkannten Regeln."
+      },
+      {
+       "term": "Analogisierendes Argument",
+       "definition": "Macht eine Aussage durch Vergleich mit einem ähnlichen Bereich nachvollziehbar."
+      },
+      {
+       "term": "Indirektes Argument",
+       "definition": "Greift die Position der Gegenseite auf und widerlegt sie."
+      },
+      {
+       "term": "Plausibilitätsargument",
+       "definition": "Begründet durch eine logische, gut nachvollziehbare Schlussfolgerung."
+      },
+      {
+       "term": "Scheinargument",
+       "definition": "Will eine Behauptung ohne belastbare Begründung durchsetzen, z. B. durch Drohung oder Mitleid."
+      },
+      {
+       "term": "Lineare Argumentation",
+       "definition": "Verwendet nur Pro- oder nur Kontra-Argumente."
+      },
+      {
+       "term": "Dialektische Argumentation",
+       "definition": "Stellt Pro- und Kontra-Argumente einander gegenüber."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein Argument besteht aus Behauptung, Begründung und Beispiel.",
+       "isTrue": true,
+       "explain": "Das ist der feste Aufbau eines Arguments."
+      },
+      {
+       "statement": "Ein normatives Argument stützt sich auf Messdaten.",
+       "isTrue": false,
+       "explain": "Es stützt sich auf Werte und Normen; Messdaten gehören zum Faktenargument."
+      },
+      {
+       "statement": "Ein analogisierendes Argument arbeitet mit einem Vergleich.",
+       "isTrue": true,
+       "explain": "Es vergleicht mit einem ähnlichen Bereich."
+      },
+      {
+       "statement": "Das Argumentum ad hominem prüft das Argument besonders sorgfältig.",
+       "isTrue": false,
+       "explain": "Es greift die Person an statt das Argument."
+      },
+      {
+       "statement": "Das Argumentum ad baculum droht mit negativen Konsequenzen.",
+       "isTrue": true,
+       "explain": "Wörtlich: Argument mit dem Stock."
+      },
+      {
+       "statement": "Eine lineare Argumentation stellt Pro und Kontra gegenüber.",
+       "isTrue": false,
+       "explain": "Das ist die dialektische; die lineare bleibt bei einer Seite."
+      },
+      {
+       "statement": "Autoren nennen Gegenargumente oft, um sie zu schwächen.",
+       "isTrue": true,
+       "explain": "Deshalb notiert man, wie der Autor sie entkräftet."
+      },
+      {
+       "statement": "Scheinargumente liefern eine belastbare Begründung.",
+       "isTrue": false,
+       "explain": "Sie setzen eine Behauptung ohne echte Begründung durch."
+      },
+      {
+       "statement": "Das Argumentum ad misericordiam appelliert an das Mitleid.",
+       "isTrue": true,
+       "explain": "Es setzt auf Mitleid statt auf Gründe."
+      },
+      {
+       "statement": "Ein Plausibilitätsargument beruft sich vor allem auf Autoritäten.",
+       "isTrue": false,
+       "explain": "Es begründet durch logische, nachvollziehbare Schlussfolgerung."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "«Unser Handeln sollte sich am Respekt vor der Natur orientieren.» Welcher Typ?",
+       "options": [
+        "Faktenargument",
+        "Normatives Argument",
+        "Indirektes Argument",
+        "Ad populum"
+       ],
+       "answer": 1,
+       "explain": "Es beruft sich auf Werte – normatives Argument."
+      },
+      {
+       "question": "Welches Argument greift die Gegenseite auf und widerlegt sie?",
+       "options": [
+        "Autoritätsargument",
+        "Analogisierendes Argument",
+        "Plausibilitätsargument",
+        "Indirektes Argument"
+       ],
+       "answer": 3,
+       "explain": "Das ist das indirekte Argument."
+      },
+      {
+       "question": "«Wer das tut, muss eine Busse zahlen.» Welches Scheinargument?",
+       "options": [
+        "Ad baculum",
+        "Ad hominem",
+        "Ad misericordiam",
+        "Ad populum"
+       ],
+       "answer": 0,
+       "explain": "Drohung mit negativen Folgen = ad baculum."
+      },
+      {
+       "question": "Ein Text bringt nur Pro-Argumente. Wie ist er aufgebaut?",
+       "options": [
+        "Dialektisch",
+        "Linear",
+        "Indirekt",
+        "Analogisierend"
+       ],
+       "answer": 1,
+       "explain": "Nur eine Seite = lineare Argumentation."
+      },
+      {
+       "question": "«Einzelne haben kaum Einfluss, deshalb müssen Staaten Gesetze erlassen.» Welcher Typ?",
+       "options": [
+        "Plausibilitätsargument",
+        "Autoritätsargument",
+        "Faktenargument",
+        "Ad hominem"
+       ],
+       "answer": 0,
+       "explain": "Eine logische Schlussfolgerung – Plausibilitätsargument."
+      },
+      {
+       "question": "Wozu dienen Beispiele und Belege in einem Sachtext?",
+       "options": [
+        "Zur Unterhaltung",
+        "Um den Text zu verlängern",
+        "Um den Leser zu überzeugen",
+        "Um die These zu verstecken"
+       ],
+       "answer": 2,
+       "explain": "Beispiele und Belege sollen überzeugen."
+      },
+      {
+       "question": "Was ist das Kennzeichen eines Argumentum ad hominem?",
+       "options": [
+        "Berufung auf Experten",
+        "Vergleich mit einem anderen Bereich",
+        "Hinweis auf die Mehrheit",
+        "Persönlicher Angriff auf den Gegner"
+       ],
+       "answer": 3,
+       "explain": "Ad hominem greift die Person an."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ein Argument besteht aus Behauptung, ___ und Beispiel.",
+       "answer": "Begründung",
+       "hint": "das «weil»"
+      },
+      {
+       "sentence": "Das ___ Argument vergleicht mit einem ähnlichen Bereich.",
+       "answer": "analogisierende",
+       "hint": "Analogie"
+      },
+      {
+       "sentence": "Eine ___ Argumentation stellt Pro und Kontra gegenüber.",
+       "answer": "dialektische",
+       "hint": "nicht linear"
+      },
+      {
+       "sentence": "Das Argumentum ad ___ behauptet, die Mehrheit sei dieser Meinung.",
+       "answer": "populum",
+       "hint": "lateinisch: Volk"
+      },
+      {
+       "sentence": "Das ___ beruft sich auf Experten oder anerkannte Organisationen.",
+       "answer": "Autoritätsargument",
+       "hint": "Autorität"
+      },
+      {
+       "sentence": "Ein Faktenargument stützt sich auf nachgewiesene, belegbare ___.",
+       "answer": "Tatsachen",
+       "hint": "Fakten"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Bausteine eines Arguments.",
+       "items": [
+        "Behauptung (These)",
+        "Begründung",
+        "Beispiel"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Autor zitiert die Gegenposition und zeigt mit Daten, dass sie nicht stimmt. Welche Beschreibung trifft am besten zu?",
+       "options": [
+        "Lineare Argumentation mit Scheinargument",
+        "Indirektes Argument, gestützt durch Fakten",
+        "Normatives Argument",
+        "Argumentum ad hominem"
+       ],
+       "answer": 1,
+       "explain": "Gegenposition aufgreifen und widerlegen = indirekt; die Daten liefern Fakten."
+      },
+      {
+       "question": "Was unterscheidet seriöse Argumente von Scheinargumenten?",
+       "options": [
+        "Seriöse Argumente sind länger",
+        "Seriöse Argumente belegen die Behauptung, Scheinargumente nicht",
+        "Scheinargumente sind immer lateinisch formuliert",
+        "Es gibt keinen Unterschied"
+       ],
+       "answer": 1,
+       "explain": "Seriöse Typen belegen die Behauptung; Scheinargumente liefern keine belastbare Begründung."
+      },
+      {
+       "question": "Was notierst du beim dritten Analyseschritt (Gegenargumente suchen)?",
+       "options": [
+        "Nur die eigene Meinung",
+        "Welche Gegenargumente es gibt und wie der Autor sie entkräftet",
+        "Die Zeilenzahl jedes Absatzes",
+        "Die Biografie des Autors"
+       ],
+       "answer": 1,
+       "explain": "Man notiert Gegenargumente und wie der Autor sie schwächt."
+      },
+      {
+       "question": "Welche Aussage über die These trifft zu?",
+       "options": [
+        "Sie steht immer am Anfang",
+        "Sie ist immer eine Frage",
+        "Sie kann auch erst im Hauptteil stehen",
+        "Sie wird nie ausgesprochen"
+       ],
+       "answer": 2,
+       "explain": "Manchmal steht die These erst im Hauptteil."
+      },
+      {
+       "question": "«Ich habe das nur getan, weil ich sonst den Bus verpasst hätte.» Was liegt vor?",
+       "options": [
+        "Argumentum ad misericordiam",
+        "Faktenargument",
+        "Argumentum ad baculum",
+        "Analogisierendes Argument"
+       ],
+       "answer": 0,
+       "explain": "Appell an das Mitleid = ad misericordiam."
+      },
+      {
+       "question": "Welche Funktion hat ein Argument, das fremde Aussagen schwächt?",
+       "options": [
+        "Es liefert neue Fakten",
+        "Es untergräbt die Gegenposition",
+        "Es formuliert die These",
+        "Es leitet den Text ein"
+       ],
+       "answer": 1,
+       "explain": "Die Schwächung fremder Aussagen ist eine eigene Funktion von Argumenten."
+      },
+      {
+       "question": "Worauf achtest du bei der Sprache eines argumentierenden Textes?",
+       "options": [
+        "Ob sie sachlich, provozierend oder abwertend ist",
+        "Nur auf Rechtschreibfehler",
+        "Auf die Schriftgrösse",
+        "Auf die Anzahl Wörter"
+       ],
+       "answer": 0,
+       "explain": "Zu prüfen ist, ob die Sprache sachlich, provozierend oder abwertend ist."
+      },
+      {
+       "question": "Was ist die Wirkungsabsicht eines Textes?",
+       "options": [
+        "Sein Erscheinungsjahr",
+        "Ob er informieren oder Meinung bilden will",
+        "Seine Länge",
+        "Sein Verlag"
+       ],
+       "answer": 1,
+       "explain": "Die Wirkungsabsicht ist informierend oder meinungsbildend."
+      },
+      {
+       "question": "Ein Autor vergleicht eine Krise mit einem brennenden Haus. Welcher Typ und welche Wirkung?",
+       "options": [
+        "Faktenargument – macht messbar",
+        "Analogisierendes Argument – macht die Lage anschaulich und nachvollziehbar",
+        "Autoritätsargument – leiht Glaubwürdigkeit",
+        "Ad baculum – droht"
+       ],
+       "answer": 1,
+       "explain": "Der Vergleich mit einem ähnlichen Bereich macht die Argumentation nachvollziehbar."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    }
+   ]
+  }
+ ]
+}

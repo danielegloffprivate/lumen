@@ -1,0 +1,82 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Englisch: Word forms and word building in an exam text","emoji":"📚","summary":"Show morphosyntactic and lexical knowledge on an exam text: morphemes, inflection vs derivation, lexemes, and how English builds new words.","sources":[{"kind":"url","name":"Morphology (linguistics) - Wikipedia","url":"https://en.wikipedia.org/wiki/Morphology_(linguistics)"},{"kind":"url","name":"Word formation - Wikipedia","url":"https://en.wikipedia.org/wiki/Word_formation"}]},
+"groups":[{"title":"Morphosyntax and vocabulary in the exam text","blocks":[{
+"title":"Taking words apart and building them up","emoji":"🧩",
+"lernziele":["zweitsprache-05"],
+"sources":[{"source":1,"location":"Morphemes, inflection vs word formation, lexemes, morphosyntax"},{"source":2,"location":"Morphological and nonmorphological processes"}],
+"overview":[
+"Words are like **Lego builds**. Each brick is a morpheme. A morpheme is the smallest unit with its own meaning or grammatical job. In *catching*, the bricks are *catch* and *-ing*.",
+"Some bricks stand alone. A **root** like *depend* can be a word on its own. An **affix** like *in-*, *-ent* or *-ly* only appears inside a bigger word. So *independently* = *in-* + *depend* + *-ent* + *-ly*.",
+"There are two main jobs for affixes. **Inflection** makes a new form of the same word so it fits the sentence: *dog* → *dogs*, *go* → *goes*. **Derivation** makes a new word: *govern* → *governor*, *government*, *ungovernable*.",
+"English also builds words without affixes. **Compounding** joins two bases: *desk* + *top* = *desktop*. **Blending** fuses fragments: *smoke* + *fog* = *smog*. Back-formation cuts an affix off: *editor* → *edit*. Acronyms use first letters: NASA, NATO.",
+"Why does this matter for syntax? **Agreement**. The verb must match the subject: *the dog goes*, *the dogs go*. That link between word form and sentence structure is called morphosyntax."
+],
+"intro":{"hook":"In the exam, one text hides dozens of word puzzles: *un-govern-able*, *goes*, *desktop*.","why":"Texterklärung asks you to explain word forms and word families from the text. If you can split a word into its bricks, you can explain it, change it and find its relatives.","goals":["You can split a word into root and affixes.","You can tell inflection from derivation.","You can name how a new word was built (compound, blend, back-formation, acronym)."]},
+"keyPoints":[
+"A morpheme is the smallest unit with its own meaning or grammatical function.",
+"A root can stand alone (*catch*); an affix cannot (*-ing*).",
+"Inflection gives a new form of the same lexeme; the part of speech stays (*dog* → *dogs*).",
+"Derivation creates a new lexeme; the word class may change (*depend* verb → *dependent* adjective).",
+"Compounding joins bases (*railway*); blending joins fragments (*brunch*); back-formation removes an affix (*televise* from *television*).",
+"Morphosyntax links form and sentence: the verb agrees with its subject (*go* / *goes*)."
+],
+"examples":[
+{"concept":"Splitting a word","example":"*independently* = *in-* + *depend* (free root) + *-ent* + *-ly*."},
+{"concept":"One lexeme, many word-forms","example":"EAT includes *eat*, *eats*, *ate*, *eaten*. But *eater* is a different lexeme."},
+{"concept":"A word family by derivation","example":"*govern* → *governor*, *government*, *governable*, *misgovern*, *ex-governor*, *ungovernable*."},
+{"concept":"Irregular plurals","example":"*ox* → *oxen*, *goose* → *geese*, *sheep* → *sheep*."}
+],
+"story":{"title":"The exam text decoder","setting":"You sit in the Matura English exam. Part B of the Texterklärung asks about words in the article.","ending":"You hand in the paper. Every word in the text now looks like a set of bricks you can take apart and rebuild.",
+"scenes":[
+{"heading":"Task 1: Split the word","narration":["The text says the city became *independently* powered. The task: name the root."],"challenge":{"prompt":"Which part of *independently* is the free root?","options":["in-","depend","-ly"],"answer":1,"explain":"*depend* can stand alone as a word. *in-*, *-ent* and *-ly* are affixes."}},
+{"heading":"Task 2: Same word or new word?","narration":["Line 12 has *manages*. Line 20 has *management*. The task asks which one is just a new form of *manage*."],"challenge":{"prompt":"Which pair shows inflection?","options":["manage → management","manage → managed","govern → governor"],"answer":1,"explain":"*managed* is a form of the same lexeme that fits the sentence. *management* and *governor* are derived, new words."}},
+{"heading":"Task 3: How was it built?","narration":["The article mentions a *firefighter* and, later, the *brunch* at the city hall."],"challenge":{"prompt":"Which process made *brunch*?","options":["Compounding","Back-formation","Blending"],"answer":2,"explain":"*brunch* fuses fragments of *breakfast* and *lunch*. That is a blend. *firefighter* is a compound of two bases."}},
+{"heading":"Task 4: Agreement","narration":["A sentence in the text reads: *The new law ___ into force next year.* The subject is singular."],"challenge":{"prompt":"Which verb form fits?","options":["goes","go","going"],"answer":0,"explain":"A singular subject needs the agreeing verb form *goes*. This is morphosyntax: form follows sentence structure."}},
+{"heading":"Task 5: Cut it back","narration":["The writer uses the verb *to edit*. The task asks where it came from."],"challenge":{"prompt":"Which word was *edit* formed from?","options":["edition","editor","editorial"],"answer":1,"explain":"*edit* is a back-formation from *editor*, by analogy with *act* and *actor*."}}
+]},
+"terms":[
+{"term":"Morpheme","definition":"The smallest unit of language with its own meaning or grammatical function."},
+{"term":"Root","definition":"A morpheme that can stand alone as a word, e.g. *catch*."},
+{"term":"Affix","definition":"A morpheme that only appears as part of a larger word, e.g. *-ing*, *in-*."},
+{"term":"Inflection","definition":"Changing a word's form so it fits the grammar of the sentence; the lexeme stays the same."},
+{"term":"Derivation","definition":"Forming a new, related word from a base, often with an affix."},
+{"term":"Lexeme","definition":"The set of all inflected forms of one word, e.g. EAT = eat, eats, ate, eaten."},
+{"term":"Morphosyntax","definition":"The interaction of word form and sentence structure, e.g. subject-verb agreement."}
+],
+"facts":[
+{"statement":"In *catching*, *catch* is the root and *-ing* is an affix.","isTrue":true,"explain":"The root can stand alone; the affix cannot."},
+{"statement":"*eat* and *eater* are two word-forms of the same lexeme.","isTrue":false,"explain":"They are different lexemes because they name different concepts. *eats* and *ate* belong to EAT."},
+{"statement":"*smog* is a blend of *smoke* and *fog*.","isTrue":true,"explain":"A blend joins fragments of two words."},
+{"statement":"Inflection usually changes the part of speech of a word.","isTrue":false,"explain":"Inflection keeps the same lexeme and word class. Derivation may change the class."},
+{"statement":"*televise* was formed by back-formation from *television*.","isTrue":true,"explain":"An ending was removed from an existing word to create a new base."},
+{"statement":"*ATM* is an acronym because it is read as one word.","isTrue":false,"explain":"*ATM* is spoken letter by letter, so it is an initialism. NASA is an acronym."},
+{"statement":"The plural of *sheep* is *sheep*.","isTrue":true,"explain":"It is an irregular plural with no visible change."},
+{"statement":"*desktop* is a blend of *desk* and *top*.","isTrue":false,"explain":"Both full bases are kept, so it is a compound."}
+],
+"quiz":[
+{"question":"What is a morpheme?","options":["A sentence part","The smallest unit with meaning or grammatical function","A sound without meaning","A whole word family"],"answer":1,"explain":"Morphemes are the smallest meaningful or grammatical units."},
+{"question":"Which word is a compound?","options":["governor","brunch","railway","edit"],"answer":2,"explain":"*railway* = *rail* + *way*, two bases joined."},
+{"question":"Which pair shows derivation?","options":["dog → dogs","go → goes","talk → talked","depend → dependent"],"answer":3,"explain":"*dependent* is a new lexeme and an adjective; the others are inflections."},
+{"question":"Which word belongs to the lexeme EAT?","options":["ate","eater","eatery","overeat"],"answer":0,"explain":"*ate* is a word-form of EAT; the others are different lexemes."},
+{"question":"How was *NATO* formed?","options":["Blending","Back-formation","Compounding","Acronym"],"answer":3,"explain":"It is made of first letters and read as a word."},
+{"question":"Why does *dog* vs *dogs* matter for syntax?","options":["It changes the word class","The verb must agree with the subject","It creates a new lexeme","It is a compound"],"answer":1,"explain":"Number affects agreement, which is a morphosyntactic link."}
+],
+"cloze":[
+{"sentence":"In *ungovernable*, the root is ___.","answer":"govern","hint":"The part that can stand alone as a word."},
+{"sentence":"*brunch* comes from *breakfast* + ___.","answer":"lunch","hint":"A midday meal."},
+{"sentence":"The plural of *goose* is ___.","answer":"geese","hint":"Irregular, vowel change."},
+{"sentence":"*edit* is a back-formation from ___.","answer":"editor","hint":"Like *act* from *actor*."},
+{"sentence":"Changing *talk* to *talked* is an example of ___.","answer":"inflection","hint":"Same lexeme, new form for the sentence."}
+],
+"sequences":[
+{"prompt":"Build the word step by step, from the root to the longest form.","items":["depend","dependent","independent","independently"]}
+],
+"exam":[
+{"question":"A text contains *misgovern* and *governs*. Which statement is correct?","options":["Both are inflected forms of GOVERN","*misgovern* is derived; *governs* is inflected","Both are compounds","*governs* is derived; *misgovern* is inflected"],"answer":1,"explain":"The prefix *mis-* creates a new word; *-s* only adapts *govern* to a third-person subject."},
+{"question":"Which group contains only word-forms of ONE lexeme?","options":["talk, talks, talked, talking","eat, eater, eaten, ate","depend, dependent, independent","dog, dogs, dog catcher"],"answer":0,"explain":"All four are inflections of TALK. The others mix in derived words or compounds."},
+{"question":"Which analysis of *independently* is correct?","options":["inde + pend + ently","in + dependent + ly, with *dependent* as the free root","in- + depend + -ent + -ly, with *depend* as the free root","independ + ent + ly"],"answer":2,"explain":"Only *depend* can stand alone; the other three are affixes."},
+{"question":"*chunnel* and *stagflation* were built by the same process. Which one?","options":["Compounding","Blending","Acronym","Inflection"],"answer":1,"explain":"*channel* + *tunnel*, *stagnation* + *inflation*: fragments fused into one word."},
+{"question":"Complete correctly: *Each of the governors ___ a new plan.*","options":["present","presenting","have presented","presents"],"answer":3,"explain":"The subject *each* is singular, so the verb must agree: *presents*."},
+{"question":"Which pair shows a change of word class?","options":["dog → dogs","depend → dependent","dependent → independent","dish → dishes"],"answer":1,"explain":"*depend* is a verb, *dependent* an adjective. *dependent* and *independent* are both adjectives; plurals keep the noun class."}
+]
+}]}]}

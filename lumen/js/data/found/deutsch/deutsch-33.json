@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Textanalyse: Handlung, Figuren, Themen, Motive, Stilmittel","emoji":"📚","summary":"Wie du ein erzählendes Werk Schritt für Schritt beschreibst: Handlung, Figuren, Thema, Motiv und Sprache – immer mit der Frage nach dem Warum.","sources":[{"kind":"url","name":"Epik Analyse – Studyflix","url":"https://studyflix.de/deutsch/epik-analyse-8058"},{"kind":"url","name":"Motiv (Literatur) – Wikipedia","url":"https://de.wikipedia.org/wiki/Motiv_(Literatur)"}]},
+"groups":[{"title":"Ein Werk beschreiben und deuten","blocks":[{
+"title":"Handlung, Figuren, Themen, Motive und Stilmittel","emoji":"🔍","lernziele":["deutsch-33"],
+"sources":[{"source":1,"location":"Aufbau und Analyseschritte"},{"source":2,"location":"Abgrenzung Motiv, Stoff, Thema; Motivarten; Leitmotiv"}],
+"overview":[
+"Eine Textanalyse hat drei Teile. Die **Einleitung** nennt Titel, Autor, Erscheinungsjahr, Textart und Epoche. Dazu kommt eine **Deutungshypothese**: deine erste Vermutung zur Aussage des Textes.",
+"Im Hauptteil gehst du Schritt für Schritt vor: Inhalt, Aufbau, Erzählsituation, Zeit, Raum, **Figuren**, Sprache. Jedes Ergebnis verknüpfst du mit deiner Hypothese. Der Schluss fasst zusammen und bestätigt oder widerlegt sie.",
+"Die Handlung fasst du knapp zusammen: Ort, Zeitraum, Hauptfiguren, zentraler **Konflikt**. Keine lange Nacherzählung. Beim Aufbau suchst du Handlungsstränge, Wendepunkte und die Spannungskurve.",
+"Figuren können **statisch** (ohne Entwicklung) oder **dynamisch** (mit Entwicklung) sein. Ihre Beziehungen bilden die Figurenkonstellation. Sie zeigt oft die zentralen Themen.",
+"Das **Thema** ist die abstrakte Grundidee. Das **Motiv** ist kleiner und konkreter: ein wiederkehrender Baustein wie die feindlichen Brüder. Bei Sprache und Stilmitteln fragst du immer: Welche **Wirkung** hat das – und warum?"
+],
+"intro":{"hook":"Gregor Samsa wacht auf und ist ein Ungeziefer. Was willst du darüber schreiben – nur was passiert, oder was es bedeutet?","why":"An der Matura musst du ein Werk nicht nacherzählen, sondern zeigen, wie es gebaut ist und was es aussagt.","goals":["You can Handlung, Figuren und Konflikt eines Werks knapp und präzise beschreiben.","You can Thema, Motiv und Leitmotiv sauber unterscheiden.","You can Stilmittel benennen und ihre Wirkung mit einem Zitat belegen."]},
+"keyPoints":[
+"Aufbau: Einleitung mit Deutungshypothese – Hauptteil mit Analyse – Schluss mit Fazit.",
+"Inhaltszusammenfassung = nur Kernpunkte: Ort, Zeitraum, Hauptfiguren, zentraler Konflikt.",
+"Figuren: einfach oder komplex, statisch oder dynamisch; die Konstellation zeigt Konflikte und Themen.",
+"Thema = abstrakte Grundidee; Motiv = konkreter, wiederkehrender Baustein; Stoff = besteht aus Motiven.",
+"Ein Leitmotiv prägt den Text durch gezielte Wiederholung und strukturiert ihn.",
+"Stilmittel immer mit Wirkung und Zitat: sachlich, im Präsens, Frage nach dem Warum."
+],
+"examples":[
+{"concept":"Figurenentwicklung","example":"In Kafkas «Die Verwandlung» ist Gregor komplex und dynamisch. Die Eltern bleiben weitgehend statisch. Schwester Grete wandelt sich von Sorge zu Ablehnung."},
+{"concept":"Motiv","example":"Die feindlichen Brüder tauchen immer wieder auf: Kain und Abel, Romulus und Remus, Schillers «Die Räuber». Das Motiv ist an keine festen Namen gebunden."},
+{"concept":"Thema vs. Motiv","example":"Eifersucht ist das Thema. Der eifersüchtige Gatte ist ein Typus. Der betrogene Ehemann (Hahnrei) ist das Motiv."},
+{"concept":"Satzbau als Stilmittel","example":"Kurze, abgehackte Sätze wirken hektisch und angespannt. Lange, verschachtelte Sätze zeigen Grübeln und komplexe Gedanken."}
+],
+"story":{"title":"Die Verwandlung unter der Lupe","setting":"Du sitzt in der Maturaprüfung. Vor dir liegt Kafkas «Die Verwandlung». Du hast 10 Minuten, um deine Analyse zu planen.","ending":"Deine Analyse steht: knapp, gegliedert, belegt. Du beschreibst nicht nur – du erklärst, warum Kafka es so gebaut hat.",
+"scenes":[
+{"heading":"Der Einstieg","narration":["Du notierst Titel, Autor und Jahr. Jetzt brauchst du einen roten Faden für den ganzen Text."],"challenge":{"prompt":"Was gehört zusätzlich in die Einleitung?","options":["Eine ausführliche Nacherzählung aller drei Teile","Eine Deutungshypothese, etwa zu Entfremdung und Identitätskrise","Dein persönliches Urteil, ob dir das Buch gefallen hat"],"answer":1,"explain":"Die Deutungshypothese ist eine erste Vermutung zur Aussage. Sie dient als roter Faden und darf später angepasst werden."}},
+{"heading":"Die Handlung","narration":["Gregor wacht verwandelt auf. Das Geschehen spielt fast nur in der Familienwohnung, über mehrere Monate."],"challenge":{"prompt":"Wie fasst du die Handlung richtig zusammen?","options":["Kernpunkte: Ort, Zeitraum, Hauptfiguren und der zentrale Konflikt","Jede Szene in der richtigen Reihenfolge mit allen Details","Nur das Ende, weil es am wichtigsten ist"],"answer":0,"explain":"Die Zusammenfassung bleibt knapp. Details folgen erst in den späteren Analyseschritten."}},
+{"heading":"Die Figuren","narration":["Grete pflegt Gregor zuerst besorgt. Später lehnt sie ihn ab. Die Eltern verändern sich kaum."],"challenge":{"prompt":"Wie beschreibst du Grete?","options":["Als statische Figur, weil sie zur Familie gehört","Als einfache Figur ohne Bedeutung","Als dynamische Figur, weil sie sich im Verlauf entwickelt"],"answer":2,"explain":"Dynamische Figuren entwickeln sich. Statische Figuren wie die Eltern dienen oft als Kontrast."}},
+{"heading":"Thema oder Motiv?","narration":["Du schreibst: «Das Thema ist Entfremdung.» Dein Banknachbar flüstert: «Nein, das ist ein Motiv!»"],"challenge":{"prompt":"Wer hat recht?","options":["Der Nachbar: Motive sind immer abstrakter als Themen","Du: Das Thema ist die abstrakte Grundidee, ein Motiv ist konkreter","Beide: Thema und Motiv sind dasselbe"],"answer":1,"explain":"Das Thema ist allgemeiner und abstrakter. Das Motiv ist ein konkreter, wiederkehrender Baustein."}},
+{"heading":"Die Sprache","narration":["Kafka beschreibt das Unglaubliche klar und sachlich. Gregors Zimmer wird immer mehr zum Ort der Isolation."],"challenge":{"prompt":"Wie formulierst du das in der Analyse?","options":["«Die sachliche Sprache betont das Absurde und Tragische» – belegt mit einem Zitat","«Die Sprache ist langweilig, weil sie sachlich ist»","«Kafka verwendet Wörter» – ohne Beleg"],"answer":0,"explain":"Stilmittel nennst du immer mit Wirkung. Die Deutung belegst du mit einem Zitat."}}
+]},
+"terms":[
+{"term":"Deutungshypothese","definition":"Erste Vermutung über Aussage oder Thema eines Textes; roter Faden der Analyse, darf angepasst werden."},
+{"term":"Figurenkonstellation","definition":"Das Beziehungsgeflecht der Figuren, z. B. freundschaftlich, feindselig oder romantisch."},
+{"term":"Dynamische Figur","definition":"Figur, die sich im Verlauf der Handlung entwickelt. Gegenteil: statische Figur."},
+{"term":"Thema","definition":"Die abstrakte Grundidee eines Werks, allgemeiner als ein Motiv."},
+{"term":"Motiv","definition":"Kleinste inhaltliche Einheit; ein wiederkehrender Baustein, nicht an feste Namen oder Ereignisse gebunden."},
+{"term":"Leitmotiv","definition":"Motiv, das einen Text durch gezielte Ordnung oder systematische Wiederholung stark prägt."},
+{"term":"Wendepunkt","definition":"Stelle, an der die Handlung eine neue Richtung nimmt und eine neue Entwicklungsstufe beginnt."}
+],
+"facts":[
+{"statement":"Eine Analyse schreibt man sachlich und im Präsens.","isTrue":true,"explain":"Beispiel: «Gregor erwacht und stellt fest …»."},
+{"statement":"Die Deutungshypothese darf im Verlauf der Analyse nicht mehr verändert werden.","isTrue":false,"explain":"Sie ist ein roter Faden und darf angepasst werden. Im Schluss wird sie bestätigt oder widerlegt."},
+{"statement":"Das Thema ist allgemeiner und abstrakter als das Motiv.","isTrue":true,"explain":"Das Motiv hat konkretere Erscheinungsformen."},
+{"statement":"Ein Motiv ist immer an bestimmte Figurennamen gebunden.","isTrue":false,"explain":"Gerade weil es nicht an feste Namen gebunden ist, kann es in vielen Werken wiederkehren."},
+{"statement":"Statische Figuren dienen oft als Kontrast zu dynamischen Figuren.","isTrue":true,"explain":"Wer sich nicht verändert, macht die Entwicklung anderer sichtbar."},
+{"statement":"Die Inhaltszusammenfassung soll jede Szene detailliert nacherzählen.","isTrue":false,"explain":"Nur Kernpunkte: Ort, Zeitraum, Hauptfiguren, Konflikt."},
+{"statement":"Ein Zentralmotiv durchzieht den gesamten Text.","isTrue":true,"explain":"Ein Randmotiv dagegen hat nur ausschmückende Funktion."},
+{"statement":"Kurze, abgehackte Sätze wirken meist ruhig und nachdenklich.","isTrue":false,"explain":"Sie erzeugen eher Hektik, Angst oder Anspannung. Grübeln zeigen lange, verschachtelte Sätze."}
+],
+"quiz":[
+{"question":"Was gehört NICHT in die Einleitung einer Textanalyse?","options":["Titel und Autor","Deutungshypothese","Detaillierte Stilmittelanalyse","Textart und Epoche"],"answer":2,"explain":"Stilmittel untersuchst du im Hauptteil."},
+{"question":"Was ist ein Motiv?","options":["Die abstrakte Grundidee eines Werks","Ein konkreter, wiederkehrender inhaltlicher Baustein","Die gesamte Handlung eines Romans","Die Meinung des Autors"],"answer":1,"explain":"Das Motiv ist die kleinste inhaltliche Einheit. Der Stoff besteht aus Motiven."},
+{"question":"Eine Figur verändert sich über die ganze Handlung nicht. Wie nennt man sie?","options":["Dynamisch","Komplex","Personal","Statisch"],"answer":3,"explain":"Statisch = ohne Entwicklung."},
+{"question":"Was zeigt die Figurenkonstellation oft?","options":["Die zentralen Themen und Konflikte","Das Erscheinungsjahr","Die Länge des Textes","Die Epoche des Autors"],"answer":0,"explain":"Die oft konfliktreichen Beziehungen machen die Themen sichtbar."},
+{"question":"Wann spricht man von einem Leitmotiv?","options":["Wenn ein Motiv nur einmal vorkommt","Wenn ein Motiv den Handlungsfluss stört","Wenn ein Motiv den Text durch systematische Wiederholung prägt","Wenn der Titel ein Motiv enthält"],"answer":2,"explain":"Leitmotive strukturieren den Text und lassen frühere Stimmungen wieder anklingen."},
+{"question":"Was tust du im Schluss der Analyse?","options":["Eine neue Hypothese aufstellen","Ergebnisse bündeln und die Hypothese bestätigen oder widerlegen","Den Text noch einmal nacherzählen","Neue Stilmittel einführen"],"answer":1,"explain":"Dazu kommen Epochenzuordnung und ein kurzes Fazit."}
+],
+"cloze":[
+{"sentence":"Die erste Vermutung zur Aussage eines Textes heißt ___.","answer":"Deutungshypothese","hint":"Steht in der Einleitung."},
+{"sentence":"Eine Figur, die sich entwickelt, ist ___.","answer":"dynamisch","hint":"Gegenteil von statisch."},
+{"sentence":"Die abstrakte Grundidee eines Werks nennt man ___.","answer":"Thema","hint":"Allgemeiner als das Motiv."},
+{"sentence":"Ein Motiv, das den gesamten Text durchzieht, ist ein ___.","answer":"Zentralmotiv","hint":"Auch Kern- oder Hauptmotiv."},
+{"sentence":"Deine Deutung belegst du immer mit einem ___.","answer":"Zitat","hint":"Mit Zeilenangabe."}
+],
+"sequences":[{"prompt":"Bring die ersten Analyseschritte im Hauptteil in die richtige Reihenfolge.","items":["Inhaltszusammenfassung","Textaufbau","Erzählsituation","Zeitstruktur"]}],
+"exam":[
+{"question":"Ein Schüler schreibt: «Das Motiv des Romans ist die Einsamkeit des modernen Menschen.» Was ist die beste Korrektur?","options":["Korrekt, Motive sind immer abstrakte Ideen","Das ist eher das Thema; ein Motiv wäre ein konkreter Baustein wie der Einzelgänger","Das ist ein blindes Motiv","Das ist der Stoff des Romans"],"answer":1,"explain":"Eine abstrakte Grundidee ist ein Thema. Der Einzelgänger ist ein Typusmotiv."},
+{"question":"In einer Erzählung kehrt ein Lied an drei entscheidenden Stellen wieder und ruft jedes Mal die Stimmung der ersten Szene hervor. Wie deutest du das?","options":["Als Randmotiv ohne Bedeutung","Als blindes Motiv, das die Handlung stört","Als Leitmotiv, das den Text strukturiert und frühere Stimmungen aufruft","Als Wendepunkt der Handlung"],"answer":2,"explain":"Systematische Wiederholung und wiederkehrende Stimmung sind typisch für ein Leitmotiv."},
+{"question":"Welcher Satz ist die beste Analyse eines Stilmittels?","options":["«Der Autor verwendet viele kurze Sätze.»","«Die Sätze sind kurz, was schön klingt.»","«Ich finde die kurzen Sätze spannend.»","«Die kurzen, abgehackten Sätze (Z. 12–14) erzeugen Hektik und spiegeln die Angst der Figur.»"],"answer":3,"explain":"Gute Analyse = Stilmittel + Beleg + Wirkung + Bezug zur Deutung."},
+{"question":"In einem Roman bleibt der Vater von Anfang bis Ende gleich streng, während der Sohn rebelliert und sich löst. Welche Deutung passt am besten?","options":["Der Vater ist eine statische Kontrastfigur, die die Entwicklung des Sohnes sichtbar macht","Beide Figuren sind dynamisch","Der Vater ist unwichtig, weil er sich nicht entwickelt","Die Figurenkonstellation ist für die Deutung irrelevant"],"answer":0,"explain":"Statische Figuren dienen oft als Kontrast. Der Konflikt in der Konstellation zeigt das Thema."},
+{"question":"Du merkst beim Schreiben, dass deine Deutungshypothese nicht zu den Belegen passt. Was tust du?","options":["Die Belege weglassen","Die Hypothese anpassen und im Schluss offen bewerten","Die Hypothese ignorieren","Eine zweite Einleitung schreiben"],"answer":1,"explain":"Die Hypothese darf angepasst werden. Im Schluss bestätigst oder widerlegst du sie."},
+{"question":"Welche Inhaltszusammenfassung erfüllt die Anforderungen am besten?","options":["Eine seitenlange Nacherzählung mit allen Dialogen","Nur die Meinung zum Ende","«In einer Familienwohnung erlebt der verwandelte Gregor über Monate den Konflikt zwischen seiner neuen Gestalt und der Reaktion seiner Familie.»","Eine Liste aller Stilmittel"],"answer":2,"explain":"Sie nennt Ort, Zeitraum, Hauptfigur und zentralen Konflikt – knapp."}
+]
+}]}]}

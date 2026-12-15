@@ -1,0 +1,209 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Funktionelle Gruppen: Alkohole, Carbonsäuren, Ester, Amine, Aminosäuren",
+    "emoji": "🧪",
+    "summary": "Du erkennst die Hydroxy-, Carboxy-, Ester- und Aminogruppe und weisst, welche Stoffklasse dazugehört. Bei Aminosäuren findest du beide Gruppen im selben Molekül.",
+    "sources": [
+      { "kind": "url", "name": "Überblick der funktionellen Gruppen (Lernhelfer Schülerlexikon Chemie)", "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/chemie/artikel/ueberblick-der-funktionellen-gruppen" },
+      { "kind": "url", "name": "Funktionelle Gruppen • Chemie, Übersicht & Tabelle (Studyflix)", "url": "https://studyflix.de/chemie/funktionelle-gruppen-1989" },
+      { "kind": "url", "name": "Organische Chemie: Aminosäuren (Wikibooks)", "url": "https://de.wikibooks.org/wiki/Organische_Chemie:_Aminos%C3%A4uren" }
+    ]
+  },
+  "groups": [ {
+    "title": "Funktionelle Gruppen erkennen",
+    "blocks": [
+      {
+        "title": "Alkohole, Carbonsäuren und Ester",
+        "emoji": "🍷",
+        "lernziele": ["chemie-34"],
+        "sources": [ { "source": 1, "location": "Tabelle Alkanole, Alkansäuren, Ester" }, { "source": 2, "location": "Übersichtstabelle, Abschnitte Hydroxy-, Carboxy-, Estergruppe, FAQ" } ],
+        "overview": [
+          "Eine **funktionelle Gruppe** ist eine Atomgruppe in einem organischen Molekül. Sie enthält meist Heteroatome wie O oder N. Sie bestimmt stark, wie sich der Stoff verhält und reagiert.",
+          "Alkohole tragen die **Hydroxygruppe** $-OH$. Carbonsäuren tragen die **Carboxygruppe** $-COOH$. Ester tragen die **Estergruppe** $-COO-$ zwischen zwei Kohlenstoffresten.",
+          "Ester entstehen aus einer Carbonsäure und einem Alkohol. Dabei wird **Wasser** abgespalten. Diese Reaktion heisst Veresterung."
+        ],
+        "intro": {
+          "hook": "Ein O-Atom ist nicht gleich ein O-Atom. Ob es an H, an C=O oder zwischen zwei Resten sitzt, macht aus dem Molekül einen Alkohol, eine Säure oder einen Ester.",
+          "why": "An der Matura musst du in Formeln sofort sehen, zu welcher Stoffklasse ein Molekül gehört. Das ist die Grundlage für Namen, Eigenschaften und Reaktionen.",
+          "goals": ["Du kannst Hydroxy-, Carboxy- und Estergruppe zeichnen und benennen.", "Du kannst einer Formel die Stoffklasse Alkohol, Carbonsäure oder Ester zuordnen.", "Du kannst erklären, wie aus Säure und Alkohol ein Ester entsteht."]
+        },
+        "keyPoints": [
+          "Alkohol: $R-OH$, Hydroxygruppe, Namensendung -ol (z. B. Ethanol).",
+          "Carbonsäure: $R-COOH$, Carboxygruppe, Namensendung -säure (z. B. Ethansäure).",
+          "Ester: $R_1-COO-R_2$, Estergruppe, Endung -ester (z. B. Ethansäuremethylester).",
+          "Hydroxy- und Carboxygruppe sind polar. Sie erhöhen Schmelz- und Siedepunkt und die Wasserlöslichkeit.",
+          "Die Carboxygruppe kann ein $H^+$-Ion abgeben. Darum sind Carbonsäuren Säuren.",
+          "Alkohol, Ether und Ester unterscheidest du an den Bindungspartnern des O-Atoms."
+        ],
+        "examples": [
+          { "concept": "Alkohol", "example": "Ethanol: $C_2H_5OH$. Die $-OH$-Gruppe am Ethylrest macht es zum Alkohol." },
+          { "concept": "Carbonsäure", "example": "Ethansäure (Essigsäure): $CH_3COOH$. Die $-COOH$-Gruppe steht am Kettenende." },
+          { "concept": "Carbonsäure", "example": "Methansäure (Ameisensäure): $HCOOH$. Die kleinste Carbonsäure." },
+          { "concept": "Ester", "example": "Ethansäuremethylester: $CH_3COOCH_3$. Links der Säurerest, rechts der Methylrest des Alkohols." },
+          { "concept": "Ester", "example": "Ethylacetat (Essigsäureethylester) entsteht aus Essigsäure und Ethanol." },
+          { "concept": "Ester vs. Ether", "example": "Ester: O neben einer $C=O$-Gruppe. Ether: O einfach zwischen zwei Resten, $R-O-R$." }
+        ],
+        "story": {
+          "title": "Die Etiketten im Chemielabor",
+          "setting": "Du räumst im Schullabor auf. Bei vier Flaschen ist nur noch die Formel lesbar. Du musst sie richtig beschriften.",
+          "ending": "Alle Flaschen tragen das richtige Etikett. Du hast nur auf die funktionellen Gruppen geschaut.",
+          "scenes": [
+            { "heading": "Flasche 1", "narration": ["Auf der ersten Flasche steht $C_2H_5OH$. Am Ende sitzt eine $-OH$-Gruppe direkt an einem C-Atom."], "challenge": { "prompt": "Welche Stoffklasse ist das?", "options": ["Carbonsäure", "Alkohol", "Ester"], "answer": 1, "explain": "Die Hydroxygruppe $-OH$ kennzeichnet Alkohole. Es ist Ethanol.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Flasche 2", "narration": ["Die zweite Flasche: $CH_3COOH$. Am C-Atom hängen ein doppelt gebundenes O und eine $OH$-Gruppe."], "challenge": { "prompt": "Wie heisst diese funktionelle Gruppe?", "options": ["Hydroxygruppe", "Estergruppe", "Carboxygruppe"], "answer": 2, "explain": "$-COOH$ ist die Carboxygruppe. Der Stoff ist Ethansäure (Essigsäure).", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Flasche 3", "narration": ["Die dritte Flasche: $CH_3COOCH_3$. Die $COO$-Einheit liegt zwischen zwei Kohlenstoffresten. Kein H hängt am O."], "challenge": { "prompt": "Was steht in Flasche 3?", "options": ["Ein Ester", "Eine Carbonsäure", "Ein Alkohol"], "answer": 0, "explain": "$R_1-COO-R_2$ ist die Estergruppe. Es ist Ethansäuremethylester.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Die Herkunft des Esters", "narration": ["Deine Lehrerin fragt, wie man Flasche 3 herstellen könnte. Ester entstehen, wenn eine Carbonsäure mit einem Alkohol reagiert."], "challenge": { "prompt": "Welches kleine Molekül wird bei der Veresterung abgespalten?", "options": ["Wasserstoff $H_2$", "Wasser $H_2O$", "Kohlendioxid $CO_2$"], "answer": 1, "explain": "Bei der Veresterung wird Wasser abgespalten.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Die Säure-Probe", "narration": ["Eine Kollegin will wissen, welche Flasche sauer reagiert. Nur eine Gruppe kann leicht ein $H^+$-Ion abgeben."], "challenge": { "prompt": "Welche Flasche enthält die Säure?", "options": ["Flasche 1 (Ethanol)", "Flasche 3 (Ester)", "Flasche 2 (Ethansäure)"], "answer": 2, "explain": "Die Carboxygruppe gibt ein $H^+$-Ion ab. Darum ist Ethansäure eine Säure.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+          ]
+        },
+        "terms": [
+          { "term": "Funktionelle Gruppe", "definition": "Atomgruppe, meist mit Heteroatomen (O, N, …), die Eigenschaften und Reaktivität eines organischen Moleküls stark bestimmt." },
+          { "term": "Hydroxygruppe", "definition": "$-OH$; kennzeichnet die Alkohole (Alkanole), Namensendung -ol." },
+          { "term": "Carboxygruppe", "definition": "$-COOH$ (auch Carboxylgruppe); kennzeichnet die Carbonsäuren, Namensendung -säure." },
+          { "term": "Estergruppe", "definition": "$-COO-$ zwischen zwei Resten, $R_1-COO-R_2$; kennzeichnet die Ester." },
+          { "term": "Veresterung", "definition": "Reaktion einer Carbonsäure mit einem Alkohol zu einem Ester unter Abspaltung von Wasser." },
+          { "term": "Heteroatom", "definition": "Atom in einem organischen Molekül, das weder C noch H ist, z. B. O, N, S oder Halogene." },
+          { "term": "Carboxylat", "definition": "$-COO^-$; die Carboxygruppe nach Abgabe eines $H^+$-Ions." }
+        ],
+        "facts": [
+          { "statement": "Die Hydroxygruppe hat die Formel $-OH$.", "isTrue": true, "explain": "Sie kennzeichnet die Alkohole." },
+          { "statement": "Ethanol ist eine Carbonsäure.", "isTrue": false, "explain": "Ethanol $C_2H_5OH$ hat eine Hydroxygruppe und ist ein Alkohol." },
+          { "statement": "Die Carboxygruppe kann ein $H^+$-Ion abgeben.", "isTrue": true, "explain": "Deshalb sind Carbonsäuren sauer." },
+          { "statement": "Ester entstehen aus zwei Alkoholmolekülen.", "isTrue": false, "explain": "Ester entstehen aus einer Carbonsäure und einem Alkohol." },
+          { "statement": "Bei der Veresterung wird Wasser abgespalten.", "isTrue": true, "explain": "Säure + Alkohol → Ester + Wasser." },
+          { "statement": "Die Hydroxygruppe ist unpolar.", "isTrue": false, "explain": "Sie ist polar und bildet Wasserstoffbrücken." },
+          { "statement": "$CH_3COOCH_3$ ist ein Ester.", "isTrue": true, "explain": "Die $COO$-Einheit liegt zwischen zwei Kohlenstoffresten: Ethansäuremethylester." },
+          { "statement": "Bei einem Ether sitzt das O-Atom neben einer $C=O$-Gruppe.", "isTrue": false, "explain": "Das gilt für Ester. Beim Ether liegt das O einfach zwischen zwei Resten, $R-O-R$." },
+          { "statement": "Die Namensendung der Carbonsäuren ist -säure.", "isTrue": true, "explain": "Beispiel: Ethansäure." },
+          { "statement": "Die Endung -ol kennzeichnet Ester.", "isTrue": false, "explain": "-ol steht für Alkohole." }
+        ],
+        "quiz": [
+          { "question": "Welche funktionelle Gruppe kennzeichnet Alkohole?", "options": ["$-COOH$", "$-OH$", "$-NH_2$", "$-COO-$"], "answer": 1, "explain": "Alkohole tragen die Hydroxygruppe $-OH$." },
+          { "question": "Welche Formel gehört zu einer Carbonsäure?", "options": ["$C_2H_5OH$", "$CH_3COOCH_3$", "$CH_3COOH$", "$C_2H_5NH_2$"], "answer": 2, "explain": "$CH_3COOH$ (Ethansäure) trägt die Carboxygruppe." },
+          { "question": "Wie sieht die allgemeine Formel eines Esters aus?", "options": ["$R-OH$", "$R-O-R$", "$R-COOH$", "$R_1-COO-R_2$"], "answer": 3, "explain": "Bei Estern liegt $-COO-$ zwischen zwei Resten." },
+          { "question": "Aus welchen zwei Stoffklassen entsteht ein Ester?", "options": ["Carbonsäure und Alkohol", "Alkohol und Amin", "Zwei Carbonsäuren", "Amin und Carbonsäure"], "answer": 0, "explain": "Veresterung: Carbonsäure + Alkohol, Wasser wird abgespalten." },
+          { "question": "Welche Namensendung hat ein Alkohol?", "options": ["-säure", "-ester", "-ol", "-amin"], "answer": 2, "explain": "Alkohole (Alkanole) enden auf -ol, z. B. Ethanol." },
+          { "question": "Warum erhöht die Hydroxygruppe den Siedepunkt?", "options": ["Sie macht das Molekül unpolar.", "Sie bildet Wasserstoffbrücken.", "Sie gibt Elektronen ab.", "Sie verkürzt die Kette."], "answer": 1, "explain": "Die polare $-OH$-Gruppe bildet Wasserstoffbrücken." }
+        ],
+        "cloze": [
+          { "sentence": "Die funktionelle Gruppe der Alkohole heisst ___.", "answer": "Hydroxygruppe", "hint": "$-OH$" },
+          { "sentence": "Carbonsäuren tragen die ___ $-COOH$.", "answer": "Carboxygruppe", "hint": "Auch Carboxylgruppe genannt." },
+          { "sentence": "Bei der Veresterung wird ___ abgespalten.", "answer": "Wasser", "hint": "$H_2O$" },
+          { "sentence": "Ethanol hat die Formel ___.", "answer": "C2H5OH", "hint": "Ethylrest + OH" },
+          { "sentence": "Gibt die Carboxygruppe ein $H^+$ ab, entsteht das ___-Ion $-COO^-$.", "answer": "Carboxylat", "hint": "Endung -at" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Veresterung: von den Edukten zu den Produkten.", "items": ["Carbonsäure und Alkohol liegen vor", "Die beiden reagieren miteinander", "Wasser wird abgespalten", "Ein Ester ist entstanden"] }
+        ],
+        "exam": [
+          { "question": "Welche Aussage zu $CH_3COOCH_3$ ist richtig?", "options": ["Es ist ein Alkohol mit zwei Methylgruppen.", "Es ist ein Ester aus Ethansäure und Methanol.", "Es ist eine Carbonsäure.", "Es ist ein Ether."], "answer": 1, "explain": "Ethansäuremethylester: Säurerest $CH_3CO-$, Alkoholrest $-CH_3$." },
+          { "question": "Woran unterscheidest du einen Ester von einem Ether?", "options": ["Am Ester-O hängt ein H.", "Ester enthalten Stickstoff.", "Beim Ester sitzt das O neben einer $C=O$-Gruppe.", "Ether haben immer eine $-COOH$-Gruppe."], "answer": 2, "explain": "Ester: $R_1-COO-R_2$. Ether: $R-O-R$ ohne $C=O$." },
+          { "question": "Welcher Stoff kann ein $H^+$-Ion abgeben und wirkt als Säure?", "options": ["$CH_3COOH$", "$C_2H_5OH$", "$CH_3COOCH_3$", "$CH_4$"], "answer": 0, "explain": "Nur Ethansäure hat die Carboxygruppe." },
+          { "question": "Welche Edukte braucht man für Ethylacetat (Essigsäureethylester)?", "options": ["Ethanol und Methanol", "Essigsäure und Methanol", "Ameisensäure und Ethanol", "Essigsäure und Ethanol"], "answer": 3, "explain": "Säureteil: Essigsäure. Alkoholteil: Ethanol (Ethylrest)." },
+          { "question": "Welche Gruppe ist in einem Molekül mit Carboxy- und Hydroxygruppe die Hauptgruppe für den Namen?", "options": ["Die Hydroxygruppe", "Die Carboxygruppe", "Beide gleichwertig", "Keine von beiden"], "answer": 1, "explain": "Die Carboxygruppe bestimmt die Endung. $-OH$ erscheint dann als Vorsilbe hydroxy-." },
+          { "question": "Welche Eigenschaft teilen Hydroxy- und Carboxygruppe?", "options": ["Beide sind polar.", "Beide enthalten Stickstoff.", "Beide sind unpolar.", "Beide sind nur in Estern vorhanden."], "answer": 0, "explain": "Beide sind polar und erhöhen Siedepunkt und Wasserlöslichkeit." },
+          { "question": "Was sind Heteroatome in funktionellen Gruppen typischerweise?", "options": ["Nur C und H", "Edelgase", "O, N, S oder Halogene", "Nur Metalle"], "answer": 2, "explain": "Funktionelle Gruppen enthalten meist Heteroatome wie O oder N." },
+          { "question": "Welches Molekül hat KEINE Hydroxygruppe als eigenständige $-OH$ an einem C ohne $C=O$?", "options": ["Ethanol", "Butanol", "Methanol", "Ethansäuremethylester"], "answer": 3, "explain": "Der Ester hat kein $-OH$; seine O-Atome liegen in der $-COO-$-Gruppe." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Amine und Aminosäuren",
+        "emoji": "🧬",
+        "lernziele": ["chemie-34"],
+        "sources": [ { "source": 1, "location": "Tabelle Amine; Teaser Aminosäuren" }, { "source": 2, "location": "Übersichtstabelle, Aminogruppe, FAQ" }, { "source": 3, "location": "Aufbau, Zwitterion, Einteilung nach Seitenkette" } ],
+        "overview": [
+          "Amine tragen die **Aminogruppe** $-NH_2$. Ein Beispiel ist Ethylamin, $C_2H_5NH_2$. Die Namensendung ist -amin.",
+          "Aminosäuren tragen **zwei** funktionelle Gruppen: mindestens eine Aminogruppe und mindestens eine Carboxygruppe. Die einfachste ist Glycin, $NH_2-CH_2-COOH$.",
+          "Bei **α-Aminosäuren** trennt genau ein C-Atom die beiden Gruppen. Die meisten natürlichen Aminosäuren sind α-Aminosäuren. An diesem C-Atom hängt ein weiterer Rest, der die Eigenschaften bestimmt.",
+          "Im festen Zustand gibt die Carboxygruppe ein Proton an die Aminogruppe ab. So entsteht ein **Zwitterion** mit $-NH_3^+$ und $-COO^-$."
+        ],
+        "intro": {
+          "hook": "Jedes Protein in deinem Körper ist aus Bausteinen gebaut, die zwei Gruppen kombinieren: eine basische und eine saure.",
+          "why": "Amino- und Carboxygruppe zusammen erklären, warum Aminosäuren Ampholyte sind. Das brauchst du für Biochemie und Säure-Base-Aufgaben.",
+          "goals": ["Du kannst die Aminogruppe erkennen und Amine benennen.", "Du kannst in einer Aminosäure beide funktionellen Gruppen zeigen.", "Du kannst das Zwitterion einer Aminosäure beschreiben."]
+        },
+        "keyPoints": [
+          "Amin: $R-NH_2$, Aminogruppe, Endung -amin (z. B. Ethylamin $C_2H_5NH_2$).",
+          "In Wasser kann aus $R-NH_2$ das Ammonium-Ion $R-NH_3^+$ werden.",
+          "Aminosäure: mindestens eine $-NH_2$ und mindestens eine $-COOH$ im selben Molekül.",
+          "α-Aminosäure: Ein C-Atom trennt Amino- und Carboxygruppe.",
+          "Zwitterion: $-NH_3^+$ und $-COO^-$ im selben Molekül. Aminosäuren sind Ampholyte.",
+          "Die Seitenkette kann weitere Gruppen tragen, z. B. eine zweite Amino- oder Carboxygruppe."
+        ],
+        "examples": [
+          { "concept": "Amin", "example": "Ethylamin: $C_2H_5NH_2$. Ethylrest plus Aminogruppe." },
+          { "concept": "Einfachste Aminosäure", "example": "Glycin: $NH_2-CH_2-COOH$. Links die Aminogruppe, rechts die Carboxygruppe, dazwischen ein C-Atom." },
+          { "concept": "Zwitterion", "example": "Glycin im Feststoff: $^+H_3N-CH_2-COO^-$." },
+          { "concept": "Basische Seitenkette", "example": "Lysin, Arginin und Histidin tragen in der Seitenkette eine weitere basische Gruppe." },
+          { "concept": "Saure Seitenkette", "example": "Asparaginsäure und Glutaminsäure tragen eine zweite Carboxygruppe." },
+          { "concept": "Unpolare Seitenkette", "example": "Alanin und Leucin haben einen Kohlenwasserstoffrest als Seitenkette." }
+        ],
+        "story": {
+          "title": "Detektivin im Proteinlabor",
+          "setting": "Du machst ein Praktikum in einem Biochemielabor. Auf deinem Tisch liegen Formelkarten. Du sollst Amine und Aminosäuren auseinanderhalten.",
+          "ending": "Die Laborleiterin ist beeindruckt. Du erkennst Amine und Aminosäuren auf einen Blick.",
+          "scenes": [
+            { "heading": "Karte A", "narration": ["Karte A zeigt $C_2H_5NH_2$. Am Ethylrest hängt eine $-NH_2$-Gruppe. Sonst gibt es keine weitere Gruppe."], "challenge": { "prompt": "Zu welcher Stoffklasse gehört Karte A?", "options": ["Aminosäure", "Amin", "Carbonsäure"], "answer": 1, "explain": "Nur eine Aminogruppe, keine Carboxygruppe: ein Amin (Ethylamin).", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Karte B", "narration": ["Karte B: $NH_2-CH_2-COOH$. Links eine Aminogruppe, rechts eine Carboxygruppe."], "challenge": { "prompt": "Was ist Karte B?", "options": ["Ein Amin", "Ein Ester", "Eine Aminosäure (Glycin)"], "answer": 2, "explain": "Amino- und Carboxygruppe im selben Molekül: die Aminosäure Glycin.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Wie viele C dazwischen?", "narration": ["Bei Glycin liegt zwischen $-NH_2$ und $-COOH$ genau ein C-Atom, die $CH_2$-Gruppe."], "challenge": { "prompt": "Welcher Typ ist Glycin also?", "options": ["α-Aminosäure", "β-Aminosäure", "γ-Aminosäure"], "answer": 0, "explain": "Ein C-Atom zwischen den Gruppen bedeutet α-Aminosäure.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Das Salz im Molekül", "narration": ["Glycin hat einen auffällig hohen Siedepunkt und löst sich gut in Wasser. Im Feststoff wandert ein Proton von der Carboxygruppe zum N-Atom der Aminogruppe."], "challenge": { "prompt": "Welche Gruppen trägt das entstandene Zwitterion?", "options": ["$-NH_2$ und $-COOH$", "$-NH_3^+$ und $-COO^-$", "$-OH$ und $-COO^-$"], "answer": 1, "explain": "Die Aminogruppe wird zu $-NH_3^+$, die Carboxygruppe zu $-COO^-$.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Die Seitenkette", "narration": ["Die letzte Karte zeigt Glutaminsäure. In der Seitenkette sitzt eine zweite $-COOH$-Gruppe."], "challenge": { "prompt": "Wie ordnest du Glutaminsäure nach der Seitenkette ein?", "options": ["Basisch", "Unpolar", "Sauer"], "answer": 2, "explain": "Eine zweite Carboxygruppe in der Seitenkette macht die Aminosäure sauer.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+          ]
+        },
+        "terms": [
+          { "term": "Aminogruppe", "definition": "$-NH_2$; kennzeichnet die Amine, Namensendung -amin, als Vorsilbe amino-." },
+          { "term": "Amin", "definition": "Organische Verbindung mit Aminogruppe, z. B. Ethylamin $C_2H_5NH_2$." },
+          { "term": "Aminosäure", "definition": "Verbindung mit mindestens einer Aminogruppe und mindestens einer Carboxygruppe." },
+          { "term": "α-Aminosäure", "definition": "Aminosäure, bei der genau ein C-Atom die Amino- und die Carboxygruppe trennt." },
+          { "term": "Zwitterion", "definition": "Molekül mit positiver ($-NH_3^+$) und negativer ($-COO^-$) Ladung zugleich." },
+          { "term": "Ampholyt", "definition": "Stoff, der Protonen abgeben und aufnehmen kann; Aminosäuren sind Ampholyte." },
+          { "term": "Seitenkette", "definition": "Zusätzlicher Rest am C-Atom zwischen den beiden Gruppen; bestimmt die Eigenschaften der Aminosäure." },
+          { "term": "Glycin", "definition": "Einfachste Aminosäure, $NH_2-CH_2-COOH$; als einzige nicht chiral." }
+        ],
+        "facts": [
+          { "statement": "Die Aminogruppe hat die Formel $-NH_2$.", "isTrue": true, "explain": "Sie kennzeichnet die Amine." },
+          { "statement": "Aminosäuren haben nur eine Aminogruppe und keine Carboxygruppe.", "isTrue": false, "explain": "Sie haben mindestens eine Amino- und mindestens eine Carboxygruppe." },
+          { "statement": "Glycin ist die einfachste Aminosäure.", "isTrue": true, "explain": "$NH_2-CH_2-COOH$." },
+          { "statement": "Bei einer α-Aminosäure trennen drei C-Atome die beiden Gruppen.", "isTrue": false, "explain": "Bei α ist es ein C-Atom; drei C-Atome bedeuten γ." },
+          { "statement": "Im Zwitterion liegt die Aminogruppe als $-NH_3^+$ vor.", "isTrue": true, "explain": "Sie hat das Proton der Carboxygruppe aufgenommen." },
+          { "statement": "Aminosäuren können nur als Säure reagieren.", "isTrue": false, "explain": "Sie sind Ampholyte und können als Säure und als Base reagieren." },
+          { "statement": "Die meisten natürlichen Aminosäuren sind α-Aminosäuren.", "isTrue": true, "explain": "So steht es in der Übersicht zu Aminosäuren." },
+          { "statement": "Ethylamin hat die Formel $C_2H_5OH$.", "isTrue": false, "explain": "Das ist Ethanol. Ethylamin ist $C_2H_5NH_2$." },
+          { "statement": "Asparaginsäure hat eine zweite Carboxygruppe in der Seitenkette.", "isTrue": true, "explain": "Deshalb zählt sie zu den sauren Aminosäuren." },
+          { "statement": "Glycin ist chiral.", "isTrue": false, "explain": "Glycin ist die einzige Aminosäure, die nicht chiral ist." }
+        ],
+        "quiz": [
+          { "question": "Welche Gruppe kennzeichnet Amine?", "options": ["$-OH$", "$-COOH$", "$-NH_2$", "$-COO-$"], "answer": 2, "explain": "Amine tragen die Aminogruppe $-NH_2$." },
+          { "question": "Welche zwei Gruppen hat jede Aminosäure?", "options": ["Hydroxy- und Estergruppe", "Amino- und Carboxygruppe", "Zwei Hydroxygruppen", "Amino- und Hydroxygruppe"], "answer": 1, "explain": "Mindestens eine $-NH_2$ und mindestens eine $-COOH$." },
+          { "question": "Welche Formel hat Glycin?", "options": ["$NH_2-CH_2-COOH$", "$C_2H_5NH_2$", "$CH_3COOH$", "$CH_3COOCH_3$"], "answer": 0, "explain": "Glycin ist die einfachste Aminosäure." },
+          { "question": "Was ist ein Zwitterion?", "options": ["Ein Molekül ohne Ladung", "Ein Molekül mit zwei positiven Ladungen", "Ein Ion aus zwei Atomen", "Ein Molekül mit positiver und negativer Ladung"], "answer": 3, "explain": "$-NH_3^+$ und $-COO^-$ im selben Molekül." },
+          { "question": "Was bedeutet 'α' bei α-Aminosäuren?", "options": ["Ein C-Atom trennt die beiden Gruppen.", "Es gibt keine Seitenkette.", "Die Säure ist besonders stark.", "Es gibt zwei Aminogruppen."], "answer": 0, "explain": "Bei α trennt genau ein C-Atom Amino- und Carboxygruppe." },
+          { "question": "Welche Aminosäure hat eine basische Seitenkette?", "options": ["Alanin", "Glutaminsäure", "Lysin", "Glycin"], "answer": 2, "explain": "Lysin trägt eine zweite basische Gruppe in der Seitenkette." }
+        ],
+        "cloze": [
+          { "sentence": "Amine tragen die ___ $-NH_2$.", "answer": "Aminogruppe", "hint": "Name der Gruppe" },
+          { "sentence": "Ethylamin hat die Formel ___.", "answer": "C2H5NH2", "hint": "Ethylrest + NH2" },
+          { "sentence": "Die einfachste Aminosäure heisst ___.", "answer": "Glycin", "hint": "$NH_2-CH_2-COOH$" },
+          { "sentence": "Im Zwitterion liegt die Carboxygruppe als ___ vor.", "answer": "COO-", "hint": "Sie hat ein Proton abgegeben." },
+          { "sentence": "Stoffe, die Protonen abgeben und aufnehmen können, heissen ___.", "answer": "Ampholyte", "hint": "Aminosäuren gehören dazu." }
+        ],
+        "sequences": [
+          { "prompt": "Vom Glycin-Molekül zum Zwitterion: ordne die Schritte.", "items": ["Glycin trägt $-NH_2$ und $-COOH$", "Die Carboxygruppe gibt ein Proton ab", "Das Proton bindet an das freie Elektronenpaar am N", "Es entsteht $^+H_3N-CH_2-COO^-$"] }
+        ],
+        "exam": [
+          { "question": "Welche Verbindung ist ein Amin, aber KEINE Aminosäure?", "options": ["$NH_2-CH_2-COOH$", "$C_2H_5NH_2$", "Alanin", "Lysin"], "answer": 1, "explain": "Ethylamin hat eine Aminogruppe, aber keine Carboxygruppe." },
+          { "question": "Warum sind Aminosäuren Ampholyte?", "options": ["Sie enthalten nur saure Gruppen.", "Sie sind unpolar.", "Sie haben eine Estergruppe.", "Sie enthalten eine Protonen abgebende und eine Protonen aufnehmende Gruppe."], "answer": 3, "explain": "Die Carboxygruppe gibt Protonen ab, die Aminogruppe nimmt sie auf." },
+          { "question": "Welche Aussage zum Zwitterion von Glycin stimmt?", "options": ["$^+H_3N-CH_2-COO^-$", "$H_2N-CH_2-COOH_2^+$", "$^-HN-CH_2-COOH$", "$H_2N-CH_2-COO^+$"], "answer": 0, "explain": "Ammoniumgruppe positiv, Carboxylatgruppe negativ." },
+          { "question": "In einem Molekül trennen zwei C-Atome die Amino- von der Carboxygruppe. Welcher Typ?", "options": ["α", "γ", "β", "Kein Aminosäuretyp"], "answer": 2, "explain": "α: ein C, β: zwei C, γ: drei C." },
+          { "question": "Welche Aminosäuren haben eine saure Seitenkette?", "options": ["Alanin und Leucin", "Lysin und Arginin", "Cystein und Tyrosin", "Asparaginsäure und Glutaminsäure"], "answer": 3, "explain": "Sie tragen eine zweite Carboxygruppe." },
+          { "question": "Was passiert mit $R-NH_2$ in Wasser?", "options": ["Es kann zu $R-NH_3^+$ werden.", "Es wird zu $R-OH$.", "Es bildet einen Ester.", "Nichts, es ist inert."], "answer": 0, "explain": "Die Aminogruppe kann ein Proton aufnehmen: Ammonium $R-NH_3^+$." },
+          { "question": "Welche funktionellen Gruppen findest du in Glycin?", "options": ["Hydroxy und Ester", "Amino und Carboxy", "Nur Amino", "Ester und Amino"], "answer": 1, "explain": "$NH_2-CH_2-COOH$: Aminogruppe und Carboxygruppe." },
+          { "question": "Welche Gruppe bestimmt den Namen, wenn $-NH_2$ und $-COOH$ im selben Molekül sind?", "options": ["Die Aminogruppe; Endung -amin", "Beide gleich", "Die Carboxygruppe; $-NH_2$ wird zur Vorsilbe amino-", "Keine; man nennt es Ester"], "answer": 2, "explain": "Die Carboxygruppe ist die Hauptgruppe. $-NH_2$ erscheint als amino-." },
+          { "question": "Welche Seitenkette hat Alanin?", "options": ["Eine zweite Aminogruppe", "Einen Kohlenwasserstoffrest (unpolar)", "Eine zweite Carboxygruppe", "Eine -SH-Gruppe"], "answer": 1, "explain": "Alanin zählt zu den unpolaren Aminosäuren." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

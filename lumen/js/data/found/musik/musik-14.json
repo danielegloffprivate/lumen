@@ -1,0 +1,72 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Formen der klassischen Musik","emoji":"🎻","summary":"Air, Rezitativ, Oper, Kantate, Sonate, Concerto und Symphonie sicher auseinanderhalten.","sources":[
+{"kind":"url","name":"Formenlehre (Musik) – Wikipedia","url":"https://de.wikipedia.org/wiki/Formenlehre_(Musik)"},
+{"kind":"url","name":"Guide für klassische Musik: Klassische Musikgenres – iMusician","url":"https://imusician.pro/de/ressourcen/blog/klassische-musikgenres"},
+{"kind":"url","name":"Arie – dewiki.de","url":"https://dewiki.de/Lexikon/Arie"}]},
+"groups":[{"title":"Formen der klassischen Musik","blocks":[{
+"title":"Vom Rezitativ bis zur Symphonie","emoji":"🎼","lernziele":["musik-14"],
+"sources":[{"source":1,"location":"Geschichte: Barock, Klassik; Alphabetische Liste"},{"source":2,"location":"Sinfonie, Oper, Kantate, Oratorium, Sonate, Konzert"},{"source":3,"location":"Rezitativ und Arie"}],
+"overview":[
+"Gesungene Formen zuerst. Das **Rezitativ** ist Sprechgesang. Es treibt die Handlung voran. Die **Arie** macht das Gegenteil: Die Handlung steht still, und eine Figur breitet ihre Gefühle aus. Eine liedhafte Arie heisst Cavatine. Das **Air** gilt in der Formenlehre als Spielart des Liedes.",
+"Die **Oper** ist Theater mit Musik. Sänger spielen die Rollen, dazu kommen Bühnenbild, Kostüme und Orchester. Den Text schreibt ein Librettist. Die **Kantate** ist dagegen ein meist mehrsätziges Vokalwerk ohne Bühne. Sie entstand im frühen 17. Jahrhundert, neben Oper und Oratorium.",
+"Jetzt die Instrumentalformen. Die **Sonate** ist für ein oder zwei Instrumente, oft mit drei oder vier Sätzen. Das **Concerto** stellt einen Solisten vor ein Orchester. Es hat meist drei Sätze: schnell – langsam – schnell.",
+"Die **Symphonie** ist das grosse Orchesterwerk. Sie hat meist vier Sätze. Der erste Satz steht oft in **Sonatensatzform**. Sonate, Symphonie und Sonatensatzform entwickelten sich gemeinsam in der Klassik."],
+"intro":{"hook":"Du sitzt im Konzert und auf dem Programm steht nur ein Wort: Kantate, Concerto oder Sinfonie. Weisst du sofort, was dich erwartet?","why":"In der Matura musst du Hörbeispiele und Werktitel einer Form zuordnen. Wer die Merkmale kennt, erkennt die Form in Sekunden.","goals":["Du kannst Rezitativ, Arie und Air unterscheiden.","Du kannst Oper und Kantate an Bühne und Besetzung auseinanderhalten.","Du kannst Sonate, Concerto und Symphonie an Besetzung und Satzzahl erkennen."]},
+"keyPoints":[
+"Rezitativ = Sprechgesang, treibt die Handlung voran. Arie = Gefühl, Handlung steht still.",
+"Secco-Rezitativ: nur Generalbass. Accompagnato-Rezitativ: mit Orchester.",
+"Oper = Musiktheater mit Rollen, Bühnenbild, Kostümen. Kantate = meist mehrsätziges Vokalwerk ohne Bühne.",
+"Sonate = ein oder zwei Instrumente, oft drei oder vier Sätze.",
+"Concerto = Solist plus Orchester, meist drei Sätze: schnell – langsam – schnell.",
+"Symphonie = Orchesterwerk, meist vier Sätze, erster Satz oft in Sonatensatzform."],
+"examples":[
+{"concept":"Oper","example":"Mozarts «Don Giovanni» oder Verdis «La Traviata»: Sänger spielen Figuren auf der Bühne, im Kostüm, mit Orchester."},
+{"concept":"Kantate","example":"Bach und Telemann schrieben besonders viele Kantaten. Es gibt Kirchenkantaten und weltliche Kantaten."},
+{"concept":"Concerto","example":"Beethovens Klavierkonzert Nr. 5 Es-Dur («Kaiser»): ein Klavier als Solist gegen das ganze Orchester."},
+{"concept":"Symphonie","example":"Dvořáks Sinfonie Nr. 9 «Aus der Neuen Welt»: ein grosses Orchester, mehrere Sätze, kein Solist im Zentrum."}],
+"story":{"title":"Eine Nacht im Konzerthaus","setting":"Du jobbst als Platzanweiser in einem grossen Konzerthaus. Heute wechseln die Programme im Stundentakt. Die Gäste fragen dich ständig, was gerade gespielt wird.","ending":"Am Ende der Nacht hast du jede Form richtig erkannt. Der Intendant fragt, ob du nächste Woche die Programmhefte schreibst.",
+"scenes":[
+{"heading":"Erster Akt im Opernsaal","narration":["Auf der Bühne singt ein Mann schnell, fast wie gesprochen. Nur ein Cembalo und ein Cello begleiten ihn. Er erzählt, wer wen betrogen hat. Die Geschichte rast voran."],"challenge":{"prompt":"Was hörst du gerade?","options":["Eine Arie","Ein Secco-Rezitativ","Ein Air"],"answer":1,"explain":"Sprechgesang, der die Handlung vorantreibt, ist ein Rezitativ. Nur Generalbass als Begleitung heisst secco."}},
+{"heading":"Die Zeit bleibt stehen","narration":["Direkt danach setzt das Orchester ein. Die Sängerin bleibt still stehen. Sie singt lange über ihren Schmerz. Auf der Bühne passiert nichts mehr."],"challenge":{"prompt":"Welche Form ist das?","options":["Rezitativ","Kantate","Arie"],"answer":2,"explain":"Die Arie hält die Handlung an und breitet Gefühle aus. Oft folgt sie direkt auf ein Rezitativ."}},
+{"heading":"Saal 2: Chor ohne Kostüme","narration":["Im kleinen Saal stehen Solisten und ein Chor vor einem Ensemble. Es gibt keine Kulissen und keine Kostüme. Das Werk hat mehrere Sätze. Im Programm steht der Name Bach."],"challenge":{"prompt":"Ein Gast fragt: «Ist das eine Oper?» Was antwortest du?","options":["Nein, das ist eine Kantate.","Ja, eine Oper ohne Bühne.","Nein, das ist eine Sonate."],"answer":0,"explain":"Mehrsätziges Vokalwerk mit Sängern, oft Chor, ohne Bühne: eine Kantate. Bach schrieb sehr viele davon."}},
+{"heading":"Saal 3: Ein Flügel gegen alle","narration":["Ein Pianist sitzt vorne am Flügel. Hinter ihm spielt ein volles Orchester. Der erste Satz ist schnell, der zweite langsam, der dritte wieder schnell. Dann ist Schluss."],"challenge":{"prompt":"Welche Form wird gespielt?","options":["Symphonie","Concerto","Sonate"],"answer":1,"explain":"Solist plus Orchester in drei Sätzen schnell – langsam – schnell: das ist ein Concerto."}},
+{"heading":"Das grosse Finale","narration":["Zum Schluss betritt ein Orchester mit fast hundert Musikern die Bühne. Kein Solist steht vorne. Das Werk hat vier Sätze. Der erste Satz hat Exposition, Durchführung und Reprise."],"challenge":{"prompt":"Was steht auf dem Programm?","options":["Eine Sonate","Eine Oper","Eine Symphonie"],"answer":2,"explain":"Grosses Orchester, meist vier Sätze, erster Satz in Sonatensatzform: eine Symphonie."}}]},
+"terms":[
+{"term":"Rezitativ","definition":"Sprechgesang, der die Handlung vorantreibt. Unterarten: secco (nur Generalbass) und accompagnato (mit Orchester)."},
+{"term":"Arie","definition":"Affektbetonter Sologesang. Die Handlung steht still, die Figur zeigt Gefühle, Erinnerungen oder Gedanken."},
+{"term":"Air","definition":"In der Formenlehre als Nebenform des Liedes eingeordnet, also ein liedhaftes Stück."},
+{"term":"Oper","definition":"Theaterform, in der Musik zentral ist. Sänger spielen Rollen, mit Bühnenbild, Kostümen und Orchester."},
+{"term":"Kantate","definition":"Meist mehrsätziges Vokalwerk für Sänger, oft mit Chor, begleitet von Orchester oder Ensemble."},
+{"term":"Sonate","definition":"Längere Komposition für ein oder zwei Instrumente, oft mit drei oder vier Sätzen."},
+{"term":"Concerto","definition":"Instrumentalwerk für einen Solisten (selten mehrere) mit Orchester, meist in drei Sätzen."}],
+"facts":[
+{"statement":"Das Rezitativ treibt die Handlung einer Oper voran.","isTrue":true,"explain":"Genau das ist seine Aufgabe. Die Arie dagegen hält die Handlung an."},
+{"statement":"Ein Secco-Rezitativ wird vom vollen Orchester begleitet.","isTrue":false,"explain":"Secco bedeutet: nur Generalbass. Mit Orchester heisst es Accompagnato-Rezitativ."},
+{"statement":"Die Kantate entstand im frühen 17. Jahrhundert, neben Oper und Oratorium.","isTrue":true,"explain":"So ordnet die Quelle die Entstehung ein."},
+{"statement":"Eine Kantate wird immer mit Kostümen und Bühnenbild aufgeführt.","isTrue":false,"explain":"Bühnenbild und Kostüme gehören zur Oper. Die Kantate ist ein Vokalwerk ohne Inszenierung."},
+{"statement":"Ein Concerto hat meist drei Sätze: schnell – langsam – schnell.","isTrue":true,"explain":"Die schnellen Sätze rahmen einen langsamen Mittelsatz ein."},
+{"statement":"Eine Sonate ist typischerweise für ein grosses Orchester mit 30 bis 100 Musikern geschrieben.","isTrue":false,"explain":"Das passt zur Symphonie. Die Sonate ist für ein oder zwei Instrumente."},
+{"statement":"Der erste Satz einer Symphonie steht oft in Sonatensatzform.","isTrue":true,"explain":"Die Sonatensatzform mit Exposition, Durchführung und Reprise prägt oft den Kopfsatz."},
+{"statement":"Eine Arie treibt die Handlung schneller voran als ein Rezitativ.","isTrue":false,"explain":"Umgekehrt: In der Arie steht die Handlung still, das Rezitativ treibt sie voran."}],
+"quiz":[
+{"question":"Welche Form ist Sprechgesang und treibt die Handlung voran?","options":["Arie","Air","Rezitativ","Kantate"],"answer":2,"explain":"Das Rezitativ ist handlungstragender Sprechgesang."},
+{"question":"Was unterscheidet die Oper von der Kantate?","options":["Die Oper ist ein Theaterstück mit Rollen, Bühnenbild und Kostümen.","Die Oper hat nie ein Orchester.","Die Kantate hat keine Sänger.","Die Kantate ist immer einsätzig."],"answer":0,"explain":"Die Oper ist Musiktheater. Die Kantate ist ein meist mehrsätziges Vokalwerk ohne Bühne."},
+{"question":"Wie viele Sätze hat eine Symphonie meist?","options":["Einen","Zwei","Drei","Vier"],"answer":3,"explain":"Die Symphonie hat traditionell meist vier Sätze."},
+{"question":"Welche Besetzung ist typisch für eine Sonate?","options":["Chor und Orchester","Klavier solo oder Klavier mit Violine oder Cello","Solist mit grossem Orchester","Sänger in Kostümen"],"answer":1,"explain":"Die Sonate ist für ein oder zwei Instrumente geschrieben."},
+{"question":"Welches Werk ist ein Concerto?","options":["Mozarts «Don Giovanni»","Dvořáks Sinfonie Nr. 9","Beethovens Klavierkonzert Nr. 5 «Kaiser»","Haydns «Die Jahreszeiten»"],"answer":2,"explain":"Ein Klavier als Solist mit Orchester: ein Concerto."},
+{"question":"Wie nennt man eine liedhafte Arie?","options":["Cavatine","Accompagnato","Sonatine","Concerto grosso"],"answer":0,"explain":"Die Cavatine ist eine liedhafte Arie."}],
+"cloze":[
+{"sentence":"Ein Rezitativ, das nur vom Generalbass begleitet wird, heisst ___-Rezitativ.","answer":"Secco","hint":"Italienisch für «trocken»."},
+{"sentence":"In der ___ steht die Handlung still, und die Figur zeigt ihre Gefühle.","answer":"Arie","hint":"Folgt oft auf ein Rezitativ."},
+{"sentence":"Den Text einer Oper schreibt der ___.","answer":"Librettist","hint":"Er arbeitet mit dem Komponisten zusammen."},
+{"sentence":"Ein Concerto stellt einen ___ einem Orchester gegenüber.","answer":"Solisten","hint":"Eine einzelne Person steht im Mittelpunkt."},
+{"sentence":"Der erste Satz einer Symphonie steht oft in ___.","answer":"Sonatensatzform","hint":"Exposition, Durchführung, Reprise."}],
+"sequences":[{"prompt":"Bring die Teile der Sonatensatzform in die richtige Reihenfolge.","items":["Exposition","Durchführung","Reprise"]}],
+"exam":[
+{"question":"Ein Werk hat Solisten, Chor und Orchester, aber keine Kulissen und keine Kostüme. Es besteht aus mehreren Sätzen und wurde für den Gottesdienst geschrieben. Welche Form passt am besten?","options":["Oper","Kirchenkantate","Symphonie"],"answer":1,"explain":"Mehrsätziges Vokalwerk ohne Bühne für die Kirche: eine Kirchenkantate. Eine Oper hätte Bühnenbild und Rollen."},
+{"question":"In einer Barock-Passion wechseln Sprechgesang und gefühlvolle Sologesänge ab. Woher stammen diese beiden Formen ursprünglich?","options":["Aus der Oper","Aus der Symphonie","Aus der Sonate"],"answer":0,"explain":"Passion und Oratorium übernahmen im Barock Rezitativ und Arie aus der Oper."},
+{"question":"Du hörst drei Sätze: schnell, langsam, schnell. Eine Violine spielt gegen ein ganzes Orchester. Was ist es?","options":["Violinsonate","Symphonie","Violinkonzert"],"answer":2,"explain":"Solist plus Orchester in drei Sätzen ist ein Concerto. Eine Sonate hätte kein Orchester."},
+{"question":"Eine Mitschülerin sagt: «Sonate und Sonatensatzform sind dasselbe.» Was stimmt?","options":["Ja, beide bezeichnen ein Stück für Klavier solo.","Nein. Die Sonate ist eine Gattung, die Sonatensatzform ist ein Bauplan für einzelne Sätze, auch in Symphonien.","Nein. Die Sonatensatzform gibt es nur in Opern."],"answer":1,"explain":"Die Sonatensatzform (Exposition, Durchführung, Reprise) steckt in Sätzen grösserer Werke, etwa im ersten Satz einer Symphonie."},
+{"question":"In einer Oper singt eine Figur schnell vom Fortgang der Intrige. Das volle Orchester begleitet dramatisch. Wie heisst dieser Teil?","options":["Accompagnato-Rezitativ","Secco-Rezitativ","Cavatine"],"answer":0,"explain":"Handlungstragender Sprechgesang mit Orchester ist ein Accompagnato-Rezitativ. Secco hätte nur Generalbass."},
+{"question":"Ein Werk für rund 80 Orchestermusiker hat vier Sätze und keinen herausgestellten Solisten. Welche Bezeichnung ist korrekt?","options":["Concerto","Kantate","Symphonie"],"answer":2,"explain":"Grosses Orchester, meist vier Sätze, kein Solist im Zentrum: eine Symphonie."}]
+}]}]}

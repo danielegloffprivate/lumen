@@ -1,0 +1,86 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Geographische Grundlagen: Lage, Distanz, Massstab, Geosphäre","emoji":"🧭","summary":"Wie du einen Ort mit Koordinaten bestimmst, Distanzen über den Massstab berechnest und die Geosphäre gliederst.","sources":[
+{"kind":"url","name":"Geographische Koordinaten – Wikipedia","url":"https://de.wikipedia.org/wiki/Geographische_Koordinaten"},
+{"kind":"url","name":"Maßstab (Kartografie) – Wikipedia","url":"https://de.wikipedia.org/wiki/Maßstab_(Kartografie)"},
+{"kind":"url","name":"Geosphäre – Wikipedia","url":"https://de.wikipedia.org/wiki/Geosphäre"}]},
+"groups":[{"title":"Geographische Grundlagen","blocks":[{
+"title":"Lage, Distanz und Massstab – und die Geosphäre",
+"emoji":"🧭",
+"lernziele":["geographie-03"],
+"sources":[{"source":1,"location":"Einleitung, Darstellung, Karten"},{"source":2,"location":"Definition des Maßstabes, Große und kleine Maßstäbe, Maßstabsangaben"},{"source":3,"location":"Begriff, Geographische Geosphäre"}],
+"overview":[
+"Jeder Punkt der Erde hat eine Adresse: seine **geographischen Koordinaten**. Die Breite misst du vom Äquator aus. Die Länge misst du vom Nullmeridian aus.",
+"Die Breite reicht von 0° bis **90° Nord oder Süd**. Die Länge reicht von 0° bis **180° Ost oder West**. Breitenkreise laufen parallel zum Äquator. Meridiane laufen durch beide Pole.",
+"Eine Karte verkleinert die Natur. Der **Massstab** sagt, wie stark. Bei 1:50 000 ist 1 cm auf der Karte 50 000 cm, also 0,5 km in der Natur.",
+"Achtung, Falle: Ein **grosser Massstab** hat eine kleine Massstabszahl. 1:25 000 zeigt mehr Details als 1:100 000.",
+"Die Geographie untersucht die **Geosphäre**. Nach Hans Carol besteht sie aus Anthroposphäre, Ökosphäre und Physiosphäre."
+],
+"intro":{"hook":"Ein Rettungshelikopter sucht dich in den Bergen. Er braucht keine Strasse. Er braucht zwei Zahlen.","why":"Ohne Lage, Distanz und Massstab kannst du keine Karte lesen und keinen Raum vergleichen. Das ist das Werkzeug für jede Geographie-Aufgabe.","goals":["Du kannst einen Ort mit Breite und Länge beschreiben.","Du kannst mit dem Massstab Kartenstrecken in Naturstrecken umrechnen.","Du kannst die Geosphäre in ihre Teilsphären gliedern."]},
+"keyPoints":[
+"Breite: vom Äquator aus, 0° bis 90° N/S. Länge: vom Nullmeridian aus, 0° bis 180° O/W.",
+"Der Nullmeridian durch Greenwich setzte sich ab 1884 durch. Er ist willkürlich gewählt.",
+"Eine Breitenminute entspricht etwa 1852 m, also einer Seemeile. Eine Längenminute wird zu den Polen hin kürzer.",
+"Naturstrecke = Kartenstrecke × Massstabszahl (gleiche Einheit!).",
+"Grosser Massstab = kleine Massstabszahl = viele Details.",
+"Geographische Geosphäre (Hans Carol): Anthroposphäre, Ökosphäre, Physiosphäre."
+],
+"examples":[
+{"concept":"Koordinaten","example":"Das Alte Hospiz am Simplon liegt bei 46°14′06.70″ N, 8°0′55.60″ O. Dezimal: 46.235197 N, 8.015445 E."},
+{"concept":"Distanz mit Massstab","example":"Auf einer Karte 1:50 000 misst du 4 cm. 4 × 50 000 cm = 200 000 cm = 2 km."},
+{"concept":"Grosser vs. kleiner Massstab","example":"Eine Wanderkarte 1:25 000 zeigt einzelne Wege. Eine Autokarte 1:100 000 zeigt nur grössere Strassen."},
+{"concept":"Flächen und Massstab","example":"Bei 1:100 000 nimmt 1 km² nur ein Viertel der Kartenfläche ein wie bei 1:50 000. Für Flächen quadrierst du."}
+],
+"story":{"title":"Verirrt am Simplon","setting":"Du wanderst mit Karte und GPS am Simplonpass. Nebel zieht auf.","ending":"Du findest den Weg zurück. Koordinaten, Massstab und Sphärenwissen haben dich sicher geführt.",
+"scenes":[
+{"heading":"Die Nachricht","narration":["Dein GPS zeigt 46.235197 N, 8.015445 E. Du willst deiner Freundin deinen Standort schicken."],"challenge":{"prompt":"Was beschreibt die Zahl 46.235197 N?","options":["Den Abstand zum Nullmeridian","Den Abstand zum Äquator, also die Breite","Die Höhe über Meer"],"answer":1,"explain":"Die Breite wird vom Äquator aus gemessen. N heisst: nördlich davon."}},
+{"heading":"Die Karte","narration":["Du ziehst deine Wanderkarte 1:25 000 heraus. Die Hütte liegt 6 cm entfernt."],"challenge":{"prompt":"Wie weit ist die Hütte in der Natur?","options":["600 m","15 km","1,5 km"],"answer":2,"explain":"6 cm × 25 000 = 150 000 cm = 1,5 km."}},
+{"heading":"Welche Karte?","narration":["Ein Wanderer bietet dir eine Autokarte 1:100 000 an. Du brauchst aber kleine Pfade."],"challenge":{"prompt":"Welche Karte zeigt mehr Details?","options":["Deine Karte 1:25 000, sie hat den grösseren Massstab","Die Autokarte 1:100 000, sie hat die grössere Zahl","Beide gleich viel"],"answer":0,"explain":"Kleine Massstabszahl heisst grosser Massstab und mehr Details."}},
+{"heading":"Die Seemeile","narration":["Ein Pilot im Funk sagt: «Ihr seid eine Breitenminute südlich der Hütte.»"],"challenge":{"prompt":"Wie weit ist das ungefähr?","options":["etwa 31 m","etwa 1852 m","etwa 111 m"],"answer":1,"explain":"Eine Breitenminute entspricht etwa 1852 m, einer Seemeile."}},
+{"heading":"Im Hospiz","narration":["Im Hospiz fragt dich ein Kind: «Zu welcher Sphäre gehören die Strasse und das Haus hier?»"],"challenge":{"prompt":"Was antwortest du nach Hans Carol?","options":["Zur Physiosphäre","Zur Ökosphäre","Zur Anthroposphäre, genauer zur Technosphäre"],"answer":2,"explain":"Die Anthroposphäre umfasst Soziosphäre und Technosphäre, also die vom Menschen geschaffene Welt."}}
+]},
+"terms":[
+{"term":"Geographische Breite","definition":"Winkelabstand eines Punktes vom Äquator, 0° bis 90° Nord oder Süd."},
+{"term":"Geographische Länge","definition":"Winkelabstand vom Nullmeridian, 0° bis 180° Ost oder West."},
+{"term":"Nullmeridian","definition":"Willkürlich festgelegter Bezugsmeridian; heute jener durch Greenwich."},
+{"term":"Gradnetz","definition":"Netz aus Breitenkreisen und Meridianen zur Lagebestimmung auf der Erde."},
+{"term":"Massstab","definition":"Verhältnis von Kartenstrecke zu Naturstrecke, notiert als 1 : Massstabszahl."},
+{"term":"Massstabsleiste","definition":"Grafischer Massstab, meist am Kartenrand."},
+{"term":"Geosphäre","definition":"Erdsphäre als Hülle um den Planeten; in der Geographie nach Carol das Forschungsobjekt aus Anthropo-, Öko- und Physiosphäre."}
+],
+"facts":[
+{"statement":"Die geographische Länge reicht von 0° bis 180° Ost oder West.","isTrue":true,"explain":"Richtig. Die Breite reicht dagegen nur bis 90°."},
+{"statement":"1:100 000 ist ein grösserer Massstab als 1:25 000.","isTrue":false,"explain":"Falsch. Grösserer Massstab heisst kleinere Massstabszahl, also 1:25 000."},
+{"statement":"Eine Breitenminute entspricht etwa einer Seemeile (1852 m).","isTrue":true,"explain":"Richtig, das nutzen Luftfahrt und Nautik."},
+{"statement":"Eine Längenminute ist überall auf der Erde gleich lang.","isTrue":false,"explain":"Falsch. Sie wird zu den Polen hin kürzer."},
+{"statement":"Der Nullmeridian durch Greenwich setzte sich ab 1884 durch.","isTrue":true,"explain":"Richtig. Davor nutzte man auch andere, etwa den Pariser Meridian."},
+{"statement":"Die Breite wird vom Nullmeridian aus gezählt.","isTrue":false,"explain":"Falsch. Die Breite zählt vom Äquator, die Länge vom Nullmeridian."},
+{"statement":"Der Globus ist das einzige Dokument, das die Erde verzerrungsfrei verkleinert.","isTrue":true,"explain":"Richtig, jede flache Karte verzerrt."},
+{"statement":"Für Flächenvergleiche reicht es, die Massstabszahl zu halbieren.","isTrue":false,"explain":"Falsch. Für Flächen muss die Massstabszahl quadriert werden."}
+],
+"quiz":[
+{"question":"Wovon aus wird die geographische Breite gemessen?","options":["Vom Nordpol","Vom Äquator","Vom Nullmeridian","Von Greenwich"],"answer":1,"explain":"Die Breite zählt vom Äquator aus, 0° bis 90°."},
+{"question":"Wie verlaufen Breitenkreise?","options":["Durch beide Pole","Parallel zum Äquator","Schräg zur Erdachse","Nur auf der Nordhalbkugel"],"answer":1,"explain":"Breitenkreise sind parallel zum Äquator. Meridiane laufen durch die Pole."},
+{"question":"1 cm auf einer Karte 1:50 000 entspricht in der Natur …","options":["50 m","5 km","500 m","50 km"],"answer":2,"explain":"50 000 cm = 500 m = 0,5 km."},
+{"question":"Welche Karte hat den grössten Massstab?","options":["1:1 000","1:25 000","1:100 000","1:1 000 000"],"answer":0,"explain":"Kleinste Massstabszahl = grösster Massstab, z.B. ein Gebäudeplan."},
+{"question":"Welche drei Teile hat die geographische Geosphäre nach Hans Carol?","options":["Lithosphäre, Asthenosphäre, Erdkern","Atmosphäre, Plasmasphäre, Gravisphäre","Kruste, Mantel, Kern","Anthroposphäre, Ökosphäre, Physiosphäre"],"answer":3,"explain":"Carol gliederte in Anthropo-, Öko- und Physiosphäre."},
+{"question":"Was gehört zur Physiosphäre?","options":["Technosphäre","Hydrosphäre","Soziosphäre","Zoosphäre"],"answer":1,"explain":"Die Physiosphäre ist der unbelebte Teil: Atmosphäre, Hydrosphäre, Relief bzw. Lithosphäre, Pedosphäre."}
+],
+"cloze":[
+{"sentence":"Die geographische Länge wird vom ___ aus gemessen.","answer":"Nullmeridian","hint":"verläuft durch Greenwich"},
+{"sentence":"Naturstrecke = Kartenstrecke × ___.","answer":"Massstabszahl","hint":"die Zahl nach «1 :»"},
+{"sentence":"Ein grosser Massstab hat eine ___ Massstabszahl.","answer":"kleine","hint":"Gegenteil von gross"},
+{"sentence":"Eine Breitenminute entspricht etwa einer ___.","answer":"Seemeile","hint":"1852 m"},
+{"sentence":"Die Ökosphäre gliedert sich in Phytosphäre und ___.","answer":"Zoosphäre","hint":"Tiere"}
+],
+"sequences":[
+{"prompt":"Ordne vom grössten zum kleinsten Massstab.","items":["1:1 000 (Gebäudeplan)","1:25 000 (Wanderkarte)","1:100 000 (Autokarte)","1:1 000 000 (Weltkartenwerk)"]}
+],
+"exam":[
+{"question":"Zwei Orte liegen auf einer Karte 1:25 000 genau 8 cm auseinander. Wie gross ist die Naturstrecke?","options":["2 km","20 km","200 m","3,125 km"],"answer":0,"explain":"8 × 25 000 cm = 200 000 cm = 2 km."},
+{"question":"Eine Strecke von 3 km soll auf einer Karte 1:50 000 eingezeichnet werden. Wie lang wird sie?","options":["0,6 cm","15 cm","1,5 cm","6 cm"],"answer":3,"explain":"300 000 cm : 50 000 = 6 cm."},
+{"question":"Ein Gebiet erscheint auf einer Karte 1:50 000 als 4 cm². Wie gross ist es auf einer Karte 1:100 000?","options":["2 cm²","1 cm²","4 cm²","8 cm²"],"answer":1,"explain":"Die Strecken halbieren sich, die Fläche wird geviertelt: 4 : 4 = 1 cm²."},
+{"question":"Warum ist eine Längenminute in Europa kürzer als eine Breitenminute?","options":["Weil die Breitenkreise zu den Polen hin kürzer werden und die Meridiane zusammenlaufen","Weil der Nullmeridian willkürlich gewählt ist","Weil die Erde am Äquator abgeplattet ist","Weil Längen nur bis 90° reichen"],"answer":0,"explain":"Meridiane treffen sich an den Polen. Darum schrumpft der Abstand zwischen ihnen mit zunehmender Breite."},
+{"question":"Ein Punkt liegt bei −33.9° und +18.4° (dezimal). Wo liegt er?","options":["Nördlich des Äquators, westlich von Greenwich","Südlich des Äquators, westlich von Greenwich","Südlich des Äquators, östlich von Greenwich","Nördlich des Äquators, östlich von Greenwich"],"answer":2,"explain":"Dezimal sind Nord und Ost positiv. Negative Breite = Süd, positive Länge = Ost."},
+{"question":"Ein Geograph untersucht, wie Siedlungen (Mensch) Böden (Pedosphäre) verändern. Welche Teilsphären nach Carol verbindet er?","options":["Ökosphäre und Gravisphäre","Anthroposphäre und Physiosphäre","Plasmasphäre und Physiosphäre","Nur die Ökosphäre"],"answer":1,"explain":"Siedlungen gehören zur Anthroposphäre, Böden zur Physiosphäre."}
+]
+}]}]}

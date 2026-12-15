@@ -1,0 +1,72 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Texterklärung : s'exprimer librement par écrit sur le thème du texte","emoji":"✍️","summary":"Construire une réponse argumentée d'au moins 330 mots : thèse, arguments, exemples, connecteurs, introduction et conclusion.","sources":[
+{"kind":"url","name":"La dissertation – L'Etudiant","url":"https://www.letudiant.fr/lycee/methodologie-lycee/article/la-dissertation.html"},
+{"kind":"url","name":"De l'argumentation à la dissertation – Nomad Education","url":"https://www.nomadeducation.fr/revisions/3e-ci-lb52ef90/de-largumentation-a-la-dissertation-cyff8f41"}]},
+"groups":[{"title":"Expression écrite libre","blocks":[{
+"title":"Argumenter par écrit sur le thème du texte","emoji":"✍️","lernziele":["zweitsprache-07"],
+"sources":[{"source":1,"location":"Analyser le sujet, problématique, plan, introduction, développement, conclusion"},{"source":2,"location":"Argumentation, paragraphe argumentatif, connecteurs logiques, dissertation"}],
+"overview":[
+"Après le texte, tu dois donner **ton avis** sur son thème. Ta réponse fait au moins 330 mots. Pour ça, il te faut une méthode, pas de l'inspiration.",
+"Argumenter, c'est donner son opinion et l'appuyer par des preuves. La **thèse** est ton idée principale. Les **arguments** la soutiennent. Les **exemples** les rendent concrets : faits, anecdotes, chiffres.",
+"Avant d'écrire, lis bien la consigne et repère les **mots clés**. Reformule le problème posé : c'est la **problématique**. Elle doit montrer un enjeu, pas appeler un simple oui ou non.",
+"Ton texte a trois parties. L'**introduction** amène le sujet, pose le problème et annonce le plan. Le **développement** suit ce plan. La **conclusion** fait le bilan et peut ouvrir sur une autre question.",
+"Les **connecteurs logiques** relient tes idées : cause, conséquence, opposition, addition, illustration. Ils rendent ta progression visible pour le correcteur."],
+"intro":{"hook":"Une page blanche et 330 mots à écrire ? Avec un plan, ce ne sont que quelques paragraphes bien construits.","why":"À l'examen, l'expression libre teste si tu sais défendre une idée en français, de façon claire et organisée.","goals":["Tu peux formuler une thèse et la soutenir par des arguments et des exemples.","Tu peux construire une introduction, un développement et une conclusion.","Tu peux choisir le bon connecteur logique selon sa fonction."]},
+"keyPoints":[
+"Thèse = idée principale ; arguments = idées qui la soutiennent ; exemples = preuves concrètes.",
+"Paragraphe argumentatif : une idée, un argument qui la justifie, un exemple, puis le lien avec le sujet.",
+"Introduction : amener le sujet, poser le problème, annoncer le plan.",
+"Conclusion : bilan qui répond à la problématique, puis ouverture éventuelle (pas obligatoire).",
+"Plan progressif : de l'idée la plus évidente vers la moins évidente.",
+"Connecteurs par fonction : car (cause), donc (conséquence), cependant (opposition), en outre (addition), par exemple (illustration)."],
+"examples":[
+{"concept":"Thèse, argument, exemple","example":"Thèse : protéger l'environnement est indispensable. Argument : l'avenir de l'humanité dépend des conditions de vie sur Terre. Exemple : certaines régions deviennent invivables."},
+{"concept":"Problématique","example":"Sujet : « Molière ne cherche-t-il qu'à faire rire ? » Problématique : comment le comique divertit-il tout en critiquant la société ?"},
+{"concept":"Connecteur d'opposition","example":"« Les réseaux sociaux rapprochent les gens. Cependant, ils peuvent aussi isoler. »"},
+{"concept":"Conditionnel pour nuancer","example":"Indicatif : « Cette mesure est efficace. » Conditionnel : « Cette mesure serait efficace. » Le second exprime une réserve."}],
+"story":{"title":"330 mots contre la montre","setting":"Tu es à l'examen écrit de français. Le texte parle des écrans chez les jeunes. Maintenant, tu dois t'exprimer librement sur ce thème.","ending":"Ton texte a une thèse claire, des arguments illustrés et une conclusion qui répond au problème. Les 330 mots sont dépassés sans effort.",
+"scenes":[
+{"heading":"Lire la consigne","narration":["La consigne demande : « Pensez-vous que les écrans nuisent aux jeunes ? » Tu soulignes les mots clés : écrans, nuire, jeunes."],"challenge":{"prompt":"Quelle problématique est la meilleure ?","options":["Les écrans, oui ou non ?","Dans quelle mesure les écrans, utiles au quotidien, peuvent-ils aussi nuire aux jeunes ?","Les écrans existent depuis longtemps."],"answer":1,"explain":"Une bonne problématique montre une tension. Elle ne se réduit pas à un oui ou un non."}},
+{"heading":"Trouver la thèse","narration":["Tu penses que les écrans posent problème surtout quand on en abuse. Tu notes cette idée en haut du brouillon."],"challenge":{"prompt":"Qu'est-ce que tu viens d'écrire ?","options":["Un exemple","Une conclusion","La thèse"],"answer":2,"explain":"La thèse est l'idée principale qui oriente toute la réflexion."}},
+{"heading":"Écrire un paragraphe","narration":["Argument : l'abus d'écrans réduit le sommeil. Il te manque une preuve concrète."],"challenge":{"prompt":"Que dois-tu ajouter ?","options":["Un exemple précis, comme un fait ou une anecdote","Une deuxième thèse","L'annonce du plan"],"answer":0,"explain":"Chaque argument s'appuie sur un exemple concret pour convaincre."}},
+{"heading":"Relier les idées","narration":["Phrase 1 : « Les écrans aident à apprendre. » Phrase 2 : « Ils peuvent distraire pendant les devoirs. » Les deux idées s'opposent."],"challenge":{"prompt":"Quel connecteur choisis-tu ?","options":["donc","toutefois","parce que"],"answer":1,"explain":"« Toutefois » marque l'opposition. « Donc » indique une conséquence, « parce que » une cause."}},
+{"heading":"Conclure","narration":["Il reste cinq minutes. Tu écris la conclusion."],"challenge":{"prompt":"Que doit-elle contenir d'abord ?","options":["Un nouvel argument","Un bilan qui répond à la problématique","La copie de l'introduction"],"answer":1,"explain":"La conclusion fait le bilan et répond au problème, sans répéter le développement. L'ouverture vient ensuite, si elle est utile."}}]},
+"terms":[
+{"term":"thèse","definition":"Idée principale défendue, qui oriente toute la réflexion."},
+{"term":"argument","definition":"Idée secondaire qui justifie et renforce la thèse."},
+{"term":"exemple","definition":"Preuve concrète qui illustre un argument : fait, anecdote, chiffre."},
+{"term":"problématique","definition":"Reformulation du problème posé par le sujet, qui fait ressortir un enjeu."},
+{"term":"connecteur logique","definition":"Mot de liaison qui exprime le rapport entre deux idées (cause, conséquence, opposition…)."},
+{"term":"réfutation","definition":"Fait de s'opposer à une thèse."},
+{"term":"ouverture","definition":"Fin de la conclusion qui élargit vers une question voisine."}],
+"facts":[
+{"statement":"La thèse est l'idée principale qui oriente toute la réflexion.","isTrue":true,"explain":"Les arguments et les exemples servent tous à la soutenir."},
+{"statement":"« Cependant » est un connecteur de conséquence.","isTrue":false,"explain":"« Cependant » marque l'opposition. Pour la conséquence : donc, par conséquent."},
+{"statement":"L'introduction se termine par l'annonce du plan.","isTrue":true,"explain":"Elle amène le sujet, pose le problème, puis annonce les parties."},
+{"statement":"L'ouverture est une partie obligatoire de la conclusion.","isTrue":false,"explain":"Elle n'est utile que si elle est pertinente."},
+{"statement":"Une bonne problématique peut se résumer à une question fermée (oui/non).","isTrue":false,"explain":"Elle doit faire ressortir un enjeu ou une tension."},
+{"statement":"Le conditionnel permet d'exprimer une réserve.","isTrue":true,"explain":"L'indicatif présent exprime la certitude, le conditionnel la nuance."},
+{"statement":"Le plan progressif commence par l'idée la moins évidente.","isTrue":false,"explain":"C'est l'inverse : de la plus évidente vers la moins évidente."},
+{"statement":"« Car » et « parce que » expriment la cause.","isTrue":true,"explain":"Ils introduisent la raison d'un fait."}],
+"quiz":[
+{"question":"Quel est le rôle d'un exemple ?","options":["Annoncer le plan","Donner une preuve concrète à un argument","Remplacer la thèse","Clore le texte"],"answer":1,"explain":"Un exemple est un fait, une anecdote ou un chiffre qui illustre l'argument."},
+{"question":"Quel connecteur exprime l'addition ?","options":["en revanche","car","en outre","bref"],"answer":2,"explain":"« En outre » ajoute une idée. « En revanche » oppose, « car » donne une cause, « bref » conclut."},
+{"question":"Quelles sont les étapes de l'introduction ?","options":["Bilan, ouverture","Amener le sujet, poser le problème, annoncer le plan","Thèse, exemple, citation","Argument, explication, exemple"],"answer":1,"explain":"Ces trois étapes préparent le lecteur au développement."},
+{"question":"Combien de parties compte le développement ?","options":["Toujours cinq","Une seule","Autant que de points annoncés dans l'introduction","Aucune règle"],"answer":2,"explain":"Chaque point annoncé correspond à une partie du développement."},
+{"question":"Quel connecteur introduit une conséquence ?","options":["par conséquent","toutefois","vu que","par exemple"],"answer":0,"explain":"« Par conséquent » indique le résultat de ce qui précède."},
+{"question":"Que doit faire le bilan de la conclusion ?","options":["Ajouter un nouvel argument","Recopier le développement","Résumer l'essentiel et répondre à la problématique","Poser une nouvelle thèse"],"answer":2,"explain":"Le bilan reprend la progression et répond au problème, sans répéter."}],
+"cloze":[
+{"sentence":"L'idée principale défendue s'appelle la ___.","answer":"thèse","hint":"Elle oriente toute la réflexion."},
+{"sentence":"« Mais », « cependant » et « en revanche » expriment l'___.","answer":"opposition","hint":"Le contraire d'un accord."},
+{"sentence":"L'introduction se termine par l'annonce du ___.","answer":"plan","hint":"Les parties du développement."},
+{"sentence":"La conclusion commence par un ___ de la réflexion.","answer":"bilan","hint":"On fait le point."},
+{"sentence":"S'opposer à une thèse, c'est faire une ___.","answer":"réfutation","hint":"Mot proche de « réfuter »."}],
+"sequences":[{"prompt":"Mets les étapes du travail dans l'ordre.","items":["Analyser la consigne et les mots clés","Formuler la problématique","Chercher les arguments et faire le plan","Rédiger l'introduction, le développement et la conclusion","Relire"]}],
+"exam":[
+{"question":"Sujet : « Le sport à l'école est-il indispensable ? » Quelle problématique est la plus adaptée ?","options":["Le sport, est-ce bien ?","Faut-il faire du sport ?","En quoi le sport scolaire, parfois vu comme secondaire, contribue-t-il à la formation des élèves ?","Le sport existe dans toutes les écoles."],"answer":2,"explain":"Elle reformule le sujet et fait apparaître une tension, au lieu d'appeler un oui ou un non."},
+{"question":"« Les transports publics réduisent la pollution ; ___, ils coûtent cher à la collectivité. » Quel connecteur convient ?","options":["donc","en revanche","car","par exemple"],"answer":1,"explain":"Les deux idées s'opposent : il faut un connecteur d'opposition."},
+{"question":"Un élève écrit : « Le télétravail est positif. Par exemple, il fait gagner du temps. » Que manque-t-il pour un paragraphe complet ?","options":["Une explication de l'argument et un exemple concret","Une ouverture","L'annonce du plan","Une seconde thèse"],"answer":0,"explain":"« Il fait gagner du temps » est un argument. Il faut l'expliquer puis l'illustrer par un fait ou une anecdote précis."},
+{"question":"Tu veux nuancer : « Cette loi réduit le chômage. » Quelle reformulation exprime une réserve ?","options":["Cette loi réduit vraiment le chômage.","Cette loi réduirait le chômage.","Cette loi a réduit le chômage.","Cette loi réduit le chômage !"],"answer":1,"explain":"Le conditionnel exprime une réserve, l'indicatif la certitude."},
+{"question":"Ta conclusion répète mot pour mot tes trois arguments. Quel est le problème ?","options":["Aucun, c'est attendu","Il manque une nouvelle thèse","La conclusion doit être plus longue","Le bilan doit résumer sans répéter le développement"],"answer":3,"explain":"Le bilan dégage l'essentiel et répond à la problématique, sans recopier."},
+{"question":"Tu as trois arguments : un évident, un plus subtil, un intermédiaire. Dans quel ordre les places-tu ?","options":["Évident, intermédiaire, subtil","Subtil, intermédiaire, évident","Intermédiaire, subtil, évident","L'ordre n'a pas d'importance"],"answer":0,"explain":"Le plan progressif va de l'idée la plus évidente vers la moins évidente."}]
+}]}]}

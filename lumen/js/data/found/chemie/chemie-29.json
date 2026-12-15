@@ -1,0 +1,163 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Oxidation und Reduktion definieren",
+    "emoji": "⚡",
+    "summary": "Oxidation ist Elektronenabgabe, Reduktion ist Elektronenaufnahme. Beide laufen immer zusammen ab: Das ist eine Redoxreaktion. Dazu die älteren Definitionen mit Sauerstoff und Wasserstoff sowie Oxidations- und Reduktionsmittel.",
+    "sources": [
+      { "kind": "url", "name": "Anorganische Chemie für Schüler/ Redoxreaktionen als Elektronenübergänge (Wikibooks)", "url": "https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Redoxreaktionen_als_Elektronen%C3%BCberg%C3%A4nge" },
+      { "kind": "url", "name": "Redoxreaktion einfach erklärt • Oxidation & Reduktion (Studyflix)", "url": "https://studyflix.de/chemie/redoxreaktion-einfach-erklart-4116" }
+    ]
+  },
+  "groups": [ { "title": "Oxidation und Reduktion", "blocks": [ {
+    "title": "Oxidation, Reduktion, Redoxreaktion",
+    "emoji": "⚡",
+    "lernziele": ["chemie-29"],
+    "sources": [
+      { "source": 1, "location": "Kap. 5 Oxidation und Reduktion (5.1, 5.2); Kap. 7.1 Magnesium" },
+      { "source": 2, "location": "Definitionen, Historische Definitionen, Oxidationszahlen, Beispiele" }
+    ],
+    "overview": [
+      "Früher hiess **Oxidation** einfach: Ein Stoff verbindet sich mit Sauerstoff. Reduktion war das Gegenteil: Sauerstoff wird abgegeben. Diese Idee stammt von Lavoisier im 18. Jahrhundert.",
+      "Aluminium brennt aber auch in Brom, ganz ohne Sauerstoff. In beiden Fällen wird aus Al ein Al³⁺-Ion. Das Gemeinsame ist also die **Elektronenabgabe**.",
+      "Heute gilt: Oxidation = Abgabe von Elektronen. Reduktion = **Aufnahme** von Elektronen. Elektronen verschwinden nie einfach. Darum laufen beide immer gleichzeitig ab. Das Paar heisst **Redoxreaktion**.",
+      "Wer Elektronen abgibt, ist das **Reduktionsmittel** (Elektronendonator). Wer Elektronen aufnimmt, ist das Oxidationsmittel (Elektronenakzeptor). Bei der Oxidation steigt die Oxidationszahl, bei der Reduktion sinkt sie."
+    ],
+    "intro": {
+      "hook": "Eisenwolle brennt an der Luft. Aluminium brennt in Brom. Was haben diese beiden Feuer gemeinsam? Nicht den Sauerstoff, sondern die Elektronen.",
+      "why": "Batterien, Rost, Atmung und Metallgewinnung sind alles Redoxreaktionen. Wer Oxidation und Reduktion sauber definieren kann, versteht all diese Vorgänge.",
+      "goals": [
+        "Du kannst Oxidation und Reduktion als Elektronenabgabe und Elektronenaufnahme definieren.",
+        "Du kannst erklären, warum Oxidation und Reduktion immer gemeinsam auftreten.",
+        "Du kannst in einer Reaktion Oxidationsmittel und Reduktionsmittel benennen.",
+        "Du kennst die älteren Definitionen über Sauerstoff und Wasserstoff."
+      ]
+    },
+    "keyPoints": [
+      "Oxidation = Elektronenabgabe; die Oxidationszahl steigt.",
+      "Reduktion = Elektronenaufnahme; die Oxidationszahl sinkt.",
+      "Redoxreaktion = Elektronenübertragung von einem Teilchen auf ein anderes; Oxidation und Reduktion laufen immer gleichzeitig ab.",
+      "Reduktionsmittel = Elektronendonator, wird selbst oxidiert.",
+      "Oxidationsmittel = Elektronenakzeptor, wird selbst reduziert.",
+      "Historisch (Lavoisier): Oxidation = Verbindung mit Sauerstoff, Reduktion = Abgabe von Sauerstoff. Später auch: Oxidation = Wasserstoffabgabe, Reduktion = Wasserstoffaufnahme."
+    ],
+    "examples": [
+      { "concept": "Zink und Kupfer(II)-Ionen", "example": "Oxidation: $\\mathrm{Zn \\rightarrow Zn^{2+} + 2\\,e^-}$. Reduktion: $\\mathrm{Cu^{2+} + 2\\,e^- \\rightarrow Cu}$. Gesamt: $\\mathrm{Zn + Cu^{2+} \\rightarrow Zn^{2+} + Cu}$. Zink ist das Reduktionsmittel, Cu²⁺ das Oxidationsmittel." },
+      { "concept": "Magnesium und Chlor", "example": "Oxidation: $\\mathrm{Mg \\rightarrow Mg^{2+} + 2\\,e^-}$. Reduktion: $\\mathrm{Cl_2 + 2\\,e^- \\rightarrow 2\\,Cl^-}$. Gesamt: $\\mathrm{Mg + Cl_2 \\rightarrow MgCl_2}$." },
+      { "concept": "Aluminium in Brom (Verbrennung ohne Sauerstoff)", "example": "$\\mathrm{2\\,Al + 3\\,Br_2 \\rightarrow 2\\,AlBr_3}$. Jedes Al-Atom gibt 3 Elektronen ab: $\\mathrm{Al \\rightarrow Al^{3+} + 3\\,e^-}$. Also ist Aluminium oxidiert, obwohl kein Sauerstoff beteiligt ist." },
+      { "concept": "Magnesium verbrennt an der Luft", "example": "$\\mathrm{2\\,Mg + O_2 \\rightarrow 2\\,MgO}$. Oxidation: $\\mathrm{Mg \\rightarrow Mg^{2+} + 2\\,e^-}$. Reduktion: $\\mathrm{O_2 + 4\\,e^- \\rightarrow 2\\,O^{2-}}$. Hier passen alte und neue Definition zusammen." },
+      { "concept": "Sauerstoffübertragung (alte Sicht)", "example": "$\\mathrm{CuO + H_2 \\rightarrow Cu + H_2O}$. CuO gibt Sauerstoff ab und wird reduziert; es ist das Oxidationsmittel. H₂ ist das Reduktionsmittel." },
+      { "concept": "Reduktion als Sauerstoffabgabe", "example": "$\\mathrm{2\\,HgO \\rightarrow 2\\,Hg + O_2}$: Quecksilberoxid gibt Sauerstoff ab. Nach der alten Definition ist das eine Reduktion." }
+    ],
+    "story": {
+      "title": "Detektiv der verschwundenen Elektronen",
+      "setting": "Du bist Laborassistent:in. Jede Reaktion im Labor ist ein Fall: Wer gibt Elektronen ab, wer nimmt sie auf?",
+      "ending": "Fall gelöst: Wo Elektronen abgegeben werden, werden sie auch aufgenommen. Oxidation und Reduktion kommen nur als Paar vor.",
+      "scenes": [
+        {
+          "heading": "Fall 1: Das brennende Magnesiumband",
+          "narration": [
+            "Das Magnesiumband flammt grell auf. Es entsteht weisses MgO: $\\mathrm{2\\,Mg + O_2 \\rightarrow 2\\,MgO}$.",
+            "Magnesium verbindet sich mit Sauerstoff. Lavoisier hätte gesagt: Das ist eine Oxidation."
+          ],
+          "challenge": { "prompt": "Wie definierte man Oxidation ursprünglich?", "options": ["Als Verbindung eines Stoffes mit Sauerstoff", "Als Aufnahme von Elektronen", "Als Abgabe von Sauerstoff"], "answer": 0, "explain": "Die historische Definition (Lavoisier) lautete: Oxidation ist die Verbindung mit Sauerstoff.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+        },
+        {
+          "heading": "Fall 2: Feuer ohne Sauerstoff",
+          "narration": [
+            "Nun gibst du Aluminium in Brom. Es reagiert heftig: $\\mathrm{2\\,Al + 3\\,Br_2 \\rightarrow 2\\,AlBr_3}$.",
+            "Kein Sauerstoff, trotzdem eine Art Verbrennung. Wie beim Verbrennen in Sauerstoff wird aus Al ein Al³⁺-Ion: $\\mathrm{Al \\rightarrow Al^{3+} + 3\\,e^-}$."
+          ],
+          "challenge": { "prompt": "Was ist das Gemeinsame an beiden Verbrennungen von Aluminium?", "options": ["Aluminium nimmt Sauerstoff auf", "Aluminium nimmt Elektronen auf", "Aluminium gibt Elektronen ab"], "answer": 2, "explain": "In beiden Fällen gibt jedes Al-Atom 3 Elektronen ab. Darum definiert man Oxidation heute als Elektronenabgabe.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+        },
+        {
+          "heading": "Fall 3: Wohin gehen die Elektronen?",
+          "narration": [
+            "Die Elektronen des Aluminiums landen beim Brom: $\\mathrm{Br_2 + 2\\,e^- \\rightarrow 2\\,Br^-}$.",
+            "Brom nimmt Elektronen auf. Das ist eine Reduktion. Ohne Empfänger könnte Aluminium gar keine Elektronen loswerden."
+          ],
+          "challenge": { "prompt": "Warum gibt es keine Oxidation ohne Reduktion?", "options": ["Weil die abgegebenen Elektronen von einem anderen Teilchen aufgenommen werden müssen", "Weil Sauerstoff immer dabei sein muss", "Weil die Reduktion immer zuerst abläuft"], "answer": 0, "explain": "Eine Redoxreaktion ist eine Elektronenübertragung. Was einer abgibt, nimmt ein anderer auf.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+        },
+        {
+          "heading": "Fall 4: Der Zinknagel in der blauen Lösung",
+          "narration": [
+            "Ein Zinkstück liegt in Kupfer(II)-Lösung. Es bildet sich Kupfer: $\\mathrm{Zn + Cu^{2+} \\rightarrow Zn^{2+} + Cu}$.",
+            "Zink gibt 2 Elektronen ab. Cu²⁺ nimmt 2 Elektronen auf."
+          ],
+          "challenge": { "prompt": "Welches Teilchen ist das Oxidationsmittel?", "options": ["Zn", "Cu²⁺", "Zn²⁺"], "answer": 1, "explain": "Cu²⁺ nimmt Elektronen auf (Elektronenakzeptor) und wird selbst reduziert. Damit ist es das Oxidationsmittel.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+        },
+        {
+          "heading": "Fall 5: Die Zahlen verraten es",
+          "narration": [
+            "Magnesium reagiert mit Chlor: $\\mathrm{Mg + Cl_2 \\rightarrow MgCl_2}$.",
+            "Mg hat als Element die Oxidationszahl 0, im MgCl₂ +II. Chlor geht von 0 auf −I."
+          ],
+          "challenge": { "prompt": "Was passiert mit Chlor?", "options": ["Es wird oxidiert, weil seine Oxidationszahl steigt", "Es wird reduziert, weil seine Oxidationszahl sinkt", "Es bleibt unverändert"], "answer": 1, "explain": "Chlor nimmt Elektronen auf; seine Oxidationszahl sinkt von 0 auf −I. Das ist eine Reduktion.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+        },
+        {
+          "heading": "Fall 6: Der alte Laborbericht",
+          "narration": [
+            "In einem alten Bericht steht: $\\mathrm{CuO + H_2 \\rightarrow Cu + H_2O}$. CuO verliert Sauerstoff, H₂ nimmt ihn auf.",
+            "Die alte Definition nennt das Sauerstoffübertragung. Auch hier stecken Elektronen dahinter."
+          ],
+          "challenge": { "prompt": "Welcher Stoff ist hier das Reduktionsmittel?", "options": ["CuO", "Cu", "H₂"], "answer": 2, "explain": "H₂ nimmt Sauerstoff auf, wird also oxidiert. Damit ist H₂ das Reduktionsmittel; CuO ist das Oxidationsmittel.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+        }
+      ]
+    },
+    "terms": [
+      { "term": "Oxidation", "definition": "Abgabe von Elektronen; die Oxidationszahl steigt." },
+      { "term": "Reduktion", "definition": "Aufnahme von Elektronen; die Oxidationszahl sinkt." },
+      { "term": "Redoxreaktion", "definition": "Reaktion mit Elektronenübertragung von einem Teilchen auf ein anderes; besteht immer aus einer Oxidation und einer Reduktion." },
+      { "term": "Reduktionsmittel", "definition": "Stoff, der Elektronen abgibt (Elektronendonator) und dabei selbst oxidiert wird." },
+      { "term": "Oxidationsmittel", "definition": "Stoff, der Elektronen aufnimmt (Elektronenakzeptor) und dabei selbst reduziert wird." },
+      { "term": "Elektronendonator", "definition": "Teilchen, das Elektronen abgibt; anderer Name für das Reduktionsmittel." },
+      { "term": "Elektronenakzeptor", "definition": "Teilchen, das Elektronen aufnimmt; anderer Name für das Oxidationsmittel." },
+      { "term": "Oxidationszahl", "definition": "Hilfszahl, die zeigt, ob ein Atom Elektronen abgegeben oder aufgenommen hat; Elemente haben die Oxidationszahl 0." },
+      { "term": "Teilgleichung", "definition": "Gleichung nur für die Oxidation oder nur für die Reduktion, mit den Elektronen e⁻ geschrieben." }
+    ],
+    "facts": [
+      { "statement": "Oxidation bedeutet heute Abgabe von Elektronen.", "isTrue": true, "explain": "Das ist die moderne, allgemeine Definition." },
+      { "statement": "Bei einer Reduktion steigt die Oxidationszahl.", "isTrue": false, "explain": "Bei einer Reduktion werden Elektronen aufgenommen; die Oxidationszahl sinkt." },
+      { "statement": "Eine Oxidation kann ohne gleichzeitige Reduktion ablaufen.", "isTrue": false, "explain": "Abgegebene Elektronen müssen aufgenommen werden. Oxidation und Reduktion laufen immer zusammen ab." },
+      { "statement": "Das Reduktionsmittel wird bei der Reaktion selbst oxidiert.", "isTrue": true, "explain": "Es gibt Elektronen ab, also wird es oxidiert." },
+      { "statement": "Das Oxidationsmittel ist ein Elektronendonator.", "isTrue": false, "explain": "Das Oxidationsmittel nimmt Elektronen auf; es ist ein Elektronenakzeptor." },
+      { "statement": "Ursprünglich definierte man Oxidation als Verbindung mit Sauerstoff.", "isTrue": true, "explain": "So lautete die historische Definition nach Lavoisier." },
+      { "statement": "Eine Oxidation ist nur möglich, wenn Sauerstoff beteiligt ist.", "isTrue": false, "explain": "Aluminium wird auch in Brom oxidiert: $\\mathrm{Al \\rightarrow Al^{3+} + 3\\,e^-}$." },
+      { "statement": "In $\\mathrm{Zn + Cu^{2+} \\rightarrow Zn^{2+} + Cu}$ wird Zink oxidiert.", "isTrue": true, "explain": "Zink gibt 2 Elektronen ab und wird zu Zn²⁺." },
+      { "statement": "In $\\mathrm{Mg + Cl_2 \\rightarrow MgCl_2}$ ist Chlor das Reduktionsmittel.", "isTrue": false, "explain": "Chlor nimmt Elektronen auf; es ist das Oxidationsmittel. Magnesium ist das Reduktionsmittel." },
+      { "statement": "Eine ältere Definition beschreibt Oxidation auch als Abgabe von Wasserstoff.", "isTrue": true, "explain": "Die Dehydrierung galt ebenfalls als Oxidation; Reduktion entsprechend als Wasserstoffaufnahme." }
+    ],
+    "quiz": [
+      { "question": "Was ist eine Reduktion nach der modernen Definition?", "options": ["Aufnahme von Elektronen", "Abgabe von Elektronen", "Aufnahme von Sauerstoff", "Abgabe von Protonen"], "answer": 0, "explain": "Reduktion = Elektronenaufnahme." },
+      { "question": "Welche Teilgleichung beschreibt eine Oxidation?", "options": ["$\\mathrm{Cl_2 + 2\\,e^- \\rightarrow 2\\,Cl^-}$", "$\\mathrm{Cu^{2+} + 2\\,e^- \\rightarrow Cu}$", "$\\mathrm{Mg \\rightarrow Mg^{2+} + 2\\,e^-}$", "$\\mathrm{O_2 + 4\\,e^- \\rightarrow 2\\,O^{2-}}$"], "answer": 2, "explain": "Nur hier werden Elektronen abgegeben; sie stehen rechts vom Pfeil." },
+      { "question": "Was gibt ein Reduktionsmittel ab?", "options": ["Sauerstoff", "Protonen", "Neutronen", "Elektronen"], "answer": 3, "explain": "Das Reduktionsmittel ist ein Elektronendonator." },
+      { "question": "Wie ändert sich die Oxidationszahl bei einer Oxidation?", "options": ["Sie sinkt", "Sie steigt", "Sie bleibt gleich", "Sie wird immer 0"], "answer": 1, "explain": "Bei Elektronenabgabe steigt die Oxidationszahl." },
+      { "question": "Warum heisst die Reaktion Redoxreaktion?", "options": ["Weil Oxidation und Reduktion immer gemeinsam ablaufen", "Weil nur rote Stoffe reagieren", "Weil immer Sauerstoff reduziert wird", "Weil nur Metalle beteiligt sind"], "answer": 0, "explain": "Der Name verbindet Reduktion und Oxidation, die stets gleichzeitig stattfinden." },
+      { "question": "In $\\mathrm{Zn + Cu^{2+} \\rightarrow Zn^{2+} + Cu}$: Welches Teilchen wird reduziert?", "options": ["Zn", "Zn²⁺", "Cu²⁺", "Cu"], "answer": 2, "explain": "Cu²⁺ nimmt 2 Elektronen auf und wird zu Cu." },
+      { "question": "Was war Reduktion nach der ursprünglichen Definition?", "options": ["Aufnahme von Sauerstoff", "Abgabe von Sauerstoff", "Abgabe von Elektronen", "Aufnahme von Neutronen"], "answer": 1, "explain": "Historisch galt Reduktion als Sauerstoffabgabe, z. B. $\\mathrm{2\\,HgO \\rightarrow 2\\,Hg + O_2}$." }
+    ],
+    "cloze": [
+      { "sentence": "Oxidation ist die ___ von Elektronen.", "answer": "Abgabe", "hint": "Das Gegenteil von Aufnahme." },
+      { "sentence": "Reduktion ist die ___ von Elektronen.", "answer": "Aufnahme", "hint": "Das Gegenteil von Abgabe." },
+      { "sentence": "Der Stoff, der Elektronen aufnimmt, heisst ___.", "answer": "Oxidationsmittel", "hint": "Er oxidiert den Partner." },
+      { "sentence": "Das Reduktionsmittel ist ein Elektronen___.", "answer": "donator", "hint": "Lateinisch für Geber." },
+      { "sentence": "Bei einer Reduktion ___ die Oxidationszahl.", "answer": "sinkt", "hint": "Elektronen sind negativ geladen." },
+      { "sentence": "Oxidation und Reduktion laufen immer ___ ab.", "answer": "gleichzeitig", "hint": "Sie bilden ein Paar." }
+    ],
+    "sequences": [
+      { "prompt": "Ordne die Definitionen von Oxidation von der ältesten zur heutigen.", "items": ["Oxidation = Verbindung mit Sauerstoff (Lavoisier)", "Oxidation = Abgabe von Wasserstoff", "Oxidation = Abgabe von Elektronen"] }
+    ],
+    "exam": [
+      { "question": "Welche Aussage definiert eine Redoxreaktion korrekt?", "options": ["Eine Reaktion, bei der immer Sauerstoff aufgenommen wird", "Eine Reaktion mit Elektronenübertragung, bestehend aus gleichzeitiger Oxidation und Reduktion", "Eine Reaktion, bei der Protonen übertragen werden", "Eine Reaktion, bei der nur Metalle oxidiert werden"], "answer": 1, "explain": "Redox = Elektronenübertragung; Oxidation und Reduktion sind gekoppelt." },
+      { "question": "In $\\mathrm{2\\,Al + 3\\,Br_2 \\rightarrow 2\\,AlBr_3}$: Wie viele Elektronen werden insgesamt übertragen?", "options": ["2", "3", "6", "12"], "answer": 2, "explain": "2 Al-Atome geben je 3 Elektronen ab: $2 \\cdot 3 = 6$. 3 Br₂ nehmen je 2 auf: $3 \\cdot 2 = 6$." },
+      { "question": "In $\\mathrm{CuO + H_2 \\rightarrow Cu + H_2O}$: Welche Zuordnung stimmt?", "options": ["CuO = Reduktionsmittel, H₂ = Oxidationsmittel", "CuO = Oxidationsmittel, H₂ = Reduktionsmittel", "Beide sind Oxidationsmittel", "Es findet keine Redoxreaktion statt"], "answer": 1, "explain": "Kupfer geht von +II auf 0 (Reduktion). H₂ wird oxidiert und ist somit das Reduktionsmittel." },
+      { "question": "Welche Teilgleichung gehört zur Reduktion bei der Verbrennung von Magnesium an der Luft?", "options": ["$\\mathrm{Mg \\rightarrow Mg^{2+} + 2\\,e^-}$", "$\\mathrm{O_2 \\rightarrow 2\\,O^{2-} + 4\\,e^-}$", "$\\mathrm{O_2 + 4\\,e^- \\rightarrow 2\\,O^{2-}}$", "$\\mathrm{Mg^{2+} + 2\\,e^- \\rightarrow Mg}$"], "answer": 2, "explain": "Sauerstoff nimmt Elektronen auf; pro O₂ sind es 4." },
+      { "question": "Warum reicht die Sauerstoff-Definition der Oxidation nicht aus?", "options": ["Weil Sauerstoff nie reagiert", "Weil Stoffe wie Aluminium auch ohne Sauerstoff, z. B. mit Brom, auf dieselbe Weise Elektronen abgeben", "Weil Oxidation nur in Lösungen vorkommt", "Weil Lavoisier sich verrechnet hat"], "answer": 1, "explain": "In O₂ und in Br₂ wird Al zu Al³⁺. Das Gemeinsame ist die Elektronenabgabe." },
+      { "question": "Ein Teilchen geht von Oxidationszahl +II auf +III über. Was ist passiert?", "options": ["Es wurde reduziert", "Es hat ein Elektron aufgenommen", "Es wurde oxidiert", "Keine Redoxreaktion"], "answer": 2, "explain": "Steigt die Oxidationszahl, wurden Elektronen abgegeben: Oxidation, z. B. $\\mathrm{Fe^{2+} \\rightarrow Fe^{3+} + e^-}$." },
+      { "question": "In $\\mathrm{Mg + Cl_2 \\rightarrow MgCl_2}$ ist Magnesium …", "options": ["Oxidationsmittel und wird reduziert", "Reduktionsmittel und wird oxidiert", "Elektronenakzeptor", "weder oxidiert noch reduziert"], "answer": 1, "explain": "Mg gibt 2 Elektronen ab (Donator) und wird zu Mg²⁺." },
+      { "question": "Was gilt für das Oxidationsmittel immer?", "options": ["Seine Oxidationszahl steigt", "Es gibt Elektronen ab", "Es enthält Sauerstoff", "Es nimmt Elektronen auf und seine Oxidationszahl sinkt"], "answer": 3, "explain": "Oxidationsmittel = Elektronenakzeptor; es wird reduziert. Es muss keinen Sauerstoff enthalten, z. B. Cl₂." },
+      { "question": "Nach der älteren Wasserstoff-Definition ist eine Reduktion …", "options": ["die Abgabe von Wasserstoff", "die Aufnahme von Wasserstoff", "die Aufnahme von Sauerstoff", "die Abgabe von Elektronen"], "answer": 1, "explain": "Oxidation galt als Wasserstoffabgabe (Dehydrierung), Reduktion als Wasserstoffaufnahme." }
+    ],
+    "math": { "formulas": [], "workedExamples": [], "templates": [] }
+  } ] } ]
+}

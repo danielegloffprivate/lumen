@@ -1,0 +1,78 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Textanalyse zu Beginn der mündlichen Prüfung","emoji":"🎤","summary":"Wie du einen Text Schritt für Schritt analysierst: vorbereiten, einleiten, Inhalt, Struktur, Sprache, Einordnung und Schluss.","sources":[{"kind":"url","name":"Textanalyse • Wie schreibt man eine Textanalyse? · Studyflix","url":"https://studyflix.de/deutsch/textanalyse-2747"}]},
+"groups":[{"title":"Vorgehen der Textanalyse","blocks":[{
+"title":"Das Vorgehen der Textanalyse skizzieren","emoji":"🔍","lernziele":["deutsch-17"],
+"sources":[{"source":1,"location":"Textanalyse – Vorgehen, Aufbau, Einleitung, Hauptteil, Schluss, Tipps"}],
+"overview":[
+"Eine Textanalyse untersucht drei Dinge: **Inhalt, Sprache und Struktur**. Danach bewertest du die Ergebnisse. So zeigst du, was den Text besonders macht.",
+"Die Analyse ist die **Grundlage** für eine Interpretation. Die Analyse beschreibt. Die Interpretation fragt: Was will der Autor sagen? Oft verlangt eine Aufgabe beides.",
+"Die Vorbereitung beginnt mit **mehrmaligem Lesen**. Du markierst auffällige Stellen und notierst Fragen am Rand. Dann teilst du den Text in Sinnabschnitte und fasst die Kernaussage in ein bis zwei Sätzen.",
+"Aus der Kernaussage machst du eine **Deutungshypothese**. Das ist eine erste Vermutung zur Deutung. Die Analyse prüft sie.",
+"Der Aufbau folgt **Einleitung, Hauptteil, Schluss**. Du gehst vom Allgemeinen zum Detail: erst der Inhalt, dann die sprachlichen Einzelheiten."
+],
+"intro":{"hook":"Du bekommst einen fremden Text. Die Uhr läuft. Ohne Plan redest du im Kreis. Mit Plan führst du die Prüfenden sicher durch den Text.","why":"Ein klares Vorgehen gibt dir Struktur. Du vergisst nichts Wichtiges und wirkst souverän.","goals":["Du kannst die Schritte der Vorbereitung nennen.","Du kannst sagen, was in Einleitung, Hauptteil und Schluss gehört.","Du kannst Textanalyse und Interpretation unterscheiden."]},
+"keyPoints":[
+"Eine Textanalyse untersucht Inhalt, Sprache und Struktur eines Textes.",
+"Vorbereitung: mehrmals lesen, markieren, Notizen und Fragen an den Rand schreiben.",
+"Sinnabschnitte bilden, Kernaussage in ein bis zwei Sätzen formulieren, Deutungshypothese aufstellen.",
+"Einleitung: Titel, Textsorte, Autor, Erscheinungsdatum und -ort, literarische Epoche.",
+"Hauptteil: Inhalt, Struktur, Sprache und literarische Einordnung – vom Allgemeinen zum Detail.",
+"Schluss: Ergebnisse zusammenfassen und sagen, ob die Deutungshypothese bestätigt ist."
+],
+"examples":[
+{"concept":"Einleitung","example":"Du nennst zuerst: Titel, Textsorte (z. B. Gedicht), Autor, Erscheinungsdatum und Epoche. So weiss dein Publikum sofort, worum es geht."},
+{"concept":"Deutungshypothese","example":"Studyflix nennt Goethes «Prometheus»: Das Gedicht zeigt das Verhältnis von Mensch und Göttern und steht für das Menschenbild des Sturm und Drang."},
+{"concept":"Struktur bei Lyrik","example":"Bei einem Gedicht schaust du auf Strophen, Anzahl der Verse und Refrains."},
+{"concept":"Struktur bei Prosa","example":"Bei einer Erzählung prüfst du Erzähler, Erzählperspektive, Erzählzeit und erzählte Zeit sowie Vorausdeutungen und Rückblicke."}
+],
+"story":{"title":"Zehn Minuten bis zum Auftritt","setting":"Du sitzt im Vorbereitungsraum. Vor dir liegt ein unbekanntes Gedicht.","ending":"Du trittst vor die Prüfenden. Dein Plan steht. Schritt für Schritt führst du durch den Text – vom Allgemeinen zum Detail.",
+"scenes":[
+{"heading":"Der erste Blick","narration":["Du liest das Gedicht einmal. Vieles bleibt unklar. Dein Stift liegt noch unbenutzt da."],"challenge":{"prompt":"Was tust du jetzt?","options":["Sofort mit der Deutung beginnen","Den Text mehrmals lesen und Auffälliges markieren","Nur den Titel genau anschauen"],"answer":1,"explain":"Die Vorbereitung startet mit mehrmaligem Lesen. Du markierst Auffälliges und notierst Fragen am Rand."}},
+{"heading":"Ordnung schaffen","narration":["Deine Markierungen leuchten. Jetzt willst du den Kern greifen."],"challenge":{"prompt":"Welcher Schritt hilft dir, den Kern zu fassen?","options":["Alle Stilmittel auflisten","Den Text auswendig lernen","Sinnabschnitte bilden und die Kernaussage in ein bis zwei Sätzen formulieren"],"answer":2,"explain":"Sinnabschnitte und eine knappe Kernaussage geben dir den Überblick."}},
+{"heading":"Die Vermutung","narration":["Du ahnst, was das Gedicht sagen will. Du schreibst es in zwei Sätzen auf."],"challenge":{"prompt":"Wie nennt man diese Vermutung?","options":["Deutungshypothese","Basissatz","Refrain"],"answer":0,"explain":"Die Deutungshypothese verbindet Kernaussage und Deutung. Die Analyse prüft sie."}},
+{"heading":"Der Start","narration":["Die Prüfung beginnt. Alle schauen dich an. Dein erster Satz zählt."],"challenge":{"prompt":"Womit beginnst du?","options":["Mit einem einzelnen Stilmittel aus Vers 3","Mit Titel, Textsorte, Autor, Erscheinungsdatum und Epoche","Mit deiner persönlichen Meinung"],"answer":1,"explain":"Die Einleitung stellt den Text vor. Dann können alle deiner Analyse folgen."}},
+{"heading":"Die Reihenfolge","narration":["Jetzt kommt der Hauptteil. Du hast Notizen zu Inhalt, Strophen und Metaphern."],"challenge":{"prompt":"In welcher Reihenfolge gehst du vor?","options":["Erst Metaphern, dann Inhalt","Nur die Strophen beschreiben","Erst den Inhalt zusammenfassen, dann Struktur und sprachliche Details"],"answer":2,"explain":"Du arbeitest vom Allgemeinen zum Detail: zuerst Inhalt, dann die Einzelheiten."}}
+]},
+"terms":[
+{"term":"Textanalyse","definition":"Untersuchung von Inhalt, Sprache und Struktur eines Textes mit Bewertung der Ergebnisse."},
+{"term":"Textinterpretation","definition":"Baut auf der Analyse auf und fragt, was der Autor sagen will."},
+{"term":"Sinnabschnitt","definition":"Teil eines Textes, der inhaltlich zusammengehört."},
+{"term":"Kernaussage","definition":"Die zentrale Aussage des Textes in ein bis zwei Sätzen."},
+{"term":"Deutungshypothese","definition":"Wenige Sätze, die Kernaussage und Deutung verbinden; die Analyse prüft sie."},
+{"term":"Literarische Einordnung","definition":"Prüfen, ob ein Text Merkmale einer Epoche zeigt und ob der Autor typisch dafür ist."}
+],
+"facts":[
+{"statement":"Eine Textanalyse untersucht Inhalt, Sprache und Struktur.","isTrue":true,"explain":"Genau diese drei Bereiche stehen im Zentrum."},
+{"statement":"In die Einleitung gehören Titel, Textsorte, Autor und Erscheinungsdatum.","isTrue":true,"explain":"Dazu kommen Erscheinungsort und literarische Epoche."},
+{"statement":"Man arbeitet vom Allgemeinen zum Detail.","isTrue":true,"explain":"Erst der Inhalt, dann die sprachlichen Einzelheiten."},
+{"statement":"Eine nicht bestätigte Deutungshypothese zeigt kritische Auseinandersetzung.","isTrue":true,"explain":"Sie ist kein Fehler, sondern zeigt, dass du genau geprüft hast."},
+{"statement":"Die Interpretation kommt vor der Analyse.","isTrue":false,"explain":"Umgekehrt: Die Analyse ist die Grundlage der Interpretation."},
+{"statement":"Die Kernaussage sollte mindestens eine halbe Seite lang sein.","isTrue":false,"explain":"Sie wird in ein bis zwei Sätzen formuliert."},
+{"statement":"Belege mit Zitaten sind bei einer Textanalyse unnötig.","isTrue":false,"explain":"Jede Beobachtung soll mit Zitaten belegt werden."},
+{"statement":"Der Schluss stellt neue Beobachtungen zur Sprache vor.","isTrue":false,"explain":"Der Schluss fasst die Ergebnisse zusammen und prüft die Deutungshypothese."}
+],
+"quiz":[
+{"question":"Was ist der erste Schritt der Vorbereitung?","options":["Gliederung schreiben","Den Text mehrmals lesen und markieren","Die Epoche bestimmen","Den Schluss formulieren"],"answer":1,"explain":"Alles beginnt mit gründlichem Lesen und Markieren."},
+{"question":"Was gehört NICHT in die Einleitung?","options":["Titel","Autor","Detailanalyse eines Stilmittels","Textsorte"],"answer":2,"explain":"Stilmittel gehören in den Hauptteil."},
+{"question":"Welche vier Bereiche umfasst der Hauptteil?","options":["Inhalt, Struktur, Sprache, literarische Einordnung","Titel, Autor, Datum, Ort","Meinung, Kritik, Lob, Fazit","Reim, Metrum, Strophe, Vers"],"answer":0,"explain":"Inhalt, Struktur, Sprache und literarische Einordnung bilden den Hauptteil."},
+{"question":"Was prüfst du bei der Struktur eines Gedichts?","options":["Erzählzeit und erzählte Zeit","Strophen, Versanzahl und Refrains","Argumenttypen","Erscheinungsort"],"answer":1,"explain":"Bei Lyrik stehen Strophen, Verse und Refrains im Fokus."},
+{"question":"Was passiert im Schluss?","options":["Neue Zitate einführen","Den Autor vorstellen","Den Text nacherzählen","Ergebnisse zusammenfassen und die Deutungshypothese prüfen"],"answer":3,"explain":"Der Schluss bündelt und beantwortet die Hypothese."},
+{"question":"Wie viel Arbeitszeit empfiehlt Studyflix für die Vorbereitung?","options":["Etwa ein Drittel","Etwa ein Zehntel","Die ganze Zeit","Keine"],"answer":0,"explain":"Rund ein Drittel der Zeit soll in die Vorbereitung fliessen."}
+],
+"cloze":[
+{"sentence":"Eine Textanalyse untersucht Inhalt, Sprache und ___.","answer":"Struktur","hint":"Wie der Text gebaut ist"},
+{"sentence":"Die Kernaussage formulierst du in ein bis zwei ___.","answer":"Sätzen","hint":"Kurz und knapp"},
+{"sentence":"Eine erste Vermutung zur Deutung heisst ___.","answer":"Deutungshypothese","hint":"Wird im Schluss geprüft"},
+{"sentence":"Du arbeitest vom Allgemeinen zum ___.","answer":"Detail","hint":"Gegenteil von allgemein"},
+{"sentence":"Jede Beobachtung belegst du mit ___.","answer":"Zitaten","hint":"Wörtlich aus dem Text"}
+],
+"sequences":[{"prompt":"Bringe die Schritte in die richtige Reihenfolge.","items":["Text mehrmals lesen und markieren","Sinnabschnitte bilden und Kernaussage formulieren","Deutungshypothese aufstellen","Einleitung, Hauptteil und Schluss vortragen"]}],
+"exam":[
+{"question":"Du startest deinen Vortrag mit einer Metapher aus Vers 5. Was ist das Problem?","options":["Es gibt kein Problem","Metaphern gehören in den Schluss","Die Einleitung fehlt: Titel, Textsorte, Autor, Datum und Epoche","Man darf keine Metaphern analysieren"],"answer":2,"explain":"Ohne Einleitung kann das Publikum nicht folgen. Details kommen erst später."},
+{"question":"Deine Deutungshypothese hält der Analyse nicht stand. Wie gehst du damit um?","options":["Du sagst es offen; das zeigt kritische Auseinandersetzung","Du verschweigst es","Du änderst die Zitate","Du brichst ab"],"answer":0,"explain":"Eine nicht bestätigte Hypothese ist kein Misserfolg."},
+{"question":"Du analysierst einen Romanausschnitt. Was gehört zur Struktur?","options":["Strophen und Refrains","Erzählperspektive und Erzählzeit","Nur der Titel","Das Erscheinungsdatum"],"answer":1,"explain":"Bei Prosa untersuchst du Erzähler, Perspektive, Erzählzeit und erzählte Zeit."},
+{"question":"Wie unterscheiden sich Analyse und Interpretation?","options":["Sie sind völlig unabhängig","Die Interpretation beschreibt nur Stilmittel","Die Analyse fragt nur nach dem Autor","Die Analyse beschreibt Inhalt, Sprache und Struktur; die Interpretation fragt, was der Autor sagen will"],"answer":3,"explain":"Die Analyse liefert die Basis, die Interpretation deutet."},
+{"question":"Du nennst ein Stilmittel. Was solltest du zusätzlich sagen?","options":["Seine Wirkung auf die Leserin oder den Leser","Nur seinen Namen","Wie oft es im Duden steht","Nichts weiter"],"answer":0,"explain":"Im Bereich Sprache fragst du, welche Wirkung die Mittel haben."},
+{"question":"Was untersuchst du bei der literarischen Einordnung?","options":["Die Länge des Textes","Die Schriftart","Ob der Text Merkmale einer Epoche zeigt","Die Zahl der Sinnabschnitte"],"answer":2,"explain":"Du prüfst Epochenmerkmale und ob der Autor ein typischer Vertreter ist."}
+]
+}]}]}

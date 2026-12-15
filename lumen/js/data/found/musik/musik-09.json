@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Intervalle und Akkorde","emoji":"🎵","summary":"Intervalle benennen, Dur- und Molldreiklänge bauen und beides mit Merkliedern nach Gehör erkennen.","sources":[{"kind":"url","name":"Intervall (Musik) – Wikipedia","url":"https://de.wikipedia.org/wiki/Intervall_(Musik)"},{"kind":"url","name":"Dreiklang – Wikipedia","url":"https://de.wikipedia.org/wiki/Dreiklang"}]},
+"groups":[{"title":"Musikalische Grundkenntnisse","blocks":[{
+"title":"Intervalle und Dreiklänge in Dur und Moll","emoji":"🎹","lernziele":["musik-09"],
+"sources":[{"source":1,"location":"Halbtonzahlen, Komplementärintervalle, Konsonanz und Dissonanz, Liedbeispiele"},{"source":2,"location":"Arten, Dreiklangsumkehrung, Wirkung und Anwendung"}],
+"overview":[
+"Ein **Intervall** ist der Abstand zwischen zwei Tönen. Du misst ihn in Halbtönen. Die Prime hat 0 Halbtöne, die Oktave 12.",
+"Prime, Quarte, Quinte und Oktave sind **rein**. Sekunde, Terz, Sexte und Septime gibt es **groß oder klein**. Groß und klein trennt genau ein Halbton.",
+"Die kleine Terz hat 3 Halbtöne, die große Terz 4. Die Quinte hat 7. Der **Tritonus** hat 6 Halbtöne und liegt genau zwischen Quarte und Quinte.",
+"Ein **Dreiklang** besteht aus zwei übereinander gestapelten Terzen: Grundton, Terz und Quinte. In **Dur** liegt die große Terz unten, in **Moll** die kleine. Außen bildet beides eine reine Quinte.",
+"Zum Hören helfen **Merklieder**. „Alle meine Entchen“ beginnt mit einer großen Sekunde, „O Tannenbaum“ mit einer Quarte. Dur klingt oft fröhlich, Moll oft traurig."
+],
+"intro":{"hook":"„O Tannenbaum“ – die ersten zwei Töne sind schon eine Quarte. Du kennst Intervalle längst, du hast nur noch keine Namen dafür.","why":"Intervalle und Dreiklänge sind das Alphabet der Musik. Wer sie hört und benennt, kann Melodien und Harmonien verstehen und selbst singen.","goals":["Du kannst Intervalle von der Prime bis zur Oktave mit Halbtonzahl benennen.","Du kannst Dur- und Molldreiklänge aus Terzen aufbauen und unterscheiden.","Du kannst Intervalle mit Merkliedern nach Gehör erkennen und singen."]},
+"keyPoints":[
+"Halbtöne: kl. Sekunde 1, gr. Sekunde 2, kl. Terz 3, gr. Terz 4, Quarte 5, Tritonus 6, Quinte 7, kl. Sexte 8, gr. Sexte 9, kl. Septime 10, gr. Septime 11, Oktave 12.",
+"Rein sind Prime, Quarte, Quinte und Oktave. Groß oder klein sind Sekunde, Terz, Sexte und Septime.",
+"Umkehrung: Die Stufenzahlen ergeben zusammen 9, die Halbtöne zusammen 12. Groß wird klein, rein bleibt rein.",
+"Durdreiklang: große Terz unten, kleine Terz oben, reine Quinte außen.",
+"Molldreiklang: kleine Terz unten, große Terz oben, reine Quinte außen.",
+"Merklieder machen Intervalle hörbar, z. B. große Terz = „Alle Vögel sind schon da“."
+],
+"examples":[
+{"concept":"Intervall abzählen","example":"Von C bis E sind es 4 Halbtöne. Das ist eine große Terz. Von C bis Es sind es 3 Halbtöne: eine kleine Terz."},
+{"concept":"Durdreiklang","example":"C–E–G: C bis E ist eine große Terz, E bis G eine kleine Terz, C bis G eine reine Quinte. Also C-Dur."},
+{"concept":"Molldreiklang","example":"A–C–E: A bis C ist eine kleine Terz, C bis E eine große Terz. Also a-Moll."},
+{"concept":"Umkehrung","example":"Eine kleine Terz (3 Halbtöne) umgekehrt ergibt eine große Sexte (9 Halbtöne). 3 + 9 = 12, und Terz + Sexte = 3 + 6 = 9."}
+],
+"story":{"title":"Die Probe im Chor","setting":"Du singst im Schulchor. Die Leiterin testet heute, wer Intervalle und Akkorde sicher hört.","ending":"Die Leiterin nickt. Du hörst jetzt nicht nur Töne, sondern Abstände und Klangfarben. Nächste Woche darfst du die Einsingübung leiten.","scenes":[
+{"heading":"Der erste Sprung","narration":["Die Leiterin spielt zwei Töne aufwärts. Du denkst sofort an „O Tannenbaum“."],"challenge":{"prompt":"Welches Intervall hast du gehört?","options":["Große Terz","Quarte","Quinte"],"answer":1,"explain":"„O Tannenbaum“ beginnt aufwärts mit einer Quarte (5 Halbtöne)."}},
+{"heading":"Entchen im Ohr","narration":["Jetzt erklingt ein kleiner Schritt aufwärts. Er klingt wie der Anfang von „Alle meine Entchen“."],"challenge":{"prompt":"Wie viele Halbtöne hat dieses Intervall?","options":["1","3","2"],"answer":2,"explain":"„Alle meine Entchen“ beginnt mit einer großen Sekunde, also 2 Halbtönen."}},
+{"heading":"Fröhlich oder traurig?","narration":["Am Klavier erklingt C–E–G. Unten liegt eine große Terz, oben eine kleine."],"challenge":{"prompt":"Was für ein Dreiklang ist das?","options":["Durdreiklang","Molldreiklang","Verminderter Dreiklang"],"answer":0,"explain":"Große Terz unten, kleine Terz oben, reine Quinte außen: das ist Dur."}},
+{"heading":"Ein Ton ändert alles","narration":["Die Leiterin senkt das E um einen Halbton. Jetzt klingt C–Es–G. Der Akkord wirkt plötzlich dunkler."],"challenge":{"prompt":"Was ist passiert?","options":["Die Quinte wurde vermindert","Aus Dur wurde Moll, weil unten jetzt eine kleine Terz liegt","Aus Dur wurde ein übermäßiger Dreiklang"],"answer":1,"explain":"C–Es ist eine kleine Terz (3 Halbtöne). Kleine Terz unten plus reine Quinte außen ergibt Moll."}},
+{"heading":"Der Teufelston","narration":["Zum Schluss spielt sie F und H zusammen. Es reibt stark. Der Abstand beträgt 6 Halbtöne."],"challenge":{"prompt":"Wie heißt dieses Intervall?","options":["Reine Quinte","Kleine Sexte","Tritonus"],"answer":2,"explain":"F–H ist eine übermäßige Quarte mit 6 Halbtönen, der Tritonus."}}
+]},
+"terms":[
+{"term":"Intervall","definition":"Abstand zwischen zwei Tönen, gemessen in Stufen und Halbtönen."},
+{"term":"Reines Intervall","definition":"Prime, Quarte, Quinte oder Oktave; sie gibt es nicht in groß oder klein."},
+{"term":"Tritonus","definition":"Intervall mit 6 Halbtönen; übermäßige Quarte oder verminderte Quinte."},
+{"term":"Komplementärintervall","definition":"Das Intervall, das ein anderes zur Oktave ergänzt; Stufen ergeben zusammen 9, Halbtöne 12."},
+{"term":"Dreiklang","definition":"Akkord aus Grundton, Terz und Quinte, gebaut aus zwei übereinandergeschichteten Terzen."},
+{"term":"Durdreiklang","definition":"Dreiklang mit großer Terz unten, kleiner Terz oben und reiner Quinte außen."},
+{"term":"Molldreiklang","definition":"Dreiklang mit kleiner Terz unten, großer Terz oben und reiner Quinte außen."}
+],
+"facts":[
+{"statement":"Eine große Terz umfasst 4 Halbtöne.","isTrue":true,"explain":"Kleine Terz 3, große Terz 4 Halbtöne."},
+{"statement":"Die Quarte gibt es als große und als kleine Quarte.","isTrue":false,"explain":"Die Quarte ist ein reines Intervall, wie Prime, Quinte und Oktave."},
+{"statement":"Ein Molldreiklang hat unten eine kleine Terz.","isTrue":true,"explain":"Moll: kleine Terz unten, große Terz oben."},
+{"statement":"Die Umkehrung einer großen Terz ist eine große Sexte.","isTrue":false,"explain":"Groß wird bei der Umkehrung klein: Aus der großen Terz wird eine kleine Sexte."},
+{"statement":"Der Tritonus umfasst 6 Halbtöne.","isTrue":true,"explain":"Er liegt genau zwischen Quarte (5) und Quinte (7)."},
+{"statement":"Dur- und Molldreiklang haben außen beide eine reine Quinte.","isTrue":true,"explain":"Nur die Reihenfolge der Terzen unterscheidet sie."},
+{"statement":"Eine kleine Septime umfasst 11 Halbtöne.","isTrue":false,"explain":"Die kleine Septime hat 10, die große Septime 11 Halbtöne."},
+{"statement":"Ein verminderter Dreiklang besteht aus zwei großen Terzen.","isTrue":false,"explain":"Zwei große Terzen ergeben den übermäßigen Dreiklang. Der verminderte hat zwei kleine Terzen."}
+],
+"quiz":[
+{"question":"Wie viele Halbtöne hat eine reine Quinte?","options":["5","6","7","8"],"answer":2,"explain":"Die Quinte umfasst 7 Halbtöne."},
+{"question":"Welches Intervall ist rein?","options":["Oktave","Terz","Sexte","Sekunde"],"answer":0,"explain":"Rein sind Prime, Quarte, Quinte und Oktave."},
+{"question":"Welcher Dreiklang ist ein Molldreiklang?","options":["C–E–G","A–C–E","C–E–Gis","F–A–C"],"answer":1,"explain":"A–C ist eine kleine Terz, C–E eine große: Moll."},
+{"question":"Welches Merklied beginnt aufwärts mit einer großen Terz?","options":["O Tannenbaum","Alle meine Entchen","Somewhere over the Rainbow","Alle Vögel sind schon da"],"answer":3,"explain":"„Alle Vögel sind schon da“ = große Terz aufwärts."},
+{"question":"Was ergibt eine Quarte umgekehrt?","options":["Quinte","Sexte","Quarte","Septime"],"answer":0,"explain":"Quarte und Quinte sind komplementär: 4 + 5 = 9 Stufen, 5 + 7 = 12 Halbtöne."},
+{"question":"Wie klingt Moll laut der Quelle oft?","options":["fröhlich","traurig","gespannt, will sich auflösen","völlig neutral"],"answer":1,"explain":"Dur wirkt oft fröhlich, Moll oft traurig."}
+],
+"cloze":[
+{"sentence":"Eine kleine Terz umfasst ___ Halbtöne.","answer":"3","hint":"Eins weniger als die große Terz."},
+{"sentence":"Ein Dreiklang besteht aus Grundton, Terz und ___.","answer":"Quinte","hint":"Das Außenintervall."},
+{"sentence":"Im Durdreiklang liegt unten eine ___ Terz.","answer":"große","hint":"4 Halbtöne."},
+{"sentence":"Ein Intervall und seine Umkehrung ergeben zusammen ___ Halbtöne.","answer":"12","hint":"Eine Oktave."},
+{"sentence":"Das Intervall mit 6 Halbtönen heißt ___.","answer":"Tritonus","hint":"Drei Ganztöne."}
+],
+"sequences":[
+{"prompt":"Ordne die Intervalle von klein nach groß.","items":["Große Sekunde","Kleine Terz","Quarte","Quinte","Große Sexte"]}
+],
+"exam":[
+{"question":"Du hörst einen Dreiklang mit großer Terz unten und kleiner Terz oben. Welcher Ton wäre in diesem Dreiklang über D die Terz?","options":["F","Fis","E","G"],"answer":1,"explain":"Dur verlangt eine große Terz (4 Halbtöne) über dem Grundton: D bis Fis. D–Fis–A ist D-Dur."},
+{"question":"C–E–G soll zu Moll werden. Was änderst du?","options":["G um einen Halbton erhöhen","C um einen Halbton erhöhen","G um einen Halbton senken","E um einen Halbton senken"],"answer":3,"explain":"Mit Es liegt unten eine kleine Terz (C–Es) und oben eine große (Es–G): c-Moll."},
+{"question":"Eine große Sexte wird umgekehrt. Was entsteht?","options":["Große Terz","Kleine Terz","Kleine Sexte","Reine Quarte"],"answer":1,"explain":"Sexte wird Terz (6 + 3 = 9), groß wird klein. 9 + 3 = 12 Halbtöne."},
+{"question":"Ein Sänger trifft beim Anfang von „Morgen kommt der Weihnachtsmann“ den zweiten Ton. Wie viele Halbtöne ist er gesprungen?","options":["7","5","4","12"],"answer":0,"explain":"Das Lied beginnt aufwärts mit einer Quinte: 7 Halbtöne."},
+{"question":"Welche Aussage zu D–F–A stimmt?","options":["Dur, weil außen eine reine Quinte liegt","Übermäßig, weil zwei große Terzen","Moll, weil D–F eine kleine Terz ist","Vermindert, weil zwei kleine Terzen"],"answer":2,"explain":"D–F hat 3 Halbtöne, F–A 4, D–A ist eine reine Quinte: d-Moll."},
+{"question":"Welches Intervall gilt nach der Quelle als Dissonanz?","options":["Große Terz","Reine Quinte","Kleine Sexte","Große Septime"],"answer":3,"explain":"Alle Sekunden und Septimen zählen zu den Dissonanzen. Terzen und Sexten gelten seit etwa 1500 als Konsonanzen."}
+]
+}]}]}

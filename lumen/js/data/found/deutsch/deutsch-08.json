@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Aufsatz klar aufbauen","emoji":"📚","summary":"Wie Einleitung, Hauptteil und Schluss zusammenpassen und wie ein roter Faden die Teile logisch verbindet.","sources":[{"kind":"url","name":"Aufsatz schreiben – Studyflix","url":"https://studyflix.de/deutsch/aufsatz-schreiben-2787"},{"kind":"url","name":"Aufsatz – Schülerlexikon Deutsch (Lernhelfer)","url":"https://www.lernhelfer.de/schuelerlexikon/deutsch/artikel/aufsatz"}]},
+"groups":[{"title":"Schriftliche Darstellung","blocks":[{
+"title":"Der Aufsatz mit rotem Faden","emoji":"🧵","lernziele":["deutsch-08"],
+"sources":[{"source":1,"location":"Aufbau, Vorbereitung, Überarbeitung"},{"source":2,"location":"Aufbau, Vorbereitung und Gliederung, Logische Verbindung"}],
+"overview":[
+"Jeder Aufsatz hat **drei Teile**: Einleitung, Hauptteil und Schluss. Jeder Teil hat eine eigene Aufgabe.",
+"Die **Einleitung** führt ins Thema ein. Sie ist kurz, etwa 5 bis 10 Prozent. Der erste Satz gibt noch keine Antwort auf die Frage.",
+"Der **Hauptteil** ist der längste Teil, etwa 80 bis 90 Prozent. Hier stehen die wichtigsten Gedanken. Ordne sie chronologisch oder thematisch.",
+"Der **Schluss** fasst die Ergebnisse zusammen und zieht ein Fazit. Er umfasst höchstens etwa 10 Prozent. Neue Ergebnisse gehören nicht hinein.",
+"Was die Teile verbindet, ist der **rote Faden**. Du hältst ihn mit einer Gliederung, mit Überleitungen und mit Absätzen für neue Gedanken."
+],
+"intro":{"hook":"Ein Aufsatz ist wie eine Zugfahrt: Steigt man irgendwo zu und hält ohne Ansage an, ist man verloren.","why":"Ein klar gebauter Text überzeugt. Leser folgen dir nur, wenn jeder Teil zum nächsten führt.","goals":["Du kannst die Aufgaben von Einleitung, Hauptteil und Schluss benennen.","Du kannst Gedanken in eine logische Reihenfolge bringen.","Du kannst mit Gliederung, Überleitungen und Absätzen einen roten Faden halten."]},
+"keyPoints":[
+"Aufsatz = Einleitung + Hauptteil + Schluss.",
+"Umfang grob: Einleitung 5–10 %, Hauptteil 80–90 %, Schluss höchstens 10 %.",
+"Vor dem Schreiben: Ideen sammeln, ordnen, dann eine Gliederung machen.",
+"Im Hauptteil gleichartige Gedanken zusammen anordnen, chronologisch oder thematisch.",
+"Überleitungen zeigen, wie ein Punkt mit dem nächsten zusammenhängt. Neuer Gedanke = neuer Absatz.",
+"Der Schluss rundet ab: Zusammenfassung und Fazit, keine neuen Ergebnisse."
+],
+"examples":[
+{"concept":"Einleitung","example":"Thema: Handyverbot an Schulen. Du startest mit einer Situation aus dem Pausenhof und nennst die Frage. Deine Antwort kommt noch nicht."},
+{"concept":"Thematische Ordnung","example":"Erst alle Argumente zur Konzentration, dann alle zum sozialen Leben. So springen die Gedanken nicht hin und her."},
+{"concept":"Überleitung","example":"Nach dem Punkt Konzentration schreibst du: „Neben dem Lernen betrifft das Verbot aber auch die Pausen.“ So sieht der Leser den Zusammenhang."},
+{"concept":"Schluss","example":"Du fasst die zwei Seiten kurz zusammen und ziehst dein Fazit. Ein neues Argument zum Datenschutz lässt du weg."}
+],
+"story":{"title":"Der Aufsatz in der Prüfung","setting":"Du sitzt in der Deutschprüfung. Thema: Sollen Schulen ein Handyverbot einführen? Du hast 90 Minuten.","ending":"Dein Text hat einen klaren Weg: Einleitung, geordneter Hauptteil, runder Schluss. Die Korrektorin notiert: roter Faden erkennbar.","scenes":[
+{"heading":"Bevor du schreibst","narration":["Dir fallen sofort viele Ideen ein. Konzentration, Mobbing, Notfälle, Pausen.","Du willst direkt loslegen."],"challenge":{"prompt":"Was tust du zuerst?","options":["Sofort mit dem ersten Satz beginnen","Ideen sammeln, ordnen und eine Gliederung machen","Zuerst den Schluss schreiben"],"answer":1,"explain":"Erst Ideen sammeln und ordnen, dann gliedern. Die Gliederung ist dein Plan für den roten Faden."}},
+{"heading":"Der Einstieg","narration":["Du überlegst dir den ersten Satz.","Variante A: „Ein Handyverbot ist klar richtig.“ Variante B: Eine kurze Szene aus der Pause, dann die Frage."],"challenge":{"prompt":"Welcher Einstieg passt zur Einleitung?","options":["Variante A, weil sie gleich klar Stellung nimmt","Gar keine Einleitung, direkt Argumente","Variante B, weil sie ins Thema führt, ohne schon zu antworten"],"answer":2,"explain":"Die Einleitung führt ein. Die Antwort auf die Frage kommt noch nicht im ersten Satz."}},
+{"heading":"Ordnung im Hauptteil","narration":["Deine Notizen: Konzentration (pro), Notfälle (contra), Ablenkung im Unterricht (pro), Kontakt zu Eltern (contra).","Du musst eine Reihenfolge wählen."],"challenge":{"prompt":"Welche Reihenfolge ist logisch?","options":["Konzentration, Ablenkung, dann Notfälle, Kontakt zu Eltern","Konzentration, Notfälle, Ablenkung, Kontakt zu Eltern","Zufällig, Hauptsache alles steht drin"],"answer":0,"explain":"Gleichartige Gedanken stehen nacheinander. So entstehen keine inhaltlichen Brüche."}},
+{"heading":"Der Wechsel","narration":["Die Pro-Seite ist fertig. Jetzt kommt die Contra-Seite.","Du willst den Übergang deutlich machen."],"challenge":{"prompt":"Wie gestaltest du den Wechsel?","options":["Im selben Absatz ohne Hinweis weiterschreiben","Neuer Absatz und eine Überleitung wie „Gegen ein Verbot spricht jedoch …“","Die Contra-Seite in den Schluss verschieben"],"answer":1,"explain":"Ein neuer Gedankengang bekommt einen neuen Absatz. Die Überleitung zeigt den Zusammenhang."}},
+{"heading":"Der letzte Teil","narration":["Noch 10 Minuten. Dir fällt ein neues starkes Argument ein: Datenschutz.","Du bist beim Schluss."],"challenge":{"prompt":"Was gehört in den Schluss?","options":["Das neue Argument ausführlich erklären","Zusammenfassen und ein Fazit ziehen","Den Text einfach mitten im Satz beenden"],"answer":1,"explain":"Der Schluss fasst zusammen und zieht ein Fazit. Neue Ergebnisse kommen nicht mehr dazu, und der Text endet nicht abrupt."}}
+]},
+"terms":[
+{"term":"Einleitung","definition":"Erster, kurzer Teil (ca. 5–10 %). Führt ins Thema ein und nennt die Aufsatzart."},
+{"term":"Hauptteil","definition":"Längster Teil (ca. 80–90 %). Setzt sich intensiv und logisch geordnet mit dem Thema auseinander."},
+{"term":"Schluss","definition":"Letzter Teil (höchstens ca. 10 %). Fasst Ergebnisse zusammen, zieht ein Fazit, je nach Aufsatzart mit eigener Meinung."},
+{"term":"Gliederung","definition":"Plan vor dem Schreiben: Was gehört in welchen Teil und in welcher Reihenfolge."},
+{"term":"Roter Faden","definition":"Der logische Zusammenhang, der sich durch den ganzen Text zieht."},
+{"term":"Überleitung","definition":"Formulierung, die den Zusammenhang zwischen zwei Punkten herstellt."},
+{"term":"Absatz","definition":"Optische Trennung im Text. Ein neuer Gedankengang beginnt mit einem neuen Absatz."}
+],
+"facts":[
+{"statement":"Der Hauptteil macht etwa 80 bis 90 Prozent eines Aufsatzes aus.","isTrue":true,"explain":"Er ist der wichtigste und längste Teil."},
+{"statement":"Im Schluss darf man ein neues, starkes Argument einführen.","isTrue":false,"explain":"Der Schluss fasst zusammen. Neue Ergebnisse kommen nicht mehr dazu."},
+{"statement":"Der erste Satz der Einleitung sollte noch keine Antwort auf die Frage geben.","isTrue":true,"explain":"Er führt ins Thema ein, die Antwort folgt später."},
+{"statement":"Die Einleitung sollte etwa ein Drittel des Aufsatzes umfassen.","isTrue":false,"explain":"Die Einleitung ist kurz, etwa 5 bis 10 Prozent."},
+{"statement":"Ein neuer Gedankengang wird durch einen neuen Absatz gekennzeichnet.","isTrue":true,"explain":"Absätze machen die Struktur sichtbar."},
+{"statement":"Im Hauptteil sollte man ähnliche Gedanken bewusst weit auseinander platzieren, damit es abwechslungsreich wird.","isTrue":false,"explain":"Gleichartige Gedanken stehen nacheinander, sonst entstehen Brüche."},
+{"statement":"Zeitform, Stilebene und Perspektive sollten im ganzen Aufsatz gleich bleiben.","isTrue":true,"explain":"Durchgehend gleich halten, damit der Text einheitlich wirkt."},
+{"statement":"Eine Gliederung macht man erst, nachdem der Aufsatz fertig geschrieben ist.","isTrue":false,"explain":"Die Gliederung entsteht vor dem Schreiben, nach dem Sammeln und Ordnen der Ideen."}
+],
+"quiz":[
+{"question":"Welche drei Teile hat jeder Aufsatz?","options":["Einleitung, Hauptteil, Schluss","These, Antithese, Synthese","Titel, Text, Quellen","Frage, Antwort, Meinung"],"answer":0,"explain":"Jeder Aufsatz besteht aus Einleitung, Hauptteil und Schluss."},
+{"question":"Wie kann man die Gedanken im Hauptteil logisch ordnen?","options":["Alphabetisch","Nach Länge der Sätze","Chronologisch oder thematisch","Zufällig"],"answer":2,"explain":"Chronologische oder thematische Ordnung sorgt für Logik."},
+{"question":"Wozu dienen Überleitungen?","options":["Sie verlängern den Text","Sie stellen den Zusammenhang zwischen Punkten her","Sie ersetzen den Schluss","Sie wiederholen die Einleitung"],"answer":1,"explain":"Überleitungen verbinden die Punkte und halten den roten Faden."},
+{"question":"Was gehört NICHT in den Schluss?","options":["Ein Fazit","Eine Zusammenfassung","Je nach Aufsatzart die eigene Meinung","Neue Ergebnisse"],"answer":3,"explain":"Neue Ergebnisse haben im Schluss nichts zu suchen."},
+{"question":"Welcher Schritt kommt direkt vor dem Erstellen der Gliederung?","options":["Text überarbeiten","Ideen ordnen, z. B. in Liste oder Mindmap","Schluss schreiben","Rechtschreibung prüfen"],"answer":1,"explain":"Erst sammeln, dann ordnen, dann gliedern."},
+{"question":"Wie soll ein Aufsatz enden?","options":["Mit einem abrundenden Schluss","Abrupt nach dem letzten Argument","Mit einer neuen Frage ohne Fazit","Mit der Wiederholung der Einleitung"],"answer":0,"explain":"Der Text soll abgerundet werden und nicht abrupt enden."}
+],
+"cloze":[
+{"sentence":"Der ___ ist der längste Teil eines Aufsatzes.","answer":"Hauptteil","hint":"80–90 %"},
+{"sentence":"Der logische Zusammenhang durch den ganzen Text heißt roter ___.","answer":"Faden","hint":"Bild aus dem Nähen"},
+{"sentence":"Ein neuer Gedankengang beginnt mit einem neuen ___.","answer":"Absatz","hint":"Optische Trennung"},
+{"sentence":"Der Schluss fasst zusammen und zieht ein ___.","answer":"Fazit","hint":"Ergebnis in einem Satz"},
+{"sentence":"Vor dem Schreiben erstellt man eine ___, die festlegt, was in welchen Teil gehört.","answer":"Gliederung","hint":"Der Plan"}
+],
+"sequences":[
+{"prompt":"Bring die Vorbereitung eines Aufsatzes in die richtige Reihenfolge.","items":["Aufgabenstellung lesen und Aufsatzart bestimmen","Ideen und Notizen sammeln","Ideen ordnen","Gliederung erstellen"]}
+],
+"exam":[
+{"question":"Ein Aufsatz von 1000 Wörtern hat eine Einleitung von 350 Wörtern. Was ist das Problem?","options":["Kein Problem, die Einleitung darf beliebig lang sein","Der Schluss ist dann automatisch zu kurz","Die Einleitung ist viel zu lang; üblich sind etwa 5–10 %","Der Hauptteil ist zu lang"],"answer":2,"explain":"5–10 % von 1000 Wörtern wären etwa 50–100 Wörter. 350 sind viel zu viel."},
+{"question":"Im Hauptteil folgt auf ein Argument zur Umwelt eines zur Wirtschaft, dann wieder eines zur Umwelt. Was verbessert die Struktur am meisten?","options":["Mehr Fremdwörter verwenden","Die zwei Umwelt-Argumente nacheinander anordnen","Das Wirtschafts-Argument in den Schluss schieben","Alle Argumente in einen Absatz schreiben"],"answer":1,"explain":"Gleichartige Gedanken gehören zusammen. So entstehen keine Brüche."},
+{"question":"Welcher Satz ist die beste Überleitung von der Pro- zur Contra-Seite?","options":["„Außerdem ist das Verbot gut.“","„Zusammenfassend lässt sich sagen …“","„Ein weiteres Argument dafür ist …“","„Diesen Vorteilen stehen jedoch auch Nachteile gegenüber.“"],"answer":3,"explain":"Dieser Satz zeigt den Wechsel und verbindet beide Seiten."},
+{"question":"Ein Schluss lautet: „Ein weiterer Punkt ist der hohe Stromverbrauch, der bisher nicht erwähnt wurde.“ Was ist falsch?","options":["Der Schluss bringt ein neues Ergebnis statt zusammenzufassen","Der Satz ist zu kurz","Im Schluss ist keine Meinung erlaubt","Nichts, so endet ein guter Aufsatz"],"answer":0,"explain":"Neue Ergebnisse gehören nicht in den Schluss. Er fasst zusammen und zieht ein Fazit."},
+{"question":"Ein Aufsatz wechselt mitten im Hauptteil vom Präsens ins Präteritum und von „ich“ zu „man“. Welche Regel wird verletzt?","options":["Die Einleitung ist zu kurz","Zeitform und Perspektive sollen durchgehend gleich bleiben","Überleitungen fehlen im Schluss","Der Text hat zu viele Absätze"],"answer":1,"explain":"Zeitform, Stilebene und Perspektive bleiben im ganzen Text einheitlich."},
+{"question":"Du hast 60 Minuten und schreibst sofort los. Nach 40 Minuten merkst du, dass die Gedanken durcheinander sind. Was hätte das am ehesten verhindert?","options":["Längere Sätze","Mehr Fremdwörter","Ideen vorher sammeln, ordnen und gliedern","Den Schluss zuerst schreiben"],"answer":2,"explain":"Die Gliederung vor dem Schreiben legt die Reihenfolge fest und sichert den roten Faden."}
+]
+}]}]}

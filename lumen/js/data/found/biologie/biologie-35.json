@@ -1,0 +1,414 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Gesundheit und Organsysteme: Ernährung, Vorsorge, Diabetes, Rauchen, AIDS",
+    "emoji": "🩺",
+    "summary": "Wie Lebensstil und Krankheiten mehrere Organsysteme zugleich treffen: Diabetes (Hormone, Ernährung, Gefässe), Rauchen (Lunge, Herz-Kreislauf, Sucht) und HIV/AIDS (Immunsystem), mit Vorsorge und Schutz.",
+    "sources": [
+      { "kind": "url", "name": "Diabetes mellitus – Wikipedia", "url": "https://de.wikipedia.org/wiki/Diabetes_mellitus" },
+      { "kind": "url", "name": "Tabakrauchen – Wikipedia", "url": "https://de.wikipedia.org/wiki/Tabakrauchen" },
+      { "kind": "url", "name": "HIV – Wikipedia", "url": "https://de.wikipedia.org/wiki/HIV" }
+    ]
+  },
+  "groups": [ {
+    "title": "Lebensstil, Krankheit und Organsysteme",
+    "blocks": [
+      {
+        "title": "Ernährung und Diabetes mellitus",
+        "emoji": "🍎",
+        "lernziele": ["biologie-35"],
+        "sources": [
+          { "source": 1, "location": "Physiologische Grundlagen; Einteilung; Typ 1; Typ 2; Diagnostik; Folgeerkrankungen; Therapie; Prävention" },
+          { "source": 2, "location": "Auswirkungen auf die Gesundheit – Risikofaktor für Krankheiten" }
+        ],
+        "overview": [
+          "Diabetes mellitus ist eine Störung des Zuckerstoffwechsels. Ursache ist ein **Insulinmangel** – absolut oder relativ. Ohne Behandlung bleibt der Blutzucker dauerhaft zu hoch.",
+          "Hier greifen mehrere Systeme ineinander: Die **Bauchspeicheldrüse** (Hormonsystem) bildet Insulin. Das Verdauungssystem liefert Glukose. Ein dauerhaft hoher Blutzucker schädigt die **Blutgefässe** und damit Herz, Nieren, Augen und Nerven.",
+          "Beim Typ 2 spielt der Lebensstil eine grosse Rolle: **Übergewicht**, Bewegungsmangel, ungünstige Ernährung und auch Rauchen erhöhen das Risiko. Gewicht abnehmen und Bewegung senken die Insulinresistenz."
+        ],
+        "intro": {
+          "hook": "Ein Hormon entscheidet, ob der Zucker aus deinem Znüni in die Zellen gelangt – oder im Blut bleibt und langsam die Gefässe schädigt.",
+          "why": "Diabetes ist ein Paradebeispiel dafür, wie Ernährung, Hormonsystem und Kreislauf zusammenhängen. Weltweit hatten 2021 rund 537 Millionen Menschen Diabetes.",
+          "goals": [
+            "Du kannst erklären, wie Insulin den Blutzucker senkt.",
+            "Du kannst Typ-1- und Typ-2-Diabetes nach Ursache unterscheiden.",
+            "Du kannst Risikofaktoren und Folgeschäden an anderen Organsystemen nennen.",
+            "Du kannst Vorbeugung und Therapie durch Lebensstil begründen."
+          ]
+        },
+        "keyPoints": [
+          "Insulin wird in den **β-Zellen** der Langerhans-Inseln der Bauchspeicheldrüse gebildet.",
+          "Insulin schleust Glukose in die Zellen und speichert sie als **Glykogen** in Leber und Muskeln.",
+          "Typ 1: Das Immunsystem zerstört die β-Zellen (**Autoimmunerkrankung**) → absoluter Insulinmangel → Insulin ist lebensnotwendig.",
+          "Typ 2: **Insulinresistenz** plus relativer Insulinmangel; rund 90 % aller Fälle.",
+          "Typ-2-Risiko: Übergewicht (v. a. Bauchfett), Bewegungsmangel, Fruchtsaft, viel rotes und verarbeitetes Fleisch, gesüsste Getränke, Rauchen, Vererbung.",
+          "Diagnose: Nüchternblutzucker ≥ 126 mg/dl oder HbA1c ≥ 6,5 %. Der HbA1c zeigt den Durchschnittszucker der letzten 6–10 Wochen.",
+          "Folgen: Schäden an grossen Gefässen (Herzinfarkt, Schlaganfall, pAVK) und kleinen Gefässen (Netzhaut, Nieren, Nerven).",
+          "Vorbeugung: gesundes Gewicht, regelmässige Bewegung, weniger Süssgetränke und Fertigprodukte, mehr Ballaststoffe."
+        ],
+        "examples": [
+          { "concept": "Insulin als Schlüssel", "example": "Nach einer Mahlzeit steigt der Blutzucker. Insulin sorgt dafür, dass Muskel- und Leberzellen die Glukose aufnehmen und als Glykogen speichern." },
+          { "concept": "Typ 1 zeigt sich spät", "example": "Erst wenn etwa 80–90 % der β-Zellen zerstört sind, treten Symptome auf: starker Durst (bei 95 % der Kinder) und häufiges Wasserlassen (91 %)." },
+          { "concept": "Typ 2 bleibt lange unbemerkt", "example": "Viele Menschen mit Typ 2 haben jahrelang keine Beschwerden. Oft wird die Krankheit zufällig entdeckt – darum lohnt sich eine Blutzuckerkontrolle." },
+          { "concept": "Ernährung und Risiko", "example": "Fruchtsaft und künstlich gesüsste Getränke erhöhen das Typ-2-Risiko. Frisches Obst wie Heidelbeeren oder Äpfel ist mit einem tieferen Risiko verbunden." },
+          { "concept": "Lebensstil als Therapie", "example": "Etwa die Hälfte der neu Erkrankten mit Typ 2 erreicht eine Remission, wenn sie rund 10 kg abnehmen." },
+          { "concept": "Vom Zucker zum Fuss", "example": "Diabetes schädigt Nerven (Neuropathie). Wunden am Fuss werden nicht bemerkt. Das diabetische Fusssyndrom kann bis zur Amputation führen – die Hälfte davon wäre mit rechtzeitiger Vorsorge vermeidbar." }
+        ],
+        "story": {
+          "title": "Der Zuckertest",
+          "setting": "Du machst ein Praktikum in einer Hausarztpraxis und begleitest die Ärztin einen Tag lang.",
+          "ending": "Am Abend weisst du: Hinter einem einzigen Blutzuckerwert stecken Hormonsystem, Ernährung, Gefässe und Nerven.",
+          "scenes": [
+            {
+              "heading": "Das Hormon aus der Bauchspeicheldrüse",
+              "narration": ["Die Ärztin zeigt dir ein Schema. In den Langerhans-Inseln der Bauchspeicheldrüse sitzen β-Zellen. Sie bilden Insulin. Insulin bringt Glukose in Leber- und Muskelzellen."],
+              "challenge": { "prompt": "Wo wird Insulin gebildet?", "options": ["In den β-Zellen der Bauchspeicheldrüse", "In der Leber", "In der Niere"], "answer": 0, "explain": "Insulin stammt aus den β-Zellen der Langerhans-Inseln der Bauchspeicheldrüse.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Ein durstiges Kind",
+              "narration": ["Ein 10-jähriges Kind trinkt ständig und muss oft aufs WC. Die Ärztin vermutet Typ-1-Diabetes. Das Immunsystem hat die β-Zellen angegriffen."],
+              "challenge": { "prompt": "Was braucht das Kind zum Überleben?", "options": ["Nur weniger Zucker", "Insulin", "Mehr Bewegung"], "answer": 1, "explain": "Bei Typ 1 besteht ein absoluter Insulinmangel. Insulin ist lebensnotwendig.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der Zufallsbefund",
+              "narration": ["Ein 55-jähriger Mann kommt zur Routinekontrolle. Er fühlt sich gesund, hat aber viel Bauchfett. Sein Nüchternblutzucker liegt bei 130 mg/dl, sein HbA1c bei 7 %."],
+              "challenge": { "prompt": "Was zeigen diese Werte?", "options": ["Normalwerte", "Werte im Diabetesbereich", "Nur eine kurze Schwankung ohne Bedeutung"], "answer": 1, "explain": "Nüchternblutzucker ≥ 126 mg/dl und HbA1c ≥ 6,5 % liegen im Diabetesbereich. Für die Diagnose braucht es zwei auffällige Werte – hier sind es zwei.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Was auf den Teller kommt",
+              "narration": ["Der Mann trinkt täglich Orangensaft und isst viel Wurst. Die Ärztin empfiehlt Vollkorn, Hülsenfrüchte, Gemüse und frisches Obst."],
+              "challenge": { "prompt": "Welche Gewohnheit erhöht das Typ-2-Risiko?", "options": ["Frische Äpfel essen", "Viel verarbeitetes Fleisch essen", "Hülsenfrüchte essen"], "answer": 1, "explain": "Rotes und verarbeitetes Fleisch sind mit höherem Risiko verbunden; Fruchtsaft ebenfalls.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der Blick in die Zukunft",
+              "narration": ["Die Ärztin erklärt: Dauerhaft hoher Zucker schädigt kleine Gefässe in Netzhaut, Nieren und Nerven. Grosse Gefässe werden ebenfalls geschädigt – es drohen Herzinfarkt und Schlaganfall."],
+              "challenge": { "prompt": "Welche Folge betrifft die kleinen Gefässe?", "options": ["Herzinfarkt", "Schaden an der Netzhaut", "Schlaganfall"], "answer": 1, "explain": "Die Netzhaut gehört zur Mikroangiopathie. Herzinfarkt und Schlaganfall gehören zur Makroangiopathie.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der erste Schritt",
+              "narration": ["Der Mann fragt, ob er sofort Tabletten braucht. Die Ärztin sagt: Zuerst Lebensstil und Selbstkontrolle. Gewichtsabnahme und Bewegung senken die Insulinresistenz. Reicht das nach 3–6 Monaten nicht, folgt Metformin."],
+              "challenge": { "prompt": "Was steht in der ersten Therapiestufe?", "options": ["Sofort Insulin", "Lebensstiländerung und Selbstkontrolle", "Operation"], "answer": 1, "explain": "Stufe 1 ist Lebensstil plus Selbstkontrolle; Metformin ist das Medikament der ersten Wahl in Stufe 2.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Diabetes mellitus", "definition": "Gruppe von Störungen des Kohlenhydratstoffwechsels durch absoluten oder relativen Insulinmangel; führt unbehandelt zu dauerhaft hohem Blutzucker." },
+          { "term": "Insulin", "definition": "Hormon aus den β-Zellen der Bauchspeicheldrüse; bringt Glukose in die Zellen und fördert die Speicherung als Glykogen." },
+          { "term": "Typ-1-Diabetes", "definition": "Autoimmune Zerstörung der β-Zellen; absoluter Insulinmangel." },
+          { "term": "Typ-2-Diabetes", "definition": "Insulinresistenz mit relativem Insulinmangel; stark mit Übergewicht und Lebensstil verbunden." },
+          { "term": "Insulinresistenz", "definition": "Die Körperzellen sprechen schlecht auf Insulin an." },
+          { "term": "HbA1c", "definition": "Blutwert, der den durchschnittlichen Blutzucker der letzten etwa 6–10 Wochen widerspiegelt; ab 6,5 % Diabetesbereich." },
+          { "term": "Makroangiopathie", "definition": "Schädigung grosser Arterien; führt zu Herzinfarkt, Schlaganfall und pAVK." },
+          { "term": "Mikroangiopathie", "definition": "Schädigung kleiner Gefässe in Netzhaut, Nieren und peripheren Nerven." },
+          { "term": "Hypoglykämie", "definition": "Unterzuckerung, z. B. durch zu viel Insulin oder zu wenig Essen; Behandlung mit schnellen Kohlenhydraten wie Traubenzucker." }
+        ],
+        "facts": [
+          { "statement": "Insulin wird in den β-Zellen der Bauchspeicheldrüse gebildet.", "isTrue": true, "explain": "Genauer: in den Langerhans-Inseln." },
+          { "statement": "Typ-1-Diabetes entsteht hauptsächlich durch zu viel Zucker im Essen.", "isTrue": false, "explain": "Typ 1 ist eine Autoimmunerkrankung: Das Immunsystem zerstört die β-Zellen." },
+          { "statement": "Rund 90 % der Menschen mit Diabetes haben Typ 2.", "isTrue": true, "explain": "In Deutschland haben etwa 90 % Typ 2 und 5–10 % Typ 1." },
+          { "statement": "Typ-2-Diabetes verursacht fast immer sofort starke Beschwerden.", "isTrue": false, "explain": "Viele Betroffene haben jahrelang keine Beschwerden; die Diagnose ist oft ein Zufallsbefund." },
+          { "statement": "Ein HbA1c ab 6,5 % liegt im Diabetesbereich.", "isTrue": true, "explain": "Normal sind etwa 4–6 %." },
+          { "statement": "Fruchtsaft senkt das Risiko für Typ-2-Diabetes.", "isTrue": false, "explain": "Fruchtsaft erhöht das Risiko; frisches Obst ist mit tieferem Risiko verbunden." },
+          { "statement": "Rauchen ist ein Risikofaktor für Typ-2-Diabetes.", "isTrue": true, "explain": "Rauchen wird als Risikofaktor für Typ-2-Diabetes aufgeführt." },
+          { "statement": "Diabetes schädigt nur die Bauchspeicheldrüse, keine anderen Organe.", "isTrue": false, "explain": "Er schädigt Gefässe und damit Herz, Gehirn, Augen, Nieren, Nerven und Füsse." },
+          { "statement": "Gewichtsabnahme und Bewegung verringern die Insulinresistenz.", "isTrue": true, "explain": "Darum stehen sie am Anfang der Typ-2-Therapie." },
+          { "statement": "Metformin ist das Medikament der ersten Wahl bei Typ 1.", "isTrue": false, "explain": "Metformin ist erste Wahl bei Typ 2. Bei Typ 1 ist Insulin lebensnotwendig." }
+        ],
+        "quiz": [
+          { "question": "Was bewirkt Insulin?", "options": ["Es erhöht den Blutzucker", "Es bringt Glukose in die Zellen", "Es baut Glykogen ab", "Es bildet Antikörper"], "answer": 1, "explain": "Insulin senkt den Blutzucker, indem es Glukose in die Zellen schleust und als Glykogen speichert." },
+          { "question": "Was ist die Ursache von Typ-1-Diabetes?", "options": ["Übergewicht", "Bewegungsmangel", "Autoimmune Zerstörung der β-Zellen", "Rauchen"], "answer": 2, "explain": "Bei Typ 1 zerstört das eigene Immunsystem die insulinbildenden Zellen." },
+          { "question": "Welcher Faktor ist der wichtigste Auslöser von Typ 2?", "options": ["Übergewicht", "Virusinfektion", "Vitaminmangel", "Kälte"], "answer": 0, "explain": "Übergewicht, besonders Bauchfett, ist eine Hauptursache." },
+          { "question": "Ab welchem Nüchternblutzucker spricht man von Diabetes?", "options": ["≥ 100 mg/dl", "≥ 110 mg/dl", "≥ 126 mg/dl", "≥ 200 mg/dl"], "answer": 2, "explain": "Nüchtern ≥ 126 mg/dl (7,0 mmol/l). 200 mg/dl gilt für den 2-Stunden-Wert im Zuckerbelastungstest." },
+          { "question": "Welche Folgeerkrankung betrifft die grossen Gefässe?", "options": ["Netzhautschaden", "Nierenschaden", "Herzinfarkt", "Neuropathie"], "answer": 2, "explain": "Herzinfarkt, Schlaganfall und pAVK sind Folgen der Makroangiopathie." },
+          { "question": "Was hilft bei einer Unterzuckerung am schnellsten?", "options": ["Vollkornbrot", "Traubenzucker oder 200 ml Saft", "Schokolade mit viel Fett", "Ein Glas Wasser"], "answer": 1, "explain": "Schnelle Kohlenhydrate wirken rasch; fettumhüllter Zucker und Vollkornbrot sind ungeeignet." },
+          { "question": "Welche Ernährung empfiehlt die Quelle bei Typ 2?", "options": ["Viel rotes Fleisch", "Pflanzenbetont mit Vollkorn, Hülsenfrüchten, Obst und Gemüse", "Viel Weissmehl", "Viele Süssgetränke"], "answer": 1, "explain": "Rotes und verarbeitetes Fleisch, Salz, Zucker und Weissmehl sollen begrenzt werden." }
+        ],
+        "cloze": [
+          { "sentence": "Insulin wird in den ___ der Langerhans-Inseln gebildet.", "answer": "β-Zellen", "hint": "griechischer Buchstabe" },
+          { "sentence": "Bei Typ-2-Diabetes sprechen die Zellen schlecht auf Insulin an; man nennt das ___.", "answer": "Insulinresistenz", "hint": "Widerstand gegen das Hormon" },
+          { "sentence": "Der ___-Wert zeigt den durchschnittlichen Blutzucker der letzten 6–10 Wochen.", "answer": "HbA1c", "hint": "Hämoglobin" },
+          { "sentence": "Insulin speichert Glukose als ___ in Leber und Muskeln.", "answer": "Glykogen", "hint": "Speicherform der Glukose" },
+          { "sentence": "Schäden an Netzhaut, Nieren und Nerven nennt man ___.", "answer": "Mikroangiopathie", "hint": "kleine Gefässe" },
+          { "sentence": "Das Medikament der ersten Wahl bei Typ 2 ist ___.", "answer": "Metformin", "hint": "beginnt mit M" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Therapiestufen bei Typ-2-Diabetes.", "items": ["Lebensstil und Selbstkontrolle", "Metformin allein", "Kombination aus zwei Medikamenten", "Intensivierte Therapie"] }
+        ],
+        "exam": [
+          { "question": "Warum führt Typ-1-Diabetes oft erst spät zu Symptomen?", "options": ["Weil die Leber Insulin ersetzt", "Weil erst ab etwa 80–90 % zerstörten β-Zellen Insulin fehlt", "Weil Glukose nicht ins Blut gelangt", "Weil das Immunsystem erst im Alter aktiv wird"], "answer": 1, "explain": "Die verbleibenden β-Zellen reichen lange aus; erst ab 80–90 % Zerstörung zeigt sich die Krankheit." },
+          { "question": "Welche Kombination beschreibt Typ 2 richtig?", "options": ["Absoluter Mangel, autoimmun", "Insulinresistenz und relativer Insulinmangel", "Zu viel Glukagon allein", "Infektion der Bauchspeicheldrüse"], "answer": 1, "explain": "Typ 2 = Insulinresistenz plus relativer Mangel, der später absolut werden kann." },
+          { "question": "Ein Patient hat seit 11 Jahren Typ 2. Welche Folge ist laut Gesundheitsbericht 2010 am häufigsten?", "options": ["Erblindung", "Bluthochdruck", "Amputation", "Schlaganfall"], "answer": 1, "explain": "Bluthochdruck betraf 80,1 %; Erblindung 0,6 %, Amputation 1,7 %, Schlaganfall 7,4 %." },
+          { "question": "Warum führt Diabetes oft zu Fussamputationen?", "options": ["Weil Insulin Knochen abbaut", "Weil Nervenschäden Verletzungen unbemerkt lassen und Gefässe geschädigt sind", "Weil der Blutzucker zu tief ist", "Weil die Muskeln schrumpfen"], "answer": 1, "explain": "Die Polyneuropathie verursacht 50–75 % der nicht unfallbedingten Fussamputationen." },
+          { "question": "Welche Aussage zur Vorsorge stimmt?", "options": ["Fussamputationen lassen sich nicht vermeiden", "Etwa die Hälfte der Fussamputationen wäre mit rechtzeitiger Vorsorge vermeidbar", "Blutzuckertests sind nur bei Typ 1 sinnvoll", "Typ 2 ist immer leicht zu erkennen"], "answer": 1, "explain": "Laut Deutscher Diabetes Gesellschaft wäre die Hälfte vermeidbar." },
+          { "question": "Welches Organsystem verbindet Diabetes und Rauchen am direktesten?", "options": ["Das Skelett", "Das Herz-Kreislauf-System mit den Blutgefässen", "Die Haut", "Das Gehör"], "answer": 1, "explain": "Beide schädigen Gefässe und erhöhen das Risiko für Herzinfarkt, Schlaganfall und pAVK." },
+          { "question": "Ein HbA1c von 7 % bei einem Typ-2-Patienten unter Therapie ist …", "options": ["im Therapieziel von 6,5–7,5 %", "lebensgefährlich tief", "ein Normalwert eines Gesunden", "nicht aussagekräftig"], "answer": 0, "explain": "Das Therapieziel liegt bei 6,5–7,5 %." },
+          { "question": "Welche Massnahme wirkt bei Typ 2 direkt auf die Ursache?", "options": ["Insulin spritzen", "Gewicht reduzieren und sich bewegen", "Mehr Fruchtsaft trinken", "Weniger schlafen"], "answer": 1, "explain": "Gewichtsabnahme und Bewegung senken die Insulinresistenz; etwa die Hälfte erreicht mit 10 kg weniger eine Remission." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Rauchen: Lunge, Herz-Kreislauf und Sucht",
+        "emoji": "🚭",
+        "lernziele": ["biologie-35"],
+        "sources": [
+          { "source": 2, "location": "Gründe für Tabakkonsum; Nikotinabhängigkeit; Raucherentwöhnung; Auswirkungen auf die Gesundheit; Senkung der Lebenserwartung; Todesfälle" }
+        ],
+        "overview": [
+          "Tabakrauch enthält **einige tausend Stoffe**. Viele davon sind für sich allein krebserregend. Rauchen trifft deshalb viele Systeme gleichzeitig.",
+          "Atmung: Lungenkrebs, COPD und Lungenemphysem. Kreislauf: Arteriosklerose, Herzinfarkt, Schlaganfall und das **Raucherbein**. Stoffwechsel: höheres Risiko für Typ-2-Diabetes.",
+          "Das **Nikotin** wirkt auf das Nervensystem. Es erreicht das Gehirn in 10–20 Sekunden und aktiviert das Belohnungssystem. Daraus entsteht die Abhängigkeit."
+        ],
+        "intro": {
+          "hook": "In 10 bis 20 Sekunden ist das Nikotin eines Zugs im Gehirn – schneller als du eine Nachricht tippst.",
+          "why": "Rauchen ist ein Musterbeispiel für eine Gewohnheit, die Nerven, Lunge und Kreislauf zugleich schädigt. In der Schweiz starben 2015 9535 Menschen an den Folgen – 14,1 % aller Todesfälle.",
+          "goals": [
+            "Du kannst erklären, warum Nikotin abhängig macht.",
+            "Du kannst die Folgen des Rauchens für Lunge und Herz-Kreislauf-System nennen.",
+            "Du kannst die Risiken des Passivrauchens beschreiben.",
+            "Du kannst den Nutzen eines Rauchstopps begründen."
+          ]
+        },
+        "keyPoints": [
+          "Tabakrauch: einige tausend Stoffe, viele davon **krebserregend**.",
+          "Nikotin erreicht das Gehirn in 10–20 s und wirkt auf das **Dopamin**-Belohnungssystem → Abhängigkeit.",
+          "Über 85 % der Lungenkrebs-Patienten sind Raucher; nach der Diagnose leben 5 Jahre später nur noch 17–23 %.",
+          "Weitere Lungenfolgen: COPD (Raucherhusten), Lungenemphysem, chronische Bronchitis, Asthma.",
+          "Rauchen ist der stärkste Risikofaktor für **Herzinfarkt**; dazu Schlaganfall und Arteriosklerose.",
+          "Raucherbein (pAVK): schlechte Durchblutung der Beine, im Spätstadium stirbt Gewebe ab.",
+          "Passivrauchen kann die gleichen Krankheiten auslösen; weltweit etwa 600 000 Tote pro Jahr.",
+          "Nach etwa 15 rauchfreien Jahren ist das Herz-Kreislauf-Risiko wieder wie bei Nichtrauchern."
+        ],
+        "examples": [
+          { "concept": "Sucht über das Gehirn", "example": "Nikotin aktiviert das Dopamin-Belohnungssystem. Beim Aufhören kommen Reizbarkeit, Unruhe, Kopfschmerzen und Schwitzen – meist für 5 bis 30 Tage." },
+          { "concept": "Junge Herzinfarkt-Patienten", "example": "98 % der Herzinfarkt-Patienten unter 40 Jahren sind Raucher." },
+          { "concept": "Raucherbein", "example": "Beim Aufstehen und Gehen schmerzt plötzlich die Wade unter dem Knie. Die Beinarterien sind verengt. Später können Zehen, Füsse und Unterschenkel absterben." },
+          { "concept": "Lebenserwartung", "example": "In einer britischen Studie mit über 30 000 Ärzten starben lebenslange Raucher im Schnitt etwa 10 Jahre früher als Nichtraucher." },
+          { "concept": "Passivrauchen", "example": "Kinder von Rauchern bekommen häufiger Infektionen. Von den rund 600 000 Passivrauch-Toten pro Jahr sind etwa 165 000 Kinder." },
+          { "concept": "Hilfe beim Aufhören", "example": "Ohne Hilfe werden etwa 97 % innerhalb von 6 Monaten rückfällig. Nikotinpflaster oder -kaugummi erhöhen die Erfolgschance um etwa 50–60 %." }
+        ],
+        "story": {
+          "title": "Die letzte Zigarette",
+          "setting": "Dein Onkel raucht seit 25 Jahren. Er will aufhören und bittet dich, ihm die Biologie dahinter zu erklären.",
+          "ending": "Dein Onkel klebt sein erstes Nikotinpflaster auf. Er weiss jetzt, was für Lunge, Herz und Beine auf dem Spiel steht.",
+          "scenes": [
+            {
+              "heading": "Warum es so schwer ist",
+              "narration": ["Dein Onkel sagt: Die Zigarette beruhigt mich. Du erklärst: Nikotin ist in 10–20 Sekunden im Gehirn und aktiviert das Dopamin-Belohnungssystem."],
+              "challenge": { "prompt": "Welcher Stoff ist hauptsächlich für die Abhängigkeit verantwortlich?", "options": ["Kohlenmonoxid", "Nikotin", "Sauerstoff"], "answer": 1, "explain": "Nikotin ist weitgehend für die Tabakabhängigkeit verantwortlich.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der Husten am Morgen",
+              "narration": ["Jeden Morgen hustet er. Das kann der Beginn einer COPD sein. Beim Lungenemphysem fällt das vollständige Ausatmen schwer."],
+              "challenge": { "prompt": "Wie viele Lungenkrebs-Patienten sind Raucher?", "options": ["Etwa 10 %", "Etwa 50 %", "Über 85 %"], "answer": 2, "explain": "Über 85 % der Lungenkrebs-Patienten sind Raucher.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Schmerzen beim Spaziergang",
+              "narration": ["Beim Gehen schmerzt plötzlich seine Wade. Er muss stehen bleiben. Die Beinarterien sind schlecht durchblutet."],
+              "challenge": { "prompt": "Wie nennt man diese Krankheit umgangssprachlich?", "options": ["Raucherbein", "Raucherhusten", "Tennisarm"], "answer": 0, "explain": "Die periphere arterielle Verschlusskrankheit heisst umgangssprachlich Raucherbein.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Das Herz",
+              "narration": ["Du erzählst ihm: Rauchen ist der stärkste Risikofaktor für Herzinfarkt. Allein kann es das Herz-Kreislauf-Risiko bis zu zehnfach erhöhen."],
+              "challenge": { "prompt": "Welche Gefässkrankheit fördert Rauchen?", "options": ["Arteriosklerose", "Krampfadern durch Sport", "Blutarmut"], "answer": 0, "explain": "Rauchen fördert Arteriosklerose, Herzinfarkt und Schlaganfall.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Kinder im Auto",
+              "narration": ["Er raucht oft im Auto, wenn deine kleinen Cousins dabei sind. Passivrauchen kann die gleichen Krankheiten auslösen wie aktives Rauchen. Kinder von Rauchern sind anfälliger für Infektionen."],
+              "challenge": { "prompt": "Was stimmt zum Passivrauchen?", "options": ["Es ist harmlos", "Es kann dieselben Krankheiten auslösen wie aktives Rauchen", "Es betrifft nur Erwachsene"], "answer": 1, "explain": "Weltweit sterben pro Jahr etwa 600 000 Menschen am Passivrauchen, darunter 165 000 Kinder.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der Plan",
+              "narration": ["Er fragt, ob sich Aufhören nach 25 Jahren noch lohnt. Du sagst: Nach etwa 15 Jahren ist das Herz-Kreislauf-Risiko wieder wie bei Nichtrauchern. Nikotinersatz erhöht die Chance um etwa 50–60 %."],
+              "challenge": { "prompt": "Wie lange dauern Entzugssymptome meist?", "options": ["1–2 Stunden", "5–30 Tage", "Mehrere Jahre"], "answer": 1, "explain": "Entzugssymptome klingen meist nach 5 bis 30 Tagen ab.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Nikotin", "definition": "Hauptverantwortlicher Stoff für die Tabakabhängigkeit; wirkt auf das Dopamin-Belohnungssystem im Gehirn." },
+          { "term": "Karzinogen", "definition": "Krebserregender Stoff; Tabakrauch enthält viele davon." },
+          { "term": "COPD", "definition": "Chronisch obstruktive Lungenerkrankung, umgangssprachlich Raucherhusten." },
+          { "term": "Lungenemphysem", "definition": "Lungenerkrankung, bei der das vollständige Ausatmen schwerfällt." },
+          { "term": "Arteriosklerose", "definition": "Gefässverkalkung bzw. -verhärtung; durch Rauchen gefördert." },
+          { "term": "Raucherbein (pAVK)", "definition": "Periphere arterielle Verschlusskrankheit: Durchblutungsstörung der Beine bis zum Absterben von Gewebe." },
+          { "term": "Passivrauchen", "definition": "Meist unfreiwilliges Einatmen von Tabakrauch anderer; kann dieselben Krankheiten auslösen." },
+          { "term": "Entzugssymptome", "definition": "Reizbarkeit, Unruhe, Kopfschmerzen, Kreislaufprobleme, Schwitzen nach dem Rauchstopp; meist 5–30 Tage." }
+        ],
+        "facts": [
+          { "statement": "Tabakrauch enthält einige tausend Stoffe.", "isTrue": true, "explain": "Viele davon sind für sich allein krebserregend." },
+          { "statement": "Nikotin braucht mehrere Minuten bis ins Gehirn.", "isTrue": false, "explain": "Es erreicht das Gehirn in 10–20 Sekunden." },
+          { "statement": "98 % der Herzinfarkt-Patienten unter 40 sind Raucher.", "isTrue": true, "explain": "Rauchen ist der stärkste Risikofaktor für Herzinfarkt." },
+          { "statement": "Passivrauchen schadet nur den Atemwegen, nicht dem Kreislauf.", "isTrue": false, "explain": "Passivrauchen kann dieselben Krankheiten auslösen wie aktives Rauchen." },
+          { "statement": "Das Raucherbein ist eine Durchblutungsstörung der Beine.", "isTrue": true, "explain": "Fachbegriff: periphere arterielle Verschlusskrankheit." },
+          { "statement": "Ohne Hilfe schaffen die meisten Raucher den Ausstieg beim ersten Versuch.", "isTrue": false, "explain": "Etwa 97 % werden ohne Hilfe innerhalb von 6 Monaten rückfällig." },
+          { "statement": "Rauchen erhöht das Risiko für Typ-2-Diabetes.", "isTrue": true, "explain": "Rauchen ist ein Risikofaktor für Typ-2-Diabetes." },
+          { "statement": "Nach dem Rauchstopp bleibt das Herz-Kreislauf-Risiko für immer erhöht.", "isTrue": false, "explain": "Nach etwa 15 Jahren entspricht es wieder dem von Nichtrauchern." },
+          { "statement": "Lebenslange Raucher sterben im Schnitt etwa 10 Jahre früher.", "isTrue": true, "explain": "Ergebnis einer britischen Studie mit über 30 000 Ärzten." },
+          { "statement": "Nach der Diagnose Lungenkrebs leben 5 Jahre später noch etwa 80 %.", "isTrue": false, "explain": "Die Fünfjahresüberlebensrate liegt nur bei 17–23 %." }
+        ],
+        "quiz": [
+          { "question": "Auf welches System im Gehirn wirkt Nikotin?", "options": ["Gleichgewichtssystem", "Dopamin-Belohnungssystem", "Sehrinde", "Hörzentrum"], "answer": 1, "explain": "Die Wirkung auf das Belohnungssystem erklärt die Abhängigkeit." },
+          { "question": "Welche Krankheit ist KEINE typische Lungenfolge des Rauchens?", "options": ["COPD", "Lungenemphysem", "Lungenkrebs", "Raucherbein"], "answer": 3, "explain": "Das Raucherbein ist eine Gefässkrankheit der Beine." },
+          { "question": "Was ist der stärkste Risikofaktor für Herzinfarkt?", "options": ["Rauchen", "Kaffee", "Sport", "Schlafmangel"], "answer": 0, "explain": "Rauchen kann das Herz-Kreislauf-Risiko allein bis zu zehnfach erhöhen." },
+          { "question": "Wie viele Menschen sterben weltweit jährlich durch Passivrauchen?", "options": ["Etwa 6000", "Etwa 60 000", "Etwa 600 000", "Etwa 60 Millionen"], "answer": 2, "explain": "Etwa 600 000, davon 165 000 Kinder." },
+          { "question": "Was erhöht die Chance auf einen erfolgreichen Rauchstopp um etwa 50–60 %?", "options": ["E-Mails von Freunden", "Nikotinersatzprodukte", "Mehr Kaffee", "Weniger Schlaf"], "answer": 1, "explain": "Pflaster, Kaugummi, Lutschtabletten oder Nasenspray." },
+          { "question": "Wie viel Prozent aller Todesfälle in der Schweiz gingen 2015 auf das Rauchen zurück?", "options": ["1,4 %", "14,1 %", "41 %", "4,1 %"], "answer": 1, "explain": "9535 Todesfälle, 14,1 % aller Todesfälle." }
+        ],
+        "cloze": [
+          { "sentence": "Für die Tabakabhängigkeit ist vor allem das ___ verantwortlich.", "answer": "Nikotin", "hint": "Alkaloid der Tabakpflanze" },
+          { "sentence": "Die periphere arterielle Verschlusskrankheit heisst umgangssprachlich ___.", "answer": "Raucherbein", "hint": "Körperteil" },
+          { "sentence": "COPD wird umgangssprachlich auch ___ genannt.", "answer": "Raucherhusten", "hint": "Symptom" },
+          { "sentence": "Über 85 % der Patienten mit ___ sind Raucher.", "answer": "Lungenkrebs", "hint": "Bronchialkarzinom" },
+          { "sentence": "Nach etwa ___ rauchfreien Jahren gleicht das Herz-Kreislauf-Risiko dem von Nichtrauchern.", "answer": "15", "hint": "Zahl zwischen 10 und 20" },
+          { "sentence": "Entzugssymptome dauern meist 5 bis ___ Tage.", "answer": "30", "hint": "etwa ein Monat" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne den Weg des Nikotins bis zur Abhängigkeit.", "items": ["Zug an der Zigarette", "Nikotin erreicht in 10–20 s das Gehirn", "Das Dopamin-Belohnungssystem wird aktiviert", "Abhängigkeit mit Entzugssymptomen beim Aufhören"] }
+        ],
+        "exam": [
+          { "question": "Warum betrifft Rauchen mehrere Organsysteme gleichzeitig?", "options": ["Weil nur Nikotin wirkt", "Weil der Rauch tausende Stoffe enthält, die über Lunge und Blut im Körper wirken", "Weil Rauchen nur die Haut reizt", "Weil Rauch nur im Mund bleibt"], "answer": 1, "explain": "Viele krebserregende Stoffe gelangen in Lunge und Kreislauf; Nikotin wirkt zusätzlich auf das Nervensystem." },
+          { "question": "Welche Kombination gehört zum Herz-Kreislauf-System?", "options": ["COPD und Asthma", "Arteriosklerose, Herzinfarkt, Schlaganfall, Raucherbein", "Lungenemphysem und Bronchitis", "Infektionen und Karies"], "answer": 1, "explain": "Alles Folgen geschädigter Gefässe." },
+          { "question": "Ein 35-jähriger Raucher hat einen Herzinfarkt. Was passt zu den Daten?", "options": ["Das ist sehr ungewöhnlich für Raucher", "98 % der Herzinfarkt-Patienten unter 40 sind Raucher", "Rauchen ist kein Risikofaktor für Herzinfarkt", "Herzinfarkte gibt es unter 40 nicht"], "answer": 1, "explain": "Rauchen ist der stärkste Risikofaktor für Herzinfarkt." },
+          { "question": "Welche Folge hat ein fortgeschrittenes Raucherbein?", "options": ["Bessere Durchblutung", "Gewebetod an Zehen, Füssen und Unterschenkeln", "Stärkere Muskeln", "Fieber"], "answer": 1, "explain": "Im Spätstadium stirbt Gewebe ab." },
+          { "question": "Was beschreibt das Lungenemphysem?", "options": ["Man kann nicht mehr vollständig ausatmen", "Die Lunge wird grösser und leistungsfähiger", "Eine Infektion durch Viren", "Ein Herzklappenfehler"], "answer": 0, "explain": "Beim Emphysem fällt das vollständige Ausatmen schwer." },
+          { "question": "Warum ist der Rauchstopp auch nach Jahren sinnvoll?", "options": ["Weil das Herz-Kreislauf-Risiko nach etwa 15 Jahren wieder normal ist", "Weil Schäden nie entstehen", "Weil Nikotin harmlos ist", "Weil der Körper keinen Entzug kennt"], "answer": 0, "explain": "Das Risiko sinkt nach etwa 15 Jahren auf das Niveau von Nichtrauchern." },
+          { "question": "Welche Aussage über Rauchen und Diabetes ist richtig?", "options": ["Rauchen schützt vor Diabetes", "Rauchen ist ein Risikofaktor für Typ 2; beide schädigen die Gefässe", "Rauchen verursacht Typ 1", "Es gibt keinen Zusammenhang"], "answer": 1, "explain": "Beide erhöhen das Risiko für Herzinfarkt, Schlaganfall und pAVK." },
+          { "question": "Weshalb sind Kinder von Rauchern besonders betroffen?", "options": ["Sie werden schneller gross", "Sie sind anfälliger für Infektionen und atmen den Rauch passiv ein", "Sie sind immun gegen Rauch", "Sie bekommen sofort Lungenkrebs"], "answer": 1, "explain": "Rund 165 000 Kinder sterben jährlich am Passivrauchen." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "HIV und AIDS: Angriff auf das Immunsystem",
+        "emoji": "🎗️",
+        "lernziele": ["biologie-35"],
+        "sources": [
+          { "source": 3, "location": "Struktur; Übertragung; Vermehrungszyklus; Verlauf der HIV-Infektion; Tests; Behandlung; Prophylaxe" }
+        ],
+        "overview": [
+          "HIV ist ein **Retrovirus**. Sein Erbgut ist RNA. Mit dem Enzym **Reverse Transkriptase** schreibt es die RNA in DNA um und baut sie ins Erbgut der Wirtszelle ein.",
+          "HIV befällt vor allem **CD4-T-Helferzellen**. Diese koordinieren die Immunabwehr. Werden sie zerstört, bricht die Abwehr nach Jahren zusammen: **AIDS**.",
+          "Schutz bieten Kondome, PrEP und PEP. Eine Therapie (ART) senkt die Viruslast so stark, dass HIV sexuell nicht mehr übertragbar ist. Heilbar ist HIV aber nicht."
+        ],
+        "intro": {
+          "hook": "Ein Virus, das ausgerechnet die Dirigenten des Immunsystems angreift – die T-Helferzellen.",
+          "why": "Ende 2025 lebten weltweit etwa 41 Millionen Menschen mit HIV. An HIV siehst du, wie eine Infektion ein ganzes System lahmlegt und warum Vorsorge und Tests so wichtig sind.",
+          "goals": [
+            "Du kannst erklären, wie HIV das Immunsystem schwächt.",
+            "Du kannst die Stadien bis zu AIDS beschreiben.",
+            "Du kannst Übertragungswege und Nicht-Übertragungswege unterscheiden.",
+            "Du kannst Schutz- und Therapiemöglichkeiten nennen."
+          ]
+        },
+        "keyPoints": [
+          "HIV = Humanes Immundefizienz-Virus; **Retrovirus** mit RNA, die per Reverser Transkriptase in DNA umgeschrieben wird.",
+          "Zielzellen: Zellen mit **CD4-Rezeptor**, vor allem T-Helferzellen.",
+          "Akute Infektion: 3–6 Wochen nach Ansteckung, grippeähnlich (Fieber, Nachtschweiss, Müdigkeit, Ausschlag).",
+          "Latenzphase: meist mehrere Jahre ohne grössere Beschwerden.",
+          "**AIDS**: CD4-Zellen unter 200 pro Mikroliter; unbehandelt im Mittel nach 9–11 Jahren; opportunistische Infektionen und Krebs (z. B. Kaposi-Sarkom).",
+          "Übertragung über Blut, Sperma, Vaginalsekret, Muttermilch – nicht über Speichel, Tränen, Schweiss, Husten, Essen oder Insektenstiche.",
+          "Schutz: Kondom, PrEP (vor dem Risiko), PEP (danach, möglichst innerhalb von Stunden; nach 48–72 h nicht mehr sinnvoll).",
+          "ART ist lebenslang; nicht nachweisbar = **nicht übertragbar**. Heilung ist nicht möglich, weil Virusreservoire bleiben."
+        ],
+        "examples": [
+          { "concept": "Das Virus als Umschreiber", "example": "HIV bringt RNA mit. Die Reverse Transkriptase macht daraus DNA. Diese wird in die DNA der T-Helferzelle eingebaut. Die Zelle produziert dann neue Viren." },
+          { "concept": "Grippe, die keine ist", "example": "3–6 Wochen nach einer Ansteckung bekommt jemand Fieber, Nachtschweiss und Ausschlag. Das wird oft für eine Grippe gehalten – es kann die akute HIV-Infektion sein." },
+          { "concept": "Diagnostisches Fenster", "example": "Antikörper können bis zu drei Monate brauchen. Ein zu früher Antikörpertest kann daher falsch negativ sein." },
+          { "concept": "Mutter und Kind", "example": "Ohne Behandlung steckt eine HIV-positive Mutter ihr Kind in Europa in 15–25 % der Fälle an. Mit Medikamenten, Kaiserschnitt und ohne Stillen sinkt das Risiko unter 1 %." },
+          { "concept": "Schutz durch Therapie", "example": "Unter ART fällt die Viruslast unter die Nachweisgrenze. Dann ist HIV sexuell nicht mehr übertragbar." },
+          { "concept": "Kein Risiko im Alltag", "example": "Umarmen, aus demselben Glas trinken oder ein Mückenstich übertragen kein HIV. Auch beim Zungenkuss ist weltweit kein Fall dokumentiert." }
+        ],
+        "story": {
+          "title": "Die Infostunde",
+          "setting": "Du hilfst an einem Präventionsstand deiner Schule. Mitschüler kommen mit Fragen zu HIV.",
+          "ending": "Am Ende des Tages hast du Mythen entkräftet und erklärt, wie man sich schützt und wie man testet.",
+          "scenes": [
+            {
+              "heading": "Was ist HIV überhaupt?",
+              "narration": ["Lea fragt, was HIV so besonders macht. Du erklärst: Es ist ein Retrovirus. Es schreibt seine RNA mit der Reversen Transkriptase in DNA um und baut sie ins Erbgut der Wirtszelle ein."],
+              "challenge": { "prompt": "Welche Zellen befällt HIV vor allem?", "options": ["Rote Blutkörperchen", "CD4-T-Helferzellen", "Nervenzellen"], "answer": 1, "explain": "HIV braucht den CD4-Rezeptor, vor allem auf T-Helferzellen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die angebliche Grippe",
+              "narration": ["Tim erzählt von einem Bekannten: Fieber und Ausschlag einige Wochen nach ungeschütztem Sex, dann wieder alles gut. Du sagst: Das kann die akute HIV-Infektion sein. Danach folgt eine Latenzphase von Jahren."],
+              "challenge": { "prompt": "Wann beginnt die akute Infektion typischerweise?", "options": ["Nach 1 Tag", "Nach 3–6 Wochen", "Nach 10 Jahren"], "answer": 1, "explain": "Etwa 3–6 Wochen nach der Ansteckung, mit grippeähnlichen Symptomen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Wann wird es AIDS?",
+              "narration": ["Mia fragt, ob HIV und AIDS dasselbe sind. Du erklärst: AIDS ist das Endstadium. Die CD4-Zellen sind unter 200 pro Mikroliter gefallen. Jetzt können opportunistische Infektionen den Körper angreifen."],
+              "challenge": { "prompt": "Nach welcher Zeit entsteht AIDS unbehandelt im Mittel?", "options": ["Nach 9–11 Jahren", "Nach 2 Wochen", "Nach 50 Jahren"], "answer": 0, "explain": "Der Median liegt unbehandelt bei 9–11 Jahren.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Mythen am Stand",
+              "narration": ["Jonas hat Angst, sich beim Teilen einer Flasche anzustecken. Du erklärst: Speichel, Tränen und Schweiss enthalten zu wenig Virus. Blut, Sperma, Vaginalsekret und Muttermilch können übertragen."],
+              "challenge": { "prompt": "Was überträgt HIV?", "options": ["Ein Mückenstich", "Gemeinsam benutzte Spritzen", "Husten"], "answer": 1, "explain": "Geteilte Spritzen übertragen Blut; Mückenstiche und Tröpfchen übertragen kein HIV.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Kondom, PrEP oder PEP?",
+              "narration": ["Sara fragt nach Schutz. Kondome schützen vor HIV und anderen sexuell übertragbaren Infektionen. PrEP nehmen Gesunde vor einem Risiko. PEP nimmt man nach einem Risiko – möglichst innerhalb von Stunden."],
+              "challenge": { "prompt": "Ab wann gilt eine PEP als nicht mehr sinnvoll?", "options": ["Nach 1 Stunde", "Nach 48–72 Stunden", "Nach 6 Monaten"], "answer": 1, "explain": "Nach 48–72 Stunden wird die PEP nicht mehr als sinnvoll angesehen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Testen und Therapie",
+              "narration": ["Ein Mitschüler will sich testen lassen – einen Tag nach dem Risiko. Du erklärst das diagnostische Fenster: Antikörper können bis zu drei Monate brauchen. Wer positiv ist, bekommt ART; unter der Nachweisgrenze ist HIV nicht mehr übertragbar."],
+              "challenge": { "prompt": "Warum kann ein sehr früher Antikörpertest falsch negativ sein?", "options": ["Weil der Körper noch keine Antikörper gebildet hat", "Weil HIV keine Antikörper auslöst", "Weil Tests nie funktionieren"], "answer": 0, "explain": "Antikörper können bis zu drei Monate brauchen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "HIV", "definition": "Humanes Immundefizienz-Virus; Retrovirus der Gattung Lentivirus, das CD4-Zellen befällt." },
+          { "term": "AIDS", "definition": "Endstadium der unbehandelten HIV-Infektion: CD4-Zellen unter 200/µl, opportunistische Infektionen und Tumoren." },
+          { "term": "Retrovirus", "definition": "Virus mit RNA-Erbgut, das mit Reverser Transkriptase in DNA umgeschrieben und ins Wirtsgenom eingebaut wird." },
+          { "term": "CD4-T-Helferzelle", "definition": "Immunzelle, die andere Abwehrreaktionen koordiniert; Hauptziel von HIV." },
+          { "term": "Opportunistische Infektion", "definition": "Infektion, die ein geschwächtes Immunsystem ausnutzt; typisch bei AIDS." },
+          { "term": "ART", "definition": "Antiretrovirale Therapie; bremst die Virusvermehrung lebenslang und verzögert AIDS." },
+          { "term": "PrEP", "definition": "Prä-Expositions-Prophylaxe: HIV-Medikamente, die Gesunde vor einem möglichen Risiko einnehmen." },
+          { "term": "PEP", "definition": "Post-Expositions-Prophylaxe: Medikamente nach einem möglichen Risiko, Start möglichst innerhalb von Stunden." },
+          { "term": "Diagnostisches Fenster", "definition": "Zeit nach der Ansteckung, in der noch keine Antikörper nachweisbar sind (bis zu drei Monate)." }
+        ],
+        "facts": [
+          { "statement": "HIV ist ein Retrovirus mit RNA als Erbgut.", "isTrue": true, "explain": "Die RNA wird per Reverser Transkriptase in DNA umgeschrieben." },
+          { "statement": "HIV befällt vor allem rote Blutkörperchen.", "isTrue": false, "explain": "Es befällt Zellen mit CD4-Rezeptor, vor allem T-Helferzellen." },
+          { "statement": "Von AIDS spricht man, wenn die CD4-Zellen unter 200 pro Mikroliter fallen.", "isTrue": true, "explain": "Dann treten opportunistische Infektionen und Tumoren auf." },
+          { "statement": "HIV kann durch Mückenstiche übertragen werden.", "isTrue": false, "explain": "Insektenstiche übertragen kein HIV." },
+          { "statement": "Muttermilch kann HIV übertragen.", "isTrue": true, "explain": "Darum senkt Verzicht aufs Stillen das Risiko für das Kind." },
+          { "statement": "Ein Antikörpertest einen Tag nach dem Risiko ist sicher aussagekräftig.", "isTrue": false, "explain": "Antikörper können bis zu drei Monate brauchen (diagnostisches Fenster)." },
+          { "statement": "Unter erfolgreicher Therapie ist HIV sexuell nicht übertragbar.", "isTrue": true, "explain": "Nicht nachweisbar = nicht übertragbar." },
+          { "statement": "Mit ART lässt sich HIV vollständig aus dem Körper entfernen.", "isTrue": false, "explain": "Latente Reservoire bleiben; ohne Therapie kehrt das Virus zurück." },
+          { "statement": "Die akute HIV-Infektion ähnelt oft einer Grippe.", "isTrue": true, "explain": "Fieber, Nachtschweiss, Müdigkeit, Ausschlag – oft übersehen." },
+          { "statement": "Eine PEP kann man noch eine Woche nach dem Risiko sinnvoll beginnen.", "isTrue": false, "explain": "Nach 48–72 Stunden gilt sie nicht mehr als sinnvoll." }
+        ],
+        "quiz": [
+          { "question": "Welches Enzym schreibt die RNA von HIV in DNA um?", "options": ["Amylase", "Reverse Transkriptase", "Pepsin", "Insulin"], "answer": 1, "explain": "Das ist das Kennzeichen eines Retrovirus." },
+          { "question": "Warum ist der Verlust der T-Helferzellen so gefährlich?", "options": ["Sie transportieren Sauerstoff", "Sie koordinieren andere Abwehrreaktionen", "Sie bilden Insulin", "Sie verdauen Nahrung"], "answer": 1, "explain": "Ohne Helferzellen bricht die koordinierte Immunabwehr zusammen." },
+          { "question": "Welche Körperflüssigkeit überträgt KEIN HIV?", "options": ["Blut", "Sperma", "Speichel", "Muttermilch"], "answer": 2, "explain": "Speichel enthält zu wenig Virus." },
+          { "question": "Was ist PrEP?", "options": ["Eine Impfung", "Medikamente für Gesunde vor einem möglichen Risiko", "Ein Antikörpertest", "Eine Therapie für AIDS-Kranke"], "answer": 1, "explain": "Prä-Expositions-Prophylaxe." },
+          { "question": "Was ist typisch für das AIDS-Stadium?", "options": ["Opportunistische Infektionen und Kaposi-Sarkom", "Starker Durst", "Raucherbein", "Hoher Blutzucker"], "answer": 0, "explain": "Das geschwächte Immunsystem lässt solche Erkrankungen zu." },
+          { "question": "Wie hoch ist das Übertragungsrisiko von Mutter auf Kind mit Behandlung, Kaiserschnitt und ohne Stillen?", "options": ["Unter 1 %", "15–25 %", "50 %", "100 %"], "answer": 0, "explain": "Ohne Massnahmen sind es in Europa 15–25 %." },
+          { "question": "Wie lange muss die ART eingenommen werden?", "options": ["2 Wochen", "1 Jahr", "Lebenslang", "Nur bei Fieber"], "answer": 2, "explain": "Die Therapie ist lebenslang, weil Reservoire bestehen bleiben." }
+        ],
+        "cloze": [
+          { "sentence": "HIV befällt vor allem Zellen mit dem ___-Rezeptor.", "answer": "CD4", "hint": "Buchstaben und Zahl" },
+          { "sentence": "AIDS liegt vor, wenn die CD4-Zellen unter ___ pro Mikroliter fallen.", "answer": "200", "hint": "dreistellige Zahl" },
+          { "sentence": "Ein Virus mit RNA, das in DNA umgeschrieben wird, heisst ___.", "answer": "Retrovirus", "hint": "retro = rückwärts" },
+          { "sentence": "Medikamente nach einem Risikokontakt heissen ___.", "answer": "PEP", "hint": "Post-…" },
+          { "sentence": "Die Zeit, in der noch keine Antikörper nachweisbar sind, heisst diagnostisches ___.", "answer": "Fenster", "hint": "auch ein Teil eines Hauses" },
+          { "sentence": "Unter Therapie gilt: nicht nachweisbar = nicht ___.", "answer": "übertragbar", "hint": "Schutz durch Therapie" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne den Verlauf einer unbehandelten HIV-Infektion.", "items": ["Ansteckung", "Akute Infektion nach 3–6 Wochen", "Latenzphase über Jahre", "AIDS mit CD4 unter 200/µl"] },
+          { "prompt": "Ordne die Schritte, mit denen HIV eine Zelle nutzt.", "items": ["Bindung an CD4 und Korezeptor", "Fusion mit der Wirtszelle", "RNA wird in DNA umgeschrieben", "Virus-DNA wird ins Erbgut eingebaut"] }
+        ],
+        "exam": [
+          { "question": "Warum führt HIV zu Infektionen durch sonst harmlose Erreger?", "options": ["Weil HIV diese Erreger mitbringt", "Weil der Verlust der T-Helferzellen die Immunabwehr zusammenbrechen lässt", "Weil HIV die Haut zerstört", "Weil HIV den Blutzucker erhöht"], "answer": 1, "explain": "Opportunistische Infektionen nutzen das geschwächte Immunsystem." },
+          { "question": "Warum ist HIV bis heute nicht heilbar?", "options": ["Weil es keine Medikamente gibt", "Weil latente Reservoire, z. B. in follikulären T-Helferzellen, bestehen bleiben", "Weil das Virus nur RNA hat", "Weil Tests fehlen"], "answer": 1, "explain": "Nach Therapieende kann das Virus aus den Reservoiren zurückkehren." },
+          { "question": "Ein Pflegefachmann sticht sich an einer Nadel eines HIV-positiven Patienten. Was ist richtig?", "options": ["Nichts tun, das Risiko ist null", "Möglichst innerhalb von Stunden eine PEP beginnen", "Eine Woche warten und dann PEP nehmen", "Sofort einen Antikörpertest; ein negativer Test ist sicher"], "answer": 1, "explain": "PEP soll innerhalb von Stunden beginnen; ein früher Antikörpertest ist wegen des Fensters nicht aussagekräftig." },
+          { "question": "Welche Situation birgt ein HIV-Risiko?", "options": ["Gemeinsames Essen", "Händeschütteln", "Geteiltes Spritzbesteck beim Drogenkonsum", "Schwimmbad"], "answer": 2, "explain": "Über geteilte Nadeln wird Blut übertragen." },
+          { "question": "Was bedeutet der Grundsatz nicht nachweisbar = nicht übertragbar?", "options": ["Wer keine Symptome hat, ist gesund", "Unter erfolgreicher ART ist HIV sexuell nicht übertragbar", "Der Test hat das Virus übersehen", "HIV ist geheilt"], "answer": 1, "explain": "Ist die Viruslast unter der Nachweisgrenze, findet keine sexuelle Übertragung statt." },
+          { "question": "Warum wird die akute HIV-Infektion oft übersehen?", "options": ["Sie hat keine Symptome", "Ihre Symptome ähneln einer Grippe", "Sie tritt erst nach 10 Jahren auf", "Sie betrifft nur die Haut"], "answer": 1, "explain": "Fieber, Nachtschweiss, Müdigkeit und Ausschlag sind unspezifisch." },
+          { "question": "Welche Massnahme gehört NICHT zur HIV-Vorsorge laut Quelle?", "options": ["Kondome", "PrEP", "Sterile Spritzen", "Antibiotika gegen Viren"], "answer": 3, "explain": "Genannt werden Kondome, PrEP, PEP, Tests und sterile Spritzen." },
+          { "question": "Was verbindet HIV und Diabetes als Lernziel-Themen?", "options": ["Beide sind Virusinfektionen", "Beide zeigen, wie eine Störung in einem System über Jahre andere Systeme schädigt; Vorsorge und Tests helfen", "Beide werden durch Rauchen verursacht", "Beide sind sofort heilbar"], "answer": 1, "explain": "Typ-2-Diabetes und die HIV-Latenzphase verlaufen lange unbemerkt – darum sind Tests wichtig." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

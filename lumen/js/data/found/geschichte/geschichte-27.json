@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Kalter Krieg: Phasen von Konfrontation und Entspannung","emoji":"🧊","summary":"Die grossen Phasen des Ost-West-Konflikts 1945–1991: Blockbildung, Krisen, Entspannung, neue Konfrontation und Ende.","sources":[{"kind":"url","name":"Kalter Krieg – Wikipedia","url":"https://de.wikipedia.org/wiki/Kalter_Krieg"}]},
+"groups":[{"title":"Phasen des Kalten Krieges","blocks":[{
+"title":"Kriege und Entspannung: die Phasen des Ost-West-Konflikts","emoji":"🧊","lernziele":["geschichte-27"],
+"sources":[{"source":1,"location":"Anti-Hitler-Koalition und Blockbildung; Koreakrieg, Berliner Mauer, Kongo- und Kubakrise; Entspannungsbemühungen und Machtbehauptung; Letzte Phase des Rüstungswettlaufes; Schlussphase des Kalten Krieges"}],
+"overview":[
+"Nach 1945 zerbricht das Bündnis gegen Hitler. USA und Sowjetunion werden Gegner. Es entstehen zwei **Blöcke**: West und Ost.",
+"Die erste Phase ist harte Konfrontation. 1947 verkündet Truman die **Eindämmung** des Kommunismus. 1948 blockiert die Sowjetunion West-Berlin. 1949 entstehen NATO, Bundesrepublik und DDR. Im Koreakrieg ab 1950 kämpfen die Blöcke indirekt, als **Stellvertreterkrieg**.",
+"Ab Mitte der 1950er Jahre haben beide Seiten Wasserstoffbomben. Das schafft ein **Gleichgewicht des Schreckens**. Krisen folgen: Ungarn 1956, Mauerbau 1961. Die **Kubakrise** 1962 ist der Höhepunkt: Ein Atomkrieg scheint möglich.",
+"Nach Kuba beginnt ab 1963 eine **Entspannung**: Atomteststopp, heisser Draht, SALT, Ostpolitik, KSZE-Schlussakte von Helsinki 1975. Gleichzeitig gehen Stellvertreterkriege weiter, etwa in Vietnam.",
+"1979 endet die Entspannung: Die Sowjetunion marschiert in **Afghanistan** ein, die NATO fasst den Doppelbeschluss. Ab 1985 reformiert **Gorbatschow**. Es folgen INF-Vertrag 1987, Mauerfall 1989, Charta von Paris 1990 und das Ende der Sowjetunion 1991."
+],
+"intro":{"hook":"Stell dir zwei Boxer vor, die sich 45 Jahre lang gegenüberstehen. Sie schlagen nie direkt zu. Mal drohen sie, mal reichen sie sich die Hand.","why":"An der Matura musst du die Phasen unterscheiden können: Wann war es heiss, wann kühl? Und warum kippte die Lage?","goals":["Du kannst die Phasen von Konfrontation und Entspannung mit Jahreszahlen ordnen.","Du kannst typische Ereignisse einer Phase zuordnen.","Du kannst erklären, warum Entspannung begann und wieder endete."]},
+"keyPoints":[
+"1945–1953: Blockbildung – Truman-Doktrin 1947, Berlin-Blockade 1948, NATO 1949, Koreakrieg ab 1950.",
+"1950er: Gleichgewicht des Schreckens, Warschauer Pakt 1955, Ungarn-Aufstand 1956 niedergeschlagen.",
+"1961–1962: Mauerbau und Kubakrise – der gefährlichste Höhepunkt.",
+"1963–1979: Entspannung – Atomteststopp und heisser Draht 1963, SALT, Ostpolitik, KSZE Helsinki 1975.",
+"1979–1985: neue Konfrontation – Afghanistan, NATO-Doppelbeschluss, Olympia-Boykott 1980.",
+"1985–1991: Ende – Gorbatschow, INF-Vertrag 1987, Charta von Paris 1990, Auflösung der Sowjetunion 1991."
+],
+"examples":[
+{"concept":"Stellvertreterkrieg","example":"Koreakrieg ab 1950: Die USA kämpfen gegen das von China unterstützte Nordkorea. Er endet mit einem Waffenstillstand am 38. Breitengrad."},
+{"concept":"Eindämmung (Containment)","example":"Truman-Doktrin vom 12. März 1947: Die USA wollen die Ausbreitung des Kommunismus stoppen."},
+{"concept":"Entspannung","example":"1963: Atomteststoppabkommen und heisser Draht zwischen Washington und Moskau gegen Missverständnisse."},
+{"concept":"Ende der Entspannung","example":"1979: Sowjetischer Einmarsch in Afghanistan und NATO-Doppelbeschluss. 1980 boykottieren die USA die Olympischen Spiele in Moskau."}
+],
+"story":{"title":"Zeitreise durch den Kalten Krieg","setting":"Du bist Korrespondentin oder Korrespondent und reist durch fünf Jahrzehnte. Jede Station stellt dich vor eine Einschätzung.","ending":"Du hast gesehen: Der Kalte Krieg war kein Dauerzustand. Er schwankte zwischen Konfrontation und Entspannung, bis er 1991 endete.",
+"scenes":[
+{"heading":"Berlin, 1948","narration":["Die Westmächte führen eine neue Währung ein. Die Sowjetunion sperrt die Zufahrten nach West-Berlin. Flugzeuge bringen nun alles in die Stadt: die Luftbrücke."],"challenge":{"prompt":"Zu welcher Phase gehört diese Szene?","options":["Entspannung der 1970er","Frühe Konfrontation und Blockbildung","Schlussphase unter Gorbatschow"],"answer":1,"explain":"Die Berlin-Blockade 1948 gehört zur frühen Blockbildung, kurz vor der Gründung von NATO und zwei deutschen Staaten 1949."}},
+{"heading":"Korea, 1951","narration":["Amerikanische Soldaten kämpfen gegen Nordkorea. China unterstützt den Norden. Moskau und Washington schiessen nicht direkt aufeinander."],"challenge":{"prompt":"Wie nennt man diese Art von Krieg?","options":["Bürgerkrieg ohne fremde Hilfe","Direkter Atomkrieg","Stellvertreterkrieg"],"answer":2,"explain":"Die Grossmächte kämpfen über Dritte. Das ist ein Stellvertreterkrieg."}},
+{"heading":"Washington, Oktober 1962","narration":["Auf Kuba stehen sowjetische Raketen. Die Welt hält den Atem an. Ein direkter Atomkrieg scheint möglich."],"challenge":{"prompt":"Was folgte unmittelbar auf diese Krise?","options":["Krisendialog und Rüstungskontrolle, etwa der heisse Draht 1963","Der sofortige Zerfall der Sowjetunion","Die Gründung der NATO"],"answer":0,"explain":"Nach der Kubakrise begann die Entspannung: 1963 Atomteststopp und heisser Draht."}},
+{"heading":"Helsinki, 1975","narration":["Staaten aus Ost und West unterzeichnen eine Schlussakte. Sie enthält auch Zusagen zu Menschenrechten. Bürgerrechtler im Osten berufen sich später darauf."],"challenge":{"prompt":"Welche Phase zeigt diese Szene?","options":["Gleichgewicht des Schreckens der 1950er","Entspannungsphase","Neue Konfrontation nach 1979"],"answer":1,"explain":"Die KSZE-Schlussakte von Helsinki 1975 ist ein Höhepunkt der Entspannung."}},
+{"heading":"Moskau, 1980","narration":["Die Olympischen Spiele finden statt. Doch die USA fehlen. Sie boykottieren die Spiele."],"challenge":{"prompt":"Welches Ereignis erklärt diese Verschärfung?","options":["Der INF-Vertrag","Die Charta von Paris","Der sowjetische Einmarsch in Afghanistan 1979"],"answer":2,"explain":"Afghanistan und der NATO-Doppelbeschluss 1979 beendeten die Entspannung."}}
+]},
+"terms":[
+{"term":"Eindämmung (Containment)","definition":"US-Leitlinie seit der Truman-Doktrin 1947: die Ausbreitung des Kommunismus stoppen."},
+{"term":"Rollback","definition":"US-Strategie, den Kommunismus aktiv zurückzudrängen."},
+{"term":"Stellvertreterkrieg","definition":"Krieg, in dem die Supermächte nicht direkt, sondern über Dritte gegeneinander kämpfen."},
+{"term":"Gleichgewicht des Schreckens","definition":"Gegenseitige Abschreckung, weil beide Seiten Atom- und Wasserstoffbomben besitzen."},
+{"term":"Friedliche Koexistenz","definition":"Sowjetischer Begriff für das Nebeneinander der Blöcke ohne Krieg, betont von Chruschtschow."},
+{"term":"Wandel durch Annäherung","definition":"Westliches Entspannungskonzept, verbunden mit Egon Bahr."},
+{"term":"Breschnew-Doktrin","definition":"Rechtfertigung für Eingriffe der Sowjetunion im Ostblock, etwa in der ČSSR 1968."}
+],
+"facts":[
+{"statement":"Die Truman-Doktrin wurde 1947 verkündet.","isTrue":true,"explain":"Am 12. März 1947 erklärten die USA die Eindämmung zur Leitlinie."},
+{"statement":"Die Kubakrise 1962 gilt als Höhepunkt der Konfrontation.","isTrue":true,"explain":"Ein direkter Atomkrieg schien möglich."},
+{"statement":"Das Atomteststoppabkommen von 1963 verbot alle Atomtests, auch unterirdische.","isTrue":false,"explain":"Es verbot Tests in der Luft, im Weltraum und unter Wasser."},
+{"statement":"1979 endete die Entspannung der 1970er Jahre.","isTrue":true,"explain":"Afghanistan-Einmarsch und NATO-Doppelbeschluss verschärften den Konflikt."},
+{"statement":"Der Koreakrieg endete mit einem Friedensvertrag und der Wiedervereinigung Koreas.","isTrue":false,"explain":"Er endete mit einem Waffenstillstand am 38. Breitengrad."},
+{"statement":"Der Warschauer Pakt wurde 1949, gleichzeitig mit der NATO, gegründet.","isTrue":false,"explain":"Die NATO entstand 1949, der Warschauer Pakt erst 1955."},
+{"statement":"Der INF-Vertrag wurde 1987 abgeschlossen.","isTrue":true,"explain":"Er gehört zur letzten Phase des Rüstungswettlaufs unter Gorbatschow und Reagan."},
+{"statement":"Der Westen griff 1956 militärisch in Ungarn ein.","isTrue":false,"explain":"Der Westen griff nicht ein, auch wegen der gleichzeitigen Suez-Krise."}
+],
+"quiz":[
+{"question":"Was löste die Berlin-Blockade 1948 aus?","options":["Der Mauerbau","Die Währungsreform der Westalliierten","Der Koreakrieg","Die Kubakrise"],"answer":1,"explain":"Nach der Währungsreform vom 20. Juni 1948 sperrte die Sowjetunion die Zugänge."},
+{"question":"Welches Ereignis gehört zur Entspannungsphase?","options":["NATO-Doppelbeschluss","Einmarsch in Afghanistan","KSZE-Schlussakte von Helsinki","Berlin-Blockade"],"answer":2,"explain":"Helsinki 1975 ist Teil der Entspannung."},
+{"question":"Wer leitete ab 1985 Reformen in der Sowjetunion ein?","options":["Chruschtschow","Breschnew","Stalin","Gorbatschow"],"answer":3,"explain":"Gorbatschow startete Perestroika und Glasnost."},
+{"question":"Welche Einrichtung von 1963 sollte Missverständnisse zwischen den Supermächten verhindern?","options":["Der heisse Draht","Der Warschauer Pakt","Die Luftbrücke","Die SEATO"],"answer":0,"explain":"Die direkte Leitung verband die Führungen in Washington und Moskau."},
+{"question":"Was bedeutete die Breschnew-Doktrin?","options":["Abrüstung aller Atomwaffen","Rechtfertigung sowjetischer Eingriffe im Ostblock","Hilfe für Westeuropa","Neutralität Österreichs"],"answer":1,"explain":"Sie rechtfertigte etwa die Besetzung der ČSSR 1968."},
+{"question":"Welches Dokument beendete 1990 formell den Kalten Krieg?","options":["INF-Vertrag","Truman-Doktrin","Charta von Paris","Stalin-Noten"],"answer":2,"explain":"Die Charta von Paris vom 21. November 1990."}
+],
+"cloze":[
+{"sentence":"1949 endete das US-Atommonopol, weil die ___ ihre erste Atombombe zündete.","answer":"Sowjetunion","hint":"Supermacht im Osten"},
+{"sentence":"Der Höhepunkt der Konfrontation war die ___ von 1962.","answer":"Kubakrise","hint":"Raketen auf einer Karibikinsel"},
+{"sentence":"Willy Brandts ___ sollte die Kontakte im geteilten Deutschland erleichtern.","answer":"Ostpolitik","hint":"Politik Richtung Osten"},
+{"sentence":"Als Antwort auf die Bundeswehr in der NATO gründete die Sowjetunion 1955 den ___.","answer":"Warschauer Pakt","hint":"Ostblock-Militärbündnis"},
+{"sentence":"Die Sowjetunion löste sich Ende ___ auf.","answer":"1991","hint":"Jahreszahl"}
+],
+"sequences":[{"prompt":"Ordne chronologisch.","items":["Berlin-Blockade","Kubakrise","KSZE-Schlussakte von Helsinki","INF-Vertrag"]}],
+"exam":[
+{"question":"Ein Historiker sagt: «Die Kubakrise war ein Wendepunkt.» Welche Begründung passt am besten?","options":["Sie führte direkt zum Ende der Sowjetunion.","Nach ihr begannen Krisendialog und Rüstungskontrolle, etwa 1963.","Sie löste die Gründung der NATO aus.","Sie beendete den Vietnamkrieg."],"answer":1,"explain":"Nach 1962 folgten Atomteststopp und heisser Draht – der Beginn der Entspannung."},
+{"question":"Warum gilt die Entspannung der 1970er nicht als Ende des Konflikts?","options":["Weil die Supermächte direkt gegeneinander Krieg führten","Weil es keine Verträge gab","Weil Stellvertreterkriege und Machtbehauptung weitergingen","Weil die NATO aufgelöst wurde"],"answer":2,"explain":"Parallel zur Entspannung gab es Vietnam, Bürgerkriege in Afrika und Lateinamerika und 1968 die ČSSR."},
+{"question":"Was hatten der NATO-Doppelbeschluss und der Afghanistan-Einmarsch 1979 gemeinsam?","options":["Beide verschärften den Konflikt und beendeten die Entspannung.","Beide waren Abrüstungsverträge.","Beide gingen von der Sowjetunion aus.","Beide gehören zur Phase der Blockbildung."],"answer":0,"explain":"Beide stehen für die neue Konfrontation ab 1979."},
+{"question":"Welcher Faktor machte das Ende des Kalten Krieges in Osteuropa möglich?","options":["Die Truman-Doktrin","Der Koreakrieg","Die Berlin-Blockade","Gorbatschows Verzicht auf die Breschnew-Doktrin"],"answer":3,"explain":"Ohne sowjetisches Eingreifen konnten die Staaten Mittel- und Osteuropas selbst bestimmen."},
+{"question":"Wie wirkte die KSZE-Schlussakte von 1975 langfristig im Ostblock?","options":["Sie stärkte die Bürgerrechtsbewegungen.","Sie führte zum Mauerbau.","Sie beendete sofort den Warschauer Pakt.","Sie hatte keinerlei Wirkung."],"answer":0,"explain":"Die Menschenrechtsvereinbarungen gaben Bürgerrechtlern eine Berufungsgrundlage."},
+{"question":"Warum griff kein Supermacht-Lager das andere in den 1950er Jahren direkt an?","options":["Weil beide keine Atomwaffen hatten","Wegen des Gleichgewichts des Schreckens","Weil die UNO es verboten hatte","Weil Deutschland wiedervereinigt war"],"answer":1,"explain":"Beide besassen Wasserstoffbomben; ein Angriff hätte die eigene Vernichtung riskiert."}
+]
+}]}]}

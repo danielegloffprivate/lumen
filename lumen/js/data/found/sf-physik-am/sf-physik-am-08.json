@@ -1,0 +1,2093 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Schiefer Wurf und Kreisbewegung in Komponenten",
+  "emoji": "🎯",
+  "summary": "Gekrümmte Bahnen mit Komponentenzerlegung beschreiben: Wurfparabel (schiefer und waagerechter Wurf) und gleichförmige Kreisbewegung mit $\\omega$, $v$, Zentripetalbeschleunigung und -kraft.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wurfparabel – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Wurfparabel"
+   },
+   {
+    "kind": "url",
+    "name": "Gleichförmige Kreisbewegung – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Kreisbewegung"
+   },
+   {
+    "kind": "url",
+    "name": "Gleichförmige Kreisbewegung – Lernhelfer (Schülerlexikon Physik Abitur)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/physik-abitur/artikel/gleichfoermige-kreisbewegung"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Gekrümmte Bewegungen in Komponenten",
+   "blocks": [
+    {
+     "title": "Schiefer Wurf: in x- und y-Richtung zerlegen",
+     "emoji": "🏀",
+     "lernziele": [
+      "sf-physik-am-08"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wurfparabel ohne Luftwiderstand: Mathematische Beschreibung, Reichweite, Scheitelpunkt, Beispiel, senkrechter und waagerechter Wurf"
+      }
+     ],
+     "overview": [
+      "Ein geworfener Körper fliegt auf einer **Wurfparabel**, wenn man den Luftwiderstand vernachlässigt. Die Parabel ist immer nach unten geöffnet.",
+      "Der Trick: Man zerlegt die Startgeschwindigkeit $v_0$ unter dem Winkel $\\beta$ in **zwei Komponenten**. Horizontal: $v_{0x} = v_0\\cos\\beta$. Vertikal: $v_{0y} = v_0\\sin\\beta$.",
+      "Beide Richtungen behandelt man **unabhängig**. In x-Richtung bleibt die Geschwindigkeit konstant. In y-Richtung wirkt die Fallbeschleunigung $g$ nach unten.",
+      "Daraus folgen Steigzeit, Scheitelhöhe und Wurfweite. Ohne Anfangshöhe ist die Weite bei $45^\\circ$ am grössten."
+     ],
+     "intro": {
+      "hook": "Ohne Schwerkraft würde ein Ball einfach geradeaus weiterfliegen. Die Schwerkraft zieht ihn aber immer weiter unter diese Gerade: nach 1 s knapp 5 m, nach 2 s schon etwa 20 m.",
+      "why": "Mit der Komponentenzerlegung wird aus einer krummen Bahn zwei einfache Bewegungen. So rechnest du jede Wurfaufgabe mit denselben vier Gleichungen.",
+      "goals": [
+       "Du kannst $v_0$ in $v_{0x}$ und $v_{0y}$ zerlegen.",
+       "Du kannst $x(t)$, $y(t)$, $v_x(t)$ und $v_y(t)$ aufstellen.",
+       "Du kannst Steigzeit, Scheitelhöhe und Wurfweite berechnen.",
+       "Du kannst den waagerechten Wurf als Spezialfall lösen."
+      ]
+     },
+     "keyPoints": [
+      "Ohne Luftwiderstand ist die Bahn eine nach unten geöffnete **Wurfparabel**.",
+      "Komponenten der Startgeschwindigkeit: $v_{0x} = v_0\\cos\\beta$, $v_{0y} = v_0\\sin\\beta$.",
+      "x-Richtung: gleichförmig, $x(t) = v_0 t\\cos\\beta$, $v_x$ bleibt konstant.",
+      "y-Richtung: beschleunigt, $y(t) = v_0 t\\sin\\beta - \\frac{g}{2}t^2$, $v_y(t) = v_0\\sin\\beta - g t$.",
+      "Bahngleichung: $y(x) = x\\tan\\beta - \\frac{g}{2v_0^2\\cos^2\\beta}x^2$.",
+      "Scheitelhöhe $y_S = \\frac{v_0^2\\sin^2\\beta}{2g}$, Wurfweite $R = \\frac{v_0^2}{g}\\sin(2\\beta)$, maximal bei $45^\\circ$ (Abwurf auf Bodenhöhe).",
+      "Waagerechter Wurf: $x = v_0 t$, $y = -\\frac{g}{2}t^2$, $v_y = -g t$."
+     ],
+     "examples": [
+      {
+       "concept": "Abweichung von der Geraden",
+       "example": "Mit $g \\approx 10\\,\\mathrm{m/s^2}$ liegt der Körper nach 1 s etwa 5 m, nach 2 s 20 m, nach 3 s 45 m und nach 4 s 80 m unter der Abwurfgeraden. Doppelte Zeit, vierfache Abweichung."
+      },
+      {
+       "concept": "Komponentenzerlegung",
+       "example": "$v_0 = 20\\,\\mathrm{m/s}$ unter $30^\\circ$: $v_{0x} = 20\\cos 30^\\circ \\approx 17{,}32\\,\\mathrm{m/s}$ und $v_{0y} = 20\\sin 30^\\circ = 10\\,\\mathrm{m/s}$."
+      },
+      {
+       "concept": "Scheitelpunkt in der Mitte",
+       "example": "Der Scheitelpunkt liegt bei der halben Wurfweite. Bei $R \\approx 35{,}3\\,\\mathrm{m}$ erreicht der Ball seine grösste Höhe nach etwa 17,7 m."
+      },
+      {
+       "concept": "Senkrechter Wurf",
+       "example": "Bei $\\beta = 90^\\circ$ gibt es keine x-Komponente. Steigzeit $t_s = v_0/g$, Höhe $h_{max} = v_0^2/(2g)$. Fallzeit gleich Steigzeit."
+      },
+      {
+       "concept": "Waagerechter Wurf",
+       "example": "Bei $\\beta = 0^\\circ$ ist $v_{0y} = 0$. Der Körper fällt wie im freien Fall und fliegt dabei mit $v_0$ zur Seite."
+      }
+     ],
+     "story": {
+      "title": "Der perfekte Wurf",
+      "setting": "Du bist Datenanalyst im Leichtathletik-Team. Der Trainer will jeden Wurf mit Zahlen verstehen. Rechne mit $g = 9{,}81\\,\\mathrm{m/s^2}$ und ohne Luftwiderstand.",
+      "ending": "Am Ende des Trainings zeigst du dem Trainer: Zwei einfache Bewegungen, eine Parabel. Er hängt deine vier Gleichungen an die Kabinentür.",
+      "scenes": [
+       {
+        "heading": "Die krumme Bahn",
+        "narration": [
+         "Der Trainer fragt: Warum fliegt der Ball im Bogen?",
+         "Du erklärst: Ohne Schwerkraft flöge er geradeaus. Die Schwerkraft zieht ihn immer weiter unter diese Gerade. Ohne Luftwiderstand entsteht eine nach unten geöffnete Parabel."
+        ],
+        "challenge": {
+         "prompt": "Wie nennt man die Bahn eines Wurfs ohne Luftwiderstand?",
+         "options": [
+          "Kreisbahn",
+          "Wurfparabel",
+          "Ellipse mit Mittelpunkt im Abwurfpunkt"
+         ],
+         "answer": 1,
+         "explain": "Ohne Luftwiderstand ist die Bahn eine Wurfparabel, nach unten geöffnet.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zerlegen",
+        "narration": [
+         "Beispiel: $v_0 = 10\\,\\mathrm{m/s}$ unter $60^\\circ$. Horizontal: $v_{0x} = 10\\cos 60^\\circ = 5\\,\\mathrm{m/s}$.",
+         "Jetzt wirft die Athletin mit $v_0 = 20\\,\\mathrm{m/s}$ unter $\\beta = 30^\\circ$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist $v_{0y}$ in m/s?",
+         "options": [],
+         "answer": -1,
+         "explain": "$v_{0y} = v_0\\sin\\beta = 20\\cdot 0{,}5 = 10\\,\\mathrm{m/s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "20*sin(30*pi/180)"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Unabhängige Richtungen",
+        "narration": [
+         "Du zeigst dem Trainer: In x-Richtung wirkt keine Beschleunigung. $v_x$ bleibt die ganze Zeit gleich.",
+         "In y-Richtung wirkt $g$ nach unten: $v_y(t) = v_0\\sin\\beta - g t$."
+        ],
+        "challenge": {
+         "prompt": "Was passiert mit $v_x$ während des Flugs (ohne Luftwiderstand)?",
+         "options": [
+          "Sie nimmt gleichmässig ab.",
+          "Sie ist im Scheitel null.",
+          "Sie bleibt konstant."
+         ],
+         "answer": 2,
+         "explain": "Horizontal wirkt keine Kraft, also gilt $v_x = v_0\\cos\\beta$ zu jeder Zeit.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Ganz oben",
+        "narration": [
+         "Im Scheitel ist $v_y = 0$. Aus $v_0\\sin\\beta - g t = 0$ folgt die Steigzeit $t_s = \\frac{v_0\\sin\\beta}{g}$.",
+         "Beispiel: $v_{0y} = 9{,}81\\,\\mathrm{m/s}$ ergibt $t_s = 1\\,\\mathrm{s}$. Für den Wurf mit $v_{0y} = 10\\,\\mathrm{m/s}$ rechnest du die Scheitelhöhe $y_S = \\frac{v_{0y}^2}{2g}$."
+        ],
+        "challenge": {
+         "prompt": "Wie hoch steigt der Ball über die Abwurfhöhe (in m)?",
+         "options": [],
+         "answer": -1,
+         "explain": "$y_S = \\frac{10^2}{2\\cdot 9{,}81} \\approx 5{,}10\\,\\mathrm{m}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "10^2/(2*9.81)"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wie weit?",
+        "narration": [
+         "Auf ebenem Boden gilt $R = \\frac{v_0^2}{g}\\sin(2\\beta)$.",
+         "Beispiel: $v_0 = 10\\,\\mathrm{m/s}$, $\\beta = 45^\\circ$: $R = \\frac{100}{9{,}81}\\cdot 1 \\approx 10{,}19\\,\\mathrm{m}$. Nun $v_0 = 20\\,\\mathrm{m/s}$, $\\beta = 30^\\circ$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die Wurfweite in m?",
+         "options": [],
+         "answer": -1,
+         "explain": "$R = \\frac{400}{9{,}81}\\sin 60^\\circ \\approx 35{,}31\\,\\mathrm{m}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "20^2*sin(60*pi/180)/9.81"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der beste Winkel",
+        "narration": [
+         "Der Trainer fragt nach dem idealen Winkel. $\\sin(2\\beta)$ ist maximal, wenn $2\\beta = 90^\\circ$.",
+         "Das gilt aber nur ohne Anfangshöhe. Liegt der Abwurf höher als der Aufprall, ist der beste Winkel kleiner."
+        ],
+        "challenge": {
+         "prompt": "Ein Ball wird auf Bodenhöhe abgeworfen und landet auf Bodenhöhe. Welcher Winkel gibt die grösste Weite?",
+         "options": [
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$60^\\circ$"
+         ],
+         "answer": 1,
+         "explain": "$\\sin(2\\beta)$ wird bei $2\\beta = 90^\\circ$ maximal, also $\\beta = 45^\\circ$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Vom Turm",
+        "narration": [
+         "Zum Schluss ein waagerechter Wurf: $v_{0y} = 0$. Dann gilt $y = -\\frac{g}{2}t^2$, und die Fallzeit aus Höhe $h$ ist $t = \\sqrt{2h/g}$.",
+         "Der Ball wird von $h = 20\\,\\mathrm{m}$ mit $v_0 = 5\\,\\mathrm{m/s}$ waagerecht geworfen. Fallzeit: $t = \\sqrt{40/9{,}81} \\approx 2{,}02\\,\\mathrm{s}$."
+        ],
+        "challenge": {
+         "prompt": "Wie weit (horizontal, in m) fliegt der Ball?",
+         "options": [],
+         "answer": -1,
+         "explain": "$x = v_0 t = 5\\cdot 2{,}019 \\approx 10{,}10\\,\\mathrm{m}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "5*sqrt(2*20/9.81)"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Wurfparabel",
+       "definition": "Bahn eines geworfenen Körpers ohne Luftwiderstand; immer nach unten geöffnet."
+      },
+      {
+       "term": "Abwurfwinkel $\\beta$",
+       "definition": "Winkel der Startgeschwindigkeit gegenüber der Horizontalen."
+      },
+      {
+       "term": "Komponentenzerlegung",
+       "definition": "Aufteilen von $v_0$ in $v_{0x} = v_0\\cos\\beta$ und $v_{0y} = v_0\\sin\\beta$."
+      },
+      {
+       "term": "Superposition",
+       "definition": "Die Bewegung setzt sich aus einer horizontalen und einer vertikalen Bewegung zusammen, die man getrennt berechnet."
+      },
+      {
+       "term": "Scheitelpunkt",
+       "definition": "Höchster Punkt der Bahn; dort ist $v_y = 0$. Er liegt bei der halben Wurfweite."
+      },
+      {
+       "term": "Steigzeit $t_s$",
+       "definition": "Zeit bis zum Scheitel: $t_s = v_0\\sin\\beta / g$."
+      },
+      {
+       "term": "Wurfweite $R$",
+       "definition": "Horizontale Distanz bis zur Rückkehr auf Abwurfhöhe: $R = \\frac{v_0^2}{g}\\sin(2\\beta)$."
+      },
+      {
+       "term": "Waagerechter Wurf",
+       "definition": "Spezialfall $\\beta = 0^\\circ$: $x = v_0 t$, $y = -\\frac{g}{2}t^2$."
+      },
+      {
+       "term": "Senkrechter Wurf",
+       "definition": "Spezialfall $\\beta = 90^\\circ$: $h_{max} = v_0^2/(2g)$, Fallzeit gleich Steigzeit."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ohne Luftwiderstand bleibt die horizontale Geschwindigkeit während des Flugs konstant.",
+       "isTrue": true,
+       "explain": "In x-Richtung wirkt keine Beschleunigung: $v_x = v_0\\cos\\beta$."
+      },
+      {
+       "statement": "Im Scheitelpunkt ist die Geschwindigkeit des Körpers null.",
+       "isTrue": false,
+       "explain": "Nur $v_y$ ist null. $v_x = v_0\\cos\\beta$ ist weiterhin vorhanden."
+      },
+      {
+       "statement": "Die vertikale Startkomponente ist $v_{0y} = v_0\\sin\\beta$.",
+       "isTrue": true,
+       "explain": "Gegenkathete zum Winkel $\\beta$: Sinus."
+      },
+      {
+       "statement": "Die Wurfparabel ist nach oben geöffnet.",
+       "isTrue": false,
+       "explain": "Sie ist stets nach unten geöffnet."
+      },
+      {
+       "statement": "Bei Abwurf und Landung auf gleicher Höhe ergibt $45^\\circ$ die grösste Wurfweite.",
+       "isTrue": true,
+       "explain": "$\\sin(2\\beta)$ ist bei $\\beta = 45^\\circ$ maximal."
+      },
+      {
+       "statement": "Wird von einer erhöhten Stelle geworfen, ist der optimale Winkel grösser als $45^\\circ$.",
+       "isTrue": false,
+       "explain": "Bei positiver Anfangshöhe liegt der optimale Winkel unter $45^\\circ$."
+      },
+      {
+       "statement": "Der Scheitelpunkt liegt bei der halben Wurfweite.",
+       "isTrue": true,
+       "explain": "Die Parabel ist symmetrisch um den Scheitel."
+      },
+      {
+       "statement": "Die Abweichung von der Abwurfgeraden wächst linear mit der Zeit.",
+       "isTrue": false,
+       "explain": "Sie wächst mit dem Quadrat der Zeit: $\\frac{g}{2}t^2$."
+      },
+      {
+       "statement": "Beim senkrechten Wurf nach oben ist die Fallzeit gleich der Steigzeit.",
+       "isTrue": true,
+       "explain": "Die Gesamtflugzeit ist das Doppelte der Steigzeit."
+      },
+      {
+       "statement": "Beim waagerechten Wurf ist die vertikale Startgeschwindigkeit gleich $v_0$.",
+       "isTrue": false,
+       "explain": "Bei $\\beta = 0^\\circ$ ist $v_{0y} = 0$, nur $v_{0x} = v_0$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wie lautet $x(t)$ beim schiefen Wurf?",
+       "options": [
+        "$x(t) = v_0 t\\sin\\beta$",
+        "$x(t) = v_0 t\\cos\\beta$",
+        "$x(t) = v_0 t\\cos\\beta - \\frac{g}{2}t^2$",
+        "$x(t) = \\frac{g}{2}t^2$"
+       ],
+       "answer": 1,
+       "explain": "Horizontal gleichförmig mit $v_{0x} = v_0\\cos\\beta$."
+      },
+      {
+       "question": "Wie lautet $v_y(t)$?",
+       "options": [
+        "$v_0\\cos\\beta - g t$",
+        "$v_0\\sin\\beta + g t$",
+        "$v_0\\sin\\beta - g t$",
+        "$-\\frac{g}{2}t^2$"
+       ],
+       "answer": 2,
+       "explain": "Die vertikale Komponente nimmt pro Sekunde um $g$ ab."
+      },
+      {
+       "question": "Unter welcher Bedingung beschreibt die Wurfparabel die Bahn?",
+       "options": [
+        "Luftwiderstand wird vernachlässigt",
+        "Der Winkel ist genau $45^\\circ$",
+        "Die Masse ist klein",
+        "Die Geschwindigkeit ist konstant"
+       ],
+       "answer": 0,
+       "explain": "Die Parabel gilt, wenn man den Luftwiderstand vernachlässigt."
+      },
+      {
+       "question": "Wie hoch steigt ein senkrecht mit $v_0$ geworfener Körper?",
+       "options": [
+        "$v_0/g$",
+        "$v_0^2/g$",
+        "$2v_0^2/g$",
+        "$v_0^2/(2g)$"
+       ],
+       "answer": 3,
+       "explain": "$h_{max} = v_0^2/(2g)$."
+      },
+      {
+       "question": "Was gilt im Scheitelpunkt?",
+       "options": [
+        "$v_x = 0$",
+        "$v_y = 0$",
+        "$x = 0$",
+        "$g = 0$"
+       ],
+       "answer": 1,
+       "explain": "Die vertikale Komponente wechselt dort das Vorzeichen."
+      },
+      {
+       "question": "Ein Ball fliegt mit $g \\approx 10\\,\\mathrm{m/s^2}$. Wie weit liegt er nach 3 s unter der Abwurfgeraden?",
+       "options": [
+        "15 m",
+        "30 m",
+        "45 m",
+        "90 m"
+       ],
+       "answer": 2,
+       "explain": "$\\frac{10}{2}\\cdot 3^2 = 45\\,\\mathrm{m}$."
+      },
+      {
+       "question": "Welche Gleichung beschreibt den waagerechten Wurf in y-Richtung?",
+       "options": [
+        "$y = v_0 t$",
+        "$y = -\\frac{g}{2}t^2$",
+        "$y = -g t$",
+        "$y = v_0 t - g t^2$"
+       ],
+       "answer": 1,
+       "explain": "Mit $v_{0y} = 0$ bleibt nur der Fallanteil."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die horizontale Startkomponente ist $v_{0x} = v_0$ ___ $\\beta$.",
+       "answer": "cos",
+       "hint": "Ankathete zum Winkel"
+      },
+      {
+       "sentence": "Im Scheitelpunkt ist die ___ Geschwindigkeitskomponente null.",
+       "answer": "vertikale",
+       "hint": "y-Richtung"
+      },
+      {
+       "sentence": "Ohne Luftwiderstand ist die Bahn eine nach unten geöffnete ___.",
+       "answer": "Wurfparabel",
+       "hint": "Kurvenform"
+      },
+      {
+       "sentence": "Ohne Anfangshöhe ist die Wurfweite bei ___ Grad maximal.",
+       "answer": "45",
+       "hint": "$\\sin(2\\beta)$ maximal"
+      },
+      {
+       "sentence": "In x-Richtung ist die Bewegung ___, weil keine Beschleunigung wirkt.",
+       "answer": "gleichförmig",
+       "hint": "konstante Geschwindigkeit"
+      },
+      {
+       "sentence": "Die Steigzeit ist $t_s = v_0\\sin\\beta$ geteilt durch ___.",
+       "answer": "g",
+       "hint": "Fallbeschleunigung"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Vorgehen bei einer Wurfaufgabe",
+       "items": [
+        "$v_0$ in $v_{0x}$ und $v_{0y}$ zerlegen",
+        "Gleichungen für x- und y-Richtung aufstellen",
+        "Bedingung einsetzen (z. B. $v_y = 0$ oder $y = 0$) und $t$ berechnen",
+        "$t$ in die andere Gleichung einsetzen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$v_0 = 25\\,\\mathrm{m/s}$, $\\beta = 53^\\circ$ ($\\sin 53^\\circ \\approx 0{,}8$, $\\cos 53^\\circ \\approx 0{,}6$). Wie gross ist $v_{0x}$?",
+       "options": [
+        "20 m/s",
+        "15 m/s",
+        "25 m/s",
+        "12 m/s"
+       ],
+       "answer": 1,
+       "explain": "$v_{0x} = 25\\cdot 0{,}6 = 15\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Ein Ball wird mit $v_{0y} = 19{,}62\\,\\mathrm{m/s}$ geworfen ($g = 9{,}81\\,\\mathrm{m/s^2}$). Wann erreicht er den Scheitel?",
+       "options": [
+        "1 s",
+        "4 s",
+        "2 s",
+        "19,62 s"
+       ],
+       "answer": 2,
+       "explain": "$t_s = 19{,}62/9{,}81 = 2\\,\\mathrm{s}$."
+      },
+      {
+       "question": "Wie verändert sich die Wurfweite (ebener Boden), wenn $v_0$ verdoppelt wird?",
+       "options": [
+        "Sie verdoppelt sich.",
+        "Sie bleibt gleich.",
+        "Sie halbiert sich.",
+        "Sie vervierfacht sich."
+       ],
+       "answer": 3,
+       "explain": "$R \\propto v_0^2$."
+      },
+      {
+       "question": "Welche zwei Abwurfwinkel ergeben auf ebenem Boden dieselbe Weite?",
+       "options": [
+        "$30^\\circ$ und $60^\\circ$",
+        "$30^\\circ$ und $45^\\circ$",
+        "$20^\\circ$ und $40^\\circ$",
+        "$45^\\circ$ und $90^\\circ$"
+       ],
+       "answer": 0,
+       "explain": "$\\sin 60^\\circ = \\sin 120^\\circ$, also gleiche Weite für $\\beta$ und $90^\\circ - \\beta$."
+      },
+      {
+       "question": "Welche Bahngleichung gilt?",
+       "options": [
+        "$y = x\\tan\\beta - \\frac{g}{2v_0^2\\cos^2\\beta}x^2$",
+        "$y = x\\cos\\beta - \\frac{g}{2}x^2$",
+        "$y = x\\tan\\beta + \\frac{g}{2v_0^2}x^2$",
+        "$y = v_0 x - g x^2$"
+       ],
+       "answer": 0,
+       "explain": "$t = x/(v_0\\cos\\beta)$ in $y(t)$ einsetzen."
+      },
+      {
+       "question": "Waagerechter Wurf aus $h = 4{,}905\\,\\mathrm{m}$ ($g = 9{,}81\\,\\mathrm{m/s^2}$), $v_0 = 8\\,\\mathrm{m/s}$. Wie weit fliegt der Körper?",
+       "options": [
+        "4 m",
+        "8 m",
+        "16 m",
+        "39,24 m"
+       ],
+       "answer": 1,
+       "explain": "$t = \\sqrt{2\\cdot 4{,}905/9{,}81} = 1\\,\\mathrm{s}$, $x = 8\\cdot 1 = 8\\,\\mathrm{m}$."
+      },
+      {
+       "question": "$v_0 = 20\\,\\mathrm{m/s}$, $\\beta = 30^\\circ$, $g = 9{,}81\\,\\mathrm{m/s^2}$. Wie gross ist $v_y$ nach 2 s?",
+       "options": [
+        "$+9{,}62\\,\\mathrm{m/s}$",
+        "$-19{,}62\\,\\mathrm{m/s}$",
+        "$-9{,}62\\,\\mathrm{m/s}$",
+        "$0\\,\\mathrm{m/s}$"
+       ],
+       "answer": 2,
+       "explain": "$v_y = 10 - 9{,}81\\cdot 2 = -9{,}62\\,\\mathrm{m/s}$: der Ball fällt schon."
+      },
+      {
+       "question": "Wieso ist die Bahn eine Parabel?",
+       "options": [
+        "$x$ wächst linear mit $t$, $y$ enthält $t^2$.",
+        "$x$ und $y$ wachsen beide quadratisch.",
+        "Die Geschwindigkeit ist konstant.",
+        "Die Schwerkraft wirkt horizontal."
+       ],
+       "answer": 0,
+       "explain": "Setzt man $t = x/v_{0x}$ ein, wird $y$ quadratisch in $x$."
+      },
+      {
+       "question": "Ein Ball wird senkrecht mit $9{,}81\\,\\mathrm{m/s}$ hochgeworfen. Wie lange ist er in der Luft (zurück auf Abwurfhöhe)?",
+       "options": [
+        "1 s",
+        "2 s",
+        "0,5 s",
+        "4,9 s"
+       ],
+       "answer": 1,
+       "explain": "Steigzeit 1 s, Fallzeit gleich lang: total 2 s."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Komponenten der Startgeschwindigkeit",
+        "latex": "v_{0x} = v_0\\cos\\beta,\\quad v_{0y} = v_0\\sin\\beta",
+        "explain": "Immer der erste Schritt beim schiefen Wurf."
+       },
+       {
+        "name": "Ort",
+        "latex": "x(t) = v_0 t\\cos\\beta,\\quad y(t) = v_0 t\\sin\\beta - \\frac{g}{2}t^2",
+        "explain": "Position zu jeder Zeit $t$ ab dem Abwurfpunkt."
+       },
+       {
+        "name": "Geschwindigkeit",
+        "latex": "v_x = v_0\\cos\\beta,\\quad v_y(t) = v_0\\sin\\beta - g t",
+        "explain": "Für Steigzeit ($v_y = 0$) und Geschwindigkeit zu einer Zeit."
+       },
+       {
+        "name": "Bahngleichung",
+        "latex": "y(x) = x\\tan\\beta - \\frac{g}{2v_0^2\\cos^2\\beta}x^2",
+        "explain": "Höhe in Abhängigkeit der horizontalen Distanz."
+       },
+       {
+        "name": "Scheitelhöhe",
+        "latex": "y_S = \\frac{v_0^2\\sin^2\\beta}{2g}",
+        "explain": "Grösste Höhe über der Abwurfhöhe."
+       },
+       {
+        "name": "Wurfweite",
+        "latex": "R = \\frac{v_0^2}{g}\\sin(2\\beta)",
+        "explain": "Wenn Abwurf und Landung auf gleicher Höhe liegen."
+       },
+       {
+        "name": "Waagerechter Wurf",
+        "latex": "x = v_0 t,\\quad y = -\\frac{g}{2}t^2",
+        "explain": "Abwurf horizontal, z. B. von einem Turm."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Startgeschwindigkeit zerlegen",
+        "problem": "Ein Ball startet mit $v_0 = 20\\,\\mathrm{m/s}$ unter $\\beta = 30^\\circ$. Berechne $v_{0x}$ und $v_{0y}$.",
+        "result": "$v_{0x} \\approx 17{,}32\\,\\mathrm{m/s}$, $v_{0y} = 10\\,\\mathrm{m/s}$",
+        "steps": [
+         {
+          "explain": "Horizontale Komponente mit Kosinus berechnen.",
+          "work": "v_{0x} = 20\\cdot\\cos 30^\\circ \\approx 17{,}32\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Horizontale Komponente mit Kosinus berechnen.",
+           "kind": "number",
+           "exprs": [
+            "20*cos(30*pi/180)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Vertikale Komponente mit Sinus berechnen.",
+          "work": "v_{0y} = 20\\cdot\\sin 30^\\circ = 10\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Vertikale Komponente mit Sinus berechnen.",
+           "kind": "number",
+           "exprs": [
+            "10"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit Pythagoras: Die Komponenten ergeben wieder $v_0$.",
+          "work": "\\sqrt{17{,}32^2 + 10^2} \\approx 20\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Waagerechter Wurf vom Turm",
+        "problem": "Ein Stein wird aus $h = 20\\,\\mathrm{m}$ Höhe waagerecht mit $v_0 = 5\\,\\mathrm{m/s}$ geworfen ($g = 9{,}81\\,\\mathrm{m/s^2}$). Wie lange fällt er, und wie weit fliegt er?",
+        "result": "$t \\approx 2{,}02\\,\\mathrm{s}$, $x \\approx 10{,}10\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "In y-Richtung fällt der Stein wie im freien Fall: $\\frac{g}{2}t^2 = h$.",
+          "work": "4{,}905\\,t^2 = 20",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach $t$ auflösen.",
+          "work": "t = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{40}{9{,}81}} \\approx 2{,}02\\,\\mathrm{s}",
+          "check": {
+           "prompt": "Nach $t$ auflösen.",
+           "kind": "number",
+           "exprs": [
+            "sqrt(40/9.81)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "In x-Richtung ist die Bewegung gleichförmig.",
+          "work": "x = v_0 t = 5\\cdot 2{,}019 \\approx 10{,}10\\,\\mathrm{m}",
+          "check": {
+           "prompt": "In x-Richtung ist die Bewegung gleichförmig.",
+           "kind": "number",
+           "exprs": [
+            "5*sqrt(40/9.81)"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Steigzeit, Scheitelhöhe, Wurfweite",
+        "problem": "Ein Ball wird auf Bodenhöhe mit $v_0 = 20\\,\\mathrm{m/s}$ unter $\\beta = 30^\\circ$ abgeworfen ($g = 9{,}81\\,\\mathrm{m/s^2}$). Berechne Steigzeit, Scheitelhöhe und Wurfweite.",
+        "result": "$t_s \\approx 1{,}02\\,\\mathrm{s}$, $y_S \\approx 5{,}10\\,\\mathrm{m}$, $R \\approx 35{,}31\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "Komponenten: $v_{0x} \\approx 17{,}32\\,\\mathrm{m/s}$, $v_{0y} = 10\\,\\mathrm{m/s}$.",
+          "work": "v_{0y} = 20\\sin 30^\\circ = 10\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Im Scheitel ist $v_y = 0$: $10 - 9{,}81\\,t_s = 0$.",
+          "work": "t_s = \\frac{10}{9{,}81} \\approx 1{,}02\\,\\mathrm{s}",
+          "check": {
+           "prompt": "Im Scheitel ist $v_y = 0$: $10 - 9{,}81\\,t_s = 0$.",
+           "kind": "number",
+           "exprs": [
+            "10/9.81"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Scheitelhöhe mit $y_S = \\frac{v_{0y}^2}{2g}$.",
+          "work": "y_S = \\frac{10^2}{2\\cdot 9{,}81} \\approx 5{,}10\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Scheitelhöhe mit $y_S = \\frac{v_{0y}^2}{2g}$.",
+           "kind": "number",
+           "exprs": [
+            "100/(2*9.81)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Wurfweite mit der Formel.",
+          "work": "R = \\frac{20^2}{9{,}81}\\sin 60^\\circ \\approx 35{,}31\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Wurfweite mit der Formel.",
+           "kind": "number",
+           "exprs": [
+            "400*sin(60*pi/180)/9.81"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: Flugzeit $2t_s$ mal $v_{0x}$ gibt dieselbe Weite.",
+          "work": "2\\cdot 1{,}0194\\cdot 17{,}32 \\approx 35{,}31\\,\\mathrm{m}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Geschwindigkeit während des Flugs",
+        "problem": "Gleicher Wurf ($v_0 = 20\\,\\mathrm{m/s}$, $\\beta = 30^\\circ$, $g = 9{,}81\\,\\mathrm{m/s^2}$). Wie gross sind $v_x$, $v_y$ und der Betrag $v$ nach $t = 2\\,\\mathrm{s}$?",
+        "result": "$v_x \\approx 17{,}32\\,\\mathrm{m/s}$, $v_y = -9{,}62\\,\\mathrm{m/s}$, $v \\approx 19{,}81\\,\\mathrm{m/s}$",
+        "steps": [
+         {
+          "explain": "$v_x$ bleibt konstant.",
+          "work": "v_x = 20\\cos 30^\\circ \\approx 17{,}32\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "$v_x$ bleibt konstant.",
+           "kind": "number",
+           "exprs": [
+            "20*cos(30*pi/180)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$v_y$ mit $v_y = v_{0y} - g t$; negativ heisst: der Ball fällt.",
+          "work": "v_y = 10 - 9{,}81\\cdot 2 = -9{,}62\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "$v_y$ mit $v_y = v_{0y} - g t$; negativ heisst: der Ball fällt.",
+           "kind": "number",
+           "exprs": [
+            "-9.62"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Betrag mit Pythagoras aus beiden Komponenten.",
+          "work": "v = \\sqrt{17{,}32^2 + 9{,}62^2} \\approx 19{,}81\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Betrag mit Pythagoras aus beiden Komponenten.",
+           "kind": "number",
+           "exprs": [
+            "sqrt(300+9.62^2)"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Komponenten berechnen",
+        "skill": "Startgeschwindigkeit zerlegen",
+        "difficulty": 1,
+        "text": "Ein Ball startet mit $v_0 = {v} \\mathrm{\\,m/s}$ unter $\\beta = {b}^\\circ$. Berechne $v_{0x}$ und $v_{0y}$ (in m/s, auf 2 Stellen).",
+        "params": [
+         {
+          "name": "v",
+          "min": 5,
+          "max": 30,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 15,
+          "max": 75,
+          "step": 15,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v_{0x}",
+          "kind": "number",
+          "exprs": [
+           "v*cos(b*pi/180)"
+          ],
+          "vars": [],
+          "display": "{=round(v*cos(b*pi/180),2)} m/s"
+         },
+         {
+          "label": "v_{0y}",
+          "kind": "number",
+          "exprs": [
+           "v*sin(b*pi/180)"
+          ],
+          "vars": [],
+          "display": "{=round(v*sin(b*pi/180),2)} m/s"
+         }
+        ],
+        "hint": "$v_{0x} = v_0\\cos\\beta$, $v_{0y} = v_0\\sin\\beta$.",
+        "steps": [
+         "$v_{0x} = {v}\\cdot\\cos {b}^\\circ \\approx {=round(v*cos(b*pi/180),2)}\\mathrm{\\,m/s}$",
+         "$v_{0y} = {v}\\cdot\\sin {b}^\\circ \\approx {=round(v*sin(b*pi/180),2)}\\mathrm{\\,m/s}$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Waagerechter Wurf",
+        "skill": "Fallzeit und Weite beim waagerechten Wurf",
+        "difficulty": 2,
+        "text": "Ein Körper wird aus $h = {h}\\mathrm{\\,m}$ waagerecht mit $v_0 = {v}\\mathrm{\\,m/s}$ geworfen ($g = 9{,}81\\mathrm{\\,m/s^2}$). Berechne Fallzeit $t$ (s) und Weite $x$ (m).",
+        "params": [
+         {
+          "name": "h",
+          "min": 5,
+          "max": 50,
+          "step": 5,
+          "exclude": []
+         },
+         {
+          "name": "v",
+          "min": 2,
+          "max": 15,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "t",
+          "expr": "sqrt(2*h/9.81)"
+         },
+         {
+          "name": "x",
+          "expr": "v*t"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "t",
+          "kind": "number",
+          "exprs": [
+           "t"
+          ],
+          "vars": [],
+          "display": "{=round(t,2)} s"
+         },
+         {
+          "label": "x",
+          "kind": "number",
+          "exprs": [
+           "x"
+          ],
+          "vars": [],
+          "display": "{=round(x,2)} m"
+         }
+        ],
+        "hint": "In y-Richtung freier Fall: $h = \\frac{g}{2}t^2$.",
+        "steps": [
+         "$\\frac{g}{2}t^2 = h \\Rightarrow t = \\sqrt{\\frac{2\\cdot {h}}{9{,}81}} \\approx {=round(t,2)}\\mathrm{\\,s}$",
+         "In x-Richtung gleichförmig: $x = v_0 t = {v}\\cdot {=round(t,3)} \\approx {=round(x,2)}\\mathrm{\\,m}$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Steigzeit und Scheitelhöhe",
+        "skill": "Scheitel des schiefen Wurfs",
+        "difficulty": 2,
+        "text": "Ein Ball wird mit $v_0 = {v}\\mathrm{\\,m/s}$ unter $\\beta = {b}^\\circ$ abgeworfen ($g = 9{,}81\\mathrm{\\,m/s^2}$). Berechne die Steigzeit $t_s$ (s) und die Scheitelhöhe $y_S$ über der Abwurfhöhe (m).",
+        "params": [
+         {
+          "name": "v",
+          "min": 8,
+          "max": 30,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 30,
+          "max": 60,
+          "step": 15,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "vy",
+          "expr": "v*sin(b*pi/180)"
+         },
+         {
+          "name": "ts",
+          "expr": "vy/9.81"
+         },
+         {
+          "name": "yS",
+          "expr": "vy^2/(2*9.81)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "t_s",
+          "kind": "number",
+          "exprs": [
+           "ts"
+          ],
+          "vars": [],
+          "display": "{=round(ts,2)} s"
+         },
+         {
+          "label": "y_S",
+          "kind": "number",
+          "exprs": [
+           "yS"
+          ],
+          "vars": [],
+          "display": "{=round(yS,2)} m"
+         }
+        ],
+        "hint": "Im Scheitel ist $v_y = 0$.",
+        "steps": [
+         "$v_{0y} = {v}\\sin {b}^\\circ \\approx {=round(vy,3)}\\mathrm{\\,m/s}$",
+         "$v_y = v_{0y} - g t_s = 0 \\Rightarrow t_s = \\frac{v_{0y}}{g} \\approx {=round(ts,2)}\\mathrm{\\,s}$",
+         "$y_S = \\frac{v_{0y}^2}{2g} \\approx {=round(yS,2)}\\mathrm{\\,m}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Wurfweite",
+        "skill": "Wurfweite auf ebenem Boden",
+        "difficulty": 2,
+        "text": "Ein Ball wird auf Bodenhöhe mit $v_0 = {v}\\mathrm{\\,m/s}$ unter $\\beta = {b}^\\circ$ abgeworfen ($g = 9{,}81\\mathrm{\\,m/s^2}$). Wie gross ist die Wurfweite $R$ (m)?",
+        "params": [
+         {
+          "name": "v",
+          "min": 5,
+          "max": 30,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 15,
+          "max": 75,
+          "step": 15,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "R",
+          "expr": "v^2*sin(2*b*pi/180)/9.81"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "R",
+          "kind": "number",
+          "exprs": [
+           "R"
+          ],
+          "vars": [],
+          "display": "{=round(R,2)} m"
+         }
+        ],
+        "hint": "$R = \\frac{v_0^2}{g}\\sin(2\\beta)$.",
+        "steps": [
+         "$2\\beta = {=2*b}^\\circ$",
+         "$R = \\frac{{=v^2}}{9{,}81}\\cdot\\sin {=2*b}^\\circ \\approx {=round(R,2)}\\mathrm{\\,m}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Geschwindigkeit zu einer Zeit",
+        "skill": "Komponenten und Betrag von $v(t)$",
+        "difficulty": 3,
+        "text": "Ein Ball startet mit $v_0 = {v}\\mathrm{\\,m/s}$ unter $\\beta = {b}^\\circ$ ($g = 9{,}81\\mathrm{\\,m/s^2}$). Berechne nach $t = {t}\\mathrm{\\,s}$ die Komponente $v_y$ und den Betrag $v$ (in m/s).",
+        "params": [
+         {
+          "name": "v",
+          "min": 10,
+          "max": 30,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 30,
+          "max": 60,
+          "step": 15,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "vx",
+          "expr": "v*cos(b*pi/180)"
+         },
+         {
+          "name": "vy",
+          "expr": "v*sin(b*pi/180)-9.81*t"
+         },
+         {
+          "name": "vb",
+          "expr": "sqrt(vx^2+vy^2)"
+         }
+        ],
+        "constraints": [
+         "t < 2*v*sin(b*pi/180)/9.81"
+        ],
+        "answers": [
+         {
+          "label": "v_y",
+          "kind": "number",
+          "exprs": [
+           "vy"
+          ],
+          "vars": [],
+          "display": "{=round(vy,2)} m/s"
+         },
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "vb"
+          ],
+          "vars": [],
+          "display": "{=round(vb,2)} m/s"
+         }
+        ],
+        "hint": "$v_x$ bleibt konstant, $v_y = v_0\\sin\\beta - g t$.",
+        "steps": [
+         "$v_x = {v}\\cos {b}^\\circ \\approx {=round(vx,3)}\\mathrm{\\,m/s}$",
+         "$v_y = {v}\\sin {b}^\\circ - 9{,}81\\cdot {t} \\approx {=round(vy,2)}\\mathrm{\\,m/s}$",
+         "$v = \\sqrt{v_x^2 + v_y^2} \\approx {=round(vb,2)}\\mathrm{\\,m/s}$"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Gleichförmige Kreisbewegung",
+     "emoji": "🎠",
+     "lernziele": [
+      "sf-physik-am-08"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Eigenschaften, Vektorielle Betrachtung, Herleitung über Polarkoordinaten"
+      },
+      {
+       "source": 3,
+       "location": "ganzer Artikel"
+      }
+     ],
+     "overview": [
+      "Bei der **gleichförmigen Kreisbewegung** läuft ein Körper auf einem Kreis mit konstantem Tempo. Der Betrag der Geschwindigkeit bleibt gleich, ihre **Richtung** ändert sich laufend.",
+      "Die Geschwindigkeit zeigt immer **tangential**, also senkrecht zum Radius. Weil sich ihre Richtung ändert, ist die Bewegung beschleunigt.",
+      "Die Beschleunigung zeigt zum Kreismittelpunkt: $a = \\frac{v^2}{r} = \\omega^2 r$. Mit der Masse wird daraus die **Zentripetalkraft** $F = m\\frac{v^2}{r}$.",
+      "In Komponenten: $x(t) = r\\cos(\\omega t)$ und $y(t) = r\\sin(\\omega t)$."
+     ],
+     "intro": {
+      "hook": "Ein Karussell dreht sich mit immer gleichem Tempo. Trotzdem spürst du eine Kraft. Warum, wenn sich doch nichts schneller dreht?",
+      "why": "Kreisbewegungen gibt es überall: Räder, Kurven, Karussells. Mit $T$, $\\omega$, $v$ und $a$ beschreibst du sie vollständig.",
+      "goals": [
+       "Du kannst $v$, $\\omega$, $T$ und die Drehzahl $n$ ineinander umrechnen.",
+       "Du kannst die Zentripetalbeschleunigung und -kraft berechnen.",
+       "Du kannst die Position als $x$- und $y$-Komponente angeben."
+      ]
+     },
+     "keyPoints": [
+      "Gleichförmig: Betrag von $v$ konstant, **Richtung** ändert sich ständig, also beschleunigt.",
+      "Bahngeschwindigkeit: $v = \\frac{2\\pi r}{T} = 2\\pi r n$.",
+      "Winkelgeschwindigkeit: $\\omega = \\frac{v}{r} = 2\\pi n$, Umlaufzeit $T = \\frac{2\\pi}{\\omega}$.",
+      "$v$ ist tangential, senkrecht zum Radius.",
+      "Zentripetalbeschleunigung zum Mittelpunkt: $a = \\frac{v^2}{r} = \\omega^2 r = v\\omega$.",
+      "Zentripetalkraft: $F = m\\frac{v^2}{r} = m\\omega^2 r$, Richtung Drehzentrum.",
+      "Komponenten: $x = r\\cos(\\omega t)$, $y = r\\sin(\\omega t)$."
+     ],
+     "examples": [
+      {
+       "concept": "Umlaufzeit und Tempo",
+       "example": "$r = 0{,}5\\,\\mathrm{m}$, $T = 2\\,\\mathrm{s}$: $v = \\frac{2\\pi\\cdot 0{,}5}{2} = \\frac{\\pi}{2} \\approx 1{,}57\\,\\mathrm{m/s}$."
+      },
+      {
+       "concept": "Winkelgeschwindigkeit",
+       "example": "Eine Umdrehung pro 2 s heisst $n = 0{,}5\\,\\mathrm{s^{-1}}$ und $\\omega = 2\\pi\\cdot 0{,}5 = \\pi\\,\\mathrm{s^{-1}}$."
+      },
+      {
+       "concept": "Beschleunigt trotz konstantem Tempo",
+       "example": "Der Geschwindigkeitspfeil hat immer dieselbe Länge, dreht sich aber mit. Diese Richtungsänderung ist die Beschleunigung zum Mittelpunkt."
+      },
+      {
+       "concept": "Karussell",
+       "example": "$r = 4\\,\\mathrm{m}$, $n = 0{,}25\\,\\mathrm{s^{-1}}$, $m = 50\\,\\mathrm{kg}$: $\\omega = \\frac{\\pi}{2}\\,\\mathrm{s^{-1}}$, $a = \\omega^2 r = \\pi^2 \\approx 9{,}87\\,\\mathrm{m/s^2}$, $F \\approx 493{,}5\\,\\mathrm{N}$."
+      },
+      {
+       "concept": "Komponenten",
+       "example": "$r = 2\\,\\mathrm{m}$, $\\omega = \\frac{\\pi}{2}\\,\\mathrm{s^{-1}}$: Nach 1 s ist $\\omega t = \\frac{\\pi}{2}$, also $x = 0$, $y = 2\\,\\mathrm{m}$."
+      }
+     ],
+     "story": {
+      "title": "Im Kettenkarussell",
+      "setting": "Du arbeitest an der Chilbi am Kettenkarussell. Die Betreiberin will alles über ihre Anlage wissen.",
+      "ending": "Die Betreiberin ist begeistert. Sie klebt deine Formeln neben den Startknopf: $v = \\omega r$ und $a = \\omega^2 r$.",
+      "scenes": [
+       {
+        "heading": "Gleiches Tempo, doch beschleunigt?",
+        "narration": [
+         "Das Karussell dreht sich mit konstantem Tempo. Der Betrag der Geschwindigkeit bleibt gleich.",
+         "Die Richtung ändert sich aber in jedem Moment. Darum ist die Bewegung beschleunigt."
+        ],
+        "challenge": {
+         "prompt": "Ist eine gleichförmige Kreisbewegung beschleunigt?",
+         "options": [
+          "Nein, das Tempo ist konstant.",
+          "Ja, weil sich die Richtung der Geschwindigkeit ändert.",
+          "Nur beim Anfahren."
+         ],
+         "answer": 1,
+         "explain": "Die Geschwindigkeit ist ein Vektor. Ändert sich ihre Richtung, liegt eine Beschleunigung vor.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Eine Runde",
+        "narration": [
+         "Ein Sitz legt pro Runde den Kreisumfang $2\\pi r$ zurück. Also $v = \\frac{2\\pi r}{T}$.",
+         "Beispiel: $r = 0{,}5\\,\\mathrm{m}$, $T = 2\\,\\mathrm{s}$ ergibt $v \\approx 1{,}57\\,\\mathrm{m/s}$. Dein Sitz hat $r = 4\\,\\mathrm{m}$ und $T = 4\\,\\mathrm{s}$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist $v$ in m/s?",
+         "options": [],
+         "answer": -1,
+         "explain": "$v = \\frac{2\\pi\\cdot 4}{4} = 2\\pi \\approx 6{,}28\\,\\mathrm{m/s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2*pi*4/4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Winkel pro Sekunde",
+        "narration": [
+         "Die Winkelgeschwindigkeit ist $\\omega = \\frac{v}{r} = 2\\pi n$, mit der Drehzahl $n = \\frac{1}{T}$.",
+         "Beispiel: $n = 0{,}5\\,\\mathrm{s^{-1}}$ gibt $\\omega = \\pi\\,\\mathrm{s^{-1}}$. Bei deinem Karussell ist $T = 4\\,\\mathrm{s}$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist $\\omega$ in $\\mathrm{s^{-1}}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\omega = \\frac{2\\pi}{4} = \\frac{\\pi}{2} \\approx 1{,}57\\,\\mathrm{s^{-1}}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2*pi/4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wohin zeigt der Pfeil?",
+        "narration": [
+         "Du zeichnest den Geschwindigkeitspfeil eines Sitzes. Er liegt tangential am Kreis.",
+         "Die Beschleunigung dagegen zeigt zum Mittelpunkt."
+        ],
+        "challenge": {
+         "prompt": "In welche Richtung zeigt die Geschwindigkeit?",
+         "options": [
+          "Zum Mittelpunkt",
+          "Vom Mittelpunkt weg",
+          "Tangential, senkrecht zum Radius"
+         ],
+         "answer": 2,
+         "explain": "Die Geschwindigkeit steht senkrecht auf dem Radiusvektor.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Kraft nach innen",
+        "narration": [
+         "Die Zentripetalbeschleunigung ist $a = \\omega^2 r$. Mit $F = m a$ folgt $F = m\\omega^2 r$.",
+         "Beispiel: $m = 10\\,\\mathrm{kg}$, $\\omega = 1\\,\\mathrm{s^{-1}}$, $r = 2\\,\\mathrm{m}$ gibt $F = 20\\,\\mathrm{N}$. Nun: Fahrgast mit $m = 50\\,\\mathrm{kg}$, $\\omega = \\frac{\\pi}{2}\\,\\mathrm{s^{-1}}$, $r = 4\\,\\mathrm{m}$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die Zentripetalkraft in N?",
+         "options": [],
+         "answer": -1,
+         "explain": "$F = 50\\cdot(\\pi/2)^2\\cdot 4 = 50\\pi^2 \\approx 493{,}5\\,\\mathrm{N}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "50*(pi/2)^2*4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wo ist der Sitz?",
+        "narration": [
+         "Mit dem Mittelpunkt im Ursprung gilt $x = r\\cos(\\omega t)$, $y = r\\sin(\\omega t)$.",
+         "Beispiel: $r = 2\\,\\mathrm{m}$, $\\omega = \\frac{\\pi}{2}\\,\\mathrm{s^{-1}}$, $t = 1\\,\\mathrm{s}$: $x = 0$, $y = 2\\,\\mathrm{m}$. Jetzt $r = 4\\,\\mathrm{m}$, $\\omega = \\frac{\\pi}{2}\\,\\mathrm{s^{-1}}$, $t = 2\\,\\mathrm{s}$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist $x$ in m?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\omega t = \\pi$, also $x = 4\\cos\\pi = -4\\,\\mathrm{m}$: halbe Runde.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "4*cos(pi)"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Gleichförmige Kreisbewegung",
+       "definition": "Bewegung auf einem Kreis mit konstantem Geschwindigkeitsbetrag."
+      },
+      {
+       "term": "Umlaufzeit $T$",
+       "definition": "Zeit für einen vollen Umlauf."
+      },
+      {
+       "term": "Drehzahl $n$",
+       "definition": "Anzahl Umläufe pro Zeit; es gilt $n = 1/T$."
+      },
+      {
+       "term": "Bahngeschwindigkeit $v$",
+       "definition": "Tempo auf der Kreisbahn: $v = 2\\pi r / T$."
+      },
+      {
+       "term": "Winkelgeschwindigkeit $\\omega$",
+       "definition": "Überstrichener Winkel pro Zeit: $\\omega = v/r = 2\\pi n$."
+      },
+      {
+       "term": "Zentripetalbeschleunigung",
+       "definition": "Beschleunigung zum Kreismittelpunkt: $a = v^2/r = \\omega^2 r$ (auch Radialbeschleunigung)."
+      },
+      {
+       "term": "Zentripetalkraft",
+       "definition": "Kraft zum Drehzentrum: $F = m v^2/r = m\\omega^2 r$ (auch Radial- oder Zentralkraft)."
+      },
+      {
+       "term": "Tangential",
+       "definition": "Entlang der Kreistangente, senkrecht zum Radius; so zeigt die Geschwindigkeit."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Bei der gleichförmigen Kreisbewegung ist der Betrag der Geschwindigkeit konstant.",
+       "isTrue": true,
+       "explain": "Gleichförmig heisst: konstantes Tempo."
+      },
+      {
+       "statement": "Bei der gleichförmigen Kreisbewegung ist der Geschwindigkeitsvektor konstant.",
+       "isTrue": false,
+       "explain": "Seine Richtung ändert sich laufend."
+      },
+      {
+       "statement": "Die Zentripetalbeschleunigung zeigt zum Kreismittelpunkt.",
+       "isTrue": true,
+       "explain": "$\\vec a = -r\\omega^2\\vec e_r$, also nach innen."
+      },
+      {
+       "statement": "Die Geschwindigkeit zeigt zum Kreismittelpunkt.",
+       "isTrue": false,
+       "explain": "Sie ist tangential, senkrecht zum Radius."
+      },
+      {
+       "statement": "Es gilt $v = \\omega r$.",
+       "isTrue": true,
+       "explain": "Aus $\\omega = v/r$."
+      },
+      {
+       "statement": "Die Umlaufzeit ist $T = \\omega/(2\\pi)$.",
+       "isTrue": false,
+       "explain": "Richtig ist $T = 2\\pi/\\omega$."
+      },
+      {
+       "statement": "Verdoppelt man bei gleichem Radius $v$, vervierfacht sich die Zentripetalbeschleunigung.",
+       "isTrue": true,
+       "explain": "$a = v^2/r$ wächst quadratisch mit $v$."
+      },
+      {
+       "statement": "Die Zentripetalkraft ist $F = m v / r$.",
+       "isTrue": false,
+       "explain": "Richtig: $F = m v^2/r$."
+      },
+      {
+       "statement": "Die Beschleunigung steht senkrecht zur Geschwindigkeit.",
+       "isTrue": true,
+       "explain": "Geschwindigkeit tangential, Beschleunigung radial nach innen."
+      },
+      {
+       "statement": "Eine Bewegung mit konstantem Tempo ist nie beschleunigt.",
+       "isTrue": false,
+       "explain": "Auch eine Richtungsänderung ist eine Beschleunigung."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Formel gibt die Bahngeschwindigkeit?",
+       "options": [
+        "$v = \\frac{2\\pi r}{T}$",
+        "$v = \\frac{T}{2\\pi r}$",
+        "$v = 2\\pi T r$",
+        "$v = \\frac{r}{T}$"
+       ],
+       "answer": 0,
+       "explain": "Pro Umlauf wird der Umfang $2\\pi r$ zurückgelegt."
+      },
+      {
+       "question": "Wie hängen $\\omega$ und $T$ zusammen?",
+       "options": [
+        "$\\omega = 2\\pi T$",
+        "$\\omega = T/(2\\pi)$",
+        "$\\omega = 2\\pi/T$",
+        "$\\omega = 1/T$"
+       ],
+       "answer": 2,
+       "explain": "Nach einer Umlaufzeit ist der Winkel $2\\pi$."
+      },
+      {
+       "question": "Welche Formel für die Zentripetalbeschleunigung ist falsch?",
+       "options": [
+        "$a = v^2/r$",
+        "$a = \\omega^2 r$",
+        "$a = v\\omega$",
+        "$a = v r$"
+       ],
+       "answer": 3,
+       "explain": "Richtig sind $v^2/r$, $\\omega^2 r$ und $v\\omega$."
+      },
+      {
+       "question": "Wohin zeigt die Zentripetalkraft?",
+       "options": [
+        "Tangential",
+        "Zum Drehzentrum",
+        "Nach aussen",
+        "In Bewegungsrichtung"
+       ],
+       "answer": 1,
+       "explain": "Sie wirkt stets in Richtung des Drehzentrums."
+      },
+      {
+       "question": "$n = 2\\,\\mathrm{s^{-1}}$. Wie gross ist $T$?",
+       "options": [
+        "2 s",
+        "0,5 s",
+        "$4\\pi$ s",
+        "1 s"
+       ],
+       "answer": 1,
+       "explain": "$T = 1/n = 0{,}5\\,\\mathrm{s}$."
+      },
+      {
+       "question": "Wie lautet die x-Koordinate eines Punktes auf dem Kreis zur Zeit $t$?",
+       "options": [
+        "$r\\sin(\\omega t)$",
+        "$r\\omega t$",
+        "$r\\cos(\\omega t)$",
+        "$\\omega\\cos(r t)$"
+       ],
+       "answer": 2,
+       "explain": "$\\vec r = (r\\cos\\varphi, r\\sin\\varphi)$ mit $\\varphi = \\omega t$."
+      },
+      {
+       "question": "Warum ist eine gleichförmige Kreisbewegung beschleunigt?",
+       "options": [
+        "Weil der Radius wächst",
+        "Weil sich die Richtung der Geschwindigkeit ändert",
+        "Weil das Tempo zunimmt",
+        "Sie ist es nicht"
+       ],
+       "answer": 1,
+       "explain": "Die Geschwindigkeit ändert laufend ihre Richtung."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Bei der gleichförmigen Kreisbewegung ändert sich die ___ der Geschwindigkeit ständig.",
+       "answer": "Richtung",
+       "hint": "nicht der Betrag"
+      },
+      {
+       "sentence": "Die Geschwindigkeit zeigt ___ zur Kreisbahn.",
+       "answer": "tangential",
+       "hint": "senkrecht zum Radius"
+      },
+      {
+       "sentence": "Die Zentripetalbeschleunigung ist $a = v^2$ geteilt durch ___.",
+       "answer": "r",
+       "hint": "Radius"
+      },
+      {
+       "sentence": "Die Winkelgeschwindigkeit ist $\\omega = v/r = 2\\pi$ mal ___.",
+       "answer": "n",
+       "hint": "Drehzahl"
+      },
+      {
+       "sentence": "Die Zentripetalkraft zeigt zum ___ der Kreisbahn.",
+       "answer": "Mittelpunkt",
+       "hint": "Drehzentrum"
+      },
+      {
+       "sentence": "Für die Umlaufzeit gilt $T = 2\\pi$ geteilt durch ___.",
+       "answer": "ω",
+       "hint": "Winkelgeschwindigkeit"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Von der Umlaufzeit zur Zentripetalkraft",
+       "items": [
+        "$T$ bestimmen",
+        "$\\omega = 2\\pi/T$ berechnen",
+        "$a = \\omega^2 r$ berechnen",
+        "$F = m a$ berechnen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Rad mit $r = 0{,}3\\,\\mathrm{m}$ dreht sich mit $n = 5\\,\\mathrm{s^{-1}}$. Wie gross ist $v$?",
+       "options": [
+        "$1{,}5\\,\\mathrm{m/s}$",
+        "$3\\pi\\,\\mathrm{m/s} \\approx 9{,}42\\,\\mathrm{m/s}$",
+        "$6\\pi\\,\\mathrm{m/s}$",
+        "$0{,}3\\pi\\,\\mathrm{m/s}$"
+       ],
+       "answer": 1,
+       "explain": "$v = 2\\pi r n = 2\\pi\\cdot 0{,}3\\cdot 5 = 3\\pi\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Ein Auto fährt mit $v = 20\\,\\mathrm{m/s}$ durch eine Kurve mit $r = 80\\,\\mathrm{m}$. Wie gross ist $a$?",
+       "options": [
+        "$0{,}25\\,\\mathrm{m/s^2}$",
+        "$4\\,\\mathrm{m/s^2}$",
+        "$5\\,\\mathrm{m/s^2}$",
+        "$1600\\,\\mathrm{m/s^2}$"
+       ],
+       "answer": 2,
+       "explain": "$a = 400/80 = 5\\,\\mathrm{m/s^2}$."
+      },
+      {
+       "question": "Wie ändert sich $a$, wenn bei gleichem $\\omega$ der Radius verdoppelt wird?",
+       "options": [
+        "Verdoppelt",
+        "Halbiert",
+        "Vervierfacht",
+        "Bleibt gleich"
+       ],
+       "answer": 0,
+       "explain": "$a = \\omega^2 r$ ist proportional zu $r$."
+      },
+      {
+       "question": "Wie ändert sich $a$, wenn bei gleichem $v$ der Radius verdoppelt wird?",
+       "options": [
+        "Verdoppelt",
+        "Halbiert",
+        "Vervierfacht",
+        "Bleibt gleich"
+       ],
+       "answer": 1,
+       "explain": "$a = v^2/r$ ist umgekehrt proportional zu $r$."
+      },
+      {
+       "question": "$m = 2\\,\\mathrm{kg}$, $r = 0{,}5\\,\\mathrm{m}$, $\\omega = 4\\,\\mathrm{s^{-1}}$. Zentripetalkraft?",
+       "options": [
+        "4 N",
+        "8 N",
+        "32 N",
+        "16 N"
+       ],
+       "answer": 3,
+       "explain": "$F = 2\\cdot 16\\cdot 0{,}5 = 16\\,\\mathrm{N}$."
+      },
+      {
+       "question": "Ein Punkt startet bei $(r, 0)$ und dreht mit $T = 8\\,\\mathrm{s}$. Wo ist er nach 2 s?",
+       "options": [
+        "$(0, r)$",
+        "$(-r, 0)$",
+        "$(0, -r)$",
+        "$(r, 0)$"
+       ],
+       "answer": 0,
+       "explain": "$\\omega t = \\frac{2\\pi}{8}\\cdot 2 = \\frac{\\pi}{2}$: $x = 0$, $y = r$."
+      },
+      {
+       "question": "Welcher Winkel liegt zwischen $\\vec v$ und $\\vec a$?",
+       "options": [
+        "$0^\\circ$",
+        "$45^\\circ$",
+        "$90^\\circ$",
+        "$180^\\circ$"
+       ],
+       "answer": 2,
+       "explain": "$\\vec v$ tangential, $\\vec a$ radial nach innen."
+      },
+      {
+       "question": "Eine Kurve hat $r = 50\\,\\mathrm{m}$. Die Beschleunigung darf $5\\,\\mathrm{m/s^2}$ nicht überschreiten. Maximales Tempo?",
+       "options": [
+        "$10\\,\\mathrm{m/s}$",
+        "$\\approx 15{,}8\\,\\mathrm{m/s}$",
+        "$250\\,\\mathrm{m/s}$",
+        "$25\\,\\mathrm{m/s}$"
+       ],
+       "answer": 1,
+       "explain": "$v = \\sqrt{a r} = \\sqrt{250} \\approx 15{,}81\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Wie lautet $a$ in Abhängigkeit von $v$ und $\\omega$?",
+       "options": [
+        "$a = v/\\omega$",
+        "$a = v\\omega$",
+        "$a = \\omega/v$",
+        "$a = v^2\\omega$"
+       ],
+       "answer": 1,
+       "explain": "$a = v^2/r$ mit $r = v/\\omega$ ergibt $a = v\\omega$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Bahngeschwindigkeit",
+        "latex": "v = \\frac{2\\pi r}{T} = 2\\pi r n",
+        "explain": "Wenn Radius und Umlaufzeit oder Drehzahl gegeben sind."
+       },
+       {
+        "name": "Winkelgeschwindigkeit",
+        "latex": "\\omega = \\frac{v}{r} = 2\\pi n = \\frac{2\\pi}{T}",
+        "explain": "Verbindet Winkel pro Zeit mit Tempo und Umlaufzeit."
+       },
+       {
+        "name": "Zentripetalbeschleunigung",
+        "latex": "a = \\frac{v^2}{r} = \\omega^2 r = v\\omega",
+        "explain": "Betrag der Beschleunigung zum Mittelpunkt."
+       },
+       {
+        "name": "Zentripetalkraft",
+        "latex": "F = m\\frac{v^2}{r} = m\\omega^2 r",
+        "explain": "Nötige Kraft zum Drehzentrum für eine Masse $m$."
+       },
+       {
+        "name": "Komponenten der Position",
+        "latex": "x(t) = r\\cos(\\omega t),\\quad y(t) = r\\sin(\\omega t)",
+        "explain": "Ort auf dem Kreis, Mittelpunkt im Ursprung, Start bei $(r, 0)$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Tempo aus der Umlaufzeit",
+        "problem": "Ein Punkt läuft auf einem Kreis mit $r = 0{,}5\\,\\mathrm{m}$ und $T = 2\\,\\mathrm{s}$. Berechne $v$, $\\omega$ und $a$.",
+        "result": "$v = \\frac{\\pi}{2} \\approx 1{,}57\\,\\mathrm{m/s}$, $\\omega = \\pi\\,\\mathrm{s^{-1}}$, $a = \\frac{\\pi^2}{2} \\approx 4{,}93\\,\\mathrm{m/s^2}$",
+        "steps": [
+         {
+          "explain": "Bahngeschwindigkeit: Umfang durch Umlaufzeit.",
+          "work": "v = \\frac{2\\pi\\cdot 0{,}5}{2} = \\frac{\\pi}{2} \\approx 1{,}57\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Bahngeschwindigkeit: Umfang durch Umlaufzeit.",
+           "kind": "number",
+           "exprs": [
+            "pi/2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Winkelgeschwindigkeit: $\\omega = 2\\pi/T$.",
+          "work": "\\omega = \\frac{2\\pi}{2} = \\pi \\approx 3{,}14\\,\\mathrm{s^{-1}}",
+          "check": {
+           "prompt": "Winkelgeschwindigkeit: $\\omega = 2\\pi/T$.",
+           "kind": "number",
+           "exprs": [
+            "pi"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zentripetalbeschleunigung mit $a = \\omega^2 r$.",
+          "work": "a = \\pi^2\\cdot 0{,}5 \\approx 4{,}93\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "Zentripetalbeschleunigung mit $a = \\omega^2 r$.",
+           "kind": "number",
+           "exprs": [
+            "pi^2/2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $a = v^2/r$.",
+          "work": "a = \\frac{(\\pi/2)^2}{0{,}5} = \\frac{\\pi^2}{2}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Karussell",
+        "problem": "Ein Karussell ($r = 4\\,\\mathrm{m}$) dreht mit $n = 0{,}25\\,\\mathrm{s^{-1}}$. Ein Fahrgast hat $m = 50\\,\\mathrm{kg}$. Berechne $\\omega$, $v$, $a$ und $F$.",
+        "result": "$\\omega \\approx 1{,}57\\,\\mathrm{s^{-1}}$, $v \\approx 6{,}28\\,\\mathrm{m/s}$, $a \\approx 9{,}87\\,\\mathrm{m/s^2}$, $F \\approx 493{,}5\\,\\mathrm{N}$",
+        "steps": [
+         {
+          "explain": "$\\omega = 2\\pi n$.",
+          "work": "\\omega = 2\\pi\\cdot 0{,}25 = \\frac{\\pi}{2} \\approx 1{,}57\\,\\mathrm{s^{-1}}",
+          "check": {
+           "prompt": "$\\omega = 2\\pi n$.",
+           "kind": "number",
+           "exprs": [
+            "pi/2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$v = \\omega r$.",
+          "work": "v = \\frac{\\pi}{2}\\cdot 4 = 2\\pi \\approx 6{,}28\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "$v = \\omega r$.",
+           "kind": "number",
+           "exprs": [
+            "2*pi"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$a = \\omega^2 r$.",
+          "work": "a = \\frac{\\pi^2}{4}\\cdot 4 = \\pi^2 \\approx 9{,}87\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "$a = \\omega^2 r$.",
+           "kind": "number",
+           "exprs": [
+            "pi^2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$F = m a$.",
+          "work": "F = 50\\cdot\\pi^2 \\approx 493{,}5\\,\\mathrm{N}",
+          "check": {
+           "prompt": "$F = m a$.",
+           "kind": "number",
+           "exprs": [
+            "50*pi^2"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Position in Komponenten",
+        "problem": "Ein Punkt startet bei $(2\\,\\mathrm{m}, 0)$ und läuft mit $\\omega = \\frac{\\pi}{2}\\,\\mathrm{s^{-1}}$ um den Ursprung. Wo ist er nach $t = 0{,}5\\,\\mathrm{s}$?",
+        "result": "$x = y = \\sqrt{2} \\approx 1{,}41\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "Winkel berechnen: $\\varphi = \\omega t$.",
+          "work": "\\varphi = \\frac{\\pi}{2}\\cdot 0{,}5 = \\frac{\\pi}{4}",
+          "check": {
+           "prompt": "Winkel berechnen: $\\varphi = \\omega t$.",
+           "kind": "number",
+           "exprs": [
+            "pi/4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "x-Komponente.",
+          "work": "x = 2\\cos\\frac{\\pi}{4} = \\sqrt{2} \\approx 1{,}41\\,\\mathrm{m}",
+          "check": {
+           "prompt": "x-Komponente.",
+           "kind": "number",
+           "exprs": [
+            "sqrt(2)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "y-Komponente.",
+          "work": "y = 2\\sin\\frac{\\pi}{4} = \\sqrt{2} \\approx 1{,}41\\,\\mathrm{m}",
+          "check": {
+           "prompt": "y-Komponente.",
+           "kind": "number",
+           "exprs": [
+            "sqrt(2)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: Abstand vom Ursprung muss $r$ sein.",
+          "work": "\\sqrt{2 + 2} = 2\\,\\mathrm{m}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Maximales Kurventempo",
+        "problem": "In einer Kurve mit $r = 50\\,\\mathrm{m}$ soll die Zentripetalbeschleunigung höchstens $5\\,\\mathrm{m/s^2}$ betragen. Wie schnell darf man fahren?",
+        "result": "$v = \\sqrt{250} \\approx 15{,}81\\,\\mathrm{m/s}$",
+        "steps": [
+         {
+          "explain": "$a = v^2/r$ nach $v$ auflösen.",
+          "work": "v = \\sqrt{a r}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Werte einsetzen.",
+          "work": "v = \\sqrt{5\\cdot 50} = \\sqrt{250} \\approx 15{,}81\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Werte einsetzen.",
+           "kind": "number",
+           "exprs": [
+            "sqrt(250)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe.",
+          "work": "\\frac{250}{50} = 5\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t6",
+        "title": "Bahngeschwindigkeit",
+        "skill": "$v$ aus $r$ und $T$",
+        "difficulty": 1,
+        "text": "Ein Körper läuft mit $T = {T}\\mathrm{\\,s}$ auf einem Kreis mit $r = {r}\\mathrm{\\,m}$. Berechne $v$ (m/s).",
+        "params": [
+         {
+          "name": "r",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "T",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v",
+          "expr": "2*pi*r/T"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "v"
+          ],
+          "vars": [],
+          "display": "{=round(v,2)} m/s"
+         }
+        ],
+        "hint": "Pro Umlauf: Umfang $2\\pi r$.",
+        "steps": [
+         "$v = \\frac{2\\pi r}{T} = \\frac{2\\pi\\cdot {r}}{{T}} \\approx {=round(v,2)}\\mathrm{\\,m/s}$"
+        ]
+       },
+       {
+        "id": "t7",
+        "title": "Winkelgeschwindigkeit und Beschleunigung",
+        "skill": "$\\omega$ und $a$ aus $r$ und $n$",
+        "difficulty": 2,
+        "text": "Ein Rad mit $r = {r}\\mathrm{\\,m}$ dreht sich mit $n = {n}\\mathrm{\\,s^{-1}}$. Berechne $\\omega$ ($\\mathrm{\\,s^{-1}}$) und $a$ ($\\mathrm{\\,m/s^2}$).",
+        "params": [
+         {
+          "name": "r",
+          "min": 0.1,
+          "max": 1,
+          "step": 0.1,
+          "exclude": []
+         },
+         {
+          "name": "n",
+          "min": 0.5,
+          "max": 5,
+          "step": 0.5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "w",
+          "expr": "2*pi*n"
+         },
+         {
+          "name": "a",
+          "expr": "w^2*r"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "\\omega",
+          "kind": "number",
+          "exprs": [
+           "w"
+          ],
+          "vars": [],
+          "display": "{=round(w,2)} 1/s"
+         },
+         {
+          "label": "a",
+          "kind": "number",
+          "exprs": [
+           "a"
+          ],
+          "vars": [],
+          "display": "{=round(a,2)} m/s^2"
+         }
+        ],
+        "hint": "$\\omega = 2\\pi n$, dann $a = \\omega^2 r$.",
+        "steps": [
+         "$\\omega = 2\\pi\\cdot {n} \\approx {=round(w,3)}\\mathrm{\\,s^{-1}}$",
+         "$a = \\omega^2 r \\approx {=round(w,3)}^2\\cdot {r} \\approx {=round(a,2)}\\mathrm{\\,m/s^2}$"
+        ]
+       },
+       {
+        "id": "t8",
+        "title": "Zentripetalkraft",
+        "skill": "$F = m v^2/r$",
+        "difficulty": 2,
+        "text": "Ein Körper mit $m = {m}\\mathrm{\\,kg}$ fährt mit $v = {v}\\mathrm{\\,m/s}$ auf einem Kreis mit $r = {r}\\mathrm{\\,m}$. Berechne die Zentripetalkraft $F$ (N).",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 80,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "r",
+          "min": 1,
+          "max": 50,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "F",
+          "expr": "m*v^2/r"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "F",
+          "kind": "number",
+          "exprs": [
+           "F"
+          ],
+          "vars": [],
+          "display": "{=round(F,2)} N"
+         }
+        ],
+        "hint": "$F = m\\frac{v^2}{r}$.",
+        "steps": [
+         "$a = \\frac{v^2}{r} = \\frac{{=v^2}}{{r}} \\approx {=round(v^2/r,3)}\\mathrm{\\,m/s^2}$",
+         "$F = m a \\approx {=round(F,2)}\\mathrm{\\,N}$"
+        ]
+       },
+       {
+        "id": "t9",
+        "title": "Position in Komponenten",
+        "skill": "$x = r\\cos(\\omega t)$, $y = r\\sin(\\omega t)$",
+        "difficulty": 3,
+        "text": "Ein Punkt startet bei $({r}\\mathrm{\\,m}, 0)$ und läuft mit $T = {T}\\mathrm{\\,s}$ gegen den Uhrzeigersinn um den Ursprung. Berechne $x$ und $y$ (m) nach $t = {t}\\mathrm{\\,s}$.",
+        "params": [
+         {
+          "name": "r",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "T",
+          "min": 4,
+          "max": 12,
+          "step": 4,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 1,
+          "max": 11,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "w",
+          "expr": "2*pi/T"
+         },
+         {
+          "name": "x",
+          "expr": "r*cos(w*t)"
+         },
+         {
+          "name": "y",
+          "expr": "r*sin(w*t)"
+         }
+        ],
+        "constraints": [
+         "t < T"
+        ],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "number",
+          "exprs": [
+           "x"
+          ],
+          "vars": [],
+          "display": "{=round(x,2)} m"
+         },
+         {
+          "label": "y",
+          "kind": "number",
+          "exprs": [
+           "y"
+          ],
+          "vars": [],
+          "display": "{=round(y,2)} m"
+         }
+        ],
+        "hint": "Zuerst $\\omega = 2\\pi/T$, dann $\\varphi = \\omega t$.",
+        "steps": [
+         "$\\omega = \\frac{2\\pi}{{T}}$, $\\varphi = \\omega t = \\frac{2\\pi\\cdot {t}}{{T}} \\approx {=round(w*t,3)}$",
+         "$x = {r}\\cos\\varphi \\approx {=round(x,2)}\\mathrm{\\,m}$",
+         "$y = {r}\\sin\\varphi \\approx {=round(y,2)}\\mathrm{\\,m}$"
+        ]
+       },
+       {
+        "id": "t10",
+        "title": "Maximales Tempo in der Kurve",
+        "skill": "$v$ aus $a$ und $r$",
+        "difficulty": 3,
+        "text": "In einer Kurve mit $r = {r}\\mathrm{\\,m}$ darf die Zentripetalbeschleunigung höchstens ${a}\\mathrm{\\,m/s^2}$ sein. Wie gross ist das maximale Tempo $v$ (m/s)?",
+        "params": [
+         {
+          "name": "r",
+          "min": 10,
+          "max": 200,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v",
+          "expr": "sqrt(a*r)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "v"
+          ],
+          "vars": [],
+          "display": "{=round(v,2)} m/s"
+         }
+        ],
+        "hint": "$a = v^2/r$ nach $v$ auflösen.",
+        "steps": [
+         "$v = \\sqrt{a r} = \\sqrt{{a}\\cdot {r}} = \\sqrt{{=a*r}} \\approx {=round(v,2)}\\mathrm{\\,m/s}$"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

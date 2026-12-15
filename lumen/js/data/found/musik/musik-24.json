@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Wiener Klassik: Haydn, Mozart, Beethoven","emoji":"🎻","summary":"Stilmerkmale der Wiener Klassik und die typischen Werke und Eigenheiten von Haydn, Mozart und Beethoven.","sources":[
+{"kind":"url","name":"Wiener Klassik – Wikipedia","url":"https://de.wikipedia.org/wiki/Wiener_Klassik"},
+{"kind":"url","name":"Ludwig van Beethoven – Wikipedia","url":"https://de.wikipedia.org/wiki/Ludwig_van_Beethoven"},
+{"kind":"url","name":"Joseph Haydn – Wikipedia","url":"https://de.wikipedia.org/wiki/Joseph_Haydn"}]},
+"groups":[{"title":"Klassik: Mozart, Haydn und Beethoven","blocks":[{
+"title":"Die drei Wiener Klassiker in Stil und Werk","emoji":"🎼","lernziele":["musik-24"],
+"sources":[{"source":1,"location":"Der klassische Stil bei Haydn, Mozart und Beethoven"},{"source":2,"location":"Leben, Werke, Verhältnis zu Haydn und Mozart"},{"source":3,"location":"Leben, Werke, Stil"}],
+"overview":[
+"**Wiener Klassik** meint oft nur das Schaffen von drei Komponisten: Haydn, Mozart und Beethoven. Der Begriff entstand erst im 19. Jahrhundert. Wien war als Residenz der Habsburger ein zentrales Musikzentrum.",
+"Der klassische Stil ist **überwiegend homophon**: Eine Melodie führt, die anderen Stimmen begleiten. Die Musik gliedert sich in **Perioden**. Der Generalbass verschwindet, an seine Stelle tritt eine ausgeschriebene, obligate Begleitung. Melodien werden im **durchbrochenen Stil** auf mehrere Instrumente verteilt.",
+"Typisch ist die Mischung: Ernst und Heiterkeit, Leichtes und Intellektuelles stehen nebeneinander. **Witz und Humor** prägen vor allem Haydn und Mozart. Sinfonien und Quartette haben meist **vier Sätze**: schnell – langsam – Menuett – schnell. Der Kopfsatz steht meist in **Sonatensatzform**.",
+"**Haydn** gilt als Vater der Sinfonie und des Streichquartetts. **Mozart** glänzt vor allem in der Oper. **Beethoven** führt die Klassik zu ihrem Höhepunkt und bereitet der **Romantik** den Weg."],
+"intro":{"hook":"Ein Orchester spielt leise und brav. Plötzlich knallt ein voller Akkord. Das Publikum zuckt zusammen. Genau diesen Scherz hat Haydn in eine Sinfonie eingebaut.","why":"An der Matura musst du Werke und Stile den drei Klassikern zuordnen. Wer ihre Eigenheiten kennt, erkennt sie auch beim Hören.","goals":["Du kannst die wichtigsten Stilmerkmale der Wiener Klassik nennen.","Du kannst Haydn, Mozart und Beethoven je typische Werke zuordnen.","Du kannst die drei Komponisten in ihrer Eigenart voneinander abgrenzen."]},
+"keyPoints":[
+"Wiener Klassik meint vor allem Haydn, Mozart und Beethoven.",
+"Stil: überwiegend homophon, Periodenbau, obligate Begleitung statt Generalbass, durchbrochener Stil.",
+"Sinfonie und Quartett: meist viersätzig (schnell – langsam – Menuett – schnell), Kopfsatz in Sonatensatzform.",
+"Haydn: Vater von Sinfonie und Streichquartett, Humor und Überraschung, Kaiserhymne, Die Schöpfung.",
+"Mozart: Meister der Oper (Die Zauberflöte, Die Entführung aus dem Serail), ab 1781 in Wien.",
+"Beethoven: 9 Sinfonien, 32 Klaviersonaten, eine einzige Oper (Fidelio); Brücke zur Romantik."],
+"examples":[
+{"concept":"Haydns Humor","example":"In der Sinfonie Nr. 94 kommt mitten im ruhigen Satz ein plötzlicher lauter Akkord. Daher der Beiname „mit dem Paukenschlag“."},
+{"concept":"Mozart als Opernkomponist","example":"Für das Nationalsingspiel von Kaiser Joseph II. schrieb Mozart „Die Entführung aus dem Serail“. Später folgte „Die Zauberflöte“."},
+{"concept":"Beethoven und die Revolution","example":"Die 5. Sinfonie in c-Moll (op. 67) greift Elemente der französischen Revolutionsmusik auf."},
+{"concept":"Durchbrochener Stil","example":"Eine Melodie beginnt in den Geigen, wird von der Flöte weitergeführt und endet in den Celli. Wie ein Ball, der im Team weitergepasst wird."}],
+"story":{"title":"Ein Abend im Wiener Konzertarchiv","setting":"Du hilfst in einem Wiener Archiv. Auf dem Tisch liegen Notenblätter ohne Namen. Du sollst sie dem richtigen Klassiker zuordnen.","ending":"Alle Blätter sind sortiert. Du erkennst jetzt Haydns Witz, Mozarts Opernbühne und Beethovens Kraft auf den ersten Blick.",
+"scenes":[
+{"heading":"Das Blatt mit dem Knall","narration":["Das erste Blatt zeigt einen ruhigen langsamen Satz. Plötzlich steht da ein Akkord im Fortissimo. Am Rand notiert jemand: „Nr. 94“."],"challenge":{"prompt":"Von wem stammt diese Sinfonie?","options":["Mozart","Haydn","Beethoven"],"answer":1,"explain":"Die Sinfonie Nr. 94 „mit dem Paukenschlag“ ist von Haydn. Der überraschende Akkord zeigt seinen Humor."}},
+{"heading":"Die Opernbühne","narration":["Das nächste Bündel ist ein Singspiel. Es wurde für das Nationalsingspiel von Kaiser Joseph II. geschrieben. Es spielt in einem orientalischen Palast."],"challenge":{"prompt":"Welches Werk liegt vor dir?","options":["Fidelio","Die Schöpfung","Die Entführung aus dem Serail"],"answer":2,"explain":"„Die Entführung aus dem Serail“ ist Mozarts Singspiel für das Nationalsingspiel Josephs II."}},
+{"heading":"Die einzige Oper","narration":["Ein Opernmanuskript trägt zuerst den Titel „Leonore“. Es wurde 1805 uraufgeführt und danach zweimal überarbeitet."],"challenge":{"prompt":"Wie heisst diese Oper heute, und von wem ist sie?","options":["Fidelio von Beethoven","Die Zauberflöte von Mozart","Die Jahreszeiten von Haydn"],"answer":0,"explain":"„Fidelio“ ist Beethovens einzige Oper. Sie wurde 1805 als „Leonore“ uraufgeführt."}},
+{"heading":"Die Satzfolge","narration":["Eine Sinfonie aus den 1780er-Jahren liegt vor dir. Satz 1 ist schnell, Satz 2 langsam, Satz 4 schnell. Satz 3 fehlt."],"challenge":{"prompt":"Was steht typischerweise an dritter Stelle?","options":["Eine Fuge","Ein Menuett","Ein Rezitativ"],"answer":1,"explain":"Die klassische Satzfolge lautet schnell – langsam – Menuett – schnell."}},
+{"heading":"Der Brückenbauer","narration":["Das letzte Blatt gehört einem Komponisten aus Bonn. Er nahm 1792 Unterricht bei Haydn. Später sagte man, er habe der Romantik den Weg bereitet."],"challenge":{"prompt":"Wer ist gemeint?","options":["Mozart","Haydn","Beethoven"],"answer":2,"explain":"Beethoven kam aus Bonn, lernte bei Haydn und führte die Klassik zur Romantik hin."}}]},
+"terms":[
+{"term":"Wiener Klassik","definition":"Bezeichnung für das Schaffen von Haydn, Mozart und Beethoven; der Begriff entstand im 19. Jahrhundert."},
+{"term":"Homophonie","definition":"Satzweise, bei der eine Melodiestimme führt und die übrigen Stimmen begleiten."},
+{"term":"Obligate Begleitung","definition":"Ausgeschriebene, eigenständige Begleitstimmen; sie lösen um 1800 den Generalbass ab."},
+{"term":"Durchbrochener Stil","definition":"Verteilung einer Melodie auf mehrere Instrumente nacheinander."},
+{"term":"Sonatensatzform","definition":"Form des Kopfsatzes; die Exposition moduliert von der Tonika zur Dominante (in Moll zur Parallele), der zweite Teil endet in der Tonika."},
+{"term":"Scherzo","definition":"Satz, der sich aus dem Menuett entwickelte; Haydn nannte ihn in op. 33 (1781) erstmals so."},
+{"term":"Motivisch-thematische Arbeit","definition":"Verfahren, bei dem grosse Strukturen aus kleinen, einfachen Motiven entwickelt werden."}],
+"facts":[
+{"statement":"Haydn gilt traditionell als „Vater“ der Sinfonie und des Streichquartetts.","isTrue":true,"explain":"So wird Haydn traditionell bezeichnet."},
+{"statement":"Beethoven schrieb drei Opern, darunter Fidelio.","isTrue":false,"explain":"Fidelio ist Beethovens einzige Oper."},
+{"statement":"Mozart zog 1781 nach Wien.","isTrue":true,"explain":"Nach dem Umzug 1781 begann auch der Austausch mit Haydn."},
+{"statement":"Der klassische Stil ist überwiegend polyphon wie bei Bach.","isTrue":false,"explain":"Die Textur der Klassik bleibt überwiegend homophon."},
+{"statement":"Beethoven komponierte 32 Klaviersonaten.","isTrue":true,"explain":"Insgesamt sind es 32 Klaviersonaten."},
+{"statement":"Haydns Oratorium „Die Schöpfung“ entstand 1820.","isTrue":false,"explain":"„Die Schöpfung“ stammt von 1798; Haydn starb bereits 1809."},
+{"statement":"Konzerte blieben in der Klassik meist dreisätzig.","isTrue":true,"explain":"Sinfonien und Quartette wurden viersätzig, Konzerte blieben dreisätzig."},
+{"statement":"Beethoven war nachweislich mehrere Jahre Schüler von Mozart.","isTrue":false,"explain":"Ein Unterricht bei Mozart ist nicht belegt. Beethoven lernte 1792–1794 bei Haydn."}],
+"quiz":[
+{"question":"Welches Merkmal gehört zum klassischen Stil?","options":["Durchgehender Generalbass","Gliederung in Perioden","Nur ein durchgehendes Thema pro Satz","Reine Polyphonie"],"answer":1,"explain":"Die Musik der Klassik gliedert sich in Perioden; der Generalbass verschwindet."},
+{"question":"Welche Sinfonie trägt den Beinamen „Der Abschied“?","options":["Haydns Nr. 45","Mozarts g-Moll KV 550","Beethovens Nr. 3","Haydns Nr. 94"],"answer":0,"explain":"„Der Abschied“ ist Haydns Sinfonie Nr. 45. Nr. 94 ist die „mit dem Paukenschlag“."},
+{"question":"Wie viele Sinfonien schrieb Beethoven?","options":["104","41","12","9"],"answer":3,"explain":"Beethoven schrieb 9 Sinfonien."},
+{"question":"Wodurch lernte Mozart um 1782 die Fugen von J. S. Bach kennen?","options":["Durch Haydn","Durch Gottfried van Swieten","Durch Beethoven","Durch Kaiser Joseph II."],"answer":1,"explain":"Van Swieten machte Mozart mit Bachs Fugen bekannt."},
+{"question":"Bei welchem Fürstenhaus war Haydn von 1761 bis 1790 angestellt?","options":["Habsburg","Esterházy","Kurköln","Salzburger Erzbischof"],"answer":1,"explain":"Haydn diente den Fürsten Esterházy, ab 1766 als Erster Kapellmeister."},
+{"question":"Welche Sinfonie wollte Beethoven ursprünglich mit „intitulata Bonaparte“ versehen?","options":["Die 5. Sinfonie","Die 6. Sinfonie (Pastorale)","Die 3. Sinfonie (Eroica)","Die 1. Sinfonie"],"answer":2,"explain":"Der Zusatz war für die 3. Sinfonie, die Eroica, gedacht."}],
+"cloze":[
+{"sentence":"Haydns Sinfonie Nr. 94 heisst „Sinfonie mit dem ___“.","answer":"Paukenschlag","hint":"Ein plötzlicher lauter Schlag"},
+{"sentence":"Die Melodie wandert von Instrument zu Instrument: Das nennt man ___ Stil.","answer":"durchbrochenen","hint":"Die Linie wird „unterbrochen“ verteilt"},
+{"sentence":"Beethovens einzige Oper heisst ___.","answer":"Fidelio","hint":"Erst hiess sie „Leonore“"},
+{"sentence":"Der Kopfsatz einer klassischen Sinfonie steht meist in ___.","answer":"Sonatensatzform","hint":"Exposition, dann Rückkehr zur Tonika"},
+{"sentence":"Mozarts Sinfonie in g-Moll trägt die Nummer KV ___.","answer":"550","hint":"Sie enthält eine „Mannheimer Rakete“"}],
+"sequences":[
+{"prompt":"Ordne die Sätze einer klassischen Sinfonie in die typische Reihenfolge.","items":["Schneller Kopfsatz (Sonatensatzform)","Langsamer Satz","Menuett","Schnelles Finale"]}],
+"exam":[
+{"question":"Ein Satz beginnt mit einer langsamen Einleitung, danach folgt ein Allegro in Sonatensatzform. Mitten in einem späteren ruhigen Satz überrascht ein Fortissimo-Akkord. Wem ordnest du das am ehesten zu?","options":["Beethoven, wegen der Revolutionsmusik","Haydn, wegen langsamer Einleitung und Überraschungshumor","Mozart, wegen der Bach-Fugen","Keinem, das ist Barock"],"answer":1,"explain":"Haydn führte die langsame Einleitung gelegentlich ein. Überraschungen wie der Paukenschlag sind typisch für seinen Humor."},
+{"question":"Warum gilt Beethoven als Bindeglied zwischen Klassik und Romantik?","options":["Er schrieb nur Opern.","Er lehnte die Sonatensatzform ab.","Er führte die Wiener Klassik zu ihrem Höhepunkt und bereitete der Romantik den Weg.","Er lebte erst nach 1850."],"answer":2,"explain":"Beethoven gilt als Vollender der Klassik und Wegbereiter der Romantik; er starb 1827."},
+{"question":"Was unterscheidet die Begleitung in der Klassik von der im Barock?","options":["Im Barock gab es keine Begleitung.","Der Generalbass verschwindet; ausgeschriebene, obligate Begleitstimmen treten an seine Stelle.","In der Klassik wird nur noch einstimmig gespielt.","Die Klassik führt den Generalbass erst ein."],"answer":1,"explain":"Obligate Begleitung löst den Generalbass ab, der um 1800 verschwindet."},
+{"question":"Welche Aussage zum Verhältnis der drei Klassiker stimmt?","options":["Mozart war Beethovens Lehrer von 1792 bis 1794.","Haydn und Mozart waren Rivalen ohne Kontakt.","Mozart widmete Haydn keine Werke.","Haydn und Mozart standen ab etwa 1781 im Austausch; Beethoven lernte bei Haydn."],"answer":3,"explain":"Der Austausch Haydn–Mozart zeigt sich in den Haydn-Quartetten. Beethoven war 1792–1794 Haydns Schüler."},
+{"question":"Eine Sinfonie ist in c-Moll, greift Elemente der französischen Revolutionsmusik auf und hat die Opuszahl 67. Welches Werk ist es?","options":["Beethovens 5. Sinfonie","Haydns Sinfonie Nr. 104","Mozarts Sinfonie KV 550","Beethovens 6. Sinfonie"],"answer":0,"explain":"Beethovens 5. Sinfonie steht in c-Moll, op. 67."},
+{"question":"In welchem Werk zeigt sich Haydns Verbindung zum Kaiserhof besonders deutlich?","options":["Fidelio","Die Zauberflöte","Die Kaiserhymne von 1797","Die Missa solemnis"],"answer":2,"explain":"Die Kaiserhymne (1797) wurde zur österreichischen Hymne und später Grundlage der deutschen Nationalhymne. Die anderen Werke sind von Beethoven oder Mozart."}]
+}]}]}

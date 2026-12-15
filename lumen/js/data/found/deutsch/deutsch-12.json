@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Bezüge im Aufsatz präzise herstellen","emoji":"📚","summary":"Wie du Werk, Autor, Epoche und Textstellen im Aufsatz korrekt einbaust: Kontext, Dreischritt, direkte und indirekte Zitate.","sources":[{"kind":"url","name":"Literarische Erörterung • Aufbau, Beispiel, Tipps (Studyflix)","url":"https://studyflix.de/deutsch/literarische-erorterung-3809"},{"kind":"url","name":"Kapitel 2: In-Text-Zitation (FernUniversität in Hagen, ZitFit)","url":"https://www.fernuni-hagen.de/public/zitfit/teil_1/kapitel2/index.html"}]},
+"groups":[{"title":"Bezüge im Aufsatz","blocks":[{
+"title":"Kontext und Belege korrekt einbauen","emoji":"🔗","lernziele":["deutsch-12"],
+"sources":[{"source":1,"location":"Aufbau, Zitate und Belege, Kontext"},{"source":2,"location":"Direktes und indirektes Zitat, Auslassungen, Ergänzungen"}],
+"overview":[
+"Ein guter Aufsatz schwebt nicht im leeren Raum. Er verbindet deine Aussagen mit dem **Werk**, dem Autor und der Zeit. Diese Verbindungen heissen Bezüge.",
+"Kontext heisst: Du kennst **Autor, Epoche** und Entstehungszeit. Du fragst auch, wie das Werk bei der Erstveröffentlichung aufgenommen wurde. Und du fragst nach der Absicht des Autors.",
+"Der Kontext hat feste Plätze. Er steht in der **Einleitung**. Er kann in den Hauptteil einfliessen. Im Schluss verknüpfst du ihn mit deinem Ergebnis.",
+"Jedes Argument folgt dem **Dreischritt**: These, Begründung am Text, Beleg durch ein Zitat. Nach dem Zitat erklärst du, was es zeigt. Ein Zitat ohne Erklärung belegt nichts.",
+"Präzise heisst: Ein direktes Zitat steht wörtlich in **Anführungszeichen** mit Stellenangabe. Ein indirektes Zitat gibst du sinngemäss in eigenen Worten wieder. Änderungen am Zitat machst du sichtbar."
+],
+"intro":{"hook":"Ein Zitat ohne Erklärung ist wie ein Beweisstück ohne Anwalt: Es liegt herum, aber niemand sagt, was es beweist.","why":"Im Matura-Aufsatz zählt, ob deine Bezüge zu Werk, Autor und Zeit stimmen und ob sie dein Argument wirklich stützen.","goals":["Du kannst Kontext (Autor, Epoche, Entstehungszeit, Absicht) an der richtigen Stelle einbauen.","Du kannst ein Argument mit These, Begründung und Beleg aufbauen.","Du kannst direkt und indirekt korrekt zitieren und Änderungen kennzeichnen."]},
+"keyPoints":[
+"Die Einleitung nennt Titel, Autor, Erscheinungsjahr und Textsorte.",
+"Kontext: Autor, Epoche, Entstehungszeit, Aufnahme bei der Erstveröffentlichung, Absicht des Autors.",
+"Dreischritt pro Argument: These, Begründung am Text, Beleg durch Zitat.",
+"Nach jedem Zitat erklären, was es zeigt. Zitate ersetzen deine Argumentation nicht.",
+"Direktes Zitat: wörtlich, in Anführungszeichen, mit Stellenangabe. Indirektes Zitat: sinngemäss, eigene Worte, mit Verweis wie «Vgl.».",
+"Auslassungen mit drei Punkten in Klammern, eigene Ergänzungen in eckigen Klammern. Fehler im Original bleiben stehen und bekommen [sic]."
+],
+"examples":[
+{"concept":"Einleitungssatz mit vollständigem Bezug","example":"«In Goethes Tragödie ‹Faust. Der Tragödie Erster Teil› (1808) stellt Margarete die sogenannte Gretchenfrage.» Titel, Autor, Jahr und Textsorte stehen in einem Satz."},
+{"concept":"Dreischritt","example":"These: Faust weicht aus. Begründung: Er antwortet nicht klar auf Margaretes Frage. Beleg: ein Zitat mit Versangabe. Danach erklärst du, warum die Stelle das Ausweichen zeigt."},
+{"concept":"Auslassung","example":"«Die Lernenden (...) zeigten eine hohe Beteiligung» – die drei Punkte in Klammern zeigen, dass in der Mitte Wörter fehlen."},
+{"concept":"Ergänzung in eckigen Klammern","example":"«Sie [die Lehrenden] reagierten schnell» – das eingefügte Wort in eckigen Klammern macht klar, wer gemeint ist."}
+],
+"story":{"title":"Der Faust-Aufsatz","setting":"Du sitzt an der Deutschprüfung. Thema: Stellt Fausts Antwort auf die Gretchenfrage Margarete zufrieden?","ending":"Dein Aufsatz verbindet Werk, Kontext und Zitate sauber. Jede Behauptung ist belegt und erklärt.",
+"scenes":[
+{"heading":"Der erste Satz","narration":["Du willst sofort klar machen, worüber du schreibst. Dein Entwurf lautet: «In dem Buch geht es um Glauben.»"],"challenge":{"prompt":"Was fehlt dem Einleitungssatz?","options":["Titel, Autor, Erscheinungsjahr und Textsorte","Nur ein spannendes Zitat","Dein persönliches Fazit"],"answer":0,"explain":"Der Einleitungssatz nennt Titel, Autor, Erscheinungsjahr und Textsorte des Werks."}},
+{"heading":"Das nackte Zitat","narration":["Im Hauptteil setzt du eine Textstelle mit Versangabe hin. Dann beginnst du direkt das nächste Argument."],"challenge":{"prompt":"Was ist das Problem?","options":["Die Versangabe ist überflüssig","Nach dem Zitat fehlt die Erklärung, was es zeigt","Zitate sind im Hauptteil verboten"],"answer":1,"explain":"Ein Zitat ohne Erläuterung belegt das Argument nicht. Du musst erklären, was die Stelle zeigt."}},
+{"heading":"Kontext, aber wo?","narration":["Du weisst einiges über Goethe und die Entstehungszeit. Du überlegst, wohin das gehört."],"challenge":{"prompt":"Wo baust du den Kontext ein?","options":["Nur ganz am Schluss als neues Argument","Gar nicht, er lenkt ab","In der Einleitung, bei Bedarf im Hauptteil, und im Schluss verknüpft mit dem Ergebnis"],"answer":2,"explain":"Der Kontext gehört in die Einleitung, kann in den Hauptteil einfliessen und wird im Schluss mit dem Ergebnis verknüpft."}},
+{"heading":"Zu langes Zitat","narration":["Eine Textstelle ist lang. Die Mitte brauchst du nicht. Du willst sie weglassen."],"challenge":{"prompt":"Wie machst du das korrekt?","options":["Mittelteil durch drei Punkte in Klammern ersetzen","Mittelteil einfach streichen, ohne Zeichen","Drei Punkte an den Anfang und das Ende setzen"],"answer":0,"explain":"Ausgelassene Wörter werden durch drei Punkte in Klammern markiert. Am Anfang oder Ende eines Zitats stehen keine Auslassungspunkte."}},
+{"heading":"Der Schluss","narration":["Kurz vor Abgabe fällt dir ein neues, starkes Argument ein. Du willst es in den Schluss packen."],"challenge":{"prompt":"Was tust du?","options":["Es als Höhepunkt in den Schluss schreiben","Im Schluss kein neues Argument bringen, sondern die Leitfrage beantworten","Den Schluss weglassen"],"answer":1,"explain":"Im Schluss führst du keine neuen Argumente ein. Du beantwortest die Leitfrage und hebst das stärkste Argument hervor."}}
+]},
+"terms":[
+{"term":"Kontext","definition":"Autor, Epoche, Entstehungszeit, Aufnahme bei der Erstveröffentlichung und Absicht des Autors."},
+{"term":"Dreischritt","definition":"Aufbau eines Arguments: These, Begründung am Text, Beleg durch Zitat."},
+{"term":"Direktes Zitat","definition":"Wörtlich übernommene Stelle in Anführungszeichen, mit Stellenangabe."},
+{"term":"Indirektes Zitat","definition":"Sinngemässe Wiedergabe in eigenen Worten, ohne Anführungszeichen, mit Verweis wie «Vgl.»."},
+{"term":"Auslassung","definition":"Weggelassene Wörter in einem Zitat, markiert durch drei Punkte in Klammern."},
+{"term":"[sic]","definition":"Lateinisch «wirklich so»: zeigt hinter einem Wort, dass der Fehler schon im Original steht."},
+{"term":"Leitfrage","definition":"Die Frage der Aufgabe, auf die der Aufsatz zielt und die der Schluss beantwortet."}
+],
+"facts":[
+{"statement":"Nach einem Zitat erklärst du, was es zeigt.","isTrue":true,"explain":"Ohne Erläuterung belegt ein Zitat das Argument nicht."},
+{"statement":"Ein gutes Zitat kann deine eigene Argumentation ersetzen.","isTrue":false,"explain":"Zitate stützen deine Argumentation, sie ersetzen sie nicht."},
+{"statement":"Zum Kontext gehört auch, wie das Werk bei der Erstveröffentlichung aufgenommen wurde.","isTrue":true,"explain":"Kontext umfasst Autor, Epoche, Entstehungszeit, Aufnahme und Absicht."},
+{"statement":"Ein indirektes Zitat steht in Anführungszeichen.","isTrue":false,"explain":"Indirekte Zitate sind sinngemäss und in eigenen Worten, ohne Anführungszeichen."},
+{"statement":"Auslassungspunkte gehören an den Anfang eines Zitats.","isTrue":false,"explain":"Auslassungspunkte stehen nie am Anfang oder Ende eines Zitats."},
+{"statement":"Eigene Ergänzungen im Zitat setzt du in eckige Klammern.","isTrue":true,"explain":"Erklärende Wörter kommen in eckige Klammern, etwa «Sie [die Lehrenden]»."},
+{"statement":"Einen Rechtschreibfehler im Original korrigierst du stillschweigend.","isTrue":false,"explain":"Der Fehler bleibt stehen und wird mit [sic] markiert."},
+{"statement":"Der Einleitungssatz nennt Titel, Autor, Erscheinungsjahr und Textsorte.","isTrue":true,"explain":"Das sind die Pflichtangaben für den Bezug zum Werk."}
+],
+"quiz":[
+{"question":"Welche Reihenfolge hat der Dreischritt eines Arguments?","options":["Beleg, These, Begründung","These, Begründung am Text, Beleg durch Zitat","Begründung, Fazit, These","These, Zitat, neues Argument"],"answer":1,"explain":"These zuerst, dann die Begründung am Text, dann der Beleg."},
+{"question":"Was gehört NICHT zum Kontext eines Werks?","options":["Epoche","Entstehungszeit","Absicht des Autors","Deine Lieblingsfigur"],"answer":3,"explain":"Kontext umfasst Autor, Epoche, Entstehungszeit, Aufnahme und Absicht."},
+{"question":"Wie kennzeichnest du ein indirektes Zitat?","options":["Mit einem Verweis wie «Vgl.»","Mit Anführungszeichen","Mit [sic]","Gar nicht"],"answer":0,"explain":"Sinngemässe Wiedergaben bekommen einen Verweis wie «Vgl.»."},
+{"question":"In «Sie [die Lehrenden] reagierten schnell» zeigen die eckigen Klammern …","options":["eine Auslassung","einen Fehler im Original","eine eigene Ergänzung","eine Hervorhebung"],"answer":2,"explain":"Eckige Klammern enthalten Wörter, die du zur Erklärung einfügst."},
+{"question":"Was darfst du im Schluss NICHT tun?","options":["Die Leitfrage beantworten","Ein neues Argument einführen","Das Thema der Einleitung aufgreifen","Das stärkste Argument hervorheben"],"answer":1,"explain":"Neue Argumente gehören nicht in den Schluss."},
+{"question":"Welcher Fehler gilt bei der Inhaltsangabe als typisch?","options":["Sie steht im Präsens","Sie nennt Hauptfiguren","Sie erzählt nur nach und zielt nicht auf die Leitfrage","Sie ist in eigenen Worten"],"answer":2,"explain":"Die Inhaltsangabe soll Aspekte hervorheben, die für die Leitfrage wichtig sind."}
+],
+"cloze":[
+{"sentence":"Ein direktes Zitat steht wörtlich in ___ und hat eine Stellenangabe.","answer":"Anführungszeichen","hint":"Satzzeichen"},
+{"sentence":"Ein Zitat ohne ___ belegt das Argument nicht.","answer":"Erklärung","hint":"Was folgt nach dem Zitat?"},
+{"sentence":"Weggelassene Wörter in der Mitte markierst du mit drei ___ in Klammern.","answer":"Punkten","hint":"Auslassungszeichen"},
+{"sentence":"Einen Fehler im Original markierst du mit ___ in eckigen Klammern.","answer":"sic","hint":"lateinisch: wirklich so"},
+{"sentence":"Den Kontext verknüpfst du im ___ mit deinem Ergebnis.","answer":"Schluss","hint":"Letzter Teil des Aufsatzes"}
+],
+"sequences":[{"prompt":"Ordne den Weg zu einem belegten Argument.","items":["Text lesen und wichtige Stellen markieren","Passende Zitate sammeln","These in eigenen Worten formulieren","These am Text begründen und mit Zitat belegen","Zitat erklären"]}],
+"exam":[
+{"question":"Ein Schüler schreibt: «Faust ist unehrlich. ‹[Zitat mit Versangabe]›» und wechselt das Thema. Was ist die beste Verbesserung?","options":["Das Zitat streichen","Eine Begründung am Text und eine Erklärung, was das Zitat zeigt, ergänzen","Ein zweites Zitat anhängen","Die Versangabe entfernen"],"answer":1,"explain":"Der Dreischritt braucht die Begründung, und nach dem Zitat muss die Erklärung folgen."},
+{"question":"Du willst ein Zitat kürzen und ein Pronomen erklären. Welche Lösung ist korrekt?","options":["«(...) er [Faust] zögert (...)»","«Er [Faust] zögert (...) lange»","«... er zögert»","«Er zögert» ohne Zeichen, obwohl Wörter fehlen"],"answer":1,"explain":"Ergänzung in eckigen Klammern, Auslassung in der Mitte mit drei Punkten in Klammern. Am Anfang oder Ende stehen keine Auslassungspunkte."},
+{"question":"Wo passt der Hinweis auf die Aufnahme des Werks bei der Erstveröffentlichung am besten?","options":["Nur als neues Argument im Schluss","Nirgends, er gehört nicht zum Aufsatz","In die Inhaltsangabe als Nacherzählung","In die Einleitung oder als Kontext im Hauptteil, im Schluss mit dem Ergebnis verknüpft"],"answer":3,"explain":"Kontext steht in der Einleitung, fliesst in den Hauptteil ein und wird im Schluss verknüpft, nicht als neues Argument."},
+{"question":"Welche Formulierung gibt eine Textstelle korrekt indirekt wieder?","options":["Vgl. die Szene: Margarete fragt Faust, wie er es mit der Religion halte.","«Margarete fragt nach der Religion» ohne Verweis","Wörtliche Abschrift ohne Anführungszeichen","Eine Nacherzählung der ganzen Handlung"],"answer":0,"explain":"Sinngemäss, in eigenen Worten, mit Verweis wie «Vgl.» – das ist ein indirektes Zitat."},
+{"question":"Im Original steht ein Rechtschreibfehler, den du zitieren musst. Was tust du?","options":["Fehler korrigieren","Wort weglassen ohne Zeichen","Fehler stehen lassen und [sic] dahinter setzen","Das ganze Zitat umschreiben und in Anführungszeichen setzen"],"answer":2,"explain":"Fehler im Original werden übernommen und mit [sic] markiert."},
+{"question":"Welche Einleitung stellt den literarischen Bezug am präzisesten her?","options":["«Ein bekanntes Buch handelt von Glauben.»","«Goethe hat etwas über Faust geschrieben.»","«Die Gretchenfrage ist wichtig.»","«In Goethes Tragödie ‹Faust. Der Tragödie Erster Teil› (1808) stellt Margarete Faust die Gretchenfrage.»"],"answer":3,"explain":"Nur diese Fassung nennt Titel, Autor, Erscheinungsjahr, Textsorte und Thema."}
+]
+}]}]}

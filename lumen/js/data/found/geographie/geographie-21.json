@@ -1,0 +1,285 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Die Stadt: Geschichte, Statistik und Stadtmodelle",
+    "emoji": "🏙️",
+    "summary": "Wie die europäische Stadt entstand und wuchs, was Zahlen zur Verstädterung zeigen (Europa, Deutschland, Schweiz) und wie Ringmodell, Sektorenmodell und Mehrkernmodell die funktionale Gliederung einer Stadt erklären.",
+    "sources": [
+      { "kind": "url", "name": "Dieter Schott: Kleine Geschichte der europäischen Stadt (bpb, Aus Politik und Zeitgeschichte, 2017)", "url": "https://www.bpb.de/shop/zeitschriften/apuz/260058/kleine-geschichte-der-europaeischen-stadt/" },
+      { "kind": "url", "name": "Die Verstädterung der Schweiz setzt sich fort: Drei neue Agglomerationen und zehn Städte mehr als vor zehn Jahren (BFS-Medienmitteilung, 21.3.2024)", "url": "https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-100429.html" },
+      { "kind": "url", "name": "Stadtmodelle: Vergleich, Mehrkernmodell & Ringmodell (StudySmarter)", "url": "https://www.studysmarter.de/schule/geographie/humangeographie/stadtmodelle/" }
+    ]
+  },
+  "groups": [ {
+    "title": "Die Stadt verstehen",
+    "blocks": [
+      {
+        "title": "Geschichte und Statistik der Stadt",
+        "emoji": "🏰",
+        "lernziele": ["geographie-21"],
+        "sources": [ { "source": 1, "location": "ganzer Artikel" }, { "source": 2, "location": "Medienmitteilung" } ],
+        "overview": [
+          "Um 800 gab es nördlich der Alpen kaum Städte. Nur alte **Römerstädte** an Rhein und Mosel wie Trier, Köln oder Strassburg lebten weiter, meist mit dem Bischof als Stadtherrn.",
+          "Zwischen **1100 und 1350** entstand der grösste Teil der heutigen europäischen Städte. Typisch waren ein Herrensitz, ein privilegierter **Markt** und eine Befestigung, später eine Steinmauer mit Toren.",
+          "Pest, Dreissigjähriger Krieg und neue Festungsbauten bremsten das Wachstum. Landesherren gründeten neue Stadttypen, etwa **Residenzstädte** wie Karlsruhe oder Mannheim.",
+          "Mit der **Industrialisierung** wuchsen Städte explosionsartig. Im 20. Jahrhundert folgten funktionale Trennung, Suburbanisierung und später Re-Urbanisierung. Heute leben in der Schweiz **74 %** der Bevölkerung in Agglomerationen."
+        ],
+        "intro": {
+          "hook": "Warum heissen Städte wie Augsburg oder Regensburg eigentlich \"-burg\"? Weil viele frühe Städte im Kern grosse Burgen waren.",
+          "why": "Wer die Geschichte einer Stadt kennt, versteht ihren Grundriss: Altstadt, Mauerring, Industriequartiere und Vororte sind Spuren verschiedener Epochen.",
+          "goals": [
+            "Du kannst die wichtigsten Epochen der europäischen Stadtgeschichte in die richtige Reihenfolge bringen.",
+            "Du kannst typische Merkmale der mittelalterlichen Stadt und der Industriestadt nennen.",
+            "Du kannst zentrale Zahlen zur Verstädterung in Europa, Deutschland und der Schweiz einordnen."
+          ]
+        },
+        "keyPoints": [
+          "Frühmittelalter: kaum Städte; Römerstädte an Rhein und Mosel bestehen weiter, oft mit Bischof als Stadtherr.",
+          "1100–1350: Hauptgründungszeit der europäischen Städte, meist an Gunstlagen wie Flussfurten oder Bergpässen.",
+          "Ab dem späten 11. Jahrhundert entsteht die Gemeinde freier Bürger (z. B. Worms 1073/1074).",
+          "Verstädterungsgrad im Mittelalter: Europa 10–15 %, Norditalien und Flandern 30–40 %, Teile Nord- und Osteuropas nur 3–4 %.",
+          "Pestzüge 1348–1383 senken die Bevölkerung um etwa ein Drittel; Bastionsfestungen bremsen das Flächenwachstum und führen zu innerer Verdichtung.",
+          "Frühe Neuzeit: neue Stadttypen wie Residenz-, Universitäts-, Berg- und Festungsstädte.",
+          "Industrialisierung: Trennung von Wohnen und Arbeiten, soziale Segregation, Mietskasernen; Anteil der Grossstadtbevölkerung in Deutschland von knapp 5 % (1871) auf 21,3 % (1910).",
+          "20. Jahrhundert: Charta von Athen (funktionale Trennung), Massenmotorisierung und Suburbanisierung, ab den 1970er-Jahren Rückbesinnung auf die Innenstadt.",
+          "Schweiz 2022: 74 % der Bevölkerung leben in einer der 52 Agglomerationen."
+        ],
+        "examples": [
+          { "concept": "Gründungsstadt", "example": "Freiburg im Breisgau wurde 1120 von Graf Konrad von Zähringen gegründet. Die Siedler erhielten Bauplatz, Frieden, Zollfreiheit und durften Vogt und Pfarrer selbst wählen." },
+          { "concept": "Bürgergemeinde", "example": "Worms öffnete 1073 Kaiser Heinrich IV. die Tore und bekam 1074 dafür ein Privileg mit weitgehender Zollfreiheit." },
+          { "concept": "Residenzstadt", "example": "Nach dem Vorbild von Versailles entstanden Residenzen wie Karlsruhe, Mannheim und Ludwigsburg." },
+          { "concept": "Städtewachstum in der Industrialisierung", "example": "Hamburg wuchs von 290 000 Einwohnern (1870/71) auf 931 000 (1910), Leipzig von 107 000 auf 679 000." },
+          { "concept": "Hygiene-Reform", "example": "Wegen wiederholter Cholera-Epidemien ab 1831 baute London ab 1848 eine Kanalisation." },
+          { "concept": "Verstädterung der Schweiz", "example": "2022 lebten 74 % der Wohnbevölkerung in Agglomerationen. Ländliche Gemeinden bedecken 57 % der Fläche, dort leben aber nur 14 % der Menschen." }
+        ],
+        "story": {
+          "title": "Zeitreise durch eine europäische Stadt",
+          "setting": "Du bist Stadtführerin oder Stadtführer und begleitest eine Schulklasse durch tausend Jahre Stadtgeschichte.",
+          "ending": "Am Ende der Tour steht die Klasse in einer modernen Agglomeration und erkennt in jedem Quartier die Spuren einer anderen Epoche.",
+          "scenes": [
+            {
+              "heading": "Am Rhein um 800",
+              "narration": ["Ihr steht in Köln. Die Gegend ist dünn besiedelt, nur etwa vier bis fünf Menschen leben pro Quadratkilometer. Köln existiert noch, weil es eine alte Römerstadt ist. Stadtherr ist der Bischof."],
+              "challenge": { "prompt": "Warum gab es am Rhein um 800 überhaupt Städte?", "options": ["Weil frühere Römerstädte weiterbestanden", "Weil Fabriken Arbeitskräfte anzogen", "Weil die Pest die Menschen in die Städte trieb"], "answer": 0, "explain": "Römerstädte wie Köln, Trier und Strassburg bestanden weiter, meist mit dem Bischof als Stadtherrn." }
+            },
+            {
+              "heading": "Gründungsboom",
+              "narration": ["Ihr springt ins Jahr 1120 nach Freiburg im Breisgau. Ein Graf gründet hier planmässig eine Stadt. Die neuen Bürger bekommen einen Bauplatz und Zollfreiheit. Ein Markt bildet das Herz der Stadt, eine Befestigung schützt sie."],
+              "challenge": { "prompt": "In welchem Zeitraum entstand der grösste Teil der heutigen europäischen Städte?", "options": ["800–1000", "1100–1350", "1500–1700"], "answer": 1, "explain": "Die Hauptgründungszeit lag zwischen 1100 und 1350." }
+            },
+            {
+              "heading": "Wie städtisch war das Mittelalter?",
+              "narration": ["Eine Schülerin fragt, ob damals alle in Städten lebten. Du erklärst: Im europäischen Schnitt lebten nur 10 bis 15 Prozent in Städten. In Norditalien und Flandern waren es 30 bis 40 Prozent, in Teilen Nord- und Osteuropas nur 3 bis 4 Prozent."],
+              "challenge": { "prompt": "Welche Region war im Mittelalter besonders stark verstädtert?", "options": ["Nordeuropa", "Osteuropa", "Flandern"], "answer": 2, "explain": "Norditalien und Flandern erreichten 30 bis 40 Prozent." }
+            },
+            {
+              "heading": "Mauern aus Erde und Stein",
+              "narration": ["Nun kommt die Artillerie. Die Stadt muss teure Bastionen bauen. Die Mauern lassen sich kaum noch verschieben. Also wird innerhalb der Mauern immer dichter gebaut."],
+              "challenge": { "prompt": "Welche Folge hatten die Bastionsfestungen für den Stadtraum?", "options": ["Schnelles Wachstum ins Umland", "Innere Verdichtung", "Auflösung der Altstadt"], "answer": 1, "explain": "Die Festungen hemmten das räumliche Wachstum, deshalb verdichtete sich die Stadt nach innen." }
+            },
+            {
+              "heading": "Rauch und Mietskasernen",
+              "narration": ["Ihr seid im Jahr 1910 in Leipzig. Die Stadt hat seit 1871 von 107 000 auf 679 000 Einwohner zugelegt. Fabriken und Bahnhöfe trennen Wohnen und Arbeiten. Arbeiterfamilien wohnen eng in Mietskasernen."],
+              "challenge": { "prompt": "Wie hoch war 1910 der Anteil der Grossstadtbevölkerung im Deutschen Reich?", "options": ["Knapp 5 %", "21,3 %", "74 %"], "answer": 1, "explain": "Der Anteil stieg von knapp 5 % zur Reichsgründung auf 21,3 % im Jahr 1910." }
+            },
+            {
+              "heading": "Autos und Vororte",
+              "narration": ["Nach 1950 kaufen viele Familien ein Auto. Autobahnen und Parkhäuser entstehen. Wer kann, zieht ins Einfamilienhaus in der Vorstadt. Planer trennen nach der Charta von Athen Wohnen, Arbeiten und Freizeit."],
+              "challenge": { "prompt": "Wie nennt man die Verlagerung von Wohnen ins Umland der Stadt?", "options": ["Re-Urbanisierung", "Suburbanisierung", "Mediatisierung"], "answer": 1, "explain": "Die Massenmotorisierung förderte die Suburbanisierung, also das Wachstum der Vororte." }
+            },
+            {
+              "heading": "Zurück in der Schweiz von heute",
+              "narration": ["Zum Schluss zeigst du eine Karte des Bundesamts für Statistik. 2022 wohnen 74 Prozent der Bevölkerung in einer von 52 Agglomerationen. Ländliche Gemeinden decken 57 Prozent der Fläche ab, beherbergen aber nur 14 Prozent der Menschen."],
+              "challenge": { "prompt": "Wie viele Agglomerationen zählte das BFS 2022?", "options": ["12", "52", "84"], "answer": 1, "explain": "Laut BFS gab es 2022 52 Agglomerationen, drei mehr als in den frühen 2010er-Jahren." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Verstädterungsgrad", "definition": "Anteil der Bevölkerung, der in Städten lebt." },
+          { "term": "Gründungsstadt", "definition": "Planmässig von einem Herrn gegründete Stadt, z. B. Freiburg im Breisgau 1120." },
+          { "term": "Stadtherr", "definition": "Herrscher, dem eine Stadt unterstand, im Frühmittelalter oft der Bischof." },
+          { "term": "Residenzstadt", "definition": "Stadt, in der ein Landesherr residierte, z. B. Karlsruhe oder Mannheim." },
+          { "term": "Mietskaserne", "definition": "Dicht bebautes Mietshaus der Industriezeit, durch private Spekulation entstanden." },
+          { "term": "Eingemeindung", "definition": "Eingliederung umliegender Gemeinden in eine Stadt; neben Geburtenüberschuss und Zuwanderung ein Grund für Städtewachstum." },
+          { "term": "Suburbanisierung", "definition": "Verlagerung von Bevölkerung in Vororte und ins Umland, gefördert durch die Massenmotorisierung." },
+          { "term": "Re-Urbanisierung", "definition": "Wiederbelebung und Rückkehr der Bevölkerung in die Kernstädte." },
+          { "term": "Agglomeration", "definition": "Städtischer Verdichtungsraum aus Kernstadt und umliegenden Gemeinden; in der Schweiz statistisch vom BFS abgegrenzt." }
+        ],
+        "facts": [
+          { "statement": "Der grösste Teil der heutigen europäischen Städte entstand zwischen 1100 und 1350.", "isTrue": true, "explain": "Das ist die Hauptgründungszeit." },
+          { "statement": "Im Mittelalter lebte etwa die Hälfte der Europäer in Städten.", "isTrue": false, "explain": "Im europäischen Schnitt waren es nur 10 bis 15 %." },
+          { "statement": "Freiburg im Breisgau ist eine Gründungsstadt von 1120.", "isTrue": true, "explain": "Graf Konrad von Zähringen gründete sie." },
+          { "statement": "Die Pestzüge 1348–1383 liessen die Bevölkerung um etwa ein Drittel sinken.", "isTrue": true, "explain": "In den Städten oft noch stärker." },
+          { "statement": "Bastionsfestungen förderten das rasche Wachstum der Städte ins Umland.", "isTrue": false, "explain": "Sie hemmten das Flächenwachstum und führten zu innerer Verdichtung." },
+          { "statement": "In der Industrialisierung wuchsen Städte vor allem durch Geburtenüberschüsse.", "isTrue": true, "explain": "Dazu kamen Zuwanderung und Eingemeindungen." },
+          { "statement": "Die Charta von Athen forderte die Mischung von Wohnen und Arbeiten auf engem Raum.", "isTrue": false, "explain": "Sie stand für funktionale Trennung." },
+          { "statement": "Hamburg hatte 1910 mehr als dreimal so viele Einwohner wie 1870/71.", "isTrue": true, "explain": "931 000 gegenüber 290 000." },
+          { "statement": "2022 lebten 84 % der Schweizer Bevölkerung in Agglomerationen.", "isTrue": false, "explain": "Laut BFS waren es 74 % in 52 Agglomerationen." },
+          { "statement": "Ländliche Gemeinden machen in der Schweiz mehr als die Hälfte der Fläche aus.", "isTrue": true, "explain": "Es sind 57 % der Landesfläche." }
+        ],
+        "quiz": [
+          { "question": "Welche Städte bestanden am Rhein und an der Mosel seit der Römerzeit weiter?", "options": ["Freiburg, Karlsruhe, Mannheim", "Trier, Köln, Strassburg", "Leipzig, Hamburg, Berlin", "Brügge, Gent, Ypern"], "answer": 1, "explain": "Diese Römerstädte überdauerten, meist mit dem Bischof als Stadtherrn." },
+          { "question": "Was gehörte zum Kern einer typischen mittelalterlichen Stadt?", "options": ["Bahnhof und Fabrik", "Privilegierter Markt und Befestigung", "Universität und Parkhaus", "Hafen und Flughafen"], "answer": 1, "explain": "Herrensitz, Markt und Befestigung bildeten den Kern." },
+          { "question": "Welche Stadt ist ein Beispiel für eine Universitätsstadt der Frühen Neuzeit?", "options": ["Wesel", "Freiberg", "Göttingen", "Ludwigsburg"], "answer": 2, "explain": "Tübingen, Marburg und Göttingen sind die Beispiele für Universitätsstädte." },
+          { "question": "Wie entwickelte sich der Anteil der Grossstadtbevölkerung in Deutschland zwischen 1871 und 1910?", "options": ["Von 21,3 % auf knapp 5 %", "Von knapp 5 % auf 21,3 %", "Von 10 % auf 40 %", "Er blieb gleich"], "answer": 1, "explain": "Er stieg von knapp 5 % auf 21,3 %." },
+          { "question": "Was förderte nach 1950 die Suburbanisierung am stärksten?", "options": ["Die Pest", "Der Bau von Stadtmauern", "Die Massenmotorisierung", "Das Dreiklassenwahlrecht"], "answer": 2, "explain": "Autos, Autobahnen und Parkhäuser machten das Wohnen im Vorort möglich." },
+          { "question": "Wie viel Prozent der Schweizer Bevölkerung wohnen in ländlichen Gemeinden (2022)?", "options": ["9 %", "14 %", "57 %", "74 %"], "answer": 1, "explain": "14 % der Bevölkerung, auf 57 % der Fläche." },
+          { "question": "Wo lagen mittelalterliche Städte oft?", "options": ["An Gunstlagen wie Flussfurten oder Bergpässen", "Weit weg von Verkehrswegen", "Nur an der Meeresküste", "Immer auf Berggipfeln"], "answer": 0, "explain": "Dort konnten Herren Wege- und Brückenzölle erheben." }
+        ],
+        "cloze": [
+          { "sentence": "Die Hauptgründungszeit der europäischen Städte lag zwischen 1100 und ___.", "answer": "1350", "hint": "Kurz vor der grossen Pest" },
+          { "sentence": "Im Mittelalter lag der europäische Verstädterungsgrad bei nur 10 bis ___ Prozent.", "answer": "15", "hint": "Eine kleine Minderheit" },
+          { "sentence": "In der Industrialisierung entstanden dicht bebaute ___ für Arbeiterfamilien.", "answer": "Mietskasernen", "hint": "Wohnhäuser, die an eine Kaserne erinnern" },
+          { "sentence": "Die Charta von Athen prägte nach 1945 eine Planung mit funktionaler ___.", "answer": "Trennung", "hint": "Gegenteil von Mischung" },
+          { "sentence": "2022 lebten 74 % der Schweizer Bevölkerung in einer von ___ Agglomerationen.", "answer": "52", "hint": "Etwas mehr als 50" },
+          { "sentence": "Die Pestzüge von 1348 bis 1383 senkten die Bevölkerung um etwa ein ___.", "answer": "Drittel", "hint": "Ein Bruchteil" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Phasen der europäischen Stadtentwicklung zeitlich.", "items": ["Fortbestehen der Römerstädte im Frühmittelalter", "Gründungsboom 1100–1350", "Residenz- und Festungsstädte der Frühen Neuzeit", "Industriestadt mit Mietskasernen", "Suburbanisierung durch Massenmotorisierung"] }
+        ],
+        "exam": [
+          { "question": "Warum führten Bastionsfestungen der Frühen Neuzeit zu dichter bebauten Städten?", "options": ["Weil sie teuer waren und das Flächenwachstum begrenzten", "Weil sie Industrie anzogen", "Weil sie Eingemeindungen erzwangen", "Weil sie die Pest verhinderten"], "answer": 0, "explain": "Nur reiche Städte konnten sie bauen, und sie hemmten das räumliche Wachstum, daher die innere Verdichtung." },
+          { "question": "Welche Aussage zur mittelalterlichen Verstädterung trifft zu?", "options": ["Sie war überall in Europa gleich hoch", "Norditalien und Flandern waren deutlich stärker verstädtert als Nord- und Osteuropa", "Osteuropa war am stärksten verstädtert", "Mehr als die Hälfte lebte in Städten"], "answer": 1, "explain": "30–40 % in Norditalien und Flandern gegenüber teils nur 3–4 % im Norden und Osten." },
+          { "question": "Welche drei Faktoren nennt die Quelle für das Städtewachstum der Industrialisierung?", "options": ["Pest, Krieg, Festungen", "Geburtenüberschüsse, Wanderungen, Eingemeindungen", "Motorisierung, Autobahnen, Parkhäuser", "Residenzen, Universitäten, Bergbau"], "answer": 1, "explain": "Vor allem Geburtenüberschüsse, dazu Zuwanderung und Eingemeindungen." },
+          { "question": "Was kennzeichnet die Industriestadt im Unterschied zur mittelalterlichen Stadt?", "options": ["Einheit von Wohnen und Arbeiten", "Starke soziale Segregation und Trennung von Wohnen und Arbeiten", "Kleiner Markt als einziges Zentrum", "Abnahme der Einwohnerzahl"], "answer": 1, "explain": "Fabriken, Lagerhäuser und Bahnhöfe lösten die Einheit von Wohnen und Arbeiten auf; die Städte waren stark segregiert." },
+          { "question": "Um welchen Faktor wuchs Leipzig zwischen 1870/71 und 1910 ungefähr?", "options": ["Etwa 2-fach", "Etwa 3-fach", "Etwa 6-fach", "Etwa 10-fach"], "answer": 2, "explain": "679 000 : 107 000 ≈ 6,3." },
+          { "question": "Welche Antwort auf die Probleme der Industriestädte entstand in Paris?", "options": ["Garden City", "Haussmannisierung", "Charta von Athen", "Hanse"], "answer": 1, "explain": "Unter Napoleon III. und Präfekt Haussmann wurde Paris umgebaut." },
+          { "question": "Was löste in den 1970er-Jahren eine Rückbesinnung auf die Innenstädte aus?", "options": ["Widerstand gegen Kahlschlagsanierungen und das Denkmalschutzjahr 1975", "Die Gründung der Hanse", "Der Bau von Autobahnen", "Die Abschaffung der Stadtmauern"], "answer": 0, "explain": "Historische Bauten rückten in den Blick, Innenstädte wurden wieder attraktiver." },
+          { "question": "Welche Aussage zur Schweiz 2022 stimmt?", "options": ["Der Agglomerationsanteil ist seit den frühen 2010er-Jahren stark gesunken", "Der Anteil blieb mit 74 % stabil, obwohl drei Agglomerationen dazukamen", "Ländliche Gemeinden beherbergen 57 % der Bevölkerung", "Es gibt keine ländlichen Gemeinden mehr"], "answer": 1, "explain": "Laut BFS blieb der Anteil stabil; 57 % ist der Flächenanteil ländlicher Gemeinden." },
+          { "question": "Welche Funktion hatten kleinere mittelalterliche Städte laut Quelle vor allem?", "options": ["Fernhandelszentren", "Agrarische Absatzmärkte für das Umland", "Industriestandorte", "Residenzen"], "answer": 1, "explain": "Christallers Modell der zentralen Orte beschreibt diese Hierarchie." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Funktionale Gliederung und Stadtmodelle",
+        "emoji": "🗺️",
+        "lernziele": ["geographie-21"],
+        "sources": [ { "source": 3, "location": "ganzer Artikel" }, { "source": 1, "location": "Abschnitt 20. Jahrhundert (Charta von Athen)" } ],
+        "overview": [
+          "Eine Stadt ist nicht überall gleich. Sie gliedert sich in **Teilräume** mit unterschiedlicher Hauptnutzung: Geschäfte, Industrie, Wohnen. Das nennt man **funktionale Gliederung**.",
+          "**Stadtmodelle** vereinfachen eine Stadt stark. Sie sollen Regelhaftigkeiten erklären, nicht eine echte Stadt genau abbilden.",
+          "Die drei klassischen Modelle stammen aus der **Chicagoer Schule**: das Ringmodell von Burgess (1925), das Sektorenmodell von Hoyt (1939) und das Mehrkernmodell von Harris und Ullman (1945).",
+          "Echte Städte sind meist **Mischformen** mehrerer Modelle."
+        ],
+        "intro": {
+          "hook": "Stell dir eine Stadt wie eine Zielscheibe vor, dann wie eine Pizza, dann wie ein Gericht mit mehreren Zentren. Genau so unterscheiden sich die drei klassischen Stadtmodelle.",
+          "why": "Mit diesen Modellen kannst du an der Matura erklären, warum Industrie, Geschäfte und Wohnquartiere dort liegen, wo sie liegen.",
+          "goals": [
+            "Du kannst den Begriff funktionale Gliederung erklären.",
+            "Du kannst Ringmodell, Sektorenmodell und Mehrkernmodell mit Autor, Jahr und Aufbau beschreiben.",
+            "Du kannst Grenzen von Stadtmodellen nennen."
+          ]
+        },
+        "keyPoints": [
+          "Funktionale Gliederung: Unterteilung einer Stadt in Teilräume nach vorherrschender Nutzung.",
+          "Stadtmodelle sind idealisierte, vereinfachte Darstellungen und suchen Regelhaftigkeiten zwischen sozialem und wirtschaftlichem Leben.",
+          "Ringmodell (Burgess, 1925): konzentrische Zonen um die City: City, Übergangszone, Arbeiterwohnzone, Mittelschichtzone, Vorortzone.",
+          "Sektorenmodell (Hoyt, 1939): Wohngebiete verschiedener Miethöhe wachsen als Sektoren vom Zentrum nach aussen; Grundlage waren Mietpreise in 30 US-Städten.",
+          "Mehrkernmodell (Harris und Ullman, 1945): neben der City entstehen Subzentren; je grösser die Stadt, desto wahrscheinlicher.",
+          "Kritik: Modelle sind stark abstrahiert, nennen ihre Einschränkungen selten; reale Städte sind Mischformen."
+        ],
+        "examples": [
+          { "concept": "Ringmodell", "example": "Wie bei einer Zielscheibe: innen die City mit Geschäften und Verwaltung, dann eine Übergangszone mit Leichtindustrie und Bars, aussen die Vororte der Oberschicht." },
+          { "concept": "Übergangszone", "example": "Direkt um die City mischen sich Leichtindustrie, Geschäfte und Bars." },
+          { "concept": "Sektorenmodell", "example": "Wie Pizzastücke: Ein Industriesektor folgt einer gut erschlossenen Verkehrsachse, die Arbeiterwohngebiete liegen daneben, die Mittelschicht weiter weg." },
+          { "concept": "Wohnlage und Emissionen", "example": "Im Sektorenmodell wohnen Arbeiter nahe der Industrie, wohlhabendere Gruppen in Gebieten mit weniger Emissionen." },
+          { "concept": "Mehrkernmodell", "example": "Eine grosse Stadt hat neben der City weitere Subzentren, um die sich die Nutzungen gruppieren." },
+          { "concept": "Funktionale Trennung in der Planung", "example": "Nach 1945 trennten westeuropäische Planer nach der Charta von Athen Wohnen, Arbeiten und Freizeit räumlich." }
+        ],
+        "story": {
+          "title": "Drei Karten für eine Stadt",
+          "setting": "Du arbeitest im Planungsamt und sollst einer Delegation drei Stadtmodelle an einer Wandkarte erklären.",
+          "ending": "Die Delegation versteht: Kein Modell passt perfekt, aber jedes hilft, die Stadt zu lesen.",
+          "scenes": [
+            {
+              "heading": "Was ist funktionale Gliederung?",
+              "narration": ["Du zeigst auf die Karte. Hier überwiegen Läden, dort Fabriken, weiter draussen Wohnhäuser. Diese Unterteilung nach Hauptnutzung ist die Grundlage aller Stadtmodelle."],
+              "challenge": { "prompt": "Was beschreibt die funktionale Gliederung einer Stadt?", "options": ["Die Unterteilung in Teilräume nach vorherrschender Nutzung", "Die Einteilung in politische Gemeinden", "Die Höhe der Gebäude"], "answer": 0, "explain": "Teilräume unterscheiden sich nach ihrer Hauptnutzung oder Funktion." }
+            },
+            {
+              "heading": "Die Zielscheibe",
+              "narration": ["Du legst Folie 1 auf: das Ringmodell von Ernest W. Burgess aus dem Jahr 1925. In der Mitte die City mit Geschäften und Verwaltung. Darum die Übergangszone, dann die Arbeiter, dann die Mittelschicht, ganz aussen die Vororte."],
+              "challenge": { "prompt": "Welche Zone folgt im Ringmodell direkt auf die City?", "options": ["Vorortzone", "Übergangszone", "Zone der Mittelschicht"], "answer": 1, "explain": "Direkt um die City liegt die Übergangszone mit Leichtindustrie, Geschäften und Bars." }
+            },
+            {
+              "heading": "Die Pizzastücke",
+              "narration": ["Folie 2: Homer Hoyt, 1939. Er untersuchte die Mieten in 30 US-Städten. Ergebnis: Wohngebiete gleicher Miethöhe wachsen keilförmig nach aussen. Die Industrie liegt an guten Verkehrswegen, die Arbeiter wohnen gleich daneben."],
+              "challenge": { "prompt": "Worauf stützte Hoyt sein Sektorenmodell?", "options": ["Auf Mietpreise in 30 US-Städten", "Auf mittelalterliche Stadtpläne", "Auf Schweizer Agglomerationsdaten"], "answer": 0, "explain": "Er wertete empirisch die Mietpreise in 30 US-amerikanischen Städten aus." }
+            },
+            {
+              "heading": "Wer wohnt wo?",
+              "narration": ["Ein Delegierter fragt, warum die Reichen nicht neben der Fabrik wohnen. Du erklärst: Im Sektorenmodell wohnen Arbeiter nahe an der Industrie. Wohlhabendere ziehen in Gebiete mit weniger Emissionen."],
+              "challenge": { "prompt": "Wo liegen im Sektorenmodell die Wohngebiete der Arbeiter?", "options": ["Am weitesten von der Industrie entfernt", "Rund um die Industrie", "Nur in der City"], "answer": 1, "explain": "Die Arbeiterwohngebiete umschliessen den Industriesektor." }
+            },
+            {
+              "heading": "Mehrere Kerne",
+              "narration": ["Folie 3: Harris und Ullman, 1945. Eine grosse Stadt hat nicht nur ein Zentrum. Neben der City entstehen Subzentren. Die Oberschicht wohnt locker bebaut am Stadtrand und im suburbanen Raum."],
+              "challenge": { "prompt": "Wann bilden sich laut Mehrkernmodell eher Subzentren?", "options": ["Je kleiner die Stadt", "Je grösser die Stadt", "Nur in mittelalterlichen Städten"], "answer": 1, "explain": "Je grösser die Stadt, desto wahrscheinlicher entstehen Sub-Kerne." }
+            },
+            {
+              "heading": "Die Grenzen der Folien",
+              "narration": ["Zum Schluss nimmst du alle Folien weg und zeigst ein Luftbild. Keine Folie passt genau. Die echte Stadt ist eine Mischung. Modelle sind stark vereinfacht und nennen ihre Einschränkungen selten."],
+              "challenge": { "prompt": "Welche Kritik trifft auf die klassischen Stadtmodelle zu?", "options": ["Sie sind zu detailliert", "Sie verleiten zu direkten Schlüssen auf die Realität, obwohl sie stark abstrahiert sind", "Sie gelten nur für Schweizer Städte"], "answer": 1, "explain": "Die Modelle sind stark abstrahiert; reale Städte sind Mischformen." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Funktionale Gliederung", "definition": "Unterteilung einer Stadt in Teilräume, die sich nach vorherrschender Nutzung oder Funktion unterscheiden." },
+          { "term": "Stadtmodell", "definition": "Idealisierte, vereinfachte Darstellung einer Stadt, um Strukturen, Prozesse und Regelhaftigkeiten zu erklären." },
+          { "term": "City", "definition": "Hauptgeschäftszentrum mit Geschäfts- und Verwaltungseinrichtungen." },
+          { "term": "Übergangszone", "definition": "Zone um die City im Ringmodell mit Leichtindustrie, Geschäften und Bars." },
+          { "term": "Ringmodell", "definition": "Modell von E. W. Burgess (1925) mit konzentrischen Zonen um die City; auch Zonenmodell." },
+          { "term": "Sektorenmodell", "definition": "Modell von Homer Hoyt (1939): Wohngebiete verschiedener Miethöhe wachsen sektorenförmig nach aussen." },
+          { "term": "Mehrkernmodell", "definition": "Modell von Harris und Ullman (1945): Stadt mit City als Hauptkern und weiteren Subzentren." },
+          { "term": "Subzentrum", "definition": "Nebenzentrum ausserhalb der City, um das sich Nutzungen gruppieren." },
+          { "term": "Chicagoer Schule", "definition": "Richtung der Sozialökologie, aus der die drei klassischen Stadtmodelle stammen." }
+        ],
+        "facts": [
+          { "statement": "Das Ringmodell stammt von Ernest W. Burgess.", "isTrue": true, "explain": "Er stellte es 1925 vor." },
+          { "statement": "Das Sektorenmodell wurde 1945 von Harris und Ullman entwickelt.", "isTrue": false, "explain": "Das Sektorenmodell stammt von Homer Hoyt (1939); Harris und Ullman entwarfen 1945 das Mehrkernmodell." },
+          { "statement": "Im Ringmodell wohnt die Oberschicht vor allem in der Vorortzone.", "isTrue": true, "explain": "Die äusserste Zone ist die Vorortzone der Oberschicht." },
+          { "statement": "Im Ringmodell liegt die Zone der Arbeiterbevölkerung ausserhalb der Mittelschichtzone.", "isTrue": false, "explain": "Die Arbeiterzone liegt innen, die Mittelschicht weiter aussen." },
+          { "statement": "Hoyt stützte sich auf Mietpreise in 30 US-amerikanischen Städten.", "isTrue": true, "explain": "Das Sektorenmodell ist empirisch begründet." },
+          { "statement": "Im Mehrkernmodell gibt es nur ein einziges Zentrum.", "isTrue": false, "explain": "Neben der City gibt es Subzentren." },
+          { "statement": "Stadtmodelle bilden echte Städte genau ab.", "isTrue": false, "explain": "Sie sind stark vereinfacht; echte Städte sind Mischformen." },
+          { "statement": "Im Sektorenmodell liegt die Industrie an gut erschlossenen Verkehrswegen.", "isTrue": true, "explain": "Der Industriesektor ist gut ans Verkehrsnetz angebunden." },
+          { "statement": "Die drei klassischen Modelle stammen aus der Chicagoer Schule.", "isTrue": true, "explain": "Sie gehören zur Sozialökologie der Chicagoer Schule." },
+          { "statement": "Das Ringmodell wurde idealtypisch für mittelalterliche europäische Städte entworfen.", "isTrue": false, "explain": "Es beschreibt die US-amerikanische Grossstadt zwischen den Weltkriegen." }
+        ],
+        "quiz": [
+          { "question": "Wer entwickelte das Mehrkernmodell?", "options": ["Burgess", "Hoyt", "Harris und Ullman", "Christaller"], "answer": 2, "explain": "Chauncy Harris und Edward Ullman, 1945." },
+          { "question": "Welche Zone liegt im Ringmodell ganz aussen?", "options": ["City", "Übergangszone", "Zone der Arbeiterbevölkerung", "Vorortzone"], "answer": 3, "explain": "Ganz aussen liegt die Vorortzone, überwiegend von der Oberschicht bewohnt." },
+          { "question": "In welchem Jahr veröffentlichte Hoyt das Sektorenmodell?", "options": ["1925", "1939", "1945", "1975"], "answer": 1, "explain": "1939." },
+          { "question": "Was befindet sich in der City?", "options": ["Schwerindustrie", "Geschäfts- und Verwaltungseinrichtungen", "Einfamilienhäuser der Oberschicht", "Landwirtschaft"], "answer": 1, "explain": "Die City ist das Hauptgeschäftszentrum." },
+          { "question": "Welches Bild passt am besten zum Sektorenmodell?", "options": ["Zielscheibe", "Pizzastücke", "Schachbrett", "Mehrere Inseln"], "answer": 1, "explain": "Die Nutzungen wachsen keilförmig vom Zentrum nach aussen." },
+          { "question": "Was ist die Grundlage aller Stadtmodelle?", "options": ["Die funktionale Gliederung", "Das Stadtwappen", "Die Gemeindegrenzen", "Die Höhenlage"], "answer": 0, "explain": "Stadtmodelle bauen auf der Unterteilung in Nutzungszonen auf." },
+          { "question": "Warum sind echte Städte meist Mischformen?", "options": ["Weil Modelle stark vereinfachen", "Weil es nur ein Modell gibt", "Weil Städte keine Funktionen haben", "Weil Modelle nur für Dörfer gelten"], "answer": 0, "explain": "Die Modelle sind stark abstrahiert; reale Städte kombinieren Merkmale mehrerer Modelle." }
+        ],
+        "cloze": [
+          { "sentence": "Das Ringmodell wurde 1925 von ___ vorgestellt.", "answer": "Burgess", "hint": "Ernest W. ..." },
+          { "sentence": "Im Ringmodell liegt direkt um die City die ___.", "answer": "Übergangszone", "hint": "Leichtindustrie, Geschäfte, Bars" },
+          { "sentence": "Hoyt untersuchte die Mietpreise in ___ US-amerikanischen Städten.", "answer": "30", "hint": "Eine runde Zahl" },
+          { "sentence": "Im Mehrkernmodell gibt es neben der City weitere ___.", "answer": "Subzentren", "hint": "Nebenkerne" },
+          { "sentence": "Die Unterteilung einer Stadt nach vorherrschender Nutzung heisst funktionale ___.", "answer": "Gliederung", "hint": "Aufteilung" },
+          { "sentence": "Die drei klassischen Stadtmodelle stammen aus der ___ Schule.", "answer": "Chicagoer", "hint": "Eine Stadt in den USA" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Zonen des Ringmodells von innen nach aussen.", "items": ["City", "Übergangszone", "Zone der Arbeiterbevölkerung", "Zone der Mittelschicht", "Vorortzone"] },
+          { "prompt": "Ordne die Stadtmodelle nach dem Erscheinungsjahr.", "items": ["Ringmodell (Burgess)", "Sektorenmodell (Hoyt)", "Mehrkernmodell (Harris und Ullman)"] }
+        ],
+        "exam": [
+          { "question": "Worin unterscheidet sich das Sektorenmodell grundsätzlich vom Ringmodell?", "options": ["Nutzungen ordnen sich als Keile entlang von Achsen statt in Ringen an", "Es hat mehrere Zentren", "Es hat keine City", "Es beschreibt nur ländliche Räume"], "answer": 0, "explain": "Hoyt ersetzte die Ringe durch Sektoren, die vom Zentrum nach aussen wachsen." },
+          { "question": "Welche Beobachtung erklärt das Sektorenmodell besser als das Ringmodell?", "options": ["Dass die City Geschäfte enthält", "Dass Wohngebiete gleicher Miethöhe sich entlang einer Richtung nach aussen ausdehnen", "Dass es Subzentren gibt", "Dass Städte im Mittelalter entstanden"], "answer": 1, "explain": "Hoyt zeigte, dass Mietniveaus sektoral nach aussen wachsen." },
+          { "question": "Welches Modell passt am besten zu einer sehr grossen Stadt mit mehreren Einkaufs- und Bürozentren?", "options": ["Ringmodell", "Sektorenmodell", "Mehrkernmodell", "Keines, weil Grossstädte nur ein Zentrum haben"], "answer": 2, "explain": "Mit wachsender Grösse entstehen Subzentren; das beschreibt das Mehrkernmodell." },
+          { "question": "Wo wohnt im Mehrkernmodell die Oberschicht?", "options": ["In der Übergangszone", "Neben den Industriegebieten", "Locker bebaut am Stadtrand und im suburbanen Raum", "In der City"], "answer": 2, "explain": "Oberschichtgebiete liegen locker bebaut am Rand und im suburbanen Raum." },
+          { "question": "Welche Aussage zum Ringmodell trifft zu?", "options": ["Es wurde für die US-Grossstadt zwischen den Weltkriegen entworfen", "Es stammt von Hoyt", "Es hat Subzentren", "Die Oberschicht wohnt in der Übergangszone"], "answer": 0, "explain": "Es ist idealtypisch für die US-amerikanische Grossstadt der Zwischenkriegszeit." },
+          { "question": "Warum wohnt im Sektorenmodell die wohlhabende Bevölkerung nicht neben der Industrie?", "options": ["Weil dort die Mieten am höchsten sind", "Weil sie emissionsärmere Gebiete bevorzugt", "Weil die Industrie in der City liegt", "Weil sie im Mittelalter dort wohnte"], "answer": 1, "explain": "Arbeiter wohnen nahe der Industrie, Wohlhabendere in emissionsärmeren Gebieten." },
+          { "question": "Welches ist die wichtigste Grenze der klassischen Stadtmodelle?", "options": ["Sie sind zu komplex", "Sie sind stark abstrahiert und nennen ihre Einschränkungen selten", "Sie beschreiben keine Wohngebiete", "Sie sind nur auf Schweizer Städte anwendbar"], "answer": 1, "explain": "Grafiken verleiten zu direkten Schlüssen auf die Realität, obwohl sie stark vereinfachen." },
+          { "question": "Welche Zone des Ringmodells ist durch eine Mischung aus Leichtindustrie, Geschäften und Bars gekennzeichnet?", "options": ["City", "Übergangszone", "Mittelschichtzone", "Vorortzone"], "answer": 1, "explain": "Das ist die Übergangszone direkt um die City." },
+          { "question": "Welches Leitbild der Stadtplanung setzte nach 1945 auf die räumliche Trennung der Funktionen?", "options": ["Garden City", "Charta von Athen", "Haussmannisierung", "Modell der zentralen Orte"], "answer": 1, "explain": "Die Charta von Athen (Le Corbusier) prägte die funktionale Trennung." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

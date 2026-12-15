@@ -1,0 +1,138 @@
+{"format":"lumen-pack","version":2,
+ "topic":{"title":"Lösungen von Differentialgleichungen prüfen","emoji":"✅","summary":"Du setzt eine gegebene Funktion und ihre Ableitungen in eine Differentialgleichung ein und bestätigst so, ob sie eine Lösung ist – auch mit Anfangswerten.","sources":[
+  {"kind":"url","name":"Mathematik: Analysis: Differentialgleichungen – Wikibooks","url":"https://de.wikibooks.org/wiki/Mathematik:_Analysis:_Differentialgleichungen"},
+  {"kind":"url","name":"Gewöhnliche Differentialgleichung – Wikipedia","url":"https://de.wikipedia.org/wiki/Gew%C3%B6hnliche_Differentialgleichung"}]},
+ "groups":[{"title":"Differentialgleichungen: Lösungen bestätigen","blocks":[{
+  "title":"Ist das eine Lösung? Die Probe durch Einsetzen","emoji":"🔍","lernziele":["sf-physik-am-29"],
+  "sources":[{"source":1,"location":"Definition; Separation der Variablen mit Probe"},{"source":2,"location":"Definition, Lösung, Anfangswertproblem, Beispiele"}],
+  "overview":[
+   "Eine **Differentialgleichung** (DGL) ist eine Gleichung, in der eine gesuchte Funktion und ihre Ableitungen vorkommen. Allgemein: $F(x, y, y', y'', \\ldots) = 0$. Die gesuchte Grösse ist also keine Zahl, sondern eine **Funktion**.",
+   "Die **Ordnung** ist die höchste Ableitung, die vorkommt. $y' = a\\,y$ hat Ordnung 1. Die Schwingungsgleichung $x'' + \\frac{d}{m}x' + \\frac{c}{m}x = \\frac{1}{m}F(t)$ hat Ordnung 2.",
+   "Eine Funktion ist eine **Lösung**, wenn sie die DGL auf einem Intervall erfüllt – für jedes $x$ dort, nicht nur an einer Stelle. So prüfst du das: Ableitungen berechnen, alles einsetzen, beide Seiten vereinfachen. Stimmen sie **identisch** überein, ist es eine Lösung.",
+   "Eine DGL hat meist unendlich viele Lösungen. Bei Ordnung $n$ enthält die allgemeine Lösung **$n$ Konstanten**. Ein **Anfangswertproblem** legt diese Konstanten fest, z. B. mit $y(0) = 2$. Dann prüfst du zusätzlich die Anfangswerte."
+  ],
+  "intro":{"hook":"Ein Schloss zu knacken ist schwer. Zu testen, ob ein Schlüssel passt, ist leicht: reinstecken, drehen. Genauso ist es bei Differentialgleichungen.","why":"An der Matura sollst du oft zeigen, dass eine gegebene Funktion eine DGL löst – etwa eine Schwingung oder einen Zerfall. Das ist reines Ableiten und Einsetzen: sichere Punkte.","goals":["Du kannst eine Funktion und ihre Ableitungen in eine DGL einsetzen und beide Seiten vergleichen.","Du kannst begründen, warum eine Funktion keine Lösung ist.","Du kannst Konstanten so bestimmen, dass Anfangswerte erfüllt sind."]},
+  "keyPoints":[
+   "Eine DGL verknüpft eine gesuchte Funktion mit ihren Ableitungen.",
+   "Lösung = Funktion, die die DGL für alle $x$ eines Intervalls erfüllt.",
+   "Probe: Ableitungen bilden, einsetzen, vereinfachen, beide Seiten vergleichen.",
+   "Eine einzige Stelle, an der es passt, beweist nichts. Eine Stelle, an der es nicht passt, widerlegt die Lösung.",
+   "$y = C\\,e^{ax}$ löst $y' = a\\,y$ für jedes $C$; ein Anfangswert wie $y(0) = 2$ legt $C$ fest.",
+   "Bei Ordnung 2 brauchst du $y$, $y'$ und $y''$ – und für ein Anfangswertproblem zwei Anfangswerte."
+  ],
+  "examples":[
+   {"concept":"Exponentialfunktion","example":"$y = 2e^{ax}$: $y' = 2a\\,e^{ax} = a\\,y$. Also löst sie $y' = a\\,y$, und $y(0) = 2$ stimmt auch."},
+   {"concept":"Keine Lösung","example":"$y = x^2$ in $y' = \\frac{3y}{x}$: links $2x$, rechts $3x$. Für $x \\neq 0$ verschieden – keine Lösung. $y = x^3$ dagegen passt: $3x^2 = 3x^2$."},
+   {"concept":"Schwingung","example":"$y = c_1\\sin(2t) + c_2\\cos(2t)$: $y'' = -4c_1\\sin(2t) - 4c_2\\cos(2t) = -4y$. Sie löst $y'' = -4y$ für alle $c_1, c_2$."},
+   {"concept":"Anfangswertproblem","example":"$y = 4e^{-0.5t} - 3e^{-t}$ löst $y'' + 1.5y' + 0.5y = 0$. Ausserdem gilt $y(0) = 1$ und $y'(0) = -2 + 3 = 1$."}
+  ],
+  "story":{"title":"Der Schlüsseltest im Physiklabor","setting":"Du hilfst im Physiklabor. Auf dem Tisch liegen Zettel mit Funktionen. Deine Aufgabe: herausfinden, welche wirklich zu den Differentialgleichungen passen.","ending":"Alle Zettel sind sortiert. Du hast nie geraten – du hast eingesetzt und verglichen. Genau so holst du an der Matura die Punkte.",
+   "scenes":[
+    {"heading":"Zettel 1: Wachstum","narration":["Auf dem ersten Zettel steht $y = 3e^{4x}$ und die DGL $y' = 4y$.","Du leitest ab: $y' = 12e^{4x}$. Rechts steht $4y = 4 \\cdot 3e^{4x} = 12e^{4x}$. Beide Seiten sind gleich – Lösung!","Der nächste Zettel zeigt eine abnehmende Grösse mit $y' = -2y$ und den Ansatz $y = e^{kx}$."],
+     "challenge":{"prompt":"Für welches $k$ ist $y = e^{kx}$ eine Lösung von $y' = -2y$?","options":[],"answer":-1,"explain":"$y' = k\\,e^{kx}$ und $-2y = -2e^{kx}$. Gleichheit für alle $x$ gilt genau für $k = -2$.","exercise":{"kind":"number","exprs":["-2"],"vars":[]}}},
+    {"heading":"Zettel 2: Der Ein-Punkt-Trick","narration":["Du prüfst $y = x^3$ in $y' = \\frac{3y}{x}$ für $x \\neq 0$: links $3x^2$, rechts $\\frac{3x^3}{x} = 3x^2$. Gleich für **jedes** $x$ – Lösung.","Dein Laborpartner ist schneller: «$y = t$ löst $y'' = -y$. Ich habe $t = 0$ getestet: links $0$, rechts $0$.»"],
+     "challenge":{"prompt":"Hat dein Partner recht?","options":["Ja, die Probe bei $t = 0$ ist bestanden.","Nein: Bei $t = 1$ ist links $0$, rechts $-1$. Also keine Lösung.","Nur für $t > 0$ ist $y = t$ eine Lösung."],"answer":1,"explain":"Eine Lösung muss die DGL für alle $t$ im Intervall erfüllen. $y'' = 0$, aber $-y = -t$. Das stimmt nur bei $t = 0$.","exercise":{"kind":"none","exprs":[],"vars":[]}}},
+    {"heading":"Zettel 3: Das Federpendel","narration":["Ein Pendel ohne Dämpfung schwingt nach einer Gleichung der Form $y'' = -c\\,y$.","Beispiel: $y = 2\\sin(3t)$. Dann $y' = 6\\cos(3t)$ und $y'' = -18\\sin(3t) = -9 \\cdot 2\\sin(3t) = -9y$. Also passt $c = 9$.","Jetzt liegt $y = \\sin(5t)$ vor dir."],
+     "challenge":{"prompt":"Für welche Zahl $c$ ist $y = \\sin(5t)$ eine Lösung von $y'' = -c\\,y$?","options":[],"answer":-1,"explain":"$y' = 5\\cos(5t)$, $y'' = -25\\sin(5t) = -25y$. Also $c = 25$.","exercise":{"kind":"number","exprs":["25"],"vars":[]}}},
+    {"heading":"Zettel 4: Der Startwert","narration":["Jede Funktion $y = C\\,e^{2x}$ löst $y' = 2y$, denn $y' = 2C\\,e^{2x} = 2y$. Das sind unendlich viele Lösungen.","Im Experiment ist aber bekannt: $y(0) = 7$. Damit wird aus vielen Lösungen eine einzige."],
+     "challenge":{"prompt":"Welches $C$ erfüllt $y(0) = 7$?","options":["$C = 14$","$C = 3.5$","$C = 7$"],"answer":2,"explain":"$y(0) = C\\,e^{0} = C$. Also $C = 7$.","exercise":{"kind":"none","exprs":[],"vars":[]}}},
+    {"heading":"Zettel 5: Der Rest verrät alles","narration":["Ein sauberer Trick: Bring alles auf eine Seite. Der Rest $R$ muss überall $0$ sein.","Beispiel: $y = x^3$ in $x\\,y' = 3y$. $R = x \\cdot 3x^2 - 3x^3 = 0$. Lösung.","Der letzte Zettel: $y = x^2$ in $x\\,y' = 3y$."],
+     "challenge":{"prompt":"Berechne $R = x\\,y' - 3y$ für $y = x^2$ an der Stelle $x = 2$.","options":[],"answer":-1,"explain":"$y' = 2x$, also $R = 2x^2 - 3x^2 = -x^2$. Bei $x = 2$: $R = -4 \\neq 0$. Keine Lösung.","exercise":{"kind":"number","exprs":["-4"],"vars":[]}}}
+   ]},
+  "terms":[
+   {"term":"Differentialgleichung (DGL)","definition":"Gleichung, in der eine gesuchte Funktion und ihre Ableitungen vorkommen."},
+   {"term":"Gewöhnliche DGL","definition":"DGL, bei der die gesuchte Funktion nur von einer Variablen abhängt."},
+   {"term":"Ordnung","definition":"Höchste Ableitung, die in der DGL vorkommt."},
+   {"term":"Lösung","definition":"Genügend oft differenzierbare Funktion, die die DGL auf einem Intervall erfüllt."},
+   {"term":"Allgemeine Lösung","definition":"Lösung mit freien Konstanten; bei Ordnung $n$ sind es $n$ Konstanten."},
+   {"term":"Anfangswertproblem","definition":"DGL zusammen mit Vorgaben wie $y(x_0) = y_0$, die die Konstanten festlegen."},
+   {"term":"Probe","definition":"Einsetzen der Funktion und ihrer Ableitungen in die DGL, um zu prüfen, ob beide Seiten übereinstimmen."}
+  ],
+  "facts":[
+   {"statement":"$y = C\\,e^{ax}$ löst $y' = a\\,y$ für jeden Wert von $C$.","isTrue":true,"explain":"$y' = aC\\,e^{ax} = a\\,y$ – unabhängig von $C$."},
+   {"statement":"Stimmen beide Seiten an einer einzigen Stelle überein, ist die Funktion eine Lösung.","isTrue":false,"explain":"Die DGL muss auf dem ganzen Intervall gelten. Beispiel: $y = t$ passt bei $t = 0$ in $y'' = -y$, sonst nicht."},
+   {"statement":"Die Ordnung einer DGL ist die höchste Potenz von $y$.","isTrue":false,"explain":"Die Ordnung ist die höchste vorkommende Ableitung, nicht die höchste Potenz."},
+   {"statement":"Die allgemeine Lösung einer DGL 2. Ordnung enthält zwei Konstanten.","isTrue":true,"explain":"Bei Ordnung $n$ treten $n$ Integrationskonstanten auf."},
+   {"statement":"$y = \\sin t$ ist eine Lösung von $y'' = y$.","isTrue":false,"explain":"$y'' = -\\sin t = -y$. Sie löst also $y'' = -y$, nicht $y'' = y$."},
+   {"statement":"Die Nullfunktion $y = 0$ ist eine Lösung von $y' = a\\,y$.","isTrue":true,"explain":"Links $0$, rechts $a \\cdot 0 = 0$. Das ist der Fall $C = 0$."},
+   {"statement":"Ein Anfangswert ist für die Probe unwichtig – er ändert nie, welche Funktion gesucht ist.","isTrue":false,"explain":"Erst der Anfangswert wählt aus den unendlich vielen Lösungen eine aus. Beim Anfangswertproblem musst du ihn mitprüfen."},
+   {"statement":"Findet man eine Stelle, an der beide Seiten verschieden sind, ist die Funktion keine Lösung.","isTrue":true,"explain":"Ein einziges Gegenbeispiel reicht zum Widerlegen."}
+  ],
+  "quiz":[
+   {"question":"Was ist eine Lösung einer Differentialgleichung?","options":["Eine Funktion, die die DGL auf einem Intervall erfüllt","Eine Zahl, die man für $x$ einsetzt","Die höchste Ableitung in der Gleichung","Der Wert der Funktion bei $x = 0$"],"answer":0,"explain":"Gesucht ist eine Funktion, nicht eine Zahl."},
+   {"question":"Welche Ordnung hat $y'' + 3y' = x$?","options":["0","1","2","3"],"answer":2,"explain":"Die höchste Ableitung ist $y''$, also Ordnung 2."},
+   {"question":"Welche DGL löst $y = e^{-4x}$?","options":["$y' = 4y$","$y' = -4y$","$y' = y$","$y'' = -4y$"],"answer":1,"explain":"$y' = -4e^{-4x} = -4y$."},
+   {"question":"Wie viele freie Konstanten hat die allgemeine Lösung einer DGL 2. Ordnung?","options":["Keine","Eine","Unendlich viele","Zwei"],"answer":3,"explain":"Ordnung $n$ bedeutet $n$ Konstanten."},
+   {"question":"Wozu dient ein Anfangswert wie $y(0) = 2$?","options":["Er bestimmt die Ordnung der DGL","Er ersetzt die Probe","Er legt die Konstante in der allgemeinen Lösung fest","Er macht die DGL linear"],"answer":2,"explain":"Aus $y = C\\,e^{ax}$ und $y(0) = 2$ folgt $C = 2$."},
+   {"question":"Welche DGL wird von $y = \\cos t$ gelöst?","options":["$y'' = y$","$y'' = -y$","$y' = y$","$y' = -y$"],"answer":1,"explain":"$y' = -\\sin t$, $y'' = -\\cos t = -y$."}
+  ],
+  "cloze":[
+   {"sentence":"Bei der Probe setzt man die Funktion und ihre ___ in die DGL ein.","answer":"Ableitungen","hint":"$y'$, $y''$, …"},
+   {"sentence":"Die Ordnung einer DGL ist die höchste vorkommende ___.","answer":"Ableitung","hint":"Nicht die höchste Potenz."},
+   {"sentence":"Eine Lösung muss die DGL auf einem ganzen ___ erfüllen.","answer":"Intervall","hint":"Nicht nur an einer Stelle."},
+   {"sentence":"Die Funktion $y = C\\,e^{ax}$ löst die DGL $y' = $ ___.","answer":"ay","hint":"Ableitung von $e^{ax}$ ist $a\\,e^{ax}$."},
+   {"sentence":"Eine DGL mit Vorgaben wie $y(x_0) = y_0$ heisst ___.","answer":"Anfangswertproblem","hint":"Abkürzung AWP."}
+  ],
+  "sequences":[
+   {"prompt":"Bringe die Schritte der Probe in die richtige Reihenfolge.","items":["Benötigte Ableitungen der Funktion berechnen","Funktion und Ableitungen in die DGL einsetzen","Beide Seiten vereinfachen","Prüfen, ob beide Seiten für alle $x$ im Intervall gleich sind","Bei einem Anfangswertproblem die Anfangswerte prüfen"]}
+  ],
+  "exam":[
+   {"question":"Für welches $\\omega > 0$ löst $x(t) = 3\\cos(\\omega t)$ die DGL $x'' + 16x = 0$?","options":["$\\omega = 16$","$\\omega = 4$","$\\omega = 2$","$\\omega = 48$"],"answer":1,"explain":"$x'' = -3\\omega^2\\cos(\\omega t)$. Einsetzen: $(-3\\omega^2 + 48)\\cos(\\omega t) = 0$, also $\\omega^2 = 16$, $\\omega = 4$."},
+   {"question":"$y = C\\,e^{-0.2t}$ löst $y' = -0.2y$ mit $y(0) = 50$. Wie gross ist $y'(0)$?","options":["$-10$","$50$","$10$","$-0.2$"],"answer":0,"explain":"$C = 50$. Dann $y'(0) = -0.2 \\cdot 50 = -10$."},
+   {"question":"Für welche $k$ ist $y = e^{kt}$ eine Lösung von $y'' - 5y' + 6y = 0$?","options":["$k = -2$ und $k = -3$","$k = 1$ und $k = 6$","$k = 2$ und $k = 3$","$k = 5$ und $k = 6$"],"answer":2,"explain":"Einsetzen gibt $(k^2 - 5k + 6)e^{kt} = 0$. Da $e^{kt} > 0$: $k^2 - 5k + 6 = (k-2)(k-3) = 0$."},
+   {"question":"Ist $y = t\\,e^{-t}$ eine Lösung von $y'' + 2y' + y = 0$?","options":["Nein, links bleibt $e^{-t}$ übrig","Nein, nur bei $t = 0$","Ja, aber nur für $t > 0$","Ja, die linke Seite wird für alle $t$ zu $0$"],"answer":3,"explain":"$y' = (1 - t)e^{-t}$, $y'' = (t - 2)e^{-t}$. Summe: $(t - 2 + 2 - 2t + t)e^{-t} = 0$."},
+   {"question":"Welche Funktion ist KEINE Lösung von $y' = 3x^2$?","options":["$y = 3x^3$","$y = x^3$","$y = x^3 + 7$","$y = x^3 - 2$"],"answer":0,"explain":"$(3x^3)' = 9x^2 \\neq 3x^2$. Die anderen haben alle die Ableitung $3x^2$."},
+   {"question":"Du setzt $y = x^2$ in $x\\,y' = 3y$ ein. Welcher Rest $R = x\\,y' - 3y$ entsteht?","options":["$R = 0$","$R = x^2$","$R = -x^2$","$R = 2x$"],"answer":2,"explain":"$x \\cdot 2x - 3x^2 = -x^2$. Da $R \\neq 0$ für $x \\neq 0$, ist $y = x^2$ keine Lösung."}
+  ],
+  "math":{
+   "formulas":[
+    {"name":"Allgemeine Form einer DGL","latex":"F(x, y, y', y'', \\ldots) = 0","explain":"Erkennen, dass eine Gleichung eine gesuchte Funktion und ihre Ableitungen verknüpft."},
+    {"name":"Probe","latex":"\\text{linke Seite} - \\text{rechte Seite} = 0 \\quad \\text{für alle } x \\in I","explain":"Damit bestätigst du nach dem Einsetzen, dass eine Funktion eine Lösung ist."},
+    {"name":"Lösung von y' = ay","latex":"y' = a\\,y \\;\\Rightarrow\\; y = C\\,e^{ax}","explain":"Für Wachstum und Zerfall, bei denen die Änderung proportional zum Bestand ist."},
+    {"name":"Ungedämpfte Schwingung","latex":"y'' = -\\omega^2 y \\;\\Rightarrow\\; y = C_1\\cos(\\omega t) + C_2\\sin(\\omega t)","explain":"Für Schwingungen ohne Dämpfung; nachprüfbar durch zweimaliges Ableiten."},
+    {"name":"Anfangsbedingung","latex":"y(x_0) = y_0","explain":"Legt die freien Konstanten der allgemeinen Lösung fest."}
+   ],
+   "workedExamples":[
+    {"title":"Exponentialfunktion prüfen","problem":"Zeige, dass $y = 5e^{2x}$ eine Lösung von $y' = 2y$ ist.","result":"Beide Seiten sind $10e^{2x}$: $y = 5e^{2x}$ ist eine Lösung.","steps":[
+     {"explain":"Linke Seite: Leite $y$ mit der Kettenregel ab.","work":"y' = 5 \\cdot 2e^{2x} = 10e^{2x}","check":{"prompt":"Berechne $y'$.","kind":"expression","exprs":["10*exp(2*x)"],"vars":["x"]}},
+     {"explain":"Rechte Seite: Setze $y$ ein.","work":"2y = 2 \\cdot 5e^{2x} = 10e^{2x}","check":{"prompt":"Berechne $2y$.","kind":"expression","exprs":["10*exp(2*x)"],"vars":["x"]}},
+     {"explain":"Vergleiche: Beide Seiten sind für jedes $x$ gleich.","work":"10e^{2x} = 10e^{2x} \\;\\checkmark","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+    ]},
+    {"title":"Lösung oder nicht?","problem":"Prüfe für $x \\neq 0$, ob $y = x^2$ und ob $y = x^3$ die DGL $y' = \\frac{3y}{x}$ lösen.","result":"$y = x^2$ ist keine Lösung, $y = x^3$ ist eine Lösung.","steps":[
+     {"explain":"Für $y = x^2$: linke Seite ableiten.","work":"y' = 2x","check":{"prompt":"Berechne $y'$ für $y = x^2$.","kind":"expression","exprs":["2*x"],"vars":["x"]}},
+     {"explain":"Rechte Seite für $y = x^2$ vereinfachen.","work":"\\frac{3x^2}{x} = 3x","check":{"prompt":"Vereinfache $\\frac{3x^2}{x}$.","kind":"expression","exprs":["3*x"],"vars":["x"]}},
+     {"explain":"$2x \\neq 3x$ für $x \\neq 0$, also keine Lösung. Ein Gegenbeispiel genügt, z. B. $x = 1$.","work":"x = 1:\\; 2 \\neq 3","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}},
+     {"explain":"Für $y = x^3$: beide Seiten berechnen.","work":"y' = 3x^2, \\quad \\frac{3x^3}{x} = 3x^2","check":{"prompt":"Berechne $y'$ für $y = x^3$.","kind":"expression","exprs":["3*x^2"],"vars":["x"]}},
+     {"explain":"Beide Seiten stimmen für alle $x \\neq 0$ überein.","work":"3x^2 = 3x^2 \\;\\checkmark","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+    ]},
+    {"title":"Schwingung prüfen","problem":"Zeige, dass $y = 4\\sin(3t)$ die DGL $y'' = -9y$ löst.","result":"$y'' = -36\\sin(3t) = -9y$: Lösung.","steps":[
+     {"explain":"Erste Ableitung mit Kettenregel.","work":"y' = 12\\cos(3t)","check":{"prompt":"Berechne $y'$.","kind":"expression","exprs":["12*cos(3*t)"],"vars":["t"]}},
+     {"explain":"Zweite Ableitung.","work":"y'' = -36\\sin(3t)","check":{"prompt":"Berechne $y''$.","kind":"expression","exprs":["-36*sin(3*t)"],"vars":["t"]}},
+     {"explain":"Rechte Seite berechnen.","work":"-9y = -9 \\cdot 4\\sin(3t) = -36\\sin(3t)","check":{"prompt":"Berechne $-9y$.","kind":"expression","exprs":["-36*sin(3*t)"],"vars":["t"]}},
+     {"explain":"Beide Seiten sind für alle $t$ gleich.","work":"-36\\sin(3t) = -36\\sin(3t) \\;\\checkmark","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+    ]},
+    {"title":"Ansatz einsetzen: passende Exponenten","problem":"Für welche $k$ ist $y = e^{kt}$ eine Lösung von $y'' + y' - 6y = 0$?","result":"$k = 2$ oder $k = -3$.","steps":[
+     {"explain":"Ableitungen von $e^{kt}$ bilden.","work":"y' = k\\,e^{kt}, \\quad y'' = k^2 e^{kt}","check":{"prompt":"Berechne $y''$ (in $k$ und $t$).","kind":"expression","exprs":["k^2*exp(k*t)"],"vars":["k","t"]}},
+     {"explain":"Einsetzen und $e^{kt}$ ausklammern.","work":"(k^2 + k - 6)\\,e^{kt} = 0","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}},
+     {"explain":"Da $e^{kt} > 0$ ist, muss die Klammer null sein.","work":"k^2 + k - 6 = (k - 2)(k + 3) = 0","check":{"prompt":"Welche $k$ lösen $k^2 + k - 6 = 0$?","kind":"set","exprs":["2","-3"],"vars":[]}},
+     {"explain":"Probe mit $k = 2$: $4 + 2 - 6 = 0$. Mit $k = -3$: $9 - 3 - 6 = 0$.","work":"k \\in \\{2, -3\\}","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+    ]},
+    {"title":"Anfangswertproblem 2. Ordnung","problem":"Bestätige, dass $y = 4e^{-0.5t} - 3e^{-t}$ die DGL $y'' + 1.5y' + 0.5y = 0$ mit $y(0) = 1$ und $y'(0) = 1$ löst.","result":"DGL und beide Anfangswerte sind erfüllt: $y$ löst das Anfangswertproblem.","steps":[
+     {"explain":"Erste Ableitung bilden.","work":"y' = -2e^{-0.5t} + 3e^{-t}","check":{"prompt":"Berechne $y'$.","kind":"expression","exprs":["-2*exp(-0.5*t)+3*exp(-t)"],"vars":["t"]}},
+     {"explain":"Zweite Ableitung bilden.","work":"y'' = e^{-0.5t} - 3e^{-t}","check":{"prompt":"Berechne $y''$.","kind":"expression","exprs":["exp(-0.5*t)-3*exp(-t)"],"vars":["t"]}},
+     {"explain":"Einsetzen und die Koeffizienten von $e^{-0.5t}$ sammeln.","work":"1 + 1.5 \\cdot (-2) + 0.5 \\cdot 4 = 1 - 3 + 2 = 0","check":{"prompt":"Welcher Koeffizient steht vor $e^{-0.5t}$?","kind":"number","exprs":["0"],"vars":[]}},
+     {"explain":"Die Koeffizienten von $e^{-t}$ sammeln.","work":"-3 + 1.5 \\cdot 3 + 0.5 \\cdot (-3) = -3 + 4.5 - 1.5 = 0","check":{"prompt":"Welcher Koeffizient steht vor $e^{-t}$?","kind":"number","exprs":["0"],"vars":[]}},
+     {"explain":"Die linke Seite ist für alle $t$ null. Jetzt den ersten Anfangswert prüfen.","work":"y(0) = 4 - 3 = 1 \\;\\checkmark","check":{"prompt":"Berechne $y(0)$.","kind":"number","exprs":["1"],"vars":[]}},
+     {"explain":"Zweiten Anfangswert prüfen.","work":"y'(0) = -2 + 3 = 1 \\;\\checkmark","check":{"prompt":"Berechne $y'(0)$.","kind":"number","exprs":["1"],"vars":[]}}
+    ]}
+   ],
+   "templates":[
+    {"id":"t1","title":"Exponentialansatz bei y' = ay","skill":"Exponentialfunktion in DGL 1. Ordnung einsetzen","difficulty":1,"text":"Für welches $k$ ist $y = e^{kx}$ eine Lösung von $y' = {a:c}y$?","params":[{"name":"a","min":-6,"max":6,"step":1,"exclude":[0]}],"derived":[],"constraints":[],"answers":[{"label":"k","kind":"number","exprs":["a"],"vars":[],"display":"{a}"}],"hint":"Leite $y = e^{kx}$ ab und setze ein.","steps":["Linke Seite: $y' = k\\,e^{kx}$.","Rechte Seite: ${a:c}y = {a:c}e^{kx}$.","Gleichheit $k\\,e^{kx} = {a}\\,e^{kx}$ für alle $x$ gilt genau dann, wenn $k = {a}$."]},
+    {"id":"t2","title":"Konstante aus dem Anfangswert","skill":"Anfangswert erfüllen","difficulty":1,"text":"Jede Funktion $y = C\\,e^{ {a:c}x}$ löst $y' = {a:c}y$. Bestimme $C$ so, dass $y(0) = {y0}$.","params":[{"name":"a","min":-5,"max":5,"step":1,"exclude":[0]},{"name":"y0","min":-9,"max":9,"step":1,"exclude":[0]}],"derived":[],"constraints":[],"answers":[{"label":"C","kind":"number","exprs":["y0"],"vars":[],"display":"{y0}"}],"hint":"Setze $x = 0$ ein; $e^0 = 1$.","steps":["Setze $x = 0$ ein: $y(0) = C\\,e^{0} = C$.","Bedingung: $C = {y0}$.","Die gesuchte Lösung ist $y = {y0}\\,e^{ {a:c}x}$."]},
+    {"id":"t3","title":"Passender Exponent bei Potenzfunktionen","skill":"Potenzfunktion in DGL einsetzen","difficulty":1,"text":"Für welchen Exponenten $n$ ist $y = x^n$ $(x > 0)$ eine Lösung von $x\\,y' = {k}y$?","params":[{"name":"k","min":2,"max":7,"step":1,"exclude":[]}],"derived":[],"constraints":[],"answers":[{"label":"n","kind":"number","exprs":["k"],"vars":[],"display":"{k}"}],"hint":"Berechne $y' = n\\,x^{n-1}$ und multipliziere mit $x$.","steps":["Ableitung: $y' = n\\,x^{n-1}$.","Linke Seite: $x\\,y' = n\\,x^n$.","Rechte Seite: ${k}y = {k}x^n$.","Gleichheit für alle $x > 0$ genau dann, wenn $n = {k}$."]},
+    {"id":"t4","title":"Rest berechnen: keine Lösung","skill":"Widerlegen durch Einsetzen","difficulty":2,"text":"Prüfe, ob $y = x^{ {n}}$ die DGL $x\\,y' = {k:c}y$ löst. Berechne dazu den Rest $R = x\\,y' - {k:c}y$ an der Stelle $x = 2$.","params":[{"name":"n","min":2,"max":5,"step":1,"exclude":[]},{"name":"k","min":1,"max":5,"step":1,"exclude":[]}],"derived":[],"constraints":["n != k"],"answers":[{"label":"R","kind":"number","exprs":["(n-k)*2^n"],"vars":[],"display":"{=(n-k)*2^n}"}],"hint":"Leite ab, setze ein und fasse $x^{ {n}}$ zusammen.","steps":["Ableitung: $y' = {n}x^{ {=n-1}}$.","Linke Seite: $x\\,y' = {n}x^{ {n}}$.","Rest: $R = {n}x^{ {n}} - {k:c}x^{ {n}} = ({=n-k})\\,x^{ {n}}$.","An der Stelle $x = 2$: $R = ({=n-k}) \\cdot 2^{ {n}} = {=(n-k)*2^n}$.","Da $R \\neq 0$, ist $y = x^{ {n}}$ keine Lösung."]},
+    {"id":"t5","title":"Schwingungsgleichung prüfen","skill":"Sinusfunktion in DGL 2. Ordnung einsetzen","difficulty":1,"text":"Für welche Zahl $c$ ist $y(t) = {A:c}\\sin({w}t)$ eine Lösung von $y'' = -c\\,y$?","params":[{"name":"A","min":1,"max":5,"step":1,"exclude":[]},{"name":"w","min":2,"max":6,"step":1,"exclude":[]}],"derived":[],"constraints":[],"answers":[{"label":"c","kind":"number","exprs":["w^2"],"vars":[],"display":"{=w^2}"}],"hint":"Leite zweimal ab und vergleiche mit $y$.","steps":["Erste Ableitung: $y' = {=A*w}\\cos({w}t)$.","Zweite Ableitung: $y'' = -{=A*w*w}\\sin({w}t)$.","Das ist $-{=w*w} \\cdot {A:c}\\sin({w}t) = -{=w*w}\\,y$.","Also gilt $y'' = -c\\,y$ für alle $t$ mit $c = {=w*w}$."]},
+    {"id":"t6","title":"Koeffizient so wählen, dass e^{rt} passt","skill":"Exponentialansatz in DGL 2. Ordnung","difficulty":3,"text":"Bestimme $q$ so, dass $y(t) = e^{ {r:c}t}$ eine Lösung von $y'' {p:c+}y' + q\\,y = 0$ ist.","params":[{"name":"r","min":-4,"max":4,"step":1,"exclude":[0]},{"name":"p","min":-5,"max":5,"step":1,"exclude":[0]}],"derived":[{"name":"q","expr":"-(r*r)-p*r"}],"constraints":["q != 0"],"answers":[{"label":"q","kind":"number","exprs":["q"],"vars":[],"display":"{q}"}],"hint":"Berechne $y'$ und $y''$, setze ein und klammere $e^{ {r:c}t}$ aus.","steps":["Ableitungen: $y' = {r}\\,e^{ {r:c}t}$ und $y'' = {=r*r}\\,e^{ {r:c}t}$.","Einsetzen: $\\left({=r*r} + ({p})({r}) + q\\right)e^{ {r:c}t} = 0$.","Da $e^{ {r:c}t} > 0$: ${=r*r} + ({=p*r}) + q = 0$.","Also $q = {q}$.","Probe: ${=r*r} + ({=p*r}) + ({q}) = 0$."]},
+    {"id":"t7","title":"Anfangswertproblem 2. Ordnung","skill":"Konstanten aus zwei Anfangswerten bestimmen","difficulty":3,"text":"Die Funktionen $y(t) = C_1e^{ {r1:c}t} + C_2e^{ {r2:c}t}$ lösen $y'' {p:c+}y' {q:+}y = 0$. Bestimme $C_1$ und $C_2$ aus $y(0) = {y0}$ und $y'(0) = {v0}$.","params":[{"name":"r1","min":-4,"max":-1,"step":1,"exclude":[]},{"name":"r2","min":-4,"max":-1,"step":1,"exclude":[]},{"name":"C1","min":-3,"max":3,"step":1,"exclude":[0]},{"name":"C2","min":-3,"max":3,"step":1,"exclude":[0]}],"derived":[{"name":"p","expr":"-(r1+r2)"},{"name":"q","expr":"r1*r2"},{"name":"y0","expr":"C1+C2"},{"name":"v0","expr":"C1*r1+C2*r2"}],"constraints":["r1 < r2"],"answers":[{"label":"C_1","kind":"number","exprs":["C1"],"vars":[],"display":"{C1}"},{"label":"C_2","kind":"number","exprs":["C2"],"vars":[],"display":"{C2}"}],"hint":"Setze $t = 0$ in $y$ und in $y'$ ein: Das gibt zwei Gleichungen.","steps":["Kurze Probe der DGL: $e^{\\lambda t}$ mit $\\lambda^2 {p:c+}\\lambda {q:+} = (\\lambda - ({r1}))(\\lambda - ({r2})) = 0$, also passen $\\lambda = {r1}$ und $\\lambda = {r2}$.","$y(0) = C_1 + C_2 = {y0}$.","$y'(t) = {r1}C_1e^{ {r1:c}t} + ({r2})C_2e^{ {r2:c}t}$, also $y'(0) = {r1}C_1 + ({r2})C_2 = {v0}$.","Erste Gleichung mal $({r2})$ abziehen: $({=r1-r2})\\,C_1 = {=v0-r2*y0}$.","$C_1 = {C1}$ und $C_2 = {y0} - ({C1}) = {C2}$."]}
+   ]}
+ }]}]}

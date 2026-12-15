@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Plattentektonik","emoji":"🌋","summary":"Wie sich die Lithosphärenplatten bewegen und warum an ihren Grenzen Vulkane, Erdbeben und Gebirge entstehen.","sources":[{"kind":"url","name":"Plattentektonik – Wikipedia","url":"https://de.wikipedia.org/wiki/Plattentektonik"}]},
+"groups":[{"title":"Grundzüge der Plattentektonik","blocks":[{
+"title":"Platten, Grenzen und ihre Folgen","emoji":"🌍","lernziele":["geographie-09"],
+"sources":[{"source":1,"location":"Plattengrenzen, Antriebskräfte, Geschichte"}],
+"overview":[
+"Die **Lithosphäre** ist die starre Aussenhülle der Erde. Sie besteht aus Erdkruste und oberstem Erdmantel. Sie ist in Platten zerbrochen. Diese Platten driften auf der zähflüssigen **Asthenosphäre**.",
+"Es gibt **sieben grosse Platten**: Nordamerikanische, Südamerikanische, Eurasische, Afrikanische, Antarktische, Australische und Pazifische Platte. Dazu kommen kleinere wie Nazca-, Cocos- oder Arabische Platte. Die Platten bewegen sich um **2 bis 20 cm pro Jahr**.",
+"Was treibt die Platten an? Beim **Slab Pull** zieht die kalte, schwere abtauchende Platte den Rest hinter sich her. Beim **Ridge Push** drückt die erhöhte junge Kruste am Mittelozeanischen Rücken seitlich weg. Auch Mantelkonvektion wird diskutiert. Die genaue Ursache ist noch nicht vollständig geklärt.",
+"An den Grenzen passiert das Spannende. An **divergenten** Grenzen weichen Platten auseinander und neue Lithosphäre entsteht. An **konvergenten** Grenzen stossen sie zusammen: Eine Platte taucht ab (Subduktion) oder Kontinente kollidieren. An **Transformstörungen** gleiten Platten seitlich aneinander vorbei.",
+"Darum liegen die meisten **Vulkane und Erdbeben** an Plattengrenzen, etwa am Pazifischen Feuerring. Bei Kontinentkollisionen entstehen **Faltengebirge**. Ausnahme sind Hotspots wie Hawaii: Dort steigt ein Mantelplume mitten in einer Platte auf."
+],
+"intro":{"hook":"Der Boden unter dir fühlt sich fest an. Trotzdem wandert er gerade – etwa so schnell, wie deine Fingernägel wachsen.","why":"Plattentektonik erklärt auf einen Schlag, wo Vulkane ausbrechen, wo die Erde bebt und wie Gebirge wie der Himalaya entstehen.","goals":["You can die drei Typen von Plattengrenzen mit je einem Beispiel nennen.","You can erklären, warum Vulkane und Erdbeben meist an Plattengrenzen liegen.","You can Subduktion, Kollision und Hotspot voneinander unterscheiden."]},
+"keyPoints":[
+"Die Lithosphäre (Kruste + oberster Mantel) ist in Platten geteilt, die auf der Asthenosphäre driften.",
+"Divergente Grenze: Platten weichen auseinander, neue Lithosphäre entsteht (Mittelatlantischer Rücken).",
+"Konvergente Grenze: Subduktion mit Tiefseerinne und Vulkanbogen (Anden) oder Kollision mit Faltengebirge (Himalaya).",
+"Transformgrenze: Platten gleiten seitlich vorbei, typisch sind Erdbeben (San-Andreas-Verwerfung).",
+"Wichtige Antriebe sind Slab Pull und Ridge Push; Mantelkonvektion wird ebenfalls diskutiert.",
+"Hotspots wie Hawaii liegen nicht an Plattengrenzen; ein Mantelplume erzeugt dort Vulkanketten."
+],
+"examples":[
+{"concept":"Divergente Grenze","example":"Island liegt auf dem Mittelatlantischen Rücken. Hier weichen Nordamerikanische und Eurasische Platte auseinander. Auch der Ostafrikanische Graben ist eine solche Riftzone."},
+{"concept":"Subduktion (Andentyp)","example":"Vor Südamerika taucht ozeanische Kruste unter den Kontinent ab. Es entstehen eine Tiefseerinne und die Vulkankette der Anden."},
+{"concept":"Kollision","example":"Indien stösst gegen Eurasien. Keine Platte taucht richtig ab, die Kruste wird gestaucht. So wächst der Himalaya."},
+{"concept":"Transformstörung","example":"In Kalifornien gleiten Pazifische und Nordamerikanische Platte an der San-Andreas-Verwerfung aneinander vorbei. Das verhakt sich und löst Erdbeben aus."}
+],
+"story":{"title":"Reise entlang der Plattengrenzen","setting":"Du bist Geologin oder Geologe auf Weltreise. An jedem Ort musst du bestimmen, was unter deinen Füssen passiert.","ending":"Du hast alle Grenztypen erkannt. Jetzt siehst du auf jeder Weltkarte, wo die Erde arbeitet.",
+"scenes":[
+{"heading":"Island","narration":["Du stehst in einer langen Spalte. Links von dir gehört der Boden zu Nordamerika, rechts zu Eurasien. Lava hat hier frische Kruste gebildet."],"challenge":{"prompt":"Welcher Grenztyp liegt hier vor?","options":["Transformgrenze","Divergente Grenze","Kollisionsgrenze"],"answer":1,"explain":"Island liegt auf dem Mittelatlantischen Rücken. Die Platten weichen auseinander, neue Lithosphäre entsteht."}},
+{"heading":"Anden","narration":["Vor der Küste Chiles ist das Meer extrem tief. Im Inland reihen sich Vulkane wie Perlen auf einer Kette."],"challenge":{"prompt":"Was erklärt Tiefseerinne und Vulkankette zusammen?","options":["Ozeanische Kruste taucht unter den Kontinent ab","Zwei Kontinente kollidieren","Ein Hotspot liegt unter der Platte"],"answer":0,"explain":"Das ist Subduktion vom Andentyp. Die abtauchende Platte bildet die Rinne, ihre Wasserabgabe nährt den Vulkanbogen."}},
+{"heading":"Himalaya","narration":["Du kletterst auf über 8000 Meter. In den Gesteinen findest du gefaltete Schichten. Vulkane siehst du kaum."],"challenge":{"prompt":"Wie ist dieses Gebirge entstanden?","options":["Durch einen Hotspot","Durch seitliches Vorbeigleiten","Durch die Kollision von Indien mit Eurasien"],"answer":2,"explain":"Kontinentkollision staucht die Kruste. So entstehen Faltengebirge (Orogenese)."}},
+{"heading":"Kalifornien","narration":["Ein Zaun ist seit dem letzten Beben um einige Meter seitlich versetzt. Hier verläuft die San-Andreas-Verwerfung."],"challenge":{"prompt":"Was geschieht an dieser Grenze?","options":["Platten weichen auseinander","Platten gleiten seitlich aneinander vorbei","Eine Platte taucht ab"],"answer":1,"explain":"Das ist eine konservative Grenze (Transformstörung). Lithosphäre wird weder gebildet noch vernichtet."}},
+{"heading":"Hawaii","narration":["Du stehst auf einer Vulkaninsel mitten in der Pazifischen Platte. Die nächste Plattengrenze ist Tausende Kilometer entfernt."],"challenge":{"prompt":"Warum gibt es hier trotzdem Vulkane?","options":["Ein Mantelplume (Hotspot) steigt auf","Hier verläuft ein Mittelozeanischer Rücken","Eine Platte subduziert"],"answer":0,"explain":"Hotspots sind nicht an Plattengrenzen gebunden. Die Platte wandert darüber, so entsteht eine Vulkankette."}}
+]},
+"terms":[
+{"term":"Lithosphäre","definition":"Starre Aussenschicht aus Erdkruste und oberstem Erdmantel; in Platten gegliedert."},
+{"term":"Asthenosphäre","definition":"Zähfliessende Schicht des Erdmantels, auf der die Lithosphärenplatten driften."},
+{"term":"Subduktion","definition":"Abtauchen einer Lithosphärenplatte unter eine andere an einer konvergenten Grenze."},
+{"term":"Transformstörung","definition":"Konservative Plattengrenze, an der Platten seitlich aneinander vorbeigleiten."},
+{"term":"Slab Pull","definition":"Plattenzug: Die kalte, schwere abtauchende Platte zieht den Rest der Platte nach."},
+{"term":"Hotspot","definition":"Vulkanisch aktive Stelle über einem Mantelplume, unabhängig von Plattengrenzen."},
+{"term":"Orogenese","definition":"Gebirgsbildung, etwa durch die Kollision von Kontinenten."}
+],
+"facts":[
+{"statement":"Die Pazifische Platte bewegt sich etwa 10 cm pro Jahr.","isTrue":true,"explain":"Die Quelle nennt rund 10 cm pro Jahr."},
+{"statement":"An divergenten Grenzen wird Lithosphäre vernichtet.","isTrue":false,"explain":"Dort entsteht neue Lithosphäre. Vernichtet wird sie bei der Subduktion."},
+{"statement":"Der Himalaya entstand durch die Kollision von Indien mit Eurasien.","isTrue":true,"explain":"Das ist das Standardbeispiel einer Kontinentkollision."},
+{"statement":"Die San-Andreas-Verwerfung ist eine divergente Grenze.","isTrue":false,"explain":"Sie ist eine Transformstörung: Die Platten gleiten seitlich vorbei."},
+{"statement":"Hotspots wie Hawaii liegen nicht an Plattengrenzen.","isTrue":true,"explain":"Ein Mantelplume erzeugt Vulkane mitten in der Platte."},
+{"statement":"Es gibt sieben grosse Lithosphärenplatten.","isTrue":true,"explain":"Nordamerika, Südamerika, Eurasien, Afrika, Antarktis, Australien und Pazifik."},
+{"statement":"Der älteste Ozeanboden ist über eine Milliarde Jahre alt.","isTrue":false,"explain":"Kein Ozeanboden ist älter als etwa 200 Millionen Jahre."},
+{"statement":"Wegener konnte die Ursache der Kontinentaldrift überzeugend erklären.","isTrue":false,"explain":"Er fand keinen überzeugenden Antrieb. Darum wurde seine Idee lange abgelehnt."}
+],
+"quiz":[
+{"question":"Woraus besteht die Lithosphäre?","options":["Nur aus der Erdkruste","Aus dem äusseren Erdkern","Aus Erdkruste und oberstem Erdmantel","Aus der Asthenosphäre"],"answer":2,"explain":"Die Lithosphäre umfasst Kruste und obersten Mantel."},
+{"question":"Welches Beispiel zeigt eine divergente Plattengrenze?","options":["Ostafrikanischer Graben","Himalaya","Anden","San-Andreas-Verwerfung"],"answer":0,"explain":"Im Ostafrikanischen Graben bricht ein Kontinent auseinander."},
+{"question":"Was beschreibt Ridge Push?","options":["Die abtauchende Platte zieht den Rest nach","Die erhöhte junge Kruste am Rücken drückt seitlich weg","Ein Hotspot hebt die Platte an","Gezeiten verschieben die Kontinente"],"answer":1,"explain":"Ridge Push heisst Rückendruck vom Mittelozeanischen Rücken."},
+{"question":"Wo liegen die meisten Vulkane und Erdbeben?","options":["Mitten in Kontinenten","Gleichmässig verteilt","Nur an Hotspots","An Plattengrenzen"],"answer":3,"explain":"Plattengrenzen sind die aktivsten Zonen, z. B. der Pazifische Feuerring."},
+{"question":"Wie schnell bewegen sich die grossen Platten etwa?","options":["2 bis 20 cm pro Jahr","2 bis 20 m pro Jahr","Einige Millimeter pro Jahrhundert","Einige km pro Jahr"],"answer":0,"explain":"Messungen ergeben 2 bis 20 cm pro Jahr."},
+{"question":"Wer veröffentlichte 1915 ein Buch zur Kontinentaldrift und prägte den Begriff Pangaea?","options":["Arthur Holmes","Harry Hess","Alfred Wegener","Tuzo Wilson"],"answer":2,"explain":"Alfred Wegener: \"Die Entstehung der Kontinente und Ozeane\" (1915)."}
+],
+"cloze":[
+{"sentence":"Die Lithosphärenplatten driften auf der zähfliessenden ___.","answer":"Asthenosphäre","hint":"Schicht im oberen Mantel"},
+{"sentence":"Beim Abtauchen einer Platte spricht man von ___.","answer":"Subduktion","hint":"konvergente Grenze"},
+{"sentence":"Island liegt auf dem Mittelatlantischen ___.","answer":"Rücken","hint":"divergente Grenze im Ozean"},
+{"sentence":"Die kalte, schwere abtauchende Platte erzeugt den Antrieb namens ___.","answer":"Slab Pull","hint":"Plattenzug"},
+{"sentence":"Hawaii liegt über einem ___.","answer":"Hotspot","hint":"Mantelplume"}
+],
+"sequences":[{"prompt":"Ordne die Vorgänge an einer Subduktionszone vom Andentyp.","items":["Ozeanische Platte bewegt sich auf den Kontinent zu","Die Platte taucht an der Tiefseerinne ab","Die abtauchende Platte gibt Wasser ab","Es bildet sich ein Vulkanbogen"]}],
+"exam":[
+{"question":"Vor einer Küste liegt eine Tiefseerinne, landeinwärts eine Vulkankette, und es gibt Erdbeben in zunehmender Tiefe. Welche Situation liegt vor?","options":["Transformstörung","Subduktionszone","Divergente Riftzone","Hotspot"],"answer":1,"explain":"Rinne, Vulkanbogen und eine schräg abtauchende Erdbebenzone (Wadati-Benioff-Zone) zeigen Subduktion."},
+{"question":"Warum gibt es im Himalaya kaum Vulkane, in den Anden aber viele?","options":["Der Himalaya liegt auf einem Hotspot","In den Anden gleiten Platten seitlich vorbei","Im Himalaya kollidieren zwei Kontinente; in den Anden subduziert ozeanische Kruste","Der Himalaya ist älter"],"answer":2,"explain":"Vulkanbögen entstehen durch Subduktion. Bei der Kollision wird die Kruste vor allem gefaltet."},
+{"question":"Warum gibt es keinen Ozeanboden, der älter als etwa 200 Millionen Jahre ist?","options":["Ozeanboden wird bei der Subduktion wieder vernichtet","Ozeane sind erst seit 200 Millionen Jahren mit Wasser gefüllt","Ozeanboden verwittert schnell","Ältere Böden liegen unter dem Eis"],"answer":0,"explain":"Neue Kruste entsteht an Rücken, alte taucht an Subduktionszonen ab."},
+{"question":"Die Vulkane der Hawaii-Emperor-Kette werden nach Nordwesten immer älter. Was folgt daraus?","options":["Der Hotspot wandert schnell nach Nordwesten","Es handelt sich um eine Subduktionszone","Die Vulkane entstanden alle gleichzeitig","Die Pazifische Platte wandert über einen Hotspot hinweg"],"answer":3,"explain":"Die Platte bewegt sich über den Plume. Jeder neue Vulkan entsteht über dem Hotspot und wird danach weggetragen."},
+{"question":"Welcher Befund stützte ab etwa 1960 die Idee des Seafloor-Spreading?","options":["Gleiche Fossilien in Europa und Asien","Magnetische Streifenmuster am Ozeanboden","Die Form der Alpen","Gleich hohe Meeresspiegel weltweit"],"answer":1,"explain":"Streifenmuster und jüngere Sedimente nahe den Rücken zeigen, dass dort neuer Boden entsteht."},
+{"question":"Was unterscheidet eine Transformstörung von den anderen Grenztypen?","options":["Dort entstehen die grössten Vulkane","Dort entstehen Faltengebirge","Lithosphäre wird dort weder gebildet noch vernichtet","Dort taucht immer ozeanische Kruste ab"],"answer":2,"explain":"Bei konservativen Grenzen gleiten die Platten nur seitlich vorbei."}
+]
+}]}]}

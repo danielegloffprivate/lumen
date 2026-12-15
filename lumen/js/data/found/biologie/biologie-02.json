@@ -1,0 +1,244 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Wie Enzyme funktionieren",
+    "emoji": "🧬",
+    "summary": "Enzyme sind Biokatalysatoren: Sie senken die Aktivierungsenergie, binden ihr Substrat im aktiven Zentrum und arbeiten nur unter passenden Bedingungen. Temperatur, pH, Substratmenge und Hemmstoffe steuern ihre Aktivität.",
+    "sources": [
+      { "kind": "url", "name": "Enzym – Wikipedia", "url": "https://de.wikipedia.org/wiki/Enzym" },
+      { "kind": "url", "name": "Enzyme – Schülerlexikon Chemie Abitur | Lernhelfer", "url": "https://www.lernhelfer.de/schuelerlexikon/chemie-abitur/artikel/enzyme" },
+      { "kind": "url", "name": "Pepsin – Wikipedia", "url": "https://de.wikipedia.org/wiki/Pepsin" }
+    ]
+  },
+  "groups": [ { "title": "Enzyme: Bau, Wirkung und Einflüsse", "blocks": [
+    {
+      "title": "Biokatalysator mit Schloss: aktives Zentrum und Spezifität",
+      "emoji": "🔑",
+      "lernziele": ["biologie-02"],
+      "sources": [ { "source": 1, "location": "Definition; Aufbau; Funktion (Energetische Grundlagen, Aktives Zentrum)" }, { "source": 2, "location": "Stoffwechsel und Biokatalyse: Enzyme" } ],
+      "overview": [
+        "Ein Enzym ist ein **Biokatalysator**. Es beschleunigt eine bestimmte chemische Reaktion im Organismus. Ohne Enzym läuft die Reaktion auch, aber viel langsamer.",
+        "Enzyme senken die **Aktivierungsenergie**. Sie stabilisieren den Übergangszustand der Reaktion. Die freie Reaktionsenthalpie ΔG ändern sie nicht. Das Enzym wird nicht verbraucht.",
+        "Das Substrat bindet im **aktiven Zentrum**. So entsteht der Enzym-Substrat-Komplex. Danach wird das Substrat umgesetzt, die Produkte werden freigesetzt, und das Enzym ist wieder frei für das nächste Substrat.",
+        "Zwei Modelle erklären die Passform: das **Schlüssel-Schloss-Prinzip** (Emil Fischer, 1894) und das **Induced-Fit-Modell** (Daniel Koshland, 1958). Beim Induced Fit passt sich das aktive Zentrum erst beim Binden an das Substrat an."
+      ],
+      "intro": {
+        "hook": "In deinem Körper laufen Reaktionen bei nur 37 °C blitzschnell ab, die im Reagenzglas ewig dauern würden. Der Trick heisst Enzym.",
+        "why": "Ohne Enzyme gäbe es keinen Stoffwechsel: keine Verdauung, keine Glykolyse, keine DNA-Replikation. Wer Enzyme versteht, versteht, wie Zellen chemisch arbeiten.",
+        "goals": [
+          "Du kannst erklären, warum ein Enzym eine Reaktion beschleunigt (Aktivierungsenergie).",
+          "Du kannst den Ablauf einer Enzymreaktion über den Enzym-Substrat-Komplex beschreiben.",
+          "Du kannst Schlüssel-Schloss-Prinzip und Induced Fit unterscheiden.",
+          "Du kannst Substratspezifität und Wirkungsspezifität an Beispielen erklären."
+        ]
+      },
+      "keyPoints": [
+        "Enzyme sind meist Proteine; Ausnahmen sind katalytisch aktive RNA-Moleküle (Ribozyme).",
+        "Enzyme senken die Aktivierungsenergie, ändern aber ΔG der Reaktion nicht und werden nicht verbraucht.",
+        "Das aktive Zentrum wird von Teilen der gefalteten Polypeptidkette gebildet, oft von funktionellen Gruppen benachbarter Aminosäuren.",
+        "Das Substrat bindet über Wasserstoffbrücken, elektrostatische Wechselwirkungen und hydrophobe Effekte.",
+        "Zyklus: Substrat binden → Enzym-Substrat-Komplex → Umsetzung → Produkte freisetzen → Enzym wieder frei.",
+        "Substratspezifität: welches Substrat. Wirkungsspezifität: welche Reaktion.",
+        "Viele Enzyme brauchen einen Cofaktor: Apoenzym + Cofaktor = Holoenzym. Metallionen wie Mg, Zn oder Fe helfen oft, das aktive Zentrum zu formen."
+      ],
+      "examples": [
+        { "concept": "Biokatalyse", "example": "Saccharase spaltet Saccharose mit Wasser in Glucose und Fructose – im Körper in Sekunden." },
+        { "concept": "Substratspezifität", "example": "Glucokinase akzeptiert Glucose, aber nicht deren Stereoisomer Galactose." },
+        { "concept": "Geringere Substratspezifität", "example": "Alkoholdehydrogenase setzt neben Ethanol auch andere Alkohole um." },
+        { "concept": "Metallion als Cofaktor", "example": "Die Carboanhydrase enthält Zink, die Lipoxygenase Eisen." },
+        { "concept": "Ribozym", "example": "Nicht jedes Enzym ist ein Protein: Ribozyme sind katalytisch aktive RNA-Moleküle." },
+        { "concept": "Namensgebung", "example": "Enzymnamen enden meist auf -ase: Hydrolasen, Proteasen, Oxidasen. Alte Namen wie Pepsin und Trypsin sind geblieben." }
+      ],
+      "story": {
+        "title": "Eine Nacht in der Enzym-Fabrik",
+        "setting": "Du bist Schichtleiterin in einer Zelle. Deine Maschinen: Enzyme. Deine Aufgabe: den Laden am Laufen halten.",
+        "ending": "Die Schicht ist vorbei. Du weisst jetzt, warum deine Maschinen so schnell und so wählerisch sind.",
+        "scenes": [
+          { "heading": "Der Berg vor der Reaktion", "narration": ["Ein Saccharose-Molekül soll gespalten werden. Allein schafft es den Energieberg kaum. Die Saccharase stabilisiert den Übergangszustand. Der Berg wird kleiner, die Reaktion läuft in Sekunden."],
+            "challenge": { "prompt": "Was genau verändert das Enzym?", "options": ["Es senkt die Aktivierungsenergie.", "Es macht ΔG der Reaktion negativer.", "Es liefert die Energie für die Reaktion."], "answer": 0, "explain": "Enzyme senken die Aktivierungsenergie. ΔG bleibt gleich.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Das Andocken", "narration": ["Das Substrat gleitet ins aktive Zentrum. Wasserstoffbrücken und elektrostatische Kräfte halten es fest. Für einen Moment sind beide ein Komplex."],
+            "challenge": { "prompt": "Wie heisst dieser Zwischenzustand?", "options": ["Holoenzym", "Enzym-Substrat-Komplex", "Apoenzym"], "answer": 1, "explain": "Bindet das Substrat im aktiven Zentrum, entsteht der Enzym-Substrat-Komplex.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Schlüssel oder Handschuh?", "narration": ["Ein Kollege sagt: «Das aktive Zentrum ist starr, wie ein Schloss.» Du zeigst ihm Messdaten: Bei vielen Enzymen ändert das Zentrum seine Form erst, wenn das Substrat bindet – wie ein Handschuh, der sich der Hand anpasst."],
+            "challenge": { "prompt": "Welches Modell beschreibst du?", "options": ["Schlüssel-Schloss-Prinzip", "Wirkungsspezifität", "Induced-Fit-Modell"], "answer": 2, "explain": "Induced Fit (Koshland, 1958): Das aktive Zentrum passt sich beim Binden an.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Der falsche Zucker", "narration": ["Galactose taucht an der Glucokinase auf. Sie sieht Glucose sehr ähnlich. Trotzdem: Die Glucokinase lehnt ab."],
+            "challenge": { "prompt": "Welche Eigenschaft zeigt die Glucokinase hier?", "options": ["Substratspezifität", "Wirkungsspezifität", "Denaturierung"], "answer": 0, "explain": "Sie akzeptiert nur ein bestimmtes Substrat: Substratspezifität.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Viele Gäste, eine Reaktion", "narration": ["Die Alkoholdehydrogenase nimmt verschiedene Alkohole an. Aber sie führt immer dieselbe Art Reaktion aus."],
+            "challenge": { "prompt": "Was beschreibt «immer dieselbe Reaktionsart»?", "options": ["Substratspezifität", "Wirkungsspezifität", "Cofaktor"], "answer": 1, "explain": "Wirkungsspezifität: Ein Enzym katalysiert eine bestimmte Reaktion.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Die Maschine ohne Zink", "narration": ["Die Carboanhydrase steht still. Ihr Zink-Ion fehlt. Das Proteingerüst allein ist das Apoenzym. Erst mit Zink ist es komplett."],
+            "challenge": { "prompt": "Wie heisst das komplette Enzym aus Apoenzym und Cofaktor?", "options": ["Holoenzym", "Ribozym", "Substrat"], "answer": 0, "explain": "Apoenzym + Cofaktor = Holoenzym.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+        ]
+      },
+      "terms": [
+        { "term": "Enzym", "definition": "Biologisches Makromolekül, meist ein Protein, das als Katalysator bestimmte Reaktionen beschleunigt." },
+        { "term": "Aktivierungsenergie", "definition": "Energiebarriere einer Reaktion; Enzyme senken sie, indem sie den Übergangszustand stabilisieren." },
+        { "term": "Substrat", "definition": "Der Stoff, den ein Enzym bindet und umsetzt." },
+        { "term": "Aktives Zentrum", "definition": "Bereich des Enzyms, der das Substrat bindet und umsetzt; gebildet von Teilen der gefalteten Kette." },
+        { "term": "Enzym-Substrat-Komplex", "definition": "Verbindung aus Enzym und gebundenem Substrat vor der Umsetzung." },
+        { "term": "Schlüssel-Schloss-Prinzip", "definition": "Modell (Fischer, 1894): Das aktive Zentrum ist zum Substrat komplementär, wie ein Schloss zum Schlüssel." },
+        { "term": "Induced Fit", "definition": "Modell (Koshland, 1958): Das aktive Zentrum nimmt seine passende Form erst beim Binden des Substrats an." },
+        { "term": "Substratspezifität", "definition": "Ein Enzym setzt nur ein bestimmtes Substrat oder wenige Substrate um." },
+        { "term": "Wirkungsspezifität", "definition": "Ein Enzym katalysiert nur eine bestimmte Reaktion." },
+        { "term": "Holoenzym", "definition": "Aktives Enzym aus Apoenzym (Proteinteil) und Cofaktor." }
+      ],
+      "facts": [
+        { "statement": "Enzyme werden bei der Reaktion nicht verbraucht.", "isTrue": true, "explain": "Nach der Reaktion ist das Enzym wieder frei." },
+        { "statement": "Enzyme verändern die freie Reaktionsenthalpie ΔG.", "isTrue": false, "explain": "Sie senken nur die Aktivierungsenergie; ΔG bleibt gleich." },
+        { "statement": "Alle Enzyme sind Proteine.", "isTrue": false, "explain": "Ribozyme sind katalytisch aktive RNA-Moleküle." },
+        { "statement": "Ohne Enzym würde die Reaktion auch ablaufen, nur viel langsamer.", "isTrue": true, "explain": "Enzyme beschleunigen, sie ermöglichen nicht grundsätzlich Neues." },
+        { "statement": "Das Schlüssel-Schloss-Prinzip stammt von Daniel Koshland.", "isTrue": false, "explain": "Es stammt von Emil Fischer (1894); Koshland entwickelte Induced Fit (1958)." },
+        { "statement": "Beim Induced Fit passt sich das aktive Zentrum beim Binden an das Substrat an.", "isTrue": true, "explain": "Die komplementäre Form entsteht erst nach der Bindung." },
+        { "statement": "Glucokinase setzt Glucose und Galactose gleich gut um.", "isTrue": false, "explain": "Sie akzeptiert Glucose, aber nicht Galactose." },
+        { "statement": "Wirkungsspezifität bedeutet, dass ein Enzym eine bestimmte Reaktion katalysiert.", "isTrue": true, "explain": "Es kann dabei trotzdem mehrere Substrate annehmen." },
+        { "statement": "Das Substrat wird im aktiven Zentrum fest durch Atombindungen eingebaut und bleibt dort.", "isTrue": false, "explain": "Es bindet über schwache Wechselwirkungen; die Produkte werden wieder freigesetzt." },
+        { "statement": "Die Carboanhydrase enthält Zink.", "isTrue": true, "explain": "Sie ist ein Metalloenzym." }
+      ],
+      "quiz": [
+        { "question": "Wie beschleunigt ein Enzym eine Reaktion?", "options": ["Es erhöht die Temperatur.", "Es senkt die Aktivierungsenergie.", "Es verschiebt das Gleichgewicht.", "Es liefert ATP."], "answer": 1, "explain": "Es stabilisiert den Übergangszustand und senkt so die Aktivierungsenergie." },
+        { "question": "Wo bindet das Substrat?", "options": ["Im aktiven Zentrum", "Im Cofaktor", "Am Ribosom", "An der Zellmembran"], "answer": 0, "explain": "Das aktive Zentrum bindet und setzt das Substrat um." },
+        { "question": "Wer formulierte das Induced-Fit-Modell?", "options": ["Emil Fischer", "Eduard Buchner", "James Sumner", "Daniel Koshland"], "answer": 3, "explain": "Koshland, 1958." },
+        { "question": "Welche Endung tragen die meisten Enzymnamen?", "options": ["-in", "-ose", "-ase", "-id"], "answer": 2, "explain": "Zum Beispiel Hydrolase, Protease, Oxidase." },
+        { "question": "Was ist ein Holoenzym?", "options": ["Proteinteil ohne Cofaktor", "Apoenzym plus Cofaktor", "Eine RNA mit Katalysefunktion", "Ein gehemmtes Enzym"], "answer": 1, "explain": "Apoenzym + Cofaktor = Holoenzym." },
+        { "question": "Welche Kräfte halten das Substrat im aktiven Zentrum?", "options": ["Nur kovalente Bindungen", "Magnetische Kräfte", "Wasserstoffbrücken, elektrostatische Wechselwirkungen, hydrophobe Effekte", "Keine – es liegt lose daneben"], "answer": 2, "explain": "Die Bindung beruht auf nicht-kovalenten Wechselwirkungen." },
+        { "question": "Saccharase spaltet Saccharose in …", "options": ["Glucose und Fructose", "Glucose und Galactose", "zwei Glucose", "Aminosäuren"], "answer": 0, "explain": "Saccharose + Wasser → Glucose + Fructose." }
+      ],
+      "cloze": [
+        { "sentence": "Enzyme senken die ___ einer Reaktion.", "answer": "Aktivierungsenergie", "hint": "Energieberg" },
+        { "sentence": "Das Substrat bindet im ___ Zentrum.", "answer": "aktiven", "hint": "Ort der Katalyse" },
+        { "sentence": "Enzym und gebundenes Substrat bilden den Enzym-___-Komplex.", "answer": "Substrat", "hint": "Was gebunden wird" },
+        { "sentence": "Das Schlüssel-Schloss-Prinzip wurde 1894 von Emil ___ beschrieben.", "answer": "Fischer", "hint": "Nachname" },
+        { "sentence": "Katalytisch aktive RNA-Moleküle heissen ___.", "answer": "Ribozyme", "hint": "RNA + Enzym" },
+        { "sentence": "Apoenzym und Cofaktor bilden zusammen das ___.", "answer": "Holoenzym", "hint": "griech. holos = ganz" }
+      ],
+      "sequences": [
+        { "prompt": "Bringe den Ablauf einer Enzymreaktion in die richtige Reihenfolge.", "items": ["Substrat bindet im aktiven Zentrum", "Enzym-Substrat-Komplex entsteht", "Substrat wird umgesetzt", "Produkte werden freigesetzt", "Enzym ist wieder frei"] }
+      ],
+      "exam": [
+        { "question": "Eine Reaktion hat ΔG < 0, läuft aber bei 37 °C kaum ab. Was bewirkt ein passendes Enzym?", "options": ["ΔG wird noch negativer.", "Die Aktivierungsenergie sinkt, die Reaktion läuft schneller.", "Die Reaktion wird endergonisch.", "Das Gleichgewicht verschiebt sich zu den Edukten."], "answer": 1, "explain": "Enzyme senken nur die Aktivierungsenergie; ΔG bleibt unverändert." },
+        { "question": "Worin unterscheiden sich Schlüssel-Schloss-Prinzip und Induced Fit?", "options": ["Nur Induced Fit erklärt Spezifität.", "Beim Schlüssel-Schloss-Prinzip ist das aktive Zentrum vorgeformt, beim Induced Fit passt es sich beim Binden an.", "Beim Induced Fit braucht es kein Substrat.", "Es gibt keinen Unterschied."], "answer": 1, "explain": "Induced Fit gilt als modernere, zutreffendere Vorstellung." },
+        { "question": "Alkoholdehydrogenase setzt verschiedene Alkohole um, katalysiert aber immer dieselbe Reaktionsart. Was trifft zu?", "options": ["Hohe Substratspezifität, keine Wirkungsspezifität", "Geringere Substratspezifität, aber Wirkungsspezifität", "Weder noch", "Sie ist ein Ribozym"], "answer": 1, "explain": "Mehrere Substrate, eine Reaktion: Wirkungsspezifität." },
+        { "question": "Warum ist die räumliche Struktur eines Enzyms entscheidend?", "options": ["Sie bestimmt die Farbe.", "Sie formt das aktive Zentrum, das zum Substrat passen muss.", "Sie bestimmt die Masse des Produkts.", "Sie ist unwichtig, nur die Aminosäurezahl zählt."], "answer": 1, "explain": "Das aktive Zentrum entsteht aus der gefalteten Kette; nur bei passender Form bindet das Substrat." },
+        { "question": "Ein Enzym arbeitet ohne sein Metallion nicht. Wie nennt man den Proteinteil allein?", "options": ["Holoenzym", "Coenzym", "Apoenzym", "Substrat"], "answer": 2, "explain": "Proteinteil = Apoenzym; mit Cofaktor = Holoenzym." },
+        { "question": "Wodurch stabilisiert ein Enzym den Übergangszustand?", "options": ["Durch nicht-kovalente Wechselwirkungen", "Durch Verbrauch von Enzym", "Durch Erhöhung des Drucks", "Durch Änderung von ΔG"], "answer": 0, "explain": "Laut Quelle über nicht-kovalente Wechselwirkungen." },
+        { "question": "Welche Aussage über Katalyse durch Enzyme ist falsch?", "options": ["Enzyme werden nicht verbraucht.", "Enzyme beschleunigen bestimmte Reaktionen.", "Enzyme ermöglichen Reaktionen, die energetisch unmöglich wären, indem sie ΔG ändern.", "Ein Enzym kann nacheinander viele Substratmoleküle umsetzen."], "answer": 2, "explain": "ΔG wird nicht verändert." },
+        { "question": "Galactose ist ein Stereoisomer der Glucose. Warum setzt Glucokinase sie nicht um?", "options": ["Galactose ist zu gross.", "Das aktive Zentrum ist komplementär zu Glucose, nicht zu Galactose.", "Galactose denaturiert das Enzym.", "Glucokinase braucht kein Substrat."], "answer": 1, "explain": "Schon kleine räumliche Unterschiede entscheiden über die Bindung: Substratspezifität." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    },
+    {
+      "title": "Was Enzyme bremst und antreibt: Temperatur, pH, Substrat, Hemmung",
+      "emoji": "🌡️",
+      "lernziele": ["biologie-02"],
+      "sources": [ { "source": 1, "location": "Enzymkinetik; Enzymhemmung; Regulation" }, { "source": 2, "location": "Temperaturabhängigkeit, Penicillin" }, { "source": 3, "location": "Eigenschaften, pH-Optimum" } ],
+      "overview": [
+        "Enzymaktivität hängt von den Bedingungen ab. Wärmer heisst zuerst schneller (**RGT-Regel**). Über dem Optimum **denaturiert** das Enzym: Die Tertiärstruktur geht kaputt, die Aktivität bricht ein. Menschliche Enzyme haben ihr Optimum bei 37 °C.",
+        "Auch der pH-Wert zählt. Er verändert die Ladung der Aminosäuren im aktiven Zentrum. Jedes Enzym hat ein **pH-Optimum**. Pepsin im Magen arbeitet am besten bei pH 1,5 bis 3.",
+        "Mehr Substrat heisst schnellere Reaktion – bis zur **Sättigung**. Dann sind alle Enzyme besetzt, die Geschwindigkeit erreicht Vmax. Der Km-Wert ist die Substratkonzentration bei halber Vmax.",
+        "Hemmstoffe bremsen Enzyme. Ein **kompetitiver** Hemmstoff besetzt das aktive Zentrum. Ein **allosterischer** Hemmstoff bindet anderswo und verformt das aktive Zentrum. Irreversible Hemmstoffe binden dauerhaft."
+      ],
+      "intro": {
+        "hook": "Warum wirkt Penicillin gegen Bakterien? Und warum kann Pepsin im Magen arbeiten, aber nicht im Darm? Die Antwort: Enzyme reagieren extrem empfindlich auf ihre Umgebung.",
+        "why": "Zellen steuern ihren Stoffwechsel über Enzymaktivität. Viele Medikamente wirken, indem sie Enzyme hemmen.",
+        "goals": [
+          "Du kannst den Einfluss von Temperatur und pH auf Enzyme erklären.",
+          "Du kannst die Sättigungskurve mit Vmax und Km deuten.",
+          "Du kannst kompetitive, allosterische und irreversible Hemmung unterscheiden.",
+          "Du kannst Endprodukthemmung als Regulation erklären."
+        ]
+      },
+      "keyPoints": [
+        "RGT-Regel: Mit steigender Temperatur nimmt die Reaktionsgeschwindigkeit zu – aber nur in einem begrenzten Bereich.",
+        "Über dem Temperaturoptimum denaturiert das Enzym; die Tertiärstruktur wird zerstört.",
+        "Das pH-Optimum entsteht, weil der pH die Ionisierung katalytisch wichtiger Aminosäuren ändert.",
+        "Bei Substratsättigung ist Vmax erreicht; Km ist die Substratkonzentration bei halber Vmax. Kleiner Km = arbeitet schon bei wenig Substrat effizient.",
+        "Kompetitive Hemmung: Hemmstoff konkurriert mit dem Substrat um das aktive Zentrum.",
+        "Allosterische (nicht-kompetitive) Hemmung: Bindung an einer anderen Stelle verändert die Form des aktiven Zentrums.",
+        "Endprodukthemmung: Das Endprodukt eines Stoffwechselwegs hemmt ein frühes Enzym des Wegs."
+      ],
+      "examples": [
+        { "concept": "Temperaturoptimum", "example": "Menschliche Enzyme arbeiten am besten bei 37 °C, bei höheren Temperaturen denaturieren sie." },
+        { "concept": "Hitzestabiles Enzym", "example": "Das Bakterium Thermus aquaticus lebt bei 80 °C. Seine hitzestabile DNA-Polymerase wird in der PCR genutzt." },
+        { "concept": "pH-Optimum", "example": "Pepsin: Optimum pH 1,5–3. Über pH 4 sinkt die Aktivität stark, ab pH 7 wird es irreversibel denaturiert." },
+        { "concept": "Aktivierung durch Säure", "example": "Pepsin entsteht aus der inaktiven Vorstufe Pepsinogen – durch die Salzsäure im Magen." },
+        { "concept": "Irreversible Hemmung", "example": "Penicillin hemmt die bakterielle Transpeptidase. Die Zellwand wird nicht vernetzt, das Bakterium platzt durch Wasseraufnahme." },
+        { "concept": "Endprodukthemmung", "example": "In der Isoleucin-Biosynthese hemmt das Endprodukt ein frühes Enzym des Wegs." }
+      ],
+      "story": {
+        "title": "Das Labor der launischen Enzyme",
+        "setting": "Du arbeitest im Biochemie-Labor. Heute testest du, was Enzyme schneller oder langsamer macht.",
+        "ending": "Dein Protokoll ist komplett: Temperatur, pH, Substrat und Hemmstoffe – du kennst jetzt die Stellschrauben.",
+        "scenes": [
+          { "heading": "Heizen bis zum Absturz", "narration": ["Du erwärmst ein menschliches Enzym. Bis 37 °C wird es schneller. Bei höheren Temperaturen fällt die Aktivität steil ab."],
+            "challenge": { "prompt": "Warum bricht die Aktivität ein?", "options": ["Das Substrat verdampft.", "Das Enzym denaturiert, seine Tertiärstruktur geht verloren.", "Die Aktivierungsenergie steigt durch Wärme."], "answer": 1, "explain": "Hitze zerstört die räumliche Struktur und damit das aktive Zentrum.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Die Bakterien aus der heissen Quelle", "narration": ["Für eine PCR brauchst du ein Enzym, das Hitze aushält. Du greifst zur DNA-Polymerase von Thermus aquaticus, einem Bakterium, das bei 80 °C lebt."],
+            "challenge": { "prompt": "Was zeigt dieses Beispiel?", "options": ["Alle Enzyme haben ihr Optimum bei 37 °C.", "Das Temperaturoptimum hängt vom Enzym ab.", "Hitze aktiviert jedes Enzym."], "answer": 1, "explain": "37 °C gilt für menschliche Enzyme; hitzestabile Enzyme vertragen viel mehr.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Pepsin im falschen Milieu", "narration": ["Du gibst Pepsin in drei Lösungen: pH 2, pH 5, pH 7. Bei pH 2 wird Eiweiss zügig gespalten. Bei pH 7 passiert nichts mehr."],
+            "challenge": { "prompt": "Welche Lösung entspricht dem Optimum von Pepsin?", "options": ["pH 7", "pH 5", "pH 2"], "answer": 2, "explain": "Das pH-Optimum von Pepsin liegt bei 1,5–3; ab pH 7 wird es irreversibel denaturiert.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Immer mehr Substrat", "narration": ["Du erhöhst die Substratkonzentration Schritt für Schritt. Die Geschwindigkeit steigt erst stark, dann kaum noch. Sie nähert sich einem Maximum."],
+            "challenge": { "prompt": "Wie heisst die Substratkonzentration, bei der die Hälfte dieses Maximums erreicht ist?", "options": ["Km", "Vmax", "ΔG"], "answer": 0, "explain": "Km = Substratkonzentration bei halber Vmax.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Der Doppelgänger", "narration": ["Ein Stoff, der dem Substrat ähnelt, setzt sich ins aktive Zentrum. Das echte Substrat kommt nicht mehr dran."],
+            "challenge": { "prompt": "Welche Hemmung ist das?", "options": ["Allosterische Hemmung", "Kompetitive Hemmung", "Denaturierung"], "answer": 1, "explain": "Hemmstoff und Substrat konkurrieren um das aktive Zentrum.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Fernsteuerung", "narration": ["Ein anderer Hemmstoff bindet weit weg vom aktiven Zentrum. Trotzdem verformt sich das aktive Zentrum, das Substrat passt nicht mehr."],
+            "challenge": { "prompt": "Wie nennt man diese Bindungsstelle?", "options": ["Allosterisches Zentrum", "Aktives Zentrum", "Cofaktor"], "answer": 0, "explain": "Allosterische Hemmstoffe binden an einer separaten Stelle und verändern die Konformation.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Die Zelle bremst sich selbst", "narration": ["In Bakterien wird Isoleucin hergestellt. Ist genug da, hemmt Isoleucin ein frühes Enzym des eigenen Synthesewegs."],
+            "challenge": { "prompt": "Wie heisst diese Regulation?", "options": ["Irreversible Hemmung", "Substratspezifität", "Endprodukthemmung"], "answer": 2, "explain": "Das Endprodukt hemmt ein frühes Enzym: Endprodukt- oder Feedback-Hemmung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+        ]
+      },
+      "terms": [
+        { "term": "Denaturierung", "definition": "Zerstörung der räumlichen Struktur (Tertiärstruktur) eines Proteins, z. B. durch Hitze; das Enzym verliert seine Aktivität." },
+        { "term": "RGT-Regel", "definition": "Reaktionsgeschwindigkeit-Temperatur-Regel: Wärmer heisst schneller, in einem begrenzten Bereich." },
+        { "term": "pH-Optimum", "definition": "pH-Wert, bei dem ein Enzym am aktivsten ist." },
+        { "term": "Vmax", "definition": "Maximale Reaktionsgeschwindigkeit bei Sättigung mit Substrat." },
+        { "term": "Km (Michaelis-Konstante)", "definition": "Substratkonzentration, bei der die halbe Maximalgeschwindigkeit erreicht ist." },
+        { "term": "Kompetitive Hemmung", "definition": "Hemmstoff konkurriert mit dem Substrat um das aktive Zentrum." },
+        { "term": "Allosterische Hemmung", "definition": "Hemmstoff bindet an einer anderen Stelle und verändert die Form des aktiven Zentrums." },
+        { "term": "Irreversible Hemmung", "definition": "Hemmstoff bindet dauerhaft an das Enzym, z. B. Penicillin an die Transpeptidase." },
+        { "term": "Endprodukthemmung", "definition": "Das Endprodukt eines Stoffwechselwegs hemmt ein frühes Enzym dieses Wegs." },
+        { "term": "Pepsinogen", "definition": "Inaktive Vorstufe von Pepsin; wird durch Magensäure aktiviert." }
+      ],
+      "facts": [
+        { "statement": "Menschliche Enzyme haben ihr Temperaturoptimum bei etwa 37 °C.", "isTrue": true, "explain": "Darüber beginnt die Denaturierung." },
+        { "statement": "Je heisser, desto schneller arbeitet jedes Enzym – ohne Grenze.", "isTrue": false, "explain": "Über dem Optimum denaturiert das Enzym, die Aktivität fällt steil ab." },
+        { "statement": "Das pH-Optimum von Pepsin liegt bei pH 1,5 bis 3.", "isTrue": true, "explain": "Passend zum sauren Magen." },
+        { "statement": "Pepsin ist bei pH 7 besonders aktiv.", "isTrue": false, "explain": "Ab pH 7 wird Pepsin irreversibel denaturiert." },
+        { "statement": "Bei Substratsättigung erreicht die Reaktion ihre Maximalgeschwindigkeit Vmax.", "isTrue": true, "explain": "Alle Enzyme sind besetzt." },
+        { "statement": "Km ist die Substratkonzentration bei Vmax.", "isTrue": false, "explain": "Km gilt bei halber Vmax." },
+        { "statement": "Ein kleiner Km-Wert bedeutet: Das Enzym arbeitet schon bei wenig Substrat effizient.", "isTrue": true, "explain": "So beschreibt es die Enzymkinetik." },
+        { "statement": "Allosterische Hemmstoffe binden direkt im aktiven Zentrum.", "isTrue": false, "explain": "Sie binden an einer separaten, allosterischen Stelle." },
+        { "statement": "Penicillin hemmt die bakterielle Transpeptidase irreversibel.", "isTrue": true, "explain": "Die Zellwand wird nicht vernetzt, die Zelle platzt." },
+        { "statement": "Bei der Endprodukthemmung hemmt das Substrat das letzte Enzym des Wegs.", "isTrue": false, "explain": "Das Endprodukt hemmt ein frühes Enzym." }
+      ],
+      "quiz": [
+        { "question": "Was passiert mit einem Enzym weit über seinem Temperaturoptimum?", "options": ["Es arbeitet immer schneller.", "Es denaturiert.", "Es wird zum Substrat.", "Es wird zum Ribozym."], "answer": 1, "explain": "Die Tertiärstruktur wird zerstört." },
+        { "question": "Warum hat jedes Enzym ein pH-Optimum?", "options": ["Der pH ändert die Ionisierung der Aminosäuren im aktiven Zentrum.", "Der pH ändert ΔG.", "Der pH erzeugt neue Enzyme.", "Säure liefert Energie."], "answer": 0, "explain": "Geladene Gruppen im aktiven Zentrum sind für die Katalyse entscheidend." },
+        { "question": "In welchem pH-Bereich ist Pepsin am aktivsten?", "options": ["7–8", "4–6", "1,5–3", "10–12"], "answer": 2, "explain": "Optimum pH 1,5–3." },
+        { "question": "Was beschreibt Vmax?", "options": ["Die Substratkonzentration bei halber Geschwindigkeit", "Die maximale Geschwindigkeit bei Substratsättigung", "Die optimale Temperatur", "Die Zahl der aktiven Zentren"], "answer": 1, "explain": "Vmax wird bei sättigender Substratkonzentration erreicht." },
+        { "question": "Ein Hemmstoff ähnelt dem Substrat und blockiert das aktive Zentrum. Das ist …", "options": ["allosterische Hemmung", "Endprodukthemmung", "Denaturierung", "kompetitive Hemmung"], "answer": 3, "explain": "Er konkurriert mit dem Substrat." },
+        { "question": "Welches Enzym hemmt Penicillin?", "options": ["Pepsin", "Transpeptidase", "Amylase", "DNA-Polymerase"], "answer": 1, "explain": "Die bakterielle Transpeptidase vernetzt die Zellwand." },
+        { "question": "Woraus entsteht Pepsin?", "options": ["Aus Pepsinogen durch Magensäure", "Aus Trypsin", "Aus Glucose", "Aus Isoleucin"], "answer": 0, "explain": "Die Salzsäure im Magen aktiviert Pepsinogen." }
+      ],
+      "cloze": [
+        { "sentence": "Über dem Temperaturoptimum wird ein Enzym ___.", "answer": "denaturiert", "hint": "Strukturverlust" },
+        { "sentence": "Das pH-Optimum von Pepsin liegt bei pH 1,5 bis ___.", "answer": "3", "hint": "Zahl" },
+        { "sentence": "Km ist die Substratkonzentration bei halber ___.", "answer": "Vmax", "hint": "Maximalgeschwindigkeit" },
+        { "sentence": "Bei der ___ Hemmung konkurriert der Hemmstoff mit dem Substrat um das aktive Zentrum.", "answer": "kompetitiven", "hint": "Wettbewerb" },
+        { "sentence": "Allosterische Hemmstoffe binden an einer Stelle ausserhalb des ___ Zentrums.", "answer": "aktiven", "hint": "Bindeort des Substrats" },
+        { "sentence": "Die hitzestabile DNA-Polymerase von Thermus aquaticus wird in der ___ genutzt.", "answer": "PCR", "hint": "DNA-Vervielfältigung" }
+      ],
+      "sequences": [
+        { "prompt": "Ordne die Reaktionsgeschwindigkeit eines menschlichen Enzyms bei steigender Temperatur (von niedrig nach hoch).", "items": ["Kälte: langsame Reaktion", "Erwärmung: Reaktion wird schneller (RGT-Regel)", "Etwa 37 °C: Optimum", "Darüber: Denaturierung, Aktivität fällt steil ab"] }
+      ],
+      "exam": [
+        { "question": "Eine Enzymlösung wird auf 60 °C erhitzt und wieder auf 37 °C abgekühlt. Die Aktivität bleibt niedrig. Beste Erklärung?", "options": ["Das Substrat fehlt.", "Die Hitze hat die Tertiärstruktur zerstört; das aktive Zentrum ist verformt.", "Die RGT-Regel gilt nur bei Kälte.", "Das Enzym wurde verbraucht."], "answer": 1, "explain": "Denaturierung zerstört die Raumstruktur; menschliche Enzyme haben ihr Optimum bei 37 °C." },
+        { "question": "Pepsin gelangt mit dem Speisebrei in ein neutrales Milieu (pH 7). Was passiert?", "options": ["Es wird aktiver.", "Es wird irreversibel denaturiert.", "Es wird zu Pepsinogen zurückverwandelt.", "Nichts, pH spielt keine Rolle."], "answer": 1, "explain": "Ab pH 7 wird Pepsin irreversibel denaturiert." },
+        { "question": "Warum steigt die Geschwindigkeit bei hoher Substratkonzentration kaum noch?", "options": ["Das Substrat hemmt das Enzym immer.", "Die Enzyme sind gesättigt, Vmax ist fast erreicht.", "Die Temperatur sinkt.", "ΔG wird kleiner."], "answer": 1, "explain": "Alle aktiven Zentren sind besetzt." },
+        { "question": "Enzym A hat Km = 0,1 mM, Enzym B Km = 10 mM für dasselbe Substrat. Welches arbeitet bei sehr wenig Substrat effizienter?", "options": ["A", "B", "Beide gleich", "Keines"], "answer": 0, "explain": "Ein kleiner Km-Wert bedeutet effizientes Arbeiten bei niedriger Substratkonzentration." },
+        { "question": "Ein Hemmstoff bindet an einer Stelle fern des aktiven Zentrums. Trotzdem wird kein Substrat mehr gebunden. Warum?", "options": ["Er zerstört das Substrat.", "Er verändert die Konformation des aktiven Zentrums.", "Er senkt die Temperatur.", "Er ist ein Cofaktor."], "answer": 1, "explain": "Allosterische Hemmung." },
+        { "question": "Warum ist Penicillin für Bakterien tödlich?", "options": ["Es denaturiert alle Proteine.", "Es hemmt die Transpeptidase; die Zellwand bleibt unvernetzt und die Zelle platzt durch Wasseraufnahme.", "Es senkt den pH im Bakterium.", "Es ist ein Substrat der DNA-Polymerase."], "answer": 1, "explain": "Irreversible Enzymhemmung mit osmotischer Folge." },
+        { "question": "Welchen Vorteil hat die Endprodukthemmung für die Zelle?", "options": ["Sie stoppt die Produktion, wenn genug Endprodukt vorhanden ist.", "Sie erhöht die Temperatur.", "Sie macht Enzyme hitzestabil.", "Sie verhindert jede Regulation."], "answer": 0, "explain": "Das Endprodukt hemmt ein frühes Enzym des eigenen Wegs – so regelt sich die Produktion selbst." },
+        { "question": "Welche Aussage zur pH-Abhängigkeit ist korrekt?", "options": ["Alle Enzyme haben dasselbe pH-Optimum.", "Der pH verändert die Ladung katalytisch wichtiger Aminosäuren und damit die Aktivität.", "Der pH beeinflusst nur das Substrat.", "pH-Änderungen verändern ΔG der Reaktion."], "answer": 1, "explain": "Deshalb hat jedes Enzym ein eigenes Optimum." },
+        { "question": "Warum ist die DNA-Polymerase von Thermus aquaticus für die PCR geeignet?", "options": ["Sie arbeitet nur bei 4 °C.", "Sie ist hitzestabil, weil das Bakterium bei 80 °C lebt.", "Sie braucht kein Substrat.", "Sie ist ein Ribozym."], "answer": 1, "explain": "Ihr aktives Zentrum übersteht hohe Temperaturen." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    }
+  ] } ]
+}

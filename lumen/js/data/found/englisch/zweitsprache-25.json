@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Literature: historical background and stylistic devices","emoji":"📚","summary":"How to explain the historical context of a literary work and name and interpret its stylistic devices.","sources":[
+{"kind":"url","name":"Literary technique – Wikipedia","url":"https://en.wikipedia.org/wiki/Literary_technique"},
+{"kind":"url","name":"Figure of speech – Wikipedia","url":"https://en.wikipedia.org/wiki/Figure_of_speech"},
+{"kind":"url","name":"New historicism – Wikipedia","url":"https://en.wikipedia.org/wiki/New_historicism"}]},
+"groups":[{"title":"Context and style in your set works","blocks":[{
+"title":"Explaining historical background and stylistic devices","emoji":"🖋️","lernziele":["zweitsprache-25"],
+"sources":[{"source":1,"location":"Narrative devices, Figurative language, Irony, Schemes"},{"source":2,"location":"Schemes and tropes, examples"},{"source":3,"location":"Introduction, history, comparison with older historicism"}],
+"overview":[
+"A **literary device** is any way of using language on purpose to achieve an effect. Other names are stylistic device, rhetorical device or figure of speech. Devices make language memorable, focus attention or trigger a reaction.",
+"Devices come in families. **Narrative devices** shape the story: flashback, foreshadowing, motif, frame story. **Sound devices** shape the music of language: alliteration, assonance, rhyme, metre. **Figurative language** bends meaning: metaphor, simile, personification, symbolism, irony.",
+"Figures of speech split into two kinds. **Tropes** change what a word means. **Schemes** change the order or repetition of words, like anaphora or chiasmus.",
+"Historical background matters too. **New historicism** reads literature through its cultural context and reads history through literature. It grew in the 1980s, mainly through Stephen Greenblatt.",
+"An older view came from Hippolyte Taine. He said works reflect their social circumstances: **race, milieu and moment**. New historicism adds ideology: political attitudes that shape a work even without the author noticing."],
+"intro":{"hook":"Orwell wrote about farm animals. Readers saw the Russian Revolution. Why? Because of context and one device: allegory.","why":"In the Matura you must explain when and why your set works were written and how their style creates meaning. Naming a device is not enough. You must link it to an effect and to the time.","goals":["You can name and define the main narrative, sound and figurative devices.","You can tell tropes from schemes and the three kinds of irony apart.","You can explain how historical context shapes the reading of a work."]},
+"keyPoints":[
+"A literary device is a deliberate use of language to achieve a purpose, such as focusing attention or evoking a response.",
+"Tropes change the meaning of words (metaphor, metonymy); schemes change word order or repetition (anaphora, chiasmus).",
+"Metaphor compares without 'like' or 'as'; simile compares with 'like' or 'as'.",
+"Irony has three kinds: verbal (saying the opposite), situational (events go against expectations), dramatic (the audience knows more than the characters).",
+"New historicism, developed in the 1980s mainly by Stephen Greenblatt, reads literature and its cultural context together.",
+"Taine linked works to race, milieu and moment; new historicism stresses hidden ideology and power across society."],
+"examples":[
+{"concept":"Allegory","example":"Animal Farm tells a story about farm animals, but it stands for the Russian Revolution."},
+{"concept":"Frame story","example":"Frankenstein is framed by a sea captain's adventures, inside which the main story is told."},
+{"concept":"Dramatic irony","example":"In Romeo and Juliet the audience knows Juliet is alive, while Romeo believes she is dead."},
+{"concept":"Metonymy","example":"Saying 'the crown' to mean the king or queen."}],
+"story":{"title":"The oral exam","setting":"You sit in your English oral exam. The examiner hands you short passages and asks about style and context.","ending":"You linked every device to an effect and every work to its time. The examiner nods and writes down a good mark.",
+"scenes":[
+{"heading":"The comparison","narration":["The first line reads: 'That boy is a machine!'","There is no 'like' and no 'as'. The boy is simply called a machine."],"challenge":{"prompt":"Which device is it?","options":["Simile","Metaphor","Onomatopoeia"],"answer":1,"explain":"A metaphor compares unlike things without 'like' or 'as', often with a form of 'to be'."}},
+{"heading":"The ending","narration":["Next, Romeo and Juliet, Act V.","You know Juliet is only sleeping. Romeo does not. He thinks she is dead."],"challenge":{"prompt":"Which kind of irony creates the tension here?","options":["Verbal irony","Situational irony","Dramatic irony"],"answer":2,"explain":"Dramatic irony: the audience knows something the character does not."}},
+{"heading":"The repetition","narration":["A passage starts three sentences with the same words.","The examiner asks whether this changes meaning or word order."],"challenge":{"prompt":"What kind of figure is this repetition?","options":["A scheme","A trope","A frame story"],"answer":0,"explain":"Anaphora repeats words at the start of clauses. It changes the pattern of words, so it is a scheme."}},
+{"heading":"The animals","narration":["Now Animal Farm. 'Why would a novel about pigs matter politically?' asks the examiner.","You think about what the animals and events stand for."],"challenge":{"prompt":"What is the best answer?","options":["It is a fable with no second meaning","It is an allegory of the Russian Revolution","It uses onomatopoeia for animal sounds"],"answer":1,"explain":"An allegory has a hidden second meaning. Animal Farm stands for the Russian Revolution."}},
+{"heading":"The context question","narration":["Last question: 'How would a new historicist read your set work?'","You remember Greenblatt and the 1980s."],"challenge":{"prompt":"Which answer fits new historicism?","options":["Read only the words on the page and ignore the time","Read the work together with other texts and the culture of its time","Read only the author's private diary"],"answer":1,"explain":"New historicism reads literary and non-literary texts side by side within their cultural context."}}]},
+"terms":[
+{"term":"Literary device","definition":"Any deliberate use of language by a writer to achieve a purpose."},
+{"term":"Trope","definition":"A figure of speech that changes a word's meaning away from its literal use."},
+{"term":"Scheme","definition":"A figure of speech that changes the order or repetition of words."},
+{"term":"Allegory","definition":"A story with a second, hidden meaning carried by its characters, places and events."},
+{"term":"Foreshadowing","definition":"Hints about what will happen later, which build tension."},
+{"term":"Motif","definition":"A word, image or idea repeated throughout a work, often to develop a theme."},
+{"term":"New historicism","definition":"A literary theory from the 1980s that reads literature through its cultural context."}],
+"facts":[
+{"statement":"A simile makes a comparison using 'like' or 'as'.","isTrue":true,"explain":"That explicit marker is what separates it from a metaphor."},
+{"statement":"Schemes change the meaning of a word, while tropes change word order.","isTrue":false,"explain":"It is the other way round: tropes change meaning, schemes change order or repetition."},
+{"statement":"Dramatic irony means the audience knows something the characters do not.","isTrue":true,"explain":"Example: the audience knows Juliet is alive; Romeo does not."},
+{"statement":"New historicism developed mainly through Stephen Greenblatt in the 1980s.","isTrue":true,"explain":"Greenblatt coined the term and the theory spread widely in the 1990s."},
+{"statement":"Synecdoche uses the whole to stand for a small part.","isTrue":false,"explain":"Synecdoche uses a part for the whole, like 'hands' for farm workers."},
+{"statement":"Taine explained works through race, milieu and moment.","isTrue":true,"explain":"He saw works as reflections of their social circumstances."},
+{"statement":"New historicism refuses to read canonical works at all.","isTrue":false,"explain":"It keeps canonical works but places them in their context, next to non-literary texts."},
+{"statement":"Foreshadowing describes a scene set before the current timeline.","isTrue":false,"explain":"That is a flashback. Foreshadowing gives hints about what comes later."}],
+"quiz":[
+{"question":"'The moon smiled down on the travellers.' Which device is this?","options":["Hyperbole","Alliteration","Personification","Metonymy"],"answer":2,"explain":"The moon gets a human action: smiling."},
+{"question":"What does a flashback do?","options":["It hints at future events","It shows a scene from before the current timeline","It repeats a sound","It addresses an absent person"],"answer":1,"explain":"A flashback goes back in time to give background or develop characters."},
+{"question":"'Small showers last long but sudden storms are short.' Which sound device stands out?","options":["Alliteration","Rhyme","Onomatopoeia","Assonance only"],"answer":0,"explain":"The repeated initial 's' sounds are alliteration (Richard II)."},
+{"question":"Whose idea of power did new historicism mainly adopt?","options":["Hippolyte Taine","Michel Foucault","I. A. Richards","John Steinbeck"],"answer":1,"explain":"It sees power spread through all of society, an idea taken mainly from Foucault."},
+{"question":"What is the difference between mood and tone?","options":["Mood is the writer's attitude; tone is the atmosphere","They mean exactly the same","Mood is the emotional atmosphere; tone is the writer's attitude","Both describe rhyme patterns"],"answer":2,"explain":"Mood = atmosphere of the narrative; tone = attitude of the writer or speaker."},
+{"question":"Events in Steinbeck's The Pearl turn out opposite to what is expected. Which irony is this?","options":["Verbal irony","Dramatic irony","Situational irony","No irony"],"answer":2,"explain":"Situational irony: outcomes go against expectations."}],
+"cloze":[
+{"sentence":"A ___ compares two unlike things without using 'like' or 'as'.","answer":"metaphor","hint":"Not a simile."},
+{"sentence":"Frankenstein uses a sea captain's adventures as a ___ story.","answer":"frame","hint":"A story around a story."},
+{"sentence":"Calling the king or queen 'the crown' is an example of ___.","answer":"metonymy","hint":"A related object stands in."},
+{"sentence":"New historicism was developed mainly by Stephen ___.","answer":"Greenblatt","hint":"He coined the term."},
+{"sentence":"A ___ is an image or idea repeated throughout a work.","answer":"motif","hint":"It often builds a theme."}],
+"sequences":[],
+"exam":[
+{"question":"In an essay you write: 'The author uses a metaphor.' What should you add to reach a top mark?","options":["Nothing, naming the device is enough","A list of other devices","The effect of the metaphor and how it connects to the theme or time","The author's date of birth only"],"answer":2,"explain":"Devices exist to achieve a purpose. You must explain that purpose and link it to meaning and context."},
+{"question":"A novel repeats the image of a locked door in many chapters. How do you best describe it?","options":["As a motif that may develop a theme or symbol","As onomatopoeia","As a flashback","As verbal irony"],"answer":0,"explain":"A repeated image throughout a work is a motif. Motifs can develop themes, set mood or act as symbols."},
+{"question":"Which essay sentence shows a new historicist approach?","options":["The poem's beauty is timeless and needs no context.","The play echoes political tensions of its time, visible also in pamphlets from that period.","The author's genius alone explains the text.","Only the rhyme scheme matters."],"answer":1,"explain":"New historicism reads literary and non-literary texts of the same period side by side."},
+{"question":"A character says 'What lovely weather!' during a storm. Which device and which effect?","options":["Dramatic irony; it creates suspense","Hyperbole; it exaggerates","Verbal irony; it signals sarcasm","Simile; it compares"],"answer":2,"explain":"Saying the opposite of what is meant is verbal irony, often sarcasm."},
+{"question":"How does new historicism differ from Taine's older approach?","options":["It ignores social circumstances","It stresses ideology that shapes a work even without the author's awareness","It only studies an author's private life","It rejects all non-literary sources"],"answer":1,"explain":"Taine saw works as reflections of race, milieu and moment. New historicism adds hidden ideology and power."},
+{"question":"'Her eyes would shine so bright that birds would sing and think it were not night.' Which device and effect?","options":["Hyperbole; it shows how intensely the speaker feels","Understatement; it plays the feeling down","Oxymoron; it joins opposites","Anaphora; it repeats openings"],"answer":0,"explain":"This deliberate exaggeration from Romeo and Juliet is hyperbole. It expresses the strength of Romeo's admiration."}]
+}]}]}

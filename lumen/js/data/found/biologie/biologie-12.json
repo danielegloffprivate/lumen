@@ -1,0 +1,278 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Mendel'sche Regeln 1 und 2 (monohybrid)",
+    "emoji": "🌱",
+    "summary": "Uniformitätsregel und Spaltungsregel: was sie sagen, welche Verhältnisse entstehen und wie du sie mit dem Kombinationsquadrat auf monohybride Erbgänge anwendest.",
+    "sources": [
+      { "kind": "url", "name": "Mendelsche Regeln – Wikipedia", "url": "https://de.wikipedia.org/wiki/Mendelsche_Regeln" },
+      { "kind": "url", "name": "Die mendelschen Regeln – Lernhelfer (Schülerlexikon Biologie)", "url": "https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/die-mendelschen-regeln" }
+    ]
+  },
+  "groups": [ {
+    "title": "Mendel'sche Regeln im monohybriden Erbgang",
+    "blocks": [
+      {
+        "title": "1. Regel: Uniformitätsregel",
+        "emoji": "🟡",
+        "lernziele": ["biologie-12"],
+        "sources": [
+          { "source": 1, "location": "Abschnitte Uniformitätsregel, Begriffe" },
+          { "source": 2, "location": "1. mendelsche Regel" }
+        ],
+        "overview": [
+          "Mendel kreuzte **reinerbige** Erbsenpflanzen, die sich nur in einem Merkmal unterschieden. Ein solcher Erbgang mit einem einzigen Merkmal heisst monohybrid.",
+          "Die 1. Regel sagt: Die Nachkommen der ersten Tochtergeneration (F1) sind in diesem Merkmal **alle gleich**. Sie sind uniform im Phänotyp und im Genotyp. Alle F1-Tiere oder -Pflanzen sind heterozygot.",
+          "Das gilt auch bei der **reziproken Kreuzung**, also wenn man die Rollen von Vater und Mutter vertauscht. Deshalb heisst die Regel auch Reziprozitätsregel.",
+          "Wie die F1 aussieht, hängt vom Erbgang ab: dominant-rezessiv, intermediär oder kodominant."
+        ],
+        "intro": {
+          "hook": "Gelbe Erbse mal grüne Erbse – und in der nächsten Generation ist kein einziges Grün zu sehen. Wo ist das Grün hin?",
+          "why": "Die Uniformitätsregel ist der erste Schritt jedes Kreuzungsschemas. Ohne sie kannst du keine F2 vorhersagen.",
+          "goals": [
+            "Du kannst die 1. Mendel'sche Regel korrekt formulieren.",
+            "Du kannst P, F1, Genotyp, Phänotyp, homozygot und heterozygot erklären.",
+            "Du kannst die F1 eines dominant-rezessiven und eines intermediären Erbgangs vorhersagen."
+          ]
+        },
+        "keyPoints": [
+          "Voraussetzung: beide Eltern (P) sind **reinerbig** (homozygot) und unterscheiden sich in einem Merkmal.",
+          "Ergebnis: die F1 ist im Merkmal **uniform**, alle Individuen sind heterozygot.",
+          "Die Regel gilt auch bei reziproker Kreuzung.",
+          "Dominant-rezessiv: die F1 sieht aus wie der **dominante** Elternteil.",
+          "Intermediär: die F1 zeigt eine **Mischform** (z. B. rosa Blüten bei der Wunderblume).",
+          "Kodominant: die F1 zeigt beide Merkmale nebeneinander (z. B. Blutgruppe AB).",
+          "Ausnahme: liegt das Gen auf einem Geschlechtschromosom (Gonosom), kann die F1 uneinheitlich sein."
+        ],
+        "examples": [
+          { "concept": "Dominant-rezessiv (Samenfarbe)", "example": "Reinerbig gelbsamige × reinerbig grünsamige Erbsen: alle F1-Pflanzen haben nur gelbe Samen. Gelb ist dominant, grün rezessiv." },
+          { "concept": "Schreibweise", "example": "Grossbuchstabe = dominantes Allel, Kleinbuchstabe = rezessives Allel. Mit A = gelb, a = grün: P ist AA × aa, die F1 ist Aa und gelb." },
+          { "concept": "Dominant-rezessiv (Blütenfarbe)", "example": "Rote Erbsenblüten sind dominant über weisse. Reinerbig rot × reinerbig weiss gibt nur rot blühende F1-Pflanzen, die aber je ein Allel für Rot und für Weiss tragen." },
+          { "concept": "Intermediär", "example": "Wunderblume (Mirabilis jalapa): rot × weiss ergibt eine rosa blühende F1." },
+          { "concept": "Kodominant", "example": "Beim AB0-Blutgruppensystem zeigen sich die Allele A und B beide nebeneinander: Blutgruppe AB." },
+          { "concept": "Reziproke Kreuzung", "example": "Ob die gelbsamige Pflanze den Pollen liefert oder die grünsamige: die F1 ist in beiden Fällen gelb." }
+        ],
+        "story": {
+          "title": "Im Klostergarten",
+          "setting": "Du hilfst einem Mönch im Garten. Er will wissen, was passiert, wenn man verschiedene Erbsen kreuzt.",
+          "ending": "Die F1 steht vor dir: alle gleich. Du hast die 1. Mendel'sche Regel selbst entdeckt.",
+          "scenes": [
+            {
+              "heading": "Die richtigen Eltern",
+              "narration": ["Der Mönch zeigt dir zwei Beete. Im einen gibt es seit Jahren nur gelbe Samen, im anderen nur grüne. Beide Sorten sind reinerbig: beide Allele sind gleich."],
+              "challenge": { "prompt": "Wie nennt man ein Individuum mit zwei gleichen Allelen?", "options": ["heterozygot", "homozygot", "intermediär"], "answer": 1, "explain": "Homozygot (reinerbig) heisst: beide Allele sind identisch." }
+            },
+            {
+              "heading": "Die erste Ernte",
+              "narration": ["Ihr kreuzt Gelb mit Grün. Im Herbst öffnest du die Hülsen der F1. Jede einzelne Erbse ist gelb."],
+              "challenge": { "prompt": "Was zeigt dieses Ergebnis über die Samenfarbe?", "options": ["Grün ist dominant.", "Gelb ist dominant, grün rezessiv.", "Die Farbe wird intermediär vererbt."], "answer": 1, "explain": "Die F1 sieht aus wie der dominante Elternteil. Das ist hier Gelb." }
+            },
+            {
+              "heading": "Was steckt drin?",
+              "narration": ["Der Mönch schreibt auf: gelb = A, grün = a. Die Eltern waren AA und aa. Jedes Elternteil gibt ein Allel weiter."],
+              "challenge": { "prompt": "Welchen Genotyp haben alle F1-Erbsen?", "options": ["AA", "aa", "Aa"], "answer": 2, "explain": "Ein A vom gelben, ein a vom grünen Elternteil: alle sind Aa, also heterozygot." }
+            },
+            {
+              "heading": "Vertauschte Rollen",
+              "narration": ["Nun bestäubst du umgekehrt: Pollen der grünen Sorte auf die gelbe statt umgekehrt. Das ist eine reziproke Kreuzung."],
+              "challenge": { "prompt": "Was erwartest du in der F1?", "options": ["Alle gelb", "Alle grün", "Halb gelb, halb grün"], "answer": 0, "explain": "Die Uniformitätsregel gilt auch bei reziproker Kreuzung: wieder sind alle gelb." }
+            },
+            {
+              "heading": "Die Wunderblume",
+              "narration": ["Im Nachbarbeet wachsen Wunderblumen. Rot × Weiss gibt hier eine F1, die ganz rosa blüht."],
+              "challenge": { "prompt": "Welcher Erbgang liegt vor?", "options": ["dominant-rezessiv", "intermediär", "kodominant"], "answer": 1, "explain": "Die F1 zeigt eine Mischform zwischen den Eltern: intermediärer Erbgang. Uniform ist sie trotzdem." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "P-Generation", "definition": "Parentalgeneration: die Elterngeneration einer Kreuzung." },
+          { "term": "F1-Generation", "definition": "Erste Tochtergeneration (Filialgeneration), die Nachkommen der P-Generation." },
+          { "term": "Allel", "definition": "Eine der zwei Varianten eines Gens in einer diploiden Zelle; je eines stammt von einem Elternteil." },
+          { "term": "homozygot (reinerbig)", "definition": "Beide Allele eines Gens sind gleich, z. B. AA oder aa." },
+          { "term": "heterozygot (mischerbig)", "definition": "Die beiden Allele eines Gens sind verschieden, z. B. Aa." },
+          { "term": "Genotyp", "definition": "Die genetische Ausstattung eines Individuums für ein Merkmal." },
+          { "term": "Phänotyp", "definition": "Das sichtbare Erscheinungsbild eines Merkmals." },
+          { "term": "dominant / rezessiv", "definition": "Ein dominantes Allel setzt sich im Phänotyp gegen ein rezessives durch; das rezessive zeigt sich nur bei Homozygotie." },
+          { "term": "intermediär", "definition": "Der heterozygote Phänotyp liegt zwischen den beiden Elternphänotypen (unvollständige Dominanz)." },
+          { "term": "reziproke Kreuzung", "definition": "Kreuzung mit vertauschten Rollen von männlichem und weiblichem Elternteil." }
+        ],
+        "facts": [
+          { "statement": "Die Uniformitätsregel setzt reinerbige Eltern voraus.", "isTrue": true, "explain": "Beide P-Individuen müssen homozygot sein und sich in einem Merkmal unterscheiden." },
+          { "statement": "Alle F1-Individuen sind homozygot.", "isTrue": false, "explain": "Sie sind alle heterozygot: je ein Allel von jedem Elternteil." },
+          { "statement": "Die F1 ist im Phänotyp und im Genotyp uniform.", "isTrue": true, "explain": "Alle haben denselben Genotyp (z. B. Aa) und damit dasselbe Aussehen." },
+          { "statement": "Bei einer reziproken Kreuzung gilt die Uniformitätsregel nicht.", "isTrue": false, "explain": "Sie gilt auch bei reziproker Kreuzung; darum heisst sie auch Reziprozitätsregel." },
+          { "statement": "Bei intermediärer Vererbung ist die F1 nicht uniform.", "isTrue": false, "explain": "Auch intermediär ist die F1 uniform, nur eben mit einer Mischform (z. B. alle rosa)." },
+          { "statement": "Bei der Wunderblume ergibt rot × weiss eine rosa F1.", "isTrue": true, "explain": "Das ist das Standardbeispiel für intermediäre Vererbung." },
+          { "statement": "Gelb × grün bei Mendels Erbsen gab eine grüne F1.", "isTrue": false, "explain": "Die F1 hatte nur gelbe Samen, weil Gelb dominant ist." },
+          { "statement": "Liegt das Gen auf einem Gonosom, kann die F1 uneinheitlich sein.", "isTrue": true, "explain": "Bei Genen auf Geschlechtschromosomen ist die Uniformität nicht garantiert." },
+          { "statement": "Kodominanz bedeutet, dass die F1 beide Elternmerkmale nebeneinander zeigt.", "isTrue": true, "explain": "Beispiel: Blutgruppe AB im AB0-System." },
+          { "statement": "Der Phänotyp ist die genetische Ausstattung eines Individuums.", "isTrue": false, "explain": "Das ist der Genotyp. Der Phänotyp ist das sichtbare Erscheinungsbild." }
+        ],
+        "quiz": [
+          { "question": "Was besagt die 1. Mendel'sche Regel?", "options": ["Die F2 spaltet 3:1 auf.", "Kreuzt man zwei reinerbige, in einem Merkmal verschiedene Individuen, ist die F1 in diesem Merkmal uniform.", "Merkmale werden unabhängig voneinander vererbt.", "Die F1 gleicht immer der Mutter."], "answer": 1, "explain": "Das ist die Uniformitätsregel." },
+          { "question": "P: AA × aa. Welchen Genotyp hat die F1?", "options": ["AA", "Aa", "aa", "1/2 AA, 1/2 aa"], "answer": 1, "explain": "Jedes Elternteil gibt ein Allel: A und a." },
+          { "question": "Rote Erbsenblüten sind dominant über weisse. Reinerbig rot × reinerbig weiss: Wie blüht die F1?", "options": ["weiss", "rosa", "rot", "rot und weiss gemischt"], "answer": 2, "explain": "Dominant-rezessiv: Die F1 zeigt das dominante Merkmal." },
+          { "question": "Welches Beispiel zeigt intermediäre Vererbung?", "options": ["Samenfarbe bei Erbsen", "Blütenfarbe der Wunderblume", "Blutgruppe AB", "Blütenfarbe bei Erbsen"], "answer": 1, "explain": "Rot × weiss gibt bei der Wunderblume rosa." },
+          { "question": "Was ist eine reziproke Kreuzung?", "options": ["Kreuzung der F1 untereinander", "Kreuzung mit vertauschtem Geschlecht der Eltern", "Kreuzung eines F1-Individuums mit einem Elternteil", "Kreuzung zweier heterozygoter Individuen"], "answer": 1, "explain": "Männlicher und weiblicher Elternteil tauschen die Rollen." },
+          { "question": "Wofür steht der Kleinbuchstabe a in der Schreibweise?", "options": ["Das dominante Allel", "Das rezessive Allel", "Den Phänotyp", "Die F1"], "answer": 1, "explain": "Grossbuchstaben stehen für dominante, Kleinbuchstaben für rezessive Allele." },
+          { "question": "Welche Situation kann die Uniformitätsregel durchbrechen?", "options": ["Intermediäre Vererbung", "Reziproke Kreuzung", "Das Gen liegt auf einem Geschlechtschromosom", "Kodominanz"], "answer": 2, "explain": "Bei Genen auf Gonosomen kann die F1 uneinheitlich sein." }
+        ],
+        "cloze": [
+          { "sentence": "Ein Individuum mit zwei gleichen Allelen nennt man ___.", "answer": "homozygot", "hint": "auch: reinerbig" },
+          { "sentence": "Alle Individuen der F1 sind ___.", "answer": "heterozygot", "hint": "mischerbig" },
+          { "sentence": "Das sichtbare Erscheinungsbild heisst ___.", "answer": "Phänotyp", "hint": "Gegenstück zum Genotyp" },
+          { "sentence": "Die 1. Mendel'sche Regel heisst auch ___.", "answer": "Uniformitätsregel", "hint": "uniform = gleichförmig" },
+          { "sentence": "Bei der Wunderblume ist die F1 aus rot × weiss ___.", "answer": "rosa", "hint": "Mischfarbe" },
+          { "sentence": "Die Uniformitätsregel gilt auch bei ___ Kreuzung.", "answer": "reziproker", "hint": "Rollen vertauscht" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Generationen in zeitlicher Reihenfolge.", "items": ["P-Generation", "F1-Generation", "F2-Generation"] }
+        ],
+        "exam": [
+          { "question": "Eine reinerbig gelbsamige Erbse wird mit einer reinerbig grünsamigen gekreuzt. Alle F1-Samen sind gelb. Welche Aussage ist richtig?", "options": ["Die F1 ist homozygot gelb.", "Die F1 trägt ein Allel für gelb und eines für grün.", "Das Allel für grün ging verloren.", "Grün ist dominant."], "answer": 1, "explain": "Die F1 ist Aa; das rezessive Allel a ist vorhanden, aber nicht sichtbar." },
+          { "question": "Warum muss die P-Generation für die Uniformitätsregel reinerbig sein?", "options": ["Sonst geben die Eltern unterschiedliche Allele weiter und die F1 kann verschieden ausfallen.", "Sonst ist die F1 immer intermediär.", "Weil nur reinerbige Pflanzen blühen.", "Weil sonst keine F1 entsteht."], "answer": 0, "explain": "Nur homozygote Eltern geben jedem Nachkommen sicher dasselbe Allel weiter, sodass alle F1 gleich sind (z. B. Aa)." },
+          { "question": "Bei einer Pflanze ergibt rot × weiss (beide reinerbig) eine F1 mit rosa Blüten. Was gilt?", "options": ["Rot ist dominant.", "Weiss ist dominant.", "Intermediärer Erbgang, die F1 ist heterozygot.", "Die Uniformitätsregel ist verletzt."], "answer": 2, "explain": "Die Mischfarbe zeigt intermediäre Vererbung; die F1 ist uniform und heterozygot." },
+          { "question": "Welche Aussage zur Kodominanz stimmt?", "options": ["Die F1 zeigt eine Mischform.", "Die F1 zeigt beide Elternmerkmale getrennt nebeneinander.", "Nur das dominante Merkmal ist sichtbar.", "Die F1 ist nicht uniform."], "answer": 1, "explain": "Beispiel Blutgruppe AB: A und B sind beide ausgeprägt." },
+          { "question": "In welchem Fall erwartest du KEINE uniforme F1?", "options": ["Reinerbig gelb × reinerbig grün", "Reziproke Kreuzung zweier reinerbiger Sorten", "Kreuzung bei einem Gen auf dem Geschlechtschromosom", "Reinerbig rot × reinerbig weiss bei der Wunderblume"], "answer": 2, "explain": "Gonosomale Gene sind die genannte Ausnahme." },
+          { "question": "Welche Kreuzung erfüllt die Voraussetzungen der 1. Regel?", "options": ["Aa × Aa", "AA × aa", "Aa × aa", "AA × Aa"], "answer": 1, "explain": "Beide Eltern homozygot und verschieden: AA × aa." },
+          { "question": "Bei dominant-rezessiver Vererbung: Was unterscheidet die F1 vom dominanten Elternteil?", "options": ["Nichts, weder Genotyp noch Phänotyp.", "Der Phänotyp, nicht der Genotyp.", "Der Genotyp, nicht der Phänotyp.", "Beides."], "answer": 2, "explain": "Gleiches Aussehen, aber die F1 ist Aa, der Elternteil AA." },
+          { "question": "Was heisst \"uniform\" in der 1. Regel genau?", "options": ["Die F1 sieht aus wie der Vater.", "Alle F1-Individuen sind im betrachteten Merkmal gleich.", "Alle F1-Individuen sind reinerbig.", "Die F1 hat nur dominante Allele."], "answer": 1, "explain": "Uniform = alle gleich, im Phänotyp und im Genotyp." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "2. Regel: Spaltungsregel und Anwendung",
+        "emoji": "🔀",
+        "lernziele": ["biologie-12"],
+        "sources": [
+          { "source": 1, "location": "Abschnitte Spaltungsregel, Rückkreuzung, Mendels Versuche" },
+          { "source": 2, "location": "2. mendelsche Regel, Rückkreuzung" }
+        ],
+        "overview": [
+          "Die 2. Regel betrifft die nächste Generation. Kreuzt man zwei heterozygote Individuen, zum Beispiel die F1 untereinander, **spaltet** die F2 in festen Zahlenverhältnissen auf.",
+          "Bei dominant-rezessiver Vererbung gilt im Phänotyp **3 : 1** und im Genotyp **1 : 2 : 1**. Das rezessive Merkmal taucht wieder auf, bei etwa einem Viertel.",
+          "Bei intermediärer und kodominanter Vererbung spalten Phänotyp und Genotyp beide **1 : 2 : 1**. Hier verrät das Aussehen direkt den Genotyp.",
+          "Die Verhältnisse sind Durchschnittswerte. Mendel fand das 3 : 1 bei allen sieben untersuchten Erbsenmerkmalen, gestützt auf viele Versuche."
+        ],
+        "intro": {
+          "hook": "Das Grün ist in der F1 verschwunden. Kreuzt du die F1 weiter, ist es plötzlich wieder da – bei jeder vierten Erbse.",
+          "why": "Mit der Spaltungsregel und dem Kombinationsquadrat löst du fast jede monohybride Kreuzungsaufgabe in der Matura.",
+          "goals": [
+            "Du kannst die 2. Mendel'sche Regel formulieren.",
+            "Du kannst ein Kombinationsquadrat für Aa × Aa zeichnen und die Verhältnisse ablesen.",
+            "Du unterscheidest die Verhältnisse bei dominant-rezessiver und intermediärer Vererbung.",
+            "Du kannst mit einer Rückkreuzung herausfinden, ob ein Individuum homo- oder heterozygot ist."
+          ]
+        },
+        "keyPoints": [
+          "Kreuzt man zwei **heterozygote** Individuen (z. B. F1 × F1), spaltet die F2 auf.",
+          "Dominant-rezessiv: Phänotyp **3 : 1**, Genotyp **1 : 2 : 1** (AA : Aa : aa).",
+          "Intermediär und kodominant: Phänotyp und Genotyp je **1 : 2 : 1**.",
+          "Das Kombinationsquadrat (Punnett-Quadrat) zeigt alle Allelkombinationen der Nachkommen.",
+          "Heterozygote mit dominantem Phänotyp können das rezessive Allel weitergeben (Konduktoren).",
+          "Die Verhältnisse gelten **im Durchschnitt**, nicht exakt bei jeder kleinen Nachkommenzahl.",
+          "Rückkreuzung: Kreuzung mit dem rezessiven Elterntyp zeigt, ob ein Individuum homo- oder heterozygot ist."
+        ],
+        "examples": [
+          { "concept": "F2 bei Samenfarbe", "example": "F1 Aa (gelb) × Aa (gelb): ca. 3/4 der F2-Samen sind gelb, ca. 1/4 grün." },
+          { "concept": "Kombinationsquadrat Aa × Aa", "example": "Jedes Elternteil gibt A oder a weiter. Die vier Felder: AA, Aa, Aa, aa. Also Genotyp 1 AA : 2 Aa : 1 aa, Phänotyp 3 gelb : 1 grün." },
+          { "concept": "Blütenfarbe bei Erbsen", "example": "Rot ist dominant: In der F2 blühen etwa drei Viertel rot und etwa ein Viertel weiss." },
+          { "concept": "Intermediär (Wunderblume)", "example": "Rosa × rosa: etwa 25 % rot, 50 % rosa, 25 % weiss. Jede Farbe entspricht genau einem Genotyp." },
+          { "concept": "Rückkreuzung, heterozygot", "example": "Aa × aa: die Hälfte der Nachkommen ist Aa (dominant), die Hälfte aa (rezessiv). Verhältnis 1 : 1." },
+          { "concept": "Rückkreuzung, homozygot", "example": "AA × aa: alle Nachkommen sind Aa und zeigen das dominante Merkmal." }
+        ],
+        "story": {
+          "title": "Das verschwundene Grün",
+          "setting": "Ein Jahr später: Du hast die gelbe F1 aus dem Klostergarten. Jetzt kreuzt du sie untereinander.",
+          "ending": "Du kannst jetzt jede F2 vorhersagen und mit einer Rückkreuzung den Genotyp einer Pflanze entlarven.",
+          "scenes": [
+            {
+              "heading": "F1 × F1",
+              "narration": ["Alle F1-Pflanzen sind Aa. Du kreuzt sie untereinander. Jede Pflanze gibt mit gleicher Wahrscheinlichkeit A oder a weiter."],
+              "challenge": { "prompt": "Welche Genotypen sind in der F2 möglich?", "options": ["nur Aa", "AA und aa", "AA, Aa und aa"], "answer": 2, "explain": "Aus A/a mal A/a entstehen AA, Aa und aa." }
+            },
+            {
+              "heading": "Das Quadrat",
+              "narration": ["Du zeichnest ein Kombinationsquadrat: oben A und a, links A und a. Die vier Felder füllst du aus: AA, Aa, aA, aa."],
+              "challenge": { "prompt": "Welches Genotypverhältnis liest du ab?", "options": ["1 : 1", "3 : 1", "1 : 2 : 1"], "answer": 2, "explain": "1 AA : 2 Aa : 1 aa." }
+            },
+            {
+              "heading": "Die Ernte",
+              "narration": ["Du zählst die Erbsen. Die meisten sind gelb, aber da sind sie wieder: grüne Erbsen."],
+              "challenge": { "prompt": "Welcher Anteil der F2 ist ungefähr grün?", "options": ["1/4", "1/2", "3/4"], "answer": 0, "explain": "Nur aa ist grün: 1 von 4 Feldern. Phänotyp 3 gelb : 1 grün." }
+            },
+            {
+              "heading": "Gelb ist nicht gleich gelb",
+              "narration": ["Du hältst eine gelbe F2-Erbse in der Hand. Sie könnte AA oder Aa sein. Von den gelben Feldern im Quadrat sind zwei Aa und eines AA."],
+              "challenge": { "prompt": "Wie heisst eine Aa-Pflanze, die gelb aussieht, aber das Grün-Allel weitergeben kann?", "options": ["Konduktor", "reinerbig", "intermediär"], "answer": 0, "explain": "Heterozygote Träger mit dominantem Phänotyp heissen Konduktoren." }
+            },
+            {
+              "heading": "Die Rückkreuzung",
+              "narration": ["Um den Genotyp zu klären, kreuzt du die gelbe Pflanze mit einer grünen (aa). Ergebnis: etwa die Hälfte der Nachkommen ist grün."],
+              "challenge": { "prompt": "Welchen Genotyp hatte die gelbe Pflanze?", "options": ["AA", "Aa", "aa"], "answer": 1, "explain": "Aa × aa gibt 1 : 1. Wäre sie AA, wären alle Nachkommen gelb." }
+            },
+            {
+              "heading": "Im Wunderblumenbeet",
+              "narration": ["Zum Schluss kreuzt du zwei rosa Wunderblumen. Rot und Weiss tauchen wieder auf."],
+              "challenge": { "prompt": "Welches Phänotypverhältnis erwartest du?", "options": ["3 rosa : 1 weiss", "1 rot : 2 rosa : 1 weiss", "alle rosa"], "answer": 1, "explain": "Intermediär spaltet auch der Phänotyp 1 : 2 : 1." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "F2-Generation", "definition": "Zweite Tochtergeneration, die Nachkommen der F1 (Enkel der P-Generation)." },
+          { "term": "Spaltungsregel", "definition": "2. Mendel'sche Regel: Kreuzt man zwei Heterozygote, spaltet die Nachkommenschaft in festen Zahlenverhältnissen auf." },
+          { "term": "monohybrid", "definition": "Erbgang, bei dem nur ein Merkmal (ein Gen) betrachtet wird." },
+          { "term": "Kombinationsquadrat (Punnett-Quadrat)", "definition": "Tabelle, in der man die Allele der Eltern kombiniert, um die Verhältnisse der Nachkommen abzulesen." },
+          { "term": "Konduktor", "definition": "Heterozygoter Träger, der das dominante Merkmal zeigt, aber das rezessive Allel weitergeben kann." },
+          { "term": "Rückkreuzung", "definition": "Kreuzung eines Nachkommen mit einem Individuum vom Elterntyp, z. B. dem rezessiven; zeigt, ob ein Individuum homo- oder heterozygot ist." },
+          { "term": "Phänotypverhältnis", "definition": "Zahlenverhältnis der Erscheinungsbilder in einer Generation, z. B. 3 : 1." },
+          { "term": "Genotypverhältnis", "definition": "Zahlenverhältnis der Genotypen in einer Generation, z. B. 1 AA : 2 Aa : 1 aa." }
+        ],
+        "facts": [
+          { "statement": "Bei dominant-rezessiver Vererbung spaltet die F2 im Phänotyp 3 : 1 auf.", "isTrue": true, "explain": "Drei Viertel dominant, ein Viertel rezessiv." },
+          { "statement": "Bei dominant-rezessiver Vererbung spaltet die F2 im Genotyp 3 : 1 auf.", "isTrue": false, "explain": "Der Genotyp spaltet 1 : 2 : 1 (AA : Aa : aa)." },
+          { "statement": "Bei intermediärer Vererbung spalten Phänotyp und Genotyp beide 1 : 2 : 1.", "isTrue": true, "explain": "Jeder Genotyp hat ein eigenes Erscheinungsbild." },
+          { "statement": "In der F2 sind die Hälfte der Individuen heterozygot.", "isTrue": true, "explain": "2 von 4 Feldern im Quadrat sind Aa." },
+          { "statement": "Das rezessive Merkmal fehlt in der F2 vollständig.", "isTrue": false, "explain": "Es taucht bei etwa einem Viertel wieder auf." },
+          { "statement": "Die Spaltungsverhältnisse gelten exakt bei jeder Kreuzung, auch bei wenigen Nachkommen.", "isTrue": false, "explain": "Es sind Durchschnittswerte; erst viele Nachkommen nähern sich dem Verhältnis an." },
+          { "statement": "Mendel fand das 3 : 1 bei allen sieben untersuchten Erbsenmerkmalen.", "isTrue": true, "explain": "Er stützte das auf viele Versuche." },
+          { "statement": "Eine Rückkreuzung Aa × aa ergibt nur dominante Nachkommen.", "isTrue": false, "explain": "Sie ergibt im Durchschnitt 1 : 1, also zur Hälfte rezessive Nachkommen." },
+          { "statement": "Bei der Rückkreuzung AA × aa zeigen alle Nachkommen das dominante Merkmal.", "isTrue": true, "explain": "Alle sind Aa." },
+          { "statement": "Die Spaltungsregel betrifft die Kreuzung zweier reinerbiger Eltern.", "isTrue": false, "explain": "Das ist die Uniformitätsregel. Die Spaltungsregel betrifft die Kreuzung zweier Heterozygoter." }
+        ],
+        "quiz": [
+          { "question": "Was besagt die 2. Mendel'sche Regel?", "options": ["Die F1 ist uniform.", "Kreuzt man zwei Heterozygote, spalten die Nachkommen in festen Zahlenverhältnissen auf.", "Zwei Merkmale werden unabhängig vererbt.", "Rezessive Allele gehen verloren."], "answer": 1, "explain": "Das ist die Spaltungsregel." },
+          { "question": "Aa × Aa, A dominant. Welches Phänotypverhältnis erwartest du?", "options": ["1 : 1", "1 : 2 : 1", "3 : 1", "alle gleich"], "answer": 2, "explain": "AA, Aa, Aa zeigen das dominante Merkmal, aa das rezessive." },
+          { "question": "Aa × Aa. Welcher Anteil der Nachkommen ist homozygot rezessiv?", "options": ["1/4", "1/2", "3/4", "0"], "answer": 0, "explain": "Nur eines von vier Feldern ist aa." },
+          { "question": "Wunderblume: rosa × rosa. Welcher Anteil blüht rosa?", "options": ["1/4", "1/2", "3/4", "alle"], "answer": 1, "explain": "Intermediär 1 rot : 2 rosa : 1 weiss, also die Hälfte rosa." },
+          { "question": "Eine Pflanze mit dominantem Phänotyp wird mit einer homozygot rezessiven gekreuzt. Alle Nachkommen zeigen das dominante Merkmal. Ihr Genotyp war wohl …", "options": ["aa", "Aa", "AA", "nicht bestimmbar"], "answer": 2, "explain": "AA × aa gibt nur Aa. Bei Aa wären etwa die Hälfte rezessiv." },
+          { "question": "Welcher Anteil der F2 ist bei dominant-rezessiver Vererbung reinerbig?", "options": ["1/4", "1/2", "3/4", "0"], "answer": 1, "explain": "AA (1/4) und aa (1/4) zusammen ergeben 1/2." },
+          { "question": "Warum kann man bei intermediärer Vererbung den Genotyp am Phänotyp ablesen?", "options": ["Weil alle Individuen homozygot sind.", "Weil jeder Genotyp ein eigenes Erscheinungsbild hat.", "Weil das rezessive Allel fehlt.", "Weil die F2 uniform ist."], "answer": 1, "explain": "Rot = homozygot, rosa = heterozygot, weiss = homozygot." }
+        ],
+        "cloze": [
+          { "sentence": "Bei dominant-rezessiver Vererbung spaltet der Phänotyp der F2 im Verhältnis ___ auf.", "answer": "3 : 1", "hint": "dominant : rezessiv" },
+          { "sentence": "Das Genotypverhältnis der F2 aus Aa × Aa lautet ___.", "answer": "1 : 2 : 1", "hint": "AA : Aa : aa" },
+          { "sentence": "Die 2. Mendel'sche Regel heisst auch ___.", "answer": "Spaltungsregel", "hint": "die F2 spaltet auf" },
+          { "sentence": "Die Rückkreuzung Aa × aa ergibt im Durchschnitt ein Verhältnis von ___.", "answer": "1 : 1", "hint": "halb dominant, halb rezessiv" },
+          { "sentence": "Ein heterozygoter Träger mit dominantem Phänotyp heisst ___.", "answer": "Konduktor", "hint": "er leitet das rezessive Allel weiter" },
+          { "sentence": "Die Kreuzungstabelle zum Ablesen der Verhältnisse heisst Kombinationsquadrat oder ___-Quadrat.", "answer": "Punnett", "hint": "nach einem Genetiker benannt" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Schritte, um eine monohybride Kreuzungsaufgabe zu lösen.", "items": ["Allelsymbole festlegen (Grossbuchstabe = dominant)", "Genotypen der Eltern bestimmen", "Mögliche Allele jedes Elternteils an das Kombinationsquadrat schreiben", "Felder ausfüllen", "Genotyp- und Phänotypverhältnis ablesen"] }
+        ],
+        "exam": [
+          { "question": "Bei Erbsen ist rote Blütenfarbe dominant über weisse. Eine heterozygote rote Pflanze wird selbst bestäubt. Welcher Anteil der rot blühenden Nachkommen ist heterozygot?", "options": ["1/4", "1/2", "2/3", "3/4"], "answer": 2, "explain": "Rot sind AA, Aa, Aa: davon sind 2 von 3 heterozygot." },
+          { "question": "Aus einer Kreuzung zweier gelbsamiger Erbsen entstehen etwa 3/4 gelbe und 1/4 grüne Samen. Welche Genotypen hatten die Eltern?", "options": ["AA × AA", "AA × Aa", "Aa × Aa", "Aa × aa"], "answer": 2, "explain": "3 : 1 entsteht nur, wenn beide Eltern heterozygot sind." },
+          { "question": "Eine Kreuzung ergibt 50 % dominante und 50 % rezessive Nachkommen. Welche Kreuzung lag vor?", "options": ["AA × aa", "Aa × Aa", "Aa × aa", "AA × Aa"], "answer": 2, "explain": "Rückkreuzung eines Heterozygoten mit dem rezessiven Typ gibt 1 : 1." },
+          { "question": "Wunderblume: rot × rosa. Welche Phänotypen entstehen?", "options": ["nur rosa", "1 rot : 1 rosa", "1 rot : 2 rosa : 1 weiss", "3 rot : 1 rosa"], "answer": 1, "explain": "Rot (homozygot) × rosa (heterozygot): die Hälfte homozygot rot, die Hälfte heterozygot rosa." },
+          { "question": "Warum findet man in einer F2 mit nur 8 Nachkommen oft nicht genau 6 : 2?", "options": ["Die Spaltungsregel gilt nur für Erbsen.", "Die Verhältnisse sind Durchschnittswerte, bei wenigen Nachkommen gibt es Abweichungen.", "Bei wenigen Nachkommen ist die F2 uniform.", "Das rezessive Allel wird bei kleinen Zahlen nicht vererbt."], "answer": 1, "explain": "Mendel stützte seine Verhältnisse auf viele Versuche; einzelne kleine Kreuzungen streuen." },
+          { "question": "Welche Methode klärt am direktesten, ob eine gelbsamige Erbse AA oder Aa ist?", "options": ["Kreuzung mit einer anderen gelbsamigen Erbse", "Rückkreuzung mit einer grünsamigen (aa) Erbse", "Betrachten der Samenfarbe", "Reziproke Kreuzung mit AA"], "answer": 1, "explain": "Mit aa zeigt sich jedes weitergegebene a im Phänotyp: AA gibt nur Gelb, Aa etwa 1 : 1." },
+          { "question": "Bei dominant-rezessiver Vererbung: Welche Aussage über die F2 ist FALSCH?", "options": ["1/4 ist homozygot dominant.", "1/2 ist heterozygot.", "3/4 zeigen das rezessive Merkmal.", "1/4 ist homozygot rezessiv."], "answer": 2, "explain": "3/4 zeigen das dominante Merkmal, nur 1/4 das rezessive." },
+          { "question": "Kodominanz bei einem Merkmal: Zwei Heterozygote werden gekreuzt. Welches Phänotypverhältnis erwartest du?", "options": ["3 : 1", "1 : 2 : 1", "1 : 1", "alle gleich"], "answer": 1, "explain": "Wie bei intermediärer Vererbung spaltet der Phänotyp 1 : 2 : 1." },
+          { "question": "Bei einer Pflanzenart ergibt rot × weiss (reinerbig) eine weisse F1. Welcher Anteil der F2 blüht rot?", "options": ["0", "1/4", "1/2", "3/4"], "answer": 1, "explain": "Weiss ist hier dominant; rot (rezessiv, homozygot) tritt in der F2 bei 1/4 auf." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

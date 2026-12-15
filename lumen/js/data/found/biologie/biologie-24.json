@@ -1,0 +1,236 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Immunabwehr: unspezifisch, spezifisch, aktiv und passiv",
+    "emoji": "🛡️",
+    "summary": "Wie der Körper sich angeboren (unspezifisch) und erworben (spezifisch) gegen Erreger wehrt, und worin sich aktive und passive Immunisierung unterscheiden.",
+    "sources": [
+      { "kind": "url", "name": "Unspezifische Immunreaktion – Schülerlexikon Biologie Abitur (Lernhelfer)", "url": "https://www.lernhelfer.de/schuelerlexikon/biologie-abitur/artikel/unspezifische-immunreaktion" },
+      { "kind": "url", "name": "Aktive und passive Immunisierung – Schülerlexikon Biologie Abitur (Lernhelfer)", "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/biologie-abitur/artikel/aktive-und-passive-immunisierung" },
+      { "kind": "url", "name": "Immunsystem – Wikipedia", "url": "https://de.wikipedia.org/wiki/Immunsystem" }
+    ]
+  },
+  "groups": [ { "title": "Abwehrmechanismen und Immunisierung", "blocks": [
+    {
+      "title": "Unspezifische und spezifische Abwehr",
+      "emoji": "🧱",
+      "lernziele": ["biologie-24"],
+      "sources": [
+        { "source": 1, "location": "ganzer Artikel: passive und aktive Resistenz" },
+        { "source": 3, "location": "Abschnitte angeborenes und adaptives Immunsystem, Zellen, Antikörper" }
+      ],
+      "overview": [
+        "Der Körper muss **Eigenes von Fremdem** unterscheiden. Fremde Strukturen, die eine Abwehr auslösen, heissen **Antigene**.",
+        "Die Abwehr hat zwei Teile. Die **unspezifische Abwehr** (Resistenz) ist angeboren. Sie wirkt gegen viele Erreger gleich und reagiert innerhalb von Minuten.",
+        "Die **spezifische Abwehr** (Immunität) wird im Laufe des Lebens erworben. Sie richtet sich gezielt gegen ein bestimmtes Antigen. Beim ersten Kontakt braucht sie bis etwa 14 Tage, dafür hat sie ein **Gedächtnis**.",
+        "Die unspezifische Abwehr teilt man in **passive Resistenz** (Barrieren aussen) und **aktive Resistenz** (Fresszellen und Proteine im Körperinnern). Achtung: Das ist nicht dasselbe wie aktive und passive Immunisierung!"
+      ],
+      "intro": {
+        "hook": "Jeden Tag landen Millionen Keime auf dir. Trotzdem bist du fast immer gesund. Warum?",
+        "why": "Wer die zwei Abwehrlinien kennt, versteht Fieber, Entzündungen, Impfungen und warum man manche Krankheiten nur einmal bekommt.",
+        "goals": [
+          "Du kannst mechanische, chemische und mikrobielle Barrieren mit Beispielen nennen.",
+          "Du kannst die Zellen und die Phagozytose der unspezifischen Abwehr beschreiben.",
+          "Du kannst B-Zellen, T-Helferzellen, cytotoxische T-Zellen und Antikörper der spezifischen Abwehr zuordnen.",
+          "Du kannst unspezifische und spezifische Abwehr in Tempo, Zielgenauigkeit und Gedächtnis vergleichen."
+        ]
+      },
+      "keyPoints": [
+        "Unspezifische Abwehr = **Resistenz**: angeboren, breit wirksam, schnell (Minuten), ohne Gedächtnis.",
+        "Spezifische Abwehr = **Immunität**: erworben, gegen ein bestimmtes Antigen, beim Erstkontakt langsam (bis etwa 14 Tage), mit Gedächtnis.",
+        "Passive Resistenz: **mechanische** (Haut, Tränen, Schleim, Flimmerepithel), **chemische** (saurer pH, Lysozym) und **mikrobielle** Barrieren (harmlose Bakterien).",
+        "Aktive Resistenz: **Makrophagen, Granulozyten, Mastzellen, natürliche Killerzellen**; Fresszellen nehmen Erreger durch Phagozytose auf und verdauen sie.",
+        "Interleukin 1 wirkt auf das Temperaturzentrum im **Hypothalamus** und löst Fieber aus.",
+        "Makrophagen präsentieren Bruchstücke (Epitope) auf ihrer Oberfläche und **verbinden** so beide Abwehrsysteme.",
+        "B-Zellen reifen im **Knochenmark** und werden zu Plasmazellen (Antikörper) oder Gedächtniszellen; T-Zellen reifen im **Thymus**.",
+        "Humorale Abwehr = Antikörper in Körperflüssigkeiten; zelluläre Abwehr = Zellen greifen direkt an."
+      ],
+      "examples": [
+        { "concept": "Mechanische Barriere", "example": "Die Hornschicht der Haut besteht aus toten, wasserabweisenden Zellen und wird aus der Keimschicht ständig erneuert." },
+        { "concept": "Chemische Barriere", "example": "Im Magen liegt der pH bei 1–2. Viele Mikroben werden dort abgetötet." },
+        { "concept": "Lysozym", "example": "Tränen und Speichel enthalten Lysozym, das Bakterien abtötet." },
+        { "concept": "Mikrobielle Barriere", "example": "Harmlose Bakterien im Darm und auf der Haut konkurrieren mit Krankheitserregern und bremsen deren Vermehrung." },
+        { "concept": "Aktive Resistenz", "example": "Bei einer Schnittwunde gelangen Keime unter die Haut. Makrophagen und Granulozyten fressen sie durch Phagozytose." },
+        { "concept": "Spezifische Abwehr", "example": "Cytotoxische T-Zellen erkennen eine virusinfizierte Körperzelle und lösen ihren Tod aus." }
+      ],
+      "story": {
+        "title": "Ein Splitter und seine Folgen",
+        "setting": "Du arbeitest im Garten und ziehst dir einen Holzsplitter in den Finger. Du verfolgst, was in deinem Körper passiert.",
+        "ending": "Nach einigen Tagen ist alles verheilt. Beide Abwehrlinien haben zusammengearbeitet.",
+        "scenes": [
+          { "heading": "Die erste Mauer", "narration": ["Vor dem Splitter hielt die Haut alles draussen. Ihre äussere Schicht ist verhornt, tot und wasserabweisend. Doch jetzt ist sie durchbohrt."],
+            "challenge": { "prompt": "Zu welcher Art Barriere gehört die verhornte Haut?", "options": ["Chemische Barriere", "Mechanische Barriere", "Mikrobielle Barriere"], "answer": 1, "explain": "Die Haut ist eine mechanische Barriere der passiven Resistenz.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Die Fresszellen rücken an", "narration": ["Keime dringen ein. Makrophagen und Granulozyten bewegen sich amöboid durch die Zellzwischenräume. Sie erkennen viele Erreger mit ihren Rezeptoren und nehmen sie durch Endozytose auf."],
+            "challenge": { "prompt": "Wie heisst das Aufnehmen und Verdauen der Keime?", "options": ["Phagozytose", "Opsonierung", "Impfung"], "answer": 0, "explain": "Fresszellen nehmen Erreger auf und verdauen sie intrazellulär: Phagozytose.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Dir wird heiss", "narration": ["Die Abwehrzellen geben Botenstoffe wie Interleukin 1 ab. Dieser Stoff wirkt auf dein Temperaturzentrum im Gehirn. Du bekommst leichtes Fieber."],
+            "challenge": { "prompt": "Wo wirkt Interleukin 1, um Fieber auszulösen?", "options": ["Im Thymus", "Im Knochenmark", "Im Hypothalamus"], "answer": 2, "explain": "Interleukin 1 wirkt auf das Temperaturzentrum im Hypothalamus. Fieber hemmt Erreger und steigert die Aktivität der Immunzellen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Die Botschaft", "narration": ["Ein Makrophage hat einen Keim zerlegt. Jetzt zeigt er typische Bruchstücke, die Epitope, auf seiner Oberfläche. T-Helferzellen erkennen sie dort."],
+            "challenge": { "prompt": "Welche Rolle spielt der Makrophage hier?", "options": ["Er produziert Antikörper.", "Er ist eine antigenpräsentierende Zelle und verbindet unspezifische und spezifische Abwehr.", "Er ist eine Gedächtniszelle."], "answer": 1, "explain": "Makrophagen präsentieren Antigene und schlagen so die Brücke zur spezifischen Abwehr.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Die Spezialisten", "narration": ["T-Helferzellen koordinieren nun die Abwehr. B-Zellen, die genau dieses Antigen erkennen, werden aktiviert. Sie werden zu Plasmazellen und bilden Antikörper. Andere werden zu Gedächtniszellen."],
+            "challenge": { "prompt": "Was machen Antikörper mit den Erregern?", "options": ["Sie markieren und verklumpen sie, damit Fresszellen sie leichter aufnehmen.", "Sie erhöhen die Körpertemperatur.", "Sie bilden neue Haut."], "answer": 0, "explain": "Antikörper markieren Erreger (Opsonierung), aktivieren das Komplementsystem und machen Erreger durch Verklumpen unschädlich.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Das nächste Mal", "narration": ["Monate später verletzt du dich erneut mit demselben Keim. Diesmal reagiert die spezifische Abwehr viel schneller."],
+            "challenge": { "prompt": "Warum geht es diesmal schneller?", "options": ["Die Haut ist dicker geworden.", "Gedächtniszellen und spezifische Antikörper sind noch vorhanden.", "Lysozym wirkt stärker."], "answer": 1, "explain": "Nach einer Infektion bleiben Gedächtniszellen und Antikörper. Bei erneutem Kontakt reagiert das Immunsystem schneller und wirksamer.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+        ]
+      },
+      "terms": [
+        { "term": "Antigen", "definition": "Fremde Struktur, die eine Immunreaktion auslöst." },
+        { "term": "Resistenz", "definition": "Unspezifische, angeborene Abwehr; wirkt breit gegen viele Erreger." },
+        { "term": "Immunität", "definition": "Im Laufe des Lebens erworbene, hoch spezifische Abwehr." },
+        { "term": "Lysozym", "definition": "Bakterientötendes Enzym in Tränen und Speichel." },
+        { "term": "Phagozytose", "definition": "Aufnahme von Erregern oder Fremdpartikeln durch Fresszellen (Endozytose) und Verdauung in der Zelle." },
+        { "term": "Makrophage", "definition": "Fresszelle der unspezifischen Abwehr; präsentiert Antigene und verbindet so beide Abwehrsysteme." },
+        { "term": "Epitop", "definition": "Antigene Determinante: charakteristisches Bruchstück eines Antigens, das Immunzellen erkennen." },
+        { "term": "Plasmazelle", "definition": "Aus einer aktivierten B-Zelle entstandene Zelle, die Antikörper bildet." },
+        { "term": "Cytotoxische T-Zelle", "definition": "T-Zelle, die infizierte oder veränderte Körperzellen erkennt und deren Tod auslöst." },
+        { "term": "Humorale Abwehr", "definition": "Abwehr durch Antikörper und andere Proteine in den Körperflüssigkeiten." }
+      ],
+      "facts": [
+        { "statement": "Die unspezifische Abwehr ist angeboren.", "isTrue": true, "explain": "Sie ist von Geburt an vorhanden und erblich." },
+        { "statement": "Die spezifische Abwehr reagiert beim Erstkontakt innerhalb von Minuten.", "isTrue": false, "explain": "Das gilt für die unspezifische Abwehr. Die spezifische braucht beim ersten Kontakt bis etwa 14 Tage." },
+        { "statement": "Der pH-Wert im Magen liegt bei etwa 1–2.", "isTrue": true, "explain": "Der saure pH hemmt oder tötet Mikroben." },
+        { "statement": "Lysozym kommt vor allem in der Magensäure vor.", "isTrue": false, "explain": "Lysozym findet sich in Tränen und Speichel." },
+        { "statement": "Harmlose Bakterien auf Haut und im Darm gehören zu den Barrieren der Abwehr.", "isTrue": true, "explain": "Sie bilden die mikrobielle Barriere, weil sie mit Erregern konkurrieren." },
+        { "statement": "B-Zellen reifen im Thymus.", "isTrue": false, "explain": "B-Zellen reifen im Knochenmark, T-Zellen im Thymus." },
+        { "statement": "T-Zellen erkennen Antigene nur, wenn sie auf MHC-Molekülen präsentiert werden.", "isTrue": true, "explain": "B-Zellen können dagegen auch freie Antigene erkennen." },
+        { "statement": "Fieber schadet immer nur dem Körper und hat keinen Nutzen für die Abwehr.", "isTrue": false, "explain": "Fieber kann Erreger hemmen und die Aktivität der Immunzellen steigern." },
+        { "statement": "Makrophagen bauen in Milz und Leber auch gealterte rote Blutkörperchen ab.", "isTrue": true, "explain": "Das ist eine weitere Aufgabe der Makrophagen." },
+        { "statement": "Die unspezifische Abwehr besitzt ein immunologisches Gedächtnis.", "isTrue": false, "explain": "Das Gedächtnis ist typisch für die spezifische Abwehr (Gedächtniszellen)." }
+      ],
+      "quiz": [
+        { "question": "Welche Zellen gehören zur unspezifischen Abwehr?", "options": ["Plasmazellen", "Makrophagen und Granulozyten", "Gedächtniszellen", "Cytotoxische T-Zellen"], "answer": 1, "explain": "Makrophagen, Granulozyten, Mastzellen und NK-Zellen gehören zur aktiven Resistenz." },
+        { "question": "Welche Barriere ist chemisch?", "options": ["Flimmerepithel der Atemwege", "Lidschlag", "Saurer pH der Haut (etwa 3–5)", "Darmbakterien"], "answer": 2, "explain": "Ein niedriger pH ist eine chemische Barriere." },
+        { "question": "Was koordinieren T-Helferzellen?", "options": ["Die spezifische Immunantwort", "Die Erneuerung der Haut", "Die Tränenproduktion", "Den pH im Magen"], "answer": 0, "explain": "T-Helferzellen steuern die zelluläre und humorale Abwehr." },
+        { "question": "Wozu werden aktivierte B-Zellen?", "options": ["Zu Makrophagen", "Zu Plasmazellen oder Gedächtniszellen", "Zu roten Blutkörperchen", "Zu T-Zellen"], "answer": 1, "explain": "Plasmazellen bilden Antikörper, Gedächtniszellen speichern die Information." },
+        { "question": "Welche Aussage beschreibt die spezifische Abwehr?", "options": ["Angeboren und breit wirksam", "Wirkt nur aussen auf der Haut", "Erworben und gegen ein bestimmtes Antigen gerichtet", "Besteht nur aus Lysozym"], "answer": 2, "explain": "Immunität ist erworben und hoch spezifisch." },
+        { "question": "Wann wird die aktive Resistenz wichtig?", "options": ["Wenn Antigene die Hautbarriere überwunden haben, z. B. durch Verletzungen", "Nur nach einer Impfung", "Nur bei Neugeborenen", "Nie, sie ist inaktiv"], "answer": 0, "explain": "Sie bildet die zweite Linie im Körperinnern." },
+        { "question": "Was ist ein Epitop?", "options": ["Ein Organ der Abwehr", "Ein Bruchstück eines Antigens, das Immunzellen erkennen", "Eine Art Fieber", "Ein Bakterium der Darmflora"], "answer": 1, "explain": "Epitope (antigene Determinanten) werden auf der Zelloberfläche präsentiert." }
+      ],
+      "cloze": [
+        { "sentence": "Die unspezifische Abwehr heisst auch ___.", "answer": "Resistenz", "hint": "Gegenstück zur Immunität" },
+        { "sentence": "Tränen und Speichel enthalten das bakterientötende Enzym ___.", "answer": "Lysozym", "hint": "Beginnt mit L" },
+        { "sentence": "Fresszellen nehmen Erreger durch ___ auf.", "answer": "Phagozytose", "hint": "Griechisch für Zellfressen" },
+        { "sentence": "Interleukin 1 löst über den Hypothalamus ___ aus.", "answer": "Fieber", "hint": "Erhöhte Körpertemperatur" },
+        { "sentence": "T-Zellen reifen im ___.", "answer": "Thymus", "hint": "Organ hinter dem Brustbein" },
+        { "sentence": "Antikörper werden von ___ gebildet.", "answer": "Plasmazellen", "hint": "Aus B-Zellen entstanden" }
+      ],
+      "sequences": [
+        { "prompt": "Ordne den Ablauf nach einer Hautverletzung.", "items": ["Erreger überwinden die Haut", "Fresszellen nehmen Erreger durch Phagozytose auf", "Makrophagen präsentieren Epitope", "T-Helferzellen aktivieren die spezifische Abwehr", "Plasmazellen bilden Antikörper"] }
+      ],
+      "exam": [
+        { "question": "Welcher Vergleich ist korrekt?", "options": ["Unspezifisch: Minuten, ohne Gedächtnis – spezifisch: beim Erstkontakt bis etwa 14 Tage, mit Gedächtnis", "Unspezifisch: erworben – spezifisch: angeboren", "Beide reagieren gleich schnell", "Nur die unspezifische Abwehr nutzt Zellen"], "answer": 0, "explain": "Tempo und Gedächtnis sind die Kernunterschiede." },
+        { "question": "Welche Zuordnung ist falsch?", "options": ["Flimmerepithel – mechanisch", "Magensäure – chemisch", "Lysozym – mikrobiell", "Darmbakterien – mikrobiell"], "answer": 2, "explain": "Lysozym ist eine chemische Barriere." },
+        { "question": "Warum gelten Makrophagen als Bindeglied zwischen beiden Abwehrsystemen?", "options": ["Sie bilden Antikörper.", "Sie fressen Erreger und präsentieren deren Bruchstücke spezifischen Immunzellen.", "Sie reifen im Thymus.", "Sie bilden die Hornschicht."], "answer": 1, "explain": "Phagozytose (unspezifisch) plus Antigenpräsentation (Signal an spezifische Zellen)." },
+        { "question": "Was unterscheidet humorale und zelluläre Abwehr?", "options": ["Humoral: Antikörper in Körperflüssigkeiten; zellulär: Zellen greifen direkt an", "Humoral: nur auf der Haut; zellulär: nur im Darm", "Humoral: angeboren; zellulär: erworben", "Es gibt keinen Unterschied"], "answer": 0, "explain": "Beide gehören zur spezifischen Abwehr, wirken aber auf verschiedene Weise." },
+        { "question": "Welche Zelle erkennt virusinfizierte Körperzellen und löst deren Tod aus?", "options": ["B-Zelle", "Mastzelle", "Plasmazelle", "Cytotoxische T-Zelle"], "answer": 3, "explain": "Cytotoxische T-Zellen (CD8) töten infizierte oder veränderte Zellen." },
+        { "question": "Was gehört NICHT zu den Wirkungen von Antikörpern?", "options": ["Erreger markieren (Opsonierung)", "Komplementsystem aktivieren", "Erreger verklumpen und neutralisieren", "Temperaturzentrum direkt verstellen"], "answer": 3, "explain": "Fieber wird über Botenstoffe wie Interleukin 1 ausgelöst." },
+        { "question": "Was kann B-Zellen von T-Zellen unterscheiden?", "options": ["B-Zellen erkennen auch freie Antigene, T-Zellen nur präsentierte Antigene", "T-Zellen bilden Antikörper", "B-Zellen reifen im Thymus", "T-Zellen gehören zur unspezifischen Abwehr"], "answer": 0, "explain": "T-Zellen brauchen Antigene auf MHC-Molekülen." },
+        { "question": "Wodurch kann die unspezifische Abwehr beeinflusst werden, obwohl sie erblich ist?", "options": ["Nur durch Impfungen", "Durch Umweltfaktoren wie Jahreszeit und Ernährung", "Gar nicht", "Nur durch Antikörper der Mutter"], "answer": 1, "explain": "Laut Quelle wirken z. B. jahreszeitliche Rhythmen und Ernährung darauf ein." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    },
+    {
+      "title": "Aktive und passive Immunisierung",
+      "emoji": "💉",
+      "lernziele": ["biologie-24"],
+      "sources": [
+        { "source": 2, "location": "ganzer Artikel" },
+        { "source": 3, "location": "Gedächtnis, Antikörper der Mutter (Plazenta, Kolostrum)" }
+      ],
+      "overview": [
+        "Wer eine Infektionskrankheit überstanden hat, bekommt sie meist **nicht noch einmal**. Darauf baut die Immunisierung auf.",
+        "Bei der **aktiven Immunisierung** wird das eigene Immunsystem angeregt. Das geschieht durch eine Infektion oder künstlich durch eine **Impfung**. Es entsteht ein **immunologisches Gedächtnis**.",
+        "Bei der **passiven Immunisierung** bekommt man **fertige Antikörper** von einem anderen Organismus. Das eigene Immunsystem wird nicht aktiviert. Der Schutz hält nur **wenige Wochen** und bildet kein Gedächtnis."
+      ],
+      "intro": {
+        "hook": "Impfung oder Antikörperspritze: Beides schützt. Aber nur eines schützt dich jahrelang.",
+        "why": "Der Unterschied erklärt, wann man impft, wann man Antikörper spritzt und warum Neugeborene geschützt sind.",
+        "goals": [
+          "Du kannst aktive und passive Immunisierung definieren.",
+          "Du kannst sie in Wirkung, Dauer und Gedächtnisbildung vergleichen.",
+          "Du kannst natürliche und künstliche Beispiele für beide Formen nennen."
+        ]
+      },
+      "keyPoints": [
+        "Aktiv: **eigene** Immunreaktion, ausgelöst durch Infektion oder Impfung; Gedächtnis entsteht.",
+        "Impfstoffe enthalten veränderte Erreger: Sie sind noch **antigen wirksam**, lösen aber die Krankheit nicht mehr aus.",
+        "Impfstoff-Typen: kleine Dosis eines Erregerprodukts, chemisch verändertes Produkt, **abgetötete Erreger** mit intakter Oberfläche, **abgeschwächte** (avirulente) Stämme.",
+        "Der Impfschutz gilt erst nach einer **Wartezeit** (Karenzzeit).",
+        "Passiv: **fremde Antikörper** werden übertragen; das eigene Immunsystem bleibt inaktiv.",
+        "Passiver Schutz dauert nur **wenige Wochen** (Halbwertszeit der Antikörper), ohne Gedächtnis.",
+        "Natürlich passiv: Antikörper der Mutter gelangen über die **Plazenta** zum Fetus und über die Muttermilch zum Kind."
+      ],
+      "examples": [
+        { "concept": "Natürlich aktiv", "example": "Du überstehst eine Infektionskrankheit und bist danach meist dagegen geschützt." },
+        { "concept": "Künstlich aktiv", "example": "Eine Impfung mit abgetöteten oder abgeschwächten Erregern regt das eigene Immunsystem an." },
+        { "concept": "Reiseimpfung", "example": "Impfungen gegen Cholera, Typhus, Fleckfieber oder Gelbfieber empfiehlt man Reisenden in gefährdete Gebiete; der Schutz gilt erst nach der Karenzzeit." },
+        { "concept": "Natürlich passiv", "example": "Während der Schwangerschaft gelangen mütterliche Antikörper über die Plazenta zum Fetus." },
+        { "concept": "Künstlich passiv", "example": "Einem Patienten werden fertige Antikörper gespritzt, z. B. monoklonale Antikörper." },
+        { "concept": "Geschichte", "example": "Edward Jenner führte Ende des 18. Jahrhunderts die ersten Pockenimpfungen durch." }
+      ],
+      "story": {
+        "title": "Die Reise in die Tropen",
+        "setting": "Du planst eine Reise in ein Gebiet mit Gelbfieber. Bei der Ärztin lernst du, wie Schutz entsteht.",
+        "ending": "Du reist geschützt ab und weisst jetzt, welche Art Schutz wie lange hält.",
+        "scenes": [
+          { "heading": "Die Impfung", "narration": ["Die Ärztin erklärt: Der Impfstoff enthält veränderte Erreger. Sie wirken noch als Antigen, machen aber nicht krank. Dein eigenes Immunsystem reagiert darauf."],
+            "challenge": { "prompt": "Welche Art Immunisierung ist das?", "options": ["Passive Immunisierung", "Aktive Immunisierung", "Passive Resistenz"], "answer": 1, "explain": "Das eigene Immunsystem wird angeregt: aktive Immunisierung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Warten", "narration": ["Du willst morgen fliegen. Die Ärztin schüttelt den Kopf. Der Schutz gilt erst nach einer Wartezeit."],
+            "challenge": { "prompt": "Wie heisst diese Wartezeit?", "options": ["Karenzzeit", "Halbwertszeit", "Inkubationszeit"], "answer": 0, "explain": "Der Impfschutz besteht erst nach Ablauf der Karenzzeit.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Der Ernstfall", "narration": ["Jahre später triffst du auf den echten Erreger. Dein Körper reagiert so schnell und stark wie bei jemandem, der die Krankheit schon hatte."],
+            "challenge": { "prompt": "Was ermöglicht diese schnelle Reaktion?", "options": ["Fremde Antikörper aus der Spritze", "Das immunologische Gedächtnis", "Lysozym"], "answer": 1, "explain": "Die aktive Immunisierung bildet ein immunologisches Gedächtnis.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Die Antikörperspritze", "narration": ["Im Wartezimmer sitzt ein Mann. Er bekommt fertige Antikörper gespritzt. Sein eigenes Immunsystem muss dafür nichts tun."],
+            "challenge": { "prompt": "Wie lange hält sein Schutz ungefähr?", "options": ["Lebenslang", "Wenige Wochen", "Genau einen Tag"], "answer": 1, "explain": "Die übertragenen Antikörper werden abgebaut; der Schutz hält nur wenige Wochen und bildet kein Gedächtnis.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+          { "heading": "Das Baby", "narration": ["Eine Mutter stillt ihr Neugeborenes. Schon in der Schwangerschaft hat das Kind Antikörper der Mutter über die Plazenta bekommen. Auch die Muttermilch enthält Antikörper."],
+            "challenge": { "prompt": "Welche Form der Immunisierung erhält das Baby?", "options": ["Natürliche passive Immunisierung", "Künstliche aktive Immunisierung", "Natürliche aktive Immunisierung"], "answer": 0, "explain": "Fertige Antikörper werden übertragen, ohne dass das Kind sie selbst bildet: natürlich passiv.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+        ]
+      },
+      "terms": [
+        { "term": "Aktive Immunisierung", "definition": "Immunität durch die körpereigene Abwehrreaktion, ausgelöst durch Infektion oder Impfung; bildet ein Gedächtnis." },
+        { "term": "Passive Immunisierung", "definition": "Übertragung fertiger Antikörper von einem Organismus auf einen anderen; das eigene Immunsystem wird nicht aktiviert." },
+        { "term": "Impfstoff", "definition": "Veränderter Erreger oder Erregerbestandteil, der antigen wirkt, aber die Krankheit nicht auslöst." },
+        { "term": "Avirulenter Stamm", "definition": "Abgeschwächter Erregerstamm, der keine Krankheit mehr auslöst." },
+        { "term": "Karenzzeit", "definition": "Wartezeit nach einer Impfung, bis der Schutz besteht." },
+        { "term": "Immunologisches Gedächtnis", "definition": "Fähigkeit, bei erneutem Kontakt mit einem Antigen schnell und stark zu reagieren." },
+        { "term": "Monoklonale Antikörper", "definition": "Gezielt hergestellte Antikörper mit therapeutischen, diagnostischen und vorbeugenden Anwendungen." }
+      ],
+      "facts": [
+        { "statement": "Bei der passiven Immunisierung bildet der Körper selbst Antikörper.", "isTrue": false, "explain": "Die Antikörper werden fertig übertragen; das eigene Immunsystem bleibt inaktiv." },
+        { "statement": "Eine Impfung ist eine künstliche aktive Immunisierung.", "isTrue": true, "explain": "Sie regt das eigene Immunsystem an." },
+        { "statement": "Passive Immunisierung schützt nur wenige Wochen.", "isTrue": true, "explain": "Das entspricht der Halbwertszeit der Antikörper." },
+        { "statement": "Passive Immunisierung erzeugt ein lang anhaltendes immunologisches Gedächtnis.", "isTrue": false, "explain": "Es entsteht kein Gedächtnis." },
+        { "statement": "Antikörper der Mutter können über die Plazenta zum Fetus gelangen.", "isTrue": true, "explain": "Das ist eine natürliche passive Immunisierung." },
+        { "statement": "Impfstoffe enthalten immer voll krankmachende Erreger.", "isTrue": false, "explain": "Die Erreger sind verändert: antigen wirksam, aber nicht mehr krankmachend." },
+        { "statement": "Der Impfschutz besteht sofort nach der Spritze.", "isTrue": false, "explain": "Er gilt erst nach der Karenzzeit." },
+        { "statement": "Edward Jenner führte Ende des 18. Jahrhunderts die ersten Pockenimpfungen durch.", "isTrue": true, "explain": "Damals kannte man weder Erreger noch Immunsystem." },
+        { "statement": "Louis Pasteur entwickelte den ersten Impfstoff gegen Pocken.", "isTrue": false, "explain": "Pasteur stellte den ersten Impfstoff gegen Hühnercholera her." }
+      ],
+      "quiz": [
+        { "question": "Was wird bei der passiven Immunisierung übertragen?", "options": ["Abgeschwächte Erreger", "Fertige Antikörper", "Gedächtniszellen", "Lysozym"], "answer": 1, "explain": "Antikörper eines anderen Organismus werden übertragen." },
+        { "question": "Welcher Impfstoff-Typ wird genannt?", "options": ["Abgetötete Erreger mit intakter Oberfläche", "Voll virulente Erreger", "Rote Blutkörperchen", "Magensäure"], "answer": 0, "explain": "Auch abgeschwächte Stämme und (veränderte) Erregerprodukte kommen vor." },
+        { "question": "Warum hält passiver Schutz nur kurz?", "options": ["Weil die übertragenen Antikörper abgebaut werden und kein Gedächtnis entsteht", "Weil die Haut ihn abstösst", "Weil Fieber ihn zerstört", "Weil er nur im Magen wirkt"], "answer": 0, "explain": "Die Dauer entspricht der Halbwertszeit der Antikörper." },
+        { "question": "Welches Beispiel ist natürliche aktive Immunisierung?", "options": ["Antikörperspritze", "Muttermilch", "Überstandene Infektionskrankheit", "Impfung"], "answer": 2, "explain": "Der Körper hat selbst reagiert, ohne künstlichen Eingriff." },
+        { "question": "Was gilt für Reiseimpfungen gegen Gelbfieber?", "options": ["Sie wirken sofort.", "Der Schutz gilt erst nach der Karenzzeit.", "Sie sind passive Immunisierungen.", "Sie sind Routineimpfungen für alle."], "answer": 1, "explain": "Sie werden Reisenden empfohlen und wirken erst nach der Wartezeit." },
+        { "question": "Wie reagiert eine geimpfte Person auf den echten Erreger?", "options": ["Gar nicht", "So schnell und stark wie jemand, der die Krankheit schon hatte", "Langsamer als ungeimpfte Personen", "Nur mit Fieber"], "answer": 1, "explain": "Grund ist das immunologische Gedächtnis." }
+      ],
+      "cloze": [
+        { "sentence": "Bei der ___ Immunisierung wird das eigene Immunsystem angeregt.", "answer": "aktiven", "hint": "Gegenteil von passiv" },
+        { "sentence": "Bei der passiven Immunisierung werden fertige ___ übertragen.", "answer": "Antikörper", "hint": "Proteine gegen Antigene" },
+        { "sentence": "Mütterliche Antikörper gelangen über die ___ zum Fetus.", "answer": "Plazenta", "hint": "Mutterkuchen" },
+        { "sentence": "Der Impfschutz besteht erst nach der ___.", "answer": "Karenzzeit", "hint": "Wartezeit" },
+        { "sentence": "Passive Immunisierung hält nur wenige ___.", "answer": "Wochen", "hint": "Zeitspanne" }
+      ],
+      "sequences": [],
+      "exam": [
+        { "question": "Welcher Vergleich ist korrekt?", "options": ["Aktiv: wirkt verzögert, mit Gedächtnis – passiv: fremde Antikörper, nur wenige Wochen, ohne Gedächtnis", "Aktiv: fremde Antikörper – passiv: eigene Antikörper", "Beide bilden ein Gedächtnis", "Passiv hält länger als aktiv"], "answer": 0, "explain": "Kernunterschied: eigene Reaktion mit Gedächtnis gegen übertragene Antikörper ohne Gedächtnis." },
+        { "question": "Ein Neugeborenes ist in den ersten Wochen teilweise geschützt. Warum?", "options": ["Es wurde aktiv geimpft.", "Es hat mütterliche Antikörper über Plazenta und Muttermilch erhalten.", "Seine Gedächtniszellen sind schon reif.", "Es hat keine Haut-Barriere."], "answer": 1, "explain": "Natürliche passive Immunisierung." },
+        { "question": "Warum darf ein Impfstoff die Krankheit nicht auslösen, muss aber antigen wirksam bleiben?", "options": ["Damit er sofort Antikörper überträgt", "Damit das Immunsystem ohne Erkrankung eine spezifische Reaktion und ein Gedächtnis aufbaut", "Damit er Fieber verhindert", "Damit er im Magen wirkt"], "answer": 1, "explain": "Das Antigen löst die eigene, spezifische Reaktion aus." },
+        { "question": "Welche Situation passt am besten zur passiven Immunisierung?", "options": ["Schutz soll Jahre halten.", "Man gibt fertige Antikörper, ohne das eigene Immunsystem zu mobilisieren.", "Man will ein Gedächtnis aufbauen.", "Man will die Hornschicht stärken."], "answer": 1, "explain": "Fertige Antikörper wirken ohne die eigene Immunreaktion." },
+        { "question": "Welche Aussage über Impfstoffe ist falsch?", "options": ["Sie können abgeschwächte Stämme enthalten.", "Sie können abgetötete Erreger mit intakter Oberfläche enthalten.", "Sie enthalten fertige Antikörper der Mutter.", "Sie können chemisch veränderte Erregerprodukte enthalten."], "answer": 2, "explain": "Fertige Antikörper gehören zur passiven Immunisierung." },
+        { "question": "Wer zeigte Ende des 19. Jahrhunderts, dass Mikroorganismen Krankheiten verursachen?", "options": ["Edward Jenner", "Louis Pasteur", "Robert Koch", "Die STIKO"], "answer": 2, "explain": "Robert Koch; Jenner impfte schon vorher gegen Pocken, aus Beobachtung." },
+        { "question": "Wozu werden monoklonale Antikörper laut Quelle eingesetzt?", "options": ["Nur zur Diagnose", "Therapeutisch, diagnostisch und vorbeugend", "Nur als Impfstoff zur aktiven Immunisierung", "Zur Erhöhung der Körpertemperatur"], "answer": 1, "explain": "Sie sind ein vielseitiges Feld mit drei Anwendungsbereichen." },
+        { "question": "Eine Person hat eine Krankheit überstanden und erkrankt nicht erneut. Welche Abwehrform zeigt sich?", "options": ["Spezifische Abwehr nach natürlicher aktiver Immunisierung", "Passive Resistenz", "Passive Immunisierung", "Mikrobielle Barriere"], "answer": 0, "explain": "Die eigene spezifische Abwehr hat ein Gedächtnis gebildet." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    }
+  ] } ]
+}

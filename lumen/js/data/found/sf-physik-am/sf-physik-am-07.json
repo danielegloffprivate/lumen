@@ -1,0 +1,2096 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Elastischer und unelastischer zentraler Stoss",
+  "emoji": "🎱",
+  "summary": "Impuls mit Vorzeichen bei Stössen anwenden: vollkommen elastischer Stoss (Impuls und Energie erhalten) und vollkommen unelastischer Stoss (gemeinsame Geschwindigkeit, Energieverlust).",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Zentraler gerader elastischer Stoß – Schülerlexikon Physik Abitur (Lernhelfer)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/physik-abitur/artikel/zentraler-gerader-elastischer-stoss"
+   },
+   {
+    "kind": "url",
+    "name": "Unelastischer Stoß: Definition und Verformungsenergie · Studyflix",
+    "url": "https://studyflix.de/physik/unelastischer-stoss-1335"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Zentrale Stösse",
+   "blocks": [
+    {
+     "title": "Vollkommen elastischer zentraler Stoss",
+     "emoji": "🎱",
+     "lernziele": [
+      "sf-physik-am-07"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Zentraler gerader elastischer Stoß: Kennzeichen, Gleichungen, Sonderfälle, Kugelstoßapparat"
+      },
+      {
+       "source": 2,
+       "location": "Häufige Fragen: Impulsformel und Vorzeichen"
+      }
+     ],
+     "overview": [
+      "Bei einem **elastischen Stoss** bleiben zwei Grössen erhalten: der Gesamtimpuls und die gesamte kinetische Energie. Die Körper prallen auseinander und fahren mit verschiedenen Geschwindigkeiten weiter.",
+      "**Zentral** heisst: Die Verbindungslinie der Schwerpunkte steht senkrecht auf der Berührfläche. Dann läuft alles auf einer Geraden ab. Die Richtung steckt im **Vorzeichen**: nach rechts positiv, nach links negativ.",
+      "Aus Impuls- und Energiesatz folgen zwei Formeln für die Geschwindigkeiten $u_1$ und $u_2$ nach dem Stoss. Der perfekt elastische Stoss ist eine **Idealisierung**; Billardkugeln kommen ihm nahe."
+     ],
+     "intro": {
+      "hook": "Eine Billardkugel trifft eine ruhende Kugel. Die erste bleibt stehen, die zweite rollt los. Warum?",
+      "why": "Stossaufgaben sind klassische Maturaaufgaben. Mit zwei Erhaltungssätzen berechnest du jede Geschwindigkeit nach einem elastischen Stoss.",
+      "goals": [
+       "Du kannst den Impuls mit Vorzeichen als Vektor auf einer Geraden behandeln.",
+       "Du kannst Impuls- und Energieerhaltung für den elastischen Stoss aufschreiben.",
+       "Du kannst $u_1$ und $u_2$ mit den Stossformeln berechnen.",
+       "Du kennst die Sonderfälle Wand, ruhender Partner und gleiche Massen."
+      ]
+     },
+     "keyPoints": [
+      "Impuls $p = m \\cdot v$; die Richtung zeigt sich im Vorzeichen von $v$.",
+      "Elastischer Stoss: Gesamtimpuls **und** kinetische Energie bleiben erhalten.",
+      "Voraussetzungen: abgeschlossenes System, keine Reibung, keine Höhenänderung.",
+      "$u_1 = \\frac{2m_2v_2 + (m_1-m_2)v_1}{m_1+m_2}$ und $u_2 = \\frac{2m_1v_1 + (m_2-m_1)v_2}{m_1+m_2}$.",
+      "Stoss gegen eine feste Wand: $u_1 = -v_1$, der Körper wird mit gleichem Tempo zurückgeworfen.",
+      "Gleiche Massen: Die Körper tauschen ihre Geschwindigkeiten."
+     ],
+     "examples": [
+      {
+       "concept": "Annähernd elastische Stösse",
+       "example": "Tennisschläger trifft Ball, sehr elastischer Ball auf Steinboden, zwei Billardkugeln, Stösse von Elementarteilchen."
+      },
+      {
+       "concept": "Experiment auf der Luftkissenbahn",
+       "example": "Zwei Wagen mit Federn stossen zusammen. Die Federn machen die Wechselwirkung elastisch, die Luftkissenbahn macht die Reibung klein."
+      },
+      {
+       "concept": "Kugelstossapparat (Newtons Wiege)",
+       "example": "Stösst eine Kugel an, fliegt auf der anderen Seite genau eine weg. Stossen zwei an, fliegen zwei weg. Nur so sind Impuls und Energie beide erhalten."
+      },
+      {
+       "concept": "Wand",
+       "example": "Ein Ball fliegt mit $5\\,\\frac{m}{s}$ gegen eine feste Wand und kommt mit $-5\\,\\frac{m}{s}$ zurück."
+      }
+     ],
+     "story": {
+      "title": "Die Nacht am Billardtisch",
+      "setting": "Du jobbst in einer Billardbar und willst jeden Stoss vorausberechnen.",
+      "ending": "Am Ende des Abends sagst du jede Kugelbahn voraus. Impuls und Energie sind deine Werkzeuge.",
+      "scenes": [
+       {
+        "heading": "Vorzeichen zuerst",
+        "narration": [
+         "Eine Kugel rollt nach rechts mit $2\\,\\frac{m}{s}$, eine andere nach links mit $3\\,\\frac{m}{s}$. Du legst fest: rechts ist positiv. Also gilt $v_1 = 2\\,\\frac{m}{s}$ und $v_2 = -3\\,\\frac{m}{s}$."
+        ],
+        "challenge": {
+         "prompt": "Eine Kugel mit $m = 0{,}2\\,kg$ rollt mit $3\\,\\frac{m}{s}$ nach links. Welcher Impuls stimmt (rechts positiv)?",
+         "options": [
+          "$+0{,}6\\,kg\\,\\frac{m}{s}$",
+          "$-0{,}6\\,kg\\,\\frac{m}{s}$",
+          "$0$",
+          "$-1{,}5\\,kg\\,\\frac{m}{s}$"
+         ],
+         "answer": 1,
+         "explain": "$p = m \\cdot v = 0{,}2 \\cdot (-3) = -0{,}6\\,kg\\,\\frac{m}{s}$. Nach links heisst negatives Vorzeichen.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Bande",
+        "narration": [
+         "Eine Kugel trifft die schwere Bande, die sich nicht bewegt. Für $m_2 \\gg m_1$ und $v_2 = 0$ folgt $u_1 = -v_1$. Die Kugel kommt gleich schnell zurück, nur die Richtung kehrt sich um."
+        ],
+        "challenge": {
+         "prompt": "Die Kugel trifft die Bande elastisch mit $v_1 = 4\\,\\frac{m}{s}$. Wie gross ist $u_1$ in $\\frac{m}{s}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$u_1 = -v_1 = -4\\,\\frac{m}{s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Schwere trifft leichte Kugel",
+        "narration": [
+         "Liegt Kugel 2 still ($v_2 = 0$), werden die Formeln kurz: $u_1 = \\frac{(m_1-m_2)v_1}{m_1+m_2}$ und $u_2 = \\frac{2m_1v_1}{m_1+m_2}$. Beispiel: $m_1 = 1\\,kg$, $m_2 = 3\\,kg$, $v_1 = 4\\,\\frac{m}{s}$ ergibt $u_1 = -2\\,\\frac{m}{s}$ und $u_2 = 2\\,\\frac{m}{s}$."
+        ],
+        "challenge": {
+         "prompt": "Jetzt ist $m_1 = 2\\,kg$, $m_2 = 1\\,kg$, $v_1 = 3\\,\\frac{m}{s}$, $v_2 = 0$. Berechne $u_2$ in $\\frac{m}{s}$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$u_2 = \\frac{2 \\cdot 2 \\cdot 3}{2+1} = 4\\,\\frac{m}{s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Gleich schwere Kugeln",
+        "narration": [
+         "Bei $m_1 = m_2$ fällt in den Formeln der Term $(m_1-m_2)$ weg. Es bleibt $u_1 = v_2$ und $u_2 = v_1$: Die Kugeln tauschen ihre Geschwindigkeiten. Darum bleibt die stossende Kugel stehen, wenn die andere ruhte."
+        ],
+        "challenge": {
+         "prompt": "Gleich schwere Kugeln, $v_1 = 5\\,\\frac{m}{s}$, $v_2 = 0$. Was passiert?",
+         "options": [
+          "Beide rollen mit $2{,}5\\,\\frac{m}{s}$ weiter.",
+          "Kugel 1 bleibt stehen, Kugel 2 rollt mit $5\\,\\frac{m}{s}$.",
+          "Kugel 1 prallt mit $-5\\,\\frac{m}{s}$ zurück.",
+          "Beide bleiben stehen."
+         ],
+         "answer": 1,
+         "explain": "Bei gleichen Massen tauschen die Kugeln die Geschwindigkeiten: $u_1 = 0$, $u_2 = 5\\,\\frac{m}{s}$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Frontal",
+        "narration": [
+         "Zwei Kugeln rollen aufeinander zu: $m_1 = 2\\,kg$ mit $v_1 = 3\\,\\frac{m}{s}$, $m_2 = 1\\,kg$ mit $v_2 = -6\\,\\frac{m}{s}$. Der Gesamtimpuls ist $2 \\cdot 3 + 1 \\cdot (-6) = 0$. Er bleibt auch nach dem Stoss null."
+        ],
+        "challenge": {
+         "prompt": "Berechne $u_1 = \\frac{2m_2v_2 + (m_1-m_2)v_1}{m_1+m_2}$ in $\\frac{m}{s}$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$u_1 = \\frac{2 \\cdot 1 \\cdot (-6) + 1 \\cdot 3}{3} = \\frac{-9}{3} = -3\\,\\frac{m}{s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-3"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Impuls",
+       "definition": "$p = m \\cdot v$; Grösse mit Richtung, auf einer Geraden durch das Vorzeichen angegeben."
+      },
+      {
+       "term": "Elastischer Stoss",
+       "definition": "Stoss nur mit elastischen Wechselwirkungen; Impuls und kinetische Energie bleiben erhalten."
+      },
+      {
+       "term": "Zentraler Stoss",
+       "definition": "Die Verbindungslinie der Schwerpunkte steht senkrecht auf der Berührfläche."
+      },
+      {
+       "term": "Impulserhaltungssatz",
+       "definition": "Im abgeschlossenen System ist der Gesamtimpuls vor und nach dem Stoss gleich."
+      },
+      {
+       "term": "Energieerhaltung beim Stoss",
+       "definition": "Beim elastischen Stoss ist die kinetische Energie vor dem Stoss gleich der nach dem Stoss."
+      },
+      {
+       "term": "Abgeschlossenes System",
+       "definition": "System ohne äussere Einwirkung; Voraussetzung für die Erhaltungssätze."
+      },
+      {
+       "term": "Kugelstossapparat",
+       "definition": "Reihe gleicher Kugeln (Newtons Wiege): so viele Kugeln fliegen weg, wie angestossen haben."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Beim elastischen Stoss bleibt die kinetische Energie erhalten.",
+       "isTrue": true,
+       "explain": "Das ist das Kennzeichen des elastischen Stosses."
+      },
+      {
+       "statement": "Beim elastischen Stoss bleibt nur die Energie erhalten, nicht der Impuls.",
+       "isTrue": false,
+       "explain": "Impuls und Energie bleiben beide erhalten."
+      },
+      {
+       "statement": "Ein Impuls nach links bekommt bei der Wahl 'rechts positiv' ein negatives Vorzeichen.",
+       "isTrue": true,
+       "explain": "Die Richtung des Impulses steckt im Vorzeichen."
+      },
+      {
+       "statement": "Perfekt elastische Stösse kommen in der Natur exakt vor.",
+       "isTrue": false,
+       "explain": "Der ideale elastische Stoss ist eine Idealisierung; real gilt er nur näherungsweise."
+      },
+      {
+       "statement": "Bei gleichen Massen tauschen die Körper beim elastischen Stoss die Geschwindigkeiten.",
+       "isTrue": true,
+       "explain": "Mit $m_1 = m_2$ folgt aus den Formeln $u_1 = v_2$ und $u_2 = v_1$."
+      },
+      {
+       "statement": "Prallt ein Ball elastisch von einer festen Wand ab, wird er langsamer.",
+       "isTrue": false,
+       "explain": "$u_1 = -v_1$: Der Betrag bleibt gleich, nur die Richtung kehrt sich um."
+      },
+      {
+       "statement": "Nach einem elastischen Stoss bewegen sich die Körper mit verschiedenen Geschwindigkeiten.",
+       "isTrue": true,
+       "explain": "Sie bleiben nicht aneinander haften, sondern trennen sich."
+      },
+      {
+       "statement": "Für die Stossformeln darf man Reibung beliebig gross annehmen.",
+       "isTrue": false,
+       "explain": "Das Modell setzt voraus, dass Reibung vernachlässigt wird."
+      },
+      {
+       "statement": "Beim Kugelstossapparat fliegen zwei Kugeln weg, wenn zwei anstossen.",
+       "isTrue": true,
+       "explain": "Aus Impuls- und Energiesatz folgt $i = k$ und $u = v$."
+      },
+      {
+       "statement": "Beim zentralen Stoss stehen die Bewegungen senkrecht zur Verbindungslinie der Schwerpunkte.",
+       "isTrue": false,
+       "explain": "Zentral heisst: Die Verbindungslinie steht senkrecht auf der Berührfläche; die Bewegung läuft entlang dieser Linie."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Grössen bleiben beim elastischen Stoss erhalten?",
+       "options": [
+        "Nur der Impuls",
+        "Nur die kinetische Energie",
+        "Impuls und kinetische Energie",
+        "Keine von beiden"
+       ],
+       "answer": 2,
+       "explain": "Beide Erhaltungssätze gelten."
+      },
+      {
+       "question": "Welche Gleichung ist der Impulserhaltungssatz?",
+       "options": [
+        "$m_1v_1 + m_2v_2 = m_1u_1 + m_2u_2$",
+        "$m_1v_1^2 = m_2u_2^2$",
+        "$v_1 + v_2 = u_1 - u_2$",
+        "$m_1u_1 = m_2v_2$"
+       ],
+       "answer": 0,
+       "explain": "Gesamtimpuls vorher = Gesamtimpuls nachher."
+      },
+      {
+       "question": "Ein Ball trifft mit $6\\,\\frac{m}{s}$ elastisch eine feste Wand. Wie gross ist $u_1$?",
+       "options": [
+        "$0$",
+        "$3\\,\\frac{m}{s}$",
+        "$6\\,\\frac{m}{s}$",
+        "$-6\\,\\frac{m}{s}$"
+       ],
+       "answer": 3,
+       "explain": "$u_1 = -v_1$."
+      },
+      {
+       "question": "Was bedeutet 'zentral'?",
+       "options": [
+        "Die Körper sind gleich schwer.",
+        "Die Verbindungslinie der Schwerpunkte steht senkrecht auf der Berührfläche.",
+        "Ein Körper ruht.",
+        "Die Körper bleiben zusammen."
+       ],
+       "answer": 1,
+       "explain": "So ist der zentrale Stoss definiert."
+      },
+      {
+       "question": "$m_1 = 1\\,kg$ mit $4\\,\\frac{m}{s}$ trifft ruhende $m_2 = 3\\,kg$. Wie gross ist $u_1$?",
+       "options": [
+        "$2\\,\\frac{m}{s}$",
+        "$-2\\,\\frac{m}{s}$",
+        "$-1\\,\\frac{m}{s}$",
+        "$0$"
+       ],
+       "answer": 1,
+       "explain": "$u_1 = \\frac{(1-3) \\cdot 4}{4} = -2\\,\\frac{m}{s}$: Die leichte Kugel prallt zurück."
+      },
+      {
+       "question": "Welches Beispiel ist annähernd elastisch?",
+       "options": [
+        "Zwei Autos verkeilen sich.",
+        "Zwei Billardkugeln stossen zusammen.",
+        "Knetmasse trifft eine Wand.",
+        "Zwei Wagen kleben zusammen."
+       ],
+       "answer": 1,
+       "explain": "Billardkugeln prallen fast ohne Energieverlust auseinander."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Beim elastischen Stoss bleiben Impuls und ___ Energie erhalten.",
+       "answer": "kinetische",
+       "hint": "Bewegungsenergie"
+      },
+      {
+       "sentence": "Der Impuls ist $p = m \\cdot$ ___.",
+       "answer": "v",
+       "hint": "Formelzeichen der Geschwindigkeit"
+      },
+      {
+       "sentence": "Bei einer festen Wand gilt $u_1 =$ ___.",
+       "answer": "-v1",
+       "hint": "Gleicher Betrag, andere Richtung"
+      },
+      {
+       "sentence": "Bei gleichen Massen ___ die Körper ihre Geschwindigkeiten.",
+       "answer": "tauschen",
+       "hint": "Sie wechseln"
+      },
+      {
+       "sentence": "Eine Bewegung nach links erhält bei 'rechts positiv' ein ___ Vorzeichen.",
+       "answer": "negatives",
+       "hint": "Minus"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Löse eine elastische Stossaufgabe in dieser Reihenfolge.",
+       "items": [
+        "Positive Richtung festlegen",
+        "Geschwindigkeiten mit Vorzeichen notieren",
+        "In die Formeln für $u_1$ und $u_2$ einsetzen",
+        "Mit Impulssatz und Energiesatz kontrollieren"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$m_1 = 2\\,kg$, $v_1 = 3\\,\\frac{m}{s}$ trifft ruhende $m_2 = 1\\,kg$ elastisch. Wie gross sind $u_1$ und $u_2$?",
+       "options": [
+        "$u_1 = 1\\,\\frac{m}{s}$, $u_2 = 4\\,\\frac{m}{s}$",
+        "$u_1 = 0$, $u_2 = 3\\,\\frac{m}{s}$",
+        "$u_1 = 2\\,\\frac{m}{s}$, $u_2 = 2\\,\\frac{m}{s}$",
+        "$u_1 = -1\\,\\frac{m}{s}$, $u_2 = 4\\,\\frac{m}{s}$"
+       ],
+       "answer": 0,
+       "explain": "$u_1 = \\frac{1 \\cdot 3}{3} = 1$, $u_2 = \\frac{12}{3} = 4$. Kontrolle Energie: $9\\,J = 1\\,J + 8\\,J$."
+      },
+      {
+       "question": "$m_1 = 2\\,kg$ mit $3\\,\\frac{m}{s}$ und $m_2 = 1\\,kg$ mit $-6\\,\\frac{m}{s}$ stossen elastisch. Wie gross ist $u_2$?",
+       "options": [
+        "$-3\\,\\frac{m}{s}$",
+        "$0$",
+        "$6\\,\\frac{m}{s}$",
+        "$3\\,\\frac{m}{s}$"
+       ],
+       "answer": 2,
+       "explain": "$u_2 = \\frac{2 \\cdot 2 \\cdot 3 + (1-2)(-6)}{3} = \\frac{18}{3} = 6\\,\\frac{m}{s}$."
+      },
+      {
+       "question": "Warum braucht man beim elastischen Stoss zwei Gleichungen?",
+       "options": [
+        "Weil es zwei Unbekannte $u_1$ und $u_2$ gibt.",
+        "Weil der Impuls nicht erhalten ist.",
+        "Weil die Massen unbekannt sind.",
+        "Weil die Energie verloren geht."
+       ],
+       "answer": 0,
+       "explain": "Impuls- und Energiesatz liefern zusammen beide Geschwindigkeiten."
+      },
+      {
+       "question": "Ein sehr leichter Körper trifft elastisch einen sehr schweren, ruhenden. Was passiert?",
+       "options": [
+        "Er bleibt stehen.",
+        "Er wird mit gleichem Betrag zurückgeworfen.",
+        "Beide bewegen sich gemeinsam.",
+        "Er wird doppelt so schnell."
+       ],
+       "answer": 1,
+       "explain": "Grenzfall Wand: $u_1 = -v_1$, $u_2 = 0$."
+      },
+      {
+       "question": "Ein schwerer Körper ($m_1 > m_2$) trifft einen ruhenden leichteren elastisch. Welches Vorzeichen hat $u_1$?",
+       "options": [
+        "Negativ",
+        "Positiv",
+        "Null",
+        "Hängt nicht von den Massen ab"
+       ],
+       "answer": 1,
+       "explain": "$u_1 = \\frac{(m_1-m_2)v_1}{m_1+m_2} > 0$: Er fährt in gleicher Richtung langsamer weiter."
+      },
+      {
+       "question": "Welche Gleichung folgt laut Herleitung aus Impuls- und Energiesatz?",
+       "options": [
+        "$v_1 + u_1 = u_2 + v_2$",
+        "$v_1 - u_1 = u_2 - v_2$",
+        "$v_1 \\cdot u_1 = v_2 \\cdot u_2$",
+        "$u_1 = u_2$"
+       ],
+       "answer": 0,
+       "explain": "Teilt man die umgeformte Energiegleichung durch die umgeformte Impulsgleichung, erhält man $v_1 + u_1 = u_2 + v_2$."
+      },
+      {
+       "question": "$m_1 = 1\\,kg$ mit $4\\,\\frac{m}{s}$ trifft ruhende $m_2 = 3\\,kg$ elastisch. Welche kinetische Energie hat Körper 2 danach?",
+       "options": [
+        "$8\\,J$",
+        "$2\\,J$",
+        "$6\\,J$",
+        "$12\\,J$"
+       ],
+       "answer": 2,
+       "explain": "$u_2 = \\frac{2 \\cdot 1 \\cdot 4}{4} = 2\\,\\frac{m}{s}$, $E = \\frac{1}{2} \\cdot 3 \\cdot 2^2 = 6\\,J$. Mit $E_1 = 2\\,J$ ergibt das wieder $8\\,J$."
+      },
+      {
+       "question": "Beim Kugelstossapparat stossen drei Kugeln an. Wie viele fliegen weg?",
+       "options": [
+        "Eine, dreimal so schnell",
+        "Drei, gleich schnell",
+        "Zwei",
+        "Keine"
+       ],
+       "answer": 1,
+       "explain": "Impuls und Energie zusammen erzwingen $i = k$ und $u = v$."
+      },
+      {
+       "question": "Welche Annahme gehört NICHT zum Modell des elastischen Stosses?",
+       "options": [
+        "Abgeschlossenes System",
+        "Reibung vernachlässigt",
+        "Keine Höhenänderung",
+        "Die Körper bleiben aneinander haften"
+       ],
+       "answer": 3,
+       "explain": "Aneinanderhaften ist der vollkommen unelastische Stoss."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Impuls",
+        "latex": "p = m \\cdot v",
+        "explain": "Für jeden Körper; die Richtung steckt im Vorzeichen von $v$."
+       },
+       {
+        "name": "Impulserhaltung",
+        "latex": "m_1v_1 + m_2v_2 = m_1u_1 + m_2u_2",
+        "explain": "Gilt bei jedem Stoss im abgeschlossenen System."
+       },
+       {
+        "name": "Energieerhaltung (elastisch)",
+        "latex": "\\tfrac{1}{2}m_1v_1^2 + \\tfrac{1}{2}m_2v_2^2 = \\tfrac{1}{2}m_1u_1^2 + \\tfrac{1}{2}m_2u_2^2",
+        "explain": "Gilt nur beim elastischen Stoss."
+       },
+       {
+        "name": "Geschwindigkeit Körper 1 nachher",
+        "latex": "u_1 = \\frac{2m_2v_2 + (m_1-m_2)v_1}{m_1+m_2}",
+        "explain": "Direkt einsetzen, Vorzeichen der Geschwindigkeiten beachten."
+       },
+       {
+        "name": "Geschwindigkeit Körper 2 nachher",
+        "latex": "u_2 = \\frac{2m_1v_1 + (m_2-m_1)v_2}{m_1+m_2}",
+        "explain": "Gleiche Formel mit vertauschten Indizes."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Ball gegen Wand",
+        "problem": "Ein Ball fliegt mit $v_1 = 5\\,\\frac{m}{s}$ elastisch gegen eine feste Wand. Wie gross ist $u_1$?",
+        "result": "$u_1 = -5\\,\\frac{m}{s}$",
+        "steps": [
+         {
+          "explain": "Die Wand ist viel schwerer und ruht: Grenzfall $m_2 \\gg m_1$, $v_2 = 0$.",
+          "work": "m_2 \\gg m_1,\\; v_2 = 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Dann gilt $u_1 = -v_1$.",
+          "work": "u_1 = -5\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "Wie gross ist $u_1$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "-5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: Der Betrag bleibt gleich, die kinetische Energie also auch.",
+          "work": "|u_1| = |v_1|",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Schwere Kugel trifft ruhende leichte",
+        "problem": "$m_1 = 2\\,kg$, $v_1 = 3\\,\\frac{m}{s}$, $m_2 = 1\\,kg$ ruht. Berechne $u_1$ und $u_2$.",
+        "result": "$u_1 = 1\\,\\frac{m}{s}$, $u_2 = 4\\,\\frac{m}{s}$",
+        "steps": [
+         {
+          "explain": "Rechts positiv; $v_2 = 0$ einsetzen.",
+          "work": "v_1 = 3,\\; v_2 = 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$u_1$ berechnen.",
+          "work": "u_1 = \\frac{(2-1) \\cdot 3}{2+1} = 1\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$u_1$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$u_2$ berechnen.",
+          "work": "u_2 = \\frac{2 \\cdot 2 \\cdot 3}{3} = 4\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$u_2$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle Impuls: vorher $6$, nachher $2 \\cdot 1 + 1 \\cdot 4 = 6$.",
+          "work": "6 = 6",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle Energie: vorher $9\\,J$, nachher $1\\,J + 8\\,J = 9\\,J$.",
+          "work": "9\\,J = 9\\,J",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Leichte Kugel prallt zurück",
+        "problem": "$m_1 = 1\\,kg$, $v_1 = 4\\,\\frac{m}{s}$, $m_2 = 3\\,kg$ ruht. Berechne $u_1$ und $u_2$.",
+        "result": "$u_1 = -2\\,\\frac{m}{s}$, $u_2 = 2\\,\\frac{m}{s}$",
+        "steps": [
+         {
+          "explain": "$u_1$ mit $v_2 = 0$.",
+          "work": "u_1 = \\frac{(1-3) \\cdot 4}{4} = -2\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$u_1$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "-2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$u_2$ mit $v_2 = 0$.",
+          "work": "u_2 = \\frac{2 \\cdot 1 \\cdot 4}{4} = 2\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$u_2$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Deuten: Das Minus heisst, Kugel 1 rollt zurück.",
+          "work": "u_1 < 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle Energie: $8\\,J$ vorher, $2\\,J + 6\\,J$ nachher.",
+          "work": "8\\,J = 8\\,J",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Frontaler Stoss",
+        "problem": "$m_1 = 2\\,kg$ mit $3\\,\\frac{m}{s}$ nach rechts, $m_2 = 1\\,kg$ mit $6\\,\\frac{m}{s}$ nach links. Berechne $u_1$ und $u_2$.",
+        "result": "$u_1 = -3\\,\\frac{m}{s}$, $u_2 = 6\\,\\frac{m}{s}$",
+        "steps": [
+         {
+          "explain": "Vorzeichen: rechts positiv.",
+          "work": "v_1 = 3,\\; v_2 = -6",
+          "check": {
+           "prompt": "Welchen Wert hat $v_2$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "-6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Gesamtimpuls vorher.",
+          "work": "2 \\cdot 3 + 1 \\cdot (-6) = 0",
+          "check": {
+           "prompt": "Gesamtimpuls in $kg\\,\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$u_1$ berechnen.",
+          "work": "u_1 = \\frac{2 \\cdot 1 \\cdot (-6) + (2-1) \\cdot 3}{3} = -3\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$u_1$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "-3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$u_2$ berechnen.",
+          "work": "u_2 = \\frac{2 \\cdot 2 \\cdot 3 + (1-2)(-6)}{3} = 6\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$u_2$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: Impuls $2(-3) + 1 \\cdot 6 = 0$; Energie $9 + 18 = 27\\,J$ vorher und nachher.",
+          "work": "27\\,J = 27\\,J",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Elastisch gegen die Wand",
+        "skill": "Grenzfall Wand",
+        "difficulty": 1,
+        "text": "Ein Ball fliegt mit $v_1 = {v}\\,\\mathrm{m/s}$ elastisch gegen eine feste Wand. Berechne $u_1$ in $\\mathrm{m/s}$.",
+        "params": [
+         {
+          "name": "v",
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "u_1",
+          "kind": "number",
+          "exprs": [
+           "-v"
+          ],
+          "vars": [],
+          "display": "$-{v}$"
+         }
+        ],
+        "hint": "Wand: $m_2 \\gg m_1$ und $v_2 = 0$.",
+        "steps": [
+         "Grenzfall Wand: $u_1 = -v_1$.",
+         "$u_1 = -{v}\\,\\mathrm{m/s}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Gleiche Massen",
+        "skill": "Geschwindigkeitstausch",
+        "difficulty": 1,
+        "text": "Zwei Kugeln mit je ${m}\\,kg$ stossen elastisch. Kugel 1 hat $v_1 = {v}\\,\\mathrm{m/s}$, Kugel 2 ruht. Berechne $u_2$ in $\\mathrm{m/s}$.",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "u_2",
+          "kind": "number",
+          "exprs": [
+           "v"
+          ],
+          "vars": [],
+          "display": "${v}$"
+         }
+        ],
+        "hint": "Bei gleichen Massen tauschen die Kugeln die Geschwindigkeiten.",
+        "steps": [
+         "Mit $m_1 = m_2$: $u_1 = v_2 = 0$ und $u_2 = v_1$.",
+         "$u_2 = {v}\\,\\mathrm{m/s}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Ruhender Stosspartner",
+        "skill": "Stossformeln mit $v_2 = 0$",
+        "difficulty": 2,
+        "text": "$m_1 = {m1}\\,kg$ mit $v_1 = {v1}\\,\\mathrm{m/s}$ trifft die ruhende Masse $m_2 = {m2}\\,kg$ elastisch und zentral. Berechne $u_1$ und $u_2$ in $\\mathrm{m/s}$.",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v1",
+          "expr": "k*(m1+m2)"
+         },
+         {
+          "name": "u1",
+          "expr": "k*(m1-m2)"
+         },
+         {
+          "name": "u2",
+          "expr": "2*k*m1"
+         }
+        ],
+        "constraints": [
+         "m1 != m2"
+        ],
+        "answers": [
+         {
+          "label": "u_1",
+          "kind": "number",
+          "exprs": [
+           "u1"
+          ],
+          "vars": [],
+          "display": "${u1}$"
+         },
+         {
+          "label": "u_2",
+          "kind": "number",
+          "exprs": [
+           "u2"
+          ],
+          "vars": [],
+          "display": "${u2}$"
+         }
+        ],
+        "hint": "Setze $v_2 = 0$ in die Stossformeln ein.",
+        "steps": [
+         "$u_1 = \\frac{(m_1-m_2)v_1}{m_1+m_2} = \\frac{({m1}-{m2}) \\cdot {v1}}{{=m1+m2}} = {u1}\\,\\mathrm{m/s}$.",
+         "$u_2 = \\frac{2m_1v_1}{m_1+m_2} = \\frac{2 \\cdot {m1} \\cdot {v1}}{{=m1+m2}} = {u2}\\,\\mathrm{m/s}$.",
+         "Kontrolle Impuls: ${m1} \\cdot {v1} = {m1} \\cdot ({u1}) + {m2} \\cdot {u2}$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Frontaler elastischer Stoss",
+        "skill": "Allgemeine Stossformeln mit Vorzeichen",
+        "difficulty": 3,
+        "text": "$m_1 = {m1}\\,kg$ fährt mit ${v1}\\,\\mathrm{m/s}$ nach rechts, $m_2 = {m2}\\,kg$ mit ${w}\\,\\mathrm{m/s}$ nach links. Der Stoss ist elastisch und zentral. Berechne $u_1$ und $u_2$ in $\\mathrm{m/s}$ (rechts positiv).",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v1",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "w",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v2",
+          "expr": "-w"
+         },
+         {
+          "name": "u1",
+          "expr": "(2*m2*v2+(m1-m2)*v1)/(m1+m2)"
+         },
+         {
+          "name": "u2",
+          "expr": "(2*m1*v1+(m2-m1)*v2)/(m1+m2)"
+         }
+        ],
+        "constraints": [
+         "m1 != m2",
+         "isint(u1)",
+         "isint(u2)"
+        ],
+        "answers": [
+         {
+          "label": "u_1",
+          "kind": "number",
+          "exprs": [
+           "u1"
+          ],
+          "vars": [],
+          "display": "${u1}$"
+         },
+         {
+          "label": "u_2",
+          "kind": "number",
+          "exprs": [
+           "u2"
+          ],
+          "vars": [],
+          "display": "${u2}$"
+         }
+        ],
+        "hint": "Schreibe zuerst $v_2 = -{w}\\,\\mathrm{m/s}$.",
+        "steps": [
+         "Rechts positiv: $v_1 = {v1}$, $v_2 = {v2}$.",
+         "$u_1 = \\frac{2 \\cdot {m2} \\cdot ({v2}) + ({m1}-{m2}) \\cdot {v1}}{{=m1+m2}} = {u1}\\,\\mathrm{m/s}$.",
+         "$u_2 = \\frac{2 \\cdot {m1} \\cdot {v1} + ({m2}-{m1}) \\cdot ({v2})}{{=m1+m2}} = {u2}\\,\\mathrm{m/s}$.",
+         "Kontrolle Impuls: vorher ${=m1*v1+m2*v2}$, nachher ${=m1*u1+m2*u2}\\,kg\\,\\mathrm{m/s}$."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Energie nach dem Stoss",
+        "skill": "Energieerhaltung anwenden",
+        "difficulty": 2,
+        "text": "$m_1 = {m1}\\,kg$ mit $v_1 = {v1}\\,\\mathrm{m/s}$ trifft die ruhende Masse $m_2 = {m2}\\,kg$ elastisch. Welche kinetische Energie in $J$ hat Körper 2 nach dem Stoss?",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": 1,
+          "max": 2,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v1",
+          "expr": "k*(m1+m2)"
+         },
+         {
+          "name": "u2",
+          "expr": "2*k*m1"
+         },
+         {
+          "name": "E2",
+          "expr": "m2*u2^2/2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "E_2",
+          "kind": "number",
+          "exprs": [
+           "E2"
+          ],
+          "vars": [],
+          "display": "${E2}$"
+         }
+        ],
+        "hint": "Berechne zuerst $u_2 = \\frac{2m_1v_1}{m_1+m_2}$.",
+        "steps": [
+         "$u_2 = \\frac{2 \\cdot {m1} \\cdot {v1}}{{=m1+m2}} = {u2}\\,\\mathrm{m/s}$.",
+         "$E_2 = \\frac{1}{2} \\cdot {m2} \\cdot {u2}^2 = {E2}\\,J$."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Vollkommen unelastischer zentraler Stoss",
+     "emoji": "🚗",
+     "lernziele": [
+      "sf-physik-am-07"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Unelastischer Stoß: Definition, Formeln, Grenzfälle, Häufige Fragen"
+      },
+      {
+       "source": 1,
+       "location": "Vorzeichenkonvention und Impulserhaltungssatz"
+      }
+     ],
+     "overview": [
+      "Beim **unelastischen Stoss** wird ein Teil der kinetischen Energie in innere Energie umgewandelt: Verformung und Erwärmung. Der **Impuls** bleibt trotzdem erhalten, wenn äussere Kräfte vernachlässigbar sind.",
+      "**Vollkommen unelastisch** heisst: Die Körper haften aneinander und bewegen sich danach mit derselben Geschwindigkeit $v^N$. Dabei geht der grösstmögliche Anteil kinetischer Energie verloren.",
+      "Mit dem Impulssatz folgt $v^N = \\frac{m_1v_1 + m_2v_2}{m_1+m_2}$. Die umgewandelte Energie ist $\\Delta E = \\frac{1}{2}\\frac{m_1m_2}{m_1+m_2}(v_1-v_2)^2$."
+     ],
+     "intro": {
+      "hook": "Zwei Autos prallen zusammen und verkeilen sich. Wohin rutscht das Wrack, und wie viel Energie steckt in den Dellen?",
+      "why": "Der vollkommen unelastische Stoss ist die zweite Standard-Stossaufgabe der Matura. Nur der Impuls hilft hier, nicht die Energieerhaltung.",
+      "goals": [
+       "Du unterscheidest elastischen, unelastischen und vollkommen unelastischen Stoss.",
+       "Du berechnest die gemeinsame Geschwindigkeit $v^N$ mit Vorzeichen.",
+       "Du berechnest die in innere Energie umgewandelte Energie $\\Delta E$."
+      ]
+     },
+     "keyPoints": [
+      "Unelastisch: Ein Teil der kinetischen Energie wird zu innerer Energie (Verformung, Wärme).",
+      "Vollkommen unelastisch: gemeinsame Geschwindigkeit $v^N$ nach dem Stoss.",
+      "Der Impuls bleibt erhalten, die kinetische Energie **nicht**.",
+      "$v^N = \\frac{m_1v_1 + m_2v_2}{m_1+m_2}$, Vorzeichen für die Richtung beachten.",
+      "$\\Delta E = \\frac{1}{2}\\frac{m_1m_2}{m_1+m_2}(v_1-v_2)^2$.",
+      "Gleiche Massen, Partner ruht: $v^N = \\frac{1}{2}v_1$ und $\\Delta E = \\frac{1}{4}mv_1^2$."
+     ],
+     "examples": [
+      {
+       "concept": "Autounfall",
+       "example": "Meist stark unelastisch: Energie geht in Verformung der Karosserie, Wärme und Schall. Knautschzonen verstärken diese Umwandlung."
+      },
+      {
+       "concept": "Leichter Körper trifft schweren ruhenden",
+       "example": "Ist $m_1 \\ll m_2$, kommen beide praktisch zur Ruhe ($v^N \\approx 0$); fast die ganze kinetische Energie wird umgewandelt."
+      },
+      {
+       "concept": "Gleiche Massen, einer ruht",
+       "example": "Ein Wagen mit $6\\,\\frac{m}{s}$ koppelt an einen gleich schweren ruhenden an. Beide fahren mit $3\\,\\frac{m}{s}$ weiter."
+      },
+      {
+       "concept": "Gleiche Massen, entgegengesetzt gleich schnell",
+       "example": "Beide bleiben stehen, $v^N = 0$. Die gesamte kinetische Energie $mv_1^2$ wird umgewandelt."
+      }
+     ],
+     "story": {
+      "title": "Einsatz im Unfalllabor",
+      "setting": "Du hilfst in einem Crashtest-Labor und rekonstruierst Zusammenstösse.",
+      "ending": "Dein Bericht stimmt: Impuls rein, gemeinsame Geschwindigkeit raus, Energieverlust berechnet.",
+      "scenes": [
+       {
+        "heading": "Welcher Stoss?",
+        "narration": [
+         "Nach dem Test kleben zwei Wagen aneinander und rollen gemeinsam weiter. Die Front ist eingedrückt. Kinetische Energie ist zu Verformung und Wärme geworden."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst dieser Stoss?",
+         "options": [
+          "Elastisch",
+          "Vollkommen unelastisch",
+          "Zentral elastisch",
+          "Reibungsfrei"
+         ],
+         "answer": 1,
+         "explain": "Die Körper bewegen sich nach dem Stoss gemeinsam: vollkommen unelastisch.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Gemeinsame Geschwindigkeit",
+        "narration": [
+         "Impuls vorher = Impuls nachher: $m_1v_1 + m_2v_2 = (m_1+m_2)v^N$. Beispiel: $2\\,kg$ mit $6\\,\\frac{m}{s}$ trifft ruhende $2\\,kg$. Dann $v^N = \\frac{12}{4} = 3\\,\\frac{m}{s}$."
+        ],
+        "challenge": {
+         "prompt": "Auto 1 ($1000\\,kg$, $20\\,\\frac{m}{s}$) prallt auf ein stehendes Auto ($1500\\,kg$), beide verkeilen sich. Wie gross ist $v^N$ in $\\frac{m}{s}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$v^N = \\frac{1000 \\cdot 20}{2500} = 8\\,\\frac{m}{s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "8"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Energie in den Dellen",
+        "narration": [
+         "Die umgewandelte Energie ist $\\Delta E = \\frac{1}{2}\\frac{m_1m_2}{m_1+m_2}(v_1-v_2)^2$. Für zwei Wagen mit je $2\\,kg$, $v_1 = 6\\,\\frac{m}{s}$, $v_2 = 0$: $\\Delta E = \\frac{1}{2} \\cdot 1 \\cdot 36 = 18\\,J$."
+        ],
+        "challenge": {
+         "prompt": "Wie viel Energie in $J$ wird beim Autocrash ($1000\\,kg$ mit $20\\,\\frac{m}{s}$ auf ruhende $1500\\,kg$) umgewandelt?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\Delta E = \\frac{1}{2} \\cdot \\frac{1000 \\cdot 1500}{2500} \\cdot 20^2 = \\frac{1}{2} \\cdot 600 \\cdot 400 = 120000\\,J$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "120000"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Frontal",
+        "narration": [
+         "Jetzt fahren zwei Wagen aufeinander zu. Rechts positiv: $3\\,kg$ mit $4\\,\\frac{m}{s}$ und $1\\,kg$ mit $-6\\,\\frac{m}{s}$. Der Gesamtimpuls ist $12 - 6 = 6\\,kg\\,\\frac{m}{s}$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die gemeinsame Geschwindigkeit $v^N$ in $\\frac{m}{s}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$v^N = \\frac{6}{4} = 1{,}5\\,\\frac{m}{s}$, nach rechts.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1.5"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Totalstillstand",
+        "narration": [
+         "Zwei gleich schwere Wagen kommen sich mit gleichem Tempo entgegen. Ihre Impulse heben sich auf: $mv_1 + m(-v_1) = 0$."
+        ],
+        "challenge": {
+         "prompt": "Was passiert nach dem vollkommen unelastischen Stoss?",
+         "options": [
+          "Beide fahren mit $v_1$ weiter.",
+          "Beide bleiben stehen; alle kinetische Energie wird umgewandelt.",
+          "Sie prallen mit $-v_1$ zurück.",
+          "Die kinetische Energie bleibt erhalten."
+         ],
+         "answer": 1,
+         "explain": "$v^N = 0$ und $\\Delta E = mv_1^2$: die gesamte kinetische Energie.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Unelastischer Stoss",
+       "definition": "Stoss, bei dem ein Teil der kinetischen Energie in innere Energie umgewandelt wird; auch inelastisch oder plastisch."
+      },
+      {
+       "term": "Vollkommen unelastischer Stoss",
+       "definition": "Die Körper haften aneinander und bewegen sich danach mit gleicher Geschwindigkeit in gleicher Richtung."
+      },
+      {
+       "term": "Innere Energie",
+       "definition": "Energie, in die kinetische Energie beim unelastischen Stoss übergeht, z. B. durch Verformung und Erwärmung."
+      },
+      {
+       "term": "Verformungsenergie $\\Delta E$",
+       "definition": "Der Teil der kinetischen Energie, der beim Stoss umgewandelt wird; $\\Delta E > 0$."
+      },
+      {
+       "term": "Gemeinsame Geschwindigkeit $v^N$",
+       "definition": "Geschwindigkeit beider Körper nach dem vollkommen unelastischen Stoss."
+      },
+      {
+       "term": "Knautschzone",
+       "definition": "Teil des Autos, der beim Unfall die Umwandlung in Verformungsenergie erhöht."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Beim vollkommen unelastischen Stoss bleibt der Impuls erhalten.",
+       "isTrue": true,
+       "explain": "Wenn äussere Kräfte vernachlässigbar sind, gilt der Impulssatz auch hier."
+      },
+      {
+       "statement": "Beim vollkommen unelastischen Stoss bleibt die kinetische Energie erhalten.",
+       "isTrue": false,
+       "explain": "Ein Teil wird in innere Energie umgewandelt."
+      },
+      {
+       "statement": "Nach einem vollkommen unelastischen Stoss haben beide Körper dieselbe Geschwindigkeit.",
+       "isTrue": true,
+       "explain": "Sie haften aneinander: $v_1^N = v_2^N = v^N$."
+      },
+      {
+       "statement": "Beim vollkommen unelastischen Stoss wird am wenigsten kinetische Energie umgewandelt.",
+       "isTrue": false,
+       "explain": "Es wird der grösstmögliche Anteil umgewandelt."
+      },
+      {
+       "statement": "Plastischer Stoss ist ein anderes Wort für unelastischen Stoss.",
+       "isTrue": true,
+       "explain": "Unelastisch, inelastisch und plastisch bedeuten dasselbe."
+      },
+      {
+       "statement": "Für $\\Delta E$ gilt beim unelastischen Stoss $\\Delta E < 0$.",
+       "isTrue": false,
+       "explain": "Die Bedingung ist $\\Delta E > 0$: Es wird Energie in innere Energie umgewandelt."
+      },
+      {
+       "statement": "Trifft ein Körper einen gleich schweren ruhenden vollkommen unelastisch, halbiert sich die Geschwindigkeit.",
+       "isTrue": true,
+       "explain": "$v^N = \\frac{1}{2}v_1$."
+      },
+      {
+       "statement": "Kommen sich zwei gleich schwere Körper gleich schnell entgegen, fahren sie nach dem Verkeilen mit $v_1$ weiter.",
+       "isTrue": false,
+       "explain": "Der Gesamtimpuls ist null, also $v^N = 0$."
+      },
+      {
+       "statement": "Knautschzonen erhöhen die Umwandlung in Verformungsenergie.",
+       "isTrue": true,
+       "explain": "Das ist ihr Zweck beim Unfall."
+      },
+      {
+       "statement": "Beim unelastischen Stoss spielt das Vorzeichen der Geschwindigkeit keine Rolle.",
+       "isTrue": false,
+       "explain": "Der Impuls hat eine Richtung; entgegengesetzte Bewegungen bekommen entgegengesetzte Vorzeichen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was bleibt beim vollkommen unelastischen Stoss erhalten?",
+       "options": [
+        "Kinetische Energie",
+        "Impuls",
+        "Beides",
+        "Nichts"
+       ],
+       "answer": 1,
+       "explain": "Nur der Impuls; kinetische Energie wird teilweise umgewandelt."
+      },
+      {
+       "question": "Welche Formel gibt die gemeinsame Geschwindigkeit?",
+       "options": [
+        "$v^N = \\frac{m_1v_1 + m_2v_2}{m_1+m_2}$",
+        "$v^N = \\frac{v_1+v_2}{2}$",
+        "$v^N = v_1 - v_2$",
+        "$v^N = \\frac{m_1v_1}{m_2}$"
+       ],
+       "answer": 0,
+       "explain": "Folgt aus $m_1v_1 + m_2v_2 = (m_1+m_2)v^N$."
+      },
+      {
+       "question": "$2\\,kg$ mit $6\\,\\frac{m}{s}$ trifft ruhende $2\\,kg$ und haftet. Wie gross ist $v^N$?",
+       "options": [
+        "$6\\,\\frac{m}{s}$",
+        "$2\\,\\frac{m}{s}$",
+        "$3\\,\\frac{m}{s}$",
+        "$12\\,\\frac{m}{s}$"
+       ],
+       "answer": 2,
+       "explain": "$v^N = \\frac{12}{4} = 3\\,\\frac{m}{s}$."
+      },
+      {
+       "question": "Wohin geht die verlorene kinetische Energie?",
+       "options": [
+        "Sie verschwindet.",
+        "In Verformung und Erwärmung (innere Energie).",
+        "In zusätzlichen Impuls.",
+        "In Lageenergie."
+       ],
+       "answer": 1,
+       "explain": "Kinetische Energie wird in innere Energie umgewandelt."
+      },
+      {
+       "question": "Wann ist ein unelastischer Stoss 'vollkommen' unelastisch?",
+       "options": [
+        "Wenn die Körper gleich schwer sind.",
+        "Wenn die Körper danach aneinander haften.",
+        "Wenn ein Körper ruht.",
+        "Wenn keine Energie verloren geht."
+       ],
+       "answer": 1,
+       "explain": "Gemeinsame Bewegung nach dem Stoss ist das Kennzeichen."
+      },
+      {
+       "question": "Gleiche Massen $m$, einer ruht, der andere hat $v_1$. Wie gross ist $\\Delta E$?",
+       "options": [
+        "$\\frac{1}{2}mv_1^2$",
+        "$\\frac{1}{4}mv_1^2$",
+        "$mv_1^2$",
+        "$0$"
+       ],
+       "answer": 1,
+       "explain": "Mit $m_1 = m_2 = m$ und $v_2 = 0$: $\\Delta E = \\frac{1}{2} \\cdot \\frac{m}{2} \\cdot v_1^2 = \\frac{1}{4}mv_1^2$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Beim vollkommen unelastischen Stoss haben beide Körper danach dieselbe ___.",
+       "answer": "Geschwindigkeit",
+       "hint": "$v^N$"
+      },
+      {
+       "sentence": "Beim unelastischen Stoss wird kinetische Energie in ___ Energie umgewandelt.",
+       "answer": "innere",
+       "hint": "Verformung und Wärme"
+      },
+      {
+       "sentence": "Auch beim unelastischen Stoss bleibt der ___ erhalten.",
+       "answer": "Impuls",
+       "hint": "$p = m \\cdot v$"
+      },
+      {
+       "sentence": "Ein anderes Wort für unelastisch ist ___.",
+       "answer": "plastisch",
+       "hint": "Auch: inelastisch"
+      },
+      {
+       "sentence": "Gleiche Massen, einer ruht: $v^N$ ist die ___ von $v_1$.",
+       "answer": "Hälfte",
+       "hint": "Faktor $\\frac{1}{2}$"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Löse eine Aufgabe zum vollkommen unelastischen Stoss.",
+       "items": [
+        "Positive Richtung festlegen und Vorzeichen setzen",
+        "Gesamtimpuls vor dem Stoss berechnen",
+        "Durch die Gesamtmasse teilen: $v^N$",
+        "Umgewandelte Energie $\\Delta E$ berechnen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Auto ($1000\\,kg$, $20\\,\\frac{m}{s}$) prallt auf ein stehendes Auto ($1500\\,kg$); beide verkeilen sich. Wie gross ist $v^N$?",
+       "options": [
+        "$8\\,\\frac{m}{s}$",
+        "$12\\,\\frac{m}{s}$",
+        "$10\\,\\frac{m}{s}$",
+        "$13{,}3\\,\\frac{m}{s}$"
+       ],
+       "answer": 0,
+       "explain": "$v^N = \\frac{20000}{2500} = 8\\,\\frac{m}{s}$."
+      },
+      {
+       "question": "Wie viel kinetische Energie wird beim Crash aus der vorigen Aufgabe umgewandelt?",
+       "options": [
+        "$80\\,kJ$",
+        "$200\\,kJ$",
+        "$120\\,kJ$",
+        "$40\\,kJ$"
+       ],
+       "answer": 2,
+       "explain": "Vorher $200\\,kJ$, nachher $\\frac{1}{2} \\cdot 2500 \\cdot 64 = 80\\,kJ$, also $\\Delta E = 120\\,kJ$."
+      },
+      {
+       "question": "$3\\,kg$ mit $4\\,\\frac{m}{s}$ nach rechts trifft $1\\,kg$ mit $6\\,\\frac{m}{s}$ nach links; beide haften. Wie gross ist $v^N$?",
+       "options": [
+        "$4{,}5\\,\\frac{m}{s}$",
+        "$1{,}5\\,\\frac{m}{s}$",
+        "$-1{,}5\\,\\frac{m}{s}$",
+        "$0{,}5\\,\\frac{m}{s}$"
+       ],
+       "answer": 1,
+       "explain": "$v^N = \\frac{3 \\cdot 4 + 1 \\cdot (-6)}{4} = \\frac{6}{4} = 1{,}5\\,\\frac{m}{s}$."
+      },
+      {
+       "question": "Wie gross ist $\\Delta E$ in der vorigen Aufgabe?",
+       "options": [
+        "$37{,}5\\,J$",
+        "$42\\,J$",
+        "$4{,}5\\,J$",
+        "$25\\,J$"
+       ],
+       "answer": 0,
+       "explain": "$\\Delta E = \\frac{1}{2} \\cdot \\frac{3}{4} \\cdot (4-(-6))^2 = 37{,}5\\,J$; Kontrolle: $42\\,J - 4{,}5\\,J$."
+      },
+      {
+       "question": "Ein Fehler beim Einsetzen: Jemand rechnet im vorigen Beispiel $v_2 = +6\\,\\frac{m}{s}$. Welches $v^N$ erhält er?",
+       "options": [
+        "$1{,}5\\,\\frac{m}{s}$",
+        "$4{,}5\\,\\frac{m}{s}$",
+        "$2{,}5\\,\\frac{m}{s}$",
+        "$-1{,}5\\,\\frac{m}{s}$"
+       ],
+       "answer": 1,
+       "explain": "$\\frac{12+6}{4} = 4{,}5\\,\\frac{m}{s}$ — falsch, weil die Richtung des Impulses ignoriert wurde."
+      },
+      {
+       "question": "Ein Geschoss ($0{,}01\\,kg$, $400\\,\\frac{m}{s}$) bleibt in einem ruhenden Klotz ($1{,}99\\,kg$) stecken. Wie gross ist $v^N$?",
+       "options": [
+        "$4\\,\\frac{m}{s}$",
+        "$2\\,\\frac{m}{s}$",
+        "$200\\,\\frac{m}{s}$",
+        "$0{,}2\\,\\frac{m}{s}$"
+       ],
+       "answer": 1,
+       "explain": "$v^N = \\frac{0{,}01 \\cdot 400}{2} = 2\\,\\frac{m}{s}$."
+      },
+      {
+       "question": "Welcher Anteil der kinetischen Energie wird bei gleichen Massen und ruhendem Partner umgewandelt?",
+       "options": [
+        "Ein Viertel",
+        "Die Hälfte",
+        "Alles",
+        "Nichts"
+       ],
+       "answer": 1,
+       "explain": "Vorher $\\frac{1}{2}mv_1^2$, umgewandelt $\\frac{1}{4}mv_1^2$: die Hälfte."
+      },
+      {
+       "question": "Worin unterscheiden sich elastischer und vollkommen unelastischer Stoss?",
+       "options": [
+        "Nur beim elastischen bleibt der Impuls erhalten.",
+        "Nur beim elastischen bleibt die kinetische Energie erhalten.",
+        "Beim unelastischen bleibt die kinetische Energie erhalten.",
+        "Es gibt keinen Unterschied."
+       ],
+       "answer": 1,
+       "explain": "Impuls bleibt bei beiden erhalten, kinetische Energie nur beim elastischen."
+      },
+      {
+       "question": "Warum bleiben zwei gleich schwere Körper mit entgegengesetzt gleicher Geschwindigkeit nach dem Verkeilen stehen?",
+       "options": [
+        "Weil die Energie erhalten bleibt.",
+        "Weil ihr Gesamtimpuls null ist.",
+        "Weil Reibung wirkt.",
+        "Weil die Massen gleich sind, egal wie schnell."
+       ],
+       "answer": 1,
+       "explain": "$mv_1 + m(-v_1) = 0$, also $v^N = 0$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Impulserhaltung (vollkommen unelastisch)",
+        "latex": "m_1v_1 + m_2v_2 = (m_1+m_2)\\,v^N",
+        "explain": "Ansatz für jede Aufgabe, in der die Körper aneinander haften."
+       },
+       {
+        "name": "Gemeinsame Geschwindigkeit",
+        "latex": "v^N = \\frac{m_1v_1 + m_2v_2}{m_1+m_2}",
+        "explain": "Direkt einsetzen; Vorzeichen geben die Richtung."
+       },
+       {
+        "name": "Energiebilanz",
+        "latex": "\\tfrac{1}{2}m_1v_1^2 + \\tfrac{1}{2}m_2v_2^2 = \\tfrac{1}{2}(m_1+m_2)(v^N)^2 + \\Delta E",
+        "explain": "Zur Kontrolle oder wenn $\\Delta E$ über die Energien gesucht ist."
+       },
+       {
+        "name": "Umgewandelte Energie",
+        "latex": "\\Delta E = \\frac{1}{2}\\cdot\\frac{m_1m_2}{m_1+m_2}\\cdot(v_1-v_2)^2",
+        "explain": "Direkte Formel für die Verformungsenergie."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Gleiche Wagen koppeln",
+        "problem": "Ein Wagen ($2\\,kg$, $6\\,\\frac{m}{s}$) koppelt an einen ruhenden Wagen ($2\\,kg$). Berechne $v^N$ und $\\Delta E$.",
+        "result": "$v^N = 3\\,\\frac{m}{s}$, $\\Delta E = 18\\,J$",
+        "steps": [
+         {
+          "explain": "Gesamtimpuls vorher.",
+          "work": "2 \\cdot 6 + 2 \\cdot 0 = 12\\,kg\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "Gesamtimpuls in $kg\\,\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "12"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch die Gesamtmasse teilen.",
+          "work": "v^N = \\frac{12}{4} = 3\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$v^N$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Energieverlust mit der Formel.",
+          "work": "\\Delta E = \\frac{1}{2} \\cdot \\frac{2 \\cdot 2}{4} \\cdot 6^2 = 18\\,J",
+          "check": {
+           "prompt": "$\\Delta E$ in $J$?",
+           "kind": "number",
+           "exprs": [
+            "18"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: vorher $36\\,J$, nachher $\\frac{1}{2} \\cdot 4 \\cdot 9 = 18\\,J$; die Hälfte ist umgewandelt.",
+          "work": "36 - 18 = 18",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Autocrash",
+        "problem": "Auto 1 ($1000\\,kg$, $20\\,\\frac{m}{s}$) prallt auf das stehende Auto 2 ($1500\\,kg$); beide verkeilen sich. Berechne $v^N$ und $\\Delta E$.",
+        "result": "$v^N = 8\\,\\frac{m}{s}$, $\\Delta E = 120000\\,J$",
+        "steps": [
+         {
+          "explain": "Impulssatz aufstellen.",
+          "work": "1000 \\cdot 20 = 2500 \\cdot v^N",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach $v^N$ auflösen.",
+          "work": "v^N = \\frac{20000}{2500} = 8\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$v^N$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "8"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Reduzierte Masse $\\frac{m_1m_2}{m_1+m_2}$ berechnen.",
+          "work": "\\frac{1000 \\cdot 1500}{2500} = 600\\,kg",
+          "check": {
+           "prompt": "Wert in $kg$?",
+           "kind": "number",
+           "exprs": [
+            "600"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$\\Delta E$ berechnen.",
+          "work": "\\Delta E = \\frac{1}{2} \\cdot 600 \\cdot 20^2 = 120000\\,J",
+          "check": {
+           "prompt": "$\\Delta E$ in $J$?",
+           "kind": "number",
+           "exprs": [
+            "120000"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle über Energien: $200000\\,J - 80000\\,J = 120000\\,J$.",
+          "work": "\\tfrac{1}{2} \\cdot 2500 \\cdot 8^2 = 80000\\,J",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Frontaler Zusammenstoss",
+        "problem": "$m_1 = 3\\,kg$ mit $4\\,\\frac{m}{s}$ nach rechts, $m_2 = 1\\,kg$ mit $6\\,\\frac{m}{s}$ nach links; beide haften. Berechne $v^N$ und $\\Delta E$.",
+        "result": "$v^N = 1{,}5\\,\\frac{m}{s}$ (nach rechts), $\\Delta E = 37{,}5\\,J$",
+        "steps": [
+         {
+          "explain": "Rechts positiv: $v_2$ bekommt ein Minus.",
+          "work": "v_1 = 4,\\; v_2 = -6",
+          "check": {
+           "prompt": "$v_2$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "-6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Gesamtimpuls.",
+          "work": "3 \\cdot 4 + 1 \\cdot (-6) = 6\\,kg\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "Gesamtimpuls?",
+           "kind": "number",
+           "exprs": [
+            "6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Gemeinsame Geschwindigkeit.",
+          "work": "v^N = \\frac{6}{4} = 1{,}5\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$v^N$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "1.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Energieverlust; $v_1 - v_2 = 10$.",
+          "work": "\\Delta E = \\frac{1}{2} \\cdot \\frac{3}{4} \\cdot 10^2 = 37{,}5\\,J",
+          "check": {
+           "prompt": "$\\Delta E$ in $J$?",
+           "kind": "number",
+           "exprs": [
+            "37.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: vorher $24 + 18 = 42\\,J$, nachher $\\frac{1}{2} \\cdot 4 \\cdot 1{,}5^2 = 4{,}5\\,J$.",
+          "work": "42 - 4{,}5 = 37{,}5",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Geschoss im Klotz",
+        "problem": "Ein Geschoss ($0{,}01\\,kg$, $400\\,\\frac{m}{s}$) bleibt in einem ruhenden Holzklotz ($1{,}99\\,kg$) stecken. Berechne $v^N$ und $\\Delta E$.",
+        "result": "$v^N = 2\\,\\frac{m}{s}$, $\\Delta E = 796\\,J$",
+        "steps": [
+         {
+          "explain": "Gesamtimpuls.",
+          "work": "0{,}01 \\cdot 400 = 4\\,kg\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "Impuls in $kg\\,\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Gesamtmasse $2\\,kg$.",
+          "work": "v^N = \\frac{4}{2} = 2\\,\\tfrac{m}{s}",
+          "check": {
+           "prompt": "$v^N$ in $\\frac{m}{s}$?",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Energie vorher.",
+          "work": "\\tfrac{1}{2} \\cdot 0{,}01 \\cdot 400^2 = 800\\,J",
+          "check": {
+           "prompt": "Energie vorher in $J$?",
+           "kind": "number",
+           "exprs": [
+            "800"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Energie nachher und Differenz.",
+          "work": "\\tfrac{1}{2} \\cdot 2 \\cdot 2^2 = 4\\,J,\\; \\Delta E = 796\\,J",
+          "check": {
+           "prompt": "$\\Delta E$ in $J$?",
+           "kind": "number",
+           "exprs": [
+            "796"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Impuls mit Richtung",
+        "skill": "Gesamtimpuls mit Vorzeichen",
+        "difficulty": 1,
+        "text": "Körper 1 ($m_1 = {m1}\\,kg$) fährt mit ${v1}\\,\\mathrm{m/s}$ nach rechts, Körper 2 ($m_2 = {m2}\\,kg$) mit ${w}\\,\\mathrm{m/s}$ nach links. Berechne den Gesamtimpuls in $kg\\,\\mathrm{m/s}$ (rechts positiv).",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v1",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "w",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "p",
+          "expr": "m1*v1-m2*w"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "p",
+          "kind": "number",
+          "exprs": [
+           "p"
+          ],
+          "vars": [],
+          "display": "${p}$"
+         }
+        ],
+        "hint": "Nach links heisst negatives Vorzeichen.",
+        "steps": [
+         "$p_1 = {m1} \\cdot {v1} = {=m1*v1}$, $p_2 = {m2} \\cdot (-{w}) = {=-m2*w}$.",
+         "$p = p_1 + p_2 = {p}\\,kg\\,\\mathrm{m/s}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Ankoppeln an ruhenden Körper",
+        "skill": "Gemeinsame Geschwindigkeit",
+        "difficulty": 1,
+        "text": "Ein Wagen ($m_1 = {m1}\\,kg$, $v_1 = {v1}\\,\\mathrm{m/s}$) koppelt an einen ruhenden Wagen ($m_2 = {m2}\\,kg$) an. Berechne $v^N$ in $\\mathrm{m/s}$.",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v1",
+          "expr": "k*(m1+m2)"
+         },
+         {
+          "name": "vN",
+          "expr": "k*m1"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v^N",
+          "kind": "number",
+          "exprs": [
+           "vN"
+          ],
+          "vars": [],
+          "display": "${vN}$"
+         }
+        ],
+        "hint": "Impuls vorher = $(m_1+m_2) \\cdot v^N$.",
+        "steps": [
+         "Impuls vorher: ${m1} \\cdot {v1} = {=m1*v1}\\,kg\\,\\mathrm{m/s}$.",
+         "$v^N = \\frac{{=m1*v1}}{{=m1+m2}} = {vN}\\,\\mathrm{m/s}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Frontal verkeilt",
+        "skill": "Gemeinsame Geschwindigkeit mit Vorzeichen",
+        "difficulty": 2,
+        "text": "$m_1 = {m1}\\,kg$ fährt mit ${v1}\\,\\mathrm{m/s}$ nach rechts, $m_2 = {m2}\\,kg$ mit ${w}\\,\\mathrm{m/s}$ nach links. Beide haften aneinander. Berechne $v^N$ in $\\mathrm{m/s}$ (rechts positiv).",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v1",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "w",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "vN",
+          "expr": "(m1*v1-m2*w)/(m1+m2)"
+         }
+        ],
+        "constraints": [
+         "isint(vN*2)"
+        ],
+        "answers": [
+         {
+          "label": "v^N",
+          "kind": "number",
+          "exprs": [
+           "vN"
+          ],
+          "vars": [],
+          "display": "${vN}$"
+         }
+        ],
+        "hint": "Setze $v_2 = -{w}\\,\\mathrm{m/s}$.",
+        "steps": [
+         "Gesamtimpuls: ${m1} \\cdot {v1} + {m2} \\cdot (-{w}) = {=m1*v1-m2*w}\\,kg\\,\\mathrm{m/s}$.",
+         "$v^N = \\frac{{=m1*v1-m2*w}}{{=m1+m2}} = {vN}\\,\\mathrm{m/s}$.",
+         "Ein negatives Ergebnis heisst: Das Paar rutscht nach links."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Umgewandelte Energie",
+        "skill": "Energieverlust berechnen",
+        "difficulty": 2,
+        "text": "$m_1 = {m1}\\,kg$ mit $v_1 = {v1}\\,\\mathrm{m/s}$ trifft die ruhende Masse $m_2 = {m2}\\,kg$ vollkommen unelastisch. Wie viel kinetische Energie in $J$ wird in innere Energie umgewandelt?",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v1",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "dE",
+          "expr": "m1*m2/(m1+m2)*v1^2/2"
+         }
+        ],
+        "constraints": [
+         "isint(dE*10)"
+        ],
+        "answers": [
+         {
+          "label": "\\Delta E",
+          "kind": "number",
+          "exprs": [
+           "dE"
+          ],
+          "vars": [],
+          "display": "${dE}$"
+         }
+        ],
+        "hint": "$\\Delta E = \\frac{1}{2}\\frac{m_1m_2}{m_1+m_2}(v_1-v_2)^2$ mit $v_2 = 0$.",
+        "steps": [
+         "$\\frac{m_1m_2}{m_1+m_2} = \\frac{{=m1*m2}}{{=m1+m2}}\\,kg$.",
+         "$\\Delta E = \\frac{1}{2} \\cdot \\frac{{=m1*m2}}{{=m1+m2}} \\cdot {v1}^2 = {dE}\\,J$."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Frontal: Energieverlust",
+        "skill": "Energieverlust mit Vorzeichen",
+        "difficulty": 3,
+        "text": "$m_1 = {m1}\\,kg$ fährt mit ${v1}\\,\\mathrm{m/s}$ nach rechts, $m_2 = {m2}\\,kg$ mit ${w}\\,\\mathrm{m/s}$ nach links. Sie stossen vollkommen unelastisch. Berechne $v^N$ in $\\mathrm{m/s}$ und $\\Delta E$ in $J$.",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v1",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "w",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "vN",
+          "expr": "(m1*v1-m2*w)/(m1+m2)"
+         },
+         {
+          "name": "dE",
+          "expr": "m1*m2/(m1+m2)*(v1+w)^2/2"
+         }
+        ],
+        "constraints": [
+         "isint(vN*2)",
+         "isint(dE*10)"
+        ],
+        "answers": [
+         {
+          "label": "v^N",
+          "kind": "number",
+          "exprs": [
+           "vN"
+          ],
+          "vars": [],
+          "display": "${vN}$"
+         },
+         {
+          "label": "\\Delta E",
+          "kind": "number",
+          "exprs": [
+           "dE"
+          ],
+          "vars": [],
+          "display": "${dE}$"
+         }
+        ],
+        "hint": "Mit $v_2 = -{w}$ ist $v_1 - v_2 = {=v1+w}$.",
+        "steps": [
+         "$v^N = \\frac{{m1} \\cdot {v1} - {m2} \\cdot {w}}{{=m1+m2}} = {vN}\\,\\mathrm{m/s}$.",
+         "$v_1 - v_2 = {v1} - (-{w}) = {=v1+w}\\,\\mathrm{m/s}$.",
+         "$\\Delta E = \\frac{1}{2} \\cdot \\frac{{=m1*m2}}{{=m1+m2}} \\cdot {=v1+w}^2 = {dE}\\,J$."
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Entgegengesetzt gleich schnell",
+        "skill": "Grenzfall Totalstillstand",
+        "difficulty": 1,
+        "text": "Zwei Wagen mit je ${m}\\,kg$ fahren mit je ${v}\\,\\mathrm{m/s}$ aufeinander zu und verkeilen sich. Wie viel Energie in $J$ wird umgewandelt?",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "dE",
+          "expr": "m*v^2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "\\Delta E",
+          "kind": "number",
+          "exprs": [
+           "dE"
+          ],
+          "vars": [],
+          "display": "${dE}$"
+         }
+        ],
+        "hint": "Der Gesamtimpuls ist null, also $v^N = 0$.",
+        "steps": [
+         "$v^N = \\frac{{m} \\cdot {v} - {m} \\cdot {v}}{2 \\cdot {m}} = 0$.",
+         "Alle kinetische Energie wird umgewandelt: $\\Delta E = 2 \\cdot \\frac{1}{2} \\cdot {m} \\cdot {v}^2 = {dE}\\,J$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

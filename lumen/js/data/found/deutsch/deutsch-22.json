@@ -1,0 +1,81 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Werke ins Gesamtwerk einordnen","emoji":"📚","summary":"Wie du ein einzelnes Werk im Lebenswerk seines Autors verortest: Schaffensphasen, Frühwerk und Spätwerk, und die Leitfragen einer Werkcharakteristik.","sources":[{"kind":"url","name":"Schaffensphase – Wikipedia","url":"https://de.wikipedia.org/wiki/Schaffensphase"},{"kind":"url","name":"Leitfaden für eine Werkcharakteristik (ZUM)","url":"https://www.zum.de/Faecher/D/BW/gym/sueskind/werkcharakteristik.pdf"}]},
+"groups":[{"title":"Das Werk im Lebenswerk","blocks":[{
+"title":"Ein Werk im Gesamtwerk verorten","emoji":"🧭","lernziele":["deutsch-22"],
+"sources":[{"source":1,"location":"Einleitung, Begriff, Frühwerk und Spätwerk"},{"source":2,"location":"Leitfragen zur Einordnung, sieben Aspekte"}],
+"overview":[
+"Ein Autor schreibt selten nur ein Buch. Sein **Lebenswerk** ist wie eine Landkarte. Jedes einzelne Werk ist ein Ort darauf.",
+"Eine **Schaffensphase** ist ein Abschnitt in diesem Lebenswerk. Man kann sie zeitlich, räumlich oder thematisch abgrenzen. Beispiele: „die Werke zwischen 1918 und 1933“, „die Pariser Arbeiten“, „die blaue Periode“.",
+"Oft teilt man ein Werk in **früh, mittel und spät** ein. Das Erstlingswerk lässt sich meist klar bestimmen. Die Grenze zwischen Früh- und Spätwerk ist dagegen unscharf.",
+"Die Phasen stammen meist **nicht vom Autor** selbst. Biographen und Literaturwissenschaftler legen sie im Rückblick fest. Darum teilen verschiedene Forscher dasselbe Werk unterschiedlich ein.",
+"Zum Einordnen helfen **Leitfragen**: Welche Gattung? Welche Themen? Welche Erzählweise? Welche Strömung? Wie reagierten die Zeitgenossen? Auch Biografie und Entstehungsgeschichte gehören dazu."
+],
+"intro":{"hook":"Stell dir vor, du siehst nur ein einziges Foto aus einem ganzen Fotoalbum. Erst das Album zeigt, ob es ein Kinderfoto oder ein Spätbild ist.","why":"An der Matura sollst du nicht nur ein Werk deuten. Du sollst zeigen, wo es im Schaffen des Autors steht. Das macht deine Interpretation tiefer.","goals":["Du kannst die Begriffe Schaffensphase, Frühwerk und Spätwerk erklären.","Du kannst mit Leitfragen ein Werk in grössere Zusammenhänge einordnen.","Du kannst begründen, warum Phaseneinteilungen Deutungen sind und keine festen Tatsachen."]},
+"keyPoints":[
+"Eine Schaffensphase ist ein mehr oder weniger klar abgegrenzter Abschnitt im Lebenswerk eines Menschen.",
+"Phasen lassen sich zeitlich, räumlich oder thematisch gliedern.",
+"Übliche Einteilung: Frühwerk, mittleres Werk, Spätwerk; das Erstlingswerk ist meist eindeutig, die übrigen Grenzen sind unscharf.",
+"Phaseneinteilungen machen meist Biographen und Wissenschaftler im Rückblick; sie sind Deutungen und fallen verschieden aus.",
+"Eine Phase bedeutet nicht automatisch Fortschritt: Spätes ist nicht zwingend besser als Frühes.",
+"Leitfragen zum Einordnen: Gattung, Themen, Autorintention, Erzählweise, Strömung, Reaktion der Zeitgenossen, Biografie und Entstehung."
+],
+"examples":[
+{"concept":"Thematische Phase","example":"„Die blaue Periode“ fasst Werke nach einem gemeinsamen Merkmal zusammen, nicht nur nach Jahreszahlen."},
+{"concept":"Räumliche Phase","example":"„Die Pariser Arbeiten“ bündelt alles, was an einem bestimmten Ort entstanden ist."},
+{"concept":"Spätwerk als „schwierig“","example":"Beethovens späte Quartette, besonders die Große Fuge op. 133, galten als schwer zugänglich. Tschaikowsky sah darin nur „einen Schimmer“, der Rest sei Chaos."},
+{"concept":"Früh- und Spätwerk ausserhalb des Autors","example":"Man sagt auch „ein Frühwerk des Kriminalromans“ oder „ein Spätwerk des Klassizismus“. Dann ordnet man in eine Gattung oder einen Stil ein."}
+],
+"story":{"title":"Das Rätsel im Nachlass","setting":"Du hilfst in einem Literaturarchiv. Auf dem Tisch liegt das Werk einer erfundenen Autorin, Lea Brunner. Du sollst einzelne Texte in ihr Gesamtwerk einordnen.","ending":"Am Abend hängt an der Wand eine Karte von Brunners Schaffen. Du weisst jetzt: Jede Einordnung ist eine begründete Deutung, keine Etikette für immer.",
+"scenes":[
+{"heading":"Der erste Band","narration":["Ganz unten im Karton liegt ein dünner Gedichtband. Er trägt das früheste Datum aller Texte. Kein älterer Text von Brunner ist bekannt.","Die Archivarin fragt dich, wie man diesen Band nennt."],"challenge":{"prompt":"Wie bezeichnest du dieses Buch am treffendsten?","options":["Als ihr Spätwerk","Als ihr Erstlingswerk","Als ihre blaue Periode"],"answer":1,"explain":"Das allererste Werk ist das Erstlingswerk. Es lässt sich meist eindeutig bestimmen."}},
+{"heading":"Drei Ordner","narration":["Ein Kollege hat die Texte schon sortiert. Ordner A: „Texte zwischen 1990 und 2000“. Ordner B: „Die Berliner Texte“. Ordner C: „Die Meer-Texte“.","Du sollst die Ordner nach ihrer Gliederungsart beschriften."],"challenge":{"prompt":"Welche Zuordnung stimmt?","options":["A räumlich, B thematisch, C zeitlich","A thematisch, B zeitlich, C räumlich","A zeitlich, B räumlich, C thematisch"],"answer":2,"explain":"Jahreszahlen gliedern zeitlich, ein Ort räumlich, ein gemeinsames Motiv thematisch."}},
+{"heading":"Der Streit der Forscher","narration":["Zwei Biographinnen streiten. Die eine sieht bei Brunner zwei Phasen, die andere vier.","Beide berufen sich auf dieselben Texte."],"challenge":{"prompt":"Was erklärt diesen Streit am besten?","options":["Phaseneinteilungen sind nachträgliche Deutungen und fallen darum verschieden aus.","Eine der beiden hat sicher die Jahreszahlen verwechselt.","Brunner hat ihre Phasen selbst festgelegt, und eine Forscherin ignoriert das."],"answer":0,"explain":"Phasen sind analytische Konstrukte aus dem Rückblick. Verschiedene Forscher gliedern ein Œuvre unterschiedlich."}},
+{"heading":"Der letzte Roman","narration":["Brunners letzter Roman ist verschachtelt und rätselhaft. Viele Leser fanden ihn sperrig.","Ein Praktikant meint: „Spät heisst reif, also muss er leicht zu lesen sein.“"],"challenge":{"prompt":"Wie antwortest du ihm?","options":["Recht hat er: Spätwerke sind immer gefälliger.","Nicht zwingend: Reife im Spätwerk führte oft zu schwer zugänglichen Werken, etwa bei Beethovens Großer Fuge.","Ein sperriges Buch kann gar nicht zum Spätwerk gehören."],"answer":1,"explain":"Spätwerke gelten oft als „gereift“. Das heisst aber nicht gefällig; Beispiele aus der Musik zeigen das Gegenteil."}},
+{"heading":"Die Werkcharakteristik","narration":["Zum Schluss schreibst du eine kurze Werkcharakteristik zum letzten Roman.","Du hast schon Titel, Gattung und Handlung notiert."],"challenge":{"prompt":"Was fehlt noch, um den Roman ins Gesamtwerk einzuordnen?","options":["Nur noch eine ausführliche Nacherzählung","Nur der Preis der Erstausgabe","Biografie und Entstehung, Themen im Vergleich zu früheren Texten, Strömung und Reaktion der Zeitgenossen"],"answer":2,"explain":"Eine Werkcharakteristik ist mehr als eine Inhaltsangabe. Sie stellt den Text in historische und thematische Zusammenhänge."}}
+]},
+"terms":[
+{"term":"Schaffensphase","definition":"Mehr oder weniger klar abgegrenzter Abschnitt im Lebenswerk eines Menschen; auch Schaffensperiode genannt."},
+{"term":"Œuvre","definition":"Das Gesamtwerk eines Autors oder Künstlers."},
+{"term":"Erstlingswerk","definition":"Das erste Werk eines Autors; meist eindeutig bestimmbar."},
+{"term":"Frühwerk","definition":"Werke aus der frühen Phase eines Schaffens; die Grenze zum späteren Werk ist unscharf."},
+{"term":"Spätwerk","definition":"Werke aus der letzten Phase; oft als „gereift“ oder „abgeklärt“ beschrieben."},
+{"term":"Periodisierung","definition":"Einteilung eines Werks in Phasen; seit dem 19. Jahrhundert in Kunst-, Literatur- und Musikwissenschaft üblich."},
+{"term":"Werkcharakteristik","definition":"Zusammenfassende Darstellung eines umfangreichen Werks mit Einordnung in historische und thematische Zusammenhänge und kritischer Würdigung."}
+],
+"facts":[
+{"statement":"Schaffensphasen kann man zeitlich, räumlich oder thematisch abgrenzen.","isTrue":true,"explain":"Beispiele: Werke zwischen 1918 und 1933, die Pariser Arbeiten, die blaue Periode."},
+{"statement":"Das Erstlingswerk eines Autors lässt sich meist eindeutig bestimmen.","isTrue":true,"explain":"Unscharf sind dagegen die Grenzen zwischen Früh- und Spätwerk."},
+{"statement":"Phaseneinteilungen stammen meist von Biographen oder Wissenschaftlern im Rückblick.","isTrue":true,"explain":"Sie beruhen auf nachträglicher Deutung."},
+{"statement":"Eine Werkcharakteristik ist mehr als eine Inhaltsangabe.","isTrue":true,"explain":"Sie ordnet das Werk in Zusammenhänge ein und enthält eine kritische Würdigung."},
+{"statement":"Die Grenze zwischen Frühwerk und Spätwerk ist für jeden Autor genau festgelegt.","isTrue":false,"explain":"Sie ist nicht genau definiert und ergibt sich aus dem jeweiligen Kontext."},
+{"statement":"Phaseneinteilungen setzen immer einen Fortschritt voraus: Späteres ist besser.","isTrue":false,"explain":"Die Einteilung ordnet nur; sie meint nicht zwingend eine Entwicklung zum Besseren."},
+{"statement":"Spätwerke sind laut Quelle meist besonders leicht zugänglich.","isTrue":false,"explain":"In der Musik führte die Reife oft zu schwer zugänglichen Werken, etwa Beethovens Großer Fuge."},
+{"statement":"Der Begriff der Schaffensphase geht nachweislich auf einen einzigen Literaturwissenschaftler zurück.","isTrue":false,"explain":"Er entwickelte sich parallel in mehreren Fächern und Sprachen; ein einzelner Urheber ist nicht nachweisbar."}
+],
+"quiz":[
+{"question":"Was ist eine Schaffensphase?","options":["Die Zeit, in der ein Buch gedruckt wird","Ein abgegrenzter Abschnitt im Lebenswerk eines Menschen","Die Phase der Handlung in einem Roman","Die Lesezeit eines Werks"],"answer":1,"explain":"Eine Schaffensphase ist ein Abschnitt im Lebenswerk."},
+{"question":"Welche Gliederung ist thematisch?","options":["„Die Werke zwischen 1918 und 1933“","„Die Pariser Arbeiten“","„Die blaue Periode“","„Das Erstlingswerk“"],"answer":2,"explain":"Die blaue Periode fasst nach einem Merkmal zusammen; Jahreszahlen sind zeitlich, Paris ist räumlich."},
+{"question":"Wer legt Schaffensphasen meistens fest?","options":["Biographen und Wissenschaftler im Rückblick","Der Verlag beim Druck","Der Autor im Vorwort jedes Buches","Das Publikum durch Abstimmung"],"answer":0,"explain":"Die Einteilungen stammen meist nicht vom Künstler, sondern aus nachträglicher Deutung."},
+{"question":"Welche Wörter verwendet man oft für ein Spätwerk?","options":["„jugendlich“ und „wild“","„unfertig“ und „tastend“","„modisch“ und „leicht“","„gereift“ und „abgeklärt“"],"answer":3,"explain":"Beim Spätwerk ist oft von Reife und Abgeklärtheit die Rede."},
+{"question":"Was gehört laut Leitfaden zur Einordnung eines Werks?","options":["Nur die Nacherzählung der Handlung","Die Frage, ob es einer literarischen oder geistigen Strömung zuzuordnen ist","Nur die Seitenzahl","Nur das Lieblingszitat des Lesers"],"answer":1,"explain":"Strömung, Themen, Erzählweise und Reaktion der Zeitgenossen helfen beim Einordnen."},
+{"question":"Was bedeutet „ein Frühwerk des Kriminalromans“?","options":["Das erste Buch eines bestimmten Krimiautors","Ein Krimi über einen jungen Täter","Ein Werk aus der frühen Zeit der Gattung Kriminalroman","Ein Krimi, der am Morgen spielt"],"answer":2,"explain":"Früh- und Spätwerk ordnen auch innerhalb eines Genres oder Stils ein."}
+],
+"cloze":[
+{"sentence":"Ein anderes Wort für Schaffensphase ist ___.","answer":"Schaffensperiode","hint":"Periode statt Phase"},
+{"sentence":"Das allererste Werk eines Autors heisst ___.","answer":"Erstlingswerk","hint":"Der Erste …"},
+{"sentence":"Phasen kann man zeitlich, räumlich oder ___ gliedern.","answer":"thematisch","hint":"nach Themen"},
+{"sentence":"Eine Werkcharakteristik ist mehr als eine ___.","answer":"Inhaltsangabe","hint":"Zusammenfassung der Handlung"},
+{"sentence":"Phaseneinteilungen beruhen auf nachträglicher ___.","answer":"Deutung","hint":"Interpretation"}
+],
+"sequences":[
+{"prompt":"Ordne die Phasen eines Lebenswerks in zeitlicher Reihenfolge.","items":["Erstlingswerk","Frühwerk","mittleres Werk","Spätwerk"]}
+],
+"exam":[
+{"question":"Eine Forscherin teilt das Werk einer Autorin in drei Phasen, ein Kollege in fünf. Welche Aussage ist am besten begründet?","options":["Nur eine Einteilung kann richtig sein; die andere ist ein Fehler.","Beide können vertretbar sein, weil Phasen nachträgliche, deutende Konstrukte sind.","Die Einteilung mit mehr Phasen ist automatisch genauer.","Man sollte auf Phasen verzichten, weil sie nichts erklären."],"answer":1,"explain":"Phasen sind subjektiv-hermeneutisch geprägt. Sie strukturieren komplexe Werke, fallen aber je nach Deutung verschieden aus."},
+{"question":"Ein Schüler schreibt: „Weil es ein Spätwerk ist, ist es das beste Werk des Autors.“ Was ist der Denkfehler?","options":["Spätwerke werden nie gelobt.","Ein Spätwerk ist immer das Erstlingswerk.","Phasen sind nur räumlich, nicht zeitlich.","Die Einteilung in Phasen impliziert nicht zwingend Fortschritt."],"answer":3,"explain":"Die Periodisierung ordnet heuristisch; sie behauptet keine Entwicklung zum Besseren."},
+{"question":"Du sollst ein Drama ins Gesamtwerk einordnen. Welches Vorgehen passt am besten?","options":["Themen und Erzählweise mit früheren Werken vergleichen, Biografie und Entstehung prüfen, Strömung und Rezeption klären","Die Handlung möglichst ausführlich nacherzählen","Nur das Erscheinungsjahr nennen","Nur die eigene Meinung zum Drama äussern"],"answer":0,"explain":"Einordnen heisst: den Text in historische und thematische Zusammenhänge stellen, nicht nur Inhalt wiedergeben."},
+{"question":"Warum ist das Erstlingswerk für die Einordnung besonders nützlich?","options":["Weil es immer das bekannteste Werk ist","Weil es ein klarer Fixpunkt ist, während andere Phasengrenzen unscharf sind","Weil es stets das Spätwerk ankündigt","Weil der Autor es nie überarbeitet"],"answer":1,"explain":"Das Erstlingswerk ist meist eindeutig bestimmbar; die Grenze zwischen Früh- und Spätwerk ergibt sich erst aus dem Kontext."},
+{"question":"Ein spätes Werk eines Autors gilt als sperrig und schwer verständlich. Was lässt sich daraus ableiten?","options":["Es kann kein Spätwerk sein.","Es muss ein misslungener Text sein.","Das passt zu einem bekannten Muster: Späte Reife führte oft zu schwer zugänglichen Werken.","Es gehört sicher zum Frühwerk."],"answer":2,"explain":"Beispiele wie Beethovens Große Fuge zeigen, dass Spätwerke oft schwer zugänglich wirken."},
+{"question":"„Die Berliner Texte“ und „die Texte zwischen 1990 und 2000“ können sich überschneiden. Was folgt daraus?","options":["Eine der beiden Einteilungen ist falsch.","Räumliche Einteilungen sind verboten.","Ein Werk darf nur in einer einzigen Kategorie stehen.","Ein Werk kann je nach Gliederungsart (räumlich, zeitlich) verschiedenen Gruppen angehören."],"answer":3,"explain":"Zeitliche, räumliche und thematische Gliederungen sind verschiedene Blickwinkel auf dasselbe Œuvre."}
+]
+}]}]}

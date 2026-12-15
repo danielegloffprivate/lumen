@@ -1,0 +1,81 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Fragen an literarische Werke beantworten","emoji":"📚","summary":"Wie du Fragen zu Thema, Epoche, Psychologie, Stil und Geschichte eines Werks gezielt und mit Belegen beantwortest.","sources":[{"kind":"url","name":"Interpretation literarischer Texte – Studyflix","url":"https://studyflix.de/deutsch/interpretation-literarischer-texte-5687"},{"kind":"url","name":"Literaturtheorie – Wikipedia","url":"https://de.wikipedia.org/wiki/Literaturtheorie"}]},
+"groups":[{"title":"Textanalyse: Werke unter verschiedenen Aspekten befragen","blocks":[{
+"title":"Ein Werk aus vielen Blickwinkeln befragen","emoji":"🔍","lernziele":["deutsch-35"],
+"sources":[{"source":1,"location":"Wie schreibe ich die Interpretation eines literarischen Textes?"},{"source":2,"location":"Typologie"}],
+"overview":[
+"Eine Interpretation sucht die **Kernaussage** eines Textes. Sie geht weiter als eine Inhaltsangabe. Sie fragt nach Inhalt, Sprache, Wirkung und der möglichen Absicht des Autors.",
+"Die **Analyse** ist die Vorarbeit. Sie beschreibt Inhalt und Sprache, deutet aber noch nicht. Erst die Interpretation erklärt, was das Beschriebene bedeutet.",
+"Fragen an ein Werk kommen aus verschiedenen Richtungen. Die Literaturtheorie ordnet sie grob in vier Gruppen: **Text**, **Autor**, **Leser** und **Kontext**.",
+"Fragen zur Psyche des Autors oder seiner Biografie gehören zu den autororientierten Ansätzen. Fragen nach Geschichte und Gesellschaft gehören zu den **kontextorientierten** Ansätzen. Sie sehen Texte als Ausdruck historischer und sozialer Zusammenhänge.",
+"Jede Antwort braucht einen **Beleg** am Text. Zitate stehen wörtlich in Anführungszeichen, mit Zeilenangabe und möglichst kurz."
+],
+"intro":{"hook":"Ein Text ist wie ein Haus mit vielen Fenstern. Durch jedes Fenster siehst du einen anderen Raum: Thema, Epoche, Psyche, Stil, Geschichte.","why":"In der Matura bekommst du nicht nur \"Interpretiere!\", sondern gezielte Fragen zu einem Aspekt. Wer weiss, welches Fenster gemeint ist, antwortet präzise statt nur nachzuerzählen.","goals":["Du kannst erkennen, welcher Blickwinkel in einer Frage gemeint ist.","Du kannst eine Deutungshypothese formulieren und am Text belegen.","Du kannst Stilmittel nach dem Muster Mittel → Wirkung → Bedeutung deuten."]},
+"keyPoints":[
+"Analyse beschreibt Inhalt und Sprache, Interpretation deutet sie.",
+"Die Deutungshypothese fasst den Hauptgedanken des Textes und die vermutete Absicht des Autors zusammen.",
+"Stilmittel nie nur aufzählen: immer Mittel → Wirkung → Bedeutung.",
+"Autororientierte Fragen zielen auf Biografie und Psychologie des Autors.",
+"Kontextorientierte Fragen sehen den Text als Ausdruck seiner historischen und sozialen Zeit.",
+"Jede Behauptung wird mit einem kurzen, wörtlichen Zitat samt Zeilenangabe belegt."
+],
+"examples":[
+{"concept":"Thematischer Aspekt","example":"Die Frage \"Worum geht es im Kern?\" beantwortest du mit deiner Deutungshypothese, gestützt durch Textstellen."},
+{"concept":"Biografischer / psychologischer Aspekt","example":"Zu Kafkas \"Die Verwandlung\" kann man in der Einleitung auf Kafkas Konflikt mit seinem Vater als Hintergrund verweisen."},
+{"concept":"Stilistischer Aspekt","example":"Du findest ein sprachliches Bild (Mittel), beschreibst, was es beim Leser auslöst (Wirkung), und erklärst, was es für die Aussage des Textes heisst (Bedeutung)."},
+{"concept":"Gattungsmerkmale","example":"Bei Epik fragst du nach Erzähler und Erzählform, bei Lyrik nach lyrischem Ich und Versmass, bei Dramatik nach Figurenkonstellation, Dialog und Monolog."}
+],
+"story":{"title":"Die Prüfungsfragen","setting":"Du sitzt in der Deutsch-Matura. Vor dir liegt ein Werk und ein Blatt mit fünf Fragen.","ending":"Du hast jede Frage dem richtigen Blickwinkel zugeordnet und jede Antwort belegt. So sieht eine starke Textanalyse aus.",
+"scenes":[
+{"heading":"Analyse oder Deutung?","narration":["Frage 1 lautet: \"Beschreiben Sie die sprachliche Gestaltung der ersten Strophe.\"","Du notierst Bilder, Klang und Versmass."],"challenge":{"prompt":"Was verlangt diese Frage vor allem?","options":["Eine Beschreibung von Inhalt und Sprache","Eine persönliche Wertung des Gedichts","Eine Nacherzählung der Handlung"],"answer":0,"explain":"\"Beschreiben\" zielt auf die Analyse. Sie untersucht Inhalt und Sprache, ohne schon zu deuten."}},
+{"heading":"Die Kernaussage","narration":["Frage 2: \"Welche Haltung des Autors wird im Text deutlich?\"","Du hast nach dem genauen Lesen einen Hauptgedanken im Kopf."],"challenge":{"prompt":"Wie startest du deine Antwort am besten?","options":["Mit einer Liste aller Stilmittel","Mit einer Deutungshypothese, die du dann belegst","Mit dem Lebenslauf des Autors"],"answer":1,"explain":"Die Deutungshypothese fasst Hauptgedanken und vermutete Absicht zusammen. Danach folgen die Belege."}},
+{"heading":"Ein auffälliges Bild","narration":["Im Text steht ein starkes sprachliches Bild.","Frage 3: \"Untersuchen Sie die Funktion der Bildsprache.\""],"challenge":{"prompt":"Welche Antwort ist vollständig?","options":["Ich nenne den Namen des Stilmittels.","Ich nenne das Stilmittel und zitiere die Stelle.","Ich nenne das Mittel, beschreibe seine Wirkung und erkläre seine Bedeutung für die Aussage."],"answer":2,"explain":"Stilmittel zählen erst, wenn du Mittel, Wirkung und Bedeutung verbindest."}},
+{"heading":"Der Blick hinter den Text","narration":["Frage 4 fragt nach dem Verhältnis der Hauptfigur zu ihrem Vater.","Du weisst: Der Autor hatte selbst einen Konflikt mit seinem Vater."],"challenge":{"prompt":"Zu welcher Gruppe von Ansätzen gehört dieser Blick?","options":["Leserorientiert","Autororientiert (biografisch-psychologisch)","Rein textorientiert"],"answer":1,"explain":"Biografische und psychologische Ansätze stellen die Autorperson ins Zentrum. Sie gehören zu den autororientierten Theorien."}},
+{"heading":"Die Zeit des Werks","narration":["Frage 5: \"Inwiefern spiegelt der Text die gesellschaftlichen Verhältnisse seiner Entstehungszeit?\"","Du denkst an die Epoche und an die soziale Lage damals."],"challenge":{"prompt":"Welcher Ansatz passt hier?","options":["Kontextorientiert","Autororientiert","Gattungstheoretisch"],"answer":0,"explain":"Kontextorientierte Ansätze sehen Texte als Ausdruck historischer und sozialer Zusammenhänge."}}
+]},
+"terms":[
+{"term":"Interpretation","definition":"Herausarbeiten von Kernaussage und Bedeutung eines Textes, über die Inhaltsangabe hinaus."},
+{"term":"Textanalyse","definition":"Untersuchung von Inhalt, Sprache und Struktur ohne Deutung; Grundlage der Interpretation."},
+{"term":"Deutungshypothese","definition":"Kurz gefasster Hauptgedanke eines Textes samt vermuteter Absicht des Autors; wird am Text überprüft und belegt."},
+{"term":"Textorientierte Theorien","definition":"Ansätze, die den Text als eigenständiges Gebilde betrachten, z. B. Hermeneutik oder Close Reading."},
+{"term":"Autororientierte Theorien","definition":"Ansätze, die Autorperson und Absichten ins Zentrum stellen, z. B. biografisch, psychologisch, psychoanalytisch."},
+{"term":"Kontextorientierte Theorien","definition":"Ansätze, die Texte als Ausdruck historischer und sozialer Zusammenhänge lesen, z. B. New Historicism oder Gender-Analyse."},
+{"term":"Rezeptionsästhetik","definition":"Leserorientierter Ansatz, der nach der Wirkung von Literatur fragt."}
+],
+"facts":[
+{"statement":"Eine Textanalyse deutet den Text noch nicht, sondern beschreibt Inhalt und Sprache.","isTrue":true,"explain":"Die Analyse ist die Grundlage; gedeutet wird erst in der Interpretation."},
+{"statement":"Eine Interpretation ist im Kern eine ausführliche Inhaltsangabe.","isTrue":false,"explain":"Sie geht über die Inhaltsangabe hinaus und sucht Kernaussage und Bedeutung."},
+{"statement":"Stilmittel sollen nach dem Muster Mittel → Wirkung → Bedeutung gedeutet werden.","isTrue":true,"explain":"Eine blosse Aufzählung reicht nicht."},
+{"statement":"Psychoanalytische Ansätze gehören zu den leserorientierten Theorien.","isTrue":false,"explain":"Sie zählen zu den autororientierten Theorien."},
+{"statement":"Kontextorientierte Theorien lesen Texte als Ausdruck historischer und sozialer Zusammenhänge.","isTrue":true,"explain":"Beispiele sind marxistische Literaturtheorie oder New Historicism."},
+{"statement":"Zitate sollen möglichst lang sein, damit der Zusammenhang klar wird.","isTrue":false,"explain":"Zitate stehen wörtlich mit Zeilenangabe und sind möglichst kurz."},
+{"statement":"Eine Interpretation wird im Präteritum geschrieben.","isTrue":false,"explain":"Sie wird im Präsens verfasst, sachlich und objektiv."},
+{"statement":"Der Russische Formalismus gilt als erste Schule der modernen Literaturtheorie und entstand ab 1915.","isTrue":true,"explain":"Er fragte nach der Literarizität von Texten."}
+],
+"quiz":[
+{"question":"Was enthält die Einleitung einer Interpretation?","options":["Eine ausführliche Nacherzählung","Titel, Autor, Erscheinungsjahr, Textsorte, kurze Inhaltsangabe und Hinführung zur Deutungshypothese","Nur die eigene Meinung zum Text","Eine Liste aller Stilmittel"],"answer":1,"explain":"Die Einleitung nennt die Eckdaten, fasst kurz zusammen und führt zur Deutungshypothese."},
+{"question":"Welches Merkmal untersuchst du typischerweise bei Lyrik?","options":["Figurenkonstellation","Erzählform","Versmass und lyrisches Ich","Monolog"],"answer":2,"explain":"Bei Lyrik stehen lyrisches Ich, Versmass, Strophen, Klang und Bilder im Fokus."},
+{"question":"Eine Frage zielt auf das Verhältnis von Werk und Biografie des Autors. Welcher Ansatz ist gemeint?","options":["Kontextorientiert","Leserorientiert","Textorientiert","Autororientiert"],"answer":3,"explain":"Biografische und psychologische Ansätze sind autororientiert."},
+{"question":"Was ist eine Deutungshypothese?","options":["Der Hauptgedanke des Textes mit der vermuteten Absicht des Autors","Eine Zusammenfassung der Handlung","Ein Zitat aus dem Text","Die Bewertung am Schluss"],"answer":0,"explain":"Sie bündelt die Kernaussage und wird anschliessend belegt."},
+{"question":"Welcher Ansatz fragt nach der Wirkung von Literatur auf Lesende?","options":["New Historicism","Rezeptionsästhetik","Biografischer Ansatz","Formalismus"],"answer":1,"explain":"Die Rezeptionsästhetik gehört zu den leserorientierten Theorien."},
+{"question":"Was gehört in den Schluss einer Interpretation?","options":["Neue Textbelege","Die Inhaltsangabe","Ein Fazit mit den Kernpunkten, eventuell eine eigene Wertung","Die Biografie des Autors"],"answer":2,"explain":"Der Schluss fasst zusammen; eine Wertung ist möglich, in Prüfungen genügt oft die Zusammenfassung."}
+],
+"cloze":[
+{"sentence":"Die ___ beschreibt Inhalt und Sprache, deutet sie aber noch nicht.","answer":"Analyse","hint":"Vorarbeit zur Interpretation"},
+{"sentence":"Stilmittel deutest du nach dem Muster Mittel → Wirkung → ___.","answer":"Bedeutung","hint":"Was heisst es für die Aussage?"},
+{"sentence":"Kontextorientierte Theorien sehen Texte als Ausdruck ___ und sozialer Zusammenhänge.","answer":"historischer","hint":"Bezug zur Zeit"},
+{"sentence":"Eine Interpretation schreibst du im ___.","answer":"Präsens","hint":"Zeitform"},
+{"sentence":"Biografische und psychologische Ansätze gehören zu den ___ Theorien.","answer":"autororientierten","hint":"Wer steht im Zentrum?"}
+],
+"sequences":[
+{"prompt":"Bringe die Arbeitsschritte einer Interpretation in die richtige Reihenfolge.","items":["Text lesen und verstehen, Deutungshypothese bilden","Erkenntnisse auswerten und gliedern, Belegstellen notieren","Interpretation schreiben: Einleitung, Hauptteil, Schluss","Text auf Rechtschreibung, Grammatik und Sinn prüfen"]}
+],
+"exam":[
+{"question":"Aufgabe: \"Zeigen Sie, wie die Sprache die Isolation der Hauptfigur verdeutlicht.\" Welche Antwort erfüllt die Aufgabe am besten?","options":["Eine Liste der Stilmittel im Text","Eine Zusammenfassung der Handlung","Ausgewählte sprachliche Mittel zitieren, ihre Wirkung beschreiben und mit dem Thema Isolation verknüpfen","Ein Bericht über das Leben des Autors"],"answer":2,"explain":"Die Frage verlangt die Verbindung von Mittel, Wirkung und Bedeutung, belegt am Text."},
+{"question":"Ein Schüler schreibt: \"Der Autor hatte Streit mit seinem Vater, also handelt der Text davon.\" Was ist das Problem?","options":["Biografische Bezüge sind in Interpretationen verboten.","Die Biografie ersetzt den Textbeleg; die Behauptung muss am Text selbst gezeigt werden.","Er hätte die Epoche nennen müssen statt des Vaters.","Er hätte im Präteritum schreiben müssen."],"answer":1,"explain":"Biografischer Hintergrund ist zulässig, aber jede Deutung muss am Text belegt werden."},
+{"question":"Welche Frage ist kontextorientiert?","options":["Welche Wirkung hat der Kreuzreim?","Wie ist die Figurenkonstellation aufgebaut?","Welche Absicht verfolgte der Autor persönlich?","Wie spiegeln sich die sozialen Verhältnisse der Entstehungszeit im Werk?"],"answer":3,"explain":"Kontextorientierte Ansätze fragen nach historischen und sozialen Zusammenhängen."},
+{"question":"Du interpretierst ein Drama. Welche Untersuchungsaspekte sind am typischsten?","options":["Figuren, Figurenkonstellation, Dialog und Monolog","Versmass und Strophenform","Erzähler und Erzählform","Nur die Biografie des Autors"],"answer":0,"explain":"Für Dramatik nennt die Quelle Figuren, Konstellationen, Dialog und Monolog."},
+{"question":"Wie zitierst du korrekt in einer Interpretation?","options":["Sinngemäss und ohne Zeilenangabe","Ganze Absätze, damit nichts fehlt","Wörtlich in Anführungszeichen, möglichst kurz, mit Zeilenangabe","Nur im Schluss, als Zusammenfassung"],"answer":2,"explain":"Kurze, wörtliche Zitate mit Zeilenangabe stützen die Behauptungen."},
+{"question":"Eine Interpretation fragt: \"Ist der Text als eigenständiges Gebilde stimmig gebaut?\" Welcher Ansatz steckt dahinter?","options":["Kontextorientiert","Textorientiert","Leserorientiert","Autororientiert"],"answer":1,"explain":"Textorientierte Theorien betrachten den Text als eigenständiges Gebilde, unabhängig von sozialen Bedingungen."}
+]
+}]}]}

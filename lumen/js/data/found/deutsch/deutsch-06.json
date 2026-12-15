@@ -1,0 +1,90 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Sprache reflektieren und logisch denken","emoji":"📚","summary":"Über Sprache sprechen (Metasprache) und Fehlschlüsse in Argumenten erkennen.","sources":[
+{"kind":"url","name":"Metasprache – Wikipedia","url":"https://de.wikipedia.org/wiki/Metasprache"},
+{"kind":"url","name":"Fehlschluss – Wikipedia","url":"https://de.wikipedia.org/wiki/Fehlschluss"}]},
+"groups":[{"title":"Sprachreflexion und Logik","blocks":[{
+"title":"Über Sprache nachdenken und Fehlschlüsse entlarven","emoji":"🧠","lernziele":["deutsch-06"],
+"sources":[{"source":1,"location":"Begriff, Beispiele, Umgangssprache, Schreibweisen"},{"source":2,"location":"Einleitung, Begründung und Korrelation, Syllogistische Fehlschlüsse, Liste individueller Fehlschlüsse"}],
+"overview":[
+"Sprache kann über die Welt reden. Sie kann aber auch über sich selbst reden. Die Sprache, die über eine andere Sprache spricht, heisst **Metasprache**. Die Sprache, über die gesprochen wird, heisst **Objektsprache**.",
+"Ein Beispiel: «Gießen ist eine Stadt» redet über einen Ort. Das ist Objektsprache. «‹Gießen› hat sechs Buchstaben» redet über das Wort. Das ist Metasprache. Man unterscheidet also den **Gebrauch** eines Wortes von seiner **Anführung**. Anführungszeichen oder eine andere Schrift markieren die Anführung.",
+"Die Alltagssprache mischt beide Ebenen. Wörter wie «Wort» oder «Aussage» zeigen, dass man auf die Metaebene wechselt. Tarski nannte eine solche Sprache **semantisch geschlossen**. Genau darum lässt sich in ihr das Lügner-Paradox bilden.",
+"Logisch denken heisst auch: Schlüsse prüfen. Ein **Fehlschluss** liegt vor, wenn die Folgerung nicht aus den Voraussetzungen folgt. Die Schlussfolgerung kann trotzdem zufällig wahr sein. Absichtliche Fehlschlüsse heissen **Sophismus**, unabsichtliche **Paralogismus**.",
+"Typische Fallen: Zeitliche Abfolge wird als Ursache gedeutet (post hoc ergo propter hoc). Ein Wort mit zwei Bedeutungen schmuggelt einen vierten Begriff in den Schluss (**Quaternio Terminorum**). Oder das, was bewiesen werden soll, dient schon als Beweis (**Zirkelschluss**)."
+],
+"intro":{"hook":"«Schlüssel haben einen Bart. Was einen Bart hat, kann man rasieren. Also kann man Schlüssel rasieren.» Klingt logisch – ist aber Unsinn. Warum?",
+"why":"Wer die eigene Sprache durchschaut, lässt sich von Wortspielen und Scheinargumenten nicht täuschen. Das brauchst du für Erörterungen, Textanalysen und Diskussionen.",
+"goals":["Du kannst Objektsprache und Metasprache unterscheiden.","Du kannst typische Fehlschlüsse benennen und erklären.","Du kannst begründen, warum ein Schluss nicht gültig ist."]},
+"keyPoints":[
+"Metasprache ist Sprache über Sprache; die beschriebene Sprache ist die Objektsprache.",
+"Gebrauch eines Wortes (über die Sache reden) ist nicht dasselbe wie Anführung (über das Wort reden).",
+"Die Alltagssprache mischt Objekt- und Metasprache; deshalb ist das Lügner-Paradox in ihr formulierbar.",
+"Ein Fehlschluss heisst: Die Folgerung folgt nicht aus den Voraussetzungen – sie kann aber trotzdem wahr sein.",
+"Gemeinsames oder zeitlich aufeinanderfolgendes Auftreten beweist keine Ursache.",
+"Mehrdeutige Wörter (Homonymie) können einen Schluss heimlich ungültig machen."
+],
+"examples":[
+{"concept":"Objektsprache vs. Metasprache","example":"«Wien ist eine Stadt» spricht über Wien. «Der Satz ‹Wien ist eine Stadt› ist wahr» spricht über den Satz – also Metasprache."},
+{"concept":"Quaternio Terminorum","example":"«Bart» meint einmal Haare im Gesicht, einmal den Teil des Schlüssels. Darum folgt «Schlüssel kann man rasieren» nicht. Es sind vier statt drei Begriffe im Spiel."},
+{"concept":"Post hoc / cum hoc ergo propter hoc","example":"Im Frühling kommen die Störche zurück, und im Frühling steigen die Geburtenzahlen. Daraus folgt nicht, dass Störche Babys bringen."},
+{"concept":"Bejahung des Nachsatzes","example":"«Wenn die Lampe Strom hat, leuchtet sie. Sie leuchtet. Also hat sie Strom.» Die Form dieses Schlusses ist ungültig: Aus dem Nachsatz darf man nicht auf den Vordersatz zurückschliessen."}
+],
+"story":{"title":"Die Debattier-Woche","setting":"Deine Klasse bereitet sich auf einen Debattier-Wettbewerb vor. Jeden Tag prüft ihr Argumente auf Herz und Nieren.","ending":"Am Ende der Woche erkennst du Scheinargumente sofort. Deine Gegner beissen sich an dir die Zähne aus.",
+"scenes":[
+{"heading":"Montag: Wort oder Stadt?","narration":["Die Lehrerin schreibt an die Tafel: «Bern hat vier Buchstaben.»","Sie fragt: Worüber spricht dieser Satz?"],
+"challenge":{"prompt":"Auf welcher Ebene liegt der Satz?","options":["Objektsprache, weil Bern eine Stadt ist","Metasprache, weil über das Wort «Bern» gesprochen wird","Keine von beiden, weil Namen nicht zur Sprache gehören"],"answer":1,"explain":"Die Stadt hat keine Buchstaben, nur das Wort. Der Satz spricht über ein Wort – das ist Metasprache. Korrekt wäre: «‹Bern› hat vier Buchstaben»."}},
+{"heading":"Dienstag: Der Storch","narration":["Lea behauptet: «Seit ich jeden Morgen Kaffee trinke, schreibe ich bessere Noten. Kaffee macht klug.»","Alle schauen dich an."],
+"challenge":{"prompt":"Was ist das Problem an Leas Schluss?","options":["Sie schliesst aus zeitlicher Abfolge auf eine Ursache","Sie verwendet ein mehrdeutiges Wort","Ihr Schluss ist logisch gültig"],"answer":0,"explain":"Das ist post hoc ergo propter hoc: Was danach kommt, ist nicht automatisch die Folge. Andere Gründe sind möglich."}},
+{"heading":"Mittwoch: Der Bart","narration":["Jonas präsentiert stolz: «Alle Eltern lieben ihre Kinder. Alle Kinder lieben Schokolade. Also lieben alle Eltern Schokolade.»"],
+"challenge":{"prompt":"Wie nennt man diesen Fehler?","options":["Zirkelschluss","Genetischer Fehlschluss","Quaternio Terminorum"],"answer":2,"explain":"«Kinder» meint einmal «ihre eigenen Kinder», einmal «Kinder allgemein». Es sind also vier Begriffe im Spiel – Quaternio Terminorum."}},
+{"heading":"Donnerstag: Im Kreis","narration":["Ein Gegner argumentiert: «Diese Zeitung lügt nie. Das weiss ich, weil sie selbst schreibt, dass sie immer die Wahrheit sagt.»"],
+"challenge":{"prompt":"Was entgegnest du?","options":["Das ist ein Zirkelschluss: Die Behauptung dient als ihr eigener Beweis","Das ist eine Bejahung des Nachsatzes","Das Argument ist gültig, weil die Zeitung es schreibt"],"answer":0,"explain":"Was bewiesen werden soll (die Zeitung ist glaubwürdig), wird schon vorausgesetzt. Das ist ein Zirkelschluss."}},
+{"heading":"Freitag: Das Finale","narration":["Im Finale sagt jemand: «Die Idee ist schlecht, weil sie von einem Werbebüro stammt.»","Die Jury wartet auf deine Antwort."],
+"challenge":{"prompt":"Welcher Fehlschluss liegt vor?","options":["Spielerfehlschluss","Genetischer Fehlschluss","Post hoc ergo propter hoc"],"answer":1,"explain":"Eine These wird wegen ihrer Herkunft abgelehnt. Das ist ein genetischer Fehlschluss. Ob die Idee gut ist, muss man an ihr selbst prüfen."}}
+]},
+"terms":[
+{"term":"Metasprache","definition":"Sprache, mit der man über eine (andere) Sprache spricht."},
+{"term":"Objektsprache","definition":"Die Sprache, über die eine Metasprache spricht."},
+{"term":"Gebrauch und Anführung","definition":"Gebrauch: Ein Wort steht für eine Sache. Anführung: Man spricht über das Wort selbst, oft markiert durch Anführungszeichen."},
+{"term":"Fehlschluss","definition":"Schlussfolgerung, die nicht aus den angenommenen Voraussetzungen folgt."},
+{"term":"Sophismus / Paralogismus","definition":"Sophismus: absichtlich herbeigeführter Fehlschluss (Scheinargument). Paralogismus: unbeabsichtigter Fehlschluss."},
+{"term":"Quaternio Terminorum","definition":"Syllogismus mit vier statt drei Begriffen, oft wegen eines mehrdeutigen Wortes."},
+{"term":"Zirkelschluss","definition":"Das, was bewiesen werden soll, wird schon als Beweis verwendet."}
+],
+"facts":[
+{"statement":"Der Satz «‹Gießen› hat sechs Buchstaben» gehört zur Metasprache.","isTrue":true,"explain":"Er spricht über das Wort, nicht über die Stadt."},
+{"statement":"Die Alltagssprache trennt Objekt- und Metasprache streng.","isTrue":false,"explain":"Die Alltagssprache ist eine Mischung aus beiden Ebenen."},
+{"statement":"Bei einem Fehlschluss ist die Schlussfolgerung immer falsch.","isTrue":false,"explain":"Die Folgerung kann zufällig wahr sein. Sie folgt nur nicht aus den Voraussetzungen."},
+{"statement":"Ein unbeabsichtigter Fehlschluss heisst Paralogismus.","isTrue":true,"explain":"Absichtliche Fehlschlüsse heissen dagegen Sophismus oder Scheinargument."},
+{"statement":"Wenn zwei Dinge gleichzeitig auftreten, ist das eine sicher die Ursache des anderen.","isTrue":false,"explain":"Das ist der Fehlschluss cum hoc ergo propter hoc. Gemeinsames Auftreten liefert höchstens eine Hypothese."},
+{"statement":"Tarski nannte eine Sprache, die Objekt- und Metaebene nicht trennt, semantisch geschlossen.","isTrue":true,"explain":"In einer solchen Sprache lässt sich das Lügner-Paradox formulieren."},
+{"statement":"Der Zirkelschluss lehnt eine These wegen ihrer Herkunft ab.","isTrue":false,"explain":"Das ist der genetische Fehlschluss. Beim Zirkelschluss dient das Zubeweisende als Beweis."},
+{"statement":"Mehrdeutige Wörter können zu einer Quaternio Terminorum führen.","isTrue":true,"explain":"Steckt hinter einem Wort zwei Bedeutungen, enthält der Schluss vier statt drei Begriffe."}
+],
+"quiz":[
+{"question":"Welcher Satz ist metasprachlich?","options":["Der Rhein fliesst durch Basel.","«Rhein» ist ein Substantiv.","Basel liegt am Rhein.","Der Rhein ist lang."],"answer":1,"explain":"Nur dieser Satz spricht über ein Wort statt über die Sache."},
+{"question":"Was markiert in Texten oft, dass ein Wort angeführt und nicht gebraucht wird?","options":["Fettdruck des ganzen Satzes","Ein Ausrufezeichen","Ein Fragezeichen","Anführungszeichen"],"answer":3,"explain":"Anführungszeichen oder eine andere Schrift zeigen, dass über das Wort selbst gesprochen wird."},
+{"question":"Was ist ein Fehlschluss?","options":["Eine Folgerung, die nicht aus den Voraussetzungen folgt","Eine Aussage mit falschem Inhalt","Jedes Argument mit einer Gegenposition","Ein grammatisch falscher Satz"],"answer":0,"explain":"Entscheidend ist die fehlende Verbindung zwischen Voraussetzungen und Folgerung."},
+{"question":"«Nach dem Regentanz regnete es. Also hat der Tanz den Regen gebracht.» Welcher Fehlschluss?","options":["Quaternio Terminorum","Zirkelschluss","Post hoc ergo propter hoc","Genetischer Fehlschluss"],"answer":2,"explain":"Aus der zeitlichen Abfolge wird eine Ursache gemacht."},
+{"question":"Was beschreibt «Ignoratio elenchi»?","options":["Man schliesst vom Nichtwissen auf das Nichtsein","Es wird etwas anderes bewiesen als das eigentliche Thema","Man verwechselt Wahrscheinlichkeit und Häufigkeit","Man wendet eine Regel auf Ausnahmen an"],"answer":1,"explain":"Ignoratio elenchi lenkt vom Thema ab. Ein Spezialfall ist der «Red Herring»."},
+{"question":"Was ist eine Metametasprache?","options":["Eine Fremdsprache","Eine Sprache ohne Grammatik","Eine Programmiersprache","Eine Metasprache über eine andere Metasprache"],"answer":3,"explain":"Metaebenen lassen sich stapeln. Was auf einer Stufe Metasprache ist, kann auf der nächsten Objektsprache sein."}
+],
+"cloze":[
+{"sentence":"Sprache, die über eine andere Sprache spricht, heisst ___.","answer":"Metasprache","hint":"Griechisch «meta» = über, jenseits"},
+{"sentence":"Die Sprache, über die gesprochen wird, heisst ___.","answer":"Objektsprache","hint":"Sie ist der Gegenstand der Betrachtung."},
+{"sentence":"Ein absichtlich herbeigeführter Fehlschluss heisst ___.","answer":"Sophismus","hint":"Auch: Scheinargument"},
+{"sentence":"Wird das Zubeweisende als Beweis benutzt, spricht man von einem ___.","answer":"Zirkelschluss","hint":"Man dreht sich im Kreis."},
+{"sentence":"Wird eine These wegen ihrer Herkunft abgelehnt, ist das ein ___ Fehlschluss.","answer":"genetischer","hint":"Herkunft = Genese"}
+],
+"sequences":[
+{"prompt":"Ordne die Schritte, um ein Argument auf einen Fehlschluss zu prüfen.","items":["Voraussetzungen herausschreiben","Schlussfolgerung benennen","Prüfen, ob die Begriffe überall dasselbe bedeuten","Prüfen, ob die Folgerung wirklich aus den Voraussetzungen folgt"]}
+],
+"exam":[
+{"question":"«Der Satz ‹Zürich liegt am See› ist wahr.» Wie ist dieser Satz einzuordnen?","options":["Objektsprache, da er über Zürich spricht","Metasprache, da er über einen Satz und dessen Wahrheit spricht","Objektsprache, da er wahr ist","Weder noch, da er ein Zitat enthält"],"answer":1,"explain":"Die Aussage über die Wahrheit eines Satzes gehört zur Metasprache. Der eingebettete Satz selbst ist Objektsprache."},
+{"question":"«Alle Vegetarier sind gesund. Einige Menschen sind Vegetarier. Also sind alle Menschen gesund.» Was stimmt?","options":["Der Schluss ist gültig","Es ist ein Zirkelschluss","Die Folgerung geht über die Voraussetzungen hinaus: Nur über einige Menschen wird etwas gesagt","Es ist ein genetischer Fehlschluss"],"answer":2,"explain":"Die Prämisse spricht nur von einigen Menschen. Auf alle Menschen darf man nicht schliessen – ein Fehler der logischen Distribution."},
+{"question":"Warum lässt sich das Lügner-Paradox («Dieser Satz ist falsch») in der Alltagssprache bilden?","options":["Weil sie Objekt- und Metaebene nicht trennt","Weil sie keine Grammatik hat","Weil sie zu wenige Wörter hat","Weil sie keine Anführungszeichen kennt"],"answer":0,"explain":"Die Alltagssprache ist semantisch geschlossen: Ein Satz kann über seine eigene Wahrheit sprechen."},
+{"question":"Ein Detektiv sagt: «Am Tatort ist ihre DNA. Also ist sie die Täterin.» Was ist die beste Kritik?","options":["DNA-Analysen sind immer falsch","Der Schluss ist gültig, weil DNA eindeutig ist","Es ist eine Quaternio Terminorum","Eine Spur ist nur ein Indiz; sie könnte gelegt worden sein oder anders dorthin gelangt sein"],"answer":3,"explain":"Das ist der Urhebertrugschluss: Aus einer Übereinstimmung wird direkt auf Schuld geschlossen."},
+{"question":"«Niemand hat bewiesen, dass es Gespenster nicht gibt. Also gibt es sie.» Welcher Fehler steckt darin?","options":["Post hoc ergo propter hoc","Vom fehlenden Wissen wird auf Bestehen bzw. Nichtbestehen geschlossen","Quaternio Terminorum","Bejahung des Nachsatzes"],"answer":1,"explain":"Fehlendes Wissen beweist nichts. Wikipedia nennt den verwandten Fall «A nescire ad non esse»: vom Nichtwissen aufs Nichtsein schliessen."},
+{"question":"Ein Schluss ist ein Fehlschluss, aber seine Folgerung ist wahr. Was folgt daraus?","options":["Das ist unmöglich","Der Schluss wird dadurch gültig","Die Folgerung ist wahr, aber durch diesen Schluss nicht begründet","Die Voraussetzungen müssen falsch sein"],"answer":2,"explain":"Ein Fehlschluss sagt nichts über die Wahrheit der Folgerung. Sie ist nur nicht durch die Voraussetzungen gestützt."}
+]
+}]}]}

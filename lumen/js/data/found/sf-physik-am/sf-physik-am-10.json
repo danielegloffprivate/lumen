@@ -1,0 +1,2158 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Statik des starren Körpers: Drehmoment und Schwerpunkt",
+  "emoji": "⚖️",
+  "summary": "Wie man das Drehmoment einer Kraft berechnet, das Hebelgesetz anwendet und den Schwerpunkt eines Körpers rechnerisch und experimentell bestimmt.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Drehmoment (Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Drehmoment"
+   },
+   {
+    "kind": "url",
+    "name": "Massenmittelpunkt (Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Massenmittelpunkt"
+   },
+   {
+    "kind": "url",
+    "name": "Hebel (Physik) (Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Hebel_(Physik)"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Statik des starren Körpers",
+   "blocks": [
+    {
+     "title": "Drehmoment und Hebelgesetz",
+     "emoji": "🔧",
+     "lernziele": [
+      "sf-physik-am-10"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "1 Definition (1.1 Hebel, 1.2 Allgemein), 2 Masseinheit, 4 Arten, 8 Gleichgewicht, 9 Hebelgesetz"
+      },
+      {
+       "source": 3,
+       "location": "Einleitung, Physikalische Beschreibung, Reale Hebel, Anwendungen"
+      }
+     ],
+     "overview": [
+      "Das **Drehmoment** $M$ beschreibt die Drehwirkung einer Kraft. Es spielt für Drehungen dieselbe Rolle wie die Kraft für geradlinige Bewegungen.",
+      "Greift eine Kraft $F$ senkrecht an einem Hebelarm der Länge $r$ an, gilt $M = r\\cdot F$. Bei einem beliebigen Winkel $\\varphi$ zwischen Arm und Kraft gilt $M = r\\cdot F\\cdot\\sin\\varphi$. Die Einheit ist das **Newtonmeter** (Nm), nicht Joule.",
+      "Der wirksame **Hebelarm** ist der senkrechte Abstand zwischen der Wirklinie der Kraft und dem Drehpunkt. Zielt die Kraft genau auf den Drehpunkt ($\\varphi = 0^\\circ$ oder $180^\\circ$), gibt es kein Drehmoment.",
+      "Ein starrer Körper ist im Drehgleichgewicht, wenn die **Summe aller Drehmomente** null ist. Das Vorzeichen zeigt den Drehsinn: gegen den Uhrzeigersinn meist positiv. Für zwei Kräfte folgt das **Hebelgesetz**: Kraft mal Kraftarm gleich Last mal Lastarm."
+     ],
+     "intro": {
+      "hook": "Archimedes soll gesagt haben: Gebt mir einen festen Punkt, und ich hebe die Welt aus den Angeln. Mit einem langen Hebel wird eine kleine Kraft riesig.",
+      "why": "Ohne Drehmoment keine Statik: Jede Waage, jede Wippe, jede Brechstange und jede Rechnung zu Auflagekräften beruht darauf.",
+      "goals": [
+       "Du kannst das Drehmoment einer Kraft mit $M = r\\cdot F\\cdot\\sin\\varphi$ berechnen.",
+       "Du kannst den wirksamen Hebelarm als senkrechten Abstand zur Wirklinie bestimmen.",
+       "Du kannst mit dem Hebelgesetz eine unbekannte Kraft oder Armlänge berechnen.",
+       "Du kannst die Gleichgewichtsbedingung mit Vorzeichen für mehrere Kräfte aufstellen."
+      ]
+     },
+     "keyPoints": [
+      "Drehmoment = Drehwirkung einer Kraft, Formelzeichen $M$ (selten $\\tau$).",
+      "$M = r\\cdot F$ bei senkrechter Kraft, allgemein $M = r\\cdot F\\cdot\\sin\\varphi$.",
+      "Vektoriell: $\\vec M = \\vec r \\times \\vec F$, $\\vec r$ zeigt vom Bezugspunkt zum Angriffspunkt.",
+      "Einheit Newtonmeter: $1\\,\\text{Nm} = 1\\,\\text{kg}\\,\\text{m}^2/\\text{s}^2$. Nicht Joule schreiben.",
+      "Gleichgewicht: $\\sum M_i = 0$ – bezüglich jedes beliebigen Bezugspunkts.",
+      "Hebelgesetz: $F_1\\cdot r_1 = F_2\\cdot r_2$ (Kraft mal Kraftarm = Last mal Lastarm)."
+     ],
+     "examples": [
+      {
+       "concept": "Senkrechte Kraft",
+       "example": "Du drückst mit $50\\,\\text{N}$ senkrecht am Ende eines $0{,}4\\,\\text{m}$ langen Schraubenschlüssels: $M = 0{,}4\\cdot 50 = 20\\,\\text{Nm}$."
+      },
+      {
+       "concept": "Schräge Kraft",
+       "example": "Ziehst du schräg unter $30^\\circ$, zählt nur $\\sin 30^\\circ = 0{,}5$: Das Drehmoment halbiert sich gegenüber der senkrechten Kraft."
+      },
+      {
+       "concept": "Zweiseitiger Hebel",
+       "example": "Wippe: Die Kinder sitzen auf verschiedenen Seiten des Drehpunkts. Das schwerere Kind muss näher zur Mitte."
+      },
+      {
+       "concept": "Einseitiger Hebel",
+       "example": "Nussknacker: Nuss und Hand liegen auf derselben Seite des Gelenks. Die Hand hat den längeren Arm."
+      },
+      {
+       "concept": "Kraftverstärker",
+       "example": "Brechstange oder Nageleisen: Die Hand greift am langen Stiel an, an der kurzen Spitze entsteht eine viel grössere Kraft."
+      },
+      {
+       "concept": "Kräftepaar",
+       "example": "Zwei gleich grosse, entgegengesetzte, parallele Kräfte im Abstand $r$ erzeugen $M = F\\cdot r$, egal welchen Bezugspunkt du wählst."
+      }
+     ],
+     "story": {
+      "title": "Der Hebel im Werkzeugschuppen",
+      "setting": "Du hilfst im Werkzeugschuppen deiner Tante. Überall stecken Drehmomente.",
+      "ending": "Am Abend weisst du: Nicht die Kraft allein zählt, sondern Kraft mal Hebelarm. Und im Gleichgewicht heben sich alle Drehmomente auf.",
+      "scenes": [
+       {
+        "heading": "Die festsitzende Schraube",
+        "narration": [
+         "Eine Schraube klemmt. Du drückst mit $40\\,\\text{N}$ senkrecht am Ende eines $0{,}5\\,\\text{m}$ langen Schlüssels. Das ergibt $M = 0{,}5\\cdot 40 = 20\\,\\text{Nm}$.",
+         "Jetzt nimmst du einen kürzeren Schlüssel mit $0{,}25\\,\\text{m}$ und drückst mit $80\\,\\text{N}$ senkrecht."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist das Drehmoment in Nm?",
+         "options": [],
+         "answer": -1,
+         "explain": "$M = r\\cdot F = 0{,}25\\cdot 80 = 20\\,\\text{Nm}$. Halber Arm, doppelte Kraft: gleiches Drehmoment.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "20"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Falsch angesetzt",
+        "narration": [
+         "Deine Cousine zieht am Schlüssel, aber genau in Richtung der Schraube. Nichts dreht sich.",
+         "Der Winkel zwischen Arm und Kraft ist $0^\\circ$, und $\\sin 0^\\circ = 0$."
+        ],
+        "challenge": {
+         "prompt": "Warum entsteht kein Drehmoment?",
+         "options": [
+          "Die Wirklinie geht durch den Drehpunkt, der Hebelarm ist null",
+          "Die Kraft ist zu klein",
+          "Der Schlüssel ist zu kurz"
+         ],
+         "answer": 0,
+         "explain": "Der wirksame Hebelarm ist der senkrechte Abstand der Wirklinie zum Drehpunkt. Er ist hier null.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Schräg ziehen",
+        "narration": [
+         "Du ziehst mit $100\\,\\text{N}$ unter $90^\\circ$ an einem $0{,}2\\,\\text{m}$ Arm: $M = 0{,}2\\cdot 100\\cdot\\sin 90^\\circ = 20\\,\\text{Nm}$.",
+         "Nun ziehst du mit $200\\,\\text{N}$ an einem $0{,}3\\,\\text{m}$ Arm, aber unter $30^\\circ$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist das Drehmoment in Nm?",
+         "options": [],
+         "answer": -1,
+         "explain": "$M = 0{,}3\\cdot 200\\cdot\\sin 30^\\circ = 60\\cdot 0{,}5 = 30\\,\\text{Nm}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "30"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Wippe im Garten",
+        "narration": [
+         "Draussen steht eine Wippe. Ein Kind mit $30\\,\\text{kg}$ sitzt $2{,}0\\,\\text{m}$ vom Drehpunkt. Sein Bruder wiegt $40\\,\\text{kg}$.",
+         "Gleichgewicht heisst: $m_1 g\\cdot r_1 = m_2 g\\cdot r_2$. Das $g$ kürzt sich weg."
+        ],
+        "challenge": {
+         "prompt": "In welchem Abstand (in m) muss der Bruder sitzen?",
+         "options": [],
+         "answer": -1,
+         "explain": "$r_2 = \\frac{30\\cdot 2{,}0}{40} = 1{,}5\\,\\text{m}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1.5"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Nageleisen",
+        "narration": [
+         "Ein Nagel braucht an der Spitze des Nageleisens $3000\\,\\text{N}$. Der Lastarm ist $0{,}06\\,\\text{m}$, dein Kraftarm $1{,}2\\,\\text{m}$.",
+         "Hebelgesetz: Kraft mal Kraftarm = Last mal Lastarm."
+        ],
+        "challenge": {
+         "prompt": "Welche Handkraft (in N) brauchst du?",
+         "options": [],
+         "answer": -1,
+         "explain": "$F = \\frac{3000\\cdot 0{,}06}{1{,}2} = 150\\,\\text{N}$. Der lange Arm verstärkt die Kraft zwanzigfach.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "150"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Drei Kräfte am Balken",
+        "narration": [
+         "Links vom Drehpunkt hängen $40\\,\\text{N}$ bei $0{,}5\\,\\text{m}$ und $10\\,\\text{N}$ bei $1{,}0\\,\\text{m}$. Beide drehen gegen den Uhrzeigersinn: $20 + 10 = 30\\,\\text{Nm}$.",
+         "Rechts drückt eine Kraft $F$ bei $0{,}6\\,\\text{m}$ im Uhrzeigersinn."
+        ],
+        "challenge": {
+         "prompt": "Welche Bedingung gilt im Gleichgewicht?",
+         "options": [
+          "$30\\,\\text{Nm} - 0{,}6\\,\\text{m}\\cdot F = 0$",
+          "$40 + 10 = F$",
+          "$30\\,\\text{Nm} + 0{,}6\\,\\text{m}\\cdot F = 0$ mit positivem $F$"
+         ],
+         "answer": 0,
+         "explain": "Die Summe der Drehmomente mit Vorzeichen ist null. Daraus folgt $F = 50\\,\\text{N}$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Drehmoment",
+       "definition": "Physikalische Grösse für die Drehwirkung einer Kraft; $M = r\\cdot F\\cdot\\sin\\varphi$."
+      },
+      {
+       "term": "Hebelarm",
+       "definition": "Senkrechter Abstand zwischen der Wirklinie der Kraft und dem Bezugspunkt."
+      },
+      {
+       "term": "Wirklinie",
+       "definition": "Gerade, auf der die Kraft liegt. Entlang dieser Linie darf man die Kraft verschieben."
+      },
+      {
+       "term": "Newtonmeter",
+       "definition": "SI-Einheit des Drehmoments, $1\\,\\text{Nm} = 1\\,\\text{kg}\\,\\text{m}^2/\\text{s}^2$."
+      },
+      {
+       "term": "Hebel",
+       "definition": "Starrer Körper, der um einen Drehpunkt drehbar ist; ein mechanischer Kraftwandler."
+      },
+      {
+       "term": "Hebelgesetz",
+       "definition": "Im Gleichgewicht gilt: Kraft mal Kraftarm gleich Last mal Lastarm."
+      },
+      {
+       "term": "Einseitiger Hebel",
+       "definition": "Kraft und Last greifen auf derselben Seite des Drehpunkts an."
+      },
+      {
+       "term": "Zweiseitiger Hebel",
+       "definition": "Kraft und Last greifen auf verschiedenen Seiten des Drehpunkts an."
+      },
+      {
+       "term": "Kräftepaar",
+       "definition": "Zwei parallele, entgegengesetzte Kräfte gleichen Betrags; Drehmoment $M = F\\cdot r$, unabhängig vom Bezugspunkt."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Das Drehmoment hat die Einheit Newtonmeter.",
+       "isTrue": true,
+       "explain": "SI-Einheit ist Nm, also $\\text{kg}\\,\\text{m}^2/\\text{s}^2$."
+      },
+      {
+       "statement": "Weil Nm dieselbe Dimension wie Energie hat, darf man das Drehmoment in Joule angeben.",
+       "isTrue": false,
+       "explain": "Joule ist für das Drehmoment nicht erlaubt: Arbeit ist ein Skalar, das Drehmoment ein Pseudovektor."
+      },
+      {
+       "statement": "Eine Kraft, deren Wirklinie durch den Drehpunkt geht, erzeugt kein Drehmoment.",
+       "isTrue": true,
+       "explain": "Der Hebelarm ist dann null."
+      },
+      {
+       "statement": "Der Hebelarm ist immer der Abstand zwischen Drehpunkt und Angriffspunkt, egal in welche Richtung die Kraft zeigt.",
+       "isTrue": false,
+       "explain": "Wirksam ist der senkrechte Abstand zur Wirklinie: $h = r\\cdot\\sin\\alpha$."
+      },
+      {
+       "statement": "Im Gleichgewicht ist die Summe der Drehmomente bezüglich jedes beliebigen Punkts null.",
+       "isTrue": true,
+       "explain": "Der Bezugspunkt muss nicht der Drehpunkt sein."
+      },
+      {
+       "statement": "Beim einseitigen Hebel liegen Kraft und Last auf verschiedenen Seiten des Drehpunkts.",
+       "isTrue": false,
+       "explain": "Das ist der zweiseitige Hebel. Beim einseitigen liegen beide auf derselben Seite."
+      },
+      {
+       "statement": "Das Drehmoment eines Kräftepaars hängt nicht vom Bezugspunkt ab.",
+       "isTrue": true,
+       "explain": "Die resultierende Kraft eines Kräftepaars ist null; daher ist $M = F\\cdot r$ überall gleich."
+      },
+      {
+       "statement": "Bei $\\varphi = 90^\\circ$ zwischen Arm und Kraft ist das Drehmoment am kleinsten.",
+       "isTrue": false,
+       "explain": "$\\sin 90^\\circ = 1$ ist der grösste Wert: Das Drehmoment ist dort maximal."
+      },
+      {
+       "statement": "Archimedes formulierte das Hebelgesetz bereits in der Antike.",
+       "isTrue": true,
+       "explain": "Das Hebelgesetz geht auf Archimedes zurück."
+      },
+      {
+       "statement": "Ein langer Kraftarm bedeutet, dass man eine grössere Kraft braucht.",
+       "isTrue": false,
+       "explain": "Umgekehrt: Je länger der Kraftarm, desto kleiner die nötige Kraft."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wie berechnet man das Drehmoment einer Kraft $F$, die unter dem Winkel $\\varphi$ an einem Arm $r$ angreift?",
+       "options": [
+        "$M = r\\cdot F\\cdot\\sin\\varphi$",
+        "$M = r\\cdot F\\cdot\\cos\\varphi$",
+        "$M = F/r$",
+        "$M = r + F$"
+       ],
+       "answer": 0,
+       "explain": "Nur die Komponente senkrecht zum Arm wirkt drehend."
+      },
+      {
+       "question": "Welche Einheit hat das Drehmoment?",
+       "options": [
+        "Joule",
+        "Watt",
+        "Newtonmeter",
+        "Newton pro Meter"
+       ],
+       "answer": 2,
+       "explain": "Newtonmeter (Nm)."
+      },
+      {
+       "question": "Was ist der wirksame Hebelarm?",
+       "options": [
+        "Die Länge des ganzen Hebels",
+        "Der senkrechte Abstand der Wirklinie vom Drehpunkt",
+        "Der Abstand zum Schwerpunkt",
+        "Die Länge des Kraftpfeils"
+       ],
+       "answer": 1,
+       "explain": "Hebelarm $h = r\\cdot\\sin\\alpha$ = senkrechter Abstand."
+      },
+      {
+       "question": "Welches Vorzeichen bekommt üblicherweise ein Drehmoment gegen den Uhrzeigersinn?",
+       "options": [
+        "Negativ",
+        "Keines",
+        "Es hängt von der Kraft ab",
+        "Positiv"
+       ],
+       "answer": 3,
+       "explain": "Meist gilt: gegen den Uhrzeigersinn positiv."
+      },
+      {
+       "question": "Ein Nussknacker ist ein …",
+       "options": [
+        "einseitiger Hebel",
+        "zweiseitiger Hebel",
+        "Kräftepaar",
+        "Winkelhebel ohne Drehpunkt"
+       ],
+       "answer": 0,
+       "explain": "Nuss und Hand liegen auf derselben Seite des Gelenks."
+      },
+      {
+       "question": "Am $0{,}4\\,\\text{m}$-Schlüssel wirken senkrecht $50\\,\\text{N}$. Drehmoment?",
+       "options": [
+        "$12{,}5\\,\\text{Nm}$",
+        "$125\\,\\text{Nm}$",
+        "$20\\,\\text{Nm}$",
+        "$200\\,\\text{Nm}$"
+       ],
+       "answer": 2,
+       "explain": "$0{,}4\\cdot 50 = 20\\,\\text{Nm}$."
+      },
+      {
+       "question": "Wann ist ein Hebel im Gleichgewicht?",
+       "options": [
+        "Wenn beide Kräfte gleich gross sind",
+        "Wenn beide Arme gleich lang sind",
+        "Wenn die Summe aller Drehmomente null ist",
+        "Wenn keine Kraft wirkt"
+       ],
+       "answer": 2,
+       "explain": "Gleiche Kräfte genügen nicht, die Arme zählen mit."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Drehmoment ist das Produkt aus Hebelarm und ___ (bei senkrechter Kraft).",
+       "answer": "Kraft",
+       "hint": "$M = r\\cdot F$"
+      },
+      {
+       "sentence": "Die SI-Einheit des Drehmoments ist das ___.",
+       "answer": "Newtonmeter",
+       "hint": "Nm"
+      },
+      {
+       "sentence": "Der wirksame Hebelarm ist der ___ Abstand der Wirklinie vom Drehpunkt.",
+       "answer": "senkrechte",
+       "hint": "Rechter Winkel"
+      },
+      {
+       "sentence": "Kraft mal Kraftarm ist gleich Last mal ___.",
+       "answer": "Lastarm",
+       "hint": "Hebelgesetz"
+      },
+      {
+       "sentence": "Im Gleichgewicht ist die Summe aller ___ null.",
+       "answer": "Drehmomente",
+       "hint": "Auch: Momente"
+      },
+      {
+       "sentence": "Liegen Kraft und Last auf derselben Seite des Drehpunkts, spricht man von einem ___ Hebel.",
+       "answer": "einseitigen",
+       "hint": "Gegenteil: zweiseitig"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Vorgehen bei einer Gleichgewichtsaufgabe am Hebel:",
+       "items": [
+        "Drehpunkt (Bezugspunkt) festlegen",
+        "Alle Kräfte mit ihren Hebelarmen bestimmen",
+        "Drehmomente mit Vorzeichen (Drehsinn) aufschreiben",
+        "Summe gleich null setzen und nach der Unbekannten auflösen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Eine Kraft von $200\\,\\text{N}$ greift an einem $0{,}3\\,\\text{m}$ langen Arm unter $30^\\circ$ an. Drehmoment?",
+       "options": [
+        "$60\\,\\text{Nm}$",
+        "$30\\,\\text{Nm}$",
+        "$52\\,\\text{Nm}$",
+        "$15\\,\\text{Nm}$"
+       ],
+       "answer": 1,
+       "explain": "$0{,}3\\cdot 200\\cdot\\sin 30^\\circ = 30\\,\\text{Nm}$."
+      },
+      {
+       "question": "Wippe: $30\\,\\text{kg}$ sitzen $2{,}0\\,\\text{m}$ vom Drehpunkt. Wo müssen $40\\,\\text{kg}$ sitzen?",
+       "options": [
+        "$2{,}67\\,\\text{m}$",
+        "$1{,}0\\,\\text{m}$",
+        "$2{,}0\\,\\text{m}$",
+        "$1{,}5\\,\\text{m}$"
+       ],
+       "answer": 3,
+       "explain": "$r_2 = 30\\cdot 2{,}0/40 = 1{,}5\\,\\text{m}$."
+      },
+      {
+       "question": "Nageleisen: Lastarm $0{,}06\\,\\text{m}$, Kraftarm $1{,}2\\,\\text{m}$, Last $3000\\,\\text{N}$. Nötige Handkraft?",
+       "options": [
+        "$150\\,\\text{N}$",
+        "$60\\,\\text{N}$",
+        "$180\\,\\text{N}$",
+        "$1500\\,\\text{N}$"
+       ],
+       "answer": 0,
+       "explain": "$3000\\cdot 0{,}06/1{,}2 = 150\\,\\text{N}$."
+      },
+      {
+       "question": "Links: $40\\,\\text{N}$ bei $0{,}5\\,\\text{m}$ und $10\\,\\text{N}$ bei $1{,}0\\,\\text{m}$. Welche Kraft hält rechts bei $0{,}6\\,\\text{m}$ das Gleichgewicht?",
+       "options": [
+        "$83\\,\\text{N}$",
+        "$30\\,\\text{N}$",
+        "$50\\,\\text{N}$",
+        "$18\\,\\text{N}$"
+       ],
+       "answer": 2,
+       "explain": "$(20 + 10)\\,\\text{Nm} / 0{,}6\\,\\text{m} = 50\\,\\text{N}$."
+      },
+      {
+       "question": "Du verdoppelst den Kraftarm, die Last bleibt gleich. Wie ändert sich die nötige Kraft?",
+       "options": [
+        "Sie verdoppelt sich",
+        "Sie halbiert sich",
+        "Sie bleibt gleich",
+        "Sie viertelt sich"
+       ],
+       "answer": 1,
+       "explain": "$F = F_L r_L / r_K$: doppeltes $r_K$, halbe Kraft."
+      },
+      {
+       "question": "Unter welchem Winkel zwischen Arm und Kraft ist das Drehmoment null?",
+       "options": [
+        "$45^\\circ$",
+        "$90^\\circ$",
+        "$180^\\circ$",
+        "$270^\\circ$"
+       ],
+       "answer": 2,
+       "explain": "$\\sin 180^\\circ = 0$; die Kraft zielt längs des Arms."
+      },
+      {
+       "question": "Warum ist ein Drehmomentgleichgewicht bezüglich nur eines Punktes für ein ebenes Gleichgewicht nicht ausreichend?",
+       "options": [
+        "Weil Drehmomente immer positiv sind",
+        "Weil der Körper sich trotzdem verschieben könnte; man braucht z. B. drei Momentgleichungen um nicht kollineare Punkte",
+        "Weil man immer den Schwerpunkt als Bezugspunkt nehmen muss",
+        "Es ist ausreichend"
+       ],
+       "answer": 1,
+       "explain": "Laut Quelle sichern erst drei Momentgleichungen um nicht auf einer Geraden liegende Punkte das Gleichgewicht in der Ebene."
+      },
+      {
+       "question": "Welcher Bezugspunkt ist für eine Momentgleichung besonders geschickt?",
+       "options": [
+        "Ein Punkt, durch den die Wirklinien möglichst vieler Kräfte gehen",
+        "Immer das linke Ende",
+        "Ein Punkt möglichst weit weg",
+        "Der Punkt mit der grössten Kraft"
+       ],
+       "answer": 0,
+       "explain": "Die Momente dieser Kräfte fallen weg, es bleiben weniger Unbekannte."
+      },
+      {
+       "question": "Ein Kräftepaar mit $F = 15\\,\\text{N}$ im Abstand $0{,}2\\,\\text{m}$. Drehmoment?",
+       "options": [
+        "$75\\,\\text{Nm}$",
+        "$1{,}5\\,\\text{Nm}$",
+        "$6\\,\\text{Nm}$",
+        "$3\\,\\text{Nm}$"
+       ],
+       "answer": 3,
+       "explain": "$M = F\\cdot r = 15\\cdot 0{,}2 = 3\\,\\text{Nm}$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Drehmoment (senkrecht)",
+        "latex": "M = r\\cdot F",
+        "explain": "Wenn die Kraft senkrecht zum Hebelarm angreift."
+       },
+       {
+        "name": "Drehmoment (allgemein)",
+        "latex": "M = r\\cdot F\\cdot\\sin\\varphi",
+        "explain": "Wenn die Kraft unter dem Winkel $\\varphi$ zum Arm angreift."
+       },
+       {
+        "name": "Drehmoment als Vektor",
+        "latex": "\\vec M = \\vec r\\times\\vec F",
+        "explain": "Für räumliche Probleme; die Richtung gibt den Drehsinn."
+       },
+       {
+        "name": "Gleichgewichtsbedingung",
+        "latex": "\\sum_i M_i = 0",
+        "explain": "Für jeden ruhenden starren Körper, um jeden Bezugspunkt."
+       },
+       {
+        "name": "Hebelgesetz",
+        "latex": "F_1\\cdot r_1 = F_2\\cdot r_2",
+        "explain": "Gleichgewicht am Hebel mit zwei senkrechten Kräften."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Schraubenschlüssel",
+        "problem": "Eine Kraft von $50\\,\\text{N}$ greift senkrecht am Ende eines $0{,}4\\,\\text{m}$ langen Schlüssels an. Berechne das Drehmoment.",
+        "result": "$M = 20\\,\\text{Nm}$",
+        "steps": [
+         {
+          "explain": "Die Kraft steht senkrecht, also gilt die einfache Formel.",
+          "work": "M = r\\cdot F",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Werte einsetzen.",
+          "work": "M = 0{,}4\\,\\text{m}\\cdot 50\\,\\text{N} = 20\\,\\text{Nm}",
+          "check": {
+           "prompt": "Drehmoment in Nm?",
+           "kind": "number",
+           "exprs": [
+            "20"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Schräg angreifende Kraft",
+        "problem": "Eine Kraft von $200\\,\\text{N}$ greift an einem $0{,}3\\,\\text{m}$ langen Arm unter $30^\\circ$ an. Berechne $M$.",
+        "result": "$M = 30\\,\\text{Nm}$",
+        "steps": [
+         {
+          "explain": "Nur die Komponente senkrecht zum Arm dreht.",
+          "work": "M = r\\cdot F\\cdot\\sin\\varphi",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Sinus bestimmen.",
+          "work": "\\sin 30^\\circ = 0{,}5",
+          "check": {
+           "prompt": "$\\sin 30^\\circ$ = ?",
+           "kind": "number",
+           "exprs": [
+            "0.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen und ausrechnen.",
+          "work": "M = 0{,}3\\cdot 200\\cdot 0{,}5 = 30\\,\\text{Nm}",
+          "check": {
+           "prompt": "Drehmoment in Nm?",
+           "kind": "number",
+           "exprs": [
+            "30"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Wippe im Gleichgewicht",
+        "problem": "Ein Kind ($30\\,\\text{kg}$) sitzt $2{,}0\\,\\text{m}$ vom Drehpunkt einer Wippe. Wo muss ein Kind mit $40\\,\\text{kg}$ auf der anderen Seite sitzen?",
+        "result": "$r_2 = 1{,}5\\,\\text{m}$",
+        "steps": [
+         {
+          "explain": "Die Gewichtskräfte sind $m g$; Hebelgesetz aufstellen.",
+          "work": "m_1 g\\cdot r_1 = m_2 g\\cdot r_2",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$g$ kürzt sich, nach $r_2$ auflösen.",
+          "work": "r_2 = \\frac{m_1 r_1}{m_2}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "r_2 = \\frac{30\\cdot 2{,}0}{40} = 1{,}5\\,\\text{m}",
+          "check": {
+           "prompt": "$r_2$ in m?",
+           "kind": "number",
+           "exprs": [
+            "1.5"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Nageleisen",
+        "problem": "Zum Ziehen eines Nagels braucht es $3000\\,\\text{N}$ an der Spitze. Lastarm $0{,}06\\,\\text{m}$, Kraftarm $1{,}2\\,\\text{m}$. Welche Handkraft ist nötig?",
+        "result": "$F = 150\\,\\text{N}$",
+        "steps": [
+         {
+          "explain": "Hebelgesetz: Kraft mal Kraftarm = Last mal Lastarm.",
+          "work": "F\\cdot r_K = F_L\\cdot r_L",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Lastmoment berechnen.",
+          "work": "F_L\\cdot r_L = 3000\\cdot 0{,}06 = 180\\,\\text{Nm}",
+          "check": {
+           "prompt": "Lastmoment in Nm?",
+           "kind": "number",
+           "exprs": [
+            "180"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch den Kraftarm teilen.",
+          "work": "F = \\frac{180}{1{,}2} = 150\\,\\text{N}",
+          "check": {
+           "prompt": "Handkraft in N?",
+           "kind": "number",
+           "exprs": [
+            "150"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Mehrere Kräfte mit Vorzeichen",
+        "problem": "Links vom Drehpunkt hängen $40\\,\\text{N}$ bei $0{,}5\\,\\text{m}$ und $10\\,\\text{N}$ bei $1{,}0\\,\\text{m}$. Welche senkrechte Kraft $F$ bei $0{,}6\\,\\text{m}$ rechts hält das Gleichgewicht?",
+        "result": "$F = 50\\,\\text{N}$",
+        "steps": [
+         {
+          "explain": "Die linken Lasten drehen gegen den Uhrzeigersinn (positiv).",
+          "work": "M_+ = 40\\cdot 0{,}5 + 10\\cdot 1{,}0 = 30\\,\\text{Nm}",
+          "check": {
+           "prompt": "Summe der positiven Momente in Nm?",
+           "kind": "number",
+           "exprs": [
+            "30"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Die Kraft rechts dreht im Uhrzeigersinn (negativ); Summe null setzen.",
+          "work": "30 - 0{,}6\\cdot F = 0",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach $F$ auflösen.",
+          "work": "F = \\frac{30}{0{,}6} = 50\\,\\text{N}",
+          "check": {
+           "prompt": "$F$ in N?",
+           "kind": "number",
+           "exprs": [
+            "50"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Drehmoment bei senkrechter Kraft",
+        "skill": "M = r F",
+        "difficulty": 1,
+        "text": "Eine Kraft von ${F}\\text{ N}$ greift senkrecht an einem Hebelarm von ${r}\\text{ m}$ an. Berechne das Drehmoment in Nm.",
+        "params": [
+         {
+          "name": "F",
+          "min": 10,
+          "max": 300,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "r",
+          "min": 0.1,
+          "max": 2,
+          "step": 0.1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "M",
+          "kind": "number",
+          "exprs": [
+           "r*F"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Senkrechte Kraft: Hebelarm mal Kraft.",
+        "steps": [
+         "$M = r\\cdot F$",
+         "$M = {r}\\text{ m}\\cdot {F}\\text{ N} = {=round(r*F, 2)}\\text{ Nm}$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Drehmoment bei schräger Kraft",
+        "skill": "M = r F sin(phi)",
+        "difficulty": 2,
+        "text": "Eine Kraft von ${F}\\text{ N}$ greift an einem ${r}\\text{ m}$ langen Arm unter dem Winkel ${phi}^\\circ$ an. Berechne das Drehmoment in Nm (auf 2 Dezimalen).",
+        "params": [
+         {
+          "name": "F",
+          "min": 20,
+          "max": 400,
+          "step": 20,
+          "exclude": []
+         },
+         {
+          "name": "r",
+          "min": 0.1,
+          "max": 1.5,
+          "step": 0.1,
+          "exclude": []
+         },
+         {
+          "name": "phi",
+          "min": 10,
+          "max": 80,
+          "step": 10,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "M",
+          "kind": "number",
+          "exprs": [
+           "r*F*sin(phi*pi/180)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Nur die Komponente senkrecht zum Arm zählt: Faktor $\\sin\\varphi$.",
+        "steps": [
+         "$M = r\\cdot F\\cdot\\sin\\varphi$",
+         "$\\sin {phi}^\\circ \\approx {=round(sin(phi*pi/180), 4)}$",
+         "$M = {r}\\cdot {F}\\cdot {=round(sin(phi*pi/180), 4)} \\approx {=round(r*F*sin(phi*pi/180), 2)}\\text{ Nm}$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Hebelgesetz: Kraft gesucht",
+        "skill": "F1 r1 = F2 r2",
+        "difficulty": 1,
+        "text": "Eine Last von ${FL}\\text{ N}$ greift an einem Lastarm von ${rL}\\text{ m}$ an. Der Kraftarm ist ${rK}\\text{ m}$ lang. Welche senkrechte Kraft (in N) hält den Hebel im Gleichgewicht?",
+        "params": [
+         {
+          "name": "FL",
+          "min": 100,
+          "max": 2000,
+          "step": 100,
+          "exclude": []
+         },
+         {
+          "name": "rL",
+          "min": 0.1,
+          "max": 1,
+          "step": 0.1,
+          "exclude": []
+         },
+         {
+          "name": "rK",
+          "min": 0.5,
+          "max": 3,
+          "step": 0.5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "F",
+          "expr": "FL*rL/rK"
+         }
+        ],
+        "constraints": [
+         "rK > rL"
+        ],
+        "answers": [
+         {
+          "label": "F",
+          "kind": "number",
+          "exprs": [
+           "FL*rL/rK"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Kraft mal Kraftarm = Last mal Lastarm.",
+        "steps": [
+         "$F\\cdot r_K = F_L\\cdot r_L$",
+         "$F = \\frac{ {FL}\\cdot {rL} }{ {rK} }$",
+         "$F \\approx {=round(F, 2)}\\text{ N}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Wippe: Sitzposition gesucht",
+        "skill": "m1 r1 = m2 r2",
+        "difficulty": 2,
+        "text": "Auf einer Wippe sitzt ein Kind mit ${m1}\\text{ kg}$ im Abstand ${r1}\\text{ m}$ vom Drehpunkt. Wie weit vom Drehpunkt (in m) muss ein Kind mit ${m2}\\text{ kg}$ auf der anderen Seite sitzen?",
+        "params": [
+         {
+          "name": "m1",
+          "min": 20,
+          "max": 50,
+          "step": 5,
+          "exclude": []
+         },
+         {
+          "name": "r1",
+          "min": 1,
+          "max": 2.5,
+          "step": 0.5,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 20,
+          "max": 60,
+          "step": 5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "r2",
+          "expr": "m1*r1/m2"
+         }
+        ],
+        "constraints": [
+         "m1 != m2",
+         "r2 <= 3"
+        ],
+        "answers": [
+         {
+          "label": "r_2",
+          "kind": "number",
+          "exprs": [
+           "m1*r1/m2"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze die Drehmomente der Gewichtskräfte gleich; $g$ kürzt sich.",
+        "steps": [
+         "$m_1 g\\cdot r_1 = m_2 g\\cdot r_2$",
+         "$r_2 = \\frac{m_1 r_1}{m_2} = \\frac{ {m1}\\cdot {r1} }{ {m2} }$",
+         "$r_2 \\approx {=round(r2, 3)}\\text{ m}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Gleichgewicht mit mehreren Kräften",
+        "skill": "Summe der Drehmomente = 0",
+        "difficulty": 3,
+        "text": "Links vom Drehpunkt hängen ${F1}\\text{ N}$ im Abstand ${a1}\\text{ m}$ und ${F2}\\text{ N}$ im Abstand ${a2}\\text{ m}$. Welche senkrechte Kraft (in N) muss rechts im Abstand ${b}\\text{ m}$ wirken, damit Gleichgewicht herrscht?",
+        "params": [
+         {
+          "name": "F1",
+          "min": 10,
+          "max": 100,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "a1",
+          "min": 0.2,
+          "max": 1,
+          "step": 0.2,
+          "exclude": []
+         },
+         {
+          "name": "F2",
+          "min": 5,
+          "max": 50,
+          "step": 5,
+          "exclude": []
+         },
+         {
+          "name": "a2",
+          "min": 0.4,
+          "max": 2,
+          "step": 0.2,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 0.2,
+          "max": 1.6,
+          "step": 0.2,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "Mp",
+          "expr": "F1*a1 + F2*a2"
+         },
+         {
+          "name": "F",
+          "expr": "Mp/b"
+         }
+        ],
+        "constraints": [
+         "a2 > a1"
+        ],
+        "answers": [
+         {
+          "label": "F",
+          "kind": "number",
+          "exprs": [
+           "(F1*a1 + F2*a2)/b"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Summe der linken Drehmomente minus Drehmoment rechts = 0.",
+        "steps": [
+         "Linke Momente: $M_+ = {F1}\\cdot {a1} + {F2}\\cdot {a2} = {=round(Mp, 2)}\\text{ Nm}$",
+         "Gleichgewicht: ${=round(Mp, 2)} - {b}\\cdot F = 0$",
+         "$F = \\frac{ {=round(Mp, 2)} }{ {b} } \\approx {=round(F, 2)}\\text{ N}$"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Schwerpunkt bestimmen und nutzen",
+     "emoji": "⚖️",
+     "lernziele": [
+      "sf-physik-am-10"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Einleitung, 1–6 Berechnung, 7 Gravizentrum, 8 Experimentelle Bestimmung"
+      },
+      {
+       "source": 1,
+       "location": "7.2 Momentensatz der Statik, 8 Gleichgewicht"
+      }
+     ],
+     "overview": [
+      "Der **Schwerpunkt** (Massenmittelpunkt) ist das mit der Masse gewichtete Mittel der Positionen aller Massenpunkte. Bei einem **homogenen** Körper fällt er mit dem geometrischen Mittelpunkt zusammen.",
+      "Für Punktmassen gilt $x_s = \\frac{1}{M}\\sum_i m_i x_i$ mit $M = \\sum_i m_i$; für $y$ und $z$ genauso. Für kontinuierliche Körper wird die Summe zum Integral: $x_s = \\frac{1}{M}\\int x\\,\\mathrm{d}m$.",
+      "Im homogenen Schwerefeld nahe der Erdoberfläche greift die **Gewichtskraft** des ganzen Körpers im Schwerpunkt an. So kann man einen ausgedehnten Körper in Drehmomentrechnungen durch eine einzige Kraft im Schwerpunkt ersetzen.",
+      "Experimentell: Hängt man einen Körper an einem Punkt auf, liegt der Schwerpunkt auf der Lotlinie (**Schwerlinie**) durch den Aufhängepunkt. Zwei Aufhängepunkte liefern zwei Schwerlinien; ihr Schnittpunkt ist der Schwerpunkt."
+     ],
+     "intro": {
+      "hook": "Ein Bumerang hat seinen Schwerpunkt mitten in der Luft, zwischen den Armen. Der Schwerpunkt muss also gar nicht im Körper liegen.",
+      "why": "Mit dem Schwerpunkt wird jede Statikaufgabe kürzer: Ein ganzer Balken wird zu einer einzigen Gewichtskraft in einem Punkt.",
+      "goals": [
+       "Du kannst den Schwerpunkt von Punktmassen auf einer Linie und in der Ebene berechnen.",
+       "Du kannst den Schwerpunkt eines Stabes mit veränderlicher Dichte per Integral bestimmen.",
+       "Du kannst den Schwerpunkt eines Körpers experimentell durch Aufhängen finden.",
+       "Du kannst Auflagekräfte eines Balkens mit Drehmomenten und Schwerpunkt berechnen."
+      ]
+     },
+     "keyPoints": [
+      "Schwerpunkt = massengewichtetes Mittel der Positionen.",
+      "Punktmassen: $x_s = \\frac{\\sum m_i x_i}{\\sum m_i}$, ebenso $y_s$, $z_s$.",
+      "Kontinuierlich: $x_s = \\frac{1}{M}\\int x\\,\\lambda(x)\\,\\mathrm{d}x$ mit $M = \\int\\lambda(x)\\,\\mathrm{d}x$.",
+      "Homogener Körper: Schwerpunkt = geometrischer Mittelpunkt; liegt auf Symmetrieachsen.",
+      "Eine Kraft, die im Schwerpunkt angreift, erzeugt um ihn kein Drehmoment.",
+      "Bestimmung durch Aufhängen: Schnittpunkt zweier Schwerlinien."
+     ],
+     "examples": [
+      {
+       "concept": "Zwei Massen am Stab",
+       "example": "$2\\,\\text{kg}$ bei $x = 0$ und $6\\,\\text{kg}$ bei $x = 0{,}8\\,\\text{m}$: $x_s = \\frac{6\\cdot 0{,}8}{8} = 0{,}6\\,\\text{m}$, näher bei der schweren Masse."
+      },
+      {
+       "concept": "Sehr ungleiche Massen",
+       "example": "Ist $m_2$ viel grösser als $m_1$, rückt der Schwerpunkt fast bis zu $m_2$."
+      },
+      {
+       "concept": "Schwerpunkt ausserhalb",
+       "example": "Beim Bumerang liegt der Schwerpunkt zwischen den Armen, also ausserhalb des Materials. Bei einem konvexen Körper passiert das nie."
+      },
+      {
+       "concept": "Dichter werdender Stab",
+       "example": "Ein Stab mit Dichte $\\lambda = c\\,x$ hat den Schwerpunkt bei $\\frac{2}{3}a$, bei $1\\,\\text{m}$ Länge also bei etwa $66{,}7\\,\\text{cm}$."
+      },
+      {
+       "concept": "Fingerversuch",
+       "example": "Leg einen Besenstiel auf zwei Zeigefinger und schiebe sie zusammen. Die Finger treffen sich unter dem Schwerpunkt."
+      },
+      {
+       "concept": "Aufhängen",
+       "example": "Ein Pappstück an einer Ecke aufhängen, Lot einzeichnen, an einer anderen Ecke wiederholen: Der Schnittpunkt ist der Schwerpunkt."
+      }
+     ],
+     "story": {
+      "title": "Das Mobile für die Ausstellung",
+      "setting": "Du baust für die Schulausstellung ein Mobile und ein Regal. Alles muss im Gleichgewicht sein.",
+      "ending": "Das Mobile hängt waagrecht, das Regal steht. Dein Werkzeug: Schwerpunkt plus Drehmomente.",
+      "scenes": [
+       {
+        "heading": "Der erste Stab",
+        "narration": [
+         "An einem leichten Stab hängen $1\\,\\text{kg}$ bei $x = 0$ und $1\\,\\text{kg}$ bei $x = 1\\,\\text{m}$. Der Schwerpunkt liegt genau in der Mitte, bei $0{,}5\\,\\text{m}$.",
+         "Jetzt hängst du $2\\,\\text{kg}$ bei $x = 0$ und $6\\,\\text{kg}$ bei $x = 0{,}8\\,\\text{m}$ auf."
+        ],
+        "challenge": {
+         "prompt": "Wo (in m) liegt der Schwerpunkt?",
+         "options": [],
+         "answer": -1,
+         "explain": "$x_s = \\frac{2\\cdot 0 + 6\\cdot 0{,}8}{8} = 0{,}6\\,\\text{m}$. Dort musst du den Faden befestigen.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "0.6"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Drei Figuren",
+        "narration": [
+         "Am nächsten Stab hängen $1\\,\\text{kg}$ bei $0$, $2\\,\\text{kg}$ bei $0{,}5\\,\\text{m}$ und $3\\,\\text{kg}$ bei $1{,}0\\,\\text{m}$.",
+         "Formel: Summe von Masse mal Ort, geteilt durch die Gesamtmasse."
+        ],
+        "challenge": {
+         "prompt": "Wo liegt der Schwerpunkt (in m, als Bruch oder auf 3 Dezimalen)?",
+         "options": [],
+         "answer": -1,
+         "explain": "$x_s = \\frac{0 + 1 + 3}{6} = \\frac{4}{6} = \\frac{2}{3}\\,\\text{m} \\approx 0{,}667\\,\\text{m}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2/3"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Pappfigur",
+        "narration": [
+         "Eine unregelmässige Pappfigur soll waagrecht hängen. Du hängst sie an einer Ecke auf und ziehst mit dem Lot eine Linie. Dann wiederholst du es an einer zweiten Ecke."
+        ],
+        "challenge": {
+         "prompt": "Wo ist der Schwerpunkt?",
+         "options": [
+          "Im Schnittpunkt der beiden Schwerlinien",
+          "Immer in der Mitte der längsten Kante",
+          "An der ersten Aufhängeecke"
+         ],
+         "answer": 0,
+         "explain": "Der Schwerpunkt liegt auf jeder Lotlinie durch einen Aufhängepunkt, also im Schnittpunkt.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Holzstab mit Verdickung",
+        "narration": [
+         "Ein Stab der Länge $a$ wird nach rechts immer dicker: $\\lambda(x) = c\\,x$. Dann ist $M = \\frac{c a^2}{2}$ und $\\int_0^a x\\cdot c x\\,\\mathrm{d}x = \\frac{c a^3}{3}$.",
+         "Dein Stab ist $1{,}5\\,\\text{m}$ lang."
+        ],
+        "challenge": {
+         "prompt": "Wo (in m) liegt sein Schwerpunkt?",
+         "options": [],
+         "answer": -1,
+         "explain": "$x_s = \\frac{c a^3/3}{c a^2/2} = \\frac{2}{3}a = \\frac{2}{3}\\cdot 1{,}5 = 1{,}0\\,\\text{m}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Regalbrett",
+        "narration": [
+         "Ein homogenes Brett ($4\\,\\text{m}$, $20\\,\\text{kg}$) liegt auf zwei Stützen A (links) und B (rechts) an den Enden. Sein Gewicht greift im Schwerpunkt an, also bei $2\\,\\text{m}$.",
+         "Eine Kiste mit $30\\,\\text{kg}$ steht $1\\,\\text{m}$ von A. Drehmomente um A: $F_B\\cdot 4 = (20\\cdot 2 + 30\\cdot 1)\\,g$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist $F_B$ in N (mit $g = 9{,}81\\,\\text{m/s}^2$)?",
+         "options": [],
+         "answer": -1,
+         "explain": "$F_B = \\frac{70\\cdot 9{,}81}{4} \\approx 171{,}7\\,\\text{N}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "70*9.81/4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Warum der Schwerpunkt so praktisch ist",
+        "narration": [
+         "Du merkst: Das ganze Brett hast du durch eine einzige Kraft in seiner Mitte ersetzt."
+        ],
+        "challenge": {
+         "prompt": "Wann darf man die Gewichtskraft im Schwerpunkt ansetzen?",
+         "options": [
+          "Im homogenen Schwerefeld, etwa nahe der Erdoberfläche",
+          "Nur wenn der Körper kugelförmig ist",
+          "Nie, man muss immer integrieren"
+         ],
+         "answer": 0,
+         "explain": "Nur im homogenen Feld greift die gesamte Gewichtskraft im Massenmittelpunkt an.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Schwerpunkt",
+       "definition": "Massenmittelpunkt: das mit der Masse gewichtete Mittel der Positionen aller Massenpunkte."
+      },
+      {
+       "term": "Geometrischer Schwerpunkt",
+       "definition": "Volumenschwerpunkt; stimmt bei homogenen Körpern mit dem Massenmittelpunkt überein."
+      },
+      {
+       "term": "Homogen",
+       "definition": "Überall gleiche Dichte."
+      },
+      {
+       "term": "Längendichte",
+       "definition": "$\\lambda(x)$: Masse pro Länge eines Stabes; $M = \\int\\lambda(x)\\,\\mathrm{d}x$."
+      },
+      {
+       "term": "Schwerlinie",
+       "definition": "Lotlinie durch den Aufhängepunkt; auf ihr liegt der Schwerpunkt."
+      },
+      {
+       "term": "Schwerachse",
+       "definition": "Achse durch den Schwerpunkt."
+      },
+      {
+       "term": "Gravizentrum",
+       "definition": "Effektiver Angriffspunkt der Gravitation in einem inhomogenen Feld; kann vom Massenmittelpunkt abweichen."
+      },
+      {
+       "term": "Momentensatz",
+       "definition": "Das Moment der resultierenden Kraft ist gleich der Summe der Einzelmomente."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Der Schwerpunkt eines Körpers liegt immer innerhalb des Materials.",
+       "isTrue": false,
+       "explain": "Beim Bumerang liegt er zwischen den Armen."
+      },
+      {
+       "statement": "Bei einem homogenen Körper fällt der Schwerpunkt mit dem geometrischen Mittelpunkt zusammen.",
+       "isTrue": true,
+       "explain": "Bei konstanter Dichte ist der Massenmittelpunkt der Volumenschwerpunkt."
+      },
+      {
+       "statement": "Bei zwei Massen liegt der Schwerpunkt näher bei der leichteren Masse.",
+       "isTrue": false,
+       "explain": "Er liegt näher bei der schwereren Masse."
+      },
+      {
+       "statement": "Eine Kraft, die im Schwerpunkt angreift, ändert den Rotationszustand nicht.",
+       "isTrue": true,
+       "explain": "Ihr Hebelarm bezüglich des Schwerpunkts ist null."
+      },
+      {
+       "statement": "Ein Stab mit $\\lambda(x) = c\\,x$ hat seinen Schwerpunkt in der Mitte.",
+       "isTrue": false,
+       "explain": "Er liegt bei $\\frac{2}{3}a$, auf der dichteren Seite, unabhängig von $c$."
+      },
+      {
+       "statement": "Hängt man einen Körper an einem Punkt auf, liegt der Schwerpunkt auf der Lotlinie durch diesen Punkt.",
+       "isTrue": true,
+       "explain": "Diese Linie heisst Schwerlinie."
+      },
+      {
+       "statement": "Im inhomogenen Gravitationsfeld ist das Gravizentrum immer gleich dem Massenmittelpunkt.",
+       "isTrue": false,
+       "explain": "Im inhomogenen Feld können sie verschieden sein."
+      },
+      {
+       "statement": "Für Punktmassen gilt $x_s = \\frac{1}{M}\\sum m_i x_i$.",
+       "isTrue": true,
+       "explain": "Massengewichtetes Mittel mit $M = \\sum m_i$."
+      },
+      {
+       "statement": "Beim Fingerversuch treffen sich die Finger immer in der geometrischen Mitte des Gegenstands.",
+       "isTrue": false,
+       "explain": "Sie treffen sich unter dem Schwerpunkt; bei ungleicher Massenverteilung ist das nicht die Mitte."
+      },
+      {
+       "statement": "Ein überall konvexer Körper hat seinen Schwerpunkt nie ausserhalb.",
+       "isTrue": true,
+       "explain": "Nur nicht-konvexe Körper wie ein Bumerang können ihn ausserhalb haben."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist der Schwerpunkt?",
+       "options": [
+        "Der Punkt mit der grössten Dichte",
+        "Das massengewichtete Mittel aller Positionen",
+        "Der höchste Punkt des Körpers",
+        "Der Aufhängepunkt"
+       ],
+       "answer": 1,
+       "explain": "Definition des Massenmittelpunkts."
+      },
+      {
+       "question": "$2\\,\\text{kg}$ bei $x = 0$, $6\\,\\text{kg}$ bei $x = 0{,}8\\,\\text{m}$. Wo ist $x_s$?",
+       "options": [
+        "$0{,}4\\,\\text{m}$",
+        "$0{,}2\\,\\text{m}$",
+        "$0{,}6\\,\\text{m}$",
+        "$0{,}8\\,\\text{m}$"
+       ],
+       "answer": 2,
+       "explain": "$6\\cdot 0{,}8/8 = 0{,}6\\,\\text{m}$."
+      },
+      {
+       "question": "Wie findet man den Schwerpunkt einer flachen Figur experimentell?",
+       "options": [
+        "Wiegen auf einer Waage",
+        "Zweimal an verschiedenen Punkten aufhängen und die Lotlinien schneiden",
+        "Die Diagonalen der Figur zeichnen",
+        "Die Fläche halbieren"
+       ],
+       "answer": 1,
+       "explain": "Der Schnittpunkt der Schwerlinien ist der Schwerpunkt."
+      },
+      {
+       "question": "Wo liegt der Schwerpunkt einer homogenen Kugel?",
+       "options": [
+        "Im Mittelpunkt",
+        "Am Rand",
+        "Er existiert nicht",
+        "Ausserhalb"
+       ],
+       "answer": 0,
+       "explain": "Homogen und symmetrisch: Mittelpunkt."
+      },
+      {
+       "question": "Wie lautet die Formel bei kontinuierlicher Massenverteilung entlang eines Stabes?",
+       "options": [
+        "$x_s = M\\int x\\,\\mathrm{d}m$",
+        "$x_s = \\int\\lambda\\,\\mathrm{d}x$",
+        "$x_s = \\frac{a}{2}$ immer",
+        "$x_s = \\frac{1}{M}\\int x\\,\\lambda(x)\\,\\mathrm{d}x$"
+       ],
+       "answer": 3,
+       "explain": "Die Summe $\\sum m_i x_i$ wird zum Integral."
+      },
+      {
+       "question": "Wozu nutzt man den Schwerpunkt in der Statik?",
+       "options": [
+        "Man setzt dort die gesamte Gewichtskraft an",
+        "Man ignoriert dort alle Kräfte",
+        "Dort ist das Drehmoment am grössten",
+        "Dort ist die Dichte null"
+       ],
+       "answer": 0,
+       "explain": "Im homogenen Schwerefeld greift die Gewichtskraft im Schwerpunkt an."
+      },
+      {
+       "question": "Drei gleiche Massen bei $x = 0$, $1$, $5\\,\\text{m}$. $x_s$?",
+       "options": [
+        "$2\\,\\text{m}$",
+        "$2{,}5\\,\\text{m}$",
+        "$3\\,\\text{m}$",
+        "$1\\,\\text{m}$"
+       ],
+       "answer": 0,
+       "explain": "$(0 + 1 + 5)/3 = 2\\,\\text{m}$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Schwerpunkt ist das mit der ___ gewichtete Mittel der Positionen.",
+       "answer": "Masse",
+       "hint": "Nicht das Volumen"
+      },
+      {
+       "sentence": "Bei einem ___ Körper fällt der Schwerpunkt mit dem geometrischen Mittelpunkt zusammen.",
+       "answer": "homogenen",
+       "hint": "Überall gleiche Dichte"
+      },
+      {
+       "sentence": "Die Lotlinie durch den Aufhängepunkt heisst ___.",
+       "answer": "Schwerlinie",
+       "hint": "Enthält den Schwerpunkt"
+      },
+      {
+       "sentence": "Ein Stab mit $\\lambda(x) = c\\,x$ hat seinen Schwerpunkt bei ___ der Länge.",
+       "answer": "2/3",
+       "hint": "Bruch"
+      },
+      {
+       "sentence": "Im homogenen Schwerefeld greift die Gewichtskraft im ___ an.",
+       "answer": "Schwerpunkt",
+       "hint": "Auch Massenmittelpunkt"
+      },
+      {
+       "sentence": "Achsen durch den Schwerpunkt heissen ___.",
+       "answer": "Schwerachsen",
+       "hint": "Schwer…"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Schwerpunkt einer flachen Figur experimentell bestimmen:",
+       "items": [
+        "Figur an einem Punkt frei aufhängen",
+        "Lotlinie (Schwerlinie) einzeichnen",
+        "An einem zweiten Punkt aufhängen und wieder die Lotlinie einzeichnen",
+        "Schnittpunkt der beiden Linien = Schwerpunkt"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$1\\,\\text{kg}$ bei $0$, $2\\,\\text{kg}$ bei $0{,}5\\,\\text{m}$, $3\\,\\text{kg}$ bei $1{,}0\\,\\text{m}$. $x_s$?",
+       "options": [
+        "$0{,}5\\,\\text{m}$",
+        "$\\frac{2}{3}\\,\\text{m}$",
+        "$0{,}75\\,\\text{m}$",
+        "$\\frac{1}{3}\\,\\text{m}$"
+       ],
+       "answer": 1,
+       "explain": "$(0 + 1 + 3)/6 = 2/3\\,\\text{m}$."
+      },
+      {
+       "question": "Punktmassen: $1\\,\\text{kg}$ bei $(0|0)$, $1\\,\\text{kg}$ bei $(2|0)$, $2\\,\\text{kg}$ bei $(0|2)$ (in m). Schwerpunkt?",
+       "options": [
+        "$(1|1)$",
+        "$(0{,}5|0{,}5)$",
+        "$(0{,}5|1)$",
+        "$(\\frac{2}{3}|\\frac{2}{3})$"
+       ],
+       "answer": 2,
+       "explain": "$x_s = 2/4 = 0{,}5$, $y_s = 4/4 = 1$."
+      },
+      {
+       "question": "Ein $1\\,\\text{m}$ langer Stab hat $\\lambda(x) = c\\,x$. Wo liegt der Schwerpunkt?",
+       "options": [
+        "$50\\,\\text{cm}$",
+        "$33{,}3\\,\\text{cm}$",
+        "$75\\,\\text{cm}$",
+        "$66{,}7\\,\\text{cm}$"
+       ],
+       "answer": 3,
+       "explain": "$x_s = \\frac{2}{3}a \\approx 66{,}7\\,\\text{cm}$."
+      },
+      {
+       "question": "Homogenes Brett $4\\,\\text{m}$, $20\\,\\text{kg}$ auf Stützen an beiden Enden, Kiste $30\\,\\text{kg}$ bei $1\\,\\text{m}$ von A. Kraft der Stütze A ($g = 9{,}81\\,\\text{m/s}^2$)?",
+       "options": [
+        "$171{,}7\\,\\text{N}$",
+        "$318{,}8\\,\\text{N}$",
+        "$245{,}3\\,\\text{N}$",
+        "$490{,}5\\,\\text{N}$"
+       ],
+       "answer": 1,
+       "explain": "Momente um B: $F_A\\cdot 4 = (20\\cdot 2 + 30\\cdot 3)\\,g = 130\\,g$, also $F_A = 32{,}5\\cdot 9{,}81 \\approx 318{,}8\\,\\text{N}$."
+      },
+      {
+       "question": "Warum wählt man für die Auflagekraft $F_B$ den Punkt A als Bezugspunkt?",
+       "options": [
+        "Weil A immer links ist",
+        "Weil dort das Drehmoment von $F_A$ wegfällt",
+        "Weil dort der Schwerpunkt liegt",
+        "Weil man sonst kein Gleichgewicht hat"
+       ],
+       "answer": 1,
+       "explain": "Die Wirklinie von $F_A$ geht durch A; nur noch $F_B$ ist unbekannt."
+      },
+      {
+       "question": "Wie ändert sich $x_s = \\frac{2}{3}a$ eines Stabes mit $\\lambda = c\\,x$, wenn man $c$ verdoppelt?",
+       "options": [
+        "Gar nicht",
+        "Er verdoppelt sich",
+        "Er halbiert sich",
+        "Er wandert zur Mitte"
+       ],
+       "answer": 0,
+       "explain": "$c$ kürzt sich heraus; $x_s$ hängt nur von $a$ ab."
+      },
+      {
+       "question": "Wo liegt der Schwerpunkt zweier Massen, wenn $m_1 \\gg m_2$?",
+       "options": [
+        "In der Mitte",
+        "Fast bei $x_2$",
+        "Fast bei $x_1$",
+        "Ausserhalb des Stabes"
+       ],
+       "answer": 2,
+       "explain": "Die viel schwerere Masse zieht den Schwerpunkt zu sich."
+      },
+      {
+       "question": "Was zeigt der Fingerversuch mit einem langen Stab?",
+       "options": [
+        "Die Masse des Stabes",
+        "Die Finger treffen sich unter dem Schwerpunkt",
+        "Die Länge des Stabes",
+        "Die Dichte an jeder Stelle"
+       ],
+       "answer": 1,
+       "explain": "Der Stab rutscht über den Finger, der weiter vom Schwerpunkt entfernt ist."
+      },
+      {
+       "question": "Wann unterscheidet sich das Gravizentrum vom Massenmittelpunkt?",
+       "options": [
+        "Nie",
+        "Bei homogenen Körpern",
+        "Im inhomogenen Gravitationsfeld",
+        "Wenn der Körper ruht"
+       ],
+       "answer": 2,
+       "explain": "Nur im homogenen Feld fallen sie zusammen."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Schwerpunkt zweier Massen",
+        "latex": "x_s = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}",
+        "explain": "Zwei Punktmassen auf einer Linie."
+       },
+       {
+        "name": "Schwerpunkt von Punktmassen",
+        "latex": "\\vec r_s = \\frac{1}{M}\\sum_i m_i\\vec r_i,\\quad M = \\sum_i m_i",
+        "explain": "Beliebig viele Punktmassen, komponentenweise für $x$, $y$, $z$."
+       },
+       {
+        "name": "Kontinuierlicher Stab",
+        "latex": "x_s = \\frac{1}{M}\\int_{x_l}^{x_r} x\\,\\lambda(x)\\,\\mathrm{d}x,\\quad M = \\int_{x_l}^{x_r}\\lambda(x)\\,\\mathrm{d}x",
+        "explain": "Wenn die Masse entlang eines Stabes verteilt ist."
+       },
+       {
+        "name": "Momentengleichgewicht",
+        "latex": "\\sum_i M_i = 0",
+        "explain": "Auflagekräfte berechnen; Gewicht im Schwerpunkt ansetzen."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Zwei Massen am Stab",
+        "problem": "Auf einem leichten Stab liegen $m_1 = 2\\,\\text{kg}$ bei $x_1 = 0$ und $m_2 = 6\\,\\text{kg}$ bei $x_2 = 0{,}8\\,\\text{m}$. Bestimme $x_s$.",
+        "result": "$x_s = 0{,}6\\,\\text{m}$",
+        "steps": [
+         {
+          "explain": "Formel für zwei Punktmassen.",
+          "work": "x_s = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zähler berechnen.",
+          "work": "2\\cdot 0 + 6\\cdot 0{,}8 = 4{,}8\\,\\text{kg m}",
+          "check": {
+           "prompt": "Zähler in kg m?",
+           "kind": "number",
+           "exprs": [
+            "4.8"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch die Gesamtmasse $8\\,\\text{kg}$ teilen.",
+          "work": "x_s = \\frac{4{,}8}{8} = 0{,}6\\,\\text{m}",
+          "check": {
+           "prompt": "$x_s$ in m?",
+           "kind": "number",
+           "exprs": [
+            "0.6"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Drei Massen",
+        "problem": "$1\\,\\text{kg}$ bei $0$, $2\\,\\text{kg}$ bei $0{,}5\\,\\text{m}$ und $3\\,\\text{kg}$ bei $1{,}0\\,\\text{m}$. Bestimme $x_s$.",
+        "result": "$x_s = \\frac{2}{3}\\,\\text{m} \\approx 0{,}667\\,\\text{m}$",
+        "steps": [
+         {
+          "explain": "Gesamtmasse bestimmen.",
+          "work": "M = 1 + 2 + 3 = 6\\,\\text{kg}",
+          "check": {
+           "prompt": "$M$ in kg?",
+           "kind": "number",
+           "exprs": [
+            "6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Summe Masse mal Ort.",
+          "work": "\\sum m_i x_i = 0 + 1 + 3 = 4\\,\\text{kg m}",
+          "check": {
+           "prompt": "$\\sum m_i x_i$?",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Teilen.",
+          "work": "x_s = \\frac{4}{6} = \\frac{2}{3}\\,\\text{m}",
+          "check": {
+           "prompt": "$x_s$ in m?",
+           "kind": "number",
+           "exprs": [
+            "2/3"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Punktmassen in der Ebene",
+        "problem": "$1\\,\\text{kg}$ bei $(0|0)$, $1\\,\\text{kg}$ bei $(2|0)$, $2\\,\\text{kg}$ bei $(0|2)$ (Koordinaten in m). Bestimme den Schwerpunkt.",
+        "result": "$S(0{,}5\\,|\\,1)$",
+        "steps": [
+         {
+          "explain": "Gesamtmasse.",
+          "work": "M = 1 + 1 + 2 = 4\\,\\text{kg}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$x$-Koordinate komponentenweise.",
+          "work": "x_s = \\frac{1\\cdot 0 + 1\\cdot 2 + 2\\cdot 0}{4} = 0{,}5\\,\\text{m}",
+          "check": {
+           "prompt": "$x_s$ in m?",
+           "kind": "number",
+           "exprs": [
+            "0.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$y$-Koordinate genauso.",
+          "work": "y_s = \\frac{1\\cdot 0 + 1\\cdot 0 + 2\\cdot 2}{4} = 1\\,\\text{m}",
+          "check": {
+           "prompt": "$y_s$ in m?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Stab mit linear wachsender Dichte",
+        "problem": "Ein Stab von $x = 0$ bis $x = a$ hat die Längendichte $\\lambda(x) = c\\,x$ mit $c > 0$. Bestimme $x_s$.",
+        "result": "$x_s = \\frac{2}{3}a$",
+        "steps": [
+         {
+          "explain": "Gesamtmasse durch Integrieren der Dichte.",
+          "work": "M = \\int_0^a c\\,x\\,\\mathrm{d}x = \\frac{c a^2}{2}",
+          "check": {
+           "prompt": "$M$ als Ausdruck in $a$ für $c = 1$?",
+           "kind": "expression",
+           "exprs": [
+            "a^2/2"
+           ],
+           "vars": [
+            "a"
+           ]
+          }
+         },
+         {
+          "explain": "Integral von $x$ mal Dichte.",
+          "work": "\\int_0^a x\\cdot c\\,x\\,\\mathrm{d}x = \\frac{c a^3}{3}",
+          "check": {
+           "prompt": "Ausdruck in $a$ für $c = 1$?",
+           "kind": "expression",
+           "exprs": [
+            "a^3/3"
+           ],
+           "vars": [
+            "a"
+           ]
+          }
+         },
+         {
+          "explain": "Teilen; $c$ kürzt sich.",
+          "work": "x_s = \\frac{c a^3/3}{c a^2/2} = \\frac{2}{3}a",
+          "check": {
+           "prompt": "$x_s$ als Ausdruck in $a$?",
+           "kind": "expression",
+           "exprs": [
+            "2*a/3"
+           ],
+           "vars": [
+            "a"
+           ]
+          }
+         },
+         {
+          "explain": "Für $a = 1\\,\\text{m}$ einsetzen.",
+          "work": "x_s = \\frac{2}{3}\\,\\text{m} \\approx 66{,}7\\,\\text{cm}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Auflagekräfte eines Brettes",
+        "problem": "Ein homogenes Brett ($L = 4\\,\\text{m}$, $20\\,\\text{kg}$) liegt an den Enden auf den Stützen A und B. Eine Kiste ($30\\,\\text{kg}$) steht $1\\,\\text{m}$ von A. Berechne $F_A$ und $F_B$ ($g = 9{,}81\\,\\text{m/s}^2$).",
+        "result": "$F_A \\approx 318{,}8\\,\\text{N}$, $F_B \\approx 171{,}7\\,\\text{N}$",
+        "steps": [
+         {
+          "explain": "Das Brettgewicht greift im Schwerpunkt an, in der Mitte bei $2\\,\\text{m}$.",
+          "work": "G_{\\text{Brett}} = 20\\,g \\text{ bei } 2\\,\\text{m}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Drehmomente um A: $F_A$ hat dort keinen Hebelarm.",
+          "work": "F_B\\cdot 4 = 20 g\\cdot 2 + 30 g\\cdot 1 = 70\\,g",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach $F_B$ auflösen.",
+          "work": "F_B = \\frac{70\\cdot 9{,}81}{4} = 171{,}675\\,\\text{N}",
+          "check": {
+           "prompt": "$F_B$ in N?",
+           "kind": "number",
+           "exprs": [
+            "171.675"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Drehmomente um B: Die Kiste ist $3\\,\\text{m}$ von B entfernt.",
+          "work": "F_A\\cdot 4 = 20 g\\cdot 2 + 30 g\\cdot 3 = 130\\,g",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach $F_A$ auflösen.",
+          "work": "F_A = \\frac{130\\cdot 9{,}81}{4} = 318{,}825\\,\\text{N}",
+          "check": {
+           "prompt": "$F_A$ in N?",
+           "kind": "number",
+           "exprs": [
+            "318.825"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: Zusammen tragen die Stützen das ganze Gewicht von $50\\,\\text{kg}$.",
+          "work": "171{,}675 + 318{,}825 = 490{,}5 = 50\\cdot 9{,}81",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Schwerpunkt zweier Massen",
+        "skill": "x_s für zwei Punktmassen",
+        "difficulty": 1,
+        "text": "Auf einem leichten Stab liegen ${m1}\\text{ kg}$ bei $x = 0$ und ${m2}\\text{ kg}$ bei $x = {x2}\\text{ m}$. Wo liegt der Schwerpunkt (in m)?",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "x2",
+          "min": 0.2,
+          "max": 2,
+          "step": 0.2,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "xs",
+          "expr": "m2*x2/(m1+m2)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x_s",
+          "kind": "number",
+          "exprs": [
+           "m2*x2/(m1+m2)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Masse mal Ort addieren, durch die Gesamtmasse teilen.",
+        "steps": [
+         "$x_s = \\frac{m_1\\cdot 0 + m_2 x_2}{m_1 + m_2}$",
+         "$x_s = \\frac{ {m2}\\cdot {x2} }{ {=m1+m2} }$",
+         "$x_s \\approx {=round(xs, 3)}\\text{ m}$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Schwerpunkt dreier Massen",
+        "skill": "x_s für mehrere Punktmassen",
+        "difficulty": 2,
+        "text": "Auf einem leichten Stab liegen ${m1}\\text{ kg}$ bei $x = 0$, ${m2}\\text{ kg}$ bei $x = {x2}\\text{ m}$ und ${m3}\\text{ kg}$ bei $x = {x3}\\text{ m}$. Wo liegt der Schwerpunkt (in m)?",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m3",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "x2",
+          "min": 0.2,
+          "max": 1,
+          "step": 0.2,
+          "exclude": []
+         },
+         {
+          "name": "x3",
+          "min": 0.6,
+          "max": 2,
+          "step": 0.2,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "M",
+          "expr": "m1+m2+m3"
+         },
+         {
+          "name": "S",
+          "expr": "m2*x2+m3*x3"
+         }
+        ],
+        "constraints": [
+         "x3 > x2"
+        ],
+        "answers": [
+         {
+          "label": "x_s",
+          "kind": "number",
+          "exprs": [
+           "(m2*x2+m3*x3)/(m1+m2+m3)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Gesamtmasse und $\\sum m_i x_i$ getrennt berechnen.",
+        "steps": [
+         "$M = {m1} + {m2} + {m3} = {M}\\text{ kg}$",
+         "$\\sum m_i x_i = {m2}\\cdot {x2} + {m3}\\cdot {x3} = {=round(S, 2)}\\text{ kg m}$",
+         "$x_s = \\frac{ {=round(S, 2)} }{ {M} } \\approx {=round(S/M, 3)}\\text{ m}$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Schwerpunkt in der Ebene",
+        "skill": "x_s und y_s komponentenweise",
+        "difficulty": 2,
+        "text": "Punktmassen (Koordinaten in m): ${m1}\\text{ kg}$ bei $(0|0)$, ${m2}\\text{ kg}$ bei $({a}|0)$, ${m3}\\text{ kg}$ bei $(0|{b})$. Bestimme $x_s$ und $y_s$ in m.",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m3",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "M",
+          "expr": "m1+m2+m3"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x_s",
+          "kind": "number",
+          "exprs": [
+           "m2*a/(m1+m2+m3)"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "y_s",
+          "kind": "number",
+          "exprs": [
+           "m3*b/(m1+m2+m3)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Jede Koordinate einzeln: Masse mal Koordinate, durch $M$.",
+        "steps": [
+         "$M = {m1} + {m2} + {m3} = {M}\\text{ kg}$",
+         "$x_s = \\frac{ {m2}\\cdot {a} }{ {M} } \\approx {=round(m2*a/M, 3)}\\text{ m}$",
+         "$y_s = \\frac{ {m3}\\cdot {b} }{ {M} } \\approx {=round(m3*b/M, 3)}\\text{ m}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Stab mit Dichte proportional zu x",
+        "skill": "x_s per Integral",
+        "difficulty": 2,
+        "text": "Ein Stab von $x = 0$ bis $x = {a}\\text{ m}$ hat die Längendichte $\\lambda(x) = {c}\\,x$ (in kg/m). Bestimme die Masse $M$ in kg und den Schwerpunkt $x_s$ in m.",
+        "params": [
+         {
+          "name": "a",
+          "min": 0.3,
+          "max": 3,
+          "step": 0.3,
+          "exclude": []
+         },
+         {
+          "name": "c",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "M",
+          "expr": "c*a^2/2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "M",
+          "kind": "number",
+          "exprs": [
+           "c*a^2/2"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "x_s",
+          "kind": "number",
+          "exprs": [
+           "2*a/3"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "$M = \\int_0^a \\lambda\\,\\mathrm{d}x$, danach $x_s = \\frac{1}{M}\\int_0^a x\\lambda\\,\\mathrm{d}x$.",
+        "steps": [
+         "$M = \\int_0^{ {a} } {c}\\,x\\,\\mathrm{d}x = \\frac{ {c}\\cdot {a}^2}{2} \\approx {=round(M, 3)}\\text{ kg}$",
+         "$\\int_0^{ {a} } x\\cdot {c}\\,x\\,\\mathrm{d}x = \\frac{ {c}\\cdot {a}^3}{3}$",
+         "$x_s = \\frac{c a^3/3}{c a^2/2} = \\frac{2}{3}a = \\frac{2}{3}\\cdot {a} \\approx {=round(2*a/3, 3)}\\text{ m}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Auflagekräfte eines Brettes",
+        "skill": "Gewicht im Schwerpunkt + Momente",
+        "difficulty": 3,
+        "text": "Ein homogenes Brett (Länge ${L}\\text{ m}$, Masse ${m}\\text{ kg}$) liegt an seinen Enden auf den Stützen A und B. Eine Last von ${mL}\\text{ kg}$ steht ${d}\\text{ m}$ von A entfernt. Berechne $F_A$ und $F_B$ in N ($g = 9{,}81\\text{ m/s}^2$).",
+        "params": [
+         {
+          "name": "L",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m",
+          "min": 10,
+          "max": 40,
+          "step": 5,
+          "exclude": []
+         },
+         {
+          "name": "mL",
+          "min": 10,
+          "max": 60,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "d",
+          "min": 0.5,
+          "max": 5.5,
+          "step": 0.5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "FB",
+          "expr": "(m*L/2 + mL*d)*9.81/L"
+         },
+         {
+          "name": "FA",
+          "expr": "(m*L/2 + mL*(L-d))*9.81/L"
+         }
+        ],
+        "constraints": [
+         "d < L"
+        ],
+        "answers": [
+         {
+          "label": "F_A",
+          "kind": "number",
+          "exprs": [
+           "(m*L/2 + mL*(L-d))*9.81/L"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "F_B",
+          "kind": "number",
+          "exprs": [
+           "(m*L/2 + mL*d)*9.81/L"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Gewicht des Brettes in der Mitte ansetzen; Momente um A liefern $F_B$, um B liefern $F_A$.",
+        "steps": [
+         "Brettgewicht greift bei $\\frac{L}{2} = {=L/2}\\text{ m}$ an.",
+         "Um A: $F_B\\cdot {L} = ({m}\\cdot {=L/2} + {mL}\\cdot {d})\\cdot 9{,}81$, also $F_B \\approx {=round(FB, 2)}\\text{ N}$",
+         "Um B: $F_A\\cdot {L} = ({m}\\cdot {=L/2} + {mL}\\cdot {=L-d})\\cdot 9{,}81$, also $F_A \\approx {=round(FA, 2)}\\text{ N}$",
+         "Kontrolle: $F_A + F_B = ({m} + {mL})\\cdot 9{,}81 \\approx {=round((m+mL)*9.81, 2)}\\text{ N}$"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

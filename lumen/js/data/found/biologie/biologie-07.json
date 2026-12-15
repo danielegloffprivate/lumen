@@ -1,0 +1,1028 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Semipermeabilität, Diffusion, Osmose und aktiver Transport",
+  "emoji": "🧫",
+  "summary": "Wie Stoffe durch die Biomembran gelangen: passiv durch Diffusion und Osmose, aktiv mit Energie gegen das Gefälle – und warum das für den Zellstoffwechsel zählt.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Semipermeable Membran (Studyflix)",
+    "url": "https://studyflix.de/biologie/semipermeable-membran-2044"
+   },
+   {
+    "kind": "url",
+    "name": "Osmose (Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Osmose"
+   },
+   {
+    "kind": "url",
+    "name": "Aktiver Transport • Primär, Sekundär, Tertiär (Studyflix)",
+    "url": "https://studyflix.de/biologie/aktiver-transport-9796"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Stofftransport durch die Biomembran",
+   "blocks": [
+    {
+     "title": "Semipermeabilität, Diffusion und Osmose",
+     "emoji": "💧",
+     "lernziele": [
+      "biologie-07"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Semipermeable Membran: Definition, passiver Transport, Osmose, FAQ"
+      },
+      {
+       "source": 2,
+       "location": "Osmose: Definition, Richtung, osmotischer Druck, Pflanzenzellen, Beispiele"
+      }
+     ],
+     "overview": [
+      "Jede Zelle ist von einer **Biomembran** umgeben. Sie lässt manche Stoffe durch, andere nicht. Das nennt man **semipermeabel** (halbdurchlässig).",
+      "Ob ein Stoff durchkommt, hängt vor allem von **Grösse, Polarität und Ladung** ab. Kleine, fettlösliche Moleküle wie O₂ und CO₂ gleiten einfach durch die Lipiddoppelschicht.",
+      "Bei der **Diffusion** wandern Teilchen von hoher zu niedriger Konzentration, bis ein Ausgleich erreicht ist. Das kostet die Zelle keine Energie.",
+      "**Osmose** ist ein Sonderfall der Diffusion: Wasser wandert durch eine semipermeable Membran. Es fliesst dorthin, wo mehr gelöste Teilchen sind."
+     ],
+     "intro": {
+      "hook": "Warum platzen Kirschen nach einem Regen? Die Antwort steckt in einer hauchdünnen Haut: der semipermeablen Membran.",
+      "why": "Ohne Diffusion und Osmose bekäme keine Zelle Sauerstoff oder Wasser. Pflanzen stünden schlaff da, Blutzellen würden platzen.",
+      "goals": [
+       "Du kannst erklären, was semipermeabel bedeutet und wovon die Durchlässigkeit abhängt.",
+       "Du kannst einfache und erleichterte Diffusion unterscheiden.",
+       "Du kannst die Richtung des Wasserflusses bei der Osmose vorhersagen.",
+       "Du kannst Turgor, Plasmolyse und das Platzen roter Blutkörperchen osmotisch erklären."
+      ]
+     },
+     "keyPoints": [
+      "Semipermeabel = halbdurchlässig (lat. semi = halb, permeare = hindurchgehen).",
+      "Die Durchlässigkeit hängt v. a. von Molekülgrösse, Polarität und Ladung ab.",
+      "Diffusion: Teilchen wandern entlang des Konzentrationsgefälles von hoch nach tief, ohne Energieaufwand.",
+      "Einfache Diffusion: direkt durch die Lipiddoppelschicht (z. B. O₂, CO₂, Harnstoff). Je fettlöslicher, desto schneller.",
+      "Erleichterte Diffusion: polare Stoffe und Ionen nutzen Kanal- oder Carrierproteine; keine Stoffwechselenergie nötig.",
+      "Osmose: Wasser diffundiert durch eine semipermeable Membran zur Seite mit höherer Konzentration gelöster Teilchen.",
+      "Aquaporine sind Kanalproteine für Wasser.",
+      "Isotonisch = gleiche Wirkung wie Blutplasma (z. B. 0,9 % NaCl). In destilliertem Wasser (stark hypoton) platzen rote Blutkörperchen."
+     ],
+     "examples": [
+      {
+       "concept": "Einfache Diffusion",
+       "example": "O₂ und CO₂ sind klein und unpolar. Sie gelangen direkt durch die Lipiddoppelschicht in die Zelle oder hinaus."
+      },
+      {
+       "concept": "Osmose im Alltag",
+       "example": "Kirschen platzen nach Regen: Ihr Inneres ist zuckerreich, das Regenwasser verdünnt. Wasser strömt in die Frucht."
+      },
+      {
+       "concept": "Turgorverlust",
+       "example": "Salatsauce entzieht den Blättern Wasser. Der Salat verliert seinen Turgor und wird schlaff."
+      },
+      {
+       "concept": "Isotonische Infusion",
+       "example": "Infusionen enthalten 0,9 % Kochsalz. So schaden sie den Blutzellen nicht."
+      },
+      {
+       "concept": "Konservieren",
+       "example": "Zuckern oder Salzen entzieht Lebensmitteln Wasser. Mikroorganismen können sich dann nicht vermehren."
+      },
+      {
+       "concept": "Kontraktile Vakuole",
+       "example": "Einzeller im Süsswasser nehmen ständig Wasser durch Osmose auf. Eine kontraktile Vakuole pumpt es wieder hinaus."
+      }
+     ],
+     "story": {
+      "title": "Die Wächterin der Zelle",
+      "setting": "Du bist eine Membran-Inspektorin und kontrollierst, was die Grenze einer Zelle passiert.",
+      "ending": "Am Abend weisst du: Die Membran ist kein starrer Zaun, sondern ein wählerischer Türsteher. Wasser folgt immer den gelösten Teilchen.",
+      "scenes": [
+       {
+        "heading": "Am Grenzposten",
+        "narration": [
+         "Deine Grenze ist eine Lipiddoppelschicht. Innen ist sie hydrophob. Fettlösliche Moleküle schlüpfen leicht hindurch.",
+         "Ein O₂-Molekül klopft an. Es ist klein und unpolar."
+        ],
+        "challenge": {
+         "prompt": "Wie gelangt O₂ in die Zelle?",
+         "options": [
+          "Mit einer ATP-betriebenen Pumpe",
+          "Durch einfache Diffusion durch die Lipiddoppelschicht",
+          "Nur durch Endocytose"
+         ],
+         "answer": 1,
+         "explain": "Kleine, unpolare Moleküle wie O₂ diffundieren direkt durch die Lipiddoppelschicht.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Geladene Besucher",
+        "narration": [
+         "Nun kommt ein Na⁺-Ion mit seiner Wasserhülle. Der hydrophobe Kern stösst es ab.",
+         "Zum Glück gibt es Kanalproteine: wassergefüllte Poren für schnelle Passage."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst diese Art des passiven Transports mit Kanal- oder Carrierproteinen?",
+         "options": [
+          "Erleichterte Diffusion",
+          "Primär aktiver Transport",
+          "Exocytose"
+         ],
+         "answer": 0,
+         "explain": "Ionen und polare Stoffe brauchen Kanal- oder Carrierproteine, aber keine Stoffwechselenergie: erleichterte Diffusion.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Wasser drängt",
+        "narration": [
+         "Draussen regnet es. Du arbeitest jetzt in einer Kirsche. Drinnen viel Zucker, draussen fast reines Wasser.",
+         "Der Zucker kann die Haut nicht passieren, Wasser schon."
+        ],
+        "challenge": {
+         "prompt": "In welche Richtung fliesst das Wasser?",
+         "options": [
+          "Aus der Kirsche hinaus",
+          "Gar nicht, Wasser braucht ATP",
+          "In die Kirsche hinein, zur höheren Zuckerkonzentration"
+         ],
+         "answer": 2,
+         "explain": "Bei der Osmose fliesst Wasser zur Seite mit mehr gelösten Teilchen. Die Kirsche platzt.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Im Salat",
+        "narration": [
+         "Nächster Einsatz: ein Salatblatt. Die Zellwand hält hohen Innendruck aus, den Turgor.",
+         "Jemand giesst Salatsauce darüber. Draussen ist die Konzentration plötzlich viel höher."
+        ],
+        "challenge": {
+         "prompt": "Was passiert mit den Blattzellen?",
+         "options": [
+          "Sie nehmen Wasser auf und platzen",
+          "Sie verlieren Wasser, die Membran löst sich von der Wand: Plasmolyse",
+          "Nichts, Pflanzenzellen sind wasserdicht"
+         ],
+         "answer": 1,
+         "explain": "Wasser strömt hinaus. Die Zellmembran zieht sich von der Zellwand zurück (Plasmolyse), der Salat wird schlaff.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Im Spital",
+        "narration": [
+         "Letzter Einsatz: im Blut. Rote Blutkörperchen haben keine Zellwand.",
+         "Ein Arzt fragt, welche Lösung er infundieren soll."
+        ],
+        "challenge": {
+         "prompt": "Welche Lösung ist richtig?",
+         "options": [
+          "Destilliertes Wasser",
+          "Konzentrierte Zuckerlösung",
+          "0,9 % Kochsalzlösung (isotonisch)"
+         ],
+         "answer": 2,
+         "explain": "0,9 % NaCl ist isotonisch zum Blutplasma. In destilliertem Wasser würden die Blutzellen Wasser aufnehmen und platzen.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Semipermeable Membran",
+       "definition": "Halbdurchlässige Trennschicht: lässt manche Stoffe passieren, andere nicht."
+      },
+      {
+       "term": "Diffusion",
+       "definition": "Bewegung von Teilchen von hoher zu niedriger Konzentration bis zum Ausgleich; passiv."
+      },
+      {
+       "term": "Einfache Diffusion",
+       "definition": "Passage direkt durch die Lipiddoppelschicht, z. B. O₂, CO₂, Harnstoff."
+      },
+      {
+       "term": "Erleichterte Diffusion",
+       "definition": "Passiver Transport polarer Stoffe oder Ionen mithilfe von Kanal- oder Carrierproteinen."
+      },
+      {
+       "term": "Osmose",
+       "definition": "Diffusion von Wasser durch eine semipermeable Membran entlang seines Konzentrationsgefälles."
+      },
+      {
+       "term": "Aquaporin",
+       "definition": "Kanalprotein, durch das Wasser die Membran passiert."
+      },
+      {
+       "term": "Osmotischer Druck",
+       "definition": "Druckunterschied, der durch den Wassereinstrom auf der konzentrierteren Seite entsteht; hängt von der Teilchenzahl ab."
+      },
+      {
+       "term": "Turgor",
+       "definition": "Innendruck einer Pflanzenzelle gegen die Zellwand."
+      },
+      {
+       "term": "Plasmolyse",
+       "definition": "Die Zellmembran löst sich von der Zellwand, weil Wasser die Zelle verlässt."
+      },
+      {
+       "term": "Isotonisch",
+       "definition": "Gleiche osmotische Wirkung wie die Zelle bzw. das Blutplasma, z. B. 0,9 % NaCl."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Osmose ist ein Sonderfall der Diffusion.",
+       "isTrue": true,
+       "explain": "Bei der Osmose diffundiert Wasser durch eine semipermeable Membran."
+      },
+      {
+       "statement": "Bei der Diffusion braucht die Zelle ATP.",
+       "isTrue": false,
+       "explain": "Diffusion ist passiv und läuft ohne zugeführte Energie."
+      },
+      {
+       "statement": "Je fettlöslicher ein Molekül, desto schneller diffundiert es durch die Membran.",
+       "isTrue": true,
+       "explain": "Das Innere der Lipiddoppelschicht ist hydrophob."
+      },
+      {
+       "statement": "Ionen diffundieren leicht direkt durch die Lipiddoppelschicht.",
+       "isTrue": false,
+       "explain": "Ionen sind geladen und haben eine Wasserhülle; sie brauchen Kanäle oder Carrier."
+      },
+      {
+       "statement": "Bei der Osmose fliesst Wasser zur Seite mit der niedrigeren Konzentration gelöster Stoffe.",
+       "isTrue": false,
+       "explain": "Wasser fliesst zur Seite mit der höheren Konzentration gelöster Stoffe."
+      },
+      {
+       "statement": "Aquaporine sind Kanalproteine für Wasser.",
+       "isTrue": true,
+       "explain": "Die Zelle reguliert mit ihnen Wasseraufnahme und -abgabe."
+      },
+      {
+       "statement": "Rote Blutkörperchen platzen in destilliertem Wasser.",
+       "isTrue": true,
+       "explain": "Das Wasser ist stark hypoton; sie nehmen unkontrolliert Wasser auf."
+      },
+      {
+       "statement": "Pflanzenzellen platzen leichter als rote Blutkörperchen.",
+       "isTrue": false,
+       "explain": "Die Zellwand lässt Pflanzenzellen viel höheren Innendruck (Turgor) aushalten."
+      },
+      {
+       "statement": "Bei der Plasmolyse löst sich die Zellmembran von der Zellwand.",
+       "isTrue": true,
+       "explain": "Wasser verlässt die Zelle, der Protoplast schrumpft."
+      },
+      {
+       "statement": "Der osmotische Druck hängt von der Art, nicht von der Anzahl der gelösten Teilchen ab.",
+       "isTrue": false,
+       "explain": "Er hängt von der Anzahl gelöster Teilchen ab (kolligative Eigenschaft)."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wovon hängt die Durchlässigkeit einer Biomembran vor allem ab?",
+       "options": [
+        "Farbe und Geruch",
+        "Molekülgrösse, Polarität und Ladung",
+        "Nur vom Gewicht",
+        "Von der Tageszeit"
+       ],
+       "answer": 1,
+       "explain": "Grösse, Polarität und Ladung entscheiden."
+      },
+      {
+       "question": "Welches Molekül passiert die Lipiddoppelschicht durch einfache Diffusion?",
+       "options": [
+        "CO₂",
+        "Na⁺",
+        "Glucose",
+        "Ein Protein"
+       ],
+       "answer": 0,
+       "explain": "CO₂ ist klein und unpolar."
+      },
+      {
+       "question": "Was ist Osmose?",
+       "options": [
+        "Transport gegen das Gefälle mit ATP",
+        "Aufnahme grosser Partikel in Vesikeln",
+        "Diffusion von Wasser durch eine semipermeable Membran",
+        "Diffusion von Zucker durch die Zellwand"
+       ],
+       "answer": 2,
+       "explain": "Osmose ist die Wasserdiffusion durch eine semipermeable Membran."
+      },
+      {
+       "question": "Warum werden Kirschen nach Regen rissig?",
+       "options": [
+        "Regenwasser enthält Säure",
+        "Wasser strömt in die zuckerreiche Frucht",
+        "Zucker strömt aus der Frucht",
+        "Die Kälte sprengt sie"
+       ],
+       "answer": 1,
+       "explain": "Wasser folgt der höheren Konzentration gelöster Stoffe."
+      },
+      {
+       "question": "Was unterscheidet einen Kanal von einem Carrier?",
+       "options": [
+        "Der Kanal braucht ATP",
+        "Der Carrier bildet eine wassergefüllte Pore",
+        "Es gibt keinen Unterschied",
+        "Der Kanal bildet eine Pore, der Carrier bindet den Stoff und ändert seine Form"
+       ],
+       "answer": 3,
+       "explain": "Kanal = Pore, schnell. Carrier = Bindung und Formänderung."
+      },
+      {
+       "question": "Wie verhindern Süsswasser-Einzeller, dass sie zu viel Wasser aufnehmen?",
+       "options": [
+        "Mit einer kontraktilen Vakuole",
+        "Mit einer Zellwand aus Zucker",
+        "Sie trinken Salzwasser",
+        "Durch Plasmolyse"
+       ],
+       "answer": 0,
+       "explain": "Die kontraktile Vakuole pumpt eingeströmtes Wasser hinaus."
+      },
+      {
+       "question": "Warum konserviert Salzen Lebensmittel?",
+       "options": [
+        "Salz tötet alles chemisch ab",
+        "Salz entzieht Wasser, Mikroorganismen vermehren sich nicht",
+        "Salz liefert ATP",
+        "Salz verschliesst die Membranen"
+       ],
+       "answer": 1,
+       "explain": "Osmotischer Wasserentzug hemmt Mikroorganismen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Eine Membran, die manche Stoffe durchlässt und andere nicht, heisst ___.",
+       "answer": "semipermeabel",
+       "hint": "lat. 'halb durchlässig'"
+      },
+      {
+       "sentence": "Bei der Diffusion wandern Teilchen von hoher zu ___ Konzentration.",
+       "answer": "niedriger",
+       "hint": "Gegenteil von hoch"
+      },
+      {
+       "sentence": "Wasser passiert die Membran durch Kanalproteine namens ___.",
+       "answer": "Aquaporine",
+       "hint": "Aqua = Wasser"
+      },
+      {
+       "sentence": "Der Innendruck einer Pflanzenzelle gegen die Zellwand heisst ___.",
+       "answer": "Turgor",
+       "hint": "Macht den Salat knackig"
+      },
+      {
+       "sentence": "Löst sich die Zellmembran wegen Wasserverlust von der Zellwand, spricht man von ___.",
+       "answer": "Plasmolyse",
+       "hint": "Plasma + Lyse"
+      },
+      {
+       "sentence": "Eine 0,9-prozentige Kochsalzlösung ist ___ zum Blutplasma.",
+       "answer": "isotonisch",
+       "hint": "iso = gleich"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne: Was passiert in einem Salatblatt unter Salatsauce?",
+       "items": [
+        "Aussen ist die Konzentration gelöster Stoffe höher",
+        "Wasser strömt durch Osmose aus den Zellen",
+        "Die Zellmembran löst sich von der Zellwand (Plasmolyse)",
+        "Der Turgor sinkt, das Blatt wird schlaff"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Eine Membran lässt Wasser durch, Saccharose nicht. Links 0,1 mol/l, rechts 0,5 mol/l Saccharose. Was geschieht?",
+       "options": [
+        "Saccharose wandert nach links",
+        "Nichts",
+        "Wasser wandert nach links",
+        "Wasser wandert nach rechts"
+       ],
+       "answer": 3,
+       "explain": "Wasser fliesst zur Seite mit mehr gelösten Teilchen, also nach rechts."
+      },
+      {
+       "question": "Warum diffundieren Ionen kaum durch die Lipiddoppelschicht?",
+       "options": [
+        "Sie sind zu schwer",
+        "Sie sind geladen und von einer Wasserhülle umgeben; der hydrophobe Kern stösst sie ab",
+        "Sie sind unpolar",
+        "Die Membran hat keine Proteine"
+       ],
+       "answer": 1,
+       "explain": "Ladung und Hydrathülle verhindern die Passage durch das hydrophobe Innere."
+      },
+      {
+       "question": "Welche Aussage zur erleichterten Diffusion stimmt?",
+       "options": [
+        "Sie verläuft gegen das Konzentrationsgefälle",
+        "Sie braucht ATP",
+        "Sie nutzt Membranproteine, verläuft aber mit dem Gefälle",
+        "Sie betrifft nur O₂"
+       ],
+       "answer": 2,
+       "explain": "Erleichterte Diffusion ist passiv, nutzt aber Kanäle oder Carrier."
+      },
+      {
+       "question": "Warum werden Infusionen mit 0,9 % NaCl gegeben?",
+       "options": [
+        "Sie sind isotonisch und schädigen Blutzellen nicht",
+        "Sie liefern Energie",
+        "Sie lassen die Zellen schrumpfen",
+        "Sie erhöhen den Turgor"
+       ],
+       "answer": 0,
+       "explain": "Isotonisch = keine schädliche Wasserbewegung."
+      },
+      {
+       "question": "Pflanzenzellen in reinem Wasser platzen nicht, rote Blutkörperchen schon. Warum?",
+       "options": [
+        "Pflanzenzellen haben keine Membran",
+        "Rote Blutkörperchen haben Aquaporine, Pflanzen nicht",
+        "Pflanzenzellen nehmen kein Wasser auf",
+        "Die Zellwand hält einen hohen Innendruck (Turgor) aus"
+       ],
+       "answer": 3,
+       "explain": "Die Zellwand fängt den Druck ab."
+      },
+      {
+       "question": "Wovon hängt der osmotische Druck einer Lösung ab?",
+       "options": [
+        "Von der Anzahl gelöster Teilchen",
+        "Von der Farbe der Lösung",
+        "Nur von der Molekülmasse",
+        "Vom ATP-Gehalt"
+       ],
+       "answer": 0,
+       "explain": "Er ist eine kolligative Eigenschaft."
+      },
+      {
+       "question": "NaCl hat bei gleicher Stoffmengenkonzentration einen grösseren osmotischen Effekt als Glucose. Warum?",
+       "options": [
+        "NaCl ist schwerer",
+        "NaCl zerfällt in zwei Ionen, es entstehen doppelt so viele Teilchen",
+        "Glucose ist unpolar",
+        "NaCl braucht ATP"
+       ],
+       "answer": 1,
+       "explain": "Salze dissoziieren; für NaCl ist der Van-'t-Hoff-Faktor i = 2."
+      },
+      {
+       "question": "Wie trägt Osmose zur Wasserversorgung einer Pflanze bei?",
+       "options": [
+        "Sie spaltet ATP in der Wurzel",
+        "Gar nicht",
+        "Sie erzeugt den Wurzeldruck, der Wasser nach oben treibt",
+        "Sie transportiert Zucker in die Blätter"
+       ],
+       "answer": 2,
+       "explain": "Wurzeldruck entsteht osmotisch, zusammen mit Transpirationssog und Kapillarkräften."
+      },
+      {
+       "question": "Was macht die Umkehrosmose?",
+       "options": [
+        "Sie presst Wasser mit Druck gegen das Konzentrationsgefälle",
+        "Sie lässt Salz durch die Membran wandern",
+        "Sie ist dasselbe wie Diffusion",
+        "Sie erwärmt das Wasser"
+       ],
+       "answer": 0,
+       "explain": "So kann man z. B. Trinkwasser entsalzen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    },
+    {
+     "title": "Aktiver Transport und seine Bedeutung für die Zelle",
+     "emoji": "⚡",
+     "lernziele": [
+      "biologie-07"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Aktiver Transport: Definition, primär, sekundär, tertiär, Uniport/Symport/Antiport, Cytose"
+      },
+      {
+       "source": 1,
+       "location": "Semipermeable Membran: aktiver Transport, FAQ"
+      }
+     ],
+     "overview": [
+      "Beim **aktiven Transport** bringt die Zelle Stoffe **gegen** ihr Konzentrationsgefälle über die Membran. Dafür braucht sie Energie und Transportproteine.",
+      "**Primär aktiv**: Die Energie stammt direkt aus der Spaltung von **ATP** in ADP und Phosphat. Bestes Beispiel: die Natrium-Kalium-Pumpe.",
+      "**Sekundär aktiv**: Ein bereits aufgebautes Gefälle (meist Na⁺) treibt den Transport eines zweiten Stoffes an. ATP wird dabei nicht direkt gespalten.",
+      "Grosse Teilchen wie Proteine verpackt die Zelle in Vesikel: **Endocytose** (hinein) und **Exocytose** (hinaus). Auch das ist aktiver Transport."
+     ],
+     "intro": {
+      "hook": "Stell dir vor, du müsstest Wasser bergauf tragen. Genau das macht die Natrium-Kalium-Pumpe – ununterbrochen, in jeder Zelle.",
+      "why": "Aktiver Transport hält die Ionenverteilung der Zelle aufrecht. Ohne ihn gäbe es kein Ruhepotential und keine Nährstoffaufnahme gegen das Gefälle.",
+      "goals": [
+       "Du kannst aktiven und passiven Transport vergleichen.",
+       "Du kannst den Ablauf der Natrium-Kalium-Pumpe beschreiben.",
+       "Du kannst primär und sekundär aktiven Transport unterscheiden.",
+       "Du kannst Uniport, Symport und Antiport mit Beispielen erklären."
+      ]
+     },
+     "keyPoints": [
+      "Aktiver Transport: gegen das Konzentrationsgefälle, mit Energie, durch Transportproteine.",
+      "Primär aktiv: Energie aus ATP-Hydrolyse (ATP → ADP + Phosphat).",
+      "Natrium-Kalium-Pumpe: pro Zyklus 3 Na⁺ hinaus, 2 K⁺ hinein, 1 ATP gespalten.",
+      "Die Pumpe erhält das Ruhepotential: viel Na⁺ aussen, viel K⁺ innen.",
+      "Sekundär aktiv: nutzt ein Gefälle, das vorher primär aktiv aufgebaut wurde (z. B. Na⁺-Ca²⁺-Austauscher).",
+      "Uniport: ein Stoff, eine Richtung. Symport: zwei Stoffe, gleiche Richtung. Antiport: zwei Stoffe, entgegengesetzt.",
+      "Endo- und Exocytose transportieren grosse Teilchen in Vesikeln und sind aktiv."
+     ],
+     "examples": [
+      {
+       "concept": "Primär aktiv",
+       "example": "Die Natrium-Kalium-Pumpe spaltet ATP und pumpt 3 Na⁺ hinaus und 2 K⁺ hinein."
+      },
+      {
+       "concept": "Sekundär aktiv (Antiport)",
+       "example": "Der Natrium-Calcium-Austauscher lässt 3 Na⁺ einströmen und pumpt dabei 1 Ca²⁺ hinaus."
+      },
+      {
+       "concept": "Symport",
+       "example": "Beim Natrium-Glucose-Symport gelangen Na⁺ und Glucose gemeinsam in die Zelle."
+      },
+      {
+       "concept": "Tertiär aktiv",
+       "example": "Der Peptidtransporter im Darm nutzt einen Protonengradienten, um Di- und Tripeptide aufzunehmen."
+      },
+      {
+       "concept": "Cytose",
+       "example": "Proteine oder Polysaccharide sind zu gross für Transportproteine. Die Zelle nimmt sie in Vesikeln auf oder gibt sie so ab."
+      }
+     ],
+     "story": {
+      "title": "Schicht an der Pumpe",
+      "setting": "Du bist eine Natrium-Kalium-Pumpe in der Membran einer Nervenzelle.",
+      "ending": "Nach tausenden Zyklen ist das Gefälle stabil. Die Nervenzelle ist bereit – dank dir und deinem ATP.",
+      "scenes": [
+       {
+        "heading": "Bergauf",
+        "narration": [
+         "Aussen schwimmt schon viel Na⁺. Trotzdem sollst du noch mehr hinausbringen.",
+         "Das geht nur gegen das Gefälle."
+        ],
+        "challenge": {
+         "prompt": "Was brauchst du dafür?",
+         "options": [
+          "Nichts, Diffusion reicht",
+          "Energie aus ATP",
+          "Eine Zellwand"
+         ],
+         "answer": 1,
+         "explain": "Transport gegen das Gefälle ist aktiv und braucht Energie, hier aus ATP.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Beladen",
+        "narration": [
+         "Du bist nach innen geöffnet und bindest Na⁺ aus dem Cytoplasma.",
+         "Dann bindet ATP und wird gespalten. Du änderst deine Form und öffnest dich nach aussen."
+        ],
+        "challenge": {
+         "prompt": "Wie viele Na⁺ bindest du pro Zyklus?",
+         "options": [
+          "2",
+          "1",
+          "3"
+         ],
+         "answer": 2,
+         "explain": "Pro Zyklus werden 3 Na⁺ hinausgepumpt.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Rückfracht",
+        "narration": [
+         "Draussen lässt du Na⁺ los. Nun binden K⁺-Ionen. Die Phosphatgruppe löst sich ab.",
+         "Du kehrst in die Ausgangsform zurück und gibst K⁺ ins Zellinnere ab."
+        ],
+        "challenge": {
+         "prompt": "Wie viele K⁺ transportierst du hinein?",
+         "options": [
+          "2",
+          "3",
+          "4"
+         ],
+         "answer": 0,
+         "explain": "3 Na⁺ hinaus, 2 K⁺ hinein, pro gespaltenem ATP.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Nachbar",
+        "narration": [
+         "Neben dir arbeitet der Natrium-Calcium-Austauscher. Er spaltet kein ATP.",
+         "Er lässt 3 Na⁺ dem Gefälle folgend einströmen und schiebt dabei 1 Ca²⁺ hinaus."
+        ],
+        "challenge": {
+         "prompt": "Welche Transportform ist das?",
+         "options": [
+          "Einfache Diffusion",
+          "Sekundär aktiver Transport im Antiport",
+          "Primär aktiver Transport im Uniport"
+         ],
+         "answer": 1,
+         "explain": "Er nutzt dein Na⁺-Gefälle und bewegt zwei Stoffe in entgegengesetzte Richtungen.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Warum das alles?",
+        "narration": [
+         "Dein Chef, die Nervenzelle, braucht eine konstante Ionenverteilung: viel Na⁺ aussen, viel K⁺ innen."
+        ],
+        "challenge": {
+         "prompt": "Was hältst du damit aufrecht?",
+         "options": [
+          "Den Turgor",
+          "Die Plasmolyse",
+          "Das Ruhepotential"
+         ],
+         "answer": 2,
+         "explain": "Die Natrium-Kalium-Pumpe erhält das Ruhepotential.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Aktiver Transport",
+       "definition": "Transport über die Biomembran gegen ein Konzentrations- oder elektrochemisches Gefälle unter Energieverbrauch."
+      },
+      {
+       "term": "Primär aktiver Transport",
+       "definition": "Energie stammt direkt aus der ATP-Hydrolyse."
+      },
+      {
+       "term": "Sekundär aktiver Transport",
+       "definition": "Nutzt ein zuvor primär aktiv aufgebautes Konzentrationsgefälle, um einen zweiten Stoff zu transportieren."
+      },
+      {
+       "term": "Natrium-Kalium-Pumpe",
+       "definition": "Transportprotein, das pro ATP 3 Na⁺ aus der Zelle und 2 K⁺ in die Zelle pumpt."
+      },
+      {
+       "term": "Uniport",
+       "definition": "Ein Stoff wird in eine Richtung transportiert, z. B. Glucosetransporter."
+      },
+      {
+       "term": "Symport",
+       "definition": "Zwei Stoffe werden in dieselbe Richtung transportiert, z. B. Natrium-Glucose-Symport."
+      },
+      {
+       "term": "Antiport",
+       "definition": "Zwei Stoffe werden in entgegengesetzte Richtungen transportiert, z. B. Natrium-Calcium-Austauscher."
+      },
+      {
+       "term": "Endocytose",
+       "definition": "Aktive Aufnahme grosser Teilchen in die Zelle mithilfe von Vesikeln."
+      },
+      {
+       "term": "Exocytose",
+       "definition": "Aktive Abgabe von Stoffen aus der Zelle mithilfe von Vesikeln."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Aktiver Transport verläuft gegen das Konzentrationsgefälle.",
+       "isTrue": true,
+       "explain": "Deshalb braucht er Energie."
+      },
+      {
+       "statement": "Die Natrium-Kalium-Pumpe pumpt 3 K⁺ hinaus und 2 Na⁺ hinein.",
+       "isTrue": false,
+       "explain": "Umgekehrt: 3 Na⁺ hinaus, 2 K⁺ hinein."
+      },
+      {
+       "statement": "Beim primär aktiven Transport wird ATP in ADP und Phosphat gespalten.",
+       "isTrue": true,
+       "explain": "Die frei werdende Energie treibt den Transport."
+      },
+      {
+       "statement": "Sekundär aktiver Transport ist dasselbe wie erleichterte Diffusion.",
+       "isTrue": false,
+       "explain": "Er transportiert einen Stoff gegen sein Gefälle, gekoppelt an ein energetisch aufgebautes Gefälle."
+      },
+      {
+       "statement": "Sekundär aktiver Transport ist nur möglich, weil primär aktiver Transport zuvor ein Gefälle aufbaut.",
+       "isTrue": true,
+       "explain": "Meist das Na⁺-Gefälle der Natrium-Kalium-Pumpe."
+      },
+      {
+       "statement": "Beim Symport bewegen sich zwei Stoffe in entgegengesetzte Richtungen.",
+       "isTrue": false,
+       "explain": "Das ist Antiport. Beim Symport gehen beide in dieselbe Richtung."
+      },
+      {
+       "statement": "Endocytose und Exocytose sind passive Vorgänge.",
+       "isTrue": false,
+       "explain": "Beide sind aktiver Transport."
+      },
+      {
+       "statement": "Die Natrium-Kalium-Pumpe erhält das Ruhepotential von Nervenzellen.",
+       "isTrue": true,
+       "explain": "Sie hält viel Na⁺ aussen und viel K⁺ innen."
+      },
+      {
+       "statement": "Der Natrium-Calcium-Austauscher lässt 3 Na⁺ hinein und bringt 1 Ca²⁺ hinaus.",
+       "isTrue": true,
+       "explain": "Ein Beispiel für sekundär aktiven Antiport."
+      },
+      {
+       "statement": "Aktiver Transport kommt ohne Membranproteine aus.",
+       "isTrue": false,
+       "explain": "Er braucht Transportproteine (bzw. Vesikel bei der Cytose)."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was kennzeichnet aktiven Transport?",
+       "options": [
+        "Mit dem Gefälle, ohne Energie",
+        "Gegen das Gefälle, mit Energie",
+        "Nur Wasser wird transportiert",
+        "Er läuft nur in Pflanzen"
+       ],
+       "answer": 1,
+       "explain": "Gegen das Gefälle und unter Energieverbrauch."
+      },
+      {
+       "question": "Woher stammt die Energie beim primär aktiven Transport?",
+       "options": [
+        "Aus Licht",
+        "Aus einem Na⁺-Gefälle",
+        "Aus der ATP-Hydrolyse",
+        "Aus Osmose"
+       ],
+       "answer": 2,
+       "explain": "ATP wird in ADP und Phosphat gespalten."
+      },
+      {
+       "question": "Wie viele Ionen bewegt die Natrium-Kalium-Pumpe pro ATP?",
+       "options": [
+        "3 Na⁺ hinaus, 2 K⁺ hinein",
+        "2 Na⁺ hinaus, 3 K⁺ hinein",
+        "1 Na⁺ hinein, 1 K⁺ hinaus",
+        "3 Na⁺ hinein, 2 K⁺ hinaus"
+       ],
+       "answer": 0,
+       "explain": "3 Na⁺ hinaus, 2 K⁺ hinein."
+      },
+      {
+       "question": "Welches Beispiel zeigt einen Symport?",
+       "options": [
+        "Natrium-Calcium-Austauscher",
+        "Glucosetransporter (Uniport)",
+        "Aquaporin",
+        "Natrium-Glucose-Symport"
+       ],
+       "answer": 3,
+       "explain": "Na⁺ und Glucose gelangen gemeinsam in die Zelle."
+      },
+      {
+       "question": "Wie gelangen grosse Proteine aus der Zelle?",
+       "options": [
+        "Durch einfache Diffusion",
+        "Durch Exocytose in Vesikeln",
+        "Durch Aquaporine",
+        "Durch Osmose"
+       ],
+       "answer": 1,
+       "explain": "Zu grosse Teilchen werden in Vesikeln ausgeschleust."
+      },
+      {
+       "question": "Was nutzt der tertiär aktive Peptidtransporter im Darm?",
+       "options": [
+        "Einen Protonengradienten",
+        "Direkt ATP",
+        "Den Turgor",
+        "Lichtenergie"
+       ],
+       "answer": 0,
+       "explain": "Na⁺-Gefälle (primär) → Protonengefälle (sekundär) → Peptidaufnahme (tertiär)."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Beim aktiven Transport werden Stoffe ___ ihr Konzentrationsgefälle transportiert.",
+       "answer": "gegen",
+       "hint": "Bergauf"
+      },
+      {
+       "sentence": "Die Natrium-Kalium-Pumpe pumpt pro Zyklus drei Na⁺ hinaus und zwei ___ hinein.",
+       "answer": "K⁺",
+       "hint": "Kalium"
+      },
+      {
+       "sentence": "Beim primär aktiven Transport wird ___ in ADP und Phosphat gespalten.",
+       "answer": "ATP",
+       "hint": "Energiewährung der Zelle"
+      },
+      {
+       "sentence": "Transportieren zwei Stoffe in entgegengesetzte Richtungen, spricht man von ___.",
+       "answer": "Antiport",
+       "hint": "anti = gegen"
+      },
+      {
+       "sentence": "Die Aufnahme grosser Teilchen in Vesikeln heisst ___.",
+       "answer": "Endocytose",
+       "hint": "endo = innen"
+      },
+      {
+       "sentence": "Die Natrium-Kalium-Pumpe erhält das ___ der Nervenzelle.",
+       "answer": "Ruhepotential",
+       "hint": "Spannung im Ruhezustand"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne den Zyklus der Natrium-Kalium-Pumpe.",
+       "items": [
+        "Die Pumpe ist nach innen offen und bindet 3 Na⁺",
+        "ATP wird gespalten, die Pumpe öffnet sich nach aussen",
+        "Na⁺ wird nach aussen abgegeben, 2 K⁺ binden",
+        "Das Phosphat löst sich, die Pumpe öffnet sich nach innen und gibt K⁺ ab"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Gift hemmt die ATP-Bildung. Welcher Vorgang ist direkt betroffen?",
+       "options": [
+        "Diffusion von O₂",
+        "Osmose durch Aquaporine",
+        "Die Natrium-Kalium-Pumpe",
+        "Erleichterte Diffusion durch Ionenkanäle"
+       ],
+       "answer": 2,
+       "explain": "Die Natrium-Kalium-Pumpe ist primär aktiv und braucht ATP."
+      },
+      {
+       "question": "Die Natrium-Kalium-Pumpe fällt aus. Warum stoppt später auch der Natrium-Calcium-Austauscher?",
+       "options": [
+        "Er braucht direkt ATP",
+        "Das Na⁺-Gefälle, das ihn antreibt, wird nicht mehr aufgebaut",
+        "Er ist ein Aquaporin",
+        "Ca²⁺ diffundiert dann frei"
+       ],
+       "answer": 1,
+       "explain": "Sekundär aktiver Transport hängt vom primär aufgebauten Gefälle ab."
+      },
+      {
+       "question": "Warum gilt sekundär aktiver Transport als 'aktiv', obwohl er kein ATP direkt spaltet?",
+       "options": [
+        "Weil er mit dem Gefälle läuft",
+        "Weil er nur in Nervenzellen vorkommt",
+        "Weil er Vesikel bildet",
+        "Weil er an ein Gefälle gekoppelt ist, das zuvor unter Energieaufwand aufgebaut wurde"
+       ],
+       "answer": 3,
+       "explain": "Die Energie steckt im zuvor aufgebauten Gradienten."
+      },
+      {
+       "question": "Welche Zuordnung ist korrekt?",
+       "options": [
+        "Glucosetransporter – Uniport; Na⁺-Glucose – Symport; Na⁺-Ca²⁺ – Antiport",
+        "Glucosetransporter – Antiport; Na⁺-Glucose – Uniport; Na⁺-Ca²⁺ – Symport",
+        "Alle drei sind Uniporte",
+        "Na⁺-Ca²⁺ – Symport"
+       ],
+       "answer": 0,
+       "explain": "So ordnet die Quelle die Beispiele zu."
+      },
+      {
+       "question": "Welcher Vergleich aktiver/passiver Transport stimmt?",
+       "options": [
+        "Passiv: gegen das Gefälle",
+        "Aktiv: ATP-Verbrauch, gegen das Gefälle; passiv: kein ATP, mit dem Gefälle",
+        "Beide brauchen ATP",
+        "Aktiv: nur Wasser"
+       ],
+       "answer": 1,
+       "explain": "Treibkraft aktiv: ATP-Hydrolyse; passiv: Konzentrationsgefälle."
+      },
+      {
+       "question": "Welche Ionenverteilung erhält die Natrium-Kalium-Pumpe?",
+       "options": [
+        "Viel Na⁺ innen, viel K⁺ aussen",
+        "Gleich viel Na⁺ und K⁺ überall",
+        "Viel Na⁺ aussen, viel K⁺ innen",
+        "Nur Ca²⁺ aussen"
+       ],
+       "answer": 2,
+       "explain": "Hohe Na⁺-Konzentration aussen, hohe K⁺-Konzentration innen."
+      },
+      {
+       "question": "Welche drei Energiequellen für aktiven Transport nennt die Quelle?",
+       "options": [
+        "Licht, Wärme, Druck",
+        "ATP-Hydrolyse, Abbau eines Ladungsgefälles, Abbau eines Konzentrationsgefälles",
+        "Nur ATP",
+        "Osmose, Turgor, Diffusion"
+       ],
+       "answer": 1,
+       "explain": "Chemische Bindungsenergie, Ladungs- und Konzentrationsgefälle."
+      },
+      {
+       "question": "Welche Voraussetzungen braucht aktiver Transport laut Quelle?",
+       "options": [
+        "Eine Zellwand und Licht",
+        "Nur Wasser",
+        "Eine semipermeable Membran und genügend Energie",
+        "Einen hypotonen Aussenraum"
+       ],
+       "answer": 2,
+       "explain": "Semipermeable Membran plus Energie für die Transportproteine."
+      },
+      {
+       "question": "Warum braucht die Zelle Endocytose?",
+       "options": [
+        "Für Teilchen, die zu gross für Transportproteine sind",
+        "Um O₂ aufzunehmen",
+        "Um Wasser schneller aufzunehmen",
+        "Weil Ionen sonst nicht passen"
+       ],
+       "answer": 0,
+       "explain": "Makromoleküle wie Proteine werden in Vesikeln aufgenommen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    }
+   ]
+  }
+ ]
+}

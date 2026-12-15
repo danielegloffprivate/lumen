@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Le vocabulaire de base du français","emoji":"📚","summary":"Ce qu'est un vocabulaire de base, comment on l'a établi pour le français (le français fondamental) et pourquoi quelques mots fréquents couvrent une grande partie de la langue (loi de Zipf).","sources":[{"kind":"url","name":"Français fondamental — Wikipédia","url":"https://fr.wikipedia.org/wiki/Fran%C3%A7ais_fondamental"},{"kind":"url","name":"Loi de Zipf — Wikipédia","url":"https://fr.wikipedia.org/wiki/Loi_de_Zipf"}]},
+"groups":[{"title":"Maîtriser le vocabulaire de base","blocks":[{
+"title":"Le vocabulaire de base : peu de mots, beaucoup d'effet","emoji":"🧱","lernziele":["zweitsprache-10"],
+"sources":[{"source":1,"location":"Définition, chiffres, historique"},{"source":2,"location":"Énoncé et exemples"}],
+"overview":[
+"Un vocabulaire de base, c'est un **noyau de mots** qu'on utilise tout le temps. À l'oral comme à l'écrit. Dans presque toutes les situations.",
+"Pour le français, ce noyau a un nom : le **français fondamental**. Il a été élaboré au début des années 1950 pour enseigner le français aux étrangers. Ses auteurs : Georges Gougenheim, René Michea, Paul Rivenc et Aurélien Sauvageot.",
+"Le noyau compte environ **1 000 mots**. Dedans : 270 mots grammaticaux, 380 noms, 200 verbes, 100 adjectifs et 50 mots divers. Le premier degré (F.F.1) a moins de 1 500 mots. Le second (F.F.2) en a environ 1 700.",
+"On distingue deux sortes de mots. Les mots **fréquents** reviennent sans cesse. Les mots **disponibles** surgissent quand le sujet l'exige, par exemple « fourchette » quand on parle de repas.",
+"Pourquoi si peu de mots suffisent ? La **loi de Zipf** l'explique. Le mot le plus fréquent revient environ deux fois plus souvent que le 2e, trois fois plus que le 3e. Les premiers mots du classement font donc une énorme part du travail."
+],
+"intro":{"hook":"Un adulte connaît environ 20 000 mots. Pourtant, un noyau d'environ 1 000 mots suffit pour se débrouiller dans beaucoup de situations.","why":"Maîtriser la base, c'est comprendre l'essentiel d'un texte ou d'une conversation. Et c'est la condition pour bien utiliser ensuite les mots plus rares.","goals":["Tu peux expliquer ce qu'est le français fondamental et qui l'a créé.","Tu peux distinguer vocabulaire fréquent et vocabulaire disponible.","Tu peux expliquer avec la loi de Zipf pourquoi les mots fréquents sont si importants."]},
+"keyPoints":[
+"Le français fondamental est une liste de mots et de règles pour enseigner le français aux étrangers.",
+"Il date du début des années 1950 ; Gougenheim, Michea, Rivenc et Sauvageot en sont les auteurs.",
+"Le noyau compte environ 1 000 mots, dont 270 mots grammaticaux.",
+"Vocabulaire fréquent = mots d'usage constant ; vocabulaire disponible = mots mobilisés selon le besoin.",
+"Loi de Zipf : fréquence d'un mot = K / rang. Le 1er mot revient environ deux fois plus que le 2e.",
+"Conclusion pratique : apprendre d'abord les mots les plus fréquents rapporte le plus."
+],
+"examples":[
+{"concept":"Mots grammaticaux","example":"Des petits mots comme « le », « de », « et » ou « à » apparaissent dans presque chaque phrase. Ils forment 270 des 1 000 mots du noyau."},
+{"concept":"Vocabulaire disponible","example":"Tu ne dis pas « fourchette » tous les jours. Mais au restaurant, le mot te vient tout de suite. C'est un mot disponible."},
+{"concept":"Loi de Zipf","example":"Si le mot n° 1 d'un texte apparaît 8 000 fois, la loi prévoit environ 4 000 fois pour le n° 2 et environ 800 fois pour le n° 10."},
+{"concept":"Français facile","example":"RFI diffuse chaque jour un Journal en français facile de dix minutes. Il utilise environ 300 mots."}
+],
+"story":{"title":"Une semaine à Lausanne","setting":"Tu passes une semaine d'échange à Lausanne. Ton objectif : t'en sortir en français avec les mots de base.","ending":"Bilan : tu as compris presque tout ce qu'on te disait. Pas grâce à des mots rares, mais grâce à un noyau bien maîtrisé.","scenes":[
+{"heading":"Le premier matin","narration":["Ta famille d'accueil parle vite. Mais tu repères partout les mêmes petits mots : « le », « de », « et », « à ».","Ce sont des mots grammaticaux. Ils tiennent la phrase ensemble."],"challenge":{"prompt":"Combien de mots grammaticaux compte le noyau du français fondamental ?","options":["50","270","1 000"],"answer":1,"explain":"Le noyau d'environ 1 000 mots contient 270 mots grammaticaux."}},
+{"heading":"Au restaurant","narration":["Le serveur te demande si tu veux une fourchette ou des baguettes.","Tu n'utilises presque jamais ce mot. Pourtant, ici, il te vient immédiatement."],"challenge":{"prompt":"Quel type de vocabulaire est « fourchette » dans cette scène ?","options":["Vocabulaire grammatical","Vocabulaire disponible","Vocabulaire fréquent"],"answer":1,"explain":"Un mot disponible est mobilisé quand la situation l'exige, même s'il n'est pas fréquent."}},
+{"heading":"Le cours de français","narration":["Ta prof parle d'une liste créée dans les années 1950 pour enseigner le français aux étrangers.","Elle cite quatre noms, dont celui de Georges Gougenheim."],"challenge":{"prompt":"De quelle liste parle-t-elle ?","options":["La liste Swadesh","Le Lexique 3","Le français fondamental"],"answer":2,"explain":"Le français fondamental a été élaboré au début des années 1950 par Gougenheim, Michea, Rivenc et Sauvageot."}},
+{"heading":"Le comptage","narration":["En devoir, tu comptes les mots d'un long texte. Le mot n° 1 apparaît 600 fois.","Tu veux prévoir combien de fois apparaît le mot n° 3."],"challenge":{"prompt":"Selon la loi de Zipf, environ combien de fois ?","options":["200 fois","300 fois","597 fois"],"answer":0,"explain":"f(n) = K/n : le 3e mot revient environ trois fois moins que le 1er, donc 600 / 3 = 200."}},
+{"heading":"Le soir, à la radio","narration":["Tu écoutes le Journal en français facile de RFI. Dix minutes, environ 300 mots.","Tu comprends presque tout."],"challenge":{"prompt":"Pourquoi comprends-tu autant avec si peu de mots ?","options":["Parce que les mots rares font la plus grande partie d'un texte","Parce que les mots les plus fréquents reviennent très souvent","Parce que la radio n'utilise que des noms"],"answer":1,"explain":"Selon la loi de Zipf, les premiers mots du classement reviennent beaucoup plus souvent que les autres."}}
+]},
+"terms":[
+{"term":"Vocabulaire de base","definition":"Noyau de mots utilisés constamment, à l'oral comme à l'écrit, dans presque toutes les situations."},
+{"term":"Français fondamental","definition":"Liste de mots et d'indications grammaticales élaborée dans les années 1950 pour enseigner le français aux étrangers."},
+{"term":"Vocabulaire fréquent","definition":"Mots qui reviennent sans cesse, quel que soit le sujet."},
+{"term":"Vocabulaire disponible","definition":"Mots qu'on mobilise quand la situation ou le sujet l'exige."},
+{"term":"Mot grammatical","definition":"Petit mot qui structure la phrase, comme « le », « de » ou « et »."},
+{"term":"Loi de Zipf","definition":"Loi selon laquelle la fréquence d'un mot est inversement proportionnelle à son rang : f(n) = K/n."},
+{"term":"Rang","definition":"Place d'un mot dans le classement des mots d'un texte, du plus fréquent au moins fréquent."}
+],
+"facts":[
+{"statement":"Le français fondamental a été conçu pour enseigner le français aux étrangers.","isTrue":true,"explain":"C'était son but principal, notamment pour les populations de l'Union française."},
+{"statement":"Le noyau du français fondamental compte environ 1 000 mots.","isTrue":true,"explain":"Dont 270 mots grammaticaux, 380 noms, 200 verbes, 100 adjectifs et 50 mots divers."},
+{"statement":"Selon la loi de Zipf, le 2e mot le plus fréquent revient environ deux fois moins que le 1er.","isTrue":true,"explain":"f(n) = K/n : pour n = 2, la fréquence est divisée par deux."},
+{"statement":"George Kingsley Zipf a formulé sa loi en 1932.","isTrue":true,"explain":"Jean-Baptiste Estoup y avait déjà contribué en 1912."},
+{"statement":"Le français fondamental a été créé dans les années 1990.","isTrue":false,"explain":"Il a été élaboré au début des années 1950."},
+{"statement":"Les verbes forment la plus grande catégorie du noyau de 1 000 mots.","isTrue":false,"explain":"Ce sont les noms (380), devant les mots grammaticaux (270) et les verbes (200)."},
+{"statement":"Un mot disponible est un mot qu'on utilise dans chaque phrase.","isTrue":false,"explain":"Ça, c'est un mot fréquent. Un mot disponible vient seulement quand le sujet l'exige."},
+{"statement":"Le Journal en français facile de RFI utilise environ 3 000 mots.","isTrue":false,"explain":"Il utilise environ 300 mots."}
+],
+"quiz":[
+{"question":"Qui fait partie des auteurs du français fondamental ?","options":["George Kingsley Zipf","Georges Gougenheim","Claude Shannon","Benoît Mandelbrot"],"answer":1,"explain":"Les auteurs sont Gougenheim, Michea, Rivenc et Sauvageot."},
+{"question":"Combien de verbes compte le noyau d'environ 1 000 mots ?","options":["100","380","270","200"],"answer":3,"explain":"200 verbes, à côté de 380 noms et 100 adjectifs."},
+{"question":"Que dit la loi de Zipf ?","options":["La fréquence d'un mot est égale à K divisé par son rang","Tous les mots d'un texte ont la même fréquence","Les mots longs sont les plus fréquents","La fréquence augmente avec le rang"],"answer":0,"explain":"f(n) = K/n : plus le rang est élevé, plus le mot est rare."},
+{"question":"Quel est un exemple typique de vocabulaire disponible ?","options":["« et »","« le »","« fourchette » au restaurant","« de »"],"answer":2,"explain":"Un mot disponible est mobilisé selon la situation."},
+{"question":"Combien de mots compte environ le premier degré (F.F.1) selon la citation officielle ?","options":["Environ 300","Moins de 1 500","Environ 8 774","Environ 20 000"],"answer":1,"explain":"F.F.1 : moins de 1 500 mots ; F.F.2 : environ 1 700."},
+{"question":"Quand le français fondamental a-t-il été délaissé dans l'enseignement ?","options":["Dans les années 1930","Dans les années 1950","Dans les années 1970","Jamais"],"answer":2,"explain":"Il a été délaissé dans les années 1970, avec le renouvellement des méthodes, sans être remplacé par un outil équivalent."}
+],
+"cloze":[
+{"sentence":"Le noyau du français fondamental contient 270 mots ___.","answer":"grammaticaux","hint":"Les petits mots comme « le » ou « de »."},
+{"sentence":"Un mot qui vient seulement quand le sujet l'exige fait partie du vocabulaire ___.","answer":"disponible","hint":"Le contraire de « fréquent » dans ce modèle."},
+{"sentence":"Selon la loi de Zipf, f(n) = K divisé par le ___ du mot.","answer":"rang","hint":"Sa place dans le classement."},
+{"sentence":"Le français fondamental a été élaboré au début des années ___.","answer":"1950","hint":"Juste après la Seconde Guerre mondiale."},
+{"sentence":"Le Journal en français facile de RFI dure ___ minutes.","answer":"dix","hint":"Un nombre rond, en lettres."}
+],
+"sequences":[
+{"prompt":"Classe ces catégories du noyau de 1 000 mots, de la plus grande à la plus petite.","items":["Noms (380)","Mots grammaticaux (270)","Verbes (200)","Adjectifs (100)"]}
+],
+"exam":[
+{"question":"Dans un texte, le mot n° 1 apparaît 1 200 fois. Selon la loi de Zipf, environ combien de fois apparaît le mot n° 4 ?","options":["1 196 fois","400 fois","300 fois","4 800 fois"],"answer":2,"explain":"f(n) = K/n, donc 1 200 / 4 = 300."},
+{"question":"Tu as deux semaines avant un séjour en France. Quelle stratégie suit le mieux la logique du français fondamental ?","options":["Apprendre d'abord les mots les plus fréquents","Apprendre d'abord les mots les plus longs","Apprendre un dictionnaire de 135 000 mots dans l'ordre alphabétique","Apprendre seulement des mots techniques"],"answer":0,"explain":"Le français fondamental repose sur un noyau de mots fréquents ; la loi de Zipf montre qu'ils reviennent très souvent."},
+{"question":"Une élève dit : « Je connais les 1 000 mots du noyau, donc je n'ai pas besoin d'autres mots. » Quelle réponse est la plus juste ?","options":["Elle a raison : le noyau suffit pour tout","Elle a tort : le noyau ne contient aucun verbe","Elle a raison : le français n'a que 1 000 mots","Elle a tort : il lui faut aussi un vocabulaire disponible selon les situations"],"answer":3,"explain":"Le français fondamental combine noyau fréquent et lexique disponible ; un second ensemble d'environ 1 500 mots est mobilisé selon les besoins."},
+{"question":"Pourquoi les mots grammaticaux méritent-ils une place si grande dans le noyau ?","options":["Parce qu'ils sont rares et difficiles","Parce qu'ils apparaissent dans presque chaque phrase","Parce qu'ils remplacent les verbes","Parce qu'on ne les utilise qu'à l'écrit"],"answer":1,"explain":"Le noyau vise les mots d'usage constant ; les mots grammaticaux en sont une grande part (270 sur environ 1 000)."},
+{"question":"Selon la loi de Zipf, que se passe-t-il quand le rang d'un mot est multiplié par 10 ?","options":["Sa fréquence est environ divisée par 10","Sa fréquence est multipliée par 10","Sa fréquence ne change pas","Sa fréquence est divisée par 2"],"answer":0,"explain":"f(n) = K/n : si n est multiplié par 10, f est divisée par 10."},
+{"question":"Quel ensemble de mots correspond le mieux au vocabulaire disponible d'une visite chez le médecin ?","options":["« le », « de », « et »","« fièvre », « ordonnance », « douleur »","« être », « avoir », « faire »","« un », « à », « en »"],"answer":1,"explain":"Ces mots ne sont pas fréquents partout, mais ils viennent quand le sujet est la santé."}
+]
+}]}]}

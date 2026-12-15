@@ -1,0 +1,74 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Demographische Grundbegriffe","emoji":"👥","summary":"Geburtenrate, Sterberate, Bevölkerungswachstum, Alterspyramide, demographischer Übergang und Bevölkerungsdichte kurz und klar erklärt.","sources":[
+{"kind":"url","name":"Altersstruktur – Wikipedia","url":"https://de.wikipedia.org/wiki/Altersstruktur"},
+{"kind":"url","name":"Demografischer Übergang – Wikipedia","url":"https://de.wikipedia.org/wiki/Demografischer_%C3%9Cbergang"},
+{"kind":"url","name":"Bevölkerungsentwicklung – Wikipedia","url":"https://de.wikipedia.org/wiki/Bev%C3%B6lkerungsentwicklung"},
+{"kind":"url","name":"Welt – Einwohnerzahl – Profil (Index Mundi)","url":"https://www.indexmundi.com/de/welt/einwohnerzahl_profil.html"}]},
+"groups":[{"title":"Bevölkerung: Grundbegriffe","blocks":[{
+"title":"Wie wächst und altert eine Bevölkerung?","emoji":"📊","lernziele":["geographie-16"],
+"sources":[{"source":1,"location":"Grundformen"},{"source":2,"location":"Phasenmodell"},{"source":3,"location":"Komponenten, Wachstumsraten"},{"source":4,"location":"Geburten- und Sterberate"}],
+"overview":[
+"Ob eine Bevölkerung wächst, hängt von zwei Bilanzen ab. Die **natürliche Bevölkerungsbewegung** ist Geburten minus Sterbefälle. Der **Wanderungssaldo** ist Zuwanderung minus Abwanderung. Ist die Summe positiv, spricht man von Wachstum, sonst von Rückgang.",
+"Geburten- und Sterberate misst man meist **pro 1000 Einwohner** und Jahr. Die Welt hatte 2018 geschätzt 18,2 Geburten und 7,7 Todesfälle pro 1000 Einwohner. Die Bevölkerungsdichte gibt an, wie viele **Einwohner pro km²** leben.",
+"Die Wachstumsrate wird in **Prozent pro Jahr** angegeben. Bei 2 % verdoppelt sich eine Bevölkerung in etwa 35 Jahren. Weltweit lag die Rate 1963 bei 2,27 %, 2020 unter 1 %.",
+"Die **Alterspyramide** zeigt die Bevölkerung nach Alter und Geschlecht. Links und rechts stehen Männer und Frauen, senkrecht das Alter. Ihre Form verrät viel: breite Basis heisst viele Geburten, schmale Basis heisst wenige.",
+"Der **demographische Übergang** beschreibt einen typischen Ablauf. Zuerst sinkt die Sterberate, die Geburtenrate folgt verzögert. Dazwischen wächst die Bevölkerung stark."],
+"intro":{"hook":"Nigeria hatte 2014 ein Wachstum von 2,5 %, Japan von −0,2 %. Warum schrumpft das eine Land, während das andere boomt?","why":"Mit wenigen Begriffen kannst du jede Bevölkerung lesen: ihre Zukunft, ihre Probleme, ihren Entwicklungsstand.","goals":["Du kannst Geburtenrate, Sterberate, Wachstum und Dichte erklären.","Du kannst Grundformen der Alterspyramide deuten.","Du kannst die Phasen des demographischen Übergangs beschreiben."]},
+"keyPoints":[
+"Bevölkerungsentwicklung = natürliche Bewegung (Geburten − Sterbefälle) + Wanderungssaldo.",
+"Geburten- und Sterberate: pro 1000 Einwohner und Jahr.",
+"Bevölkerungsdichte: Einwohner pro km².",
+"Alterspyramide: Alter senkrecht, Männer und Frauen links und rechts der Mittelachse.",
+"Pyramide = viele Geburten; Urne/Zwiebel = wenige Geburten, hohe Lebenserwartung, Überalterung.",
+"Demographischer Übergang: Sterberate sinkt zuerst, Geburtenrate folgt verzögert."],
+"examples":[
+{"concept":"Natürliches Wachstum","example":"Welt 2018: 18,2 Geburten minus 7,7 Todesfälle ergibt einen Überschuss von 10,5 pro 1000 Einwohner."},
+{"concept":"Verdopplungszeit","example":"Bei 3,5 % Wachstum pro Jahr verdoppelt sich eine Bevölkerung in etwa 20 Jahren, bei 1,14 % in etwa 61 Jahren."},
+{"concept":"Urnenform","example":"Deutschland hat eine urnenförmige Alterspyramide: wenige Kinder, viele ältere Menschen."},
+{"concept":"Tannenbaum-/Tropfenform","example":"Universitätsstädte haben schmale Basis, aber einen breiten Bauch bei den 20- bis 30-Jährigen, weil junge Erwachsene zuziehen."}],
+"story":{"title":"Praktikum im Statistikamt","setting":"Du machst ein Praktikum in einem Statistikamt. Jeden Tag landet ein neuer Datensatz auf deinem Tisch.","ending":"Am Ende der Woche liest du Bevölkerungsdaten wie eine Landkarte. Deine Chefin ist beeindruckt.","scenes":[
+{"heading":"Montag: Die Bilanz","narration":["Eine Stadt meldet: 900 Geburten, 1000 Sterbefälle. Gleichzeitig ziehen 400 Menschen mehr zu als weg."],"challenge":{"prompt":"Wie hat sich die Bevölkerung verändert?","options":["Sie ist um 100 geschrumpft.","Sie ist um 300 gewachsen.","Sie ist um 500 gewachsen."],"answer":1,"explain":"Natürliche Bewegung −100, Wanderungssaldo +400. Zusammen +300."}},
+{"heading":"Dienstag: Die Pyramide","narration":["Du siehst eine Alterspyramide. Unten ist sie schmal, oben bei den Älteren breit."],"challenge":{"prompt":"Welche Form ist das, und was bedeutet sie?","options":["Pyramide: viele Geburten","Glocke: Babyboom","Urne: wenige Geburten, Überalterung"],"answer":2,"explain":"Schmale Basis und breiter oberer Teil ist die Urnen- oder Zwiebelform. Sie steht für Überalterung."}},
+{"heading":"Mittwoch: Die Studentenstadt","narration":["Ein kleiner Ort hat wenige Kinder, aber sehr viele 20- bis 30-Jährige. Danach wird die Grafik wieder schmal."],"challenge":{"prompt":"Was ist die wahrscheinlichste Erklärung?","options":["Es ist eine Universitätsstadt.","Es herrscht ein Krieg.","Die Sterberate der Kinder ist hoch."],"answer":0,"explain":"Die Tannenbaum- oder Tropfenform ist typisch für Universitätsstädte und Innenstädte, die junge Erwachsene anziehen."}},
+{"heading":"Donnerstag: Das Wachstumsland","narration":["Ein Land meldet: Die Sterberate ist stark gefallen. Die Geburtenrate ist noch fast gleich hoch wie früher."],"challenge":{"prompt":"In welcher Phase des demographischen Übergangs steckt es?","options":["Phase I","Phase II","Phase IV"],"answer":1,"explain":"In Phase II sinkt die Sterberate, die Geburtenrate bleibt hoch. Der Geburtenüberschuss wächst."}},
+{"heading":"Freitag: Die Prognose","narration":["Die Chefin fragt: Ein Land wächst um 2 % pro Jahr. Wann ist es doppelt so gross?"],"challenge":{"prompt":"Was antwortest du?","options":["In etwa 20 Jahren","In etwa 61 Jahren","In etwa 35 Jahren"],"answer":2,"explain":"Bei 2 % pro Jahr liegt die Verdopplungszeit bei etwa 35 Jahren."}}]},
+"terms":[
+{"term":"Geburtenrate","definition":"Lebendgeborene pro 1000 Einwohner in einem Jahr."},
+{"term":"Sterberate","definition":"Todesfälle pro 1000 Einwohner in einem Jahr."},
+{"term":"Natürliche Bevölkerungsbewegung","definition":"Differenz zwischen Geburten und Sterbefällen."},
+{"term":"Wanderungssaldo","definition":"Differenz zwischen Zuwanderung und Abwanderung über die Grenzen eines Gebiets."},
+{"term":"Alterspyramide","definition":"Grafik der Bevölkerung nach Altersjahrgängen, getrennt nach Männern und Frauen."},
+{"term":"Demographischer Übergang","definition":"Modell: Erst sinkt die Sterberate, dann mit Verzögerung die Geburtenrate."},
+{"term":"Bevölkerungsdichte","definition":"Anzahl Einwohner pro km² Fläche."}],
+"facts":[
+{"statement":"Die Geburtenrate wird meist pro 1000 Einwohner angegeben.","isTrue":true,"explain":"Sie zählt Lebendgeborene pro 1000 Einwohner und Jahr."},
+{"statement":"Bevölkerungswachstum hängt nur von Geburten und Sterbefällen ab.","isTrue":false,"explain":"Auch der Wanderungssaldo zählt dazu."},
+{"statement":"Eine urnenförmige Alterspyramide zeigt eine überalterte Bevölkerung.","isTrue":true,"explain":"Wenige Geburten und hohe Lebenserwartung führen zur Urnenform."},
+{"statement":"Im demographischen Übergang sinkt zuerst die Geburtenrate, dann die Sterberate.","isTrue":false,"explain":"Umgekehrt: Zuerst sinkt die Sterberate, die Geburtenrate folgt verzögert."},
+{"statement":"Das weltweite Bevölkerungswachstum erreichte 1963 mit 2,27 % seinen Höchstwert.","isTrue":true,"explain":"Seither sinkt die Rate; 2020 lag sie unter 1 %."},
+{"statement":"Die Glockenform entsteht durch dauerhaft sehr hohe Sterblichkeit in allen Altersgruppen.","isTrue":false,"explain":"Die Glocke zeigt einen erneuten Anstieg der Geburten nach einer Phase niedriger Fruchtbarkeit, etwa im Babyboom um 1960."},
+{"statement":"In Phase IV des Übergangs sind Geburten- und Sterberate beide niedrig.","isTrue":true,"explain":"Die Bevölkerung wächst dann kaum noch."},
+{"statement":"Die Bevölkerungsdichte gibt Geburten pro km² an.","isTrue":false,"explain":"Sie gibt Einwohner pro km² an."}],
+"quiz":[
+{"question":"Was ist die natürliche Bevölkerungsbewegung?","options":["Zuwanderung minus Abwanderung","Geburten minus Sterbefälle","Einwohner pro km²","Geburten pro Frau"],"answer":1,"explain":"Sie ist die Differenz von Geburten und Sterbefällen."},
+{"question":"Was zeigt die senkrechte Achse einer Alterspyramide?","options":["Das Alter","Das Einkommen","Die Fläche","Die Anzahl Personen"],"answer":0,"explain":"Senkrecht steht das Alter, waagrecht die Anzahl oder der Anteil."},
+{"question":"Welche Form gilt als typisch für die ärmsten Länder mit hohen Geburtenraten?","options":["Urne","Bienenkorb","Tannenbaum","Pagode"],"answer":3,"explain":"Die Pagodenform hat eine sehr breite Basis, etwa in Nigeria oder Uganda."},
+{"question":"Was passiert in Phase III des demographischen Übergangs?","options":["Sterberate sinkt, Geburtenrate bleibt hoch","Beide Raten sind hoch","Geburtenrate sinkt, Geburtenüberschuss schrumpft","Sterberate steigt stark"],"answer":2,"explain":"In Phase III fällt die Geburtenrate, die Sterberate ist schon tief."},
+{"question":"In welcher Einheit misst man die Bevölkerungsdichte?","options":["Einwohner pro km²","Geburten pro 1000","Prozent pro Jahr","Kinder pro Frau"],"answer":0,"explain":"Dichte = Einwohner pro Quadratkilometer."},
+{"question":"Welches Land hatte 2014 ein negatives Bevölkerungswachstum?","options":["Indien","Nigeria","Japan","China"],"answer":2,"explain":"Japan lag 2014 bei −0,2 %."}],
+"cloze":[
+{"sentence":"Die Sterberate gibt Todesfälle pro ___ Einwohner und Jahr an.","answer":"1000","hint":"Eine Zahl"},
+{"sentence":"Zuwanderung minus Abwanderung nennt man ___.","answer":"Wanderungssaldo","hint":"Auch Migrationssaldo"},
+{"sentence":"Wenige Geburten und hohe Lebenserwartung führen zur ___-Form der Alterspyramide.","answer":"Urnen","hint":"Ein Gefäss"},
+{"sentence":"Im demographischen Übergang sinkt zuerst die ___.","answer":"Sterberate","hint":"Nicht die Geburtenrate"},
+{"sentence":"Bei 2 % Wachstum pro Jahr verdoppelt sich eine Bevölkerung in etwa ___ Jahren.","answer":"35","hint":"Zwischen 30 und 40"}],
+"sequences":[
+{"prompt":"Ordne die Phasen des demographischen Übergangs (Vier-Phasen-Modell).","items":["Geburten- und Sterberate hoch","Sterberate sinkt, Geburtenrate bleibt hoch","Geburtenrate sinkt, Überschuss schrumpft","Geburten- und Sterberate tief"]}],
+"exam":[
+{"question":"Ein Land hat eine Geburtenrate von 30 und eine Sterberate von 10 pro 1000. Der Wanderungssaldo ist null. Wie gross ist das natürliche Wachstum?","options":["20 pro 1000, also 2 % pro Jahr","40 pro 1000, also 4 % pro Jahr","3 pro 1000, also 0,3 %","Man kann es nicht berechnen"],"answer":0,"explain":"30 − 10 = 20 pro 1000 = 2 %. Ohne Wanderung ist das auch das Gesamtwachstum."},
+{"question":"Eine Stadt hat mehr Sterbefälle als Geburten, wächst aber trotzdem. Woran liegt das?","options":["An einer hohen Geburtenrate","An einem positiven Wanderungssaldo","An einer sinkenden Bevölkerungsdichte","An der Urnenform"],"answer":1,"explain":"Die natürliche Bewegung ist negativ. Nur Zuwanderung kann das ausgleichen."},
+{"question":"Eine Alterspyramide zeigt 55 % unter 20-Jährige. Was schliesst du daraus?","options":["Es ist ein überaltertes Industrieland.","Es ist eine Universitätsstadt.","Die Bevölkerung schrumpft.","Es handelt sich vermutlich um ein Entwicklungsland."],"answer":3,"explain":"Ein Anteil unter 20-Jähriger von 50 % oder mehr deutet meist auf ein Entwicklungsland hin."},
+{"question":"Warum wächst eine Bevölkerung in Phase II des demographischen Übergangs besonders stark?","options":["Weil die Geburtenrate steigt und die Sterberate gleich bleibt","Weil beide Raten gleich hoch sind","Weil die Sterberate sinkt, die Geburtenrate aber hoch bleibt","Weil viele Menschen auswandern"],"answer":2,"explain":"Bessere Ernährung, Hygiene und Medizin senken die Sterberate. Die Geburtenrate folgt erst später."},
+{"question":"Welche Pyramidenform ist für eine stabile Bevölkerungsgrösse ideal?","options":["Bienenkorb","Pagode","Urne","Glocke"],"answer":0,"explain":"Der Bienenkorb braucht hohe Lebenserwartung und eine Geburtenrate nahe dem Ersatzniveau von etwa 2,1 Kindern pro Frau."},
+{"question":"Eine Bevölkerung wächst um 3,5 % pro Jahr. Was bedeutet das für die Planung von Schulen?","options":["Kaum Änderungen in 60 Jahren","Die Bevölkerung verdoppelt sich in etwa 20 Jahren, es braucht schnell mehr Schulen","Die Bevölkerung halbiert sich","Nur die Dichte ändert sich, nicht die Zahl der Kinder"],"answer":1,"explain":"Bei 3,5 % liegt die Verdopplungszeit bei etwa 20 Jahren. Der Bedarf wächst schnell."}]
+}]}]}

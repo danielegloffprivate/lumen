@@ -1,0 +1,275 @@
+{
+  "format": "lumen-pack",
+  "version": 2,
+  "topic": {
+    "title": "Reflexe und willkürliche Bewegungen",
+    "emoji": "🦵",
+    "summary": "Wie ein Reflex über den Reflexbogen im Rückenmark abläuft, wie sich Eigen- und Fremdreflexe unterscheiden und wie das Gehirn dagegen eine willkürliche Bewegung plant und über die Pyramidenbahn auslöst.",
+    "sources": [
+      { "kind": "url", "name": "Reflexe – Studyflix", "url": "https://studyflix.de/biologie/reflexe-2794" },
+      { "kind": "url", "name": "Reflex – Wikipedia", "url": "https://de.wikipedia.org/wiki/Reflex" },
+      { "kind": "url", "name": "Neuro- und Muskelphysiologie: Motorik – Lecturio", "url": "https://www.lecturio.de/artikel/medizin/neuro-und-muskelphysiologie-motorik/" }
+    ]
+  },
+  "groups": [
+    {
+      "title": "Reflexe und Willkürmotorik",
+      "blocks": [
+        {
+          "title": "Reflexe: der Reflexbogen",
+          "emoji": "⚡",
+          "lernziele": ["biologie-33"],
+          "sources": [
+            { "source": 1, "location": "Definition, Reflexbogen, Eigenreflex, Fremdreflex, Arten von Reflexen" },
+            { "source": 2, "location": "Definition, Eigenreflex und Fremdreflex, unbedingte und bedingte Reflexe" },
+            { "source": 3, "location": "Reflexe, Muskelspindeln, Motoneurone" }
+          ],
+          "overview": [
+            "Ein **Reflex** ist eine unwillkürliche Reaktion auf einen Reiz. Er läuft schnell, automatisch und immer gleich ab.",
+            "Der Weg vom Rezeptor zum Muskel heisst **Reflexbogen**: Rezeptor, sensorisches Neuron, Reflexzentrum im Rückenmark, motorisches Neuron, Effektor.",
+            "Beim **Eigenreflex** liegen Reiz und Antwort im selben Organ. Er hat nur eine Synapse, ist also **monosynaptisch**. Beispiel: Kniesehnenreflex.",
+            "Beim **Fremdreflex** liegen Reiz und Antwort in verschiedenen Organen. Mehrere Synapsen sind beteiligt: **polysynaptisch**. Beispiel: Lidschlussreflex."
+          ],
+          "intro": {
+            "hook": "Du fasst an einen Kaktus. Deine Hand zuckt zurück, bevor du überhaupt 'Au!' denkst.",
+            "why": "Reflexe schützen dich jeden Tag. Ärzte prüfen sie, um Krankheiten des Nervensystems zu erkennen.",
+            "goals": [
+              "Du kannst den Reflexbogen in der richtigen Reihenfolge beschreiben.",
+              "Du kannst Eigenreflex und Fremdreflex unterscheiden.",
+              "Du kannst Beispiele für beide Reflexarten nennen.",
+              "Du kannst unbedingte und bedingte Reflexe unterscheiden."
+            ]
+          },
+          "keyPoints": [
+            "Reflexe sind unwillkürlich, schnell und stereotyp (immer gleich).",
+            "Reflexe dienen meist dem Schutz des Körpers.",
+            "Reflexbogen: Rezeptor → afferentes (sensorisches) Neuron → Reflexzentrum → efferentes (motorisches) Neuron → Effektor.",
+            "Afferent heisst 'zum ZNS hin', efferent heisst 'vom ZNS weg'.",
+            "Bei Rückenmarksreflexen wird das Signal im Rückenmark verschaltet, nicht im Grosshirn.",
+            "Eigenreflex: Sensor und Effektor im selben Organ, monosynaptisch.",
+            "Fremdreflex: Sensor und Effektor in verschiedenen Organen, polysynaptisch, über Interneurone.",
+            "Fremdreflexe sind habituierbar, Eigenreflexe nicht.",
+            "Reflexe sind die unterste Ebene der Motorik."
+          ],
+          "examples": [
+            { "concept": "Eigenreflex", "example": "Kniesehnenreflex: Ein Schlag auf die Sehne dehnt die Muskelspindeln im Oberschenkelmuskel. Derselbe Muskel zieht sich zusammen, das Bein streckt sich." },
+            { "concept": "Eigenreflex", "example": "Bizepssehnenreflex: Ein Schlag auf die Bizepssehne beugt den Unterarm." },
+            { "concept": "Fremdreflex", "example": "Lidschlussreflex: Ein Reiz an der Hornhaut lässt das Augenlid zugehen." },
+            { "concept": "Fremdreflex", "example": "Hustenreflex: Eine gereizte Schleimhaut löst Muskelanspannung aus, die Atemwege werden freigehalten." },
+            { "concept": "Bedingter Reflex", "example": "Pawlows Hunde: Ein Glockenton wurde mit Futter gekoppelt. Später löste der Ton allein die Verdauungssekrete aus." },
+            { "concept": "Frühkindlicher Reflex", "example": "Greifreflex: Druck auf die Handfläche eines Neugeborenen lässt es zugreifen." }
+          ],
+          "story": {
+            "title": "Ein Signal auf Schnellfahrt",
+            "setting": "Du bist eine Erregung. Gleich startest du in einer Fingerkuppe, die einen Kaktus berührt.",
+            "ending": "In Bruchteilen einer Sekunde ist die Hand zurück. Das Grosshirn erfährt erst danach, was passiert ist.",
+            "scenes": [
+              {
+                "heading": "Der Stich",
+                "narration": ["Ein Stachel drückt in die Haut. Schmerzrezeptoren nehmen den Reiz auf. Sie wandeln ihn in ein elektrisches Signal um. Das bist du."],
+                "challenge": { "prompt": "Welches Glied des Reflexbogens hat dich erzeugt?", "options": ["Der Effektor", "Der Rezeptor", "Das Motoneuron"], "answer": 1, "explain": "Der Rezeptor nimmt den Reiz auf und wandelt ihn in Erregung um.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Richtung Zentrale",
+                "narration": ["Du rast über eine sensorische Nervenfaser. Sie führt dich zum Rückenmark, also zum zentralen Nervensystem hin."],
+                "challenge": { "prompt": "Wie heisst eine Faser, die zum ZNS hinleitet?", "options": ["efferent", "afferent", "motorisch"], "answer": 1, "explain": "Afferent bedeutet zum ZNS hinleitend.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Umschalten im Rückenmark",
+                "narration": ["Im Rückenmark wirst du über Interneurone verschaltet. Hier liegt das Reflexzentrum. Ins Grosshirn musst du dafür nicht."],
+                "challenge": { "prompt": "Wo wird dieser Rückziehreflex verschaltet?", "options": ["Im Rückenmark", "Im Motorcortex", "Im Muskel selbst"], "answer": 0, "explain": "Das Reflexzentrum dieses Reflexes liegt im Rückenmark.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Zurück zum Arm",
+                "narration": ["Ein Motoneuron trägt dich vom Rückenmark weg zum Armmuskel. Der Muskel ist der Effektor. Er zieht sich zusammen, die Hand fliegt zurück."],
+                "challenge": { "prompt": "Reiz an der Haut, Antwort im Muskel. Was für ein Reflex ist das?", "options": ["Eigenreflex", "Fremdreflex", "Bedingter Reflex"], "answer": 1, "explain": "Rezeptor (Haut) und Effektor (Muskel) liegen in verschiedenen Organen. Das ist ein Fremdreflex.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Besuch beim Arzt",
+                "narration": ["Später klopft eine Ärztin auf deine Kniesehne. Die Muskelspindeln im Oberschenkelmuskel werden gedehnt. Derselbe Muskel streckt das Bein. Dazwischen liegt nur eine Synapse."],
+                "challenge": { "prompt": "Wie nennt man den Kniesehnenreflex?", "options": ["Polysynaptischer Fremdreflex", "Bedingter Reflex", "Monosynaptischer Eigenreflex"], "answer": 2, "explain": "Reiz und Antwort im selben Muskel, eine Synapse: monosynaptischer Eigenreflex.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Reflex", "definition": "Unwillkürliche, schnelle und stets gleichartige Reaktion auf einen Reiz, vermittelt über Nervenzellen." },
+            { "term": "Reflexbogen", "definition": "Neuronale Verbindung vom Rezeptor über das Reflexzentrum zum Effektor." },
+            { "term": "Afferent", "definition": "Zum zentralen Nervensystem hinleitend (sensorische Fasern)." },
+            { "term": "Efferent", "definition": "Vom zentralen Nervensystem wegleitend (motorische Fasern)." },
+            { "term": "Effektor", "definition": "Erfolgsorgan, das reagiert, meist ein Muskel." },
+            { "term": "Eigenreflex", "definition": "Reflex, bei dem Reiz und Antwort im selben Organ liegen; monosynaptisch." },
+            { "term": "Fremdreflex", "definition": "Reflex, bei dem Reiz und Antwort in verschiedenen Organen liegen; polysynaptisch." },
+            { "term": "Muskelspindel", "definition": "Dehnungsrezeptor im Muskel; misst Länge und Dehnungsgeschwindigkeit." },
+            { "term": "Bedingter Reflex", "definition": "Erlernter Reflex, z. B. durch klassische Konditionierung (Pawlow)." }
+          ],
+          "facts": [
+            { "statement": "Reflexe laufen unwillkürlich und immer gleich ab.", "isTrue": true, "explain": "Reflexe sind automatisch und stereotyp." },
+            { "statement": "Beim Eigenreflex sind mehrere Interneurone zwischengeschaltet.", "isTrue": false, "explain": "Der Eigenreflex ist monosynaptisch, er hat nur eine Synapse." },
+            { "statement": "Der Lidschlussreflex ist ein Fremdreflex.", "isTrue": true, "explain": "Reiz an der Hornhaut, Antwort im Lidmuskel: verschiedene Organe." },
+            { "statement": "Efferente Fasern leiten Signale zum Rückenmark hin.", "isTrue": false, "explain": "Efferent heisst vom ZNS weg. Zum ZNS hin ist afferent." },
+            { "statement": "Fremdreflexe können durch Gewöhnung (Habituation) schwächer werden.", "isTrue": true, "explain": "Fremdreflexe sind habituierbar, Eigenreflexe nicht." },
+            { "statement": "Der Kniesehnenreflex ist ein Fremdreflex.", "isTrue": false, "explain": "Er ist ein Eigenreflex: Reiz und Antwort im selben Muskel." },
+            { "statement": "Pawlows Hunde zeigten einen bedingten Reflex.", "isTrue": true, "explain": "Der Glockenton wurde erlernt mit Futter verknüpft." },
+            { "statement": "Unbedingte Reflexe müssen erst gelernt werden.", "isTrue": false, "explain": "Unbedingte Reflexe sind angeboren und bei allen Individuen einer Art gleich." },
+            { "statement": "Der Babinski-Reflex ist beim gesunden Erwachsenen normal.", "isTrue": false, "explain": "Bei Babys ist er normal, beim Erwachsenen weist er auf eine Erkrankung hin." },
+            { "statement": "Muskelspindeln sind Dehnungsrezeptoren im Muskel.", "isTrue": true, "explain": "Sie messen Muskellänge und Dehnungsgeschwindigkeit." }
+          ],
+          "quiz": [
+            { "question": "Was ist das erste Glied des Reflexbogens?", "options": ["Effektor", "Rezeptor", "Motoneuron", "Interneuron"], "answer": 1, "explain": "Der Rezeptor nimmt den Reiz auf." },
+            { "question": "Wo liegt das Reflexzentrum des Kniesehnenreflexes?", "options": ["Im Kleinhirn", "Im Motorcortex", "Im Rückenmark", "Im Knie"], "answer": 2, "explain": "Der Reflexbogen wird im Rückenmark verschaltet." },
+            { "question": "Wie viele Synapsen hat ein Eigenreflex im Reflexbogen?", "options": ["Keine", "Eine", "Zwei bis drei", "Sehr viele"], "answer": 1, "explain": "Eigenreflexe sind monosynaptisch." },
+            { "question": "Welches ist ein Fremdreflex?", "options": ["Bizepssehnenreflex", "Kniesehnenreflex", "Trizepssehnenreflex", "Hustenreflex"], "answer": 3, "explain": "Beim Hustenreflex liegen Reiz (Schleimhaut) und Antwort (Muskeln) in verschiedenen Organen." },
+            { "question": "Was leitet ein motorisches Neuron?", "options": ["Erregung vom ZNS zum Effektor", "Erregung vom Rezeptor zum ZNS", "Erregung nur innerhalb des Gehirns", "Hormone ins Blut"], "answer": 0, "explain": "Motorische Neurone sind efferent: vom ZNS zum Effektor." },
+            { "question": "Wozu dienen die meisten Reflexe?", "options": ["Zum Lernen", "Zum Schutz des Körpers", "Zur Verdauung", "Zur Planung von Bewegungen"], "answer": 1, "explain": "Reflexe schützen den Organismus meist." },
+            { "question": "Was ist ein bedingter Reflex?", "options": ["Ein angeborener Schutzreflex", "Ein Reflex nur bei Babys", "Ein erlernter Reflex", "Ein krankhafter Reflex"], "answer": 2, "explain": "Bedingte Reflexe werden erlernt, z. B. durch klassische Konditionierung." }
+          ],
+          "cloze": [
+            { "sentence": "Ein Reflex ist eine ___ Reaktion auf einen Reiz.", "answer": "unwillkürliche", "hint": "Nicht bewusst gesteuert" },
+            { "sentence": "Die Verbindung vom Rezeptor zum Effektor heisst ___.", "answer": "Reflexbogen", "hint": "Reflex-..." },
+            { "sentence": "Sensorische Fasern leiten ___ zum ZNS hin.", "answer": "afferent", "hint": "Gegenteil von efferent" },
+            { "sentence": "Der Kniesehnenreflex ist ein ___.", "answer": "Eigenreflex", "hint": "Reiz und Antwort im selben Muskel" },
+            { "sentence": "Fremdreflexe sind ___, weil mehrere Synapsen beteiligt sind.", "answer": "polysynaptisch", "hint": "poly = viele" },
+            { "sentence": "Beim Kniesehnenreflex werden die ___ im Muskel gedehnt.", "answer": "Muskelspindeln", "hint": "Dehnungsrezeptoren" }
+          ],
+          "sequences": [
+            { "prompt": "Ordne den Reflexbogen.", "items": ["Rezeptor nimmt Reiz auf", "Sensorisches (afferentes) Neuron", "Reflexzentrum im Rückenmark", "Motorisches (efferentes) Neuron", "Effektor (Muskel) reagiert"] }
+          ],
+          "exam": [
+            { "question": "Ein Arzt klopft auf die Bizepssehne und der Unterarm beugt sich. Welche Aussage stimmt?", "options": ["Fremdreflex mit vielen Interneuronen", "Eigenreflex, monosynaptisch", "Bedingter Reflex", "Willkürliche Bewegung"], "answer": 1, "explain": "Der Bizepssehnenreflex ist ein Eigenreflex: Reiz und Antwort im selben Muskel, eine Synapse." },
+            { "question": "Warum sind Eigenreflexe nicht habituierbar, Fremdreflexe aber schon? Welche Aussage passt zu den Quellen?", "options": ["Eigenreflexe stabilisieren Haltung bei Stössen und werden nicht schwächer, Fremdreflexe können bei Wiederholung abgeschwächt werden", "Eigenreflexe laufen über das Grosshirn", "Fremdreflexe sind angeboren, Eigenreflexe gelernt", "Beide sind gleich habituierbar"], "answer": 0, "explain": "Eigenreflexe unterliegen keiner Habituation; Fremdreflexe sind habituierbar." },
+            { "question": "Welche Kombination beschreibt den Lidschlussreflex korrekt?", "options": ["Eigenreflex, unbedingt", "Fremdreflex, bedingt", "Fremdreflex, unbedingt (angeboren)", "Eigenreflex, bedingt"], "answer": 2, "explain": "Reiz an der Hornhaut, Antwort am Lid: Fremdreflex. Er ist angeboren, also unbedingt." },
+            { "question": "Was passiert in einem Fremdreflex zwischen sensorischem und motorischem Neuron?", "options": ["Nichts, sie sind direkt verbunden", "Interneurone sind zwischengeschaltet", "Das Signal geht über die Pyramidenbahn", "Ein Hormon überträgt das Signal"], "answer": 1, "explain": "Polysynaptisch: Verschaltung über Interneurone." },
+            { "question": "Welcher Rezeptor löst den Kniesehnenreflex aus?", "options": ["Schmerzrezeptor der Haut", "Muskelspindel", "Sehnenorgan", "Lichtsinneszelle"], "answer": 1, "explain": "Der Schlag auf die Sehne dehnt den Muskel und aktiviert die Muskelspindeln." },
+            { "question": "Ein Hund speichelt beim Glockenton, ohne Futter zu sehen. Wie heisst dieser Reflex?", "options": ["Unbedingter Reflex", "Eigenreflex", "Bedingter Reflex", "Pathologischer Reflex"], "answer": 2, "explain": "Der Ton wurde durch klassische Konditionierung mit Futter verknüpft." },
+            { "question": "Bei einem Erwachsenen hebt sich nach Bestreichen der Fusssohle die grosse Zehe. Was bedeutet das?", "options": ["Normaler Eigenreflex", "Hinweis auf eine Erkrankung des Nervensystems", "Erlernter Reflex", "Zeichen guter Fitness"], "answer": 1, "explain": "Der Babinski-Reflex ist beim Erwachsenen pathologisch." },
+            { "question": "Welche Reihenfolge ist richtig?", "options": ["Effektor → efferent → Rückenmark → afferent → Rezeptor", "Rezeptor → efferent → Rückenmark → afferent → Effektor", "Rezeptor → afferent → Rückenmark → efferent → Effektor", "Rückenmark → Rezeptor → Effektor"], "answer": 2, "explain": "Vom Rezeptor afferent zum Rückenmark, dann efferent zum Effektor." }
+          ],
+          "math": { "formulas": [], "workedExamples": [], "templates": [] }
+        },
+        {
+          "title": "Willkürliche Bewegung im Vergleich zum Reflex",
+          "emoji": "🧠",
+          "lernziele": ["biologie-33"],
+          "sources": [
+            { "source": 3, "location": "Hierarchie der Motorik, Willkürmotorik, Motorcortex, Pyramidenbahn" },
+            { "source": 1, "location": "Rolle des Gehirns, Willkürlichkeit" },
+            { "source": 2, "location": "Abgrenzung, Beeinflussung durch Willkür" }
+          ],
+          "overview": [
+            "Eine **willkürliche Bewegung** wird bewusst geplant. Daran sind viele Hirnregionen beteiligt.",
+            "Der Plan entsteht schrittweise: Motivation im limbischen System und Frontalhirn, Entwurf in assoziativen Rindenfeldern, Programm durch **Kleinhirn und Basalganglien**.",
+            "Über den Thalamus kommt das Programm zum **Motorcortex** im Gyrus praecentralis. Von dort läuft der Befehl über die **Pyramidenbahn** ins Rückenmark.",
+            "Im Rückenmark übernehmen **α-Motoneurone**. Sie aktivieren die Arbeitsmuskeln. Der Reflex dagegen kommt ohne diesen langen Weg durchs Gehirn aus."
+          ],
+          "intro": {
+            "hook": "Einen Ball zu fangen fühlt sich einfach an. Dahinter arbeitet eine ganze Befehlskette im Gehirn.",
+            "why": "Erst im Vergleich mit der Willkürbewegung verstehst du, warum Reflexe so schnell sind.",
+            "goals": [
+              "Du kannst die Stationen einer willkürlichen Bewegung beschreiben.",
+              "Du kannst Motorcortex und Pyramidenbahn einordnen.",
+              "Du kannst Reflex und willkürliche Bewegung vergleichen."
+            ]
+          },
+          "keyPoints": [
+            "Die Motorik ist hierarchisch: Reflexe unten, Motorcortex ganz oben.",
+            "Motivation: limbisches System und Frontalhirn.",
+            "Bewegungsentwurf: assoziative Rindenfelder.",
+            "Bewegungsprogramm: Kleinhirn und Basalganglien.",
+            "Über den Thalamus zum Motorcortex.",
+            "Primärer motorischer Cortex: Areal 4 im Gyrus praecentralis.",
+            "Die Pyramidenbahn (Tractus corticospinalis) führt über eine Million Fasern.",
+            "Etwa 80 % der Fasern kreuzen im unteren Hirnstamm auf die Gegenseite.",
+            "Ein Reflex kann durch den Willen verstärkt werden."
+          ],
+          "examples": [
+            { "concept": "Willkürliche Bewegung", "example": "Du willst nach einem Glas greifen. Das Gehirn plant die Bewegung, der Motorcortex schickt den Befehl über die Pyramidenbahn zu den Armmuskeln." },
+            { "concept": "Reflex", "example": "Du berührst einen Kaktus. Die Hand zuckt über einen Reflexbogen im Rückenmark zurück, ohne Planung." },
+            { "concept": "Kreuzung der Bahn", "example": "Weil die meisten Fasern der Pyramidenbahn kreuzen, steuert die linke Hirnhälfte vor allem die rechte Körperseite." },
+            { "concept": "Wille wirkt auf Reflexe", "example": "Ein unwillkürlicher Reflex kann durch Willkür verstärkt werden." }
+          ],
+          "story": {
+            "title": "Der Befehl von ganz oben",
+            "setting": "Du bist ein Bewegungsbefehl. Dein Ziel: den rechten Arm heben, um einen Ball zu fangen.",
+            "ending": "Der Arm hebt sich, der Ball landet in der Hand. Dein Weg war viel länger als der eines Reflexes.",
+            "scenes": [
+              {
+                "heading": "Ich will!",
+                "narration": ["Alles beginnt mit Motivation. Sie entsteht im limbischen System und im Frontalhirn. Danach formen assoziative Rindenfelder einen groben Entwurf."],
+                "challenge": { "prompt": "Wo entsteht die Bewegungsmotivation?", "options": ["Im Rückenmark", "Im limbischen System und Frontalhirn", "Im Muskel"], "answer": 1, "explain": "Motivation: limbisches System und Frontalhirn.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Das Programm",
+                "narration": ["Kleinhirn und Basalganglien machen aus dem Entwurf ein genaues Bewegungsprogramm. Über den Thalamus wirst du weitergereicht."],
+                "challenge": { "prompt": "Wer erstellt das Bewegungsprogramm?", "options": ["Kleinhirn und Basalganglien", "Muskelspindeln", "Sensorische Neurone"], "answer": 0, "explain": "Kleinhirn und Basalganglien erstellen das Programm.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Im Motorcortex",
+                "narration": ["Du erreichst den primären motorischen Cortex, Areal 4 im Gyrus praecentralis. Von hier startest du in die Pyramidenbahn."],
+                "challenge": { "prompt": "Über welche Bahn läuft der Befehl ins Rückenmark?", "options": ["Sehnenbahn", "Pyramidenbahn", "Afferente Bahn"], "answer": 1, "explain": "Die Pyramidenbahn (Tractus corticospinalis) steuert die Willkürmotorik.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Seitenwechsel",
+                "narration": ["Im unteren Hirnstamm wechselst du die Seite. So geht es etwa 80 % der Fasern. Dein Befehl startete links und steuert nun den rechten Arm."],
+                "challenge": { "prompt": "Welche Hirnhälfte steuert vor allem den rechten Arm?", "options": ["Die rechte", "Die linke", "Beide gleich"], "answer": 1, "explain": "Die meisten Fasern kreuzen auf die Gegenseite.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Ziel erreicht",
+                "narration": ["Im Vorderhorn des Rückenmarks übernimmt ein α-Motoneuron. Es aktiviert die Arbeitsmuskeln. Ein Reflex hätte all die Stationen im Gehirn übersprungen."],
+                "challenge": { "prompt": "Warum ist ein Reflex schneller?", "options": ["Er braucht keine Planung im Gehirn, er wird im Rückenmark verschaltet", "Er benutzt mehr Muskeln", "Er läuft über die Pyramidenbahn"], "answer": 0, "explain": "Der Reflexbogen ist kurz: Rezeptor, Rückenmark, Effektor.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Willkürliche Bewegung", "definition": "Bewusst geplante Bewegung, gesteuert von vielen Hirnregionen." },
+            { "term": "Motorcortex", "definition": "Höchste Ebene der Motorik; der primäre motorische Cortex ist Areal 4 im Gyrus praecentralis." },
+            { "term": "Pyramidenbahn", "definition": "Tractus corticospinalis; Bahn der Willkürmotorik vom Motorcortex ins Rückenmark." },
+            { "term": "Kleinhirn", "definition": "Erstellt zusammen mit den Basalganglien das Bewegungsprogramm." },
+            { "term": "Basalganglien", "definition": "Erstellen zusammen mit dem Kleinhirn das Bewegungsprogramm." },
+            { "term": "Thalamus", "definition": "Leitet das Bewegungsprogramm zum Motorcortex weiter." },
+            { "term": "α-Motoneuron", "definition": "Nervenzelle im Vorderhorn des Rückenmarks, die die Arbeitsmuskulatur aktiviert." }
+          ],
+          "facts": [
+            { "statement": "Reflexe bilden die unterste Ebene der Motorik.", "isTrue": true, "explain": "Der Motorcortex ist die höchste Ebene." },
+            { "statement": "Willkürliche Bewegungen werden allein im Rückenmark geplant.", "isTrue": false, "explain": "Viele Hirnregionen planen sie: Rindenfelder, Kleinhirn, Basalganglien, Motorcortex." },
+            { "statement": "Der primäre motorische Cortex liegt im Gyrus praecentralis.", "isTrue": true, "explain": "Er entspricht Areal 4 nach Brodmann." },
+            { "statement": "Fast keine Fasern der Pyramidenbahn kreuzen auf die Gegenseite.", "isTrue": false, "explain": "Etwa 80 % kreuzen im unteren Hirnstamm." },
+            { "statement": "Kleinhirn und Basalganglien erstellen das Bewegungsprogramm.", "isTrue": true, "explain": "Danach geht es über den Thalamus zum Motorcortex." },
+            { "statement": "Die Pyramidenbahn leitet Signale von den Muskeln zum Gehirn.", "isTrue": false, "explain": "Sie ist efferent: vom Motorcortex zum Rückenmark." },
+            { "statement": "Ein Reflex kann durch den Willen verstärkt werden.", "isTrue": true, "explain": "Laut Wikipedia kann ein unwillkürlicher Reflex durch Willkür verstärkt werden." },
+            { "statement": "Ein Reflex braucht eine Bewegungsplanung im Frontalhirn.", "isTrue": false, "explain": "Reflexe laufen automatisch ab, ohne Planung." },
+            { "statement": "α-Motoneurone liegen im Vorderhorn des Rückenmarks.", "isTrue": true, "explain": "Sie aktivieren die Arbeitsmuskulatur." }
+          ],
+          "quiz": [
+            { "question": "Welche Ebene ist die höchste der Motorik?", "options": ["Rückenmark", "Motorcortex", "Muskelspindel", "Hirnstamm"], "answer": 1, "explain": "Der Motorcortex steht ganz oben." },
+            { "question": "Was ist der Tractus corticospinalis?", "options": ["Die Pyramidenbahn", "Ein Reflexbogen", "Ein Teil des Kleinhirns", "Ein Rezeptor"], "answer": 0, "explain": "Tractus corticospinalis ist der Fachbegriff für die Pyramidenbahn." },
+            { "question": "Welche Station kommt direkt vor dem Motorcortex?", "options": ["Muskel", "Thalamus", "Rückenmark", "Muskelspindel"], "answer": 1, "explain": "Das Programm gelangt über den Thalamus zum Motorcortex." },
+            { "question": "Welcher Unterschied stimmt?", "options": ["Reflexe sind bewusst, Willkürbewegungen automatisch", "Reflexe sind stereotyp, Willkürbewegungen werden geplant", "Beide laufen nur im Rückenmark", "Beide brauchen das Kleinhirn zur Planung"], "answer": 1, "explain": "Reflexe laufen immer gleich ab; Willkürbewegungen werden im Gehirn geplant." },
+            { "question": "Wo kreuzen die meisten Fasern der Pyramidenbahn?", "options": ["Im Knie", "Im unteren Hirnstamm", "Im Kleinhirn", "Im Muskel"], "answer": 1, "explain": "Etwa 80 % kreuzen im unteren Hirnstamm." },
+            { "question": "Wo entsteht der Bewegungsentwurf?", "options": ["In assoziativen Rindenfeldern", "Im Rückenmark", "In den Muskelspindeln", "Im Thalamus"], "answer": 0, "explain": "Assoziative Rindenfelder formen den Entwurf." }
+          ],
+          "cloze": [
+            { "sentence": "Der primäre motorische Cortex liegt im Gyrus ___.", "answer": "praecentralis", "hint": "vor der Zentralfurche" },
+            { "sentence": "Willkürbefehle laufen über die ___ ins Rückenmark.", "answer": "Pyramidenbahn", "hint": "Tractus corticospinalis" },
+            { "sentence": "Etwa ___ % der Pyramidenbahnfasern kreuzen auf die Gegenseite.", "answer": "80", "hint": "vier Fünftel" },
+            { "sentence": "Kleinhirn und ___ erstellen das Bewegungsprogramm.", "answer": "Basalganglien", "hint": "Kerne tief im Grosshirn" },
+            { "sentence": "Reflexe bilden die ___ Ebene der Motorik.", "answer": "unterste", "hint": "Gegenteil von oberste" }
+          ],
+          "sequences": [
+            { "prompt": "Ordne die Stationen einer willkürlichen Bewegung.", "items": ["Motivation (limbisches System, Frontalhirn)", "Bewegungsentwurf (assoziative Rindenfelder)", "Bewegungsprogramm (Kleinhirn, Basalganglien)", "Thalamus", "Motorcortex", "Pyramidenbahn zum Rückenmark", "α-Motoneuron aktiviert Muskel"] }
+          ],
+          "exam": [
+            { "question": "Du ziehst die Hand vom heissen Herd weg und greifst danach bewusst zum Kühlakku. Welche Aussage stimmt?", "options": ["Beides sind Reflexe", "Das Wegziehen ist ein Reflex, das Greifen eine willkürliche Bewegung", "Das Wegziehen ist willkürlich, das Greifen ein Reflex", "Beides läuft nur im Rückenmark"], "answer": 1, "explain": "Das Wegziehen läuft über einen Reflexbogen, das Greifen wird im Gehirn geplant." },
+            { "question": "Ein Schlaganfall schädigt den linken Motorcortex. Welche Körperseite ist vor allem betroffen?", "options": ["Die linke", "Die rechte", "Keine", "Beide gleich"], "answer": 1, "explain": "Die meisten Fasern der Pyramidenbahn kreuzen auf die Gegenseite." },
+            { "question": "Welche gemeinsame Endstrecke nutzen Reflex und Willkürbewegung?", "options": ["Die Muskelspindel", "Das Motoneuron im Rückenmark und den Muskel", "Den Thalamus", "Die Basalganglien"], "answer": 1, "explain": "Beide aktivieren am Ende über Motoneurone des Rückenmarks den Muskel." },
+            { "question": "Warum ist ein Reflex schneller als eine willkürliche Bewegung?", "options": ["Er hat einen kurzen Weg ohne Planung im Gehirn", "Seine Nerven sind dicker", "Er nutzt die Pyramidenbahn", "Er läuft über das Kleinhirn"], "answer": 0, "explain": "Der Reflexbogen wird im Rückenmark verschaltet; die Planungsstationen entfallen." },
+            { "question": "Welche Reihenfolge der Willkürmotorik ist korrekt?", "options": ["Motorcortex → Kleinhirn → Motivation → Muskel", "Motivation → Entwurf → Programm → Thalamus → Motorcortex → Pyramidenbahn", "Thalamus → Motivation → Muskel → Motorcortex", "Pyramidenbahn → Motorcortex → Kleinhirn → Thalamus"], "answer": 1, "explain": "So beschreibt die Quelle die Hierarchie der Willkürmotorik." },
+            { "question": "Wo liegen die α-Motoneurone, die die Arbeitsmuskeln aktivieren?", "options": ["Im Motorcortex", "Im Thalamus", "Im Vorderhorn des Rückenmarks", "In der Muskelspindel"], "answer": 2, "explain": "α-Motoneurone liegen im Vorderhorn des Rückenmarks." },
+            { "question": "Welche Aussage über Reflexe und Willen ist richtig?", "options": ["Der Wille hat nie Einfluss auf Reflexe", "Ein Reflex kann durch Willkür verstärkt werden", "Reflexe entstehen im Motorcortex", "Reflexe brauchen ein Bewegungsprogramm"], "answer": 1, "explain": "Laut Wikipedia (Kretschmer) kann Willkür einen Reflex verstärken." },
+            { "question": "Wie viele efferente Fasern führt die Pyramidenbahn ungefähr?", "options": ["Etwa 100", "Etwa 10 000", "Über eine Million", "Genau eine"], "answer": 2, "explain": "Die Pyramidenbahn führt über eine Million Fasern." }
+          ],
+          "math": { "formulas": [], "workedExamples": [], "templates": [] }
+        }
+      ]
+    }
+  ]
+}

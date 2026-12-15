@@ -1,0 +1,81 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Imperialismus: Die einheimische Bevölkerung unter Kolonialherrschaft","emoji":"🌍","summary":"Wie Kolonialmächte die einheimische Bevölkerung behandelten: Rassismus, Zwangsarbeit, Gewalt, Einbindung von Eliten und Kritik. Mit den Beispielen Kongo-Freistaat, Herero und Nama und Britisch-Indien.","sources":[{"kind":"url","name":"Kolonialismus – Wikipedia","url":"https://de.wikipedia.org/wiki/Kolonialismus"},{"kind":"url","name":"Kongogräuel – Wikipedia","url":"https://de.wikipedia.org/wiki/Kongogräuel"}]},
+"groups":[{"title":"Die Kolonisierten","blocks":[{
+"title":"Die Stellung der einheimischen Bevölkerung beurteilen","emoji":"⚖️","lernziele":["geschichte-15"],
+"sources":[{"source":1,"location":"Typen kolonialer Herrschaft; Ideologisch-programmatische Aspekte; England"},{"source":2,"location":"Verhältnisse im Kongo-Freistaat; Gräueltaten; Umbruch; Auswirkungen"}],
+"overview":[
+"Kolonialherrschaft heisst: Eine fremde Macht nimmt ein Gebiet dauerhaft in Besitz. Die Bevölkerung wird **unterworfen**, vertrieben oder getötet. Die Kolonialherren hielten sich für kulturell und oft auch „rassisch“ überlegen.",
+"Die Lage der Einheimischen hing vom **Kolonietyp** ab. In Siedlungskolonien wie Australien oder Kanada wurde die Urbevölkerung verdrängt. In Algerien und Südafrika brauchten die Siedler dagegen einheimische Arbeitskräfte. In Beherrschungskolonien wie Indien regierten Beamte aus dem Mutterland.",
+"Die Herrschaft wurde mit **Rassismus** gerechtfertigt. Die Kolonisierten galten als „heidnisch“, unfähig oder „minderwertig“. Die Weissen sahen sich als Vormund, begründet mit „the white man’s burden“. Die „Erziehung zur Arbeit“ verdeckte oft nur Ausbeutung.",
+"Das extremste Beispiel ist der **Kongo-Freistaat**. Er war ab 1885 Privatbesitz von König Leopold II. Dörfer mussten Kautschuk-Quoten erfüllen. Wer zu wenig lieferte, wurde ausgepeitscht, verstümmelt oder getötet. Auch der Vernichtungsbefehl gegen die Herero 1904 in Deutsch-Südwestafrika zeigt diese Gewalt.",
+"Einheimische waren aber nicht nur Opfer. Manche wurden **eingebunden**: In Britisch-Indien dienten Sepoys als Soldaten, und indische Angestellte führten grosse Teile der Verwaltung. Die Spitzenposten blieben aber britisch."
+],
+"intro":{"hook":"Stell dir vor, ein fremder König besitzt dein ganzes Land wie eine Firma. Dein Dorf muss alle zwei Wochen Kautschuk abliefern. Sonst wird deine Familie als Geisel genommen.","why":"Die Matura fragt nicht nur, was passiert ist. Du musst die Lage der Kolonisierten beurteilen können: rechtlich, wirtschaftlich und menschlich.","goals":["Du kannst erklären, wie Kolonialmächte ihre Herrschaft über Einheimische rechtfertigten.","Du kannst die Lage der Einheimischen an Beispielen wie dem Kongo-Freistaat beschreiben.","Du kannst unterscheiden, ob Einheimische verdrängt, ausgebeutet oder in die Herrschaft eingebunden wurden."]},
+"keyPoints":[
+"Kolonialherrschaft bedeutete Unterwerfung, Vertreibung oder Tötung der einheimischen Bevölkerung.",
+"Rechtfertigt wurde sie mit Rassismus und der Idee der „Zivilisierungsmission“ („the white man’s burden“).",
+"In Siedlungskolonien wurde die Urbevölkerung oft verdrängt, in anderen Kolonien als Arbeitskraft ausgebeutet.",
+"Im Kongo-Freistaat Leopolds II. herrschte ein Zwangsarbeitssystem für Kautschuk mit Geiselnahmen und Verstümmelungen.",
+"Einheimische wurden teils eingebunden, etwa als Sepoys oder Verwaltungsangestellte in Britisch-Indien, aber ohne Zugang zu den Spitzenposten.",
+"Kritik von Missionaren, E. D. Morel und Roger Casement führte 1908 zur Übergabe des Kongo an Belgien."
+],
+"examples":[
+{"concept":"Zwangsarbeit","example":"Im Kongo-Freistaat bekamen Dörfer Kautschuk-Quoten mit Fristen von zwei oder vier Wochen. Frauen wurden als Geiseln festgehalten, bis die Männer genug lieferten."},
+{"concept":"Gewalt als Kontrolle","example":"Die Force Publique sollte für jede verschossene Patrone eine abgeschlagene rechte Hand vorlegen. So kontrollierten die Offiziere, dass keine Munition verschwendet wurde."},
+{"concept":"Einbindung von Einheimischen","example":"In Britisch-Indien kämpften Sepoys, also einheimische Soldaten, unter britischen Offizieren. Indische Fürstentümer wurden indirekt beherrscht."},
+{"concept":"Verdrängung","example":"In Siedlungskolonien wie Australien, Neuseeland oder Kanada wurde die Urbevölkerung von den Einwanderern verdrängt."}
+],
+"story":{"title":"Ein Bericht über den Kongo","setting":"Es ist 1903. Du begleitest Roger Casement, der im Auftrag Grossbritanniens die Lage im Kongo-Freistaat untersucht.","ending":"Dein Bericht bestätigt die Vorwürfe. 1908 muss Leopold II. den Kongo an Belgien abtreten. Doch die Zwangsarbeit wird auch danach noch geduldet. Die Lage der Einheimischen bessert sich nur langsam.",
+"scenes":[
+{"heading":"Wem gehört das Land?","narration":["Ein Beamter erklärt dir stolz: Seit der Kongo-Konferenz 1884/85 gehört der Kongo-Freistaat König Leopold II. persönlich. Nicht Belgien, sondern ihm."],"challenge":{"prompt":"Was bedeutet das für die Einheimischen?","options":["Sie sind Bürger Belgiens mit gleichen Rechten.","Ihr Land ist Privatbesitz eines Königs, der es wie ein Unternehmen ausbeutet.","Sie regieren sich selbst und zahlen nur Steuern."],"answer":1,"explain":"Der Kongo-Freistaat war ab 1885 Privatbesitz Leopolds II. Die Einheimischen hatten keine politischen Rechte."}},
+{"heading":"Das Dorf ohne Männer","narration":["Ihr kommt in ein Dorf. Die Frauen sind weg. Ein Alter erklärt: Soldaten haben sie mitgenommen. Die Männer sind im Wald und sammeln Kautschuk."],"challenge":{"prompt":"Warum wurden die Frauen mitgenommen?","options":["Als Geiseln, damit die Männer die Kautschuk-Quote erfüllen.","Damit sie in Belgien eine Schule besuchen.","Weil sie für die Missionare kochen sollten."],"answer":0,"explain":"Geiselnahmen waren ein Druckmittel. Wer die Quote nicht erfüllte, wurde bestraft oder getötet."}},
+{"heading":"Die Körbe mit Händen","narration":["Ein Soldat der Force Publique zeigt dir einen Korb. Darin liegen abgeschlagene rechte Hände. Er sagt, das sei Vorschrift."],"challenge":{"prompt":"Welche Vorschrift steckt dahinter?","options":["Jeder Dieb verliert eine Hand.","Die Hände dienten als Beweis für die Kautschuk-Ernte.","Für jede verschossene Patrone sollte eine rechte Hand vorgelegt werden."],"answer":2,"explain":"Die Offiziere wollten so kontrollieren, dass Munition nicht verschwendet wurde. Die Folge waren massenhafte Verstümmelungen."}},
+{"heading":"Was die Schiffe bringen","narration":["Am Hafen siehst du die Ladung der Schiffe. Aus dem Kongo geht Kautschuk nach Europa. In den Kongo kommen fast nur Waffen und Munition."],"challenge":{"prompt":"Was schliesst du daraus über die Lage der Einheimischen?","options":["Es gibt einen fairen Handel zwischen Partnern.","Die Einheimischen bekommen für ihre Arbeit kaum etwas, der Kautschuk wird mit Gewalt erzwungen.","Die Einheimischen kaufen gerne Waffen für die Jagd."],"answer":1,"explain":"Diese Beobachtung machte E. D. Morel. Sie zeigte: Es gab keinen echten Handel, sondern Zwangsarbeit."}},
+{"heading":"Dein Urteil","narration":["Zurück in Europa sollst du deinen Bericht schreiben. Ein Beamter meint, man bringe den Afrikanern doch nur Zivilisation und „Erziehung zur Arbeit“."],"challenge":{"prompt":"Wie beurteilst du dieses Argument?","options":["Es stimmt, denn die Einheimischen lernten neue Berufe.","Es ist neutral und hat mit der Gewalt nichts zu tun.","Es ist eine Rechtfertigung, die Ausbeutung und rassistische Abwertung verdeckt."],"answer":2,"explain":"Die „Erziehung zur Arbeit“ diente oft zur Bemäntelung der Ausbeutung. Sie beruhte auf der Vorstellung, die Kolonisierten seien minderwertig."}}
+]},
+"terms":[
+{"term":"Kolonialismus","definition":"Dauerhafte Inbesitznahme eines Gebiets durch eine fremde Macht, verbunden mit Unterwerfung, Vertreibung oder Tötung der Bevölkerung."},
+{"term":"Siedlungskolonie","definition":"Kolonie mit massenhafter Einwanderung aus dem Mutterland, z. B. Australien oder Kanada; die Urbevölkerung wurde oft verdrängt."},
+{"term":"Beherrschungskolonie","definition":"Kolonie, die von Beamten aus dem Mutterland regiert und wirtschaftlich ausgebeutet wird, z. B. Britisch-Indien."},
+{"term":"„The white man’s burden“","definition":"Schlagwort für die angebliche Pflicht der Weissen, die Kolonisierten wie ein Vormund zu „zivilisieren“."},
+{"term":"Force Publique","definition":"Söldnertruppe im Kongo-Freistaat mit rund 19.000 afrikanischen Soldaten unter europäischen Offizieren."},
+{"term":"Sepoys","definition":"Einheimische indische Soldaten unter britischen Offizieren."},
+{"term":"Chicotte","definition":"Peitsche aus Flusspferdhaut, mit der im Kongo-Freistaat Menschen bestraft wurden."}
+],
+"facts":[
+{"statement":"Der Kongo-Freistaat war ab 1885 Privatbesitz von König Leopold II.","isTrue":true,"explain":"Leopold hatte die Anteile der Internationalen Kongo-Gesellschaft aufgekauft."},
+{"statement":"Die Force Publique bestand vor allem aus belgischen Soldaten.","isTrue":false,"explain":"Sie umfasste rund 19.000 afrikanische Soldaten unter europäischen Offizieren."},
+{"statement":"In Britisch-Indien führten indische Angestellte grosse Teile der Verwaltung.","isTrue":true,"explain":"Nur die Spitzenposten waren britisch besetzt."},
+{"statement":"Mit der Übergabe an Belgien 1908 endete die Zwangsarbeit im Kongo sofort.","isTrue":false,"explain":"Sie wurde erst 1910 offiziell abgeschafft und in der Praxis weiter geduldet."},
+{"statement":"In Siedlungskolonien wie Australien wurde die Urbevölkerung verdrängt.","isTrue":true,"explain":"Das gilt auch für Kanada, Neuseeland und Neuengland."},
+{"statement":"Vor dem Ersten Weltkrieg war die Vorstellung einer „rassischen Minderwertigkeit“ der Kolonisierten kaum verbreitet.","isTrue":false,"explain":"Sie war vor dem Ersten Weltkrieg weitgehend verbreitet."},
+{"statement":"Roger Casement bestätigte 1903 in einem Bericht die Vorwürfe gegen den Kongo-Freistaat.","isTrue":true,"explain":"Er untersuchte die Lage im Auftrag Grossbritanniens."},
+{"statement":"Der Vernichtungsbefehl gegen die Herero erging in Deutsch-Ostafrika.","isTrue":false,"explain":"Er erging 1904 in Deutsch-Südwestafrika, durch Lothar von Trotha."}
+],
+"quiz":[
+{"question":"Womit wurde die Kolonialherrschaft ideologisch gerechtfertigt?","options":["Mit dem Wunsch der Einheimischen nach Schutz","Mit Rassismus und einer angeblichen Zivilisierungsmission","Mit Verträgen unter gleichberechtigten Partnern","Mit Volksabstimmungen in den Kolonien"],"answer":1,"explain":"Die Kolonisierten galten als minderwertig; die Weissen sahen sich als Vormund."},
+{"question":"Was war das wichtigste Druckmittel bei der Kautschuk-Ernte im Kongo?","options":["Hohe Löhne","Steuersenkungen","Geiselnahmen und Gewalt","Bildungsangebote"],"answer":2,"explain":"Frauen wurden als Geiseln genommen, Männer bei zu wenig Kautschuk bestraft oder getötet."},
+{"question":"Wer waren die Sepoys?","options":["Indische Soldaten unter britischen Offizieren","Britische Kaufleute in Kalkutta","Missionare im Kongo","Siedler in Australien"],"answer":0,"explain":"Sie zeigen, dass Einheimische auch in die Kolonialherrschaft eingebunden wurden."},
+{"question":"Wie veränderte sich die Bevölkerung im Kongo vermutlich bis etwa 1905?","options":["Sie verdoppelte sich","Sie blieb gleich","Sie sank von etwa 25 auf 15 Millionen","Sie sank von etwa 10 auf 5 Millionen"],"answer":2,"explain":"Opferschätzungen reichen von 1,5 bis 13 Millionen."},
+{"question":"Wer machte die Zustände im Kongo öffentlich?","options":["Lothar von Trotha","Missionare wie William Henry Sheppard und E. D. Morel","Die Force Publique","Die Abir Congo Company"],"answer":1,"explain":"Morel löste die erste internationale Menschenrechtsbewegung aus."},
+{"question":"Was unterschied Siedlungskolonien wie Algerien von solchen wie Australien?","options":["In Algerien gab es keine Siedler","In Australien gab es keine Urbevölkerung","Algerien war unabhängig","In Algerien blieben die Siedler auf einheimische Arbeitskräfte angewiesen"],"answer":3,"explain":"In Australien wurde die Urbevölkerung dagegen verdrängt."}
+],
+"cloze":[
+{"sentence":"Der Kongo-Freistaat war ab 1885 Privatbesitz von König ___.","answer":"Leopold II.","hint":"Belgischer König"},
+{"sentence":"Die Söldnertruppe im Kongo hiess ___.","answer":"Force Publique","hint":"Französisch für „öffentliche Macht“"},
+{"sentence":"Die Vormundschaft der Weissen wurde mit dem Schlagwort „the white man’s ___“ begründet.","answer":"burden","hint":"Englisch für „Last“"},
+{"sentence":"1908 trat Leopold II. den Kongo an ___ ab.","answer":"Belgien","hint":"Sein eigener Staat"},
+{"sentence":"Der Vernichtungsbefehl gegen die ___ erging 1904 in Deutsch-Südwestafrika.","answer":"Herero","hint":"Volk im heutigen Namibia"}
+],
+"sequences":[
+{"prompt":"Ordne die Ereignisse zum Kongo-Freistaat zeitlich.","items":["Kongo-Konferenz in Berlin (1884/85)","Casement-Bericht bestätigt die Vorwürfe (1903)","Übergabe an Belgien (1908)","Offizielle Abschaffung der Zwangsarbeit (1910)"]}
+],
+"exam":[
+{"question":"Ein Kolonialbeamter sagt 1900: „Wir erziehen die Afrikaner zur Arbeit.“ Wie lässt sich diese Aussage historisch beurteilen?","options":["Als ehrliche Bildungsoffensive","Als Rechtfertigung, die Ausbeutung verdeckte und auf rassistischer Abwertung beruhte","Als Forderung der Einheimischen selbst","Als Kritik an der Kolonialpolitik"],"answer":1,"explain":"Die „Erziehung zur Arbeit“ diente oft der Bemäntelung der Ausbeutung."},
+{"question":"Warum zeigt das Beispiel der Sepoys, dass die Stellung der Einheimischen nicht nur die von Opfern war?","options":["Weil sie die Kolonie selbst regierten","Weil sie Briten waren","Weil Einheimische als Soldaten in die Herrschaft eingebunden wurden, aber unter britischen Offizieren blieben","Weil sie die Kolonialherrschaft beendeten"],"answer":2,"explain":"Einbindung ja, Gleichberechtigung nein: Die Führung blieb britisch."},
+{"question":"Welche Aussage beschreibt die Lage der Einheimischen im Kongo-Freistaat am treffendsten?","options":["Rechtlose Zwangsarbeiter in einem Staat, der als Privatbesitz ausgebeutet wurde","Gleichberechtigte Untertanen Belgiens","Freie Händler, die Kautschuk gegen Waren tauschten","Siedler, die von Europäern verdrängt wurden"],"answer":0,"explain":"Quoten, Geiselnahmen und Verstümmelungen zeigen ein Zwangssystem."},
+{"question":"Warum ist umstritten, ob die Kongogräuel ein Völkermord waren?","options":["Weil es keine Opfer gab","Weil die Opferzahlen genau bekannt sind","Weil Belgien die Taten verübte","Weil manche Autoren keinen planmässigen Vernichtungswillen sehen"],"answer":3,"explain":"Micha Brumlik bejaht den Begriff, andere lehnen ihn deshalb ab."},
+{"question":"E. D. Morel stellte fest, dass Schiffe in den Kongo fast nur Waffen und Munition brachten. Was bewies das?","options":["Dass die Einheimischen gut bezahlt wurden","Dass der Kautschuk nicht gehandelt, sondern mit Gewalt erzwungen wurde","Dass der Kongo von Krieg bedroht war","Dass Belgien den Kongo verteidigte"],"answer":1,"explain":"Ohne Gegenwaren gab es keinen Handel, nur Zwang."},
+{"question":"Welcher Vergleich zur Stellung der Einheimischen ist korrekt?","options":["In allen Kolonien wurde die Urbevölkerung ausgerottet","In Indien gab es keine einheimischen Beamten","Im Kongo endete die Zwangsarbeit 1885","In Australien wurde die Urbevölkerung verdrängt, in Britisch-Indien wurden Einheimische in Armee und Verwaltung eingebunden"],"answer":3,"explain":"Die Lage hing stark vom Kolonietyp ab."}
+]
+}]}]}

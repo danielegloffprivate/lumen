@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Kontrastierende Positionen zum Wahlwerk","emoji":"⚖️","summary":"Wie du einer Position aus deinem Wahlwerk eine Gegenposition gegenüberstellst – am Beispiel Behaviorismus und Humanistische Psychologie.","sources":[{"kind":"url","name":"Behaviorismus – Wikipedia","url":"https://de.wikipedia.org/wiki/Behaviorismus"},{"kind":"url","name":"Humanistische Psychologie – Wikipedia","url":"https://de.wikipedia.org/wiki/Humanistische_Psychologie"}]},
+"groups":[{"title":"Gegenpositionen darstellen","blocks":[{
+"title":"Behaviorismus vs. Humanistische Psychologie","emoji":"⚖️","lernziele":["ef-pp-05"],
+"sources":[{"source":1,"location":"Begründung; Ausblendung des Innenlebens; Geschichtlicher Hintergrund"},{"source":2,"location":"Entstehung; Konzepte; Kritik"}],
+"overview":[
+"Dein Wahlwerk vertritt eine Position. Eine **Gegenposition** erklärt denselben Menschen ganz anders. Ein starkes Paar: Behaviorismus und Humanistische Psychologie.",
+"Der **Behaviorismus** untersucht nur beobachtbares Verhalten. Introspektion lehnt er ab. **Watson** begründete ihn 1913. **Skinner** radikalisierte ihn vor allem in den 1950er Jahren.",
+"Für Behavioristen formt vor allem die **Umwelt** das Verhalten. Bei der operanten Konditionierung formen die **Konsequenzen** das Verhalten. Innere Erklärungen wie „Er isst, weil er hungrig ist“ zählen nicht als echte Erklärung.",
+"Die **Humanistische Psychologie** sieht den Menschen als Ganzes. Er lebt bewusst, entscheidet selbst und trägt **Verantwortung**. Er strebt nach Sinn und **Selbstverwirklichung**. Rogers, Satir und Maslow gründeten Ende der 1950er Jahre die AHP.",
+"So stellst du kontrastierend dar: Vergleiche **Menschenbild**, Methode und Erklärung von Störungen. Nenne dann die Kritik an beiden Seiten."
+],
+"intro":{"hook":"Ein Kind räumt plötzlich sein Zimmer auf. Hat es eine Belohnung bekommen – oder will es selbst wachsen? Zwei Schulen, zwei völlig andere Antworten.","why":"An der Matura sollst du zu deinem Wahlwerk eine kontrastierende Position darstellen. Dafür brauchst du ein klares Gegenpaar und Vergleichskriterien.","goals":["Du kannst Behaviorismus und Humanistische Psychologie in Kernaussagen darstellen.","Du kannst beide Positionen nach Menschenbild, Methode und Erklärung vergleichen.","Du kannst Kritik an beiden Positionen nennen."]},
+"keyPoints":[
+"Behaviorismus: nur beobachtbares Verhalten zählt, keine Introspektion.",
+"Watson begründete den Behaviorismus 1913; Skinner prägte den radikalen Behaviorismus.",
+"Operante Konditionierung: Konsequenzen formen das Verhalten („selection by consequences“).",
+"Humanistische Psychologie: Der Mensch ist mehr als die Summe seiner Teile, entscheidet und trägt Verantwortung.",
+"Rogers: klientenzentrierte Therapie mit einem förderlichen Klima; Störungen entstehen, wenn Selbstentfaltung blockiert wird.",
+"Kritik: Behaviorismus wurde ab den 1960er/70er Jahren vom Kognitivismus abgelöst; der Humanistischen Psychologie wird Distanz zur Empirie vorgeworfen."
+],
+"examples":[
+{"concept":"Operante Konditionierung","example":"Ein Schüler bekommt für jede erledigte Hausaufgabe einen Punkt. Er macht nun öfter Hausaufgaben. Die Konsequenz hat das Verhalten geformt."},
+{"concept":"Klassische Konditionierung","example":"Wie bei Pawlow: Ein Reiz löst eine passive Reaktion aus, nachdem er mit einem anderen Reiz gekoppelt wurde."},
+{"concept":"Selbstverwirklichung","example":"Eine Jugendliche malt, obwohl niemand sie lobt. Sie folgt einem inneren Ziel. Das passt zum humanistischen Bild vom sinnsuchenden Menschen."},
+{"concept":"Black Box","example":"Ein Behaviorist misst nur Reiz und Reaktion – wie bei einem Automaten, dessen Inneres man nicht öffnet. Skinner selbst lehnte die Metapher ab."}
+],
+"story":{"title":"Die Debatte im Lehrerzimmer","setting":"Du bist Praktikantin an einer Schule. Zwei Lehrpersonen streiten über einen Schüler, Luca, der den Unterricht stört.","ending":"Du hast beide Positionen sauber dargestellt und gegeneinander abgewogen. Genau das verlangt die Matura.",
+"scenes":[
+{"heading":"Der Plan mit den Punkten","narration":["Herr Keller sagt: „Luca bekommt Punkte, wenn er ruhig ist. Stört er, verliert er sie.“ Er schaut nur auf das, was er sehen kann."],"challenge":{"prompt":"Welche Position vertritt Herr Keller?","options":["Humanistische Psychologie","Behaviorismus","Psychoanalyse"],"answer":1,"explain":"Er setzt auf Konsequenzen und beobachtbares Verhalten – typisch behavioristisch."}},
+{"heading":"Das Gespräch","narration":["Frau Meier will lieber mit Luca reden. Sie will verstehen, wie er sich fühlt. Sie glaubt, dass er selbst wachsen kann, wenn das Klima stimmt."],"challenge":{"prompt":"Welcher Ansatz passt zu Frau Meier?","options":["Klientenzentrierter Ansatz nach Rogers","Klassische Konditionierung nach Pawlow","Methodologischer Behaviorismus nach Watson"],"answer":0,"explain":"Rogers betont ein förderliches Klima und die Möglichkeiten des Individuums, sich selbst zu begreifen."}},
+{"heading":"Warum stört er?","narration":["Herr Keller sagt: „Er stört, weil er unruhig ist – das erklärt gar nichts.“ Frau Meier antwortet: „Vielleicht ist seine Entfaltung blockiert.“"],"challenge":{"prompt":"Warum lehnt Herr Keller die Erklärung „weil er unruhig ist“ ab?","options":["Weil sie zu kompliziert ist","Weil Unruhe angeboren ist","Weil sie dieselbe Tatsache nur doppelt beschreibt"],"answer":2,"explain":"Behavioristen halten solche inneren Erklärungen für keine echten Erklärungen."}},
+{"heading":"Die Kritik","narration":["Ein dritter Kollege meint: „Frau Meiers Ansatz ist nett, aber wo sind die Studien?“"],"challenge":{"prompt":"Welche Kritik an der Humanistischen Psychologie greift er auf?","options":["Sie sei zu stark auf Tierversuche gestützt","Ihr werde Distanz zu Empirie und Grundlagenforschung vorgeworfen","Sie erkläre alles durch Reiz und Reaktion"],"answer":1,"explain":"Reinhard Tausch kritisierte, der Begriff sei mit Wissenschaftsfeindlichkeit verbunden; Therapie brauche empirische Fundierung."}},
+{"heading":"Dein Fazit","narration":["Die Schulleitung fragt dich nach einem Vergleich in einem Satz."],"challenge":{"prompt":"Welcher Satz stellt die Positionen am treffendsten gegenüber?","options":["Beide sehen den Menschen vor allem als Produkt seiner Umwelt.","Der Behaviorismus betont Umwelt und beobachtbares Verhalten, die Humanistische Psychologie Entscheidung, Sinn und Selbstverwirklichung.","Beide lehnen jede Form von Therapie ab."],"answer":1,"explain":"Das ist der zentrale Kontrast im Menschenbild."}}
+]},
+"terms":[
+{"term":"Behaviorismus","definition":"Ansatz, der Verhalten mit naturwissenschaftlichen Methoden erklärt – ohne Introspektion."},
+{"term":"Introspektion","definition":"Selbstbeobachtung des eigenen Innenlebens; vom Behaviorismus als Methode abgelehnt."},
+{"term":"Operante Konditionierung","definition":"Lernen, bei dem spontan gezeigtes Verhalten durch seine Konsequenzen geformt wird."},
+{"term":"Radikaler Behaviorismus","definition":"Skinners Richtung: Gedanken und Gefühle gelten als „verdecktes Verhalten“ und werden untersucht."},
+{"term":"Humanistische Psychologie","definition":"Richtung, die die Entfaltung gesunder, sich selbst verwirklichender und schöpferischer Persönlichkeiten fördern will."},
+{"term":"Klientenzentrierte Psychotherapie","definition":"Nichtdirektive Gesprächstherapie nach Carl Rogers, die auf ein förderliches Klima setzt."},
+{"term":"Kognitive Wende","definition":"Ablösung des Behaviorismus durch den Kognitivismus ab den 1960er/70er Jahren."}
+],
+"facts":[
+{"statement":"Watson begründete den Behaviorismus 1913 mit einem Aufsatz.","isTrue":true,"explain":"„Psychology as the Behaviorist Views It“ erschien 1913."},
+{"statement":"Behavioristen nutzten die Introspektion als Hauptmethode.","isTrue":false,"explain":"Sie lehnten die Introspektion ab."},
+{"statement":"Bei der operanten Konditionierung formen Konsequenzen das Verhalten.","isTrue":true,"explain":"Das Prinzip heisst „selection by consequences“."},
+{"statement":"Skinner schloss Gedanken und Gefühle vollständig aus der Forschung aus.","isTrue":false,"explain":"Er untersuchte sie als „verdecktes Verhalten“. Ausgeschlossen hat sie der methodologische Behaviorismus."},
+{"statement":"Rogers, Satir und Maslow gründeten Ende der 1950er Jahre die AHP.","isTrue":true,"explain":"Die American Association for Humanistic Psychology wurde Vorreiterin der Bewegung."},
+{"statement":"Die Humanistische Psychologie sieht den Menschen als Summe seiner Teile.","isTrue":false,"explain":"Sie betont, dass der Mensch mehr ist als die Summe seiner Teile."},
+{"statement":"Chomskys Verriss von Skinners „Verbal Behavior“ gilt als wichtiger Auslöser des Zweifels am Behaviorismus.","isTrue":true,"explain":"Das nennt die Quelle ausdrücklich."},
+{"statement":"Die Humanistische Psychologie erklärt Störungen durch falsche Belohnungen.","isTrue":false,"explain":"Sie sieht Störungen, wenn Umwelteinflüsse die Selbstentfaltung blockieren."}
+],
+"quiz":[
+{"question":"Wer popularisierte und radikalisierte den Behaviorismus vor allem in den 1950er Jahren?","options":["Watson","Pawlow","Skinner","Rogers"],"answer":2,"explain":"B. F. Skinner; sein Hauptwerk „Science and Human Behavior“ erschien 1953."},
+{"question":"Was untersucht der Behaviorismus?","options":["Objektiv beobachtbares Verhalten","Träume und Unbewusstes","Spirituelles Streben","Sinnfragen"],"answer":0,"explain":"Er stützt sich auf beobachtbare Vorgänge."},
+{"question":"Welche Annahme gehört zur Humanistischen Psychologie?","options":["Der Mensch ist eine Black Box.","Verhalten ist nur Reaktion auf Reize.","Innere Erklärungen sind wertlos.","Menschen können entscheiden und tragen Verantwortung."],"answer":3,"explain":"Das ist eine der fünf Grundannahmen."},
+{"question":"Welche Therapieform stammt von Carl Rogers?","options":["Systematische Desensibilisierung","Klientenzentrierte Psychotherapie","Programmiertes Lernen","Skinner-Box-Training"],"answer":1,"explain":"Auch personzentrierte oder Gesprächspsychotherapie genannt."},
+{"question":"Wodurch wurde der Behaviorismus ab den 1960er/70er Jahren abgelöst?","options":["Durch den Kognitivismus","Durch die Psychoanalyse","Durch die Ethologie","Durch die Gestalttherapie"],"answer":0,"explain":"Stichwort: Kognitive Wende."},
+{"question":"Welche Anwendung stammt aus dem Behaviorismus?","options":["Klientenzentrierte Gesprächstherapie","Humanistisches Psychodrama","Systematische Desensibilisierung bei Phobien","Gestalttherapie"],"answer":2,"explain":"Sie gehört zur Verhaltenstherapie."}
+],
+"cloze":[
+{"sentence":"Der Behaviorismus wurde 1913 von ___ begründet.","answer":"Watson","hint":"John B. …"},
+{"sentence":"Behavioristen lehnten die ___ als Forschungsmethode ab.","answer":"Introspektion","hint":"Selbstbeobachtung"},
+{"sentence":"Bei der operanten Konditionierung formen die ___ das Verhalten.","answer":"Konsequenzen","hint":"Was nach dem Verhalten folgt"},
+{"sentence":"Die Humanistische Psychologie fördert gesunde, sich selbst ___ Persönlichkeiten.","answer":"verwirklichende","hint":"Selbst…"},
+{"sentence":"Carl Rogers entwickelte die ___ Psychotherapie.","answer":"klientenzentrierte","hint":"Der Klient steht im Zentrum"}
+],
+"sequences":[{"prompt":"Ordne die Ereignisse zeitlich.","items":["Watson begründet den Behaviorismus (1913)","Skinner veröffentlicht „Science and Human Behavior“ (1953)","Gründung der AHP (Ende der 1950er Jahre)","Kognitive Wende (ab den 1960er/70er Jahren)"]}],
+"exam":[
+{"question":"Dein Wahlwerk vertritt ein humanistisches Menschenbild. Welche Gegenposition kontrastiert am stärksten?","options":["Positive Psychologie","Behaviorismus","Transpersonale Psychologie","Gestalttherapie"],"answer":1,"explain":"Die anderen stehen der Humanistischen Psychologie nahe; der Behaviorismus erklärt Verhalten über Umwelt und Konsequenzen."},
+{"question":"Eine Lehrerin sagt: „Lob für jede richtige Antwort – so lernen die Kinder.“ Wie würde eine humanistische Kritik lauten?","options":["Lob ist ein zu schwacher Reiz.","Man müsste stattdessen bestrafen.","Der Mensch wird auf Reaktionen reduziert; Sinn, Entscheidung und Selbstentfaltung fehlen.","Lob wirkt nur bei Tieren."],"answer":2,"explain":"Die Humanistische Psychologie betont den ganzen Menschen, Ziele und Verantwortung."},
+{"question":"Ein Schüler sagt: „Ich lerne, weil ich motiviert bin.“ Wie bewertet ein Behaviorist das?","options":["Als keine echte Erklärung, weil sie dieselbe Tatsache doppelt beschreibt","Als beste Erklärung, weil sie innere Gründe nennt","Als Beweis für Selbstverwirklichung","Als Beleg für klassische Konditionierung"],"answer":0,"explain":"Wie beim Beispiel „Er isst, weil er hungrig ist“."},
+{"question":"Welcher Vergleich ist fachlich korrekt?","options":["Watson und Skinner schlossen beide innere Prozesse vollständig aus.","Skinner untersuchte Gedanken als verdecktes Verhalten, Watson schloss innere Prozesse aus.","Watson betrachtete den Menschen als Ganzes, Skinner zerlegte ihn in Reize.","Beide waren Gründer der AHP."],"answer":1,"explain":"Watson: methodologischer, „molekularer“ Behaviorismus; Skinner: radikaler, „molarer“."},
+{"question":"Du sollst eine Kritik an der klientenzentrierten Therapie nennen. Welche ist quellengestützt?","options":["Sie arbeite nur mit Belohnung und Strafe.","Sie sei an Tieren entwickelt worden.","Sie ignoriere die Erlebniswelt des Klienten.","Ätiologie und Behandlung seien je nach Störungsbild wenig differenziert ausgearbeitet gewesen."],"answer":3,"explain":"Störungen wurden pauschal auf eine gehemmte Selbstaktualisierungstendenz zurückgeführt."},
+{"question":"Welches Argument stützt die Kritik, der Behaviorismus greife zu kurz?","options":["Harlow zeigte, dass reine Futterdressuren nicht auf alle höheren Lebewesen übertragbar sind.","Pawlow bewies, dass Reflexe nicht lernbar sind.","Skinner lehnte jede Laborforschung ab.","Watson verteidigte die Introspektion."],"answer":0,"explain":"Dazu kamen Chomskys Kritik und die Kognitive Wende."}
+]
+}]}]}

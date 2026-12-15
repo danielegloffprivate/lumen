@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Der Wiener Kongress und die restaurative Ordnung","emoji":"👑","summary":"Wie Europa 1814/15 nach Napoleon neu geordnet wurde: Prinzipien, Akteure, Gebiete, Deutscher Bund und Folgen.","sources":[{"kind":"url","name":"Wiener Kongress – Wikipedia","url":"https://de.wikipedia.org/wiki/Wiener_Kongress"}]},
+"groups":[{"title":"Wiener Kongress 1814/15","blocks":[{
+"title":"Die restaurative Ordnung des Wiener Kongresses","emoji":"👑","lernziele":["geschichte-06"],
+"sources":[{"source":1,"location":"Prinzipien und Interessenkonflikte; Territoriale Neuordnung; Der Deutsche Bund; Die Heilige Allianz; Fazit und Folgen"}],
+"overview":[
+"Napoleon ist besiegt. Europa liegt in Trümmern. Vom **18. September 1814** bis zum **9. Juni 1815** verhandeln die Mächte in Wien über eine neue Ordnung. Rund 200 Staaten, Herrschaften und Städte sind vertreten.",
+"Die Leitung hat **Metternich** aus Österreich. Dazu kommen Talleyrand (Frankreich), Castlereagh (Grossbritannien), Hardenberg und Humboldt (Preussen) und Zar Alexander I. (Russland). Gastgeber ist Kaiser Franz I.",
+"Vier Prinzipien leiten den Kongress. **Restauration**: zurück zu den Verhältnissen vor der Revolution. **Legitimität**: die alten Dynastien kehren zurück. **Solidarität** der Monarchen und **Gleichgewicht** der Mächte sollen neue Kriege verhindern.",
+"Das Ergebnis ist die **Wiener Schlussakte** mit 121 Artikeln. Für Deutschland entsteht der **Deutsche Bund**, ein loser Bund mit Österreich an der Spitze. Für die Schweiz wird die immerwährende bewaffnete **Neutralität** anerkannt.",
+"Die Ordnung bringt lange Frieden zwischen den Grossmächten. Doch sie unterdrückt liberale und nationale Bewegungen. Diese setzen sich später durch, etwa in der **Märzrevolution 1848**."
+],
+"intro":{"hook":"Stell dir vor: Ein Sturm hat ganz Europa umgepflügt. Jetzt sitzen die Sieger zusammen und wollen die Möbel wieder an den alten Platz stellen.","why":"Die Ordnung von 1815 prägt Europa bis 1848. Sie erklärt Vormärz, Revolutionen und sogar die Schweizer Neutralität.","goals":["Du kannst die vier Leitprinzipien des Kongresses erklären.","Du kannst die wichtigsten Akteure und Gebietsänderungen nennen.","Du kannst begründen, warum die Ordnung als restaurativ gilt und welche Folgen sie hatte."]},
+"keyPoints":[
+"Wiener Kongress: 18. September 1814 bis 9. Juni 1815, Leitung durch Metternich.",
+"Leitprinzipien: Restauration, Legitimität, monarchische Solidarität, Gleichgewicht der Mächte.",
+"Gebiete: Preussen wächst nach Westen (Rheinlande, Westfalen) und erhält einen grossen Teil Sachsens; Russland erhält Kongresspolen.",
+"Deutscher Bund (Bundesakte 8. Juni 1815): loser Bund souveräner Staaten, Österreich als Präsidialmacht.",
+"Schweiz: immerwährende bewaffnete Neutralität anerkannt; Wallis, Neuenburg und Genf werden Kantone.",
+"Folgen: Pentarchie und lange Ruhe unter den Grossmächten, aber Repression wie die Karlsbader Beschlüsse."
+],
+"examples":[
+{"concept":"Legitimität","example":"In Spanien, Portugal und Neapel kehren die alten Dynastien auf den Thron zurück."},
+{"concept":"Gleichgewicht","example":"Preussen erhält die Rheinlande und Westfalen. So steht es als Wächter gegen Frankreich am Rhein."},
+{"concept":"Restauration","example":"Der Deutsche Bund gilt vielen Zeitgenossen als Werkzeug gegen liberale und nationale Bewegungen."},
+{"concept":"Strafe für Napoleons Verbündete","example":"Sachsen verliert rund 60 % seiner Fläche und rund 40 % seiner Einwohner, vor allem an Preussen."}
+],
+"story":{"title":"Ein Winter in Wien","setting":"Wien, 1814. Du bist junger Sekretär in der Delegation eines kleinen deutschen Staates. Bälle, Gerüchte, Geheimtreffen.","ending":"Im Juni 1815 wird die Schlussakte unterzeichnet. Du weisst jetzt: Die Ordnung soll Ruhe bringen. Aber sie hält die alten Mächte oben.","scenes":[
+{"heading":"Die alten Könige","narration":["Ein Diplomat aus Neapel strahlt. Sein altes Königshaus soll zurück auf den Thron. Er sagt: «Das ist unser gutes Recht.»"],"challenge":{"prompt":"Welches Prinzip beruft er sich?","options":["Volkssouveränität","Legitimität","Nationalstaatsprinzip"],"answer":1,"explain":"Legitimität heisst: Die alten, rechtmässigen Dynastien werden wieder eingesetzt."}},
+{"heading":"Streit um Sachsen","narration":["Preussen will ganz Sachsen. Russland will den grössten Teil Polens. Am 3. Januar 1815 schliessen Grossbritannien, Österreich und Frankreich ein Geheimabkommen."],"challenge":{"prompt":"Was ist das Ergebnis für Sachsen?","options":["Preussen erhält ganz Sachsen.","Sachsen verliert rund 60 % seiner Fläche, besteht aber weiter.","Sachsen wird russisch."],"answer":1,"explain":"Die preussischen Pläne für ganz Sachsen scheitern. Sachsen verliert aber einen grossen Teil, vor allem an Preussen."}},
+{"heading":"Napoleon ist zurück","narration":["1. März 1815: Napoleon landet wieder in Frankreich. Die Delegationen erschrecken. Am 25. März erneuern die Verbündeten ihre Allianz."],"challenge":{"prompt":"Was zeigt diese Reaktion über die Kongressmächte?","options":["Sie handeln solidarisch gegen eine Bedrohung der Ordnung.","Sie wechseln zu Napoleon über.","Sie brechen den Kongress sofort ab."],"answer":0,"explain":"Die Mächte schliessen sich zusammen. Die Schlussakte wird trotzdem am 9. Juni 1815 unterzeichnet."}},
+{"heading":"Ein Bund für Deutschland","narration":["Dein Fürst fragt: «Werden wir Teil eines starken deutschen Staates?» Du liest die Bundesakte vom 8. Juni 1815."],"challenge":{"prompt":"Was antwortest du?","options":["Ja, ein zentraler Nationalstaat mit Verfassung entsteht.","Nein, ein loser Bund souveräner Staaten mit Österreich als Präsidialmacht.","Nein, Deutschland wird unter Frankreich aufgeteilt."],"answer":1,"explain":"Der Deutsche Bund ist ein loser Staatenbund. Pläne für eine zentralere Ordnung scheiterten."}},
+{"heading":"Die Schweiz","narration":["Ein Schweizer Gesandter erzählt: Genf, Wallis und Neuenburg werden Kantone. Und etwas Grosses wird international anerkannt."],"challenge":{"prompt":"Was ist gemeint?","options":["Die Mitgliedschaft im Deutschen Bund","Die immerwährende bewaffnete Neutralität","Die Rückgabe des Veltlins an die Schweiz"],"answer":1,"explain":"Die Neutralität der Schweiz wird anerkannt. Das Veltlin dagegen gibt die Schweiz ab."}}
+]},
+"terms":[
+{"term":"Restauration","definition":"Rückkehr zu den Verhältnissen vor der Französischen Revolution; nationale und liberale Bewegungen werden unterdrückt."},
+{"term":"Legitimitätsprinzip","definition":"Die alten, rechtmässigen Herrscherhäuser werden wieder eingesetzt."},
+{"term":"Gleichgewicht der Mächte","definition":"Keine Macht soll so stark werden, dass sie die anderen bedroht; so sollen Kriege verhindert werden."},
+{"term":"Wiener Schlussakte","definition":"Abschlussvertrag des Kongresses mit 121 Artikeln, unterzeichnet am 9. Juni 1815."},
+{"term":"Deutscher Bund","definition":"Loser Bund souveräner deutscher Staaten ab 1815, Österreich als Präsidialmacht."},
+{"term":"Heilige Allianz","definition":"Bündnis von Preussen, Österreich und Russland vom 26. September 1815, von Metternich zu einem Bündnis der Herrscher gemacht."},
+{"term":"Pentarchie","definition":"Die fünf Grossmächte nach 1815: Grossbritannien, Frankreich, Österreich, Preussen, Russland."}
+],
+"facts":[
+{"statement":"Der Wiener Kongress dauerte von September 1814 bis Juni 1815.","isTrue":true,"explain":"Er lief vom 18. September 1814 bis zum 9. Juni 1815."},
+{"statement":"Frankreich wurde vom Kongress ausgeschlossen und nicht als Grossmacht anerkannt.","isTrue":false,"explain":"Talleyrand erreichte, dass Frankreich als Grossmacht anerkannt wurde."},
+{"statement":"Die Schlussakte wurde vor der Schlacht bei Waterloo unterzeichnet.","isTrue":true,"explain":"Sie wurde neun Tage vor Waterloo unterzeichnet."},
+{"statement":"Der Deutsche Bund war ein zentraler Nationalstaat mit gemeinsamer Verfassung.","isTrue":false,"explain":"Er war ein loser Bund souveräner Staaten."},
+{"statement":"Russland erhielt Kongresspolen in Personalunion.","isTrue":true,"explain":"Das ist eines der territorialen Ergebnisse für Russland."},
+{"statement":"Grossbritannien war Gründungsmitglied der Heiligen Allianz.","isTrue":false,"explain":"Die Heilige Allianz schlossen Preussen, Österreich und Russland. Grossbritannien trat nicht bei."},
+{"statement":"Die Kongressakte ächtete den Sklavenhandel.","isTrue":true,"explain":"Artikel 118 hielt die Ächtung fest, ohne konkretes Abschaffungsdatum."},
+{"statement":"Der Kongress machte Mediatisierung und Säkularisation in Deutschland rückgängig.","isTrue":false,"explain":"Mediatisierung und Säkularisation blieben bestehen."}
+],
+"quiz":[
+{"question":"Wer leitete den Wiener Kongress?","options":["Talleyrand","Castlereagh","Metternich","Hardenberg"],"answer":2,"explain":"Der österreichische Staatsmann Metternich hatte die Leitung."},
+{"question":"Was bedeutet das Prinzip der Legitimität?","options":["Wahl der Herrscher durch das Volk","Wiedereinsetzung der alten Dynastien","Gründung von Nationalstaaten","Gleiche Rechte für alle Bürger"],"answer":1,"explain":"Legitimität heisst: Die rechtmässigen alten Herrscherhäuser kehren zurück."},
+{"question":"Welche Gebiete gewann Preussen im Westen?","options":["Lombardo-Venetien","Rheinlande und Westfalen","Norwegen","Savoyen und Nizza"],"answer":1,"explain":"Damit wurde Preussen zum Garanten gegen Frankreich."},
+{"question":"Welche Macht hatte im Deutschen Bund den Vorsitz?","options":["Preussen","Bayern","Russland","Österreich"],"answer":3,"explain":"Österreich war Präsidialmacht des Deutschen Bundes."},
+{"question":"Was wurde für die Schweiz international anerkannt?","options":["Die immerwährende bewaffnete Neutralität","Der Beitritt zum Deutschen Bund","Die Abtretung Genfs an Frankreich","Eine Monarchie"],"answer":0,"explain":"Die Neutralität ist bis heute Grundlage der Schweizer Aussenpolitik."},
+{"question":"Was erhielt Schweden?","options":["Finnland","Kongresspolen","Norwegen","Lauenburg"],"answer":2,"explain":"Schweden erhielt Norwegen von Dänemark. Dänemark bekam Lauenburg."}
+],
+"cloze":[
+{"sentence":"Die Rückkehr zu den Verhältnissen vor der Revolution nennt man ___.","answer":"Restauration","hint":"Leitprinzip, beginnt mit R"},
+{"sentence":"Die Wiener Schlussakte umfasste ___ Artikel.","answer":"121","hint":"Eine Zahl über 100"},
+{"sentence":"Die Heilige Allianz wurde von Preussen, Österreich und ___ geschlossen.","answer":"Russland","hint":"Reich des Zaren"},
+{"sentence":"Die Deutsche Bundesakte wurde am 8. ___ 1815 verabschiedet.","answer":"Juni","hint":"Ein Tag vor der Schlussakte"},
+{"sentence":"Der Deutsche Bund reagierte auf liberale Bewegungen mit den ___ Beschlüssen.","answer":"Karlsbader","hint":"Nach einem Kurort benannt"}
+],
+"sequences":[
+{"prompt":"Ordne chronologisch.","items":["Beginn des Wiener Kongresses (18.9.1814)","Rückkehr Napoleons nach Frankreich (1.3.1815)","Unterzeichnung der Wiener Schlussakte (9.6.1815)","Gründung der Heiligen Allianz (26.9.1815)"]}
+],
+"exam":[
+{"question":"Warum erhielt Preussen die Rheinlande und Westfalen?","options":["Als Belohnung für ein Bündnis mit Napoleon","Damit Preussen als Garant gegen Frankreich am Rhein steht","Weil dort die preussische Dynastie herkam","Um Russland zu schwächen"],"answer":1,"explain":"Das stützt das Prinzip des Gleichgewichts: Preussen soll Frankreich eindämmen."},
+{"question":"Wie gelang es Talleyrand, Frankreichs Stellung zu sichern?","options":["Er drohte mit Napoleon.","Er berief sich auf die Legitimität und nutzte den Konflikt um Polen und Sachsen.","Er trat der Heiligen Allianz bei.","Er verzichtete auf alle Forderungen."],"answer":1,"explain":"Talleyrand vertrat das Legitimitätsprinzip. Im Streit um Polen und Sachsen näherte sich Frankreich Grossbritannien und Österreich an und wurde als Grossmacht anerkannt."},
+{"question":"Welche Aussage beschreibt die restaurative Ordnung am besten?","options":["Sie förderte nationale Einigungen wie in Italien.","Sie stellte alte Dynastien her und war skeptisch gegenüber liberalen und nationalen Bewegungen.","Sie schuf in allen Staaten demokratische Verfassungen.","Sie löste alle Konflikte dauerhaft."],"answer":1,"explain":"Der Kongress war restaurativ. Italien blieb zersplittert, Preussen und Österreich hatten bis 1848 keine geschriebene Verfassung."},
+{"question":"Welche Entwicklung zeigt, dass die Ordnung von 1815 langfristig nicht hielt?","options":["Die Anerkennung der Schweizer Neutralität","Die Rangordnung der Diplomaten","Die Julirevolution 1830 und die Märzrevolution 1848","Die Rheinschifffahrtskommission"],"answer":2,"explain":"Revolutionen und später die Einigungen Italiens und Deutschlands setzten sich gegen 1815 durch."},
+{"question":"Was spricht für eine positive Bilanz des Kongresses?","options":["Die Pentarchie brachte bis zum Krimkrieg weitgehend Ruhe zwischen den Grossmächten.","Polen wurde ein unabhängiger Nationalstaat.","Der Sklavenhandel wurde mit festem Datum abgeschafft.","Deutschland wurde ein Nationalstaat."],"answer":0,"explain":"Das Gleichgewicht der fünf Grossmächte verhinderte lange grosse Kriege untereinander."},
+{"question":"Warum verlor Sachsen so viel Gebiet?","options":["Es hatte sich zu spät von Napoleon gelöst.","Es war von Russland erobert worden.","Es wollte dem Deutschen Bund nicht beitreten.","Es hatte gegen Preussen Krieg geführt."],"answer":0,"explain":"Der Gebietsverlust war als Strafe für das späte Abrücken von Napoleon gedacht."}
+]
+}]}]}

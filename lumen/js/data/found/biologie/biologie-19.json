@@ -1,0 +1,277 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Genmutationen: Entstehung und Bedeutung",
+    "emoji": "🧬",
+    "summary": "Wie Genmutationen entstehen (Replikationsfehler, Mutagene), welche Arten es gibt (Substitution, Insertion, Deletion, Rasterschub) und was sie bewirken: von stumm bis tödlich, von Erbkrankheit bis Motor der Evolution.",
+    "sources": [
+      { "kind": "url", "name": "Genmutation • Definition, Arten & Beispiele (Studyflix)", "url": "https://studyflix.de/biologie/genmutation-2484" },
+      { "kind": "url", "name": "Genmutation – Wikipedia", "url": "https://de.wikipedia.org/wiki/Genmutation" },
+      { "kind": "url", "name": "Mutation – Wikipedia", "url": "https://de.wikipedia.org/wiki/Mutation" }
+    ]
+  },
+  "groups": [ {
+    "title": "Genmutationen",
+    "blocks": [
+      {
+        "title": "Wie Genmutationen zustande kommen",
+        "emoji": "🔬",
+        "lernziele": ["biologie-19"],
+        "sources": [
+          { "source": 1, "location": "Definition, Arten, Ursachen" },
+          { "source": 2, "location": "Definition, Arten von Genmutationen" },
+          { "source": 3, "location": "Ursachen, Spontane und induzierte Mutationen" }
+        ],
+        "overview": [
+          "Eine **Genmutation** ist eine dauerhafte Änderung in der Basensequenz eines einzelnen Gens. Sind grössere Chromosomenabschnitte betroffen, spricht man von einer Chromosomenmutation. Ändert sich die Zahl der Chromosomen, ist es eine Genommutation.",
+          "Genmutationen entstehen auf zwei Wegen: **spontan** oder **induziert**. Spontan heisst: ohne erkennbaren äusseren Auslöser, etwa durch Fehler beim Kopieren der DNA oder durch chemischen Zerfall eines Nukleotids. Induziert heisst: ein **Mutagen** löst sie aus, zum Beispiel UV-Strahlung, ionisierende Strahlung oder bestimmte Chemikalien.",
+          "Je nach Mechanismus unterscheidet man: **Substitution** (eine Base wird ersetzt), **Deletion** (Basen gehen verloren) und **Insertion** (Basen kommen dazu). Ist die Zahl der eingefügten oder entfernten Basen kein Vielfaches von drei, verschiebt sich das **Leseraster**."
+        ],
+        "intro": {
+          "hook": "Stell dir vor, du kopierst ein Kochbuch mit drei Milliarden Buchstaben von Hand ab. Ein paar Tippfehler sind fast sicher. Genau das passiert bei jeder DNA-Verdopplung.",
+          "why": "Mutationen erklären Erbkrankheiten, Krebs und die Vielfalt des Lebens. Ohne sie gäbe es keine Evolution.",
+          "goals": [
+            "Du kannst spontane und induzierte Mutationen unterscheiden und Beispiele für Mutagene nennen.",
+            "Du kannst Substitution, Insertion und Deletion beschreiben.",
+            "Du kannst erklären, wann eine Rastermutation entsteht und wann nicht."
+          ]
+        },
+        "keyPoints": [
+          "Genmutation = dauerhafte Änderung der Basensequenz eines Gens.",
+          "Spontane Ursachen: Fehler bei der DNA-Replikation, chemischer Zerfall von Nukleotiden (z. B. Desaminierung: Cytosin wird zu Uracil).",
+          "Induzierte Ursachen: Mutagene wie UV-Strahlung, ionisierende Strahlung (z. B. Röntgenstrahlen) und mutagene Chemikalien.",
+          "Punktmutation durch Substitution: eine einzige Base wird ausgetauscht.",
+          "Transition: Purin gegen Purin oder Pyrimidin gegen Pyrimidin. Transversion: Purin gegen Pyrimidin oder umgekehrt.",
+          "Insertion oder Deletion von 1, 2, 4 … Basen verschiebt das Leseraster. Bei 3, 6, 9 … Basen bleibt das Raster erhalten."
+        ],
+        "examples": [
+          { "concept": "Spontane Mutation", "example": "Cytosin zerfällt chemisch durch Desaminierung zu Uracil. Niemand hat das ausgelöst – es passiert einfach." },
+          { "concept": "Induzierte Mutation", "example": "Hermann Joseph Muller zeigte 1927, dass Röntgenstrahlen Mutationen auslösen." },
+          { "concept": "Transversion", "example": "C wird durch A ersetzt: aus dem Codon CUU (Leucin) wird AUU (Isoleucin)." },
+          { "concept": "In-frame-Deletion", "example": "Sechs Basenpaare fehlen. Dem Protein fehlen dann genau zwei Aminosäuren, der Rest bleibt gleich." },
+          { "concept": "Out-of-frame-Deletion", "example": "Eine einzige Base fehlt. Ab dieser Stelle werden alle Tripletts anders gelesen – das Protein ist ab dort verändert." },
+          { "concept": "Replikationsfehler", "example": "Die DNA-Polymerase α der Eukaryoten hat keine Korrekturlese-Funktion (Proofreading). Ihre Fehler bleiben eher stehen." }
+        ],
+        "story": {
+          "title": "Tippfehler im Erbgut",
+          "setting": "Du bist eine Qualitätsprüferin in der Kopierabteilung einer Zelle. Deine Aufgabe: herausfinden, woher die Fehler in der DNA kommen.",
+          "ending": "Du weisst jetzt: Fehler entstehen spontan oder durch Mutagene, und ihre Art entscheidet, wie stark das Protein verändert wird.",
+          "scenes": [
+            {
+              "heading": "Der Fehler ohne Täter",
+              "narration": ["Im Zellkern findest du ein Uracil in der DNA. Es gab keine Strahlung und kein Gift. Ein Cytosin ist von selbst chemisch zerfallen – durch Desaminierung."],
+              "challenge": { "prompt": "Wie nennt man eine solche Mutation ohne äusseren Auslöser?", "options": ["Induzierte Mutation", "Spontane Mutation", "Genommutation"], "answer": 1, "explain": "Ohne erkennbaren äusseren Auslöser spricht man von einer spontanen Mutation." }
+            },
+            {
+              "heading": "Die Sonnenanbeterin",
+              "narration": ["In einer Hautzelle findest du viele neue Fehler. Die Zelle lag stundenlang in starker Sonne. UV-Strahlung ist ein Mutagen."],
+              "challenge": { "prompt": "Welche Mutationsart liegt hier vor?", "options": ["Spontane Mutation", "Genommutation", "Induzierte Mutation"], "answer": 2, "explain": "Mutationen, die ein Mutagen wie UV-Strahlung auslöst, heissen induziert." }
+            },
+            {
+              "heading": "Ein Buchstabe vertauscht",
+              "narration": ["Im nächsten Gen ist ein C durch ein A ersetzt. Das Codon CUU (Leucin) wurde zu AUU (Isoleucin). C ist ein Pyrimidin, A ein Purin."],
+              "challenge": { "prompt": "Wie heisst dieser Basenaustausch genau?", "options": ["Transversion", "Transition", "Insertion"], "answer": 0, "explain": "Purin gegen Pyrimidin (oder umgekehrt) ist eine Transversion." }
+            },
+            {
+              "heading": "Eine Base zu wenig",
+              "narration": ["Ein anderes Gen hat genau eine Base verloren. Die Ribosomen lesen die mRNA immer in Dreierschritten. Ab der Lücke ist jedes Triplett verschoben."],
+              "challenge": { "prompt": "Was ist die Folge?", "options": ["Nur eine Aminosäure fehlt", "Das Leseraster verschiebt sich, das Protein ist ab dort verändert", "Es passiert gar nichts"], "answer": 1, "explain": "Eine Deletion, deren Basenzahl nicht durch drei teilbar ist, ist eine Rastermutation (out-of-frame)." }
+            },
+            {
+              "heading": "Sechs auf einen Streich",
+              "narration": ["Zum Schluss findest du ein Gen, dem sechs Basenpaare fehlen. Sechs ist durch drei teilbar."],
+              "challenge": { "prompt": "Was bedeutet das für das Protein?", "options": ["Es fehlen genau zwei Aminosäuren, das Raster bleibt erhalten", "Das Raster verschiebt sich", "Es fehlen sechs Aminosäuren"], "answer": 0, "explain": "In-frame-Deletion: 6 Basen = 2 Codons = 2 Aminosäuren fehlen, der Rest wird normal gelesen." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Genmutation", "definition": "Dauerhafte Änderung der Basensequenz eines einzelnen Gens." },
+          { "term": "Spontane Mutation", "definition": "Mutation ohne erkennbaren äusseren Auslöser, z. B. durch Replikationsfehler oder chemischen Zerfall eines Nukleotids." },
+          { "term": "Induzierte Mutation", "definition": "Mutation, die durch ein Mutagen ausgelöst wird." },
+          { "term": "Mutagen", "definition": "Auslöser von Mutationen, z. B. UV-Strahlung, ionisierende Strahlung oder bestimmte Chemikalien." },
+          { "term": "Substitution", "definition": "Austausch einer Base gegen eine andere (Punktmutation)." },
+          { "term": "Transition", "definition": "Substitution Purin gegen Purin oder Pyrimidin gegen Pyrimidin." },
+          { "term": "Transversion", "definition": "Substitution Purin gegen Pyrimidin oder umgekehrt." },
+          { "term": "Deletion", "definition": "Verlust einer oder mehrerer Basen." },
+          { "term": "Insertion", "definition": "Einfügen einer oder mehrerer Basen in die DNA." },
+          { "term": "Rastermutation", "definition": "Verschiebung des Leserasters durch Insertion oder Deletion einer Basenzahl, die nicht durch drei teilbar ist." }
+        ],
+        "facts": [
+          { "statement": "Eine Genmutation betrifft nur ein einzelnes Gen.", "isTrue": true, "explain": "Sind grössere Chromosomenabschnitte betroffen, ist es eine Chromosomenmutation." },
+          { "statement": "Spontane Mutationen werden immer durch Strahlung ausgelöst.", "isTrue": false, "explain": "Spontane Mutationen haben keinen erkennbaren äusseren Auslöser, z. B. Replikationsfehler." },
+          { "statement": "UV-Strahlung ist ein Mutagen.", "isTrue": true, "explain": "UV-Strahlung, ionisierende Strahlung und bestimmte Chemikalien sind Mutagene." },
+          { "statement": "Bei einer Transition wird ein Purin gegen ein Pyrimidin ausgetauscht.", "isTrue": false, "explain": "Das ist eine Transversion. Transition: Purin gegen Purin oder Pyrimidin gegen Pyrimidin." },
+          { "statement": "Eine Deletion von drei Basen verschiebt das Leseraster nicht.", "isTrue": true, "explain": "Drei ist durch drei teilbar: in-frame, es fehlt eine Aminosäure." },
+          { "statement": "Eine Insertion einer einzigen Base lässt das Leseraster unverändert.", "isTrue": false, "explain": "Eins ist nicht durch drei teilbar, also verschiebt sich das Raster." },
+          { "statement": "Durch Desaminierung kann Cytosin zu Uracil werden.", "isTrue": true, "explain": "Das ist ein Beispiel für eine spontane Mutation durch chemischen Zerfall." },
+          { "statement": "Die DNA-Polymerase α der Eukaryoten besitzt eine Proofreading-Funktion.", "isTrue": false, "explain": "Gerade ihr fehlt diese Korrekturlese-Aktivität." },
+          { "statement": "Hermann Joseph Muller zeigte 1927, dass Röntgenstrahlen Mutationen auslösen.", "isTrue": true, "explain": "Das war der experimentelle Nachweis induzierter Mutationen." },
+          { "statement": "Eine Änderung der Chromosomenzahl ist eine Genmutation.", "isTrue": false, "explain": "Das ist eine Genommutation, z. B. Trisomie 21." }
+        ],
+        "quiz": [
+          { "question": "Was ist eine Genmutation?", "options": ["Änderung der Chromosomenzahl", "Dauerhafte Änderung der Basensequenz eines Gens", "Änderung der Chromosomenstruktur", "Vorübergehende Änderung der mRNA"], "answer": 1, "explain": "Genmutation = dauerhafte Änderung der Basensequenz eines einzelnen Gens." },
+          { "question": "Welches ist ein Beispiel für eine spontane Mutation?", "options": ["Schaden durch Röntgenstrahlen", "Schaden durch UV-Licht", "Fehler der DNA-Polymerase beim Kopieren", "Schaden durch eine mutagene Chemikalie"], "answer": 2, "explain": "Replikationsfehler entstehen ohne äusseren Auslöser." },
+          { "question": "Welcher Austausch ist eine Transversion?", "options": ["A gegen G", "C gegen T", "C gegen A", "G gegen A"], "answer": 2, "explain": "C (Pyrimidin) gegen A (Purin) wechselt die Basenklasse." },
+          { "question": "Wie viele Aminosäuren fehlen bei einer In-frame-Deletion von 6 Basenpaaren?", "options": ["6", "3", "1", "2"], "answer": 3, "explain": "6 Basen = 2 Tripletts = 2 Aminosäuren." },
+          { "question": "Welche Insertion verschiebt das Leseraster?", "options": ["3 Basen", "6 Basen", "4 Basen", "9 Basen"], "answer": 2, "explain": "4 ist nicht durch drei teilbar." },
+          { "question": "Welches ist KEIN Mutagen?", "options": ["UV-Strahlung", "Ionisierende Strahlung", "Mutagene Chemikalien", "Die Redundanz des genetischen Codes"], "answer": 3, "explain": "Die Redundanz des Codes ist eine Eigenschaft des Codes, kein Auslöser." },
+          { "question": "Was beschreibt eine Insertion?", "options": ["Basen werden eingefügt", "Basen gehen verloren", "Eine Base wird ersetzt", "Ein Chromosom fehlt"], "answer": 0, "explain": "Insertion = Einfügen von Basen in die DNA." }
+        ],
+        "cloze": [
+          { "sentence": "Eine Mutation ohne äusseren Auslöser heisst ___ Mutation.", "answer": "spontane", "hint": "Gegenteil von induziert" },
+          { "sentence": "Ein Auslöser von Mutationen heisst ___.", "answer": "Mutagen", "hint": "z. B. UV-Strahlung" },
+          { "sentence": "Der Austausch einer einzelnen Base heisst ___.", "answer": "Substitution", "hint": "Ersetzen" },
+          { "sentence": "Durch Desaminierung kann Cytosin zu ___ werden.", "answer": "Uracil", "hint": "Base der RNA" },
+          { "sentence": "Ist die Zahl der eingefügten Basen nicht durch drei teilbar, verschiebt sich das ___.", "answer": "Leseraster", "hint": "Dreierschritte" },
+          { "sentence": "Purin gegen Purin auszutauschen nennt man ___.", "answer": "Transition", "hint": "Nicht Transversion" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne von klein nach gross: Welche Ebene der Veränderung ist betroffen?", "items": ["Genmutation (ein Gen)", "Chromosomenmutation (Chromosomenstruktur)", "Genommutation (Chromosomenzahl)"] }
+        ],
+        "exam": [
+          { "question": "Eine Deletion entfernt 2 Basen mitten in einem Gen. Was ist die wahrscheinlichste Folge?", "options": ["Zwei Aminosäuren fehlen, sonst ist alles gleich", "Das Leseraster verschiebt sich, das Protein ist ab der Stelle verändert", "Das Protein bleibt unverändert", "Das Chromosom geht verloren"], "answer": 1, "explain": "2 ist nicht durch 3 teilbar: Out-of-frame-Deletion." },
+          { "question": "Warum sind In-frame-Deletionen meist weniger schädlich als Out-of-frame-Deletionen?", "options": ["Weil sie nur in Introns vorkommen", "Weil nur einzelne Aminosäuren fehlen und das Raster erhalten bleibt", "Weil sie immer repariert werden", "Weil sie keine Basen entfernen"], "answer": 1, "explain": "Das Raster bleibt erhalten; nur die entfernten Codons fehlen." },
+          { "question": "Welches Paar ordnet Ursache und Typ richtig zu?", "options": ["Replikationsfehler – induziert", "UV-Strahlung – spontan", "Desaminierung von Cytosin – spontan", "Röntgenstrahlen – spontan"], "answer": 2, "explain": "Chemischer Zerfall eines Nukleotids passiert ohne äusseren Auslöser." },
+          { "question": "Ein Codon CUU wird zu AUU. Welche Aussage stimmt?", "options": ["Transition, gleiche Aminosäure", "Transversion, Leucin wird zu Isoleucin", "Rastermutation", "Insertion"], "answer": 1, "explain": "C→A ist Pyrimidin→Purin; CUU codiert Leucin, AUU Isoleucin." },
+          { "question": "Warum häufen sich Fehler eher bei Polymerasen ohne Proofreading?", "options": ["Weil sie mehr Basen einbauen", "Weil sie falsch eingebaute Basen nicht selbst korrigieren", "Weil sie nur RNA herstellen", "Weil sie Mutagene produzieren"], "answer": 1, "explain": "Proofreading korrigiert falsch eingebaute Basen; fehlt es, bleiben Fehler eher bestehen." },
+          { "question": "Eine Insertion von 9 Basen in ein Exon bewirkt …", "options": ["eine Verschiebung des Leserasters", "drei zusätzliche Aminosäuren bei erhaltenem Raster", "den Verlust von drei Aminosäuren", "eine Genommutation"], "answer": 1, "explain": "9 = 3 × 3: drei zusätzliche Codons, Raster bleibt." },
+          { "question": "Welche Aussage über Mutagene ist richtig?", "options": ["Sie lösen induzierte Mutationen aus", "Sie verhindern Mutationen", "Sie sind immer Chemikalien", "Sie wirken nur auf Chromosomenzahl"], "answer": 0, "explain": "Mutagene (Strahlung, Chemikalien) lösen induzierte Mutationen aus." },
+          { "question": "Was unterscheidet eine Gen- von einer Chromosomenmutation?", "options": ["Genmutationen sind immer tödlich", "Genmutationen betreffen ein Gen, Chromosomenmutationen grössere Chromosomenabschnitte", "Chromosomenmutationen betreffen nur eine Base", "Es gibt keinen Unterschied"], "answer": 1, "explain": "Entscheidend ist die Grösse des betroffenen Bereichs." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Was Genmutationen bewirken und bedeuten",
+        "emoji": "⚖️",
+        "lernziele": ["biologie-19"],
+        "sources": [
+          { "source": 1, "location": "Punktmutation, Beispiele, Keimbahn- und Körperzellmutation" },
+          { "source": 2, "location": "Arten von Genmutationen, Beispiele" },
+          { "source": 3, "location": "Folgen, Evolution, Erbkrankheiten, vorteilhafte Mutationen" }
+        ],
+        "overview": [
+          "Was eine Substitution bewirkt, hängt vom neuen Codon ab. Codiert es dieselbe Aminosäure, ist die Mutation **stumm** – möglich, weil der genetische Code redundant ist. Codiert es eine andere Aminosäure, ist es eine **Missense-Mutation**. Wird es zum Stoppcodon, ist es eine **Nonsense-Mutation**: die Translation bricht ab.",
+          "Wichtig ist auch, **wo** die Mutation passiert. Eine **Keimbahnmutation** in Ei- oder Spermienzellen kann vererbt werden. Eine **somatische Mutation** in Körperzellen wird nicht an Nachkommen weitergegeben, kann aber Krebs auslösen und zum Altern beitragen.",
+          "Mutationen sind nicht nur schlecht. Sie erzeugen **genetische Variabilität**. Die natürliche Selektion entscheidet, ob sich eine vorteilhafte Mutation ausbreitet. So sind Mutationen ein Motor der Evolution."
+        ],
+        "intro": {
+          "hook": "Dieselbe Mutation kann krank machen und Leben retten: Wer die Sichelzell-Mutation nur einmal trägt, ist besser gegen Malaria geschützt.",
+          "why": "Mit der Bedeutung von Mutationen erklärst du Erbkrankheiten, Krebs und Evolution – zentrale Matura-Themen.",
+          "goals": [
+            "Du kannst stumme, Missense- und Nonsense-Mutationen unterscheiden.",
+            "Du kannst Keimbahn- und somatische Mutationen vergleichen.",
+            "Du kannst schädliche und vorteilhafte Mutationen mit Beispielen erklären.",
+            "Du kannst die Rolle von Mutationen für die Evolution begründen."
+          ]
+        },
+        "keyPoints": [
+          "Stumme Mutation: neues Codon, gleiche Aminosäure – Protein unverändert.",
+          "Missense-Mutation: andere Aminosäure; die Wirkung hängt davon ab, wie ähnlich die Aminosäuren sind.",
+          "Nonsense-Mutation: Stoppcodon entsteht – die Translation endet vorzeitig.",
+          "Folgen reichen von keiner Wirkung über schädlich bis tödlich; manche sind vorteilhaft.",
+          "Keimbahnmutationen sind vererbbar; somatische Mutationen nicht, sie können aber Krebs verursachen.",
+          "Mutationen schaffen Variabilität, auf die die Selektion wirkt."
+        ],
+        "examples": [
+          { "concept": "Missense, fast neutral", "example": "CUU (Leucin) wird zu AUU (Isoleucin). Die beiden Aminosäuren sind chemisch sehr ähnlich, die Proteinfunktion bleibt eventuell erhalten." },
+          { "concept": "Sichelzellanämie", "example": "Verändertes Hämoglobin macht rote Blutkörperchen sichelförmig. Reinerbig: schwere Anämie. Mischerbig: besserer Schutz vor Malaria – deshalb ist die Mutation in Malariagebieten häufiger." },
+          { "concept": "Mukoviszidose", "example": "Ein defektes CFTR-Gen auf Chromosom 7 führt zu zähem Schleim in Organen. Sie ist die häufigste Erbkrankheit in Nordeuropa." },
+          { "concept": "Laktosetoleranz", "example": "Eine Mutation vor rund 8000 bis 10000 Jahren ermöglichte es, Milchzucker ein Leben lang zu verdauen." },
+          { "concept": "Lenski-Experiment", "example": "2003 tauchten E.-coli-Mutanten auf, die Citrat verwerten konnten – der Wildtyp kann das nicht." },
+          { "concept": "Krebs", "example": "Mutationen in BRCA1 oder BRCA2 erhöhen das Brustkrebsrisiko um den Faktor 10 bis 20." }
+        ],
+        "story": {
+          "title": "Die Genberaterin",
+          "setting": "Du arbeitest einen Tag in einer genetischen Beratungsstelle. Jeder Fall zeigt eine andere Seite von Mutationen.",
+          "ending": "Am Abend ist dir klar: Ob eine Mutation schadet, hilft oder nichts tut, hängt vom Codon, vom Gen, vom Zelltyp und von der Umwelt ab.",
+          "scenes": [
+            {
+              "heading": "Fall 1: Alles beim Alten",
+              "narration": ["Bei Herrn A. ist eine Base ausgetauscht. Das neue Codon codiert aber dieselbe Aminosäure. Der genetische Code ist redundant: viele Aminosäuren haben mehrere Codons."],
+              "challenge": { "prompt": "Welche Mutation liegt vor?", "options": ["Nonsense-Mutation", "Stumme Mutation", "Rastermutation"], "answer": 1, "explain": "Gleiche Aminosäure, gleiches Protein: stumme Mutation." }
+            },
+            {
+              "heading": "Fall 2: Der frühe Stopp",
+              "narration": ["Bei Frau B. ist aus einem Aminosäure-Codon ein Stoppcodon geworden. Das Ribosom hört dort auf zu übersetzen."],
+              "challenge": { "prompt": "Was ist die Folge?", "options": ["Ein verkürztes Protein", "Ein längeres Protein", "Ein unverändertes Protein"], "answer": 0, "explain": "Nonsense-Mutation: Die Translation bricht vorzeitig ab." }
+            },
+            {
+              "heading": "Fall 3: Die Malaria-Frage",
+              "narration": ["Eine Familie aus einem Malariagebiet kommt. Die Mutter trägt die Sichelzell-Mutation auf einem Allel, das andere Allel ist normal. Ihr geht es gut."],
+              "challenge": { "prompt": "Warum ist die Mutation in Malariagebieten häufig?", "options": ["Mischerbige sind besser vor Malaria geschützt", "Reinerbige sind besonders gesund", "Die Mutation verhindert Anämie"], "answer": 0, "explain": "Der Vorteil der Mischerbigen gegen Malaria wird durch Selektion begünstigt." }
+            },
+            {
+              "heading": "Fall 4: Hautkrebs",
+              "narration": ["Ein Patient hat einen Hauttumor. Die Mutation ist nur in den Tumorzellen der Haut zu finden, nicht in Ei- oder Spermienzellen."],
+              "challenge": { "prompt": "Wird die Mutation an seine Kinder vererbt?", "options": ["Ja, immer", "Nein, es ist eine somatische Mutation", "Nur an Söhne"], "answer": 1, "explain": "Somatische Mutationen betreffen Körperzellen und werden nicht an Nachkommen weitergegeben." }
+            },
+            {
+              "heading": "Fall 5: Das Erbe",
+              "narration": ["Eine Frau trägt eine Mutation im CFTR-Gen in all ihren Zellen, auch in den Eizellen. Sie hat sie von ihrem Vater geerbt."],
+              "challenge": { "prompt": "Was gilt für diese Mutation?", "options": ["Sie ist somatisch und nicht vererbbar", "Sie ist eine Keimbahnmutation und kann weitergegeben werden", "Sie ist eine Genommutation"], "answer": 1, "explain": "Mutationen in Keimzellen können an Nachkommen vererbt werden." }
+            },
+            {
+              "heading": "Fall 6: Der Blick aufs Ganze",
+              "narration": ["Am Abend liest du über Laktosetoleranz: eine Mutation, die sich ausgebreitet hat, weil sie Menschen einen Vorteil brachte."],
+              "challenge": { "prompt": "Was entscheidet, ob sich eine vorteilhafte Mutation ausbreitet?", "options": ["Die Mutationsrate", "Die natürliche Selektion", "Der Zufall allein"], "answer": 1, "explain": "Mutationen liefern Variabilität; die Selektion bestimmt, ob vorteilhafte Varianten sich durchsetzen." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Stumme Mutation", "definition": "Substitution, bei der das neue Codon dieselbe Aminosäure codiert." },
+          { "term": "Missense-Mutation", "definition": "Substitution, bei der das neue Codon eine andere Aminosäure codiert." },
+          { "term": "Nonsense-Mutation", "definition": "Substitution, bei der ein Stoppcodon entsteht und die Translation vorzeitig endet." },
+          { "term": "Redundanz des genetischen Codes", "definition": "Viele Aminosäuren werden von mehreren Codons codiert; deshalb sind stumme Mutationen möglich." },
+          { "term": "Keimbahnmutation", "definition": "Mutation in Keimzellen (Ei- oder Spermienzellen); kann vererbt werden." },
+          { "term": "Somatische Mutation", "definition": "Mutation in Körperzellen; wird nicht an Nachkommen vererbt, kann aber Krebs auslösen." },
+          { "term": "Gendefekt", "definition": "Genmutation, die dem Organismus schadet." },
+          { "term": "Polymorphismus", "definition": "Genvariante, die mit über 1 % Häufigkeit in einer Population vorkommt." }
+        ],
+        "facts": [
+          { "statement": "Eine stumme Mutation verändert die Aminosäuresequenz nicht.", "isTrue": true, "explain": "Das neue Codon codiert dieselbe Aminosäure." },
+          { "statement": "Eine Nonsense-Mutation fügt eine zusätzliche Aminosäure ein.", "isTrue": false, "explain": "Es entsteht ein Stoppcodon; die Translation bricht ab." },
+          { "statement": "Somatische Mutationen können zu Krebs führen.", "isTrue": true, "explain": "Sie können normale Zellen in Krebszellen umwandeln." },
+          { "statement": "Somatische Mutationen werden immer an die Kinder vererbt.", "isTrue": false, "explain": "Nur Keimbahnmutationen sind vererbbar." },
+          { "statement": "Mischerbige Träger der Sichelzell-Mutation sind besser vor Malaria geschützt.", "isTrue": true, "explain": "Deshalb ist die Mutation in Malariagebieten häufiger." },
+          { "statement": "Alle Mutationen sind schädlich.", "isTrue": false, "explain": "Sie können ohne Wirkung, schädlich, tödlich oder vorteilhaft sein." },
+          { "statement": "Mutationen sind ein Motor der Evolution.", "isTrue": true, "explain": "Sie liefern genetische Variabilität, auf die die Selektion wirkt." },
+          { "statement": "Mukoviszidose beruht auf einem Defekt im Hämoglobin-Gen.", "isTrue": false, "explain": "Ursache ist ein defektes CFTR-Gen auf Chromosom 7." },
+          { "statement": "Eine Missense-Mutation kann fast wirkungslos sein, wenn die neue Aminosäure der alten chemisch sehr ähnlich ist.", "isTrue": true, "explain": "Beispiel: Leucin → Isoleucin." },
+          { "statement": "Keimbahnmutationen haben immer eine starke Wirkung auf den Träger selbst.", "isTrue": false, "explain": "Sie haben meist keine direkte Wirkung auf den Träger, werden aber vererbt." }
+        ],
+        "quiz": [
+          { "question": "Warum sind stumme Mutationen möglich?", "options": ["Weil der genetische Code redundant ist", "Weil Ribosomen Fehler korrigieren", "Weil Introns nicht abgelesen werden", "Weil die DNA doppelsträngig ist"], "answer": 0, "explain": "Viele Aminosäuren haben mehrere Codons." },
+          { "question": "Ein Codon wird zum Stoppcodon. Wie heisst das?", "options": ["Missense", "Stumm", "Nonsense", "Transition"], "answer": 2, "explain": "Nonsense-Mutation: vorzeitiger Abbruch der Translation." },
+          { "question": "Welche Mutation kann an Nachkommen vererbt werden?", "options": ["Mutation in einer Hautzelle", "Mutation in einer Leberzelle", "Mutation in einem Tumor der Lunge", "Mutation in einer Spermienzelle"], "answer": 3, "explain": "Nur Keimbahnmutationen werden vererbt." },
+          { "question": "Welche Mutation gilt als vorteilhaft?", "options": ["Laktosetoleranz", "Mukoviszidose", "Bluterkrankheit", "Phenylketonurie"], "answer": 0, "explain": "Laktosetoleranz erlaubt das lebenslange Verdauen von Milchzucker." },
+          { "question": "Wovon hängt die Wirkung einer Missense-Mutation ab?", "options": ["Von der Länge des Chromosoms", "Davon, wie ähnlich alte und neue Aminosäure sind", "Von der Zahl der Introns", "Vom Geschlecht"], "answer": 1, "explain": "Ähnliche Aminosäuren verändern die Proteinfunktion oft kaum." },
+          { "question": "Welche Rolle spielen Mutationen in der Evolution?", "options": ["Sie verhindern Selektion", "Sie liefern genetische Variabilität", "Sie bestimmen allein die Richtung der Evolution", "Keine"], "answer": 1, "explain": "Selektion wirkt auf die von Mutationen erzeugte Vielfalt." },
+          { "question": "Was passiert bei reinerbiger Sichelzellanämie?", "options": ["Schutz vor Malaria ohne Nachteile", "Schwere Anämie", "Keine Wirkung", "Laktoseintoleranz"], "answer": 1, "explain": "Reinerbig führt die Mutation zu einer schweren Anämie." }
+        ],
+        "cloze": [
+          { "sentence": "Codiert das neue Codon dieselbe Aminosäure, ist die Mutation ___.", "answer": "stumm", "hint": "Man merkt nichts" },
+          { "sentence": "Bei einer ___-Mutation entsteht ein Stoppcodon.", "answer": "Nonsense", "hint": "Unsinn" },
+          { "sentence": "Mutationen in Körperzellen nennt man ___ Mutationen.", "answer": "somatische", "hint": "soma = Körper" },
+          { "sentence": "Mukoviszidose beruht auf einem defekten ___-Gen.", "answer": "CFTR", "hint": "Vier Buchstaben" },
+          { "sentence": "Ob sich eine vorteilhafte Mutation ausbreitet, entscheidet die natürliche ___.", "answer": "Selektion", "hint": "Darwin" },
+          { "sentence": "Eine Genmutation, die dem Organismus schadet, heisst ___.", "answer": "Gendefekt", "hint": "Defekt" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Folgen einer Substitution von der schwächsten zur stärksten Wirkung auf das Protein:", "items": ["Stumme Mutation (gleiche Aminosäure)", "Missense mit ähnlicher Aminosäure", "Missense mit sehr verschiedener Aminosäure", "Nonsense-Mutation (Abbruch)"] }
+        ],
+        "exam": [
+          { "question": "Eine Mutation tritt nur in den Zellen eines Lungentumors auf. Welche Aussage ist korrekt?", "options": ["Sie wird sicher an die Kinder vererbt", "Sie ist somatisch und wird nicht an Nachkommen weitergegeben", "Sie ist eine Genommutation", "Sie ist zwingend stumm"], "answer": 1, "explain": "Körperzellmutation: nicht vererbbar, aber krebsrelevant." },
+          { "question": "Warum bleibt die Sichelzell-Mutation in Malariagebieten häufig, obwohl Reinerbige schwer krank werden?", "options": ["Weil Mischerbige einen Selektionsvorteil gegen Malaria haben", "Weil die Mutation dort öfter neu entsteht", "Weil Reinerbige gesünder sind", "Weil Malaria die Mutation auslöst"], "answer": 0, "explain": "Der Vorteil der Mischerbigen hält die Mutation in der Population." },
+          { "question": "Welche Substitution hat am wahrscheinlichsten die stärkste Wirkung auf das Protein?", "options": ["Stumme Mutation", "Missense Leucin → Isoleucin", "Nonsense-Mutation am Anfang des Gens", "Mutation ohne Änderung der Aminosäure"], "answer": 2, "explain": "Ein früher Abbruch der Translation erzeugt ein stark verkürztes Protein." },
+          { "question": "Warum hat eine Keimbahnmutation meist keine direkte Wirkung auf ihren Träger?", "options": ["Weil sie nur in Keimzellen liegt, die nicht den Körper aufbauen", "Weil sie immer stumm ist", "Weil sie sofort repariert wird", "Weil sie nur bei Bakterien vorkommt"], "answer": 0, "explain": "Sie betrifft Ei- oder Spermienzellen; wirksam wird sie beim Nachkommen." },
+          { "question": "Welche Aussage zur Bedeutung von Mutationen ist am besten begründet?", "options": ["Mutationen sind immer schädlich und sollten verhindert werden", "Mutationen erzeugen Variabilität; die Selektion entscheidet über ihre Ausbreitung", "Mutationen erfolgen gezielt, wenn ein Organismus sie braucht", "Mutationen haben keinen Einfluss auf Arten"], "answer": 1, "explain": "Mutation liefert Rohmaterial, Selektion wählt aus." },
+          { "question": "Lenskis E.-coli-Experiment zeigte 2003 …", "options": ["dass Bakterien nicht mutieren", "Mutanten, die Citrat verwerten konnten", "dass Mutationen nur durch Strahlung entstehen", "dass Citrat Mutationen verhindert"], "answer": 1, "explain": "Eine neue Fähigkeit entstand durch Mutation – ein Beispiel für vorteilhafte Mutation." },
+          { "question": "Was erklärt, dass Mutationen in BRCA1/BRCA2 das Krebsrisiko erhöhen?", "options": ["Sie betreffen Gene, die die DNA-Integrität erhalten, sodass weitere Mutationen folgen", "Sie sind stumme Mutationen", "Sie ändern die Chromosomenzahl", "Sie verhindern Zellteilung"], "answer": 0, "explain": "Mutationen in Genen, die die DNA-Integrität sichern, führen zu weiteren Mutationen (Mutator-Phänotyp)." },
+          { "question": "Welche Mutation verändert das Protein typischerweise NICHT?", "options": ["Nonsense", "Out-of-frame-Insertion", "Stumme Mutation", "Out-of-frame-Deletion"], "answer": 2, "explain": "Bei der stummen Mutation bleibt die Aminosäure gleich." },
+          { "question": "Eine Genvariante kommt mit 5 % Häufigkeit in einer Population vor. Wie nennt man das?", "options": ["Gendefekt", "Polymorphismus", "Genommutation", "Nonsense"], "answer": 1, "explain": "Über 1 % Häufigkeit: Polymorphismus." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

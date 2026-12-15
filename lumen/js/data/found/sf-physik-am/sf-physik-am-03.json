@@ -1,0 +1,1160 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Der Dopplereffekt",
+  "emoji": "🚑",
+  "summary": "Bewegen sich Quelle oder Beobachter, ändert sich die empfangene Frequenz: näher = höher, weiter weg = tiefer. Schall: $f_B = f_S \\cdot \\frac{c \\pm v_B}{c \\mp v_S}$ relativ zur Luft. Licht: nur Relativgeschwindigkeit, Rot- und Blauverschiebung.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Doppler-Effekt – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Doppler-Effekt"
+   },
+   {
+    "kind": "url",
+    "name": "Dopplereffekt (Studyflix)",
+    "url": "https://studyflix.de/physik-schueler/dopplereffekt-2416"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Dopplereffekt",
+   "blocks": [
+    {
+     "title": "Der Dopplereffekt: Schall und Licht",
+     "emoji": "🚑",
+     "lernziele": [
+      "sf-physik-am-03"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Einleitung, Geschichte, Schall (Quelle bewegt, Beobachter bewegt, beide bewegt), Überschall, Licht, Anwendungen"
+      },
+      {
+       "source": 2,
+       "location": "Definition, akustischer und optischer Dopplereffekt, Formeln mit Vorzeichenregeln, Rechenbeispiele Krankenwagen, Anwendungen"
+      }
+     ],
+     "overview": [
+      "Der Dopplereffekt ist eine **Frequenzänderung**, die entsteht, weil sich Quelle oder Empfänger bewegen. Wird der Abstand kleiner, hört man eine höhere Frequenz. Wird er grösser, eine tiefere.",
+      "Beim Näherkommen wird das Signal zeitlich **gestaucht**, beim Entfernen **gedehnt**. Der Effekt ist rein kinematisch. Er tritt deshalb bei allen Wellen auf, vor allem bei Schall und Licht.",
+      "Beim **Schall** braucht die Welle ein Medium, meist Luft. Alle Geschwindigkeiten werden relativ zu diesem Medium gemessen. Allgemein gilt $f_B = f_S \\cdot \\frac{c \\pm v_B}{c \\mp v_S}$. Das obere Vorzeichen gilt für Annäherung, das untere für Entfernung.",
+      "Sonderfälle: Bewegte Quelle, ruhender Beobachter: $f_B = \\frac{f_S}{1 \\mp v_S/c}$. Bewegter Beobachter, ruhende Quelle: $f_B = f_S \\cdot (1 \\pm v_B/c)$. Die beiden Fälle ergeben bei gleicher Geschwindigkeit **nicht** dasselbe Ergebnis.",
+      "Fährt die Quelle mit Schallgeschwindigkeit, würde die Formel eine unendliche Frequenz liefern. Real stauen sich die Wellenfronten und man hört einen **Überschallknall**.",
+      "**Licht** braucht kein Medium. Darum zählt nur die Relativgeschwindigkeit von Quelle und Empfänger. Entfernt sich eine Lichtquelle, verschiebt sich ihr Licht zum Roten (**Rotverschiebung**), nähert sie sich, zum Blauen (Blauverschiebung)."
+     ],
+     "intro": {
+      "hook": "Ein Krankenwagen rast vorbei: Erst klingt das Martinshorn hoch, genau beim Vorbeifahren normal, dann plötzlich tiefer. Das Horn selbst ändert seinen Ton aber nie.",
+      "why": "Mit demselben Effekt messen Radarfallen Tempo, Ärzte den Blutfluss und Astronomen die Bewegung von Sternen und Galaxien.",
+      "goals": [
+       "Du kannst erklären, warum sich die gehörte Frequenz ändert, wenn sich Quelle oder Beobachter bewegen.",
+       "Du kannst die Dopplerformeln für Schall mit den richtigen Vorzeichen anwenden.",
+       "Du kannst bewegte Quelle und bewegten Beobachter unterscheiden.",
+       "Du kannst den Dopplereffekt bei Licht (Rot-/Blauverschiebung) und Anwendungen wie Radar erklären."
+      ]
+     },
+     "keyPoints": [
+      "Abstand wird kleiner: gehörte Frequenz **höher**. Abstand wird grösser: Frequenz **tiefer**.",
+      "Schall: Geschwindigkeiten immer **relativ zum Medium** (Luft) messen.",
+      "Allgemeine Formel: $f_B = f_S \\cdot \\frac{c \\pm v_B}{c \\mp v_S}$, oberes Vorzeichen bei Annäherung.",
+      "Im Zähler steht die Geschwindigkeit des **Beobachters** (+ wenn er zur Quelle läuft), im Nenner die der **Quelle** (− wenn sie zum Beobachter fährt).",
+      "Bewegte Quelle und bewegter Beobachter sind beim Schall **nicht gleichwertig**.",
+      "Im Moment des Vorbeifahrens ändert sich der Abstand nicht: Man hört die **Originalfrequenz**.",
+      "Licht braucht kein Medium: nur die **Relativgeschwindigkeit** zählt. Entfernen: Rotverschiebung, Nähern: Blauverschiebung.",
+      "Beim Radar tritt die Verschiebung **zweimal** auf: auf dem Hinweg und auf dem Rückweg."
+     ],
+     "examples": [
+      {
+       "concept": "Martinshorn",
+       "example": "Ein Horn mit $1000\\,\\mathrm{Hz}$ fährt mit $10\\,\\mathrm{m/s}$ ($36\\,\\mathrm{km/h}$), $c = 340\\,\\mathrm{m/s}$. Beim Nähern hört man etwa $1030{,}3\\,\\mathrm{Hz}$, beim Entfernen etwa $971{,}4\\,\\mathrm{Hz}$."
+      },
+      {
+       "concept": "Buys Ballot 1845",
+       "example": "Trompeter spielten auf einem fahrenden Zug. Bei etwa $70\\,\\mathrm{km/h}$ war der Ton um rund einen Halbton verschoben. Buys Ballot wollte Doppler eigentlich widerlegen und bestätigte ihn."
+      },
+      {
+       "concept": "Läufer und ruhender Krankenwagen",
+       "example": "Du läufst mit $10\\,\\mathrm{m/s}$ auf einen stehenden Krankenwagen ($1500\\,\\mathrm{Hz}$) zu, $c = 343\\,\\mathrm{m/s}$. Du hörst etwa $1543{,}7\\,\\mathrm{Hz}$."
+      },
+      {
+       "concept": "Radar",
+       "example": "Eine Radarfalle sendet Wellen auf ein Auto. Sie werden reflektiert. Die Verschiebung entsteht hin und zurück, also doppelt."
+      },
+      {
+       "concept": "Doppler-Sonographie",
+       "example": "Ultraschall misst den Blutfluss. Im Farbdoppler bedeutet Rot: Fluss zur Sonde hin, Blau: Fluss von der Sonde weg."
+      },
+      {
+       "concept": "Astronomie",
+       "example": "1868 zeigte William Huggins mit verschobenen Spektrallinien, dass sich Sirius von uns entfernt. 1995 wurde so erstmals ein Exoplanet entdeckt (Dimidium)."
+      }
+     ],
+     "story": {
+      "title": "Ein Nachmittag an der Hauptstrasse",
+      "setting": "Du sitzt mit deinem Physik-Heft an einer Bushaltestelle. Autos, ein Krankenwagen und ein Velofahrer kommen vorbei. Heute ist $c = 340\\,\\mathrm{m/s}$.",
+      "ending": "Am Abend kannst du jede Sirene erklären: Abstand kleiner, Ton höher. Abstand grösser, Ton tiefer. Und du kannst es ausrechnen.",
+      "scenes": [
+       {
+        "heading": "Die Sirene kippt",
+        "narration": [
+         "Ein Krankenwagen nähert sich. Das Horn klingt hoch. Genau als er an dir vorbeifährt, klingt es normal. Dann tiefer.",
+         "Vorne wird das Signal gestaucht, hinten gedehnt."
+        ],
+        "challenge": {
+         "prompt": "Warum hörst du beim Vorbeifahren genau die Originalfrequenz?",
+         "options": [
+          "Weil der Krankenwagen kurz bremst",
+          "Weil sich der Abstand in diesem Moment nicht ändert",
+          "Weil die Schallgeschwindigkeit dann null ist"
+         ],
+         "answer": 1,
+         "explain": "Beim Vorbeifahren steht die Verbindungslinie senkrecht zur Fahrtrichtung. Der Abstand ändert sich kurz nicht, also gibt es keine Verschiebung.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Quelle fährt",
+        "narration": [
+         "Methode: Bewegte Quelle, ruhender Beobachter, Annäherung: $f_B = \\frac{f_S}{1 - v_S/c}$.",
+         "Beispiel: $1000\\,\\mathrm{Hz}$, $v_S = 10\\,\\mathrm{m/s}$: $f_B = \\frac{1000}{1 - 10/340} \\approx 1030{,}3\\,\\mathrm{Hz}$.",
+         "Jetzt kommt ein Polizeiauto mit $f_S = 680\\,\\mathrm{Hz}$ und $v_S = 20\\,\\mathrm{m/s}$ auf dich zu."
+        ],
+        "challenge": {
+         "prompt": "Welche Frequenz hörst du in Hz? (exakt)",
+         "options": [],
+         "answer": -1,
+         "explain": "$f_B = \\frac{680}{1 - 20/340} = 680 \\cdot \\frac{340}{320} = 722{,}5\\,\\mathrm{Hz}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "722.5"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Es fährt weg",
+        "narration": [
+         "Methode: Entfernt sich die Quelle, steht im Nenner ein Plus: $f_B = \\frac{f_S}{1 + v_S/c}$.",
+         "Beispiel: $1000\\,\\mathrm{Hz}$ mit $10\\,\\mathrm{m/s}$ weg: $f_B = \\frac{1000 \\cdot 340}{350} \\approx 971{,}4\\,\\mathrm{Hz}$.",
+         "Das Polizeiauto ($680\\,\\mathrm{Hz}$) fährt nun mit $20\\,\\mathrm{m/s}$ von dir weg."
+        ],
+        "challenge": {
+         "prompt": "Welche Frequenz hörst du in Hz? (auf 0,1 gerundet)",
+         "options": [],
+         "answer": -1,
+         "explain": "$f_B = 680 \\cdot \\frac{340}{360} \\approx 642{,}2\\,\\mathrm{Hz}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "642.2"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Du rennst los",
+        "narration": [
+         "Methode: Bewegter Beobachter, ruhende Quelle, Annäherung: $f_B = f_S \\cdot (1 + v_B/c)$.",
+         "Beispiel: Du läufst mit $10\\,\\mathrm{m/s}$ auf ein stehendes Horn mit $1500\\,\\mathrm{Hz}$ zu ($c = 343\\,\\mathrm{m/s}$): $f_B \\approx 1543{,}7\\,\\mathrm{Hz}$.",
+         "Eine Glocke läutet mit $510\\,\\mathrm{Hz}$. Du rennst mit $8\\,\\mathrm{m/s}$ auf sie zu."
+        ],
+        "challenge": {
+         "prompt": "Welche Frequenz hörst du in Hz? (exakt)",
+         "options": [],
+         "answer": -1,
+         "explain": "$f_B = 510 \\cdot \\frac{340 + 8}{340} = 510 \\cdot \\frac{348}{340} = 522\\,\\mathrm{Hz}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "522"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Beide bewegen sich",
+        "narration": [
+         "Methode: $f_B = f_S \\cdot \\frac{c \\pm v_B}{c \\mp v_S}$. Zähler: Beobachter. Nenner: Quelle. Oberes Vorzeichen bei Annäherung.",
+         "Ein Auto mit Hupe ($500\\,\\mathrm{Hz}$) fährt mit $20\\,\\mathrm{m/s}$ auf einen Velofahrer zu, der mit $10\\,\\mathrm{m/s}$ entgegenkommt."
+        ],
+        "challenge": {
+         "prompt": "Welche Frequenz hört der Velofahrer in Hz? (exakt)",
+         "options": [],
+         "answer": -1,
+         "explain": "$f_B = 500 \\cdot \\frac{340 + 10}{340 - 20} = 500 \\cdot \\frac{350}{320} = 546{,}875\\,\\mathrm{Hz}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "546.875"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Blick in den Himmel",
+        "narration": [
+         "Am Abend siehst du Sterne. Licht braucht kein Medium. Nur die Relativgeschwindigkeit zählt.",
+         "Huggins mass 1868 das Licht von Sirius: Die Spektrallinien waren zum Roten verschoben."
+        ],
+        "challenge": {
+         "prompt": "Was folgt aus einer Rotverschiebung der Spektrallinien?",
+         "options": [
+          "Der Stern nähert sich uns",
+          "Der Stern entfernt sich von uns",
+          "Der Stern ist besonders heiss"
+         ],
+         "answer": 1,
+         "explain": "Rotverschiebung = tiefere Frequenz = Abstand wächst. Sirius entfernt sich also von uns.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Dopplereffekt",
+       "definition": "Änderung der beobachteten Frequenz einer Welle, weil sich Quelle oder Empfänger bewegen."
+      },
+      {
+       "term": "Dopplerverschiebung $\\Delta f$",
+       "definition": "Der Betrag, um den die beobachtete Frequenz steigt oder sinkt."
+      },
+      {
+       "term": "Quelle (Sender)",
+       "definition": "Das Objekt, das die Welle mit der Frequenz $f_S$ aussendet."
+      },
+      {
+       "term": "Beobachter (Empfänger)",
+       "definition": "Das Objekt, das die Welle mit der Frequenz $f_B$ empfängt."
+      },
+      {
+       "term": "Medium",
+       "definition": "Der Stoff, in dem sich Schall ausbreitet, z. B. Luft. Beim Schall werden alle Geschwindigkeiten relativ dazu gemessen."
+      },
+      {
+       "term": "Akustischer Dopplereffekt",
+       "definition": "Dopplereffekt bei Schallwellen; Geschwindigkeiten von Quelle, Empfänger und Medium spielen eine Rolle."
+      },
+      {
+       "term": "Optischer (relativistischer) Dopplereffekt",
+       "definition": "Dopplereffekt bei elektromagnetischen Wellen wie Licht; nur die Relativbewegung von Quelle und Empfänger zählt."
+      },
+      {
+       "term": "Rotverschiebung",
+       "definition": "Verschiebung des Lichts zu tieferen Frequenzen, wenn sich die Quelle entfernt."
+      },
+      {
+       "term": "Blauverschiebung",
+       "definition": "Verschiebung des Lichts zu höheren Frequenzen, wenn sich die Quelle nähert."
+      },
+      {
+       "term": "Überschallknall",
+       "definition": "Erreicht die Quelle die Schallgeschwindigkeit, stauen sich die Wellenfronten; statt eines Tons hört man einen Knall."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Nähert sich eine Schallquelle, hört man eine höhere Frequenz.",
+       "isTrue": true,
+       "explain": "Der Abstand wird kleiner, das Signal wird gestaucht: höhere Frequenz."
+      },
+      {
+       "statement": "Beim Dopplereffekt ändert die Quelle selbst ihre Frequenz.",
+       "isTrue": false,
+       "explain": "Die Quelle sendet immer $f_S$. Nur die beim Beobachter ankommende Frequenz ändert sich."
+      },
+      {
+       "statement": "Beim Schall werden die Geschwindigkeiten relativ zum Medium gemessen.",
+       "isTrue": true,
+       "explain": "Schall braucht ein Medium, z. B. Luft. Darauf beziehen sich $v_S$ und $v_B$."
+      },
+      {
+       "statement": "Beim Schall ist es egal, ob sich die Quelle oder der Beobachter mit gleichem Tempo nähert.",
+       "isTrue": false,
+       "explain": "Die Formeln sind verschieden: $f_S/(1 - v/c)$ ist grösser als $f_S(1 + v/c)$."
+      },
+      {
+       "statement": "Licht braucht für den Dopplereffekt kein Medium; es zählt nur die Relativgeschwindigkeit.",
+       "isTrue": true,
+       "explain": "Elektromagnetische Wellen breiten sich auch im Vakuum aus."
+      },
+      {
+       "statement": "Eine Rotverschiebung zeigt, dass sich ein Stern uns nähert.",
+       "isTrue": false,
+       "explain": "Rotverschiebung bedeutet: Der Stern entfernt sich."
+      },
+      {
+       "statement": "Christian Doppler beschrieb den Effekt 1842.",
+       "isTrue": true,
+       "explain": "Er wollte damit die Farben von Doppelsternen erklären."
+      },
+      {
+       "statement": "Buys Ballot bestätigte den Effekt 1845 mit Licht von Sternen.",
+       "isTrue": false,
+       "explain": "Er nutzte Schall: Trompeter auf einem fahrenden Zug."
+      },
+      {
+       "statement": "Bei einem ruhenden Radargerät tritt die Dopplerverschiebung doppelt auf.",
+       "isTrue": true,
+       "explain": "Einmal auf dem Weg zum Objekt und einmal auf dem reflektierten Rückweg."
+      },
+      {
+       "statement": "Bewegen sich Quelle und Beobachter gleich schnell in dieselbe Richtung, ist die Verschiebung am grössten.",
+       "isTrue": false,
+       "explain": "Dann bleibt der Abstand gleich; mit $v_S = -v_B$ in der Formel verschwindet der Effekt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ändert sich beim Dopplereffekt?",
+       "options": [
+        "Die Frequenz, die beim Beobachter ankommt",
+        "Die Frequenz, die die Quelle aussendet",
+        "Die Schallgeschwindigkeit in Luft",
+        "Die Lautstärke der Quelle"
+       ],
+       "answer": 0,
+       "explain": "Die Quelle sendet weiter $f_S$; nur die empfangene Frequenz $f_B$ ändert sich."
+      },
+      {
+       "question": "Ein Krankenwagen fährt von dir weg. Was hörst du?",
+       "options": [
+        "Einen höheren Ton",
+        "Den gleichen Ton",
+        "Einen tieferen Ton",
+        "Gar keinen Ton"
+       ],
+       "answer": 2,
+       "explain": "Der Abstand wächst, das Signal wird gedehnt: tiefere Frequenz."
+      },
+      {
+       "question": "Welche Formel gilt für eine ruhende Quelle und einen Beobachter, der sich nähert?",
+       "options": [
+        "$f_B = \\frac{f_S}{1 - v/c}$",
+        "$f_B = f_S (1 + v/c)$",
+        "$f_B = f_S (1 - v/c)$",
+        "$f_B = \\frac{f_S}{1 + v/c}$"
+       ],
+       "answer": 1,
+       "explain": "Bewegter Beobachter: Faktor $(1 + v_B/c)$ bei Annäherung."
+      },
+      {
+       "question": "Im Nenner von $f_B = f_S \\cdot \\frac{c \\pm v_B}{c \\mp v_S}$ steht ein Minus, wenn …",
+       "options": [
+        "der Beobachter zur Quelle läuft",
+        "die Quelle sich entfernt",
+        "die Quelle zum Beobachter fährt",
+        "beide ruhen"
+       ],
+       "answer": 2,
+       "explain": "Nenner = Quelle. Minus, wenn sie auf den Beobachter zufährt."
+      },
+      {
+       "question": "Worauf bezieht man beim Schall die Geschwindigkeiten?",
+       "options": [
+        "Auf die Erde",
+        "Auf das Medium (z. B. Luft)",
+        "Auf den Beobachter",
+        "Auf die Lichtgeschwindigkeit"
+       ],
+       "answer": 1,
+       "explain": "Schall breitet sich im Medium aus; $v_S$ und $v_B$ werden relativ dazu gemessen."
+      },
+      {
+       "question": "Was misst die Doppler-Sonographie?",
+       "options": [
+        "Die Körpertemperatur",
+        "Den Blutfluss",
+        "Die Knochendichte",
+        "Die Herzfrequenz per Mikrofon"
+       ],
+       "answer": 1,
+       "explain": "Ultraschall-Doppler misst den Blutfluss; Rot = zur Sonde, Blau = von ihr weg."
+      },
+      {
+       "question": "Was passiert, wenn eine Schallquelle die Schallgeschwindigkeit erreicht?",
+       "options": [
+        "Die Frequenz wird null",
+        "Der Effekt verschwindet",
+        "Der Ton wird tiefer",
+        "Man hört einen Überschallknall"
+       ],
+       "answer": 3,
+       "explain": "Die Wellenfronten stauen sich; statt eines Tons entsteht ein Knall."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Wird der Abstand zwischen Quelle und Beobachter kleiner, wird die beobachtete Frequenz ___.",
+       "answer": "höher",
+       "hint": "Das Signal wird gestaucht."
+      },
+      {
+       "sentence": "Beim Schall misst man die Geschwindigkeiten relativ zum ___.",
+       "answer": "Medium",
+       "hint": "Zum Beispiel Luft."
+      },
+      {
+       "sentence": "Den Dopplereffekt beschrieb Christian Doppler im Jahr ___.",
+       "answer": "1842",
+       "hint": "Drei Jahre vor Buys Ballots Zugversuch."
+      },
+      {
+       "sentence": "Entfernt sich eine Lichtquelle, spricht man von ___.",
+       "answer": "Rotverschiebung",
+       "hint": "Tiefere Frequenz, Richtung Rot."
+      },
+      {
+       "sentence": "Beim Radar tritt die Dopplerverschiebung ___ auf.",
+       "answer": "zweimal",
+       "hint": "Hinweg und Rückweg."
+      },
+      {
+       "sentence": "Nähert sich nur die Quelle, steht im Nenner der Quellenformel ein ___.",
+       "answer": "Minus",
+       "hint": "Der Nenner wird kleiner, die Frequenz grösser."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne, was du hörst, wenn ein Krankenwagen an dir vorbeifährt.",
+       "items": [
+        "Hoher Ton beim Näherkommen",
+        "Originalton genau beim Vorbeifahren",
+        "Tiefer Ton beim Wegfahren"
+       ]
+      },
+      {
+       "prompt": "Ordne die Geschichte des Dopplereffekts.",
+       "items": [
+        "Doppler beschreibt den Effekt (1842)",
+        "Buys Ballot: Trompeter auf dem Zug (1845)",
+        "Huggins: Sirius entfernt sich (1868)",
+        "Erster Exoplanet per Dopplermethode (1995)"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Martinshorn ($1000\\,\\mathrm{Hz}$) fährt mit $10\\,\\mathrm{m/s}$ auf dich zu ($c = 340\\,\\mathrm{m/s}$). Was hörst du (gerundet)?",
+       "options": [
+        "$1029{,}4\\,\\mathrm{Hz}$",
+        "$1030{,}3\\,\\mathrm{Hz}$",
+        "$971{,}4\\,\\mathrm{Hz}$",
+        "$1010{,}0\\,\\mathrm{Hz}$"
+       ],
+       "answer": 1,
+       "explain": "$f_B = \\frac{1000}{1 - 10/340} = \\frac{340000}{330} \\approx 1030{,}3\\,\\mathrm{Hz}$. $1029{,}4$ wäre die Beobachterformel."
+      },
+      {
+       "question": "Dasselbe Horn fährt mit $10\\,\\mathrm{m/s}$ weg. Was hörst du (gerundet)?",
+       "options": [
+        "$970{,}6\\,\\mathrm{Hz}$",
+        "$1030{,}3\\,\\mathrm{Hz}$",
+        "$971{,}4\\,\\mathrm{Hz}$",
+        "$990{,}0\\,\\mathrm{Hz}$"
+       ],
+       "answer": 2,
+       "explain": "$f_B = \\frac{1000}{1 + 10/340} = \\frac{340000}{350} \\approx 971{,}4\\,\\mathrm{Hz}$."
+      },
+      {
+       "question": "Du läufst mit $10\\,\\mathrm{m/s}$ auf einen stehenden Krankenwagen ($1500\\,\\mathrm{Hz}$) zu, $c = 343\\,\\mathrm{m/s}$. Was hörst du (gerundet)?",
+       "options": [
+        "$1456{,}3\\,\\mathrm{Hz}$",
+        "$1543{,}7\\,\\mathrm{Hz}$",
+        "$1545{,}0\\,\\mathrm{Hz}$",
+        "$1643{,}8\\,\\mathrm{Hz}$"
+       ],
+       "answer": 1,
+       "explain": "$f_B = 1500 \\cdot \\frac{353}{343} \\approx 1543{,}7\\,\\mathrm{Hz}$."
+      },
+      {
+       "question": "Ein Krankenwagen ($1500\\,\\mathrm{Hz}$) fährt mit $30\\,\\mathrm{m/s}$ auf dich zu, $c = 343\\,\\mathrm{m/s}$. Was hörst du (gerundet)?",
+       "options": [
+        "$1631{,}2\\,\\mathrm{Hz}$",
+        "$1379{,}4\\,\\mathrm{Hz}$",
+        "$1643{,}8\\,\\mathrm{Hz}$",
+        "$1530{,}0\\,\\mathrm{Hz}$"
+       ],
+       "answer": 2,
+       "explain": "$f_B = \\frac{1500}{1 - 30/343} = 1500 \\cdot \\frac{343}{313} \\approx 1643{,}8\\,\\mathrm{Hz}$."
+      },
+      {
+       "question": "Eine Quelle ($400\\,\\mathrm{Hz}$) bewegt sich mit $v/c = 0{,}42$ auf dich zu. Was hörst du ungefähr?",
+       "options": [
+        "$568\\,\\mathrm{Hz}$",
+        "$282\\,\\mathrm{Hz}$",
+        "$690\\,\\mathrm{Hz}$",
+        "$420\\,\\mathrm{Hz}$"
+       ],
+       "answer": 2,
+       "explain": "$f_B = \\frac{400}{1 - 0{,}42} = \\frac{400}{0{,}58} \\approx 690\\,\\mathrm{Hz}$. $568$ wäre $400 \\cdot 1{,}42$ (Beobachterformel)."
+      },
+      {
+       "question": "Quelle und Beobachter bewegen sich gleich schnell in dieselbe Richtung (ruhende Luft). Was hört der Beobachter?",
+       "options": [
+        "Eine höhere Frequenz",
+        "Eine tiefere Frequenz",
+        "Die Originalfrequenz",
+        "Je nach Tempo höher oder tiefer"
+       ],
+       "answer": 2,
+       "explain": "Der Abstand bleibt gleich; mit $v_S = -v_B$ kürzt sich der Bruch zu 1."
+      },
+      {
+       "question": "Warum unterscheiden sich beim Schall die Formeln für bewegte Quelle und bewegten Beobachter, beim Licht aber nicht?",
+       "options": [
+        "Licht ist schneller als Schall",
+        "Schall braucht ein Medium, Licht nicht; beim Licht zählt nur die Relativgeschwindigkeit",
+        "Licht hat keine Frequenz",
+        "Beim Schall gibt es keine Relativbewegung"
+       ],
+       "answer": 1,
+       "explain": "Beim Schall ist die Bewegung relativ zum Medium entscheidend; Licht breitet sich auch im Vakuum aus."
+      },
+      {
+       "question": "Welche Formel gilt für Licht bei Bewegung entlang der Sichtlinie ($v > 0$: Abstand nimmt ab)?",
+       "options": [
+        "$f_B = f_S (1 + v/c)$",
+        "$f_B = f_S \\sqrt{\\frac{c+v}{c-v}}$",
+        "$f_B = \\frac{f_S}{1 - v/c}$",
+        "$f_B = f_S \\sqrt{\\frac{c-v}{c+v}}$"
+       ],
+       "answer": 1,
+       "explain": "Relativistisch, longitudinal: $f_B = f_S \\sqrt{(c+v)/(c-v)}$; bei Annäherung ist $f_B > f_S$."
+      },
+      {
+       "question": "Ein Polizeiauto hupt mit $600\\,\\mathrm{Hz}$. Du hörst beim Nähern $640\\,\\mathrm{Hz}$ ($c = 340\\,\\mathrm{m/s}$). Wie schnell fährt es?",
+       "options": [
+        "$22{,}67\\,\\mathrm{m/s}$",
+        "$40\\,\\mathrm{m/s}$",
+        "$18{,}89\\,\\mathrm{m/s}$",
+        "$21{,}25\\,\\mathrm{m/s}$"
+       ],
+       "answer": 3,
+       "explain": "$v_S = c\\,(1 - f_S/f_B) = 340 \\cdot \\frac{40}{640} = 21{,}25\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Was zeigte Huggins 1868 mit dem Dopplereffekt?",
+       "options": [
+        "Dass sich Sirius von uns entfernt",
+        "Dass Doppelsterne wegen des Dopplereffekts farbig sind",
+        "Dass Licht ein Medium braucht",
+        "Den ersten Exoplaneten"
+       ],
+       "answer": 0,
+       "explain": "Die Spektrallinien von Sirius waren verschoben: Sirius entfernt sich. Die Sternfarben kommen dagegen von der Temperatur."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Allgemein (Schall)",
+        "latex": "f_B = f_S \\cdot \\frac{c \\pm v_B}{c \\mp v_S}",
+        "explain": "Wenn sich Quelle und/oder Beobachter relativ zur Luft bewegen; oberes Vorzeichen bei Annäherung."
+       },
+       {
+        "name": "Bewegte Quelle, ruhender Beobachter",
+        "latex": "f_B = \\frac{f_S}{1 \\mp \\frac{v_S}{c}}",
+        "explain": "Wenn nur die Quelle fährt; Minus bei Annäherung, Plus beim Entfernen."
+       },
+       {
+        "name": "Bewegter Beobachter, ruhende Quelle",
+        "latex": "f_B = f_S \\cdot \\left(1 \\pm \\frac{v_B}{c}\\right)",
+        "explain": "Wenn nur der Beobachter sich bewegt; Plus bei Annäherung, Minus beim Entfernen."
+       },
+       {
+        "name": "Licht, entlang der Sichtlinie",
+        "latex": "f_B = f_S \\cdot \\sqrt{\\frac{c + v}{c - v}}",
+        "explain": "Für Licht, $v$ = Relativgeschwindigkeit, $v > 0$ wenn der Abstand abnimmt."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Martinshorn nähert sich und fährt weg",
+        "problem": "Ein Martinshorn sendet $1000\\,\\mathrm{Hz}$ und fährt mit $10\\,\\mathrm{m/s}$. $c = 340\\,\\mathrm{m/s}$. Welche Frequenz hörst du beim Nähern und beim Entfernen? (auf $0{,}1\\,\\mathrm{Hz}$ gerundet)",
+        "result": "Nähern: $\\approx 1030{,}3\\,\\mathrm{Hz}$, Entfernen: $\\approx 971{,}4\\,\\mathrm{Hz}$",
+        "steps": [
+         {
+          "explain": "Nur die Quelle bewegt sich, also Quellenformel. Beim Nähern steht im Nenner ein Minus.",
+          "work": "f_B = \\frac{f_S}{1 - v_S/c}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen und als Bruch schreiben.",
+          "work": "f_B = \\frac{1000}{1 - \\frac{10}{340}} = \\frac{1000 \\cdot 340}{330} \\approx 1030{,}3\\,\\mathrm{Hz}",
+          "check": {
+           "prompt": "Welche Frequenz hörst du beim Nähern (Hz, auf 0,1 gerundet)?",
+           "kind": "number",
+           "exprs": [
+            "1030.3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beim Entfernen wird das Minus zu einem Plus.",
+          "work": "f_B = \\frac{1000 \\cdot 340}{350} \\approx 971{,}4\\,\\mathrm{Hz}",
+          "check": {
+           "prompt": "Welche Frequenz hörst du beim Entfernen (Hz, auf 0,1 gerundet)?",
+           "kind": "number",
+           "exprs": [
+            "971.4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Plausibilität: Nähern ergibt mehr, Entfernen weniger als $1000\\,\\mathrm{Hz}$. Das passt.",
+          "work": "971{,}4 < 1000 < 1030{,}3",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Läufer auf ruhenden Krankenwagen zu",
+        "problem": "Du läufst mit $10\\,\\mathrm{m/s}$ auf einen stehenden Krankenwagen zu. Sein Horn hat $1500\\,\\mathrm{Hz}$, $c = 343\\,\\mathrm{m/s}$. Welche Frequenz hörst du? (auf $0{,}1\\,\\mathrm{Hz}$)",
+        "result": "$f_B \\approx 1543{,}7\\,\\mathrm{Hz}$",
+        "steps": [
+         {
+          "explain": "Nur der Beobachter bewegt sich, er nähert sich: Faktor $(1 + v_B/c)$.",
+          "work": "f_B = f_S \\cdot \\left(1 + \\frac{v_B}{c}\\right)",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen. (Studyflix rundet den Faktor auf $1{,}0292$ und erhält $1543{,}8\\,\\mathrm{Hz}$; ungerundet sind es $1543{,}7\\,\\mathrm{Hz}$.)",
+          "work": "f_B = 1500 \\cdot \\frac{353}{343} \\approx 1543{,}7\\,\\mathrm{Hz}",
+          "check": {
+           "prompt": "Welche Frequenz hörst du (Hz, auf 0,1 gerundet)?",
+           "kind": "number",
+           "exprs": [
+            "1543.7"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Vergleich: Fährt stattdessen die Quelle mit $10\\,\\mathrm{m/s}$ auf dich zu, hörst du $1500 \\cdot 343/333 \\approx 1545{,}0\\,\\mathrm{Hz}$. Die beiden Fälle sind nicht gleich.",
+          "work": "1500 \\cdot \\frac{343}{333} \\approx 1545{,}0\\,\\mathrm{Hz}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Krankenwagen mit 30 m/s",
+        "problem": "Ein Krankenwagen ($f_S = 1500\\,\\mathrm{Hz}$) fährt mit $30\\,\\mathrm{m/s}$ auf dich zu, $c = 343\\,\\mathrm{m/s}$. Was hörst du? (auf $0{,}1\\,\\mathrm{Hz}$)",
+        "result": "$f_B \\approx 1643{,}8\\,\\mathrm{Hz}$",
+        "steps": [
+         {
+          "explain": "Bewegte Quelle, Annäherung: Minus im Nenner.",
+          "work": "f_B = \\frac{f_S}{1 - v_S/c}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nenner berechnen.",
+          "work": "1 - \\frac{30}{343} = \\frac{313}{343} \\approx 0{,}9125",
+          "check": {
+           "prompt": "Wie gross ist der Nenner $1 - 30/343$?",
+           "kind": "number",
+           "exprs": [
+            "313/343"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Teilen.",
+          "work": "f_B = 1500 \\cdot \\frac{343}{313} \\approx 1643{,}8\\,\\mathrm{Hz}",
+          "check": {
+           "prompt": "Welche Frequenz hörst du (Hz, auf 0,1 gerundet)?",
+           "kind": "number",
+           "exprs": [
+            "1643.8"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Auto und Velofahrer kommen sich entgegen",
+        "problem": "Ein Auto hupt mit $500\\,\\mathrm{Hz}$ und fährt mit $20\\,\\mathrm{m/s}$ auf einen Velofahrer zu. Dieser fährt mit $10\\,\\mathrm{m/s}$ auf das Auto zu. $c = 340\\,\\mathrm{m/s}$, Luft ruht. Was hört der Velofahrer?",
+        "result": "$f_B = 546{,}875\\,\\mathrm{Hz}$",
+        "steps": [
+         {
+          "explain": "Beide bewegen sich, also allgemeine Formel. Beide nähern sich: oberes Vorzeichen.",
+          "work": "f_B = f_S \\cdot \\frac{c + v_B}{c - v_S}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zähler mit der Geschwindigkeit des Beobachters.",
+          "work": "c + v_B = 340 + 10 = 350",
+          "check": {
+           "prompt": "Wie gross ist $c + v_B$ in m/s?",
+           "kind": "number",
+           "exprs": [
+            "350"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nenner mit der Geschwindigkeit der Quelle.",
+          "work": "c - v_S = 340 - 20 = 320",
+          "check": {
+           "prompt": "Wie gross ist $c - v_S$ in m/s?",
+           "kind": "number",
+           "exprs": [
+            "320"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zusammensetzen.",
+          "work": "f_B = 500 \\cdot \\frac{350}{320} = 546{,}875\\,\\mathrm{Hz}",
+          "check": {
+           "prompt": "Welche Frequenz hört der Velofahrer in Hz?",
+           "kind": "number",
+           "exprs": [
+            "546.875"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Tempo aus der Frequenz bestimmen",
+        "problem": "Ein Polizeiauto hupt mit $600\\,\\mathrm{Hz}$. Ein ruhender Beobachter hört beim Nähern $640\\,\\mathrm{Hz}$. $c = 340\\,\\mathrm{m/s}$. Wie schnell fährt das Auto?",
+        "result": "$v_S = 21{,}25\\,\\mathrm{m/s} = 76{,}5\\,\\mathrm{km/h}$",
+        "steps": [
+         {
+          "explain": "Quellenformel bei Annäherung nach $v_S$ umstellen.",
+          "work": "1 - \\frac{v_S}{c} = \\frac{f_S}{f_B} \\;\\Rightarrow\\; v_S = c\\left(1 - \\frac{f_S}{f_B}\\right)",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Frequenzverhältnis berechnen.",
+          "work": "\\frac{f_S}{f_B} = \\frac{600}{640} = 0{,}9375",
+          "check": {
+           "prompt": "Wie gross ist $f_S/f_B$?",
+           "kind": "number",
+           "exprs": [
+            "0.9375"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Geschwindigkeit berechnen.",
+          "work": "v_S = 340 \\cdot (1 - 0{,}9375) = 340 \\cdot 0{,}0625 = 21{,}25\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Wie gross ist $v_S$ in m/s?",
+           "kind": "number",
+           "exprs": [
+            "21.25"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "In km/h umrechnen (mal 3,6). Probe: $600 \\cdot 340/(340 - 21{,}25) = 640\\,\\mathrm{Hz}$ stimmt.",
+          "work": "21{,}25 \\cdot 3{,}6 = 76{,}5\\,\\mathrm{km/h}",
+          "check": {
+           "prompt": "Wie viele km/h sind das?",
+           "kind": "number",
+           "exprs": [
+            "76.5"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Quelle nähert sich",
+        "skill": "Bewegte Quelle, Annäherung",
+        "difficulty": 1,
+        "text": "Eine Sirene mit $f_S = {f}\\,\\mathrm{ Hz}$ fährt mit $v_S = {v}\\,\\mathrm{ m/s}$ auf einen ruhenden Beobachter zu. $c = 340\\,\\mathrm{ m/s}$. Welche Frequenz hört er? Runde auf $0{,}1\\,\\mathrm{ Hz}$.",
+        "params": [
+         {
+          "name": "f",
+          "min": 200,
+          "max": 1200,
+          "step": 100
+         },
+         {
+          "name": "v",
+          "min": 5,
+          "max": 40,
+          "step": 5
+         }
+        ],
+        "derived": [
+         {
+          "name": "fb",
+          "expr": "round(f*340/(340-v), 1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f_B",
+          "kind": "number",
+          "exprs": [
+           "fb"
+          ],
+          "vars": [],
+          "display": "{fb}\\,\\mathrm{ Hz}"
+         }
+        ],
+        "hint": "Nur die Quelle bewegt sich und nähert sich: $f_B = \\frac{f_S}{1 - v_S/c}$.",
+        "steps": [
+         "Quellenformel mit Minus im Nenner: $f_B = \\frac{f_S}{1 - v_S/c} = f_S \\cdot \\frac{c}{c - v_S}$.",
+         "Einsetzen: $f_B = {f} \\cdot \\frac{340}{340 - {v}} = {f} \\cdot \\frac{340}{ {=340-v} }$.",
+         "Ergebnis: $f_B \\approx {fb}\\,\\mathrm{ Hz}$, höher als ${f}\\,\\mathrm{ Hz}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Quelle entfernt sich",
+        "skill": "Bewegte Quelle, Entfernung",
+        "difficulty": 1,
+        "text": "Ein Krankenwagen mit $f_S = {f}\\,\\mathrm{ Hz}$ fährt mit $v_S = {v}\\,\\mathrm{ m/s}$ von dir weg. $c = 340\\,\\mathrm{ m/s}$. Welche Frequenz hörst du? Runde auf $0{,}1\\,\\mathrm{ Hz}$.",
+        "params": [
+         {
+          "name": "f",
+          "min": 200,
+          "max": 1200,
+          "step": 100
+         },
+         {
+          "name": "v",
+          "min": 5,
+          "max": 40,
+          "step": 5
+         }
+        ],
+        "derived": [
+         {
+          "name": "fb",
+          "expr": "round(f*340/(340+v), 1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f_B",
+          "kind": "number",
+          "exprs": [
+           "fb"
+          ],
+          "vars": [],
+          "display": "{fb}\\,\\mathrm{ Hz}"
+         }
+        ],
+        "hint": "Die Quelle entfernt sich: Plus im Nenner, $f_B = \\frac{f_S}{1 + v_S/c}$.",
+        "steps": [
+         "Quellenformel mit Plus im Nenner: $f_B = f_S \\cdot \\frac{c}{c + v_S}$.",
+         "Einsetzen: $f_B = {f} \\cdot \\frac{340}{ {=340+v} }$.",
+         "Ergebnis: $f_B \\approx {fb}\\,\\mathrm{ Hz}$, tiefer als ${f}\\,\\mathrm{ Hz}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Beobachter nähert sich",
+        "skill": "Bewegter Beobachter",
+        "difficulty": 1,
+        "text": "Du läufst mit $v_B = {v}\\,\\mathrm{ m/s}$ auf eine ruhende Schallquelle mit $f_S = {f}\\,\\mathrm{ Hz}$ zu. $c = 340\\,\\mathrm{ m/s}$. Welche Frequenz hörst du? Runde auf $0{,}1\\,\\mathrm{ Hz}$.",
+        "params": [
+         {
+          "name": "f",
+          "min": 200,
+          "max": 1200,
+          "step": 100
+         },
+         {
+          "name": "v",
+          "min": 2,
+          "max": 12,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "fb",
+          "expr": "round(f*(340+v)/340, 1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f_B",
+          "kind": "number",
+          "exprs": [
+           "fb"
+          ],
+          "vars": [],
+          "display": "{fb}\\,\\mathrm{ Hz}"
+         }
+        ],
+        "hint": "Nur der Beobachter bewegt sich: $f_B = f_S \\cdot (1 + v_B/c)$.",
+        "steps": [
+         "Beobachterformel bei Annäherung: $f_B = f_S \\cdot \\left(1 + \\frac{v_B}{c}\\right)$.",
+         "Einsetzen: $f_B = {f} \\cdot \\frac{340 + {v}}{340} = {f} \\cdot \\frac{ {=340+v} }{340}$.",
+         "Ergebnis: $f_B \\approx {fb}\\,\\mathrm{ Hz}$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Beobachter entfernt sich",
+        "skill": "Bewegter Beobachter",
+        "difficulty": 2,
+        "text": "Ein Velofahrer fährt mit $v_B = {v}\\,\\mathrm{ m/s}$ von einer ruhenden Glocke mit $f_S = {f}\\,\\mathrm{ Hz}$ weg. $c = 340\\,\\mathrm{ m/s}$. Welche Frequenz hört er? Runde auf $0{,}1\\,\\mathrm{ Hz}$.",
+        "params": [
+         {
+          "name": "f",
+          "min": 200,
+          "max": 1200,
+          "step": 100
+         },
+         {
+          "name": "v",
+          "min": 2,
+          "max": 15,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "fb",
+          "expr": "round(f*(340-v)/340, 1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f_B",
+          "kind": "number",
+          "exprs": [
+           "fb"
+          ],
+          "vars": [],
+          "display": "{fb}\\,\\mathrm{ Hz}"
+         }
+        ],
+        "hint": "Beobachter entfernt sich: $f_B = f_S \\cdot (1 - v_B/c)$.",
+        "steps": [
+         "Beobachterformel beim Entfernen: $f_B = f_S \\cdot \\left(1 - \\frac{v_B}{c}\\right)$.",
+         "Einsetzen: $f_B = {f} \\cdot \\frac{340 - {v}}{340} = {f} \\cdot \\frac{ {=340-v} }{340}$.",
+         "Ergebnis: $f_B \\approx {fb}\\,\\mathrm{ Hz}$, tiefer als ${f}\\,\\mathrm{ Hz}$."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Beide nähern sich",
+        "skill": "Allgemeine Formel",
+        "difficulty": 2,
+        "text": "Ein Auto hupt mit $f_S = {f}\\,\\mathrm{ Hz}$ und fährt mit $v_S = {vs}\\,\\mathrm{ m/s}$ auf einen Läufer zu, der mit $v_B = {vb}\\,\\mathrm{ m/s}$ entgegenkommt. $c = 340\\,\\mathrm{ m/s}$, Luft ruht. Welche Frequenz hört der Läufer? Runde auf $0{,}1\\,\\mathrm{ Hz}$.",
+        "params": [
+         {
+          "name": "f",
+          "min": 200,
+          "max": 1000,
+          "step": 100
+         },
+         {
+          "name": "vs",
+          "min": 10,
+          "max": 35,
+          "step": 5
+         },
+         {
+          "name": "vb",
+          "min": 2,
+          "max": 8,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "fb",
+          "expr": "round(f*(340+vb)/(340-vs), 1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f_B",
+          "kind": "number",
+          "exprs": [
+           "fb"
+          ],
+          "vars": [],
+          "display": "{fb}\\,\\mathrm{ Hz}"
+         }
+        ],
+        "hint": "Allgemeine Formel, beide nähern sich: $f_B = f_S \\cdot \\frac{c + v_B}{c - v_S}$.",
+        "steps": [
+         "Beide nähern sich, also oberes Vorzeichen: $f_B = f_S \\cdot \\frac{c + v_B}{c - v_S}$.",
+         "Zähler: $340 + {vb} = {=340+vb}$. Nenner: $340 - {vs} = {=340-vs}$.",
+         "Einsetzen: $f_B = {f} \\cdot \\frac{ {=340+vb} }{ {=340-vs} } \\approx {fb}\\,\\mathrm{ Hz}$."
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Geschwindigkeit der Quelle bestimmen",
+        "skill": "Formel umstellen",
+        "difficulty": 3,
+        "text": "Eine Sirene sendet $f_S = {f}\\,\\mathrm{ Hz}$. Ein ruhender Beobachter hört beim Nähern $f_B = {fb}\\,\\mathrm{ Hz}$. $c = 340\\,\\mathrm{ m/s}$. Wie schnell fährt die Sirene? Runde auf ganze m/s.",
+        "params": [
+         {
+          "name": "f",
+          "min": 300,
+          "max": 1200,
+          "step": 100
+         },
+         {
+          "name": "v",
+          "min": 5,
+          "max": 45,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "fb",
+          "expr": "round(f*340/(340-v), 1)"
+         },
+         {
+          "name": "vr",
+          "expr": "round(340*(1-f/fb), 0)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v_S",
+          "kind": "number",
+          "exprs": [
+           "vr"
+          ],
+          "vars": [],
+          "display": "{vr}\\,\\mathrm{ m/s}"
+         }
+        ],
+        "hint": "Stelle $f_B = \\frac{f_S}{1 - v_S/c}$ nach $v_S$ um.",
+        "steps": [
+         "Umstellen: $1 - \\frac{v_S}{c} = \\frac{f_S}{f_B}$, also $v_S = c\\left(1 - \\frac{f_S}{f_B}\\right)$.",
+         "Einsetzen: $v_S = 340 \\cdot \\left(1 - \\frac{ {f} }{ {fb} }\\right)$.",
+         "Ergebnis: $v_S \\approx {vr}\\,\\mathrm{ m/s}$."
+        ]
+       },
+       {
+        "id": "t7",
+        "title": "Tonsprung beim Vorbeifahren",
+        "skill": "Nähern und Entfernen vergleichen",
+        "difficulty": 3,
+        "text": "Ein Martinshorn ($f_S = {f}\\,\\mathrm{ Hz}$) fährt mit $v_S = {v}\\,\\mathrm{ m/s}$ an dir vorbei. $c = 340\\,\\mathrm{ m/s}$. Um wie viele Hz fällt die gehörte Frequenz beim Vorbeifahren? Runde auf $0{,}1\\,\\mathrm{ Hz}$.",
+        "params": [
+         {
+          "name": "f",
+          "min": 400,
+          "max": 1200,
+          "step": 100
+         },
+         {
+          "name": "v",
+          "min": 10,
+          "max": 40,
+          "step": 5
+         }
+        ],
+        "derived": [
+         {
+          "name": "fa",
+          "expr": "round(f*340/(340-v), 1)"
+         },
+         {
+          "name": "fw",
+          "expr": "round(f*340/(340+v), 1)"
+         },
+         {
+          "name": "d",
+          "expr": "round(f*340/(340-v) - f*340/(340+v), 1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "\\Delta f",
+          "kind": "number",
+          "exprs": [
+           "d"
+          ],
+          "vars": [],
+          "display": "{d}\\,\\mathrm{ Hz}"
+         }
+        ],
+        "hint": "Berechne die Frequenz beim Nähern (Minus im Nenner) und beim Entfernen (Plus im Nenner).",
+        "steps": [
+         "Nähern: $f_{an} = {f} \\cdot \\frac{340}{ {=340-v} } \\approx {fa}\\,\\mathrm{ Hz}$.",
+         "Entfernen: $f_{weg} = {f} \\cdot \\frac{340}{ {=340+v} } \\approx {fw}\\,\\mathrm{ Hz}$.",
+         "Differenz (aus ungerundeten Werten): $\\Delta f = f_{an} - f_{weg} \\approx {d}\\,\\mathrm{ Hz}$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

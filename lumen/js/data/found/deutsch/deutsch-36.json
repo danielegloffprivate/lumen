@@ -1,0 +1,93 @@
+{"format":"lumen-pack","version":2,
+ "topic":{"title":"Kultur und Geistesleben im deutschen Sprachraum","emoji":"📚","summary":"Literatur und Geistesleben in Deutschland, Österreich und der Schweiz: Epochen, Zentren, Exil, Nachkriegszeit und Schweizer Besonderheiten.","sources":[
+  {"kind":"url","name":"Deutschsprachige Literatur – Wikipedia","url":"https://de.wikipedia.org/wiki/Deutschsprachige_Literatur"},
+  {"kind":"url","name":"Schweizer Literatur – Wikipedia","url":"https://de.wikipedia.org/wiki/Schweizer_Literatur"}]},
+ "groups":[{"title":"Kultur der deutschsprachigen Regionen","blocks":[{
+  "title":"Literatur in Deutschland, Österreich und der Schweiz",
+  "emoji":"🏛️",
+  "lernziele":["deutsch-36"],
+  "sources":[{"source":1,"location":"Epochen; Exilliteratur; Literatur nach 1945; Nobelpreis"},{"source":2,"location":"Literatur der deutschsprachigen Schweiz; Mundartliteratur"}],
+  "overview":[
+   "Deutsch wird in mehreren Ländern gesprochen. Darum gibt es nicht eine Kultur, sondern **mehrere Zentren**. Deutschland, Österreich und die Schweiz haben je eigene Wege.",
+   "Viele Epochen sind gemeinsam. Der **Sturm und Drang** (etwa 1767–1786) bringt Goethes «Werther» (1774) und Schillers «Räuber». Die **Weimarer Klassik** folgt mit «Iphigenie» und «Wilhelm Tell». Schweizer Vorläufer gibt es auch: Füssli und Lavater gelten als Wegbereiter des Sturm und Drang.",
+   "Im Realismus prägen Schweizer die ganze Literatur. **Gotthelf, Keller und Meyer** sind die grossen Namen. Aus Österreich kommen etwa Marie von Ebner-Eschenbach und Peter Rosegger.",
+   "1916 entsteht in Zürich der **Dadaismus**, im Cabaret Voltaire. Er gilt als einzige Kunst- und Literaturform mit Schweizer Ursprung. Ab 1933 gehen rund **1500 Autoren** ins Exil, etwa Thomas Mann, Brecht und Anna Seghers.",
+   "Nach 1945 trennen sich die Wege: In der BRD wirkt die **Gruppe 47**, die DDR nennt sich «Literaturgesellschaft», in Wien entsteht die **Wiener Gruppe**. In der Schweiz werden **Frisch und Dürrenmatt** international bekannt."
+  ],
+  "intro":{
+   "hook":"Heidi, Dada und der Nobelpreis: Alles kommt aus dem deutschen Sprachraum, aber nicht alles aus Deutschland.",
+   "why":"An der Matura sollst du zeigen, dass du die Kultur aller deutschsprachigen Regionen kennst, nicht nur die deutsche.",
+   "goals":["You can die wichtigsten Epochen mit Autoren und Werken zuordnen.","You can Besonderheiten der Schweizer und österreichischen Literatur nennen.","You can Exil und Nachkriegsliteratur in BRD, DDR und Österreich unterscheiden."]
+  },
+  "keyPoints":[
+   "Der deutsche Sprachraum hat mehrere kulturelle Zentren: Deutschland, Österreich, Schweiz.",
+   "Realismus in der Schweiz: Jeremias Gotthelf, Gottfried Keller, Conrad Ferdinand Meyer.",
+   "Der Dadaismus wurde 1916 im Cabaret Voltaire in Zürich begründet.",
+   "Ab 1933 gingen rund 1500 Autorinnen und Autoren ins Exil.",
+   "Nach 1945: Gruppe 47 (BRD), «Literaturgesellschaft» (DDR), Wiener Gruppe (Österreich), Frisch und Dürrenmatt (Schweiz).",
+   "Schweizer Nobelpreisträger: Carl Spitteler (1919) und Hermann Hesse (1946)."
+  ],
+  "examples":[
+   {"concept":"Schweizer Beitrag zur Klassik","example":"Aegidius Tschudis «Schweizerchronik» aus dem 16. Jahrhundert diente Schiller als Grundlage für «Wilhelm Tell»."},
+   {"concept":"Exilliteratur","example":"Anna Seghers schrieb im Exil «Das siebte Kreuz» (1943). Brechts «Svendborger Gedichte» erschienen 1939."},
+   {"concept":"Literatur in der DDR","example":"Jurek Beckers «Jakob der Lügner» (1969) gilt als wichtigste Erzählung der DDR."},
+   {"concept":"Mundartliteratur","example":"Mani Matter und die Berner Troubadours sangen Chansons in Berndeutsch. Seit 2004 macht die Gruppe «Bern ist überall» Spoken Word in Mundart."}
+  ],
+  "story":{
+   "title":"Die Literatur-Rallye durch drei Länder",
+   "setting":"Deine Klasse macht eine Rallye. In jeder Stadt wartet ein Posten mit einer Frage zur Kultur.",
+   "ending":"Du hast alle Posten geschafft. Jetzt siehst du: Der deutsche Sprachraum ist ein Netz aus vielen Zentren.",
+   "scenes":[
+    {"heading":"Posten 1: Zürich, Spiegelgasse","narration":["Du stehst vor dem Cabaret Voltaire. Ein Schild sagt: Hier traten 1916 Hugo Ball, Emmy Hennings und Hans Arp auf.","Die Gedichte bestanden aus Lauten ohne Sinn."],"challenge":{"prompt":"Welche Bewegung wurde hier begründet?","options":["Expressionismus","Dadaismus","Naturalismus"],"answer":1,"explain":"Der Dadaismus entstand 1916 im Cabaret Voltaire in Zürich."}},
+    {"heading":"Posten 2: Ein Bauernhaus im Emmental","narration":["Im Bücherregal stehen Romane über Bauern und Dorfleben.","Daneben liegen Werke von Keller und Meyer."],"challenge":{"prompt":"Welcher Epoche ordnest du dieses Schweizer Dreigestirn zu?","options":["Barock","Romantik","Realismus"],"answer":2,"explain":"Gotthelf, Keller und Meyer sind die grossen Schweizer Realisten."}},
+    {"heading":"Posten 3: Ein Bahnhof 1933","narration":["Ein Schauspieler spielt Bertolt Brecht. Er packt seinen Koffer.","Später erscheinen seine «Svendborger Gedichte» (1939)."],"challenge":{"prompt":"Zu welcher Literatur gehört dieses Werk?","options":["Exilliteratur","Trümmerliteratur","Heimatkunst"],"answer":0,"explain":"Brecht schrieb im Exil weiter. Rund 1500 Autoren verliessen das Land."}},
+    {"heading":"Posten 4: Ein Café in Wien","narration":["Am Tisch liegen Texte von H. C. Artmann und Gerhard Rühm.","Sie spielen wild mit Sprache."],"challenge":{"prompt":"Zu welcher Gruppe gehörten die beiden?","options":["Gruppe 47","Wiener Gruppe","Berner Troubadours"],"answer":1,"explain":"Rühm und Artmann gehörten zur Wiener Gruppe in Österreich."}},
+    {"heading":"Posten 5: Die Ehrentafel","narration":["Eine Tafel zeigt Nobelpreisträger aus dem deutschen Sprachraum.","Zwei Namen sind rot markiert: Spitteler und Hesse."],"challenge":{"prompt":"Warum sind gerade diese beiden markiert?","options":["Sie stammen aus der DDR.","Sie gehören zur Wiener Gruppe.","Sie sind Schweizer Preisträger."],"answer":2,"explain":"Carl Spitteler (1919) und Hermann Hesse (1946) werden als Schweizer Nobelpreisträger geführt."}}
+   ]
+  },
+  "terms":[
+   {"term":"Dadaismus","definition":"Kunst- und Literaturbewegung, 1916 im Cabaret Voltaire in Zürich begründet."},
+   {"term":"Exilliteratur","definition":"Literatur von Autoren, die ab 1933 aus dem NS-Staat flohen, etwa Thomas Mann, Brecht und Seghers."},
+   {"term":"Innere Emigration","definition":"Autoren, die in Deutschland blieben, etwa Erich Kästner."},
+   {"term":"Gruppe 47","definition":"Autorengruppe der BRD nach 1945, u. a. mit Böll, Grass, Enzensberger und Aichinger."},
+   {"term":"Wiener Gruppe","definition":"Österreichische Gruppe nach 1945 mit experimenteller Lyrik, u. a. Gerhard Rühm und H. C. Artmann."},
+   {"term":"Geistige Landesverteidigung","definition":"Haltung in der Schweiz der 1930er und 1940er Jahre, in deren Dienst die Literatur stand."},
+   {"term":"Mundartliteratur","definition":"Literatur im Dialekt, in der Schweiz etwa von Rudolf von Tavel, Mani Matter oder Pedro Lenz."}
+  ],
+  "facts":[
+   {"statement":"Der Dadaismus wurde 1916 in Zürich begründet.","isTrue":true,"explain":"Im Cabaret Voltaire, u. a. von Hugo Ball und Hans Arp."},
+   {"statement":"Gottfried Keller schrieb den Roman «Der grüne Heinrich».","isTrue":true,"explain":"Keller ist einer der grossen Schweizer Realisten."},
+   {"statement":"Carl Spitteler und Hermann Hesse erhielten den Literaturnobelpreis.","isTrue":true,"explain":"Spitteler 1919, Hesse 1946."},
+   {"statement":"Jurek Beckers «Jakob der Lügner» gilt als wichtigste Erzählung der DDR.","isTrue":true,"explain":"Erschienen 1969."},
+   {"statement":"Die Wiener Gruppe war eine Autorengruppe in der DDR.","isTrue":false,"explain":"Die Wiener Gruppe wirkte in Österreich."},
+   {"statement":"Nur etwa 150 Autoren gingen ab 1933 ins Exil.","isTrue":false,"explain":"Es waren rund 1500 bekannte Autoren."},
+   {"statement":"Max Frisch gelang der Durchbruch mit «Die Blechtrommel».","isTrue":false,"explain":"Frischs Durchbruch war «Stiller» (1954). «Die Blechtrommel» (1959) ist von Günter Grass."},
+   {"statement":"Die Schweizer Literatur um 1890–1920 folgte genau der Abfolge Naturalismus, Symbolismus, Jugendstil.","isTrue":false,"explain":"Sie blieb stark der realistischen Erzähltradition verhaftet."}
+  ],
+  "quiz":[
+   {"question":"Welche drei Autoren prägen den Schweizer Realismus?","options":["Frisch, Dürrenmatt, Walser","Gotthelf, Keller, Meyer","Goethe, Schiller, Herder","Rühm, Artmann, Jandl"],"answer":1,"explain":"Gotthelf, Keller und C. F. Meyer sind die Schweizer Realisten."},
+   {"question":"Wo wurde der Dadaismus begründet?","options":["Im Cabaret Voltaire in Zürich","In Weimar","In Wien","In Berlin"],"answer":0,"explain":"1916 im Cabaret Voltaire in Zürich."},
+   {"question":"Welcher Begriff passt zur Selbstbezeichnung der DDR?","options":["Wiener Gruppe","Geistige Landesverteidigung","Trümmerliteratur","Literaturgesellschaft"],"answer":3,"explain":"Der Begriff «Literaturgesellschaft» stammt von Johannes R. Becher."},
+   {"question":"Wer schrieb im Exil «Das siebte Kreuz»?","options":["Christa Wolf","Ingeborg Bachmann","Anna Seghers","Johanna Spyri"],"answer":2,"explain":"Anna Seghers, erschienen 1943."},
+   {"question":"Welche Österreicher veränderten in den 1960er/70er Jahren die Literaturlandschaft?","options":["Handke, Bachmann, Bernhard","Böll, Grass, Lenz","Keller, Meyer, Gotthelf","Ball, Arp, Tzara"],"answer":0,"explain":"Peter Handke, Ingeborg Bachmann und Thomas Bernhard."},
+   {"question":"Welche Schweizerin schrieb die «Heidi»-Bücher?","options":["Annemarie Schwarzenbach","Johanna Spyri","Erika Burkart","Emmy Hennings"],"answer":1,"explain":"Johanna Spyri ist die Autorin der «Heidi»-Bücher."}
+  ],
+  "cloze":[
+   {"sentence":"Der Dadaismus entstand 1916 im Cabaret ___ in Zürich.","answer":"Voltaire","hint":"Französischer Aufklärer"},
+   {"sentence":"Max Frisch gelang 1954 der Durchbruch mit dem Roman «___».","answer":"Stiller","hint":"Ein Wort, ein Name"},
+   {"sentence":"Die westdeutsche Autorengruppe nach 1945 hiess Gruppe ___.","answer":"47","hint":"Eine Zahl"},
+   {"sentence":"Schiller nutzte die «Schweizerchronik» von Aegidius ___ für «Wilhelm Tell».","answer":"Tschudi","hint":"Chronist im 16. Jahrhundert"},
+   {"sentence":"In der Schweiz stand die Literatur der 1930er und 1940er Jahre im Dienst der geistigen ___.","answer":"Landesverteidigung","hint":"Abwehr nach aussen"}
+  ],
+  "sequences":[
+   {"prompt":"Ordne die Epochen zeitlich.","items":["Barock","Sturm und Drang","Romantik","Poetischer Realismus"]}
+  ],
+  "exam":[
+   {"question":"Ein Referat behauptet: «Deutschsprachige Literatur ist gleich Literatur aus Deutschland.» Welches Beispiel widerlegt das am klarsten?","options":["Goethes «Werther» erschien 1774.","Der Dadaismus wurde in Zürich begründet, und Peter Handke aus Österreich erhielt 2019 den Nobelpreis.","Grass schrieb «Die Blechtrommel».","Brecht ging ins Exil."],"answer":1,"explain":"Zürich und ein österreichischer Nobelpreisträger zeigen: Der Sprachraum hat mehrere Zentren."},
+   {"question":"Warum gilt die Schweizer Literatur um 1890–1920 als Sonderfall?","options":["Sie war vor allem expressionistisch.","Sie war fast nur in Mundart geschrieben.","Sie folgte dem Naturalismus stärker als Deutschland.","Sie blieb der realistischen Erzähltradition verhaftet, dazu kam ein Heimatstil."],"answer":3,"explain":"Sie folgte nicht der europäischen Abfolge Naturalismus, Symbolismus, Jugendstil."},
+   {"question":"Ein Autor bleibt nach 1933 in Deutschland und schreibt heimlich «LTI». Wie ordnest du ihn ein?","options":["Innere Emigration","Exilliteratur","Gruppe 47","Wiener Gruppe"],"answer":0,"explain":"Victor Klemperer schrieb «LTI» im Geheimen und wird der inneren Emigration zugeordnet."},
+   {"question":"Welche Paarung von Land und Nachkriegsphänomen ist korrekt?","options":["DDR – Wiener Gruppe","Österreich – Gruppe 47","BRD – Gruppe 47","Schweiz – Literaturgesellschaft"],"answer":2,"explain":"Die Gruppe 47 gehört zur BRD, die Wiener Gruppe zu Österreich, die «Literaturgesellschaft» zur DDR."},
+   {"question":"Welche Aussage beschreibt die Schweiz der 1930er und 1940er Jahre richtig?","options":["Sie förderte Exilautoren wie Else Lasker-Schüler stark.","Sie öffnete sich ganz der europäischen Avantgarde.","Die Literatur isolierte sich und diente der geistigen Landesverteidigung.","Sie war das Zentrum der Gruppe 47."],"answer":2,"explain":"Exilautoren wie Lasker-Schüler wurden weitgehend ignoriert."},
+   {"question":"Welche Gruppe vertritt ab 2004 die Schweizer Mundartliteratur im Zeichen des Spoken Word?","options":["Berner Troubadours","Bern ist überall","Wiener Gruppe","Neue Frankfurter Schule"],"answer":1,"explain":"«Bern ist überall» (u. a. Pedro Lenz, Guy Krneta), gegründet 2004."}
+  ]
+ }]}]}

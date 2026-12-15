@@ -1,0 +1,82 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Formes et phrases : la grammaire de base du français","emoji":"📚","summary":"Les règles de base pour former les mots (accords, conjugaison) et construire les phrases (négation, interrogation, pronoms) en français.","sources":[{"kind":"url","name":"Grammaire du français — Wikipédia","url":"https://fr.wikipedia.org/wiki/Grammaire_du_français"},{"kind":"url","name":"Morphologie (linguistique) — Wikipédia","url":"https://fr.wikipedia.org/wiki/Morphologie_(linguistique)"}]},
+"groups":[{"title":"Morphologie et syntaxe du français","blocks":[{
+"title":"Former les mots, construire les phrases","emoji":"🧩",
+"lernziele":["zweitsprache-11"],
+"sources":[{"source":1,"location":"Les classes de mots ; Le verbe (temps, modes) ; Les types de phrases"},{"source":2,"location":"Aspects étudiés par la morphologie ; Morphologie et syntaxe"}],
+"overview":[
+"La **morphologie** étudie la forme des mots. La **syntaxe** étudie leur fonction et leurs liens dans la phrase. Pense à des briques : la morphologie fabrique les briques, la syntaxe construit le mur.",
+"Certains mots changent de forme : nom, déterminant, pronom, adjectif, verbe. Ce sont les mots **variables**. Adverbe, préposition, conjonction et interjection ne changent pas : ils sont **invariables**.",
+"Le nom donne son **genre** et son **nombre** au déterminant et à l'adjectif. On dit « une veste bleue » : tout est au féminin singulier. Le verbe, lui, se conjugue : temps, mode, personne.",
+"Les temps composés suivent une recette simple : **auxiliaire + participe passé**. Auxiliaire au présent : passé composé (« j'ai mangé »). Auxiliaire à l'imparfait : plus-que-parfait (« j'avais mangé »).",
+"Pour la phrase, retiens trois réflexes. La négation **encadre** le verbe : « il ne fait pas beau ». Le pronom complément se place **devant** le verbe : « je le regardai ». La question se forme par inversion, par « est-ce que » ou par l'intonation."
+],
+"intro":{"hook":"« Elle est tombé » ou « elle est tombée » ? Une seule lettre, et ton examinateur voit tout de suite si tu maîtrises la règle.","why":"Sans formes justes et sans ordre correct des mots, même un bon vocabulaire donne des phrases fausses. Ces règles de base reviennent dans chaque texte que tu écris.","goals":["Tu sais distinguer morphologie et syntaxe et reconnaître les mots variables.","Tu sais former les temps composés et le futur simple.","Tu sais construire une négation, une question et placer un pronom complément."]},
+"keyPoints":[
+"Morphologie = forme des mots ; syntaxe = fonction des mots et relations entre eux.",
+"Le nom transmet son genre et son nombre au déterminant et à l'adjectif : « une veste bleue ».",
+"Temps composé = auxiliaire + participe passé ; l'auxiliaire porte le temps (présent → passé composé, imparfait → plus-que-parfait).",
+"Avec « être », le participe passé s'accorde avec le sujet : « il est tombé », « elle est tombée ».",
+"Négation : « ne… pas » encadre le verbe conjugué ; aux temps composés, elle encadre l'auxiliaire.",
+"Les pronoms compléments conjoints, et aussi « y » et « en », se placent devant le verbe."
+],
+"examples":[
+{"concept":"Accord dans le groupe nominal","example":"« veste » est féminin singulier, donc « une veste bleue » et non « un veste bleu »."},
+{"concept":"Futur simple (verbes en -er et -ir)","example":"manger → je mangerai ; finir → je finirai. Terminaisons : -ai, -as, -a, -ons, -ez, -ont."},
+{"concept":"Futur proche","example":"« aller » au présent + infinitif : « Je vais dormir »."},
+{"concept":"Question totale","example":"Trois formes : « Tu as faim ? » (intonation), « Est-ce que tu as faim ? », « As-tu faim ? » (inversion)."}
+],
+"story":{"title":"Une semaine à Lyon","setting":"Tu passes une semaine dans une famille d'accueil à Lyon. Chaque jour, tu dois parler et écrire en français. Chaque phrase est un petit test de grammaire.","ending":"À la fin de la semaine, ta famille d'accueil te félicite : tes phrases sont justes, accords compris. Les règles de base sont devenues des réflexes.",
+"scenes":[
+{"heading":"Au marché","narration":["Tu veux acheter une jupe. La vendeuse te montre une jupe et une veste. Tu veux dire que la veste te plaît, celle qui est bleue.","Rappel : le nom donne son genre et son nombre à l'adjectif."],"challenge":{"prompt":"Quelle phrase est correcte ?","options":["J'aime le veste bleu.","J'aime la veste bleue.","J'aime la veste bleu."],"answer":1,"explain":"« veste » est féminin singulier. Le déterminant (la) et l'adjectif (bleue) prennent ce genre et ce nombre."}},
+{"heading":"Le message du soir","narration":["Ta mère d'accueil te demande si tu as déjà mangé. Oui, c'est fait : l'action est terminée.","Le passé composé se forme avec l'auxiliaire au présent et le participe passé."],"challenge":{"prompt":"Que réponds-tu ?","options":["Oui, j'avais manger.","Oui, je mangerai.","Oui, j'ai mangé."],"answer":2,"explain":"Passé composé = auxiliaire au présent (ai) + participe passé (mangé). « je mangerai » est un futur."}},
+{"heading":"La chute de Léa","narration":["Ta sœur d'accueil, Léa, a glissé dans l'escalier. Tu racontes l'accident à ton ami au téléphone.","Le verbe « tomber » se conjugue ici avec « être »."],"challenge":{"prompt":"Comment l'écris-tu dans ton message ?","options":["Léa est tombée.","Léa est tombé.","Léa a tombée."],"answer":0,"explain":"Avec « être », le participe passé s'accorde avec le sujet. Léa est féminin, donc « tombée »."}},
+{"heading":"Le temps qu'il fait","narration":["Le matin, il pleut. Ton frère d'accueil propose un pique-nique. Tu veux dire que le temps n'est pas beau.","La négation totale encadre le verbe conjugué."],"challenge":{"prompt":"Quelle phrase choisis-tu ?","options":["Il fait ne pas beau.","Il ne fait pas beau.","Il ne pas fait beau."],"answer":1,"explain":"« ne » se place devant le verbe conjugué, « pas » juste après : « il ne fait pas beau »."}},
+{"heading":"La question au prof","narration":["Au lycée, tu veux poser une question polie au professeur : est-ce qu'il a corrigé les copies ? Tu choisis l'inversion.","Avec un sujet nom, l'inversion est complexe : on reprend le sujet par un pronom."],"challenge":{"prompt":"Quelle question est bien formée ?","options":["Le professeur a corrigé-t-il les copies ?","A le professeur corrigé les copies ?","Le professeur a-t-il corrigé les copies ?"],"answer":2,"explain":"Inversion complexe : sujet nom + auxiliaire + pronom (a-t-il) + participe. Comme « Luc a-t-il… ? »."}}
+]},
+"terms":[
+{"term":"morphologie","definition":"Partie de la grammaire qui étudie la forme des mots."},
+{"term":"syntaxe","definition":"Partie de la grammaire qui étudie la fonction des mots et leurs relations dans la phrase."},
+{"term":"mot variable","definition":"Mot qui change de forme : nom, déterminant, pronom, adjectif, verbe."},
+{"term":"temps composé","definition":"Temps formé d'un auxiliaire et d'un participe passé, par ex. le passé composé ou le plus-que-parfait."},
+{"term":"pronom conjoint","definition":"Pronom complément placé devant le verbe : « je le regardai »."},
+{"term":"pronom disjoint","definition":"Forme utilisée seule ou après une préposition : « j'ai rêvé de toi »."},
+{"term":"affixe","definition":"Élément ajouté à un mot pour en former un autre : préfixe (devant) ou suffixe (derrière)."}
+],
+"facts":[
+{"statement":"L'adverbe est un mot invariable.","isTrue":true,"explain":"Adverbe, préposition, conjonction et interjection ne changent pas de forme."},
+{"statement":"Le plus-que-parfait se forme avec l'auxiliaire au présent et le participe passé.","isTrue":false,"explain":"L'auxiliaire est à l'imparfait : « j'avais mangé ». Au présent, c'est le passé composé."},
+{"statement":"Le futur proche se forme avec « aller » au présent suivi d'un infinitif.","isTrue":true,"explain":"Exemple : « Je vais dormir »."},
+{"statement":"Avec « être », le participe passé reste toujours invariable.","isTrue":false,"explain":"Il s'accorde avec le sujet : « elle est tombée »."},
+{"statement":"Les pronoms « y » et « en » se placent devant le verbe.","isTrue":true,"explain":"Exemple : « Il en est fier »."},
+{"statement":"L'adjectif est un mot invariable en français.","isTrue":false,"explain":"L'adjectif est variable : il s'accorde avec le nom (« une veste bleue »)."},
+{"statement":"Dans « Il ne fait que pleuvoir », la négation est restrictive.","isTrue":true,"explain":"« ne… que » exprime une restriction (« seulement »)."},
+{"statement":"Aux temps composés, « ne… pas » encadre le participe passé.","isTrue":false,"explain":"C'est l'auxiliaire qui est encadré : « je n'ai pas mangé »."}
+],
+"quiz":[
+{"question":"Quel domaine étudie la forme des mots ?","options":["La syntaxe","La morphologie","La phonétique","La sémantique"],"answer":1,"explain":"La morphologie étudie la forme des mots ; la syntaxe, leur fonction dans la phrase."},
+{"question":"Quelle forme est au futur simple ?","options":["je finirai","je finissais","j'ai fini","je vais finir"],"answer":0,"explain":"Futur simple de « finir » : radical + -ai → « je finirai ». « Je vais finir » est le futur proche."},
+{"question":"Quelle phrase contient une négation partielle ?","options":["Il ne fait pas beau.","Il ne fait que pleuvoir.","Je ne vois aucun nuage.","Il fait beau."],"answer":2,"explain":"« ne… aucun », « ne… personne », « ne… jamais » sont des négations partielles."},
+{"question":"Où se place le pronom complément conjoint ?","options":["Après le verbe","À la fin de la phrase","Après une préposition","Devant le verbe"],"answer":3,"explain":"La forme conjointe se met devant le verbe : « Je le regardai »."},
+{"question":"Quel mot est invariable ?","options":["bleue","la","heureusement","mangé"],"answer":2,"explain":"« heureusement » est un adverbe, donc invariable."},
+{"question":"Laquelle n'est PAS une question totale correcte ?","options":["As-tu faim ?","Est-ce que tu as faim ?","Tu as faim ?","As-tu faim est-ce que ?"],"answer":3,"explain":"On utilise l'inversion, « est-ce que » en tête, ou l'intonation — pas un mélange."}
+],
+"cloze":[
+{"sentence":"Le passé composé se forme avec l'auxiliaire au présent et le ___ passé.","answer":"participe","hint":"Forme comme « mangé » ou « fini »."},
+{"sentence":"Hier soir, Marie est ___ dans la rue (tomber).","answer":"tombée","hint":"Avec « être », accord avec le sujet."},
+{"sentence":"Je ___ vois personne dans la salle.","answer":"ne","hint":"Premier élément de la négation."},
+{"sentence":"Demain, nous ___ un gâteau (manger, futur simple).","answer":"mangerons","hint":"Terminaison de « nous » : -ons."},
+{"sentence":"Paris ? Allons-___ ensemble !","answer":"y","hint":"Pronom qui remplace un lieu."}
+],
+"sequences":[
+{"prompt":"Remets les éléments dans l'ordre pour former une négation correcte.","items":["Il","ne","fait","pas beau"]}
+],
+"exam":[
+{"question":"Tu corriges : « Hier, ma sœur et moi, nous sommes allé au cinéma. » Quelle est l'erreur ?","options":["« sommes » devrait être « avons »","« allé » doit s'accorder avec le sujet pluriel","« nous » est de trop","Il n'y a pas d'erreur"],"answer":1,"explain":"Avec « être », le participe s'accorde avec le sujet. Le sujet « nous » est pluriel : « allés »."},
+{"question":"Transforme à la forme négative : « J'ai mangé. »","options":["Je n'ai mangé pas.","Je ne pas ai mangé.","Je n'ai pas mangé.","Je ai ne pas mangé."],"answer":2,"explain":"Aux temps composés, « ne… pas » encadre l'auxiliaire : « je n'ai pas mangé »."},
+{"question":"« Quand je suis arrivé, il ___ déjà parti. » Quel temps exprime l'action antérieure dans le passé ?","options":["était (plus-que-parfait)","est (passé composé)","sera (futur antérieur)","serait (conditionnel)"],"answer":0,"explain":"Plus-que-parfait = auxiliaire à l'imparfait + participe : « il était parti »."},
+{"question":"Quelle phrase met en relief le sujet par extraction ?","options":["Moi, je vais à la piscine.","Il pleut.","Le colis a été intercepté par la douane.","C'est mon ami qui viendra."],"answer":3,"explain":"« C'est… qui » extrait l'élément. « Moi, je… » est une dislocation."},
+{"question":"Mets au passif : « La douane a intercepté le colis. »","options":["Le colis est interceptant la douane.","Le colis a été intercepté par la douane.","La douane a été interceptée par le colis.","Le colis a intercepté la douane."],"answer":1,"explain":"Passif : « être » + participe passé ; l'ancien sujet devient complément d'agent avec « par »."},
+{"question":"Remplace « de son travail » par un pronom : « Il est fier de son travail. »","options":["Il y est fier.","Il est fier de lui-en.","Il en est fier.","Il le est fier."],"answer":2,"explain":"« en » remplace un complément introduit par « de » et se place devant le verbe : « il en est fier »."}
+]
+}]}]}

@@ -1,0 +1,385 @@
+{
+  "format": "lumen-pack",
+  "version": 2,
+  "topic": {
+    "title": "Karten und Diagramme lesen, erklären und deuten",
+    "emoji": "🗺️",
+    "summary": "Thematische Karten in vier Schritten auswerten (Dekodieren, Beschreiben, Erklären, Beurteilen) und Klimadiagramme Schritt für Schritt lesen und deuten.",
+    "sources": [
+      { "kind": "url", "name": "Strategien zum Verstehen von Karten (Universität Münster, Textverstehen im Fach Geographie)", "url": "https://www.uni-muenster.de/Textverstehen-im-Fach/faecher/geographie/strategienzumverstehenvonkarten/index.html" },
+      { "kind": "url", "name": "Klimadiagramm auswerten (Studyflix)", "url": "https://studyflix.de/erdkunde/klimadiagramm-auswerten-3612" }
+    ]
+  },
+  "groups": [
+    {
+      "title": "Karten und Diagramme auswerten",
+      "blocks": [
+        {
+          "title": "Karten auswerten: Dekodieren, Beschreiben, Erklären, Beurteilen",
+          "emoji": "🗺️",
+          "lernziele": ["geographie-01"],
+          "sources": [ { "source": 1, "location": "Ludwigsburger Modell; Strategien zum Dekodieren" } ],
+          "overview": [
+            "Eine Karte ist ein **diskontinuierlicher Text**. Du liest sie nicht Zeile für Zeile. Ihre Bedeutung steckt in abstrakten Zeichen.",
+            "Das **Ludwigsburger Modell** gibt dir vier Schritte: Dekodieren, Beschreiben, Erklären, Beurteilen. Jeder Schritt baut auf dem vorherigen auf.",
+            "Dekodieren und Beschreiben sind **Kartenlesen** im engen Sinn. Erklären und Beurteilen sind **Karteninterpretation**."
+          ],
+          "intro": {
+            "hook": "Auf zwei Karten kann dieselbe Farbe etwas völlig anderes bedeuten. Wer die Legende überspringt, liest falsch.",
+            "why": "In der Matura musst du Karten nicht nur ablesen, sondern Ursachen erklären und die Darstellung kritisch beurteilen.",
+            "goals": [
+              "Du kannst die vier Schritte der Kartenauswertung in der richtigen Reihenfolge anwenden.",
+              "Du kannst Signaturen, Maßstab und Generalisierung dekodieren.",
+              "Du kannst eine Karte erklären und ihre Darstellung kritisch beurteilen."
+            ]
+          },
+          "keyPoints": [
+            "Schritt 1 Dekodieren: Zeichen mit der Legende entschlüsseln, Maßstab und Relief lesen, Generalisierung erkennen.",
+            "Signaturen gibt es als Punkte, Linien und Flächen. Es gibt kaum einheitliche Regeln, also immer die Legende prüfen.",
+            "Schritt 2 Beschreiben: geordnet und mit Fachsprache darstellen, z. B. Lage, Verteilung, Vergleich, Verlauf.",
+            "Schritt 3 Erklären: Kartenaussagen mit Vorwissen und weiteren Materialien (Texte, Diagramme, Tabellen) verknüpfen, um Ursachen zu verstehen.",
+            "Schritt 4 Beurteilen: Gesamtaussage und Gestaltung prüfen: Ist sie richtig, passen die Zeichen, könnte die Karte manipulieren?",
+            "Karten verzerren doppelt: Die Projektion verändert Flächen, die Höhenlinien machen das Relief flach."
+          ],
+          "examples": [
+            { "concept": "Symbolisches Dekodieren", "example": "Ein Pfeil kann auf einer Karte Wanderungsbewegungen zeigen. Erst die Legende verrät, ob er Menschen, Waren oder Wind meint." },
+            { "concept": "Geometrisches Dekodieren", "example": "Bei einem Maßstab von 1:500 000 steht 1 cm auf der Karte für 500 000 cm, also 5 km in der Wirklichkeit." },
+            { "concept": "Generalisierung", "example": "Ein Gebäude ist auf einer detailreichen Karte ein Umriss. Auf einer Übersichtskarte wird eine ganze Stadt nur noch ein Punkt." },
+            { "concept": "Projektion", "example": "Auf winkeltreuen Weltkarten wirkt Grönland fast so groß wie Afrika, obwohl das nicht stimmt." },
+            { "concept": "Höhenlinien", "example": "Liegen Höhenlinien eng beieinander, ist das Gelände steil. Liegen sie weit auseinander, ist es flach." },
+            { "concept": "Fenster-Strategie", "example": "Du deckst die Karte mit einem Papierfenster ab oder zoomst digital, damit du nur den Ausschnitt siehst, den die Aufgabe verlangt." }
+          ],
+          "story": {
+            "title": "Die Karte im Prüfungsraum",
+            "setting": "Mündliche Matura in Geographie. Vor dir liegt eine thematische Karte mit vielen Farben und Pfeilen.",
+            "ending": "Du gehst alle vier Schritte durch und schließt mit einem begründeten Urteil. Die Expertin nickt.",
+            "scenes": [
+              {
+                "heading": "Erst die Aufgabe lesen",
+                "narration": [
+                  "Die Aufgabe lautet: Beschreibe die Verteilung nördlich der Hauptstadt. Du markierst den Operator und das Signalwort „nördlich“.",
+                  "Signalwörter zeigen dir, welchen Teil der Karte du brauchst. Das Wort „Entfernung“ würde zum Beispiel auf den Maßstab verweisen."
+                ],
+                "challenge": {
+                  "prompt": "Auf welches Kartenelement verweist das Signalwort „Entfernung“?",
+                  "options": ["Auf die Legende der Farben", "Auf den Maßstab", "Auf den Kartentitel"],
+                  "answer": 1,
+                  "explain": "Entfernungen berechnest du mit dem Maßstab.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Die Zeichen entschlüsseln",
+                "narration": [
+                  "Rote Flächen, blaue Linien, kleine Punkte. Du schaust in die Legende und ordnest jedem Zeichen seine Bedeutung zu.",
+                  "Du erinnerst dich: Auf einer anderen Karte stand Rot für etwas ganz anderes. Vorwissen über Farben hilft hier wenig."
+                ],
+                "challenge": {
+                  "prompt": "Warum musst du bei jeder Karte neu in die Legende schauen?",
+                  "options": ["Weil es kaum einheitliche Regeln für Kartenzeichen gibt", "Weil Legenden immer falsch sind", "Weil Farben auf allen Karten das Gleiche bedeuten"],
+                  "answer": 0,
+                  "explain": "Dasselbe Zeichen kann auf verschiedenen Karten Verschiedenes bedeuten.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Beschreiben mit System",
+                "narration": [
+                  "Jetzt beschreibst du. Du wählst einen Startpunkt und gehst geordnet von Norden nach Süden.",
+                  "Du nutzt Fachwörter aus der Legende, Himmelsrichtungen und Höhenangaben. Du erklärst noch nichts, du stellst dar."
+                ],
+                "challenge": {
+                  "prompt": "Was gehört in den Schritt „Beschreiben“?",
+                  "options": ["Ursachen für die Verteilung nennen", "Die Verteilung geordnet und mit Fachsprache darstellen", "Die Gestaltung der Karte kritisieren"],
+                  "answer": 1,
+                  "explain": "Ursachen gehören zum Erklären, Kritik zum Beurteilen.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Warum ist das so?",
+                "narration": [
+                  "Die Expertin fragt nach den Gründen. Du ziehst den Begleittext und ein Diagramm heran.",
+                  "So verbindest du die Karte mit Wissen von außen. Du wählst nur die wichtigsten Faktoren aus."
+                ],
+                "challenge": {
+                  "prompt": "Was ist ein typischer Fehler beim Erklären?",
+                  "options": ["Zu viele externe Materialien zu nutzen", "Beim Beschreiben stehen zu bleiben und nur Karteninhalte zu wiederholen", "Die Legende zu lesen"],
+                  "answer": 1,
+                  "explain": "Viele bleiben beschreibend und nutzen nur Informationen aus der Karte selbst.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Das Urteil",
+                "narration": [
+                  "Zum Schluss beurteilst du. Du fragst: Stimmt die Aussage? Passen die Zeichen zum Inhalt?",
+                  "Du versuchst, die Sicht des Kartenautors nachzuvollziehen. Und du prüfst, ob die Gestaltung Leser in eine Richtung lenken könnte."
+                ],
+                "challenge": {
+                  "prompt": "Welche Frage gehört zum Beurteilen?",
+                  "options": ["Was bedeutet der grüne Punkt?", "Wie groß ist der Maßstab?", "Könnte die gewählte Darstellung die Leser manipulieren?"],
+                  "answer": 2,
+                  "explain": "Beurteilen prüft Richtigkeit, Angemessenheit der Zeichen und mögliche Manipulation.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Diskontinuierlicher Text", "definition": "Text, der nicht fortlaufend gelesen wird, z. B. Karte, Diagramm oder Tabelle." },
+            { "term": "Ludwigsburger Modell", "definition": "Modell der Kartenauswertung in vier Schritten: Dekodieren, Beschreiben, Erklären, Beurteilen." },
+            { "term": "Legende", "definition": "Zeichenerklärung einer Karte; ordnet jedem Zeichen seine Bedeutung zu." },
+            { "term": "Signatur", "definition": "Kartenzeichen in Form von Punkt, Linie oder Fläche." },
+            { "term": "Maßstab", "definition": "Verkleinerungsverhältnis der Karte, angegeben als Leiste oder als Verhältnis wie 1:500 000." },
+            { "term": "Höhenlinien", "definition": "Linien, die das Relief zeigen; ihr Abstand verrät, wie steil das Gelände ist." },
+            { "term": "Generalisierung", "definition": "Vereinfachung der Wirklichkeit auf der Karte; je nach Maßstab werden Details weggelassen oder zusammengefasst." },
+            { "term": "Kartenlesen", "definition": "Die Schritte Dekodieren und Beschreiben." },
+            { "term": "Karteninterpretation", "definition": "Die Schritte Erklären und Beurteilen." }
+          ],
+          "facts": [
+            { "statement": "Erklären und Beurteilen setzen Dekodieren und Beschreiben voraus.", "isTrue": true, "explain": "Jeder Schritt baut auf den vorherigen auf und bezieht sie mit ein." },
+            { "statement": "Eine Farbe bedeutet auf allen Karten dasselbe.", "isTrue": false, "explain": "Es gibt kaum einheitliche Konventionen; immer die Legende prüfen." },
+            { "statement": "Signaturen können Punkte, Linien oder Flächen sein.", "isTrue": true, "explain": "Das sind die drei Grundformen der Kartenzeichen." },
+            { "statement": "Beschreiben gehört zur Karteninterpretation.", "isTrue": false, "explain": "Beschreiben gehört zum Kartenlesen; Interpretation umfasst Erklären und Beurteilen." },
+            { "statement": "Je nach Maßstab kann eine ganze Stadt als Punkt dargestellt werden.", "isTrue": true, "explain": "Das ist Generalisierung." },
+            { "statement": "Eng liegende Höhenlinien zeigen flaches Gelände.", "isTrue": false, "explain": "Eng liegende Höhenlinien zeigen steiles Gelände." },
+            { "statement": "Auf winkeltreuen Weltkarten wirkt Grönland ähnlich groß wie Afrika.", "isTrue": true, "explain": "Die Projektion verzerrt die Flächen." },
+            { "statement": "Beim Erklären nutzt man nur Informationen aus der Karte selbst.", "isTrue": false, "explain": "Man verknüpft die Karte mit Vorwissen und weiteren Materialien." },
+            { "statement": "Beim Beurteilen prüft man auch, ob die Karte manipulieren könnte.", "isTrue": true, "explain": "Gestaltung und Absicht des Kartenautors gehören zur Beurteilung." },
+            { "statement": "Beschreiben ist leicht, weil man dafür keine Fachsprache braucht.", "isTrue": false, "explain": "Beschreiben verlangt Ordnung und Fachbegriffe und ist anspruchsvoll." }
+          ],
+          "quiz": [
+            { "question": "Welche Reihenfolge entspricht dem Ludwigsburger Modell?", "options": ["Beschreiben, Dekodieren, Beurteilen, Erklären", "Dekodieren, Beschreiben, Erklären, Beurteilen", "Erklären, Dekodieren, Beschreiben, Beurteilen", "Dekodieren, Erklären, Beschreiben, Beurteilen"], "answer": 1, "explain": "Erst entschlüsseln, dann darstellen, dann begründen, dann bewerten." },
+            { "question": "Womit entschlüsselst du die Bedeutung der Kartenzeichen?", "options": ["Mit dem Maßstab", "Mit den Höhenlinien", "Mit der Legende", "Mit dem Gradnetz"], "answer": 2, "explain": "Die Legende ordnet jedem Zeichen eine Bedeutung zu." },
+            { "question": "Was gehört zum geometrischen Dekodieren?", "options": ["Maßstab und Relief lesen", "Ursachen suchen", "Farben bewerten", "Begleittexte lesen"], "answer": 0, "explain": "Geometrisch dekodiert man Maßstab und Reliefformen." },
+            { "question": "Was ist Generalisierung?", "options": ["Eine falsche Legende", "Die Vereinfachung der Wirklichkeit je nach Maßstab", "Die Projektion der Erdkugel", "Ein Kartentyp für Bevölkerung"], "answer": 1, "explain": "Details werden weggelassen oder zusammengefasst." },
+            { "question": "Wozu dient die Lupen-Strategie?", "options": ["Kleine Schrift vergrößern", "Den Maßstab berechnen", "Den Fokus auf die Zeichen einer einzigen Themenebene richten", "Die Karte drehen"], "answer": 2, "explain": "Man blendet andere Ebenen gedanklich oder digital aus." },
+            { "question": "Was geschieht im Schritt Erklären?", "options": ["Man verknüpft die Karte mit Vorwissen und weiteren Materialien", "Man zählt die Signaturen", "Man liest nur die Legende", "Man zeichnet die Karte ab"], "answer": 0, "explain": "Ziel sind Ursachen, Prozesse und Funktionen im dargestellten Raum." }
+          ],
+          "cloze": [
+            { "sentence": "Die Zeichenerklärung einer Karte heißt ___.", "answer": "Legende", "hint": "Steht meist am Rand der Karte." },
+            { "sentence": "Dekodieren und Beschreiben bilden zusammen das ___ im engen Sinn.", "answer": "Kartenlesen", "hint": "Gegenstück zur Interpretation." },
+            { "sentence": "Die Vereinfachung der Wirklichkeit je nach Maßstab nennt man ___.", "answer": "Generalisierung", "hint": "Aus einem Gebäude wird ein Punkt." },
+            { "sentence": "Das Relief wird auf vielen Karten durch ___ dargestellt.", "answer": "Höhenlinien", "hint": "Ihr Abstand zeigt die Steilheit." },
+            { "sentence": "Der letzte Schritt der Kartenauswertung ist das ___.", "answer": "Beurteilen", "hint": "Hier geht es um Richtigkeit und Manipulation." },
+            { "sentence": "Kartenzeichen in Punkt-, Linien- oder Flächenform heißen ___.", "answer": "Signaturen", "hint": "Auch Kartenzeichen genannt." }
+          ],
+          "sequences": [
+            { "prompt": "Ordne die Schritte der Kartenauswertung.", "items": ["Dekodieren", "Beschreiben", "Erklären", "Beurteilen"] }
+          ],
+          "exam": [
+            { "question": "Eine Schülerin schreibt: „Im Norden liegen viele rote Flächen, weil das Klima dort günstig ist.“ Welche Schritte vermischt sie?", "options": ["Dekodieren und Beurteilen", "Beschreiben und Erklären", "Erklären und Beurteilen", "Nur Dekodieren"], "answer": 1, "explain": "Die Verteilung ist Beschreibung, das „weil“ ist Erklärung." },
+            { "question": "Welche Aussage über Kartenzeichen trifft zu?", "options": ["Sie sind weltweit genormt", "Sie reichen von bildhaft bis stark abstrakt", "Sie sind immer Punkte", "Sie brauchen keine Legende"], "answer": 1, "explain": "Zeichen können bildhaft oder sehr abstrakt sein; Regeln sind kaum einheitlich." },
+            { "question": "Bei welchem Teil des Dekodierens haben Lernende laut Forschung die größten Schwierigkeiten?", "options": ["Beim symbolischen Dekodieren", "Beim geometrischen Dekodieren (Maßstab, Relief)", "Beim Lesen des Titels", "Bei Ortsnamen"], "answer": 1, "explain": "Vor allem Maßstabsrechnung und Höhenlinien bereiten Probleme." },
+            { "question": "Was bedeutet „doppelte Abflachung“?", "options": ["Die Karte ist zweimal gefaltet", "Projektion verzerrt Flächen und Höhenlinien machen das Relief flach", "Zwei Legenden widersprechen sich", "Der Maßstab ist doppelt angegeben"], "answer": 1, "explain": "Die Kugel wird zur Ebene und das Relief zu Linien." },
+            { "question": "Welche Zeichen sind beim symbolischen Dekodieren besonders schwer?", "options": ["Zeichen für Prozesse oder Zeit, z. B. Wanderungspfeile", "Punkte für Städte", "Blaue Linien für Flüsse", "Der Kartentitel"], "answer": 0, "explain": "Prozess- und zeitbezogene Zeichen sind schwerer zu deuten als Lage und Art." },
+            { "question": "Was ist das Ziel des Beurteilens?", "options": ["Alle Signaturen aufzählen", "Die Perspektive des Kartenautors nachvollziehen und die Angemessenheit der Mittel prüfen", "Den Maßstab umrechnen", "Die Karte nachzeichnen"], "answer": 1, "explain": "Dazu gehören auch Folgen für Mensch und Natur und begründete Prognosen." },
+            { "question": "Welche Strategie hilft, Kartenzeichen dauerhaft zu verstehen?", "options": ["Die Legende ignorieren", "Zeichen in einer Tabelle sammeln und ihnen Bedeutungen und Fotos zuordnen", "Nur die Farben anschauen", "Die Karte drehen"], "answer": 1, "explain": "Das ist die Reorganisations-Strategie." },
+            { "question": "Welche Beschreibungsdimension passt zur Frage „Wo liegt was im Verhältnis zueinander?“", "options": ["Räumliche Beziehung", "Abfolge", "Legende", "Projektion"], "answer": 0, "explain": "Weitere Dimensionen sind Lage, Verteilung, Vergleich, Abfolge und Verlauf." }
+          ],
+          "math": { "formulas": [], "workedExamples": [], "templates": [] }
+        },
+        {
+          "title": "Klimadiagramme lesen und deuten",
+          "emoji": "🌡️",
+          "lernziele": ["geographie-01"],
+          "sources": [ { "source": 2, "location": "Aufbau, Schritt-für-Schritt-Auswertung, Beispiel Nürnberg, Klimazonen" } ],
+          "overview": [
+            "Ein **Klimadiagramm** zeigt den durchschnittlichen Jahresverlauf von Temperatur und Niederschlag an einem Ort.",
+            "Die x-Achse zeigt die zwölf Monate. Links steht die Temperatur in °C, rechts der Niederschlag in mm. Die Achsen sind im Verhältnis **10 °C = 20 mm** skaliert.",
+            "Du wertest in vier Schritten aus: Orientieren, Ablesen, Beschreiben, Begründen und Einordnen."
+          ],
+          "intro": {
+            "hook": "Zwei Kurven auf einem Blatt verraten dir, ob dort Wüste, Regenwald oder Gemüsefelder liegen.",
+            "why": "Klimadiagramme sind ein Standardmaterial in Geographieprüfungen. Mit ihnen vergleichst du Orte und erklärst Vegetation und Landwirtschaft.",
+            "goals": [
+              "Du kannst Werte aus einem Klimadiagramm ablesen und die Temperaturamplitude berechnen.",
+              "Du kannst aride und humide Monate sowie die Vegetationszeit bestimmen.",
+              "Du kannst ein Klima begründen und einer Klimazone zuordnen."
+            ]
+          },
+          "keyPoints": [
+            "Rote Kurve = Temperatur (linke Achse, °C). Blaue Kurve = Niederschlag (rechte Achse, mm). 1 mm entspricht 1 Liter pro m².",
+            "Arid: Temperaturkurve über Niederschlagskurve, Verdunstung größer als Niederschlag.",
+            "Humid: Niederschlagskurve über Temperaturkurve, Niederschlag größer als Verdunstung.",
+            "Jahresamplitude = wärmster minus kältester Monatsmittelwert, angegeben in Kelvin (K).",
+            "Vegetationszeit: Monate mit Mitteltemperatur über 5 °C, die zugleich humid sind.",
+            "Höhe, Meeresnähe, Gebirge und Breitenlage erklären ein Klima; die Zuordnung zur Klimazone erfolgt mit dem Atlas."
+          ],
+          "examples": [
+            { "concept": "Lage", "example": "Nürnberg-Buchenbühl liegt 335 m ü. M. in Mittelfranken (Bayern) auf der Nordhalbkugel." },
+            { "concept": "Ablesen", "example": "Nürnberg: Jahresmittel 8,6 °C, wärmster Monat Juli mit 17,8 °C, kältester Monat Januar mit −0,8 °C, Jahresniederschlag 743 mm." },
+            { "concept": "Amplitude", "example": "17,8 °C − (−0,8 °C) = 18,6 K." },
+            { "concept": "Vegetationszeit", "example": "In Nürnberg sind alle 12 Monate humid; die Vegetationszeit dauert etwa sieben Monate, von April bis Oktober." },
+            { "concept": "Begründen", "example": "Nürnberg liegt leicht in einer Beckenlage. Dadurch kommt weniger feuchte Luft an, und es regnet etwas weniger als für die Breitenlage erwartet." },
+            { "concept": "Halbkugel", "example": "Auf der Nordhalbkugel ist es meist von Juni bis August am wärmsten, auf der Südhalbkugel von November bis Januar." }
+          ],
+          "story": {
+            "title": "Das Rätseldiagramm",
+            "setting": "Deine Lehrerin gibt dir ein Klimadiagramm ohne Ortsnamen. Du sollst herausfinden, wo die Station liegt.",
+            "ending": "Mit Werten, Begründungen und Atlas hast du die Station eingeordnet: gemäßigte Zone, Nürnberg-Buchenbühl.",
+            "scenes": [
+              {
+                "heading": "Achsen verstehen",
+                "narration": [
+                  "Links steht °C, rechts mm. Du siehst, dass 10 °C genau auf der Höhe von 20 mm liegen.",
+                  "Diese 2:1-Skalierung erlaubt den direkten Vergleich der beiden Kurven."
+                ],
+                "challenge": {
+                  "prompt": "Auf welcher Höhe liegt 20 °C auf der Niederschlagsachse?",
+                  "options": ["20 mm", "40 mm", "10 mm"],
+                  "answer": 1,
+                  "explain": "10 °C entsprechen 20 mm, also 20 °C entsprechen 40 mm.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Die Spannweite",
+                "narration": [
+                  "Der wärmste Monat ist der Juli mit 17,8 °C. Der kälteste ist der Januar mit −0,8 °C.",
+                  "Die Jahresamplitude ist die Differenz der beiden Werte. Du rechnest 17,8 − (−0,8)."
+                ],
+                "challenge": {
+                  "prompt": "Wie groß ist die Jahresamplitude in Kelvin?",
+                  "options": [],
+                  "answer": -1,
+                  "explain": "$17{,}8 - (-0{,}8) = 18{,}6$ K.",
+                  "exercise": { "kind": "number", "exprs": ["18.6"], "vars": [] }
+                }
+              },
+              {
+                "heading": "Arid oder humid?",
+                "narration": [
+                  "Die blaue Niederschlagskurve liegt das ganze Jahr über der roten Temperaturkurve.",
+                  "Wo Niederschlag größer ist als Verdunstung, ist ein Monat humid."
+                ],
+                "challenge": {
+                  "prompt": "Wie viele Monate sind an dieser Station humid?",
+                  "options": ["Keiner", "Sechs", "Alle zwölf"],
+                  "answer": 2,
+                  "explain": "Die Niederschlagskurve liegt in jedem Monat über der Temperaturkurve.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Wann wächst etwas?",
+                "narration": [
+                  "Von April bis Oktober liegt die Mitteltemperatur über 5 °C, und alle Monate sind humid.",
+                  "Das ist die Vegetationszeit. Sie erlaubt Landwirtschaft, etwa den Gemüseanbau im Knoblauchsland."
+                ],
+                "challenge": {
+                  "prompt": "Welche zwei Bedingungen gelten für die Vegetationszeit?",
+                  "options": ["Über 5 °C und humid", "Über 10 °C und arid", "Unter 0 °C und humid"],
+                  "answer": 0,
+                  "explain": "Pflanzen brauchen Wärme über 5 °C und genug Wasser.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Begründen und einordnen",
+                "narration": [
+                  "Die Station hat deutliche Jahreszeiten und ein Sommermaximum. Sie ist weder stark maritim noch stark kontinental.",
+                  "Mit dem Atlas ordnest du sie der gemäßigten Zone zu."
+                ],
+                "challenge": {
+                  "prompt": "Welcher Faktor erklärt, dass es hier etwas weniger regnet als erwartet?",
+                  "options": ["Die Nähe zum Äquator", "Eine leichte Beckenlage", "Monsunwinde"],
+                  "answer": 1,
+                  "explain": "Die Beckenlage hält einen Teil der feuchten Luft ab.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Klimadiagramm", "definition": "Grafik mit den mittleren Monatstemperaturen und Monatsniederschlägen eines Ortes." },
+            { "term": "Jahresmitteltemperatur", "definition": "Durchschnitt der zwölf Monatsmitteltemperaturen." },
+            { "term": "Jahresamplitude", "definition": "Differenz zwischen wärmstem und kältestem Monatsmittel, in Kelvin." },
+            { "term": "Arid", "definition": "Trocken: Die Verdunstung ist größer als der Niederschlag; Temperaturkurve über Niederschlagskurve." },
+            { "term": "Humid", "definition": "Feucht: Der Niederschlag ist größer als die Verdunstung; Niederschlagskurve über Temperaturkurve." },
+            { "term": "Vegetationszeit", "definition": "Monate mit Mitteltemperatur über 5 °C und humiden Bedingungen." },
+            { "term": "Maritimes Klima", "definition": "Klima in Meeresnähe: ausgeglichen und feucht." },
+            { "term": "Kontinentales Klima", "definition": "Klima im Landesinneren: größere Temperaturschwankungen und weniger Niederschlag." }
+          ],
+          "facts": [
+            { "statement": "Im Klimadiagramm entsprechen 10 °C auf der Höhe von 20 mm.", "isTrue": true, "explain": "Die Achsen sind im Verhältnis 2:1 skaliert." },
+            { "statement": "Ein Monat ist arid, wenn die Niederschlagskurve über der Temperaturkurve liegt.", "isTrue": false, "explain": "Dann ist er humid; arid ist es umgekehrt." },
+            { "statement": "1 mm Niederschlag entspricht 1 Liter pro Quadratmeter.", "isTrue": true, "explain": "So ist die Einheit definiert." },
+            { "statement": "Die Temperaturamplitude wird in Kelvin angegeben.", "isTrue": true, "explain": "Temperaturdifferenzen gibt man in K an." },
+            { "statement": "Die Temperaturamplitude ist in den Tropen besonders groß.", "isTrue": false, "explain": "Sie nimmt mit der Entfernung vom Äquator zu; in den Tropen ist sie klein." },
+            { "statement": "Höher gelegene Orte sind in der Regel kälter.", "isTrue": true, "explain": "Die Höhe beeinflusst die Temperatur." },
+            { "statement": "Auf der Südhalbkugel ist es meist von Juni bis August am wärmsten.", "isTrue": false, "explain": "Dort liegt das Maximum meist von November bis Januar." },
+            { "statement": "Orte im Landesinneren haben meist größere Temperaturschwankungen als Orte am Meer.", "isTrue": true, "explain": "Meeresnähe gleicht aus." },
+            { "statement": "Die Vegetationszeit umfasst alle Monate über 0 °C.", "isTrue": false, "explain": "Die Grenze liegt bei 5 °C, und die Monate müssen humid sein." },
+            { "statement": "Ein tropischer Regenwald hat mehr als 10 humide Monate.", "isTrue": true, "explain": "So ordnet die Zonentabelle den Regenwald ein." }
+          ],
+          "quiz": [
+            { "question": "Was zeigt die rechte y-Achse eines Klimadiagramms?", "options": ["Die Temperatur in °C", "Den Niederschlag in mm", "Die Höhe über Meer", "Die Monate"], "answer": 1, "explain": "Links Temperatur, rechts Niederschlag." },
+            { "question": "Wie berechnest du die Jahresamplitude?", "options": ["Summe aller Monatswerte", "Wärmster minus kältester Monatsmittelwert", "Jahresniederschlag geteilt durch 12", "Höchster Niederschlag minus tiefster"], "answer": 1, "explain": "Die Differenz der Extremmonate, in Kelvin." },
+            { "question": "Ein Monat hat 25 °C und 30 mm Niederschlag. Ist er arid oder humid?", "options": ["Humid", "Arid", "Keines von beiden", "Kann man nicht sagen"], "answer": 1, "explain": "25 °C liegen auf der Höhe von 50 mm; 30 mm liegen darunter, also arid." },
+            { "question": "Was ist der erste Schritt der Auswertung?", "options": ["Klimazone bestimmen", "Orientieren: Name, Höhe, Lage der Station", "Vegetationszeit bestimmen", "Gründe nennen"], "answer": 1, "explain": "Zuerst klärst du, wo die Station liegt." },
+            { "question": "Womit ordnest du eine Station einer Klimazone zu?", "options": ["Mit dem Atlas", "Mit dem Taschenrechner", "Mit dem Kartentitel", "Mit der Amplitude allein"], "answer": 0, "explain": "Der Atlas liefert Lage und geographische Besonderheiten." },
+            { "question": "Wie hoch ist der Jahresniederschlag in Nürnberg-Buchenbühl?", "options": ["335 mm", "743 mm", "89 mm", "950 mm"], "answer": 1, "explain": "335 m ist die Höhe, 89 mm das Junimaximum." }
+          ],
+          "cloze": [
+            { "sentence": "Liegt die Temperaturkurve über der Niederschlagskurve, ist der Monat ___.", "answer": "arid", "hint": "Trocken." },
+            { "sentence": "Die Temperaturamplitude gibt man in ___ an.", "answer": "Kelvin", "hint": "Einheit für Temperaturdifferenzen." },
+            { "sentence": "Die Vegetationszeit umfasst humide Monate mit über ___ °C.", "answer": "5", "hint": "Eine kleine Zahl." },
+            { "sentence": "Die Jahresmitteltemperatur ist der Durchschnitt der ___ Monatsmittel.", "answer": "zwölf", "hint": "Anzahl Monate." },
+            { "sentence": "Nürnberg-Buchenbühl liegt in der ___ Zone.", "answer": "gemäßigten", "hint": "Weder Tropen noch Polargebiet." },
+            { "sentence": "Im Klimadiagramm liegt 10 °C auf derselben Höhe wie ___ mm.", "answer": "20", "hint": "Skalierung 2:1." }
+          ],
+          "sequences": [
+            { "prompt": "Ordne die Schritte der Klimadiagramm-Auswertung.", "items": ["Orientieren", "Ablesen und Ermitteln", "Beschreiben", "Begründen und Einordnen"] }
+          ],
+          "exam": [
+            { "question": "Ein Klimadiagramm zeigt ein Temperaturmaximum im Januar. Was schließt du?", "options": ["Die Station liegt wahrscheinlich auf der Südhalbkugel", "Die Station liegt am Nordpol", "Die Station liegt im Hochgebirge", "Das Diagramm ist falsch"], "answer": 0, "explain": "Auf der Südhalbkugel liegt das Maximum meist von November bis Januar." },
+            { "question": "Eine Station hat eine Jahresamplitude von nur 2 K. Wo liegt sie am ehesten?", "options": ["In den Tropen", "In Sibirien", "In der Taiga", "In der Tundra"], "answer": 0, "explain": "Die Amplitude wächst mit der Entfernung vom Äquator." },
+            { "question": "Warum ist die Skalierung 10 °C = 20 mm wichtig?", "options": ["Sie spart Platz", "Sie erlaubt es, aride und humide Monate direkt an den Kurven abzulesen", "Sie zeigt die Höhe der Station", "Sie ist nur Gewohnheit"], "answer": 1, "explain": "Durch die Skalierung zeigt der Kurvenvergleich die Wasserbilanz." },
+            { "question": "Eine Station im Landesinneren hat große Temperaturschwankungen und wenig Niederschlag. Wie nennt man diesen Klimacharakter?", "options": ["Maritim", "Kontinental", "Tropisch", "Humid"], "answer": 1, "explain": "Meeresferne führt zu kontinentalem Klima." },
+            { "question": "Eine tropische Station hat 0–2 humide Monate. Welche Vegetationszone passt?", "options": ["Regenwald", "Feuchtsavanne", "Wüste", "Taiga"], "answer": 2, "explain": "So ordnet die Zonentabelle Wüsten ein." },
+            { "question": "Eine Station hat 2–4 Monate über 5 °C. Welche Zone passt laut Tabelle?", "options": ["Polar", "Subpolar (Tundra)", "Gemäßigt", "Subtropen"], "answer": 1, "explain": "Polar: weniger als 2 Monate über 5 °C; subpolar: 2–4 Monate." },
+            { "question": "Warum eignet sich ein Klima mit sieben Monaten Vegetationszeit und ganzjährig humiden Bedingungen gut für Landwirtschaft?", "options": ["Pflanzen haben lange genug Wärme und Wasser", "Es gibt keine Jahreszeiten", "Es regnet nur im Winter", "Die Temperatur liegt immer unter 5 °C"], "answer": 0, "explain": "Wärme über 5 °C plus Feuchtigkeit ermöglichen Wachstum." },
+            { "question": "Ein Monat hat 15 °C und 25 mm Niederschlag. Was gilt?", "options": ["Humid, denn 25 mm > 15", "Arid, denn 15 °C liegen auf 30 mm und 25 mm liegen darunter", "Humid, denn es regnet", "Weder arid noch humid"], "answer": 1, "explain": "Mit der 2:1-Skalierung entspricht 15 °C der Höhe 30 mm." }
+          ],
+          "math": {
+            "formulas": [
+              { "name": "Jahresamplitude", "latex": "A = T_{\\text{wärmster Monat}} - T_{\\text{kältester Monat}}", "explain": "Spannweite der Monatsmittel, angegeben in Kelvin." },
+              { "name": "Achsenskalierung", "latex": "10\\,^{\\circ}\\mathrm{C} \\;\\hat{=}\\; 20\\,\\mathrm{mm}", "explain": "Damit vergleichst du Temperatur- und Niederschlagskurve direkt (arid/humid)." }
+            ],
+            "workedExamples": [
+              {
+                "title": "Amplitude von Nürnberg-Buchenbühl",
+                "problem": "Wärmster Monat Juli $17{,}8\\,^{\\circ}\\mathrm{C}$, kältester Monat Januar $-0{,}8\\,^{\\circ}\\mathrm{C}$. Berechne die Jahresamplitude.",
+                "result": "$18{,}6$ K",
+                "steps": [
+                  { "explain": "Formel aufschreiben: wärmster minus kältester Monat.", "work": "A = 17{,}8 - (-0{,}8)", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+                  { "explain": "Minus mal minus ergibt plus.", "work": "A = 17{,}8 + 0{,}8 = 18{,}6\\,\\mathrm{K}", "check": { "prompt": "Wie groß ist A in K?", "kind": "number", "exprs": ["18.6"], "vars": [] } }
+                ]
+              }
+            ],
+            "templates": [
+              {
+                "id": "t1",
+                "title": "Jahresamplitude berechnen",
+                "skill": "Amplitude aus wärmstem und kältestem Monat",
+                "difficulty": 1,
+                "text": "Wärmster Monat: ${w}$ °C, kältester Monat: ${k}$ °C. Berechne die Jahresamplitude in K.",
+                "params": [
+                  { "name": "w", "min": 12, "max": 28, "step": 1, "exclude": [] },
+                  { "name": "k", "min": -12, "max": 6, "step": 1, "exclude": [0] }
+                ],
+                "derived": [ { "name": "a", "expr": "w-k" } ],
+                "constraints": [],
+                "answers": [ { "label": "A", "kind": "number", "exprs": ["a"], "vars": [], "display": "{a} K" } ],
+                "hint": "Rechne wärmster minus kältester Monat.",
+                "steps": [ "$A = {w} - ({k})$", "$A = {a}\\,\\mathrm{K}$" ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

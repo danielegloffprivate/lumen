@@ -1,0 +1,94 @@
+{"format":"lumen-pack","version":2,
+ "topic":{"title":"Free Writing on the Text's Theme","emoji":"✍️","summary":"How to build a clear, complete argumentative answer of at least 330 words on the theme of the exam text.","sources":[
+  {"kind":"url","name":"Argumentative Essays - Purdue OWL","url":"https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/argumentative_essays.html"},
+  {"kind":"url","name":"How to Structure an Argument - iSchool Writing Resources, University of Illinois","url":"https://publish.illinois.edu/ischoolwritingresources/how-to-structure-an-argument/"}
+ ]},
+ "groups":[{"title":"Writing Your Own Argument","blocks":[{
+  "title":"Building an Argument on the Text's Theme",
+  "emoji":"✍️",
+  "lernziele":["zweitsprache-07"],
+  "sources":[{"source":1,"location":"Argumentative essays: thesis, transitions, body paragraphs, evidence, conclusion"},{"source":2,"location":"Parts of an argument"}],
+  "overview":[
+   "In this exam task you leave the text behind. You write your **own opinion** on its theme. The answer must be at least 330 words. That is enough room for a real argument, not just a few lines.",
+   "A good argument works like a **written debate**. It has a beginning, a middle and an end. The reader should never wonder what you want to say.",
+   "The beginning is your introduction. You give a short overview of the topic. You say why it matters. This is called the **exigence**. Then you state your **thesis**: your clear position.",
+   "The middle is your body paragraphs. Each one covers **one idea**. Each one links back to the thesis. You give evidence and explain **how and why** it supports your point. You also look at the other side and show why it is weaker.",
+   "The end is your conclusion. Do not just copy your thesis again. Look at it again **in light of** your evidence. Sum up the main points. Add **no new information**."
+  ],
+  "intro":{
+   "hook":"Imagine a debate where the speaker never says which side they are on. Confusing, right? A 330-word answer without a clear thesis feels exactly like that.",
+   "why":"In the exam, you must show you can think and argue in English, not just repeat the text. A clear structure makes your ideas easy to follow and easy to mark.",
+   "goals":["You can write an introduction that ends with a clear thesis.","You can build body paragraphs with one idea, evidence and explanation each.","You can handle an opposing view and write a conclusion without new information."]
+  },
+  "keyPoints":[
+   "Your thesis goes in the first paragraph, after a short overview and the reason the topic matters.",
+   "One body paragraph = one general idea that connects to the thesis.",
+   "Evidence is not enough on its own: explain how and why it supports your thesis.",
+   "Evidence can be factual, logical, statistical or anecdotal.",
+   "Address opposing views: show why they are uninformed or outdated instead of simply calling them wrong.",
+   "The conclusion revisits the thesis in light of the evidence and adds nothing new."
+  ],
+  "examples":[
+   {"concept":"Introduction with exigence and thesis","example":"Text theme: social media and teenagers. 'Most teenagers spend hours online every day. This shapes how they make friends. I believe social media helps young people stay connected, but only if they set clear limits.'"},
+   {"concept":"Anecdotal evidence","example":"'When my cousin moved to Canada, video calls kept our friendship alive.' A personal story is a valid type of support."},
+   {"concept":"Dealing with an opposing view","example":"'Some say online friends are not real friends. This view ignores how many friendships today start at school and simply continue online.'"},
+   {"concept":"Transition","example":"'Despite these benefits, social media also has a darker side.' The sentence closes the last idea and opens the next one."}
+  ],
+  "story":{
+   "title":"The 330-Word Challenge",
+   "setting":"You sit in the English Matura exam. You have just read a text about remote work. Now the task says: give your own view on the topic in at least 330 words.",
+   "ending":"You hand in a clear, complete argument. Every paragraph has a job, and the reader always knows where you stand.",
+   "scenes":[
+    {"heading":"The first lines","narration":["You start with: 'Since the pandemic, many people work from home. This changes cities, families and careers.'","Now you need one more sentence to finish the introduction."],"challenge":{"prompt":"What should come next?","options":["A long summary of the text you read","A clear thesis stating your position","A surprising new fact you will not discuss again"],"answer":1,"explain":"The introduction gives an overview, says why the topic matters, and then states the thesis."}},
+    {"heading":"Too many ideas","narration":["Your first body paragraph talks about saving time, lonely workers and office rents all at once.","It feels crowded."],"challenge":{"prompt":"How do you fix it?","options":["Give each idea its own paragraph linked to the thesis","Delete the thesis so the ideas fit better","Put all three ideas into the conclusion"],"answer":0,"explain":"Each body paragraph should focus on one general idea that connects to the thesis."}},
+    {"heading":"The bare fact","narration":["You write: 'Commuting can take over an hour a day.'","Then you jump straight to the next paragraph."],"challenge":{"prompt":"What is missing?","options":["A second, longer fact","A question to the reader","An explanation of how this fact supports your thesis"],"answer":2,"explain":"You must explain how and why the evidence supports your thesis."}},
+    {"heading":"The other side","narration":["You know many people say home office makes workers lonely.","You are tempted to leave this out because it does not fit your view."],"challenge":{"prompt":"What is the best move?","options":["Ignore it so your argument looks stronger","Mention it and explain why it does not outweigh your thesis","Call it simply wrong without reasons"],"answer":1,"explain":"Leaving out evidence against your thesis is considered unethical. Show why the opposing view is weaker instead."}},
+    {"heading":"The last paragraph","narration":["You are at 300 words. You have one paragraph left.","You have a great new argument about traffic you have not mentioned yet."],"challenge":{"prompt":"What do you do in the conclusion?","options":["Add the new traffic argument there","Copy your thesis word for word","Revisit your thesis in light of your evidence and sum up the main points"],"answer":2,"explain":"A conclusion adds no new information and does more than repeat the thesis."}}
+   ]
+  },
+  "terms":[
+   {"term":"Thesis","definition":"Your clear position on the topic, stated in the introduction."},
+   {"term":"Exigence","definition":"The reason why the topic matters and is worth discussing."},
+   {"term":"Body paragraph","definition":"A paragraph that develops one general idea linked to the thesis."},
+   {"term":"Evidence","definition":"Factual, logical, statistical or anecdotal support for your thesis."},
+   {"term":"Warrant","definition":"Your explanation of how and why the evidence supports the thesis."},
+   {"term":"Transition","definition":"A link that closes the previous idea and introduces the next one."},
+   {"term":"Five-paragraph approach","definition":"A common structure: introduction, three body paragraphs, conclusion."}
+  ],
+  "facts":[
+   {"statement":"The thesis belongs in the first paragraph.","isTrue":true,"explain":"The introduction ends with the thesis."},
+   {"statement":"A body paragraph should cover as many ideas as possible.","isTrue":false,"explain":"Each body paragraph should focus on one general idea."},
+   {"statement":"Anecdotal evidence is one accepted type of support.","isTrue":true,"explain":"Evidence can be factual, logical, statistical or anecdotal."},
+   {"statement":"The conclusion is the best place for a new argument.","isTrue":false,"explain":"The conclusion should introduce no new information."},
+   {"statement":"Leaving out evidence that goes against your thesis is considered unethical.","isTrue":true,"explain":"Good arguments do not hide contrary evidence."},
+   {"statement":"The best way to handle an opposing view is to call it wrong.","isTrue":false,"explain":"Show how it may be uninformed or outdated instead."},
+   {"statement":"The five-paragraph approach is the only acceptable structure.","isTrue":false,"explain":"It is a common method, but one among many."},
+   {"statement":"Transitions help the reader follow the logic from one idea to the next.","isTrue":true,"explain":"They close one idea and set up the next."}
+  ],
+  "quiz":[
+   {"question":"What does the introduction end with?","options":["A summary of the conclusion","A question to the reader","The thesis","A list of all evidence"],"answer":2,"explain":"Overview, exigence, then thesis."},
+   {"question":"What is the 'exigence'?","options":["Why the topic matters","The final sentence","A type of evidence","An opposing view"],"answer":0,"explain":"Exigence is the reason the topic is important."},
+   {"question":"What must follow your evidence in a body paragraph?","options":["A new topic","An explanation of how it supports the thesis","The conclusion","A second thesis"],"answer":1,"explain":"You explain how and why the evidence supports your thesis."},
+   {"question":"Which is NOT one of the listed types of evidence?","options":["Statistical","Anecdotal","Logical","Rumoured"],"answer":3,"explain":"The listed types are factual, logical, statistical and anecdotal."},
+   {"question":"What should a conclusion do?","options":["Introduce a new idea","Revisit the thesis in light of the evidence","Repeat the thesis word for word","Start a new debate"],"answer":1,"explain":"It reassesses the thesis and sums up the main points."},
+   {"question":"How many body paragraphs does the five-paragraph approach have?","options":["One","Two","Three","Five"],"answer":2,"explain":"Introduction, three body paragraphs, conclusion."}
+  ],
+  "cloze":[
+   {"sentence":"Your position on the topic is called the ___.","answer":"thesis","hint":"It ends the introduction."},
+   {"sentence":"Each body paragraph should focus on one general ___.","answer":"idea","hint":"Not many, just one."},
+   {"sentence":"A ___ closes one idea and sets up the next.","answer":"transition","hint":"Words like 'however' or 'despite this'."},
+   {"sentence":"The conclusion should introduce no new ___.","answer":"information","hint":"Synthesize, don't add."},
+   {"sentence":"Show that opposing views may be uninformed or ___.","answer":"outdated","hint":"Old, no longer true."}
+  ],
+  "sequences":[
+   {"prompt":"Put the parts of the introduction in order.","items":["General overview of the topic","Why the topic matters","Your thesis","First body paragraph"]}
+  ],
+  "exam":[
+   {"question":"The text is about fast fashion. Which sentence is the strongest thesis?","options":["Fast fashion is a topic many people talk about.","The text was interesting to read.","Fast fashion should be taxed more heavily because it harms the environment.","Clothes are made in many countries."],"answer":2,"explain":"A thesis takes a clear, arguable position."},
+   {"question":"A paragraph says: '70% of students use their phones in class.' It then ends. What is the main weakness?","options":["The statistic is not explained in relation to the thesis","Statistics are not allowed","It should be in the conclusion","It needs an anecdote instead"],"answer":0,"explain":"Evidence needs an explanation of how and why it supports the thesis."},
+   {"question":"You argue for a four-day school week. Which way of handling the opposing view is best?","options":["'People who disagree are simply wrong.'","Leave the opposing view out entirely.","Mention it only in the conclusion as a new point.","'Critics fear lower grades, but this worry rests on old studies of longer school days.'"],"answer":3,"explain":"Show that the opposing view may be uninformed or outdated, with a reason."},
+   {"question":"Which conclusion sentence fits the guidance best?","options":["'Another important point is the cost of housing.'","'Weighing the evidence, a four-day week clearly benefits both pupils and teachers.'","'In this essay I wrote about school.'","'Thesis: a four-day week is good.'"],"answer":1,"explain":"It revisits the thesis in light of the evidence without new information."},
+   {"question":"Your first body paragraph discusses both health and money. What is the best fix?","options":["Merge it with the introduction","Delete the money part and the thesis","Split it into two paragraphs, one per idea","Move both ideas into the conclusion"],"answer":2,"explain":"One body paragraph should cover one general idea."},
+   {"question":"Which sentence works best as a transition between a 'pro' and a 'contra' paragraph?","options":["'Despite these advantages, there are serious drawbacks to consider.'","'The end.'","'Fast fashion is cheap.'","'I like this topic.'"],"answer":0,"explain":"It closes the previous idea and introduces the next one."}
+  ]
+ }]}]}

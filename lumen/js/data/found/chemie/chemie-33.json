@@ -1,0 +1,296 @@
+{
+  "format": "lumen-pack",
+  "version": 2,
+  "topic": {
+    "title": "Konstitutionsisomerie",
+    "emoji": "🧩",
+    "summary": "Gleiche Summenformel, andere Verknüpfung der Atome: was Konstitutionsisomere sind, welche Arten es gibt und wie man sie an Butan, Pentan, Ethanol und Dimethylether erkennt.",
+    "sources": [
+      { "kind": "url", "name": "Isomerie – Wikipedia", "url": "https://de.wikipedia.org/wiki/Isomerie" },
+      { "kind": "url", "name": "Alkane – Wikipedia", "url": "https://de.wikipedia.org/wiki/Alkane" },
+      { "kind": "url", "name": "Isobutan – Wikipedia", "url": "https://de.wikipedia.org/wiki/Isobutan" }
+    ]
+  },
+  "groups": [
+    {
+      "title": "Konstitutionsisomerie",
+      "blocks": [
+        {
+          "title": "Konstitutionsisomere: gleiche Formel, anderer Bauplan",
+          "emoji": "🧩",
+          "lernziele": ["chemie-33"],
+          "sources": [
+            { "source": 1, "location": "Abschnitt «Konstitutionsisomerie oder Strukturisomerie», «Stereoisomerie»" },
+            { "source": 2, "location": "Abschnitt «Vertreter und Isomerie», Tabelle der Isomerenzahlen; «Physikalische Eigenschaften»" },
+            { "source": 3, "location": "Einleitung und «Eigenschaften»" }
+          ],
+          "overview": [
+            "Zwei Moleküle können **dieselbe Summenformel** haben und trotzdem verschiedene Stoffe sein. Solche Moleküle heissen Isomere.",
+            "Bei **Konstitutionsisomeren** sind die Atome in anderer Reihenfolge miteinander verbunden. Die Bindungen sind also anders verteilt.",
+            "Das Standardbeispiel ist $C_4H_{10}$: n-Butan hat eine gerade Kette, Isobutan (2-Methylpropan) ist verzweigt.",
+            "Konstitutionsisomere haben meist **andere Eigenschaften**, zum Beispiel einen anderen Siedepunkt, Schmelzpunkt oder eine andere Löslichkeit.",
+            "Man unterscheidet mehrere Arten: Skelettisomere, Stellungsisomere, Funktionsisomere und Bindungsisomere. Die Tautomerie ist ein Spezialfall der Bindungsisomerie.",
+            "Abgrenzung: Bei **Stereoisomeren** ist die Verknüpfung gleich, nur die räumliche Anordnung ist anders."
+          ],
+          "intro": {
+            "hook": "Stell dir zehn Legosteine vor. Du baust daraus einmal eine lange Schlange und einmal einen kleinen Turm. Gleiche Steine, anderes Bauwerk. Genau so funktionieren Konstitutionsisomere.",
+            "why": "Isomerie erklärt, warum es so viele organische Stoffe gibt. Schon bei Alkanen mit 10 C-Atomen gibt es 75 Konstitutionsisomere.",
+            "goals": [
+              "Du kannst Konstitutionsisomerie in einem Satz definieren.",
+              "Du kannst Butan/Isobutan und die drei Pentane als Beispiele erklären.",
+              "Du kannst Skelett-, Stellungs-, Funktions- und Bindungsisomere unterscheiden.",
+              "Du kannst Konstitutionsisomerie von Stereoisomerie abgrenzen."
+            ]
+          },
+          "keyPoints": [
+            "Konstitutionsisomere: **gleiche Summenformel**, aber andere Reihenfolge der Atome und andere Bindungen.",
+            "$C_4H_{10}$ hat zwei Konstitutionsisomere: n-Butan (unverzweigt) und Isobutan = 2-Methylpropan (verzweigt).",
+            "$C_5H_{12}$ hat drei: n-Pentan, Isopentan (eine Verzweigung an C2) und Neopentan (zwei Verzweigungen an C2).",
+            "Die Zahl der Isomere wächst schnell mit der Zahl der C-Atome: 4 → 2, 5 → 3, 6 → 5, 7 → 9, 8 → 18, 10 → 75.",
+            "Isomere haben meist verschiedene Eigenschaften: n-Butan siedet bei $-0{,}5\\,°C$, Isobutan bei $-11{,}7\\,°C$.",
+            "Verzweigte Alkane sieden tiefer als unverzweigte: kleinere Oberfläche, schwächere Van-der-Waals-Kräfte.",
+            "Arten: Skelettisomere (Verzweigung), Stellungsisomere (Position einer Gruppe), Funktionsisomere (andere funktionelle Gruppe), Bindungsisomere (andere σ/π-Bindungen).",
+            "Stereoisomere haben dieselbe Konstitution; nur die räumliche Anordnung unterscheidet sich."
+          ],
+          "examples": [
+            { "concept": "Skelettisomere (C₄H₁₀)", "example": "n-Butan $CH_3{-}CH_2{-}CH_2{-}CH_3$ ist eine gerade Kette. Isobutan (2-Methylpropan) hat ein zentrales C-Atom mit drei Methylgruppen. Beide: $C_4H_{10}$." },
+            { "concept": "Skelettisomere (C₅H₁₂)", "example": "n-Pentan (unverzweigt), Isopentan (eine Verzweigung an C2), Neopentan (zwei Verzweigungen an C2). Drei Stoffe, eine Summenformel." },
+            { "concept": "Funktionsisomere (C₂H₆O)", "example": "Ethanol $CH_3{-}CH_2{-}OH$ ist ein Alkohol. Dimethylether $CH_3{-}O{-}CH_3$ ist ein Ether. Gleiche Atome, andere funktionelle Gruppe." },
+            { "concept": "Stellungsisomere", "example": "1,2-Propandiol und 1,3-Propandiol: beide haben zwei OH-Gruppen, aber an verschiedenen Positionen der Kette." },
+            { "concept": "Bindungsisomere (C₃H₄)", "example": "Propadien hat zwei Doppelbindungen, Propin eine Dreifachbindung. Die Summenformel ist bei beiden $C_3H_4$." },
+            { "concept": "Andere Eigenschaften", "example": "n-Butan siedet bei $-0{,}5\\,°C$, Isobutan schon bei $-11{,}7\\,°C$. Die Verzweigung senkt den Siedepunkt." }
+          ],
+          "story": {
+            "title": "Das Rätsel der gleichen Formeln",
+            "setting": "Du machst ein Praktikum in einem Chemielabor. Die Laborleiterin gibt dir Fläschchen, auf denen nur eine Summenformel steht.",
+            "ending": "Am Ende des Tages weisst du: Eine Summenformel allein sagt nicht, welcher Stoff im Fläschchen ist. Erst die Konstitution verrät es.",
+            "scenes": [
+              {
+                "heading": "Zwei Gase, eine Formel",
+                "narration": [
+                  "Zwei Gasflaschen tragen beide die Aufschrift $C_4H_{10}$. Trotzdem steht auf der einen «n-Butan» und auf der anderen «Isobutan».",
+                  "Die Laborleiterin zeichnet: n-Butan ist eine gerade Kette aus vier C-Atomen. Bei Isobutan hängen drei Methylgruppen an einem zentralen C-Atom."
+                ],
+                "challenge": {
+                  "prompt": "Wie nennt man zwei Moleküle mit gleicher Summenformel, aber anderer Verknüpfung der Atome?",
+                  "options": ["Stereoisomere", "Konstitutionsisomere", "Konformere"],
+                  "answer": 1,
+                  "explain": "Unterschiedliche Verknüpfung bei gleicher Summenformel = Konstitutionsisomerie.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Der Siedepunkt-Test",
+                "narration": [
+                  "Du misst die Siedepunkte. n-Butan siedet bei $-0{,}5\\,°C$, Isobutan bei $-11{,}7\\,°C$.",
+                  "Die Laborleiterin erklärt: Das verzweigte Molekül hat eine kleinere Oberfläche. Die Van-der-Waals-Kräfte zwischen den Molekülen sind deshalb schwächer."
+                ],
+                "challenge": {
+                  "prompt": "Welches Isomer siedet tiefer?",
+                  "options": ["n-Butan", "Beide gleich, weil die Formel gleich ist", "Isobutan"],
+                  "answer": 2,
+                  "explain": "Isobutan ist verzweigt; verzweigte Alkane sieden tiefer als unverzweigte.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Drei Pentane",
+                "narration": [
+                  "Nächste Kiste: drei Fläschchen mit $C_5H_{12}$. Darin sind n-Pentan, Isopentan und Neopentan.",
+                  "n-Pentan ist unverzweigt. Isopentan hat eine Verzweigung an C2, Neopentan zwei Verzweigungen an C2. Die Isomere unterscheiden sich im Kohlenstoffgerüst."
+                ],
+                "challenge": {
+                  "prompt": "Welche Art Konstitutionsisomerie liegt bei den Pentanen vor?",
+                  "options": ["Skelettisomerie", "Funktionsisomerie", "Tautomerie"],
+                  "answer": 0,
+                  "explain": "Die Pentane unterscheiden sich in der Verzweigung des C-Gerüsts: Skelettisomerie.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Alkohol oder Ether?",
+                "narration": [
+                  "Ein Fläschchen trägt $C_2H_6O$. Es könnte Ethanol $CH_3{-}CH_2{-}OH$ sein oder Dimethylether $CH_3{-}O{-}CH_3$.",
+                  "Ethanol hat eine OH-Gruppe, Dimethylether ein O-Atom zwischen zwei C-Atomen. Die funktionelle Gruppe ist eine andere."
+                ],
+                "challenge": {
+                  "prompt": "Welche Isomerieart zeigen Ethanol und Dimethylether?",
+                  "options": ["Stellungsisomerie", "Bindungsisomerie", "Funktionsisomerie"],
+                  "answer": 2,
+                  "explain": "Verschiedene funktionelle Gruppen (Alkohol vs. Ether) = Funktionsisomerie.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Die OH-Gruppen wandern",
+                "narration": [
+                  "Zwei Diole: 1,2-Propandiol und 1,3-Propandiol. Beide haben dieselbe Kette und zwei OH-Gruppen.",
+                  "Nur die Position der OH-Gruppen ist anders: an C1 und C2 oder an C1 und C3."
+                ],
+                "challenge": {
+                  "prompt": "Wie heisst diese Art der Isomerie?",
+                  "options": ["Stellungsisomerie", "Skelettisomerie", "Stereoisomerie"],
+                  "answer": 0,
+                  "explain": "Gleiche Gruppe an anderer Position = Stellungsisomerie (auch Positionsisomerie).",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Der Fallstrick",
+                "narration": [
+                  "Zum Schluss zeigt dir die Laborleiterin zwei Moleküle. Alle Atome sind gleich verbunden, nur die räumliche Anordnung ist verschieden.",
+                  "«Sind das Konstitutionsisomere?», fragt sie. Du erinnerst dich: Bei gleicher Konstitution spricht man von Stereoisomerie."
+                ],
+                "challenge": {
+                  "prompt": "Was liegt vor?",
+                  "options": ["Konstitutionsisomerie", "Stereoisomerie", "Gar keine Isomerie"],
+                  "answer": 1,
+                  "explain": "Gleiche Verknüpfung, andere räumliche Anordnung = Stereoisomerie, nicht Konstitutionsisomerie.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Isomere", "definition": "Moleküle mit gleicher Summenformel, aber verschiedenem Aufbau." },
+            { "term": "Konstitutionsisomere (Strukturisomere)", "definition": "Isomere, deren Atome in anderer Reihenfolge und mit anderen Bindungen verknüpft sind." },
+            { "term": "Konstitution", "definition": "Die Art, wie die Atome eines Moleküls miteinander verbunden sind." },
+            { "term": "Skelettisomere", "definition": "Konstitutionsisomere mit unterschiedlich verzweigtem Kohlenstoffgerüst, z. B. n-Butan und Isobutan." },
+            { "term": "Stellungsisomere (Positionsisomere)", "definition": "Konstitutionsisomere mit derselben funktionellen Gruppe an verschiedenen Positionen, z. B. 1,2- und 1,3-Propandiol." },
+            { "term": "Funktionsisomere", "definition": "Konstitutionsisomere mit verschiedenen funktionellen Gruppen, z. B. Ethanol und Dimethylether." },
+            { "term": "Bindungsisomere (Valenzisomere)", "definition": "Konstitutionsisomere mit unterschiedlicher Anzahl oder Lage von σ- und π-Bindungen, z. B. Propadien und Propin." },
+            { "term": "Tautomerie", "definition": "Spezialfall der Bindungsisomerie: die Isomere wandeln sich umkehrbar ineinander um, meist durch Wanderung von H-Atomen." },
+            { "term": "Stereoisomere", "definition": "Isomere mit gleicher Konstitution, aber anderer räumlicher Anordnung der Atome." }
+          ],
+          "facts": [
+            { "statement": "Konstitutionsisomere haben dieselbe Summenformel.", "isTrue": true, "explain": "Das ist die Grundbedingung jeder Isomerie." },
+            { "statement": "Konstitutionsisomere haben immer dieselben physikalischen Eigenschaften.", "isTrue": false, "explain": "Sie unterscheiden sich meist, z. B. im Siedepunkt: n-Butan $-0{,}5\\,°C$, Isobutan $-11{,}7\\,°C$." },
+            { "statement": "Isobutan heisst nach IUPAC 2-Methylpropan.", "isTrue": true, "explain": "Die Hauptkette hat drei C-Atome, an C2 hängt eine Methylgruppe." },
+            { "statement": "Von $C_5H_{12}$ gibt es genau zwei Konstitutionsisomere.", "isTrue": false, "explain": "Es sind drei: n-Pentan, Isopentan und Neopentan." },
+            { "statement": "Ethanol und Dimethylether sind Funktionsisomere.", "isTrue": true, "explain": "Beide sind $C_2H_6O$, aber das eine ist ein Alkohol, das andere ein Ether." },
+            { "statement": "Verzweigte Alkane haben höhere Siedepunkte als unverzweigte.", "isTrue": false, "explain": "Umgekehrt: Verzweigung verkleinert die Oberfläche, die Van-der-Waals-Kräfte werden schwächer, der Siedepunkt sinkt." },
+            { "statement": "Bei Stereoisomeren ist die Verknüpfung der Atome gleich.", "isTrue": true, "explain": "Stereoisomere unterscheiden sich nur in der räumlichen Anordnung." },
+            { "statement": "1,2-Propandiol und 1,3-Propandiol sind Funktionsisomere.", "isTrue": false, "explain": "Beide haben OH-Gruppen, nur an anderen Positionen: Stellungsisomere." },
+            { "statement": "Propadien und Propin sind Bindungsisomere mit der Formel $C_3H_4$.", "isTrue": true, "explain": "Sie unterscheiden sich in Zahl und Lage der Mehrfachbindungen." },
+            { "statement": "Die Zahl der Konstitutionsisomere bleibt bei längeren Alkanen etwa gleich.", "isTrue": false, "explain": "Sie steigt stark: bei 6 C-Atomen 5, bei 8 schon 18, bei 10 bereits 75." }
+          ],
+          "quiz": [
+            {
+              "question": "Was unterscheidet Konstitutionsisomere voneinander?",
+              "options": ["Die Summenformel", "Die Reihenfolge der Atomverknüpfung", "Nur die räumliche Lage", "Die Zahl der Elektronen"],
+              "answer": 1,
+              "explain": "Die Summenformel ist gleich; verschieden ist, wie die Atome verbunden sind."
+            },
+            {
+              "question": "Wie viele Konstitutionsisomere hat $C_4H_{10}$?",
+              "options": ["1", "3", "2", "4"],
+              "answer": 2,
+              "explain": "Zwei: n-Butan und Isobutan (2-Methylpropan)."
+            },
+            {
+              "question": "Welches Paar sind Funktionsisomere?",
+              "options": ["n-Butan / Isobutan", "Propadien / Propin", "1,2-Propandiol / 1,3-Propandiol", "Ethanol / Dimethylether"],
+              "answer": 3,
+              "explain": "Ethanol (Alkohol) und Dimethylether (Ether) haben verschiedene funktionelle Gruppen."
+            },
+            {
+              "question": "Welcher Siedepunkt gehört zu Isobutan?",
+              "options": ["$-11{,}7\\,°C$", "$-0{,}5\\,°C$", "$+36\\,°C$", "$-138{,}3\\,°C$"],
+              "answer": 0,
+              "explain": "Isobutan siedet bei $-11{,}7\\,°C$, n-Butan bei $-0{,}5\\,°C$."
+            },
+            {
+              "question": "Wie heisst das unverzweigte Isomer von $C_5H_{12}$?",
+              "options": ["Neopentan", "n-Pentan", "Isopentan", "2-Methylpropan"],
+              "answer": 1,
+              "explain": "n-Pentan ist die gerade Kette; Iso- und Neopentan sind verzweigt."
+            },
+            {
+              "question": "Warum siedet ein verzweigtes Alkan tiefer als sein unverzweigtes Isomer?",
+              "options": ["Es hat mehr Atome", "Es bildet Wasserstoffbrücken", "Kleinere Oberfläche, schwächere Van-der-Waals-Kräfte", "Es hat eine andere Summenformel"],
+              "answer": 2,
+              "explain": "Die kompaktere Form verkleinert die Kontaktfläche zwischen den Molekülen."
+            },
+            {
+              "question": "Welche Isomerieart ist KEINE Form der Konstitutionsisomerie?",
+              "options": ["Skelettisomerie", "Stellungsisomerie", "Bindungsisomerie", "Stereoisomerie"],
+              "answer": 3,
+              "explain": "Stereoisomere haben die gleiche Konstitution; sie unterscheiden sich nur räumlich."
+            }
+          ],
+          "cloze": [
+            { "sentence": "Konstitutionsisomere haben die gleiche ___, aber eine andere Verknüpfung der Atome.", "answer": "Summenformel", "hint": "z. B. $C_4H_{10}$" },
+            { "sentence": "Der IUPAC-Name von Isobutan ist ___.", "answer": "2-Methylpropan", "hint": "Hauptkette mit drei C-Atomen" },
+            { "sentence": "Ethanol und Dimethylether sind ___.", "answer": "Funktionsisomere", "hint": "Alkohol vs. Ether" },
+            { "sentence": "Isomere, die sich in der Verzweigung des Kohlenstoffgerüsts unterscheiden, heissen ___.", "answer": "Skelettisomere", "hint": "Gerüst = Skelett" },
+            { "sentence": "Verzweigte Alkane haben ___ Siedepunkte als unverzweigte.", "answer": "tiefere", "hint": "Isobutan $-11{,}7\\,°C$ vs. n-Butan $-0{,}5\\,°C$" },
+            { "sentence": "Von $C_5H_{12}$ gibt es ___ Konstitutionsisomere.", "answer": "drei", "hint": "n-, Iso-, Neopentan" }
+          ],
+          "sequences": [
+            {
+              "prompt": "Ordne die Alkane nach steigender Zahl an Konstitutionsisomeren.",
+              "items": ["Butan $C_4H_{10}$ (2)", "Pentan $C_5H_{12}$ (3)", "Hexan $C_6H_{14}$ (5)", "Heptan $C_7H_{16}$ (9)"]
+            }
+          ],
+          "exam": [
+            {
+              "question": "Definiere Konstitutionsisomerie am präzisesten.",
+              "options": ["Gleiche Summenformel, andere Reihenfolge der Atome und andere Bindungen", "Gleiche Konstitution, andere räumliche Anordnung", "Verschiedene Summenformel, gleiche funktionelle Gruppe", "Gleiche Molekülmasse, verschiedene Elemente"],
+              "answer": 0,
+              "explain": "Option 2 beschreibt Stereoisomerie; die anderen erfüllen nicht die Bedingung gleiche Summenformel."
+            },
+            {
+              "question": "Propadien und Propin ($C_3H_4$) sind …",
+              "options": ["Stellungsisomere", "Skelettisomere", "Bindungsisomere", "keine Isomere"],
+              "answer": 2,
+              "explain": "Sie unterscheiden sich in Zahl und Lage der σ- und π-Bindungen."
+            },
+            {
+              "question": "Neopentan hat …",
+              "options": ["eine unverzweigte Kette", "eine Verzweigung an C2", "eine OH-Gruppe", "zwei Verzweigungen an C2"],
+              "answer": 3,
+              "explain": "Neopentan trägt zwei Verzweigungen am zweiten C-Atom."
+            },
+            {
+              "question": "Ein Molekül A und ein Molekül B haben dieselbe Summenformel und dieselbe Verknüpfung, aber eine andere räumliche Anordnung. Was gilt?",
+              "options": ["Sie sind Konstitutionsisomere", "Sie sind Stereoisomere", "Sie sind Funktionsisomere", "Sie sind identisch"],
+              "answer": 1,
+              "explain": "Gleiche Konstitution + andere räumliche Anordnung = Stereoisomerie."
+            },
+            {
+              "question": "Wie viele Konstitutionsisomere gibt es für ein Alkan mit 8 C-Atomen?",
+              "options": ["9", "18", "35", "75"],
+              "answer": 1,
+              "explain": "Laut Isomerentabelle: 8 C-Atome → 18 Konstitutionsisomere."
+            },
+            {
+              "question": "Welche Aussage über n-Butan und Isobutan stimmt?",
+              "options": ["Sie haben verschiedene Summenformeln", "Sie haben den gleichen Siedepunkt", "Isobutan ist verzweigt und siedet tiefer", "n-Butan ist verzweigt"],
+              "answer": 2,
+              "explain": "Isobutan ($-11{,}7\\,°C$) siedet tiefer als n-Butan ($-0{,}5\\,°C$)."
+            },
+            {
+              "question": "Was ist Tautomerie?",
+              "options": ["Ein Spezialfall der Bindungsisomerie mit umkehrbarer Umwandlung, meist durch H-Wanderung", "Eine Form der Stereoisomerie", "Isomerie mit verschiedenen Summenformeln", "Drehung um eine Einfachbindung"],
+              "answer": 0,
+              "explain": "Tautomere wandeln sich reversibel ineinander um, meist durch Verschiebung von H-Atomen."
+            },
+            {
+              "question": "1,2-Propandiol und 1,3-Propandiol unterscheiden sich in …",
+              "options": ["der funktionellen Gruppe", "der Summenformel", "der räumlichen Anordnung allein", "der Position der OH-Gruppen"],
+              "answer": 3,
+              "explain": "Gleiche Gruppen an anderen Positionen: Stellungsisomerie."
+            },
+            {
+              "question": "Warum gibt es so viele organische Verbindungen?",
+              "options": ["Weil jede Summenformel nur einen Stoff ergibt", "Weil die Zahl möglicher Isomere mit der Zahl der C-Atome stark steigt", "Weil Isomere immer gleich reagieren", "Weil Alkane keine Isomere bilden"],
+              "answer": 1,
+              "explain": "Schon bei 10 C-Atomen gibt es 75 Konstitutionsisomere eines Alkans."
+            }
+          ],
+          "math": { "formulas": [], "workedExamples": [], "templates": [] }
+        }
+      ]
+    }
+  ]
+}

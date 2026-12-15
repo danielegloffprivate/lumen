@@ -1,0 +1,1072 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Anthropogener Einfluss: Treibhauseffekt und Ozonproblem",
+  "emoji": "🌍",
+  "summary": "Wie der Mensch die Atmosphäre verändert: Er verstärkt den Treibhauseffekt und hat die Ozonschicht geschädigt.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Treibhauseffekt – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Treibhauseffekt"
+   },
+   {
+    "kind": "url",
+    "name": "Ozonloch – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Ozonloch"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Anthropogener Einfluss auf das Klima",
+   "blocks": [
+    {
+     "title": "Der Treibhauseffekt – natürlich und menschgemacht",
+     "emoji": "🌡️",
+     "lernziele": [
+      "geographie-15"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Grundprinzip; natürlicher Treibhauseffekt; Treibhausgase; anthropogener Treibhauseffekt; Geschichte"
+      }
+     ],
+     "overview": [
+      "Die Atmosphäre lässt **kurzwelliges Sonnenlicht** grösstenteils durch. Die erwärmte Erdoberfläche strahlt dann **langwellige Infrarotstrahlung** ab. Treibhausgase schlucken einen grossen Teil davon und strahlen ihn in alle Richtungen wieder ab, auch zurück zum Boden.",
+      "Dieser **natürliche Treibhauseffekt** macht die Erde bewohnbar: Ohne ihn läge die Mitteltemperatur bei etwa −18 °C statt bei etwa +15 °C. Der Mensch verstärkt den Effekt, vor allem durch das Verbrennen **fossiler Brennstoffe**, Industrie und Landwirtschaft. Das ist der **anthropogene Treibhauseffekt**."
+     ],
+     "intro": {
+      "hook": "Ohne Treibhauseffekt wäre die Erde ein Eisball mit rund −18 °C. Mit zu viel davon wird sie zu warm.",
+      "why": "Der anthropogene Treibhauseffekt ist die Ursache der heutigen Erwärmung. Wer ihn erklären kann, versteht die Klimadebatte.",
+      "goals": [
+       "Du kannst den Strahlungsmechanismus des Treibhauseffekts erklären.",
+       "Du kannst natürlichen und anthropogenen Treibhauseffekt unterscheiden.",
+       "Du kannst die wichtigsten Treibhausgase und menschlichen Quellen nennen.",
+       "Du kannst Folgen der Verstärkung beschreiben."
+      ]
+     },
+     "keyPoints": [
+      "Sonnenlicht kommt **kurzwellig** an, die Erde strahlt **langwellig** (Infrarot) ab.",
+      "Treibhausgase absorbieren Infrarot und strahlen es in **zufällige Richtungen** wieder ab, teils zurück zum Boden.",
+      "Natürlicher Effekt: etwa **−18 °C** ohne, etwa **+15 °C** mit Atmosphäre – rund 33 K Unterschied.",
+      "Wichtigstes natürliches Treibhausgas ist **Wasserdampf**, danach CO₂.",
+      "Menschliche Quellen: **fossile Brennstoffe**, Industrie, Landwirtschaft. Gase: CO₂, Methan, Lachgas, bodennahes Ozon.",
+      "Vorindustriell lag CO₂ bei etwa **280 ppm**; heute ist der Wert so hoch wie seit mindestens 800 000 Jahren nicht.",
+      "Die Erwärmung beträgt etwa **1,1 °C** (2011–2020 gegenüber 1850–1900)."
+     ],
+     "examples": [
+      {
+       "concept": "Name 'Treibhaus'",
+       "example": "Ein Glasgewächshaus bleibt warm, weil es vor allem die Konvektion (aufsteigende warme Luft) stoppt. Die Atmosphäre wirkt dagegen über Strahlung. Der Name ist also nur ein Vergleich."
+      },
+      {
+       "concept": "Mond als Vergleich",
+       "example": "Der Mond hat keine Atmosphäre und ist im Mittel etwa −20 °C kalt – ähnlich den −18 °C, die die Erde ohne Treibhauseffekt hätte."
+      },
+      {
+       "concept": "Venus als Extrem",
+       "example": "Die Venus hat eine sehr dichte CO₂-Atmosphäre. Ihre Mitteltemperatur liegt bei etwa 464 °C."
+      },
+      {
+       "concept": "Wenig Gas, grosse Wirkung",
+       "example": "CO₂ macht nur etwa 0,04 % der Luft aus. Entscheidend ist aber die absolute Zahl der Moleküle, nicht ihr Anteil."
+      },
+      {
+       "concept": "Mauna Loa",
+       "example": "Charles D. Keeling dokumentierte ab 1958 auf Hawaii erstmals den steigenden CO₂-Gehalt der Luft."
+      }
+     ],
+     "story": {
+      "title": "Mission Energiebilanz",
+      "setting": "Du bist Klimaforscherin auf einer Station und sollst einer Schulklasse den Treibhauseffekt erklären.",
+      "ending": "Die Klasse versteht: Der Treibhauseffekt ist lebenswichtig – aber der Mensch dreht ihn gerade hoch.",
+      "scenes": [
+       {
+        "heading": "Das Sonnenlicht kommt",
+        "narration": [
+         "Du zeigst auf die Sonne. Ihr Licht ist kurzwellig.",
+         "Die Atmosphäre lässt es grösstenteils durch. Etwa 30 % werden reflektiert, den Rest nimmt vor allem der Boden auf."
+        ],
+        "challenge": {
+         "prompt": "Was passiert mit dem meisten kurzwelligen Sonnenlicht?",
+         "options": [
+          "Es wird von CO₂ vollständig verschluckt",
+          "Es gelangt durch die Atmosphäre und erwärmt den Boden",
+          "Es wird komplett ins All zurückgespiegelt"
+         ],
+         "answer": 1,
+         "explain": "Die Atmosphäre ist für kurzwelliges Licht weitgehend durchlässig.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Erde strahlt zurück",
+        "narration": [
+         "Der warme Boden gibt Energie als Infrarot ab – langwellig.",
+         "Treibhausgas-Moleküle wie CO₂ geraten dadurch in Schwingung oder Rotation. Dann strahlen sie die Energie in zufällige Richtungen ab."
+        ],
+        "challenge": {
+         "prompt": "Warum wird es am Boden wärmer?",
+         "options": [
+          "Ein Teil der Infrarotstrahlung wird zum Boden zurückgestrahlt",
+          "Die Gase erzeugen selbst Energie",
+          "Die Atmosphäre blockiert aufsteigende Luft wie ein Glasdach"
+         ],
+         "answer": 0,
+         "explain": "Die Gegenstrahlung der Atmosphäre liefert dem Boden zusätzlich Energie.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "−18 oder +15?",
+        "narration": [
+         "Ein Schüler fragt: 'Ist der Treibhauseffekt schlecht?'",
+         "Du rechnest vor: Ohne ihn wären es etwa −18 °C, tatsächlich sind es etwa +15 °C."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist der natürliche Treibhauseffekt ungefähr?",
+         "options": [
+          "Etwa 3 K",
+          "Etwa 100 K",
+          "Etwa 33 K"
+         ],
+         "answer": 2,
+         "explain": "−18 °C bis +15 °C ergibt rund 33 K.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wer wärmt am meisten?",
+        "narration": [
+         "Du zeigst eine Grafik der Treibhausgase.",
+         "Wasserdampf trägt am meisten bei, CO₂ folgt. Methan, Lachgas und Ozon kommen dazu."
+        ],
+        "challenge": {
+         "prompt": "Welches Gas trägt am meisten zum natürlichen Treibhauseffekt bei?",
+         "options": [
+          "Stickstoff",
+          "Wasserdampf",
+          "Methan"
+         ],
+         "answer": 1,
+         "explain": "Wasserdampf ist das wichtigste natürliche Treibhausgas; Stickstoff ist normalerweise nicht infrarotaktiv.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Mensch dreht auf",
+        "narration": [
+         "Seit der Industrialisierung verbrennen wir Kohle, Öl und Gas. Dazu kommen Industrie und Landwirtschaft.",
+         "Der CO₂-Gehalt ist von etwa 280 ppm auf den höchsten Wert seit mindestens 800 000 Jahren gestiegen."
+        ],
+        "challenge": {
+         "prompt": "Was ist die Hauptquelle des zusätzlichen CO₂?",
+         "options": [
+          "Vulkanausbrüche",
+          "Verbrennung fossiler Brennstoffe",
+          "Das Ozonloch"
+         ],
+         "answer": 1,
+         "explain": "Fossile Brennstoffe sind die wichtigste menschliche Quelle.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Was folgt daraus?",
+        "narration": [
+         "Die Welt ist schon etwa 1,1 °C wärmer als 1850–1900.",
+         "Mögliche Folgen: steigender Meeresspiegel, schmelzende Eisschilde, mehr Extremwetter, verschobene Klimazonen."
+        ],
+        "challenge": {
+         "prompt": "Welche Folge passt NICHT zum verstärkten Treibhauseffekt?",
+         "options": [
+          "Höherer Meeresspiegel",
+          "Mehr Extremwetter",
+          "Wachsende Eisschilde auf Grönland"
+         ],
+         "answer": 2,
+         "explain": "Die Eisschilde Grönlands und der Westantarktis schmelzen teilweise ab.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Treibhauseffekt",
+       "definition": "Erwärmung der Erdoberfläche, weil Gase in der Atmosphäre die abgehende Wärmestrahlung behindern."
+      },
+      {
+       "term": "Natürlicher Treibhauseffekt",
+       "definition": "Der Effekt ohne menschliches Zutun; er hebt die Mitteltemperatur von etwa −18 °C auf etwa +15 °C."
+      },
+      {
+       "term": "Anthropogener Treibhauseffekt",
+       "definition": "Die Verstärkung des Treibhauseffekts durch vom Menschen freigesetzte Treibhausgase."
+      },
+      {
+       "term": "Treibhausgase",
+       "definition": "Gase, die Infrarotstrahlung absorbieren und wieder abgeben, z. B. Wasserdampf, CO₂, Methan, Lachgas, Ozon."
+      },
+      {
+       "term": "Gegenstrahlung",
+       "definition": "Infrarotstrahlung, die die Atmosphäre zurück zum Erdboden sendet."
+      },
+      {
+       "term": "Albedo",
+       "definition": "Anteil des reflektierten Sonnenlichts; bei der Erde etwa 0,3."
+      },
+      {
+       "term": "ppm",
+       "definition": "Parts per million, Teile pro Million; Masseinheit für Gaskonzentrationen wie CO₂."
+      },
+      {
+       "term": "Klimasensitivität",
+       "definition": "Erwärmung bei einer Verdopplung des CO₂-Gehalts; laut IPCC etwa 3 °C."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ohne Treibhauseffekt läge die mittlere Temperatur der Erde bei etwa −18 °C.",
+       "isTrue": true,
+       "explain": "Das ist die Strahlungsgleichgewichtstemperatur ohne Atmosphäre."
+      },
+      {
+       "statement": "Treibhausgase blockieren vor allem das einfallende Sonnenlicht.",
+       "isTrue": false,
+       "explain": "Sie lassen kurzwelliges Licht weitgehend durch und absorbieren die langwellige Abstrahlung."
+      },
+      {
+       "statement": "Wasserdampf ist das wichtigste natürliche Treibhausgas.",
+       "isTrue": true,
+       "explain": "Er trägt je nach Bewölkung den grössten Anteil bei."
+      },
+      {
+       "statement": "Ein Glasgewächshaus und die Atmosphäre wärmen nach genau demselben Prinzip.",
+       "isTrue": false,
+       "explain": "Das Gewächshaus stoppt vor allem Konvektion; die Atmosphäre wirkt über Strahlung."
+      },
+      {
+       "statement": "Stickstoff und Sauerstoff sind normalerweise nicht infrarotaktiv.",
+       "isTrue": true,
+       "explain": "Nur bei Zusammenstössen werden sie kurzzeitig aktiv, mit sehr kleiner Wirkung."
+      },
+      {
+       "statement": "Weil CO₂ nur 0,04 % der Luft ausmacht, ist seine Wirkung vernachlässigbar.",
+       "isTrue": false,
+       "explain": "Entscheidend ist die absolute Zahl der Moleküle, nicht der Anteil."
+      },
+      {
+       "statement": "Der vorindustrielle CO₂-Gehalt lag bei etwa 280 ppm.",
+       "isTrue": true,
+       "explain": "Seine Verdopplung auf etwa 560 ppm ist die Referenz für die Klimasensitivität."
+      },
+      {
+       "statement": "Der Treibhauseffekt wurde erst nach 1950 entdeckt.",
+       "isTrue": false,
+       "explain": "Fourier beschrieb die Idee schon 1824, Arrhenius rechnete 1896."
+      },
+      {
+       "statement": "Der Effekt ist gesättigt: zusätzliches CO₂ wirkt nicht mehr.",
+       "isTrue": false,
+       "explain": "Die Wirkung steigt logarithmisch weiter, eine Sättigung gibt es nicht."
+      },
+      {
+       "statement": "Zwischen 1850–1900 und 2011–2020 erwärmte sich die Erde um etwa 1,1 °C.",
+       "isTrue": true,
+       "explain": "So gibt es die Quelle an."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Strahlung absorbieren Treibhausgase hauptsächlich?",
+       "options": [
+        "Kurzwelliges Sonnenlicht",
+        "Langwellige Infrarotstrahlung",
+        "Radiowellen",
+        "Röntgenstrahlung"
+       ],
+       "answer": 1,
+       "explain": "Die Erde strahlt Wärme als Infrarot ab; diese wird absorbiert."
+      },
+      {
+       "question": "Wie hoch ist die mittlere Temperatur der Erde heute etwa?",
+       "options": [
+        "−18 °C",
+        "0 °C",
+        "+15 °C",
+        "+33 °C"
+       ],
+       "answer": 2,
+       "explain": "Rund +15 °C, gegenüber −18 °C ohne Treibhauseffekt."
+      },
+      {
+       "question": "Welches ist KEIN wichtiges anthropogenes Treibhausgas?",
+       "options": [
+        "Methan",
+        "Lachgas",
+        "CO₂",
+        "Stickstoff"
+       ],
+       "answer": 3,
+       "explain": "Stickstoff ist normalerweise nicht infrarotaktiv."
+      },
+      {
+       "question": "Welche menschliche Tätigkeit verstärkt den Treibhauseffekt?",
+       "options": [
+        "Landwirtschaft",
+        "Lesen",
+        "Wandern",
+        "Mondbeobachtung"
+       ],
+       "answer": 0,
+       "explain": "Neben fossilen Brennstoffen und Industrie ist die Landwirtschaft eine Quelle."
+      },
+      {
+       "question": "Wer dokumentierte ab 1958 den steigenden CO₂-Gehalt auf Mauna Loa?",
+       "options": [
+        "Svante Arrhenius",
+        "Joseph Fourier",
+        "Charles D. Keeling",
+        "John Tyndall"
+       ],
+       "answer": 2,
+       "explain": "Keeling – daher die 'Keeling-Kurve'."
+      },
+      {
+       "question": "Wie viel Sonnenlicht reflektiert die Erde etwa?",
+       "options": [
+        "30 %",
+        "3 %",
+        "70 %",
+        "100 %"
+       ],
+       "answer": 0,
+       "explain": "Die Albedo beträgt etwa 0,3."
+      },
+      {
+       "question": "Warum ist die Venus so heiss?",
+       "options": [
+        "Sie hat keine Atmosphäre",
+        "Sie hat eine sehr dichte CO₂-Atmosphäre",
+        "Sie hat viel Ozon",
+        "Sie dreht sich schnell"
+       ],
+       "answer": 1,
+       "explain": "Der extreme Treibhauseffekt der dichten CO₂-Hülle heizt sie auf etwa 464 °C."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Atmosphäre lässt kurzwelliges Sonnenlicht durch, absorbiert aber langwellige ___.",
+       "answer": "Infrarotstrahlung",
+       "hint": "Wärmestrahlung"
+      },
+      {
+       "sentence": "Ohne natürlichen Treibhauseffekt läge die Mitteltemperatur bei etwa ___ °C.",
+       "answer": "−18",
+       "hint": "Minus"
+      },
+      {
+       "sentence": "Das wichtigste natürliche Treibhausgas ist ___.",
+       "answer": "Wasserdampf",
+       "hint": "H₂O"
+      },
+      {
+       "sentence": "Die Hauptquelle des zusätzlichen CO₂ ist die Verbrennung ___ Brennstoffe.",
+       "answer": "fossiler",
+       "hint": "Kohle, Öl, Gas"
+      },
+      {
+       "sentence": "Der vorindustrielle CO₂-Gehalt lag bei etwa ___ ppm.",
+       "answer": "280",
+       "hint": "Halb von 560"
+      },
+      {
+       "sentence": "Die Strahlung, die die Atmosphäre zum Boden zurückschickt, heisst ___.",
+       "answer": "Gegenstrahlung",
+       "hint": "Gegen..."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne den Ablauf des Treibhauseffekts.",
+       "items": [
+        "Kurzwelliges Sonnenlicht durchdringt die Atmosphäre",
+        "Der Boden erwärmt sich und strahlt Infrarot ab",
+        "Treibhausgase absorbieren das Infrarot",
+        "Die Gase strahlen einen Teil zurück zum Boden"
+       ]
+      },
+      {
+       "prompt": "Ordne die Forschungsgeschichte chronologisch.",
+       "items": [
+        "Fourier: Atmosphäre hält Wärme (1824)",
+        "Tyndall misst Absorption von Wasserdampf und CO₂ (1862)",
+        "Arrhenius: erste quantitative Abschätzung (1896)",
+        "Keeling misst steigendes CO₂ auf Mauna Loa (1958)"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welche Aussage beschreibt den Unterschied zwischen natürlichem und anthropogenem Treibhauseffekt richtig?",
+       "options": [
+        "Der natürliche Effekt ist schädlich, der anthropogene nützlich",
+        "Der natürliche Effekt macht die Erde bewohnbar; der anthropogene verstärkt ihn durch menschliche Emissionen",
+        "Beide sind identisch, nur anders benannt",
+        "Der anthropogene Effekt beruht auf dem Ozonloch"
+       ],
+       "answer": 1,
+       "explain": "Der Mensch verstärkt einen an sich lebenswichtigen Effekt."
+      },
+      {
+       "question": "Warum erwärmt ein Anheben der Abstrahlungsschicht die Oberfläche?",
+       "options": [
+        "Weil es in der Höhe wärmer ist",
+        "Weil dort mehr Sonnenlicht ankommt",
+        "Weil die Temperatur pro km um etwa 6,5 K sinkt und die kältere Schicht weniger abstrahlt",
+        "Weil dort Ozon entsteht"
+       ],
+       "answer": 2,
+       "explain": "Eine höhere, kältere Abstrahlungsschicht gibt weniger ab; der Boden muss wärmer werden."
+      },
+      {
+       "question": "Welche Eigenschaft macht ein Molekül zum Treibhausgas?",
+       "options": [
+        "Es ist schwerer als Luft",
+        "Es ist giftig",
+        "Es enthält Chlor",
+        "Es kann Infrarot absorbieren, z. B. über ein Dipolmoment"
+       ],
+       "answer": 3,
+       "explain": "Infrarotaktive Moleküle schwingen oder rotieren bei Absorption."
+      },
+      {
+       "question": "Welche Rolle hat Ozon in der Stratosphäre für die Oberflächentemperatur?",
+       "options": [
+        "Es kühlt die Oberfläche, weil es UV absorbiert",
+        "Es ist das wichtigste Treibhausgas",
+        "Es hat keinerlei Wirkung",
+        "Es erhöht die Albedo"
+       ],
+       "answer": 0,
+       "explain": "Stratosphärisches Ozon kühlt die Oberfläche, bodennahes Ozon wärmt."
+      },
+      {
+       "question": "Was beschreibt die Klimasensitivität laut IPCC?",
+       "options": [
+        "Etwa 33 °C Erwärmung insgesamt",
+        "Etwa 3 °C Erwärmung pro CO₂-Verdopplung",
+        "Den Anteil des reflektierten Lichts",
+        "Die CO₂-Konzentration von 1850"
+       ],
+       "answer": 1,
+       "explain": "Bandbreite 2,5–4 °C, bester Schätzwert etwa 3 °C."
+      },
+      {
+       "question": "Was ist besonders an der heutigen Erwärmung im Vergleich zur Erdgeschichte?",
+       "options": [
+        "Sie ist langsamer als nach der letzten Eiszeit",
+        "Sie ist die erste Erwärmung überhaupt",
+        "Sie verläuft schneller als jede bekannte Erwärmung der letzten 66 Mio. Jahre",
+        "Sie betrifft nur die Ozeane"
+       ],
+       "answer": 2,
+       "explain": "Nach der Eiszeit waren es etwa 1 °C pro 1000 Jahre, heute etwa 0,2 °C pro Jahrzehnt."
+      },
+      {
+       "question": "Wie ändert sich die Wirkung von CO₂ mit steigender Konzentration?",
+       "options": [
+        "Gar nicht, der Effekt ist gesättigt",
+        "Logarithmisch: jede weitere Menge wirkt, aber etwas schwächer",
+        "Exponentiell zunehmend",
+        "Sie wird negativ"
+       ],
+       "answer": 1,
+       "explain": "Die Abhängigkeit ist logarithmisch; Sättigungsargumente sind widerlegt."
+      },
+      {
+       "question": "Welche Folge des anthropogenen Treibhauseffekts nennt die Quelle?",
+       "options": [
+        "Land erwärmt sich langsamer als Meer",
+        "Klimazonen bleiben stabil",
+        "Wüsten schrumpfen weltweit",
+        "Kalte Nächte erwärmen sich schneller als Tage"
+       ],
+       "answer": 3,
+       "explain": "Zudem erwärmt sich Land schneller als Ozeane, und Klimazonen verschieben sich."
+      },
+      {
+       "question": "Welche Gase gelten als wichtigste anthropogene Treibhausgase?",
+       "options": [
+        "CO₂, Methan, Lachgas, bodennahes Ozon",
+        "Stickstoff, Sauerstoff, Argon",
+        "Helium, Neon, Wasserstoff",
+        "Nur Wasserdampf"
+       ],
+       "answer": 0,
+       "explain": "Diese vier nennt die Quelle."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    },
+    {
+     "title": "Das Ozonproblem – Loch in der Schutzschicht",
+     "emoji": "🛡️",
+     "lernziele": [
+      "geographie-15"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Ozonschicht; Chapman-Zyklus; Ursachen; Antarktis; Entdeckung; Montreal-Protokoll; Erholung"
+      }
+     ],
+     "overview": [
+      "Die **Ozonschicht** liegt in der Stratosphäre, über der Troposphäre. Sie schluckt **UV-B-Strahlung** der Sonne. Wird sie dünner, kommt mehr UV-B an den Boden – das kann Krebs auslösen.",
+      "Der Mensch hat sie geschädigt: **FCKW** und Halone setzen in der Stratosphäre Chlor und Brom frei. Ein einziges Chloratom zerstört als **Katalysator** immer wieder Ozon. Über der Antarktis entsteht so jedes Frühjahr das **Ozonloch**. Das **Montreal-Protokoll** von 1987 regelte den Ausstieg; die Schicht erholt sich langsam."
+     ],
+     "intro": {
+      "hook": "Ein Spray aus den 1970ern und ein Loch über dem Südpol – wie hängt das zusammen?",
+      "why": "Das Ozonloch ist das Paradebeispiel, wie der Mensch die Atmosphäre verändert – und wie weltweite Politik das stoppen kann.",
+      "goals": [
+       "Du kannst die Schutzfunktion der Ozonschicht erklären.",
+       "Du kannst den Ozonabbau durch FCKW als katalytischen Zyklus beschreiben.",
+       "Du kannst begründen, warum das Ozonloch über der Antarktis im Frühling entsteht.",
+       "Du kannst die Bedeutung des Montreal-Protokolls einordnen."
+      ]
+     },
+     "keyPoints": [
+      "Die Ozonschicht liegt in der **Stratosphäre** und absorbiert **UV-B**.",
+      "Im **Chapman-Zyklus** wird Ozon durch UV gespalten und wieder neu gebildet – ein Gleichgewicht.",
+      "**FCKW** liefern Chloratome; Cl zerstört Ozon katalytisch: Cl + O₃ → ClO + O₂, ClO + O → Cl + O₂.",
+      "In der Antarktis isoliert ein **Polarwirbel** sehr kalte Luft (unter 190 K); es bilden sich **polare Stratosphärenwolken**.",
+      "Wenn im **Frühling** die Sonne zurückkehrt, wird reaktives Chlor frei und Ozon in wenigen Wochen abgebaut.",
+      "Das **Montreal-Protokoll** (1987) beschloss den schrittweisen Ausstieg aus ozonschädigenden Stoffen.",
+      "Wegen der langen Lebensdauer der FCKW schliesst sich das Loch kaum vor der **zweiten Hälfte des 21. Jahrhunderts**."
+     ],
+     "examples": [
+      {
+       "concept": "Katalysator Chlor",
+       "example": "Wie ein Werkzeug, das nach jedem Einsatz wieder frei ist: Das Chloratom kommt am Ende des Zyklus unverändert heraus und zerstört das nächste Ozonmolekül."
+      },
+      {
+       "concept": "Grösstes Ozonloch",
+       "example": "2006 erreichte das antarktische Ozonloch etwa 27 Millionen km² – der Rekord."
+      },
+      {
+       "concept": "Arktis 2020",
+       "example": "Im März 2020 meldete das Alfred-Wegener-Institut ein vorübergehendes Ozonloch über der Arktis von etwa 20 Millionen km², wegen eines ungewöhnlich starken, kalten Polarwirbels."
+      },
+      {
+       "concept": "Warnung vor der Entdeckung",
+       "example": "Molina und Rowland warnten schon 1974 vor FCKW. Das Loch selbst machten Joe Farman und Kollegen erst 1985 in 'Nature' bekannt."
+      },
+      {
+       "concept": "Erholung",
+       "example": "Über der Antarktis wird etwa für 2066 eine Rückkehr zum Stand der 1980er erwartet, über der Arktis etwa für 2045."
+      }
+     ],
+     "story": {
+      "title": "Expedition Halley Bay",
+      "setting": "Du bist Atmosphärenforscher auf einer britischen Station in der Antarktis.",
+      "ending": "Du verstehst, warum die Welt FCKW verboten hat – und warum die Heilung Jahrzehnte dauert.",
+      "scenes": [
+       {
+        "heading": "Der Schutzschild",
+        "narration": [
+         "Du misst Ozon hoch über dir, in der Stratosphäre.",
+         "Diese Schicht schluckt UV-B. Ohne sie träfe mehr krebserregende Strahlung den Boden."
+        ],
+        "challenge": {
+         "prompt": "Welche Funktion hat die Ozonschicht?",
+         "options": [
+          "Sie erwärmt den Boden wie CO₂",
+          "Sie absorbiert UV-B-Strahlung",
+          "Sie reflektiert Infrarot ins All"
+         ],
+         "answer": 1,
+         "explain": "Ozon in der Stratosphäre filtert UV-B.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Gleichgewicht",
+        "narration": [
+         "UV spaltet Ozon in O₂ und ein Sauerstoffatom. Dieses verbindet sich meist wieder mit O₂ zu neuem Ozon.",
+         "Das ist der Chapman-Zyklus von 1930."
+        ],
+        "challenge": {
+         "prompt": "Warum ist die Ozonschicht ohne Störung relativ stabil?",
+         "options": [
+          "Weil Ozon nie gespalten wird",
+          "Weil Abbau und Neubildung sich die Waage halten",
+          "Weil FCKW sie schützen"
+         ],
+         "answer": 1,
+         "explain": "Spaltung und Neubildung laufen ständig ab.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Störenfried",
+        "narration": [
+         "In der Luft findest du Chlor aus FCKW.",
+         "Cl + O₃ → ClO + O₂. Dann ClO + O → Cl + O₂. Das Chlor ist wieder frei."
+        ],
+        "challenge": {
+         "prompt": "Warum ist ein einzelnes Chloratom so gefährlich?",
+         "options": [
+          "Es wirkt als Katalysator und zerstört immer wieder Ozon",
+          "Es bindet sich für immer an ein Ozonmolekül",
+          "Es erzeugt neues Ozon"
+         ],
+         "answer": 0,
+         "explain": "Im katalytischen Zyklus wird Cl nicht verbraucht.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Kälter als −80 °C",
+        "narration": [
+         "Im Winter schliesst ein starker Polarwirbel die Luft über dem Pol ein. Es wird kälter als 190 K.",
+         "Wasserdampf und Salpetersäure gefrieren zu polaren Stratosphärenwolken. Auf ihren Eisteilchen wird gebundenes Chlor in reaktive Form umgewandelt."
+        ],
+        "challenge": {
+         "prompt": "Welche Rolle spielen die polaren Stratosphärenwolken?",
+         "options": [
+          "Sie schützen das Ozon vor der Sonne",
+          "Sie bestehen aus Ozon",
+          "Auf ihnen wird Chlor aus Reservoirverbindungen reaktiv gemacht"
+         ],
+         "answer": 2,
+         "explain": "Die Reaktionen an den Eisteilchen setzen reaktives Chlor frei.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Sonnenaufgang im Frühling",
+        "narration": [
+         "Nach der Polarnacht kehrt das Licht zurück.",
+         "Das reaktive Chlor wird gespalten, und das Ozon wird innerhalb weniger Wochen stark abgebaut."
+        ],
+        "challenge": {
+         "prompt": "Wann ist der Ozonabbau über der Antarktis am stärksten?",
+         "options": [
+          "Im antarktischen Frühling",
+          "Im antarktischen Hochsommer",
+          "Mitten in der Polarnacht"
+         ],
+         "answer": 0,
+         "explain": "Erst Sonnenlicht startet den schnellen Abbau.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Welt reagiert",
+        "narration": [
+         "1987 wird das Montreal-Protokoll ausgehandelt: ozonschädigende Stoffe werden schrittweise reduziert.",
+         "Doch FCKW halten sich viele Jahrzehnte in der Luft."
+        ],
+        "challenge": {
+         "prompt": "Warum schliesst sich das Ozonloch trotz Verbot nur langsam?",
+         "options": [
+          "Weil das Verbot nie umgesetzt wurde",
+          "Weil FCKW eine Lebensdauer von vielen Jahrzehnten haben",
+          "Weil CO₂ Ozon zerstört"
+         ],
+         "answer": 1,
+         "explain": "Die langlebigen FCKW wirken noch lange nach.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ozonschicht",
+       "definition": "Bereich der Stratosphäre mit der höchsten Ozonkonzentration; absorbiert UV-B."
+      },
+      {
+       "term": "Stratosphäre",
+       "definition": "Atmosphärenschicht oberhalb der Troposphäre, in der die Ozonschicht liegt."
+      },
+      {
+       "term": "FCKW",
+       "definition": "Fluorchlorkohlenwasserstoffe; Hauptverursacher des Ozonabbaus, weil sie Chloratome freisetzen."
+      },
+      {
+       "term": "Halone",
+       "definition": "Halogenierte Verbindungen, die ebenfalls zum Ozonabbau beitragen."
+      },
+      {
+       "term": "Chapman-Zyklus",
+       "definition": "Natürlicher Kreislauf von Ozonspaltung durch UV und Neubildung aus O und O₂ (1930)."
+      },
+      {
+       "term": "Katalytischer Zyklus",
+       "definition": "Reaktionsfolge, in der ein Radikal wie Cl Ozon zerstört und am Ende wieder frei ist."
+      },
+      {
+       "term": "Polarwirbel",
+       "definition": "Stabiler Wirbel, der im Winter sehr kalte Luft über dem Pol einschliesst."
+      },
+      {
+       "term": "Polare Stratosphärenwolken",
+       "definition": "Wolken aus gefrorenem Wasser und Salpetersäure, an denen Chlor reaktiv wird."
+      },
+      {
+       "term": "Montreal-Protokoll",
+       "definition": "Internationales Abkommen von 1987 zur schrittweisen Reduktion ozonschädigender Stoffe."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Ozonschicht liegt in der Stratosphäre.",
+       "isTrue": true,
+       "explain": "Oberhalb der Troposphäre, zum grössten Teil in der unteren Stratosphäre."
+      },
+      {
+       "statement": "Die Ozonschicht absorbiert vor allem Infrarotstrahlung.",
+       "isTrue": false,
+       "explain": "Sie absorbiert UV-B."
+      },
+      {
+       "statement": "Ein Chloratom wird beim Ozonabbau verbraucht.",
+       "isTrue": false,
+       "explain": "Es wirkt katalytisch und ist am Ende wieder frei."
+      },
+      {
+       "statement": "Das Ozonloch über der Antarktis wurde 1985 von Joe Farman und Kollegen veröffentlicht.",
+       "isTrue": true,
+       "explain": "In der Zeitschrift 'Nature'."
+      },
+      {
+       "statement": "Über der Arktis bildet sich jedes Jahr ein gleich grosses Ozonloch wie über der Antarktis.",
+       "isTrue": false,
+       "explain": "Der arktische Wirbel ist meist nicht kalt genug für polare Stratosphärenwolken."
+      },
+      {
+       "statement": "Molina, Rowland und Crutzen erhielten 1995 den Chemie-Nobelpreis.",
+       "isTrue": true,
+       "explain": "Für die Erklärung von Ozonbildung und -abbau."
+      },
+      {
+       "statement": "Das grösste antarktische Ozonloch wurde 2006 gemessen.",
+       "isTrue": true,
+       "explain": "Etwa 27 Millionen km²."
+      },
+      {
+       "statement": "Das Montreal-Protokoll wurde 2015 beschlossen.",
+       "isTrue": false,
+       "explain": "Es stammt von 1987."
+      },
+      {
+       "statement": "Mehr UV-B am Boden kann krebserregend wirken.",
+       "isTrue": true,
+       "explain": "Deshalb ist eine dünnere Ozonschicht ein Gesundheitsrisiko."
+      },
+      {
+       "statement": "Der schnelle Ozonabbau über der Antarktis beginnt mitten in der Polarnacht.",
+       "isTrue": false,
+       "explain": "Er startet erst im Frühling, wenn Sonnenlicht das reaktive Chlor spaltet."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Stoffe sind die Hauptursache des Ozonabbaus?",
+       "options": [
+        "CO₂",
+        "Methan",
+        "FCKW",
+        "Wasserdampf"
+       ],
+       "answer": 2,
+       "explain": "FCKW setzen Chloratome frei."
+      },
+      {
+       "question": "Welche Strahlung filtert die Ozonschicht?",
+       "options": [
+        "UV-B",
+        "Infrarot",
+        "Radiowellen",
+        "Sichtbares Licht"
+       ],
+       "answer": 0,
+       "explain": "UV-B wird absorbiert."
+      },
+      {
+       "question": "Was isoliert die kalte Luft über der Antarktis im Winter?",
+       "options": [
+        "Der Jetstream über Europa",
+        "Der Polarwirbel",
+        "Die Passatwinde",
+        "Der Golfstrom"
+       ],
+       "answer": 1,
+       "explain": "Ein starker, beständiger Polarwirbel."
+      },
+      {
+       "question": "Wann wurde das Montreal-Protokoll ausgehandelt?",
+       "options": [
+        "1974",
+        "1985",
+        "1987",
+        "1995"
+       ],
+       "answer": 2,
+       "explain": "1987."
+      },
+      {
+       "question": "Was ist die erste Reaktion im Chlor-Zyklus?",
+       "options": [
+        "Cl + CO₂ → ClO + CO",
+        "Cl + O₃ → ClO + O₂",
+        "O₂ + O → O₃",
+        "ClO + O → Cl + O₂"
+       ],
+       "answer": 1,
+       "explain": "Chlor reagiert zuerst mit Ozon zu ClO und O₂."
+      },
+      {
+       "question": "Wer warnte 1974 vor FCKW?",
+       "options": [
+        "Chapman",
+        "Farman",
+        "Keeling",
+        "Molina und Rowland"
+       ],
+       "answer": 3,
+       "explain": "Mario Molina und F. Sherwood Rowland."
+      },
+      {
+       "question": "Wann wird über der Antarktis etwa eine Rückkehr zum Stand der 1980er erwartet?",
+       "options": [
+        "2025",
+        "2045",
+        "2066",
+        "2150"
+       ],
+       "answer": 2,
+       "explain": "Etwa 2066; über der Arktis etwa 2045."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Ozonschicht liegt in der ___.",
+       "answer": "Stratosphäre",
+       "hint": "Über der Troposphäre"
+      },
+      {
+       "sentence": "FCKW setzen in der Stratosphäre ___ frei, das Ozon zerstört.",
+       "answer": "Chlor",
+       "hint": "Cl"
+      },
+      {
+       "sentence": "Chlor wirkt beim Ozonabbau als ___ und wird nicht verbraucht.",
+       "answer": "Katalysator",
+       "hint": "Beschleuniger"
+      },
+      {
+       "sentence": "Über der Antarktis schliesst im Winter ein ___ die kalte Luft ein.",
+       "answer": "Polarwirbel",
+       "hint": "Wirbel am Pol"
+      },
+      {
+       "sentence": "Der schnelle Ozonabbau beginnt im antarktischen ___.",
+       "answer": "Frühling",
+       "hint": "Wenn die Sonne zurückkehrt"
+      },
+      {
+       "sentence": "Das ___-Protokoll von 1987 regelte den Ausstieg aus ozonschädigenden Stoffen.",
+       "answer": "Montreal",
+       "hint": "Stadt in Kanada"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Entstehung des antarktischen Ozonlochs.",
+       "items": [
+        "Polarwirbel schliesst im Winter kalte Luft ein",
+        "Polare Stratosphärenwolken bilden sich unter 190 K",
+        "An den Eisteilchen wird Chlor reaktiv",
+        "Im Frühling startet Sonnenlicht den schnellen Ozonabbau"
+       ]
+      },
+      {
+       "prompt": "Ordne chronologisch.",
+       "items": [
+        "Chapman-Zyklus (1930)",
+        "Warnung von Molina und Rowland (1974)",
+        "Veröffentlichung von Farman (1985)",
+        "Montreal-Protokoll (1987)"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Warum entsteht ein grosses Ozonloch vor allem über der Antarktis und selten über der Arktis?",
+       "options": [
+        "Weil in der Antarktis mehr FCKW ausgestossen werden",
+        "Weil der antarktische Polarwirbel kälter und stabiler ist und so polare Stratosphärenwolken entstehen",
+        "Weil die Arktis keine Stratosphäre hat",
+        "Weil über der Arktis mehr CO₂ ist"
+       ],
+       "answer": 1,
+       "explain": "Der arktische Wirbel ist meist nicht kalt genug."
+      },
+      {
+       "question": "Warum suchte man nach dem Chapman-Modell weitere Abbauprozesse?",
+       "options": [
+        "Das Modell überschätzte die Dicke der Ozonschicht etwa um das Dreifache",
+        "Das Modell unterschätzte das UV",
+        "Es fehlte das CO₂",
+        "Die Raketenmessungen waren falsch"
+       ],
+       "answer": 0,
+       "explain": "Es musste zusätzliche Verlustprozesse geben, z. B. durch Radikale."
+      },
+      {
+       "question": "Welcher Schritt im Chlor-Zyklus ist geschwindigkeitsbestimmend?",
+       "options": [
+        "Cl + O₃ → ClO + O₂",
+        "O₂ + UV → 2 O",
+        "ClO + O → Cl + O₂, weil Sauerstoffatome relativ selten sind",
+        "Bildung von FCKW"
+       ],
+       "answer": 2,
+       "explain": "Darum liegt Chlor meist als ClO vor."
+      },
+      {
+       "question": "Was sind Reservoirverbindungen wie ClONO₂?",
+       "options": [
+        "Verbindungen, die Chlor vorübergehend binden",
+        "Neue Ozonmoleküle",
+        "Treibhausgase aus der Landwirtschaft",
+        "Ersatzstoffe für FCKW"
+       ],
+       "answer": 0,
+       "explain": "Sie binden Radikale; Sonnenlicht setzt sie wieder frei."
+      },
+      {
+       "question": "Welche Aussage zur heutigen Entwicklung stimmt?",
+       "options": [
+        "Das Ozonloch ist seit 1990 verschwunden",
+        "Es wächst jedes Jahr weiter",
+        "Es hat nichts mit FCKW zu tun",
+        "Es zeigt einen Erholungstrend, wird sich aber kaum vor der zweiten Hälfte des 21. Jahrhunderts schliessen"
+       ],
+       "answer": 3,
+       "explain": "Langlebige FCKW verzögern die Erholung."
+      },
+      {
+       "question": "Welche Emission gilt laut Quelle als wichtigste ozonabbauende Emission des 21. Jahrhunderts?",
+       "options": [
+        "CO₂",
+        "Lachgas (N₂O)",
+        "Wasserdampf",
+        "Methan"
+       ],
+       "answer": 1,
+       "explain": "Aus N₂O entstehen Stickoxide, die Ozon abbauen."
+      },
+      {
+       "question": "Welche Rolle spielt Sonnenlicht beim Ozonloch?",
+       "options": [
+        "Es zerstört FCKW in Bodennähe",
+        "Es bildet die polaren Stratosphärenwolken",
+        "Es spaltet im Frühling das reaktive Chlor und startet den schnellen Abbau",
+        "Es hat keinen Einfluss"
+       ],
+       "answer": 2,
+       "explain": "Ohne Licht kein schneller Abbau – deshalb der Frühling."
+      },
+      {
+       "question": "Wie unterscheiden sich Ozonproblem und Treibhauseffekt?",
+       "options": [
+        "Beides ist dasselbe Phänomen",
+        "Beim Ozonproblem wird die UV-Schutzschicht abgebaut; beim Treibhauseffekt wird die Wärmeabstrahlung behindert",
+        "Das Ozonloch verursacht den Treibhauseffekt",
+        "Beide werden nur durch CO₂ verursacht"
+       ],
+       "answer": 1,
+       "explain": "Zwei verschiedene menschliche Eingriffe in die Atmosphäre."
+      },
+      {
+       "question": "Woran zeigt sich die Wirkung des Montreal-Protokolls?",
+       "options": [
+        "Das Ozonloch schloss sich schon 1988",
+        "Ozonschädigende Stoffe wurden reduziert, und seit etwa 2016 wird ein Erholungstrend beobachtet",
+        "Es verbot CO₂",
+        "Es betraf nur die USA"
+       ],
+       "answer": 1,
+       "explain": "2016 berichteten Forschende von einem Erholungstrend."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    }
+   ]
+  }
+ ]
+}

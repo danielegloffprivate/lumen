@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Französische Revolution: Begriff, Ziele, Akteure","emoji":"🇫🇷","summary":"Was eine Revolution ist, wer 1789 in Frankreich handelte und was die Erklärung der Menschen- und Bürgerrechte forderte.","sources":[
+{"kind":"url","name":"Revolution – Wikipedia","url":"https://de.wikipedia.org/wiki/Revolution"},
+{"kind":"url","name":"Französische Revolution – Wikipedia","url":"https://de.wikipedia.org/wiki/Französische_Revolution"},
+{"kind":"url","name":"Erklärung der Menschen- und Bürgerrechte – Wikipedia","url":"https://de.wikipedia.org/wiki/Erklärung_der_Menschen-_und_Bürgerrechte"}]},
+"groups":[{"title":"Französische Revolution","blocks":[{
+"title":"Revolution 1789: Ziele, Akteure, Menschenrechte","emoji":"⚖️","lernziele":["geschichte-03"],
+"sources":[{"source":1,"location":"Begriff, Abgrenzung"},{"source":2,"location":"Einleitung, Vorrevolutionäre Krise, 1789"},{"source":3,"location":"Inhalt, Entstehung, Kritik"}],
+"overview":[
+"Eine **Revolution** ist ein grundlegender und dauerhafter Umbau eines Systems. Er passiert meist abrupt oder in kurzer Zeit. Eine allgemein anerkannte Definition gibt es nicht. Typisch ist eine breite Basis in der Bevölkerung.",
+"Abgrenzung: Eine **Reform** verändert langsamer und ohne radikalen Bruch. Ein **Putsch** ist eine Machtübernahme durch eine kleine Gruppe ohne grosse Massenbasis und ohne tiefen sozialen Wandel. Gewalt ist kein Pflichtmerkmal einer Revolution.",
+"Frankreich 1789 steckte in der Krise. Der Staat war **hoch verschuldet**. Brot kostete etwa dreimal so viel wie in guten Jahren. Klerus und Adel zahlten keine direkten Steuern. Der **Dritte Stand** stellte über 95 % der Bevölkerung.",
+"Am 17. Juni 1789 erklärte sich der Dritte Stand zur **Nationalversammlung**. Am 20. Juni folgte der Ballhausschwur. Am 14. Juli stürmten Pariser die Bastille. In der Nacht vom 4. auf den 5. August fielen die Feudalprivilegien.",
+"Am 26. August 1789 beschloss die Nationalversammlung die **Erklärung der Menschen- und Bürgerrechte**. Sie hat 17 Artikel. Ihre Ziele: Freiheit, Gleichheit vor dem Gesetz, Volkssouveränität, Gewaltenteilung und Schutz des Eigentums."],
+"intro":{"hook":"Stell dir vor: 96 % der Leute zahlen die Rechnung, aber 4 % bestimmen. 1789 sagte der Dritte Stand: Schluss damit.","why":"Die Erklärung von 1789 ist ein Meilenstein der Grund- und Menschenrechte. Frankreichs Verfassung von 1958 verweist bis heute auf sie.","goals":["Du kannst «Revolution» definieren und von Reform und Putsch abgrenzen.","Du kannst die wichtigsten Akteure von 1789 nennen.","Du kannst Ziele der Revolution an Artikeln der Menschenrechtserklärung zeigen."]},
+"keyPoints":[
+"Revolution = grundlegender, dauerhafter Wandel, meist schnell, mit breiter Basis.",
+"Ursachen 1789: Staatsschulden, Steuerprivilegien von Klerus und Adel, teures Brot, Ideen der Aufklärung.",
+"Akteure: Ludwig XVI., der Dritte Stand, Sieyès, Mirabeau, La Fayette, die Pariser Bevölkerung.",
+"26. August 1789: Erklärung der Menschen- und Bürgerrechte mit 17 Artikeln.",
+"Kernziele: Freiheit und Gleichheit an Rechten, Souveränität der Nation, Gewaltenteilung, Eigentum.",
+"Grenze: Politische Rechte galten nicht für Frauen; Olympe de Gouges protestierte 1791."],
+"examples":[
+{"concept":"Revolution statt Reform","example":"Die Feudalprivilegien wurden nicht schrittweise gelockert, sondern in einer Nacht im August 1789 abgeschafft."},
+{"concept":"Volkssouveränität","example":"Der Dritte Stand erklärte sich zur Nationalversammlung. Nicht mehr der König, sondern die Nation sollte Quelle der Macht sein (Art. 3)."},
+{"concept":"Gleichheit vor dem Gesetz","example":"Art. 6: Alle Bürger können nach ihren Fähigkeiten öffentliche Ämter erhalten – nicht nach Geburt."},
+{"concept":"Gewaltenteilung","example":"Art. 16: Ohne garantierte Rechte und getrennte Gewalten hat eine Gesellschaft keine Verfassung. Die Idee stammt von Montesquieu."}],
+"story":{"title":"Ein Sommer in Versailles und Paris","setting":"1789. Du bist Abgeordneter des Dritten Standes.","ending":"Du hast erlebt, wie aus Protest eine Revolution wurde – und wie ihre Ziele in 17 Artikeln festgehalten wurden.",
+"scenes":[
+{"heading":"Die Generalstände","narration":["5. Mai 1789, Versailles. Die Generalstände tagen. Früher stimmte jeder Stand als Block ab. Klerus und Adel hatten so eine 2:1-Mehrheit. Dein Stand vertritt aber über 95 % der Menschen."],"challenge":{"prompt":"Warum ist die Abstimmung nach Ständen für dich unfair?","options":["Weil die Privilegierten trotz kleiner Zahl die Mehrheit hätten","Weil der König allein abstimmt","Weil der Dritte Stand doppelt zählt"],"answer":0,"explain":"Zwei privilegierte Stände gegen einen: 2:1, obwohl der Dritte Stand die grosse Mehrheit stellt."}},
+{"heading":"Ein neuer Name","narration":["17. Juni. Auf Vorschlag von Sieyès erklärt ihr euch zur Nationalversammlung. Drei Tage später schwört ihr im Ballhaus: Wir gehen erst, wenn Frankreich eine Verfassung hat."],"challenge":{"prompt":"Welches Ziel zeigt dieser Schritt?","options":["Mehr Steuern für den Dritten Stand","Die Nation statt des Königs als Quelle der Macht","Rückkehr zur alten Ständeordnung"],"answer":1,"explain":"Das ist Volkssouveränität. Art. 3 der Erklärung legt sie später fest."}},
+{"heading":"Die Bastille","narration":["14. Juli, Paris. Eine Menge stürmt die Bastille. Drinnen sitzen nur sieben Gefangene, keiner davon politisch. Trotzdem wird der Tag zum Symbol."],"challenge":{"prompt":"Welches Merkmal einer Revolution zeigt der Sturm am deutlichsten?","options":["Ein Putsch einer kleinen Elite","Eine langsame Reform von oben","Breite Beteiligung der Bevölkerung"],"answer":2,"explain":"Revolutionen stützen sich auf eine breite Basis. Ein Putsch kommt dagegen von einer kleinen Gruppe."}},
+{"heading":"Die Nacht des 4. August","narration":["Nachtsitzung. Abgeordnete verzichten auf Feudalprivilegien. Die Ständegesellschaft bricht in wenigen Stunden zusammen."],"challenge":{"prompt":"Warum ist das Revolution und nicht Reform?","options":["Weil es nur eine Steuer betraf","Weil die Grundordnung schnell und tief verändert wurde","Weil der König es befahl"],"answer":1,"explain":"Reform heisst langsamer Wandel ohne radikalen Bruch. Hier fiel eine ganze Gesellschaftsordnung auf einmal."}},
+{"heading":"Die Erklärung","narration":["26. August. Ihr beschliesst 17 Artikel. Art. 1: Die Menschen sind frei und gleich an Rechten geboren. Art. 2 nennt Freiheit, Eigentum, Sicherheit und Widerstand gegen Unterdrückung."],"challenge":{"prompt":"Eine Frau fragt dich: Darf ich jetzt wählen?","options":["Ja, Art. 1 gilt für alle gleich","Ja, aber nur in Paris","Nein, die politischen Rechte galten nur für Männer"],"answer":2,"explain":"Die Erklärung richtete sich an männliche, steuerzahlende Bürger. Olympe de Gouges forderte 1791 gleiche Rechte für Frauen."}}]},
+"terms":[
+{"term":"Revolution","definition":"Grundlegender und dauerhafter Wandel eines Systems, meist abrupt und mit breiter Basis in der Bevölkerung."},
+{"term":"Reform","definition":"Veränderung ohne radikalen Bruch, langsamer als eine Revolution."},
+{"term":"Putsch","definition":"Machtübernahme durch eine kleine Gruppe mit geringer Massenbasis, ohne tiefen sozialen Wandel."},
+{"term":"Dritter Stand","definition":"Alle, die weder Klerus noch Adel waren; über 95 % der Bevölkerung."},
+{"term":"Nationalversammlung","definition":"Name, den sich der Dritte Stand am 17. Juni 1789 gab; Anspruch, die Nation zu vertreten."},
+{"term":"Volkssouveränität","definition":"Die Souveränität liegt bei der Nation (Art. 3 der Erklärung)."},
+{"term":"Gewaltenteilung","definition":"Trennung der staatlichen Gewalten; nach Art. 16 Bedingung für eine Verfassung. Idee von Montesquieu."}],
+"facts":[
+{"statement":"Die Erklärung der Menschen- und Bürgerrechte wurde am 26. August 1789 beschlossen.","isTrue":true,"explain":"Die Nationalversammlung beschloss sie an diesem Tag."},
+{"statement":"Die Erklärung umfasst 17 Artikel.","isTrue":true,"explain":"Eine Präambel und 17 Artikel."},
+{"statement":"Gewalt ist ein zwingendes Merkmal jeder Revolution.","isTrue":false,"explain":"Revolutionen können gewaltsam oder friedlich sein."},
+{"statement":"In der Bastille sassen am 14. Juli 1789 viele politische Gefangene.","isTrue":false,"explain":"Es waren nur sieben Gefangene, keiner davon politisch."},
+{"statement":"Art. 17 erklärt das Eigentum zu einem unverletzlichen und heiligen Recht.","isTrue":true,"explain":"Enteignung nur bei gesetzlich festgestellter Notwendigkeit und gegen Entschädigung."},
+{"statement":"Die Erklärung gab Frauen dieselben politischen Rechte wie Männern.","isTrue":false,"explain":"Frauen waren ausgeschlossen. Olympe de Gouges protestierte 1791."},
+{"statement":"Der Dritte Stand erklärte sich am 17. Juni 1789 zur Nationalversammlung.","isTrue":true,"explain":"Er beanspruchte, die grosse Mehrheit der Nation zu vertreten."},
+{"statement":"Ein Putsch stützt sich typischerweise auf eine breite Massenbewegung.","isTrue":false,"explain":"Ein Putsch geht von einer kleinen Gruppe mit geringer Massenbasis aus."}],
+"quiz":[
+{"question":"Was unterscheidet eine Revolution von einer Reform?","options":["Die Revolution ist grundlegend und meist schnell","Die Reform ist immer gewaltsam","Die Revolution ändert nur Gesetze, nicht Eliten","Es gibt keinen Unterschied"],"answer":0,"explain":"Reformen verändern langsamer und ohne radikalen Bruch."},
+{"question":"Welcher Artikel sagt: Die Menschen sind frei und gleich an Rechten geboren?","options":["Art. 17","Art. 16","Art. 1","Art. 6"],"answer":2,"explain":"Art. 1 ist der Grundsatz der Erklärung."},
+{"question":"Wer brachte einen Entwurf nach amerikanischem Vorbild in die Nationalversammlung?","options":["Robespierre","La Fayette","Ludwig XVI.","Olympe de Gouges"],"answer":1,"explain":"La Fayette legte einen Entwurf nach amerikanischen Vorbildern vor."},
+{"question":"Welche Rechte nennt Art. 2 als natürliche Rechte?","options":["Wahlrecht, Steuerfreiheit, Adel","Arbeit, Bildung, Gesundheit","Gleichheit, Brüderlichkeit, Religion","Freiheit, Eigentum, Sicherheit, Widerstand gegen Unterdrückung"],"answer":3,"explain":"Diese vier Rechte zu erhalten ist nach Art. 2 Zweck jeder politischen Vereinigung."},
+{"question":"Welches Vorbild beeinflusste die Erklärung?","options":["Virginia Bill of Rights von 1776","Code civil von 1804","Wiener Kongress","Magna Carta von 1918"],"answer":0,"explain":"Genannt werden u. a. die Virginia Bill of Rights, die englische Bill of Rights und die Aufklärung."},
+{"question":"Wann wurden die Generalstände in Versailles eröffnet?","options":["14. Juli 1789","26. August 1789","5. Mai 1789","20. Juni 1789"],"answer":2,"explain":"Die Eröffnung war am 5. Mai 1789."}],
+"cloze":[
+{"sentence":"Am 20. Juni 1789 leisteten die Abgeordneten den ___.","answer":"Ballhausschwur","hint":"Ort: ein Ballspielhaus"},
+{"sentence":"Nach Art. 3 liegt die Souveränität bei der ___.","answer":"Nation","hint":"nicht beim König"},
+{"sentence":"Nach Art. 6 ist das Gesetz Ausdruck des allgemeinen ___.","answer":"Willens","hint":"Rousseau: volonté générale"},
+{"sentence":"Klerus und Adel waren von direkten ___ befreit.","answer":"Steuern","hint":"Privileg"},
+{"sentence":"1791 schrieb Olympe de Gouges eine Erklärung der Rechte der ___.","answer":"Frau","hint":"Antwort auf eine Lücke von 1789"}],
+"sequences":[{"prompt":"Ordne die Ereignisse von 1789.","items":["Eröffnung der Generalstände","Ballhausschwur","Sturm auf die Bastille","Erklärung der Menschen- und Bürgerrechte"]}],
+"exam":[
+{"question":"Ein Historiker nennt den Sturm auf die Bastille militärisch unbedeutend, politisch aber zentral. Welche Begründung passt?","options":["Er befreite viele politische Gefangene","Er zeigte die breite Beteiligung des Volkes und wurde zum Symbol","Er beendete die Monarchie sofort","Er war ein Putsch des Adels"],"answer":1,"explain":"Nur sieben Gefangene, keiner politisch – aber die Massenbeteiligung macht ihn zum Revolutionssymbol."},
+{"question":"Eine Militärgruppe übernimmt nachts die Regierung, die Gesellschaft bleibt sonst gleich. Wie nennt man das?","options":["Revolution","Reform","Restauration","Putsch"],"answer":3,"explain":"Kleine Gruppe, geringe Massenbasis, kein tiefer sozialer Wandel: Putsch."},
+{"question":"Welcher Artikel richtet sich am direktesten gegen die Ständeordnung mit Ämtern nach Geburt?","options":["Art. 6: Ämter nach Fähigkeiten für alle Bürger","Art. 17: Schutz des Eigentums","Art. 11: Pressefreiheit","Art. 16: Gewaltenteilung"],"answer":0,"explain":"Art. 6 öffnet öffentliche Ämter nach Fähigkeiten statt nach Herkunft."},
+{"question":"Warum kritisierte Robespierre die Wahlregeln von 1791?","options":["Sie gaben dem König zu wenig Macht","Sie erlaubten Frauen das Wahlrecht","Ein Steuerzensus widersprach der Rechtsgleichheit","Sie schafften die Départements ab"],"answer":2,"explain":"Nur Aktivbürger mit bestimmter Steuerleistung durften wählen – ein Bruch mit der Gleichheit."},
+{"question":"Welche Aussage zeigt am besten den Einfluss der Aufklärung auf die Erklärung?","options":["Art. 17 schützt das Eigentum des Königs","Art. 16 verlangt Gewaltenteilung wie Montesquieu","Der König unterschrieb am 5. Oktober","Sie hat 17 Artikel"],"answer":1,"explain":"Montesquieus Gewaltenteilung steckt direkt in Art. 16."},
+{"question":"Eine Schülerin sagt: «Die Erklärung von 1789 brachte allen Menschen in Frankreich gleiche politische Rechte.» Beste Antwort?","options":["Stimmt, Art. 1 gilt ausnahmslos","Stimmt, ausser für den Adel","Falsch, sie galt nur für Paris","Falsch, politische Rechte galten nur für männliche, steuerzahlende Bürger"],"answer":3,"explain":"Frauen waren ausgeschlossen; Olympe de Gouges kritisierte das 1791."}]
+}]}]}

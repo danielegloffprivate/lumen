@@ -1,0 +1,88 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Globalisierung und Welthandelsorganisationen","emoji":"🌍","summary":"Was Globalisierung ist, was sie antreibt und welche Rolle EU, NAFTA, ASEAN, WTO und IWF im Welthandel spielen.","sources":[
+{"kind":"url","name":"Globalisierung – Wikipedia","url":"https://de.wikipedia.org/wiki/Globalisierung"},
+{"kind":"url","name":"Globalisierung (Klett, Unterrichtsmaterial)","url":"https://www2.klett.de/sixcms/media.php/229/DO01_3-12-408958_132_142_Globalisierung.pdf"},
+{"kind":"url","name":"A9-25 Triade global (edugroup)","url":"https://www.edugroup.at/fileadmin/DAM/Gegenstandsportale/Geographie_und_Wirtschaftskunde/Dateien/Globalisierung_und_Weltwirtschaft/A9-25_Triade_global.pdf"},
+{"kind":"url","name":"2. Welche Freihandelsabkommen gibt es derzeit? (Heinrich-Böll-Stiftung)","url":"https://www.boell.de/de/node/56653"},
+{"kind":"url","name":"Auf dem Weg zu einer internationalen Wirtschaftsordnung (bpb)","url":"https://www.bpb.de/izpb/8236/auf-dem-weg-zu-einer-internationalen-wirtschaftsordnung"},
+{"kind":"url","name":"Internationale Organisationen und Wirtschaftsräume (IHK Saarland)","url":"https://saarland.ihk.de/p/Internationale_Organisationen-9-416.html"}
+]},
+"groups":[{"title":"Globalisierung und Welthandel","blocks":[{
+"title":"Globalisierung und die grossen Handelsorganisationen","emoji":"🚢",
+"lernziele":["geographie-39"],
+"sources":[{"source":1,"location":"Definition, Dimensionen, Ursachen, Kritik"},{"source":2,"location":"Begriff, Rangfolge der Handelsmächte, NAFTA"},{"source":3,"location":"Triade"},{"source":4,"location":"Freihandelsabkommen, WTO, ASEAN"},{"source":5,"location":"Bretton Woods, IWF"},{"source":6,"location":"Liste der Organisationen"}],
+"overview":[
+"**Globalisierung** ist die wachsende weltweite Verflechtung. Sie betrifft Wirtschaft, Politik, Kultur, Umwelt und Kommunikation. Waren, Dienstleistungen, Kapital und Menschen bewegen sich immer mobiler über Grenzen.",
+"Zwei Motoren treiben sie an. Erstens **technischer Fortschritt** bei Transport und Kommunikation: Container, Flugverkehr, Internet. Zweitens die **Liberalisierung** des Welthandels, also der Abbau von Handelsschranken.",
+"Wichtige Akteure sind **multinationale Unternehmen**. Sie sind an etwa zwei Dritteln des Welthandels beteiligt. Rund ein Drittel des Handels läuft sogar innerhalb desselben Konzerns.",
+"Staaten schliessen sich zu **Wirtschaftsräumen** zusammen. Die grössten Handelsmächte sind EU, NAFTA, China und ASEAN. EU, NAFTA und ASEAN+3 bilden die **Triade**: Sie erbringt etwa drei Viertel der Wirtschaftsleistung der Welt.",
+"Globale Regeln setzen Organisationen wie die **WTO** (Nachfolgerin des GATT) und der **IWF**. Beide gehen auf die Nachkriegsordnung von Bretton Woods zurück."
+],
+"intro":{"hook":"Dein T-Shirt wurde vielleicht in Asien genäht, im Container verschifft und in der Schweiz verkauft. Das ist Globalisierung im Kleiderschrank.","why":"Globalisierung erklärt, warum Jobs wandern, Preise sinken und Krisen ganze Kontinente erfassen. Und wer die Spielregeln des Welthandels macht.","goals":["Du kannst Globalisierung definieren und ihre Ursachen nennen.","Du kannst EU, NAFTA und ASEAN als Wirtschaftsräume einordnen.","Du kannst die Aufgaben und Herkunft von WTO und IWF erklären."]},
+"keyPoints":[
+"Globalisierung = wachsende weltweite Verflechtung von Wirtschaft, Politik, Kultur, Umwelt und Kommunikation.",
+"Treiber: Fortschritt bei Transport und Kommunikation (Container, Flugzeug, Internet) und Liberalisierung des Welthandels.",
+"Multinationale Unternehmen sind an rund zwei Dritteln des Welthandels beteiligt.",
+"Rangfolge der Handelsmächte: EU, NAFTA, China, ASEAN, Japan, MERCOSUR.",
+"Triade (EU, NAFTA, ASEAN+3): ca. ein Viertel der Landfläche, aber ca. drei Viertel der Wirtschaftsleistung.",
+"WTO ist die Nachfolgerin des GATT; der IWF entstand mit Weltbank und GATT in der Ordnung von Bretton Woods."
+],
+"examples":[
+{"concept":"Containerisierung","example":"Ein genormter Stahlcontainer passt auf Schiff, Zug und Lastwagen. Umladen geht schnell. Darum ist Transport über Ozeane billig geworden."},
+{"concept":"Wachstum des Handels","example":"Von 1960 bis 2017 wuchsen die Warenexporte um mehr als das 19-Fache. Die Produktion wuchs nur etwa um das 7-Fache. Es wird also immer mehr gehandelt als hergestellt."},
+{"concept":"Glokalisierung","example":"Ein globales Produkt wird an lokale Vorlieben angepasst. Weltweite Kultur und lokale Eigenheiten mischen sich."},
+{"concept":"Kritik an Standortkonkurrenz","example":"Ein Konzern droht, in ein Land mit tieferen Steuern zu ziehen. So kann er Staaten bei Steuern und Arbeitsbedingungen gegeneinander ausspielen."}
+],
+"story":{"title":"Die Reise des Containers","setting":"Du machst ein Praktikum bei einer Handelsfirma in Basel. Deine Chefin gibt dir jeden Tag einen kniffligen Fall.","ending":"Am Ende der Woche verstehst du: Hinter jedem Produkt stecken Transport, Abkommen und globale Spielregeln.","scenes":[
+{"heading":"Montag: Was ist das eigentlich?","narration":["Ein Kunde fragt am Telefon, was Globalisierung genau bedeutet. Er denkt, es gehe nur um billige Importe."],"challenge":{"prompt":"Was sagst du ihm?","options":["Es geht nur um den Handel mit Waren.","Es ist die wachsende weltweite Verflechtung von Wirtschaft, Politik, Kultur, Umwelt und Kommunikation.","Es ist ein Vertrag zwischen den USA und Europa."],"answer":1,"explain":"Globalisierung ist mehr als Handel. Sie umfasst mehrere Dimensionen, auch Politik, Kultur und Umwelt."}},
+{"heading":"Dienstag: Warum so billig?","narration":["Eine Lieferung aus Asien kostet pro Stück fast nichts an Fracht. Dein Kollege staunt."],"challenge":{"prompt":"Welche Entwicklung erklärt das am besten?","options":["Genormte Container und moderner Transport","Höhere Zölle in Europa","Weniger Schiffe auf den Meeren"],"answer":0,"explain":"Fortschritte beim Transport, besonders die Containerisierung, haben Fracht über weite Strecken billig gemacht."}},
+{"heading":"Mittwoch: Der grösste Markt","narration":["Die Firma will in den stärksten Handelsraum der Welt exportieren. Du sollst ihn nennen."],"challenge":{"prompt":"Welcher Wirtschaftsraum steht in der Rangfolge der Handelsmächte ganz vorne?","options":["ASEAN","NAFTA","EU"],"answer":2,"explain":"Die Rangfolge lautet EU, NAFTA, China, ASEAN, Japan, MERCOSUR."}},
+{"heading":"Donnerstag: Streit um Zölle","narration":["Ein Land erhebt plötzlich Strafzölle auf eure Waren. Die Chefin fragt, welche Organisation die Regeln des Welthandels betreut."],"challenge":{"prompt":"Welche Organisation ist zuständig?","options":["Der IWF","Die WTO","Die ASEAN"],"answer":1,"explain":"Die WTO ist die Welthandelsorganisation und Nachfolgerin des GATT. Sie betreut die Regeln für den Welthandel."}},
+{"heading":"Freitag: Krise im Partnerland","narration":["Ein Partnerland steckt in einer Finanzkrise. Es bekommt Hilfe, muss aber harte Auflagen erfüllen. In den Nachrichten wird das scharf kritisiert, wie damals in der Asienkrise."],"challenge":{"prompt":"Welche Organisation ist gemeint?","options":["Der IWF","Die NAFTA","Die EU"],"answer":0,"explain":"Der IWF wurde für seine harten Auflagen, etwa in der Asienkrise, stark kritisiert."}}
+]},
+"terms":[
+{"term":"Globalisierung","definition":"Wachsende weltweite Verflechtung von Wirtschaft, Politik, Kultur, Umwelt und Kommunikation."},
+{"term":"Liberalisierung","definition":"Abbau von Schranken im Welthandel, damit Waren und Kapital freier fliessen."},
+{"term":"Multinationales Unternehmen","definition":"Konzern, der in vielen Ländern tätig ist („Global Player“); an rund zwei Dritteln des Welthandels beteiligt."},
+{"term":"Freihandelszone","definition":"Zusammenschluss von Staaten, die untereinander Handelsschranken abbauen, z. B. NAFTA oder die ASEAN-Freihandelszone."},
+{"term":"Triade","definition":"Die drei grössten Wirtschaftsräume: EU, NAFTA und ASEAN+3."},
+{"term":"WTO","definition":"World Trade Organisation, Welthandelsorganisation; Nachfolgerin des GATT."},
+{"term":"IWF","definition":"Internationaler Währungsfonds; entstand in der Nachkriegsordnung von Bretton Woods, zusammen mit Weltbank und GATT."}
+],
+"facts":[
+{"statement":"Die NAFTA trat 1994 in Kraft.","isTrue":true,"explain":"Ja. Sie sollte die zweitgrösste Freihandelszone nach der EU schaffen."},
+{"statement":"Die WTO ist die Vorgängerin des GATT.","isTrue":false,"explain":"Umgekehrt: Die WTO ist die Nachfolgerin des GATT."},
+{"statement":"Die ASEAN-Freihandelszone umfasst zehn Staaten.","isTrue":true,"explain":"Ja, zehn südostasiatische Staaten gehören dazu."},
+{"statement":"Die Triade umfasst über drei Viertel der Weltbevölkerung.","isTrue":false,"explain":"Falsch. Sie umfasst nicht einmal die Hälfte der Weltbevölkerung, aber etwa drei Viertel der Wirtschaftsleistung."},
+{"statement":"Der IWF entstand im Rahmen der Ordnung von Bretton Woods.","isTrue":true,"explain":"Ja, zusammen mit der Weltbank und dem GATT."},
+{"statement":"Die NAFTA ist der grösste Handelsraum der Welt, noch vor der EU.","isTrue":false,"explain":"Falsch. Die EU steht in der Rangfolge vor der NAFTA."},
+{"statement":"Multinationale Unternehmen sind an rund zwei Dritteln des Welthandels beteiligt.","isTrue":true,"explain":"Ja, so lautet die Schätzung."},
+{"statement":"Seit 1960 wuchs die Produktion schneller als die Warenexporte.","isTrue":false,"explain":"Umgekehrt: Exporte wuchsen um mehr als das 19-Fache, die Produktion nur um etwa das 7-Fache."}
+],
+"quiz":[
+{"question":"Welche zwei Hauptursachen treiben die Globalisierung an?","options":["Kriege und Kolonien","Höhere Zölle und Grenzkontrollen","Technischer Fortschritt bei Transport/Kommunikation und Liberalisierung des Handels","Sinkende Bevölkerung und weniger Reisen"],"answer":2,"explain":"Container, Flugverkehr und Internet sowie der Abbau von Handelsschranken sind die zentralen Treiber."},
+{"question":"Welche drei Räume bilden die Triade?","options":["EU, NAFTA, ASEAN+3","EU, MERCOSUR, Afrika","NAFTA, China, Russland","WTO, IWF, Weltbank"],"answer":0,"explain":"Die Triade besteht aus EU, NAFTA und ASEAN+3."},
+{"question":"Wie heisst die NAFTA heute?","options":["MERCOSUR","USMCA","APEC","EFTA"],"answer":1,"explain":"Die NAFTA wurde durch die USMCA abgelöst."},
+{"question":"Welches Ziel verfolgt die ASEAN bis 2025?","options":["Eine gemeinsame Armee","Den Austritt aus der WTO","Höhere Zölle untereinander","Einen gemeinsamen Wirtschaftsraum nach dem Vorbild des EU-Binnenmarkts"],"answer":3,"explain":"Die ASEAN will einen gemeinsamen Wirtschaftsraum, ähnlich dem EU-Binnenmarkt."},
+{"question":"Wie viele regionale Freihandelsabkommen sind bei der WTO etwa notifiziert?","options":["Rund 60","Fast 600","Genau 35","Über 6000"],"answer":1,"explain":"Fast 600 sind notifiziert, mehr als 350 davon sind in Kraft."},
+{"question":"Wofür wurde der IWF in der Asienkrise stark kritisiert?","options":["Für seine harten Auflagen","Für zu tiefe Zölle","Für den Bau von Containerhäfen","Für die Gründung der ASEAN"],"answer":0,"explain":"Die harten Auflagen des IWF standen in der Kritik."}
+],
+"cloze":[
+{"sentence":"Die WTO ist die Nachfolgerin des ___.","answer":"GATT","hint":"Allgemeines Zoll- und Handelsabkommen, Abkürzung"},
+{"sentence":"Die NAFTA trat im Jahr ___ in Kraft.","answer":"1994","hint":"Mitte der 1990er-Jahre"},
+{"sentence":"Der IWF entstand in der Nachkriegsordnung von ___.","answer":"Bretton Woods","hint":"Ort einer Konferenz in den USA"},
+{"sentence":"Die ASEAN-Freihandelszone umfasst ___ Staaten.","answer":"zehn","hint":"Eine runde Zahl"},
+{"sentence":"Ein genormter Stahlbehälter für Fracht heisst ___.","answer":"Container","hint":"Steht auf Schiffen, Zügen und Lastwagen"}
+],
+"sequences":[
+{"prompt":"Ordne die Handelsmächte nach ihrem Rang im Welthandel (grösste zuerst).","items":["EU","NAFTA","China","ASEAN"]}
+],
+"exam":[
+{"question":"Ein Schweizer Konzern verlagert seine Produktion in ein Billiglohnland. Welche Kritik an der Globalisierung trifft das am besten?","options":["Kulturelle Homogenisierung durch Fernsehen","Verlust von Arbeitsplätzen und Nachfrage in Hochlohnländern","Zu langsame Umweltabkommen","Spekulative Kapitalflüsse"],"answer":1,"explain":"Verlagerungen in Billiglohnländer können Beschäftigung und Nachfrage in Hochlohnländern schwächen."},
+{"question":"Die Triade hat etwa ein Viertel der Landfläche, aber rund drei Viertel der Wirtschaftsleistung. Was folgt daraus?","options":["Die Weltwirtschaft ist gleichmässig verteilt.","Die meisten Menschen leben in der Triade.","Wirtschaftliche Macht ist stark auf wenige Räume konzentriert.","Die Triade exportiert kaum."],"answer":2,"explain":"Wenig Fläche, weniger als die Hälfte der Bevölkerung, aber drei Viertel der Leistung: eine starke Konzentration."},
+{"question":"Ein Staat will Streit über Handelsregeln mit einem anderen Staat auf globaler Ebene klären. An welche Organisation wendet er sich am ehesten?","options":["ASEAN","IWF","NAFTA","WTO"],"answer":3,"explain":"Die WTO ist die globale Organisation für die Regeln des Welthandels. ASEAN und NAFTA sind regionale Zusammenschlüsse."},
+{"question":"Worin unterscheiden sich ASEAN und WTO grundsätzlich?","options":["ASEAN ist ein regionaler Zusammenschluss, die WTO eine globale Handelsorganisation.","Beide sind reine Währungsfonds.","Die WTO umfasst nur zehn Staaten.","ASEAN ist die Nachfolgerin des GATT."],"answer":0,"explain":"ASEAN verbindet zehn südostasiatische Staaten. Die WTO regelt den Welthandel weltweit."},
+{"question":"Warum gelten multinationale Unternehmen als Schlüsselakteure der Globalisierung?","options":["Sie bestimmen die Zölle der EU.","Sie sind an rund zwei Dritteln des Welthandels beteiligt, ein Drittel läuft konzernintern.","Sie geben Kredite an Staaten in Krisen.","Sie haben die NAFTA gegründet."],"answer":1,"explain":"Ihr Anteil am Welthandel ist enorm; ein grosser Teil fliesst zwischen Mutter- und Tochterfirmen."},
+{"question":"Die Warenexporte wuchsen seit 1960 viel schneller als die Produktion. Was zeigt das?","options":["Die Welt produziert weniger als früher.","Der Handel verliert an Bedeutung.","Die Volkswirtschaften sind immer stärker über Handel verflochten.","Zölle sind stark gestiegen."],"answer":2,"explain":"Wenn ein immer grösserer Teil der Produktion gehandelt wird, wächst die Verflechtung: ein Kernmerkmal der Globalisierung."}
+]
+}]}]}

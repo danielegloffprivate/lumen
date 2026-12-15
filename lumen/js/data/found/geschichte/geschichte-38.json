@@ -1,0 +1,72 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Einflussreiche Kräfte in der Schweizer Politik","emoji":"🏛️","summary":"Parteien, Verbände, Gewerkschaften: Wer in der Schweiz politisch mitredet und über welche Kanäle.","sources":[
+{"kind":"url","name":"Politisches System der Schweiz – Wikipedia","url":"https://de.wikipedia.org/wiki/Politisches_System_der_Schweiz"},
+{"kind":"url","name":"Verbände – Historisches Lexikon der Schweiz (HLS)","url":"https://hls-dhs-dss.ch/de/articles/016417/"},
+{"kind":"url","name":"Interessengruppen – Historisches Lexikon der Schweiz (HLS)","url":"https://hls-dhs-dss.ch/de/articles/017364/"}]},
+"groups":[{"title":"Parteien und Interessengruppen","blocks":[{
+"title":"Wer hat politischen Einfluss in der Schweiz?","emoji":"🤝","lernziele":["geschichte-38"],
+"sources":[{"source":1,"location":"Politische Parteien; Exekutive; Legislative; Volksrechte"},{"source":2,"location":"Das Verbandssystem; Gründung der Spitzenverbände; Blütezeit der Verbände"},{"source":3,"location":"Interessengruppen (ganzer Artikel)"}],
+"overview":[
+"In der Schweiz entscheiden nicht nur Bundesrat und Parlament. **Parteien** und **Verbände** prägen die Politik stark. Parteien sind dezentral aufgebaut: Vereine in Gemeinden und Kantonen schliessen sich zu nationalen Parteien zusammen.",
+"Im Bundesrat sitzen 2026 sieben Mitglieder aus vier Parteien: **SVP, FDP und SP** mit je zwei Sitzen, **Die Mitte** mit einem Sitz.",
+"Verbände sind freiwillige, dauerhafte Zusammenschlüsse. Sie vertreten die Interessen ihrer Mitglieder. Ganz oben stehen vier **Spitzenverbände**: economiesuisse (früher SHIV), Gewerbeverband (SGV), Bauernverband (SBV) und Gewerkschaftsbund (SGB).",
+"Verbände treten meist nicht selbst zu Wahlen an. Sie wirken als **Lobbyisten** bei nahestehenden Parteien. Ihre wichtigsten Kanäle: Expertenkommissionen, **Vernehmlassung** und die Drohung mit dem Referendum.",
+"Das Parlament ist ein Milizparlament. Formell gilt das Instruktionsverbot. Trotzdem sind viele Parlamentarier in der Praxis mit **Interessengruppen** verbunden."],
+"intro":{"hook":"Ein Gesetz ist noch gar nicht im Parlament – und die Verbände haben schon mitverhandelt.","why":"Wer die Schweizer Politik verstehen will, muss wissen, wer im Hintergrund mitredet. Das kommt an der Matura oft als Anwendungsfrage.","goals":["Du kannst die wichtigsten Parteien und Spitzenverbände benennen.","Du kannst erklären, über welche Kanäle Verbände Einfluss nehmen.","Du kannst Parteien und Interessengruppen klar unterscheiden."]},
+"keyPoints":[
+"Bundesrat 2026: SVP 2, FDP 2, SP 2, Die Mitte 1 Sitz.",
+"Parteien sind dezentral organisiert: lokale und kantonale Vereine bilden die nationale Partei.",
+"Vier Spitzenverbände: economiesuisse, Gewerbeverband, Bauernverband, Gewerkschaftsbund.",
+"Verbände kandidieren meist nicht selbst, sondern lobbyieren bei nahestehenden Parteien.",
+"Wichtigste Einflusskanäle: vorparlamentarische Phase (Expertenkommissionen, Vernehmlassung), Referendum, Volksinitiative.",
+"Die Referendumsdrohung eines Verbands wog oft schwerer als die einer Partei – wegen der grösseren Mittel."],
+"examples":[
+{"concept":"Spitzenverband der Wirtschaft","example":"economiesuisse entstand im Jahr 2000 aus der Fusion des SHIV mit der Wirtschaftsförderung."},
+{"concept":"Vorparlamentarische Phase","example":"Bei der AHV handelten Verbandsvertreter in Expertenkommissionen Kompromisse aus, bevor das Parlament überhaupt beriet."},
+{"concept":"Referendumsdrohung","example":"Ein Verband kann 50'000 Unterschriften in 100 Tagen sammeln. Allein diese Möglichkeit zwingt Bundesrat und Parlament, ihn früh einzubinden."},
+{"concept":"Neue Interessengruppen","example":"Ab den 1960er-Jahren kamen Gruppen wie WWF, Greenpeace und der VCS (1979) dazu – vor allem in der Umweltpolitik."}],
+"story":{"title":"Ein Gesetz auf dem Weg","setting":"Du machst ein Praktikum in der Bundesverwaltung in Bern. Ein neues Wirtschaftsgesetz wird vorbereitet.","ending":"Das Gesetz kommt durch – weil die wichtigen Kräfte früh eingebunden wurden. Du verstehst jetzt: Schweizer Politik ist Verhandeln mit vielen Akteuren.","scenes":[
+{"heading":"Die Expertenkommission","narration":["Dein Chef stellt eine Expertenkommission zusammen. Am Tisch sitzen Vertreter von Arbeitgebern und Gewerkschaften.","Sie suchen schon jetzt einen Kompromiss. Das Parlament hat das Gesetz noch gar nicht gesehen."],"challenge":{"prompt":"Wie nennt man diese Phase?","options":["Parlamentarische Phase","Vorparlamentarische Phase","Referendumsphase"],"answer":1,"explain":"Vor der Beratung im Parlament liegt die vorparlamentarische Phase. Hier hatten Verbände historisch den grössten Einfluss."}},
+{"heading":"Die Vernehmlassung","narration":["Der Entwurf geht in die Vernehmlassung. Du verschickst ihn an Kantone, Parteien und Verbände.","Nach einigen Wochen liegen die Stellungnahmen auf deinem Pult."],"challenge":{"prompt":"Wer gehört NICHT zu den typischen Adressaten?","options":["Die Kantone","Die Spitzenverbände","Ein einzelner Bürger ohne Organisation"],"answer":2,"explain":"Eingeladen werden Kantone, Parteien, Verbände und interessierte Kreise – organisierte Akteure."}},
+{"heading":"Die Drohung","narration":["Ein Spitzenverband schreibt: «Ändert ihr Artikel 3 nicht, ergreifen wir das Referendum.»","Dein Chef nimmt das sehr ernst."],"challenge":{"prompt":"Warum wiegt diese Drohung so schwer?","options":["Verbände haben grosse Mittel und können 50'000 Unterschriften sammeln","Verbände haben ein Vetorecht im Bundesrat","Verbände stellen die Mehrheit im Ständerat"],"answer":0,"explain":"Verbände haben viele Mitglieder und Ressourcen. Ihre Referendumsdrohung wog oft mehr als jene der Parteien."}},
+{"heading":"Im Parlament","narration":["Das Gesetz kommt ins Parlament. In der Kommission sitzt eine Nationalrätin, die zugleich Funktionärin des Bauernverbands ist.","Sie ist nicht als Verband gewählt worden, sondern über eine Partei."],"challenge":{"prompt":"Wie kommen Verbandsinteressen typischerweise ins Parlament?","options":["Verbände treten mit eigenen Listen zu Wahlen an","Nahestehende Parteien helfen Verbandsvertretern zu Sitzen","Der Bundesrat ernennt Verbandsvertreter"],"answer":1,"explain":"Verbände kandidieren selten selbst. Parteien helfen ihren wichtigsten Verbänden zu Parlamentssitzen."}}]},
+"terms":[
+{"term":"Interessengruppe","definition":"Organisation, die die Interessen ihrer Mitglieder gegenüber Staat und Politik vertritt; meist als Verein organisiert."},
+{"term":"Verband","definition":"Freiwilliger, dauerhafter Zusammenschluss von Personen, Firmen oder Körperschaften zur Interessenvertretung."},
+{"term":"Spitzenverband","definition":"Dachorganisation an der Spitze des Verbandssystems, z. B. economiesuisse, SGV, SBV, SGB."},
+{"term":"Vernehmlassung","definition":"Verfahren, in dem Kantone, Parteien und Verbände zu einem Entwurf Stellung nehmen, bevor er ins Parlament geht."},
+{"term":"Vorparlamentarische Phase","definition":"Phase der Gesetzgebung vor der Parlamentsberatung, mit Expertenkommissionen und Vernehmlassung."},
+{"term":"Lobbying","definition":"Gezielte Einflussnahme von Interessengruppen auf Politikerinnen und Parteien."},
+{"term":"Milizparlament","definition":"Parlament, dessen Mitglieder ihr Mandat nicht hauptberuflich ausüben."}],
+"facts":[
+{"statement":"economiesuisse entstand im Jahr 2000 aus einer Fusion des SHIV mit der Wirtschaftsförderung.","isTrue":true,"explain":"Genau so: SHIV und Wirtschaftsförderung fusionierten 2000."},
+{"statement":"Verbände treten in der Schweiz regelmässig mit eigenen Listen zu Nationalratswahlen an.","isTrue":false,"explain":"Verbände kandidieren meist nicht selbst. Sie lobbyieren bei nahestehenden Parteien."},
+{"statement":"Der Schweizerische Bauernverband wurde 1897 gegründet.","isTrue":true,"explain":"Der SBV entstand 1897, auch um ein subventioniertes Sekretariat zu erhalten."},
+{"statement":"Im Bundesrat hat 2026 die SP drei Sitze.","isTrue":false,"explain":"SVP, FDP und SP haben je zwei Sitze, Die Mitte einen."},
+{"statement":"Die vorparlamentarische Phase war historisch das wichtigste Einflussfeld der Verbände.","isTrue":true,"explain":"Dort verhandelten Verbandsfunktionäre Kompromisse in Expertenkommissionen."},
+{"statement":"Die Gewerkschaften waren in der Blütezeit der Verbände die stärksten Partner im System.","isTrue":false,"explain":"Die Gewerkschaften blieben Juniorpartner."},
+{"statement":"Schweizer Parteien sind dezentral aus Gemeinde- und Kantonsparteien aufgebaut.","isTrue":true,"explain":"Lokale und kantonale Vereine schliessen sich zu nationalen Parteien zusammen."},
+{"statement":"Für ein fakultatives Referendum braucht es 100'000 Unterschriften.","isTrue":false,"explain":"Es braucht 50'000 Unterschriften in 100 Tagen. 100'000 gelten für die Volksinitiative."}],
+"quiz":[
+{"question":"Welche Organisation ist KEIN Spitzenverband?","options":["Schweizerischer Gewerbeverband","Greenpeace","Schweizerischer Bauernverband","economiesuisse"],"answer":1,"explain":"Greenpeace gehört zu den neueren Bewegungen. Die vier Spitzenverbände sind economiesuisse, SGV, SBV, SGB."},
+{"question":"Wie viele Sitze hat Die Mitte 2026 im Bundesrat?","options":["Zwei","Drei","Null","Einen"],"answer":3,"explain":"Die Mitte hat einen Sitz, SVP, FDP und SP je zwei."},
+{"question":"Was war der Vorgänger von economiesuisse?","options":["SHIV","SGB","SGV","VCS"],"answer":0,"explain":"Der Schweizerische Handels- und Industrieverein (SHIV) fusionierte 2000 zu economiesuisse."},
+{"question":"Welche Rechtsform haben die meisten Verbände?","options":["Aktiengesellschaft","Stiftung","Verein","Genossenschaft"],"answer":2,"explain":"Die meisten Verbände sind als Vereine organisiert."},
+{"question":"Was legte der Wirtschaftsartikel von 1947 fest?","options":["Verbände erhalten Sitze im Bundesrat","Wirtschaftsorganisationen werden vor Ausführungsgesetzen angehört","Gewerkschaften werden verboten","Parteien müssen Verbände finanzieren"],"answer":1,"explain":"Die zuständigen Wirtschaftsorganisationen müssen angehört werden und können beim Vollzug mitwirken."},
+{"question":"Warum kam die Referendumsdrohung von Verbänden oft stärker an als jene von Parteien?","options":["Verbände hatten mehr Ressourcen","Verbände durften mehr Unterschriften sammeln","Parteien dürfen kein Referendum ergreifen","Verbände haben ein Vetorecht"],"answer":0,"explain":"Wegen ihrer grösseren Mittel war ihre Drohung glaubwürdiger."}],
+"cloze":[
+{"sentence":"Im Bundesrat haben SVP, FDP und ___ 2026 je zwei Sitze.","answer":"SP","hint":"Sozialdemokraten"},
+{"sentence":"Bevor ein Entwurf ins Parlament geht, nehmen Kantone, Parteien und Verbände in der ___ Stellung.","answer":"Vernehmlassung","hint":"Konsultationsverfahren"},
+{"sentence":"Der Spitzenverband der Arbeitnehmenden heisst Schweizerischer ___ (SGB).","answer":"Gewerkschaftsbund","hint":"Arbeitnehmende"},
+{"sentence":"Verbände wirken meist als ___ bei nahestehenden Parteien.","answer":"Lobbyisten","hint":"Einflussnahme im Hintergrund"},
+{"sentence":"In der Blütezeit der Verbände blieben die Gewerkschaften ___.","answer":"Juniorpartner","hint":"nicht gleich stark"}],
+"sequences":[
+{"prompt":"Ordne die Gründungen der Verbände zeitlich (früheste zuerst).","items":["SHIV (1870)","Gewerbeverband SGV (1879)","Bauernverband SBV (1897)","Zentralverband der Arbeitgeber-Organisationen (1908)"]}],
+"exam":[
+{"question":"Ein Verband will ein Gesetz möglichst früh und wirksam prägen. Welcher Weg entspricht historisch am besten seiner Hauptstrategie?","options":["Eine eigene Liste für den Nationalrat aufstellen","Mitarbeit in Expertenkommissionen und Stellungnahme in der Vernehmlassung","Warten auf die Volksabstimmung","Direkt einen Bundesratssitz verlangen"],"answer":1,"explain":"Die vorparlamentarische Phase war das wichtigste Einflussfeld: Expertenkommissionen und Vernehmlassung."},
+{"question":"Warum binden Bundesrat und Verwaltung Spitzenverbände früh ein?","options":["Die Verfassung verlangt ihre Zustimmung zu jedem Gesetz","Sie stellen die Mehrheit im Parlament","Sonst droht ein Referendum, das ein ressourcenstarker Verband leicht ergreifen kann","Verbände wählen den Bundesrat"],"answer":2,"explain":"Die Referendumsdrohung zwingt zu Kompromissen. Ein Verband mit vielen Mitgliedern sammelt leicht 50'000 Unterschriften."},
+{"question":"Was unterscheidet eine Partei grundsätzlich von einem Verband?","options":["Parteien treten zu Wahlen an, Verbände meist nicht","Verbände sind dezentral, Parteien nie","Nur Verbände dürfen Initiativen lancieren","Parteien vertreten nie Interessen"],"answer":0,"explain":"Verbände kandidieren selten selbst. Sie wirken über nahestehende Parteien."},
+{"question":"Ein Nationalrat ist zugleich Verbandsfunktionär. Welches Merkmal des Schweizer Systems macht das möglich?","options":["Das Instruktionsverbot verlangt es","Das Milizparlament: Mandate werden nicht hauptberuflich ausgeübt","Verbände ernennen Parlamentarier","Der Bundesrat verteilt Sitze an Verbände"],"answer":1,"explain":"Im Milizparlament haben Mitglieder oft andere Tätigkeiten. Viele sind in der Praxis mit Interessengruppen verbunden."},
+{"question":"Welche Entwicklung schwächte ab den 1960er- bis 1990er-Jahren die grossen Verbände?","options":["Ein Verbot der Vernehmlassung","Die Abschaffung des Referendums","Neue Bewegungen wie WWF und VCS sowie die Internationalisierung der Wirtschaft","Die Auflösung aller Parteien"],"answer":2,"explain":"Neue soziale Bewegungen forderten die Verbände heraus. Mit der Internationalisierung verloren SBV, SGV und SGB an Einfluss."},
+{"question":"Eine Umweltorganisation, eine Mieterorganisation und der Gemeindeverband wollen mitreden. Was haben sie gemeinsam?","options":["Alle sind Spitzenverbände der Wirtschaft","Alle sind Parteien","Alle sind Gewerkschaften","Alle sind Interessengruppen, die z. B. über Vernehmlassung und Referendum Einfluss suchen"],"answer":3,"explain":"Interessengruppen gibt es in fast allen Lebensbereichen, auch öffentlich-rechtliche wie der Gemeindeverband."}]
+}]}]}

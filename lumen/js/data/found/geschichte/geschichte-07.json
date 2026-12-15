@@ -1,0 +1,81 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Von der Helvetik zum Bundesstaat (1798–1848)","emoji":"🇨🇭","summary":"Die Hauptetappen von der Helvetischen Republik über Mediation, Restauration und Regeneration bis zum Sonderbundskrieg und zur Bundesverfassung von 1848.","sources":[{"kind":"url","name":"Geschichte der Schweiz – Wikipedia","url":"https://de.wikipedia.org/wiki/Geschichte_der_Schweiz"}]},
+"groups":[{"title":"Schweizer Revolutionen 1798 und 1848","blocks":[{
+"title":"Von der Helvetik zum Bundesstaat","emoji":"🏛️","lernziele":["geschichte-07"],
+"sources":[{"source":1,"location":"Die «Franzosenzeit»: Helvetik und Médiation 1798–1814; Die Schweiz als Staatenbund 1814–1847; Sonderbundskrieg; Gründung des Bundesstaates"}],
+"overview":[
+"1798 marschieren **französische Truppen** ein. Die alte Eidgenossenschaft zerfällt. Frankreich gründet die **Helvetische Republik**. Sie ist ein zentraler Einheitsstaat nach französischem Vorbild. Die Kantone werden blosse Verwaltungsbezirke.",
+"Die Helvetik bleibt instabil. Zwischen 1799 und 1803 gibt es vier Staatsstreiche. 1802 ziehen die Franzosen ab, und es kommt zum **Stecklikrieg**: Unitarier (für den Einheitsstaat) gegen Föderalisten (für die alten Kantone).",
+"1803 greift Napoleon ein. Mit der **Mediationsakte** wird die Schweiz wieder ein Bund von Kantonen, jetzt 19. Neu dabei sind St. Gallen, Graubünden, Aargau, Thurgau, Tessin und Waadt. Bis 1813 bleibt die Schweiz aber von Frankreich abhängig.",
+"Am 7. August 1815 schliessen 22 Kantone den **Bundesvertrag**. Die Schweiz ist nun ein lockerer **Staatenbund**. Der Wiener Kongress anerkennt die Grenzen. Der Zweite Pariser Frieden legt die dauernde bewaffnete **Neutralität** fest. Ab 1830/31 bringt die **Regeneration** liberale Regierungen in vielen Mittellandkantonen.",
+"Konflikte zwischen Liberalen und Katholisch-Konservativen eskalieren. 1845 gründen sieben katholische Kantone den **Sonderbund**. Im **Sonderbundskrieg** (3.–28. November 1847) siegen die Tagsatzungstruppen unter General Dufour. Am 12. September 1848 tritt die **Bundesverfassung** in Kraft: Die Schweiz wird ein **Bundesstaat**."
+],
+"intro":{"hook":"In nur 50 Jahren wechselt die Schweiz viermal ihr politisches System – und endet mit dem Staat, in dem du heute lebst.","why":"Die Bundesverfassung von 1848 ist die Grundlage der modernen Schweiz. Wer die Etappen kennt, versteht, warum die Schweiz zugleich Bundesstaat und föderalistisch ist.","goals":["Du kannst die Hauptetappen von 1798 bis 1848 in der richtigen Reihenfolge nennen.","Du kannst Einheitsstaat, Staatenbund und Bundesstaat unterscheiden.","Du kannst erklären, wie der Sonderbundskrieg zum Bundesstaat führte."]},
+"keyPoints":[
+"1798: Frankreich besetzt die Schweiz und schafft die zentralistische **Helvetische Republik**.",
+"1803: Napoleons **Mediationsakte** macht die Schweiz wieder zu einem Bund von 19 Kantonen.",
+"1815: Der **Bundesvertrag** von 22 Kantonen schafft einen Staatenbund mit starker Kantonshoheit (Restauration).",
+"1830/31: In der **Regeneration** setzen sich in vielen Kantonen liberale Systeme durch.",
+"1845/1847: Sieben katholische Kantone bilden den **Sonderbund** und verlieren den Sonderbundskrieg.",
+"1848: Die **Bundesverfassung** macht die Schweiz zum Bundesstaat; Bern wird Bundesstadt."
+],
+"examples":[
+{"concept":"Einheitsstaat (Helvetik)","example":"Stell dir vor, dein Kanton wäre nur noch ein Bezirk wie ein französisches Département. Alles wird zentral entschieden. Genau das passierte 1798."},
+{"concept":"Staatenbund (1815–1847)","example":"Wie eine WG mit eigenen Kassen: Jeder Kanton hat sein eigenes Militär, eigene Währung und eigene Zölle. Gemeinsam beraten sie nur an der Tagsatzung."},
+{"concept":"Tagsatzung als Wanderparlament","example":"Die Tagsatzung tagte jährlich abwechselnd in Zürich, Bern und Luzern. Sogar die Kanzlei zog jedes Jahr mit um."},
+{"concept":"Bundesstaat (1848)","example":"Die Kantone bleiben bestehen, aber es gibt eine gemeinsame Regierung, den Bundesrat. Der erste Bundesrat wird am 16. November 1848 gewählt."}
+],
+"story":{"title":"Fünfzig Jahre im Zeitraffer","setting":"Du bist Schreiber in Aarau und erlebst die Umbrüche von 1798 bis 1848 aus nächster Nähe.","ending":"1848 hältst du die neue Bundesverfassung in der Hand. Aus dem Chaos der Helvetik ist ein stabiler Bundesstaat geworden.",
+"scenes":[
+{"heading":"1798: Fremde Truppen","narration":["Französische Soldaten marschieren ein. Aarau wird Hauptstadt eines neuen Staates. Dein Kanton soll nur noch ein Verwaltungsbezirk sein."],"challenge":{"prompt":"Welche Staatsform entsteht gerade?","options":["Ein lockerer Staatenbund","Ein zentralistischer Einheitsstaat","Ein föderalistischer Bundesstaat"],"answer":1,"explain":"Die Helvetische Republik war ein Einheitsstaat nach französischem Vorbild."}},
+{"heading":"1802: Stöcke statt Gesetze","narration":["Die Franzosen ziehen ab. Sofort gehen Anhänger der alten Kantone auf die Regierung los. Man nennt es den Stecklikrieg."],"challenge":{"prompt":"Wer kämpft hier gegeneinander?","options":["Katholiken gegen Reformierte","Liberale gegen Demokraten","Unitarier gegen Föderalisten"],"answer":2,"explain":"Im Stecklikrieg standen sich Unitarier (Einheitsstaat) und Föderalisten (alte Kantone) gegenüber."}},
+{"heading":"1803: Ein Brief aus Paris","narration":["Napoleon hat Schweizer Politiker nach Paris geholt. Zurück kommt eine neue Ordnung. Aarau ist jetzt Hauptort des neuen Kantons Aargau."],"challenge":{"prompt":"Wie heisst diese neue Ordnung?","options":["Mediationsakte","Bundesvertrag","Bundesverfassung"],"answer":0,"explain":"Die Mediationsakte von 1803 schuf wieder einen Bund von 19 Kantonen."}},
+{"heading":"1841: Klöster werden aufgehoben","narration":["Der Grosse Rat des Aargaus beschliesst, alle Klöster aufzuheben, auch Muri. Katholische Kantone sind empört."],"challenge":{"prompt":"Warum ist dieser Beschluss eidgenössisch heikel?","options":["Er verletzt die Mediationsakte","Er verletzt den Bundesvertrag von 1815","Er verletzt die Bundesverfassung"],"answer":1,"explain":"Die Aufhebung verstiess gegen den Bundesvertrag von 1815 und verschärfte die konfessionellen Spannungen."}},
+{"heading":"1847: Krieg im November","narration":["Sieben katholische Kantone haben sich zusammengeschlossen. Die Tagsatzungsmehrheit will diesen Bund auflösen. General Dufour führt die Truppen. Nach 25 Tagen ist alles vorbei."],"challenge":{"prompt":"Was ist die wichtigste Folge dieses Sieges?","options":["Die Rückkehr zur Helvetischen Republik","Die Abschaffung aller Kantone","Der Weg zum Bundesstaat von 1848"],"answer":2,"explain":"Der Sieg im Sonderbundskrieg machte den Weg frei für die Bundesverfassung von 1848."}}
+]},
+"terms":[
+{"term":"Helvetische Republik","definition":"Zentralistischer Einheitsstaat 1798–1803, von Frankreich geschaffen."},
+{"term":"Mediationsakte","definition":"Verfassung von 1803, von Napoleon vermittelt; Bund von 19 Kantonen."},
+{"term":"Bundesvertrag","definition":"Vertrag von 22 Kantonen vom 7. August 1815; Grundlage des Staatenbunds bis 1848."},
+{"term":"Tagsatzung","definition":"Zentrales Organ des Staatenbunds; tagte abwechselnd in Zürich, Bern und Luzern."},
+{"term":"Regeneration","definition":"Liberale Umgestaltung vieler Kantone ab 1830/31."},
+{"term":"Sonderbund","definition":"Bündnis von sieben katholischen Kantonen ab 1845: Luzern, Uri, Schwyz, Unterwalden, Zug, Freiburg, Wallis."},
+{"term":"Bundesstaat","definition":"Staatsform seit 1848: Kantone mit gemeinsamer Bundesregierung und Bundesparlament."}
+],
+"facts":[
+{"statement":"Die Helvetische Republik war ein zentralistischer Einheitsstaat.","isTrue":true,"explain":"Sie war nach französischem Vorbild gebaut; die Kantone wurden Verwaltungsbezirke."},
+{"statement":"Die Mediationsakte schuf 1803 einen Bund von 22 Kantonen.","isTrue":false,"explain":"Es waren 19 Kantone. 22 Kantone gab es erst mit dem Bundesvertrag von 1815."},
+{"statement":"Der Zweite Pariser Frieden von 1815 legte die dauernde bewaffnete Neutralität der Schweiz fest.","isTrue":true,"explain":"Der Frieden vom 20. November 1815 schrieb diese Neutralität fest."},
+{"statement":"Im Staatenbund nach 1815 hatte der Bund die Hoheit über Militär, Währung und Zölle.","isTrue":false,"explain":"Diese Hoheit lag wieder bei den Kantonen."},
+{"statement":"Der Sonderbundskrieg dauerte vom 3. bis 28. November 1847.","isTrue":true,"explain":"Er dauerte nicht einmal einen Monat."},
+{"statement":"Der Sonderbund bestand aus sieben reformierten Kantonen.","isTrue":false,"explain":"Es waren sieben katholische Kantone."},
+{"statement":"Die Bundesverfassung trat am 12. September 1848 in Kraft.","isTrue":true,"explain":"Damit wurde die Schweiz vom Staatenbund zum Bundesstaat."},
+{"statement":"Alle Kantone stimmten 1848 der Bundesverfassung zu.","isTrue":false,"explain":"Mehrere Kantone lehnten ab, z. B. Uri, Schwyz, Zug, Tessin und Wallis. Insgesamt sagten rund 72,8 % Ja."}
+],
+"quiz":[
+{"question":"Wer schuf 1798 die Helvetische Republik?","options":["Österreich","Frankreich","Die Tagsatzung","Preussen"],"answer":1,"explain":"Französische Truppen besetzten die Schweiz und errichteten die Helvetische Republik."},
+{"question":"Welcher Kanton kam 1803 mit der Mediationsakte neu hinzu?","options":["Genf","Wallis","Neuenburg","Thurgau"],"answer":3,"explain":"Neu waren St. Gallen, Graubünden, Aargau, Thurgau, Tessin und Waadt. Genf, Wallis und Neuenburg kamen 1815."},
+{"question":"Was beschreibt die Restauration nach 1815?","options":["Die Kantone erhalten weitgehende Selbständigkeit","Ein zentraler Einheitsstaat entsteht","Der Bundesrat wird eingeführt","Die Schweiz wird französisches Département"],"answer":0,"explain":"Der Bundesvertrag gab den Kantonen weitreichende Unabhängigkeit."},
+{"question":"Wer führte die Tagsatzungstruppen im Sonderbundskrieg?","options":["Frédéric-César de La Harpe","Napoleon Bonaparte","General Henri Dufour","Ioannis Kapodistrias"],"answer":2,"explain":"General Henri Dufour war Oberbefehlshaber."},
+{"question":"Welche Stadt wurde 1848 Bundesstadt?","options":["Zürich","Luzern","Aarau","Bern"],"answer":3,"explain":"Bern wurde Bundesstadt. Aarau war Hauptstadt der Helvetik."},
+{"question":"Was war die Regeneration?","options":["Die Rückkehr der Aristokraten an die Macht","Die liberale Umgestaltung vieler Kantone ab 1830/31","Der Wiederaufbau nach dem Sonderbundskrieg","Die Neutralitätserklärung von 1815"],"answer":1,"explain":"Liberale Bewegungen brachen ab 1830/31 die aristokratische Vorherrschaft in vielen Mittellandkantonen."}
+],
+"cloze":[
+{"sentence":"1798 entstand mit der ___ ein zentralistischer Einheitsstaat.","answer":"Helvetischen Republik","hint":"Name des Staates 1798–1803"},
+{"sentence":"Napoleon erliess 1803 die ___, die 19 Kantone vereinte.","answer":"Mediationsakte","hint":"Vermittlung"},
+{"sentence":"Der Bundesvertrag von 1815 machte die Schweiz zu einem ___.","answer":"Staatenbund","hint":"Lockerer Bund souveräner Kantone"},
+{"sentence":"Im Sonderbundskrieg 1847 führte General ___ die Tagsatzungstruppen.","answer":"Dufour","hint":"Henri ..."},
+{"sentence":"Mit der Bundesverfassung von 1848 wurde die Schweiz ein ___.","answer":"Bundesstaat","hint":"Gegenteil zu Staatenbund"}
+],
+"sequences":[
+{"prompt":"Ordne die Etappen chronologisch.","items":["Helvetische Republik","Mediationsakte","Bundesvertrag","Regeneration","Sonderbundskrieg","Bundesverfassung"]}
+],
+"exam":[
+{"question":"Warum scheiterte die Helvetische Republik vor allem?","options":["Sie wurde von Österreich militärisch besiegt","Der Einheitsstaat hatte wenig Rückhalt; es gab Staatsstreiche und den Stecklikrieg","Die Tagsatzung löste sie per Mehrheitsbeschluss auf","Sie ging im Sonderbundskrieg unter"],"answer":1,"explain":"Vier Staatsstreiche 1799–1803 und der Stecklikrieg zeigen die Instabilität; die Unitarier hatten wenig Unterstützung im Volk."},
+{"question":"Was unterscheidet den Bundesvertrag von 1815 am deutlichsten von der Bundesverfassung von 1848?","options":["1815 gab es noch keine Kantone","1815 entstand ein Einheitsstaat, 1848 ein Staatenbund","1815 Staatenbund mit kantonaler Hoheit über Militär, Währung und Zölle; 1848 Bundesstaat mit Bundesrat","1848 wurden die Kantone abgeschafft"],"answer":2,"explain":"1815 blieben die Kantone weitgehend souverän. 1848 entstand ein Bundesstaat mit föderalistischer Struktur."},
+{"question":"Welche Kette von Ereignissen führte direkt zum Sonderbundskrieg?","options":["Aargauer Klosterstreit, Freischarenzüge, Gründung des Sonderbunds","Stecklikrieg, Mediationsakte, Wiener Kongress","Napoleonhandel, Regeneration, Helvetik","Bundesverfassung, Wahl des Bundesrats, Sonderbund"],"answer":0,"explain":"Klosterstreit (1841) und Freischarenzüge (1844/45) verschärften die konfessionellen Spannungen; 1845 folgte der Sonderbund."},
+{"question":"Ein Kanton lehnt 1848 die Bundesverfassung ab. Welcher passt?","options":["Zürich","Bern","Aargau","Schwyz"],"answer":3,"explain":"Schwyz gehörte zu den Nein-Kantonen, wie Uri, Obwalden, Nidwalden, Zug, Appenzell Innerrhoden, Tessin und Wallis."},
+{"question":"Warum gilt die Mediationszeit (1803–1813) nicht als echte Unabhängigkeit?","options":["Die Schweiz war faktisch ein Vasallenstaat Frankreichs","Die Schweiz gehörte zu Österreich","Es gab keine Kantone","Der Bundesrat regierte zentral"],"answer":0,"explain":"Bis 1813 war die Schweiz von Frankreich abhängig; Schweizer Truppen kämpften z. B. im Russlandfeldzug 1812."},
+{"question":"Welche Aussage zur Bundesverfassung von 1848 stimmt?","options":["Sie wurde nach dem Wiener Kongress von den Grossmächten diktiert","Frauen und Männer stimmten gemeinsam ab","Sie wurde mit rund 72,8 % Ja angenommen; nur Männer stimmten ab","Sie führte den Staatenbund ein"],"answer":2,"explain":"In kantonalen Abstimmungen im Juli und August 1848 sagten 145 584 Männer Ja (72,8 %)."}
+]
+}]}]}

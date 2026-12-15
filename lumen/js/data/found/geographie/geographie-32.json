@@ -1,0 +1,233 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Typen der Agrarwirtschaft: intensiv, extensiv, selbstversorgend, marktorientiert",
+    "emoji": "🌾",
+    "summary": "Landwirtschaft lässt sich auf zwei Achsen ordnen. Erstens nach dem Einsatz pro Fläche: intensiv (viel Betriebsmittel und/oder Arbeit pro Hektar, hohe Flächenproduktivität) oder extensiv (wenig Einsatz pro Fläche, grosse Flächen, tiefere Flächenproduktivität). Zweitens nach dem Ziel: Subsistenzwirtschaft produziert für den eigenen Bedarf, marktorientierte Landwirtschaft für den Verkauf und Gewinn. Dazwischen liegt die Semi-Subsistenz.",
+    "sources": [
+      { "kind": "url", "name": "Landwirtschaft – Wikipedia", "url": "https://de.wikipedia.org/wiki/Landwirtschaft" },
+      { "kind": "url", "name": "Subsistenzwirtschaft • einfach erklärt · Studyflix", "url": "https://studyflix.de/erdkunde/subsistenzwirtschaft-6518" }
+    ]
+  },
+  "groups": [ {
+    "title": "Typen der Agrarwirtschaft",
+    "blocks": [
+      {
+        "title": "Intensive und extensive Landwirtschaft",
+        "emoji": "🚜",
+        "lernziele": ["geographie-32"],
+        "sources": [ { "source": 1, "location": "Abschnitt Bewirtschaftungsformen: extensive und intensive Landwirtschaft" } ],
+        "overview": [
+          "Die Frage lautet: **Wie viel** wird pro Hektar hineingesteckt? Gemeint sind Betriebsmittel wie Dünger, Pflanzenschutz und Saatgut sowie Arbeit.",
+          "**Extensive** Landwirtschaft setzt wenig davon pro Fläche ein. Sie braucht meist grosse Flächen, oft Grossgrundbesitz. Der Ertrag pro Fläche (Flächenproduktivität) ist tiefer.",
+          "**Intensive** Landwirtschaft setzt viel Betriebsmittel und/oder viel Arbeit pro Fläche ein. Die Flächenproduktivität ist relativ hoch. Typische Schritte zur Intensivierung sind Bewässerung, Entwässerung, Rodung, Terrassierung und Mineraldüngung.",
+          "Die Grenze zwischen beiden ist **nicht fix**. Sie hängt von Region und Betrachter ab."
+        ],
+        "intro": {
+          "hook": "Ein Hirte zieht mit seiner Herde über riesige Weiden. Ein Bauer bewässert, terrassiert und düngt ein kleines Feld. Wer von beiden wirtschaftet intensiv?",
+          "why": "Intensiv und extensiv sind Grundbegriffe, um Agrarräume weltweit zu vergleichen und ihre Folgen für die Umwelt zu beurteilen.",
+          "goals": [
+            "Du kannst intensive und extensive Landwirtschaft über den Einsatz pro Fläche definieren.",
+            "Du kannst Beispiele für extensive Systeme nennen.",
+            "Du kannst typische Merkmale der Intensivierung erkennen.",
+            "Du kannst die ökologischen Folgen beider Formen vergleichen."
+          ]
+        },
+        "keyPoints": [
+          "Massstab ist der Einsatz **pro Flächeneinheit**: Betriebsmittel (Dünger, Pflanzenschutz, Saatgut) und/oder Arbeit.",
+          "Extensiv: wenig Einsatz pro Fläche, meist grosse Flächen, tiefere Flächenproduktivität.",
+          "Intensiv: viel Einsatz pro Fläche, relativ hohe Flächenproduktivität.",
+          "Fast alle traditionellen Landwirtschaftssysteme sind extensiv; sie sichern Anfang des 21. Jahrhunderts noch die Existenz von über 40 % der Weltbevölkerung.",
+          "Beispiele extensiv: Fernweidewirtschaft, Wanderfeldbau, Sammelkultur, mobile Tierhaltung (Nomadismus).",
+          "Merkmale der Intensivierung: Bewässerung, Entwässerung, Rodung, Terrassierung, Mineraldüngung.",
+          "Traditionelle extensive Systeme wirkten meist positiv auf die Artenvielfalt; moderne intensive Formen wirken oft negativer auf Ökosysteme und Artenvielfalt."
+        ],
+        "examples": [
+          { "concept": "Extensiv: Fernweidewirtschaft", "example": "Herden weiden auf sehr grossen Flächen. Pro Hektar wird kaum Dünger oder Arbeit eingesetzt." },
+          { "concept": "Extensiv: Wanderfeldbau", "example": "Felder werden genutzt und später wieder verlassen. Typisch für traditionelle Systeme." },
+          { "concept": "Extensiv: mobile Tierhaltung", "example": "Historisch eng mit dem Nomadismus verbunden, auch in saisonalen Formen." },
+          { "concept": "Intensiv: Eingriffe in die Natur", "example": "Ein Hang wird terrassiert und bewässert, der Boden mit Mineraldünger versorgt. So steigt der Ertrag pro Fläche." },
+          { "concept": "Intensiv: Veredelungsbetriebe", "example": "Betriebe mit Schwerpunkt Schweinemast und Geflügel gelten als intensive Veredelungsbetriebe." },
+          { "concept": "Kulturlandschaft durch extensive Nutzung", "example": "Heiden und Almen in Mitteleuropa sind durch menschliche Nutzung entstanden. Auch extensive Nutzung verändert Ökosysteme." }
+        ],
+        "story": {
+          "title": "Zwei Höfe, eine Frage",
+          "setting": "Du arbeitest für ein Geographie-Projekt und besuchst verschiedene Landwirtschaftsbetriebe.",
+          "ending": "Du kannst jetzt jeden Betrieb danach einordnen, wie viel er pro Hektar einsetzt.",
+          "scenes": [
+            { "heading": "Die riesige Weide", "narration": ["Du triffst eine Hirtin. Ihre Herde zieht über eine riesige Fläche. Dünger? Keiner. Zusätzliche Arbeit pro Hektar? Kaum."],
+              "challenge": { "prompt": "Wie ordnest du diese Fernweidewirtschaft ein?", "options": ["Intensiv, weil die Fläche so gross ist", "Extensiv, weil pro Fläche wenig eingesetzt wird", "Weder noch"], "answer": 1, "explain": "Massgebend ist der Einsatz pro Fläche. Der ist hier gering, also extensiv.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Der terrassierte Hang", "narration": ["Am nächsten Tag siehst du einen steilen Hang. Er wurde terrassiert, wird bewässert und mit Mineraldünger versorgt."],
+              "challenge": { "prompt": "Was zeigen diese Massnahmen an?", "options": ["Den Übergang zu intensiver Nutzung", "Eine Rückkehr zur Sammelkultur", "Wanderfeldbau"], "answer": 0, "explain": "Terrassierung, Bewässerung und Mineraldüngung sind typische Merkmale der Intensivierung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Die Ertragsfrage", "narration": ["Du vergleichst die beiden Betriebe. Der terrassierte Hang liefert pro Hektar deutlich mehr."],
+              "challenge": { "prompt": "Welche Grösse ist bei intensiver Nutzung relativ hoch?", "options": ["Die Betriebsfläche", "Die Flächenproduktivität", "Der Anteil Brachland"], "answer": 1, "explain": "Intensive Landwirtschaft hat eine relativ hohe Flächenproduktivität, also Ertrag pro Fläche.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Die Alm", "narration": ["Zum Schluss wanderst du über eine Alm. Die Bäuerin erklärt: Ohne Beweidung gäbe es diese offene Landschaft nicht."],
+              "challenge": { "prompt": "Was lernst du daraus?", "options": ["Extensive Nutzung verändert Ökosysteme nie", "Auch extensive Nutzung formt Kulturlandschaften", "Almen sind unberührte Natur"], "answer": 1, "explain": "Heiden und Almen sind Kulturlandschaften. Jeder Eingriff verändert Ökosysteme.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Die Bilanz", "narration": ["Für deinen Bericht vergleichst du die Folgen für die Artenvielfalt."],
+              "challenge": { "prompt": "Welche Aussage passt zur Quelle?", "options": ["Moderne intensive Formen wirken oft negativer auf die Artenvielfalt", "Intensive Formen fördern immer die Artenvielfalt", "Beide Formen wirken gleich"], "answer": 0, "explain": "Traditionelle extensive Systeme wirkten meist positiv, moderne intensive oft negativer auf Ökosysteme und Artenvielfalt.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+          ]
+        },
+        "terms": [
+          { "term": "Extensive Landwirtschaft", "definition": "Bewirtschaftung mit geringem Einsatz von Betriebsmitteln und/oder Arbeit pro Fläche; meist grosse Flächen, tiefere Flächenproduktivität." },
+          { "term": "Intensive Landwirtschaft", "definition": "Bewirtschaftung mit hohem Einsatz von Betriebsmitteln und/oder Arbeit pro Fläche; relativ hohe Flächenproduktivität." },
+          { "term": "Flächenproduktivität", "definition": "Ertrag pro Flächeneinheit." },
+          { "term": "Betriebsmittel", "definition": "Ertragssteigernde Mittel wie Dünger, Pflanzenschutzmittel und Saatgut." },
+          { "term": "Fernweidewirtschaft", "definition": "Extensive Weidenutzung über grosse Distanzen und Flächen." },
+          { "term": "Wanderfeldbau", "definition": "Traditionelles, extensives System, bei dem Anbauflächen wechseln." },
+          { "term": "Mobile Tierhaltung", "definition": "Extensive Tierhaltung, historisch eng mit dem Nomadismus verbunden, auch saisonal." },
+          { "term": "Kulturlandschaft", "definition": "Durch menschliche Nutzung geprägte Landschaft, z. B. Heiden und Almen in Mitteleuropa." }
+        ],
+        "facts": [
+          { "statement": "Ob Landwirtschaft intensiv oder extensiv ist, entscheidet der Einsatz pro Fläche.", "isTrue": true, "explain": "Gemessen wird der Einsatz von Betriebsmitteln und/oder Arbeit pro Flächeneinheit." },
+          { "statement": "Extensive Landwirtschaft hat eine höhere Flächenproduktivität als intensive.", "isTrue": false, "explain": "Umgekehrt: Extensive Landwirtschaft hat eine tiefere Flächenproduktivität." },
+          { "statement": "Fast alle traditionellen Landwirtschaftssysteme sind extensiv.", "isTrue": true, "explain": "Das hält die Quelle ausdrücklich fest." },
+          { "statement": "Bewässerung und Terrassierung sind Merkmale der Extensivierung.", "isTrue": false, "explain": "Sie sind typische Merkmale des Übergangs zur intensiven Nutzung." },
+          { "statement": "Intensive Landwirtschaft kann auch durch viel Arbeit pro Fläche entstehen, nicht nur durch Dünger.", "isTrue": true, "explain": "Definiert ist sie durch hohe Betriebsmittel und/oder viel Arbeit pro Fläche." },
+          { "statement": "Wanderfeldbau ist ein Beispiel für intensive Landwirtschaft.", "isTrue": false, "explain": "Wanderfeldbau gehört zu den extensiven Systemen." },
+          { "statement": "Die Grenze zwischen intensiv und extensiv ist weltweit genau festgelegt.", "isTrue": false, "explain": "Die Grenze ist nicht fix; sie variiert nach Region und Betrachter." },
+          { "statement": "Extensive Landwirtschaft findet meist auf grossen Flächen statt.", "isTrue": true, "explain": "Grosse Flächen werden mit wenig Aufwand bewirtschaftet, oft im Grossgrundbesitz." },
+          { "statement": "Extensive Nutzung verändert Ökosysteme nicht.", "isTrue": false, "explain": "Auch sie kann Ökosysteme stark verändern, z. B. sind Heiden und Almen Kulturlandschaften." },
+          { "statement": "Intensive Landwirtschaft war historisch oft mit Kleinbauern verbunden.", "isTrue": true, "explain": "Heute ist sie aber nicht mehr auf kleine Flächen beschränkt." }
+        ],
+        "quiz": [
+          { "question": "Was kennzeichnet extensive Landwirtschaft?", "options": ["Viel Dünger pro Hektar", "Wenig Betriebsmittel und/oder Arbeit pro Fläche", "Immer kleine Felder", "Hohe Flächenproduktivität"], "answer": 1, "explain": "Extensiv heisst: geringer Einsatz pro Fläche." },
+          { "question": "Welches System ist extensiv?", "options": ["Terrassierter, bewässerter Hang", "Schweinemast-Betrieb", "Fernweidewirtschaft", "Mineralgedüngtes Feld"], "answer": 2, "explain": "Fernweidewirtschaft gehört zu den extensiven Systemen." },
+          { "question": "Welche Massnahme ist ein Merkmal der Intensivierung?", "options": ["Brache", "Entwässerung", "Sammeln", "Nomadismus"], "answer": 1, "explain": "Entwässerung gehört wie Bewässerung, Rodung, Terrassierung und Mineraldüngung dazu." },
+          { "question": "Was ist bei intensiver Landwirtschaft relativ hoch?", "options": ["Flächenproduktivität", "Betriebsfläche", "Brachanteil", "Wanderdistanz"], "answer": 0, "explain": "Intensive Nutzung bringt viel Ertrag pro Fläche." },
+          { "question": "Wie viel der Weltbevölkerung lebt Anfang des 21. Jahrhunderts noch von traditionellen, extensiven Systemen?", "options": ["Unter 5 %", "Etwa 10 %", "Über 40 %", "Über 90 %"], "answer": 2, "explain": "Laut Quelle sichern sie die Existenz von über 40 % der Weltbevölkerung." },
+          { "question": "Welche Wirkung haben moderne intensive Formen laut Quelle oft?", "options": ["Sie fördern die Artenvielfalt stark", "Sie wirken negativer auf Ökosysteme und Artenvielfalt", "Sie haben keine Wirkung", "Sie schaffen Almen"], "answer": 1, "explain": "Moderne intensive Formen wirken oft negativer als traditionelle extensive." },
+          { "question": "Womit ist mobile Tierhaltung historisch eng verbunden?", "options": ["Mit dem Nomadismus", "Mit Gewächshäusern", "Mit Veredelungsbetrieben", "Mit Terrassierung"], "answer": 0, "explain": "Mobile Tierhaltung ist historisch eng mit dem Nomadismus verbunden." }
+        ],
+        "cloze": [
+          { "sentence": "Extensive Landwirtschaft hat eine tiefere ___ als intensive.", "answer": "Flächenproduktivität", "hint": "Ertrag pro Fläche" },
+          { "sentence": "Intensive Landwirtschaft setzt viel Betriebsmittel und/oder viel ___ pro Fläche ein.", "answer": "Arbeit", "hint": "Neben Dünger und Saatgut" },
+          { "sentence": "Extensive Landwirtschaft findet meist auf ___ Flächen statt.", "answer": "grossen", "hint": "Gegenteil von klein" },
+          { "sentence": "Fast alle ___ Landwirtschaftssysteme sind extensiv.", "answer": "traditionellen", "hint": "Alt, überliefert" },
+          { "sentence": "Mobile Tierhaltung ist historisch eng mit dem ___ verbunden.", "answer": "Nomadismus", "hint": "Umherziehende Hirten" },
+          { "sentence": "Heiden und Almen sind ___, die durch menschliche Nutzung entstanden sind.", "answer": "Kulturlandschaften", "hint": "Gegenteil von Naturlandschaft" }
+        ],
+        "sequences": [],
+        "exam": [
+          { "question": "Ein Betrieb hat wenig Land, setzt aber sehr viel Handarbeit pro Hektar ein und kaum Dünger. Wie ist er einzuordnen?", "options": ["Extensiv, weil wenig Dünger eingesetzt wird", "Intensiv, weil viel Arbeit pro Fläche eingesetzt wird", "Extensiv, weil die Fläche klein ist", "Nicht einordnebar"], "answer": 1, "explain": "Intensiv bedeutet viel Betriebsmittel und/oder viel Arbeit pro Fläche." },
+          { "question": "Welche Kombination beschreibt extensive Landwirtschaft korrekt?", "options": ["Kleine Fläche, hoher Einsatz, hohe Flächenproduktivität", "Grosse Fläche, geringer Einsatz, tiefere Flächenproduktivität", "Grosse Fläche, hoher Einsatz, hohe Flächenproduktivität", "Kleine Fläche, geringer Einsatz, hohe Flächenproduktivität"], "answer": 1, "explain": "Extensiv: meist grosse Flächen, wenig Einsatz pro Fläche, tiefere Flächenproduktivität." },
+          { "question": "Welche Liste enthält nur Merkmale des Übergangs zur intensiven Nutzung?", "options": ["Bewässerung, Rodung, Mineraldüngung", "Sammeln, Bewässerung, Wanderfeldbau", "Nomadismus, Terrassierung, Brache", "Fernweide, Entwässerung, Sammeln"], "answer": 0, "explain": "Bewässerung, Entwässerung, Rodung, Terrassierung und Mineraldüngung sind die genannten Merkmale." },
+          { "question": "Warum ist die Aussage «extensiv = umweltneutral» falsch?", "options": ["Weil extensive Systeme immer Dünger brauchen", "Weil auch extensive Nutzung Ökosysteme stark verändern kann", "Weil extensive Nutzung nur in Städten vorkommt", "Weil extensive Nutzung verboten ist"], "answer": 1, "explain": "Heiden und Almen zeigen: Auch extensive Nutzung schafft Kulturlandschaften." },
+          { "question": "Weshalb ist die Einteilung intensiv/extensiv nicht absolut?", "options": ["Weil die Grenze je nach Region und Betrachter variiert", "Weil es nur intensive Landwirtschaft gibt", "Weil Ertrag nicht messbar ist", "Weil sie nur für Tierhaltung gilt"], "answer": 0, "explain": "Die Quelle betont, dass die Grenze nicht fix ist." },
+          { "question": "In welchem Zusammenhang werden «intensiv» und «extensiv» laut Quelle auch unscharf verwendet?", "options": ["Für Stadt und Land", "Für biologische und konventionelle Landwirtschaft", "Für Export und Import", "Für Sommer und Winter"], "answer": 1, "explain": "Die Begriffe werden auch weniger präzise für den Gegensatz Bio und konventionell gebraucht." },
+          { "question": "Ein Betrieb lebt vor allem von Schweinemast und Geflügel. Zu welchem Betriebstyp gehört er?", "options": ["Sammelkultur", "Intensiver Veredelungsbetrieb", "Fernweidewirtschaft", "Wanderfeldbau"], "answer": 1, "explain": "Betriebe mit Schwerpunkt Schweinemast und Geflügel heissen Veredelungsbetriebe." },
+          { "question": "Welche Aussage zur Geschichte ist korrekt?", "options": ["Intensive Landwirtschaft war historisch mit Grossgrundbesitz verbunden", "Intensive Landwirtschaft war historisch mit Kleinbauern verbunden, ist heute aber nicht mehr auf kleine Flächen beschränkt", "Extensive Landwirtschaft gibt es erst seit 1950", "Traditionelle Systeme waren meist intensiv"], "answer": 1, "explain": "Historisch kleinbäuerlich, heute nicht mehr auf kleine Flächen beschränkt." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Selbstversorgend oder marktorientiert",
+        "emoji": "🧺",
+        "lernziele": ["geographie-32"],
+        "sources": [ { "source": 2, "location": "Definition, Merkmale, Vergleich mit Marktorientierung, Verbreitung" } ],
+        "overview": [
+          "Hier lautet die Frage: **Für wen** wird produziert?",
+          "**Subsistenzwirtschaft** (Selbstversorgungswirtschaft) produziert für den eigenen Bedarf einer Familie oder kleinen Gemeinschaft. Die Produkte werden nicht verkauft.",
+          "**Marktorientierte** Landwirtschaft produziert für den Verkauf. Ziel ist Gewinnmaximierung, oft mit grossen Maschinen, Kunstdünger, Pestiziden und Monokulturen.",
+          "Dazwischen liegt die **Semi-Subsistenz**: Man versorgt sich selbst und verkauft Überschüsse in der Region."
+        ],
+        "intro": {
+          "hook": "Rund 40 % der Weltbevölkerung leben heute in Subsistenzwirtschaft. Was heisst es, fast alles selbst herzustellen?",
+          "why": "Der Unterschied zwischen Selbstversorgung und Marktproduktion erklärt viel über Entwicklungsstand, Armut und Umweltfolgen in verschiedenen Weltregionen.",
+          "goals": [
+            "Du kannst Subsistenzwirtschaft, Semi-Subsistenz und marktorientierte Landwirtschaft unterscheiden.",
+            "Du kannst Food Crops und Cash Crops erklären.",
+            "Du kannst Vor- und Nachteile beider Formen vergleichen.",
+            "Du kannst die Verbreitung der Subsistenzwirtschaft beschreiben."
+          ]
+        },
+        "keyPoints": [
+          "Subsistenzwirtschaft: Produktion für den **Eigenbedarf** einer Familie oder kleinen Gemeinschaft.",
+          "Dazu gehören neben Ackerbau und Viehhaltung auch Jagen, Sammeln, Fischen und das Herstellen von Kleidung.",
+          "Werden mehr als 25 % der Güter zugekauft, gilt es nicht mehr als Subsistenzwirtschaft.",
+          "Semi-Subsistenz: Selbstversorgung plus Verkauf von Überschüssen in der Region.",
+          "Marktorientierte Landwirtschaft: Ziel Gewinnmaximierung; Maschinen, Kunstdünger, Pestizide, oft Monokulturen; laut Studyflix zur intensiven Landwirtschaft gehörend.",
+          "Subsistenzwirtschaft arbeitet traditionell, ohne Maschinen und Pestizide, mit geringem Einsatz und Ertrag; sie gilt daher als extensiv.",
+          "Je entwickelter ein Land, desto weniger Subsistenzwirtschaft."
+        ],
+        "examples": [
+          { "concept": "Food Crops", "example": "Pflanzen, die eine Familie für den eigenen Haushalt anbaut." },
+          { "concept": "Cash Crops", "example": "Pflanzen, die vor allem angebaut werden, um Geld zu verdienen." },
+          { "concept": "Semi-Subsistenz in Europa", "example": "Vor allem im Süden und Osten Europas, z. B. in Portugal, Spanien, Italien, Rumänien oder Griechenland." },
+          { "concept": "Monokultur", "example": "Eine einzige Kulturpflanze auf einem grossen Feld: hoher Ertrag pro Fläche, aber der Boden wird ausgelaugt und braucht mehr Dünger und Pestizide." },
+          { "concept": "Anteil Subsistenz an der Agrarproduktion", "example": "Afrika über 50 %, Lateinamerika 30–40 %, Deutschland 11 %, USA 3 %." },
+          { "concept": "Trend in Industrieländern", "example": "Menschen bauen aus Nachhaltigkeitsgründen selbst Gemüse an oder machen in Gemeinschaftsgärten mit." }
+        ],
+        "story": {
+          "title": "Ein Jahr auf zwei Höfen",
+          "setting": "Du verbringst ein Austauschjahr: zuerst bei einer Kleinbauernfamilie, dann auf einem grossen Marktbetrieb.",
+          "ending": "Du kannst jetzt erklären, wofür ein Betrieb produziert und was daraus folgt.",
+          "scenes": [
+            { "heading": "Alles selbst gemacht", "narration": ["Die Familie baut Mais an, hält Ziegen und fischt im Fluss. Verkauft wird fast nichts. Nur Werkzeug und Kochgeschirr werden gekauft."],
+              "challenge": { "prompt": "Welche Wirtschaftsform ist das?", "options": ["Marktorientierte Landwirtschaft", "Subsistenzwirtschaft", "Agrobusiness"], "answer": 1, "explain": "Produktion für den Eigenbedarf ist Subsistenzwirtschaft. Etwas Zukauf ist erlaubt, solange er unter 25 % bleibt.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Der Überschuss", "narration": ["Die Ernte ist gut. Die Familie verkauft den Überschuss auf dem lokalen Markt."],
+              "challenge": { "prompt": "Wie nennt man diese Form?", "options": ["Semi-Subsistenz", "Monokultur", "Reine Marktorientierung"], "answer": 0, "explain": "Selbstversorgung plus lokaler Verkauf von Überschüssen ist Semi-Subsistenz.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Das schlechte Jahr", "narration": ["Im nächsten Jahr bleibt der Regen aus. Die Ernte fällt fast ganz aus."],
+              "challenge": { "prompt": "Welcher Nachteil der Subsistenzwirtschaft zeigt sich?", "options": ["Abhängigkeit vom Weltmarkt", "Das Überleben hängt direkt von der Ernte ab", "Zu viele Pestizide"], "answer": 1, "explain": "Bei Missernten drohen Hunger, weil die Familie von der eigenen Ernte lebt.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Das riesige Feld", "narration": ["Auf dem Marktbetrieb wächst eine einzige Pflanze auf einem riesigen Feld. Maschinen, Kunstdünger und Pestizide sind im Einsatz."],
+              "challenge": { "prompt": "Was ist ein Nachteil dieser Monokultur?", "options": ["Sehr tiefer Ertrag", "Der Boden wird ausgelaugt", "Kein Verkauf möglich"], "answer": 1, "explain": "Monokulturen bringen hohen Ertrag, laugen aber den Boden aus und brauchen mehr Dünger und Pestizide.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } },
+            { "heading": "Der Vergleich", "narration": ["Für deinen Bericht vergleichst du die Abhängigkeiten beider Höfe."],
+              "challenge": { "prompt": "Wovon ist der Marktbetrieb vor allem abhängig?", "options": ["Nur vom eigenen Bedarf", "Von Ertrag und internationalen Märkten", "Von Jagd und Fischfang"], "answer": 1, "explain": "Marktorientierte Betriebe hängen von Ertrag und internationalen Märkten ab.", "exercise": { "kind": "none", "exprs": [], "vars": [] } } }
+          ]
+        },
+        "terms": [
+          { "term": "Subsistenzwirtschaft", "definition": "Vor allem landwirtschaftliche Wirtschaftsform zur Selbstversorgung einer Familie oder kleinen Gemeinschaft; auch Selbstversorgungswirtschaft genannt." },
+          { "term": "Subsistenz", "definition": "Lebensunterhalt, Existenzsicherung, oft durch Eigenproduktion statt Kauf und Verkauf." },
+          { "term": "Semi-Subsistenz", "definition": "Selbstversorgung, bei der zusätzlich Überschüsse in der Region verkauft werden." },
+          { "term": "Marktorientierte Landwirtschaft", "definition": "Landwirtschaft, die für den Verkauf produziert und Gewinnmaximierung anstrebt." },
+          { "term": "Food Crops", "definition": "Pflanzen, die für den eigenen Haushalt angebaut werden." },
+          { "term": "Cash Crops", "definition": "Pflanzen, die vor allem für den Verkauf angebaut werden." },
+          { "term": "Monokultur", "definition": "Anbau einer einzigen Kulturpflanze auf einer grossen Fläche." },
+          { "term": "Wanderfeldbau", "definition": "Verbreitete Anbaumethode innerhalb der Subsistenzwirtschaft." }
+        ],
+        "facts": [
+          { "statement": "Subsistenzwirtschaft produziert vor allem für den eigenen Bedarf.", "isTrue": true, "explain": "Ziel ist die Selbstversorgung einer Familie oder kleinen Gemeinschaft." },
+          { "statement": "In der Subsistenzwirtschaft wird nie etwas gekauft.", "isTrue": false, "explain": "Werkzeug oder Kochgeschirr wird oft gekauft; erst über 25 % Zukauf gilt es nicht mehr als Subsistenz." },
+          { "statement": "Bei der Semi-Subsistenz werden Überschüsse in der Region verkauft.", "isTrue": true, "explain": "Das unterscheidet sie von der reinen Subsistenzwirtschaft." },
+          { "statement": "Subsistenzwirtschaft gilt laut Studyflix als intensive Landwirtschaft.", "isTrue": false, "explain": "Wegen geringem Einsatz und Ertrag gilt sie als extensiv." },
+          { "statement": "Cash Crops werden vor allem angebaut, um Geld zu verdienen.", "isTrue": true, "explain": "Food Crops dienen dagegen dem eigenen Haushalt." },
+          { "statement": "Je entwickelter ein Land, desto mehr Subsistenzwirtschaft gibt es.", "isTrue": false, "explain": "Umgekehrt: Je entwickelter ein Land, desto weniger Subsistenzwirtschaft." },
+          { "statement": "Rund 40 % der Weltbevölkerung leben in Subsistenzwirtschaft.", "isTrue": true, "explain": "So gibt es Studyflix an." },
+          { "statement": "Monokulturen haben einen tiefen Ertrag pro Fläche.", "isTrue": false, "explain": "Sie haben einen hohen Ertrag pro Fläche, laugen aber den Boden aus." },
+          { "statement": "In den USA macht Subsistenz etwa 3 % der Agrarproduktion aus.", "isTrue": true, "explain": "Zum Vergleich: Afrika über 50 %, Deutschland 11 %." },
+          { "statement": "Marktorientierte Landwirtschaft gilt als besonders umweltfreundlich.", "isTrue": false, "explain": "Pestizide und Dünger schaden der Umwelt; Subsistenzwirtschaft gilt als umweltfreundlicher." }
+        ],
+        "quiz": [
+          { "question": "Was ist das Ziel der Subsistenzwirtschaft?", "options": ["Gewinnmaximierung", "Selbstversorgung", "Export", "Monokultur"], "answer": 1, "explain": "Subsistenzwirtschaft dient der Selbstversorgung." },
+          { "question": "Was unterscheidet Semi-Subsistenz von reiner Subsistenz?", "options": ["Überschüsse werden regional verkauft", "Es werden Maschinen eingesetzt", "Es wird nur exportiert", "Es gibt keine Tiere"], "answer": 0, "explain": "Bei Semi-Subsistenz werden Überschüsse lokal verkauft." },
+          { "question": "Ab welchem Zukaufanteil gilt es nicht mehr als Subsistenzwirtschaft?", "options": ["Über 5 %", "Über 10 %", "Über 25 %", "Über 50 %"], "answer": 2, "explain": "Übersteigt der Zukauf 25 %, ist es keine Subsistenzwirtschaft mehr." },
+          { "question": "Was sind Food Crops?", "options": ["Pflanzen für den Export", "Pflanzen für den eigenen Haushalt", "Futterpflanzen für Fabriken", "Pflanzen in Monokultur"], "answer": 1, "explain": "Food Crops ernähren den eigenen Haushalt." },
+          { "question": "Was ist typisch für marktorientierte Landwirtschaft?", "options": ["Keine Maschinen", "Grosse Maschinen, Kunstdünger, Pestizide", "Nur Jagd und Sammeln", "Tiefer Ertrag"], "answer": 1, "explain": "Sie setzt auf Technik und Betriebsmittel, um den Gewinn zu maximieren." },
+          { "question": "In welchem Kontinent ist der Subsistenzanteil an der Agrarproduktion am höchsten?", "options": ["Nordamerika", "Europa", "Lateinamerika", "Afrika"], "answer": 3, "explain": "Afrika: über 50 %." },
+          { "question": "Was ist ein Vorteil der Subsistenzwirtschaft?", "options": ["Hoher Ertrag", "Unabhängigkeit von Marktbedingungen", "Wenig körperliche Arbeit", "Kein Hungerrisiko"], "answer": 1, "explain": "Sie macht unabhängig von der Region und ihren Marktbedingungen." }
+        ],
+        "cloze": [
+          { "sentence": "Ein anderes Wort für Subsistenzwirtschaft ist ___.", "answer": "Selbstversorgungswirtschaft", "hint": "Man versorgt sich selbst." },
+          { "sentence": "Pflanzen, die vor allem zum Geldverdienen angebaut werden, heissen ___.", "answer": "Cash Crops", "hint": "Englisch, mit Geld" },
+          { "sentence": "Bei der ___ werden Überschüsse in der Region verkauft.", "answer": "Semi-Subsistenz", "hint": "Halb-Selbstversorgung" },
+          { "sentence": "Marktorientierte Landwirtschaft zielt auf ___.", "answer": "Gewinnmaximierung", "hint": "Möglichst viel verdienen" },
+          { "sentence": "Eine einzige Kulturpflanze auf einem grossen Feld nennt man ___.", "answer": "Monokultur", "hint": "mono = eins" },
+          { "sentence": "Wegen geringem Einsatz und Ertrag gilt die Subsistenzwirtschaft als ___ Landwirtschaft.", "answer": "extensive", "hint": "Gegenteil von intensiv" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne nach steigendem Subsistenzanteil an der Agrarproduktion.", "items": ["USA (3 %)", "Deutschland (11 %)", "Lateinamerika (30–40 %)", "Afrika (über 50 %)"] }
+        ],
+        "exam": [
+          { "question": "Eine Familie produziert fast alles selbst, kauft aber 30 % ihrer Güter zu. Wie ist das einzuordnen?", "options": ["Reine Subsistenzwirtschaft", "Nicht mehr Subsistenzwirtschaft, da über 25 % zugekauft wird", "Monokultur", "Sammelkultur"], "answer": 1, "explain": "Die Grenze liegt bei 25 % Zukauf." },
+          { "question": "Welche Zuordnung trifft laut Studyflix zu?", "options": ["Subsistenz = intensiv, Marktorientierung = extensiv", "Subsistenz = extensiv, Marktorientierung = intensiv", "Beide intensiv", "Beide extensiv"], "answer": 1, "explain": "Subsistenz: wenig Einsatz, tiefer Ertrag (extensiv); Marktorientierung gehört zur intensiven Landwirtschaft." },
+          { "question": "Welcher Vergleich ist korrekt?", "options": ["Subsistenz: hoher Ertrag; Markt: tiefer Ertrag", "Subsistenz: körperliche Arbeit; Markt: vor allem Maschinen", "Subsistenz: Gewinnmaximierung; Markt: Selbstversorgung", "Subsistenz: Pestizide; Markt: keine Pestizide"], "answer": 1, "explain": "Subsistenz beruht auf körperlicher Arbeit, Marktorientierung vor allem auf Maschinen." },
+          { "question": "Welche Probleme bedrohen die Subsistenzwirtschaft in Entwicklungsländern?", "options": ["Bevölkerungswachstum, Klimawandel, Armutskreislauf", "Zu viele Maschinen", "Überproduktion für den Export", "Zu tiefe Bodenpreise"], "answer": 0, "explain": "Studyflix nennt Übernutzung durch Bevölkerungswachstum, Dürren durch den Klimawandel und einen Armutskreislauf." },
+          { "question": "Wo findet man in Europa vor allem Semi-Subsistenz?", "options": ["Im Norden und Westen", "Im Süden und Osten", "Nur in Deutschland", "Nirgends"], "answer": 1, "explain": "Z. B. Portugal, Spanien, Italien, Slowenien, Bulgarien, Rumänien, Griechenland, Lettland, Litauen." },
+          { "question": "Warum hat eine Monokultur ökologische Nachteile?", "options": ["Sie bringt zu wenig Ertrag", "Sie laugt den Boden aus und braucht mehr Dünger und Pestizide", "Sie braucht keine Maschinen", "Sie ist nur in der Subsistenz verbreitet"], "answer": 1, "explain": "Hoher Ertrag, aber Bodenauslaugung und mehr Dünger- und Pestizideinsatz." },
+          { "question": "Wovon hängt eine Subsistenzfamilie am stärksten ab?", "options": ["Von internationalen Märkten", "Von der eigenen Ernte", "Von Exportpreisen", "Vom Aktienkurs"], "answer": 1, "explain": "Bei Missernten durch Wetter oder Naturkatastrophen drohen Hunger." },
+          { "question": "Wie viele Kleinbauern sind laut Studyflix akut von Hunger und Armut bedroht?", "options": ["Etwa 12 Millionen", "Etwa 120 Millionen", "Etwa 1,2 Milliarden", "Etwa 12 Milliarden"], "answer": 2, "explain": "Rund 1,2 Milliarden Kleinbauern sind akut bedroht." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

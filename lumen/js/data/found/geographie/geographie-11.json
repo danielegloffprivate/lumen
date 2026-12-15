@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Erdkräfte, Mensch und Wirtschaft","emoji":"🌋","summary":"Wie Naturkatastrophen, Bodenschätze und Standortfaktoren Menschen und Wirtschaft prägen.","sources":[
+{"kind":"url","name":"Naturkatastrophe – Wikipedia","url":"https://de.wikipedia.org/wiki/Naturkatastrophe"},
+{"kind":"url","name":"Bodenschatz – Wikipedia","url":"https://de.wikipedia.org/wiki/Bodenschatz"},
+{"kind":"url","name":"Standortfaktor – Wikipedia","url":"https://de.wikipedia.org/wiki/Standortfaktor"}]},
+"groups":[{"title":"Erdkräfte und ihre Folgen","blocks":[{
+"title":"Naturkatastrophen, Bodenschätze, Standortfaktoren","emoji":"🌋","lernziele":["geographie-11"],
+"sources":[{"source":1,"location":"Definition, Arten, Auswirkungen"},{"source":2,"location":"Begriff, Bedeutung, Abbau"},{"source":3,"location":"Harte und weiche Standortfaktoren"}],
+"overview":[
+"Ein Naturereignis ist noch keine Katastrophe. Zur **Naturkatastrophe** wird es erst, wenn es Menschen und ihre Lebensweise trifft. Ein Erdbeben in leerer Wüste bleibt ein Ereignis.",
+"Manche Katastrophen kommen aus dem Erdinnern: **Erdbeben**, Vulkanausbrüche, Tsunamis. Andere sind **gravitative Massenbewegungen** an der Oberfläche: Bergstürze, Erdrutsche, Muren, Lawinen. Sie dauern Sekunden bis Jahrzehnte.",
+"Die Schäden wachsen. Laut Weltbank stiegen die jährlichen Kosten von **14 auf über 140 Milliarden** US-Dollar (1976–1985 vs. 2005–2014). Ein Grund: Mehr Menschen leben an gefährdeten Küsten und Flüssen, und es gibt mehr Sachwerte.",
+"Die Erde liefert auch Reichtum. **Bodenschätze** sind mineralische Rohstoffe in natürlichen Lagerstätten – fest, flüssig oder gasförmig. Sie zählen nur, wenn sich der Abbau lohnt. Sie sind **nicht erneuerbar**.",
+"Wo sich Firmen ansiedeln, hängt von **Standortfaktoren** ab. Harte Faktoren sind messbar, etwa Rohstoffe, Verkehr oder Kühlwasser. Weiche Faktoren wie Kultur oder Image lassen sich nicht in Kosten rechnen."],
+"intro":{"hook":"Dieselbe Erde, die Haiti 2010 mit einem Beben verwüstete, macht Russland mit Erdgas reich.","why":"Erdkräfte entscheiden mit, wo Menschen sterben, wo Geld entsteht und wo Firmen bauen.","goals":["Du kannst Naturkatastrophen nach Ursache einteilen.","Du kannst erklären, was einen Bodenschatz wirtschaftlich macht.","Du kannst harte und weiche Standortfaktoren unterscheiden."]},
+"keyPoints":[
+"Naturkatastrophe = Naturereignis, das Menschen und ihre Lebensweise trifft.",
+"Aus dem Erdinnern: Erdbeben, Vulkanausbrüche, Tsunamis. Gravitativ: Bergsturz, Erdrutsch, Mure, Lawine.",
+"Schäden steigen, weil mehr Menschen und Werte in Risikogebieten liegen.",
+"Bodenschatz = mineralischer Rohstoff in einer Lagerstätte, dessen Abbau billiger ist als sein Marktwert.",
+"Bodenschätze sind nicht erneuerbar; seltene wie Gold oder Platin können knapp und teurer werden.",
+"Harte Standortfaktoren sind messbar, weiche nicht."],
+"examples":[
+{"concept":"Naturereignis vs. Katastrophe","example":"Das Erdbeben in Haiti 2010 traf dicht besiedeltes Gebiet: über 222.000 Tote."},
+{"concept":"Tsunami","example":"Das Erdbeben im Indischen Ozean 2004 forderte über 225.000 Tote."},
+{"concept":"Bodenschätze als Reichtum","example":"Russland hat laut einer Schätzung von 2022 Bodenschätze im Wert von 65,4 Billionen Euro, etwa Erdgas und seltene Erden."},
+{"concept":"Harter Standortfaktor","example":"Ein Kraftwerk braucht Kühlwasser. Ohne Fluss in der Nähe geht es nicht."}],
+"story":{"title":"Die Beraterin der Erdkräfte","setting":"Du arbeitest als junge Beraterin in einem Planungsbüro. Kunden fragen dich, wo Gefahren lauern und wo sich Investitionen lohnen.","ending":"Du hast Gefahren, Rohstoffe und Standorte richtig eingeschätzt. Dein Büro vertraut dir die nächsten Projekte an.",
+"scenes":[
+{"heading":"Beben in der Wüste","narration":["Ein Seismograf meldet ein starkes Beben. Es liegt mitten in einer menschenleeren Wüste. Niemand wird verletzt, nichts wird zerstört."],"challenge":{"prompt":"Ist das eine Naturkatastrophe?","options":["Ja, jedes starke Beben ist eine Katastrophe.","Nein, es ist ein Naturereignis, weil keine Menschen betroffen sind.","Nein, weil Erdbeben nie Katastrophen sind."],"answer":1,"explain":"Erst wenn Menschen und ihre Lebensweise getroffen werden, wird ein Naturereignis zur Katastrophe."}},
+{"heading":"Der Hang über dem Dorf","narration":["Ein Bergdorf liegt unter einem steilen, brüchigen Hang. Nach Starkregen rutscht Schutt mit Wasser talwärts."],"challenge":{"prompt":"Zu welcher Gruppe gehört diese Gefahr?","options":["Gravitative Massenbewegung (Mure)","Extraterrestrisches Ereignis","Vulkanausbruch"],"answer":0,"explain":"Muren, Bergstürze und Erdrutsche sind gravitative Massenbewegungen."}},
+{"heading":"Warum die Schäden wachsen","narration":["Ein Versicherer zeigt dir: Die jährlichen Katastrophenkosten sind stark gestiegen. Er fragt nach dem Grund."],"challenge":{"prompt":"Welche Erklärung passt zur Quelle?","options":["Die Erde bebt heute viel häufiger als früher.","Es gibt keine Erklärung dafür.","Mehr Menschen und Sachwerte liegen an gefährdeten Küsten und Flüssen."],"answer":2,"explain":"Bevölkerungswachstum, mehr Sachwerte und Besiedlung gefährdeter Gebiete erhöhen die Schäden."}},
+{"heading":"Das Goldvorkommen","narration":["Eine Firma findet Gold tief im Fels. Der Abbau würde mehr kosten, als das Gold auf dem Markt bringt."],"challenge":{"prompt":"Ist das wirtschaftlich ein Bodenschatz?","options":["Ja, Gold ist immer ein Bodenschatz.","Nein, denn die Abbaukosten liegen über dem Marktwert.","Ja, solange es fest ist."],"answer":1,"explain":"Ein Bodenschatz setzt voraus, dass die Gewinnungskosten unter dem Marktwert liegen."}},
+{"heading":"Standort für ein Kraftwerk","narration":["Ein Energieversorger will ein Kraftwerk bauen. Ort A hat ein schönes Kulturangebot. Ort B liegt an einem grossen Fluss."],"challenge":{"prompt":"Welcher Faktor ist hier unabdingbar?","options":["Das Kulturangebot (weicher Faktor)","Das Image der Stadt","Kühlwasser vom Fluss (harter Faktor)"],"answer":2,"explain":"Kühlwasser ist ein harter Faktor und für ein Kraftwerk unabdingbar."}}]},
+"terms":[
+{"term":"Naturkatastrophe","definition":"Natürliche Veränderung von Erdoberfläche oder Atmosphäre mit verheerenden Folgen für Menschen."},
+{"term":"Gravitative Massenbewegung","definition":"Abwärtsbewegung von Fels, Schutt, Eis oder Schnee, z. B. Bergsturz, Mure, Lawine."},
+{"term":"Bodenschatz","definition":"Mineralischer Rohstoff (fest, flüssig, gasförmig) in einer Lagerstätte, dessen Abbau sich lohnt; Wasser zählt nicht dazu."},
+{"term":"Prospektion","definition":"Suche nach neuen Lagerstätten."},
+{"term":"Exploration","definition":"Weitere Erkundung und Erschliessung von Lagerstätten für den Bergbau."},
+{"term":"Harter Standortfaktor","definition":"Messbarer Faktor wie Steuern, Verkehrsanbindung, Rohstoffe oder Arbeitskräfte."},
+{"term":"Weicher Standortfaktor","definition":"Nicht in Kosten rechenbarer Faktor wie Kulturangebot, Image oder Wohnumfeld."}],
+"facts":[
+{"statement":"Ein Naturereignis wird erst zur Katastrophe, wenn es Menschen trifft.","isTrue":true,"explain":"Genau das unterscheidet Ereignis und Katastrophe."},
+{"statement":"Lawinen und Muren sind gravitative Massenbewegungen.","isTrue":true,"explain":"Sie zählen zu den Massenbewegungen."},
+{"statement":"Bodenschätze sind erneuerbare Rohstoffe.","isTrue":false,"explain":"Bodenschätze sind nicht erneuerbar."},
+{"statement":"Wasser gilt nach dem deutschen Bundesberggesetz als Bodenschatz.","isTrue":false,"explain":"Wasser ist ausdrücklich ausgenommen."},
+{"statement":"Weiche Standortfaktoren lassen sich direkt in die Kostenrechnung einbauen.","isTrue":false,"explain":"Das gilt für harte Faktoren; weiche lassen sich nicht in Kosten rechnen."},
+{"statement":"Erdöl ist ein flüssiger Bodenschatz.","isTrue":true,"explain":"Bodenschätze können fest, flüssig oder gasförmig sein."},
+{"statement":"Laut EM-DAT waren von 1900 bis 2003 die meisten grossen Katastrophen geologischen Ursprungs.","isTrue":false,"explain":"57 % waren Wetterkatastrophen, unter 20 % geologisch."},
+{"statement":"Die Todesrate durch Naturkatastrophen ist seit dem frühen 20. Jahrhundert gestiegen.","isTrue":false,"explain":"Sie ist deutlich gesunken, obwohl die Schäden in Geld steigen."}],
+"quiz":[
+{"question":"Welches Ereignis stammt aus dem Erdinnern?","options":["Lawine","Vulkanausbruch","Hagel","Hitzewelle"],"answer":1,"explain":"Vulkanausbrüche, Erdbeben und Tsunamis gehen auf Vorgänge im Erdinnern zurück."},
+{"question":"Wann gilt ein Rohstoffvorkommen als Bodenschatz?","options":["Wenn es glänzt","Wenn es an Land liegt","Wenn der Abbau billiger ist als sein Marktwert","Wenn es aus Metall besteht"],"answer":2,"explain":"Wirtschaftlicher Wert ist Voraussetzung."},
+{"question":"Welcher Faktor ist ein weicher Standortfaktor?","options":["Kulturangebot","Gewerbesteuer","Verkehrsanbindung","Lohnniveau"],"answer":0,"explain":"Kultur gehört zu den weichen, nicht in Kosten rechenbaren Faktoren."},
+{"question":"Welche zwei Abbauformen nennt die Quelle?","options":["Prospektion und Exploration","Tagebau und Untertagebau","Bohrung und Sprengung","Seifen und Erze"],"answer":1,"explain":"Rohstoffe werden im Tagebau oder Untertagebau gewonnen."},
+{"question":"Was verstärkt laut Quelle Katastrophenschäden?","options":["Weniger Sachwerte","Rückgang der Bevölkerung","Besiedlung gefährdeter Küsten","Weniger versiegelte Flächen"],"answer":2,"explain":"Siedlungen in Risikogebieten erhöhen die Schäden."},
+{"question":"Welches Ereignis forderte über 225.000 Tote?","options":["Elbehochwasser 2002","Hitzewelle 2003","Erdbeben von Kōbe 1995","Erdbeben im Indischen Ozean 2004"],"answer":3,"explain":"Das Beben und der Tsunami 2004 im Indischen Ozean."}],
+"cloze":[
+{"sentence":"Die Suche nach neuen Lagerstätten heisst ___.","answer":"Prospektion","hint":"Beginnt mit P"},
+{"sentence":"Muren und Bergstürze sind gravitative ___.","answer":"Massenbewegungen","hint":"Masse in Bewegung"},
+{"sentence":"Bodenschätze kommen in natürlichen Ablagerungen vor, den ___.","answer":"Lagerstätten","hint":"Ort, wo etwas lagert"},
+{"sentence":"Messbare Standortfaktoren nennt man ___ Standortfaktoren.","answer":"harte","hint":"Gegenteil von weich"},
+{"sentence":"Weil Bodenschätze nicht ___ sind, können seltene Rohstoffe knapp werden.","answer":"erneuerbar","hint":"Wachsen nicht nach"}],
+"sequences":[{"prompt":"Ordne die Schritte vom Rohstoff zur Nutzung.","items":["Prospektion: neue Lagerstätte suchen","Exploration: Lagerstätte erkunden und erschliessen","Abbau im Tagebau oder Untertagebau","Verkauf des Rohstoffs"]}],
+"exam":[
+{"question":"Ein gleich starkes Erdbeben trifft einmal eine Megastadt und einmal ein unbewohntes Gebirge. Was erklärt den Unterschied am besten?","options":["Die Stärke des Bebens","Nur die Tiefe des Erdbebenherds","Die Uhrzeit","Ob Menschen, Gebäude und Werte betroffen sind"],"answer":3,"explain":"Erst die Betroffenheit von Menschen macht ein Ereignis zur Katastrophe."},
+{"question":"Der Goldpreis steigt stark. Was kann mit einem bisher unrentablen Vorkommen passieren?","options":["Es wird zum Bodenschatz, weil der Marktwert nun über den Kosten liegt.","Es verschwindet.","Es wird erneuerbar.","Es wird zu Wasser."],"answer":0,"explain":"Bodenschatz ist, was sich wirtschaftlich gewinnen lässt."},
+{"question":"Die Zahl der Todesopfer sinkt, die Schadenskosten steigen. Wie passt das zusammen?","options":["Katastrophen werden schwächer.","Es gibt mehr Sachwerte und mehr Menschen in Risikogebieten, aber besseren Schutz.","Die Statistik ist falsch.","Es gibt keine Erdbeben mehr."],"answer":1,"explain":"Mehr Werte erhöhen Kosten; die Todesrate ist seit dem frühen 20. Jahrhundert gesunken."},
+{"question":"Eine Gemeinde kann Rohstoffe und Verkehrslage kaum ändern. Worauf setzt ihre Wirtschaftsförderung laut Quelle zunehmend?","options":["Auf neue Lagerstätten","Auf die Verlegung von Flüssen","Auf weiche Standortfaktoren","Auf höhere Steuern"],"answer":2,"explain":"Harte Faktoren sind kaum beeinflussbar, daher rücken weiche Faktoren in den Fokus."},
+{"question":"Für welche Branche ist Klima ein harter Standortfaktor?","options":["Softwarefirma","Tourismus","Versicherung","Onlinehandel"],"answer":1,"explain":"Klima zählt als harter Faktor, wenn es das Unternehmen direkt betrifft, etwa Agrar oder Tourismus."},
+{"question":"Warum können Gold, Platin und seltene Erden langfristig teurer werden?","options":["Sie wachsen langsam nach.","Sie sind erneuerbar.","Sie kommen nur im Meerwasser vor.","Sie sind nicht erneuerbar und kommen nur in geringen Mengen vor."],"answer":3,"explain":"Geringe, nicht erneuerbare Vorkommen führen zu Knappheit."}]
+}]}]}

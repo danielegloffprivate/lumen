@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Musikvortrag: Form und Kontext deines Stücks","emoji":"🎼","summary":"Wie du die Form deines Vortragsstücks erkennst, benennst und in Stil und Epoche einordnest.","sources":[
+{"kind":"url","name":"Formschemata und Formungsprinzipien – Lernhelfer Schülerlexikon Musik","url":"https://www.lernhelfer.de/schuelerlexikon/musik/artikel/formschemata-und-formungsprinzipien"},
+{"kind":"url","name":"Musikanalyse – Wikipedia","url":"https://de.wikipedia.org/wiki/Musikanalyse"}]},
+"groups":[{"title":"Form und Kontext des Vortragsstücks","blocks":[{
+"title":"Dein Stück verstehen: Form, Bausteine, Epoche","emoji":"🎼","lernziele":["musik-04"],
+"sources":[{"source":1,"location":"Formale Mittel, Liedformen, Rondo, Variation, Form in Stilen und Epochen"},{"source":2,"location":"Formanalyse und Vorgehen"}],
+"overview":[
+"Musik läuft für Hörende nur in **eine Richtung**. Darum braucht sie Orientierung. Diese Orientierung heisst Form.",
+"Form ist mehr als ein Schema. Sie zeigt, wie Teile **zusammenhängen**, aufeinander folgen und welche Aufgabe sie haben.",
+"Der Komponist arbeitet mit **Erinnerung** und **Erwartung**. Erinnerung: Wiederholung und Variante. Erwartung: Verschiedenheit, Kontrast und Beziehungslosigkeit.",
+"Für die Analyse gehst du **vom Groben zum Feinen**. Zuerst Zäsuren und Kadenzen, dann Themen, Taktgruppen und Motive. Das hilft auch beim **Auswendiglernen**.",
+"Form hängt vom Stil ab. Polyphone Musik bis Mitte 18. Jahrhundert setzt auf **Fortspinnung**. Homophone Musik des 18. und 19. Jahrhunderts baut auf symmetrische Sätze und Perioden."],
+"intro":{"hook":"Stell dir vor, du spielst dein Stück auswendig – und weisst genau, wo du bist, weil du seinen Bauplan kennst.","why":"Am Musikvortrag sollst du erklären können, wie dein Stück gebaut ist und woher es kommt. Wer die Form kennt, spielt sicherer und gestaltet bewusster.","goals":["Du kannst die Form deines Stücks mit Buchstaben beschreiben (z. B. A–B–A).","Du kannst Motiv, Thema, Satz und Periode unterscheiden.","Du kannst dein Stück anhand seiner Formprinzipien einer Stilepoche zuordnen."]},
+"keyPoints":[
+"Wiederholung und Variante wecken Erinnerung; Verschiedenheit, Kontrast und Beziehungslosigkeit wecken Erwartung.",
+"Motiv = kleinste Einheit (mind. zwei Töne); Thema = markanter, klar abgegrenzter Hauptgedanke.",
+"Satz: Vordersatz endet mit Halbschluss (Dominante), Nachsatz mit Ganzschluss (Tonika).",
+"Wichtige Formen: Liedformen, Barform (A–A′–B), Rondo (A–B–A–C–A …), Variationen.",
+"Analyse vom Groben zum Feinen: Zäsuren und Kadenzen zuerst, dann Themen und Motive.",
+"Stil verrät Epoche: Fortspinnung (bis Mitte 18. Jh.), Periodik (18./19. Jh.), Zwölftonreihen (ab frühen 1920er-Jahren)."],
+"examples":[
+{"concept":"Einteilige Liedform","example":"„Kommt ein Vogel geflogen“ besteht aus einer einzigen achttaktigen Periode."},
+{"concept":"Barform","example":"Zwei gleiche Stollen, dann ein längerer, kontrastierender Abgesang: A–A′–B. Typisch für Minnesänger und Meistergesang."},
+{"concept":"Kettenrondo","example":"Ein Refrain kehrt immer wieder, dazwischen jedes Mal ein neues Couplet: A–B–A–C–A–D–A. Wie ein Refrain im Popsong, nur mit immer neuen Strophen."},
+{"concept":"Jazz-Chorus","example":"Ein 32-taktiger Standard-Chorus hat die Form A–A–B–A; ein Blues-Chorus hat 12 Takte."}],
+"story":{"title":"Der Bauplan deines Vortragsstücks","setting":"Drei Wochen vor dem Musikvortrag. Du sitzt mit den Noten am Klavier und willst dein Stück endlich wirklich verstehen.","ending":"Am Vortrag erklärst du Form und Epoche in zwei klaren Sätzen. Dann spielst du – und verlierst dich nie, weil du den Bauplan im Kopf hast.",
+"scenes":[
+{"heading":"Wo fange ich an?","narration":["Du schaust auf vier Seiten Noten. Dein erster Impuls: jedes Motiv einkreisen."],"challenge":{"prompt":"Womit beginnst du die Analyse sinnvoll?","options":["Mit jedem einzelnen Motiv ab Takt 1","Mit den grossen Zäsuren und Kadenzen","Mit der Lebensgeschichte des Komponisten"],"answer":1,"explain":"Man geht vom Groben zum Feinen: zuerst Zäsuren und Kadenzen, dann Themen, Taktgruppen und Motive. So verliert man sich nicht in Details."}},
+{"heading":"Frage und Antwort","narration":["Die ersten acht Takte bestehen aus zwei Vierern. Der erste endet offen auf der Dominante, der zweite geschlossen auf der Tonika."],"challenge":{"prompt":"Was hast du gefunden?","options":["Eine Fortspinnung","Ein Motiv","Eine Periode mit Vorder- und Nachsatz"],"answer":2,"explain":"Eine Periode umfasst acht Takte aus zwei entsprechenden Vierern. Der Vordersatz endet mit Halbschluss, der Nachsatz mit Ganzschluss."}},
+{"heading":"Der Refrain kommt zurück","narration":["Der Anfangsteil kehrt mehrmals wieder. Dazwischen steht jedes Mal etwas Neues: A–B–A–C–A."],"challenge":{"prompt":"Welche Form liegt vor?","options":["Rondo","Barform","Einteilige Liedform"],"answer":0,"explain":"Beim Rondo kehrt ein Refrain (A) wieder, dazwischen stehen Couplets. Mit neuen Couplets entsteht das Kettenrondo A–B–A–C–A–D–A."}},
+{"heading":"Welche Epoche?","narration":["Dein Stück ist durchgehend symmetrisch gebaut: klare Vierer, Achter, Vorder- und Nachsatz."],"challenge":{"prompt":"Was spricht das am ehesten für?","options":["Polyphone Musik mit Fortspinnung bis Mitte 18. Jh.","Aleatorische Musik der späten 1950er-Jahre","Homophone Musik des 18./19. Jahrhunderts"],"answer":2,"explain":"Symmetrischer Satzbau mit Satz und Periode unterscheidet homophone Musik des 18./19. Jh. von polyphoner Musik, die auf Fortspinnung setzt."}},
+{"heading":"Variationen erkennen","narration":["Im letzten Teil kehrt das Thema mehrmals zurück. Mal ist der Rhythmus anders, mal die Harmonie, mal die Dynamik."],"challenge":{"prompt":"Wie nennst du diese Technik?","options":["Variation","Beziehungslosigkeit","Kontrast"],"answer":0,"explain":"Variation ist die veränderte Wiederholung eines Motivs oder Themas, etwa in Rhythmus, Melodie, Harmonie, Dynamik oder Klangfarbe."}}]},
+"terms":[
+{"term":"Motiv","definition":"Kleinste musikalische Einheit aus mindestens zwei Tönen."},
+{"term":"Thema","definition":"Markanter, klar abgegrenzter musikalischer Hauptgedanke, meist aus Motiven gebaut."},
+{"term":"Periode","definition":"Achttaktige Einheit aus zwei einander entsprechenden viertaktigen Hälften."},
+{"term":"Barform","definition":"Form aus zwei gleichen Stollen und einem längeren, kontrastierenden Abgesang (A–A′–B)."},
+{"term":"Rondo","definition":"Form, in der ein Refrain (A) mehrmals wiederkehrt, unterbrochen von Couplets."},
+{"term":"Fortspinnung","definition":"Formprinzip polyphoner Musik bis Mitte 18. Jh.: Motive gehen nahtlos ineinander über, kaum Symmetrie."},
+{"term":"Variation","definition":"Veränderte Wiederholung eines Motivs oder Themas, z. B. in Rhythmus, Harmonie oder Klangfarbe."}],
+"facts":[
+{"statement":"Ein Motiv besteht aus mindestens zwei Tönen.","isTrue":true,"explain":"Das Motiv ist die kleinste Einheit und hat mindestens zwei Töne."},
+{"statement":"Der Vordersatz endet typischerweise mit einem Ganzschluss auf der Tonika.","isTrue":false,"explain":"Der Vordersatz endet mit Halbschluss auf der Dominante; der Nachsatz mit Ganzschluss auf der Tonika."},
+{"statement":"Die Barform stammt aus dem Mittelalter.","isTrue":true,"explain":"Sie geht auf Troubadours, Trouvères und Minnesänger ab dem 12. Jh. zurück."},
+{"statement":"Bei der Barform ist der Abgesang meist kürzer als ein Stollen.","isTrue":false,"explain":"Der Abgesang ist länger, meist etwa doppelt so lang wie ein Stollen."},
+{"statement":"Die Zwölftonmusik entwickelte Arnold Schönberg Anfang der 1920er-Jahre.","isTrue":true,"explain":"Schönberg entwickelte sie in den frühen 1920er-Jahren; alle zwölf Halbtöne sind gleichberechtigt."},
+{"statement":"Symmetrischer Satzbau ist typisch für polyphone Musik vor 1750.","isTrue":false,"explain":"Polyphone Musik bis Mitte 18. Jh. setzt auf Fortspinnung; Symmetrie fehlt dort fast ganz."},
+{"statement":"Eine Formanalyse kann helfen, ein Stück auswendig zu lernen.","isTrue":true,"explain":"Die Kenntnis des Aufbaus erleichtert das Memorieren."},
+{"statement":"Ein Standard-Jazz-Chorus umfasst typischerweise 12 Takte in der Form A–A–B–A.","isTrue":false,"explain":"Der Standard-Chorus hat 32 Takte (A–A–B–A); 12 Takte hat der Blues-Chorus."}],
+"quiz":[
+{"question":"Welche zwei Mittel gehören zur Gruppe der Erinnerung?","options":["Kontrast und Verschiedenheit","Wiederholung und Variante","Fortspinnung und Aleatorik","Kadenz und Zäsur"],"answer":1,"explain":"Wiederholung und Variante wecken Erinnerung; Verschiedenheit, Kontrast und Beziehungslosigkeit wecken Erwartung."},
+{"question":"Wie lang ist eine Periode normalerweise?","options":["Vier Takte","Zwölf Takte","Acht Takte","Sechzehn Takte"],"answer":2,"explain":"Eine Periode ist eine achttaktige Einheit aus zwei viertaktigen Hälften."},
+{"question":"Welches Schema passt zur Barform?","options":["A–A′–B","A–B–A–C–A","A–B–C","A–A–B–A mit 32 Takten"],"answer":0,"explain":"Zwei gleiche Stollen (A, A′) und ein längerer Abgesang (B)."},
+{"question":"Wo hat das Rondo seine Wurzeln?","options":["Im Jazz der 1920er-Jahre","In der seriellen Musik","In der Zwölftonmusik","In mittelalterlichen französischen Refrainliedern"],"answer":3,"explain":"Es stammt aus französischen Refrainliedern (11.–14. Jh.) mit Solo-Couplet und Chor-Refrain."},
+{"question":"Was bestimmt laut Quelle eine Satzeinheit am stärksten?","options":["Die genaue Taktzahl","Der melodisch-harmonische Verlauf (Spannung und Lösung)","Die Lautstärke","Die Tonart der Überschrift"],"answer":1,"explain":"Entscheidend ist der melodisch-harmonische Verlauf, nicht die Anzahl Takte."},
+{"question":"Was zeichnet aleatorische Musik aus?","options":["Strenge Periodik","Ein ostinater Bass","Gelenkter Zufall und Freiheit für Interpreten","Vordersatz und Nachsatz"],"answer":2,"explain":"Aleatorik (späte 1950er) arbeitet mit Zufall; Formteile können etwa austauschbar sein."}],
+"cloze":[
+{"sentence":"Der Nachsatz endet mit einem ___ auf der Tonika.","answer":"Ganzschluss","hint":"Gegenteil von Halbschluss"},
+{"sentence":"Die Barform besteht aus zwei Stollen und einem ___.","answer":"Abgesang","hint":"Der längere, kontrastierende Schlussteil"},
+{"sentence":"Polyphone Musik bis Mitte des 18. Jahrhunderts beruht auf ___.","answer":"Fortspinnung","hint":"Motive gehen nahtlos ineinander über"},
+{"sentence":"Die Funktionstheorie der Harmonik wurde von Hugo ___ entwickelt.","answer":"Riemann","hint":"Nachname des Musiktheoretikers"},
+{"sentence":"In der Zwölftonmusik wird mit ___ gearbeitet, in denen alle zwölf Halbtöne gleichberechtigt sind.","answer":"Reihen","hint":"Plural, Grundlage der Zwölftontechnik"}],
+"sequences":[
+{"prompt":"Ordne die Formprinzipien zeitlich nach ihrem Aufkommen.","items":["Barform der Minnesänger (ab 12. Jh.)","Zwölftonmusik (frühe 1920er-Jahre)","Serielle Musik (ab den 1950er-Jahren)","Aleatorische Musik (späte 1950er-Jahre)"]}],
+"exam":[
+{"question":"Ein Stück beginnt mit einem 8-Takter: Takt 4 endet auf der Dominante, Takt 8 auf der Tonika, beide Hälften beginnen gleich. Wie beschreibst du das korrekt?","options":["Als Fortspinnung","Als Periode aus Vordersatz (Halbschluss) und Nachsatz (Ganzschluss)","Als Barform","Als Kettenrondo"],"answer":1,"explain":"Zwei entsprechende Vierer mit Halbschluss und Ganzschluss bilden eine Periode."},
+{"question":"Dein Stück hat die Teile A–B–A–C–A–D–A. Wie heisst die Form genau?","options":["Barform","Dreiteilige Reihungsform","Kettenrondo","Reprisenbarform"],"answer":2,"explain":"Ein wiederkehrender Refrain mit jedes Mal neuem Couplet ergibt das Kettenrondo."},
+{"question":"Ein Lied hat die Form A–A–B–A, wobei A ein Stollen ist. Welche Bezeichnung passt?","options":["Reprisenbarform","Einteilige Liedform","Rondo","Variationenreihe"],"answer":0,"explain":"Die Reprisenbarform ergänzt die Barform um eine Rückkehr des Anfangsstollens: A–A–B–A."},
+{"question":"Ein Stück wiederholt eine kurze Bassfolge von acht Takten ständig, darüber ändert sich die Oberstimme. Welches Formprinzip liegt vor?","options":["Serielle Technik","Barform","Zweiteilige Gegensatzform","Variation über einem Bassmodell (Ostinato)"],"answer":3,"explain":"Ein kurzer, wiederholter Bass (meist 4 oder 8 Takte) trägt Variationen, z. B. Chaconne oder Passacaglia."},
+{"question":"Im Stück gehen Motive nahtlos ineinander über, es gibt kaum symmetrische Taktgruppen. Welche Einordnung ist am plausibelsten?","options":["Homophone Klassik mit Periodik","Polyphone Musik bis Mitte 18. Jh.","Jazz-Standard mit 32-Takt-Chorus","Volkslied in kleiner dreiteiliger Liedform"],"answer":1,"explain":"Fortspinnung und fehlende Symmetrie sind typisch für polyphone Musik bis Mitte des 18. Jahrhunderts."},
+{"question":"Du willst am Vortrag zeigen, warum du dein Stück sicher auswendig spielst. Welche Begründung stützt die Quelle?","options":["Wer den Aufbau kennt, kann sich das Stück leichter merken.","Wer jede Note einzeln analysiert, braucht keine Form.","Form spielt nur bei Vokalmusik eine Rolle.","Nur die Taktzahl entscheidet über die Form."],"answer":0,"explain":"Formanalyse kann beim Auswendiglernen helfen und eine logische, dramaturgisch stimmige Interpretation ermöglichen."}]
+}]}]}

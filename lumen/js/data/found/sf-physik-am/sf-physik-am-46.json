@@ -1,0 +1,1222 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Der euklidische Algorithmus",
+  "emoji": "🔁",
+  "summary": "Den grössten gemeinsamen Teiler zweier (oder mehrerer) Zahlen durch wiederholte Division mit Rest bestimmen – und daraus das kgV.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Euklidischer Algorithmus – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Euklidischer_Algorithmus"
+   },
+   {
+    "kind": "url",
+    "name": "Euklidischer Algorithmus (Lernhelfer, Schülerlexikon Mathematik)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/mathematik/artikel/euklidischer-algorithmus"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Euklidischer Algorithmus",
+   "blocks": [
+    {
+     "title": "Der euklidische Algorithmus: ggT durch Division mit Rest",
+     "emoji": "🔁",
+     "lernziele": [
+      "sf-physik-am-46"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Der klassische Algorithmus; Moderner euklidischer Algorithmus (Beispiel, Korrektheit, mehr als zwei Zahlen); Laufzeitanalyse; Geschichte"
+      },
+      {
+       "source": 2,
+       "location": "Verfahren; Beispiele ggT(544, 391) und ggT(13, 7); kgV"
+      }
+     ],
+     "overview": [
+      "Der **euklidische Algorithmus** findet den grössten gemeinsamen Teiler (ggT) zweier Zahlen, ohne dass du sie in Primfaktoren zerlegen musst.",
+      "Moderne Form: Du teilst die grössere Zahl **mit Rest** durch die kleinere. Dann wird der Divisor zum neuen Dividenden und der Rest zum neuen Divisor. Das wiederholst du, bis der Rest $0$ ist.",
+      "Der ggT ist der **letzte Rest ungleich 0**, also der Divisor der letzten Division. Beispiel: $1071 = 2\\cdot 462 + 147$, $462 = 3\\cdot 147 + 21$, $147 = 7\\cdot 21 + 0$, also $\\operatorname{ggT }(1071, 462) = 21$.",
+      "Warum es funktioniert: Bei jedem Schritt bleibt der ggT gleich, $\\operatorname{ggT }(r_{i-1}, r_i) = \\operatorname{ggT }(r_i, r_{i+1})$. Die Reste werden **echt kleiner**, darum endet das Verfahren sicher.",
+      "Euklids ursprüngliche Version subtrahiert immer die kleinere Zahl von der grösseren, bis beide gleich sind. Das liefert denselben ggT, braucht aber oft viel mehr Schritte."
+     ],
+     "intro": {
+      "hook": "Was ist der ggT von 544 und 391? Mit Primfaktoren wird das mühsam. Mit fünf kurzen Divisionen hast du ihn: 17.",
+      "why": "Der euklidische Algorithmus ist eines der ältesten Verfahren der Mathematik (um 300 v. Chr. in Euklids Elementen). Er ist schnell, funktioniert auch bei grossen Zahlen und liefert nebenbei das kgV.",
+      "goals": [
+       "Du kannst den ggT zweier Zahlen mit dem euklidischen Algorithmus (Division mit Rest) bestimmen.",
+       "Du kannst begründen, warum das Verfahren endet und warum der letzte Rest ungleich 0 der ggT ist.",
+       "Du kannst mit $\\operatorname{kgV }(a,b) = \\frac{a\\cdot b}{\\operatorname{ggT }(a,b)}$ das kgV berechnen.",
+       "Du kannst den ggT von drei Zahlen schrittweise paarweise bestimmen."
+      ]
+     },
+     "keyPoints": [
+      "Ein Schritt: $r_{i-1} = q_{i+1}\\cdot r_i + r_{i+1}$ mit $0 \\le r_{i+1} < r_i$.",
+      "Start: $r_{-1} = a$ (grössere Zahl), $r_0 = b$ (kleinere Zahl).",
+      "Stopp: sobald der Rest $0$ ist. Der **letzte Rest ungleich 0** ist der ggT.",
+      "Der ggT ändert sich bei keinem Schritt: $\\operatorname{ggT }(r_{i-1}, r_i) = \\operatorname{ggT }(r_i, r_{i+1})$; am Ende gilt $\\operatorname{ggT }(r_n, 0) = r_n$.",
+      "Ist der ggT gleich $1$, sind die Zahlen **teilerfremd**.",
+      "kgV über den ggT: $\\operatorname{kgV }(a,b) = \\frac{a\\cdot b}{\\operatorname{ggT }(a,b)}$.",
+      "Drei Zahlen: $\\operatorname{ggT }(a,b,c) = \\operatorname{ggT }(\\operatorname{ggT }(a,b), c)$.",
+      "Klassische Form: immer die kleinere von der grösseren Zahl subtrahieren, bis beide gleich sind."
+     ],
+     "examples": [
+      {
+       "concept": "Moderne Form (Division mit Rest)",
+       "example": "$\\operatorname{ggT }(1071, 462)$: $1071 = 2\\cdot 462 + 147$, $462 = 3\\cdot 147 + 21$, $147 = 7\\cdot 21 + 0$. Ergebnis: $21$."
+      },
+      {
+       "concept": "Längere Kette",
+       "example": "$\\operatorname{ggT }(544, 391)$: Reste $153, 85, 68, 17, 0$. Der letzte Rest ungleich 0 ist $17$."
+      },
+      {
+       "concept": "Teilerfremde Zahlen",
+       "example": "$\\operatorname{ggT }(13, 7)$: $13 = 1\\cdot 7 + 6$, $7 = 1\\cdot 6 + 1$, $6 = 6\\cdot 1 + 0$. Der ggT ist $1$: 13 und 7 sind teilerfremd."
+      },
+      {
+       "concept": "kgV aus dem ggT",
+       "example": "$\\operatorname{kgV }(544, 391) = \\frac{544\\cdot 391}{17} = 12\\,512$; $\\operatorname{kgV }(13, 7) = 13\\cdot 7 = 91$."
+      },
+      {
+       "concept": "Klassische Subtraktionsform",
+       "example": "$\\operatorname{ggT }(44, 12)$: $44 \\to 32 \\to 20 \\to 8$ (je $-12$), dann $12 - 8 = 4$, $8 - 4 = 4$. Beide gleich: ggT $= 4$."
+      },
+      {
+       "concept": "Mehr als zwei Zahlen",
+       "example": "$\\operatorname{ggT }(252, 198, 120) = \\operatorname{ggT }(\\operatorname{ggT }(252, 198), 120) = \\operatorname{ggT }(18, 120) = 6$."
+      }
+     ],
+     "story": {
+      "title": "Die Kachel-Werkstatt",
+      "setting": "Du hilfst in einer Werkstatt aus, die rechteckige Böden mit möglichst grossen quadratischen Kacheln auslegt. Die Seitenlänge der grössten passenden Kachel ist genau der ggT der beiden Seitenlängen.",
+      "ending": "Am Abend sind alle Böden geplant: ohne eine einzige Primfaktorzerlegung, nur mit Division mit Rest.",
+      "scenes": [
+       {
+        "heading": "Der erste Auftrag",
+        "narration": [
+         "Ein Boden misst 105 cm mal 45 cm. Die Meisterin zeigt dir den Trick: $105 = 2\\cdot 45 + 15$, dann $45 = 3\\cdot 15 + 0$.",
+         "Der Rest ist 0. Der letzte Divisor, $15$, ist der ggT. Die Kacheln dürfen also 15 cm Seitenlänge haben."
+        ],
+        "challenge": {
+         "prompt": "Nächster Boden: 90 cm mal 24 cm. Wie gross ist die grösste quadratische Kachel (ggT in cm)?",
+         "options": [],
+         "answer": -1,
+         "explain": "$90 = 3\\cdot 24 + 18$, $24 = 1\\cdot 18 + 6$, $18 = 3\\cdot 6 + 0$. Also ggT $= 6$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "6"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Rest wandert nach links",
+        "narration": [
+         "Beim Boden 132 cm mal 28 cm rechnest du: $132 = 4\\cdot 28 + 20$.",
+         "Jetzt kommt der Kern des Verfahrens: Der alte Divisor 28 wird zum neuen Dividenden, der Rest 20 zum neuen Divisor."
+        ],
+        "challenge": {
+         "prompt": "Welche Division rechnest du als Nächstes?",
+         "options": [
+          "$28 : 20$",
+          "$132 : 20$",
+          "$20 : 4$"
+         ],
+         "answer": 0,
+         "explain": "Divisor wird Dividend, Rest wird Divisor: $28 = 1\\cdot 20 + 8$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Bis der Rest null ist",
+        "narration": [
+         "Weiter: $28 = 1\\cdot 20 + 8$, dann $20 = 2\\cdot 8 + 4$, dann $8 = 2\\cdot 4 + 0$.",
+         "Die Reste $20, 8, 4, 0$ werden immer kleiner. Darum muss das Verfahren irgendwann aufhören."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist $\\operatorname{ggT }(132, 28)$?",
+         "options": [],
+         "answer": -1,
+         "explain": "Der letzte Rest ungleich 0 ist $4$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Ein Boden ohne Muster",
+        "narration": [
+         "Ein Kunde will einen Boden von 13 dm mal 7 dm. Du rechnest: $13 = 1\\cdot 7 + 6$, $7 = 1\\cdot 6 + 1$, $6 = 6\\cdot 1 + 0$.",
+         "Der ggT ist $1$. Die Zahlen sind teilerfremd: Nur 1-dm-Kacheln passen exakt."
+        ],
+        "challenge": {
+         "prompt": "Was bedeutet $\\operatorname{ggT }(a,b) = 1$?",
+         "options": [
+          "$a$ und $b$ sind Primzahlen",
+          "$a$ und $b$ sind teilerfremd",
+          "$b$ teilt $a$"
+         ],
+         "answer": 1,
+         "explain": "ggT 1 heisst teilerfremd. Die Zahlen selbst müssen keine Primzahlen sein, z. B. $\\operatorname{ggT }(8, 9) = 1$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die alte Methode",
+        "narration": [
+         "Der Lehrling kennt nur Euklids Originalverfahren: immer die kleinere Zahl von der grösseren abziehen. Für 44 und 12: $44-12 = 32$, $32-12=20$, $20-12=8$, $12-8=4$, $8-4=4$.",
+         "Jetzt sind beide Zahlen gleich, nämlich 4. Das ist der ggT. Es klappt, braucht aber mehr Schritte als die Division mit Rest."
+        ],
+        "challenge": {
+         "prompt": "Mit der Subtraktionsmethode: Wie lautet $\\operatorname{ggT }(30, 12)$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$30-12=18$, $18-12=6$, $12-6=6$: beide gleich $6$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "6"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das grosse Muster",
+        "narration": [
+         "Für ein Mosaik brauchst du einen gemeinsamen Rand: das kgV von 544 und 391. Zuerst der ggT: Reste $153, 85, 68, 17, 0$, also ggT $= 17$.",
+         "Dann $\\operatorname{kgV } = \\frac{544\\cdot 391}{17} = 12\\,512$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\operatorname{kgV }(90, 24)$ (der ggT ist 6).",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\frac{90\\cdot 24}{6} = \\frac{2160}{6} = 360$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "360"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "ggT",
+       "definition": "Grösster gemeinsamer Teiler: die grösste natürliche Zahl, die beide Zahlen ohne Rest teilt."
+      },
+      {
+       "term": "Division mit Rest",
+       "definition": "Darstellung $a = q\\cdot b + r$ mit ganzzahligem Quotienten $q$ und Rest $0 \\le r < b$."
+      },
+      {
+       "term": "Euklidischer Algorithmus",
+       "definition": "Verfahren, das durch wiederholte Division mit Rest den ggT zweier Zahlen liefert."
+      },
+      {
+       "term": "Letzter Rest ungleich 0",
+       "definition": "Der Divisor der letzten Division (Rest 0); er ist der gesuchte ggT."
+      },
+      {
+       "term": "Teilerfremd",
+       "definition": "Zwei Zahlen mit $\\operatorname{ggT } = 1$."
+      },
+      {
+       "term": "kgV",
+       "definition": "Kleinstes gemeinsames Vielfaches; $\\operatorname{kgV }(a,b) = \\frac{a\\cdot b}{\\operatorname{ggT }(a,b)}$."
+      },
+      {
+       "term": "Klassischer Algorithmus",
+       "definition": "Euklids Originalform: wiederholt die kleinere von der grösseren Zahl subtrahieren, bis beide gleich sind."
+      },
+      {
+       "term": "Terminierung",
+       "definition": "Das Verfahren endet sicher, weil die Reste echt kleiner werden und nicht negativ sind."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Beim euklidischen Algorithmus ist der ggT der letzte Rest ungleich 0.",
+       "isTrue": true,
+       "explain": "Er ist der Divisor der Division, die aufgeht."
+      },
+      {
+       "statement": "Der ggT ist der letzte Quotient des Verfahrens.",
+       "isTrue": false,
+       "explain": "Bei $\\operatorname{ggT }(1071, 462)$ ist der letzte Quotient 7, der ggT aber 21."
+      },
+      {
+       "statement": "Nach jedem Schritt wird der Rest zum neuen Divisor.",
+       "isTrue": true,
+       "explain": "Und der alte Divisor wird zum neuen Dividenden."
+      },
+      {
+       "statement": "Der Algorithmus kann für manche natürliche Zahlen endlos weiterlaufen.",
+       "isTrue": false,
+       "explain": "Die Reste werden echt kleiner und bleiben $\\ge 0$, also endet er nach endlich vielen Schritten."
+      },
+      {
+       "statement": "$\\operatorname{ggT }(13, 7) = 1$, die beiden Zahlen sind also teilerfremd.",
+       "isTrue": true,
+       "explain": "$13 = 1\\cdot 7+6$, $7 = 1\\cdot 6+1$, $6 = 6\\cdot 1+0$."
+      },
+      {
+       "statement": "Für den euklidischen Algorithmus muss man zuerst beide Zahlen in Primfaktoren zerlegen.",
+       "isTrue": false,
+       "explain": "Er kommt allein mit Divisionen mit Rest aus."
+      },
+      {
+       "statement": "$\\operatorname{kgV }(a,b) = \\frac{a\\cdot b}{\\operatorname{ggT }(a,b)}$.",
+       "isTrue": true,
+       "explain": "So liefert der ggT direkt auch das kgV."
+      },
+      {
+       "statement": "Euklids Originalverfahren arbeitet mit Multiplikationen.",
+       "isTrue": false,
+       "explain": "Es subtrahiert wiederholt die kleinere von der grösseren Zahl."
+      },
+      {
+       "statement": "$\\operatorname{ggT }(a, b, c) = \\operatorname{ggT }(\\operatorname{ggT }(a, b), c)$.",
+       "isTrue": true,
+       "explain": "Bei mehr als zwei Zahlen wendet man den Algorithmus paarweise an."
+      },
+      {
+       "statement": "$\\operatorname{ggT }(544, 391) = 153$.",
+       "isTrue": false,
+       "explain": "153 ist nur der erste Rest. Der ggT ist 17."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Womit beginnt der euklidische Algorithmus für $a > b$?",
+       "options": [
+        "$b$ durch $a$ teilen",
+        "$a$ mit Rest durch $b$ teilen",
+        "$a$ und $b$ multiplizieren",
+        "$a$ in Primfaktoren zerlegen"
+       ],
+       "answer": 1,
+       "explain": "Die grössere Zahl wird mit Rest durch die kleinere geteilt."
+      },
+      {
+       "question": "Nach $132 = 4\\cdot 28 + 20$: Was rechnest du als Nächstes?",
+       "options": [
+        "$132 : 20$",
+        "$20 : 4$",
+        "$28 : 20$",
+        "$28 : 4$"
+       ],
+       "answer": 2,
+       "explain": "Alter Divisor 28 durch Rest 20."
+      },
+      {
+       "question": "Wann hört das Verfahren auf?",
+       "options": [
+        "Wenn der Quotient 1 ist",
+        "Nach genau drei Schritten",
+        "Wenn der Rest kleiner als 10 ist",
+        "Wenn der Rest 0 ist"
+       ],
+       "answer": 3,
+       "explain": "Rest 0: Die Division geht auf, der Divisor ist der ggT."
+      },
+      {
+       "question": "Wie gross ist $\\operatorname{ggT }(1071, 462)$?",
+       "options": [
+        "21",
+        "7",
+        "147",
+        "3"
+       ],
+       "answer": 0,
+       "explain": "Reste: 147, 21, 0. Letzter Rest ungleich 0: 21."
+      },
+      {
+       "question": "Wie gross ist $\\operatorname{ggT }(90, 24)$?",
+       "options": [
+        "3",
+        "6",
+        "12",
+        "18"
+       ],
+       "answer": 1,
+       "explain": "$90 = 3\\cdot 24+18$, $24 = 1\\cdot 18+6$, $18 = 3\\cdot 6+0$."
+      },
+      {
+       "question": "Warum endet der Algorithmus immer?",
+       "options": [
+        "Weil der Quotient wächst",
+        "Weil die Zahlen Primzahlen werden",
+        "Weil die Reste echt kleiner werden und $\\ge 0$ bleiben",
+        "Weil man höchstens 5 Schritte braucht"
+       ],
+       "answer": 2,
+       "explain": "Eine echt fallende Folge natürlicher Zahlen muss bei 0 ankommen."
+      },
+      {
+       "question": "$\\operatorname{ggT }(a,b) = 12$, $a\\cdot b = 4320$. Wie gross ist $\\operatorname{kgV }(a,b)$?",
+       "options": [
+        "360",
+        "4320",
+        "180",
+        "12"
+       ],
+       "answer": 0,
+       "explain": "$\\frac{4320}{12} = 360$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Beim euklidischen Algorithmus ist der ggT der letzte Rest ungleich ___.",
+       "answer": "0",
+       "hint": "Der Rest, bei dem man aufhört."
+      },
+      {
+       "sentence": "Nach jedem Schritt wird der Rest zum neuen ___.",
+       "answer": "Divisor",
+       "hint": "Durch diese Zahl teilt man."
+      },
+      {
+       "sentence": "Zwei Zahlen mit ggT 1 heissen ___.",
+       "answer": "teilerfremd",
+       "hint": "Sie haben keinen gemeinsamen Teiler ausser 1."
+      },
+      {
+       "sentence": "Euklids Originalverfahren zieht immer die kleinere von der grösseren Zahl ___.",
+       "answer": "ab",
+       "hint": "Subtraktion."
+      },
+      {
+       "sentence": "Das kgV erhält man, indem man das Produkt der beiden Zahlen durch den ___ teilt.",
+       "answer": "ggT",
+       "hint": "Drei Buchstaben."
+      },
+      {
+       "sentence": "$\\operatorname{ggT }(1071, 462) =$ ___.",
+       "answer": "21",
+       "hint": "Reste 147, 21, 0."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte des euklidischen Algorithmus.",
+       "items": [
+        "Grössere Zahl mit Rest durch die kleinere teilen",
+        "Divisor wird Dividend, Rest wird Divisor",
+        "Wiederholen, bis der Rest 0 ist",
+        "Letzten Rest ungleich 0 als ggT ablesen"
+       ]
+      },
+      {
+       "prompt": "Ordne die Divisionen für $\\operatorname{ggT }(544, 391)$.",
+       "items": [
+        "$544 = 1\\cdot 391 + 153$",
+        "$391 = 2\\cdot 153 + 85$",
+        "$153 = 1\\cdot 85 + 68$",
+        "$85 = 1\\cdot 68 + 17$",
+        "$68 = 4\\cdot 17 + 0$"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Bestimme $\\operatorname{ggT }(544, 391)$.",
+       "options": [
+        "17",
+        "153",
+        "23",
+        "1"
+       ],
+       "answer": 0,
+       "explain": "Reste 153, 85, 68, 17, 0."
+      },
+      {
+       "question": "Bestimme $\\operatorname{kgV }(544, 391)$.",
+       "options": [
+        "212 704",
+        "12 512",
+        "9 248",
+        "6 256"
+       ],
+       "answer": 1,
+       "explain": "$\\frac{544\\cdot 391}{17} = \\frac{212\\,704}{17} = 12\\,512$."
+      },
+      {
+       "question": "Wie viele Divisionen mit Rest braucht der Algorithmus für $\\operatorname{ggT }(1071, 462)$ (inklusive der letzten mit Rest 0)?",
+       "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+       ],
+       "answer": 2,
+       "explain": "$1071 = 2\\cdot 462+147$, $462 = 3\\cdot 147+21$, $147 = 7\\cdot 21+0$."
+      },
+      {
+       "question": "Bestimme $\\operatorname{ggT }(252, 198, 120)$.",
+       "options": [
+        "18",
+        "12",
+        "6",
+        "2"
+       ],
+       "answer": 2,
+       "explain": "$\\operatorname{ggT }(252, 198) = 18$, dann $\\operatorname{ggT }(18, 120) = 6$."
+      },
+      {
+       "question": "Welche Aussage begründet die Korrektheit des Algorithmus?",
+       "options": [
+        "$\\operatorname{ggT }(r_{i-1}, r_i) = \\operatorname{ggT }(r_i, r_{i+1})$",
+        "$\\operatorname{ggT }(a,b) = a\\cdot b$",
+        "$\\operatorname{ggT }(a,b) = q_1$",
+        "$\\operatorname{ggT }(a,0) = 0$"
+       ],
+       "answer": 0,
+       "explain": "Der ggT bleibt in jedem Schritt gleich; am Ende ist $\\operatorname{ggT }(r_n, 0) = r_n$."
+      },
+      {
+       "question": "In einem Schritt gilt $462 = 3\\cdot 147 + r$. Wie gross ist $r$?",
+       "options": [
+        "15",
+        "21",
+        "147",
+        "0"
+       ],
+       "answer": 1,
+       "explain": "$3\\cdot 147 = 441$, $462 - 441 = 21$."
+      },
+      {
+       "question": "Was ist $\\operatorname{ggT }(n, 0)$ für eine natürliche Zahl $n > 0$?",
+       "options": [
+        "0",
+        "1",
+        "$n$",
+        "nicht definiert"
+       ],
+       "answer": 2,
+       "explain": "Jede Zahl teilt 0, darum ist der grösste gemeinsame Teiler $n$ selbst. Daher bricht man bei Rest 0 ab."
+      },
+      {
+       "question": "Klassische Subtraktionsform für 44 und 12: Welche Folge ist richtig?",
+       "options": [
+        "$44, 32, 20, 8$ dann $12-8=4$, $8-4=4$",
+        "$44, 22, 11$",
+        "$44 - 12 = 30$, dann $30 - 12 = 18$",
+        "$12 - 44 = -32$"
+       ],
+       "answer": 0,
+       "explain": "Man zieht immer die kleinere von der grösseren ab, bis beide gleich sind: 4."
+      },
+      {
+       "question": "Zwei Zahlen sind teilerfremd und ihr Produkt ist 91. Wie gross ist ihr kgV?",
+       "options": [
+        "1",
+        "13",
+        "7",
+        "91"
+       ],
+       "answer": 3,
+       "explain": "ggT 1, also kgV $= \\frac{91}{1} = 91$ (z. B. 13 und 7)."
+      },
+      {
+       "question": "Warum wird heute meist die Division mit Rest statt der Subtraktion verwendet?",
+       "options": [
+        "Sie liefert einen anderen ggT",
+        "Sie fasst viele Subtraktionen zu einem Schritt zusammen",
+        "Die Subtraktion funktioniert nur bei Primzahlen",
+        "Die Division braucht keinen Rest"
+       ],
+       "answer": 1,
+       "explain": "Eine Division mit Rest ersetzt eine ganze Reihe gleicher Subtraktionen."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Ein Schritt (Division mit Rest)",
+        "latex": "r_{i-1} = q_{i+1}\\cdot r_i + r_{i+1},\\quad 0 \\le r_{i+1} < r_i",
+        "explain": "In jedem Schritt teilst du den alten Divisor durch den letzten Rest."
+       },
+       {
+        "name": "ggT bleibt erhalten",
+        "latex": "\\operatorname{ggT }(r_{i-1}, r_i) = \\operatorname{ggT }(r_i, r_{i+1})",
+        "explain": "Begründet, warum jeder Schritt den gesuchten ggT nicht verändert."
+       },
+       {
+        "name": "Abbruch",
+        "latex": "\\operatorname{ggT }(r_n, 0) = r_n",
+        "explain": "Bei Rest 0 ist der letzte Divisor der ggT."
+       },
+       {
+        "name": "kgV über den ggT",
+        "latex": "\\operatorname{kgV }(a,b) = \\frac{a\\cdot b}{\\operatorname{ggT }(a,b)}",
+        "explain": "Wenn das kgV gesucht ist, zuerst den ggT bestimmen."
+       },
+       {
+        "name": "ggT von drei Zahlen",
+        "latex": "\\operatorname{ggT }(a,b,c) = \\operatorname{ggT }(\\operatorname{ggT }(a,b),c)",
+        "explain": "Bei mehr als zwei Zahlen den Algorithmus paarweise anwenden."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Einstieg: teilerfremde Zahlen",
+        "problem": "Bestimme $\\operatorname{ggT }(13, 7)$ mit dem euklidischen Algorithmus.",
+        "result": "$\\operatorname{ggT }(13, 7) = 1$, die Zahlen sind teilerfremd.",
+        "steps": [
+         {
+          "explain": "Teile die grössere Zahl mit Rest durch die kleinere.",
+          "work": "13 = 1\\cdot 7 + 6",
+          "check": {
+           "prompt": "Welcher Rest bleibt bei $13 : 7$?",
+           "kind": "number",
+           "exprs": [
+            "6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Der Divisor 7 wird Dividend, der Rest 6 wird Divisor.",
+          "work": "7 = 1\\cdot 6 + 1",
+          "check": {
+           "prompt": "Welcher Rest bleibt bei $7 : 6$?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nächste Division: 6 durch 1. Sie geht auf.",
+          "work": "6 = 6\\cdot 1 + 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Der letzte Rest ungleich 0 ist der ggT.",
+          "work": "\\operatorname{ggT }(13, 7) = 1",
+          "check": {
+           "prompt": "Wie gross ist der ggT?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Standardaufgabe",
+        "problem": "Bestimme $\\operatorname{ggT }(1071, 462)$.",
+        "result": "$\\operatorname{ggT }(1071, 462) = 21$",
+        "steps": [
+         {
+          "explain": "Erste Division mit Rest: $2\\cdot 462 = 924$, $1071 - 924 = 147$.",
+          "work": "1071 = 2\\cdot 462 + 147",
+          "check": {
+           "prompt": "Welcher Rest bleibt?",
+           "kind": "number",
+           "exprs": [
+            "147"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Jetzt 462 durch den Rest 147 teilen: $3\\cdot 147 = 441$.",
+          "work": "462 = 3\\cdot 147 + 21",
+          "check": {
+           "prompt": "Welcher Rest bleibt?",
+           "kind": "number",
+           "exprs": [
+            "21"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Jetzt 147 durch 21 teilen. $7\\cdot 21 = 147$, die Division geht auf.",
+          "work": "147 = 7\\cdot 21 + 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ablesen: letzter Rest ungleich 0. Kontrolle: $1071 = 51\\cdot 21$ und $462 = 22\\cdot 21$.",
+          "work": "\\operatorname{ggT }(1071, 462) = 21",
+          "check": {
+           "prompt": "ggT?",
+           "kind": "number",
+           "exprs": [
+            "21"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Lange Kette und kgV",
+        "problem": "Bestimme $\\operatorname{ggT }(544, 391)$ und daraus $\\operatorname{kgV }(544, 391)$.",
+        "result": "$\\operatorname{ggT } = 17$, $\\operatorname{kgV } = 12\\,512$",
+        "steps": [
+         {
+          "explain": "Erste Division.",
+          "work": "544 = 1\\cdot 391 + 153",
+          "check": {
+           "prompt": "Rest?",
+           "kind": "number",
+           "exprs": [
+            "153"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "391 durch 153.",
+          "work": "391 = 2\\cdot 153 + 85",
+          "check": {
+           "prompt": "Rest?",
+           "kind": "number",
+           "exprs": [
+            "85"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "153 durch 85, dann 85 durch 68.",
+          "work": "153 = 1\\cdot 85 + 68,\\quad 85 = 1\\cdot 68 + 17",
+          "check": {
+           "prompt": "Rest von $85 : 68$?",
+           "kind": "number",
+           "exprs": [
+            "17"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "68 durch 17 geht auf, also ist 17 der ggT.",
+          "work": "68 = 4\\cdot 17 + 0 \\Rightarrow \\operatorname{ggT } = 17",
+          "check": {
+           "prompt": "ggT?",
+           "kind": "number",
+           "exprs": [
+            "17"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "kgV mit der Formel. Kontrolle: $544 = 32\\cdot 17$, $391 = 23\\cdot 17$, kgV $= 32\\cdot 23\\cdot 17$.",
+          "work": "\\operatorname{kgV } = \\frac{544\\cdot 391}{17} = 32\\cdot 391 = 12\\,512",
+          "check": {
+           "prompt": "kgV?",
+           "kind": "number",
+           "exprs": [
+            "12512"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Drei Zahlen (Matura-Niveau)",
+        "problem": "Bestimme $\\operatorname{ggT }(252, 198, 120)$.",
+        "result": "$\\operatorname{ggT }(252, 198, 120) = 6$",
+        "steps": [
+         {
+          "explain": "Paarweise vorgehen: zuerst $\\operatorname{ggT }(252, 198)$.",
+          "work": "252 = 1\\cdot 198 + 54,\\quad 198 = 3\\cdot 54 + 36",
+          "check": {
+           "prompt": "Rest von $198 : 54$?",
+           "kind": "number",
+           "exprs": [
+            "36"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Weiter, bis der Rest 0 ist.",
+          "work": "54 = 1\\cdot 36 + 18,\\quad 36 = 2\\cdot 18 + 0",
+          "check": {
+           "prompt": "$\\operatorname{ggT }(252, 198)$?",
+           "kind": "number",
+           "exprs": [
+            "18"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Jetzt $\\operatorname{ggT }(120, 18)$ bestimmen.",
+          "work": "120 = 6\\cdot 18 + 12,\\quad 18 = 1\\cdot 12 + 6,\\quad 12 = 2\\cdot 6 + 0",
+          "check": {
+           "prompt": "Ergebnis?",
+           "kind": "number",
+           "exprs": [
+            "6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: $252 = 42\\cdot 6$, $198 = 33\\cdot 6$, $120 = 20\\cdot 6$.",
+          "work": "\\operatorname{ggT }(252, 198, 120) = 6",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Ein Schritt: Division mit Rest",
+        "skill": "Quotient und Rest eines Schritts bestimmen",
+        "difficulty": 1,
+        "text": "Erster Schritt des euklidischen Algorithmus für $a = {a}$ und $b = {b}$: Schreibe $ {a} = q\\cdot {b} + r $. Bestimme $q$ und $r$.",
+        "params": [
+         {
+          "name": "b",
+          "min": 6,
+          "max": 40,
+          "step": 1
+         },
+         {
+          "name": "q",
+          "min": 1,
+          "max": 9,
+          "step": 1
+         },
+         {
+          "name": "r",
+          "min": 1,
+          "max": 39,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "a",
+          "expr": "q*b+r"
+         }
+        ],
+        "constraints": [
+         "r < b"
+        ],
+        "answers": [
+         {
+          "label": "q",
+          "kind": "number",
+          "exprs": [
+           "q"
+          ],
+          "vars": [],
+          "display": "{q}"
+         },
+         {
+          "label": "r",
+          "kind": "number",
+          "exprs": [
+           "r"
+          ],
+          "vars": [],
+          "display": "{r}"
+         }
+        ],
+        "hint": "Wie oft passt ${b}$ ganz in ${a}$?",
+        "steps": [
+         "${b}$ passt ${q}$-mal in ${a}$: ${q}\\cdot {b} = {=q*b}$.",
+         "Rest: ${a} - {=q*b} = {r}$, und ${r} < {b}$.",
+         "Also ${a} = {q}\\cdot {b} + {r}$: $q = {q}$, $r = {r}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "ggT in zwei Schritten",
+        "skill": "ggT mit dem euklidischen Algorithmus",
+        "difficulty": 1,
+        "text": "Bestimme $\\operatorname{ggT }({a}, {b})$ mit dem euklidischen Algorithmus.",
+        "params": [
+         {
+          "name": "g",
+          "min": 2,
+          "max": 15,
+          "step": 1
+         },
+         {
+          "name": "q1",
+          "min": 1,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "q2",
+          "min": 2,
+          "max": 6,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "b",
+          "expr": "q2*g"
+         },
+         {
+          "name": "a",
+          "expr": "q1*b+g"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "ggT",
+          "kind": "number",
+          "exprs": [
+           "g"
+          ],
+          "vars": [],
+          "display": "{g}"
+         }
+        ],
+        "hint": "Teile ${a}$ mit Rest durch ${b}$.",
+        "steps": [
+         "${a} = {q1}\\cdot {b} + {g}$",
+         "Rest ${g}$ wird Divisor: ${b} = {q2}\\cdot {g} + 0$",
+         "Der Rest ist 0, der letzte Rest ungleich 0 ist ${g}$: $\\operatorname{ggT }({a}, {b}) = {g}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "ggT in drei Schritten",
+        "skill": "ggT mit dem euklidischen Algorithmus",
+        "difficulty": 2,
+        "text": "Bestimme $\\operatorname{ggT }({a}, {b})$ mit dem euklidischen Algorithmus.",
+        "params": [
+         {
+          "name": "g",
+          "min": 1,
+          "max": 12,
+          "step": 1
+         },
+         {
+          "name": "q1",
+          "min": 1,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "q2",
+          "min": 1,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "q3",
+          "min": 2,
+          "max": 5,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "r1",
+          "expr": "q3*g"
+         },
+         {
+          "name": "b",
+          "expr": "q2*r1+g"
+         },
+         {
+          "name": "a",
+          "expr": "q1*b+r1"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "ggT",
+          "kind": "number",
+          "exprs": [
+           "g"
+          ],
+          "vars": [],
+          "display": "{g}"
+         }
+        ],
+        "hint": "Teile ${a}$ mit Rest durch ${b}$.",
+        "steps": [
+         "${a} = {q1}\\cdot {b} + {r1}$",
+         "${b} = {q2}\\cdot {r1} + {g}$",
+         "${r1} = {q3}\\cdot {g} + 0$",
+         "Letzter Rest ungleich 0: $\\operatorname{ggT }({a}, {b}) = {g}$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "ggT in vier Schritten",
+        "skill": "ggT mit dem euklidischen Algorithmus",
+        "difficulty": 3,
+        "text": "Bestimme $\\operatorname{ggT }({a}, {b})$ mit dem euklidischen Algorithmus.",
+        "params": [
+         {
+          "name": "g",
+          "min": 1,
+          "max": 9,
+          "step": 1
+         },
+         {
+          "name": "q1",
+          "min": 1,
+          "max": 3,
+          "step": 1
+         },
+         {
+          "name": "q2",
+          "min": 1,
+          "max": 3,
+          "step": 1
+         },
+         {
+          "name": "q3",
+          "min": 1,
+          "max": 3,
+          "step": 1
+         },
+         {
+          "name": "q4",
+          "min": 2,
+          "max": 4,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "r2",
+          "expr": "q4*g"
+         },
+         {
+          "name": "r1",
+          "expr": "q3*r2+g"
+         },
+         {
+          "name": "b",
+          "expr": "q2*r1+r2"
+         },
+         {
+          "name": "a",
+          "expr": "q1*b+r1"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "ggT",
+          "kind": "number",
+          "exprs": [
+           "g"
+          ],
+          "vars": [],
+          "display": "{g}"
+         }
+        ],
+        "hint": "Teile ${a}$ mit Rest durch ${b}$ und mache mit dem Rest weiter.",
+        "steps": [
+         "${a} = {q1}\\cdot {b} + {r1}$",
+         "${b} = {q2}\\cdot {r1} + {r2}$",
+         "${r1} = {q3}\\cdot {r2} + {g}$",
+         "${r2} = {q4}\\cdot {g} + 0$",
+         "Letzter Rest ungleich 0: $\\operatorname{ggT }({a}, {b}) = {g}$."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "kgV über den ggT",
+        "skill": "kgV mit dem euklidischen Algorithmus",
+        "difficulty": 2,
+        "text": "Bestimme $\\operatorname{ggT }({a}, {b})$ mit dem euklidischen Algorithmus und daraus $\\operatorname{kgV }({a}, {b})$.",
+        "params": [
+         {
+          "name": "g",
+          "min": 2,
+          "max": 12,
+          "step": 1
+         },
+         {
+          "name": "q1",
+          "min": 1,
+          "max": 5,
+          "step": 1
+         },
+         {
+          "name": "q2",
+          "min": 2,
+          "max": 6,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "b",
+          "expr": "q2*g"
+         },
+         {
+          "name": "a",
+          "expr": "q1*b+g"
+         },
+         {
+          "name": "k",
+          "expr": "a*b/g"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "ggT",
+          "kind": "number",
+          "exprs": [
+           "g"
+          ],
+          "vars": [],
+          "display": "{g}"
+         },
+         {
+          "label": "kgV",
+          "kind": "number",
+          "exprs": [
+           "a*b/g"
+          ],
+          "vars": [],
+          "display": "{k}"
+         }
+        ],
+        "hint": "Zuerst den ggT, dann $\\operatorname{kgV } = \\frac{a\\cdot b}{\\operatorname{ggT }}$.",
+        "steps": [
+         "${a} = {q1}\\cdot {b} + {g}$",
+         "${b} = {q2}\\cdot {g} + 0$, also $\\operatorname{ggT } = {g}$.",
+         "$\\operatorname{kgV } = \\frac{{a}\\cdot {b}}{{g}} = \\frac{{=a*b}}{{g}} = {k}$."
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "ggT von drei Zahlen",
+        "skill": "ggT mehrerer Zahlen paarweise",
+        "difficulty": 3,
+        "text": "Bestimme $\\operatorname{ggT }({a}, {b}, {c})$.",
+        "params": [
+         {
+          "name": "g",
+          "min": 2,
+          "max": 9,
+          "step": 1
+         },
+         {
+          "name": "h",
+          "min": 2,
+          "max": 5,
+          "step": 1
+         },
+         {
+          "name": "q1",
+          "min": 1,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "q2",
+          "min": 2,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "q3",
+          "min": 2,
+          "max": 9,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "d",
+          "expr": "h*g"
+         },
+         {
+          "name": "b",
+          "expr": "q2*d"
+         },
+         {
+          "name": "a",
+          "expr": "q1*b+d"
+         },
+         {
+          "name": "c",
+          "expr": "q3*d+g"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "ggT",
+          "kind": "number",
+          "exprs": [
+           "g"
+          ],
+          "vars": [],
+          "display": "{g}"
+         }
+        ],
+        "hint": "Zuerst $\\operatorname{ggT }({a}, {b})$, dann mit ${c}$ weiter.",
+        "steps": [
+         "${a} = {q1}\\cdot {b} + {d}$, ${b} = {q2}\\cdot {d} + 0$, also $\\operatorname{ggT }({a}, {b}) = {d}$.",
+         "Jetzt $\\operatorname{ggT }({c}, {d})$: ${c} = {q3}\\cdot {d} + {g}$.",
+         "${d} = {h}\\cdot {g} + 0$",
+         "Also $\\operatorname{ggT }({a}, {b}, {c}) = {g}$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

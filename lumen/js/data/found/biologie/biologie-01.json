@@ -1,0 +1,379 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Moleküle des Lebens: Kohlenhydrate, Lipide, Proteine",
+    "emoji": "🧪",
+    "summary": "Kohlenhydrate, Lipide und Proteine sind neben den Nucleinsäuren die grossen Stoffklassen der Biomoleküle. Jede hat einen typischen Bauplan: Zuckerbausteine mit glykosidischen Bindungen, Glycerin mit Fettsäuren oder amphiphile Membranlipide, Ketten aus Aminosäuren mit Peptidbindungen. Aus dem Bau folgt die Rolle im Stoffwechsel: Energie liefern, Energie speichern, Strukturen bauen, Reaktionen katalysieren.",
+    "sources": [
+      { "kind": "url", "name": "Kohlenhydrate – Wikipedia", "url": "https://de.wikipedia.org/wiki/Kohlenhydrate" },
+      { "kind": "url", "name": "Lipide – Wikipedia", "url": "https://de.wikipedia.org/wiki/Lipide" },
+      { "kind": "url", "name": "Protein – Wikipedia", "url": "https://de.wikipedia.org/wiki/Protein" }
+    ]
+  },
+  "groups": [ { "title": "Bau und Stoffwechselrolle der drei grossen Biomolekül-Klassen", "blocks": [
+    {
+      "title": "Kohlenhydrate: Zuckerbausteine für Energie und Gerüst",
+      "emoji": "🍞",
+      "lernziele": ["biologie-01"],
+      "sources": [ { "source": 1, "location": "Systematik; Chemie (Struktur, Cyclisierung zum Halbacetal); Biochemie (Funktion, Biosynthese, Abbau)" } ],
+      "overview": [
+        "Kohlenhydrate sind die **häufigste Klasse** der Biomoleküle. Zusammen mit Proteinen und Lipiden bilden sie den grössten Teil der Biomasse.",
+        "Ein Kohlenhydrat trägt mindestens eine **Aldehyd- oder Ketogruppe** und mindestens zwei Hydroxylgruppen. Die allgemeine Formel lautet $C_nH_{2n}O_n$ mit $n \\geq 3$. Der alte Name «Kohlenhydrat» kommt von dieser Formel, ist aber chemisch ungenau.",
+        "Man ordnet nach Kettenlänge: **Monosaccharide** (Einfachzucker), Disaccharide (Zweifachzucker), Oligosaccharide (weniger als 10 Bausteine) und Polysaccharide (Vielfachzucker). Bausteine werden über **glykosidische Bindungen** verknüpft. Pro Bindung wird ein Wasser abgespalten.",
+        "Im Stoffwechsel liefern Zucker wie Glucose **Energie**: Abbau in der Glykolyse, danach mit Sauerstoff im Citratzyklus, ohne Sauerstoff in der Gärung. Etwa 17,2 kJ pro Gramm. Pflanzen speichern **Stärke**, Tiere **Glykogen**. Cellulose und Chitin sind Baustoffe."
+      ],
+      "intro": {
+        "hook": "Brot, Holz und der Panzer eines Käfers haben etwas gemeinsam: Sie bestehen grösstenteils aus Zuckerbausteinen.",
+        "why": "Glucose ist der wichtigste Brennstoff deiner Zellen. Dein Gehirn hängt stark davon ab. Wer den Bau der Kohlenhydrate kennt, versteht, warum Stärke Energie speichert und Cellulose Stabilität gibt.",
+        "goals": [
+          "Du kannst Mono-, Di-, Oligo- und Polysaccharide mit Beispielen unterscheiden.",
+          "Du kannst Aldosen und Ketosen sowie die Ringbildung (α/β) beschreiben.",
+          "Du kannst Energie-, Speicher- und Strukturfunktion von Kohlenhydraten erklären."
+        ]
+      },
+      "keyPoints": [
+        "Kohlenhydrat = mindestens eine Aldehyd- oder Ketogruppe plus mindestens zwei OH-Gruppen.",
+        "Allgemeine Formel $C_nH_{2n}O_n$ mit $n \\geq 3$; Endung «-ose».",
+        "Aldosen: Aldehydgruppe am endständigen C-Atom. Ketosen: Ketogruppe an einem inneren C-Atom.",
+        "Nach C-Zahl: Triose (3), Tetrose (4), Pentose (5), Hexose (6).",
+        "Ringschluss bildet ein Halbacetal; meist Sechsring (Pyranose), seltener Fünfring (Furanose). Am neuen Stereozentrum entstehen α- und β-Form.",
+        "Glykosidische Bindungen verknüpfen Zucker; pro Bindung wird ein $H_2O$ frei.",
+        "Energie: Glykolyse, dann Citratzyklus (aerob) oder Gärung (anaerob); ca. 17,2 kJ/g.",
+        "Speicher: Stärke (Amylose, Amylopektin) in Pflanzen, Glykogen bei Tieren. Struktur: Cellulose, Chitin."
+      ],
+      "examples": [
+        { "concept": "Monosaccharide", "example": "Glucose, Fructose und Galactose sind Einfachzucker. Glucose ist eine Aldohexose, Fructose eine Ketohexose." },
+        { "concept": "Disaccharide", "example": "Saccharose (Haushaltszucker), Lactose (Milchzucker) und Maltose (Malzzucker) bestehen aus zwei Bausteinen." },
+        { "concept": "Speicher-Polysaccharide", "example": "Eine Kartoffel speichert Stärke aus Amylose und Amylopektin. Deine Leber und Muskeln speichern Glykogen." },
+        { "concept": "Struktur-Polysaccharide", "example": "Cellulose stützt die Pflanzenzellwand. Chitin bildet den Panzer von Insekten und die Zellwand von Pilzen." },
+        { "concept": "Bausteine der Erbsubstanz", "example": "Ribose und Desoxyribose sind Pentosen. Sie stecken in RNA und DNA." }
+      ],
+      "story": {
+        "title": "Der Zucker-Detektiv im Labor",
+        "setting": "Du machst ein Praktikum in einem Biologielabor. Die Laborleiterin gibt dir rätselhafte Proben, und du musst herausfinden, welche Kohlenhydrate drinstecken.",
+        "ending": "Am Abend kennst du die Zucker vom Einfachzucker bis zum Panzer des Käfers. Die Laborleiterin nickt: «Bau verstanden, Funktion verstanden.»",
+        "scenes": [
+          {
+            "heading": "Probe 1: Drei Kohlenstoffe",
+            "narration": ["Die erste Probe ist ein kleines Molekül mit drei C-Atomen. Es trägt eine Aldehydgruppe am Ende der Kette. Du erinnerst dich: Glycerinaldehyd ist eine Aldotriose, Dihydroxyaceton ist das Gegenstück mit Ketogruppe."],
+            "challenge": { "prompt": "Wie heisst ein Zucker mit 3 C-Atomen und einer Aldehydgruppe am Kettenende?", "options": ["Ketopentose", "Aldotriose", "Aldohexose"], "answer": 1, "explain": "3 C-Atome = Triose; Aldehydgruppe am Ende = Aldose. Zusammen: Aldotriose.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Probe 2: Der Ring",
+            "narration": ["Glucose in Wasser liegt fast nie als offene Kette vor. Eine OH-Gruppe greift das Carbonyl-C-Atom an. Es entsteht ein Halbacetal-Ring, meist ein Sechsring. Am neuen Stereozentrum gibt es zwei Formen: α und β. In Wasser wandeln sie sich über die offene Kette ineinander um."],
+            "challenge": { "prompt": "Wie nennt man die Umwandlung von α- und β-Form ineinander in Wasser?", "options": ["Mutarotation", "Verseifung", "Denaturierung"], "answer": 0, "explain": "Die gegenseitige Umwandlung über die offene Kettenform heisst Mutarotation. Sie verändert die optische Drehung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Probe 3: Zwei werden eins",
+            "narration": ["Die dritte Probe ist Malzzucker. Zwei Glucose-Bausteine sind über eine glykosidische Bindung verknüpft. Beim Knüpfen wird ein Wassermolekül abgespalten."],
+            "challenge": { "prompt": "Was wird beim Knüpfen einer glykosidischen Bindung frei?", "options": ["Kohlendioxid", "Sauerstoff", "Wasser"], "answer": 2, "explain": "Pro glykosidische Bindung wird ein Molekül $H_2O$ abgespalten.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Probe 4: Kartoffel gegen Leber",
+            "narration": ["Zwei Gewebeproben liegen vor dir: Kartoffel und Leber. Beide speichern Glucose als Polysaccharid. Die Pflanze nutzt Stärke, das Tier Glykogen."],
+            "challenge": { "prompt": "Welches Speicher-Polysaccharid findest du in der Leber?", "options": ["Cellulose", "Glykogen", "Chitin"], "answer": 1, "explain": "Tiere speichern Glucose als Glykogen. Cellulose und Chitin sind Baustoffe, keine Speicher.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Probe 5: Der Käferpanzer",
+            "narration": ["Zum Schluss ein Stück Käferpanzer. Er ist hart und kaum löslich. Kein Speicher, sondern ein Gerüst. Polysaccharide wie Chitin und Cellulose sind Baustoffe."],
+            "challenge": { "prompt": "Welches Polysaccharid baut den Panzer von Gliederfüssern?", "options": ["Chitin", "Amylose", "Glykogen"], "answer": 0, "explain": "Chitin ist ein Struktur-Polysaccharid bei Pilzen und Gliederfüssern.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          }
+        ]
+      },
+      "terms": [
+        { "term": "Monosaccharid", "definition": "Einfachzucker, z. B. Glucose, Fructose, Galactose." },
+        { "term": "Disaccharid", "definition": "Zweifachzucker aus zwei Bausteinen, z. B. Saccharose, Lactose, Maltose." },
+        { "term": "Polysaccharid", "definition": "Vielfachzucker aus vielen Bausteinen, z. B. Stärke, Glykogen, Cellulose, Chitin." },
+        { "term": "Aldose", "definition": "Zucker mit einer Aldehydgruppe am endständigen C-Atom." },
+        { "term": "Ketose", "definition": "Zucker mit einer Ketogruppe an einem inneren C-Atom." },
+        { "term": "Glykosidische Bindung", "definition": "Bindung, die Zuckerbausteine miteinander oder mit anderen Molekülen verknüpft; pro Bindung wird Wasser frei." },
+        { "term": "Pyranose / Furanose", "definition": "Ringform eines Zuckers als Sechsring bzw. Fünfring." },
+        { "term": "Glykolyse", "definition": "Abbauweg, in dem Glucose zur Energiegewinnung zerlegt wird." }
+      ],
+      "facts": [
+        { "statement": "Kohlenhydrate sind die häufigste Klasse der Biomoleküle.", "isTrue": true, "explain": "Sie machen den grössten Anteil der Biomasse unter den Biomolekülen aus." },
+        { "statement": "Bei Ketosen sitzt die Carbonylgruppe am endständigen C-Atom.", "isTrue": false, "explain": "Das gilt für Aldosen. Bei Ketosen sitzt die Ketogruppe an einem inneren C-Atom." },
+        { "statement": "Pflanzen speichern Glucose als Glykogen.", "isTrue": false, "explain": "Pflanzen speichern Stärke; Glykogen ist der Speicher der Tiere." },
+        { "statement": "Ribose und Desoxyribose sind Bausteine von RNA und DNA.", "isTrue": true, "explain": "Diese Pentosen stecken im Rückgrat der Nucleinsäuren." },
+        { "statement": "Ein Gramm Kohlenhydrat liefert etwa 17,2 kJ.", "isTrue": true, "explain": "Das entspricht etwa 4,1 kcal pro Gramm." },
+        { "statement": "Polysaccharide sind meist gut wasserlöslich und schmecken süss.", "isTrue": false, "explain": "Süss und gut löslich sind die kleinen Zucker. Polysaccharide sind oft schlecht löslich und fast geschmacklos." },
+        { "statement": "Glucose ist für den Menschen ein essenzieller Nährstoff, den der Körper nicht selbst herstellen kann.", "isTrue": false, "explain": "Kohlenhydrate sind nicht essenziell: Der Körper bildet Glucose durch Gluconeogenese, vor allem in der Leber." },
+        { "statement": "Ohne Sauerstoff wird Glucose nach der Glykolyse über Gärung weiterverarbeitet.", "isTrue": true, "explain": "Tiere bilden Milchsäure, Hefen Ethanol." },
+        { "statement": "Cellulose ist ein Energiespeicher der Pflanze.", "isTrue": false, "explain": "Cellulose ist ein Baustoff der Zellwand; Speicher ist die Stärke." }
+      ],
+      "quiz": [
+        { "question": "Welche Formel beschreibt Kohlenhydrate allgemein?", "options": ["$C_nH_{2n}O_n$", "$C_nH_{2n+2}$", "$C_nH_{n}O_{2n}$", "$CH_3COOH$"], "answer": 0, "explain": "Allgemein gilt $C_nH_{2n}O_n$ mit $n \\geq 3$." },
+        { "question": "Welcher Zucker ist ein Disaccharid?", "options": ["Glucose", "Fructose", "Saccharose", "Stärke"], "answer": 2, "explain": "Saccharose besteht aus zwei Bausteinen. Glucose und Fructose sind Monosaccharide, Stärke ist ein Polysaccharid." },
+        { "question": "Woraus besteht Stärke?", "options": ["Cellulose und Chitin", "Amylose und Amylopektin", "Glykogen und Lactose", "Ribose und Desoxyribose"], "answer": 1, "explain": "Stärke ist ein Gemisch aus Amylose und Amylopektin." },
+        { "question": "Wie heisst ein Zucker mit 5 C-Atomen?", "options": ["Triose", "Tetrose", "Hexose", "Pentose"], "answer": 3, "explain": "5 C-Atome = Pentose, z. B. Ribose." },
+        { "question": "Welcher Weg folgt bei Sauerstoff auf die Glykolyse?", "options": ["Citratzyklus", "Milchsäuregärung", "Verseifung", "Proteinbiosynthese"], "answer": 0, "explain": "Aerob folgt der Citratzyklus, anaerob die Gärung." },
+        { "question": "Wie bilden Pflanzen Glucose?", "options": ["Durch Gluconeogenese in der Leber", "Durch Photosynthese (Calvin-Zyklus)", "Durch Gärung", "Durch Beta-Oxidation"], "answer": 1, "explain": "Pflanzen bauen Glucose in der Photosynthese im Calvin-Zyklus auf." }
+      ],
+      "cloze": [
+        { "sentence": "Zucker mit einer Aldehydgruppe am endständigen C-Atom heissen ___.", "answer": "Aldosen", "hint": "Gegenstück der Ketosen" },
+        { "sentence": "Tiere speichern Glucose in Form von ___.", "answer": "Glykogen", "hint": "in Leber und Muskeln" },
+        { "sentence": "Der Sechsring eines Zuckers heisst ___.", "answer": "Pyranose", "hint": "Fünfring: Furanose" },
+        { "sentence": "Zuckerbausteine werden über ___ Bindungen verknüpft.", "answer": "glykosidische", "hint": "Wasser wird abgespalten" },
+        { "sentence": "Der Panzer von Insekten besteht aus dem Polysaccharid ___.", "answer": "Chitin", "hint": "auch in Pilzzellwänden" }
+      ],
+      "sequences": [
+        { "prompt": "Ordne nach steigender Zahl der Bausteine.", "items": ["Monosaccharid", "Disaccharid", "Oligosaccharid", "Polysaccharid"] }
+      ],
+      "exam": [
+        { "question": "Welche Aussage zur Ringbildung von Glucose ist richtig?", "options": ["Der Ring entsteht durch eine Peptidbindung.", "Es entsteht ein Halbacetal; am neuen Stereozentrum gibt es α- und β-Form.", "Glucose bildet immer einen Fünfring.", "Glykosidisch gebundene Zucker zeigen besonders starke Mutarotation."], "answer": 1, "explain": "Eine OH-Gruppe greift das Carbonyl-C an, es entsteht ein Halbacetal mit α/β-Anomeren. Meist Sechsring; glykosidisch gebundene Zucker mutarotieren nicht." },
+        { "question": "Wie viele Wassermoleküle werden frei, wenn 10 Glucose-Bausteine zu einer unverzweigten Kette verknüpft werden?", "options": ["10", "11", "9", "5"], "answer": 2, "explain": "Bei n Bausteinen entstehen n − 1 Bindungen, also 9 Wassermoleküle." },
+        { "question": "Warum ist der Name «Kohlenhydrat» chemisch ungenau?", "options": ["Kohlenhydrate enthalten keinen Kohlenstoff.", "Viele Kohlenhydrate tragen andere Gruppen oder Heteroatome, und manche Stoffe mit derselben Formel sind keine Kohlenhydrate.", "Kohlenhydrate enthalten keinen Sauerstoff.", "Der Name stammt aus dem Englischen."], "answer": 1, "explain": "Der Name folgt der Formel $C_n(H_2O)_m$, aber es sind keine echten «Hydrate» des Kohlenstoffs." },
+        { "question": "Welche Paarung von Polysaccharid und Funktion stimmt?", "options": ["Cellulose – Speicher bei Tieren", "Glykogen – Zellwand der Pflanzen", "Stärke – Speicher bei Pflanzen", "Chitin – Speicher bei Pilzen"], "answer": 2, "explain": "Stärke speichert in Pflanzen, Glykogen in Tieren; Cellulose und Chitin sind Baustoffe." },
+        { "question": "Was passiert mit Glucose in einer Hefezelle ohne Sauerstoff?", "options": ["Glykolyse, dann alkoholische Gärung zu Ethanol", "Direkter Abbau im Citratzyklus", "Umbau zu Chitin", "Beta-Oxidation"], "answer": 0, "explain": "Anaerob folgt auf die Glykolyse die Gärung; Hefe bildet Ethanol." },
+        { "question": "Welche Rolle spielen Kohlenhydrate auf der Zelloberfläche?", "options": ["Sie bilden die Doppelschicht der Membran.", "Als Glykoproteine und Glykolipide (Glykokalyx) dienen sie der Erkennung, z. B. Blutgruppen-Antigene.", "Sie katalysieren Reaktionen wie Enzyme.", "Sie speichern dort Sauerstoff."], "answer": 1, "explain": "Zuckerketten an Proteinen und Lipiden bilden die Glykokalyx und dienen als Erkennungsmerkmale." },
+        { "question": "Fructose ist ...", "options": ["eine Aldopentose.", "ein Disaccharid.", "eine Ketohexose.", "ein Polysaccharid."], "answer": 2, "explain": "Fructose hat 6 C-Atome und eine Ketogruppe: Ketohexose." },
+        { "question": "Wie stellt der menschliche Körper Glucose her, wenn wenig Kohlenhydrate gegessen werden?", "options": ["Durch Photosynthese", "Durch Gluconeogenese, vor allem in der Leber", "Durch Verseifung von Fetten", "Gar nicht, Glucose ist essenziell"], "answer": 1, "explain": "Gluconeogenese, hauptsächlich in der Leber. Deshalb sind Kohlenhydrate nicht essenziell." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    },
+    {
+      "title": "Lipide: wasserscheue Speicher und Membranbausteine",
+      "emoji": "🧈",
+      "lernziele": ["biologie-01"],
+      "sources": [ { "source": 2, "location": "Einleitung; Fettsäuren, Triacylglycerole und Wachse; Membranbildende Lipide; Isoprenoide; Biologische Funktionen" }, { "source": 1, "location": "Biochemie: Funktion (Energiegehalt)" } ],
+      "overview": [
+        "Lipide sind **wasserunlösliche**, hydrophobe Naturstoffe. Sie lösen sich gut in unpolaren Lösungsmitteln. Grund: lange Kohlenwasserstoffketten mit geringer Polarität.",
+        "Viele Lipide sind **amphiphil**: ein wasserliebender Kopf und ein wasserscheuer Schwanz. In Wasser bilden sie Mizellen oder Doppelschichten. Fast alle Biomembranen sind solche **Lipiddoppelschichten** aus Phospholipiden.",
+        "Ein Fett (**Triacylglycerol**) besteht aus Glycerin, das über Esterbindungen mit drei Fettsäuren verknüpft ist. Fettsäuren sind gesättigt (ohne Doppelbindung) oder ungesättigt. Je mehr Doppelbindungen, desto **tiefer der Schmelzpunkt**: Öle sind bei 20 °C flüssig, Fette fest.",
+        "Fette sind der wichtigste **Energiespeicher** des Körpers. Ein Gramm Fett liefert etwa 38,9 kJ, mehr als doppelt so viel wie Zucker (17,2 kJ). Fettsäuren werden in der **Beta-Oxidation** abgebaut. Steroide wie Cholesterin und Sexualhormone gehören ebenfalls zu den Lipiden."
+      ],
+      "intro": {
+        "hook": "Warum ist Olivenöl flüssig und Butter fest, obwohl beides Fett ist? Die Antwort steckt in den Doppelbindungen der Fettsäureketten.",
+        "why": "Lipide bauen jede Zellmembran, speichern Energie besonders dicht und wirken als Hormone. Ohne sie gäbe es keine abgegrenzten Zellen.",
+        "goals": [
+          "Du kannst den Bau eines Fetts aus Glycerin und drei Fettsäuren beschreiben.",
+          "Du kannst gesättigte und ungesättigte Fettsäuren unterscheiden und ihren Einfluss auf den Schmelzpunkt erklären.",
+          "Du kannst die Rollen von Lipiden als Energiespeicher, Membranbaustein und Signalstoff erklären."
+        ]
+      },
+      "keyPoints": [
+        "Lipide: hydrophob, wasserunlöslich, gut löslich in unpolaren Lösungsmitteln.",
+        "Fettsäure: unverzweigte Kohlenwasserstoffkette mit einer Carboxylgruppe am Ende.",
+        "Gesättigt = keine Doppelbindung; ungesättigt = eine oder mehrere, meist cis.",
+        "Mehr Doppelbindungen → tieferer Schmelzpunkt. Fette fest bei 20 °C, Öle flüssig.",
+        "Triacylglycerol = Glycerin + 3 Fettsäuren über Esterbindungen; Verseifung spaltet es.",
+        "Phospholipide sind amphiphil und bilden die Doppelschicht der Biomembranen.",
+        "Steroide: vier verbundene Ringe; z. B. Cholesterin, Gallensäuren, Sexualhormone, Vitamin D.",
+        "Fett liefert ca. 38,9 kJ/g; Abbau der Fettsäuren durch Beta-Oxidation."
+      ],
+      "examples": [
+        { "concept": "Gesättigt vs. ungesättigt", "example": "Myristinsäure und Myristoleinsäure haben beide 14 C-Atome. Die zweite hat eine Doppelbindung und ist deshalb ungesättigt." },
+        { "concept": "Fett vs. Öl", "example": "Bei 20 °C ist ein Fett fest und ein fettes Öl flüssig. Öle enthalten mehr ungesättigte Fettsäuren." },
+        { "concept": "Membranlipid", "example": "Phosphatidylcholin ist ein Phospholipid. Es bildet mit anderen die Doppelschicht deiner Zellmembran." },
+        { "concept": "Steroid", "example": "Cholesterin ist ein wichtiger Membranbestandteil. Testosteron und Östrogen sind Steroidhormone." },
+        { "concept": "Schutz", "example": "Fett unter der Haut schützt vor Kälte und polstert lebenswichtige Organe." }
+      ],
+      "story": {
+        "title": "Die Expedition ins Eis",
+        "setting": "Du bereitest dich auf eine Polarexpedition vor. Die Expeditionsärztin erklärt dir, warum Lipide dein Überleben sichern.",
+        "ending": "Mit vollem Fettspeicher, intakten Membranen und dem Wissen über Lipide brichst du auf. Die Ärztin lacht: «Du weisst jetzt mehr über Fett als die meisten.»",
+        "scenes": [
+          {
+            "heading": "Der Proviant",
+            "narration": ["Du musst leichten, energiereichen Proviant packen. Die Ärztin rechnet vor: Ein Gramm Fett liefert etwa 38,9 kJ, ein Gramm Zucker etwa 17,2 kJ."],
+            "challenge": { "prompt": "Welcher Proviant liefert pro Gramm mehr Energie?", "options": ["Zucker", "Fett", "Beide gleich viel"], "answer": 1, "explain": "Fett liefert mit 38,9 kJ/g mehr als doppelt so viel wie Zucker.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Butter oder Öl?",
+            "narration": ["Im Lager friert die Butter steinhart, das Öl bleibt länger flüssig. Die Ärztin zeigt dir die Ketten: Öl enthält mehr Doppelbindungen, und mehr Doppelbindungen bedeuten einen tieferen Schmelzpunkt."],
+            "challenge": { "prompt": "Was senkt den Schmelzpunkt einer Fettsäure?", "options": ["Mehr Doppelbindungen", "Weniger Doppelbindungen", "Mehr Glycerin"], "answer": 0, "explain": "Je mehr Doppelbindungen, desto tiefer der Schmelzpunkt.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Der Bauplan des Fetts",
+            "narration": ["Die Ärztin zeichnet ein Fettmolekül: ein Glycerin als Rückgrat, daran drei Fettsäuren über Esterbindungen. Deshalb heisst es Triacylglycerol."],
+            "challenge": { "prompt": "Wie viele Fettsäuren hängen an einem Triacylglycerol?", "options": ["Eine", "Zwei", "Drei"], "answer": 2, "explain": "Tri = drei Fettsäuren am Glycerin.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Die Zellgrenze",
+            "narration": ["In der Kälte müssen deine Zellen dicht bleiben. Ihre Membran ist eine Doppelschicht aus Phospholipiden. Die wasserliebenden Köpfe zeigen nach aussen, die wasserscheuen Schwänze nach innen."],
+            "challenge": { "prompt": "Wie nennt man Moleküle mit einem wasserliebenden und einem wasserscheuen Teil?", "options": ["Hydrophil", "Amphiphil", "Essenziell"], "answer": 1, "explain": "Amphiphile Lipide bilden in Wasser Mizellen oder Doppelschichten.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Reserven anzapfen",
+            "narration": ["Nach Tagen im Eis greift dein Körper auf die Fettspeicher zurück. Die Fettsäuren werden schrittweise in der Beta-Oxidation abgebaut."],
+            "challenge": { "prompt": "In welchem Abbauweg werden Fettsäuren verwertet?", "options": ["Glykolyse", "Beta-Oxidation", "Calvin-Zyklus"], "answer": 1, "explain": "Fettsäuren werden über die Beta-Oxidation abgebaut.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          }
+        ]
+      },
+      "terms": [
+        { "term": "Lipid", "definition": "Wasserunlöslicher, hydrophober Naturstoff, gut löslich in unpolaren Lösungsmitteln." },
+        { "term": "Fettsäure", "definition": "Meist unverzweigte Kohlenwasserstoffkette mit einer Carboxylgruppe am Ende." },
+        { "term": "Triacylglycerol", "definition": "Fett oder fettes Öl: Glycerin, verestert mit drei Fettsäuren." },
+        { "term": "Amphiphil", "definition": "Mit einem polaren, wasserliebenden Kopf und einem unpolaren, wasserscheuen Schwanz." },
+        { "term": "Phospholipid", "definition": "Amphiphiles Lipid; Hauptbestandteil der Biomembranen." },
+        { "term": "Steroid", "definition": "Lipid mit vier verbundenen Kohlenstoffringen, z. B. Cholesterin." },
+        { "term": "Verseifung", "definition": "Spaltung eines Fetts in Glycerin und Salze der Fettsäuren." },
+        { "term": "Beta-Oxidation", "definition": "Abbauweg der Fettsäuren zur Energiegewinnung." }
+      ],
+      "facts": [
+        { "statement": "Fette sind bei 20 °C fest, fette Öle flüssig.", "isTrue": true, "explain": "So werden die beiden unterschieden." },
+        { "statement": "Ungesättigte Fettsäuren haben keine Doppelbindung.", "isTrue": false, "explain": "Gesättigte haben keine; ungesättigte haben eine oder mehrere." },
+        { "statement": "Mehr Doppelbindungen erhöhen den Schmelzpunkt.", "isTrue": false, "explain": "Mehr Doppelbindungen senken den Schmelzpunkt." },
+        { "statement": "Phospholipide sind der Hauptbestandteil von Biomembranen.", "isTrue": true, "explain": "Sie bilden die Lipiddoppelschicht." },
+        { "statement": "«Fett» und «Lipid» bedeuten genau dasselbe.", "isTrue": false, "explain": "Fette (Triglyceride) sind nur eine Untergruppe der Lipide." },
+        { "statement": "Cholesterin ist ein Steroid.", "isTrue": true, "explain": "Es ist das bekannteste Steroid und ein wichtiger Membranbestandteil." },
+        { "statement": "Fett liefert pro Gramm weniger Energie als Zucker.", "isTrue": false, "explain": "Fett: ca. 38,9 kJ/g; Zucker: ca. 17,2 kJ/g." },
+        { "statement": "Omega-3- und Omega-6-Fettsäuren sind essenziell.", "isTrue": true, "explain": "Der Körper kann sie nicht selbst bilden; sie müssen mit der Nahrung kommen." },
+        { "statement": "Der Körper speichert überschüssige Glucose vor allem als Glykogen und nur wenig als Fett.", "isTrue": false, "explain": "Umgekehrt: Fett ist der wichtigste Energiespeicher; nur kleine Mengen werden als Glykogen gespeichert." }
+      ],
+      "quiz": [
+        { "question": "Warum sind Lipide wasserunlöslich?", "options": ["Wegen vieler Ladungen", "Wegen langer, wenig polarer Kohlenwasserstoffketten", "Weil sie Peptidbindungen haben", "Weil sie sehr klein sind"], "answer": 1, "explain": "Die langen Kohlenwasserstoffketten sind kaum polar." },
+        { "question": "Welche Bindung verknüpft Glycerin und Fettsäuren im Fett?", "options": ["Peptidbindung", "Glykosidische Bindung", "Esterbindung", "Disulfidbrücke"], "answer": 2, "explain": "Fette sind Ester aus Glycerin und drei Fettsäuren." },
+        { "question": "Was bilden amphiphile Lipide in Wasser?", "options": ["Mizellen oder Doppelschichten", "Kristalle", "Peptide", "Stärkekörner"], "answer": 0, "explain": "Die wasserscheuen Schwänze lagern sich zusammen, die Köpfe zeigen zum Wasser." },
+        { "question": "Welches ist KEIN Steroid?", "options": ["Cholesterin", "Testosteron", "Vitamin D", "Phosphatidylcholin"], "answer": 3, "explain": "Phosphatidylcholin ist ein Phospholipid." },
+        { "question": "Welche Funktion hat Fett im Körper NICHT?", "options": ["Energiespeicher", "Kälteschutz", "Schutzpolster um Organe", "Katalyse von Reaktionen als Enzym"], "answer": 3, "explain": "Enzyme sind Proteine, keine Fette." },
+        { "question": "Was entsteht bei der Verseifung eines Fetts?", "options": ["Glucose und Wasser", "Glycerin und Fettsäuresalze", "Aminosäuren", "Cholesterin"], "answer": 1, "explain": "Verseifung spaltet in Glycerin und Salze der Fettsäuren." }
+      ],
+      "cloze": [
+        { "sentence": "Ein Fett besteht aus Glycerin und drei ___.", "answer": "Fettsäuren", "hint": "Ketten mit Carboxylgruppe" },
+        { "sentence": "Fettsäuren ohne Doppelbindung heissen ___.", "answer": "gesättigt", "hint": "Gegenteil von ungesättigt" },
+        { "sentence": "Biomembranen bestehen hauptsächlich aus ___.", "answer": "Phospholipiden", "hint": "amphiphile Lipide" },
+        { "sentence": "Fettsäuren werden in der ___ abgebaut.", "answer": "Beta-Oxidation", "hint": "griechischer Buchstabe" },
+        { "sentence": "Ein Gramm Fett liefert etwa ___ kJ.", "answer": "38,9", "hint": "mehr als doppelt so viel wie Zucker" }
+      ],
+      "sequences": [],
+      "exam": [
+        { "question": "Warum ist Olivenöl bei Raumtemperatur flüssig, Butter dagegen fest?", "options": ["Öl enthält mehr Glycerin.", "Öl enthält mehr ungesättigte Fettsäuren; Doppelbindungen senken den Schmelzpunkt.", "Öl enthält Proteine.", "Butter enthält mehr Doppelbindungen."], "answer": 1, "explain": "Mehr Doppelbindungen → tieferer Schmelzpunkt." },
+        { "question": "Wie viel Energie liefern 10 g Fett ungefähr?", "options": ["172 kJ", "38,9 kJ", "389 kJ", "3890 kJ"], "answer": 2, "explain": "$10 \\cdot 38{,}9 = 389$ kJ." },
+        { "question": "Welche Eigenschaft macht Phospholipide zu Membranbausteinen?", "options": ["Sie sind vollständig hydrophil.", "Sie sind amphiphil und bilden Doppelschichten.", "Sie sind Polysaccharide.", "Sie sind kovalent mit DNA verbunden."], "answer": 1, "explain": "Polarer Kopf und unpolarer Schwanz → Lipiddoppelschicht." },
+        { "question": "Welche Zuordnung stimmt?", "options": ["Vitamin K – Blutgerinnung", "Vitamin D – Sehen", "Vitamin A – Blutgerinnung", "Vitamin E – Calciumhaushalt"], "answer": 0, "explain": "K: Gerinnung; A: Sehen und Haut; D: Calcium/Phosphat; E: Antioxidans." },
+        { "question": "Warum ist Fett ein besserer Langzeitspeicher als Glykogen?", "options": ["Fett liefert pro Gramm mehr als doppelt so viel Energie.", "Fett ist wasserlöslich.", "Fett ist ein Protein.", "Fett wird in der Glykolyse abgebaut."], "answer": 0, "explain": "38,9 kJ/g gegenüber 17,2 kJ/g bei Zucker." },
+        { "question": "Was beschreibt den Bau eines Steroids?", "options": ["Glycerin mit drei Fettsäuren", "Vier verbundene Ringe: drei Sechsringe und ein Fünfring", "Eine Kette aus Aminosäuren", "Ein Ring aus Glucose"], "answer": 1, "explain": "Steroide haben vier verbundene C-Ringe (3 × 6, 1 × 5)." },
+        { "question": "Welche Aussage über essenzielle Fettsäuren stimmt?", "options": ["Sie sind gesättigt.", "Omega-9 ist essenziell.", "Sie sind mehrfach ungesättigt und müssen mit der Nahrung aufgenommen werden.", "Der Körper bildet sie aus Glucose."], "answer": 2, "explain": "Omega-3 und Omega-6 sind essenziell; Omega-9 kann der Körper selbst bilden." },
+        { "question": "Welche Lipide wirken als Hormone oder Signalstoffe?", "options": ["Wachse und Chitin", "Steroidhormone, Eicosanoide, Prostaglandine", "Cellulose und Stärke", "Triglyceride im Fettgewebe"], "answer": 1, "explain": "Steroidhormone, Eicosanoide und Prostaglandine sind lipidische Botenstoffe." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    },
+    {
+      "title": "Proteine: Aminosäureketten mit Form und Funktion",
+      "emoji": "🧬",
+      "lernziele": ["biologie-01"],
+      "sources": [ { "source": 3, "location": "Einleitung; Proteinbiosynthese; Proteinstruktur; Proteinchemie (Denaturierung); Biologische Funktionen; Protein in der Nahrung" } ],
+      "overview": [
+        "Ein Protein ist ein biologisches **Makromolekül** aus Aminosäuren, die über **Peptidbindungen** verknüpft sind. Proteine stecken in jeder Zelle und machen meist mehr als die Hälfte der Trockenmasse aus.",
+        "Der Mensch nutzt **21 proteinogene Aminosäuren**. Acht davon sind essenziell: Sie müssen mit der Nahrung kommen. Ketten unter etwa 100 Aminosäuren nennt man Peptide, längere Proteine.",
+        "Die Form entsteht in vier Ebenen. **Primärstruktur**: die Reihenfolge der Aminosäuren. **Sekundärstruktur**: α-Helix und β-Faltblatt, gehalten durch Wasserstoffbrücken. **Tertiärstruktur**: die 3D-Faltung durch Seitenketten, z. B. Disulfidbrücken. **Quartärstruktur**: mehrere Ketten zusammen.",
+        "Aus der Form folgt die Funktion: Enzyme **katalysieren** den Stoffwechsel, Hämoglobin transportiert, Kollagen stützt, Antikörper wehren ab. Hitze oder Säure können die Form zerstören (**Denaturierung**). Im Hunger baut der Körper Proteine zu Aminosäuren ab und gewinnt daraus Energie."
+      ],
+      "intro": {
+        "hook": "Ein Ei wird beim Kochen fest und weiss. Dabei ändert sich keine einzige Aminosäure, nur die Form der Proteine.",
+        "why": "Proteine sind die Arbeiter der Zelle. Fast jede Stoffwechselreaktion braucht ein Enzym, und Enzyme sind Proteine. Ihre Form entscheidet, ob sie funktionieren.",
+        "goals": [
+          "Du kannst die vier Strukturebenen eines Proteins beschreiben.",
+          "Du kannst erklären, was bei der Denaturierung passiert.",
+          "Du kannst Funktionen von Proteinen im Stoffwechsel nennen und Beispiele zuordnen."
+        ]
+      },
+      "keyPoints": [
+        "Protein = Kette aus Aminosäuren, verknüpft über Peptidbindungen.",
+        "21 proteinogene Aminosäuren beim Menschen, davon 8 essenziell.",
+        "Unter ca. 100 Aminosäuren: Peptid; darüber: Protein.",
+        "Primärstruktur = Aminosäuresequenz; sie ist in der DNA codiert.",
+        "Sekundärstruktur = α-Helix, β-Faltblatt; Wasserstoffbrücken im Rückgrat.",
+        "Tertiärstruktur = 3D-Faltung durch Seitenketten: Disulfidbrücken, H-Brücken, hydrophobe Effekte, ionische Wechselwirkungen.",
+        "Quartärstruktur = mehrere Polypeptidketten, z. B. Antikörper aus zwei schweren und zwei leichten Ketten.",
+        "Denaturierung zerstört Sekundär-, Tertiär- und Quartärstruktur; die Primärstruktur bleibt."
+      ],
+      "examples": [
+        { "concept": "Denaturierung", "example": "Gekochtes Eiweiss wird fest. Die Hitze zerstört die Raumstruktur, die Sequenz bleibt gleich." },
+        { "concept": "Transport", "example": "Hämoglobin transportiert Sauerstoff im Blut, Transferrin transportiert Eisen." },
+        { "concept": "Struktur und Bewegung", "example": "Kollagen und Keratin geben Halt. Aktin und Myosin bewegen deine Muskeln." },
+        { "concept": "Abwehr", "example": "Antikörper bekämpfen Infektionen. Sie bestehen aus vier Ketten, verbunden durch Disulfidbrücken." },
+        { "concept": "Riesenprotein", "example": "Titin ist das grösste bekannte Protein des Menschen: über 30 000 Aminosäuren." }
+      ],
+      "story": {
+        "title": "Die Proteinfabrik",
+        "setting": "Du wirst auf Zellgrösse geschrumpft und bekommst eine Führung durch die Proteinproduktion einer Leberzelle.",
+        "ending": "Zurück in normaler Grösse weisst du: Sequenz bestimmt Form, Form bestimmt Funktion. Und ein gekochtes Ei siehst du nie mehr gleich.",
+        "scenes": [
+          {
+            "heading": "Am Ribosom",
+            "narration": ["Am Ribosom werden Aminosäuren aneinandergehängt. Die Reihenfolge ist in der DNA codiert und wird Codon für Codon abgelesen. Diese Sequenz ist die Primärstruktur."],
+            "challenge": { "prompt": "Was legt die Reihenfolge der Aminosäuren fest?", "options": ["Die DNA", "Die Temperatur", "Die Glykolyse"], "answer": 0, "explain": "Die DNA codiert die Aminosäuresequenz; das Ribosom setzt sie um.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Spiralen und Faltblätter",
+            "narration": ["Die frische Kette rollt sich stellenweise zu Spiralen ein, an anderen Stellen legt sie sich in Falten. Wasserstoffbrücken im Rückgrat halten diese α-Helices und β-Faltblätter."],
+            "challenge": { "prompt": "Zu welcher Strukturebene gehören α-Helix und β-Faltblatt?", "options": ["Primärstruktur", "Sekundärstruktur", "Quartärstruktur"], "answer": 1, "explain": "Lokale Motive wie α-Helix und β-Faltblatt bilden die Sekundärstruktur.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Der Knäuel nimmt Form an",
+            "narration": ["Jetzt faltet sich die ganze Kette in 3D. Zwei Cysteine finden sich und bilden eine kovalente Disulfidbrücke. Helferproteine, die Chaperone, unterstützen die Faltung."],
+            "challenge": { "prompt": "Welche kovalente Bindung zwischen Seitenketten stabilisiert die Tertiärstruktur?", "options": ["Glykosidische Bindung", "Esterbindung", "Disulfidbrücke"], "answer": 2, "explain": "Disulfidbrücken verbinden Cystein-Reste kovalent.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Teamarbeit",
+            "narration": ["In der Nachbarhalle lagern sich vier Ketten zu einem Antikörper zusammen: zwei schwere und zwei leichte. Mehrere Ketten in einem Komplex bilden die Quartärstruktur."],
+            "challenge": { "prompt": "Ein Antikörper aus vier Polypeptidketten zeigt welche Strukturebene?", "options": ["Quartärstruktur", "Sekundärstruktur", "Primärstruktur"], "answer": 0, "explain": "Zusammenschluss mehrerer Ketten = Quartärstruktur.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Fieberalarm",
+            "narration": ["Plötzlich steigt die Temperatur stark. Einige Proteine verlieren ihre Form, die Sequenz bleibt aber erhalten. Sie funktionieren nicht mehr."],
+            "challenge": { "prompt": "Was bleibt bei der Denaturierung erhalten?", "options": ["Die Tertiärstruktur", "Die Primärstruktur", "Die Quartärstruktur"], "answer": 1, "explain": "Denaturierung verändert die Raumstruktur, nicht die Aminosäuresequenz.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          },
+          {
+            "heading": "Notreserve",
+            "narration": ["Zum Schluss zeigt man dir den Hungerfall: Proteine aus Leber, Milz und Muskel werden zu Aminosäuren abgebaut. Diese werden zu Pyruvat umgebaut und für die Gluconeogenese oder direkt zur Energiegewinnung genutzt."],
+            "challenge": { "prompt": "Wozu können Aminosäuren aus abgebauten Proteinen im Hunger dienen?", "options": ["Zur Gluconeogenese oder Energiegewinnung", "Zur Bildung von Cellulose", "Zur Photosynthese"], "answer": 0, "explain": "Über Pyruvat speisen sie die Gluconeogenese oder liefern direkt Energie.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+          }
+        ]
+      },
+      "terms": [
+        { "term": "Protein", "definition": "Biologisches Makromolekül aus Aminosäuren, verknüpft über Peptidbindungen." },
+        { "term": "Peptid", "definition": "Kurze Aminosäurekette, unter etwa 100 Bausteinen." },
+        { "term": "Essenzielle Aminosäure", "definition": "Aminosäure, die der Körper nicht herstellen kann; beim Menschen acht." },
+        { "term": "Primärstruktur", "definition": "Lineare Reihenfolge der Aminosäuren." },
+        { "term": "Sekundärstruktur", "definition": "Lokale Motive wie α-Helix und β-Faltblatt, stabilisiert durch Wasserstoffbrücken." },
+        { "term": "Tertiärstruktur", "definition": "Gesamte 3D-Faltung einer Kette durch Wechselwirkungen der Seitenketten." },
+        { "term": "Quartärstruktur", "definition": "Zusammenschluss mehrerer Polypeptidketten zu einem Komplex." },
+        { "term": "Denaturierung", "definition": "Verlust der Raumstruktur durch Hitze, Säure, Salze u. a.; die Sequenz bleibt." },
+        { "term": "Chaperon", "definition": "Helferprotein, das andere Proteine beim Falten unterstützt." }
+      ],
+      "facts": [
+        { "statement": "Proteine machen meist mehr als die Hälfte der Trockenmasse einer Zelle aus.", "isTrue": true, "explain": "Sie kommen in jeder Zelle vor." },
+        { "statement": "Der Mensch nutzt 20 proteinogene Aminosäuren, keine weitere.", "isTrue": false, "explain": "Es sind 21: die 20 lange bekannten plus Selenocystein." },
+        { "statement": "Bei der Denaturierung wird die Primärstruktur zerstört.", "isTrue": false, "explain": "Die Sequenz bleibt; verändert werden Sekundär-, Tertiär- und Quartärstruktur." },
+        { "statement": "Die α-Helix wird durch Wasserstoffbrücken stabilisiert.", "isTrue": true, "explain": "H-Brücken zwischen Peptidgruppen des Rückgrats." },
+        { "statement": "Disulfidbrücken verbinden zwei Cystein-Reste kovalent.", "isTrue": true, "explain": "Sie stabilisieren Tertiär- und Quartärstruktur." },
+        { "statement": "Enzyme sind Lipide.", "isTrue": false, "explain": "Enzyme sind Proteine." },
+        { "statement": "Ketten mit 50 Aminosäuren bezeichnet man meist als Peptid.", "isTrue": true, "explain": "Unter etwa 100 Aminosäuren spricht man von Peptiden." },
+        { "statement": "Alle 21 Aminosäuren kann der Körper selbst herstellen.", "isTrue": false, "explain": "Acht sind essenziell und müssen mit der Nahrung kommen." },
+        { "statement": "Myosin ist an der Muskelkontraktion beteiligt.", "isTrue": true, "explain": "Aktin und Myosin bewegen die Muskeln." }
+      ],
+      "quiz": [
+        { "question": "Welche Bindung verknüpft Aminosäuren in einem Protein?", "options": ["Glykosidische Bindung", "Esterbindung", "Peptidbindung", "Ionenbindung"], "answer": 2, "explain": "Aminosäuren sind über Peptidbindungen verknüpft." },
+        { "question": "Was ist die Primärstruktur?", "options": ["Die 3D-Faltung", "Die Aminosäurereihenfolge", "Der Zusammenschluss mehrerer Ketten", "Die α-Helix"], "answer": 1, "explain": "Primärstruktur = lineare Sequenz der Aminosäuren." },
+        { "question": "Welches Protein transportiert Sauerstoff?", "options": ["Keratin", "Kollagen", "Hämoglobin", "Myosin"], "answer": 2, "explain": "Hämoglobin ist ein Transportprotein für Sauerstoff." },
+        { "question": "Welche Wechselwirkung gehört NICHT zur Stabilisierung der Tertiärstruktur?", "options": ["Disulfidbrücken", "Hydrophobe Effekte", "Glykosidische Bindungen", "Ionische Wechselwirkungen"], "answer": 2, "explain": "Glykosidische Bindungen verknüpfen Zucker, nicht Aminosäure-Seitenketten." },
+        { "question": "Wo werden Proteine zusammengebaut?", "options": ["Am Ribosom", "Im Fettgewebe", "In der Zellwand", "Im Citratzyklus"], "answer": 0, "explain": "Ribosomen verknüpfen die Aminosäuren in der Reihenfolge der Codons." },
+        { "question": "Was passiert mit Nahrungsproteinen bei der Verdauung?", "options": ["Sie werden unverändert ins Blut aufgenommen.", "Sie werden zu Aminosäuren abgebaut, die ins Pfortaderblut gelangen.", "Sie werden zu Glykogen.", "Sie werden zu Fettsäuren verestert."], "answer": 1, "explain": "Darmzellen nehmen Aminosäuren auf und geben sie ins Pfortaderblut zur Leber." }
+      ],
+      "cloze": [
+        { "sentence": "Lokale Motive wie die α-Helix bilden die ___.", "answer": "Sekundärstruktur", "hint": "zweite Ebene" },
+        { "sentence": "Der Mensch hat 21 proteinogene Aminosäuren, davon sind ___ essenziell.", "answer": "8", "hint": "eine Zahl unter 10" },
+        { "sentence": "Gekochtes Eiweiss wird fest, weil seine Proteine ___ werden.", "answer": "denaturiert", "hint": "Verlust der Raumstruktur" },
+        { "sentence": "Mehrere Polypeptidketten in einem Komplex bilden die ___.", "answer": "Quartärstruktur", "hint": "vierte Ebene" },
+        { "sentence": "Helferproteine, die beim Falten helfen, heissen ___.", "answer": "Chaperone", "hint": "englisch für Begleiter" }
+      ],
+      "sequences": [
+        { "prompt": "Ordne die Strukturebenen eines Proteins von der einfachsten zur komplexesten.", "items": ["Primärstruktur", "Sekundärstruktur", "Tertiärstruktur", "Quartärstruktur"] }
+      ],
+      "exam": [
+        { "question": "Ein Enzym verliert bei 70 °C seine Wirkung. Welche Erklärung passt?", "options": ["Die Aminosäuresequenz wird umgeschrieben.", "Die Raumstruktur wird zerstört (Denaturierung), die Sequenz bleibt.", "Das Enzym wird zu Glucose abgebaut.", "Die Peptidbindungen werden zu Esterbindungen."], "answer": 1, "explain": "Hitze denaturiert: Sekundär- bis Quartärstruktur gehen verloren, die Primärstruktur bleibt." },
+        { "question": "Warum ist die Primärstruktur für die Funktion entscheidend?", "options": ["Sie bestimmt, wie sich die Kette faltet, und damit die Form.", "Sie bestimmt nur die Farbe.", "Sie spielt keine Rolle.", "Sie legt den Energiegehalt fest."], "answer": 0, "explain": "Die Seitenketten in der Sequenz bestimmen die 3D-Faltung, und die Form bestimmt die Funktion." },
+        { "question": "Welche Zuordnung von Protein und Funktion ist falsch?", "options": ["Antikörper – Abwehr", "Kollagen – Struktur", "Myosin – Sauerstofftransport", "Enzym – Katalyse"], "answer": 2, "explain": "Myosin dient der Muskelkontraktion; Sauerstoff transportiert Hämoglobin." },
+        { "question": "Welche Bedingungen braucht ein Protein für die korrekte Faltung laut Quelle?", "options": ["Wässriges Milieu, enger pH-Bereich, passende Temperatur", "Organisches Lösungsmittel und hohe Temperatur", "Starke Säure", "Hoher Druck"], "answer": 0, "explain": "Säuren, Lösungsmittel, Hitze und Druck führen dagegen zur Denaturierung." },
+        { "question": "Ein Molekül aus 4 verbundenen Polypeptidketten wird durch Säure in Einzelketten zerlegt; die Ketten bleiben intakt. Welche Ebene ging verloren?", "options": ["Primärstruktur", "Quartärstruktur", "Peptidbindungen", "Keine"], "answer": 1, "explain": "Der Zusammenhalt mehrerer Ketten ist die Quartärstruktur; die Peptidbindungen der Ketten bleiben." },
+        { "question": "Wie dienen Proteine im Hungerstoffwechsel?", "options": ["Gar nicht", "Sie werden zu Aminosäuren abgebaut und über Pyruvat zur Gluconeogenese oder Energiegewinnung genutzt.", "Sie werden direkt zu Fett umgebaut.", "Sie werden zu Stärke polymerisiert."], "answer": 1, "explain": "Proteine aus Leber, Milz und Muskel dienen dann als Reserve." },
+        { "question": "Welche Rolle spielen Proteine im Stoffwechsel am direktesten?", "options": ["Sie sind Hauptbaustoff der Membran-Doppelschicht.", "Als Enzyme katalysieren sie die Stoffwechselreaktionen.", "Sie sind der wichtigste Energiespeicher.", "Sie bilden die Zellwand der Pflanzen."], "answer": 1, "explain": "Enzyme sind Proteine und beschleunigen die Reaktionen; Speicher sind Fette und Glykogen." },
+        { "question": "Welche Aussage zu den drei Stoffklassen stimmt?", "options": ["Kohlenhydrate: Peptidbindung; Proteine: glykosidische Bindung", "Fette: Esterbindungen; Proteine: Peptidbindungen; Polysaccharide: glykosidische Bindungen", "Alle drei nutzen Disulfidbrücken als Hauptbindung", "Fette: Peptidbindung"], "answer": 1, "explain": "Jede Klasse hat ihre typische Verknüpfung: Ester (Fett), Peptid (Protein), glykosidisch (Zucker)." }
+      ],
+      "math": { "formulas": [], "workedExamples": [], "templates": [] }
+    }
+  ] } ]
+}

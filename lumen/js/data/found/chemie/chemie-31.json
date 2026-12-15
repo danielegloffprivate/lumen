@@ -1,0 +1,154 @@
+{
+  "format": "lumen-pack",
+  "version": 2,
+  "topic": {
+    "title": "Die Vielfalt der Kohlenstoffverbindungen",
+    "emoji": "🧬",
+    "summary": "Warum es Millionen organische Verbindungen gibt: vier Bindungen pro C-Atom, stabile C–C-Bindungen, Ketten, Verzweigungen und Ringe, Mehrfachbindungen, Heteroatome und Isomerie.",
+    "sources": [
+      { "kind": "url", "name": "Organische Chemie für Schüler/ Kohlenstoff als Bindungspartner (Wikibooks)", "url": "https://de.wikibooks.org/wiki/Organische_Chemie_f%C3%BCr_Sch%C3%BCler/_Kohlenstoff_als_Bindungspartner" },
+      { "kind": "url", "name": "Vielfalt organischer Stoffe (Lernhelfer Schülerlexikon Chemie)", "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/chemie/artikel/vielfalt-organischer-stoffe" }
+    ]
+  },
+  "groups": [
+    {
+      "title": "Warum Kohlenstoff so vielseitig ist",
+      "blocks": [
+        {
+          "title": "Kohlenstoff – der Baumeister der organischen Chemie",
+          "emoji": "🧱",
+          "lernziele": ["chemie-31"],
+          "sources": [
+            { "source": 1, "location": "Kohlenstoff als Bindungspartner: Bindigkeit, Alkane/Alkene/Alkine, Ringe, Isomere" },
+            { "source": 2, "location": "Vielfalt organischer Stoffe: Anzahl, Beispiele, Bau des C-Atoms" }
+          ],
+          "overview": [
+            "Es gibt **Millionen** organische Verbindungen. Anorganische Verbindungen kennt man nur rund 100 000 bis 150 000 (je nach Quelle). Dabei bestehen organische Stoffe meist aus nur fünf bis sechs Elementen: C und H, oft dazu O, N, P und S.",
+            "Der Schlüssel ist das C-Atom. Es hat **vier Aussenelektronen** und braucht vier weitere für das Oktett. Darum bildet es **vier Elektronenpaarbindungen**. Stell dir ein Atom mit vier Armen vor, die nach Partnern greifen.",
+            "C-Atome binden besonders gut **an andere C-Atome**. Die C–C-Bindung ist sehr stabil. So entstehen lange **Ketten**, **Verzweigungen** und **Ringe**.",
+            "Dazu kommen Einfach-, Doppel- und Dreifachbindungen sowie andere Atome wie O, N oder S. Und dieselbe Summenformel kann zu verschiedenen Molekülen gehören: **Isomere**. Mit jedem zusätzlichen C-Atom wächst die Zahl der Möglichkeiten stark."
+          ],
+          "intro": {
+            "hook": "Aus nur einer Handvoll Elementen baut die Natur Erdgas, Essig, Zucker, Fette und Eiweisse. Wie geht das?",
+            "why": "Die Vielfalt der Kohlenstoffverbindungen ist die Grundlage der ganzen organischen Chemie und des Lebens. Wer die Gründe kennt, versteht jede spätere Stoffklasse leichter.",
+            "goals": [
+              "Du kannst die Vierbindigkeit des C-Atoms mit seinen Aussenelektronen begründen.",
+              "Du kannst erklären, wie Ketten, Verzweigungen, Ringe und Mehrfachbindungen die Vielfalt erhöhen.",
+              "Du kannst den Begriff Isomere erklären und Beispiele für Isomerenzahlen nennen.",
+              "Du kannst organische von anorganischen Kohlenstoffverbindungen abgrenzen."
+            ]
+          },
+          "keyPoints": [
+            "C hat 4 Aussenelektronen und bildet deshalb 4 Elektronenpaarbindungen (Edelgaskonfiguration/Oktett).",
+            "C–C-Bindungen sind sehr stabil: Es entstehen lange Ketten und Ringe.",
+            "Ketten können unverzweigt (n-Alkane) oder verzweigt (iso-Alkane) sein; Ringe heissen bei Alkanen Cycloalkane.",
+            "Neben Einfachbindungen gibt es Doppel- (Alkene) und Dreifachbindungen (Alkine).",
+            "Freie Bindungsstellen können H, O, N, S oder P tragen.",
+            "Isomere: gleiche Summenformel, andere Struktur, andere Eigenschaften. C₆H₁₄ hat 5, C₁₀H₂₂ schon 75 Isomere."
+          ],
+          "examples": [
+            { "concept": "Vierbindigkeit", "example": "Methan (CH₄): Ein C-Atom ist mit vier H-Atomen verbunden. Die vier Bindungen zeigen in die Ecken eines Tetraeders (Winkel etwa 109,5°). Methan steckt im Erdgas." },
+            { "concept": "Mehrfachbindung", "example": "Ethen enthält eine C=C-Doppelbindung. Es entsteht beim Reifen von Früchten. Das C-Atom der Doppelbindung hat drei Bindungspartner im Winkel von 120°." },
+            { "concept": "Isomere", "example": "Butan (C₄H₁₀) gibt es in 2 Formen, Pentan (C₅H₁₂) in 3, Hexan (C₆H₁₄) in 5. Gleiche Formel, aber anders verknüpfte Atome." },
+            { "concept": "Explosion der Möglichkeiten", "example": "C₇H₁₆: 9 Isomere. C₁₀H₂₂: 75. C₂₀H₄₂: theoretisch 366 319. Tatsächlich existieren weniger als theoretisch möglich." },
+            { "concept": "Ringe", "example": "Cyclohexan ist ein Sechserring ohne Ringspannung und darum stabil. Cyclopropan und Cyclobutan sind stark gespannt und instabil." },
+            { "concept": "Heteroatome", "example": "Ethanol (Trinkalkohol) und Essigsäure (Ethansäure) enthalten neben C und H auch Sauerstoff." }
+          ],
+          "story": {
+            "title": "Im Labor der vier Arme",
+            "setting": "Du bist Praktikantin bzw. Praktikant in einem Chemielabor. Deine Chefin gibt dir einen Baukasten mit C-, H- und O-Kugeln und sagt: «Zeig mir, warum es so viele organische Stoffe gibt.»",
+            "ending": "Am Abend liegen Dutzende Modelle auf dem Tisch. Deine Chefin nickt: «Vier Arme, stabile Ketten, Ringe, Mehrfachbindungen, fremde Atome und Isomere. Genau daraus entsteht die Vielfalt.»",
+            "scenes": [
+              {
+                "heading": "Die erste Kugel",
+                "narration": ["Du nimmst eine schwarze C-Kugel. Sie hat vier Löcher. Die Chefin erklärt: C hat vier Aussenelektronen und braucht vier weitere für das Oktett. Jede gemeinsame Elektronenpaarbindung bringt eines. Du steckst vier H-Kugeln an: Methan, CH₄."],
+                "challenge": { "prompt": "Warum hat die C-Kugel genau vier Löcher?", "options": ["Weil C vier Aussenelektronen hat und vier Elektronenpaarbindungen bildet", "Weil C vier Protonen hat", "Weil C immer vier Ionen bildet"], "answer": 0, "explain": "Vier Aussenelektronen plus vier geteilte Elektronen ergeben das Oktett. Darum vier Bindungen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Kette um Kette",
+                "narration": ["Jetzt verbindest du C mit C, immer weiter. Die Kette hält bombenfest. Die Chefin sagt: C–C-Bindungen sind besonders stabil. Darum kann Kohlenstoff lange Ketten bilden. Lange unverzweigte Ketten bilden im Raum eine Zickzacklinie."],
+                "challenge": { "prompt": "Welche Eigenschaft erlaubt lange Kohlenstoffketten?", "options": ["C bildet Ionen mit sich selbst", "Die C–C-Bindung ist sehr stabil", "C ist ein Metall"], "answer": 1, "explain": "Die stabile C–C-Bindung ist der Grund für lange Ketten und Ringe.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Gleiche Kugeln, anderes Modell",
+                "narration": ["Mit vier C- und zehn H-Kugeln baust du eine gerade Kette: n-Butan. Dann setzt du ein C-Atom seitlich an: ein verzweigtes Molekül. Beide haben die Formel C₄H₁₀. Die Chefin: Das sind Isomere. Gleiche Summenformel, andere Struktur, andere Eigenschaften. Das verzweigte Isomer siedet tiefer."],
+                "challenge": { "prompt": "Wie viele Isomere hat Pentan (C₅H₁₂) laut Tabelle der Chefin?", "options": ["2", "5", "3"], "answer": 2, "explain": "Butan hat 2, Pentan 3, Hexan 5 Isomere.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Der Ring schliesst sich",
+                "narration": ["Du verbindest die Enden einer Sechserkette. Es entsteht Cyclohexan. Ringförmige Alkane heissen Cycloalkane und haben die allgemeine Formel CₙH₂ₙ, Kettenalkane CₙH₂ₙ₊₂. Ein Dreierring wirkt verbogen: Cyclopropan ist stark gespannt und instabil. Der Sechserring ist praktisch spannungsfrei."],
+                "challenge": { "prompt": "Welcher Ring ist praktisch ohne Ringspannung?", "options": ["Cyclopropan", "Cyclobutan", "Cyclohexan"], "answer": 2, "explain": "Cyclohexan ist spannungsfrei; Drei- und Viererringe sind gespannt und instabil.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Doppelt und dreifach",
+                "narration": ["Die Chefin gibt dir Doppelstecker. Zwei C-Atome teilen nun zwei Elektronenpaare: eine Doppelbindung wie in Ethen. Jedes dieser C-Atome hat dann nur noch drei Bindungspartner, Winkel 120°. Bei einer Dreifachbindung sind es zwei Partner, Winkel 180°. Alkane sind gesättigt, Alkene und Alkine ungesättigt."],
+                "challenge": { "prompt": "Ein C-Atom mit einer Dreifachbindung hat wie viele Bindungspartner?", "options": ["Zwei", "Drei", "Vier"], "answer": 0, "explain": "Die Dreifachbindung belegt drei der vier Bindungen; es bleibt ein weiterer Partner, also zwei Partner, Winkel 180°.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              },
+              {
+                "heading": "Fremde Gäste",
+                "narration": ["Zum Schluss steckst du eine rote O-Kugel an die Kette: Aus Ethan wird Ethanol. Neben H können an freie Bindungsstellen auch O, N, S oder P. Die Chefin warnt: CO, CO₂, Kohlensäure und Carbonate wie CaCO₃ zählt man trotzdem zur anorganischen Chemie."],
+                "challenge": { "prompt": "Welche Verbindung zählt NICHT zur organischen Chemie?", "options": ["Ethanol", "Calciumcarbonat (CaCO₃)", "Methan"], "answer": 1, "explain": "Carbonate gehören wie CO und CO₂ zu den Ausnahmen, die als anorganisch gelten.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Vierbindigkeit", "definition": "Das C-Atom bildet vier Elektronenpaarbindungen, weil es vier Aussenelektronen hat und so das Oktett erreicht." },
+            { "term": "Elektronenpaarbindung", "definition": "Bindung, bei der zwei Atome ein gemeinsames Elektronenpaar teilen und so Edelgaskonfiguration erreichen." },
+            { "term": "Isomere", "definition": "Verbindungen mit gleicher Summenformel, aber unterschiedlicher Struktur und darum unterschiedlichen Eigenschaften." },
+            { "term": "n-Alkan", "definition": "Alkan mit unverzweigter Kohlenstoffkette." },
+            { "term": "iso-Alkan", "definition": "Alkan mit verzweigter Kohlenstoffkette." },
+            { "term": "Cycloalkan", "definition": "Ringförmiges Alkan mit der allgemeinen Formel CₙH₂ₙ." },
+            { "term": "gesättigt", "definition": "Kohlenwasserstoff nur mit Einfachbindungen (Alkane)." },
+            { "term": "ungesättigt", "definition": "Kohlenwasserstoff mit mindestens einer Doppel- (Alken) oder Dreifachbindung (Alkin)." },
+            { "term": "Vis vitalis", "definition": "Von Berzelius angenommene «Lebenskraft», die angeblich für die Bildung organischer Stoffe nötig war; durch Wöhlers Harnstoffsynthese 1828 widerlegt." }
+          ],
+          "facts": [
+            { "statement": "Ein C-Atom hat vier Aussenelektronen.", "isTrue": true, "explain": "Kohlenstoff steht in der 4. Hauptgruppe." },
+            { "statement": "Organische Stoffe bestehen aus fast allen Elementen des Periodensystems.", "isTrue": false, "explain": "Meist nur aus 5 bis 6 Elementen: C, H, oft O, N, P, S." },
+            { "statement": "Es gibt deutlich mehr organische als anorganische Verbindungen.", "isTrue": true, "explain": "Millionen organische gegenüber rund 100 000–150 000 anorganischen." },
+            { "statement": "Isomere haben dieselbe Strukturformel, aber verschiedene Summenformeln.", "isTrue": false, "explain": "Umgekehrt: gleiche Summenformel, verschiedene Struktur." },
+            { "statement": "Hexan (C₆H₁₄) hat 5 Isomere.", "isTrue": true, "explain": "Die Isomerenzahl steigt von Butan (2) über Pentan (3) auf Hexan (5)." },
+            { "statement": "Alle theoretisch möglichen Isomere von C₂₀H₄₂ existieren tatsächlich.", "isTrue": false, "explain": "Es existieren weniger Isomere als theoretisch möglich." },
+            { "statement": "Verzweigung senkt die Siedetemperatur im Vergleich zum unverzweigten Isomer.", "isTrue": true, "explain": "Verzweigte Isomere sieden tiefer." },
+            { "statement": "Cyclopropan ist ein besonders stabiler, spannungsfreier Ring.", "isTrue": false, "explain": "Cyclopropan ist stark gespannt; spannungsfrei ist Cyclohexan." },
+            { "statement": "Um Doppel- und Dreifachbindungen ist eine freie Drehung möglich.", "isTrue": false, "explain": "Nur Einfachbindungen sind frei drehbar." },
+            { "statement": "Wöhler stellte 1828 Harnstoff aus Ammoniumcyanat her.", "isTrue": true, "explain": "Damit zeigte er, dass organische Stoffe ohne «Lebenskraft» im Labor entstehen können." }
+          ],
+          "quiz": [
+            { "question": "Wie viele Bindungen bildet ein C-Atom normalerweise?", "options": ["Zwei", "Vier", "Drei", "Sechs"], "answer": 1, "explain": "Vier Aussenelektronen, vier Elektronenpaarbindungen." },
+            { "question": "Was ist der Hauptgrund für lange Kohlenstoffketten?", "options": ["Die hohe Stabilität der C–C-Bindung", "Kohlenstoff bildet leicht Ionen", "Kohlenstoff ist ein Edelgas", "Wasserstoff bildet vier Bindungen"], "answer": 0, "explain": "C–C-Bindungen sind sehr stabil." },
+            { "question": "Welche allgemeine Formel haben Cycloalkane?", "options": ["CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙHₙ", "CₙH₂ₙ"], "answer": 3, "explain": "Kettenalkane: CₙH₂ₙ₊₂; Cycloalkane: CₙH₂ₙ." },
+            { "question": "Wie viele Isomere hat C₁₀H₂₂?", "options": ["9", "18", "75", "366 319"], "answer": 2, "explain": "C₇H₁₆: 9; C₁₀H₂₂: 75; C₂₀H₄₂: 366 319." },
+            { "question": "Welche Stoffklasse enthält eine C≡C-Dreifachbindung?", "options": ["Alkane", "Alkene", "Alkine", "Cycloalkane"], "answer": 2, "explain": "Alkine (Endung -in) enthalten eine Dreifachbindung." },
+            { "question": "Welche Verbindung gilt als anorganisch, obwohl sie Kohlenstoff enthält?", "options": ["Ethen", "Kohlenstoffdioxid", "Glucose", "Ethanol"], "answer": 1, "explain": "CO, CO₂, Kohlensäure und Carbonate zählen zur anorganischen Chemie." },
+            { "question": "Welchen Bindungswinkel hat ein C-Atom mit vier Einfachbindungen (z. B. in Methan)?", "options": ["90°", "120°", "180°", "etwa 109,5°"], "answer": 3, "explain": "Tetraedrische Anordnung, etwa 109,5°." }
+          ],
+          "cloze": [
+            { "sentence": "Kohlenstoff hat vier Aussenelektronen und bildet deshalb ___ Elektronenpaarbindungen.", "answer": "vier", "hint": "Gleich viele wie Aussenelektronen." },
+            { "sentence": "Verbindungen mit gleicher Summenformel, aber unterschiedlicher Struktur heissen ___.", "answer": "Isomere", "hint": "Gleiche Formel, andere Struktur." },
+            { "sentence": "Ringförmige Alkane nennt man ___.", "answer": "Cycloalkane", "hint": "Vorsilbe für Kreis." },
+            { "sentence": "Alkane mit nur Einfachbindungen nennt man ___ Kohlenwasserstoffe.", "answer": "gesättigte", "hint": "Gegenteil von ungesättigt." },
+            { "sentence": "Ein unverzweigtes Alkan heisst ___-Alkan.", "answer": "n", "hint": "Ein Buchstabe für «normal»." },
+            { "sentence": "1828 stellte ___ Harnstoff im Labor her.", "answer": "Wöhler", "hint": "Er widerlegte die Lebenskraft-Theorie." }
+          ],
+          "sequences": [
+            { "prompt": "Ordne die Alkane nach steigender Zahl der Isomere.", "items": ["Butan (C₄H₁₀)", "Pentan (C₅H₁₂)", "Hexan (C₆H₁₄)", "Decan (C₁₀H₂₂)"] },
+            { "prompt": "Ordne nach steigender Siedetemperatur.", "items": ["Methan (−161 °C)", "Butan (−0,5 °C)", "Pentan (36 °C)"] }
+          ],
+          "exam": [
+            { "question": "Welche Kombination erklärt die Vielfalt der Kohlenstoffverbindungen am vollständigsten?", "options": ["Hohe Elektronenzahl und Metallcharakter", "Vierbindigkeit, stabile C–C-Bindungen, Ketten/Verzweigungen/Ringe, Mehrfachbindungen, Heteroatome und Isomerie", "Ionenbindungen und Kristallgitter", "Nur die grosse Zahl beteiligter Elemente"], "answer": 1, "explain": "Alle diese Faktoren zusammen erzeugen Millionen Verbindungen aus wenigen Elementen." },
+            { "question": "Warum ist die grosse Zahl organischer Verbindungen erstaunlich?", "options": ["Weil sie fast nur aus 5–6 Elementen aufgebaut sind", "Weil sie alle in Kristallen vorkommen", "Weil sie nur im Labor entstehen", "Weil sie alle Ionen enthalten"], "answer": 0, "explain": "Wenige Elemente, aber unzählige Verknüpfungsmöglichkeiten." },
+            { "question": "Ein Kohlenwasserstoff hat die Summenformel C₆H₁₂ und keine Mehrfachbindung. Was ist er?", "options": ["Ein n-Alkan", "Ein Alkin", "Ein Cycloalkan", "Ein iso-Alkan mit 7 C-Atomen"], "answer": 2, "explain": "CₙH₂ₙ ohne Mehrfachbindung passt zu einem Cycloalkan (Cyclohexan). Ein Kettenalkan mit 6 C hätte C₆H₁₄." },
+            { "question": "n-Butan und sein verzweigtes Isomer haben dieselbe Summenformel. Was gilt?", "options": ["Sie haben identische Siedetemperaturen", "Das verzweigte Isomer siedet tiefer", "Das verzweigte Isomer hat mehr H-Atome", "Es sind dieselben Moleküle"], "answer": 1, "explain": "Isomere unterscheiden sich in den Eigenschaften; Verzweigung senkt die Siedetemperatur." },
+            { "question": "Wie verändert sich die Zahl möglicher Isomere bei längeren Ketten?", "options": ["Sie bleibt konstant", "Sie nimmt ab", "Sie steigt sehr stark an", "Sie steigt um genau eins pro C-Atom"], "answer": 2, "explain": "Von 5 (C₆) über 75 (C₁₀) auf 366 319 (C₂₀)." },
+            { "question": "Ein C-Atom ist an einer Doppelbindung beteiligt. Welche Aussage stimmt?", "options": ["Es hat drei Bindungspartner im Winkel von 120°", "Es hat vier Bindungspartner im Winkel von 109,5°", "Es hat zwei Bindungspartner im Winkel von 180°", "Es bildet nur noch zwei Bindungen insgesamt"], "answer": 0, "explain": "Die Doppelbindung zählt als zwei der vier Bindungen; es bleiben drei Partner, Winkel 120°." },
+            { "question": "Warum sind Cyclopropan und Cyclobutan instabil?", "options": ["Sie enthalten Dreifachbindungen", "Sie haben eine hohe Ringspannung", "Sie enthalten Sauerstoff", "Sie sind Ionenverbindungen"], "answer": 1, "explain": "Kleine Ringe sind wegen der Bindungswinkel stark gespannt; Cyclohexan ist spannungsfrei." },
+            { "question": "Welche Bedeutung hatte Wöhlers Harnstoffsynthese 1828?", "options": ["Sie entdeckte das Element Kohlenstoff", "Sie zeigte, dass organische Stoffe ohne Lebenskraft aus anorganischen Stoffen herstellbar sind", "Sie bewies, dass Harnstoff anorganisch ist", "Sie führte den Begriff Isomerie ein"], "answer": 1, "explain": "Aus Ammoniumcyanat (anorganisch) entstand Harnstoff (organisch); die vis-vitalis-Theorie war widerlegt." },
+            { "question": "Welche Atome kommen neben C und H häufig in organischen Verbindungen vor?", "options": ["Na, K, Ca", "Fe, Cu, Zn", "O, N, S, P", "He, Ne, Ar"], "answer": 2, "explain": "Organische Verbindungen enthalten oft Sauerstoff, Stickstoff, Schwefel und Phosphor." }
+          ],
+          "math": { "formulas": [], "workedExamples": [], "templates": [] }
+        }
+      ]
+    }
+  ]
+}

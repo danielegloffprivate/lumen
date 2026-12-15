@@ -1,0 +1,270 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Stoffeigenschaften aus Bindung und Gitter erklären",
+    "emoji": "🧂",
+    "summary": "Warum ist Salz spröde, Kupfer biegsam, Diamant extrem hart und Zucker schnell geschmolzen? Die Antwort steckt in den Teilchen, ihrer Bindung und den Kräften zwischen ihnen.",
+    "sources": [
+      { "kind": "url", "name": "Gittertypen bei Festkörpern (Lernhelfer, Schülerlexikon Chemie Abitur)", "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/chemie-abitur/artikel/gittertypen-bei-festkoerpern" },
+      { "kind": "url", "name": "Ionenbindung (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Ionenbindung" },
+      { "kind": "url", "name": "Alkane (Lernhelfer, Schülerlexikon Chemie)", "url": "https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/alkane" }
+    ]
+  },
+  "groups": [ {
+    "title": "Von der Bindung zur Eigenschaft",
+    "blocks": [
+      {
+        "title": "Ionengitter, Metallgitter, Atomgitter",
+        "emoji": "💎",
+        "lernziele": ["chemie-03"],
+        "sources": [
+          { "source": 1, "location": "Metallgitter, Atomgitter, Ionengitter" },
+          { "source": 2, "location": "Abschnitt Eigenschaften von Ionenverbindungen" }
+        ],
+        "overview": [
+          "Feststoffe sind meist **kristallin**: Ihre Teilchen sitzen in einem regelmässigen Gitter. Welche Teilchen dort sitzen und wie sie zusammenhalten, bestimmt die Eigenschaften.",
+          "Im **Ionengitter** halten Kationen und Anionen durch elektrostatische Anziehung zusammen. Diese Kräfte wirken in alle Richtungen. Darum ist der Schmelzpunkt hoch. Der Kristall ist hart, aber spröde. Fest leitet er keinen Strom, als Schmelze oder Lösung schon.",
+          "Im **Metallgitter** sitzen positive Atomrümpfe in einem Gas aus frei beweglichen Elektronen. Die Elektronen leiten den Strom. Die Schichten lassen sich verschieben, darum sind Metalle gut verformbar.",
+          "Im **Atomgitter** sind alle Atome durch kovalente Bindungen verknüpft. Der ganze Kristall ist wie ein einziges Riesenmolekül. Diamant ist darum einer der härtesten Stoffe und ein Isolator."
+        ],
+        "intro": {
+          "hook": "Schlag mit dem Hammer auf einen Salzkristall: Er zerspringt. Schlag auf ein Stück Kupfer: Es wird platt. Beide sind Feststoffe. Warum verhalten sie sich so verschieden?",
+          "why": "An der Matura sollst du Eigenschaften nicht auswendig wissen, sondern aus der Bindungsart herleiten. Mit drei Fragen kommst du fast immer ans Ziel: Welche Teilchen? Welche Kraft hält sie zusammen? Was passiert, wenn man das Gitter verschiebt?",
+          "goals": [
+            "Du kannst die Teilchen und die Bindung in Ionen-, Metall- und Atomgittern nennen.",
+            "Du kannst Härte, Sprödigkeit und Verformbarkeit aus dem Gitteraufbau erklären.",
+            "Du kannst begründen, wann ein Stoff elektrischen Strom leitet.",
+            "Du kannst erklären, warum Legierungen härter und spröder sind als reine Metalle."
+          ]
+        },
+        "keyPoints": [
+          "Ionengitter: Kationen und Anionen, ungerichtete elektrostatische Anziehung, hoher Schmelzpunkt.",
+          "Ionenkristalle sind hart, aber spröde: Beim Verschieben geraten gleich geladene Ionen nebeneinander und stossen sich ab.",
+          "Salze leiten fest nicht, als Schmelze oder Lösung schon, weil die Ionen dann beweglich sind.",
+          "Metallgitter: Atomrümpfe im Elektronengas, gute Leiter, gut verformbar.",
+          "Legierungen wie Bronze (Kupfer und Zinn) sind oft härter und spröder als reine Metalle.",
+          "Atomgitter wie Diamant: kovalente, gerichtete Bindungen, sehr hart, Isolator."
+        ],
+        "examples": [
+          { "concept": "Sprödigkeit im Ionengitter", "example": "Ein Hammerschlag verschiebt im Kochsalzkristall eine Ionenschicht. Plötzlich liegen Na⁺ neben Na⁺ und Cl⁻ neben Cl⁻. Sie stossen sich ab, der Kristall zerbricht." },
+          { "concept": "Verformbarkeit im Metallgitter", "example": "Biegt man einen Kupferdraht, gleiten Schichten von Atomrümpfen aneinander vorbei. Das Elektronengas hält sie in jeder Lage zusammen. Der Draht bricht nicht." },
+          { "concept": "Leitfähigkeit von Salzen", "example": "Ein trockener Salzkristall ist ein Isolator. Löst man ihn in Wasser oder schmilzt ihn, können die Ionen wandern und Ladung tragen." },
+          { "concept": "Legierung", "example": "Bronze besteht aus Kupfer und Zinn. Die fremden Zinnatome stören das Gitter. Die Schichten gleiten schlechter: Bronze ist härter und spröder als reines Kupfer." },
+          { "concept": "Atomgitter", "example": "Im Diamant ist jedes Kohlenstoffatom tetraedrisch mit vier anderen verbunden. Diese festen, gerichteten Bindungen machen ihn extrem hart." },
+          { "concept": "Löslichkeit von Salzen", "example": "Natriumchlorid löst sich sehr gut in Wasser, Silberchlorid fast gar nicht. Salze sind also nicht alle gleich gut löslich." }
+        ],
+        "story": {
+          "title": "Die Materialprüferin",
+          "setting": "Du machst ein Praktikum in einem Labor für Materialprüfung. Heute liegen vier Proben auf dem Tisch: ein Salzkristall, ein Kupferblech, ein Bronzestück und ein Diamantsplitter.",
+          "ending": "Am Abend hast du für jede Probe einen Steckbrief. Deine Chefin nickt: Du hast keine Eigenschaft auswendig gelernt, sondern jede aus dem Gitter hergeleitet.",
+          "scenes": [
+            {
+              "heading": "Der Hammertest",
+              "narration": ["Du schlägst vorsichtig auf den Salzkristall. Er zerspringt in Stücke mit glatten Kanten. Deine Chefin zeichnet das Gitter: abwechselnd Plus- und Minus-Ionen. Ein Schlag verschiebt eine Schicht um ein Ion."],
+              "challenge": { "prompt": "Warum zerbricht der Kristall nach der Verschiebung?", "options": ["Gleich geladene Ionen liegen nun nebeneinander und stossen sich ab.", "Die Elektronen fliessen aus dem Kristall heraus.", "Die kovalenten Bindungen im Molekül reissen."], "answer": 0, "explain": "Nach dem Verschieben treffen gleiche Ladungen aufeinander. Die Abstossung sprengt den Kristall." }
+            },
+            {
+              "heading": "Das Kupferblech",
+              "narration": ["Das Kupferblech biegst du mühelos. Es bekommt nur eine Delle. Deine Chefin erklärt: Im Metall sitzen positive Atomrümpfe in einem Gas aus freien Elektronen."],
+              "challenge": { "prompt": "Warum bricht das Kupfer nicht?", "options": ["Die Schichten gleiten aneinander vorbei, das Elektronengas hält sie immer zusammen.", "Kupfer hat keine Teilchen, die sich bewegen können.", "Im Kupfer stossen sich gleich geladene Ionen ab."], "answer": 0, "explain": "Die Bindung im Metall ist ungerichtet. Das Elektronengas hält die Atomrümpfe in jeder Lage zusammen." }
+            },
+            {
+              "heading": "Strom durch die Proben",
+              "narration": ["Jetzt testest du die Leitfähigkeit. Das Kupfer leitet sofort. Der trockene Salzkristall leitet nicht. Dann löst du Salz in Wasser und misst erneut: Nun fliesst Strom."],
+              "challenge": { "prompt": "Was erklärt das Ergebnis beim Salz?", "options": ["Fest sind die Ionen im Gitter fixiert, gelöst sind sie beweglich.", "Im Wasser entstehen freie Elektronen wie im Metall.", "Das Wasser allein leitet, das Salz spielt keine Rolle."], "answer": 0, "explain": "Ladung wird nur transportiert, wenn geladene Teilchen sich bewegen können. In Lösung oder Schmelze sind die Ionen frei." }
+            },
+            {
+              "heading": "Bronze gegen Kupfer",
+              "narration": ["Das Bronzestück lässt sich viel schwerer biegen als das Kupferblech. Bronze ist eine Legierung aus Kupfer und Zinn. Die Zinnatome sitzen als Fremdatome im Kupfergitter."],
+              "challenge": { "prompt": "Warum ist Bronze härter als Kupfer?", "options": ["Die Fremdatome behindern das Verschieben der Schichten.", "Bronze hat keine freien Elektronen mehr.", "Bronze ist ein Ionengitter."], "answer": 0, "explain": "Fremdatome stören die Ordnung. Die Schichten gleiten schlechter, die Legierung wird härter und spröder." }
+            },
+            {
+              "heading": "Der Diamantsplitter",
+              "narration": ["Mit dem Diamantsplitter ritzt du Glas. Der Diamant selbst bleibt unversehrt. Im Diamant ist jedes C-Atom mit vier anderen kovalent verbunden, in alle Raumrichtungen."],
+              "challenge": { "prompt": "Welcher Steckbrief passt zum Diamant?", "options": ["sehr hart, leitet keinen Strom", "weich, leitet gut", "verformbar, leitet gut"], "answer": 0, "explain": "Feste, gerichtete Atombindungen machen Diamant extrem hart. Freie Ladungsträger fehlen: Er ist ein Isolator." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "kristallin", "definition": "Die Teilchen sind regelmässig in sich wiederholenden Einheiten angeordnet (Gitter)." },
+          { "term": "amorph", "definition": "Die Teilchen eines Feststoffs sind unregelmässig angeordnet." },
+          { "term": "Ionengitter", "definition": "Gitter aus Kationen und Anionen, zusammengehalten durch ungerichtete elektrostatische Anziehung." },
+          { "term": "Metallgitter", "definition": "Positive Atomrümpfe, zusammengehalten von frei beweglichen Valenzelektronen." },
+          { "term": "Elektronengas", "definition": "Die frei beweglichen Valenzelektronen im Metall; sie halten die Atomrümpfe zusammen und leiten den Strom." },
+          { "term": "Atomgitter", "definition": "Atome, die alle über kovalente Bindungen verknüpft sind; der Kristall ist ein einziges Riesenmolekül." },
+          { "term": "Legierung", "definition": "Metall mit eingebauten Fremdatomen, z. B. Bronze aus Kupfer und Zinn; oft härter und spröder." },
+          { "term": "spröde", "definition": "Ein Stoff zerbricht beim Verformen, statt sich zu biegen." },
+          { "term": "Leiter 2. Ordnung", "definition": "Leiter, in dem Ionen die Ladung tragen, z. B. Salzschmelzen und Salzlösungen." }
+        ],
+        "facts": [
+          { "statement": "Ein trockener Kochsalzkristall leitet den elektrischen Strom gut.", "isTrue": false, "explain": "Fest sind die Ionen im Gitter fixiert. Erst in Schmelze oder Lösung leitet Salz." },
+          { "statement": "Ionenkristalle sind hart, aber spröde.", "isTrue": true, "explain": "Beim Verformen geraten gleich geladene Ionen aneinander und der Kristall zerbricht." },
+          { "statement": "Metalle leiten Strom wegen ihrer frei beweglichen Elektronen.", "isTrue": true, "explain": "Das Elektronengas transportiert die Ladung." },
+          { "statement": "Diamant leitet den Strom, weil er aus Kohlenstoff besteht.", "isTrue": false, "explain": "Diamant ist ein Isolator. Alle Elektronen stecken in festen kovalenten Bindungen." },
+          { "statement": "Legierungen sind meist weicher als die reinen Metalle.", "isTrue": false, "explain": "Fremdatome behindern das Gleiten der Schichten. Legierungen sind oft härter und spröder." },
+          { "statement": "Die Bindung im Ionengitter ist ungerichtet.", "isTrue": true, "explain": "Die elektrostatische Anziehung wirkt in alle Raumrichtungen, wie beim Metallgitter." },
+          { "statement": "Alle Salze lösen sich gut in Wasser.", "isTrue": false, "explain": "Natriumchlorid löst sich sehr gut, Silberchlorid aber fast gar nicht." },
+          { "statement": "Im Diamant ist jedes Kohlenstoffatom mit vier anderen verbunden.", "isTrue": true, "explain": "Die Anordnung ist tetraedrisch, die Koordinationszahl ist 4." },
+          { "statement": "Metalle sind verformbar, weil sich im Gitter gleich geladene Ionen abstossen.", "isTrue": false, "explain": "Die Schichten gleiten aneinander vorbei, und das Elektronengas hält sie dabei zusammen." },
+          { "statement": "Salzschmelzen werden beim Stromdurchgang zersetzt (Elektrolyse).", "isTrue": true, "explain": "Darum nennt man sie Leiter 2. Ordnung." }
+        ],
+        "quiz": [
+          { "question": "Welche Teilchen bauen ein Metallgitter auf?", "options": ["Kationen und Anionen", "positive Atomrümpfe und frei bewegliche Elektronen", "Moleküle", "neutrale Atome mit kovalenten Bindungen"], "answer": 1, "explain": "Die Valenzelektronen bilden das Elektronengas um die Atomrümpfe." },
+          { "question": "Wann leitet Kochsalz den elektrischen Strom?", "options": ["nur als fester Kristall", "nie", "als Schmelze oder in Wasser gelöst", "nur bei sehr tiefer Temperatur"], "answer": 2, "explain": "Nur dann sind die Ionen beweglich." },
+          { "question": "Warum ist Diamant so hart?", "options": ["wegen schwacher Kräfte zwischen Molekülen", "wegen des Elektronengases", "wegen der Abstossung gleich geladener Ionen", "wegen stabiler, gerichteter kovalenter Bindungen in alle Richtungen"], "answer": 3, "explain": "Der ganze Kristall ist ein durch Atombindungen verknüpftes Riesenmolekül." },
+          { "question": "Was passiert, wenn man einen Ionenkristall plastisch verformen will?", "options": ["Er zerbricht.", "Er wird dünner wie ein Blech.", "Er wird flüssig.", "Er wird leitfähig."], "answer": 0, "explain": "Gleich geladene Ionen werden zueinander geschoben und stossen sich ab." },
+          { "question": "Woraus besteht Bronze?", "options": ["Eisen und Kohlenstoff", "Kupfer und Zink", "Kupfer und Zinn", "Zinn und Blei"], "answer": 2, "explain": "Bronze ist eine Legierung aus Kupfer und Zinn." },
+          { "question": "Warum haben Ionenverbindungen hohe Schmelzpunkte?", "options": ["weil sie aus Molekülen bestehen", "weil ungerichtete elektrostatische Kräfte ein stabiles Netz durch den ganzen Kristall bilden", "weil sie freie Elektronen haben", "weil sie amorph sind"], "answer": 1, "explain": "Zum Schmelzen muss dieses starke Netz aufgebrochen werden." },
+          { "question": "Welcher Stoff bildet ein Atomgitter?", "options": ["Natriumchlorid", "Kupfer", "Zucker", "Diamant"], "answer": 3, "explain": "Im Diamant sind alle C-Atome kovalent verknüpft." }
+        ],
+        "cloze": [
+          { "sentence": "Im Metall halten frei bewegliche Elektronen, das ___, die Atomrümpfe zusammen.", "answer": "Elektronengas", "hint": "Ein Modell mit einem Aggregatzustand im Namen" },
+          { "sentence": "Ionenkristalle sind hart, aber ___.", "answer": "spröde", "hint": "Sie zerspringen beim Hammerschlag." },
+          { "sentence": "Salze leiten den Strom als Schmelze oder Lösung, weil die ___ dann beweglich sind.", "answer": "Ionen", "hint": "Geladene Teilchen" },
+          { "sentence": "Bronze ist eine ___ aus Kupfer und Zinn.", "answer": "Legierung", "hint": "Metall mit Fremdatomen" },
+          { "sentence": "Diamant leitet keinen Strom, er ist ein ___.", "answer": "Isolator", "hint": "Gegenteil von Leiter" },
+          { "sentence": "Im Diamant ist jedes Kohlenstoffatom mit ___ anderen Atomen verbunden.", "answer": "vier", "hint": "Tetraeder" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Schritte, wie ein Salzkristall beim Hammerschlag zerbricht.", "items": ["Der Schlag verschiebt eine Ionenschicht.", "Gleich geladene Ionen liegen nebeneinander.", "Die gleich geladenen Ionen stossen sich ab.", "Der Kristall zerspringt."] }
+        ],
+        "exam": [
+          { "question": "Ein Stoff ist fest ein Isolator, leitet als Schmelze, hat einen hohen Schmelzpunkt und ist spröde. Welcher Gittertyp liegt vor?", "options": ["Metallgitter", "Atomgitter", "Ionengitter", "Molekülgitter"], "answer": 2, "explain": "Leitfähigkeit erst in der Schmelze zeigt bewegliche Ionen. Sprödigkeit passt ebenfalls zum Ionengitter." },
+          { "question": "Warum leitet ein Metall den Strom auch als Feststoff, ein Salz aber nicht?", "options": ["Im Metall sind Elektronen frei beweglich, im festen Salz sind die Ionen fixiert.", "Metalle enthalten mehr Ionen als Salze.", "Salze haben keine geladenen Teilchen.", "Metalle sind amorph."], "answer": 0, "explain": "Leitfähigkeit braucht bewegliche Ladungsträger." },
+          { "question": "Warum ist ein Metall verformbar, ein Salzkristall aber nicht?", "options": ["Metalle haben gerichtete Bindungen.", "Im Metall hält das Elektronengas die Schichten nach dem Verschieben zusammen; im Salz stossen sich dann gleiche Ladungen ab.", "Salze haben schwächere Bindungen als Metalle.", "Metalle bestehen aus Molekülen."], "answer": 1, "explain": "Entscheidend ist, was nach dem Verschieben der Schichten passiert." },
+          { "question": "Ein Goldschmied will einen Ring härter machen. Was ist nach dem Gittermodell sinnvoll?", "options": ["das Gold schmelzen und schnell abkühlen", "Fremdatome eines anderen Metalls einbauen (Legierung)", "das Gold in Wasser lösen", "die Elektronen entfernen"], "answer": 1, "explain": "Fremdatome behindern das Gleiten der Schichten. Die Legierung wird härter." },
+          { "question": "Welche Aussage über Diamant ist richtig?", "options": ["Er ist ein Molekülkristall mit schwachen Kräften.", "Er ist ein Riesenmolekül, in dem jedes C-Atom tetraedrisch an vier andere gebunden ist.", "Er leitet wegen beweglicher Elektronen.", "Er besteht aus Ionen."], "answer": 1, "explain": "Diamant ist ein Atomgitter mit Koordinationszahl 4." },
+          { "question": "Warum nennt man Salzschmelzen Leiter 2. Ordnung?", "options": ["Sie leiten nur halb so gut wie Metalle.", "Ionen tragen die Ladung, und der Stoff wird dabei durch Elektrolyse zersetzt.", "Sie leiten erst ab 200 °C.", "Sie enthalten zwei Sorten Elektronen."], "answer": 1, "explain": "Ladung wird durch Ionen transportiert, die an den Elektroden reagieren." },
+          { "question": "Natriumchlorid löst sich sehr gut in Wasser, Silberchlorid fast nicht. Was folgt daraus?", "options": ["Silberchlorid ist kein Salz.", "Salze sind unterschiedlich gut wasserlöslich.", "Nur Natriumsalze lösen sich in Wasser.", "Silberchlorid ist ein Metall."], "answer": 1, "explain": "Beide sind Ionenverbindungen, ihre Löslichkeit ist aber sehr verschieden." },
+          { "question": "Welche Bindung im Gitter ist gerichtet?", "options": ["Ionenbindung im NaCl", "Metallbindung im Kupfer", "kovalente Bindung im Diamant", "keine der genannten"], "answer": 2, "explain": "Ionen- und Metallbindung sind ungerichtet, Atombindungen sind gerichtet." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Molekülgitter und zwischenmolekulare Kräfte",
+        "emoji": "🧊",
+        "lernziele": ["chemie-03"],
+        "sources": [
+          { "source": 1, "location": "Molekülgitter (Molekülkristalle), Grafit" },
+          { "source": 3, "location": "Physikalische Eigenschaften der Alkane" }
+        ],
+        "overview": [
+          "Im **Molekülgitter** sitzen Moleküle. Innerhalb eines Moleküls halten starke kovalente Bindungen. Zwischen den Molekülen wirken nur schwache Kräfte: van-der-Waals-Kräfte, teils auch Wasserstoffbrücken.",
+          "Beim Schmelzen und Sieden werden nur diese **zwischenmolekularen Kräfte** überwunden. Weil sie schwach sind, schmelzen Molekülkristalle wie Zucker oft schon bei niedrigen Temperaturen.",
+          "Van-der-Waals-Kräfte werden mit **grösserer Oberfläche** und Masse der Moleküle stärker. Darum steigen bei den Alkanen Schmelz- und Siedetemperatur mit der Kettenlänge.",
+          "Für die Löslichkeit gilt: **Ähnliches löst sich in Ähnlichem.** Unpolare Alkane lösen sich gut in unpolaren Lösungsmitteln, aber kaum in Wasser."
+        ],
+        "intro": {
+          "hook": "Zucker karamellisiert in der Pfanne, Salz bleibt dort einfach fest. Benzin und Wasser bilden zwei Schichten. Alles das erklären schwache Kräfte zwischen Molekülen.",
+          "why": "Viele Stoffe aus Alltag und Biologie sind Molekülverbindungen. Wer die Kräfte zwischen Molekülen versteht, kann Siedetemperaturen vergleichen und Löslichkeit vorhersagen.",
+          "goals": [
+            "Du kannst Bindungen im Molekül von Kräften zwischen Molekülen unterscheiden.",
+            "Du kannst erklären, warum Molekülstoffe meist tiefe Schmelz- und Siedetemperaturen haben.",
+            "Du kannst Siedetemperaturen von Alkanen mit der Molekülgrösse begründen.",
+            "Du kannst mit der Regel „Ähnliches löst sich in Ähnlichem“ Löslichkeit begründen."
+          ]
+        },
+        "keyPoints": [
+          "Molekülgitter: kovalente Bindungen im Molekül, schwache van-der-Waals-Kräfte oder Wasserstoffbrücken zwischen den Molekülen.",
+          "Beim Schmelzen und Sieden werden nur die Kräfte zwischen den Molekülen überwunden.",
+          "Schwache zwischenmolekulare Kräfte bedeuten tiefe Schmelztemperaturen, z. B. bei Zucker.",
+          "Van-der-Waals-Kräfte wachsen mit Oberfläche und Masse der Moleküle.",
+          "Alkane: Methan bis Butan sind Gase, die nächsten flüssig, die höheren fest.",
+          "Ähnliches löst sich in Ähnlichem: Alkane lösen sich in unpolaren Lösungsmitteln, kaum in Wasser.",
+          "Grafit: kovalente Schichten, dazwischen van-der-Waals-Kräfte, darum weich."
+        ],
+        "examples": [
+          { "concept": "Tiefe Schmelztemperatur", "example": "Zucker schmilzt in der Pfanne schon bei Herdtemperatur. Nur die schwachen Kräfte zwischen den Zuckermolekülen müssen überwunden werden." },
+          { "concept": "Molekülgrösse und Aggregatzustand", "example": "Methan, Ethan, Propan und Butan sind bei Raumtemperatur Gase. Längere Alkane sind flüssig, noch längere fest, wie Kerzenwachs-ähnliche Feststoffe." },
+          { "concept": "Ähnliches löst sich in Ähnlichem", "example": "Ein Alkan in Wasser bildet eine eigene Schicht. In einem anderen Alkan löst es sich dagegen gut." },
+          { "concept": "Warum Alkan und Wasser sich trennen", "example": "Zwischen Wassermolekülen wirken Wasserstoffbrücken. Sie aufzubrechen kostet viel mehr Energie, als die schwachen van-der-Waals-Kräfte zwischen Alkanmolekülen liefern." },
+          { "concept": "Grafit als Sonderfall", "example": "Ein Bleistift schreibt, weil sich die Grafitschichten leicht gegeneinander verschieben. Zwischen den Schichten wirken nur van-der-Waals-Kräfte." }
+        ],
+        "story": {
+          "title": "Chaos in der WG-Küche",
+          "setting": "Du kochst mit Freunden in der WG-Küche. Überall passieren kleine Chemie-Rätsel, und alle schauen dich an.",
+          "ending": "Nach dem Essen hast du jedes Rätsel gelöst. Dein Trick: immer fragen, welche Kräfte zwischen den Teilchen wirken.",
+          "scenes": [
+            {
+              "heading": "Karamell",
+              "narration": ["Dein Freund erhitzt Zucker und Kochsalz in zwei Pfannen. Der Zucker schmilzt bald. Das Salz bleibt fest. Zucker besteht aus Molekülen, Salz aus Ionen."],
+              "challenge": { "prompt": "Warum schmilzt der Zucker zuerst?", "options": ["Zwischen Zuckermolekülen wirken nur schwache Kräfte.", "Im Zucker reissen die kovalenten Bindungen sofort.", "Zucker hat ein Elektronengas."], "answer": 0, "explain": "Beim Schmelzen werden nur die zwischenmolekularen Kräfte überwunden. Im Salz halten starke Ionenbindungen." }
+            },
+            {
+              "heading": "Was beim Schmelzen bricht",
+              "narration": ["Eine Mitbewohnerin fragt: Zerbricht der Zucker beim Schmelzen in Atome? Du erklärst die zwei Ebenen im Molekülkristall: Bindungen im Molekül und Kräfte zwischen den Molekülen."],
+              "challenge": { "prompt": "Was wird beim Schmelzen eines Molekülkristalls überwunden?", "options": ["die Kräfte zwischen den Molekülen", "die kovalenten Bindungen im Molekül", "die Ionenbindungen"], "answer": 0, "explain": "Die Moleküle bleiben ganz. Nur ihr Zusammenhalt untereinander wird gelöst." }
+            },
+            {
+              "heading": "Gas oder Flüssigkeit?",
+              "narration": ["Am Gasherd brennt Butan aus der Kartusche. Im Schrank steht ein flüssiges Lampenöl aus längeren Alkanen. Längere Moleküle haben eine grössere Oberfläche und mehr Masse."],
+              "challenge": { "prompt": "Warum ist das längere Alkan flüssig und Butan gasförmig?", "options": ["Bei längeren Molekülen sind die van-der-Waals-Kräfte stärker.", "Längere Alkane bilden Ionen.", "Butan hat Wasserstoffbrücken."], "answer": 0, "explain": "Mehr Oberfläche und Masse bedeuten stärkere van-der-Waals-Kräfte und eine höhere Siedetemperatur." }
+            },
+            {
+              "heading": "Fettflecken",
+              "narration": ["Öl vom Salat landet in der Wasserschüssel und schwimmt als eigene Schicht. Mit einem unpolaren Lösungsmittel bekommst du den Fettfleck vom Brett. Die Regel lautet: Ähnliches löst sich in Ähnlichem."],
+              "challenge": { "prompt": "Ein unpolares Alkan kommt in Wasser. Was passiert?", "options": ["Es löst sich kaum und bildet eine eigene Schicht.", "Es löst sich vollständig.", "Es leitet danach Strom."], "answer": 0, "explain": "Wasser ist polar und durch Wasserstoffbrücken verbunden. Das unpolare Alkan kann diese nicht ersetzen." }
+            },
+            {
+              "heading": "Der Bleistift",
+              "narration": ["Du notierst die Einkaufsliste mit einem Bleistift. Die Mine ist aus Grafit. Innerhalb der Grafitschichten sind die C-Atome kovalent gebunden, zwischen den Schichten wirken van-der-Waals-Kräfte."],
+              "challenge": { "prompt": "Warum hinterlässt der Bleistift eine Spur?", "options": ["Die Schichten verschieben sich leicht und bleiben auf dem Papier.", "Die kovalenten Bindungen im Grafit sind schwach.", "Grafit besteht aus Ionen."], "answer": 0, "explain": "Die schwachen Kräfte zwischen den Schichten machen Grafit weich. Darum dient er auch als Schmiermittel." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Molekülgitter", "definition": "Gitter aus Molekülen, die durch schwache zwischenmolekulare Kräfte zusammengehalten werden." },
+          { "term": "zwischenmolekulare Kräfte", "definition": "Schwache Anziehungskräfte zwischen Molekülen, z. B. van-der-Waals-Kräfte und Wasserstoffbrücken." },
+          { "term": "van-der-Waals-Kräfte", "definition": "Schwache Anziehung zwischen Molekülen; auch unpolare Moleküle zeigen sie, weil bewegte Elektronen Nachbarmoleküle beeinflussen." },
+          { "term": "Wasserstoffbrücken", "definition": "Zwischenmolekulare Kräfte, z. B. zwischen Wassermolekülen; stärker als die van-der-Waals-Kräfte zwischen Alkanen." },
+          { "term": "homologe Reihe", "definition": "Reihe von Verbindungen wie die Alkane, deren Glieder sich in der Kettenlänge unterscheiden." },
+          { "term": "unpolar", "definition": "Ohne Ladungsverschiebung im Molekül, z. B. Alkane." },
+          { "term": "Ähnliches löst sich in Ähnlichem", "definition": "Stoffe mit ähnlichem Bau und ähnlichen zwischenmolekularen Kräften mischen sich oder lösen sich ineinander." },
+          { "term": "Grafit", "definition": "Kohlenstoff in Schichten: kovalent innerhalb, van-der-Waals-Kräfte zwischen den Schichten; weich." }
+        ],
+        "facts": [
+          { "statement": "Beim Sieden von Wasser werden die kovalenten O–H-Bindungen gespalten.", "isTrue": false, "explain": "Nur die Kräfte zwischen den Molekülen werden überwunden. Die Moleküle bleiben ganz." },
+          { "statement": "Zucker schmilzt bei tieferer Temperatur als Kochsalz.", "isTrue": true, "explain": "Zwischen Zuckermolekülen wirken nur schwache Kräfte, im Salz starke Ionenbindungen." },
+          { "statement": "Van-der-Waals-Kräfte werden mit grösserer Moleküloberfläche schwächer.", "isTrue": false, "explain": "Sie werden stärker. Mehr Oberfläche und Masse bedeuten mehr Anziehung." },
+          { "statement": "Methan, Ethan, Propan und Butan sind bei Raumtemperatur gasförmig.", "isTrue": true, "explain": "Es sind die ersten vier unverzweigten Alkane." },
+          { "statement": "Alkane lösen sich gut in Wasser.", "isTrue": false, "explain": "Sie sind unpolar und lösen sich kaum in Wasser." },
+          { "statement": "Alkane lösen sich gut in unpolaren Lösungsmitteln.", "isTrue": true, "explain": "Ähnliches löst sich in Ähnlichem." },
+          { "statement": "Auch zwischen unpolaren Molekülen wirken Anziehungskräfte.", "isTrue": true, "explain": "Bewegte Elektronen beeinflussen Nachbarmoleküle: Es entstehen van-der-Waals-Kräfte." },
+          { "statement": "Grafit ist hart wie Diamant.", "isTrue": false, "explain": "Grafit ist weich, weil zwischen den Schichten nur schwache van-der-Waals-Kräfte wirken." },
+          { "statement": "In der homologen Reihe der Alkane steigt die Siedetemperatur mit der Kettenlänge.", "isTrue": true, "explain": "Längere Ketten haben stärkere van-der-Waals-Kräfte." },
+          { "statement": "Innerhalb eines Moleküls wirken nur schwache van-der-Waals-Kräfte.", "isTrue": false, "explain": "Innerhalb des Moleküls halten starke kovalente Bindungen." }
+        ],
+        "quiz": [
+          { "question": "Welche Kräfte wirken zwischen den Molekülen in einem Molekülgitter?", "options": ["Ionenbindungen", "Metallbindungen", "van-der-Waals-Kräfte und teils Wasserstoffbrücken", "kovalente Bindungen"], "answer": 2, "explain": "Kovalente Bindungen wirken nur innerhalb der Moleküle." },
+          { "question": "Warum schmelzen Molekülkristalle wie Zucker oft schon bei niedrigen Temperaturen?", "options": ["Die Kräfte zwischen den Molekülen sind schwach.", "Sie enthalten freie Elektronen.", "Ihre kovalenten Bindungen sind schwach.", "Sie sind amorph."], "answer": 0, "explain": "Zum Schmelzen müssen nur die schwachen zwischenmolekularen Kräfte überwunden werden." },
+          { "question": "Welches Alkan hat die höchste Siedetemperatur?", "options": ["Methan", "Ethan", "Propan", "Butan"], "answer": 3, "explain": "Butan hat die längste Kette, also die stärksten van-der-Waals-Kräfte." },
+          { "question": "Wovon hängt die Stärke der van-der-Waals-Kräfte ab?", "options": ["von der Ladung der Ionen", "von Oberfläche und Masse der Moleküle", "von der Zahl der freien Elektronen im Metall", "nur von der Temperatur"], "answer": 1, "explain": "Grössere Moleküle ziehen sich stärker an." },
+          { "question": "Warum löst sich ein Alkan kaum in Wasser?", "options": ["Alkane sind zu schwer.", "Alkane reagieren mit Wasser.", "Das Aufbrechen der Wasserstoffbrücken im Wasser kostet mehr Energie, als die Alkane ausgleichen können.", "Wasser ist unpolar."], "answer": 2, "explain": "Die Wasserstoffbrücken zwischen Wassermolekülen sind viel stärker als die van-der-Waals-Kräfte zwischen Alkanen." },
+          { "question": "Warum ist Grafit weich?", "options": ["Zwischen den Schichten wirken nur van-der-Waals-Kräfte.", "Grafit enthält keine kovalenten Bindungen.", "Grafit ist ein Ionengitter.", "Grafit ist eine Legierung."], "answer": 0, "explain": "Die Schichten verschieben sich leicht. Darum nutzt man Grafit für Bleistifte und als Schmiermittel." }
+        ],
+        "cloze": [
+          { "sentence": "Beim Sieden eines Molekülstoffs werden nur die Kräfte ___ den Molekülen überwunden.", "answer": "zwischen", "hint": "Nicht innerhalb" },
+          { "sentence": "Je grösser die Oberfläche eines Moleküls, desto stärker sind die ___-Kräfte.", "answer": "van-der-Waals", "hint": "Nach einem niederländischen Physiker benannt" },
+          { "sentence": "Ähnliches löst sich in ___.", "answer": "Ähnlichem", "hint": "Die Löslichkeitsregel" },
+          { "sentence": "Alkane sind ___ und lösen sich deshalb kaum in Wasser.", "answer": "unpolar", "hint": "Gegenteil von polar" },
+          { "sentence": "Zwischen Wassermolekülen wirken ___, die viel Energie zum Aufbrechen brauchen.", "answer": "Wasserstoffbrücken", "hint": "Eine besonders starke zwischenmolekulare Kraft" },
+          { "sentence": "Die ersten vier unverzweigten Alkane sind bei Raumtemperatur ___.", "answer": "gasförmig", "hint": "Aggregatzustand" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Alkane nach steigender Siedetemperatur.", "items": ["Methan", "Ethan", "Propan", "Butan"] }
+        ],
+        "exam": [
+          { "question": "Stoff X schmilzt bei tiefer Temperatur, leitet weder fest noch geschmolzen und löst sich gut in einem unpolaren Lösungsmittel. Welcher Gittertyp liegt am ehesten vor?", "options": ["Ionengitter", "Metallgitter", "Atomgitter", "Molekülgitter mit unpolaren Molekülen"], "answer": 3, "explain": "Tiefe Schmelztemperatur zeigt schwache Kräfte zwischen Molekülen; Löslichkeit in Unpolarem passt zu unpolaren Molekülen." },
+          { "question": "Warum ist die Aussage „Beim Sieden von Butan zerbrechen die Butanmoleküle“ falsch?", "options": ["Beim Sieden werden nur die van-der-Waals-Kräfte zwischen den Molekülen überwunden.", "Butan siedet nie.", "Butan besteht aus Ionen.", "Beim Sieden entstehen freie Elektronen."], "answer": 0, "explain": "Die kovalenten Bindungen im Molekül bleiben erhalten." },
+          { "question": "Ein Alkan mit 20 C-Atomen ist bei Raumtemperatur fest, Methan ist ein Gas. Welche Erklärung ist korrekt?", "options": ["Das längere Alkan hat Ionenbindungen.", "Grössere Oberfläche und Masse ergeben stärkere van-der-Waals-Kräfte.", "Methan hat Wasserstoffbrücken.", "Längere Alkane sind Atomgitter."], "answer": 1, "explain": "In der homologen Reihe steigen Schmelz- und Siedetemperatur mit der Kettenlänge." },
+          { "question": "Warum bilden Alkan und Wasser zwei Schichten?", "options": ["Wasser ist schwerer als jeder andere Stoff.", "Die Wasserstoffbrücken im Wasser sind viel stärker als die Kräfte, die ein Alkan mit Wasser eingehen kann.", "Alkane sind Ionenverbindungen.", "Wasser ist unpolar."], "answer": 1, "explain": "Die Wassermoleküle halten lieber untereinander zusammen. Das Alkan bleibt draussen." },
+          { "question": "Welcher Vergleich ist richtig?", "options": ["Diamant und Grafit sind beide weich.", "Diamant ist hart, weil alle Atome kovalent verknüpft sind; Grafit ist weich, weil zwischen seinen Schichten nur van-der-Waals-Kräfte wirken.", "Grafit ist hart, Diamant weich.", "Beide bestehen aus Ionen."], "answer": 1, "explain": "Gleiche Atome, anderes Gitter, andere Eigenschaften." },
+          { "question": "Welche Aussage zur Regel „Ähnliches löst sich in Ähnlichem“ trifft zu?", "options": ["Stoffe mit ähnlichen zwischenmolekularen Kräften mischen sich gut.", "Nur gleich schwere Stoffe mischen sich.", "Polare Stoffe lösen sich nur in Metallen.", "Die Regel gilt nur für Salze."], "answer": 0, "explain": "Entscheidend sind ähnlicher Bau und ähnliche zwischenmolekulare Kräfte." },
+          { "question": "Zucker und Kochsalz sind beide weisse, kristalline Feststoffe. Woran erkennt man im Experiment, dass Kochsalz ein Ionengitter ist?", "options": ["Seine wässrige Lösung leitet den Strom.", "Es ist weiss.", "Es ist kristallin.", "Es schmilzt bei tiefer Temperatur."], "answer": 0, "explain": "Gelöste Ionen sind bewegliche Ladungsträger. Zucker liefert keine Ionen." },
+          { "question": "Warum dient Grafit als Schmiermittel?", "options": ["Seine Schichten gleiten leicht aneinander vorbei.", "Es ist flüssig.", "Es enthält freie Ionen.", "Es löst sich in Öl."], "answer": 0, "explain": "Zwischen den Schichten wirken nur schwache van-der-Waals-Kräfte." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

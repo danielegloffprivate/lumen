@@ -1,0 +1,122 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Mol, Molmasse und molare Konzentration","emoji":"⚗️","summary":"Stoffmenge n, das Mol, die molare Masse M und die Stoffmengenkonzentration c: definieren, unterscheiden und damit rechnen.","sources":[{"kind":"url","name":"Stoffmenge – Wikipedia","url":"https://de.wikipedia.org/wiki/Stoffmenge"},{"kind":"url","name":"Stoffmengenkonzentration – Studyflix","url":"https://studyflix.de/chemie/stoffmengenkonzentration-273"}]},
+"groups":[{"title":"Stöchiometrie: Grundgrössen","blocks":[{
+"title":"Mol, molare Masse und Konzentration","emoji":"🧪","lernziele":["chemie-19"],
+"sources":[{"source":1,"location":"Definition, Zusammenhang mit Masse"},{"source":2,"location":"Formel, Beispiel NaCl-Lösung, FAQ"}],
+"overview":[
+"Teilchen sind winzig. Einzeln zählen geht nicht. Darum zählt die Chemie in Paketen: Die **Stoffmenge** $n$ sagt, wie viele Teilchen eine Stoffportion enthält. Ihre SI-Einheit ist das **Mol**.",
+"Ein Mol enthält genau $N_A$ Teilchen. $N_A$ ist die **Avogadro-Konstante**: $6.02214076 \\cdot 10^{23}\\,\\text{mol}^{-1}$. Seit der SI-Reform ist dieser Wert exakt festgelegt. Es gilt $n = \\frac{N}{N_A}$, wobei $N$ die Teilchenanzahl ist.",
+"Die **molare Masse** $M$ ist die Masse pro Mol. Einheit: g/mol. Es gilt $M = \\frac{m}{n}$, also $n = \\frac{m}{M}$. Wasser hat $M = 18$ g/mol. Also sind 9 g Wasser genau 0.5 mol.",
+"Die **Stoffmengenkonzentration** $c$ beschreibt gelöste Stoffe: $c = \\frac{n}{V}$. Übliche Einheit: mol/L. Man nennt sie auch molare Konzentration oder Molarität. Kennst du $c$ und $V$, gilt $n = c \\cdot V$."
+],
+"intro":{"hook":"Ein Teelöffel Wasser enthält mehr Moleküle, als du je zählen könntest. Chemiker zählen sie trotzdem – mit der Waage.","why":"Fast jede Rechnung in der Chemie läuft über das Mol. Ohne $n$, $M$ und $c$ kannst du keine Reaktion und keine Lösung berechnen.","goals":["Du kannst Stoffmenge, Mol und Avogadro-Konstante definieren.","Du kannst mit $n = \\frac{m}{M}$ zwischen Masse und Stoffmenge umrechnen.","Du kannst mit $c = \\frac{n}{V}$ Konzentrationen berechnen und Lösungen planen."]},
+"keyPoints":[
+"Stoffmenge $n$ = Anzahl Teilchen, gezählt in Mol.",
+"1 mol = $6.02214076 \\cdot 10^{23}$ Teilchen (Avogadro-Konstante $N_A$).",
+"Molare Masse $M = \\frac{m}{n}$ in g/mol.",
+"Stoffmengenkonzentration $c = \\frac{n}{V}$, meist in mol/L.",
+"$N$ (Teilchenanzahl) ist nicht $n$ (Stoffmenge): $N = n \\cdot N_A$.",
+"Formel wählen: $m$ und $M$ bekannt → $n = \\frac{m}{M}$. $c$ und $V$ bekannt → $n = c \\cdot V$."
+],
+"examples":[
+{"concept":"Mol als Zählpaket","example":"Wie ein Dutzend immer 12 Stück sind, ist ein Mol immer $6.02214076 \\cdot 10^{23}$ Teilchen – egal ob Atome, Ionen oder Moleküle."},
+{"concept":"Masse → Stoffmenge","example":"Wasser: $M = 18$ g/mol. 9 g Wasser: $n = \\frac{9\\,\\text{g}}{18\\,\\text{g/mol}} = 0.5$ mol."},
+{"concept":"Lösung ansetzen","example":"2 mol NaCl ($M = 58.44$ g/mol) wiegen $2 \\cdot 58.44 = 116.88$ g. In Wasser gelöst auf 1 L ergibt das $c = 2$ mol/L."},
+{"concept":"Stoffmenge → Teilchenanzahl","example":"0.5 mol Wasser enthalten $N = 0.5 \\cdot 6.022 \\cdot 10^{23} = 3.011 \\cdot 10^{23}$ Moleküle."}
+],
+"story":{"title":"Ein Tag im Schullabor","setting":"Du hilfst im Chemielabor beim Vorbereiten eines Praktikums. Waage, Messkolben und Periodensystem liegen bereit.","ending":"Alle Lösungen stimmen. Du hast Teilchen gezählt, ohne ein einziges zu sehen – nur mit Waage, Messkolben und drei Formeln.","scenes":[
+{"heading":"Wasser abwiegen","narration":["Die Lehrerin zeigt dir: Wasser hat $M = 18$ g/mol. Sie wiegt 9 g ab und rechnet $n = \\frac{9}{18} = 0.5$ mol.","Jetzt wiegst du 36 g Wasser ab."],"challenge":{"prompt":"Wie viel mol Wasser sind 36 g? (in mol)","options":[],"answer":-1,"explain":"$n = \\frac{m}{M} = \\frac{36\\,\\text{g}}{18\\,\\text{g/mol}} = 2$ mol.","exercise":{"kind":"number","exprs":["2"],"vars":[]}}},
+{"heading":"Was ist ein Mol?","narration":["Ein Mitschüler fragt: «Ist ein Mol eine Masse?»","Du erinnerst dich: Ein Mol ist eine Anzahl, wie ein Dutzend. Die Masse hängt vom Stoff ab."],"challenge":{"prompt":"Was beschreibt 1 mol?","options":["Genau 1 g eines Stoffes","Genau $6.02214076 \\cdot 10^{23}$ Teilchen","Genau 1 L eines Stoffes"],"answer":1,"explain":"Das Mol ist die Einheit der Stoffmenge. Es steht für eine feste Teilchenanzahl, nicht für eine Masse oder ein Volumen.","exercise":{"kind":"none","exprs":[],"vars":[]}}},
+{"heading":"Molare Masse zusammensetzen","narration":["Mit gerundeten Atommassen ($H = 1$, $C = 12$, $O = 16$ g/mol) rechnet die Lehrerin: $M(\\text{H}_2\\text{O}) = 2 \\cdot 1 + 16 = 18$ g/mol.","Als Nächstes steht Methan $\\text{CH}_4$ auf dem Plan."],"challenge":{"prompt":"Wie gross ist $M(\\text{CH}_4)$ mit gerundeten Werten? (in g/mol)","options":[],"answer":-1,"explain":"$M = 12 + 4 \\cdot 1 = 16$ g/mol.","exercise":{"kind":"number","exprs":["16"],"vars":[]}}},
+{"heading":"Salzlösung prüfen","narration":["Auf einer Flasche steht: 2 mol NaCl in 1 L. Also $c = \\frac{2\\,\\text{mol}}{1\\,\\text{L}} = 2$ mol/L.","Daneben steht ein Kolben: 0.5 mol NaCl in 250 mL Lösung."],"challenge":{"prompt":"Welche Konzentration hat der Kolben? (in mol/L)","options":[],"answer":-1,"explain":"Erst mL in L: 250 mL = 0.25 L. Dann $c = \\frac{0.5}{0.25} = 2$ mol/L.","exercise":{"kind":"number","exprs":["2"],"vars":[]}}},
+{"heading":"Die richtige Formel","narration":["Zum Schluss sollst du herausfinden, wie viel NaCl in 0.5 L einer Lösung mit $c = 1$ mol/L steckt.","Du hast Konzentration und Volumen – aber keine Masse."],"challenge":{"prompt":"Mit welcher Formel bekommst du zuerst die Stoffmenge?","options":["$n = \\frac{m}{M}$","$n = N \\cdot N_A$","$n = c \\cdot V$"],"answer":2,"explain":"Sind $c$ und $V$ bekannt, gilt $n = c \\cdot V = 1 \\cdot 0.5 = 0.5$ mol. $n = \\frac{m}{M}$ braucht die Masse.","exercise":{"kind":"none","exprs":[],"vars":[]}}}
+]},
+"terms":[
+{"term":"Stoffmenge $n$","definition":"SI-Basisgrösse: gibt an, wie viele Teilchen (Atome, Ionen, Moleküle …) eine Stoffportion enthält."},
+{"term":"Mol","definition":"SI-Einheit der Stoffmenge. 1 mol enthält genau $N_A$ Teilchen."},
+{"term":"Avogadro-Konstante $N_A$","definition":"$6.02214076 \\cdot 10^{23}\\,\\text{mol}^{-1}$; verbindet Stoffmenge und Teilchenanzahl: $N = n \\cdot N_A$."},
+{"term":"Teilchenanzahl $N$","definition":"Die reine Anzahl Teilchen, ohne Einheit. Nicht verwechseln mit $n$."},
+{"term":"Molare Masse $M$","definition":"Masse pro Mol eines Stoffes: $M = \\frac{m}{n}$, Einheit g/mol."},
+{"term":"Stoffmengenkonzentration $c$","definition":"Stoffmenge des gelösten Stoffes pro Volumen der Lösung: $c = \\frac{n}{V}$, meist in mol/L. Auch molare Konzentration oder Molarität genannt."}
+],
+"facts":[
+{"statement":"Die Avogadro-Konstante ist seit der SI-Reform exakt festgelegt.","isTrue":true,"explain":"Ihr Wert ist genau $6.02214076 \\cdot 10^{23}\\,\\text{mol}^{-1}$."},
+{"statement":"Die Stoffmenge gibt die Masse einer Stoffportion an.","isTrue":false,"explain":"Die Stoffmenge zählt Teilchen. Die Masse ist eine andere Grösse ($m$, in g)."},
+{"statement":"9 g Wasser entsprechen 0.5 mol.","isTrue":true,"explain":"$n = \\frac{9}{18} = 0.5$ mol, weil $M(\\text{H}_2\\text{O}) = 18$ g/mol."},
+{"statement":"Die molare Masse hat die Einheit mol/g.","isTrue":false,"explain":"Es ist umgekehrt: g/mol, denn $M = \\frac{m}{n}$."},
+{"statement":"Die Stoffmengenkonzentration ist Stoffmenge geteilt durch Volumen.","isTrue":true,"explain":"$c = \\frac{n}{V}$, übliche Einheit mol/L."},
+{"statement":"1 mol Wasser und 1 mol NaCl haben dieselbe Masse.","isTrue":false,"explain":"Gleiche Teilchenzahl, aber verschiedene molare Massen: 18 g gegenüber 58.44 g."},
+{"statement":"Früher war das Mol über die Teilchenzahl in 12 g Kohlenstoff-12 definiert.","isTrue":true,"explain":"Diese Definition galt ab 1960 bis zur SI-Reform."},
+{"statement":"$N$ und $n$ bezeichnen dieselbe Grösse.","isTrue":false,"explain":"$N$ ist die Teilchenanzahl, $n$ die Stoffmenge in mol. Es gilt $N = n \\cdot N_A$."}
+],
+"quiz":[
+{"question":"Welche SI-Einheit hat die Stoffmenge?","options":["Gramm","Liter","Mol","g/mol"],"answer":2,"explain":"Die Stoffmenge $n$ wird in Mol (mol) angegeben."},
+{"question":"Wasser hat $M = 18$ g/mol. Wie viel mol sind 27 g Wasser?","options":["1.5 mol","0.67 mol","486 mol","9 mol"],"answer":0,"explain":"$n = \\frac{27}{18} = 1.5$ mol."},
+{"question":"In welcher Einheit gibt man die Stoffmengenkonzentration meist an?","options":["g/mol","mol","g/L","mol/L"],"answer":3,"explain":"$c = \\frac{n}{V}$, also mol pro Liter."},
+{"question":"Wie viele Teilchen enthält 1 mol?","options":["$6.02214076 \\cdot 10^{-23}$","$6.02214076 \\cdot 10^{23}$","$12$","$1000$"],"answer":1,"explain":"Genau $N_A = 6.02214076 \\cdot 10^{23}$ Teilchen."},
+{"question":"0.2 mol Zucker sind in 500 mL Lösung gelöst. Wie gross ist $c$?","options":["0.1 mol/L","100 mol/L","0.4 mol/L","2.5 mol/L"],"answer":2,"explain":"500 mL = 0.5 L. $c = \\frac{0.2}{0.5} = 0.4$ mol/L."},
+{"question":"Du kennst Masse und molare Masse. Welche Formel liefert $n$?","options":["$n = \\frac{m}{M}$","$n = c \\cdot V$","$n = m \\cdot M$","$n = \\frac{M}{m}$"],"answer":0,"explain":"Aus $M = \\frac{m}{n}$ folgt $n = \\frac{m}{M}$."}
+],
+"cloze":[
+{"sentence":"Die SI-Einheit der Stoffmenge ist das ___.","answer":"Mol","hint":"Kurzzeichen mol"},
+{"sentence":"Die molare Masse gibt man in der Einheit ___ an.","answer":"g/mol","hint":"Masse pro Stoffmenge"},
+{"sentence":"Die Stoffmengenkonzentration ist die Stoffmenge geteilt durch das ___ der Lösung.","answer":"Volumen","hint":"Gemessen in Litern"},
+{"sentence":"Der Faktor zwischen Stoffmenge und Teilchenanzahl heisst ___-Konstante.","answer":"Avogadro","hint":"Italienischer Name, Symbol $N_A$"},
+{"sentence":"Sind Konzentration und Volumen bekannt, gilt n = c · ___.","answer":"V","hint":"Formelzeichen für das Volumen"}
+],
+"sequences":[{"prompt":"Bringe die Schritte zum Ansetzen einer NaCl-Lösung bekannter Konzentration in die richtige Reihenfolge.","items":["Stoffmenge berechnen: $n = c \\cdot V$","Molare Masse bestimmen: $M(\\text{NaCl}) = 58.44$ g/mol","Masse berechnen: $m = n \\cdot M$","Salz abwiegen, in Wasser lösen und auf das Volumen auffüllen"]}],
+"exam":[
+{"question":"Du sollst 350 mL NaCl-Lösung mit $c = 2.86$ mol/L herstellen ($M = 58.44$ g/mol). Wie viel NaCl brauchst du (gerundet)?","options":["167.1 g","58.5 g","1.0 g","20.5 g"],"answer":1,"explain":"$n = 2.86 \\cdot 0.35 = 1.001$ mol. $m = 1.001 \\cdot 58.44 \\approx 58.5$ g. 167.1 g vergisst das Volumen, 20.5 g die Konzentration."},
+{"question":"Wie viele Moleküle sind in 4.4 g $\\text{CO}_2$ ($M = 44$ g/mol)?","options":["$6.022 \\cdot 10^{24}$","$2.65 \\cdot 10^{25}$","$0.1$","$6.022 \\cdot 10^{22}$"],"answer":3,"explain":"$n = \\frac{4.4}{44} = 0.1$ mol. $N = 0.1 \\cdot 6.022 \\cdot 10^{23} = 6.022 \\cdot 10^{22}$."},
+{"question":"Lösung A: 0.1 mol in 200 mL. Lösung B: 0.3 mol in 1 L. Was stimmt?","options":["B ist konzentrierter, weil sie mehr Stoff enthält.","Beide sind gleich konzentriert.","A ist konzentrierter: 0.5 mol/L gegenüber 0.3 mol/L.","Man kann es ohne molare Masse nicht sagen."],"answer":2,"explain":"$c_A = \\frac{0.1}{0.2} = 0.5$ mol/L, $c_B = \\frac{0.3}{1} = 0.3$ mol/L. Entscheidend ist $n$ pro Volumen, nicht $n$ allein."},
+{"question":"5.844 g NaCl ($M = 58.44$ g/mol) werden zu 100 mL Lösung gelöst. Wie gross ist $c$?","options":["1 mol/L","0.1 mol/L","10 mol/L","0.01 mol/L"],"answer":0,"explain":"$n = \\frac{5.844}{58.44} = 0.1$ mol. $c = \\frac{0.1}{0.1\\,\\text{L}} = 1$ mol/L. Typischer Fehler: mL nicht in L umrechnen."},
+{"question":"Eine Lösung wird mit Wasser auf das doppelte Volumen aufgefüllt. Die Stoffmenge des gelösten Stoffes bleibt gleich. Was passiert mit $c$?","options":["$c$ verdoppelt sich.","$c$ halbiert sich.","$c$ bleibt gleich.","$c$ wird null."],"answer":1,"explain":"$c = \\frac{n}{V}$: Gleiches $n$, doppeltes $V$ ergibt halbes $c$."},
+{"question":"Du hast je 10 g Wasserstoff $\\text{H}_2$ ($M \\approx 2$ g/mol) und Sauerstoff $\\text{O}_2$ ($M = 32$ g/mol). Was gilt?","options":["Beide enthalten gleich viele Moleküle.","Sauerstoff enthält mehr Moleküle.","Wasserstoff enthält mehr Moleküle.","Gleiche Masse heisst gleiche Stoffmenge."],"answer":2,"explain":"$n(\\text{H}_2) = \\frac{10}{2} = 5$ mol, $n(\\text{O}_2) = \\frac{10}{32} \\approx 0.31$ mol. Mehr mol bedeutet mehr Teilchen."}
+],
+"math":{
+"formulas":[
+{"name":"Stoffmenge und Teilchenanzahl","latex":"n = \\frac{N}{N_A}","explain":"Wenn du von der Teilchenanzahl zur Stoffmenge (oder mit $N = n \\cdot N_A$ zurück) willst."},
+{"name":"Molare Masse","latex":"M = \\frac{m}{n}","explain":"Wenn Masse und Stoffmenge bekannt sind und die Masse pro Mol gesucht ist."},
+{"name":"Stoffmenge aus Masse","latex":"n = \\frac{m}{M}","explain":"Wenn du eine abgewogene Masse in Mol umrechnen willst."},
+{"name":"Stoffmengenkonzentration","latex":"c = \\frac{n}{V}","explain":"Wenn gelöste Stoffmenge und Lösungsvolumen (in L) bekannt sind; umgestellt $n = c \\cdot V$."},
+{"name":"Konzentration aus Masse","latex":"c = \\frac{m}{M \\cdot V}","explain":"Wenn du direkt von der eingewogenen Masse zur Konzentration willst (Kombination aus $n = \\frac{m}{M}$ und $c = \\frac{n}{V}$)."}
+],
+"workedExamples":[
+{"title":"Masse in Stoffmenge","problem":"Wie viel mol sind 9 g Wasser ($M = 18$ g/mol)?","result":"$n = 0.5$ mol","steps":[
+{"explain":"Gegeben sind Masse und molare Masse, also passt $n = \\frac{m}{M}$.","work":"n = \\frac{m}{M}","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}},
+{"explain":"Werte einsetzen und rechnen; die Einheit g kürzt sich weg.","work":"n = \\frac{9\\,\\text{g}}{18\\,\\text{g/mol}} = 0.5\\,\\text{mol}","check":{"prompt":"Berechne $n$ in mol.","kind":"number","exprs":["0.5"],"vars":[]}},
+{"explain":"Kontrolle: $0.5 \\cdot 18 = 9$ g stimmt mit der Masse überein.","work":"0.5\\,\\text{mol} \\cdot 18\\,\\text{g/mol} = 9\\,\\text{g}","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+]},
+{"title":"Molare Masse und Stoffmenge von CO₂","problem":"Berechne mit gerundeten Atommassen ($C = 12$, $O = 16$ g/mol) die molare Masse von $\\text{CO}_2$ und die Stoffmenge in 88 g $\\text{CO}_2$.","result":"$M = 44$ g/mol, $n = 2$ mol","steps":[
+{"explain":"Die molare Masse ist die Summe der Atommassen gemäss Formel: ein C, zwei O.","work":"M(\\text{CO}_2) = 12 + 2 \\cdot 16 = 44\\,\\text{g/mol}","check":{"prompt":"Wie gross ist $M(\\text{CO}_2)$ in g/mol?","kind":"number","exprs":["44"],"vars":[]}},
+{"explain":"Mit $n = \\frac{m}{M}$ die Stoffmenge berechnen.","work":"n = \\frac{88\\,\\text{g}}{44\\,\\text{g/mol}} = 2\\,\\text{mol}","check":{"prompt":"Wie viel mol sind 88 g $\\text{CO}_2$?","kind":"number","exprs":["2"],"vars":[]}},
+{"explain":"Kontrolle: $2 \\cdot 44 = 88$ g.","work":"2 \\cdot 44 = 88","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+]},
+{"title":"Stoffmenge in Teilchenanzahl","problem":"Wie viele Moleküle enthalten 0.5 mol Wasser? Rechne mit $N_A \\approx 6.022 \\cdot 10^{23}\\,\\text{mol}^{-1}$.","result":"$N = 3.011 \\cdot 10^{23}$ Moleküle","steps":[
+{"explain":"Teilchenanzahl ist Stoffmenge mal Avogadro-Konstante.","work":"N = n \\cdot N_A","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}},
+{"explain":"Einsetzen; mol und mol$^{-1}$ kürzen sich.","work":"N = 0.5 \\cdot 6.022 \\cdot 10^{23} = 3.011 \\cdot 10^{23}","check":{"prompt":"Berechne $N$.","kind":"number","exprs":["3.011*10^23"],"vars":[]}},
+{"explain":"Kontrolle: halbes Mol, also halb so viele Teilchen wie $N_A$.","work":"\\frac{6.022 \\cdot 10^{23}}{2} = 3.011 \\cdot 10^{23}","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+]},
+{"title":"Salzlösung ansetzen","problem":"Wie viel g NaCl ($M = 58.44$ g/mol) brauchst du für 1 L Lösung mit $c = 2$ mol/L?","result":"$m = 116.88$ g","steps":[
+{"explain":"Zuerst die nötige Stoffmenge aus Konzentration und Volumen.","work":"n = c \\cdot V = 2\\,\\text{mol/L} \\cdot 1\\,\\text{L} = 2\\,\\text{mol}","check":{"prompt":"Wie viel mol NaCl brauchst du?","kind":"number","exprs":["2"],"vars":[]}},
+{"explain":"Dann die Masse mit $m = n \\cdot M$.","work":"m = 2\\,\\text{mol} \\cdot 58.44\\,\\text{g/mol} = 116.88\\,\\text{g}","check":{"prompt":"Wie viel g NaCl sind das?","kind":"number","exprs":["116.88"],"vars":[]}},
+{"explain":"Das Salz in Wasser lösen und auf 1 L auffüllen; Kontrolle: $c = \\frac{2}{1} = 2$ mol/L.","work":"c = \\frac{2\\,\\text{mol}}{1\\,\\text{L}} = 2\\,\\text{mol/L}","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+]},
+{"title":"Lösung mit Volumen in mL","problem":"Wie viel g NaCl ($M = 58.44$ g/mol) brauchst du für 350 mL Lösung mit $c = 2.86$ mol/L? Runde auf eine Nachkommastelle.","result":"$m \\approx 58.5$ g","steps":[
+{"explain":"Volumen in Liter umrechnen, weil $c$ in mol/L gegeben ist.","work":"V = 350\\,\\text{mL} = 0.35\\,\\text{L}","check":{"prompt":"Wie viele Liter sind 350 mL?","kind":"number","exprs":["0.35"],"vars":[]}},
+{"explain":"Stoffmenge mit $n = c \\cdot V$ berechnen.","work":"n = 2.86 \\cdot 0.35 = 1.001\\,\\text{mol}","check":{"prompt":"Berechne $n$ in mol.","kind":"number","exprs":["1.001"],"vars":[]}},
+{"explain":"Masse mit $m = n \\cdot M$ berechnen und auf eine Nachkommastelle runden.","work":"m = 1.001 \\cdot 58.44 = 58.49844 \\approx 58.5\\,\\text{g}","check":{"prompt":"Wie viel g NaCl (eine Nachkommastelle)?","kind":"number","exprs":["58.5"],"vars":[]}},
+{"explain":"Überschlag: etwa 1 mol NaCl, also etwa 58 g – passt.","work":"1 \\cdot 58.44 \\approx 58","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+]}
+],
+"templates":[
+{"id":"t1","title":"Stoffmenge aus Masse","skill":"n = m/M anwenden","difficulty":1,"text":"Ein Stoff hat die molare Masse $M = {molm}$ g/mol. Du wiegst $m = {mass}$ g ab. Wie gross ist die Stoffmenge $n$ in mol?","params":[{"name":"n","min":0.5,"max":5,"step":0.5,"exclude":[]},{"name":"molm","min":16,"max":100,"step":2,"exclude":[]}],"derived":[{"name":"mass","expr":"n*molm"}],"constraints":[],"answers":[{"label":"n","kind":"number","exprs":["n"],"vars":[],"display":"{n}\\,\\text{mol}"}],"hint":"Nimm $n = \\frac{m}{M}$.","steps":["Formel: $n = \\frac{m}{M}$.","Einsetzen: $n = \\frac{{mass}\\,\\text{g}}{{molm}\\,\\text{g/mol}}$.","Ergebnis: $n = {n}$ mol."]},
+{"id":"t2","title":"Masse aus Stoffmenge","skill":"m = n·M anwenden","difficulty":1,"text":"Du brauchst $n = {n}$ mol eines Stoffes mit $M = {molm}$ g/mol. Wie viel g musst du abwiegen?","params":[{"name":"n","min":0.5,"max":5,"step":0.5,"exclude":[]},{"name":"molm","min":10,"max":100,"step":2,"exclude":[]}],"derived":[],"constraints":[],"answers":[{"label":"m","kind":"number","exprs":["n*molm"],"vars":[],"display":"{=n*molm}\\,\\text{g}"}],"hint":"Stelle $M = \\frac{m}{n}$ nach $m$ um.","steps":["Aus $M = \\frac{m}{n}$ folgt $m = n \\cdot M$.","Einsetzen: $m = {n}\\,\\text{mol} \\cdot {molm}\\,\\text{g/mol}$.","Ergebnis: $m = {=n*molm}$ g."]},
+{"id":"t3","title":"Molare Masse bestimmen","skill":"M = m/n anwenden","difficulty":1,"text":"Eine Stoffportion hat die Masse $m = {mass}$ g und die Stoffmenge $n = {n}$ mol. Berechne die molare Masse $M$ in g/mol.","params":[{"name":"molm","min":16,"max":120,"step":2,"exclude":[]},{"name":"n","min":0.5,"max":4,"step":0.5,"exclude":[]}],"derived":[{"name":"mass","expr":"molm*n"}],"constraints":[],"answers":[{"label":"M","kind":"number","exprs":["molm"],"vars":[],"display":"{molm}\\,\\text{g/mol}"}],"hint":"Molare Masse ist Masse pro Mol: $M = \\frac{m}{n}$.","steps":["Formel: $M = \\frac{m}{n}$.","Einsetzen: $M = \\frac{{mass}\\,\\text{g}}{{n}\\,\\text{mol}}$.","Ergebnis: $M = {molm}$ g/mol."]},
+{"id":"t4","title":"Konzentration berechnen","skill":"c = n/V anwenden, mL in L","difficulty":1,"text":"In ${vol}$ mL Lösung sind $n = {nn}$ mol eines Stoffes gelöst. Wie gross ist die Stoffmengenkonzentration $c$ in mol/L?","params":[{"name":"conc","min":0.1,"max":2,"step":0.1,"exclude":[]},{"name":"vol","min":100,"max":1000,"step":100,"exclude":[]}],"derived":[{"name":"nn","expr":"round(conc*vol/1000, 4)"}],"constraints":[],"answers":[{"label":"c","kind":"number","exprs":["conc"],"vars":[],"display":"{conc}\\,\\text{mol/L}"}],"hint":"Rechne zuerst das Volumen in Liter um.","steps":["Volumen in L: $V = {vol}\\,\\text{mL} = {=vol/1000}\\,\\text{L}$.","Formel: $c = \\frac{n}{V}$.","Einsetzen: $c = \\frac{{nn}\\,\\text{mol}}{{=vol/1000}\\,\\text{L}} = {conc}\\,\\text{mol/L}$."]},
+{"id":"t5","title":"Stoffmenge aus Konzentration","skill":"n = c·V anwenden","difficulty":2,"text":"Wie viel mol gelöster Stoff sind in ${vol}$ mL einer Lösung mit $c = {conc}$ mol/L?","params":[{"name":"conc","min":0.1,"max":2,"step":0.1,"exclude":[]},{"name":"vol","min":50,"max":1000,"step":50,"exclude":[]}],"derived":[{"name":"nn","expr":"round(conc*vol/1000, 4)"}],"constraints":[],"answers":[{"label":"n","kind":"number","exprs":["nn"],"vars":[],"display":"{nn}\\,\\text{mol}"}],"hint":"Stelle $c = \\frac{n}{V}$ nach $n$ um und rechne mL in L.","steps":["Volumen in L: $V = {=vol/1000}\\,\\text{L}$.","Formel: $n = c \\cdot V$.","Einsetzen: $n = {conc} \\cdot {=vol/1000} = {nn}$ mol."]},
+{"id":"t6","title":"Teilchenanzahl","skill":"N = n·N_A anwenden","difficulty":2,"text":"Wie viele Teilchen enthalten $n = {n}$ mol eines Stoffes? Rechne mit $N_A = 6.022 \\cdot 10^{23}\\,\\text{mol}^{-1}$.","params":[{"name":"n","min":0.5,"max":5,"step":0.5,"exclude":[]}],"derived":[{"name":"k","expr":"round(n*6.022, 4)"}],"constraints":[],"answers":[{"label":"N","kind":"number","exprs":["n*6.022*10^23"],"vars":[],"display":"{k} \\cdot 10^{23}"}],"hint":"Teilchenanzahl = Stoffmenge mal Avogadro-Konstante.","steps":["Formel: $N = n \\cdot N_A$.","Einsetzen: $N = {n} \\cdot 6.022 \\cdot 10^{23}$.","Ergebnis: $N = {k} \\cdot 10^{23}$ Teilchen."]},
+{"id":"t7","title":"Einwaage für eine NaCl-Lösung","skill":"n = c·V und m = n·M kombinieren","difficulty":3,"text":"Wie viel g NaCl ($M = 58.44$ g/mol) brauchst du für ${vol}$ mL Lösung mit $c = {conc}$ mol/L? Runde auf zwei Nachkommastellen.","params":[{"name":"conc","min":0.1,"max":2,"step":0.1,"exclude":[]},{"name":"vol","min":100,"max":1000,"step":50,"exclude":[]}],"derived":[{"name":"nn","expr":"round(conc*vol/1000, 4)"},{"name":"mass","expr":"round(nn*58.44, 2)"}],"constraints":[],"answers":[{"label":"m","kind":"number","exprs":["mass"],"vars":[],"display":"{mass}\\,\\text{g}"}],"hint":"Berechne zuerst die Stoffmenge mit $n = c \\cdot V$.","steps":["Volumen in L: $V = {=vol/1000}\\,\\text{L}$.","Stoffmenge: $n = c \\cdot V = {conc} \\cdot {=vol/1000} = {nn}$ mol.","Masse: $m = n \\cdot M = {nn} \\cdot 58.44 \\approx {mass}$ g (zwei Nachkommastellen).","Abwiegen, lösen und auf ${vol}$ mL auffüllen."]},
+{"id":"t8","title":"Konzentration aus Einwaage","skill":"n = m/M und c = n/V kombinieren","difficulty":3,"text":"Du löst ${mass}$ g eines Stoffes mit $M = {molm}$ g/mol und füllst auf ${vol}$ mL Lösung auf. Berechne $c$ in mol/L.","params":[{"name":"conc","min":0.1,"max":2,"step":0.1,"exclude":[]},{"name":"vol","min":100,"max":1000,"step":100,"exclude":[]},{"name":"molm","min":40,"max":100,"step":2,"exclude":[]}],"derived":[{"name":"nn","expr":"round(conc*vol/1000, 4)"},{"name":"mass","expr":"round(nn*molm, 4)"}],"constraints":[],"answers":[{"label":"c","kind":"number","exprs":["conc"],"vars":[],"display":"{conc}\\,\\text{mol/L}"}],"hint":"Erst die Stoffmenge aus der Masse, dann durch das Volumen in L teilen.","steps":["Stoffmenge: $n = \\frac{m}{M} = \\frac{{mass}}{{molm}} = {nn}$ mol.","Volumen in L: $V = {=vol/1000}\\,\\text{L}$.","Konzentration: $c = \\frac{n}{V} = \\frac{{nn}}{{=vol/1000}} = {conc}$ mol/L."]}
+]}
+}]}]}

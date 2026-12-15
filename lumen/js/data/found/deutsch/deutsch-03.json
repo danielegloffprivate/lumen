@@ -1,0 +1,78 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Deutsche Grammatik: Satzglieder und Kasus","emoji":"📚","summary":"Wie ein deutscher Satz gebaut ist: Satzglieder finden, die vier Fälle erkennen und korrekt anwenden.","sources":[{"kind":"url","name":"Satzglied – Wikipedia","url":"https://de.wikipedia.org/wiki/Satzglied"},{"kind":"url","name":"Kasus – Wikipedia","url":"https://de.wikipedia.org/wiki/Kasus"}]},
+"groups":[{"title":"Grundregeln der Grammatik und Syntax","blocks":[{
+"title":"Satzglieder und die vier Fälle","emoji":"🧩","lernziele":["deutsch-03"],
+"sources":[{"source":1,"location":"Definition, Tests, Satzgliedtypen"},{"source":2,"location":"Deutsch: vier Kasus, Rektion, Deklination"}],
+"overview":[
+"Ein Satz besteht aus Bausteinen. Diese Bausteine heissen **Satzglieder**. Die wichtigsten Typen sind Subjekt, Objekt, Adverbial und Prädikativum.",
+"Der beste Test ist die **Umstellprobe**. Was als Ganzes an den Satzanfang rutschen kann, ist ein Satzglied. Davor steht im Aussagesatz genau ein Satzglied, dann folgt das konjugierte Verb.",
+"Das Deutsche hat **vier Fälle**: Nominativ (wer/was?), Genitiv (wessen?), Dativ (wem?) und Akkusativ (wen/was?). Beim männlichen Artikel siehst du sie direkt: der, des, dem, den.",
+"Welchen Fall ein Objekt bekommt, bestimmt das **Verb** oder die Präposition. Man nennt das Rektion. Beispiel: helfen verlangt den Dativ, mit ebenfalls."
+],
+"intro":{"hook":"Warum klingt «Ich helfe den Mann» sofort falsch, «Ich sehe den Mann» aber richtig?","why":"Wer Satzglieder und Fälle sicher erkennt, schreibt fehlerfrei und kann Sätze in Texten präzise analysieren.","goals":["Du kannst Satzglieder mit der Umstellprobe bestimmen.","Du kannst die vier Fälle erfragen und erkennen.","Du kannst Subjekt, Objekte und Adverbiale unterscheiden."]},
+"keyPoints":[
+"Satzglieder sind die obersten Bausteine eines Satzes: Subjekt, Objekt, Adverbial, Prädikativum.",
+"Umstellprobe: Was als Ganzes vor das konjugierte Verb rutschen kann, ist ein Satzglied.",
+"Das Subjekt steht im Nominativ und bestimmt die Verbform (er baut / sie bauen).",
+"Objekte stehen nie im Nominativ. Ihr Fall hängt vom Verb ab: jemandem helfen, jemanden unterstützen.",
+"Vier Fälle mit Fragen: wer/was (Nom.), wessen (Gen.), wem (Dat.), wen/was (Akk.).",
+"Attribute stecken in einem Satzglied, z. B. «des Mannes» in «den Hut des Mannes»."
+],
+"examples":[
+{"concept":"Umstellprobe","example":"«Hans baut im Wald eine Hütte.» → «Im Wald baut Hans eine Hütte.» «im Wald» ist ein Satzglied."},
+{"concept":"Alle vier Fälle in einem Satz","example":"«Die Frau (Nom.) gibt ihrem Bruder (Dat.) den Hut (Akk.) ihres Mannes (Gen.).»"},
+{"concept":"Rektion des Verbs","example":"«Ich helfe dem Freund» (Dativ), aber «Ich unterstütze den Freund» (Akkusativ)."},
+{"concept":"Genitiv-Verb","example":"«Wir gedenken der Opfer.» Das Verb gedenken verlangt den Genitiv."}
+],
+"story":{"title":"Der Korrektor im Schülermagazin","setting":"Du sitzt in der Redaktion der Schülerzeitung. Vor dem Druck sollst du Sätze prüfen.","ending":"Das Magazin geht fehlerfrei in den Druck. Du weisst jetzt: Mit Proben statt Bauchgefühl findest du jeden Grammatikfehler.",
+"scenes":[
+{"heading":"Der erste Satz","narration":["Im Artikel steht: «Der Hauswart repariert am Montag die Heizung.» Die Chefredaktorin will «am Montag» an den Anfang stellen."],"challenge":{"prompt":"Was zeigt dir die Umstellprobe?","options":["«am Montag» ist kein Satzglied, weil es zwei Wörter sind","«Am Montag repariert der Hauswart die Heizung» geht, also ist «am Montag» ein Satzglied","Man darf nur das Subjekt an den Anfang stellen"],"answer":1,"explain":"Was als Ganzes vor das konjugierte Verb rutschen kann, ist ein Satzglied. Wortgruppen sind erlaubt."}},
+{"heading":"Ein falscher Fall","narration":["Ein Text sagt: «Der Coach hilft den Spieler beim Training.» Etwas stört dich."],"challenge":{"prompt":"Wie lautet der Satz korrekt?","options":["Der Coach hilft dem Spieler beim Training.","Der Coach hilft des Spielers beim Training.","Der Coach hilft der Spieler beim Training."],"answer":0,"explain":"helfen verlangt den Dativ: wem hilft er? – dem Spieler."}},
+{"heading":"Wer macht was?","narration":["Im Sportbericht steht: «Die Spielerinnen trainiert jeden Tag.»"],"challenge":{"prompt":"Was ist hier falsch?","options":["Das Objekt fehlt","«jeden Tag» steht im falschen Fall","Das Verb passt nicht zum Subjekt im Plural: richtig ist «trainieren»"],"answer":2,"explain":"Das Subjekt bestimmt die Verbform. Mehrere Spielerinnen → trainieren."}},
+{"heading":"Der Hut des Mannes","narration":["Ein Satz lautet: «Wir finden den Hut des Direktors.» Ein Kollege meint, «des Direktors» sei ein eigenes Satzglied."],"challenge":{"prompt":"Was stimmt?","options":["«des Direktors» ist ein Attribut innerhalb des Satzglieds «den Hut des Direktors»","«des Direktors» ist ein Dativobjekt","«des Direktors» ist das Subjekt"],"answer":0,"explain":"Der Genitiv steht hier als Attribut. Er gehört zum Satzglied und lässt sich nicht allein nach vorne schieben."}},
+{"heading":"Das letzte Verb","narration":["In einer Rede steht: «Wir gedenken den Opfern.» Du zögerst."],"challenge":{"prompt":"Welche Form ist korrekt?","options":["Wir gedenken die Opfer.","Wir gedenken der Opfer.","Die Form ist schon richtig."],"answer":1,"explain":"gedenken gehört zu den Verben, die den Genitiv verlangen."}}
+]},
+"terms":[
+{"term":"Satzglied","definition":"Baustein eines Satzes auf oberster Ebene, der als Ganzes umgestellt werden kann."},
+{"term":"Umstellprobe","definition":"Test, bei dem eine Wortfolge an den Satzanfang verschoben wird. Gelingt das sinnvoll, ist sie ein Satzglied."},
+{"term":"Subjekt","definition":"Satzglied im Nominativ, erfragt mit wer? oder was?. Es bestimmt die Verbform."},
+{"term":"Objekt","definition":"Satzergänzung im Akkusativ, Dativ, Genitiv oder mit Präposition. Der Fall wird vom Verb bestimmt."},
+{"term":"Adverbial","definition":"Satzglied mit Umständen wie Ort oder Dauer, erfragbar etwa mit wo?, wie? oder wie lange?."},
+{"term":"Rektion","definition":"Ein Verb oder eine Präposition legt den Fall des abhängigen Wortes fest."},
+{"term":"Attribut","definition":"Beifügung innerhalb eines Satzglieds, z. B. ein Genitiv wie «des Mannes»."}
+],
+"facts":[
+{"statement":"Objekte stehen im Deutschen nie im Nominativ.","isTrue":true,"explain":"Der Nominativ ist typisch für das Subjekt; Objekte stehen in Akkusativ, Dativ, Genitiv oder mit Präposition."},
+{"statement":"Die Präposition «mit» verlangt den Akkusativ.","isTrue":false,"explain":"«mit» regiert den Dativ: mit einem kleinen Salat."},
+{"statement":"Das Subjekt bestimmt die Form des konjugierten Verbs.","isTrue":true,"explain":"«Sein Freund baut» – «seine Freunde bauen»."},
+{"statement":"Der Genitiv wird mit «wem?» erfragt.","isTrue":false,"explain":"Der Genitiv wird mit «wessen?» erfragt; «wem?» fragt nach dem Dativ."},
+{"statement":"Die Umstellprobe prüft, ob eine Wortfolge als Ganzes an den Satzanfang rutschen kann.","isTrue":true,"explain":"Genau so wird ein Satzglied erkannt."},
+{"statement":"Jedes Wort im Nominativ ist automatisch das Subjekt.","isTrue":false,"explain":"Das Subjekt steht im Nominativ, aber nicht jeder Nominativ ist ein Subjekt."},
+{"statement":"Das Verb «bedürfen» verlangt den Genitiv.","isTrue":true,"explain":"bedürfen und gedenken gehören zu den Genitiv-Verben."},
+{"statement":"Ein Genitiv-Attribut wie «des Mannes» ist immer ein eigenes Satzglied.","isTrue":false,"explain":"Als Attribut steckt es in einem anderen Satzglied, z. B. «den Hut des Mannes»."}
+],
+"quiz":[
+{"question":"Mit welcher Frage findest du das Akkusativobjekt?","options":["wessen?","wem?","wen oder was?","wo?"],"answer":2,"explain":"Akkusativ: wen oder was?"},
+{"question":"Welche Artikelform ist der Dativ Maskulinum?","options":["der","dem","den","des"],"answer":1,"explain":"Maskulinum: der (Nom.), des (Gen.), dem (Dat.), den (Akk.)."},
+{"question":"Welche Wortfolge ist in «Hans baut im Wald eine Hütte» ein Satzglied?","options":["Wald","im","baut Hans","im Wald"],"answer":3,"explain":"«Im Wald baut Hans eine Hütte» funktioniert; «Wald» allein lässt sich nicht verschieben."},
+{"question":"Was legt den Fall eines Objekts fest?","options":["Das Verb (Rektion)","Die Satzlänge","Das Subjekt","Die Betonung"],"answer":0,"explain":"Verben und Präpositionen regieren einen Fall."},
+{"question":"In welchem Fall steht «ihrem Bruder» in «Die Frau gibt ihrem Bruder den Hut»?","options":["Nominativ","Akkusativ","Genitiv","Dativ"],"answer":3,"explain":"Wem gibt sie den Hut? – ihrem Bruder: Dativ, indirektes Objekt."},
+{"question":"Welche Frage passt zu einem Adverbial?","options":["wessen?","wie lange?","wer?","wen?"],"answer":1,"explain":"Adverbiale werden z. B. mit wo?, wie? oder wie lange? erfragt."}
+],
+"cloze":[
+{"sentence":"Das Subjekt steht immer im ___.","answer":"Nominativ","hint":"1. Fall, Frage wer/was"},
+{"sentence":"Der Genitiv wird mit der Frage ___ ermittelt.","answer":"wessen","hint":"Frage nach Zugehörigkeit"},
+{"sentence":"Dass Verben und Präpositionen einen Fall verlangen, nennt man ___.","answer":"Rektion","hint":"Fachbegriff, beginnt mit R"},
+{"sentence":"Im Aussagesatz steht das konjugierte Verb an ___ Stelle.","answer":"zweiter","hint":"Verbzweitstellung"},
+{"sentence":"Das Verb «helfen» verlangt den ___.","answer":"Dativ","hint":"Frage: wem?"}
+],
+"sequences":[{"prompt":"Ordne die Fälle in der traditionellen Zählung (1. bis 4. Fall).","items":["Nominativ","Genitiv","Dativ","Akkusativ"]}],
+"exam":[
+{"question":"Bestimme die Satzglieder in «Am Abend schenkt Lea ihrer Schwester ein Buch».","options":["Am Abend = Akkusativobjekt; Lea = Dativobjekt","Am Abend = Adverbial; Lea = Subjekt; ihrer Schwester = Dativobjekt; ein Buch = Akkusativobjekt","Lea = Akkusativobjekt; ein Buch = Subjekt","ihrer Schwester = Genitivattribut; ein Buch = Dativobjekt"],"answer":1,"explain":"Wann? am Abend. Wer? Lea. Wem? ihrer Schwester. Was? ein Buch."},
+{"question":"Welcher Satz ist grammatisch korrekt?","options":["Ich unterstütze dem Freund.","Ich helfe den Freund.","Ich helfe dem Freund und unterstütze ihn.","Ich unterstütze ihm."],"answer":2,"explain":"helfen regiert den Dativ (dem Freund), unterstützen den Akkusativ (ihn)."},
+{"question":"Warum ist «ja» in «Die Hütte ist ja riesig» kein Satzglied?","options":["Weil es nicht ins Vorfeld vor das Verb gestellt werden kann","Weil es im Dativ steht","Weil es das Subjekt ist","Weil es ein Attribut ist"],"answer":0,"explain":"Modalpartikeln wie «ja» sind nicht vorfeldfähig und deshalb keine Satzglieder."},
+{"question":"«Sie arbeiteten den ganzen Tag.» Was ist «den ganzen Tag»?","options":["Akkusativobjekt, weil es im Akkusativ steht","Subjekt","Genitivattribut","Adverbial im Akkusativ: Es wird im Passiv nicht zum Subjekt"],"answer":3,"explain":"Akkusativobjekte werden im Passiv zum Subjekt; «Den ganzen Tag wurde gearbeitet» zeigt, dass hier ein Adverbial vorliegt."},
+{"question":"Warum kann die Frageprobe bei «Wir sehen den Hut des Mannes» in die Irre führen?","options":["Weil der Satz kein Subjekt hat","Weil «wen?» nach dem Dativ fragt","Weil «wessen?» nur das Attribut «des Mannes» trifft, nicht ein ganzes Satzglied","Weil Genitive nie erfragt werden können"],"answer":2,"explain":"Das Satzglied ist «den Hut des Mannes». Die Frage «wessen?» zielt auf einen Teil davon."},
+{"question":"Welche Form ist in «Wir ___ nicht weiterer Hilfe» richtig, und warum?","options":["bedürfen – das Verb verlangt den Genitiv","bedürfen – das Verb verlangt den Dativ","benötigen – nur mit Genitiv","brauchen – nur mit Genitiv"],"answer":0,"explain":"bedürfen regiert den Genitiv: «weiterer Hilfe» antwortet auf wessen?"}
+]
+}]}]}

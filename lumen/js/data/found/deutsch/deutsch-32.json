@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Erzählperspektive und Erzählsituation","emoji":"📚","summary":"Wer erzählt, von wo aus und wie viel weiss der Erzähler? Stanzels drei Erzählsituationen sicher bestimmen.","sources":[{"kind":"url","name":"Erzählsituation – Wikipedia","url":"https://de.wikipedia.org/wiki/Erzählsituation"},{"kind":"url","name":"Erzählperspektive – Wikipedia","url":"https://de.wikipedia.org/wiki/Erzählperspektive"}]},
+"groups":[{"title":"Erzähltexte analysieren","blocks":[{
+"title":"Erzählperspektive und Erzählsituation bestimmen","emoji":"🔭","lernziele":["deutsch-32"],
+"sources":[{"source":1,"location":"Die drei Erzählsituationen; Typenkreis; Kritik"},{"source":2,"location":"Definition; Innen- und Aussenperspektive; Genette"}],
+"overview":[
+"Eine Erzählung zeigt die Welt nie direkt. Sie wird immer **vermittelt**, durch einen Erzähler und durch Sprache. Stanzel nennt das „Mittelbarkeit“.",
+"Die **Erzählperspektive** fragt: Wo steht der Erzähler, und was kann er wissen? Steht er ausserhalb der erzählten Welt, spricht man von **Aussenperspektive**. Ist er Teil davon und erzählt Selbsterlebtes, ist es **Innenperspektive**.",
+"Die **Erzählform** ist nur die grammatische Person: Ich-Form oder Er/Sie-Form. Sie allein verrät noch nicht die ganze Erzählsituation.",
+"Franz K. Stanzel unterscheidet drei **Erzählsituationen**: auktorial, personal und Ich-Erzählsituation. Er bestimmt sie über drei Merkmale: Modus, Person und Perspektive.",
+"Die drei Typen sind **Idealtypen**. Stanzel ordnet sie in einem Typenkreis an. Dort grenzen sie aneinander, und Mischformen sind normal."
+],
+"intro":{"hook":"Stell dir dieselbe Szene dreimal vor: einmal erzählt von einer Stimme, die alles weiss, einmal durch die Augen einer Figur, einmal von der Figur selbst mit „ich“. Dreimal dieselbe Handlung, dreimal eine andere Wirkung.","why":"In jeder Textanalyse an der Matura musst du sagen, wie erzählt wird und was das bewirkt. Wer die Erzählsituation sicher bestimmt, hat einen festen Einstieg in jede Interpretation.","goals":["Du kannst Erzählperspektive, Erzählform und Erzählsituation auseinanderhalten.","Du kannst die auktoriale, personale und Ich-Erzählsituation an Textsignalen erkennen.","Du kannst die Wirkung einer Erzählsituation auf den Leser begründen."]},
+"keyPoints":[
+"Erzählperspektive = Standort und Wissen des Erzählers (Innen- oder Aussenperspektive).",
+"Erzählform = grammatische Person: Ich-Form oder Er/Sie-Form.",
+"Auktorial: Erzähler ausserhalb der Welt, allwissend, kommentiert, wertet, greift vor und blendet zurück.",
+"Personal: Er/Sie-Form, aber man sieht durch die Augen einer Reflektorfigur; der Erzähler kommentiert nicht.",
+"Ich-Erzählsituation: Erzähler und Figur sind dieselbe Person; erzählendes Ich und erlebendes Ich unterscheiden sich.",
+"Stanzels drei Merkmale: Modus, Person, Perspektive; Mischformen sind normal (Typenkreis)."
+],
+"examples":[
+{"concept":"Auktoriale Erzählsituation","example":"Goethes „Die Wahlverwandtschaften“: Ein allwissender Erzähler überblickt alles. Auch Andersens „Die Prinzessin auf der Erbse“ wird so erzählt."},
+{"concept":"Personale Erzählsituation","example":"Kafkas „Die Verwandlung“: Erzählt wird in der Er-Form, aber man erlebt alles aus Gregors Sicht, ohne Kommentar eines Erzählers."},
+{"concept":"Ich-Erzählsituation","example":"Max Frischs „Homo faber“: Walter Faber erzählt selbst. Er blickt als erzählendes Ich auf sein früheres, erlebendes Ich zurück."},
+{"concept":"Sonderform innerer Monolog","example":"Schnitzlers „Lieutenant Gustl“: Man liest fast nur die Gedanken der Figur, direkt in der Ich-Form."}
+],
+"story":{"title":"Die Analyse-Werkstatt","setting":"Du sitzt in der Deutschprüfung. Vor dir liegen fünf kurze Textauszüge. Bei jedem musst du bestimmen, wie erzählt wird.","ending":"Du hast alle Auszüge richtig eingeordnet. Jetzt weisst du: Nicht nur „ich“ oder „er“ zählt, sondern wer wahrnimmt und ob jemand kommentiert.",
+"scenes":[
+{"heading":"Auszug 1: Die Stimme von oben","narration":["Du liest: „Anna ahnte nicht, dass dieser Morgen ihr ganzes Leben ändern würde. Doch wir wollen nicht vorgreifen, lieber Leser.“","Der Erzähler weiss mehr als Anna. Er spricht den Leser direkt an."],"challenge":{"prompt":"Welche Erzählsituation liegt vor?","options":["Personale Erzählsituation","Auktoriale Erzählsituation","Ich-Erzählsituation"],"answer":1,"explain":"Vorausdeutung und Leseranrede zeigen einen allwissenden, kommentierenden Erzähler ausserhalb der Welt: auktorial."}},
+{"heading":"Auszug 2: Durch fremde Augen","narration":["Du liest: „Er öffnete die Tür. Kalt. Wo war sie nur? Seine Hände zitterten.“","Es gibt kein „ich“. Aber du bist ganz nah an den Wahrnehmungen der Figur. Niemand kommentiert."],"challenge":{"prompt":"Wie bestimmst du diesen Auszug?","options":["Auktorial, weil in der Er-Form erzählt wird","Ich-Erzählsituation, weil Gedanken vorkommen","Personal, weil eine Reflektorfigur wahrnimmt und kein Erzähler kommentiert"],"answer":2,"explain":"Er-Form allein reicht nicht. Die Sicht einer Figur ohne Erzählerkommentar ist typisch personal."}},
+{"heading":"Auszug 3: Rückblick","narration":["Du liest: „Damals war ich zwanzig und hielt mich für klug. Heute weiss ich, wie wenig ich verstand.“","Hier sprechen zwei Versionen derselben Person."],"challenge":{"prompt":"Welche zwei Instanzen unterscheidest du hier?","options":["Erzählendes Ich und erlebendes Ich","Autor und Erzähler","Reflektorfigur und auktorialer Erzähler"],"answer":0,"explain":"In der Ich-Erzählsituation blickt das reifere erzählende Ich auf das frühere erlebende Ich zurück."}},
+{"heading":"Auszug 4: Die Falle mit dem Autor","narration":["Eine Mitschülerin flüstert: „Der Erzähler ist doch einfach Kafka selbst.“","Du überlegst, worauf sich Erzählperspektive eigentlich bezieht."],"challenge":{"prompt":"Was antwortest du?","options":["Stimmt, Erzähler und Autor sind immer gleich.","Nein, die Perspektive betrifft den Erzähler und sein Verhältnis zur erzählten Welt, nicht den Autor.","Nur bei Ich-Erzählungen ist der Autor der Erzähler."],"answer":1,"explain":"Erzählperspektive bezieht sich nicht auf den Autor, sondern auf den Erzähler und seine Stellung zur Hauptfigur und zur erzählten Welt."}},
+{"heading":"Auszug 5: Die Wirkung","narration":["Die letzte Aufgabe lautet: „Begründe, warum der Ich-Erzähler hier besonders nah wirkt.“","Du suchst das passende Argument."],"challenge":{"prompt":"Welches Argument passt?","options":["Die Ich-Form zeigt subjektive Gefühle und fördert die Identifikation des Lesers.","Der Ich-Erzähler ist allwissend und darum objektiv.","Der Ich-Erzähler kommentiert neutral von aussen."],"answer":0,"explain":"Die Ich-Erzählsituation wirkt natürlich, zeigt subjektive Gefühle und schafft Nähe. Ihr fehlt oft kritische Distanz."}}
+]},
+"terms":[
+{"term":"Erzählperspektive","definition":"Standort und Wissenshorizont des Erzählers: Wo steht er, und was kann er wissen?"},
+{"term":"Erzählform","definition":"Grammatische Person der Erzählung: Ich-Form oder Er/Sie-Form."},
+{"term":"Erzählsituation","definition":"Nach Stanzel das Zusammenspiel von Modus, Person und Perspektive; drei Grundtypen."},
+{"term":"Auktoriale Erzählsituation","definition":"Erzähler ausserhalb der erzählten Welt, allwissend, kommentiert und wertet."},
+{"term":"Personale Erzählsituation","definition":"Er/Sie-Form aus der Innensicht einer Reflektorfigur; der Erzähler tritt zurück."},
+{"term":"Ich-Erzählsituation","definition":"Erzähler und Figur sind identisch; erzählendes und erlebendes Ich."},
+{"term":"Reflektorfigur","definition":"Figur, durch deren Wahrnehmung in der personalen Erzählsituation erzählt wird."}
+],
+"facts":[
+{"statement":"Das Modell der drei Erzählsituationen stammt von Franz K. Stanzel.","isTrue":true,"explain":"Stanzel entwickelte das typologische Modell; es wird seit den 1950er Jahren verwendet."},
+{"statement":"In der personalen Erzählsituation kommentiert der Erzähler das Geschehen ausführlich.","isTrue":false,"explain":"Der personale Erzähler tritt zurück und kommentiert nicht direkt."},
+{"statement":"Die Erzählform sagt nur, ob in der Ich- oder Er/Sie-Form erzählt wird.","isTrue":true,"explain":"Die Erzählform ist die grammatische Person, nicht die ganze Erzählsituation."},
+{"statement":"Kafkas „Die Verwandlung“ gilt als Beispiel für die Ich-Erzählsituation.","isTrue":false,"explain":"Sie wird als Beispiel für die personale Erzählsituation genannt."},
+{"statement":"Der auktoriale Erzähler kann vorausgreifen und zurückblenden.","isTrue":true,"explain":"Er ist allwissend und kann Zeitebenen frei überblicken."},
+{"statement":"Stanzels drei Erzählsituationen sind strenge Kategorien ohne Mischformen.","isTrue":false,"explain":"Es sind Idealtypen im Typenkreis; Mischformen und Übergänge sind vorgesehen."},
+{"statement":"In der Ich-Erzählsituation ist das erzählende Ich meist eine reifere Version des erlebenden Ichs.","isTrue":true,"explain":"Der Erzähler blickt oft mit Abstand auf sein früheres Ich zurück."},
+{"statement":"Erzählperspektive meint die Sicht des Autors auf sein Werk.","isTrue":false,"explain":"Sie betrifft den Erzähler und sein Verhältnis zur erzählten Welt, nicht den Autor."}
+],
+"quiz":[
+{"question":"Welche drei Merkmale nutzt Stanzel zur Bestimmung der Erzählsituation?","options":["Zeit, Raum, Figur","Modus, Person, Perspektive","Stimme, Distanz, Tempo","Thema, Motiv, Stil"],"answer":1,"explain":"Stanzels Triade: Modus, Person und Perspektive."},
+{"question":"Ein Erzähler steht ausserhalb der Welt, weiss alles und wertet. Das ist …","options":["personal","Ich-Erzählsituation","auktorial","innerer Monolog"],"answer":2,"explain":"Allwissenheit, Aussenstandort und Kommentare kennzeichnen den auktorialen Erzähler."},
+{"question":"Was ist eine Reflektorfigur?","options":["Eine Figur, durch deren Wahrnehmung erzählt wird","Der Autor im Text","Ein Leser, der den Text kommentiert","Ein Nebenerzähler in der Rahmenhandlung"],"answer":0,"explain":"In der personalen Erzählsituation sieht der Leser durch die Augen der Reflektorfigur."},
+{"question":"Welches Werk wird als Beispiel für die Ich-Erzählsituation genannt?","options":["Kafka, „Die Verwandlung“","Büchner, „Lenz“","Andersen, „Die Prinzessin auf der Erbse“","Frisch, „Homo faber“"],"answer":3,"explain":"In „Homo faber“ erzählt Walter Faber selbst in der Ich-Form."},
+{"question":"Was bedeutet Aussenperspektive?","options":["Der Erzähler erzählt nur Dialoge","Der Erzähler steht ausserhalb der erzählten Welt und berichtet Fremdes","Der Erzähler ist die Hauptfigur","Die Geschichte spielt im Freien"],"answer":1,"explain":"Bei der Aussenperspektive gehört der Erzähler nicht zur erzählten Welt."},
+{"question":"Welche Wirkung hat die auktoriale Erzählsituation laut Stanzel typischerweise?","options":["Der Leser soll die Sicht der Figur stark hinterfragen","Leser und Erzähler teilen ein Wertesystem, Identifikation fällt leicht","Der Leser bekommt nur Gedankenfetzen","Es entsteht völlige Neutralität ohne Wertung"],"answer":1,"explain":"Erzähler, Figuren und Leser teilen beim auktorialen Erzählen ein Wertesystem."}
+],
+"cloze":[
+{"sentence":"Die Figur, durch deren Augen personal erzählt wird, heisst ___.","answer":"Reflektorfigur","hint":"Sie „spiegelt“ das Geschehen."},
+{"sentence":"Ein allwissender Erzähler, der kommentiert, ist ein ___ Erzähler.","answer":"auktorialer","hint":"Von lat. auctor."},
+{"sentence":"Stanzel ordnet die drei Erzählsituationen im ___ an.","answer":"Typenkreis","hint":"Eine runde Darstellung."},
+{"sentence":"Ob in Ich- oder Er-Form erzählt wird, bestimmt die ___.","answer":"Erzählform","hint":"Grammatische Person."},
+{"sentence":"In der Ich-Erzählsituation blickt das erzählende Ich auf das ___ Ich zurück.","answer":"erlebende","hint":"Das frühere Ich, das handelt."}
+],
+"sequences":[{"prompt":"Bringe die Schritte einer Analyse der Erzählsituation in eine sinnvolle Reihenfolge.","items":["Erzählform bestimmen (Ich- oder Er/Sie-Form)","Standort des Erzählers klären (innerhalb oder ausserhalb der Welt)","Wissen und Kommentare des Erzählers prüfen","Erzählsituation benennen und Wirkung begründen"]}],
+"exam":[
+{"question":"Ein Text steht in der Er-Form. Man erfährt nur, was die Hauptfigur wahrnimmt und denkt. Es gibt keine Wertungen des Erzählers. Welche Bestimmung ist am besten begründet?","options":["Auktorial, weil Er-Form immer auktorial ist","Personal, weil eine Reflektorfigur die Sicht prägt und der Erzähler zurücktritt","Ich-Erzählsituation, weil Gedanken wiedergegeben werden","Neutral, weil keine Gefühle vorkommen"],"answer":1,"explain":"Die Er-Form entscheidet nicht allein. Die Figurensicht ohne Erzählerkommentar ist personal."},
+{"question":"Ein Ich-Erzähler schreibt: „Hätte ich damals gewusst, was ich heute weiss …“ Was zeigt dieser Satz am deutlichsten?","options":["Den Abstand zwischen erzählendem und erlebendem Ich","Einen auktorialen Erzähler ausserhalb der Welt","Eine Reflektorfigur in der Er-Form","Dass Autor und Erzähler identisch sind"],"answer":0,"explain":"Das reifere erzählende Ich bewertet sein früheres erlebendes Ich."},
+{"question":"Warum ist die Aussage „Der Text ist in der Ich-Form, also kennen wir die Erzählperspektive vollständig“ ungenau?","options":["Weil Ich-Texte immer auktorial sind","Weil die Erzählform nur die grammatische Person angibt, nicht Standort und Wissen des Erzählers","Weil Ich-Texte keine Perspektive haben","Weil nur Er-Texte analysiert werden können"],"answer":1,"explain":"Erzählform und Erzählperspektive sind verschiedene Kategorien. Ein Ich-Erzähler kann z. B. Hauptfigur oder nur Beobachter sein."},
+{"question":"Ein Erzähler unterbricht die Handlung: „Wie töricht dieser Mann doch war! Bald sollte er es bereuen.“ Welche zwei Signale sprechen für auktoriales Erzählen?","options":["Er-Form und Dialog","Wertung und Vorausdeutung","Innerer Monolog und Ich-Form","Erlebte Rede und Reflektorfigur"],"answer":1,"explain":"Wertende Kommentare und das Vorgreifen auf die Zukunft sind typisch für den allwissenden auktorialen Erzähler."},
+{"question":"In einem Roman wechselt die Erzählweise: Meist kommentiert ein Erzähler, in manchen Kapiteln sieht man nur durch eine Figur. Wie gehst du mit Stanzels Modell vor?","options":["Das Modell ist unbrauchbar, weil es nur reine Typen kennt","Man ordnet den ganzen Roman zwingend einem einzigen Typ zu","Man beschreibt die dominante Erzählsituation und benennt die Übergänge, da die Typen Idealtypen im Typenkreis sind","Man wechselt zur Analyse des Autors"],"answer":2,"explain":"Stanzels Typen sind Idealtypen; Mischformen und Übergänge im Typenkreis sind vorgesehen."},
+{"question":"Welche Wirkung passt am besten zur personalen Erzählsituation?","options":["Der Leser erhält einen vollständigen Überblick über alle Figuren","Der Erzähler führt den Leser mit klaren Wertungen","Der Leser hat nur eingeschränkten Einblick und muss die Sicht der Figur selbst hinterfragen","Erzähler und Leser sind dieselbe Person"],"answer":2,"explain":"Personal erzählt, fehlt ein kommentierender Erzähler; der Leser sieht begrenzt und muss selbst urteilen."}
+]
+}]}]}

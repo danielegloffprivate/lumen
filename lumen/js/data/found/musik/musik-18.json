@@ -1,0 +1,71 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Die eigene Stimme als Instrument","emoji":"🎤","summary":"Wie die Singstimme aufgebaut ist: Atmung als Motor, Kehlkopf und Stimmlippen als Tonerzeuger, Resonanzräume als Verstärker.","sources":[
+{"kind":"url","name":"Musik: Singstimme – Planet Wissen","url":"https://www.planet-wissen.de/kultur/musik/singstimme/index.html"},
+{"kind":"url","name":"Der Kehlkopf – wie das Instrument Stimme funktioniert (bonedo)","url":"https://www.bonedo.de/artikel/der-kehlkopf-wie-das-instrument-stimme-funktioniert/"}]},
+"groups":[{"title":"Aufbau der Stimme","blocks":[{
+"title":"Atmung, Kehlkopf, Resonanz: So funktioniert deine Stimme","emoji":"🎤","lernziele":["musik-18"],
+"sources":[{"source":1,"location":"Atmung, Kehlkopf, Resonanzräume"},{"source":2,"location":"Aufbau, Funktionen und Muskeln des Kehlkopfes"}],
+"overview":[
+"Deine Stimme ist ein Instrument mit drei Teilen. Die **Atmung** liefert die Energie. Der **Kehlkopf** mit den Stimmlippen erzeugt den Ton. Die **Resonanzräume** verstärken ihn und geben ihm seine Farbe.",
+"Jeder Ton beginnt beim **Ausatmen**. Gute Sänger atmen in den Bauch. Die Bauchmuskeln ziehen das **Zwerchfell** nach unten. So füllt sich die ganze Lunge, und der Brustkorb bleibt locker.",
+"Der Kehlkopf besteht aus **fünf Knorpeln**: Schildknorpel, Ringknorpel, zwei Stellknorpel und Kehldeckel. Zwischen Stellknorpeln und Schildknorpel sind die **Stimmlippen** gespannt.",
+"Die Luft drückt die Stimmlippen auseinander. Ein Unterdruck zieht sie wieder zusammen. Dieses schnelle Öffnen und Schliessen erzeugt den **Primärton**. Kürzere, schmalere Stimmlippen ergeben eine **höhere** Stimme.",
+"Der Primärton klingt noch geräuschhaft. Erst **Rachen, Mundhöhle und Nasenhöhle** verstärken ihn wie Lautsprecher. Ihre Form bestimmt die **Klangfarbe** (Timbre)."],
+"intro":{"hook":"Du trägst ein Instrument im Hals, das du nie gesehen hast – und an der Prüfung sollst du es erklären.","why":"Im Vortrag musst du zeigen, dass du dein Instrument verstehst. Wer den Aufbau kennt, kann Atmung, Tonhöhe und Klang gezielt steuern.","goals":["Du kannst die drei Teile der Stimme und ihre Aufgabe nennen.","Du kannst erklären, wie in den Stimmlippen ein Ton entsteht.","Du kannst begründen, wovon Tonhöhe und Klangfarbe abhängen."]},
+"keyPoints":[
+"Drei Teile: Atmung (Motor), Kehlkopf mit Stimmlippen (Tonerzeuger), Resonanzräume (Verstärker).",
+"Der Ton entsteht beim Ausatmen; Bauchatmung senkt das Zwerchfell und füllt die ganze Lunge.",
+"Der Kehlkopf hat fünf Knorpel: Schildknorpel, Ringknorpel, zwei Stellknorpel, Kehldeckel.",
+"Die Stimmlippen öffnen und schliessen sich schnell und erzeugen so den Primärton.",
+"Kürzere, schmalere und stärker gespannte Stimmlippen ergeben höhere Töne.",
+"Rachen, Mund- und Nasenhöhle verstärken den Ton und formen die Klangfarbe."],
+"examples":[
+{"concept":"Stütze","example":"Halte eine Kerze vor den Mund und singe. Bei optimalem Singen flackert sie nicht, weil fast alle Atemenergie zu Klang wird."},
+{"concept":"Länge der Stimmlippen","example":"Ein Neugeborenes hat etwa 6 mm lange Stimmlippen, eine Sopranistin rund 15 mm, ein sehr tiefer Bass rund 25 mm."},
+{"concept":"Kehlkopfposition","example":"Ein tiefer Kehlkopf vergrössert den Rachenraum: Die Stimme klingt dunkler und wärmer. Ein hoher Kehlkopf macht sie heller und schmaler."},
+{"concept":"Klangfarbe","example":"Zwei Sänger singen denselben Ton und klingen trotzdem verschieden. Grund: Rachen, Mundhöhle, Zahnstellung, Zunge und Lippen sind anders geformt."}],
+"story":{"title":"Der Stimm-Check vor der Matura","setting":"Du übst dein Vortragsstück. Deine Gesangslehrerin will, dass du dein Instrument der Prüfungsexpertin erklären kannst.","ending":"Du erklärst Motor, Tonerzeuger und Verstärker ohne Zögern. Die Expertin nickt – du kennst dein Instrument.","scenes":[
+{"heading":"Der flache Atem","narration":["Du atmest tief in die Brust. Deine Schultern gehen hoch. Der erste Ton klingt gepresst.","Die Lehrerin legt dir die Hand auf den Bauch."],"challenge":{"prompt":"Was solltest du ändern?","options":["Noch mehr Luft in den Brustkorb ziehen","In den Bauch atmen, damit das Zwerchfell nach unten geht","Durch die Nase ausatmen"],"answer":1,"explain":"Bei Brustatmung füllt sich nur der obere Teil der Lunge. Bauchatmung senkt das Zwerchfell und verteilt die Luft gleichmässig."}},
+{"heading":"Die Kerze","narration":["Die Lehrerin stellt eine Kerze vor deinen Mund. Du singst einen langen Ton.","Die Flamme flackert stark."],"challenge":{"prompt":"Was zeigt das flackernde Licht?","options":["Zu viel Luft geht ungenutzt verloren, statt zu Klang zu werden","Deine Stimmlippen sind zu lang","Deine Nasenhöhle ist verschlossen"],"answer":0,"explain":"Bei optimalem Singen wird die Atemenergie in Klang umgewandelt. Dann flackert die Kerze nicht."}},
+{"heading":"Im Kehlkopf","narration":["Du zeigst auf deinen Adamsapfel. Die Expertin fragt: Wie heisst dieser Knorpel?","Du weisst: Der Kehlkopf hat fünf Knorpelteile."],"challenge":{"prompt":"Welcher Knorpel bildet den Adamsapfel?","options":["Ringknorpel","Stellknorpel","Schildknorpel"],"answer":2,"explain":"Der Schildknorpel ist der vordere Teil des Kehlkopfs. Bei Männern sieht man ihn als Adamsapfel."}},
+{"heading":"Hoch hinaus","narration":["Im Stück kommt eine hohe Stelle. Du spürst, wie sich im Hals etwas spannt.","Die Expertin fragt, was mit den Stimmlippen passiert."],"challenge":{"prompt":"Was gilt für einen hohen Ton?","options":["Die Stimmlippen sind entspannt und schwingen langsam","Die Stimmlippen sind stärker gespannt und schwingen schneller","Die Stimmlippen bleiben offen und schwingen nicht"],"answer":1,"explain":"Stärkere Spannung und schnellere Schwingung ergeben einen höheren Ton. Langsamere Schwingung ergibt einen tieferen."}},
+{"heading":"Dein eigener Klang","narration":["Deine Freundin singt dieselbe Melodie im selben Tonumfang. Trotzdem klingt sie ganz anders als du.","Die Expertin will wissen, warum."],"challenge":{"prompt":"Was erklärt den Unterschied am besten?","options":["Andere Form von Rachen, Mund- und Nasenhöhle","Sie atmet lauter ein","Sie hat einen Knorpel mehr im Kehlkopf"],"answer":0,"explain":"Die Klangfarbe entsteht durch die Anatomie der Resonanzräume, dazu Zahnstellung, Zungengrösse und Lippenform."}}]},
+"terms":[
+{"term":"Zwerchfell","definition":"Muskel zwischen Lunge und Bauchraum. Senkt es sich, füllt sich die Lunge bis unten."},
+{"term":"Stütze","definition":"Ausgleich zwischen Atemdruck und Spannung der Stimmlippen. Macht die Stimme kontrollierbar."},
+{"term":"Kehlkopf (Larynx)","definition":"Organ zwischen Rachen und Luftröhre aus fünf Knorpeln. Hier sitzen die Stimmlippen."},
+{"term":"Stimmlippen","definition":"Gespannte Falten im Kehlkopf. Ihr Schwingen im Luftstrom erzeugt den Ton."},
+{"term":"Primärton","definition":"Der noch geräuschhafte Rohton direkt an den Stimmlippen, auch Kehlkopfklang genannt."},
+{"term":"Resonanzräume","definition":"Rachen, Mundhöhle und Nasenhöhle. Sie verstärken den Primärton wie Lautsprecher."},
+{"term":"Klangfarbe (Timbre)","definition":"Der persönliche Klang einer Stimme. Hängt von der Form der Resonanzräume ab."}],
+"facts":[
+{"statement":"Jeder gesungene Ton entsteht beim Ausatmen.","isTrue":true,"explain":"Das Ausatmen ist der Ursprung jedes Tons. Die Luft strömt am Kehlkopf vorbei nach aussen."},
+{"statement":"Brustatmung ist die beste Atmung zum Singen.","isTrue":false,"explain":"Bei Brustatmung füllt sich nur der obere Lungenteil. Der Ton klingt dann oft gepresst."},
+{"statement":"Der Kehlkopf besteht aus fünf Knorpelteilen.","isTrue":true,"explain":"Schildknorpel, Ringknorpel, zwei Stellknorpel und Kehldeckel."},
+{"statement":"Längere Stimmlippen erzeugen höhere Töne.","isTrue":false,"explain":"Umgekehrt: Je kürzer und schmaler die Stimmlippen, desto höher die Stimme."},
+{"statement":"Der Primärton klingt ohne Resonanzräume noch eher geräuschhaft.","isTrue":true,"explain":"Erst Rachen, Mund- und Nasenhöhle geben ihm Lautstärke und Volumen."},
+{"statement":"Der Kehldeckel erzeugt den Ton beim Singen.","isTrue":false,"explain":"Der Ton entsteht an den Stimmlippen. Der Kehldeckel verschliesst beim Schlucken die Luftröhre."},
+{"statement":"Ein tiefer Kehlkopf lässt die Stimme dunkler und wärmer klingen.","isTrue":true,"explain":"Er vergrössert den Resonanzraum im Rachen."},
+{"statement":"Beim Einatmen sind die Stimmlippen gespannt und schwingen.","isTrue":false,"explain":"Beim Einatmen sind sie offen und ungespannt. Gespannt und schwingend sind sie beim Ausatmen."}],
+"quiz":[
+{"question":"Welche drei Teile bilden das Instrument Stimme?","options":["Lunge, Zunge, Zähne","Atmung, Kehlkopf mit Stimmlippen, Resonanzräume","Nase, Ohren, Mund","Herz, Lunge, Kehlkopf"],"answer":1,"explain":"Atmung liefert Energie, die Stimmlippen erzeugen den Ton, die Resonanzräume verstärken ihn."},
+{"question":"Was zieht beim Singen mit Bauchatmung das Zwerchfell nach unten?","options":["Die Schultermuskeln","Der Kehldeckel","Die Bauchmuskulatur","Die Stimmlippen"],"answer":2,"explain":"Die Bauchmuskulatur zieht das Zwerchfell nach unten, und mit ihm die Lungenflügel."},
+{"question":"Wie entsteht der Primärton?","options":["Durch schnelles Öffnen und Schliessen der Stimmlippen","Durch Vibrieren der Zähne","Durch Bewegung des Zwerchfells allein","Durch das Schliessen des Kehldeckels"],"answer":0,"explain":"Die Luft drückt die Stimmlippen auseinander, ein Unterdruck zieht sie zusammen. Das wiederholt sich sehr schnell."},
+{"question":"Welcher Knorpel ist NICHT Teil des Kehlkopfs?","options":["Ringknorpel","Stellknorpel","Kehldeckel","Rippenknorpel"],"answer":3,"explain":"Die fünf Kehlkopfknorpel sind Schildknorpel, Ringknorpel, zwei Stellknorpel und Kehldeckel."},
+{"question":"Welche Räume dienen als Resonanzräume?","options":["Lunge und Magen","Rachen, Mundhöhle und Nasenhöhle","Luftröhre und Speiseröhre","Nur die Mundhöhle"],"answer":1,"explain":"Rachen, Mund- und Nasenhöhle verstärken den Ton und formen seinen Klang."},
+{"question":"Wie lang sind die Stimmlippen einer erwachsenen Sopranistin ungefähr?","options":["6 mm","25 mm","15 mm","40 mm"],"answer":2,"explain":"Rund 15 mm. Ein Neugeborenes hat etwa 6 mm, ein sehr tiefer Bass rund 25 mm."}],
+"cloze":[
+{"sentence":"Jeder Ton beginnt beim ___.","answer":"Ausatmen","hint":"Richtung der Atemluft"},
+{"sentence":"Bei der Bauchatmung senkt sich das ___.","answer":"Zwerchfell","hint":"Muskel zwischen Lunge und Bauch"},
+{"sentence":"Der Rohton an den Stimmlippen heisst ___.","answer":"Primärton","hint":"Auch Kehlkopfklang genannt"},
+{"sentence":"Bei Männern ist der ___ als Adamsapfel sichtbar.","answer":"Schildknorpel","hint":"Vorderer Kehlkopfknorpel"},
+{"sentence":"Die Form der Resonanzräume bestimmt die ___ einer Stimme.","answer":"Klangfarbe","hint":"Auch Timbre"}],
+"sequences":[{"prompt":"Bringe die Entstehung eines gesungenen Tons in die richtige Reihenfolge.","items":["Einatmen: Das Zwerchfell senkt sich, die Lunge füllt sich","Ausatmen: Die Luft strömt zum Kehlkopf","Die Stimmlippen schwingen und erzeugen den Primärton","Rachen, Mund- und Nasenhöhle verstärken den Ton und formen die Klangfarbe"]}],
+"exam":[
+{"question":"Eine Sängerin klingt gepresst, und ihre Schultern heben sich beim Einatmen. Was ist die wahrscheinlichste Ursache?","options":["Ihr Kehlkopf ist zu tief","Sie atmet in den Brustkorb statt in den Bauch","Ihre Nasenhöhle ist zu gross","Ihre Stimmlippen sind zu kurz"],"answer":1,"explain":"Brustatmung füllt nur den oberen Lungenteil. Der Ton klingt dann verspannt und gepresst."},
+{"question":"Warum hat ein Bass meist eine tiefere Stimme als eine Sopranistin?","options":["Seine Stimmlippen sind länger","Er atmet mehr Luft ein","Sein Kehldeckel ist grösser","Seine Mundhöhle ist kleiner"],"answer":0,"explain":"Längere Stimmlippen schwingen langsamer. Bass rund 25 mm, Sopran rund 15 mm."},
+{"question":"Du willst an einer Stelle dunkler und wärmer klingen. Was hilft laut Aufbau der Stimme?","options":["Den Kehlkopf anheben","Die Stimmlippen öffnen und nicht schwingen lassen","Den Kehlkopf tiefer stellen, damit der Rachenraum grösser wird","In die Brust atmen"],"answer":2,"explain":"Ein tiefer Kehlkopf vergrössert den Resonanzraum im Rachen. Die Stimme wird dunkler, voller und wärmer."},
+{"question":"Was passiert ohne Resonanzräume mit dem Ton?","options":["Er wäre lauter und klarer","Er wäre eine Oktave höher","Er bliebe ein eher geräuschhafter Primärton","Er würde gar nicht entstehen"],"answer":2,"explain":"Der Ton entsteht an den Stimmlippen, klingt dort aber geräuschhaft. Lautstärke und Volumen kommen aus den Resonanzräumen."},
+{"question":"Welche Aussage beschreibt die Stütze richtig?","options":["Möglichst viel Luft schnell ausstossen","Ausgleich zwischen Atemdruck und Stimmlippenspannung","Den Kehldeckel beim Singen schliessen","Die Schultern beim Einatmen hochziehen"],"answer":1,"explain":"Die Stütze entsteht durch den Ausgleich von Atemdruck und Stimmlippenspannung. Sie macht die Stimme kontrollierbar."},
+{"question":"Bei einem hohen Ton spürst du, dass sich dein Kehlkopf bewegt. In welche Richtung meistens?","options":["Nach unten","Er bewegt sich nie","Nach hinten zur Wirbelsäule","Nach oben"],"answer":3,"explain":"Bei hohen Tönen bewegt sich der Kehlkopf normalerweise nach oben, bei tiefen nach unten."}]
+}]}]}

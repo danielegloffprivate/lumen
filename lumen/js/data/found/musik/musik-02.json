@@ -1,0 +1,74 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Musikvortrag: Vortragsstück sicher gestalten","emoji":"🎻","summary":"Intonation, Agogik und Phrasierung: wie du dein Vortragsstück sauber und ausdrucksvoll gestaltest.","sources":[
+{"kind":"url","name":"Intonation (Musik) – Wikipedia","url":"https://de.wikipedia.org/wiki/Intonation_(Musik)"},
+{"kind":"url","name":"Phrasierung – Wikipedia","url":"https://de.wikipedia.org/wiki/Phrasierung"},
+{"kind":"url","name":"Agogik – Wikipedia","url":"https://de.wikipedia.org/wiki/Agogik"}]},
+"groups":[{"title":"Vortragsstück gestalten","blocks":[{
+"title":"Sauber und ausdrucksvoll vortragen","emoji":"🎼","lernziele":["musik-02"],
+"sources":[{"source":1,"location":"Intonation, Detonieren und Distonieren"},{"source":2,"location":"Phrasierung, Phrasierungsbogen, Beispiele"},{"source":3,"location":"Agogik (Musik)"}],
+"overview":[
+"**Intonation** ist die Feinabstimmung der Tonhöhe. Sänger und manche Instrumentalisten können Terzen, Quinten und Quarten rein klingen lassen. Dafür müssen sie genau aufeinander hören. Je besser sie sich angleichen, desto besser der Klang.",
+"Zu tief singen oder spielen heisst **Detonieren**. Zu hoch heisst **Distonieren**. Das fällt besonders im Chor auf. Es betrifft aber auch Blasinstrumente und Saiteninstrumente ohne Bünde. Typische Fallen: Tonwiederholungen, leise Stellen, absteigende Linien und zaghaftes Singen.",
+"**Agogik** ist die Kunst, das Tempo während eines Vortrags zu verändern. Das Wort kommt vom griechischen ágein, also «führen». Du führst die Zuhörer durch das Stück, statt stur wie ein Metronom zu spielen.",
+"**Phrasierung** ist die Gestaltung der Töne innerhalb einer Phrase. Sie umfasst vier Dinge: Lautstärke, Rhythmik, Artikulation und das Setzen von Pausen. Musik hat starke und schwache Stellen. Gute Phrasierung macht diese Gruppen hörbar.",
+"Nach Hugo Riemann hat **jede Phrase** ihre eigene dynamische Gestaltung. Er führte den Phrasierungsbogen ein. Ab der Wiener Klassik wurde Musik komplexer. Deshalb brauchte man solche Zeichen, um Phrasen sichtbar zu machen."],
+"intro":{"hook":"Stell dir vor: Alle Töne stimmen, aber dein Stück klingt wie ein Navi, das Strassennamen vorliest.","why":"Im Musikvortrag zählt nicht nur, dass du die Noten triffst. Es zählt, wie sauber und wie lebendig du sie gestaltest.","goals":["Du kannst Intonationsprobleme wie Detonieren erkennen und benennen.","Du kannst Agogik und Phrasierung erklären und unterscheiden.","Du kannst sagen, welche Mittel zur Phrasierung gehören."]},
+"keyPoints":[
+"Intonation = Feinabstimmung der Tonhöhe, vor allem durch genaues Zuhören.",
+"Detonieren = zu tief, Distonieren = zu hoch.",
+"Heikel für die Intonation: Tonwiederholungen, piano-Stellen, absteigende Linien, zaghaftes Singen.",
+"Agogik = Tempo im Vortrag gezielt verändern (griech. ágein = führen).",
+"Phrasierung umfasst Lautstärke, Rhythmik, Artikulation und Pausen.",
+"Jede Phrase hat nach Riemann ihre eigene Dynamik."],
+"examples":[
+{"concept":"Detonieren","example":"Ein Chor singt eine lange, leise, absteigende Linie. Am Schluss liegt er tiefer als am Anfang."},
+{"concept":"Intonation bei Saiteninstrumenten","example":"Auf der Gitarre bestimmen die Bünde die Tonhöhe. Auf der Gambe sind die Bünde beweglich, also ist der Spieler selbst verantwortlich."},
+{"concept":"Phrasierung im Jazz","example":"Im Swing stehen gerade Achtel in den Noten. Gespielt werden sie triolisch, fast gleichmässig, aber eben nicht ganz."},
+{"concept":"Akzente","example":"Im Jazz betont man oft schwache Zählzeiten, etwa in den Soli von Charlie Parker. Im Marsch liegen die Betonungen dagegen auf den starken Zeiten."}],
+"story":{"title":"Die Generalprobe","setting":"Morgen ist dein Maturavortrag. Heute probst du dein Stück mit deiner Lehrerin im Musikzimmer.","ending":"Du spielst das Stück nochmal durch. Diesmal klingt es sauber und lebendig. Deine Lehrerin nickt: «So kannst du morgen auftreten.»",
+"scenes":[
+{"heading":"Der Ton sinkt","narration":["Du singst eine leise Melodie, die langsam nach unten geht. Am Ende merkt deine Lehrerin: Du bist tiefer als am Anfang."],"challenge":{"prompt":"Wie heisst dieses Problem?","options":["Distonieren","Detonieren","Phrasieren"],"answer":1,"explain":"Zu tief werden heisst Detonieren. Leise, absteigende Linien sind eine typische Falle."}},
+{"heading":"Die Begleitung","narration":["Du übst mit einer Geigerin. Sie hat keine Bünde. Ihr Akkord klingt rau."],"challenge":{"prompt":"Was hilft am meisten, damit die Terz rein klingt?","options":["Genau aufeinander hören und angleichen","Schneller spielen","Lauter spielen"],"answer":0,"explain":"Reine Intervalle entstehen durch genaues Hören. Je besser die Angleichung, desto besser der Klang."}},
+{"heading":"Das Metronom-Problem","narration":["Du spielst jede Note exakt im Takt. Es ist korrekt, aber steif. Deine Lehrerin sagt: «Führ mich durch das Stück. Gib dem Tempo Raum.»"],"challenge":{"prompt":"Welches Gestaltungsmittel meint sie?","options":["Intonation","Artikulation","Agogik"],"answer":2,"explain":"Agogik ist die Kunst, das Tempo im Vortrag zu verändern. Das Wort kommt von ágein, führen."}},
+{"heading":"Der Bogen über den Noten","narration":["Über vier Takten steht ein langer Bogen. Du spielst jeden Ton gleich laut. Die Linie zerfällt."],"challenge":{"prompt":"Was zeigt dieser Bogen an?","options":["Eine Tempoangabe","Eine Phrase, die als Einheit gestaltet wird","Eine Stimmungsangabe"],"answer":1,"explain":"Der Phrasierungsbogen markiert eine Phrase. Jede Phrase hat ihre eigene dynamische Gestaltung."}},
+{"heading":"Atmen","narration":["In deinem Barockstück steht ein Komma über der Melodie. Du bist unsicher, was du tun sollst."],"challenge":{"prompt":"Wozu dient so ein Zeichen?","options":["Es gliedert die Musik, ähnlich wie ein Atemzeichen","Es verlangt Distonieren","Es fordert lauteres Spielen"],"answer":0,"explain":"Couperin nutzte Kommas, Schütz Atemzeichen. Beides sind frühe Gliederungszeichen für Phrasen."}}]},
+"terms":[
+{"term":"Intonation","definition":"Feinabstimmung der Tonhöhe beim Singen oder Spielen."},
+{"term":"Detonieren","definition":"Zu tief singen oder spielen."},
+{"term":"Distonieren","definition":"Zu hoch singen oder spielen."},
+{"term":"Agogik","definition":"Kunst der Tempoveränderung im Rahmen eines musikalischen Vortrags."},
+{"term":"Phrasierung","definition":"Gestaltung der Töne innerhalb einer Phrase durch Lautstärke, Rhythmik, Artikulation und Pausen."},
+{"term":"Phrasierungsbogen","definition":"Von Hugo Riemann eingeführter Bogen, der eine Phrase markiert."},
+{"term":"Motiv","definition":"Tongruppe, aus der eine Phrase besteht."}],
+"facts":[
+{"statement":"Detonieren bedeutet, zu tief zu singen oder zu spielen.","isTrue":true,"explain":"Zu hoch heisst dagegen Distonieren."},
+{"statement":"Auf dem Klavier muss der Spieler jeden Ton beim Spielen selbst intonieren.","isTrue":false,"explain":"Probleme beim Selbst-Intonieren betreffen Sänger, Bläser und Saiteninstrumente ohne Bünde. Beim Klavier ist Intonation Sache des Instrumentenbauers, der Klang und Lautstärke angleicht."},
+{"statement":"Agogik stammt vom griechischen ágein, das «führen» bedeutet.","isTrue":true,"explain":"Agogik heisst, die Zuhörer durch Tempogestaltung zu führen."},
+{"statement":"Agogik bezeichnet die Gestaltung der Lautstärke.","isTrue":false,"explain":"Agogik betrifft das Tempo. Lautstärke gehört zur Dynamik."},
+{"statement":"Leise Stellen und absteigende Linien gelten als Ursachen für Detonieren.","isTrue":true,"explain":"Dazu kommen Tonwiederholungen und zaghaftes Singen."},
+{"statement":"Der Phrasierungsbogen wurde von Heinrich Schenker eingeführt.","isTrue":false,"explain":"Eingeführt hat ihn Hugo Riemann. Schenker war ein Gegner und schrieb 1925 «Weg mit dem Phrasierungsbogen»."},
+{"statement":"Phrasierung umfasst auch das Setzen von Pausen.","isTrue":true,"explain":"Dazu gehören Lautstärke, Rhythmik, Artikulation und Pausen."},
+{"statement":"Auf einer Gambe sind die Bünde fest, deshalb ist die Intonation automatisch sauber.","isTrue":false,"explain":"Bei Gamben und Lauten sind die Bünde traditionell beweglich. Der Spieler ist selbst verantwortlich."}],
+"quiz":[
+{"question":"Was ist Intonation in der Musizierpraxis?","options":["Die Lautstärke eines Stücks","Die Feinabstimmung der Tonhöhe","Das Grundtempo","Die Wahl der Tonart"],"answer":1,"explain":"Intonation heisst, die Tonhöhe fein abzustimmen."},
+{"question":"Wie heisst es, wenn ein Chor zu hoch wird?","options":["Detonieren","Agogik","Phrasieren","Distonieren"],"answer":3,"explain":"Zu hoch = Distonieren, zu tief = Detonieren."},
+{"question":"Was beschreibt Agogik?","options":["Die Kunst der Tempoveränderung im Vortrag","Die Wahl der Bünde","Das Stimmen des Klaviers","Das Betonen schwacher Zählzeiten"],"answer":0,"explain":"Agogik ist die Kunst, das Tempo im Vortrag zu verändern."},
+{"question":"Welches Element gehört NICHT zu den vier Dimensionen der Phrasierung?","options":["Lautstärke","Artikulation","Bundreinheit","Pausensetzung"],"answer":2,"explain":"Bundreinheit gehört zur Intonation bei Instrumenten mit Bünden."},
+{"question":"Wer führte den Phrasierungsbogen ein?","options":["Heinrich Schütz","François Couperin","Heinrich Schenker","Hugo Riemann"],"answer":3,"explain":"Hugo Riemann führte ihn in seiner Phrasierungslehre ein."},
+{"question":"Wie werden im Swing notierte gerade Achtel meist gespielt?","options":["Triolisch","Doppelt so schnell","Ganz ohne Akzente","Immer staccato"],"answer":0,"explain":"Swing-Achtel werden auf Triolenbasis gespielt."}],
+"cloze":[
+{"sentence":"Zu tief singen oder spielen heisst ___.","answer":"Detonieren","hint":"Gegenteil von Distonieren"},
+{"sentence":"Die Kunst der Tempoveränderung im Vortrag heisst ___.","answer":"Agogik","hint":"von griech. ágein"},
+{"sentence":"Nach Riemann hat jede Phrase ihre eigene ___ Gestaltung.","answer":"dynamische","hint":"Lautstärke"},
+{"sentence":"Eine Phrase besteht aus Tongruppen, den sogenannten ___.","answer":"Motiven","hint":"kleine Bausteine"},
+{"sentence":"Bei Saiteninstrumenten mit Bünden hängt die Intonation von der ___ ab.","answer":"Bundreinheit","hint":"Lage der Bünde"}],
+"sequences":[
+{"prompt":"Ordne Riemanns Einheiten von der kleinsten zur grössten.","items":["Taktmotiv","Taktgruppe","Halbsatz","Periode"]}],
+"exam":[
+{"question":"Ein Chor detoniert in einer leisen, absteigenden Passage mit vielen Tonwiederholungen. Welche Erklärung passt am besten zur Quelle?","options":["Nur Kommarückungen sind schuld","Leise Stellen, absteigende Linien und Tonwiederholungen sind typische Ursachen","Der Chor singt zu laut","Das Tempo ist zu langsam"],"answer":1,"explain":"Kommarückungen sind nur eine Ursache. Leise Stellen, Abwärtslinien und vernachlässigte Tonwiederholungen gehören ebenfalls dazu."},
+{"question":"Du spielst Geige mit einer Pianistin. Wer trägt beim Vortrag die Verantwortung für die Intonation?","options":["Die Pianistin, sie stimmt jeden Ton beim Spielen","Niemand, die Tonhöhe ist fest","Du, denn die Geige hat keine Bünde","Der Instrumentenbauer der Geige"],"answer":2,"explain":"Ohne Bünde bestimmst du die Tonhöhe selbst. Beim Klavier ist die Tonhöhe vorgegeben."},
+{"question":"Deine Interpretation ist rhythmisch exakt, wirkt aber steif. Welche Massnahme ist Agogik?","options":["An einer Phrasengrenze das Tempo leicht zurücknehmen","Den Ton reiner stimmen","Lauter spielen","Eine Note staccato spielen"],"answer":0,"explain":"Agogik verändert das Tempo im Vortrag. Lautstärke und Artikulation sind andere Mittel."},
+{"question":"Woran erkennt man nach Riemann eine Phrasengrenze?","options":["An Tonwiederholungen im piano","An der Wahl der Tonart","An Kommarückungen","An langen Noten oder Pausen auf starken Zählzeiten"],"answer":3,"explain":"Lange Noten auf starken Zeiten und Pausen danach sind Riemanns Kriterien."},
+{"question":"Warum brauchte man ab der Wiener Klassik Zeichen wie den Phrasierungsbogen?","options":["Weil Instrumente lauter wurden","Weil die Musik komplexer und metrisch freier wurde","Weil Chöre öfter detonierten","Weil Bünde abgeschafft wurden"],"answer":1,"explain":"Komplexere, metrisch freiere Musik machte Phrasen schwerer erkennbar."},
+{"question":"Ein Mitschüler sagt: «Phrasierung ist dasselbe wie Artikulation.» Was stimmt?","options":["Ja, beide Begriffe sind gleich","Artikulation ist der Oberbegriff","Phrasierung ist der Oberbegriff, Artikulation ist ein Teil davon","Beide haben nichts miteinander zu tun"],"answer":2,"explain":"Phrasierung umfasst Lautstärke, Rhythmik, Artikulation und Pausen."}]
+}]}]}

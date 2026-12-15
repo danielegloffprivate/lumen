@@ -1,0 +1,142 @@
+{"format":"lumen-pack","version":2,
+ "topic":{"title":"Wärmekraftmaschinen, Wärmepumpe und Kältemaschine","emoji":"🔥","summary":"Wie Motoren Wärme in Arbeit verwandeln, wie Wärmepumpen und Kühlschränke Wärme «bergauf» pumpen und wie effizient das in Theorie und Praxis geht.","sources":[{"kind":"url","name":"Wärmepumpe – Wikipedia","url":"https://de.wikipedia.org/wiki/W%C3%A4rmepumpe"},{"kind":"url","name":"Wärmekraftmaschine – Wikipedia","url":"https://de.wikipedia.org/wiki/W%C3%A4rmekraftmaschine"}]},
+ "groups":[{"title":"Wärme-Arbeits-Maschinen und ihre Effizienz","blocks":[{
+  "title":"Motor, Wärmepumpe, Kühlschrank: Effizienz in Theorie und Praxis","emoji":"♨️","lernziele":["sf-physik-am-15"],
+  "sources":[{"source":1,"location":"Funktionsweise, Leistungszahl, Jahresarbeitszahl, Kältemaschine"},{"source":2,"location":"Wirkungsgrad, Beispiele, Wärmepumpe und Kältemaschine"}],
+  "overview":[
+   "Eine **Wärmekraftmaschine** wandelt Wärme in mechanische Arbeit um. Sie nutzt, dass Wärme von heiss nach kalt fliesst. Beispiele sind Dampfturbine, Benzinmotor und Dieselmotor.",
+   "Nur ein Teil der aufgenommenen Wärme wird zu Arbeit. Den Rest gibt die Maschine an das kalte Reservoir ab. Die Obergrenze ist der **Carnot-Wirkungsgrad** $\\eta_C = 1 - \\frac{T_k}{T_h}$, mit Temperaturen in Kelvin.",
+   "Eine **Wärmepumpe** macht das Umgekehrte. Sie braucht Arbeit, um Wärme von kalt nach warm zu pumpen. Ein Kältemittel kreist dabei durch Verdampfer, Verdichter, Verflüssiger und Expansionsventil.",
+   "Kühlschrank und Klimaanlage sind **Kältemaschinen**. Sie laufen im gleichen Kreisprozess. Nutzen ist hier aber die Wärme, die dem gekühlten Raum entzogen wird.",
+   "Wärmepumpen bewertet man mit der **Leistungszahl** (COP) statt mit dem Wirkungsgrad. In der Praxis erreichen sie etwa die Hälfte des Carnot-Werts. Über ein ganzes Jahr misst man die Jahresarbeitszahl (JAZ)."
+  ],
+  "intro":{"hook":"Eine gute Wärmepumpe liefert aus 1 kWh Strom etwa 4 kWh Wärme. Ein Automotor macht aus 100 Teilen Wärme oft weniger als 30 Teile Bewegung. Warum?","why":"Heizen, Kühlen und Stromerzeugung verbrauchen riesige Energiemengen. Wer die Effizienzgrenzen kennt, kann Behauptungen prüfen und Systeme vergleichen.","goals":["Du kannst erklären, wie eine Wärmekraftmaschine, eine Wärmepumpe und eine Kältemaschine funktionieren.","Du kannst Wirkungsgrad, Leistungszahl und ihre Carnot-Grenzen berechnen.","Du kannst begründen, warum reale Maschinen schlechter sind als die Theorie."]},
+  "keyPoints":[
+   "Wärmekraftmaschine: Wärme $Q_h$ rein, Arbeit $W$ raus, Rest $Q_k$ ins kalte Reservoir.",
+   "Wirkungsgrad $\\eta = W / Q_h$; die Obergrenze ist $\\eta_C = 1 - T_k / T_h$ (Kelvin!).",
+   "Wärmepumpe: $\\varepsilon_{WP} = Q_w / W$; ideal höchstens $T_w / (T_w - T_k)$.",
+   "Kältemaschine: gleicher Kreisprozess, Nutzen ist die dem Innenraum entzogene Wärme.",
+   "Reale Wärmepumpen erreichen nur etwa 45–55 % des Carnot-Werts (Gütegrad); eine JAZ über 3 gilt als effizient."
+  ],
+  "examples":[
+   {"concept":"Carnot-Grenze beim Verbrennungsmotor","example":"Verbrennung bei etwa 2773 K, Abgas bei etwa 1273 K: höchstens rund 54 %. Reale Benzinmotoren schaffen im besten Punkt etwa 38 %, im Alltag unter 25 %."},
+   {"concept":"Leistungszahl einer Wärmepumpe","example":"Mit Kältemittel R-134a zwischen 0 °C und 50 °C: 127,0 kJ/kg aus der Umgebung plus 29,4 kJ/kg Verdichterarbeit ergeben 156,4 kJ/kg Heizwärme. Das ist ein COP von etwa 5,32."},
+   {"concept":"Kühlschrank als Kältemaschine","example":"Der Kühlschrank zieht Wärme aus dem Innenraum. Diese Wärme und die Verdichterarbeit landen hinten am Gitter in der Küche."},
+   {"concept":"Jahresarbeitszahl in der Praxis","example":"Ein Haus mit 120 m² braucht 150 kWh pro m² und Jahr. Bei JAZ 3 kostet das etwa 6000 kWh Strom pro Jahr."}
+  ],
+  "story":{"title":"Die Heizungsfrage","setting":"Deine Familie will die alte Ölheizung ersetzen. Du sollst die Physik dahinter prüfen, bevor bestellt wird.","ending":"Du hast Motoren, Wärmepumpen und Kühlschrank durchgerechnet. Deine Empfehlung: Wärmepumpe mit tiefer Vorlauftemperatur. Deine Familie ist beeindruckt.",
+   "scenes":[
+    {"heading":"Die Grenze jedes Motors","narration":["Dein Onkel schwärmt vom Notstromaggregat. Du willst wissen, was ein Motor höchstens schaffen kann.","Die Methode: Temperaturen in Kelvin, dann $\\eta_C = 1 - T_k / T_h$. Beispiel: $T_h = 800$ K, $T_k = 400$ K ergibt $\\eta_C = 1 - 0{,}5 = 0{,}5$."],
+     "challenge":{"prompt":"Eine Maschine arbeitet zwischen $T_h = 900$ K und $T_k = 300$ K. Wie gross ist der Carnot-Wirkungsgrad (als Dezimalzahl)?","options":[],"answer":-1,"explain":"$\\eta_C = 1 - 300/900 = 2/3 \\approx 0{,}67$.","exercise":{"kind":"number","exprs":["2/3"],"vars":[]}}},
+    {"heading":"Warum nicht 100 %?","narration":["Der Onkel meint: «Mit besserem Öl erreicht der Motor sicher 100 %.»","Du weisst: Selbst ohne Reibung bleibt die Carnot-Grenze. Real kommen noch Reibung, Wärmeverluste und endliche Wärmeübertragung dazu."],
+     "challenge":{"prompt":"Was antwortest du?","options":["Stimmt, ohne Reibung wären 100 % möglich.","Nein, ein Teil der Wärme muss immer an das kalte Reservoir abgegeben werden.","Nein, weil Öl keine Wärme leiten kann."],"answer":1,"explain":"Auch eine ideale Maschine erreicht nur $\\eta_C = 1 - T_k/T_h < 1$. Reibung und Verluste senken den Wert weiter.","exercise":{"kind":"none","exprs":[],"vars":[]}}},
+    {"heading":"Das Datenblatt","narration":["Der Installateur zeigt ein Datenblatt. Die Leistungszahl ist $\\varepsilon = Q_w / W$.","Beispiel: 2 kWh Strom liefern 8 kWh Wärme. Also $\\varepsilon = 8/2 = 4$."],
+     "challenge":{"prompt":"Die Wärmepumpe liefert mit 3 kWh Strom 10,5 kWh Wärme. Wie gross ist die Leistungszahl?","options":[],"answer":-1,"explain":"$\\varepsilon = 10{,}5 / 3 = 3{,}5$.","exercise":{"kind":"number","exprs":["3.5"],"vars":[]}}},
+    {"heading":"Die ideale Grenze","narration":["Du willst wissen, was theoretisch möglich wäre. Ideal gilt $\\varepsilon_C = T_w / (T_w - T_k)$ in Kelvin.","Beispiel: Quelle 0 °C, Heizung 50 °C. $T_w = 323{,}15$ K, Differenz 50 K, also $\\varepsilon_C \\approx 6{,}46$."],
+     "challenge":{"prompt":"Grundwasser hat 10 °C, die Fussbodenheizung braucht 35 °C. Berechne $\\varepsilon_C$.","options":[],"answer":-1,"explain":"$T_w = 308{,}15$ K, $T_w - T_k = 25$ K, also $\\varepsilon_C = 308{,}15/25 \\approx 12{,}33$.","exercise":{"kind":"number","exprs":["308.15/25"],"vars":[]}}},
+    {"heading":"Radiatoren oder Fussbodenheizung?","narration":["Das alte Haus hat Radiatoren mit 55 °C Vorlauf. Eine Fussbodenheizung käme mit 35 °C aus.","Der Temperaturhub entscheidet über die Leistungszahl."],
+     "challenge":{"prompt":"Welche Wahl gibt die bessere Leistungszahl?","options":["Radiatoren mit 55 °C, weil heisser besser ist.","Egal, die Leistungszahl hängt nur vom Verdichter ab.","Fussbodenheizung mit 35 °C, weil der Temperaturhub kleiner ist."],"answer":2,"explain":"Eine tiefere Senkentemperatur verkleinert $T_w - T_k$. Darum steigt die Leistungszahl.","exercise":{"kind":"none","exprs":[],"vars":[]}}}
+   ]},
+  "terms":[
+   {"term":"Wärmekraftmaschine","definition":"Maschine, die Wärme in mechanische Arbeit umwandelt, z. B. Dampfturbine oder Verbrennungsmotor."},
+   {"term":"Wirkungsgrad","definition":"Anteil der aufgenommenen Wärme, der zu nutzbarer Arbeit wird: $\\eta = W / Q_h$."},
+   {"term":"Carnot-Wirkungsgrad","definition":"Obergrenze für den Wirkungsgrad bei reversiblem Betrieb: $\\eta_C = 1 - T_k / T_h$ (Kelvin)."},
+   {"term":"Wärmepumpe","definition":"Maschine, die mit Arbeit Wärme von tiefer zu höherer Temperatur befördert."},
+   {"term":"Leistungszahl (COP)","definition":"Verhältnis von abgegebener Nutzwärme zu eingesetzter elektrischer Energie."},
+   {"term":"Gütegrad","definition":"Reale Leistungszahl geteilt durch die ideale Carnot-Leistungszahl; praktisch etwa 0,45–0,55."},
+   {"term":"Jahresarbeitszahl (JAZ)","definition":"Über ein Jahr gemessenes Verhältnis von abgegebener Wärme zu verbrauchtem Strom."}
+  ],
+  "facts":[
+   {"statement":"Die Leistungszahl einer Wärmepumpe ist die abgegebene Heizwärme geteilt durch die eingesetzte elektrische Energie.","isTrue":true,"explain":"Genau so ist der COP definiert: $\\varepsilon = Q_w / W$."},
+   {"statement":"Den Carnot-Wirkungsgrad darf man mit Temperaturen in °C berechnen.","isTrue":false,"explain":"Die Formel gilt nur mit absoluten Temperaturen in Kelvin."},
+   {"statement":"Reale Wärmepumpen erreichen etwa 45 bis 55 % der idealen Carnot-Leistungszahl.","isTrue":true,"explain":"Das ist der typische Gütegrad in der Praxis."},
+   {"statement":"Ein Kühlschrank gibt weniger Wärme an die Küche ab, als er seinem Innenraum entzieht.","isTrue":false,"explain":"Er gibt die entzogene Wärme plus die Verdichterarbeit ab, also mehr."},
+   {"statement":"Eine tiefere Vorlauftemperatur der Heizung erhöht die Leistungszahl einer Wärmepumpe.","isTrue":true,"explain":"Der Temperaturhub wird kleiner, darum steigt die Leistungszahl."},
+   {"statement":"Luft-Wasser-Wärmepumpen haben im Durchschnitt die höchste Jahresarbeitszahl.","isTrue":false,"explain":"Im Mittel liegen sie bei etwa 2,8. Wasser-Wasser-Anlagen erreichen etwa 3,8."},
+   {"statement":"Dieselmotoren erreichen im besten Betriebspunkt einen Wirkungsgrad von etwa 45 %.","isTrue":true,"explain":"Im Alltag liegt der Wert wegen Teillast aber unter 30 %."},
+   {"statement":"Ohne Reibung und mit perfekter Isolation könnte ein Motor 100 % Wirkungsgrad erreichen.","isTrue":false,"explain":"Auch ideal gilt die Carnot-Grenze $1 - T_k/T_h$, die immer unter 1 liegt."}
+  ],
+  "quiz":[
+   {"question":"Wie ist die Leistungszahl einer Wärmepumpe definiert?","options":["Eingesetzte Energie geteilt durch Nutzwärme","Abgegebene Nutzwärme geteilt durch eingesetzte elektrische Energie","Umgebungswärme geteilt durch Nutzwärme","Temperaturdifferenz geteilt durch Leistung"],"answer":1,"explain":"$\\varepsilon = Q_w / W$. Werte von 4 bis 5 heissen: 4- bis 5-mal so viel Wärme wie Strom."},
+   {"question":"Wovon hängt der Carnot-Wirkungsgrad ab?","options":["Nur von den Temperaturen der beiden Reservoire","Nur vom Treibstoff","Von der Grösse der Maschine","Von der Drehzahl"],"answer":0,"explain":"$\\eta_C = 1 - T_k/T_h$ enthält nur die beiden absoluten Temperaturen."},
+   {"question":"Welches Bauteil erhöht in der Wärmepumpe Druck und Temperatur des Kältemittels?","options":["Verdampfer","Expansionsventil","Verdichter","Verflüssiger"],"answer":2,"explain":"Der Verdichter (Kompressor) presst das gasförmige Kältemittel zusammen."},
+   {"question":"Welcher Wärmepumpentyp hat im Durchschnitt die höchste Jahresarbeitszahl?","options":["Luft-Wasser","Sole-Wasser","Alle gleich","Wasser-Wasser"],"answer":3,"explain":"Etwa 3,8 für Wasser-Wasser, 3,5 für Sole-Wasser, 2,8 für Luft-Wasser."},
+   {"question":"Was unterscheidet Wärmepumpe und Kühlschrank?","options":["Sie nutzen verschiedene Kreisprozesse.","Der Kühlschrank braucht keine Arbeit.","Bei der Wärmepumpe ist die warme Seite der Nutzen, beim Kühlschrank die kalte.","Die Wärmepumpe arbeitet ohne Kältemittel."],"answer":2,"explain":"Der Kreisprozess ist gleich. Nur die genutzte Seite ist eine andere."},
+   {"question":"Welcher Gütegrad ist für reale Wärmepumpen typisch?","options":["0,05–0,1","0,45–0,55","0,9–1,0","über 1"],"answer":1,"explain":"Reale Anlagen erreichen etwa die Hälfte der Carnot-Leistungszahl."}
+  ],
+  "cloze":[
+   {"sentence":"Die Temperaturen in der Carnot-Formel setzt man in ___ ein.","answer":"Kelvin","hint":"absolute Temperatur"},
+   {"sentence":"Im ___ nimmt das Kältemittel Wärme aus der Umgebung auf.","answer":"Verdampfer","hint":"Das Kältemittel wird dort gasförmig."},
+   {"sentence":"Eine Jahresarbeitszahl über ___ gilt als energieeffizient.","answer":"3","hint":"eine kleine ganze Zahl"},
+   {"sentence":"Beim Kühlschrank ist die Nutzenergie die Wärme, die dem ___ Raum entzogen wird.","answer":"gekühlten","hint":"die kalte Seite"},
+   {"sentence":"Reale Leistungszahl geteilt durch Carnot-Leistungszahl heisst ___.","answer":"Gütegrad","hint":"typisch etwa 0,5"}
+  ],
+  "sequences":[
+   {"prompt":"Ordne den Kreisprozess der Wärmepumpe, beginnend beim Verdampfer.","items":["Das Kältemittel verdampft und nimmt Wärme aus Luft, Erde oder Wasser auf.","Der Verdichter erhöht Druck und Temperatur des Gases.","Im Verflüssiger kondensiert das Kältemittel und gibt Wärme an die Heizung ab.","Das Expansionsventil senkt den Druck, das Kältemittel kühlt ab."]}
+  ],
+  "exam":[
+   {"question":"Eine Dampfturbine arbeitet zwischen 600 °C und 130 °C. Wie gross ist ihr Carnot-Wirkungsgrad ungefähr?","options":["78 %","22 %","54 %","100 %"],"answer":2,"explain":"$\\eta_C = 1 - 403{,}15/873{,}15 \\approx 0{,}54$. Wer mit °C rechnet, erhält fälschlich 78 %."},
+   {"question":"Die Wärmequelle hat 5 °C. Vergleiche die Carnot-Leistungszahl für 35 °C und 55 °C Vorlauf.","options":["Etwa 10,3 bei 35 °C und 6,6 bei 55 °C","Etwa 6,6 bei 35 °C und 10,3 bei 55 °C","Beide etwa 8","Etwa 7 bei 35 °C und 11 bei 55 °C"],"answer":0,"explain":"$308{,}15/30 \\approx 10{,}3$ und $328{,}15/50 \\approx 6{,}6$. Kleinerer Temperaturhub, grössere Leistungszahl."},
+   {"question":"Eine Wärmepumpe mit $\\varepsilon = 4$ liefert 20 kWh Wärme. Wie viel Strom und wie viel Umgebungswärme braucht sie?","options":["4 kWh Strom, 16 kWh Umgebungswärme","5 kWh Strom, 20 kWh Umgebungswärme","80 kWh Strom, 0 kWh Umgebungswärme","5 kWh Strom, 15 kWh Umgebungswärme"],"answer":3,"explain":"$W = 20/4 = 5$ kWh. Energiebilanz: $Q_k = 20 - 5 = 15$ kWh."},
+   {"question":"Ein Kühlschrank entzieht dem Innenraum 600 J und braucht dafür 200 J Arbeit. Wie viel Wärme gibt er an die Küche ab, und wie gross ist seine Leistungszahl?","options":["400 J; 3","800 J; 3","800 J; 4","600 J; 0,33"],"answer":1,"explain":"$Q_w = 600 + 200 = 800$ J. $\\varepsilon_K = Q_k/W = 600/200 = 3$."},
+   {"question":"Ein Erfinder behauptet, sein Motor erreiche zwischen 600 K und 300 K einen Wirkungsgrad von 55 %. Wie beurteilst du das?","options":["Plausibel, gute Motoren schaffen 55 %.","Unmöglich, die Carnot-Grenze liegt hier bei 50 %.","Möglich, wenn die Reibung null ist.","Nicht prüfbar ohne Angabe des Treibstoffs."],"answer":1,"explain":"$\\eta_C = 1 - 300/600 = 0{,}5$. Kein Motor zwischen diesen Temperaturen kann mehr schaffen."},
+   {"question":"Ein Haus braucht 15 000 kWh Wärme pro Jahr. Wie viel Strom spart eine Anlage mit JAZ 3,75 gegenüber einer mit JAZ 2,5?","options":["2000 kWh","1250 kWh","6000 kWh","3750 kWh"],"answer":0,"explain":"$15\\,000/2{,}5 = 6000$ kWh und $15\\,000/3{,}75 = 4000$ kWh. Differenz: 2000 kWh."}
+  ],
+  "math":{
+   "formulas":[
+    {"name":"Wirkungsgrad","latex":"\\eta = \\frac{W}{Q_h}","explain":"Für den Anteil der aufgenommenen Wärme, der bei einer Wärmekraftmaschine zu Arbeit wird."},
+    {"name":"Carnot-Wirkungsgrad","latex":"\\eta_C = 1 - \\frac{T_k}{T_h} = \\frac{T_h - T_k}{T_h}","explain":"Für die theoretische Obergrenze einer Wärmekraftmaschine, Temperaturen in Kelvin."},
+    {"name":"Energiebilanz","latex":"Q_w = Q_k + W","explain":"Für jede Maschine im Kreisprozess: Die warme Seite tauscht so viel Wärme aus wie kalte Seite plus Arbeit."},
+    {"name":"Leistungszahl Wärmepumpe","latex":"\\varepsilon_{WP} = \\frac{Q_w}{W}","explain":"Für die reale Effizienz einer Wärmepumpe aus Heizwärme und Strom."},
+    {"name":"Carnot-Leistungszahl Wärmepumpe","latex":"\\varepsilon_{WP,C} = \\frac{T_w}{T_w - T_k}","explain":"Für die ideale Obergrenze einer Wärmepumpe, Temperaturen in Kelvin."},
+    {"name":"Leistungszahl Kältemaschine","latex":"\\varepsilon_K = \\frac{Q_k}{W}, \\quad \\varepsilon_{K,C} = \\frac{T_k}{T_w - T_k}","explain":"Für Kühlschrank und Klimaanlage, bei denen die entzogene Wärme der Nutzen ist; die Grenze folgt aus der Energiebilanz."},
+    {"name":"Gütegrad","latex":"\\eta_{WP} = \\frac{\\varepsilon}{\\varepsilon_C}","explain":"Für den Vergleich einer realen Anlage mit dem Carnot-Ideal."},
+    {"name":"Jahresarbeitszahl","latex":"\\text{JAZ} = \\frac{Q_{\\text{Jahr}}}{W_{\\text{Jahr}}}","explain":"Für die Effizienz über ein ganzes Betriebsjahr, z. B. um den Jahresstrombedarf zu berechnen."}
+   ],
+   "workedExamples":[
+    {"title":"Carnot-Grenze eines Verbrennungsmotors","problem":"Die Verbrennung erreicht etwa 2500 °C, das Abgas etwa 1000 °C. Wie gross ist der Carnot-Wirkungsgrad? (Rechne mit $T = \\vartheta + 273$ K.)","result":"$\\eta_C \\approx 0{,}54$, also etwa 54 %.",
+     "steps":[
+      {"explain":"Heisse Temperatur in Kelvin umrechnen, weil die Formel absolute Temperaturen braucht.","work":"T_h = 2500 + 273 = 2773\\ \\text{K}","check":{"prompt":"Wie gross ist $T_h$ in K?","kind":"number","exprs":["2773"],"vars":[]}},
+      {"explain":"Kalte Temperatur ebenso umrechnen.","work":"T_k = 1000 + 273 = 1273\\ \\text{K}","check":{"prompt":"Wie gross ist $T_k$ in K?","kind":"number","exprs":["1273"],"vars":[]}},
+      {"explain":"In die Carnot-Formel einsetzen.","work":"\\eta_C = 1 - \\frac{1273}{2773} = \\frac{1500}{2773} \\approx 0{,}54","check":{"prompt":"Berechne $\\eta_C$ als Dezimalzahl.","kind":"number","exprs":["1-1273/2773"],"vars":[]}},
+      {"explain":"Mit der Praxis vergleichen: Benzinmotoren erreichen im besten Punkt etwa 38 %, also deutlich weniger.","work":"0{,}38 < 0{,}54","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}
+     ]},
+    {"title":"Wärmepumpe: ideal und real","problem":"Wärmequelle 10 °C, Heizung 50 °C. Berechne die Carnot-Leistungszahl und die reale Leistungszahl bei einem Gütegrad von 0,55.","result":"$\\varepsilon_C \\approx 8{,}08$, real $\\varepsilon \\approx 4{,}44$.",
+     "steps":[
+      {"explain":"Beide Temperaturen in Kelvin umrechnen.","work":"T_k = 283{,}15\\ \\text{K},\\quad T_w = 323{,}15\\ \\text{K}","check":{"prompt":"Wie gross ist $T_w$ in K?","kind":"number","exprs":["323.15"],"vars":[]}},
+      {"explain":"Den Temperaturhub bestimmen; eine Differenz ist in K und °C gleich gross.","work":"T_w - T_k = 40\\ \\text{K}","check":{"prompt":"Wie gross ist $T_w - T_k$ in K?","kind":"number","exprs":["40"],"vars":[]}},
+      {"explain":"In die Carnot-Formel der Wärmepumpe einsetzen.","work":"\\varepsilon_C = \\frac{323{,}15}{40} \\approx 8{,}08","check":{"prompt":"Berechne $\\varepsilon_C$.","kind":"number","exprs":["323.15/40"],"vars":[]}},
+      {"explain":"Mit dem Gütegrad multiplizieren, um den realistischen Wert zu erhalten.","work":"\\varepsilon = 0{,}55 \\cdot 8{,}08 \\approx 4{,}44","check":{"prompt":"Berechne die reale Leistungszahl.","kind":"number","exprs":["0.55*323.15/40"],"vars":[]}}
+     ]},
+    {"title":"Leistungszahl aus Energien (Kältemittel R-134a)","problem":"Pro kg Kältemittel werden $127{,}0$ kJ aus der Quelle (0 °C) aufgenommen, der Verdichter leistet $29{,}4$ kJ. Die Heizung hat 50 °C. Berechne Heizwärme, Leistungszahl, Carnot-Leistungszahl und den Wert bei Gütegrad 0,5.","result":"$q_w = 156{,}4$ kJ/kg, $\\varepsilon \\approx 5{,}32$, $\\varepsilon_C \\approx 6{,}46$, realistisch $\\approx 3{,}23$.",
+     "steps":[
+      {"explain":"Energiebilanz: Heizwärme ist Quellwärme plus Verdichterarbeit.","work":"q_w = 127{,}0 + 29{,}4 = 156{,}4\\ \\text{kJ/kg}","check":{"prompt":"Wie gross ist $q_w$ in kJ/kg?","kind":"number","exprs":["156.4"],"vars":[]}},
+      {"explain":"Leistungszahl als Nutzwärme durch Arbeit.","work":"\\varepsilon = \\frac{156{,}4}{29{,}4} \\approx 5{,}32","check":{"prompt":"Berechne $\\varepsilon$.","kind":"number","exprs":["156.4/29.4"],"vars":[]}},
+      {"explain":"Carnot-Grenze mit $T_w = 323{,}15$ K und Hub 50 K.","work":"\\varepsilon_C = \\frac{323{,}15}{50} \\approx 6{,}46","check":{"prompt":"Berechne $\\varepsilon_C$.","kind":"number","exprs":["323.15/50"],"vars":[]}},
+      {"explain":"Mit Gütegrad 0,5 ergibt sich der realistische Wert.","work":"0{,}5 \\cdot 6{,}46 \\approx 3{,}23","check":{"prompt":"Berechne den realistischen Wert.","kind":"number","exprs":["0.5*323.15/50"],"vars":[]}}
+     ]},
+    {"title":"Kühlschrank: Wohin geht die Wärme?","problem":"Ein Kühlschrank hat innen 5 °C, die Küche 25 °C. Berechne die Carnot-Leistungszahl. Ein realer Kühlschrank habe $\\varepsilon_K = 3$ und brauche $W = 100$ kJ. Wie viel Wärme entzieht er innen, wie viel gibt er an die Küche ab?","result":"$\\varepsilon_{K,C} \\approx 13{,}9$; $Q_k = 300$ kJ; $Q_w = 400$ kJ.",
+     "steps":[
+      {"explain":"Innentemperatur in Kelvin und Temperaturhub bestimmen.","work":"T_k = 278{,}15\\ \\text{K},\\quad T_w - T_k = 20\\ \\text{K}","check":{"prompt":"Wie gross ist $T_k$ in K?","kind":"number","exprs":["278.15"],"vars":[]}},
+      {"explain":"Carnot-Leistungszahl der Kältemaschine einsetzen.","work":"\\varepsilon_{K,C} = \\frac{278{,}15}{20} \\approx 13{,}9","check":{"prompt":"Berechne $\\varepsilon_{K,C}$.","kind":"number","exprs":["278.15/20"],"vars":[]}},
+      {"explain":"Aus der realen Leistungszahl die entzogene Wärme berechnen.","work":"Q_k = \\varepsilon_K \\cdot W = 3 \\cdot 100 = 300\\ \\text{kJ}","check":{"prompt":"Wie gross ist $Q_k$ in kJ?","kind":"number","exprs":["300"],"vars":[]}},
+      {"explain":"Energiebilanz: Die Küche erhält entzogene Wärme plus Arbeit.","work":"Q_w = 300 + 100 = 400\\ \\text{kJ}","check":{"prompt":"Wie gross ist $Q_w$ in kJ?","kind":"number","exprs":["400"],"vars":[]}}
+     ]},
+    {"title":"Jahresstrombedarf mit der JAZ","problem":"Ein Haus mit 120 m² braucht $150$ kWh Wärme pro m² und Jahr. Wie viel Strom braucht eine Wärmepumpe mit JAZ 3? Und eine Luft-Wasser-Anlage mit dem Durchschnittswert JAZ 2,8?","result":"6000 kWh bzw. etwa 6429 kWh pro Jahr.",
+     "steps":[
+      {"explain":"Jahreswärmebedarf: spezifischer Bedarf mal Fläche.","work":"Q = 150 \\cdot 120 = 18\\,000\\ \\text{kWh}","check":{"prompt":"Wie gross ist der Wärmebedarf in kWh?","kind":"number","exprs":["18000"],"vars":[]}},
+      {"explain":"Strom = Wärme geteilt durch JAZ.","work":"W = \\frac{18\\,000}{3} = 6000\\ \\text{kWh}","check":{"prompt":"Strombedarf bei JAZ 3 in kWh?","kind":"number","exprs":["6000"],"vars":[]}},
+      {"explain":"Gleiche Rechnung mit JAZ 2,8, auf ganze kWh gerundet.","work":"W = \\frac{18\\,000}{2{,}8} \\approx 6429\\ \\text{kWh}","check":{"prompt":"Strombedarf bei JAZ 2,8 in kWh?","kind":"number","exprs":["18000/2.8"],"vars":[]}}
+     ]}
+   ],
+   "templates":[
+    {"id":"t1","title":"Wirkungsgrad aus Energien","skill":"Wirkungsgrad berechnen","difficulty":1,"text":"Eine Wärmekraftmaschine nimmt $Q_h = {Q}$ kJ Wärme auf und verrichtet $W = {W}$ kJ Arbeit. Berechne den Wirkungsgrad $\\eta$ als Dezimalzahl.","params":[{"name":"Q","min":200,"max":1000,"step":100},{"name":"p","min":10,"max":60,"step":5}],"derived":[{"name":"W","expr":"Q*p/100"}],"constraints":[],"answers":[{"label":"η","kind":"number","exprs":["W/Q"],"vars":[],"display":""}],"hint":"Teile die Arbeit durch die aufgenommene Wärme.","steps":["Formel: $\\eta = W / Q_h$.","Einsetzen: $\\eta = {W} / {Q} = {=W/Q}$.","Das entspricht {p} %."]},
+    {"id":"t2","title":"Abwärme aus der Energiebilanz","skill":"Energiebilanz Wärmekraftmaschine","difficulty":1,"text":"Ein Motor nimmt $Q_h = {Q}$ kJ Wärme auf und verrichtet $W = {W}$ kJ Arbeit. Wie viel Wärme $Q_k$ (in kJ) gibt er an das kalte Reservoir ab?","params":[{"name":"Q","min":200,"max":1000,"step":100},{"name":"p","min":10,"max":60,"step":5}],"derived":[{"name":"W","expr":"Q*p/100"}],"constraints":[],"answers":[{"label":"Q_k","kind":"number","exprs":["Q-W"],"vars":[],"display":""}],"hint":"Was nicht zu Arbeit wird, geht als Wärme ans kalte Reservoir.","steps":["Energiebilanz: $Q_h = W + Q_k$.","Umformen: $Q_k = Q_h - W$.","Einsetzen: $Q_k = {Q} - {W} = {=Q-W}$ kJ."]},
+    {"id":"t3","title":"Carnot-Wirkungsgrad","skill":"Carnot-Grenze einer Wärmekraftmaschine","difficulty":2,"text":"Eine Maschine arbeitet zwischen $T_h = {Th}$ K und $T_k = {Tk}$ K. Berechne den Carnot-Wirkungsgrad als Dezimalzahl.","params":[{"name":"Th","min":500,"max":900,"step":50},{"name":"Tk","min":280,"max":350,"step":10}],"derived":[],"constraints":["Th > Tk"],"answers":[{"label":"η_C","kind":"number","exprs":["1-Tk/Th"],"vars":[],"display":""}],"hint":"Setze in $\\eta_C = 1 - T_k / T_h$ ein.","steps":["Die Temperaturen sind schon in Kelvin.","Formel: $\\eta_C = 1 - T_k / T_h$.","Einsetzen: $\\eta_C = 1 - {Tk} / {Th} = {=round(1-Tk/Th,3)}$ (auf 3 Stellen gerundet)."]},
+    {"id":"t4","title":"Leistungszahl aus Strom und Wärme","skill":"Leistungszahl Wärmepumpe","difficulty":1,"text":"Eine Wärmepumpe liefert mit $W = {W}$ kWh Strom $Q_w = {Qw}$ kWh Wärme. Berechne die Leistungszahl $\\varepsilon$.","params":[{"name":"W","min":2,"max":10,"step":1},{"name":"c","min":2,"max":6,"step":0.5}],"derived":[{"name":"Qw","expr":"W*c"}],"constraints":[],"answers":[{"label":"ε","kind":"number","exprs":["Qw/W"],"vars":[],"display":""}],"hint":"Teile die Nutzwärme durch den Strom.","steps":["Formel: $\\varepsilon = Q_w / W$.","Einsetzen: $\\varepsilon = {Qw} / {W} = {=Qw/W}$.","Aus 1 kWh Strom werden also {=Qw/W} kWh Wärme."]},
+    {"id":"t5","title":"Carnot-Leistungszahl einer Wärmepumpe","skill":"Ideale Leistungszahl Wärmepumpe","difficulty":2,"text":"Die Wärmequelle hat {tk} °C, die Heizung {tw} °C. Berechne die Carnot-Leistungszahl $\\varepsilon_C$.","params":[{"name":"tk","min":-10,"max":15,"step":5},{"name":"tw","min":30,"max":60,"step":5}],"derived":[],"constraints":["tw > tk"],"answers":[{"label":"ε_C","kind":"number","exprs":["(tw+273.15)/(tw-tk)"],"vars":[],"display":""}],"hint":"Rechne die Heiztemperatur in Kelvin um: $T = \\vartheta + 273,15$.","steps":["$T_w = {tw} + 273,15 = {=tw+273.15}$ K.","Temperaturhub: $T_w - T_k = {tw} - ({tk}) = {=tw-tk}$ K.","$\\varepsilon_C = T_w / (T_w - T_k) = {=tw+273.15} / {=tw-tk} \\approx {=round((tw+273.15)/(tw-tk),2)}$ (auf 2 Stellen gerundet)."]},
+    {"id":"t6","title":"Carnot-Leistungszahl eines Kühlschranks","skill":"Ideale Leistungszahl Kältemaschine","difficulty":2,"text":"Ein Kühlgerät hat innen {tk} °C, die Umgebung {tw} °C. Berechne die Carnot-Leistungszahl $\\varepsilon_K$ der Kältemaschine.","params":[{"name":"tk","min":-20,"max":8,"step":2},{"name":"tw","min":18,"max":32,"step":2}],"derived":[],"constraints":["tw > tk"],"answers":[{"label":"ε_K","kind":"number","exprs":["(tk+273.15)/(tw-tk)"],"vars":[],"display":""}],"hint":"Beim Kühlen ist die kalte Seite der Nutzen: $\\varepsilon_K = T_k / (T_w - T_k)$.","steps":["$T_k = {tk} + 273,15 = {=tk+273.15}$ K.","Temperaturhub: $T_w - T_k = {tw} - ({tk}) = {=tw-tk}$ K.","$\\varepsilon_K = {=tk+273.15} / {=tw-tk} \\approx {=round((tk+273.15)/(tw-tk),2)}$ (auf 2 Stellen gerundet)."]},
+    {"id":"t7","title":"Jahresstrombedarf mit der JAZ","skill":"Jahresarbeitszahl anwenden","difficulty":3,"text":"Ein Haus mit {A} m² braucht {h} kWh Wärme pro m² und Jahr. Die Wärmepumpe hat eine Jahresarbeitszahl von {J}. Wie viel Strom (in kWh) braucht sie pro Jahr?","params":[{"name":"h","min":50,"max":200,"step":10},{"name":"A","min":80,"max":200,"step":10},{"name":"J","min":2.5,"max":4.5,"step":0.5}],"derived":[],"constraints":[],"answers":[{"label":"W","kind":"number","exprs":["h*A/J"],"vars":[],"display":""}],"hint":"Berechne zuerst den Jahreswärmebedarf.","steps":["Wärmebedarf: $Q = {h} \\cdot {A} = {=h*A}$ kWh.","Strom: $W = Q / \\text{JAZ} = {=h*A} / {J}$.","$W \\approx {=round(h*A/J,0)}$ kWh (auf ganze kWh gerundet)."]},
+    {"id":"t8","title":"Reale Leistungszahl mit Gütegrad","skill":"Theorie und Praxis vergleichen","difficulty":3,"text":"Eine Wärmepumpe holt Wärme bei {tk} °C und heizt mit {tw} °C. Ihr Gütegrad ist {g}. Berechne ihre reale Leistungszahl.","params":[{"name":"g","min":0.45,"max":0.55,"step":0.05},{"name":"tk","min":0,"max":10,"step":5},{"name":"tw","min":35,"max":55,"step":5}],"derived":[],"constraints":["tw > tk"],"answers":[{"label":"ε","kind":"number","exprs":["g*(tw+273.15)/(tw-tk)"],"vars":[],"display":""}],"hint":"Berechne zuerst die Carnot-Leistungszahl.","steps":["$T_w = {=tw+273.15}$ K, Hub $= {=tw-tk}$ K.","$\\varepsilon_C = {=tw+273.15} / {=tw-tk} \\approx {=round((tw+273.15)/(tw-tk),2)}$.","Real: $\\varepsilon = {g} \\cdot \\varepsilon_C \\approx {=round(g*(tw+273.15)/(tw-tk),2)}$ (auf 2 Stellen gerundet)."]}
+   ]}
+ }]}]}

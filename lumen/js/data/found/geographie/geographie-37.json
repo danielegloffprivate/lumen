@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Schweizer Tourismus","emoji":"🏔️","summary":"Wie der Schweizer Tourismus entstand, was ihn besonders macht und wie er Wirtschaft und Umwelt prägt.","sources":[
+{"kind":"url","name":"Tourismus – Historisches Lexikon der Schweiz (HLS)","url":"https://hls-dhs-dss.ch/de/articles/014070/2022-03-08/"},
+{"kind":"url","name":"Tourism in Switzerland – Wikipedia","url":"https://en.wikipedia.org/wiki/Tourism_in_Switzerland"},
+{"kind":"url","name":"Tourismusstrategie des Bundes – SECO","url":"https://www.seco.admin.ch/de/tourismusstrategie"},
+{"kind":"url","name":"Wachstumsstrategie 2010 – SECO","url":"https://www.seco.admin.ch/dam/seco/de/dokumente/Standortfoerderung/Tourismus/Archiv/Wachstumsstrategie_2010.pdf.download.pdf/Wachstumsstrategie_2010.pdf"}]},
+"groups":[{"title":"Tourismus in der Schweiz","blocks":[{
+"title":"Vom Alpenmythos zur Exportbranche","emoji":"🚞","lernziele":["geographie-37"],
+"sources":[{"source":1,"location":"1780–2010, alle Phasen"},{"source":2,"location":"Economy"},{"source":3,"location":"Herausforderungen"},{"source":4,"location":"Landschaft und Zweitwohnungen"}],
+"overview":[
+"Der Schweizer Tourismus beginnt im **18. Jahrhundert**. Reiche Europäer auf der Grand Tour entdecken die Alpen. Die Schweiz gilt als Land der Freiheit und der einfachen Hirten.",
+"Ab 1830 bringt die **Eisenbahn** den Schub. Der Gotthardtunnel (1882) macht die Anreise viel leichter. 1863 organisiert Thomas Cook die erste Schweizreise.",
+"Die **Glanzzeit** liegt zwischen 1880 und 1914. Zwischen 1888 und 1914 entstehen 40 Seilbahnen und 13 Zahnradbahnen. Die Zahl der Hotels steigt von etwa 1700 auf über 3500.",
+"Der Erste Weltkrieg beendet die Glanzzeit. Ab 1950 folgt der Boom: Auto, billigere Flüge und mehr Wohlstand machen Reisen für **breite Schichten** möglich. Der Wintersport verlängert die Saison.",
+"Heute ist Tourismus eine wichtige **Exportbranche**. Probleme sind der starke Franken, alte Infrastruktur und der Klimawandel, vor allem für den Wintertourismus. Auch Landschaft und Zweitwohnungen sind ein Thema."],
+"intro":{"hook":"Ein englischer Lord bestaunt 1800 die Jungfrau. Heute fahren Millionen per Bahn hinauf. Was ist dazwischen passiert?","why":"Tourismus erklärt, warum Bergdörfer reich wurden, warum es so viele Bergbahnen gibt und warum Schnee heute Sorgen macht.","goals":["Du kannst die Phasen des Schweizer Tourismus mit Daten ordnen.","Du kannst die Besonderheiten des Schweizer Tourismus nennen.","Du kannst wirtschaftliche Bedeutung und Umweltprobleme erklären."]},
+"keyPoints":[
+"Start im 18. Jahrhundert: Grand Tour und Alpenbegeisterung.",
+"Eisenbahn ab 1830 und Gotthardtunnel 1882 machen die Schweiz erreichbar.",
+"Glanzzeit 1880–1914: Hotelboom, Bergbahnen, Orte wie Zermatt und St. Moritz werden weltbekannt.",
+"Nach 1950: Auto, Flugzeug und Wohlstand bringen Reisen für breite Schichten; Parahotellerie wächst.",
+"Tourismus ist eine wichtige Exportbranche (Anfang 21. Jh. Rang 5).",
+"Herausforderungen: starker Franken, Klimawandel im Winter, Landschaft und Zweitwohnungen."],
+"examples":[
+{"concept":"Alpenmythos","example":"Die Schweiz gilt um 1800 als Land freier, einfacher Hirten. Das lockt Reisende wie ein Werbeplakat ohne Werbeagentur."},
+{"concept":"Bahn als Motor","example":"Der Gotthardtunnel 1882 wirkt wie eine Autobahn-Eröffnung: plötzlich ist der Süden schnell erreichbar."},
+{"concept":"Parahotellerie","example":"Familien mieten eine Ferienwohnung oder zelten. 1975 gibt es in der Parahotellerie erstmals mehr Logiernächte als in Hotels."},
+{"concept":"Exportbranche","example":"Ein Gast aus Japan zahlt in Interlaken mit Geld aus dem Ausland. Für die Schweiz wirkt das wie ein verkauftes Produkt ins Ausland."}],
+"story":{"title":"Dein Hotel durch die Zeit","setting":"Du führst ein Hotel am Vierwaldstättersee. Du reist durch 200 Jahre Tourismusgeschichte.","ending":"Dein Hotel hat Kriege, Krisen und Booms überlebt. Jetzt kennst du die Kräfte, die den Schweizer Tourismus formen.",
+"scenes":[
+{"heading":"1800: Die ersten Gäste","narration":["Englische Adelige kommen zu dir. Sie schwärmen von Bergen und freien Hirten."],"challenge":{"prompt":"Was lockt diese Gäste vor allem?","options":["Skifahren und Snowboarden","Die Begeisterung für die Alpen und der Mythos der freien Schweiz","Billige Flugreisen"],"answer":1,"explain":"Um 1800 ist Tourismus eng mit Alpenbegeisterung und dem Bild der freien Hirten verbunden."}},
+{"heading":"1882: Der Tunnel","narration":["Der Gotthardtunnel geht auf. Viel mehr Gäste reisen an."],"challenge":{"prompt":"Was solltest du jetzt tun?","options":["Mehr Zimmer bauen, denn die Bahn bringt neue Gäste","Das Hotel schliessen","Nur noch Einheimische bedienen"],"answer":0,"explain":"Bahn und Tunnel leiten die Glanzzeit ein. Die Hotelzahl verdoppelt sich bis 1914."}},
+{"heading":"1914: Krieg","narration":["Der Erste Weltkrieg bricht aus. Die Gäste bleiben weg."],"challenge":{"prompt":"Welche Hilfe kam später vom Bund?","options":["Gratis-Flüge für alle","Ein Verbot ausländischer Gäste","Hotelkredite und tiefere Bahnpreise"],"answer":2,"explain":"Der Bund half etwa mit Hotelkrediten (1921) und gesenkten Bahnpreisen."}},
+{"heading":"1965: Neue Gäste","narration":["Familien kommen mit dem Auto. Viele wollen eine günstige Ferienwohnung statt eines Hotelzimmers."],"challenge":{"prompt":"Wie heisst dieser wachsende Bereich?","options":["Hotellerie","Parahotellerie","Grand Tour"],"answer":1,"explain":"Ferienwohnungen und Camping gehören zur Parahotellerie. Sie wächst seit den 1960er Jahren."}},
+{"heading":"Heute: Wenig Schnee","narration":["Dein Partnerhotel im Skigebiet klagt. Der Winter wird unsicherer, und der Franken ist stark."],"challenge":{"prompt":"Welche Herausforderung nennt der Bund besonders für den Winter?","options":["Den Klimawandel","Zu wenig Bergbahnen","Fehlende Reiseführer"],"answer":0,"explain":"Laut Tourismusstrategie stellt der Klimawandel vor allem den Wintertourismus vor grosse Herausforderungen."}}]},
+"terms":[
+{"term":"Grand Tour","definition":"Bildungsreise junger Adliger durch Europa; brachte im 18. Jahrhundert die ersten Touristen in die Schweiz."},
+{"term":"Glanzzeit","definition":"Blütephase des Schweizer Tourismus von 1880 bis 1914 mit Hotel- und Bergbahnboom."},
+{"term":"Parahotellerie","definition":"Unterkünfte ausserhalb der Hotels, etwa Ferienwohnungen, Privatzimmer und Camping."},
+{"term":"Logiernacht","definition":"Eine Übernachtung eines Gastes in einer Unterkunft."},
+{"term":"Exportbranche","definition":"Branche, die Geld aus dem Ausland einnimmt; beim Tourismus zahlen ausländische Gäste in der Schweiz."},
+{"term":"Zweitwohnung","definition":"Wohnung, die nicht ständig bewohnt wird, oft eine Ferienwohnung in Tourismusorten."}],
+"facts":[
+{"statement":"Der Schweizer Tourismus begann im 18. Jahrhundert mit der Grand Tour.","isTrue":true,"explain":"Er war eng mit der Entdeckung der Alpen verbunden."},
+{"statement":"Thomas Cook organisierte 1863 die erste Schweizreise.","isTrue":true,"explain":"Das zeigt den Beginn organisierter Reisen."},
+{"statement":"Die Glanzzeit des Tourismus lag nach dem Zweiten Weltkrieg.","isTrue":false,"explain":"Die Glanzzeit lag 1880–1914, vor dem Ersten Weltkrieg."},
+{"statement":"Zwischen 1888 und 1914 entstanden 40 Seilbahnen und 13 Zahnradbahnen.","isTrue":true,"explain":"Bergbahnen gehörten zum Boom der Glanzzeit."},
+{"statement":"Der Gotthardtunnel wurde 1914 eröffnet.","isTrue":false,"explain":"Er wurde 1882 eröffnet."},
+{"statement":"1975 hatte die Hotellerie doppelt so viele Logiernächte wie die Parahotellerie.","isTrue":false,"explain":"1975 hatte die Parahotellerie mehr Logiernächte als die Hotellerie."},
+{"statement":"Der Wintersport verkürzte die Tourismussaison.","isTrue":false,"explain":"Er verlängerte die zuvor rund vier Monate lange Saison."},
+{"statement":"Der starke Franken ist ein Problem für den Schweizer Tourismus.","isTrue":true,"explain":"Er macht Ferien in der Schweiz für ausländische Gäste teurer."}],
+"quiz":[
+{"question":"Was löste ab 1830 einen grossen Schub im Tourismus aus?","options":["Das Flugzeug","Die Eisenbahn","Das Auto","Der Skilift"],"answer":1,"explain":"Der Eisenbahnbau trieb den Tourismus ab 1830 an."},
+{"question":"Wie entwickelte sich die Zahl der Hotels von 1880 bis 1914?","options":["Von ca. 1700 auf über 3500","Von ca. 500 auf 800","Sie blieb gleich","Sie sank um die Hälfte"],"answer":0,"explain":"Die Hotelzahl verdoppelte sich etwa in der Glanzzeit."},
+{"question":"Welches Ereignis beendete die Glanzzeit?","options":["Der Bau des Gotthardtunnels","Die Gründung der Hotelfachschule","Der Erste Weltkrieg","Die Liberalisierung der Luftfahrt"],"answer":2,"explain":"Mit dem Ersten Weltkrieg endete die Glanzzeit 1914."},
+{"question":"Was machte Reisen nach 1950 für breite Schichten möglich?","options":["Nur die Eisenbahn","Reiseführer von Baedeker","Die Grand Tour","Auto, günstigere Flüge und höherer Lebensstandard"],"answer":3,"explain":"Diese drei Faktoren öffneten das Reisen für viele."},
+{"question":"Welche Kantone hatten Anfang des 21. Jahrhunderts die höchste Hoteldichte?","options":["Zürich, Basel, Genf","Graubünden, Wallis, Tessin","Bern, Luzern, Aargau","Jura, Neuenburg, Freiburg"],"answer":1,"explain":"Die Berg- und Südkantone sind am stärksten touristisch geprägt."},
+{"question":"Welchen Rang hatte der Tourismus unter den Exportbranchen im ersten Jahrzehnt des 21. Jahrhunderts?","options":["Rang 1","Rang 2","Rang 5","Rang 10"],"answer":2,"explain":"Nach Chemie, Maschinen, Uhren und Finanzdienstleistungen."}],
+"cloze":[
+{"sentence":"Die Glanzzeit des Schweizer Tourismus dauerte von 1880 bis ___.","answer":"1914","hint":"Beginn des Ersten Weltkriegs"},
+{"sentence":"Der ___ erleichterte ab 1882 die Anreise stark.","answer":"Gotthardtunnel","hint":"Eisenbahn durch die Alpen"},
+{"sentence":"Ferienwohnungen und Camping gehören zur ___.","answer":"Parahotellerie","hint":"Nicht Hotel"},
+{"sentence":"1893 wurde in Lausanne eine ___ gegründet.","answer":"Hotelfachschule","hint":"Ausbildung für Hotelpersonal"},
+{"sentence":"Der Klimawandel trifft besonders den ___tourismus.","answer":"Winter","hint":"Schnee"}],
+"sequences":[{"prompt":"Ordne die Ereignisse zeitlich.","items":["Thomas Cook organisiert die erste Schweizreise (1863)","Gotthardtunnel eröffnet (1882)","Gründung der Schweizerischen Verkehrszentrale (1917)","Parahotellerie überholt die Hotellerie bei Logiernächten (1975)"]}],
+"exam":[
+{"question":"Warum entwickelten sich gerade Zermatt, St. Moritz und Interlaken zu weltbekannten Orten in der Glanzzeit?","options":["Sie lagen an Flughäfen","Alpenbegeisterung traf auf neue Bahnen, Hotels und aktive Promotoren","Sie waren steuerfrei","Sie hatten die ersten Skilifte der Welt"],"answer":1,"explain":"Die Glanzzeit verband Alpenmythos, Bahnerschliessung, Hotelbau und Unternehmer wie Alexander Seiler in Zermatt."},
+{"question":"Ein Hotelier im Wallis verliert Gäste aus Deutschland, obwohl sein Angebot gleich bleibt. Welche Ursache passt am besten zu den genannten Problemen der Branche?","options":["Ein starker Franken verteuert die Ferien für Ausländer","Zu viele Bergbahnen","Zu wenige Reiseführer","Das Ende der Grand Tour"],"answer":0,"explain":"Der starke Franken macht die Schweiz für ausländische Gäste teurer."},
+{"question":"Warum zählt Tourismus als Exportbranche, obwohl kein Produkt die Grenze überquert?","options":["Weil Hotels im Ausland stehen","Weil Schweizer im Ausland Ferien machen","Weil ausländische Gäste ihr Geld in der Schweiz ausgeben","Weil Souvenirs exportiert werden"],"answer":2,"explain":"Geld fliesst aus dem Ausland in die Schweiz – wie beim Verkauf einer Ware."},
+{"question":"Welche Folge hatte der Wintersport für die Bergorte?","options":["Die Saison wurde kürzer","Die Hotels schlossen im Winter","Die Gäste kamen nur noch im Sommer","Die Saison wurde länger als die früheren rund vier Monate"],"answer":3,"explain":"Mit dem Wintersport kam eine zweite Saison dazu."},
+{"question":"Ein Bergdorf baut viele Ferienwohnungen, die meist leer stehen. Welches Anliegen aus der Bundespolitik ist hier betroffen?","options":["Schutz der Landschaft und geordnete Siedlungsentwicklung","Förderung der Grand Tour","Senkung der Bahnpreise","Gründung von Verkehrsvereinen"],"answer":0,"explain":"Die Wachstumsstrategie nennt Landschaftsqualität und Siedlungsentwicklung im Zusammenhang mit Zweitwohnungen."},
+{"question":"Welche Aussage beschreibt den Wandel nach 1950 am besten?","options":["Reisen blieb ein Privileg der Oberschicht","Reisen wurde massentauglich, das Angebot standardisiert und neue Segmente wie Wellness entstanden","Die Hotellerie verschwand ganz","Der Tourismus verlor jede wirtschaftliche Bedeutung"],"answer":1,"explain":"Breite Schichten reisten, das Angebot wurde vereinheitlicht und neue Segmente kamen dazu."}]
+}]}]}

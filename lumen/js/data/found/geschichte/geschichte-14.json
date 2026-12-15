@@ -1,0 +1,82 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Imperialismus: Triebkräfte, Ziele und Strategien","emoji":"🌍","summary":"Warum Europas Mächte und Japan zwischen etwa 1870 und 1914 die Welt aufteilten und wie sich ihre Strategien und Erfolge unterschieden.","sources":[{"kind":"url","name":"Imperialismus – Wikipedia","url":"https://de.wikipedia.org/wiki/Imperialismus"},{"kind":"url","name":"Wettlauf um Afrika – Wikipedia","url":"https://de.wikipedia.org/wiki/Wettlauf_um_Afrika"}]},
+"groups":[{"title":"Imperialismus","blocks":[{
+"title":"Triebkräfte, Ziele und Strategien der Kolonialmächte",
+"emoji":"🗺️",
+"lernziele":["geschichte-14"],
+"sources":[{"source":1,"location":"Zeitalter des Imperialismus; Länderabschnitte; Imperialismustheorien"},{"source":2,"location":"Gründe; Kongokonferenz; Britische Okkupationen; Wettlauf"}],
+"overview":[
+"Das **Zeitalter des Imperialismus** dauerte etwa von 1870 bis 1914. Grossmächte bauten Weltreiche auf. Sie wollten Gebiete, Märkte und Macht.",
+"Die Triebkräfte waren vielfältig. Es gab **wirtschaftliche** Gründe: Absatzmärkte, Rohstoffe, billige Arbeitskräfte. Es gab **strategische** Gründe: sichere Seewege, etwa durch den Suezkanal. Dazu kamen Prestige und Rivalität.",
+"Man unterscheidet **formelle** und **informelle** Herrschaft. Formell heisst: eine Kolonie mit eigener Verwaltung. Informell heisst: ein Land bleibt scheinbar souverän, wird aber kontrolliert, wie China durch die Ungleichen Verträge.",
+"Die Strategien unterschieden sich stark. Grossbritannien regierte oft mit **Indirect Rule** über lokale Eliten. Leopold II. führte den Kongo als **Privatkolonie** mit Terror. Deutschland kam spät dazu und gewann wenig.",
+"Die Rivalität hatte Folgen. Krisen wie **Faschoda** 1898 und die Marokkokrisen verschärften die Spannungen. Sie trugen zum Ersten Weltkrieg bei."
+],
+"intro":{"hook":"Stell dir vor: Ein König besitzt ein Gebiet, das über sechsmal grösser ist als Deutschland. Nicht sein Staat – er privat. Genau das war der Kongo unter Leopold II.","why":"Der Imperialismus prägt die Welt bis heute: Grenzen in Afrika, Commonwealth, Frankophonie. Und er hilft zu verstehen, wie der Erste Weltkrieg entstand.","goals":["Du kannst die wichtigsten Triebkräfte des Imperialismus nennen und erklären.","Du kannst formelle und informelle Herrschaft unterscheiden.","Du kannst die Strategien und Erfolge von Grossbritannien, Frankreich, Deutschland, Belgien/Leopold II., Russland und Japan vergleichen."]},
+"keyPoints":[
+"Zeitalter des Imperialismus: etwa 1870 bis 1914.",
+"Wirtschaftliche Motive: Absatzmärkte, Rohstoffe wie Kupfer, Kautschuk und Baumwolle, billige Arbeit, Agrarland.",
+"Strategische Motive: Seewege sichern, besonders den Weg nach Indien über den Suezkanal (eröffnet 1869).",
+"Ideologische Rechtfertigung: Kiplings Gedicht «The White Man's Burden» (1899) stellte Eroberung als moralische Pflicht dar.",
+"Kongokonferenz 1884/85, einberufen von Bismarck: Prinzip der effektiven Besetzung.",
+"Grossbritannien war am erfolgreichsten: 1914 umfasste das Empire etwa ein Viertel der Landfläche der Erde."
+],
+"examples":[
+{"concept":"Informelle Herrschaft","example":"China blieb formal ein eigener Staat unter der Qing-Dynastie. Durch die Ungleichen Verträge bestimmten aber fremde Mächte mit."},
+{"concept":"Indirect Rule","example":"Grossbritannien verwaltete Kolonien über lokale Eliten. 1938 reichten rund 5400 britische Beamte für 14 Kolonien – die «thin white line»."},
+{"concept":"Privatkolonie","example":"Der Kongo gehörte Leopold II. persönlich. Konzessionsgesellschaften erpressten Kautschuk und Elfenbein mit Terror. Erst 1908 übernahm Belgien das Gebiet."},
+{"concept":"Strategisches Motiv","example":"Grossbritannien besetzte 1882 Ägypten. Ziel: den Suezkanal und damit den Seeweg nach Indien sichern."}
+],
+"story":{"title":"Ein Jahr im Kolonialministerium","setting":"Du arbeitest um 1900 als junger Berater. Verschiedene Regierungen fragen dich um Rat. Jede Szene zeigt dir einen echten Fall.","ending":"Du hast gesehen: Hinter dem Imperialismus standen Wirtschaft, Strategie und Prestige. Die Strategien waren verschieden – die Rivalität führte Europa in Richtung Krieg.","scenes":[
+{"heading":"Der Kanal","narration":["1869 wird der Suezkanal eröffnet. Plötzlich ist der Seeweg nach Indien viel kürzer.","1882 besetzt Grossbritannien Ägypten."],"challenge":{"prompt":"Welches Motiv steht hier im Vordergrund?","options":["Ein religiöses Missionsmotiv","Ein strategisches Motiv: den Weg nach Indien sichern","Die Suche nach Siedlungsland für Bauern"],"answer":1,"explain":"Ägypten wurde besetzt, um den Suezkanal und damit die Route nach Indien zu sichern."}},
+{"heading":"Die Konferenz","narration":["1884 lädt Bismarck die Mächte zur Kongokonferenz ein.","Neue Regel: Ein Anspruch auf Land gilt nur, wenn man das Gebiet wirklich kontrolliert."],"challenge":{"prompt":"Wie heisst dieses Prinzip?","options":["Splendid Isolation","Indirect Rule","Effektive Besetzung"],"answer":2,"explain":"Die Kongokonferenz verlangte effektive Besetzung: Nur tatsächlich kontrolliertes Gebiet galt als Besitz."}},
+{"heading":"Der König und sein Land","narration":["Stanley schliesst für Leopold II. Verträge mit lokalen Herrschern.","Leopold erhält rund 2,3 Millionen km². Konzessionsgesellschaften erzwingen Kautschuk mit Gewalt."],"challenge":{"prompt":"Was macht den Kongo-Freistaat besonders?","options":["Er war die Privatkolonie eines Königs","Er war eine Kolonie des Deutschen Reichs","Er wurde von lokalen Eliten im Auftrag Londons verwaltet"],"answer":0,"explain":"Der Kongo gehörte Leopold II. persönlich. Belgien annektierte ihn erst 1908."}},
+{"heading":"Der Platz an der Sonne","narration":["1897 fordert Bülow für Deutschland einen «Platz an der Sonne».","Deutschland besitzt Schutzgebiete wie Togo, Kamerun und Deutsch-Südwestafrika."],"challenge":{"prompt":"Wie fällt die Bilanz der deutschen Kolonien aus?","options":["Sie wurden zum grössten Weltreich","Sie waren wirtschaftlich und strategisch unbedeutend","Sie brachten Deutschland die Kontrolle über den Suezkanal"],"answer":1,"explain":"Die deutschen Kolonien blieben wirtschaftlich und strategisch unbedeutend – aber die Weltpolitik verschärfte die Rivalität."}},
+{"heading":"Begegnung am Nil","narration":["1898 treffen britische und französische Kolonialtruppen in Faschoda aufeinander.","Frankreich will vom Sudan zum Roten Meer. Grossbritannien will das Niltal."],"challenge":{"prompt":"Was zeigt die Faschodakrise?","options":["Dass die Kongokonferenz alle Konflikte gelöst hatte","Dass Frankreich und Grossbritannien Verbündete gegen Afrika waren","Dass koloniale Rivalität die Grossmächte an den Rand eines Konflikts brachte"],"answer":2,"explain":"Faschoda zeigt, wie Rivalität um Gebiete die Mächte gegeneinander aufbrachte – trotz der Regeln von 1884/85."}}
+]},
+"terms":[
+{"term":"Imperialismus","definition":"Streben eines Staates, ein Weltreich aufzubauen und fremde Gebiete direkt oder indirekt zu beherrschen."},
+{"term":"Informelle Herrschaft","definition":"Kontrolle über ein Land, das formal souverän bleibt, etwa durch Verträge oder wirtschaftlichen Druck."},
+{"term":"Indirect Rule","definition":"Britische Herrschaftsform: Verwaltung einer Kolonie über einheimische Eliten."},
+{"term":"Effektive Besetzung","definition":"Regel der Kongokonferenz: Ein Gebietsanspruch gilt nur bei tatsächlicher Kontrolle."},
+{"term":"Schutzgebiet","definition":"Deutsche Bezeichnung für Kolonien wie Togo, Kamerun oder Deutsch-Südwestafrika, die ab 1884/85 erworben wurden."},
+{"term":"Weltpolitik","definition":"Politik Wilhelms II. nach 1890, die Deutschland einen «Platz an der Sonne» verschaffen sollte."},
+{"term":"Russifizierung","definition":"Russische Strategie, eroberte Völker durch Angleichung an Sprache und Kultur zu beherrschen."}
+],
+"facts":[
+{"statement":"Das Zeitalter des Imperialismus wird meist auf etwa 1870 bis 1914 datiert.","isTrue":true,"explain":"So grenzt es die Forschung ein."},
+{"statement":"Die Kongokonferenz 1884/85 wurde von Bismarck einberufen.","isTrue":true,"explain":"Bismarck berief sie 1884 ein."},
+{"statement":"Der Kongo war von Anfang an eine Kolonie des belgischen Staates.","isTrue":false,"explain":"Er war die Privatkolonie Leopolds II. Belgien annektierte ihn erst 1908."},
+{"statement":"1914 umfasste das Britische Empire etwa ein Viertel der Landfläche der Erde.","isTrue":true,"explain":"Grossbritannien war die erfolgreichste Kolonialmacht."},
+{"statement":"Die deutschen Kolonien waren wirtschaftlich die profitabelsten Europas.","isTrue":false,"explain":"Sie waren wirtschaftlich und strategisch unbedeutend."},
+{"statement":"Russland expandierte vor allem über Land, etwa nach Sibirien, in den Kaukasus und nach Zentralasien.","isTrue":true,"explain":"Russlands Expansion war vor allem territorial."},
+{"statement":"Japan verlor 1905 den Krieg gegen Russland.","isTrue":false,"explain":"Japan siegte 1905 über Russland – das stoppte Russlands Expansion in Ostasien."},
+{"statement":"Die Regeln der Kongokonferenz beendeten die Rivalität der Kolonialmächte in Afrika.","isTrue":false,"explain":"Die Regeln wurden oft ignoriert. Krisen wie Faschoda 1898 folgten."}
+],
+"quiz":[
+{"question":"Welcher Rohstoff war für die Elektrifizierung besonders wichtig?","options":["Kupfer","Tee","Elfenbein","Baumwolle"],"answer":0,"explain":"Kupfer war für die Elektrifizierung unverzichtbar."},
+{"question":"Warum besetzte Grossbritannien 1882 Ägypten?","options":["Wegen Goldfunden","Um die Route nach Indien zu sichern","Um Siedler anzusiedeln","Wegen der Kongokonferenz"],"answer":1,"explain":"Über den Suezkanal führte der kürzeste Seeweg nach Indien."},
+{"question":"Welches Beispiel zeigt informelle Herrschaft?","options":["Deutsch-Südwestafrika","Britisch-Indien ab 1858","China unter den Ungleichen Verträgen","Der Kongo nach 1908"],"answer":2,"explain":"China blieb formal souverän, wurde aber durch Verträge kontrolliert."},
+{"question":"Wer forderte 1897 einen «Platz an der Sonne» für Deutschland?","options":["Bismarck","Tirpitz","Wilhelm I.","Bülow"],"answer":3,"explain":"Bernhard von Bülow prägte diese Formel 1897."},
+{"question":"Welche Strategie nutzte Russland, um eroberte Völker zu beherrschen?","options":["Indirect Rule","Russifizierung","Konzessionsgesellschaften","Effektive Besetzung"],"answer":1,"explain":"Russland setzte auf Russifizierung."},
+{"question":"Welches Gedicht von 1899 rechtfertigte den Imperialismus moralisch?","options":["«The White Man's Burden» von Kipling","«Platz an der Sonne» von Bülow","«Zivilisationspolitik» von Lenin","«Splendid Isolation» von Disraeli"],"answer":0,"explain":"Kipling stellte Eroberung als Bürde und Pflicht dar."}
+],
+"cloze":[
+{"sentence":"Ein Gebietsanspruch galt nach der Kongokonferenz nur bei effektiver ___.","answer":"Besetzung","hint":"Man muss das Gebiet tatsächlich kontrollieren."},
+{"sentence":"Grossbritannien verwaltete viele Kolonien über lokale Eliten, das nennt man Indirect ___.","answer":"Rule","hint":"Englisch für Herrschaft"},
+{"sentence":"Der Suezkanal wurde im Jahr ___ eröffnet.","answer":"1869","hint":"Ein Jahr vor 1870"},
+{"sentence":"Der Kongo war die Privatkolonie von König ___ II.","answer":"Leopold","hint":"Belgischer König"},
+{"sentence":"1898 trafen britische und französische Truppen bei ___ aufeinander.","answer":"Faschoda","hint":"Ort am Nil"}
+],
+"sequences":[
+{"prompt":"Ordne die Ereignisse chronologisch.","items":["Eröffnung des Suezkanals","Britische Besetzung Ägyptens","Kongokonferenz","Faschodakrise"]}
+],
+"exam":[
+{"question":"Ein Historiker sagt: «Nicht die formelle Herrschaft war entscheidend, sondern die informelle Kontrolle.» Welche Position vertritt er?","options":["Die Sicht Lenins, Imperialismus sei das höchste Stadium des Kapitalismus","Die Sicht von Robinson und Gallagher","Die Sicht Schumpeters über chauvinistische Oberschichten","Die Sicht Kiplings über die Bürde des weissen Mannes"],"answer":1,"explain":"Robinson und Gallagher betonten die Bedeutung informeller Kontrolle."},
+{"question":"Welcher Vergleich der Strategien trifft zu?","options":["Grossbritannien regierte mit wenigen Beamten über lokale Eliten, Leopold II. liess Konzessionsgesellschaften mit Terror Rohstoffe erzwingen.","Deutschland und Grossbritannien nutzten beide vor allem Russifizierung.","Russland expandierte vor allem über See, Grossbritannien vor allem über Land.","Leopold II. regierte mit Indirect Rule, Grossbritannien mit Privatkolonien."],"answer":0,"explain":"Indirect Rule (Grossbritannien) und Terror durch Konzessionsgesellschaften (Kongo) sind die gegensätzlichen Modelle."},
+{"question":"Welche Theorie erklärt Imperialismus als irrationalen Chauvinismus von Oberschichten, nicht als notwendige Folge des Kapitalismus?","options":["Lenin","Luxemburg","Kautsky","Schumpeter"],"answer":3,"explain":"Schumpeter sah im Imperialismus ein Machtsicherungsmittel der Oberschichten."},
+{"question":"Warum war die deutsche Weltpolitik trotz geringer Kolonialerfolge folgenreich?","options":["Sie brachte Deutschland die Kontrolle über Indien.","Sie beendete die Rivalität mit Frankreich.","Flottenbau und Marokkokrisen belasteten die Beziehungen zu Grossbritannien und Frankreich.","Sie führte zur Auflösung des Britischen Empire."],"answer":2,"explain":"Tirpitz' Flottengesetze und die Marokkokrisen verschärften die Spannungen vor 1914."},
+{"question":"Was zeigt der Aufstieg Japans um 1900 über den Imperialismus?","options":["Imperialismus war ein rein europäisches Phänomen.","Auch ein nichteuropäischer Staat konnte nach Reformen imperialistisch expandieren.","Japan wurde selbst zur Kolonie Russlands.","Japan expandierte nur über informelle Herrschaft in Südamerika."],"answer":1,"explain":"Nach den Meiji-Reformen besiegte Japan China (1894/95) und Russland (1905) und gewann Einfluss in Korea und der Mandschurei."},
+{"question":"Welche Folge des Imperialismus ist am besten belegt?","options":["Die Kongokonferenz verhinderte alle Kriege bis 1945.","Alle Kolonien wurden bis 1900 unabhängig.","Die Rivalität der Grossmächte trug zum Ersten Weltkrieg bei.","Äthiopien und Liberia wurden britische Kolonien."],"answer":2,"explain":"Krisen wie Faschoda und die Marokkokrisen gehören zum Machtkampf, der in den Ersten Weltkrieg führte."}
+]
+}]}]}

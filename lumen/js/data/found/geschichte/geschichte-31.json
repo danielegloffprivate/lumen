@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Die Schweiz zwischen den Weltkriegen","emoji":"🇨🇭","summary":"Der Weg der Schweiz von 1918 bis 1939: Völkerbund, differenzielle und integrale Neutralität, Krise, Fronten, Sozialpartnerschaft und Geistige Landesverteidigung.","sources":[{"kind":"url","name":"Geschichte der Schweiz – Wikipedia","url":"https://de.wikipedia.org/wiki/Geschichte_der_Schweiz"}]},
+"groups":[{"title":"Zwischenkriegszeit 1918–1939","blocks":[{
+"title":"Der Weg der Schweiz 1918–1939","emoji":"🧭","lernziele":["geschichte-31"],
+"sources":[{"source":1,"location":"Erster Weltkrieg; Zwischenkriegszeit"}],
+"overview":[
+"Nach dem Ersten Weltkrieg ist die Schweiz innen gespalten. Im November 1918 kommt es zum **Landesstreik**. Bürgertum und Arbeiterbewegung stehen sich hart gegenüber.",
+"1920 tritt die Schweiz nach einer Volksabstimmung dem **Völkerbund** bei. Sein Sitz ist in Genf. Nun gilt die **differenzielle Neutralität**: Wirtschaftliche Sanktionen macht die Schweiz mit, militärische nicht.",
+"In den 1930er-Jahren trifft die **Weltwirtschaftskrise** das Land. Der Export bricht ein, die Arbeitslosigkeit steigt. Die rechte **Frontenbewegung** erhält Auftrieb, bleibt aber politisch erfolglos.",
+"Ab 1936 wendet sich das Blatt: Der Franken wird um **30 Prozent** abgewertet. 1937 schliessen Arbeitgeber und Gewerkschaften das **Friedensabkommen**. Das Land rückt zusammen.",
+"Nach dem Anschluss Österreichs im März 1938 kehrt die Schweiz zur **integralen Neutralität** zurück. Die **Geistige Landesverteidigung** stärkt die Schweizer Werte – sichtbar an der Landi 1939 in Zürich."
+],
+"intro":{"hook":"Stell dir vor: Ein kleines Land zwischen Hitler-Deutschland und Mussolinis Italien. Wie bleibt es unabhängig?","why":"Die Zeit 1918–1939 erklärt, warum die Schweiz mit Neutralität, Sozialpartnerschaft und starkem Nationalgefühl in den Zweiten Weltkrieg ging.","goals":["Du kannst differenzielle und integrale Neutralität unterscheiden.","Du kannst die Folgen der Weltwirtschaftskrise und die Reaktionen darauf beschreiben.","Du kannst erklären, was die Geistige Landesverteidigung war."]},
+"keyPoints":[
+"1918 Landesstreik, 1919 erste Nationalratswahl nach dem Proporzwahlrecht.",
+"1920 Beitritt zum Völkerbund (Sitz in Genf) nach einer Volksabstimmung.",
+"Differenzielle Neutralität: wirtschaftliche Sanktionen ja, militärische nein.",
+"Weltwirtschaftskrise ab 1930/31; Frankenabwertung um 30 % am 27. September 1936.",
+"Friedensabkommen Juli 1937: Beginn der Sozialpartnerschaft.",
+"1938 Rückkehr zur integralen Neutralität; Geistige Landesverteidigung, Landi 1939."
+],
+"examples":[
+{"concept":"Differenzielle Neutralität","example":"Wie ein Vereinsmitglied, das bei einem Boykott mitmacht, aber bei keiner Schlägerei mitkämpft: Die Schweiz trug wirtschaftliche Sanktionen des Völkerbunds mit, keine militärischen."},
+{"concept":"Integrale Neutralität","example":"Nach dem Anschluss Österreichs 1938 sagt die Schweiz: Wir machen gar keine Sanktionen mehr mit. Der Völkerbund anerkennt das."},
+{"concept":"Friedensabkommen 1937","example":"In der Metall- und Uhrenindustrie verhandeln Arbeitgeber und Arbeitnehmer statt zu streiken. Daraus wachsen die Gesamtarbeitsverträge."},
+{"concept":"Geistige Landesverteidigung","example":"Die Landi 1939 in Zürich zeigt stolz, was die Schweiz ausmacht. 1938 wird zudem Rätoromanisch vierte Landessprache."}
+],
+"story":{"title":"Zwanzig Jahre zwischen zwei Kriegen","setting":"Du bist Beraterin oder Berater im Bundeshaus in Bern, von 1919 bis 1939.","ending":"Im Sommer 1939 besuchst du die Landi in Zürich. Das Land ist geeinter als 1918 – und strikt neutral.",
+"scenes":[
+{"heading":"1920: Genf ruft","narration":["Der Völkerbund wird gegründet, mit Sitz in Genf. Die Schweiz soll beitreten. Doch was wird aus der Neutralität?"],"challenge":{"prompt":"Welche Lösung wählt die Schweiz beim Beitritt?","options":["Sie macht bei allen Sanktionen mit, auch militärisch.","Sie macht wirtschaftliche Sanktionen mit, militärische nicht.","Sie tritt nicht bei, um neutral zu bleiben."],"answer":1,"explain":"Das ist die differenzielle Neutralität: wirtschaftlich ja, militärisch nein."}},
+{"heading":"1932: Krise","narration":["Der Export ist auf fast ein Drittel eingebrochen. Der Bund senkt Preise und Löhne. Doch die Krise wird schlimmer."],"challenge":{"prompt":"Warum verschärft die Lohn- und Preissenkung die Krise?","options":["Sie wirkt deflationär.","Sie löst eine Inflation aus.","Sie erhöht die Exporte zu stark."],"answer":0,"explain":"Die Senkungspolitik wirkte deflationär und vertiefte die Krise."}},
+{"heading":"1933: Frontenfrühling","narration":["Neue rechte Bewegungen marschieren auf. Die Nationale Front will die Verfassung ganz umbauen. 1935 kommt ihre Initiative an die Urne."],"challenge":{"prompt":"Was passiert mit der Initiative zur Totalrevision am 8. September 1935?","options":["Sie wird angenommen.","Sie wird vom Bundesrat zurückgezogen.","Sie scheitert."],"answer":2,"explain":"Die Initiative scheiterte. Die Fronten blieben politisch erfolglos."}},
+{"heading":"1936/37: Wende","narration":["Am 27. September 1936 wertet der Bundesrat den Franken um 30 Prozent ab. Die Exporte erholen sich. 1937 setzen sich Arbeitgeber und Gewerkschaften an einen Tisch."],"challenge":{"prompt":"Was ist das Friedensabkommen von 1937?","options":["Ein Vertrag mit Deutschland","Eine Einigung der Sozialpartner in der Metall- und Uhrenindustrie","Ein Waffenstillstand im Landesstreik"],"answer":1,"explain":"Es war eine Vereinbarung zwischen Arbeitgeber- und Arbeitnehmerorganisationen – der Beginn der Sozialpartnerschaft."}},
+{"heading":"1938: Österreich fällt","narration":["Im März 1938 wird Österreich an das Deutsche Reich angeschlossen. Die Gefahr rückt an die Grenze."],"challenge":{"prompt":"Wie reagiert die Schweiz aussenpolitisch?","options":["Sie kehrt zur integralen Neutralität zurück.","Sie tritt aus der Neutralität aus.","Sie schliesst ein Bündnis mit Frankreich."],"answer":0,"explain":"Sie kehrte zur integralen Neutralität zurück; der Völkerbund anerkannte dies."}}
+]},
+"terms":[
+{"term":"Landesstreik","definition":"Generalstreik im November 1918; Höhepunkt des Konflikts zwischen Bürgerblock und Arbeiterbewegung."},
+{"term":"Proporzwahlrecht","definition":"Verhältniswahl; ab Oktober 1919 für den Nationalrat. Beendete die Dominanz des Freisinns."},
+{"term":"Differenzielle Neutralität","definition":"Neutralität ab 1920: Teilnahme an wirtschaftlichen, nicht aber an militärischen Sanktionen des Völkerbunds."},
+{"term":"Integrale Neutralität","definition":"Vollständige Neutralität ohne Teilnahme an Sanktionen; Rückkehr dazu 1938."},
+{"term":"Frontenbewegung","definition":"Rechtsbürgerliche, antimarxistische Erneuerungsbewegungen der 1930er-Jahre; Höhepunkt im Frontenfrühling 1933."},
+{"term":"Friedensabkommen","definition":"Vereinbarung von 1937 in der Metall- und Uhrenindustrie; Beginn der Sozialpartnerschaft."},
+{"term":"Geistige Landesverteidigung","definition":"Ab der Botschaft des Bundesrats vom 9. Dezember 1938: Besinnung auf die Grundwerte der Schweiz."}
+],
+"facts":[
+{"statement":"Die Schweiz trat 1920 nach einer Volksabstimmung dem Völkerbund bei.","isTrue":true,"explain":"Richtig. Der Völkerbund hatte seinen Sitz in Genf."},
+{"statement":"Mit der differenziellen Neutralität beteiligte sich die Schweiz auch an militärischen Sanktionen.","isTrue":false,"explain":"Falsch. Nur an wirtschaftlichen Sanktionen, nicht an militärischen."},
+{"statement":"Nach dem Anschluss Österreichs 1938 kehrte die Schweiz zur integralen Neutralität zurück.","isTrue":true,"explain":"Richtig. Der Völkerbund anerkannte diesen Schritt."},
+{"statement":"Der Bundesrat wertete den Franken 1931 um 30 Prozent ab.","isTrue":false,"explain":"Falsch. Die Abwertung erfolgte am 27. September 1936."},
+{"statement":"Die Frontenbewegung erreichte 1935 die Totalrevision der Bundesverfassung.","isTrue":false,"explain":"Falsch. Die Initiative der Nationalen Front scheiterte am 8. September 1935."},
+{"statement":"Das Friedensabkommen von 1937 gilt als Beginn der Sozialpartnerschaft.","isTrue":true,"explain":"Richtig. Es wurde in der Metall- und Uhrenindustrie geschlossen."},
+{"statement":"1938 wurde Rätoromanisch als vierte Landessprache und als Amtssprache anerkannt.","isTrue":false,"explain":"Falsch. Es wurde Landessprache, aber nicht Amtssprache."},
+{"statement":"Die Landesausstellung 1939 (Landi) fand in Zürich statt.","isTrue":true,"explain":"Richtig. Sie war von der Geistigen Landesverteidigung geprägt."}
+],
+"quiz":[
+{"question":"Wann wurde der Nationalrat erstmals im Proporzwahlrecht gewählt?","options":["1918","1920","1919","1937"],"answer":2,"explain":"Im Oktober 1919."},
+{"question":"Wo hatte der Völkerbund seinen Sitz?","options":["Genf","Bern","Paris","Wien"],"answer":0,"explain":"In Genf."},
+{"question":"Was bedeutet differenzielle Neutralität?","options":["Keinerlei Sanktionen","Militärische, aber keine wirtschaftlichen Sanktionen","Austritt aus dem Völkerbund","Wirtschaftliche, aber keine militärischen Sanktionen"],"answer":3,"explain":"Die Schweiz trug nur wirtschaftliche Sanktionen mit."},
+{"question":"Welches Ereignis führte 1938 zur Rückkehr zur integralen Neutralität?","options":["Der Landesstreik","Der Anschluss Österreichs","Die Frankenabwertung","Die Landi"],"answer":1,"explain":"Der Anschluss Österreichs an das Deutsche Reich im März 1938."},
+{"question":"Was half, die Wirtschaftskrise zu beenden?","options":["Die Frankenabwertung 1936","Die Lohnsenkungen des Bundes","Der Frontenfrühling","Der Austritt aus dem Völkerbund"],"answer":0,"explain":"Die Abwertung um 30 Prozent erleichterte den Export."},
+{"question":"Was entstand 1939 aus der Geistigen Landesverteidigung?","options":["Die Migros","Die Swissair","Pro Helvetia und die Landi","Der Völkerbund"],"answer":2,"explain":"Die Kulturstiftung Pro Helvetia und die Landesausstellung in Zürich."}
+],
+"cloze":[
+{"sentence":"Im November 1918 fand in der Schweiz der ___ statt.","answer":"Landesstreik","hint":"Generalstreik"},
+{"sentence":"1920 trat die Schweiz dem ___ bei.","answer":"Völkerbund","hint":"Sitz in Genf"},
+{"sentence":"Am 27. September 1936 wurde der Franken um ___ Prozent abgewertet.","answer":"30","hint":"Zahl"},
+{"sentence":"Die rechten Erneuerungsbewegungen hatten 1933 ihren ___.","answer":"Frontenfrühling","hint":"Jahreszeit"},
+{"sentence":"1938 wurde das ___ als vierte Landessprache anerkannt.","answer":"Rätoromanische","hint":"Graubünden"}
+],
+"sequences":[{"prompt":"Ordne chronologisch.","items":["Landesstreik","Beitritt zum Völkerbund","Frankenabwertung um 30 %","Rückkehr zur integralen Neutralität"]}],
+"exam":[
+{"question":"Warum passte die differenzielle Neutralität zur Mitgliedschaft im Völkerbund?","options":["Sie erlaubte Mitarbeit bei Wirtschaftssanktionen, ohne militärisch Partei zu ergreifen.","Sie verpflichtete die Schweiz zu Truppeneinsätzen.","Sie hob die Neutralität vollständig auf.","Sie verbot jede Teilnahme an Sanktionen."],"answer":0,"explain":"Wirtschaftlich solidarisch, militärisch neutral – ein Kompromiss."},
+{"question":"Welche Folge hatte die Einführung des Proporzes 1919?","options":["Der Freisinn baute seine Mehrheit aus.","Die Sozialisten verloren Sitze.","Die Dominanz des Freisinns endete, die Sozialisten legten stark zu.","Die Fronten zogen in den Bundesrat ein."],"answer":2,"explain":"Der Proporz beendete die freisinnige Dominanz."},
+{"question":"Warum verschärfte die Politik des Bundes Anfang der 1930er-Jahre die Krise?","options":["Sie wertete den Franken zu früh ab.","Preis- und Lohnsenkungen wirkten deflationär.","Sie erhöhte die Staatsausgaben stark.","Sie trat aus dem Völkerbund aus."],"answer":1,"explain":"Die Senkungspolitik wirkte deflationär."},
+{"question":"Wie lässt sich die Rolle der Fronten in der Schweiz bewerten?","options":["Sie stellten ab 1933 die Regierung.","Sie setzten 1935 eine neue Verfassung durch.","Sie wurden zur stärksten Partei.","Sie hatten Auftrieb, blieben aber politisch ohne nennenswerten Erfolg."],"answer":3,"explain":"Trotz Frontenfrühling scheiterten sie, z. B. mit der Initiative 1935."},
+{"question":"Welcher Zusammenhang besteht zwischen Landesstreik 1918 und Friedensabkommen 1937?","options":["Vom offenen Konflikt zwischen Bürgertum und Arbeiterschaft zur Zusammenarbeit der Sozialpartner","Beide beendeten den Ersten Weltkrieg","Beide führten zum Völkerbundbeitritt","Kein Zusammenhang, beide betrafen nur die Landwirtschaft"],"answer":0,"explain":"1918 Höhepunkt des Konflikts, 1937 Beginn der Sozialpartnerschaft."},
+{"question":"Welche Massnahme gehört NICHT zur Geistigen Landesverteidigung?","options":["Botschaft des Bundesrats vom 9. Dezember 1938","Gründung von Pro Helvetia 1939","Frankenabwertung 1936","Landi 1939 in Zürich"],"answer":2,"explain":"Die Abwertung war eine wirtschaftspolitische Massnahme."}
+]
+}]}]}

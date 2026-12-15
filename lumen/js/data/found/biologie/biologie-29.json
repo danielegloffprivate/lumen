@@ -1,0 +1,282 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Das zentrale Nervensystem: Teile, Lage, Funktion",
+    "emoji": "🧠",
+    "summary": "Gehirn und Rückenmark bilden das ZNS. Hier lernst du die Teile kennen: Grosshirn mit vier Lappen, Zwischenhirn, Hirnstamm, Kleinhirn und Rückenmark. Wo sie liegen, was sie tun und wie sie geschützt sind.",
+    "sources": [
+      { "kind": "url", "name": "Einführung in die Anatomie des Gehirns: Aufbau, Abschnitte und Funktion (Kenhub)", "url": "https://www.kenhub.com/de/library/anatomie/einfuhrung-ins-gehirn-aufbau-abschnitte-und-funktion" },
+      { "kind": "url", "name": "Zentralnervensystem – Wikipedia", "url": "https://de.wikipedia.org/wiki/Zentralnervensystem" },
+      { "kind": "url", "name": "Rückenmark – Wikipedia", "url": "https://de.wikipedia.org/wiki/R%C3%BCckenmark" }
+    ]
+  },
+  "groups": [ {
+    "title": "Zentrales Nervensystem",
+    "blocks": [
+      {
+        "title": "Grosshirn und Zwischenhirn",
+        "emoji": "🧠",
+        "lernziele": ["biologie-29"],
+        "sources": [
+          { "source": 1, "location": "Grosshirn, Zwischenhirn" },
+          { "source": 2, "location": "Einleitung, Graue und weisse Substanz, Funktionen" }
+        ],
+        "overview": [
+          "Das **zentrale Nervensystem** (ZNS) besteht beim Menschen aus Gehirn und Rückenmark. Es verarbeitet Reize von innen und aussen, koordiniert die Motorik und steuert lebenswichtige Funktionen wie Atmung und Temperaturregulation.",
+          "Das **Grosshirn** ist der grösste Teil des Gehirns. Es besteht aus zwei Hemisphären, die durch einen Längsspalt getrennt sind. Der **Balken** (Corpus callosum) verbindet die beiden Hälften.",
+          "Jede Hemisphäre hat **vier Lappen**: Frontal-, Parietal-, Temporal- und Okzipitallappen. Aussen liegt die Rinde aus grauer Substanz, innen das Mark aus weisser Substanz.",
+          "Das **Zwischenhirn** liegt zwischen Grosshirn und Mittelhirn. Der **Thalamus** filtert Sinnesreize, bevor sie zur Rinde gelangen. Der **Hypothalamus** regelt Temperatur, Wasserhaushalt und Hormone und ist mit der Hypophyse verbunden."
+        ],
+        "intro": {
+          "hook": "Du liest gerade diesen Satz. Die Bilder kommen hinten im Kopf an, das Verstehen der Sprache passiert seitlich, und vorne planst du schon den nächsten Klick. Dein Grosshirn arbeitet wie ein Büro mit Abteilungen.",
+          "why": "Wer weiss, welcher Hirnteil was tut, versteht Ausfälle nach einem Schlaganfall, die Wirkung von Hormonen und viele Prüfungsfragen der Humanbiologie.",
+          "goals": [
+            "Du kannst die Teile des ZNS aufzählen.",
+            "Du kannst die vier Grosshirnlappen lokalisieren und ihre Hauptaufgaben nennen.",
+            "Du kannst die Funktion von Thalamus und Hypothalamus beschreiben."
+          ]
+        },
+        "keyPoints": [
+          "ZNS = Gehirn + Rückenmark.",
+          "Grosshirn: zwei Hemisphären, verbunden durch den Balken.",
+          "Frontallappen: primäre Motorik (Gyrus praecentralis) und motorisches Sprachzentrum (Broca).",
+          "Parietallappen: Körperempfindung (Gyrus postcentralis), räumliche Orientierung.",
+          "Temporallappen: Hören und sensorisches Sprachzentrum (Wernicke).",
+          "Okzipitallappen: Sehen.",
+          "Graue Substanz = Zellkörper; weisse Substanz = Axone (Leitungsbahnen).",
+          "Thalamus: Filter und Umschaltstation für Sinnesreize; Hypothalamus: Temperatur, Wasserhaushalt, Hormone."
+        ],
+        "examples": [
+          { "concept": "Frontallappen", "example": "Du hebst bewusst die Hand. Der Befehl startet in der primären motorischen Rinde im Gyrus praecentralis." },
+          { "concept": "Parietallappen", "example": "Jemand tippt dir auf die Schulter. Das Gefühl wird im Gyrus postcentralis wahrgenommen." },
+          { "concept": "Temporallappen", "example": "Du hörst eine Durchsage und verstehst die Wörter: Hörrinde und Wernicke-Areal arbeiten zusammen." },
+          { "concept": "Okzipitallappen", "example": "Ein Bild auf dem Bildschirm wird in der Sehrinde ganz hinten im Kopf verarbeitet." },
+          { "concept": "Thalamus", "example": "Im lauten Zug liest du konzentriert. Der Thalamus filtert, welche Reize zur Rinde durchkommen – er gilt als Tor zum Bewusstsein." },
+          { "concept": "Hypothalamus", "example": "Nach dem Sport hast du Durst und schwitzt. Der Hypothalamus regelt Wasserhaushalt und Körpertemperatur." }
+        ],
+        "story": {
+          "title": "Ein Tag als Hirnforscherin",
+          "setting": "Du bist Praktikantin in einer neurologischen Klinik und begleitest eine Ärztin auf Visite.",
+          "ending": "Am Abend kannst du jedem Patienten den passenden Hirnteil zuordnen. Die Ärztin nickt: «Du denkst schon wie eine Neurologin.»",
+          "scenes": [
+            {
+              "heading": "Die Grundfrage",
+              "narration": ["Die Ärztin fragt: «Was gehört eigentlich zum ZNS?» Du erinnerst dich: Beim Menschen sind es Gehirn und Rückenmark. Die Nerven im Arm gehören nicht dazu."],
+              "challenge": { "prompt": "Was bildet das zentrale Nervensystem?", "options": ["Gehirn und Rückenmark", "Gehirn und Spinalnerven", "Nur das Grosshirn"], "answer": 0, "explain": "Das ZNS besteht beim Menschen aus Gehirn und Rückenmark." }
+            },
+            {
+              "heading": "Die gelähmte Hand",
+              "narration": ["Ein Patient kann seine rechte Hand nicht mehr willkürlich bewegen. Die Bildgebung zeigt einen Schaden im Gyrus praecentralis, also in der primären motorischen Rinde."],
+              "challenge": { "prompt": "In welchem Lappen liegt die geschädigte Stelle?", "options": ["Okzipitallappen", "Frontallappen", "Temporallappen"], "answer": 1, "explain": "Die primäre motorische Rinde (Gyrus praecentralis) liegt im Frontallappen." }
+            },
+            {
+              "heading": "Wörter ohne Sinn",
+              "narration": ["Eine Patientin hört gut, versteht aber gesprochene Sprache kaum. Betroffen ist das sensorische Sprachzentrum nach Wernicke."],
+              "challenge": { "prompt": "Wo liegt das Wernicke-Areal?", "options": ["Im Parietallappen", "Im Frontallappen", "Im Temporallappen"], "answer": 2, "explain": "Der Temporallappen enthält die Hörrinde und das sensorische Sprachzentrum (Wernicke)." }
+            },
+            {
+              "heading": "Der Blick nach hinten",
+              "narration": ["Nach einem Sturz auf den Hinterkopf sieht ein Patient Flecken im Gesichtsfeld. Hinten im Grosshirn liegt die Sehrinde."],
+              "challenge": { "prompt": "Welcher Lappen ist für das Sehen zuständig?", "options": ["Okzipitallappen", "Parietallappen", "Frontallappen"], "answer": 0, "explain": "Der Okzipitallappen enthält die primäre und sekundäre Sehrinde." }
+            },
+            {
+              "heading": "Fieber und Durst",
+              "narration": ["Ein Patient hat Probleme mit Körpertemperatur und Wasserhaushalt. Die Ärztin vermutet eine Störung in einem Teil des Zwischenhirns, der auch mit der Hypophyse verbunden ist."],
+              "challenge": { "prompt": "Welche Struktur ist gemeint?", "options": ["Thalamus", "Hypothalamus", "Balken"], "answer": 1, "explain": "Der Hypothalamus regelt Temperatur, Wasser- und Elektrolythaushalt sowie Hormone und ist über den Hypophysenstiel mit der Hypophyse verbunden." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Zentralnervensystem (ZNS)", "definition": "Gehirn und Rückenmark; verarbeitet Reize, koordiniert die Motorik und steuert lebenswichtige Funktionen." },
+          { "term": "Grosshirn (Telencephalon)", "definition": "Grösster Hirnteil aus zwei Hemisphären mit je vier Lappen." },
+          { "term": "Balken (Corpus callosum)", "definition": "Verbindet die beiden Grosshirnhemisphären." },
+          { "term": "Graue Substanz", "definition": "Besteht vor allem aus Nervenzellkörpern; im Gehirn aussen in der Rinde." },
+          { "term": "Weisse Substanz", "definition": "Besteht vor allem aus Axonen, die Leitungsbahnen bilden." },
+          { "term": "Gyrus praecentralis", "definition": "Primäre motorische Rinde im Frontallappen." },
+          { "term": "Gyrus postcentralis", "definition": "Primäre somatosensible Rinde im Parietallappen." },
+          { "term": "Thalamus", "definition": "Teil des Zwischenhirns; Umschaltstation und Filter für Sinnesreize auf dem Weg zur Rinde." },
+          { "term": "Hypothalamus", "definition": "Teil des Zwischenhirns; regelt Temperatur, Wasserhaushalt und Hormone, verbunden mit der Hypophyse." }
+        ],
+        "facts": [
+          { "statement": "Das ZNS des Menschen besteht aus Gehirn und Rückenmark.", "isTrue": true, "explain": "Genau diese zwei Teile bilden das ZNS." },
+          { "statement": "Jede Grosshirnhemisphäre hat sechs Lappen.", "isTrue": false, "explain": "Es sind vier Lappen: Frontal-, Parietal-, Temporal- und Okzipitallappen." },
+          { "statement": "Der Balken verbindet die beiden Grosshirnhälften.", "isTrue": true, "explain": "Der Corpus callosum verbindet die Hemisphären." },
+          { "statement": "Die Sehrinde liegt im Frontallappen.", "isTrue": false, "explain": "Die Sehrinde liegt im Okzipitallappen." },
+          { "statement": "Das Broca-Areal ist das motorische Sprachzentrum im Frontallappen.", "isTrue": true, "explain": "Broca = motorisches Sprachzentrum, Frontallappen." },
+          { "statement": "Die weisse Substanz besteht vor allem aus Nervenzellkörpern.", "isTrue": false, "explain": "Weisse Substanz besteht vor allem aus Axonen; Zellkörper bilden die graue Substanz." },
+          { "statement": "Im Grosshirn liegt die graue Substanz aussen in der Rinde.", "isTrue": true, "explain": "Die Rinde ist grau, das Mark darunter weiss." },
+          { "statement": "Der Thalamus regelt hauptsächlich die Körpertemperatur.", "isTrue": false, "explain": "Das ist der Hypothalamus. Der Thalamus filtert Sinnesreize." },
+          { "statement": "Das Zwischenhirn liegt zwischen Grosshirn und Mittelhirn.", "isTrue": true, "explain": "Daher der Name Zwischenhirn." },
+          { "statement": "Der Gyrus postcentralis ist die primäre motorische Rinde.", "isTrue": false, "explain": "Der Gyrus postcentralis ist die somatosensible Rinde; motorisch ist der Gyrus praecentralis." }
+        ],
+        "quiz": [
+          { "question": "Welche Aufgabe hat der Parietallappen?", "options": ["Hören", "Körperempfindung und räumliche Orientierung", "Sehen", "Atmung"], "answer": 1, "explain": "Im Parietallappen liegt die somatosensible Rinde; er dient auch der räumlichen Orientierung." },
+          { "question": "Was verbindet die beiden Hemisphären?", "options": ["Hypophyse", "Pons", "Balken", "Thalamus"], "answer": 2, "explain": "Der Balken (Corpus callosum)." },
+          { "question": "Wo liegt die Hörrinde?", "options": ["Temporallappen", "Okzipitallappen", "Frontallappen", "Kleinhirn"], "answer": 0, "explain": "Die primäre und sekundäre Hörrinde liegen im Temporallappen." },
+          { "question": "Welche Struktur gilt als «Tor zum Bewusstsein»?", "options": ["Hypothalamus", "Balken", "Rückenmark", "Thalamus"], "answer": 3, "explain": "Der Thalamus filtert Sinnesreize, bevor sie die Rinde erreichen." },
+          { "question": "Woraus besteht die graue Substanz vor allem?", "options": ["Nervenzellkörpern", "Axonen", "Liquor", "Knochengewebe"], "answer": 0, "explain": "Graue Substanz = vor allem Zellkörper." },
+          { "question": "Mit welcher Drüse ist der Hypothalamus verbunden?", "options": ["Schilddrüse", "Hypophyse", "Speicheldrüse", "Nebenniere"], "answer": 1, "explain": "Über den Hypophysenstiel mit der Hypophyse." },
+          { "question": "Wonach sind die Grosshirnlappen benannt?", "options": ["Nach ihren Entdeckern", "Nach den darüberliegenden Schädelknochen", "Nach ihrer Funktion", "Nach ihrer Farbe"], "answer": 1, "explain": "Die Lappen tragen die Namen der Schädelknochen über ihnen." }
+        ],
+        "cloze": [
+          { "sentence": "Das ZNS besteht aus Gehirn und ___.", "answer": "Rückenmark", "hint": "Verläuft im Wirbelkanal" },
+          { "sentence": "Die Sehrinde liegt im ___.", "answer": "Okzipitallappen", "hint": "Hinterhaupt" },
+          { "sentence": "Der ___ verbindet die beiden Grosshirnhemisphären.", "answer": "Balken", "hint": "Corpus callosum" },
+          { "sentence": "Das motorische Sprachzentrum heisst ___-Areal.", "answer": "Broca", "hint": "Liegt im Frontallappen" },
+          { "sentence": "Der ___ regelt Körpertemperatur und Wasserhaushalt.", "answer": "Hypothalamus", "hint": "Unterhalb des Thalamus" },
+          { "sentence": "Weisse Substanz besteht vor allem aus ___.", "answer": "Axonen", "hint": "Leitungsbahnen" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Grosshirnlappen von vorne (Stirn) nach hinten (Hinterkopf).", "items": ["Frontallappen", "Parietallappen", "Okzipitallappen"] }
+        ],
+        "exam": [
+          { "question": "Ein Patient kann nach einem Schlaganfall Sprache verstehen, aber kaum flüssig sprechen. Welches Areal ist am ehesten betroffen?", "options": ["Wernicke-Areal im Temporallappen", "Broca-Areal im Frontallappen", "Sehrinde im Okzipitallappen", "Gyrus postcentralis"], "answer": 1, "explain": "Das Broca-Areal ist das motorische Sprachzentrum im Frontallappen." },
+          { "question": "Welche Aussage über graue und weisse Substanz im Gehirn stimmt?", "options": ["Im Grosshirn liegt die weisse Substanz aussen.", "Graue Substanz liegt im Grosshirn aussen in der Rinde.", "Weisse Substanz enthält nur Zellkörper.", "Die beiden sind von blossem Auge nicht unterscheidbar."], "answer": 1, "explain": "Die Rinde ist grau; graue und weisse Substanz lassen sich im Schnitt von blossem Auge unterscheiden." },
+          { "question": "Ein Hirnschaden im Gyrus postcentralis führt am ehesten zu …", "options": ["Lähmung", "Gefühlsstörungen der Haut", "Blindheit", "Hörverlust"], "answer": 1, "explain": "Der Gyrus postcentralis ist die primäre somatosensible Rinde." },
+          { "question": "Welche Funktion gehört NICHT zum Hypothalamus?", "options": ["Temperaturregulation", "Wasser- und Elektrolythaushalt", "Hormonsteuerung", "Verarbeitung von Bildern"], "answer": 3, "explain": "Bilder verarbeitet die Sehrinde im Okzipitallappen." },
+          { "question": "Welche Paarung ist korrekt?", "options": ["Temporallappen – Sehen", "Okzipitallappen – Hören", "Frontallappen – Willkürmotorik", "Parietallappen – Riechen"], "answer": 2, "explain": "Die primäre motorische Rinde liegt im Frontallappen." },
+          { "question": "Warum heisst der Thalamus «Tor zum Bewusstsein»?", "options": ["Er bildet Hormone.", "Er filtert Sinnesreize, bevor sie zur Rinde gelangen.", "Er verbindet die Hemisphären.", "Er steuert die Atmung."], "answer": 1, "explain": "Der Thalamus ist Umschaltstation und Filter für Sinnesinformation." },
+          { "question": "Welche Aufgabe zählt zu den Funktionen des ZNS?", "options": ["Nur die Leitung von Reflexen", "Integration von Reizen und Koordination der Motorik", "Nur die Hormonbildung", "Die Verdauung von Nährstoffen"], "answer": 1, "explain": "Das ZNS integriert Reize, koordiniert die Motorik und regelt lebenswichtige Funktionen." },
+          { "question": "Wo liegt das Zwischenhirn?", "options": ["Im Wirbelkanal", "Zwischen Grosshirn und Mittelhirn", "Unter dem Kleinhirn", "Zwischen Brücke und verlängertem Mark"], "answer": 1, "explain": "Das Zwischenhirn liegt zwischen Grosshirn und Mittelhirn." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Hirnstamm, Kleinhirn und Rückenmark",
+        "emoji": "🦴",
+        "lernziele": ["biologie-29"],
+        "sources": [
+          { "source": 1, "location": "Hirnstamm, Kleinhirn, Hirnhäute, Ventrikel und Liquor" },
+          { "source": 2, "location": "Graue und weisse Substanz" },
+          { "source": 3, "location": "Lage, Aufbau, Spinalnerven, Funktion" }
+        ],
+        "overview": [
+          "Der **Hirnstamm** ist der unterste Hirnteil. Er besteht von oben nach unten aus Mittelhirn, Brücke (Pons) und verlängertem Mark (Medulla oblongata). Das verlängerte Mark steuert **Atmung**, Kreislauf und Erbrechen.",
+          "Das **Kleinhirn** liegt in der hinteren Schädelgrube. Es koordiniert Bewegung, Haltung und Gleichgewicht und dient dem motorischen Lernen. Bewegungen erzeugt es aber nicht selbst.",
+          "Das **Rückenmark** liegt im Wirbelkanal. Oben geht es ins verlängerte Mark über, unten endet es meist auf Höhe des 2. Lendenwirbels oder höher. Es leitet Signale zwischen Gehirn und Körper und schaltet **Reflexe** ohne das Gehirn.",
+          "Geschützt wird das ZNS durch drei **Hirnhäute**: Dura mater, Arachnoidea und Pia mater. Dazwischen fliesst der **Liquor**, eine klare Flüssigkeit, die im Plexus choroideus gebildet wird."
+        ],
+        "intro": {
+          "hook": "Du schläfst tief und denkst an nichts. Trotzdem atmest du weiter. Das erledigt ein Stück Hirn, das nur wenige Zentimeter lang ist: das verlängerte Mark.",
+          "why": "Hirnstamm, Kleinhirn und Rückenmark halten dich am Leben, im Gleichgewicht und reaktionsschnell. Ihre Lage und Funktion sind Standardstoff der Humanbiologie.",
+          "goals": [
+            "Du kannst die drei Teile des Hirnstamms der Reihe nach nennen.",
+            "Du kannst die Aufgaben des Kleinhirns beschreiben.",
+            "Du kannst Lage, Aufbau und Funktion des Rückenmarks erklären.",
+            "Du kannst die Schutzhüllen des ZNS nennen."
+          ]
+        },
+        "keyPoints": [
+          "Hirnstamm von oben nach unten: Mittelhirn – Brücke – verlängertes Mark.",
+          "Verlängertes Mark: Atmung, Kreislauf, Erbrechen; Übergang zum Rückenmark.",
+          "Kleinhirn: Koordination, Gleichgewicht, Haltung, motorisches Lernen.",
+          "Rückenmark: im Wirbelkanal, meist bis L2; leitet Signale und schaltet Reflexe.",
+          "Im Rückenmark liegt die graue Substanz innen (Schmetterlingsform), die weisse aussen.",
+          "Hintere Wurzel sensibel (mit Spinalganglion), vordere Wurzel motorisch.",
+          "Drei Hirnhäute: Dura mater, Arachnoidea, Pia mater; Liquor im Subarachnoidalraum."
+        ],
+        "examples": [
+          { "concept": "Verlängertes Mark", "example": "Im Schlaf atmest du und dein Kreislauf läuft weiter: gesteuert vom verlängerten Mark." },
+          { "concept": "Kleinhirn", "example": "Du balancierst auf einer Mauer. Das Kleinhirn stimmt Haltung und Gleichgewicht fein ab." },
+          { "concept": "Motorisches Lernen", "example": "Velofahren klappt am Anfang wackelig, dann automatisch. Das Kleinhirn ist am motorischen Lernen beteiligt." },
+          { "concept": "Reflexbogen", "example": "Ein Reflex kann über das Rückenmark ablaufen, ohne dass das Gehirn eingreifen muss." },
+          { "concept": "Rückenmarksquerschnitt", "example": "Im Querschnitt sieht die graue Substanz aus wie ein Schmetterling: Vorderhorn motorisch, Hinterhorn sensibel." },
+          { "concept": "Liquor", "example": "Das Gehirn schwimmt gewissermassen in einer klaren Flüssigkeit, dem Liquor, der den Subarachnoidalraum füllt." }
+        ],
+        "story": {
+          "title": "Notfall im Skilager",
+          "setting": "Du bist Leiterin im Skilager. Nach einem Tag voller kleiner Zwischenfälle erklärt dir die Lagerärztin, welche Teile des ZNS jeweils beteiligt sind.",
+          "ending": "Alle sind gesund. Du hast verstanden: Ohne Hirnstamm, Kleinhirn und Rückenmark gäbe es weder Atmen noch Skifahren.",
+          "scenes": [
+            {
+              "heading": "Am Lift",
+              "narration": ["Ein Kind fragt, warum es auch im Schlaf atmet. Die Ärztin zeigt auf den untersten Teil des Hirnstamms, der direkt ins Rückenmark übergeht."],
+              "challenge": { "prompt": "Welcher Teil steuert Atmung und Kreislauf?", "options": ["Verlängertes Mark", "Okzipitallappen", "Balken"], "answer": 0, "explain": "Die Medulla oblongata steuert Atmung, Kreislauf und Erbrechen." }
+            },
+            {
+              "heading": "Auf der Piste",
+              "narration": ["Ein Junge fährt wackelig. Die Ärztin erklärt: Ein Hirnteil in der hinteren Schädelgrube koordiniert Haltung und Gleichgewicht – er erzeugt die Bewegung aber nicht selbst."],
+              "challenge": { "prompt": "Welcher Hirnteil ist gemeint?", "options": ["Hypothalamus", "Kleinhirn", "Brücke"], "answer": 1, "explain": "Das Kleinhirn koordiniert Bewegung, Haltung und Gleichgewicht." }
+            },
+            {
+              "heading": "Die Reihenfolge",
+              "narration": ["Am Abend zeichnet die Ärztin den Hirnstamm an die Tafel: oben das Mittelhirn, darunter die Brücke, unten das verlängerte Mark."],
+              "challenge": { "prompt": "Was liegt zwischen Mittelhirn und verlängertem Mark?", "options": ["Thalamus", "Kleinhirn", "Brücke (Pons)"], "answer": 2, "explain": "Hirnstamm von oben nach unten: Mittelhirn, Brücke, verlängertes Mark." }
+            },
+            {
+              "heading": "Der Rücken",
+              "narration": ["Eine Teilnehmerin stürzt auf den Rücken. Die Ärztin erklärt: Das Rückenmark liegt im Wirbelkanal und reicht meist bis zum 2. Lendenwirbel. Es leitet Befehle vom Gehirn zu den Muskeln und Meldungen zurück."],
+              "challenge": { "prompt": "Welche Aufgabe hat das Rückenmark NICHT?", "options": ["Signale zwischen Gehirn und Körper leiten", "Reflexe schalten", "Bilder verarbeiten"], "answer": 2, "explain": "Bilder verarbeitet die Sehrinde im Grosshirn." }
+            },
+            {
+              "heading": "Der Querschnitt",
+              "narration": ["Die Ärztin zeigt ein Bild eines Rückenmarksquerschnitts: innen eine graue Schmetterlingsform, aussen weisse Substanz. Die hintere Wurzel bringt sensible Fasern, die vordere führt motorische Fasern hinaus."],
+              "challenge": { "prompt": "Welche Wurzel eines Spinalnervs ist motorisch?", "options": ["Die vordere Wurzel", "Die hintere Wurzel", "Beide sind nur sensibel"], "answer": 0, "explain": "Vordere (ventrale) Wurzel motorisch, hintere (dorsale) Wurzel sensibel mit Spinalganglion." }
+            },
+            {
+              "heading": "Der Helm",
+              "narration": ["Zum Schluss fragt ein Kind, was das Gehirn sonst noch schützt. Die Ärztin nennt drei Häute und eine klare Flüssigkeit dazwischen."],
+              "challenge": { "prompt": "Welche Reihenfolge der Hirnhäute (aussen nach innen) stimmt?", "options": ["Pia mater – Arachnoidea – Dura mater", "Dura mater – Arachnoidea – Pia mater", "Arachnoidea – Dura mater – Pia mater"], "answer": 1, "explain": "Aussen die harte Dura mater, in der Mitte die Arachnoidea, innen die Pia mater direkt auf dem Gewebe." }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Hirnstamm", "definition": "Unterster Hirnteil aus Mittelhirn, Brücke und verlängertem Mark." },
+          { "term": "Mittelhirn (Mesencephalon)", "definition": "Oberster Teil des Hirnstamms; enthält u. a. Substantia nigra und Nucleus ruber." },
+          { "term": "Brücke (Pons)", "definition": "Mittlerer Teil des Hirnstamms; Umschaltstelle für Fasern zwischen Grosshirnrinde und Kleinhirn." },
+          { "term": "Verlängertes Mark (Medulla oblongata)", "definition": "Unterster Teil des Hirnstamms; steuert Atmung, Kreislauf und Erbrechen und geht ins Rückenmark über." },
+          { "term": "Kleinhirn (Cerebellum)", "definition": "Liegt in der hinteren Schädelgrube; koordiniert Bewegung, Haltung, Gleichgewicht und motorisches Lernen." },
+          { "term": "Rückenmark (Medulla spinalis)", "definition": "Teil des ZNS im Wirbelkanal; leitet Signale zwischen Gehirn und Körper und schaltet Reflexe." },
+          { "term": "Spinalganglion", "definition": "Ansammlung der Zellkörper sensibler Fasern an der hinteren Wurzel." },
+          { "term": "Hirnhäute (Meningen)", "definition": "Drei Schutzhüllen: Dura mater, Arachnoidea, Pia mater." },
+          { "term": "Liquor cerebrospinalis", "definition": "Klare, eiweiss- und zellarme Flüssigkeit im Subarachnoidalraum und in den Ventrikeln; gebildet im Plexus choroideus." }
+        ],
+        "facts": [
+          { "statement": "Der Hirnstamm besteht aus Mittelhirn, Brücke und verlängertem Mark.", "isTrue": true, "explain": "Das sind die drei Abschnitte von oben nach unten." },
+          { "statement": "Das Kleinhirn erzeugt die Bewegungen selbst.", "isTrue": false, "explain": "Es koordiniert Bewegungen, erzeugt sie aber nicht." },
+          { "statement": "Das verlängerte Mark steuert die Atmung.", "isTrue": true, "explain": "Es steuert Atmung, Kreislauf und Erbrechen." },
+          { "statement": "Das Rückenmark reicht bis zum Steissbein.", "isTrue": false, "explain": "Es endet bei etwa 95 % der Erwachsenen auf Höhe L2 oder höher." },
+          { "statement": "Im Rückenmark liegt die graue Substanz innen.", "isTrue": true, "explain": "Graue Schmetterlingsform innen, weisse Substanz aussen – umgekehrt als in der Grosshirnrinde." },
+          { "statement": "Die hintere Wurzel eines Spinalnervs ist motorisch.", "isTrue": false, "explain": "Die hintere Wurzel ist sensibel, die vordere motorisch." },
+          { "statement": "Reflexe können über das Rückenmark ohne das Gehirn ablaufen.", "isTrue": true, "explain": "Reflexbögen im Rückenmark funktionieren ohne Gehirn." },
+          { "statement": "Die Pia mater ist die äusserste Hirnhaut.", "isTrue": false, "explain": "Die äusserste ist die Dura mater; die Pia mater liegt direkt auf dem Gewebe." },
+          { "statement": "Der Liquor wird im Plexus choroideus gebildet.", "isTrue": true, "explain": "Er entsteht vor allem durch Ultrafiltration des Blutes im Plexus choroideus." },
+          { "statement": "Das Gehirn hat zwei Ventrikel.", "isTrue": false, "explain": "Es gibt vier Hirnventrikel." }
+        ],
+        "quiz": [
+          { "question": "Welche Reihenfolge des Hirnstamms von oben nach unten stimmt?", "options": ["Brücke – Mittelhirn – verlängertes Mark", "Mittelhirn – Brücke – verlängertes Mark", "Verlängertes Mark – Brücke – Mittelhirn", "Mittelhirn – verlängertes Mark – Brücke"], "answer": 1, "explain": "Mittelhirn, Brücke, verlängertes Mark." },
+          { "question": "Wo liegt das Kleinhirn?", "options": ["In der hinteren Schädelgrube", "Im Wirbelkanal", "Hinter der Stirn", "Zwischen den Hemisphären"], "answer": 0, "explain": "Das Kleinhirn liegt in der hinteren Schädelgrube." },
+          { "question": "Wie heisst die Flüssigkeit um Gehirn und Rückenmark?", "options": ["Lymphe", "Plasma", "Liquor", "Synovia"], "answer": 2, "explain": "Liquor cerebrospinalis." },
+          { "question": "Wie viele Rückenmarkssegmente hat der Mensch typischerweise?", "options": ["12", "24", "33", "31"], "answer": 3, "explain": "31 Segmente: 8 zervikal, 12 thorakal, 5 lumbal, 5 sakral, meist 1 kokzygeal." },
+          { "question": "Wo liegen die Zellkörper der sensiblen Fasern eines Spinalnervs?", "options": ["Im Spinalganglion", "Im Vorderhorn", "Im Kleinhirn", "Im Thalamus"], "answer": 0, "explain": "Im Spinalganglion an der hinteren Wurzel." },
+          { "question": "Welche Hirnhaut liegt direkt auf dem Hirngewebe?", "options": ["Dura mater", "Arachnoidea", "Pia mater", "Falx cerebri"], "answer": 2, "explain": "Die Pia mater ist die innerste, weiche Hirnhaut." },
+          { "question": "Welche Aufgabe hat das Kleinhirn?", "options": ["Hormone bilden", "Bewegungen koordinieren und Gleichgewicht halten", "Sprache verstehen", "Atmung steuern"], "answer": 1, "explain": "Koordination, Haltung, Gleichgewicht, motorisches Lernen." }
+        ],
+        "cloze": [
+          { "sentence": "Das ___ steuert Atmung und Kreislauf.", "answer": "verlängerte Mark", "hint": "Medulla oblongata" },
+          { "sentence": "Der mittlere Teil des Hirnstamms heisst ___.", "answer": "Brücke", "hint": "Pons" },
+          { "sentence": "Das Rückenmark liegt im ___.", "answer": "Wirbelkanal", "hint": "Gebildet von den Wirbeln" },
+          { "sentence": "Die vordere Wurzel eines Spinalnervs ist ___.", "answer": "motorisch", "hint": "Führt zu den Muskeln" },
+          { "sentence": "Die äusserste Hirnhaut heisst ___.", "answer": "Dura mater", "hint": "Die harte Hirnhaut" },
+          { "sentence": "Das ___ koordiniert Gleichgewicht und Haltung.", "answer": "Kleinhirn", "hint": "Cerebellum" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Abschnitte des ZNS von oben nach unten.", "items": ["Grosshirn", "Zwischenhirn", "Mittelhirn", "Brücke", "Verlängertes Mark", "Rückenmark"] },
+          { "prompt": "Ordne die Hirnhäute von aussen nach innen.", "items": ["Dura mater", "Arachnoidea", "Pia mater"] }
+        ],
+        "exam": [
+          { "question": "Eine Verletzung des verlängerten Marks ist besonders gefährlich, weil …", "options": ["dort das Sehen verarbeitet wird", "dort Atmung und Kreislauf gesteuert werden", "dort die Hormone der Hypophyse entstehen", "dort das Sprachverständnis liegt"], "answer": 1, "explain": "Die Medulla oblongata steuert Atmung und Kreislauf – lebenswichtige Funktionen." },
+          { "question": "Ein Patient hat einen unsicheren, schwankenden Gang, aber keine Lähmung. Welcher Teil ist am ehesten betroffen?", "options": ["Gyrus praecentralis", "Kleinhirn", "Hypothalamus", "Okzipitallappen"], "answer": 1, "explain": "Das Kleinhirn koordiniert Gleichgewicht und Haltung, erzeugt aber keine Bewegung; ein Ausfall stört die Koordination." },
+          { "question": "Worin unterscheidet sich der Aufbau von Rückenmark und Grosshirnrinde?", "options": ["Im Rückenmark liegt die graue Substanz innen, im Grosshirn aussen.", "Beide haben die graue Substanz innen.", "Das Rückenmark hat keine weisse Substanz.", "Das Grosshirn hat keine graue Substanz."], "answer": 0, "explain": "Rückenmark: grau innen, weiss aussen. Grosshirn: graue Rinde aussen." },
+          { "question": "Was enthält die weisse Substanz des Rückenmarks?", "options": ["Aufsteigende sensible und absteigende motorische Bahnen", "Nur Spinalganglien", "Den Liquor", "Nur Zellkörper von Motoneuronen"], "answer": 0, "explain": "Sie enthält myelinisierte Axone, die auf- und absteigende Bahnen bilden." },
+          { "question": "Eine Schädigung der hinteren Wurzel eines Spinalnervs führt am ehesten zu …", "options": ["Lähmung der Muskeln dieses Segments", "Gefühlsverlust im Versorgungsgebiet", "Atemstillstand", "Sehstörungen"], "answer": 1, "explain": "Die hintere Wurzel führt sensible Fasern." },
+          { "question": "Warum kann eine Nadel für eine Liquorpunktion bei Erwachsenen tief im Lendenbereich unterhalb des Rückenmarks eingeführt werden, ohne es zu treffen? Welche Tatsache steckt dahinter?", "options": ["Das Rückenmark endet meist auf Höhe L2 oder höher.", "Das Rückenmark liegt ausserhalb des Wirbelkanals.", "Im Lendenbereich gibt es keinen Liquor.", "Das Rückenmark endet am Steissbein."], "answer": 0, "explain": "Bei etwa 95 % der Erwachsenen endet der Conus medullaris auf Höhe L2 oder höher." },
+          { "question": "Welche Aussage zum Kleinhirn stimmt?", "options": ["Es liegt in der vorderen Schädelgrube.", "Es ist über drei Kleinhirnstiele mit dem Hirnstamm verbunden.", "Es steuert die Körpertemperatur.", "Es ist Teil des Zwischenhirns."], "answer": 1, "explain": "Drei Pedunculi cerebellares verbinden es mit dem Hirnstamm." },
+          { "question": "Wo befindet sich der Liquor?", "options": ["Zwischen Dura mater und Schädelknochen", "Im Subarachnoidalraum und in den Ventrikeln", "Nur im Rückenmark", "In den Spinalganglien"], "answer": 1, "explain": "Liquor füllt den Subarachnoidalraum zwischen Arachnoidea und Pia mater und die Ventrikel." },
+          { "question": "Welche Funktion erfüllt das Rückenmark neben der Signalleitung?", "options": ["Bildung von Liquor", "Schaltung von Reflexen", "Steuerung des Tag-Nacht-Rhythmus", "Verarbeitung von Sprache"], "answer": 1, "explain": "Im Rückenmark laufen Reflexbögen ab, auch ohne Gehirn." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

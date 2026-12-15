@@ -1,0 +1,78 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Der Schweizer Bundesstaat und seine Strukturen","emoji":"🏛️","summary":"Wie der Bundesstaat Schweiz aufgebaut ist: drei Ebenen, Gewaltenteilung, Parlament, Bundesrat, Gerichte und direkte Demokratie.","sources":[{"kind":"url","name":"Politisches System der Schweiz – Wikipedia","url":"https://de.wikipedia.org/wiki/Politisches_System_der_Schweiz"}]},
+"groups":[{"title":"Staatskunde: Der Bundesstaat","blocks":[{
+"title":"Bundesstaat Schweiz: Aufbau und Organe","emoji":"🇨🇭","lernziele":["geschichte-34"],
+"sources":[{"source":1,"location":"Föderalismus, Legislative, Exekutive, Judikative, Volksrechte"}],
+"overview":[
+"Der moderne Bundesstaat entstand **1848** mit der ersten Bundesverfassung. Sie wurde 1874 und 1999 total revidiert.",
+"Die Schweiz hat **drei Ebenen**: Gemeinde, Kanton und Bund. Es gibt 26 Kantone, sechs davon sind Halbkantone. Der Bund hat nur die Aufgaben, die ihm die Verfassung zuweist. Alles andere bleibt bei den **Kantonen**.",
+"Die Macht ist geteilt. Das Parlament heisst **Bundesversammlung** und hat zwei Kammern. Der Nationalrat hat 200 Sitze, verteilt nach Bevölkerung. Der Ständerat hat 46 Sitze: zwei pro Kanton, einer pro Halbkanton.",
+"Die Regierung ist der **Bundesrat** mit sieben gleichberechtigten Mitgliedern. Das Parlament wählt sie für vier Jahre. Das oberste Gericht ist das **Bundesgericht** in Lausanne.",
+"Das Volk entscheidet direkt mit. Mit der **Volksinitiative** (100'000 Unterschriften) fordert es eine Verfassungsänderung. Mit dem **Referendum** (50'000 Unterschriften in 100 Tagen) kann es über ein Gesetz abstimmen lassen."
+],
+"intro":{"hook":"Stell dir eine WG vor: Jedes Zimmer hat eigene Regeln, aber Küche und Bad regelt die ganze WG gemeinsam. So funktioniert die Schweiz.","why":"Staatskunde ist Maturastoff. Und du stimmst ab 18 selbst ab – du solltest wissen, wer was entscheidet.","goals":["Du kannst die drei Staatsebenen und die Aufgabenverteilung erklären.","Du kannst die drei Gewalten des Bundes mit ihren Organen beschreiben.","Du kannst Volksinitiative, fakultatives und obligatorisches Referendum unterscheiden."]},
+"keyPoints":[
+"Bundesstaat seit 1848; Totalrevisionen der Verfassung 1874 und 1999.",
+"Drei Ebenen: Gemeinde, Kanton, Bund. Der Bund hat nur die Kompetenzen, die die Verfassung ihm gibt.",
+"Bundesversammlung = Nationalrat (200, nach Bevölkerung) + Ständerat (46, nach Kantonen). Beide Kammern müssen zustimmen.",
+"Bundesrat: 7 Mitglieder, Kollegialprinzip, jährlich wechselnder Bundespräsident als «Erster unter Gleichen».",
+"Bundesgericht in Lausanne; es kann Bundesgesetze nicht auf Verfassungsmässigkeit prüfen.",
+"Volksinitiative 100'000 Unterschriften; fakultatives Referendum 50'000 in 100 Tagen; Verfassungsänderungen brauchen Volks- und Ständemehr."
+],
+"examples":[
+{"concept":"Zwei Kammern","example":"Zürich hat wegen seiner grossen Bevölkerung viele Nationalratssitze. Im Ständerat hat es aber nur zwei Sitze – gleich viele wie Uri."},
+{"concept":"Halbkanton","example":"Basel-Stadt und Basel-Landschaft sind Halbkantone. Jeder schickt nur eine Person in den Ständerat."},
+{"concept":"Kollegialprinzip","example":"Der Bundesrat ist wie ein Team ohne Chef. Der Bundespräsident wird jedes Jahr neu aus ihrer Mitte gewählt und ist nur «Erster unter Gleichen»."},
+{"concept":"Ständemehr","example":"Eine Verfassungsänderung braucht die Mehrheit der Stimmenden und die Mehrheit der Kantone. Gewinnt man nur das Volk, scheitert die Vorlage trotzdem."}
+],
+"story":{"title":"Ein Tag im Bundeshaus","setting":"Du machst ein Praktikum bei einer Parlamentarierin im Bundeshaus. Überall fallen Fachbegriffe.","ending":"Am Abend weisst du: Die Schweiz verteilt Macht auf viele Schultern – auf Kantone, Kammern, sieben Bundesräte und das Volk.","scenes":[
+{"heading":"Die zwei Säle","narration":["Am Morgen siehst du zwei Ratssäle. Im grossen Saal sitzen 200 Personen, im kleinen 46.","Ein Besucher fragt dich, warum Glarus im kleinen Saal gleich viele Sitze hat wie Bern."],"challenge":{"prompt":"Was antwortest du?","options":["Im Ständerat hat jeder Vollkanton zwei Sitze, egal wie gross er ist.","Glarus hat zufällig gleich viele Einwohner wie Bern.","Die Sitze im Ständerat werden jedes Jahr verlost."],"answer":0,"explain":"Der Ständerat vertritt die Kantone: zwei Sitze pro Kanton, einer pro Halbkanton."}},
+{"heading":"Ein Gesetz bleibt hängen","narration":["Der Nationalrat hat ein Gesetz angenommen. Der Ständerat will aber einen Artikel anders.","Deine Chefin seufzt: «Jetzt geht es hin und her.»"],"challenge":{"prompt":"Was passiert mit dem Gesetz?","options":["Der Nationalrat entscheidet allein, weil er grösser ist.","Das Differenzbereinigungsverfahren beginnt, bis beide Kammern zustimmen.","Der Bundesrat entscheidet den Streit."],"answer":1,"explain":"Beide Kammern sind gleichberechtigt. Unterschiede werden in der Differenzbereinigung beseitigt."}},
+{"heading":"Wahltag im Bundeshaus","narration":["Die Vereinigte Bundesversammlung tritt zusammen. Beide Kammern sitzen gemeinsam im grossen Saal.","Auf der Traktandenliste stehen Wahlen."],"challenge":{"prompt":"Wen wählt die Vereinigte Bundesversammlung?","options":["Die Kantonsregierungen","Die Mitglieder des Nationalrats","Den Bundesrat, den Bundeskanzler und die Bundesrichter"],"answer":2,"explain":"Sie wählt Bundesrat, Bundeskanzler und Bundesrichter. Den Nationalrat wählt das Volk."}},
+{"heading":"Unterschriften auf dem Bundesplatz","narration":["Draussen sammelt eine Gruppe Unterschriften. Sie will einen neuen Artikel in der Bundesverfassung.","Eine Frau fragt dich, wie viele Unterschriften sie braucht."],"challenge":{"prompt":"Was stimmt?","options":["50'000 Unterschriften in 100 Tagen","100'000 Unterschriften","10'000 Unterschriften aus mindestens 8 Kantonen"],"answer":1,"explain":"Eine Volksinitiative braucht 100'000 Unterschriften. 50'000 in 100 Tagen gilt für das fakultative Referendum."}},
+{"heading":"Abstimmungssonntag","narration":["Eine Verfassungsänderung kommt an die Urne. 52 Prozent der Stimmenden sagen Ja.","Aber in der Mehrheit der Kantone überwiegt das Nein."],"challenge":{"prompt":"Ist die Vorlage angenommen?","options":["Nein, denn es braucht Volks- und Ständemehr.","Ja, denn das Volk hat die Mehrheit.","Ja, aber nur in den Kantonen mit Ja-Mehrheit."],"answer":0,"explain":"Verfassungsänderungen brauchen das doppelte Mehr: Volk und Kantone."}}
+]},
+"terms":[
+{"term":"Bundesstaat","definition":"Staat, in dem Bund und Gliedstaaten (Kantone) die Macht teilen. In der Schweiz seit 1848."},
+{"term":"Bundesversammlung","definition":"Das Parlament des Bundes aus Nationalrat und Ständerat."},
+{"term":"Bundesrat","definition":"Die Regierung: sieben Mitglieder, vom Parlament für vier Jahre gewählt, nach dem Kollegialprinzip."},
+{"term":"Bundesgericht","definition":"Oberstes Gericht der Schweiz mit Sitz in Lausanne."},
+{"term":"Volksinitiative","definition":"Volksrecht: Mit 100'000 Unterschriften kann man eine Änderung der Bundesverfassung verlangen."},
+{"term":"Fakultatives Referendum","definition":"Volksrecht: Mit 50'000 Unterschriften in 100 Tagen kommt ein Gesetz vors Volk."},
+{"term":"Ständemehr","definition":"Mehrheit der Kantone. Nötig neben dem Volksmehr bei Verfassungsänderungen."}
+],
+"facts":[
+{"statement":"Der moderne Schweizer Bundesstaat wurde 1848 gegründet.","isTrue":true,"explain":"Er entstand mit der Bundesverfassung von 1848."},
+{"statement":"Der Ständerat hat 200 Sitze.","isTrue":false,"explain":"200 Sitze hat der Nationalrat. Der Ständerat hat 46."},
+{"statement":"Der Bundesrat besteht aus sieben Mitgliedern.","isTrue":true,"explain":"Sieben gleichberechtigte Mitglieder bilden die Regierung."},
+{"statement":"Der Bundespräsident wird für vier Jahre gewählt.","isTrue":false,"explain":"Er wird jedes Jahr neu gewählt. Vier Jahre dauert die Amtszeit des Bundesrats."},
+{"statement":"Das Bundesgericht hat seinen Sitz in Lausanne.","isTrue":true,"explain":"Sitz ist Lausanne; sozialrechtliche Abteilungen sind in Luzern."},
+{"statement":"Das Bundesgericht kann Bundesgesetze für verfassungswidrig erklären und aufheben.","isTrue":false,"explain":"Auf Bundesebene gibt es keine Verfassungsgerichtsbarkeit gegenüber Bundesgesetzen."},
+{"statement":"Für ein fakultatives Referendum braucht es 50'000 Unterschriften in 100 Tagen.","isTrue":true,"explain":"Genau diese Hürde gilt."},
+{"statement":"Der Bundesrat wird direkt vom Volk gewählt.","isTrue":false,"explain":"Die Vereinigte Bundesversammlung wählt den Bundesrat."}
+],
+"quiz":[
+{"question":"Welche drei Staatsebenen hat die Schweiz?","options":["Bezirk, Kanton, Bund","Gemeinde, Kanton, Bund","Gemeinde, Bezirk, Kanton","Region, Kanton, Bund"],"answer":1,"explain":"Gemeinde, Kanton und Bund. Bezirke gelten nicht als eigene Ebene."},
+{"question":"Wie viele Kantone hat die Schweiz?","options":["20","23","26","28"],"answer":2,"explain":"26 Kantone, davon sechs Halbkantone."},
+{"question":"Wie werden die Nationalratssitze verteilt?","options":["Zwei pro Kanton","Nach der Bevölkerung der Kantone, mindestens einer pro Kanton","Nach der Fläche der Kantone","Gleichmässig auf die Parteien"],"answer":1,"explain":"Die 200 Sitze richten sich nach der Bevölkerung; jeder Kanton hat mindestens einen."},
+{"question":"Was bedeutet das Kollegialprinzip?","options":["Der Bundespräsident entscheidet allein.","Jeder Bundesrat entscheidet nur für sein Departement.","Der Bundesrat regiert als gleichberechtigtes Gremium ohne Regierungschef.","Das Parlament führt die Regierung."],"answer":2,"explain":"Der Bundesrat entscheidet gemeinsam; es gibt keinen Regierungschef."},
+{"question":"Welches Organ unterstützt den Bundesrat als Stabsstelle?","options":["Die Bundeskanzlei","Der Ständerat","Das Bundesstrafgericht","Die Kantonsregierung"],"answer":0,"explain":"Die Bundeskanzlei unter dem Bundeskanzler unterstützt den Bundesrat."},
+{"question":"Wann kommt es zu einem obligatorischen Referendum?","options":["Bei jedem neuen Gesetz","Wenn 50'000 Personen unterschreiben","Bei Änderungen der Bundesverfassung","Bei der Wahl des Bundesrats"],"answer":2,"explain":"Verfassungsänderungen müssen immer vors Volk."}
+],
+"cloze":[
+{"sentence":"Der Ständerat hat ___ Sitze.","answer":"46","hint":"Zwei pro Kanton, einer pro Halbkanton"},
+{"sentence":"Die Bundesverfassung wurde 1874 und ___ total revidiert.","answer":"1999","hint":"Kurz vor der Jahrtausendwende"},
+{"sentence":"Der Bundespräsident gilt als «primus inter ___».","answer":"pares","hint":"Lateinisch für «Gleiche»"},
+{"sentence":"Eine Volksinitiative braucht ___ Unterschriften.","answer":"100'000","hint":"Doppelt so viele wie beim Referendum"},
+{"sentence":"Bei Verfassungsänderungen braucht es Volksmehr und ___.","answer":"Ständemehr","hint":"Mehrheit der Kantone"}
+],
+"sequences":[],
+"exam":[
+{"question":"Ein Kanton will ein eigenes Schulgesetz erlassen. Warum darf er das grundsätzlich?","options":["Weil die Kantone alle Kompetenzen haben, die die Verfassung nicht dem Bund zuweist","Weil der Bundesrat es ihm erlaubt hat","Weil Kantone über dem Bund stehen","Weil das Bundesgericht es angeordnet hat"],"answer":0,"explain":"Der Bund hat nur die in der Verfassung genannten Kompetenzen; der Rest liegt bei den Kantonen."},
+{"question":"Ein kleiner Kanton fürchtet, von grossen Kantonen überstimmt zu werden. Welche Einrichtung schützt ihn am stärksten?","options":["Der Nationalrat","Der Ständerat und das Ständemehr","Die Bundeskanzlei","Das fakultative Referendum"],"answer":1,"explain":"Im Ständerat und beim Ständemehr zählt jeder Kanton unabhängig von seiner Grösse."},
+{"question":"Das Parlament verabschiedet ein neues Gesetz. Eine Gruppe ist dagegen. Was kann sie tun?","options":["Eine Volksinitiative gegen das Gesetz einreichen","Beim Bundesgericht die Verfassungswidrigkeit des Gesetzes feststellen lassen","Innert 100 Tagen 50'000 Unterschriften für ein Referendum sammeln","Den Bundesrat abwählen lassen"],"answer":2,"explain":"Das fakultative Referendum ist das Mittel gegen ein Gesetz. Bundesgesetze prüft das Bundesgericht nicht auf Verfassungsmässigkeit."},
+{"question":"Warum ist die Schweiz kein Land mit einem einzelnen Regierungschef?","options":["Weil der Bundespräsident nur repräsentiert und vom Volk gewählt wird","Weil der Bundesrat als Kollegium regiert und der Präsident nur Erster unter Gleichen ist","Weil die Kantone die Regierung stellen","Weil das Parlament die Regierung ist"],"answer":1,"explain":"Der Bundesrat entscheidet gemeinsam; der jährlich gewählte Präsident hat keine Vorrangstellung."},
+{"question":"Welche Aussage zur Gewaltenteilung im Bund ist richtig?","options":["Der Bundesrat wählt die Bundesrichter.","Das Volk wählt den Bundesrat, das Parlament die Richter.","Das Bundesgericht wählt den Bundeskanzler.","Die Vereinigte Bundesversammlung wählt Bundesrat und Bundesrichter."],"answer":3,"explain":"Das Parlament wählt sowohl die Regierung als auch die Bundesrichter."},
+{"question":"Was ist ein Merkmal der Konkordanz in der Schweiz?","options":["Eine knappe Mehrheit regiert allein.","Breite Koalitionen und Kompromisse statt knapper Mehrheiten","Der Bundesrat wird jedes Jahr neu gewählt.","Nur die grösste Partei stellt Bundesräte."],"answer":1,"explain":"Konkordanz setzt auf Kompromiss und breite Einbindung, nicht auf minimale Gewinnerkoalitionen."}
+]
+}]}]}

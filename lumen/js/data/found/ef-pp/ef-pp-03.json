@@ -1,0 +1,279 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Textausschnitt einordnen: Wahlwerk, Gesamtwerk, Epoche",
+    "emoji": "🧭",
+    "summary": "Wie du einen Textausschnitt in drei Schritten verortest: im Wahlwerk, im Gesamtwerk des Autors und in Strömung oder Epoche. Durchgespielt am Beispiel von Rousseaus «Émile».",
+    "sources": [
+      { "kind": "url", "name": "Interpretation schreiben • Wie schreibt man eine Interpretation? · Studyflix", "url": "https://studyflix.de/deutsch/interpretation-schreiben-2822" },
+      { "kind": "url", "name": "Émile oder Über die Erziehung – Wikipedia", "url": "https://de.wikipedia.org/wiki/%C3%89mile_oder_%C3%BCber_die_Erziehung" },
+      { "kind": "url", "name": "Jean-Jacques Rousseau – Wikipedia", "url": "https://de.wikipedia.org/wiki/Jean-Jacques_Rousseau" }
+    ]
+  },
+  "groups": [ {
+    "title": "Einen Textausschnitt einordnen",
+    "blocks": [
+      {
+        "title": "Die Methode: Vom Ausschnitt zum grossen Bild",
+        "emoji": "🔭",
+        "lernziele": ["ef-pp-03"],
+        "sources": [
+          { "source": 1, "location": "Einleitung; Hauptteil: Einordnung in eine Epoche; Schluss" },
+          { "source": 2, "location": "Aufbau (fünf Bücher), Rezeption" },
+          { "source": 3, "location": "Werke, Verhältnis zur Aufklärung" }
+        ],
+        "overview": [
+          "Ein Textausschnitt steht nie allein. Er ist ein **Puzzleteil** aus einem grösseren Werk.",
+          "Einordnen heisst: Du zeigst, wo das Teil hingehört. Zuerst im Wahlwerk selbst. Dann im **Gesamtwerk** des Autors. Dann in seiner Zeit, also Strömung oder Epoche.",
+          "Die Basisangaben kommen früh: Titel, Autor, Erscheinungsjahr, Textsorte, Thema. Die Epoche nennst du, wenn sie bekannt ist.",
+          "Wichtig: Nicht nur aufzählen. Jede Angabe soll **etwas erklären**, zum Beispiel warum der Ausschnitt so argumentiert."
+        ],
+        "intro": {
+          "hook": "Stell dir vor, du findest eine einzelne Seite aus einem Buch auf der Strasse. Wer hat sie geschrieben? Wann? Was kam davor?",
+          "why": "In der Matura bekommst du einen Ausschnitt aus deinem Wahlwerk. Wer ihn richtig verortet, versteht ihn tiefer und kann ihn besser deuten.",
+          "goals": [
+            "Du kannst die Basisangaben zu einem Ausschnitt nennen.",
+            "Du kannst einen Ausschnitt im Aufbau des Wahlwerks verorten.",
+            "Du kannst das Wahlwerk mit anderen Werken des Autors verbinden.",
+            "Du kannst Werk und Autor einer Strömung oder Epoche zuordnen und das begründen."
+          ]
+        },
+        "keyPoints": [
+          "Basisangaben: Titel, Autor, Erscheinungsjahr, Textsorte, Thema bzw. kurze Inhaltsangabe.",
+          "Bei einem Ausschnitt gehört die Einordnung der Textstelle ins Werk dazu.",
+          "Ebene 1 Wahlwerk: Wo im Aufbau steht der Ausschnitt? Welches Thema hat dieser Teil?",
+          "Ebene 2 Gesamtwerk: Welche anderen Werke des Autors hängen damit zusammen?",
+          "Ebene 3 Strömung/Epoche: Entstehungszeit, historischer Kontext, typische Merkmale.",
+          "Nie nur aufzählen, sondern immer gleich deuten. Belege mit Fundstelle angeben."
+        ],
+        "examples": [
+          { "concept": "Basisangaben", "example": "«Émile oder Über die Erziehung», Jean-Jacques Rousseau, 1762, Erziehungsschrift zwischen Abhandlung und Roman." },
+          { "concept": "Einordnung im Wahlwerk", "example": "Ein Ausschnitt über das Glaubensbekenntnis des savoyischen Vikars stammt aus dem vierten Buch des «Émile»." },
+          { "concept": "Einordnung im Gesamtwerk", "example": "Das fünfte Buch des «Émile» greift Gedanken auf, die eng mit Rousseaus «Contrat social» verbunden sind. Beide erschienen 1762." },
+          { "concept": "Einordnung in die Epoche", "example": "Rousseau gilt als einer der führenden Denker der Aufklärung, kritisierte aber auch ihren Fortschrittsglauben." },
+          { "concept": "Epochenbeispiel aus der Literatur", "example": "Goethes «Faust I» (1808) wird als Vertreter der Weimarer Klassik eingeordnet." },
+          { "concept": "Deuten statt aufzählen", "example": "Nicht nur: «Der Émile wurde verboten.» Sondern: «Das Verbot zeigt, wie provokant die Religionskritik im vierten Buch für die Zeit war.»" }
+        ],
+        "story": {
+          "title": "Die Seite ohne Umschlag",
+          "setting": "Matura-Vorbereitung. Deine Lehrerin legt dir eine einzelne kopierte Seite hin, ohne Titel.",
+          "ending": "Du hast die Seite Schritt für Schritt verortet: im Werk, im Gesamtwerk, in der Epoche. Jetzt ist sie kein loses Blatt mehr.",
+          "scenes": [
+            {
+              "heading": "Die Basisangaben",
+              "narration": ["Unten auf der Seite steht klein: Rousseau, «Émile», 1762.", "Du weisst: Zuerst kommen die Basisangaben. Titel, Autor, Erscheinungsjahr, Textsorte, Thema."],
+              "challenge": { "prompt": "Was gehört NICHT zu den Basisangaben am Anfang?", "options": ["Erscheinungsjahr", "Textsorte", "Deine ausführliche persönliche Bewertung des Werks"], "answer": 2, "explain": "Bewertungen gehören nicht in die Basisangaben. Am Anfang stehen Titel, Autor, Jahr, Textsorte und Thema.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Wo im Buch?",
+              "narration": ["Auf der Seite spricht ein Geistlicher über natürliche Religion, Vernunft und Gewissen.", "Du erinnerst dich: Das Glaubensbekenntnis des savoyischen Vikars steht im vierten Buch."],
+              "challenge": { "prompt": "Welche Ebene der Einordnung hast du gerade gemacht?", "options": ["Einordnung in die Epoche", "Einordnung im Wahlwerk", "Einordnung im Gesamtwerk"], "answer": 1, "explain": "Du hast die Stelle im Aufbau des Werks selbst verortet: Ebene Wahlwerk.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Andere Werke des Autors",
+              "narration": ["Im selben Jahr 1762 erschien auch Rousseaus «Contrat social».", "Beide Bücher wurden in Genf verbrannt. Das fünfte Buch des «Émile» hängt eng mit dem «Contrat social» zusammen."],
+              "challenge": { "prompt": "Welche Ebene ist das?", "options": ["Gesamtwerk", "Wahlwerk", "Textsorte"], "answer": 0, "explain": "Du verbindest das Wahlwerk mit anderen Werken desselben Autors: Ebene Gesamtwerk.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Epoche",
+              "narration": ["Rousseau arbeitete an der «Encyclopédie» von Diderot und d'Alembert mit.", "Er gehört zu den führenden Denkern der Aufklärung. Gleichzeitig kritisierte er den Fortschrittsglauben und den Vorrang der Vernunft."],
+              "challenge": { "prompt": "Wie ordnest du Rousseau am genauesten ein?", "options": ["Als Gegner von allem, was mit Aufklärung zu tun hat", "Als Aufklärer, der zugleich zentrale Annahmen der Aufklärung kritisierte", "Als Vertreter der Weimarer Klassik"], "answer": 1, "explain": "Rousseau war Teil der Aufklärung und zugleich ihr Kritiker. Eine gute Einordnung zeigt beides.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Deuten statt aufzählen",
+              "narration": ["Du schreibst: «Der Émile wurde 1762 verboten.» Deine Lehrerin fragt: «Und was folgt daraus für die Stelle?»", "Du ergänzt: Der Hauptanstoss war gerade der Abschnitt des Vikars. Das zeigt, wie herausfordernd die Stelle für ihre Zeit war."],
+              "challenge": { "prompt": "Was macht deine Einordnung stark?", "options": ["Möglichst viele Jahreszahlen aneinanderreihen", "Jede Angabe mit der Bedeutung für den Ausschnitt verbinden", "Lange Zitate ohne Erklärung einfügen"], "answer": 1, "explain": "Studyflix betont: Punkte nie einfach aufzählen, sondern immer gleich deuten.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Wahlwerk", "definition": "Das Werk, das du für die Prüfung gewählt hast und aus dem der Ausschnitt stammt." },
+          { "term": "Textausschnitt", "definition": "Ein Teil aus einem grösseren Werk, der im Werkzusammenhang eingeordnet werden muss." },
+          { "term": "Gesamtwerk", "definition": "Alle Werke eines Autors; zeigt, wie das Wahlwerk mit seinen anderen Schriften zusammenhängt." },
+          { "term": "Epoche", "definition": "Zeitabschnitt mit typischen Merkmalen; zur Einordnung gehören Entstehungszeit, historischer Kontext und Merkmale." },
+          { "term": "Basisangaben", "definition": "Titel, Autor, Erscheinungsjahr, Textsorte und Thema bzw. kurze Inhaltsangabe." },
+          { "term": "Textsorte", "definition": "Die Art des Textes, z. B. Abhandlung, Roman oder Briefroman." },
+          { "term": "Deutungshypothese", "definition": "Eine begründete Vermutung über die Bedeutung des Textes, die mit Textstellen belegt werden muss." },
+          { "term": "Fundstelle", "definition": "Die genaue Stelle im Text, an der ein Zitat oder Beleg steht." }
+        ],
+        "facts": [
+          { "statement": "Zu den Basisangaben gehören Titel, Autor, Erscheinungsjahr, Textsorte und Thema.", "isTrue": true, "explain": "Diese Angaben führen den Leser zum Text hin." },
+          { "statement": "Bei einem Textausschnitt muss man die Textstelle nicht im Werk verorten.", "isTrue": false, "explain": "Gerade bei Ausschnitten gehört die Einordnung der Textstelle dazu." },
+          { "statement": "Zur Einordnung in eine Epoche gehören Entstehungszeit, historischer Kontext und Merkmale der Epoche.", "isTrue": true, "explain": "So beschreibt Studyflix die Epocheneinordnung." },
+          { "statement": "Es reicht, die Einordnungspunkte aufzuzählen.", "isTrue": false, "explain": "Die Punkte sollen nie einfach aufgezählt, sondern immer gleich gedeutet werden." },
+          { "statement": "«Émile» und «Contrat social» erschienen beide 1762.", "isTrue": true, "explain": "Beide Werke Rousseaus stammen aus dem Jahr 1762." },
+          { "statement": "Rousseau lehnte die Aufklärung vollständig ab und hatte nichts mit ihr zu tun.", "isTrue": false, "explain": "Er war einer ihrer führenden Denker und arbeitete an der «Encyclopédie» mit, kritisierte aber zentrale Annahmen." },
+          { "statement": "Das Glaubensbekenntnis des savoyischen Vikars steht im ersten Buch des «Émile».", "isTrue": false, "explain": "Es steht im vierten Buch." },
+          { "statement": "Eine Deutungshypothese ist eine Vermutung, die man mit Textstellen belegen muss.", "isTrue": true, "explain": "Sie ist keine feste Wahrheit." },
+          { "statement": "Goethes «Faust I» wird als Beispiel für die Weimarer Klassik genannt.", "isTrue": true, "explain": "Studyflix nutzt «Faust I» (1808) als Beispiel für eine Epocheneinordnung." },
+          { "statement": "Lange Zitatblöcke ohne Erklärung machen eine Einordnung besonders überzeugend.", "isTrue": false, "explain": "Zitate brauchen Fundstelle und Erklärung." }
+        ],
+        "quiz": [
+          { "question": "Welche drei Ebenen nennt das Lernziel für die Einordnung?", "options": ["Wahlwerk, Gesamtwerk, Strömung oder Epoche", "Satz, Absatz, Kapitel", "Autor, Verlag, Auflage", "Einleitung, Hauptteil, Schluss"], "answer": 0, "explain": "Der Ausschnitt wird im Wahlwerk, im Gesamtwerk und in Strömung oder Epoche verortet." },
+          { "question": "Was gehört zur Einordnung in eine Epoche?", "options": ["Nur der Name der Epoche", "Entstehungszeit, historischer Kontext und Merkmale der Epoche", "Die Anzahl Seiten des Werks", "Der Preis der Erstausgabe"], "answer": 1, "explain": "Diese drei Elemente nennt Studyflix." },
+          { "question": "Du zeigst, dass das fünfte Buch des «Émile» mit dem «Contrat social» zusammenhängt. Welche Ebene ist das?", "options": ["Epoche", "Wahlwerk", "Gesamtwerk", "Textsorte"], "answer": 2, "explain": "Verbindung zu anderen Werken desselben Autors = Gesamtwerk." },
+          { "question": "Was ist der häufigste Fehler beim Einordnen?", "options": ["Zu kurze Basisangaben", "Punkte nur aufzählen, ohne sie zu deuten", "Die Epoche zu nennen", "Fundstellen anzugeben"], "answer": 1, "explain": "Einordnung soll immer etwas über den Ausschnitt erklären." },
+          { "question": "Wann nennt man laut Studyflix die Epoche schon in der Einleitung?", "options": ["Nie", "Immer, auch wenn sie unklar ist", "Wenn sie bekannt ist", "Nur bei Gedichten"], "answer": 2, "explain": "In der Einleitung steht die Epoche «wenn bekannt»." },
+          { "question": "Woran erkennst du, dass ein Ausschnitt aus dem vierten Buch des «Émile» stammt?", "options": ["Er handelt von der Säuglingszeit", "Er handelt von Pubertät, Mitleid oder dem savoyischen Vikar", "Er handelt von Sophies Heirat", "Er handelt vom Schreinerhandwerk"], "answer": 1, "explain": "Pubertät, erste Gefühle, Mitleid und das Bekenntnis des Vikars gehören ins vierte Buch." }
+        ],
+        "cloze": [
+          { "sentence": "Bei einem Textausschnitt gehört die ___ der Textstelle zur Einleitung.", "answer": "Einordnung", "hint": "Das Verb dazu heisst «einordnen»." },
+          { "sentence": "Die Verbindung des Wahlwerks mit anderen Schriften des Autors nennt man Einordnung ins ___.", "answer": "Gesamtwerk", "hint": "Alle Werke eines Autors." },
+          { "sentence": "Zur Epocheneinordnung gehören Entstehungszeit, historischer ___ und Merkmale der Epoche.", "answer": "Kontext", "hint": "Das Umfeld der Zeit." },
+          { "sentence": "Die Einordnungspunkte soll man nie nur aufzählen, sondern immer gleich ___.", "answer": "deuten", "hint": "Interpretieren." },
+          { "sentence": "Zitate gibt man immer mit ___ an.", "answer": "Fundstelle", "hint": "Wo steht es genau?" },
+          { "sentence": "Rousseaus «Émile» erschien im Jahr ___.", "answer": "1762", "hint": "Gleiches Jahr wie der «Contrat social»." }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Schritte der Einordnung vom Kleinen zum Grossen.", "items": ["Basisangaben nennen (Titel, Autor, Jahr, Textsorte, Thema)", "Ausschnitt im Aufbau des Wahlwerks verorten", "Wahlwerk mit anderen Werken des Autors verbinden", "Werk einer Strömung oder Epoche zuordnen und begründen"] }
+        ],
+        "exam": [
+          { "question": "Ein Ausschnitt aus dem «Émile» kritisiert offenbarte Religion. Welche Einordnung ist am stärksten?", "options": ["«Der Text ist von 1762.»", "«Die Stelle gehört zum Bekenntnis des savoyischen Vikars im vierten Buch; genau dieser Teil war der Hauptgrund für das Verbot des Werks.»", "«Rousseau war Genfer.»", "«Das Buch hat fünf Teile.»"], "answer": 1, "explain": "Sie verortet die Stelle und erklärt ihre Bedeutung im Kontext." },
+          { "question": "Warum ist Rousseau schwer nur einer einzigen Strömung zuzuordnen?", "options": ["Weil er keine Bücher schrieb", "Weil er Aufklärer war und zugleich Fortschrittsglauben und Vorrang der Vernunft kritisierte", "Weil er im 20. Jahrhundert lebte", "Weil er nur Musik komponierte"], "answer": 1, "explain": "Er war Teil der Aufklärung und ihr Kritiker; seine Natur- und Selbstbeschreibungen gelten zudem als Vorläufer der Romantik." },
+          { "question": "Welcher Satz verbindet Wahlwerk und Gesamtwerk korrekt?", "options": ["«Émile» und «Contrat social» erschienen 1762 und wurden beide in Genf verbrannt.", "«Émile» erschien vor dem ersten Discours.", "«Julie» ist das letzte Buch des «Émile».", "Die «Confessions» erschienen 1750."], "answer": 0, "explain": "Beide Werke stammen von 1762 und wurden in Genf verbrannt." },
+          { "question": "Ein Mitschüler schreibt nur: «Aufklärung, 18. Jahrhundert, Frankreich.» Was fehlt?", "options": ["Nichts, das reicht", "Die Begründung, welche Merkmale der Epoche sich im Ausschnitt zeigen", "Der Verlag", "Die Seitenzahl des Buchs"], "answer": 1, "explain": "Einordnung braucht Deutung: Merkmale am Text zeigen." },
+          { "question": "Welches Merkmal passt zu Rousseaus Geschichtsbild?", "options": ["Geschichte als ständiger Fortschritt", "Geschichte als Verfallsprozess, in dem Vernunft und Verbesserungsstreben Ungleichheit und Abhängigkeit erzeugen", "Geschichte als Kreislauf ohne Veränderung", "Geschichte spielt bei ihm keine Rolle"], "answer": 1, "explain": "So beschreibt Wikipedia Rousseaus Sicht." },
+          { "question": "Welche Einordnung passt zu einer Stelle, in der Émile durch die natürlichen Folgen seines Handelns lernt?", "options": ["Fünftes Buch, Sophie", "Zweites Buch, Selbstbelehrung statt Strafe", "Viertes Buch, Vikar", "Gar nicht im «Émile»"], "answer": 1, "explain": "Selbstbelehrung durch natürliche Folgen ist Thema des zweiten Buchs." },
+          { "question": "Was gehört in die Einleitung, was eher in den Hauptteil?", "options": ["Basisangaben in die Einleitung, ausführliche Epocheneinordnung mit Merkmalen in den Hauptteil", "Alles in den Schluss", "Epochenmerkmale in die Einleitung, Titel in den Hauptteil", "Die Deutungshypothese gar nicht"], "answer": 0, "explain": "Studyflix: Epoche in der Einleitung kurz (wenn bekannt), die ausführliche Einordnung im Hauptteil." },
+          { "question": "Welche Wirkung des «Émile» kannst du nennen, um seine Bedeutung über die Epoche hinaus zu zeigen?", "options": ["Er beeinflusste Pestalozzi, Herbart und Fröbel und gilt als Vorläufer der Reformpädagogik.", "Er wurde nie gelesen.", "Er war ein Kochbuch.", "Er wurde erst im 20. Jahrhundert geschrieben."], "answer": 0, "explain": "Laut Wikipedia löste er eine «Revolution in der Pädagogik» aus." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Durchgespielt: Rousseaus «Émile» einordnen",
+        "emoji": "🌿",
+        "lernziele": ["ef-pp-03"],
+        "sources": [
+          { "source": 2, "location": "Inhalt der fünf Bücher, Grundgedanken, Rezeption, Wirkung" },
+          { "source": 3, "location": "Leben, Werke, Verhältnis zur Aufklärung, Wirkung" }
+        ],
+        "overview": [
+          "Rousseaus «Émile oder Über die Erziehung» erschien **1762**. Es ist sein pädagogisches Hauptwerk.",
+          "Es mischt Abhandlung und romanhafte Erzählung. Der Erzieher begleitet das Waisenkind Émile von der Geburt bis zur Heirat mit Sophie. Das Werk hat **fünf Bücher**.",
+          "Im Gesamtwerk steht es neben den beiden Discours (1750, 1755), dem Briefroman «Julie» (1761) und dem «Contrat social» (1762).",
+          "Epoche: Rousseau war ein führender Kopf der **Aufklärung** und zugleich ihr Kritiker."
+        ],
+        "intro": {
+          "hook": "Ein Buch über Kindererziehung wurde verboten, verbrannt, und sein Autor musste fliehen. Warum?",
+          "why": "Wer den Aufbau und das Umfeld des «Émile» kennt, kann jeden Ausschnitt daraus schnell und sicher verorten.",
+          "goals": [
+            "Du kannst die fünf Bücher des «Émile» mit ihren Themen nennen.",
+            "Du kannst den «Émile» mit Rousseaus anderen Werken verbinden.",
+            "Du kannst Rousseau in der Aufklärung verorten und seine Kritik an ihr erklären.",
+            "Du kannst die Wirkung des «Émile» auf spätere Pädagogik nennen."
+          ]
+        },
+        "keyPoints": [
+          "Buch 1: Säuglingszeit, Leben auf dem Land, Sprache ohne Drill.",
+          "Buch 2: Selbstbelehrung durch natürliche Folgen statt Strafe; Kritik am traditionellen Lernstoff.",
+          "Buch 3: Lernen durch Beobachtung und Experimente, Schreinerlehre, Frage «Wozu ist das gut?».",
+          "Buch 4: Pubertät, Mitleid, Bekenntnis des savoyischen Vikars zur natürlichen Religion.",
+          "Buch 5: Sophie und Mädchenerziehung, Reisen, Gesellschaftsvertrag, Heirat.",
+          "Grundideen: Eigenwert der Kindheit, negative Erziehung, drei Lehrer (Natur, Menschen, Dinge).",
+          "1762 verurteilt, verboten und in Genf und Paris verbrannt; Rousseau floh.",
+          "Wirkung: Pestalozzi, Herbart, Fröbel; Vorläufer von Reform-, Erlebnis- und antiautoritärer Pädagogik."
+        ],
+        "examples": [
+          { "concept": "Eigenwert der Kindheit", "example": "Kindheit ist eine vollwertige Lebensphase, nicht nur Vorbereitung auf das Erwachsensein." },
+          { "concept": "Negative Erziehung", "example": "Früh soll das Kind vor Laster und Irrtum geschützt werden, statt Tugend eingetrichtert zu bekommen. Moralische Belehrung beginnt erst um das 12. Lebensjahr." },
+          { "concept": "Drei Lehrer", "example": "Natur, Menschen und Dinge erziehen das Kind. Ihr Einfluss soll im Gleichgewicht sein." },
+          { "concept": "Lernen durch Erfahrung", "example": "Im dritten Buch lernt Émile Naturkunde und Geografie durch Beobachtung und Experimente und macht eine Schreinerlehre." },
+          { "concept": "Gesamtwerk: Zivilisationskritik", "example": "Schon der erste Discours (1750) argumentiert, dass Wissenschaften und Künste die Sitten nicht verbessert haben." },
+          { "concept": "Rezeption", "example": "Der Verleger liess eine entschärfte Fassung, den «Emile chrétien» (1764), herstellen, die Rousseau ablehnte." }
+        ],
+        "story": {
+          "title": "Ein Ausschnitt aus dem «Émile»",
+          "setting": "Mündliche Matura. Du ziehst einen Ausschnitt aus deinem Wahlwerk, Rousseaus «Émile».",
+          "ending": "Du hast die Stelle im Buch, im Gesamtwerk und in der Aufklärung verortet. Die Expertin nickt.",
+          "scenes": [
+            {
+              "heading": "Welches Buch?",
+              "narration": ["Im Ausschnitt lernt das Kind nicht durch Strafe. Es erlebt die natürlichen Folgen seines eigenen Handelns.", "Du erkennst das Prinzip der Selbstbelehrung."],
+              "challenge": { "prompt": "Aus welchem Buch stammt der Ausschnitt am wahrscheinlichsten?", "options": ["Buch 2", "Buch 4", "Buch 5"], "answer": 0, "explain": "Selbstbelehrung durch natürliche Folgen statt Strafe ist Thema des zweiten Buchs.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Grundidee dahinter",
+              "narration": ["Die Expertin fragt nach dem Prinzip hinter der Stelle.", "Du erklärst: Früh geht es darum, das Kind vor Laster und Irrtum zu schützen, nicht Tugend zu lehren."],
+              "challenge": { "prompt": "Wie heisst dieses Prinzip?", "options": ["Positive Erziehung", "Negative Erziehung", "Strafpädagogik"], "answer": 1, "explain": "Rousseau nennt das negative Erziehung. Moralische Belehrung beginnt erst um das 12. Lebensjahr.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Ins Gesamtwerk",
+              "narration": ["Du verbindest: Schon in den Discours von 1750 und 1755 kritisiert Rousseau Zivilisation und Gesellschaft.", "Der zweite Discours führt Ungleichheit auf Privateigentum und Arbeitsteilung zurück."],
+              "challenge": { "prompt": "Welcher Gedanke verbindet den «Émile» mit den Discours?", "options": ["Begeisterung für den Fortschritt der Zivilisation", "Gegensatz zwischen Naturzustand und verderblicher Gesellschaft", "Lob des Adels"], "answer": 1, "explain": "Rousseau stellt dem Naturzustand die verderblichen Wirkungen der Gesellschaft gegenüber; der «Émile» setzt auf naturgemässe Erziehung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Das Schwesterwerk",
+              "narration": ["Im selben Jahr erschien der «Contrat social» mit der Idee der volonté générale.", "Im fünften Buch des «Émile» wird der Gesellschaftsvertrag besprochen."],
+              "challenge": { "prompt": "Welches Werk erschien im selben Jahr wie der «Émile»?", "options": ["«Julie ou La Nouvelle Héloïse»", "«Du contrat social»", "«Les Confessions»"], "answer": 1, "explain": "Beide erschienen 1762. «Julie» kam 1761, die «Confessions» erst nach Rousseaus Tod.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Epoche",
+              "narration": ["Rousseau schrieb an der «Encyclopédie» mit. Er stritt aber mit vielen Aufklärern: Er kritisierte den Fortschrittsglauben und verteidigte den Glauben an Gott."],
+              "challenge": { "prompt": "Wie ordnest du ihn ein?", "options": ["Aufklärer und zugleich Kritiker der Aufklärung", "Reiner Romantiker des 19. Jahrhunderts", "Vertreter des Mittelalters"], "answer": 0, "explain": "Er gehört zu den führenden Aufklärern und kritisierte zugleich zentrale Annahmen der Aufklärung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Wirkung",
+              "narration": ["Zum Schluss fragt die Expertin nach der Bedeutung des Werks.", "Du nennst: Es löste eine «Revolution in der Pädagogik» aus und prägte Pädagogen des 19. Jahrhunderts."],
+              "challenge": { "prompt": "Wen beeinflusste der «Émile» laut Quelle?", "options": ["Pestalozzi, Herbart und Fröbel", "Platon und Aristoteles", "Niemanden"], "answer": 0, "explain": "Pestalozzi, Herbart und Fröbel werden genannt; dazu gilt das Werk als Vorläufer der Reformpädagogik.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Émile oder Über die Erziehung", "definition": "Rousseaus pädagogisches Hauptwerk von 1762, in fünf Büchern; Mischung aus Abhandlung und romanhafter Erzählung." },
+          { "term": "Negative Erziehung", "definition": "Frühe Erziehung schützt vor Laster und Irrtum, statt Tugend zu lehren." },
+          { "term": "Eigenwert der Kindheit", "definition": "Kindheit gilt als vollwertige Lebensphase, nicht nur als Vorbereitung." },
+          { "term": "Selbstbelehrung", "definition": "Lernen durch die natürlichen Folgen des eigenen Handelns statt durch Strafe (zweites Buch)." },
+          { "term": "Savoyischer Vikar", "definition": "Figur im vierten Buch; sein Bekenntnis vertritt eine natürliche Religion aus Vernunft und Gewissen und war der Hauptanlass für das Verbot." },
+          { "term": "Naturzustand", "definition": "Bei Rousseau der natürliche Zustand des Menschen, dem er die verderblichen Wirkungen der Gesellschaft gegenüberstellt." },
+          { "term": "Volonté générale", "definition": "Der Gemeinwille; Schlüsselbegriff aus Rousseaus politischer Philosophie im «Contrat social»." },
+          { "term": "Aufklärung", "definition": "Epoche, zu deren führenden Denkern Rousseau gehört; er kritisierte jedoch ihren Fortschrittsglauben und den Vorrang der Vernunft." }
+        ],
+        "facts": [
+          { "statement": "Der «Émile» erschien 1762.", "isTrue": true, "explain": "Er ist Rousseaus pädagogisches Hauptwerk von 1762." },
+          { "statement": "Der «Émile» besteht aus drei Büchern.", "isTrue": false, "explain": "Er hat fünf Bücher." },
+          { "statement": "Das Bekenntnis des savoyischen Vikars war der Hauptgrund für das Verbot.", "isTrue": true, "explain": "Die Religionskritik dieses Abschnitts löste die grösste Kontroverse aus." },
+          { "statement": "Nach Rousseau beginnt die moralische Belehrung schon im Säuglingsalter.", "isTrue": false, "explain": "Sie beginnt erst um das 12. Lebensjahr." },
+          { "statement": "Rousseau wurde in Genf geboren.", "isTrue": true, "explain": "Er kam am 28. Juni 1712 in Genf zur Welt." },
+          { "statement": "Der erste Discours (1750) lobt Wissenschaften und Künste als Verbesserer der Sitten.", "isTrue": false, "explain": "Er argumentiert, dass sie die Sitten nicht verbessert haben." },
+          { "statement": "Rousseau arbeitete an der «Encyclopédie» von Diderot und d'Alembert mit.", "isTrue": true, "explain": "Das zeigt seine Nähe zur Aufklärung." },
+          { "statement": "Rousseau teilte vollständig den Fortschrittsglauben der Aufklärung.", "isTrue": false, "explain": "Er sah Geschichte eher als Verfall und kritisierte den Fortschrittsglauben." },
+          { "statement": "Im fünften Buch geht es um Sophie und die Mädchenerziehung.", "isTrue": true, "explain": "Dort wird Frauen eine andere Rolle zugeschrieben; das Buch endet mit der Heirat." },
+          { "statement": "Der «Émile» hatte keinen Einfluss auf spätere Pädagogen.", "isTrue": false, "explain": "Er prägte Pestalozzi, Herbart und Fröbel." }
+        ],
+        "quiz": [
+          { "question": "Welche drei «Lehrer» erziehen das Kind nach Rousseau?", "options": ["Eltern, Schule, Kirche", "Natur, Menschen, Dinge", "Bücher, Lehrer, Freunde", "Staat, Familie, Arbeit"], "answer": 1, "explain": "Natur, Menschen und Dinge; ihr Einfluss soll ausgeglichen sein." },
+          { "question": "Was lernt Émile im dritten Buch?", "options": ["Durch Beobachtung und Experimente, dazu eine Schreinerlehre", "Latein und Griechisch auswendig", "Nichts, er schläft", "Er heiratet Sophie"], "answer": 0, "explain": "Praxis und Anschauung stehen im Zentrum; er fragt «Wozu ist das gut?»." },
+          { "question": "Was passierte 1762 mit dem «Émile»?", "options": ["Er wurde zur Schullektüre in Frankreich", "Er wurde verurteilt, verboten und verbrannt", "Er wurde nicht gedruckt", "Er gewann einen Preis"], "answer": 1, "explain": "Sorbonne und Pariser Parlament verurteilten ihn; Exemplare wurden in Genf und Paris verbrannt." },
+          { "question": "Welches Werk ist ein Briefroman von 1761?", "options": ["«Du contrat social»", "«Julie ou La Nouvelle Héloïse»", "«Émile»", "«Les Confessions»"], "answer": 1, "explain": "«Julie» war ein grosser Erfolg." },
+          { "question": "Worauf führt der zweite Discours (1755) die Ungleichheit zurück?", "options": ["Auf Gottes Willen", "Auf Privateigentum und Arbeitsteilung", "Auf Erziehung in der Schule", "Auf das Klima"], "answer": 1, "explain": "So fasst Wikipedia den Discours über die Ungleichheit zusammen." },
+          { "question": "Wo fand Rousseau nach der Flucht Asyl?", "options": ["Im preussisch regierten Neuenburg, in Môtiers", "In London", "In Wien", "In Rom"], "answer": 0, "explain": "Nach der Ausweisung aus Yverdon kam er nach Môtiers im preussisch regierten Neuenburg." },
+          { "question": "Als Vorläufer welcher Strömung gelten Rousseaus autobiografische und Naturschriften?", "options": ["Romantik", "Barock", "Realismus", "Naturalismus"], "answer": 0, "explain": "Etwa die «Rêveries» gelten als Vorläufer der Romantik." }
+        ],
+        "cloze": [
+          { "sentence": "Der «Émile» besteht aus ___ Büchern.", "answer": "fünf", "hint": "Eine Hand voll." },
+          { "sentence": "Frühe Erziehung soll vor Laster schützen; Rousseau nennt das ___ Erziehung.", "answer": "negative", "hint": "Gegenteil von positiv." },
+          { "sentence": "Das Bekenntnis des savoyischen ___ steht im vierten Buch.", "answer": "Vikars", "hint": "Ein Geistlicher." },
+          { "sentence": "Im selben Jahr wie der «Émile» erschien der «Contrat ___».", "answer": "social", "hint": "Gesellschaftsvertrag auf Französisch." },
+          { "sentence": "Rousseau arbeitete an der «___» von Diderot und d'Alembert mit.", "answer": "Encyclopédie", "hint": "Das grosse Wissenswerk der Aufklärung." },
+          { "sentence": "Der «Émile» beeinflusste unter anderem Pestalozzi, Herbart und ___.", "answer": "Fröbel", "hint": "Beginnt mit F." }
+        ],
+        "sequences": [
+          { "prompt": "Ordne Rousseaus Werke nach Erscheinungsjahr.", "items": ["Discours über die Wissenschaften und Künste (1750)", "Discours über die Ungleichheit (1755)", "Julie ou La Nouvelle Héloïse (1761)", "Les Confessions (postum, 1782–1790)"] },
+          { "prompt": "Ordne die Themen den Büchern 1 bis 5 des «Émile» zu (in Reihenfolge).", "items": ["Säuglingszeit auf dem Land", "Selbstbelehrung durch natürliche Folgen", "Beobachtung, Experimente, Schreinerlehre", "Pubertät, Mitleid, savoyischer Vikar", "Sophie, Reisen, Heirat"] }
+        ],
+        "exam": [
+          { "question": "Ein Ausschnitt beschreibt, wie Émile als Jugendlicher Mitleid entwickelt und Plutarchs Biografien liest. Wo ordnest du ihn ein?", "options": ["Buch 1", "Buch 3", "Buch 4", "Buch 5"], "answer": 2, "explain": "Pubertät, Mitleid und Plutarch gehören ins vierte Buch." },
+          { "question": "Warum passt der «Émile» gut zu Rousseaus Zivilisationskritik im Gesamtwerk?", "options": ["Weil er die Gesellschaft als Vorbild der Erziehung feiert", "Weil er Erziehung nach der Natur gegen verderbliche gesellschaftliche Einflüsse setzt", "Weil er Strafen fordert", "Weil er nur von Mädchen handelt"], "answer": 1, "explain": "Der Gegensatz Natur vs. Gesellschaft verbindet «Émile» mit den Discours." },
+          { "question": "Welche Aussage über Rousseau und die Aufklärung ist korrekt?", "options": ["Er stand ausserhalb der Aufklärung", "Er war führender Aufklärer, kritisierte aber Fortschrittsglauben und Vorrang der Vernunft und verteidigte den Gottesglauben", "Er war Atheist wie alle Aufklärer", "Er lebte erst nach der Französischen Revolution"], "answer": 1, "explain": "Er starb 1778 und war zugleich Teil und Kritiker der Aufklärung." },
+          { "question": "Welche Folge hatte der Abschnitt des savoyischen Vikars?", "options": ["Der Verleger druckte das Buch unverändert weiter", "Er war der Hauptanstoss für Verurteilung und Verbot; später entstand eine entschärfte Fassung «Emile chrétien»", "Rousseau wurde dafür geehrt", "Er wurde gestrichen, bevor das Buch erschien"], "answer": 1, "explain": "Die natürliche Religion widersprach der offenbarten Religion." },
+          { "question": "Ein Ausschnitt diskutiert die Rolle der Frau und die Erziehung von Mädchen. Wie ordnest du ein?", "options": ["Buch 2, Selbstbelehrung", "Buch 5, Sophie; dort wird Frauen eine andere Rolle zugeschrieben", "Buch 3, Schreinerlehre", "Buch 1, Säuglingszeit"], "answer": 1, "explain": "Die Mädchenerziehung ist Thema des fünften Buchs." },
+          { "question": "Welche spätere Strömung gilt NICHT als vom «Émile» vorbereitet laut Quelle?", "options": ["Reformpädagogik", "Erlebnispädagogik", "Antiautoritäre Erziehung", "Scholastik"], "answer": 3, "explain": "Genannt werden Reform-, Erlebnis-, Anschauungspädagogik und antiautoritäre Erziehung." },
+          { "question": "Warum ist das Jahr 1762 für die Einordnung des «Émile» besonders aufschlussreich?", "options": ["Weil Rousseau da geboren wurde", "Weil auch der «Contrat social» erschien und beide Werke verboten bzw. in Genf verbrannt wurden", "Weil die Französische Revolution begann", "Weil «Julie» erschien"], "answer": 1, "explain": "Beide Werke zeigen gemeinsam Rousseaus politisch-pädagogisches Denken." },
+          { "question": "Welche Einordnung zeigt am besten die Bedeutung des «Émile» nach der Französischen Revolution?", "options": ["Er wurde in Debatten über öffentliche Erziehung oft zitiert", "Er wurde vergessen", "Er wurde nur in Genf gelesen", "Er wurde zum Gesetz"], "answer": 0, "explain": "Bis Ende des 18. Jahrhunderts gab es zahlreiche Ausgaben; nach der Revolution wurde er in Bildungsdebatten zitiert." },
+          { "question": "Welche Textsorte beschreibt den «Émile» am genauesten?", "options": ["Reines Gedicht", "Mischung aus Abhandlung und romanhafter Erziehungserzählung", "Drama in fünf Akten", "Zeitungsartikel"], "answer": 1, "explain": "Ein Erzieher begleitet Émile von Geburt bis Heirat; dazwischen stehen theoretische Überlegungen." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

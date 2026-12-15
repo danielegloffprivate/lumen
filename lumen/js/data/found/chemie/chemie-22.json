@@ -1,0 +1,209 @@
+{
+  "format": "lumen-pack",
+  "version": 2,
+  "topic": {
+    "title": "Die Wirkung eines Katalysators",
+    "emoji": "⚗️",
+    "summary": "Ein Katalysator beschleunigt eine Reaktion, weil er einen anderen Reaktionsweg mit kleinerer Aktivierungsenergie öffnet. Er wird dabei nicht verbraucht und verschiebt das Gleichgewicht nicht.",
+    "sources": [
+      { "kind": "url", "name": "Katalysator – Wikipedia", "url": "https://de.wikipedia.org/wiki/Katalysator" },
+      { "kind": "url", "name": "Katalysator • einfach erklärt: Funktion, Bedeutung · Studyflix", "url": "https://studyflix.de/chemie-und-medizin/katalysator-2896" }
+    ]
+  },
+  "groups": [
+    {
+      "title": "Wie ein Katalysator wirkt",
+      "blocks": [
+        {
+          "title": "Katalysator: anderer Weg, tiefere Schwelle",
+          "emoji": "⛰️",
+          "lernziele": ["chemie-22"],
+          "sources": [
+            { "source": 1, "location": "Abschnitte Wirkungsweise, Selektivität, Beispiele" },
+            { "source": 2, "location": "Was ist ein Katalysator? / Wie funktioniert ein Katalysator? / Eigenschaften / Bedeutung" }
+          ],
+          "overview": [
+            "Viele Reaktionen geben Energie frei und laufen trotzdem kaum ab. Der Grund ist die **Aktivierungsenergie**: eine Energieschwelle, die die Teilchen zuerst überwinden müssen.",
+            "Ein **Katalysator** senkt diese Schwelle. Er macht das, indem er selbst mitreagiert: Er bindet kurz an einen Ausgangsstoff und bildet ein Zwischenprodukt. Daraus entsteht das Produkt, und der Katalysator wird wieder frei.",
+            "Die Reaktion nimmt also einen **anderen Reaktionsweg**. Jeder Teilschritt auf diesem Weg hat eine kleinere Schwelle als die ursprüngliche Reaktion. Darum läuft sie schneller.",
+            "Was der Katalysator nicht ändert: die Energie von Edukten und Produkten. Die **Reaktionsenthalpie** bleibt gleich, und auch die Lage des Gleichgewichts. Hin- und Rückreaktion werden gleich stark beschleunigt. Das Gleichgewicht stellt sich nur schneller ein."
+          ],
+          "intro": {
+            "hook": "Wasserstoff und Sauerstoff können jahrelang gemischt nebeneinander liegen. Halte ein Stück Platin hinein, und sie reagieren sofort zu Wasser. Was macht das Platin?",
+            "why": "Rund 80 % aller chemischen Produkte durchlaufen bei ihrer Herstellung mindestens einen katalytischen Schritt. Auch fast alle Reaktionen in deinem Körper laufen nur dank Enzymen.",
+            "goals": [
+              "Du kannst erklären, warum ein Katalysator eine Reaktion beschleunigt.",
+              "Du kannst den katalysierten und den unkatalysierten Weg im Energiediagramm vergleichen.",
+              "Du kannst begründen, warum ein Katalysator weder die Reaktionsenthalpie noch das Gleichgewicht ändert.",
+              "Du kannst homogene und heterogene Katalyse unterscheiden und Beispiele nennen."
+            ]
+          },
+          "keyPoints": [
+            "Ein Katalysator erhöht die Reaktionsgeschwindigkeit, weil er die Aktivierungsenergie senkt.",
+            "Er ermöglicht einen anderen Reaktionsweg: Er bildet mit einem Edukt ein Zwischenprodukt, das dann zum Produkt weiterreagiert.",
+            "Am Ende liegt der Katalysator unverändert wieder vor. Er wird nicht verbraucht und kann den Zyklus viele Male durchlaufen (Katalysezyklus).",
+            "Schema: $A + B + Kat \\rightarrow A{-}Kat + B \\rightarrow AB + Kat$.",
+            "Die Reaktionsenthalpie bleibt gleich, weil Anfangs- und Endzustand gleich bleiben (Energieerhaltung, Satz von Hess).",
+            "Hin- und Rückreaktion werden gleich stark beschleunigt. Das Gleichgewicht wird schneller erreicht, aber seine Lage bleibt gleich.",
+            "Homogene Katalyse: Katalysator im gleichen Aggregatzustand wie die Edukte. Heterogene Katalyse: in einem anderen (z. B. fester Katalysator, gasförmige Edukte).",
+            "Katalysatoren sind selektiv: Sie beschleunigen bestimmte Reaktionen. Das spart Energie und vermeidet Nebenprodukte."
+          ],
+          "examples": [
+            { "concept": "Knallgasreaktion mit Platin", "example": "$2\\,H_2 + O_2 \\rightarrow 2\\,H_2O$ ist energetisch günstig, läuft bei Raumtemperatur aber kaum ab. Platin senkt die Aktivierungsenergie so weit, dass die Reaktion schon bei Raumtemperatur startet. Das nutzte das Döbereiner-Feuerzeug." },
+            { "concept": "Autoabgaskatalysator", "example": "Im Auspuff werden Kohlenstoffmonoxid und unverbrannte Kohlenwasserstoffe zu $CO_2$ und $H_2O$ umgesetzt, Stickoxide zu $N_2$. Meist dient Platin als Katalysator." },
+            { "concept": "Ammoniaksynthese (Haber-Bosch)", "example": "Ammoniak wird an einem Katalysator aus α-Eisen mit $Al_2O_3$ hergestellt, bei 450–500 °C und 25–40 MPa." },
+            { "concept": "Ostwaldverfahren", "example": "Ammoniak wird zu Salpetersäure oxidiert. Katalysator: Platin/Rhodium bei etwa 800 °C." },
+            { "concept": "Kontaktverfahren", "example": "Für die Schwefelsäureherstellung dient Vanadium(V)-oxid ($V_2O_5$) auf einem Träger bei 400–500 °C." },
+            { "concept": "Enzyme", "example": "Fast alle Reaktionen in Lebewesen werden von Enzymen katalysiert, zum Beispiel bei Fotosynthese und Zellatmung." }
+          ],
+          "story": {
+            "title": "Die Schwelle im Labor",
+            "setting": "Du bist Praktikantin im Chemielabor. Deine Betreuerin gibt dir einen Tag lang Rätsel rund um Katalysatoren.",
+            "ending": "Am Abend erklärst du deiner Betreuerin den Katalysator in einem Satz: anderer Weg, tiefere Schwelle, gleiches Ziel. Sie nickt zufrieden.",
+            "scenes": [
+              {
+                "heading": "Das stille Gasgemisch",
+                "narration": [
+                  "Auf dem Tisch steht ein Gefäss mit Wasserstoff und Sauerstoff. Die Reaktion zu Wasser würde viel Energie freisetzen. Trotzdem passiert nichts.",
+                  "Deine Betreuerin erklärt: Die Teilchen müssen zuerst eine Energieschwelle überwinden, die Aktivierungsenergie. Bei Raumtemperatur schaffen das fast keine."
+                ],
+                "challenge": {
+                  "prompt": "Warum reagiert das Gemisch bei Raumtemperatur kaum?",
+                  "options": ["Die Reaktion ist endotherm.", "Die Aktivierungsenergie ist zu hoch.", "Es fehlt ein Edukt."],
+                  "answer": 1,
+                  "explain": "Die Reaktion ist energetisch günstig, aber die Aktivierungsenergie ist zu hoch, um bei Raumtemperatur überwunden zu werden.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Ein Stück Platin",
+                "narration": [
+                  "Sie hält einen Platindraht in das Gemisch. Sofort reagieren die Gase zu Wasser.",
+                  "Das Platin senkt die Aktivierungsenergie. Danach liegt der Draht unverändert da."
+                ],
+                "challenge": {
+                  "prompt": "Was gilt für das Platin nach der Reaktion?",
+                  "options": ["Es ist teilweise zu Platinoxid geworden.", "Es ist vollständig verbraucht.", "Es liegt unverändert vor und kann wieder wirken."],
+                  "answer": 2,
+                  "explain": "Ein Katalysator wird nicht verbraucht. Er geht unverändert aus der Reaktion hervor.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Der Umweg über das Zwischenprodukt",
+                "narration": [
+                  "An der Tafel steht: $A + B \\rightarrow AB$, mit hoher Schwelle. Daneben der katalysierte Weg: $K + A \\rightarrow KA$ und dann $KA + B \\rightarrow K + AB$.",
+                  "Jeder dieser zwei Schritte hat eine kleinere Schwelle. Der Katalysator K taucht am Ende wieder auf."
+                ],
+                "challenge": {
+                  "prompt": "Wie senkt ein Katalysator die Aktivierungsenergie?",
+                  "options": ["Er bildet mit einem Edukt ein Zwischenprodukt und öffnet so einen anderen Reaktionsweg.", "Er liefert den Teilchen zusätzliche Wärme.", "Er erhöht die Energie der Produkte."],
+                  "answer": 0,
+                  "explain": "Der Katalysator ändert den Reaktionsmechanismus. Der neue Weg verläuft über ein Zwischenprodukt mit kleineren Schwellen.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Das Energiediagramm",
+                "narration": [
+                  "Du zeichnest zwei Kurven: rot ohne, blau mit Katalysator. Die blaue Kurve hat einen viel tieferen Berg.",
+                  "Start- und Endniveau sind bei beiden Kurven gleich. Nur der Weg dazwischen ist anders."
+                ],
+                "challenge": {
+                  "prompt": "Was ist bei beiden Kurven gleich?",
+                  "options": ["Die Höhe des Berges", "Die Reaktionsenthalpie", "Die Anzahl der Teilschritte"],
+                  "answer": 1,
+                  "explain": "Edukte und Produkte haben dieselbe Energie. Deshalb ändert ein Katalysator die Reaktionsenthalpie nicht.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Das Gleichgewicht",
+                "narration": [
+                  "Eine Kollegin hofft, mit einem Katalysator mehr Produkt im Gleichgewicht zu bekommen.",
+                  "Du erinnerst dich: Der Katalysator beschleunigt Hin- und Rückreaktion gleich stark."
+                ],
+                "challenge": {
+                  "prompt": "Was bewirkt der Katalysator beim Gleichgewicht?",
+                  "options": ["Mehr Produkt im Gleichgewicht", "Weniger Produkt im Gleichgewicht", "Das gleiche Gleichgewicht, aber schneller erreicht"],
+                  "answer": 2,
+                  "explain": "Die Lage des Gleichgewichts bleibt gleich. Es stellt sich nur schneller ein.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              },
+              {
+                "heading": "Fest oder gelöst?",
+                "narration": [
+                  "Zum Schluss geht es um den Autokatalysator: Festes Platin, gasförmige Abgase wie CO und Stickoxide.",
+                  "Katalysator und Edukte sind hier in verschiedenen Aggregatzuständen."
+                ],
+                "challenge": {
+                  "prompt": "Welche Art Katalyse liegt im Autokatalysator vor?",
+                  "options": ["Homogene Katalyse", "Heterogene Katalyse", "Gar keine Katalyse"],
+                  "answer": 1,
+                  "explain": "Fester Katalysator, gasförmige Edukte: verschiedene Aggregatzustände, also heterogene Katalyse.",
+                  "exercise": { "kind": "none", "exprs": [], "vars": [] }
+                }
+              }
+            ]
+          },
+          "terms": [
+            { "term": "Katalysator", "definition": "Stoff, der eine Reaktion beschleunigt, indem er die Aktivierungsenergie senkt, ohne selbst verbraucht zu werden." },
+            { "term": "Aktivierungsenergie", "definition": "Energieschwelle, die Teilchen überwinden müssen, damit eine Reaktion abläuft." },
+            { "term": "Katalyse", "definition": "Beschleunigung einer Reaktion durch einen Katalysator." },
+            { "term": "Zwischenprodukt", "definition": "Kurzlebige Verbindung aus Katalysator und Edukt, die zum Produkt weiterreagiert und den Katalysator wieder freigibt." },
+            { "term": "Katalysezyklus", "definition": "Kreislauf, in dem der Katalysator gebunden und wieder freigesetzt wird, sodass er viele Male wirken kann." },
+            { "term": "Homogene Katalyse", "definition": "Katalysator und Edukte liegen im gleichen Aggregatzustand vor." },
+            { "term": "Heterogene Katalyse", "definition": "Katalysator und Edukte liegen in verschiedenen Aggregatzuständen vor, z. B. fester Katalysator und gasförmige Edukte." },
+            { "term": "Selektivität", "definition": "Eigenschaft eines Katalysators, von mehreren möglichen Reaktionen gezielt eine zu beschleunigen." },
+            { "term": "Enzym", "definition": "Biokatalysator, meist ein Protein, der Reaktionen in Lebewesen katalysiert." }
+          ],
+          "facts": [
+            { "statement": "Ein Katalysator senkt die Aktivierungsenergie einer Reaktion.", "isTrue": true, "explain": "Genau so beschleunigt er die Reaktion." },
+            { "statement": "Ein Katalysator wird bei der Reaktion verbraucht.", "isTrue": false, "explain": "Er liegt am Ende unverändert vor und kann erneut wirken." },
+            { "statement": "Ein Katalysator macht eine Reaktion stärker exotherm.", "isTrue": false, "explain": "Die Reaktionsenthalpie bleibt gleich, weil Anfangs- und Endzustand gleich sind." },
+            { "statement": "Ein Katalysator beschleunigt Hin- und Rückreaktion gleich stark.", "isTrue": true, "explain": "Deshalb bleibt die Lage des Gleichgewichts unverändert." },
+            { "statement": "Ein Katalysator verschiebt das Gleichgewicht auf die Produktseite.", "isTrue": false, "explain": "Er sorgt nur dafür, dass sich das Gleichgewicht schneller einstellt." },
+            { "statement": "Ein Katalysator nimmt an der Reaktion teil und bildet ein Zwischenprodukt.", "isTrue": true, "explain": "Er bindet kurz an ein Edukt; das Zwischenprodukt reagiert zum Produkt weiter." },
+            { "statement": "Ein Katalysator liefert den Teilchen die fehlende Energie.", "isTrue": false, "explain": "Er liefert keine Energie, sondern öffnet einen Weg mit kleinerer Schwelle." },
+            { "statement": "Bei der heterogenen Katalyse sind Katalysator und Edukte in verschiedenen Aggregatzuständen.", "isTrue": true, "explain": "Beispiel: festes Platin und gasförmige Abgase." },
+            { "statement": "Enzyme sind Katalysatoren in Lebewesen.", "isTrue": true, "explain": "Fast alle biochemischen Reaktionen werden von Enzymen katalysiert." },
+            { "statement": "Ein Katalysator beschleunigt jede beliebige Reaktion gleich gut.", "isTrue": false, "explain": "Katalysatoren sind selektiv und beschleunigen bestimmte Reaktionen." }
+          ],
+          "quiz": [
+            { "question": "Was bewirkt ein Katalysator?", "options": ["Er erhöht die Aktivierungsenergie.", "Er senkt die Aktivierungsenergie.", "Er ändert die Reaktionsenthalpie.", "Er erhöht die Ausbeute im Gleichgewicht."], "answer": 1, "explain": "Er senkt die Aktivierungsenergie und beschleunigt so die Reaktion." },
+            { "question": "Wie verändert sich die Menge des Katalysators während der Reaktion insgesamt?", "options": ["Sie nimmt ab.", "Sie nimmt zu.", "Sie bleibt gleich.", "Er wandelt sich vollständig ins Produkt um."], "answer": 2, "explain": "Der Katalysator wird zwischendurch gebunden, am Ende aber wieder freigesetzt." },
+            { "question": "Welches Schema beschreibt die Katalyse richtig?", "options": ["$A + B \\rightarrow AB + Kat$", "$A + Kat \\rightarrow A{-}Kat$", "$A + B + Kat \\rightarrow A{-}Kat + B \\rightarrow AB + Kat$", "$AB + Kat \\rightarrow A + B$"], "answer": 2, "explain": "Der Katalysator bindet an A, das Zwischenprodukt reagiert mit B, und Kat wird wieder frei." },
+            { "question": "Welche Grösse ändert ein Katalysator NICHT?", "options": ["Reaktionsgeschwindigkeit", "Aktivierungsenergie", "Reaktionsweg", "Reaktionsenthalpie"], "answer": 3, "explain": "Anfangs- und Endenergie bleiben gleich, also auch die Reaktionsenthalpie." },
+            { "question": "Ein Katalysator wird zu einem Gleichgewichtssystem gegeben. Was passiert?", "options": ["Das Gleichgewicht stellt sich schneller ein, seine Lage bleibt gleich.", "Das Gleichgewicht verschiebt sich zu den Produkten.", "Das Gleichgewicht verschiebt sich zu den Edukten.", "Die Rückreaktion stoppt."], "answer": 0, "explain": "Hin- und Rückreaktion werden gleich stark beschleunigt." },
+            { "question": "Welcher Katalysator wird im Ostwaldverfahren verwendet?", "options": ["Vanadium(V)-oxid", "Platin/Rhodium", "Hefe", "Kupferoxid/Zinkoxid"], "answer": 1, "explain": "Ammoniak wird an Platin/Rhodium bei etwa 800 °C oxidiert." },
+            { "question": "Was ist ein Beispiel für homogene Katalyse?", "options": ["Fester Katalysator, gasförmige Edukte", "Katalysator und Edukte alle flüssig", "Platindraht im Gasgemisch", "Autoabgaskatalysator"], "answer": 1, "explain": "Homogen heisst: gleicher Aggregatzustand von Katalysator und Edukten." }
+          ],
+          "cloze": [
+            { "sentence": "Ein Katalysator senkt die ___ einer Reaktion.", "answer": "Aktivierungsenergie", "hint": "die Energieschwelle" },
+            { "sentence": "Am Ende der Reaktion liegt der Katalysator ___ vor.", "answer": "unverändert", "hint": "Er wird nicht verbraucht." },
+            { "sentence": "Der Katalysator bildet mit einem Edukt ein ___, das zum Produkt weiterreagiert.", "answer": "Zwischenprodukt", "hint": "kurzlebige Zwischenstufe" },
+            { "sentence": "Die Lage des chemischen ___ wird durch einen Katalysator nicht verändert.", "answer": "Gleichgewichts", "hint": "Hin- und Rückreaktion" },
+            { "sentence": "Sind Katalysator und Edukte in verschiedenen Aggregatzuständen, spricht man von ___ Katalyse.", "answer": "heterogener", "hint": "Gegenteil von homogen" },
+            { "sentence": "Katalysatoren in Lebewesen heissen ___.", "answer": "Enzyme", "hint": "meist Proteine" }
+          ],
+          "sequences": [
+            { "prompt": "Ordne die Schritte des Katalysezyklus.", "items": ["Der Katalysator bindet an ein Edukt.", "Es entsteht ein Zwischenprodukt.", "Das Zwischenprodukt reagiert mit dem zweiten Edukt zum Produkt.", "Der Katalysator wird unverändert freigesetzt und kann erneut binden."] }
+          ],
+          "exam": [
+            { "question": "Warum läuft eine katalysierte Reaktion bei gleicher Temperatur schneller ab?", "options": ["Weil der Katalysator die Temperatur erhöht.", "Weil auf dem neuen Reaktionsweg mehr Teilchen die kleinere Energieschwelle überwinden.", "Weil die Produkte energieärmer werden.", "Weil der Katalysator die Edukte verbraucht."], "answer": 1, "explain": "Der Weg mit kleinerer Aktivierungsenergie kann von mehr Teilchen bewältigt werden, die Reaktion wird schneller." },
+            { "question": "Im Energiediagramm wird eine Reaktion mit und ohne Katalysator verglichen. Welche Aussage stimmt?", "options": ["Mit Katalysator liegt das Produktniveau tiefer.", "Mit Katalysator liegt das Eduktniveau höher.", "Mit Katalysator ist das Maximum tiefer, Start- und Endniveau sind gleich.", "Mit Katalysator verschwindet das Maximum ganz."], "answer": 2, "explain": "Nur die Schwelle wird kleiner. Die Energien von Edukten und Produkten bleiben gleich." },
+            { "question": "Mit welchem Prinzip begründet man, dass ein Katalysator die Reaktionsenthalpie nicht ändert?", "options": ["Prinzip von Le Chatelier", "Energieerhaltung bzw. Satz von Hess", "Massenwirkungsgesetz", "Oktettregel"], "answer": 1, "explain": "Anfangs- und Endzustand sind gleich; nach Energieerhaltung und Satz von Hess ist die Enthalpieänderung wegunabhängig." },
+            { "question": "Für $A + B \\rightarrow AB$ läuft der katalysierte Weg über $K + A \\rightarrow KA$ und $KA + B \\rightarrow K + AB$. Welche Aussage stimmt?", "options": ["K ist ein Produkt der Gesamtreaktion.", "KA ist ein Zwischenprodukt, K wird regeneriert.", "K ist ein Edukt, das verbraucht wird.", "AB ist ein Zwischenprodukt."], "answer": 1, "explain": "KA entsteht und wird wieder verbraucht. K steht links und rechts und taucht in der Gesamtgleichung nicht auf." },
+            { "question": "Eine Firma will in einer Gleichgewichtsreaktion mehr Produkt im Gleichgewicht erhalten. Was bringt ein Katalysator?", "options": ["Mehr Produkt im Gleichgewicht", "Nur schnelleres Erreichen desselben Gleichgewichts", "Eine Verschiebung zu den Edukten", "Eine exothermere Reaktion"], "answer": 1, "explain": "Ein Katalysator beeinflusst die Geschwindigkeit, nicht die Gleichgewichtslage." },
+            { "question": "Warum ist die Selektivität eines Katalysators in der Industrie wichtig?", "options": ["Sie erhöht die Reaktionsenthalpie.", "Sie begünstigt die gewünschte Reaktion, vermeidet Nebenprodukte und spart Energie.", "Sie macht den Katalysator unbegrenzt haltbar.", "Sie verschiebt das Gleichgewicht."], "answer": 1, "explain": "Wenn mehrere Reaktionen möglich sind, beschleunigt ein selektiver Katalysator gezielt die gewünschte." },
+            { "question": "Welche Zuordnung von Verfahren und Katalysator stimmt?", "options": ["Haber-Bosch: Vanadium(V)-oxid", "Kontaktverfahren: Platin/Rhodium", "Haber-Bosch: α-Eisen mit $Al_2O_3$", "Ostwaldverfahren: α-Eisen"], "answer": 2, "explain": "Haber-Bosch: α-Eisen/$Al_2O_3$; Kontaktverfahren: $V_2O_5$; Ostwaldverfahren: Pt/Rh." },
+            { "question": "Warum verlieren Katalysatoren in der Praxis mit der Zeit an Wirkung?", "options": ["Weil sie bei jeder Reaktion verbraucht werden.", "Weil Nebenreaktionen Stoffe bilden, die sie blockieren.", "Weil sie das Gleichgewicht verschieben.", "Weil sich ihre Reaktionsenthalpie ändert."], "answer": 1, "explain": "Der Katalysator wird nicht verbraucht, aber Nebenprodukte können ihn blockieren (Deaktivierung)." },
+            { "question": "Welche Aussage über den Autoabgaskatalysator ist richtig?", "options": ["Er wandelt $CO_2$ in CO um.", "Er reduziert Stickoxide zu $N_2$ und oxidiert CO zu $CO_2$.", "Er ist ein Beispiel für homogene Katalyse.", "Er wird nach jeder Fahrt verbraucht."], "answer": 1, "explain": "CO und Kohlenwasserstoffe werden zu $CO_2$ und $H_2O$, Stickoxide zu $N_2$ umgesetzt; fest/gasförmig = heterogen." }
+          ],
+          "math": { "formulas": [], "workedExamples": [], "templates": [] }
+        }
+      ]
+    }
+  ]
+}

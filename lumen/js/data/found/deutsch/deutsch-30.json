@@ -1,0 +1,81 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Sprache eines Textes beschreiben","emoji":"📚","summary":"Wortschatz, Satzbau, Grammatik und Stilmittel eines Textes erkennen, benennen und ihre Wirkung erklären.","sources":[{"kind":"url","name":"Sprachanalyse • Sprachanalyse schreiben · Studyflix","url":"https://studyflix.de/deutsch/sprachanalyse-4729"},{"kind":"url","name":"Sachtextanalyse • Aufbau, Tipps und Beispiel · Studyflix","url":"https://studyflix.de/deutsch/sachtextanalyse-2669"}]},
+"groups":[{"title":"Textanalyse: Sprache und Form","blocks":[{
+"title":"Wortschatz, Grammatik und Form beschreiben","emoji":"🔍","lernziele":["deutsch-30"],
+"sources":[{"source":1,"location":"Sprachstil, Satzbau, Wortwahl, rhetorische Mittel, Wirkung formulieren"},{"source":2,"location":"Sprache, Satzbau, Stilmittel, Aufbau"}],
+"overview":[
+"Eine Sprachanalyse fragt nicht: Was steht da? Sie fragt: **Wie** ist es gesagt? Und was bewirkt das beim Leser?",
+"Du prüfst vier Bereiche. Erstens die **Sprachebene**: formell, neutral oder informell. Zweitens die Wortwahl: Fachsprache, Umgangssprache, Fremdwörter, Wortfelder, Wortarten.",
+"Drittens **Satzbau und Grammatik**. Sind die Sätze kurz oder lang? Parataxe oder Hypotaxe? Aktiv oder Passiv? Nominalstil oder Verbalstil?",
+"Viertens **Stilmittel** und formale Auffälligkeiten. Dazu gehören Metapher, Alliteration, Ellipse, Wiederholungen oder Enjambements in Gedichten.",
+"Eine Liste reicht nie. Nutze den **Dreischritt**: benennen, begründen, Wirkung erklären. Erst so zeigst du, wie Sprache und Absicht des Autors zusammenhängen."
+],
+"intro":{"hook":"Zwei Sätze, gleicher Inhalt: «Nach Prüfung der Unterlagen erfolgt die Entscheidung.» und «Wir schauen die Papiere an, dann entscheiden wir.» Der erste klingt nach Amt, der zweite nach Kollege. Genau diesen Unterschied beschreibst du in der Textanalyse.","why":"In jeder Textanalyse an der Matura wird erwartet, dass du nicht nur den Inhalt wiedergibst, sondern die sprachliche Gestaltung und ihre Wirkung erklärst.","goals":["Du kannst Sprachebene und Wortwahl eines Textes bestimmen.","Du kannst Satzbau und grammatische Auffälligkeiten wie Parataxe, Hypotaxe, Passiv oder Nominalstil benennen.","Du kannst ein Stilmittel benennen, begründen und seine Wirkung erklären."]},
+"keyPoints":[
+"Sprachebenen: formell (Fachbegriffe, komplexe Sätze, distanziert), neutral (korrekte Alltagssprache), informell (Umgangssprache, Slang, einfache Sätze).",
+"Wortwahl: Achte auf Fachsprache, Umgangssprache, Fremdwörter, Anglizismen, Wortfelder und gehäufte Wortarten.",
+"Denotation ist die eigentliche Bedeutung eines Wortes, Konnotation die mitschwingende Nebenbedeutung.",
+"Parataxe reiht Hauptsätze aneinander. Hypotaxe verbindet Haupt- und Nebensätze.",
+"Nominalstil nutzt viele Nominalisierungen, Verbalstil mehr Verben. Auch Aktiv oder Passiv ist ein Analysepunkt.",
+"Dreischritt bei jedem Befund: benennen, begründen, Wirkung erklären."
+],
+"examples":[
+{"concept":"Parataxe","example":"«Es hat lange nicht geregnet. Die Bauern müssen um ihre Ernte bangen.» Zwei Hauptsätze stehen einfach nebeneinander."},
+{"concept":"Hypotaxe","example":"«Wir gehen heute ins Kino, weil ein guter Film läuft.» Der Nebensatz mit «weil» hängt vom Hauptsatz ab."},
+{"concept":"Nominalstil vs. Verbalstil","example":"Nominal: «Nach Untersuchung der Beweismittel …». Verbal: «Nachdem der Kommissar die Verdächtigen verhört hat …»."},
+{"concept":"Denotation und Konnotation","example":"«Esel» bezeichnet denotativ ein Tier. Konnotativ kann das Wort einen dummen Menschen meinen."}
+],
+"story":{"title":"Die Matura-Analyse","setting":"Du sitzt in der Deutschprüfung. Vor dir liegen ein Zeitungskommentar und ein Gedicht. Deine Aufgabe: die sprachliche Gestaltung beschreiben.","ending":"Du gibst ab. Deine Analyse benennt nicht nur Mittel, sondern zeigt bei jedem, warum es da steht und wie es wirkt. Genau das wollten die Prüfenden sehen.",
+"scenes":[
+{"heading":"Der erste Eindruck","narration":["Der Kommentar enthält Wörter wie «Implementierung», «Evaluation» und lange, verschachtelte Sätze. Der Ton ist distanziert."],"challenge":{"prompt":"Welche Sprachebene liegt vor?","options":["Informell","Formell","Neutral"],"answer":1,"explain":"Fachbegriffe, komplexe Sätze und ein distanzierter Ton sind Merkmale der formellen Sprachebene."}},
+{"heading":"Die Sätze zählen","narration":["Im Mittelteil kippt der Stil. «Die Mieten steigen. Die Löhne nicht. Familien ziehen weg.» Kurze Sätze folgen hart aufeinander."],"challenge":{"prompt":"Wie beschreibst du den Satzbau korrekt?","options":["Parataxe, teils mit Ellipse","Hypotaxe mit vielen Nebensätzen","Durchgehender Nominalstil"],"answer":0,"explain":"Aneinandergereihte Hauptsätze sind Parataxe. «Die Löhne nicht.» ist unvollständig, also eine Ellipse."}},
+{"heading":"Ein Wort mit Beigeschmack","narration":["Der Autor nennt die Verantwortlichen «Bürokraten». Das Wort bezeichnet Verwaltungsleute, klingt aber abwertend."],"challenge":{"prompt":"Welchen Begriff nutzt du für den abwertenden Beiklang?","options":["Denotation","Anglizismus","Konnotation"],"answer":2,"explain":"Die mitschwingende Nebenbedeutung eines Wortes heisst Konnotation. Die Denotation ist die eigentliche Bedeutung."}},
+{"heading":"Das Gedicht","narration":["Im zweiten Text läuft ein Satz über das Versende hinaus in die nächste Zeile. Ein Wort wird mehrmals wiederholt."],"challenge":{"prompt":"Was gehört in deine Analyse?","options":["Nur der Inhalt des Gedichts, die Form ist egal","Enjambement und Wiederholung benennen und ihre Wirkung erklären","Die Wiederholung als Fehler des Dichters kritisieren"],"answer":1,"explain":"Auch Vers- und Strophenbau sind formale Eigenheiten. Enjambement und Wiederholung werden benannt und in ihrer Wirkung gedeutet."}},
+{"heading":"Der Schlusssatz","narration":["Du hast notiert: «Z. 12: Metapher.» Mehr steht noch nicht da."],"challenge":{"prompt":"Was fehlt noch?","options":["Begründung und Wirkung auf den Leser","Nichts, das Benennen genügt","Eine Zusammenfassung des Inhalts"],"answer":0,"explain":"Der Dreischritt lautet benennen, begründen, Wirkung erklären. Eine reine Aufzählung reicht nicht."}}
+]},
+"terms":[
+{"term":"Sprachanalyse","definition":"Teil der Textanalyse, der untersucht, wie ein Text sprachlich gestaltet ist und wie das auf Leser wirkt."},
+{"term":"Parataxe","definition":"Satzbau aus aneinandergereihten Hauptsätzen."},
+{"term":"Hypotaxe","definition":"Satzbau aus Haupt- und Nebensätzen."},
+{"term":"Ellipse","definition":"Unvollständiger Satz, bei dem ein leicht ergänzbares Wort fehlt, z. B. «Wer da?»."},
+{"term":"Nominalstil","definition":"Schreibweise mit vielen Nominalisierungen statt Verben."},
+{"term":"Konnotation","definition":"Nebenbedeutung, die bei einem Wort mitschwingt."},
+{"term":"Wortfeld","definition":"Gruppe von Wörtern aus demselben Bedeutungsbereich, die bestimmte Assoziationen weckt."}
+],
+"facts":[
+{"statement":"Eine Sprachanalyse untersucht, wie ein Text sprachlich gestaltet ist und welche Wirkung das hat.","isTrue":true,"explain":"Genau das ist ihr Gegenstand, verbunden mit der Absicht des Autors."},
+{"statement":"Parataxe bedeutet, dass Haupt- und Nebensätze miteinander verbunden werden.","isTrue":false,"explain":"Das ist Hypotaxe. Parataxe reiht Hauptsätze aneinander."},
+{"statement":"Umgangssprache, Slang und Redewendungen sind typisch für die informelle Sprachebene.","isTrue":true,"explain":"Dazu kommen einfache Wörter und Sätze."},
+{"statement":"Die Denotation ist die mitschwingende Nebenbedeutung eines Wortes.","isTrue":false,"explain":"Die Denotation ist die eigentliche Bedeutung. Die Nebenbedeutung heisst Konnotation."},
+{"statement":"Ob ein Text eher Aktiv oder Passiv verwendet, ist ein Punkt der Sprachanalyse.","isTrue":true,"explain":"Aktiv und Passiv gehören zu Satzbau und Grammatik."},
+{"statement":"Es genügt, alle gefundenen Stilmittel aufzulisten.","isTrue":false,"explain":"Jedes Mittel muss benannt, begründet und in seiner Wirkung erklärt werden."},
+{"statement":"Übergangswörter wie «deshalb» oder «dagegen» können die Argumentationsstruktur eines Textes markieren.","isTrue":true,"explain":"Sie zeigen, wie die Gedanken verknüpft sind."},
+{"statement":"Ins Fazit der Sprachanalyse gehören vor allem neue Beobachtungen, die vorher fehlten.","isTrue":false,"explain":"Das Fazit fasst zusammen und führt keine neuen Punkte ein."}
+],
+"quiz":[
+{"question":"Welcher Satz ist eine Ellipse?","options":["Wir gehen ins Kino, weil ein guter Film läuft.","Wer da?","Es regnet nicht.","Der Kommissar verhört die Verdächtigen."],"answer":1,"explain":"«Wer da?» ist unvollständig. Vollständig hiesse es «Wer ist da?»."},
+{"question":"Welche Formulierung ist Nominalstil?","options":["Nachdem der Kommissar sie verhört hat","Wir prüfen das morgen","Nach Untersuchung der Beweismittel","Sie liest und schreibt"],"answer":2,"explain":"«Untersuchung» ist eine Nominalisierung. Die anderen Beispiele arbeiten mit Verben."},
+{"question":"Welche drei Sprachebenen werden unterschieden?","options":["Aktiv, Passiv, Medium","Denotativ, konnotativ, neutral","Fachlich, poetisch, mündlich","Formell, neutral, informell"],"answer":3,"explain":"Die Sprachebenen sind formell, neutral und informell."},
+{"question":"Was zeigt eine Häufung von Wörtern aus demselben Bedeutungsbereich?","options":["Ein Wortfeld, das Assoziationen weckt","Eine Parataxe","Eine Ellipse","Einen Grammatikfehler"],"answer":0,"explain":"Wortfelder lenken die Vorstellung des Lesers in eine bestimmte Richtung."},
+{"question":"Wie lautet der Dreischritt bei einem Stilmittel?","options":["Zitieren, zählen, zusammenfassen","Lesen, markieren, abschreiben","Benennen, begründen, Wirkung erklären","Inhalt, Form, Meinung"],"answer":2,"explain":"Erst Benennen, dann die Absicht begründen, dann die Wirkung auf den Leser erklären."},
+{"question":"«Wer Großes erreichen will, muss klein anfangen.» Welches Stilmittel liegt vor?","options":["Alliteration","Antithese","Personifikation","Hyperbel"],"answer":1,"explain":"«Groß» und «klein» stehen sich als Gegensatz gegenüber: eine Antithese."}
+],
+"cloze":[
+{"sentence":"Aneinandergereihte Hauptsätze nennt man ___.","answer":"Parataxe","hint":"Gegenteil von Hypotaxe"},
+{"sentence":"Die mitschwingende Nebenbedeutung eines Wortes heisst ___.","answer":"Konnotation","hint":"Gegenstück zur Denotation"},
+{"sentence":"Fachbegriffe und ein distanzierter Ton gehören zur ___ Sprachebene.","answer":"formellen","hint":"Nicht neutral, nicht informell"},
+{"sentence":"Ein Stil mit vielen Nominalisierungen heisst ___.","answer":"Nominalstil","hint":"Gegenteil von Verbalstil"},
+{"sentence":"Nach dem Benennen und Begründen erklärst du die ___ auf den Leser.","answer":"Wirkung","hint":"Dritter Schritt"}
+],
+"sequences":[
+{"prompt":"Ordne die Schritte, mit denen du eine sprachliche Auffälligkeit analysierst.","items":["Stelle im Text finden","Mittel benennen","Einsatz begründen","Wirkung auf den Leser erklären"]}
+],
+"exam":[
+{"question":"Ein Kommentar über Klimapolitik wechselt von langen Satzgefügen zu: «Die Gletscher schmelzen. Die Politik schweigt.» Welche Beschreibung ist am treffendsten?","options":["Der Autor wechselt zur Hypotaxe, um Zusammenhänge zu erklären.","Der Text bleibt durchgehend im Nominalstil.","Der Autor wechselt zur Parataxe; die knappen Hauptsätze und der Gegensatz betonen den Missstand.","Es handelt sich um informelle Jugendsprache."],"answer":2,"explain":"Kurze aneinandergereihte Hauptsätze sind Parataxe. Zusammen mit dem Gegensatz wirken sie zugespitzt und betonend."},
+{"question":"Ein Werbetext nennt ein Auto «Raubtier der Strasse». Welche Analyse erfüllt den Dreischritt?","options":["Metapher: Das Auto wird als Raubtier bezeichnet, damit es kraftvoll und gefährlich wirkt; der Leser verbindet es mit Stärke.","Metapher in Zeile 3.","Der Text handelt von einem Auto.","Hier liegt eine Ellipse vor, weil ein Wort fehlt."],"answer":0,"explain":"Nur die erste Antwort benennt, begründet und erklärt die Wirkung."},
+{"question":"Ein Behördenschreiben lautet: «Die Antragsstellung hat bis zum 1. Mai zu erfolgen.» Welche Merkmale beschreibst du?","options":["Informelle Sprache und Parataxe","Nominalstil und formelle Sprachebene","Umgangssprache und Ellipse","Verbalstil und neutrale Sprachebene"],"answer":1,"explain":"«Antragsstellung» ist eine Nominalisierung. Der unpersönliche, distanzierte Ton ist formell."},
+{"question":"Ein Jugendroman lässt eine Figur sagen: «Voll krass, Alter, chill mal.» Was zeigt diese Wortwahl am ehesten?","options":["Eine formelle Beziehung der Figuren","Fachsprache und Distanz","Einen Fehler des Autors","Informelle Sprache, die Nähe und Lockerheit zwischen den Figuren zeigt"],"answer":3,"explain":"Der Sprachstil kann Hinweise auf Figurenbeziehungen geben. Slang ist informell und deutet auf Nähe."},
+{"question":"In einem Text häufen sich Wörter wie «Flut», «Welle», «überschwemmt» im Zusammenhang mit Informationen. Was untersuchst du?","options":["Ein Wortfeld und die Assoziationen, die es weckt","Die Satzlänge","Das Verhältnis von Aktiv und Passiv","Die Denotation von «Information»"],"answer":0,"explain":"Wörter aus dem Bereich Wasser bilden ein Wortfeld. Es weckt Assoziationen von Bedrohung und Überforderung."},
+{"question":"Was gehört NICHT in das Fazit einer Sprachanalyse?","options":["Eine Zusammenfassung der wichtigsten sprachlichen Befunde","Der Bezug der Sprache zur Absicht des Autors","Ein neu entdecktes Stilmittel, das im Hauptteil fehlt","Eine Bündelung der Wirkung auf den Leser"],"answer":2,"explain":"Das Fazit führt keine neuen Analysepunkte ein, es fasst zusammen."}
+]
+}]}]}

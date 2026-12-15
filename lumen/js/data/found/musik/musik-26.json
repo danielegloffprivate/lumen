@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Die deutsche Oper im 19. Jahrhundert","emoji":"🎭","summary":"Von Webers Freischütz bis zu Wagners Musikdrama: wie die deutsche Oper im 19. Jahrhundert romantisch wurde und sich dann radikal erneuerte.","sources":[{"kind":"url","name":"Oper – Wikipedia","url":"https://de.wikipedia.org/wiki/Romantische_Oper"},{"kind":"url","name":"Musikdrama – Wikipedia","url":"https://de.wikipedia.org/wiki/Musikdrama"}]},
+"groups":[{"title":"Deutsche Oper im 19. Jahrhundert","blocks":[{
+"title":"Von der romantischen Oper zu Wagners Musikdrama","emoji":"🎻","lernziele":["musik-26"],
+"sources":[{"source":1,"location":"19. Jahrhundert"},{"source":2,"location":"Begriff, Wagner"}],
+"overview":[
+"Am Anfang steht **Weber**. Sein *Der Freischütz* (1821) verbindet die Singspiel-Tradition mit dramatischen Orchesterfarben. Vorläufer der romantischen deutschen Oper waren Hoffmanns *Undine* und Spohrs *Faust* (beide 1816).",
+"Romantische Opern lieben **Übernatürliches** und Naturbilder. Marschners *Hans Heiling* (1833) ist ein Beispiel. Diese Stoffe prägten später Wagner.",
+"Daneben gibt es Heiteres: Lortzing schrieb komische **Spielopern** wie *Zar und Zimmermann* (1837) und *Der Wildschütz* (1842). Nicolais *Die lustigen Weiber von Windsor* (1849) brachte italienischen Einfluss.",
+"**Richard Wagner** sprengt dann das alte Modell. Statt einzelner Nummern (Arie, Rezitativ) fliesst die Musik **durchgehend**. Leitmotive halten alles zusammen. Dichtung, Musik und Szene sollen ein **Gesamtkunstwerk** bilden.",
+"Sein Hauptwerk ist *Der Ring des Nibelungen*: vier Teile, rund 16 Stunden. Für ihn liess Wagner mit Hilfe Ludwigs II. das **Bayreuther Festspielhaus** bauen. Ende des Jahrhunderts wird das Musikdrama zur Norm für ernste Opernkomponisten."
+],
+"intro":{"hook":"Stell dir eine Oper vor, die 16 Stunden dauert – verteilt auf vier Abende. Genau das hat Wagner gebaut.","why":"Die deutsche Oper des 19. Jahrhunderts erklärt, warum Oper heute oft wie ein durchgehender Film klingt und nicht wie eine Abfolge von Songs.","goals":["Du kannst die romantische deutsche Oper mit Werken und Merkmalen beschreiben.","Du kannst Wagners Musikdrama von der Nummernoper abgrenzen.","Du kannst Begriffe wie Leitmotiv und Gesamtkunstwerk an Beispielen erklären."]},
+"keyPoints":[
+"Webers *Der Freischütz* (1821) ist der Meilenstein der romantischen deutschen Oper.",
+"Romantische Stoffe: Übernatürliches und Natur (z. B. Marschners *Hans Heiling*, 1833).",
+"Lortzing steht für die heitere Spieloper (*Zar und Zimmermann*, 1837).",
+"Wagner ersetzt die Nummernoper durch durchkomponierte Musik mit Leitmotiven.",
+"Gesamtkunstwerk: Dichtung, Musik und Szene bilden eine untrennbare Einheit.",
+"*Der Ring des Nibelungen*: vier Teile, ca. 16 Stunden, gespielt im Bayreuther Festspielhaus."
+],
+"examples":[
+{"concept":"Romantische Oper","example":"*Der Freischütz* von Weber (1821): Singspiel-Tradition plus dramatische Orchesterfarben."},
+{"concept":"Spieloper","example":"Lortzings *Der Wildschütz* (1842) – komisch und unterhaltsam statt düster."},
+{"concept":"Leitmotiv","example":"Ein wiederkehrendes Motiv steht für eine Figur oder Idee – wie eine Erkennungsmelodie im Film, die immer erklingt, wenn der Held auftritt."},
+{"concept":"Psychologisches Drama","example":"In *Tristan und Isolde* (1865) spielt das Drama vor allem im Inneren der Figuren. Der „Tristan-Akkord“ wurde musikhistorisch wegweisend."}
+],
+"story":{"title":"Eine Nacht im Opernarchiv","setting":"Du hilfst in einem Opernarchiv. Kisten voller Partituren aus dem 19. Jahrhundert müssen richtig eingeordnet werden.","ending":"Alle Kisten sind sortiert. Du siehst jetzt den Weg von Webers Wolfsschlucht bis nach Bayreuth.","scenes":[
+{"heading":"Kiste 1: Ein Jägerdrama","narration":["Du öffnest eine Partitur von 1821. Titel: *Der Freischütz*. Komponist: Weber.","Darin: gesprochene Singspiel-Tradition und ein farbiges, dramatisches Orchester."],"challenge":{"prompt":"Wohin gehört diese Partitur?","options":["Zu Wagners Musikdramen","Zur romantischen deutschen Oper","Zur italienischen Opera seria"],"answer":1,"explain":"Webers *Freischütz* (1821) ist ein Kernwerk der romantischen deutschen Oper."}},
+{"heading":"Kiste 2: Lachen erlaubt","narration":["Die nächste Partitur heisst *Zar und Zimmermann* (1837).","Komponist: Lortzing. Die Handlung ist komisch und leicht."],"challenge":{"prompt":"Welche Gattung passt?","options":["Komische Spieloper","Bühnenweihfestspiel","Musikdrama"],"answer":0,"explain":"Lortzing schrieb komische Spielopern wie *Zar und Zimmermann* und *Der Wildschütz*."}},
+{"heading":"Kiste 3: Keine Pausen","narration":["Eine Wagner-Partitur liegt vor dir. Du suchst vergeblich nach getrennten Arien und Rezitativen.","Die Musik fliesst ohne Unterbrechung. Kurze Motive kehren immer wieder."],"challenge":{"prompt":"Was beschreibt diese Bauweise am besten?","options":["Nummernoper mit Da-capo-Arien","Opéra-comique mit gesprochenen Dialogen","Durchkomponiertes Musikdrama mit Leitmotiven"],"answer":2,"explain":"Wagner ersetzt die Nummernoper durch einen durchgehenden Musikfluss, zusammengehalten von Leitmotiven."}},
+{"heading":"Kiste 4: Das Riesenwerk","narration":["Vier dicke Bände: *Der Ring des Nibelungen*. Zusammen etwa 16 Stunden Musik.","Ein Zettel liegt bei: „Nur für ein eigenes Haus gedacht.“"],"challenge":{"prompt":"Welches Haus ist gemeint?","options":["Die Hamburger Gänsemarktoper","Das Bayreuther Festspielhaus","Das Teatro San Cassiano in Venedig"],"answer":1,"explain":"Für den *Ring* liess Wagner mit Hilfe Ludwigs II. das Bayreuther Festspielhaus bauen."}},
+{"heading":"Kiste 5: Die Erben","narration":["Zuletzt: *Hänsel und Gretel* (1893) von Humperdinck.","Ein Märchen – aber das Orchester klingt erstaunlich nach Wagner."],"challenge":{"prompt":"Was zeigt dieses Werk?","options":["Wagners Musikdrama wurde zum Vorbild für Nachfolger","Die Oper kehrte zur reinen Nummernoper zurück","Das Singspiel verdrängte das Orchester"],"answer":0,"explain":"Humperdincks *Hänsel und Gretel* orientiert sich am Wagnerschen Musikdrama."}}
+]},
+"terms":[
+{"term":"Romantische Oper","definition":"Deutsche Oper des frühen 19. Jahrhunderts mit übernatürlichen Stoffen und Naturbildern, etwa Webers *Freischütz*."},
+{"term":"Spieloper","definition":"Komische deutsche Oper, typisch für Lortzing."},
+{"term":"Nummernoper","definition":"Oper aus abgeschlossenen Einzelnummern wie Arien und Rezitativen."},
+{"term":"Musikdrama","definition":"Durchkomponierte Oper auf der Grundlage von Leitmotiven; Begriff für Wagners Werke."},
+{"term":"Leitmotiv","definition":"Wiederkehrendes musikalisches Motiv, verbunden mit einer Figur, Situation oder Idee."},
+{"term":"Gesamtkunstwerk","definition":"Untrennbare Einheit von Dichtung, Musik und szenischer Darstellung."},
+{"term":"Unendliche Melodie","definition":"Stichwort für das kontinuierliche Fortschreiten der musikalischen und emotionalen Entwicklung bei Wagner."}
+],
+"facts":[
+{"statement":"Webers *Der Freischütz* wurde 1821 uraufgeführt.","isTrue":true,"explain":"Korrekt – ein Schlüsselwerk der romantischen deutschen Oper."},
+{"statement":"Lortzing ist vor allem für tragische Musikdramen bekannt.","isTrue":false,"explain":"Lortzing schrieb komische Spielopern."},
+{"statement":"Der *Ring des Nibelungen* besteht aus vier Teilen.","isTrue":true,"explain":"Vier Teile mit zusammen etwa 16 Stunden Aufführungszeit."},
+{"statement":"Wagners Musikdramen bestehen aus klar getrennten Arien und Rezitativen.","isTrue":false,"explain":"Wagner wandte sich von der Nummernoper ab; die Musik fliesst durchgehend."},
+{"statement":"Marschners Stoffe mit Übernatürlichem und Naturmalerei beeinflussten Wagner.","isTrue":true,"explain":"Das gilt etwa für *Hans Heiling* (1833)."},
+{"statement":"Im Bayreuther Festspielhaus werden heute vor allem Verdi-Opern gespielt.","isTrue":false,"explain":"Dort werden bis heute nur Wagners Werke gespielt."},
+{"statement":"In *Tristan und Isolde* spielt das Drama weitgehend im Inneren der Figuren.","isTrue":true,"explain":"Dazu kommt die wegweisende Harmonik mit dem Tristan-Akkord."},
+{"statement":"Wagner selbst mochte den Begriff „Musikdrama“ sehr und benutzte ihn gerne.","isTrue":false,"explain":"Wagner lehnte die Bezeichnung ab; er wollte die Musik in den Dienst des Dramas stellen."}
+],
+"quiz":[
+{"question":"Welches Werk gilt als Meilenstein der romantischen deutschen Oper?","options":["*Parsifal*","*Der Freischütz*","*Zar und Zimmermann*","*Fidelio*"],"answer":1,"explain":"Webers *Freischütz* (1821)."},
+{"question":"Was ist ein Leitmotiv?","options":["Ein wiederkehrendes Motiv für Figur, Situation oder Idee","Die Ouvertüre einer Oper","Ein gesprochener Dialog","Die Schlussarie des Helden"],"answer":0,"explain":"Leitmotive verbinden sich mit Figuren, Situationen, Begriffen oder Ideen."},
+{"question":"Wer unterstützte Wagner bei der Verwirklichung des *Rings*?","options":["Franz Liszt allein","Napoleon III.","Kaiser Wilhelm I.","Ludwig II. von Bayern"],"answer":3,"explain":"Mit Unterstützung Ludwigs II. konnte Wagner den *Ring* verwirklichen."},
+{"question":"Welche Oper Wagners wurde 1850 in Weimar unter Liszt uraufgeführt?","options":["*Rienzi*","*Tristan und Isolde*","*Lohengrin*","*Der fliegende Holländer*"],"answer":2,"explain":"*Lohengrin* hatte 1850 in Weimar Premiere, geleitet von Liszt."},
+{"question":"Was soll das Orchester laut Wagners *Oper und Drama* übernehmen?","options":["Nur die Begleitung der Arien","Die Rolle des antiken Chors als Träger und Kommentator","Die Pausenmusik","Die Rezitative"],"answer":1,"explain":"Das Orchester wird Träger und Kommentator der Handlung."},
+{"question":"Welcher Komponist brachte italienischen Einfluss in die deutsche Oper?","options":["Nicolai","Marschner","Humperdinck","Spohr"],"answer":0,"explain":"Nicolai mit *Die lustigen Weiber von Windsor* (1849)."}
+],
+"cloze":[
+{"sentence":"Webers *Der ___* (1821) ist ein Hauptwerk der romantischen deutschen Oper.","answer":"Freischütz","hint":"Ein Jäger mit magischen Kugeln"},
+{"sentence":"Wiederkehrende Motive bei Wagner heissen ___.","answer":"Leitmotive","hint":"Sie leiten durch das Werk"},
+{"sentence":"Dichtung, Musik und Szene bilden bei Wagner ein ___.","answer":"Gesamtkunstwerk","hint":"Alles in einem"},
+{"sentence":"Für den *Ring* liess Wagner das Festspielhaus in ___ bauen.","answer":"Bayreuth","hint":"Stadt in Oberfranken"},
+{"sentence":"Lortzing schrieb komische ___ wie *Der Wildschütz*.","answer":"Spielopern","hint":"Heiter statt tragisch"}
+],
+"sequences":[
+{"prompt":"Ordne die Werke chronologisch.","items":["*Der Freischütz* (Weber)","*Hans Heiling* (Marschner)","*Zar und Zimmermann* (Lortzing)","*Lohengrin* (Wagner)"]}
+],
+"exam":[
+{"question":"Eine Oper besteht aus getrennten Arien und Rezitativen, dazwischen Applaus. Wie würde Wagner sie umbauen?","options":["Mehr Da-capo-Arien einfügen","Gesprochene Dialoge statt Musik einsetzen","Durchgehenden Musikfluss mit Leitmotiven schaffen","Das Orchester verkleinern"],"answer":2,"explain":"Wagner ersetzt die Nummernoper durch durchkomponierte Musik mit Leitmotiven."},
+{"question":"Ein Motiv erklingt jedes Mal, wenn eine bestimmte Figur nur erwähnt wird. Was leistet es dramatisch?","options":["Es füllt Umbaupausen","Es verbindet Musik mit Figur oder Idee und deutet die Handlung","Es ersetzt den Text vollständig","Es markiert das Ende eines Aktes"],"answer":1,"explain":"Leitmotive verbinden sich mit Figuren und Ideen; das Orchester kommentiert so die Handlung."},
+{"question":"Warum gilt *Tristan und Isolde* als Paradebeispiel des Musikdramas?","options":["Weil es eine komische Spieloper ist","Weil es aus Einzelnummern besteht","Weil es Singspiel-Dialoge nutzt","Weil das Drama nach innen verlegt ist und die Harmonik wegweisend wurde"],"answer":3,"explain":"Innere Handlung und der Tristan-Akkord machen das Werk zentral."},
+{"question":"Welche Aussage über Wagner und den Begriff „Musikdrama“ stimmt?","options":["Er lehnte den Begriff ab, weil die Musik dem Drama dienen sollte","Er erfand den Begriff 1833","Er nutzte ihn für alle seine frühen Werke","Er meinte damit Musik als Intermezzo"],"answer":0,"explain":"Theodor Mundt prägte den Begriff 1833; Wagner lehnte ihn ab."},
+{"question":"Was verbindet Marschners *Hans Heiling* mit Wagner?","options":["Beide sind komische Spielopern","Übernatürliche Stoffe und Naturmalerei, die Wagner beeinflussten","Beide wurden in Bayreuth uraufgeführt","Beide verzichten auf Orchester"],"answer":1,"explain":"Marschners Stoffe und Naturbilder wirkten auf Wagner."},
+{"question":"Was zeigt Humperdincks *Hänsel und Gretel* (1893) über die Zeit nach Wagner?","options":["Das Musikdrama war vergessen","Die Spieloper setzte sich durch","Das Musikdrama wurde zum Vorbild ernster Opernkomponisten","Die italienische Opera seria kehrte zurück"],"answer":2,"explain":"Ende des 19. Jahrhunderts wurde das Musikdrama zur Norm; Humperdinck orientierte sich daran."}
+]
+}]}]}

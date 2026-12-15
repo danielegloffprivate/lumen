@@ -1,0 +1,1068 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Ständerpilze: Bau, Lebenszyklus und Bedeutung",
+  "emoji": "🍄",
+  "summary": "Vom Myzel zum Fruchtkörper: wie ein Ständerpilz gebaut ist, wie sein Lebenszyklus mit Dikaryon und Basidie abläuft, und warum Pilze als Mykorrhiza-Partner, Parasiten und Destruenten wichtig sind.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Ständerpilze – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Ständerpilze"
+   },
+   {
+    "kind": "url",
+    "name": "Pilze – Fungi (Lernhelfer, Schülerlexikon Biologie Abitur)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/biologie-abitur/artikel/pilze-fungi"
+   },
+   {
+    "kind": "url",
+    "name": "Mykorrhiza – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Mykorrhiza"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Ständerpilze",
+   "blocks": [
+    {
+     "title": "Bau und Lebenszyklus eines Ständerpilzes",
+     "emoji": "🍄",
+     "lernziele": [
+      "biologie-49"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Merkmale; Lebenszyklus"
+      },
+      {
+       "source": 2,
+       "location": "Ständerpilze (Basidiomycetes); Allgemeine Merkmale"
+      }
+     ],
+     "overview": [
+      "Ein Pilz ist viel mehr als der Hut im Wald. Der eigentliche Pilz ist das **Myzel**: ein Geflecht aus feinen Zellfäden, den Hyphen. Es wächst meist unsichtbar im Boden oder in totem Holz.",
+      "Der **Fruchtkörper** mit Stiel, Hut und Lamellen besteht aus dicht gelagerten Hyphen. Auf den Lamellen sitzen die **Basidien** (Ständer). Jede Basidie schnürt meist vier Sporen nach aussen ab.",
+      "Im Lebenszyklus verschmelzen zwei haploide Myzelien. Zuerst vereinigt sich nur das Zytoplasma (**Plasmogamie**). Die Kerne bleiben getrennt: ein zweikerniges Myzel (**Dikaryon**) entsteht. Erst in der jungen Basidie verschmelzen die Kerne (Karyogamie), sofort folgt die Meiose."
+     ],
+     "intro": {
+      "hook": "Der Steinpilz in deinem Korb ist nur die 'Frucht'. Der Pilz selbst lebt versteckt im Boden.",
+      "why": "Ständerpilze sind die bekannteste Pilzgruppe. Ihr Lebenszyklus mit der langen zweikernigen Phase ist eine typische Maturafrage.",
+      "goals": [
+       "You can den Bau von Myzel und Fruchtkörper beschreiben.",
+       "You can die Schritte des Lebenszyklus in der richtigen Reihenfolge erklären.",
+       "You can Plasmogamie, Dikaryon, Karyogamie und Meiose unterscheiden."
+      ]
+     },
+     "keyPoints": [
+      "Pilze sind **eukaryotisch**, haben kein Chlorophyll und sind heterotroph.",
+      "Ihre Zellwände bestehen aus **Chitin**.",
+      "Pilze verdauen ausserhalb der Zelle: Enzyme bauen die Nahrung ab, die gelösten Stoffe werden aufgenommen.",
+      "Hyphen bilden ein **Myzel**; echte Gewebe gibt es nicht. Das Hutfleisch ist ein Scheingewebe (Plektenchym).",
+      "Der Fruchtkörper besteht typischerweise aus **Stiel, Hut und Lamellen**. Bei Röhrlingen liegen Röhren statt Lamellen auf der Hutunterseite.",
+      "Die Hyphen der Ständerpilze sind durch Querwände (Septen) unterteilt. Eine Pore in der Mitte lässt Zytoplasma durch.",
+      "Plasmogamie: nur das Zytoplasma verschmilzt, die Kerne bleiben getrennt → **Dikaryon**.",
+      "Die zweikernige Phase **dominiert** den Lebenszyklus der Ständerpilze.",
+      "In der jungen Basidie: Karyogamie (diploid), sofort danach **Meiose** → vier haploide Kerne → vier Basidiosporen."
+     ],
+     "examples": [
+      {
+       "concept": "Myzel vs. Fruchtkörper",
+       "example": "Das Myzel durchzieht den Waldboden das ganze Jahr. Der Fruchtkörper erscheint nur zur Sporenbildung, z. B. als Champignon oder Steinpilz."
+      },
+      {
+       "concept": "Lamellen vs. Röhren",
+       "example": "Ein Blätterpilz trägt dünne Lamellen unter dem Hut. Röhrlinge (z. B. Steinpilz) haben dort Röhren."
+      },
+      {
+       "concept": "Plasmogamie",
+       "example": "Zwei haploide Myzelien treffen sich und verschmelzen an den Hyphenenden. Zwei Kerne teilen sich nun eine Zelle, ohne zu verschmelzen."
+      },
+      {
+       "concept": "Schnalle",
+       "example": "Teilt sich eine zweikernige Zelle, teilen sich beide Kerne parallel. Oft gelangt einer über eine 'Schnalle' in die Tochterzelle."
+      },
+      {
+       "concept": "Basidie",
+       "example": "Eine keulenförmige Zelle auf der Lamelle. Nach Karyogamie und Meiose wandern vier Kerne in vier Ausstülpungen: vier Sporen."
+      },
+      {
+       "concept": "Rhizomorphen",
+       "example": "Der Hallimasch bildet wurzelähnliche Stränge. Damit erobert er neues Holz und transportiert Stoffe über weite Strecken."
+      }
+     ],
+     "story": {
+      "title": "Das Geheimnis unter dem Waldboden",
+      "setting": "Du bist eine winzige Pilzspore und landest im Herbst auf dem feuchten Waldboden.",
+      "ending": "Aus deinem Myzel wächst ein Fruchtkörper. Unter dem Hut reifen auf den Basidien neue Sporen, und der Kreislauf beginnt von vorn.",
+      "scenes": [
+       {
+        "heading": "Keimung",
+        "narration": [
+         "Du bist eine einkernige, haploide Spore. Du keimst aus. Feine Fäden wachsen aus dir heraus: Hyphen.",
+         "Sie verzweigen sich zu einem Geflecht im Boden."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst das Geflecht aus Hyphen?",
+         "options": [
+          "Myzel",
+          "Lamelle",
+          "Basidie"
+         ],
+         "answer": 0,
+         "explain": "Das Hyphengeflecht ist das Myzel. Es ist der eigentliche Pilzkörper.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Begegnung",
+        "narration": [
+         "Deine Hyphen treffen auf das Myzel einer anderen Spore. Die Hyphenenden verschmelzen.",
+         "Nur das Zytoplasma vereinigt sich. Die beiden Kerne bleiben getrennt nebeneinander."
+        ],
+        "challenge": {
+         "prompt": "Wie nennt man diese Verschmelzung nur des Zytoplasmas?",
+         "options": [
+          "Karyogamie",
+          "Plasmogamie",
+          "Meiose"
+         ],
+         "answer": 1,
+         "explain": "Plasmogamie = Verschmelzung des Zytoplasmas. Karyogamie wäre die Kernverschmelzung.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zwei Kerne, ein Team",
+        "narration": [
+         "Jede deiner Zellen hat jetzt zwei Kerne. Bei jeder Teilung teilen sich beide parallel. Oft hilft eine Schnalle, einen Kern weiterzugeben.",
+         "Diese Phase dauert bei Ständerpilzen am längsten."
+        ],
+        "challenge": {
+         "prompt": "Wie heisst das zweikernige Myzel?",
+         "options": [
+          "Diploides Myzel",
+          "Dikaryon",
+          "Plektenchym"
+         ],
+         "answer": 1,
+         "explain": "Zwei getrennte Kerne pro Zelle: Dikaryon. Diploid wäre ein Kern mit doppeltem Chromosomensatz.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Fruchtkörper",
+        "narration": [
+         "Es ist feucht und kühl. Aus deinem Dikaryon wachsen dicht gelagerte Hyphen nach oben. Ein Stiel, ein Hut und darunter Lamellen entstehen."
+        ],
+        "challenge": {
+         "prompt": "Woraus besteht der Fruchtkörper?",
+         "options": [
+          "Aus echtem Gewebe wie bei Pflanzen",
+          "Aus dicht gelagerten Hyphen",
+          "Aus vielen einzelnen Sporen"
+         ],
+         "answer": 1,
+         "explain": "Der Fruchtkörper ist aus dicht gelagerten Hyphen gebaut, ein Scheingewebe.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "In der Basidie",
+        "narration": [
+         "Auf den Lamellen schwellen Hyphenenden zu Basidien an. In der jungen Basidie verschmelzen endlich die zwei Kerne. Die Zelle ist kurz diploid."
+        ],
+        "challenge": {
+         "prompt": "Was passiert sofort nach der Kernverschmelzung?",
+         "options": [
+          "Mitose zu zwei Kernen",
+          "Meiose zu vier haploiden Kernen",
+          "Plasmogamie"
+         ],
+         "answer": 1,
+         "explain": "Sofort nach der Karyogamie folgt die Meiose: vier haploide Kerne.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Neue Sporen",
+        "narration": [
+         "Die vier Kerne wandern in vier Ausstülpungen der Basidie. Diese werden abgeschnürt.",
+         "Vier neue Sporen hängen aussen an der Basidie."
+        ],
+        "challenge": {
+         "prompt": "Wie viele Sporen bildet eine Basidie meistens?",
+         "options": [
+          "Zwei",
+          "Vier",
+          "Acht"
+         ],
+         "answer": 1,
+         "explain": "Typisch sind vier Basidiosporen; zwei oder mehr als vier sind sehr selten.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Hyphe",
+       "definition": "Feiner Zellfaden, Grundbaustein eines Pilzes."
+      },
+      {
+       "term": "Myzel",
+       "definition": "Geflecht aus Hyphen; der eigentliche, meist unsichtbare Pilzkörper."
+      },
+      {
+       "term": "Fruchtkörper",
+       "definition": "Sichtbarer Teil aus dicht gelagerten Hyphen, der Sporen bildet (Stiel, Hut, Lamellen)."
+      },
+      {
+       "term": "Lamellen",
+       "definition": "Blattartige Platten auf der Hutunterseite, auf denen die Basidien sitzen."
+      },
+      {
+       "term": "Basidie",
+       "definition": "Keulenförmige Zelle ('Ständer'), die nach Karyogamie und Meiose vier Sporen nach aussen abschnürt."
+      },
+      {
+       "term": "Plasmogamie",
+       "definition": "Verschmelzung des Zytoplasmas zweier Zellen, ohne Kernverschmelzung."
+      },
+      {
+       "term": "Dikaryon",
+       "definition": "Zweikerniges Myzel: zwei getrennte haploide Kerne pro Zelle."
+      },
+      {
+       "term": "Karyogamie",
+       "definition": "Verschmelzung der Zellkerne; bei Ständerpilzen in der jungen Basidie."
+      },
+      {
+       "term": "Schnalle",
+       "definition": "Struktur, über die bei der Teilung einer dikaryotischen Zelle oft ein Kern an die Tochterzelle gelangt."
+      },
+      {
+       "term": "Chitin",
+       "definition": "Stoff, aus dem die Zellwände der Pilze bestehen."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Der Fruchtkörper ist der eigentliche Pilz.",
+       "isTrue": false,
+       "explain": "Der eigentliche Pilz ist das Myzel; der Fruchtkörper dient der Sporenbildung."
+      },
+      {
+       "statement": "Pilze haben Zellwände aus Chitin.",
+       "isTrue": true,
+       "explain": "Deshalb heissen sie auch Chitinpilze."
+      },
+      {
+       "statement": "Pilze betreiben Fotosynthese mit Chlorophyll.",
+       "isTrue": false,
+       "explain": "Pilze haben kein Chlorophyll und sind heterotroph."
+      },
+      {
+       "statement": "Bei der Plasmogamie verschmelzen die Zellkerne.",
+       "isTrue": false,
+       "explain": "Bei der Plasmogamie verschmilzt nur das Zytoplasma."
+      },
+      {
+       "statement": "Bei Ständerpilzen dominiert die zweikernige Phase den Lebenszyklus.",
+       "isTrue": true,
+       "explain": "Das Dikaryon ist die vorherrschende Phase."
+      },
+      {
+       "statement": "Die Karyogamie findet in der jungen Basidie statt.",
+       "isTrue": true,
+       "explain": "Dort verschmelzen die beiden Kerne."
+      },
+      {
+       "statement": "Nach der Karyogamie folgt eine Mitose, die zwei Sporen liefert.",
+       "isTrue": false,
+       "explain": "Es folgt sofort die Meiose; meist entstehen vier Sporen."
+      },
+      {
+       "statement": "Pilze bilden echte Gewebe wie Pflanzen.",
+       "isTrue": false,
+       "explain": "Das Hutfleisch ist ein Scheingewebe (Plektenchym)."
+      },
+      {
+       "statement": "Röhrlinge tragen auf der Hutunterseite Röhren statt Lamellen.",
+       "isTrue": true,
+       "explain": "Beispiel: Steinpilz."
+      },
+      {
+       "statement": "Basidiosporen sind haploid.",
+       "isTrue": true,
+       "explain": "Sie entstehen nach der Meiose."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Woraus besteht das Myzel?",
+       "options": [
+        "Aus Sporen",
+        "Aus Hyphen",
+        "Aus Lamellen",
+        "Aus Basidien"
+       ],
+       "answer": 1,
+       "explain": "Das Myzel ist ein Geflecht aus Hyphen."
+      },
+      {
+       "question": "Wo bilden sich bei Blätterpilzen die Basidien?",
+       "options": [
+        "Im Stiel",
+        "Auf den Lamellen",
+        "Im Myzel im Boden",
+        "Auf der Hutoberseite"
+       ],
+       "answer": 1,
+       "explain": "Die Basidien sitzen auf den Lamellen unter dem Hut."
+      },
+      {
+       "question": "Was entsteht durch Plasmogamie zweier haploider Myzelien?",
+       "options": [
+        "Ein diploides Myzel",
+        "Eine Spore",
+        "Ein Dikaryon",
+        "Eine Basidie"
+       ],
+       "answer": 2,
+       "explain": "Zwei getrennte Kerne pro Zelle: Dikaryon."
+      },
+      {
+       "question": "Wie ernähren sich Pilze?",
+       "options": [
+        "Fotosynthese",
+        "Heterotroph mit Verdauung ausserhalb der Zelle",
+        "Chemosynthese",
+        "Sie schlucken Nahrung mit Vakuolen"
+       ],
+       "answer": 1,
+       "explain": "Enzyme bauen Nahrung ausserhalb ab; gelöste Stoffe werden aufgenommen."
+      },
+      {
+       "question": "Wo findet die Meiose bei Ständerpilzen statt?",
+       "options": [
+        "In der Spore",
+        "Im haploiden Myzel",
+        "In der Basidie",
+        "Im Stiel"
+       ],
+       "answer": 2,
+       "explain": "Direkt nach der Karyogamie in der Basidie."
+      },
+      {
+       "question": "Was gilt für den Fruchtkörper?",
+       "options": [
+        "Er bildet Sporen",
+        "Er besteht aus Chlorophyllzellen",
+        "Er ist diploid",
+        "Er lebt ganzjährig"
+       ],
+       "answer": 0,
+       "explain": "Der Fruchtkörper dient der Sporenbildung."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ein Geflecht aus Hyphen nennt man ___.",
+       "answer": "Myzel",
+       "hint": "Beginnt mit M."
+      },
+      {
+       "sentence": "Bei der ___ verschmilzt nur das Zytoplasma.",
+       "answer": "Plasmogamie",
+       "hint": "Plasma = Zytoplasma."
+      },
+      {
+       "sentence": "Ein zweikerniges Myzel heisst ___.",
+       "answer": "Dikaryon",
+       "hint": "Di = zwei, Karyon = Kern."
+      },
+      {
+       "sentence": "Die Kernverschmelzung heisst ___.",
+       "answer": "Karyogamie",
+       "hint": "Karyon = Kern."
+      },
+      {
+       "sentence": "Eine Basidie bildet meist ___ Sporen.",
+       "answer": "vier",
+       "hint": "Nach der Meiose."
+      },
+      {
+       "sentence": "Die Zellwände der Pilze bestehen aus ___.",
+       "answer": "Chitin",
+       "hint": "Daher der Name Chitinpilze."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne den Lebenszyklus eines Ständerpilzes.",
+       "items": [
+        "Spore keimt zu haploidem Myzel",
+        "Plasmogamie zweier Myzelien",
+        "Dikaryotisches Myzel bildet Fruchtkörper",
+        "Karyogamie in der jungen Basidie",
+        "Meiose: vier haploide Kerne",
+        "Vier Basidiosporen werden abgeschnürt"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welche Aussage zur Ploidie stimmt?",
+       "options": [
+        "Das Myzel nach der Plasmogamie ist diploid",
+        "Nur die junge Basidie ist nach der Karyogamie kurz diploid",
+        "Die Sporen sind diploid",
+        "Der ganze Fruchtkörper ist diploid"
+       ],
+       "answer": 1,
+       "explain": "Diploid ist nur der Kern nach der Karyogamie in der Basidie; danach folgt sofort die Meiose."
+      },
+      {
+       "question": "Warum ist der Begriff 'Dikaryon' treffender als 'diploid' für das Myzel nach der Plasmogamie?",
+       "options": [
+        "Weil die Zellen keinen Kern haben",
+        "Weil zwei getrennte haploide Kerne in einer Zelle liegen",
+        "Weil die Kerne bereits verschmolzen sind",
+        "Weil das Myzel haploid ist"
+       ],
+       "answer": 1,
+       "explain": "Die Kerne verschmelzen nicht; sie bleiben getrennt nebeneinander."
+      },
+      {
+       "question": "Welche Reihenfolge ist korrekt?",
+       "options": [
+        "Karyogamie → Plasmogamie → Meiose",
+        "Plasmogamie → Karyogamie → Meiose",
+        "Meiose → Plasmogamie → Karyogamie",
+        "Plasmogamie → Meiose → Karyogamie"
+       ],
+       "answer": 1,
+       "explain": "Zuerst Zytoplasma, viel später Kerne, sofort danach Meiose."
+      },
+      {
+       "question": "Welche Funktion hat die Schnalle?",
+       "options": [
+        "Sporen freisetzen",
+        "Bei der Teilung einen Kern an die Tochterzelle weitergeben",
+        "Lamellen bilden",
+        "Nährstoffe speichern"
+       ],
+       "answer": 1,
+       "explain": "So bleibt jede Zelle zweikernig."
+      },
+      {
+       "question": "Wodurch unterscheiden sich Röhrlinge von typischen Blätterpilzen?",
+       "options": [
+        "Röhren statt Lamellen unter dem Hut",
+        "Sie haben keine Sporen",
+        "Sie haben keinen Stiel",
+        "Sie sind Schlauchpilze"
+       ],
+       "answer": 0,
+       "explain": "Röhrlinge tragen Röhren statt Lamellen."
+      },
+      {
+       "question": "Was ermöglicht die Pore in den Querwänden der Hyphen?",
+       "options": [
+        "Fotosynthese",
+        "Austausch von Zytoplasma zwischen Zellen",
+        "Bildung von Chitin",
+        "Kernverschmelzung"
+       ],
+       "answer": 1,
+       "explain": "Durch die Pore können Zytoplasma und Organellen wandern."
+      },
+      {
+       "question": "Welches Merkmal haben Pilze NICHT?",
+       "options": [
+        "Zellwände aus Chitin",
+        "Eukaryotische Zellen",
+        "Chlorophyll",
+        "Hyphen"
+       ],
+       "answer": 2,
+       "explain": "Pilze besitzen kein Chlorophyll."
+      },
+      {
+       "question": "Welche Aufgabe haben Rhizomorphen beim Hallimasch?",
+       "options": [
+        "Sporenbildung",
+        "Ferntransport von Stoffen und Besiedlung von neuem Holz",
+        "Fotosynthese",
+        "Bildung von Lamellen"
+       ],
+       "answer": 1,
+       "explain": "Wurzelähnliche Stränge mit Transporthyphen."
+      },
+      {
+       "question": "Was passiert in einer Basidie nach der Meiose?",
+       "options": [
+        "Die Kerne verschmelzen erneut",
+        "Vier Kerne wandern in Ausstülpungen und werden zu Sporen",
+        "Es entsteht ein Dikaryon",
+        "Ein Fruchtkörper wächst"
+       ],
+       "answer": 1,
+       "explain": "Vier Exosporen werden nach aussen abgeschnürt."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    },
+    {
+     "title": "Bedeutung der Pilze: Mykorrhiza, Parasiten, Destruenten",
+     "emoji": "🌲",
+     "lernziele": [
+      "biologie-49"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Bedeutung der Pilze im Ökosystem"
+      },
+      {
+       "source": 3,
+       "location": "Definition; Ektomykorrhiza; Endomykorrhiza; Verbreitung"
+      },
+      {
+       "source": 1,
+       "location": "Ökologie"
+      }
+     ],
+     "overview": [
+      "Pilze sind heterotroph. Sie holen ihre Nahrung auf drei Arten: Als **Destruenten** zersetzen sie totes Material. Als **Parasiten** schaden sie lebenden Wirten. Als Partner in der **Mykorrhiza** tauschen sie mit Pflanzen.",
+      "Pilze sind die wichtigsten **Holzzersetzer**. Sie bauen Zellulose und Lignin ab. Bei Braunfäule bleibt das Lignin übrig, bei Weissfäule wird zuerst das Lignin abgebaut.",
+      "Mykorrhiza ist eine Symbiose von Pilz und Pflanzenwurzel. Der Pilz liefert **Wasser und Nährsalze** wie Phosphat. Die Pflanze liefert **Zucker** aus der Fotosynthese. Etwa 90 % der Landpflanzen können Mykorrhiza bilden."
+     ],
+     "intro": {
+      "hook": "Ohne Pilze würde der Wald unter totem Holz ersticken, und viele Bäume würden kümmern.",
+      "why": "Pilze steuern Stoffkreisläufe im Wald. Die drei Rollen Destruent, Parasit und Symbiont kommen an der Matura oft vor.",
+      "goals": [
+       "You can die Rolle der Pilze als Destruenten erklären.",
+       "You can Beispiele für parasitische Pilze nennen.",
+       "You can die Mykorrhiza als Tauschgeschäft beschreiben und Ekto- von Endomykorrhiza unterscheiden."
+      ]
+     },
+     "keyPoints": [
+      "Destruenten (Saprophyten) zersetzen totes organisches Material; Pilze können fast alle Typen davon abbauen.",
+      "Pilze sind die wichtigsten **Holzzersetzer**: Abbau von Lignin und Zellulose.",
+      "**Braunfäule**: Zellulose wird abgebaut, das Lignin-Skelett bleibt; Holz wird braunrot und bröckelig.",
+      "**Weissfäule**: Zuerst wird Lignin abgebaut; Holz wird hell und faserig.",
+      "Parasiten: Rost- und Brandpilze befallen Pflanzen; Hallimasch befällt lebende und tote Bäume; Zunderschwamm ist ein Schwäche- und Wundparasit, v. a. an Buchen.",
+      "Mykorrhiza: Pilz liefert Wasser, Phosphat und Nitrat; Pflanze liefert Zucker.",
+      "**Ektomykorrhiza**: Pilzmantel um die Wurzel, Hyphen wachsen zwischen die Zellen (Hartig-Netz), nicht hinein.",
+      "**Endomykorrhiza**: Hyphen dringen in die Wurzelzellen ein; häufigster Typ ist die arbuskuläre Mykorrhiza.",
+      "Im Buchenwald verbrauchen Mykorrhizapilze etwa ein Drittel der Fotosyntheseprodukte."
+     ],
+     "examples": [
+      {
+       "concept": "Destruent",
+       "example": "Ein umgestürzter Baumstamm wird von Pilzen zersetzt. Bei Weissfäule wird das Holz hell und faserig."
+      },
+      {
+       "concept": "Braunfäule",
+       "example": "Holz zerfällt in braunrote, bröckelige Würfel: Die Zellulose ist weg, das Lignin bleibt."
+      },
+      {
+       "concept": "Parasit",
+       "example": "Der Hallimasch befällt lebende Bäume und breitet sich mit wurzelähnlichen Strängen (Rhizomorphen) aus."
+      },
+      {
+       "concept": "Pflanzenparasit",
+       "example": "Rostpilze und Brandpilze sind Ständerpilze, die Pflanzen befallen; einige sind wirtschaftlich bedeutend."
+      },
+      {
+       "concept": "Mykorrhiza-Paare",
+       "example": "Sommer-Steinpilz mit Eiche, Gold-Röhrling mit Lärche, Buchenwald-Speitäubling mit Buche."
+      },
+      {
+       "concept": "Kohlenstoffspeicher",
+       "example": "In borealen Nadelwäldern steckt fast die Hälfte des Bodenkohlenstoffs im unterirdischen Pilzgeflecht."
+      }
+     ],
+     "story": {
+      "title": "Ein Jahr als Förster",
+      "setting": "Du übernimmst ein Waldrevier mit Buchen, Eichen und Lärchen. Überall wachsen Pilze, und du willst wissen, was sie tun.",
+      "ending": "Du verstehst jetzt: Pilze zersetzen, schaden und helfen. Ohne sie läuft im Wald kein Kreislauf.",
+      "scenes": [
+       {
+        "heading": "Der morsche Stamm",
+        "narration": [
+         "Ein alter Stamm liegt am Weg. Sein Holz ist hell und faserig. Pilze haben zuerst das Lignin abgebaut."
+        ],
+        "challenge": {
+         "prompt": "Welche Holzfäule liegt vor?",
+         "options": [
+          "Braunfäule",
+          "Weissfäule",
+          "Keine, das Holz ist gesund"
+         ],
+         "answer": 1,
+         "explain": "Lignin zuerst abgebaut, Holz hell und faserig: Weissfäule.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Bröckelige Würfel",
+        "narration": [
+         "An einem Fichtenstumpf zerfällt das Holz braunrot und bröckelig. Die Zellulose ist weg, das Lignin-Gerüst bleibt."
+        ],
+        "challenge": {
+         "prompt": "Welche Rolle spielt der Pilz hier?",
+         "options": [
+          "Destruent",
+          "Mykorrhiza-Partner",
+          "Produzent"
+         ],
+         "answer": 0,
+         "explain": "Er zersetzt totes Holz: Destruent (Saprophyt).",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Angreifer",
+        "narration": [
+         "An lebenden Bäumen findest du dunkle, wurzelartige Stränge unter der Rinde. Es ist der Hallimasch."
+        ],
+        "challenge": {
+         "prompt": "Wie lebt der Hallimasch an lebenden Bäumen?",
+         "options": [
+          "Als Parasit",
+          "Als Mykorrhiza-Partner",
+          "Nur als Destruent"
+         ],
+         "answer": 0,
+         "explain": "Er befällt lebende und tote Bäume, also auch als Parasit.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Steinpilz unter der Eiche",
+        "narration": [
+         "Unter einer Eiche wächst ein Sommer-Steinpilz. Sein Myzel umhüllt die feinen Wurzeln der Eiche."
+        ],
+        "challenge": {
+         "prompt": "Was bekommt der Pilz von der Eiche?",
+         "options": [
+          "Phosphat",
+          "Zucker aus der Fotosynthese",
+          "Wasser"
+         ],
+         "answer": 1,
+         "explain": "Die Pflanze liefert Zucker; der Pilz liefert Wasser und Nährsalze.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Unter dem Mikroskop",
+        "narration": [
+         "Du schneidest eine Wurzel. Hyphen bilden einen Mantel aussen und wachsen zwischen die Rindenzellen, aber nicht in sie hinein."
+        ],
+        "challenge": {
+         "prompt": "Welche Mykorrhiza ist das?",
+         "options": [
+          "Ektomykorrhiza",
+          "Arbuskuläre Mykorrhiza",
+          "Flechte"
+         ],
+         "answer": 0,
+         "explain": "Mantel und Hartig-Netz zwischen den Zellen: Ektomykorrhiza.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Orchidee",
+        "narration": [
+         "Am Waldrand blüht eine Orchidee. Bei ihr dringen die Pilzhyphen in die Wurzelzellen ein. Ohne Pilz kann sie sich nicht entwickeln."
+        ],
+        "challenge": {
+         "prompt": "Welcher Typ liegt vor?",
+         "options": [
+          "Ektomykorrhiza",
+          "Endomykorrhiza",
+          "Parasitismus"
+         ],
+         "answer": 1,
+         "explain": "Hyphen in den Zellen: Endomykorrhiza; bei Orchideen ist sie obligat.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Destruent (Saprophyt)",
+       "definition": "Organismus, der totes organisches Material zersetzt."
+      },
+      {
+       "term": "Parasit",
+       "definition": "Organismus, der auf Kosten eines lebenden Wirts lebt."
+      },
+      {
+       "term": "Mykorrhiza",
+       "definition": "Symbiose zwischen Pilz und Feinwurzeln einer Pflanze."
+      },
+      {
+       "term": "Ektomykorrhiza",
+       "definition": "Pilzmantel um die Wurzel; Hyphen wachsen zwischen die Wurzelzellen, nicht hinein."
+      },
+      {
+       "term": "Hartig-Netz",
+       "definition": "Hyphengeflecht zwischen den Wurzelzellen bei der Ektomykorrhiza."
+      },
+      {
+       "term": "Endomykorrhiza",
+       "definition": "Mykorrhiza, bei der Hyphen in die Wurzelzellen eindringen."
+      },
+      {
+       "term": "Arbuskuläre Mykorrhiza",
+       "definition": "Häufigste Endomykorrhiza mit bäumchenartig verzweigten Hyphen (Arbuskeln) in den Wurzelzellen."
+      },
+      {
+       "term": "Braunfäule",
+       "definition": "Holzabbau, bei dem Zellulose zersetzt wird und Lignin bleibt; Holz braunrot und bröckelig."
+      },
+      {
+       "term": "Weissfäule",
+       "definition": "Holzabbau, bei dem zuerst Lignin abgebaut wird; Holz hell und faserig."
+      },
+      {
+       "term": "Rhizomorphen",
+       "definition": "Wurzelähnliche Hyphenstränge, z. B. beim Hallimasch, für Ferntransport und Ausbreitung."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Pilze sind die wichtigsten Holzzersetzer.",
+       "isTrue": true,
+       "explain": "Sie bauen Lignin und Zellulose ab."
+      },
+      {
+       "statement": "Bei Braunfäule wird zuerst das Lignin abgebaut.",
+       "isTrue": false,
+       "explain": "Bei Braunfäule wird Zellulose abgebaut, Lignin bleibt; Lignin zuerst ist Weissfäule."
+      },
+      {
+       "statement": "In der Mykorrhiza liefert die Pflanze dem Pilz Zucker.",
+       "isTrue": true,
+       "explain": "Zucker aus der Fotosynthese."
+      },
+      {
+       "statement": "In der Mykorrhiza liefert der Pilz der Pflanze Zucker.",
+       "isTrue": false,
+       "explain": "Der Pilz liefert Wasser und Nährsalze wie Phosphat und Nitrat."
+      },
+      {
+       "statement": "Etwa 90 % der Landpflanzen können Mykorrhiza bilden.",
+       "isTrue": true,
+       "explain": "So steht es in der Quelle."
+      },
+      {
+       "statement": "Bei der Ektomykorrhiza dringen die Hyphen in die Wurzelzellen ein.",
+       "isTrue": false,
+       "explain": "Sie wachsen zwischen die Zellen (Hartig-Netz)."
+      },
+      {
+       "statement": "Rost- und Brandpilze sind Pflanzenparasiten.",
+       "isTrue": true,
+       "explain": "Einige sind wirtschaftlich bedeutend."
+      },
+      {
+       "statement": "Ektomykorrhiza-Partner sind meist Ständerpilze wie Röhrlinge und Blätterpilze.",
+       "isTrue": true,
+       "explain": "Trüffeln sind seltene Ausnahmen."
+      },
+      {
+       "statement": "Die meisten Flechten enthalten einen Ständerpilz.",
+       "isTrue": false,
+       "explain": "Meist ist es ein Schlauchpilz."
+      },
+      {
+       "statement": "Im Buchenwald verbrauchen Mykorrhizapilze etwa ein Drittel der Fotosyntheseprodukte.",
+       "isTrue": true,
+       "explain": "Das zeigt, wie teuer, aber wichtig die Partnerschaft ist."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was liefert der Pilz in der Mykorrhiza?",
+       "options": [
+        "Zucker",
+        "Wasser und Nährsalze",
+        "Sauerstoff",
+        "Chlorophyll"
+       ],
+       "answer": 1,
+       "explain": "Wasser, Phosphat, Nitrat."
+      },
+      {
+       "question": "Welcher Pilz ist ein Parasit an Bäumen?",
+       "options": [
+        "Sommer-Steinpilz",
+        "Hallimasch",
+        "Gold-Röhrling",
+        "Champignon"
+       ],
+       "answer": 1,
+       "explain": "Der Hallimasch befällt lebende und tote Bäume."
+      },
+      {
+       "question": "Was bleibt bei Braunfäule übrig?",
+       "options": [
+        "Zellulose",
+        "Lignin",
+        "Chitin",
+        "Nichts"
+       ],
+       "answer": 1,
+       "explain": "Das Lignin-Skelett bleibt."
+      },
+      {
+       "question": "Was kennzeichnet die Ektomykorrhiza?",
+       "options": [
+        "Arbuskeln in den Zellen",
+        "Pilzmantel und Hartig-Netz",
+        "Pilz und Alge",
+        "Hyphen nur in Blättern"
+       ],
+       "answer": 1,
+       "explain": "Mantel aussen, Netz zwischen den Zellen."
+      },
+      {
+       "question": "Welche Pflanzen haben eine für ihre Entwicklung obligate Endomykorrhiza?",
+       "options": [
+        "Buchen",
+        "Orchideen",
+        "Lärchen",
+        "Fichten"
+       ],
+       "answer": 1,
+       "explain": "Bei Orchideen ist sie obligat."
+      },
+      {
+       "question": "Welches Mykorrhiza-Paar ist richtig?",
+       "options": [
+        "Gold-Röhrling – Lärche",
+        "Gold-Röhrling – Eiche",
+        "Sommer-Steinpilz – Lärche",
+        "Dickfuss-Röhrling – Buche"
+       ],
+       "answer": 0,
+       "explain": "Gold-Röhrling gehört zur Lärche."
+      },
+      {
+       "question": "Was ist ein Destruent?",
+       "options": [
+        "Ein Organismus, der totes Material zersetzt",
+        "Ein Fotosynthese-Betreiber",
+        "Ein Räuber",
+        "Ein Wirt"
+       ],
+       "answer": 0,
+       "explain": "Destruenten (Saprophyten) zersetzen totes organisches Material."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Pilze, die totes Material zersetzen, nennt man ___.",
+       "answer": "Destruenten",
+       "hint": "Auch Saprophyten oder Reduzenten."
+      },
+      {
+       "sentence": "Bei der ___ wird zuerst das Lignin abgebaut.",
+       "answer": "Weissfäule",
+       "hint": "Das Holz wird hell."
+      },
+      {
+       "sentence": "Das Hyphennetz zwischen den Wurzelzellen heisst ___.",
+       "answer": "Hartig-Netz",
+       "hint": "Liegt zwischen den Zellen."
+      },
+      {
+       "sentence": "In der Mykorrhiza erhält der Pilz ___ von der Pflanze.",
+       "answer": "Zucker",
+       "hint": "Produkt der Fotosynthese."
+      },
+      {
+       "sentence": "Rostpilze und Brandpilze sind ___ von Pflanzen.",
+       "answer": "Parasiten",
+       "hint": "Sie schaden dem Wirt."
+      },
+      {
+       "sentence": "Die häufigste Endomykorrhiza ist die ___ Mykorrhiza.",
+       "answer": "arbuskuläre",
+       "hint": "Bäumchenartige Hyphen."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Warum ist Phosphat ein Grund, warum Pflanzen von Mykorrhiza profitieren?",
+       "options": [
+        "Pflanzen stellen Phosphat selbst her",
+        "Phosphat ist oft limitierend und der Pilz erschliesst ein grösseres Bodenvolumen",
+        "Phosphat wird nur von Blättern aufgenommen",
+        "Pilze verbrauchen das Phosphat der Pflanze"
+       ],
+       "answer": 1,
+       "explain": "Pflanzen nehmen Phosphat nur passiv auf; die Hyphen vergrössern die Reichweite stark."
+      },
+      {
+       "question": "Ein Holzstück ist hell und faserig. Welcher Stoff wurde zuerst abgebaut?",
+       "options": [
+        "Zellulose",
+        "Lignin",
+        "Chitin",
+        "Stärke"
+       ],
+       "answer": 1,
+       "explain": "Weissfäule: Lignin zuerst."
+      },
+      {
+       "question": "Welche Aussage zur Ektomykorrhiza stimmt?",
+       "options": [
+        "Sie ist in mitteleuropäischen Wäldern die häufigste Wurzelsymbiose",
+        "Die Hyphen bilden Arbuskeln in den Zellen",
+        "Partner sind meist Glomeromycota",
+        "Sie kommt nur bei Orchideen vor"
+       ],
+       "answer": 0,
+       "explain": "ECM ist im mitteleuropäischen Wald am häufigsten."
+      },
+      {
+       "question": "Was übernehmen die Hyphen bei der Ektomykorrhiza?",
+       "options": [
+        "Die Rolle der Wurzelhaare",
+        "Die Fotosynthese",
+        "Die Blütenbildung",
+        "Die Holzbildung"
+       ],
+       "answer": 0,
+       "explain": "Sie ersetzen funktionell die Wurzelhaare."
+      },
+      {
+       "question": "Der Zunderschwamm befällt vor allem geschwächte oder verletzte Buchen. Wie nennt man ihn?",
+       "options": [
+        "Mykorrhizapilz",
+        "Schwäche- und Wundparasit",
+        "Reinen Destruenten",
+        "Flechtenpilz"
+       ],
+       "answer": 1,
+       "explain": "So wird er in der Quelle eingeordnet."
+      },
+      {
+       "question": "Welche Gruppe bildet die arbuskuläre Mykorrhiza?",
+       "options": [
+        "Ständerpilze",
+        "Glomeromycota",
+        "Schlauchpilze",
+        "Rostpilze"
+       ],
+       "answer": 1,
+       "explain": "AM-Pilze gehören zu den Glomeromycota."
+      },
+      {
+       "question": "Warum sind Mykorrhizapilze für das Klima bedeutsam?",
+       "options": [
+        "Sie produzieren Sauerstoff",
+        "Ihr Myzel speichert viel Kohlenstoff im Boden",
+        "Sie verbrennen Holz",
+        "Sie binden Stickstoff aus der Luft"
+       ],
+       "answer": 1,
+       "explain": "In borealen Nadelwäldern steckt fast die Hälfte des Bodenkohlenstoffs im Pilznetz."
+      },
+      {
+       "question": "Welche Rolle können Mykorrhizapilze für beschattete Baumkeimlinge spielen?",
+       "options": [
+        "Sie liefern ihnen Zucker von anderen Bäumen",
+        "Sie beschatten sie",
+        "Sie töten sie ab",
+        "Sie liefern Licht"
+       ],
+       "answer": 0,
+       "explain": "Über Rhizomorphen kann Zucker von anderen Bäumen zu Keimlingen gelangen."
+      },
+      {
+       "question": "Welche Kombination aus Pilz und Lebensweise ist richtig?",
+       "options": [
+        "Brandpilz – Mykorrhiza",
+        "Gold-Röhrling – Parasit",
+        "Hallimasch – Parasit",
+        "Sommer-Steinpilz – Holzzersetzer an Buchen"
+       ],
+       "answer": 2,
+       "explain": "Hallimasch: Parasit an lebenden Bäumen."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": []
+     }
+    }
+   ]
+  }
+ ]
+}

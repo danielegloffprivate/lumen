@@ -1,0 +1,73 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Comprendre un texte littéraire","emoji":"📚","summary":"Repérer la structure d'un récit (schéma narratif) et le point de vue du narrateur (focalisation) pour comprendre l'essentiel d'un texte.","sources":[
+{"kind":"url","name":"Schéma narratif — Wikipédia","url":"https://fr.wikipedia.org/wiki/Schéma_narratif"},
+{"kind":"url","name":"Focalisation (narratologie) — Wikipédia","url":"https://fr.wikipedia.org/wiki/Focalisation_(narratologie)"}]},
+"groups":[{"title":"Lire un récit et en saisir l'essentiel","blocks":[{
+"title":"Structure et point de vue d'un récit","emoji":"📖","lernziele":["zweitsprache-01"],
+"sources":[{"source":1,"location":"Schéma classique"},{"source":2,"location":"Les trois types de focalisation"}],
+"overview":[
+"Un récit suit souvent un plan en **cinq étapes**. C'est le schéma narratif. Il t'aide à savoir où tu en es dans l'histoire.",
+"D'abord la **situation initiale** : tout est stable. Puis l'**élément déclencheur** casse cet équilibre. Viennent les **péripéties**, avec un point culminant. Le **dénouement** arrête l'action. La **situation finale** retrouve un état stable.",
+"L'ordre du texte n'est pas toujours l'ordre de l'histoire. Une **analepse** est un retour en arrière. Un roman policier peut même commencer par l'arrestation.",
+"Deuxième question clé : qui voit et qui sait ? C'est la **focalisation**. Elle contrôle l'information que reçoit le lecteur.",
+"Gérard Genette distingue trois types : **zéro** (le narrateur sait tout), **interne** (on voit par un personnage) et **externe** (on voit de l'extérieur, sans pensées)."],
+"intro":{"hook":"Un texte littéraire en français, c'est comme un film sans sous-titres. Mais si tu connais le plan et la caméra, tu suis l'histoire même sans comprendre chaque mot.","why":"À la Matura, on te demande de comprendre l'essentiel d'un texte, pas chaque mot. Le schéma narratif et la focalisation sont tes deux outils pour y arriver vite.","goals":["Tu peux nommer les cinq étapes du schéma narratif et les retrouver dans un texte.","Tu peux reconnaître une focalisation zéro, interne ou externe.","Tu peux repérer un retour en arrière (analepse) dans un récit."]},
+"keyPoints":[
+"Schéma narratif : situation initiale, élément déclencheur, péripéties, dénouement, situation finale.",
+"L'élément déclencheur (ou perturbateur) rompt l'équilibre du début.",
+"Les péripéties se terminent par un point culminant, souvent vers la fin.",
+"L'analepse est un retour en arrière qui éclaire la psychologie des personnages.",
+"Focalisation zéro : le narrateur en sait plus que les personnages et connaît leurs pensées.",
+"Focalisation interne : on ne sait que ce qu'un personnage perçoit, sait ou ressent ; focalisation externe : seulement les faits et les paroles."],
+"examples":[
+{"concept":"Élément déclencheur","example":"« Un matin, une lettre sans signature arriva. » Le calme du début est rompu : l'histoire démarre."},
+{"concept":"Focalisation interne","example":"« Il sentit son cœur s'emballer ; cette femme lui semblait inconnue et pourtant familière. » On est dans la tête d'un seul personnage. Au début de L'Éducation sentimentale, Flaubert montre le monde à travers le regard de Frédéric."},
+{"concept":"Focalisation externe","example":"« L'homme posa son chapeau, regarda la porte et ne dit rien. » On voit les gestes, jamais les pensées, comme une caméra. Des souris et des hommes de Steinbeck est cité comme exemple."},
+{"concept":"Focalisation zéro","example":"« Pierre croyait être seul, mais Marie, cachée, savait déjà tout de son secret. » Le narrateur connaît l'esprit de plusieurs personnages à la fois."}],
+"story":{"title":"L'examen de lecture","setting":"Salle d'examen. Tu as devant toi un extrait de roman en français et quarante minutes.","ending":"Tu rends ta copie. Tu n'as pas compris chaque mot, mais tu as compris la structure et le regard du texte. C'est l'essentiel.",
+"scenes":[
+{"heading":"Le début calme","narration":["Le texte commence : « Chaque dimanche, la famille Martin déjeunait au jardin, sans surprise. »","Rien ne bouge encore. On découvre le lieu et les personnages."],"challenge":{"prompt":"Quelle étape du schéma narratif lis-tu ?","options":["Le dénouement","La situation initiale","Les péripéties"],"answer":1,"explain":"La situation initiale pose les éléments utiles et montre une situation stable."}},
+{"heading":"La rupture","narration":["Puis : « Ce dimanche-là, la chaise du grand-père resta vide. »","Le calme est brisé. Une question surgit."],"challenge":{"prompt":"Comment s'appelle ce moment ?","options":["L'élément déclencheur","La situation finale","Le point culminant"],"answer":0,"explain":"L'élément déclencheur rompt l'équilibre de la situation initiale."}},
+{"heading":"Le souvenir","narration":["Au milieu du texte, la fille se rappelle soudain une dispute vieille de vingt ans.","Le récit quitte le présent et revient en arrière."],"challenge":{"prompt":"Quel procédé reconnais-tu ?","options":["Une focalisation externe","Un dénouement","Une analepse"],"answer":2,"explain":"Une analepse est un retour en arrière. Elle aide à comprendre la psychologie et les actes des personnages."}},
+{"heading":"Dans la tête de Lucie","narration":["Tu lis : « Lucie avait peur. Elle ne savait pas ce que pensaient les autres, et leur silence la blessait. »","On ne connaît que ce que Lucie ressent."],"challenge":{"prompt":"Quelle focalisation est utilisée ?","options":["Focalisation zéro","Focalisation interne","Focalisation externe"],"answer":1,"explain":"On voit seulement ce qu'un personnage perçoit et ressent : c'est la focalisation interne, même à la troisième personne."}},
+{"heading":"La fin","narration":["Le dernier paragraphe : « Le grand-père revint, et le dimanche suivant, chacun reprit sa place. »","L'action s'arrête, l'équilibre revient."],"challenge":{"prompt":"Quelle est la dernière étape du schéma narratif ?","options":["La situation finale","L'élément déclencheur","Les péripéties"],"answer":0,"explain":"La situation finale retrouve un état stable, qui peut être meilleur ou pire qu'au début."}}]},
+"terms":[
+{"term":"Schéma narratif","definition":"Ensemble des grandes étapes qui composent un récit, de la situation initiale à la situation finale."},
+{"term":"Élément déclencheur","definition":"Événement qui rompt l'équilibre de la situation initiale ; on dit aussi élément perturbateur."},
+{"term":"Péripéties","definition":"Événements et actions des héros après l'élément déclencheur ; elles mènent à un point culminant."},
+{"term":"Dénouement","definition":"Élément de résolution qui met fin aux actions."},
+{"term":"Analepse","definition":"Retour en arrière dans le récit, qui éclaire la psychologie et les actes des personnages."},
+{"term":"Focalisation","definition":"Manière dont l'information est filtrée : à partir de quel point de vue l'histoire est racontée."},
+{"term":"Focalisation zéro","definition":"Le narrateur omniscient en sait plus que les personnages et accède à leurs pensées."}],
+"facts":[
+{"statement":"La situation finale retrouve un état stable.","isTrue":true,"explain":"C'est la dernière étape : le récit revient à une stabilité."},
+{"statement":"Dans la situation finale, la situation des héros s'améliore toujours.","isTrue":false,"explain":"Dans les contes elle s'améliore, mais dans d'autres histoires elle peut se dégrader."},
+{"statement":"Les péripéties se terminent par un point culminant.","isTrue":true,"explain":"Ce point culminant (climax) se situe le plus souvent vers la fin."},
+{"statement":"Le schéma narratif doit toujours suivre l'ordre chronologique.","isTrue":false,"explain":"Il n'est pas soumis à la chronologie : un roman policier peut commencer par l'arrestation."},
+{"statement":"En focalisation externe, le lecteur ne connaît pas les pensées des personnages.","isTrue":true,"explain":"Le narrateur rapporte seulement les faits et les paroles."},
+{"statement":"La focalisation interne n'existe qu'à la première personne.","isTrue":false,"explain":"Elle se rencontre aussi à la troisième personne, comme au début de L'Éducation sentimentale."},
+{"statement":"Gérard Genette a présenté les trois types de focalisation dans Figures III (1972).","isTrue":true,"explain":"Dans « Discours du récit », publié dans Figures III, au Seuil, en 1972."},
+{"statement":"En focalisation zéro, le narrateur en sait moins que les personnages.","isTrue":false,"explain":"C'est l'inverse : le narrateur omniscient en sait plus qu'eux."}],
+"quiz":[
+{"question":"Quelle est la deuxième étape du schéma narratif ?","options":["Les péripéties","L'élément déclencheur","Le dénouement","La situation initiale"],"answer":1,"explain":"Après la situation initiale vient l'élément déclencheur, qui rompt l'équilibre."},
+{"question":"Quel autre nom donne-t-on au dénouement ?","options":["L'incipit","L'explicit","L'élément de résolution","Le nœud"],"answer":2,"explain":"Le dénouement est aussi appelé élément de résolution : il met fin aux actions."},
+{"question":"Qu'est-ce qu'une analepse ?","options":["Un saut vers le futur","Un retour en arrière","Un dialogue","Une description de lieu"],"answer":1,"explain":"L'analepse est un retour en arrière dans le récit."},
+{"question":"Dans quelle focalisation le narrateur connaît-il les pensées de tous les personnages ?","options":["Externe","Interne","Zéro","Aucune"],"answer":2,"explain":"La focalisation zéro (omnisciente) donne accès aux pensées intimes des personnages."},
+{"question":"Quelle œuvre est citée comme exemple de focalisation uniquement externe ?","options":["L'Éducation sentimentale","Des souris et des hommes","Figures III","Sémantique structurale"],"answer":1,"explain":"Des souris et des hommes de Steinbeck est présenté comme utilisant seulement la focalisation externe."},
+{"question":"Quel autre nom donne-t-on à la situation initiale ?","options":["L'incipit","L'explicit","Le climax","Le nœud"],"answer":0,"explain":"La situation initiale est aussi appelée incipit ; la situation finale, explicit."}],
+"cloze":[
+{"sentence":"L'élément ___ rompt l'équilibre de la situation initiale.","answer":"déclencheur","hint":"Aussi appelé perturbateur."},
+{"sentence":"Les péripéties se terminent par un point ___.","answer":"culminant","hint":"Le climax."},
+{"sentence":"Un retour en arrière dans un récit s'appelle une ___.","answer":"analepse","hint":"Mot commençant par « ana- »."},
+{"sentence":"En focalisation ___, on ne voit que ce qu'un personnage perçoit et ressent.","answer":"interne","hint":"Le contraire d'externe."},
+{"sentence":"La théorie des trois focalisations vient de Gérard ___.","answer":"Genette","hint":"Auteur de Figures III."}],
+"sequences":[
+{"prompt":"Remets les étapes du schéma narratif dans l'ordre.","items":["Situation initiale","Élément déclencheur","Péripéties","Dénouement","Situation finale"]}],
+"exam":[
+{"question":"« Marc ouvrit la porte. Il regarda la pièce vide, prit une clé et sortit sans un mot. » Quelle focalisation domine ?","options":["Focalisation zéro","Focalisation interne","Focalisation externe","Analepse"],"answer":2,"explain":"On voit seulement des gestes, aucune pensée ni sentiment : c'est la focalisation externe."},
+{"question":"« Julie croyait que son frère mentait ; lui, de son côté, rêvait déjà de partir et ne se doutait de rien. » Quelle focalisation ?","options":["Focalisation interne fixe","Focalisation zéro","Focalisation externe","Aucune focalisation"],"answer":1,"explain":"Le narrateur connaît les pensées de deux personnages à la fois : il est omniscient."},
+{"question":"Un roman policier commence par l'arrestation du coupable et raconte ensuite l'enquête. Que montre ce cas ?","options":["Le texte n'a pas de schéma narratif","Le schéma narratif n'est pas soumis à la chronologie","L'arrestation est forcément la situation initiale","Il s'agit d'une focalisation externe"],"answer":1,"explain":"Le schéma narratif peut être présenté dans un autre ordre que l'ordre des événements."},
+{"question":"Au milieu d'un roman, le héros se rappelle son enfance malheureuse, ce qui explique sa méfiance. À quoi sert ce passage ?","options":["C'est l'élément déclencheur","C'est une analepse qui éclaire la psychologie du personnage","C'est la situation finale","C'est une focalisation externe"],"answer":1,"explain":"Une analepse revient en arrière et aide à comprendre la psychologie et les actes du personnage."},
+{"question":"Tu lis une nouvelle à la troisième personne, mais tu ne connais que les peurs et les perceptions d'une seule personne. Que conclus-tu ?","options":["C'est une focalisation interne","C'est forcément une focalisation zéro","C'est une focalisation externe","Il n'y a pas de narrateur"],"answer":0,"explain":"La focalisation interne existe aussi à la troisième personne, comme au début de L'Éducation sentimentale."},
+{"question":"À la fin d'un récit, le héros a tout perdu, mais la situation est de nouveau stable. Comment l'analyser ?","options":["Ce n'est pas une situation finale, car elle est négative","C'est l'élément déclencheur","C'est une situation finale dégradée","Ce sont des péripéties"],"answer":2,"explain":"La situation finale est un état stable ; elle peut s'améliorer, comme dans les contes, ou se dégrader."}]
+}]}]}

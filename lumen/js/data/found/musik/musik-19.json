@@ -1,0 +1,75 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Vortragsstück stilistisch-historisch einordnen","emoji":"🎼","summary":"Wie du dein Vortragsstück einer Epoche zuordnest: Epochen als Hilfsmittel, typische Merkmale von Barock, Klassik und Romantik und was das über die Bedeutung des Werks verrät.","sources":[
+{"kind":"url","name":"Geschichte der Musik – Wikipedia","url":"https://de.wikipedia.org/wiki/Geschichte_der_Musik"},
+{"kind":"url","name":"Generalbass – Wikipedia","url":"https://de.wikipedia.org/wiki/Generalbass"},
+{"kind":"url","name":"Musik der Romantik – Wikipedia","url":"https://de.wikipedia.org/wiki/Musik_der_Romantik"},
+{"kind":"url","name":"Programmmusik – Wikipedia","url":"https://de.wikipedia.org/wiki/Programmmusik"}]},
+"groups":[{"title":"Analyse des Vortragsstücks","blocks":[{
+"title":"Komponist, Epoche und Stil deines Stücks","emoji":"🕰️","lernziele":["musik-19"],
+"sources":[{"source":1,"location":"Epochen; Epochengrenzen"},{"source":2,"location":"Generalbass-Zeitalter; Ablösung in der Frühklassik"},{"source":3,"location":"Merkmale"},{"source":4,"location":"Definition; Sinfonische Dichtung"}],
+"overview":[
+"In der Prüfung sollst du dein Vortragsstück **einordnen**. Du nennst Komponist/in und Epoche. Dann belegst du die Einordnung mit Merkmalen aus den Noten.",
+"Epochen sind **Hilfskonstruktionen** der Geschichtsschreibung. Stile lösen sich nicht schlagartig ab. Es gibt fliessende Übergänge und gleichzeitige Strömungen. Deshalb überlappen die Zeitspannen.",
+"Grobe Zeitspannen: **Barock** ca. 1600–1750. Klassik ca. 1720–1830 (Wiener Klassik). Romantik im 19. und frühen 20. Jahrhundert. Danach folgen u. a. Impressionismus (ca. 1890–1920) und Expressionismus (ca. 1906–1930).",
+"Typische Spuren: Im Barock steht der **Generalbass**. Nur Oberstimme und Bass sind notiert, die Akkorde werden improvisiert. In der Frühklassik verschwindet der Generalbass. Die Romantik betont den **gefühlvollen Ausdruck**, erweitert die Harmonik und verbindet Musik oft mit Literatur.",
+"Die musikhistorische Bedeutung zeigst du, indem du das Werk in seinen Kontext stellst. Passt es typisch in seine Epoche? Weist es schon voraus? Oder greift es zurück? Ein Merkmal kann vor einer Epoche auftauchen und nach ihr weiterleben."],
+"intro":{"hook":"Stell dir vor, du findest ein Foto ohne Datum. An Kleidung, Auto und Frisur erkennst du trotzdem das Jahrzehnt. Genau so liest du ein Musikstück.","why":"Die Einordnung zeigt, dass du dein Stück wirklich verstehst und nicht nur spielst. In der Prüfung musst du jede Behauptung mit Merkmalen belegen.","goals":["Du kannst die grossen Epochen mit ungefähren Zeitspannen nennen.","Du kannst typische Stilmerkmale im Notentext erkennen und einer Epoche zuordnen.","Du kannst erklären, warum Epochengrenzen unscharf sind."]},
+"keyPoints":[
+"Einordnen heisst: Komponist/in, Entstehungszeit, Epoche nennen und mit Merkmalen begründen.",
+"Epochen sind Hilfskonstruktionen mit fliessenden Übergängen.",
+"Barock (ca. 1600–1750): Generalbass-Zeitalter, Affektenlehre.",
+"Frühklassik: Der Generalbass wird abgelöst.",
+"Romantik: gefühlvoller Ausdruck, Auflösung klassischer Formen, erweiterte Harmonik, aussermusikalische Ideen.",
+"Programmmusik folgt einem aussermusikalischen Programm, oft durch Titel angezeigt."],
+"examples":[
+{"concept":"Generalbass erkennen","example":"In deinen Noten steht eine Bassstimme mit kleinen Ziffern darüber. Die Akkorde sind nicht ausgeschrieben. Das deutet stark auf den Barock."},
+{"concept":"Affektenlehre","example":"Ein barocker Satz hält einen einzigen Gefühlszustand, etwa Trauer, durch. Die Affektenlehre hat solche Gefühle systematisch geordnet."},
+{"concept":"Programmmusik","example":"Ein Orchesterwerk heisst nach einer Sage oder einem Gedicht. Der Titel liefert das Programm. Das ist typisch für das 19. Jahrhundert, zum Beispiel in der einsätzigen sinfonischen Dichtung."},
+{"concept":"Fliessender Übergang","example":"Ein Stück um 1740 kann noch Generalbass haben und schon neue Züge zeigen. Die Zeitspannen von Barock und Klassik überlappen sich ja."}],
+"story":{"title":"Die Mappe ohne Titelblatt","setting":"Du bereitest deine Musikmatura vor. In der Bibliothek findest du eine Notenmappe. Das Titelblatt fehlt. Deine Lehrerin sagt: «Ordne die Stücke ein. Begründe jede Antwort.»","ending":"Am Ende liegen alle Stücke sortiert vor dir. Du hast nicht geraten, sondern belegt. Genau so wirst du dein eigenes Vortragsstück präsentieren.",
+"scenes":[
+{"heading":"Ziffern über dem Bass","narration":["Im ersten Stück stehen nur eine Melodie und eine Basslinie. Über dem Bass siehst du kleine Zahlen. Die Akkorde fehlen."],"challenge":{"prompt":"Welche Einordnung ist am besten begründet?","options":["Romantik, weil die Harmonik erweitert ist","Barock, weil ein Generalbass notiert ist","Impressionismus, weil Akkorde fehlen"],"answer":1,"explain":"Bezifferter Bass mit improvisierten Akkorden ist der Generalbass. Der Barock gilt als Generalbass-Zeitalter."}},
+{"heading":"Ein Gefühl, ein Satz","narration":["Ein weiterer Satz bleibt von Anfang bis Ende in derselben ernsten Stimmung. Du willst das mit einem Fachbegriff erklären."],"challenge":{"prompt":"Welcher Begriff passt?","options":["Affektenlehre","Gesamtkunstwerk","Sinfonische Dichtung"],"answer":0,"explain":"Die barocke Affektenlehre hat Gefühlsregungen stilisiert und systematisiert."}},
+{"heading":"Ein Titel als Geschichte","narration":["Das dritte Stück ist einsätzig für Orchester. Es trägt den Titel einer Sage. Die Musik scheint die Handlung nachzuzeichnen."],"challenge":{"prompt":"Wie nennst du diese Art Musik?","options":["Absolute Musik","Generalbassmusik","Programmmusik"],"answer":2,"explain":"Programmmusik folgt einem aussermusikalischen Programm, oft durch Titel angezeigt. Die sinfonische Dichtung ist ihre typische Form im 19. Jahrhundert."}},
+{"heading":"Mitten im Übergang","narration":["Ein Stück ist auf 1745 datiert. Es hat Generalbass, klingt aber schon anders als ältere Stücke. Eine Kollegin sagt: «Das ist ein Fehler, 1745 muss rein barock sein.»"],"challenge":{"prompt":"Was antwortest du?","options":["Sie hat recht, Epochen enden an einem festen Datum.","Nein, Epochen sind Hilfskonstruktionen mit fliessenden Übergängen.","Nein, 1745 gehört eindeutig zur Romantik."],"answer":1,"explain":"Stile lösen sich nicht schlagartig ab. Barock und Klassik überlappen sich zeitlich."}},
+{"heading":"Die Bedeutung zeigen","narration":["Dein Lieblingsstück in der Mappe hat eine kühne Harmonik und sprengt eine klassische Form. Du sollst seine Bedeutung darlegen."],"challenge":{"prompt":"Welche Aussage ist am stärksten?","options":["Es ist schön, darum ist es bedeutend.","Es ist alt, darum ist es bedeutend.","Es zeigt typische romantische Merkmale: erweiterte Harmonik und aufgelöste klassische Form."],"answer":2,"explain":"Bedeutung belegst du mit Merkmalen im Kontext der Epoche, nicht mit Geschmack oder Alter."}}]},
+"terms":[
+{"term":"Epoche","definition":"Zeitlicher Abschnitt der Musikgeschichte. Eine historiographische Hilfskonstruktion mit fliessenden Grenzen."},
+{"term":"Generalbass (Basso continuo)","definition":"Bassstimme, über der die Akkorde nicht ausgeschrieben sind. Sie werden improvisiert. Kennzeichen des Barock."},
+{"term":"Affektenlehre","definition":"Barocke Lehre, die Gefühlsregungen stilisiert und systematisiert."},
+{"term":"Programmmusik","definition":"Musik, die einem aussermusikalischen Programm folgt, etwa durch Titel oder Überschriften angezeigt."},
+{"term":"Absolute Musik","definition":"Gegenbegriff zur Programmmusik. Im 19. Jahrhundert stritten die Lager darüber."},
+{"term":"Sinfonische Dichtung","definition":"Meist einsätzige Orchesterform der Programmmusik."},
+{"term":"Gesamtkunstwerk","definition":"Begriff Richard Wagners, u. a. in «Die Kunst und die Revolution» (1849)."}],
+"facts":[
+{"statement":"Der Barock wird oft als Generalbass-Zeitalter bezeichnet.","isTrue":true,"explain":"Typisch sind notierte Ober- und Bassstimme, die Akkorde werden improvisiert."},
+{"statement":"Epochen beginnen und enden an exakt festgelegten Jahren.","isTrue":false,"explain":"Epochen sind Hilfskonstruktionen. Übergänge sind fliessend."},
+{"statement":"Der Generalbass wurde in der Frühklassik abgelöst.","isTrue":true,"explain":"Danach trat das ausgeschriebene, obligate Accompagnement an seine Stelle."},
+{"statement":"Programmmusik verzichtet grundsätzlich auf Titel und Überschriften.","isTrue":false,"explain":"Gerade Titel und Überschriften machen das Programm oft deutlich."},
+{"statement":"Die Romantik verbindet Musik häufig mit literarischen Ideen.","isTrue":true,"explain":"Die Verbindung mit aussermusikalischen, oft literarischen Ideen ist ein Kennzeichen."},
+{"statement":"Die Romantik hält streng an den klassischen Formen fest.","isTrue":false,"explain":"Typisch ist gerade die Auflösung der klassischen Formen."},
+{"statement":"Die Affektenlehre gehört vor allem zur Romantik.","isTrue":false,"explain":"Sie ist ein Kennzeichen des Barock."},
+{"statement":"Merkmale einer Epoche können schon vor ihrem Beginn auftauchen.","isTrue":true,"explain":"Epochen entstehen graduell. Eigenschaften können vorher bestehen und nachher fortwirken."}],
+"quiz":[
+{"question":"Welche Zeitspanne nennt die Quelle für den Barock?","options":["ca. 1450–1550","ca. 1600–1750","ca. 1750–1900","ca. 1890–1920"],"answer":1,"explain":"Barock: ca. 1600 bis 1750."},
+{"question":"Was ist beim Generalbass NICHT ausgeschrieben?","options":["Die Akkorde","Die Bassstimme","Die Oberstimme","Die Taktart"],"answer":0,"explain":"Notiert sind Oberstimme und Bass. Die Akkorde werden improvisiert."},
+{"question":"Welches Merkmal gehört zur Romantik?","options":["Generalbass als Grundlage","Strikte Einhaltung klassischer Formen","Erweiterung der traditionellen Harmonik","Affektenlehre als Systematik"],"answer":2,"explain":"Die Romantik erweitert und überschreitet schliesslich die traditionelle Harmonik."},
+{"question":"Was zeigt bei Programmmusik oft das Programm an?","options":["Die Tonart","Titel und Überschriften","Die Besetzung","Die Taktzahl"],"answer":1,"explain":"Das aussermusikalische Programm wird oft durch Titel und Überschriften deutlich."},
+{"question":"Warum überlappen sich Epochen-Zeitspannen?","options":["Weil Komponisten Daten falsch notierten","Weil es nur eine Epoche gibt","Weil Musik keine Geschichte hat","Weil Stile sich nicht schlagartig ablösen"],"answer":3,"explain":"Es gibt fliessende Übergänge und gleichzeitige Strömungen."},
+{"question":"Welche Form wählten Komponisten der Programmmusik meist?","options":["Die einsätzige sinfonische Dichtung","Die barocke Suite","Die Generalbass-Sonate","Die Fuge"],"answer":0,"explain":"Meist die einsätzige sinfonische Dichtung."}],
+"cloze":[
+{"sentence":"Der Barock gilt als ___-Zeitalter.","answer":"Generalbass","hint":"Bassstimme mit improvisierten Akkorden"},
+{"sentence":"Die barocke ___ stilisiert und systematisiert Gefühlsregungen.","answer":"Affektenlehre","hint":"Lehre von den Affekten"},
+{"sentence":"Epochen sind historiographische ___.","answer":"Hilfskonstruktionen","hint":"Werkzeuge der Geschichtsschreibung"},
+{"sentence":"Programmmusik folgt einem ___ Programm.","answer":"aussermusikalischen","hint":"Etwas ausserhalb der Musik"},
+{"sentence":"Den Begriff Gesamtkunstwerk prägte Richard ___.","answer":"Wagner","hint":"Komponist, Schrift von 1849"}],
+"sequences":[
+{"prompt":"Ordne die Epochen nach ihrem Beginn.","items":["Barock","Klassik","Romantik","Impressionismus"]}],
+"exam":[
+{"question":"Dein Stück hat einen bezifferten Bass und hält durchgehend einen Affekt. Welche Einordnung begründest du am besten?","options":["Barock: Generalbass und Affektenlehre","Romantik: literarische Idee","Klassik: obligates Accompagnement"],"answer":0,"explain":"Beide Merkmale zeigen auf den Barock."},
+{"question":"Ein Klavierstück trägt einen poetischen Titel und ist harmonisch kühn. Was ist die stärkste Argumentation?","options":["Barock, weil ein Titel vorhanden ist","Romantik, weil aussermusikalische Idee und erweiterte Harmonik zusammenkommen","Klassik, weil es für Klavier ist"],"answer":1,"explain":"Literarische Idee und erweiterte Harmonik sind romantische Kennzeichen."},
+{"question":"Die Prüferin fragt: «Warum geben Sie nur ‹ca.› bei der Epoche an?» Was antwortest du?","options":["Weil ich das Datum vergessen habe","Weil Epochen keine Bedeutung haben","Weil Epochen Hilfskonstruktionen mit fliessenden Übergängen sind"],"answer":2,"explain":"Die Grenzen sind unscharf. Stile überlappen sich."},
+{"question":"Ein Stück um 1760 hat keinen Generalbass mehr. Was folgerst du?","options":["Es passt zur Frühklassik, in der der Generalbass abgelöst wurde","Es muss ein Irrtum sein, um 1760 gab es nur Barock","Es ist sicher Programmmusik"],"answer":0,"explain":"In der Frühklassik wurde der Generalbass abgelöst."},
+{"question":"Wie zeigst du die musikhistorische Bedeutung eines Werks am überzeugendsten?","options":["Mit deinem persönlichen Geschmack","Mit Merkmalen, die du in Bezug zur Epoche setzt","Mit der Länge des Stücks"],"answer":1,"explain":"Bedeutung belegst du mit Merkmalen im Kontext: typisch, vorausweisend oder rückgreifend."},
+{"question":"Ein Werk des 19. Jahrhunderts verzichtet bewusst auf jedes Programm. Wie ordnest du das ein?","options":["Als Programmmusik","Als Generalbassmusik","Als absolute Musik, die Gegenseite im Streit des 19. Jahrhunderts"],"answer":2,"explain":"Im 19. Jahrhundert stritten Programmmusik und absolute Musik."}]
+}]}]}

@@ -1,0 +1,288 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Migration: Gründe, Beispiele und Auswirkungen",
+    "emoji": "🧳",
+    "summary": "Warum Menschen ihre Heimat verlassen, welche aktuellen Beispiele es gibt und wie Migration Menschen, Herkunftsländer und Umwelt betrifft.",
+    "sources": [
+      { "kind": "url", "name": "Flucht und Migration global. Dynamiken, Hintergründe, Debatten (Fröhlich & Krause, APuZ, bpb, 2024)", "url": "https://www.bpb.de/shop/zeitschriften/apuz/flucht-und-migration-2024/555936/flucht-und-migration-global/" },
+      { "kind": "url", "name": "Wie sich Migration auf die Herkunftsländer auswirkt (Matthias Lücke, bpb Kurzdossier, 2021)", "url": "https://www.bpb.de/themen/migration-integration/kurzdossiers/344328/wie-sich-migration-auf-die-herkunftslaender-auswirkt" },
+      { "kind": "url", "name": "Umweltflüchtling – Wikipedia", "url": "https://de.wikipedia.org/wiki/Umweltflüchtling" }
+    ]
+  },
+  "groups": [ {
+    "title": "Migration verstehen und bewerten",
+    "blocks": [
+      {
+        "title": "Gründe für Migration und aktuelle Beispiele",
+        "emoji": "🧭",
+        "lernziele": ["geographie-20"],
+        "sources": [
+          { "source": 1, "location": "Abschnitte zu Zahlen, Fluchtursachen und Zielregionen" },
+          { "source": 3, "location": "Definition, Ursachen, Zahlen, Beispiele, Kritik" }
+        ],
+        "overview": [
+          "Menschen sind schon immer gewandert. Migration ist in der Geschichte eher die **Regel** als die Ausnahme. Gründe können sozial, wirtschaftlich, ökologisch oder politisch sein.",
+          "Man unterscheidet **freiwillige** Migration (z. B. Arbeit, Familie, Ausbildung) und **erzwungene** Migration, also Flucht vor Krieg, Gewalt, Verfolgung oder Katastrophen. Oft wirken mehrere Gründe zusammen.",
+          "2020 lebten rund **281 Millionen** Menschen ausserhalb ihres Geburtslandes, das sind 3,6 % der Weltbevölkerung. Die meisten gingen wegen Arbeit, Familie oder Ausbildung.",
+          "Laut UNHCR waren rund **117,3 Millionen** Menschen vertrieben. Davon waren 68,3 Millionen Binnenvertriebene, also im eigenen Land geflohen. 73 % aller Geflüchteten kamen aus nur fünf Ländern: Afghanistan, Syrien, Venezuela, Ukraine und Sudan.",
+          "Auch die **Umwelt** ist ein Grund: Dürre, Wüstenbildung, Bodenerosion, Versalzung und steigender Meeresspiegel. Solche Umweltmigration findet vor allem **innerhalb** von Ländern statt."
+        ],
+        "intro": {
+          "hook": "Stell dir vor, 117,3 Millionen Menschen sind auf der Flucht. Und fast drei Viertel aller Geflüchteten stammen aus nur fünf Ländern.",
+          "why": "An der Matura sollst du Migrationsgründe nicht nur aufzählen, sondern mit aktuellen Beispielen belegen und sauber unterscheiden.",
+          "goals": [
+            "Du kannst freiwillige und erzwungene Migration unterscheiden.",
+            "Du kannst politische, wirtschaftliche, soziale und ökologische Gründe mit Beispielen belegen.",
+            "Du kannst aktuelle Zahlen zu Migration und Flucht einordnen.",
+            "Du kannst erklären, warum Umweltmigration schwer abzugrenzen ist."
+          ]
+        },
+        "keyPoints": [
+          "Migration hat fast immer mehrere Gründe gleichzeitig.",
+          "Fluchtursachen: bewaffnete Konflikte, Gewalt, Verfolgung, Diskriminierung, Wirtschaftskrisen, Umweltkatastrophen, fehlender Zugang zu Bildung oder Gesundheit.",
+          "Die meisten internationalen Migrantinnen und Migranten gehen wegen Arbeit, Familie oder Ausbildung.",
+          "69 % der Geflüchteten (2023) blieben in ihrer Herkunftsregion, meist in Nachbarstaaten.",
+          "75 % der Geflüchteten lebten 2023 in Ländern mit niedrigem oder mittlerem Einkommen.",
+          "Umweltflüchtlinge fallen nicht unter die Genfer Flüchtlingskonvention von 1951.",
+          "Wer keine Mittel hat, kann oft gar nicht weg: Man spricht von Immobilität oder 'trapped populations'."
+        ],
+        "examples": [
+          { "concept": "Flucht vor Krieg", "example": "Syrien und die Ukraine gehören zu den fünf Ländern, aus denen 73 % aller Geflüchteten stammen." },
+          { "concept": "Flucht vor Gewalt und Krise", "example": "Auch Afghanistan, Venezuela und der Sudan gehören zu diesen fünf Hauptherkunftsländern." },
+          { "concept": "Arbeitsmigration", "example": "Polnische Pflegekräfte betreuen ältere Menschen in Deutschland; moldauische Bauarbeiter arbeiten in Moskau." },
+          { "concept": "Meeresspiegelanstieg", "example": "Für Tuvalu ist eine Umsiedlung aufs Festland geplant. Im Dorf Shishmaref in Alaska wurde die Umsiedlung 2002 und 2016 beschlossen." },
+          { "concept": "Umstrittener Klimabezug", "example": "Ob die Dürre in Syrien 2007–2010 die Fluchtwelle 2015 mitverursacht hat, ist in der Forschung umstritten." },
+          { "concept": "Visa-Ungleichheit", "example": "Bürger sehr hoch entwickelter Länder reisen in rund 85 % aller Länder visumfrei. Menschen aus armen Ländern weichen oft auf irreguläre Routen aus." }
+        ],
+        "story": {
+          "title": "Ein Tag beim Migrationsbüro",
+          "setting": "Du machst ein Praktikum bei einer Organisation, die Menschen auf der Flucht unterstützt. Heute sortierst du Fälle nach ihren Gründen.",
+          "ending": "Am Abend merkst du: Hinter jeder Zahl steckt eine Mischung aus Gründen. Wer Migration verstehen will, muss genau hinschauen.",
+          "scenes": [
+            {
+              "heading": "Die grosse Zahl",
+              "narration": ["Deine Chefin zeigt dir eine Statistik. 2020 lebten rund 281 Millionen Menschen ausserhalb ihres Geburtslandes. Das sind 3,6 % der Weltbevölkerung. Die meisten gingen wegen Arbeit, Familie oder Ausbildung."],
+              "challenge": { "prompt": "Was ist laut der Statistik der häufigste Grund für internationale Migration?", "options": ["Krieg", "Arbeit, Familie oder Ausbildung", "Naturkatastrophen"], "answer": 1, "explain": "Die meisten Migrantinnen und Migranten wandern aus Gründen wie Arbeit, Familie oder Ausbildung, nicht wegen Flucht.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Fünf Länder",
+              "narration": ["Auf einer Weltkarte sind fünf Länder rot markiert: Afghanistan, Syrien, Venezuela, Ukraine und Sudan. Aus ihnen stammen 73 % aller Geflüchteten. Die Gründe sind Krieg, Gewalt und schwere Krisen."],
+              "challenge": { "prompt": "Welches Land gehört NICHT zu den fünf Hauptherkunftsländern von Geflüchteten?", "options": ["Sudan", "Venezuela", "Bangladesch"], "answer": 2, "explain": "Die fünf Länder sind Afghanistan, Syrien, Venezuela, Ukraine und Sudan.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Wohin fliehen die Menschen?",
+              "narration": ["Ein Kollege glaubt, die meisten Geflüchteten kämen nach Europa. Du schaust nach: 2023 blieben 69 % in ihrer Herkunftsregion, meist in Nachbarstaaten. Und 68,3 Millionen Vertriebene haben ihr Land gar nicht verlassen."],
+              "challenge": { "prompt": "Was stimmt für die meisten Geflüchteten?", "options": ["Sie fliehen in Nachbarstaaten oder innerhalb des eigenen Landes.", "Sie fliehen nach Europa.", "Sie fliehen nach Nordamerika."], "answer": 0, "explain": "69 % bleiben in der Region; dazu kommen 68,3 Millionen Binnenvertriebene.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Das sinkende Dorf",
+              "narration": ["Ein Fall aus Alaska: Das Dorf Shishmaref mit rund 600 Einwohnern verliert durch Herbst- und Winterstürme Land. Die Umsiedlung wurde schon 2002 und 2016 beschlossen. Die Kosten werden auf etwa 300 Millionen Dollar geschätzt."],
+              "challenge": { "prompt": "Welche Art von Migrationsgrund zeigt Shishmaref?", "options": ["Politische Verfolgung", "Umweltbedingter Grund", "Arbeitsmigration"], "answer": 1, "explain": "Landverlust durch Stürme ist ein ökologischer Grund. Shishmaref gilt als erste Umweltflüchtlings-Gemeinde Nordamerikas.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Schutz oder nicht?",
+              "narration": ["Eine Frau ist vor einer Dürre geflohen. Du prüfst: Die Genfer Flüchtlingskonvention von 1951 schützt bei Verfolgung wegen Rasse, Religion, Nationalität, sozialer Gruppe oder politischer Überzeugung. Umweltschäden stehen nicht darin."],
+              "challenge": { "prompt": "Ist sie nach der Genfer Flüchtlingskonvention automatisch ein Flüchtling?", "options": ["Ja, Dürre ist ein anerkannter Grund.", "Nein, Umweltgründe sind nicht ausdrücklich erfasst.", "Ja, aber nur in der EU."], "answer": 1, "explain": "Umweltflüchtlinge fallen nicht ausdrücklich unter Artikel 1 der Konvention.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Klima oder Politik?",
+              "narration": ["Zum Schluss eine Debatte: Hat die Dürre 2007–2010 den Krieg in Syrien und die Flucht 2015 ausgelöst? Einige Forschende sagen ja. Andere nennen jahrzehntelanges Missmanagement von Wasser und Boden oder politische Ursachen als wichtiger."],
+              "challenge": { "prompt": "Wie bewertest du die Rolle des Klimas für die Flucht aus Syrien am besten?", "options": ["Eindeutig die einzige Ursache.", "Umstritten; politische Ursachen und Missmanagement werden als wichtig betont.", "Spielte sicher keine Rolle."], "answer": 1, "explain": "Die Forschung ist uneins. Mehrere Studien betonen politische Ursachen und schlechte Landnutzung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Migration", "definition": "Dauerhafte oder vorübergehende Verlagerung des Wohnorts innerhalb eines Landes oder über Grenzen hinweg." },
+          { "term": "Flucht", "definition": "Erzwungene Migration, etwa wegen Krieg, Gewalt, Verfolgung oder Katastrophen." },
+          { "term": "Binnenvertriebene", "definition": "Menschen, die vertrieben wurden, aber im eigenen Land bleiben. Laut UNHCR rund 68,3 Millionen." },
+          { "term": "Genfer Flüchtlingskonvention", "definition": "Abkommen von 1951 (Protokoll 1967); schützt Menschen, die wegen Rasse, Religion, Nationalität, sozialer Gruppe oder politischer Überzeugung verfolgt werden." },
+          { "term": "Umweltflüchtling", "definition": "Person, die wegen Umweltveränderungen oder Naturkatastrophen ihre Heimat verlassen muss; rechtlich kein Flüchtling im Sinne der Konvention." },
+          { "term": "Klimaflüchtling", "definition": "Umweltflüchtling, bei dem die menschengemachte Erderwärmung als Ursache gilt." },
+          { "term": "Umweltmigration", "definition": "Oberbegriff für Migration, die mit Umweltproblemen zusammenhängt." },
+          { "term": "Immobilität", "definition": "Menschen können trotz Not nicht weggehen, weil Mittel fehlen ('trapped populations'); sie sind besonders verletzlich." },
+          { "term": "UNHCR", "definition": "UN-Flüchtlingshilfswerk, gegründet 1950." }
+        ],
+        "facts": [
+          { "statement": "2020 lebten rund 281 Millionen Menschen ausserhalb ihres Geburtslandes.", "isTrue": true, "explain": "Das entspricht 3,6 % der Weltbevölkerung." },
+          { "statement": "Die meisten Menschen auf der Welt verlassen irgendwann ihr Geburtsland.", "isTrue": false, "explain": "Die meisten Menschen verlassen ihr Geburtsland nie." },
+          { "statement": "73 % aller Geflüchteten kamen aus Afghanistan, Syrien, Venezuela, der Ukraine und dem Sudan.", "isTrue": true, "explain": "Fünf Länder stellen fast drei Viertel aller Geflüchteten." },
+          { "statement": "Die meisten Geflüchteten leben in reichen Ländern.", "isTrue": false, "explain": "2023 lebten 75 % in Ländern mit niedrigem oder mittlerem Einkommen." },
+          { "statement": "Umweltflüchtlinge sind durch die Genfer Flüchtlingskonvention ausdrücklich geschützt.", "isTrue": false, "explain": "Umweltgründe stehen nicht in Artikel 1 der Konvention." },
+          { "statement": "Klimabedingte Migration findet vor allem innerhalb von Ländern statt.", "isTrue": true, "explain": "Studien zeigen viel stärkere Effekte auf die Binnenmigration als auf internationale Migration." },
+          { "statement": "Dürre und Trockenheit gelten als wichtige Treiber von Umweltmigration.", "isTrue": true, "explain": "Besonders in Regionen, die sich schlecht anpassen können." },
+          { "statement": "Es ist eindeutig bewiesen, dass der Klimawandel den Syrienkrieg ausgelöst hat.", "isTrue": false, "explain": "Das ist umstritten; viele Forschende betonen politische Ursachen und Missmanagement." },
+          { "statement": "Der Begriff Umweltflüchtling wurde 1985 in einem UNEP-Bericht eingeführt.", "isTrue": true, "explain": "Eingeführt von Essam El Hinnawi." },
+          { "statement": "Menschen aus armen Ländern können in rund 85 % aller Länder visumfrei reisen.", "isTrue": false, "explain": "Das gilt für Bürger sehr hoch entwickelter Länder; Menschen aus armen Ländern sind stark eingeschränkt." }
+        ],
+        "quiz": [
+          { "question": "Wie viele Menschen waren laut UNHCR (zitiert 2024) weltweit vertrieben?", "options": ["Rund 37,6 Millionen", "Rund 117,3 Millionen", "Rund 281 Millionen", "Rund 1 Milliarde"], "answer": 1, "explain": "117,3 Millionen Vertriebene; 281 Millionen ist die Zahl aller internationalen Migrantinnen und Migranten (2020)." },
+          { "question": "Was sind Binnenvertriebene?", "options": ["Menschen, die in ein Nachbarland fliehen", "Menschen, die innerhalb ihres eigenen Landes fliehen", "Arbeitsmigranten in der EU", "Rückkehrer"], "answer": 1, "explain": "Sie überqueren keine Staatsgrenze." },
+          { "question": "Welcher Grund ist ein ökologischer Migrationsgrund?", "options": ["Politische Verfolgung", "Höhere Löhne im Ausland", "Versalzung von Böden", "Familiennachzug"], "answer": 2, "explain": "Versalzung, Wüstenbildung, Erosion und Wassermangel sind Umweltgründe." },
+          { "question": "Wo lebten 2023 die meisten Geflüchteten?", "options": ["In ihrer Herkunftsregion, meist in Nachbarstaaten", "In Westeuropa", "In Nordamerika", "In Ozeanien"], "answer": 0, "explain": "69 % flohen innerhalb ihrer Region." },
+          { "question": "Warum ist der Begriff 'Umweltflüchtling' schwer abzugrenzen?", "options": ["Weil es keine Umweltschäden gibt", "Weil Umwelt-, Wirtschafts- und Konfliktgründe oft vermischt sind", "Weil nur Inselstaaten betroffen sind", "Weil die UNO ihn verboten hat"], "answer": 1, "explain": "Aus einer geschädigten Region können Umwelt-, Wirtschafts- oder Kriegsmigranten kommen." },
+          { "question": "Welches Beispiel passt zu Meeresspiegelanstieg als Migrationsgrund?", "options": ["Moldauische Bauarbeiter in Moskau", "Geplante Umsiedlung aus Tuvalu", "Syrische Familien in Deutschland", "Philippinische Seeleute"], "answer": 1, "explain": "Für Tuvalu ist eine Umsiedlung aufs Festland geplant." },
+          { "question": "Was bedeutet 'trapped populations'?", "options": ["Menschen in Flüchtlingslagern", "Menschen, die trotz Not nicht weggehen können", "Menschen ohne Pass im Zielland", "Grenzschutzbeamte"], "answer": 1, "explain": "Ihnen fehlen die Mittel zur Migration; sie sind besonders verletzlich." }
+        ],
+        "cloze": [
+          { "sentence": "2020 lebten rund ___ Millionen Menschen ausserhalb ihres Geburtslandes.", "answer": "281", "hint": "3,6 % der Weltbevölkerung" },
+          { "sentence": "Menschen, die im eigenen Land fliehen, heissen ___.", "answer": "Binnenvertriebene", "hint": "Sie bleiben 'drinnen'." },
+          { "sentence": "Die Genfer Flüchtlingskonvention stammt aus dem Jahr ___.", "answer": "1951", "hint": "Ein Jahr nach der Gründung des UNHCR" },
+          { "sentence": "Wird die menschengemachte Erderwärmung als Ursache gesehen, spricht man von ___.", "answer": "Klimaflüchtlingen", "hint": "Klima..." },
+          { "sentence": "2023 flohen ___ % der Geflüchteten innerhalb ihrer Herkunftsregion.", "answer": "69", "hint": "Gut zwei Drittel" },
+          { "sentence": "Klimabedingte Migration wirkt sich vor allem auf die ___ aus.", "answer": "Binnenmigration", "hint": "Innerhalb eines Landes" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Entwicklungen zum Schutz von Umweltmigranten zeitlich (früh nach spät).", "items": ["Genfer Flüchtlingskonvention", "Nansen-Schutzagenda von 109 Staaten", "UN-Migrationspakt erkennt Umweltwandel als Faktor an", "UN-Menschenrechtsausschuss: Klimakrise kann Asylgrund sein"] }
+        ],
+        "exam": [
+          { "question": "Welche Aussage beschreibt das Verhältnis von Migration und Flucht korrekt?", "options": ["Flucht ist eine Form erzwungener Migration.", "Migration und Flucht bedeuten dasselbe.", "Flucht ist immer freiwillig.", "Migration betrifft nur Grenzüberschreitungen."], "answer": 0, "explain": "Flucht ist erzwungene Migration; Migration kann auch freiwillig und im eigenen Land stattfinden." },
+          { "question": "Ein Mann verlässt Moldau, um auf Baustellen in Moskau Geld für seine Familie zu verdienen. Welcher Grund liegt vor?", "options": ["Politische Verfolgung", "Wirtschaftlicher Grund (Arbeitsmigration)", "Umweltgrund", "Familiennachzug"], "answer": 1, "explain": "Er wandert vorübergehend aus, um Einkommen zu erzielen." },
+          { "question": "Warum ist es falsch zu sagen, 'Europa trägt die Hauptlast der Flucht'?", "options": ["Weil 75 % der Geflüchteten in Ländern mit niedrigem oder mittlerem Einkommen leben", "Weil Europa keine Geflüchteten aufnimmt", "Weil es keine Geflüchteten gibt", "Weil alle Geflüchteten nach Asien gehen"], "answer": 0, "explain": "Die meisten bleiben in ärmeren Nachbarländern; 21 % lebten sogar in den am wenigsten entwickelten Ländern." },
+          { "question": "Welche Ursache nennt die UNO NICHT als klimabedingten Migrationsgrund?", "options": ["Gebietsverlust durch steigenden Meeresspiegel", "Ausbreitung von Wüsten", "Knappheit von Wasser und Boden", "Höhere Löhne in Industrieländern"], "answer": 3, "explain": "Löhne sind ein wirtschaftlicher, kein klimabedingter Grund." },
+          { "question": "Warum wählen Menschen aus armen Ländern oft irreguläre Routen?", "options": ["Weil diese billiger und sicherer sind", "Weil strenge Visaregeln ihnen legale Wege verschliessen", "Weil sie keine Papiere wollen", "Weil die Genfer Konvention es verlangt"], "answer": 1, "explain": "Bürger reicher Länder reisen in rund 85 % der Länder visumfrei, Bürger armer Länder kaum." },
+          { "question": "Welche Kritik wurde an der Prognose von 50 Millionen Umweltflüchtlingen bis 2010 geübt?", "options": ["Sie war zu niedrig.", "Die vorhergesagten Katastrophen blieben aus, und die Bevölkerung in den Regionen wuchs; die UNO distanzierte sich 2011.", "Sie wurde nie veröffentlicht.", "Sie bezog sich nur auf Europa."], "answer": 1, "explain": "Die Methoden von Norman Myers wurden kritisiert." },
+          { "question": "Was zeigt das Beispiel Syrien für die Bewertung von Klimamigration?", "options": ["Klima ist immer die Hauptursache.", "Umweltfaktoren wirken mit politischen und wirtschaftlichen Ursachen zusammen; ihr Gewicht ist umstritten.", "Dürren führen nie zu Migration.", "Nur Politik zählt, Umwelt nie."], "answer": 1, "explain": "Forschende streiten über die Rolle der Dürre; viele betonen Politik und Missmanagement." },
+          { "question": "Warum sind 'trapped populations' bei der Bewertung wichtig?", "options": ["Sie zeigen, dass die Ärmsten oft gar nicht migrieren können.", "Sie zeigen, dass Migration immer möglich ist.", "Sie betreffen nur reiche Länder.", "Sie sind ein Begriff für Grenzlager."], "answer": 0, "explain": "Immobilität macht Menschen besonders verletzlich." },
+          { "question": "Was besagt die Studie von Hoffmann et al. (2024) zur Dürre?", "options": ["Dürre hat keinen Einfluss auf Migration.", "Dürre beeinflusst die Binnenmigration deutlich; bis 2050 könnten bis zu 216 Millionen Menschen im eigenen Land migrieren.", "Dürre führt vor allem zu Migration nach Europa.", "Dürre betrifft nur Inselstaaten."], "answer": 1, "explain": "Grundlage: über 100 000 Migrationsströme aus 72 Ländern, 1960–2016." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Auswirkungen auf Mensch, Herkunftsland und Umwelt",
+        "emoji": "⚖️",
+        "lernziele": ["geographie-20"],
+        "sources": [
+          { "source": 2, "location": "Haushaltseffekte, gesamtwirtschaftliche Effekte, Fazit" },
+          { "source": 1, "location": "Auswirkungen auf Geflüchtete, Lager, Visa" },
+          { "source": 3, "location": "Ursachen, Beispiele, Kritik (Syrien)" }
+        ],
+        "overview": [
+          "Migration wirkt auf vier Gruppen im Herkunftsland: die Migrierenden selbst, die **zurückgebliebene Familie**, die übrige Bevölkerung und den Staat. Der Gesamteffekt ist oft positiv, aber nicht immer.",
+          "**Rücküberweisungen** sind Geld, das Migrantinnen und Migranten nach Hause schicken. Empfängerhaushalte haben mehr Einkommen, und die Armut sinkt meist. In kleinen Ländern mit viel Auswanderung erreichen sie bis zu einem Viertel des BIP.",
+          "Die Kehrseite ist der **Brain Drain**: Gut ausgebildete Menschen wandern ab. Dann fehlen etwa Fachkräfte im Gesundheitswesen. Gegenargument: Die Aussicht auf Auswanderung macht Bildung attraktiver.",
+          "Für die Migrierenden selbst bringt Migration nicht automatisch Sicherheit. Gefährliche Routen wie über das Mittelmeer und Lager mit Gewalt und Ausbeutung sind grosse Risiken.",
+          "Bei der Umwelt hängt viel zusammen: Dürre, Bodenerosion und Wasserübernutzung treiben Menschen weg. Am Beispiel Syrien wird diskutiert, ob Klima oder **Missmanagement** von Wasser und Boden wichtiger war."
+        ],
+        "intro": {
+          "hook": "Ein Vater arbeitet in Moskau, seine Familie in Moldau bekommt jeden Monat Geld. Klingt gut. Aber wer betreut die Kinder?",
+          "why": "Bewerten heisst: Vorteile und Nachteile abwägen und mit Beispielen begründen. Genau das verlangt die Matura.",
+          "goals": [
+            "Du kannst positive und negative Folgen für Herkunftsländer nennen und belegen.",
+            "Du kannst Rücküberweisungen und Brain Drain erklären und abwägen.",
+            "Du kannst Risiken für Migrierende beschreiben.",
+            "Du kannst den Zusammenhang zwischen Umwelt und Migration kritisch bewerten."
+          ]
+        },
+        "keyPoints": [
+          "Rücküberweisungen erhöhen das Einkommen der Familien und senken die Armut.",
+          "Rücküberweisungen sind stabiler als Direktinvestitionen und viel grösser als die offizielle Entwicklungshilfe.",
+          "Sie werden selten in Unternehmen investiert, eher in Essen, Wohnen, Bildung und Gesundheit.",
+          "Brain Drain kann Gesundheitsversorgung und Entwicklung schwächen.",
+          "Auswanderung entlastete in Osteuropa den Arbeitsmarkt und stützte die Löhne.",
+          "Migrierende bringen neue Werte und Ideen zurück (soziale und politische Rücküberweisungen).",
+          "Kinder und Ältere, die zurückbleiben, können leiden."
+        ],
+        "examples": [
+          { "concept": "Politische Rücküberweisungen", "example": "Stimmen der moldauischen Diaspora in Westeuropa waren im November 2020 entscheidend für die Wahl der Reformerin Maia Sandu zur Präsidentin." },
+          { "concept": "Zurückgebliebene Familie", "example": "In Moldau berichteten ältere Menschen mit ausgewanderten Kindern über bessere Gesundheit, dank des zusätzlichen Geldes." },
+          { "concept": "Bildung der Kinder", "example": "Moldauische Jungen, deren Eltern in Russland arbeiteten, gingen seltener zur Schule als Jungen mit Eltern in Westeuropa." },
+          { "concept": "Arbeitsmarkt", "example": "In osteuropäischen Ländern half Auswanderung, den Übergang von der Plan- zur Marktwirtschaft abzufedern, auch in Polen." },
+          { "concept": "Risiken der Route", "example": "Wer über das Mittelmeer flieht, ist oft Gewalt und Schleppern ausgesetzt." },
+          { "concept": "Umwelt und Missmanagement", "example": "Francesca de Châtel sieht die Dürre in Syrien vor allem als Folge von 50 Jahren Übernutzung von Grundwasser, Überweidung und Ausbeutung der Böden." }
+        ],
+        "story": {
+          "title": "Zwei Seiten einer Überweisung",
+          "setting": "Du recherchierst für eine Maturaarbeit über eine Familie in Moldau, deren Vater auf dem Bau in Moskau arbeitet.",
+          "ending": "Dein Fazit: Migration bringt Geld, Ideen und Chancen, aber auch Lücken und Risiken. Eine gute Bewertung nennt beides und begründet mit Beispielen.",
+          "scenes": [
+            {
+              "heading": "Das Geld kommt an",
+              "narration": ["Jeden Monat schickt der Vater Geld. Die Familie kauft damit Essen, zahlt die Wohnung und das Schulgeld. Studien zeigen: Haushalte mit Rücküberweisungen haben mehr Einkommen, die Armut sinkt."],
+              "challenge": { "prompt": "Wofür werden Rücküberweisungen laut Forschung meistens verwendet?", "options": ["Für Firmengründungen", "Für Essen, Wohnen, Bildung und Gesundheit", "Für Aktien im Ausland"], "answer": 1, "explain": "Sie fliessen selten in Unternehmen, sondern in den Alltag und in Bildung.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Warum keine Firma?",
+              "narration": ["Die Regierung wünscht sich, dass das Geld in Betriebe fliesst. Doch Korruption, politische Unsicherheit und schlechte Infrastruktur machen Investitionen riskant. Vielen Migranten fehlen auch Kontakte im Inland."],
+              "challenge": { "prompt": "Was hemmt produktive Investitionen von Rücküberweisungen?", "options": ["Ein schlechtes Investitionsklima", "Zu hohe Löhne", "Zu viele Fachkräfte"], "answer": 0, "explain": "Korruption, Instabilität und schwache Infrastruktur sind die genannten Gründe.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Grossmutter und der Sohn",
+              "narration": ["Die Grossmutter ist gesünder, seit Geld kommt, und muss weniger arbeiten. Doch der Sohn geht seltener zur Schule. Eine Studie aus Moldau zeigt genau das: Jungen mit Eltern in Russland besuchten seltener die Schule."],
+              "challenge": { "prompt": "Wie bewertest du die Folgen für die zurückgebliebene Familie?", "options": ["Nur positiv", "Gemischt: mehr Einkommen, aber Risiken für Kinder", "Nur negativ"], "answer": 1, "explain": "Ältere profitieren, Kinder können leiden. Die Folgen sind nicht einheitlich.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Ärztin geht",
+              "narration": ["Im Dorfspital fehlt eine Ärztin. Sie ist ausgewandert. Das nennt man Brain Drain. Wurde ihre Ausbildung vom Staat bezahlt, gehen den Steuerzahlenden die Erträge verloren. Allerdings fehlen in armen Spitälern oft auch Geräte und Medikamente."],
+              "challenge": { "prompt": "Welcher Vorschlag wird gegen Brain Drain im Gesundheitswesen genannt?", "options": ["Auswanderung ganz verbieten", "Staatlich ausgebildetes Personal muss zuerst eine Zeit lang im Inland arbeiten", "Löhne senken"], "answer": 1, "explain": "Dazu kommt eine Reform des Gesundheitswesens.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Neue Ideen an der Urne",
+              "narration": ["Die Mutter lebt zeitweise in Italien und wählt per Briefwahl. Moldauische Migrantinnen und Migranten in Westeuropa unterstützen seit Langem EU-freundliche Parteien. 2020 halfen ihre Stimmen entscheidend, Maia Sandu zur Präsidentin zu wählen."],
+              "challenge": { "prompt": "Wie nennt man diesen Effekt?", "options": ["Brain Drain", "Politische bzw. soziale Rücküberweisungen", "Binnenmigration"], "answer": 1, "explain": "Migrierende tragen Werte und Ideen zurück ins Herkunftsland.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Wasser und Boden",
+              "narration": ["Zum Vergleich liest du über Syrien. Dort herrschte 2007–2010 eine Dürre. Manche Forschende sehen sie als Mitursache der Flucht. Andere sagen: Übernutzung des Grundwassers, Überweidung und schlechte Agrarpolitik waren wichtiger."],
+              "challenge": { "prompt": "Was lernst du daraus für die Bewertung von Mensch und Umwelt?", "options": ["Umweltschäden entstehen oft durch menschliche Nutzung und wirken mit Politik zusammen.", "Umwelt hat mit Migration nichts zu tun.", "Nur der Klimawandel zählt."], "answer": 0, "explain": "Umweltprobleme, Landnutzung und Politik sind eng verknüpft.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Rücküberweisungen (Remittances)", "definition": "Geld, das Migrantinnen und Migranten an Angehörige im Herkunftsland schicken." },
+          { "term": "Brain Drain", "definition": "Abwanderung gut ausgebildeter Menschen, die im Herkunftsland dann fehlen." },
+          { "term": "Brain Gain", "definition": "Wissensgewinn für das Herkunftsland, z. B. durch Rückkehr oder Hin- und Herwandern." },
+          { "term": "Temporäre Migration", "definition": "Migrierende behalten ihren Haushalt im Herkunftsland und schicken Geld nach Hause." },
+          { "term": "Permanente Migration", "definition": "Migrierende gründen im Ausland einen neuen Haushalt oder ziehen mit der ganzen Familie um." },
+          { "term": "Soziale und politische Rücküberweisungen", "definition": "Werte und Ideen, die Migrierende ins Herkunftsland zurücktragen, etwa durch Wählen oder Gespräche." },
+          { "term": "Diaspora", "definition": "Gemeinschaft von Ausgewanderten eines Landes im Ausland." },
+          { "term": "Transnational leben", "definition": "Gleichzeitig Bindungen an Herkunfts- und Zielland pflegen." }
+        ],
+        "facts": [
+          { "statement": "Haushalte mit Rücküberweisungen haben meist mehr Einkommen, und die Armut sinkt.", "isTrue": true, "explain": "Das ist ein klarer Befund auf Haushaltsebene." },
+          { "statement": "Rücküberweisungen werden meistens in neue Unternehmen investiert.", "isTrue": false, "explain": "Das geschieht selten; das Geld fliesst eher in Alltag, Bildung und Gesundheit." },
+          { "statement": "In manchen kleinen Ländern erreichen Rücküberweisungen bis zu einem Viertel des BIP.", "isTrue": true, "explain": "Vor allem in kleinen Volkswirtschaften mit viel Auswanderung." },
+          { "statement": "Rücküberweisungen sind kleiner als die offizielle Entwicklungshilfe.", "isTrue": false, "explain": "Sie sind derzeit weit grösser als die offizielle Entwicklungshilfe." },
+          { "statement": "Während Corona brachen die Rücküberweisungen 2020 dauerhaft ein.", "isTrue": false, "explain": "Sie fielen im ersten Halbjahr 2020, erholten sich aber schnell; 2020 lagen sie fast auf dem Stand von 2019." },
+          { "statement": "Auswandernde sind im Durchschnitt besser ausgebildet als die Bevölkerung im Erwerbsalter des Herkunftslandes.", "isTrue": true, "explain": "Deshalb droht Brain Drain." },
+          { "statement": "Die Aussicht auf Auswanderung kann Bildung im Herkunftsland attraktiver machen.", "isTrue": true, "explain": "Das ist ein Gegenargument zum Brain Drain." },
+          { "statement": "Wer migriert, ist automatisch in Sicherheit.", "isTrue": false, "explain": "Gefährliche Routen und Lager mit Gewalt und Ausbeutung sind grosse Risiken." },
+          { "statement": "Durch Rücküberweisungen können die Einnahmen aus Mehrwertsteuer auf Importe steigen.", "isTrue": true, "explain": "Mehr Konsum führt zu mehr Importen, die an der Grenze besteuert werden." },
+          { "statement": "Die Dürre in Syrien wird von allen Forschenden eindeutig dem Klimawandel zugeschrieben.", "isTrue": false, "explain": "Manche sehen Landnutzung und Wasser-Missmanagement als wichtiger." }
+        ],
+        "quiz": [
+          { "question": "Was ist Brain Drain?", "options": ["Rückkehr von Fachkräften", "Abwanderung gut ausgebildeter Menschen", "Geldüberweisung nach Hause", "Flucht vor Dürre"], "answer": 1, "explain": "Das Herkunftsland verliert qualifizierte Arbeitskräfte." },
+          { "question": "Welche Gruppe gehört NICHT zu den vier betroffenen Gruppen im Herkunftsland?", "options": ["Die Migrierenden", "Die zurückgebliebene Familie", "Der Staat", "Die Touristen im Zielland"], "answer": 3, "explain": "Die vier Gruppen sind Migrierende, Familie, übrige Bevölkerung und Staat." },
+          { "question": "Warum stützten Rücküberweisungen in Transformationsländern die Löhne?", "options": ["Das Geld wird für lokale Güter und Dienste ausgegeben, was die Nachfrage nach Arbeit erhöht.", "Weil Steuern sinken", "Weil Firmen abwandern", "Weil Exporte sinken"], "answer": 0, "explain": "Mehr lokale Nachfrage erhöht Preise, Arbeitsnachfrage und Reallöhne." },
+          { "question": "Welches Land erhält absolut gesehen besonders viele Rücküberweisungen?", "options": ["Moldau", "Tuvalu", "Indien", "Island"], "answer": 2, "explain": "Grosse Länder mit grosser Diaspora wie Indien und China erhalten am meisten." },
+          { "question": "Was kann für die Staatsfinanzen des Herkunftslandes negativ sein?", "options": ["Einkommenssteuern sinken, wenn Arbeitende auswandern", "Mehrwertsteuer auf Importe steigt", "Armut sinkt", "Löhne steigen"], "answer": 0, "explain": "Gleichzeitig sinken Ausgaben z. B. für Renten nicht im gleichen Mass." },
+          { "question": "Welche Gefahr gibt es in vielen Aufnahmelagern?", "options": ["Gewalt und Ausbeutung", "Zu viel Bewegungsfreiheit", "Zu hohe Löhne", "Keine"], "answer": 0, "explain": "Lager sind oft geprägt von Gewalt, eingeschränkter Bewegungsfreiheit und Ausbeutung." },
+          { "question": "Was ist zirkuläre Migration?", "options": ["Hin- und Herwandern zwischen Herkunfts- und Zielland", "Flucht innerhalb einer Stadt", "Auswanderung ohne Rückkehr", "Migration im Kreis um die Erde"], "answer": 0, "explain": "Sie kann Wissensaustausch und Brain Gain fördern." }
+        ],
+        "cloze": [
+          { "sentence": "Geld, das Migrierende nach Hause schicken, heisst ___.", "answer": "Rücküberweisungen", "hint": "Englisch: remittances" },
+          { "sentence": "Die Abwanderung von Fachkräften nennt man ___.", "answer": "Brain Drain", "hint": "Englischer Fachbegriff" },
+          { "sentence": "In kleinen Ländern mit viel Auswanderung erreichen Rücküberweisungen bis zu einem ___ des BIP.", "answer": "Viertel", "hint": "25 %" },
+          { "sentence": "Im November 2020 halfen Stimmen der Diaspora, Maia ___ zur Präsidentin Moldaus zu wählen.", "answer": "Sandu", "hint": "Reformerin gegen Korruption" },
+          { "sentence": "Rücküberweisungen sind stabiler als ausländische ___.", "answer": "Direktinvestitionen", "hint": "Investitionen von Firmen aus dem Ausland" },
+          { "sentence": "Laut de Châtel war die Dürre in Syrien vor allem Folge von 50 Jahren ___.", "answer": "Missmanagement", "hint": "Schlechte Bewirtschaftung" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Wirkungskette von Rücküberweisungen.", "items": ["Migrant schickt Geld nach Hause", "Familie gibt mehr für lokale Güter und Dienste aus", "Nachfrage nach Arbeit steigt", "Reallöhne steigen"] }
+        ],
+        "exam": [
+          { "question": "Welche Bewertung der Auswanderung für Herkunftsländer entspricht dem Forschungsstand am besten?", "options": ["Immer schädlich", "Oft insgesamt positiv, aber mit Risiken wie Brain Drain und Lücken in der Betreuung", "Immer nur positiv", "Ohne jede Wirkung"], "answer": 1, "explain": "Der Gesamteffekt ist oft positiv, aber nicht immer." },
+          { "question": "Ein Land verliert viele Ärztinnen ans Ausland. Welches Argument relativiert den Schaden?", "options": ["In armen Spitälern fehlen oft auch Geräte und Medikamente, nicht nur Personal.", "Ärzte werden nie gebraucht.", "Brain Drain gibt es nicht.", "Auswanderung senkt die Bildung."], "answer": 0, "explain": "Ohne Ausrüstung können Fachkräfte ohnehin oft nicht produktiv arbeiten." },
+          { "question": "Warum sind Rücküberweisungen für arme Länder als Finanzquelle besonders wertvoll?", "options": ["Sie sind stabil und weit grösser als die Entwicklungshilfe.", "Sie fliessen nur an den Staat.", "Sie schwanken stark.", "Sie sind steuerfrei für den Staat."], "answer": 0, "explain": "Sie sind stabiler als Direktinvestitionen." },
+          { "question": "Welches Beispiel zeigt politische Rücküberweisungen?", "options": ["Philippinische Seeleute auf Handelsschiffen", "Wahl von Maia Sandu in Moldau 2020 dank Diaspora-Stimmen", "Umsiedlung von Shishmaref", "Dürre in Syrien"], "answer": 1, "explain": "Die Diaspora brachte EU-freundliche Werte in die Wahl ein." },
+          { "question": "Was spricht in Osteuropa für positive Arbeitsmarkteffekte der Auswanderung?", "options": ["Sie entlastete den Arbeitsmarkt beim Übergang zur Marktwirtschaft und dämpfte den Lohndruck.", "Sie schuf sofort neue Staatsjobs.", "Sie senkte die Löhne stark.", "Sie verhinderte den Übergang."], "answer": 0, "explain": "Alte Staatsjobs fielen weg, neue entstanden erst nach Jahren." },
+          { "question": "Warum ist das Bild 'Migration = Rettung' zu einfach?", "options": ["Weil Routen und Lager Gewalt, Ausbeutung und Menschenhandel bergen", "Weil niemand migriert", "Weil alle Lager sicher sind", "Weil Migration nur innerhalb Europas stattfindet"], "answer": 0, "explain": "Migration bringt nicht automatisch Sicherheit." },
+          { "question": "Welche Folge haben strenge Visaregeln für Menschen aus armen Ländern?", "options": ["Sie weichen auf irreguläre, gefährliche Routen aus.", "Sie reisen problemlos überall hin.", "Sie bekommen automatisch Asyl.", "Keine"], "answer": 0, "explain": "Fehlende legale Wege treiben Menschen in gefährliche Routen." },
+          { "question": "Wie lässt sich der Zusammenhang zwischen Umwelt und Migration am Beispiel Syrien am besten bewerten?", "options": ["Umweltdruck (Dürre, Grundwasserübernutzung) wirkte mit politischen Ursachen zusammen; der Anteil des Klimas ist umstritten.", "Nur das Klima verursachte die Flucht.", "Umwelt spielte gar keine Rolle.", "Die Flucht war rein wirtschaftlich."], "answer": 0, "explain": "Mehrere Forschende betonen Politik und Missmanagement; andere den Klimawandel." },
+          { "question": "Warum kann staatlich finanzierte Ausbildung beim Brain Drain ein Problem sein?", "options": ["Die Steuerzahlenden erhalten den Ertrag ihrer Investition nicht zurück.", "Weil Ausbildung zu billig ist.", "Weil Auswandernde weniger gebildet sind.", "Weil der Staat mehr Steuern einnimmt."], "answer": 0, "explain": "Die ausgebildete Person arbeitet dann im Ausland." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

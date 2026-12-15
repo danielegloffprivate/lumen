@@ -1,0 +1,273 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Einflüsse des Menschen auf Ökosysteme",
+    "emoji": "🌍",
+    "summary": "Wie Lebensraumzerstörung, Übernutzung, chemische Belastung und Klimawandel Ökosysteme verändern, warum eingeschleppte Arten zum Problem werden können und wie man die ökologischen Chancen und Risiken transgener Pflanzen beurteilt.",
+    "sources": [
+      { "kind": "url", "name": "Aussterben (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Aussterben" },
+      { "kind": "url", "name": "Neobiota (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Neobiota" },
+      { "kind": "url", "name": "Grüne Gentechnik (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Gr%C3%BCne_Gentechnik" }
+    ]
+  },
+  "groups": [ {
+    "title": "Der Mensch verändert Ökosysteme",
+    "blocks": [
+      {
+        "title": "Belastungen, Landschafts- und Klimaveränderung",
+        "emoji": "🏭",
+        "lernziele": ["biologie-44"],
+        "sources": [ { "source": 1, "location": "Abschnitte zu den Ursachen des heutigen Artensterbens" }, { "source": 2, "location": "Auswirkungen auf Ökosysteme" } ],
+        "overview": [
+          "Heute verschwinden Arten viel schneller als natürlich. Der UN-Bericht zur Artenvielfalt schätzt die Rate auf das **100- bis 1000-Fache** des natürlichen Werts.",
+          "Als wichtigster Faktor gilt die **Lebensraumzerstörung**: Flächenverbrauch, Abholzung von Wäldern und Schädigung der Böden durch Land- und Forstwirtschaft.",
+          "Wird ein Lebensraum in kleine Stücke zerschnitten, spricht man von **Fragmentierung**. Arten verschwinden dann oft erst Jahre später. Diese verzögerte Wirkung heisst **Aussterbeschuld**.",
+          "Weitere Haupttreiber sind **Übernutzung** (Jagd, Fischerei), chemische Belastung, eingeschleppte Arten und der **Klimawandel**. Der Klimawandel beschleunigt das Aussterben zusätzlich."
+        ],
+        "intro": {
+          "hook": "Ein Wald wird nicht nur kleiner, wenn eine Strasse ihn zerschneidet. Manche Arten darin sind dann schon verloren, obwohl sie noch leben.",
+          "why": "An der Matura sollst du menschliche Eingriffe nicht nur aufzählen, sondern ihre Folgen für Ökosysteme begründet beurteilen.",
+          "goals": [
+            "Du kannst die Haupttreiber des heutigen Artenverlusts nennen.",
+            "Du kannst Fragmentierung und Aussterbeschuld erklären.",
+            "Du kannst Folgen des Klimawandels für Arten an Beispielen beschreiben.",
+            "Du kannst die Grössenordnung des Artenverlusts mit Zahlen belegen."
+          ]
+        },
+        "keyPoints": [
+          "Lebensraumzerstörung und Landnutzung gelten als wichtigste Ursache des Artensterbens.",
+          "Fragmentierung isoliert Populationen und erhöht ihr Aussterberisiko.",
+          "Aussterbeschuld: Arten verschwinden zeitverzögert nach der Verinselung ihres Lebensraums.",
+          "Übernutzung: Viele Fischbestände sind stark geschrumpft; der Südliche Blauflossen-Thunfisch gilt als akut bedroht.",
+          "Wird eine Art seltener, steigt oft ihr Preis. Das macht weitere Jagd noch lohnender.",
+          "Klimawandel: Laut einer Science-Studie (2015) wären ohne Klimaschutz bis zu 16 % der Arten bedroht, beim Zwei-Grad-Ziel 5,2 %.",
+          "IPBES (2019): 0,5 bis 1 Million Arten sind vom Aussterben bedroht."
+        ],
+        "examples": [
+          { "concept": "Lebensraumzerstörung", "example": "In der Centinela-Bergkette in Ecuador starben endemische Pflanzen aus, die nur auf rund 20 km² vorkamen, weil der Wald gerodet wurde." },
+          { "concept": "Klimawandel", "example": "Walrosse verlieren durch das Schmelzen des Meereises die Eisschollen, auf die sie angewiesen sind." },
+          { "concept": "Übernutzung", "example": "In Afrika töteten Wilderer zeitweise mehr Elefanten, als Junge geboren wurden." },
+          { "concept": "Eingeschleppte Krankheitserreger", "example": "Der Chytridpilz hat weltweit zum Amphibiensterben beigetragen; vermutlich sind Hunderte Arten betroffen." },
+          { "concept": "Rückgang der Bestände", "example": "Laut Living Planet Report (2016) sanken über 14 000 untersuchte Tierpopulationen in 40 Jahren um fast 60 %, in Süssgewässern sogar um 81 %." },
+          { "concept": "Kettenreaktion", "example": "Als in den USA Fledermäuse durch eine Pilzkrankheit starben, stieg der Einsatz von Insektiziden." }
+        ],
+        "story": {
+          "title": "Die Umwelt-Kommission",
+          "setting": "Du arbeitest als junge Ökologin bzw. junger Ökologe in einer Kommission, die Eingriffe in die Natur beurteilen muss.",
+          "ending": "Dein Bericht zeigt: Nicht ein einzelner Faktor, sondern Landnutzung, Übernutzung, Belastung, Neobiota und Klimawandel zusammen treiben den Artenverlust.",
+          "scenes": [
+            {
+              "heading": "Die neue Strasse",
+              "narration": ["Eine Gemeinde will eine Strasse quer durch einen Wald bauen. Der Wald selbst bleibt grösstenteils stehen.", "Du weisst: Zerschneidung isoliert Populationen. Manche Arten verschwinden erst Jahre später."],
+              "challenge": { "prompt": "Wie heisst dieses zeitverzögerte Verschwinden von Arten nach einer Verinselung?", "options": ["Aussterbeschuld", "Invasional meltdown", "Eutrophierung"], "answer": 0, "explain": "Die Aussterbeschuld beschreibt, dass Arten nach Fragmentierung zeitversetzt aussterben, obwohl der Lebensraum stabil scheint.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der Fischmarkt",
+              "narration": ["Ein Händler erzählt dir, dass Thunfisch immer teurer wird. Trotzdem fahren immer mehr Boote hinaus.", "Seltene Arten erzielen hohe Preise. Das verschärft die Übernutzung."],
+              "challenge": { "prompt": "Warum ist ein steigender Preis für eine seltene Art problematisch?", "options": ["Er senkt die Nachfrage sofort auf null.", "Er macht weitere Befischung lohnender und verschärft die Übernutzung.", "Er führt automatisch zu Schutzgebieten."], "answer": 1, "explain": "Wirtschaftliche Anreize durch Seltenheit treiben die Übernutzung weiter an.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Das schmelzende Eis",
+              "narration": ["Ein Film zeigt Walrosse, die keine Eisschollen mehr finden. Das Meereis schmilzt durch die Erwärmung.", "Eine Science-Studie von 2015 schätzt: Ohne Klimaschutz sind bis zu 16 % aller Arten bedroht, mit dem Zwei-Grad-Ziel 5,2 %."],
+              "challenge": { "prompt": "Was zeigt der Vergleich 16 % gegenüber 5,2 %?", "options": ["Klimaschutz kann das Aussterberisiko deutlich senken.", "Der Klimawandel hat keinen Einfluss auf Arten.", "Nur Meerestiere sind vom Klimawandel betroffen."], "answer": 0, "explain": "Beim Einhalten des Zwei-Grad-Ziels sinkt der geschätzte Anteil bedrohter Arten von bis zu 16 % auf 5,2 %.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Pilzkrankheit",
+              "narration": ["In einem Teich findest du tote Frösche. Ein Labor weist den Chytridpilz nach.", "Dieser Erreger hat weltweit zum Amphibiensterben beigetragen."],
+              "challenge": { "prompt": "Zu welcher Ursachengruppe gehört der Chytridpilz?", "options": ["Übernutzung", "Krankheitserreger, die Arten bedrohen", "Lebensraumzerstörung"], "answer": 1, "explain": "Pathogene wie der Chytridpilz sind eine eigene Ursache des Artensterbens.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der Abschlussbericht",
+              "narration": ["Die Kommission will wissen, welcher Faktor weltweit am stärksten wirkt.", "Du vergleichst Landnutzung, Übernutzung, Belastung, Neobiota und Klima."],
+              "challenge": { "prompt": "Welcher Faktor gilt als wichtigste Ursache des heutigen Artensterbens?", "options": ["Klimawandel", "Chemische Belastung", "Lebensraumzerstörung durch Landnutzung"], "answer": 2, "explain": "Lebensraumzerstörung und Landnutzung gelten als wichtigster Faktor.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Lebensraumzerstörung", "definition": "Verlust von Lebensräumen durch Flächenverbrauch, Waldvernichtung und Bodenschädigung; wichtigste Ursache des Artensterbens." },
+          { "term": "Fragmentierung", "definition": "Zerschneidung und Isolation von Lebensräumen, die das Aussterberisiko erhöht." },
+          { "term": "Aussterbeschuld", "definition": "Arten verschwinden nach der Verinselung ihres Lebensraums zeitverzögert." },
+          { "term": "Übernutzung", "definition": "Zu starke Entnahme durch Jagd oder Fischerei, sodass Bestände stark schrumpfen." },
+          { "term": "Pathogene", "definition": "Krankheitserreger, z. B. der Chytridpilz, die ganze Artengruppen bedrohen können." },
+          { "term": "IPBES", "definition": "Weltbiodiversitätsrat; sein Bericht von 2019 nennt 0,5 bis 1 Million bedrohte Arten." },
+          { "term": "Endemische Art", "definition": "Art, die nur in einem begrenzten Gebiet vorkommt und daher durch lokale Zerstörung ganz verschwinden kann." }
+        ],
+        "facts": [
+          { "statement": "Lebensraumzerstörung gilt als wichtigster Faktor des heutigen Artensterbens.", "isTrue": true, "explain": "Flächenverbrauch, Waldvernichtung und Bodenschädigung stehen an erster Stelle." },
+          { "statement": "Arten sterben nach einer Fragmentierung immer sofort aus.", "isTrue": false, "explain": "Oft verschwinden sie zeitverzögert, das nennt man Aussterbeschuld." },
+          { "statement": "Der IPBES-Bericht von 2019 nennt 0,5 bis 1 Million bedrohte Arten.", "isTrue": true, "explain": "So lautet die Schätzung des Berichts." },
+          { "statement": "Der Klimawandel spielt für das Artensterben keine Rolle.", "isTrue": false, "explain": "Er gilt als einer der vier Haupttreiber und beschleunigt das Aussterben." },
+          { "statement": "Laut UN-Bericht liegt die heutige Aussterberate 100- bis 1000-mal über dem natürlichen Wert.", "isTrue": true, "explain": "Das ist die Schätzung des UN-Berichts." },
+          { "statement": "Bei vielen Meeresfischarten ist eine globale Ausrottung bereits nachgewiesen.", "isTrue": false, "explain": "Bei keiner Meeresfischart ist sie nachgewiesen, aber viele Bestände sind stark geschrumpft." },
+          { "statement": "Seltenheit kann den Preis einer Art erhöhen und so die Übernutzung verschärfen.", "isTrue": true, "explain": "Steigende Preise schaffen wirtschaftliche Anreize." },
+          { "statement": "Laut Living Planet Report 2016 war der Rückgang in Süssgewässern geringer als im Durchschnitt.", "isTrue": false, "explain": "Er war grösser: 81 % gegenüber fast 60 % im Durchschnitt." },
+          { "statement": "Mit dem Zwei-Grad-Ziel würde der geschätzte Anteil bedrohter Arten auf 5,2 % sinken.", "isTrue": true, "explain": "Ohne Klimaschutz wären es bis zu 16 %." },
+          { "statement": "Der Chytridpilz bedroht vor allem Vögel.", "isTrue": false, "explain": "Er hat zum weltweiten Amphibiensterben beigetragen." }
+        ],
+        "quiz": [
+          { "question": "Was gilt als wichtigste Ursache des Artensterbens?", "options": ["Lebensraumzerstörung", "Vulkanausbrüche", "Natürliche Konkurrenz", "Meteoriten"], "answer": 0, "explain": "Landnutzung und Lebensraumzerstörung stehen an erster Stelle." },
+          { "question": "Was beschreibt die Aussterbeschuld?", "options": ["Kosten für Artenschutz", "Zeitverzögertes Aussterben nach Verinselung", "Schulden von Fischereibetrieben", "Aussterben durch Jagd"], "answer": 1, "explain": "Arten verschwinden zeitversetzt, obwohl der Lebensraum stabil scheint." },
+          { "question": "Wie viele Arten sind laut IPBES (2019) bedroht?", "options": ["Etwa 1000", "Etwa 10 000", "0,5 bis 1 Million", "Über 100 Millionen"], "answer": 2, "explain": "Der Bericht nennt 0,5 bis 1 Million Arten." },
+          { "question": "Welches Tier verliert durch den Klimawandel seine Eisschollen?", "options": ["Elefant", "Breitmaulnashorn", "Thunfisch", "Walross"], "answer": 3, "explain": "Walrosse sind auf Meereis angewiesen." },
+          { "question": "Welche Organismen sind vom Chytridpilz betroffen?", "options": ["Amphibien", "Fledermäuse", "Vögel", "Korallen"], "answer": 0, "explain": "Der Pilz trug zum weltweiten Amphibiensterben bei." },
+          { "question": "Um wie viel sanken laut Living Planet Report 2016 die Populationen in Süssgewässern?", "options": ["Um 20 %", "Um 81 %", "Um 40 %", "Um 5 %"], "answer": 1, "explain": "In Süssgewässern betrug der Rückgang 81 %." }
+        ],
+        "cloze": [
+          { "sentence": "Die wichtigste Ursache des Artensterbens ist die ___.", "answer": "Lebensraumzerstörung", "hint": "Flächenverbrauch und Waldvernichtung" },
+          { "sentence": "Die Zerschneidung von Lebensräumen nennt man ___.", "answer": "Fragmentierung", "hint": "Lebensraum in Stücken" },
+          { "sentence": "Das zeitverzögerte Aussterben nach Verinselung heisst ___.", "answer": "Aussterbeschuld", "hint": "Etwas wird später 'bezahlt'." },
+          { "sentence": "Zu starke Jagd oder Fischerei bezeichnet man als ___.", "answer": "Übernutzung", "hint": "Über-…" },
+          { "sentence": "Mit dem Zwei-Grad-Ziel wären laut Science-Studie ___ % der Arten bedroht.", "answer": "5,2", "hint": "Ohne Klimaschutz bis zu 16 %." },
+          { "sentence": "Der ___ hat weltweit zum Amphibiensterben beigetragen.", "answer": "Chytridpilz", "hint": "Ein Pilz" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Folgen einer Strasse durch einen Wald in die richtige Reihenfolge.", "items": ["Der Wald wird zerschnitten.", "Populationen werden voneinander isoliert.", "Die Teilpopulationen werden anfälliger.", "Arten verschwinden zeitverzögert (Aussterbeschuld)."] }
+        ],
+        "exam": [
+          { "question": "Ein Moor wird in fünf kleine Teile zerschnitten. Zehn Jahre später verschwindet eine Libellenart. Welche Erklärung passt am besten?", "options": ["Aussterbeschuld nach Fragmentierung", "Übernutzung durch Jagd", "Ein Neobiot hat die Art gefressen", "Natürliche Hintergrund-Aussterberate"], "answer": 0, "explain": "Nach Verinselung sterben Arten oft zeitverzögert aus." },
+          { "question": "Welche Kombination nennt die vier Haupttreiber des Artensterbens laut UN-Bericht korrekt?", "options": ["Vulkane, Meteoriten, Eiszeiten, Konkurrenz", "Landnutzung, Invasionen, chemische Belastung, Klimawandel", "Tourismus, Lärm, Licht, Verkehr", "Jagd, Zoos, Botanische Gärten, Forschung"], "answer": 1, "explain": "Diese vier Faktoren werden als Haupttreiber genannt." },
+          { "question": "Warum kann die Seltenheit einer Fischart ihre Gefährdung verstärken?", "options": ["Seltene Arten vermehren sich schneller.", "Seltene Arten werden immer geschützt.", "Steigende Preise machen weitere Befischung lohnender.", "Seltene Arten wandern ab."], "answer": 2, "explain": "Wirtschaftliche Anreize verschärfen die Übernutzung." },
+          { "question": "Was zeigt die Science-Studie von 2015 zum Klimawandel am deutlichsten?", "options": ["Der Klimawandel betrifft nur tropische Arten.", "Klimaschutz ist für den Artenschutz unwichtig.", "Bis 2015 waren 16 % der Arten bereits ausgestorben.", "Klimaschutz kann den Anteil bedrohter Arten von bis zu 16 % auf 5,2 % senken."], "answer": 3, "explain": "Der Vergleich zeigt die Wirkung des Zwei-Grad-Ziels." },
+          { "question": "Warum ist die Zerstörung eines kleinen Gebiets für endemische Arten besonders gefährlich?", "options": ["Sie kommen nur dort vor und können ganz aussterben.", "Sie können sich nicht fortpflanzen.", "Sie sind immer Räuber.", "Sie wandern sofort ab."], "answer": 0, "explain": "Beispiel Ecuador: Endemische Pflanzen auf rund 20 km² starben durch Entwaldung aus." },
+          { "question": "In den USA starben viele Fledermäuse an einer Pilzkrankheit. Was folgte daraus laut Quelle?", "options": ["Weniger Insekten", "Mehr Insektizideinsatz", "Mehr Fledermausarten", "Weniger Landwirtschaft"], "answer": 1, "explain": "Ohne Fledermäuse als Insektenfresser wurde mehr Insektizid eingesetzt." },
+          { "question": "Welche Aussage zum Living Planet Report 2016 ist richtig?", "options": ["Die Populationen stiegen um 60 %.", "Nur Säugetiere wurden untersucht.", "Über 14 000 Populationen sanken in 40 Jahren um fast 60 %.", "Süssgewässer waren am wenigsten betroffen."], "answer": 2, "explain": "In Süssgewässern betrug der Rückgang sogar 81 %." },
+          { "question": "Welche Beurteilung zum Klimawandel ist mit den Quellen vereinbar?", "options": ["Er ist die einzige Ursache des Artensterbens.", "Er spielt keine Rolle.", "Er betrifft nur Pflanzen.", "Er ist einer von mehreren Haupttreibern und beschleunigt das Aussterben."], "answer": 3, "explain": "Er wirkt zusammen mit Landnutzung, Invasionen und chemischer Belastung." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      },
+      {
+        "title": "Neue und transgene Arten",
+        "emoji": "🧬",
+        "lernziele": ["biologie-44"],
+        "sources": [ { "source": 2, "location": "Definition, Einschleppung, Erfolgsfaktoren, Auswirkungen, Bekämpfung" }, { "source": 3, "location": "Definition, Bt-Pflanzen, Herbizidresistenz, Umweltauswirkungen, Koexistenz" } ],
+        "overview": [
+          "**Neobiota** sind Arten, die durch den Menschen in ein Gebiet gelangen, in dem sie vorher nicht heimisch waren. Pflanzen heissen Neophyten, Tiere Neozoen, Pilze Neomyceten. Oft gilt das Stichjahr **1492** als Grenze.",
+          "Verursachen sie grosse ökologische oder wirtschaftliche Schäden, spricht man von **invasiven Arten**. Faustregel: Etwa 10 % der neuen Arten etablieren sich, davon werden etwa 10 % invasiv.",
+          "**Transgene Pflanzen** tragen Gene aus anderen Arten. Beispiele sind Bt-Mais, der selbst ein Gift gegen Schädlinge bildet, und herbizidresistente Pflanzen.",
+          "Ihre ökologische Bewertung ist **umstritten**: Weniger Insektizide stehen Risiken wie resistenten Schädlingen, resistenten Unkräutern und Auskreuzung gegenüber."
+        ],
+        "intro": {
+          "hook": "Auf Guam hat eine einzige eingeschleppte Schlangenart zehn von zwölf heimischen Vogelarten ausgerottet.",
+          "why": "Neue und gentechnisch veränderte Arten sind ein häufiges Beurteilungsthema: Du musst Nutzen und Risiken gegeneinander abwägen können.",
+          "goals": [
+            "Du kannst Neobiota, invasive Arten und Archäobiota unterscheiden.",
+            "Du kannst erklären, warum manche Neobiota so erfolgreich sind.",
+            "Du kannst Folgen invasiver Arten für Ökosysteme an Beispielen zeigen.",
+            "Du kannst ökologische Chancen und Risiken transgener Pflanzen beurteilen."
+          ]
+        },
+        "keyPoints": [
+          "Neobiota gelangen durch den Menschen in neue Gebiete; etabliert sind sie, wenn sie sich ohne Hilfe über mehrere Generationen halten.",
+          "Archäobiota wurden schon vor 1492 eingebracht.",
+          "Einschleppung unabsichtlich (Ballastwasser, Container, Welthandel) oder absichtlich (Nutzpflanzen, Jagdwild, Schädlingsbekämpfung).",
+          "Erfolgsfaktoren: hohe Vermehrungsrate, Generalisten, fehlende Fressfeinde, ungenutzte Ressourcen.",
+          "Inseln sind besonders gefährdet, weil heimischen Arten Flucht- und Abwehrverhalten fehlen.",
+          "Prävention gilt als kostengünstigste Massnahme gegen invasive Arten.",
+          "Bt-Pflanzen sparen Insektizide, doch Schädlinge können Resistenzen bilden; Refugien mit konventionellen Pflanzen bremsen das.",
+          "Herbizidresistente Pflanzen förderten glyphosatresistente 'Superunkräuter'."
+        ],
+        "examples": [
+          { "concept": "Invasive Art auf einer Insel", "example": "Die Braune Nachtbaumnatter brachte auf Guam zehn der zwölf heimischen Vogelarten zum Aussterben." },
+          { "concept": "Absichtliche Einführung", "example": "Kanadische Biber wurden 1946 in Feuerland für den Pelzhandel ausgesetzt und verursachten Eutrophierung und Konflikte mit der Forstwirtschaft." },
+          { "concept": "Gesundheit", "example": "Die Asiatische Tigermücke überträgt Krankheitserreger; die Erwärmung begünstigt ihre Ausbreitung." },
+          { "concept": "Biologische Bekämpfung mit Nebenwirkung", "example": "In Nordamerika wurden Urophora-Fliegen gegen Flockenblumen eingesetzt. Ihre Larven ernährten Hirschmäuse, und Hantavirus-positive Tiere nahmen zu." },
+          { "concept": "Transgene Pflanze", "example": "Bt-Mais trägt Gene aus dem Bakterium Bacillus thuringiensis und bildet selbst Gifte gegen bestimmte Schädlinge." },
+          { "concept": "Resistenzbildung", "example": "Im Nordosten der USA befallen glyphosatresistente Superunkräuter 92 % der Baumwoll- und Sojafelder." }
+        ],
+        "story": {
+          "title": "Die Inselbiologin",
+          "setting": "Du begleitest ein Forschungsteam, das neue Arten auf Inseln und auf Ackerflächen untersucht.",
+          "ending": "Du erkennst: Neue Arten sind nicht automatisch schädlich, aber Eingriffe in Ökosysteme brauchen eine sorgfältige Abwägung von Nutzen und Risiken.",
+          "scenes": [
+            {
+              "heading": "Stille Wälder auf Guam",
+              "narration": ["Auf Guam hörst du kaum Vögel. Eine eingeschleppte Schlange hat die meisten heimischen Vogelarten ausgerottet.", "Inselvögel kannten keine solchen Räuber und hatten kein Fluchtverhalten."],
+              "challenge": { "prompt": "Warum sind Inseln besonders anfällig für invasive Arten?", "options": ["Heimischen Arten fehlen Flucht- und Abwehrmechanismen.", "Auf Inseln gibt es keine Pflanzen.", "Inseln sind immer kälter."], "answer": 0, "explain": "Ohne passende Abwehr sind Inselarten Räubern schutzlos ausgeliefert.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Der Hafen",
+              "narration": ["Im Hafen pumpt ein Frachter Ballastwasser ab. Darin können Organismen aus anderen Kontinenten stecken.", "Der Welthandel gilt als wichtigster Weg der Einschleppung."],
+              "challenge": { "prompt": "Wie gelangen Neobiota mit Ballastwasser ins Gebiet?", "options": ["Absichtlich als Nutzpflanzen", "Unabsichtlich über den Transport", "Gar nicht, Ballastwasser ist steril"], "answer": 1, "explain": "Ballastwasser, Container und Fracht sind unabsichtliche Einschleppungswege.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Zehnerregel",
+              "narration": ["Ein Kollege zählt 100 neu eingeschleppte Arten. Er befürchtet, alle würden zum Problem.", "Du erinnerst dich an die Faustregel: Etwa 10 % etablieren sich, davon werden etwa 10 % invasiv."],
+              "challenge": { "prompt": "Wie viele der 100 Arten werden nach der Faustregel etwa invasiv?", "options": ["Etwa 50", "Etwa 10", "Etwa 1"], "answer": 2, "explain": "10 % von 100 = 10 etablieren sich, 10 % davon = 1 wird invasiv.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Das Bt-Maisfeld",
+              "narration": ["Ein Landwirt zeigt dir Bt-Mais. Die Pflanze bildet selbst ein Gift gegen bestimmte Schädlinge, er spritzt weniger Insektizid.", "Am Feldrand stehen Reihen mit konventionellem Mais als Refugium."],
+              "challenge": { "prompt": "Wozu dient das Refugium mit konventionellem Mais?", "options": ["Es verlangsamt die Resistenzbildung der Schädlinge.", "Es erhöht den Bt-Giftgehalt.", "Es lockt Bienen an."], "answer": 0, "explain": "Refugien (5–20 % konventionelle Fläche) sollen die Resistenzbildung verlangsamen.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Superunkräuter",
+              "narration": ["In den USA zeigt man dir Felder voller Unkraut, das Glyphosat überlebt. Auf diesen Feldern wurden herbizidresistente Pflanzen angebaut und viel Glyphosat gespritzt.", "Bei Amaranthus palmeri entstand die Resistenz durch Genamplifikation, nicht durch Auskreuzung."],
+              "challenge": { "prompt": "Welche ökologische Folge herbizidresistenter Kulturen zeigt dieses Beispiel?", "options": ["Unkräuter sterben vollständig aus.", "Es entstehen glyphosatresistente Unkräuter.", "Der Herbizideinsatz endet."], "answer": 1, "explain": "Der starke Glyphosateinsatz förderte resistente Superunkräuter.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            },
+            {
+              "heading": "Die Auskreuzungsstudie",
+              "narration": ["Eine britische Studie untersuchte 95 459 verwandte Wildpflanzen neben gentechnisch verändertem Raps. Nur sehr wenige trugen das Resistenzgen.", "Die Autoren halten das Risiko für gering, weil Herbizidresistenz in der Wildnis keinen Fitnessvorteil bringt."],
+              "challenge": { "prompt": "Warum schätzten die Autoren das Risiko der Auskreuzung als gering ein?", "options": ["Raps kann sich gar nicht kreuzen.", "Alle Wildpflanzen starben.", "Ohne Herbizid bringt das Resistenzgen in der Wildnis keinen Vorteil."], "answer": 2, "explain": "Ein Gen ohne Fitnessvorteil breitet sich in Wildpopulationen kaum aus.", "exercise": { "kind": "none", "exprs": [], "vars": [] } }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Neobiota", "definition": "Arten, die durch den Menschen in ein Gebiet gelangt sind, in dem sie vorher nicht heimisch waren." },
+          { "term": "Neophyten / Neozoen / Neomyceten", "definition": "Gebietsfremde Pflanzen / Tiere / Pilze und Mikroorganismen." },
+          { "term": "Archäobiota", "definition": "Arten, die schon vor dem Stichjahr 1492 dauerhaft eingebracht wurden." },
+          { "term": "Invasive Art", "definition": "Neobiot, der grosse ökologische oder wirtschaftliche Schäden verursacht oder Krankheiten überträgt." },
+          { "term": "Etabliert", "definition": "Eine Art hält sich ohne menschliches Zutun über mehrere Generationen." },
+          { "term": "Invasional meltdown", "definition": "Neobiota fördern sich gegenseitig in ihrer Ausbreitung." },
+          { "term": "Transgene Pflanze", "definition": "Gentechnisch veränderte Pflanze, deren eingebrachte Gene von anderen Arten stammen." },
+          { "term": "Bt-Pflanze", "definition": "Pflanze mit Genen aus Bacillus thuringiensis, die selbst Gifte gegen bestimmte Schädlinge bildet." },
+          { "term": "Auskreuzung", "definition": "Übertragung von Genen einer Kulturpflanze auf verwandte Wildpflanzen." },
+          { "term": "Refugium", "definition": "Fläche mit konventionellen Pflanzen neben Bt-Pflanzen, die die Resistenzbildung der Schädlinge verlangsamt." }
+        ],
+        "facts": [
+          { "statement": "Neobiota gelangen durch menschlichen Einfluss in neue Gebiete.", "isTrue": true, "explain": "Das ist die Definition." },
+          { "statement": "Jede eingeschleppte Art wird invasiv.", "isTrue": false, "explain": "Faustregel: Nur etwa 10 % etablieren sich, davon werden etwa 10 % invasiv." },
+          { "statement": "Archäobiota wurden nach 1492 eingeführt.", "isTrue": false, "explain": "Sie wurden vor 1492 eingebracht." },
+          { "statement": "Der Welthandel gilt als wichtigster Einschleppungsweg.", "isTrue": true, "explain": "Ballastwasser, Container und Fracht verbreiten viele Arten." },
+          { "statement": "Generalisten mit breiter Umwelttoleranz etablieren sich leichter.", "isTrue": true, "explain": "Breite Toleranz hilft in neuen Lebensräumen." },
+          { "statement": "Biologische Bekämpfung invasiver Arten ist immer risikofrei.", "isTrue": false, "explain": "Die eingesetzte Art kann selbst zum Problem werden, z. B. Urophora-Fliegen." },
+          { "statement": "Bt-Mais bildet selbst ein Gift gegen bestimmte Schädlinge.", "isTrue": true, "explain": "Er trägt Gene aus Bacillus thuringiensis." },
+          { "statement": "Schädlinge können gegen Bt-Toxine keine Resistenz entwickeln.", "isTrue": false, "explain": "Beim Baumwollkapselbohrer und Roten Baumwollkapselwurm wurden Resistenzen beobachtet." },
+          { "statement": "Herbizidresistente Kulturen haben zur Ausbreitung glyphosatresistenter Unkräuter beigetragen.", "isTrue": true, "explain": "Beispiel: Superunkräuter in den USA." },
+          { "statement": "In der Schweiz ist der Anbau gentechnisch veränderter Pflanzen frei erlaubt.", "isTrue": false, "explain": "Der Anbau ist durch ein Moratorium verboten." }
+        ],
+        "quiz": [
+          { "question": "Wie heissen gebietsfremde Tiere?", "options": ["Neophyten", "Neozoen", "Neomyceten", "Archäophyten"], "answer": 1, "explain": "Neozoen sind Tiere, Neophyten Pflanzen, Neomyceten Pilze." },
+          { "question": "Welches Stichjahr trennt oft Archäobiota von Neobiota?", "options": ["1789", "1918", "1492", "1950"], "answer": 2, "explain": "1492 markiert den Beginn des intensiven Austauschs zwischen Europa und Amerika." },
+          { "question": "Welcher Weg ist eine absichtliche Einführung?", "options": ["Ballastwasser", "Container", "Luftfracht", "Jagdwild"], "answer": 3, "explain": "Jagdwild, Nutzpflanzen oder Nützlinge werden absichtlich eingeführt." },
+          { "question": "Welche Massnahme gegen invasive Arten gilt als kostengünstigste?", "options": ["Prävention", "Abschuss", "Pestizide", "Gentechnik"], "answer": 0, "explain": "Prävention durch Gesetze und Grenzkontrollen ist am günstigsten." },
+          { "question": "Woher stammen die Gene in Bt-Mais?", "options": ["Aus Wildmais", "Aus einem Bakterium", "Aus einem Pilz", "Aus Insekten"], "answer": 1, "explain": "Aus Bacillus thuringiensis." },
+          { "question": "Wozu dienen Refugien neben Bt-Feldern?", "options": ["Sie erhöhen den Ertrag.", "Sie verhindern Auskreuzung.", "Sie verlangsamen die Resistenzbildung.", "Sie ersetzen Dünger."], "answer": 2, "explain": "Refugien mit 5–20 % konventioneller Fläche bremsen Resistenzen." },
+          { "question": "Was bedeutet 'invasional meltdown'?", "options": ["Gebietsfremde Arten fördern sich gegenseitig.", "Invasive Arten sterben aus.", "Gletscher schmelzen durch Neobiota.", "Heimische Arten verdrängen Neobiota."], "answer": 0, "explain": "Beispiel: Gelbe Spinnerameise profitiert vom Honigtau einer eingeschleppten Schildlaus." }
+        ],
+        "cloze": [
+          { "sentence": "Gebietsfremde Pflanzen nennt man ___.", "answer": "Neophyten", "hint": "phyton = Pflanze" },
+          { "sentence": "Nach der Faustregel etablieren sich etwa ___ % der neuen Arten.", "answer": "10", "hint": "Zehnerregel" },
+          { "sentence": "Auf Guam rottete die Braune ___ die meisten heimischen Vogelarten aus.", "answer": "Nachtbaumnatter", "hint": "Eine Schlange" },
+          { "sentence": "Pflanzen, deren eingebrachte Gene aus anderen Arten stammen, heissen ___.", "answer": "transgen", "hint": "trans = über (Artgrenzen) hinweg" },
+          { "sentence": "Glyphosatresistente Unkräuter werden auch ___ genannt.", "answer": "Superunkräuter", "hint": "Super-…" },
+          { "sentence": "Die Übertragung von Genen auf verwandte Wildpflanzen nennt man ___.", "answer": "Auskreuzung", "hint": "Aus-…" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Stufen von der Einschleppung bis zur invasiven Art.", "items": ["Eine Art wird durch den Menschen in ein neues Gebiet gebracht.", "Sie hält sich ohne Hilfe über mehrere Generationen (etabliert).", "Sie breitet sich stark aus.", "Sie verursacht ökologische oder wirtschaftliche Schäden (invasiv)."] }
+        ],
+        "exam": [
+          { "question": "Warum etablieren sich Neobiota oft dann besonders gut, wenn sie heimischen Arten ökologisch unähnlich sind?", "options": ["Sie finden ungenutzte Ressourcen und keine Fressfeinde.", "Sie werden von heimischen Arten gefüttert.", "Sie können sich nicht fortpflanzen.", "Sie sind immer K-Strategen."], "answer": 0, "explain": "Ungenutzte Ressourcen und fehlende Feinde begünstigen den Erfolg." },
+          { "question": "Kanadische Biber in Feuerland verursachten Eutrophierung. Welche Art von Einfluss zeigt das?", "options": ["Nur Konkurrenz um Nahrung", "Ein Neobiot verändert Stoffkreisläufe und Lebensräume", "Übernutzung durch Jagd", "Natürliche Einwanderung"], "answer": 1, "explain": "Neobiota können ganze Ökosysteme und biogeochemische Kreisläufe verändern." },
+          { "question": "Welche Aussage zur biologischen Bekämpfung ist am besten begründet?", "options": ["Sie hat nie Nebenwirkungen.", "Sie ist immer billiger als Prävention.", "Die eingeführte Art kann selbst zum Problem werden.", "Sie wirkt nur auf Inseln."], "answer": 2, "explain": "Beispiel Urophora-Fliegen: Ihre Larven förderten Hantavirus-positive Hirschmäuse." },
+          { "question": "Ein Gebiet hat 200 neu eingeschleppte Arten. Wie viele werden nach der Faustregel etwa invasiv?", "options": ["Etwa 20", "Etwa 100", "Etwa 10", "Etwa 2"], "answer": 3, "explain": "10 % von 200 = 20 etablieren sich, 10 % von 20 = 2 werden invasiv." },
+          { "question": "Welches Argument spricht laut Quelle für Bt-Pflanzen?", "options": ["Der Insektizideinsatz ging zurück.", "Schädlinge können keine Resistenz bilden.", "Sie brauchen keine Refugien.", "Sie verhindern jede Auskreuzung."], "answer": 0, "explain": "Bei insektenresistenten Pflanzen ging der Insektizideinsatz um 14–75 % zurück." },
+          { "question": "Eine Metastudie verglich Wirbellose in Bt-Feldern mit anderen Feldern. Was fand sie?", "options": ["In Bt-Feldern gab es keine Wirbellosen.", "Mehr Wirbellose als in insektizidbehandelten Feldern, aber weniger als in unbehandelten.", "Gleich viele wie überall.", "Mehr als in unbehandelten Feldern."], "answer": 1, "explain": "Bt-Felder liegen zwischen behandelten und unbehandelten Feldern." },
+          { "question": "Welche Beurteilung transgener Pflanzen ist mit den Quellen am besten vereinbar?", "options": ["Sie sind ökologisch völlig unbedenklich, die Frage ist geklärt.", "Sie haben nur Nachteile.", "Ein EU-Kompendium fand keine höheren Umweltrisiken, Kritiker bestreiten aber einen Konsens.", "Sie werden in der Schweiz grossflächig angebaut."], "answer": 2, "explain": "Die Bewertung ist umstritten; Nutzen und Risiken müssen abgewogen werden." },
+          { "question": "Warum erhöht herbizidresistenter Anbau das Risiko resistenter Unkräuter?", "options": ["Die Pflanzen geben Gift in den Boden ab.", "Unkräuter fressen die Kulturpflanzen.", "Die Resistenz springt immer durch Auskreuzung über.", "Wiederholter starker Glyphosateinsatz selektiert resistente Unkräuter."], "answer": 3, "explain": "Bei Amaranthus palmeri beruht die Resistenz auf Genamplifikation, nicht auf Auskreuzung." },
+          { "question": "Welche Massnahme verringert laut Quelle die Auskreuzung zwischen GV-Mais und konventionellem Mais?", "options": ["Abstandsregeln zwischen den Feldern", "Mehr Glyphosat", "Biologische Schädlingsbekämpfung", "Bewässerung"], "answer": 0, "explain": "Eine Metaanalyse fand, dass 50 m Abstand die Auskreuzung unter 0,5 % halten." }
+        ],
+        "math": { "formulas": [], "workedExamples": [], "templates": [] }
+      }
+    ]
+  } ]
+}

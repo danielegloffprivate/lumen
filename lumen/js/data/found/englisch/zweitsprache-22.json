@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"English Literature: Author, Title, Genre, Period","emoji":"📚","summary":"Place a work from your reading list: who wrote it, what it is called, which genre it belongs to and which literary period it comes from.","sources":[{"kind":"url","name":"English literature - Wikipedia","url":"https://en.wikipedia.org/wiki/English_literature"}]},
+"groups":[{"title":"Placing works on the literary map","blocks":[{
+"title":"Author, title, genre and period","emoji":"🗺️","lernziele":["zweitsprache-22"],
+"sources":[{"source":1,"location":"Major written forms; period sections from Old English to Late modernism and post-modernism (1940–2000)"}],
+"overview":[
+"Every work on your list has four labels. **Author**, **title**, **genre** and **period**. Think of them as the address of a book.",
+"The three main written forms are **drama, poetry and prose**. A novel is prose. A play is drama. *The Waste Land* is poetry.",
+"English literature is split into periods. Old English runs from **449 to 1066**. Middle English runs from 1066 to 1485. Then come the Tudor period (1485–1603) and the Stuart period (1603–1714).",
+"Later periods follow. **Romanticism** runs from 1798 to 1837. The **Victorian era** runs from 1837 to 1901. Modernism begins around 1901. Late modernism and post-modernism cover 1940 to 2000.",
+"A date is your best clue. *Jane Eyre* (1847) falls after 1837, so it is Victorian. *Mrs Dalloway* (1925) falls in Modernism."
+],
+"intro":{"hook":"Your examiner says: 'Tell me about Nineteen Eighty-Four.' You have five seconds. Can you give its full address?","why":"In the oral exam you must name the author, title, genre and period of the works you chose. Getting these four labels right shows you know where a book belongs.","goals":["You can name author and title of a work correctly.","You can say whether a work is drama, poetry or prose.","You can place a work in its literary period using its date."]},
+"keyPoints":[
+"Four labels per work: author, title, genre, period.",
+"Main forms: drama (plays), poetry (poems), prose (novels and other narrative writing).",
+"Romanticism: 1798–1837. Wordsworth and Coleridge's *Lyrical Ballads* (1798) stands at its start.",
+"Victorian era: 1837–1901. Dickens, Charlotte Brontë, George Eliot, Hardy, Wilde.",
+"Modernism: from c. 1901. Joyce's *Ulysses* (1922), Eliot's *The Waste Land* (1922), Woolf's *Mrs Dalloway* (1925).",
+"After 1940: Orwell's *Nineteen Eighty-Four* (1949), Golding's *Lord of the Flies* (1954), Beckett's *Waiting for Godot* (1955)."
+],
+"examples":[
+{"concept":"Novel in the Victorian era","example":"Charlotte Brontë, *Jane Eyre*, novel (prose), 1847, Victorian era."},
+{"concept":"Play from the late 19th century","example":"Oscar Wilde, *The Importance of Being Earnest*, play (drama), 1895, Victorian era."},
+{"concept":"Poem from Modernism","example":"T. S. Eliot, *The Waste Land*, poem (poetry), 1922, Modernism."},
+{"concept":"Novel after 1940","example":"William Golding, *Lord of the Flies*, allegorical novel, 1954, late modernism and post-modernism (1940–2000)."}
+],
+"story":{"title":"The oral exam","setting":"You sit in the exam room. Your teacher holds your reading list and asks you to introduce your books one by one.","ending":"You gave every book its full address. Your teacher nods and moves on to the content questions.","scenes":[
+{"heading":"The Romantic novel","narration":["Your first book is *Pride and Prejudice*. It was published in 1813.","Romanticism runs from 1798 to 1837."],"challenge":{"prompt":"Who wrote it and in which period does it fall?","options":["Jane Austen, Victorian era","Jane Austen, Romanticism","Charlotte Brontë, Romanticism"],"answer":1,"explain":"Jane Austen wrote *Pride and Prejudice* (1813). 1813 lies between 1798 and 1837, so it is Romantic."}},
+{"heading":"The play","narration":["Next is *Waiting for Godot* by Samuel Beckett, from 1955.","Your teacher asks for its genre."],"challenge":{"prompt":"Which genre is *Waiting for Godot*?","options":["Novel","Poetry","Drama (an absurdist play)"],"answer":2,"explain":"It is an absurdist play, so its genre is drama."}},
+{"heading":"The Victorian puzzle","narration":["You picked *Tess of the d'Urbervilles*. It appeared in 1891.","The Victorian era runs from 1837 to 1901."],"challenge":{"prompt":"Which full address is correct?","options":["Thomas Hardy, novel, Victorian era","Charles Dickens, novel, Victorian era","Thomas Hardy, poem, Modernism"],"answer":0,"explain":"Thomas Hardy wrote the novel *Tess of the d'Urbervilles* (1891). 1891 falls in the Victorian era."}},
+{"heading":"The modernist novel","narration":["Now *To the Lighthouse* (1927).","Modernism continues from 1923 to 1939."],"challenge":{"prompt":"Who wrote it?","options":["James Joyce","D. H. Lawrence","Virginia Woolf"],"answer":2,"explain":"Virginia Woolf wrote *To the Lighthouse* (1927), a modernist novel."}},
+{"heading":"The dystopia","narration":["Last is *Nineteen Eighty-Four*. It was published in 1949.","It is a satire of totalitarianism."],"challenge":{"prompt":"Which period label fits?","options":["Modernism beginnings (c. 1901–1923)","Late modernism and post-modernism (1940–2000)","Victorian era (1837–1901)"],"answer":1,"explain":"1949 falls in the span 1940–2000. George Orwell wrote this novel."}}
+]},
+"terms":[
+{"term":"Genre","definition":"The kind of text a work is, such as drama, poetry or prose."},
+{"term":"Drama","definition":"Writing meant to be performed: plays."},
+{"term":"Poetry","definition":"Writing in verse, such as poems and epic poems."},
+{"term":"Prose","definition":"Ordinary written language without verse; novels are prose."},
+{"term":"Novel","definition":"A long work of prose fiction, such as *Robinson Crusoe* (1719)."},
+{"term":"Romanticism","definition":"Literary period in England from 1798 to 1837."},
+{"term":"Victorian era","definition":"Literary period from 1837 to 1901."}
+],
+"facts":[
+{"statement":"*Jane Eyre* (1847) was written by Charlotte Brontë.","isTrue":true,"explain":"Correct. It is a Victorian novel."},
+{"statement":"*The Importance of Being Earnest* is a novel by Oscar Wilde.","isTrue":false,"explain":"It is a play (1895), so its genre is drama."},
+{"statement":"The Victorian era runs from 1837 to 1901.","isTrue":true,"explain":"Those are the dates given for the period."},
+{"statement":"*Lord of the Flies* was written by George Orwell.","isTrue":false,"explain":"William Golding wrote it (1954). Orwell wrote *Nineteen Eighty-Four*."},
+{"statement":"*Lyrical Ballads* (1798) is by Wordsworth and Coleridge.","isTrue":true,"explain":"Correct. It is a collection of poems."},
+{"statement":"*Ulysses* by James Joyce appeared in 1849.","isTrue":false,"explain":"It appeared in 1922, in Modernism."},
+{"statement":"*Brave New World* (1932) by Aldous Huxley is a dystopia.","isTrue":true,"explain":"It is described as a famous dystopia."},
+{"statement":"*Pride and Prejudice* belongs to the Victorian era.","isTrue":false,"explain":"It appeared in 1813, before 1837, so it is Romantic."}
+],
+"quiz":[
+{"question":"Which genre is *The Waste Land* by T. S. Eliot?","options":["Novel","Poetry","Drama","Essay"],"answer":1,"explain":"*The Waste Land* (1922) is a poem."},
+{"question":"Who wrote *Mrs Dalloway* (1925)?","options":["George Eliot","Jane Austen","Charlotte Brontë","Virginia Woolf"],"answer":3,"explain":"Virginia Woolf wrote *Mrs Dalloway*."},
+{"question":"When does Romanticism run?","options":["1798–1837","1837–1901","1714–1745","1901–1923"],"answer":0,"explain":"Romanticism is dated 1798–1837."},
+{"question":"Which work is a play?","options":["*Middlemarch*","*Robinson Crusoe*","*Look Back in Anger*","*Jane Eyre*"],"answer":2,"explain":"John Osborne's *Look Back in Anger* (1956) is a play."},
+{"question":"*Strange Case of Dr Jekyll and Mr Hyde* (1886) is by…","options":["H. G. Wells","Robert Louis Stevenson","Thomas Hardy","Oscar Wilde"],"answer":1,"explain":"Robert Louis Stevenson wrote this novella."},
+{"question":"In which period does *Middlemarch* (1871–1872) fall?","options":["Romanticism","Modernism","Augustan literature","Victorian era"],"answer":3,"explain":"1871–1872 lies inside 1837–1901, the Victorian era."}
+],
+"cloze":[
+{"sentence":"The three main written forms are drama, poetry and ___.","answer":"prose","hint":"Novels belong here."},
+{"sentence":"*Nineteen Eighty-Four* was written by George ___.","answer":"Orwell","hint":"Published in 1949."},
+{"sentence":"The Victorian era ends in the year ___.","answer":"1901","hint":"It starts in 1837."},
+{"sentence":"*Ulysses* (1922) is a novel by James ___.","answer":"Joyce","hint":"A modernist writer."},
+{"sentence":"*Waiting for Godot* is an absurdist ___ by Samuel Beckett.","answer":"play","hint":"Its genre is drama."}
+],
+"sequences":[
+{"prompt":"Put these periods in chronological order.","items":["Romanticism (1798–1837)","Victorian era (1837–1901)","Modernism (from c. 1901)","Late modernism and post-modernism (1940–2000)"]}
+],
+"exam":[
+{"question":"A student says: '*Tess of the d'Urbervilles* is a modernist novel by Thomas Hardy.' What is wrong?","options":["The author: it is by Dickens","The genre: it is a play","Nothing is wrong","The period: 1891 is Victorian, not modernist"],"answer":3,"explain":"Hardy wrote the novel in 1891. That date lies in the Victorian era (1837–1901)."},
+{"question":"Which full address is correct?","options":["*Heart of Darkness*, Joseph Conrad, novella, 1899","*Heart of Darkness*, D. H. Lawrence, novel, 1915","*Heart of Darkness*, Joseph Conrad, play, 1922","*Heart of Darkness*, James Joyce, novella, 1899"],"answer":0,"explain":"Joseph Conrad wrote the novella *Heart of Darkness* in 1899."},
+{"question":"You must pick one poetry collection for your list. Which fits?","options":["*Vanity Fair*","*Kidnapped*","*Songs of Innocence* by William Blake","*The Birthday Party*"],"answer":2,"explain":"Blake's *Songs of Innocence* (1789) is a book of poems. The others are novels or a play."},
+{"question":"Two works: *Robinson Crusoe* (1719) and *Midnight's Children* (1981). What do they share?","options":["Same period","Same genre: both are novels","Same author","Both are plays"],"answer":1,"explain":"Defoe's *Robinson Crusoe* and Rushdie's *Midnight's Children* are both novels, but from very different periods."},
+{"question":"Which pair is matched correctly?","options":["Harold Pinter – *Lord of the Flies*","William Golding – *The Birthday Party*","Aldous Huxley – *Nineteen Eighty-Four*","Seamus Heaney – *Death of a Naturalist*"],"answer":3,"explain":"Heaney's *Death of a Naturalist* (1966) is poetry. Pinter wrote *The Birthday Party*, Golding *Lord of the Flies*, Orwell *Nineteen Eighty-Four*."},
+{"question":"*The Time Machine* appeared in 1895. Which label set is right?","options":["H. G. Wells, novel, Victorian era","H. G. Wells, play, Modernism","Robert Louis Stevenson, novel, Victorian era","H. G. Wells, poem, Romanticism"],"answer":0,"explain":"H. G. Wells wrote the novel in 1895, inside the Victorian era."}
+]
+}]}]}

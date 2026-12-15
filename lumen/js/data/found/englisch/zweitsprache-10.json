@@ -1,0 +1,106 @@
+{"format":"lumen-pack","version":2,
+ "topic":{"title":"Core vocabulary in English","emoji":"📚","summary":"What a basic vocabulary is, how many words you need, what it means to really know a word, and how to learn words so they stick.","sources":[
+  {"kind":"url","name":"Vocabulary - Wikipedia","url":"https://en.wikipedia.org/wiki/Vocabulary"},
+  {"kind":"url","name":"General Service List - Wikipedia","url":"https://en.wikipedia.org/wiki/General_Service_List"}
+ ]},
+ "groups":[{"title":"Mastering and using core vocabulary","blocks":[{
+  "title":"Core vocabulary: know it, use it",
+  "emoji":"🗝️",
+  "lernziele":["zweitsprache-10"],
+  "sources":[
+   {"source":1,"location":"Terminology; Vocabulary in an individual; Vocabulary size; Word lists"},
+   {"source":2,"location":"Overview; Text coverage; New General Service List"}
+  ],
+  "overview":[
+   "Your **vocabulary** is the set of words you know or use. Some you only recognise. Others you actually use.",
+   "Words you understand when reading or listening are your **receptive** vocabulary. Words you can produce yourself, with the right meaning, are your **productive** vocabulary. The receptive set is usually bigger.",
+   "A small number of very frequent words does a huge amount of work. With the **3,000 most frequent word families**, you cover about 95% of spoken English. That is why a core vocabulary matters so much.",
+   "Knowing a word is more than knowing its translation. It includes spelling, pronunciation, meaning, **register**, collocations, grammar and word parts.",
+   "Words grow slowly in your head. Rote learning with many repetitions and **spaced repetition** with flashcards are established ways to make them stick."
+  ],
+  "intro":{
+   "hook":"Without grammar, you can say a little. Without words, you can say nothing. A linguist named Wilkins made this point in 1972.",
+   "why":"A few thousand frequent words unlock most everyday English. If you master them, reading, listening and speaking all get easier at once.",
+   "goals":[
+    "You can explain receptive versus productive vocabulary.",
+    "You can say roughly how many word families you need for different goals.",
+    "You can name what it means to really know a word and how to learn words effectively."
+   ]
+  },
+  "keyPoints":[
+   "Receptive vocabulary = words you understand. Productive vocabulary = words you can use correctly yourself.",
+   "A lemma is the dictionary form (walk). A word family is the base word plus its derivations (effort, effortless, effortlessly).",
+   "About 3,000 word families give about 95% coverage of spoken English. About 8,000 word families give about 98% coverage.",
+   "Michael West's General Service List (1953) holds about 2,000 of the most frequent English words.",
+   "Knowing a word includes form, meaning, register, collocation, word associations, grammar and morphology.",
+   "Rote learning with many repetitions and spaced repetition with flashcards are established methods. Watch out for false friends."
+  ],
+  "examples":[
+   {"concept":"Lemma","example":"Walk is one lemma. Walks, walked and walking are forms of it, not extra lemmas."},
+   {"concept":"Word family","example":"Effort is the base word. Effortless, effortlessly, effortful and effortfully belong to the same family."},
+   {"concept":"Headword in the GSL","example":"The list only shows be. A learner is expected to know am, is, are, was, were, being and been too."},
+   {"concept":"Receptive vs productive","example":"You understand a word in a novel, but you never use it when you speak. It is receptive, not yet productive."}
+  ],
+  "story":{
+   "title":"The exchange-week word hunt",
+   "setting":"You spend a week with a host family in England. Every day you meet new words and have to decide how to deal with them.",
+   "ending":"By Friday you know which words to learn first, how to learn them, and what it really means to own a word. Your English suddenly feels much bigger.",
+   "scenes":[
+    {"heading":"Reading the menu","narration":["At breakfast you read the word walked in a note. You also see walking and walks on a poster.","You wonder how many words you just learned."],
+     "challenge":{"prompt":"Counted as lemmas, how many words are walk, walks, walked and walking?","options":["Four lemmas","One lemma","Two lemmas"],"answer":1,"explain":"They are all forms of the dictionary form walk, so they count as one lemma."}},
+    {"heading":"The silent word","narration":["In a magazine you understand every line about a festival. Later you want to tell your host mum about it.","You notice you cannot produce half of those words yourself."],
+     "challenge":{"prompt":"What is happening?","options":["Those words are in your receptive but not your productive vocabulary.","Those words are in your productive but not your receptive vocabulary.","You have forgotten the words completely."],"answer":0,"explain":"You understand them (receptive), but you cannot use them yet (productive). The receptive set is usually larger."}},
+    {"heading":"Choosing what to learn","narration":["Your teacher at home emails you two lists. One has rare, fancy words. The other has the most frequent words of English.","You have only one week of study time."],
+     "challenge":{"prompt":"Which list gives you the most understanding per word learned?","options":["The rare, fancy words","A random mix of both","The most frequent words"],"answer":2,"explain":"A small set of frequent words covers a large part of texts. About 3,000 word families give roughly 95% coverage of spoken English."}},
+    {"heading":"Right word, wrong place","narration":["You know what a word means and how to spell it. You use it in a polite letter, but your host dad smiles: it sounds too casual there.","Meaning alone was not enough."],
+     "challenge":{"prompt":"Which aspect of word knowledge was missing?","options":["Orthography","Phonology","Register"],"answer":2,"explain":"Register is about where a word is appropriate. Spelling (orthography) and sound (phonology) were fine."}},
+    {"heading":"Making it stick","narration":["On the train home you want to keep this week's words for the Matura.","You have a flashcard app on your phone."],
+     "challenge":{"prompt":"Which plan fits the established methods best?","options":["Read the list once tonight and never again","Review the flashcards repeatedly at spaced intervals","Only learn words that look like German words"],"answer":1,"explain":"Spaced repetition with flashcards is an established method. Words need many repetitions. Look-alike words can be false friends."}}
+   ]
+  },
+  "terms":[
+   {"term":"Vocabulary","definition":"The set of words a person knows or uses."},
+   {"term":"Receptive vocabulary","definition":"Words you understand when you hear, read or see them. Also called passive vocabulary."},
+   {"term":"Productive vocabulary","definition":"Words you can produce yourself in context with the intended meaning. Also called active vocabulary."},
+   {"term":"Lemma","definition":"The dictionary form of a word, for example walk for walks, walked and walking."},
+   {"term":"Word family","definition":"A base word plus its derivations, for example effort, effortless and effortlessly."},
+   {"term":"General Service List","definition":"Michael West's 1953 list of roughly 2,000 of the most frequent English words, made for learners."},
+   {"term":"False friends","definition":"Words that look or sound alike in two languages but have different meanings."}
+  ],
+  "facts":[
+   {"statement":"Receptive vocabulary is usually larger than productive vocabulary.","isTrue":true,"explain":"You usually understand more words than you can actively use."},
+   {"statement":"Walk, walks, walked and walking count as four different lemmas.","isTrue":false,"explain":"They are forms of one lemma, the dictionary form walk."},
+   {"statement":"The 3,000 most frequent word families give about 95% coverage of spoken English.","isTrue":true,"explain":"This figure comes from Adolphs and Schmitt (2003)."},
+   {"statement":"The General Service List was published by Michael West in 1953.","isTrue":true,"explain":"It lists roughly 2,000 of the most frequent English words."},
+   {"statement":"About 8,000 word families give only about 50% text coverage.","isTrue":false,"explain":"About 8,000 word families are linked to roughly 98% coverage, seen as an optimal threshold."},
+   {"statement":"Knowing a word only means knowing its translation.","isTrue":false,"explain":"Word knowledge also includes spelling, sound, register, collocation, grammar and word parts."},
+   {"statement":"The keyword method works best for abstract words and is very fast.","isTrue":false,"explain":"It is slow to use and works best for concrete words."},
+   {"statement":"Spaced repetition with flashcards is an established memorisation method.","isTrue":true,"explain":"It is especially common in computer-assisted language learning."}
+  ],
+  "quiz":[
+   {"question":"Which word belongs to the word family of effort?","options":["Afford","Effortlessly","Fort","Offer"],"answer":1,"explain":"Effortlessly is derived from effort. The others only look similar."},
+   {"question":"What is productive vocabulary?","options":["Words you only recognise","Words in a dictionary","Words you can use yourself with the right meaning","Words from another language"],"answer":2,"explain":"Productive (active) vocabulary is what you can produce in speech or writing."},
+   {"question":"Roughly how many words are on the General Service List?","options":["About 2,000","About 850","About 42,000","About 200"],"answer":0,"explain":"West's GSL holds roughly 2,000 of the most frequent English words."},
+   {"question":"Which aspect of word knowledge is about a word's typical neighbours?","options":["Morphology","Phonology","Orthography","Collocation"],"answer":3,"explain":"Collocation covers the words a word usually goes together with."},
+   {"question":"Which is a risk when you learn words only by look-alike associations?","options":["Collocations","False friends","Word families","Lemmas"],"answer":1,"explain":"False friends look or sound similar across languages but mean something different."},
+   {"question":"In children, which vocabulary usually develops first?","options":["Writing","Reading","Listening","Speaking"],"answer":2,"explain":"Children build vocabulary from listening, then speaking, then reading and writing."}
+  ],
+  "cloze":[
+   {"sentence":"Words you understand but do not use yourself belong to your ___ vocabulary.","answer":"receptive","hint":"The opposite of productive."},
+   {"sentence":"The dictionary form of a word, like walk, is called a ___.","answer":"lemma","hint":"Starts with l."},
+   {"sentence":"Effort, effortless and effortlessly form one word ___.","answer":"family","hint":"Base word plus its relatives."},
+   {"sentence":"Knowing whether a word fits a formal or casual situation is knowing its ___.","answer":"register","hint":"Appropriacy of use."},
+   {"sentence":"Reviewing flashcards at growing intervals is called spaced ___.","answer":"repetition","hint":"Doing it again and again."}
+  ],
+  "sequences":[
+   {"prompt":"Put the order in which children build their vocabulary.","items":["Listening","Speaking","Reading","Writing"]}
+  ],
+  "exam":[
+   {"question":"You understand an English news article easily but struggle to discuss it orally. What is the most precise diagnosis?","options":["Your productive vocabulary lags behind your receptive vocabulary.","Your receptive vocabulary is too small.","You lack grammar but your vocabulary is complete.","You have a perfect active vocabulary."],"answer":0,"explain":"Understanding shows receptive knowledge. Not being able to use the words shows a gap in productive vocabulary."},
+   {"question":"A learner knows about 3,000 word families. According to Laufer (1992), what does this roughly allow?","options":["Reading for pleasure without problems","Native-like understanding of all texts","No reading at all","Minimal reading comprehension"],"answer":3,"explain":"About 3,000 word families (5,000 lexical items) is linked to minimal reading comprehension. Reading for pleasure needs about 5,000 families."},
+   {"question":"Why might a teacher prefer the New General Service List (2013) over West's GSL?","options":["It is much longer than any dictionary.","It is based on a modern corpus and covers more text with fewer words.","It contains only academic words.","It was written by Michael West."],"answer":1,"explain":"The NGSL uses part of the Cambridge English Corpus. The GSL is old and includes archaic words like shilling."},
+   {"question":"Which word would a critic say is missing from the original GSL because it became common later?","options":["Be","Walk","Television","Effort"],"answer":2,"explain":"Billuroğlu and Neufeld (2005) noted that words like television, battery and okay were missing."},
+   {"question":"You use a word with the correct meaning and spelling, but it sounds odd next to the noun you chose. Which aspect needs work?","options":["Phonology","Collocation","Orthography","Reference"],"answer":1,"explain":"Collocation is about which words naturally go together. Meaning and spelling were already fine."},
+   {"question":"You must learn 300 abstract words in two weeks for an exam. Which approach fits the sources best?","options":["The keyword method for every word","Waiting to meet them naturally in films","Rote learning with many repetitions, e.g. spaced flashcards","Learning only words that look like German"],"answer":2,"explain":"Rote learning is recommended for large amounts in limited time and for abstract words. The keyword method suits concrete words and is slow."}
+  ]
+ }]}]}

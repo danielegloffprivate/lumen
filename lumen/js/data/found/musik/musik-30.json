@@ -1,0 +1,80 @@
+{"format":"lumen-pack","version":2,
+ "topic":{"title":"Traditionelle Volksmusik: Die Appenzeller Streichmusik","emoji":"🎻","summary":"Am Beispiel der Appenzeller Streichmusik lernst du, eine traditionelle Volksmusik zu beschreiben: Besetzung, Rollen der Instrumente, Hackbrett, Geschichte und verwandte Formen.","sources":[{"kind":"url","name":"Appenzeller Streichmusik – Wikipedia","url":"https://de.wikipedia.org/wiki/Appenzeller_Streichmusik"},{"kind":"url","name":"Die Appenzeller Streichmusik (Heimatkunde Appenzell Innerrhoden, Arbeitsblatt 4.1.1)","url":"https://www.appenzell.ch/fileadmin/template_appenzell/user_upload/06_Dokumente/Schuldokumente/Schuldokumente/Musik_u._Brauchtum/Original_Appenzeller_Streichmusik.pdf"}]},
+ "groups":[{"title":"Appenzeller Streichmusik beschreiben","blocks":[{
+  "title":"Die Appenzeller Streichmusik","emoji":"🎻","lernziele":["musik-30"],
+  "sources":[{"source":1,"location":"Einleitung, Geschichte, Verbreitung, Verwandtes"},{"source":2,"location":"Die Streichinstrumente, Das Hackbrett, Weitere Instrumente"}],
+  "overview":[
+   "Die Appenzeller Streichmusik ist eine **traditionelle Volksmusik** aus dem Appenzellerland. Sie gilt dort als Zeichen der Identität. Auch ausserhalb der Schweiz ist sie bekannt. Sie ist keine Ländlermusik, denn sie stützt sich noch stark auf Musik aus dem **19. Jahrhundert**.",
+   "Die «Original Appenzeller Streichmusik» hat **fünf Instrumente**: zwei Geigen, Hackbrett, Cello und Kontrabass. Vorbild war das Streich-Quintett Appenzell, das um 1892–1895 entstand. Um 1800 spielte man meist noch zu dritt: Geige, Hackbrett und Bass.",
+   "Jedes Instrument hat eine feste Rolle. Die erste Geige spielt die **Melodie**. Die zweite Geige begleitet meist in **Terzen oder Sexten**. Der Kontrabass spielt die betonten Taktteile, das Cello die **Nachschläge** mit Doppelgriffen.",
+   "Der Star ist das **Hackbrett**. Es ist trapezförmig und hat 110 bis 130 Messingsaiten. Man schlägt sie mit kleinen Holzhämmerchen, den **Ruten**. Der Hackbrettler rhythmisiert die Begleitung scharf und löst Akkorde in schnelle Einzeltöne auf.",
+   "Typisch ist auch das **mehrstimmige Singen** der Musikanten. Verwandte Formen im Appenzellerland sind etwa Zäuerli, Rugguusseli, Jodeln, Alphorn, Schölleschötte und Talerschwingen."
+  ],
+  "intro":{"hook":"Fünf Leute, ein Brett voller Messingsaiten – und ein ganzer Saal tanzt Walzer.","why":"An der Matura sollst du eine traditionelle Volksmusik beschreiben können. Die Appenzeller Streichmusik ist ein Schweizer Beispiel mit klaren Merkmalen: Besetzung, Rollen, Hackbrett, Geschichte.","goals":["Du kannst die Besetzung der Original Appenzeller Streichmusik nennen.","Du kannst die Rolle jedes Instruments im Zusammenspiel erklären.","Du kannst das Hackbrett und seine Spielweise beschreiben und die Tradition geschichtlich einordnen."]},
+  "keyPoints":[
+   "Original-Besetzung: 2 Geigen, Hackbrett, Cello, Kontrabass.",
+   "1. Geige = Melodie; 2. Geige = zweite Stimme in Terzen oder Sexten.",
+   "Kontrabass = betonte Taktteile; Cello = Nachschläge mit Doppelgriffen.",
+   "Hackbrett: trapezförmig, 110–130 Messingsaiten, mit Ruten angeschlagen; rhythmisiert und löst Akkorde in Achtel oder Sechzehntel auf.",
+   "Vorbild der Besetzung: Streich-Quintett Appenzell (um 1892–1895); um 1800 meist Trio aus Geige, Hackbrett, Bass.",
+   "Keine Ländlermusik: Sie beruht weitgehend auf Musik des 19. Jahrhunderts; mehrstimmiges Singen gehört dazu."
+  ],
+  "examples":[
+   {"concept":"Rollenverteilung im Walzer","example":"Im Dreivierteltakt spielt der Kontrabass den betonten ersten Schlag. Das Cello übernimmt Schlag zwei und drei – wie ein «um-pa-pa»."},
+   {"concept":"Zweite Geige","example":"Die erste Geige spielt die Melodie. Die zweite Geige läuft parallel eine Terz oder Sexte daneben – wie ein Schatten, der mitsingt."},
+   {"concept":"Hackbrett-Steg","example":"Ein Steg teilt jede Saite. So gibt eine Saite zwei verschiedene Töne. Durch Löcher im Steg schwingen Saiten auf voller Länge für tiefere Töne."},
+   {"concept":"Andere Besetzungen","example":"Statt Cello spielt manchmal ein Klavier. Statt Geigen Handorgel oder Schwyzerörgeli. Mit Blasinstrumenten nennt man es Stegreifmusik."}
+  ],
+  "story":{"title":"Ein Abend in der Appenzeller Wirtschaft","setting":"Du sitzt in einer Wirtschaft im Appenzellerland. Eine Streichmusik packt ihre Instrumente aus. Du willst verstehen, was da passiert.","ending":"Am Ende des Abends hörst du nicht mehr nur «Volksmusik». Du hörst Melodie, Terzen, Bass, Nachschläge und ein funkelndes Hackbrett – und kannst alles benennen.","scenes":[
+   {"heading":"Wer spielt mit?","narration":["Fünf Musikanten stellen sich auf. Zwei halten Geigen. Einer hat ein Cello, eine einen grossen Kontrabass. In der Mitte steht ein flacher Kasten voller Saiten."],"challenge":{"prompt":"Welche Besetzung siehst du vor dir?","options":["Ein Ländlerquartett mit Klarinette","Die Original Appenzeller Streichmusik","Ein klassisches Streichquartett"],"answer":1,"explain":"Zwei Geigen, Hackbrett, Cello und Kontrabass: Das ist die Original Appenzeller Streichmusik mit fünf Instrumenten."}},
+   {"heading":"Der erste Walzer","narration":["Die Musik startet mit einem Walzer. Du hörst ein tiefes «Bum» auf dem ersten Schlag. Danach zwei kurze Akkorde: «pa-pa»."],"challenge":{"prompt":"Wer spielt das «pa-pa» auf Schlag zwei und drei?","options":["Der Kontrabass","Die erste Geige","Das Cello mit Doppelgriffen"],"answer":2,"explain":"Der Kontrabass spielt den betonten ersten Schlag. Das Cello übernimmt die Nachschläge auf zwei und drei, gespielt mit Doppelgriffen."}},
+   {"heading":"Zwei Geigen, eine Melodie","narration":["Die erste Geige spielt eine fröhliche Melodie. Die zweite Geige spielt fast dasselbe, aber immer etwas tiefer. Es klingt voll und warm."],"challenge":{"prompt":"Was macht die zweite Geige hier?","options":["Sie spielt eine zweite Stimme in Terzen oder Sexten","Sie improvisiert frei gegen die Melodie","Sie spielt nur Basstöne"],"answer":0,"explain":"Die zweite Geige begleitet die erste meist mit einer zweiten Stimme im Terz- oder Sextabstand."}},
+   {"heading":"Das Hackbrett glänzt","narration":["Nun hält der Hackbrettler zwei kleine Holzhämmerchen zwischen Zeige- und Mittelfinger. Er schlägt schnelle Tonketten in Sechzehnteln. Die Leute klatschen beim Solo."],"challenge":{"prompt":"Was ist die Hauptaufgabe des Hackbretts in der Streichmusik?","options":["Es ersetzt den Kontrabass","Es begleitet, rhythmisiert scharf und löst Akkorde in Einzeltöne auf","Es spielt nur lange, gehaltene Akkorde"],"answer":1,"explain":"Der Hackbrettler begleitet die Melodie und rhythmisiert die Begleitung scharf. Er löst Akkorde in Achtel- oder Sechzehnteltöne auf, improvisiert teils oder führt die Melodie."}},
+   {"heading":"Gesang am Tisch","narration":["Nach dem Stück legen die Musikanten die Bogen weg. Sie singen mehrstimmig zusammen. Ein Gast sagt: «Das ist doch einfach Ländlermusik.»"],"challenge":{"prompt":"Wie korrigierst du den Gast am besten?","options":["Stimmt, es ist dasselbe wie Ländlermusik","Nein, Streichmusik gibt es erst seit 1950","Nein, sie gilt nicht als Ländlermusik, weil sie stark auf Musik des 19. Jahrhunderts beruht"],"answer":2,"explain":"Laut Quelle ist die Appenzeller Streichmusik keine Ländlermusik. Sie stützt sich weitgehend auf Musik aus dem 19. Jahrhundert."}}
+  ]},
+  "terms":[
+   {"term":"Original Appenzeller Streichmusik","definition":"Fünfer-Besetzung aus zwei Geigen, Hackbrett, Cello und Kontrabass; Vorbild war das Streich-Quintett Appenzell (um 1892–1895)."},
+   {"term":"Hackbrett","definition":"Trapezförmiges Saiteninstrument mit 110–130 Messingsaiten, die mit Ruten angeschlagen werden."},
+   {"term":"Ruten","definition":"Kleine Holzhämmerchen mit Filz und Kork, mit denen man die Hackbrettsaiten anschlägt."},
+   {"term":"Steg","definition":"Hölzerne Mittelwand auf dem Hackbrett; sie teilt die Saiten, sodass pro Saite zwei Töne möglich sind."},
+   {"term":"Nachschlag","definition":"Unbetonter Akkord nach dem Hauptschlag; in der Streichmusik spielt ihn das Cello mit Doppelgriffen."},
+   {"term":"Stegreifmusik","definition":"Appenzeller Musik, die mit Blasinstrumenten gespielt wird."},
+   {"term":"Zäuerli","definition":"Eine mit der Appenzeller Musik verwandte Gesangsform des Appenzellerlands, wie auch Rugguusseli und Jodeln."}
+  ],
+  "facts":[
+   {"statement":"Die Original Appenzeller Streichmusik besteht aus zwei Geigen, Hackbrett, Cello und Kontrabass.","isTrue":true,"explain":"Genau diese fünf Instrumente bilden die Original-Besetzung."},
+   {"statement":"Im Walzer spielt das Cello den betonten ersten Schlag.","isTrue":false,"explain":"Den ersten Schlag spielt der Kontrabass. Das Cello spielt Schlag zwei und drei."},
+   {"statement":"Ein Hackbrett hat 110 bis 130 Messingsaiten.","isTrue":true,"explain":"So steht es im Arbeitsblatt der Heimatkunde Appenzell Innerrhoden."},
+   {"statement":"Das Hackbrett wurde in Europa durch die Gitarre verdrängt.","isTrue":false,"explain":"Es wurde durch das Spinett verdrängt, aus dem das Hammerklavier entstand."},
+   {"statement":"Einige Tänze aus Innerrhoden sind in Moll komponiert.","isTrue":true,"explain":"Die Melodien sind vielfältig; manche Innerrhoder Tänze stehen sogar in Moll."},
+   {"statement":"Die Appenzeller Streichmusik gilt als typische Ländlermusik.","isTrue":false,"explain":"Sie gilt nicht als Ländlermusik, weil sie stark auf Musik des 19. Jahrhunderts beruht."},
+   {"statement":"Um 1800 war ein Trio aus Geige, Hackbrett und Bass üblich.","isTrue":true,"explain":"Diese Dreier-Besetzung war um 1800 wahrscheinlich Standard."},
+   {"statement":"Die zweite Geige spielt meist eine Oktave unter der ersten.","isTrue":false,"explain":"Sie spielt meist eine zweite Stimme im Terz- oder Sextabstand."}
+  ],
+  "quiz":[
+   {"question":"Welches Instrument spielt in der Original Appenzeller Streichmusik die Melodie?","options":["Das Cello","Der Kontrabass","Die erste Geige","Die zweite Geige"],"answer":2,"explain":"Die erste Geige übernimmt die Melodie."},
+   {"question":"Womit werden die Saiten des Hackbretts angeschlagen?","options":["Mit Ruten","Mit einem Bogen","Mit den Fingernägeln","Mit einem Plektrum"],"answer":0,"explain":"Ruten sind kleine Holzhämmerchen mit Filz und Kork."},
+   {"question":"Welche Form hat das Hackbrett?","options":["Rund","Dreieckig","Quadratisch","Trapezförmig"],"answer":3,"explain":"Das Hackbrett hat einen trapezförmigen Boden."},
+   {"question":"Welches Ensemble wurde zum Vorbild der Original Appenzeller Streichmusik?","options":["Streichmusik Alder","Streich-Quintett Appenzell","Edelweiss Trogen","Quartett Appenzell"],"answer":1,"explain":"Das Streich-Quintett Appenzell (um 1892–1895) mit zwei Geigen, Hackbrett, Cello und Streichbass war das Vorbild."},
+   {"question":"Wozu dient der Steg auf dem Hackbrett?","options":["Er dämpft alle Saiten","Er hält die Wirbel fest","Er teilt die Saiten, sodass pro Saite zwei Töne möglich sind","Er verstärkt den Klang elektrisch"],"answer":2,"explain":"Der Steg teilt die Saiten. Durch Löcher im Steg schwingen Saiten auch in voller Länge für tiefere Töne."},
+   {"question":"Was ersetzt in anderen Besetzungen oft das Cello?","options":["Das Klavier","Das Alphorn","Die Klarinette","Das Schwyzerörgeli"],"answer":0,"explain":"Statt Cello wird oft ein Klavier eingesetzt; Handorgel oder Schwyzerörgeli ersetzen eher die Geigen."}
+  ],
+  "cloze":[
+   {"sentence":"Die zweite Geige begleitet die erste meist im Abstand von Terzen oder ___.","answer":"Sexten","hint":"Ein Intervall aus sechs Tonstufen"},
+   {"sentence":"Das Cello spielt die Nachschläge mit ___.","answer":"Doppelgriffen","hint":"Zwei Saiten gleichzeitig greifen"},
+   {"sentence":"Das Hackbrett wurde in Europa durch das ___ verdrängt.","answer":"Spinett","hint":"Ein Vorläufer des Hammerklaviers"},
+   {"sentence":"Spielt man Appenzeller Musik mit Blasinstrumenten, nennt man das ___.","answer":"Stegreifmusik","hint":"Hat mit «aus dem Stegreif» zu tun"},
+   {"sentence":"Die Original Appenzeller Streichmusik besteht aus ___ Instrumenten.","answer":"fünf","hint":"Zwei Geigen plus drei weitere"}
+  ],
+  "sequences":[
+   {"prompt":"Ordne die Stationen der Appenzeller Musik zeitlich.","items":["Heinrich von Sax gilt um 1270 als frühester Sänger und Musiker des Appenzellerlands","Der älteste überlieferte Kuhreihen erscheint 1545 in Georg Rhaws Sammlung","Um 1800 ist ein Trio aus Geige, Hackbrett und Bass üblich","Um 1892–1895 entsteht das Streich-Quintett Appenzell"]}
+  ],
+  "exam":[
+   {"question":"Du hörst eine Aufnahme: Eine Geige spielt die Melodie, eine Hackbrett-Begleitung, ein Bass. Kein Cello, keine zweite Geige. Welche Einordnung passt am besten?","options":["Moderne Stegreifmusik mit Blasinstrumenten","Original Appenzeller Streichmusik in Quintett-Besetzung","Ältere Trio-Besetzung, wie sie um 1800 üblich war","Ländlerkapelle mit Schwyzerörgeli"],"answer":2,"explain":"Geige, Hackbrett und Bass entsprechen dem Trio, das um 1800 wahrscheinlich Standard war («altfrentsch uufgmacht»)."},
+   {"question":"Ein Mitschüler beschreibt einen Appenzeller Walzer: «Das Cello spielt den Grundton auf eins, der Bass die Nachschläge.» Was ist falsch?","options":["Nichts, das stimmt so","Die Rollen sind vertauscht: Bass auf eins, Cello auf zwei und drei","Walzer gibt es in der Appenzeller Musik nicht","Im Walzer spielt nur das Hackbrett die Begleitung"],"answer":1,"explain":"Der Kontrabass spielt den betonten ersten Viertel, das Cello die unbetonten Schläge zwei und drei."},
+   {"question":"Warum kann ein Hackbrett trotz einer begrenzten Zahl Saitenchöre viele verschiedene Töne spielen?","options":["Weil jede Saite mit Wirbeln während des Spiels umgestimmt wird","Weil ein Pedal die Tonhöhe ändert","Weil man die Saiten mit dem Bogen an verschiedenen Stellen streicht","Weil der Steg jede Saite in zwei Abschnitte mit verschiedenen Tönen teilt"],"answer":3,"explain":"Der Steg teilt die Saiten, so sind pro Saite zwei Töne möglich. Löcher im Steg erlauben zudem tiefere Töne über die ganze Länge. Das Pedal dient der Dämpfung."},
+   {"question":"Welche Beschreibung der Appenzeller Streichmusik ist für eine Matura-Antwort am treffendsten?","options":["Traditionelle Volksmusik mit fünf Instrumenten, klarer Rollenverteilung, Hackbrett als Besonderheit und Wurzeln im 19. Jahrhundert","Moderne Popmusik aus dem Appenzellerland mit E-Gitarren","Reine Gesangstradition ohne Instrumente","Ländlermusik aus dem 20. Jahrhundert mit Akkordeon"],"answer":0,"explain":"Diese Antwort nennt Besetzung, Rollen, Hackbrett und die Verankerung in der Musik des 19. Jahrhunderts."},
+   {"question":"Ein Hackbrettler spielt plötzlich die Hauptmelodie, die anderen begleiten ihn. Wie beurteilst du das?","options":["Das ist ein Stilbruch, das Hackbrett darf nur begleiten","Das kommt nur in Stegreifmusik vor","Das ist typisch: Der Hackbrettler führt teils die Melodie und wird dann begleitet","Dann muss die erste Geige schweigen, weil sonst zwei Melodien entstehen"],"answer":2,"explain":"Laut Quelle improvisiert der Hackbrettler teils oder führt die Melodie und wird dann von den anderen begleitet. Hackbrett-Soli sind sehr beliebt."},
+   {"question":"Eine Gruppe spielt Appenzeller Tänze mit Klavier, zwei Schwyzerörgeli, Hackbrett und Kontrabass. Was stimmt?","options":["Das ist die Original Appenzeller Streichmusik","Das ist eine andere übliche Besetzung: Klavier statt Cello, Schwyzerörgeli statt Geigen","Diese Besetzung ist im Appenzellerland verboten","Das ist ein klassisches Klavierquintett"],"answer":1,"explain":"Neben der Original-Besetzung spielt man oft in anderen Besetzungen: Klavier statt Cello, Handorgel oder Schwyzerörgeli statt Geigen."}
+  ]
+ }]}]}

@@ -47,7 +47,7 @@ def check(path):
         m = b.get('math') or {}
         for k, tp in enumerate(m.get('templates') or [], 1):
             names = {x.get('name') for x in tp.get('params') or []} | {x.get('name') for x in tp.get('derived') or []}
-            for ph in re.findall(r'\{([A-Za-z_]\w*)(?::[a-z+]+)?\}', tp.get('text') or ''):
+            for ph in re.findall(r'(?<![\\\w^_])\{([A-Za-z_]\w*)(?::[a-z+]+)?\}', tp.get('text') or ''):  # not LaTeX groups like \mathrm{mol}, ^{n}
                 if ph not in names: errs.append(f'{w} template {k}: placeholder {{{ph}}} is not a param/derived')
     return errs
 

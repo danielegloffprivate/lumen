@@ -1,0 +1,79 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Der Erste Weltkrieg","emoji":"📚","summary":"Ursachen, Verlauf und Hauptmerkmale des Ersten Weltkriegs sowie die Debatte um die Kriegsschuld.","sources":[{"kind":"url","name":"Erster Weltkrieg – Wikipedia","url":"https://de.wikipedia.org/wiki/Erster_Weltkrieg"},{"kind":"url","name":"Kriegsschuldfrage – Wikipedia","url":"https://de.wikipedia.org/wiki/Kriegsschuldfrage"}]},
+"groups":[{"title":"Der Erste Weltkrieg 1914–1918","blocks":[{
+"title":"Ursachen, Verlauf und Kriegsschuld","emoji":"⚔️","lernziele":["geschichte-16"],
+"sources":[{"source":1,"location":"Ursachen, Kriegsverlauf, Kriegsführung"},{"source":2,"location":"Versailler Vertrag, Fischer-Kontroverse, Clark"}],
+"overview":[
+"Vor 1914 ist Europa wie ein Pulverfass. Die Mächte streiten um **Kolonien**. Als die Welt um 1900 weitgehend verteilt ist, kehren die Spannungen nach Europa zurück. Dazu kommen **Bündnisse**: Zweibund und Dreibund auf der einen Seite, Frankreich, Russland und Grossbritannien (Triple Entente, 1907) auf der anderen. Deutschland und Grossbritannien rüsten ihre Flotten um die Wette.",
+"Der Funke ist das **Attentat von Sarajevo**. Am 28. Juni 1914 erschiesst Gavrilo Princip den österreichischen Thronfolger Franz Ferdinand und dessen Frau. In der **Julikrise** sichert Deutschland Österreich-Ungarn bedingungslose Unterstützung zu, den sogenannten Blankoscheck. Russland stellt sich hinter Serbien. Am 28. Juli erklärt Österreich-Ungarn Serbien den Krieg. Bis zum 4. August folgen Deutschland, Russland, Frankreich und Grossbritannien.",
+"Deutschland greift nach dem **Schlieffen-Plan** Frankreich über das neutrale Belgien an. Im September 1914 stoppt der Vormarsch an der **Marne**. Danach erstarrt die Westfront bis 1918 im **Stellungskrieg**. 1917 tritt Russland nach der Oktoberrevolution aus, die USA treten am 6. April 1917 ein. Am 11. November 1918 gilt der Waffenstillstand von Compiègne.",
+"Typisch sind **Materialschlachten**: riesige Verluste für wenig Gelände. Neu sind Giftgas, Panzer, Flugzeuge und der U-Boot-Krieg. Rund 40 Staaten kämpfen mit, etwa 17 Millionen Menschen sterben. Man nennt den Krieg die **Urkatastrophe** des 20. Jahrhunderts.",
+"Wer ist schuld? Der Versailler Vertrag gibt mit **Artikel 231** Deutschland und seinen Verbündeten die Verantwortung. In Deutschland gilt das als „Kriegsschuldlüge“. 1961 zeigt **Fritz Fischer**, dass die deutsche Führung einen erheblichen Teil der Verantwortung trägt. 2012 betont **Christopher Clark** in „Die Schlafwandler“, dass alle Grossmächte zur Eskalation beitrugen."
+],
+"intro":{"hook":"Ein einziger Schuss in Sarajevo – und fünf Wochen später stehen die Grossmächte Europas im Krieg. Wie kann das sein?","why":"Der Erste Weltkrieg prägt das ganze 20. Jahrhundert. Die Frage nach seiner Schuld ist eine klassische Prüfungsfrage.","goals":["Du kannst die Ursachen und die Julikrise nachzeichnen.","Du kannst Verlauf und Hauptmerkmale des Krieges nennen.","Du kannst die Positionen zur Kriegsschuldfrage vergleichen."]},
+"keyPoints":[
+"Langfristige Ursachen: Imperialismus, Bündnissysteme, Wettrüsten, Nationalismus auf dem Balkan.",
+"Auslöser: Attentat von Sarajevo am 28. Juni 1914, dann Julikrise mit deutschem Blankoscheck.",
+"Schlieffen-Plan scheitert an der Marne (September 1914), danach Stellungskrieg im Westen.",
+"1917 als Wendejahr: Kriegseintritt der USA (6. April), Russland scheidet nach der Oktoberrevolution aus.",
+"Merkmale: Materialschlachten, Giftgas, Panzer, Flugzeuge, U-Boot-Krieg, rund 17 Millionen Tote.",
+"Kriegsschuld: Artikel 231 (1919), Fischer-Kontroverse (1961), Clarks „Schlafwandler“ (2012)."
+],
+"examples":[
+{"concept":"Bündnisautomatismus","example":"Wie Dominosteine: Österreich-Ungarn erklärt Serbien den Krieg, Russland stützt Serbien, Deutschland erklärt Russland (1.8.) und Frankreich (3.8.) den Krieg."},
+{"concept":"Blankoscheck","example":"Deutschland gibt Österreich-Ungarn in der Julikrise eine Zusage ohne Bedingungen – wie ein unterschriebener Scheck ohne Betrag."},
+{"concept":"Schlieffen-Plan","example":"Deutsche Truppen umgehen die französischen Festungen Verdun–Belfort und marschieren durch das neutrale Belgien. Das bringt Grossbritannien am 4. August in den Krieg."},
+{"concept":"Materialschlacht","example":"Wochenlanges Artilleriefeuer, tausende Tote – und die Front bewegt sich kaum. So sieht der Stellungskrieg im Westen zwischen 1914 und 1918 aus."}
+],
+"story":{"title":"Sommer 1914: Fünf Wochen bis zum Krieg","setting":"Du bist Mitarbeiter in einem europäischen Aussenministerium im Sommer 1914 und verfolgst jede Depesche.","ending":"Du hast gesehen, wie Bündnisse, Pläne und Entscheidungen Europa in die Urkatastrophe des 20. Jahrhunderts führten – und warum die Schuldfrage bis heute umstritten ist.",
+"scenes":[
+{"heading":"Der Schuss in Sarajevo","narration":["28. Juni 1914. Ein Telegramm trifft ein: Thronfolger Franz Ferdinand und seine Frau sind in Sarajevo erschossen worden.","Der Täter heisst Gavrilo Princip. Er gehört zur Gruppe Mlada Bosna."],"challenge":{"prompt":"Was ist das Attentat für den Krieg?","options":["Eine langfristige Ursache","Der unmittelbare Auslöser","Das Ende der Julikrise"],"answer":1,"explain":"Das Attentat ist der Auslöser. Die tieferen Ursachen sind Imperialismus, Bündnisse und Wettrüsten."}},
+{"heading":"Die Zusage aus Berlin","narration":["Anfang Juli. Wien fragt in Berlin nach Rückendeckung gegen Serbien.","Berlin sagt Unterstützung zu – ohne Bedingungen."],"challenge":{"prompt":"Wie nennt man diese deutsche Zusage?","options":["Ultimatum","Entente cordiale","Blankoscheck"],"answer":2,"explain":"Der Blankoscheck ist die bedingungslose Unterstützung Deutschlands für Österreich-Ungarn in der Julikrise."}},
+{"heading":"Die Dominosteine fallen","narration":["28. Juli: Österreich-Ungarn erklärt Serbien den Krieg.","Russland steht hinter Serbien. Frankreich ist mit Russland verbündet."],"challenge":{"prompt":"Wem erklärt Deutschland am 1. August 1914 den Krieg?","options":["Russland","Grossbritannien","Serbien"],"answer":0,"explain":"Deutschland erklärt Russland am 1.8. und Frankreich am 3.8. den Krieg. Grossbritannien erklärt Deutschland am 4.8. den Krieg."}},
+{"heading":"Erstarrte Front","narration":["Die deutschen Armeen ziehen durch Belgien Richtung Paris.","Im September 1914 stoppt der Vormarsch an der Marne. Die Soldaten graben sich ein."],"challenge":{"prompt":"Was folgt im Westen auf das Scheitern an der Marne?","options":["Ein schneller Sieg Frankreichs","Ein jahrelanger Stellungskrieg","Ein sofortiger Waffenstillstand"],"answer":1,"explain":"Von November 1914 bis März 1918 erstarrt die Westfront im Stellungs- und Grabenkrieg."}},
+{"heading":"Wer trägt die Schuld?","narration":["1919. Der Versailler Vertrag liegt auf dem Tisch. Artikel 231 gibt Deutschland und seinen Verbündeten die Verantwortung für die Kriegsschäden.","Jahrzehnte später streiten Historiker weiter."],"challenge":{"prompt":"Welche These vertritt Christopher Clark?","options":["Deutschland allein trägt die Schuld","Grossbritannien allein trägt die Schuld","Alle Grossmächte trugen zur Eskalation bei"],"answer":2,"explain":"Clark argumentiert in „Die Schlafwandler“, dass alle Grossmächte unter Druck handelten und zur Eskalation beitrugen."}}
+]},
+"terms":[
+{"term":"Imperialismus","definition":"Streben der europäischen Mächte nach Kolonien und Weltgeltung."},
+{"term":"Triple Entente","definition":"Bündnis von Frankreich, Russland und Grossbritannien, vollendet 1907."},
+{"term":"Julikrise","definition":"Diplomatische Krise zwischen dem Attentat von Sarajevo und den Kriegserklärungen im Sommer 1914."},
+{"term":"Blankoscheck","definition":"Bedingungslose Unterstützungszusage Deutschlands an Österreich-Ungarn Anfang Juli 1914."},
+{"term":"Schlieffen-Plan","definition":"Deutscher Plan, Frankreich unter Umgehung der Festungen über das neutrale Belgien anzugreifen."},
+{"term":"Materialschlacht","definition":"Kampf mit massivem Einsatz von Waffen und Munition, hohen Verlusten und kaum Geländegewinn."},
+{"term":"Artikel 231","definition":"Artikel des Versailler Vertrags, der Deutschland und seinen Verbündeten die Verantwortung für die Kriegsschäden zuschrieb; Grundlage der Reparationen."}
+],
+"facts":[
+{"statement":"Das Attentat von Sarajevo fand am 28. Juni 1914 statt.","isTrue":true,"explain":"Gavrilo Princip erschoss an diesem Tag Franz Ferdinand und dessen Frau."},
+{"statement":"Grossbritannien war Teil des Dreibunds.","isTrue":false,"explain":"Grossbritannien gehörte zur Triple Entente mit Frankreich und Russland."},
+{"statement":"Der deutsche Vormarsch kam im September 1914 an der Marne zum Stehen.","isTrue":true,"explain":"Danach erstarrte die Westfront im Stellungskrieg."},
+{"statement":"Die USA traten bereits 1914 in den Krieg ein.","isTrue":false,"explain":"Die USA traten erst am 6. April 1917 in den Krieg ein."},
+{"statement":"Panzer standen im Wesentlichen nur den Alliierten zur Verfügung.","isTrue":true,"explain":"Panzer gewannen ab 1917 an Bedeutung, vor allem auf alliierter Seite."},
+{"statement":"Fritz Fischer sah keinerlei deutsche Verantwortung am Kriegsausbruch.","isTrue":false,"explain":"Fischer kam zum Ergebnis, dass die deutsche Reichsführung einen erheblichen Teil der Verantwortung trug."},
+{"statement":"Artikel 231 bildete die Grundlage für die Reparationen.","isTrue":true,"explain":"Er schrieb Deutschland und seinen Verbündeten die Verantwortung für die Kriegsschäden zu."},
+{"statement":"Der Waffenstillstand von Compiègne trat am 9. November 1918 in Kraft.","isTrue":false,"explain":"Er trat am 11. November 1918 in Kraft. Am 9. November wurde in Deutschland die Republik ausgerufen."}
+],
+"quiz":[
+{"question":"Wer verübte das Attentat von Sarajevo?","options":["Franz Ferdinand","Gavrilo Princip","Max von Baden","Wilhelm II."],"answer":1,"explain":"Gavrilo Princip von der Gruppe Mlada Bosna erschoss den Thronfolger."},
+{"question":"Welche Länder bildeten die Triple Entente?","options":["Deutschland, Österreich-Ungarn, Italien","Frankreich, Russland, Serbien","Frankreich, Russland, Grossbritannien","Grossbritannien, USA, Frankreich"],"answer":2,"explain":"Die Triple Entente wurde 1907 mit dem Vertrag von Sankt Petersburg vollendet."},
+{"question":"Wodurch verletzte der Schlieffen-Plan das Völkerrecht?","options":["Durch den Einmarsch ins neutrale Belgien","Durch den Angriff auf Serbien","Durch die Blockade Englands","Durch den Einsatz von Panzern"],"answer":0,"explain":"Deutschland verletzte die Neutralität Belgiens und Luxemburgs."},
+{"question":"Warum ist 1917 ein Wendejahr?","options":["Italien tritt aus dem Krieg aus","Deutschland erobert Paris","Der Krieg endet","Die USA treten ein und Russland scheidet aus"],"answer":3,"explain":"Die USA traten am 6. April 1917 ein; Russland verliess den Krieg nach der Oktoberrevolution."},
+{"question":"Wie viele Menschen starben Schätzungen zufolge im Ersten Weltkrieg?","options":["Etwa 1,7 Millionen","Etwa 17 Millionen","Etwa 70 Millionen","Etwa 170 Millionen"],"answer":1,"explain":"Etwa 17 Millionen Tote; 70 Millionen standen unter Waffen."},
+{"question":"Welches Buch löste 1961 die Fischer-Kontroverse aus?","options":["Die Schlafwandler","Der falsche Krieg","Griff nach der Weltmacht","Im Westen nichts Neues"],"answer":2,"explain":"Fritz Fischers „Griff nach der Weltmacht“ erschien 1961."}
+],
+"cloze":[
+{"sentence":"Die bedingungslose Zusage Deutschlands an Österreich-Ungarn heisst ___.","answer":"Blankoscheck","hint":"Ein Scheck ohne Betrag"},
+{"sentence":"Im September 1914 kam der deutsche Vormarsch an der ___ zum Stehen.","answer":"Marne","hint":"Fluss in Frankreich"},
+{"sentence":"Die USA traten am 6. April ___ in den Krieg ein.","answer":"1917","hint":"Jahr der Oktoberrevolution"},
+{"sentence":"Artikel ___ des Versailler Vertrags regelte die Kriegsschuld.","answer":"231","hint":"Eine dreistellige Zahl"},
+{"sentence":"Christopher Clarks Buch zur Kriegsschuld heisst „Die ___“.","answer":"Schlafwandler","hint":"Menschen, die im Schlaf gehen"}
+],
+"sequences":[{"prompt":"Ordne die Ereignisse von 1914 zeitlich.","items":["Attentat von Sarajevo","Österreich-Ungarn erklärt Serbien den Krieg","Deutschland erklärt Russland den Krieg","Grossbritannien erklärt Deutschland den Krieg"]}],
+"exam":[
+{"question":"Ein Historiker sagt: „Der Krieg war vor allem eine Folge des Automatismus der Bündnisse.“ Welche Beobachtung stützt das am besten?","options":["Die Kriegserklärungen folgten innert einer Woche entlang der Bündnislinien","Deutschland war bei schwerer Artillerie überlegen","Der U-Boot-Krieg brachte die USA in den Krieg","Russland verliess 1917 den Krieg"],"answer":0,"explain":"Vom 28.7. bis 4.8.1914 zogen die Bündnispartner nacheinander in den Krieg. Diese Sicht vertrat etwa John Keegan."},
+{"question":"Warum führte das Scheitern des Schlieffen-Plans zu einem langen Krieg?","options":["Weil Russland sofort Frieden schloss","Weil der schnelle Sieg im Westen ausblieb und die Front im Stellungskrieg erstarrte","Weil Belgien Deutschland unterstützte","Weil Grossbritannien neutral blieb"],"answer":1,"explain":"Nach der Marne im September 1914 erstarrte die Westfront bis 1918."},
+{"question":"Wie unterscheidet sich Clarks Position von Fischers?","options":["Beide sehen Grossbritannien als Hauptschuldigen","Clark sieht Deutschland allein verantwortlich, Fischer alle Mächte","Fischer betont die deutsche Verantwortung, Clark die Mitverantwortung aller Grossmächte","Beide leugnen jede Verantwortung"],"answer":2,"explain":"Fischer sah erhebliche deutsche Verantwortung; Clark betont, dass alle Grossmächte zur Eskalation beitrugen."},
+{"question":"Warum wurde Artikel 231 in der Weimarer Republik heftig bekämpft?","options":["Weil er Frankreich die Schuld gab","Weil er die Kolonien Deutschlands erweiterte","Weil er die Reparationen abschaffte","Weil er Deutschland die Verantwortung zuwies und die Reparationen begründete"],"answer":3,"explain":"Er galt als „Kriegsschuldlüge“ und war Grundlage der Reparationen; die Weimarer Aussenpolitik zielte auf Revision."},
+{"question":"Welche Aussage beschreibt ein Hauptmerkmal des Ersten Weltkriegs korrekt?","options":["Hohe Verluste bei geringen Geländegewinnen in Materialschlachten","Schnelle Bewegungskriege an allen Fronten","Eine grosse Entscheidungsschlacht zur See","Keine Auswirkungen auf die Zivilbevölkerung"],"answer":0,"explain":"Materialschlachten prägten die Westfront; die Entscheidungsschlacht zur See blieb aus; Blockade und Hungerwinter trafen die Bevölkerung."},
+{"question":"Niall Ferguson vertrat 1999 eine provokante These. Welche?","options":["Deutschland allein habe den Krieg geplant","Der Krieg sei vermeidbar gewesen und Grossbritanniens Eintritt habe die Eskalation ausgelöst","Der Krieg sei rein wirtschaftlich verursacht","Österreich-Ungarn habe keine Rolle gespielt"],"answer":1,"explain":"In „Der falsche Krieg“ hielt Ferguson den Krieg für vermeidbar; Kritiker nannten ihn einen Geschichtsrevisionisten."}
+]
+}]}]}

@@ -1,0 +1,78 @@
+{"format":"lumen-pack","version":2,
+"topic":{"title":"Direkte, halbdirekte und indirekte Demokratie","emoji":"🗳️","summary":"Drei Formen der Demokratie unterscheiden und die Schweizer Institutionen darin einordnen.","sources":[{"kind":"url","name":"Direkte Demokratie – Wikipedia","url":"https://de.wikipedia.org/wiki/Direkte_Demokratie"},{"kind":"url","name":"Politisches System der Schweiz – Wikipedia","url":"https://de.wikipedia.org/wiki/Politisches_System_der_Schweiz"}]},
+"groups":[{"title":"Demokratieformen und die Schweiz","blocks":[{
+"title":"Wer entscheidet: Volk oder Vertreter?","emoji":"🗳️","lernziele":["geschichte-36"],
+"sources":[{"source":1,"location":"Einleitung; Instrumente der direkten Demokratie; Schweiz"},{"source":2,"location":"Legislative; Exekutive; Judikative; Demokratie – Volksrechte"}],
+"overview":[
+"In der **direkten Demokratie** entscheidet das Volk selbst über Sachfragen. Es gibt keine Vertreter dazwischen.",
+"In der **indirekten Demokratie** wählt das Volk Vertreter. Diese Vertreter entscheiden dann. Man nennt sie auch repräsentative Demokratie.",
+"Die **halbdirekte Demokratie** mischt beides. Es gibt gewählte Organe wie ein Parlament. Das Volk kann aber zusätzlich über Sachfragen abstimmen.",
+"Die Schweiz ist eine **halbdirekte Demokratie**. Parlament, Bundesrat und Bundesgericht sind repräsentative Organe. Initiative und Referendum sind direktdemokratische Instrumente.",
+"Reine Versammlungsdemokratie gibt es in der Schweiz noch im Kleinen: in der **Landsgemeinde** von Glarus und Appenzell Innerrhoden und in vielen Gemeindeversammlungen."
+],
+"intro":{"hook":"Stell dir vor: Das Parlament beschliesst ein Gesetz, und du kannst es trotzdem stoppen. In der Schweiz geht das.","why":"Wer die Demokratieformen kennt, versteht, warum die Schweiz so oft abstimmt und wie ihre Institutionen zusammenspielen.","goals":["Du kannst direkte, halbdirekte und indirekte Demokratie unterscheiden.","Du kannst die Schweizer Institutionen als repräsentativ oder direktdemokratisch einordnen.","Du kannst Volksinitiative, fakultatives und obligatorisches Referendum erklären."]},
+"keyPoints":[
+"Direkte Demokratie: Das Volk entscheidet Sachfragen selbst.",
+"Indirekte (repräsentative) Demokratie: Gewählte Vertreter entscheiden.",
+"Halbdirekte Demokratie: repräsentative Organe plus Volksabstimmungen über Sachfragen.",
+"Die Schweiz ist eine halbdirekte Demokratie, auf Gemeinde-, Kantons- und Bundesebene.",
+"Bundesversammlung (Nationalrat 200, Ständerat 46), Bundesrat (7) und Bundesgericht sind repräsentative Organe.",
+"Volksinitiative (100 000 Unterschriften), fakultatives Referendum (50 000 in 100 Tagen) und obligatorisches Referendum sind die direkten Volksrechte im Bund."
+],
+"examples":[
+{"concept":"Direkte Demokratie","example":"An der Landsgemeinde in Glarus beschliessen die Stimmberechtigten Gesetze per offenem Handmehr. Das Parlament berät nur."},
+{"concept":"Indirekte Demokratie","example":"Die Vereinigte Bundesversammlung wählt den Bundesrat. Das Volk wählt die Regierung im Bund nicht selbst."},
+{"concept":"Fakultatives Referendum","example":"Das Parlament beschliesst ein Gesetz. Wer 50 000 Unterschriften in 100 Tagen sammelt, erzwingt eine Volksabstimmung darüber."},
+{"concept":"Obligatorisches Referendum","example":"Jede Änderung der Bundesverfassung kommt automatisch vors Volk. Sie braucht Volksmehr und Ständemehr."}
+],
+"story":{"title":"Ein Jahr als Stimmbürgerin","setting":"Du bist 18 geworden und darfst in der Schweiz zum ersten Mal abstimmen und wählen.","ending":"Du siehst jetzt: Die Schweiz ist weder rein direkt noch rein repräsentativ. Sie ist beides zugleich – eine halbdirekte Demokratie.","scenes":[
+{"heading":"Der Wahlsonntag","narration":["Du wählst Personen für den Nationalrat. Ab jetzt entscheiden sie im Parlament für dich mit."],"challenge":{"prompt":"Welches Prinzip zeigt diese Wahl?","options":["Direkte Demokratie","Repräsentative Demokratie","Landsgemeinde"],"answer":1,"explain":"Du wählst Vertreter, die dann entscheiden. Das ist repräsentativ, also indirekt."}},
+{"heading":"Das umstrittene Gesetz","narration":["Das Parlament beschliesst ein neues Gesetz. Eine Gruppe ist dagegen und sammelt Unterschriften."],"challenge":{"prompt":"Was braucht sie für eine Volksabstimmung?","options":["100 000 Unterschriften in 18 Monaten","50 000 Unterschriften in 100 Tagen","Gar nichts, Gesetze kommen immer vors Volk"],"answer":1,"explain":"Das ist das fakultative Referendum: 50 000 Unterschriften innerhalb von 100 Tagen."}},
+{"heading":"Die eigene Idee","narration":["Deine Freundin will einen neuen Artikel in der Bundesverfassung. Das Parlament interessiert sich nicht dafür."],"challenge":{"prompt":"Welches Instrument passt?","options":["Petition","Fakultatives Referendum","Volksinitiative"],"answer":2,"explain":"Mit einer Volksinitiative und 100 000 Unterschriften kann man eine Verfassungsänderung verlangen."}},
+{"heading":"Ausflug nach Glarus","narration":["Im Frühling stehst du auf dem Platz in Glarus. Tausende heben die Hand und beschliessen so ein Gesetz."],"challenge":{"prompt":"Welche Form ist das?","options":["Versammlungsdemokratie, also direkt","Repräsentative Demokratie","Abstimmung per Brief"],"answer":0,"explain":"An der Landsgemeinde entscheidet das Volk selbst per Handmehr. Das ist direkte Versammlungsdemokratie."}},
+{"heading":"Die Bundesratswahl","narration":["Im Dezember wird ein neues Mitglied des Bundesrats gewählt. Du darfst nicht mitwählen."],"challenge":{"prompt":"Wer wählt den Bundesrat?","options":["Das Volk an der Urne","Die Kantonsregierungen","Die Vereinigte Bundesversammlung"],"answer":2,"explain":"Nationalrat und Ständerat wählen den Bundesrat gemeinsam als Vereinigte Bundesversammlung."}}
+]},
+"terms":[
+{"term":"Direkte Demokratie","definition":"Das Volk entscheidet unmittelbar über Sachfragen, ohne Vertreter."},
+{"term":"Indirekte (repräsentative) Demokratie","definition":"Das Volk wählt Vertreter, die an seiner Stelle entscheiden."},
+{"term":"Halbdirekte Demokratie","definition":"Repräsentative Organe, ergänzt durch Volksabstimmungen über Sachfragen."},
+{"term":"Volksinitiative","definition":"Mit 100 000 Unterschriften eine Änderung der Bundesverfassung verlangen."},
+{"term":"Fakultatives Referendum","definition":"Mit 50 000 Unterschriften in 100 Tagen eine Abstimmung über ein beschlossenes Gesetz erzwingen."},
+{"term":"Obligatorisches Referendum","definition":"Verfassungsänderungen kommen immer vors Volk und brauchen Volks- und Ständemehr."},
+{"term":"Landsgemeinde","definition":"Versammlung der Stimmberechtigten, die Gesetze per offenem Handmehr beschliesst; heute in Glarus und Appenzell Innerrhoden."}
+],
+"facts":[
+{"statement":"Die Schweiz gilt als halbdirekte Demokratie.","isTrue":true,"explain":"Sie ist repräsentativ aufgebaut und hat starke direktdemokratische Elemente."},
+{"statement":"Der Bundesrat wird direkt vom Volk gewählt.","isTrue":false,"explain":"Die Vereinigte Bundesversammlung wählt den Bundesrat."},
+{"statement":"Der Nationalrat hat 200 Sitze.","isTrue":true,"explain":"Der Ständerat hat 46 Sitze."},
+{"statement":"Für ein fakultatives Referendum braucht es 100 000 Unterschriften.","isTrue":false,"explain":"Es braucht 50 000 Unterschriften in 100 Tagen. 100 000 gelten für die Volksinitiative."},
+{"statement":"Jede Änderung der Bundesverfassung kommt vors Volk.","isTrue":true,"explain":"Das ist das obligatorische Referendum, ohne Unterschriftensammlung."},
+{"statement":"Eine Landsgemeinde gibt es heute in Zürich und Bern.","isTrue":false,"explain":"Kantonale Landsgemeinden gibt es in Glarus und Appenzell Innerrhoden."},
+{"statement":"Der Bundesrat hat sieben Mitglieder.","isTrue":true,"explain":"Er arbeitet nach dem Kollegialprinzip."},
+{"statement":"Direkte Volksrechte gibt es in der Schweiz nur auf Bundesebene.","isTrue":false,"explain":"Es gibt sie auf Gemeinde-, Kantons- und Bundesebene."}
+],
+"quiz":[
+{"question":"Was kennzeichnet die direkte Demokratie?","options":["Das Volk wählt nur Vertreter","Das Volk entscheidet Sachfragen selbst","Ein Monarch entscheidet","Gerichte machen die Gesetze"],"answer":1,"explain":"Bei der direkten Demokratie entscheidet das Volk ohne Vertreter."},
+{"question":"Wie wird die Schweiz als Demokratie eingeordnet?","options":["Rein repräsentativ","Rein direkt","Halbdirekt","Präsidial"],"answer":2,"explain":"Repräsentative Organe plus Volksrechte ergeben eine halbdirekte Demokratie."},
+{"question":"Welches Organ ist repräsentativ?","options":["Volksinitiative","Landsgemeinde","Gemeindeversammlung","Nationalrat"],"answer":3,"explain":"Der Nationalrat besteht aus gewählten Vertretern."},
+{"question":"Wie viele Sitze hat der Ständerat?","options":["46","200","26","7"],"answer":0,"explain":"Zwei pro Kanton, je einer für die sechs Halbkantone: 46."},
+{"question":"Was braucht eine Verfassungsänderung im obligatorischen Referendum?","options":["Nur das Volksmehr","Volksmehr und Ständemehr","Nur das Ständemehr","Zustimmung des Bundesgerichts"],"answer":1,"explain":"Volk und Kantone müssen beide zustimmen."},
+{"question":"Wer wählt die Bundesrichter?","options":["Das Volk","Der Bundesrat","Die Vereinigte Bundesversammlung","Die Kantone"],"answer":2,"explain":"Auch die Bundesrichter wählt die Vereinigte Bundesversammlung."}
+],
+"cloze":[
+{"sentence":"In der ___ Demokratie entscheiden gewählte Vertreter.","answer":"indirekten","hint":"auch repräsentativ genannt"},
+{"sentence":"Für eine Volksinitiative braucht es ___ Unterschriften.","answer":"100 000","hint":"doppelt so viele wie beim Referendum"},
+{"sentence":"Das fakultative Referendum verlangt 50 000 Unterschriften in ___ Tagen.","answer":"100","hint":"eine runde Zahl"},
+{"sentence":"Der Bundesrat wird von der Vereinigten ___ gewählt.","answer":"Bundesversammlung","hint":"Nationalrat und Ständerat zusammen"},
+{"sentence":"In Glarus und Appenzell Innerrhoden beschliesst die ___ Gesetze per Handmehr.","answer":"Landsgemeinde","hint":"Versammlung unter freiem Himmel"}
+],
+"sequences":[],
+"exam":[
+{"question":"Ein Staat hat ein gewähltes Parlament, das Volk kann aber Gesetze per Unterschriftensammlung vors Volk bringen. Wie ordnest du ihn ein?","options":["Rein indirekte Demokratie","Halbdirekte Demokratie","Reine Versammlungsdemokratie","Keine Demokratie"],"answer":1,"explain":"Repräsentative Organe plus Sachabstimmungen bedeuten halbdirekte Demokratie."},
+{"question":"Warum ist die Wahl des Bundesrats ein repräsentatives Element?","options":["Weil das Volk ihn wählt","Weil die Kantone ihn ernennen","Weil das gewählte Parlament ihn wählt","Weil er per Losverfahren bestimmt wird"],"answer":2,"explain":"Das Volk wählt das Parlament, und dieses wählt den Bundesrat. Das ist indirekt."},
+{"question":"Eine Gruppe will ein soeben beschlossenes Bundesgesetz verhindern. Was ist richtig?","options":["Sie lanciert ein fakultatives Referendum mit 50 000 Unterschriften in 100 Tagen","Sie lanciert eine Volksinitiative mit 50 000 Unterschriften","Das Gesetz kommt ohnehin automatisch vors Volk","Sie klagt beim Bundesgericht, das das Gesetz aufhebt"],"answer":0,"explain":"Gegen Gesetze dient das fakultative Referendum. Das Bundesgericht kann Bundesgesetze nicht aufheben."},
+{"question":"Eine Verfassungsänderung erhält 52 % Ja-Stimmen, aber die Mehrheit der Kantone lehnt ab. Was passiert?","options":["Sie ist angenommen","Sie ist abgelehnt","Der Bundesrat entscheidet","Das Bundesgericht entscheidet"],"answer":1,"explain":"Es braucht Volksmehr und Ständemehr. Fehlt das Ständemehr, ist sie abgelehnt."},
+{"question":"Welche Einrichtung kommt der direkten Demokratie am nächsten?","options":["Nationalrat","Bundesrat","Landsgemeinde","Bundesgericht"],"answer":2,"explain":"An der Landsgemeinde entscheiden die Stimmberechtigten selbst, ohne Vertreter."},
+{"question":"Was unterscheidet die Volksinitiative vom fakultativen Referendum?","options":["Die Initiative verlangt etwas Neues in der Verfassung, das Referendum richtet sich gegen ein beschlossenes Gesetz","Beide brauchen gleich viele Unterschriften","Das Referendum ändert die Verfassung, die Initiative stoppt Gesetze","Die Initiative braucht keine Unterschriften"],"answer":0,"explain":"Initiative: Verfassungsänderung verlangen (100 000). Referendum: Abstimmung über ein Gesetz erzwingen (50 000)."}
+]
+}]}]}
