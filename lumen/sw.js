@@ -94,6 +94,7 @@ const SHELL = [
   './js/views/common.js',
   './js/views/echo.js',
   './js/views/exam.js',
+  './js/views/examples.js',
   './js/views/figure.js',
   './js/views/home.js',
   './js/views/matura-setup.js',

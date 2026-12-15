@@ -67,8 +67,8 @@ MATH / CALCULATION (fill "math" only if the scope involves formulas, calculation
 - Write ALL mathematics in every text field as LaTeX inside $…$ (inline) or $$…$$ (display), e.g. "$f'(x) = 3x^2$". JSON-escape backslashes.
 - The learner must be able to SOLVE exercises, not only recognise facts. Teach the method explicitly: when to use it, the steps, typical mistakes.
 - math.formulas: every key formula/rule of the block. latex WITHOUT $; explain = when to use it, in one sentence.
-- math.workedExamples: 2–3 fully solved exercises from easy to Matura level. problem = the task (LaTeX in $…$). steps (3–8): explain = what is done and why (one sentence); work = the calculation as LaTeX WITHOUT $; check = for each important step a question that makes the learner do that step: kind "number" | "set" (several solutions) | "expression" (a formula in a variable), exprs = the exact correct answer in plain calculator syntax (e.g. "-3", "sqrt(2)/2", "6*x-4"), vars = ["x"] for expressions; use kind "none" (exprs []) for steps without a check. result = the final answer.
-- math.templates: 3–6 exercise templates that together drill EVERY procedure of the block, difficulty 1 (basic) to 3 (Matura exam level). The app fills in random numbers, so one template = unlimited fresh exercises:
+- math.workedExamples: 3–5 fully solved exercises, starting with a very easy one and building up step by step to Matura level. problem = the task (LaTeX in $…$). steps (3–8): explain = what is done and why (one sentence); work = the calculation as LaTeX WITHOUT $; check = for each important step a question that makes the learner do that step: kind "number" | "set" (several solutions) | "expression" (a formula in a variable), exprs = the exact correct answer in plain calculator syntax (e.g. "-3", "sqrt(2)/2", "6*x-4"), vars = ["x"] for expressions; use kind "none" (exprs []) for steps without a check. result = the final answer.
+- math.templates: 4–8 exercise templates that together drill EVERY procedure of the block, difficulty 1 (basic) to 3 (Matura exam level) — include at least one easy entry-level template (difficulty 1) per procedure. Every template's steps must be a complete worked solution (the app also shows them as worked examples with fresh numbers). The app fills in random numbers, so one template = unlimited fresh exercises:
   - text: the task with placeholders, LaTeX in $…$. Placeholders: {p} value · {p:+} signed ("+ 3"/"- 3") · {p:c} coefficient (1 → "", -1 → "-") · {p:c+} signed coefficient ("+ ", "- 3") · {p:frac} as fraction · {=expr} computed from parameters. Example: "Löse $ {a:c}x^2 {b:c+}x {c:+} = 0 $."
   - params: integer ranges (step 1, or 0.5/0.1 when decimals make sense), exclude unwanted values (often 0). Keep numbers exam-like and small.
   - derived: values computed in order from params with plain expressions. Design for NICE results: pick the solutions first as params, then derive the coefficients (e.g. params r1, r2, a; derived b = -a*(r1+r2), c = a*r1*r2).
@@ -93,10 +93,16 @@ It must teach exactly this scope (from the attached sources): ${block.scope}
 Where to find it: ${refsText(block.sources, names) || 'see the attached material'}
 ${names.length > 1 ? 'Combine what the different sources say about this scope into one coherent lesson.\n' : ''}${lz.length ? `This block prepares for the Swiss Matura in "${subject.name}". It must fully teach these official Lernziele, and the exam questions must test them at Matura level:\n${lernzieleList(lz)}\nIn "lernziele" return the ids of those Lernziele the finished block really teaches.\n` : 'Return an empty "lernziele" array.\n'}
 Produce:
+- intro: the block's introduction, shown right before its story starts. It must make the learner want to start:
+  - hook: 1–2 sentences that spark curiosity — a question, a surprising everyday situation or a problem this block solves (built on the material).
+  - why: one sentence on why this matters — for understanding the subject and for the Matura.
+  - goals: 2–4 short "You can …" statements: what the learner will be able to do after this block.
 - overview: 2–4 short paragraphs. The big picture first, then the details.
 - keyPoints: 4–7 one-line takeaways.
+- examples: 3–6 concrete examples that make the key ideas tangible. Take them from the material wherever it has them; otherwise use simple, clearly correct everyday or numeric examples that illustrate exactly what the material says — never new facts. concept = the idea it illustrates (a few words); example = the example in 1–3 sentences (for calculations: a short worked mini-example with numbers).
 - story: a short narrative that teaches the scope. The learner is the main character ("you") in a concrete situation (a quest, a case to solve, a time-travel visit, a job to do — whatever suits the topic). Every fact of the scope must appear naturally inside the plot.
   - 4–7 scenes. Each scene: heading, narration as 1–3 short paragraphs (max ~120 words total), and a challenge.
+  - Every scene's narration shows the idea on at least one concrete example before its challenge — never only abstract explanation.
   - challenge: a multiple-choice question that the narration just taught, framed as a decision in the story. 3–4 options, answer = 0-based index of the correct one, explain = one or two sentences why.
   - setting: one sentence that sets the scene. ending: 2–3 sentences that wrap up the story and recap the lesson.
 - terms: 5–10 key terms or names with crisp definitions (max ~20 words each).
@@ -133,7 +139,9 @@ Reply with ONLY one JSON code block in exactly this shape:
     "title": "", "emoji": "",
     "sources": [ { "source": 1, "location": "chapter/section/page/timestamp" }, { "source": 2, "location": "" } ],
     "overview": ["paragraph", "paragraph"],
+    "intro": { "hook": "", "why": "", "goals": ["You can …"] },
     "keyPoints": ["", ""],
+    "examples": [ { "concept": "", "example": "" } ],
     "story": { "title": "", "setting": "", "ending": "",
       "scenes": [ { "heading": "", "narration": ["paragraph"],
         "challenge": { "prompt": "", "options": ["", "", ""], "answer": 0, "explain": "" } } ] },
@@ -155,7 +163,7 @@ Reply with ONLY one JSON code block in exactly this shape:
 }
 ${MATH_RULES}
 
-Per block: story with 4–7 scenes where I am the main character and every fact appears in the plot, each scene ending in a multiple-choice decision that tests what it just taught; 5–10 terms; 8–12 true/false facts (about half false, plausible); 6–8 quiz questions; 5–8 cloze sentences (exactly one "___"); 0–2 sequences in correct order; 8–10 harder exam questions. "answer" is the 0-based index of the correct option. Vary where the correct answer sits. In each block, "sources" lists every source it draws on: "source" is the 1-based number of the source in topic.sources.
+Per block: an intro (hook, why it matters, 2–4 goals); 3–6 concrete examples, from the material wherever possible; story with 4–7 scenes where I am the main character, every fact appears in the plot and every scene shows a concrete example, each scene ending in a multiple-choice decision that tests what it just taught; 5–10 terms; 8–12 true/false facts (about half false, plausible); 6–8 quiz questions; 5–8 cloze sentences (exactly one "___"); 0–2 sequences in correct order; 8–10 harder exam questions. "answer" is the 0-based index of the correct option. Vary where the correct answer sits. In each block, "sources" lists every source it draws on: "source" is the 1-based number of the source in topic.sources.
 
 Here is the material:
 `;

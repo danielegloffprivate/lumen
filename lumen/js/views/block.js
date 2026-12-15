@@ -5,6 +5,7 @@ import { figureEl } from './figure.js';
 import { gamesFor } from '../core/registry.js';
 import { go } from '../core/router.js';
 import { sourceList } from './common.js';
+import { exampleList, workedExampleCard } from './examples.js';
 import { topicSources, blockSources } from '../core/schema.js';
 
 export default async function blockView(root, { id }) {
@@ -33,7 +34,14 @@ export default async function blockView(root, { id }) {
       lb.keyPoints.length ? h('details', { open: true }, h('summary', { class: 'small muted', style: { cursor: 'pointer', margin: '.4rem 0' } }, 'Key points'),
         h('ul', { class: 'keypoints' }, lb.keyPoints.map((k) => h('li', null, rich(k))))) : null)));
 
-  // 2a — Figures from the material
+  // 2a — Examples: concrete ones from the material, and fully worked math examples (fresh numbers each time)
+  const exList = exampleList(lb);
+  const worked = workedExampleCard(lb);
+  if (exList || worked) {
+    root.append(h('section', null, h('div', { class: 'section-title' }, 'Examples'), exList, exList && worked ? h('div', { style: { height: '.6rem' } }) : null, worked));
+  }
+
+  // 2b — Figures from the material
   if (lb.figures?.length) {
     root.append(h('section', null,
       h('div', { class: 'section-title' }, 'Figures from your material'),

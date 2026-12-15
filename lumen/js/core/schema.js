@@ -54,8 +54,12 @@ export const OUTLINE_SCHEMA = obj({
 export const BLOCK_SCHEMA = obj({
   title: str,
   emoji: str,
+  // The block's introduction, shown before its story starts: a hook, why it matters, what you'll be able to do.
+  intro: obj({ hook: str, why: str, goals: strArr }),
   overview: strArr,
   keyPoints: strArr,
+  // Concrete examples that make the key ideas tangible (from the material wherever it has them).
+  examples: { type: 'array', items: obj({ concept: str, example: str }) },
   sources: sourceRefs,
   lernziele: strArr, // ids of the Matura Lernziele this block teaches (empty outside the Matura section)
   story: obj({
@@ -152,6 +156,11 @@ function normMath(m) {
   return { formulas, workedExamples, templates };
 }
 
+function normIntro(x) {
+  const intro = { hook: s(x?.hook), why: s(x?.why), goals: arr(x?.goals).map((g) => s(g)).filter(Boolean) };
+  return intro.hook || intro.why || intro.goals.length ? intro : null;
+}
+
 export const isMathBlock = (lb) => !!(lb?.math && (lb.math.templates?.length || lb.math.workedExamples?.length));
 
 export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
@@ -183,8 +192,10 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
     id: extra.id || r.id || uid(),
     title: s(r.title, 'Untitled block'),
     emoji: s(r.emoji, '📘').slice(0, 4) || '📘',
+    intro: normIntro(r.intro),
     overview: paras(r.overview),
     keyPoints: arr(r.keyPoints).map((x) => s(x)).filter(Boolean),
+    examples: arr(r.examples).map((e) => ({ concept: s(e?.concept), example: s(e?.example) })).filter((e) => e.example),
     sources: normSourceRefs(r.sources, sourceCount, r.sourceLocation),
     lernziele: [...new Set(arr(r.lernziele).map((x) => s(x)).filter(Boolean))],
     story: { title: s(story.title, s(r.title)), setting: s(story.setting), scenes, ending: s(story.ending) },

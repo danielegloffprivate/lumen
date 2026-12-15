@@ -7,6 +7,8 @@ import { mathInput } from '../math/input.js';
 import { figureEl } from './figure.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 import { recordAnswer, keyFor } from '../core/memory.js';
+import { workedExampleCard } from './examples.js';
+import { tex } from '../math/render.js';
 
 export default async function storyView(root, { id }) {
   const lb = await getBlock(id);
@@ -31,12 +33,35 @@ export default async function storyView(root, { id }) {
 
   const setDots = () => head.children[1].replaceChildren(dots(scenes.length, i, i));
 
+  // The block's introduction: why it's worth it, what you'll be able to do, a first example — then the story.
+  // Blocks made before intros existed fall back to their overview and key points.
   function showIntro() {
+    const intro = lb.intro || {};
+    const hook = intro.hook || lb.overview[0] || '';
+    const goals = intro.goals?.length ? intro.goals : lb.keyPoints.slice(0, 3);
+    const formulas = (lb.math?.formulas || []).slice(0, 3);
+    const example = lb.examples?.[0];
+    const introStart = Date.now();
     stage.replaceChildren(h('div', { class: 'fade-in stack' },
-      h('div', { class: 'section-title' }, lb.title),
+      h('div', { class: 'section-title' }, `${lb.emoji} ${lb.title}`),
       h('h1', null, lb.story.title || lb.title),
+      hook ? h('p', { class: 'narration', style: { margin: 0, fontSize: '1.08rem' } }, rich(hook)) : null,
+      intro.why ? h('div', { class: 'small muted' }, '🎯 ', rich(intro.why)) : null,
+      goals.length ? h('div', { class: 'card' },
+        h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, intro.goals?.length ? 'After this block you can' : 'In this block'),
+        h('ul', { class: 'keypoints' }, goals.map((g) => h('li', null, rich(g))))) : null,
+      formulas.length ? h('div', { class: 'card' },
+        h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Key formulas'),
+        formulas.map((f) => h('div', { class: 'formula' }, f.name ? h('div', { class: 'small muted' }, f.name) : null, tex(f.latex, true)))) : null,
+      example ? h('div', { class: 'card' },
+        h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, `Example${example.concept ? ` · ${example.concept}` : ''}`),
+        h('div', { style: { lineHeight: 1.55 } }, rich(example.example))) : null,
+      workedExampleCard(lb, { collapsed: true, label: '📝 See a worked example before you start' }),
       lb.story.setting ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
-      h('button', { class: 'btn primary block', onclick: showScene }, 'Begin')));
+      h('button', { class: 'btn primary block', style: { minHeight: '54px' }, onclick: () => {
+        logActivity({ type: 'intro', ms: Date.now() - introStart, blockId: id, topicId: lb.topicId });
+        showScene();
+      } }, '▶ Begin the story')));
   }
 
   function showScene() {
@@ -85,6 +110,7 @@ export default async function storyView(root, { id }) {
       }
       body.append(h('div', { class: 'stack', style: { marginTop: '1.5rem' } },
         h('div', { class: 'card' }, h('div', { class: 'small faint', style: { marginBottom: '.3rem' } }, '✏️ Exercise'), h('b', null, rich(sc.challenge.prompt))),
+        workedExampleCard(lb, { collapsed: true, start: i }),
         inp.el, btn, fb));
       return;
     }
