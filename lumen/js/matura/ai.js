@@ -48,6 +48,7 @@ ${digest(blocks)}
 For EVERY Lernziel return one result: id, status, blocks = ids of the blocks that teach it (empty if missing), note = one short sentence (for partial/missing: what is still missing).` }],
     schema: COVERAGE_SCHEMA,
     effort: 'medium',
+    label: 'coverage check',
     signal,
   });
   return data.results;
@@ -71,6 +72,7 @@ ${lernzieleList(lernziele)}
 title: e.g. "Biologie Sommer 2025". session: e.g. "Sommer 2025" ("" if unknown). durationMinutes: from the paper, or 0.` }],
     schema: TRIAL_SCHEMA,
     effort: 'high',
+    label: 'import exam',
     maxTokens: 64000,
     signal,
   });
@@ -91,6 +93,7 @@ ${answer || '(no answer)'}
 Return points (0 to ${q.points || 1}, steps of 0.5) and feedback.` }],
     schema: GRADE_SCHEMA,
     effort: 'low',
+    task: 'small', label: 'grade answer',
     signal,
   });
   return { points: Math.max(0, Math.min(q.points || 1, data.points)), feedback: data.feedback };

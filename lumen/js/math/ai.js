@@ -22,6 +22,7 @@ export async function checkHandwritten({ problem, solution, image }, { signal } 
     ],
     schema: PHOTO_SCHEMA,
     effort: 'medium',
+    label: 'check handwriting',
     signal,
   });
   return data;
@@ -50,6 +51,7 @@ answers: one entry per thing to compute. kind number | set | expression; exprs =
 hint: the first step. steps: the complete worked solution, LaTeX in $…$.` }],
     schema: PROBLEM_SCHEMA,
     effort: 'high',
+    label: 'exam problems',
     signal,
   });
   return data;

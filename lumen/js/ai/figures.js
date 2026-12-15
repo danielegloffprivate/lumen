@@ -76,6 +76,7 @@ async function locate(canvas, wanted, signal) {
     ],
     schema: LOCATE_SCHEMA,
     effort: 'low',
+    task: 'small', label: 'find figures',
     maxTokens: 4000,
     signal,
   });

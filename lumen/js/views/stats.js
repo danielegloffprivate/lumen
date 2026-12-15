@@ -1,6 +1,6 @@
 // Statistics: study time, accuracy, and Matura readiness — computed from the study log.
 import { h } from '../core/ui.js';
-import { getActivity, getStats, getTopics, progressMap, getTrials, dayKey, getBlock } from '../core/store.js';
+import { getActivity, getStats, getTopics, progressMap, getTrials, dayKey, getBlock, hiddenIds } from '../core/store.js';
 import { daysUntil } from '../data/matura.js';
 import { loadMatura, subjectState, swissGrade } from '../matura/model.js';
 
@@ -158,7 +158,8 @@ export default async function statsView(root) {
   }
 
   /* ---- Needs attention ---- */
-  const weak = [...prog.values()].filter((p) => p.examAttempts && !p.examPassed && !String(p.id).startsWith('topic:')).slice(0, 6);
+  const hiddenBlocks = (await hiddenIds()).blocks;
+  const weak = [...prog.values()].filter((p) => p.examAttempts && !p.examPassed && !String(p.id).startsWith('topic:') && !hiddenBlocks.has(p.id)).slice(0, 6);
   if (weak.length) {
     const blocks = (await Promise.all(weak.map((p) => getBlock(p.id)))).filter(Boolean);
     root.append(h('section', null, h('div', { class: 'section-title' }, 'Needs attention'),

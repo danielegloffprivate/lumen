@@ -1,6 +1,8 @@
 // One Matura subject: Material (your sources → blocks), Lernziele (coverage), Probeprüfung (trial exams).
 import { h, topbar, bar, toast, confirmDialog, uid } from '../core/ui.js';
-import { getSettings, setCoverage, getTrials, saveTrial, deleteTrial, progressMap, blockPct, blockDone, getBlocks } from '../core/store.js';
+import { getSettings, setCoverage, getTrials, saveTrial, deleteTrial, progressMap, blockPct, blockDone, getBlocks, getAiSources, setAiSources, aiOn, isFound } from '../core/store.js';
+import { foundBySubject, queueLernziele, cancelJob, clearError, jobOf, onJobs } from '../matura/autosource.js';
+import { lernzielEstimate } from '../core/usage.js';
 import { listSources } from '../core/registry.js';
 import { db } from '../core/db.js';
 import { loadMatura, subjectState, normalizeTrial, swissGrade } from '../matura/model.js';
@@ -37,7 +39,7 @@ export default async function subjectView(root, { slot }) {
   const body = h('div', { style: { marginTop: '1rem' } });
   root.append(body);
 
-  if (tab === 'lernziele') return lernzieleTab(body, subject, st);
+  if (tab === 'lernziele') return lernzieleTab(body, subject, st, await getAiSources(), await foundBySubject(slot));
   if (tab === 'trial') return trialTab(body, subject, st);
   return materialTab(body, subject, st, prog);
 }
@@ -51,8 +53,13 @@ async function materialTab(body, subject, st, prog) {
       h('p', null, 'No material yet. Add your textbook chapters, scripts, documentaries or articles for this subject — Lumen turns them into learning blocks aimed at the official Lernziele.')));
     return;
   }
+  const own = st.topics.filter((t) => !isFound(t));
+  const found = st.topics.filter(isFound);
   const sec = h('section', null, h('div', { class: 'section-title' }, 'Your material'));
-  for (const t of st.topics) {
+  if (!own.length) sec.append(h('p', { class: 'small muted' }, 'None yet — only blocks from sources Claude found (below).'));
+  const foundSec = h('section', { style: { marginTop: '1.25rem' } }, h('div', { class: 'section-title' }, '🔎 From sources Claude found'),
+    h('p', { class: 'small faint', style: { margin: '-.2rem 0 .6rem' } }, 'Switch them on or off per Lernziel in the Lernziele tab. Switched off, they are hidden everywhere.'));
+  for (const t of [...own, ...found]) {
     const blocks = await getBlocks(t.id);
     const pct = blocks.length ? blocks.reduce((s, b) => s + blockPct(prog.get(b.id) || { storyStep: 0 }, b), 0) / blocks.length : 0;
     sec.append(h('a', { class: 'card link', href: `#/topic/${t.id}` },
@@ -60,8 +67,10 @@ async function materialTab(body, subject, st, prog) {
         h('div', { class: 'grow' }, h('h3', null, t.title),
           h('div', { class: 'small muted', style: { margin: '.2rem 0 .6rem' } }, `${blocks.length} blocks · ${blocks.filter((b) => blockDone(prog.get(b.id), b)).length} complete · ${(t.sources || [t.source]).filter(Boolean).length} source(s)`),
           bar(pct, pct >= 1 ? 'good' : '')))));
+    if (isFound(t)) foundSec.append(sec.lastChild);
   }
   body.append(sec);
+  if (found.length) body.append(foundSec);
   if (st.missing + st.partial > 0) {
     body.append(h('a', { class: 'card link', href: `#/subject/${subject.slot}?tab=lernziele&filter=open`, style: { marginTop: '1rem' } },
       h('div', { class: 'row' }, h('div', { class: 'emoji' }, '🎯'),
@@ -71,8 +80,9 @@ async function materialTab(body, subject, st, prog) {
 }
 
 /* ---------------- Lernziele ---------------- */
-function lernzieleTab(body, subject, st) {
+function lernzieleTab(body, subject, st, aiCfg, found) {
   const settings = getSettings();
+  body.append(generateCard(subject, st, aiCfg, found));
   const filter = query().get('filter') || 'all';
   const blockById = new Map(st.blocks.map((b) => [b.id, b]));
 
@@ -125,13 +135,108 @@ function lernzieleTab(body, subject, st) {
       sec.append(h('div', { class: 'card', style: { padding: '.75rem .9rem', cursor: 'pointer' }, onclick: () => details.classList.toggle('hidden') },
         h('div', { class: 'row', style: { alignItems: 'flex-start' } },
           h('span', { style: { color: lz.mastered ? 'var(--good)' : s.color, fontWeight: 700, width: '1.3rem', flex: 'none' } }, lz.mastered ? '🏅' : s.icon),
-          h('div', { class: 'grow small' }, lz.text, lz.ext ? h('span', { class: 'chip', style: { marginLeft: '.4rem' } }, 'erweitert') : null)),
+          h('div', { class: 'grow small' }, lz.text, lz.ext ? h('span', { class: 'chip', style: { marginLeft: '.4rem' } }, 'erweitert') : null,
+            lzAiLine(subject, lz, aiCfg, found)),
+          lzSwitch(subject, lz, aiCfg, found)),
         details));
     }
     body.append(sec);
   }
   body.append(h('p', { class: 'small faint', style: { marginTop: '1.5rem' } }, `Lernziele summarised from the ${st.syllabus.source}. `,
     h('a', { href: OFFICIAL.richtlinien, target: '_blank', rel: 'noopener' }, 'Official document'), '.'));
+}
+
+/* ---------------- Generate with Claude ---------------- */
+// A switch = an <input type="checkbox" role="switch">; clicks must not open the Lernziel's details.
+function switchEl(on, label, onchange) {
+  const input = h('input', { type: 'checkbox', role: 'switch', class: 'switch', checked: on, 'aria-label': label });
+  input.addEventListener('click', (e) => e.stopPropagation());
+  input.addEventListener('change', () => onchange(input.checked, input));
+  return input;
+}
+
+const money = (usd) => (usd < 0.1 ? '< $0.10' : `≈ $${usd.toFixed(usd < 10 ? 2 : 0)}`);
+
+async function confirmCost(n) {
+  const { apiKey, model } = await getSettings();
+  if (!apiKey) { toast('Generating uses Claude — add your API key in Settings.', 'bad'); return false; }
+  const each = lernzielEstimate(model);
+  return confirmDialog(`Claude searches the web for the best sources on ${n === 1 ? 'this Lernziel' : `${n} Lernziele`} and turns them into learning blocks (every calculation is double-checked).\n\nRough cost with your API key: ${money(each * n)}${n > 1 ? ` (${money(each)} per Lernziel)` : ''}. Takes a few minutes per Lernziel; keep Lumen open.\n\nSwitch it off any time — then everything made this way is hidden.`);
+}
+
+function generateCard(subject, st, aiCfg, found) {
+  const slot = subject.slot;
+  const allOn = !!aiCfg[slot]?.all;
+  // The master switch only generates for Lernziele your own material doesn't cover yet.
+  const foundBlocks = new Set([...found.values()].flat().flatMap((t) => (t.groups || []).flatMap((g) => g.blockIds || [])));
+  const ownCovered = (x) => x.status === 'covered' && (x.manual || x.covering.some((id) => !foundBlocks.has(id)));
+  const todo = st.items.filter((x) => !ownCovered(x) && !found.has(x.id));
+  const nFound = [...found.values()].flat().length;
+  const sw = switchEl(allOn, 'Generate with Claude for the whole subject', async (on, el) => {
+    if (on && todo.length && !(await confirmCost(todo.length))) { el.checked = false; return; }
+    const cfg = await getAiSources();
+    cfg[slot] = { all: on, lz: {} };
+    await setAiSources(cfg);
+    if (on) queueLernziele(subject, todo);
+    else st.items.forEach((x) => cancelJob(slot, x.id));
+    render();
+  });
+  return h('div', { class: 'card', style: { marginBottom: '1rem' } },
+    h('div', { class: 'row', style: { alignItems: 'flex-start' } },
+      h('div', { class: 'emoji' }, '✨'),
+      h('div', { class: 'grow' },
+        h('h3', null, 'Generate with Claude'),
+        h('div', { class: 'small muted', style: { marginTop: '.25rem' } }, allOn
+          ? `On for all Lernziele${todo.length ? ` · ${todo.length} still to find` : ''}. Claude finds the best sources for each Lernziel your material doesn't cover and makes blocks from them.`
+          : 'Off. Claude can find the best sources for each Lernziel (whole subject here, or one by one below) and make blocks from them. Switched off, all of it is hidden.'),
+        nFound ? h('div', { class: 'small faint', style: { marginTop: '.3rem' } }, (() => {
+          const shown = [...found.entries()].filter(([id]) => aiOn(aiCfg, slot, id)).reduce((n, [, l]) => n + l.length, 0);
+          return `${nFound} topic${nFound > 1 ? 's' : ''} from found sources: ${shown} shown, ${nFound - shown} hidden.`;
+        })()) : null),
+      sw));
+}
+
+function lzSwitch(subject, lz, aiCfg, found) {
+  const on = aiOn(aiCfg, subject.slot, lz.id);
+  return h('div', { style: { flex: 'none', paddingTop: '.1rem' } }, switchEl(on, `Generate with Claude: ${lz.text}`, async (now, el) => {
+    const needs = now && !found.has(lz.id) && !jobOf(subject.slot, lz.id);
+    if (needs && !(await confirmCost(1))) { el.checked = false; return; }
+    const cfg = await getAiSources();
+    const c = cfg[subject.slot] ||= { all: false, lz: {} };
+    c.lz = { ...(c.lz || {}), [lz.id]: now };
+    await setAiSources(cfg);
+    if (needs) queueLernziele(subject, [lz]);
+    if (!now) cancelJob(subject.slot, lz.id);
+    render();
+  }));
+}
+
+// One line under a Lernziel: what Claude is doing for it, or what it found.
+function lzAiLine(subject, lz, aiCfg, found) {
+  const line = h('div', { class: 'small', style: { marginTop: '.35rem' } });
+  const paint = () => {
+    const j = jobOf(subject.slot, lz.id);
+    const topics = found.get(lz.id) || [];
+    line.replaceChildren();
+    if (j?.state === 'error') {
+      line.append(h('span', { style: { color: 'var(--bad)' } }, `⚠️ ${j.msg} `),
+        h('button', { class: 'btn ghost', style: { minHeight: '30px', padding: '.2rem .6rem' }, onclick: (e) => { e.stopPropagation(); clearError(subject.slot, lz.id); queueLernziele(subject, [lz]); } }, 'Retry'));
+    } else if (j) {
+      line.append(h('span', { class: 'spinner', style: { width: '.8rem', height: '.8rem', marginRight: '.4rem', verticalAlign: '-1px' } }), h('span', { class: 'muted' }, j.msg));
+    } else if (topics.length && aiOn(aiCfg, subject.slot, lz.id)) {
+      line.append(h('span', { class: 'faint' }, '🔎 ', ...topics.map((t, k) => [k ? ', ' : '', h('a', { href: `#/topic/${t.id}`, onclick: (e) => e.stopPropagation() }, t.title)])));
+    }
+  };
+  paint();
+  let had = !!jobOf(subject.slot, lz.id);
+  const off = onJobs(() => {
+    if (!line.isConnected) return off();
+    const has = !!jobOf(subject.slot, lz.id);
+    if (had && !has) { off(); return render(); } // finished (or cancelled): refresh coverage and lists
+    had = has;
+    paint();
+  });
+  return line;
 }
 
 /* ---------------- Probeprüfung ---------------- */

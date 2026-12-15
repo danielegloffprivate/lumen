@@ -2,6 +2,7 @@ import { h, topbar, toast, confirmDialog } from '../core/ui.js';
 import { getSettings, setSettings, MODELS } from '../core/store.js';
 import { db, STORES } from '../core/db.js';
 import { testKey } from '../ai/claude.js';
+import { getUsage } from '../core/usage.js';
 import { download } from './common.js';
 import { loadDemo, loadMathDemo } from './home.js';
 import { render } from '../core/router.js';
@@ -27,16 +28,25 @@ export default async function settingsView(root) {
 
   const key = h('input', { class: 'input', type: 'password', value: s.apiKey, placeholder: 'sk-ant-…', autocomplete: 'off', spellcheck: false });
   const model = h('select', { class: 'input' }, MODELS.map((m) => h('option', { value: m.id, selected: m.id === s.model }, m.label)));
+  const small = h('select', { class: 'input' }, [{ id: '', label: 'Same as above' }, ...MODELS.filter((m) => m.id !== 'claude-opus-5-5')].map((m) => h('option', { value: m.id, selected: m.id === (s.smallModel || '') }, m.label)));
   const pass = h('select', { class: 'input' }, [0.6, 0.7, 0.8, 0.9].map((v) => h('option', { value: v, selected: v === s.passMark }, `${v * 100}%`)));
-  const save = async () => { await setSettings({ apiKey: key.value.trim(), model: model.value, passMark: Number(pass.value) }); };
-  [key, model, pass].forEach((el) => el.addEventListener('change', async () => { await save(); toast('Saved'); }));
+  const save = async () => { await setSettings({ apiKey: key.value.trim(), model: model.value, smallModel: small.value, passMark: Number(pass.value) }); };
+  [key, model, small, pass].forEach((el) => el.addEventListener('change', async () => { await save(); toast('Saved'); }));
+  const { thisMonth: u } = await getUsage();
+  const read = u ? u.input + u.cacheRead + u.cacheWrite : 0;
+  const usageLine = u
+    ? h('div', { class: 'small muted' }, `This month on this device: ≈ $${u.usd.toFixed(2)} · ${u.calls} requests · ${Math.round(read / 1000).toLocaleString()}k tokens read (${Math.round((u.cacheRead / Math.max(1, read)) * 100)}% from cache) · ${Math.round(u.output / 1000).toLocaleString()}k written`,
+      h('div', { class: 'faint', style: { marginTop: '.2rem' } }, Object.entries(u.byLabel).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, v]) => `${k} $${v.toFixed(2)}`).join(' · ')))
+    : h('div', { class: 'small faint' }, 'No Claude requests this month on this device yet.');
 
   root.append(h('section', null,
     h('div', { class: 'section-title' }, 'AI generation'),
     h('div', { class: 'card stack' },
       h('div', { class: 'field' }, h('label', null, 'Anthropic API key'), key,
         h('div', { class: 'small faint' }, 'Stored only on this device. Get one at console.anthropic.com → API keys. You pay per use; a short article costs cents, a whole book more.')),
-      h('div', { class: 'field' }, h('label', null, 'Model'), model),
+      h('div', { class: 'field' }, h('label', null, 'Model'), model, h('div', { class: 'small faint' }, 'Writes your learning blocks, finds sources, checks calculations.')),
+      h('div', { class: 'field' }, h('label', null, 'Model for small tasks'), small, h('div', { class: 'small faint' }, 'Grading answers, Teach-it-back and oral checks, the Mega Story map, finding figures. A cheaper model here saves tokens on these short checks.')),
+      h('div', { class: 'field' }, h('label', null, 'Usage'), usageLine),
       h('button', { class: 'btn', onclick: async (e) => {
         await save(); e.currentTarget.disabled = true;
         try { await testKey(); toast('Key works ✓', 'good'); } catch (err) { toast(err.message, 'bad'); }

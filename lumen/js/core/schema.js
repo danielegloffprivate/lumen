@@ -16,12 +16,10 @@ const sourceRefs = { type: 'array', items: obj({ source: { type: 'integer' }, lo
 const num = { type: 'number' };
 // A typed answer (math): kind none = no input; exprs = exact answer(s) as plain math ("-3", "sqrt(2)/2", "6*x-4").
 const answerSpec = obj({ kind: { type: 'string', enum: ['none', 'number', 'set', 'expression'] }, exprs: strArr, vars: strArr });
+export const WORKED_SCHEMA = obj({ title: str, problem: str, steps: { type: 'array', items: obj({ explain: str, work: str, check: obj({ prompt: str, kind: { type: 'string', enum: ['none', 'number', 'set', 'expression'] }, exprs: strArr, vars: strArr }) }) }, result: str });
 const MATH_SCHEMA = obj({
   formulas: { type: 'array', items: obj({ name: str, latex: str, explain: str }) },
-  workedExamples: {
-    type: 'array',
-    items: obj({ title: str, problem: str, steps: { type: 'array', items: obj({ explain: str, work: str, check: obj({ prompt: str, kind: { type: 'string', enum: ['none', 'number', 'set', 'expression'] }, exprs: strArr, vars: strArr }) }) }, result: str }),
-  },
+  workedExamples: { type: 'array', items: WORKED_SCHEMA },
   templates: {
     type: 'array',
     items: obj({
@@ -125,7 +123,7 @@ function normSource(src, i) {
 }
 
 // A typed-answer spec is usable if every expression parses (and evaluates, for numbers).
-function normSpec(x) {
+export function normSpec(x) {
   const kind = ['number', 'set', 'expression'].includes(x?.kind) ? x.kind : 'none';
   if (kind === 'none') return null;
   const exprs = arr(x.exprs).map((e) => s(e)).filter(Boolean);
@@ -140,10 +138,7 @@ function normSpec(x) {
 
 function normMath(m) {
   const formulas = arr(m?.formulas).map((f) => ({ name: s(f?.name), latex: s(f?.latex), explain: s(f?.explain) })).filter((f) => f.latex);
-  const workedExamples = arr(m?.workedExamples).map((w) => ({
-    title: s(w?.title), problem: s(w?.problem), result: s(w?.result),
-    steps: arr(w?.steps).map((st) => ({ explain: s(st?.explain), work: s(st?.work), check: st?.check ? (normSpec(st.check) ? { prompt: s(st.check.prompt), ...normSpec(st.check) } : null) : null })).filter((st) => st.explain || st.work),
-  })).filter((w) => w.problem && w.steps.length);
+  const workedExamples = arr(m?.workedExamples).map(normWorked).filter(Boolean);
   const templates = arr(m?.templates).map((t, i) => ({
     id: s(t?.id) || `t${i + 1}`, title: s(t?.title), skill: s(t?.skill), difficulty: Math.min(3, Math.max(1, parseInt(t?.difficulty, 10) || 2)),
     text: s(t?.text), hint: s(t?.hint), steps: arr(t?.steps).map((x) => s(x)).filter(Boolean),
@@ -152,8 +147,30 @@ function normMath(m) {
     derived: arr(t?.derived).filter((d) => s(d?.name) && s(d?.expr)).map((d) => ({ name: s(d.name), expr: s(d.expr) })),
     constraints: arr(t?.constraints).map((c) => s(c)).filter(Boolean),
     answers: arr(t?.answers).map((a) => ({ label: s(a?.label), kind: ['number', 'set', 'expression'].includes(a?.kind) ? a.kind : 'number', exprs: arr(a?.exprs).map((e) => s(e)).filter(Boolean), vars: arr(a?.vars).map((v) => s(v)).filter(Boolean), display: s(a?.display) })).filter((a) => a.exprs.length),
-  })).filter((t) => t.text && t.answers.length && instantiate(t)); // drop templates that can't produce a valid exercise
+  })).filter((t) => t.text && t.answers.length && templateSound(t)); // drop templates that can't produce valid exercises
   return { formulas, workedExamples, templates };
+}
+
+export function normWorked(w) {
+  const out = {
+    title: s(w?.title), problem: s(w?.problem), result: s(w?.result),
+    steps: arr(w?.steps).map((st) => ({ explain: s(st?.explain), work: s(st?.work), check: st?.check ? (normSpec(st.check) ? { prompt: s(st.check.prompt), ...normSpec(st.check) } : null) : null })).filter((st) => st.explain || st.work),
+  };
+  return out.problem && out.steps.length ? out : null;
+}
+
+// A template is sound if it reliably produces exercises whose text and steps are fully filled in
+// (no "{=…}" left over because a computed value failed).
+function templateSound(t) {
+  let ok = 0;
+  for (let k = 0; k < 8; k++) {
+    const x = instantiate(t);
+    if (!x) continue;
+    const text = [x.text, x.hint, ...x.steps].join('\n');
+    if (/\{=[^{}]*\}/.test(text)) return false;
+    ok++;
+  }
+  return ok >= 6;
 }
 
 function normIntro(x) {

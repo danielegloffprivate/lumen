@@ -8,7 +8,8 @@ export const MODELS = [
   { id: 'claude-sonnet-5-5', label: 'Claude Sonnet 5.5 — faster, cheaper' },
   { id: 'claude-haiku-5-5', label: 'Claude Haiku 5.5 — fastest, cheapest' },
 ];
-const DEFAULT_SETTINGS = { apiKey: '', model: 'claude-opus-5-5', granularity: 'balanced', passMark: 0.8 };
+// smallModel: model for short checks and grading ('' = same as model).
+const DEFAULT_SETTINGS = { apiKey: '', model: 'claude-opus-5-5', smallModel: '', granularity: 'balanced', passMark: 0.8 };
 
 export async function getSettings() {
   const r = await db.get('kv', 'settings');
@@ -66,8 +67,33 @@ export const getTrial = (id) => db.get('trials', id);
 export const saveTrial = (t) => db.put('trials', t);
 export const deleteTrial = (id) => db.del('trials', id);
 
+/* ---------- "Generate with Claude" per Lernziel ----------
+   kv 'aiSources' = { [slot]: { all: bool, lz: { [lernzielId]: bool } } } — a Lernziel's own switch wins over
+   the subject's master switch. Topics made from sources Claude found carry topic.found = { slot, lz, at }.
+   While a topic's switch is off, the topic and its blocks are hidden everywhere (lists, Mega Story, plan,
+   coverage, memory echoes) — kept on the device, so switching on again costs nothing. */
+export async function getAiSources() { return (await db.get('kv', 'aiSources'))?.value || {}; }
+export const setAiSources = (value) => db.put('kv', { key: 'aiSources', value });
+export const aiOn = (cfg, slot, lzId) => {
+  const c = cfg?.[slot];
+  if (!c) return false;
+  return lzId in (c.lz || {}) ? !!c.lz[lzId] : !!c.all;
+};
+export const isFound = (t) => !!t?.found;
+const hiddenBy = (cfg) => (t) => isFound(t) && !aiOn(cfg, t.found.slot, t.found.lz);
+/** Ids of all hidden topics and their blocks (from the topic records — no block reads). */
+export async function hiddenIds() {
+  const [topics, cfg] = await Promise.all([db.all('topics'), getAiSources()]);
+  const hidden = topics.filter(hiddenBy(cfg));
+  return { topics: new Set(hidden.map((t) => t.id)), blocks: new Set(hidden.flatMap((t) => (t.groups || []).flatMap((g) => g.blockIds || []))) };
+}
+
 /* ---------- topics & blocks ---------- */
-export const getTopics = async () => (await db.all('topics')).sort((a, b) => b.createdAt - a.createdAt);
+/** Your topics, newest first. Topics whose "Generate with Claude" switch is off are left out unless asked for. */
+export async function getTopics({ includeHidden = false } = {}) {
+  const [all, cfg] = await Promise.all([db.all('topics'), includeHidden ? null : getAiSources()]);
+  return (includeHidden ? all : all.filter((t) => !hiddenBy(cfg)(t))).sort((a, b) => b.createdAt - a.createdAt);
+}
 export const getTopic = (id) => db.get('topics', id);
 export const getBlock = (id) => db.get('blocks', id);
 export async function getBlocks(topicId) {

@@ -5,6 +5,7 @@ const LEARNER = `The learner has ADHD. Design for that:
 - Vivid examples and analogies beat abstract definitions.
 - Bold (**like this**) only the 1–3 words per paragraph that carry the key fact.
 - Everything must be accurate to the source material. Never invent facts that are not supported by it.
+- Be precise: every definition, name, date, number and formula must be exactly right. If you are not sure something is correct, leave it out.
 - Write in the same language as the source material (if the sources use different languages, use the language of source 1).`;
 
 export const GRANULARITY = {
@@ -64,6 +65,7 @@ const EFFORT_RULES = `
 // Instructions for blocks that involve calculation (maths, physics, chemistry calculations, statistics…).
 export const MATH_RULES = `
 MATH / CALCULATION (fill "math" only if the scope involves formulas, calculations or procedures — maths, physics, chemistry calculations, statistics, finance; otherwise return empty arrays for formulas, workedExamples and templates, and exercise.kind "none" everywhere):
+- PRECISION COMES FIRST. Before you write any worked example, exercise, answer key or numeric example, solve it completely yourself and verify the result a second way (substitute back, estimate, or recompute differently). Every number in a step must follow exactly from the step before. Use exact values (fractions, roots, π) unless the task asks for decimals; when you round, say to how many places. Worked examples taken from the material keep its numbers — check them too, and if the material has an error, correct it and say so in that step's explain. (The app double-checks every calculation afterwards; anything wrong is replaced or removed.)
 - Write ALL mathematics in every text field as LaTeX inside $…$ (inline) or $$…$$ (display), e.g. "$f'(x) = 3x^2$". JSON-escape backslashes.
 - The learner must be able to SOLVE exercises, not only recognise facts. Teach the method explicitly: when to use it, the steps, typical mistakes.
 - math.formulas: every key formula/rule of the block. latex WITHOUT $; explain = when to use it, in one sentence.

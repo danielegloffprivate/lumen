@@ -7,7 +7,7 @@
 //   right, sure      → one box up: back in 3, 7, 14, 30, 60 days
 // "Sure but wrong" is flagged as a surprise: those come back first (hypercorrection effect).
 import { db } from './db.js';
-import { getBlock, getActivity, dayKey } from './store.js';
+import { getBlock, getActivity, dayKey, hiddenIds } from './store.js';
 import { sample, shuffle } from './ui.js';
 
 const DAY = 864e5;
@@ -85,8 +85,10 @@ export async function recordAnswers(list) {
 }
 export const recordAnswer = (a) => recordAnswers([a]);
 
+/** Memory of every block you can see (blocks whose "Generate with Claude" switch is off are left out). */
 export async function allMemory() {
-  return (await db.all('kv')).filter((r) => String(r.key).startsWith('mem:'))
+  const [rows, hidden] = await Promise.all([db.all('kv'), hiddenIds()]);
+  return rows.filter((r) => String(r.key).startsWith('mem:') && !hidden.blocks.has(r.key.slice(4)))
     .map((r) => ({ blockId: r.key.slice(4), items: r.value?.items || {} }));
 }
 
@@ -130,7 +132,8 @@ async function resolve(list, limit) {
 /** Warm-up: questions about what you did on your last study day before today (yesterday, usually). */
 export async function warmupItems(limit = 3) {
   const today = dayKey();
-  const log = (await getActivity()).filter((a) => a.day < today && a.blockId);
+  const hidden = (await hiddenIds()).blocks;
+  const log = (await getActivity()).filter((a) => a.day < today && a.blockId && !hidden.has(a.blockId));
   if (!log.length) return { day: null, items: [] };
   const lastDay = log[log.length - 1].day;
   const blockIds = [...new Set(log.filter((a) => a.day === lastDay).map((a) => a.blockId))];

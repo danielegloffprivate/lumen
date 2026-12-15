@@ -35,6 +35,14 @@ export default async function topicView(root, { id }) {
     h('div', { class: 'row spread small muted', style: { margin: '.4rem 0 .5rem' } }, h('span', null, `${done} / ${blocks.length} blocks complete`), h('span', null, `${Math.round(pct * 100)}%`)),
     bar(pct, pct >= 1 ? 'good' : '')));
 
+  // Made from sources Claude found for one Lernziel ("Generate with Claude") — say so plainly.
+  if (topic.found) {
+    root.append(h('div', { class: 'card small', style: { marginTop: '.75rem', borderColor: 'rgba(157,140,255,.35)' } },
+      h('b', null, '🔎 From sources Claude found'),
+      h('div', { class: 'muted', style: { marginTop: '.25rem' } }, 'Claude searched the web for the best sources on one Lernziel; these blocks are made only from those sources (listed below). Switch it off in the subject’s Lernziele tab and it is hidden everywhere.'),
+      h('a', { href: `#/subject/${topic.found.slot}?tab=lernziele`, style: { display: 'inline-block', marginTop: '.4rem' } }, 'Lernziele →')));
+  }
+
   // Suggest the next thing to do — removes the "where do I start" friction.
   const next = blocks.find((b) => !blockDone(P(b), b));
   if (next) {

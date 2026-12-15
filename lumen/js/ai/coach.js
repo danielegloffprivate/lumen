@@ -29,6 +29,7 @@ Student's explanation:
 ${answer || '(nothing)'}` }],
     schema: EXPLAIN_SCHEMA,
     effort: 'low',
+    task: 'small', label: 'teach-back check',
     maxTokens: 2000,
     signal,
   });
@@ -54,6 +55,7 @@ Write ONE oral exam question that the student can answer by speaking for 2–3 m
 - lernziele: ids from the list above that the question tests.` }],
     schema: ORAL_Q_SCHEMA,
     effort: 'medium',
+    task: 'small', label: 'oral question',
     maxTokens: 4000,
     signal,
   });
@@ -81,6 +83,7 @@ Return:
 - tip: one concrete tip for speaking in the oral exam next time.` }],
     schema: ORAL_GRADE_SCHEMA,
     effort: 'medium',
+    task: 'small', label: 'oral grading',
     maxTokens: 4000,
     signal,
   });

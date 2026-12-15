@@ -105,6 +105,7 @@ ${digest(blocks, topics)}
 - opening: 2–3 sentences (max 60 words): the expedition arrives in the ${region} for the first time and meets its Keeper.` }],
     schema: COURSE_SCHEMA,
     effort: 'medium',
+    task: 'small', label: 'course map',
     maxTokens: 16000,
     signal,
   });
