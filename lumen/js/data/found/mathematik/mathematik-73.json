@@ -1,0 +1,2093 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Geraden in der Ebene: Parameterform und Normalenform",
+  "emoji": "📏",
+  "summary": "Parameterform und Normalenform einer Geraden aufstellen; Richtungsvektor, Normalenvektor und Steigung bestimmen und ineinander umrechnen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Parameterform • einfach erklärt · Studyflix",
+    "url": "https://studyflix.de/mathematik/parameterform-2402"
+   },
+   {
+    "kind": "url",
+    "name": "Normalenform • Gerade, Normalengleichung Ebene · Studyflix",
+    "url": "https://studyflix.de/mathematik/normalenform-2404"
+   },
+   {
+    "kind": "url",
+    "name": "Punktrichtungsgleichung einer Geraden (Lernhelfer, Schülerlexikon Mathematik Abitur)",
+    "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/mathematik-abitur/artikel/punktrichtungsgleichung-einer-geraden"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Geraden in der Ebene",
+   "blocks": [
+    {
+     "title": "Parameterform, Richtungsvektor und Steigung",
+     "emoji": "➡️",
+     "lernziele": [
+      "mathematik-73"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Parameterform: Stützvektor, Richtungsvektor, Gerade durch zwei Punkte, Punktprobe"
+      },
+      {
+       "source": 3,
+       "location": "Punktrichtungsgleichung: parameterfreie Form und Steigung"
+      }
+     ],
+     "overview": [
+      "Eine Gerade beschreibst du mit **einem Punkt** und **einer Richtung**. Das ist die Parameterform $g: \\vec x = \\vec a + \\lambda \\cdot \\vec u$.",
+      "$\\vec a$ ist der **Stützvektor**: der Ortsvektor eines Punktes auf der Geraden. $\\vec u \\neq \\vec 0$ ist der **Richtungsvektor**. Für jedes $\\lambda \\in \\mathbb{R}$ erhältst du einen Punkt der Geraden.",
+      "Kennst du zwei Punkte $A$ und $B$, nimmst du $A$ als Stützpunkt und $\\vec{AB} = B - A$ als Richtung.",
+      "Aus dem Richtungsvektor $\\vec u = \\begin{pmatrix}u_x\\\\u_y\\end{pmatrix}$ liest du die **Steigung** ab: $m = \\frac{u_y}{u_x}$, falls $u_x \\neq 0$."
+     ],
+     "intro": {
+      "hook": "Stell dir einen Wanderweg auf einer Karte vor: ein Startpunkt und ein Pfeil, der die Richtung zeigt. Mehr braucht eine Gerade nicht.",
+      "why": "Die Parameterform ist die Grundlage für alle Aufgaben mit Geraden in der analytischen Geometrie: Schnittpunkte, Lage, Abstände.",
+      "goals": [
+       "Du kannst die Parameterform einer Geraden durch zwei Punkte aufstellen.",
+       "Du kannst prüfen, ob ein Punkt auf einer Geraden liegt.",
+       "Du kannst aus dem Richtungsvektor die Steigung bestimmen und umgekehrt."
+      ]
+     },
+     "keyPoints": [
+      "Parameterform: $g: \\vec x = \\vec a + \\lambda \\cdot \\vec u$, $\\lambda \\in \\mathbb{R}$.",
+      "Stützvektor $\\vec a$ = Ortsvektor eines Punktes der Geraden.",
+      "Richtungsvektor aus zwei Punkten: $\\vec u = \\vec{AB} = B - A$.",
+      "Die Parameterform ist **nicht eindeutig**: Jeder Punkt der Geraden und jedes Vielfache $\\neq 0$ des Richtungsvektors funktioniert.",
+      "Punktprobe: Punkt einsetzen, nach $\\lambda$ auflösen. Gleiches $\\lambda$ in allen Zeilen heisst: Punkt liegt auf der Geraden.",
+      "Steigung: $m = \\frac{u_y}{u_x}$ für $u_x \\neq 0$. Ist $u_x = 0$, ist die Gerade parallel zur $y$-Achse."
+     ],
+     "examples": [
+      {
+       "concept": "Gerade durch zwei Punkte",
+       "example": "$A(-3|2)$, $B(1|3)$: $\\vec{AB} = \\begin{pmatrix}4\\\\1\\end{pmatrix}$, also $g: \\vec x = \\begin{pmatrix}-3\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}4\\\\1\\end{pmatrix}$."
+      },
+      {
+       "concept": "Anderer Stützpunkt, gleiche Gerade",
+       "example": "$C(-5|1{,}5)$ liegt auch auf $g$. Darum beschreibt auch $\\vec x = \\begin{pmatrix}-5\\\\1{,}5\\end{pmatrix} + \\lambda \\begin{pmatrix}4\\\\1\\end{pmatrix}$ dieselbe Gerade."
+      },
+      {
+       "concept": "Steigung ablesen",
+       "example": "Für $\\vec u = \\begin{pmatrix}4\\\\1\\end{pmatrix}$ gilt $m = \\frac{1}{4}$: vier nach rechts, eins nach oben."
+      },
+      {
+       "concept": "Senkrechte Gerade",
+       "example": "$\\vec u = \\begin{pmatrix}0\\\\5\\end{pmatrix}$: $u_x = 0$, die Gerade ist parallel zur $y$-Achse und hat keine Steigung $m$."
+      },
+      {
+       "concept": "Gerade im Raum",
+       "example": "Die Parameterform funktioniert auch in $\\mathbb{R}^3$: $A(-1|1|-3)$, $B(0|3|4)$ ergibt $\\vec u = (1;\\,2;\\,7)$."
+      }
+     ],
+     "story": {
+      "title": "Die Drohnenroute",
+      "setting": "Du programmierst eine Lieferdrohne, die auf einer geraden Linie über einen Stadtplan fliegt.",
+      "ending": "Die Drohne fliegt sauber ihre Route. Du kannst jede Gerade jetzt mit Punkt und Richtung beschreiben.",
+      "scenes": [
+       {
+        "heading": "Start und Ziel",
+        "narration": [
+         "Die Drohne startet bei $A(-3|2)$ und soll über $B(1|3)$ fliegen.",
+         "Die Richtung ist $\\vec{AB} = B - A = \\begin{pmatrix}1-(-3)\\\\3-2\\end{pmatrix} = \\begin{pmatrix}4\\\\1\\end{pmatrix}$."
+        ],
+        "challenge": {
+         "prompt": "Die nächste Route geht von $A(1|1)$ nach $B(4|7)$. Wie gross ist die $y$-Komponente von $\\vec{AB}$?",
+         "explain": "$7 - 1 = 6$, also $\\vec{AB} = \\begin{pmatrix}3\\\\6\\end{pmatrix}$.",
+         "options": [],
+         "answer": -1,
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "6"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Gleichung",
+        "narration": [
+         "Mit Startpunkt und Richtung schreibst du: $g: \\vec x = \\begin{pmatrix}-3\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}4\\\\1\\end{pmatrix}$.",
+         "Bei $\\lambda = 0$ ist die Drohne in $A$, bei $\\lambda = 1$ in $B$."
+        ],
+        "challenge": {
+         "prompt": "Welcher Teil der Gleichung ist der Stützvektor?",
+         "explain": "Der Stützvektor ist der Ortsvektor des Startpunkts $A$. $\\lambda$ ist der Parameter.",
+         "options": [
+          "\\begin{pmatrix}-3\\\\2\\end{pmatrix}",
+          "\\begin{pmatrix}4\\\\1\\end{pmatrix}",
+          "$\\lambda$"
+         ],
+         "answer": 0,
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Liegt das Haus auf der Route?",
+        "narration": [
+         "Ein Haus steht bei $C(-5|1{,}5)$. Du setzt ein: $-5 = -3 + 4\\lambda$ ergibt $\\lambda = -\\frac{1}{2}$.",
+         "Zweite Zeile: $1{,}5 = 2 + \\lambda$ ergibt ebenfalls $\\lambda = -\\frac{1}{2}$. Gleiches $\\lambda$: Das Haus liegt auf der Geraden."
+        ],
+        "challenge": {
+         "prompt": "Prüfe $D(5|4)$ auf $g$. Welches $\\lambda$ erhältst du?",
+         "explain": "$5 = -3 + 4\\lambda \\Rightarrow \\lambda = 2$ und $4 = 2 + \\lambda \\Rightarrow \\lambda = 2$. $D$ liegt auf $g$.",
+         "options": [],
+         "answer": -1,
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wie steil?",
+        "narration": [
+         "Die Steigung liest du am Richtungsvektor ab: $m = \\frac{u_y}{u_x} = \\frac{1}{4}$.",
+         "Für $\\vec u = \\begin{pmatrix}2\\\\3\\end{pmatrix}$ wäre $m = \\frac{3}{2} = 1{,}5$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die Steigung für $\\vec u = \\begin{pmatrix}2\\\\-6\\end{pmatrix}$?",
+         "explain": "$m = \\frac{-6}{2} = -3$.",
+         "options": [],
+         "answer": -1,
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-3"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Senkrecht nach Norden",
+        "narration": [
+         "Eine zweite Drohne fliegt mit $\\vec u = \\begin{pmatrix}0\\\\5\\end{pmatrix}$.",
+         "Hier ist $u_x = 0$. Die Formel $m = \\frac{u_y}{u_x}$ geht nicht."
+        ],
+        "challenge": {
+         "prompt": "Was gilt für diese Gerade?",
+         "explain": "Mit $u_x = 0$ zeigt die Richtung nur nach oben: parallel zur $y$-Achse.",
+         "options": [
+          "Sie hat die Steigung $0$.",
+          "Sie ist parallel zur $y$-Achse und hat keine Steigung $m$.",
+          "Sie ist parallel zur $x$-Achse."
+         ],
+         "answer": 1,
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Parameterform",
+       "definition": "Geradengleichung $\\vec x = \\vec a + \\lambda \\cdot \\vec u$ mit einem Parameter $\\lambda \\in \\mathbb{R}$."
+      },
+      {
+       "term": "Stützvektor",
+       "definition": "Ortsvektor eines Punktes (Aufpunkt) auf der Geraden."
+      },
+      {
+       "term": "Richtungsvektor",
+       "definition": "Vektor $\\vec u \\neq \\vec 0$, der die Richtung der Geraden angibt."
+      },
+      {
+       "term": "Parameter $\\lambda$",
+       "definition": "Reelle Zahl; jeder Wert liefert genau einen Punkt der Geraden."
+      },
+      {
+       "term": "Punktprobe",
+       "definition": "Punkt in die Parameterform einsetzen und prüfen, ob alle Zeilen dasselbe $\\lambda$ liefern."
+      },
+      {
+       "term": "Steigung $m$",
+       "definition": "$m = \\frac{u_y}{u_x}$ aus dem Richtungsvektor, nur für $u_x \\neq 0$."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Parameterform einer Geraden ist eindeutig.",
+       "isTrue": false,
+       "explain": "Jeder Punkt der Geraden als Stützpunkt und jedes Vielfache des Richtungsvektors liefern dieselbe Gerade."
+      },
+      {
+       "statement": "Der Richtungsvektor darf der Nullvektor sein.",
+       "isTrue": false,
+       "explain": "Es muss $\\vec u \\neq \\vec 0$ gelten, sonst gibt es keine Richtung."
+      },
+      {
+       "statement": "Durch $A$ und $B$ ist $\\vec{AB} = B - A$ ein Richtungsvektor.",
+       "isTrue": true,
+       "explain": "Der Vektor von $A$ nach $B$ zeigt entlang der Geraden."
+      },
+      {
+       "statement": "Für $\\vec u = \\begin{pmatrix}4\\\\1\\end{pmatrix}$ ist die Steigung $4$.",
+       "isTrue": false,
+       "explain": "$m = \\frac{u_y}{u_x} = \\frac{1}{4}$."
+      },
+      {
+       "statement": "Ein Punkt liegt auf der Geraden, wenn alle Zeilen der Punktprobe dasselbe $\\lambda$ ergeben.",
+       "isTrue": true,
+       "explain": "Nur dann gibt es ein passendes $\\lambda$ für den Punkt."
+      },
+      {
+       "statement": "Für $u_x = 0$ ist die Gerade parallel zur $y$-Achse.",
+       "isTrue": true,
+       "explain": "Die Richtung hat keinen Anteil nach rechts oder links."
+      },
+      {
+       "statement": "Die Parameterform gibt es nur in der Ebene.",
+       "isTrue": false,
+       "explain": "Sie funktioniert auch in $\\mathbb{R}^3$."
+      },
+      {
+       "statement": "Aus $y - y_0 = m(x - x_0)$ folgt die Steigung $m = \\frac{u_y}{u_x}$.",
+       "isTrue": true,
+       "explain": "Das ist die Punktsteigungsform; sie ergibt sich aus der Parameterform für $u_x \\neq 0$."
+      },
+      {
+       "statement": "Bei $\\lambda = 0$ erhält man den Punkt, auf den der Stützvektor zeigt.",
+       "isTrue": true,
+       "explain": "$\\vec x = \\vec a + 0 \\cdot \\vec u = \\vec a$."
+      },
+      {
+       "statement": "$\\begin{pmatrix}6\\\\2\\end{pmatrix}$ ist ein Richtungsvektor derselben Geraden wie $\\begin{pmatrix}2\\\\6\\end{pmatrix}$.",
+       "isTrue": false,
+       "explain": "$\\begin{pmatrix}6\\\\2\\end{pmatrix}$ ist kein Vielfaches von $\\begin{pmatrix}2\\\\6\\end{pmatrix}$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Gerade durch $A(1|1)$ und $B(4|7)$: Welcher Vektor ist $\\vec{AB}$?",
+       "options": [
+        "$\\begin{pmatrix}3\\\\6\\end{pmatrix}$",
+        "$\\begin{pmatrix}5\\\\8\\end{pmatrix}$",
+        "$\\begin{pmatrix}6\\\\3\\end{pmatrix}$",
+        "$\\begin{pmatrix}-3\\\\6\\end{pmatrix}$"
+       ],
+       "answer": 0,
+       "explain": "$\\vec{AB} = \\begin{pmatrix}4-1\\\\7-1\\end{pmatrix} = \\begin{pmatrix}3\\\\6\\end{pmatrix}$."
+      },
+      {
+       "question": "Welche Steigung hat eine Gerade mit $\\vec u = \\begin{pmatrix}4\\\\1\\end{pmatrix}$?",
+       "options": [
+        "$4$",
+        "$\\frac{1}{4}$",
+        "$-4$",
+        "$-\\frac{1}{4}$"
+       ],
+       "answer": 1,
+       "explain": "$m = \\frac{u_y}{u_x} = \\frac{1}{4}$."
+      },
+      {
+       "question": "Welcher Vektor ist ebenfalls ein Richtungsvektor der Geraden mit $\\vec u = \\begin{pmatrix}2\\\\6\\end{pmatrix}$?",
+       "options": [
+        "$\\begin{pmatrix}6\\\\2\\end{pmatrix}$",
+        "$\\begin{pmatrix}2\\\\-6\\end{pmatrix}$",
+        "$\\begin{pmatrix}1\\\\3\\end{pmatrix}$",
+        "$\\begin{pmatrix}3\\\\1\\end{pmatrix}$"
+       ],
+       "answer": 2,
+       "explain": "$\\begin{pmatrix}1\\\\3\\end{pmatrix} = \\frac{1}{2} \\cdot \\begin{pmatrix}2\\\\6\\end{pmatrix}$."
+      },
+      {
+       "question": "Was ist der Stützvektor?",
+       "options": [
+        "Ein Vektor senkrecht zur Geraden",
+        "Der Parameter $\\lambda$",
+        "Ein Vektor entlang der Geraden",
+        "Der Ortsvektor eines Punktes der Geraden"
+       ],
+       "answer": 3,
+       "explain": "Der Stützvektor zeigt vom Ursprung auf einen Punkt der Geraden."
+      },
+      {
+       "question": "Eine Gerade hat $\\vec u = \\begin{pmatrix}0\\\\5\\end{pmatrix}$. Was gilt?",
+       "options": [
+        "Steigung $5$",
+        "Steigung $0$",
+        "Parallel zur $y$-Achse, keine Steigung $m$",
+        "Parallel zur $x$-Achse"
+       ],
+       "answer": 2,
+       "explain": "$u_x = 0$, also senkrecht."
+      },
+      {
+       "question": "Liegt $P(3|4)$ auf $g: \\vec x = \\begin{pmatrix}1\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}1\\\\1\\end{pmatrix}$?",
+       "options": [
+        "Ja, mit $\\lambda = 2$",
+        "Nein",
+        "Ja, mit $\\lambda = 3$",
+        "Ja, mit $\\lambda = 1$"
+       ],
+       "answer": 0,
+       "explain": "$3 = 1 + \\lambda$ und $4 = 2 + \\lambda$ geben beide $\\lambda = 2$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "In $\\vec x = \\vec a + \\lambda \\vec u$ heisst $\\vec a$ ___.",
+       "answer": "Stützvektor",
+       "hint": "Er stützt die Gerade an einem Punkt."
+      },
+      {
+       "sentence": "In $\\vec x = \\vec a + \\lambda \\vec u$ heisst $\\vec u$ ___.",
+       "answer": "Richtungsvektor",
+       "hint": "Er zeigt, wohin die Gerade läuft."
+      },
+      {
+       "sentence": "Durch zwei Punkte $A$, $B$ ist der Richtungsvektor $\\vec{AB} = $ ___.",
+       "answer": "B - A",
+       "hint": "Spitze minus Fuss."
+      },
+      {
+       "sentence": "Die Steigung ist $m = $ ___ (für $u_x \\neq 0$).",
+       "answer": "u_y/u_x",
+       "hint": "Hoch durch rechts."
+      },
+      {
+       "sentence": "Liefern alle Zeilen der Punktprobe dasselbe $\\lambda$, liegt der Punkt ___ der Geraden.",
+       "answer": "auf",
+       "hint": "Er gehört dazu."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Parameterform der Geraden durch $A$ und $B$ aufstellen",
+       "items": [
+        "Punkt $A$ als Stützpunkt wählen",
+        "Richtungsvektor $\\vec{AB} = B - A$ berechnen",
+        "Parameterform $\\vec x = \\vec a + \\lambda \\vec{AB}$ hinschreiben",
+        "Mit $B$ prüfen: $\\lambda = 1$ muss $B$ ergeben"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welche Steigung hat die Gerade durch $A(2|-1)$ und $B(5|5)$?",
+       "options": [
+        "$\\frac{1}{2}$",
+        "$2$",
+        "$-2$",
+        "$\\frac{4}{7}$"
+       ],
+       "answer": 1,
+       "explain": "$\\vec{AB} = \\begin{pmatrix}3\\\\6\\end{pmatrix}$, also $m = \\frac{6}{3} = 2$."
+      },
+      {
+       "question": "Welche Funktionsgleichung gehört zu $\\vec x = \\begin{pmatrix}1\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}2\\\\3\\end{pmatrix}$?",
+       "options": [
+        "$y = \\frac{2}{3}x + \\frac{4}{3}$",
+        "$y = 1{,}5x + 2$",
+        "$y = 1{,}5x + 0{,}5$",
+        "$y = 3x - 1$"
+       ],
+       "answer": 2,
+       "explain": "$m = \\frac{3}{2}$; $y - 2 = 1{,}5(x - 1)$ ergibt $y = 1{,}5x + 0{,}5$."
+      },
+      {
+       "question": "Welche Parameterform beschreibt $y = 3x - 2$?",
+       "options": [
+        "$\\vec x = \\begin{pmatrix}0\\\\-2\\end{pmatrix} + t \\begin{pmatrix}1\\\\3\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}0\\\\3\\end{pmatrix} + t \\begin{pmatrix}1\\\\-2\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}-2\\\\0\\end{pmatrix} + t \\begin{pmatrix}3\\\\1\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}0\\\\-2\\end{pmatrix} + t \\begin{pmatrix}3\\\\1\\end{pmatrix}$"
+       ],
+       "answer": 0,
+       "explain": "Punkt $(0|-2)$ liegt auf der Geraden; Steigung $3$ heisst Richtung $\\begin{pmatrix}1\\\\3\\end{pmatrix}$."
+      },
+      {
+       "question": "Liegt $C(-5|1{,}5)$ auf $\\vec x = \\begin{pmatrix}-3\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}4\\\\1\\end{pmatrix}$?",
+       "options": [
+        "Nein, die $\\lambda$-Werte sind verschieden",
+        "Ja, mit $\\lambda = -\\frac{1}{2}$",
+        "Ja, mit $\\lambda = -2$",
+        "Ja, mit $\\lambda = \\frac{1}{2}$"
+       ],
+       "answer": 1,
+       "explain": "$-5 = -3 + 4\\lambda$ und $1{,}5 = 2 + \\lambda$ ergeben beide $\\lambda = -\\frac{1}{2}$."
+      },
+      {
+       "question": "Welcher Punkt liegt auf $\\vec x = \\begin{pmatrix}2\\\\1\\end{pmatrix} + \\lambda \\begin{pmatrix}-1\\\\3\\end{pmatrix}$?",
+       "options": [
+        "$(1|3)$",
+        "$(4|-4)$",
+        "$(3|4)$",
+        "$(0|7)$"
+       ],
+       "answer": 3,
+       "explain": "$\\lambda = 2$: $(2-2\\,|\\,1+6) = (0|7)$."
+      },
+      {
+       "question": "Warum ist die Parameterform nicht eindeutig?",
+       "options": [
+        "Weil $\\lambda$ nur positiv sein darf",
+        "Weil jeder Punkt der Geraden Stützpunkt sein kann und jedes Vielfache $\\neq 0$ des Richtungsvektors erlaubt ist",
+        "Weil man auch den Nullvektor als Richtung nehmen darf",
+        "Weil die Gerade gekrümmt sein kann"
+       ],
+       "answer": 1,
+       "explain": "Verschiedene Stützpunkte und Vielfache der Richtung beschreiben dieselbe Gerade."
+      },
+      {
+       "question": "Eine Gerade hat die Steigung $-\\frac{3}{2}$. Welcher Vektor ist ein Richtungsvektor?",
+       "options": [
+        "$\\begin{pmatrix}3\\\\-2\\end{pmatrix}$",
+        "$\\begin{pmatrix}2\\\\-3\\end{pmatrix}$",
+        "$\\begin{pmatrix}-3\\\\-2\\end{pmatrix}$",
+        "$\\begin{pmatrix}2\\\\3\\end{pmatrix}$"
+       ],
+       "answer": 1,
+       "explain": "$\\frac{-3}{2} = -\\frac{3}{2}$."
+      },
+      {
+       "question": "Gerade durch $A(1|4)$, parallel zu $y = -2x + 5$?",
+       "options": [
+        "$\\vec x = \\begin{pmatrix}1\\\\4\\end{pmatrix} + t \\begin{pmatrix}-2\\\\1\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}1\\\\4\\end{pmatrix} + t \\begin{pmatrix}2\\\\1\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}1\\\\4\\end{pmatrix} + t \\begin{pmatrix}1\\\\-2\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}0\\\\5\\end{pmatrix} + t \\begin{pmatrix}1\\\\-2\\end{pmatrix}$"
+       ],
+       "answer": 2,
+       "explain": "Parallel heisst gleiche Steigung $-2$, also Richtung $\\begin{pmatrix}1\\\\-2\\end{pmatrix}$, Stützpunkt $A$. Die letzte Option geht nicht durch $A$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Parameterform",
+        "latex": "g: \\vec x = \\vec a + \\lambda \\cdot \\vec u,\\ \\lambda \\in \\mathbb{R}",
+        "explain": "Gerade aus einem Punkt (Stützvektor) und einer Richtung."
+       },
+       {
+        "name": "Richtungsvektor aus zwei Punkten",
+        "latex": "\\vec u = \\vec{AB} = \\begin{pmatrix}x_B - x_A\\\\y_B - y_A\\end{pmatrix}",
+        "explain": "Wenn die Gerade durch zwei bekannte Punkte geht."
+       },
+       {
+        "name": "Steigung aus dem Richtungsvektor",
+        "latex": "m = \\frac{u_y}{u_x},\\ u_x \\neq 0",
+        "explain": "Um von der Parameterform zur Steigung zu kommen."
+       },
+       {
+        "name": "Punktsteigungsform",
+        "latex": "y - y_0 = m\\,(x - x_0)",
+        "explain": "Um mit Punkt und Steigung die Funktionsgleichung zu erhalten."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Gerade durch zwei Punkte",
+        "problem": "Stelle die Parameterform der Geraden durch $A(-3|2)$ und $B(1|3)$ auf.",
+        "result": "$g: \\vec x = \\begin{pmatrix}-3\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}4\\\\1\\end{pmatrix}$",
+        "steps": [
+         {
+          "explain": "Wähle $A$ als Stützpunkt.",
+          "work": "\\vec a = \\begin{pmatrix}-3\\\\2\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Berechne die x-Komponente von $\\vec{AB}$.",
+          "work": "1 - (-3) = 4",
+          "check": {
+           "prompt": "Berechne die x-Komponente von $\\vec{AB}$.",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Berechne die y-Komponente von $\\vec{AB}$.",
+          "work": "3 - 2 = 1",
+          "check": {
+           "prompt": "Berechne die y-Komponente von $\\vec{AB}$.",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Setze in die Parameterform ein.",
+          "work": "g: \\vec x = \\begin{pmatrix}-3\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}4\\\\1\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Punktprobe",
+        "problem": "Liegt $C(-5|1{,}5)$ auf $g: \\vec x = \\begin{pmatrix}-3\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}4\\\\1\\end{pmatrix}$?",
+        "result": "Ja, mit $\\lambda = -\\frac{1}{2}$.",
+        "steps": [
+         {
+          "explain": "Erste Zeile nach $\\lambda$ auflösen.",
+          "work": "-5 = -3 + 4\\lambda \\Rightarrow \\lambda = -\\tfrac{1}{2}",
+          "check": {
+           "prompt": "Erste Zeile nach $\\lambda$ auflösen.",
+           "kind": "number",
+           "exprs": [
+            "-1/2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zweite Zeile nach $\\lambda$ auflösen.",
+          "work": "1{,}5 = 2 + \\lambda \\Rightarrow \\lambda = -\\tfrac{1}{2}",
+          "check": {
+           "prompt": "Zweite Zeile nach $\\lambda$ auflösen.",
+           "kind": "number",
+           "exprs": [
+            "-1/2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beide $\\lambda$ sind gleich, also liegt $C$ auf $g$.",
+          "work": "\\lambda = -\\tfrac{1}{2} \\text{ in beiden Zeilen}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Von der Parameterform zur Funktionsgleichung",
+        "problem": "Bestimme Steigung und Funktionsgleichung von $\\vec x = \\begin{pmatrix}1\\\\2\\end{pmatrix} + \\lambda \\begin{pmatrix}2\\\\3\\end{pmatrix}$.",
+        "result": "$m = 1{,}5$, $y = 1{,}5x + 0{,}5$",
+        "steps": [
+         {
+          "explain": "Steigung aus dem Richtungsvektor.",
+          "work": "m = \\frac{3}{2} = 1{,}5",
+          "check": {
+           "prompt": "Steigung aus dem Richtungsvektor.",
+           "kind": "number",
+           "exprs": [
+            "3/2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Punktsteigungsform mit $P(1|2)$.",
+          "work": "y - 2 = 1{,}5\\,(x - 1)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach $y$ auflösen; der y-Achsenabschnitt ist $2 - 1{,}5$.",
+          "work": "y = 1{,}5x + 0{,}5",
+          "check": {
+           "prompt": "Nach $y$ auflösen; der y-Achsenabschnitt ist $2 - 1{,}5$.",
+           "kind": "number",
+           "exprs": [
+            "0.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle mit $\\lambda = 1$: Punkt $(3|5)$.",
+          "work": "1{,}5 \\cdot 3 + 0{,}5 = 5 \\checkmark",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Von der Funktionsgleichung zur Parameterform",
+        "problem": "Schreibe $y = 2x - 1$ in Parameterform.",
+        "result": "$\\vec x = \\begin{pmatrix}0\\\\-1\\end{pmatrix} + t \\begin{pmatrix}1\\\\2\\end{pmatrix}$",
+        "steps": [
+         {
+          "explain": "Einen Punkt wählen: $x = 0$ einsetzen.",
+          "work": "y = 2 \\cdot 0 - 1 = -1",
+          "check": {
+           "prompt": "Einen Punkt wählen: $x = 0$ einsetzen.",
+           "kind": "number",
+           "exprs": [
+            "-1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Steigung $2$ heisst: 1 nach rechts, 2 nach oben.",
+          "work": "\\vec u = \\begin{pmatrix}1\\\\2\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Parameterform hinschreiben.",
+          "work": "\\vec x = \\begin{pmatrix}0\\\\-1\\end{pmatrix} + t \\begin{pmatrix}1\\\\2\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle mit $t = 1$: Punkt $(1|1)$.",
+          "work": "2 \\cdot 1 - 1 = 1 \\checkmark",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Richtungsvektor aus zwei Punkten",
+        "skill": "Richtungsvektor bestimmen",
+        "difficulty": 1,
+        "text": "Bestimme den Richtungsvektor $\\vec u = (u_x;\\ u_y)$ von $A$ nach $B$ für $A({x1}|{y1})$ und $B({x2}|{y2})$.",
+        "params": [
+         {
+          "name": "x1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "y1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "x2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "y2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "ux",
+          "expr": "x2-x1"
+         },
+         {
+          "name": "uy",
+          "expr": "y2-y1"
+         }
+        ],
+        "constraints": [
+         "ux != 0",
+         "uy != 0"
+        ],
+        "answers": [
+         {
+          "label": "u_x",
+          "kind": "number",
+          "exprs": [
+           "ux"
+          ],
+          "vars": [],
+          "display": "{ux}"
+         },
+         {
+          "label": "u_y",
+          "kind": "number",
+          "exprs": [
+           "uy"
+          ],
+          "vars": [],
+          "display": "{uy}"
+         }
+        ],
+        "hint": "Spitze minus Fuss: $B - A$.",
+        "steps": [
+         "$u_x = {x2} - ({x1}) = {ux}$",
+         "$u_y = {y2} - ({y1}) = {uy}$",
+         "$\\vec{AB} = ({ux};\\ {uy})$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Punktprobe",
+        "skill": "Punktprobe",
+        "difficulty": 1,
+        "text": "Der Punkt $P({px}|{py})$ liegt auf $g: \\vec x = ({a1};\\ {a2}) + \\lambda \\cdot ({u1};\\ {u2})$. Für welches $\\lambda$?",
+        "params": [
+         {
+          "name": "a1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "u1",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "u2",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "t",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0,
+           1
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "px",
+          "expr": "a1+t*u1"
+         },
+         {
+          "name": "py",
+          "expr": "a2+t*u2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "\\lambda",
+          "kind": "number",
+          "exprs": [
+           "t"
+          ],
+          "vars": [],
+          "display": "{t}"
+         }
+        ],
+        "hint": "Setze die x-Koordinate in die erste Zeile ein und löse nach $\\lambda$ auf.",
+        "steps": [
+         "Erste Zeile: ${px} = {a1} {u1:c+}\\lambda$, also $\\lambda = {t}$.",
+         "Zweite Zeile: ${py} = {a2} {u2:c+}\\lambda$, also $\\lambda = {t}$.",
+         "Gleiches $\\lambda$: $P$ liegt auf $g$ mit $\\lambda = {t}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Steigung aus dem Richtungsvektor",
+        "skill": "Steigung bestimmen",
+        "difficulty": 1,
+        "text": "Eine Gerade hat den Richtungsvektor $\\vec u = ({u1};\\ {u2})$. Bestimme die Steigung $m$.",
+        "params": [
+         {
+          "name": "u1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "u2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "m",
+          "expr": "u2/u1"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "m",
+          "kind": "number",
+          "exprs": [
+           "u2/u1"
+          ],
+          "vars": [],
+          "display": "{m:frac}"
+         }
+        ],
+        "hint": "$m = u_y / u_x$.",
+        "steps": [
+         "$m = \\dfrac{u_y}{u_x}$",
+         "$m = {u2} / ({u1}) = {m:frac}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Parameterform in Funktionsgleichung",
+        "skill": "Steigung und y-Achsenabschnitt",
+        "difficulty": 2,
+        "text": "Bestimme $m$ und $n$ in $y = mx + n$ für $g: \\vec x = ({p1};\\ {p2}) + \\lambda \\cdot ({u1};\\ {u2})$.",
+        "params": [
+         {
+          "name": "p1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "p2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "u1",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "u2",
+          "expr": "u1*k"
+         },
+         {
+          "name": "n",
+          "expr": "p2-k*p1"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "m",
+          "kind": "number",
+          "exprs": [
+           "k"
+          ],
+          "vars": [],
+          "display": "{k}"
+         },
+         {
+          "label": "n",
+          "kind": "number",
+          "exprs": [
+           "n"
+          ],
+          "vars": [],
+          "display": "{n}"
+         }
+        ],
+        "hint": "Erst $m = u_y/u_x$, dann den Stützpunkt in $y - y_0 = m(x - x_0)$ einsetzen.",
+        "steps": [
+         "$m = {u2} / {u1} = {k}$",
+         "$y - ({p2}) = {k} \\cdot (x - ({p1}))$",
+         "$n = {p2} - ({k}) \\cdot ({p1}) = {n}$",
+         "$y = {k:c}x {n:+}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Gerade durch zwei Punkte: Steigung",
+        "skill": "Richtungsvektor und Steigung",
+        "difficulty": 2,
+        "text": "Bestimme die Steigung der Geraden durch $A({x1}|{y1})$ und $B({x2}|{y2})$.",
+        "params": [
+         {
+          "name": "x1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "y1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "dx",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "dy",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "x2",
+          "expr": "x1+dx"
+         },
+         {
+          "name": "y2",
+          "expr": "y1+dy"
+         },
+         {
+          "name": "m",
+          "expr": "dy/dx"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "m",
+          "kind": "number",
+          "exprs": [
+           "dy/dx"
+          ],
+          "vars": [],
+          "display": "{m:frac}"
+         }
+        ],
+        "hint": "Richtungsvektor $\\vec{AB} = B - A$ berechnen.",
+        "steps": [
+         "$\\vec{AB} = ({x2} - ({x1});\\ {y2} - ({y1})) = ({dx};\\ {dy})$",
+         "$m = {dy} / {dx} = {m:frac}$"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Normalenform, Normalenvektor und Koordinatenform",
+     "emoji": "⊥",
+     "lernziele": [
+      "mathematik-73"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Normalenform einer Geraden; Normalenvektor aus zwei Punkten; Koordinatenform; Punktprobe"
+      },
+      {
+       "source": 1,
+       "location": "Richtungsvektor in der Parameterform"
+      },
+      {
+       "source": 3,
+       "location": "Steigung m aus dem Richtungsvektor"
+      }
+     ],
+     "overview": [
+      "Statt mit einer Richtung kannst du eine Gerade in der Ebene auch mit einem Vektor beschreiben, der **senkrecht** auf ihr steht: dem **Normalenvektor** $\\vec n$.",
+      "Die Normalenform lautet $g: \\vec n \\cdot (\\vec x - \\vec p) = 0$. Jeder Punkt $\\vec x$ der Geraden erfüllt sie, $\\vec p$ ist der Aufpunkt.",
+      "Den Normalenvektor erhältst du aus dem Richtungsvektor: Komponenten **vertauschen** und bei einer das Vorzeichen wechseln. Aus $\\vec d = \\begin{pmatrix}d_1\\\\d_2\\end{pmatrix}$ wird $\\vec n = \\begin{pmatrix}d_2\\\\-d_1\\end{pmatrix}$.",
+      "Ausmultipliziert entsteht die Koordinatenform $ax + by = ax_0 + by_0$ mit $\\vec n = \\begin{pmatrix}a\\\\b\\end{pmatrix}$.",
+      "Die Normalenform gibt es **nur in der Ebene**. Im Raum stehen auf einer Geraden ganz viele Vektoren senkrecht, sie bilden eine Ebene."
+     ],
+     "intro": {
+      "hook": "Ein Lineal liegt auf dem Tisch. Ein Bleistift steht senkrecht dazu. Dieser Bleistift reicht, um die Richtung des Lineals festzulegen.",
+      "why": "Mit der Normalenform prüfst du Punkte blitzschnell und kommst direkt zur Koordinatenform. Sie ist die Basis für Abstände und Winkel.",
+      "goals": [
+       "Du kannst aus einem Richtungsvektor einen Normalenvektor bestimmen.",
+       "Du kannst die Normalenform aufstellen und in die Koordinatenform umrechnen.",
+       "Du kannst Normalenvektor, Richtungsvektor und Steigung aus der Koordinatenform ablesen."
+      ]
+     },
+     "keyPoints": [
+      "Normalenform: $\\vec n \\cdot (\\vec x - \\vec p) = 0$.",
+      "Normalenvektor aus $A(x_1|y_1)$, $B(x_2|y_2)$: $\\vec n = \\begin{pmatrix}y_2 - y_1\\\\-(x_2 - x_1)\\end{pmatrix}$.",
+      "Koordinatenform: $ax + by = ax_0 + by_0$ mit $\\vec n = \\begin{pmatrix}a\\\\b\\end{pmatrix}$.",
+      "Aus $ax + by = c$ liest du $\\vec n = \\begin{pmatrix}a\\\\b\\end{pmatrix}$ ab; ein Richtungsvektor ist dann $\\begin{pmatrix}b\\\\-a\\end{pmatrix}$, die Steigung $m = -\\frac{a}{b}$ (für $b \\neq 0$).",
+      "Punktprobe: $\\vec q$ liegt auf $g$, wenn $\\vec n \\cdot (\\vec q - \\vec p) = 0$.",
+      "Normalenform einer Geraden gibt es nur in $\\mathbb{R}^2$."
+     ],
+     "examples": [
+      {
+       "concept": "Normalenform aufstellen",
+       "example": "Aufpunkt $P(2|3)$, $\\vec n = \\begin{pmatrix}-1\\\\1\\end{pmatrix}$: $g: \\begin{pmatrix}-1\\\\1\\end{pmatrix} \\cdot \\left(\\vec x - \\begin{pmatrix}2\\\\3\\end{pmatrix}\\right) = 0$."
+      },
+      {
+       "concept": "Koordinatenform",
+       "example": "Ausmultipliziert: $-x + y = -2 + 3 = 1$."
+      },
+      {
+       "concept": "Normalenvektor aus zwei Punkten",
+       "example": "$A(1|2)$, $B(4|-1)$: $\\vec d = \\begin{pmatrix}3\\\\-3\\end{pmatrix}$, $\\vec n = \\begin{pmatrix}-3\\\\-3\\end{pmatrix}$."
+      },
+      {
+       "concept": "Ablesen",
+       "example": "$2x + 5y = 10$: $\\vec n = \\begin{pmatrix}2\\\\5\\end{pmatrix}$, Richtung $\\begin{pmatrix}5\\\\-2\\end{pmatrix}$, Steigung $-\\frac{2}{5}$."
+      },
+      {
+       "concept": "Nur in der Ebene",
+       "example": "Im Raum gibt es zu einer Geraden keinen eindeutigen Normalenvektor: Alle senkrechten Vektoren bilden eine Ebene."
+      }
+     ],
+     "story": {
+      "title": "Das Laserschwert im Labor",
+      "setting": "Du justierst im Physiklabor einen Laserstrahl, der als Gerade über eine Messplatte läuft.",
+      "ending": "Der Laser ist kalibriert. Du wechselst jetzt sicher zwischen Richtung, Normale und Koordinatenform.",
+      "scenes": [
+       {
+        "heading": "Senkrecht dazu",
+        "narration": [
+         "Der Strahl läuft in Richtung $\\vec d = \\begin{pmatrix}2\\\\3\\end{pmatrix}$.",
+         "Für die Normale vertauschst du die Komponenten und wechselst ein Vorzeichen: $\\vec n = \\begin{pmatrix}3\\\\-2\\end{pmatrix}$. Kontrolle: $2 \\cdot 3 + 3 \\cdot (-2) = 0$."
+        ],
+        "challenge": {
+         "prompt": "Welcher Vektor steht senkrecht auf $\\vec d = \\begin{pmatrix}4\\\\1\\end{pmatrix}$?",
+         "explain": "$4 \\cdot 1 + 1 \\cdot (-4) = 0$.",
+         "options": [
+          "$\\begin{pmatrix}4\\\\-1\\end{pmatrix}$",
+          "$\\begin{pmatrix}1\\\\-4\\end{pmatrix}$",
+          "$\\begin{pmatrix}-4\\\\-1\\end{pmatrix}$"
+         ],
+         "answer": 1,
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Gleichung des Strahls",
+        "narration": [
+         "Der Strahl geht durch $P(2|3)$ mit $\\vec n = \\begin{pmatrix}-1\\\\1\\end{pmatrix}$.",
+         "Normalenform: $\\begin{pmatrix}-1\\\\1\\end{pmatrix} \\cdot (\\vec x - \\begin{pmatrix}2\\\\3\\end{pmatrix}) = 0$. Ausmultipliziert: $-x + y = -2 + 3 = 1$."
+        ],
+        "challenge": {
+         "prompt": "Für $P(3|4)$ und $\\vec n = \\begin{pmatrix}-4\\\\1\\end{pmatrix}$ lautet die Koordinatenform $-4x + y = c$. Wie gross ist $c$?",
+         "explain": "$c = -4 \\cdot 3 + 1 \\cdot 4 = -8$.",
+         "options": [],
+         "answer": -1,
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-8"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zwei Messpunkte",
+        "narration": [
+         "Der Strahl trifft $A(1|2)$ und $B(4|-1)$. Richtung: $\\vec d = \\begin{pmatrix}3\\\\-3\\end{pmatrix}$.",
+         "Normale: $\\vec n = \\begin{pmatrix}y_2 - y_1\\\\-(x_2 - x_1)\\end{pmatrix} = \\begin{pmatrix}-3\\\\-3\\end{pmatrix}$. Koordinatenform: $-3x - 3y = -3 - 6 = -9$, also $x + y = 3$."
+        ],
+        "challenge": {
+         "prompt": "Prüfe $B(4|-1)$ in $x + y = 3$. Welchen Wert hat die linke Seite?",
+         "explain": "$4 + (-1) = 3$. $B$ liegt auf dem Strahl.",
+         "options": [],
+         "answer": -1,
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "3"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Ablesen",
+        "narration": [
+         "Ein zweiter Strahl hat die Gleichung $2x + 5y = 10$.",
+         "Normalenvektor: $\\vec n = \\begin{pmatrix}2\\\\5\\end{pmatrix}$. Richtung: $\\begin{pmatrix}5\\\\-2\\end{pmatrix}$. Steigung: $m = \\frac{-2}{5}$."
+        ],
+        "challenge": {
+         "prompt": "Welche Steigung hat $3x - 2y = -1$?",
+         "explain": "Richtung $\\begin{pmatrix}-2\\\\-3\\end{pmatrix}$, also $m = \\frac{-3}{-2} = \\frac{3}{2}$.",
+         "options": [],
+         "answer": -1,
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "3/2"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Und im Raum?",
+        "narration": [
+         "Dein Kollege will den Strahl im dreidimensionalen Raum mit einer Normalenform beschreiben.",
+         "Im Raum stehen unendlich viele Richtungen senkrecht auf der Geraden. Sie bilden eine ganze Ebene."
+        ],
+        "challenge": {
+         "prompt": "Was sagst du ihm?",
+         "explain": "Im Raum gibt es keinen eindeutigen Normalenvektor einer Geraden.",
+         "options": [
+          "Das geht genauso wie in der Ebene.",
+          "Eine Gerade lässt sich nur in der Ebene mit der Normalenform beschreiben.",
+          "Er braucht zwei Stützvektoren."
+         ],
+         "answer": 1,
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Normalenvektor",
+       "definition": "Vektor $\\vec n \\neq \\vec 0$, der senkrecht auf der Geraden steht."
+      },
+      {
+       "term": "Normalenform",
+       "definition": "$g: \\vec n \\cdot (\\vec x - \\vec p) = 0$; nur für Geraden in der Ebene."
+      },
+      {
+       "term": "Aufpunkt",
+       "definition": "Bekannter Punkt $P$ der Geraden mit Ortsvektor $\\vec p$."
+      },
+      {
+       "term": "Koordinatenform",
+       "definition": "$ax + by = c$; die Koeffizienten $(a;\\,b)$ bilden einen Normalenvektor."
+      },
+      {
+       "term": "Skalarprodukt null",
+       "definition": "Zwei Vektoren mit Skalarprodukt $0$ stehen senkrecht aufeinander."
+      },
+      {
+       "term": "Punktprobe (Normalenform)",
+       "definition": "$Q$ liegt auf $g$, wenn $\\vec n \\cdot (\\vec q - \\vec p) = 0$."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Der Normalenvektor steht senkrecht auf der Geraden.",
+       "isTrue": true,
+       "explain": "Daher der Name: normal = senkrecht."
+      },
+      {
+       "statement": "Eine Gerade im Raum hat genau einen Normalenvektor (bis auf Vielfache).",
+       "isTrue": false,
+       "explain": "Im Raum bilden alle senkrechten Vektoren eine Ebene."
+      },
+      {
+       "statement": "Zu $\\vec d = \\begin{pmatrix}3\\\\-3\\end{pmatrix}$ ist $\\vec n = \\begin{pmatrix}-3\\\\-3\\end{pmatrix}$ ein Normalenvektor.",
+       "isTrue": true,
+       "explain": "$3 \\cdot (-3) + (-3) \\cdot (-3) = -9 + 9 = 0$."
+      },
+      {
+       "statement": "In $3x - 2y = 7$ ist $\\begin{pmatrix}3\\\\-2\\end{pmatrix}$ ein Richtungsvektor.",
+       "isTrue": false,
+       "explain": "Die Koeffizienten bilden den Normalenvektor, nicht den Richtungsvektor."
+      },
+      {
+       "statement": "Aus $\\vec n = \\begin{pmatrix}a\\\\b\\end{pmatrix}$ und $P(x_0|y_0)$ entsteht $ax + by = ax_0 + by_0$.",
+       "isTrue": true,
+       "explain": "Das ist die ausmultiplizierte Normalenform."
+      },
+      {
+       "statement": "$Q$ liegt auf $g$, wenn $\\vec n \\cdot (\\vec q - \\vec p) = 1$.",
+       "isTrue": false,
+       "explain": "Die Bedingung lautet $= 0$."
+      },
+      {
+       "statement": "Auch $-\\vec n$ ist ein Normalenvektor derselben Geraden.",
+       "isTrue": true,
+       "explain": "Er steht ebenfalls senkrecht, zeigt nur in die Gegenrichtung."
+      },
+      {
+       "statement": "Die Gerade $2x + 5y = 10$ hat die Steigung $\\frac{2}{5}$.",
+       "isTrue": false,
+       "explain": "$m = -\\frac{a}{b} = -\\frac{2}{5}$."
+      },
+      {
+       "statement": "Für den Normalenvektor vertauscht man die Komponenten des Richtungsvektors und wechselt bei einer das Vorzeichen.",
+       "isTrue": true,
+       "explain": "$\\vec d = (d_1;\\,d_2) \\Rightarrow \\vec n = (d_2;\\,-d_1)$."
+      },
+      {
+       "statement": "Die Normalenform ist für Geraden in jeder Dimension möglich.",
+       "isTrue": false,
+       "explain": "Nur in der Ebene $\\mathbb{R}^2$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welcher Vektor ist ein Normalenvektor zu $\\vec d = \\begin{pmatrix}4\\\\1\\end{pmatrix}$?",
+       "options": [
+        "$\\begin{pmatrix}4\\\\1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1\\\\-4\\end{pmatrix}$",
+        "$\\begin{pmatrix}1\\\\4\\end{pmatrix}$",
+        "$\\begin{pmatrix}-4\\\\-1\\end{pmatrix}$"
+       ],
+       "answer": 1,
+       "explain": "$4 \\cdot 1 + 1 \\cdot (-4) = 0$."
+      },
+      {
+       "question": "Koordinatenform zu $P(2|3)$ und $\\vec n = \\begin{pmatrix}-1\\\\1\\end{pmatrix}$?",
+       "options": [
+        "$-x + y = 5$",
+        "$x - y = 1$",
+        "$-x + y = 1$",
+        "$2x + 3y = 0$"
+       ],
+       "answer": 2,
+       "explain": "$-1 \\cdot 2 + 1 \\cdot 3 = 1$."
+      },
+      {
+       "question": "Welcher Normalenvektor gehört zu $3x - 2y = 7$?",
+       "options": [
+        "$\\begin{pmatrix}-2\\\\3\\end{pmatrix}$",
+        "$\\begin{pmatrix}2\\\\3\\end{pmatrix}$",
+        "$\\begin{pmatrix}3\\\\7\\end{pmatrix}$",
+        "$\\begin{pmatrix}3\\\\-2\\end{pmatrix}$"
+       ],
+       "answer": 3,
+       "explain": "Die Koeffizienten von $x$ und $y$."
+      },
+      {
+       "question": "Warum gibt es die Normalenform einer Geraden nur in der Ebene?",
+       "options": [
+        "Im Raum bilden alle senkrechten Vektoren eine Ebene, es gibt keinen eindeutigen Normalenvektor.",
+        "Weil das Skalarprodukt im Raum nicht definiert ist.",
+        "Weil Geraden im Raum keine Richtung haben.",
+        "Weil man im Raum keinen Aufpunkt hat."
+       ],
+       "answer": 0,
+       "explain": "Ein Normalenvektor wäre im Raum nicht eindeutig."
+      },
+      {
+       "question": "Welche Steigung hat $2x + 5y = 10$?",
+       "options": [
+        "$\\frac{2}{5}$",
+        "$-\\frac{2}{5}$",
+        "$-\\frac{5}{2}$",
+        "$2$"
+       ],
+       "answer": 1,
+       "explain": "Richtung $\\begin{pmatrix}5\\\\-2\\end{pmatrix}$, also $m = -\\frac{2}{5}$."
+      },
+      {
+       "question": "Liegt $Q(1|2)$ auf $-x + y = 1$?",
+       "options": [
+        "Nein",
+        "Nur wenn $\\vec n$ normiert ist",
+        "Ja",
+        "Das kann man nicht prüfen"
+       ],
+       "answer": 2,
+       "explain": "$-1 + 2 = 1$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Normalenform lautet $\\vec n \\cdot (\\vec x - \\vec p) = $ ___.",
+       "answer": "0",
+       "hint": "Skalarprodukt senkrechter Vektoren."
+      },
+      {
+       "sentence": "Zu $\\vec d = (d_1;\\,d_2)$ hat der Normalenvektor $\\vec n$ die Komponenten $d_2$ und ___.",
+       "answer": "-d_1",
+       "hint": "Vertauschen und ein Vorzeichen wechseln."
+      },
+      {
+       "sentence": "In $ax + by = c$ ist $(a;\\,b)$ der ___.",
+       "answer": "Normalenvektor",
+       "hint": "Er steht senkrecht."
+      },
+      {
+       "sentence": "Eine Gerade kann man nur im ___ Raum mit der Normalenform beschreiben.",
+       "answer": "zweidimensionalen",
+       "hint": "Die Ebene."
+      },
+      {
+       "sentence": "Aus $ax + by = c$ folgt für $b \\neq 0$ die Steigung $m = $ ___.",
+       "answer": "-a/b",
+       "hint": "Nach $y$ auflösen."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Von zwei Punkten zur Koordinatenform",
+       "items": [
+        "Richtungsvektor $\\vec d = B - A$ berechnen",
+        "Normalenvektor: Komponenten vertauschen, ein Vorzeichen wechseln",
+        "Normalenform $\\vec n \\cdot (\\vec x - \\vec a) = 0$ aufstellen",
+        "Ausmultiplizieren zu $ax + by = c$"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Koordinatenform der Geraden durch $A(1|2)$ und $B(4|-1)$?",
+       "options": [
+        "$x - y = -1$",
+        "$x + y = 3$",
+        "$x + y = 5$",
+        "$3x - 3y = -3$"
+       ],
+       "answer": 1,
+       "explain": "$\\vec n = \\begin{pmatrix}-3\\\\-3\\end{pmatrix}$: $-3x - 3y = -9$, also $x + y = 3$."
+      },
+      {
+       "question": "Koordinatenform zu $P(3|4)$, $\\vec n = \\begin{pmatrix}-4\\\\1\\end{pmatrix}$?",
+       "options": [
+        "$-4x + y = -8$",
+        "$-4x + y = 8$",
+        "$3x + 4y = -8$",
+        "$-4x + y = -16$"
+       ],
+       "answer": 0,
+       "explain": "$-4 \\cdot 3 + 4 = -8$."
+      },
+      {
+       "question": "Koordinatenform von $\\vec x = \\begin{pmatrix}1\\\\2\\end{pmatrix} + t \\begin{pmatrix}2\\\\3\\end{pmatrix}$?",
+       "options": [
+        "$2x + 3y = 8$",
+        "$3x + 2y = 7$",
+        "$-2x + 3y = 4$",
+        "$3x - 2y = -1$"
+       ],
+       "answer": 3,
+       "explain": "$\\vec n = \\begin{pmatrix}3\\\\-2\\end{pmatrix}$: $3 \\cdot 1 - 2 \\cdot 2 = -1$."
+      },
+      {
+       "question": "Parameterform von $2x + 5y = 10$?",
+       "options": [
+        "$\\vec x = \\begin{pmatrix}0\\\\2\\end{pmatrix} + t \\begin{pmatrix}2\\\\5\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}0\\\\2\\end{pmatrix} + t \\begin{pmatrix}5\\\\-2\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}2\\\\0\\end{pmatrix} + t \\begin{pmatrix}5\\\\2\\end{pmatrix}$",
+        "$\\vec x = \\begin{pmatrix}5\\\\0\\end{pmatrix} + t \\begin{pmatrix}2\\\\5\\end{pmatrix}$"
+       ],
+       "answer": 1,
+       "explain": "Punkt $(0|2)$; Richtung senkrecht zu $\\begin{pmatrix}2\\\\5\\end{pmatrix}$ ist $\\begin{pmatrix}5\\\\-2\\end{pmatrix}$."
+      },
+      {
+       "question": "Welcher Vektor ist ein Normalenvektor von $y = 2x + 1$?",
+       "options": [
+        "$\\begin{pmatrix}1\\\\2\\end{pmatrix}$",
+        "$\\begin{pmatrix}2\\\\1\\end{pmatrix}$",
+        "$\\begin{pmatrix}-2\\\\1\\end{pmatrix}$",
+        "$\\begin{pmatrix}1\\\\1\\end{pmatrix}$"
+       ],
+       "answer": 2,
+       "explain": "$y = 2x + 1 \\Leftrightarrow -2x + y = 1$."
+      },
+      {
+       "question": "Welcher Punkt liegt auf $3x - 2y = -1$?",
+       "options": [
+        "$(1|1)$",
+        "$(0|1)$",
+        "$(2|3)$",
+        "$(3|5)$"
+       ],
+       "answer": 3,
+       "explain": "$9 - 10 = -1$."
+      },
+      {
+       "question": "Was bedeutet $\\vec n \\cdot (\\vec q - \\vec p) = 0$?",
+       "options": [
+        "$Q$ liegt auf der Geraden.",
+        "$Q$ ist der Ursprung.",
+        "$\\vec n$ ist parallel zur Geraden.",
+        "$Q$ liegt senkrecht über $P$."
+       ],
+       "answer": 0,
+       "explain": "$\\vec q - \\vec p$ liegt dann in Richtung der Geraden."
+      },
+      {
+       "question": "Eine Gerade hat $\\vec n = \\begin{pmatrix}2\\\\-1\\end{pmatrix}$. Welche Steigung hat sie?",
+       "options": [
+        "$-2$",
+        "$2$",
+        "$\\frac{1}{2}$",
+        "$-\\frac{1}{2}$"
+       ],
+       "answer": 1,
+       "explain": "Richtung $\\begin{pmatrix}1\\\\2\\end{pmatrix}$, also $m = 2$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Normalenform",
+        "latex": "g: \\vec n \\cdot (\\vec x - \\vec p) = 0",
+        "explain": "Gerade in der Ebene aus Normalenvektor und Aufpunkt."
+       },
+       {
+        "name": "Normalenvektor aus Richtungsvektor",
+        "latex": "\\vec d = \\begin{pmatrix}d_1\\\\d_2\\end{pmatrix} \\Rightarrow \\vec n = \\begin{pmatrix}d_2\\\\-d_1\\end{pmatrix}",
+        "explain": "Wenn du von der Parameterform zur Normalenform willst."
+       },
+       {
+        "name": "Koordinatenform",
+        "latex": "ax + by = ax_0 + by_0,\\ \\vec n = \\begin{pmatrix}a\\\\b\\end{pmatrix}",
+        "explain": "Die ausmultiplizierte Normalenform durch $P(x_0|y_0)$."
+       },
+       {
+        "name": "Steigung aus der Koordinatenform",
+        "latex": "m = -\\frac{a}{b},\\ b \\neq 0",
+        "explain": "Richtungsvektor $(b;\\,-a)$ einsetzen in $m = u_y/u_x$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Normalenform ausmultiplizieren",
+        "problem": "Gib die Koordinatenform zu $P(2|3)$ und $\\vec n = \\begin{pmatrix}-1\\\\1\\end{pmatrix}$ an.",
+        "result": "$-x + y = 1$",
+        "steps": [
+         {
+          "explain": "Normalenform aufstellen.",
+          "work": "\\begin{pmatrix}-1\\\\1\\end{pmatrix} \\cdot \\left(\\vec x - \\begin{pmatrix}2\\\\3\\end{pmatrix}\\right) = 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Rechte Seite: $\\vec n \\cdot \\vec p$ berechnen.",
+          "work": "-1 \\cdot 2 + 1 \\cdot 3 = 1",
+          "check": {
+           "prompt": "Rechte Seite: $\\vec n \\cdot \\vec p$ berechnen.",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Koordinatenform hinschreiben.",
+          "work": "-x + y = 1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Zweites Beispiel mit Aufpunkt",
+        "problem": "Koordinatenform zu $P(3|4)$ und $\\vec n = \\begin{pmatrix}-4\\\\1\\end{pmatrix}$.",
+        "result": "$-4x + y = -8$",
+        "steps": [
+         {
+          "explain": "Linke Seite: Koeffizienten aus $\\vec n$.",
+          "work": "-4x + y",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Rechte Seite $\\vec n \\cdot \\vec p$.",
+          "work": "-4 \\cdot 3 + 1 \\cdot 4 = -8",
+          "check": {
+           "prompt": "Rechte Seite $\\vec n \\cdot \\vec p$.",
+           "kind": "number",
+           "exprs": [
+            "-8"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ergebnis.",
+          "work": "-4x + y = -8",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Von zwei Punkten zur Normalenform",
+        "problem": "Bestimme Normalenform, Koordinatenform und Steigung der Geraden durch $A(1|2)$ und $B(4|-1)$.",
+        "result": "$\\begin{pmatrix}-3\\\\-3\\end{pmatrix} \\cdot (\\vec x - \\begin{pmatrix}1\\\\2\\end{pmatrix}) = 0$, $x + y = 3$, $m = -1$",
+        "steps": [
+         {
+          "explain": "Richtungsvektor berechnen.",
+          "work": "\\vec d = \\begin{pmatrix}4-1\\\\-1-2\\end{pmatrix} = \\begin{pmatrix}3\\\\-3\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Normalenvektor: $\\vec n = (y_2 - y_1;\\,-(x_2 - x_1))$. Erste Komponente?",
+          "work": "\\vec n = \\begin{pmatrix}-3\\\\-3\\end{pmatrix}",
+          "check": {
+           "prompt": "Normalenvektor: $\\vec n = (y_2 - y_1;\\,-(x_2 - x_1))$. Erste Komponente?",
+           "kind": "number",
+           "exprs": [
+            "-3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Normalenform mit Aufpunkt $A$.",
+          "work": "\\begin{pmatrix}-3\\\\-3\\end{pmatrix} \\cdot \\left(\\vec x - \\begin{pmatrix}1\\\\2\\end{pmatrix}\\right) = 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Rechte Seite: $-3 \\cdot 1 + (-3) \\cdot 2$.",
+          "work": "-3x - 3y = -9",
+          "check": {
+           "prompt": "Rechte Seite: $-3 \\cdot 1 + (-3) \\cdot 2$.",
+           "kind": "number",
+           "exprs": [
+            "-9"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch $-3$ teilen.",
+          "work": "x + y = 3",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Steigung aus dem Richtungsvektor.",
+          "work": "m = \\frac{-3}{3} = -1",
+          "check": {
+           "prompt": "Steigung aus dem Richtungsvektor.",
+           "kind": "number",
+           "exprs": [
+            "-1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle mit $B$.",
+          "work": "4 + (-1) = 3 \\checkmark",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Von der Parameterform zur Koordinatenform",
+        "problem": "Schreibe $\\vec x = \\begin{pmatrix}1\\\\2\\end{pmatrix} + t \\begin{pmatrix}2\\\\3\\end{pmatrix}$ in Koordinatenform.",
+        "result": "$3x - 2y = -1$",
+        "steps": [
+         {
+          "explain": "Normalenvektor: vertauschen, Vorzeichen wechseln.",
+          "work": "\\vec n = \\begin{pmatrix}3\\\\-2\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Senkrecht? Skalarprodukt prüfen.",
+          "work": "2 \\cdot 3 + 3 \\cdot (-2) = 0",
+          "check": {
+           "prompt": "Senkrecht? Skalarprodukt prüfen.",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Rechte Seite mit $P(1|2)$.",
+          "work": "3 \\cdot 1 - 2 \\cdot 2 = -1",
+          "check": {
+           "prompt": "Rechte Seite mit $P(1|2)$.",
+           "kind": "number",
+           "exprs": [
+            "-1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle mit $t = 1$: Punkt $(3|5)$.",
+          "work": "3 \\cdot 3 - 2 \\cdot 5 = -1 \\checkmark",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Aus der Koordinatenform alles ablesen",
+        "problem": "Bestimme für $2x + 5y = 10$ Normalenvektor, Richtungsvektor, Steigung und eine Parameterform.",
+        "result": "$\\vec n = \\begin{pmatrix}2\\\\5\\end{pmatrix}$, $\\vec u = \\begin{pmatrix}5\\\\-2\\end{pmatrix}$, $m = -\\frac{2}{5}$, $\\vec x = \\begin{pmatrix}0\\\\2\\end{pmatrix} + t \\begin{pmatrix}5\\\\-2\\end{pmatrix}$",
+        "steps": [
+         {
+          "explain": "Normalenvektor ablesen.",
+          "work": "\\vec n = \\begin{pmatrix}2\\\\5\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Richtungsvektor senkrecht dazu.",
+          "work": "\\vec u = \\begin{pmatrix}5\\\\-2\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Steigung.",
+          "work": "m = \\frac{-2}{5}",
+          "check": {
+           "prompt": "Steigung.",
+           "kind": "number",
+           "exprs": [
+            "-2/5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Punkt: $x = 0$ einsetzen.",
+          "work": "5y = 10 \\Rightarrow y = 2",
+          "check": {
+           "prompt": "Punkt: $x = 0$ einsetzen.",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Parameterform.",
+          "work": "\\vec x = \\begin{pmatrix}0\\\\2\\end{pmatrix} + t \\begin{pmatrix}5\\\\-2\\end{pmatrix}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t6",
+        "title": "Koordinatenform aus Normalenvektor und Punkt",
+        "skill": "Normalenform ausmultiplizieren",
+        "difficulty": 1,
+        "text": "Die Gerade geht durch $P({p1}|{p2})$ und hat den Normalenvektor $\\vec n = ({a};\\ {b})$. Bestimme $c$ in ${a:c}x {b:c+}y = c$.",
+        "params": [
+         {
+          "name": "p1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "p2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "c",
+          "expr": "a*p1+b*p2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "c",
+          "kind": "number",
+          "exprs": [
+           "c"
+          ],
+          "vars": [],
+          "display": "{c}"
+         }
+        ],
+        "hint": "$c = \\vec n \\cdot \\vec p$.",
+        "steps": [
+         "$c = ({a}) \\cdot ({p1}) + ({b}) \\cdot ({p2})$",
+         "$c = {c}$",
+         "${a:c}x {b:c+}y = {c}$"
+        ]
+       },
+       {
+        "id": "t7",
+        "title": "Von der Parameterform zur Koordinatenform",
+        "skill": "Normalenvektor bestimmen",
+        "difficulty": 2,
+        "text": "Bringe $g: \\vec x = ({p1};\\ {p2}) + t \\cdot ({u1};\\ {u2})$ in die Form ${u2:c}x {nb:c+}y = c$. Bestimme $c$.",
+        "params": [
+         {
+          "name": "p1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "p2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "u1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "u2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "nb",
+          "expr": "-u1"
+         },
+         {
+          "name": "c",
+          "expr": "u2*p1-u1*p2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "c",
+          "kind": "number",
+          "exprs": [
+           "c"
+          ],
+          "vars": [],
+          "display": "{c}"
+         }
+        ],
+        "hint": "Normalenvektor: Komponenten des Richtungsvektors vertauschen, bei einer das Vorzeichen wechseln.",
+        "steps": [
+         "$\\vec n = ({u2};\\ {nb})$",
+         "Kontrolle: $({u1}) \\cdot ({u2}) + ({u2}) \\cdot ({nb}) = 0$",
+         "$c = ({u2}) \\cdot ({p1}) + ({nb}) \\cdot ({p2}) = {c}$",
+         "${u2:c}x {nb:c+}y = {c}$"
+        ]
+       },
+       {
+        "id": "t8",
+        "title": "Steigung aus der Koordinatenform",
+        "skill": "Steigung aus Normalenvektor",
+        "difficulty": 2,
+        "text": "Bestimme die Steigung der Geraden ${a:c}x {b:c+}y = {c}$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "nb",
+          "expr": "-a"
+         },
+         {
+          "name": "m",
+          "expr": "-a/b"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "m",
+          "kind": "number",
+          "exprs": [
+           "-a/b"
+          ],
+          "vars": [],
+          "display": "{m:frac}"
+         }
+        ],
+        "hint": "Normalenvektor ablesen, dann Richtungsvektor $(b;\\,-a)$.",
+        "steps": [
+         "$\\vec n = ({a};\\ {b})$",
+         "$\\vec u = ({b};\\ {nb})$",
+         "$m = {nb} / ({b}) = {m:frac}$"
+        ]
+       },
+       {
+        "id": "t9",
+        "title": "Koordinatenform durch zwei Punkte",
+        "skill": "Normalenform aus zwei Punkten",
+        "difficulty": 3,
+        "text": "Die Gerade geht durch $A({x1}|{y1})$ und $B({x2}|{y2})$. Mit $\\vec n = ({dy};\\ {ndx})$ lautet sie ${dy:c}x {ndx:c+}y = c$. Bestimme $c$ und die Steigung $m$.",
+        "params": [
+         {
+          "name": "x1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "y1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "dx",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "dy",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "x2",
+          "expr": "x1+dx"
+         },
+         {
+          "name": "y2",
+          "expr": "y1+dy"
+         },
+         {
+          "name": "ndx",
+          "expr": "-dx"
+         },
+         {
+          "name": "c",
+          "expr": "dy*x1-dx*y1"
+         },
+         {
+          "name": "m",
+          "expr": "dy/dx"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "c",
+          "kind": "number",
+          "exprs": [
+           "c"
+          ],
+          "vars": [],
+          "display": "{c}"
+         },
+         {
+          "label": "m",
+          "kind": "number",
+          "exprs": [
+           "dy/dx"
+          ],
+          "vars": [],
+          "display": "{m:frac}"
+         }
+        ],
+        "hint": "Richtungsvektor $B - A$, dann vertauschen und ein Vorzeichen wechseln.",
+        "steps": [
+         "$\\vec d = B - A = ({dx};\\ {dy})$",
+         "$\\vec n = ({dy};\\ {ndx})$",
+         "$c = ({dy}) \\cdot ({x1}) + ({ndx}) \\cdot ({y1}) = {c}$",
+         "Kontrolle mit $B$: $({dy}) \\cdot ({x2}) + ({ndx}) \\cdot ({y2}) = {c}$",
+         "$m = {dy} / {dx} = {m:frac}$"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

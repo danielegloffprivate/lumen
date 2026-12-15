@@ -1,0 +1,2163 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Gleichförmige und gleichmässig beschleunigte Bewegung",
+  "emoji": "🏎️",
+  "summary": "Die Formeln der gleichförmigen ($s = v t + s_0$) und der gleichmässig beschleunigten geradlinigen Bewegung ($v = a t + v_0$, $s = \\frac{1}{2} a t^2 + v_0 t + s_0$) sicher anwenden: Anfahren, Bremsen, Treffpunkte, Diagramme.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Gleichförmige geradlinige Bewegungen – Schülerlexikon (Lernhelfer)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/physik-abitur/artikel/gleichfoermige-geradlinige-bewegungen"
+   },
+   {
+    "kind": "url",
+    "name": "Gleichmäßig beschleunigte geradlinige Bewegung – Schülerlexikon (Lernhelfer)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/physik-abitur/artikel/gleichmaessig-beschleunigte-geradlinige-bewegung"
+   },
+   {
+    "kind": "url",
+    "name": "Gleichmäßig beschleunigte Bewegung – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Gleichm%C3%A4%C3%9Fig_beschleunigte_Bewegung"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Bewegungsformeln der Kinematik",
+   "blocks": [
+    {
+     "title": "Gleichförmige Bewegung: konstantes Tempo",
+     "emoji": "🚆",
+     "lernziele": [
+      "physik-07"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Gleichförmige geradlinige Bewegungen (ganzer Artikel)"
+      },
+      {
+       "source": 2,
+       "location": "Abschnitt Geschwindigkeit-Zeit-Diagramm"
+      },
+      {
+       "source": 3,
+       "location": "Einleitung (Kraft null → gleichförmige Bewegung)"
+      }
+     ],
+     "overview": [
+      "Bei der **gleichförmigen** geradlinigen Bewegung fährt ein Körper auf einer Geraden mit konstanter Geschwindigkeit. Betrag und Richtung von $v$ ändern sich nicht.",
+      "Das Weg-Zeit-Gesetz lautet $s = v \\cdot t + s_0$. Dabei ist $s_0$ der **Anfangsweg** zur Zeit $t = 0$. Ist $s_0 = 0$, gilt einfach $s = v \\cdot t$.",
+      "Im $s$-$t$-Diagramm ergibt das eine **Gerade**. Sie schneidet die $s$-Achse bei $s_0$. Im $v$-$t$-Diagramm ist der Graph eine waagrechte Linie.",
+      "Wirkt auf einen Körper insgesamt keine Kraft, bewegt er sich gleichförmig."
+     ],
+     "intro": {
+      "hook": "Ein Koffer auf dem Förderband am Flughafen: Jede Sekunde legt er genau gleich viel Weg zurück.",
+      "why": "Die gleichförmige Bewegung ist der einfachste Bewegungstyp. Viele Kinematik-Aufgaben bauen auf $s = v \\cdot t$ auf.",
+      "goals": [
+       "Du kannst erkennen, wann eine Bewegung gleichförmig ist.",
+       "Du kannst $s = v \\cdot t + s_0$ nach $s$, $v$ oder $t$ auflösen und anwenden.",
+       "Du kannst das $s$-$t$-Diagramm einer gleichförmigen Bewegung deuten."
+      ]
+     },
+     "keyPoints": [
+      "Gleichförmig heisst: $v$ = konstant (Betrag und Richtung).",
+      "Weg-Zeit-Gesetz: $s = v \\cdot t + s_0$; mit $s_0 = 0$: $s = v \\cdot t$.",
+      "Umgestellt: $v = \\frac{s}{t}$ und $t = \\frac{s}{v}$ (für $s_0 = 0$).",
+      "$s$-$t$-Diagramm: Gerade, Achsenabschnitt $s_0$, Steigung $v$.",
+      "$v$-$t$-Diagramm: waagrechte Linie, die Beschleunigung ist null.",
+      "Beispiele: Zug auf gerader Strecke, Koffer auf Förderband, Person auf Rolltreppe, Flugzeug im Geradeausflug."
+     ],
+     "examples": [
+      {
+       "concept": "Zug",
+       "example": "Ein Zug fährt mit $25\\,\\mathrm{m/s}$ geradeaus. In $40\\,\\mathrm{s}$ schafft er $s = 25 \\cdot 40 = 1000\\,\\mathrm{m}$."
+      },
+      {
+       "concept": "Förderband",
+       "example": "Ein Koffer wandert in $8\\,\\mathrm{s}$ genau $12\\,\\mathrm{m}$ weit: $v = \\frac{12}{8} = 1{,}5\\,\\mathrm{m/s}$."
+      },
+      {
+       "concept": "Rolltreppe",
+       "example": "Eine Rolltreppe ist $15\\,\\mathrm{m}$ lang und fährt mit $0{,}5\\,\\mathrm{m/s}$. Die Fahrt dauert $t = \\frac{15}{0{,}5} = 30\\,\\mathrm{s}$."
+      },
+      {
+       "concept": "Anfangsweg",
+       "example": "Ein Velo ist bei $t = 0$ schon $200\\,\\mathrm{m}$ vom Start weg und fährt mit $15\\,\\mathrm{m/s}$. Nach $12\\,\\mathrm{s}$: $s = 15 \\cdot 12 + 200 = 380\\,\\mathrm{m}$."
+      },
+      {
+       "concept": "s-t-Diagramm",
+       "example": "Die Gerade des Velos beginnt bei $s_0 = 200\\,\\mathrm{m}$ auf der $s$-Achse. Je steiler sie ist, desto grösser ist $v$."
+      }
+     ],
+     "story": {
+      "title": "Ein Tag am Bahnhof",
+      "setting": "Du jobbst einen Tag lang am Hauptbahnhof und musst ständig Zeiten und Wege abschätzen.",
+      "ending": "Am Abend merkst du: Mit $s = v \\cdot t + s_0$ hast du jede Frage gelöst.",
+      "scenes": [
+       {
+        "heading": "Welche Bewegung?",
+        "narration": [
+         "Du beobachtest einen Zug, der auf gerader Strecke immer gleich schnell fährt. Daneben fährt ein Zug gerade an und wird schneller."
+        ],
+        "challenge": {
+         "prompt": "Welcher Zug bewegt sich gleichförmig?",
+         "options": [
+          "Der anfahrende Zug",
+          "Der Zug mit konstantem Tempo auf gerader Strecke",
+          "Beide"
+         ],
+         "answer": 1,
+         "explain": "Gleichförmig heisst: $v$ ist konstant. Der anfahrende Zug wird schneller, also nicht gleichförmig.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Förderband",
+        "narration": [
+         "Ein Koffer legt auf dem Band in $4\\,\\mathrm{s}$ genau $6\\,\\mathrm{m}$ zurück. Also ist $v = \\frac{6}{4} = 1{,}5\\,\\mathrm{m/s}$.",
+         "Ein zweites Band ist schneller: Ein Paket fährt in $5\\,\\mathrm{s}$ genau $10\\,\\mathrm{m}$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die Geschwindigkeit des Pakets in m/s?",
+         "options": [],
+         "answer": -1,
+         "explain": "$v = \\frac{s}{t} = \\frac{10\\,\\mathrm{m}}{5\\,\\mathrm{s}} = 2\\,\\mathrm{m/s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Rolltreppe",
+        "narration": [
+         "Eine Rolltreppe fährt mit $0{,}5\\,\\mathrm{m/s}$. Für $10\\,\\mathrm{m}$ braucht sie $t = \\frac{10}{0{,}5} = 20\\,\\mathrm{s}$.",
+         "Die lange Rolltreppe zum Untergeschoss ist $24\\,\\mathrm{m}$ lang und genauso schnell."
+        ],
+        "challenge": {
+         "prompt": "Wie viele Sekunden dauert die Fahrt auf der langen Rolltreppe?",
+         "options": [],
+         "answer": -1,
+         "explain": "$t = \\frac{s}{v} = \\frac{24}{0{,}5} = 48\\,\\mathrm{s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "48"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Güterzug mit Vorsprung",
+        "narration": [
+         "Ein Güterzug ist bei $t = 0$ schon $300\\,\\mathrm{m}$ hinter dem Signal. Er fährt gleichförmig mit $20\\,\\mathrm{m/s}$ weiter.",
+         "Jetzt brauchst du das Gesetz mit Anfangsweg: $s = v \\cdot t + s_0$. Nach $10\\,\\mathrm{s}$ wären das $20 \\cdot 10 + 300 = 500\\,\\mathrm{m}$."
+        ],
+        "challenge": {
+         "prompt": "Wie weit (in m) ist der Zug nach $30\\,\\mathrm{s}$ vom Signal entfernt?",
+         "options": [],
+         "answer": -1,
+         "explain": "$s = 20 \\cdot 30 + 300 = 600 + 300 = 900\\,\\mathrm{m}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "900"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Diagramm",
+        "narration": [
+         "Dein Chef zeigt dir das $s$-$t$-Diagramm des Güterzugs. Es ist eine Gerade, die nicht im Ursprung beginnt."
+        ],
+        "challenge": {
+         "prompt": "Wo schneidet die Gerade die $s$-Achse?",
+         "options": [
+          "Bei $s = 0$",
+          "Bei $s_0 = 300\\,\\mathrm{m}$",
+          "Bei $s = 20\\,\\mathrm{m}$"
+         ],
+         "answer": 1,
+         "explain": "Der Achsenabschnitt ist der Anfangsweg $s_0$, hier $300\\,\\mathrm{m}$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Gleichförmige Bewegung",
+       "definition": "Bewegung mit konstanter Geschwindigkeit (Betrag und Richtung)."
+      },
+      {
+       "term": "Geradlinig",
+       "definition": "Der Körper bewegt sich auf einer geraden Bahn."
+      },
+      {
+       "term": "Geschwindigkeit $v$",
+       "definition": "Weg pro Zeit; bei der gleichförmigen Bewegung konstant."
+      },
+      {
+       "term": "Anfangsweg $s_0$",
+       "definition": "Der Weg, den der Körper zur Zeit $t = 0$ schon hat."
+      },
+      {
+       "term": "Weg-Zeit-Gesetz",
+       "definition": "Gibt den Weg in Abhängigkeit von der Zeit an: $s = v \\cdot t + s_0$."
+      },
+      {
+       "term": "$s$-$t$-Diagramm",
+       "definition": "Weg-Zeit-Diagramm; bei gleichförmiger Bewegung eine Gerade."
+      },
+      {
+       "term": "$v$-$t$-Diagramm",
+       "definition": "Geschwindigkeit-Zeit-Diagramm; bei gleichförmiger Bewegung eine waagrechte Linie."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Bei einer gleichförmigen Bewegung ist die Geschwindigkeit konstant.",
+       "isTrue": true,
+       "explain": "Genau das ist die Definition."
+      },
+      {
+       "statement": "Im $s$-$t$-Diagramm einer gleichförmigen Bewegung entsteht eine Parabel.",
+       "isTrue": false,
+       "explain": "Es entsteht eine Gerade. Die Parabel gehört zur beschleunigten Bewegung."
+      },
+      {
+       "statement": "Ist $s_0 \\neq 0$, schneidet die Gerade im $s$-$t$-Diagramm die $s$-Achse bei $s_0$.",
+       "isTrue": true,
+       "explain": "Bei $t = 0$ gilt $s = s_0$."
+      },
+      {
+       "statement": "Ein Koffer auf einem Förderband ist ein Beispiel für eine gleichförmige Bewegung.",
+       "isTrue": true,
+       "explain": "Das Band läuft mit konstantem Tempo geradeaus."
+      },
+      {
+       "statement": "Bei der gleichförmigen Bewegung ist die Beschleunigung konstant und ungleich null.",
+       "isTrue": false,
+       "explain": "Die Beschleunigung ist null, sonst würde sich $v$ ändern."
+      },
+      {
+       "statement": "Aus $s = v \\cdot t$ folgt $t = \\frac{s}{v}$.",
+       "isTrue": true,
+       "explain": "Man teilt beide Seiten durch $v$."
+      },
+      {
+       "statement": "Im $v$-$t$-Diagramm ist eine gleichförmige Bewegung eine steigende Gerade.",
+       "isTrue": false,
+       "explain": "Sie ist eine waagrechte Linie, weil $v$ konstant ist."
+      },
+      {
+       "statement": "Wirkt auf einen Körper insgesamt keine Kraft, bewegt er sich gleichförmig.",
+       "isTrue": true,
+       "explain": "Resultierende Kraft null bedeutet keine Beschleunigung."
+      },
+      {
+       "statement": "Eine Gerade im $s$-$t$-Diagramm ist umso flacher, je schneller der Körper ist.",
+       "isTrue": false,
+       "explain": "Umgekehrt: Die Steigung ist $v$. Schneller heisst steiler."
+      },
+      {
+       "statement": "Bei $s_0 = 0$ vereinfacht sich das Gesetz zu $s = v \\cdot t$.",
+       "isTrue": true,
+       "explain": "Der Summand $s_0$ fällt weg."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Grösse ist bei der gleichförmigen Bewegung konstant?",
+       "options": [
+        "Der Weg",
+        "Die Geschwindigkeit",
+        "Die Zeit",
+        "Der Anfangsweg wächst"
+       ],
+       "answer": 1,
+       "explain": "$v$ = konstant ist die Definition."
+      },
+      {
+       "question": "Ein Auto fährt $3\\,\\mathrm{min}$ lang mit $20\\,\\mathrm{m/s}$. Welchen Weg legt es zurück?",
+       "options": [
+        "$60\\,\\mathrm{m}$",
+        "$600\\,\\mathrm{m}$",
+        "$3600\\,\\mathrm{m}$",
+        "$1200\\,\\mathrm{m}$"
+       ],
+       "answer": 2,
+       "explain": "$3\\,\\mathrm{min} = 180\\,\\mathrm{s}$, also $s = 20 \\cdot 180 = 3600\\,\\mathrm{m}$."
+      },
+      {
+       "question": "Wie lautet das Weg-Zeit-Gesetz mit Anfangsweg?",
+       "options": [
+        "$s = v \\cdot t + s_0$",
+        "$s = \\frac{v}{t} + s_0$",
+        "$s = v \\cdot t - s_0$",
+        "$s = v + t \\cdot s_0$"
+       ],
+       "answer": 0,
+       "explain": "Zum Weg $v \\cdot t$ kommt der Anfangsweg $s_0$ dazu."
+      },
+      {
+       "question": "Ein Läufer schafft $100\\,\\mathrm{m}$ in $20\\,\\mathrm{s}$ mit konstantem Tempo. Wie gross ist $v$?",
+       "options": [
+        "$2\\,\\mathrm{m/s}$",
+        "$20\\,\\mathrm{m/s}$",
+        "$5\\,\\mathrm{m/s}$",
+        "$0{,}2\\,\\mathrm{m/s}$"
+       ],
+       "answer": 2,
+       "explain": "$v = \\frac{100}{20} = 5\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Was zeigt die Steigung im $s$-$t$-Diagramm?",
+       "options": [
+        "Den Anfangsweg",
+        "Die Zeit",
+        "Die Beschleunigung",
+        "Die Geschwindigkeit"
+       ],
+       "answer": 3,
+       "explain": "Steigung = Weg pro Zeit = $v$."
+      },
+      {
+       "question": "Welches Beispiel ist KEINE gleichförmige Bewegung?",
+       "options": [
+        "Person auf Rolltreppe",
+        "Auto, das an der Ampel anfährt",
+        "Zug mit konstantem Tempo geradeaus",
+        "Koffer auf Förderband"
+       ],
+       "answer": 1,
+       "explain": "Beim Anfahren nimmt $v$ zu."
+      },
+      {
+       "question": "Ein Schiff startet bei $s_0 = 50\\,\\mathrm{m}$ und fährt mit $4\\,\\mathrm{m/s}$. Wo ist es nach $25\\,\\mathrm{s}$?",
+       "options": [
+        "$100\\,\\mathrm{m}$",
+        "$150\\,\\mathrm{m}$",
+        "$125\\,\\mathrm{m}$",
+        "$200\\,\\mathrm{m}$"
+       ],
+       "answer": 1,
+       "explain": "$s = 4 \\cdot 25 + 50 = 150\\,\\mathrm{m}$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Bei der gleichförmigen Bewegung ist die ___ konstant.",
+       "answer": "Geschwindigkeit",
+       "hint": "Grösse $v$"
+      },
+      {
+       "sentence": "Die Grösse $s_0$ im Gesetz $s = v \\cdot t + s_0$ heisst ___.",
+       "answer": "Anfangsweg",
+       "hint": "Weg bei $t = 0$"
+      },
+      {
+       "sentence": "Im $s$-$t$-Diagramm ist der Graph eine ___.",
+       "answer": "Gerade",
+       "hint": "keine Kurve"
+      },
+      {
+       "sentence": "Im $v$-$t$-Diagramm ist der Graph eine ___ Linie.",
+       "answer": "waagrechte",
+       "hint": "parallel zur Zeitachse"
+      },
+      {
+       "sentence": "Die Steigung der Geraden im $s$-$t$-Diagramm ist die ___.",
+       "answer": "Geschwindigkeit",
+       "hint": "$v$"
+      },
+      {
+       "sentence": "Die Zeit berechnet man, indem man den Weg durch die ___ teilt.",
+       "answer": "Geschwindigkeit",
+       "hint": "$t = s / v$"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte zum Lösen einer Aufgabe mit $s = v \\cdot t + s_0$.",
+       "items": [
+        "Gegebene Grössen notieren",
+        "Einheiten angleichen (z. B. min in s)",
+        "Formel nach der gesuchten Grösse umstellen",
+        "Werte einsetzen und ausrechnen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Zug fährt gleichförmig mit $30\\,\\mathrm{m/s}$. Wie lange braucht er für $4{,}5\\,\\mathrm{km}$?",
+       "options": [
+        "$150\\,\\mathrm{s}$",
+        "$135\\,\\mathrm{s}$",
+        "$15\\,\\mathrm{s}$",
+        "$1500\\,\\mathrm{s}$"
+       ],
+       "answer": 0,
+       "explain": "$t = \\frac{4500}{30} = 150\\,\\mathrm{s}$."
+      },
+      {
+       "question": "Ein Velo ist bei $t=0$ bei $s_0 = 120\\,\\mathrm{m}$ und erreicht nach $20\\,\\mathrm{s}$ die Stelle $s = 320\\,\\mathrm{m}$. Wie gross ist $v$?",
+       "options": [
+        "$16\\,\\mathrm{m/s}$",
+        "$6\\,\\mathrm{m/s}$",
+        "$10\\,\\mathrm{m/s}$",
+        "$22\\,\\mathrm{m/s}$"
+       ],
+       "answer": 2,
+       "explain": "$v = \\frac{s - s_0}{t} = \\frac{200}{20} = 10\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Auto A startet bei $s = 0$ mit $20\\,\\mathrm{m/s}$. Auto B fährt ihm gleichzeitig von $s = 300\\,\\mathrm{m}$ mit $10\\,\\mathrm{m/s}$ entgegen. Wann treffen sie sich?",
+       "options": [
+        "Nach $30\\,\\mathrm{s}$",
+        "Nach $15\\,\\mathrm{s}$",
+        "Nach $10\\,\\mathrm{s}$",
+        "Nach $20\\,\\mathrm{s}$"
+       ],
+       "answer": 2,
+       "explain": "$20t = 300 - 10t$, also $30t = 300$ und $t = 10\\,\\mathrm{s}$."
+      },
+      {
+       "question": "Wo treffen sich die beiden Autos aus der vorigen Aufgabe?",
+       "options": [
+        "Bei $s = 100\\,\\mathrm{m}$",
+        "Bei $s = 200\\,\\mathrm{m}$",
+        "Bei $s = 150\\,\\mathrm{m}$",
+        "Bei $s = 300\\,\\mathrm{m}$"
+       ],
+       "answer": 1,
+       "explain": "$s = 20 \\cdot 10 = 200\\,\\mathrm{m}$; Probe: $300 - 10 \\cdot 10 = 200\\,\\mathrm{m}$."
+      },
+      {
+       "question": "Zwei Geraden im $s$-$t$-Diagramm: A ist steiler als B. Was folgt?",
+       "options": [
+        "A hat den grösseren Anfangsweg",
+        "A ist schneller",
+        "B ist schneller",
+        "Beide gleich schnell"
+       ],
+       "answer": 1,
+       "explain": "Die Steigung ist die Geschwindigkeit."
+      },
+      {
+       "question": "Eine Rolltreppe ($0{,}5\\,\\mathrm{m/s}$) braucht $36\\,\\mathrm{s}$. Wie lang ist sie?",
+       "options": [
+        "$72\\,\\mathrm{m}$",
+        "$18\\,\\mathrm{m}$",
+        "$36\\,\\mathrm{m}$",
+        "$9\\,\\mathrm{m}$"
+       ],
+       "answer": 1,
+       "explain": "$s = 0{,}5 \\cdot 36 = 18\\,\\mathrm{m}$."
+      },
+      {
+       "question": "Welche Aussage über eine gleichförmige geradlinige Bewegung stimmt?",
+       "options": [
+        "Nur der Betrag von $v$ ist konstant, die Richtung nicht",
+        "Betrag und Richtung von $v$ sind konstant",
+        "Die Beschleunigung nimmt gleichmässig zu",
+        "Der Weg ist konstant"
+       ],
+       "answer": 1,
+       "explain": "Geradlinig und gleichförmig: Betrag und Richtung bleiben gleich."
+      },
+      {
+       "question": "Ein Flugzeug fliegt $2\\,\\mathrm{min}$ lang geradeaus und legt $30\\,\\mathrm{km}$ zurück. Wie gross ist $v$?",
+       "options": [
+        "$15\\,\\mathrm{m/s}$",
+        "$250\\,\\mathrm{m/s}$",
+        "$25\\,\\mathrm{m/s}$",
+        "$500\\,\\mathrm{m/s}$"
+       ],
+       "answer": 1,
+       "explain": "$v = \\frac{30000\\,\\mathrm{m}}{120\\,\\mathrm{s}} = 250\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Ein Läufer startet $40\\,\\mathrm{m}$ hinter der Startlinie ($s_0 = -40\\,\\mathrm{m}$) mit $8\\,\\mathrm{m/s}$. Wann überquert er die Linie $s = 0$?",
+       "options": [
+        "Nach $5\\,\\mathrm{s}$",
+        "Nach $4\\,\\mathrm{s}$",
+        "Nach $8\\,\\mathrm{s}$",
+        "Nach $320\\,\\mathrm{s}$"
+       ],
+       "answer": 0,
+       "explain": "$0 = 8t - 40$, also $t = 5\\,\\mathrm{s}$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Weg-Zeit-Gesetz mit Anfangsweg",
+        "latex": "s = v \\cdot t + s_0",
+        "explain": "Wenn der Körper bei $t = 0$ schon den Weg $s_0$ hat."
+       },
+       {
+        "name": "Weg-Zeit-Gesetz ohne Anfangsweg",
+        "latex": "s = v \\cdot t",
+        "explain": "Wenn die Bewegung bei $s = 0$ beginnt."
+       },
+       {
+        "name": "Geschwindigkeit",
+        "latex": "v = \\frac{s}{t}",
+        "explain": "Wenn Weg und Zeit gegeben sind und $v$ gesucht ist."
+       },
+       {
+        "name": "Zeit",
+        "latex": "t = \\frac{s}{v}",
+        "explain": "Wenn Weg und Geschwindigkeit gegeben sind und $t$ gesucht ist."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Weg des Zuges",
+        "problem": "Ein Zug fährt gleichförmig mit $v = 25\\,\\mathrm{m/s}$. Welchen Weg legt er in $t = 40\\,\\mathrm{s}$ zurück?",
+        "result": "$s = 1000\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "Gegeben sind $v$ und $t$, gesucht ist $s$; es gibt keinen Anfangsweg.",
+          "work": "s = v \\cdot t",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Werte einsetzen.",
+          "work": "s = 25\\,\\mathrm{m/s} \\cdot 40\\,\\mathrm{s}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausrechnen.",
+          "work": "s = 1000\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Wie viele Meter sind es?",
+           "kind": "number",
+           "exprs": [
+            "1000"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Tempo des Koffers",
+        "problem": "Ein Koffer fährt auf dem Förderband in $8\\,\\mathrm{s}$ genau $12\\,\\mathrm{m}$. Wie gross ist $v$?",
+        "result": "$v = 1{,}5\\,\\mathrm{m/s}$",
+        "steps": [
+         {
+          "explain": "$s = v \\cdot t$ nach $v$ umstellen: durch $t$ teilen.",
+          "work": "v = \\frac{s}{t}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen und rechnen.",
+          "work": "v = \\frac{12\\,\\mathrm{m}}{8\\,\\mathrm{s}} = 1{,}5\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Wie gross ist $v$ in m/s?",
+           "kind": "number",
+           "exprs": [
+            "1.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: $1{,}5 \\cdot 8 = 12$ stimmt.",
+          "work": "1{,}5 \\cdot 8 = 12",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Dauer der Rolltreppenfahrt",
+        "problem": "Eine Rolltreppe ist $15\\,\\mathrm{m}$ lang und fährt mit $0{,}5\\,\\mathrm{m/s}$. Wie lange dauert die Fahrt?",
+        "result": "$t = 30\\,\\mathrm{s}$",
+        "steps": [
+         {
+          "explain": "$s = v \\cdot t$ nach $t$ umstellen: durch $v$ teilen.",
+          "work": "t = \\frac{s}{v}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen und rechnen.",
+          "work": "t = \\frac{15}{0{,}5} = 30\\,\\mathrm{s}",
+          "check": {
+           "prompt": "Wie viele Sekunden?",
+           "kind": "number",
+           "exprs": [
+            "30"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: $0{,}5 \\cdot 30 = 15$ stimmt.",
+          "work": "0{,}5 \\cdot 30 = 15",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Mit Anfangsweg",
+        "problem": "Ein Velo ist bei $t = 0$ bei $s_0 = 200\\,\\mathrm{m}$ und fährt mit $15\\,\\mathrm{m/s}$. Wo ist es nach $12\\,\\mathrm{s}$? Wann erreicht es $s = 500\\,\\mathrm{m}$?",
+        "result": "$s = 380\\,\\mathrm{m}$; $t = 20\\,\\mathrm{s}$",
+        "steps": [
+         {
+          "explain": "Gesetz mit Anfangsweg verwenden.",
+          "work": "s = v \\cdot t + s_0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Für $t = 12\\,\\mathrm{s}$ einsetzen.",
+          "work": "s = 15 \\cdot 12 + 200 = 380\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Wo ist das Velo (in m)?",
+           "kind": "number",
+           "exprs": [
+            "380"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Für $s = 500\\,\\mathrm{m}$ nach $t$ auflösen: erst $s_0$ abziehen, dann durch $v$ teilen.",
+          "work": "t = \\frac{s - s_0}{v} = \\frac{500 - 200}{15}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausrechnen.",
+          "work": "t = \\frac{300}{15} = 20\\,\\mathrm{s}",
+          "check": {
+           "prompt": "Nach wie vielen Sekunden?",
+           "kind": "number",
+           "exprs": [
+            "20"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Treffpunkt zweier Autos",
+        "problem": "Auto A startet bei $s = 0$ mit $20\\,\\mathrm{m/s}$. Auto B fährt ihm gleichzeitig von $s = 300\\,\\mathrm{m}$ aus mit $10\\,\\mathrm{m/s}$ entgegen. Wann und wo treffen sie sich?",
+        "result": "$t = 10\\,\\mathrm{s}$, $s = 200\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "Für jedes Auto ein Weg-Zeit-Gesetz aufstellen. B fährt in die Gegenrichtung, darum bekommt seine Geschwindigkeit ein Minus.",
+          "work": "s_A = 20t, \\quad s_B = 300 - 10t",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Treffen heisst: gleicher Ort zur gleichen Zeit.",
+          "work": "20t = 300 - 10t",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach $t$ auflösen.",
+          "work": "30t = 300 \\Rightarrow t = 10\\,\\mathrm{s}",
+          "check": {
+           "prompt": "Nach wie vielen Sekunden?",
+           "kind": "number",
+           "exprs": [
+            "10"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ort berechnen und mit B prüfen.",
+          "work": "s_A = 20 \\cdot 10 = 200\\,\\mathrm{m}, \\; s_B = 300 - 100 = 200\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Bei wie vielen Metern?",
+           "kind": "number",
+           "exprs": [
+            "200"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Weg berechnen",
+        "skill": "s = v·t",
+        "difficulty": 1,
+        "text": "Ein Körper bewegt sich gleichförmig mit $v = {v}$ m/s. Welchen Weg (in m) legt er in $t = {t}$ s zurück?",
+        "params": [
+         {
+          "name": "v",
+          "min": 2,
+          "max": 30,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 2,
+          "max": 60,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "v*t"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "s",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Benutze $s = v \\cdot t$.",
+        "steps": [
+         "$s = v \\cdot t$",
+         "$s = {v} \\cdot {t}$",
+         "$s = {s}$ m"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Geschwindigkeit berechnen",
+        "skill": "v = s/t",
+        "difficulty": 1,
+        "text": "Ein Koffer fährt auf einem Förderband gleichförmig $s = {s}$ m in $t = {t}$ s. Wie gross ist $v$ (in m/s)?",
+        "params": [
+         {
+          "name": "v0",
+          "min": 1,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "v0*t"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "v0"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Stelle $s = v \\cdot t$ nach $v$ um.",
+        "steps": [
+         "$v = \\frac{s}{t}$",
+         "$v = \\frac{{s}}{{t}}$",
+         "$v = {v0}$ m/s"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Zeit berechnen",
+        "skill": "t = s/v",
+        "difficulty": 1,
+        "text": "Ein Zug fährt gleichförmig mit $v = {v}$ m/s. Wie lange (in s) braucht er für $s = {s}$ m?",
+        "params": [
+         {
+          "name": "t0",
+          "min": 2,
+          "max": 60,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v",
+          "min": 2,
+          "max": 25,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "v*t0"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "t",
+          "kind": "number",
+          "exprs": [
+           "t0"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Stelle $s = v \\cdot t$ nach $t$ um.",
+        "steps": [
+         "$t = \\frac{s}{v}$",
+         "$t = \\frac{{s}}{{v}}$",
+         "$t = {t0}$ s"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Ort mit Anfangsweg",
+        "skill": "s = v·t + s0",
+        "difficulty": 2,
+        "text": "Ein Velo ist bei $t = 0$ bei $s_0 = {s0}$ m und fährt gleichförmig mit $v = {v}$ m/s. Wo ist es (in m) nach $t = {t}$ s?",
+        "params": [
+         {
+          "name": "s0",
+          "min": 50,
+          "max": 500,
+          "step": 50,
+          "exclude": []
+         },
+         {
+          "name": "v",
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 2,
+          "max": 30,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "v*t+s0"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "s",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Benutze $s = v \\cdot t + s_0$.",
+        "steps": [
+         "$s = v \\cdot t + s_0$",
+         "$s = {v} \\cdot {t} + {s0}$",
+         "$s = {=v*t} + {s0} = {s}$ m"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Zeit bis zu einem Ort",
+        "skill": "t = (s − s0)/v",
+        "difficulty": 2,
+        "text": "Ein Läufer ist bei $t = 0$ bei $s_0 = {s0}$ m und läuft gleichförmig mit $v = {v}$ m/s. Wann (in s) erreicht er $s = {s}$ m?",
+        "params": [
+         {
+          "name": "s0",
+          "min": 10,
+          "max": 200,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "v",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t0",
+          "min": 5,
+          "max": 40,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "v*t0+s0"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "t",
+          "kind": "number",
+          "exprs": [
+           "t0"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Ziehe zuerst $s_0$ ab, teile dann durch $v$.",
+        "steps": [
+         "$s = v \\cdot t + s_0 \\Rightarrow t = \\frac{s - s_0}{v}$",
+         "$t = \\frac{{s} - {s0}}{{v}} = \\frac{{=s-s0}}{{v}}$",
+         "$t = {t0}$ s"
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Treffpunkt im Gegenverkehr",
+        "skill": "zwei Weg-Zeit-Gesetze gleichsetzen",
+        "difficulty": 3,
+        "text": "Auto A startet bei $s = 0$ mit ${vA}$ m/s. Gleichzeitig fährt Auto B ihm von $s = {d}$ m aus mit ${vB}$ m/s entgegen. Nach wie vielen Sekunden treffen sie sich, und an welchem Ort (in m)?",
+        "params": [
+         {
+          "name": "tm",
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "vA",
+          "min": 5,
+          "max": 30,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "vB",
+          "min": 5,
+          "max": 30,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "d",
+          "expr": "(vA+vB)*tm"
+         },
+         {
+          "name": "sm",
+          "expr": "vA*tm"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "t",
+          "kind": "number",
+          "exprs": [
+           "tm"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "s",
+          "kind": "number",
+          "exprs": [
+           "sm"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Stelle für beide Autos $s(t)$ auf; B bekommt ein Minus, weil es entgegenkommt.",
+        "steps": [
+         "$s_A = {vA}t$, $\\; s_B = {d} - {vB}t$",
+         "Treffen: ${vA}t = {d} - {vB}t$",
+         "${=vA+vB}t = {d} \\Rightarrow t = {tm}$ s",
+         "$s = {vA} \\cdot {tm} = {sm}$ m"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Gleichmässig beschleunigte Bewegung",
+     "emoji": "🚗",
+     "lernziele": [
+      "physik-07"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Gleichmässig beschleunigte geradlinige Bewegung (Gesetze, Diagramme)"
+      },
+      {
+       "source": 3,
+       "location": "Abschnitte Definition, Eindimensionale Bewegung, Beispiele"
+      }
+     ],
+     "overview": [
+      "Bei der **gleichmässig beschleunigten** Bewegung ändert sich die Geschwindigkeit in gleichen Zeitabschnitten um gleich viel. Die Beschleunigung $a$ ist konstant.",
+      "Das passiert, wenn auf einen Körper eine **konstante** resultierende Kraft wirkt. Beispiele: freier Fall, ein Auto, das gleichmässig anfährt oder bremst, ein Flugzeug beim Start.",
+      "Allgemeine Gesetze: $v = a \\cdot t + v_0$ und $s = \\frac{1}{2} a t^2 + v_0 t + s_0$. Startet der Körper aus der Ruhe bei $s = 0$, bleiben $v = a t$ und $s = \\frac{1}{2} a t^2$.",
+      "Ohne $a$ gilt (aus der Ruhe) $s = \\frac{1}{2} v t$. Ohne $t$ gilt $s = \\frac{v^2}{2a}$ bzw. $v = \\sqrt{2 a s}$.",
+      "Beim **Bremsen** zeigt $a$ gegen die Bewegung. Dann schreibt man $v = v_0 - a t$."
+     ],
+     "intro": {
+      "hook": "Ein Flugzeug auf der Startbahn: Jede Sekunde wird es um denselben Betrag schneller, bis es abhebt.",
+      "why": "Anfahren, Bremsen und Fallen sind Standardaufgaben. Mit wenigen Formeln löst du sie alle.",
+      "goals": [
+       "Du kannst $v = a t + v_0$ und $s = \\frac{1}{2} a t^2 + v_0 t + s_0$ anwenden.",
+       "Du kannst die passende Formel wählen, wenn $a$ oder $t$ nicht gegeben ist.",
+       "Du kannst Bremsvorgänge mit $v = v_0 - a t$ berechnen.",
+       "Du kannst $v$-$t$-Diagramme deuten: Steigung = $a$, Fläche = Weg."
+      ]
+     },
+     "keyPoints": [
+      "Gleichmässig beschleunigt: $a$ = konstant; $v$ ändert sich in gleichen Zeiten um gleich viel.",
+      "Geschwindigkeit: $v = a t + v_0$ (aus der Ruhe: $v = a t$, also $a = \\frac{v}{t}$).",
+      "Weg: $s = \\frac{1}{2} a t^2 + v_0 t + s_0$ (aus der Ruhe: $s = \\frac{1}{2} a t^2$).",
+      "Aus der Ruhe ohne $a$: $s = \\frac{1}{2} v t$; ohne $t$: $s = \\frac{v^2}{2a}$, $v = \\sqrt{2as}$.",
+      "Bremsen: Richtung von $a$ entgegen $v$, darum Minus: $v = v_0 - a t$.",
+      "$v$-$t$-Diagramm: schräge Gerade; Steigung = $a$, Fläche unter dem Graphen = Weg. $s$-$t$-Diagramm: Steigung = $v$."
+     ],
+     "examples": [
+      {
+       "concept": "Anfahren",
+       "example": "Ein Auto fährt aus dem Stand mit $a = 2\\,\\mathrm{m/s^2}$ an. Nach $5\\,\\mathrm{s}$: $v = 10\\,\\mathrm{m/s}$ und $s = \\frac{1}{2} \\cdot 2 \\cdot 5^2 = 25\\,\\mathrm{m}$."
+      },
+      {
+       "concept": "Flugzeugstart",
+       "example": "Ein Flugzeug erreicht aus dem Stand in $40\\,\\mathrm{s}$ die Geschwindigkeit $80\\,\\mathrm{m/s}$: $a = 2\\,\\mathrm{m/s^2}$, Rollstrecke $s = \\frac{1}{2} \\cdot 80 \\cdot 40 = 1600\\,\\mathrm{m}$."
+      },
+      {
+       "concept": "Formel ohne Zeit",
+       "example": "Mit $a = 4\\,\\mathrm{m/s^2}$ aus dem Stand auf $20\\,\\mathrm{m/s}$: $s = \\frac{20^2}{2 \\cdot 4} = 50\\,\\mathrm{m}$."
+      },
+      {
+       "concept": "Mit Anfangsgeschwindigkeit",
+       "example": "$v_0 = 10\\,\\mathrm{m/s}$, $a = 3\\,\\mathrm{m/s^2}$, $t = 4\\,\\mathrm{s}$: $v = 22\\,\\mathrm{m/s}$ und $s = 24 + 40 = 64\\,\\mathrm{m}$."
+      },
+      {
+       "concept": "Bremsen",
+       "example": "Ein Auto mit $20\\,\\mathrm{m/s}$ bremst mit $4\\,\\mathrm{m/s^2}$: Es steht nach $t = \\frac{20}{4} = 5\\,\\mathrm{s}$."
+      },
+      {
+       "concept": "Freier Fall",
+       "example": "Ohne Luftwiderstand wird ein fallender Körper gleichmässig nach unten beschleunigt."
+      }
+     ],
+     "story": {
+      "title": "Fahrstunde",
+      "setting": "Du hast deine erste Fahrstunde auf einem leeren Übungsplatz. Dein Fahrlehrer liebt Physik.",
+      "ending": "Nach der Stunde weisst du: Anfahren und Bremsen sind nur $v = a t + v_0$ und $s = \\frac{1}{2} a t^2 + v_0 t$.",
+      "scenes": [
+       {
+        "heading": "Gleich viel schneller",
+        "narration": [
+         "Du gibst gleichmässig Gas. Der Tacho zeigt nach jeder Sekunde $2\\,\\mathrm{m/s}$ mehr an.",
+         "Der Fahrlehrer sagt: «Das ist eine konstante Beschleunigung, $a = 2\\,\\mathrm{m/s^2}$.»"
+        ],
+        "challenge": {
+         "prompt": "Was bedeutet $a = 2\\,\\mathrm{m/s^2}$?",
+         "options": [
+          "Du fährst konstant $2\\,\\mathrm{m/s}$",
+          "Deine Geschwindigkeit wächst pro Sekunde um $2\\,\\mathrm{m/s}$",
+          "Du legst pro Sekunde $2\\,\\mathrm{m}$ zurück"
+         ],
+         "answer": 1,
+         "explain": "Beschleunigung ist die Geschwindigkeitsänderung pro Zeit.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Tempo nach dem Anfahren",
+        "narration": [
+         "Aus dem Stand gilt $v = a t$. Mit $a = 2\\,\\mathrm{m/s^2}$ hast du nach $3\\,\\mathrm{s}$ schon $6\\,\\mathrm{m/s}$.",
+         "Du gibst weiter gleichmässig Gas, insgesamt $6\\,\\mathrm{s}$ lang."
+        ],
+        "challenge": {
+         "prompt": "Wie schnell (in m/s) bist du nach $6\\,\\mathrm{s}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$v = a t = 2 \\cdot 6 = 12\\,\\mathrm{m/s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "12"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wie weit?",
+        "narration": [
+         "Aus dem Stand gilt $s = \\frac{1}{2} a t^2$. Nach $3\\,\\mathrm{s}$ sind das $\\frac{1}{2} \\cdot 2 \\cdot 9 = 9\\,\\mathrm{m}$.",
+         "Achtung: Die Zeit geht **quadratisch** ein."
+        ],
+        "challenge": {
+         "prompt": "Welchen Weg (in m) hast du nach $6\\,\\mathrm{s}$ zurückgelegt?",
+         "options": [],
+         "answer": -1,
+         "explain": "$s = \\frac{1}{2} \\cdot 2 \\cdot 6^2 = 36\\,\\mathrm{m}$. Doppelte Zeit gibt vierfachen Weg.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "36"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Schon in Fahrt",
+        "narration": [
+         "Jetzt rollst du schon mit $v_0 = 5\\,\\mathrm{m/s}$ und beschleunigst mit $a = 1\\,\\mathrm{m/s^2}$.",
+         "Es gilt $v = a t + v_0$. Nach $2\\,\\mathrm{s}$: $v = 2 + 5 = 7\\,\\mathrm{m/s}$."
+        ],
+        "challenge": {
+         "prompt": "Wie schnell (in m/s) bist du nach $10\\,\\mathrm{s}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$v = 1 \\cdot 10 + 5 = 15\\,\\mathrm{m/s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "15"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Vollbremsung",
+        "narration": [
+         "Ein Ball rollt auf den Platz. Du fährst $12\\,\\mathrm{m/s}$ und bremst gleichmässig mit $a = 4\\,\\mathrm{m/s^2}$.",
+         "Beim Bremsen gilt $v = v_0 - a t$. Stillstand heisst $v = 0$. Bei $8\\,\\mathrm{m/s}$ und $a = 4\\,\\mathrm{m/s^2}$ wären das $2\\,\\mathrm{s}$."
+        ],
+        "challenge": {
+         "prompt": "Nach wie vielen Sekunden stehst du?",
+         "options": [],
+         "answer": -1,
+         "explain": "$0 = 12 - 4t \\Rightarrow t = 3\\,\\mathrm{s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "3"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Diagramm",
+        "narration": [
+         "Zu Hause zeichnest du dein $v$-$t$-Diagramm vom Anfahren: eine schräge Gerade durch den Ursprung."
+        ],
+        "challenge": {
+         "prompt": "Was gibt die Fläche unter dieser Geraden an?",
+         "options": [
+          "Die Beschleunigung",
+          "Den zurückgelegten Weg",
+          "Die Endgeschwindigkeit"
+         ],
+         "answer": 1,
+         "explain": "Im $v$-$t$-Diagramm ist die Fläche der Weg, die Steigung die Beschleunigung.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Beschleunigung $a$",
+       "definition": "Änderung der Geschwindigkeit pro Zeit; Einheit $\\mathrm{m/s^2}$."
+      },
+      {
+       "term": "Gleichmässig beschleunigte Bewegung",
+       "definition": "Bewegung mit konstanter Beschleunigung (Betrag und Richtung)."
+      },
+      {
+       "term": "Anfangsgeschwindigkeit $v_0$",
+       "definition": "Geschwindigkeit zur Zeit $t = 0$."
+      },
+      {
+       "term": "Anfangsweg $s_0$",
+       "definition": "Weg bzw. Ort zur Zeit $t = 0$."
+      },
+      {
+       "term": "Geschwindigkeit-Zeit-Gesetz",
+       "definition": "$v = a t + v_0$."
+      },
+      {
+       "term": "Weg-Zeit-Gesetz",
+       "definition": "$s = \\frac{1}{2} a t^2 + v_0 t + s_0$."
+      },
+      {
+       "term": "Bremsen",
+       "definition": "Beschleunigung entgegen der Bewegungsrichtung; man schreibt $v = v_0 - a t$."
+      },
+      {
+       "term": "Freier Fall",
+       "definition": "Fall ohne Luftwiderstand; ein Beispiel für gleichmässig beschleunigte Bewegung."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Bei der gleichmässig beschleunigten Bewegung ist die Beschleunigung konstant.",
+       "isTrue": true,
+       "explain": "Das ist die Definition."
+      },
+      {
+       "statement": "Aus der Ruhe gilt $s = \\frac{1}{2} a t^2$.",
+       "isTrue": true,
+       "explain": "Mit $v_0 = 0$ und $s_0 = 0$ bleibt nur dieser Term."
+      },
+      {
+       "statement": "Verdoppelt man die Zeit, verdoppelt sich (aus der Ruhe) auch der Weg.",
+       "isTrue": false,
+       "explain": "Der Weg wächst mit $t^2$: doppelte Zeit gibt vierfachen Weg."
+      },
+      {
+       "statement": "Im $v$-$t$-Diagramm ist die Steigung die Beschleunigung.",
+       "isTrue": true,
+       "explain": "Steigung = Geschwindigkeitsänderung pro Zeit."
+      },
+      {
+       "statement": "Die Fläche unter dem $v$-$t$-Graphen ist die Beschleunigung.",
+       "isTrue": false,
+       "explain": "Die Fläche ist der zurückgelegte Weg."
+      },
+      {
+       "statement": "Ein konstant bremsendes Auto führt eine gleichmässig beschleunigte Bewegung aus.",
+       "isTrue": true,
+       "explain": "Die Beschleunigung ist konstant, nur entgegen der Bewegung."
+      },
+      {
+       "statement": "Eine konstante resultierende Kraft führt zu einer gleichförmigen Bewegung.",
+       "isTrue": false,
+       "explain": "Konstante Kraft gibt konstante Beschleunigung. Gleichförmig ist die Bewegung bei Kraft null."
+      },
+      {
+       "statement": "Aus der Ruhe gilt $v = \\sqrt{2 a s}$.",
+       "isTrue": true,
+       "explain": "Das folgt aus $s = \\frac{v^2}{2a}$."
+      },
+      {
+       "statement": "Die Formel $s = \\frac{1}{2} v t$ enthält die Beschleunigung.",
+       "isTrue": false,
+       "explain": "Sie kommt ohne $a$ aus; man setzt $a = \\frac{v}{t}$ in $s = \\frac{1}{2} a t^2$ ein."
+      },
+      {
+       "statement": "Beim Bremsen gilt $v = v_0 + a t$ mit positivem $a$ in Fahrtrichtung.",
+       "isTrue": false,
+       "explain": "Beim Bremsen zeigt $a$ gegen die Fahrtrichtung: $v = v_0 - a t$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Ein Auto beschleunigt aus dem Stand $4\\,\\mathrm{s}$ lang mit $3\\,\\mathrm{m/s^2}$. Wie schnell ist es?",
+       "options": [
+        "$7\\,\\mathrm{m/s}$",
+        "$12\\,\\mathrm{m/s}$",
+        "$24\\,\\mathrm{m/s}$",
+        "$0{,}75\\,\\mathrm{m/s}$"
+       ],
+       "answer": 1,
+       "explain": "$v = a t = 3 \\cdot 4 = 12\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Welchen Weg legt dieses Auto dabei zurück?",
+       "options": [
+        "$12\\,\\mathrm{m}$",
+        "$48\\,\\mathrm{m}$",
+        "$6\\,\\mathrm{m}$",
+        "$24\\,\\mathrm{m}$"
+       ],
+       "answer": 3,
+       "explain": "$s = \\frac{1}{2} \\cdot 3 \\cdot 4^2 = 24\\,\\mathrm{m}$; Probe: $\\frac{1}{2} \\cdot 12 \\cdot 4 = 24$."
+      },
+      {
+       "question": "Welche Formel brauchst du, wenn $t$ nicht gegeben und nicht gesucht ist (aus der Ruhe)?",
+       "options": [
+        "$s = v t$",
+        "$v = a t$",
+        "$s = \\frac{v^2}{2a}$",
+        "$s = \\frac{1}{2} a t^2$"
+       ],
+       "answer": 2,
+       "explain": "$s = \\frac{v^2}{2a}$ enthält kein $t$."
+      },
+      {
+       "question": "Wie lautet das allgemeine Weg-Zeit-Gesetz?",
+       "options": [
+        "$s = \\frac{1}{2} a t^2 + v_0 t + s_0$",
+        "$s = a t^2 + v_0 t$",
+        "$s = \\frac{1}{2} a t + v_0$",
+        "$s = v t + s_0$"
+       ],
+       "answer": 0,
+       "explain": "Beschleunigungsterm, Anfangsgeschwindigkeit und Anfangsweg."
+      },
+      {
+       "question": "Wie sieht das $s$-$t$-Diagramm einer gleichmässig beschleunigten Bewegung aus der Ruhe aus?",
+       "options": [
+        "Waagrechte Linie",
+        "Gerade durch den Ursprung",
+        "Parabelast",
+        "Hyperbel"
+       ],
+       "answer": 2,
+       "explain": "$s = \\frac{1}{2} a t^2$ ist quadratisch in $t$."
+      },
+      {
+       "question": "Ein Auto mit $15\\,\\mathrm{m/s}$ bremst mit $3\\,\\mathrm{m/s^2}$. Wie schnell ist es nach $2\\,\\mathrm{s}$?",
+       "options": [
+        "$21\\,\\mathrm{m/s}$",
+        "$9\\,\\mathrm{m/s}$",
+        "$12\\,\\mathrm{m/s}$",
+        "$6\\,\\mathrm{m/s}$"
+       ],
+       "answer": 1,
+       "explain": "$v = v_0 - a t = 15 - 6 = 9\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Wann liegt eine gleichmässig beschleunigte Bewegung vor?",
+       "options": [
+        "Wenn keine Kraft wirkt",
+        "Wenn eine konstante resultierende Kraft wirkt",
+        "Wenn die Kraft gleichmässig zunimmt",
+        "Nur beim freien Fall"
+       ],
+       "answer": 1,
+       "explain": "Konstante Kraft gibt nach Newton konstante Beschleunigung."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Bei der gleichmässig beschleunigten Bewegung ist die ___ konstant.",
+       "answer": "Beschleunigung",
+       "hint": "Grösse $a$"
+      },
+      {
+       "sentence": "Die Grösse $v_0$ in $v = a t + v_0$ heisst ___.",
+       "answer": "Anfangsgeschwindigkeit",
+       "hint": "Tempo bei $t = 0$"
+      },
+      {
+       "sentence": "Aus der Ruhe wächst der Weg mit dem ___ der Zeit.",
+       "answer": "Quadrat",
+       "hint": "$t^2$"
+      },
+      {
+       "sentence": "Im $v$-$t$-Diagramm entspricht die Fläche unter dem Graphen dem ___.",
+       "answer": "Weg",
+       "hint": "$s$"
+      },
+      {
+       "sentence": "Im $v$-$t$-Diagramm entspricht die Steigung der ___.",
+       "answer": "Beschleunigung",
+       "hint": "$a$"
+      },
+      {
+       "sentence": "Beim Bremsen zeigt die Beschleunigung ___ die Bewegungsrichtung.",
+       "answer": "gegen",
+       "hint": "Gegenrichtung"
+      },
+      {
+       "sentence": "Ein Fall ohne Luftwiderstand heisst freier ___.",
+       "answer": "Fall",
+       "hint": "Beispiel aus beiden Quellen"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne das Vorgehen für eine Anfahr- oder Bremsaufgabe.",
+       "items": [
+        "Gegebene und gesuchte Grössen notieren",
+        "Vorzeichen festlegen (bremst der Körper?)",
+        "Formel wählen, die nur bekannte Grössen und die gesuchte enthält",
+        "Umstellen, einsetzen, ausrechnen",
+        "Mit einer zweiten Formel prüfen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Flugzeug erreicht aus dem Stand in $40\\,\\mathrm{s}$ die Abhebegeschwindigkeit $80\\,\\mathrm{m/s}$. Wie lang ist die Rollstrecke?",
+       "options": [
+        "$3200\\,\\mathrm{m}$",
+        "$1600\\,\\mathrm{m}$",
+        "$800\\,\\mathrm{m}$",
+        "$2\\,\\mathrm{m}$"
+       ],
+       "answer": 1,
+       "explain": "$s = \\frac{1}{2} v t = \\frac{1}{2} \\cdot 80 \\cdot 40 = 1600\\,\\mathrm{m}$."
+      },
+      {
+       "question": "Welche Beschleunigung hat dieses Flugzeug?",
+       "options": [
+        "$0{,}5\\,\\mathrm{m/s^2}$",
+        "$4\\,\\mathrm{m/s^2}$",
+        "$2\\,\\mathrm{m/s^2}$",
+        "$3200\\,\\mathrm{m/s^2}$"
+       ],
+       "answer": 2,
+       "explain": "$a = \\frac{v}{t} = \\frac{80}{40} = 2\\,\\mathrm{m/s^2}$."
+      },
+      {
+       "question": "Ein Auto beschleunigt aus dem Stand mit $4\\,\\mathrm{m/s^2}$ auf $20\\,\\mathrm{m/s}$. Welche Strecke braucht es?",
+       "options": [
+        "$50\\,\\mathrm{m}$",
+        "$100\\,\\mathrm{m}$",
+        "$40\\,\\mathrm{m}$",
+        "$2{,}5\\,\\mathrm{m}$"
+       ],
+       "answer": 0,
+       "explain": "$s = \\frac{v^2}{2a} = \\frac{400}{8} = 50\\,\\mathrm{m}$."
+      },
+      {
+       "question": "$v_0 = 10\\,\\mathrm{m/s}$, $a = 3\\,\\mathrm{m/s^2}$, $t = 4\\,\\mathrm{s}$, $s_0 = 0$. Welchen Weg legt der Körper zurück?",
+       "options": [
+        "$24\\,\\mathrm{m}$",
+        "$88\\,\\mathrm{m}$",
+        "$64\\,\\mathrm{m}$",
+        "$52\\,\\mathrm{m}$"
+       ],
+       "answer": 2,
+       "explain": "$s = \\frac{1}{2} \\cdot 3 \\cdot 16 + 10 \\cdot 4 = 24 + 40 = 64\\,\\mathrm{m}$."
+      },
+      {
+       "question": "Ein Auto fährt $20\\,\\mathrm{m/s}$ und bremst mit $4\\,\\mathrm{m/s^2}$ bis zum Stillstand. Wie lang ist der Bremsweg?",
+       "options": [
+        "$100\\,\\mathrm{m}$",
+        "$80\\,\\mathrm{m}$",
+        "$5\\,\\mathrm{m}$",
+        "$50\\,\\mathrm{m}$"
+       ],
+       "answer": 3,
+       "explain": "Stillstand nach $t = 5\\,\\mathrm{s}$; $s = 20 \\cdot 5 - \\frac{1}{2} \\cdot 4 \\cdot 25 = 100 - 50 = 50\\,\\mathrm{m}$."
+      },
+      {
+       "question": "Ein Körper startet aus der Ruhe. Um welchen Faktor wächst der Weg, wenn die Zeit verdreifacht wird?",
+       "options": [
+        "3",
+        "6",
+        "9",
+        "27"
+       ],
+       "answer": 2,
+       "explain": "$s \\sim t^2$, also $3^2 = 9$."
+      },
+      {
+       "question": "Aus der Ruhe legt ein Körper in $5\\,\\mathrm{s}$ genau $50\\,\\mathrm{m}$ zurück. Wie gross ist $a$?",
+       "options": [
+        "$2\\,\\mathrm{m/s^2}$",
+        "$10\\,\\mathrm{m/s^2}$",
+        "$4\\,\\mathrm{m/s^2}$",
+        "$5\\,\\mathrm{m/s^2}$"
+       ],
+       "answer": 2,
+       "explain": "$a = \\frac{2s}{t^2} = \\frac{100}{25} = 4\\,\\mathrm{m/s^2}$."
+      },
+      {
+       "question": "Wie schnell ist ein Körper, der aus der Ruhe mit $2\\,\\mathrm{m/s^2}$ eine Strecke von $100\\,\\mathrm{m}$ zurückgelegt hat?",
+       "options": [
+        "$20\\,\\mathrm{m/s}$",
+        "$200\\,\\mathrm{m/s}$",
+        "$10\\,\\mathrm{m/s}$",
+        "$14{,}1\\,\\mathrm{m/s}$"
+       ],
+       "answer": 0,
+       "explain": "$v = \\sqrt{2 a s} = \\sqrt{400} = 20\\,\\mathrm{m/s}$."
+      },
+      {
+       "question": "Was unterscheidet das $v$-$t$-Diagramm der gleichmässig beschleunigten von dem der gleichförmigen Bewegung?",
+       "options": [
+        "Es ist eine Parabel statt einer Geraden",
+        "Es ist eine schräge statt einer waagrechten Geraden",
+        "Es ist eine waagrechte statt einer schrägen Geraden",
+        "Es gibt keinen Unterschied"
+       ],
+       "answer": 1,
+       "explain": "Bei konstanter Beschleunigung steigt $v$ linear; bei gleichförmiger Bewegung bleibt $v$ konstant."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Geschwindigkeit-Zeit-Gesetz",
+        "latex": "v = a \\cdot t + v_0",
+        "explain": "Für die Geschwindigkeit zu einer Zeit $t$, auch mit Anfangsgeschwindigkeit."
+       },
+       {
+        "name": "Weg-Zeit-Gesetz",
+        "latex": "s = \\frac{1}{2} a t^2 + v_0 t + s_0",
+        "explain": "Für den Ort zu einer Zeit $t$ im allgemeinen Fall."
+       },
+       {
+        "name": "Aus der Ruhe: Geschwindigkeit",
+        "latex": "v = a \\cdot t",
+        "explain": "Start aus dem Stand; umgestellt $a = \\frac{v}{t}$."
+       },
+       {
+        "name": "Aus der Ruhe: Weg",
+        "latex": "s = \\frac{1}{2} a t^2",
+        "explain": "Start aus dem Stand bei $s = 0$; umgestellt $a = \\frac{2s}{t^2}$."
+       },
+       {
+        "name": "Weg ohne Beschleunigung",
+        "latex": "s = \\frac{1}{2} v t",
+        "explain": "Aus der Ruhe, wenn $v$ und $t$ bekannt sind, $a$ aber nicht."
+       },
+       {
+        "name": "Weg ohne Zeit",
+        "latex": "s = \\frac{v^2}{2a}",
+        "explain": "Aus der Ruhe, wenn $t$ unbekannt ist; umgestellt $v = \\sqrt{2as}$, $a = \\frac{v^2}{2s}$."
+       },
+       {
+        "name": "Bremsen",
+        "latex": "v = v_0 - a \\cdot t",
+        "explain": "Wenn $a$ gegen die Bewegungsrichtung zeigt (gleichmässiges Bremsen)."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Anfahren aus dem Stand",
+        "problem": "Ein Auto fährt aus dem Stand mit $a = 2\\,\\mathrm{m/s^2}$ an. Wie schnell ist es nach $5\\,\\mathrm{s}$, und wie weit ist es gefahren?",
+        "result": "$v = 10\\,\\mathrm{m/s}$, $s = 25\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "Aus der Ruhe gilt $v = a t$.",
+          "work": "v = 2 \\cdot 5 = 10\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Wie gross ist $v$ in m/s?",
+           "kind": "number",
+           "exprs": [
+            "10"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Für den Weg aus der Ruhe $s = \\frac{1}{2} a t^2$ verwenden.",
+          "work": "s = \\frac{1}{2} \\cdot 2 \\cdot 5^2 = 25\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Wie viele Meter?",
+           "kind": "number",
+           "exprs": [
+            "25"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $s = \\frac{1}{2} v t$.",
+          "work": "s = \\frac{1}{2} \\cdot 10 \\cdot 5 = 25\\,\\mathrm{m}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Flugzeugstart",
+        "problem": "Ein Flugzeug erreicht aus dem Stand in $40\\,\\mathrm{s}$ die Geschwindigkeit $80\\,\\mathrm{m/s}$. Berechne $a$ und die Rollstrecke.",
+        "result": "$a = 2\\,\\mathrm{m/s^2}$, $s = 1600\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "$v = a t$ nach $a$ umstellen.",
+          "work": "a = \\frac{v}{t} = \\frac{80}{40} = 2\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "Wie gross ist $a$ in m/s²?",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Weg ohne $a$: $s = \\frac{1}{2} v t$.",
+          "work": "s = \\frac{1}{2} \\cdot 80 \\cdot 40 = 1600\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Wie lang ist die Rollstrecke in m?",
+           "kind": "number",
+           "exprs": [
+            "1600"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $s = \\frac{1}{2} a t^2$.",
+          "work": "\\frac{1}{2} \\cdot 2 \\cdot 40^2 = 1600\\,\\mathrm{m}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Strecke ohne Zeitangabe",
+        "problem": "Ein Auto beschleunigt aus dem Stand mit $a = 4\\,\\mathrm{m/s^2}$ auf $20\\,\\mathrm{m/s}$. Welche Strecke braucht es?",
+        "result": "$s = 50\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "$t$ ist weder gegeben noch gesucht, also die Formel ohne Zeit nehmen.",
+          "work": "s = \\frac{v^2}{2a}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "s = \\frac{20^2}{2 \\cdot 4} = \\frac{400}{8} = 50\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Wie viele Meter?",
+           "kind": "number",
+           "exprs": [
+            "50"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: Zeit $t = \\frac{v}{a} = 5\\,\\mathrm{s}$, dann $s = \\frac{1}{2} \\cdot 4 \\cdot 5^2$.",
+          "work": "s = 50\\,\\mathrm{m}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Mit Anfangsgeschwindigkeit",
+        "problem": "Ein Motorrad fährt mit $v_0 = 10\\,\\mathrm{m/s}$ und beschleunigt $4\\,\\mathrm{s}$ lang mit $a = 3\\,\\mathrm{m/s^2}$. Berechne $v$ und den Weg in dieser Zeit.",
+        "result": "$v = 22\\,\\mathrm{m/s}$, $s = 64\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "Geschwindigkeit-Zeit-Gesetz mit $v_0$.",
+          "work": "v = a t + v_0 = 3 \\cdot 4 + 10 = 22\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "Wie gross ist $v$ in m/s?",
+           "kind": "number",
+           "exprs": [
+            "22"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Weg-Zeit-Gesetz mit $v_0$ und $s_0 = 0$.",
+          "work": "s = \\frac{1}{2} \\cdot 3 \\cdot 4^2 + 10 \\cdot 4",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beide Terme ausrechnen und addieren.",
+          "work": "s = 24 + 40 = 64\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Wie viele Meter?",
+           "kind": "number",
+           "exprs": [
+            "64"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Bremsweg",
+        "problem": "Ein Auto fährt $20\\,\\mathrm{m/s}$ und bremst gleichmässig mit $a = 4\\,\\mathrm{m/s^2}$. Wann steht es, und wie lang ist der Bremsweg?",
+        "result": "$t = 5\\,\\mathrm{s}$, $s = 50\\,\\mathrm{m}$",
+        "steps": [
+         {
+          "explain": "Beim Bremsen zeigt $a$ gegen die Bewegung: $v = v_0 - a t$.",
+          "work": "v = 20 - 4t",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Stillstand: $v = 0$ setzen und nach $t$ auflösen.",
+          "work": "0 = 20 - 4t \\Rightarrow t = 5\\,\\mathrm{s}",
+          "check": {
+           "prompt": "Nach wie vielen Sekunden?",
+           "kind": "number",
+           "exprs": [
+            "5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Auch im Weg-Zeit-Gesetz bekommt der $a$-Term ein Minus.",
+          "work": "s = v_0 t - \\frac{1}{2} a t^2 = 20 \\cdot 5 - \\frac{1}{2} \\cdot 4 \\cdot 5^2",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausrechnen.",
+          "work": "s = 100 - 50 = 50\\,\\mathrm{m}",
+          "check": {
+           "prompt": "Wie lang ist der Bremsweg in m?",
+           "kind": "number",
+           "exprs": [
+            "50"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Geschwindigkeit nach dem Anfahren",
+        "skill": "v = a·t",
+        "difficulty": 1,
+        "text": "Ein Auto fährt aus dem Stand mit $a = {a}$ m/s² an. Wie schnell (in m/s) ist es nach $t = {t}$ s?",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 2,
+          "max": 12,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v",
+          "expr": "a*t"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "v"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Aus der Ruhe gilt $v = a t$.",
+        "steps": [
+         "$v = a \\cdot t$",
+         "$v = {a} \\cdot {t} = {v}$ m/s"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Weg nach dem Anfahren",
+        "skill": "s = ½·a·t²",
+        "difficulty": 1,
+        "text": "Ein Körper startet aus der Ruhe mit $a = {a}$ m/s². Welchen Weg (in m) legt er in $t = {t}$ s zurück?",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "a*t^2/2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "s",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Aus der Ruhe gilt $s = \\frac{1}{2} a t^2$.",
+        "steps": [
+         "$s = \\frac{1}{2} a t^2$",
+         "$s = \\frac{1}{2} \\cdot {a} \\cdot {t}^2 = \\frac{1}{2} \\cdot {a} \\cdot {=t^2}$",
+         "$s = {s}$ m"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Beschleunigung bestimmen",
+        "skill": "a = v/t",
+        "difficulty": 1,
+        "text": "Ein Flugzeug erreicht aus dem Stand in $t = {t}$ s die Geschwindigkeit $v = {v}$ m/s. Wie gross ist $a$ (in m/s²)?",
+        "params": [
+         {
+          "name": "a0",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 5,
+          "max": 40,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v",
+          "expr": "a0*t"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "a",
+          "kind": "number",
+          "exprs": [
+           "a0"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Stelle $v = a t$ nach $a$ um.",
+        "steps": [
+         "$a = \\frac{v}{t}$",
+         "$a = \\frac{{v}}{{t}} = {a0}$ m/s²"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Strecke ohne Zeit",
+        "skill": "s = v²/(2a)",
+        "difficulty": 2,
+        "text": "Ein Auto beschleunigt aus dem Stand mit $a = {a}$ m/s² auf $v = {v}$ m/s. Welche Strecke (in m) braucht es?",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t0",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v",
+          "expr": "a*t0"
+         },
+         {
+          "name": "s",
+          "expr": "v^2/(2*a)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "s",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Die Zeit ist nicht gegeben: nimm $s = \\frac{v^2}{2a}$.",
+        "steps": [
+         "$s = \\frac{v^2}{2a}$",
+         "$s = \\frac{{v}^2}{2 \\cdot {a}} = \\frac{{=v^2}}{{=2*a}}$",
+         "$s = {s}$ m"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Beschleunigen mit Anfangsgeschwindigkeit",
+        "skill": "v = a·t + v0, s = ½·a·t² + v0·t",
+        "difficulty": 2,
+        "text": "Ein Motorrad fährt mit $v_0 = {v0}$ m/s und beschleunigt $t = {t}$ s lang mit $a = {a}$ m/s². Berechne die Endgeschwindigkeit $v$ (in m/s) und den Weg $s$ (in m) in dieser Zeit.",
+        "params": [
+         {
+          "name": "v0",
+          "min": 2,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v",
+          "expr": "a*t+v0"
+         },
+         {
+          "name": "s",
+          "expr": "a*t^2/2+v0*t"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "v"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "s",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Benutze $v = a t + v_0$ und $s = \\frac{1}{2} a t^2 + v_0 t$.",
+        "steps": [
+         "$v = a t + v_0 = {a} \\cdot {t} + {v0} = {v}$ m/s",
+         "$s = \\frac{1}{2} \\cdot {a} \\cdot {t}^2 + {v0} \\cdot {t}$",
+         "$s = {=a*t^2/2} + {=v0*t} = {s}$ m"
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Bremszeit und Bremsweg",
+        "skill": "v = v0 − a·t, s = v0·t − ½·a·t²",
+        "difficulty": 3,
+        "text": "Ein Auto fährt mit $v_0 = {v0}$ m/s und bremst gleichmässig mit $a = {a}$ m/s² bis zum Stillstand. Nach wie vielen Sekunden steht es, und wie lang (in m) ist der Bremsweg?",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "tb",
+          "min": 2,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v0",
+          "expr": "a*tb"
+         },
+         {
+          "name": "s",
+          "expr": "v0*tb-a*tb^2/2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "t",
+          "kind": "number",
+          "exprs": [
+           "tb"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "s",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze in $v = v_0 - a t$ die Endgeschwindigkeit $v = 0$.",
+        "steps": [
+         "$0 = {v0} - {a}t \\Rightarrow t = \\frac{{v0}}{{a}} = {tb}$ s",
+         "$s = v_0 t - \\frac{1}{2} a t^2 = {v0} \\cdot {tb} - \\frac{1}{2} \\cdot {a} \\cdot {tb}^2$",
+         "$s = {=v0*tb} - {=a*tb^2/2} = {s}$ m"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

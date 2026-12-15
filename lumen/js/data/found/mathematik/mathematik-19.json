@@ -1,0 +1,2044 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Abgewandelte Funktionen: verschieben, strecken, spiegeln, Betrag",
+  "emoji": "🪞",
+  "summary": "Wie sich der Graph von f verändert bei f(x+k), f(x)+k, k·f(x), f(-x), -f(x), -f(-x) und |f(x)|: erkennen, Term aufstellen, Graph zeichnen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Transformation von Funktionen: Übersicht (StudySmarter)",
+    "url": "https://www.studysmarter.de/schule/mathe/analysis/transformation-von-funktionen/"
+   },
+   {
+    "kind": "url",
+    "name": "Funktionen verschieben (Studyflix)",
+    "url": "https://studyflix.de/mathematik/funktionen-verschieben-5813"
+   },
+   {
+    "kind": "url",
+    "name": "Betragsfunktion (Lernhelfer, Schülerlexikon Mathematik Abitur)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/mathematik-abitur/artikel/betragsfunktion"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Abgewandelte Funktionen graphisch erkennen und darstellen",
+   "blocks": [
+    {
+     "title": "Verschieben und strecken: f(x+k), f(x)+k, k·f(x)",
+     "emoji": "↔️",
+     "lernziele": [
+      "mathematik-19"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Verschiebung entlang x- und y-Achse, Skalierung des Funktionswerts, Beispiele"
+      },
+      {
+       "source": 2,
+       "location": "Verschieben in y- und x-Richtung, kombinierte Verschiebung, typischer Fehler"
+      }
+     ],
+     "overview": [
+      "Du nimmst einen bekannten Graphen, zum Beispiel $f(x) = x^2$, und veränderst ihn. Der neue Graph heisst $g$. Jede kleine Änderung am Term hat eine **feste Wirkung** auf den Graphen.",
+      "Eine Zahl **aussen** dazu, $f(x) + k$: Der Graph rutscht nach oben oder unten. Eine Zahl **innen** bei $x$, $f(x + k)$: Der Graph rutscht nach links oder rechts. Und zwar entgegen dem Vorzeichen.",
+      "Ein Faktor **vor** $f$, $k \\cdot f(x)$: Jeder $y$-Wert wird mit $k$ multipliziert. Bei $k > 1$ wird der Graph gestreckt (schmaler), bei $0 < k < 1$ gestaucht (breiter)."
+     ],
+     "intro": {
+      "hook": "Du kennst die Normalparabel. Mit drei kleinen Tricks am Term kannst du sie überall hinschieben und schmaler oder breiter machen.",
+      "why": "An der Matura musst du Graphen schnell skizzieren und Terme zu Graphen zuordnen. Wer die Verschiebungen kennt, muss keine Wertetabelle mehr rechnen.",
+      "goals": [
+       "Du erkennst an $f(x) + k$ eine Verschiebung nach oben oder unten.",
+       "Du erkennst an $f(x + k)$ eine Verschiebung nach links oder rechts und kennst die Richtung.",
+       "Du kannst $k \\cdot f(x)$ als Streckung oder Stauchung in $y$-Richtung deuten.",
+       "Du kannst den Term des verschobenen Graphen korrekt aufstellen."
+      ]
+     },
+     "keyPoints": [
+      "$g(x) = f(x) + k$: bei $k > 0$ um $k$ nach **oben**, bei $k < 0$ nach unten.",
+      "$g(x) = f(x + k)$: bei $k > 0$ um $k$ nach **links**, bei $k < 0$ nach rechts.",
+      "Merke: $f(x - 3)$ heisst **3 nach rechts**, nicht nach links.",
+      "Bei der $x$-Verschiebung ersetzt du **jedes** $x$ im Term durch $(x + k)$.",
+      "$g(x) = k \\cdot f(x)$: alle $y$-Werte mal $k$; $k > 1$ **streckt**, $0 < k < 1$ **staucht**.",
+      "Typischer Fehler: $x^2$ um 3 nach rechts ist $(x-3)^2$, **nicht** $x^2 - 3$."
+     ],
+     "examples": [
+      {
+       "concept": "Nach oben und unten",
+       "example": "$f(x) = x^2$. Dann ist $x^2 + 2$ um 2 nach oben und $x^2 - 2$ um 2 nach unten verschoben."
+      },
+      {
+       "concept": "Nach rechts und links",
+       "example": "$(x - 2)^2$ ist die Normalparabel um 2 nach rechts, $(x + 2)^2$ um 2 nach links. Der Scheitel liegt bei $(2|0)$ bzw. $(-2|0)$."
+      },
+      {
+       "concept": "Jedes x ersetzen",
+       "example": "$f(x) = x^2 + 2x$ um 1 nach rechts: $g(x) = (x-1)^2 + 2(x-1)$. Beide $x$ werden ersetzt."
+      },
+      {
+       "concept": "Kombiniert",
+       "example": "$f(x) = 3x^3 + 4$, um 3 nach links und 5 nach oben: $g(x) = 3(x+3)^3 + 4 + 5 = 3(x+3)^3 + 9$."
+      },
+      {
+       "concept": "Streckung in y-Richtung",
+       "example": "$f(x) = x^3 + 2$, Faktor $1{,}5$: $g(x) = 1{,}5 \\cdot (x^3 + 2) = 1{,}5x^3 + 3$. Jeder $y$-Wert wird 1,5-mal so gross."
+      },
+      {
+       "concept": "Verschiebung am Graphen ablesen",
+       "example": "Vergleiche einen markanten Punkt, etwa den Scheitel. Wandert er von $(0|0)$ nach $(3|1)$, wurde um 3 nach rechts und 1 nach oben verschoben."
+      }
+     ],
+     "story": {
+      "title": "Die Parabel-Rampe im Skatepark",
+      "setting": "Du planst einen Skatepark am Computer. Die Grundform jeder Rampe ist die Normalparabel $f(x) = x^2$. Du darfst sie nur über den Term verändern.",
+      "scenes": [
+       {
+        "heading": "Die Rampe anheben",
+        "narration": [
+         "Die Rampe soll 2 Meter höher stehen. Du addierst aussen eine Zahl: $g(x) = x^2 + 2$.",
+         "Jeder Punkt wandert 2 nach oben. Der Tiefpunkt liegt jetzt bei $(0|2)$."
+        ],
+        "challenge": {
+         "prompt": "Der Tiefpunkt soll stattdessen bei $(0|-3)$ liegen. Welcher Term passt?",
+         "options": [
+          "$x^2 + 3$",
+          "$x^2 - 3$",
+          "$(x - 3)^2$"
+         ],
+         "answer": 1,
+         "explain": "Nach unten heisst: aussen eine negative Zahl addieren. $x^2 - 3$ verschiebt um 3 nach unten.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Rampe nach rechts schieben",
+        "narration": [
+         "Jetzt soll die Rampe 2 Meter nach rechts. Du schreibst innen statt $x$ den Ausdruck $(x - 2)$: $g(x) = (x-2)^2$.",
+         "Das Minus wirkt verkehrt, ist aber richtig: Der Tiefpunkt liegt nun bei $x = 2$, denn dort wird die Klammer null."
+        ],
+        "challenge": {
+         "prompt": "Die Rampe soll um 3 nach rechts. Gib $g(x)$ an.",
+         "options": [],
+         "answer": -1,
+         "explain": "$g(x) = (x - 3)^2$. Nicht $x^2 - 3$: Das wäre 3 nach unten.",
+         "exercise": {
+          "kind": "expression",
+          "exprs": [
+           "(x-3)^2"
+          ],
+          "vars": [
+           "x"
+          ]
+         }
+        }
+       },
+       {
+        "heading": "Der Fehler des Kollegen",
+        "narration": [
+         "Dein Kollege hat eine Rampe $f(x) = x^2 + 2x$ und will sie um 1 nach rechts. Er schreibt $(x-1)^2 + 2x$.",
+         "Du siehst sofort: Er hat nur ein $x$ ersetzt. Richtig ist $g(x) = (x-1)^2 + 2(x-1)$."
+        ],
+        "challenge": {
+         "prompt": "Vereinfache $g(x) = (x-1)^2 + 2(x-1)$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$x^2 - 2x + 1 + 2x - 2 = x^2 - 1$.",
+         "exercise": {
+          "kind": "expression",
+          "exprs": [
+           "x^2-1"
+          ],
+          "vars": [
+           "x"
+          ]
+         }
+        }
+       },
+       {
+        "heading": "Die steile Rampe",
+        "narration": [
+         "Für Profis soll die Rampe steiler werden. Du multiplizierst den ganzen Term mit einem Faktor.",
+         "Aus $f(x) = x^3 + 2$ wird mit Faktor $1{,}5$: $g(x) = 1{,}5x^3 + 3$. Jeder $y$-Wert ist 1,5-mal so gross."
+        ],
+        "challenge": {
+         "prompt": "Berechne $g(2)$ für $g(x) = 1{,}5 \\cdot (x^3 + 2)$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$f(2) = 10$, also $g(2) = 1{,}5 \\cdot 10 = 15$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "15"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Alles zusammen",
+        "narration": [
+         "Die letzte Rampe: $f(x) = 3x^3 + 4$, um 3 nach links und 5 nach oben.",
+         "Links heisst innen $+3$: $3(x+3)^3 + 4$. Dann aussen $+5$: $g(x) = 3(x+3)^3 + 9$."
+        ],
+        "challenge": {
+         "prompt": "Welchen Wert hat $g(-3)$?",
+         "options": [],
+         "answer": -1,
+         "explain": "Die Klammer wird null: $g(-3) = 3 \\cdot 0 + 9 = 9$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "9"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ],
+      "ending": "Der Skatepark steht. Aussen addieren: hoch oder runter. Innen addieren: links oder rechts, verkehrt herum. Davor multiplizieren: steiler oder flacher."
+     },
+     "terms": [
+      {
+       "term": "Transformation",
+       "definition": "Veränderung einer Funktion $f$ zu einer neuen Funktion $g$; Term und Graph ändern sich gemeinsam."
+      },
+      {
+       "term": "Verschiebung in y-Richtung",
+       "definition": "$g(x) = f(x) + k$; der Graph rutscht um $k$ nach oben ($k > 0$) oder unten ($k < 0$)."
+      },
+      {
+       "term": "Verschiebung in x-Richtung",
+       "definition": "$g(x) = f(x + k)$; der Graph rutscht um $k$ nach links ($k > 0$) oder rechts ($k < 0$)."
+      },
+      {
+       "term": "Streckung in y-Richtung",
+       "definition": "$g(x) = k \\cdot f(x)$ mit $k > 1$; alle $y$-Werte werden grösser, der Graph wirkt schmaler."
+      },
+      {
+       "term": "Stauchung in y-Richtung",
+       "definition": "$g(x) = k \\cdot f(x)$ mit $0 < k < 1$; alle $y$-Werte werden kleiner, der Graph wirkt breiter."
+      },
+      {
+       "term": "Normalparabel",
+       "definition": "Graph von $f(x) = x^2$ mit Scheitel $(0|0)$; beliebte Ausgangsfunktion."
+      },
+      {
+       "term": "Markanter Punkt",
+       "definition": "Ein gut erkennbarer Punkt wie Scheitel oder Nullstelle; an ihm liest man eine Verschiebung ab."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$f(x) + 3$ verschiebt den Graphen um 3 nach oben.",
+       "isTrue": true,
+       "explain": "Aussen addieren wirkt in $y$-Richtung, positives $k$ heisst nach oben."
+      },
+      {
+       "statement": "$f(x + 3)$ verschiebt den Graphen um 3 nach rechts.",
+       "isTrue": false,
+       "explain": "$k = 3 > 0$ heisst nach links."
+      },
+      {
+       "statement": "$(x - 4)^2$ ist die Normalparabel um 4 nach rechts verschoben.",
+       "isTrue": true,
+       "explain": "Innen $-4$ heisst 4 nach rechts; der Scheitel liegt bei $(4|0)$."
+      },
+      {
+       "statement": "Die Normalparabel um 3 nach rechts hat den Term $x^2 - 3$.",
+       "isTrue": false,
+       "explain": "Richtig ist $(x - 3)^2$. $x^2 - 3$ ist um 3 nach unten verschoben."
+      },
+      {
+       "statement": "Bei einer Verschiebung in $x$-Richtung muss jedes $x$ im Term ersetzt werden.",
+       "isTrue": true,
+       "explain": "Sonst verändert man nur einen Teil des Terms."
+      },
+      {
+       "statement": "$2 \\cdot f(x)$ halbiert alle $y$-Werte.",
+       "isTrue": false,
+       "explain": "Sie werden verdoppelt."
+      },
+      {
+       "statement": "$0{,}5 \\cdot f(x)$ ist eine Stauchung in $y$-Richtung.",
+       "isTrue": true,
+       "explain": "$0 < k < 1$ macht die $y$-Werte kleiner."
+      },
+      {
+       "statement": "$1{,}5 \\cdot (x^3 + 2) = 1{,}5x^3 + 2$.",
+       "isTrue": false,
+       "explain": "Auch die 2 wird multipliziert: $1{,}5x^3 + 3$."
+      },
+      {
+       "statement": "Eine Verschiebung liest man am besten an einem markanten Punkt wie dem Scheitel ab.",
+       "isTrue": true,
+       "explain": "Die Änderung in $x$ ist die seitliche, die Änderung in $y$ die senkrechte Verschiebung."
+      },
+      {
+       "statement": "$f(x - 2) + 1$ verschiebt um 2 nach links und 1 nach oben.",
+       "isTrue": false,
+       "explain": "Innen $-2$ heisst 2 nach rechts."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wie entsteht der Graph von $g(x) = x^2 - 5$ aus der Normalparabel?",
+       "options": [
+        "5 nach rechts",
+        "5 nach unten",
+        "5 nach links",
+        "5 nach oben"
+       ],
+       "answer": 1,
+       "explain": "Aussen $-5$: um 5 nach unten."
+      },
+      {
+       "question": "Wie entsteht $g(x) = (x + 1)^2$ aus $f(x) = x^2$?",
+       "options": [
+        "1 nach rechts",
+        "1 nach oben",
+        "1 nach links",
+        "1 nach unten"
+       ],
+       "answer": 2,
+       "explain": "Innen $+1$: um 1 nach links."
+      },
+      {
+       "question": "Wo liegt der Scheitel von $(x - 2)^2 + 1$?",
+       "options": [
+        "$(-2|1)$",
+        "$(2|-1)$",
+        "$(1|2)$",
+        "$(2|1)$"
+       ],
+       "answer": 3,
+       "explain": "2 nach rechts, 1 nach oben: $(2|1)$."
+      },
+      {
+       "question": "Was bewirkt $g(x) = 3 \\cdot f(x)$?",
+       "options": [
+        "Streckung in $y$-Richtung mit Faktor 3",
+        "Verschiebung um 3 nach oben",
+        "Verschiebung um 3 nach links",
+        "Stauchung mit Faktor 3"
+       ],
+       "answer": 0,
+       "explain": "Alle $y$-Werte werden mit 3 multipliziert."
+      },
+      {
+       "question": "$f(x) = 0{,}5x^3 - 1$ wird um 1 nach links verschoben. Welcher Term stimmt?",
+       "options": [
+        "$0{,}5x^3$",
+        "$0{,}5(x - 1)^3 - 1$",
+        "$0{,}5(x + 1)^3 - 1$",
+        "$0{,}5x^3 + 1$"
+       ],
+       "answer": 2,
+       "explain": "Links heisst innen $+1$: jedes $x$ wird durch $(x+1)$ ersetzt."
+      },
+      {
+       "question": "$f(x) = 0{,}5x^3 - 1$ wird um 2 nach oben verschoben. Welcher Term stimmt?",
+       "options": [
+        "$0{,}5x^3 + 1$",
+        "$0{,}5x^3 - 3$",
+        "$0{,}5(x+2)^3 - 1$",
+        "$2{,}5x^3 - 1$"
+       ],
+       "answer": 0,
+       "explain": "$-1 + 2 = 1$, also $0{,}5x^3 + 1$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "$f(x) + k$ mit $k > 0$ verschiebt den Graphen nach ___.",
+       "answer": "oben",
+       "hint": "Richtung auf der y-Achse"
+      },
+      {
+       "sentence": "$f(x + k)$ mit $k > 0$ verschiebt den Graphen nach ___.",
+       "answer": "links",
+       "hint": "entgegen dem Vorzeichen"
+      },
+      {
+       "sentence": "Die Normalparabel um 3 nach rechts: In der Klammer steht $x$ minus ___.",
+       "answer": "3",
+       "hint": "Zahl in der Klammer"
+      },
+      {
+       "sentence": "$k \\cdot f(x)$ mit $k > 1$ ist eine ___ in $y$-Richtung.",
+       "answer": "Streckung",
+       "hint": "Gegenteil von Stauchung"
+      },
+      {
+       "sentence": "Bei einer Verschiebung in $x$-Richtung ersetzt man ___ $x$ im Term.",
+       "answer": "jedes",
+       "hint": "nicht nur eines"
+      },
+      {
+       "sentence": "Mit Faktor $1{,}5$ wird aus $x^3 + 2$ der Term $1{,}5x^3 + $___.",
+       "answer": "3",
+       "hint": "1,5 mal 2"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Stelle den Term auf: $f(x) = 3x^3 + 4$ um 3 nach links und 5 nach oben.",
+       "items": [
+        "Jedes $x$ durch $(x + 3)$ ersetzen: $3(x+3)^3 + 4$",
+        "Aussen 5 addieren: $3(x+3)^3 + 4 + 5$",
+        "Zusammenfassen: $g(x) = 3(x+3)^3 + 9$",
+        "Prüfen am markanten Punkt: $g(-3) = 9$"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Der Scheitel der Normalparabel wird nach $(-4|2)$ verschoben. Welcher Term gehört dazu?",
+       "options": [
+        "$(x - 4)^2 + 2$",
+        "$(x + 4)^2 + 2$",
+        "$(x + 2)^2 - 4$",
+        "$x^2 - 4x + 2$"
+       ],
+       "answer": 1,
+       "explain": "4 nach links: $(x+4)^2$; 2 nach oben: $+2$."
+      },
+      {
+       "question": "Welche Verschiebung beschreibt $g(x) = f(x - 1) - 6$?",
+       "options": [
+        "1 nach links, 6 nach unten",
+        "1 nach rechts, 6 nach oben",
+        "1 nach rechts, 6 nach unten",
+        "6 nach rechts, 1 nach unten"
+       ],
+       "answer": 2,
+       "explain": "Innen $-1$: rechts. Aussen $-6$: unten."
+      },
+      {
+       "question": "$f(x) = \\sqrt{3x} + 3$ wird um 2 nach unten verschoben. Ergebnis?",
+       "options": [
+        "$\\sqrt{3x} + 1$",
+        "$\\sqrt{3x - 2} + 3$",
+        "$\\sqrt{3x} + 5$",
+        "$\\sqrt{3(x+2)} + 3$"
+       ],
+       "answer": 0,
+       "explain": "Aussen $-2$: $3 - 2 = 1$."
+      },
+      {
+       "question": "$f(x) = x^2 + 2x$ um 1 nach rechts. Welcher vereinfachte Term stimmt?",
+       "options": [
+        "$x^2 + 1$",
+        "$x^2 + 2x - 1$",
+        "$x^2 - 1$",
+        "$x^2 - 4x + 3$"
+       ],
+       "answer": 2,
+       "explain": "$(x-1)^2 + 2(x-1) = x^2 - 2x + 1 + 2x - 2 = x^2 - 1$."
+      },
+      {
+       "question": "Der Punkt $P(2|5)$ liegt auf dem Graphen von $f$. Welcher Punkt liegt auf dem Graphen von $g(x) = f(x + 3)$?",
+       "options": [
+        "$(5|5)$",
+        "$(2|8)$",
+        "$(-1|5)$",
+        "$(2|2)$"
+       ],
+       "answer": 2,
+       "explain": "3 nach links: $x$-Wert $2 - 3 = -1$, $y$ bleibt 5. Probe: $g(-1) = f(2) = 5$."
+      },
+      {
+       "question": "Der Punkt $P(1|4)$ liegt auf dem Graphen von $f$. Welcher Punkt liegt auf $g(x) = 0{,}5 \\cdot f(x)$?",
+       "options": [
+        "$(0{,}5|4)$",
+        "$(1|2)$",
+        "$(1|8)$",
+        "$(2|4)$"
+       ],
+       "answer": 1,
+       "explain": "Nur der $y$-Wert wird mit 0,5 multipliziert: $4 \\cdot 0{,}5 = 2$."
+      },
+      {
+       "question": "$f(x) = x^2 + 1$ wird mit Faktor $1{,}5$ in $y$-Richtung gestreckt. Ergebnis?",
+       "options": [
+        "$1{,}5x^2 + 1$",
+        "$x^2 + 1{,}5$",
+        "$1{,}5x^2 + 1{,}5$",
+        "$2{,}25x^2 + 1$"
+       ],
+       "answer": 2,
+       "explain": "Der ganze Term wird multipliziert: $1{,}5(x^2 + 1) = 1{,}5x^2 + 1{,}5$."
+      },
+      {
+       "question": "Welche Aussage über $g(x) = 2 \\cdot f(x)$ stimmt sicher?",
+       "options": [
+        "Der Graph wird um 2 nach oben verschoben",
+        "Die Nullstellen von $f$ bleiben Nullstellen von $g$",
+        "Der Graph wird an der $x$-Achse gespiegelt",
+        "Alle $x$-Werte verdoppeln sich"
+       ],
+       "answer": 1,
+       "explain": "Ist $f(x) = 0$, dann auch $2 \\cdot 0 = 0$. Nur die $y$-Werte ändern sich."
+      },
+      {
+       "question": "$g(x) = (x-2)^2 + 1$ entsteht aus $x^2$. In welcher Reihenfolge könnte man vorgehen?",
+       "options": [
+        "Erst 2 nach rechts, dann 1 nach oben",
+        "Erst 2 nach links, dann 1 nach oben",
+        "Erst 1 nach rechts, dann 2 nach oben",
+        "Erst 2 nach oben, dann 1 nach rechts"
+       ],
+       "answer": 0,
+       "explain": "$(x-2)^2$ ist 2 nach rechts, dann $+1$ nach oben."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Verschiebung in y-Richtung",
+        "latex": "g(x) = f(x) + k",
+        "explain": "Für $k > 0$ nach oben, für $k < 0$ nach unten, jeweils um $|k|$."
+       },
+       {
+        "name": "Verschiebung in x-Richtung",
+        "latex": "g(x) = f(x + k)",
+        "explain": "Für $k > 0$ nach links, für $k < 0$ nach rechts; jedes $x$ wird ersetzt."
+       },
+       {
+        "name": "Streckung/Stauchung in y-Richtung",
+        "latex": "g(x) = k \\cdot f(x)",
+        "explain": "Alle $y$-Werte mal $k$: $k > 1$ streckt, $0 < k < 1$ staucht."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Nach oben und unten",
+        "problem": "Verschiebe $f(x) = x^2$ um 2 nach oben und, getrennt davon, um 2 nach unten.",
+        "result": "$x^2 + 2$ und $x^2 - 2$",
+        "steps": [
+         {
+          "explain": "Nach oben heisst: aussen $+2$.",
+          "work": "g(x) = x^2 + 2",
+          "check": {
+           "prompt": "Gib $g(x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "x^2+2"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Nach unten heisst: aussen $-2$.",
+          "work": "h(x) = x^2 - 2",
+          "check": {
+           "prompt": "Gib $h(x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "x^2-2"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Kontrolle am Scheitel: er liegt bei $(0|2)$ bzw. $(0|-2)$.",
+          "work": "g(0) = 2, \\quad h(0) = -2",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Nach rechts, ohne den typischen Fehler",
+        "problem": "Verschiebe $f(x) = x^2$ um 3 nach rechts.",
+        "result": "$g(x) = (x - 3)^2$",
+        "steps": [
+         {
+          "explain": "Nach rechts heisst innen ein Minus: $x$ wird durch $(x - 3)$ ersetzt.",
+          "work": "g(x) = (x - 3)^2",
+          "check": {
+           "prompt": "Gib $g(x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "(x-3)^2"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Der Scheitel liegt dort, wo die Klammer null ist.",
+          "work": "x - 3 = 0 \\Rightarrow x = 3",
+          "check": {
+           "prompt": "Bei welchem $x$ liegt der Scheitel?",
+           "kind": "number",
+           "exprs": [
+            "3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nicht verwechseln: $x^2 - 3$ wäre 3 nach unten.",
+          "work": "(x-3)^2 \\neq x^2 - 3",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Jedes x ersetzen",
+        "problem": "Verschiebe $f(x) = x^2 + 2x$ um 1 nach rechts und vereinfache.",
+        "result": "$g(x) = x^2 - 1$",
+        "steps": [
+         {
+          "explain": "Ersetze jedes $x$ durch $(x - 1)$.",
+          "work": "g(x) = (x-1)^2 + 2(x-1)",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Klammern ausmultiplizieren.",
+          "work": "x^2 - 2x + 1 + 2x - 2",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zusammenfassen.",
+          "work": "g(x) = x^2 - 1",
+          "check": {
+           "prompt": "Vereinfachter Term $g(x)$?",
+           "kind": "expression",
+           "exprs": [
+            "x^2-1"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "title": "Streckung in y-Richtung",
+        "problem": "Strecke $f(x) = x^3 + 2$ mit dem Faktor $1{,}5$ in $y$-Richtung.",
+        "result": "$g(x) = 1{,}5x^3 + 3$",
+        "steps": [
+         {
+          "explain": "Der ganze Term wird mit $1{,}5$ multipliziert.",
+          "work": "g(x) = 1{,}5 \\cdot (x^3 + 2)",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausmultiplizieren: auch die 2 wird mal 1,5 genommen.",
+          "work": "g(x) = 1{,}5x^3 + 3",
+          "check": {
+           "prompt": "Gib $g(x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "1.5*x^3+3"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Kontrolle bei $x = 2$: $f(2) = 10$, also muss $g(2) = 15$ sein.",
+          "work": "g(2) = 1{,}5 \\cdot 8 + 3 = 15",
+          "check": {
+           "prompt": "$g(2) = ?$",
+           "kind": "number",
+           "exprs": [
+            "15"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Kombinierte Verschiebung (Matura-Niveau)",
+        "problem": "Verschiebe $f(x) = 3x^3 + 4$ um 3 nach links und 5 nach oben.",
+        "result": "$g(x) = 3(x + 3)^3 + 9$",
+        "steps": [
+         {
+          "explain": "3 nach links: jedes $x$ durch $(x + 3)$ ersetzen.",
+          "work": "3(x+3)^3 + 4",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "5 nach oben: aussen 5 addieren.",
+          "work": "g(x) = 3(x+3)^3 + 4 + 5 = 3(x+3)^3 + 9",
+          "check": {
+           "prompt": "Gib $g(x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "3*(x+3)^3+9"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Kontrolle: Der Punkt $(0|4)$ von $f$ wandert nach $(-3|9)$.",
+          "work": "g(-3) = 3 \\cdot 0^3 + 9 = 9",
+          "check": {
+           "prompt": "$g(-3) = ?$",
+           "kind": "number",
+           "exprs": [
+            "9"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Nach oben verschieben",
+        "skill": "f(x) + k",
+        "difficulty": 1,
+        "text": "Verschiebe den Graphen von $f(x) = x^2$ um {v} Einheiten nach oben. Gib $g(x)$ an.",
+        "params": [
+         {
+          "name": "v",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "g(x)",
+          "kind": "expression",
+          "exprs": [
+           "x^2+v"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "x^2 + {v}"
+         }
+        ],
+        "hint": "Nach oben heisst: aussen eine Zahl addieren.",
+        "steps": [
+         "Verschiebung in $y$-Richtung: $g(x) = f(x) + {v}$.",
+         "$g(x) = x^2 + {v}$; der Scheitel liegt bei $(0|{v})$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Nach rechts verschieben",
+        "skill": "f(x + k) mit k < 0",
+        "difficulty": 1,
+        "text": "Verschiebe den Graphen von $f(x) = x^2$ um {u} Einheiten nach rechts. Gib $g(x)$ an.",
+        "params": [
+         {
+          "name": "u",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "g(x)",
+          "kind": "expression",
+          "exprs": [
+           "(x-u)^2"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "(x - {u})^2"
+         }
+        ],
+        "hint": "Nach rechts heisst: innen $x$ durch $(x - {u})$ ersetzen.",
+        "steps": [
+         "Ersetze $x$ durch $(x - {u})$.",
+         "$g(x) = (x - {u})^2$; der Scheitel liegt bei $({u}|0)$.",
+         "Nicht $x^2 - {u}$: das wäre {u} nach unten."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Punkt verschieben",
+        "skill": "f(x + k) + d an einem Punkt",
+        "difficulty": 2,
+        "text": "Der Punkt $P({p}|{q})$ liegt auf dem Graphen von $f$. Welcher Punkt liegt dann auf dem Graphen von $g(x) = f(x {k:+}) {d:+}$?",
+        "params": [
+         {
+          "name": "p",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "d",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "xn",
+          "expr": "p-k"
+         },
+         {
+          "name": "yn",
+          "expr": "q+d"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "number",
+          "exprs": [
+           "xn"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "y",
+          "kind": "number",
+          "exprs": [
+           "yn"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Innen verschiebt entgegen dem Vorzeichen in $x$-Richtung, aussen mit dem Vorzeichen in $y$-Richtung.",
+        "steps": [
+         "Innen ${k:+}$: der Punkt wandert in $x$-Richtung um ${=-k}$, also $x = {p} - ({k}) = {xn}$.",
+         "Aussen ${d:+}$: der $y$-Wert ändert sich um ${d}$, also $y = {q} + ({d}) = {yn}$.",
+         "Probe: $g({xn}) = f({xn} {k:+}) {d:+} = f({p}) {d:+} = {yn}$.",
+         "Neuer Punkt: $({xn}|{yn})$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Punkt strecken",
+        "skill": "k · f(x) an einem Punkt",
+        "difficulty": 1,
+        "text": "Der Punkt $P({p}|{q})$ liegt auf dem Graphen von $f$. Welcher Punkt liegt an derselben Stelle auf dem Graphen von $g(x) = {a} \\cdot f(x)$?",
+        "params": [
+         {
+          "name": "p",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "a",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "yn",
+          "expr": "a*q"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "number",
+          "exprs": [
+           "p"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "y",
+          "kind": "number",
+          "exprs": [
+           "yn"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Eine Streckung in $y$-Richtung ändert nur den $y$-Wert.",
+        "steps": [
+         "Der $x$-Wert bleibt: $x = {p}$.",
+         "Der $y$-Wert wird mit {a} multipliziert: $y = {a} \\cdot ({q}) = {yn}$.",
+         "Neuer Punkt: $({p}|{yn})$."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Strecken und verschieben",
+        "skill": "k · f(x + u) - v aufstellen",
+        "difficulty": 3,
+        "text": "Die Normalparabel $f(x) = x^2$ wird mit dem Faktor {a} in $y$-Richtung gestreckt, dann um {u} nach links und um {v} nach unten verschoben. Gib $g(x)$ an.",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "u",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "v",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "g(x)",
+          "kind": "expression",
+          "exprs": [
+           "a*(x+u)^2-v"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "{a}(x + {u})^2 - {v}"
+         }
+        ],
+        "hint": "Erst den Faktor davor, dann innen $x$ ersetzen, dann aussen subtrahieren.",
+        "steps": [
+         "Streckung: ${a}x^2$.",
+         "{u} nach links: $x$ durch $(x + {u})$ ersetzen: ${a}(x + {u})^2$.",
+         "{v} nach unten: $g(x) = {a}(x + {u})^2 - {v}$.",
+         "Kontrolle: Der Scheitel liegt bei $(-{u}|-{v})$."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Spiegeln und Betrag: f(-x), -f(x), -f(-x), |f(x)|",
+     "emoji": "🪞",
+     "lernziele": [
+      "mathematik-19"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Spiegelung an der x-Achse, an der y-Achse und am Koordinatenursprung, Beispiele"
+      },
+      {
+       "source": 3,
+       "location": "Betragsfunktion: Graph von |f| durch Spiegelung, Beispiel y = |x² − 3x − 4|, Eigenschaften"
+      }
+     ],
+     "overview": [
+      "Ein **Minus vor** $f$, also $-f(x)$: Jeder $y$-Wert wechselt das Vorzeichen. Der Graph klappt an der **$x$-Achse** um.",
+      "Ein **Minus vor** $x$, also $f(-x)$: Jeder Punkt springt auf die andere Seite. Der Graph klappt an der **$y$-Achse** um. Beides zusammen, $-f(-x)$, ist eine Spiegelung am **Ursprung**.",
+      "Der Betrag $|f(x)|$ macht alle $y$-Werte positiv. Teile **über** der $x$-Achse bleiben. Teile **unter** der $x$-Achse werden nach oben gespiegelt."
+     ],
+     "intro": {
+      "hook": "Stell dir den Graphen auf Transparentpapier vor. Je nach Minuszeichen klappst du das Blatt nach unten, zur Seite oder drehst es um den Ursprung.",
+      "why": "Spiegelungen kommen in Zuordnungsaufgaben und bei Symmetrie vor. Der Betrag taucht bei Abstandsfragen und abschnittsweisen Funktionen auf.",
+      "goals": [
+       "Du kannst $-f(x)$, $f(-x)$ und $-f(-x)$ der richtigen Spiegelung zuordnen.",
+       "Du kannst den Term der gespiegelten Funktion korrekt aufstellen.",
+       "Du kannst den Graphen von $|f(x)|$ aus dem Graphen von $f$ zeichnen."
+      ]
+     },
+     "keyPoints": [
+      "$-f(x)$: Spiegelung an der **$x$-Achse**; aus $(a|b)$ wird $(a|-b)$.",
+      "$f(-x)$: Spiegelung an der **$y$-Achse**; aus $(a|b)$ wird $(-a|b)$.",
+      "$-f(-x)$: Spiegelung am **Ursprung**; aus $(a|b)$ wird $(-a|-b)$.",
+      "Die Ursprungsspiegelung ist eine Spiegelung an der $x$-Achse und an der $y$-Achse; die **Reihenfolge** ist egal.",
+      "$|f(x)|$: Teile unter der $x$-Achse werden an der $x$-Achse **nach oben** gespiegelt, der Rest bleibt.",
+      "$|f(x)|$ ist nie negativ und hat **dieselben Nullstellen** wie $f$."
+     ],
+     "examples": [
+      {
+       "concept": "Spiegelung an der x-Achse",
+       "example": "$f(x) = x^2 + x$ wird zu $-f(x) = -x^2 - x$."
+      },
+      {
+       "concept": "Spiegelung an der y-Achse",
+       "example": "$f(x) = x^2 + x$ wird zu $f(-x) = (-x)^2 + (-x) = x^2 - x$."
+      },
+      {
+       "concept": "Spiegelung am Ursprung",
+       "example": "$f(x) = x^2 + x$ wird zu $-f(-x) = -x^2 + x$."
+      },
+      {
+       "concept": "Symmetrische Funktion",
+       "example": "$f(x) = x^2$: $f(-x) = x^2$. Die Spiegelung an der $y$-Achse ändert nichts, weil die Parabel achsensymmetrisch ist."
+      },
+      {
+       "concept": "Kubische Funktion",
+       "example": "$f(x) = 2x^3 + 1{,}5$: an der $x$-Achse $-2x^3 - 1{,}5$, an der $y$-Achse $-2x^3 + 1{,}5$, am Ursprung $2x^3 - 1{,}5$."
+      },
+      {
+       "concept": "Betrag",
+       "example": "$f(x) = x^2 - 3x - 4$ ist zwischen den Nullstellen $-1$ und $4$ negativ. Bei $|f(x)|$ wird dieses Stück nach oben geklappt."
+      }
+     ],
+     "story": {
+      "title": "Das Spiegelkabinett",
+      "setting": "Du arbeitest auf der Kirmes im Spiegelkabinett. Jeder Spiegel verändert eine Kurve $f$ auf eine andere Art. Du musst herausfinden, welcher Spiegel welcher Term ist.",
+      "scenes": [
+       {
+        "heading": "Der Bodenspiegel",
+        "narration": [
+         "Der erste Spiegel liegt am Boden, also entlang der $x$-Achse. Ein Punkt $(2|-3)$ erscheint darin als $(2|3)$.",
+         "Der $x$-Wert bleibt, der $y$-Wert wechselt das Vorzeichen. Das ist $-f(x)$."
+        ],
+        "challenge": {
+         "prompt": "Welcher Term gehört zur Spiegelung an der $x$-Achse?",
+         "options": [
+          "$f(-x)$",
+          "$-f(x)$",
+          "$|f(x)|$"
+         ],
+         "answer": 1,
+         "explain": "Das Minus vor $f$ ändert das Vorzeichen jedes $y$-Werts.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Wandspiegel",
+        "narration": [
+         "Der zweite Spiegel steht senkrecht, entlang der $y$-Achse. Links und rechts werden vertauscht: $(2|-3)$ erscheint als $(-2|-3)$.",
+         "Im Term ersetzt du $x$ durch $-x$. Bei $f(x) = x^2 + x$ ergibt das $(-x)^2 + (-x) = x^2 - x$."
+        ],
+        "challenge": {
+         "prompt": "Spiegle $f(x) = 2x^3 + 1{,}5$ an der $y$-Achse. Gib $f(-x)$ an.",
+         "options": [],
+         "answer": -1,
+         "explain": "$2(-x)^3 + 1{,}5 = -2x^3 + 1{,}5$, denn $(-x)^3 = -x^3$.",
+         "exercise": {
+          "kind": "expression",
+          "exprs": [
+           "-2*x^3+1.5"
+          ],
+          "vars": [
+           "x"
+          ]
+         }
+        }
+       },
+       {
+        "heading": "Der Drehspiegel",
+        "narration": [
+         "Der dritte Spiegel macht beides: erst an der $y$-Achse, dann an der $x$-Achse. Das ist die Spiegelung am Ursprung, $-f(-x)$.",
+         "Aus $(2|-3)$ wird $(-2|3)$. Die Reihenfolge der beiden Klappungen ist egal."
+        ],
+        "challenge": {
+         "prompt": "Spiegle $f(x) = 2x^3 + 1{,}5$ am Ursprung. Gib $-f(-x)$ an.",
+         "options": [],
+         "answer": -1,
+         "explain": "$f(-x) = -2x^3 + 1{,}5$, davon das Negative: $2x^3 - 1{,}5$.",
+         "exercise": {
+          "kind": "expression",
+          "exprs": [
+           "2*x^3-1.5"
+          ],
+          "vars": [
+           "x"
+          ]
+         }
+        }
+       },
+       {
+        "heading": "Der langweilige Spiegel",
+        "narration": [
+         "Ein Besucher hält die Normalparabel $f(x) = x^2$ vor den Wandspiegel. Nichts verändert sich.",
+         "Grund: $(-x)^2 = x^2$. Die Parabel ist an der $y$-Achse symmetrisch."
+        ],
+        "challenge": {
+         "prompt": "Was zeigt der Drehspiegel (Ursprung) für $f(x) = x^2$?",
+         "options": [
+          "$x^2$",
+          "$-x^2$",
+          "$(x-1)^2$"
+         ],
+         "answer": 1,
+         "explain": "$-f(-x) = -(-x)^2 = -x^2$. Das ist dasselbe wie die Spiegelung an der $x$-Achse.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Betragsspiegel",
+        "narration": [
+         "Der letzte Spiegel klappt nur, was unter dem Boden liegt, nach oben. Das ist $|f(x)|$.",
+         "Bei $f(x) = x^2 - 3x - 4$ ist der Teil zwischen den Nullstellen $-1$ und $4$ unten. Der Tiefpunkt $(1{,}5|-6{,}25)$ wird zum Hochpunkt $(1{,}5|6{,}25)$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $|f(0)|$ für $f(x) = x^2 - 3x - 4$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$f(0) = -4$, also $|f(0)| = 4$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "4"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ],
+      "ending": "Du kennst jetzt jeden Spiegel. Minus vor $f$: Boden. Minus vor $x$: Wand. Beides: Drehung um den Ursprung. Betrag: nur das Untere nach oben."
+     },
+     "terms": [
+      {
+       "term": "Spiegelung an der x-Achse",
+       "definition": "$g(x) = -f(x)$; jeder $y$-Wert wechselt das Vorzeichen."
+      },
+      {
+       "term": "Spiegelung an der y-Achse",
+       "definition": "$g(x) = f(-x)$; jeder Punkt $(a|b)$ geht nach $(-a|b)$."
+      },
+      {
+       "term": "Spiegelung am Ursprung",
+       "definition": "$g(x) = -f(-x)$; Punktspiegelung, zusammengesetzt aus Spiegelung an $x$- und $y$-Achse."
+      },
+      {
+       "term": "Betragsfunktion",
+       "definition": "$|f(x)| = f(x)$ für $f(x) \\geq 0$ und $|f(x)| = -f(x)$ für $f(x) < 0$."
+      },
+      {
+       "term": "Nullstelle",
+       "definition": "Stelle, an der der Graph die $x$-Achse trifft; bei $|f|$ bleiben die Nullstellen von $f$ erhalten."
+      },
+      {
+       "term": "Achsensymmetrie",
+       "definition": "Der Graph ändert sich bei Spiegelung an der $y$-Achse nicht, z. B. $x^2$."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$-f(x)$ spiegelt den Graphen an der $x$-Achse.",
+       "isTrue": true,
+       "explain": "Alle $y$-Werte wechseln das Vorzeichen."
+      },
+      {
+       "statement": "$f(-x)$ spiegelt den Graphen an der $x$-Achse.",
+       "isTrue": false,
+       "explain": "$f(-x)$ spiegelt an der $y$-Achse."
+      },
+      {
+       "statement": "$-f(-x)$ ist eine Spiegelung am Koordinatenursprung.",
+       "isTrue": true,
+       "explain": "Spiegelung an beiden Achsen ergibt die Punktspiegelung am Ursprung."
+      },
+      {
+       "statement": "Bei der Spiegelung am Ursprung kommt es auf die Reihenfolge der beiden Achsenspiegelungen an.",
+       "isTrue": false,
+       "explain": "Die Reihenfolge ist egal."
+      },
+      {
+       "statement": "Für $f(x) = x^2 + x$ ist $f(-x) = x^2 - x$.",
+       "isTrue": true,
+       "explain": "$(-x)^2 + (-x) = x^2 - x$."
+      },
+      {
+       "statement": "Der Graph von $|f(x)|$ kann unter der $x$-Achse liegen.",
+       "isTrue": false,
+       "explain": "Ein Betrag ist nie negativ."
+      },
+      {
+       "statement": "$|f(x)|$ hat dieselben Nullstellen wie $f(x)$.",
+       "isTrue": true,
+       "explain": "$|0| = 0$, und nur dort ist der Betrag null."
+      },
+      {
+       "statement": "Bei $|f(x)|$ werden die Teile über der $x$-Achse nach unten gespiegelt.",
+       "isTrue": false,
+       "explain": "Nur die Teile unter der $x$-Achse werden gespiegelt, nach oben."
+      },
+      {
+       "statement": "Die Normalparabel bleibt bei Spiegelung an der $y$-Achse gleich.",
+       "isTrue": true,
+       "explain": "$(-x)^2 = x^2$."
+      },
+      {
+       "statement": "Für $f(x) = 2x^3 + 1{,}5$ ist $-f(-x) = -2x^3 - 1{,}5$.",
+       "isTrue": false,
+       "explain": "$-f(-x) = 2x^3 - 1{,}5$. $-2x^3 - 1{,}5$ ist $-f(x)$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welcher Term beschreibt die Spiegelung von $f$ an der $y$-Achse?",
+       "options": [
+        "$-f(x)$",
+        "$f(-x)$",
+        "$-f(-x)$",
+        "$|f(x)|$"
+       ],
+       "answer": 1,
+       "explain": "Minus vor $x$: an der $y$-Achse."
+      },
+      {
+       "question": "$P(3|2)$ liegt auf dem Graphen von $f$. Welcher Punkt liegt auf $-f(x)$?",
+       "options": [
+        "$(-3|2)$",
+        "$(3|-2)$",
+        "$(-3|-2)$",
+        "$(2|3)$"
+       ],
+       "answer": 1,
+       "explain": "Nur der $y$-Wert wechselt das Vorzeichen."
+      },
+      {
+       "question": "$P(3|2)$ liegt auf dem Graphen von $f$. Welcher Punkt liegt auf $-f(-x)$?",
+       "options": [
+        "$(3|-2)$",
+        "$(-3|2)$",
+        "$(2|-3)$",
+        "$(-3|-2)$"
+       ],
+       "answer": 3,
+       "explain": "Spiegelung am Ursprung: beide Koordinaten wechseln das Vorzeichen."
+      },
+      {
+       "question": "Was ist $-f(x)$ für $f(x) = x^2 + x$?",
+       "options": [
+        "$-x^2 - x$",
+        "$x^2 - x$",
+        "$-x^2 + x$",
+        "$x^2 + x$"
+       ],
+       "answer": 0,
+       "explain": "Jeder Summand wechselt das Vorzeichen."
+      },
+      {
+       "question": "Was passiert beim Graphen von $|f(x)|$ mit einem Teil über der $x$-Achse?",
+       "options": [
+        "Er wird nach unten gespiegelt",
+        "Er verschwindet",
+        "Er bleibt unverändert",
+        "Er wird an der $y$-Achse gespiegelt"
+       ],
+       "answer": 2,
+       "explain": "Nur negative Teile werden verändert."
+      },
+      {
+       "question": "Welche Nullstellen hat $|x^2 - 3x - 4|$?",
+       "options": [
+        "$1$ und $-4$",
+        "keine",
+        "$-1$ und $4$",
+        "$0$ und $4$"
+       ],
+       "answer": 2,
+       "explain": "Dieselben wie $x^2 - 3x - 4 = (x+1)(x-4)$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "$-f(x)$ spiegelt den Graphen an der ___.",
+       "answer": "x-Achse",
+       "hint": "waagrechte Achse"
+      },
+      {
+       "sentence": "$f(-x)$ spiegelt den Graphen an der ___.",
+       "answer": "y-Achse",
+       "hint": "senkrechte Achse"
+      },
+      {
+       "sentence": "$-f(-x)$ ist eine Spiegelung am ___.",
+       "answer": "Ursprung",
+       "hint": "Punkt (0|0)"
+      },
+      {
+       "sentence": "Bei $|f(x)|$ werden die Teile unterhalb der $x$-Achse nach ___ gespiegelt.",
+       "answer": "oben",
+       "hint": "Richtung"
+      },
+      {
+       "sentence": "$|f(x)|$ hat dieselben ___ wie $f(x)$.",
+       "answer": "Nullstellen",
+       "hint": "Schnittpunkte mit der x-Achse"
+      },
+      {
+       "sentence": "Für $f(x) = x^2 + x$ ist $-f(-x) = -x^2 + $___.",
+       "answer": "x",
+       "hint": "erst f(-x), dann Vorzeichen wechseln"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Zeichne den Graphen von $|f(x)|$ aus dem Graphen von $f$.",
+       "items": [
+        "Graph von $f$ zeichnen",
+        "Nullstellen von $f$ markieren",
+        "Teile über der $x$-Achse unverändert lassen",
+        "Teile unter der $x$-Achse an der $x$-Achse nach oben spiegeln"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Spiegle $f(x) = x^2 + x$ an der $y$-Achse.",
+       "options": [
+        "$-x^2 - x$",
+        "$x^2 - x$",
+        "$-x^2 + x$",
+        "$x^2 + x$"
+       ],
+       "answer": 1,
+       "explain": "$f(-x) = (-x)^2 + (-x) = x^2 - x$."
+      },
+      {
+       "question": "Spiegle $f(x) = x^2 + x$ am Ursprung.",
+       "options": [
+        "$-x^2 + x$",
+        "$x^2 - x$",
+        "$-x^2 - x$",
+        "$x^2 + x$"
+       ],
+       "answer": 0,
+       "explain": "$-f(-x) = -(x^2 - x) = -x^2 + x$."
+      },
+      {
+       "question": "Für $f(x) = 2x^3 + 1{,}5$ ist ein Graph durch $g(x) = -2x^3 + 1{,}5$ gegeben. Welche Spiegelung ist das?",
+       "options": [
+        "an der $x$-Achse",
+        "am Ursprung",
+        "an der $y$-Achse",
+        "keine Spiegelung"
+       ],
+       "answer": 2,
+       "explain": "$f(-x) = 2(-x)^3 + 1{,}5 = -2x^3 + 1{,}5$."
+      },
+      {
+       "question": "Für $f(x) = x^2$ gilt $-f(x) = -f(-x)$. Warum?",
+       "options": [
+        "Weil $f(-x) = f(x)$ gilt",
+        "Weil jede Funktion so ist",
+        "Weil $f$ keine Nullstelle hat",
+        "Weil $x^2$ negativ sein kann"
+       ],
+       "answer": 0,
+       "explain": "Die Parabel ist achsensymmetrisch: $(-x)^2 = x^2$."
+      },
+      {
+       "question": "$f(x) = x^2 - 3x - 4$. Welchen Wert hat $|f(1{,}5)|$?",
+       "options": [
+        "$-6{,}25$",
+        "$2{,}25$",
+        "$6{,}25$",
+        "$0$"
+       ],
+       "answer": 2,
+       "explain": "$f(1{,}5) = 2{,}25 - 4{,}5 - 4 = -6{,}25$, Betrag $6{,}25$."
+      },
+      {
+       "question": "$f(x) = x^2 - 3x - 4$. In welchem Bereich unterscheidet sich der Graph von $|f(x)|$ von dem von $f$?",
+       "options": [
+        "für $x < -1$",
+        "für $-1 < x < 4$",
+        "für $x > 4$",
+        "überall"
+       ],
+       "answer": 1,
+       "explain": "Nur dort ist $f(x) < 0$; dieser Teil wird nach oben geklappt."
+      },
+      {
+       "question": "$P(-2|5)$ liegt auf dem Graphen von $f$. Welcher Punkt liegt auf $f(-x)$?",
+       "options": [
+        "$(2|5)$",
+        "$(-2|-5)$",
+        "$(2|-5)$",
+        "$(5|-2)$"
+       ],
+       "answer": 0,
+       "explain": "Spiegelung an der $y$-Achse: nur $x$ wechselt das Vorzeichen. Probe: $g(2) = f(-2) = 5$."
+      },
+      {
+       "question": "Welche Aussage über $|f(x)|$ ist falsch?",
+       "options": [
+        "Der Graph liegt nie unter der $x$-Achse",
+        "Die Nullstellen bleiben gleich",
+        "Der Graph ist immer an der $y$-Achse symmetrisch",
+        "Wo $f(x) \\geq 0$ ist, gilt $|f(x)| = f(x)$"
+       ],
+       "answer": 2,
+       "explain": "Der Betrag ändert nur negative Werte; Symmetrie zur $y$-Achse entsteht dadurch nicht automatisch."
+      },
+      {
+       "question": "Welcher Term gehört zu: Spiegelung an der $x$-Achse, danach an der $y$-Achse?",
+       "options": [
+        "$-f(x)$",
+        "$f(-x)$",
+        "$|f(x)|$",
+        "$-f(-x)$"
+       ],
+       "answer": 3,
+       "explain": "Beide Spiegelungen zusammen ergeben die Ursprungsspiegelung, egal in welcher Reihenfolge."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Spiegelung an der x-Achse",
+        "latex": "g(x) = -f(x)",
+        "explain": "Wenn der Graph nach unten umgeklappt werden soll: alle $y$-Werte mit $-1$ multiplizieren."
+       },
+       {
+        "name": "Spiegelung an der y-Achse",
+        "latex": "g(x) = f(-x)",
+        "explain": "Wenn links und rechts vertauscht werden sollen: jedes $x$ durch $-x$ ersetzen."
+       },
+       {
+        "name": "Spiegelung am Ursprung",
+        "latex": "g(x) = -f(-x)",
+        "explain": "Beide Spiegelungen nacheinander, Reihenfolge egal."
+       },
+       {
+        "name": "Betrag einer Funktion",
+        "latex": "|f(x)| = \\begin{cases} f(x) & f(x) \\geq 0 \\\\ -f(x) & f(x) < 0 \\end{cases}",
+        "explain": "Negative Teile werden an der $x$-Achse nach oben gespiegelt, der Rest bleibt."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Punkt spiegeln",
+        "problem": "$P(2|-3)$ liegt auf dem Graphen von $f$. Bestimme die Bildpunkte auf $-f(x)$, $f(-x)$, $-f(-x)$ und $|f(x)|$.",
+        "result": "$(2|3)$, $(-2|-3)$, $(-2|3)$, $(2|3)$",
+        "steps": [
+         {
+          "explain": "$-f(x)$: $x$ bleibt, $y$ wechselt das Vorzeichen.",
+          "work": "(2|-3) \\to (2|3)",
+          "check": {
+           "prompt": "$y$-Wert auf $-f(x)$?",
+           "kind": "number",
+           "exprs": [
+            "3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$f(-x)$: $x$ wechselt das Vorzeichen, $y$ bleibt.",
+          "work": "(2|-3) \\to (-2|-3)",
+          "check": {
+           "prompt": "$x$-Wert auf $f(-x)$?",
+           "kind": "number",
+           "exprs": [
+            "-2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$-f(-x)$: beide Koordinaten wechseln das Vorzeichen.",
+          "work": "(2|-3) \\to (-2|3)",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$|f(x)|$: $x$ bleibt, der $y$-Wert wird zum Betrag.",
+          "work": "(2|-3) \\to (2|\\,|-3|\\,) = (2|3)",
+          "check": {
+           "prompt": "$y$-Wert auf $|f(x)|$?",
+           "kind": "number",
+           "exprs": [
+            "3"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Terme spiegeln: Parabel",
+        "problem": "Spiegle $f(x) = x^2 + x$ an der $x$-Achse, an der $y$-Achse und am Ursprung.",
+        "result": "$-x^2 - x$, $x^2 - x$, $-x^2 + x$",
+        "steps": [
+         {
+          "explain": "$x$-Achse: den ganzen Term mit $-1$ multiplizieren.",
+          "work": "-f(x) = -x^2 - x",
+          "check": {
+           "prompt": "Gib $-f(x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "-x^2-x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "$y$-Achse: jedes $x$ durch $-x$ ersetzen.",
+          "work": "f(-x) = (-x)^2 + (-x) = x^2 - x",
+          "check": {
+           "prompt": "Gib $f(-x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "x^2-x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Ursprung: das Ergebnis von $f(-x)$ noch mit $-1$ multiplizieren.",
+          "work": "-f(-x) = -x^2 + x",
+          "check": {
+           "prompt": "Gib $-f(-x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "-x^2+x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "title": "Terme spiegeln: kubische Funktion",
+        "problem": "Spiegle $f(x) = 2x^3 + 1{,}5$ an der $x$-Achse, an der $y$-Achse und am Ursprung.",
+        "result": "$-2x^3 - 1{,}5$, $-2x^3 + 1{,}5$, $2x^3 - 1{,}5$",
+        "steps": [
+         {
+          "explain": "$x$-Achse: Vorzeichen jedes Summanden wechseln.",
+          "work": "-f(x) = -2x^3 - 1{,}5",
+          "check": {
+           "prompt": "Gib $-f(x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "-2*x^3-1.5"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "$y$-Achse: $(-x)^3 = -x^3$, die Konstante bleibt.",
+          "work": "f(-x) = 2(-x)^3 + 1{,}5 = -2x^3 + 1{,}5",
+          "check": {
+           "prompt": "Gib $f(-x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "-2*x^3+1.5"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Ursprung: $f(-x)$ mit $-1$ multiplizieren.",
+          "work": "-f(-x) = 2x^3 - 1{,}5",
+          "check": {
+           "prompt": "Gib $-f(-x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "2*x^3-1.5"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "title": "Graph von |f(x)| (Matura-Niveau)",
+        "problem": "Skizziere den Graphen von $g(x) = |x^2 - 3x - 4|$ und bestimme Nullstellen und den Hochpunkt im Bereich zwischen den Nullstellen.",
+        "result": "Nullstellen $-1$ und $4$; Hochpunkt $(1{,}5|6{,}25)$",
+        "steps": [
+         {
+          "explain": "Nullstellen von $f$ durch Faktorisieren; sie bleiben Nullstellen von $|f|$.",
+          "work": "x^2 - 3x - 4 = (x + 1)(x - 4) = 0 \\Rightarrow x = -1,\\; x = 4",
+          "check": {
+           "prompt": "Nullstellen?",
+           "kind": "set",
+           "exprs": [
+            "-1",
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zwischen den Nullstellen ist $f$ negativ; der Scheitel liegt in der Mitte bei $x = 1{,}5$.",
+          "work": "f(1{,}5) = 2{,}25 - 4{,}5 - 4 = -6{,}25",
+          "check": {
+           "prompt": "$f(1{,}5) = ?$",
+           "kind": "number",
+           "exprs": [
+            "-6.25"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Dieser Teil wird an der $x$-Achse nach oben gespiegelt: Der Tiefpunkt wird zum Hochpunkt.",
+          "work": "g(1{,}5) = |-6{,}25| = 6{,}25",
+          "check": {
+           "prompt": "$g(1{,}5) = ?$",
+           "kind": "number",
+           "exprs": [
+            "6.25"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausserhalb von $[-1; 4]$ ist $f \\geq 0$ und bleibt unverändert, z. B. $g(5) = f(5) = 6$.",
+          "work": "g(5) = 25 - 15 - 4 = 6",
+          "check": {
+           "prompt": "$g(5) = ?$",
+           "kind": "number",
+           "exprs": [
+            "6"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Punkt an der y-Achse spiegeln",
+        "skill": "f(-x) an einem Punkt",
+        "difficulty": 1,
+        "text": "Der Punkt $P({p}|{q})$ liegt auf dem Graphen von $f$. Welcher Punkt liegt auf dem Graphen von $g(x) = f(-x)$?",
+        "params": [
+         {
+          "name": "p",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "q",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "xn",
+          "expr": "-p"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "number",
+          "exprs": [
+           "xn"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "y",
+          "kind": "number",
+          "exprs": [
+           "q"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Minus vor $x$: Spiegelung an der $y$-Achse.",
+        "steps": [
+         "$f(-x)$ spiegelt an der $y$-Achse: der $x$-Wert wechselt das Vorzeichen.",
+         "Neuer Punkt: $({xn}|{q})$.",
+         "Probe: $g({xn}) = f({p}) = {q}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Punkt an der x-Achse und am Ursprung spiegeln",
+        "skill": "-f(x) und -f(-x) an einem Punkt",
+        "difficulty": 1,
+        "text": "Der Punkt $P({p}|{q})$ liegt auf dem Graphen von $f$. Welcher Punkt liegt auf dem Graphen von $g(x) = -f(-x)$?",
+        "params": [
+         {
+          "name": "p",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "q",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "xn",
+          "expr": "-p"
+         },
+         {
+          "name": "yn",
+          "expr": "-q"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "number",
+          "exprs": [
+           "xn"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "y",
+          "kind": "number",
+          "exprs": [
+           "yn"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Spiegelung am Ursprung: beide Koordinaten wechseln das Vorzeichen.",
+        "steps": [
+         "Spiegelung an der $y$-Achse: $({xn}|{q})$.",
+         "Danach an der $x$-Achse: $({xn}|{yn})$.",
+         "Probe: $g({xn}) = -f({p}) = {yn}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Parabel an der y-Achse spiegeln",
+        "skill": "f(-x) als Term",
+        "difficulty": 2,
+        "text": "Gegeben ist $f(x) = {a:c}x^2 {b:c+}x {c:+}$. Gib den Term von $g(x) = f(-x)$ an.",
+        "params": [
+         {
+          "name": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "nb",
+          "expr": "-b"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "g(x)",
+          "kind": "expression",
+          "exprs": [
+           "a*x^2-b*x+c"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "{a:c}x^2 {nb:c+}x {c:+}"
+         }
+        ],
+        "hint": "Ersetze jedes $x$ durch $(-x)$. Beachte: $(-x)^2 = x^2$.",
+        "steps": [
+         "$g(x) = {a:c}(-x)^2 {b:c+}(-x) {c:+}$",
+         "$(-x)^2 = x^2$, und $(-x)$ dreht das Vorzeichen des linearen Glieds.",
+         "$g(x) = {a:c}x^2 {nb:c+}x {c:+}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Kubische Funktion am Ursprung spiegeln",
+        "skill": "-f(-x) als Term",
+        "difficulty": 3,
+        "text": "Gegeben ist $f(x) = {a:c}x^3 {b:c+}x^2 {c:+}$. Gib den Term von $g(x) = -f(-x)$ an.",
+        "params": [
+         {
+          "name": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "na",
+          "expr": "-a"
+         },
+         {
+          "name": "nb",
+          "expr": "-b"
+         },
+         {
+          "name": "nc",
+          "expr": "-c"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "g(x)",
+          "kind": "expression",
+          "exprs": [
+           "a*x^3-b*x^2-c"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "{a:c}x^3 {nb:c+}x^2 {nc:+}"
+         }
+        ],
+        "hint": "Zuerst $f(-x)$ bilden: $(-x)^3 = -x^3$, $(-x)^2 = x^2$. Dann alles mit $-1$ multiplizieren.",
+        "steps": [
+         "$f(-x) = {a:c}(-x)^3 {b:c+}(-x)^2 {c:+} = {na:c}x^3 {b:c+}x^2 {c:+}$",
+         "Mit $-1$ multiplizieren: jedes Vorzeichen wechselt.",
+         "$g(x) = -f(-x) = {a:c}x^3 {nb:c+}x^2 {nc:+}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Betrag einer Geraden",
+        "skill": "|f(x)| auswerten und Nullstelle finden",
+        "difficulty": 2,
+        "text": "Gegeben ist $f(x) = {a:c}x {b:+}$ und $g(x) = |f(x)|$. Bestimme die Nullstelle von $g$ und den Wert $g({p})$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "x0",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "p",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "b",
+          "expr": "-a*x0"
+         },
+         {
+          "name": "fp",
+          "expr": "a*p+b"
+         },
+         {
+          "name": "gp",
+          "expr": "abs(a*p+b)"
+         }
+        ],
+        "constraints": [
+         "fp < 0"
+        ],
+        "answers": [
+         {
+          "label": "Nullstelle",
+          "kind": "number",
+          "exprs": [
+           "x0"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "Funktionswert",
+          "kind": "number",
+          "exprs": [
+           "gp"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "$|f|$ hat dieselbe Nullstelle wie $f$. Für den Wert zuerst $f({p})$ berechnen, dann den Betrag nehmen.",
+        "steps": [
+         "Nullstelle: ${a:c}x {b:+} = 0 \\Rightarrow x = {x0}$.",
+         "$f({p}) = {a} \\cdot ({p}) {b:+} = {fp}$; das ist negativ, der Punkt liegt unter der $x$-Achse.",
+         "Er wird nach oben gespiegelt: $g({p}) = |{fp}| = {gp}$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

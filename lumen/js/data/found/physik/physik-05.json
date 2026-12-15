@@ -1,0 +1,1997 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Ort, Geschwindigkeit und Beschleunigung",
+  "emoji": "🏎️",
+  "summary": "Ort als Ortsvektor, mittlere und momentane Geschwindigkeit sowie Beschleunigung, jeweils als Vektor und als Betrag (Skalar).",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Geschwindigkeit – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Geschwindigkeit"
+   },
+   {
+    "kind": "url",
+    "name": "Beschleunigung – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Beschleunigung"
+   },
+   {
+    "kind": "url",
+    "name": "Ortsvektor – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Ortsvektor"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Kinematik: Ort, Geschwindigkeit, Beschleunigung",
+   "blocks": [
+    {
+     "title": "Ort und Geschwindigkeit: Skalar und Vektor",
+     "emoji": "🧭",
+     "lernziele": [
+      "physik-05"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Definition; Durchschnittsgeschwindigkeit; Beziehung zum Ort; Beziehung zur Wegstrecke; Einheiten; Geschwindigkeiten und Bezugssystem"
+      },
+      {
+       "source": 3,
+       "location": "Einleitung; Schreibweisen; Ortsvektor in verschiedenen Koordinatensystemen; Verbindungsvektor"
+      }
+     ],
+     "overview": [
+      "Der **Ort** eines Körpers wird mit dem Ortsvektor $\\vec r$ angegeben. Er zeigt vom Ursprung $O$ zum Punkt. Seine Komponenten sind die kartesischen Koordinaten des Punktes.",
+      "Die **Geschwindigkeit** $\\vec v$ ist ein Vektor: Sie hat einen Betrag und eine Richtung. Ihr Betrag $v = |\\vec v|$ ist das Tempo, also das, was der Tacho anzeigt.",
+      "Die **mittlere Geschwindigkeit** ist $\\Delta \\vec r / \\Delta t$. Die **momentane Geschwindigkeit** ist der Grenzwert davon für $\\Delta t \\to 0$, also die Ableitung $\\vec v = \\mathrm d\\vec r / \\mathrm dt$."
+     ],
+     "intro": {
+      "hook": "Dein Auto-Tacho zeigt konstant 50 km/h, und du fährst im Kreisverkehr. Ist deine Geschwindigkeit konstant? Physikalisch: nein.",
+      "why": "Ort und Geschwindigkeit sind die Grundbegriffe der Kinematik. Ohne die Unterscheidung von Vektor und Betrag verstehst du später weder Beschleunigung noch Kreisbewegung.",
+      "goals": [
+       "Du kannst den Ort eines Körpers als Ortsvektor angeben.",
+       "Du kannst mittlere und momentane Geschwindigkeit definieren.",
+       "Du unterscheidest die Geschwindigkeit als Vektor vom Tempo als Skalar.",
+       "Du rechnest Durchschnittsgeschwindigkeiten und rechnest m/s und km/h um."
+      ]
+     },
+     "keyPoints": [
+      "Ortsvektor $\\vec r$: Pfeil vom Ursprung $O$ zum Punkt $P$; Komponenten = Koordinaten.",
+      "Verbindungsvektor von $A$ nach $B$: $\\vec r_B - \\vec r_A$.",
+      "Mittlere Geschwindigkeit: $\\vec v \\approx \\Delta \\vec r/\\Delta t$ mit $\\Delta \\vec r = \\vec r(t+\\Delta t) - \\vec r(t)$.",
+      "Momentane Geschwindigkeit: $\\vec v(t) = \\lim_{\\Delta t \\to 0} \\Delta \\vec r/\\Delta t = \\mathrm d\\vec r/\\mathrm dt$; sie zeigt tangential zur Bahn.",
+      "Tempo (Skalar): $v = |\\vec v|$. Durchschnittstempo = Gesamtstrecke / Gesamtzeit.",
+      "$1\\,\\mathrm{m/s} = 3{,}6\\,\\mathrm{km/h}$ (exakt). Geschwindigkeit ist immer relativ zu einem Bezugssystem."
+     ],
+     "examples": [
+      {
+       "concept": "Tempo als Skalar",
+       "example": "Der Tacho zeigt nur den Betrag $v$, zum Beispiel 50 km/h. Die Richtung zeigt er nicht."
+      },
+      {
+       "concept": "Durchschnitt über gleiche Zeiten",
+       "example": "Je 0,5 h mit 50 km/h und 100 km/h: Durchschnitt 75 km/h."
+      },
+      {
+       "concept": "Durchschnitt über gleiche Strecken",
+       "example": "Je 25 km mit 50 km/h und 100 km/h: 50 km in 0,75 h, also etwa 66,7 km/h, nicht 75 km/h."
+      },
+      {
+       "concept": "Gleicher Durchschnitt, anderer Verlauf",
+       "example": "100 km in 1 h ergibt 100 km/h. Das geht auch mit 15 min bei 200 km/h und 45 min bei 66,7 km/h."
+      },
+      {
+       "concept": "Bezugssystem",
+       "example": "Tram fährt 50 km/h, du gehst darin 5 km/h. Gegenüber der Strasse: 55 km/h in Fahrtrichtung, 45 km/h dagegen."
+      },
+      {
+       "concept": "Merkur",
+       "example": "Der Merkur hat im Mittel 47,36 km/s, schwankt aber wegen seiner elliptischen Bahn zwischen 39 und 59 km/s."
+      }
+     ],
+     "story": {
+      "title": "Der Velokurier",
+      "setting": "Du arbeitest einen Tag als Velokurier in der Stadt. Dein GPS speichert jede Sekunde deinen Ort.",
+      "ending": "Am Abend weisst du: Der Tacho kennt nur das Tempo. Die Physik will Betrag und Richtung.",
+      "scenes": [
+       {
+        "heading": "Wo bin ich?",
+        "narration": [
+         "Die Zentrale legt den Ursprung $O$ auf den Bahnhof. Die x-Achse zeigt nach Osten, die y-Achse nach Norden.",
+         "Dein erstes Paket liegt 3 km östlich und 4 km nördlich. Dein Ortsvektor ist $\\vec r = (3, 4)\\,\\mathrm{km}$."
+        ],
+        "challenge": {
+         "prompt": "Was beschreiben die Komponenten des Ortsvektors in einem kartesischen System mit Ursprung als Bezugspunkt?",
+         "options": [
+          "Die Koordinaten des Punktes",
+          "Die zurückgelegte Strecke",
+          "Das Tempo"
+         ],
+         "answer": 0,
+         "explain": "Mit dem Ursprung als Bezugspunkt stimmen die Komponenten mit den Koordinaten überein.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Abkürzung",
+        "narration": [
+         "Um 10:00 bist du bei $A = (2, 1)\\,\\mathrm m$ auf einem Platz, um 10:00:02 bei $B$. Dein Verschiebungsvektor ist $\\vec r_B - \\vec r_A$.",
+         "Beispiel: Von $(0,0)$ nach $(6, 8)$ in 2 s ergibt $\\Delta\\vec r = (6, 8)\\,\\mathrm m$ und $\\vec v = (3, 4)\\,\\mathrm{m/s}$, Betrag $5\\,\\mathrm{m/s}$.",
+         "Jetzt fährst du in 2 s von $(1, 2)$ nach $(7, 10)$ (in m)."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist der Betrag deiner mittleren Geschwindigkeit in m/s?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\Delta\\vec r = (6, 8)\\,\\mathrm m$, $|\\Delta\\vec r| = 10\\,\\mathrm m$, also $10/2 = 5\\,\\mathrm{m/s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "5"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Hin mit 50, zurück mit 100",
+        "narration": [
+         "Eine Tour geht 25 km hin mit 50 km/h und 25 km zurück mit 100 km/h.",
+         "Zeiten: $0{,}5\\,\\mathrm h$ und $0{,}25\\,\\mathrm h$. Durchschnittstempo $= 50\\,\\mathrm{km} / 0{,}75\\,\\mathrm h \\approx 66{,}7\\,\\mathrm{km/h}$.",
+         "Nächste Tour: 30 km mit 20 km/h, danach 30 km mit 60 km/h."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist dein Durchschnittstempo in km/h?",
+         "options": [],
+         "answer": -1,
+         "explain": "$t = 1{,}5\\,\\mathrm h + 0{,}5\\,\\mathrm h = 2\\,\\mathrm h$; $60\\,\\mathrm{km}/2\\,\\mathrm h = 30\\,\\mathrm{km/h}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "30"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Kreisel",
+        "narration": [
+         "Im Kreisverkehr zeigt dein Tacho konstant 18 km/h. Deine Richtung ändert sich aber dauernd.",
+         "Die momentane Geschwindigkeit zeigt immer **tangential** zur Bahn."
+        ],
+        "challenge": {
+         "prompt": "Was gilt im Kreisverkehr bei konstantem Tacho-Wert?",
+         "options": [
+          "Tempo und Geschwindigkeitsvektor sind konstant",
+          "Das Tempo ist konstant, der Geschwindigkeitsvektor nicht",
+          "Das Tempo ändert sich, der Vektor nicht"
+         ],
+         "answer": 1,
+         "explain": "Der Betrag bleibt gleich, die Richtung ändert sich. Also ändert sich der Vektor.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Einheiten im Funk",
+        "narration": [
+         "Die Zentrale funkt in m/s, dein Tacho zeigt km/h. Es gilt exakt $1\\,\\mathrm{m/s} = 3{,}6\\,\\mathrm{km/h}$.",
+         "Beispiel: $10\\,\\mathrm{m/s} = 36\\,\\mathrm{km/h}$."
+        ],
+        "challenge": {
+         "prompt": "Dein Tacho zeigt 18 km/h. Wie viele m/s sind das?",
+         "options": [],
+         "answer": -1,
+         "explain": "$18 / 3{,}6 = 5\\,\\mathrm{m/s}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "5"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ortsvektor",
+       "definition": "Vektor vom festen Bezugspunkt (Ursprung $O$) zu einem Punkt; in der Physik oft $\\vec r$."
+      },
+      {
+       "term": "Verbindungsvektor",
+       "definition": "Vektor von $P$ nach $Q$: $\\vec q - \\vec p$."
+      },
+      {
+       "term": "Verschiebung $\\Delta\\vec r$",
+       "definition": "$\\vec r(t+\\Delta t) - \\vec r(t)$; die Sehne zwischen zwei Bahnpunkten."
+      },
+      {
+       "term": "Geschwindigkeit $\\vec v$",
+       "definition": "Vektor mit Betrag und Richtung; zeitliche Ableitung des Ortsvektors."
+      },
+      {
+       "term": "Tempo (Schnelligkeit)",
+       "definition": "Betrag $v = |\\vec v|$ der Geschwindigkeit; ein Skalar, den der Tacho anzeigt."
+      },
+      {
+       "term": "Mittlere Geschwindigkeit",
+       "definition": "$\\Delta\\vec r/\\Delta t$ über ein Zeitintervall."
+      },
+      {
+       "term": "Durchschnittstempo",
+       "definition": "Gesamte Strecke geteilt durch gesamte Zeit."
+      },
+      {
+       "term": "Momentangeschwindigkeit",
+       "definition": "$\\vec v(t) = \\lim_{\\Delta t\\to 0}\\Delta\\vec r/\\Delta t = \\mathrm d\\vec r/\\mathrm dt$; tangential zur Bahn."
+      },
+      {
+       "term": "Bezugssystem",
+       "definition": "System, relativ zu dem eine Geschwindigkeit angegeben wird."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Geschwindigkeit ist ein Vektor mit Betrag und Richtung.",
+       "isTrue": true,
+       "explain": "So ist sie definiert; das Symbol ist $\\vec v$."
+      },
+      {
+       "statement": "Der Tacho zeigt den Geschwindigkeitsvektor an.",
+       "isTrue": false,
+       "explain": "Er zeigt nur den Betrag, also das Tempo."
+      },
+      {
+       "statement": "Die momentane Geschwindigkeit zeigt tangential zur Bahn.",
+       "isTrue": true,
+       "explain": "Sie ist der Grenzwert der Sehnenrichtung $\\Delta\\vec r$."
+      },
+      {
+       "statement": "Wer je 25 km mit 50 und 100 km/h fährt, hat im Schnitt 75 km/h.",
+       "isTrue": false,
+       "explain": "50 km in 0,75 h ergeben etwa 66,7 km/h."
+      },
+      {
+       "statement": "$1\\,\\mathrm{m/s}$ entspricht exakt $3{,}6\\,\\mathrm{km/h}$.",
+       "isTrue": true,
+       "explain": "3600 m pro Stunde sind 3,6 km/h."
+      },
+      {
+       "statement": "Der Verbindungsvektor von $A$ nach $B$ ist $\\vec r_A - \\vec r_B$.",
+       "isTrue": false,
+       "explain": "Es ist $\\vec r_B - \\vec r_A$: Ziel minus Start."
+      },
+      {
+       "statement": "Eine Geschwindigkeit ist immer relativ zu einem Bezugssystem.",
+       "isTrue": true,
+       "explain": "Beispiel Tram: 55 oder 45 km/h gegenüber der Strasse."
+      },
+      {
+       "statement": "Bei gleichförmiger Kreisbewegung ist der Geschwindigkeitsvektor konstant.",
+       "isTrue": false,
+       "explain": "Der Betrag ist konstant, die Richtung ändert sich."
+      },
+      {
+       "statement": "Die Strecke berechnet man aus dem Betrag: $s = \\int |\\vec v|\\,\\mathrm dt$.",
+       "isTrue": true,
+       "explain": "Für die Strecke zählt das Tempo, nicht die Richtung."
+      },
+      {
+       "statement": "Mittlere und momentane Geschwindigkeit sind immer gleich.",
+       "isTrue": false,
+       "explain": "Nur über sehr kurze Intervalle liegt die mittlere nahe an der momentanen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist die SI-Einheit der Geschwindigkeit?",
+       "options": [
+        "km/h",
+        "m/s",
+        "m/s²",
+        "Knoten"
+       ],
+       "answer": 1,
+       "explain": "SI-Einheit ist m/s; km/h ist gebräuchlich, aber nicht SI."
+      },
+      {
+       "question": "Wie ist die momentane Geschwindigkeit definiert?",
+       "options": [
+        "$\\Delta s / \\Delta t$ über die ganze Fahrt",
+        "$\\vec r / t$",
+        "$\\mathrm d\\vec r/\\mathrm dt$",
+        "$\\mathrm d\\vec v/\\mathrm dt$"
+       ],
+       "answer": 2,
+       "explain": "Sie ist die Ableitung des Ortsvektors nach der Zeit."
+      },
+      {
+       "question": "Was ist das Tempo $v$?",
+       "options": [
+        "Der Betrag $|\\vec v|$",
+        "Die Richtung von $\\vec v$",
+        "Die x-Komponente von $\\vec v$",
+        "Der Ortsvektor"
+       ],
+       "answer": 0,
+       "explain": "Das Tempo ist der Betrag der Geschwindigkeit, ein Skalar."
+      },
+      {
+       "question": "Wie viele m/s sind 72 km/h?",
+       "options": [
+        "7,2",
+        "20",
+        "259,2",
+        "36"
+       ],
+       "answer": 1,
+       "explain": "$72/3{,}6 = 20$."
+      },
+      {
+       "question": "Wohin zeigt der Ortsvektor eines Punktes $P$?",
+       "options": [
+        "Von $P$ zum Ursprung",
+        "Tangential zur Bahn",
+        "In Bewegungsrichtung",
+        "Vom Ursprung zu $P$"
+       ],
+       "answer": 3,
+       "explain": "Er zeigt vom Bezugspunkt $O$ zum Punkt."
+      },
+      {
+       "question": "Ein Auto fährt 0,5 h mit 50 km/h und 0,5 h mit 100 km/h. Durchschnittstempo?",
+       "options": [
+        "66,7 km/h",
+        "70 km/h",
+        "75 km/h",
+        "80 km/h"
+       ],
+       "answer": 2,
+       "explain": "$(25 + 50)\\,\\mathrm{km} / 1\\,\\mathrm h = 75\\,\\mathrm{km/h}$."
+      },
+      {
+       "question": "Du gehst in einer Tram (50 km/h) mit 5 km/h nach hinten. Dein Tempo gegenüber der Strasse?",
+       "options": [
+        "45 km/h",
+        "50 km/h",
+        "55 km/h",
+        "5 km/h"
+       ],
+       "answer": 0,
+       "explain": "Gegen die Fahrtrichtung: $50 - 5 = 45$ km/h."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Betrag der Geschwindigkeit heisst ___.",
+       "answer": "Tempo",
+       "hint": "Das zeigt der Tacho."
+      },
+      {
+       "sentence": "Die momentane Geschwindigkeit ist die Ableitung des ___ nach der Zeit.",
+       "answer": "Ortsvektors",
+       "hint": "$\\vec r$"
+      },
+      {
+       "sentence": "Die momentane Geschwindigkeit zeigt ___ zur Bahn.",
+       "answer": "tangential",
+       "hint": "Wie eine Tangente."
+      },
+      {
+       "sentence": "$1\\,\\mathrm{m/s}$ = ___ km/h.",
+       "answer": "3,6",
+       "hint": "3600 s pro Stunde."
+      },
+      {
+       "sentence": "Das Durchschnittstempo ist Gesamtstrecke durch ___.",
+       "answer": "Gesamtzeit",
+       "hint": "Nicht der Mittelwert der Tempi."
+      },
+      {
+       "sentence": "Der Ortsvektor zeigt vom ___ zum Punkt.",
+       "answer": "Ursprung",
+       "hint": "Bezugspunkt $O$."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Von der Ortsangabe zur momentanen Geschwindigkeit:",
+       "items": [
+        "Ursprung und Achsen wählen",
+        "Ortsvektoren $\\vec r(t)$ und $\\vec r(t+\\Delta t)$ angeben",
+        "Verschiebung $\\Delta\\vec r$ bilden und durch $\\Delta t$ teilen",
+        "Grenzwert $\\Delta t \\to 0$ bilden"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Körper ist bei $t = 1\\,\\mathrm s$ bei $(2, 1)\\,\\mathrm m$ und bei $t = 3\\,\\mathrm s$ bei $(8, 9)\\,\\mathrm m$. Mittlere Geschwindigkeit?",
+       "options": [
+        "$(6, 8)\\,\\mathrm{m/s}$",
+        "$(3, 4)\\,\\mathrm{m/s}$",
+        "$(4, 3)\\,\\mathrm{m/s}$",
+        "$(5, 5)\\,\\mathrm{m/s}$"
+       ],
+       "answer": 1,
+       "explain": "$\\Delta\\vec r = (6, 8)\\,\\mathrm m$, geteilt durch $2\\,\\mathrm s$."
+      },
+      {
+       "question": "Betrag der mittleren Geschwindigkeit aus der vorigen Aufgabe?",
+       "options": [
+        "5 m/s",
+        "7 m/s",
+        "10 m/s",
+        "3,5 m/s"
+       ],
+       "answer": 0,
+       "explain": "$\\sqrt{3^2 + 4^2} = 5$."
+      },
+      {
+       "question": "Je 30 km mit 20 km/h und mit 60 km/h. Durchschnittstempo?",
+       "options": [
+        "40 km/h",
+        "35 km/h",
+        "30 km/h",
+        "45 km/h"
+       ],
+       "answer": 2,
+       "explain": "$60\\,\\mathrm{km} / (1{,}5 + 0{,}5)\\,\\mathrm h = 30\\,\\mathrm{km/h}$."
+      },
+      {
+       "question": "Warum ist bei der Kreisbewegung $v \\neq 0$, obwohl der Abstand $r$ zum Zentrum konstant ist?",
+       "options": [
+        "Weil $r$ eigentlich wächst",
+        "Weil $\\vec r$ seine Richtung ändert",
+        "Weil das Tempo null ist",
+        "Weil der Ursprung wandert"
+       ],
+       "answer": 1,
+       "explain": "Nicht die Länge, sondern die Richtung von $\\vec r$ ändert sich; $v = |\\mathrm d\\vec r/\\mathrm dt| \\neq |\\dot r|$."
+      },
+      {
+       "question": "Welche Aussage stimmt für eine geschlossene Runde (Start = Ziel)?",
+       "options": [
+        "Mittlere Geschwindigkeit und Durchschnittstempo sind null",
+        "Beide sind gleich gross, aber nicht null",
+        "Das Durchschnittstempo ist null, die mittlere Geschwindigkeit nicht",
+        "Die mittlere Geschwindigkeit ist der Nullvektor, das Durchschnittstempo nicht"
+       ],
+       "answer": 3,
+       "explain": "$\\Delta\\vec r = \\vec 0$, aber die Strecke ist positiv."
+      },
+      {
+       "question": "Wie viele m/s sind 100 km/h (auf 2 Stellen gerundet)?",
+       "options": [
+        "27,78",
+        "36,00",
+        "360,00",
+        "16,67"
+       ],
+       "answer": 0,
+       "explain": "$100/3{,}6 \\approx 27{,}78$."
+      },
+      {
+       "question": "Wie misst man im Alltag meist Geschwindigkeiten?",
+       "options": [
+        "Strecke durch Masse",
+        "Zeit für bekannte Strecke oder Strecke in bekannter Zeit",
+        "Nur mit Radar",
+        "Über die Beschleunigung allein"
+       ],
+       "answer": 1,
+       "explain": "So erhält man eine mittlere Geschwindigkeit; bei kurzen Intervallen nahe der momentanen."
+      },
+      {
+       "question": "Wie erhält man die Verschiebung aus der Geschwindigkeit?",
+       "options": [
+        "$\\vec r_2 - \\vec r_1 = \\int_{t_1}^{t_2} \\vec v\\,\\mathrm dt$",
+        "$\\vec r = \\vec v \\cdot \\vec a$",
+        "$\\vec r = \\mathrm d\\vec v/\\mathrm dt$",
+        "$\\vec r = |\\vec v|/t$"
+       ],
+       "answer": 0,
+       "explain": "Integration kehrt die Ableitung um."
+      },
+      {
+       "question": "Was ist der Verbindungsvektor von $P = (1, 2)$ nach $Q = (4, 6)$?",
+       "options": [
+        "$(5, 8)$",
+        "$(-3, -4)$",
+        "$(3, 4)$",
+        "$(4, 3)$"
+       ],
+       "answer": 2,
+       "explain": "$\\vec q - \\vec p = (3, 4)$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Verbindungsvektor",
+        "latex": "\\overrightarrow{AB} = \\vec r_B - \\vec r_A",
+        "explain": "Für die Verschiebung von Punkt A nach Punkt B."
+       },
+       {
+        "name": "Mittlere Geschwindigkeit",
+        "latex": "\\bar{\\vec v} = \\frac{\\Delta \\vec r}{\\Delta t} = \\frac{\\vec r(t+\\Delta t) - \\vec r(t)}{\\Delta t}",
+        "explain": "Für die Geschwindigkeit über ein ganzes Zeitintervall."
+       },
+       {
+        "name": "Momentangeschwindigkeit",
+        "latex": "\\vec v(t) = \\lim_{\\Delta t \\to 0} \\frac{\\Delta \\vec r}{\\Delta t} = \\frac{\\mathrm d\\vec r}{\\mathrm dt}",
+        "explain": "Für die Geschwindigkeit zu einem Zeitpunkt."
+       },
+       {
+        "name": "Tempo",
+        "latex": "v = |\\vec v| = \\sqrt{v_x^2 + v_y^2 + v_z^2}",
+        "explain": "Für den Betrag aus den Komponenten."
+       },
+       {
+        "name": "Durchschnittstempo",
+        "latex": "\\bar v = \\frac{s_{\\text{gesamt}}}{t_{\\text{gesamt}}}",
+        "explain": "Wenn nach dem mittleren Tempo über eine Strecke gefragt ist."
+       },
+       {
+        "name": "Umrechnung",
+        "latex": "1\\,\\mathrm{m/s} = 3.6\\,\\mathrm{km/h}",
+        "explain": "Von m/s nach km/h mal 3,6, zurück durch 3,6."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "km/h in m/s",
+        "problem": "Rechne $100\\,\\mathrm{km/h}$ in m/s um (2 Nachkommastellen).",
+        "result": "$\\approx 27{,}78\\,\\mathrm{m/s}$",
+        "steps": [
+         {
+          "explain": "Von km/h nach m/s teilt man durch 3,6.",
+          "work": "v = \\frac{100}{3.6}\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausrechnen und auf 2 Stellen runden.",
+          "work": "v \\approx 27.78\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "100/3.6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: zurück mal 3,6.",
+          "work": "27.78 \\cdot 3.6 \\approx 100\\,\\mathrm{km/h}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Durchschnitt über gleiche Zeiten",
+        "problem": "Ein Auto fährt $0{,}5\\,\\mathrm h$ mit $50\\,\\mathrm{km/h}$ und $0{,}5\\,\\mathrm h$ mit $100\\,\\mathrm{km/h}$. Durchschnittstempo?",
+        "result": "$75\\,\\mathrm{km/h}$",
+        "steps": [
+         {
+          "explain": "Teilstrecken berechnen: $s = v \\cdot t$.",
+          "work": "s_1 = 50 \\cdot 0.5 = 25\\,\\mathrm{km},\\; s_2 = 100 \\cdot 0.5 = 50\\,\\mathrm{km}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "75"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Gesamtstrecke durch Gesamtzeit.",
+          "work": "\\bar v = \\frac{75\\,\\mathrm{km}}{1\\,\\mathrm h} = 75\\,\\mathrm{km/h}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "75"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Bei gleichen Zeiten ist das gleich dem Mittelwert der Tempi.",
+          "work": "\\frac{50 + 100}{2} = 75",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Durchschnitt über gleiche Strecken",
+        "problem": "Ein Auto fährt $25\\,\\mathrm{km}$ mit $50\\,\\mathrm{km/h}$ und $25\\,\\mathrm{km}$ mit $100\\,\\mathrm{km/h}$. Durchschnittstempo?",
+        "result": "$\\frac{200}{3}\\,\\mathrm{km/h} \\approx 66{,}7\\,\\mathrm{km/h}$",
+        "steps": [
+         {
+          "explain": "Teilzeiten berechnen: $t = s/v$.",
+          "work": "t_1 = \\frac{25}{50} = 0.5\\,\\mathrm h,\\; t_2 = \\frac{25}{100} = 0.25\\,\\mathrm h",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "0.75"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Gesamtstrecke durch Gesamtzeit.",
+          "work": "\\bar v = \\frac{50}{0.75} = \\frac{200}{3} \\approx 66.7\\,\\mathrm{km/h}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "200/3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Typischer Fehler: einfach mitteln. $75\\,\\mathrm{km/h}$ ist hier falsch, weil die langsame Teilstrecke länger dauert.",
+          "work": "66.7 < 75",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Mittlere Geschwindigkeit als Vektor",
+        "problem": "Ein Ball ist bei $t_1 = 1\\,\\mathrm s$ bei $\\vec r_1 = (2, 1)\\,\\mathrm m$ und bei $t_2 = 3\\,\\mathrm s$ bei $\\vec r_2 = (8, 9)\\,\\mathrm m$. Bestimme $\\bar{\\vec v}$ und ihren Betrag.",
+        "result": "$\\bar{\\vec v} = (3, 4)\\,\\mathrm{m/s}$, $|\\bar{\\vec v}| = 5\\,\\mathrm{m/s}$",
+        "steps": [
+         {
+          "explain": "Verschiebung: Endort minus Anfangsort.",
+          "work": "\\Delta\\vec r = (8-2,\\; 9-1) = (6, 8)\\,\\mathrm m",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zeitintervall bestimmen.",
+          "work": "\\Delta t = 3 - 1 = 2\\,\\mathrm s",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Jede Komponente durch $\\Delta t$ teilen.",
+          "work": "\\bar{\\vec v} = \\left(\\tfrac{6}{2}, \\tfrac{8}{2}\\right) = (3, 4)\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Betrag mit Pythagoras.",
+          "work": "|\\bar{\\vec v}| = \\sqrt{3^2 + 4^2} = 5\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "5"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "km/h in m/s",
+        "skill": "Einheiten umrechnen",
+        "difficulty": 1,
+        "text": "Rechne ${v}\\,\\mathrm{km/h}$ in m/s um.",
+        "params": [
+         {
+          "name": "k",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v",
+          "expr": "18*k"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "v/3.6"
+          ],
+          "vars": [],
+          "display": "{=v/3.6}\\,\\mathrm{m/s}"
+         }
+        ],
+        "hint": "Von km/h nach m/s teilt man durch 3,6.",
+        "steps": [
+         "$v = \\frac{{v}}{3.6}\\,\\mathrm{m/s} = {=v/3.6}\\,\\mathrm{m/s}$",
+         "Probe: ${=v/3.6} \\cdot 3.6 = {v}\\,\\mathrm{km/h}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "m/s in km/h",
+        "skill": "Einheiten umrechnen",
+        "difficulty": 1,
+        "text": "Ein Velofahrer fährt ${u}\\,\\mathrm{m/s}$. Wie viele km/h sind das?",
+        "params": [
+         {
+          "name": "u",
+          "min": 2,
+          "max": 40,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "u*3.6"
+          ],
+          "vars": [],
+          "display": "{=u*3.6}\\,\\mathrm{km/h}"
+         }
+        ],
+        "hint": "Von m/s nach km/h multipliziert man mit 3,6.",
+        "steps": [
+         "$v = {u} \\cdot 3.6\\,\\mathrm{km/h} = {=u*3.6}\\,\\mathrm{km/h}$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Durchschnitt über gleiche Zeiten",
+        "skill": "Durchschnittstempo",
+        "difficulty": 2,
+        "text": "Ein Zug fährt ${t}\\,\\mathrm h$ mit ${a}\\,\\mathrm{km/h}$ und danach ${t}\\,\\mathrm h$ mit ${b}\\,\\mathrm{km/h}$. Berechne das Durchschnittstempo in km/h.",
+        "params": [
+         {
+          "name": "t",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": 40,
+          "max": 120,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 40,
+          "max": 120,
+          "step": 10,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [
+         "a != b"
+        ],
+        "answers": [
+         {
+          "label": "\\bar v",
+          "kind": "number",
+          "exprs": [
+           "(a+b)/2"
+          ],
+          "vars": [],
+          "display": "{=(a+b)/2}\\,\\mathrm{km/h}"
+         }
+        ],
+        "hint": "Berechne zuerst beide Teilstrecken mit $s = v \\cdot t$.",
+        "steps": [
+         "$s_1 = {a} \\cdot {t} = {=a*t}$ km, $s_2 = {b} \\cdot {t} = {=b*t}$ km",
+         "$\\bar v = \\frac{{=a*t} + {=b*t}}{{=2*t}} = {=(a+b)/2}\\,\\mathrm{km/h}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Durchschnitt über gleiche Strecken",
+        "skill": "Durchschnittstempo",
+        "difficulty": 2,
+        "text": "Du fährst ${d}$ km mit ${a}\\,\\mathrm{km/h}$ und dann nochmals ${d}$ km mit ${b}\\,\\mathrm{km/h}$. Berechne dein Durchschnittstempo in km/h.",
+        "params": [
+         {
+          "name": "d",
+          "min": 30,
+          "max": 120,
+          "step": 30,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": 20,
+          "max": 120,
+          "step": 10,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 20,
+          "max": 120,
+          "step": 10,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "t1",
+          "expr": "d/a"
+         },
+         {
+          "name": "t2",
+          "expr": "d/b"
+         }
+        ],
+        "constraints": [
+         "a < b",
+         "isint(2*a*b/(a+b))",
+         "isint(100*t1)",
+         "isint(100*t2)"
+        ],
+        "answers": [
+         {
+          "label": "\\bar v",
+          "kind": "number",
+          "exprs": [
+           "2*d/(t1+t2)"
+          ],
+          "vars": [],
+          "display": "{=2*d/(t1+t2)}\\,\\mathrm{km/h}"
+         }
+        ],
+        "hint": "Nicht einfach mitteln! Berechne zuerst die Teilzeiten $t = s/v$.",
+        "steps": [
+         "$t_1 = \\frac{{d}}{{a}} = {t1}\\,\\mathrm h$, $t_2 = \\frac{{d}}{{b}} = {t2}\\,\\mathrm h$",
+         "$\\bar v = \\frac{{=2*d}\\text{ km}}{{=t1+t2}\\,\\mathrm h} = {=2*d/(t1+t2)}\\,\\mathrm{km/h}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Mittlere Geschwindigkeit als Vektor",
+        "skill": "Vektorielle mittlere Geschwindigkeit",
+        "difficulty": 3,
+        "text": "Ein Körper ist zur Zeit $t_1 = 0\\,\\mathrm s$ bei $({x1}, {y1})\\,\\mathrm m$ und zur Zeit $t_2 = {dt}\\,\\mathrm s$ bei $({x2}, {y2})\\,\\mathrm m$. Berechne die Komponenten der mittleren Geschwindigkeit und ihren Betrag.",
+        "params": [
+         {
+          "name": "k",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "dt",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "x1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "y1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "x2",
+          "expr": "x1+3*k*dt"
+         },
+         {
+          "name": "y2",
+          "expr": "y1+4*k*dt"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "v_x",
+          "kind": "number",
+          "exprs": [
+           "(x2-x1)/dt"
+          ],
+          "vars": [],
+          "display": "{=(x2-x1)/dt}\\,\\mathrm{m/s}"
+         },
+         {
+          "label": "v_y",
+          "kind": "number",
+          "exprs": [
+           "(y2-y1)/dt"
+          ],
+          "vars": [],
+          "display": "{=(y2-y1)/dt}\\,\\mathrm{m/s}"
+         },
+         {
+          "label": "|v|",
+          "kind": "number",
+          "exprs": [
+           "sqrt((x2-x1)^2+(y2-y1)^2)/dt"
+          ],
+          "vars": [],
+          "display": "{=5*k}\\,\\mathrm{m/s}"
+         }
+        ],
+        "hint": "Bilde zuerst die Verschiebung $\\Delta\\vec r = \\vec r_2 - \\vec r_1$.",
+        "steps": [
+         "$\\Delta\\vec r = ({x2} - ({x1}),\\; {y2} - ({y1})) = ({=x2-x1}, {=y2-y1})\\,\\mathrm m$",
+         "$\\bar{\\vec v} = \\frac{\\Delta\\vec r}{{dt}\\,\\mathrm s} = ({=(x2-x1)/dt}, {=(y2-y1)/dt})\\,\\mathrm{m/s}$",
+         "$|\\bar{\\vec v}| = \\sqrt{{=(x2-x1)/dt}^2 + {=(y2-y1)/dt}^2} = {=5*k}\\,\\mathrm{m/s}$"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Beschleunigung: mittlere und momentane, Skalar und Vektor",
+     "emoji": "🚀",
+     "lernziele": [
+      "physik-05"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Einleitung; Einführung; Einheiten; Beispiele zur Berechnung über die Geschwindigkeit; Allgemeine Definition; Kreisbewegung; Beispiele"
+      },
+      {
+       "source": 1,
+       "location": "Beziehung zu Beschleunigung und Ruck; Einheiten"
+      }
+     ],
+     "overview": [
+      "**Beschleunigung** ist die Änderung des Bewegungszustands. Gemeint ist schneller werden, langsamer werden oder die Richtung ändern.",
+      "Die **mittlere Beschleunigung** ist $\\bar a = \\Delta v/\\Delta t$. Die **momentane Beschleunigung** ist der Grenzwert $a = \\mathrm dv/\\mathrm dt$. Beide sind nur bei konstanter Beschleunigung gleich.",
+      "Als **Vektor**: $\\vec a = \\mathrm d\\vec v/\\mathrm dt = \\mathrm d^2\\vec r/\\mathrm dt^2$. Die SI-Einheit ist $\\mathrm{m/s^2}$."
+     ],
+     "intro": {
+      "hook": "Ein Auto bremst, ein Karussell dreht gleichmässig. Beide beschleunigen. Wirklich? Ja.",
+      "why": "Beschleunigung verbindet Kinematik mit Kraft ($\\vec F = m\\vec a$). Wer sie nur als 'schneller werden' kennt, scheitert an Kurven und Bremsvorgängen.",
+      "goals": [
+       "Du kannst mittlere und momentane Beschleunigung definieren.",
+       "Du berechnest $\\bar a = \\Delta v/\\Delta t$ mit Vorzeichen.",
+       "Du erklärst, warum auch eine Richtungsänderung eine Beschleunigung ist."
+      ]
+     },
+     "keyPoints": [
+      "Mittlere Beschleunigung (1D): $\\bar a = \\Delta v/\\Delta t = (v_2 - v_1)/(t_2 - t_1)$.",
+      "Momentane Beschleunigung: $a(t) = \\lim_{\\Delta t\\to 0}\\Delta v/\\Delta t = \\mathrm dv/\\mathrm dt$.",
+      "Gleiche Vorzeichen von $a$ und $v$: Tempo nimmt zu. Verschiedene Vorzeichen: Tempo nimmt ab.",
+      "Vektoriell: $\\vec a = \\mathrm d\\vec v/\\mathrm dt$; $\\Delta\\vec v$ wird als Vektor berechnet.",
+      "$\\vec a$ parallel zu $\\vec v$: schneller. Antiparallel: langsamer. Senkrecht: nur Richtungsänderung.",
+      "Einheit $\\mathrm{m/s^2}$: Pro Sekunde ändert sich $v$ um $1\\,\\mathrm{m/s}$."
+     ],
+     "examples": [
+      {
+       "concept": "Anfahren",
+       "example": "Von 10 m/s auf 30 m/s in 10 s: $a = 2\\,\\mathrm{m/s^2}$, also 7,2 km/h mehr pro Sekunde."
+      },
+      {
+       "concept": "Bremsen",
+       "example": "Von etwa 14 m/s (Tempo 50) auf 0 in 3 s: $a \\approx -5\\,\\mathrm{m/s^2}$ (genau $-14/3 \\approx -4{,}67$)."
+      },
+      {
+       "concept": "0 auf 100",
+       "example": "$27{,}8\\,\\mathrm{m/s}$ in $5{,}0\\,\\mathrm s$: etwa $5{,}6\\,\\mathrm{m/s^2}$."
+      },
+      {
+       "concept": "Kreisbewegung",
+       "example": "Bei gleichförmiger Kreisbewegung steht $\\vec a$ senkrecht auf $\\vec v$: Zentripetalbeschleunigung $a_Z = v^2/r$."
+      },
+      {
+       "concept": "Typische Werte",
+       "example": "ICE etwa 0,5 m/s², S-Bahn etwa 1,0 m/s², Sprintstart etwa 4 m/s², Erdbeschleunigung 9,81 m/s²."
+      }
+     ],
+     "story": {
+      "title": "Ein Tag als Testfahrerin",
+      "setting": "Du testest ein neues Auto auf einer Teststrecke. Ein Datenlogger misst jede Sekunde den Geschwindigkeitsvektor.",
+      "ending": "Dein Bericht: Beschleunigung heisst Änderung des Geschwindigkeitsvektors, nach Betrag oder Richtung.",
+      "scenes": [
+       {
+        "heading": "Der Start",
+        "narration": [
+         "Du fährst mit 10 m/s los und bist nach 10 s bei 30 m/s.",
+         "$\\bar a = (30 - 10)/10 = 2\\,\\mathrm{m/s^2}$.",
+         "Zweiter Versuch: von 5 m/s auf 25 m/s in 4 s."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die mittlere Beschleunigung in m/s²?",
+         "options": [],
+         "answer": -1,
+         "explain": "$(25 - 5)/4 = 5\\,\\mathrm{m/s^2}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "5"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Vollbremsung",
+        "narration": [
+         "Bei 14 m/s trittst du voll auf die Bremse. Nach 3 s stehst du.",
+         "$\\bar a = (0 - 14)/3 \\approx -4{,}67\\,\\mathrm{m/s^2}$. Das Minus zeigt: Tempo nimmt ab.",
+         "Nächster Test: von 20 m/s auf 0 in 4 s."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die mittlere Beschleunigung in m/s²? (mit Vorzeichen)",
+         "options": [],
+         "answer": -1,
+         "explain": "$(0 - 20)/4 = -5\\,\\mathrm{m/s^2}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-5"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Datenblatt",
+        "narration": [
+         "Der Hersteller gibt '0 auf 100 km/h in 5,0 s' an. 100 km/h sind etwa 27,8 m/s.",
+         "$\\bar a \\approx 27{,}8/5{,}0 \\approx 5{,}6\\,\\mathrm{m/s^2}$."
+        ],
+        "challenge": {
+         "prompt": "Was bedeutet $5{,}6\\,\\mathrm{m/s^2}$?",
+         "options": [
+          "Pro Sekunde 5,6 m weiter",
+          "Pro Sekunde 5,6 m/s mehr Geschwindigkeit",
+          "Nach 5,6 s bei 100 km/h"
+         ],
+         "answer": 1,
+         "explain": "$1\\,\\mathrm{m/s^2}$ heisst: $v$ ändert sich pro Sekunde um $1\\,\\mathrm{m/s}$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Steilwandkurve",
+        "narration": [
+         "Auf der Kreisbahn zeigt der Tacho konstant 20 m/s. Der Logger misst trotzdem eine Beschleunigung.",
+         "Sie steht **senkrecht** auf $\\vec v$ und zeigt zum Zentrum. Nur die Richtung ändert sich."
+        ],
+        "challenge": {
+         "prompt": "Warum misst der Logger eine Beschleunigung?",
+         "options": [
+          "Der Logger ist defekt",
+          "Der Geschwindigkeitsvektor ändert seine Richtung",
+          "Das Tempo nimmt zu"
+         ],
+         "answer": 1,
+         "explain": "Beschleunigung ist auch Richtungsänderung; $\\Delta\\vec v \\neq \\vec 0$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Viertelkurve",
+        "narration": [
+         "Du fährst mit $\\vec v_1 = (4, 0)\\,\\mathrm{m/s}$ nach Osten. 2 s später: $\\vec v_2 = (0, 4)\\,\\mathrm{m/s}$ nach Norden.",
+         "$\\Delta\\vec v = (-4, 4)\\,\\mathrm{m/s}$, also $\\bar{\\vec a} = (-2, 2)\\,\\mathrm{m/s^2}$, obwohl das Tempo gleich bleibt."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist der Betrag von $\\bar{\\vec a}$ in m/s²?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\sqrt{(-2)^2 + 2^2} = 2\\sqrt 2 \\approx 2{,}83\\,\\mathrm{m/s^2}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2*sqrt(2)"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Beschleunigung",
+       "definition": "Änderung des Bewegungszustands: schneller, langsamer oder Richtungsänderung; ein Vektor."
+      },
+      {
+       "term": "Mittlere Beschleunigung",
+       "definition": "$\\bar a = \\Delta v/\\Delta t$; vektoriell Durchschnittsbeschleunigung $\\Delta\\vec v/\\Delta t$."
+      },
+      {
+       "term": "Momentane Beschleunigung",
+       "definition": "$\\vec a(t) = \\mathrm d\\vec v/\\mathrm dt = \\mathrm d^2\\vec r/\\mathrm dt^2$."
+      },
+      {
+       "term": "$\\mathrm{m/s^2}$",
+       "definition": "SI-Einheit: Änderung um $1\\,\\mathrm{m/s}$ pro Sekunde."
+      },
+      {
+       "term": "Negative Beschleunigung",
+       "definition": "In 1D: $a$ und $v$ haben verschiedene Vorzeichen, das Tempo nimmt ab (Bremsen)."
+      },
+      {
+       "term": "Zentripetalbeschleunigung",
+       "definition": "Bei gleichförmiger Kreisbewegung, senkrecht zu $\\vec v$: $a_Z = v^2/r = \\omega^2 r$."
+      },
+      {
+       "term": "Erdbeschleunigung",
+       "definition": "Etwa $9{,}81\\,\\mathrm{m/s^2}$; Norm $g = 9{,}80665\\,\\mathrm{m/s^2}$."
+      },
+      {
+       "term": "Ruck",
+       "definition": "Zeitliche Ableitung der Beschleunigung: $\\vec j = \\mathrm d\\vec a/\\mathrm dt$."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Auch eine reine Richtungsänderung ist eine Beschleunigung.",
+       "isTrue": true,
+       "explain": "Steht $\\vec a$ senkrecht auf $\\vec v$, ändert sich nur die Richtung."
+      },
+      {
+       "statement": "Beschleunigung ist ein Skalar.",
+       "isTrue": false,
+       "explain": "Sie ist ein Vektor: $\\vec a = \\mathrm d\\vec v/\\mathrm dt$."
+      },
+      {
+       "statement": "Mittlere und momentane Beschleunigung sind bei konstanter Beschleunigung gleich.",
+       "isTrue": true,
+       "explain": "Nur dann stimmen sie überein."
+      },
+      {
+       "statement": "Beim Bremsen ist die Beschleunigung null.",
+       "isTrue": false,
+       "explain": "Sie ist ungleich null; in 1D hat sie das entgegengesetzte Vorzeichen zu $v$."
+      },
+      {
+       "statement": "$\\vec a$ antiparallel zu $\\vec v$ bedeutet: Tempo nimmt ab, Richtung bleibt.",
+       "isTrue": true,
+       "explain": "Die Bewegung bleibt geradlinig, wird aber langsamer."
+      },
+      {
+       "statement": "Die SI-Einheit der Beschleunigung ist m/s.",
+       "isTrue": false,
+       "explain": "Es ist $\\mathrm{m/s^2}$."
+      },
+      {
+       "statement": "Die Beschleunigung ist die zweite Ableitung des Ortsvektors nach der Zeit.",
+       "isTrue": true,
+       "explain": "$\\vec a = \\mathrm d^2\\vec r/\\mathrm dt^2$."
+      },
+      {
+       "statement": "Bei gleichförmiger Kreisbewegung zeigt $\\vec a$ in Bewegungsrichtung.",
+       "isTrue": false,
+       "explain": "Sie steht senkrecht auf $\\vec v$ (Zentripetalbeschleunigung)."
+      },
+      {
+       "statement": "Ein ICE beschleunigt typischerweise mit etwa $0{,}5\\,\\mathrm{m/s^2}$.",
+       "isTrue": true,
+       "explain": "So steht es in der Liste typischer Werte."
+      },
+      {
+       "statement": "Wer schneller wird, hat immer positive Beschleunigung, auch wenn $v$ negativ ist.",
+       "isTrue": false,
+       "explain": "Das Tempo nimmt zu, wenn $a$ und $v$ das gleiche Vorzeichen haben; bei negativem $v$ ist dann $a$ negativ."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wie lautet die mittlere Beschleunigung in 1D?",
+       "options": [
+        "$\\Delta s/\\Delta t$",
+        "$\\Delta v/\\Delta t$",
+        "$v \\cdot t$",
+        "$\\Delta t/\\Delta v$"
+       ],
+       "answer": 1,
+       "explain": "$\\bar a = \\Delta v/\\Delta t$."
+      },
+      {
+       "question": "Ein Auto geht von 10 auf 30 m/s in 10 s. $\\bar a$?",
+       "options": [
+        "2 m/s²",
+        "3 m/s²",
+        "4 m/s²",
+        "20 m/s²"
+       ],
+       "answer": 0,
+       "explain": "$(30 - 10)/10 = 2$."
+      },
+      {
+       "question": "Was passiert, wenn $\\vec a$ senkrecht auf $\\vec v$ steht?",
+       "options": [
+        "Tempo nimmt zu",
+        "Tempo nimmt ab",
+        "Körper bleibt stehen",
+        "Nur die Richtung ändert sich"
+       ],
+       "answer": 3,
+       "explain": "Kein Anteil in Bewegungsrichtung, also bleibt das Tempo gleich."
+      },
+      {
+       "question": "Die momentane Beschleunigung ist ...",
+       "options": [
+        "$\\mathrm d\\vec r/\\mathrm dt$",
+        "$\\Delta\\vec v$ über eine Stunde",
+        "$\\mathrm d\\vec v/\\mathrm dt$",
+        "$\\vec v/t$"
+       ],
+       "answer": 2,
+       "explain": "Ableitung der Geschwindigkeit nach der Zeit."
+      },
+      {
+       "question": "Was bedeutet $1\\,\\mathrm{m/s^2}$?",
+       "options": [
+        "$v$ ändert sich pro Sekunde um 1 m/s",
+        "Pro Sekunde 1 m Weg",
+        "1 m pro Sekunde konstant",
+        "1 s pro Meter"
+       ],
+       "answer": 0,
+       "explain": "So ist die Einheit zu lesen."
+      },
+      {
+       "question": "Ein Auto bremst von 14 m/s auf 0 in 3 s. $\\bar a$ etwa?",
+       "options": [
+        "+4,67 m/s²",
+        "−42 m/s²",
+        "−4,67 m/s²",
+        "−0,21 m/s²"
+       ],
+       "answer": 2,
+       "explain": "$(0 - 14)/3 \\approx -4{,}67\\,\\mathrm{m/s^2}$."
+      },
+      {
+       "question": "Wie gross ist die Erdbeschleunigung ungefähr?",
+       "options": [
+        "1 m/s²",
+        "9,81 m/s²",
+        "98,1 m/s²",
+        "3,6 m/s²"
+       ],
+       "answer": 1,
+       "explain": "Etwa $9{,}81\\,\\mathrm{m/s^2}$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Einheit der Beschleunigung ist ___.",
+       "answer": "m/s²",
+       "hint": "Meter pro Sekunde pro Sekunde."
+      },
+      {
+       "sentence": "Die momentane Beschleunigung ist die Ableitung der ___ nach der Zeit.",
+       "answer": "Geschwindigkeit",
+       "hint": "$\\vec v$"
+      },
+      {
+       "sentence": "Steht $\\vec a$ senkrecht auf $\\vec v$, ändert sich nur die ___.",
+       "answer": "Richtung",
+       "hint": "Nicht das Tempo."
+      },
+      {
+       "sentence": "Mittlere und momentane Beschleunigung sind nur bei ___ Beschleunigung gleich.",
+       "answer": "konstanter",
+       "hint": "Gleichmässig beschleunigt."
+      },
+      {
+       "sentence": "Haben $a$ und $v$ verschiedene Vorzeichen, nimmt das Tempo ___.",
+       "answer": "ab",
+       "hint": "Bremsen."
+      },
+      {
+       "sentence": "Die Beschleunigung bei gleichförmiger Kreisbewegung heisst ___.",
+       "answer": "Zentripetalbeschleunigung",
+       "hint": "Zeigt zum Zentrum."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die typischen Beschleunigungen von klein nach gross:",
+       "items": [
+        "ICE (etwa 0,5 m/s²)",
+        "S-Bahn (etwa 1,0 m/s²)",
+        "Sprintstart (etwa 4 m/s²)",
+        "Erdbeschleunigung (9,81 m/s²)"
+       ]
+      },
+      {
+       "prompt": "Vom Ort zur Beschleunigung:",
+       "items": [
+        "Ortsvektor $\\vec r(t)$",
+        "Ableitung: Geschwindigkeit $\\vec v = \\mathrm d\\vec r/\\mathrm dt$",
+        "Ableitung: Beschleunigung $\\vec a = \\mathrm d\\vec v/\\mathrm dt$",
+        "Ableitung: Ruck $\\vec j = \\mathrm d\\vec a/\\mathrm dt$"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$\\vec v_1 = (4, 0)\\,\\mathrm{m/s}$, nach $2\\,\\mathrm s$ $\\vec v_2 = (0, 4)\\,\\mathrm{m/s}$. Mittlere Beschleunigung?",
+       "options": [
+        "$(-2, 2)\\,\\mathrm{m/s^2}$",
+        "$(0, 0)\\,\\mathrm{m/s^2}$",
+        "$(2, 2)\\,\\mathrm{m/s^2}$",
+        "$(-4, 4)\\,\\mathrm{m/s^2}$"
+       ],
+       "answer": 0,
+       "explain": "$\\Delta\\vec v = (-4, 4)$, geteilt durch 2 s."
+      },
+      {
+       "question": "Im Beispiel oben bleibt das Tempo 4 m/s. Ist $\\bar{\\vec a} = \\vec 0$?",
+       "options": [
+        "Ja, weil das Tempo gleich bleibt",
+        "Ja, weil $\\Delta t$ klein ist",
+        "Nein, weil sich die Richtung ändert",
+        "Nein, weil das Tempo zunimmt"
+       ],
+       "answer": 2,
+       "explain": "Der Vektor $\\vec v$ ändert sich, also $\\Delta\\vec v \\neq \\vec 0$."
+      },
+      {
+       "question": "0 auf 100 km/h in 5,0 s. Mittlere Beschleunigung (gerundet)?",
+       "options": [
+        "20 m/s²",
+        "5,6 m/s²",
+        "2,8 m/s²",
+        "0,56 m/s²"
+       ],
+       "answer": 1,
+       "explain": "$100/3{,}6 \\approx 27{,}8\\,\\mathrm{m/s}$; $27{,}8/5{,}0 \\approx 5{,}6\\,\\mathrm{m/s^2}$."
+      },
+      {
+       "question": "Ein Körper bewegt sich mit $v = -3\\,\\mathrm{m/s}$, $a = -2\\,\\mathrm{m/s^2}$. Was geschieht?",
+       "options": [
+        "Er wird langsamer",
+        "Er wird schneller",
+        "Er bleibt gleich schnell",
+        "Er steht"
+       ],
+       "answer": 1,
+       "explain": "Gleiche Vorzeichen: Das Tempo nimmt zu."
+      },
+      {
+       "question": "Welche Grösse ist $\\mathrm d^2\\vec r/\\mathrm dt^2$?",
+       "options": [
+        "Geschwindigkeit",
+        "Ruck",
+        "Verschiebung",
+        "Beschleunigung"
+       ],
+       "answer": 3,
+       "explain": "Zweite Ableitung des Orts = Beschleunigung."
+      },
+      {
+       "question": "Ein Auto beschleunigt mit $2\\,\\mathrm{m/s^2}$. Um wie viel km/h wird es pro Sekunde schneller?",
+       "options": [
+        "2 km/h",
+        "7,2 km/h",
+        "0,56 km/h",
+        "3,6 km/h"
+       ],
+       "answer": 1,
+       "explain": "$2\\,\\mathrm{m/s} \\cdot 3{,}6 = 7{,}2\\,\\mathrm{km/h}$."
+      },
+      {
+       "question": "Bei gleichförmiger Kreisbewegung mit $v = 10\\,\\mathrm{m/s}$, $r = 20\\,\\mathrm m$: $a_Z$?",
+       "options": [
+        "0,5 m/s²",
+        "2 m/s²",
+        "5 m/s²",
+        "200 m/s²"
+       ],
+       "answer": 2,
+       "explain": "$a_Z = v^2/r = 100/20 = 5\\,\\mathrm{m/s^2}$."
+      },
+      {
+       "question": "Wann ist die mittlere Beschleunigung gleich der momentanen in jedem Zeitpunkt?",
+       "options": [
+        "Immer",
+        "Nur bei konstanter Beschleunigung",
+        "Nur beim Bremsen",
+        "Nur bei Kreisbewegung"
+       ],
+       "answer": 1,
+       "explain": "Nur bei konstantem $a$."
+      },
+      {
+       "question": "Ein Körper fährt geradeaus und wird langsamer. Wie steht $\\vec a$ zu $\\vec v$?",
+       "options": [
+        "Parallel",
+        "Senkrecht",
+        "Antiparallel",
+        "Beliebig"
+       ],
+       "answer": 2,
+       "explain": "Antiparallel: Tempo nimmt ab, Richtung bleibt."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Mittlere Beschleunigung (1D)",
+        "latex": "\\bar a = \\frac{\\Delta v}{\\Delta t} = \\frac{v_2 - v_1}{t_2 - t_1}",
+        "explain": "Für die Beschleunigung über ein Zeitintervall auf einer Geraden."
+       },
+       {
+        "name": "Durchschnittsbeschleunigung (Vektor)",
+        "latex": "\\bar{\\vec a} = \\frac{\\Delta\\vec v}{\\Delta t} = \\frac{\\vec v(t_2) - \\vec v(t_1)}{t_2 - t_1}",
+        "explain": "Wenn sich auch die Richtung ändert."
+       },
+       {
+        "name": "Momentane Beschleunigung",
+        "latex": "\\vec a(t) = \\lim_{\\Delta t\\to 0}\\frac{\\Delta\\vec v}{\\Delta t} = \\frac{\\mathrm d\\vec v}{\\mathrm dt} = \\frac{\\mathrm d^2\\vec r}{\\mathrm dt^2}",
+        "explain": "Für die Beschleunigung zu einem Zeitpunkt."
+       },
+       {
+        "name": "Betrag",
+        "latex": "a = |\\vec a| = \\sqrt{a_x^2 + a_y^2}",
+        "explain": "Für den Betrag aus den Komponenten (2D)."
+       },
+       {
+        "name": "Zentripetalbeschleunigung",
+        "latex": "a_Z = \\frac{v^2}{r} = \\omega^2 r",
+        "explain": "Bei gleichförmiger Kreisbewegung, senkrecht zu $\\vec v$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Anfahren",
+        "problem": "Ein Auto hat bei $t_1 = 0\\,\\mathrm s$ die Geschwindigkeit $v_1 = 10\\,\\mathrm{m/s}$ und bei $t_2 = 10\\,\\mathrm s$ $v_2 = 30\\,\\mathrm{m/s}$. Mittlere Beschleunigung?",
+        "result": "$\\bar a = 2\\,\\mathrm{m/s^2}$",
+        "steps": [
+         {
+          "explain": "Geschwindigkeitsänderung bilden.",
+          "work": "\\Delta v = 30 - 10 = 20\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "20"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zeitintervall bilden.",
+          "work": "\\Delta t = 10 - 0 = 10\\,\\mathrm s",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Teilen.",
+          "work": "\\bar a = \\frac{20}{10} = 2\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe in km/h: $2\\,\\mathrm{m/s}$ pro Sekunde sind $7{,}2\\,\\mathrm{km/h}$ pro Sekunde; $10 \\cdot 7{,}2 = 72 = 108 - 36$.",
+          "work": "36\\,\\mathrm{km/h} \\to 108\\,\\mathrm{km/h}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Bremsen",
+        "problem": "Ein Auto bremst von $14\\,\\mathrm{m/s}$ in $3\\,\\mathrm s$ bis zum Stillstand. Mittlere Beschleunigung (2 Nachkommastellen)?",
+        "result": "$\\bar a = -\\frac{14}{3}\\,\\mathrm{m/s^2} \\approx -4{,}67\\,\\mathrm{m/s^2}$",
+        "steps": [
+         {
+          "explain": "Endgeschwindigkeit minus Anfangsgeschwindigkeit.",
+          "work": "\\Delta v = 0 - 14 = -14\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "-14"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch die Zeit teilen.",
+          "work": "\\bar a = \\frac{-14}{3} \\approx -4.67\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "-14/3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Das Minus zeigt: $a$ und $v$ haben verschiedene Vorzeichen, das Tempo nimmt ab. Die Quelle rundet grob auf etwa $-5\\,\\mathrm{m/s^2}$.",
+          "work": "a < 0,\\; v > 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "0 auf 100 km/h",
+        "problem": "Ein Auto beschleunigt in $5{,}0\\,\\mathrm s$ von 0 auf $100\\,\\mathrm{km/h}$. Mittlere Beschleunigung (2 Nachkommastellen)?",
+        "result": "$\\bar a = \\frac{50}{9}\\,\\mathrm{m/s^2} \\approx 5{,}56\\,\\mathrm{m/s^2}$",
+        "steps": [
+         {
+          "explain": "Zuerst in m/s umrechnen.",
+          "work": "v = \\frac{100}{3.6} \\approx 27.78\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "100/3.6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch die Zeit teilen.",
+          "work": "\\bar a = \\frac{27.78}{5.0} \\approx 5.56\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "100/3.6/5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einordnen: etwas mehr als die Hälfte der Erdbeschleunigung $9{,}81\\,\\mathrm{m/s^2}$.",
+          "work": "5.56 / 9.81 \\approx 0.57",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Beschleunigung durch Richtungsänderung",
+        "problem": "Ein Auto fährt mit $\\vec v_1 = (4, 0)\\,\\mathrm{m/s}$. Nach $2\\,\\mathrm s$ ist $\\vec v_2 = (0, 4)\\,\\mathrm{m/s}$. Bestimme $\\bar{\\vec a}$ und $|\\bar{\\vec a}|$.",
+        "result": "$\\bar{\\vec a} = (-2, 2)\\,\\mathrm{m/s^2}$, $|\\bar{\\vec a}| = 2\\sqrt 2 \\approx 2{,}83\\,\\mathrm{m/s^2}$",
+        "steps": [
+         {
+          "explain": "Tempo vorher und nachher vergleichen.",
+          "work": "|\\vec v_1| = |\\vec v_2| = 4\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$\\Delta\\vec v$ komponentenweise als Vektor berechnen.",
+          "work": "\\Delta\\vec v = (0 - 4,\\; 4 - 0) = (-4, 4)\\,\\mathrm{m/s}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch $\\Delta t$ teilen.",
+          "work": "\\bar{\\vec a} = \\left(\\tfrac{-4}{2}, \\tfrac{4}{2}\\right) = (-2, 2)\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "-2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Betrag mit Pythagoras. Er ist nicht null, obwohl das Tempo gleich blieb.",
+          "work": "|\\bar{\\vec a}| = \\sqrt{(-2)^2 + 2^2} = 2\\sqrt 2 \\approx 2.83\\,\\mathrm{m/s^2}",
+          "check": {
+           "prompt": "",
+           "kind": "number",
+           "exprs": [
+            "2*sqrt(2)"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Mittlere Beschleunigung beim Anfahren",
+        "skill": "Mittlere Beschleunigung (1D)",
+        "difficulty": 1,
+        "text": "Ein Fahrzeug wird in ${dt}\\,\\mathrm s$ von ${v1}\\,\\mathrm{m/s}$ auf ${v2}\\,\\mathrm{m/s}$ schneller. Berechne die mittlere Beschleunigung in $\\mathrm{m/s^2}$.",
+        "params": [
+         {
+          "name": "v1",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "dt",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v2",
+          "expr": "v1+a*dt"
+         }
+        ],
+        "constraints": [
+         "v2 <= 40"
+        ],
+        "answers": [
+         {
+          "label": "\\bar a",
+          "kind": "number",
+          "exprs": [
+           "(v2-v1)/dt"
+          ],
+          "vars": [],
+          "display": "{a}\\,\\mathrm{m/s^2}"
+         }
+        ],
+        "hint": "Bilde zuerst $\\Delta v = v_2 - v_1$.",
+        "steps": [
+         "$\\Delta v = {v2} - {v1} = {=v2-v1}\\,\\mathrm{m/s}$",
+         "$\\bar a = \\frac{{=v2-v1}}{{dt}} = {a}\\,\\mathrm{m/s^2}$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Bremsen bis zum Stillstand",
+        "skill": "Mittlere Beschleunigung mit Vorzeichen",
+        "difficulty": 1,
+        "text": "Ein Auto fährt mit ${v0}\\,\\mathrm{m/s}$ und bremst in ${dt}\\,\\mathrm s$ bis zum Stillstand. Berechne die mittlere Beschleunigung in $\\mathrm{m/s^2}$ (mit Vorzeichen).",
+        "params": [
+         {
+          "name": "dt",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 2,
+          "max": 7,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "v0",
+          "expr": "b*dt"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "\\bar a",
+          "kind": "number",
+          "exprs": [
+           "-v0/dt"
+          ],
+          "vars": [],
+          "display": "-{b}\\,\\mathrm{m/s^2}"
+         }
+        ],
+        "hint": "Endgeschwindigkeit ist 0. Rechne $\\Delta v = 0 - v_0$.",
+        "steps": [
+         "$\\Delta v = 0 - {v0} = -{v0}\\,\\mathrm{m/s}$",
+         "$\\bar a = \\frac{-{v0}}{{dt}} = -{b}\\,\\mathrm{m/s^2}$",
+         "Das Minus zeigt: Das Tempo nimmt ab."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Von 0 auf ... km/h",
+        "skill": "Einheiten und mittlere Beschleunigung",
+        "difficulty": 2,
+        "text": "Ein Auto beschleunigt in ${t}\\,\\mathrm s$ aus dem Stand auf ${V}\\,\\mathrm{km/h}$. Berechne die mittlere Beschleunigung in $\\mathrm{m/s^2}$.",
+        "params": [
+         {
+          "name": "k",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "t",
+          "min": 2,
+          "max": 10,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "V",
+          "expr": "36*k"
+         },
+         {
+          "name": "u",
+          "expr": "10*k"
+         }
+        ],
+        "constraints": [
+         "isint(100*u/t)"
+        ],
+        "answers": [
+         {
+          "label": "\\bar a",
+          "kind": "number",
+          "exprs": [
+           "V/3.6/t"
+          ],
+          "vars": [],
+          "display": "{=u/t}\\,\\mathrm{m/s^2}"
+         }
+        ],
+        "hint": "Rechne zuerst km/h in m/s um (durch 3,6).",
+        "steps": [
+         "$v = \\frac{{V}}{3.6} = {u}\\,\\mathrm{m/s}$",
+         "$\\bar a = \\frac{{u} - 0}{{t}} = {=u/t}\\,\\mathrm{m/s^2}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Mittlere Beschleunigung als Vektor",
+        "skill": "Durchschnittsbeschleunigung (Vektor)",
+        "difficulty": 3,
+        "text": "Ein Körper hat die Geschwindigkeit $\\vec v_1 = ({p}, 0)\\,\\mathrm{m/s}$. Nach ${dt}\\,\\mathrm s$ ist $\\vec v_2 = (0, {qq})\\,\\mathrm{m/s}$. Berechne die Komponenten von $\\bar{\\vec a}$ und den Betrag $|\\bar{\\vec a}|$.",
+        "params": [
+         {
+          "name": "dt",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "n",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "p",
+          "expr": "m*dt"
+         },
+         {
+          "name": "qq",
+          "expr": "n*dt"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "a_x",
+          "kind": "number",
+          "exprs": [
+           "-p/dt"
+          ],
+          "vars": [],
+          "display": "-{m}\\,\\mathrm{m/s^2}"
+         },
+         {
+          "label": "a_y",
+          "kind": "number",
+          "exprs": [
+           "qq/dt"
+          ],
+          "vars": [],
+          "display": "{n}\\,\\mathrm{m/s^2}"
+         },
+         {
+          "label": "|a|",
+          "kind": "number",
+          "exprs": [
+           "sqrt(p^2+qq^2)/dt"
+          ],
+          "vars": [],
+          "display": "\\sqrt{{=m^2+n^2}}\\,\\mathrm{m/s^2}"
+         }
+        ],
+        "hint": "Berechne $\\Delta\\vec v = \\vec v_2 - \\vec v_1$ komponentenweise.",
+        "steps": [
+         "$\\Delta\\vec v = (0 - {p},\\; {qq} - 0) = (-{p}, {qq})\\,\\mathrm{m/s}$",
+         "$\\bar{\\vec a} = \\frac{\\Delta\\vec v}{{dt}\\,\\mathrm s} = (-{m}, {n})\\,\\mathrm{m/s^2}$",
+         "$|\\bar{\\vec a}| = \\sqrt{{m}^2 + {n}^2} = \\sqrt{{=m^2+n^2}}\\,\\mathrm{m/s^2}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Geschwindigkeit nach konstanter Beschleunigung",
+        "skill": "Beschleunigung als Änderungsrate deuten",
+        "difficulty": 2,
+        "text": "Ein Körper hat $v_0 = {v0}\\,\\mathrm{m/s}$ und beschleunigt ${t}\\,\\mathrm s$ lang konstant mit $a = {a}\\,\\mathrm{m/s^2}$. Welche Geschwindigkeit hat er danach (in m/s)?",
+        "params": [
+         {
+          "name": "v0",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "t",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [
+         "v0 + a*t >= 0"
+        ],
+        "answers": [
+         {
+          "label": "v",
+          "kind": "number",
+          "exprs": [
+           "a*t+v0"
+          ],
+          "vars": [],
+          "display": "{=a*t+v0}\\,\\mathrm{m/s}"
+         }
+        ],
+        "hint": "$a$ sagt, um wie viel m/s sich $v$ pro Sekunde ändert: $v = a\\,t + v_0$.",
+        "steps": [
+         "Änderung: $\\Delta v = a\\,t = {a} \\cdot {t} = {=a*t}\\,\\mathrm{m/s}$",
+         "$v = {v0} + ({=a*t}) = {=a*t+v0}\\,\\mathrm{m/s}$"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1971 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Ableitungsregeln: Summen-, Konstanten-, Produkt- und Quotientenregel",
+  "emoji": "📐",
+  "summary": "Konstanten, Faktoren und Summen gliedweise ableiten; Produkte mit der Produktregel und Brüche mit der Quotientenregel (NAZ-ZAN).",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Ableitungsregeln einfach erklärt • Übersicht (Studyflix)",
+    "url": "https://studyflix.de/mathematik/ableitungsregeln-einfach-erklaert-3947"
+   },
+   {
+    "kind": "url",
+    "name": "Mathe für Nicht-Freaks: Ableitungsregeln: Kettenregel, Quotientenregel, Produktregel, Summenregel, Faktorregel (Wikibooks)",
+    "url": "https://de.wikibooks.org/wiki/Mathe_f%C3%BCr_Nicht-Freaks:_Ableitungsregeln:_Kettenregel,_Quotientenregel,_Produktregel,_Summenregel,_Faktorregel"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Grundlegende Ableitungsregeln",
+   "blocks": [
+    {
+     "title": "Konstanten-, Faktor- und Summenregel",
+     "emoji": "➕",
+     "lernziele": [
+      "mathematik-34"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Konstantenregel, Faktorregel, Summenregel, Differenzregel (mit Beispielen)"
+      },
+      {
+       "source": 2,
+       "location": "Faktorregel, Summenregel: Formeln, Herleitung, Beispiel mit zwei Geraden"
+      }
+     ],
+     "overview": [
+      "Ableiten heisst: die **Steigung** einer Funktion bestimmen. Drei einfache Regeln erledigen den Grossteil der Arbeit.",
+      "Die **Konstantenregel**: Eine Zahl allein hat die Ableitung $0$. Aus $y = 3$ wird $y' = 0$.",
+      "Die **Faktorregel**: Ein konstanter Faktor bleibt stehen. Aus $y = a \\cdot f(x)$ wird $y' = a \\cdot f'(x)$.",
+      "Die **Summenregel**: Jeder Summand wird einzeln abgeleitet. Aus $y = u + v$ wird $y' = u' + v'$. Bei einer Differenz gilt das genauso."
+     ],
+     "intro": {
+      "hook": "Ein Polynom wie $-5x^2 + 4x^6$ sieht nach Arbeit aus. Mit zwei Regeln leitest du es in einer Zeile ab.",
+      "why": "Fast jede Kurvendiskussion beginnt mit dem Ableiten von Polynomen. Ohne diese Regeln geht gar nichts.",
+      "goals": [
+       "Du kannst erklären, warum eine Konstante die Ableitung $0$ hat.",
+       "Du kannst einen konstanten Faktor beim Ableiten korrekt stehen lassen.",
+       "Du kannst Summen und Differenzen gliedweise ableiten."
+      ]
+     },
+     "keyPoints": [
+      "Konstantenregel: $y = C \\Rightarrow y' = 0$.",
+      "Faktorregel: $y = a \\cdot f(x) \\Rightarrow y' = a \\cdot f'(x)$.",
+      "Summenregel: $(u + v)' = u' + v'$.",
+      "Differenzregel: $(u - v)' = u' - v'$.",
+      "Faktor- und Summenregel zusammen heissen: Die Ableitung ist **linear**."
+     ],
+     "examples": [
+      {
+       "concept": "Konstantenregel",
+       "example": "$y = 3 \\Rightarrow y' = 0$. Eine waagrechte Gerade hat überall die Steigung $0$."
+      },
+      {
+       "concept": "Faktorregel",
+       "example": "$y = 5x^2 \\Rightarrow y' = 5 \\cdot 2x = 10x$."
+      },
+      {
+       "concept": "Faktorregel mit $x^1$",
+       "example": "$y = 6x \\Rightarrow y' = 6$. Das $x$ fällt weg, der Faktor bleibt."
+      },
+      {
+       "concept": "Summenregel",
+       "example": "$y = -5x^2 + 4x^6 \\Rightarrow y' = -10x + 24x^5$."
+      },
+      {
+       "concept": "Differenzregel",
+       "example": "$y = 5x - x^3 \\Rightarrow y' = 5 - 3x^2$."
+      },
+      {
+       "concept": "Summe von Geraden",
+       "example": "$f(x) = m_1x + t_1$, $g(x) = m_2x + t_2$. Dann ist $(f+g)(x) = (m_1+m_2)x + (t_1+t_2)$ mit Steigung $m_1 + m_2$. Die Steigungen addieren sich."
+      }
+     ],
+     "story": {
+      "title": "Die Werkstatt der Steigungen",
+      "setting": "Du arbeitest in einer Werkstatt, in der Funktionen repariert werden. Jede Kundin bringt eine Funktion und will deren Ableitung.",
+      "ending": "Am Abend hast du jedes Polynom zerlegt, abgeleitet und wieder zusammengesetzt. Drei Regeln haben gereicht.",
+      "scenes": [
+       {
+        "heading": "Die flache Linie",
+        "narration": [
+         "Die erste Kundin bringt $y = 3$. Ihr Graph ist eine waagrechte Gerade.",
+         "Eine waagrechte Gerade steigt nirgends. Ihre Steigung ist überall $0$."
+        ],
+        "challenge": {
+         "prompt": "Was ist die Ableitung von $y = 7$?",
+         "options": [
+          "$y' = 7$",
+          "$y' = 0$",
+          "$y' = 1$"
+         ],
+         "answer": 1,
+         "explain": "Konstantenregel: Eine Zahl allein hat die Ableitung $0$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Faktor bleibt",
+        "narration": [
+         "Der nächste Kunde bringt $y = 5x^2$. Du weisst: $(x^2)' = 2x$.",
+         "Der Faktor $5$ bleibt einfach stehen: $y' = 5 \\cdot 2x = 10x$."
+        ],
+        "challenge": {
+         "prompt": "Leite $y = 4x^3$ ab. Gib $y'$ an.",
+         "options": [],
+         "answer": -1,
+         "explain": "Faktorregel: $4 \\cdot 3x^2 = 12x^2$.",
+         "exercise": {
+          "kind": "expression",
+          "exprs": [
+           "12*x^2"
+          ],
+          "vars": [
+           "x"
+          ]
+         }
+        }
+       },
+       {
+        "heading": "Stück für Stück",
+        "narration": [
+         "Jetzt kommt $y = -5x^2 + 4x^6$. Du leitest jeden Summanden einzeln ab.",
+         "$-5x^2$ wird zu $-10x$, $4x^6$ wird zu $24x^5$. Ergebnis: $y' = -10x + 24x^5$."
+        ],
+        "challenge": {
+         "prompt": "Leite $y = 3x^4 + 2x^2$ ab. Gib $y'$ an.",
+         "options": [],
+         "answer": -1,
+         "explain": "Summenregel und Faktorregel: $12x^3 + 4x$.",
+         "exercise": {
+          "kind": "expression",
+          "exprs": [
+           "12*x^3+4*x"
+          ],
+          "vars": [
+           "x"
+          ]
+         }
+        }
+       },
+       {
+        "heading": "Das Minus bleibt",
+        "narration": [
+         "Bei $y = 5x - x^3$ steht ein Minus. Die Differenzregel funktioniert wie die Summenregel.",
+         "$5x$ wird zu $5$, $x^3$ wird zu $3x^2$. Also $y' = 5 - 3x^2$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $f'(2)$ für $f(x) = 5x - x^3$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$f'(x) = 5 - 3x^2$, also $f'(2) = 5 - 12 = -7$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-7"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Konstante verschwindet",
+        "narration": [
+         "Zum Schluss: $y = 2x^2 + 9$. Die $9$ ist eine Konstante, ihre Ableitung ist $0$.",
+         "Also $y' = 4x + 0 = 4x$. Eine Verschiebung nach oben ändert die Steigung nicht."
+        ],
+        "challenge": {
+         "prompt": "Welche Funktion hat dieselbe Ableitung wie $y = x^2 + 9$?",
+         "options": [
+          "$y = x^2 - 100$",
+          "$y = 9x^2$",
+          "$y = x^2 + 9x$"
+         ],
+         "answer": 0,
+         "explain": "Konstanten fallen beim Ableiten weg. $x^2 - 100$ hat ebenfalls die Ableitung $2x$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ableitung",
+       "definition": "Gibt die Steigung einer Funktion an jeder Stelle an; Schreibweise $f'(x)$ oder $y'$."
+      },
+      {
+       "term": "Konstantenregel",
+       "definition": "Die Ableitung einer konstanten Funktion $y = C$ ist $0$."
+      },
+      {
+       "term": "Faktorregel",
+       "definition": "Ein konstanter Faktor bleibt beim Ableiten stehen: $(a \\cdot f)' = a \\cdot f'$."
+      },
+      {
+       "term": "Summenregel",
+       "definition": "Eine Summe wird gliedweise abgeleitet: $(u + v)' = u' + v'$."
+      },
+      {
+       "term": "Differenzregel",
+       "definition": "Eine Differenz wird gliedweise abgeleitet: $(u - v)' = u' - v'$."
+      },
+      {
+       "term": "Linearität",
+       "definition": "Eigenschaft der Ableitung: Konstante Faktoren kann man herausziehen, Summen gliedweise ableiten."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Ableitung von $y = 3$ ist $0$.",
+       "isTrue": true,
+       "explain": "Konstantenregel."
+      },
+      {
+       "statement": "Die Ableitung von $y = 6x$ ist $6x$.",
+       "isTrue": false,
+       "explain": "Das $x$ fällt weg: $y' = 6$."
+      },
+      {
+       "statement": "Bei $y = 5x^2$ bleibt der Faktor $5$ beim Ableiten stehen.",
+       "isTrue": true,
+       "explain": "Faktorregel: $y' = 5 \\cdot 2x = 10x$."
+      },
+      {
+       "statement": "Eine Summe darf man gliedweise ableiten.",
+       "isTrue": true,
+       "explain": "Summenregel: $(u+v)' = u' + v'$."
+      },
+      {
+       "statement": "Bei einer Differenz muss man eine eigene, kompliziertere Regel verwenden.",
+       "isTrue": false,
+       "explain": "Die Differenzregel funktioniert genau wie die Summenregel."
+      },
+      {
+       "statement": "Die Ableitung von $y = -5x^2 + 4x^6$ ist $-10x + 24x^5$.",
+       "isTrue": true,
+       "explain": "Jeder Summand wird einzeln abgeleitet."
+      },
+      {
+       "statement": "Eine additive Konstante wie $+9$ verändert die Ableitung.",
+       "isTrue": false,
+       "explain": "Ihre Ableitung ist $0$, sie fällt weg."
+      },
+      {
+       "statement": "Für zwei Geraden addieren sich die Steigungen, wenn man die Funktionen addiert.",
+       "isTrue": true,
+       "explain": "$(m_1x + t_1) + (m_2x + t_2)$ hat die Steigung $m_1 + m_2$."
+      },
+      {
+       "statement": "Die Faktorregel gilt nur für positive Faktoren.",
+       "isTrue": false,
+       "explain": "Sie gilt für jede reelle Konstante, auch für negative."
+      },
+      {
+       "statement": "Die Ableitung von $y = 5x - x^3$ ist $5 - 3x^2$.",
+       "isTrue": true,
+       "explain": "Differenzregel."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist die Ableitung von $y = 12$?",
+       "options": [
+        "$12$",
+        "$1$",
+        "$0$",
+        "$12x$"
+       ],
+       "answer": 2,
+       "explain": "Konstantenregel."
+      },
+      {
+       "question": "Was ist die Ableitung von $y = 5x^2$?",
+       "options": [
+        "$10x$",
+        "$5x$",
+        "$2x$",
+        "$10x^2$"
+       ],
+       "answer": 0,
+       "explain": "$5 \\cdot 2x = 10x$."
+      },
+      {
+       "question": "Was ist die Ableitung von $y = 6x$?",
+       "options": [
+        "$6x$",
+        "$0$",
+        "$x$",
+        "$6$"
+       ],
+       "answer": 3,
+       "explain": "Das $x$ fällt weg, der Faktor $6$ bleibt."
+      },
+      {
+       "question": "Welche Regel sagt $(u+v)' = u' + v'$?",
+       "options": [
+        "Faktorregel",
+        "Summenregel",
+        "Produktregel",
+        "Konstantenregel"
+       ],
+       "answer": 1,
+       "explain": "Die Summenregel."
+      },
+      {
+       "question": "Was ist die Ableitung von $y = 5x - x^3$?",
+       "options": [
+        "$5 - x^2$",
+        "$5x - 3x^2$",
+        "$5 - 3x^2$",
+        "$-3x^2$"
+       ],
+       "answer": 2,
+       "explain": "Differenzregel: $5 - 3x^2$."
+      },
+      {
+       "question": "Was ist die Ableitung von $y = 2x^2 + 9$?",
+       "options": [
+        "$4x + 9$",
+        "$4x$",
+        "$2x$",
+        "$4x^2$"
+       ],
+       "answer": 1,
+       "explain": "Die Konstante $9$ fällt weg."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Ableitung einer Konstanten ist ___.",
+       "answer": "0",
+       "hint": "Eine waagrechte Gerade."
+      },
+      {
+       "sentence": "Nach der ___ bleibt ein konstanter Faktor beim Ableiten stehen.",
+       "answer": "Faktorregel",
+       "hint": "Regel für $a \\cdot f(x)$."
+      },
+      {
+       "sentence": "Nach der Summenregel gilt $(u+v)' = u' + $ ___.",
+       "answer": "v'",
+       "hint": "Gliedweise ableiten."
+      },
+      {
+       "sentence": "Die Ableitung von $y = 5x^2$ ist $y' = $ ___.",
+       "answer": "10x",
+       "hint": "$5 \\cdot 2x$"
+      },
+      {
+       "sentence": "Faktor- und Summenregel zusammen bedeuten: Die Ableitung ist ___.",
+       "answer": "linear",
+       "hint": "Man darf Faktoren herausziehen und Summen aufteilen."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "So leitest du ein Polynom wie $3x^4 - 2x + 7$ ab:",
+       "items": [
+        "Summanden einzeln betrachten (Summen- und Differenzregel)",
+        "Konstante Faktoren stehen lassen (Faktorregel)",
+        "Potenzen ableiten",
+        "Konstante Summanden streichen (Konstantenregel)"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$f(x) = 4x^3 - 6x^2 + 2x - 5$. Was ist $f'(x)$?",
+       "options": [
+        "$12x^2 - 12x + 2$",
+        "$12x^2 - 6x + 2$",
+        "$12x^2 - 12x + 2 - 5$",
+        "$4x^2 - 12x + 2$"
+       ],
+       "answer": 0,
+       "explain": "Gliedweise: $12x^2 - 12x + 2$; $-5$ fällt weg."
+      },
+      {
+       "question": "$f(x) = -5x^2 + 4x^6$. Was ist $f'(1)$?",
+       "options": [
+        "$-1$",
+        "$34$",
+        "$14$",
+        "$-14$"
+       ],
+       "answer": 2,
+       "explain": "$f'(x) = -10x + 24x^5$, $f'(1) = -10 + 24 = 14$."
+      },
+      {
+       "question": "$f(x) = 5x - x^3$. An welcher Stelle mit $x > 0$ ist $f'(x) = 2$?",
+       "options": [
+        "$x = 2$",
+        "$x = 1$",
+        "$x = 3$",
+        "$x = \\sqrt{2}$"
+       ],
+       "answer": 1,
+       "explain": "$5 - 3x^2 = 2 \\Rightarrow x^2 = 1 \\Rightarrow x = 1$."
+      },
+      {
+       "question": "$f$ und $g$ sind Geraden mit Steigungen $3$ und $-1$. Welche Steigung hat $f + g$?",
+       "options": [
+        "$-3$",
+        "$4$",
+        "$3$",
+        "$2$"
+       ],
+       "answer": 3,
+       "explain": "Steigungen addieren sich: $3 + (-1) = 2$."
+      },
+      {
+       "question": "Welche Aussage ist falsch?",
+       "options": [
+        "$(7f)' = 7f'$",
+        "$(f - g)' = f' - g'$",
+        "$(f + 3)' = f' + 3$",
+        "$(-f)' = -f'$"
+       ],
+       "answer": 2,
+       "explain": "Die Konstante $3$ hat die Ableitung $0$: $(f+3)' = f'$."
+      },
+      {
+       "question": "$f(x) = ax^2 + 3$ hat $f'(2) = 12$. Wie gross ist $a$?",
+       "options": [
+        "$a = 3$",
+        "$a = 6$",
+        "$a = 2$",
+        "$a = 1{,}5$"
+       ],
+       "answer": 0,
+       "explain": "$f'(x) = 2ax$, $f'(2) = 4a = 12 \\Rightarrow a = 3$."
+      },
+      {
+       "question": "Was ist die Ableitung von $y = \\tfrac{1}{2}x^4 - 8$?",
+       "options": [
+        "$2x^3 - 8$",
+        "$\\tfrac{1}{2}x^3$",
+        "$2x^3$",
+        "$4x^3$"
+       ],
+       "answer": 2,
+       "explain": "$\\tfrac{1}{2} \\cdot 4x^3 = 2x^3$; $-8$ fällt weg."
+      },
+      {
+       "question": "Warum ändert eine additive Konstante die Ableitung nicht?",
+       "options": [
+        "Weil sie den Graphen nur nach oben oder unten verschiebt",
+        "Weil Konstanten immer negativ sind",
+        "Weil die Faktorregel sie entfernt",
+        "Weil man Summen nicht ableiten darf"
+       ],
+       "answer": 0,
+       "explain": "Eine Verschiebung in $y$-Richtung ändert keine Steigung; die Konstante hat die Ableitung $0$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Konstantenregel",
+        "latex": "y = C \\;\\Rightarrow\\; y' = 0",
+        "explain": "Wenn ein Term nur eine Zahl ist."
+       },
+       {
+        "name": "Faktorregel",
+        "latex": "y = a \\cdot f(x) \\;\\Rightarrow\\; y' = a \\cdot f'(x)",
+        "explain": "Wenn eine Funktion mit einer Konstanten multipliziert ist."
+       },
+       {
+        "name": "Summenregel",
+        "latex": "y = u + v \\;\\Rightarrow\\; y' = u' + v'",
+        "explain": "Wenn eine Funktion eine Summe von Termen ist."
+       },
+       {
+        "name": "Differenzregel",
+        "latex": "y = u - v \\;\\Rightarrow\\; y' = u' - v'",
+        "explain": "Wenn eine Funktion eine Differenz von Termen ist."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Faktorregel",
+        "problem": "Leite $y = 5x^2$ ab.",
+        "result": "$y' = 10x$",
+        "steps": [
+         {
+          "explain": "Der Faktor $5$ ist konstant und bleibt stehen.",
+          "work": "y' = 5 \\cdot (x^2)'",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Leite $x^2$ ab.",
+          "work": "(x^2)' = 2x",
+          "check": {
+           "prompt": "Was ist $(x^2)'$?",
+           "kind": "expression",
+           "exprs": [
+            "2*x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Multipliziere mit dem Faktor.",
+          "work": "y' = 5 \\cdot 2x = 10x",
+          "check": {
+           "prompt": "Gib $y'$ an.",
+           "kind": "expression",
+           "exprs": [
+            "10*x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "title": "Summenregel",
+        "problem": "Leite $y = -5x^2 + 4x^6$ ab und berechne $y'(1)$.",
+        "result": "$y' = -10x + 24x^5$, $y'(1) = 14$",
+        "steps": [
+         {
+          "explain": "Zerlege die Summe in zwei Summanden.",
+          "work": "y' = (-5x^2)' + (4x^6)'",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Leite den ersten Summanden mit der Faktorregel ab.",
+          "work": "(-5x^2)' = -10x",
+          "check": {
+           "prompt": "Was ist $(-5x^2)'$?",
+           "kind": "expression",
+           "exprs": [
+            "-10*x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Leite den zweiten Summanden ab.",
+          "work": "(4x^6)' = 24x^5",
+          "check": {
+           "prompt": "Was ist $(4x^6)'$?",
+           "kind": "expression",
+           "exprs": [
+            "24*x^5"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Setze $x = 1$ ein.",
+          "work": "y'(1) = -10 + 24 = 14",
+          "check": {
+           "prompt": "Wie gross ist $y'(1)$?",
+           "kind": "number",
+           "exprs": [
+            "14"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Alle drei Regeln",
+        "problem": "Leite $f(x) = 4x^3 - 6x^2 + 2x - 5$ ab und berechne $f'(2)$.",
+        "result": "$f'(x) = 12x^2 - 12x + 2$, $f'(2) = 26$",
+        "steps": [
+         {
+          "explain": "Leite jeden Summanden einzeln ab (Summen- und Differenzregel).",
+          "work": "f'(x) = (4x^3)' - (6x^2)' + (2x)' - (5)'",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Faktorregel für die Potenzterme.",
+          "work": "(4x^3)' = 12x^2,\\; (6x^2)' = 12x,\\; (2x)' = 2",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Konstantenregel: Die $5$ fällt weg.",
+          "work": "(5)' = 0",
+          "check": {
+           "prompt": "Was ist die Ableitung von $5$?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zusammensetzen.",
+          "work": "f'(x) = 12x^2 - 12x + 2",
+          "check": {
+           "prompt": "Gib $f'(x)$ an.",
+           "kind": "expression",
+           "exprs": [
+            "12*x^2-12*x+2"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Setze $x = 2$ ein.",
+          "work": "f'(2) = 48 - 24 + 2 = 26",
+          "check": {
+           "prompt": "Wie gross ist $f'(2)$?",
+           "kind": "number",
+           "exprs": [
+            "26"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Faktor und Konstante",
+        "skill": "Faktorregel, Konstantenregel",
+        "difficulty": 1,
+        "text": "Leite $f(x) = {a:c}x^2 {c:+}$ ab.",
+        "params": [
+         {
+          "name": "a",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0,
+           1
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "p",
+          "expr": "2*a"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f'(x)",
+          "kind": "expression",
+          "exprs": [
+           "2*a*x"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "{p}x"
+         }
+        ],
+        "hint": "Der Faktor bleibt stehen, die Konstante fällt weg.",
+        "steps": [
+         "Faktorregel: $({a:c}x^2)' = {a} \\cdot 2x = {p}x$.",
+         "Konstantenregel: Die Ableitung von ${c}$ ist $0$.",
+         "Also $f'(x) = {p}x$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Polynom ableiten",
+        "skill": "Summen-, Differenz-, Faktorregel",
+        "difficulty": 2,
+        "text": "Leite $f(x) = {a:c}x^3 {b:c+}x^2 {c:c+}x {d:+}$ ab.",
+        "params": [
+         {
+          "name": "a",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "d",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "p",
+          "expr": "3*a"
+         },
+         {
+          "name": "q",
+          "expr": "2*b"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f'(x)",
+          "kind": "expression",
+          "exprs": [
+           "3*a*x^2+2*b*x+c"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "{p:c}x^2 {q:c+}x {c:+}"
+         }
+        ],
+        "hint": "Leite jeden Summanden einzeln ab.",
+        "steps": [
+         "Summen- und Differenzregel: jeden Summanden einzeln ableiten.",
+         "$({a:c}x^3)' = {p:c}x^2$ und $({b:c}x^2)' = {q:c}x$.",
+         "$({c:c}x)' = {c}$, und die Konstante ${d}$ fällt weg.",
+         "$f'(x) = {p:c}x^2 {q:c+}x {c:+}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Steigung an einer Stelle",
+        "skill": "Summen-, Faktorregel, Einsetzen",
+        "difficulty": 2,
+        "text": "Gegeben ist $f(x) = {a:c}x^2 {b:c+}x {c:+}$. Berechne $f'({x0})$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "x0",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "p",
+          "expr": "2*a"
+         },
+         {
+          "name": "r",
+          "expr": "2*a*x0+b"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f'({x0})",
+          "kind": "number",
+          "exprs": [
+           "2*a*x0+b"
+          ],
+          "vars": [],
+          "display": "{r}"
+         }
+        ],
+        "hint": "Erst $f'(x)$ bestimmen, dann einsetzen.",
+        "steps": [
+         "Ableiten: $f'(x) = {p:c}x {b:+}$ (die Konstante fällt weg).",
+         "Einsetzen: $f'({x0}) = {p} \\cdot ({x0}) {b:+} = {r}$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Parameter bestimmen",
+        "skill": "Faktorregel rückwärts",
+        "difficulty": 3,
+        "text": "Für $f(x) = a x^3 {c:+}$ gilt $f'({x0}) = {s}$. Bestimme $a$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "x0",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "k",
+          "expr": "3*x0^2"
+         },
+         {
+          "name": "s",
+          "expr": "3*a*x0^2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "a",
+          "kind": "number",
+          "exprs": [
+           "a"
+          ],
+          "vars": [],
+          "display": "{a}"
+         }
+        ],
+        "hint": "Leite ab: $f'(x) = 3ax^2$.",
+        "steps": [
+         "Faktor- und Konstantenregel: $f'(x) = 3ax^2$.",
+         "Einsetzen: $f'({x0}) = 3a \\cdot {x0}^2 = {k}a$.",
+         "Gleichung ${k}a = {s}$ lösen: $a = {a}$."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Produktregel und Quotientenregel",
+     "emoji": "✖️",
+     "lernziele": [
+      "mathematik-34"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Produktregel, Quotientenregel (Formeln und Beispiele)"
+      },
+      {
+       "source": 2,
+       "location": "Produktregel (Merksatz), Quotientenregel (NAZ-ZAN, Reziprokenregel)"
+      }
+     ],
+     "overview": [
+      "Bei einem **Produkt** zweier Funktionen darf man nicht einfach die Faktoren einzeln ableiten und multiplizieren.",
+      "Die **Produktregel**: $(u \\cdot v)' = u' \\cdot v + u \\cdot v'$. Merksatz: erste ableiten, zweite bleibt stehen, plus zweite ableiten, erste bleibt stehen.",
+      "Die **Quotientenregel**: $\\left(\\frac{u}{v}\\right)' = \\frac{u' \\cdot v - u \\cdot v'}{v^2}$, wo $v(x) \\neq 0$.",
+      "Merkhilfe **NAZ-ZAN**: Nenner mal Ableitung Zähler minus Zähler mal Ableitung Nenner, alles durch Nenner im Quadrat."
+     ],
+     "intro": {
+      "hook": "$(x^2)' \\cdot (x^3)' = 2x \\cdot 3x^2 = 6x^3$. Aber $(x^5)' = 5x^4$. Das naive Multiplizieren geht schief.",
+      "why": "Viele Matura-Funktionen sind Produkte oder Brüche. Ohne diese zwei Regeln kannst du sie nicht ableiten.",
+      "goals": [
+       "Du kannst die Produktregel aufschreiben und anwenden.",
+       "Du kannst die Quotientenregel mit NAZ-ZAN anwenden.",
+       "Du erkennst, welche Regel ein Term braucht."
+      ]
+     },
+     "keyPoints": [
+      "Produktregel: $(u \\cdot v)' = u'v + uv'$.",
+      "Quotientenregel: $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$, nur wo $v(x) \\neq 0$.",
+      "Bei der Quotientenregel ist die **Reihenfolge** im Zähler wichtig, wegen des Minus.",
+      "Reziprokenregel: $\\left(\\frac{1}{v}\\right)' = -\\frac{v'}{v^2}$, der Spezialfall $u = 1$.",
+      "Vorgehen: $u$, $v$ festlegen, $u'$, $v'$ bestimmen, in die Formel einsetzen, vereinfachen."
+     ],
+     "examples": [
+      {
+       "concept": "Produktregel",
+       "example": "$y = (x^2 + x) \\cdot 2x$: $u = x^2 + x$, $u' = 2x + 1$, $v = 2x$, $v' = 2$. Also $y' = (2x+1) \\cdot 2x + (x^2+x) \\cdot 2 = 6x^2 + 4x$."
+      },
+      {
+       "concept": "Kontrolle durch Ausmultiplizieren",
+       "example": "$(x^2 + x) \\cdot 2x = 2x^3 + 2x^2$, abgeleitet $6x^2 + 4x$. Gleiches Ergebnis."
+      },
+      {
+       "concept": "Quotientenregel",
+       "example": "$y = \\frac{5x}{x^3 + x}$: $u = 5x$, $u' = 5$, $v = x^3 + x$, $v' = 3x^2 + 1$. Also $y' = \\frac{5(x^3+x) - 5x(3x^2+1)}{(x^3+x)^2} = \\frac{-10x^3}{(x^3+x)^2}$."
+      },
+      {
+       "concept": "Reziprokenregel",
+       "example": "$y = \\frac{1}{x}$: $v = x$, $v' = 1$, also $y' = -\\frac{1}{x^2}$."
+      }
+     ],
+     "story": {
+      "title": "Zwei Maschinen, zwei Regeln",
+      "setting": "In deiner Werkstatt stehen zwei neue Maschinen: eine für Produkte, eine für Brüche. Du lernst, sie richtig zu bedienen.",
+      "ending": "Du bedienst beide Maschinen sicher. Produkte und Brüche machen dir keine Angst mehr.",
+      "scenes": [
+       {
+        "heading": "Die Falle",
+        "narration": [
+         "Ein Lehrling leitet $x^2 \\cdot x^3$ ab, indem er $2x \\cdot 3x^2 = 6x^3$ rechnet.",
+         "Doch $x^2 \\cdot x^3 = x^5$, und $(x^5)' = 5x^4$. Faktoren einzeln ableiten und multiplizieren ist falsch."
+        ],
+        "challenge": {
+         "prompt": "Was ist $(u \\cdot v)'$?",
+         "options": [
+          "$u' \\cdot v'$",
+          "$u'v + uv'$",
+          "$u'v - uv'$"
+         ],
+         "answer": 1,
+         "explain": "Produktregel: $u'v + uv'$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Produktmaschine",
+        "narration": [
+         "Für $y = (x^2 + x) \\cdot 2x$ legst du fest: $u = x^2 + x$, $v = 2x$.",
+         "$u' = 2x + 1$, $v' = 2$. Einsetzen: $y' = (2x+1) \\cdot 2x + (x^2+x) \\cdot 2 = 6x^2 + 4x$."
+        ],
+        "challenge": {
+         "prompt": "Leite $y = x^2 \\cdot (x + 3)$ mit der Produktregel ab. Gib $y'$ an.",
+         "options": [],
+         "answer": -1,
+         "explain": "$u = x^2$, $v = x + 3$: $y' = 2x(x+3) + x^2 \\cdot 1 = 3x^2 + 6x$.",
+         "exercise": {
+          "kind": "expression",
+          "exprs": [
+           "3*x^2+6*x"
+          ],
+          "vars": [
+           "x"
+          ]
+         }
+        }
+       },
+       {
+        "heading": "Die Bruchmaschine",
+        "narration": [
+         "Für Brüche gilt NAZ-ZAN: Nenner mal Ableitung Zähler minus Zähler mal Ableitung Nenner, durch Nenner im Quadrat.",
+         "Bei $y = \\frac{x}{x+1}$: $u = x$, $u' = 1$, $v = x + 1$, $v' = 1$. Also $y' = \\frac{(x+1) - x}{(x+1)^2} = \\frac{1}{(x+1)^2}$."
+        ],
+        "challenge": {
+         "prompt": "Berechne für $y = \\frac{x}{x+1}$ den Wert $y'(1)$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$y' = \\frac{1}{(x+1)^2}$, also $y'(1) = \\frac{1}{4}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1/4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das vertauschte Minus",
+        "narration": [
+         "Der Lehrling rechnet bei einem Bruch $\\frac{u v' - u' v}{v^2}$.",
+         "Das ist genau das Negative des richtigen Ergebnisses. Die Reihenfolge im Zähler zählt."
+        ],
+        "challenge": {
+         "prompt": "Wie beginnt der Zähler der Quotientenregel richtig?",
+         "options": [
+          "$u \\cdot v' - \\dots$",
+          "$u' \\cdot v - \\dots$",
+          "$u' \\cdot v' - \\dots$"
+         ],
+         "answer": 1,
+         "explain": "NAZ: Nenner mal Ableitung Zähler, also $u'v$ zuerst.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Kehrwert",
+        "narration": [
+         "Ist der Zähler $1$, so ist $u' = 0$. Aus der Quotientenregel wird $\\left(\\frac{1}{v}\\right)' = -\\frac{v'}{v^2}$.",
+         "Für $y = \\frac{1}{x}$ ergibt das $y' = -\\frac{1}{x^2}$."
+        ],
+        "challenge": {
+         "prompt": "Berechne für $y = \\frac{1}{x}$ den Wert $y'(2)$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$y' = -\\frac{1}{x^2}$, also $y'(2) = -\\frac{1}{4}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-1/4"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Produktregel",
+       "definition": "$(u \\cdot v)' = u' \\cdot v + u \\cdot v'$."
+      },
+      {
+       "term": "Quotientenregel",
+       "definition": "$\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$, gültig wo $v(x) \\neq 0$."
+      },
+      {
+       "term": "NAZ-ZAN",
+       "definition": "Merkhilfe für den Zähler der Quotientenregel: Nenner·Ableitung Zähler minus Zähler·Ableitung Nenner."
+      },
+      {
+       "term": "Reziprokenregel",
+       "definition": "$\\left(\\frac{1}{v}\\right)' = -\\frac{v'}{v^2}$; Spezialfall der Quotientenregel mit Zähler $1$."
+      },
+      {
+       "term": "Zähler $u$",
+       "definition": "Die Funktion über dem Bruchstrich."
+      },
+      {
+       "term": "Nenner $v$",
+       "definition": "Die Funktion unter dem Bruchstrich; sie darf nicht $0$ sein."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$(u \\cdot v)' = u' \\cdot v'$.",
+       "isTrue": false,
+       "explain": "Richtig ist $u'v + uv'$."
+      },
+      {
+       "statement": "Bei der Produktregel ist die Reihenfolge der beiden Summanden egal.",
+       "isTrue": true,
+       "explain": "Es ist eine Summe: $u'v + uv' = uv' + u'v$."
+      },
+      {
+       "statement": "Bei der Quotientenregel ist die Reihenfolge im Zähler egal.",
+       "isTrue": false,
+       "explain": "Wegen des Minus ändert ein Vertauschen das Vorzeichen."
+      },
+      {
+       "statement": "Der Nenner der Quotientenregel ist $v^2$.",
+       "isTrue": true,
+       "explain": "Der ursprüngliche Nenner im Quadrat."
+      },
+      {
+       "statement": "Die Quotientenregel gilt auch an Stellen mit $v(x) = 0$.",
+       "isTrue": false,
+       "explain": "Dort ist der Bruch nicht definiert."
+      },
+      {
+       "statement": "Die Ableitung von $\\frac{1}{x}$ ist $-\\frac{1}{x^2}$.",
+       "isTrue": true,
+       "explain": "Reziprokenregel mit $v = x$, $v' = 1$."
+      },
+      {
+       "statement": "Die Ableitung von $(x^2 + x) \\cdot 2x$ ist $6x^2 + 4x$.",
+       "isTrue": true,
+       "explain": "Produktregel und Vereinfachen."
+      },
+      {
+       "statement": "Man kann die Quotientenregel aus der Produktregel herleiten.",
+       "isTrue": true,
+       "explain": "Man schreibt $\\frac{u}{v} = u \\cdot \\frac{1}{v}$ und nutzt die Reziprokenregel."
+      },
+      {
+       "statement": "NAZ-ZAN steht für Zähler mal Ableitung Nenner zuerst.",
+       "isTrue": false,
+       "explain": "NAZ heisst Nenner mal Ableitung Zähler, das kommt zuerst."
+      },
+      {
+       "statement": "Die Ableitung von $x^2 \\cdot x^3$ ist $6x^3$.",
+       "isTrue": false,
+       "explain": "$x^2 \\cdot x^3 = x^5$, Ableitung $5x^4$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Formel ist die Produktregel?",
+       "options": [
+        "$u'v'$",
+        "$u'v - uv'$",
+        "$\\frac{u'v - uv'}{v^2}$",
+        "$u'v + uv'$"
+       ],
+       "answer": 3,
+       "explain": "Erste ableiten mal zweite plus erste mal zweite abgeleitet."
+      },
+      {
+       "question": "Welche Formel ist die Quotientenregel?",
+       "options": [
+        "$\\frac{u'v - uv'}{v^2}$",
+        "$\\frac{uv' - u'v}{v^2}$",
+        "$\\frac{u'}{v'}$",
+        "$\\frac{u'v + uv'}{v}$"
+       ],
+       "answer": 0,
+       "explain": "NAZ-ZAN durch Nenner im Quadrat."
+      },
+      {
+       "question": "$y = x^2 \\cdot (x+3)$. Was ist $y'$?",
+       "options": [
+        "$2x$",
+        "$3x^2 + 6x$",
+        "$3x^2 + 3x$",
+        "$2x^2 + 6x$"
+       ],
+       "answer": 1,
+       "explain": "$2x(x+3) + x^2 = 3x^2 + 6x$."
+      },
+      {
+       "question": "Welche Regel brauchst du für $y = \\frac{5x}{x^3 + x}$?",
+       "options": [
+        "Produktregel",
+        "Summenregel",
+        "Quotientenregel",
+        "Konstantenregel"
+       ],
+       "answer": 2,
+       "explain": "Es ist ein Bruch zweier Funktionen."
+      },
+      {
+       "question": "$y = \\frac{1}{x}$. Was ist $y'$?",
+       "options": [
+        "$\\frac{1}{x^2}$",
+        "$-\\frac{1}{x^2}$",
+        "$-\\frac{1}{x}$",
+        "$0$"
+       ],
+       "answer": 1,
+       "explain": "Reziprokenregel."
+      },
+      {
+       "question": "Wofür steht NAZ?",
+       "options": [
+        "Nenner mal Ableitung Zähler",
+        "Nenner addieren, Zähler",
+        "Null als Zähler",
+        "Nenner abziehen vom Zähler"
+       ],
+       "answer": 0,
+       "explain": "Nenner mal Ableitung Zähler."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Produktregel: $(u \\cdot v)' = u'v + $ ___.",
+       "answer": "uv'",
+       "hint": "Erste bleibt stehen, zweite ableiten."
+      },
+      {
+       "sentence": "Im Nenner der Quotientenregel steht der alte Nenner im ___.",
+       "answer": "Quadrat",
+       "hint": "$v^2$"
+      },
+      {
+       "sentence": "Die Merkhilfe für die Quotientenregel heisst ___.",
+       "answer": "NAZ-ZAN",
+       "hint": "Nenner, Ableitung, Zähler."
+      },
+      {
+       "sentence": "Die Quotientenregel gilt nur dort, wo der Nenner nicht ___ ist.",
+       "answer": "0",
+       "hint": "Durch diese Zahl darf man nicht teilen."
+      },
+      {
+       "sentence": "Für $y = \\frac{1}{x}$ gilt $y' = $ ___.",
+       "answer": "-1/x^2",
+       "hint": "Reziprokenregel."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "So wendest du die Quotientenregel an:",
+       "items": [
+        "Zähler $u$ und Nenner $v$ festlegen",
+        "$u'$ und $v'$ bestimmen",
+        "In $\\frac{u'v - uv'}{v^2}$ einsetzen",
+        "Den Zähler vereinfachen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$f(x) = (x^2 + x) \\cdot 2x$. Was ist $f'(1)$?",
+       "options": [
+        "$8$",
+        "$10$",
+        "$6$",
+        "$12$"
+       ],
+       "answer": 1,
+       "explain": "$f'(x) = 6x^2 + 4x$, $f'(1) = 10$."
+      },
+      {
+       "question": "$f(x) = (2x + 1)(x - 3)$. Was ist $f'(x)$?",
+       "options": [
+        "$4x - 5$",
+        "$2$",
+        "$4x + 5$",
+        "$2x - 5$"
+       ],
+       "answer": 0,
+       "explain": "$2(x-3) + (2x+1) \\cdot 1 = 4x - 5$."
+      },
+      {
+       "question": "$f(x) = \\frac{x^2 + 1}{x - 1}$. Was ist $f'(x)$?",
+       "options": [
+        "$\\frac{x^2 + 2x + 1}{(x-1)^2}$",
+        "$2x$",
+        "$\\frac{x^2 - 2x - 1}{(x-1)^2}$",
+        "$\\frac{-x^2 + 2x + 1}{(x-1)^2}$"
+       ],
+       "answer": 2,
+       "explain": "$\\frac{2x(x-1) - (x^2+1)}{(x-1)^2} = \\frac{x^2 - 2x - 1}{(x-1)^2}$."
+      },
+      {
+       "question": "$f(x) = \\frac{x^2 + 1}{x - 1}$. Was ist $f'(2)$?",
+       "options": [
+        "$1$",
+        "$-1$",
+        "$7$",
+        "$-7$"
+       ],
+       "answer": 1,
+       "explain": "$\\frac{4 - 4 - 1}{1} = -1$."
+      },
+      {
+       "question": "Jemand rechnet $\\left(\\frac{u}{v}\\right)' = \\frac{uv' - u'v}{v^2}$. Was ist das Ergebnis?",
+       "options": [
+        "Richtig",
+        "Das Doppelte des richtigen Werts",
+        "Das Negative des richtigen Werts",
+        "Immer $0$"
+       ],
+       "answer": 2,
+       "explain": "Vertauschter Zähler: Das Vorzeichen kippt."
+      },
+      {
+       "question": "$f(x) = \\frac{5x}{x^3 + x}$. Welcher Zähler entsteht nach dem Vereinfachen?",
+       "options": [
+        "$-10x^3$",
+        "$10x^3$",
+        "$5 - 15x^2$",
+        "$20x^3$"
+       ],
+       "answer": 0,
+       "explain": "$5x^3 + 5x - 15x^3 - 5x = -10x^3$."
+      },
+      {
+       "question": "Welche Funktion braucht keine Produkt- oder Quotientenregel?",
+       "options": [
+        "$x^2 \\cdot (x+1)$",
+        "$\\frac{x}{x+2}$",
+        "$3x^4 - 2x$",
+        "$\\frac{1}{x^2 + 1}$"
+       ],
+       "answer": 2,
+       "explain": "$3x^4 - 2x$ ist eine Differenz mit konstanten Faktoren: Summen- und Faktorregel reichen."
+      },
+      {
+       "question": "$f(x) = \\frac{2x + 3}{x + 1}$. Was ist $f'(x)$?",
+       "options": [
+        "$\\frac{1}{(x+1)^2}$",
+        "$\\frac{-1}{(x+1)^2}$",
+        "$\\frac{5}{(x+1)^2}$",
+        "$2$"
+       ],
+       "answer": 1,
+       "explain": "$\\frac{2(x+1) - (2x+3)}{(x+1)^2} = \\frac{-1}{(x+1)^2}$."
+      },
+      {
+       "question": "Wie folgt die Quotientenregel aus der Produktregel?",
+       "options": [
+        "Man schreibt $\\frac{u}{v} = u \\cdot \\frac{1}{v}$ und nutzt $\\left(\\frac{1}{v}\\right)' = -\\frac{v'}{v^2}$",
+        "Man leitet Zähler und Nenner getrennt ab",
+        "Man multipliziert mit $v^2$ und lässt es weg",
+        "Gar nicht, sie ist unabhängig"
+       ],
+       "answer": 0,
+       "explain": "So wird es in Quelle 2 hergeleitet."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Produktregel",
+        "latex": "(u \\cdot v)' = u' \\cdot v + u \\cdot v'",
+        "explain": "Wenn eine Funktion ein Produkt zweier Funktionen von $x$ ist."
+       },
+       {
+        "name": "Quotientenregel",
+        "latex": "\\left(\\frac{u}{v}\\right)' = \\frac{u' \\cdot v - u \\cdot v'}{v^2}",
+        "explain": "Wenn eine Funktion ein Bruch mit $x$ im Nenner ist, für $v(x) \\neq 0$."
+       },
+       {
+        "name": "Reziprokenregel",
+        "latex": "\\left(\\frac{1}{v}\\right)' = -\\frac{v'}{v^2}",
+        "explain": "Spezialfall der Quotientenregel, wenn der Zähler $1$ ist."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Produktregel, einfach",
+        "problem": "Leite $y = x^2 \\cdot (x + 3)$ ab.",
+        "result": "$y' = 3x^2 + 6x$",
+        "steps": [
+         {
+          "explain": "Faktoren festlegen.",
+          "work": "u = x^2,\\; v = x + 3",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beide Faktoren ableiten.",
+          "work": "u' = 2x,\\; v' = 1",
+          "check": {
+           "prompt": "Was ist $u'$?",
+           "kind": "expression",
+           "exprs": [
+            "2*x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "In $u'v + uv'$ einsetzen.",
+          "work": "y' = 2x(x+3) + x^2 \\cdot 1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausmultiplizieren und zusammenfassen.",
+          "work": "y' = 2x^2 + 6x + x^2 = 3x^2 + 6x",
+          "check": {
+           "prompt": "Gib $y'$ vereinfacht an.",
+           "kind": "expression",
+           "exprs": [
+            "3*x^2+6*x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "title": "Produktregel aus Quelle 1",
+        "problem": "Leite $y = (x^2 + x) \\cdot 2x$ ab.",
+        "result": "$y' = 6x^2 + 4x$",
+        "steps": [
+         {
+          "explain": "Faktoren festlegen und ableiten.",
+          "work": "u = x^2 + x,\\; u' = 2x + 1,\\; v = 2x,\\; v' = 2",
+          "check": {
+           "prompt": "Was ist $u'$?",
+           "kind": "expression",
+           "exprs": [
+            "2*x+1"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "In die Produktregel einsetzen.",
+          "work": "y' = (2x+1) \\cdot 2x + (x^2+x) \\cdot 2",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Vereinfachen.",
+          "work": "y' = 4x^2 + 2x + 2x^2 + 2x = 6x^2 + 4x",
+          "check": {
+           "prompt": "Gib $y'$ vereinfacht an.",
+           "kind": "expression",
+           "exprs": [
+            "6*x^2+4*x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Kontrolle: Zuerst ausmultiplizieren, dann ableiten.",
+          "work": "y = 2x^3 + 2x^2 \\Rightarrow y' = 6x^2 + 4x",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Quotientenregel aus Quelle 1",
+        "problem": "Leite $y = \\frac{5x}{x^3 + x}$ ab.",
+        "result": "$y' = \\frac{-10x^3}{(x^3+x)^2}$",
+        "steps": [
+         {
+          "explain": "Zähler und Nenner festlegen und ableiten.",
+          "work": "u = 5x,\\; u' = 5,\\; v = x^3 + x,\\; v' = 3x^2 + 1",
+          "check": {
+           "prompt": "Was ist $v'$?",
+           "kind": "expression",
+           "exprs": [
+            "3*x^2+1"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "NAZ-ZAN einsetzen.",
+          "work": "y' = \\frac{5(x^3 + x) - 5x(3x^2 + 1)}{(x^3 + x)^2}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zähler ausmultiplizieren.",
+          "work": "5x^3 + 5x - 15x^3 - 5x = -10x^3",
+          "check": {
+           "prompt": "Wie lautet der vereinfachte Zähler?",
+           "kind": "expression",
+           "exprs": [
+            "-10*x^3"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Ergebnis notieren (Quelle 1 lässt den Ausdruck unvereinfacht).",
+          "work": "y' = \\frac{-10x^3}{(x^3 + x)^2}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Quotientenregel auf Matura-Niveau",
+        "problem": "Gegeben $f(x) = \\frac{x^2 + 1}{x - 1}$. Bestimme $f'(x)$ und $f'(2)$.",
+        "result": "$f'(x) = \\frac{x^2 - 2x - 1}{(x-1)^2}$, $f'(2) = -1$",
+        "steps": [
+         {
+          "explain": "Zähler und Nenner ableiten.",
+          "work": "u = x^2 + 1,\\; u' = 2x,\\; v = x - 1,\\; v' = 1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "In die Quotientenregel einsetzen.",
+          "work": "f'(x) = \\frac{2x(x-1) - (x^2+1) \\cdot 1}{(x-1)^2}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zähler vereinfachen.",
+          "work": "2x^2 - 2x - x^2 - 1 = x^2 - 2x - 1",
+          "check": {
+           "prompt": "Wie lautet der vereinfachte Zähler?",
+           "kind": "expression",
+           "exprs": [
+            "x^2-2*x-1"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "$x = 2$ einsetzen.",
+          "work": "f'(2) = \\frac{4 - 4 - 1}{1^2} = -1",
+          "check": {
+           "prompt": "Wie gross ist $f'(2)$?",
+           "kind": "number",
+           "exprs": [
+            "-1"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Produkt zweier Geraden",
+        "skill": "Produktregel",
+        "difficulty": 1,
+        "text": "Leite $f(x) = ({a:c}x {b:+})({c:c}x {d:+})$ mit der Produktregel ab.",
+        "params": [
+         {
+          "name": "a",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "d",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "p",
+          "expr": "2*a*c"
+         },
+         {
+          "name": "q",
+          "expr": "a*d+b*c"
+         }
+        ],
+        "constraints": [
+         "q != 0"
+        ],
+        "answers": [
+         {
+          "label": "f'(x)",
+          "kind": "expression",
+          "exprs": [
+           "2*a*c*x+a*d+b*c"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "{p:c}x {q:+}"
+         }
+        ],
+        "hint": "Setze $u = {a:c}x {b:+}$ und $v = {c:c}x {d:+}$.",
+        "steps": [
+         "$u = {a:c}x {b:+}$, $u' = {a}$; $v = {c:c}x {d:+}$, $v' = {c}$.",
+         "Produktregel: $f'(x) = {a} \\cdot ({c:c}x {d:+}) + ({a:c}x {b:+}) \\cdot ({c})$.",
+         "Zusammenfassen: $f'(x) = {p:c}x {q:+}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Produktregel an einer Stelle",
+        "skill": "Produktregel, Einsetzen",
+        "difficulty": 2,
+        "text": "Gegeben $f(x) = (x^2 {a:+})({b:c}x {c:+})$. Berechne $f'({x0})$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "x0",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "u0",
+          "expr": "x0^2+a"
+         },
+         {
+          "name": "v0",
+          "expr": "b*x0+c"
+         },
+         {
+          "name": "du",
+          "expr": "2*x0"
+         },
+         {
+          "name": "r",
+          "expr": "2*x0*(b*x0+c)+b*(x0^2+a)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f'({x0})",
+          "kind": "number",
+          "exprs": [
+           "2*x0*(b*x0+c)+b*(x0^2+a)"
+          ],
+          "vars": [],
+          "display": "{r}"
+         }
+        ],
+        "hint": "$u = x^2 {a:+}$, $u' = 2x$; $v = {b:c}x {c:+}$, $v' = {b}$.",
+        "steps": [
+         "Produktregel: $f'(x) = 2x \\cdot ({b:c}x {c:+}) + (x^2 {a:+}) \\cdot ({b})$.",
+         "An der Stelle ${x0}$: $u' = {du}$, $v = {v0}$, $u = {u0}$, $v' = {b}$.",
+         "$f'({x0}) = ({du}) \\cdot ({v0}) + ({u0}) \\cdot ({b}) = {r}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Einfacher Bruch",
+        "skill": "Quotientenregel",
+        "difficulty": 2,
+        "text": "Leite $f(x) = \\frac{ {a:c}x {b:+} }{x {c:+}}$ mit der Quotientenregel ab.",
+        "params": [
+         {
+          "name": "a",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "k",
+          "expr": "a*c-b"
+         }
+        ],
+        "constraints": [
+         "k != 0"
+        ],
+        "answers": [
+         {
+          "label": "f'(x)",
+          "kind": "expression",
+          "exprs": [
+           "(a*c-b)/(x+c)^2"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "\\frac{ {k} }{(x {c:+})^2}"
+         }
+        ],
+        "hint": "$u = {a:c}x {b:+}$, $u' = {a}$; $v = x {c:+}$, $v' = 1$.",
+        "steps": [
+         "NAZ-ZAN: $f'(x) = \\frac{ {a} \\cdot (x {c:+}) - ({a:c}x {b:+}) \\cdot 1}{(x {c:+})^2}$.",
+         "Im Zähler heben sich die $x$-Terme auf: ${a} \\cdot ({c}) - ({b}) = {k}$.",
+         "$f'(x) = \\frac{ {k} }{(x {c:+})^2}$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Kehrwert",
+        "skill": "Reziprokenregel",
+        "difficulty": 1,
+        "text": "Berechne $f'({x0})$ für $f(x) = \\frac{ {a} }{ x }$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -8,
+          "max": 8,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "x0",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "x0^2"
+         },
+         {
+          "name": "m",
+          "expr": "-a"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "f'({x0})",
+          "kind": "number",
+          "exprs": [
+           "-a/x0^2"
+          ],
+          "vars": [],
+          "display": "\\frac{ {m} }{ {s} }"
+         }
+        ],
+        "hint": "Quotientenregel mit $u = {a}$ ($u' = 0$) und $v = x$ ($v' = 1$).",
+        "steps": [
+         "$f'(x) = \\frac{0 \\cdot x - ({a}) \\cdot 1}{x^2} = \\frac{ {m} }{x^2}$.",
+         "Einsetzen: $f'({x0}) = \\frac{ {m} }{ {s} }$."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Bruch an einer Stelle",
+        "skill": "Quotientenregel, Einsetzen",
+        "difficulty": 3,
+        "text": "Gegeben $f(x) = \\frac{x^2}{x {a:+}}$. Berechne $f'({x0})$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "x0",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "w",
+          "expr": "x0+a"
+         },
+         {
+          "name": "z",
+          "expr": "x0^2+2*a*x0"
+         },
+         {
+          "name": "n",
+          "expr": "(x0+a)^2"
+         }
+        ],
+        "constraints": [
+         "w != 0"
+        ],
+        "answers": [
+         {
+          "label": "f'({x0})",
+          "kind": "number",
+          "exprs": [
+           "(x0^2+2*a*x0)/(x0+a)^2"
+          ],
+          "vars": [],
+          "display": "\\frac{ {z} }{ {n} }"
+         }
+        ],
+        "hint": "$u = x^2$, $u' = 2x$; $v = x {a:+}$, $v' = 1$.",
+        "steps": [
+         "NAZ-ZAN: $f'(x) = \\frac{2x(x {a:+}) - x^2}{(x {a:+})^2}$.",
+         "Zähler vereinfachen: $2x^2 + 2 \\cdot ({a})x - x^2 = x^2 + 2 \\cdot ({a})x$.",
+         "Einsetzen: Zähler ${z}$, Nenner $({w})^2 = {n}$.",
+         "$f'({x0}) = \\frac{ {z} }{ {n} }$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1197 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Die Additionstheoreme",
+  "emoji": "📐",
+  "summary": "Sinus, Kosinus und Tangens von Winkelsummen und -differenzen: Formeln, Herleitung am Einheitskreis, exakte Werte und Doppelwinkelformeln.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Additionstheoreme – Lernhelfer (Schülerlexikon Mathematik)",
+    "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/mathematik/artikel/additionstheoreme"
+   },
+   {
+    "kind": "url",
+    "name": "Formelsammlung Trigonometrie – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Formelsammlung_Trigonometrie"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Additionstheoreme",
+   "blocks": [
+    {
+     "title": "Additionstheoreme für Sinus, Kosinus und Tangens",
+     "emoji": "➕",
+     "lernziele": [
+      "mathematik-59"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Additionstheoreme, Herleitung am Einheitskreis, Doppelwinkel, Anwendungsbeispiel"
+      },
+      {
+       "source": 2,
+       "location": "Abschnitte Additionstheoreme, Doppelwinkelfunktionen, Tabelle wichtiger Funktionswerte (15°, 75°)"
+      }
+     ],
+     "overview": [
+      "Die Additionstheoreme sagen dir, wie du $\\sin$, $\\cos$ und $\\tan$ einer **Summe oder Differenz** zweier Winkel berechnest.",
+      "Wichtig: $\\sin(\\alpha+\\beta)$ ist **nicht** $\\sin\\alpha+\\sin\\beta$. Stattdessen mischen sich Sinus und Kosinus beider Winkel.",
+      "Am Einheitskreis lassen sich die Formeln für Winkel zwischen $0^\\circ$ und $90^\\circ$ **geometrisch herleiten**. Die Differenzformel folgt aus der Summenformel, wenn du $\\beta$ durch $-\\beta$ ersetzt.",
+      "Aus den Additionstheoremen folgen die **Doppelwinkelformeln**, z. B. $\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha$. Damit berechnest du auch exakte Werte wie $\\sin 75^\\circ$."
+     ],
+     "intro": {
+      "hook": "Dein Taschenrechner ist leer. Trotzdem willst du $\\sin 75^\\circ$ exakt wissen. Du kennst nur die Werte für $30^\\circ$ und $45^\\circ$. Reicht das? Ja: $75^\\circ = 45^\\circ + 30^\\circ$.",
+      "why": "Mit den Additionstheoremen formst du trigonometrische Terme um, berechnest exakte Werte und leitest die Doppelwinkelformeln her.",
+      "goals": [
+       "Du kannst die Additionstheoreme für $\\sin$, $\\cos$ und $\\tan$ korrekt aufschreiben und die Vorzeichen begründen.",
+       "Du kannst erklären, wie die Sinus-Summenformel am Einheitskreis entsteht und wie die Differenzformel daraus folgt.",
+       "Du kannst exakte Werte wie $\\sin 75^\\circ$ oder $\\cos 15^\\circ$ berechnen.",
+       "Du kannst die Doppelwinkelformeln aus den Additionstheoremen ableiten und anwenden."
+      ]
+     },
+     "keyPoints": [
+      "$\\sin(\\alpha\\pm\\beta)=\\sin\\alpha\\cos\\beta\\pm\\cos\\alpha\\sin\\beta$ — das Vorzeichen bleibt gleich.",
+      "$\\cos(\\alpha\\pm\\beta)=\\cos\\alpha\\cos\\beta\\mp\\sin\\alpha\\sin\\beta$ — das Vorzeichen **kehrt sich um**.",
+      "$\\tan(\\alpha\\pm\\beta)=\\dfrac{\\tan\\alpha\\pm\\tan\\beta}{1\\mp\\tan\\alpha\\tan\\beta}$ entsteht, wenn du $\\sin(\\alpha\\pm\\beta)$ durch $\\cos(\\alpha\\pm\\beta)$ teilst und durch $\\cos\\alpha\\cos\\beta$ kürzt.",
+      "Herleitung am Einheitskreis: Die Höhe $\\sin(\\alpha+\\beta)$ setzt sich aus zwei Strecken zusammen, $\\sin\\alpha\\cos\\beta$ und $\\cos\\alpha\\sin\\beta$ (für Winkel zwischen $0^\\circ$ und $90^\\circ$).",
+      "Differenzformel: $\\beta$ durch $-\\beta$ ersetzen und $\\cos(-\\beta)=\\cos\\beta$, $\\sin(-\\beta)=-\\sin\\beta$ benutzen.",
+      "Doppelwinkel ($\\beta=\\alpha$): $\\sin 2\\alpha=2\\sin\\alpha\\cos\\alpha$, $\\cos 2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$, $\\tan 2\\alpha=\\dfrac{2\\tan\\alpha}{1-\\tan^2\\alpha}$."
+     ],
+     "examples": [
+      {
+       "concept": "Exakter Wert mit Summenformel",
+       "example": "$\\sin 75^\\circ=\\sin(45^\\circ+30^\\circ)=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\cdot\\frac12=\\frac{\\sqrt6+\\sqrt2}{4}$."
+      },
+      {
+       "concept": "Exakter Wert mit Differenzformel",
+       "example": "$\\cos 15^\\circ=\\cos(45^\\circ-30^\\circ)=\\cos45^\\circ\\cos30^\\circ+\\sin45^\\circ\\sin30^\\circ=\\frac{\\sqrt6+\\sqrt2}{4}$."
+      },
+      {
+       "concept": "Tangens einer Summe",
+       "example": "$\\tan 75^\\circ=\\frac{\\tan45^\\circ+\\tan30^\\circ}{1-\\tan45^\\circ\\tan30^\\circ}=2+\\sqrt3$."
+      },
+      {
+       "concept": "Doppelwinkel",
+       "example": "Ist $\\sin\\alpha=\\frac35$ und $\\alpha$ spitz, dann $\\cos\\alpha=\\frac45$ und $\\sin 2\\alpha=2\\cdot\\frac35\\cdot\\frac45=\\frac{24}{25}$."
+      },
+      {
+       "concept": "Anwendung Elektrotechnik (Drehstrom)",
+       "example": "$\\sin\\varphi+\\sin(\\varphi+120^\\circ)+\\sin(\\varphi+240^\\circ)=0$ für jeden Winkel $\\varphi$ — das zeigt man durch Umformen mit dem Additionstheorem."
+      },
+      {
+       "concept": "Term vereinfachen",
+       "example": "$\\sin 3x\\cos x+\\cos 3x\\sin x=\\sin(3x+x)=\\sin 4x$."
+      }
+     ],
+     "story": {
+      "title": "Der leere Taschenrechner",
+      "setting": "Prüfungsvorbereitung. Dein Taschenrechner hat keinen Strom mehr. Du hast nur deine Formelkarte mit den Werten für $30^\\circ$, $45^\\circ$ und $60^\\circ$.",
+      "ending": "Am Ende hast du jeden Wert exakt berechnet — ohne einen einzigen Tastendruck. Die Additionstheoreme waren dein Ersatz-Taschenrechner.",
+      "scenes": [
+       {
+        "heading": "Die Falle",
+        "narration": [
+         "Deine Kollegin schreibt: $\\sin(30^\\circ+60^\\circ)=\\sin30^\\circ+\\sin60^\\circ$. Das wäre $\\frac12+\\frac{\\sqrt3}{2}\\approx1{,}37$.",
+         "Du stutzt. $\\sin90^\\circ=1$. Und ein Sinus ist nie grösser als 1. Sinus ist also **nicht additiv**."
+        ],
+        "challenge": {
+         "prompt": "Welche Formel ist richtig?",
+         "options": [
+          "$\\sin(\\alpha+\\beta)=\\sin\\alpha+\\sin\\beta$",
+          "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$",
+          "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\sin\\beta+\\cos\\alpha\\cos\\beta$"
+         ],
+         "answer": 1,
+         "explain": "Im Additionstheorem des Sinus mischen sich Sinus und Kosinus: $\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Blick in den Einheitskreis",
+        "narration": [
+         "Du zeichnest den Winkel $\\alpha+\\beta$ am Einheitskreis, beide Winkel spitz. Die Höhe des Punktes ist $\\sin(\\alpha+\\beta)$.",
+         "Diese Höhe zerlegst du in zwei Strecken. Die eine ist $\\sin\\alpha\\cos\\beta$, die andere $\\cos\\alpha\\sin\\beta$. Zusammen ergeben sie die Summenformel."
+        ],
+        "challenge": {
+         "prompt": "Wofür gilt diese anschauliche Herleitung direkt?",
+         "options": [
+          "Für alle Winkel",
+          "Für Winkel zwischen $0^\\circ$ und $90^\\circ$",
+          "Nur für $\\alpha=\\beta$"
+         ],
+         "answer": 1,
+         "explain": "Die geometrische Zeichnung funktioniert für spitze Winkel. Die Formeln selbst gelten aber allgemein.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Aus Plus wird Minus",
+        "narration": [
+         "Du brauchst $\\sin(\\alpha-\\beta)$. Trick: Ersetze $\\beta$ durch $-\\beta$.",
+         "Mit $\\cos(-\\beta)=\\cos\\beta$ und $\\sin(-\\beta)=-\\sin\\beta$ folgt $\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta$."
+        ],
+        "challenge": {
+         "prompt": "Welche Eigenschaft brauchst du dafür?",
+         "options": [
+          "$\\sin(-\\beta)=\\sin\\beta$",
+          "$\\cos(-\\beta)=-\\cos\\beta$",
+          "$\\sin(-\\beta)=-\\sin\\beta$ und $\\cos(-\\beta)=\\cos\\beta$"
+         ],
+         "answer": 2,
+         "explain": "Sinus ist ungerade, Kosinus ist gerade.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Erster exakter Wert",
+        "narration": [
+         "Zum Aufwärmen: $\\sin 105^\\circ=\\sin(60^\\circ+45^\\circ)=\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt2}{2}+\\frac12\\cdot\\frac{\\sqrt2}{2}=\\frac{\\sqrt6+\\sqrt2}{4}$.",
+         "Jetzt du: $75^\\circ=45^\\circ+30^\\circ$. Setze die Tabellenwerte ein."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\sin 75^\\circ$ exakt.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\sin75^\\circ=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\cdot\\frac12=\\frac{\\sqrt6+\\sqrt2}{4}\\approx0{,}966$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "(sqrt(6)+sqrt(2))/4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Vorzeichen beim Kosinus",
+        "narration": [
+         "Beim Kosinus kehrt sich das Vorzeichen um: $\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$.",
+         "Beispiel: $\\cos 105^\\circ=\\cos(60^\\circ+45^\\circ)=\\frac12\\cdot\\frac{\\sqrt2}{2}-\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt2}{2}=\\frac{\\sqrt2-\\sqrt6}{4}$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\cos 15^\\circ=\\cos(45^\\circ-30^\\circ)$ exakt.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\cos15^\\circ=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\cdot\\frac12=\\frac{\\sqrt6+\\sqrt2}{4}$. Gleich wie $\\sin75^\\circ$ — denn $15^\\circ$ und $75^\\circ$ sind komplementär.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "(sqrt(6)+sqrt(2))/4"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zwei Winkel ohne Gradzahl",
+        "narration": [
+         "Gegeben: $\\alpha,\\beta$ spitz, $\\sin\\alpha=\\frac35$, $\\cos\\beta=\\frac5{13}$. Mit $\\sin^2+\\cos^2=1$ folgt $\\cos\\alpha=\\frac45$ und $\\sin\\beta=\\frac{12}{13}$.",
+         "Dann $\\sin(\\alpha+\\beta)=\\frac35\\cdot\\frac5{13}+\\frac45\\cdot\\frac{12}{13}=\\frac{63}{65}$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\cos(\\alpha+\\beta)$ als Bruch.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\cos(\\alpha+\\beta)=\\frac45\\cdot\\frac5{13}-\\frac35\\cdot\\frac{12}{13}=\\frac{20-36}{65}=-\\frac{16}{65}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-16/65"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der doppelte Winkel",
+        "narration": [
+         "Setze $\\beta=\\alpha$ in die Summenformeln: $\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$ und $\\cos2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$.",
+         "Mit $\\sin\\alpha=\\frac35$, $\\cos\\alpha=\\frac45$: $\\sin2\\alpha=\\frac{24}{25}$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\cos2\\alpha$ für $\\sin\\alpha=\\frac35$, $\\cos\\alpha=\\frac45$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\cos2\\alpha=\\frac{16}{25}-\\frac9{25}=\\frac7{25}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "7/25"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Additionstheorem",
+       "definition": "Formel, die eine Winkelfunktion einer Summe oder Differenz zweier Winkel durch die Winkelfunktionen der einzelnen Winkel ausdrückt."
+      },
+      {
+       "term": "Summenformel des Sinus",
+       "definition": "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$."
+      },
+      {
+       "term": "Summenformel des Kosinus",
+       "definition": "$\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$."
+      },
+      {
+       "term": "Additionstheorem des Tangens",
+       "definition": "$\\tan(\\alpha\\pm\\beta)=\\frac{\\tan\\alpha\\pm\\tan\\beta}{1\\mp\\tan\\alpha\\tan\\beta}$; verlangt $\\cos\\alpha\\neq0$ und $\\cos\\beta\\neq0$."
+      },
+      {
+       "term": "Doppelwinkelformel",
+       "definition": "Spezialfall $\\beta=\\alpha$, z. B. $\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$."
+      },
+      {
+       "term": "Einheitskreis",
+       "definition": "Kreis mit Radius 1 um den Ursprung; an ihm lassen sich die Additionstheoreme für spitze Winkel geometrisch herleiten."
+      },
+      {
+       "term": "Ungerade / gerade Funktion",
+       "definition": "$\\sin(-x)=-\\sin x$ (ungerade), $\\cos(-x)=\\cos x$ (gerade); damit folgt die Differenzformel aus der Summenformel."
+      },
+      {
+       "term": "Dreifachwinkelformel",
+       "definition": "$\\sin3\\alpha=3\\sin\\alpha-4\\sin^3\\alpha$, $\\cos3\\alpha=4\\cos^3\\alpha-3\\cos\\alpha$."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$\\sin(\\alpha+\\beta)=\\sin\\alpha+\\sin\\beta$ gilt für alle Winkel.",
+       "isTrue": false,
+       "explain": "Gegenbeispiel: $\\sin30^\\circ+\\sin60^\\circ\\approx1{,}37$, aber $\\sin90^\\circ=1$."
+      },
+      {
+       "statement": "Beim Additionstheorem des Kosinus kehrt sich das Vorzeichen um.",
+       "isTrue": true,
+       "explain": "$\\cos(\\alpha\\pm\\beta)=\\cos\\alpha\\cos\\beta\\mp\\sin\\alpha\\sin\\beta$."
+      },
+      {
+       "statement": "Die Differenzformel des Sinus folgt aus der Summenformel, wenn man $\\beta$ durch $-\\beta$ ersetzt.",
+       "isTrue": true,
+       "explain": "Mit $\\cos(-\\beta)=\\cos\\beta$ und $\\sin(-\\beta)=-\\sin\\beta$."
+      },
+      {
+       "statement": "$\\cos2\\alpha=2\\cos\\alpha\\sin\\alpha$.",
+       "isTrue": false,
+       "explain": "Das ist $\\sin2\\alpha$. Richtig: $\\cos2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$."
+      },
+      {
+       "statement": "$\\sin75^\\circ=\\frac{\\sqrt6+\\sqrt2}{4}$.",
+       "isTrue": true,
+       "explain": "Aus $\\sin(45^\\circ+30^\\circ)$."
+      },
+      {
+       "statement": "$\\tan(\\alpha+\\beta)=\\frac{\\tan\\alpha+\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}$.",
+       "isTrue": false,
+       "explain": "Im Nenner steht ein Minus: $1-\\tan\\alpha\\tan\\beta$."
+      },
+      {
+       "statement": "Die Tangensformel entsteht, indem man $\\sin(\\alpha+\\beta)$ durch $\\cos(\\alpha+\\beta)$ teilt und durch $\\cos\\alpha\\cos\\beta$ kürzt.",
+       "isTrue": true,
+       "explain": "So wird sie hergeleitet; dabei muss $\\cos\\alpha\\cos\\beta\\neq0$ sein."
+      },
+      {
+       "statement": "Die Additionstheoreme gelten nur für Winkel zwischen $0^\\circ$ und $90^\\circ$.",
+       "isTrue": false,
+       "explain": "Nur die anschauliche geometrische Herleitung ist auf diesen Bereich beschränkt; die Formeln gelten allgemein."
+      },
+      {
+       "statement": "$\\tan15^\\circ=2-\\sqrt3$.",
+       "isTrue": true,
+       "explain": "Aus $\\tan(45^\\circ-30^\\circ)$."
+      },
+      {
+       "statement": "$\\cos15^\\circ=\\cos45^\\circ-\\cos30^\\circ$.",
+       "isTrue": false,
+       "explain": "Das wäre sogar negativ. Richtig: $\\cos45^\\circ\\cos30^\\circ+\\sin45^\\circ\\sin30^\\circ$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist $\\sin(\\alpha-\\beta)$?",
+       "options": [
+        "$\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta$",
+        "$\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$",
+        "$\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$",
+        "$\\sin\\alpha-\\sin\\beta$"
+       ],
+       "answer": 0,
+       "explain": "Beim Sinus bleibt das Vorzeichen gleich."
+      },
+      {
+       "question": "Was ist $\\cos(\\alpha-\\beta)$?",
+       "options": [
+        "$\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$",
+        "$\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta$",
+        "$\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$",
+        "$\\cos\\alpha-\\cos\\beta$"
+       ],
+       "answer": 2,
+       "explain": "Beim Kosinus kehrt sich das Vorzeichen um: aus Minus wird Plus."
+      },
+      {
+       "question": "In welche Winkel zerlegst du $75^\\circ$ am besten?",
+       "options": [
+        "$50^\\circ+25^\\circ$",
+        "$45^\\circ+30^\\circ$",
+        "$70^\\circ+5^\\circ$",
+        "$65^\\circ+10^\\circ$"
+       ],
+       "answer": 1,
+       "explain": "Für $45^\\circ$ und $30^\\circ$ kennst du die exakten Werte."
+      },
+      {
+       "question": "Welche Formel folgt mit $\\beta=\\alpha$ aus der Sinus-Summenformel?",
+       "options": [
+        "$\\sin2\\alpha=2\\sin\\alpha$",
+        "$\\sin2\\alpha=\\sin^2\\alpha+\\cos^2\\alpha$",
+        "$\\sin2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$",
+        "$\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$"
+       ],
+       "answer": 3,
+       "explain": "$\\sin\\alpha\\cos\\alpha+\\cos\\alpha\\sin\\alpha=2\\sin\\alpha\\cos\\alpha$."
+      },
+      {
+       "question": "Was steht im Nenner von $\\tan(\\alpha-\\beta)$?",
+       "options": [
+        "$1+\\tan\\alpha\\tan\\beta$",
+        "$1-\\tan\\alpha\\tan\\beta$",
+        "$\\tan\\alpha-\\tan\\beta$",
+        "$1-\\tan\\alpha$"
+       ],
+       "answer": 0,
+       "explain": "$\\tan(\\alpha\\pm\\beta)=\\frac{\\tan\\alpha\\pm\\tan\\beta}{1\\mp\\tan\\alpha\\tan\\beta}$: bei Minus oben steht Plus unten."
+      },
+      {
+       "question": "Vereinfache $\\sin3x\\cos x+\\cos3x\\sin x$.",
+       "options": [
+        "$\\sin2x$",
+        "$\\cos4x$",
+        "$\\sin4x$",
+        "$\\sin3x$"
+       ],
+       "answer": 2,
+       "explain": "Rückwärts gelesen ist das $\\sin(3x+x)=\\sin4x$."
+      },
+      {
+       "question": "Welche Eigenschaft nutzt man, um von der Summen- zur Differenzformel zu kommen?",
+       "options": [
+        "$\\sin^2+\\cos^2=1$",
+        "$\\sin(-\\beta)=-\\sin\\beta$, $\\cos(-\\beta)=\\cos\\beta$",
+        "$\\tan=\\sin/\\cos$",
+        "$\\sin(90^\\circ-\\beta)=\\cos\\beta$"
+       ],
+       "answer": 1,
+       "explain": "Man ersetzt $\\beta$ durch $-\\beta$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "$\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+$ ___",
+       "answer": "cos α sin β",
+       "hint": "Die Rollen von Sinus und Kosinus tauschen."
+      },
+      {
+       "sentence": "Beim Kosinus-Additionstheorem kehrt sich das ___ um.",
+       "answer": "Vorzeichen",
+       "hint": "Plus wird Minus."
+      },
+      {
+       "sentence": "Setzt man $\\beta=\\alpha$, erhält man die ___formeln.",
+       "answer": "Doppelwinkel",
+       "hint": "Der Winkel wird verdoppelt."
+      },
+      {
+       "sentence": "Die anschauliche Herleitung am ___ gilt für Winkel zwischen $0^\\circ$ und $90^\\circ$.",
+       "answer": "Einheitskreis",
+       "hint": "Kreis mit Radius 1."
+      },
+      {
+       "sentence": "$\\cos2\\alpha=\\cos^2\\alpha-$ ___",
+       "answer": "sin²α",
+       "hint": "Quadrat des Sinus."
+      },
+      {
+       "sentence": "Die Tangensformel erhält man, indem man $\\sin(\\alpha+\\beta)$ durch ___ teilt.",
+       "answer": "cos(α+β)",
+       "hint": "$\\tan=\\sin/\\cos$."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte, um $\\sin75^\\circ$ exakt zu berechnen.",
+       "items": [
+        "$75^\\circ$ als $45^\\circ+30^\\circ$ schreiben",
+        "Summenformel $\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$ ansetzen",
+        "Exakte Tabellenwerte einsetzen",
+        "Ausmultiplizieren und zu $\\frac{\\sqrt6+\\sqrt2}{4}$ zusammenfassen"
+       ]
+      },
+      {
+       "prompt": "Ordne die Schritte für $\\sin(\\alpha+\\beta)$, wenn nur $\\sin\\alpha$ und $\\cos\\beta$ gegeben sind (spitze Winkel).",
+       "items": [
+        "$\\cos\\alpha$ aus $\\sin^2\\alpha+\\cos^2\\alpha=1$ berechnen",
+        "$\\sin\\beta$ ebenso berechnen",
+        "Werte ins Additionstheorem einsetzen",
+        "Bruch ausrechnen und kürzen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Berechne $\\cos75^\\circ$ exakt.",
+       "options": [
+        "$\\frac{\\sqrt6+\\sqrt2}{4}$",
+        "$\\frac{\\sqrt6-\\sqrt2}{4}$",
+        "$\\frac{\\sqrt2-\\sqrt6}{4}$",
+        "$\\frac{\\sqrt3-1}{2}$"
+       ],
+       "answer": 1,
+       "explain": "$\\cos(45^\\circ+30^\\circ)=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}-\\frac{\\sqrt2}{2}\\cdot\\frac12=\\frac{\\sqrt6-\\sqrt2}{4}$."
+      },
+      {
+       "question": "Berechne $\\tan75^\\circ$ exakt.",
+       "options": [
+        "$2-\\sqrt3$",
+        "$\\sqrt3$",
+        "$1+\\sqrt3$",
+        "$2+\\sqrt3$"
+       ],
+       "answer": 3,
+       "explain": "$\\frac{1+\\frac{\\sqrt3}{3}}{1-\\frac{\\sqrt3}{3}}=\\frac{3+\\sqrt3}{3-\\sqrt3}=\\frac{(3+\\sqrt3)^2}{6}=2+\\sqrt3$."
+      },
+      {
+       "question": "$\\alpha,\\beta$ spitz, $\\sin\\alpha=\\frac35$, $\\cos\\beta=\\frac5{13}$. Was ist $\\sin(\\alpha+\\beta)$?",
+       "options": [
+        "$\\frac{63}{65}$",
+        "$\\frac{33}{65}$",
+        "$-\\frac{16}{65}$",
+        "$\\frac{56}{65}$"
+       ],
+       "answer": 0,
+       "explain": "$\\frac35\\cdot\\frac5{13}+\\frac45\\cdot\\frac{12}{13}=\\frac{15+48}{65}=\\frac{63}{65}$."
+      },
+      {
+       "question": "Mit denselben Winkeln: Was ist $\\tan(\\alpha+\\beta)$?",
+       "options": [
+        "$\\frac{63}{16}$",
+        "$-\\frac{63}{16}$",
+        "$\\frac{16}{63}$",
+        "$-\\frac{33}{56}$"
+       ],
+       "answer": 1,
+       "explain": "$\\tan\\alpha=\\frac34$, $\\tan\\beta=\\frac{12}5$: $\\frac{\\frac34+\\frac{12}5}{1-\\frac{36}{20}}=\\frac{63/20}{-16/20}=-\\frac{63}{16}$. Kontrolle: $\\frac{63/65}{-16/65}$."
+      },
+      {
+       "question": "Welcher Ausdruck ist gleich $\\cos2\\alpha$?",
+       "options": [
+        "$2\\sin\\alpha\\cos\\alpha$",
+        "$1-2\\cos^2\\alpha$",
+        "$1-2\\sin^2\\alpha$",
+        "$\\cos^2\\alpha+\\sin^2\\alpha$"
+       ],
+       "answer": 2,
+       "explain": "$\\cos^2\\alpha-\\sin^2\\alpha=(1-\\sin^2\\alpha)-\\sin^2\\alpha=1-2\\sin^2\\alpha$."
+      },
+      {
+       "question": "Wann ist das Additionstheorem des Tangens nicht anwendbar?",
+       "options": [
+        "Wenn $\\sin\\alpha=0$",
+        "Wenn $\\alpha=\\beta$",
+        "Wenn $\\alpha+\\beta<90^\\circ$",
+        "Wenn $\\cos\\alpha=0$ oder $\\cos\\beta=0$"
+       ],
+       "answer": 3,
+       "explain": "Dann ist $\\tan\\alpha$ bzw. $\\tan\\beta$ nicht definiert."
+      },
+      {
+       "question": "Vereinfache $\\cos5x\\cos2x+\\sin5x\\sin2x$.",
+       "options": [
+        "$\\cos3x$",
+        "$\\cos7x$",
+        "$\\sin3x$",
+        "$\\sin7x$"
+       ],
+       "answer": 0,
+       "explain": "Das ist $\\cos(5x-2x)=\\cos3x$."
+      },
+      {
+       "question": "Welchen Wert hat $\\sin\\varphi+\\sin(\\varphi+120^\\circ)+\\sin(\\varphi+240^\\circ)$?",
+       "options": [
+        "$1$",
+        "$3\\sin\\varphi$",
+        "$0$",
+        "hängt von $\\varphi$ ab"
+       ],
+       "answer": 2,
+       "explain": "Mit den Additionstheoremen umgeformt heben sich alle Terme auf (Drehstrom-Beispiel)."
+      },
+      {
+       "question": "$\\sin\\alpha=\\frac35$, $\\alpha$ spitz. Was ist $\\sin2\\alpha$?",
+       "options": [
+        "$\\frac65$",
+        "$\\frac{7}{25}$",
+        "$\\frac{12}{25}$",
+        "$\\frac{24}{25}$"
+       ],
+       "answer": 3,
+       "explain": "$2\\cdot\\frac35\\cdot\\frac45=\\frac{24}{25}$."
+      },
+      {
+       "question": "Was ist $\\cos105^\\circ$?",
+       "options": [
+        "$\\frac{\\sqrt2-\\sqrt6}{4}$",
+        "$\\frac{\\sqrt6+\\sqrt2}{4}$",
+        "$\\frac{\\sqrt6-\\sqrt2}{4}$",
+        "$-\\frac12$"
+       ],
+       "answer": 0,
+       "explain": "$\\cos(60^\\circ+45^\\circ)=\\frac12\\cdot\\frac{\\sqrt2}{2}-\\frac{\\sqrt3}{2}\\cdot\\frac{\\sqrt2}{2}=\\frac{\\sqrt2-\\sqrt6}{4}<0$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Additionstheorem Sinus",
+        "latex": "\\sin(\\alpha\\pm\\beta)=\\sin\\alpha\\cos\\beta\\pm\\cos\\alpha\\sin\\beta",
+        "explain": "Für den Sinus einer Summe oder Differenz; das Vorzeichen bleibt gleich."
+       },
+       {
+        "name": "Additionstheorem Kosinus",
+        "latex": "\\cos(\\alpha\\pm\\beta)=\\cos\\alpha\\cos\\beta\\mp\\sin\\alpha\\sin\\beta",
+        "explain": "Für den Kosinus einer Summe oder Differenz; das Vorzeichen kehrt sich um."
+       },
+       {
+        "name": "Additionstheorem Tangens",
+        "latex": "\\tan(\\alpha\\pm\\beta)=\\frac{\\tan\\alpha\\pm\\tan\\beta}{1\\mp\\tan\\alpha\\tan\\beta}",
+        "explain": "Wenn Tangenswerte gegeben sind; nur für $\\cos\\alpha\\neq0$, $\\cos\\beta\\neq0$."
+       },
+       {
+        "name": "Doppelwinkel Sinus",
+        "latex": "\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha",
+        "explain": "Sinus-Additionstheorem mit $\\beta=\\alpha$."
+       },
+       {
+        "name": "Doppelwinkel Kosinus",
+        "latex": "\\cos2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha=1-2\\sin^2\\alpha=2\\cos^2\\alpha-1",
+        "explain": "Kosinus-Additionstheorem mit $\\beta=\\alpha$, umgeformt mit $\\sin^2+\\cos^2=1$."
+       },
+       {
+        "name": "Doppelwinkel Tangens",
+        "latex": "\\tan2\\alpha=\\frac{2\\tan\\alpha}{1-\\tan^2\\alpha}",
+        "explain": "Tangens-Additionstheorem mit $\\beta=\\alpha$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Exakter Wert: $\\sin75^\\circ$",
+        "problem": "Berechne $\\sin75^\\circ$ exakt ohne Taschenrechner.",
+        "result": "$\\sin75^\\circ=\\frac{\\sqrt6+\\sqrt2}{4}$",
+        "steps": [
+         {
+          "explain": "Zerlege den Winkel in zwei Winkel mit bekannten Werten.",
+          "work": "75^\\circ=45^\\circ+30^\\circ",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Setze das Additionstheorem des Sinus an.",
+          "work": "\\sin75^\\circ=\\sin45^\\circ\\cos30^\\circ+\\cos45^\\circ\\sin30^\\circ",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Setze die exakten Werte ein und multipliziere.",
+          "work": "=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\cdot\\frac12=\\frac{\\sqrt6}{4}+\\frac{\\sqrt2}{4}",
+          "check": {
+           "prompt": "Was ergibt $\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}$?",
+           "kind": "number",
+           "exprs": [
+            "sqrt(6)/4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Fasse zusammen und kontrolliere mit einer Schätzung: $\\approx0{,}966$, knapp unter 1.",
+          "work": "\\sin75^\\circ=\\frac{\\sqrt6+\\sqrt2}{4}",
+          "check": {
+           "prompt": "Gib $\\sin75^\\circ$ exakt an.",
+           "kind": "number",
+           "exprs": [
+            "(sqrt(6)+sqrt(2))/4"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Differenzformel: $\\cos15^\\circ$",
+        "problem": "Berechne $\\cos15^\\circ$ exakt.",
+        "result": "$\\cos15^\\circ=\\frac{\\sqrt6+\\sqrt2}{4}$",
+        "steps": [
+         {
+          "explain": "Schreibe $15^\\circ$ als Differenz.",
+          "work": "15^\\circ=45^\\circ-30^\\circ",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beim Kosinus kehrt sich das Vorzeichen um: Minus im Winkel gibt Plus in der Formel.",
+          "work": "\\cos15^\\circ=\\cos45^\\circ\\cos30^\\circ+\\sin45^\\circ\\sin30^\\circ",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen und zusammenfassen.",
+          "work": "=\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt3}{2}+\\frac{\\sqrt2}{2}\\cdot\\frac12=\\frac{\\sqrt6+\\sqrt2}{4}",
+          "check": {
+           "prompt": "Gib $\\cos15^\\circ$ exakt an.",
+           "kind": "number",
+           "exprs": [
+            "(sqrt(6)+sqrt(2))/4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zweite Kontrolle: $15^\\circ$ und $75^\\circ$ sind komplementär, also $\\cos15^\\circ=\\sin75^\\circ$ — gleiches Ergebnis wie im ersten Beispiel.",
+          "work": "\\cos15^\\circ=\\sin75^\\circ",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Tangens: $\\tan75^\\circ$",
+        "problem": "Berechne $\\tan75^\\circ$ exakt mit dem Additionstheorem des Tangens.",
+        "result": "$\\tan75^\\circ=2+\\sqrt3$",
+        "steps": [
+         {
+          "explain": "Werte: $\\tan45^\\circ=1$, $\\tan30^\\circ=\\frac{\\sqrt3}{3}$. Setze sie ein.",
+          "work": "\\tan75^\\circ=\\frac{1+\\frac{\\sqrt3}{3}}{1-\\frac{\\sqrt3}{3}}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Erweitere mit 3.",
+          "work": "=\\frac{3+\\sqrt3}{3-\\sqrt3}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Erweitere mit $3+\\sqrt3$, damit der Nenner rational wird.",
+          "work": "=\\frac{(3+\\sqrt3)^2}{9-3}=\\frac{12+6\\sqrt3}{6}",
+          "check": {
+           "prompt": "Was ist $(3-\\sqrt3)(3+\\sqrt3)$?",
+           "kind": "number",
+           "exprs": [
+            "6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kürze durch 6. Kontrolle: $\\frac{\\sin75^\\circ}{\\cos75^\\circ}=\\frac{\\sqrt6+\\sqrt2}{\\sqrt6-\\sqrt2}\\approx3{,}732$.",
+          "work": "\\tan75^\\circ=2+\\sqrt3",
+          "check": {
+           "prompt": "Gib $\\tan75^\\circ$ exakt an.",
+           "kind": "number",
+           "exprs": [
+            "2+sqrt(3)"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Zwei Winkel aus gegebenen Werten",
+        "problem": "$\\alpha$ und $\\beta$ sind spitz, $\\sin\\alpha=\\frac35$, $\\cos\\beta=\\frac5{13}$. Berechne $\\sin(\\alpha+\\beta)$ und $\\cos(\\alpha+\\beta)$.",
+        "result": "$\\sin(\\alpha+\\beta)=\\frac{63}{65}$, $\\cos(\\alpha+\\beta)=-\\frac{16}{65}$",
+        "steps": [
+         {
+          "explain": "Berechne $\\cos\\alpha$ mit $\\sin^2\\alpha+\\cos^2\\alpha=1$; spitz heisst positiv.",
+          "work": "\\cos\\alpha=\\sqrt{1-\\frac9{25}}=\\frac45",
+          "check": {
+           "prompt": "Berechne $\\cos\\alpha$.",
+           "kind": "number",
+           "exprs": [
+            "4/5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ebenso $\\sin\\beta$.",
+          "work": "\\sin\\beta=\\sqrt{1-\\frac{25}{169}}=\\frac{12}{13}",
+          "check": {
+           "prompt": "Berechne $\\sin\\beta$.",
+           "kind": "number",
+           "exprs": [
+            "12/13"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Additionstheorem des Sinus.",
+          "work": "\\sin(\\alpha+\\beta)=\\frac35\\cdot\\frac5{13}+\\frac45\\cdot\\frac{12}{13}=\\frac{15+48}{65}=\\frac{63}{65}",
+          "check": {
+           "prompt": "Berechne $\\sin(\\alpha+\\beta)$.",
+           "kind": "number",
+           "exprs": [
+            "63/65"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Additionstheorem des Kosinus (Minuszeichen!).",
+          "work": "\\cos(\\alpha+\\beta)=\\frac45\\cdot\\frac5{13}-\\frac35\\cdot\\frac{12}{13}=\\frac{20-36}{65}=-\\frac{16}{65}",
+          "check": {
+           "prompt": "Berechne $\\cos(\\alpha+\\beta)$.",
+           "kind": "number",
+           "exprs": [
+            "-16/65"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: $63^2+16^2=3969+256=4225=65^2$, also $\\sin^2+\\cos^2=1$. Negativer Kosinus heisst $\\alpha+\\beta>90^\\circ$.",
+          "work": "\\left(\\tfrac{63}{65}\\right)^2+\\left(\\tfrac{16}{65}\\right)^2=1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Doppelwinkel",
+        "problem": "$\\alpha$ ist spitz und $\\sin\\alpha=\\frac35$. Berechne $\\sin2\\alpha$ und $\\cos2\\alpha$.",
+        "result": "$\\sin2\\alpha=\\frac{24}{25}$, $\\cos2\\alpha=\\frac7{25}$",
+        "steps": [
+         {
+          "explain": "Aus dem Additionstheorem mit $\\beta=\\alpha$ folgt die Doppelwinkelformel.",
+          "work": "\\sin2\\alpha=\\sin\\alpha\\cos\\alpha+\\cos\\alpha\\sin\\alpha=2\\sin\\alpha\\cos\\alpha",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen mit $\\cos\\alpha=\\frac45$.",
+          "work": "\\sin2\\alpha=2\\cdot\\frac35\\cdot\\frac45=\\frac{24}{25}",
+          "check": {
+           "prompt": "Berechne $\\sin2\\alpha$.",
+           "kind": "number",
+           "exprs": [
+            "24/25"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kosinus-Doppelwinkel.",
+          "work": "\\cos2\\alpha=\\frac{16}{25}-\\frac9{25}=\\frac7{25}",
+          "check": {
+           "prompt": "Berechne $\\cos2\\alpha$.",
+           "kind": "number",
+           "exprs": [
+            "7/25"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle mit der zweiten Form $1-2\\sin^2\\alpha$.",
+          "work": "1-2\\cdot\\frac9{25}=\\frac7{25}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Summe im Argument zusammenfassen",
+        "skill": "Additionstheorem Sinus rückwärts",
+        "difficulty": 1,
+        "text": "Vereinfache $\\sin({a}x)\\cos({b}x)+\\cos({a}x)\\sin({b}x)$ zu einer einzigen Winkelfunktion.",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 7,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [
+         "a != b"
+        ],
+        "answers": [
+         {
+          "label": "Term",
+          "kind": "expression",
+          "exprs": [
+           "sin((a+b)*x)"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "$\\sin({=a+b}x)$"
+         }
+        ],
+        "hint": "Vergleiche mit $\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$.",
+        "steps": [
+         "Das Muster ist $\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta=\\sin(\\alpha+\\beta)$ mit $\\alpha={a}x$, $\\beta={b}x$.",
+         "Also ist der Term $\\sin({a}x+{b}x)=\\sin({=a+b}x)$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Differenz im Kosinus zusammenfassen",
+        "skill": "Additionstheorem Kosinus rückwärts",
+        "difficulty": 1,
+        "text": "Vereinfache $\\cos({a}x)\\cos({b}x)+\\sin({a}x)\\sin({b}x)$.",
+        "params": [
+         {
+          "name": "a",
+          "min": 3,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [
+         "a > b"
+        ],
+        "answers": [
+         {
+          "label": "Term",
+          "kind": "expression",
+          "exprs": [
+           "cos((a-b)*x)"
+          ],
+          "vars": [
+           "x"
+          ],
+          "display": "$\\cos({=a-b}x)$"
+         }
+        ],
+        "hint": "Beim Kosinus gehört das Plus in der Formel zur Differenz im Winkel.",
+        "steps": [
+         "$\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta$ mit $\\alpha={a}x$, $\\beta={b}x$.",
+         "Also ist der Term $\\cos({a}x-{b}x)=\\cos({=a-b}x)$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Sinus einer Winkelsumme numerisch",
+        "skill": "Additionstheorem Sinus anwenden",
+        "difficulty": 1,
+        "text": "Berechne $\\sin({a}^\\circ+{b}^\\circ)$ mit dem Additionstheorem (auf 4 Dezimalen).",
+        "params": [
+         {
+          "name": "i",
+          "min": 2,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "j",
+          "min": 2,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "a",
+          "expr": "15*i"
+         },
+         {
+          "name": "b",
+          "expr": "15*j"
+         }
+        ],
+        "constraints": [
+         "i != j"
+        ],
+        "answers": [
+         {
+          "label": "Wert",
+          "kind": "number",
+          "exprs": [
+           "round(sin((a+b)*pi/180), 4)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze $\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta$ mit $\\alpha={a}^\\circ$, $\\beta={b}^\\circ$ an.",
+        "steps": [
+         "$\\sin({a}^\\circ+{b}^\\circ)=\\sin{a}^\\circ\\cos{b}^\\circ+\\cos{a}^\\circ\\sin{b}^\\circ$.",
+         "$\\approx {=round(sin(a*pi/180),4)}\\cdot{=round(cos(b*pi/180),4)}+{=round(cos(a*pi/180),4)}\\cdot{=round(sin(b*pi/180),4)}$.",
+         "$\\approx {=round(sin((a+b)*pi/180),4)}$. Kontrolle: das ist $\\sin{=a+b}^\\circ$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Tangens einer Summe",
+        "skill": "Additionstheorem Tangens",
+        "difficulty": 2,
+        "text": "Es gilt $\\tan\\alpha={p}$ und $\\tan\\beta={q}$. Berechne $\\tan(\\alpha+\\beta)$.",
+        "params": [
+         {
+          "name": "p",
+          "min": -4,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "q",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "p+q"
+         },
+         {
+          "name": "n",
+          "expr": "1-p*q"
+         }
+        ],
+        "constraints": [
+         "n != 0"
+        ],
+        "answers": [
+         {
+          "label": "tan(α+β)",
+          "kind": "number",
+          "exprs": [
+           "(p+q)/(1-p*q)"
+          ],
+          "vars": [],
+          "display": "$\\frac{{s}}{{n}}$"
+         }
+        ],
+        "hint": "Zähler $\\tan\\alpha+\\tan\\beta$, Nenner $1-\\tan\\alpha\\tan\\beta$.",
+        "steps": [
+         "$\\tan(\\alpha+\\beta)=\\frac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}$.",
+         "Zähler: ${p}+{q}={s}$. Nenner: $1-({p})\\cdot{q}={n}$.",
+         "$\\tan(\\alpha+\\beta)=\\frac{{s}}{{n}}\\approx{=round(s/n,4)}$."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Doppelwinkel aus gegebenem Sinus",
+        "skill": "Doppelwinkelformel",
+        "difficulty": 2,
+        "text": "$\\alpha$ ist spitz und $\\sin\\alpha=\\frac{{a}}{{c}}$. Berechne $\\sin2\\alpha$ (auf 4 Dezimalen).",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "c",
+          "min": 3,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "k",
+          "expr": "c^2-a^2"
+         }
+        ],
+        "constraints": [
+         "a < c"
+        ],
+        "answers": [
+         {
+          "label": "sin 2α",
+          "kind": "number",
+          "exprs": [
+           "round(2*a*sqrt(c^2-a^2)/c^2, 4)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Berechne zuerst $\\cos\\alpha=\\sqrt{1-\\sin^2\\alpha}$.",
+        "steps": [
+         "$\\cos\\alpha=\\sqrt{1-\\frac{{=a^2}}{{=c^2}}}=\\frac{\\sqrt{{k}}}{{c}}$ (positiv, da $\\alpha$ spitz).",
+         "$\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha=2\\cdot\\frac{{a}}{{c}}\\cdot\\frac{\\sqrt{{k}}}{{c}}=\\frac{{=2*a}\\sqrt{{k}}}{{=c^2}}$.",
+         "$\\sin2\\alpha\\approx{=round(2*a*sqrt(k)/c^2,4)}$."
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Kosinus einer Summe aus zwei gegebenen Werten",
+        "skill": "Additionstheorem Kosinus mit Pythagoras",
+        "difficulty": 3,
+        "text": "$\\alpha$ und $\\beta$ sind spitz, $\\sin\\alpha=\\frac{{a}}{{c}}$ und $\\cos\\beta=\\frac{{b}}{{d}}$. Berechne $\\cos(\\alpha+\\beta)$ (auf 4 Dezimalen).",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "c",
+          "min": 3,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "d",
+          "min": 3,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "ca",
+          "expr": "sqrt(c^2-a^2)/c"
+         },
+         {
+          "name": "sb",
+          "expr": "sqrt(d^2-b^2)/d"
+         }
+        ],
+        "constraints": [
+         "a < c",
+         "b < d"
+        ],
+        "answers": [
+         {
+          "label": "cos(α+β)",
+          "kind": "number",
+          "exprs": [
+           "round(sqrt(c^2-a^2)/c*b/d - a/c*sqrt(d^2-b^2)/d, 4)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Berechne $\\cos\\alpha$ und $\\sin\\beta$ mit $\\sin^2+\\cos^2=1$, dann $\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$.",
+        "steps": [
+         "$\\cos\\alpha=\\frac{\\sqrt{{=c^2-a^2}}}{{c}}\\approx{=round(ca,4)}$, $\\sin\\beta=\\frac{\\sqrt{{=d^2-b^2}}}{{d}}\\approx{=round(sb,4)}$.",
+         "$\\cos(\\alpha+\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$ (Minus beim Kosinus!).",
+         "$\\approx{=round(ca,4)}\\cdot\\frac{{b}}{{d}}-\\frac{{a}}{{c}}\\cdot{=round(sb,4)}\\approx{=round(ca*b/d-a/c*sb,4)}$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1857 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Grenzwert und Stetigkeit intuitiv",
+  "emoji": "🎯",
+  "summary": "Was ein Grenzwert anschaulich bedeutet, einseitige und uneigentliche Grenzwerte, und Stetigkeit als Zeichnen ohne Absetzen bzw. Grenzwert gleich Funktionswert.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Ing Mathematik: Grenzwerte und Stetigkeit (Wikibooks)",
+    "url": "https://de.wikibooks.org/wiki/Ing_Mathematik:_Grenzwerte_und_Stetigkeit"
+   },
+   {
+    "kind": "url",
+    "name": "Stetige Funktion (Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Stetige_Funktion"
+   },
+   {
+    "kind": "url",
+    "name": "Mathe für Nicht-Freaks: Grenzwert von Funktionen (Wikibooks)",
+    "url": "https://de.wikibooks.org/wiki/Mathe_f%C3%BCr_Nicht-Freaks:_Grenzwert_von_Funktionen"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Grenzwert und Stetigkeit anschaulich",
+   "blocks": [
+    {
+     "title": "Grenzwert: Wohin strebt f(x)?",
+     "emoji": "🎯",
+     "lernziele": [
+      "mathematik-26"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Abschnitt 2 Grenzwert von Funktionen, 2.1 Einseitiger Grenzwert, 2.2 Uneigentlicher Grenzwert"
+      },
+      {
+       "source": 3,
+       "location": "Neuer Versuch: Intuition, Beispiele im Nullpunkt, Warum eine Folge nicht genügt"
+      }
+     ],
+     "overview": [
+      "Ein **Grenzwert** beschreibt, wohin die Funktionswerte $f(x)$ streben, wenn $x$ immer näher an eine Stelle $x_0$ rückt. Man schreibt $\\lim_{x \\to x_0} f(x) = y_0$.",
+      "Man kann sich von **links** oder von **rechts** nähern. Kommt von beiden Seiten derselbe Wert heraus, existiert der Grenzwert. Sind die Seiten verschieden, gibt es keinen Grenzwert.",
+      "Spannend: $f$ muss an der Stelle selbst **nicht definiert** sein. Es zählt nur, was in der Nähe passiert. Statt $x_0$ kann man auch $x \\to \\infty$ oder $x \\to -\\infty$ betrachten."
+     ],
+     "intro": {
+      "hook": "Stell dir vor, du läufst auf eine Tür zu und halbierst jeden Schritt. Du kommst nie ganz an. Trotzdem ist klar, wohin du läufst.",
+      "why": "Grenzwerte sind die Grundlage für Stetigkeit und Ableitung. Ohne sie gibt es keine Analysis.",
+      "goals": [
+       "Du kannst in eigenen Worten erklären, was $\\lim_{x \\to x_0} f(x)$ bedeutet.",
+       "Du kannst links- und rechtsseitige Grenzwerte vergleichen.",
+       "Du erkennst, wann kein Grenzwert existiert.",
+       "Du kannst einfache Grenzwerte für $x \\to \\infty$ angeben."
+      ]
+     },
+     "keyPoints": [
+      "$\\lim_{x \\to x_0} f(x) = y_0$: nähert sich $x$ der Stelle $x_0$, nähert sich $f(x)$ dem Wert $y_0$.",
+      "Linksseitiger Grenzwert: nur $x$-Werte links von $x_0$, geschrieben $\\lim_{x \\to x_0^-} f(x)$.",
+      "Rechtsseitiger Grenzwert: nur $x$-Werte rechts von $x_0$, geschrieben $\\lim_{x \\to x_0^+} f(x)$.",
+      "Der Grenzwert existiert nur, wenn links und rechts **derselbe Wert** herauskommt.",
+      "Bei einem Sprung existieren beide Seiten, sind aber verschieden: kein Grenzwert.",
+      "$f$ muss in $x_0$ nicht definiert sein, um dort einen Grenzwert zu haben.",
+      "Uneigentlicher Grenzwert: $x \\to \\infty$ oder $x \\to -\\infty$, zum Beispiel $\\lim_{x \\to \\infty} \\frac{1}{x} = 0$."
+     ],
+     "examples": [
+      {
+       "concept": "Grenzwert existiert",
+       "example": "$f(x)=e^x$ bei $x_0=0$: Von links und von rechts streben die Werte gegen $1$."
+      },
+      {
+       "concept": "Grenzwert trotz Lücke",
+       "example": "$f(x)=1$ für $x<0$ und $f(x)=x+1$ für $x>0$. In $0$ ist $f$ nicht definiert, strebt aber von beiden Seiten gegen $1$."
+      },
+      {
+       "concept": "Sprung: kein Grenzwert",
+       "example": "Die Vorzeichenfunktion $\\operatorname{sgn}(x)$ strebt in $0$ von links gegen $-1$, von rechts gegen $1$."
+      },
+      {
+       "concept": "Pol: kein Grenzwert",
+       "example": "$f(x)=\\frac{1}{x}$ bei $0$: links gegen $-\\infty$, rechts gegen $+\\infty$."
+      },
+      {
+       "concept": "Grenzwert im Unendlichen",
+       "example": "$\\lim_{x \\to \\infty} \\frac{1}{x} = 0$: Je grösser $x$, desto näher liegt $\\frac{1}{x}$ bei $0$."
+      }
+     ],
+     "story": {
+      "title": "Die Brücke im Nebel",
+      "setting": "Du bist Vermesserin in einem Bergtal. Brücken führen in dichten Nebel. Du willst wissen, wo jede Brücke drüben ankommt, ohne bis ganz ans Ende zu gehen.",
+      "ending": "Am Abend hast du alle Brücken kartiert. Du weisst jetzt: Es zählt nicht der letzte Punkt, sondern wohin der Weg strebt.",
+      "scenes": [
+       {
+        "heading": "Die glatte Brücke",
+        "narration": [
+         "Die erste Brücke folgt der Kurve $f(x)=e^x$. Du gehst von links auf $x=0$ zu, dann von rechts.",
+         "Beide Male liegen deine Höhen immer näher bei $1$. Also gilt $\\lim_{x \\to 0} e^x = 1$."
+        ],
+        "challenge": {
+         "prompt": "Gegen welchen Wert strebt $e^x$, wenn $x$ gegen $0$ geht?",
+         "options": [],
+         "answer": -1,
+         "explain": "Von beiden Seiten strebt $e^x$ gegen $e^0 = 1$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das fehlende Brett",
+        "narration": [
+         "Die zweite Brücke hat in der Mitte ein Loch: $f(x)=1$ für $x<0$ und $f(x)=x+1$ für $x>0$. Bei $x=0$ fehlt das Brett.",
+         "Von links bist du immer auf Höhe $1$. Von rechts ist die Höhe $x+1$, also fast $1$. Der Grenzwert ist $1$, obwohl $f(0)$ gar nicht existiert."
+        ],
+        "challenge": {
+         "prompt": "Hat diese Funktion in $0$ einen Grenzwert?",
+         "options": [
+          "Nein, weil $f(0)$ nicht definiert ist",
+          "Ja, er ist $1$",
+          "Ja, er ist $0$"
+         ],
+         "answer": 1,
+         "explain": "Es zählt nur die Nähe. Beide Seiten streben gegen $1$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Treppe",
+        "narration": [
+         "Die dritte Brücke ist eine Treppe: die Vorzeichenfunktion $\\operatorname{sgn}(x)$. Links von $0$ ist sie $-1$, rechts $1$.",
+         "Von links kommst du bei $-1$ an, von rechts bei $1$. Zwei verschiedene Ankunftsorte: kein Grenzwert."
+        ],
+        "challenge": {
+         "prompt": "Was ist der rechtsseitige Grenzwert $\\lim_{x \\to 0^+} \\operatorname{sgn}(x)$?",
+         "options": [],
+         "answer": -1,
+         "explain": "Rechts von $0$ ist $\\operatorname{sgn}(x)=1$, also strebt sie gegen $1$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Abgrund",
+        "narration": [
+         "Die vierte Brücke folgt $f(x)=\\frac{1}{x}$. Nahe bei $0$ schiesst sie ins Unendliche.",
+         "Von links fällt sie gegen $-\\infty$, von rechts steigt sie gegen $+\\infty$."
+        ],
+        "challenge": {
+         "prompt": "Was gilt für $\\frac{1}{x}$ bei $x_0=0$?",
+         "options": [
+          "Der Grenzwert ist $0$",
+          "Der Grenzwert ist $\\infty$",
+          "Es gibt keinen Grenzwert"
+         ],
+         "answer": 2,
+         "explain": "Links $-\\infty$, rechts $+\\infty$: die Seiten stimmen nicht überein.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der endlose Weg",
+        "narration": [
+         "Zum Schluss gehst du auf der Brücke $\\frac{1}{x}$ immer weiter nach rechts: $x=10$, $100$, $1000$.",
+         "Die Höhen sind $0.1$, $0.01$, $0.001$. Sie streben gegen $0$."
+        ],
+        "challenge": {
+         "prompt": "Bestimme $\\lim_{x \\to \\infty} \\frac{1}{x}$.",
+         "options": [],
+         "answer": -1,
+         "explain": "Je grösser $x$, desto näher liegt $\\frac{1}{x}$ bei $0$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "0"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Grenzwert",
+       "definition": "Der Wert $y_0$, dem sich $f(x)$ nähert, wenn $x$ gegen $x_0$ geht."
+      },
+      {
+       "term": "Linksseitiger Grenzwert",
+       "definition": "Grenzwert, wenn man nur $x$-Werte links von $x_0$ benutzt: $\\lim_{x \\to x_0^-} f(x)$."
+      },
+      {
+       "term": "Rechtsseitiger Grenzwert",
+       "definition": "Grenzwert, wenn man nur $x$-Werte rechts von $x_0$ benutzt: $\\lim_{x \\to x_0^+} f(x)$."
+      },
+      {
+       "term": "Uneigentlicher Grenzwert",
+       "definition": "Grenzwert für $x \\to \\infty$ oder $x \\to -\\infty$."
+      },
+      {
+       "term": "Sprungstelle",
+       "definition": "Stelle, an der links- und rechtsseitiger Grenzwert existieren, aber verschieden sind."
+      },
+      {
+       "term": "Vorzeichenfunktion",
+       "definition": "$\\operatorname{sgn}(x)$: $-1$ für negative $x$, $1$ für positive $x$, $0$ für $x=0$."
+      },
+      {
+       "term": "Folgenkriterium",
+       "definition": "Der Grenzwert ist $a$, wenn für jede Folge $x_n \\to x_0$ gilt: $f(x_n) \\to a$."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Eine Funktion kann in $x_0$ einen Grenzwert haben, obwohl sie dort nicht definiert ist.",
+       "isTrue": true,
+       "explain": "Beispiel: $f(x)=1$ für $x<0$, $f(x)=x+1$ für $x>0$ hat in $0$ den Grenzwert $1$."
+      },
+      {
+       "statement": "Wenn links- und rechtsseitiger Grenzwert existieren, existiert immer auch der Grenzwert.",
+       "isTrue": false,
+       "explain": "Sie müssen auch gleich sein. Bei $\\operatorname{sgn}$ sind sie $-1$ und $1$."
+      },
+      {
+       "statement": "$\\lim_{x \\to 0} e^x = 1$.",
+       "isTrue": true,
+       "explain": "Von beiden Seiten streben die Werte gegen $1$."
+      },
+      {
+       "statement": "$\\frac{1}{x}$ hat in $0$ den Grenzwert $+\\infty$.",
+       "isTrue": false,
+       "explain": "Von links strebt $\\frac{1}{x}$ gegen $-\\infty$. Es gibt keinen Grenzwert."
+      },
+      {
+       "statement": "$\\lim_{x \\to \\infty} \\frac{1}{x} = 0$.",
+       "isTrue": true,
+       "explain": "Für grosse $x$ wird $\\frac{1}{x}$ beliebig klein."
+      },
+      {
+       "statement": "Für einen Grenzwert genügt es, eine einzige Folge $x_n \\to x_0$ zu testen.",
+       "isTrue": false,
+       "explain": "Bei $\\operatorname{sgn}$ gibt $x_n=\\frac{1}{n}$ den Wert $1$, $x_n=-\\frac{1}{n}$ aber $-1$. Alle Folgen müssen denselben Wert liefern."
+      },
+      {
+       "statement": "Der linksseitige Grenzwert von $\\operatorname{sgn}(x)$ in $0$ ist $-1$.",
+       "isTrue": true,
+       "explain": "Links von $0$ ist $\\operatorname{sgn}(x)=-1$."
+      },
+      {
+       "statement": "Der Grenzwert in $x_0$ ist immer gleich $f(x_0)$.",
+       "isTrue": false,
+       "explain": "Das gilt nur bei stetigen Funktionen. $f(x_0)$ kann auch fehlen oder abweichen."
+      },
+      {
+       "statement": "Bei einer Sprungstelle sind die einseitigen Grenzwerte verschieden.",
+       "isTrue": true,
+       "explain": "Genau das macht den Sprung aus."
+      },
+      {
+       "statement": "Uneigentliche Grenzwerte gibt es nur für $x \\to +\\infty$, nicht für $x \\to -\\infty$.",
+       "isTrue": false,
+       "explain": "Statt $x_0$ kann sowohl $\\infty$ als auch $-\\infty$ stehen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was beschreibt $\\lim_{x \\to x_0} f(x)$?",
+       "options": [
+        "Den Funktionswert $f(x_0)$",
+        "Wohin $f(x)$ strebt, wenn $x$ gegen $x_0$ geht",
+        "Die Steigung in $x_0$",
+        "Die Nullstelle von $f$"
+       ],
+       "answer": 1,
+       "explain": "Der Grenzwert beschreibt das Verhalten in der Nähe von $x_0$."
+      },
+      {
+       "question": "Wann existiert der Grenzwert in $x_0$?",
+       "options": [
+        "Wenn $f(x_0)$ definiert ist",
+        "Wenn nur der linksseitige existiert",
+        "Wenn links- und rechtsseitiger Grenzwert gleich sind",
+        "Immer"
+       ],
+       "answer": 2,
+       "explain": "Beide Seiten müssen denselben Wert liefern."
+      },
+      {
+       "question": "$\\lim_{x \\to 0^-} \\operatorname{sgn}(x) = ?$",
+       "options": [
+        "$1$",
+        "$0$",
+        "$\\infty$",
+        "$-1$"
+       ],
+       "answer": 3,
+       "explain": "Links von $0$ ist $\\operatorname{sgn}(x) = -1$."
+      },
+      {
+       "question": "$\\lim_{x \\to \\infty} \\frac{1}{x} = ?$",
+       "options": [
+        "$0$",
+        "$1$",
+        "$\\infty$",
+        "existiert nicht"
+       ],
+       "answer": 0,
+       "explain": "$\\frac{1}{x}$ wird für grosse $x$ beliebig klein."
+      },
+      {
+       "question": "Was passiert bei $\\frac{1}{x}$ für $x \\to 0$?",
+       "options": [
+        "Grenzwert $0$",
+        "links $-\\infty$, rechts $+\\infty$",
+        "Grenzwert $1$",
+        "beide Seiten $+\\infty$"
+       ],
+       "answer": 1,
+       "explain": "Die Seiten streben in entgegengesetzte Richtungen."
+      },
+      {
+       "question": "$f(x)=1$ für $x<0$, $f(x)=x+1$ für $x>0$. Grenzwert in $0$?",
+       "options": [
+        "existiert nicht, weil $f(0)$ fehlt",
+        "$0$",
+        "$1$",
+        "$2$"
+       ],
+       "answer": 2,
+       "explain": "Beide Seiten streben gegen $1$."
+      },
+      {
+       "question": "Wie schreibt man den rechtsseitigen Grenzwert?",
+       "options": [
+        "$\\lim_{x \\to x_0^+} f(x)$",
+        "$\\lim_{x \\to x_0^-} f(x)$",
+        "$f'(x_0)$",
+        "$\\lim_{x \\to \\infty} f(x)$"
+       ],
+       "answer": 0,
+       "explain": "Das hochgestellte $+$ steht für rechts."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Existieren beide einseitigen Grenzwerte, sind aber verschieden, liegt eine ___ vor.",
+       "answer": "Sprungstelle",
+       "hint": "Die Funktion macht einen Satz."
+      },
+      {
+       "sentence": "$\\lim_{x \\to \\infty} \\frac{1}{x} =$ ___",
+       "answer": "0",
+       "hint": "Teile 1 durch eine riesige Zahl."
+      },
+      {
+       "sentence": "Nur $x$-Werte links von $x_0$ ergeben den ___ Grenzwert.",
+       "answer": "linksseitigen",
+       "hint": "Die Seite."
+      },
+      {
+       "sentence": "Für $x \\to 0$ strebt $e^x$ gegen ___.",
+       "answer": "1",
+       "hint": "$e^0$"
+      },
+      {
+       "sentence": "Ein Grenzwert für $x \\to \\infty$ heisst ___ Grenzwert.",
+       "answer": "uneigentlicher",
+       "hint": "Nicht eigentlich."
+      },
+      {
+       "sentence": "Die Vorzeichenfunktion strebt in $0$ von rechts gegen ___.",
+       "answer": "1",
+       "hint": "Positive $x$."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "So prüfst du, ob $\\lim_{x \\to x_0} f(x)$ existiert:",
+       "items": [
+        "Von links an $x_0$ herangehen",
+        "Linksseitigen Grenzwert notieren",
+        "Von rechts an $x_0$ herangehen",
+        "Beide Werte vergleichen: gleich heisst, der Grenzwert existiert"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welche Aussage ist korrekt?",
+       "options": [
+        "Ein Grenzwert braucht immer $f(x_0)$",
+        "Ein Grenzwert hängt nur vom Verhalten nahe $x_0$ ab",
+        "Ein Grenzwert ist immer $f(x_0)$",
+        "Einseitige Grenzwerte sind immer gleich"
+       ],
+       "answer": 1,
+       "explain": "Der Wert an der Stelle selbst ist für den Grenzwert nicht nötig."
+      },
+      {
+       "question": "Für $\\operatorname{sgn}$ liefert $x_n=\\frac{1}{n}$ den Wert $1$. Was folgt?",
+       "options": [
+        "Der Grenzwert in $0$ ist $1$",
+        "Man muss alle Folgen testen; $x_n=-\\frac{1}{n}$ liefert $-1$",
+        "Der Grenzwert ist $0$",
+        "Der Grenzwert ist $\\operatorname{sgn}(0)$"
+       ],
+       "answer": 1,
+       "explain": "Alle Folgen müssen denselben Wert liefern. Hier nicht, also kein Grenzwert."
+      },
+      {
+       "question": "$f(x)=x$ für $x \\le 1$ und $f(x)=x+1$ für $x>1$. Rechtsseitiger Grenzwert in $1$?",
+       "options": [
+        "$1$",
+        "$0$",
+        "$2$",
+        "existiert nicht"
+       ],
+       "answer": 2,
+       "explain": "Rechts gilt $f(x)=x+1$, das strebt gegen $1+1=2$."
+      },
+      {
+       "question": "Gleiche Funktion: linksseitiger Grenzwert in $1$?",
+       "options": [
+        "$1$",
+        "$2$",
+        "$0$",
+        "$-1$"
+       ],
+       "answer": 0,
+       "explain": "Links gilt $f(x)=x$, das strebt gegen $1$."
+      },
+      {
+       "question": "Was ist $\\lim_{x \\to 1} \\ln x$, wenn man weiss, dass $\\ln$ in $1$ stetig ist?",
+       "options": [
+        "$1$",
+        "$e$",
+        "existiert nicht",
+        "$0$"
+       ],
+       "answer": 3,
+       "explain": "Bei Stetigkeit ist der Grenzwert der Funktionswert: $\\ln 1 = 0$."
+      },
+      {
+       "question": "Warum hat $\\frac{1}{x}$ in $0$ keinen Grenzwert?",
+       "options": [
+        "Weil $\\frac{1}{0}$ nicht definiert ist",
+        "Weil das Verhalten links ($-\\infty$) und rechts ($+\\infty$) verschieden ist",
+        "Weil $\\frac{1}{x}$ nie $0$ wird",
+        "Weil $x$ nie $0$ sein darf"
+       ],
+       "answer": 1,
+       "explain": "Eine Lücke allein verhindert keinen Grenzwert; die verschiedenen Seiten schon."
+      },
+      {
+       "question": "$\\lim_{x \\to 0} |x| = ?$",
+       "options": [
+        "$0$",
+        "$1$",
+        "$-1$",
+        "existiert nicht"
+       ],
+       "answer": 0,
+       "explain": "Von beiden Seiten streben die Werte $|x|$ gegen $0$."
+      },
+      {
+       "question": "Ein Kondensator entlädt sich: $V(t)=V_0 e^{-t/(RC)}$. Was fragt $\\lim_{t \\to \\infty} V(t)$?",
+       "options": [
+        "Die Spannung zu Beginn",
+        "Das Verhalten nach sehr langer Zeit",
+        "Die Spannung bei $t=0$",
+        "Die Ableitung von $V$"
+       ],
+       "answer": 1,
+       "explain": "$t \\to \\infty$ fragt nach dem Langzeitverhalten."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Grenzwert",
+        "latex": "\\lim_{x \\to x_0} f(x) = y_0",
+        "explain": "Wenn $x$ gegen $x_0$ geht, strebt $f(x)$ gegen $y_0$."
+       },
+       {
+        "name": "Existenz des Grenzwerts",
+        "latex": "\\lim_{x \\to x_0^-} f(x) = \\lim_{x \\to x_0^+} f(x)",
+        "explain": "Nur wenn beide Seiten gleich sind, existiert der Grenzwert."
+       },
+       {
+        "name": "Grenzwert im Unendlichen",
+        "latex": "\\lim_{x \\to \\infty} \\frac{1}{x} = 0",
+        "explain": "Grundbaustein für das Verhalten bei sehr grossen $x$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Eine glatte Kurve",
+        "problem": "Bestimme $\\lim_{x \\to 0} e^x$.",
+        "result": "$1$",
+        "steps": [
+         {
+          "explain": "Von links nähern: die Werte liegen nahe bei $e^0$.",
+          "work": "e^{-0.01} \\approx 0.990",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Von rechts nähern: ebenfalls nahe bei $e^0$.",
+          "work": "e^{0.01} \\approx 1.010",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beide Seiten stimmen überein. Der Grenzwert ist $e^0$.",
+          "work": "\\lim_{x \\to 0} e^x = e^0 = 1",
+          "check": {
+           "prompt": "Wert des Grenzwerts?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Grenzwert trotz Lücke",
+        "problem": "$f(x)=1$ für $x<0$, $f(x)=x+1$ für $x>0$. Bestimme $\\lim_{x \\to 0} f(x)$.",
+        "result": "$1$",
+        "steps": [
+         {
+          "explain": "Links ist $f$ konstant $1$.",
+          "work": "\\lim_{x \\to 0^-} f(x) = 1",
+          "check": {
+           "prompt": "Linksseitiger Grenzwert?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Rechts gilt $f(x)=x+1$; $x$ strebt gegen $0$.",
+          "work": "\\lim_{x \\to 0^+} (x+1) = 0+1 = 1",
+          "check": {
+           "prompt": "Rechtsseitiger Grenzwert?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beide Seiten gleich, also existiert der Grenzwert, obwohl $f(0)$ fehlt.",
+          "work": "\\lim_{x \\to 0} f(x) = 1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Die Vorzeichenfunktion",
+        "problem": "Existiert $\\lim_{x \\to 0} \\operatorname{sgn}(x)$?",
+        "result": "Nein: links $-1$, rechts $1$.",
+        "steps": [
+         {
+          "explain": "Links von $0$ ist $\\operatorname{sgn}(x)=-1$.",
+          "work": "\\lim_{x \\to 0^-} \\operatorname{sgn}(x) = -1",
+          "check": {
+           "prompt": "Linksseitiger Grenzwert?",
+           "kind": "number",
+           "exprs": [
+            "-1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Rechts von $0$ ist $\\operatorname{sgn}(x)=1$.",
+          "work": "\\lim_{x \\to 0^+} \\operatorname{sgn}(x) = 1",
+          "check": {
+           "prompt": "Rechtsseitiger Grenzwert?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Die Seiten sind verschieden: kein Grenzwert. Daran ändert auch $\\operatorname{sgn}(0)=0$ nichts.",
+          "work": "-1 \\neq 1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Ins Unendliche",
+        "problem": "Bestimme $\\lim_{x \\to \\infty} \\frac{1}{x}$.",
+        "result": "$0$",
+        "steps": [
+         {
+          "explain": "Setze immer grössere Werte ein.",
+          "work": "\\frac{1}{10}=0.1,\\ \\frac{1}{100}=0.01,\\ \\frac{1}{1000}=0.001",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Die Werte werden beliebig klein und bleiben positiv.",
+          "work": "\\lim_{x \\to \\infty} \\frac{1}{x} = 0",
+          "check": {
+           "prompt": "Grenzwert?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Der Pol",
+        "problem": "Untersuche $f(x)=\\frac{1}{x}$ bei $x_0=0$.",
+        "result": "Kein Grenzwert: links $-\\infty$, rechts $+\\infty$.",
+        "steps": [
+         {
+          "explain": "Von links: kleine negative $x$ geben sehr negative Werte.",
+          "work": "\\frac{1}{-0.001} = -1000",
+          "check": {
+           "prompt": "Berechne $\\frac{1}{-0.001}$.",
+           "kind": "number",
+           "exprs": [
+            "-1000"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Von rechts: kleine positive $x$ geben sehr grosse Werte.",
+          "work": "\\frac{1}{0.001} = 1000",
+          "check": {
+           "prompt": "Berechne $\\frac{1}{0.001}$.",
+           "kind": "number",
+           "exprs": [
+            "1000"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Links gegen $-\\infty$, rechts gegen $+\\infty$: kein Grenzwert.",
+          "work": "\\lim_{x \\to 0^-} \\frac{1}{x} = -\\infty,\\ \\lim_{x \\to 0^+} \\frac{1}{x} = +\\infty",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Grenzwert im Unendlichen",
+        "skill": "Verhalten für $x \\to \\infty$",
+        "difficulty": 1,
+        "text": "Bestimme $\\lim_{x \\to \\infty} \\left( {c} + \\frac{{k}}{ x} \\right)$.",
+        "params": [
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "k",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Grenzwert",
+          "kind": "number",
+          "exprs": [
+           "c"
+          ],
+          "vars": [],
+          "display": "{c}"
+         }
+        ],
+        "hint": "Was passiert mit $\\frac{{k}}{ x}$, wenn $x$ riesig wird?",
+        "steps": [
+         "Für $x \\to \\infty$ gilt $\\frac{1}{x} \\to 0$, also auch $\\frac{{k}}{ x} \\to 0$.",
+         "Übrig bleibt die Konstante: $\\lim_{x \\to \\infty} \\left( {c} + \\frac{{k}}{ x} \\right) = {c}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Einseitige Grenzwerte an einer Sprungstelle",
+        "skill": "links- und rechtsseitiger Grenzwert",
+        "difficulty": 2,
+        "text": "$f(x) = x$ für $x \\le {a}$ und $f(x) = x + {d}$ für $x > {a}$. Bestimme den linksseitigen und den rechtsseitigen Grenzwert in $x_0 = {a}$. Existiert der Grenzwert?",
+        "params": [
+         {
+          "name": "a",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "d",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "r",
+          "expr": "a+d"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "links",
+          "kind": "number",
+          "exprs": [
+           "a"
+          ],
+          "vars": [],
+          "display": "{a}"
+         },
+         {
+          "label": "rechts",
+          "kind": "number",
+          "exprs": [
+           "r"
+          ],
+          "vars": [],
+          "display": "{r}"
+         }
+        ],
+        "hint": "Links gilt die Vorschrift $f(x)=x$, rechts $f(x)=x+{d}$.",
+        "steps": [
+         "Links von ${a}$ gilt $f(x)=x$. Das strebt gegen ${a}$.",
+         "Rechts von ${a}$ gilt $f(x)=x+{d}$. Das strebt gegen ${a}+{d}={r}$.",
+         "Da ${a} \\neq {r}$, existiert der Grenzwert nicht: Sprungstelle."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Treppenfunktion",
+        "skill": "einseitige Grenzwerte ablesen",
+        "difficulty": 1,
+        "text": "$f(x) = {p}$ für $x < 0$ und $f(x) = {q}$ für $x > 0$. Bestimme $\\lim_{x \\to 0^-} f(x)$ und $\\lim_{x \\to 0^+} f(x)$.",
+        "params": [
+         {
+          "name": "p",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [
+         "p != q"
+        ],
+        "answers": [
+         {
+          "label": "links",
+          "kind": "number",
+          "exprs": [
+           "p"
+          ],
+          "vars": [],
+          "display": "{p}"
+         },
+         {
+          "label": "rechts",
+          "kind": "number",
+          "exprs": [
+           "q"
+          ],
+          "vars": [],
+          "display": "{q}"
+         }
+        ],
+        "hint": "Links von $0$ gilt nur die erste Vorschrift.",
+        "steps": [
+         "Links von $0$ ist $f$ konstant ${p}$, also $\\lim_{x \\to 0^-} f(x) = {p}$.",
+         "Rechts von $0$ ist $f$ konstant ${q}$, also $\\lim_{x \\to 0^+} f(x) = {q}$.",
+         "Die Seiten sind verschieden, also existiert $\\lim_{x \\to 0} f(x)$ nicht."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Grenzwert trotz fehlendem Punkt",
+        "skill": "Grenzwert bei Definitionslücke",
+        "difficulty": 2,
+        "text": "$f(x) = {p}$ für $x < 0$ und $f(x) = x {p:+}$ für $x > 0$. $f(0)$ ist nicht definiert. Bestimme $\\lim_{x \\to 0} f(x)$.",
+        "params": [
+         {
+          "name": "p",
+          "min": -8,
+          "max": 8,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Grenzwert",
+          "kind": "number",
+          "exprs": [
+           "p"
+          ],
+          "vars": [],
+          "display": "{p}"
+         }
+        ],
+        "hint": "Berechne beide einseitigen Grenzwerte.",
+        "steps": [
+         "Links: $f$ ist konstant ${p}$, also strebt $f$ gegen ${p}$.",
+         "Rechts: $x {p:+}$ strebt für $x \\to 0$ gegen $0 {p:+} = {p}$.",
+         "Beide Seiten gleich: $\\lim_{x \\to 0} f(x) = {p}$, obwohl $f(0)$ fehlt."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Stetigkeit: Zeichnen ohne Absetzen",
+     "emoji": "✏️",
+     "lernziele": [
+      "mathematik-26"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Abschnitt 1 Stetigkeit; 3 Zwischenwertsatz; 4 Satz vom Minimum und Maximum"
+      },
+      {
+       "source": 2,
+       "location": "Anschauung; Definition über Grenzwerte; Beispiele stetiger und unstetiger Funktionen"
+      },
+      {
+       "source": 3,
+       "location": "Zusammenhang mit Stetigkeit; Unstetige Beispiele"
+      }
+     ],
+     "overview": [
+      "Anschaulich ist eine Funktion **stetig**, wenn man ihren Graphen in einem Zug **ohne Absetzen** zeichnen kann. Sie macht keine Sprünge.",
+      "Genauer: $f$ ist in $x_0$ stetig, wenn der Grenzwert $\\lim_{x \\to x_0} f(x)$ existiert und **gleich** $f(x_0)$ ist. Grenzwert und Funktionswert müssen zusammenpassen.",
+      "Ein **Knick** macht nicht unstetig: $|x|$ ist überall stetig. Ein **Sprung** dagegen schon."
+     ],
+     "intro": {
+      "hook": "Kannst du die Kurve nachfahren, ohne den Stift zu heben? Dann ist sie wahrscheinlich stetig.",
+      "why": "Stetigkeit ist Voraussetzung für wichtige Sätze wie den Zwischenwertsatz. Und sie erlaubt, Grenzwerte einfach durch Einsetzen zu berechnen.",
+      "goals": [
+       "Du kannst Stetigkeit anschaulich und mit Grenzwerten erklären.",
+       "Du kannst prüfen, ob eine Funktion an einer Stelle stetig ist.",
+       "Du kennst Beispiele stetiger und unstetiger Funktionen.",
+       "Du kannst Grenzwerte stetiger Funktionen durch Einsetzen bestimmen."
+      ]
+     },
+     "keyPoints": [
+      "Anschauung: stetig heisst, der Graph lässt sich ohne Absetzen zeichnen.",
+      "Kleine Änderung von $x$ bewirkt nur kleine Änderung von $f(x)$.",
+      "Definition: $f$ stetig in $x_0$, wenn $\\lim_{x \\to x_0} f(x)$ existiert (endlich) und gleich $f(x_0)$ ist.",
+      "Unstetig in $x_0$: kein Grenzwert, oder Grenzwert $\\neq f(x_0)$, oder $f(x_0)$ nicht definiert.",
+      "Ein Knick ist erlaubt: $|x|$ ist stetig, aber in $0$ nicht differenzierbar.",
+      "Stetig sind z. B. Polynome, gebrochen-rationale Funktionen (auf dem Definitionsbereich), $e^x$, $\\ln x$, $\\sin x$, $\\cos x$.",
+      "Bei stetigen Funktionen gilt: Grenzwert durch Einsetzen, $\\lim_{x \\to x_0} f(x) = f(x_0)$.",
+      "Hebbare Unstetigkeit: Grenzwert existiert; man macht $f$ stetig, indem man $f(x_0)$ als diesen Grenzwert festlegt."
+     ],
+     "examples": [
+      {
+       "concept": "Stetig mit Knick",
+       "example": "$|x|$ hat bei $0$ einen Knick, ist aber überall stetig."
+      },
+      {
+       "concept": "Sprungstelle",
+       "example": "$f(x)=x$ für $x \\le 1$, $f(x)=x+1$ für $x>1$ springt bei $1$ von $1$ auf $2$."
+      },
+      {
+       "concept": "Einzelner Ausreisser",
+       "example": "$g(x)=0$ für $x \\neq 0$, $g(0)=1$: Nahe $0$ sind die Werte $0$, aber $g(0)=1$. Unstetig in $0$."
+      },
+      {
+       "concept": "Grenzwert durch Einsetzen",
+       "example": "$\\ln$ ist stetig, also $\\lim_{x \\to 1} \\ln x = \\ln 1 = 0$."
+      },
+      {
+       "concept": "Pol",
+       "example": "$f(x)=\\frac{2x-1}{x+2}$ ist bei $-2$ nicht definiert. Weil $|f(x)| \\to \\infty$, lässt sie sich dort nicht stetig fortsetzen."
+      },
+      {
+       "concept": "Grenzen der Anschauung",
+       "example": "$x \\sin(\\frac{1}{x})$ mit Wert $0$ in $0$ ist stetig, aber man könnte den Graphen nahe $0$ nie fertig zeichnen."
+      }
+     ],
+     "story": {
+      "title": "Die Stift-Prüfung",
+      "setting": "Du jobbst als Prüferin in einer Zeichenwerkstatt. Jede Kurve muss einen Test bestehen: Kann man sie ohne Absetzen nachfahren?",
+      "ending": "Feierabend. Dein Prüfstempel sitzt: Grenzwert existiert und ist gleich dem Funktionswert, dann ist die Kurve stetig.",
+      "scenes": [
+       {
+        "heading": "Die spitze Kurve",
+        "narration": [
+         "Die erste Kurve ist $|x|$. Bei $0$ hat sie eine scharfe Spitze.",
+         "Du fährst nach: kein Absetzen nötig. Von links und rechts streben die Werte gegen $0$, und $|0|=0$."
+        ],
+        "challenge": {
+         "prompt": "Ist $|x|$ in $0$ stetig?",
+         "options": [
+          "Ja, der Knick stört nicht",
+          "Nein, wegen des Knicks",
+          "Nein, weil $|x|$ nie negativ ist"
+         ],
+         "answer": 0,
+         "explain": "Ein Knick ist kein Sprung. Grenzwert $0$ ist gleich $|0|=0$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Stufe",
+        "narration": [
+         "Kurve zwei: $f(x)=x$ für $x \\le 1$, $f(x)=x+1$ für $x>1$.",
+         "Von links kommst du bei Höhe $1$ an. Rechts geht es erst bei Höhe $1+1$ weiter. Du musst den Stift heben."
+        ],
+        "challenge": {
+         "prompt": "Gegen welchen Wert strebt $f$ von rechts bei $x_0=1$?",
+         "options": [],
+         "answer": -1,
+         "explain": "Rechts gilt $x+1$, also $1+1=2$. Links ist es $1$: Sprung, unstetig.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Ausreisser",
+        "narration": [
+         "Kurve drei: $g(x)=0$ für $x \\neq 0$, aber $g(0)=1$. Ein einzelner Punkt hängt in der Luft.",
+         "Nahe $0$ sind die Werte alle $0$. Doch der Punkt bei $0$ liegt auf Höhe $1$."
+        ],
+        "challenge": {
+         "prompt": "Ist $g$ in $0$ stetig?",
+         "options": [
+          "Ja, nur ein Punkt ist anders",
+          "Nein, die Werte nahe $0$ passen nicht zu $g(0)=1$",
+          "Ja, weil $g$ überall definiert ist"
+         ],
+         "answer": 1,
+         "explain": "Der Funktionswert passt nicht zum Verhalten in der Nähe: unstetig.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Abkürzung",
+        "narration": [
+         "Jetzt sollst du $\\lim_{x \\to 1} \\ln x$ bestimmen. Du weisst: $\\ln$ ist stetig.",
+         "Bei stetigen Funktionen darfst du einfach einsetzen: $\\lim_{x \\to 1} \\ln x = \\ln 1$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\lim_{x \\to 1} \\ln x$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\ln$ ist stetig, also $\\ln 1 = 0$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "0"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Noch eine Abkürzung",
+        "narration": [
+         "Letzte Aufgabe: $\\lim_{x \\to 0} x \\cos x$. Auch diese Funktion ist stetig.",
+         "Also setzt du ein: $0 \\cdot \\cos 0$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\lim_{x \\to 0} x \\cos x$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$0 \\cdot \\cos 0 = 0 \\cdot 1 = 0$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "0"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Stetigkeit",
+       "definition": "$f$ ist in $x_0$ stetig, wenn $\\lim_{x \\to x_0} f(x)$ existiert und gleich $f(x_0)$ ist."
+      },
+      {
+       "term": "Unstetigkeitsstelle",
+       "definition": "Stelle, an der kein Grenzwert existiert, er nicht mit $f(x_0)$ übereinstimmt oder $f(x_0)$ fehlt."
+      },
+      {
+       "term": "Sprungstelle",
+       "definition": "Unstetigkeit, bei der beide einseitigen Grenzwerte existieren, aber verschieden sind."
+      },
+      {
+       "term": "Hebbare Unstetigkeit",
+       "definition": "Der Grenzwert existiert; legt man $f(x_0)$ als diesen Grenzwert fest, wird $f$ stetig."
+      },
+      {
+       "term": "Knick",
+       "definition": "Spitze im Graphen wie bei $|x|$; macht nicht unstetig, aber nicht differenzierbar."
+      },
+      {
+       "term": "ε-δ-Idee",
+       "definition": "Zu jedem $\\varepsilon > 0$ gibt es ein $\\delta > 0$: aus $|x - x_0| < \\delta$ folgt $|f(x) - f(x_0)| < \\varepsilon$."
+      },
+      {
+       "term": "Zwischenwertsatz",
+       "definition": "Ist $f$ auf $[a,b]$ stetig, nimmt $f$ jeden Wert zwischen $f(a)$ und $f(b)$ mindestens einmal an."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Betragsfunktion $|x|$ ist in $0$ unstetig, weil sie dort einen Knick hat.",
+       "isTrue": false,
+       "explain": "Ein Knick ist kein Sprung. $|x|$ ist überall stetig."
+      },
+      {
+       "statement": "Ist $f$ in $x_0$ stetig, gilt $\\lim_{x \\to x_0} f(x) = f(x_0)$.",
+       "isTrue": true,
+       "explain": "Genau das ist die Definition."
+      },
+      {
+       "statement": "Polynomfunktionen sind stetig.",
+       "isTrue": true,
+       "explain": "Sie gehören zu den stetigen Standardfunktionen."
+      },
+      {
+       "statement": "Die Vorzeichenfunktion ist überall stetig.",
+       "isTrue": false,
+       "explain": "Sie ist in $0$ unstetig, sonst überall stetig."
+      },
+      {
+       "statement": "Existiert der Grenzwert in $x_0$, ist $f$ dort automatisch stetig.",
+       "isTrue": false,
+       "explain": "Er muss auch mit $f(x_0)$ übereinstimmen."
+      },
+      {
+       "statement": "Eine hebbare Unstetigkeit lässt sich beseitigen, indem man $f(x_0)$ als Grenzwert festlegt.",
+       "isTrue": true,
+       "explain": "Dann stimmen Grenzwert und Funktionswert überein."
+      },
+      {
+       "statement": "$f(x)=\\frac{2x-1}{x+2}$ lässt sich in $-2$ stetig fortsetzen.",
+       "isTrue": false,
+       "explain": "$|f(x)|$ strebt dort gegen $\\infty$, es gibt keinen endlichen Grenzwert."
+      },
+      {
+       "statement": "$f(x)=x$ für $x \\le 1$, $f(x)=x+1$ für $x>1$ ist nur in $1$ unstetig.",
+       "isTrue": true,
+       "explain": "Dort springt sie von $1$ auf $2$; sonst ist sie stetig."
+      },
+      {
+       "statement": "Die Anschauung 'ohne Absetzen zeichnen' funktioniert für jede Funktion problemlos.",
+       "isTrue": false,
+       "explain": "Bei $x \\sin(\\frac{1}{x})$ stösst sie an Grenzen; da braucht es die exakte Definition."
+      },
+      {
+       "statement": "Bei einer stetigen Funktion bewirkt eine kleine Änderung von $x$ nur eine kleine Änderung von $f(x)$.",
+       "isTrue": true,
+       "explain": "Das ist die Grundidee der ε-δ-Definition."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was bedeutet Stetigkeit anschaulich?",
+       "options": [
+        "Der Graph ist eine Gerade",
+        "Der Graph hat keine Knicke",
+        "Der Graph lässt sich ohne Absetzen zeichnen",
+        "Die Funktion ist überall positiv"
+       ],
+       "answer": 2,
+       "explain": "Keine Sprünge: in einem Zug zeichnen."
+      },
+      {
+       "question": "Welche Bedingungen braucht Stetigkeit in $x_0$?",
+       "options": [
+        "Nur $f(x_0)$ definiert",
+        "Grenzwert existiert und ist gleich $f(x_0)$",
+        "Nur linksseitiger Grenzwert existiert",
+        "$f'(x_0)$ existiert"
+       ],
+       "answer": 1,
+       "explain": "Beides muss gelten."
+      },
+      {
+       "question": "Welche Funktion ist in $0$ unstetig?",
+       "options": [
+        "$|x|$",
+        "$e^x$",
+        "$\\cos x$",
+        "$\\operatorname{sgn}(x)$"
+       ],
+       "answer": 3,
+       "explain": "Die Vorzeichenfunktion springt in $0$."
+      },
+      {
+       "question": "$\\lim_{x \\to 1} \\ln x = ?$",
+       "options": [
+        "$0$",
+        "$1$",
+        "$e$",
+        "existiert nicht"
+       ],
+       "answer": 0,
+       "explain": "$\\ln$ ist stetig: $\\ln 1 = 0$."
+      },
+      {
+       "question": "$g(x)=0$ für $x \\neq 0$, $g(0)=1$. Was gilt in $0$?",
+       "options": [
+        "stetig",
+        "unstetig, weil $g(0)$ nicht zum Verhalten nahe $0$ passt",
+        "stetig mit Knick",
+        "nicht definiert"
+       ],
+       "answer": 1,
+       "explain": "Nahe $0$ ist $g=0$, aber $g(0)=1$."
+      },
+      {
+       "question": "Wie behebt man eine hebbare Unstetigkeit?",
+       "options": [
+        "Man lässt die Stelle weg",
+        "Man definiert $f(x_0)$ als den Grenzwert",
+        "Man leitet ab",
+        "Man spiegelt den Graphen"
+       ],
+       "answer": 1,
+       "explain": "Dann passen Grenzwert und Funktionswert."
+      },
+      {
+       "question": "$|x|$ in $0$ ist …",
+       "options": [
+        "stetig und nicht differenzierbar",
+        "unstetig und differenzierbar",
+        "unstetig",
+        "nicht definiert"
+       ],
+       "answer": 0,
+       "explain": "Knick: stetig, aber nicht differenzierbar."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Anschaulich kann man den Graphen einer stetigen Funktion ohne ___ zeichnen.",
+       "answer": "Absetzen",
+       "hint": "Stift bleibt auf dem Papier."
+      },
+      {
+       "sentence": "$f$ ist in $x_0$ stetig, wenn der Grenzwert gleich dem ___ $f(x_0)$ ist.",
+       "answer": "Funktionswert",
+       "hint": "Der Wert an der Stelle."
+      },
+      {
+       "sentence": "Ein ___ wie bei $|x|$ macht eine Funktion nicht unstetig.",
+       "answer": "Knick",
+       "hint": "Spitze im Graphen."
+      },
+      {
+       "sentence": "$\\lim_{x \\to 0} x \\cos x =$ ___",
+       "answer": "0",
+       "hint": "Einsetzen."
+      },
+      {
+       "sentence": "Die Vorzeichenfunktion ist nur in ___ unstetig.",
+       "answer": "0",
+       "hint": "Wo das Vorzeichen wechselt."
+      },
+      {
+       "sentence": "Bei einer ___ Unstetigkeit existiert der Grenzwert, und man kann $f(x_0)$ passend festlegen.",
+       "answer": "hebbaren",
+       "hint": "Man kann sie beheben."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "So prüfst du Stetigkeit in $x_0$:",
+       "items": [
+        "Prüfen, ob $f(x_0)$ definiert ist",
+        "Links- und rechtsseitigen Grenzwert bestimmen",
+        "Prüfen, ob beide gleich sind",
+        "Grenzwert mit $f(x_0)$ vergleichen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$f(x)=x$ für $x \\le 1$, $f(x)=x+1$ für $x>1$. Wo ist $f$ unstetig?",
+       "options": [
+        "Nirgends",
+        "Nur in $x=1$",
+        "Nur in $x=0$",
+        "Überall"
+       ],
+       "answer": 1,
+       "explain": "Nur dort springt sie von $1$ auf $2$."
+      },
+      {
+       "question": "Welche Aussage über $f(x)=\\frac{2x-1}{x+2}$ stimmt?",
+       "options": [
+        "Sie ist in $-2$ stetig",
+        "Sie ist auf ihrem Definitionsbereich stetig, in $-2$ aber nicht stetig fortsetzbar",
+        "Sie ist überall unstetig",
+        "Sie hat in $-2$ eine hebbare Lücke"
+       ],
+       "answer": 1,
+       "explain": "Bei $-2$ strebt $|f(x)|$ gegen $\\infty$."
+      },
+      {
+       "question": "Welche Funktion ist NICHT überall auf ihrem Definitionsbereich stetig?",
+       "options": [
+        "$\\sin x$",
+        "$x^3 - 2x$",
+        "$\\operatorname{sgn}(x)$",
+        "$e^x$"
+       ],
+       "answer": 2,
+       "explain": "$\\operatorname{sgn}$ ist in $0$ unstetig."
+      },
+      {
+       "question": "Warum darf man bei stetigen Funktionen Grenzwerte durch Einsetzen berechnen?",
+       "options": [
+        "Weil der Grenzwert gleich dem Funktionswert ist",
+        "Weil jede Funktion stetig ist",
+        "Weil Grenzwerte immer $0$ sind",
+        "Weil man ableiten kann"
+       ],
+       "answer": 0,
+       "explain": "Stetigkeit heisst genau $\\lim_{x \\to x_0} f(x) = f(x_0)$."
+      },
+      {
+       "question": "$f(x) = 3x$ für $x \\le 2$ und $f(x) = x + q$ für $x > 2$. Für welches $q$ ist $f$ stetig?",
+       "options": [
+        "$q=2$",
+        "$q=6$",
+        "$q=4$",
+        "$q=8$"
+       ],
+       "answer": 2,
+       "explain": "Links: $3 \\cdot 2 = 6$. Rechts: $2 + q$. Also $2+q=6$, $q=4$."
+      },
+      {
+       "question": "Was besagt der Zwischenwertsatz?",
+       "options": [
+        "Jede Funktion hat eine Nullstelle",
+        "Eine auf $[a,b]$ stetige Funktion nimmt jeden Wert zwischen $f(a)$ und $f(b)$ an",
+        "Jede stetige Funktion ist differenzierbar",
+        "Jede Funktion hat ein Maximum"
+       ],
+       "answer": 1,
+       "explain": "Kein Wert dazwischen wird übersprungen."
+      },
+      {
+       "question": "Was ist die Grundidee der ε-δ-Definition?",
+       "options": [
+        "Grosse Änderungen von $x$ ändern $f$ nicht",
+        "Eine kleine Änderung von $x$ bewirkt nur eine kleine Änderung von $f(x)$",
+        "$f$ ist monoton",
+        "$f$ hat keine Knicke"
+       ],
+       "answer": 1,
+       "explain": "Man legt einen ε-Schlauch um $f(x_0)$ und findet ein passendes δ."
+      },
+      {
+       "question": "Was gilt für eine auf $[a,b]$ stetige Funktion?",
+       "options": [
+        "Sie hat immer eine Nullstelle",
+        "Sie nimmt einen kleinsten und einen grössten Wert an",
+        "Sie ist konstant",
+        "Sie ist differenzierbar"
+       ],
+       "answer": 1,
+       "explain": "Satz vom Minimum und Maximum."
+      },
+      {
+       "question": "$\\lim_{x \\to 0} x \\cos x = ?$",
+       "options": [
+        "$1$",
+        "existiert nicht",
+        "$\\cos 1$",
+        "$0$"
+       ],
+       "answer": 3,
+       "explain": "Stetig, also einsetzen: $0 \\cdot 1 = 0$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Stetigkeit in $x_0$",
+        "latex": "\\lim_{x \\to x_0} f(x) = f(x_0)",
+        "explain": "Prüfe, ob der Grenzwert existiert und mit dem Funktionswert übereinstimmt."
+       },
+       {
+        "name": "Stetigkeit über einseitige Grenzwerte",
+        "latex": "\\lim_{x \\to x_0^-} f(x) = f(x_0) = \\lim_{x \\to x_0^+} f(x)",
+        "explain": "Praktisch bei abschnittsweise definierten Funktionen."
+       },
+       {
+        "name": "ε-δ-Definition",
+        "latex": "\\forall \\varepsilon > 0\\ \\exists \\delta > 0: |x - x_0| < \\delta \\Rightarrow |f(x) - f(x_0)| < \\varepsilon",
+        "explain": "Exakte Fassung von: kleine Änderung von $x$, kleine Änderung von $f(x)$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Grenzwert durch Einsetzen",
+        "problem": "Bestimme $\\lim_{x \\to 1} \\ln x$.",
+        "result": "$0$",
+        "steps": [
+         {
+          "explain": "$\\ln$ ist stetig, also darf man einsetzen.",
+          "work": "\\lim_{x \\to 1} \\ln x = \\ln 1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$\\ln 1 = 0$.",
+          "work": "\\ln 1 = 0",
+          "check": {
+           "prompt": "Wert?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Ein Produkt",
+        "problem": "Bestimme $\\lim_{x \\to 0} x \\cos x$.",
+        "result": "$0$",
+        "steps": [
+         {
+          "explain": "$x \\cos x$ ist stetig, also einsetzen.",
+          "work": "\\lim_{x \\to 0} x \\cos x = 0 \\cdot \\cos 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$\\cos 0 = 1$.",
+          "work": "0 \\cdot 1 = 0",
+          "check": {
+           "prompt": "Ergebnis?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Knick, aber stetig",
+        "problem": "Ist $f(x)=|x|$ in $0$ stetig?",
+        "result": "Ja.",
+        "steps": [
+         {
+          "explain": "Funktionswert berechnen.",
+          "work": "f(0) = |0| = 0",
+          "check": {
+           "prompt": "$f(0)$?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Von links: $|x| = -x$ strebt gegen $0$.",
+          "work": "\\lim_{x \\to 0^-} |x| = 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Von rechts: $|x| = x$ strebt gegen $0$.",
+          "work": "\\lim_{x \\to 0^+} |x| = 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Alle drei Werte gleich: stetig.",
+          "work": "\\lim_{x \\to 0} |x| = 0 = f(0)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Die Sprungstelle",
+        "problem": "$f(x)=x$ für $x \\le 1$, $f(x)=x+1$ für $x>1$. Ist $f$ in $1$ stetig?",
+        "result": "Nein, Sprung von $1$ auf $2$.",
+        "steps": [
+         {
+          "explain": "Funktionswert: für $x=1$ gilt die erste Vorschrift.",
+          "work": "f(1) = 1",
+          "check": {
+           "prompt": "$f(1)$?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Linksseitiger Grenzwert: $x \\to 1$.",
+          "work": "\\lim_{x \\to 1^-} x = 1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Rechtsseitiger Grenzwert: $x+1 \\to 2$.",
+          "work": "\\lim_{x \\to 1^+} (x+1) = 2",
+          "check": {
+           "prompt": "Rechtsseitiger Grenzwert?",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Links $1$, rechts $2$: kein Grenzwert, also unstetig.",
+          "work": "1 \\neq 2",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Der Ausreisser",
+        "problem": "$g(x)=0$ für $x \\neq 0$, $g(0)=1$. Ist $g$ in $0$ stetig?",
+        "result": "Nein.",
+        "steps": [
+         {
+          "explain": "Für $x \\neq 0$ nahe $0$ sind alle Werte $0$.",
+          "work": "g(x) = 0\\ (x \\neq 0)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Der Funktionswert in $0$ ist aber $1$.",
+          "work": "g(0) = 1",
+          "check": {
+           "prompt": "$g(0)$?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Das Verhalten nahe $0$ passt nicht zu $g(0)$: unstetig.",
+          "work": "0 \\neq 1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t5",
+        "title": "Grenzwert einer linearen Funktion durch Einsetzen",
+        "skill": "Grenzwert stetiger Funktionen",
+        "difficulty": 1,
+        "text": "Bestimme $\\lim_{x \\to {a}} \\left( {b:c}x {c:+} \\right)$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "y",
+          "expr": "b*a+c"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Grenzwert",
+          "kind": "number",
+          "exprs": [
+           "y"
+          ],
+          "vars": [],
+          "display": "{y}"
+         }
+        ],
+        "hint": "Polynome sind stetig: einfach einsetzen.",
+        "steps": [
+         "Polynome sind stetig, also $\\lim_{x \\to {a}} f(x) = f({a})$.",
+         "Einsetzen: $({b}) \\cdot ({a}) {c:+} = {y}$."
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Quadratisches Polynom",
+        "skill": "Grenzwert stetiger Funktionen",
+        "difficulty": 2,
+        "text": "Bestimme $\\lim_{x \\to {a}} \\left( x^2 {b:c+}x {c:+} \\right)$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "y",
+          "expr": "a^2+b*a+c"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Grenzwert",
+          "kind": "number",
+          "exprs": [
+           "y"
+          ],
+          "vars": [],
+          "display": "{y}"
+         }
+        ],
+        "hint": "Stetig, also $x={a}$ einsetzen.",
+        "steps": [
+         "Polynome sind stetig, also einsetzen.",
+         "$({a})^2 + ({b}) \\cdot ({a}) {c:+} = {y}$."
+        ]
+       },
+       {
+        "id": "t7",
+        "title": "Sprungstelle prüfen",
+        "skill": "Stetigkeit abschnittsweise definierter Funktionen",
+        "difficulty": 2,
+        "text": "$f(x) = {m}x$ für $x \\le {a}$ und $f(x) = x {q:+}$ für $x > {a}$. Bestimme $f({a})$ und den rechtsseitigen Grenzwert in ${a}$.",
+        "params": [
+         {
+          "name": "m",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "q",
+          "min": -8,
+          "max": 8,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "L",
+          "expr": "m*a"
+         },
+         {
+          "name": "R",
+          "expr": "a+q"
+         }
+        ],
+        "constraints": [
+         "L != R"
+        ],
+        "answers": [
+         {
+          "label": "f(a)",
+          "kind": "number",
+          "exprs": [
+           "L"
+          ],
+          "vars": [],
+          "display": "{L}"
+         },
+         {
+          "label": "rechts",
+          "kind": "number",
+          "exprs": [
+           "R"
+          ],
+          "vars": [],
+          "display": "{R}"
+         }
+        ],
+        "hint": "Für $x={a}$ gilt die erste Vorschrift.",
+        "steps": [
+         "$f({a}) = {m} \\cdot ({a}) = {L}$; das ist auch der linksseitige Grenzwert.",
+         "Rechts: $x {q:+}$ strebt gegen ${a} {q:+} = {R}$.",
+         "Da ${L} \\neq {R}$, springt $f$: unstetig in ${a}$."
+        ]
+       },
+       {
+        "id": "t8",
+        "title": "Parameter für Stetigkeit",
+        "skill": "Stetigkeit herstellen",
+        "difficulty": 3,
+        "text": "$f(x) = {m}x$ für $x \\le {a}$ und $f(x) = x + q$ für $x > {a}$. Für welches $q$ ist $f$ stetig?",
+        "params": [
+         {
+          "name": "m",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "L",
+          "expr": "m*a"
+         },
+         {
+          "name": "q",
+          "expr": "(m-1)*a"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "q",
+          "kind": "number",
+          "exprs": [
+           "q"
+          ],
+          "vars": [],
+          "display": "{q}"
+         }
+        ],
+        "hint": "Links und rechts müssen bei $x={a}$ denselben Wert liefern.",
+        "steps": [
+         "Links (und $f({a})$): ${m} \\cdot ({a}) = {L}$.",
+         "Rechts strebt $x + q$ gegen ${a} + q$.",
+         "Stetig, wenn ${a} + q = {L}$.",
+         "Also $q = {L} - ({a}) = {q}$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

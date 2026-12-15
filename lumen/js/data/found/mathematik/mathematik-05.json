@@ -1,0 +1,1210 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Gleichungen, die auf quadratische Gleichungen führen (Substitution)",
+  "emoji": "🔁",
+  "summary": "Biquadratische Gleichungen und ähnliche Gleichungen mit Substitution in eine quadratische Gleichung verwandeln, lösen und resubstituieren.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Biquadratische Gleichungen • Erklärung & Beispiele (Studyflix)",
+    "url": "https://studyflix.de/mathematik/biquadratische-gleichungen-6266"
+   },
+   {
+    "kind": "url",
+    "name": "Substitution in der Mathematik (StudySmarter)",
+    "url": "https://www.studysmarter.de/schule/mathe/algebra/substitution/"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Substitution: zurück zur quadratischen Gleichung",
+   "blocks": [
+    {
+     "title": "Biquadratische Gleichungen und Substitution",
+     "emoji": "🔁",
+     "lernziele": [
+      "mathematik-05"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Definition, Lösungsweg in drei Schritten, Beispiele, häufige Fragen"
+      },
+      {
+       "source": 2,
+       "location": "Substitution bei Gleichungen: Schritte, Beispiele, Resubstitution, typische Fehler"
+      }
+     ],
+     "overview": [
+      "Manche Gleichungen sehen schlimmer aus, als sie sind. In $x^4 - 4x^2 + 3 = 0$ steckt eine **quadratische Gleichung** im Versteck.",
+      "Der Trick heisst **Substitution**: Du ersetzt den Term, der sich wiederholt, durch eine neue Variable. Aus $x^2$ wird $z$, aus $x^4 = (x^2)^2$ wird $z^2$.",
+      "Dann löst du die quadratische Gleichung in $z$ wie gewohnt, mit der pq-Formel oder der Mitternachtsformel.",
+      "Zum Schluss kommt die **Resubstitution**: Du setzt $z = x^2$ wieder ein und bestimmst $x$. Ohne diesen Schritt ist die Aufgabe nicht fertig.",
+      "Das klappt auch mit anderen Termen, zum Beispiel mit $t = e^x$ in $e^{2x} - 2e^x - 3 = 0$."
+     ],
+     "intro": {
+      "hook": "Eine Gleichung 4. Grades, und du hast keine Formel dafür? Du brauchst keine. Ein Variablentausch macht daraus eine quadratische Gleichung.",
+      "why": "Gleichungen der Form $ax^4 + bx^2 + c = 0$ kommen bei Nullstellen von Funktionen ständig vor. Mit Substitution löst du sie mit Werkzeugen, die du schon kennst.",
+      "goals": [
+       "Du erkennst eine biquadratische Gleichung und andere Gleichungen, die sich substituieren lassen.",
+       "Du kannst substituieren, die quadratische Gleichung lösen und resubstituieren.",
+       "Du erkennst, wann ein $z$-Wert keine reellen Lösungen für $x$ liefert."
+      ]
+     },
+     "keyPoints": [
+      "Biquadratische Gleichung: $ax^4 + bx^2 + c = 0$, also **nur** $x^4$, $x^2$ und eine Konstante, kein $x^3$ und kein $x$.",
+      "Schritt 1, **Substitution**: $z = x^2$, dann ist $x^4 = z^2$.",
+      "Schritt 2: die quadratische Gleichung $az^2 + bz + c = 0$ lösen (pq-Formel oder Mitternachtsformel).",
+      "Schritt 3, **Resubstitution**: $x^2 = z$ lösen, also $x = \\pm\\sqrt{z}$ für jedes positive $z$.",
+      "Ein **negatives** $z$ liefert keine reelle Lösung, denn aus einer negativen Zahl kann man keine Wurzel ziehen.",
+      "Wird die Diskriminante in der $z$-Gleichung negativ, hat die ganze Gleichung **keine reelle Lösung**.",
+      "Die pq-Formel braucht den Leitkoeffizienten 1. Sonst zuerst durch $a$ teilen oder die Mitternachtsformel nehmen.",
+      "Die Idee funktioniert für jeden Term, der sich wiederholt, z. B. $t = e^x$, weil $e^{2x} = (e^x)^2$."
+     ],
+     "examples": [
+      {
+       "concept": "Biquadratische Gleichung mit vier Lösungen",
+       "example": "$x^4 - 4x^2 + 3 = 0$ wird mit $z = x^2$ zu $z^2 - 4z + 3 = 0$. Lösungen $z_1 = 3$, $z_2 = 1$. Resubstitution: $x = \\pm\\sqrt{3}$ und $x = \\pm 1$."
+      },
+      {
+       "concept": "Keine reelle Lösung",
+       "example": "$x^4 + 2x^2 + 3 = 0$ wird zu $z^2 + 2z + 3 = 0$. Unter der Wurzel der pq-Formel steht $1 - 3 = -2 < 0$. Also gibt es keine reelle Lösung."
+      },
+      {
+       "concept": "Ein z-Wert ist negativ",
+       "example": "$x^4 + x^2 - 2 = 0$ wird mit $t = x^2$ zu $t^2 + t - 2 = 0$, also $t = 1$ oder $t = -2$. Nur $x^2 = 1$ liefert reelle Lösungen: $x = \\pm 1$."
+      },
+      {
+       "concept": "Substitution mit $e^x$",
+       "example": "$e^{2x} - 2e^x - 3 = 0$ wird mit $t = e^x$ zu $t^2 - 2t - 3 = 0$, also $t = 3$ oder $t = -1$. $e^x = 3$ gibt $x = \\ln 3$; $e^x = -1$ hat keine reelle Lösung."
+      },
+      {
+       "concept": "Zweites Beispiel mit vier Lösungen",
+       "example": "$x^4 - 5x^2 + 6 = 0$ wird mit $u = x^2$ zu $u^2 - 5u + 6 = 0$, also $u = 2$ oder $u = 3$. Damit $x = \\pm\\sqrt{2}$ und $x = \\pm\\sqrt{3}$."
+      }
+     ],
+     "story": {
+      "title": "Das Rätsel im Turm",
+      "setting": "Du stehst vor einer Tür mit Zahlenschloss. Auf der Tür stehen Gleichungen 4. Grades. Jede gelöste Gleichung öffnet ein Schloss.",
+      "ending": "Die letzte Tür springt auf. Du weisst jetzt: Substituieren, quadratisch lösen, resubstituieren, und negative $z$ aussortieren.",
+      "scenes": [
+       {
+        "heading": "Die Form erkennen",
+        "narration": [
+         "Auf der ersten Tafel stehen drei Gleichungen: $x^4 - 4x^2 + 3 = 0$, $x^4 + x^3 - 2 = 0$ und $2x^4 + x^2 = 0$.",
+         "Ein Zettel sagt: Biquadratisch heisst, es kommen nur $x^4$, $x^2$ und eine Konstante vor."
+        ],
+        "challenge": {
+         "prompt": "Welche Gleichung ist **nicht** biquadratisch?",
+         "options": [
+          "$x^4 - 4x^2 + 3 = 0$",
+          "$x^4 + x^3 - 2 = 0$",
+          "$2x^4 + x^2 = 0$"
+         ],
+         "answer": 1,
+         "explain": "$x^4 + x^3 - 2 = 0$ enthält $x^3$. Damit ist sie nicht biquadratisch. Bei $2x^4 + x^2 = 0$ ist die Konstante einfach 0.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Tausch",
+        "narration": [
+         "Du ersetzt $x^2$ durch $z$. Weil $x^4 = (x^2)^2$ ist, wird $x^4$ zu $z^2$.",
+         "So wird $x^4 - 4x^2 + 3 = 0$ zu $z^2 - 4z + 3 = 0$."
+        ],
+        "challenge": {
+         "prompt": "Was wird aus $x^4 - 5x^2 + 6 = 0$ mit $z = x^2$?",
+         "options": [
+          "$z^4 - 5z^2 + 6 = 0$",
+          "$z - 5z + 6 = 0$",
+          "$z^2 - 5z + 6 = 0$"
+         ],
+         "answer": 2,
+         "explain": "$x^4$ wird zu $z^2$, $x^2$ zu $z$. Also $z^2 - 5z + 6 = 0$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die z-Gleichung",
+        "narration": [
+         "Für $z^2 - 4z + 3 = 0$ nimmst du die pq-Formel: $z = 2 \\pm \\sqrt{4 - 3} = 2 \\pm 1$.",
+         "Also $z_1 = 3$ und $z_2 = 1$. Das Schloss will aber die Lösungen von $z^2 - 5z + 6 = 0$."
+        ],
+        "challenge": {
+         "prompt": "Löse $z^2 - 5z + 6 = 0$. Gib beide Lösungen für $z$ an.",
+         "options": [],
+         "answer": -1,
+         "explain": "pq-Formel: $z = 2.5 \\pm \\sqrt{6.25 - 6} = 2.5 \\pm 0.5$, also $z = 2$ oder $z = 3$.",
+         "exercise": {
+          "kind": "set",
+          "exprs": [
+           "2",
+           "3"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zurück zu x",
+        "narration": [
+         "Aus $z_1 = 3$ und $z_2 = 1$ wird $x^2 = 3$ und $x^2 = 1$.",
+         "Jedes positive $z$ gibt zwei Lösungen: $x = \\pm\\sqrt{3}$ und $x = \\pm 1$. Das sind vier Lösungen."
+        ],
+        "challenge": {
+         "prompt": "Für $x^4 - 13x^2 + 36 = 0$ erhältst du $z = 4$ und $z = 9$. Gib alle Lösungen für $x$ an.",
+         "options": [],
+         "answer": -1,
+         "explain": "$x^2 = 4$ gibt $x = \\pm 2$, $x^2 = 9$ gibt $x = \\pm 3$.",
+         "exercise": {
+          "kind": "set",
+          "exprs": [
+           "-3",
+           "-2",
+           "2",
+           "3"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Falle mit dem Minus",
+        "narration": [
+         "Bei $x^4 + x^2 - 2 = 0$ kommt $z = 1$ oder $z = -2$ heraus.",
+         "$x^2 = -2$ hat keine reelle Lösung, denn ein Quadrat ist nie negativ. Es bleibt $x = \\pm 1$."
+        ],
+        "challenge": {
+         "prompt": "Löse $x^4 + 3x^2 - 4 = 0$ in den reellen Zahlen. Gib alle Lösungen an.",
+         "options": [],
+         "answer": -1,
+         "explain": "$z^2 + 3z - 4 = 0$ gibt $z = 1$ oder $z = -4$. Nur $x^2 = 1$ ist reell lösbar: $x = \\pm 1$.",
+         "exercise": {
+          "kind": "set",
+          "exprs": [
+           "-1",
+           "1"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Tür ohne Schlüssel",
+        "narration": [
+         "Die nächste Gleichung: $x^4 + 2x^2 + 3 = 0$. Substituiert: $z^2 + 2z + 3 = 0$.",
+         "pq-Formel: $z = -1 \\pm \\sqrt{1 - 3} = -1 \\pm \\sqrt{-2}$. Unter der Wurzel steht etwas Negatives."
+        ],
+        "challenge": {
+         "prompt": "Wie viele reelle Lösungen hat $x^4 + 2x^2 + 3 = 0$?",
+         "options": [
+          "Keine",
+          "Zwei",
+          "Vier"
+         ],
+         "answer": 0,
+         "explain": "Die $z$-Gleichung hat schon keine reelle Lösung. Also hat auch die Gleichung in $x$ keine.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das letzte Schloss: e hoch x",
+        "narration": [
+         "Auf der letzten Tür steht $e^{2x} - 2e^x - 3 = 0$. Du siehst: $e^{2x} = (e^x)^2$.",
+         "Mit $t = e^x$ wird daraus $t^2 - 2t - 3 = 0$, also $t = 3$ oder $t = -1$. $e^x = -1$ ist unmöglich, denn $e^x$ ist immer positiv."
+        ],
+        "challenge": {
+         "prompt": "Löse $e^{2x} - 2e^x - 3 = 0$. Gib die reelle Lösung an.",
+         "options": [],
+         "answer": -1,
+         "explain": "Aus $e^x = 3$ folgt $x = \\ln 3 \\approx 1.099$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "ln(3)"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Biquadratische Gleichung",
+       "definition": "Gleichung der Form $ax^4 + bx^2 + c = 0$, ohne $x^3$- und ohne $x$-Term."
+      },
+      {
+       "term": "Substitution",
+       "definition": "Ein Term, der sich wiederholt, wird durch eine neue Variable ersetzt, z. B. $z = x^2$."
+      },
+      {
+       "term": "Resubstitution",
+       "definition": "Rückgängigmachen der Substitution: Aus den Lösungen für $z$ werden die Lösungen für $x$."
+      },
+      {
+       "term": "Hilfsvariable",
+       "definition": "Die neue Variable ($z$, $t$ oder $u$), mit der man nach der Substitution rechnet."
+      },
+      {
+       "term": "pq-Formel",
+       "definition": "$x = -\\frac{p}{2} \\pm \\sqrt{\\left(\\frac{p}{2}\\right)^2 - q}$ für $x^2 + px + q = 0$; nur bei Leitkoeffizient 1."
+      },
+      {
+       "term": "Mitternachtsformel",
+       "definition": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$ für $ax^2 + bx + c = 0$."
+      },
+      {
+       "term": "Diskriminante",
+       "definition": "Der Ausdruck unter der Wurzel. Ist er negativ, gibt es keine reelle Lösung."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$x^4 - 4x^2 + 3 = 0$ ist eine biquadratische Gleichung.",
+       "isTrue": true,
+       "explain": "Es kommen nur $x^4$, $x^2$ und eine Konstante vor."
+      },
+      {
+       "statement": "Mit $z = x^2$ wird $x^4$ zu $z$.",
+       "isTrue": false,
+       "explain": "$x^4 = (x^2)^2 = z^2$. Diese Verwechslung ist der häufigste Fehler."
+      },
+      {
+       "statement": "Die Lösungen für $z$ sind schon die Lösungen der Aufgabe.",
+       "isTrue": false,
+       "explain": "Man muss resubstituieren und nach $x$ auflösen."
+      },
+      {
+       "statement": "Ein positives $z$ liefert zwei Lösungen $x = \\pm\\sqrt{z}$.",
+       "isTrue": true,
+       "explain": "Zum Beispiel gibt $x^2 = 3$ die Lösungen $\\sqrt{3}$ und $-\\sqrt{3}$."
+      },
+      {
+       "statement": "$x^2 = -2$ hat zwei reelle Lösungen.",
+       "isTrue": false,
+       "explain": "Aus einer negativen Zahl kann man keine reelle Wurzel ziehen."
+      },
+      {
+       "statement": "$x^4 + x^3 - 2 = 0$ ist biquadratisch.",
+       "isTrue": false,
+       "explain": "Der Term $x^3$ passt nicht in die Form $ax^4 + bx^2 + c$."
+      },
+      {
+       "statement": "$x^4 + 2x^2 + 3 = 0$ hat keine reelle Lösung.",
+       "isTrue": true,
+       "explain": "In der $z$-Gleichung wird der Ausdruck unter der Wurzel negativ."
+      },
+      {
+       "statement": "Die pq-Formel darf man nur anwenden, wenn vor $z^2$ eine 1 steht.",
+       "isTrue": true,
+       "explain": "Sonst zuerst durch den Leitkoeffizienten teilen oder die Mitternachtsformel nehmen."
+      },
+      {
+       "statement": "Substitution funktioniert nur mit $z = x^2$.",
+       "isTrue": false,
+       "explain": "Man kann jeden Term ersetzen, der sich wiederholt, z. B. $t = e^x$."
+      },
+      {
+       "statement": "$e^{2x} - 2e^x - 3 = 0$ hat die reelle Lösung $x = \\ln 3$.",
+       "isTrue": true,
+       "explain": "Mit $t = e^x$: $t = 3$ oder $t = -1$; nur $e^x = 3$ ist möglich."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Substitution passt zu $x^4 - 6x^2 + 8 = 0$?",
+       "options": [
+        "$z = x^4$",
+        "$z = x^2$",
+        "$z = x$",
+        "$z = 6x^2$"
+       ],
+       "answer": 1,
+       "explain": "Mit $z = x^2$ wird $x^4 = z^2$, und es entsteht eine quadratische Gleichung."
+      },
+      {
+       "question": "Was wird aus $x^4 - 6x^2 + 8 = 0$ mit $z = x^2$?",
+       "options": [
+        "$z^2 - 6z + 8 = 0$",
+        "$z^4 - 6z^2 + 8 = 0$",
+        "$z - 6z + 8 = 0$",
+        "$z^2 - 6z^2 + 8 = 0$"
+       ],
+       "answer": 0,
+       "explain": "$x^4 \\to z^2$, $x^2 \\to z$."
+      },
+      {
+       "question": "Die $z$-Gleichung hat die Lösungen $z = 2$ und $z = 4$. Was sind die Lösungen für $x$?",
+       "options": [
+        "$2$ und $4$",
+        "$\\pm 2$ und $\\pm 4$",
+        "$\\pm\\sqrt{2}$ und $\\pm 2$",
+        "$\\sqrt{2}$ und $2$"
+       ],
+       "answer": 2,
+       "explain": "$x^2 = 2$ gibt $x = \\pm\\sqrt{2}$, $x^2 = 4$ gibt $x = \\pm 2$."
+      },
+      {
+       "question": "Die $z$-Gleichung hat $z = 1$ und $z = -2$. Wie viele reelle Lösungen hat die Gleichung in $x$?",
+       "options": [
+        "Vier",
+        "Drei",
+        "Keine",
+        "Zwei"
+       ],
+       "answer": 3,
+       "explain": "Nur $z = 1$ liefert reelle Lösungen: $x = \\pm 1$."
+      },
+      {
+       "question": "Was ist der wichtigste Schritt nach dem Lösen der $z$-Gleichung?",
+       "options": [
+        "Die Probe mit $z$",
+        "Die Resubstitution",
+        "Durch $z$ teilen",
+        "Nochmals substituieren"
+       ],
+       "answer": 1,
+       "explain": "Ohne Resubstitution steht das Ergebnis noch in der Hilfsvariablen."
+      },
+      {
+       "question": "Welche Substitution vereinfacht $e^{2x} - 2e^x - 3 = 0$?",
+       "options": [
+        "$t = 2x$",
+        "$t = e^{2x}$",
+        "$t = e^x$",
+        "$t = x^2$"
+       ],
+       "answer": 2,
+       "explain": "Weil $e^{2x} = (e^x)^2$, wird daraus $t^2 - 2t - 3 = 0$."
+      },
+      {
+       "question": "Woran erkennst du in der pq-Formel, dass es keine reelle Lösung gibt?",
+       "options": [
+        "Unter der Wurzel steht etwas Negatives",
+        "$p$ ist negativ",
+        "$q$ ist 0",
+        "Das Ergebnis ist ein Bruch"
+       ],
+       "answer": 0,
+       "explain": "Aus einer negativen Zahl lässt sich keine reelle Wurzel ziehen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Bei einer biquadratischen Gleichung setzt man $z = $ ___.",
+       "answer": "x^2",
+       "hint": "Der Term, der im Quadrat wieder vorkommt."
+      },
+      {
+       "sentence": "Mit $z = x^2$ wird $x^4$ zu ___.",
+       "answer": "z^2",
+       "hint": "$x^4 = (x^2)^2$"
+      },
+      {
+       "sentence": "Das Zurückrechnen von $z$ auf $x$ heisst ___.",
+       "answer": "Resubstitution",
+       "hint": "Re- = zurück"
+      },
+      {
+       "sentence": "Ein negatives $z$ liefert ___ reelle Lösung für $x$.",
+       "answer": "keine",
+       "hint": "Ein Quadrat ist nie negativ."
+      },
+      {
+       "sentence": "Die pq-Formel setzt voraus, dass der Leitkoeffizient ___ ist.",
+       "answer": "1",
+       "hint": "Die Zahl vor $z^2$."
+      },
+      {
+       "sentence": "Bei $e^{2x} - 2e^x - 3 = 0$ substituiert man $t = $ ___.",
+       "answer": "e^x",
+       "hint": "$e^{2x} = (e^x)^2$"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Bringe die Schritte zum Lösen von $ax^4 + bx^2 + c = 0$ in die richtige Reihenfolge.",
+       "items": [
+        "Substituieren: $z = x^2$, also $x^4 = z^2$",
+        "Die quadratische Gleichung $az^2 + bz + c = 0$ lösen",
+        "Negative $z$-Werte aussortieren",
+        "Resubstituieren: $x = \\pm\\sqrt{z}$"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Lösungsmenge von $x^4 - 4x^2 + 3 = 0$?",
+       "options": [
+        "$\\{1; 3\\}$",
+        "$\\{-\\sqrt{3}; -1; 1; \\sqrt{3}\\}$",
+        "$\\{-3; -1; 1; 3\\}$",
+        "$\\{-1; 1\\}$"
+       ],
+       "answer": 1,
+       "explain": "$z = 3$ oder $z = 1$, also $x = \\pm\\sqrt{3}$ und $x = \\pm 1$."
+      },
+      {
+       "question": "Lösungsmenge von $x^4 - 5x^2 + 6 = 0$?",
+       "options": [
+        "$\\{2; 3\\}$",
+        "$\\{-3; -2; 2; 3\\}$",
+        "$\\{\\sqrt{2}; \\sqrt{3}\\}$",
+        "$\\{-\\sqrt{3}; -\\sqrt{2}; \\sqrt{2}; \\sqrt{3}\\}$"
+       ],
+       "answer": 3,
+       "explain": "$u = 2$ oder $u = 3$, also $x = \\pm\\sqrt{2}$ und $x = \\pm\\sqrt{3}$."
+      },
+      {
+       "question": "Reelle Lösungsmenge von $x^4 + x^2 - 2 = 0$?",
+       "options": [
+        "$\\{-1; 1\\}$",
+        "$\\{-2; 1\\}$",
+        "$\\{-\\sqrt{2}; -1; 1; \\sqrt{2}\\}$",
+        "$\\{\\}$"
+       ],
+       "answer": 0,
+       "explain": "$t = 1$ oder $t = -2$. Nur $x^2 = 1$ ist reell lösbar."
+      },
+      {
+       "question": "Reelle Lösungsmenge von $x^4 + 2x^2 + 3 = 0$?",
+       "options": [
+        "$\\{-1; 1\\}$",
+        "$\\{-\\sqrt{3}; \\sqrt{3}\\}$",
+        "$\\{\\}$",
+        "$\\{-3; -1\\}$"
+       ],
+       "answer": 2,
+       "explain": "$z = -1 \\pm \\sqrt{-2}$: keine reelle Lösung für $z$, also auch keine für $x$."
+      },
+      {
+       "question": "Lösungsmenge von $x^4 - 13x^2 + 36 = 0$?",
+       "options": [
+        "$\\{4; 9\\}$",
+        "$\\{2; 3\\}$",
+        "$\\{-9; -4; 4; 9\\}$",
+        "$\\{-3; -2; 2; 3\\}$"
+       ],
+       "answer": 3,
+       "explain": "$z^2 - 13z + 36 = 0$ gibt $z = 4$ oder $z = 9$, also $x = \\pm 2$ und $x = \\pm 3$."
+      },
+      {
+       "question": "Lösungsmenge von $2x^4 - 10x^2 + 8 = 0$?",
+       "options": [
+        "$\\{-2; -1; 1; 2\\}$",
+        "$\\{1; 4\\}$",
+        "$\\{-4; -1; 1; 4\\}$",
+        "$\\{-2; 2\\}$"
+       ],
+       "answer": 0,
+       "explain": "Durch 2 teilen: $z^2 - 5z + 4 = 0$, also $z = 1$ oder $z = 4$, damit $x = \\pm 1$ und $x = \\pm 2$."
+      },
+      {
+       "question": "Reelle Lösung von $e^{2x} - 2e^x - 3 = 0$?",
+       "options": [
+        "$x = 3$",
+        "$x = \\ln 3$",
+        "$x = \\ln 3$ und $x = \\ln(-1)$",
+        "$x = e^3$"
+       ],
+       "answer": 1,
+       "explain": "$t = e^x$: $t = 3$ oder $t = -1$. $e^x = -1$ ist reell unmöglich, also nur $x = \\ln 3$."
+      },
+      {
+       "question": "Reelle Lösungsmenge von $x^4 - 9x^2 = 0$?",
+       "options": [
+        "$\\{-3; 3\\}$",
+        "$\\{0; 9\\}$",
+        "$\\{-3; 0; 3\\}$",
+        "$\\{0; 3\\}$"
+       ],
+       "answer": 2,
+       "explain": "$z^2 - 9z = z(z - 9) = 0$, also $z = 0$ oder $z = 9$. $x^2 = 0$ gibt $x = 0$, $x^2 = 9$ gibt $x = \\pm 3$."
+      },
+      {
+       "question": "Eine Schülerin löst $z^2 - 4z + 3 = 0$ und schreibt als Ergebnis $L = \\{1; 3\\}$ für die Gleichung $x^4 - 4x^2 + 3 = 0$. Was ist falsch?",
+       "options": [
+        "Die pq-Formel ist falsch angewendet",
+        "Die Resubstitution fehlt",
+        "Die Substitution war $z = x^4$",
+        "Nichts"
+       ],
+       "answer": 1,
+       "explain": "$1$ und $3$ sind die $z$-Werte. Für $x$ gilt $x = \\pm 1$ und $x = \\pm\\sqrt{3}$."
+      },
+      {
+       "question": "Reelle Lösung von $e^{2x} - e^x - 6 = 0$?",
+       "options": [
+        "$x = \\ln 2$",
+        "$x = \\ln 3$",
+        "$x = 3$",
+        "$x = \\ln 3$ und $x = \\ln 2$"
+       ],
+       "answer": 1,
+       "explain": "$t^2 - t - 6 = 0$ gibt $t = 3$ oder $t = -2$. Nur $e^x = 3$ geht: $x = \\ln 3$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Substitution",
+        "latex": "z = x^2 \\;\\Rightarrow\\; ax^4 + bx^2 + c = 0 \\;\\to\\; az^2 + bz + c = 0",
+        "explain": "Für jede Gleichung, die nur $x^4$, $x^2$ und eine Konstante enthält."
+       },
+       {
+        "name": "pq-Formel",
+        "latex": "z^2 + pz + q = 0 \\;\\Rightarrow\\; z_{1,2} = -\\frac{p}{2} \\pm \\sqrt{\\left(\\frac{p}{2}\\right)^2 - q}",
+        "explain": "Zum Lösen der $z$-Gleichung, wenn vor $z^2$ eine 1 steht."
+       },
+       {
+        "name": "Mitternachtsformel",
+        "latex": "z_{1,2} = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+        "explain": "Zum Lösen der $z$-Gleichung bei beliebigem Leitkoeffizienten $a \\neq 0$."
+       },
+       {
+        "name": "Resubstitution",
+        "latex": "x^2 = z \\;\\Rightarrow\\; x = \\pm\\sqrt{z} \\quad (z > 0)",
+        "explain": "Für jedes positive $z$ zwei Lösungen; für negatives $z$ keine reelle."
+       },
+       {
+        "name": "Substitution mit e^x",
+        "latex": "t = e^x,\\; e^{2x} = t^2",
+        "explain": "Wenn $e^{2x}$ und $e^x$ zusammen in einer Gleichung stehen."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Einstieg: vier Lösungen",
+        "problem": "Löse $x^4 - 4x^2 + 3 = 0$.",
+        "result": "$L = \\{-\\sqrt{3}; -1; 1; \\sqrt{3}\\}$",
+        "steps": [
+         {
+          "explain": "Substituiere $z = x^2$; dann ist $x^4 = z^2$.",
+          "work": "z^2 - 4z + 3 = 0",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "pq-Formel mit $p = -4$, $q = 3$.",
+          "work": "z_{1,2} = 2 \\pm \\sqrt{4 - 3} = 2 \\pm 1",
+          "check": {
+           "prompt": "Welche Lösungen hat die $z$-Gleichung?",
+           "kind": "set",
+           "exprs": [
+            "1",
+            "3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Resubstitution: $x^2 = 3$.",
+          "work": "x^2 = 3 \\;\\Rightarrow\\; x = \\pm\\sqrt{3}",
+          "check": {
+           "prompt": "Positive Lösung von $x^2 = 3$?",
+           "kind": "number",
+           "exprs": [
+            "sqrt(3)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Resubstitution: $x^2 = 1$.",
+          "work": "x^2 = 1 \\;\\Rightarrow\\; x = \\pm 1",
+          "check": {
+           "prompt": "Lösungen von $x^2 = 1$?",
+           "kind": "set",
+           "exprs": [
+            "-1",
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $x = 1$: $1 - 4 + 3 = 0$; mit $x = \\sqrt{3}$: $9 - 12 + 3 = 0$.",
+          "work": "L = \\{-\\sqrt{3}; -1; 1; \\sqrt{3}\\}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Wurzeln als Lösungen",
+        "problem": "Löse $x^4 - 5x^2 + 6 = 0$.",
+        "result": "$L = \\{-\\sqrt{3}; -\\sqrt{2}; \\sqrt{2}; \\sqrt{3}\\}$",
+        "steps": [
+         {
+          "explain": "Substituiere $u = x^2$.",
+          "work": "u^2 - 5u + 6 = 0",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "pq-Formel mit $p = -5$, $q = 6$.",
+          "work": "u_{1,2} = 2.5 \\pm \\sqrt{6.25 - 6} = 2.5 \\pm 0.5",
+          "check": {
+           "prompt": "Lösungen für $u$?",
+           "kind": "set",
+           "exprs": [
+            "2",
+            "3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Resubstitution für beide positiven Werte.",
+          "work": "x^2 = 2 \\Rightarrow x = \\pm\\sqrt{2}, \\quad x^2 = 3 \\Rightarrow x = \\pm\\sqrt{3}",
+          "check": {
+           "prompt": "Alle Lösungen für $x$?",
+           "kind": "set",
+           "exprs": [
+            "-sqrt(3)",
+            "-sqrt(2)",
+            "sqrt(2)",
+            "sqrt(3)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $x = \\sqrt{2}$: $4 - 10 + 6 = 0$.",
+          "work": "L = \\{-\\sqrt{3}; -\\sqrt{2}; \\sqrt{2}; \\sqrt{3}\\}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Ein negatives z",
+        "problem": "Löse $x^4 + x^2 - 2 = 0$ in den reellen Zahlen.",
+        "result": "$L = \\{-1; 1\\}$",
+        "steps": [
+         {
+          "explain": "Substituiere $t = x^2$.",
+          "work": "t^2 + t - 2 = 0",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "pq-Formel mit $p = 1$, $q = -2$.",
+          "work": "t_{1,2} = -0.5 \\pm \\sqrt{0.25 + 2} = -0.5 \\pm 1.5",
+          "check": {
+           "prompt": "Lösungen für $t$?",
+           "kind": "set",
+           "exprs": [
+            "-2",
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$x^2 = -2$ hat keine reelle Lösung; ein Quadrat ist nie negativ.",
+          "work": "x^2 = -2 \\;\\Rightarrow\\; \\text{keine reelle Lösung}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Bleibt $x^2 = 1$.",
+          "work": "x^2 = 1 \\;\\Rightarrow\\; x = \\pm 1",
+          "check": {
+           "prompt": "Alle reellen Lösungen?",
+           "kind": "set",
+           "exprs": [
+            "-1",
+            "1"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Keine reelle Lösung",
+        "problem": "Löse $x^4 + 2x^2 + 3 = 0$.",
+        "result": "Keine reelle Lösung: $L = \\{\\}$",
+        "steps": [
+         {
+          "explain": "Substituiere $z = x^2$.",
+          "work": "z^2 + 2z + 3 = 0",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "pq-Formel mit $p = 2$, $q = 3$; berechne den Ausdruck unter der Wurzel.",
+          "work": "\\left(\\tfrac{2}{2}\\right)^2 - 3 = 1 - 3 = -2",
+          "check": {
+           "prompt": "Welcher Wert steht unter der Wurzel?",
+           "kind": "number",
+           "exprs": [
+            "-2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Unter der Wurzel steht eine negative Zahl. Es gibt kein reelles $z$, also auch kein reelles $x$.",
+          "work": "L = \\{\\}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Matura-Niveau: Substitution mit e^x",
+        "problem": "Löse $e^{2x} - 2e^x - 3 = 0$.",
+        "result": "$x = \\ln 3 \\approx 1.099$",
+        "steps": [
+         {
+          "explain": "$e^{2x} = (e^x)^2$, also substituiere $t = e^x$.",
+          "work": "t^2 - 2t - 3 = 0",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "pq-Formel mit $p = -2$, $q = -3$.",
+          "work": "t_{1,2} = 1 \\pm \\sqrt{1 + 3} = 1 \\pm 2",
+          "check": {
+           "prompt": "Lösungen für $t$?",
+           "kind": "set",
+           "exprs": [
+            "-1",
+            "3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$e^x = -1$ ist reell unmöglich, weil $e^x$ immer positiv ist.",
+          "work": "e^x = -1 \\;\\Rightarrow\\; \\text{keine reelle Lösung}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Resubstitution $e^x = 3$, logarithmieren.",
+          "work": "e^x = 3 \\;\\Rightarrow\\; x = \\ln 3",
+          "check": {
+           "prompt": "Wert von $x$?",
+           "kind": "number",
+           "exprs": [
+            "ln(3)"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Nur die z-Gleichung",
+        "skill": "Substituieren und quadratisch lösen",
+        "difficulty": 1,
+        "text": "Substituiere $z = x^2$ in $x^4 {b:c+}x^2 {c:+} = 0$ und löse die Gleichung in $z$.",
+        "params": [
+         {
+          "name": "z1",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "z2",
+          "min": 2,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "b",
+          "expr": "-(z1+z2)"
+         },
+         {
+          "name": "c",
+          "expr": "z1*z2"
+         }
+        ],
+        "constraints": [
+         "z1 < z2"
+        ],
+        "answers": [
+         {
+          "label": "z",
+          "kind": "set",
+          "exprs": [
+           "z1",
+           "z2"
+          ],
+          "vars": [],
+          "display": "z = {z1},\\; z = {z2}"
+         }
+        ],
+        "hint": "Ersetze $x^4$ durch $z^2$ und $x^2$ durch $z$.",
+        "steps": [
+         "$z^2 {b:c+}z {c:+} = 0$",
+         "pq-Formel: $z_{1,2} = {=-b/2} \\pm \\sqrt{ {=b*b/4} - {c} }$",
+         "$z_1 = {z1}$, $z_2 = {z2}$",
+         "Probe: ${z1} + {z2} = {=-b}$ und ${z1} \\cdot {z2} = {c}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Vier ganze Lösungen",
+        "skill": "Substituieren, lösen, resubstituieren",
+        "difficulty": 1,
+        "text": "Löse $x^4 {b:c+}x^2 {c:+} = 0$.",
+        "params": [
+         {
+          "name": "s1",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "s2",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "z1",
+          "expr": "s1*s1"
+         },
+         {
+          "name": "z2",
+          "expr": "s2*s2"
+         },
+         {
+          "name": "b",
+          "expr": "-(z1+z2)"
+         },
+         {
+          "name": "c",
+          "expr": "z1*z2"
+         }
+        ],
+        "constraints": [
+         "s1 < s2"
+        ],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "set",
+          "exprs": [
+           "-s2",
+           "-s1",
+           "s1",
+           "s2"
+          ],
+          "vars": [],
+          "display": "x = \\pm {s1},\\; x = \\pm {s2}"
+         }
+        ],
+        "hint": "Setze $z = x^2$.",
+        "steps": [
+         "Mit $z = x^2$: $z^2 {b:c+}z {c:+} = 0$",
+         "pq-Formel: $z_1 = {z1}$, $z_2 = {z2}$",
+         "Resubstitution: $x^2 = {z1} \\Rightarrow x = \\pm {s1}$",
+         "$x^2 = {z2} \\Rightarrow x = \\pm {s2}$",
+         "$L = \\{-{s2}; -{s1}; {s1}; {s2}\\}$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Ein z ist negativ",
+        "skill": "Negative z aussortieren",
+        "difficulty": 2,
+        "text": "Löse $x^4 {b:c+}x^2 {c:+} = 0$ in den reellen Zahlen.",
+        "params": [
+         {
+          "name": "s",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "m",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "z1",
+          "expr": "s*s"
+         },
+         {
+          "name": "b",
+          "expr": "m-z1"
+         },
+         {
+          "name": "c",
+          "expr": "-m*z1"
+         }
+        ],
+        "constraints": [
+         "m != z1"
+        ],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "set",
+          "exprs": [
+           "-s",
+           "s"
+          ],
+          "vars": [],
+          "display": "x = \\pm {s}"
+         }
+        ],
+        "hint": "Setze $z = x^2$ und prüfe das Vorzeichen jeder $z$-Lösung.",
+        "steps": [
+         "Mit $z = x^2$: $z^2 {b:c+}z {c:+} = 0$",
+         "Lösungen: $z_1 = {z1}$, $z_2 = -{m}$",
+         "$x^2 = -{m}$ hat keine reelle Lösung.",
+         "$x^2 = {z1} \\Rightarrow x = \\pm {s}$",
+         "$L = \\{-{s}; {s}\\}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Mit Leitkoeffizient",
+        "skill": "Erst durch a teilen",
+        "difficulty": 2,
+        "text": "Löse ${a}x^4 {b:c+}x^2 {c:+} = 0$.",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "s1",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "s2",
+          "min": 2,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "z1",
+          "expr": "s1*s1"
+         },
+         {
+          "name": "z2",
+          "expr": "s2*s2"
+         },
+         {
+          "name": "b",
+          "expr": "-a*(z1+z2)"
+         },
+         {
+          "name": "c",
+          "expr": "a*z1*z2"
+         }
+        ],
+        "constraints": [
+         "s1 < s2"
+        ],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "set",
+          "exprs": [
+           "-s2",
+           "-s1",
+           "s1",
+           "s2"
+          ],
+          "vars": [],
+          "display": "x = \\pm {s1},\\; x = \\pm {s2}"
+         }
+        ],
+        "hint": "Teile zuerst durch ${a}$, damit die pq-Formel passt.",
+        "steps": [
+         "$: {a}$ ergibt $x^4 {=-(z1+z2):c+}x^2 {=z1*z2:+} = 0$",
+         "Mit $z = x^2$: $z^2 {=-(z1+z2):c+}z {=z1*z2:+} = 0$",
+         "Lösungen: $z_1 = {z1}$, $z_2 = {z2}$",
+         "Resubstitution: $x = \\pm {s1}$ und $x = \\pm {s2}$",
+         "$L = \\{-{s2}; -{s1}; {s1}; {s2}\\}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Ohne Konstante",
+        "skill": "z ausklammern",
+        "difficulty": 2,
+        "text": "Löse $x^4 {b:c+}x^2 = 0$.",
+        "params": [
+         {
+          "name": "s",
+          "min": 1,
+          "max": 7,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "z1",
+          "expr": "s*s"
+         },
+         {
+          "name": "b",
+          "expr": "-z1"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "set",
+          "exprs": [
+           "-s",
+           "0",
+           "s"
+          ],
+          "vars": [],
+          "display": "x = 0,\\; x = \\pm {s}"
+         }
+        ],
+        "hint": "Setze $z = x^2$ und klammere $z$ aus.",
+        "steps": [
+         "Mit $z = x^2$: $z^2 {b:c+}z = 0$",
+         "Ausklammern: $z(z - {z1}) = 0$, also $z = 0$ oder $z = {z1}$",
+         "$x^2 = 0 \\Rightarrow x = 0$",
+         "$x^2 = {z1} \\Rightarrow x = \\pm {s}$",
+         "$L = \\{-{s}; 0; {s}\\}$"
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Substitution mit e^x",
+        "skill": "t = e^x substituieren",
+        "difficulty": 3,
+        "text": "Löse $e^{2x} {b:c+}e^x {c:+} = 0$.",
+        "params": [
+         {
+          "name": "p",
+          "min": 2,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": 1,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "b",
+          "expr": "q-p"
+         },
+         {
+          "name": "c",
+          "expr": "-p*q"
+         }
+        ],
+        "constraints": [
+         "p != q"
+        ],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "number",
+          "exprs": [
+           "ln(p)"
+          ],
+          "vars": [],
+          "display": "x = \\ln {p}"
+         }
+        ],
+        "hint": "Setze $t = e^x$; dann ist $e^{2x} = t^2$.",
+        "steps": [
+         "Mit $t = e^x$: $t^2 {b:c+}t {c:+} = 0$",
+         "Lösungen: $t_1 = {p}$, $t_2 = -{q}$",
+         "$e^x = -{q}$ ist unmöglich, weil $e^x > 0$.",
+         "$e^x = {p} \\Rightarrow x = \\ln {p}$"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

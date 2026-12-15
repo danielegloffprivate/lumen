@@ -1,0 +1,1274 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Ungleichungen mit einer Unbekannten lösen",
+  "emoji": "↔️",
+  "summary": "Lineare Ungleichungen mit Äquivalenzumformungen lösen: wie bei Gleichungen, aber bei Multiplikation oder Division mit einer negativen Zahl und beim Seitentausch dreht das Zeichen um. Lösungsmenge angeben und prüfen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Lineare Ungleichungen, mit einer Variablen (Lernhelfer, Schülerlexikon Mathematik)",
+    "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/mathematik/artikel/lineare-ungleichungen-mit-einer-variablen"
+   },
+   {
+    "kind": "url",
+    "name": "Ungleichung (Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Ungleichung"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Ungleichungen 1. Grades",
+   "blocks": [
+    {
+     "title": "Lineare Ungleichungen mit einer Unbekannten lösen",
+     "emoji": "↔️",
+     "lernziele": [
+      "mathematik-07"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Lineare Ungleichungen, mit einer Variablen: Definition, Umformungsregeln, Beispiele 1 und 2"
+      },
+      {
+       "source": 2,
+       "location": "Ungleichung: Definition, Lösungsmenge, Äquivalenzumformungen (Umkehrbarkeit, Addition, Multiplikation, Negation)"
+      }
+     ],
+     "overview": [
+      "Eine **Ungleichung** verbindet zwei Terme mit $<$, $>$, $\\le$ oder $\\ge$. Statt einer einzigen Zahl suchst du meist einen ganzen Bereich von Zahlen.",
+      "Alle Zahlen, die eine wahre Aussage ergeben, bilden die **Lösungsmenge**. Du schreibst sie zum Beispiel als $L = \\{x \\in \\mathbb{R} \\mid x > 2\\}$ und zeichnest sie auf dem Zahlenstrahl ein.",
+      "Du löst fast genau wie bei einer Gleichung: auf beiden Seiten dasselbe tun. Es gibt **eine Falle**: Multiplizierst oder dividierst du mit einer negativen Zahl, dreht das Zeichen um.",
+      "Auch beim **Seitentausch** dreht das Zeichen: $-3 \\ge x$ heisst dasselbe wie $x \\le -3$."
+     ],
+     "intro": {
+      "hook": "Bei $-3x < 12$ teilen viele durch $-3$ und schreiben $x < -4$. Teste $x = 0$: $0 < 12$ stimmt, aber $0 < -4$ nicht. Da ging etwas schief.",
+      "why": "Ungleichungen brauchst du immer, wenn etwas höchstens oder mindestens so gross sein darf: Budgets, Tarifvergleiche, Definitionsbereiche. Die Regel mit dem Umdrehen ist eine klassische Prüfungsfalle.",
+      "goals": [
+       "Du kannst erlaubte Umformungen für Ungleichungen anwenden.",
+       "Du erkennst, wann das Ungleichheitszeichen umdreht.",
+       "Du kannst eine lineare Ungleichung mit Klammern lösen und die Lösungsmenge angeben.",
+       "Du kannst dein Ergebnis mit einer Probezahl testen."
+      ]
+     },
+     "keyPoints": [
+      "Addieren oder subtrahieren derselben Zahl oder desselben Terms: Zeichen **bleibt**.",
+      "Multiplizieren oder dividieren mit einer **positiven** Zahl: Zeichen bleibt.",
+      "Multiplizieren oder dividieren mit einer **negativen** Zahl: Zeichen **dreht um** ($<$ wird $>$, $\\le$ wird $\\ge$).",
+      "Seiten vertauschen dreht das Zeichen ebenfalls: $T_1 \\le T_2$ ist gleichwertig zu $T_2 \\ge T_1$.",
+      "Eine lineare Ungleichung lässt sich auf die Form $ax + b < 0$ mit $a \\ne 0$ bringen.",
+      "Lösungsmenge als $L = \\{x \\mid \\dots\\}$ angeben und am **Zahlenstrahl** darstellen."
+     ],
+     "examples": [
+      {
+       "concept": "Term auf beiden Seiten abziehen",
+       "example": "$5x < 4x + 7 \\quad | -4x$ ergibt $x < 7$."
+      },
+      {
+       "concept": "Teilen durch eine negative Zahl",
+       "example": "$-3x < 12 \\quad | :(-3)$ ergibt $x > -4$. Das Zeichen dreht um."
+      },
+      {
+       "concept": "Klammer auflösen, dann sammeln",
+       "example": "$6(4x - 19) + 95 > -31 + 18x - 2$ führt zu $6x > -14$, also $x > -\\frac{7}{3}$."
+      },
+      {
+       "concept": "Negativer Faktor am Schluss",
+       "example": "$-8x - 2 \\le 2(4 - 2x)$ führt zu $-4x \\le 10$, also $x \\ge -\\frac{5}{2}$."
+      },
+      {
+       "concept": "Seitentausch",
+       "example": "$-3 \\ge x$ ist dasselbe wie $x \\le -3$."
+      },
+      {
+       "concept": "Tarifvergleich",
+       "example": "Abo A kostet $30 + 2x$ Fr., Abo B $12 + 5x$ Fr. A ist billiger, wenn $30 + 2x < 12 + 5x$, also $x > 6$."
+      }
+     ],
+     "story": {
+      "title": "Das Rätsel der Kippwaage",
+      "setting": "Du hilfst im Mathe-Escape-Room deiner Schule. Jede Tür öffnet sich nur, wenn du eine Ungleichung richtig löst.",
+      "ending": "Die letzte Tür springt auf. Du weisst jetzt: Rechnen wie bei Gleichungen, aber bei negativen Faktoren und beim Seitentausch das Zeichen umdrehen.",
+      "scenes": [
+       {
+        "heading": "Tür 1: Was ist eine Ungleichung?",
+        "narration": [
+         "Auf der ersten Tür steht $5x < 4x + 7$. Ein Zettel sagt: Gesucht sind alle Zahlen, die die Aussage wahr machen.",
+         "Du ziehst auf beiden Seiten $4x$ ab. Abziehen ändert das Zeichen nicht."
+        ],
+        "challenge": {
+         "prompt": "Was steht nach $| -4x$ da?",
+         "options": [
+          "$x > 7$",
+          "$x < 7$",
+          "$9x < 7$"
+         ],
+         "answer": 1,
+         "explain": "$5x - 4x = x$ und $4x + 7 - 4x = 7$. Das Zeichen bleibt: $x < 7$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Tür 2: Zahl wegschaffen",
+        "narration": [
+         "Vorhin: aus $5x < 4x + 7$ wurde durch Abziehen $x < 7$.",
+         "Jetzt steht $x + 4 < 11$ da. Gleiche Idee: auf beiden Seiten $4$ abziehen."
+        ],
+        "challenge": {
+         "prompt": "Die Lösung hat die Form $x < g$. Gib $g$ ein.",
+         "options": [],
+         "answer": -1,
+         "explain": "$x + 4 < 11 \\quad | -4$ ergibt $x < 7$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "7"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Tür 3: Die Falle",
+        "narration": [
+         "Auf Tür 3 steht $-3x < 12$. Du teilst durch $-3$.",
+         "Teste $x = 0$: Links $0 < 12$, wahr. Also muss $0$ in der Lösungsmenge liegen."
+        ],
+        "challenge": {
+         "prompt": "Welche Lösungsmenge stimmt?",
+         "options": [
+          "$x < -4$",
+          "$x > 4$",
+          "$x > -4$"
+         ],
+         "answer": 2,
+         "explain": "Beim Teilen durch die negative Zahl $-3$ dreht das Zeichen: $x > -4$. Die Probe mit $x = 0$ passt.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Tür 4: Selber umdrehen",
+        "narration": [
+         "Methode: Bei $-3x < 12$ teilst du durch $-3$ und drehst $<$ zu $>$: $x > -4$.",
+         "Jetzt steht $-2x \\ge 10$ da. Auch hier teilst du durch eine negative Zahl."
+        ],
+        "challenge": {
+         "prompt": "Die Lösung hat die Form $x \\le g$. Gib $g$ ein.",
+         "options": [],
+         "answer": -1,
+         "explain": "$-2x \\ge 10 \\quad | :(-2)$, Zeichen dreht: $x \\le -5$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-5"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Tür 5: Der Tarifvergleich",
+        "narration": [
+         "Ein Rätsel: Abo A kostet $30 + 2x$ Fr., Abo B kostet $12 + 5x$ Fr. ($x$ = Anzahl GB).",
+         "Wann ist A billiger? Du schreibst $30 + 2x < 12 + 5x$. Du ziehst $2x$ und $12$ ab: $18 < 3x$. Dann teilst du durch die positive Zahl $3$."
+        ],
+        "challenge": {
+         "prompt": "Ab welcher Grenze $g$ ist A billiger ($x > g$)? Gib $g$ ein.",
+         "options": [],
+         "answer": -1,
+         "explain": "$18 < 3x \\quad | :3$ ergibt $6 < x$, also $x > 6$. Probe mit $x = 7$: A kostet $44$ Fr., B $47$ Fr.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "6"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Tür 6: Seiten tauschen",
+        "narration": [
+         "Bei $3x + 2 \\ge 5x + 8$ ziehst du $3x$ und $8$ ab: $-6 \\ge 2x$. Teilen durch $2$ gibt $-3 \\ge x$.",
+         "Du willst $x$ links haben. Beim Tauschen der Seiten dreht das Zeichen."
+        ],
+        "challenge": {
+         "prompt": "Wie lautet $-3 \\ge x$ mit $x$ links?",
+         "options": [
+          "$x \\le -3$",
+          "$x \\ge -3$",
+          "$x \\le 3$"
+         ],
+         "answer": 0,
+         "explain": "$T_1 \\ge T_2$ ist gleichwertig zu $T_2 \\le T_1$. Also $x \\le -3$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ungleichung",
+       "definition": "Zwei Terme, verbunden durch $<$, $>$, $\\le$ oder $\\ge$ (manchmal auch $\\ne$)."
+      },
+      {
+       "term": "Lineare Ungleichung",
+       "definition": "Ungleichung, die sich auf die Form $ax + b < 0$ (oder mit $>$, $\\le$, $\\ge$) mit $a \\ne 0$ bringen lässt."
+      },
+      {
+       "term": "Lösungsmenge",
+       "definition": "Alle Zahlen aus der Grundmenge, die beim Einsetzen eine wahre Aussage ergeben."
+      },
+      {
+       "term": "Äquivalenzumformung",
+       "definition": "Umformung, die die Lösungsmenge nicht verändert."
+      },
+      {
+       "term": "Umdrehen des Zeichens",
+       "definition": "Aus $<$ wird $>$ und aus $\\le$ wird $\\ge$ (und umgekehrt), nötig bei Multiplikation oder Division mit einer negativen Zahl."
+      },
+      {
+       "term": "Umkehrbarkeit",
+       "definition": "Seiten vertauschen: $T_1 \\le T_2$ ist gleichwertig zu $T_2 \\ge T_1$."
+      },
+      {
+       "term": "Zahlenstrahl",
+       "definition": "Darstellung der Lösungsmenge als Bereich auf der Zahlengeraden."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Addiert man auf beiden Seiten dieselbe Zahl, bleibt das Ungleichheitszeichen gleich.",
+       "isTrue": true,
+       "explain": "Addieren und Subtrahieren ändern die Richtung nie."
+      },
+      {
+       "statement": "Teilt man durch eine negative Zahl, dreht das Zeichen um.",
+       "isTrue": true,
+       "explain": "Zum Beispiel $-3x < 12$ wird zu $x > -4$."
+      },
+      {
+       "statement": "Multipliziert man mit einer positiven Zahl, dreht das Zeichen um.",
+       "isTrue": false,
+       "explain": "Bei positiven Faktoren bleibt das Zeichen."
+      },
+      {
+       "statement": "Subtrahiert man auf beiden Seiten $4x$, dreht das Zeichen um.",
+       "isTrue": false,
+       "explain": "Subtrahieren eines Terms ist erlaubt und lässt das Zeichen stehen."
+      },
+      {
+       "statement": "$-3 \\ge x$ bedeutet dasselbe wie $x \\le -3$.",
+       "isTrue": true,
+       "explain": "Beim Vertauschen der Seiten dreht das Zeichen."
+      },
+      {
+       "statement": "$-3 \\ge x$ bedeutet dasselbe wie $x \\ge -3$.",
+       "isTrue": false,
+       "explain": "Richtig wäre $x \\le -3$."
+      },
+      {
+       "statement": "Aus $T_1 < T_2$ folgt $-T_1 > -T_2$.",
+       "isTrue": true,
+       "explain": "Negieren heisst mit $-1$ multiplizieren, also dreht das Zeichen."
+      },
+      {
+       "statement": "Eine lineare Ungleichung hat immer genau eine Lösung.",
+       "isTrue": false,
+       "explain": "Meist ist die Lösungsmenge ein ganzer Bereich, z. B. alle $x > -4$."
+      },
+      {
+       "statement": "Die Lösung von $-4x \\le 10$ ist $x \\ge -\\frac{5}{2}$.",
+       "isTrue": true,
+       "explain": "Teilen durch $-4$ dreht $\\le$ zu $\\ge$; $10 : (-4) = -\\frac{5}{2}$."
+      },
+      {
+       "statement": "Die Lösung von $5x < 4x + 7$ ist $x > 7$.",
+       "isTrue": false,
+       "explain": "Nach $| -4x$ steht $x < 7$; das Zeichen bleibt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist die Lösung von $x - 5 > 3$?",
+       "options": [
+        "$x > -2$",
+        "$x > 8$",
+        "$x < 8$",
+        "$x > 15$"
+       ],
+       "answer": 1,
+       "explain": "$| +5$: $x > 8$."
+      },
+      {
+       "question": "Bei welcher Umformung dreht das Zeichen um?",
+       "options": [
+        "$| +7$",
+        "$| \\cdot 3$",
+        "$| :(-2)$",
+        "$| -2x$"
+       ],
+       "answer": 2,
+       "explain": "Nur bei Multiplikation oder Division mit einer negativen Zahl."
+      },
+      {
+       "question": "Löse $4x \\le 20$.",
+       "options": [
+        "$x \\ge 5$",
+        "$x \\le 16$",
+        "$x \\le 80$",
+        "$x \\le 5$"
+       ],
+       "answer": 3,
+       "explain": "Durch die positive Zahl $4$ teilen: $x \\le 5$."
+      },
+      {
+       "question": "Löse $-3x < 12$.",
+       "options": [
+        "$x > -4$",
+        "$x < -4$",
+        "$x > 4$",
+        "$x < 4$"
+       ],
+       "answer": 0,
+       "explain": "$| :(-3)$, Zeichen dreht: $x > -4$."
+      },
+      {
+       "question": "Welche Zahl gehört zur Lösungsmenge von $x < 7$?",
+       "options": [
+        "$7$",
+        "$6{,}5$",
+        "$8$",
+        "$10$"
+       ],
+       "answer": 1,
+       "explain": "$6{,}5 < 7$ ist wahr; $7 < 7$ ist falsch."
+      },
+      {
+       "question": "Was bedeutet $2 < x$ mit $x$ links?",
+       "options": [
+        "$x < 2$",
+        "$x \\le 2$",
+        "$x > 2$",
+        "$x \\ge -2$"
+       ],
+       "answer": 2,
+       "explain": "Seiten tauschen dreht das Zeichen: $x > 2$."
+      },
+      {
+       "question": "Welche Form hat eine lineare Ungleichung?",
+       "options": [
+        "$ax^2 + b < 0$",
+        "$ax + b < 0$ mit $a \\ne 0$",
+        "$ax + b = 0$",
+        "$\\frac{a}{x} < b$"
+       ],
+       "answer": 1,
+       "explain": "Linear heisst: $x$ kommt nur in der ersten Potenz vor."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Teilt man eine Ungleichung durch eine negative Zahl, muss man das Zeichen ___.",
+       "answer": "umdrehen",
+       "hint": "Aus $<$ wird $>$."
+      },
+      {
+       "sentence": "Die Menge aller Zahlen, die eine Ungleichung erfüllen, heisst ___.",
+       "answer": "Lösungsmenge",
+       "hint": "Abgekürzt $L$."
+      },
+      {
+       "sentence": "Aus $-2x \\ge 10$ folgt $x \\le$ ___.",
+       "answer": "-5",
+       "hint": "$10 : (-2)$"
+      },
+      {
+       "sentence": "Beim Vertauschen der Seiten wird aus $\\le$ das Zeichen ___.",
+       "answer": "≥",
+       "hint": "Gegenrichtung."
+      },
+      {
+       "sentence": "Multipliziert man mit einer ___ Zahl, bleibt das Zeichen gleich.",
+       "answer": "positiven",
+       "hint": "Das Gegenteil von negativ."
+      },
+      {
+       "sentence": "Die Lösungsmenge stellt man oft auf dem ___ dar.",
+       "answer": "Zahlenstrahl",
+       "hint": "Eine Gerade mit Zahlen."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Bringe die Schritte zum Lösen von $-8x - 2 \\le 2(4 - 2x)$ in die richtige Reihenfolge.",
+       "items": [
+        "Klammer auflösen: $-8x - 2 \\le 8 - 4x$",
+        "$4x$ addieren: $-4x - 2 \\le 8$",
+        "$2$ addieren: $-4x \\le 10$",
+        "Durch $-4$ teilen und Zeichen umdrehen: $x \\ge -\\frac{5}{2}$"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Löse $2(3 - x) > 4x - 6$.",
+       "options": [
+        "$x > 2$",
+        "$x < -2$",
+        "$x < 2$",
+        "$x > -2$"
+       ],
+       "answer": 2,
+       "explain": "$6 - 2x > 4x - 6$, also $12 > 6x$, also $2 > x$, d. h. $x < 2$."
+      },
+      {
+       "question": "Löse $-5x + 3 \\le -12$.",
+       "options": [
+        "$x \\ge 3$",
+        "$x \\le 3$",
+        "$x \\ge -3$",
+        "$x \\le -3$"
+       ],
+       "answer": 0,
+       "explain": "$-5x \\le -15 \\quad | :(-5)$, Zeichen dreht: $x \\ge 3$."
+      },
+      {
+       "question": "Löse $-\\frac{x}{2} > 4$.",
+       "options": [
+        "$x > -8$",
+        "$x < -2$",
+        "$x > 8$",
+        "$x < -8$"
+       ],
+       "answer": 3,
+       "explain": "$| \\cdot (-2)$, Zeichen dreht: $x < -8$."
+      },
+      {
+       "question": "Löse $3x + 2 \\ge 5x + 8$.",
+       "options": [
+        "$x \\ge -3$",
+        "$x \\le -3$",
+        "$x \\le 3$",
+        "$x \\ge 3$"
+       ],
+       "answer": 1,
+       "explain": "$-6 \\ge 2x$, also $-3 \\ge x$, d. h. $x \\le -3$."
+      },
+      {
+       "question": "Welche Zahl erfüllt $7 - x < 2x + 1$?",
+       "options": [
+        "$0$",
+        "$2$",
+        "$-5$",
+        "$3$"
+       ],
+       "answer": 3,
+       "explain": "$6 < 3x$, also $x > 2$. Nur $3$ ist grösser als $2$."
+      },
+      {
+       "question": "Welches ist die kleinste ganze Zahl, die $4x - 7 > 2x + 4$ erfüllt?",
+       "options": [
+        "$5$",
+        "$6$",
+        "$11$",
+        "$-5$"
+       ],
+       "answer": 1,
+       "explain": "$2x > 11$, also $x > 5{,}5$. Die kleinste ganze Zahl darüber ist $6$."
+      },
+      {
+       "question": "Löse $6(4x - 19) + 95 > -31 + 18x - 2$.",
+       "options": [
+        "$x > -\\frac{7}{3}$",
+        "$x < -\\frac{7}{3}$",
+        "$x > \\frac{7}{3}$",
+        "$x > -\\frac{7}{6}$"
+       ],
+       "answer": 0,
+       "explain": "$24x - 19 > 18x - 33$, also $6x > -14$, also $x > -\\frac{7}{3}$."
+      },
+      {
+       "question": "Taxi A kostet $5 + 3x$ Fr., Taxi B $11 + 2x$ Fr. ($x$ in km). Wann ist A billiger?",
+       "options": [
+        "$x > 6$",
+        "$x < 16$",
+        "$x < 6$",
+        "$x > 16$"
+       ],
+       "answer": 2,
+       "explain": "$5 + 3x < 11 + 2x$ ergibt $x < 6$."
+      },
+      {
+       "question": "Jemand löst $-4x \\le 10$ und erhält $x \\le -\\frac{5}{2}$. Was stimmt?",
+       "options": [
+        "Alles richtig.",
+        "Richtig ist $x \\ge -\\frac{5}{2}$.",
+        "Richtig ist $x \\ge \\frac{5}{2}$.",
+        "Richtig ist $x \\le \\frac{5}{2}$."
+       ],
+       "answer": 1,
+       "explain": "Beim Teilen durch $-4$ wurde vergessen, das Zeichen umzudrehen. Probe: $x = 0$ erfüllt $0 \\le 10$."
+      },
+      {
+       "question": "Wie viele natürliche Zahlen $x \\ge 1$ erfüllen $2x - 3 < 9$?",
+       "options": [
+        "$6$",
+        "$4$",
+        "$12$",
+        "$5$"
+       ],
+       "answer": 3,
+       "explain": "$2x < 12$, also $x < 6$: das sind $1, 2, 3, 4, 5$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Addition/Subtraktion",
+        "latex": "a < b \\iff a + c < b + c",
+        "explain": "Auf beiden Seiten dieselbe Zahl oder denselben Term addieren oder abziehen, das Zeichen bleibt."
+       },
+       {
+        "name": "Multiplikation mit positiver Zahl",
+        "latex": "a < b,\\ c > 0 \\iff a \\cdot c < b \\cdot c",
+        "explain": "Mit einer positiven Zahl multiplizieren oder dividieren, das Zeichen bleibt."
+       },
+       {
+        "name": "Multiplikation mit negativer Zahl",
+        "latex": "a < b,\\ c < 0 \\iff a \\cdot c > b \\cdot c",
+        "explain": "Mit einer negativen Zahl multiplizieren oder dividieren, das Zeichen dreht um."
+       },
+       {
+        "name": "Seitentausch",
+        "latex": "T_1 \\le T_2 \\iff T_2 \\ge T_1",
+        "explain": "Wenn du die Seiten vertauschst, dreht das Zeichen."
+       },
+       {
+        "name": "Lösungsmenge",
+        "latex": "L = \\{x \\in \\mathbb{R} \\mid x > g\\}",
+        "explain": "So schreibst du das Ergebnis als Menge."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Nur abziehen",
+        "problem": "Löse $5x < 4x + 7$.",
+        "result": "$x < 7$, $L = \\{x \\mid x < 7\\}$",
+        "steps": [
+         {
+          "explain": "Alle $x$-Terme nach links: $4x$ abziehen; das Zeichen bleibt.",
+          "work": "5x - 4x < 4x + 7 - 4x",
+          "check": {
+           "prompt": "Welche Zahl steht nach dem Abziehen rechts?",
+           "kind": "number",
+           "exprs": [
+            "7"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zusammenfassen.",
+          "work": "x < 7",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $x = 0$: $0 < 7$ ist wahr, und $0 < 7$ liegt im Bereich.",
+          "work": "5 \\cdot 0 < 4 \\cdot 0 + 7",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Teilen durch eine negative Zahl",
+        "problem": "Löse $-3x < 12$.",
+        "result": "$x > -4$",
+        "steps": [
+         {
+          "explain": "Durch $-3$ teilen; weil $-3$ negativ ist, dreht $<$ zu $>$.",
+          "work": "-3x < 12 \\quad | :(-3)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ergebnis berechnen.",
+          "work": "x > -4",
+          "check": {
+           "prompt": "Welche Grenze $g$ hat die Lösung $x > g$?",
+           "kind": "number",
+           "exprs": [
+            "-4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $x = 0$ (liegt über $-4$): $-3 \\cdot 0 = 0 < 12$ stimmt.",
+          "work": "0 < 12",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Seiten tauschen",
+        "problem": "Löse $3x + 2 \\ge 5x + 8$.",
+        "result": "$x \\le -3$",
+        "steps": [
+         {
+          "explain": "$3x$ abziehen.",
+          "work": "2 \\ge 2x + 8",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$8$ abziehen.",
+          "work": "-6 \\ge 2x",
+          "check": {
+           "prompt": "Welche Zahl steht nun links?",
+           "kind": "number",
+           "exprs": [
+            "-6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch die positive Zahl $2$ teilen; das Zeichen bleibt.",
+          "work": "-3 \\ge x",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Seiten tauschen; das Zeichen dreht.",
+          "work": "x \\le -3",
+          "check": {
+           "prompt": "Welche Grenze $g$ hat die Lösung $x \\le g$?",
+           "kind": "number",
+           "exprs": [
+            "-3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $x = -4$: links $-10$, rechts $-12$; $-10 \\ge -12$ stimmt.",
+          "work": "3(-4) + 2 = -10 \\ge -12 = 5(-4) + 8",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Klammer und negativer Faktor",
+        "problem": "Löse $-8x - 2 \\le 2(4 - 2x)$.",
+        "result": "$x \\ge -\\frac{5}{2}$, $L = \\{x \\mid x \\ge -\\frac{5}{2}\\}$",
+        "steps": [
+         {
+          "explain": "Klammer auflösen.",
+          "work": "-8x - 2 \\le 8 - 4x",
+          "check": {
+           "prompt": "Welche Zahl steht nach dem Auflösen rechts ohne $x$?",
+           "kind": "number",
+           "exprs": [
+            "8"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$4x$ addieren.",
+          "work": "-4x - 2 \\le 8",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$2$ addieren.",
+          "work": "-4x \\le 10",
+          "check": {
+           "prompt": "Welche Zahl steht rechts?",
+           "kind": "number",
+           "exprs": [
+            "10"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch $-4$ teilen; das Zeichen dreht zu $\\ge$.",
+          "work": "x \\ge -\\frac{5}{2}",
+          "check": {
+           "prompt": "Welche Grenze $g$ hat die Lösung $x \\ge g$?",
+           "kind": "number",
+           "exprs": [
+            "-5/2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $x = 0$: $-2 \\le 8$ stimmt.",
+          "work": "-8 \\cdot 0 - 2 \\le 2(4 - 0)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Matura-Niveau: mehrere Schritte",
+        "problem": "Löse $6(4x - 19) + 95 > -31 + 18x - 2$.",
+        "result": "$x > -\\frac{7}{3}$",
+        "steps": [
+         {
+          "explain": "Klammer auflösen.",
+          "work": "24x - 114 + 95 > -31 + 18x - 2",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beide Seiten zusammenfassen.",
+          "work": "24x - 19 > 18x - 33",
+          "check": {
+           "prompt": "Welche Zahl ohne $x$ steht rechts?",
+           "kind": "number",
+           "exprs": [
+            "-33"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$18x$ abziehen.",
+          "work": "6x - 19 > -33",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$19$ addieren.",
+          "work": "6x > -14",
+          "check": {
+           "prompt": "Welche Zahl steht rechts?",
+           "kind": "number",
+           "exprs": [
+            "-14"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Durch die positive Zahl $6$ teilen; das Zeichen bleibt.",
+          "work": "x > -\\frac{7}{3}",
+          "check": {
+           "prompt": "Welche Grenze $g$ hat die Lösung $x > g$?",
+           "kind": "number",
+           "exprs": [
+            "-7/3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe mit $x = 0$: links $-19$, rechts $-33$; $-19 > -33$ stimmt.",
+          "work": "-19 > -33",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Zahl wegschaffen",
+        "skill": "Addieren/Subtrahieren",
+        "difficulty": 1,
+        "text": "Löse $ x {b:+} < {c} $.",
+        "params": [
+         {
+          "name": "b",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "g",
+          "expr": "c-b"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x <",
+          "kind": "number",
+          "exprs": [
+           "g"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Rechne auf beiden Seiten ${=-b:+}$.",
+        "steps": [
+         "$ x {b:+} < {c} \\quad | {=-b:+} $",
+         "Addieren oder Subtrahieren ändert das Zeichen nicht.",
+         "$ x < {g} $"
+        ]
+       },
+       {
+        "title": "Durch positive Zahl teilen",
+        "id": "t2",
+        "skill": "Positiver Faktor",
+        "difficulty": 1,
+        "text": "Löse $ {a}x > {c} $.",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "c",
+          "expr": "a*k"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x >",
+          "kind": "number",
+          "exprs": [
+           "k"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Teile durch ${a}$. Die Zahl ist positiv.",
+        "steps": [
+         "$ {a}x > {c} \\quad | :{a} $",
+         "${a}$ ist positiv, das Zeichen bleibt.",
+         "$ x > {k} $"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Durch negative Zahl teilen",
+        "skill": "Zeichen umdrehen",
+        "difficulty": 1,
+        "text": "Löse $ {a}x \\le {c} $.",
+        "params": [
+         {
+          "name": "a",
+          "min": -9,
+          "max": -2,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "c",
+          "expr": "a*k"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x ≥",
+          "kind": "number",
+          "exprs": [
+           "k"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Teile durch ${a}$. Achtung: die Zahl ist negativ.",
+        "steps": [
+         "$ {a}x \\le {c} \\quad | :({a}) $",
+         "${a}$ ist negativ, also dreht $\\le$ zu $\\ge$.",
+         "$ x \\ge {k} $"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "x auf beiden Seiten (positiv)",
+        "skill": "x-Terme sammeln",
+        "difficulty": 2,
+        "text": "Löse $ {a}x {b:+} > {c:c}x {d:+} $.",
+        "params": [
+         {
+          "name": "a",
+          "min": 3,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "c",
+          "min": 1,
+          "max": 7,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "k",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "m",
+          "expr": "a-c"
+         },
+         {
+          "name": "d",
+          "expr": "b+(a-c)*k"
+         }
+        ],
+        "constraints": [
+         "a - c >= 2",
+         "d != 0"
+        ],
+        "answers": [
+         {
+          "label": "x >",
+          "kind": "number",
+          "exprs": [
+           "k"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Rechne zuerst $| {=-c:c+}x$.",
+        "steps": [
+         "$ {a}x {b:+} > {c:c}x {d:+} \\quad | {=-c:c+}x $",
+         "$ {m}x {b:+} > {d} \\quad | {=-b:+} $",
+         "$ {m}x > {=d-b} \\quad | :{m} $",
+         "${m}$ ist positiv, das Zeichen bleibt: $ x > {k} $"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "x auf beiden Seiten (negativ)",
+        "skill": "x-Terme sammeln, Zeichen umdrehen",
+        "difficulty": 2,
+        "text": "Löse $ {a:c}x {b:+} > {c}x {d:+} $.",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 7,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "c",
+          "min": 3,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "k",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "m",
+          "expr": "a-c"
+         },
+         {
+          "name": "d",
+          "expr": "b+(a-c)*k"
+         }
+        ],
+        "constraints": [
+         "c - a >= 2",
+         "d != 0"
+        ],
+        "answers": [
+         {
+          "label": "x <",
+          "kind": "number",
+          "exprs": [
+           "k"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Rechne zuerst $| -{c}x$. Am Schluss teilst du durch eine negative Zahl.",
+        "steps": [
+         "$ {a:c}x {b:+} > {c}x {d:+} \\quad | -{c}x $",
+         "$ {m}x {b:+} > {d} \\quad | {=-b:+} $",
+         "$ {m}x > {=d-b} \\quad | :({m}) $",
+         "${m}$ ist negativ, also dreht $>$ zu $<$: $ x < {k} $"
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Mit Klammer",
+        "skill": "Klammer auflösen, sammeln, umdrehen",
+        "difficulty": 3,
+        "text": "Löse $ {p}(x {q:+}) \\ge {r}x {s:+} $.",
+        "params": [
+         {
+          "name": "p",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "r",
+          "min": 3,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "k",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "pq",
+          "expr": "p*q"
+         },
+         {
+          "name": "m",
+          "expr": "p-r"
+         },
+         {
+          "name": "s",
+          "expr": "(p-r)*k+p*q"
+         }
+        ],
+        "constraints": [
+         "p < r",
+         "s != 0"
+        ],
+        "answers": [
+         {
+          "label": "x ≤",
+          "kind": "number",
+          "exprs": [
+           "k"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Löse zuerst die Klammer auf: ${p}x {pq:+}$.",
+        "steps": [
+         "Klammer auflösen: $ {p}x {pq:+} \\ge {r}x {s:+} \\quad | -{r}x $",
+         "$ {m}x {pq:+} \\ge {s} \\quad | {=-pq:+} $",
+         "$ {m}x \\ge {=s-pq} \\quad | :({m}) $",
+         "${m}$ ist negativ, also dreht $\\ge$ zu $\\le$: $ x \\le {k} $"
+        ]
+       },
+       {
+        "id": "t7",
+        "title": "Grenze als Bruch",
+        "skill": "Teilen mit Bruch-Ergebnis",
+        "difficulty": 2,
+        "text": "Löse $ {a}x {b:+} < {c} $. Gib die Grenze als Bruch oder Dezimalzahl an.",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "e",
+          "expr": "c-b"
+         },
+         {
+          "name": "g",
+          "expr": "(c-b)/a"
+         }
+        ],
+        "constraints": [
+         "e != 0"
+        ],
+        "answers": [
+         {
+          "label": "x <",
+          "kind": "number",
+          "exprs": [
+           "g"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Bringe zuerst ${b}$ auf die rechte Seite.",
+        "steps": [
+         "$ {a}x {b:+} < {c} \\quad | {=-b:+} $",
+         "$ {a}x < {e} \\quad | :{a} $",
+         "${a}$ ist positiv, das Zeichen bleibt: $ x < {g:frac} $"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

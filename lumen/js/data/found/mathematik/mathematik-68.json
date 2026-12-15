@@ -1,0 +1,2161 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Mittelpunkt, Schwerpunkt und Betrag eines Vektors",
+  "emoji": "📐",
+  "summary": "Koordinaten des Streckenmittelpunkts und des Dreiecksschwerpunkts berechnen (2D und 3D, auch mit Ortsvektoren) und die Länge (Norm) eines Vektors bestimmen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Schwerpunkt eines Dreiecks (Lernhelfer Schülerlexikon Mathematik Abitur)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/mathematik-abitur/artikel/schwerpunkt-eines-dreiecks"
+   },
+   {
+    "kind": "url",
+    "name": "Schwerpunkt Dreieck • Erklärung, Formel (Studyflix)",
+    "url": "https://studyflix.de/mathematik/schwerpunkt-dreieck-5642"
+   },
+   {
+    "kind": "url",
+    "name": "Betrag eines Vektors • Erklärung & Beispiele (Studyflix)",
+    "url": "https://studyflix.de/mathematik/betrag-eines-vektors-2250"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Mittelpunkt, Schwerpunkt, Norm",
+   "blocks": [
+    {
+     "title": "Mittelpunkt einer Strecke und Schwerpunkt eines Dreiecks",
+     "emoji": "⚖️",
+     "lernziele": [
+      "mathematik-68"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Schwerpunkt eines Dreiecks: Teilverhältnis, Mittelpunkt, Schwerpunkt, Beispiele"
+      },
+      {
+       "source": 2,
+       "location": "Schwerpunkt Dreieck: Definition, Formeln, Beispiel A(0|0), B(7|1), C(5|5)"
+      }
+     ],
+     "overview": [
+      "Der **Mittelpunkt** einer Strecke liegt genau in der Mitte. Seine Koordinaten sind die Mittelwerte der Koordinaten der beiden Endpunkte.",
+      "Der **Schwerpunkt** eines Dreiecks ist der Schnittpunkt der Seitenhalbierenden. Seine Koordinaten sind die Mittelwerte der drei Eckpunkt-Koordinaten: Summe durch 3.",
+      "Beides funktioniert gleich in der Ebene und im Raum. Im Raum rechnest du zusätzlich die $z$-Koordinate."
+     ],
+     "intro": {
+      "hook": "Ein Karton-Dreieck balanciert auf genau einem Punkt auf deiner Fingerspitze. Diesen Punkt kannst du ohne Ausprobieren berechnen.",
+      "why": "Mittelpunkt und Schwerpunkt sind Standard-Teilaufgaben in der vektoriellen Geometrie. Mit dem Mittelwert-Trick hast du sie in Sekunden.",
+      "goals": [
+       "Du kannst den Mittelpunkt einer Strecke in 2D und 3D berechnen.",
+       "Du kannst den Schwerpunkt eines Dreiecks in 2D und 3D berechnen.",
+       "Du kannst beide Formeln mit Ortsvektoren schreiben.",
+       "Du weisst, dass der Schwerpunkt jede Seitenhalbierende im Verhältnis $2:1$ teilt."
+      ]
+     },
+     "keyPoints": [
+      "Mittelpunkt: $M\\left(\\frac{x_A+x_B}{2} \\,\\middle|\\, \\frac{y_A+y_B}{2}\\right)$, im Raum zusätzlich $\\frac{z_A+z_B}{2}$.",
+      "Als Ortsvektor: $\\vec m = \\frac{1}{2}(\\vec a + \\vec b)$.",
+      "Der Mittelpunkt teilt die Strecke im Verhältnis $1:1$ (Teilverhältnis $\\lambda = 1$).",
+      "Eine **Seitenhalbierende** verbindet die Mitte einer Seite mit der gegenüberliegenden Ecke.",
+      "Der Schwerpunkt $S$ ist der Schnittpunkt der Seitenhalbierenden.",
+      "Schwerpunkt: $S\\left(\\frac{x_A+x_B+x_C}{3} \\,\\middle|\\, \\frac{y_A+y_B+y_C}{3}\\right)$, als Ortsvektor $\\vec s = \\frac{1}{3}(\\vec a+\\vec b+\\vec c)$.",
+      "$S$ teilt jede Seitenhalbierende im Verhältnis $2:1$, von der Ecke aus gemessen. Das längere Stück liegt bei der Ecke."
+     ],
+     "examples": [
+      {
+       "concept": "Mittelpunkt in 2D",
+       "example": "$A(0|0)$, $B(7|1)$: $M_{AB} = \\left(\\frac{0+7}{2}\\,\\middle|\\,\\frac{0+1}{2}\\right) = (3.5\\,|\\,0.5)$."
+      },
+      {
+       "concept": "Weitere Seitenmitten",
+       "example": "Mit $C(5|5)$: Mitte von $BC$ ist $(6|3)$, Mitte von $AC$ ist $(2.5\\,|\\,2.5)$."
+      },
+      {
+       "concept": "Schwerpunkt in 2D",
+       "example": "$A(0|0)$, $B(7|1)$, $C(5|5)$: $S = \\left(\\frac{12}{3}\\,\\middle|\\,\\frac{6}{3}\\right) = (4|2)$."
+      },
+      {
+       "concept": "Schwerpunkt in 3D",
+       "example": "$P_1(4|2|-5)$, $P_2(3|-1|2)$, $P_3(2|2|0)$: $S = (3|1|-1)$."
+      },
+      {
+       "concept": "Schwerpunkt mit Brüchen",
+       "example": "$P_1(2|1|0)$, $P_2(1|0|1)$, $P_3(0|1|3)$: $S = \\left(1\\,\\middle|\\,\\frac{2}{3}\\,\\middle|\\,\\frac{4}{3}\\right)$."
+      },
+      {
+       "concept": "Ortsvektor-Schreibweise",
+       "example": "$\\vec m = \\frac{1}{2}(\\vec p_1+\\vec p_2)$ ist dieselbe Rechnung wie die Koordinatenformel, nur kompakt geschrieben."
+      }
+     ],
+     "story": {
+      "title": "Das Balance-Rätsel im Werkraum",
+      "setting": "Du baust im Werkraum ein Mobile aus Karton-Dreiecken. Jedes Dreieck soll an einem einzigen Faden waagrecht hängen.",
+      "ending": "Alle Dreiecke hängen waagrecht. Du hast keinen Punkt ausprobiert, nur Mittelwerte gerechnet.",
+      "scenes": [
+       {
+        "heading": "Die erste Seitenmitte",
+        "narration": [
+         "Dein erstes Dreieck hat die Ecken $A(0|0)$, $B(7|1)$ und $C(5|5)$. Zuerst brauchst du die Mitte der Seite $AB$.",
+         "Mittelpunkt heisst: jede Koordinate mitteln. $\\frac{0+7}{2}=3.5$ und $\\frac{0+1}{2}=0.5$. Also $M_{AB}=(3.5\\,|\\,0.5)$."
+        ],
+        "challenge": {
+         "prompt": "Berechne die $x$-Koordinate der Mitte von $BC$ mit $B(7|1)$ und $C(5|5)$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\frac{7+5}{2} = 6$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "6"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Seitenhalbierende",
+        "narration": [
+         "Du ziehst eine Linie von der Seitenmitte zur gegenüberliegenden Ecke. Das ist eine Seitenhalbierende.",
+         "Zwei Seitenhalbierende reichen. Ihr Schnittpunkt ist der Schwerpunkt. Die dritte dient nur zur Kontrolle."
+        ],
+        "challenge": {
+         "prompt": "Was ist der Schwerpunkt eines Dreiecks?",
+         "options": [
+          "Der Schnittpunkt der Seitenhalbierenden",
+          "Der Schnittpunkt der Winkelhalbierenden in jedem Dreieck",
+          "Die Mitte der längsten Seite"
+         ],
+         "answer": 0,
+         "explain": "Der Schwerpunkt ist der Schnittpunkt der Seitenhalbierenden.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Rechen-Trick",
+        "narration": [
+         "Konstruieren dauert. Rechnen geht schneller: Summe der drei $x$-Werte durch 3, Summe der drei $y$-Werte durch 3.",
+         "Für $A(0|0)$, $B(7|1)$, $C(5|5)$: $x_S=\\frac{0+7+5}{3}=4$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $y_S$ für $A(0|0)$, $B(7|1)$, $C(5|5)$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\frac{0+1+5}{3} = 2$. Also $S(4|2)$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "2"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Ab in die dritte Dimension",
+        "narration": [
+         "Ein Dreieck hängt schräg im Raum: $P_1(4|2|-5)$, $P_2(3|-1|2)$, $P_3(2|2|0)$.",
+         "Im Raum mittelst du auch die $z$-Werte. $x_S = \\frac{4+3+2}{3}=3$, $y_S=\\frac{2-1+2}{3}=1$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $z_S$ für dieses Dreieck.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\frac{-5+2+0}{3} = -1$. Also $S(3|1|-1)$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-1"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wo hängt der Faden?",
+        "narration": [
+         "Deine Kollegin fragt: Liegt $S$ in der Mitte der Seitenhalbierenden?",
+         "Nein. $S$ teilt jede Seitenhalbierende im Verhältnis $2:1$, von der Ecke aus. Das Stück zur Ecke ist doppelt so lang wie das Stück zur Seitenmitte."
+        ],
+        "challenge": {
+         "prompt": "Eine Seitenhalbierende ist $9$ cm lang. Wie weit ist $S$ von der Ecke entfernt?",
+         "options": [
+          "$6$ cm",
+          "$4.5$ cm",
+          "$3$ cm"
+         ],
+         "answer": 0,
+         "explain": "Verhältnis $2:1$ ab der Ecke: $\\frac{2}{3}\\cdot 9 = 6$ cm.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Kompakt mit Vektoren",
+        "narration": [
+         "Im Heft schreibst du es mit Ortsvektoren: $\\vec m=\\frac{1}{2}(\\vec a+\\vec b)$ und $\\vec s=\\frac{1}{3}(\\vec a+\\vec b+\\vec c)$.",
+         "Das ist dieselbe Rechnung, nur für alle Koordinaten in einem Schritt."
+        ],
+        "challenge": {
+         "prompt": "Welche Formel liefert den Ortsvektor des Schwerpunkts?",
+         "options": [
+          "$\\vec s=\\frac{1}{3}(\\vec a+\\vec b+\\vec c)$",
+          "$\\vec s=\\frac{1}{2}(\\vec a+\\vec b+\\vec c)$",
+          "$\\vec s=\\vec a+\\vec b+\\vec c$"
+         ],
+         "answer": 0,
+         "explain": "Drei Punkte, also Summe durch 3.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Mittelpunkt einer Strecke",
+       "definition": "Punkt, der die Strecke im Verhältnis $1:1$ teilt; Koordinaten = Mittelwerte der Endpunkt-Koordinaten."
+      },
+      {
+       "term": "Teilverhältnis $\\lambda$",
+       "definition": "$\\lambda = \\overline{P_1T} : \\overline{TP_2}$; $\\lambda>0$: $T$ liegt zwischen $P_1$ und $P_2$; $\\lambda=1$: $T$ ist der Mittelpunkt."
+      },
+      {
+       "term": "Seitenhalbierende",
+       "definition": "Strecke von der Mitte einer Dreiecksseite zur gegenüberliegenden Ecke."
+      },
+      {
+       "term": "Schwerpunkt",
+       "definition": "Schnittpunkt der Seitenhalbierenden; Gleichgewichtspunkt des Dreiecks."
+      },
+      {
+       "term": "Ortsvektor",
+       "definition": "Vektor vom Ursprung zu einem Punkt; $\\vec p$ gehört zum Punkt $P$."
+      },
+      {
+       "term": "Verhältnis $2:1$",
+       "definition": "So teilt der Schwerpunkt jede Seitenhalbierende, von der Ecke aus gemessen."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Der Schwerpunkt ist der Schnittpunkt der Seitenhalbierenden.",
+       "isTrue": true,
+       "explain": "Genau so ist er definiert."
+      },
+      {
+       "statement": "Für den Schwerpunkt teilt man die Koordinatensumme durch 2.",
+       "isTrue": false,
+       "explain": "Drei Eckpunkte, also durch 3. Durch 2 gilt beim Mittelpunkt."
+      },
+      {
+       "statement": "Der Schwerpunkt teilt jede Seitenhalbierende im Verhältnis $2:1$ von der Ecke aus.",
+       "isTrue": true,
+       "explain": "Das längere Stück liegt bei der Ecke."
+      },
+      {
+       "statement": "Der Schwerpunkt liegt genau in der Mitte jeder Seitenhalbierenden.",
+       "isTrue": false,
+       "explain": "Er teilt sie $2:1$, nicht $1:1$."
+      },
+      {
+       "statement": "Im Raum gilt für den Mittelpunkt auch $z_M=\\frac{z_A+z_B}{2}$.",
+       "isTrue": true,
+       "explain": "Jede Koordinate wird einzeln gemittelt."
+      },
+      {
+       "statement": "Das Teilverhältnis $\\lambda = 1$ beschreibt den Mittelpunkt.",
+       "isTrue": true,
+       "explain": "$1:1$ heisst: beide Teilstücke sind gleich lang."
+      },
+      {
+       "statement": "Zum Konstruieren des Schwerpunkts braucht man alle drei Seitenhalbierenden.",
+       "isTrue": false,
+       "explain": "Zwei reichen; die dritte dient nur zur Kontrolle."
+      },
+      {
+       "statement": "Der Schwerpunkt von $A(0|0)$, $B(7|1)$, $C(5|5)$ ist $(6|3)$.",
+       "isTrue": false,
+       "explain": "$(6|3)$ ist die Mitte von $BC$. Der Schwerpunkt ist $(4|2)$."
+      },
+      {
+       "statement": "$\\lambda < 0$ bedeutet, dass $T$ ausserhalb der Strecke liegt.",
+       "isTrue": true,
+       "explain": "Dann ist $T$ ein äusserer Teilpunkt."
+      },
+      {
+       "statement": "Der Mittelpunkt von $A(0|0)$ und $B(7|1)$ ist $(7|1)$.",
+       "isTrue": false,
+       "explain": "Man muss halbieren: $(3.5\\,|\\,0.5)$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Mittelpunkt von $A(2|8)$ und $B(6|-2)$?",
+       "options": [
+        "$(4|3)$",
+        "$(4|5)$",
+        "$(8|6)$",
+        "$(2|5)$"
+       ],
+       "answer": 0,
+       "explain": "$\\frac{2+6}{2}=4$, $\\frac{8-2}{2}=3$."
+      },
+      {
+       "question": "Was verbindet eine Seitenhalbierende?",
+       "options": [
+        "Zwei Ecken",
+        "Eine Seitenmitte mit der gegenüberliegenden Ecke",
+        "Zwei Seitenmitten",
+        "Eine Ecke mit dem Ursprung"
+       ],
+       "answer": 1,
+       "explain": "Sie läuft von der Mitte einer Seite zur gegenüberliegenden Ecke."
+      },
+      {
+       "question": "Schwerpunkt von $A(1|1)$, $B(5|2)$, $C(3|6)$?",
+       "options": [
+        "$(4.5\\,|\\,4.5)$",
+        "$(3|2)$",
+        "$(3|3)$",
+        "$(9|9)$"
+       ],
+       "answer": 2,
+       "explain": "$\\frac{1+5+3}{3}=3$, $\\frac{1+2+6}{3}=3$."
+      },
+      {
+       "question": "Welche Formel gibt den Mittelpunkt als Ortsvektor?",
+       "options": [
+        "$\\vec m=\\vec a+\\vec b$",
+        "$\\vec m=\\frac{1}{3}(\\vec a+\\vec b)$",
+        "$\\vec m=\\vec b-\\vec a$",
+        "$\\vec m=\\frac{1}{2}(\\vec a+\\vec b)$"
+       ],
+       "answer": 3,
+       "explain": "Halbe Summe der Ortsvektoren."
+      },
+      {
+       "question": "In welchem Verhältnis teilt $S$ eine Seitenhalbierende (ab Ecke)?",
+       "options": [
+        "$1:1$",
+        "$2:1$",
+        "$1:2$",
+        "$3:1$"
+       ],
+       "answer": 1,
+       "explain": "$2:1$ von der Ecke aus."
+      },
+      {
+       "question": "Schwerpunkt von $P_1(2|1|0)$, $P_2(1|0|1)$, $P_3(0|1|3)$?",
+       "options": [
+        "$\\left(1\\,\\middle|\\,\\frac{2}{3}\\,\\middle|\\,\\frac{4}{3}\\right)$",
+        "$(1|1|1)$",
+        "$\\left(\\frac{3}{2}\\,\\middle|\\,1\\,\\middle|\\,2\\right)$",
+        "$(3|2|4)$"
+       ],
+       "answer": 0,
+       "explain": "Summen $3$, $2$, $4$, jeweils durch 3."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Schwerpunkt ist der Schnittpunkt der ___.",
+       "answer": "Seitenhalbierenden",
+       "hint": "Linien von Seitenmitte zu Ecke"
+      },
+      {
+       "sentence": "Beim Schwerpunkt teilt man die Summe der Koordinaten durch ___.",
+       "answer": "3",
+       "hint": "Anzahl Eckpunkte"
+      },
+      {
+       "sentence": "Der Mittelpunkt teilt eine Strecke im Verhältnis ___.",
+       "answer": "1:1",
+       "hint": "Zwei gleich lange Teile"
+      },
+      {
+       "sentence": "Von der Ecke aus teilt der Schwerpunkt die Seitenhalbierende im Verhältnis ___.",
+       "answer": "2:1",
+       "hint": "Längeres Stück bei der Ecke"
+      },
+      {
+       "sentence": "Der Schwerpunkt von $A(0|0)$, $B(7|1)$, $C(5|5)$ hat die $x$-Koordinate ___.",
+       "answer": "4",
+       "hint": "$\\frac{0+7+5}{3}$"
+      },
+      {
+       "sentence": "Die Mitte von $B(7|1)$ und $C(5|5)$ hat die $y$-Koordinate ___.",
+       "answer": "3",
+       "hint": "$\\frac{1+5}{2}$"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Schwerpunkt konstruieren: richtige Reihenfolge",
+       "items": [
+        "Mitte einer ersten Seite bestimmen",
+        "Diese Mitte mit der gegenüberliegenden Ecke verbinden",
+        "Dasselbe für eine zweite Seite machen",
+        "Schnittpunkt der beiden Seitenhalbierenden markieren"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$M(3|-1|4)$ ist Mittelpunkt von $A(1|2|5)$ und $B$. Wie lautet $B$?",
+       "options": [
+        "$(5|-4|3)$",
+        "$(2|0.5|4.5)$",
+        "$(4|1|9)$",
+        "$(5|-3|3)$"
+       ],
+       "answer": 0,
+       "explain": "$\\vec b = 2\\vec m - \\vec a$: $(6-1\\,|\\,-2-2\\,|\\,8-5) = (5|-4|3)$."
+      },
+      {
+       "question": "Schwerpunkt von $A(-2|4|1)$, $B(5|0|-3)$, $C(0|2|5)$?",
+       "options": [
+        "$(1|3|1)$",
+        "$(1|2|1)$",
+        "$(3|6|3)$",
+        "$(1.5|3|1.5)$"
+       ],
+       "answer": 1,
+       "explain": "Summen $3$, $6$, $3$; durch 3: $(1|2|1)$."
+      },
+      {
+       "question": "$S(2|1)$ ist Schwerpunkt von $A(0|0)$, $B(4|-1)$ und $C$. Wie lautet $C$?",
+       "options": [
+        "$(2|2)$",
+        "$(6|3)$",
+        "$(2|4)$",
+        "$(6|4)$"
+       ],
+       "answer": 2,
+       "explain": "$\\vec c = 3\\vec s - \\vec a - \\vec b = (6-0-4\\,|\\,3-0+1) = (2|4)$. Probe: $\\frac{0+4+2}{3}=2$, $\\frac{0-1+4}{3}=1$."
+      },
+      {
+       "question": "Eine Seitenhalbierende ist $12$ cm lang. Wie weit ist $S$ von der Seitenmitte entfernt?",
+       "options": [
+        "$8$ cm",
+        "$6$ cm",
+        "$4$ cm",
+        "$3$ cm"
+       ],
+       "answer": 2,
+       "explain": "Verhältnis $2:1$ ab Ecke: das Stück zur Seitenmitte ist $\\frac{1}{3}\\cdot 12 = 4$ cm."
+      },
+      {
+       "question": "Mittelpunkt von $P(-3|7|2)$ und $Q(5|-1|-6)$?",
+       "options": [
+        "$(4|4|4)$",
+        "$(1|3|-2)$",
+        "$(1|4|-2)$",
+        "$(-4|4|4)$"
+       ],
+       "answer": 1,
+       "explain": "$\\frac{2}{2}=1$, $\\frac{6}{2}=3$, $\\frac{-4}{2}=-2$."
+      },
+      {
+       "question": "Was gilt für das Teilverhältnis $\\lambda$ eines inneren Teilpunkts?",
+       "options": [
+        "$\\lambda<0$",
+        "$\\lambda=0$",
+        "$\\lambda>0$",
+        "$\\lambda=-1$"
+       ],
+       "answer": 2,
+       "explain": "Innere Teilpunkte haben $\\lambda>0$; $\\lambda=1$ ist der Mittelpunkt."
+      },
+      {
+       "question": "$A(0|0)$, $B(7|1)$, $C(5|5)$. Welche Aussage stimmt?",
+       "options": [
+        "$S$ ist die Mitte von $BC$",
+        "$S=(4|2)$ liegt auf der Strecke von $A$ zur Mitte $(6|3)$ von $BC$",
+        "$S=(12|6)$",
+        "$S=(6|3)$"
+       ],
+       "answer": 1,
+       "explain": "$S=(4|2)$ liegt auf der Seitenhalbierenden von $A$ aus, bei $\\frac{2}{3}$ der Strecke: $\\frac{2}{3}\\cdot(6|3)=(4|2)$."
+      },
+      {
+       "question": "Welche Rechnung ergibt den Schwerpunkt NICHT?",
+       "options": [
+        "$\\frac{1}{3}(\\vec a+\\vec b+\\vec c)$",
+        "Koordinatenweiser Mittelwert der drei Ecken",
+        "Schnittpunkt zweier Seitenhalbierender",
+        "$\\frac{1}{2}(\\vec a+\\vec b+\\vec c)$"
+       ],
+       "answer": 3,
+       "explain": "Bei drei Punkten muss durch 3 geteilt werden."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Mittelpunkt (Koordinaten)",
+        "latex": "M\\left(\\frac{x_A+x_B}{2}\\,\\middle|\\,\\frac{y_A+y_B}{2}\\,\\middle|\\,\\frac{z_A+z_B}{2}\\right)",
+        "explain": "Für die Mitte einer Strecke: jede Koordinate der Endpunkte mitteln (in 2D ohne $z$)."
+       },
+       {
+        "name": "Mittelpunkt (Ortsvektor)",
+        "latex": "\\vec m = \\frac{1}{2}\\left(\\vec a+\\vec b\\right)",
+        "explain": "Dieselbe Rechnung kompakt mit Ortsvektoren."
+       },
+       {
+        "name": "Schwerpunkt (Koordinaten)",
+        "latex": "S\\left(\\frac{x_A+x_B+x_C}{3}\\,\\middle|\\,\\frac{y_A+y_B+y_C}{3}\\,\\middle|\\,\\frac{z_A+z_B+z_C}{3}\\right)",
+        "explain": "Für den Schwerpunkt eines Dreiecks: Summe der drei Koordinaten durch 3."
+       },
+       {
+        "name": "Schwerpunkt (Ortsvektor)",
+        "latex": "\\vec s = \\frac{1}{3}\\left(\\vec a+\\vec b+\\vec c\\right)",
+        "explain": "Kompakte Vektorform der Schwerpunktformel."
+       },
+       {
+        "name": "Teilpunkt mit Teilverhältnis",
+        "latex": "x_T = \\frac{x_1+\\lambda x_2}{1+\\lambda}",
+        "explain": "Allgemeiner Teilpunkt; mit $\\lambda=1$ entsteht die Mittelpunktformel."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Seitenmitte in der Ebene",
+        "problem": "Bestimme den Mittelpunkt von $A(0|0)$ und $B(7|1)$.",
+        "result": "$M(3.5\\,|\\,0.5)$",
+        "steps": [
+         {
+          "explain": "Die $x$-Koordinaten mitteln.",
+          "work": "x_M=\\frac{0+7}{2}=3.5",
+          "check": {
+           "prompt": "$x_M$ = ?",
+           "kind": "number",
+           "exprs": [
+            "3.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Die $y$-Koordinaten mitteln. (In der Studyflix-Quelle steht hier $1.5$; richtig ist $0.5$.)",
+          "work": "y_M=\\frac{0+1}{2}=0.5",
+          "check": {
+           "prompt": "$y_M$ = ?",
+           "kind": "number",
+           "exprs": [
+            "0.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Punkt notieren.",
+          "work": "M(3.5\\,|\\,0.5)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Schwerpunkt in der Ebene",
+        "problem": "Bestimme den Schwerpunkt von $A(0|0)$, $B(7|1)$, $C(5|5)$.",
+        "result": "$S(4|2)$",
+        "steps": [
+         {
+          "explain": "Die drei $x$-Werte addieren und durch 3 teilen.",
+          "work": "x_S=\\frac{0+7+5}{3}=\\frac{12}{3}=4",
+          "check": {
+           "prompt": "$x_S$ = ?",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Dasselbe für die $y$-Werte.",
+          "work": "y_S=\\frac{0+1+5}{3}=\\frac{6}{3}=2",
+          "check": {
+           "prompt": "$y_S$ = ?",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: $S$ liegt auf der Seitenhalbierenden von $A$ zur Mitte $(6|3)$ von $BC$, bei $\\frac{2}{3}$ ab $A$.",
+          "work": "\\tfrac{2}{3}\\cdot(6|3)=(4|2)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Schwerpunkt im Raum",
+        "problem": "Bestimme den Schwerpunkt von $P_1(4|2|-5)$, $P_2(3|-1|2)$, $P_3(2|2|0)$.",
+        "result": "$S(3|1|-1)$",
+        "steps": [
+         {
+          "explain": "$x$-Werte mitteln.",
+          "work": "x_S=\\frac{4+3+2}{3}=3",
+          "check": {
+           "prompt": "$x_S$ = ?",
+           "kind": "number",
+           "exprs": [
+            "3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$y$-Werte mitteln.",
+          "work": "y_S=\\frac{2+(-1)+2}{3}=1",
+          "check": {
+           "prompt": "$y_S$ = ?",
+           "kind": "number",
+           "exprs": [
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "$z$-Werte mitteln.",
+          "work": "z_S=\\frac{-5+2+0}{3}=-1",
+          "check": {
+           "prompt": "$z_S$ = ?",
+           "kind": "number",
+           "exprs": [
+            "-1"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Schwerpunkt mit Bruch-Koordinaten",
+        "problem": "Bestimme den Schwerpunkt von $P_1(2|1|0)$, $P_2(1|0|1)$, $P_3(0|1|3)$.",
+        "result": "$S\\left(1\\,\\middle|\\,\\frac{2}{3}\\,\\middle|\\,\\frac{4}{3}\\right)$",
+        "steps": [
+         {
+          "explain": "Ortsvektoren addieren.",
+          "work": "\\vec p_1+\\vec p_2+\\vec p_3=\\begin{pmatrix}3\\\\2\\\\4\\end{pmatrix}",
+          "check": {
+           "prompt": "Summe der $z$-Komponenten?",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Mit $\\frac{1}{3}$ multiplizieren; Brüche exakt stehen lassen.",
+          "work": "\\vec s=\\frac{1}{3}\\begin{pmatrix}3\\\\2\\\\4\\end{pmatrix}=\\begin{pmatrix}1\\\\ \\frac{2}{3}\\\\ \\frac{4}{3}\\end{pmatrix}",
+          "check": {
+           "prompt": "$y_S$ = ?",
+           "kind": "number",
+           "exprs": [
+            "2/3"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Fehlenden Endpunkt finden",
+        "problem": "$M(3|-1|4)$ ist der Mittelpunkt von $A(1|2|5)$ und $B$. Bestimme $B$.",
+        "result": "$B(5|-4|3)$",
+        "steps": [
+         {
+          "explain": "Mittelpunktformel nach $\\vec b$ umstellen.",
+          "work": "\\vec m=\\frac{1}{2}(\\vec a+\\vec b)\\;\\Rightarrow\\;\\vec b = 2\\vec m-\\vec a",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Komponentenweise einsetzen.",
+          "work": "\\vec b=\\begin{pmatrix}6-1\\\\-2-2\\\\8-5\\end{pmatrix}=\\begin{pmatrix}5\\\\-4\\\\3\\end{pmatrix}",
+          "check": {
+           "prompt": "$y_B$ = ?",
+           "kind": "number",
+           "exprs": [
+            "-4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: $\\frac{1+5}{2}=3$, $\\frac{2-4}{2}=-1$, $\\frac{5+3}{2}=4$.",
+          "work": "M(3|-1|4)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Mittelpunkt in 2D",
+        "skill": "Mittelpunkt einer Strecke",
+        "difficulty": 1,
+        "text": "Bestimme den Mittelpunkt $M$ von $A({x1}|{y1})$ und $B({x2}|{y2})$.",
+        "params": [
+         {
+          "name": "x1",
+          "min": -8,
+          "max": 8,
+          "step": 1
+         },
+         {
+          "name": "y1",
+          "min": -8,
+          "max": 8,
+          "step": 1
+         },
+         {
+          "name": "x2",
+          "min": -8,
+          "max": 8,
+          "step": 1
+         },
+         {
+          "name": "y2",
+          "min": -8,
+          "max": 8,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "xm",
+          "expr": "(x1+x2)/2"
+         },
+         {
+          "name": "ym",
+          "expr": "(y1+y2)/2"
+         }
+        ],
+        "constraints": [
+         "x1 != x2"
+        ],
+        "answers": [
+         {
+          "label": "x_M",
+          "kind": "number",
+          "exprs": [
+           "xm"
+          ],
+          "vars": [],
+          "display": "{xm}"
+         },
+         {
+          "label": "y_M",
+          "kind": "number",
+          "exprs": [
+           "ym"
+          ],
+          "vars": [],
+          "display": "{ym}"
+         }
+        ],
+        "hint": "Mittle die $x$-Koordinaten: $\\frac{x_A+x_B}{2}$.",
+        "steps": [
+         "$x_M=\\frac{{x1}+({x2})}{2}={xm}$",
+         "$y_M=\\frac{{y1}+({y2})}{2}={ym}$",
+         "$M({xm}\\,|\\,{ym})$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Mittelpunkt im Raum",
+        "skill": "Mittelpunkt einer Strecke",
+        "difficulty": 2,
+        "text": "Bestimme den Mittelpunkt $M$ von $A({x1}|{y1}|{z1})$ und $B({x2}|{y2}|{z2})$.",
+        "params": [
+         {
+          "name": "x1",
+          "min": -9,
+          "max": 9,
+          "step": 1
+         },
+         {
+          "name": "y1",
+          "min": -9,
+          "max": 9,
+          "step": 1
+         },
+         {
+          "name": "z1",
+          "min": -9,
+          "max": 9,
+          "step": 1
+         },
+         {
+          "name": "x2",
+          "min": -9,
+          "max": 9,
+          "step": 1
+         },
+         {
+          "name": "y2",
+          "min": -9,
+          "max": 9,
+          "step": 1
+         },
+         {
+          "name": "z2",
+          "min": -9,
+          "max": 9,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "xm",
+          "expr": "(x1+x2)/2"
+         },
+         {
+          "name": "ym",
+          "expr": "(y1+y2)/2"
+         },
+         {
+          "name": "zm",
+          "expr": "(z1+z2)/2"
+         }
+        ],
+        "constraints": [
+         "x1 != x2"
+        ],
+        "answers": [
+         {
+          "label": "x_M",
+          "kind": "number",
+          "exprs": [
+           "xm"
+          ],
+          "vars": [],
+          "display": "{xm}"
+         },
+         {
+          "label": "y_M",
+          "kind": "number",
+          "exprs": [
+           "ym"
+          ],
+          "vars": [],
+          "display": "{ym}"
+         },
+         {
+          "label": "z_M",
+          "kind": "number",
+          "exprs": [
+           "zm"
+          ],
+          "vars": [],
+          "display": "{zm}"
+         }
+        ],
+        "hint": "$\\vec m=\\frac{1}{2}(\\vec a+\\vec b)$, jede Koordinate einzeln.",
+        "steps": [
+         "$x_M=\\frac{{x1}+({x2})}{2}={xm}$",
+         "$y_M=\\frac{{y1}+({y2})}{2}={ym}$",
+         "$z_M=\\frac{{z1}+({z2})}{2}={zm}$",
+         "$M({xm}\\,|\\,{ym}\\,|\\,{zm})$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Schwerpunkt in 2D",
+        "skill": "Schwerpunkt eines Dreiecks",
+        "difficulty": 1,
+        "text": "Bestimme den Schwerpunkt $S$ des Dreiecks $A({x1}|{y1})$, $B({x2}|{y2})$, $C({x3}|{y3})$.",
+        "params": [
+         {
+          "name": "x1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "y1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "x2",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "y2",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "xs",
+          "min": -4,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "ys",
+          "min": -4,
+          "max": 4,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "x3",
+          "expr": "3*xs-x1-x2"
+         },
+         {
+          "name": "y3",
+          "expr": "3*ys-y1-y2"
+         }
+        ],
+        "constraints": [
+         "abs(x3) <= 9",
+         "abs(y3) <= 9",
+         "(x2-x1)*(y3-y1)-(y2-y1)*(x3-x1) != 0"
+        ],
+        "answers": [
+         {
+          "label": "x_S",
+          "kind": "number",
+          "exprs": [
+           "xs"
+          ],
+          "vars": [],
+          "display": "{xs}"
+         },
+         {
+          "label": "y_S",
+          "kind": "number",
+          "exprs": [
+           "ys"
+          ],
+          "vars": [],
+          "display": "{ys}"
+         }
+        ],
+        "hint": "Summe der drei $x$-Koordinaten durch 3.",
+        "steps": [
+         "$x_S=\\frac{{x1}+({x2})+({x3})}{3}={xs}$",
+         "$y_S=\\frac{{y1}+({y2})+({y3})}{3}={ys}$",
+         "$S({xs}\\,|\\,{ys})$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Schwerpunkt im Raum",
+        "skill": "Schwerpunkt eines Dreiecks",
+        "difficulty": 2,
+        "text": "Bestimme den Schwerpunkt $S$ des Dreiecks $P_1({x1}|{y1}|{z1})$, $P_2({x2}|{y2}|{z2})$, $P_3({x3}|{y3}|{z3})$.",
+        "params": [
+         {
+          "name": "x1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "y1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "z1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "x2",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "y2",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "z2",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "x3",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "y3",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "z3",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "xs",
+          "expr": "(x1+x2+x3)/3"
+         },
+         {
+          "name": "ys",
+          "expr": "(y1+y2+y3)/3"
+         },
+         {
+          "name": "zs",
+          "expr": "(z1+z2+z3)/3"
+         }
+        ],
+        "constraints": [
+         "isint(xs)",
+         "isint(ys)",
+         "(y2-y1)*(z3-z1)-(z2-z1)*(y3-y1) != 0"
+        ],
+        "answers": [
+         {
+          "label": "x_S",
+          "kind": "number",
+          "exprs": [
+           "xs"
+          ],
+          "vars": [],
+          "display": "{xs}"
+         },
+         {
+          "label": "y_S",
+          "kind": "number",
+          "exprs": [
+           "ys"
+          ],
+          "vars": [],
+          "display": "{ys}"
+         },
+         {
+          "label": "z_S",
+          "kind": "number",
+          "exprs": [
+           "zs"
+          ],
+          "vars": [],
+          "display": "{zs:frac}"
+         }
+        ],
+        "hint": "$\\vec s=\\frac{1}{3}(\\vec p_1+\\vec p_2+\\vec p_3)$; Brüche exakt lassen.",
+        "steps": [
+         "$x_S=\\frac{{x1}+({x2})+({x3})}{3}={xs}$",
+         "$y_S=\\frac{{y1}+({y2})+({y3})}{3}={ys}$",
+         "$z_S=\\frac{{z1}+({z2})+({z3})}{3}={zs:frac}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Fehlenden Endpunkt bestimmen",
+        "skill": "Mittelpunkt rückwärts",
+        "difficulty": 3,
+        "text": "$M({xm}|{ym}|{zm})$ ist der Mittelpunkt von $A({x1}|{y1}|{z1})$ und $B$. Bestimme $B$.",
+        "params": [
+         {
+          "name": "xm",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "ym",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "zm",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "x1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "y1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "z1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "xb",
+          "expr": "2*xm-x1"
+         },
+         {
+          "name": "yb",
+          "expr": "2*ym-y1"
+         },
+         {
+          "name": "zb",
+          "expr": "2*zm-z1"
+         }
+        ],
+        "constraints": [
+         "xm != x1"
+        ],
+        "answers": [
+         {
+          "label": "x_B",
+          "kind": "number",
+          "exprs": [
+           "xb"
+          ],
+          "vars": [],
+          "display": "{xb}"
+         },
+         {
+          "label": "y_B",
+          "kind": "number",
+          "exprs": [
+           "yb"
+          ],
+          "vars": [],
+          "display": "{yb}"
+         },
+         {
+          "label": "z_B",
+          "kind": "number",
+          "exprs": [
+           "zb"
+          ],
+          "vars": [],
+          "display": "{zb}"
+         }
+        ],
+        "hint": "Aus $\\vec m=\\frac{1}{2}(\\vec a+\\vec b)$ folgt $\\vec b=2\\vec m-\\vec a$.",
+        "steps": [
+         "$\\vec b = 2\\vec m-\\vec a$",
+         "$x_B=2\\cdot({xm})-({x1})={xb}$",
+         "$y_B=2\\cdot({ym})-({y1})={yb}$",
+         "$z_B=2\\cdot({zm})-({z1})={zb}$"
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Fehlenden Eckpunkt aus dem Schwerpunkt",
+        "skill": "Schwerpunkt rückwärts",
+        "difficulty": 3,
+        "text": "$S({xs}|{ys})$ ist der Schwerpunkt des Dreiecks mit $A({x1}|{y1})$, $B({x2}|{y2})$ und $C$. Bestimme $C$.",
+        "params": [
+         {
+          "name": "xs",
+          "min": -4,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "ys",
+          "min": -4,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "x1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "y1",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "x2",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         },
+         {
+          "name": "y2",
+          "min": -6,
+          "max": 6,
+          "step": 1
+         }
+        ],
+        "derived": [
+         {
+          "name": "x3",
+          "expr": "3*xs-x1-x2"
+         },
+         {
+          "name": "y3",
+          "expr": "3*ys-y1-y2"
+         }
+        ],
+        "constraints": [
+         "(x2-x1)*(y3-y1)-(y2-y1)*(x3-x1) != 0"
+        ],
+        "answers": [
+         {
+          "label": "x_C",
+          "kind": "number",
+          "exprs": [
+           "x3"
+          ],
+          "vars": [],
+          "display": "{x3}"
+         },
+         {
+          "label": "y_C",
+          "kind": "number",
+          "exprs": [
+           "y3"
+          ],
+          "vars": [],
+          "display": "{y3}"
+         }
+        ],
+        "hint": "Aus $\\vec s=\\frac{1}{3}(\\vec a+\\vec b+\\vec c)$ folgt $\\vec c=3\\vec s-\\vec a-\\vec b$.",
+        "steps": [
+         "$\\vec c=3\\vec s-\\vec a-\\vec b$",
+         "$x_C=3\\cdot({xs})-({x1})-({x2})={x3}$",
+         "$y_C=3\\cdot({ys})-({y1})-({y2})={y3}$"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Norm (Betrag) eines Vektors",
+     "emoji": "📏",
+     "lernziele": [
+      "mathematik-68"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Betrag eines Vektors: Definition, Formeln 2D/3D, Beispiele, Eigenschaften, Einheitsvektor"
+      }
+     ],
+     "overview": [
+      "Der **Betrag** (die Norm) eines Vektors ist seine Länge. Man schreibt $|\\vec v|$.",
+      "Du quadrierst jede Komponente, addierst und ziehst die **Wurzel**. Dahinter steckt der Satz des Pythagoras.",
+      "Der Betrag ist nie negativ. Teilst du einen Vektor durch seinen Betrag, erhältst du einen **Einheitsvektor** der Länge 1."
+     ],
+     "intro": {
+      "hook": "Ein Pfeil zeigt 5 nach rechts und 12 nach oben. Wie lang ist er? Genau 13. Kein Lineal nötig.",
+      "why": "Die Länge von Vektoren brauchst du in der Vektorgeometrie ständig, zum Beispiel für Einheitsvektoren.",
+      "goals": [
+       "Du kannst den Betrag eines Vektors in 2D und 3D berechnen.",
+       "Du kennst die wichtigsten Eigenschaften des Betrags.",
+       "Du kannst einen Vektor auf Länge 1 normieren."
+      ]
+     },
+     "keyPoints": [
+      "Betrag = Länge des Vektors, geschrieben $|\\vec v|$.",
+      "2D: $|\\vec v|=\\sqrt{v_1^2+v_2^2}$.",
+      "3D: $|\\vec v|=\\sqrt{v_1^2+v_2^2+v_3^2}$.",
+      "Die Formel folgt aus dem Satz des Pythagoras.",
+      "Der Betrag ist nie negativ, weil jede Komponente quadriert wird. Der Nullvektor hat Betrag $0$.",
+      "Vektor und Gegenvektor sind gleich lang: $|-\\vec v|=|\\vec v|$.",
+      "$|k\\cdot\\vec v| = |k|\\cdot|\\vec v|$ und $|\\vec a+\\vec b|\\le|\\vec a|+|\\vec b|$.",
+      "Einheitsvektor: $\\vec e_v=\\frac{\\vec v}{|\\vec v|}$ hat die Länge $1$."
+     ],
+     "examples": [
+      {
+       "concept": "Betrag in 2D",
+       "example": "$\\vec a=\\begin{pmatrix}5\\\\12\\end{pmatrix}$: $\\sqrt{25+144}=\\sqrt{169}=13$."
+      },
+      {
+       "concept": "Betrag in 3D",
+       "example": "$\\vec b=\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}$: $\\sqrt{4+9+36}=\\sqrt{49}=7$."
+      },
+      {
+       "concept": "Klassiker",
+       "example": "$\\begin{pmatrix}3\\\\4\\end{pmatrix}$ hat Betrag $5$."
+      },
+      {
+       "concept": "Minuszeichen stören nicht",
+       "example": "$\\begin{pmatrix}-3\\\\4\\end{pmatrix}$ hat ebenfalls Betrag $5$."
+      },
+      {
+       "concept": "Gegenvektor",
+       "example": "$\\begin{pmatrix}6\\\\-2\\end{pmatrix}$ und $\\begin{pmatrix}-6\\\\2\\end{pmatrix}$ sind gleich lang: beide $\\sqrt{40}=2\\sqrt{10}$."
+      },
+      {
+       "concept": "Einheitsvektor",
+       "example": "$\\vec v=\\begin{pmatrix}3\\\\4\\end{pmatrix}$: $\\vec e_v=\\frac{1}{5}\\begin{pmatrix}3\\\\4\\end{pmatrix}=\\begin{pmatrix}0.6\\\\0.8\\end{pmatrix}$."
+      }
+     ],
+     "story": {
+      "title": "Die Drohnen-Vermessung",
+      "setting": "Du steuerst eine Vermessungsdrohne. Jede Flugbewegung ist ein Vektor in Metern. Das Display zeigt nur Komponenten, die Länge musst du selbst berechnen.",
+      "ending": "Du kennst jede Flugstrecke exakt. Die Drohne landet sicher, weil du richtig gerechnet hast.",
+      "scenes": [
+       {
+        "heading": "Der erste Flug",
+        "narration": [
+         "Die Drohne fliegt $\\begin{pmatrix}3\\\\4\\end{pmatrix}$: 3 m nach Osten, 4 m nach Norden.",
+         "Pythagoras: $\\sqrt{3^2+4^2}=\\sqrt{25}=5$. Die Strecke ist 5 m lang."
+        ],
+        "challenge": {
+         "prompt": "Wie lang ist der Flug $\\begin{pmatrix}5\\\\12\\end{pmatrix}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\sqrt{25+144}=\\sqrt{169}=13$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "13"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Rückflug",
+        "narration": [
+         "Die Drohne fliegt zurück: $\\begin{pmatrix}-3\\\\-4\\end{pmatrix}$.",
+         "Beim Quadrieren verschwinden die Minuszeichen. Der Gegenvektor ist gleich lang."
+        ],
+        "challenge": {
+         "prompt": "Wie lang ist $\\begin{pmatrix}-3\\\\-4\\end{pmatrix}$?",
+         "options": [
+          "$5$",
+          "$-5$",
+          "$7$"
+         ],
+         "answer": 0,
+         "explain": "Der Betrag ist nie negativ: $\\sqrt{9+16}=5$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Hoch hinaus",
+        "narration": [
+         "Jetzt steigt die Drohne auch: $\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}$.",
+         "Im Raum kommt eine dritte Komponente unter die Wurzel."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\left|\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}\\right|$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\sqrt{4+9+36}=\\sqrt{49}=7$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "7"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Dreimal so weit",
+        "narration": [
+         "Ein Flug wird mit $-3$ multipliziert: dreifache Länge, umgekehrte Richtung.",
+         "Es gilt $|k\\cdot\\vec v|=|k|\\cdot|\\vec v|$. Du musst nicht neu rechnen."
+        ],
+        "challenge": {
+         "prompt": "Wie lang ist $-3\\cdot\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$|-3|\\cdot 7 = 21$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "21"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Nur die Richtung",
+        "narration": [
+         "Die Steuerung will nur die Richtung, mit Länge 1. Dazu teilst du durch den Betrag.",
+         "$\\begin{pmatrix}3\\\\4\\end{pmatrix}$ wird zu $\\begin{pmatrix}0.6\\\\0.8\\end{pmatrix}$."
+        ],
+        "challenge": {
+         "prompt": "Welcher Vektor ist der Einheitsvektor zu $\\begin{pmatrix}5\\\\12\\end{pmatrix}$?",
+         "options": [
+          "$\\begin{pmatrix}\\frac{5}{13}\\\\\\frac{12}{13}\\end{pmatrix}$",
+          "$\\begin{pmatrix}\\frac{5}{17}\\\\\\frac{12}{17}\\end{pmatrix}$",
+          "$\\begin{pmatrix}1\\\\1\\end{pmatrix}$"
+         ],
+         "answer": 0,
+         "explain": "Durch den Betrag $13$ teilen.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Betrag / Norm",
+       "definition": "Länge eines Vektors, geschrieben $|\\vec v|$."
+      },
+      {
+       "term": "Komponente",
+       "definition": "Einzelner Eintrag $v_1, v_2, v_3$ eines Vektors."
+      },
+      {
+       "term": "Nullvektor",
+       "definition": "Vektor mit allen Komponenten $0$; sein Betrag ist $0$."
+      },
+      {
+       "term": "Gegenvektor",
+       "definition": "$-\\vec v$: gleich lang wie $\\vec v$, entgegengesetzte Richtung."
+      },
+      {
+       "term": "Einheitsvektor",
+       "definition": "Vektor der Länge $1$; $\\vec e_v=\\frac{\\vec v}{|\\vec v|}$."
+      },
+      {
+       "term": "Normieren",
+       "definition": "Einen Vektor durch seinen Betrag teilen, sodass er die Länge $1$ bekommt."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Der Betrag eines Vektors ist seine Länge.",
+       "isTrue": true,
+       "explain": "Genau das bedeutet $|\\vec v|$."
+      },
+      {
+       "statement": "Ein Vektor mit negativen Komponenten hat einen negativen Betrag.",
+       "isTrue": false,
+       "explain": "Die Komponenten werden quadriert; der Betrag ist nie negativ."
+      },
+      {
+       "statement": "$\\left|\\begin{pmatrix}5\\\\12\\end{pmatrix}\\right|=17$.",
+       "isTrue": false,
+       "explain": "Nicht einfach addieren: $\\sqrt{25+144}=13$."
+      },
+      {
+       "statement": "Vektor und Gegenvektor haben denselben Betrag.",
+       "isTrue": true,
+       "explain": "Beispiel: $\\begin{pmatrix}6\\\\-2\\end{pmatrix}$ und $\\begin{pmatrix}-6\\\\2\\end{pmatrix}$."
+      },
+      {
+       "statement": "$|\\vec a+\\vec b|$ ist immer gleich $|\\vec a|+|\\vec b|$.",
+       "isTrue": false,
+       "explain": "Es gilt nur $\\le$."
+      },
+      {
+       "statement": "$|k\\cdot\\vec v|=|k|\\cdot|\\vec v|$.",
+       "isTrue": true,
+       "explain": "Ein Faktor $k$ streckt die Länge um $|k|$."
+      },
+      {
+       "statement": "Der Nullvektor hat Betrag $1$.",
+       "isTrue": false,
+       "explain": "Sein Betrag ist $0$."
+      },
+      {
+       "statement": "Ein Einheitsvektor hat die Länge $1$.",
+       "isTrue": true,
+       "explain": "Das definiert ihn."
+      },
+      {
+       "statement": "Im Raum gilt $|\\vec v|=\\sqrt{v_1^2+v_2^2+v_3^2}$.",
+       "isTrue": true,
+       "explain": "Drei Komponenten unter der Wurzel."
+      },
+      {
+       "statement": "$\\left|\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}\\right| = \\sqrt{-5}$.",
+       "isTrue": false,
+       "explain": "Quadrate sind positiv: $\\sqrt{4+9+36}=7$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "$\\left|\\begin{pmatrix}6\\\\8\\end{pmatrix}\\right|=$?",
+       "options": [
+        "$14$",
+        "$10$",
+        "$\\sqrt{14}$",
+        "$48$"
+       ],
+       "answer": 1,
+       "explain": "$\\sqrt{36+64}=\\sqrt{100}=10$."
+      },
+      {
+       "question": "$\\left|\\begin{pmatrix}1\\\\2\\\\2\\end{pmatrix}\\right|=$?",
+       "options": [
+        "$5$",
+        "$\\sqrt{5}$",
+        "$3$",
+        "$9$"
+       ],
+       "answer": 2,
+       "explain": "$\\sqrt{1+4+4}=3$."
+      },
+      {
+       "question": "Woher stammt die Betragsformel?",
+       "options": [
+        "Satz des Pythagoras",
+        "Sinussatz",
+        "Strahlensatz",
+        "Satz von Vieta"
+       ],
+       "answer": 0,
+       "explain": "Die Komponenten bilden die Katheten."
+      },
+      {
+       "question": "$\\left|\\begin{pmatrix}6\\\\-2\\end{pmatrix}\\right|=$?",
+       "options": [
+        "$4$",
+        "$8$",
+        "$\\sqrt{32}$",
+        "$2\\sqrt{10}$"
+       ],
+       "answer": 3,
+       "explain": "$\\sqrt{36+4}=\\sqrt{40}=2\\sqrt{10}$."
+      },
+      {
+       "question": "Wie erhält man den Einheitsvektor zu $\\vec v$?",
+       "options": [
+        "$\\vec v$ durch $|\\vec v|$ teilen",
+        "$\\vec v$ mit $|\\vec v|$ multiplizieren",
+        "Alle Komponenten auf $1$ setzen",
+        "$\\vec v$ quadrieren"
+       ],
+       "answer": 0,
+       "explain": "$\\vec e_v=\\frac{\\vec v}{|\\vec v|}$."
+      },
+      {
+       "question": "$|\\vec v|=4$. Wie gross ist $|-2\\vec v|$?",
+       "options": [
+        "$-8$",
+        "$8$",
+        "$2$",
+        "$16$"
+       ],
+       "answer": 1,
+       "explain": "$|-2|\\cdot 4=8$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Betrag eines Vektors ist seine ___.",
+       "answer": "Länge",
+       "hint": "Wie lang ist der Pfeil?"
+      },
+      {
+       "sentence": "Der Betrag von $\\begin{pmatrix}5\\\\12\\end{pmatrix}$ ist ___.",
+       "answer": "13",
+       "hint": "$\\sqrt{169}$"
+      },
+      {
+       "sentence": "Der Betrag ist nie ___, weil die Komponenten quadriert werden.",
+       "answer": "negativ",
+       "hint": "Vorzeichen"
+      },
+      {
+       "sentence": "Der Nullvektor hat den Betrag ___.",
+       "answer": "0",
+       "hint": "Kein Pfeil"
+      },
+      {
+       "sentence": "Ein Einheitsvektor hat die Länge ___.",
+       "answer": "1",
+       "hint": "Einheit"
+      },
+      {
+       "sentence": "Die Betragsformel folgt aus dem Satz des ___.",
+       "answer": "Pythagoras",
+       "hint": "$a^2+b^2=c^2$"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Betrag berechnen: Reihenfolge",
+       "items": [
+        "Jede Komponente quadrieren",
+        "Die Quadrate addieren",
+        "Die Wurzel aus der Summe ziehen",
+        "Ergebnis exakt oder gerundet angeben"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "$\\left|\\begin{pmatrix}2\\\\-1\\\\2\\end{pmatrix}\\right|=$?",
+       "options": [
+        "$3$",
+        "$\\sqrt{3}$",
+        "$5$",
+        "$9$"
+       ],
+       "answer": 0,
+       "explain": "$\\sqrt{4+1+4}=3$."
+      },
+      {
+       "question": "$\\left|\\begin{pmatrix}4\\\\-4\\\\7\\end{pmatrix}\\right|=$?",
+       "options": [
+        "$7$",
+        "$\\sqrt{15}$",
+        "$9$",
+        "$15$"
+       ],
+       "answer": 2,
+       "explain": "$\\sqrt{16+16+49}=\\sqrt{81}=9$."
+      },
+      {
+       "question": "Einheitsvektor zu $\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}$?",
+       "options": [
+        "$\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}$",
+        "$\\frac{1}{49}\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}$",
+        "$\\frac{1}{7}\\begin{pmatrix}2\\\\-3\\\\6\\end{pmatrix}$",
+        "$\\frac{1}{7}\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}$"
+       ],
+       "answer": 3,
+       "explain": "Betrag $7$, also durch $7$ teilen; die Richtung bleibt gleich."
+      },
+      {
+       "question": "Für welches $t>0$ gilt $\\left|\\begin{pmatrix}t\\\\2\\\\4\\end{pmatrix}\\right|=6$?",
+       "options": [
+        "$t=4$",
+        "$t=2$",
+        "$t=0$",
+        "$t=6$"
+       ],
+       "answer": 0,
+       "explain": "$t^2+4+16=36$, also $t^2=16$, $t=4$."
+      },
+      {
+       "question": "$|\\vec a|=3$, $|\\vec b|=4$. Was ist sicher wahr?",
+       "options": [
+        "$|\\vec a+\\vec b|=7$",
+        "$|\\vec a+\\vec b|\\le 7$",
+        "$|\\vec a+\\vec b|=5$",
+        "$|\\vec a+\\vec b|\\ge 7$"
+       ],
+       "answer": 1,
+       "explain": "$|\\vec a+\\vec b|\\le|\\vec a|+|\\vec b|=7$."
+      },
+      {
+       "question": "$\\left|\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}\\right|=$?",
+       "options": [
+        "$3$",
+        "$1$",
+        "$\\sqrt{3}$",
+        "$\\sqrt{2}$"
+       ],
+       "answer": 2,
+       "explain": "$\\sqrt{1+1+1}=\\sqrt{3}$."
+      },
+      {
+       "question": "Welcher Vektor hat NICHT den Betrag $5$?",
+       "options": [
+        "$\\begin{pmatrix}-3\\\\4\\end{pmatrix}$",
+        "$\\begin{pmatrix}0\\\\-5\\end{pmatrix}$",
+        "$\\begin{pmatrix}4\\\\-3\\end{pmatrix}$",
+        "$\\begin{pmatrix}2\\\\3\\end{pmatrix}$"
+       ],
+       "answer": 3,
+       "explain": "$\\sqrt{4+9}=\\sqrt{13}$."
+      },
+      {
+       "question": "$|\\vec v|=7$. Wie lang ist $\\frac{1}{7}\\vec v$?",
+       "options": [
+        "$1$",
+        "$7$",
+        "$49$",
+        "$\\frac{1}{49}$"
+       ],
+       "answer": 0,
+       "explain": "$\\frac{1}{7}\\cdot 7=1$: das ist der Einheitsvektor."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Betrag in 2D",
+        "latex": "|\\vec v|=\\sqrt{v_1^2+v_2^2}",
+        "explain": "Länge eines ebenen Vektors."
+       },
+       {
+        "name": "Betrag in 3D",
+        "latex": "|\\vec v|=\\sqrt{v_1^2+v_2^2+v_3^2}",
+        "explain": "Länge eines Vektors im Raum."
+       },
+       {
+        "name": "Streckung",
+        "latex": "|k\\cdot\\vec v|=|k|\\cdot|\\vec v|",
+        "explain": "Länge eines Vielfachen ohne neue Wurzel."
+       },
+       {
+        "name": "Einheitsvektor",
+        "latex": "\\vec e_v=\\frac{\\vec v}{|\\vec v|}",
+        "explain": "Vektor gleicher Richtung mit Länge 1."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Betrag in 2D",
+        "problem": "Berechne $\\left|\\begin{pmatrix}5\\\\12\\end{pmatrix}\\right|$.",
+        "result": "$13$",
+        "steps": [
+         {
+          "explain": "Komponenten quadrieren und addieren.",
+          "work": "5^2+12^2=25+144=169",
+          "check": {
+           "prompt": "Summe der Quadrate?",
+           "kind": "number",
+           "exprs": [
+            "169"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Wurzel ziehen.",
+          "work": "\\sqrt{169}=13",
+          "check": {
+           "prompt": "Betrag?",
+           "kind": "number",
+           "exprs": [
+            "13"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Betrag in 3D",
+        "problem": "Berechne $\\left|\\begin{pmatrix}-2\\\\3\\\\-6\\end{pmatrix}\\right|$.",
+        "result": "$7$",
+        "steps": [
+         {
+          "explain": "Quadrieren macht alles positiv.",
+          "work": "(-2)^2+3^2+(-6)^2=4+9+36=49",
+          "check": {
+           "prompt": "Summe der Quadrate?",
+           "kind": "number",
+           "exprs": [
+            "49"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Wurzel ziehen.",
+          "work": "\\sqrt{49}=7",
+          "check": {
+           "prompt": "Betrag?",
+           "kind": "number",
+           "exprs": [
+            "7"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Nicht-ganzzahliger Betrag",
+        "problem": "Berechne $\\left|\\begin{pmatrix}6\\\\-2\\end{pmatrix}\\right|$ exakt.",
+        "result": "$2\\sqrt{10}\\approx 6.32$ (auf 2 Stellen gerundet)",
+        "steps": [
+         {
+          "explain": "Quadrate addieren.",
+          "work": "36+4=40",
+          "check": {
+           "prompt": "Summe der Quadrate?",
+           "kind": "number",
+           "exprs": [
+            "40"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Wurzel exakt angeben und teilweise ziehen.",
+          "work": "\\sqrt{40}=\\sqrt{4\\cdot 10}=2\\sqrt{10}\\approx 6.32",
+          "check": {
+           "prompt": "Betrag exakt?",
+           "kind": "number",
+           "exprs": [
+            "2*sqrt(10)"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Normieren",
+        "problem": "Bestimme den Einheitsvektor zu $\\vec v=\\begin{pmatrix}3\\\\4\\end{pmatrix}$.",
+        "result": "$\\begin{pmatrix}0.6\\\\0.8\\end{pmatrix}$",
+        "steps": [
+         {
+          "explain": "Betrag berechnen.",
+          "work": "|\\vec v|=\\sqrt{9+16}=5",
+          "check": {
+           "prompt": "$|\\vec v|$ = ?",
+           "kind": "number",
+           "exprs": [
+            "5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Jede Komponente durch den Betrag teilen.",
+          "work": "\\vec e_v=\\frac{1}{5}\\begin{pmatrix}3\\\\4\\end{pmatrix}=\\begin{pmatrix}0.6\\\\0.8\\end{pmatrix}",
+          "check": {
+           "prompt": "Erste Komponente?",
+           "kind": "number",
+           "exprs": [
+            "0.6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: Die Länge muss 1 sein.",
+          "work": "\\sqrt{0.36+0.64}=1",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t7",
+        "title": "Betrag in 2D",
+        "skill": "Norm eines Vektors",
+        "difficulty": 1,
+        "text": "Berechne den Betrag des Vektors $\\vec v$ mit den Komponenten $v_1={a}$ und $v_2={b}$ exakt.",
+        "params": [
+         {
+          "name": "a",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "q",
+          "expr": "a^2+b^2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "|v|",
+          "kind": "number",
+          "exprs": [
+           "sqrt(q)"
+          ],
+          "vars": [],
+          "display": "\\sqrt{{q}}"
+         }
+        ],
+        "hint": "Quadriere beide Komponenten und addiere.",
+        "steps": [
+         "$({a})^2+({b})^2={q}$",
+         "$|\\vec v|=\\sqrt{{q}}$"
+        ]
+       },
+       {
+        "id": "t8",
+        "title": "Betrag in 3D (ganzzahlig)",
+        "skill": "Norm eines Vektors",
+        "difficulty": 2,
+        "text": "Berechne $|\\vec v|$ für den Vektor mit den Komponenten $v_1={a}$, $v_2={b}$, $v_3={c}$.",
+        "params": [
+         {
+          "name": "k",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "m",
+          "min": -1,
+          "max": 1,
+          "step": 2
+         }
+        ],
+        "derived": [
+         {
+          "name": "a",
+          "expr": "2*k"
+         },
+         {
+          "name": "b",
+          "expr": "-m*k"
+         },
+         {
+          "name": "c",
+          "expr": "2*m*k"
+         },
+         {
+          "name": "q",
+          "expr": "a^2+b^2+c^2"
+         },
+         {
+          "name": "r",
+          "expr": "3*abs(k)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "|v|",
+          "kind": "number",
+          "exprs": [
+           "r"
+          ],
+          "vars": [],
+          "display": "{r}"
+         }
+        ],
+        "hint": "Alle drei Komponenten quadrieren und addieren.",
+        "steps": [
+         "$({a})^2+({b})^2+({c})^2={q}$",
+         "$|\\vec v|=\\sqrt{{q}}={r}$"
+        ]
+       },
+       {
+        "id": "t9",
+        "title": "Betrag eines Vielfachen",
+        "skill": "Eigenschaften des Betrags",
+        "difficulty": 2,
+        "text": "Es gilt $|\\vec v|={n}$. Berechne $|{k}\\cdot\\vec v|$.",
+        "params": [
+         {
+          "name": "n",
+          "min": 2,
+          "max": 12,
+          "step": 1
+         },
+         {
+          "name": "k",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0,
+           1
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "r",
+          "expr": "abs(k)*n"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "|kv|",
+          "kind": "number",
+          "exprs": [
+           "r"
+          ],
+          "vars": [],
+          "display": "{r}"
+         }
+        ],
+        "hint": "$|k\\cdot\\vec v|=|k|\\cdot|\\vec v|$.",
+        "steps": [
+         "$|{k}\\cdot\\vec v|=|{k}|\\cdot{n}={r}$"
+        ]
+       },
+       {
+        "id": "t10",
+        "title": "Einheitsvektor bestimmen",
+        "skill": "Normieren",
+        "difficulty": 3,
+        "text": "Bestimme den Einheitsvektor zu $\\vec v$ mit den Komponenten $v_1={a}$, $v_2={b}$, $v_3={c}$.",
+        "params": [
+         {
+          "name": "k",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "m",
+          "min": -1,
+          "max": 1,
+          "step": 2
+         }
+        ],
+        "derived": [
+         {
+          "name": "a",
+          "expr": "k"
+         },
+         {
+          "name": "b",
+          "expr": "2*m*k"
+         },
+         {
+          "name": "c",
+          "expr": "-2*k"
+         },
+         {
+          "name": "r",
+          "expr": "3*abs(k)"
+         },
+         {
+          "name": "e1",
+          "expr": "a/r"
+         },
+         {
+          "name": "e2",
+          "expr": "b/r"
+         },
+         {
+          "name": "e3",
+          "expr": "c/r"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "e_1",
+          "kind": "number",
+          "exprs": [
+           "e1"
+          ],
+          "vars": [],
+          "display": "{e1:frac}"
+         },
+         {
+          "label": "e_2",
+          "kind": "number",
+          "exprs": [
+           "e2"
+          ],
+          "vars": [],
+          "display": "{e2:frac}"
+         },
+         {
+          "label": "e_3",
+          "kind": "number",
+          "exprs": [
+           "e3"
+          ],
+          "vars": [],
+          "display": "{e3:frac}"
+         }
+        ],
+        "hint": "Zuerst den Betrag berechnen, dann jede Komponente durch ihn teilen.",
+        "steps": [
+         "$|\\vec v|=\\sqrt{({a})^2+({b})^2+({c})^2}={r}$",
+         "$e_1=\\frac{{a}}{{r}}={e1:frac}$",
+         "$e_2=\\frac{{b}}{{r}}={e2:frac}$",
+         "$e_3=\\frac{{c}}{{r}}={e3:frac}$"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

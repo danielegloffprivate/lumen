@@ -1,0 +1,1392 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Das Skalarprodukt",
+  "emoji": "📐",
+  "summary": "Skalarprodukt algebraisch ($a_1b_1+a_2b_2+a_3b_3$) und trigonometrisch ($|\\vec a|\\,|\\vec b|\\cos\\varphi$), Orthogonalität, Winkel, Länge und Rechenregeln.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Skalarprodukt – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Skalarprodukt"
+   },
+   {
+    "kind": "url",
+    "name": "Skalarprodukt • Berechnung & Beispiele (Studyflix)",
+    "url": "https://studyflix.de/mathematik/skalarprodukt-2253"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Skalarprodukt",
+   "blocks": [
+    {
+     "title": "Das Skalarprodukt: zwei Formen, ein Wert",
+     "emoji": "✖️",
+     "lernziele": [
+      "mathematik-69"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Definition, Koordinatendarstellung, Eigenschaften, Orthogonalität, Winkel"
+      },
+      {
+       "source": 2,
+       "location": "Berechnung, Winkel zwischen Vektoren, Beispiele und Aufgaben"
+      }
+     ],
+     "overview": [
+      "Das **Skalarprodukt** verknüpft zwei Vektoren zu einer Zahl. Das Ergebnis ist also kein Vektor, sondern ein Skalar.",
+      "Es gibt zwei gleichwertige Wege. **Algebraisch** (Koordinaten): gleiche Komponenten multiplizieren, dann addieren, z. B. $\\vec a\\cdot\\vec b = a_1b_1+a_2b_2+a_3b_3$. **Trigonometrisch** (geometrisch): $\\vec a\\cdot\\vec b = |\\vec a|\\,|\\vec b|\\cos\\varphi$, wobei $\\varphi$ der Winkel zwischen den Vektoren ist.",
+      "Daraus folgen die wichtigen Anwendungen: Ist $\\vec a\\cdot\\vec b = 0$, stehen die Vektoren **senkrecht**. Mit $\\cos\\varphi = \\frac{\\vec a\\cdot\\vec b}{|\\vec a|\\,|\\vec b|}$ berechnest du Winkel. Und $\\vec a\\cdot\\vec a = |\\vec a|^2$ liefert Längen.",
+      "Rechenregeln: Das Skalarprodukt ist **kommutativ** ($\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a$), distributiv ($\\vec a\\cdot(\\vec b+\\vec c)=\\vec a\\cdot\\vec b+\\vec a\\cdot\\vec c$) und verträgt Zahlenfaktoren: $(r\\vec a)\\cdot\\vec b = r(\\vec a\\cdot\\vec b)$."
+     ],
+     "intro": {
+      "hook": "Zwei Pfeile, eine einzige Zahl – und diese Zahl verrät dir sofort, ob die Pfeile einen rechten Winkel bilden.",
+      "why": "Fast jede Aufgabe der vektoriellen Geometrie braucht das Skalarprodukt: Winkel, Orthogonalität, Längen.",
+      "goals": [
+       "Du kannst das Skalarprodukt in Koordinaten und mit $|\\vec a|\\,|\\vec b|\\cos\\varphi$ berechnen.",
+       "Du kannst mit $\\vec a\\cdot\\vec b=0$ prüfen, ob zwei Vektoren orthogonal sind.",
+       "Du kannst den Winkel zwischen zwei Vektoren bestimmen.",
+       "Du kannst die Rechenregeln (kommutativ, distributiv, $\\vec a\\cdot\\vec a=|\\vec a|^2$) anwenden."
+      ]
+     },
+     "keyPoints": [
+      "Das Skalarprodukt zweier Vektoren ist eine **Zahl**, kein Vektor.",
+      "Algebraisch: $\\vec a\\cdot\\vec b = a_1b_1+a_2b_2$ (Ebene) bzw. $a_1b_1+a_2b_2+a_3b_3$ (Raum). Beide Vektoren brauchen gleich viele Komponenten.",
+      "Trigonometrisch: $\\vec a\\cdot\\vec b = |\\vec a|\\,|\\vec b|\\cos\\varphi$ mit dem Zwischenwinkel $\\varphi$. Ist ein Vektor der Nullvektor, ist das Produkt $0$.",
+      "$\\vec a\\cdot\\vec b = 0$ genau dann, wenn die Vektoren **orthogonal** sind.",
+      "Winkel: $\\cos\\varphi = \\frac{\\vec a\\cdot\\vec b}{|\\vec a|\\,|\\vec b|}$, der Winkel liegt immer zwischen $0^\\circ$ und $180^\\circ$.",
+      "Vorzeichen: $\\vec a\\cdot\\vec b>0$ heisst spitzer Winkel, $\\vec a\\cdot\\vec b<0$ stumpfer Winkel.",
+      "$\\vec a\\cdot\\vec a = |\\vec a|^2 \\ge 0$, also $|\\vec a| = \\sqrt{\\vec a\\cdot\\vec a}$. Null nur für den Nullvektor.",
+      "Regeln: $\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a$, $\\vec a\\cdot(\\vec b+\\vec c)=\\vec a\\cdot\\vec b+\\vec a\\cdot\\vec c$, $(r\\vec a)\\cdot\\vec b=r(\\vec a\\cdot\\vec b)=\\vec a\\cdot(r\\vec b)$."
+     ],
+     "examples": [
+      {
+       "concept": "Koordinatenform in der Ebene",
+       "example": "$\\begin{pmatrix}-2\\\\-1\\end{pmatrix}\\cdot\\begin{pmatrix}3\\\\0\\end{pmatrix} = (-2)\\cdot 3+(-1)\\cdot 0 = -6$."
+      },
+      {
+       "concept": "Koordinatenform im Raum",
+       "example": "$\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}\\cdot\\begin{pmatrix}-7\\\\8\\\\9\\end{pmatrix} = -7+16+27 = 36$."
+      },
+      {
+       "concept": "Trigonometrische Form",
+       "example": "$|\\vec a|=5$, $|\\vec b|=3$: bei $0^\\circ$ gibt es $15$, bei $60^\\circ$ gibt es $7{,}5$, bei $90^\\circ$ gibt es $0$, bei $120^\\circ$ gibt es $-7{,}5$."
+      },
+      {
+       "concept": "Orthogonalitätstest",
+       "example": "$\\begin{pmatrix}-2\\\\6\\end{pmatrix}\\cdot\\begin{pmatrix}3\\\\1\\end{pmatrix} = -6+6 = 0$, also stehen die Vektoren senkrecht."
+      },
+      {
+       "concept": "Länge über $\\vec a\\cdot\\vec a$",
+       "example": "$\\vec a=\\begin{pmatrix}3\\\\4\\\\-2\\end{pmatrix}$: $\\vec a\\cdot\\vec a = 9+16+4 = 29$, also $|\\vec a| = \\sqrt{29}\\approx 5{,}39$."
+      }
+     ],
+     "story": {
+      "title": "Die Vermessung der Kletterhalle",
+      "setting": "Du hilfst beim Umbau einer Kletterhalle. Alle Seile, Träger und Griffe sind als Vektoren im Plan eingezeichnet. Deine Aufgabe: Zahlen liefern, auf die sich die Bauleitung verlassen kann.",
+      "ending": "Am Abend hängt der Plan an der Wand: Jeder rechte Winkel ist mit $\\vec a\\cdot\\vec b=0$ geprüft, jeder Seilwinkel mit dem Kosinus berechnet. Die Halle kann öffnen.",
+      "scenes": [
+       {
+        "heading": "Die erste Zahl",
+        "narration": [
+         "Die Bauleiterin zeigt dir zwei Träger: $\\begin{pmatrix}-2\\\\-1\\end{pmatrix}$ und $\\begin{pmatrix}3\\\\0\\end{pmatrix}$.",
+         "Du multiplizierst oben mit oben, unten mit unten: $(-2)\\cdot 3 + (-1)\\cdot 0 = -6$. Eine einzige Zahl, kein Pfeil."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\begin{pmatrix}4\\\\1\\\\6\\end{pmatrix}\\cdot\\begin{pmatrix}-1\\\\0\\\\3\\end{pmatrix}$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$-4+0+18 = 14$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "14"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Steht das senkrecht?",
+        "narration": [
+         "Ein Stützbalken soll genau senkrecht zur Wand stehen. Wand: $\\begin{pmatrix}-2\\\\6\\end{pmatrix}$, Balken: $\\begin{pmatrix}3\\\\1\\end{pmatrix}$.",
+         "$-6+6=0$. Das Skalarprodukt ist null, also **orthogonal**."
+        ],
+        "challenge": {
+         "prompt": "Sind $\\begin{pmatrix}1\\\\3\\end{pmatrix}$ und $\\begin{pmatrix}-6\\\\2\\end{pmatrix}$ orthogonal?",
+         "options": [
+          "Ja, das Skalarprodukt ist $0$.",
+          "Nein, das Skalarprodukt ist $12$.",
+          "Nein, die Vektoren sind verschieden lang."
+         ],
+         "answer": 0,
+         "explain": "$1\\cdot(-6)+3\\cdot 2 = 0$. Die Längen spielen für die Orthogonalität keine Rolle.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Länge und Winkel kennen",
+        "narration": [
+         "Für zwei Seile kennst du nur Längen und Winkel: $|\\vec a|=5$, $|\\vec b|=3$, $\\varphi=60^\\circ$.",
+         "Trigonometrische Form: $5\\cdot 3\\cdot\\cos 60^\\circ = 15\\cdot 0{,}5 = 7{,}5$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $\\vec a\\cdot\\vec b$ für $|\\vec a|=4$, $|\\vec b|=3$ und $\\varphi = 60^\\circ$.",
+         "options": [],
+         "answer": -1,
+         "explain": "$4\\cdot 3\\cdot 0{,}5 = 6$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "6"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Spitz oder stumpf?",
+        "narration": [
+         "Bei $120^\\circ$ gibt dieselbe Rechnung $15\\cdot\\cos 120^\\circ = -7{,}5$.",
+         "Negatives Skalarprodukt bedeutet: der Winkel ist **stumpf**. Positiv bedeutet spitz."
+        ],
+        "challenge": {
+         "prompt": "Für zwei Seile gilt $\\vec a\\cdot\\vec b = -6$. Was weisst du über den Winkel?",
+         "options": [
+          "Er ist spitz.",
+          "Er ist genau $90^\\circ$.",
+          "Er ist stumpf."
+         ],
+         "answer": 2,
+         "explain": "Ein negatives Skalarprodukt gehört zu einem stumpfen Winkel.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Winkel aus Koordinaten",
+        "narration": [
+         "Zwei Griffe: $\\vec a=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}$, $\\vec b=\\begin{pmatrix}-7\\\\8\\\\9\\end{pmatrix}$. Skalarprodukt $36$, Längen $\\sqrt{14}$ und $\\sqrt{194}$.",
+         "$\\cos\\varphi = \\frac{36}{\\sqrt{14}\\cdot\\sqrt{194}}\\approx 0{,}691$, also $\\varphi\\approx 46{,}3^\\circ$."
+        ],
+        "challenge": {
+         "prompt": "Bestimme den Winkel zwischen $\\begin{pmatrix}1\\\\0\\end{pmatrix}$ und $\\begin{pmatrix}1\\\\1\\end{pmatrix}$ in Grad.",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\cos\\varphi = \\frac{1}{1\\cdot\\sqrt2}$, also $\\varphi = 45^\\circ$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "45"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Länge eines Trägers",
+        "narration": [
+         "Ein Träger ist $\\vec a=\\begin{pmatrix}3\\\\4\\\\-2\\end{pmatrix}$. Du rechnest $\\vec a\\cdot\\vec a = 9+16+4 = 29$.",
+         "Weil $\\vec a\\cdot\\vec a = |\\vec a|^2$, ist die Länge $\\sqrt{29}\\approx 5{,}39$."
+        ],
+        "challenge": {
+         "prompt": "Wie lang ist $\\begin{pmatrix}2\\\\1\\\\-2\\end{pmatrix}$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$4+1+4 = 9$, also Länge $\\sqrt9 = 3$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "3"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Skalarprodukt",
+       "definition": "Verknüpfung zweier Vektoren, deren Ergebnis eine reelle Zahl ist: $\\vec a\\cdot\\vec b$."
+      },
+      {
+       "term": "Skalar",
+       "definition": "Eine reelle Zahl (im Gegensatz zu einem Vektor)."
+      },
+      {
+       "term": "Koordinatenform",
+       "definition": "Algebraische Berechnung: entsprechende Komponenten multiplizieren und addieren."
+      },
+      {
+       "term": "Trigonometrische Form",
+       "definition": "$\\vec a\\cdot\\vec b = |\\vec a|\\,|\\vec b|\\cos\\varphi$ mit dem Zwischenwinkel $\\varphi$."
+      },
+      {
+       "term": "Betrag (Länge)",
+       "definition": "$|\\vec a| = \\sqrt{\\vec a\\cdot\\vec a}$, im Raum $\\sqrt{a_1^2+a_2^2+a_3^2}$."
+      },
+      {
+       "term": "Orthogonal",
+       "definition": "Senkrecht zueinander; für Vektoren gleichbedeutend mit $\\vec a\\cdot\\vec b = 0$."
+      },
+      {
+       "term": "Zwischenwinkel",
+       "definition": "Der Winkel $\\varphi$ zwischen zwei Vektoren, immer zwischen $0^\\circ$ und $180^\\circ$."
+      },
+      {
+       "term": "Kommutativ",
+       "definition": "Reihenfolge egal: $\\vec a\\cdot\\vec b = \\vec b\\cdot\\vec a$."
+      },
+      {
+       "term": "Distributiv",
+       "definition": "$\\vec a\\cdot(\\vec b+\\vec c) = \\vec a\\cdot\\vec b + \\vec a\\cdot\\vec c$."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Das Skalarprodukt zweier Vektoren ist wieder ein Vektor.",
+       "isTrue": false,
+       "explain": "Das Ergebnis ist eine Zahl (ein Skalar)."
+      },
+      {
+       "statement": "$\\vec a\\cdot\\vec b = \\vec b\\cdot\\vec a$ gilt immer.",
+       "isTrue": true,
+       "explain": "Das Skalarprodukt ist kommutativ (symmetrisch)."
+      },
+      {
+       "statement": "Ist $\\vec a\\cdot\\vec b = 0$ (und keiner ist der Nullvektor), so stehen die Vektoren senkrecht.",
+       "isTrue": true,
+       "explain": "Dann ist $\\cos\\varphi = 0$, also $\\varphi = 90^\\circ$."
+      },
+      {
+       "statement": "Ein negatives Skalarprodukt bedeutet einen spitzen Winkel.",
+       "isTrue": false,
+       "explain": "Negativ heisst stumpf; positiv heisst spitz."
+      },
+      {
+       "statement": "$\\vec a\\cdot\\vec a$ ist das Quadrat der Länge von $\\vec a$.",
+       "isTrue": true,
+       "explain": "$\\vec a\\cdot\\vec a = |\\vec a|^2$."
+      },
+      {
+       "statement": "$\\vec a\\cdot\\vec a$ kann negativ sein.",
+       "isTrue": false,
+       "explain": "$\\vec a\\cdot\\vec a\\ge 0$, gleich $0$ nur für den Nullvektor."
+      },
+      {
+       "statement": "Man kann das Skalarprodukt eines Vektors aus $\\mathbb R^2$ mit einem aus $\\mathbb R^3$ bilden.",
+       "isTrue": false,
+       "explain": "Beide Vektoren müssen gleich viele Komponenten haben."
+      },
+      {
+       "statement": "$(3\\vec a)\\cdot\\vec b = 3(\\vec a\\cdot\\vec b)$.",
+       "isTrue": true,
+       "explain": "Ein Zahlenfaktor lässt sich vor das Skalarprodukt ziehen."
+      },
+      {
+       "statement": "Der Winkel zwischen zwei Vektoren kann $250^\\circ$ betragen.",
+       "isTrue": false,
+       "explain": "Er liegt immer zwischen $0^\\circ$ und $180^\\circ$."
+      },
+      {
+       "statement": "Bei $|\\vec a|=5$, $|\\vec b|=3$ und $\\varphi=0^\\circ$ ist $\\vec a\\cdot\\vec b = 8$.",
+       "isTrue": false,
+       "explain": "$5\\cdot 3\\cdot\\cos 0^\\circ = 15$."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ergibt $\\begin{pmatrix}-2\\\\-1\\end{pmatrix}\\cdot\\begin{pmatrix}3\\\\0\\end{pmatrix}$?",
+       "options": [
+        "$-6$",
+        "$\\begin{pmatrix}-6\\\\0\\end{pmatrix}$",
+        "$-7$",
+        "$6$"
+       ],
+       "answer": 0,
+       "explain": "$(-2)\\cdot 3+(-1)\\cdot 0 = -6$; das Ergebnis ist eine Zahl."
+      },
+      {
+       "question": "Welche Formel ist die trigonometrische Form?",
+       "options": [
+        "$\\vec a\\cdot\\vec b = |\\vec a|+|\\vec b|\\cos\\varphi$",
+        "$\\vec a\\cdot\\vec b = |\\vec a|\\,|\\vec b|\\sin\\varphi$",
+        "$\\vec a\\cdot\\vec b = |\\vec a|\\,|\\vec b|\\cos\\varphi$",
+        "$\\vec a\\cdot\\vec b = \\cos\\varphi$"
+       ],
+       "answer": 2,
+       "explain": "Produkt der Längen mal Kosinus des Zwischenwinkels."
+      },
+      {
+       "question": "Wann sind zwei Vektoren (ungleich Nullvektor) orthogonal?",
+       "options": [
+        "Wenn $\\vec a\\cdot\\vec b = 1$",
+        "Wenn $\\vec a\\cdot\\vec b = 0$",
+        "Wenn $|\\vec a| = |\\vec b|$",
+        "Wenn $\\vec a\\cdot\\vec b < 0$"
+       ],
+       "answer": 1,
+       "explain": "Skalarprodukt null bedeutet $90^\\circ$."
+      },
+      {
+       "question": "Wie berechnet man $|\\vec a|$ mit dem Skalarprodukt?",
+       "options": [
+        "$\\vec a\\cdot\\vec a$",
+        "$\\sqrt{\\vec a\\cdot\\vec a}$",
+        "$(\\vec a\\cdot\\vec a)^2$",
+        "$\\frac{1}{\\vec a\\cdot\\vec a}$"
+       ],
+       "answer": 1,
+       "explain": "$\\vec a\\cdot\\vec a = |\\vec a|^2$, also Wurzel ziehen."
+      },
+      {
+       "question": "$\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}\\cdot\\begin{pmatrix}-7\\\\8\\\\9\\end{pmatrix} = ?$",
+       "options": [
+        "$38$",
+        "$36$",
+        "$50$",
+        "$-36$"
+       ],
+       "answer": 1,
+       "explain": "$-7+16+27 = 36$."
+      },
+      {
+       "question": "Welche Gleichung beschreibt das Distributivgesetz?",
+       "options": [
+        "$\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a$",
+        "$\\vec a\\cdot\\vec a = |\\vec a|^2$",
+        "$(r\\vec a)\\cdot\\vec b = r(\\vec a\\cdot\\vec b)$",
+        "$\\vec a\\cdot(\\vec b+\\vec c)=\\vec a\\cdot\\vec b+\\vec a\\cdot\\vec c$"
+       ],
+       "answer": 3,
+       "explain": "Ausmultiplizieren funktioniert wie bei Zahlen."
+      },
+      {
+       "question": "$|\\vec a| = 5$, $|\\vec b| = 3$, $\\varphi = 90^\\circ$. Was ist $\\vec a\\cdot\\vec b$?",
+       "options": [
+        "$15$",
+        "$7{,}5$",
+        "$0$",
+        "$-15$"
+       ],
+       "answer": 2,
+       "explain": "$\\cos 90^\\circ = 0$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Ergebnis eines Skalarprodukts ist eine ___, kein Vektor.",
+       "answer": "Zahl",
+       "hint": "Skalar"
+      },
+      {
+       "sentence": "Ist $\\vec a\\cdot\\vec b = 0$, so sind die Vektoren ___.",
+       "answer": "orthogonal",
+       "hint": "senkrecht"
+      },
+      {
+       "sentence": "$\\vec a\\cdot\\vec a$ ist gleich dem ___ der Länge von $\\vec a$.",
+       "answer": "Quadrat",
+       "hint": "$|\\vec a|^2$"
+      },
+      {
+       "sentence": "Ein negatives Skalarprodukt gehört zu einem ___ Winkel.",
+       "answer": "stumpfen",
+       "hint": "grösser als 90°"
+      },
+      {
+       "sentence": "In der trigonometrischen Form steht der ___ des Zwischenwinkels.",
+       "answer": "Kosinus",
+       "hint": "cos"
+      },
+      {
+       "sentence": "Weil $\\vec a\\cdot\\vec b = \\vec b\\cdot\\vec a$ gilt, ist das Skalarprodukt ___.",
+       "answer": "kommutativ",
+       "hint": "Reihenfolge egal"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Winkel zwischen zwei Vektoren bestimmen",
+       "items": [
+        "Skalarprodukt $\\vec a\\cdot\\vec b$ in Koordinaten berechnen",
+        "Längen $|\\vec a|$ und $|\\vec b|$ berechnen",
+        "$\\cos\\varphi = \\frac{\\vec a\\cdot\\vec b}{|\\vec a|\\,|\\vec b|}$ einsetzen",
+        "$\\varphi = \\arccos(\\ldots)$ mit dem Taschenrechner bestimmen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Bestimme $k$ so, dass $\\begin{pmatrix}2\\\\k\\end{pmatrix}$ und $\\begin{pmatrix}3\\\\-1\\end{pmatrix}$ orthogonal sind.",
+       "options": [
+        "$k=6$",
+        "$k=-6$",
+        "$k=\\frac{2}{3}$",
+        "$k=0$"
+       ],
+       "answer": 0,
+       "explain": "$2\\cdot 3 + k\\cdot(-1) = 0 \\Rightarrow k = 6$."
+      },
+      {
+       "question": "Winkel zwischen $\\begin{pmatrix}4\\\\1\\end{pmatrix}$ und $\\begin{pmatrix}1\\\\-2\\end{pmatrix}$ (gerundet)?",
+       "options": [
+        "$12{,}5^\\circ$",
+        "$102{,}5^\\circ$",
+        "$77{,}5^\\circ$",
+        "$90^\\circ$"
+       ],
+       "answer": 2,
+       "explain": "$\\cos\\varphi = \\frac{2}{\\sqrt{17}\\sqrt5}\\approx 0{,}2169$, also $\\varphi\\approx 77{,}47^\\circ$."
+      },
+      {
+       "question": "$\\vec a\\cdot\\vec b = 4$ und $\\vec a\\cdot\\vec c = -1$. Was ist $\\vec a\\cdot(\\vec b + 2\\vec c)$?",
+       "options": [
+        "$3$",
+        "$2$",
+        "$6$",
+        "$-2$"
+       ],
+       "answer": 1,
+       "explain": "Distributiv: $4 + 2\\cdot(-1) = 2$."
+      },
+      {
+       "question": "Winkel zwischen $\\begin{pmatrix}2\\\\-8\\\\-1\\end{pmatrix}$ und $\\begin{pmatrix}8\\\\-3\\\\5\\end{pmatrix}$ (gerundet)?",
+       "options": [
+        "$25{,}2^\\circ$",
+        "$64{,}8^\\circ$",
+        "$115{,}2^\\circ$",
+        "$77{,}3^\\circ$"
+       ],
+       "answer": 1,
+       "explain": "$\\vec a\\cdot\\vec b = 35$, $|\\vec a| = \\sqrt{69}$, $|\\vec b| = \\sqrt{98}$, $\\cos\\varphi\\approx 0{,}4256$, $\\varphi\\approx 64{,}81^\\circ$."
+      },
+      {
+       "question": "$|\\vec a| = 2$, $|\\vec b| = 6$, $\\vec a\\cdot\\vec b = -6$. Wie gross ist $\\varphi$?",
+       "options": [
+        "$60^\\circ$",
+        "$150^\\circ$",
+        "$30^\\circ$",
+        "$120^\\circ$"
+       ],
+       "answer": 3,
+       "explain": "$\\cos\\varphi = \\frac{-6}{12} = -\\frac12$, also $\\varphi = 120^\\circ$."
+      },
+      {
+       "question": "Welche Aussage ist falsch?",
+       "options": [
+        "$\\vec a\\cdot\\vec a\\ge 0$ für alle $\\vec a$",
+        "$\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a$ für alle $\\vec a, \\vec b$",
+        "$\\vec a\\cdot\\vec a < 0$ für manche $\\vec a$",
+        "$\\vec a\\cdot\\vec 0 = 0$ für alle $\\vec a$"
+       ],
+       "answer": 2,
+       "explain": "$\\vec a\\cdot\\vec a = |\\vec a|^2$ ist nie negativ."
+      },
+      {
+       "question": "Für welche Vektoren gilt $\\vec a\\cdot\\vec b = |\\vec a|\\,|\\vec b|$ (beide ungleich Nullvektor)?",
+       "options": [
+        "Wenn sie gleich gerichtet sind ($\\varphi = 0^\\circ$)",
+        "Wenn sie senkrecht stehen",
+        "Wenn sie entgegengesetzt sind",
+        "Immer"
+       ],
+       "answer": 0,
+       "explain": "Nur bei $\\cos\\varphi = 1$, also $\\varphi = 0^\\circ$."
+      },
+      {
+       "question": "Wie lang ist $\\begin{pmatrix}3\\\\4\\\\-2\\end{pmatrix}$?",
+       "options": [
+        "$5$",
+        "$\\sqrt{21}$",
+        "$\\sqrt{29}$",
+        "$29$"
+       ],
+       "answer": 2,
+       "explain": "$9+16+4 = 29$, Länge $\\sqrt{29}$."
+      },
+      {
+       "question": "$(\\vec a + \\vec b)\\cdot(\\vec a + \\vec b)$ ist gleich …",
+       "options": [
+        "$|\\vec a|^2 + |\\vec b|^2$",
+        "$|\\vec a|^2 + 2\\,\\vec a\\cdot\\vec b + |\\vec b|^2$",
+        "$|\\vec a + \\vec b|$",
+        "$2\\,\\vec a\\cdot\\vec b$"
+       ],
+       "answer": 1,
+       "explain": "Distributiv und kommutativ ausmultiplizieren; $\\vec a\\cdot\\vec a = |\\vec a|^2$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Koordinatenform (Ebene)",
+        "latex": "\\vec a\\cdot\\vec b = a_1b_1 + a_2b_2",
+        "explain": "Wenn die Vektoren in Koordinaten gegeben sind (2D)."
+       },
+       {
+        "name": "Koordinatenform (Raum)",
+        "latex": "\\vec a\\cdot\\vec b = a_1b_1 + a_2b_2 + a_3b_3",
+        "explain": "Wenn die Vektoren in Koordinaten gegeben sind (3D)."
+       },
+       {
+        "name": "Trigonometrische Form",
+        "latex": "\\vec a\\cdot\\vec b = |\\vec a|\\,|\\vec b|\\cos\\varphi",
+        "explain": "Wenn Längen und Zwischenwinkel bekannt sind."
+       },
+       {
+        "name": "Winkelformel",
+        "latex": "\\cos\\varphi = \\frac{\\vec a\\cdot\\vec b}{|\\vec a|\\,|\\vec b|}",
+        "explain": "Um den Winkel zwischen zwei Vektoren zu berechnen."
+       },
+       {
+        "name": "Orthogonalität",
+        "latex": "\\vec a\\perp\\vec b \\iff \\vec a\\cdot\\vec b = 0",
+        "explain": "Um zu prüfen, ob zwei Vektoren senkrecht stehen."
+       },
+       {
+        "name": "Länge",
+        "latex": "|\\vec a| = \\sqrt{\\vec a\\cdot\\vec a}",
+        "explain": "Um die Länge eines Vektors zu berechnen."
+       },
+       {
+        "name": "Rechenregeln",
+        "latex": "\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a,\\quad \\vec a\\cdot(\\vec b+\\vec c)=\\vec a\\cdot\\vec b+\\vec a\\cdot\\vec c,\\quad (r\\vec a)\\cdot\\vec b=r(\\vec a\\cdot\\vec b)",
+        "explain": "Um Skalarprodukte umzuformen und auszumultiplizieren."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Skalarprodukt in der Ebene",
+        "problem": "Berechne $\\begin{pmatrix}-2\\\\-1\\end{pmatrix}\\cdot\\begin{pmatrix}3\\\\0\\end{pmatrix}$.",
+        "result": "$-6$",
+        "steps": [
+         {
+          "explain": "Erste Komponenten multiplizieren.",
+          "work": "(-2)\\cdot 3 = -6",
+          "check": {
+           "prompt": "Was ist $(-2)\\cdot 3$?",
+           "kind": "number",
+           "exprs": [
+            "-6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zweite Komponenten multiplizieren.",
+          "work": "(-1)\\cdot 0 = 0",
+          "check": {
+           "prompt": "Was ist $(-1)\\cdot 0$?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Produkte addieren.",
+          "work": "-6 + 0 = -6",
+          "check": {
+           "prompt": "Wie lautet das Skalarprodukt?",
+           "kind": "number",
+           "exprs": [
+            "-6"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Orthogonalität prüfen",
+        "problem": "Sind $\\begin{pmatrix}4\\\\1\\\\6\\end{pmatrix}$ und $\\begin{pmatrix}-1\\\\0\\\\3\\end{pmatrix}$ orthogonal?",
+        "result": "Nein, das Skalarprodukt ist $14\\neq 0$.",
+        "steps": [
+         {
+          "explain": "Komponentenweise multiplizieren.",
+          "work": "4\\cdot(-1) = -4,\\quad 1\\cdot 0 = 0,\\quad 6\\cdot 3 = 18",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Addieren.",
+          "work": "-4 + 0 + 18 = 14",
+          "check": {
+           "prompt": "Wie gross ist das Skalarprodukt?",
+           "kind": "number",
+           "exprs": [
+            "14"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Mit null vergleichen: nur bei $0$ wären sie orthogonal.",
+          "work": "14 \\neq 0 \\Rightarrow \\text{nicht orthogonal}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Winkel in der Ebene",
+        "problem": "Bestimme den Winkel zwischen $\\vec a=\\begin{pmatrix}4\\\\1\\end{pmatrix}$ und $\\vec b=\\begin{pmatrix}1\\\\-2\\end{pmatrix}$.",
+        "result": "$\\varphi\\approx 77{,}47^\\circ$",
+        "steps": [
+         {
+          "explain": "Skalarprodukt berechnen.",
+          "work": "\\vec a\\cdot\\vec b = 4\\cdot 1 + 1\\cdot(-2) = 2",
+          "check": {
+           "prompt": "Was ist $\\vec a\\cdot\\vec b$?",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Längen berechnen.",
+          "work": "|\\vec a| = \\sqrt{17},\\quad |\\vec b| = \\sqrt{5}",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "In die Winkelformel einsetzen.",
+          "work": "\\cos\\varphi = \\frac{2}{\\sqrt{17}\\cdot\\sqrt5} = \\frac{2}{\\sqrt{85}} \\approx 0{,}2169",
+          "check": {
+           "prompt": "Was ist $\\cos\\varphi$ (exakt)?",
+           "kind": "number",
+           "exprs": [
+            "2/sqrt(85)"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Arccos nehmen, auf zwei Stellen runden. (Studyflix rundet den Kosinus vorher auf $0{,}22$ und erhält so $77{,}29^\\circ$; ohne Zwischenrundung sind es $77{,}47^\\circ$.)",
+          "work": "\\varphi = \\arccos(0{,}2169\\ldots) \\approx 77{,}47^\\circ",
+          "check": {
+           "prompt": "Winkel in Grad?",
+           "kind": "number",
+           "exprs": [
+            "acos(2/sqrt(85))*180/pi"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Winkel im Raum",
+        "problem": "Bestimme den Winkel zwischen $\\vec a=\\begin{pmatrix}1\\\\2\\\\3\\end{pmatrix}$ und $\\vec b=\\begin{pmatrix}-7\\\\8\\\\9\\end{pmatrix}$.",
+        "result": "$\\varphi\\approx 46{,}3^\\circ$",
+        "steps": [
+         {
+          "explain": "Skalarprodukt.",
+          "work": "\\vec a\\cdot\\vec b = -7 + 16 + 27 = 36",
+          "check": {
+           "prompt": "Was ist $\\vec a\\cdot\\vec b$?",
+           "kind": "number",
+           "exprs": [
+            "36"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Längen über $\\vec a\\cdot\\vec a$.",
+          "work": "|\\vec a| = \\sqrt{1+4+9} = \\sqrt{14},\\quad |\\vec b| = \\sqrt{49+64+81} = \\sqrt{194}",
+          "check": {
+           "prompt": "Was ist $|\\vec b|^2$?",
+           "kind": "number",
+           "exprs": [
+            "194"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kosinus berechnen.",
+          "work": "\\cos\\varphi = \\frac{36}{\\sqrt{14}\\cdot\\sqrt{194}} \\approx 0{,}691",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Winkel bestimmen, auf eine Stelle gerundet.",
+          "work": "\\varphi \\approx 46{,}3^\\circ",
+          "check": {
+           "prompt": "Winkel in Grad?",
+           "kind": "number",
+           "exprs": [
+            "acos(36/(sqrt(14)*sqrt(194)))*180/pi"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Rechenregeln anwenden",
+        "problem": "Es gilt $|\\vec a| = 2$, $|\\vec b| = 3$ und $\\vec a\\cdot\\vec b = 1$. Berechne $(\\vec a+\\vec b)\\cdot(\\vec a+\\vec b)$.",
+        "result": "$15$",
+        "steps": [
+         {
+          "explain": "Distributiv ausmultiplizieren.",
+          "work": "(\\vec a+\\vec b)\\cdot(\\vec a+\\vec b) = \\vec a\\cdot\\vec a + \\vec a\\cdot\\vec b + \\vec b\\cdot\\vec a + \\vec b\\cdot\\vec b",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kommutativität: $\\vec b\\cdot\\vec a = \\vec a\\cdot\\vec b$; ausserdem $\\vec a\\cdot\\vec a = |\\vec a|^2$.",
+          "work": "= |\\vec a|^2 + 2\\,\\vec a\\cdot\\vec b + |\\vec b|^2",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "= 4 + 2 + 9 = 15",
+          "check": {
+           "prompt": "Ergebnis?",
+           "kind": "number",
+           "exprs": [
+            "15"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Skalarprodukt in der Ebene",
+        "skill": "Koordinatenform",
+        "difficulty": 1,
+        "text": "Berechne $\\binom{{a1}}{{a2}}\\cdot\\binom{{b1}}{{b2}}$.",
+        "params": [
+         {
+          "name": "a1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "a2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "a1*b1+a2*b2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "\\vec a\\cdot\\vec b",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": "{s}"
+         }
+        ],
+        "hint": "Oben mit oben, unten mit unten multiplizieren, dann addieren.",
+        "steps": [
+         "$({a1})\\cdot({b1}) + ({a2})\\cdot({b2})$",
+         "$= {s}$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Skalarprodukt im Raum",
+        "skill": "Koordinatenform",
+        "difficulty": 1,
+        "text": "Berechne $\\vec a\\cdot\\vec b$ für $\\vec a$ mit den Komponenten ${a1}$, ${a2}$, ${a3}$ und $\\vec b$ mit den Komponenten ${b1}$, ${b2}$, ${b3}$.",
+        "params": [
+         {
+          "name": "a1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "a3",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b3",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "a1*b1+a2*b2+a3*b3"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "\\vec a\\cdot\\vec b",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": "{s}"
+         }
+        ],
+        "hint": "Drei Produkte bilden und addieren.",
+        "steps": [
+         "$({a1})\\cdot({b1}) + ({a2})\\cdot({b2}) + ({a3})\\cdot({b3})$",
+         "$= {s}$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Trigonometrische Form",
+        "skill": "Länge und Winkel",
+        "difficulty": 1,
+        "text": "Es gilt $|\\vec a| = {la}$, $|\\vec b| = {lb}$ und der Zwischenwinkel ist $\\varphi = {phi}^\\circ$. Berechne $\\vec a\\cdot\\vec b$.",
+        "params": [
+         {
+          "name": "la",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "lb",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": 0,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "phi",
+          "expr": "k*60"
+         },
+         {
+          "name": "c",
+          "expr": "round(cos(phi*pi/180), 2)"
+         },
+         {
+          "name": "s",
+          "expr": "la*lb*c"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "\\vec a\\cdot\\vec b",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": "{s}"
+         }
+        ],
+        "hint": "Setze in $|\\vec a|\\,|\\vec b|\\cos\\varphi$ ein.",
+        "steps": [
+         "$\\vec a\\cdot\\vec b = {la}\\cdot {lb}\\cdot\\cos {phi}^\\circ$",
+         "$\\cos {phi}^\\circ = {c}$",
+         "$\\vec a\\cdot\\vec b = {s}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Orthogonal machen",
+        "skill": "Orthogonalität",
+        "difficulty": 2,
+        "text": "Bestimme $k$ so, dass $\\binom{{a1}}{{a2}}$ und $\\binom{k}{{b2}}$ orthogonal sind.",
+        "params": [
+         {
+          "name": "a1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "a2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "p",
+          "expr": "a2*b2"
+         },
+         {
+          "name": "k",
+          "expr": "-a2*b2/a1"
+         }
+        ],
+        "constraints": [
+         "isint(k)"
+        ],
+        "answers": [
+         {
+          "label": "k",
+          "kind": "number",
+          "exprs": [
+           "k"
+          ],
+          "vars": [],
+          "display": "{k}"
+         }
+        ],
+        "hint": "Setze das Skalarprodukt gleich $0$.",
+        "steps": [
+         "Orthogonal heisst: $({a1})\\cdot k + ({a2})\\cdot({b2}) = 0$",
+         "$({a1})\\,k + ({p}) = 0$",
+         "$k = {k}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Länge eines Vektors",
+        "skill": "Länge über a·a",
+        "difficulty": 1,
+        "text": "Berechne die Länge von $\\vec a$ mit den Komponenten $a_1={a1}$, $a_2={a2}$, $a_3={a3}$ (auf zwei Dezimalen).",
+        "params": [
+         {
+          "name": "a1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "a2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "a3",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "q",
+          "expr": "a1^2+a2^2+a3^2"
+         },
+         {
+          "name": "L",
+          "expr": "sqrt(q)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "|\\vec a|",
+          "kind": "number",
+          "exprs": [
+           "L"
+          ],
+          "vars": [],
+          "display": "\\sqrt{{q}}"
+         }
+        ],
+        "hint": "Berechne zuerst $\\vec a\\cdot\\vec a$.",
+        "steps": [
+         "$\\vec a\\cdot\\vec a = ({a1})^2 + ({a2})^2 + ({a3})^2 = {q}$",
+         "$|\\vec a| = \\sqrt{{q}} \\approx {=round(L,2)}$"
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Winkel in der Ebene",
+        "skill": "Winkelformel",
+        "difficulty": 2,
+        "text": "Bestimme den Winkel zwischen $\\binom{{a1}}{{a2}}$ und $\\binom{{b1}}{{b2}}$ in Grad (auf zwei Dezimalen).",
+        "params": [
+         {
+          "name": "a1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "a2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "a1*b1+a2*b2"
+         },
+         {
+          "name": "qa",
+          "expr": "a1^2+a2^2"
+         },
+         {
+          "name": "qb",
+          "expr": "b1^2+b2^2"
+         },
+         {
+          "name": "c",
+          "expr": "s/(sqrt(qa)*sqrt(qb))"
+         },
+         {
+          "name": "w",
+          "expr": "acos(c)*180/pi"
+         }
+        ],
+        "constraints": [
+         "abs(c) < 0.999"
+        ],
+        "answers": [
+         {
+          "label": "\\varphi",
+          "kind": "number",
+          "exprs": [
+           "w"
+          ],
+          "vars": [],
+          "display": "{=round(w,2)}"
+         }
+        ],
+        "hint": "Berechne $\\vec a\\cdot\\vec b$, $|\\vec a|$ und $|\\vec b|$.",
+        "steps": [
+         "$\\vec a\\cdot\\vec b = {s}$",
+         "$|\\vec a| = \\sqrt{{qa}}$, $|\\vec b| = \\sqrt{{qb}}$",
+         "$\\cos\\varphi = \\frac{{s}}{\\sqrt{{qa}}\\cdot\\sqrt{{qb}}} \\approx {=round(c,4)}$",
+         "$\\varphi \\approx {=round(w,2)}^\\circ$"
+        ]
+       },
+       {
+        "id": "t7",
+        "title": "Winkel im Raum",
+        "skill": "Winkelformel",
+        "difficulty": 3,
+        "text": "Bestimme den Winkel zwischen $\\vec a$ mit den Komponenten ${a1}$, ${a2}$, ${a3}$ und $\\vec b$ mit den Komponenten ${b1}$, ${b2}$, ${b3}$ in Grad (auf zwei Dezimalen).",
+        "params": [
+         {
+          "name": "a1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "a2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "a3",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b1",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b2",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "b3",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "a1*b1+a2*b2+a3*b3"
+         },
+         {
+          "name": "qa",
+          "expr": "a1^2+a2^2+a3^2"
+         },
+         {
+          "name": "qb",
+          "expr": "b1^2+b2^2+b3^2"
+         },
+         {
+          "name": "c",
+          "expr": "s/(sqrt(qa)*sqrt(qb))"
+         },
+         {
+          "name": "w",
+          "expr": "acos(c)*180/pi"
+         }
+        ],
+        "constraints": [
+         "abs(c) < 0.999"
+        ],
+        "answers": [
+         {
+          "label": "\\varphi",
+          "kind": "number",
+          "exprs": [
+           "w"
+          ],
+          "vars": [],
+          "display": "{=round(w,2)}"
+         }
+        ],
+        "hint": "Gleiches Vorgehen wie in der Ebene, nur mit drei Komponenten.",
+        "steps": [
+         "$\\vec a\\cdot\\vec b = {s}$",
+         "$|\\vec a| = \\sqrt{{qa}}$, $|\\vec b| = \\sqrt{{qb}}$",
+         "$\\cos\\varphi = \\frac{{s}}{\\sqrt{{qa}}\\cdot\\sqrt{{qb}}} \\approx {=round(c,4)}$",
+         "$\\varphi \\approx {=round(w,2)}^\\circ$"
+        ]
+       },
+       {
+        "id": "t8",
+        "title": "Rechenregeln",
+        "skill": "Distributiv und Zahlenfaktor",
+        "difficulty": 2,
+        "text": "Es gilt $\\vec a\\cdot\\vec b = {s}$ und $\\vec a\\cdot\\vec c = {t}$. Berechne $\\vec a\\cdot(\\vec b {r:c+}\\vec c)$.",
+        "params": [
+         {
+          "name": "s",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "t",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "r",
+          "min": -4,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "rt",
+          "expr": "r*t"
+         },
+         {
+          "name": "res",
+          "expr": "s+r*t"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Ergebnis",
+          "kind": "number",
+          "exprs": [
+           "res"
+          ],
+          "vars": [],
+          "display": "{res}"
+         }
+        ],
+        "hint": "Distributivgesetz anwenden, dann den Faktor vorziehen.",
+        "steps": [
+         "$\\vec a\\cdot(\\vec b {r:c+}\\vec c) = \\vec a\\cdot\\vec b + ({r})\\,(\\vec a\\cdot\\vec c)$",
+         "$= {s} + ({r})\\cdot({t}) = {s} + ({rt})$",
+         "$= {res}$"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

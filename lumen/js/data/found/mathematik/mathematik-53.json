@@ -1,0 +1,990 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Flächen zwischen Funktionsgraphen",
+  "emoji": "📐",
+  "summary": "Schnittstellen bestimmen, Differenz integrieren, bei Wechseln der oberen Funktion aufteilen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Fläche zwischen zwei Graphen • Erklärung, Berechnung · Studyflix",
+    "url": "https://studyflix.de/ingenieurwissenschaften/flache-zwischen-zwei-graphen-5790"
+   },
+   {
+    "kind": "url",
+    "name": "Mathematrix: Aufgabenbeispiele/ Fläche zwischen zwei Funktionen (Wikibooks)",
+    "url": "https://de.wikibooks.org/wiki/Mathematrix:_Aufgabenbeispiele/_Fl%C3%A4che_zwischen_zwei_Funktionen"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Flächen zwischen Graphen",
+   "blocks": [
+    {
+     "title": "Fläche zwischen zwei Funktionsgraphen",
+     "emoji": "📐",
+     "lernziele": [
+      "mathematik-53"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Erklärung, 3 Schritte, Beispiel, FAQ"
+      },
+      {
+       "source": 2,
+       "location": "Aufgabe mit Exponential- und Polynomfunktion"
+      }
+     ],
+     "overview": [
+      "Zwei Graphen schliessen eine Fläche ein. Du berechnest sie mit **einem Integral über die Differenz**: obere Funktion minus untere Funktion.",
+      "Die Grenzen sind meist die **Schnittstellen** der Graphen. Du findest sie mit $f(x)=g(x)$.",
+      "Wechselt die obere Funktion im Intervall, musst du **an jeder Schnittstelle aufteilen**. Sonst heben sich Teilflächen gegenseitig auf."
+     ],
+     "intro": {
+      "hook": "Stell dir zwei Seile vor, die zwischen zwei Pfosten durchhängen. Wie viel Stoff brauchst du, um die Lücke dazwischen zu füllen?",
+      "why": "Flächen zwischen Graphen sind ein Standardteil jeder Analysis-Prüfung. Das Verfahren ist immer gleich: schneiden, subtrahieren, integrieren.",
+      "goals": [
+       "Du kannst die Schnittstellen zweier Graphen berechnen.",
+       "Du kannst die Fläche zwischen zwei Graphen als Integral der Differenz aufstellen und ausrechnen.",
+       "Du kannst bei mehreren Schnittstellen das Intervall aufteilen und die Teilflächen addieren."
+      ]
+     },
+     "keyPoints": [
+      "Fläche zwischen $f$ und $g$ von $x_1$ bis $x_2$: $A=\\left|\\int_{x_1}^{x_2}(f(x)-g(x))\\,dx\\right|$.",
+      "Schritt 1: Schnittstellen aus $f(x)=g(x)$. Schritt 2: Differenz $f(x)-g(x)$ bilden. Schritt 3: Differenz integrieren.",
+      "Der Betrag sorgt dafür, dass die Fläche **positiv** ist, egal welche Funktion oben liegt.",
+      "Welche Funktion oben liegt, testest du mit einem x-Wert **zwischen** zwei Schnittstellen, z. B. der Mitte.",
+      "Bei mehr als zwei Schnittstellen: an **jeder** Schnittstelle aufteilen, Teilintegrale einzeln in Beträge setzen, dann addieren.",
+      "Liegt die Fläche teilweise unter der x-Achse, ändert das nichts: Es zählt nur die Differenz der beiden Funktionen."
+     ],
+     "examples": [
+      {
+       "concept": "Einfachster Fall",
+       "example": "$f(x)=x$ und $g(x)=x^2$ schneiden sich bei $0$ und $1$. Dazwischen liegt $f$ oben: $A=\\int_0^1(x-x^2)\\,dx=\\frac{1}{6}$."
+      },
+      {
+       "concept": "Gerade und Parabel (Studyflix)",
+       "example": "$f(x)=0{,}5x+2$, $g(x)=-x^2+x+5$. Schnittstellen $-1{,}5$ und $2$. $A=\\left|-\\frac{343}{48}\\right|=\\frac{343}{48}\\approx 7{,}15$ FE."
+      },
+      {
+       "concept": "Drei Schnittstellen",
+       "example": "$f(x)=x^3$, $g(x)=x$ schneiden sich bei $-1$, $0$, $1$. Zwei Teilflächen je $\\frac14$, also $A=\\frac12$. Ohne Aufteilen käme fälschlich $0$ heraus."
+      },
+      {
+       "concept": "Vorgegebenes Intervall mit Schnittstelle darin",
+       "example": "$f(x)=x^2$, $g(x)=2x$ auf $[0;3]$. Schnitt bei $2$. Teilflächen $\\frac43$ und $\\frac43$, zusammen $\\frac83$."
+      },
+      {
+       "concept": "Nicht exakt lösbare Schnittstelle (Wikibooks)",
+       "example": "$g(x)=0{,}5e^x-1$ und $f(x)=-0{,}16x^2-0{,}4x+2{,}75$ auf $[-2;2]$: Schnittstelle nur numerisch, $x_1\\approx1{,}66433$. Aufteilen bei $x_1$, beide Teile addieren: $A\\approx10{,}96$."
+      }
+     ],
+     "story": {
+      "title": "Die Zeltplane",
+      "setting": "Du hilfst beim Bau eines Festzelts. Zwischen zwei gebogenen Stangen soll eine Plane gespannt werden. Die Stangen folgen Funktionsgraphen.",
+      "ending": "Die Plane passt genau. Du hast gelernt: schneiden, subtrahieren, integrieren und bei Wechseln aufteilen.",
+      "scenes": [
+       {
+        "heading": "Wo treffen sich die Stangen?",
+        "narration": [
+         "Die Stangen folgen $f(x)=0{,}5x+2$ und $g(x)=-x^2+x+5$. Zuerst brauchst du die Grenzen.",
+         "Du setzt gleich: $0{,}5x+2=-x^2+x+5$. Umgestellt: $x^2-0{,}5x-3=0$. Die Mitternachtsformel liefert $x_1=-1{,}5$ und $x_2=2$."
+        ],
+        "challenge": {
+         "prompt": "Warum setzt du $f(x)=g(x)$?",
+         "options": [
+          "Um die Schnittstellen als Integrationsgrenzen zu finden",
+          "Um die Fläche direkt zu bekommen",
+          "Um die Ableitung zu bilden"
+         ],
+         "answer": 0,
+         "explain": "Die Schnittstellen begrenzen die eingeschlossene Fläche.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die kleine Testplane",
+        "narration": [
+         "Zum Üben nimmst du $f(x)=x$ und $g(x)=x^2$. Sie schneiden sich bei $0$ und $1$.",
+         "Bei $x=0{,}5$ ist $f=0{,}5$ und $g=0{,}25$. Also liegt $f$ oben. Du integrierst $x-x^2$ von $0$ bis $1$: $\\left[\\frac{x^2}{2}-\\frac{x^3}{3}\\right]_0^1$."
+        ],
+        "challenge": {
+         "prompt": "Ein Probestück liegt zwischen $f(x)=3x$ und $g(x)=x^2$. Berechne die Fläche zwischen den Graphen (exakt).",
+         "options": [],
+         "answer": -1,
+         "explain": "Schnittstellen $0$ und $3$; $\\int_0^3(3x-x^2)\\,dx=\\frac{27}{2}-9=\\frac92$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "9/2"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die grosse Plane",
+        "narration": [
+         "Zurück zu den echten Stangen. Die Differenz ist $f(x)-g(x)=x^2-0{,}5x-3$.",
+         "Stammfunktion: $F(x)=\\frac13x^3-\\frac14x^2-3x$. Es gilt $F(2)=-\\frac{13}{3}$ und $F(-1{,}5)=\\frac{45}{16}$."
+        ],
+        "challenge": {
+         "prompt": "Berechne $F(2)-F(-1{,}5)$ exakt als Bruch.",
+         "options": [],
+         "answer": -1,
+         "explain": "$-\\frac{13}{3}-\\frac{45}{16}=-\\frac{343}{48}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-343/48"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Negatives Ergebnis?",
+        "narration": [
+         "Das Integral ist $-\\frac{343}{48}$. Eine Plane kann aber keine negative Fläche haben.",
+         "Das Minus heisst nur: $f$ liegt **unten**. Du nimmst den Betrag: $A=\\frac{343}{48}\\approx7{,}15$ FE."
+        ],
+        "challenge": {
+         "prompt": "Was machst du mit dem negativen Integralwert?",
+         "options": [
+          "Den Betrag nehmen",
+          "Ihn als Fläche $0$ zählen",
+          "Die Grenzen weglassen"
+         ],
+         "answer": 0,
+         "explain": "Mit dem Betrag wird die Fläche positiv, egal welche Funktion oben liegt.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Wellenstange",
+        "narration": [
+         "Eine Stange folgt $f(x)=x^3$, die andere $g(x)=x$. Sie schneiden sich bei $-1$, $0$ und $1$.",
+         "Ein Kollege rechnet $\\int_{-1}^{1}(x^3-x)\\,dx=0$. Doch da ist sichtbar Plane! Die zwei Teilflächen haben entgegengesetzte Vorzeichen und heben sich auf."
+        ],
+        "challenge": {
+         "prompt": "Berechne die gesamte Fläche zwischen $f(x)=x^3$ und $g(x)=x$.",
+         "options": [],
+         "answer": -1,
+         "explain": "Aufteilen bei $0$: $\\left|\\int_{-1}^0(x^3-x)\\,dx\\right|=\\frac14$ und $\\left|\\int_0^1(x^3-x)\\,dx\\right|=\\frac14$, zusammen $\\frac12$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1/2"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der feste Rahmen",
+        "narration": [
+         "Am Eingang ist der Rahmen fest: von $x=0$ bis $x=3$. Die Stangen sind $f(x)=x^2$ und $g(x)=2x$, Schnitt bei $0$ und $2$.",
+         "Auf $[0;2]$ liegt $g$ oben, auf $[2;3]$ liegt $f$ oben. Du rechnest beide Teile einzeln."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die Fläche zwischen $f(x)=x^2$ und $g(x)=2x$ auf $[0;3]$?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\int_0^2(2x-x^2)\\,dx=\\frac43$ und $\\int_2^3(x^2-2x)\\,dx=\\frac43$, Summe $\\frac83$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "8/3"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Schnittstelle",
+       "definition": "x-Wert, an dem $f(x)=g(x)$ gilt; dort schneiden sich die Graphen."
+      },
+      {
+       "term": "Differenzfunktion",
+       "definition": "Die Funktion $f(x)-g(x)$, die man zur Flächenberechnung integriert."
+      },
+      {
+       "term": "Obere Funktion",
+       "definition": "Die Funktion mit den grösseren Werten in einem Intervall zwischen zwei Schnittstellen."
+      },
+      {
+       "term": "Teilfläche",
+       "definition": "Fläche zwischen zwei aufeinanderfolgenden Schnittstellen; wird einzeln berechnet."
+      },
+      {
+       "term": "Betrag",
+       "definition": "Macht einen negativen Integralwert positiv, damit die Fläche positiv ist."
+      },
+      {
+       "term": "Stammfunktion",
+       "definition": "Funktion $F$ mit $F'=f$; damit wertet man das bestimmte Integral aus."
+      },
+      {
+       "term": "Flächeneinheit (FE)",
+       "definition": "Einheit für Flächen, wenn keine konkrete Einheit gegeben ist."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Die Fläche zwischen zwei Graphen berechnet man mit dem Integral der Differenz der Funktionen.",
+       "isTrue": true,
+       "explain": "$A=\\left|\\int(f(x)-g(x))\\,dx\\right|$."
+      },
+      {
+       "statement": "Die Schnittstellen findet man, indem man $f(x)=0$ setzt.",
+       "isTrue": false,
+       "explain": "Man setzt $f(x)=g(x)$; $f(x)=0$ liefert nur die Nullstellen von $f$."
+      },
+      {
+       "statement": "Ist das Integral der Differenz negativ, liegt die erste Funktion unten.",
+       "isTrue": true,
+       "explain": "Dann ist $f-g<0$ im Intervall; der Betrag liefert die Fläche."
+      },
+      {
+       "statement": "Bei drei Schnittstellen darf man einfach von der kleinsten bis zur grössten integrieren.",
+       "isTrue": false,
+       "explain": "Teilflächen können sich aufheben; man muss an jeder Schnittstelle aufteilen."
+      },
+      {
+       "statement": "Zwischen zwei aufeinanderfolgenden Schnittstellen bleibt dieselbe Funktion oben.",
+       "isTrue": true,
+       "explain": "Ein Wechsel ist nur an einer Schnittstelle möglich."
+      },
+      {
+       "statement": "Liegt die Fläche unter der x-Achse, muss man zusätzlich die Nullstellen beider Funktionen als Grenzen verwenden.",
+       "isTrue": false,
+       "explain": "Für die Fläche zwischen den Graphen zählen nur die Schnittstellen der beiden Graphen."
+      },
+      {
+       "statement": "Die Fläche zwischen $f(x)=x$ und $g(x)=x^2$ beträgt $\\frac16$.",
+       "isTrue": true,
+       "explain": "$\\int_0^1(x-x^2)\\,dx=\\frac12-\\frac13=\\frac16$."
+      },
+      {
+       "statement": "$\\int_{-1}^{1}(x^3-x)\\,dx=0$ zeigt, dass $f(x)=x^3$ und $g(x)=x$ keine Fläche einschliessen.",
+       "isTrue": false,
+       "explain": "Zwei Teilflächen von je $\\frac14$ heben sich nur im Integral auf; die Fläche ist $\\frac12$."
+      },
+      {
+       "statement": "Welche Funktion oben liegt, prüft man mit einem Testwert zwischen den Schnittstellen.",
+       "isTrue": true,
+       "explain": "Zum Beispiel mit der Mitte $\\frac{x_1+x_2}{2}$."
+      },
+      {
+       "statement": "Wenn man $g-f$ statt $f-g$ integriert, ändert sich der Betrag der Fläche.",
+       "isTrue": false,
+       "explain": "Nur das Vorzeichen des Integrals ändert sich, der Betrag bleibt gleich."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist der erste Schritt bei der Fläche zwischen zwei Graphen?",
+       "options": [
+        "Schnittstellen berechnen",
+        "Ableiten",
+        "Nullstellen von $f$ suchen",
+        "Fläche schätzen"
+       ],
+       "answer": 0,
+       "explain": "Die Schnittstellen liefern die Grenzen."
+      },
+      {
+       "question": "Welche Gleichung liefert die Schnittstellen von $f$ und $g$?",
+       "options": [
+        "$f'(x)=g'(x)$",
+        "$f(x)=0$",
+        "$f(x)=g(x)$",
+        "$f(x)\\cdot g(x)=0$"
+       ],
+       "answer": 2,
+       "explain": "An Schnittstellen haben beide denselben Funktionswert."
+      },
+      {
+       "question": "Was wird integriert?",
+       "options": [
+        "$f(x)\\cdot g(x)$",
+        "$f(x)-g(x)$",
+        "$f(x)+g(x)$",
+        "$f'(x)-g'(x)$"
+       ],
+       "answer": 1,
+       "explain": "Die Differenzfunktion."
+      },
+      {
+       "question": "Das Integral der Differenz ist $-5$. Wie gross ist die Fläche?",
+       "options": [
+        "$-5$",
+        "$0$",
+        "$10$",
+        "$5$"
+       ],
+       "answer": 3,
+       "explain": "Man nimmt den Betrag."
+      },
+      {
+       "question": "Die Graphen schneiden sich bei $-2$, $1$ und $4$. Wie viele Teilintegrale brauchst du?",
+       "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+       ],
+       "answer": 0,
+       "explain": "Von $-2$ bis $1$ und von $1$ bis $4$."
+      },
+      {
+       "question": "Wie prüfst du, welche Funktion zwischen $x_1=0$ und $x_2=4$ oben liegt?",
+       "options": [
+        "Werte bei $x=5$ vergleichen",
+        "Werte bei $x=2$ vergleichen",
+        "Ableitungen bei $0$ vergleichen",
+        "Gar nicht nötig, wenn man nie den Betrag nimmt"
+       ],
+       "answer": 1,
+       "explain": "Ein Testwert im Intervall, z. B. die Mitte."
+      },
+      {
+       "question": "Fläche zwischen $f(x)=x^2$ und $g(x)=4x$?",
+       "options": [
+        "$\\frac{16}{3}$",
+        "$\\frac{32}{3}$",
+        "$\\frac{64}{3}$",
+        "$8$"
+       ],
+       "answer": 1,
+       "explain": "$\\int_0^4(4x-x^2)\\,dx=32-\\frac{64}{3}=\\frac{32}{3}$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Grenzen des Integrals sind die ___ der beiden Graphen.",
+       "answer": "Schnittstellen",
+       "hint": "Wo $f(x)=g(x)$ gilt."
+      },
+      {
+       "sentence": "Man integriert die ___ $f(x)-g(x)$.",
+       "answer": "Differenz",
+       "hint": "Obere minus untere Funktion."
+      },
+      {
+       "sentence": "Damit die Fläche positiv ist, nimmt man den ___ des Integrals.",
+       "answer": "Betrag",
+       "hint": "Betragsstriche."
+      },
+      {
+       "sentence": "Bei mehr als zwei Schnittstellen teilt man das Intervall an jeder ___ auf.",
+       "answer": "Schnittstelle",
+       "hint": "Dort kann die obere Funktion wechseln."
+      },
+      {
+       "sentence": "Die Fläche zwischen $f(x)=x$ und $g(x)=x^2$ beträgt ___.",
+       "answer": "1/6",
+       "hint": "$\\frac12-\\frac13$"
+      },
+      {
+       "sentence": "Welche Funktion oben liegt, testet man mit einem x-Wert ___ den Schnittstellen.",
+       "answer": "zwischen",
+       "hint": "Zum Beispiel die Mitte."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Bringe das Verfahren in die richtige Reihenfolge.",
+       "items": [
+        "$f(x)=g(x)$ lösen (Schnittstellen)",
+        "Differenz $f(x)-g(x)$ bilden",
+        "Differenz zwischen benachbarten Schnittstellen integrieren",
+        "Beträge der Teilintegrale addieren"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Fläche zwischen $f(x)=x^2$ und $g(x)=x+2$?",
+       "options": [
+        "$\\frac{9}{2}$",
+        "$\\frac{9}{4}$",
+        "$3$",
+        "$\\frac{7}{2}$"
+       ],
+       "answer": 0,
+       "explain": "Schnitt bei $-1$ und $2$; $\\int_{-1}^2(x+2-x^2)\\,dx=\\frac92$."
+      },
+      {
+       "question": "Fläche zwischen $f(x)=-x^2+4$ und $g(x)=x^2-4$?",
+       "options": [
+        "$\\frac{32}{3}$",
+        "$16$",
+        "$\\frac{64}{3}$",
+        "$\\frac{128}{3}$"
+       ],
+       "answer": 2,
+       "explain": "Schnitt bei $\\pm2$; $\\int_{-2}^2(8-2x^2)\\,dx=32-\\frac{32}{3}=\\frac{64}{3}$."
+      },
+      {
+       "question": "Fläche zwischen $f(x)=x^3$ und $g(x)=4x$?",
+       "options": [
+        "$0$",
+        "$4$",
+        "$8$",
+        "$16$"
+       ],
+       "answer": 2,
+       "explain": "Schnitt bei $-2,0,2$; jede Teilfläche $4$, zusammen $8$."
+      },
+      {
+       "question": "Fläche zwischen $f(x)=x^2$ und $g(x)=x$ auf $[0;2]$?",
+       "options": [
+        "$1$",
+        "$\\frac23$",
+        "$\\frac56$",
+        "$\\frac16$"
+       ],
+       "answer": 0,
+       "explain": "Schnitt bei $1$: $\\frac16+\\frac56=1$."
+      },
+      {
+       "question": "Warum liefert $\\int_{-1}^1(x^3-x)\\,dx$ nicht die Fläche zwischen $x^3$ und $x$?",
+       "options": [
+        "Weil $x^3$ keine Stammfunktion hat",
+        "Weil sich Teilflächen mit entgegengesetztem Vorzeichen aufheben",
+        "Weil die Grenzen falsch sind",
+        "Weil man immer zuerst ableiten muss"
+       ],
+       "answer": 1,
+       "explain": "Bei $0$ wechselt die obere Funktion."
+      },
+      {
+       "question": "$f(x)=0{,}5x+2$, $g(x)=-x^2+x+5$. Welche Schnittstellen?",
+       "options": [
+        "$-2$ und $1{,}5$",
+        "$-1{,}5$ und $2$",
+        "$0$ und $3$",
+        "$-3$ und $1$"
+       ],
+       "answer": 1,
+       "explain": "$x^2-0{,}5x-3=0$ hat die Lösungen $-1{,}5$ und $2$."
+      },
+      {
+       "question": "Zu $f(x)-g(x)=x^2-0{,}5x-3$: welche Stammfunktion stimmt?",
+       "options": [
+        "$\\frac13x^3-\\frac14x^2-3x$",
+        "$\\frac13x^3-\\frac12x^2-3x$",
+        "$2x-0{,}5$",
+        "$x^3-0{,}25x^2-3x$"
+       ],
+       "answer": 0,
+       "explain": "Jeden Term einzeln aufleiten: $\\frac{x^3}{3}$, $-\\frac{0{,}5x^2}{2}=-\\frac14x^2$, $-3x$."
+      },
+      {
+       "question": "Eine Schnittstelle lässt sich nur numerisch bestimmen ($x_1\\approx1{,}664$). Was ändert sich am Verfahren?",
+       "options": [
+        "Man darf nicht mehr aufteilen",
+        "Nichts Grundsätzliches: man teilt bei $x_1$ auf und rechnet mit dem Näherungswert",
+        "Man integriert nur noch eine Funktion",
+        "Die Fläche ist dann immer 0"
+       ],
+       "answer": 1,
+       "explain": "So im Wikibooks-Beispiel: aufteilen bei $x_1$, beide Teile addieren."
+      },
+      {
+       "question": "Fläche zwischen $f(x)=x^2$ und $g(x)=3x$ auf $[0;4]$?",
+       "options": [
+        "$\\frac92$",
+        "$\\frac{11}{6}$",
+        "$\\frac{16}{3}$",
+        "$\\frac{19}{3}$"
+       ],
+       "answer": 3,
+       "explain": "$\\frac92+\\int_3^4(x^2-3x)\\,dx=\\frac92+\\frac{11}{6}=\\frac{19}{3}$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Fläche zwischen zwei Graphen",
+        "latex": "A=\\left|\\int_{x_1}^{x_2}\\big(f(x)-g(x)\\big)\\,dx\\right|",
+        "explain": "Wenn sich $f$ und $g$ bei $x_1$ und $x_2$ schneiden und dazwischen nicht."
+       },
+       {
+        "name": "Mehrere Schnittstellen",
+        "latex": "A=\\left|\\int_{x_1}^{x_2}(f-g)\\,dx\\right|+\\left|\\int_{x_2}^{x_3}(f-g)\\,dx\\right|+\\dots",
+        "explain": "Wenn die obere Funktion im Intervall wechselt."
+       },
+       {
+        "name": "Schnittbedingung",
+        "latex": "f(x)=g(x)",
+        "explain": "Liefert die Schnittstellen als Integrationsgrenzen."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Gerade und Parabel (Einstieg)",
+        "problem": "Berechne die Fläche zwischen $f(x)=x$ und $g(x)=x^2$.",
+        "result": "$A=\\frac16$",
+        "steps": [
+         {
+          "explain": "Schnittstellen: gleichsetzen und faktorisieren.",
+          "work": "x=x^2\\Rightarrow x(x-1)=0\\Rightarrow x_1=0,\\;x_2=1",
+          "check": {
+           "prompt": "Welche Schnittstellen?",
+           "kind": "set",
+           "exprs": [
+            "0",
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Differenz bilden.",
+          "work": "f(x)-g(x)=x-x^2",
+          "check": {
+           "prompt": "Differenz $f(x)-g(x)$?",
+           "kind": "expression",
+           "exprs": [
+            "x-x^2"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Integrieren und Grenzen einsetzen.",
+          "work": "\\int_0^1(x-x^2)\\,dx=\\left[\\tfrac{x^2}{2}-\\tfrac{x^3}{3}\\right]_0^1=\\tfrac12-\\tfrac13=\\tfrac16",
+          "check": {
+           "prompt": "Wert des Integrals?",
+           "kind": "number",
+           "exprs": [
+            "1/6"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Beispiel von Studyflix",
+        "problem": "Berechne die Fläche zwischen $f(x)=0{,}5x+2$ und $g(x)=-x^2+x+5$.",
+        "result": "$A=\\frac{343}{48}\\approx7{,}15$ FE",
+        "steps": [
+         {
+          "explain": "Gleichsetzen und auf null bringen.",
+          "work": "0{,}5x+2=-x^2+x+5\\Rightarrow x^2-0{,}5x-3=0",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Mitternachtsformel: Diskriminante $0{,}25+12=12{,}25$, Wurzel $3{,}5$.",
+          "work": "x_{1,2}=\\frac{0{,}5\\pm3{,}5}{2}\\Rightarrow x_1=-1{,}5,\\;x_2=2",
+          "check": {
+           "prompt": "Schnittstellen?",
+           "kind": "set",
+           "exprs": [
+            "-1.5",
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Differenz bilden und aufleiten.",
+          "work": "f(x)-g(x)=x^2-0{,}5x-3,\\quad F(x)=\\tfrac13x^3-\\tfrac14x^2-3x",
+          "check": {
+           "prompt": "Stammfunktion $F(x)$?",
+           "kind": "expression",
+           "exprs": [
+            "x^3/3-x^2/4-3*x"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Grenzen einsetzen.",
+          "work": "F(2)=\\tfrac83-1-6=-\\tfrac{13}{3},\\quad F(-1{,}5)=-1{,}125-0{,}5625+4{,}5=\\tfrac{45}{16}",
+          "check": {
+           "prompt": "$F(2)$?",
+           "kind": "number",
+           "exprs": [
+            "-13/3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Differenz und Betrag. (Studyflix rundet auf 7,14; exakt nachgerechnet ergibt sich gerundet 7,15.)",
+          "work": "A=\\left|-\\tfrac{13}{3}-\\tfrac{45}{16}\\right|=\\tfrac{343}{48}\\approx7{,}15",
+          "check": {
+           "prompt": "Fläche exakt?",
+           "kind": "number",
+           "exprs": [
+            "343/48"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Drei Schnittstellen",
+        "problem": "Berechne die Fläche zwischen $f(x)=x^3$ und $g(x)=x$.",
+        "result": "$A=\\frac12$",
+        "steps": [
+         {
+          "explain": "Gleichsetzen und faktorisieren.",
+          "work": "x^3-x=x(x-1)(x+1)=0\\Rightarrow x\\in\\{-1;0;1\\}",
+          "check": {
+           "prompt": "Schnittstellen?",
+           "kind": "set",
+           "exprs": [
+            "-1",
+            "0",
+            "1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Erste Teilfläche von $-1$ bis $0$.",
+          "work": "\\int_{-1}^0(x^3-x)\\,dx=\\left[\\tfrac{x^4}{4}-\\tfrac{x^2}{2}\\right]_{-1}^0=0-\\left(\\tfrac14-\\tfrac12\\right)=\\tfrac14",
+          "check": {
+           "prompt": "Erste Teilfläche?",
+           "kind": "number",
+           "exprs": [
+            "1/4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Zweite Teilfläche von $0$ bis $1$, Betrag nehmen.",
+          "work": "\\int_0^1(x^3-x)\\,dx=\\tfrac14-\\tfrac12=-\\tfrac14\\Rightarrow\\tfrac14",
+          "check": {
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beträge addieren.",
+          "work": "A=\\tfrac14+\\tfrac14=\\tfrac12",
+          "check": {
+           "prompt": "Gesamtfläche?",
+           "kind": "number",
+           "exprs": [
+            "1/2"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Fester Rahmen mit Schnittstelle darin",
+        "problem": "Berechne die Fläche zwischen $f(x)=x^2$ und $g(x)=2x$ auf $[0;3]$.",
+        "result": "$A=\\frac83$",
+        "steps": [
+         {
+          "explain": "Schnittstellen im Intervall.",
+          "work": "x^2=2x\\Rightarrow x(x-2)=0\\Rightarrow x=0,\\;x=2",
+          "check": {
+           "prompt": "Schnittstellen?",
+           "kind": "set",
+           "exprs": [
+            "0",
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Auf $[0;2]$ liegt $g$ oben (Test $x=1$: $2>1$).",
+          "work": "\\int_0^2(2x-x^2)\\,dx=4-\\tfrac83=\\tfrac43",
+          "check": {
+           "prompt": "Teilfläche auf $[0;2]$?",
+           "kind": "number",
+           "exprs": [
+            "4/3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Auf $[2;3]$ liegt $f$ oben (Test $x=2{,}5$: $6{,}25>5$).",
+          "work": "\\int_2^3(x^2-2x)\\,dx=(9-9)-\\left(\\tfrac83-4\\right)=\\tfrac43",
+          "check": {
+           "prompt": "Teilfläche auf $[2;3]$?",
+           "kind": "number",
+           "exprs": [
+            "4/3"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Addieren.",
+          "work": "A=\\tfrac43+\\tfrac43=\\tfrac83",
+          "check": {
+           "prompt": "Gesamtfläche?",
+           "kind": "number",
+           "exprs": [
+            "8/3"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Normalparabel und Ursprungsgerade",
+        "skill": "Schnittstellen und Fläche",
+        "difficulty": 1,
+        "text": "Berechne die Fläche zwischen $f(x)=x^2$ und $g(x)={a:c}x$.",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "A",
+          "kind": "number",
+          "exprs": [
+           "a^3/6"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze $x^2={a:c}x$ und klammere $x$ aus.",
+        "steps": [
+         "Schnittstellen: $x^2={a:c}x \\Rightarrow x(x-{a})=0$, also $x=0$ und $x={a}$.",
+         "Zwischen den Schnittstellen liegt $g$ oben.",
+         "$A=\\int_0^{{a}}({a:c}x-x^2)\\,dx=\\left[\\frac{{a}}{2}x^2-\\frac{x^3}{3}\\right]_0^{{a}}=\\frac{{=a^3}}{2}-\\frac{{=a^3}}{3}=\\frac{{=a^3}}{6}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Parabel und Gerade",
+        "skill": "Schnittstellen und Fläche",
+        "difficulty": 2,
+        "text": "Berechne die Fläche zwischen $f(x)=x^2$ und $g(x)={s:c}x {p:+}$.",
+        "params": [
+         {
+          "name": "r1",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "r2",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "r1+r2"
+         },
+         {
+          "name": "p",
+          "expr": "-r1*r2"
+         }
+        ],
+        "constraints": [
+         "r1 < r2",
+         "s != 0"
+        ],
+        "answers": [
+         {
+          "label": "A",
+          "kind": "number",
+          "exprs": [
+           "(r2-r1)^3/6"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze gleich und bringe alles auf eine Seite: $x^2-({s})x-({p})=0$.",
+        "steps": [
+         "Schnittstellen: $x^2={s:c}x {p:+}$ hat die Lösungen $x_1={r1}$ und $x_2={r2}$.",
+         "Zwischen $x_1$ und $x_2$ liegt die Gerade oben.",
+         "$A=\\int_{{r1}}^{{r2}}\\left({s:c}x {p:+}-x^2\\right)dx=\\frac{{=(r2-r1)^3}}{6}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Zwei gespiegelte Parabeln",
+        "skill": "Fläche zwischen zwei Parabeln",
+        "difficulty": 2,
+        "text": "Berechne die Fläche zwischen $f(x)=-x^2+{c}$ und $g(x)=x^2-{c}$.",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "c",
+          "expr": "m^2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "A",
+          "kind": "number",
+          "exprs": [
+           "8*m^3/3"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Gleichsetzen: $2x^2={=2*c}$.",
+        "steps": [
+         "Schnittstellen: $-x^2+{c}=x^2-{c}\\Rightarrow x^2={c}\\Rightarrow x=\\pm{m}$.",
+         "Differenz: $f(x)-g(x)={=2*c}-2x^2$, dazwischen liegt $f$ oben.",
+         "$A=\\int_{-{m}}^{{m}}({=2*c}-2x^2)\\,dx=\\left[{=2*c}x-\\frac{2x^3}{3}\\right]_{-{m}}^{{m}}=\\frac{{=8*m^3}}{3}$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Drei Schnittstellen",
+        "skill": "Aufteilen an Schnittstellen",
+        "difficulty": 3,
+        "text": "Berechne die gesamte Fläche zwischen $f(x)=x^3$ und $g(x)={c}x$.",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "c",
+          "expr": "m^2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "A",
+          "kind": "number",
+          "exprs": [
+           "m^4/2"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Faktorisiere $x^3-{c}x=x(x^2-{c})$.",
+        "steps": [
+         "Schnittstellen: $x=-{m}$, $x=0$, $x={m}$.",
+         "Teilfläche auf $[0;{m}]$: $\\int_0^{{m}}({c}x-x^3)\\,dx=\\frac{{=m^4}}{2}-\\frac{{=m^4}}{4}=\\frac{{=m^4}}{4}$.",
+         "Aus Symmetrie ist die Teilfläche auf $[-{m};0]$ gleich gross.",
+         "$A=2\\cdot\\frac{{=m^4}}{4}=\\frac{{=m^4}}{2}$. Ohne Aufteilen käme $0$ heraus."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Fester Rahmen",
+        "skill": "Aufteilen bei vorgegebenem Intervall",
+        "difficulty": 3,
+        "text": "Berechne die Fläche zwischen $f(x)=x^2$ und $g(x)={a:c}x$ auf $[0;{b}]$.",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [
+         "a < b"
+        ],
+        "answers": [
+         {
+          "label": "A",
+          "kind": "number",
+          "exprs": [
+           "b^3/3-a*b^2/2+a^3/3"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Die Schnittstelle $x={a}$ liegt im Intervall: dort aufteilen.",
+        "steps": [
+         "Schnittstellen: $x=0$ und $x={a}$.",
+         "Auf $[0;{a}]$ liegt $g$ oben: $\\int_0^{{a}}({a:c}x-x^2)\\,dx=\\frac{{=a^3}}{6}$.",
+         "Auf $[{a};{b}]$ liegt $f$ oben: $\\int_{{a}}^{{b}}(x^2-{a:c}x)\\,dx=\\left[\\frac{x^3}{3}-\\frac{{a}}{2}x^2\\right]_{{a}}^{{b}}$.",
+         "Beide Teile addieren: $A=\\frac{{b}^3}{3}-\\frac{{a}\\cdot{b}^2}{2}+\\frac{{a}^3}{3}={=b^3/3-a*b^2/2+a^3/3}$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

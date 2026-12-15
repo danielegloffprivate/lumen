@@ -1,0 +1,1158 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Den Wertebereich einer Funktion bestimmen",
+  "emoji": "📏",
+  "summary": "Wertebereich (Wertemenge) einer Funktion bestimmen: Intervallschreibweise, typische Funktionstypen, Extrempunkte über die Ableitung, Grenzverhalten und Intervalle.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wertebereich – mit Beispielen einfach erklärt · Studyflix",
+    "url": "https://studyflix.de/mathematik/wertebereich-1884"
+   },
+   {
+    "kind": "url",
+    "name": "Wertemenge • einfach erklärt! · Studyflix",
+    "url": "https://studyflix.de/mathematik/wertemenge-6672"
+   },
+   {
+    "kind": "url",
+    "name": "Kurvendiskussion · Studyflix",
+    "url": "https://studyflix.de/mathematik/kurvendiskussion-3076"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Wertebereich bestimmen",
+   "blocks": [
+    {
+     "title": "Wertebereich bestimmen – mit Extrempunkten und Grenzwerten",
+     "emoji": "📏",
+     "lernziele": [
+      "mathematik-42"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wertebereich: Definition, Funktionstypen, gebrochenrationale Funktionen, Intervall"
+      },
+      {
+       "source": 2,
+       "location": "Wertemenge vs. Zielmenge, Schreibweisen, Scheitelpunktform"
+      },
+      {
+       "source": 3,
+       "location": "Kurvendiskussion: Extrempunkte, Grenzverhalten, Wertebereich"
+      }
+     ],
+     "overview": [
+      "Der **Wertebereich** $W$ ist die Menge aller y-Werte, die eine Funktion annimmt. Man setzt dafür alle erlaubten x-Werte aus dem Definitionsbereich ein. Wertebereich und Wertemenge bedeuten dasselbe.",
+      "Die Grenzen des Wertebereichs liefern meist zwei Dinge: die **Extrempunkte** (über $f'(x)=0$) und das **Verhalten an den Rändern** (über Grenzwerte). Bei einem vorgegebenen Intervall zählen auch die Funktionswerte an den Intervallrändern.",
+      "Man schreibt den Wertebereich als Intervall, z. B. $W=[-4;\\,+\\infty[$. Eckige Klammer nach innen: Wert gehört dazu. Klammer nach aussen: Wert gehört nicht dazu. Bei $\\pm\\infty$ ist die Klammer immer offen."
+     ],
+     "intro": {
+      "hook": "Stell dir den Graphen als Bergkette vor: Der Wertebereich sagt dir, wie tief das tiefste Tal und wie hoch der höchste Gipfel ist – und ob die Berge unendlich weiter steigen.",
+      "why": "Der Wertebereich gehört zu jeder vollständigen Kurvendiskussion. Mit Ableitungen findest du die entscheidenden Hoch- und Tiefpunkte, mit Grenzwerten die offenen Enden.",
+      "goals": [
+       "Du kannst den Wertebereich in Intervallschreibweise korrekt angeben.",
+       "Du kannst mit $f'(x)=0$ und $f''$ Extrempunkte finden und daraus Grenzen von $W$ ablesen.",
+       "Du kannst mit Grenzwerten für $x\\to\\pm\\infty$ entscheiden, ob $W$ nach oben oder unten offen ist.",
+       "Du kannst den Wertebereich auf einem vorgegebenen Intervall bestimmen."
+      ]
+     },
+     "keyPoints": [
+      "Wertebereich = alle y-Werte, die $f$ für erlaubte x-Werte tatsächlich annimmt.",
+      "Die **Zielmenge** (meist $\\mathbb{R}$) ist grösser; sie enthält den Wertebereich nur.",
+      "Ein einzelner eingesetzter x-Wert liefert nur **einen Punkt** von $W$, nicht den ganzen Wertebereich.",
+      "Extrempunkte: $f'(x_E)=0$; $f''(x_E)>0$ heisst Tiefpunkt, $f''(x_E)<0$ heisst Hochpunkt. y-Wert: $x_E$ in $f$ einsetzen.",
+      "Grenzwerte für $x\\to\\pm\\infty$ zeigen, ob der Graph gegen $\\pm\\infty$ läuft oder sich einem Wert nähert.",
+      "Lineare Funktionen und Polynome mit ungeradem Grad: $W=\\mathbb{R}$. Parabeln: $W=[e;\\,+\\infty[$ (nach oben offen) bzw. $W=]-\\infty;\\,e]$ (nach unten offen).",
+      "Auf einem Intervall: Extremwerte im Intervall **und** Randwerte vergleichen.",
+      "Gebrochenrational: Definitionslücken, Extrempunkte, Randbereiche je Teilintervall, dann alles zusammensetzen."
+     ],
+     "examples": [
+      {
+       "concept": "Konstante Funktion",
+       "example": "$f(x)=3$ hat nur den y-Wert 3, also $W=\\{3\\}$."
+      },
+      {
+       "concept": "Parabel nach oben offen",
+       "example": "$f(x)=(x-1)^2-4$: Tiefpunkt bei $x=1$, $f(1)=-4$, also $W=[-4;\\,+\\infty[$."
+      },
+      {
+       "concept": "Parabel nach unten offen",
+       "example": "$g(x)=-2(x-5)^2+4$: Hochpunkt mit y-Wert 4, also $W=]-\\infty;\\,4]$."
+      },
+      {
+       "concept": "Wertemenge vs. Zielmenge",
+       "example": "$f(x)=x^2$: $W=\\mathbb{R}_0^+$, weil ein Quadrat nie negativ ist. Die Zielmenge ist $\\mathbb{R}$."
+      },
+      {
+       "concept": "Sinus mit Streckung und Verschiebung",
+       "example": "$2\\sin(x)$ hat $W=[-2;\\,2]$; $\\sin(x)+3$ hat $W=[2;\\,4]$."
+      },
+      {
+       "concept": "Ungerader Grad",
+       "example": "$f(x)=(x-3)^3+1$ hat $W=\\mathbb{R}$."
+      }
+     ],
+     "story": {
+      "title": "Die Vermessung der Bergkette",
+      "setting": "Du bist Kartografin bzw. Kartograf in einer Expedition. Jede Bergkette ist der Graph einer Funktion. Deine Aufgabe: für jede Kette angeben, welche Höhen (y-Werte) vorkommen.",
+      "ending": "Am Ende hängt deine Karte im Lager: Für jede Kette steht der Wertebereich daneben – mit Tälern, Gipfeln und offenen Enden korrekt vermerkt.",
+      "scenes": [
+       {
+        "heading": "Das flache Plateau",
+        "narration": [
+         "Die erste Ebene ist völlig flach: $f(x)=3$. Egal wo du misst, die Höhe ist immer 3.",
+         "Der Wertebereich ist also nur eine einzige Zahl: $W=\\{3\\}$. Eine schräge Gerade wie $f(x)=2x$ dagegen erreicht jede Höhe: $W=\\mathbb{R}$."
+        ],
+        "challenge": {
+         "prompt": "Welchen Wertebereich hat $f(x)=5x$?",
+         "options": [
+          "$W=\\{5\\}$",
+          "$W=\\mathbb{R}$",
+          "$W=[0;\\,+\\infty[$"
+         ],
+         "answer": 1,
+         "explain": "Eine lineare Funktion mit Steigung $\\neq 0$ nimmt jeden y-Wert an: $W=\\mathbb{R}$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Das Tal",
+        "narration": [
+         "Nun ein Tal: $f(x)=(x-1)^2-4$. Die Parabel ist nach oben offen.",
+         "Der tiefste Punkt ist der Scheitel $(1\\,|\\,-4)$. Nach oben geht es unendlich weiter. Also $W=[-4;\\,+\\infty[$ – die $-4$ gehört dazu, deshalb die geschlossene Klammer."
+        ],
+        "challenge": {
+         "prompt": "Das Tal $f(x)=3(x-2)^2+1$: Was ist der kleinste y-Wert (untere Grenze von $W$)?",
+         "options": [],
+         "answer": -1,
+         "explain": "Scheitel $(2\\,|\\,1)$, Parabel nach oben offen: $W=[1;\\,+\\infty[$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Gipfel mit der Ableitung",
+        "narration": [
+         "Die nächste Kette ist $f(x)=2x^2-16x+12$ – keine Scheitelpunktform. Du nimmst die Ableitung: $f'(x)=4x-16$.",
+         "$f'(x)=0$ ergibt $x=4$. $f''(x)=4>0$, also Tiefpunkt. $f(4)=32-64+12=-20$. Also $W=[-20;\\,+\\infty[$."
+        ],
+        "challenge": {
+         "prompt": "Bestimme für $f(x)=x^2-6x+2$ den kleinsten Funktionswert.",
+         "options": [],
+         "answer": -1,
+         "explain": "$f'(x)=2x-6=0 \\Rightarrow x=3$; $f(3)=9-18+2=-7$; also $W=[-7;\\,+\\infty[$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "-7"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die endlose Kette",
+        "narration": [
+         "Jetzt $f(x)=\\tfrac13x^3+\\tfrac12x^2-6x+5$. Mit $f'(x)=x^2+x-6=0$ findest du $x=-3$ und $x=2$: Hochpunkt $(-3\\,|\\,18{,}5)$, Tiefpunkt $(2\\,|\\,-\\tfrac73)$.",
+         "Aber Vorsicht: Der Grad ist ungerade. Für $x\\to+\\infty$ geht $f$ gegen $+\\infty$, für $x\\to-\\infty$ gegen $-\\infty$. Hoch- und Tiefpunkt sind nur lokal. Also $W=\\mathbb{R}$."
+        ],
+        "challenge": {
+         "prompt": "Warum ist der Hochpunkt $(-3\\,|\\,18{,}5)$ hier keine obere Grenze von $W$?",
+         "options": [
+          "Weil $f''(-3)<0$ ist",
+          "Weil $f(x)\\to+\\infty$ für $x\\to+\\infty$",
+          "Weil der Tiefpunkt über dem Hochpunkt liegt"
+         ],
+         "answer": 1,
+         "explain": "Der Grenzwert zeigt: Die Funktion wird beliebig gross. Ein lokaler Hochpunkt begrenzt $W$ dann nicht.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Nur ein Ausschnitt",
+        "narration": [
+         "Die Expedition misst dieselbe Kette nur zwischen $x=-4$ und $x=3$. Jetzt zählen Extremwerte **und** Randwerte.",
+         "$f(-4)=\\tfrac{47}{3}\\approx15{,}67$, $f(3)=0{,}5$, Hochpunkt $18{,}5$, Tiefpunkt $-\\tfrac73$. Grösster Wert $18{,}5$, kleinster $-\\tfrac73$: $W=[-\\tfrac73;\\,\\tfrac{37}{2}]$."
+        ],
+        "challenge": {
+         "prompt": "Welchen grössten Wert hat $f(x)=x^2$ auf dem Intervall $[-1;\\,3]$?",
+         "options": [],
+         "answer": -1,
+         "explain": "Tiefpunkt $f(0)=0$, Randwerte $f(-1)=1$ und $f(3)=9$. Also $W=[0;\\,9]$, das Maximum ist 9.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "9"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Nebel im Westen",
+        "narration": [
+         "Die letzte Kette: $f(x)=2x\\,e^x$. $f'(x)=2e^x(1+x)=0$ gibt $x=-1$, dort ein Tiefpunkt mit $f(-1)=-\\tfrac{2}{e}\\approx-0{,}74$.",
+         "Grenzwerte: Für $x\\to+\\infty$ geht $f$ gegen $+\\infty$, für $x\\to-\\infty$ gegen $0$. Der Wert 0 liegt über dem Tiefpunkt, also ändert er nichts: $W=[-\\tfrac{2}{e};\\,+\\infty[$."
+        ],
+        "challenge": {
+         "prompt": "Welchen Wertebereich hat $f(x)=e^x$?",
+         "options": [
+          "$W=\\mathbb{R}$",
+          "$W=[0;\\,+\\infty[$",
+          "$W=\\mathbb{R}^+$"
+         ],
+         "answer": 2,
+         "explain": "Die e-Funktion ist immer positiv und nähert sich 0 nur an: $W=\\mathbb{R}^+$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Wertebereich / Wertemenge",
+       "definition": "Menge aller y-Werte, die eine Funktion für die erlaubten x-Werte annimmt."
+      },
+      {
+       "term": "Zielmenge",
+       "definition": "Obermenge, die den Wertebereich enthält; meist $\\mathbb{R}$."
+      },
+      {
+       "term": "Definitionsbereich",
+       "definition": "Menge aller x-Werte, die man in die Funktion einsetzen darf."
+      },
+      {
+       "term": "Extrempunkt",
+       "definition": "Hoch- oder Tiefpunkt; notwendige Bedingung $f'(x_E)=0$."
+      },
+      {
+       "term": "Hinreichende Bedingung",
+       "definition": "$f''(x_E)<0$: Hochpunkt; $f''(x_E)>0$: Tiefpunkt."
+      },
+      {
+       "term": "Grenzverhalten",
+       "definition": "Verhalten der Funktion für $x\\to+\\infty$ und $x\\to-\\infty$, untersucht mit dem Limes."
+      },
+      {
+       "term": "Definitionslücke",
+       "definition": "x-Wert, der nicht erlaubt ist, z. B. eine Nullstelle des Nenners."
+      },
+      {
+       "term": "Intervallschreibweise",
+       "definition": "Angabe wie $[a;\\,b]$ oder $]a;\\,+\\infty[$; eckige Klammer nach innen = Wert gehört dazu."
+      },
+      {
+       "term": "Scheitelpunktform",
+       "definition": "$f(x)=a(x-d)^2+e$; daraus liest man den y-Wert $e$ des Scheitels direkt ab."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Wertebereich und Wertemenge bezeichnen dasselbe.",
+       "isTrue": true,
+       "explain": "Beide Begriffe meinen die Menge aller angenommenen y-Werte."
+      },
+      {
+       "statement": "Die Zielmenge ist immer gleich dem Wertebereich.",
+       "isTrue": false,
+       "explain": "Die Zielmenge ist eine Obermenge, z. B. $\\mathbb{R}$ für $f(x)=x^2$, während $W=\\mathbb{R}_0^+$."
+      },
+      {
+       "statement": "Jede lineare Funktion $f(x)=mx+q$ mit $m\\neq0$ hat $W=\\mathbb{R}$.",
+       "isTrue": true,
+       "explain": "Eine Gerade mit Steigung erreicht jeden y-Wert."
+      },
+      {
+       "statement": "Ein Polynom mit ungeradem Grad hat immer einen beschränkten Wertebereich.",
+       "isTrue": false,
+       "explain": "Es läuft gegen $+\\infty$ und $-\\infty$, also $W=\\mathbb{R}$."
+      },
+      {
+       "statement": "Die e-Funktion $e^x$ hat den Wertebereich $\\mathbb{R}^+$.",
+       "isTrue": true,
+       "explain": "Bei e- und ln-Funktion sind Definitions- und Wertebereich vertauscht: $e^x$ hat $D=\\mathbb{R}$, $W=\\mathbb{R}^+$."
+      },
+      {
+       "statement": "Die ln-Funktion hat den Wertebereich $\\mathbb{R}^+$.",
+       "isTrue": false,
+       "explain": "$\\ln$ hat $D=\\mathbb{R}^+$ und $W=\\mathbb{R}$."
+      },
+      {
+       "statement": "$f(x)=2\\sin(x)$ hat den Wertebereich $[-1;\\,1]$.",
+       "isTrue": false,
+       "explain": "Der Streckfaktor 2 multipliziert die Grenzen: $W=[-2;\\,2]$."
+      },
+      {
+       "statement": "$g(x)=\\sin(x)+3$ hat den Wertebereich $[2;\\,4]$.",
+       "isTrue": true,
+       "explain": "Die Verschiebung um 3 wird zu beiden Grenzen addiert."
+      },
+      {
+       "statement": "Ist $f'(x_E)=0$ und $f''(x_E)>0$, liegt bei $x_E$ ein Hochpunkt.",
+       "isTrue": false,
+       "explain": "$f''(x_E)>0$ bedeutet Tiefpunkt."
+      },
+      {
+       "statement": "Setzt man einen einzigen x-Wert ein, erhält man den ganzen Wertebereich.",
+       "isTrue": false,
+       "explain": "Man erhält nur einen Punkt von $W$, nicht die ganze Menge."
+      },
+      {
+       "statement": "Bei $\\pm\\infty$ steht in der Intervallschreibweise immer eine offene Klammer.",
+       "isTrue": true,
+       "explain": "Unendlich ist keine Zahl, die angenommen wird."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welchen Wertebereich hat $f(x)=3(x-2)^2+1$?",
+       "options": [
+        "$]-\\infty;\\,1]$",
+        "$[1;\\,+\\infty[$",
+        "$[2;\\,+\\infty[$",
+        "$\\mathbb{R}$"
+       ],
+       "answer": 1,
+       "explain": "Nach oben offene Parabel mit Scheitel-y-Wert 1."
+      },
+      {
+       "question": "Welchen Wertebereich hat $g(x)=-2(x-5)^2+4$?",
+       "options": [
+        "$]-\\infty;\\,4]$",
+        "$[4;\\,+\\infty[$",
+        "$]-\\infty;\\,5]$",
+        "$[-2;\\,4]$"
+       ],
+       "answer": 0,
+       "explain": "$a=-2<0$: nach unten offen, höchster Wert 4."
+      },
+      {
+       "question": "Was ist die notwendige Bedingung für eine Extremstelle?",
+       "options": [
+        "$f(x)=0$",
+        "$f''(x)=0$",
+        "$f'(x)=0$",
+        "$f'''(x)=0$"
+       ],
+       "answer": 2,
+       "explain": "Potenzielle Extremstellen sind die Nullstellen der ersten Ableitung."
+      },
+      {
+       "question": "Welchen Wertebereich hat $f(x)=(x-3)^3+1$?",
+       "options": [
+        "$[1;\\,+\\infty[$",
+        "$[3;\\,+\\infty[$",
+        "$\\{1\\}$",
+        "$\\mathbb{R}$"
+       ],
+       "answer": 3,
+       "explain": "Ungerader Grad: $W=\\mathbb{R}$."
+      },
+      {
+       "question": "Welchen Wertebereich hat $f(x)=x^2$?",
+       "options": [
+        "$\\mathbb{R}$",
+        "$\\mathbb{R}_0^+$",
+        "$\\mathbb{R}^+$",
+        "$[1;\\,+\\infty[$"
+       ],
+       "answer": 1,
+       "explain": "Quadrate sind nie negativ, 0 wird bei $x=0$ angenommen."
+      },
+      {
+       "question": "Wozu braucht man beim Wertebereich die Grenzwerte für $x\\to\\pm\\infty$?",
+       "options": [
+        "Um die Nullstellen zu finden",
+        "Um zu sehen, ob $f$ gegen $\\pm\\infty$ läuft oder sich einem Wert nähert",
+        "Um die Symmetrie zu prüfen",
+        "Um den y-Achsenabschnitt zu berechnen"
+       ],
+       "answer": 1,
+       "explain": "Das Randverhalten entscheidet über offene Enden von $W$."
+      },
+      {
+       "question": "Welchen Wertebereich hat $f(x)=\\tan(x)$?",
+       "options": [
+        "$[-1;\\,1]$",
+        "$\\mathbb{R}^+$",
+        "$\\mathbb{R}$",
+        "$[0;\\,\\pi]$"
+       ],
+       "answer": 2,
+       "explain": "Der Tangens nimmt jeden reellen Wert an."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der Wertebereich enthält alle ___, die eine Funktion annehmen kann.",
+       "answer": "y-Werte",
+       "hint": "Achse"
+      },
+      {
+       "sentence": "Potenzielle Extremstellen findet man, indem man die erste Ableitung gleich ___ setzt.",
+       "answer": "null",
+       "hint": "f'(x) = ?"
+      },
+      {
+       "sentence": "Ist $f''(x_E)<0$, liegt ein ___ vor.",
+       "answer": "Hochpunkt",
+       "hint": "Gipfel"
+      },
+      {
+       "sentence": "Eine nach oben offene Parabel hat als kleinsten Wert den y-Wert ihres ___.",
+       "answer": "Scheitels",
+       "hint": "Scheitelpunktform"
+      },
+      {
+       "sentence": "Bei gebrochenrationalen Funktionen bestimmt man zuerst die ___.",
+       "answer": "Definitionslücken",
+       "hint": "Nullstellen des Nenners"
+      },
+      {
+       "sentence": "Auf einem Intervall vergleicht man die Extremwerte mit den Funktionswerten an den ___.",
+       "answer": "Intervallrändern",
+       "hint": "Anfang und Ende"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Wertebereich einer gebrochenrationalen Funktion – richtige Reihenfolge:",
+       "items": [
+        "Definitionslücken bestimmen",
+        "Extrempunkte mit $f'(x)=0$ berechnen",
+        "Randbereiche mit Grenzwerten untersuchen",
+        "Wertebereich je Teilintervall zusammensetzen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Bestimme $W$ von $f(x)=2x^2-16x+12$.",
+       "options": [
+        "$[-20;\\,+\\infty[$",
+        "$]-\\infty;\\,-20]$",
+        "$[12;\\,+\\infty[$",
+        "$[4;\\,+\\infty[$"
+       ],
+       "answer": 0,
+       "explain": "$f'(x)=4x-16=0 \\Rightarrow x=4$, $f(4)=-20$, Tiefpunkt ($f''=4>0$)."
+      },
+      {
+       "question": "$f(x)=\\tfrac13x^3+\\tfrac12x^2-6x+5$ hat den Hochpunkt $(-3\\,|\\,18{,}5)$ und den Tiefpunkt $(2\\,|\\,-\\tfrac73)$. Was ist $W$ auf $D=\\mathbb{R}$?",
+       "options": [
+        "$[-\\tfrac73;\\,18{,}5]$",
+        "$\\mathbb{R}$",
+        "$[-\\tfrac73;\\,+\\infty[$",
+        "$]-\\infty;\\,18{,}5]$"
+       ],
+       "answer": 1,
+       "explain": "Ungerader Grad: $f\\to\\pm\\infty$, die Extrempunkte sind nur lokal."
+      },
+      {
+       "question": "Gleiche Funktion, aber nur auf $[-4;\\,3]$. Was ist $W$?",
+       "options": [
+        "$[0{,}5;\\,\\tfrac{47}{3}]$",
+        "$[-\\tfrac73;\\,\\tfrac{47}{3}]$",
+        "$[-\\tfrac73;\\,\\tfrac{37}{2}]$",
+        "$\\mathbb{R}$"
+       ],
+       "answer": 2,
+       "explain": "$f(-4)=\\tfrac{47}{3}$, $f(3)=0{,}5$; Maximum ist der Hochpunkt $18{,}5=\\tfrac{37}{2}$, Minimum der Tiefpunkt $-\\tfrac73$."
+      },
+      {
+       "question": "Bestimme $W$ von $f(x)=2x\\,e^x$.",
+       "options": [
+        "$\\mathbb{R}$",
+        "$]0;\\,+\\infty[$",
+        "$[-2e;\\,+\\infty[$",
+        "$[-\\tfrac{2}{e};\\,+\\infty[$"
+       ],
+       "answer": 3,
+       "explain": "$f'(x)=2e^x(1+x)=0 \\Rightarrow x=-1$, $f(-1)=-\\tfrac2e$; $f\\to+\\infty$ für $x\\to+\\infty$, $f\\to0$ für $x\\to-\\infty$."
+      },
+      {
+       "question": "Welchen Wertebereich hat $f(x)=3\\sin(x)-1$?",
+       "options": [
+        "$[-4;\\,2]$",
+        "$[-3;\\,3]$",
+        "$[-2;\\,0]$",
+        "$[-1;\\,3]$"
+       ],
+       "answer": 0,
+       "explain": "Grenzen $\\pm1$ mal 3 ergibt $\\pm3$, dann $-1$: $[-4;\\,2]$."
+      },
+      {
+       "question": "Welchen Wertebereich hat $g(x)=(x+2)^4+2$?",
+       "options": [
+        "$\\mathbb{R}$",
+        "$[2;\\,+\\infty[$",
+        "$[-2;\\,+\\infty[$",
+        "$]-\\infty;\\,2]$"
+       ],
+       "answer": 1,
+       "explain": "Gerader Grad, positiver Leitkoeffizient: Tiefpunkt $(-2\\,|\\,2)$."
+      },
+      {
+       "question": "Was gilt für $f(x)=x^2$ auf dem Intervall $[-1;\\,3]$?",
+       "options": [
+        "$W=[1;\\,9]$",
+        "$W=[0;\\,9]$",
+        "$W=[0;\\,+\\infty[$",
+        "$W=[-1;\\,3]$"
+       ],
+       "answer": 1,
+       "explain": "Tiefpunkt $f(0)=0$ liegt im Intervall, grösster Randwert $f(3)=9$."
+      },
+      {
+       "question": "Eine Funktion hat $f'(x_E)=0$ und $f''(x_E)=0$, $f'''(x_E)\\neq0$. Was liegt bei $x_E$ vor?",
+       "options": [
+        "Hochpunkt",
+        "Tiefpunkt",
+        "Sattelpunkt",
+        "Definitionslücke"
+       ],
+       "answer": 2,
+       "explain": "Laut Kurvendiskussion: Sattelpunkt."
+      },
+      {
+       "question": "Warum muss man bei gebrochenrationalen Funktionen jedes Teilintervall einzeln untersuchen?",
+       "options": [
+        "Weil die Ableitung dort nicht existiert",
+        "Weil die Definitionslücken den Graphen in Teile trennen",
+        "Weil der Wertebereich immer $\\mathbb{R}$ ist",
+        "Weil es keine Extrempunkte gibt"
+       ],
+       "answer": 1,
+       "explain": "Die Definitionslücken zerlegen den Definitionsbereich in Intervalle; jedes braucht eine eigene Prüfung."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Notwendige Bedingung Extremstelle",
+        "latex": "f'(x_E)=0",
+        "explain": "Liefert die Kandidaten für Hoch- und Tiefpunkte, deren y-Werte Grenzen von W sein können."
+       },
+       {
+        "name": "Hinreichende Bedingung",
+        "latex": "f''(x_E)<0 \\Rightarrow \\text{Hochpunkt},\\quad f''(x_E)>0 \\Rightarrow \\text{Tiefpunkt}",
+        "explain": "Entscheidet, ob ein Kandidat eine obere oder untere Grenze liefert."
+       },
+       {
+        "name": "Parabel in Scheitelpunktform",
+        "latex": "f(x)=a(x-d)^2+e:\\; a>0 \\Rightarrow W=[e;\\,+\\infty[,\\; a<0 \\Rightarrow W=]-\\infty;\\,e]",
+        "explain": "Direktes Ablesen des Wertebereichs einer quadratischen Funktion."
+       },
+       {
+        "name": "Sinus mit Streckung und Verschiebung",
+        "latex": "f(x)=a\\sin(x)+d,\\; a>0 \\Rightarrow W=[d-a;\\,d+a]",
+        "explain": "Grenzen $\\pm1$ mit dem Streckfaktor multiplizieren, dann die Verschiebung addieren."
+       },
+       {
+        "name": "e- und ln-Funktion",
+        "latex": "e^x:\\; W=\\mathbb{R}^+,\\qquad \\ln(x):\\; W=\\mathbb{R}",
+        "explain": "Definitions- und Wertebereich sind bei diesen Funktionen vertauscht."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Parabel in Scheitelpunktform",
+        "problem": "Bestimme den Wertebereich von $f(x)=(x-1)^2-4$.",
+        "result": "$W=[-4;\\,+\\infty[$",
+        "steps": [
+         {
+          "explain": "Die Funktion steht in Scheitelpunktform $a(x-d)^2+e$; lies $a$ ab.",
+          "work": "a=1>0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Der Scheitel ist der Tiefpunkt; sein y-Wert ist $e$.",
+          "work": "S(1\\,|\\,-4)",
+          "check": {
+           "prompt": "Wie gross ist der y-Wert des Scheitels?",
+           "kind": "number",
+           "exprs": [
+            "-4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach oben offen: von $e$ bis $+\\infty$, $e$ gehört dazu.",
+          "work": "W=[-4;\\,+\\infty[",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Parabel mit der Ableitung",
+        "problem": "Bestimme den Wertebereich von $f(x)=2x^2-16x+12$.",
+        "result": "$W=[-20;\\,+\\infty[$",
+        "steps": [
+         {
+          "explain": "Ableitung bilden.",
+          "work": "f'(x)=4x-16",
+          "check": {
+           "prompt": "Wie lautet $f'(x)$?",
+           "kind": "expression",
+           "exprs": [
+            "4*x-16"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "Notwendige Bedingung $f'(x)=0$ lösen.",
+          "work": "4x-16=0 \\Rightarrow x=4",
+          "check": {
+           "prompt": "Bei welchem $x$ ist $f'(x)=0$?",
+           "kind": "number",
+           "exprs": [
+            "4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Mit $f''$ die Art prüfen.",
+          "work": "f''(x)=4>0 \\Rightarrow \\text{Tiefpunkt}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "y-Wert berechnen, indem man $x=4$ in $f$ einsetzt.",
+          "work": "f(4)=2\\cdot16-64+12=-20",
+          "check": {
+           "prompt": "Berechne $f(4)$.",
+           "kind": "number",
+           "exprs": [
+            "-20"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Parabel nach oben offen, also Tiefpunkt als untere Grenze.",
+          "work": "W=[-20;\\,+\\infty[",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Polynom dritten Grades: ganz R und auf einem Intervall",
+        "problem": "Gegeben $f(x)=\\tfrac13x^3+\\tfrac12x^2-6x+5$. Bestimme $W$ auf $D=\\mathbb{R}$ und auf $[-4;\\,3]$.",
+        "result": "$W=\\mathbb{R}$ auf $D=\\mathbb{R}$; $W=[-\\tfrac73;\\,\\tfrac{37}{2}]$ auf $[-4;\\,3]$",
+        "steps": [
+         {
+          "explain": "Ableitung bilden und null setzen.",
+          "work": "f'(x)=x^2+x-6=(x+3)(x-2)=0 \\Rightarrow x_1=-3,\\; x_2=2",
+          "check": {
+           "prompt": "Welche Stellen erfüllen $f'(x)=0$?",
+           "kind": "set",
+           "exprs": [
+            "-3",
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Art mit $f''(x)=2x+1$ bestimmen.",
+          "work": "f''(-3)=-5<0\\;(\\text{HP}),\\quad f''(2)=5>0\\;(\\text{TP})",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "y-Werte der Extrempunkte berechnen.",
+          "work": "f(-3)=18{,}5,\\quad f(2)=-\\tfrac73",
+          "check": {
+           "prompt": "Berechne $f(-3)$.",
+           "kind": "number",
+           "exprs": [
+            "18.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Grenzverhalten: ungerader Grad mit positivem Leitkoeffizienten.",
+          "work": "\\lim_{x\\to+\\infty}f(x)=+\\infty,\\quad \\lim_{x\\to-\\infty}f(x)=-\\infty \\Rightarrow W=\\mathbb{R}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Auf dem Intervall zusätzlich die Randwerte berechnen.",
+          "work": "f(-4)=\\tfrac{47}{3}\\approx15{,}67,\\quad f(3)=\\tfrac12",
+          "check": {
+           "prompt": "Berechne $f(3)$.",
+           "kind": "number",
+           "exprs": [
+            "0.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Grösster und kleinster Wert aus Extrem- und Randwerten wählen.",
+          "work": "W=[-\\tfrac73;\\,\\tfrac{37}{2}]",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Exponentialfunktion mit Grenzwerten",
+        "problem": "Bestimme den Wertebereich von $f(x)=2x\\,e^x$.",
+        "result": "$W=[-\\tfrac{2}{e};\\,+\\infty[$",
+        "steps": [
+         {
+          "explain": "Ableitung mit der Produktregel bilden.",
+          "work": "f'(x)=2e^x+2x\\,e^x=2e^x(1+x)",
+          "check": {
+           "prompt": "Wie lautet $f'(x)$?",
+           "kind": "expression",
+           "exprs": [
+            "2*exp(x)*(1+x)"
+           ],
+           "vars": [
+            "x"
+           ]
+          }
+         },
+         {
+          "explain": "$e^x$ ist nie null, also nur $1+x=0$.",
+          "work": "x=-1",
+          "check": {
+           "prompt": "Bei welchem $x$ ist $f'(x)=0$?",
+           "kind": "number",
+           "exprs": [
+            "-1"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Vorzeichenwechsel von $f'$ von minus nach plus: Tiefpunkt. y-Wert berechnen.",
+          "work": "f(-1)=-2e^{-1}=-\\tfrac{2}{e}\\approx-0{,}74",
+          "check": {
+           "prompt": "Berechne $f(-1)$.",
+           "kind": "number",
+           "exprs": [
+            "-2/e"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Grenzverhalten untersuchen (aus der Kurvendiskussion bekannt).",
+          "work": "\\lim_{x\\to+\\infty}2x\\,e^x=+\\infty,\\quad \\lim_{x\\to-\\infty}2x\\,e^x=0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Der Grenzwert 0 liegt über dem Tiefpunkt, ändert also die untere Grenze nicht.",
+          "work": "W=[-\\tfrac{2}{e};\\,+\\infty[",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Parabel in Scheitelpunktform",
+        "skill": "Wertebereich einer Parabel ablesen",
+        "difficulty": 1,
+        "text": "Bestimme die Grenze des Wertebereichs von $f(x) = {a:c}(x {m:+})^2 {e:+}$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "m",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "e",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Scheitel-y-Wert",
+          "kind": "number",
+          "exprs": [
+           "e"
+          ],
+          "vars": [],
+          "display": "{e}"
+         }
+        ],
+        "hint": "Lies den y-Wert des Scheitels ab und prüfe das Vorzeichen von $a$.",
+        "steps": [
+         "Scheitelpunktform $a(x-d)^2+e$ mit $a={a}$ und $e={e}$.",
+         "Der Scheitel hat den y-Wert ${e}$.",
+         "Ist $a>0$, so gilt $W=[{e};\\,+\\infty[$; ist $a<0$, so gilt $W=]-\\infty;\\,{e}]$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Parabel mit der Ableitung",
+        "skill": "Extremwert über f'(x)=0 bestimmen",
+        "difficulty": 2,
+        "text": "Bestimme mit der Ableitung die Extremstelle und den Extremwert von $f(x) = {a:c}x^2 {b:c+}x {c:+}$.",
+        "params": [
+         {
+          "name": "a",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "d",
+          "min": -5,
+          "max": 5,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "e",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "b",
+          "expr": "-2*a*d"
+         },
+         {
+          "name": "c",
+          "expr": "a*d^2+e"
+         }
+        ],
+        "constraints": [
+         "c != 0"
+        ],
+        "answers": [
+         {
+          "label": "x_E",
+          "kind": "number",
+          "exprs": [
+           "d"
+          ],
+          "vars": [],
+          "display": "{d}"
+         },
+         {
+          "label": "f(x_E)",
+          "kind": "number",
+          "exprs": [
+           "e"
+          ],
+          "vars": [],
+          "display": "{e}"
+         }
+        ],
+        "hint": "Bilde $f'(x)$ und setze $f'(x)=0$.",
+        "steps": [
+         "$f'(x) = {=2*a}x {b:+}$.",
+         "$f'(x)=0 \\Rightarrow x_E = {d}$.",
+         "$f''(x) = {=2*a}$: bei positivem Wert Tiefpunkt, bei negativem Hochpunkt.",
+         "$f({d}) = {e}$.",
+         "Tiefpunkt: $W=[{e};\\,+\\infty[$; Hochpunkt: $W=]-\\infty;\\,{e}]$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Sinus mit Streckung und Verschiebung",
+        "skill": "Wertebereich von a·sin(x)+d",
+        "difficulty": 1,
+        "text": "Bestimme den Wertebereich von $f(x) = {a}\\sin(x) {d:+}$.",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "d",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "untere Grenze",
+          "kind": "number",
+          "exprs": [
+           "d-a"
+          ],
+          "vars": [],
+          "display": "{=d-a}"
+         },
+         {
+          "label": "obere Grenze",
+          "kind": "number",
+          "exprs": [
+           "d+a"
+          ],
+          "vars": [],
+          "display": "{=d+a}"
+         }
+        ],
+        "hint": "Starte bei $[-1;\\,1]$, multipliziere mit dem Streckfaktor, addiere die Verschiebung.",
+        "steps": [
+         "$\\sin(x)$ hat $W=[-1;\\,1]$.",
+         "Streckung mit {a}: $[-{a};\\,{a}]$.",
+         "Verschiebung um ${d}$: $W=[{=d-a};\\,{=d+a}]$."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Polynom dritten Grades auf einem Intervall",
+        "skill": "Extremwerte und Randwerte vergleichen",
+        "difficulty": 3,
+        "text": "Bestimme den Wertebereich von $f(x) = x^3 - {k}x {q:+}$ auf dem Intervall $[{=-2*p};\\,{=2*p}]$.",
+        "params": [
+         {
+          "name": "p",
+          "min": 1,
+          "max": 3,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "k",
+          "expr": "3*p^2"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "untere Grenze",
+          "kind": "number",
+          "exprs": [
+           "q-2*p^3"
+          ],
+          "vars": [],
+          "display": "{=q-2*p^3}"
+         },
+         {
+          "label": "obere Grenze",
+          "kind": "number",
+          "exprs": [
+           "q+2*p^3"
+          ],
+          "vars": [],
+          "display": "{=q+2*p^3}"
+         }
+        ],
+        "hint": "Bestimme die Extremstellen mit $f'(x)=0$ und berechne zusätzlich die Randwerte.",
+        "steps": [
+         "$f'(x) = 3x^2 - {k} = 0 \\Rightarrow x^2 = {=p^2} \\Rightarrow x = \\pm {p}$.",
+         "$f''(x)=6x$: $f''(-{p})<0$ (Hochpunkt), $f''({p})>0$ (Tiefpunkt).",
+         "$f(-{p}) = {=q+2*p^3}$, $f({p}) = {=q-2*p^3}$.",
+         "Randwerte: $f({=-2*p}) = {=q-2*p^3}$, $f({=2*p}) = {=q+2*p^3}$.",
+         "Kleinster Wert ${=q-2*p^3}$, grösster Wert ${=q+2*p^3}$: $W=[{=q-2*p^3};\\,{=q+2*p^3}]$."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Funktion a·x·e^x",
+        "skill": "Extremwert und Grenzwerte kombinieren",
+        "difficulty": 3,
+        "text": "Bestimme die untere Grenze des Wertebereichs von $f(x) = {a}x\\,e^x$.",
+        "params": [
+         {
+          "name": "a",
+          "min": 1,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "untere Grenze",
+          "kind": "number",
+          "exprs": [
+           "-a/e"
+          ],
+          "vars": [],
+          "display": "-\\frac{{a}}{e}"
+         }
+        ],
+        "hint": "Produktregel: $f'(x) = {a}e^x(1+x)$.",
+        "steps": [
+         "$f'(x) = {a}e^x(1+x)$; da $e^x>0$, gilt $f'(x)=0 \\Leftrightarrow x=-1$.",
+         "Vorzeichenwechsel von $f'$ von minus nach plus: Tiefpunkt bei $x=-1$.",
+         "$f(-1) = -\\frac{{a}}{e}$.",
+         "Grenzwerte: $f(x)\\to+\\infty$ für $x\\to+\\infty$ und $f(x)\\to0$ für $x\\to-\\infty$; 0 liegt über dem Tiefpunkt.",
+         "$W=[-\\frac{{a}}{e};\\,+\\infty[$."
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Polynom vierten Grades",
+        "skill": "Wertebereich bei geradem Grad",
+        "difficulty": 1,
+        "text": "Bestimme den kleinsten Funktionswert von $g(x) = (x {m:+})^4 {e:+}$.",
+        "params": [
+         {
+          "name": "m",
+          "min": -6,
+          "max": 6,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "e",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Minimum",
+          "kind": "number",
+          "exprs": [
+           "e"
+          ],
+          "vars": [],
+          "display": "{e}"
+         }
+        ],
+        "hint": "Eine vierte Potenz ist nie negativ.",
+        "steps": [
+         "$(x {m:+})^4 \\ge 0$, gleich 0 genau bei $x={=-m}$.",
+         "Tiefpunkt $({=-m}\\,|\\,{e})$.",
+         "Gerader Grad, positiver Leitkoeffizient: $W=[{e};\\,+\\infty[$."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1945 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Erster und zweiter Hauptsatz der Wärmelehre",
+  "emoji": "🔥",
+  "summary": "Energieerhaltung (ΔU = Q + W), Richtung von Vorgängen, Carnot-Grenze und Entropie: die beiden Hauptsätze und ihre Konsequenzen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Erster Hauptsatz der Thermodynamik – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Erster_Hauptsatz_der_Thermodynamik"
+   },
+   {
+    "kind": "url",
+    "name": "Zweiter Hauptsatz der Thermodynamik – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Zweiter_Hauptsatz_der_Thermodynamik"
+   },
+   {
+    "kind": "url",
+    "name": "Erster Hauptsatz der Wärmelehre – Lernhelfer (Duden Learnattack)",
+    "url": "https://www.lernhelfer.de/schuelerlexikon/physik/artikel/erster-hauptsatz-der-waermelehre"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Hauptsätze der Wärmelehre",
+   "blocks": [
+    {
+     "title": "Erster Hauptsatz: Energie geht nie verloren",
+     "emoji": "🔋",
+     "lernziele": [
+      "physik-28"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Formulierungen, Kreisprozesse, Perpetuum mobile"
+      },
+      {
+       "source": 3,
+       "location": "ganzer Artikel"
+      }
+     ],
+     "overview": [
+      "Der erste Hauptsatz ist der **Energieerhaltungssatz** für thermische Vorgänge. Die innere Energie $U$ eines geschlossenen Systems ändert sich nur, wenn Energie über die Systemgrenze fliesst.",
+      "Das geht auf genau zwei Wegen: als **Wärme** $Q$ oder als **Arbeit** $W$. Kurz: $\\Delta U = Q + W$.",
+      "Vorzeichen: Was ins System hineingeht, ist positiv. Was das System abgibt, ist negativ. Leistet ein Gas Arbeit, ist $W$ also negativ.",
+      "Folge: Ein **Perpetuum mobile erster Art** ist unmöglich. Keine Maschine liefert Arbeit aus dem Nichts."
+     ],
+     "intro": {
+      "hook": "Warum kann kein Motor ewig laufen, ohne dass du Benzin nachfüllst?",
+      "why": "Der erste Hauptsatz ist die Energiebilanz jeder Wärmekraftmaschine, vom Automotor bis zum Kraftwerk. Ohne ihn kannst du keine Aufgabe zur Wärmelehre lösen.",
+      "goals": [
+       "Du kannst den ersten Hauptsatz in Worten und als Formel angeben.",
+       "Du kannst mit $\\Delta U = Q + W$ und den Vorzeichen richtig rechnen.",
+       "Du kannst erklären, warum ein Perpetuum mobile erster Art unmöglich ist."
+      ]
+     },
+     "keyPoints": [
+      "Erster Hauptsatz: $\\Delta U = Q + W$ (für ein geschlossenes, ruhendes System).",
+      "$U$ ist eine **Zustandsgrösse**. $Q$ und $W$ sind **Prozessgrössen**.",
+      "Zugeführte Wärme und am System verrichtete Arbeit zählen positiv. Abgegebene Wärme und vom System geleistete Arbeit zählen negativ.",
+      "Energie wird nicht erzeugt und nicht vernichtet, nur umgewandelt.",
+      "Ein Perpetuum mobile erster Art ist unmöglich.",
+      "Kreisprozess: Nach einem Umlauf ist $U$ wieder gleich. Nutzarbeit $= Q_{zu} - |Q_{ab}|$."
+     ],
+     "examples": [
+      {
+       "concept": "Erwärmen eines Körpers",
+       "example": "Zugeführte Wärme kann die Temperatur erhöhen, das Volumen vergrössern (Volumenänderungsarbeit) oder den Aggregatzustand ändern."
+      },
+      {
+       "concept": "Automotor",
+       "example": "Die Luft im Zylinder wird verdichtet und bekommt so Energie. Die Verbrennung des Treibstoffs erhöht sie weiter. Das Gas schiebt den Kolben (Arbeit) und gibt Wärme an die Umgebung ab."
+      },
+      {
+       "concept": "Vorzeichen bei einer Turbine",
+       "example": "Eine Turbine gibt Arbeit ab. In der Bilanz ist diese Arbeit darum negativ."
+      },
+      {
+       "concept": "Kreisprozess",
+       "example": "Eine Maschine nimmt pro Umlauf $Q_{zu} = 1000\\,\\text{J}$ auf und gibt $|Q_{ab}| = 600\\,\\text{J}$ ab. Sie leistet $400\\,\\text{J}$ Arbeit."
+      },
+      {
+       "concept": "Perpetuum mobile erster Art",
+       "example": "Eine Maschine, die ohne Energiezufuhr dauernd Arbeit liefert, würde Energie aus dem Nichts schaffen. Der erste Hauptsatz verbietet das."
+      }
+     ],
+     "story": {
+      "title": "Die Energie-Detektivin",
+      "setting": "Du arbeitest in einem Prüflabor für Motoren und Erfindungen.",
+      "ending": "Am Abend hast du jede Energiebilanz geknackt. Kein Joule ist dir entwischt.",
+      "scenes": [
+       {
+        "heading": "Der Gaszylinder",
+        "narration": [
+         "Ein Gas in einer festen Flasche bekommt $300\\,\\text{J}$ Wärme. Das Volumen bleibt gleich, also wird keine Arbeit verrichtet: $W = 0$.",
+         "Darum gilt $\\Delta U = Q + W = 300\\,\\text{J}$. Jetzt bekommt ein zweites Gas in fester Flasche $450\\,\\text{J}$ Wärme."
+        ],
+        "challenge": {
+         "prompt": "Um wie viele Joule steigt die innere Energie des zweiten Gases?",
+         "options": [],
+         "answer": -1,
+         "explain": "$W = 0$, also $\\Delta U = Q = 450\\,\\text{J}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "450"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Kolben schiebt",
+        "narration": [
+         "Ein Gas bekommt $500\\,\\text{J}$ Wärme und schiebt einen Kolben. Es leistet dabei $200\\,\\text{J}$ Arbeit, also $W = -200\\,\\text{J}$.",
+         "$\\Delta U = 500\\,\\text{J} - 200\\,\\text{J} = 300\\,\\text{J}$. Nun bekommt ein Gas $700\\,\\text{J}$ Wärme und leistet $250\\,\\text{J}$ Arbeit."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist $\\Delta U$ in J?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\Delta U = 700\\,\\text{J} + (-250\\,\\text{J}) = 450\\,\\text{J}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "450"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Wundermaschine",
+        "narration": [
+         "Ein Erfinder zeigt dir eine Maschine. Sie soll ohne Treibstoff und ohne Strom für immer Arbeit liefern.",
+         "Du rechnest nach: Ohne Energiezufuhr müsste sie Energie aus dem Nichts erzeugen."
+        ],
+        "challenge": {
+         "prompt": "Wie lautet dein Urteil?",
+         "options": [
+          "Unmöglich: ein Perpetuum mobile erster Art verletzt den ersten Hauptsatz",
+          "Möglich, wenn die Reibung klein genug ist",
+          "Möglich, wenn die Maschine sehr kalt ist"
+         ],
+         "answer": 0,
+         "explain": "Energie kann nicht erzeugt werden. Eine Maschine kann nur Energie umwandeln, die sie bekommt oder gespeichert hat.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Kreisprozess",
+        "narration": [
+         "Eine Dampfmaschine nimmt pro Umlauf $1000\\,\\text{J}$ Wärme auf und gibt $600\\,\\text{J}$ ab. Nach einem Umlauf ist $U$ wieder gleich. Die Differenz $400\\,\\text{J}$ ist Arbeit.",
+         "Eine zweite Maschine nimmt $1500\\,\\text{J}$ auf und gibt $900\\,\\text{J}$ Wärme ab."
+        ],
+        "challenge": {
+         "prompt": "Wie viel Arbeit in J leistet die zweite Maschine pro Umlauf?",
+         "options": [],
+         "answer": -1,
+         "explain": "$W = Q_{zu} - |Q_{ab}| = 1500\\,\\text{J} - 900\\,\\text{J} = 600\\,\\text{J}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "600"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zustand oder Prozess?",
+        "narration": [
+         "Dein Chef fragt: Kann man sagen, wie viel Wärme in einem Gas steckt?",
+         "Du erinnerst dich: $U$ hängt nur vom Zustand ab. $Q$ und $W$ beschreiben, was auf dem Weg passiert."
+        ],
+        "challenge": {
+         "prompt": "Welche Grösse ist eine Zustandsgrösse?",
+         "options": [
+          "Die Wärme Q",
+          "Die innere Energie U",
+          "Die Arbeit W"
+         ],
+         "answer": 1,
+         "explain": "U ist eine Zustandsgrösse. Q und W sind Prozessgrössen: Sie gibt es nur beim Übergang zwischen Zuständen.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Innere Energie U",
+       "definition": "Energie, die in einem System gespeichert ist. Früher auch thermische Energie genannt. Eine Zustandsgrösse."
+      },
+      {
+       "term": "Wärme Q",
+       "definition": "Energie, die wegen eines Temperaturunterschieds über die Systemgrenze fliesst. Eine Prozessgrösse."
+      },
+      {
+       "term": "Arbeit W",
+       "definition": "Mechanisch übertragene Energie, z. B. Volumenänderungsarbeit beim Kolben. Eine Prozessgrösse."
+      },
+      {
+       "term": "Geschlossenes System",
+       "definition": "Abgegrenzter Bereich, über dessen Grenze keine Materie fliesst, wohl aber Energie als Wärme oder Arbeit."
+      },
+      {
+       "term": "Zustandsgrösse",
+       "definition": "Grösse, die nur vom momentanen Zustand abhängt, nicht vom Weg dorthin (z. B. U)."
+      },
+      {
+       "term": "Prozessgrösse",
+       "definition": "Grösse, die nur bei einem Vorgang auftritt und vom Weg abhängt (Q, W)."
+      },
+      {
+       "term": "Perpetuum mobile erster Art",
+       "definition": "Gedachte Maschine, die ohne Energiezufuhr Arbeit liefert. Nach dem ersten Hauptsatz unmöglich."
+      },
+      {
+       "term": "Kreisprozess",
+       "definition": "Prozess, nach dem das Arbeitsmedium wieder im Anfangszustand ist. Übrig bleiben nur Wärme und Arbeit."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Der erste Hauptsatz ist der Energieerhaltungssatz für thermische Vorgänge.",
+       "isTrue": true,
+       "explain": "Energie wird nur umgewandelt, nie erzeugt oder vernichtet."
+      },
+      {
+       "statement": "Wärme ist eine Zustandsgrösse.",
+       "isTrue": false,
+       "explain": "Wärme ist eine Prozessgrösse. Zustandsgrösse ist U."
+      },
+      {
+       "statement": "Leistet ein Gas Arbeit, so ist W in der Formel ΔU = Q + W negativ.",
+       "isTrue": true,
+       "explain": "Vom System abgegebene Energie zählt negativ."
+      },
+      {
+       "statement": "Ein Perpetuum mobile erster Art ist mit sehr guter Schmierung möglich.",
+       "isTrue": false,
+       "explain": "Es würde Energie aus dem Nichts erzeugen. Das verbietet der erste Hauptsatz, egal wie gut die Schmierung ist."
+      },
+      {
+       "statement": "Die innere Energie kann sich nur durch Wärme oder Arbeit über die Systemgrenze ändern.",
+       "isTrue": true,
+       "explain": "Genau das sagt der erste Hauptsatz für ein geschlossenes System."
+      },
+      {
+       "statement": "Nach einem vollen Kreisprozess hat sich die innere Energie des Arbeitsmediums erhöht.",
+       "isTrue": false,
+       "explain": "Das Medium ist wieder im Anfangszustand, also ist ΔU = 0."
+      },
+      {
+       "statement": "Wärmezufuhr kann den Aggregatzustand eines Körpers ändern.",
+       "isTrue": true,
+       "explain": "Wärme kann Temperatur, Volumen oder Aggregatzustand ändern."
+      },
+      {
+       "statement": "Nach dem ersten Hauptsatz lässt sich Wärme vollständig in Arbeit umwandeln.",
+       "isTrue": false,
+       "explain": "Der erste Hauptsatz verbietet das nicht, aber der zweite Hauptsatz. Ein Teil der Wärme muss abgegeben werden."
+      },
+      {
+       "statement": "Wird an einem Gas Arbeit verrichtet und gibt es keine Wärme ab, steigt seine innere Energie.",
+       "isTrue": true,
+       "explain": "Q = 0 und W > 0, also ΔU > 0."
+      },
+      {
+       "statement": "Der Name «Hauptsatz» bedeutet, dass das Gesetz bewiesen und nicht aus Erfahrung gewonnen ist.",
+       "isTrue": false,
+       "explain": "Der Name ist historisch. Die Hauptsätze beruhen auf Erfahrungen aus Beobachtungen und Messungen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was sagt der erste Hauptsatz aus?",
+       "options": [
+        "Energie bleibt erhalten, sie wird nur umgewandelt",
+        "Wärme fliesst nur von warm nach kalt",
+        "Die Entropie nimmt zu",
+        "Arbeit ist immer positiv"
+       ],
+       "answer": 0,
+       "explain": "Er ist der Energieerhaltungssatz der Wärmelehre."
+      },
+      {
+       "question": "Ein Gas erhält $200\\,\\text{J}$ Wärme, $W = 0$. Wie gross ist $\\Delta U$?",
+       "options": [
+        "0 J",
+        "-200 J",
+        "200 J",
+        "400 J"
+       ],
+       "answer": 2,
+       "explain": "$\\Delta U = Q + W = 200\\,\\text{J}$."
+      },
+      {
+       "question": "Welches Vorzeichen hat Wärme, die das System abgibt?",
+       "options": [
+        "Positiv",
+        "Negativ",
+        "Null",
+        "Hängt von der Temperatur ab"
+       ],
+       "answer": 1,
+       "explain": "Abgegebene Energie zählt negativ."
+      },
+      {
+       "question": "Was ist ein Perpetuum mobile erster Art?",
+       "options": [
+        "Eine Maschine mit Wirkungsgrad 50 %",
+        "Eine Maschine, die Wärme vollständig in Arbeit umwandelt",
+        "Eine Maschine, die ohne Energiezufuhr Arbeit liefert",
+        "Ein Kühlschrank"
+       ],
+       "answer": 2,
+       "explain": "Sie würde Energie aus dem Nichts schaffen. Die vollständige Umwandlung von Wärme in Arbeit wäre ein Perpetuum mobile zweiter Art."
+      },
+      {
+       "question": "Welche Grösse ist eine Zustandsgrösse?",
+       "options": [
+        "Q",
+        "W",
+        "U",
+        "Q + W einzeln betrachtet"
+       ],
+       "answer": 2,
+       "explain": "U hängt nur vom Zustand ab."
+      },
+      {
+       "question": "Eine Maschine nimmt pro Umlauf $800\\,\\text{J}$ auf und gibt $500\\,\\text{J}$ ab. Welche Arbeit leistet sie?",
+       "options": [
+        "1300 J",
+        "500 J",
+        "800 J",
+        "300 J"
+       ],
+       "answer": 3,
+       "explain": "$800\\,\\text{J} - 500\\,\\text{J} = 300\\,\\text{J}$."
+      },
+      {
+       "question": "Was kann Wärmezufuhr bei einem Körper bewirken?",
+       "options": [
+        "Nur eine Temperaturerhöhung",
+        "Temperaturerhöhung, Volumenänderung oder Änderung des Aggregatzustands",
+        "Nur eine Volumenänderung",
+        "Gar nichts, wenn der Körper fest ist"
+       ],
+       "answer": 1,
+       "explain": "Alle drei Wirkungen sind möglich."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Der erste Hauptsatz lautet $\\Delta U = Q +$ ___.",
+       "answer": "W",
+       "hint": "Die zweite Art der Energieübertragung"
+      },
+      {
+       "sentence": "Die innere Energie ist eine ___, Wärme und Arbeit sind Prozessgrössen.",
+       "answer": "Zustandsgrösse",
+       "hint": "Hängt nur vom Zustand ab"
+      },
+      {
+       "sentence": "Energie, die das System abgibt, zählt ___.",
+       "answer": "negativ",
+       "hint": "Vorzeichen"
+      },
+      {
+       "sentence": "Ein Perpetuum mobile ___ Art ist nach dem ersten Hauptsatz unmöglich.",
+       "answer": "erster",
+       "hint": "Ordnungszahl"
+      },
+      {
+       "sentence": "Der erste Hauptsatz ist der ___ für thermische Vorgänge.",
+       "answer": "Energieerhaltungssatz",
+       "hint": "Energie bleibt …"
+      },
+      {
+       "sentence": "Nach einem Kreisprozess ist das Arbeitsmedium wieder im ___.",
+       "answer": "Anfangszustand",
+       "hint": "Wo es begonnen hat"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte im Automotor (nach dem Lexikonbeispiel).",
+       "items": [
+        "Luft im Zylinder wird verdichtet",
+        "Treibstoff verbrennt und erhöht die Energie des Gases",
+        "Gas schiebt den Kolben und verrichtet Arbeit",
+        "Wärme wird an die Umgebung abgegeben"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Ein Gas wird mit $W = 400\\,\\text{J}$ verdichtet und gibt dabei $150\\,\\text{J}$ Wärme ab. Wie ändert sich $U$?",
+       "options": [
+        "+550 J",
+        "+250 J",
+        "-250 J",
+        "-550 J"
+       ],
+       "answer": 1,
+       "explain": "$\\Delta U = -150\\,\\text{J} + 400\\,\\text{J} = 250\\,\\text{J}$."
+      },
+      {
+       "question": "Ein Gas erhält $600\\,\\text{J}$ Wärme, seine innere Energie steigt um $450\\,\\text{J}$. Was gilt für die Arbeit?",
+       "options": [
+        "Das Gas leistet 150 J Arbeit",
+        "Am Gas werden 150 J Arbeit verrichtet",
+        "Das Gas leistet 1050 J Arbeit",
+        "W = 0"
+       ],
+       "answer": 0,
+       "explain": "$W = \\Delta U - Q = -150\\,\\text{J}$. Negativ heisst: das Gas leistet Arbeit."
+      },
+      {
+       "question": "Ein Gas expandiert ohne Wärmeaustausch ($Q = 0$) und leistet $120\\,\\text{J}$ Arbeit. Was passiert mit $U$?",
+       "options": [
+        "Steigt um 120 J",
+        "Bleibt gleich",
+        "Sinkt um 120 J",
+        "Sinkt um 240 J"
+       ],
+       "answer": 2,
+       "explain": "$\\Delta U = 0 + (-120\\,\\text{J}) = -120\\,\\text{J}$."
+      },
+      {
+       "question": "Warum unterscheidet man dU von δQ und δW?",
+       "options": [
+        "Weil Q und W grösser sind",
+        "Weil U eine Zustandsgrösse ist, Q und W aber Prozessgrössen",
+        "Weil U immer null ist",
+        "Weil Q und W keine Energie sind"
+       ],
+       "answer": 1,
+       "explain": "δ steht für unvollständige Differentiale von Prozessgrössen."
+      },
+      {
+       "question": "Eine Maschine hat $Q_{zu} = 2000\\,\\text{J}$ und $|Q_{ab}| = 1500\\,\\text{J}$. Wie gross ist der thermische Wirkungsgrad?",
+       "options": [
+        "75 %",
+        "25 %",
+        "33 %",
+        "50 %"
+       ],
+       "answer": 1,
+       "explain": "$\\eta = (2000 - 1500)/2000 = 0{,}25$."
+      },
+      {
+       "question": "Was ist nach einem vollen Kreisprozess übrig?",
+       "options": [
+        "Nur eine Änderung von U",
+        "Nur Wärme und Arbeit",
+        "Nichts",
+        "Nur Materie"
+       ],
+       "answer": 1,
+       "explain": "Das Medium ist im Anfangszustand, ΔU = 0."
+      },
+      {
+       "question": "Warum darf eine Wärmekraftmaschine nach dem ersten Hauptsatz nicht mehr Arbeit abgeben, als sie Energie aufnimmt?",
+       "options": [
+        "Wegen der Reibung",
+        "Weil Energie nicht erzeugt werden kann",
+        "Weil die Entropie sinkt",
+        "Weil die Temperatur steigt"
+       ],
+       "answer": 1,
+       "explain": "Mehr Arbeit als zugeführte Energie würde Energie aus dem Nichts bedeuten."
+      },
+      {
+       "question": "Wie wird der erste Hauptsatz bei einem bewegten System ergänzt?",
+       "options": [
+        "Gar nicht",
+        "Um die äussere Energie (kinetische und potentielle Energie)",
+        "Um die Entropie",
+        "Um die Temperatur"
+       ],
+       "answer": 1,
+       "explain": "$dU + dE_a = \\delta Q + \\delta W$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Erster Hauptsatz",
+        "latex": "\\Delta U = Q + W",
+        "explain": "Energiebilanz eines geschlossenen Systems; zugeführte Energie positiv, abgegebene negativ."
+       },
+       {
+        "name": "Nutzarbeit im Kreisprozess",
+        "latex": "W_{Kr} = Q_{zu} - |Q_{ab}|",
+        "explain": "Für Maschinen, die periodisch arbeiten; nach einem Umlauf ist ΔU = 0."
+       },
+       {
+        "name": "Thermischer Wirkungsgrad",
+        "latex": "\\eta_{th} = \\frac{Q_{zu} - |Q_{ab}|}{Q_{zu}}",
+        "explain": "Anteil der zugeführten Wärme, der als Arbeit herauskommt."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Erwärmen bei festem Volumen",
+        "problem": "Ein Gas in einer festen Flasche erhält $500\\,\\text{J}$ Wärme. Wie ändert sich seine innere Energie?",
+        "result": "$\\Delta U = 500\\,\\text{J}$",
+        "steps": [
+         {
+          "explain": "Volumen fest: es wird keine Volumenänderungsarbeit verrichtet.",
+          "work": "W = 0",
+          "check": {
+           "prompt": "Wie gross ist W in J?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Wärme wird zugeführt, also positiv.",
+          "work": "Q = +500\\,\\text{J}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ersten Hauptsatz anwenden.",
+          "work": "\\Delta U = Q + W = 500\\,\\text{J} + 0 = 500\\,\\text{J}",
+          "check": {
+           "prompt": "ΔU in J?",
+           "kind": "number",
+           "exprs": [
+            "500"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Gas leistet Arbeit",
+        "problem": "Ein Gas erhält $800\\,\\text{J}$ Wärme und leistet beim Ausdehnen $300\\,\\text{J}$ Arbeit. Berechne $\\Delta U$.",
+        "result": "$\\Delta U = 500\\,\\text{J}$",
+        "steps": [
+         {
+          "explain": "Vorzeichen von Q: zugeführt, also positiv.",
+          "work": "Q = +800\\,\\text{J}",
+          "check": {
+           "prompt": "Q in J?",
+           "kind": "number",
+           "exprs": [
+            "800"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Vorzeichen von W: das Gas gibt Arbeit ab, also negativ.",
+          "work": "W = -300\\,\\text{J}",
+          "check": {
+           "prompt": "W in J?",
+           "kind": "number",
+           "exprs": [
+            "-300"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "\\Delta U = 800\\,\\text{J} - 300\\,\\text{J} = 500\\,\\text{J}",
+          "check": {
+           "prompt": "ΔU in J?",
+           "kind": "number",
+           "exprs": [
+            "500"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: Von 800 J Zufuhr gehen 300 J als Arbeit weg, 500 J bleiben im Gas.",
+          "work": "500 + 300 = 800",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Verdichten mit Wärmeabgabe",
+        "problem": "Ein Gas wird mit $200\\,\\text{J}$ Arbeit verdichtet und gibt dabei $150\\,\\text{J}$ Wärme ab. Berechne $\\Delta U$.",
+        "result": "$\\Delta U = 50\\,\\text{J}$",
+        "steps": [
+         {
+          "explain": "Am Gas wird Arbeit verrichtet: positiv.",
+          "work": "W = +200\\,\\text{J}",
+          "check": {
+           "prompt": "W in J?",
+           "kind": "number",
+           "exprs": [
+            "200"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Das Gas gibt Wärme ab: negativ.",
+          "work": "Q = -150\\,\\text{J}",
+          "check": {
+           "prompt": "Q in J?",
+           "kind": "number",
+           "exprs": [
+            "-150"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "\\Delta U = -150\\,\\text{J} + 200\\,\\text{J} = 50\\,\\text{J}",
+          "check": {
+           "prompt": "ΔU in J?",
+           "kind": "number",
+           "exprs": [
+            "50"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Kreisprozess und Wirkungsgrad",
+        "problem": "Eine Maschine nimmt pro Umlauf $Q_{zu} = 1000\\,\\text{J}$ auf und gibt $|Q_{ab}| = 600\\,\\text{J}$ ab. Berechne die Arbeit pro Umlauf und den thermischen Wirkungsgrad.",
+        "result": "$W_{Kr} = 400\\,\\text{J}$, $\\eta_{th} = 0{,}4 = 40\\,\\%$",
+        "steps": [
+         {
+          "explain": "Nach einem Umlauf ist das Medium im Anfangszustand.",
+          "work": "\\Delta U = 0",
+          "check": {
+           "prompt": "ΔU in J nach einem Umlauf?",
+           "kind": "number",
+           "exprs": [
+            "0"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Die Differenz der Wärmen ist die Arbeit.",
+          "work": "W_{Kr} = 1000\\,\\text{J} - 600\\,\\text{J} = 400\\,\\text{J}",
+          "check": {
+           "prompt": "Arbeit in J?",
+           "kind": "number",
+           "exprs": [
+            "400"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Wirkungsgrad = Arbeit durch zugeführte Wärme.",
+          "work": "\\eta_{th} = \\frac{400\\,\\text{J}}{1000\\,\\text{J}} = 0{,}4",
+          "check": {
+           "prompt": "η als Dezimalzahl?",
+           "kind": "number",
+           "exprs": [
+            "0.4"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "ΔU bei festem Volumen",
+        "skill": "Erster Hauptsatz mit W = 0",
+        "difficulty": 1,
+        "text": "Ein Gas in einer festen Flasche erhält $Q = {q}$ J Wärme. Um wie viele Joule ändert sich seine innere Energie?",
+        "params": [
+         {
+          "name": "q",
+          "min": 100,
+          "max": 900,
+          "step": 50
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "ΔU in J",
+          "kind": "number",
+          "exprs": [
+           "q"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Bei festem Volumen ist W = 0.",
+        "steps": [
+         "Volumen fest, also $W = 0$.",
+         "$\\Delta U = Q + W = {q}$ J $+ 0 = {q}$ J."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Gas nimmt Wärme auf und leistet Arbeit",
+        "skill": "Vorzeichen von Q und W",
+        "difficulty": 2,
+        "text": "Ein Gas erhält {q} J Wärme und leistet beim Ausdehnen {a} J Arbeit. Berechne $\\Delta U$ in J.",
+        "params": [
+         {
+          "name": "q",
+          "min": 200,
+          "max": 1000,
+          "step": 50
+         },
+         {
+          "name": "a",
+          "min": 50,
+          "max": 600,
+          "step": 50
+         }
+        ],
+        "derived": [
+         {
+          "name": "du",
+          "expr": "q-a"
+         }
+        ],
+        "constraints": [
+         "a < q"
+        ],
+        "answers": [
+         {
+          "label": "ΔU in J",
+          "kind": "number",
+          "exprs": [
+           "q-a"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Vom Gas geleistete Arbeit ist negativ.",
+        "steps": [
+         "Zugeführte Wärme: $Q = +{q}$ J.",
+         "Das Gas leistet Arbeit: $W = -{a}$ J.",
+         "$\\Delta U = {q} - {a} = {du}$ J."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Verdichten mit Wärmeabgabe",
+        "skill": "Vorzeichen von Q und W",
+        "difficulty": 2,
+        "text": "An einem Gas wird {w} J Arbeit verrichtet. Gleichzeitig gibt es {q} J Wärme ab. Berechne $\\Delta U$ in J.",
+        "params": [
+         {
+          "name": "w",
+          "min": 100,
+          "max": 800,
+          "step": 50
+         },
+         {
+          "name": "q",
+          "min": 50,
+          "max": 700,
+          "step": 50
+         }
+        ],
+        "derived": [
+         {
+          "name": "du",
+          "expr": "w-q"
+         }
+        ],
+        "constraints": [
+         "w != q"
+        ],
+        "answers": [
+         {
+          "label": "ΔU in J",
+          "kind": "number",
+          "exprs": [
+           "w-q"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Am Gas verrichtete Arbeit ist positiv, abgegebene Wärme negativ.",
+        "steps": [
+         "$W = +{w}$ J (am Gas verrichtet).",
+         "$Q = -{q}$ J (abgegeben).",
+         "$\\Delta U = -{q} + {w} = {du}$ J."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Arbeit aus der Energiebilanz",
+        "skill": "Erster Hauptsatz nach W umstellen",
+        "difficulty": 3,
+        "text": "Ein Gas erhält {q} J Wärme. Seine innere Energie steigt um {du} J. Wie gross ist $W$ in J (mit Vorzeichen)?",
+        "params": [
+         {
+          "name": "q",
+          "min": 300,
+          "max": 1000,
+          "step": 50
+         },
+         {
+          "name": "du",
+          "min": 50,
+          "max": 900,
+          "step": 50
+         }
+        ],
+        "derived": [
+         {
+          "name": "w",
+          "expr": "du-q"
+         }
+        ],
+        "constraints": [
+         "du < q"
+        ],
+        "answers": [
+         {
+          "label": "W in J",
+          "kind": "number",
+          "exprs": [
+           "du-q"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Stelle $\\Delta U = Q + W$ nach $W$ um.",
+        "steps": [
+         "$W = \\Delta U - Q$.",
+         "$W = {du} - {q} = {w}$ J.",
+         "Negativ: Das Gas leistet Arbeit."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Arbeit und Wirkungsgrad im Kreisprozess",
+        "skill": "Kreisprozess",
+        "difficulty": 2,
+        "text": "Eine Maschine nimmt pro Umlauf {qz} J Wärme auf und gibt {qa} J Wärme ab. Berechne die Arbeit pro Umlauf in J und den thermischen Wirkungsgrad (Dezimalzahl).",
+        "params": [
+         {
+          "name": "qz",
+          "min": 500,
+          "max": 2000,
+          "step": 100
+         },
+         {
+          "name": "qa",
+          "min": 200,
+          "max": 1800,
+          "step": 100
+         }
+        ],
+        "derived": [
+         {
+          "name": "wk",
+          "expr": "qz-qa"
+         },
+         {
+          "name": "eta",
+          "expr": "(qz-qa)/qz"
+         }
+        ],
+        "constraints": [
+         "qa < qz"
+        ],
+        "answers": [
+         {
+          "label": "W in J",
+          "kind": "number",
+          "exprs": [
+           "qz-qa"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "η",
+          "kind": "number",
+          "exprs": [
+           "(qz-qa)/qz"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Nach einem Umlauf ist ΔU = 0.",
+        "steps": [
+         "Arbeit = zugeführte minus abgegebene Wärme: $W = {qz} - {qa} = {wk}$ J.",
+         "$\\eta = W / Q = {wk} / {qz} = {=round(eta, 3)}$ (gerundet)."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Zweiter Hauptsatz: Wärme fliesst nur bergab",
+     "emoji": "🌡️",
+     "lernziele": [
+      "physik-28"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Formulierungen, Entropie, Carnot-Wirkungsgrad, Beispiele, Konsequenzen"
+      },
+      {
+       "source": 1,
+       "location": "Kreisprozesse"
+      }
+     ],
+     "overview": [
+      "Der zweite Hauptsatz sagt, **in welche Richtung** Vorgänge von selbst laufen. Wärme fliesst von selbst nur vom wärmeren zum kälteren Körper (Clausius).",
+      "Zweite Formulierung: Eine periodisch arbeitende Maschine kann Wärme **nicht vollständig** in Arbeit umwandeln. Ein Perpetuum mobile zweiter Art ist unmöglich (Kelvin-Planck).",
+      "Die Obergrenze ist der **Carnot-Wirkungsgrad** $\\eta_C = 1 - T_k/T_h$, mit Temperaturen in Kelvin.",
+      "In einem abgeschlossenen (adiabaten) System nimmt die **Entropie** nie ab. Spontane Vorgänge sind irreversibel."
+     ],
+     "intro": {
+      "hook": "Dein Kaffee kühlt ab. Hast du je gesehen, wie er sich von selbst wieder aufheizt?",
+      "why": "Der erste Hauptsatz erlaubt das, der zweite nicht. Er erklärt, warum kein Motor 100 % Wirkungsgrad hat und warum die Zeit eine Richtung hat.",
+      "goals": [
+       "Du kannst den zweiten Hauptsatz nach Clausius und nach Kelvin-Planck formulieren.",
+       "Du kannst den Carnot-Wirkungsgrad berechnen und deuten.",
+       "Du kannst Irreversibilität und Entropiezunahme an Beispielen erklären."
+      ]
+     },
+     "keyPoints": [
+      "Clausius: Wärme geht nicht von selbst vom kälteren zum wärmeren Körper über.",
+      "Kelvin-Planck: Kein Perpetuum mobile zweiter Art; Wärme lässt sich periodisch nicht vollständig in Arbeit umwandeln.",
+      "Carnot-Grenze: $\\eta_C = 1 - T_k/T_h$ (T in Kelvin). Kein Wärme-Kraft-Prozess ist besser.",
+      "Reversible Prozesse erreichen den Carnot-Wert, irreversible bleiben darunter.",
+      "Reversibel: $dS = \\delta Q / T$. Im adiabaten, geschlossenen System gilt $dS \\geq 0$.",
+      "Spontane Vorgänge (Wärmefluss heiss nach kalt, Vermischung von Gasen) sind irreversibel."
+     ],
+     "examples": [
+      {
+       "concept": "Wärmefluss",
+       "example": "Heisser und kalter Körper berühren sich: Wärme fliesst vom heissen zum kalten, nie umgekehrt von selbst."
+      },
+      {
+       "concept": "Gasverteilung",
+       "example": "Ein Teilchen ist mit Wahrscheinlichkeit $1/2$ in der linken Kistenhälfte. Bei $N$ Teilchen ist es $(1/2)^N$. Bei etwa $3\\cdot 10^{25}$ Teilchen pro m³ ist das praktisch null."
+      },
+      {
+       "concept": "Carnot-Grenze",
+       "example": "Zwischen $600\\,\\text{K}$ und $300\\,\\text{K}$ kann keine Maschine mehr als $50\\,\\%$ der Wärme in Arbeit umwandeln."
+      },
+      {
+       "concept": "Wasserkraft vs. Dieselmotor",
+       "example": "Ein Dieselmotor ist an die Carnot-Grenze gebunden. Wasserkraftwerke erreichen deutlich höhere Wirkungsgrade, weil sie nicht den Umweg über Wärme nehmen."
+      },
+      {
+       "concept": "Atmosphäre",
+       "example": "Bei den meisten Wärmekraftmaschinen nimmt die Atmosphäre die abgegebene Wärme und Entropie auf."
+      }
+     ],
+     "story": {
+      "title": "Die Kraftwerks-Ingenieurin",
+      "setting": "Du planst Maschinen in einem Kraftwerk.",
+      "ending": "Du kennst jetzt die Grenzen, die die Natur jedem Motor setzt.",
+      "scenes": [
+       {
+        "heading": "Der seltsame Kühlschrank-Plan",
+        "narration": [
+         "Ein Kollege will ein Gerät bauen, das Wärme von einem kalten Raum von selbst in einen warmen Raum fliessen lässt, ganz ohne Arbeit.",
+         "Du erinnerst dich an Clausius."
+        ],
+        "challenge": {
+         "prompt": "Was sagst du?",
+         "options": [
+          "Das geht, wenn die Räume gut isoliert sind",
+          "Das widerspricht dem zweiten Hauptsatz",
+          "Das widerspricht nur dem ersten Hauptsatz"
+         ],
+         "answer": 1,
+         "explain": "Wärme geht nicht von selbst vom kälteren zum wärmeren Körper über. Energetisch wäre es erlaubt, also kein Verstoss gegen den ersten Hauptsatz.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Obergrenze",
+        "narration": [
+         "Eine Maschine arbeitet zwischen $T_h = 600\\,\\text{K}$ und $T_k = 300\\,\\text{K}$. Carnot: $\\eta_C = 1 - 300/600 = 0{,}5$.",
+         "Eine neue Anlage arbeitet zwischen $T_h = 800\\,\\text{K}$ und $T_k = 300\\,\\text{K}$."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist ihr Carnot-Wirkungsgrad (Dezimalzahl)?",
+         "options": [],
+         "answer": -1,
+         "explain": "$\\eta_C = 1 - 300/800 = 0{,}625$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "0.625"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Maximale Arbeit",
+        "narration": [
+         "Bei $\\eta_C = 0{,}4$ und $2000\\,\\text{J}$ Wärmezufuhr gibt die Maschine höchstens $0{,}4 \\cdot 2000\\,\\text{J} = 800\\,\\text{J}$ Arbeit ab.",
+         "Jetzt: $\\eta_C = 0{,}5$ und $Q_{zu} = 3000\\,\\text{J}$."
+        ],
+        "challenge": {
+         "prompt": "Wie viel Arbeit in J ist höchstens möglich?",
+         "options": [],
+         "answer": -1,
+         "explain": "$W_{max} = 0{,}5 \\cdot 3000\\,\\text{J} = 1500\\,\\text{J}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1500"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Die Gaskiste",
+        "narration": [
+         "Bei einem Teilchen ist die Chance $1/2$, dass es links ist. Bei zwei Teilchen $1/2 \\cdot 1/2 = 1/4$.",
+         "Dein Praktikant fragt nach 10 Teilchen."
+        ],
+        "challenge": {
+         "prompt": "Wie gross ist die Wahrscheinlichkeit, dass alle 10 Teilchen links sind?",
+         "options": [],
+         "answer": -1,
+         "explain": "$(1/2)^{10} = 1/1024 \\approx 0{,}000977$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1/1024"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Entropie im Wärmefluss",
+        "narration": [
+         "Reversibel gilt $\\Delta S = Q/T$. Fliessen $600\\,\\text{J}$ von einem Körper mit $400\\,\\text{K}$ zu einem mit $300\\,\\text{K}$, verliert der heisse $600/400 = 1{,}5\\,\\text{J/K}$ und der kalte gewinnt $600/300 = 2\\,\\text{J/K}$.",
+         "Die Gesamtentropie steigt um 0,5 J/K."
+        ],
+        "challenge": {
+         "prompt": "Was zeigt dieses Ergebnis?",
+         "options": [
+          "Der Wärmefluss von heiss nach kalt ist irreversibel, die Entropie nimmt zu",
+          "Die Entropie bleibt immer gleich",
+          "Wärme könnte genauso gut zurückfliessen"
+         ],
+         "answer": 0,
+         "explain": "Spontane Vorgänge erhöhen die Entropie. Der Rückfluss würde sie senken und läuft darum nicht von selbst ab.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Zweiter Hauptsatz (Clausius)",
+       "definition": "Wärme kann nicht von selbst von einem kälteren auf einen wärmeren Körper übergehen."
+      },
+      {
+       "term": "Perpetuum mobile zweiter Art",
+       "definition": "Periodisch arbeitende Maschine, die Wärme vollständig in Arbeit umwandelt. Unmöglich."
+      },
+      {
+       "term": "Carnot-Wirkungsgrad",
+       "definition": "Höchstmöglicher Wirkungsgrad einer Wärmekraftmaschine zwischen zwei Temperaturen: 1 − T_k/T_h."
+      },
+      {
+       "term": "Entropie S",
+       "definition": "Zustandsgrösse; bei reversibler Wärmezufuhr gilt dS = δQ/T. Nimmt im adiabaten, geschlossenen System nie ab."
+      },
+      {
+       "term": "Irreversibler Prozess",
+       "definition": "Vorgang, der nicht von selbst rückwärts abläuft, z. B. Wärmefluss heiss nach kalt."
+      },
+      {
+       "term": "Reversibler Prozess",
+       "definition": "Idealer Vorgang ohne Entropieerzeugung; erreicht den Carnot-Wirkungsgrad."
+      },
+      {
+       "term": "Dissipation",
+       "definition": "Umwandlung von Arbeit in innere Energie durch Reibung, Drosselung oder Stoss; erzeugt Entropie."
+      },
+      {
+       "term": "Exergie / Anergie",
+       "definition": "Exergie: in Arbeit umwandelbarer Teil der Energie. Anergie: nicht umwandelbarer Teil."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Wärme fliesst von selbst nur vom wärmeren zum kälteren Körper.",
+       "isTrue": true,
+       "explain": "Das ist die Formulierung nach Clausius."
+      },
+      {
+       "statement": "Ein Perpetuum mobile zweiter Art verletzt den Energieerhaltungssatz.",
+       "isTrue": false,
+       "explain": "Es verletzt den zweiten, nicht den ersten Hauptsatz."
+      },
+      {
+       "statement": "Im Carnot-Wirkungsgrad dürfen die Temperaturen in °C eingesetzt werden.",
+       "isTrue": false,
+       "explain": "Es sind absolute Temperaturen in Kelvin."
+      },
+      {
+       "statement": "Irreversible Prozesse erreichen den Carnot-Wirkungsgrad nicht.",
+       "isTrue": true,
+       "explain": "Nur reversible Prozesse erreichen ihn."
+      },
+      {
+       "statement": "In einem adiabaten, geschlossenen System kann die Entropie abnehmen.",
+       "isTrue": false,
+       "explain": "Dort gilt dS ≥ 0."
+      },
+      {
+       "statement": "Die Vermischung zweier Gase ist ein irreversibler Vorgang.",
+       "isTrue": true,
+       "explain": "Sie läuft spontan ab und kehrt sich nicht von selbst um."
+      },
+      {
+       "statement": "Je grösser der Unterschied zwischen T_h und T_k, desto grösser der Carnot-Wirkungsgrad.",
+       "isTrue": true,
+       "explain": "η_C = 1 − T_k/T_h wächst, wenn T_k/T_h kleiner wird."
+      },
+      {
+       "statement": "Wasserkraftwerke sind an den Carnot-Wirkungsgrad gebunden.",
+       "isTrue": false,
+       "explain": "Sie nehmen keinen Umweg über Wärme und erreichen deutlich höhere Wirkungsgrade."
+      },
+      {
+       "statement": "Die Entropie gibt der Zeit eine Richtung.",
+       "isTrue": true,
+       "explain": "Spontane Vorgänge laufen nur in Richtung zunehmender Entropie."
+      },
+      {
+       "statement": "Mikroskopisch gilt der zweite Hauptsatz ausnahmslos zu jedem Zeitpunkt.",
+       "isTrue": false,
+       "explain": "Fluktuationen können die Entropie kurzzeitig senken; der Satz gilt mikroskopisch nur eingeschränkt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wie lautet der zweite Hauptsatz nach Clausius?",
+       "options": [
+        "Energie bleibt erhalten",
+        "Wärme geht nicht von selbst vom kälteren zum wärmeren Körper über",
+        "Wärme lässt sich vollständig in Arbeit umwandeln",
+        "Die Entropie nimmt immer ab"
+       ],
+       "answer": 1,
+       "explain": "Das ist Clausius' Formulierung."
+      },
+      {
+       "question": "Carnot-Wirkungsgrad zwischen $500\\,\\text{K}$ und $300\\,\\text{K}$?",
+       "options": [
+        "60 %",
+        "40 %",
+        "30 %",
+        "167 %"
+       ],
+       "answer": 1,
+       "explain": "$1 - 300/500 = 0{,}4$."
+      },
+      {
+       "question": "Was ist ein Perpetuum mobile zweiter Art?",
+       "options": [
+        "Maschine ohne Energiezufuhr",
+        "Maschine, die Wärme vollständig in Arbeit umwandelt",
+        "Ein Kühlschrank",
+        "Eine Wärmepumpe"
+       ],
+       "answer": 1,
+       "explain": "Kelvin-Planck: unmöglich."
+      },
+      {
+       "question": "Was gilt für die Entropie in einem adiabaten, geschlossenen System?",
+       "options": [
+        "Sie nimmt ab",
+        "Sie nimmt nie ab",
+        "Sie ist immer null",
+        "Sie schwankt beliebig"
+       ],
+       "answer": 1,
+       "explain": "$dS \\geq 0$; konstant nur bei reversiblen Prozessen."
+      },
+      {
+       "question": "Welcher Vorgang ist irreversibel?",
+       "options": [
+        "Wärmefluss von heiss nach kalt",
+        "Ein idealer Carnot-Prozess",
+        "Ein reibungsfreier reversibler Prozess",
+        "Keiner"
+       ],
+       "answer": 0,
+       "explain": "Spontane Vorgänge sind irreversibel."
+      },
+      {
+       "question": "Welche Einheit haben die Temperaturen im Carnot-Wirkungsgrad?",
+       "options": [
+        "°C",
+        "°F",
+        "K",
+        "J"
+       ],
+       "answer": 2,
+       "explain": "Absolute Temperatur in Kelvin."
+      },
+      {
+       "question": "Welche Vorgänge erzeugen Entropie durch Dissipation?",
+       "options": [
+        "Reibung, Drosselung, Stoss",
+        "Nur reversible Wärmezufuhr",
+        "Nur Abkühlung",
+        "Keine"
+       ],
+       "answer": 0,
+       "explain": "Dissipierte Arbeit ist immer positiv und erhöht S."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Wärme fliesst von selbst nur vom wärmeren zum ___ Körper.",
+       "answer": "kälteren",
+       "hint": "Gegenteil von wärmer"
+      },
+      {
+       "sentence": "Der Carnot-Wirkungsgrad lautet $\\eta_C = 1 -$ ___ $/T_h$.",
+       "answer": "T_k",
+       "hint": "Die tiefere Temperatur"
+      },
+      {
+       "sentence": "Ein Perpetuum mobile ___ Art würde Wärme vollständig in Arbeit umwandeln.",
+       "answer": "zweiter",
+       "hint": "Ordnungszahl"
+      },
+      {
+       "sentence": "In einem adiabaten, geschlossenen System nimmt die ___ nie ab.",
+       "answer": "Entropie",
+       "hint": "S"
+      },
+      {
+       "sentence": "Spontan ablaufende Prozesse sind ___.",
+       "answer": "irreversibel",
+       "hint": "Nicht umkehrbar"
+      },
+      {
+       "sentence": "Nur ___ Prozesse erreichen den Carnot-Wirkungsgrad.",
+       "answer": "reversible",
+       "hint": "Umkehrbare"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte zur Berechnung der maximalen Arbeit einer Wärmekraftmaschine.",
+       "items": [
+        "Temperaturen in Kelvin umrechnen",
+        "Carnot-Wirkungsgrad 1 − T_k/T_h berechnen",
+        "Mit der zugeführten Wärme multiplizieren",
+        "Abgegebene Wärme als Differenz bestimmen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Eine Maschine arbeitet zwischen $327\\,^\\circ\\text{C}$ und $27\\,^\\circ\\text{C}$. Carnot-Wirkungsgrad (gerundet)?",
+       "options": [
+        "92 %",
+        "8 %",
+        "50 %",
+        "33 %"
+       ],
+       "answer": 2,
+       "explain": "$T_h = 600{,}15\\,\\text{K}$, $T_k = 300{,}15\\,\\text{K}$: $1 - 300{,}15/600{,}15 \\approx 0{,}500$. Wer mit °C rechnet, bekommt falsch 92 %."
+      },
+      {
+       "question": "$\\eta_C = 0{,}4$, $Q_{zu} = 2000\\,\\text{J}$. Wie viel Wärme muss mindestens abgegeben werden?",
+       "options": [
+        "800 J",
+        "1200 J",
+        "0 J",
+        "2000 J"
+       ],
+       "answer": 1,
+       "explain": "$W_{max} = 800\\,\\text{J}$, also $|Q_{ab}| \\geq 2000 - 800 = 1200\\,\\text{J}$."
+      },
+      {
+       "question": "Ein Erfinder behauptet: Motor zwischen 600 K und 300 K mit 60 % Wirkungsgrad. Urteil?",
+       "options": [
+        "Möglich",
+        "Unmöglich, da η_C = 50 %",
+        "Möglich bei wenig Reibung",
+        "Unmöglich, da η_C = 40 %"
+       ],
+       "answer": 1,
+       "explain": "Kein Prozess übertrifft den Carnot-Wert 1 − 300/600 = 0,5."
+      },
+      {
+       "question": "Reversibel werden $900\\,\\text{J}$ bei $300\\,\\text{K}$ zugeführt. Entropieänderung?",
+       "options": [
+        "3 J/K",
+        "0,33 J/K",
+        "270000 J/K",
+        "900 J/K"
+       ],
+       "answer": 0,
+       "explain": "$\\Delta S = Q/T = 900/300 = 3\\,\\text{J/K}$."
+      },
+      {
+       "question": "$600\\,\\text{J}$ fliessen von $400\\,\\text{K}$ nach $300\\,\\text{K}$. Gesamte Entropieänderung?",
+       "options": [
+        "-0,5 J/K",
+        "0 J/K",
+        "+0,5 J/K",
+        "+3,5 J/K"
+       ],
+       "answer": 2,
+       "explain": "$-600/400 + 600/300 = -1{,}5 + 2 = +0{,}5\\,\\text{J/K}$."
+      },
+      {
+       "question": "Warum ist ein Perpetuum mobile zweiter Art mit dem ersten Hauptsatz vereinbar, aber trotzdem unmöglich?",
+       "options": [
+        "Es erzeugt Energie aus dem Nichts",
+        "Es erhält Energie, wandelt aber Wärme vollständig in Arbeit um, was der zweite Hauptsatz verbietet",
+        "Es braucht zu viel Platz",
+        "Es verletzt beide Hauptsätze"
+       ],
+       "answer": 1,
+       "explain": "Energieerhaltung wäre erfüllt; die vollständige Umwandlung verbietet der zweite Hauptsatz."
+      },
+      {
+       "question": "Warum ist eine spontane Ansammlung aller Gasteilchen in einer Kistenhälfte praktisch ausgeschlossen?",
+       "options": [
+        "Wegen der Energieerhaltung",
+        "Weil die Wahrscheinlichkeit (1/2)^N bei riesigem N praktisch null ist",
+        "Weil Gase keine Teilchen haben",
+        "Weil die Temperatur sinken würde"
+       ],
+       "answer": 1,
+       "explain": "Bei rund 3·10^25 Teilchen pro m³ ist (1/2)^N verschwindend klein."
+      },
+      {
+       "question": "Wie kann man den Carnot-Wirkungsgrad erhöhen?",
+       "options": [
+        "T_h senken",
+        "T_k erhöhen",
+        "T_h erhöhen oder T_k senken",
+        "Gar nicht"
+       ],
+       "answer": 2,
+       "explain": "Dann wird T_k/T_h kleiner."
+      },
+      {
+       "question": "Was gilt für reale (irreversible) Maschinen?",
+       "options": [
+        "η = η_C",
+        "η > η_C",
+        "η < η_C",
+        "η = 1"
+       ],
+       "answer": 2,
+       "explain": "Irreversible Prozesse bleiben unter dem Carnot-Wert."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Carnot-Wirkungsgrad",
+        "latex": "\\eta_C = 1 - \\frac{T_k}{T_h}",
+        "explain": "Obergrenze für jede Wärmekraftmaschine zwischen T_h und T_k (in Kelvin)."
+       },
+       {
+        "name": "Maximale Arbeit",
+        "latex": "W_{max} = \\eta_C \\cdot Q_{zu}",
+        "explain": "Höchstens so viel Arbeit liefert die zugeführte Wärme."
+       },
+       {
+        "name": "Entropieänderung (reversibel)",
+        "latex": "\\Delta S = \\frac{Q}{T}",
+        "explain": "Für Wärme Q, die bei konstanter Temperatur T reversibel übertragen wird."
+       },
+       {
+        "name": "Kelvin aus Celsius",
+        "latex": "T = \\vartheta + 273{,}15\\,\\text{K}",
+        "explain": "Vor jeder Carnot-Rechnung Temperaturen in Kelvin umrechnen."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Carnot-Wirkungsgrad in Kelvin",
+        "problem": "Berechne den Carnot-Wirkungsgrad zwischen $T_h = 600\\,\\text{K}$ und $T_k = 300\\,\\text{K}$.",
+        "result": "$\\eta_C = 0{,}5 = 50\\,\\%$",
+        "steps": [
+         {
+          "explain": "Verhältnis der Temperaturen bilden.",
+          "work": "\\frac{T_k}{T_h} = \\frac{300}{600} = 0{,}5",
+          "check": {
+           "prompt": "T_k/T_h?",
+           "kind": "number",
+           "exprs": [
+            "0.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Von 1 abziehen.",
+          "work": "\\eta_C = 1 - 0{,}5 = 0{,}5",
+          "check": {
+           "prompt": "η_C?",
+           "kind": "number",
+           "exprs": [
+            "0.5"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Temperaturen in °C gegeben",
+        "problem": "Eine Maschine arbeitet zwischen $327\\,^\\circ\\text{C}$ und $27\\,^\\circ\\text{C}$. Berechne $\\eta_C$ auf drei Dezimalen.",
+        "result": "$\\eta_C \\approx 0{,}500$",
+        "steps": [
+         {
+          "explain": "Heisse Temperatur in Kelvin umrechnen.",
+          "work": "T_h = 327 + 273{,}15 = 600{,}15\\,\\text{K}",
+          "check": {
+           "prompt": "T_h in K?",
+           "kind": "number",
+           "exprs": [
+            "600.15"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kalte Temperatur in Kelvin umrechnen.",
+          "work": "T_k = 27 + 273{,}15 = 300{,}15\\,\\text{K}",
+          "check": {
+           "prompt": "T_k in K?",
+           "kind": "number",
+           "exprs": [
+            "300.15"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Carnot-Formel anwenden und runden.",
+          "work": "\\eta_C = 1 - \\frac{300{,}15}{600{,}15} \\approx 0{,}49988 \\approx 0{,}500",
+          "check": {
+           "prompt": "η_C?",
+           "kind": "number",
+           "exprs": [
+            "1-300.15/600.15"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Typischer Fehler: mit °C rechnen ergibt 1 − 27/327 ≈ 0,917, also viel zu viel.",
+          "work": "1 - \\frac{27}{327} \\approx 0{,}917 \\;(\\text{falsch})",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Maximale Arbeit und Mindestabwärme",
+        "problem": "Eine Maschine arbeitet zwischen $500\\,\\text{K}$ und $300\\,\\text{K}$ und nimmt $Q_{zu} = 2000\\,\\text{J}$ auf. Wie viel Arbeit ist höchstens möglich, wie viel Wärme muss mindestens abgegeben werden?",
+        "result": "$W_{max} = 800\\,\\text{J}$, $|Q_{ab}|_{min} = 1200\\,\\text{J}$",
+        "steps": [
+         {
+          "explain": "Carnot-Wirkungsgrad.",
+          "work": "\\eta_C = 1 - \\frac{300}{500} = 0{,}4",
+          "check": {
+           "prompt": "η_C?",
+           "kind": "number",
+           "exprs": [
+            "0.4"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Maximale Arbeit.",
+          "work": "W_{max} = 0{,}4 \\cdot 2000\\,\\text{J} = 800\\,\\text{J}",
+          "check": {
+           "prompt": "W_max in J?",
+           "kind": "number",
+           "exprs": [
+            "800"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Rest nach dem ersten Hauptsatz (Kreisprozess) muss als Wärme hinaus.",
+          "work": "|Q_{ab}| = 2000\\,\\text{J} - 800\\,\\text{J} = 1200\\,\\text{J}",
+          "check": {
+           "prompt": "|Q_ab| in J?",
+           "kind": "number",
+           "exprs": [
+            "1200"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Entropie beim Wärmefluss",
+        "problem": "$600\\,\\text{J}$ Wärme fliessen von einem Körper mit $400\\,\\text{K}$ zu einem Körper mit $300\\,\\text{K}$ (Temperaturen bleiben praktisch konstant). Berechne die gesamte Entropieänderung.",
+        "result": "$\\Delta S_{ges} = +0{,}5\\,\\text{J/K}$",
+        "steps": [
+         {
+          "explain": "Der heisse Körper gibt Wärme ab: Q negativ.",
+          "work": "\\Delta S_h = \\frac{-600}{400} = -1{,}5\\,\\text{J/K}",
+          "check": {
+           "prompt": "ΔS_h in J/K?",
+           "kind": "number",
+           "exprs": [
+            "-1.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Der kalte Körper nimmt Wärme auf: Q positiv.",
+          "work": "\\Delta S_k = \\frac{600}{300} = 2\\,\\text{J/K}",
+          "check": {
+           "prompt": "ΔS_k in J/K?",
+           "kind": "number",
+           "exprs": [
+            "2"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Summe bilden.",
+          "work": "\\Delta S_{ges} = -1{,}5 + 2 = 0{,}5\\,\\text{J/K}",
+          "check": {
+           "prompt": "ΔS_ges in J/K?",
+           "kind": "number",
+           "exprs": [
+            "0.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Positiv: Der Vorgang ist irreversibel und läuft von selbst nur in diese Richtung.",
+          "work": "\\Delta S_{ges} > 0",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Carnot-Wirkungsgrad (Kelvin)",
+        "skill": "Carnot-Wirkungsgrad",
+        "difficulty": 1,
+        "text": "Berechne den Carnot-Wirkungsgrad einer Maschine zwischen $T_h = {th}$ K und $T_k = {tk}$ K (Dezimalzahl).",
+        "params": [
+         {
+          "name": "th",
+          "min": 400,
+          "max": 1000,
+          "step": 50
+         },
+         {
+          "name": "tk",
+          "min": 250,
+          "max": 400,
+          "step": 25
+         }
+        ],
+        "derived": [
+         {
+          "name": "eta",
+          "expr": "1-tk/th"
+         }
+        ],
+        "constraints": [
+         "tk < th"
+        ],
+        "answers": [
+         {
+          "label": "η_C",
+          "kind": "number",
+          "exprs": [
+           "1-tk/th"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "η_C = 1 − T_k / T_h",
+        "steps": [
+         "$T_k / T_h = {tk} / {th}$.",
+         "$\\eta_C = 1 - {tk} / {th} = {=round(eta, 3)}$ (gerundet)."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Carnot mit Celsius-Temperaturen",
+        "skill": "Umrechnen in Kelvin",
+        "difficulty": 2,
+        "text": "Eine Maschine arbeitet zwischen {ch} °C und {ck} °C. Berechne den Carnot-Wirkungsgrad (Dezimalzahl, T = ϑ + 273,15 K).",
+        "params": [
+         {
+          "name": "ch",
+          "min": 150,
+          "max": 700,
+          "step": 50
+         },
+         {
+          "name": "ck",
+          "min": 10,
+          "max": 60,
+          "step": 5
+         }
+        ],
+        "derived": [
+         {
+          "name": "th",
+          "expr": "ch+273.15"
+         },
+         {
+          "name": "tk",
+          "expr": "ck+273.15"
+         },
+         {
+          "name": "eta",
+          "expr": "1-(ck+273.15)/(ch+273.15)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "η_C",
+          "kind": "number",
+          "exprs": [
+           "1-(ck+273.15)/(ch+273.15)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Zuerst beide Temperaturen in Kelvin umrechnen.",
+        "steps": [
+         "$T_h = {ch} + 273.15 = {th}$ K.",
+         "$T_k = {ck} + 273.15 = {tk}$ K.",
+         "$\\eta_C = 1 - {tk} / {th} = {=round(eta, 3)}$ (gerundet)."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Maximale Arbeit",
+        "skill": "W_max = η_C · Q_zu",
+        "difficulty": 2,
+        "text": "Eine Maschine arbeitet zwischen {th} K und {tk} K und nimmt {q} J Wärme auf. Wie viel Arbeit in J kann sie höchstens leisten?",
+        "params": [
+         {
+          "name": "th",
+          "min": 400,
+          "max": 800,
+          "step": 100
+         },
+         {
+          "name": "tk",
+          "min": 200,
+          "max": 400,
+          "step": 100
+         },
+         {
+          "name": "q",
+          "min": 1000,
+          "max": 5000,
+          "step": 500
+         }
+        ],
+        "derived": [
+         {
+          "name": "eta",
+          "expr": "1-tk/th"
+         },
+         {
+          "name": "w",
+          "expr": "(1-tk/th)*q"
+         }
+        ],
+        "constraints": [
+         "tk < th"
+        ],
+        "answers": [
+         {
+          "label": "W_max in J",
+          "kind": "number",
+          "exprs": [
+           "(1-tk/th)*q"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Zuerst den Carnot-Wirkungsgrad berechnen.",
+        "steps": [
+         "$\\eta_C = 1 - {tk} / {th} = {=round(eta, 4)}$.",
+         "Maximale Arbeit: $W = \\eta_C \\cdot Q = {=round(eta, 4)} \\cdot {q} = {=round(w, 1)}$ J."
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Mindestabwärme",
+        "skill": "Erster und zweiter Hauptsatz kombinieren",
+        "difficulty": 3,
+        "text": "Eine Maschine arbeitet zwischen {th} K und {tk} K und nimmt {q} J Wärme auf. Wie viel Wärme in J muss sie mindestens abgeben?",
+        "params": [
+         {
+          "name": "th",
+          "min": 400,
+          "max": 800,
+          "step": 100
+         },
+         {
+          "name": "tk",
+          "min": 200,
+          "max": 400,
+          "step": 100
+         },
+         {
+          "name": "q",
+          "min": 1000,
+          "max": 5000,
+          "step": 500
+         }
+        ],
+        "derived": [
+         {
+          "name": "w",
+          "expr": "(1-tk/th)*q"
+         },
+         {
+          "name": "qa",
+          "expr": "q*tk/th"
+         }
+        ],
+        "constraints": [
+         "tk < th"
+        ],
+        "answers": [
+         {
+          "label": "|Q_ab| in J",
+          "kind": "number",
+          "exprs": [
+           "q*tk/th"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Maximale Arbeit berechnen, der Rest muss als Wärme hinaus.",
+        "steps": [
+         "Maximale Arbeit: $W = (1 - {tk} / {th}) \\cdot {q} = {=round(w, 1)}$ J.",
+         "Abwärme: ${q} - {=round(w, 1)} = {=round(qa, 1)}$ J."
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Entropieänderung bei konstanter Temperatur",
+        "skill": "ΔS = Q/T",
+        "difficulty": 1,
+        "text": "Einem Körper werden bei $T = {t}$ K reversibel {q} J Wärme zugeführt. Berechne $\\Delta S$ in J/K.",
+        "params": [
+         {
+          "name": "t",
+          "min": 200,
+          "max": 500,
+          "step": 50
+         },
+         {
+          "name": "q",
+          "min": 100,
+          "max": 2000,
+          "step": 100
+         }
+        ],
+        "derived": [
+         {
+          "name": "ds",
+          "expr": "q/t"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "ΔS in J/K",
+          "kind": "number",
+          "exprs": [
+           "q/t"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "ΔS = Q / T",
+        "steps": [
+         "$\\Delta S = Q / T = {q} / {t} = {=round(ds, 3)}$ J/K."
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Entropiebilanz beim Wärmefluss",
+        "skill": "Irreversibilität nachweisen",
+        "difficulty": 3,
+        "text": "{q} J Wärme fliessen von einem Körper mit {th} K zu einem Körper mit {tk} K (Temperaturen bleiben konstant). Berechne die gesamte Entropieänderung in J/K.",
+        "params": [
+         {
+          "name": "q",
+          "min": 200,
+          "max": 2400,
+          "step": 200
+         },
+         {
+          "name": "th",
+          "min": 300,
+          "max": 600,
+          "step": 100
+         },
+         {
+          "name": "tk",
+          "min": 200,
+          "max": 500,
+          "step": 100
+         }
+        ],
+        "derived": [
+         {
+          "name": "dh",
+          "expr": "-q/th"
+         },
+         {
+          "name": "dk",
+          "expr": "q/tk"
+         },
+         {
+          "name": "ds",
+          "expr": "q/tk-q/th"
+         }
+        ],
+        "constraints": [
+         "tk < th"
+        ],
+        "answers": [
+         {
+          "label": "ΔS_ges in J/K",
+          "kind": "number",
+          "exprs": [
+           "q/tk-q/th"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Heisser Körper: ΔS = −Q/T_h; kalter Körper: ΔS = +Q/T_k.",
+        "steps": [
+         "$\\Delta S_h = -{q} / {th} = {=round(dh, 3)}$ J/K.",
+         "$\\Delta S_k = {q} / {tk} = {=round(dk, 3)}$ J/K.",
+         "Summe: $\\Delta S = {=round(ds, 3)}$ J/K, also grösser als 0: irreversibel."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

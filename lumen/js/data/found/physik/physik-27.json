@@ -1,0 +1,2008 @@
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Wärme und Energieerhaltung: Temperatur- und Aggregatzustandsänderungen",
+  "emoji": "🔥",
+  "summary": "Energieerhaltung mit Wärme: erster Hauptsatz, $Q = c\\,m\\,\\Delta T$, Mischungstemperatur, Schmelz- und Verdampfungswärme und Energiebilanzen mit Eis und Dampf.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wärme – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/W%C3%A4rme"
+   },
+   {
+    "kind": "url",
+    "name": "Spezifische Wärmekapazität – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Spezifische_W%C3%A4rmekapazit%C3%A4t"
+   },
+   {
+    "kind": "url",
+    "name": "Richmannsche Mischungsregel – Wikipedia",
+    "url": "https://de.wikipedia.org/wiki/Richmannsche_Mischungsregel"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Wärme und Energieerhaltung",
+   "blocks": [
+    {
+     "title": "Wärme, Energieerhaltung und Temperaturänderung",
+     "emoji": "🌡️",
+     "lernziele": [
+      "physik-27"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Abschnitte Definition, Erster Hauptsatz, Wärmekapazität"
+      },
+      {
+       "source": 2,
+       "location": "Definition, Einheiten, Tabelle"
+      },
+      {
+       "source": 3,
+       "location": "Formeln für zwei Körper"
+      }
+     ],
+     "overview": [
+      "**Wärme** ist Energie, die nur wegen eines Temperaturunterschieds fliesst. Sie geht immer vom wärmeren zum kälteren Körper. Man misst sie in Joule und schreibt $Q$.",
+      "Wärme ist keine Menge, die in einem Körper steckt. Gespeichert wird die **innere Energie** $U$. Wärme und Arbeit sind nur die zwei Wege, auf denen Energie über die Systemgrenze kommt: $\\Delta U = Q + W$ (erster Hauptsatz). So wird der Energieerhaltungssatz um die Wärme erweitert.",
+      "Ohne Phasenwechsel gilt: $Q = c \\cdot m \\cdot \\Delta T$. Die **spezifische Wärmekapazität** $c$ ist eine Stoffeigenschaft. Für Wasser ist $c \\approx 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$.",
+      "Mischt man warme und kalte Körper in einem abgeschlossenen System, gibt der warme genau so viel Wärme ab, wie der kalte aufnimmt: $Q_{ab} = Q_{auf}$. Daraus folgt die **Mischungstemperatur** (Richmannsche Mischungsregel)."
+     ],
+     "intro": {
+      "hook": "Teig kneten macht ihn warm, ohne dass ein Ofen im Spiel ist. Arbeit wird dabei zu innerer Energie.",
+      "why": "Mit dem erweiterten Energieerhaltungssatz kannst du jede Erwärmung, Abkühlung und Mischung berechnen.",
+      "goals": [
+       "Du kannst Wärme als Energieübertragung wegen eines Temperaturunterschieds erklären.",
+       "Du kannst den ersten Hauptsatz $\\Delta U = Q + W$ deuten.",
+       "Du kannst mit $Q = c\\,m\\,\\Delta T$ rechnen.",
+       "Du kannst mit $Q_{ab} = Q_{auf}$ eine Mischungstemperatur bestimmen."
+      ]
+     },
+     "keyPoints": [
+      "Wärme $Q$ fliesst nur wegen eines Temperaturunterschieds, immer von warm nach kalt.",
+      "Wärme ist eine Prozessgrösse; gespeichert wird die innere Energie $U$.",
+      "Erster Hauptsatz: $\\Delta U = Q + W$. Energie entsteht nicht und verschwindet nicht.",
+      "Ohne Phasenwechsel: $Q = c \\cdot m \\cdot \\Delta T$.",
+      "Einheit von $c$: $\\mathrm{J/(kg\\cdot K)}$. Eine Temperaturdifferenz hat in K und °C denselben Zahlenwert.",
+      "Abgeschlossenes System: $Q_{ab} = Q_{auf}$."
+     ],
+     "examples": [
+      {
+       "concept": "Arbeit wird innere Energie",
+       "example": "Beim Kneten von Teig wird Arbeit durch Reibung zu innerer Energie. Der Teig wird wärmer. Als Arbeit bekommt man diese Energie nicht zurück."
+      },
+      {
+       "concept": "Wärme und Arbeit gleichzeitig",
+       "example": "Ein Luftballon, der sich in der Wärme aufbläht, nimmt Wärme auf und verrichtet zugleich Arbeit an der Umgebung."
+      },
+      {
+       "concept": "$Q = c\\,m\\,\\Delta T$ für Wasser",
+       "example": "1 kg Wasser um 1 K erwärmen braucht etwa 4,2 kJ. Um 10 K sind es etwa 42 kJ."
+      },
+      {
+       "concept": "Stoffe speichern verschieden gut",
+       "example": "Aluminium hat $c \\approx 0{,}9\\ \\mathrm{kJ/(kg\\cdot K)}$, Blei nur $0{,}129\\ \\mathrm{kJ/(kg\\cdot K)}$. Wasser mit $4{,}18$ speichert pro kg und Kelvin viel mehr Energie."
+      },
+      {
+       "concept": "Mischung gleicher Stoffe",
+       "example": "3 kg Wasser von 20 °C und 1 kg Wasser von 80 °C ergeben 35 °C: das massengewichtete Mittel."
+      }
+     ],
+     "story": {
+      "title": "Die Teeküche im Labor",
+      "setting": "Du hilfst in einer Teeküche, in der jede Energie genau abgerechnet wird.",
+      "ending": "Am Ende stimmt deine Energiebilanz auf das Joule genau.",
+      "scenes": [
+       {
+        "heading": "Warum der Tee abkühlt",
+        "narration": [
+         "Dein heisser Tee steht auf dem Tisch. Die Luft ist kälter. Energie fliesst als Wärme vom Tee in die Luft, nie umgekehrt von selbst."
+        ],
+        "challenge": {
+         "prompt": "In welche Richtung fliesst Wärme von selbst?",
+         "options": [
+          "Vom kälteren zum wärmeren Körper",
+          "Vom wärmeren zum kälteren Körper",
+          "Immer vom grösseren zum kleineren Körper"
+         ],
+         "answer": 1,
+         "explain": "Wärme fliesst nur wegen eines Temperaturunterschieds und stets vom wärmeren zum kälteren System.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wasser aufheizen",
+        "narration": [
+         "Beispiel: 1 kg Wasser um 10 K erwärmen. $Q = 4{,}18 \\cdot 1 \\cdot 10 = 41{,}8\\ \\mathrm{kJ}$.",
+         "Jetzt willst du 2 kg Wasser von 20 °C auf 80 °C bringen. Rechne mit $c = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$."
+        ],
+        "challenge": {
+         "prompt": "Wie viel Wärme in kJ brauchst du?",
+         "options": [],
+         "answer": -1,
+         "explain": "$Q = 4{,}18 \\cdot 2 \\cdot 60 = 501{,}6\\ \\mathrm{kJ}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "501.6"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Der Teigkneter",
+        "narration": [
+         "Dein Kollege knetet Teig. Kein Ofen, und doch wird der Teig warm. Er verrichtet Arbeit $W$ am Teig. Nach $\\Delta U = Q + W$ steigt die innere Energie auch ohne Wärmezufuhr."
+        ],
+        "challenge": {
+         "prompt": "Warum wird der Teig warm?",
+         "options": [
+          "Weil Wärmestoff aus den Händen in den Teig fliesst",
+          "Weil Arbeit durch Reibung zu innerer Energie wird",
+          "Weil die Wärmekapazität des Teigs steigt"
+         ],
+         "answer": 1,
+         "explain": "Arbeit wird durch Reibung in innere Energie umgewandelt. Die Temperatur steigt.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Zwei Kannen mischen",
+        "narration": [
+         "Beispiel: 1 kg Wasser von 10 °C und 1 kg von 50 °C ergeben 30 °C, das Mittel.",
+         "Nun mischst du 3 kg Wasser von 20 °C mit 1 kg Wasser von 80 °C. Wärmeverluste vernachlässigst du."
+        ],
+        "challenge": {
+         "prompt": "Welche Mischungstemperatur in °C stellt sich ein?",
+         "options": [],
+         "answer": -1,
+         "explain": "$T_m = \\frac{3\\cdot 20 + 1\\cdot 80}{3+1} = \\frac{140}{4} = 35\\ \\text{°C}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "35"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Ein Alu-Topf kühlt ab",
+        "narration": [
+         "Ein Aluminiumtopf mit 0,5 kg kühlt von 100 °C auf 20 °C ab. Für Aluminium gilt $c \\approx 0{,}9\\ \\mathrm{kJ/(kg\\cdot K)}$."
+        ],
+        "challenge": {
+         "prompt": "Wie viel Wärme in kJ gibt der Topf ab?",
+         "options": [],
+         "answer": -1,
+         "explain": "$Q = 0{,}9 \\cdot 0{,}5 \\cdot 80 = 36\\ \\mathrm{kJ}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "36"
+          ],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Wärme $Q$",
+       "definition": "Energie, die wegen eines Temperaturunterschieds von einem System auf ein anderes übertragen wird. Einheit Joule."
+      },
+      {
+       "term": "Innere Energie $U$",
+       "definition": "Die im System gespeicherte Energie. Wärme und Arbeit ändern sie."
+      },
+      {
+       "term": "Prozessgrösse",
+       "definition": "Grösse, die nur einen Vorgang beschreibt, nicht einen Zustand. Wärme und Arbeit sind Prozessgrössen."
+      },
+      {
+       "term": "Erster Hauptsatz",
+       "definition": "$\\Delta U = Q + W$: Die Änderung der inneren Energie ist die Summe aus zugeführter Wärme und am System verrichteter Arbeit."
+      },
+      {
+       "term": "Spezifische Wärmekapazität $c$",
+       "definition": "Wärme pro Masse und Temperaturänderung, $c = \\frac{Q}{m\\,\\Delta T}$. Stoffeigenschaft, Einheit $\\mathrm{J/(kg\\cdot K)}$."
+      },
+      {
+       "term": "Mischungstemperatur $T_m$",
+       "definition": "Gemeinsame Endtemperatur, wenn Körper verschiedener Temperatur in Kontakt kommen."
+      },
+      {
+       "term": "Richmannsche Mischungsregel",
+       "definition": "Regel für die Mischungstemperatur, 1750 von Georg Wilhelm Richmann veröffentlicht."
+      },
+      {
+       "term": "Abgeschlossenes System",
+       "definition": "System ohne Wärmeaustausch mit der Umgebung. Dann gilt $Q_{ab} = Q_{auf}$."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Wärme fliesst von selbst immer vom wärmeren zum kälteren Körper.",
+       "isTrue": true,
+       "explain": "Wärme wird nur durch einen Temperaturunterschied übertragen, von warm nach kalt."
+      },
+      {
+       "statement": "Ein heisser Körper enthält eine bestimmte Menge Wärme.",
+       "isTrue": false,
+       "explain": "Wärme ist eine Prozessgrösse. Gespeichert wird innere Energie."
+      },
+      {
+       "statement": "Nach dem ersten Hauptsatz gilt $\\Delta U = Q + W$.",
+       "isTrue": true,
+       "explain": "Die innere Energie ändert sich um zugeführte Wärme plus am System verrichtete Arbeit."
+      },
+      {
+       "statement": "Die spezifische Wärmekapazität hängt von der Masse des Körpers ab.",
+       "isTrue": false,
+       "explain": "$c$ ist eine Stoffeigenschaft. Die Masse steht separat in $Q = c\\,m\\,\\Delta T$."
+      },
+      {
+       "statement": "Eine Temperaturdifferenz von 15 K entspricht einer Differenz von 15 °C.",
+       "isTrue": true,
+       "explain": "Temperaturdifferenzen haben in K und °C denselben Zahlenwert."
+      },
+      {
+       "statement": "Wasser hat eine kleinere spezifische Wärmekapazität als Kupfer.",
+       "isTrue": false,
+       "explain": "Wasser: etwa 4,18; Kupfer: 0,382 $\\mathrm{kJ/(kg\\cdot K)}$."
+      },
+      {
+       "statement": "Arbeit kann durch Reibung die Temperatur eines Körpers erhöhen.",
+       "isTrue": true,
+       "explain": "Beim Kneten von Teig wird Arbeit zu innerer Energie."
+      },
+      {
+       "statement": "Die Richmannsche Mischungsregel gilt auch, wenn dabei Eis schmilzt.",
+       "isTrue": false,
+       "explain": "Sie setzt voraus, dass kein Phasenwechsel stattfindet."
+      },
+      {
+       "statement": "Bei gleichen Stoffen ist die Mischungstemperatur das massengewichtete Mittel der Anfangstemperaturen.",
+       "isTrue": true,
+       "explain": "$T_m = \\frac{m_1T_1 + m_2T_2}{m_1+m_2}$."
+      },
+      {
+       "statement": "Die Kalorie ist heute die SI-Einheit der Wärme.",
+       "isTrue": false,
+       "explain": "1948 wurde die Kalorie im SI durch das Joule ersetzt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist die SI-Einheit der Wärme?",
+       "options": [
+        "Kelvin",
+        "Joule",
+        "Watt",
+        "Kalorie"
+       ],
+       "answer": 1,
+       "explain": "Wärme ist Energie und wird in Joule gemessen."
+      },
+      {
+       "question": "Welche Formel gilt für eine Temperaturänderung ohne Phasenwechsel?",
+       "options": [
+        "$Q = m \\cdot \\Delta T$",
+        "$Q = c / (m\\,\\Delta T)$",
+        "$Q = c \\cdot m \\cdot \\Delta T$",
+        "$Q = c \\cdot \\Delta T$"
+       ],
+       "answer": 2,
+       "explain": "$Q = c\\,m\\,\\Delta T$ mit der spezifischen Wärmekapazität $c$."
+      },
+      {
+       "question": "Wie viel Energie braucht man etwa, um 1 kg Wasser um 1 K zu erwärmen?",
+       "options": [
+        "0,42 kJ",
+        "4,2 kJ",
+        "42 kJ",
+        "420 kJ"
+       ],
+       "answer": 1,
+       "explain": "Etwa 4,2 kJ."
+      },
+      {
+       "question": "Was wird in einem System gespeichert?",
+       "options": [
+        "Wärme",
+        "Arbeit",
+        "Innere Energie",
+        "Temperaturdifferenz"
+       ],
+       "answer": 2,
+       "explain": "Gespeichert wird die innere Energie. Wärme und Arbeit beschreiben nur Übertragungen."
+      },
+      {
+       "question": "Was setzt $Q_{ab} = Q_{auf}$ voraus?",
+       "options": [
+        "Gleiche Massen",
+        "Ein abgeschlossenes System",
+        "Gleiche Stoffe",
+        "Gleiche Anfangstemperaturen"
+       ],
+       "answer": 1,
+       "explain": "Nur ohne Wärmeaustausch mit der Umgebung gibt der warme Körper genau die Wärme ab, die der kalte aufnimmt."
+      },
+      {
+       "question": "Welcher Stoff erwärmt sich bei gleicher Masse und gleicher Wärmezufuhr am stärksten?",
+       "options": [
+        "Wasser ($4{,}18$)",
+        "Aluminium ($0{,}9$)",
+        "Kupfer ($0{,}382$)",
+        "Blei ($0{,}129$)"
+       ],
+       "answer": 3,
+       "explain": "$\\Delta T = \\frac{Q}{c\\,m}$: kleinstes $c$ gibt grösste Temperaturänderung. Werte in $\\mathrm{kJ/(kg\\cdot K)}$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Wärme fliesst von selbst immer vom wärmeren zum ___ Körper.",
+       "answer": "kälteren",
+       "hint": "Gegenteil von wärmer"
+      },
+      {
+       "sentence": "Die im System gespeicherte Energie heisst ___ Energie.",
+       "answer": "innere",
+       "hint": "Buchstabe U"
+      },
+      {
+       "sentence": "Die Einheit der spezifischen Wärmekapazität ist J/(kg·___).",
+       "answer": "K",
+       "hint": "Temperatureinheit"
+      },
+      {
+       "sentence": "Der erste Hauptsatz lautet ΔU = Q + ___.",
+       "answer": "W",
+       "hint": "Arbeit"
+      },
+      {
+       "sentence": "Im abgeschlossenen System ist die abgegebene Wärme gleich der ___ Wärme.",
+       "answer": "aufgenommenen",
+       "hint": "Q_auf"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte, um eine Mischungstemperatur zu berechnen.",
+       "items": [
+        "Warmen und kalten Körper bestimmen",
+        "$Q_{ab} = c_1 m_1 (T_1 - T_m)$ aufschreiben",
+        "$Q_{auf} = c_2 m_2 (T_m - T_2)$ aufschreiben",
+        "$Q_{ab} = Q_{auf}$ setzen und nach $T_m$ auflösen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "2 kg Wasser werden von 20 °C auf 80 °C erwärmt ($c = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$). Wie gross ist $Q$?",
+       "options": [
+        "250,8 kJ",
+        "501,6 kJ",
+        "668,8 kJ",
+        "1003,2 kJ"
+       ],
+       "answer": 1,
+       "explain": "$Q = 4{,}18 \\cdot 2 \\cdot 60 = 501{,}6\\ \\mathrm{kJ}$."
+      },
+      {
+       "question": "3 kg Wasser von 20 °C werden mit 1 kg Wasser von 80 °C gemischt. $T_m$ = ?",
+       "options": [
+        "50 °C",
+        "35 °C",
+        "40 °C",
+        "30 °C"
+       ],
+       "answer": 1,
+       "explain": "$T_m = \\frac{3\\cdot20 + 1\\cdot80}{4} = 35\\ \\text{°C}$."
+      },
+      {
+       "question": "Einem Gas werden 500 J Wärme zugeführt. Es verrichtet 200 J Arbeit an der Umgebung ($W = -200\\ \\mathrm{J}$). Wie ändert sich $U$?",
+       "options": [
+        "+700 J",
+        "+300 J",
+        "−300 J",
+        "+500 J"
+       ],
+       "answer": 1,
+       "explain": "$\\Delta U = Q + W = 500 - 200 = 300\\ \\mathrm{J}$."
+      },
+      {
+       "question": "0,5 kg Aluminium ($c = 0{,}9\\ \\mathrm{kJ/(kg\\cdot K)}$) kühlen von 100 °C auf 20 °C ab. Abgegebene Wärme?",
+       "options": [
+        "36 kJ",
+        "45 kJ",
+        "72 kJ",
+        "3,6 kJ"
+       ],
+       "answer": 0,
+       "explain": "$Q = 0{,}9 \\cdot 0{,}5 \\cdot 80 = 36\\ \\mathrm{kJ}$."
+      },
+      {
+       "question": "0,5 kg Aluminium von 100 °C kommen in 1 kg Wasser von 20 °C. Welche Mischungstemperatur stellt sich ungefähr ein?",
+       "options": [
+        "60,0 °C",
+        "27,8 °C",
+        "22,0 °C",
+        "46,7 °C"
+       ],
+       "answer": 1,
+       "explain": "$T_m = \\frac{0{,}5\\cdot 0{,}9\\cdot 100 + 1\\cdot 4{,}18\\cdot 20}{0{,}5\\cdot 0{,}9 + 1\\cdot 4{,}18} = \\frac{128{,}6}{4{,}63} \\approx 27{,}8\\ \\text{°C}$."
+      },
+      {
+       "question": "Einer Masse von 2 kg Wasser werden 83,6 kJ zugeführt. Um wie viel steigt die Temperatur?",
+       "options": [
+        "5 K",
+        "10 K",
+        "20 K",
+        "40 K"
+       ],
+       "answer": 1,
+       "explain": "$\\Delta T = \\frac{83{,}6}{4{,}18 \\cdot 2} = 10\\ \\mathrm{K}$."
+      },
+      {
+       "question": "Warum ist der Satz \"Der Tee enthält 50 kJ Wärme\" physikalisch unsauber?",
+       "options": [
+        "Weil Wärme in Kelvin gemessen wird",
+        "Weil Wärme eine Prozessgrösse ist und nur Übertragungen beschreibt",
+        "Weil Tee keine Wärmekapazität hat",
+        "Weil 50 kJ zu wenig ist"
+       ],
+       "answer": 1,
+       "explain": "Gespeichert wird innere Energie; Wärme beschreibt nur Energieübertragung."
+      },
+      {
+       "question": "Welche Aussage zur Mischungsregel $m_1c_1(T_1 - T_m) = m_2c_2(T_m - T_2)$ stimmt?",
+       "options": [
+        "Sie folgt aus der Energieerhaltung im abgeschlossenen System",
+        "Sie gilt nur für gleiche Massen",
+        "Sie gilt auch bei Phasenwechseln",
+        "Sie gilt nur in Kelvin, nicht in °C"
+       ],
+       "answer": 0,
+       "explain": "Abgegebene Wärme = aufgenommene Wärme. Da nur Differenzen vorkommen, funktionieren K und °C."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Erster Hauptsatz",
+        "latex": "\\Delta U = Q + W",
+        "explain": "Wenn Wärme und Arbeit die innere Energie ändern."
+       },
+       {
+        "name": "Wärme ohne Phasenwechsel",
+        "latex": "Q = c \\cdot m \\cdot \\Delta T",
+        "explain": "Für Erwärmen oder Abkühlen eines Stoffes ohne Änderung des Aggregatzustands."
+       },
+       {
+        "name": "Energiebilanz",
+        "latex": "Q_{ab} = Q_{auf}",
+        "explain": "Bei Wärmeaustausch in einem abgeschlossenen System."
+       },
+       {
+        "name": "Mischungstemperatur",
+        "latex": "T_m = \\frac{m_1 c_1 T_1 + m_2 c_2 T_2}{m_1 c_1 + m_2 c_2}",
+        "explain": "Endtemperatur zweier Körper ohne Phasenwechsel und ohne Verluste."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Wasser erwärmen",
+        "problem": "Wie viel Wärme braucht man, um $2\\ \\mathrm{kg}$ Wasser von $20\\ \\text{°C}$ auf $80\\ \\text{°C}$ zu erwärmen? ($c = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$)",
+        "result": "$Q = 501{,}6\\ \\mathrm{kJ}$",
+        "steps": [
+         {
+          "explain": "Temperaturdifferenz bestimmen.",
+          "work": "\\Delta T = 80\\ \\text{°C} - 20\\ \\text{°C} = 60\\ \\mathrm{K}",
+          "check": {
+           "prompt": "Wie gross ist $\\Delta T$ in K?",
+           "kind": "number",
+           "exprs": [
+            "60"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "In $Q = c\\,m\\,\\Delta T$ einsetzen.",
+          "work": "Q = 4{,}18 \\cdot 2 \\cdot 60\\ \\mathrm{kJ} = 501{,}6\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "Wie gross ist $Q$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "501.6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Kontrolle: pro kg und K etwa 4,2 kJ, also etwa $4{,}2 \\cdot 120 = 504$.",
+          "work": "501{,}6 \\approx 504",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Ein Topf kühlt ab",
+        "problem": "Ein Aluminiumtopf ($m = 0{,}5\\ \\mathrm{kg}$, $c = 0{,}9\\ \\mathrm{kJ/(kg\\cdot K)}$) kühlt von $100\\ \\text{°C}$ auf $20\\ \\text{°C}$ ab. Welche Wärme gibt er ab?",
+        "result": "$Q = 36\\ \\mathrm{kJ}$",
+        "steps": [
+         {
+          "explain": "Temperaturdifferenz bestimmen.",
+          "work": "\\Delta T = 100 - 20 = 80\\ \\mathrm{K}",
+          "check": {
+           "prompt": "$\\Delta T$ in K?",
+           "kind": "number",
+           "exprs": [
+            "80"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Formel anwenden.",
+          "work": "Q = 0{,}9 \\cdot 0{,}5 \\cdot 80\\ \\mathrm{kJ} = 36\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "$Q$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "36"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Wasser mischen",
+        "problem": "$3\\ \\mathrm{kg}$ Wasser von $20\\ \\text{°C}$ werden mit $1\\ \\mathrm{kg}$ Wasser von $80\\ \\text{°C}$ gemischt. Bestimme $T_m$ (ohne Verluste).",
+        "result": "$T_m = 35\\ \\text{°C}$",
+        "steps": [
+         {
+          "explain": "Abgegebene Wärme des warmen Wassers aufschreiben.",
+          "work": "Q_{ab} = c \\cdot 1 \\cdot (80 - T_m)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Aufgenommene Wärme des kalten Wassers aufschreiben.",
+          "work": "Q_{auf} = c \\cdot 3 \\cdot (T_m - 20)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Gleichsetzen; $c$ kürzt sich weg.",
+          "work": "80 - T_m = 3T_m - 60 \\Rightarrow 4T_m = 140",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Nach $T_m$ auflösen.",
+          "work": "T_m = 35\\ \\text{°C}",
+          "check": {
+           "prompt": "$T_m$ in °C?",
+           "kind": "number",
+           "exprs": [
+            "35"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Probe: $Q_{ab} \\propto 1\\cdot 45 = 45$, $Q_{auf} \\propto 3 \\cdot 15 = 45$.",
+          "work": "45 = 45",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Metall in Wasser",
+        "problem": "$0{,}5\\ \\mathrm{kg}$ Aluminium ($c = 0{,}9\\ \\mathrm{kJ/(kg\\cdot K)}$) von $100\\ \\text{°C}$ kommen in $1\\ \\mathrm{kg}$ Wasser ($c = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$) von $20\\ \\text{°C}$. Bestimme $T_m$ auf eine Nachkommastelle.",
+        "result": "$T_m \\approx 27{,}8\\ \\text{°C}$",
+        "steps": [
+         {
+          "explain": "Wärmekapazitäten $m\\,c$ der beiden Körper berechnen.",
+          "work": "m_1c_1 = 0{,}45\\ \\mathrm{kJ/K},\\quad m_2c_2 = 4{,}18\\ \\mathrm{kJ/K}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Bilanz aufstellen.",
+          "work": "0{,}45\\,(100 - T_m) = 4{,}18\\,(T_m - 20)",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausmultiplizieren und sortieren.",
+          "work": "45 + 83{,}6 = (0{,}45 + 4{,}18)\\,T_m \\Rightarrow 128{,}6 = 4{,}63\\,T_m",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Auflösen und runden.",
+          "work": "T_m = \\frac{128{,}6}{4{,}63} \\approx 27{,}8\\ \\text{°C}",
+          "check": {
+           "prompt": "$T_m$ in °C (eine Nachkommastelle)?",
+           "kind": "number",
+           "exprs": [
+            "27.8"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Plausibel: Wasser speichert viel mehr Energie pro K, deshalb liegt $T_m$ nahe bei 20 °C.",
+          "work": "",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Wasser erwärmen",
+        "skill": "Q = c m ΔT",
+        "difficulty": 1,
+        "text": "Wie viel Wärme (in kJ) braucht man, um ${m}$ kg Wasser um ${dT}$ K zu erwärmen? ($c = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$)",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 5,
+          "step": 1
+         },
+         {
+          "name": "dT",
+          "min": 10,
+          "max": 60,
+          "step": 10
+         }
+        ],
+        "derived": [
+         {
+          "name": "Q",
+          "expr": "4.18*m*dT"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Q (kJ)",
+          "kind": "number",
+          "exprs": [
+           "4.18*m*dT"
+          ],
+          "vars": [],
+          "display": "{Q}"
+         }
+        ],
+        "hint": "Setze in $Q = c\\,m\\,\\Delta T$ ein.",
+        "steps": [
+         "$Q = c\\,m\\,\\Delta T$",
+         "$Q = 4{,}18 \\cdot {m} \\cdot {dT}\\ \\mathrm{kJ} = {Q}\\ \\mathrm{kJ}$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Aluminium kühlt ab",
+        "skill": "Q = c m ΔT",
+        "difficulty": 1,
+        "text": "${m}$ kg Aluminium ($c = 0{,}9\\ \\mathrm{kJ/(kg\\cdot K)}$) kühlen von ${T1}\\ \\text{°C}$ auf ${T2}\\ \\text{°C}$ ab. Welche Wärme (in kJ) geben sie ab?",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "T1",
+          "min": 60,
+          "max": 200,
+          "step": 10
+         },
+         {
+          "name": "T2",
+          "min": 10,
+          "max": 40,
+          "step": 10
+         }
+        ],
+        "derived": [
+         {
+          "name": "dT",
+          "expr": "T1-T2"
+         },
+         {
+          "name": "Q",
+          "expr": "0.9*m*dT"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Q (kJ)",
+          "kind": "number",
+          "exprs": [
+           "0.9*m*(T1-T2)"
+          ],
+          "vars": [],
+          "display": "{Q}"
+         }
+        ],
+        "hint": "Bestimme zuerst $\\Delta T = T_1 - T_2$.",
+        "steps": [
+         "$\\Delta T = {T1} - {T2} = {dT}\\ \\mathrm{K}$",
+         "$Q = 0{,}9 \\cdot {m} \\cdot {dT}\\ \\mathrm{kJ} = {Q}\\ \\mathrm{kJ}$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Temperaturänderung aus Wärme",
+        "skill": "ΔT = Q/(c m)",
+        "difficulty": 2,
+        "text": "${m}$ kg Wasser nehmen ${Q}$ kJ Wärme auf ($c = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$). Um wie viele Kelvin steigt die Temperatur?",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 5,
+          "step": 1
+         },
+         {
+          "name": "dT",
+          "min": 5,
+          "max": 50,
+          "step": 5
+         }
+        ],
+        "derived": [
+         {
+          "name": "Q",
+          "expr": "4.18*m*dT"
+         },
+         {
+          "name": "cm",
+          "expr": "4.18*m"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "ΔT (K)",
+          "kind": "number",
+          "exprs": [
+           "dT"
+          ],
+          "vars": [],
+          "display": "{dT}"
+         }
+        ],
+        "hint": "Löse $Q = c\\,m\\,\\Delta T$ nach $\\Delta T$ auf.",
+        "steps": [
+         "$\\Delta T = \\frac{Q}{c\\,m}$",
+         "$\\Delta T = \\frac{{Q}}{4{,}18 \\cdot {m}} = \\frac{{Q}}{{cm}} = {dT}\\ \\mathrm{K}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Wasser mischen",
+        "skill": "Mischungstemperatur gleicher Stoffe",
+        "difficulty": 2,
+        "text": "${m1}$ kg Wasser von ${T1}\\ \\text{°C}$ werden mit ${m2}$ kg Wasser von ${T2}\\ \\text{°C}$ gemischt. Welche Mischungstemperatur (in °C) stellt sich ohne Verluste ein?",
+        "params": [
+         {
+          "name": "m1",
+          "min": 1,
+          "max": 5,
+          "step": 1
+         },
+         {
+          "name": "T1",
+          "min": 10,
+          "max": 30,
+          "step": 2
+         },
+         {
+          "name": "m2",
+          "min": 1,
+          "max": 5,
+          "step": 1
+         },
+         {
+          "name": "T2",
+          "min": 50,
+          "max": 90,
+          "step": 2
+         }
+        ],
+        "derived": [
+         {
+          "name": "s",
+          "expr": "m1*T1+m2*T2"
+         },
+         {
+          "name": "M",
+          "expr": "m1+m2"
+         },
+         {
+          "name": "Tm",
+          "expr": "(m1*T1+m2*T2)/(m1+m2)"
+         }
+        ],
+        "constraints": [
+         "isint(Tm)"
+        ],
+        "answers": [
+         {
+          "label": "T_m (°C)",
+          "kind": "number",
+          "exprs": [
+           "(m1*T1+m2*T2)/(m1+m2)"
+          ],
+          "vars": [],
+          "display": "{Tm}"
+         }
+        ],
+        "hint": "Setze $Q_{ab} = Q_{auf}$; bei gleichem Stoff kürzt sich $c$.",
+        "steps": [
+         "${m2}\\,c\\,({T2} - T_m) = {m1}\\,c\\,(T_m - {T1})$",
+         "$T_m = \\frac{{m1}\\cdot{T1} + {m2}\\cdot{T2}}{{m1}+{m2}} = \\frac{{s}}{{M}}$",
+         "$T_m = {Tm}\\ \\text{°C}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Aluminium in Wasser",
+        "skill": "Mischungstemperatur verschiedener Stoffe",
+        "difficulty": 3,
+        "text": "${ma}$ kg Aluminium ($c = 0{,}9\\ \\mathrm{kJ/(kg\\cdot K)}$) von ${Ta}\\ \\text{°C}$ kommen in ${mw}$ kg Wasser ($c = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$) von ${Tw}\\ \\text{°C}$. Bestimme $T_m$ in °C auf eine Nachkommastelle.",
+        "params": [
+         {
+          "name": "ma",
+          "min": 1,
+          "max": 3,
+          "step": 1
+         },
+         {
+          "name": "Ta",
+          "min": 80,
+          "max": 200,
+          "step": 20
+         },
+         {
+          "name": "mw",
+          "min": 1,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "Tw",
+          "min": 10,
+          "max": 25,
+          "step": 5
+         }
+        ],
+        "derived": [
+         {
+          "name": "ka",
+          "expr": "0.9*ma"
+         },
+         {
+          "name": "kw",
+          "expr": "4.18*mw"
+         },
+         {
+          "name": "z",
+          "expr": "0.9*ma*Ta+4.18*mw*Tw"
+         },
+         {
+          "name": "n",
+          "expr": "0.9*ma+4.18*mw"
+         },
+         {
+          "name": "Tm",
+          "expr": "round((0.9*ma*Ta+4.18*mw*Tw)/(0.9*ma+4.18*mw), 1)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "T_m (°C)",
+          "kind": "number",
+          "exprs": [
+           "round((0.9*ma*Ta+4.18*mw*Tw)/(0.9*ma+4.18*mw), 1)"
+          ],
+          "vars": [],
+          "display": "{Tm}"
+         }
+        ],
+        "hint": "Stelle $m_1c_1(T_1 - T_m) = m_2c_2(T_m - T_2)$ auf.",
+        "steps": [
+         "$m_ac_a = {ka}\\ \\mathrm{kJ/K}$, $m_wc_w = {kw}\\ \\mathrm{kJ/K}$",
+         "${ka}\\,({Ta} - T_m) = {kw}\\,(T_m - {Tw})$",
+         "$T_m = \\frac{{z}}{{n}} \\approx {Tm}\\ \\text{°C}$"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Schmelzen, Verdampfen und Energiebilanz",
+     "emoji": "🧊",
+     "lernziele": [
+      "physik-27"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Abschnitt Latente Wärme / Phasenübergänge"
+      },
+      {
+       "source": 2,
+       "location": "Tabelle (Eis, Wasser), Hinweis Phasenübergang"
+      },
+      {
+       "source": 3,
+       "location": "Voraussetzungen der Mischungsregel"
+      }
+     ],
+     "overview": [
+      "Beim Schmelzen und Verdampfen bleibt die **Temperatur konstant**. Die zugeführte Energie heisst latente Wärme (Umwandlungsenthalpie). Sie ändert den Aggregatzustand, nicht die Temperatur.",
+      "Eis von 0 °C wird zu Wasser von 0 °C mit etwa $333{,}5\\ \\mathrm{kJ/kg}$ (**Schmelzwärme**). Wasser von 100 °C wird zu Dampf von 100 °C mit etwa $2257\\ \\mathrm{kJ/kg}$ (**Verdampfungswärme**). Also gilt $Q = m \\cdot L$.",
+      "Beim Gefrieren gibt Wasser dieselbe Energie wieder ab, die es beim Schmelzen aufgenommen hat. Bei Kondensation ebenso.",
+      "Bei gemischten Vorgängen zerlegst du in **Teilschritte**: erwärmen ($c\\,m\\,\\Delta T$), umwandeln ($m\\,L$), weiter erwärmen. Dann addierst du. In einer Mischung gilt wieder $Q_{ab} = Q_{auf}$, nur kommt der Schmelzterm hinzu."
+     ],
+     "intro": {
+      "hook": "Ein Topf mit kochendem Wasser bleibt bei 100 °C, obwohl die Platte weiter heizt. Wohin geht die Energie?",
+      "why": "Phasenwechsel brauchen viel Energie. Ohne sie stimmt keine Energiebilanz mit Eis oder Dampf.",
+      "goals": [
+       "Du kannst erklären, warum die Temperatur beim Phasenwechsel konstant bleibt.",
+       "Du kannst mit $Q = m\\,L_s$ und $Q = m\\,L_v$ rechnen.",
+       "Du kannst Erwärmung und Phasenwechsel in Teilschritten addieren.",
+       "Du kannst eine Energiebilanz mit schmelzendem Eis lösen."
+      ]
+     },
+     "keyPoints": [
+      "Beim Phasenwechsel bleibt die Temperatur konstant.",
+      "Schmelzwärme von Eis: etwa $333{,}5\\ \\mathrm{kJ/kg}$ bei 0 °C.",
+      "Verdampfungswärme von Wasser: etwa $2257\\ \\mathrm{kJ/kg}$ bei 100 °C.",
+      "Beim Erstarren und Kondensieren wird dieselbe Energie wieder frei.",
+      "Die Energie dient dazu, die Anziehung zwischen den Teilchen zu überwinden; ihre Bewegungsenergie steigt nicht.",
+      "Teilschritte addieren: $Q = c_{Eis} m \\Delta T_1 + m L_s + c_W m \\Delta T_2$."
+     ],
+     "examples": [
+      {
+       "concept": "Kochendes Wasser",
+       "example": "Wasser am Siedepunkt nimmt weiter Wärme auf, verdampft aber, ohne wärmer zu werden. Das Volumen nimmt stark zu."
+      },
+      {
+       "concept": "Kondensation",
+       "example": "Wenn Dampf kondensiert, wird die gespeicherte Energie bei gleicher Temperatur wieder frei."
+      },
+      {
+       "concept": "Schmelzen von Eis",
+       "example": "2 kg Eis von 0 °C zu Wasser von 0 °C: $Q = 2 \\cdot 333{,}5 = 667\\ \\mathrm{kJ}$."
+      },
+      {
+       "concept": "Verdampfen ist teuer",
+       "example": "Verdampfen braucht pro kg etwa $2257/333{,}5 \\approx 6{,}8$-mal so viel Energie wie Schmelzen."
+      },
+      {
+       "concept": "Latentwärmespeicher",
+       "example": "Sie nutzen Phasenwechsel, um viel Energie bei kleinem Temperaturanstieg zu speichern."
+      }
+     ],
+     "story": {
+      "title": "Die Eisbar",
+      "setting": "Du betreibst eine kleine Eisbar und musst für jedes Getränk die Energie planen.",
+      "ending": "Deine Getränke sind perfekt gekühlt, und du weisst genau, warum.",
+      "scenes": [
+       {
+        "heading": "Das Thermometer im Eiswasser",
+        "narration": [
+         "Du stellst ein Thermometer in Eiswasser und heizst leicht. Solange Eis da ist, zeigt es 0 °C. Die Energie löst die Teilchen aus dem Gitter, statt sie schneller zu machen."
+        ],
+        "challenge": {
+         "prompt": "Was passiert mit der Temperatur, solange das Eis schmilzt?",
+         "options": [
+          "Sie steigt langsam",
+          "Sie bleibt konstant",
+          "Sie sinkt"
+         ],
+         "answer": 1,
+         "explain": "Beim Phasenwechsel bleibt die Temperatur konstant; die Energie überwindet die Anziehung zwischen den Teilchen.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Eiswürfel schmelzen",
+        "narration": [
+         "Beispiel: 1 kg Eis von 0 °C braucht 333,5 kJ zum Schmelzen.",
+         "Jetzt hast du 2 kg Eis von 0 °C."
+        ],
+        "challenge": {
+         "prompt": "Wie viel Energie in kJ brauchen 2 kg Eis zum Schmelzen?",
+         "options": [],
+         "answer": -1,
+         "explain": "$Q = 2 \\cdot 333{,}5 = 667\\ \\mathrm{kJ}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "667"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Dampf für den Milchschaum",
+        "narration": [
+         "Für Milchschaum verdampfst du Wasser von 100 °C. Pro kg sind es 2257 kJ. Du verdampfst 0,5 kg."
+        ],
+        "challenge": {
+         "prompt": "Wie viel Energie in kJ ist nötig?",
+         "options": [],
+         "answer": -1,
+         "explain": "$Q = 0{,}5 \\cdot 2257 = 1128{,}5\\ \\mathrm{kJ}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "1128.5"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Vom Eisblock zum Trinkwasser",
+        "narration": [
+         "Beispiel: Eis von −5 °C zu Wasser von 0 °C braucht zwei Schritte: erst Eis erwärmen, dann schmelzen.",
+         "Du willst 1 kg Eis von −10 °C zu Wasser von 20 °C machen. $c_{Eis} = 2{,}06$, $c_W = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$."
+        ],
+        "challenge": {
+         "prompt": "Gesamte Energie in kJ?",
+         "options": [],
+         "answer": -1,
+         "explain": "$20{,}6 + 333{,}5 + 83{,}6 = 437{,}7\\ \\mathrm{kJ}$.",
+         "exercise": {
+          "kind": "number",
+          "exprs": [
+           "437.7"
+          ],
+          "vars": []
+         }
+        }
+       },
+       {
+        "heading": "Wie viel Eis schmilzt?",
+        "narration": [
+         "2 kg Wasser von 50 °C kühlen auf 0 °C ab und geben $4{,}18 \\cdot 2 \\cdot 50 = 418\\ \\mathrm{kJ}$ ab. Diese Energie schmilzt Eis von 0 °C."
+        ],
+        "challenge": {
+         "prompt": "Wie viel Eis schmilzt etwa?",
+         "options": [
+          "0,80 kg",
+          "1,25 kg",
+          "2,50 kg"
+         ],
+         "answer": 1,
+         "explain": "$m = 418/333{,}5 \\approx 1{,}25\\ \\mathrm{kg}$.",
+         "exercise": {
+          "kind": "none",
+          "exprs": [],
+          "vars": []
+         }
+        }
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Aggregatzustand",
+       "definition": "Fest, flüssig oder gasförmig."
+      },
+      {
+       "term": "Latente Wärme",
+       "definition": "Energie, die beim Phasenübergang bei konstanter Temperatur aufgenommen oder abgegeben wird. Fachbegriff: Umwandlungsenthalpie."
+      },
+      {
+       "term": "Schmelzwärme",
+       "definition": "Energie, um einen Stoff am Schmelzpunkt von fest zu flüssig zu machen. Pro kg Eis etwa 333,5 kJ."
+      },
+      {
+       "term": "Verdampfungswärme",
+       "definition": "Energie, um eine Flüssigkeit am Siedepunkt zu verdampfen. Pro kg Wasser bei 100 °C etwa 2257 kJ."
+      },
+      {
+       "term": "Erstarren / Kondensieren",
+       "definition": "Umkehrungen von Schmelzen und Verdampfen. Dabei wird dieselbe Energie wieder frei."
+      },
+      {
+       "term": "Sublimation",
+       "definition": "Direkter Übergang von fest zu gasförmig."
+      },
+      {
+       "term": "Latentwärmespeicher",
+       "definition": "Speicher, der Phasenwechsel nutzt, um viel Energie bei kleinem Temperaturanstieg zu speichern."
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Während Eis schmilzt, bleibt seine Temperatur bei 0 °C.",
+       "isTrue": true,
+       "explain": "Beim Phasenwechsel bleibt die Temperatur konstant."
+      },
+      {
+       "statement": "Beim Schmelzen werden die Teilchen schneller.",
+       "isTrue": false,
+       "explain": "Die Energie überwindet die Anziehung zwischen den Teilchen; ihre Geschwindigkeit steigt nicht."
+      },
+      {
+       "statement": "Verdampfen von 1 kg Wasser braucht mehr Energie als Schmelzen von 1 kg Eis.",
+       "isTrue": true,
+       "explain": "2257 kJ gegenüber 333,5 kJ."
+      },
+      {
+       "statement": "Beim Gefrieren von Wasser wird Energie aufgenommen.",
+       "isTrue": false,
+       "explain": "Beim Gefrieren wird dieselbe Energie abgegeben, die beim Schmelzen aufgenommen wurde."
+      },
+      {
+       "statement": "Für den Phasenwechsel gilt $Q = m \\cdot L$.",
+       "isTrue": true,
+       "explain": "Energie = Masse mal spezifische Umwandlungswärme."
+      },
+      {
+       "statement": "$Q = c\\,m\\,\\Delta T$ beschreibt auch den Schmelzvorgang.",
+       "isTrue": false,
+       "explain": "Beim Schmelzen ist $\\Delta T = 0$; man braucht $Q = m\\,L_s$."
+      },
+      {
+       "statement": "Kondensierender Dampf gibt Energie ab, ohne kälter zu werden.",
+       "isTrue": true,
+       "explain": "Die gespeicherte Energie wird bei gleicher Temperatur frei."
+      },
+      {
+       "statement": "Eis hat eine grössere spezifische Wärmekapazität als flüssiges Wasser.",
+       "isTrue": false,
+       "explain": "Eis: etwa 2,06; Wasser: 4,18 $\\mathrm{kJ/(kg\\cdot K)}$."
+      },
+      {
+       "statement": "Beim Verdampfen nimmt das Volumen stark zu.",
+       "isTrue": true,
+       "explain": "Die Teilchen im Gas sind viel weiter voneinander entfernt."
+      },
+      {
+       "statement": "Die Richmannsche Mischungsregel ohne Zusatzterm reicht für Eis in warmem Wasser.",
+       "isTrue": false,
+       "explain": "Sie setzt voraus, dass kein Phasenwechsel stattfindet. Man muss $m\\,L_s$ ergänzen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wie gross ist die Schmelzwärme von Eis etwa?",
+       "options": [
+        "4,18 kJ/kg",
+        "333,5 kJ/kg",
+        "2257 kJ/kg",
+        "2,06 kJ/kg"
+       ],
+       "answer": 1,
+       "explain": "Etwa 333,5 kJ pro kg."
+      },
+      {
+       "question": "Wie gross ist die Verdampfungswärme von Wasser bei 100 °C etwa?",
+       "options": [
+        "333,5 kJ/kg",
+        "418 kJ/kg",
+        "2257 kJ/kg",
+        "4180 kJ/kg"
+       ],
+       "answer": 2,
+       "explain": "Etwa 2257 kJ pro kg."
+      },
+      {
+       "question": "Warum steigt die Temperatur beim Schmelzen nicht?",
+       "options": [
+        "Die Energie geht verloren",
+        "Die Energie überwindet die Anziehung zwischen den Teilchen",
+        "Die Wärmekapazität wird null",
+        "Das Thermometer ist zu träge"
+       ],
+       "answer": 1,
+       "explain": "Die Teilchen werden nicht schneller, sondern lösen sich aus ihrer Ordnung."
+      },
+      {
+       "question": "Welche Formel passt zum Verdampfen bei konstanter Temperatur?",
+       "options": [
+        "$Q = c\\,m\\,\\Delta T$",
+        "$Q = m\\,L_v$",
+        "$Q = L_v / m$",
+        "$Q = c\\,L_v$"
+       ],
+       "answer": 1,
+       "explain": "Energie = Masse mal Verdampfungswärme."
+      },
+      {
+       "question": "Was geschieht beim Gefrieren von 1 kg Wasser bei 0 °C?",
+       "options": [
+        "333,5 kJ werden abgegeben",
+        "333,5 kJ werden aufgenommen",
+        "2257 kJ werden abgegeben",
+        "Keine Energie wird übertragen"
+       ],
+       "answer": 0,
+       "explain": "Gleicher Betrag wie beim Schmelzen, umgekehrte Richtung."
+      },
+      {
+       "question": "Eis von −10 °C soll Wasser von 20 °C werden. Wie viele Teilschritte?",
+       "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+       ],
+       "answer": 2,
+       "explain": "Eis erwärmen, schmelzen, Wasser erwärmen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Beim Phasenwechsel bleibt die ___ konstant.",
+       "answer": "Temperatur",
+       "hint": "Was das Thermometer misst"
+      },
+      {
+       "sentence": "Die Schmelzwärme von Eis beträgt etwa ___ kJ/kg.",
+       "answer": "333,5",
+       "hint": "Gut 300"
+      },
+      {
+       "sentence": "Die Verdampfungswärme von Wasser beträgt etwa ___ kJ/kg.",
+       "answer": "2257",
+       "hint": "Über 2000"
+      },
+      {
+       "sentence": "Beim Kondensieren wird Energie ___.",
+       "answer": "frei",
+       "hint": "Gegenteil von aufgenommen"
+      },
+      {
+       "sentence": "Die Energie beim Phasenwechsel heisst auch ___ Wärme.",
+       "answer": "latente",
+       "hint": "lateinisch für verborgen"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Teilschritte, um Eis von −10 °C in Dampf von 100 °C zu verwandeln.",
+       "items": [
+        "Eis von −10 °C auf 0 °C erwärmen",
+        "Eis bei 0 °C schmelzen",
+        "Wasser von 0 °C auf 100 °C erwärmen",
+        "Wasser bei 100 °C verdampfen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Wie viel Energie braucht man, um 1 kg Eis von −10 °C in Wasser von 20 °C zu verwandeln? ($c_{Eis} = 2{,}06$, $c_W = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$, $L_s = 333{,}5\\ \\mathrm{kJ/kg}$)",
+       "options": [
+        "417,1 kJ",
+        "437,7 kJ",
+        "354,1 kJ",
+        "104,2 kJ"
+       ],
+       "answer": 1,
+       "explain": "$20{,}6 + 333{,}5 + 83{,}6 = 437{,}7\\ \\mathrm{kJ}$."
+      },
+      {
+       "question": "2 kg Wasser von 50 °C kühlen auf 0 °C ab. Wie viel Eis von 0 °C können damit schmelzen?",
+       "options": [
+        "0,63 kg",
+        "1,25 kg",
+        "2,00 kg",
+        "0,19 kg"
+       ],
+       "answer": 1,
+       "explain": "$m = \\frac{4{,}18\\cdot 2\\cdot 50}{333{,}5} = \\frac{418}{333{,}5} \\approx 1{,}25\\ \\mathrm{kg}$."
+      },
+      {
+       "question": "0,1 kg Eis von 0 °C kommen in 1 kg Wasser von 40 °C. Welche Mischungstemperatur stellt sich ein?",
+       "options": [
+        "36,4 °C",
+        "29,1 °C",
+        "32,0 °C",
+        "0 °C"
+       ],
+       "answer": 1,
+       "explain": "$4{,}18(40 - T_m) = 33{,}35 + 0{,}418\\,T_m \\Rightarrow T_m = \\frac{133{,}85}{4{,}598} \\approx 29{,}1\\ \\text{°C}$."
+      },
+      {
+       "question": "Wie viel Energie gibt 0,5 kg Dampf von 100 °C beim Kondensieren zu Wasser von 100 °C ab?",
+       "options": [
+        "166,75 kJ",
+        "1128,5 kJ",
+        "2257 kJ",
+        "209 kJ"
+       ],
+       "answer": 1,
+       "explain": "$Q = 0{,}5 \\cdot 2257 = 1128{,}5\\ \\mathrm{kJ}$."
+      },
+      {
+       "question": "Warum verbrennt Dampf von 100 °C die Haut stärker als Wasser von 100 °C?",
+       "options": [
+        "Dampf hat eine höhere Temperatur",
+        "Beim Kondensieren gibt er zusätzlich die Verdampfungswärme ab",
+        "Dampf hat keine innere Energie",
+        "Wasser leitet keine Wärme"
+       ],
+       "answer": 1,
+       "explain": "Dampf speichert mehr Energie als die Flüssigkeit und gibt sie beim Kondensieren frei."
+      },
+      {
+       "question": "Ein Heizer liefert gleichmässig Energie an Eis von −20 °C. Welcher Verlauf der Temperatur stimmt?",
+       "options": [
+        "Steigt gleichmässig bis 100 °C",
+        "Steigt, bleibt bei 0 °C stehen, steigt, bleibt bei 100 °C stehen",
+        "Bleibt immer konstant",
+        "Steigt nur während des Schmelzens"
+       ],
+       "answer": 1,
+       "explain": "Während der Phasenwechsel bleibt die Temperatur konstant."
+      },
+      {
+       "question": "Wie viel Energie braucht 1 kg Wasser von 0 °C, um vollständig zu Dampf von 100 °C zu werden?",
+       "options": [
+        "418 kJ",
+        "2257 kJ",
+        "2675 kJ",
+        "2590,5 kJ"
+       ],
+       "answer": 2,
+       "explain": "$4{,}18 \\cdot 100 + 2257 = 418 + 2257 = 2675\\ \\mathrm{kJ}$."
+      },
+      {
+       "question": "Welche Energiebilanz beschreibt Eis ($m_E$, 0 °C) in warmem Wasser ($m_W$, $T_W$) richtig?",
+       "options": [
+        "$m_W c_W (T_W - T_m) = m_E c_W T_m$",
+        "$m_W c_W (T_W - T_m) = m_E L_s + m_E c_W (T_m - 0)$",
+        "$m_W c_W T_W = m_E L_s$",
+        "$m_E L_s = m_W c_W T_m$"
+       ],
+       "answer": 1,
+       "explain": "Das Eis schmilzt zuerst und das Schmelzwasser wird dann auf $T_m$ erwärmt."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Schmelzen / Erstarren",
+        "latex": "Q = m \\cdot L_s,\\quad L_{s,\\text{Eis}} \\approx 333{,}5\\ \\mathrm{kJ/kg}",
+        "explain": "Wenn ein Stoff am Schmelzpunkt schmilzt oder erstarrt."
+       },
+       {
+        "name": "Verdampfen / Kondensieren",
+        "latex": "Q = m \\cdot L_v,\\quad L_{v,\\text{Wasser}} \\approx 2257\\ \\mathrm{kJ/kg}",
+        "explain": "Wenn eine Flüssigkeit am Siedepunkt verdampft oder Dampf kondensiert."
+       },
+       {
+        "name": "Teilschritte addieren",
+        "latex": "Q = c_{Eis} m \\Delta T_1 + m L_s + c_W m \\Delta T_2",
+        "explain": "Wenn Erwärmung und Phasenwechsel nacheinander stattfinden."
+       },
+       {
+        "name": "Bilanz mit Eis",
+        "latex": "m_W c_W (T_W - T_m) = m_E L_s + m_E c_W T_m",
+        "explain": "Eis von 0 °C schmilzt vollständig in warmem Wasser (T in °C)."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Eis schmelzen",
+        "problem": "Wie viel Energie braucht man, um $2\\ \\mathrm{kg}$ Eis von $0\\ \\text{°C}$ zu Wasser von $0\\ \\text{°C}$ zu schmelzen? ($L_s = 333{,}5\\ \\mathrm{kJ/kg}$)",
+        "result": "$Q = 667\\ \\mathrm{kJ}$",
+        "steps": [
+         {
+          "explain": "Die Temperatur ändert sich nicht, also nur Schmelzwärme.",
+          "work": "Q = m \\cdot L_s",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "Q = 2 \\cdot 333{,}5\\ \\mathrm{kJ} = 667\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "$Q$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "667"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Wasser verdampfen",
+        "problem": "Wie viel Energie braucht man, um $0{,}5\\ \\mathrm{kg}$ Wasser von $100\\ \\text{°C}$ zu verdampfen? ($L_v = 2257\\ \\mathrm{kJ/kg}$)",
+        "result": "$Q = 1128{,}5\\ \\mathrm{kJ}$",
+        "steps": [
+         {
+          "explain": "Nur Phasenwechsel bei 100 °C.",
+          "work": "Q = m \\cdot L_v",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Einsetzen.",
+          "work": "Q = 0{,}5 \\cdot 2257\\ \\mathrm{kJ} = 1128{,}5\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "$Q$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "1128.5"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Eis von −10 °C zu Wasser von 20 °C",
+        "problem": "$1\\ \\mathrm{kg}$ Eis von $-10\\ \\text{°C}$ soll Wasser von $20\\ \\text{°C}$ werden. ($c_{Eis} = 2{,}06$, $c_W = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$, $L_s = 333{,}5\\ \\mathrm{kJ/kg}$; $c_{Eis}$ ist der Tabellenwert bei 0 °C)",
+        "result": "$Q = 437{,}7\\ \\mathrm{kJ}$",
+        "steps": [
+         {
+          "explain": "Eis von −10 °C auf 0 °C erwärmen.",
+          "work": "Q_1 = 2{,}06 \\cdot 1 \\cdot 10 = 20{,}6\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "$Q_1$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "20.6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Eis bei 0 °C schmelzen.",
+          "work": "Q_2 = 1 \\cdot 333{,}5 = 333{,}5\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "$Q_2$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "333.5"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Schmelzwasser von 0 °C auf 20 °C erwärmen.",
+          "work": "Q_3 = 4{,}18 \\cdot 1 \\cdot 20 = 83{,}6\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "$Q_3$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "83.6"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Teilwärmen addieren.",
+          "work": "Q = 20{,}6 + 333{,}5 + 83{,}6 = 437{,}7\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "$Q$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "437.7"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Beobachtung: Das Schmelzen ist mit Abstand der grösste Anteil.",
+          "work": "",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Wie viel Eis schmilzt?",
+        "problem": "$2\\ \\mathrm{kg}$ Wasser kühlen von $50\\ \\text{°C}$ auf $0\\ \\text{°C}$ ab. Wie viel Eis von $0\\ \\text{°C}$ können sie schmelzen? Runde auf zwei Nachkommastellen.",
+        "result": "$m \\approx 1{,}25\\ \\mathrm{kg}$",
+        "steps": [
+         {
+          "explain": "Abgegebene Wärme des Wassers.",
+          "work": "Q_{ab} = 4{,}18 \\cdot 2 \\cdot 50 = 418\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "$Q_{ab}$ in kJ?",
+           "kind": "number",
+           "exprs": [
+            "418"
+           ],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Diese Wärme schmilzt Eis: $Q_{ab} = m\\,L_s$.",
+          "work": "m = \\frac{418}{333{,}5}\\ \\mathrm{kg}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausrechnen und runden.",
+          "work": "m \\approx 1{,}25\\ \\mathrm{kg}",
+          "check": {
+           "prompt": "$m$ in kg (zwei Nachkommastellen)?",
+           "kind": "number",
+           "exprs": [
+            "1.25"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       },
+       {
+        "title": "Eiswürfel im Getränk",
+        "problem": "$0{,}1\\ \\mathrm{kg}$ Eis von $0\\ \\text{°C}$ kommen in $1\\ \\mathrm{kg}$ Wasser von $40\\ \\text{°C}$. Bestimme $T_m$ auf eine Nachkommastelle (ohne Verluste).",
+        "result": "$T_m \\approx 29{,}1\\ \\text{°C}$",
+        "steps": [
+         {
+          "explain": "Prüfen, ob alles Eis schmilzt: zum Schmelzen braucht es 33,35 kJ, das Wasser kann bis 0 °C 167,2 kJ abgeben.",
+          "work": "33{,}35\\ \\mathrm{kJ} < 167{,}2\\ \\mathrm{kJ}",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Bilanz aufstellen: Wasser gibt ab, Eis schmilzt und Schmelzwasser erwärmt sich.",
+          "work": "4{,}18 \\cdot 1 \\cdot (40 - T_m) = 0{,}1 \\cdot 333{,}5 + 0{,}1 \\cdot 4{,}18 \\cdot T_m",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Ausmultiplizieren.",
+          "work": "167{,}2 - 4{,}18\\,T_m = 33{,}35 + 0{,}418\\,T_m",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Sortieren.",
+          "work": "133{,}85 = 4{,}598\\,T_m",
+          "check": {
+           "prompt": "",
+           "kind": "none",
+           "exprs": [],
+           "vars": []
+          }
+         },
+         {
+          "explain": "Auflösen und runden.",
+          "work": "T_m = \\frac{133{,}85}{4{,}598} \\approx 29{,}1\\ \\text{°C}",
+          "check": {
+           "prompt": "$T_m$ in °C (eine Nachkommastelle)?",
+           "kind": "number",
+           "exprs": [
+            "29.1"
+           ],
+           "vars": []
+          }
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Eis schmelzen",
+        "skill": "Q = m L_s",
+        "difficulty": 1,
+        "text": "Wie viel Energie (in kJ) braucht man, um ${m}$ kg Eis von $0\\ \\text{°C}$ zu schmelzen? ($L_s = 333{,}5\\ \\mathrm{kJ/kg}$)",
+        "params": [
+         {
+          "name": "m",
+          "min": 0.5,
+          "max": 5,
+          "step": 0.5
+         }
+        ],
+        "derived": [
+         {
+          "name": "Q",
+          "expr": "333.5*m"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Q (kJ)",
+          "kind": "number",
+          "exprs": [
+           "333.5*m"
+          ],
+          "vars": [],
+          "display": "{Q}"
+         }
+        ],
+        "hint": "Keine Temperaturänderung: $Q = m\\,L_s$.",
+        "steps": [
+         "$Q = m \\cdot L_s$",
+         "$Q = {m} \\cdot 333{,}5\\ \\mathrm{kJ} = {Q}\\ \\mathrm{kJ}$"
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Wasser verdampfen",
+        "skill": "Q = m L_v",
+        "difficulty": 1,
+        "text": "Wie viel Energie (in kJ) braucht man, um ${m}$ kg Wasser von $100\\ \\text{°C}$ zu verdampfen? ($L_v = 2257\\ \\mathrm{kJ/kg}$)",
+        "params": [
+         {
+          "name": "m",
+          "min": 0.5,
+          "max": 4,
+          "step": 0.5
+         }
+        ],
+        "derived": [
+         {
+          "name": "Q",
+          "expr": "2257*m"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Q (kJ)",
+          "kind": "number",
+          "exprs": [
+           "2257*m"
+          ],
+          "vars": [],
+          "display": "{Q}"
+         }
+        ],
+        "hint": "Nur Phasenwechsel: $Q = m\\,L_v$.",
+        "steps": [
+         "$Q = m \\cdot L_v$",
+         "$Q = {m} \\cdot 2257\\ \\mathrm{kJ} = {Q}\\ \\mathrm{kJ}$"
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Eis zu warmem Wasser",
+        "skill": "Teilschritte addieren",
+        "difficulty": 2,
+        "text": "${m}$ kg Eis von $-{a}\\ \\text{°C}$ sollen Wasser von ${b}\\ \\text{°C}$ werden. Gesamtenergie in kJ? (Eis: $c = 2{,}06\\ \\mathrm{kJ/(kg\\cdot K)}$, Wasser: $c = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$, $L_s = 333{,}5\\ \\mathrm{kJ/kg}$)",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 4,
+          "step": 1
+         },
+         {
+          "name": "a",
+          "min": 5,
+          "max": 20,
+          "step": 5
+         },
+         {
+          "name": "b",
+          "min": 10,
+          "max": 50,
+          "step": 10
+         }
+        ],
+        "derived": [
+         {
+          "name": "Q1",
+          "expr": "2.06*m*a"
+         },
+         {
+          "name": "Q2",
+          "expr": "333.5*m"
+         },
+         {
+          "name": "Q3",
+          "expr": "4.18*m*b"
+         },
+         {
+          "name": "Q",
+          "expr": "2.06*m*a+333.5*m+4.18*m*b"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Q (kJ)",
+          "kind": "number",
+          "exprs": [
+           "m*(2.06*a+333.5+4.18*b)"
+          ],
+          "vars": [],
+          "display": "{Q}"
+         }
+        ],
+        "hint": "Drei Teilschritte: Eis erwärmen, schmelzen, Wasser erwärmen.",
+        "steps": [
+         "$Q_1 = 2{,}06 \\cdot {m} \\cdot {a} = {Q1}\\ \\mathrm{kJ}$",
+         "$Q_2 = {m} \\cdot 333{,}5 = {Q2}\\ \\mathrm{kJ}$",
+         "$Q_3 = 4{,}18 \\cdot {m} \\cdot {b} = {Q3}\\ \\mathrm{kJ}$",
+         "$Q = Q_1 + Q_2 + Q_3 = {Q}\\ \\mathrm{kJ}$"
+        ]
+       },
+       {
+        "id": "t4",
+        "title": "Wasser zu Dampf",
+        "skill": "Teilschritte addieren",
+        "difficulty": 2,
+        "text": "${m}$ kg Wasser von ${T}\\ \\text{°C}$ sollen vollständig zu Dampf von $100\\ \\text{°C}$ werden. Energie in kJ? ($c_W = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$, $L_v = 2257\\ \\mathrm{kJ/kg}$)",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 3,
+          "step": 1
+         },
+         {
+          "name": "T",
+          "min": 10,
+          "max": 50,
+          "step": 10
+         }
+        ],
+        "derived": [
+         {
+          "name": "dT",
+          "expr": "100-T"
+         },
+         {
+          "name": "Q1",
+          "expr": "4.18*m*(100-T)"
+         },
+         {
+          "name": "Q2",
+          "expr": "2257*m"
+         },
+         {
+          "name": "Q",
+          "expr": "4.18*m*(100-T)+2257*m"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Q (kJ)",
+          "kind": "number",
+          "exprs": [
+           "4.18*m*(100-T)+2257*m"
+          ],
+          "vars": [],
+          "display": "{Q}"
+         }
+        ],
+        "hint": "Erst auf 100 °C erwärmen, dann verdampfen.",
+        "steps": [
+         "$Q_1 = 4{,}18 \\cdot {m} \\cdot {dT} = {Q1}\\ \\mathrm{kJ}$",
+         "$Q_2 = {m} \\cdot 2257 = {Q2}\\ \\mathrm{kJ}$",
+         "$Q = {Q}\\ \\mathrm{kJ}$"
+        ]
+       },
+       {
+        "id": "t5",
+        "title": "Wie viel Eis schmilzt?",
+        "skill": "Energiebilanz mit Schmelzen",
+        "difficulty": 2,
+        "text": "${mw}$ kg Wasser kühlen von ${T}\\ \\text{°C}$ auf $0\\ \\text{°C}$ ab. Wie viel Eis (in kg) von $0\\ \\text{°C}$ schmilzt damit? Runde auf zwei Nachkommastellen.",
+        "params": [
+         {
+          "name": "mw",
+          "min": 1,
+          "max": 5,
+          "step": 1
+         },
+         {
+          "name": "T",
+          "min": 20,
+          "max": 80,
+          "step": 10
+         }
+        ],
+        "derived": [
+         {
+          "name": "Q",
+          "expr": "4.18*mw*T"
+         },
+         {
+          "name": "mE",
+          "expr": "round(4.18*mw*T/333.5, 2)"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "m_Eis (kg)",
+          "kind": "number",
+          "exprs": [
+           "round(4.18*mw*T/333.5, 2)"
+          ],
+          "vars": [],
+          "display": "{mE}"
+         }
+        ],
+        "hint": "Setze $c_W\\,m_W\\,\\Delta T = m_E\\,L_s$.",
+        "steps": [
+         "$Q_{ab} = 4{,}18 \\cdot {mw} \\cdot {T} = {Q}\\ \\mathrm{kJ}$",
+         "$m_E = \\frac{Q_{ab}}{L_s} = \\frac{{Q}}{333{,}5} \\approx {mE}\\ \\mathrm{kg}$"
+        ]
+       },
+       {
+        "id": "t6",
+        "title": "Eis im Getränk",
+        "skill": "Mischungstemperatur mit Schmelzen",
+        "difficulty": 3,
+        "text": "${mi}$ kg Eis von $0\\ \\text{°C}$ kommen in ${mw}$ kg Wasser von ${Tw}\\ \\text{°C}$. Bestimme $T_m$ in °C auf eine Nachkommastelle ($c_W = 4{,}18\\ \\mathrm{kJ/(kg\\cdot K)}$, $L_s = 333{,}5\\ \\mathrm{kJ/kg}$, ohne Verluste).",
+        "params": [
+         {
+          "name": "mi",
+          "min": 0.1,
+          "max": 0.5,
+          "step": 0.1
+         },
+         {
+          "name": "mw",
+          "min": 1,
+          "max": 3,
+          "step": 1
+         },
+         {
+          "name": "Tw",
+          "min": 30,
+          "max": 80,
+          "step": 10
+         }
+        ],
+        "derived": [
+         {
+          "name": "Qs",
+          "expr": "333.5*mi"
+         },
+         {
+          "name": "z",
+          "expr": "4.18*mw*Tw-333.5*mi"
+         },
+         {
+          "name": "n",
+          "expr": "4.18*(mw+mi)"
+         },
+         {
+          "name": "Tm",
+          "expr": "round((4.18*mw*Tw-333.5*mi)/(4.18*(mw+mi)), 1)"
+         }
+        ],
+        "constraints": [
+         "4.18*mw*Tw > 333.5*mi"
+        ],
+        "answers": [
+         {
+          "label": "T_m (°C)",
+          "kind": "number",
+          "exprs": [
+           "round((4.18*mw*Tw-333.5*mi)/(4.18*(mw+mi)), 1)"
+          ],
+          "vars": [],
+          "display": "{Tm}"
+         }
+        ],
+        "hint": "Wasser gibt ab; Eis schmilzt und das Schmelzwasser erwärmt sich auf $T_m$.",
+        "steps": [
+         "$4{,}18 \\cdot {mw}\\,({Tw} - T_m) = {mi} \\cdot 333{,}5 + {mi} \\cdot 4{,}18 \\cdot T_m$",
+         "Schmelzwärme: ${mi} \\cdot 333{,}5 = {Qs}\\ \\mathrm{kJ}$",
+         "$T_m = \\frac{4{,}18 \\cdot {mw} \\cdot {Tw} - {Qs}}{4{,}18\\,({mw} + {mi})} = \\frac{{z}}{{n}} \\approx {Tm}\\ \\text{°C}$"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

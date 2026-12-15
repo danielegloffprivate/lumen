@@ -1,0 +1,634 @@
+{
+  "format": "lumen-pack", "version": 2,
+  "topic": {
+    "title": "Stromdurchflossener Leiter im Magnetfeld",
+    "emoji": "🧲",
+    "summary": "Ein Magnetfeld drückt auf einen Draht, durch den Strom fliesst. Du lernst Betrag und Richtung dieser Kraft ($F = I \\cdot l \\cdot B$) und wo sie genutzt wird: Elektromotor, Lautsprecher, Drehspulmesswerk, parallele Leiter.",
+    "sources": [
+      { "kind": "url", "name": "Lorentzkraft – Wikipedia", "url": "https://de.wikipedia.org/wiki/Lorentzkraft" },
+      { "kind": "url", "name": "Lorentz-Kraft – Lernhelfer (Schülerlexikon Physik Abitur)", "url": "https://www.lernhelfer.de/index.php/schuelerlexikon/physik-abitur/artikel/lorentz-kraft" },
+      { "kind": "url", "name": "Physik Oberstufe/ Elektrizitätslehre/ Das magnetische Feld – Wikibooks", "url": "https://de.wikibooks.org/wiki/Physik_Oberstufe/_Elektrizit%C3%A4tslehre/_Das_magnetische_Feld" }
+    ]
+  },
+  "groups": [ {
+    "title": "Kraft auf stromdurchflossene Leiter",
+    "blocks": [
+      {
+        "title": "Die Kraft auf den Leiter: Betrag und Richtung",
+        "emoji": "➡️",
+        "lernziele": ["physik-42"],
+        "sources": [
+          { "source": 1, "location": "Abschnitt: Kraft auf einen stromdurchflossenen Leiter" },
+          { "source": 2, "location": "Lorentz-Kraft auf stromdurchflossene Leiter, Linke-Hand-Regel" },
+          { "source": 3, "location": "Kraft auf stromdurchflossene Leiter, magnetische Flussdichte" }
+        ],
+        "overview": [
+          "Strom ist **bewegte Ladung**. Im Magnetfeld spürt jede bewegte Ladung eine Lorentzkraft. Im Draht sind sehr viele Elektronen gleichzeitig unterwegs. Die Kraft auf den ganzen Leiter ist die **Summe** aller dieser Teilkräfte.",
+          "Steht der Leiter senkrecht zum Feld, gilt $F = I \\cdot l \\cdot B$. Dabei ist $l$ nur das Stück des Leiters, das **im Feld** liegt. Allgemein gilt $F = I \\cdot l \\cdot B \\cdot \\sin\\alpha$, mit dem Winkel $\\alpha$ zwischen Leiter und Feld.",
+          "Läuft der Leiter **parallel** zu den Feldlinien, ist die Kraft null. Die Richtung der Kraft findest du mit der Drei-Finger-Regel."
+        ],
+        "intro": {
+          "hook": "Ein Draht hängt locker zwischen zwei Magnetpolen. Du schaltest den Strom ein – und der Draht springt zur Seite, wie von einer unsichtbaren Hand geschubst.",
+          "why": "Diese Kraft treibt jeden Elektromotor an. Ausserdem definiert sie die magnetische Flussdichte $B$ und ihre Einheit Tesla.",
+          "goals": [
+            "Du kannst erklären, warum ein Magnetfeld auf einen stromdurchflossenen Leiter wirkt.",
+            "Du kannst $F = I \\cdot l \\cdot B \\cdot \\sin\\alpha$ anwenden und nach jeder Grösse auflösen.",
+            "Du kannst die Kraftrichtung mit der Drei-Finger-Regel bestimmen."
+          ]
+        },
+        "keyPoints": [
+          "Ursache der Kraft: Lorentzkraft auf die bewegten Ladungsträger im Leiter.",
+          "Senkrecht zum Feld: $F = I \\cdot l \\cdot B$ (maximale Kraft).",
+          "Allgemein: $F = I \\cdot l \\cdot B \\cdot \\sin\\alpha$; parallel zum Feld ($\\alpha = 0^\\circ$) ist $F = 0$.",
+          "$F$ ist proportional zu $I$, zur Leiterlänge im Feld und zur Windungszahl $n$ eines Leiterrahmens: $F = n \\cdot I \\cdot b \\cdot B$.",
+          "Definition: $B = \\frac{F}{I \\cdot n \\cdot b}$; Einheit $1\\,\\text{T} = 1\\,\\frac{\\text{N}}{\\text{A}\\cdot\\text{m}} = 1\\,\\frac{\\text{V}\\cdot\\text{s}}{\\text{m}^2}$.",
+          "Richtung: Drei-Finger-Regel (UVW: Ursache – Vermittlung – Wirkung); rechte Hand für positive Ladungen bzw. technische Stromrichtung, linke Hand für Elektronen."
+        ],
+        "examples": [
+          { "concept": "Leiterschaukel", "example": "Ein Leiterstück hängt wie eine Schaukel im Feld eines Hufeisenmagneten. Mit Strom schwingt es aus – die Kraft wird sichtbar." },
+          { "concept": "Senkrechter Leiter", "example": "$I = 2\\,\\text{A}$, $l = 5\\,\\text{cm}$, $B = 0.4\\,\\text{T}$: $F = 2 \\cdot 0.05 \\cdot 0.4 = 0.04\\,\\text{N}$." },
+          { "concept": "Schräger Leiter", "example": "Bei $\\alpha = 30^\\circ$ ist $\\sin\\alpha = 0.5$. Die Kraft ist nur halb so gross wie bei senkrechtem Leiter." },
+          { "concept": "Paralleler Leiter", "example": "Liegt der Draht entlang der Feldlinien, passiert nichts: $\\sin 0^\\circ = 0$, also $F = 0$." },
+          { "concept": "Leiterrahmen mit $n$ Windungen", "example": "Jede Windung trägt ihren Anteil bei. 50 Windungen geben 50-mal so viel Kraft wie eine einzige." },
+          { "concept": "Linke-Hand-Regel", "example": "Daumen: Bewegungsrichtung der Elektronen (von Minus nach Plus). Zeigefinger: Feld (von Nord nach Süd). Mittelfinger: Kraft." }
+        ],
+        "story": {
+          "title": "Der zappelnde Draht",
+          "setting": "Du hilfst im Physiklabor deiner Schule bei einer Demonstration für die jüngeren Klassen.",
+          "ending": "Die Demo ist ein Erfolg. Du kannst die Kraft berechnen und ihre Richtung vorhersagen – bevor der Draht sich bewegt.",
+          "scenes": [
+            {
+              "heading": "Die Leiterschaukel",
+              "narration": [
+                "Auf dem Tisch steht ein Hufeisenmagnet. Dazwischen hängt eine Leiterschaukel. Du schaltest den Strom ein. Die Schaukel schwingt aus.",
+                "Warum? Im Draht bewegen sich viele Elektronen. Auf jedes wirkt eine Lorentzkraft. Zusammen schieben sie den ganzen Draht."
+              ],
+              "challenge": {
+                "prompt": "Woher kommt die Kraft auf den Leiter?",
+                "options": [
+                  "Sie ist die Summe der Lorentzkräfte auf die bewegten Ladungsträger.",
+                  "Der Magnet zieht das Kupfer des Drahts an, auch ohne Strom.",
+                  "Die Wärme des Stroms dehnt den Draht aus."
+                ],
+                "answer": 0,
+                "explain": "Ohne Strom keine bewegten Ladungen – und keine Kraft. Kupfer selbst wird vom Magneten nicht angezogen.",
+                "exercise": { "kind": "none", "exprs": [], "vars": [] }
+              }
+            },
+            {
+              "heading": "Erste Rechnung",
+              "narration": [
+                "Die Lehrerin sagt: $I = 2\\,\\text{A}$, Leiterstück im Feld $l = 5\\,\\text{cm} = 0.05\\,\\text{m}$, $B = 0.4\\,\\text{T}$. Der Leiter steht senkrecht zum Feld.",
+                "Also $F = I \\cdot l \\cdot B = 2 \\cdot 0.05 \\cdot 0.4 = 0.04\\,\\text{N}$. Jetzt bist du dran: Sie erhöht den Strom auf $I = 5\\,\\text{A}$, $l = 10\\,\\text{cm}$, $B = 0.3\\,\\text{T}$."
+              ],
+              "challenge": {
+                "prompt": "Wie gross ist die Kraft in N?",
+                "options": [],
+                "answer": -1,
+                "explain": "$F = 5 \\cdot 0.1 \\cdot 0.3 = 0.15\\,\\text{N}$.",
+                "exercise": { "kind": "number", "exprs": ["0.15"], "vars": [] }
+              }
+            },
+            {
+              "heading": "Der schräge Draht",
+              "narration": [
+                "Jemand dreht den Magneten. Jetzt bilden Leiter und Feld einen Winkel $\\alpha$. Es zählt nur der Anteil senkrecht zum Feld: $F = I \\cdot l \\cdot B \\cdot \\sin\\alpha$.",
+                "Beispiel: $I = 5\\,\\text{A}$, $l = 0.2\\,\\text{m}$, $B = 0.5\\,\\text{T}$, $\\alpha = 30^\\circ$: $F = 0.5 \\cdot 0.5 = 0.25\\,\\text{N}$. Nun: $I = 4\\,\\text{A}$, $l = 0.5\\,\\text{m}$, $B = 0.2\\,\\text{T}$, $\\alpha = 30^\\circ$."
+              ],
+              "challenge": {
+                "prompt": "Wie gross ist die Kraft in N?",
+                "options": [],
+                "answer": -1,
+                "explain": "$F = 4 \\cdot 0.5 \\cdot 0.2 \\cdot \\sin 30^\\circ = 0.4 \\cdot 0.5 = 0.2\\,\\text{N}$.",
+                "exercise": { "kind": "number", "exprs": ["0.2"], "vars": [] }
+              }
+            },
+            {
+              "heading": "Entlang der Feldlinien",
+              "narration": [
+                "Ein Schüler legt den Draht genau entlang der Feldlinien. Er schaltet den Strom ein. Der Draht bleibt ruhig liegen.",
+                "Bei $\\alpha = 0^\\circ$ ist $\\sin\\alpha = 0$. Die Kraft verschwindet."
+              ],
+              "challenge": {
+                "prompt": "Bei welcher Lage ist die Kraft am grössten?",
+                "options": [
+                  "Leiter parallel zum Feld",
+                  "Leiter senkrecht zum Feld",
+                  "Leiter unter $45^\\circ$ zum Feld"
+                ],
+                "answer": 1,
+                "explain": "Senkrecht ist $\\sin 90^\\circ = 1$ – das ist das Maximum.",
+                "exercise": { "kind": "none", "exprs": [], "vars": [] }
+              }
+            },
+            {
+              "heading": "Rückwärts gerechnet",
+              "narration": [
+                "Mit einem Kraftmesser misst ihr $F$ und berechnet daraus das Feld: $B = \\frac{F}{I \\cdot l}$. So ist $B$ auch definiert. Einheit: $1\\,\\text{T} = 1\\,\\text{N}/(\\text{A}\\cdot\\text{m})$.",
+                "Beispiel: $F = 0.012\\,\\text{N}$, $I = 3\\,\\text{A}$, $l = 0.08\\,\\text{m}$ ergibt $B = 0.012 / 0.24 = 0.05\\,\\text{T}$. Neue Messung: $F = 0.06\\,\\text{N}$, $I = 2\\,\\text{A}$, $l = 0.1\\,\\text{m}$."
+              ],
+              "challenge": {
+                "prompt": "Wie gross ist $B$ in T?",
+                "options": [],
+                "answer": -1,
+                "explain": "$B = \\frac{0.06}{2 \\cdot 0.1} = 0.3\\,\\text{T}$.",
+                "exercise": { "kind": "number", "exprs": ["0.3"], "vars": [] }
+              }
+            },
+            {
+              "heading": "Welche Richtung?",
+              "narration": [
+                "Zum Schluss sollst du vorhersagen, wohin der Draht ausschlägt. Du nimmst die linke Hand für die Elektronen.",
+                "Daumen in Bewegungsrichtung der Elektronen (Minus nach Plus). Zeigefinger in Feldrichtung (Nord nach Süd). Der Mittelfinger zeigt die Kraft."
+              ],
+              "challenge": {
+                "prompt": "Was zeigt bei der Linke-Hand-Regel der Mittelfinger an?",
+                "options": [
+                  "Die Richtung des Magnetfelds",
+                  "Die Bewegungsrichtung der Elektronen",
+                  "Die Richtung der Kraft"
+                ],
+                "answer": 2,
+                "explain": "UVW: Daumen = Ursache (Bewegung), Zeigefinger = Vermittlung (Feld), Mittelfinger = Wirkung (Kraft).",
+                "exercise": { "kind": "none", "exprs": [], "vars": [] }
+              }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Lorentzkraft", "definition": "Kraft eines Magnetfelds auf eine bewegte Ladung; auf einen Leiter wirkt die Summe dieser Kräfte." },
+          { "term": "Magnetische Flussdichte $B$", "definition": "Mass für die Stärke des Magnetfelds; definiert als $B = F/(I \\cdot n \\cdot b)$ bei Leiter senkrecht zum Feld." },
+          { "term": "Tesla (T)", "definition": "Einheit von $B$: $1\\,\\text{T} = 1\\,\\text{N}/(\\text{A}\\cdot\\text{m}) = 1\\,\\text{V}\\cdot\\text{s}/\\text{m}^2$." },
+          { "term": "Wirksame Leiterlänge $l$", "definition": "Länge des Leiterstücks, das sich im Magnetfeld befindet." },
+          { "term": "Drei-Finger-Regel", "definition": "Handregel für die Kraftrichtung: Daumen = Bewegung der Ladung, Zeigefinger = Feld, Mittelfinger = Kraft." },
+          { "term": "UVW-Regel", "definition": "Merkhilfe: Ursache (Daumen), Vermittlung (Zeigefinger), Wirkung (Mittelfinger)." },
+          { "term": "Leiterschaukel", "definition": "Demonstrationsversuch: ein schaukelartig aufgehängter Leiter schwingt im Magnetfeld aus, wenn Strom fliesst." },
+          { "term": "Stromwaage", "definition": "Versuch, mit dem man die Kraft auf einen stromdurchflossenen Leiter misst." }
+        ],
+        "facts": [
+          { "statement": "Ein Leiter parallel zu den Feldlinien erfährt keine Kraft.", "isTrue": true, "explain": "$\\sin 0^\\circ = 0$, also $F = 0$." },
+          { "statement": "Die Kraft auf einen Leiter ist unabhängig von der Stromstärke.", "isTrue": false, "explain": "$F$ ist proportional zu $I$." },
+          { "statement": "Verdoppelt man die Leiterlänge im Feld, verdoppelt sich die Kraft.", "isTrue": true, "explain": "$F \\sim l$." },
+          { "statement": "Die Kraft auf den Leiter ist die Summe der Lorentzkräfte auf die einzelnen Ladungsträger.", "isTrue": true, "explain": "Strom besteht aus vielen bewegten Ladungsträgern." },
+          { "statement": "Die Einheit Tesla entspricht $\\text{N}\\cdot\\text{A}/\\text{m}$.", "isTrue": false, "explain": "Richtig ist $1\\,\\text{T} = 1\\,\\text{N}/(\\text{A}\\cdot\\text{m})$." },
+          { "statement": "Bei senkrechtem Leiter ist die Kraft am grössten.", "isTrue": true, "explain": "$\\sin 90^\\circ = 1$ ist der grösste Wert." },
+          { "statement": "Bei der Linke-Hand-Regel zeigt der Daumen in die Feldrichtung.", "isTrue": false, "explain": "Der Daumen zeigt die Bewegungsrichtung der Elektronen; der Zeigefinger das Feld." },
+          { "statement": "Ein Leiterrahmen mit $n$ Windungen erfährt $n$-mal so viel Kraft wie eine Windung.", "isTrue": true, "explain": "$F = n \\cdot I \\cdot b \\cdot B$." },
+          { "statement": "Bei $\\alpha = 30^\\circ$ ist die Kraft doppelt so gross wie bei $90^\\circ$.", "isTrue": false, "explain": "$\\sin 30^\\circ = 0.5$: die Kraft ist halb so gross." },
+          { "statement": "Für Elektronen verwendet man die linke Hand, für positive Ladungen die rechte.", "isTrue": true, "explain": "Die beiden Hände entsprechen den beiden Ladungsvorzeichen." }
+        ],
+        "quiz": [
+          { "question": "Welche Formel gilt für einen Leiter senkrecht zum Feld?", "options": ["$F = I \\cdot l \\cdot B$", "$F = I / (l \\cdot B)$", "$F = I \\cdot B / l$", "$F = l \\cdot B$"], "answer": 0, "explain": "Kraft = Stromstärke mal Leiterlänge im Feld mal Flussdichte." },
+          { "question": "Was bedeutet $l$ in $F = I \\cdot l \\cdot B$?", "options": ["Die ganze Kabellänge im Stromkreis", "Die Länge des Leiterstücks im Magnetfeld", "Der Abstand zum Magneten", "Die Länge des Magneten"], "answer": 1, "explain": "Nur das Stück im Feld erfährt die Kraft." },
+          { "question": "Wie gross ist $F$ für $I = 2\\,\\text{A}$, $l = 0.05\\,\\text{m}$, $B = 0.4\\,\\text{T}$ (senkrecht)?", "options": ["$0.4\\,\\text{N}$", "$0.004\\,\\text{N}$", "$0.04\\,\\text{N}$", "$4\\,\\text{N}$"], "answer": 2, "explain": "$2 \\cdot 0.05 \\cdot 0.4 = 0.04\\,\\text{N}$." },
+          { "question": "Welcher Faktor kommt bei schrägem Leiter dazu?", "options": ["$\\cos\\alpha$", "$\\tan\\alpha$", "$1/\\sin\\alpha$", "$\\sin\\alpha$"], "answer": 3, "explain": "$F = I \\cdot l \\cdot B \\cdot \\sin\\alpha$." },
+          { "question": "Was zeigt bei der Drei-Finger-Regel der Zeigefinger?", "options": ["Die Magnetfeldrichtung", "Die Kraft", "Die Stromrichtung", "Die Geschwindigkeit"], "answer": 0, "explain": "Zeigefinger = Vermittlung = Feld (von Nord nach Süd)." },
+          { "question": "Welche Einheit hat die magnetische Flussdichte?", "options": ["Weber", "Tesla", "Henry", "Newton"], "answer": 1, "explain": "$[B] = \\text{T} = \\text{N}/(\\text{A}\\cdot\\text{m})$." },
+          { "question": "Der Strom wird verdreifacht. Was passiert mit $F$?", "options": ["Bleibt gleich", "Wird neunmal so gross", "Wird dreimal so gross", "Wird ein Drittel"], "answer": 2, "explain": "$F$ ist proportional zu $I$." }
+        ],
+        "cloze": [
+          { "sentence": "Ein Strom besteht aus bewegten ___, auf die im Magnetfeld je eine Lorentzkraft wirkt.", "answer": "Ladungsträgern", "hint": "z. B. Elektronen" },
+          { "sentence": "Liegt der Leiter parallel zu den Feldlinien, ist die Kraft gleich ___.", "answer": "null", "hint": "$\\sin 0^\\circ$" },
+          { "sentence": "Die Einheit der magnetischen Flussdichte heisst ___.", "answer": "Tesla", "hint": "Abkürzung T" },
+          { "sentence": "Für die Bewegung von Elektronen benutzt man die ___ Hand.", "answer": "linke", "hint": "Gegenteil von rechts" },
+          { "sentence": "Bei der Drei-Finger-Regel zeigt der ___ die Richtung der Kraft.", "answer": "Mittelfinger", "hint": "W wie Wirkung" },
+          { "sentence": "Ein Leiterrahmen mit $n$ Windungen erfährt die Kraft $F = n \\cdot I \\cdot b \\cdot$ ___.", "answer": "B", "hint": "Flussdichte" }
+        ],
+        "sequences": [
+          { "prompt": "Ordne die Finger der UVW-Regel in der Reihenfolge U – V – W.", "items": ["Daumen: Bewegung der Ladung (Ursache)", "Zeigefinger: Magnetfeld (Vermittlung)", "Mittelfinger: Kraft (Wirkung)"] }
+        ],
+        "exam": [
+          { "question": "Ein Leiter mit $I = 4\\,\\text{A}$ liegt auf $25\\,\\text{cm}$ senkrecht in einem Feld mit $B = 0.2\\,\\text{T}$. Wie gross ist $F$?", "options": ["$0.2\\,\\text{N}$", "$20\\,\\text{N}$", "$0.02\\,\\text{N}$", "$2\\,\\text{N}$"], "answer": 0, "explain": "$4 \\cdot 0.25 \\cdot 0.2 = 0.2\\,\\text{N}$." },
+          { "question": "Auf $l = 0.1\\,\\text{m}$ und $I = 2\\,\\text{A}$ wirkt senkrecht $F = 0.06\\,\\text{N}$. Wie gross ist $B$?", "options": ["$0.012\\,\\text{T}$", "$0.3\\,\\text{T}$", "$3\\,\\text{T}$", "$0.03\\,\\text{T}$"], "answer": 1, "explain": "$B = F/(I \\cdot l) = 0.06/0.2 = 0.3\\,\\text{T}$." },
+          { "question": "Ein Leiter bildet mit dem Feld den Winkel $30^\\circ$. Senkrecht wäre $F = 0.8\\,\\text{N}$. Wie gross ist $F$ jetzt?", "options": ["$0.8\\,\\text{N}$", "$1.6\\,\\text{N}$", "$0.69\\,\\text{N}$", "$0.4\\,\\text{N}$"], "answer": 3, "explain": "$0.8 \\cdot \\sin 30^\\circ = 0.4\\,\\text{N}$." },
+          { "question": "Ein Leiterrahmen: $n = 50$, $I = 0.4\\,\\text{A}$, $b = 3\\,\\text{cm}$, $B = 0.2\\,\\text{T}$. Wie gross ist $F$?", "options": ["$0.0024\\,\\text{N}$", "$1.2\\,\\text{N}$", "$0.12\\,\\text{N}$", "$12\\,\\text{N}$"], "answer": 2, "explain": "$50 \\cdot 0.4 \\cdot 0.03 \\cdot 0.2 = 0.12\\,\\text{N}$." },
+          { "question": "Welche Änderung halbiert die Kraft auf einen senkrechten Leiter?", "options": ["Leiter auf $30^\\circ$ zum Feld drehen", "Strom verdoppeln", "Leiter parallel zum Feld legen", "Feld verdoppeln"], "answer": 0, "explain": "$\\sin 30^\\circ = 0.5$. Parallel wäre $F = 0$." },
+          { "question": "Welche Einheitengleichung ist korrekt?", "options": ["$1\\,\\text{T} = 1\\,\\text{N}\\cdot\\text{A}\\cdot\\text{m}$", "$1\\,\\text{T} = 1\\,\\text{V}\\cdot\\text{s}/\\text{m}^2$", "$1\\,\\text{T} = 1\\,\\text{A}/\\text{m}$", "$1\\,\\text{T} = 1\\,\\text{N}/\\text{A}$"], "answer": 1, "explain": "$1\\,\\text{T} = 1\\,\\text{N}/(\\text{A}\\cdot\\text{m}) = 1\\,\\text{V}\\cdot\\text{s}/\\text{m}^2$." },
+          { "question": "Warum überträgt sich die Lorentzkraft auf die Elektronen auf den ganzen Draht?", "options": ["Weil die Elektronen den Draht verlassen", "Weil der Draht magnetisch wird", "Weil die Teilkräfte auf alle Ladungsträger im Leiter sich zur Gesamtkraft addieren", "Weil der Strom den Draht erwärmt"], "answer": 2, "explain": "Die Lorentzkraft auf den Leiter ist die Summe aller Teilkräfte auf die Elektronen." },
+          { "question": "Elektronen fliessen nach Norden, das Feld zeigt nach unten. Welche Hand benutzt du für die Richtungsbestimmung?", "options": ["Die rechte, weil das Feld nach unten zeigt", "Egal welche", "Keine – es gibt keine Kraft", "Die linke, weil es negative Ladungen sind"], "answer": 3, "explain": "Linke Hand für Elektronen, rechte für positive Ladungen bzw. technische Stromrichtung." },
+          { "question": "Strom und Feld werden beide verdoppelt, die Leiterlänge halbiert. Was passiert mit $F$?", "options": ["Verdoppelt sich", "Bleibt gleich", "Vervierfacht sich", "Halbiert sich"], "answer": 0, "explain": "$2 \\cdot 2 \\cdot 0.5 = 2$." }
+        ],
+        "math": {
+          "formulas": [
+            { "name": "Kraft auf senkrechten Leiter", "latex": "F = I \\cdot l \\cdot B", "explain": "Wenn der Leiter senkrecht zu den Feldlinien steht." },
+            { "name": "Kraft bei beliebigem Winkel", "latex": "F = I \\cdot l \\cdot B \\cdot \\sin\\alpha", "explain": "Wenn Leiter und Feld den Winkel $\\alpha$ einschliessen." },
+            { "name": "Leiterrahmen mit n Windungen", "latex": "F = n \\cdot I \\cdot b \\cdot B", "explain": "Wenn eine Spule bzw. ein Rahmen mit $n$ Windungen der Breite $b$ senkrecht im Feld liegt." },
+            { "name": "Definition der Flussdichte", "latex": "B = \\frac{F}{I \\cdot n \\cdot b}", "explain": "Um $B$ aus einer gemessenen Kraft zu bestimmen." }
+          ],
+          "workedExamples": [
+            {
+              "title": "Senkrechter Leiter",
+              "problem": "Ein Leiter mit $I = 2\\,\\text{A}$ liegt auf $l = 5\\,\\text{cm}$ senkrecht in einem Feld mit $B = 0.4\\,\\text{T}$. Berechne $F$.",
+              "result": "$F = 0.04\\,\\text{N}$",
+              "steps": [
+                { "explain": "Länge in Meter umrechnen.", "work": "l = 5\\,\\text{cm} = 0.05\\,\\text{m}", "check": { "prompt": "Wie viele Meter sind 5 cm?", "kind": "number", "exprs": ["0.05"], "vars": [] } },
+                { "explain": "In $F = I \\cdot l \\cdot B$ einsetzen.", "work": "F = 2 \\cdot 0.05 \\cdot 0.4", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+                { "explain": "Ausrechnen.", "work": "F = 0.04\\,\\text{N}", "check": { "prompt": "Wie gross ist $F$ in N?", "kind": "number", "exprs": ["0.04"], "vars": [] } }
+              ]
+            },
+            {
+              "title": "Schräger Leiter",
+              "problem": "$I = 5\\,\\text{A}$, $l = 0.2\\,\\text{m}$, $B = 0.5\\,\\text{T}$, Winkel zwischen Leiter und Feld $\\alpha = 30^\\circ$. Berechne $F$.",
+              "result": "$F = 0.25\\,\\text{N}$",
+              "steps": [
+                { "explain": "Der Winkel ist nicht $90^\\circ$, also mit $\\sin\\alpha$ rechnen.", "work": "F = I \\cdot l \\cdot B \\cdot \\sin\\alpha", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+                { "explain": "Kraft für senkrechten Leiter berechnen.", "work": "I \\cdot l \\cdot B = 5 \\cdot 0.2 \\cdot 0.5 = 0.5\\,\\text{N}", "check": { "prompt": "Wie gross ist $I \\cdot l \\cdot B$ in N?", "kind": "number", "exprs": ["0.5"], "vars": [] } },
+                { "explain": "Mit $\\sin 30^\\circ = 0.5$ multiplizieren.", "work": "F = 0.5 \\cdot 0.5 = 0.25\\,\\text{N}", "check": { "prompt": "Wie gross ist $F$ in N?", "kind": "number", "exprs": ["0.25"], "vars": [] } }
+              ]
+            },
+            {
+              "title": "Flussdichte aus der Kraft",
+              "problem": "Auf einen senkrechten Leiter ($I = 3\\,\\text{A}$, $l = 8\\,\\text{cm}$) wirkt $F = 0.012\\,\\text{N}$. Wie gross ist $B$?",
+              "result": "$B = 0.05\\,\\text{T}$",
+              "steps": [
+                { "explain": "Formel nach $B$ auflösen.", "work": "B = \\frac{F}{I \\cdot l}", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+                { "explain": "Nenner berechnen ($l = 0.08\\,\\text{m}$).", "work": "I \\cdot l = 3 \\cdot 0.08 = 0.24\\,\\text{A}\\cdot\\text{m}", "check": { "prompt": "Wie gross ist $I \\cdot l$ in A·m?", "kind": "number", "exprs": ["0.24"], "vars": [] } },
+                { "explain": "Dividieren.", "work": "B = \\frac{0.012}{0.24} = 0.05\\,\\text{T}", "check": { "prompt": "Wie gross ist $B$ in T?", "kind": "number", "exprs": ["0.05"], "vars": [] } }
+              ]
+            },
+            {
+              "title": "Leiterrahmen mit vielen Windungen",
+              "problem": "Ein Rahmen mit $n = 50$ Windungen und der Breite $b = 3\\,\\text{cm}$ hängt senkrecht im Feld $B = 0.2\\,\\text{T}$; $I = 0.4\\,\\text{A}$. Berechne die Kraft.",
+              "result": "$F = 0.12\\,\\text{N}$",
+              "steps": [
+                { "explain": "Formel für $n$ Windungen wählen und $b$ in Meter umrechnen.", "work": "F = n \\cdot I \\cdot b \\cdot B,\\quad b = 0.03\\,\\text{m}", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+                { "explain": "Kraft auf eine Windung berechnen.", "work": "I \\cdot b \\cdot B = 0.4 \\cdot 0.03 \\cdot 0.2 = 0.0024\\,\\text{N}", "check": { "prompt": "Kraft auf eine Windung in N?", "kind": "number", "exprs": ["0.0024"], "vars": [] } },
+                { "explain": "Mit der Windungszahl multiplizieren.", "work": "F = 50 \\cdot 0.0024 = 0.12\\,\\text{N}", "check": { "prompt": "Gesamtkraft in N?", "kind": "number", "exprs": ["0.12"], "vars": [] } }
+              ]
+            }
+          ],
+          "templates": [
+            {
+              "id": "t1", "title": "Kraft auf senkrechten Leiter", "skill": "F = I l B anwenden", "difficulty": 1,
+              "text": "Ein Leiter mit der Stromstärke $ I = {I} $ A liegt auf $ {lcm} $ cm senkrecht in einem Magnetfeld mit $ B = {BmT} $ mT. Berechne die Kraft in mN.",
+              "params": [
+                { "name": "I", "min": 1, "max": 10, "step": 1 },
+                { "name": "lcm", "min": 5, "max": 50, "step": 5 },
+                { "name": "BmT", "min": 10, "max": 500, "step": 10 }
+              ],
+              "derived": [ { "name": "F", "expr": "I*lcm*BmT/100" } ],
+              "constraints": [],
+              "answers": [ { "label": "F (mN)", "kind": "number", "exprs": ["F"], "vars": [], "display": "" } ],
+              "hint": "Rechne cm in m und mT in T um und setze in $F = I \\cdot l \\cdot B$ ein.",
+              "steps": [
+                "Formel: $F = I \\cdot l \\cdot B$ (Leiter senkrecht zum Feld).",
+                "Einsetzen: $F = {I} \\cdot ({lcm} / 100) \\cdot ({BmT} / 1000)$ N.",
+                "Ergebnis: $F = {F}$ mN."
+              ]
+            },
+            {
+              "id": "t2", "title": "Flussdichte bestimmen", "skill": "nach B auflösen", "difficulty": 2,
+              "text": "Auf einen Leiter ($ I = {I} $ A, $ {lcm} $ cm im Feld, senkrecht) wirkt die Kraft $ F = {F} $ mN. Wie gross ist $B$ in mT?",
+              "params": [
+                { "name": "I", "min": 1, "max": 10, "step": 1 },
+                { "name": "lcm", "min": 10, "max": 50, "step": 10 },
+                { "name": "BmT", "min": 10, "max": 500, "step": 10 }
+              ],
+              "derived": [ { "name": "F", "expr": "I*lcm*BmT/100" } ],
+              "constraints": [],
+              "answers": [ { "label": "B (mT)", "kind": "number", "exprs": ["BmT"], "vars": [], "display": "" } ],
+              "hint": "Löse $F = I \\cdot l \\cdot B$ nach $B$ auf.",
+              "steps": [
+                "Umformen: $B = F / (I \\cdot l)$.",
+                "Einsetzen in SI-Einheiten: $B = ({F} / 1000) / ({I} \\cdot {lcm} / 100)$ T.",
+                "Ergebnis: $B = {BmT}$ mT."
+              ]
+            },
+            {
+              "id": "t3", "title": "Schräger Leiter", "skill": "F = I l B sin(alpha)", "difficulty": 2,
+              "text": "Ein Leiter ($ I = {I} $ A, $ {lcm} $ cm im Feld) bildet mit den Feldlinien ($ B = {BmT} $ mT) den Winkel $ {alpha}^\\circ $. Berechne die Kraft in mN (auf 2 Dezimalen).",
+              "params": [
+                { "name": "I", "min": 1, "max": 10, "step": 1 },
+                { "name": "lcm", "min": 10, "max": 50, "step": 10 },
+                { "name": "BmT", "min": 50, "max": 500, "step": 50 },
+                { "name": "k", "min": 1, "max": 5, "step": 1 }
+              ],
+              "derived": [
+                { "name": "alpha", "expr": "15*k" },
+                { "name": "F0", "expr": "I*lcm*BmT/100" },
+                { "name": "F", "expr": "round(F0*sin(alpha*pi/180), 2)" }
+              ],
+              "constraints": [],
+              "answers": [ { "label": "F (mN)", "kind": "number", "exprs": ["F"], "vars": [], "display": "" } ],
+              "hint": "Berechne zuerst $I \\cdot l \\cdot B$ und multipliziere dann mit $\\sin\\alpha$.",
+              "steps": [
+                "Formel: $F = I \\cdot l \\cdot B \\cdot \\sin\\alpha$.",
+                "Senkrechter Anteil: $I \\cdot l \\cdot B = {F0}$ mN.",
+                "Mit $\\sin {alpha}^\\circ$ multiplizieren: $F \\approx {F}$ mN."
+              ]
+            },
+            {
+              "id": "t4", "title": "Leiterrahmen mit n Windungen", "skill": "F = n I b B", "difficulty": 3,
+              "text": "Ein Leiterrahmen mit $ n = {n} $ Windungen und der Breite $ {bcm} $ cm hängt senkrecht in einem Feld mit $ B = {BmT} $ mT. Es fliesst $ I = {I} $ A. Berechne die Kraft in mN.",
+              "params": [
+                { "name": "n", "min": 10, "max": 100, "step": 10 },
+                { "name": "bcm", "min": 2, "max": 10, "step": 1 },
+                { "name": "BmT", "min": 10, "max": 200, "step": 10 },
+                { "name": "I", "min": 1, "max": 5, "step": 1 }
+              ],
+              "derived": [ { "name": "F", "expr": "n*I*bcm*BmT/100" } ],
+              "constraints": [],
+              "answers": [ { "label": "F (mN)", "kind": "number", "exprs": ["F"], "vars": [], "display": "" } ],
+              "hint": "Jede Windung trägt bei: $F = n \\cdot I \\cdot b \\cdot B$.",
+              "steps": [
+                "Formel: $F = n \\cdot I \\cdot b \\cdot B$.",
+                "Einsetzen: $F = {n} \\cdot {I} \\cdot ({bcm} / 100) \\cdot ({BmT} / 1000)$ N.",
+                "Ergebnis: $F = {F}$ mN."
+              ]
+            },
+            {
+              "id": "t5", "title": "Nötige Stromstärke", "skill": "nach I auflösen", "difficulty": 3,
+              "text": "Ein Leiter liegt auf $ {lcm} $ cm senkrecht in einem Feld mit $ B = {BmT} $ mT. Welche Stromstärke in A braucht es für die Kraft $ F = {F} $ mN?",
+              "params": [
+                { "name": "I", "min": 1, "max": 10, "step": 1 },
+                { "name": "lcm", "min": 10, "max": 50, "step": 10 },
+                { "name": "BmT", "min": 10, "max": 500, "step": 10 }
+              ],
+              "derived": [ { "name": "F", "expr": "I*lcm*BmT/100" } ],
+              "constraints": [],
+              "answers": [ { "label": "I (A)", "kind": "number", "exprs": ["I"], "vars": [], "display": "" } ],
+              "hint": "Löse $F = I \\cdot l \\cdot B$ nach $I$ auf.",
+              "steps": [
+                "Umformen: $I = F / (l \\cdot B)$.",
+                "Einsetzen in SI-Einheiten: $I = ({F} / 1000) / (({lcm} / 100) \\cdot ({BmT} / 1000))$.",
+                "Ergebnis: $I = {I}$ A."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "title": "Anwendungen: Motor, Lautsprecher und parallele Leiter",
+        "emoji": "⚙️",
+        "lernziele": ["physik-42"],
+        "sources": [
+          { "source": 1, "location": "Abschnitt: Anwendungen; Kraft zwischen parallelen Leitern" },
+          { "source": 2, "location": "Anwendungen: Gleichstrommotor, Elektronenstrahlröhre, Kraft zwischen Leitern" }
+        ],
+        "overview": [
+          "Die Kraft auf stromdurchflossene Leiter steckt in vielen Geräten. **Elektromotoren** wandeln damit elektrische Energie in mechanische Arbeit um. Ein Generator macht es umgekehrt.",
+          "**Elektrodynamische Wandler** nutzen sie auch: Lautsprecher, dynamische Mikrofone und Drehspulmesswerke. Beim Homopolarmotor dreht sich eine leitende Scheibe, durch die Strom im Magnetfeld fliesst.",
+          "Zwei stromdurchflossene Leiter wirken aufeinander: Gleiche Stromrichtung **zieht an**, entgegengesetzte **stösst ab**. Pro Länge gilt $F/l = \\frac{\\mu_0}{2\\pi} \\cdot \\frac{I_1 I_2}{r}$. Dieses Gesetz definierte von 1948 bis 2019 das Ampere."
+        ],
+        "intro": {
+          "hook": "Dein Handy vibriert, dein Kopfhörer spielt Musik, der Zug fährt an. Überall drückt ein Magnetfeld auf einen Draht mit Strom.",
+          "why": "An der Matura sollst du Anwendungen nennen und erklären können, welche Kraft sie antreibt.",
+          "goals": [
+            "Du kannst mindestens fünf Anwendungen der Kraft auf stromdurchflossene Leiter aufzählen.",
+            "Du kannst sagen, ob sich zwei parallele Leiter anziehen oder abstossen.",
+            "Du kannst die Kraft zwischen parallelen Leitern berechnen."
+          ]
+        },
+        "keyPoints": [
+          "Elektromotor: elektrische Energie → mechanische Arbeit; Gleichstrommotoren werden mit der Lorentzkraft erklärt.",
+          "Generator: mechanische Arbeit → elektrische Energie (Umkehrung des Motors).",
+          "Elektrodynamische Wandler: Lautsprecher, dynamisches Mikrofon, Drehspulmesswerk.",
+          "Homopolarmotor: Strom durch eine leitende Scheibe im senkrechten Magnetfeld bringt sie zum Drehen.",
+          "Stromwaage und Leiterschaukel: Versuche, um die Kraft zu zeigen bzw. zu messen.",
+          "Parallele Leiter: gleiche Stromrichtung → Anziehung, entgegengesetzt → Abstossung; $F/l = \\frac{\\mu_0}{2\\pi} \\cdot \\frac{I_1 I_2}{r}$ mit $\\frac{\\mu_0}{2\\pi} = 2 \\cdot 10^{-7}\\,\\text{N}/\\text{A}^2$."
+        ],
+        "examples": [
+          { "concept": "Elektromotor", "example": "Strom fliesst durch Leiter im Magnetfeld. Die Kräfte drehen den Läufer – elektrische Energie wird zu Bewegung." },
+          { "concept": "Lautsprecher", "example": "Ein elektrodynamischer Wandler: Die Kraft auf den stromdurchflossenen Leiter bewegt die Membran." },
+          { "concept": "Drehspulmesswerk", "example": "Ein Messinstrument, dessen Zeiger von der Kraft auf eine stromdurchflossene Spule ausgelenkt wird." },
+          { "concept": "Homopolarmotor", "example": "Eine leitende Scheibe im Magnetfeld beginnt sich zu drehen, sobald Strom durch sie fliesst." },
+          { "concept": "Altes Ampere", "example": "Zwei sehr lange parallele Leiter im Abstand 1 m mit je 1 A: Kraft $2 \\cdot 10^{-7}\\,\\text{N}$ pro Meter Leiterlänge." }
+        ],
+        "story": {
+          "title": "Die Geräte-Detektivin",
+          "setting": "Du gehst durch dein Zimmer und suchst Geräte, in denen ein Magnetfeld auf einen Draht mit Strom drückt.",
+          "ending": "Deine Liste ist lang: Motor, Lautsprecher, Mikrofon, Messgerät, Scheibe, Stromkabel. Überall dieselbe Kraft.",
+          "scenes": [
+            {
+              "heading": "Der Ventilator",
+              "narration": [
+                "Der Ventilator surrt. Darin steckt ein Elektromotor. Strom fliesst durch Leiter im Magnetfeld, die Kräfte drehen den Läufer.",
+                "Der Motor nimmt elektrische Energie auf und gibt mechanische Arbeit ab."
+              ],
+              "challenge": {
+                "prompt": "Welches Gerät macht genau die Umkehrung eines Motors?",
+                "options": ["Der Lautsprecher", "Der Generator", "Die Leiterschaukel"],
+                "answer": 1,
+                "explain": "Der Generator wandelt mechanische Arbeit in elektrische Energie um.",
+                "exercise": { "kind": "none", "exprs": [], "vars": [] }
+              }
+            },
+            {
+              "heading": "Die Boxen",
+              "narration": [
+                "Musik läuft aus deinen Boxen. Lautsprecher sind elektrodynamische Wandler – genau wie dynamische Mikrofone und Drehspulmesswerke.",
+                "Im alten Messgerät deines Grossvaters lenkt dieselbe Kraft den Zeiger aus."
+              ],
+              "challenge": {
+                "prompt": "Welches Gerät gehört NICHT zu den elektrodynamischen Wandlern?",
+                "options": ["Dynamisches Mikrofon", "Drehspulmesswerk", "Wienfilter"],
+                "answer": 2,
+                "explain": "Der Wienfilter ist ein Geschwindigkeitsfilter für Ionen, kein elektrodynamischer Wandler.",
+                "exercise": { "kind": "none", "exprs": [], "vars": [] }
+              }
+            },
+            {
+              "heading": "Zwei Kabel nebeneinander",
+              "narration": [
+                "Zwei Kabel liegen parallel. Fliesst Strom in die gleiche Richtung, ziehen sie sich an. In entgegengesetzter Richtung stossen sie sich ab.",
+                "Die Kraft pro Meter: $F/l = 2 \\cdot 10^{-7} \\cdot \\frac{I_1 I_2}{r}$. Beispiel: je $10\\,\\text{A}$, $r = 0.05\\,\\text{m}$: $F/l = 2 \\cdot 10^{-7} \\cdot 100 / 0.05 = 4 \\cdot 10^{-4}\\,\\text{N/m}$. Jetzt: je $5\\,\\text{A}$, $r = 0.1\\,\\text{m}$."
+              ],
+              "challenge": {
+                "prompt": "Wie gross ist $F/l$ in µN pro Meter?",
+                "options": [],
+                "answer": -1,
+                "explain": "$2 \\cdot 10^{-7} \\cdot 25 / 0.1 = 5 \\cdot 10^{-5}\\,\\text{N/m} = 50\\,\\mu\\text{N/m}$.",
+                "exercise": { "kind": "number", "exprs": ["50"], "vars": [] }
+              }
+            },
+            {
+              "heading": "Das alte Ampere",
+              "narration": [
+                "Im Physikbuch steht: Bis 2019 war das Ampere über diese Kraft definiert. Zwei unendlich lange Leiter im Abstand 1 m mit je 1 A ziehen sich mit $2 \\cdot 10^{-7}\\,\\text{N}$ pro Meter an.",
+                "Du rechnest nach: Was ist die Kraft auf $3\\,\\text{m}$ Leiter bei $I_1 = 20\\,\\text{A}$, $I_2 = 5\\,\\text{A}$, $r = 2\\,\\text{cm}$?"
+              ],
+              "challenge": {
+                "prompt": "Wie gross ist die Kraft in mN?",
+                "options": [],
+                "answer": -1,
+                "explain": "$F/l = 2 \\cdot 10^{-7} \\cdot 100 / 0.02 = 10^{-3}\\,\\text{N/m}$; mal 3 m: $3 \\cdot 10^{-3}\\,\\text{N} = 3\\,\\text{mN}$.",
+                "exercise": { "kind": "number", "exprs": ["3"], "vars": [] }
+              }
+            },
+            {
+              "heading": "Die drehende Scheibe",
+              "narration": [
+                "Im Labor zeigt dir jemand einen Homopolarmotor. Strom fliesst durch eine leitende Scheibe. Ein Magnetfeld steht senkrecht dazu.",
+                "Die Scheibe beginnt sich zu drehen."
+              ],
+              "challenge": {
+                "prompt": "Was braucht der Homopolarmotor, damit sich die Scheibe dreht?",
+                "options": ["Strom durch die Scheibe und ein senkrechtes Magnetfeld", "Nur einen starken Magneten", "Nur eine Spannungsquelle ohne Magnet"],
+                "answer": 0,
+                "explain": "Ohne Strom oder ohne Feld gibt es keine Kraft auf die Ladungsträger.",
+                "exercise": { "kind": "none", "exprs": [], "vars": [] }
+              }
+            }
+          ]
+        },
+        "terms": [
+          { "term": "Elektromotor", "definition": "Maschine, die über die Kraft auf stromdurchflossene Leiter elektrische Energie in mechanische Arbeit umwandelt." },
+          { "term": "Generator", "definition": "Maschine, die mechanische Arbeit in elektrische Energie umwandelt." },
+          { "term": "Elektrodynamischer Wandler", "definition": "Gerät wie Lautsprecher, dynamisches Mikrofon oder Drehspulmesswerk." },
+          { "term": "Drehspulmesswerk", "definition": "Messinstrument, bei dem eine stromdurchflossene Spule im Magnetfeld den Zeiger auslenkt." },
+          { "term": "Homopolarmotor", "definition": "Motor, bei dem sich eine leitende Scheibe dreht, wenn Strom durch sie und ein senkrechtes Magnetfeld wirkt." },
+          { "term": "Stromwaage", "definition": "Versuchsaufbau zur Messung der Kraft auf einen stromdurchflossenen Leiter." },
+          { "term": "Magnetische Feldkonstante $\\mu_0$", "definition": "Konstante im Gesetz für parallele Leiter; $\\mu_0 / (2\\pi) = 2 \\cdot 10^{-7}\\,\\text{N}/\\text{A}^2$." }
+        ],
+        "facts": [
+          { "statement": "Ein Elektromotor wandelt elektrische Energie in mechanische Arbeit um.", "isTrue": true, "explain": "Der Generator macht das Umgekehrte." },
+          { "statement": "Zwei parallele Leiter mit gleicher Stromrichtung stossen sich ab.", "isTrue": false, "explain": "Gleiche Richtung: Anziehung." },
+          { "statement": "Lautsprecher und dynamische Mikrofone sind elektrodynamische Wandler.", "isTrue": true, "explain": "Wie auch das Drehspulmesswerk." },
+          { "statement": "Das Ampere ist heute noch über die Kraft zwischen zwei Leitern definiert.", "isTrue": false, "explain": "Diese Definition galt von 1948 bis 2019." },
+          { "statement": "Verdoppelt man den Abstand zweier paralleler Leiter, halbiert sich die Kraft.", "isTrue": true, "explain": "$F/l \\sim 1/r$." },
+          { "statement": "Gleichstrommotoren lassen sich mit der Lorentzkraft erklären.", "isTrue": true, "explain": "Die Kraft auf die Leiter im Feld treibt den Motor an." },
+          { "statement": "Beim Homopolarmotor braucht es kein Magnetfeld.", "isTrue": false, "explain": "Das Magnetfeld muss senkrecht zur Scheibe stehen." },
+          { "statement": "Verdoppelt man nur $I_1$, verdoppelt sich die Kraft zwischen den Leitern.", "isTrue": true, "explain": "$F/l \\sim I_1 \\cdot I_2$." },
+          { "statement": "Bei entgegengesetzten Strömen ziehen sich parallele Leiter an.", "isTrue": false, "explain": "Entgegengesetzte Ströme stossen sich ab." }
+        ],
+        "quiz": [
+          { "question": "Welches Gerät ist KEINE Anwendung der Kraft auf stromdurchflossene Leiter?", "options": ["Elektromotor", "Lautsprecher", "Drehspulmesswerk", "Glühbirne"], "answer": 3, "explain": "Die Glühbirne nutzt die Wärmewirkung des Stroms." },
+          { "question": "Was passiert mit zwei parallelen Leitern bei entgegengesetzten Strömen?", "options": ["Sie stossen sich ab", "Sie ziehen sich an", "Nichts", "Sie drehen sich"], "answer": 0, "explain": "Entgegengesetzt: Abstossung." },
+          { "question": "Wie hängt die Kraft zwischen parallelen Leitern vom Abstand $r$ ab?", "options": ["$\\sim r$", "$\\sim 1/r$", "$\\sim r^2$", "Gar nicht"], "answer": 1, "explain": "$F/l = \\frac{\\mu_0}{2\\pi} \\cdot \\frac{I_1 I_2}{r}$." },
+          { "question": "Welche Kraft pro Meter herrschte nach der alten Ampere-Definition?", "options": ["$1\\,\\text{N}$", "$2 \\cdot 10^{-3}\\,\\text{N}$", "$2 \\cdot 10^{-7}\\,\\text{N}$", "$4\\pi \\cdot 10^{-7}\\,\\text{N}$"], "answer": 2, "explain": "1 A, Abstand 1 m: $2 \\cdot 10^{-7}\\,\\text{N}$ pro Meter." },
+          { "question": "Was macht ein Generator?", "options": ["Mechanische Arbeit → elektrische Energie", "Elektrische Energie → Wärme", "Licht → Strom", "Strom → Schall"], "answer": 0, "explain": "Er ist die Umkehrung des Motors." },
+          { "question": "Welches Gerät ist ein elektrodynamischer Wandler?", "options": ["Akku", "Dynamisches Mikrofon", "Widerstand", "Kondensator"], "answer": 1, "explain": "Lautsprecher, dynamische Mikrofone und Drehspulmesswerke zählen dazu." }
+        ],
+        "cloze": [
+          { "sentence": "Ein Elektromotor wandelt elektrische Energie in mechanische ___ um.", "answer": "Arbeit", "hint": "Gegenstück zur Energie" },
+          { "sentence": "Parallele Leiter mit gleicher Stromrichtung ziehen sich ___.", "answer": "an", "hint": "Gegenteil von abstossen" },
+          { "sentence": "Lautsprecher, dynamische Mikrofone und Drehspulmesswerke heissen elektrodynamische ___.", "answer": "Wandler", "hint": "Sie wandeln um" },
+          { "sentence": "Bis 2019 war das ___ über die Kraft zwischen zwei Leitern definiert.", "answer": "Ampere", "hint": "Einheit der Stromstärke" },
+          { "sentence": "Beim ___ dreht sich eine leitende Scheibe im Magnetfeld.", "answer": "Homopolarmotor", "hint": "homo = gleich" }
+        ],
+        "sequences": [],
+        "exam": [
+          { "question": "Zwei parallele Leiter: $I_1 = I_2 = 10\\,\\text{A}$, $r = 5\\,\\text{cm}$. Wie gross ist $F/l$?", "options": ["$4 \\cdot 10^{-4}\\,\\text{N/m}$", "$4 \\cdot 10^{-6}\\,\\text{N/m}$", "$2 \\cdot 10^{-5}\\,\\text{N/m}$", "$4 \\cdot 10^{-2}\\,\\text{N/m}$"], "answer": 0, "explain": "$2 \\cdot 10^{-7} \\cdot 100 / 0.05 = 4 \\cdot 10^{-4}\\,\\text{N/m}$." },
+          { "question": "Der Abstand zweier Leiter wird halbiert, beide Ströme verdoppelt. Faktor der Kraft?", "options": ["2", "4", "8", "16"], "answer": 2, "explain": "$2 \\cdot 2 \\cdot 2 = 8$." },
+          { "question": "Welche Aussage über den Generator ist richtig?", "options": ["Er braucht keinen Magneten", "Er wandelt mechanische Arbeit in elektrische Energie um", "Er ist dasselbe wie ein Lautsprecher", "Er wandelt Strom in Bewegung um"], "answer": 1, "explain": "Der Motor wandelt Strom in Bewegung, der Generator umgekehrt." },
+          { "question": "Welche Gruppe enthält nur Anwendungen der Kraft auf stromdurchflossene Leiter?", "options": ["Motor, Lautsprecher, Tauchsieder", "Generator, Glühbirne, Akku", "Motor, Drehspulmesswerk, Homopolarmotor", "Mikrofon, Kondensator, Solarzelle"], "answer": 2, "explain": "Tauchsieder, Glühbirne, Akku, Kondensator und Solarzelle gehören nicht dazu." },
+          { "question": "$I_1 = 20\\,\\text{A}$, $I_2 = 5\\,\\text{A}$, $r = 2\\,\\text{cm}$, Länge $3\\,\\text{m}$. Kraft?", "options": ["$1\\,\\text{mN}$", "$0.3\\,\\text{mN}$", "$30\\,\\text{mN}$", "$3\\,\\text{mN}$"], "answer": 3, "explain": "$2 \\cdot 10^{-7} \\cdot 100 / 0.02 \\cdot 3 = 3 \\cdot 10^{-3}\\,\\text{N}$." },
+          { "question": "Ein Strom fliesst hin, im Rückleiter direkt daneben zurück. Was machen die beiden Leiter?", "options": ["Sie stossen sich ab", "Sie ziehen sich an", "Keine Kraft", "Sie verdrehen sich"], "answer": 0, "explain": "Entgegengesetzte Ströme stossen sich ab." },
+          { "question": "Warum heisst ein Lautsprecher elektrodynamischer Wandler?", "options": ["Er speichert Ladung", "Er erzeugt Strom aus Licht", "Er nutzt die Kraft auf einen stromdurchflossenen Leiter im Magnetfeld", "Er erwärmt eine Membran"], "answer": 2, "explain": "Die Kraft bewegt den Leiter und damit die Membran." },
+          { "question": "Welche Grösse war 1948–2019 über die Kraft zwischen parallelen Leitern definiert?", "options": ["Volt", "Tesla", "Coulomb", "Ampere"], "answer": 3, "explain": "Das Ampere." }
+        ],
+        "math": {
+          "formulas": [
+            { "name": "Kraft zwischen parallelen Leitern", "latex": "\\frac{F}{l} = \\frac{\\mu_0}{2\\pi} \\cdot \\frac{I_1 \\cdot I_2}{r}", "explain": "Für zwei lange parallele Leiter im Abstand $r$." },
+            { "name": "Zahlenwert der Konstante", "latex": "\\frac{\\mu_0}{2\\pi} = 2 \\cdot 10^{-7}\\,\\frac{\\text{N}}{\\text{A}^2}", "explain": "Folgt aus der alten Ampere-Definition (1 A, 1 m → $2 \\cdot 10^{-7}$ N pro Meter)." }
+          ],
+          "workedExamples": [
+            {
+              "title": "Die alte Ampere-Definition",
+              "problem": "Zwei lange parallele Leiter, Abstand $1\\,\\text{m}$, je $1\\,\\text{A}$. Wie gross ist die Kraft pro Meter?",
+              "result": "$F/l = 2 \\cdot 10^{-7}\\,\\text{N/m}$",
+              "steps": [
+                { "explain": "Formel aufschreiben.", "work": "\\frac{F}{l} = 2 \\cdot 10^{-7} \\cdot \\frac{I_1 I_2}{r}", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+                { "explain": "Einsetzen.", "work": "\\frac{F}{l} = 2 \\cdot 10^{-7} \\cdot \\frac{1 \\cdot 1}{1} = 2 \\cdot 10^{-7}\\,\\text{N/m}", "check": { "prompt": "Kraft pro Meter in µN/m?", "kind": "number", "exprs": ["0.2"], "vars": [] } }
+              ]
+            },
+            {
+              "title": "Gleiche Ströme, kleiner Abstand",
+              "problem": "$I_1 = I_2 = 10\\,\\text{A}$, $r = 5\\,\\text{cm}$. Berechne $F/l$.",
+              "result": "$F/l = 4 \\cdot 10^{-4}\\,\\text{N/m}$",
+              "steps": [
+                { "explain": "Abstand in Meter.", "work": "r = 0.05\\,\\text{m}", "check": { "prompt": "", "kind": "none", "exprs": [], "vars": [] } },
+                { "explain": "Produkt der Ströme.", "work": "I_1 I_2 = 100\\,\\text{A}^2", "check": { "prompt": "$I_1 I_2$ in A²?", "kind": "number", "exprs": ["100"], "vars": [] } },
+                { "explain": "Einsetzen und ausrechnen.", "work": "\\frac{F}{l} = 2 \\cdot 10^{-7} \\cdot \\frac{100}{0.05} = 4 \\cdot 10^{-4}\\,\\text{N/m}", "check": { "prompt": "$F/l$ in µN/m?", "kind": "number", "exprs": ["400"], "vars": [] } }
+              ]
+            },
+            {
+              "title": "Kraft auf ein längeres Stück",
+              "problem": "$I_1 = 20\\,\\text{A}$, $I_2 = 5\\,\\text{A}$, $r = 2\\,\\text{cm}$. Wie gross ist die Kraft auf $3\\,\\text{m}$ Leiter?",
+              "result": "$F = 3 \\cdot 10^{-3}\\,\\text{N} = 3\\,\\text{mN}$",
+              "steps": [
+                { "explain": "Kraft pro Meter berechnen ($r = 0.02\\,\\text{m}$).", "work": "\\frac{F}{l} = 2 \\cdot 10^{-7} \\cdot \\frac{100}{0.02} = 10^{-3}\\,\\text{N/m}", "check": { "prompt": "$F/l$ in mN/m?", "kind": "number", "exprs": ["1"], "vars": [] } },
+                { "explain": "Mit der Länge multiplizieren.", "work": "F = 10^{-3} \\cdot 3 = 3 \\cdot 10^{-3}\\,\\text{N}", "check": { "prompt": "$F$ in mN?", "kind": "number", "exprs": ["3"], "vars": [] } }
+              ]
+            }
+          ],
+          "templates": [
+            {
+              "id": "t1", "title": "Kraft pro Meter (Abstand in m)", "skill": "Parallele Leiter", "difficulty": 1,
+              "text": "Zwei lange parallele Leiter im Abstand $ r = {r} $ m führen $ I_1 = {Ia} $ A und $ I_2 = {Ib} $ A. Wie gross ist die Kraft pro Meter in µN/m?",
+              "params": [
+                { "name": "Ia", "min": 1, "max": 10, "step": 1 },
+                { "name": "Ib", "min": 1, "max": 10, "step": 1 },
+                { "name": "r", "min": 1, "max": 5, "step": 1 }
+              ],
+              "derived": [ { "name": "F", "expr": "0.2*Ia*Ib/r" } ],
+              "constraints": ["isint(10*F)"],
+              "answers": [ { "label": "F/l (µN/m)", "kind": "number", "exprs": ["F"], "vars": [], "display": "" } ],
+              "hint": "$F/l = 2 \\cdot 10^{-7} \\cdot I_1 I_2 / r$.",
+              "steps": [
+                "Formel: $F/l = 2 \\cdot 10^{-7} \\cdot I_1 I_2 / r$.",
+                "Einsetzen: $2 \\cdot 10^{-7} \\cdot {Ia} \\cdot {Ib} / {r}$ N/m.",
+                "In µN/m: $F/l = {F}$ µN/m."
+              ]
+            },
+            {
+              "id": "t2", "title": "Kraft pro Meter (Abstand in cm)", "skill": "Parallele Leiter", "difficulty": 2,
+              "text": "Zwei parallele Leiter im Abstand $ {rcm} $ cm führen $ I_1 = {Ia} $ A und $ I_2 = {Ib} $ A. Berechne die Kraft pro Meter in µN/m.",
+              "params": [
+                { "name": "Ia", "min": 1, "max": 20, "step": 1 },
+                { "name": "Ib", "min": 1, "max": 20, "step": 1 },
+                { "name": "rcm", "min": 1, "max": 10, "step": 1 }
+              ],
+              "derived": [ { "name": "F", "expr": "20*Ia*Ib/rcm" } ],
+              "constraints": ["isint(F)"],
+              "answers": [ { "label": "F/l (µN/m)", "kind": "number", "exprs": ["F"], "vars": [], "display": "" } ],
+              "hint": "Rechne den Abstand zuerst in Meter um.",
+              "steps": [
+                "Abstand: $r = {rcm} / 100$ m.",
+                "Formel: $F/l = 2 \\cdot 10^{-7} \\cdot {Ia} \\cdot {Ib} / ({rcm}/100)$ N/m.",
+                "Ergebnis: $F/l = {F}$ µN/m."
+              ]
+            },
+            {
+              "id": "t3", "title": "Kraft auf eine Leiterlänge", "skill": "Parallele Leiter mit Länge", "difficulty": 2,
+              "text": "Zwei parallele Leiter ($ {rcm} $ cm Abstand, $ I_1 = {Ia} $ A, $ I_2 = {Ib} $ A) verlaufen auf $ {L} $ m nebeneinander. Wie gross ist die Kraft in µN?",
+              "params": [
+                { "name": "Ia", "min": 1, "max": 20, "step": 1 },
+                { "name": "Ib", "min": 1, "max": 20, "step": 1 },
+                { "name": "rcm", "min": 1, "max": 10, "step": 1 },
+                { "name": "L", "min": 1, "max": 5, "step": 1 }
+              ],
+              "derived": [ { "name": "Fl", "expr": "20*Ia*Ib/rcm" }, { "name": "F", "expr": "Fl*L" } ],
+              "constraints": ["isint(Fl)"],
+              "answers": [ { "label": "F (µN)", "kind": "number", "exprs": ["F"], "vars": [], "display": "" } ],
+              "hint": "Erst $F/l$ berechnen, dann mit der Länge multiplizieren.",
+              "steps": [
+                "Kraft pro Meter: $F/l = 2 \\cdot 10^{-7} \\cdot {Ia} \\cdot {Ib} / ({rcm}/100) = {Fl}$ µN/m.",
+                "Mit der Länge multiplizieren: $F = {Fl} \\cdot {L}$.",
+                "Ergebnis: $F = {F}$ µN."
+              ]
+            },
+            {
+              "id": "t4", "title": "Unbekannter Strom", "skill": "nach I auflösen", "difficulty": 3,
+              "text": "Zwei parallele Leiter im Abstand $ {rcm} $ cm ziehen sich mit $ {F} $ µN pro Meter an. Im ersten fliessen $ {Ia} $ A. Wie gross ist der Strom im zweiten (in A)?",
+              "params": [
+                { "name": "Ia", "min": 1, "max": 20, "step": 1 },
+                { "name": "Ib", "min": 1, "max": 20, "step": 1 },
+                { "name": "rcm", "min": 1, "max": 10, "step": 1 }
+              ],
+              "derived": [ { "name": "F", "expr": "20*Ia*Ib/rcm" } ],
+              "constraints": ["isint(F)"],
+              "answers": [ { "label": "I2 (A)", "kind": "number", "exprs": ["Ib"], "vars": [], "display": "" } ],
+              "hint": "Löse $F/l = 2 \\cdot 10^{-7} \\cdot I_1 I_2 / r$ nach $I_2$ auf.",
+              "steps": [
+                "Umformen: $I_2 = (F/l) \\cdot r / (2 \\cdot 10^{-7} \\cdot I_1)$.",
+                "Einsetzen: $I_2 = {F} \\cdot 10^{-6} \\cdot ({rcm}/100) / (2 \\cdot 10^{-7} \\cdot {Ia})$.",
+                "Ergebnis: $I_2 = {Ib}$ A."
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  } ]
+}
