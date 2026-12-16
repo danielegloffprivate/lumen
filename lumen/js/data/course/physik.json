@@ -157,7 +157,8 @@
   "physik-18": {
    "level": 3,
    "after": [
-    "physik-15"
+    "physik-15",
+    "physik-28"
    ],
    "minutes": 93,
    "intro": "Deep in the cellar, old machines hum. Some work hard, some waste their breath. Mira dusts off a plaque. \"Let's judge them fairly.\"",
@@ -211,7 +212,9 @@
   },
   "physik-24": {
    "level": 1,
-   "after": [],
+   "after": [
+    "physik-16"
+   ],
    "minutes": 48,
    "intro": "Through a side door, warm air meets you: the Furnace Wing. Thermometers line the walls. Pim taps one. Mira says, \"Read them first.\"",
    "outro": "The entrance of the Furnace Wing is inked in, and your hands feel warm."
@@ -219,7 +222,8 @@
   "physik-25": {
    "level": 2,
    "after": [
-    "physik-24"
+    "physik-24",
+    "physik-15"
    ],
    "minutes": 41,
    "intro": "Pim holds a mug of tea and a small hot stone. \"Which one is more?\" he asks. Mira raises an eyebrow. \"More of what?\"",

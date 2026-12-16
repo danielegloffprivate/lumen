@@ -1,11 +1,12 @@
 {"format":"lumen-pack","version":2,
 "topic":{"title":"Gauss-Verfahren und Additionsverfahren","emoji":"🧮","summary":"Lineare Gleichungssysteme lösen: Variablen durch geschickte Addition eliminieren und mit dem Gauss-Verfahren in Stufenform bringen.","sources":[
 {"kind":"url","name":"Gaußsches Eliminierungsverfahren (Gauß-Algorithmus) – Lernhelfer","url":"https://www.lernhelfer.de/index.php/schuelerlexikon/mathematik-abitur/artikel/gausssches-eliminierungsverfahren-gauss-algorithmus"},
-{"kind":"url","name":"Additionsverfahren • Anleitung, Beispiele · Studyflix","url":"https://studyflix.de/mathematik/additionsverfahren-2319"}]},
+{"kind":"url","name":"Additionsverfahren • Anleitung, Beispiele · Studyflix","url":"https://studyflix.de/mathematik/additionsverfahren-2319"},
+{"kind":"url","name":"Liste mathematischer Symbole – Wikipedia","url":"https://de.wikipedia.org/wiki/Liste_mathematischer_Symbole"}]},
 "groups":[{"title":"Lineare Gleichungssysteme eliminieren","blocks":[{
 "title":"Additionsverfahren und Gauss-Verfahren","emoji":"➕",
 "lernziele":["sf-physik-am-48"],
-"sources":[{"source":2,"location":"Anleitung, Beispiele, Sonderfälle, Tipps"},{"source":1,"location":"Zulässige Umformungen, Dreiecksform, Beispiel"}],
+"sources":[{"source":2,"location":"Anleitung, Beispiele, Sonderfälle, Tipps"},{"source":1,"location":"Zulässige Umformungen, Dreiecksform, Beispiel"},{"source":3,"location":"Lineare Algebra › Vektoren und Matrizen: Elemente a11 bis amn"}],
 "overview":[
 "Ein lineares Gleichungssystem hat mehrere Unbekannte. Beim **Additionsverfahren** addierst du zwei Gleichungen so, dass eine Variable wegfällt. Dafür multiplizierst du die Gleichungen vorher mit passenden Zahlen. Die Koeffizienten der Variable müssen **Gegenzahlen** sein, etwa $+3y$ und $-3y$.",
 "Die passenden Faktoren findest du mit dem **kgV**. Bei den Koeffizienten 3 und 2 ist das kgV 6. Also multiplizierst du eine Gleichung mit 2 und die andere mit $-3$. Sind die Koeffizienten schon Gegenzahlen, addierst du direkt.",
@@ -36,7 +37,9 @@
 "challenge":{"prompt":"Setze rückwärts ein. Wie gross ist $y$?","options":[],"answer":-1,"explain":"Aus (III) folgt $z = 3$. In (II): $y + 3 = 5$, also $y = 2$. In (I): $x = 6 - 2 - 3 = 1$.","exercise":{"kind":"number","exprs":["2"],"vars":[]}}},
 {"heading":"Der Kontrollblick","narration":["Beispiel: Du darfst (I) und (II) vertauschen. Du darfst (II) mit 3 multiplizieren. Du darfst $-2\\cdot$(I) zu (II) addieren.","Die Lösungsmenge bleibt dabei gleich. Ein Mitschüler schlägt noch eine weitere Umformung vor."],
 "challenge":{"prompt":"Welche Umformung ist NICHT erlaubt?","options":["Eine Gleichung mit $-5$ multiplizieren","Ein Vielfaches von (I) zu (III) addieren","Eine Gleichung mit 0 multiplizieren"],"answer":2,"explain":"Erlaubt ist nur die Multiplikation mit $k \\neq 0$. Mal 0 macht aus der Gleichung $0 = 0$ und die Information geht verloren.","exercise":{"kind":"none","exprs":[],"vars":[]}}}]},
-"terms":[
+"terms":[{"term":"Doppelindex $a_{ij}$","definition":"Zwei tiefgestellte Zahlen: Die erste nennt die Gleichung (Zeile), die zweite die Unbekannte (Spalte). Beispiel: $a_{23}$ ist der Koeffizient in Gleichung 2 vor $x_3$."},
+{"term":"Vertauschen $(I) \\leftrightarrow (II)$","definition":"Der Doppelpfeil zwischen zwei Gleichungen heisst: Gleichung (I) und (II) tauschen ihre Plätze; die Lösungsmenge bleibt gleich. $(II')$ mit Strich ist die neue Gleichung, die an die Stelle von $(II)$ tritt."},
+
 {"term":"Lineares Gleichungssystem","definition":"Mehrere lineare Gleichungen mit mehreren Unbekannten, die gleichzeitig gelten sollen."},
 {"term":"Additionsverfahren","definition":"Lösungsmethode: Gleichungen so multiplizieren und addieren, dass eine Variable wegfällt."},
 {"term":"Linearkombination","definition":"Ein Vielfaches einer Gleichung wird zu einer anderen addiert."},

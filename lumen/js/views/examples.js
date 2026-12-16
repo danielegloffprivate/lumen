@@ -63,3 +63,42 @@ export function exampleList(lb) {
     e.concept ? h('div', { class: 'small faint', style: { marginBottom: '.25rem' } }, e.concept) : null,
     h('div', { style: { lineHeight: 1.55 } }, rich(e.example)))));
 }
+
+/**
+ * "Symbols first": before a block's formulas, the block's own terms that explain the signs in them, so no
+ * formula uses a sign you haven't met yet. First terms that name a symbol ($…$ in the term, e.g.
+ * "Vereinigung $A \\cup B$"), then terms that explain another sign the formulas use (e.g. "Gegenereignis:
+ * das Ereignis Ā …"). Null if there are none.
+ */
+const GREEK = 'alpha beta gamma delta epsilon varepsilon zeta eta theta vartheta iota kappa lambda mu nu xi pi rho sigma tau phi varphi chi psi omega Gamma Delta Theta Lambda Xi Pi Sigma Phi Psi Omega'.split(' ');
+const UNI = { 'Ω': 'Omega', 'Δ': 'Delta', 'Σ': 'Sigma', 'Φ': 'Phi', 'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'ε': 'varepsilon', 'η': 'eta', 'ϑ': 'vartheta', 'θ': 'theta', 'λ': 'lambda', 'μ': 'mu', 'ν': 'nu', 'π': 'pi', 'ρ': 'rho', 'σ': 'sigma', 'τ': 'tau', 'φ': 'varphi', 'ω': 'omega', '∅': 'emptyset', '∪': 'cup', '∩': 'cap', '⊆': 'subseteq', '⊂': 'subset', '∈': 'in', '∑': 'sum', '∫': 'int', '⇒': 'Rightarrow', '⇔': 'Leftrightarrow', '≈': 'approx', '∞': 'infty', '⊥': 'perp', '×': 'times', 'Ā': 'bar', 'x̄': 'bar' };
+const SAME = { overline: 'bar', varepsilon: 'epsilon', varphi: 'phi', vartheta: 'theta', iff: 'Leftrightarrow', implies: 'Rightarrow', emptyset: 'varnothing', mid: '|' };
+const PLAIN = new Set(['frac', 'dfrac', 'tfrac', 'cdot', 'text', 'mathrm', 'textrm', 'mathbf', 'quad', 'qquad', 'left', 'right', 'sqrt', 'pm', 'le', 'leq', 'ge', 'geq', 'neq', 'ne', 'displaystyle', 'dots', 'ldots', 'cdots', 'boxed', 'hat', 'tilde']);
+const norm = (c) => SAME[c] || c;
+function signs(text) {
+  const out = new Set();
+  const s = String(text || '');
+  for (const m of s.matchAll(/\\([a-zA-Z]+)/g)) if (!PLAIN.has(m[1])) out.add(norm(m[1]));
+  for (const [ch, c] of Object.entries(UNI)) if (s.includes(ch)) out.add(norm(c));
+  return out;
+}
+export function symbolCard(lb, { h, rich }) {
+  const formulas = lb.math?.formulas || [];
+  if (!formulas.length) return null;
+  const used = new Set(formulas.flatMap((f) => [...signs(f.latex)]));
+  const terms = lb.terms || [];
+  const covered = new Set();
+  const pick = [];
+  // A symbol term covers its own sign — but not a Greek letter it merely contains (Potenzmenge $2^\\Omega$ doesn't explain Ω).
+  for (const t of terms) if (/\$[^$]+\$/.test(t.term)) { pick.push(t); signs(t.term).forEach((x) => { if (!GREEK.includes(x)) covered.add(x); }); }
+  for (const t of terms) {
+    if (pick.includes(t)) continue;
+    const own = [...signs(`${t.term} ${t.definition}`)].filter((x) => used.has(x) && !covered.has(x) && (GREEK.includes(x) ? signs(t.term).has(x) : true));
+    if (own.length) { pick.push(t); own.forEach((x) => covered.add(x)); }
+  }
+  if (!pick.length) return null;
+  return h('div', { class: 'card' },
+    h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, '🔣 Symbols first'),
+    h('div', { class: 'stack', style: { gap: '.45rem' } }, pick.slice(0, 10).map((t) => h('div', null,
+      h('b', null, rich(t.term)), t.definition ? h('div', { class: 'small muted' }, rich(t.definition)) : null))));
+}

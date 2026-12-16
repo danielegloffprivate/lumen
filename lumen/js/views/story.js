@@ -7,7 +7,7 @@ import { mathInput } from '../math/input.js';
 import { figureEl } from './figure.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 import { recordAnswer, keyFor } from '../core/memory.js';
-import { workedExampleCard } from './examples.js';
+import { workedExampleCard, symbolCard } from './examples.js';
 import { tex } from '../math/render.js';
 
 export default async function storyView(root, { id }) {
@@ -50,6 +50,7 @@ export default async function storyView(root, { id }) {
       goals.length ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, intro.goals?.length ? 'After this block you can' : 'In this block'),
         h('ul', { class: 'keypoints' }, goals.map((g) => h('li', null, rich(g))))) : null,
+      formulas.length ? symbolCard(lb, { h, rich }) : null,
       formulas.length ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Key formulas'),
         formulas.map((f) => h('div', { class: 'formula' }, f.name ? h('div', { class: 'small muted' }, f.name) : null, tex(f.latex, true)))) : null,

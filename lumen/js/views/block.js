@@ -5,7 +5,7 @@ import { figureEl } from './figure.js';
 import { gamesFor } from '../core/registry.js';
 import { go } from '../core/router.js';
 import { sourceList } from './common.js';
-import { exampleList, workedExampleCard } from './examples.js';
+import { exampleList, workedExampleCard, symbolCard } from './examples.js';
 import { topicSources, blockSources } from '../core/schema.js';
 
 export default async function blockView(root, { id }) {
@@ -52,6 +52,7 @@ export default async function blockView(root, { id }) {
   if (lb.math?.formulas?.length) {
     root.append(h('section', null,
       h('div', { class: 'section-title' }, 'Formulas'),
+      symbolCard(lb, { h, rich }),
       h('div', { class: 'card' }, lb.math.formulas.map((f) => h('div', { class: 'formula' },
         h('div', { class: 'small muted' }, f.name),
         tex(f.latex, true),
