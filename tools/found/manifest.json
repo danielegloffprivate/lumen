@@ -4129,5 +4129,59 @@
 "area": "Einführung in die Psychologie",
 "text": "Unterschiede in Grundlegung und Vorgehensweise zwischen behavioristischem, psychoanalytischem, kognitivem und humanistischem Konzept zeigen",
 "out": "lumen/js/data/found/ef-pp/ef-pp-08.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-08",
+"area": "Texterklärung (schriftlich)",
+"text": "Zusätzliche, für das erweiterte Niveau spezifische Fragen zum Text beantworten und insgesamt mind. 430 Wörter schreiben",
+"out": "lumen/js/data/found/englisch/zweitsprache-08.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-09",
+"area": "Texterklärung (schriftlich)",
+"text": "Sich auf erweitertem Niveau sprachlich besonders differenziert und korrekt ausdrücken (höhere Ansprüche an den Ausdruck)",
+"out": "lumen/js/data/found/englisch/zweitsprache-09.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-20",
+"area": "Literaturprogramm",
+"text": "Mindestens 4 bedeutende Werke von 4 verschiedenen Autorinnen/Autoren vertieft kennen (mind. 2 Epochen und 2 Gattungen)",
+"out": "lumen/js/data/found/englisch/zweitsprache-20.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-21",
+"area": "Literaturprogramm",
+"text": "Auf erweitertem Niveau einen Gesamtumfang von mind. 500 Seiten (Romane, Essays, Theater) erreichen; Ausnahmen bei Gedichtsammlung oder älterer Literatur",
+"out": "lumen/js/data/found/englisch/zweitsprache-21.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-29",
+"area": "Mündliche Prüfung",
+"text": "Inhaltliche, stilistische und historische Aspekte des Textes erläutern und das Werk in Strömung und Epoche einordnen",
+"out": "lumen/js/data/found/englisch/zweitsprache-29.json"
+},
+{
+"option": "englisch",
+"subject": "Englisch",
+"lang": "English",
+"id": "zweitsprache-31",
+"area": "Mündliche Prüfung",
+"text": "Sich im Gespräch aktiv beteiligen, beschreiben und argumentieren",
+"out": "lumen/js/data/found/englisch/zweitsprache-31.json"
 }
 ]
