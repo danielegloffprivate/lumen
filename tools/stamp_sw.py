@@ -13,7 +13,7 @@ import sys
 SKIP_NAMES = {"sw.js", "README.md", ".DS_Store", "Thumbs.db"}
 SKIP_SUFFIXES = {".md", ".map"}
 # Only needed online (while generating), so not part of the offline download.
-SKIP_DIRS = ("vendor/pdfjs/", "js/data/found/")  # ready-made packs: fetched when switched on
+SKIP_DIRS = ("js/data/found/",)  # ready-made packs: stored in their own cache (readymade.js storeAllPacks)
 
 
 def main() -> int:

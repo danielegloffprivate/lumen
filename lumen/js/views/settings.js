@@ -1,6 +1,7 @@
 import { h, topbar, toast, confirmDialog } from '../core/ui.js';
 import { getSettings, setSettings, MODELS } from '../core/store.js';
 import { db, STORES, keyOf, isReadyMade } from '../core/db.js';
+import { packStore, onPackStore, storeAllPacks } from '../matura/readymade.js';
 import { mergeRecord } from '../sync/merge.js';
 import { testKey } from '../ai/claude.js';
 import { getUsage } from '../core/usage.js';
@@ -63,6 +64,7 @@ export default async function settingsView(root) {
   root.append(h('section', null,
     h('div', { class: 'section-title' }, 'App'),
     h('div', { class: 'card stack' },
+      offlineLine(),
       installPrompt ? h('button', { class: 'btn primary block', onclick: async () => { installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; render(); } }, '⤓ Install Lumen on this device') : h('div', { class: 'small muted' }, 'To install: use your browser’s “Install app” / “Add to Home Screen”. Once installed, everything you’ve added works offline.'),
       h('button', { class: 'btn block', onclick: async () => { await loadDemo(); } }, 'Add demo topic'),
       h('button', { class: 'btn block', onclick: async () => { await loadMathDemo(); } }, 'Add math demo (quadratische Gleichungen)'),
@@ -149,3 +151,24 @@ export async function restoreBackup(data) {
   return n;
 }
 const strip = (r) => { const { _dirty, _mtime, blob, ...rest } = r || {}; return rest; };
+
+// What's stored on this device: your data (IndexedDB) + every ready-made pack (storeAllPacks).
+function offlineLine() {
+  const el = h('div', { class: 'small muted' }, '…');
+  const show = async () => {
+    const st = packStore();
+    let used = '';
+    try { const e = await navigator.storage?.estimate?.(); if (e?.usage) used = ` · ${Math.round(e.usage / 1e6)} MB used`; } catch { /* ignore */ }
+    let persisted = false;
+    try { persisted = await navigator.storage?.persisted?.(); } catch { /* ignore */ }
+    const packs = !st.total ? 'the ready-made packs (checking…)'
+      : st.stored >= st.total ? `all ${st.total} ready-made packs ✓`
+        : st.running ? `the ready-made packs (storing… ${st.stored}/${st.total})`
+          : `${st.stored} of ${st.total} ready-made packs (the rest follow when you’re online)`;
+    el.textContent = `💾 Stored on this device: everything you add, your progress and ${packs}${used}. Lumen works without internet — only Claude (generating) and sync need a connection.${persisted ? '' : ' Your browser may clear stored data when space runs low; installing the app protects it.'}`;
+  };
+  show();
+  const off = onPackStore(() => { if (!el.isConnected) return off(); show(); });
+  storeAllPacks();
+  return el;
+}

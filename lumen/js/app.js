@@ -23,7 +23,7 @@ import oral from './views/oral.js';
 import { startAutoSync, onSyncedData } from './sync/service.js';
 import { toast } from './core/ui.js';
 import { purgeClaudeWritten } from './core/store.js';
-import { ensureAllReady } from './matura/readymade.js';
+import { ensureAllReady, storeAllPacks } from './matura/readymade.js';
 
 route('/', home);
 route('/matura/setup', maturaSetup);
@@ -52,7 +52,7 @@ if (/access_token=|type=signup|error_description=/.test(location.hash)) {
 purgeClaudeWritten().catch(() => 0).then(() => render());
 // Ready-made packs that are switched on: add missing ones, update outdated ones, move old copies to fixed ids.
 let readyTimer = null;
-const syncReady = () => { clearTimeout(readyTimer); readyTimer = setTimeout(() => ensureAllReady(), 1500); };
+const syncReady = () => { clearTimeout(readyTimer); readyTimer = setTimeout(() => { ensureAllReady().then(() => storeAllPacks()); }, 1500); };
 syncReady();
 
 setupUpdates();

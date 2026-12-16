@@ -1,9 +1,10 @@
 // Claude API access, straight from the browser with the user's own key.
-// The official SDK is loaded on demand (only needed while generating, i.e. online).
+// The official SDK ships with the app and is loaded on demand (the API itself needs a connection).
 import { getSettings } from '../core/store.js';
 import { recordUsage } from '../core/usage.js';
 
-const SDK_URL = 'https://esm.sh/@anthropic-ai/sdk@1.21.0'; // pinned: a new release can't change or break the app unnoticed
+// Stored with the app (esm.sh browser bundle of @anthropic-ai/sdk 1.21.0), so nothing loads from a CDN.
+const SDK_URL = new URL('../../vendor/anthropic/sdk.mjs', import.meta.url).href;
 // Models that support the server-side refusal fallback ("default" routing).
 const FALLBACK_MODELS = new Set(['claude-opus-5-5', 'claude-sonnet-5-5']);
 

@@ -11,6 +11,9 @@ Then open http://localhost:5174.
 ## Use it on your phone
 The GitHub workflow publishes this folder to GitHub Pages; see the README in the repository root.
 
+## Everything local
+All data lives on the device: topics, blocks, files and progress in IndexedDB, the app and its libraries in the offline cache (KaTeX, pdf.js and the Anthropic and Supabase SDKs are in `vendor/` — nothing loads from a CDN), every ready-made pack in the `packs` cache. Only generating with Claude and sync need a connection; sync is optional and never the only copy.
+
 ## Updates
 `sw.js` holds the offline file list and a version. The deploy workflow runs `tools/stamp_sw.py`, which refreshes the list and gives every deploy its own version. Installed apps then download the new version in the background and show an "Update" banner (`js/core/update.js`). Locally the version stays `lumen-dev`.
 
@@ -46,7 +49,7 @@ sw.js                 offline cache + updates (file list and version are generat
   - Fixed ids: topic `rm-<option>-<lz>`, blocks `…-1, -2…`. They never duplicate, and they are **local-only** (`isSynced` excludes `rm-` topics/blocks): every device rebuilds them from the app files; only progress, memory echoes and the switches sync. Packs imported by older versions (random ids) are moved to fixed ids once, with their progress.
   - Updates: when a pack's hash changes, it is re-imported under the same ids, so progress carries over.
   - Course maps `js/data/course/<option>.json` (level, prerequisites, minutes, frame-story intro/outro per Lernziel): give ready-made blocks their learning order, study-plan minutes and Mega Story lines without an API key (`readyCourses()` merged into `getCourses()`; a map Claude made with your key wins).
-  - Not in the offline precache (fetched on switch-on; offline it waits and retries on `online`).
+  - Stored on the device: `storeAllPacks()` keeps every pack (all subjects, switched on or not) in the cache `packs`, which app updates don't clear; `sw.js` serves `js/data/found/…?v=<hash>` from it, and only changed packs are fetched again. So any Lernziel can be switched on offline. Lumen also asks the browser to keep its storage (`navigator.storage.persist()`); Settings → App shows what's stored.
   - Made with `tools/found/` (brief, prompt template, manifest, `check_pack.py`, `build_index.py` — run it after editing packs) by Claude Code subagents: web search, best 1–3 sources per Lernziel, blocks only from those, own words.
 
 ## Precision and token use

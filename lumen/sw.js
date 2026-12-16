@@ -10,11 +10,15 @@
 
 const VERSION = 'lumen-dev'; // <build>
 const DEV = VERSION.endsWith('-dev');
+const PACKS = 'packs'; // ready-made packs (see readymade.js) — not versioned, never cleared by an update
 
 const SHELL = [
   // <files>
   './',
   './css/app.css',
+  './icons/icon-180.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
   './icons/icon.svg',
   './index.html',
   './js/ai/claude.js',
@@ -35,6 +39,18 @@ const SHELL = [
   './js/core/ui.js',
   './js/core/update.js',
   './js/core/usage.js',
+  './js/data/course/biologie.json',
+  './js/data/course/chemie.json',
+  './js/data/course/deutsch.json',
+  './js/data/course/ef-pp.json',
+  './js/data/course/englisch.json',
+  './js/data/course/franzoesisch.json',
+  './js/data/course/geographie.json',
+  './js/data/course/geschichte.json',
+  './js/data/course/mathematik.json',
+  './js/data/course/musik.json',
+  './js/data/course/physik.json',
+  './js/data/course/sf-physik-am.json',
   './js/data/demo-math.js',
   './js/data/demo.js',
   './js/data/found-index.json',
@@ -85,9 +101,11 @@ const SHELL = [
   './js/matura/ai.js',
   './js/matura/autosource.js',
   './js/matura/course.js',
+  './js/matura/estimate.js',
   './js/matura/mega.js',
   './js/matura/model.js',
   './js/matura/plan.js',
+  './js/matura/readymade.js',
   './js/sources/index.js',
   './js/sync/engine.js',
   './js/sync/merge.js',
@@ -115,6 +133,8 @@ const SHELL = [
   './js/views/topic.js',
   './js/views/trial.js',
   './manifest.webmanifest',
+  './vendor/anthropic/LICENSE',
+  './vendor/anthropic/sdk.mjs',
   './vendor/katex/LICENSE',
   './vendor/katex/fonts/KaTeX_AMS-Regular.woff2',
   './vendor/katex/fonts/KaTeX_Caligraphic-Bold.woff2',
@@ -138,6 +158,11 @@ const SHELL = [
   './vendor/katex/fonts/KaTeX_Typewriter-Regular.woff2',
   './vendor/katex/katex.min.css',
   './vendor/katex/katex.mjs',
+  './vendor/pdfjs/LICENSE',
+  './vendor/pdfjs/pdf.min.mjs',
+  './vendor/pdfjs/pdf.worker.min.mjs',
+  './vendor/supabase/LICENSE',
+  './vendor/supabase/supabase-js.mjs',
   // </files>
 ];
 
@@ -164,7 +189,20 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.hostname === 'api.anthropic.com') return; // never cache API traffic
   const sameOrigin = url.origin === self.location.origin;
-  if (!sameOrigin && url.hostname !== 'esm.sh') return;
+  if (!sameOrigin) return; // everything the app needs is stored with it (vendor/)
+
+  // Ready-made packs: their own cache (filled by storeAllPacks in readymade.js), kept across updates.
+  // The URL carries the pack's content hash (?v=…), so an exact match is always the right version.
+  if (url.pathname.includes('/js/data/found/')) {
+    e.respondWith(caches.open(PACKS).then(async (cache) => {
+      const hit = await cache.match(req);
+      if (hit) return hit;
+      const res = await fetch(req);
+      if (res.ok && url.search) cache.put(req, res.clone());
+      return res;
+    }));
+    return;
+  }
 
   e.respondWith(caches.open(VERSION).then(async (cache) => {
     const key = req.mode === 'navigate' ? './index.html' : req;
@@ -174,7 +212,7 @@ self.addEventListener('fetch', (e) => {
       return res;
     });
     // Released versions: app files are fixed per VERSION, so cache-first is correct and instant.
-    // Dev (local preview) and the SDK from esm.sh: serve cache, refresh in the background.
+    // Dev (local preview): serve cache, refresh in the background.
     if (cached && sameOrigin && !DEV) return cached;
     if (cached) { e.waitUntil(network().catch(() => {})); return cached; }
     return network().catch(() => (req.mode === 'navigate' ? cache.match('./index.html') : Response.error()));

@@ -1,7 +1,8 @@
 // Supabase as the sync server (your own free project). Loaded only when sync is set up and online.
 // Security: the "anon/publishable" key is meant to be public; row-level security in the database
 // (supabase/schema.sql) makes sure every account only ever sees its own rows and files.
-const SDK = 'https://esm.sh/@supabase/supabase-js@2.120.1'; // pinned exact version
+// Stored with the app (esm.sh browser bundle of @supabase/supabase-js 2.120.1), so nothing loads from a CDN.
+const SDK = new URL('../../vendor/supabase/supabase-js.mjs', import.meta.url).href;
 
 let cache = null; // { url, key, sb }
 

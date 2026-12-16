@@ -212,4 +212,49 @@ export function ensureAllReady() {
   return running;
 }
 // Offline earlier? Retry as soon as the connection is back.
-window.addEventListener('online', () => { state.clear(); emit(); ensureAllReady(); });
+window.addEventListener('online', () => { state.clear(); emit(); ensureAllReady(); storeAllPacks(); });
+
+// ---- Everything on the device ----
+// Every ready-made pack (all subjects, switched on or not) is kept in its own cache, PACK_CACHE, so you
+// can switch any Lernziel on without a connection. sw.js serves js/data/found/… from it; app updates
+// don't clear it (only packs whose content changed are fetched again, old copies are removed).
+export const PACK_CACHE = 'packs';
+const packUrl = (o, lz, hash) => new URL(`js/data/found/${o}/${lz}.json${hash ? `?v=${hash}` : ''}`, location.href).href;
+let storeRun = null;
+const storeListeners = new Set();
+let storeInfo = { total: 0, stored: 0, running: false };
+export const packStore = () => storeInfo;
+export const onPackStore = (fn) => { storeListeners.add(fn); return () => storeListeners.delete(fn); };
+const storeEmit = (patch) => { storeInfo = { ...storeInfo, ...patch }; storeListeners.forEach((fn) => { try { fn(storeInfo); } catch { /* ignore */ } }); };
+
+export function storeAllPacks() {
+  if (storeRun || !('caches' in window)) return storeRun;
+  storeRun = (async () => {
+    // Ask the browser not to clear Lumen's storage when space runs low (IndexedDB + caches).
+    try { await navigator.storage?.persist?.(); } catch { /* ignore */ }
+    const idx = await readyIndex();
+    const want = new Map();
+    for (const [o, lzs] of Object.entries(idx)) for (const [lz, hash] of Object.entries(lzs)) want.set(packUrl(o, lz, hash), true);
+    if (!want.size) return;
+    const cache = await caches.open(PACK_CACHE);
+    const have = new Set((await cache.keys()).map((r) => r.url));
+    for (const url of have) if (!want.has(url)) await cache.delete(url); // outdated versions
+    const missing = [...want.keys()].filter((u) => !have.has(u));
+    storeEmit({ total: want.size, stored: want.size - missing.length, running: missing.length > 0 });
+    let failed = 0;
+    const next = async () => {
+      for (let url; (url = missing.shift());) {
+        try {
+          const r = await fetch(url, { cache: 'no-store' });
+          if (!r.ok) throw new Error(r.status);
+          await cache.put(url, r);
+          storeEmit({ stored: storeInfo.stored + 1 });
+        } catch { failed++; }
+      }
+    };
+    await Promise.all(Array.from({ length: 6 }, next));
+    storeEmit({ running: false, failed });
+  })().catch(() => storeEmit({ running: false })).finally(() => { storeRun = null; });
+  return storeRun;
+}
+
