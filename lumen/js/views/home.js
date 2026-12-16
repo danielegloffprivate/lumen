@@ -141,19 +141,21 @@ async function todayCard(plan) {
   }
   const { today, pace } = plan;
   const ep = await episodeToday(plan);
-  const reached = today.done >= today.target;
+  // One number: what's left of today's Mega Story episode (daily minimum + 10 %, or the 5-minute / bonus size).
+  const reached = ep.state === 'complete' || !!ep.bonus;
+  const left = reached ? 0 : Math.max(0, ep.state === 'new' ? ep.goal : ep.goal - ep.progress);
   const p = PACE[pace.status] || PACE['on-track'];
   return h('section', null,
     h('div', { class: 'row spread' }, h('div', { class: 'section-title', style: { margin: 0 } }, 'Today'), h('a', { class: 'small', href: '#/plan' }, 'Full plan →')),
     h('div', { class: 'card hero stack', style: { marginTop: '.7rem' } },
       h('div', { class: 'row spread' },
-        h('b', null, reached ? 'Today’s goal reached ✓' : `${fmtMin(Math.max(0, today.target - today.done))} to go today`),
+        h('b', null, reached ? 'Today’s goal reached ✓' : `${fmtMin(left)} to go today`),
         h('span', { class: `chip ${p.cls}` }, p.label)),
-      bar(today.target ? today.done / today.target : 1, reached ? 'good' : ''),
-      h('div', { class: 'small muted' }, `${fmtMin(today.done)} of ${fmtMin(today.target)} · keeps you on course to finish ${plan.settings.bufferDays} days before your exam`),
+      bar(reached ? 1 : today.done / Math.max(1, today.done + left), reached ? 'good' : ''),
+      h('div', { class: 'small muted' }, `Your daily minimum + 10 % — keeps you on course to finish ${plan.settings.bufferDays} days before your exam`),
       h('a', { class: `btn ${ep.state === 'complete' ? '' : 'primary'} block`, href: '#/mega', style: { minHeight: '54px', fontSize: '1.05rem', marginTop: '.3rem' } },
-        ep.state === 'new' ? `▶ Mega Story — today’s episode (≈ ${fmtMin(ep.goal)})`
-          : ep.state === 'running' ? `▶ Continue Mega Story (${fmtMin(Math.max(0, ep.goal - ep.progress))} left${ep.mini || ep.bonus ? '' : ', incl. +10 %'})`
+        ep.state === 'new' ? (ep.bonus ? '▶ Mega Story — bonus episode' : '▶ Start today’s Mega Story episode')
+          : ep.state === 'running' ? '▶ Continue Mega Story'
             : '✓ Today’s episode done · bonus?'),
       today.tasks.length ? h('div', { class: 'small faint center' }, 'or pick a step yourself:') : null,
       today.tasks.length ? h('div', { class: 'stack', style: { marginTop: '.3rem' } }, today.tasks.map((t) => h('a', { class: 'row', href: t.href, style: { color: 'inherit', padding: '.55rem .7rem', borderRadius: '12px', background: 'var(--bg-2)', border: '1px solid var(--line)' } },
