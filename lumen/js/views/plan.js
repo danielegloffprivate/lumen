@@ -40,10 +40,9 @@ export default async function planView(root) {
   root.append(h('section', null, h('div', { class: 'section-title' }, 'What’s left'),
     h('div', { class: 'card small stack' },
       h('div', null, h('b', null, `${total.blocksLeft} blocks`), ` to finish (≈ ${fmtMin(total.minutes - total.openMinutes)})`),
-      total.openLz ? h('div', null, h('b', null, `${total.openLz} Lernziele`), ` without material yet (≈ ${fmtMin(total.openMinutes)}) — add material in those subjects so they become real blocks.`) : null,
-      h('div', { class: 'faint' }, total.estimatedLz
-        ? `Weighted by difficulty and size: Claude rates every block and every Lernziel when you upload material (${total.estimatedLz} of ${total.openLz} open Lernziele rated so far; subjects without uploads use ≈ ${DEFAULT_LZ_MIN} min per Lernziel). It re-calibrates with every upload.`
-        : `Rough estimate for now (≈ ${DEFAULT_LZ_MIN} min per Lernziel). As soon as you upload material for a subject, Claude rates the difficulty and size of every Lernziel and the plan re-calibrates.`))));
+      total.openLz ? h('div', null, h('b', null, `${total.openLz} Lernziele`), ` without blocks yet (≈ ${fmtMin(total.openMinutes)}) — switch on their ready-made blocks (or add material) in those subjects.`) : null,
+      h('div', { class: 'faint' }, `Estimated from what's in each block (reading, questions, exercises), weighted by its difficulty (1–5), plus time for reviews.${total.openLz > total.estimatedLz ? ` Lernziele without an estimate: ≈ ${DEFAULT_LZ_MIN} min.` : ''}`),
+      h('div', { class: 'faint' }, speedText(plan.speed)))));
 
   // Per Teilprüfung
   for (const part of activeParts) {
@@ -68,13 +67,21 @@ export default async function planView(root) {
               h('span', null, `${s.subject.emoji} ${s.subject.name}`),
               h('span', { class: 'small muted' }, s.minutes ? `≈ ${fmtMin(perDay)}/day` : '✓ done')),
             h('div', { class: 'small faint', style: { margin: '.2rem 0 .35rem' } },
-              s.minutes ? [s.blocksLeft ? `${s.blocksLeft} blocks left` : '', s.openLz ? `${s.openLz} Lernziele without material (≈ ${fmtMin(s.openMinutes)}${s.estimated ? ', rated by difficulty' : ', rough'})` : ''].filter(Boolean).join(' · ') : 'All Lernziele mastered'),
+              s.minutes ? [s.blocksLeft ? `${s.blocksLeft} blocks left` : '', s.openLz ? `${s.openLz} Lernziele without blocks (≈ ${fmtMin(s.openMinutes)})` : '', speedChip(s.pace)].filter(Boolean).join(' · ') : 'All Lernziele mastered'),
             bar(doneShare, doneShare >= 1 ? 'good' : ''));
         }))));
   }
 
   root.append(settingsCard(settings));
 }
+
+// Your measured speed (estimate.js): updated once a day from the blocks you finished.
+function speedText(sp) {
+  if (!sp?.blocks) return 'Your speed: not measured yet — after your first finished blocks, Lumen compares your real time with the estimate every day and adjusts the plan.';
+  const f = sp.global;
+  return `Your speed (updated today, from ${sp.blocks} finished block${sp.blocks === 1 ? '' : 's'}): ${Math.abs(f - 1) < 0.05 ? 'about as estimated' : f > 1 ? `you take about ${Math.round((f - 1) * 100)} % longer than estimated` : `you're about ${Math.round((1 - f) * 100)} % faster than estimated`} — the plan already counts with that, per subject.`;
+}
+const speedChip = (f) => (f && Math.abs(f - 1) >= 0.1 ? `your speed ×${f.toFixed(1)}` : '');
 
 // Encouraging, concrete wording: a daily target to aim for, never a scary far-away date.
 function paceText(pace, total, deadline) {

@@ -65,7 +65,8 @@ export async function episodeToday(plan) {
   if (!cur) {
     const remaining = plan.today.target - done;
     const bonus = remaining <= 0;
-    const goal = bonus ? BONUS_EPISODE : Math.max(MIN_EPISODE, roundUp5(remaining * EXTRA));
+    // Daily minimum + 10 %, minus what you already studied today outside the story.
+    const goal = bonus ? BONUS_EPISODE : Math.max(MIN_EPISODE, roundUp5(plan.today.target * EXTRA - done));
     return { state: 'new', n: m.episode + 1, goal, bonus, progress: 0, steps: 0 };
   }
   const progress = Math.max(0, done - cur.startDone);

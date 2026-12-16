@@ -124,7 +124,7 @@ export default async function megaView(root) {
         prev ? h('div', { class: 'stack', style: { gap: '.3rem' } },
           h('div', { class: 'small faint' }, 'Previously on the expedition…'),
           h('p', { class: 'narration cliff', style: { margin: 0 } }, rich(prev))) : null,
-        h('div', { class: 'small muted' }, ep.bonus ? 'You already reached today’s goal — this is an optional bonus episode.' : `≈ ${fmtMin(ep.goal)} today: today’s minimum from your study plan plus a little extra. It starts with a 60-second warm-up. Play until the bar is full — then you’ve done enough for today.`),
+        h('div', { class: 'small muted' }, ep.bonus ? 'You already reached today’s goal — this is an optional bonus episode.' : `≈ ${fmtMin(ep.goal)} today: today’s minimum from your study plan + 10 % (the plan is re-estimated every morning from your speed on finished blocks). It starts with a 60-second warm-up. Play until the bar is full — then you’ve done enough for today.`),
         bar(0));
     } else {
       card.append(

@@ -1,14 +1,17 @@
 // Study plan: how much to do per day/week so that every learning block is complete
 // `bufferDays` (default 10) before your exam — per Teilprüfung, since they have different dates.
 //
-// Workload in minutes:
-//   blocks — Claude's estimate per block (difficulty + time, made when you upload), minus what you've done;
-//   Lernziele without material — Claude's per-Lernziel estimate (made at every upload for the whole subject).
-// So uploads re-calibrate the plan, and hard/broad topics weigh more than easy/narrow ones.
+// Workload in minutes (see estimate.js):
+//   blocks — estimated from their content and difficulty, revision included, minus what you've done;
+//   Lernziele without blocks — the course map's estimate (same method, from the ready-made pack),
+//     else Claude's per-Lernziel estimate from your uploads;
+//   both × your speed in that subject, measured once a day on the blocks you finished.
 import { db } from '../core/db.js';
 import { blockDone, needsSecure, dayKey } from '../core/store.js';
 import { subjectState } from './model.js';
 import { orderBlocks, getCourses } from './course.js';
+import { blockParts, REVIEW, getSpeed } from './estimate.js';
+import { courseFile } from './readymade.js';
 
 export const MIN = { scene: 2, read: 3, exam: 8, secure: 10, newBlock: 25, addMaterial: 10 };
 export const DEFAULT_PLAN = { bufferDays: 10, studyDays: 6 };
@@ -24,27 +27,18 @@ export const DEFAULT_LZ_MIN = 20; // per Lernziel, only until Claude has estimat
 
 /**
  * What's left in one block, and the next concrete step.
- * With Claude's estimate (lb.effort: difficulty + minutes, made at upload) the remaining work is that
- * estimate minus what you've done; older blocks without one fall back to fixed per-part minutes.
+ * `minutes` (for the plan) includes revision and your speed; a step's `min` is just that step at your speed.
  */
-export function blockWork(lb, p = {}) {
+export function blockWork(lb, p = {}, speed = 1) {
   if (blockDone(p, lb)) return null;
   const scenes = lb.story?.scenes?.length || 0;
   const left = Math.max(0, scenes - (p.storyDone ? scenes : p.storyStep || 0));
   const secure = needsSecure(lb);
-  let storyMin, examMin, secureMin;
-  if (lb.effort?.minutes) {
-    const T = lb.effort.minutes;
-    const [ws, we, wm] = secure ? [0.5, 0.2, 0.3] : [0.7, 0.3, 0];
-    storyMin = scenes ? T * ws * (left / scenes) : (p.storyDone ? 0 : T * ws);
-    examMin = T * we;
-    secureMin = T * wm;
-  } else {
-    storyMin = (p.storyStep ? 0 : MIN.read) + left * MIN.scene;
-    examMin = MIN.exam;
-    secureMin = MIN.secure;
-  }
-  const minutes = storyMin + (p.examPassed ? 0 : examMin) + (secure && !p.mathSecure ? secureMin : 0);
+  const part = blockParts(lb);
+  const storyMin = (scenes ? part.story * (left / scenes) : (p.storyDone ? 0 : part.story)) * speed;
+  const examMin = part.exam * speed;
+  const secureMin = part.secure * speed;
+  const minutes = (storyMin + (p.examPassed ? 0 : examMin) + (secure && !p.mathSecure ? secureMin : 0)) * REVIEW;
   const r = (m) => Math.max(2, Math.round(m));
   let step;
   if (!p.storyDone) step = { kind: 'story', label: p.storyStep ? `Continue the story (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story', href: `#/story/${lb.id}`, min: r(storyMin) };
@@ -96,45 +90,49 @@ export async function computePlan({ config, subjects, prog, activity }) {
   const now = Date.now();
   const deferred = new Set(Object.entries(mega?.value?.deferred || {}).filter(([, until]) => until > now).map(([id]) => id));
 
-  const out = [];
+  const states = [];
   for (const subject of subjects) {
-    let st;
-    try { st = await subjectState(subject, prog); } catch { continue; }
+    try { states.push({ subject, st: await subjectState(subject, prog) }); } catch { /* skip */ }
+  }
+  const speed = await getSpeed(states.map(({ subject, st }) => ({ slot: subject.slot, blocks: st.blocks })), prog, activity);
+
+  const out = [];
+  for (const { subject, st } of states) {
+    const pace = speed.subjects[subject.slot]?.factor || speed.global || 1;
     // Work through material in the order you added it, blocks in their topic order.
     // Learning order: easiest first, but never before the blocks it builds on (see course.js).
     const blocks = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
     let minutes = 0, blocksLeft = 0, next = null, firstDeferred = null;
     for (const b of blocks) {
-      const w = blockWork(b, prog.get(b.id));
+      const w = blockWork(b, prog.get(b.id), pace);
       if (!w) continue;
       minutes += w.minutes; blocksLeft++;
       if (deferred.has(b.id)) { firstDeferred ||= { ...w.step, block: b }; continue; }
       if (!next) next = { ...w.step, block: b };
     }
     next ||= firstDeferred; // everything left is skipped: then the skipped one after all
-    // Lernziele without (enough) material: Claude's estimate for each one — difficulty and size, not just a count.
-    // Fallbacks: what your blocks in this subject took per Lernziel, else the average of all estimates, else a default.
+    // Lernziele without (enough) material: the course map's estimate (content × difficulty × revision of the
+    // ready-made pack), else Claude's from your uploads; fallbacks: the average of those, else a default.
     const openLz = st.missing + st.partial;
     const tagged = st.blocks.filter((b) => b.lernziele?.length);
     const lzPerBlock = tagged.length ? Math.max(1, tagged.reduce((s, b) => s + b.lernziele.length, 0) / tagged.length) : 3;
     const newBlocks = Math.ceil(openLz / lzPerBlock);
     // Each subject only learns from its OWN ratings — maths being hard says nothing about Geschichte.
-    const est = allEstimates[subject.slot] || {};
-    const estVals = Object.values(est);
-    const withEffort = tagged.filter((b) => b.effort?.minutes);
-    const perLzFromBlocks = withEffort.length ? withEffort.reduce((s, b) => s + b.effort.minutes, 0) / withEffort.reduce((s, b) => s + b.lernziele.length, 0) : null;
-    const fallback = estVals.length ? estVals.reduce((s, e) => s + e.minutes, 0) / estVals.length : perLzFromBlocks || DEFAULT_LZ_MIN;
+    const est = { ...(allEstimates[subject.slot] || {}) };
+    for (const [id, c] of Object.entries((await courseFile(subject.optionId).catch(() => null))?.lz || {})) if (c.minutes > 0) est[id] = c;
+    const estVals = Object.values(est).filter((e) => e.minutes > 0);
+    const fallback = estVals.length ? estVals.reduce((s, e) => s + e.minutes, 0) / estVals.length : DEFAULT_LZ_MIN;
     let openMinutes = 0, estimated = 0;
     for (const lz of st.items) {
       if (lz.status === 'covered') continue;
       const e = est[lz.id];
-      if (e) estimated++;
-      openMinutes += (e ? e.minutes : fallback) * (lz.status === 'partial' ? 0.5 : 1);
+      if (e?.minutes) estimated++;
+      openMinutes += (e?.minutes || fallback) * (lz.status === 'partial' ? 0.5 : 1) * pace;
     }
     minutes += openMinutes;
     const pi = partInfo[subject.part];
     pi.minutes += minutes;
-    out.push({ subject, st, part: subject.part, minutes, openMinutes, blocksLeft, newBlocks, openLz, estimated, next, deadline: pi.deadline, urgency: minutes / Math.max(1, pi.studyDaysLeft) });
+    out.push({ subject, st, part: subject.part, minutes, openMinutes, pace, blocksLeft, newBlocks, openLz, estimated, next, deadline: pi.deadline, urgency: minutes / Math.max(1, pi.studyDaysLeft) });
   }
 
   // Per day: each Teilprüfung spreads its own remaining work over its own study days.
@@ -183,7 +181,7 @@ export async function computePlan({ config, subjects, prog, activity }) {
     : avgPerDay >= perDay * 0.9 ? 'on-track' : avgPerDay >= perDay * 0.6 ? 'slightly-behind' : 'behind';
   const finishDate = avgPerDay > 0 ? addDays(today, Math.ceil(total.minutes / (avgPerDay))) : null;
 
-  return { ready: true, settings, parts, subjects: out, total, today: { target, done, tasks }, pace: { avgPerDay, status, finishDate }, overdue };
+  return { ready: true, settings, parts, subjects: out, total, today: { target, done, tasks }, pace: { avgPerDay, status, finishDate }, speed, overdue };
 }
 
 export const fmtMin = (m) => {

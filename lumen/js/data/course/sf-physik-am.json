@@ -8,7 +8,7 @@
     "sf-physik-am-08",
     "sf-physik-am-10"
    ],
-   "minutes": 70,
+   "minutes": 79,
    "intro": "In a quiet tower room, something moves back and forth without rest. Pim stares, hypnotised. Mira lowers her voice: \"Count with it.\"",
    "outro": "The tower room appears on the map in steady strokes. Mira says the whole laboratory keeps this rhythm."
   },
@@ -18,7 +18,7 @@
     "sf-physik-am-01",
     "sf-physik-am-28"
    ],
-   "minutes": 90,
+   "minutes": 116,
    "intro": "Back in the tower, the restless motion is slowing, and then something pushes it again. Pim looks worried. Mira leans in: \"Listen to what drives it.\"",
    "outro": "The tower room gains a second floor on the map. Pim keeps a hand on the railing, just in case."
   },
@@ -27,7 +27,7 @@
    "after": [
     "sf-physik-am-04"
    ],
-   "minutes": 35,
+   "minutes": 41,
    "intro": "A cart rattles past the corridor, its whistle changing as it goes. Pim spins around. Mira raises an eyebrow: \"Did you hear that?\"",
    "outro": "The rattling track is inked in. Pim keeps whistling as he walks, listening to himself very closely."
   },
@@ -36,7 +36,7 @@
    "after": [
     "sf-physik-am-01"
    ],
-   "minutes": 70,
+   "minutes": 79,
    "intro": "From the tower, a ripple runs out across the laboratory floor. Pim chases it down the corridor. Mira follows, map under her arm.",
    "outro": "The corridor where Pim chased the ripple is inked in. It branches in more directions than you expected."
   },
@@ -45,7 +45,7 @@
    "after": [
     "sf-physik-am-04"
    ],
-   "minutes": 120,
+   "minutes": 137,
    "intro": "Two corridors meet in a bright hall where ripples cross and tangle. Pim stands in the middle, confused. Mira opens her map wide.",
    "outro": "The crossing hall is drawn onto the map in layered lines. Pim says it looks like a woven blanket."
   },
@@ -54,7 +54,7 @@
    "after": [
     "sf-physik-am-04"
    ],
-   "minutes": 80,
+   "minutes": 95,
    "intro": "A narrow gap in an old wall leads somewhere unexpected. Pim squeezes his hand through. Mira watches closely: \"Look how it spreads.\"",
    "outro": "The gap in the wall appears on the map. Beyond it, Mira sketches a faint outline she won't explain yet."
   },
@@ -63,14 +63,14 @@
    "after": [
     "sf-physik-am-08"
    ],
-   "minutes": 70,
+   "minutes": 119,
    "intro": "Two carts stand on a narrow track in the lower hall. Pim gives one a shove before anyone can stop him. Mira sighs and starts sketching.",
    "outro": "The lower hall is inked in. Pim promises not to push anything else today. Nobody believes him."
   },
   "sf-physik-am-08": {
    "level": 2,
    "after": [],
-   "minutes": 70,
+   "minutes": 80,
    "intro": "On the laboratory's upper terrace, Pim throws a pebble over the railing and watches it vanish. Mira opens a fresh page. \"Watch carefully. Then we draw.\"",
    "outro": "The terrace takes shape on the map. Pim is already eyeing the heavy instruments in the next hall."
   },
@@ -80,14 +80,14 @@
     "sf-physik-am-08",
     "sf-physik-am-16"
    ],
-   "minutes": 80,
+   "minutes": 90,
    "intro": "Pim tries to lift a crate up the laboratory stairs and gives up halfway. Mira sits on a step. \"Every climb has a price. Let's count it.\"",
    "outro": "The staircase appears on the map, every step drawn. Pim swears the crate is lighter now."
   },
   "sf-physik-am-10": {
    "level": 2,
    "after": [],
-   "minutes": 70,
+   "minutes": 80,
    "intro": "A great iron beam rests on a single pin in the workshop. Pim wants to climb it. Mira holds him back and hands you her notebook instead.",
    "outro": "The workshop is inked in, beam and all. Pim finally gets his climb, carefully, with Mira watching."
   },
@@ -97,7 +97,7 @@
     "sf-physik-am-10",
     "sf-physik-am-08"
    ],
-   "minutes": 90,
+   "minutes": 117,
    "intro": "In the observatory dome, a huge wheel turns slowly above a model of the heavens. Pim gapes. Mira unrolls a larger sheet than usual.",
    "outro": "The observatory joins the map, its wheel drawn mid-turn. Mira murmurs that the Keeper often comes up here."
   },
@@ -106,7 +106,7 @@
    "after": [
     "sf-physik-am-11"
    ],
-   "minutes": 45,
+   "minutes": 60,
    "intro": "The observatory wheel spins faster now. Pim tries to tilt it and is nearly carried along. Mira catches his sleeve and laughs.",
    "outro": "Mira adds an arrow to the observatory on the map. Pim keeps his sleeves rolled up from now on."
   },
@@ -115,7 +115,7 @@
    "after": [
     "sf-physik-am-07"
    ],
-   "minutes": 40,
+   "minutes": 44,
    "intro": "A sealed flask on a high shelf seems to tremble. Pim presses his ear to it. Mira says: \"Imagine what you cannot see.\"",
    "outro": "The flask shelf is inked in. Pim keeps glancing back at it, half expecting it to whisper."
   },
@@ -124,7 +124,7 @@
    "after": [
     "sf-physik-am-13"
    ],
-   "minutes": 80,
+   "minutes": 94,
    "intro": "A grand old engine sleeps in the boiler room. Pim pats it like a horse. Mira says: \"It follows rules older than this laboratory.\"",
    "outro": "The boiler room joins the map. Pim leaves the engine a polite goodbye, just in case it listens."
   },
@@ -133,14 +133,14 @@
    "after": [
     "sf-physik-am-14"
    ],
-   "minutes": 40,
+   "minutes": 44,
    "intro": "Beside the sleeping engine stands its strange cousin, cold to the touch. Pim shivers. Mira says: \"Same rules. Different purpose.\"",
    "outro": "The engine's cousin is inked in next to the boiler room. Pim warms his hands, glad to move on."
   },
   "sf-physik-am-16": {
    "level": 3,
    "after": [],
-   "minutes": 40,
+   "minutes": 43,
    "intro": "A sealed glass chamber crackles faintly. Pim's hair stands up when he leans close. Mira keeps her distance and opens a blank page.",
    "outro": "The glass chamber is drawn onto the map. Pim's hair still refuses to lie flat."
   },
@@ -150,7 +150,7 @@
     "sf-physik-am-16",
     "sf-physik-am-30"
    ],
-   "minutes": 90,
+   "minutes": 111,
    "intro": "In the glass chamber, a small device fills and empties like a breathing lung. Pim holds his breath with it. Mira times it on her watch.",
    "outro": "The breathing device joins the map. Pim finally lets out his breath, a little dizzy."
   },
@@ -159,7 +159,7 @@
    "after": [
     "sf-physik-am-16"
    ],
-   "minutes": 40,
+   "minutes": 43,
    "intro": "Coils of copper wind around the pillars of the next hall. Pim tries to follow one with his finger and gets lost. Mira hands you the map.",
    "outro": "The copper hall is inked in, coil by coil. Pim's finger is still tracing loops in the air."
   },
@@ -170,7 +170,7 @@
     "sf-physik-am-16",
     "sf-physik-am-18"
    ],
-   "minutes": 135,
+   "minutes": 169,
    "intro": "Tiny sparks race through the copper hall, bending in curious arcs. Pim ducks as one zips by. Mira sketches their paths without looking up.",
    "outro": "The sparks' arcs are inked into the copper hall. Pim is convinced one of them winked at him."
   },
@@ -179,7 +179,7 @@
    "after": [
     "sf-physik-am-18"
    ],
-   "minutes": 45,
+   "minutes": 54,
    "intro": "A loop of wire in the copper hall twitches whenever Pim waves his hand nearby. He does it again and again. Mira lets him, smiling, then turns to you.",
    "outro": "The twitching loop is drawn onto the map. Mira notes the copper hall is nearly complete now."
   },
@@ -188,7 +188,7 @@
    "after": [
     "sf-physik-am-08"
    ],
-   "minutes": 80,
+   "minutes": 93,
    "intro": "At the end of a long gallery, a clock seems to run differently than yours. Pim compares them, puzzled. Mira says nothing, just writes.",
    "outro": "The long gallery is drawn onto the map, strangely stretched. Pim checks his watch twice on the way out."
   },
@@ -197,7 +197,7 @@
    "after": [
     "sf-physik-am-21"
    ],
-   "minutes": 45,
+   "minutes": 59,
    "intro": "Deeper in the long gallery, a heavy scale balances things you cannot see. Pim stares. Mira whispers: \"This is where the gallery gets serious.\"",
    "outro": "The scale is inked at the gallery's far end. Mira hints that the Keeper's own rooms lie just beyond."
   },
@@ -206,7 +206,7 @@
    "after": [
     "sf-physik-am-13"
    ],
-   "minutes": 40,
+   "minutes": 43,
    "intro": "A furnace glows behind a thick window. Pim watches its colour change as it heats. Mira sits beside him, notebook on her knees.",
    "outro": "The furnace room joins the map in warm strokes. Pim says it's the cosiest room in the laboratory."
   },
@@ -215,7 +215,7 @@
    "after": [
     "sf-physik-am-04"
    ],
-   "minutes": 40,
+   "minutes": 46,
    "intro": "In a darkened room, a single lamp flickers in tiny bursts. Pim counts them on his fingers. Mira waits in silence.",
    "outro": "The dark room appears on the map as a small bright square. Pim insists on drawing the lamp himself."
   },
@@ -225,7 +225,7 @@
     "sf-physik-am-24",
     "sf-physik-am-05"
    ],
-   "minutes": 90,
+   "minutes": 114,
    "intro": "In the dark room, the lamp's bursts and the crossing ripples seem to meet. Pim frowns. \"Which one is it?\" Mira only answers: \"Look again.\"",
    "outro": "The meeting point is inked onto the map with a question mark. Pim says he likes rooms that argue with themselves."
   },
@@ -234,7 +234,7 @@
    "after": [
     "sf-physik-am-24"
    ],
-   "minutes": 45,
+   "minutes": 53,
    "intro": "A tall cabinet holds glass tubes that glow in thin, separate stripes. Pim counts them carefully. Mira opens her widest page yet.",
    "outro": "The cabinet of stripes appears on the map. The Keeper's door, high above, now shows a thin line of light."
   },
@@ -243,14 +243,14 @@
    "after": [
     "sf-physik-am-22"
    ],
-   "minutes": 45,
+   "minutes": 55,
    "intro": "The Keeper's own room lies at the very top. Its centre is guarded, heavy, silent. Pim steps behind you. Mira bows her head and opens the map.",
    "outro": "The last blank space of the Summit Laboratory is inked in. The Keeper raises the seal, and Pim cannot stop smiling."
   },
   "sf-physik-am-28": {
    "level": 2,
    "after": [],
-   "minutes": 35,
+   "minutes": 40,
    "intro": "A tall door marked with curling symbols stands half open. Pim hesitates. Mira steps through first. \"Questions before answers,\" she says quietly.",
    "outro": "Mira draws the doorway onto the map and pauses. Behind it, many more doors wait in a long row."
   },
@@ -259,7 +259,7 @@
    "after": [
     "sf-physik-am-28"
    ],
-   "minutes": 35,
+   "minutes": 37,
    "intro": "Back at the door of symbols, the Keeper leaves you a sealed envelope. Pim shakes it. Mira says: \"Open it. Then check it twice.\"",
    "outro": "Mira draws a small checkmark beside the doorway. The Keeper, somewhere above, seems to have noticed."
   },
@@ -268,7 +268,7 @@
    "after": [
     "sf-physik-am-29"
    ],
-   "minutes": 45,
+   "minutes": 58,
    "intro": "The Keeper leads you to a deeper room behind the door of symbols. Pim whispers, \"This one's harder, isn't it?\" Mira only squeezes your shoulder.",
    "outro": "A deep chamber is inked in behind the symbol door. The Keeper gives you the smallest nod."
   },
@@ -277,7 +277,7 @@
    "after": [
     "sf-physik-am-33"
    ],
-   "minutes": 40,
+   "minutes": 46,
    "intro": "Pim wants to cross the arrow field in one leap. Mira shakes her head. \"Small steps,\" she says, \"and know why you take each one.\"",
    "outro": "A dotted path crosses the arrow field on the map. Pim walks it twice, just to be sure."
   },
@@ -286,7 +286,7 @@
    "after": [
     "sf-physik-am-30"
    ],
-   "minutes": 45,
+   "minutes": 54,
    "intro": "The Keeper hands you a blank page and a real problem from the laboratory. Pim peers over your shoulder. \"You build the question yourself this time?\"",
    "outro": "Mira inks a workroom where your own models will be kept. The Keeper takes the page without a word."
   },
@@ -295,7 +295,7 @@
    "after": [
     "sf-physik-am-28"
    ],
-   "minutes": 40,
+   "minutes": 47,
    "intro": "Behind the door of symbols lies a field of tiny arrows painted on the floor. Pim tries to follow them all at once. Mira hands you a pencil.",
    "outro": "Mira copies the arrow field onto the map in delicate strokes. Pim calls it the prettiest room so far."
   },
@@ -304,14 +304,14 @@
    "after": [
     "sf-physik-am-32"
    ],
-   "minutes": 40,
+   "minutes": 43,
    "intro": "Your model returns a number. Pim cheers. Mira raises a finger: \"Wait. What does it mean out there, beyond the page?\"",
    "outro": "Mira draws a window in the workroom, looking out. Pim says he finally understands what the window is for."
   },
   "sf-physik-am-35": {
    "level": 1,
    "after": [],
-   "minutes": 30,
+   "minutes": 33,
    "intro": "Pim drags you towards a cabinet stuffed with ledgers. \"Who chose these pages?\" he whispers. Mira only nods at the blank square on her map.",
    "outro": "Mira inks a narrow corridor onto the map. Beyond it, Pim spots a room full of humming counters."
   },
@@ -320,7 +320,7 @@
    "after": [
     "sf-physik-am-35"
    ],
-   "minutes": 35,
+   "minutes": 36,
    "intro": "The counters in the next room spit out long strips of paper. Pim is buried in them. Mira laughs softly: \"Let's make them speak.\"",
    "outro": "The counter room joins the map. Pim folds the paper strips into neat stacks, proud of the order."
   },
@@ -329,7 +329,7 @@
    "after": [
     "sf-physik-am-36"
    ],
-   "minutes": 35,
+   "minutes": 39,
    "intro": "In the counter room, pairs of numbers hang from the ceiling on strings. Pim ducks under them. \"Do they belong together?\" he wonders aloud.",
    "outro": "The hanging pairs are drawn onto the map. Mira hints that one straight thread still runs through them."
   },
@@ -338,7 +338,7 @@
    "after": [
     "sf-physik-am-37"
    ],
-   "minutes": 40,
+   "minutes": 43,
    "intro": "Among the hanging pairs, Pim finds a single taut thread. \"Who put it there?\" he asks. Mira smiles: \"Someone who measured carefully.\"",
    "outro": "The thread is inked across the counter room. Mira says the Keeper values careful measuring above all."
   },
@@ -347,14 +347,14 @@
    "after": [
     "sf-physik-am-36"
    ],
-   "minutes": 45,
+   "minutes": 54,
    "intro": "A crate of sealed questionnaires arrives at the counter room. Pim wants to open them all. Mira says a handful might tell you enough — if you're careful.",
    "outro": "The crate corner is inked in. Mira writes a small note beside it about trusting, but not too much."
   },
   "sf-physik-am-40": {
    "level": 1,
    "after": [],
-   "minutes": 60,
+   "minutes": 65,
    "intro": "In a side room, an old brass ledger lies open. Pim taps it nervously. Mira smiles: \"Patience builds things here. Let's see how.\"",
    "outro": "The ledger room appears on the map in fine lines. Pim swears the brass gleams a little brighter now."
   },
@@ -363,7 +363,7 @@
    "after": [
     "sf-physik-am-40"
    ],
-   "minutes": 80,
+   "minutes": 92,
    "intro": "The brass ledger has a second volume, thicker and older. Pim heaves it onto the table. Mira opens it to a page of plans.",
    "outro": "Mira inks the ledger room's back office. Pim has started planning how to pay back a borrowed sandwich."
   },
@@ -372,7 +372,7 @@
    "after": [
     "sf-physik-am-40"
    ],
-   "minutes": 80,
+   "minutes": 91,
    "intro": "Behind the ledger room hangs a heavy black book of tables. Pim goes quiet. Mira's voice softens: \"Even serious things can be calculated calmly.\"",
    "outro": "The black book's alcove is on the map now. Pim exhales, a little relieved, a little impressed."
   },
@@ -382,14 +382,14 @@
     "sf-physik-am-36",
     "sf-physik-am-40"
    ],
-   "minutes": 80,
+   "minutes": 91,
    "intro": "A noisy ticker in the ledger room never stops printing. Pim tries to read along and gets dizzy. Mira pulls up a chair for you.",
    "outro": "The ticker corner joins the map. Pim still taps along to its rhythm, more calmly now."
   },
   "sf-physik-am-44": {
    "level": 2,
    "after": [],
-   "minutes": 35,
+   "minutes": 39,
    "intro": "A dusty calculating table waits by the window. Mira wipes it clean with her sleeve. \"Old tools,\" she says, \"still the sharpest ones.\"",
    "outro": "Another small room appears on the map. Pim has started copying your steps into his own notebook."
   },
@@ -398,28 +398,28 @@
    "after": [
     "sf-physik-am-44"
    ],
-   "minutes": 80,
+   "minutes": 89,
    "intro": "A riddle carved into a stone table has no obvious answer. Pim guesses wildly. Mira suggests a quieter way: closer and closer, step by step.",
    "outro": "The stone table is drawn onto the map. Pim admits that guessing wildly was less fun than getting it right."
   },
   "sf-physik-am-46": {
    "level": 1,
    "after": [],
-   "minutes": 30,
+   "minutes": 34,
    "intro": "The Summit Laboratory hums behind a heavy door. Mira sets down her pen. \"We start small,\" she says. \"One clean step, then the next.\"",
    "outro": "A first corner of the laboratory map turns dark with ink, and Pim grins as if he did it himself."
   },
   "sf-physik-am-47": {
    "level": 2,
    "after": [],
-   "minutes": 35,
+   "minutes": 37,
    "intro": "Pim finds a box of unequal shares, all labelled in faded handwriting. \"How do you split this fairly?\" he asks. Mira points at you.",
    "outro": "Mira inks a little alcove beside the calculating room. Pim declares himself the laboratory's official fair-sharer."
   },
   "sf-physik-am-48": {
    "level": 2,
    "after": [],
-   "minutes": 35,
+   "minutes": 37,
    "intro": "A chalkboard covered in tangled rows blocks the next passage. Pim groans. Mira picks up the chalk and offers it to you.",
    "outro": "The passage behind the chalkboard opens on the map. Somewhere further in, a locked chamber of rules waits."
   },
@@ -428,7 +428,7 @@
    "after": [
     "sf-physik-am-48"
    ],
-   "minutes": 45,
+   "minutes": 54,
    "intro": "The locked chamber of rules opens at last. Inside, walls of conditions close in from every side. Pim looks at you. \"Where's the best spot?\"",
    "outro": "The chamber of rules is inked in, every wall in place. Pim declares the best spot is right next to you."
   }

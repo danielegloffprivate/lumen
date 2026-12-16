@@ -5,7 +5,7 @@
   "mathematik-01": {
    "level": 1,
    "after": [],
-   "minutes": 90,
+   "minutes": 95,
    "intro": "Mira unrolls a blank sheet at the Citadel's lowest gate. \"Every tower here stands on this stone,\" she says. Pim sharpens a pencil far too eagerly.",
    "outro": "The first corner of the map turns dark with ink. Pim grins: \"That was the door. Now the stairs.\""
   },
@@ -14,7 +14,7 @@
    "after": [
     "mathematik-01"
    ],
-   "minutes": 70,
+   "minutes": 79,
    "intro": "Behind the gate a stairway curls upward. Mira stops at the first landing and taps an empty square on her map. \"This one opens many doors later.\"",
    "outro": "Mira inks the landing in one steady line. Pim counts the doors above and whistles quietly."
   },
@@ -23,7 +23,7 @@
    "after": [
     "mathematik-02"
    ],
-   "minutes": 70,
+   "minutes": 75,
    "intro": "A narrow passage splits into two. Pim hesitates. \"Which way?\" Mira only smiles and hands you the pencil.",
    "outro": "Both passages appear on the map now. Pim admits he would have picked the wrong one."
   },
@@ -32,7 +32,7 @@
    "after": [
     "mathematik-02"
    ],
-   "minutes": 40,
+   "minutes": 141,
    "intro": "A room full of masks. Things here look stranger than they are, Mira murmurs. Pim nervously tries one on.",
    "outro": "Mira draws the masked room with a small knowing mark. Somewhere further up, a heavier door waits."
   },
@@ -42,7 +42,7 @@
     "mathematik-02",
     "mathematik-04"
    ],
-   "minutes": 40,
+   "minutes": 47,
    "intro": "The heavy door. It does not open in one push. Mira sits down on the step. \"We take it apart, piece by piece.\"",
    "outro": "The door swings open and Mira inks it with care. Pim pats the frame like an old friend."
   },
@@ -51,7 +51,7 @@
    "after": [
     "mathematik-01"
    ],
-   "minutes": 35,
+   "minutes": 121,
    "intro": "A courtyard with no walls, only open ground in every direction. Pim frowns. \"Where does it end?\" \"Find out,\" says Mira.",
    "outro": "The courtyard takes shape on the map, its edges finally drawn. The lower Citadel is almost complete."
   },
@@ -60,7 +60,7 @@
    "after": [
     "mathematik-01"
    ],
-   "minutes": 60,
+   "minutes": 63,
    "intro": "The Hall of Paths. Lines run across the floor like threads of light. Mira pauses. \"Learn to read them before you walk them.\"",
    "outro": "Mira traces the first threads onto her map. Pim keeps glancing at the hall's darker, curving corners."
   },
@@ -69,7 +69,7 @@
    "after": [
     "mathematik-16"
    ],
-   "minutes": 70,
+   "minutes": 77,
    "intro": "Deeper in the hall, the threads begin to bend and climb. Pim reaches out to touch one. Mira gently pulls his hand back.",
    "outro": "New curves glow on the map. Pim swears one of them winked at him."
   },
@@ -79,14 +79,14 @@
     "mathematik-16",
     "mathematik-17"
    ],
-   "minutes": 70,
+   "minutes": 77,
    "intro": "A gallery of mirrors. Every thread you know reappears, shifted, flipped, stretched. Pim waves at his reflection and it waves back late.",
    "outro": "Mira copies the gallery onto the map, mirror by mirror. Pim is still waving at himself."
   },
   "mathematik-55": {
    "level": 1,
    "after": [],
-   "minutes": 60,
+   "minutes": 62,
    "intro": "A tower of triangles rises in the east wing. Mira squints at its corners. \"Old builders measured the whole Citadel from here.\"",
    "outro": "The tower's base is inked. Pim looks up at the spiral above and swallows."
   },
@@ -95,7 +95,7 @@
    "after": [
     "mathematik-55"
    ],
-   "minutes": 35,
+   "minutes": 42,
    "intro": "At the tower's heart turns a great wheel, slow and silent. Mira watches it for a long time before she speaks. \"Follow it around.\"",
    "outro": "One full turn of the wheel is on the map now. Pim feels dizzy, but happy."
   },
@@ -104,7 +104,7 @@
    "after": [
     "mathematik-56"
    ],
-   "minutes": 70,
+   "minutes": 78,
    "intro": "Small chambers circle the wheel, each one an echo of another. Pim keeps confusing them. Mira does not seem to mind.",
    "outro": "The echoing chambers find their places on the map. Pim finally stops getting lost in them."
   },
@@ -113,7 +113,7 @@
    "after": [
     "mathematik-57"
    ],
-   "minutes": 40,
+   "minutes": 48,
    "intro": "A sealed chamber where two passages join into one. Mira brushes dust off an old inscription and steps back for you to read it.",
    "outro": "Mira inks the joined passages with a satisfied nod. Pim copies the inscription into his notebook, badly."
   },
@@ -122,7 +122,7 @@
    "after": [
     "mathematik-57"
    ],
-   "minutes": 80,
+   "minutes": 89,
    "intro": "The wheel hides keys in its turning. Mira says the same answer comes back again and again, if you know where to look.",
    "outro": "The keys are marked on the map. Pim jingles an imaginary ring of them all the way upstairs."
   },
@@ -132,14 +132,14 @@
     "mathematik-55",
     "mathematik-56"
    ],
-   "minutes": 80,
+   "minutes": 91,
    "intro": "The tower's top floor: triangles without a right corner, tilted and stubborn. Pim mutters that they look rude. Mira laughs, briefly.",
    "outro": "The tower is fully drawn. From its window you glimpse the Citadel's arrows and far wings."
   },
   "mathematik-96": {
    "level": 1,
    "after": [],
-   "minutes": 30,
+   "minutes": 32,
    "intro": "The Counting House sits in a quiet side street. Crowds of figures stand in its yard. Mira opens a fresh page. \"Look before you judge.\"",
    "outro": "The Counting House yard is mapped. Pim has started counting the pigeons, too."
   },
@@ -148,7 +148,7 @@
    "after": [
     "mathematik-96"
    ],
-   "minutes": 60,
+   "minutes": 62,
    "intro": "Inside, the walls are covered in shapes made of colour and bars. Pim tilts his head. \"Pictures that talk?\" Mira nods.",
    "outro": "Mira pins the talking walls onto her map. Pim tries to draw one and gives up, laughing."
   },
@@ -157,14 +157,14 @@
    "after": [
     "mathematik-97"
    ],
-   "minutes": 70,
+   "minutes": 79,
    "intro": "In the back room an old clerk asks one question of every crowd: what is it like, really? Mira lets you answer.",
    "outro": "The clerk's room is inked. Next door you hear dice rattling in the dark."
   },
   "mathematik-101": {
    "level": 1,
    "after": [],
-   "minutes": 60,
+   "minutes": 66,
    "intro": "The Hall of Chance. Dice roll on their own, coins spin in the air. Pim ducks. Mira catches one coin without looking.",
    "outro": "The Hall of Chance appears on the map, a little uncertain at its edges. Mira says that suits it."
   },
@@ -173,7 +173,7 @@
    "after": [
     "mathematik-101"
    ],
-   "minutes": 70,
+   "minutes": 77,
    "intro": "Doors in the hall open only together, or only alone, or never at once. Pim pushes the wrong one twice. Mira waits.",
    "outro": "The doors and their quarrels are drawn. Pim now opens them with a small bow."
   },
@@ -182,7 +182,7 @@
    "after": [
     "mathematik-102"
    ],
-   "minutes": 40,
+   "minutes": 48,
    "intro": "A great tree grows through the hall's roof, its branches splitting again and again. Mira hands you a lantern. \"Climb it carefully.\"",
    "outro": "Every branch is on the map now. Pim hangs from the lowest one, refusing to come down."
   },
@@ -191,14 +191,14 @@
    "after": [
     "mathematik-106"
    ],
-   "minutes": 80,
+   "minutes": 93,
    "intro": "At the top of the tree, a sealed room. Its rules change once you know what happened outside. Mira says nothing and lets you enter.",
    "outro": "The sealed room is inked, and with it the whole Hall of Chance. Pim bows to the dice."
   },
   "mathematik-65": {
    "level": 1,
    "after": [],
-   "minutes": 60,
+   "minutes": 63,
    "intro": "The Arrow Yard. Archers' marks scatter across the stones, all pointing somewhere. Mira picks one up. \"Each knows where it is going.\"",
    "outro": "The yard is inked with small arrows. Pim keeps following them in circles."
   },
@@ -207,7 +207,7 @@
    "after": [
     "mathematik-65"
    ],
-   "minutes": 70,
+   "minutes": 76,
    "intro": "Under the yard lies a grid of old foundations. Mira kneels and lays her ruler along the lines. \"Everything stands on a frame.\"",
    "outro": "The foundations show through the map like a faint net. Pim feels steadier walking on them."
   },
@@ -216,7 +216,7 @@
    "after": [
     "mathematik-67"
    ],
-   "minutes": 70,
+   "minutes": 76,
    "intro": "Markers stand at crossings and corners. Pim wants to know how far apart they are. Mira hands him the question, then you.",
    "outro": "Every marker has its place on the map now. Mira measures the next gate with a quiet frown."
   },
@@ -226,7 +226,7 @@
     "mathematik-68",
     "mathematik-56"
    ],
-   "minutes": 40,
+   "minutes": 46,
    "intro": "Two arrows meet at a gate that only opens when they agree. Mira explains nothing. She just watches you try.",
    "outro": "The gate opens, and Mira inks it with a rare smile. Pim claps a little too loudly."
   },
@@ -235,7 +235,7 @@
    "after": [
     "mathematik-69"
    ],
-   "minutes": 40,
+   "minutes": 46,
    "intro": "Beyond the gate, arrows lean toward and away from each other. Pim asks how far apart they really are. Mira points at you.",
    "outro": "The leaning arrows rest on the map. Pim finally stops tilting his head."
   },
@@ -245,7 +245,7 @@
     "mathematik-68",
     "mathematik-70"
    ],
-   "minutes": 80,
+   "minutes": 89,
    "intro": "A courtyard of tiled shapes, some old, some cracked. The Keeper's builders need to know how much stone each one holds.",
    "outro": "The tiled courtyard is drawn in full. The Arrow Yard lies complete behind you."
   },
@@ -255,7 +255,7 @@
     "mathematik-65",
     "mathematik-16"
    ],
-   "minutes": 80,
+   "minutes": 88,
    "intro": "The Plain of Lines stretches west of the Citadel. Mira says every road here can be written down in more than one way.",
    "outro": "The first roads cross the blank plain on Mira's map. Pim already spots two that will meet."
   },
@@ -265,7 +265,7 @@
     "mathematik-73",
     "mathematik-01"
    ],
-   "minutes": 80,
+   "minutes": 89,
    "intro": "Two roads approach each other across the plain. Will they cross, run side by side, or be one? Pim bets a biscuit.",
    "outro": "The crossing is marked. Pim lost the biscuit and pretends he never bet."
   },
@@ -275,7 +275,7 @@
     "mathematik-74",
     "mathematik-70"
    ],
-   "minutes": 90,
+   "minutes": 114,
    "intro": "At the crossing stands a stone hut, set apart from both roads. Mira asks how far it lies, and how the roads lean.",
    "outro": "The hut and its crossing are inked precisely. To the north, round walls rise from the plain."
   },
@@ -284,7 +284,7 @@
    "after": [
     "mathematik-68"
    ],
-   "minutes": 80,
+   "minutes": 88,
    "intro": "The Round Garden, walled in a perfect ring. Mira walks its edge in silence. Pim tries to keep up and trips over a root.",
    "outro": "Mira draws the ring in one motion. Pim wonders aloud what touches it from outside."
   },
@@ -295,7 +295,7 @@
     "mathematik-74",
     "mathematik-02"
    ],
-   "minutes": 90,
+   "minutes": 115,
    "intro": "Roads, stones and other gardens crowd around the ring. Some cross it, some brush it, some keep away. Mira wants to know which.",
    "outro": "The whole plain is on the map. Mira looks up: the Citadel continues into the air."
   },
@@ -305,7 +305,7 @@
     "mathematik-73",
     "mathematik-67"
    ],
-   "minutes": 80,
+   "minutes": 92,
    "intro": "A staircase leads off the plain into open space. Here the roads float, and whole floors hang in the air. Pim clings to the railing.",
    "outro": "The first floating roads appear on a new, deeper sheet of the map. Pim lets go of the railing."
   },
@@ -314,7 +314,7 @@
    "after": [
     "mathematik-82"
    ],
-   "minutes": 80,
+   "minutes": 91,
    "intro": "Mira's map has always been flat. Now she needs it to hold depth. She hands you the pencil. \"Show me what you see.\"",
    "outro": "The floating rooms take shape on paper. Mira studies them, pleased, and turns the sheet sideways."
   },
@@ -324,7 +324,7 @@
     "mathematik-82",
     "mathematik-01"
    ],
-   "minutes": 100,
+   "minutes": 136,
    "intro": "In the high halls, roads and floors pass each other, cross, or never meet. Pim gets lost twice. Mira trusts you to find the way.",
    "outro": "The high halls are mapped. Through a window you see a dark tower full of narrowing stairs."
   },
@@ -333,7 +333,7 @@
    "after": [
     "mathematik-16"
    ],
-   "minutes": 80,
+   "minutes": 90,
    "intro": "The Tower of Approach. Its stairs grow narrower the higher you climb, but never quite end. Pim stares upward. \"Where does it go?\"",
    "outro": "The tower's outline is on the map, its top drawn as a faint line. Mira says that is enough for now."
   },
@@ -343,7 +343,7 @@
     "mathematik-26",
     "mathematik-04"
    ],
-   "minutes": 80,
+   "minutes": 92,
    "intro": "Pim insists on reaching the top of every stair. Mira lets him try, then hands you the lantern for the hard ones.",
    "outro": "Each staircase ends in a small inked dot. Pim, exhausted, calls it victory."
   },
@@ -352,7 +352,7 @@
    "after": [
     "mathematik-29"
    ],
-   "minutes": 40,
+   "minutes": 47,
    "intro": "From the tower's balcony, paths run toward the horizon, hugging invisible walls. Mira asks you to draw those walls.",
    "outro": "Faint dashed walls cross Mira's map. Pim steps carefully around them, just in case."
   },
@@ -361,7 +361,7 @@
    "after": [
     "mathematik-26"
    ],
-   "minutes": 40,
+   "minutes": 48,
    "intro": "The Workshop of Change sits below the tower, full of ticking instruments. Mira lifts one carefully. \"First, ask where it works.\"",
    "outro": "The workshop's door is inked. Pim already eyes the shelves of tools beyond it."
   },
@@ -370,7 +370,7 @@
    "after": [
     "mathematik-32"
    ],
-   "minutes": 80,
+   "minutes": 88,
    "intro": "Shelves of tools line the workshop. Each has its own grip and purpose. Pim grabs three at once and drops two.",
    "outro": "The tool shelves are drawn neatly on the map. Pim has finally learned to hold one at a time."
   },
@@ -380,7 +380,7 @@
     "mathematik-34",
     "mathematik-17"
    ],
-   "minutes": 90,
+   "minutes": 114,
    "intro": "The workbench. Here the tools have to work together, nested inside each other. Mira rolls up her sleeves for the first time.",
    "outro": "Mira inks the workbench with a firm hand. Pim polishes the tools, admiring them."
   },
@@ -390,7 +390,7 @@
     "mathematik-36",
     "mathematik-16"
    ],
-   "minutes": 40,
+   "minutes": 47,
    "intro": "From the workshop window, lines graze the curving walls outside, touching them just once. Mira asks you to find each line.",
    "outro": "The grazing lines appear along the curved walls on the map. Pim traces them with his finger."
   },
@@ -399,7 +399,7 @@
    "after": [
     "mathematik-36"
    ],
-   "minutes": 45,
+   "minutes": 58,
    "intro": "The Keeper's builders bring a problem: they want the best of something, and nothing less. Mira sends you to help them.",
    "outro": "The builders are satisfied. Mira inks their workshop corner, and Pim steals a biscuit from their table."
   },
@@ -411,7 +411,7 @@
     "mathematik-06",
     "mathematik-19"
    ],
-   "minutes": 100,
+   "minutes": 140,
    "intro": "The Great Hall of the workshop holds one curve, painted across the whole wall. Mira wants it on the map entirely, every rise and every turn.",
    "outro": "The great curve fills a whole page of the map. Pim stares at it for a very long time."
   },
@@ -420,7 +420,7 @@
    "after": [
     "mathematik-41"
    ],
-   "minutes": 45,
+   "minutes": 59,
    "intro": "Above the great curve, a balcony looks down on it. Pim asks how high and how low it ever reaches. Mira lets you answer.",
    "outro": "The balcony view is drawn in. Below the workshop, steps lead down toward a silent archive."
   },
@@ -429,7 +429,7 @@
    "after": [
     "mathematik-36"
    ],
-   "minutes": 80,
+   "minutes": 91,
    "intro": "The Archive of Return. Here everything the workshop changed is traced back to where it began. Mira lowers her voice.",
    "outro": "The archive's entrance is inked. Pim whispers now, as if the shelves could hear him."
   },
@@ -439,7 +439,7 @@
     "mathematik-45",
     "mathematik-17"
    ],
-   "minutes": 90,
+   "minutes": 114,
    "intro": "Endless drawers hold old records. Each must be traced back, one by one. Pim volunteers, then hands you the ledger.",
    "outro": "The drawers are catalogued on the map. Pim sneezes from the dust and apologises to the shelves."
   },
@@ -448,7 +448,7 @@
    "after": [
     "mathematik-26"
    ],
-   "minutes": 80,
+   "minutes": 94,
    "intro": "In the archive's floor lies a mosaic of countless thin tiles. Mira kneels. \"Count them as small as you dare.\"",
    "outro": "The mosaic appears on the map, finer than any drawing before. Mira's hand trembles only slightly."
   },
@@ -458,7 +458,7 @@
     "mathematik-46",
     "mathematik-49"
    ],
-   "minutes": 90,
+   "minutes": 114,
    "intro": "Two doors of the archive, the drawers and the mosaic, turn out to lead into the same room. Mira wants to see you walk through.",
    "outro": "The two doors join on the map. Pim says it feels like a secret finally told."
   },
@@ -468,7 +468,7 @@
     "mathematik-51",
     "mathematik-02"
    ],
-   "minutes": 50,
+   "minutes": 70,
    "intro": "The last hall of the Citadel. Between its curving walls lie fields of stone. The Keeper waits at the far end, watching.",
    "outro": "The final hall is inked. The Citadel stands complete on the map. The Keeper rises, holding the seal."
   }
