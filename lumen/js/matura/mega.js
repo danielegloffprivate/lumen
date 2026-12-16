@@ -70,10 +70,14 @@ export async function episodeToday(plan) {
     return { state: 'new', n: m.episode + 1, goal, bonus, progress: 0, steps: 0 };
   }
   const progress = Math.max(0, done - cur.startDone);
-  return { state: progress >= cur.goal ? 'complete' : 'running', n: cur.n, goal: cur.goal, bonus: cur.bonus, progress, steps: cur.steps, mini: !!cur.mini, echoAt: cur.echoAt || 0 };
+  // A normal episode follows today's minimum (+10 %) as the plan has it now — so it always matches the
+  // home screen, also when the estimates change during the day (your speed is only re-measured once a day,
+  // so it hardly moves while you play). 5-minute and bonus episodes keep their fixed size.
+  const goal = cur.mini || cur.bonus ? cur.goal : Math.max(MIN_EPISODE, roundUp5(plan.today.target * EXTRA - cur.startDone));
+  return { state: progress >= goal ? 'complete' : 'running', n: cur.n, goal, bonus: cur.bonus, progress, steps: cur.steps, mini: !!cur.mini, echoAt: cur.echoAt || 0 };
 }
 
-/** Start today's episode (counts it), fixing its goal so it doesn't drift while you play. */
+/** Start today's episode (counts it). */
 export async function beginEpisode(ep, plan, { mini = false } = {}) {
   const m = await getMega();
   await saveMega({ ...m, episode: m.episode + 1, current: { date: dayKey(), n: m.episode + 1, goal: mini ? MINI_EPISODE : ep.goal, startDone: plan.today.done, steps: 0, bonus: ep.bonus, mini, echoAt: 0 } });

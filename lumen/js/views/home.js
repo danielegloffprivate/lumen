@@ -153,7 +153,7 @@ async function todayCard(plan) {
       h('div', { class: 'small muted' }, `${fmtMin(today.done)} of ${fmtMin(today.target)} · keeps you on course to finish ${plan.settings.bufferDays} days before your exam`),
       h('a', { class: `btn ${ep.state === 'complete' ? '' : 'primary'} block`, href: '#/mega', style: { minHeight: '54px', fontSize: '1.05rem', marginTop: '.3rem' } },
         ep.state === 'new' ? `▶ Mega Story — today’s episode (≈ ${fmtMin(ep.goal)})`
-          : ep.state === 'running' ? `▶ Continue Mega Story (${fmtMin(Math.max(0, ep.goal - ep.progress))} left)`
+          : ep.state === 'running' ? `▶ Continue Mega Story (${fmtMin(Math.max(0, ep.goal - ep.progress))} left${ep.mini || ep.bonus ? '' : ', incl. +10 %'})`
             : '✓ Today’s episode done · bonus?'),
       today.tasks.length ? h('div', { class: 'small faint center' }, 'or pick a step yourself:') : null,
       today.tasks.length ? h('div', { class: 'stack', style: { marginTop: '.3rem' } }, today.tasks.map((t) => h('a', { class: 'row', href: t.href, style: { color: 'inherit', padding: '.55rem .7rem', borderRadius: '12px', background: 'var(--bg-2)', border: '1px solid var(--line)' } },
