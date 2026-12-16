@@ -48,6 +48,29 @@ function mergeMemory(a, b) {
   return { ...base, value: { ...(base.value || {}), items } };
 }
 
+// "Generate with Claude" switches: per subject the newer master switch wins, per Lernziel the newer switch wins —
+// so switches flipped on two devices at the same time don't overwrite each other. A master switch clears the
+// Lernziel switches set before it (that is what "all on / all off" means).
+export function mergeAiSourceValues(va = {}, vb = {}) {
+  const out = {};
+  for (const slot of new Set([...Object.keys(va), ...Object.keys(vb)])) {
+    const x = va[slot] || {}, y = vb[slot] || {};
+    const m = (x.at || 0) >= (y.at || 0) ? x : y;
+    const lz = {}, lzAt = {};
+    for (const src of [x, y]) {
+      for (const [id, on] of Object.entries(src.lz || {})) {
+        const t = src.lzAt?.[id] || 0;
+        if (t < (m.at || 0) && src !== m) continue; // set before the newer master switch
+        if (id in lz && (lzAt[id] || 0) >= t) continue;
+        lz[id] = on; lzAt[id] = t;
+      }
+    }
+    out[slot] = { ...m, lz, lzAt };
+  }
+  return out;
+}
+const mergeAiSources = (a, b) => ({ ...newer(a, b), value: mergeAiSourceValues(a.value, b.value) });
+
 /** Combine local (a) and remote (b). Both carry _mtime. */
 export function mergeRecord(store, a, b) {
   if (!a) return b;
@@ -56,5 +79,6 @@ export function mergeRecord(store, a, b) {
   if (store === 'trials') return mergeTrial(a, b);
   if (store === 'kv' && a.key === 'stats') return mergeStats(a, b);
   if (store === 'kv' && String(a.key).startsWith('mem:')) return mergeMemory(a, b);
+  if (store === 'kv' && a.key === 'aiSources') return mergeAiSources(a, b);
   return newer(a, b);
 }

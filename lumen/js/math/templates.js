@@ -37,11 +37,16 @@ function format(v, spec) {
 }
 
 export function fill(text, scope) {
-  return String(text || '').replace(/\{(=)?([^{}:]+?)(?::([+a-z.0-9]+))?\}/g, (whole, isExpr, body, spec) => {
+  const str = String(text || '');
+  return str.replace(/\{(=)?([^{}:]+?)(?::([+a-z.0-9]+))?\}/g, (whole, isExpr, body, spec, at) => {
     const name = body.trim();
-    if (isExpr) { try { return format(calc(name, scope), spec); } catch { return whole; } }
-    if (!(name in scope)) return whole; // ordinary LaTeX braces like \frac{1}{2}
-    return format(scope[name], spec);
+    let out;
+    if (isExpr) { try { out = format(calc(name, scope), spec); } catch { return whole; } }
+    else if (!(name in scope)) return whole; // ordinary LaTeX braces like \frac{1}{2}
+    else out = format(scope[name], spec);
+    // In \frac{b}{T}, x^{n} or \sqrt{q} the braces are also LaTeX's: keep them, or
+    // \frac{b}10500 would show as b/1 followed by 0500.
+    return /(?:[}^_]|\\[a-zA-Z]+)$/.test(str.slice(0, at)) ? `{${out}}` : out;
   });
 }
 
@@ -62,11 +67,12 @@ export function instantiate(t) {
       const answers = (t.answers || []).map((a) => {
         if (a.kind === 'expression') {
           const ast = parse(a.exprs[0], { decimalComma: false, names: new Set([...Object.keys(scope), ...(a.vars || [])]) });
-          return { label: a.label, kind: 'expression', vars: a.vars?.length ? a.vars : ['x'], fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope) };
+          return { label: fill(a.label, scope), kind: 'expression', vars: a.vars?.length ? a.vars : ['x'], fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope) };
         }
         const values = a.exprs.map((e) => calc(e, scope));
         if (values.some((v) => !Number.isFinite(v))) throw new Error('bad answer');
-        return a.kind === 'set' ? { label: a.label, kind: 'set', values } : { label: a.label, kind: 'number', value: values[0] };
+        const label = fill(a.label, scope); // labels may use the numbers too, e.g. f'({x0})
+        return a.kind === 'set' ? { label, kind: 'set', values } : { label, kind: 'number', value: values[0] };
       });
       if (!answers.length) return null;
       return {

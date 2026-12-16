@@ -75,6 +75,28 @@ export const deleteTrial = (id) => db.del('trials', id);
    coverage, memory echoes) — kept on the device, so switching on again costs nothing. */
 export async function getAiSources() { return (await db.get('kv', 'aiSources'))?.value || {}; }
 export const setAiSources = (value) => db.put('kv', { key: 'aiSources', value });
+/** Master switch of a subject (clears the Lernziel switches). Returns the previous state, for "Undo". */
+export async function setAiMaster(slot, on) {
+  const cfg = await getAiSources();
+  const prev = cfg[slot] ? JSON.parse(JSON.stringify(cfg[slot])) : null;
+  cfg[slot] = { all: on, at: Date.now(), lz: {}, lzAt: {} };
+  await setAiSources(cfg);
+  return prev;
+}
+export async function restoreAiSlot(slot, prev) {
+  const cfg = await getAiSources();
+  if (prev) cfg[slot] = { ...prev, at: Date.now(), lzAt: Object.fromEntries(Object.keys(prev.lz || {}).map((id) => [id, Date.now()])) };
+  else delete cfg[slot];
+  await setAiSources(cfg);
+}
+/** One Lernziel's own switch (wins over the master switch). */
+export async function setAiLz(slot, lzId, on) {
+  const cfg = await getAiSources();
+  const c = cfg[slot] ||= { all: false, at: 0, lz: {}, lzAt: {} };
+  c.lz = { ...(c.lz || {}), [lzId]: on };
+  c.lzAt = { ...(c.lzAt || {}), [lzId]: Date.now() };
+  await setAiSources(cfg);
+}
 export const aiOn = (cfg, slot, lzId) => {
   const c = cfg?.[slot];
   if (!c) return false;

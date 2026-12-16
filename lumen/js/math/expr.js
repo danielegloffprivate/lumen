@@ -236,13 +236,17 @@ const decimalsOf = (src) => { const m = /[.,](\d+)\s*$/.exec(String(src).trim())
 export function numbersMatch(userSrc, userVal, expected) {
   if (!Number.isFinite(userVal) || !Number.isFinite(expected)) return false;
   const diff = Math.abs(userVal - expected);
-  if (diff <= 1e-9 * Math.max(1, Math.abs(expected))) return true;
+  const mag = Math.abs(expected);
+  // Relative tolerance, also for tiny answers (10^-12 mol/l must not accept 0).
+  if (diff <= (mag ? 1e-9 * mag : 1e-12)) return true;
   const d = decimalsOf(userSrc);
   if (d > 0 && /^\s*-?\d+[.,]\d+\s*$/.test(String(userSrc))) {
     const rounded = Math.round(expected * 10 ** d) / 10 ** d;
-    // Correctly rounded counts — but 1 decimal only if that's still within 1 % (0.3 for 1/3 is not enough).
-    if (Math.abs(rounded - userVal) < 10 ** -(d + 3) && (d >= 2 || diff <= 0.01 * Math.abs(expected))) return true;
-    if (d >= 2 && diff <= 0.0011 * Math.max(1, Math.abs(expected))) return true; // tolerate last-digit rounding
+    // Correctly rounded counts — but 1 decimal only if that's still within 1 % (0.3 for 1/3 is not enough),
+    // and never when rounding wipes the answer out (0.00 for 0.0004).
+    if (Math.abs(rounded - userVal) < 10 ** -(d + 3) && (rounded !== 0 || !mag) && (d >= 2 || diff <= 0.01 * mag)) return true;
+    // Tolerate last-digit rounding.
+    if (d >= 2 && (mag >= 1 ? diff <= 0.0011 * mag : diff <= 1.1 * 10 ** -d && diff <= 0.01 * mag)) return true;
   }
   return false;
 }

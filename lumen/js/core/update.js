@@ -5,6 +5,7 @@
 import { h } from './ui.js';
 
 let banner = null;
+let requested = false; // the user tapped "Update"
 
 function showBanner(worker) {
   if (banner) return;
@@ -12,6 +13,7 @@ function showBanner(worker) {
     h('span', { class: 'grow' }, '✨ New version available'),
     h('button', { class: 'btn', onclick: () => {
       banner.querySelector('button').textContent = 'Updating…';
+      requested = true;
       worker.postMessage('skipWaiting');
     } }, 'Update'),
     h('button', { class: 'iconbtn', 'aria-label': 'Later', onclick: () => { banner.remove(); banner = null; } }, '✕'));
@@ -21,8 +23,10 @@ function showBanner(worker) {
 export function setupUpdates() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
   let reloading = false;
+  // The very first install takes control of the page too (clients.claim) — that is not an update, don't reload.
+  const hadController = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (reloading) return;
+    if (reloading || !(hadController || requested)) return;
     reloading = true;
     location.reload();
   });

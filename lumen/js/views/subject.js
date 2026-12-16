@@ -1,12 +1,13 @@
 // One Matura subject: Material (your sources → blocks), Lernziele (coverage), Probeprüfung (trial exams).
 import { h, topbar, bar, toast, confirmDialog, uid } from '../core/ui.js';
-import { getSettings, setCoverage, getTrials, saveTrial, deleteTrial, progressMap, blockPct, blockDone, getBlocks, getAiSources, setAiSources, aiOn, isFound } from '../core/store.js';
-import { foundBySubject, queueLernziele, cancelJob, clearError, jobOf, onJobs, importChatPack, subjectLanguage, bundledFor, importBundled } from '../matura/autosource.js';
+import { getSettings, setCoverage, getTrials, saveTrial, deleteTrial, progressMap, blockPct, blockDone, getBlocks, getAiSources, setAiMaster, restoreAiSlot, setAiLz, aiOn, isFound } from '../core/store.js';
+import { foundBySubject, queueLernziele, cancelJob, clearError, jobOf, onJobs, importChatPack, subjectLanguage } from '../matura/autosource.js';
+import { readyFor, ensureReady, wantedLernziele, onReady, readyState } from '../matura/readymade.js';
 import { chatSourcesPrompt } from '../ai/prompts.js';
 import { lernzielEstimate } from '../core/usage.js';
 import { listSources } from '../core/registry.js';
 import { db } from '../core/db.js';
-import { loadMatura, subjectState, normalizeTrial, swissGrade } from '../matura/model.js';
+import { loadMatura, subjectState, normalizeTrial, swissGrade, topicBlocks } from '../matura/model.js';
 import { checkCoverage, extractTrial, manualTrialPrompt } from '../matura/ai.js';
 import { OFFICIAL } from '../data/matura.js';
 import { go, query, render } from '../core/router.js';
@@ -41,7 +42,7 @@ export default async function subjectView(root, { slot }) {
   root.append(body);
 
   VIA = (await getSettings()).genVia || 'chat';
-  if (tab === 'lernziele') { READY = await bundledFor(subject); return lernzieleTab(body, subject, st, await getAiSources(), await foundBySubject(slot)); }
+  if (tab === 'lernziele') { READY = await readyFor(subject); return lernzieleTab(body, subject, st, await getAiSources(), await foundBySubject(slot)); }
   if (tab === 'trial') return trialTab(body, subject, st);
   return materialTab(body, subject, st, prog);
 }
@@ -62,7 +63,7 @@ async function materialTab(body, subject, st, prog) {
   const foundSec = h('section', { style: { marginTop: '1.25rem' } }, h('div', { class: 'section-title' }, '🔎 From sources Claude found'),
     h('p', { class: 'small faint', style: { margin: '-.2rem 0 .6rem' } }, 'Switch them on or off per Lernziel in the Lernziele tab. Switched off, they are hidden everywhere.'));
   for (const t of [...own, ...found]) {
-    const blocks = await getBlocks(t.id);
+    const blocks = (await topicBlocks(t.id)) || await getBlocks(t.id);
     const pct = blocks.length ? blocks.reduce((s, b) => s + blockPct(prog.get(b.id) || { storyStep: 0 }, b), 0) / blocks.length : 0;
     sec.append(h('a', { class: 'card link', href: `#/topic/${t.id}` },
       h('div', { class: 'row' }, h('div', { class: 'emoji' }, t.emoji),
@@ -83,10 +84,19 @@ async function materialTab(body, subject, st, prog) {
 
 /* ---------------- Lernziele ---------------- */
 function lernzieleTab(body, subject, st, aiCfg, found) {
-  const settings = getSettings();
+  const settingsP = getSettings(); // read once, awaited only when the check runs
   body.append(generateCard(subject, st, aiCfg, found));
-  const want = st.items.filter((x) => READY.has(x.id) && !found.has(x.id) && wanted(subject, x, aiCfg));
-  if (want.length) importBundled(subject, want).then((n) => { if (n) { toast(`Added ${n} ready-made Lernziel${n > 1 ? 'e' : ''}`, 'good'); render(); } });
+  // Ready-made packs for the Lernziele that are switched on (missing ones are added, outdated ones updated).
+  const want = wantedLernziele(subject, st, aiCfg).filter((x) => READY.has(x.id));
+  if (want.length) {
+    ensureReady(subject, want).then((r) => {
+      if (!body.isConnected) return;
+      const n = r.added + r.updated;
+      if (r.offline) toast('📴 Offline — the ready-made blocks are added as soon as you’re online.');
+      else if (r.failed) toast(`${r.failed} ready-made Lernziel${r.failed > 1 ? 'e' : ''} could not be added — try again later.`, 'bad');
+      if (n) { toast(r.added ? `Added ${r.added} ready-made Lernziel${r.added > 1 ? 'e' : ''}${r.updated ? ` · ${r.updated} updated` : ''}` : `${r.updated} ready-made Lernziel${r.updated > 1 ? 'e' : ''} updated`, 'good'); render(); }
+    });
+  }
   const filter = query().get('filter') || 'all';
   const blockById = new Map(st.blocks.map((b) => [b.id, b]));
 
@@ -96,7 +106,7 @@ function lernzieleTab(body, subject, st, aiCfg, found) {
     ? 'Add material first — then Lumen can check it against every Lernziel.'
     : st.coverage.checkedAt ? `Last checked ${new Date(st.coverage.checkedAt).toLocaleString()}. Blocks made for this subject are matched automatically; the check also finds Lernziele your blocks only partly cover.` : 'Blocks made for this subject are matched automatically. Run the check to also find Lernziele your material only partly covers.');
   checkBtn.addEventListener('click', async () => {
-    if (!(await settings).apiKey) return toast('The check uses Claude — add your API key in Settings.', 'bad');
+    if (!(await settingsP).apiKey) return toast('The check uses Claude — add your API key in Settings.', 'bad');
     checkBtn.disabled = true;
     checkBtn.replaceChildren(h('span', { class: 'spinner' }), ' Checking…');
     try {
@@ -183,11 +193,13 @@ function generateCard(subject, st, aiCfg, found) {
   const sw = switchEl(allOn, 'Generate with Claude for the whole subject', async (on, el) => {
     const rest = todo.filter((x) => !READY.has(x.id));
     if (on && rest.length && VIA === 'api' && !(await confirmCost(rest.length))) { el.checked = false; return; }
-    const cfg = await getAiSources();
-    cfg[slot] = { all: on, lz: {} };
-    await setAiSources(cfg);
+    const prev = await setAiMaster(slot, on);
     if (on && VIA === 'api') queueLernziele(subject, rest);
     else st.items.forEach((x) => cancelJob(slot, x.id));
+    const hadOwn = Object.keys(prev?.lz || {}).length > 0;
+    if (!on || hadOwn) {
+      toast(on ? 'On for the whole subject' : 'Hidden: everything from found sources in this subject', '', { label: 'Undo', onclick: async () => { await restoreAiSlot(slot, prev); render(); } });
+    }
     render();
   });
   return h('div', { class: 'card', style: { marginBottom: '1rem' } },
@@ -197,7 +209,7 @@ function generateCard(subject, st, aiCfg, found) {
         h('h3', null, 'Generate with Claude'),
         h('div', { class: 'small muted', style: { marginTop: '.25rem' } }, allOn
           ? (VIA === 'chat'
-            ? `On for all Lernziele${todo.length ? ` · ${todo.length} still to do: under each one, copy the prompt into a claude.ai chat and paste the reply back` : ''}.`
+            ? `On for all Lernziele${todo.filter((x) => !READY.has(x.id)).length ? ` · ${todo.filter((x) => !READY.has(x.id)).length} without a ready-made pack: under each one, copy the prompt into a claude.ai chat and paste the reply back` : ''}.`
             : `On for all Lernziele${todo.length ? ` · ${todo.length} still to find` : ''}. Claude finds the best sources for each Lernziel your material doesn't cover and makes blocks from them.`)
           : 'Off. Claude can find the best sources for each Lernziel (whole subject here, or one by one below) and make blocks from them. Switched off, all of it is hidden.'),
         h('div', { class: 'small faint', style: { marginTop: '.25rem' } }, READY.size ? `${READY.size} Lernziele are ready-made (free, instant). Others: ` : '', VIA === 'chat' ? 'via a claude.ai chat — no API cost. ' : 'via your API key. ', h('a', { href: '#/settings' }, 'Change')),
@@ -213,12 +225,13 @@ function lzSwitch(subject, lz, aiCfg, found) {
   return h('div', { style: { flex: 'none', paddingTop: '.1rem' } }, switchEl(on, `Generate with Claude: ${lz.text}`, async (now, el) => {
     const needs = VIA === 'api' && now && !READY.has(lz.id) && !found.has(lz.id) && !jobOf(subject.slot, lz.id);
     if (needs && !(await confirmCost(1))) { el.checked = false; return; }
-    const cfg = await getAiSources();
-    const c = cfg[subject.slot] ||= { all: false, lz: {} };
-    c.lz = { ...(c.lz || {}), [lz.id]: now };
-    await setAiSources(cfg);
+    const was = aiOn(await getAiSources(), subject.slot, lz.id);
+    await setAiLz(subject.slot, lz.id, now);
     if (needs) queueLernziele(subject, [lz]);
-    if (!now) cancelJob(subject.slot, lz.id);
+    if (!now) {
+      cancelJob(subject.slot, lz.id);
+      if (was && found.has(lz.id)) toast('Hidden', '', { label: 'Undo', onclick: async () => { await setAiLz(subject.slot, lz.id, true); render(); } });
+    }
     render();
   }));
 }
@@ -238,12 +251,16 @@ function lzAiLine(subject, lz, aiCfg, found) {
     } else if (topics.length && aiOn(aiCfg, subject.slot, lz.id)) {
       line.append(h('span', { class: 'faint' }, '🔎 ', ...topics.map((t, k) => [k ? ', ' : '', h('a', { href: `#/topic/${t.id}`, onclick: (e) => e.stopPropagation() }, t.title)])));
     } else if (wanted(subject, lz, aiCfg) && READY.has(lz.id)) {
-      line.append(h('span', { class: 'muted' }, '✨ Adding the ready-made blocks…'));
+      const rs = readyState(subject.slot);
+      line.append(rs?.offline
+        ? h('span', { class: 'muted' }, '📴 Offline — added as soon as you’re online')
+        : h('span', { class: 'muted' }, '✨ Adding the ready-made blocks…', rs ? ` (${rs.done}/${rs.total})` : ''));
     } else if (VIA === 'chat' && wanted(subject, lz, aiCfg)) {
       line.append(chatControls(subject, lz));
     }
   };
   paint();
+  const offReady = onReady(() => { if (!line.isConnected) return offReady(); paint(); });
   let had = !!jobOf(subject.slot, lz.id);
   const off = onJobs(() => {
     if (!line.isConnected) return off();

@@ -6,7 +6,7 @@
 // reaches the other devices too. Writes made BY the sync engine pass { fromSync: true }.
 
 const DB_NAME = 'lumen';
-const VERSION = 4; // v2: + activity, trials · v3: + tombstones (sync) · v4: + media (figures from your material)
+const VERSION = 5; // v2: + activity, trials · v3: + tombstones (sync) · v4: + media (figures from your material) · v5: + 'dirty' index (sync reads only unsent records)
 export const STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials', 'tombstones', 'media'];
 
 // What travels between devices. Settings (incl. the API key) and sync state never leave the device.
@@ -14,13 +14,19 @@ export const SYNCED_STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', '
 // Stores whose records carry a file (blob): synced through file storage, not the table.
 export const BLOB_STORES = ['sources', 'media'];
 const kvSynced = (key) => ['matura', 'stats', 'plan', 'mega', 'aiSources'].includes(key) || /^(coverage|lzEstimates|mem|course):/.test(String(key));
-export const isSynced = (store, key) => SYNCED_STORES.includes(store) && (store !== 'kv' || kvSynced(key));
+// Ready-made packs (ids 'rm-…') are rebuilt on each device from the app's own files: only your progress on them syncs.
+export const isReadyMade = (key) => String(key).startsWith('rm-');
+export const isSynced = (store, key) => SYNCED_STORES.includes(store) && (store !== 'kv' || kvSynced(key)) && !((store === 'topics' || store === 'blocks') && isReadyMade(key));
 export const keyOf = (store, rec) => (store === 'kv' ? rec.key : rec.id);
 
 const listeners = new Set();
 /** Called (debounced by the caller) after local changes to synced data. */
 export const onLocalChange = (fn) => { listeners.add(fn); return () => listeners.delete(fn); };
 const notify = () => listeners.forEach((fn) => { try { fn(); } catch { /* ignore */ } });
+// Called after EVERY write (local or from sync) — for caches of database contents.
+const anyListeners = new Set();
+export const onAnyChange = (fn) => { anyListeners.add(fn); return () => anyListeners.delete(fn); };
+const changed = () => anyListeners.forEach((fn) => { try { fn(); } catch { /* ignore */ } });
 
 let dbPromise;
 function open() {
@@ -30,10 +36,9 @@ function open() {
     req.onupgradeneeded = () => {
       const d = req.result;
       for (const name of STORES) {
-        if (!d.objectStoreNames.contains(name)) {
-          const store = d.createObjectStore(name, { keyPath: name === 'kv' ? 'key' : 'id' });
-          if (name === 'blocks') store.createIndex('topicId', 'topicId');
-        }
+        const store = d.objectStoreNames.contains(name) ? req.transaction.objectStore(name) : d.createObjectStore(name, { keyPath: name === 'kv' ? 'key' : 'id' });
+        if (name === 'blocks' && !store.indexNames.contains('topicId')) store.createIndex('topicId', 'topicId');
+        if (SYNCED_STORES.includes(name) && !store.indexNames.contains('dirty')) store.createIndex('dirty', '_dirty');
       }
     };
     req.onsuccess = () => resolve(req.result);
@@ -70,6 +75,11 @@ export const db = {
     const d = await open();
     return req(d.transaction(store).objectStore(store).getAll());
   },
+  /** Records not yet uploaded (via the 'dirty' index). */
+  async dirty(store) {
+    const d = await open();
+    return req(d.transaction(store).objectStore(store).index('dirty').getAll(1));
+  },
   async byIndex(store, index, value) {
     const d = await open();
     return req(d.transaction(store).objectStore(store).index(index).getAll(value));
@@ -87,6 +97,7 @@ export const db = {
         if (synced && v._dirty) t.objectStore('tombstones').delete(tombId(store, keyOf(store, v)));
       });
     });
+    changed();
     if (synced) notify();
   },
   del(store, key, opts) {
@@ -101,10 +112,12 @@ export const db = {
         if (synced && isSynced(store, k)) t.objectStore('tombstones').put({ id: tombId(store, k), store, key: k, _mtime: Date.now() });
       });
     });
+    changed();
     if (synced) notify();
   },
   /** Local-only wipe (no tombstones): used by "Erase data on this device". */
-  clear(store) {
-    return run([store], 'readwrite', (t) => { t.objectStore(store).clear(); });
+  async clear(store) {
+    await run([store], 'readwrite', (t) => { t.objectStore(store).clear(); });
+    changed();
   },
 };

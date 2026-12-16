@@ -89,12 +89,12 @@ async function push(remote, uid) {
   const rows = [];
   const done = []; // [store, key, _mtime] to mark clean afterwards
   for (const store of SYNCED_STORES) {
-    for (const rec of await db.all(store)) {
+    for (const rec of await db.dirty(store)) { // only unsent records (index) — not the whole store
       const key = keyOf(store, rec);
       if (!rec._dirty || !isSynced(store, key)) continue;
       let data = strip(rec);
       if (hasBlob(store)) {
-        if (!rec.blob) continue;
+        if (!(rec.blob instanceof Blob)) continue; // e.g. a broken blob from an old backup: nothing to upload
         const path = filePath(uid, key, store);
         await remote.upload(path, rec.blob);
         data = { ...data, path, size: rec.blob.size };

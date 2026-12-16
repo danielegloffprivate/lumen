@@ -9,7 +9,8 @@
 // It is mastered when it is covered and every block that covers it is complete (block exam passed).
 // The trial exam unlocks when ALL Lernziele of the subject are mastered.
 import { getMatura, getTopics, progressMap, getCoverage, blockDone } from '../core/store.js';
-import { db, onLocalChange } from '../core/db.js';
+import { db, onAnyChange } from '../core/db.js';
+import { s, arr } from '../core/schema.js';
 import { subjectsFor, lernzieleFor, DEFAULT_CONFIG } from '../data/matura.js';
 
 export async function loadMatura() {
@@ -17,21 +18,25 @@ export async function loadMatura() {
   return { config, subjects: subjectsFor(config) };
 }
 
-// All topics and blocks, read once and shared by all 12 subjects (instead of 12 separate reads).
-// Short-lived, and dropped as soon as anything is changed locally.
+// All visible topics and their blocks, read once and shared by all 12 subjects and screens.
+// Kept until anything in the database changes (locally or by sync).
 let snap = null;
-onLocalChange(() => { snap = null; });
+export const invalidateSnapshot = () => { snap = null; };
+onAnyChange(invalidateSnapshot);
 async function snapshot() {
-  if (snap && Date.now() - snap.at < 1500) return snap.data;
-  const data = Promise.all([getTopics(), db.all('blocks')]).then(([topics, blocks]) => {
-    const byTopic = new Map();
-    blocks.forEach((b) => { if (!byTopic.has(b.topicId)) byTopic.set(b.topicId, []); byTopic.get(b.topicId).push(b); });
-    byTopic.forEach((list) => list.sort((a, b) => a.order - b.order));
+  if (snap) return snap;
+  const data = (async () => {
+    const topics = await getTopics();
+    const lists = await Promise.all(topics.map((t) => db.byIndex('blocks', 'topicId', t.id))); // hidden topics' blocks aren't read
+    const byTopic = new Map(topics.map((t, i) => [t.id, lists[i].sort((a, b) => a.order - b.order)]));
     return { topics, byTopic };
-  });
-  snap = { at: Date.now(), data };
+  })();
+  snap = data;
+  data.catch(() => { if (snap === data) snap = null; });
   return data;
 }
+/** Blocks of one topic from the shared snapshot (sorted), or null if the topic isn't visible. */
+export async function topicBlocks(topicId) { return (await snapshot()).byTopic.get(topicId) || null; }
 
 export async function subjectBlocks(slot) {
   const { topics: all, byTopic } = await snapshot();
@@ -85,9 +90,8 @@ export async function subjectState(subject, prog) {
 
 /** Clean up a trial exam from Claude or a pasted JSON. */
 export function normalizeTrial(raw, subject, knownIds = new Set()) {
-  const s = (v) => (typeof v === 'string' ? v.trim() : v == null ? '' : String(v).trim());
-  const qs = (Array.isArray(raw?.questions) ? raw.questions : []).map((q, i) => {
-    const options = (Array.isArray(q?.options) ? q.options : []).map(s).filter(Boolean);
+  const qs = arr(raw?.questions).map((q, i) => {
+    const options = arr(q?.options).map((o) => s(o)).filter(Boolean);
     const mc = q?.type === 'mc' && options.length >= 2;
     const answer = Number.isInteger(q?.answer) && q.answer >= 0 && q.answer < options.length ? q.answer : -1;
     return {

@@ -43,7 +43,7 @@ export function mathInput({ kind = 'number', vars = ['x'], label = '', placehold
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); onSubmit?.(input.value); } });
 
   const wrap = h('div', { class: 'math-input' },
-    h('div', { class: 'row', style: { gap: '.5rem' } }, label ? h('span', { class: 'math-label' }, label) : null, input),
+    h('div', { class: 'row', style: { gap: '.5rem' } }, label ? h('span', { class: 'math-label' }, /[\\^_{}]/.test(label) ? tex(label.replace('∈', '\\in')) : label) : null, input), // labels may be LaTeX (\varphi_{n})
     preview, pad);
   return {
     el: wrap,

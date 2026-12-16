@@ -4,7 +4,7 @@ import { packToTopic } from '../core/schema.js';
 import { DEMO_PACK } from '../data/demo.js';
 import { DEMO_MATH_PACK } from '../data/demo-math.js';
 import { daysUntil } from '../data/matura.js';
-import { loadMatura, subjectState } from '../matura/model.js';
+import { loadMatura, subjectState, topicBlocks } from '../matura/model.js';
 import { computePlan, fmtMin } from '../matura/plan.js';
 import { episodeToday } from '../matura/mega.js';
 import { render } from '../core/router.js';
@@ -108,7 +108,7 @@ export default async function home(root) {
       h('button', { class: 'btn ghost', onclick: async () => { await loadMathDemo(); render(); } }, 'Try the math demo')));
   }
   for (const t of others) {
-    const blocks = await getBlocks(t.id);
+    const blocks = (await topicBlocks(t.id)) || await getBlocks(t.id);
     const pct = blocks.length ? blocks.reduce((s, b) => s + blockPct(prog.get(b.id) || { storyStep: 0 }, b), 0) / blocks.length : 0;
     const complete = blocks.filter((b) => blockDone(prog.get(b.id), b)).length;
     sec.append(h('a', { class: 'card link fade-in', href: `#/topic/${t.id}` },

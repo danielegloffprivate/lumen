@@ -91,7 +91,10 @@ export async function computePlan({ config, subjects, prog, activity }) {
     partInfo[part] = { part, examDate: exam, deadline, daysLeft, studyDaysLeft: Math.max(0, Math.round(daysLeft * studyShare)), minutes: 0 };
   }
 
-  const [allEstimates, courses] = await Promise.all([getLzEstimates(), getCourses()]);
+  const [allEstimates, courses, mega] = await Promise.all([getLzEstimates(), getCourses(), db.get('kv', 'mega')]);
+  // Blocks skipped for now in the Mega Story ("Skip for now"): the subject goes on with its next block meanwhile.
+  const now = Date.now();
+  const deferred = new Set(Object.entries(mega?.value?.deferred || {}).filter(([, until]) => until > now).map(([id]) => id));
 
   const out = [];
   for (const subject of subjects) {
@@ -100,13 +103,15 @@ export async function computePlan({ config, subjects, prog, activity }) {
     // Work through material in the order you added it, blocks in their topic order.
     // Learning order: easiest first, but never before the blocks it builds on (see course.js).
     const blocks = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
-    let minutes = 0, blocksLeft = 0, next = null;
+    let minutes = 0, blocksLeft = 0, next = null, firstDeferred = null;
     for (const b of blocks) {
       const w = blockWork(b, prog.get(b.id));
       if (!w) continue;
       minutes += w.minutes; blocksLeft++;
+      if (deferred.has(b.id)) { firstDeferred ||= { ...w.step, block: b }; continue; }
       if (!next) next = { ...w.step, block: b };
     }
+    next ||= firstDeferred; // everything left is skipped: then the skipped one after all
     // Lernziele without (enough) material: Claude's estimate for each one — difficulty and size, not just a count.
     // Fallbacks: what your blocks in this subject took per Lernziel, else the average of all estimates, else a default.
     const openLz = st.missing + st.partial;

@@ -12,6 +12,8 @@
 import { db } from '../core/db.js';
 import { generateJSON } from '../ai/claude.js';
 import { getSettings } from '../core/store.js';
+import { notice } from '../core/ui.js';
+import { readyCourses } from './readymade.js';
 
 export const THE_SAGA = `THE MATURA EXPEDITION (frame story of the learner's daily episodes)
 - "You" (the learner) cross twelve regions towards the Summit, where the Great Examination waits on exam day.
@@ -32,6 +34,12 @@ export async function getCourse(slot) { return (await db.get('kv', key(slot)))?.
 export async function getCourses() {
   const out = {};
   for (const r of await db.all('kv')) if (String(r.key).startsWith('course:')) out[r.key.slice(7)] = r.value;
+  // Ready-made packs bring their own course map (shipped with the app); a map Claude made for your blocks wins.
+  const ready = await readyCourses();
+  for (const [slot, c] of Object.entries(ready)) {
+    const own = out[slot];
+    out[slot] = { ...(own || {}), opening: own?.opening || c.opening, blocks: { ...c.blocks, ...(own?.blocks || {}) } };
+  }
   return out;
 }
 /** True if the subject has blocks the map doesn't know yet. */
@@ -138,7 +146,7 @@ export function chartStale(entries, courses) {
     let n = 0;
     for (const e of entries) {
       if (!courseStale(courses[e.subject.slot], e.blocks)) continue;
-      try { await buildCourse(e); n++; } catch { /* try again next time */ }
+      try { await buildCourse(e); n++; } catch (err) { if (err?.name !== 'AbortError') notice(`Couldn’t plan the order of ${e.subject.name} (${err?.message || 'error'}) — Lumen tries again next time.`); }
     }
     return n;
   })().finally(() => { charting = null; });

@@ -15,8 +15,8 @@ const jobs = new Map(); // `${slot}|${lzId}` -> { slot, lz, subject, state: 'que
 const listeners = new Set();
 export const onJobs = (fn) => { listeners.add(fn); return () => listeners.delete(fn); };
 const emit = () => listeners.forEach((fn) => { try { fn(); } catch { /* ignore */ } });
-const keyOf = (slot, lzId) => `${slot}|${lzId}`;
-export const jobOf = (slot, lzId) => jobs.get(keyOf(slot, lzId)) || null;
+const jobKey = (slot, lzId) => `${slot}|${lzId}`; // (not db.keyOf, which is a record's key)
+export const jobOf = (slot, lzId) => jobs.get(jobKey(slot, lzId)) || null;
 export const activeJobs = (slot) => [...jobs.values()].filter((j) => j.slot === slot && j.state !== 'error');
 
 export const subjectLanguage = (id = '') => (/englisch/.test(id) ? 'English' : /franzoesisch/.test(id) ? 'French' : /italienisch/.test(id) ? 'Italian' : /spanisch/.test(id) ? 'Spanish' : 'German');
@@ -35,7 +35,7 @@ export async function foundBySubject(slot) {
 /** Queue Lernziele (objects with id, text, area) of a subject for source search + block writing. */
 export function queueLernziele(subject, lernziele) {
   for (const lz of lernziele) {
-    const k = keyOf(subject.slot, lz.id);
+    const k = jobKey(subject.slot, lz.id);
     const j = jobs.get(k);
     if (j && j.state !== 'error') continue;
     jobs.set(k, { slot: subject.slot, lz, subject, state: 'queued', msg: 'Waiting…', ctrl: new AbortController() });
@@ -46,13 +46,13 @@ export function queueLernziele(subject, lernziele) {
 
 /** Stop a queued or running job (e.g. the switch was turned off again). */
 export function cancelJob(slot, lzId) {
-  const j = jobs.get(keyOf(slot, lzId));
+  const j = jobs.get(jobKey(slot, lzId));
   if (!j) return;
   j.ctrl.abort();
-  jobs.delete(keyOf(slot, lzId));
+  jobs.delete(jobKey(slot, lzId));
   emit();
 }
-export const clearError = (slot, lzId) => { const j = jobOf(slot, lzId); if (j?.state === 'error') { jobs.delete(keyOf(slot, lzId)); emit(); } };
+export const clearError = (slot, lzId) => { const j = jobOf(slot, lzId); if (j?.state === 'error') { jobs.delete(jobKey(slot, lzId)); emit(); } };
 
 let running = false;
 async function run() {
@@ -63,12 +63,12 @@ async function run() {
       const j = [...jobs.values()].find((x) => x.state === 'queued');
       if (!j) break;
       // Switched off while waiting? Then don't spend anything on it.
-      if (!aiOn(await getAiSources(), j.slot, j.lz.id)) { jobs.delete(keyOf(j.slot, j.lz.id)); emit(); continue; }
+      if (!aiOn(await getAiSources(), j.slot, j.lz.id)) { jobs.delete(jobKey(j.slot, j.lz.id)); emit(); continue; }
       try {
         await runOne(j);
-        jobs.delete(keyOf(j.slot, j.lz.id));
+        jobs.delete(jobKey(j.slot, j.lz.id));
       } catch (e) {
-        if (j.ctrl.signal.aborted) jobs.delete(keyOf(j.slot, j.lz.id));
+        if (j.ctrl.signal.aborted) jobs.delete(jobKey(j.slot, j.lz.id));
         else Object.assign(j, { state: 'error', msg: e.message });
       }
       emit();
@@ -131,30 +131,4 @@ async function importPack(subject, lz, pack, via) {
   await saveTopic(topic, blocks);
   return topic;
 }
-
-/* Ready-made packs shipped with the app (js/data/found/<option>/<lz>.json, listed in js/data/found-index.json):
-   made the same way — best web sources per Lernziel — so switching a Lernziel on costs nothing and is instant.
-   They are fetched only when used (not part of the offline download); once imported they live on the device. */
-let indexP = null;
-const bundledIndex = () => (indexP ||= fetch('js/data/found-index.json').then((r) => (r.ok ? r.json() : {})).catch(() => { indexP = null; return {}; }));
-export async function bundledFor(subject) { return new Set((await bundledIndex())[subject.optionId] || []); }
-
-const importing = new Set();
-/** Import the ready-made packs of these Lernziele (skips ones already imported or in progress). Returns how many were added. */
-export async function importBundled(subject, lernziele) {
-  const have = await bundledFor(subject);
-  const found = await foundBySubject(subject.slot);
-  let n = 0;
-  for (const lz of lernziele) {
-    const k = keyOf(subject.slot, lz.id);
-    if (!have.has(lz.id) || found.has(lz.id) || importing.has(k)) continue;
-    importing.add(k);
-    try {
-      const r = await fetch(`js/data/found/${subject.optionId}/${lz.id}.json`);
-      if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      await importPack(subject, lz, await r.json(), 'bundled');
-      n++;
-    } catch (e) { console.warn('ready-made pack', lz.id, e); } finally { importing.delete(k); }
-  }
-  return n;
-}
+// Ready-made packs shipped with the app: see readymade.js.

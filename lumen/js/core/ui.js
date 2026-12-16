@@ -49,10 +49,24 @@ export function dots(total, done, current = -1) {
     h('i', { class: i === current ? 'cur' : i < done ? 'on' : '' })));
 }
 
-export function toast(msg, kind = '') {
+/** A short message. action = { label, onclick } adds a button (e.g. "Undo") and keeps the toast up a bit longer. */
+export function toast(msg, kind = '', action = null) {
   const el = h('div', { class: `toast ${kind}` }, msg);
+  if (action) {
+    el.style.pointerEvents = 'auto';
+    el.append(' ', h('button', { class: 'btn ghost', style: { minHeight: '30px', padding: '.15rem .7rem', marginLeft: '.4rem' }, onclick: () => { el.remove(); action.onclick(); } }, action.label));
+  }
   document.getElementById('toasts').append(el);
-  setTimeout(() => el.remove(), 2800);
+  setTimeout(() => el.remove(), action ? 6000 : 2800);
+}
+
+// A background job failed: tell the learner once (not every retry), instead of only logging it.
+const told = new Map();
+export function notice(msg) {
+  console.warn(msg);
+  if (Date.now() - (told.get(msg) || 0) < 10 * 60 * 1000) return;
+  told.set(msg, Date.now());
+  toast(`⚠️ ${msg}`, 'bad');
 }
 
 export function confirmDialog(message) {

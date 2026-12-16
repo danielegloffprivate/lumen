@@ -83,8 +83,9 @@ export const BLOCK_SCHEMA = obj({
 });
 
 /* ---------- normalisation: never trust input, AI or pasted ---------- */
-const s = (v, d = '') => (typeof v === 'string' ? v.trim() : v == null ? d : String(v).trim());
-const arr = (v) => (Array.isArray(v) ? v : []);
+// Shared normalisers for untrusted input (also used by matura/model.js).
+export const s = (v, d = '') => (typeof v === 'string' ? v.trim() : v == null ? d : String(v).trim());
+export const arr = (v) => (Array.isArray(v) ? v : []);
 const paras = (v) => (Array.isArray(v) ? v.map((x) => s(x)).filter(Boolean) : s(v).split(/\n{2,}/).map((x) => x.trim()).filter(Boolean));
 
 function normMC(q) {
@@ -119,7 +120,8 @@ export function normSourceRefs(refs, sourceCount = 1, legacyLocation = '') {
   return out;
 }
 function normSource(src, i) {
-  return { id: s(src?.id) || `s${i + 1}`, kind: s(src?.kind, 'import'), name: s(src?.name) || s(src?.url) || `Source ${i + 1}`, url: s(src?.url) || null, hasFile: false };
+  const url = /^https?:\/\/\S+$/i.test(s(src?.url)) ? s(src?.url) : null; // only web links (no javascript:, data: …)
+  return { id: s(src?.id) || `s${i + 1}`, kind: s(src?.kind, 'import'), name: s(src?.name) || url || `Source ${i + 1}`, url, hasFile: false };
 }
 
 // A typed-answer spec is usable if every expression parses (and evaluates, for numbers).

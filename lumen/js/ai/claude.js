@@ -3,7 +3,7 @@
 import { getSettings } from '../core/store.js';
 import { recordUsage } from '../core/usage.js';
 
-const SDK_URL = 'https://esm.sh/@anthropic-ai/sdk';
+const SDK_URL = 'https://esm.sh/@anthropic-ai/sdk@1.21.0'; // pinned: a new release can't change or break the app unnoticed
 // Models that support the server-side refusal fallback ("default" routing).
 const FALLBACK_MODELS = new Set(['claude-opus-5-5', 'claude-sonnet-5-5']);
 

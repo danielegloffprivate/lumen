@@ -1,0 +1,416 @@
+{
+ "option": "chemie",
+ "opening": "The path ends at a crooked door, warm to the touch. Inside: the Alchemist’s Workshop, shelves without end, a fire that never quite goes out. Its Keeper looks up from a cluttered bench, studies you for a long moment, and nods. Mira unrolls a blank corner of her map.",
+ "lz": {
+  "chemie-01": {
+   "level": 1,
+   "after": [],
+   "minutes": 45,
+   "intro": "Mira sets her map on the first free bench and dips her pen. “We begin at the door,” she says. Pim is already peering into every jar.",
+   "outro": "A first corner of the Workshop turns to ink. Pim grins: “That wasn’t so scary.” Deeper in, something bubbles."
+  },
+  "chemie-02": {
+   "level": 2,
+   "after": [
+    "chemie-01"
+   ],
+   "minutes": 45,
+   "intro": "Pim tugs your sleeve towards a long table cluttered with strange glassware. The Keeper watches from the shadows and says nothing. Yet.",
+   "outro": "Mira inks a narrow passage along the table. Pim claps once, too loudly, and a shelf rattles somewhere ahead."
+  },
+  "chemie-04": {
+   "level": 1,
+   "after": [],
+   "minutes": 45,
+   "intro": "Behind a curtain, a small study holds very old drawings. Mira lingers here longer than usual. “Everything else in this room rests on this,” she murmurs.",
+   "outro": "The study fills in on the map, line by careful line. Mira smiles faintly. Pim whispers: “Smaller than I thought.”"
+  },
+  "chemie-05": {
+   "level": 2,
+   "after": [
+    "chemie-04"
+   ],
+   "minutes": 30,
+   "intro": "A cabinet of tiny drawers, each labelled in faded ink. Pim pulls one open and gasps. Mira simply says: “Look closely.”",
+   "outro": "Another drawer is mapped. Pim counts the rest and groans. Mira: “One at a time. Always.”"
+  },
+  "chemie-06": {
+   "level": 2,
+   "after": [
+    "chemie-04",
+    "chemie-05"
+   ],
+   "minutes": 30,
+   "intro": "On the far wall hangs a huge chart, half hidden by dust. The Keeper blows some of it away for you, then steps back.",
+   "outro": "Mira copies the chart’s outline into her map. Pim squints at it: “It’s starting to make sense.”"
+  },
+  "chemie-07": {
+   "level": 2,
+   "after": [
+    "chemie-05",
+    "chemie-06"
+   ],
+   "minutes": 45,
+   "intro": "A brass scale stands by the chart, and a line drawn across the floor that Pim keeps stepping over. Mira asks you to look at both.",
+   "outro": "The line on the floor now runs through Mira’s map too. Pim hops across it, triumphant, and nearly falls."
+  },
+  "chemie-08": {
+   "level": 3,
+   "after": [
+    "chemie-06"
+   ],
+   "minutes": 50,
+   "intro": "Mira traces the big chart with one finger, row by row. “Patterns,” she says. “The Keeper wants to know if you can see why.”",
+   "outro": "A whole wall of the Workshop appears on the map. Mira nods slowly, which from her is high praise."
+  },
+  "chemie-09": {
+   "level": 2,
+   "after": [
+    "chemie-06"
+   ],
+   "minutes": 30,
+   "intro": "Pim finds a slate covered in dots and is sure it is a secret code. Mira hands you a piece of chalk.",
+   "outro": "The slate is copied into the map’s margin. Pim: “So it was a code!” Mira does not correct him."
+  },
+  "chemie-10": {
+   "level": 3,
+   "after": [
+    "chemie-09"
+   ],
+   "minutes": 45,
+   "intro": "Two workbenches stand pushed together, as if they could not bear to be apart. Pim finds this very touching. Mira wants you to understand why.",
+   "outro": "Mira inks a bridge between two benches on the map. Pim wipes an imaginary tear. The corridor beyond is opening."
+  },
+  "chemie-11": {
+   "level": 3,
+   "after": [
+    "chemie-10"
+   ],
+   "minutes": 50,
+   "intro": "The Keeper slides a stack of blank sheets across the bench and taps them twice. Drawing is part of every trial here, Mira explains.",
+   "outro": "Your sketches are folded into Mira’s map. Pim pins his favourite one to his hat."
+  },
+  "chemie-12": {
+   "level": 3,
+   "after": [
+    "chemie-11"
+   ],
+   "minutes": 50,
+   "intro": "Up on a high shelf, odd little models hang from threads, turning slowly. Pim wants to touch them. Mira wants you to look first.",
+   "outro": "The high shelf is mapped. Pim spins one model gently and watches it settle. Mira: “Good. Now the pulls between things.”"
+  },
+  "chemie-13": {
+   "level": 3,
+   "after": [
+    "chemie-08",
+    "chemie-10"
+   ],
+   "minutes": 40,
+   "intro": "In a quiet alcove, Mira lays two pebbles on her map and waits. The Keeper leans in, curious what you will notice.",
+   "outro": "The alcove takes shape in ink. Pim says he feels lopsided now, somehow. Mira almost laughs."
+  },
+  "chemie-14": {
+   "level": 3,
+   "after": [
+    "chemie-13"
+   ],
+   "minutes": 50,
+   "intro": "A stone basin fills the corner, its surface strangely still. Pim stares into it for a long time. “It’s hiding something,” he says.",
+   "outro": "Mira draws the basin with unusual care. Pim keeps glancing back at it as you walk on."
+  },
+  "chemie-15": {
+   "level": 3,
+   "after": [
+    "chemie-06",
+    "chemie-08"
+   ],
+   "minutes": 50,
+   "intro": "A row of crystal jars glints by the window, each with a name scratched on its lid. Some names are missing. The Keeper hands you the stylus.",
+   "outro": "The window wall glitters on the map now. Pim reads every label aloud, mostly correctly."
+  },
+  "chemie-16": {
+   "level": 2,
+   "after": [
+    "chemie-15"
+   ],
+   "minutes": 30,
+   "intro": "Four sealed jars stand apart from the others, as if they were important guests. Mira nods at them. “Learn their names.”",
+   "outro": "Four small marks appear on Mira’s map. Pim bows to the jars on the way out, just in case."
+  },
+  "chemie-17": {
+   "level": 3,
+   "after": [
+    "chemie-13",
+    "chemie-15"
+   ],
+   "minutes": 35,
+   "intro": "Pim drops a crystal into the stone basin by accident and freezes. Mira only kneels down beside it. “Watch what happens,” she says.",
+   "outro": "Mira adds a ripple to the basin on her map. Pim is relieved and suddenly very interested."
+  },
+  "chemie-18": {
+   "level": 3,
+   "after": [
+    "chemie-08",
+    "chemie-15"
+   ],
+   "minutes": 45,
+   "intro": "In the back, an anvil and a hammer, and a lamp that hums. The Keeper finally speaks: “Tell me why.” Pim hides behind you.",
+   "outro": "The forge corner is inked in. Pim peeks out: “Did we pass?” The Keeper’s silence sounds like yes."
+  },
+  "chemie-03": {
+   "level": 4,
+   "after": [
+    "chemie-01",
+    "chemie-12",
+    "chemie-14",
+    "chemie-15",
+    "chemie-18"
+   ],
+   "minutes": 60,
+   "intro": "Mira lays all your sketches side by side on the big bench. “Now it fits together,” she says. The Keeper pulls up a chair to watch.",
+   "outro": "A whole wing of the Workshop is complete on the map. Pim does a small, careful dance. Mira turns the page."
+  },
+  "chemie-19": {
+   "level": 3,
+   "after": [
+    "chemie-07"
+   ],
+   "minutes": 40,
+   "intro": "A ledger lies open beside the brass scale, its columns neat and endless. Pim pales. Mira sharpens her pencil and smiles.",
+   "outro": "The ledger’s page is copied into the map. Pim admits the numbers were kinder than they looked."
+  },
+  "chemie-20": {
+   "level": 2,
+   "after": [
+    "chemie-15",
+    "chemie-16"
+   ],
+   "minutes": 40,
+   "intro": "The Keeper writes half a line on the blackboard and stops, chalk raised, waiting for you to finish it.",
+   "outro": "The blackboard now lives on Mira’s map. Pim tries a line of his own; Mira gently fixes it."
+  },
+  "chemie-21": {
+   "level": 3,
+   "after": [
+    "chemie-10",
+    "chemie-20"
+   ],
+   "minutes": 40,
+   "intro": "By the furnace, the air changes, sometimes warmer, sometimes cold. Pim holds out his hands and frowns. Mira asks you to find out why.",
+   "outro": "The furnace room is inked in, warm and cold together. Pim rubs his hands. Somewhere a door creaks open."
+  },
+  "chemie-22": {
+   "level": 3,
+   "after": [
+    "chemie-21"
+   ],
+   "minutes": 35,
+   "intro": "Behind the furnace, a narrow shortcut no one seems to use. The Keeper raises an eyebrow, as if testing whether you notice it.",
+   "outro": "The shortcut appears on the map as a thin dotted line. Pim calls it his favourite path now."
+  },
+  "chemie-23": {
+   "level": 4,
+   "after": [
+    "chemie-20"
+   ],
+   "minutes": 50,
+   "intro": "A great glass vessel stands in the middle of the room. Nothing seems to move inside. Mira says: “Look again. And again.”",
+   "outro": "Mira draws the vessel with two small arrows beside it. Pim keeps staring, still not quite believing."
+  },
+  "chemie-24": {
+   "level": 4,
+   "after": [
+    "chemie-21",
+    "chemie-23"
+   ],
+   "minutes": 60,
+   "intro": "The Keeper sets a hand on the vessel and pushes, just slightly. Pim gasps. Mira asks you what the vessel will do next.",
+   "outro": "The centre of the Workshop is mapped. Pim nudges the vessel himself, then apologises to it. Sour smells drift ahead."
+  },
+  "chemie-25": {
+   "level": 3,
+   "after": [
+    "chemie-15",
+    "chemie-20"
+   ],
+   "minutes": 45,
+   "intro": "A side room with a sharp smell and two rows of bottles facing each other like dancers. Pim holds his nose. Mira takes notes.",
+   "outro": "The side room is inked in. Pim lets go of his nose, bravely. Mira points further down the row."
+  },
+  "chemie-26": {
+   "level": 4,
+   "after": [
+    "chemie-23",
+    "chemie-25"
+   ],
+   "minutes": 60,
+   "intro": "On the wall hangs a long table of names, ranked from top to bottom. The Keeper taps it once. That is all the instruction you get.",
+   "outro": "Mira copies the ranked table into her map. Pim calls it the ladder and starts climbing it in his head."
+  },
+  "chemie-27": {
+   "level": 4,
+   "after": [
+    "chemie-19",
+    "chemie-26"
+   ],
+   "minutes": 50,
+   "intro": "A strip of coloured tiles runs along the floor of the side room. Pim hops from tile to tile. Mira asks you to name each one.",
+   "outro": "The coloured strip appears on the map. Pim lands on the last tile and bows. The Keeper does not look away."
+  },
+  "chemie-28": {
+   "level": 3,
+   "after": [
+    "chemie-27"
+   ],
+   "minutes": 30,
+   "intro": "A tiny shelf of droppers, each holding a little colour. Pim thinks they are paints. Mira lets him think so, for now.",
+   "outro": "Mira adds a dab of colour to the map, the first she has ever used. Pim is astonished."
+  },
+  "chemie-29": {
+   "level": 3,
+   "after": [
+    "chemie-20"
+   ],
+   "minutes": 35,
+   "intro": "A dark corner where things rust and sparkle by turns. The Keeper lights a candle there and steps aside for you.",
+   "outro": "The dark corner is no longer blank. Pim blows the candle out with a grin. Mira: “Not yet. One more step.”"
+  },
+  "chemie-30": {
+   "level": 4,
+   "after": [
+    "chemie-13",
+    "chemie-29"
+   ],
+   "minutes": 55,
+   "intro": "The candle is lit again. This time the Keeper gives you a ledger and a pen, and Mira quietly closes her own book.",
+   "outro": "Mira inks the corner in full. Pim reads your ledger and whistles. Beyond the corner, a doorway glows green."
+  },
+  "chemie-31": {
+   "level": 2,
+   "after": [
+    "chemie-11"
+   ],
+   "minutes": 30,
+   "intro": "The green doorway leads to a greenhouse wing, full of tangled shapes. Pim gapes. “How many are there?” Mira only shrugs.",
+   "outro": "The greenhouse entrance appears on the map. Pim is still counting. Mira tells him to stop; there is no end."
+  },
+  "chemie-32": {
+   "level": 3,
+   "after": [
+    "chemie-12",
+    "chemie-31"
+   ],
+   "minutes": 50,
+   "intro": "Along the greenhouse wall, families of shapes are arranged in rows. The Keeper walks you past each row slowly, saying nothing.",
+   "outro": "Four rows are inked into the greenhouse. Pim names them after his aunts. Mira lets it slide."
+  },
+  "chemie-33": {
+   "level": 3,
+   "after": [
+    "chemie-32"
+   ],
+   "minutes": 35,
+   "intro": "Pim swears two of the shapes are the same. Mira looks, then hands you both. “Are they?” she asks.",
+   "outro": "The map gains two twin symbols, side by side. Pim insists he knew all along."
+  },
+  "chemie-34": {
+   "level": 3,
+   "after": [
+    "chemie-32"
+   ],
+   "minutes": 50,
+   "intro": "On the greenhouse tables, the shapes wear little tags and ornaments. Mira wants you to recognise every one by heart.",
+   "outro": "Mira inks small badges onto the greenhouse map. Pim makes himself a badge out of paper."
+  },
+  "chemie-35": {
+   "level": 4,
+   "after": [
+    "chemie-33",
+    "chemie-34"
+   ],
+   "minutes": 60,
+   "intro": "The Keeper hands you a box of labels and points at a crowded shelf. Some labels fit, some do not. Pim offers to help. You decline, gently.",
+   "outro": "Every label on the shelf now sits in Mira’s map. Pim reads them aloud like poetry. Further back, the workbenches stir."
+  },
+  "chemie-36": {
+   "level": 4,
+   "after": [
+    "chemie-20",
+    "chemie-32",
+    "chemie-34"
+   ],
+   "minutes": 70,
+   "intro": "At the back of the greenhouse, three workbenches stand side by side, each with its own tools. Mira says: “Three trials. One at a time.”",
+   "outro": "The three benches are inked in. Pim leans on one, exhausted and proud. Mira points to a kitchen-like room beyond."
+  },
+  "chemie-37": {
+   "level": 4,
+   "after": [
+    "chemie-36"
+   ],
+   "minutes": 45,
+   "intro": "The next room smells of a kitchen, oddly homely in such a place. Pim relaxes at once. Mira does not.",
+   "outro": "The kitchen room is mapped. Pim looks for something to eat. Mira hands him a bar of something strange instead."
+  },
+  "chemie-38": {
+   "level": 3,
+   "after": [
+    "chemie-17",
+    "chemie-37"
+   ],
+   "minutes": 45,
+   "intro": "Pim sniffs the strange bar and sneezes. The Keeper almost smiles, then waits for your explanation.",
+   "outro": "Mira inks a small washbasin into the map. Pim washes his hands twice, just to see. The pantry door is ajar."
+  },
+  "chemie-39": {
+   "level": 4,
+   "after": [
+    "chemie-12",
+    "chemie-34"
+   ],
+   "minutes": 50,
+   "intro": "In the pantry, rings and long chains are stacked on the shelves. Pim thinks they are jewellery. Mira hands you a lens.",
+   "outro": "The pantry shelves are mapped. Pim puts a chain around his neck. Mira does not stop him."
+  },
+  "chemie-40": {
+   "level": 4,
+   "after": [
+    "chemie-36",
+    "chemie-39"
+   ],
+   "minutes": 45,
+   "intro": "Pim tries to link two rings and fails. The Keeper takes them, sets them back down, and looks at you instead.",
+   "outro": "Mira links two small symbols on her map. Pim tries again with his rings and finally manages."
+  },
+  "chemie-41": {
+   "level": 4,
+   "after": [
+    "chemie-34",
+    "chemie-36"
+   ],
+   "minutes": 55,
+   "intro": "Deep in the pantry, the Keeper opens a last drawer of tiny, careful drawings. Mira steps closer. This is near the end.",
+   "outro": "Mira inks the last drawer. Pim goes quiet for once. A window at the end of the hall stands open."
+  },
+  "chemie-42": {
+   "level": 3,
+   "after": [
+    "chemie-27",
+    "chemie-30"
+   ],
+   "minutes": 45,
+   "intro": "Through the open window, the sky outside looks hazy. The Keeper joins you there, and for the first time, speaks at length.",
+   "outro": "Mira draws the window and the sky beyond it. Pim breathes deeply and coughs. One trial remains."
+  },
+  "chemie-43": {
+   "level": 4,
+   "after": [
+    "chemie-35",
+    "chemie-42"
+   ],
+   "minutes": 35,
+   "intro": "Beside the window, a small furnace and a pile of discarded things. The Keeper gestures: the last question of the Workshop is yours.",
+   "outro": "The Workshop is fully inked. The Keeper places the seal in your hand. Pim cheers; Mira rolls up the map. Onward."
+  }
+ }
+}

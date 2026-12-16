@@ -44,7 +44,7 @@ export default async function trialView(root, { id }) {
   const openPdf = async (page) => {
     const f = await db.get('sources', `trial:${trial.id}`);
     if (!f) return toast('The original PDF is not stored.', 'bad');
-    const url = URL.createObjectURL(f.blob);
+    const url = URL.createObjectURL(new Blob([f.blob], { type: 'application/pdf' })) // trial exams are PDFs: always open as one;
     window.open(page ? `${url}#page=${page}` : url, '_blank');
     setTimeout(() => URL.revokeObjectURL(url), 60000);
   };

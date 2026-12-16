@@ -1,6 +1,7 @@
 import { h, topbar, toast, confirmDialog } from '../core/ui.js';
 import { getSettings, setSettings, MODELS } from '../core/store.js';
-import { db, STORES } from '../core/db.js';
+import { db, STORES, keyOf, isReadyMade } from '../core/db.js';
+import { mergeRecord } from '../sync/merge.js';
 import { testKey } from '../ai/claude.js';
 import { getUsage } from '../core/usage.js';
 import { download } from './common.js';
@@ -69,7 +70,12 @@ export default async function settingsView(root) {
         const data = {};
         for (const st of STORES.filter((x) => x !== 'sources' && x !== 'tombstones')) data[st] = await db.all(st);
         data.kv = data.kv.filter((k) => !['settings', 'syncConfig', 'syncState'].includes(k.key)); // never export the API key or sync state
-        download(`lumen-backup-${new Date().toISOString().slice(0, 10)}.json`, { format: 'lumen-backup', version: 1, data });
+        // Ready-made packs are rebuilt from the app's own files; your progress on them is in 'progress'.
+        data.topics = data.topics.filter((t) => !isReadyMade(t.id));
+        data.blocks = data.blocks.filter((b) => !isReadyMade(b.id));
+        // Figures: a Blob doesn't survive JSON — store it as a data URL.
+        data.media = await Promise.all(data.media.map(async (m) => (m.blob instanceof Blob ? { ...m, blob: undefined, blobData: await blobToDataUrl(m.blob) } : { ...m, blob: undefined })));
+        download(`lumen-backup-${new Date().toISOString().slice(0, 10)}.json`, { format: 'lumen-backup', version: 2, data });
       } }, 'Download backup (progress + topics)'),
       h('button', { class: 'btn block', onclick: () => {
         const inp = h('input', { type: 'file', accept: '.json' });
@@ -77,8 +83,8 @@ export default async function settingsView(root) {
           try {
             const b = JSON.parse(await inp.files[0].text());
             if (b.format !== 'lumen-backup') throw new Error('Not a Lumen backup file.');
-            for (const [st, rows] of Object.entries(b.data)) if (STORES.includes(st) && st !== 'tombstones') await db.putMany(st, rows);
-            toast('Backup restored', 'good');
+            const n = await restoreBackup(b.data);
+            toast(n ? `Backup restored (${n} record${n > 1 ? 's' : ''} updated)` : 'Nothing to restore — this device is already up to date', 'good');
           } catch (e) { toast(e.message, 'bad'); }
         });
         inp.click();
@@ -107,3 +113,39 @@ export default async function settingsView(root) {
   root.append(h('p', { class: 'small faint center', style: { marginTop: '2rem' } }, 'Lumen · works offline · without sync, your data stays on this device (except text sent to Claude when generating).'));
   return offSync;
 }
+
+const blobToDataUrl = (blob) => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsDataURL(blob); });
+const dataUrlToBlob = async (url) => (await fetch(url)).blob();
+
+/**
+ * Restore a backup WITHOUT winding anything back: each record is combined with the one on this device
+ * the same way sync combines two devices (progress keeps the best of both; otherwise the newer edit wins).
+ * Only records that actually change are written. Returns how many changed.
+ */
+export async function restoreBackup(data) {
+  let n = 0;
+  for (const [st, rows] of Object.entries(data || {})) {
+    if (!STORES.includes(st) || st === 'tombstones' || !Array.isArray(rows)) continue;
+    const out = [];
+    for (let row of rows) {
+      const key = keyOf(st, row);
+      if (key == null || ((st === 'topics' || st === 'blocks') && isReadyMade(key))) continue;
+      if (st === 'kv' && ['settings', 'syncConfig', 'syncState'].includes(key)) continue;
+      if (st === 'media') {
+        const { blobData, ...rest } = row;
+        row = rest;
+        if (blobData) row.blob = await dataUrlToBlob(blobData);
+        else delete row.blob; // old backups stored figures as {} — useless
+        if (!(row.blob instanceof Blob)) continue;
+      }
+      const local = await db.get(st, key);
+      const merged = local ? mergeRecord(st, local, { ...row, _mtime: row._mtime || 0 }) : row;
+      if (local && JSON.stringify(strip(merged)) === JSON.stringify(strip(local))) continue;
+      const { _dirty, _mtime, ...clean } = merged;
+      out.push(clean);
+    }
+    if (out.length) { await db.putMany(st, out); n += out.length; }
+  }
+  return n;
+}
+const strip = (r) => { const { _dirty, _mtime, blob, ...rest } = r || {}; return rest; };

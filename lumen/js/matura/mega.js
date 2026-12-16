@@ -4,8 +4,12 @@
 // (EXTRA), so one episode = enough for the day. An episode is a chain of short STEPS:
 //  • the most urgent subject according to your study plan comes first,
 //  • subjects alternate (never the same twice in a row — interleaving helps memory),
-//  • every 3rd step is a quick review of something you finished a while ago (spaced repetition),
-//  • now and then: "Teach it back" (explain a concept in 2 sentences) or a short oral exam question,
+//  • every 3rd step is a quick review of something you finished a while ago (spaced repetition: a block comes back
+//    after 3 days, then 6, 12, 24, 30 — each review doubles the gap),
+//  • now and then: "Teach it back" (at least 5 steps apart) or a short oral exam question (at least 8 apart) — each
+//    one waits for the next free step instead of being lost when a review takes its turn,
+//  • every 10th step, if a subject still has Lernziele without blocks: a step to fill that gap,
+//  • a block you're stuck on can be skipped for now ("Skip for now": it comes back in 2 days),
 //  • steps are short: a few story scenes, an exam, the exercise trainer, or a review round.
 // Around the steps (views/mega.js): a 60-second warm-up on what you did last time, memory echoes
 // (single questions that are due) between steps, and a cliffhanger for tomorrow when the episode is done.
@@ -21,15 +25,19 @@ import { gamesFor } from '../core/registry.js';
 import { computePlan } from './plan.js';
 import { getSettings } from '../core/store.js';
 import { getCourses } from './course.js';
+import { readyFor } from './readymade.js';
 
 export const STORY_SCENES_PER_EPISODE = 3; // story scenes per step
-const REVIEW_AFTER_DAYS = 3;
+const REVIEW_AFTER_DAYS = 3;   // first review after 3 days; each review doubles the gap (max 30)
+const REVIEW_MAX_DAYS = 30;
+const MATERIAL_EVERY = 10;     // every 10th step: fill a gap (Lernziele without blocks), if there is one
+export const DEFER_DAYS = 2;   // "Skip for now": the block comes back after this
 const EXTRA = 1.1;      // "or even a bit more": +10 % over the daily minimum
 const MIN_EPISODE = 10; // minutes
 const BONUS_EPISODE = 15;
 export const MINI_EPISODE = 5; // low-energy day: warm-up + one scene
-const EXPLAIN_EVERY = 5;       // every 5th step: Teach it back
-const ORAL_EVERY = 8;          // every 8th step (offset 4): a short oral exam question (needs Claude)
+const EXPLAIN_EVERY = 5;       // Teach it back: at least every 5 steps
+const ORAL_EVERY = 8;          // a short oral exam question at least every 8 steps, the first at step 4 (needs Claude)
 
 // Each subject is a region of the expedition map.
 const REGIONS = {
@@ -116,7 +124,22 @@ export async function startStep(step) {
   const m = await getMega();
   const current = m.current?.date === dayKey() ? { ...m.current, steps: (m.current.steps || 0) + 1 } : m.current;
   const blocks = step.block?.id ? [...(m.blocks || []).filter((id) => id !== step.block.id), step.block.id].slice(-12) : (m.blocks || []);
-  await saveMega({ ...m, legs: (m.legs || 0) + 1, history: [...m.history, step.subject.slot].slice(-12), blocks, current });
+  const n = (m.legs || 0) + 1;
+  const reviewed = { ...(m.reviewed || {}) };
+  if (step.kind === 'review' && step.block?.id) reviewed[step.block.id] = (reviewed[step.block.id] || 0) + 1;
+  await saveMega({
+    ...m, legs: n, history: [...m.history, step.subject.slot].slice(-12), blocks, current, reviewed,
+    ...(step.kind === 'explain' ? { lastExplain: n } : step.kind === 'oral' ? { lastOral: n } : step.kind === 'material' ? { lastMaterial: n } : {}),
+  });
+}
+
+/** "Skip for now": leave this block out for DEFER_DAYS days (the subject goes on with its next block). */
+export async function deferBlock(blockId) {
+  const m = await getMega();
+  const now = Date.now();
+  const deferred = Object.fromEntries(Object.entries(m.deferred || {}).filter(([, until]) => until > now));
+  deferred[blockId] = now + DEFER_DAYS * 864e5;
+  await saveMega({ ...m, deferred });
 }
 
 /** Chronicle: the outro of a recently played block that is now mastered and hasn't been told yet. */
@@ -162,7 +185,7 @@ function introFor(kind, region, title, n, extra = '') {
       `Pim scratches his head: “Wait… how did ‘${title}’ go again?” ${extra}`,
     ],
     material: [
-      `Mira’s map of the ${region} is still blank: ${extra}. Bring your notes or a chapter — Lumen turns them into new chapters.`,
+      `Mira’s map of the ${region} still has blank patches: ${extra}. Fill them in — then the path goes on.`,
     ],
     explain: [
       `Pim missed the lesson on “${title}”. By the campfire in the ${region}, he asks you to explain it — in your own words.`,
@@ -215,15 +238,17 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
       const p = ctx.prog.get(b.id);
       if (!blockDone(p, b)) continue;
       const stale = (now - (p?.lastPlayed || 0)) / 864e5;
-      if (stale < REVIEW_AFTER_DAYS) continue;
+      const gap = Math.min(REVIEW_MAX_DAYS, REVIEW_AFTER_DAYS * 2 ** (mega.reviewed?.[b.id] || 0));
+      if (stale < gap) continue;
       const games = gamesFor(b);
       if (games.length) reviews.push({ x, block: b, stale, game: pickOne(games, n + b.title.length) });
     }
   }
   reviews.sort((a, b) => (b.stale * variety(b.x.subject.slot)) - (a.stale * variety(a.x.subject.slot)));
 
-  // 3) Subjects without material.
-  const material = plan.subjects.filter((x) => !x.next && x.openLz && allowed(x)).sort((a, b) => b.urgency - a.urgency);
+  // 3) Subjects with Lernziele that have no blocks yet (most urgent first; ones with nothing else to do first).
+  const material = plan.subjects.filter((x) => x.openLz && allowed(x)).sort((a, b) => (!a.next - !b.next) * -1 || b.urgency - a.urgency);
+  const materialDue = !mini && n - (mega.lastMaterial || 0) >= MATERIAL_EVERY;
 
   // 4) Teach it back: a block whose story you've done, not touched today, explained the fewest times.
   const explain = () => {
@@ -248,8 +273,10 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
   let review = n % 3 === 0 ? (reviews.find((r) => r.x.subject.slot !== last) || (learn.length ? null : reviews[0])) : (!learn.length ? reviews[0] : null);
   // A low-energy day never starts an 8-minute exam if a short review is possible.
   if (!review && mini && learn.length && ['exam', 'secure'].includes(learn[0].x.next.kind)) review = reviews.find((r) => r.x.subject.slot !== last) || reviews[0] || null;
-  const ex = !review && !mini && n % EXPLAIN_EVERY === 0 ? explain() : null;
-  const or = !review && !ex && !mini && n % ORAL_EVERY === 4 && settings.apiKey && navigator.onLine ? oral() : null;
+  // Due by distance from the last one, so a review taking a step doesn't cancel them — they move to the next step.
+  const gapStep = !review && materialDue && learn.length && material.length ? material[0] : null;
+  const ex = !review && !gapStep && !mini && n - (mega.lastExplain || 0) >= EXPLAIN_EVERY ? explain() : null;
+  const or = !review && !gapStep && !ex && !mini && n - (mega.lastOral ?? (4 - ORAL_EVERY)) >= ORAL_EVERY && settings.apiKey && navigator.onLine ? oral() : null;
   if (review) {
     const r = review;
     ep = { kind: 'review', x: r.x, block: r.block, title: r.block.title, label: `Review: ${r.game.icon} ${r.game.name}`, href: `#/play/${r.block.id}/${r.game.id}?mega=1`, min: r.game.minutes || 2, extra: `${Math.round(r.stale)} days since you last practised it.` };
@@ -257,6 +284,12 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     ep = { kind: 'oral', x: or, title: `${or.subject.name}: oral exam`, label: '🗣️ Oral exam practice: 1 question, speak 2–3 min', href: `#/oral/${or.subject.slot}?mega=1`, min: 7 };
   } else if (ex) {
     ep = { kind: 'explain', x: ex.x, block: ex.block, title: ex.block.title, label: '🗣️ Teach it back: explain in 2 sentences', href: `#/play/${ex.block.id}/explain?mega=1`, min: 3 };
+  } else if (gapStep) {
+    const x = gapStep;
+    const ready = (await readyFor(x.subject)).size > 0;
+    ep = ready
+      ? { kind: 'material', x, title: x.subject.name, label: 'Switch on the ready-made blocks for its open Lernziele', href: `#/subject/${x.subject.slot}?tab=lernziele&filter=open`, min: 3, extra: `${x.openLz} Lernziele have no blocks yet` }
+      : { kind: 'material', x, title: x.subject.name, label: 'Add material', href: `#/add?subject=${x.subject.slot}`, min: 10, extra: `${x.openLz} Lernziele have no material yet` };
   } else if (learn.length) {
     const { x } = learn[0];
     const s = x.next;
@@ -271,7 +304,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
       nextScene: isStory ? s.block.story?.scenes?.[p?.storyStep || 0]?.heading || '' : '',
     };
   } else if (material.length) {
-    const x = material[0];
+    const x = material.find((m) => !m.next) || material[0];
     ep = { kind: 'material', x, title: x.subject.name, label: 'Add material', href: `#/add?subject=${x.subject.slot}`, min: 10, extra: `${x.openLz} Lernziele have no material yet` };
   }
   if (!ep) return { plan, episode: null };

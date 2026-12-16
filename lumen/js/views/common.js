@@ -12,7 +12,7 @@ export function sourceButton(topic, src, location) {
   const icon = h('div', { class: 'emoji', style: { fontSize: '1.2rem' } }, ICONS[src.kind] || '📄');
   const row = (arrow) => h('div', { class: 'row' }, icon, label, arrow ? h('span', { class: 'faint' }, '↗') : null);
 
-  if (src.url) {
+  if (src.url && /^https?:\/\//i.test(src.url)) {
     return h('a', { class: 'card link', href: src.url, target: '_blank', rel: 'noopener' }, row(true));
   }
   if (src.hasFile) {
@@ -21,7 +21,11 @@ export function sourceButton(topic, src, location) {
       onclick: async () => {
         const f = await getSourceFile(topic.id, src.id);
         if (!f) return toast('The source file is no longer stored.', 'bad');
-        const url = URL.createObjectURL(f.blob);
+        // Only PDFs and images open as themselves. Anything else (e.g. a saved .html page) opens as plain text,
+        // so scripts in it can never run with Lumen's rights.
+        const type = f.type || f.blob?.type || '';
+        const safeType = /^(application\/pdf|image\/(jpeg|png|webp|gif))$/.test(type);
+        const url = URL.createObjectURL(new Blob([f.blob], { type: safeType ? type : 'text/plain;charset=utf-8' }));
         const pageMatch = /p(?:age|\.)?\s*(\d+)/i.exec(location || '');
         window.open(f.type === 'application/pdf' && pageMatch ? `${url}#page=${pageMatch[1]}` : url, '_blank');
         setTimeout(() => URL.revokeObjectURL(url), 60_000);
