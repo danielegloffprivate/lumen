@@ -94,6 +94,16 @@ async function importOne(subject, lz, hash) {
     if (effort && !b.effort?.minutes) b.effort = effort;
   });
   topic.groups.forEach((g) => { g.id = gids.get(g.id); g.blockIds = g.blockIds.map((id) => ids.get(id)); });
+  // Blocks added later to fill a knowledge gap sit at the end of the pack (so ids — and your progress — stay
+  // where they were); the course map lists them under "prep" (1-based pack positions) and they move to the front.
+  const prep = (ce?.prep || []).map((n) => `${tid}-${n}`).filter((id) => blocks.some((b) => b.id === id));
+  if (prep.length && topic.groups.length) {
+    topic.groups.forEach((g) => { g.blockIds = g.blockIds.filter((id) => !prep.includes(id)); });
+    topic.groups[0].blockIds.unshift(...prep);
+    topic.groups = topic.groups.filter((g) => g.blockIds.length);
+    const order = topic.groups.flatMap((g) => g.blockIds);
+    blocks.forEach((b) => { b.order = order.indexOf(b.id); if (prep.includes(b.id)) b.groupId = topic.groups[0].id; });
+  }
   Object.assign(topic, {
     id: tid, subjectId: subject.slot, createdAt: old?.createdAt || topic.createdAt,
     found: { slot: subject.slot, lz: lz.id, option: subject.optionId, at: Date.now(), why: [], via: 'bundled', hash },

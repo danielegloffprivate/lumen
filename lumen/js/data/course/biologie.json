@@ -5,9 +5,12 @@
   "biologie-01": {
    "level": 1,
    "after": [],
-   "minutes": 42,
+   "minutes": 57,
    "intro": "Mira kneels at the forest's edge and sharpens her pen. \"We start with the smallest things,\" she says. Pim leans in, squinting at nothing.",
-   "outro": "The first thin line of ink appears on the blank sheet; Pim grins as if he drew it himself."
+   "outro": "The first thin line of ink appears on the blank sheet; Pim grins as if he drew it himself.",
+   "prep": [
+    4
+   ]
   },
   "biologie-02": {
    "level": 2,
@@ -41,9 +44,12 @@
     "biologie-04",
     "biologie-06"
    ],
-   "minutes": 52,
+   "minutes": 80,
    "intro": "The light falls in bright columns through the leaves. Mira points upward, then downward. \"This chapter is long. Take it slowly.\"",
-   "outro": "A wide stretch of the map fills with ink, and Pim cheers loudly enough to startle a bird."
+   "outro": "A wide stretch of the map fills with ink, and Pim cheers loudly enough to startle a bird.",
+   "prep": [
+    3
+   ]
   },
   "biologie-06": {
    "level": 2,
@@ -75,7 +81,8 @@
   "biologie-09": {
    "level": 2,
    "after": [
-    "biologie-04"
+    "biologie-04",
+    "biologie-13"
    ],
    "minutes": 38,
    "intro": "Mira draws a circle and does not close it. \"Everything here begins again,\" she says. Pim frowns and follows you in.",
@@ -84,7 +91,8 @@
   "biologie-10": {
    "level": 3,
    "after": [
-    "biologie-09"
+    "biologie-09",
+    "biologie-13"
    ],
    "minutes": 40,
    "intro": "The trail splits in two and then in two again. Pim counts on his fingers and gives up. Mira waits for you.",
@@ -111,9 +119,12 @@
   "biologie-13": {
    "level": 1,
    "after": [],
-   "minutes": 29,
+   "minutes": 44,
    "intro": "A clearing opens, full of old carved names. Pim asks what they all mean. Mira hands you the pen instead.",
-   "outro": "The carved names are copied onto the map; Pim says them aloud, now without stumbling."
+   "outro": "The carved names are copied onto the map; Pim says them aloud, now without stumbling.",
+   "prep": [
+    3
+   ]
   },
   "biologie-14": {
    "level": 4,
@@ -244,9 +255,12 @@
    "after": [
     "biologie-26"
    ],
-   "minutes": 36,
+   "minutes": 56,
    "intro": "Pim asks an awkward question and turns red. Mira answers calmly and hands you the next page.",
-   "outro": "Another short stretch is inked; Pim, relieved, starts whistling again."
+   "outro": "Another short stretch is inked; Pim, relieved, starts whistling again.",
+   "prep": [
+    3
+   ]
   },
   "biologie-28": {
    "level": 4,
@@ -261,9 +275,12 @@
   "biologie-29": {
    "level": 2,
    "after": [],
-   "minutes": 35,
+   "minutes": 52,
    "intro": "At the forest's heart stands a tree with a crown so dense the light barely reaches in. Mira looks up for a long time.",
-   "outro": "The great crown is sketched onto the map, still full of mysteries Mira leaves blank on purpose."
+   "outro": "The great crown is sketched onto the map, still full of mysteries Mira leaves blank on purpose.",
+   "prep": [
+    3
+   ]
   },
   "biologie-30": {
    "level": 2,
@@ -459,9 +476,12 @@
    "after": [
     "biologie-45"
    ],
-   "minutes": 42,
+   "minutes": 65,
    "intro": "Mira walks you from the water's edge up the hillside, stopping at every plant. \"Name them as we climb,\" she says.",
-   "outro": "The green slope is mapped step by step; Pim has a leaf behind each ear."
+   "outro": "The green slope is mapped step by step; Pim has a leaf behind each ear.",
+   "prep": [
+    3
+   ]
   },
   "biologie-51": {
    "level": 3,

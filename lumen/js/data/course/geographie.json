@@ -48,7 +48,8 @@
   "geographie-06": {
    "level": 3,
    "after": [
-    "geographie-05"
+    "geographie-05",
+    "geographie-12"
    ],
    "minutes": 68,
    "intro": "Mira draws a faint line across the new band. \"Now see what it means for those who live there.\" Pim is already sketching tiny fields in the margin.",
@@ -57,9 +58,12 @@
   "geographie-07": {
    "level": 2,
    "after": [],
-   "minutes": 34,
+   "minutes": 53,
    "intro": "Beneath the table, a trapdoor opens onto a narrow stair. Mira lights a lamp. \"The map goes down as well as across,\" she says.",
-   "outro": "A cross-section of the map appears in the lamplight; Pim's echo rolls further down the stairs."
+   "outro": "A cross-section of the map appears in the lamplight; Pim's echo rolls further down the stairs.",
+   "prep": [
+    3
+   ]
   },
   "geographie-08": {
    "level": 2,
@@ -101,9 +105,12 @@
   "geographie-12": {
    "level": 2,
    "after": [],
-   "minutes": 37,
+   "minutes": 57,
    "intro": "A ladder leads up to a glass dome above the Map Room. Pim climbs first, wobbling. Mira follows, the empty sky-chart rolled under her arm.",
-   "outro": "The sky-chart fills with layers of ink and curling arrows; Pim waves down from the very top of the ladder."
+   "outro": "The sky-chart fills with layers of ink and curling arrows; Pim waves down from the very top of the ladder.",
+   "prep": [
+    3
+   ]
   },
   "geographie-13": {
    "level": 3,
@@ -119,7 +126,8 @@
    "level": 3,
    "after": [
     "geographie-06",
-    "geographie-13"
+    "geographie-13",
+    "geographie-12"
    ],
    "minutes": 40,
    "intro": "Mira lays coloured ribbons around the great globe, one after another. Pim asks which one is home. \"Find out,\" Mira says.",
@@ -148,9 +156,12 @@
    "after": [
     "geographie-16"
    ],
-   "minutes": 35,
+   "minutes": 54,
    "intro": "Mira places two very different figure-tables next to each other. \"Same world,\" she says. \"Different lives.\" Pim walks slowly between them.",
-   "outro": "Two sides of the map are inked in different shades; Pim asks whether they will ever meet."
+   "outro": "Two sides of the map are inked in different shades; Pim asks whether they will ever meet.",
+   "prep": [
+    3
+   ]
   },
   "geographie-18": {
    "level": 3,
@@ -200,9 +211,12 @@
     "geographie-16",
     "geographie-21"
    ],
-   "minutes": 18,
+   "minutes": 39,
    "intro": "The model city begins to grow under your hands, street by street. Pim adds houses faster than Mira can ink them in.",
-   "outro": "The city spreads across its table; Mira marks the edges and wonders where it will stop."
+   "outro": "The city spreads across its table; Mira marks the edges and wonders where it will stop.",
+   "prep": [
+    2
+   ]
   },
   "geographie-24": {
    "level": 3,
@@ -241,9 +255,12 @@
   "geographie-28": {
    "level": 3,
    "after": [],
-   "minutes": 42,
+   "minutes": 68,
    "intro": "Pim lays out tiny tracks, roads and threads between the pins on the home map. Some cross, some tangle. Mira hands you the tweezers.",
-   "outro": "Lines of every kind run through the home map; Pim proudly untangles the last knot."
+   "outro": "Lines of every kind run through the home map; Pim proudly untangles the last knot.",
+   "prep": [
+    3
+   ]
   },
   "geographie-29": {
    "level": 3,
@@ -263,7 +280,9 @@
   },
   "geographie-31": {
    "level": 2,
-   "after": [],
+   "after": [
+    "geographie-17"
+   ],
    "minutes": 34,
    "intro": "The Keeper opens the last wing of the Map Room: a busy hall of workbenches and ledgers. Pim's eyes go wide. Mira unrolls a timeline.",
    "outro": "The timeline fills from end to end; Pim wants to try every workbench in the hall."
@@ -292,9 +311,12 @@
    "after": [
     "geographie-32"
    ],
-   "minutes": 51,
+   "minutes": 78,
    "intro": "Model ships crowd a long table, loaded with tiny sacks and crates. Pim tries to follow one across the room and loses it among the others.",
-   "outro": "Shipping routes stretch across the map; the Keeper studies them and taps one, thoughtful."
+   "outro": "Shipping routes stretch across the map; the Keeper studies them and taps one, thoughtful.",
+   "prep": [
+    3
+   ]
   },
   "geographie-35": {
    "level": 3,

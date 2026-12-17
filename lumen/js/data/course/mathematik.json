@@ -198,23 +198,30 @@
   "mathematik-65": {
    "level": 1,
    "after": [],
-   "minutes": 63,
+   "minutes": 95,
    "intro": "The Arrow Yard. Archers' marks scatter across the stones, all pointing somewhere. Mira picks one up. \"Each knows where it is going.\"",
-   "outro": "The yard is inked with small arrows. Pim keeps following them in circles."
+   "outro": "The yard is inked with small arrows. Pim keeps following them in circles.",
+   "prep": [
+    3
+   ]
   },
   "mathematik-67": {
    "level": 2,
    "after": [
     "mathematik-65"
    ],
-   "minutes": 76,
+   "minutes": 114,
    "intro": "Under the yard lies a grid of old foundations. Mira kneels and lays her ruler along the lines. \"Everything stands on a frame.\"",
-   "outro": "The foundations show through the map like a faint net. Pim feels steadier walking on them."
+   "outro": "The foundations show through the map like a faint net. Pim feels steadier walking on them.",
+   "prep": [
+    3
+   ]
   },
   "mathematik-68": {
    "level": 2,
    "after": [
-    "mathematik-67"
+    "mathematik-67",
+    "mathematik-65"
    ],
    "minutes": 76,
    "intro": "Markers stand at crossings and corners. Pim wants to know how far apart they are. Mira hands him the question, then you.",
@@ -246,9 +253,12 @@
     "mathematik-70",
     "mathematik-83"
    ],
-   "minutes": 89,
+   "minutes": 137,
    "intro": "A courtyard of tiled shapes, some old, some cracked. The Keeper's builders need to know how much stone each one holds.",
-   "outro": "The tiled courtyard is drawn in full. The Arrow Yard lies complete behind you."
+   "outro": "The tiled courtyard is drawn in full. The Arrow Yard lies complete behind you.",
+   "prep": [
+    3
+   ]
   },
   "mathematik-73": {
    "level": 3,
@@ -305,7 +315,8 @@
    "level": 3,
    "after": [
     "mathematik-73",
-    "mathematik-67"
+    "mathematik-67",
+    "mathematik-65"
    ],
    "minutes": 92,
    "intro": "A staircase leads off the plain into open space. Here the roads float, and whole floors hang in the air. Pim clings to the railing.",
@@ -354,33 +365,43 @@
    "after": [
     "mathematik-29"
    ],
-   "minutes": 47,
+   "minutes": 97,
    "intro": "From the tower's balcony, paths run toward the horizon, hugging invisible walls. Mira asks you to draw those walls.",
-   "outro": "Faint dashed walls cross Mira's map. Pim steps carefully around them, just in case."
+   "outro": "Faint dashed walls cross Mira's map. Pim steps carefully around them, just in case.",
+   "prep": [
+    2
+   ]
   },
   "mathematik-32": {
    "level": 3,
    "after": [
     "mathematik-26"
    ],
-   "minutes": 48,
+   "minutes": 97,
    "intro": "The Workshop of Change sits below the tower, full of ticking instruments. Mira lifts one carefully. \"First, ask where it works.\"",
-   "outro": "The workshop's door is inked. Pim already eyes the shelves of tools beyond it."
+   "outro": "The workshop's door is inked. Pim already eyes the shelves of tools beyond it.",
+   "prep": [
+    2
+   ]
   },
   "mathematik-34": {
    "level": 3,
    "after": [
     "mathematik-32"
    ],
-   "minutes": 88,
+   "minutes": 137,
    "intro": "Shelves of tools line the workshop. Each has its own grip and purpose. Pim grabs three at once and drops two.",
-   "outro": "The tool shelves are drawn neatly on the map. Pim has finally learned to hold one at a time."
+   "outro": "The tool shelves are drawn neatly on the map. Pim has finally learned to hold one at a time.",
+   "prep": [
+    3
+   ]
   },
   "mathematik-36": {
    "level": 4,
    "after": [
     "mathematik-34",
-    "mathematik-17"
+    "mathematik-17",
+    "mathematik-32"
    ],
    "minutes": 114,
    "intro": "The workbench. Here the tools have to work together, nested inside each other. Mira rolls up her sleeves for the first time.",
@@ -412,7 +433,8 @@
     "mathematik-36",
     "mathematik-30",
     "mathematik-06",
-    "mathematik-19"
+    "mathematik-19",
+    "mathematik-34"
    ],
    "minutes": 140,
    "intro": "The Great Hall of the workshop holds one curve, painted across the whole wall. Mira wants it on the map entirely, every rise and every turn.",
@@ -421,7 +443,8 @@
   "mathematik-42": {
    "level": 4,
    "after": [
-    "mathematik-41"
+    "mathematik-41",
+    "mathematik-30"
    ],
    "minutes": 59,
    "intro": "Above the great curve, a balcony looks down on it. Pim asks how high and how low it ever reaches. Mira lets you answer.",
@@ -430,7 +453,8 @@
   "mathematik-45": {
    "level": 3,
    "after": [
-    "mathematik-36"
+    "mathematik-36",
+    "mathematik-34"
    ],
    "minutes": 91,
    "intro": "The Archive of Return. Here everything the workshop changed is traced back to where it began. Mira lowers her voice.",

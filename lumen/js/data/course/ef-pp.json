@@ -5,25 +5,35 @@
   "ef-pp-07": {
    "level": 1,
    "after": [],
-   "minutes": 12,
+   "minutes": 28,
    "intro": "The Keeper hands you a ring of four keys, each for a different room. Mira unrolls a blank sheet. \"Start by looking,\" she says. \"Just looking.\"",
-   "outro": "Four small rooms appear on Mira's map. Pim tries every key twice, just to be sure."
+   "outro": "Four small rooms appear on Mira's map. Pim tries every key twice, just to be sure.",
+   "prep": [
+    2
+   ]
   },
   "ef-pp-08": {
    "level": 2,
    "after": [
-    "ef-pp-07"
+    "ef-pp-07",
+    "ef-pp-06"
    ],
-   "minutes": 34,
+   "minutes": 52,
    "intro": "Deeper in, four workbenches stand apart, each with its own tools. Pim whispers, \"Why don't they share?\" Mira only nods toward the first bench.",
-   "outro": "Mira inks four benches in four colours. Pim grins: \"Now I see why they never share.\" Somewhere, a clock starts ticking."
+   "outro": "Mira inks four benches in four colours. Pim grins: \"Now I see why they never share.\" Somewhere, a clock starts ticking.",
+   "prep": [
+    3
+   ]
   },
   "ef-pp-06": {
    "level": 2,
    "after": [],
-   "minutes": 15,
+   "minutes": 56,
    "intro": "A corridor of old portraits leads off the main hall. Four faces watch you pass. Mira slows down. \"Old makers,\" she says. \"Listen to them.\"",
-   "outro": "The corridor gets its own line on the map. Pim bows to the last portrait, a little too deeply."
+   "outro": "The corridor gets its own line on the map. Pim bows to the last portrait, a little too deeply.",
+   "prep": [
+    3
+   ]
   },
   "ef-pp-01": {
    "level": 2,
@@ -44,7 +54,8 @@
   "ef-pp-03": {
    "level": 3,
    "after": [
-    "ef-pp-02"
+    "ef-pp-02",
+    "ef-pp-06"
    ],
    "minutes": 40,
    "intro": "The closed door opens onto a vast library. Your page is only one leaf here. Mira lifts her lantern. \"Now find where it belongs.\"",
@@ -63,7 +74,8 @@
    "level": 4,
    "after": [
     "ef-pp-08",
-    "ef-pp-03"
+    "ef-pp-03",
+    "ef-pp-07"
    ],
    "minutes": 23,
    "intro": "At the back of the Workshop, a second bench mirrors yours, built by other hands. The Keeper nods toward it. \"Every work has an answer. Find this one.\"",

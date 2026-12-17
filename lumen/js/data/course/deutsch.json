@@ -147,23 +147,29 @@
   "deutsch-19": {
    "level": 2,
    "after": [],
-   "minutes": 14,
+   "minutes": 33,
    "intro": "Six lit windows glow high in the Library's tower. Mira looks up at them a long time. \"Those six will be yours to know,\" she says.",
-   "outro": "Six small windows are inked into the tower on the map. Pim counts them twice, to be sure."
+   "outro": "Six small windows are inked into the tower on the map. Pim counts them twice, to be sure.",
+   "prep": [
+    2
+   ]
   },
   "deutsch-20": {
    "level": 2,
    "after": [
     "deutsch-19"
    ],
-   "minutes": 15,
+   "minutes": 35,
    "intro": "The six windows lead to six heavy books, untouched by any copyist. Pim offers to read the short parts. Mira shakes her head.",
-   "outro": "Six bookmarks now rest in six books. Mira draws a tiny ribbon onto the map."
+   "outro": "Six bookmarks now rest in six books. Mira draws a tiny ribbon onto the map.",
+   "prep": [
+    2
+   ]
   },
   "deutsch-24": {
    "level": 2,
    "after": [],
-   "minutes": 15,
+   "minutes": 35,
    "intro": "Three great wings branch off the central hall, each with its own doorway. Pim spins, unsure which way to look first.",
    "outro": "All three wings appear on the map. Pim decides he has a favourite, then changes his mind."
   },
@@ -171,11 +177,15 @@
    "level": 3,
    "after": [
     "deutsch-24",
-    "deutsch-03"
+    "deutsch-03",
+    "deutsch-19"
    ],
-   "minutes": 18,
+   "minutes": 40,
    "intro": "Mira hands you a magnifying glass. A single page lies on the table, waiting. \"Slowly,\" she says. \"Pages keep secrets from the hasty.\"",
-   "outro": "The reading table is inked in. Pim borrows the glass and studies his own thumb."
+   "outro": "The reading table is inked in. Pim borrows the glass and studies his own thumb.",
+   "prep": [
+    2
+   ]
   },
   "deutsch-29": {
    "level": 3,
@@ -228,7 +238,8 @@
   "deutsch-17": {
    "level": 3,
    "after": [
-    "deutsch-28"
+    "deutsch-28",
+    "deutsch-19"
    ],
    "minutes": 17,
    "intro": "Before any long journey, Mira sketches the route first. Today she passes you the pencil. Pim holds the lantern steady.",
@@ -248,7 +259,8 @@
   "deutsch-25": {
    "level": 3,
    "after": [
-    "deutsch-19"
+    "deutsch-19",
+    "deutsch-20"
    ],
    "minutes": 18,
    "intro": "Portraits line a dim corridor, each beside a shelf of books. Pim stares at one too long. Mira draws him along gently.",
@@ -269,15 +281,19 @@
     "deutsch-19",
     "deutsch-24"
    ],
-   "minutes": 23,
+   "minutes": 53,
    "intro": "A spiral staircase winds up through floors that seem built in different centuries. Mira climbs slowly, touching each wall.",
-   "outro": "Each floor of the staircase is inked in. From the top, Pim glimpses the Keeper's lamp."
+   "outro": "Each floor of the staircase is inked in. From the top, Pim glimpses the Keeper's lamp.",
+   "prep": [
+    2
+   ]
   },
   "deutsch-26": {
    "level": 4,
    "after": [
     "deutsch-29",
-    "deutsch-33"
+    "deutsch-33",
+    "deutsch-20"
    ],
    "minutes": 23,
    "intro": "In a candlelit chapel of the Library, the books seem to whisper. Mira lowers her voice. \"Listen for what they believe.\"",
@@ -287,7 +303,9 @@
    "level": 5,
    "after": [
     "deutsch-23",
-    "deutsch-26"
+    "deutsch-26",
+    "deutsch-19",
+    "deutsch-24"
    ],
    "minutes": 29,
    "intro": "A cellar of old tapestries and broken statues. Mira holds up the lantern. \"Everything in the tower above rests on these.\"",
@@ -307,7 +325,8 @@
    "level": 4,
    "after": [
     "deutsch-33",
-    "deutsch-20"
+    "deutsch-20",
+    "deutsch-24"
    ],
    "minutes": 23,
    "intro": "A torn page drifts down from the stacks. Pim catches it. Mira smiles: \"Now find where it belongs.\"",
@@ -316,7 +335,8 @@
   "deutsch-36": {
    "level": 3,
    "after": [
-    "deutsch-23"
+    "deutsch-23",
+    "deutsch-19"
    ],
    "minutes": 60,
    "intro": "Three doors at the far end of the Library open onto three different landscapes. Mira steps through each, and returns quieter.",
@@ -327,7 +347,8 @@
    "after": [
     "deutsch-26",
     "deutsch-34",
-    "deutsch-23"
+    "deutsch-23",
+    "deutsch-20"
    ],
    "minutes": 27,
    "intro": "At last, the Keeper's chamber. Questions hang in the air like dust. Mira steps aside. \"This part,\" she says, \"is yours.\"",

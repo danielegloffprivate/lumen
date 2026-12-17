@@ -12,7 +12,8 @@
   "geschichte-02": {
    "level": 3,
    "after": [
-    "geschichte-01"
+    "geschichte-01",
+    "geschichte-03"
    ],
    "minutes": 42,
    "intro": "Behind the box lies a single sealed document. The Keeper breaks the wax without a word. Mira sits down to read with you.",
@@ -21,9 +22,13 @@
   "geschichte-03": {
    "level": 2,
    "after": [],
-   "minutes": 16,
+   "minutes": 55,
    "intro": "A heavy door on the east side stands half open. Noise seems to leak from behind it, though the room is silent. Pim whispers, \"Do we go in?\"",
-   "outro": "The east wing gets its first lines. Pim grins. \"I'm not afraid of big words anymore.\""
+   "outro": "The east wing gets its first lines. Pim grins. \"I'm not afraid of big words anymore.\"",
+   "prep": [
+    2,
+    3
+   ]
   },
   "geschichte-04": {
    "level": 3,
@@ -39,14 +44,15 @@
    "after": [
     "geschichte-03"
    ],
-   "minutes": 42,
+   "minutes": 67,
    "intro": "The Keeper unrolls a long scroll down the length of a table. \"It never happens all at once,\" she says. Pim counts the folds.",
    "outro": "The scroll is rolled up again; the map gains a whole valley. Pim yawns. \"Ten pages felt like ten years.\""
   },
   "geschichte-06": {
    "level": 3,
    "after": [
-    "geschichte-05"
+    "geschichte-05",
+    "geschichte-07"
    ],
    "minutes": 18,
    "intro": "In a quiet hall, chairs stand around a round table, as if a meeting has just ended. Mira sits down in one. \"Listen to what was decided here.\"",
@@ -57,14 +63,18 @@
    "after": [
     "geschichte-05"
    ],
-   "minutes": 18,
+   "minutes": 39,
    "intro": "A narrow staircase leads to a room full of mountain maps. Pim gasps. \"This is home ground.\" Mira lights another candle.",
-   "outro": "The mountains on the map gain roads between them. Pim follows them with his eyes. \"So many steps to get here.\""
+   "outro": "The mountains on the map gain roads between them. Pim follows them with his eyes. \"So many steps to get here.\"",
+   "prep": [
+    2
+   ]
   },
   "geschichte-08": {
    "level": 4,
    "after": [
-    "geschichte-07"
+    "geschichte-07",
+    "geschichte-05"
    ],
    "minutes": 23,
    "intro": "Two drawers in this room never seem to close at the same time. The Keeper watches you notice it. \"Find out why,\" she says.",
@@ -89,7 +99,8 @@
   "geschichte-11": {
    "level": 3,
    "after": [
-    "geschichte-06"
+    "geschichte-06",
+    "geschichte-07"
    ],
    "minutes": 45,
    "intro": "Scattered pieces of a puzzle wait on a broad table. Pim tries to force two together. Mira stops his hand. \"Watch how it was really done.\"",
@@ -183,9 +194,12 @@
    "after": [
     "geschichte-20"
    ],
-   "minutes": 19,
+   "minutes": 44,
    "intro": "A ledger falls open by itself, its numbers sliding downwards page after page. Pim gulps. Mira steadies him. \"Then see what came next.\"",
-   "outro": "A road of new lines climbs out of a deep dip on the map. Pim lets out a breath. \"So you can climb back up.\""
+   "outro": "A road of new lines climbs out of a deep dip on the map. Pim lets out a breath. \"So you can climb back up.\"",
+   "prep": [
+    2
+   ]
   },
   "geschichte-22": {
    "level": 4,
@@ -202,9 +216,12 @@
    "after": [
     "geschichte-22"
    ],
-   "minutes": 54,
+   "minutes": 86,
    "intro": "Inside the sealed wing, every door locks from one side only. Mira tests one handle. \"See how the locks were made,\" she says.",
-   "outro": "The dark shapes on the map gain walls. Pim whispers, \"Knowing how it works makes it less of a ghost.\""
+   "outro": "The dark shapes on the map gain walls. Pim whispers, \"Knowing how it works makes it less of a ghost.\"",
+   "prep": [
+    3
+   ]
   },
   "geschichte-24": {
    "level": 4,

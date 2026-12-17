@@ -59,9 +59,12 @@
    "after": [
     "chemie-06"
    ],
-   "minutes": 42,
+   "minutes": 66,
    "intro": "Mira traces the big chart with one finger, row by row. “Patterns,” she says. “The Keeper wants to know if you can see why.”",
-   "outro": "A whole wall of the Workshop appears on the map. Mira nods slowly, which from her is high praise."
+   "outro": "A whole wall of the Workshop appears on the map. Mira nods slowly, which from her is high praise.",
+   "prep": [
+    3
+   ]
   },
   "chemie-09": {
    "level": 2,
@@ -75,7 +78,9 @@
   "chemie-10": {
    "level": 3,
    "after": [
-    "chemie-09"
+    "chemie-09",
+    "chemie-08",
+    "chemie-15"
    ],
    "minutes": 40,
    "intro": "Two workbenches stand pushed together, as if they could not bear to be apart. Pim finds this very touching. Mira wants you to understand why.",
@@ -112,7 +117,8 @@
   "chemie-14": {
    "level": 3,
    "after": [
-    "chemie-13"
+    "chemie-13",
+    "chemie-08"
    ],
    "minutes": 41,
    "intro": "A stone basin fills the corner, its surface strangely still. Pim stares into it for a long time. “It’s hiding something,” he says.",
@@ -124,9 +130,12 @@
     "chemie-06",
     "chemie-08"
    ],
-   "minutes": 90,
+   "minutes": 114,
    "intro": "A row of crystal jars glints by the window, each with a name scratched on its lid. Some names are missing. The Keeper hands you the stylus.",
-   "outro": "The window wall glitters on the map now. Pim reads every label aloud, mostly correctly."
+   "outro": "The window wall glitters on the map now. Pim reads every label aloud, mostly correctly.",
+   "prep": [
+    3
+   ]
   },
   "chemie-16": {
    "level": 2,
@@ -204,14 +213,18 @@
    "after": [
     "chemie-21"
    ],
-   "minutes": 23,
+   "minutes": 45,
    "intro": "Behind the furnace, a narrow shortcut no one seems to use. The Keeper raises an eyebrow, as if testing whether you notice it.",
-   "outro": "The shortcut appears on the map as a thin dotted line. Pim calls it his favourite path now."
+   "outro": "The shortcut appears on the map as a thin dotted line. Pim calls it his favourite path now.",
+   "prep": [
+    2
+   ]
   },
   "chemie-23": {
    "level": 4,
    "after": [
-    "chemie-20"
+    "chemie-20",
+    "chemie-22"
    ],
    "minutes": 51,
    "intro": "A great glass vessel stands in the middle of the room. Nothing seems to move inside. Mira says: “Look again. And again.”",
@@ -244,9 +257,12 @@
     "chemie-25",
     "chemie-24"
    ],
-   "minutes": 83,
+   "minutes": 143,
    "intro": "On the wall hangs a long table of names, ranked from top to bottom. The Keeper taps it once. That is all the instruction you get.",
-   "outro": "Mira copies the ranked table into her map. Pim calls it the ladder and starts climbing it in his head."
+   "outro": "Mira copies the ranked table into her map. Pim calls it the ladder and starts climbing it in his head.",
+   "prep": [
+    3
+   ]
   },
   "chemie-27": {
    "level": 4,
@@ -261,7 +277,8 @@
   "chemie-28": {
    "level": 3,
    "after": [
-    "chemie-27"
+    "chemie-27",
+    "chemie-26"
    ],
    "minutes": 25,
    "intro": "A tiny shelf of droppers, each holding a little colour. Pim thinks they are paints. Mira lets him think so, for now.",
@@ -272,9 +289,12 @@
    "after": [
     "chemie-20"
    ],
-   "minutes": 22,
+   "minutes": 45,
    "intro": "A dark corner where things rust and sparkle by turns. The Keeper lights a candle there and steps aside for you.",
-   "outro": "The dark corner is no longer blank. Pim blows the candle out with a grin. Mira: “Not yet. One more step.”"
+   "outro": "The dark corner is no longer blank. Pim blows the candle out with a grin. Mira: “Not yet. One more step.”",
+   "prep": [
+    2
+   ]
   },
   "chemie-30": {
    "level": 4,
@@ -370,9 +390,12 @@
     "chemie-12",
     "chemie-34"
    ],
-   "minutes": 51,
+   "minutes": 80,
    "intro": "In the pantry, rings and long chains are stacked on the shelves. Pim thinks they are jewellery. Mira hands you a lens.",
-   "outro": "The pantry shelves are mapped. Pim puts a chain around his neck. Mira does not stop him."
+   "outro": "The pantry shelves are mapped. Pim puts a chain around his neck. Mira does not stop him.",
+   "prep": [
+    3
+   ]
   },
   "chemie-40": {
    "level": 4,
@@ -388,7 +411,8 @@
    "level": 4,
    "after": [
     "chemie-34",
-    "chemie-36"
+    "chemie-36",
+    "chemie-39"
    ],
    "minutes": 114,
    "intro": "Deep in the pantry, the Keeper opens a last drawer of tiny, careful drawings. Mira steps closer. This is near the end.",

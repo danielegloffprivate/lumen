@@ -7,7 +7,8 @@
    "after": [
     "sf-physik-am-08",
     "sf-physik-am-10",
-    "sf-physik-am-11"
+    "sf-physik-am-11",
+    "sf-physik-am-28"
    ],
    "minutes": 79,
    "intro": "In a quiet tower room, something moves back and forth without rest. Pim stares, hypnotised. Mira lowers her voice: \"Count with it.\"",
@@ -17,7 +18,8 @@
    "level": 4,
    "after": [
     "sf-physik-am-01",
-    "sf-physik-am-28"
+    "sf-physik-am-28",
+    "sf-physik-am-08"
    ],
    "minutes": 116,
    "intro": "Back in the tower, the restless motion is slowing, and then something pushes it again. Pim looks worried. Mira leans in: \"Listen to what drives it.\"",
@@ -71,15 +73,20 @@
   "sf-physik-am-08": {
    "level": 2,
    "after": [],
-   "minutes": 80,
+   "minutes": 165,
    "intro": "On the laboratory's upper terrace, Pim throws a pebble over the railing and watches it vanish. Mira opens a fresh page. \"Watch carefully. Then we draw.\"",
-   "outro": "The terrace takes shape on the map. Pim is already eyeing the heavy instruments in the next hall."
+   "outro": "The terrace takes shape on the map. Pim is already eyeing the heavy instruments in the next hall.",
+   "prep": [
+    3,
+    4
+   ]
   },
   "sf-physik-am-09": {
    "level": 3,
    "after": [
     "sf-physik-am-08",
-    "sf-physik-am-16"
+    "sf-physik-am-16",
+    "sf-physik-am-10"
    ],
    "minutes": 90,
    "intro": "Pim tries to lift a crate up the laboratory stairs and gives up halfway. Mira sits on a step. \"Every climb has a price. Let's count it.\"",
@@ -88,9 +95,13 @@
   "sf-physik-am-10": {
    "level": 2,
    "after": [],
-   "minutes": 80,
+   "minutes": 164,
    "intro": "A great iron beam rests on a single pin in the workshop. Pim wants to climb it. Mira holds him back and hands you her notebook instead.",
-   "outro": "The workshop is inked in, beam and all. Pim finally gets his climb, carefully, with Mira watching."
+   "outro": "The workshop is inked in, beam and all. Pim finally gets his climb, carefully, with Mira watching.",
+   "prep": [
+    3,
+    4
+   ]
   },
   "sf-physik-am-11": {
    "level": 4,
@@ -105,7 +116,8 @@
   "sf-physik-am-12": {
    "level": 4,
    "after": [
-    "sf-physik-am-11"
+    "sf-physik-am-11",
+    "sf-physik-am-10"
    ],
    "minutes": 60,
    "intro": "The observatory wheel spins faster now. Pim tries to tilt it and is nearly carried along. Mira catches his sleeve and laughs.",
@@ -140,7 +152,10 @@
   },
   "sf-physik-am-16": {
    "level": 3,
-   "after": [],
+   "after": [
+    "sf-physik-am-08",
+    "sf-physik-am-10"
+   ],
    "minutes": 43,
    "intro": "A sealed glass chamber crackles faintly. Pim's hair stands up when he leans close. Mira keeps her distance and opens a blank page.",
    "outro": "The glass chamber is drawn onto the map. Pim's hair still refuses to lie flat."
@@ -149,7 +164,8 @@
    "level": 4,
    "after": [
     "sf-physik-am-16",
-    "sf-physik-am-30"
+    "sf-physik-am-30",
+    "sf-physik-am-40"
    ],
    "minutes": 111,
    "intro": "In the glass chamber, a small device fills and empties like a breathing lung. Pim holds his breath with it. Mira times it on her watch.",
@@ -169,7 +185,8 @@
    "after": [
     "sf-physik-am-08",
     "sf-physik-am-16",
-    "sf-physik-am-18"
+    "sf-physik-am-18",
+    "sf-physik-am-10"
    ],
    "minutes": 169,
    "intro": "Tiny sparks race through the copper hall, bending in curious arcs. Pim ducks as one zips by. Mira sketches their paths without looking up.",
@@ -178,7 +195,8 @@
   "sf-physik-am-20": {
    "level": 4,
    "after": [
-    "sf-physik-am-18"
+    "sf-physik-am-18",
+    "sf-physik-am-10"
    ],
    "minutes": 54,
    "intro": "A loop of wire in the copper hall twitches whenever Pim waves his hand nearby. He does it again and again. Mira lets him, smiling, then turns to you.",
@@ -251,15 +269,21 @@
   },
   "sf-physik-am-28": {
    "level": 2,
-   "after": [],
-   "minutes": 40,
+   "after": [
+    "sf-physik-am-40"
+   ],
+   "minutes": 80,
    "intro": "A tall door marked with curling symbols stands half open. Pim hesitates. Mira steps through first. \"Questions before answers,\" she says quietly.",
-   "outro": "Mira draws the doorway onto the map and pauses. Behind it, many more doors wait in a long row."
+   "outro": "Mira draws the doorway onto the map and pauses. Behind it, many more doors wait in a long row.",
+   "prep": [
+    2
+   ]
   },
   "sf-physik-am-29": {
    "level": 2,
    "after": [
-    "sf-physik-am-28"
+    "sf-physik-am-28",
+    "sf-physik-am-40"
    ],
    "minutes": 37,
    "intro": "Back at the door of symbols, the Keeper leaves you a sealed envelope. Pim shakes it. Mira says: \"Open it. Then check it twice.\"",
@@ -268,7 +292,9 @@
   "sf-physik-am-30": {
    "level": 4,
    "after": [
-    "sf-physik-am-29"
+    "sf-physik-am-29",
+    "sf-physik-am-28",
+    "sf-physik-am-10"
    ],
    "minutes": 58,
    "intro": "The Keeper leads you to a deeper room behind the door of symbols. Pim whispers, \"This one's harder, isn't it?\" Mira only squeezes your shoulder.",
@@ -286,7 +312,9 @@
   "sf-physik-am-32": {
    "level": 4,
    "after": [
-    "sf-physik-am-30"
+    "sf-physik-am-30",
+    "sf-physik-am-28",
+    "sf-physik-am-40"
    ],
    "minutes": 54,
    "intro": "The Keeper hands you a blank page and a real problem from the laboratory. Pim peers over your shoulder. \"You build the question yourself this time?\"",
@@ -356,9 +384,12 @@
   "sf-physik-am-40": {
    "level": 1,
    "after": [],
-   "minutes": 65,
+   "minutes": 99,
    "intro": "In a side room, an old brass ledger lies open. Pim taps it nervously. Mira smiles: \"Patience builds things here. Let's see how.\"",
-   "outro": "The ledger room appears on the map in fine lines. Pim swears the brass gleams a little brighter now."
+   "outro": "The ledger room appears on the map in fine lines. Pim swears the brass gleams a little brighter now.",
+   "prep": [
+    3
+   ]
   },
   "sf-physik-am-41": {
    "level": 3,
@@ -398,7 +429,8 @@
   "sf-physik-am-45": {
    "level": 3,
    "after": [
-    "sf-physik-am-44"
+    "sf-physik-am-44",
+    "sf-physik-am-28"
    ],
    "minutes": 89,
    "intro": "A riddle carved into a stone table has no obvious answer. Pim guesses wildly. Mira suggests a quieter way: closer and closer, step by step.",
