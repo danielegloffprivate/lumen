@@ -1,5 +1,5 @@
 // Small touches that need a little script: the pill that glides between tabs, scroll edges that fade
-// while there is more to see, and the "hold to confirm" button. Everything else is plain CSS.
+// while there is more to see, tiles that give under the finger, and the "hold to confirm" button. Everything else is plain CSS.
 import { h } from './ui.js';
 
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -47,6 +47,7 @@ function tabs(seg) {
 }
 
 export function setupMotion() {
+  setupPress();
   const seen = new WeakSet();
   const resized = new WeakMap();
   const sizes = new ResizeObserver((list) => list.forEach(({ target }) => { resized.get(target)?.(); edges(target); }));
@@ -61,6 +62,65 @@ export function setupMotion() {
     }
   };
   new MutationObserver((list) => list.forEach((m) => m.addedNodes.forEach(scan))).observe(document.getElementById('app'), { childList: true, subtree: true });
+}
+
+/* ---- Press: the tile dips towards the finger, lights up there, and springs back ---- */
+const TILES = '.btn, .iconbtn, .pill, .option, .slot, .tile, .math-key, .mega-btn, .add-btn, .list-row, .rank, .stat, .card, .panel, .steps > li';
+const QUIET = 'input, textarea, select, label, .seg, .flash, .math-display, .more-menu, .figure';
+let down = null, pressedAt = 0;
+
+function dip(p) {
+  const { el, x, y } = p;
+  const r = el.getBoundingClientRect();
+  const long = Math.max(r.width, r.height, 1);
+  const fx = (x - r.left) / r.width, fy = (y - r.top) / r.height; // where on the tile, 0 to 1
+  // Big tiles move as many pixels as small ones, not as many percent.
+  const tilt = Math.min(7, 1400 / long);
+  const set = (k, v) => el.style.setProperty(k, v);
+  set('--x', `${(fx * 100).toFixed(1)}%`); set('--y', `${(fy * 100).toFixed(1)}%`);
+  set('--rx', `${((0.5 - fy) * tilt * Math.min(1, (r.height / r.width) * 1.6)).toFixed(2)}deg`);
+  set('--ry', `${((fx - 0.5) * tilt).toFixed(2)}deg`);
+  set('--s', String(1 - Math.min(0.07, 11 / long)));
+  clearTimeout(el.liveTimer);
+  el.classList.add('live');
+  el.offsetWidth; // start from rest, so the way down is animated too
+  el.classList.add('press');
+  p.at = pressedAt = performance.now();
+}
+function rise(p, tapped) {
+  clearTimeout(p.wait);
+  if (!p.at) { if (!tapped) return; dip(p); } // a very quick tap still shows
+  const { el } = p;
+  el.liveTimer = setTimeout(() => {
+    el.classList.remove('press');
+    el.liveTimer = setTimeout(() => el.classList.remove('live'), 700);
+  }, Math.max(0, 130 - (performance.now() - p.at)));
+}
+function setupPress() {
+  const end = (tapped) => () => { if (down) rise(down, tapped); down = null; };
+  document.addEventListener('pointerdown', (e) => {
+    if (!e.isPrimary || e.button || calm()) return;
+    end(false)();
+    if (e.target.closest?.(QUIET)) return;
+    const el = e.target.closest?.(TILES);
+    if (!el || el.disabled || el.matches('.locked, .progress')) return;
+    const p = { el, x: e.clientX, y: e.clientY, at: 0 };
+    // A finger may be about to scroll: wait a blink before reacting.
+    p.wait = setTimeout(() => dip(p), e.pointerType === 'touch' ? 45 : 0);
+    down = p;
+  }, { passive: true });
+  document.addEventListener('pointerup', end(true), { passive: true });
+  document.addEventListener('pointercancel', end(false), { passive: true });
+  // A quick tap on a tile that leads somewhere: let the press be seen before the screen changes.
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest?.('a[href^="#"]');
+    if (!a?.matches(TILES) || !a.classList.contains('press') || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const left = 110 - (performance.now() - (pressedAt || 0));
+    if (left <= 0) return;
+    e.preventDefault();
+    const from = location.hash;
+    setTimeout(() => { if (location.hash === from) location.hash = a.getAttribute('href'); }, left);
+  });
 }
 
 const HOLD = 850;

@@ -148,7 +148,7 @@ export function scoreRing(score, max) {
   const mk = (stroke, dash) => {
     const ci = document.createElementNS(ns, 'circle');
     ci.style.stroke = stroke;
-    Object.entries({ cx: 70, cy: 70, r, fill: 'none', 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-dasharray': dash }).forEach(([k, v]) => ci.setAttribute(k, v));
+    Object.entries({ cx: 70, cy: 70, r, fill: 'none', 'stroke-width': 10, 'stroke-linecap': 'butt', 'stroke-dasharray': dash }).forEach(([k, v]) => ci.setAttribute(k, v));
     return ci;
   };
   svg.append(mk('var(--line)', `${c} ${c}`), mk(pct >= 0.8 ? 'var(--good)' : 'var(--accent)', `${c * pct} ${c}`));

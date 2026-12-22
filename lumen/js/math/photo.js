@@ -38,7 +38,7 @@ export function photoCheckButton(ui, getContext) {
         h('b', null, title),
         r.firstMistake ? h('div', { style: { marginBottom: '.3rem' } }, '', rich(r.firstMistake)) : null,
         h('div', null, rich(r.feedback)),
-        h('img', { src: img.url, alt: 'Your photo', style: { maxWidth: '100%', borderRadius: '8px', marginTop: '.6rem', opacity: '.85' } })));
+        h('img', { src: img.url, alt: 'Your photo', style: { maxWidth: '100%', marginTop: '.6rem', opacity: '.85' } })));
     } catch (e) {
       toast(e.message, 'bad');
     }
