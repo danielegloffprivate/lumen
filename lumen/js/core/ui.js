@@ -1,5 +1,10 @@
 // Small DOM helpers. No framework — keeps the app tiny and fully offline.
 import { withMath } from '../math/render.js';
+import { icon } from './icons.js';
+
+// Lumen shows no emojis. Our own labels have none; topics and packs may still carry some in their text.
+const EMOJI = /(?:\p{Emoji_Presentation}|\p{Extended_Pictographic}(?=\uFE0F)|[\u{1F000}-\u{1FAFF}])[\uFE0F\u200D\p{Emoji_Presentation}\p{Emoji_Modifier}]*\s?/gu;
+export const plain = (t) => String(t ?? '').replace(EMOJI, '');
 
 export function h(tag, props, ...children) {
   const el = document.createElement(tag);
@@ -13,13 +18,13 @@ export function h(tag, props, ...children) {
   }
   for (const c of children.flat(Infinity)) {
     if (c == null || c === false) continue;
-    el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+    el.append(c instanceof Node ? c : document.createTextNode(plain(c)));
   }
   return el;
 }
 
 // Safe "rich text": **bold** and LaTeX math ($…$, $$…$$). Never injects user HTML.
-const textNode = (t) => document.createTextNode(t);
+const textNode = (t) => document.createTextNode(plain(t));
 export function rich(text) {
   const frag = document.createDocumentFragment();
   String(text ?? '').split(/(\*\*[^*]+\*\*)/g).forEach((part) => {
@@ -35,10 +40,30 @@ export function paragraphs(list, cls = 'prose') {
 
 export function topbar(title, { back = '#/', right } = {}) {
   return h('div', { class: 'topbar' },
-    back ? h('a', { class: 'iconbtn', href: back, 'aria-label': 'Back' }, '←') : null,
+    back ? h('a', { class: 'iconbtn', href: back, 'aria-label': 'Back' }, icon('back')) : menuButton(),
     h('h1', null, title),
     right || null);
 }
+
+/** Opens the sidebar (see sidebar.js). Top-level screens show it where other screens have "Back". */
+export const menuButton = () => h('button', { class: 'iconbtn', 'aria-label': 'Open menu', 'aria-controls': 'sidebar', 'aria-expanded': 'false', 'data-menu': '' }, icon('menu'));
+
+/** A field that folds open and shut, and remembers which. `summary` = a short line shown under the title. */
+export function panel(id, title, { open = true, summary = null } = {}, ...content) {
+  const key = `lumen-panel:${id}`;
+  let saved = null;
+  try { saved = localStorage.getItem(key); } catch { /* storage blocked */ }
+  const el = h('details', { class: 'panel', id: `panel-${id}`, open: saved == null ? open : saved === '1' },
+    h('summary', null, h('div', { class: 'grow' }, h('h2', null, title), summary ? h('div', { class: 'small muted' }, summary) : null), icon('down', 20)),
+    h('div', { class: 'panel-body' }, content));
+  // Only a tap is remembered, not a panel opened by a link.
+  el.firstChild.addEventListener('click', () => { try { localStorage.setItem(key, el.open ? '0' : '1'); } catch { /* storage blocked */ } });
+  return el;
+}
+
+/** Two-letter mark for a subject, like in the periodic table. */
+const MARKS = { Geschichte: 'Gs', Geographie: 'Gg', 'Bildnerisches Gestalten': 'BG', 'Wirtschaft und Recht': 'WR', 'Biologie und Chemie': 'BC', 'Physik und Anwendungen der Mathematik': 'PA', 'Anwendungen der Mathematik': 'AM', 'Philosophie und Pädagogik/Psychologie': 'PP', 'Pädagogik/Psychologie': 'PP' };
+export const mark = (subject) => h('span', { class: 'mark', 'aria-hidden': 'true' }, MARKS[subject.name] || subject.name.slice(0, 2));
 
 export function bar(pct, cls = '') {
   return h('div', { class: `bar ${cls}` }, h('i', { style: { width: `${Math.round(Math.max(0, Math.min(1, pct)) * 100)}%` } }));
@@ -66,7 +91,7 @@ export function notice(msg) {
   console.warn(msg);
   if (Date.now() - (told.get(msg) || 0) < 10 * 60 * 1000) return;
   told.set(msg, Date.now());
-  toast(`⚠️ ${msg}`, 'bad');
+  toast(msg, 'bad');
 }
 
 export function confirmDialog(message) {
@@ -82,10 +107,11 @@ export function scoreRing(score, max) {
   svg.setAttribute('width', '140'); svg.setAttribute('height', '140');
   const mk = (stroke, dash) => {
     const ci = document.createElementNS(ns, 'circle');
-    Object.entries({ cx: 70, cy: 70, r, fill: 'none', stroke, 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-dasharray': dash }).forEach(([k, v]) => ci.setAttribute(k, v));
+    ci.style.stroke = stroke;
+    Object.entries({ cx: 70, cy: 70, r, fill: 'none', 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-dasharray': dash }).forEach(([k, v]) => ci.setAttribute(k, v));
     return ci;
   };
-  svg.append(mk('#262836', `${c} ${c}`), mk(pct >= 0.8 ? '#5fd3a0' : '#9d8cff', `${c * pct} ${c}`));
+  svg.append(mk('var(--line)', `${c} ${c}`), mk(pct >= 0.8 ? 'var(--good)' : 'var(--accent)', `${c * pct} ${c}`));
   return h('div', { class: 'score-ring' }, svg, h('b', null, `${Math.round(pct * 100)}%`));
 }
 
@@ -109,9 +135,9 @@ export function feedback(ok, title, explain) {
   return h('div', { class: `feedback ${ok ? 'good' : 'bad'} fade-in` }, h('b', null, title), explain ? rich(explain) : null);
 }
 
-export function empty(icon, title, text, ...actions) {
+export function empty(iconName, title, text, ...actions) {
   return h('div', { class: 'card center fade-in', style: { padding: '2.5rem 1.25rem' } },
-    h('div', { style: { fontSize: '2.2rem', marginBottom: '.5rem' } }, icon),
+    h('div', { class: 'faint', style: { marginBottom: '.6rem' } }, icon(iconName, 32)),
     h('h2', null, title),
     h('p', { class: 'muted', style: { marginTop: '.5rem' } }, text),
     actions.length ? h('div', { class: 'row wrap', style: { justifyContent: 'center', marginTop: '1rem' } }, actions) : null);

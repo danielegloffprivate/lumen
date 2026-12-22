@@ -1,10 +1,13 @@
 // The main progression: a scene-by-scene story with a decision at the end of each scene.
 // Progress is saved after every scene, so it's fine to stop any time.
+import { icon } from '../core/icons.js';
 import { h, dots, rich, feedback, shuffleOptions, vibrate, toast } from '../core/ui.js';
 import { getBlock, getProgress, updateProgress, logActivity } from '../core/store.js';
 import { go, query } from '../core/router.js';
 import { mathInput } from '../math/input.js';
 import { figureEl } from './figure.js';
+import { stepDone } from '../matura/mega.js';
+import { takeLead } from './common.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 import { recordAnswer, keyFor } from '../core/memory.js';
 import { workedExampleCard, symbolCard } from './examples.js';
@@ -23,10 +26,10 @@ export default async function storyView(root, { id }) {
   const mega = query().get('mega') === '1';
   const episodeScenes = mega ? parseInt(query().get('scenes'), 10) || 0 : 0;
   let playedThisEpisode = 0;
-  const exit = mega ? '#/mega' : `#/lb/${id}`;
+  const exit = mega ? '#/' : `#/lb/${id}`;
 
   const head = h('div', { class: 'topbar' },
-    h('a', { class: 'iconbtn', href: exit, 'aria-label': 'Close' }, '✕'),
+    h('a', { class: 'iconbtn', href: exit, 'aria-label': 'Close' }, icon('close', 20)),
     h('div', { class: 'grow' }));
   const stage = h('div');
   root.append(head, stage);
@@ -35,18 +38,15 @@ export default async function storyView(root, { id }) {
 
   // The block's introduction: why it's worth it, what you'll be able to do, a first example — then the story.
   // Blocks made before intros existed fall back to their overview and key points.
-  function showIntro() {
+  function introParts() {
     const intro = lb.intro || {};
     const hook = intro.hook || lb.overview[0] || '';
     const goals = intro.goals?.length ? intro.goals : lb.keyPoints.slice(0, 3);
     const formulas = (lb.math?.formulas || []).slice(0, 3);
     const example = lb.examples?.[0];
-    const introStart = Date.now();
-    stage.replaceChildren(h('div', { class: 'fade-in stack' },
-      h('div', { class: 'section-title' }, `${lb.emoji} ${lb.title}`),
-      h('h1', null, lb.story.title || lb.title),
+    return [
       hook ? h('p', { class: 'narration', style: { margin: 0, fontSize: '1.08rem' } }, rich(hook)) : null,
-      intro.why ? h('div', { class: 'small muted' }, '🎯 ', rich(intro.why)) : null,
+      intro.why ? h('div', { class: 'small muted' }, '', rich(intro.why)) : null,
       goals.length ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, intro.goals?.length ? 'After this block you can' : 'In this block'),
         h('ul', { class: 'keypoints' }, goals.map((g) => h('li', null, rich(g))))) : null,
@@ -57,18 +57,29 @@ export default async function storyView(root, { id }) {
       example ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, `Example${example.concept ? ` · ${example.concept}` : ''}`),
         h('div', { style: { lineHeight: 1.55 } }, rich(example.example))) : null,
-      workedExampleCard(lb, { collapsed: true, label: '📝 See a worked example before you start' }),
+      workedExampleCard(lb, { collapsed: true, label: 'See a worked example before you start' }),
       lb.story.setting ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
+    ];
+  }
+
+  function showIntro() {
+    const introStart = Date.now();
+    stage.replaceChildren(h('div', { class: 'fade-in stack' },
+      h('div', { class: 'section-title' }, lb.title),
+      h('h1', null, lb.story.title || lb.title),
+      introParts(),
       h('button', { class: 'btn primary block', style: { minHeight: '54px' }, onclick: () => {
         logActivity({ type: 'intro', ms: Date.now() - introStart, blockId: id, topicId: lb.topicId });
         showScene();
-      } }, '▶ Begin the story')));
+      } }, 'Begin the story')));
   }
 
   function showScene() {
     setDots();
     const sc = scenes[i];
     const body = h('div', { class: 'fade-in stack' },
+      mega ? takeLead() : null,
+      mega && i === 0 ? h('details', { class: 'card' }, h('summary', null, `About “${lb.title}”`), h('div', { class: 'stack' }, introParts())) : null,
       h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
       sc.heading ? h('h2', null, sc.heading) : null,
       sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null,
@@ -102,7 +113,7 @@ export default async function storyView(root, { id }) {
           vibrate(r.ok ? 15 : [30, 40, 30]);
           const answerTex = ex.exprs.map((e) => { try { return toTex(parse(e, { decimalComma: false })); } catch { return e; } }).join(';\\ ');
           fb.replaceChildren(feedback(r.ok, r.ok ? 'Right!' : 'Not this time — here’s the answer:', `${r.ok ? '' : `$${answerTex}$ — `}${sc.challenge.explain}`),
-            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: advance }, i + 1 < scenes.length ? 'Next scene →' : 'Finish story'));
+            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: advance }, i + 1 < scenes.length ? 'Next scene' : 'Finish story'));
         } else {
           firstTry = false;
           vibrate([30, 40, 30]);
@@ -110,7 +121,7 @@ export default async function storyView(root, { id }) {
         }
       }
       body.append(h('div', { class: 'stack', style: { marginTop: '1.5rem' } },
-        h('div', { class: 'card' }, h('div', { class: 'small faint', style: { marginBottom: '.3rem' } }, '✏️ Exercise'), h('b', null, rich(sc.challenge.prompt))),
+        h('div', { class: 'card' }, h('div', { class: 'small faint', style: { marginBottom: '.3rem' } }, 'Exercise'), h('b', null, rich(sc.challenge.prompt))),
         workedExampleCard(lb, { collapsed: true, start: i }),
         inp.el, btn, fb));
       return;
@@ -130,7 +141,7 @@ export default async function storyView(root, { id }) {
           btn.classList.add('right', 'pop'); vibrate(15);
           opts.querySelectorAll('button').forEach((b) => { b.disabled = true; });
           fb.replaceChildren(feedback(true, 'Right!', sc.challenge.explain),
-            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: advance }, i + 1 < scenes.length ? 'Next scene →' : 'Finish story'));
+            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: advance }, i + 1 < scenes.length ? 'Next scene' : 'Finish story'));
           fb.lastChild.focus();
         } else {
           firstTry = false;
@@ -157,19 +168,20 @@ export default async function storyView(root, { id }) {
     showScene();
   }
 
-  function episodeBreak() {
+  async function episodeBreak() {
+    await stepDone();
     stage.replaceChildren(h('div', { class: 'fade-in stack center', style: { paddingTop: '1rem' } },
-      h('div', { style: { fontSize: '2.4rem' } }, '🏁'),
       h('h1', null, 'Step complete'),
       scenes[i]?.heading ? h('div', { class: 'card', style: { textAlign: 'left' } },
         h('div', { class: 'small faint' }, 'Coming up next…'),
         h('div', { class: 'narration', style: { fontWeight: 600 } }, `“${scenes[i].heading}”`)) : null,
       h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” ${scenes.length - i === 1 ? 'is' : 'are'} waiting for a later step.`),
-      h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story →'),
+      h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story'),
       h('button', { class: 'btn ghost block', onclick: () => { playedThisEpisode = -Infinity; showScene(); } }, 'Keep going with this story')));
   }
 
   async function finish() {
+    if (mega) await stepDone();
     head.children[1].replaceChildren(dots(scenes.length, scenes.length));
     if (!replay) {
       await updateProgress(id, (pp) => { pp.storyDone = true; });
@@ -177,14 +189,14 @@ export default async function storyView(root, { id }) {
       toast('Story done · block exam unlocked', 'good');
     }
     stage.replaceChildren(h('div', { class: 'fade-in stack' },
-      h('div', { class: 'center', style: { fontSize: '2.6rem' } }, '✨'),
       h('h1', { class: 'center' }, 'Story complete'),
       lb.story.ending ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.ending))) : null,
       h('div', { class: 'card' }, h('div', { class: 'section-title' }, 'Remember'), h('ul', { class: 'keypoints' }, lb.keyPoints.map((k) => h('li', null, rich(k))))),
-      mega ? h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story →') : null,
+      mega ? h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story') : null,
       h('a', { class: `btn block ${mega ? '' : 'primary'}`, href: `#/exam/lb/${id}${mega ? '?mega=1' : ''}` }, 'Take the block exam'),
       h('a', { class: 'btn block', href: `#/lb/${id}` }, 'Back to block')));
   }
 
-  if (i === 0) showIntro(); else showScene();
+  // In the Mega Story you land in the scene itself; the introduction is one tap away above it.
+  if (i === 0 && !mega) showIntro(); else showScene();
 }

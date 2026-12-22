@@ -7,7 +7,7 @@
 //     else Claude's per-Lernziel estimate from your uploads;
 //   both × your speed in that subject, measured once a day on the blocks you finished.
 import { db } from '../core/db.js';
-import { blockDone, needsSecure, dayKey } from '../core/store.js';
+import { blockDone, needsSecure, dayKey, getTopics } from '../core/store.js';
 import { subjectState } from './model.js';
 import { orderBlocks, getCourses } from './course.js';
 import { blockParts, REVIEW, getSpeed } from './estimate.js';
@@ -74,6 +74,10 @@ export async function computePlan({ config, subjects, prog, activity }) {
   if (!config.configured) return { ready: false, reason: 'setup', settings };
   const examDate = { 1: config.dates?.part1 || config.dates?.part2, 2: config.dates?.part2 || config.dates?.part1 };
   if (!examDate[1] && !examDate[2]) return { ready: false, reason: 'dates', settings };
+
+  // The plan is about the Matura only: time spent on "More knowledge" topics doesn't count towards it.
+  const other = new Set((await getTopics({ includeHidden: true })).filter((t) => !t.subjectId).map((t) => t.id));
+  activity = activity.filter((a) => a.subject || !other.has(a.topicId));
 
   const today = day0();
   const studyShare = Math.min(7, Math.max(1, settings.studyDays)) / 7;

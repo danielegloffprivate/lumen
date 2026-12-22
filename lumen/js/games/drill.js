@@ -14,7 +14,7 @@ const MAX_PROBLEMS = 12;
 export default {
   id: 'drill',
   name: 'Exercise trainer',
-  icon: '✏️',
+  icon: 'pen',
   blurb: 'Endless fresh exercises — 3 in a row = secure',
   minutes: 5,
   available: (lb) => usableTemplates(lb).length > 0,
@@ -56,12 +56,12 @@ export default {
       const fb = h('div');
       const sol = h('div');
       const checkBtn = h('button', { class: 'btn primary', onclick: () => check() }, 'Check');
-      const hintBtn = ex.hint ? h('button', { class: 'btn', onclick: () => { hinted = true; hintBtn.replaceWith(h('div', { class: 'feedback good small' }, '💡 ', rich(ex.hint))); } }, '💡 Hint') : null;
+      const hintBtn = ex.hint ? h('button', { class: 'btn', onclick: () => { hinted = true; hintBtn.replaceWith(h('div', { class: 'feedback good small' }, '', rich(ex.hint))); } }, 'Hint') : null;
       const giveUp = h('button', { class: 'btn ghost', onclick: () => reveal(false) }, 'Show solution');
       const actions = h('div', { class: 'btn-row' }, checkBtn, hintBtn);
 
       stage.replaceChildren(h('div', { class: 'stack fade-in' },
-        h('div', { class: 'row spread small faint' }, h('span', null, ex.title || ''), h('span', null, fromClaude ? '✨ Claude · exam level' : '')),
+        h('div', { class: 'row spread small faint' }, h('span', null, ex.title || ''), h('span', null, fromClaude ? 'Claude · exam level' : '')),
         h('div', { class: 'card', style: { fontSize: '1.08rem', lineHeight: 1.6 } }, rich(ex.text)),
         ...inputs.map((x) => x.inp.el),
         actions, fb, giveUp, sol,
@@ -105,7 +105,7 @@ export default {
           attempted >= MAX_PROBLEMS || secure && streak >= STREAK_GOAL + 2
             ? h('button', { class: 'btn primary', onclick: end }, 'Finish')
             : h('button', { class: 'btn primary', onclick: () => show(pick()) }, secure ? 'Keep practising' : 'Next exercise'),
-          h('button', { class: 'btn', onclick: harder }, '✨ Exam-level (Claude)')),
+          h('button', { class: 'btn', onclick: harder }, 'Exam-level (Claude)')),
         secure ? h('button', { class: 'btn ghost block', style: { marginTop: '.5rem' }, onclick: end }, 'Finish — I’m secure') : null);
       }
     }
@@ -124,7 +124,7 @@ export default {
         show(ex, { fromClaude: true });
       } catch (err) {
         toast(err.message, 'bad');
-        btn.disabled = false; btn.textContent = '✨ Exam-level (Claude)';
+        btn.disabled = false; btn.textContent = 'Exam-level (Claude)';
       }
     }
 

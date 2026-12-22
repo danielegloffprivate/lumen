@@ -1,4 +1,4 @@
-import { h, topbar, toast, confirmDialog } from '../core/ui.js';
+import { h, toast, confirmDialog } from '../core/ui.js';
 import { getSettings, setSettings, MODELS } from '../core/store.js';
 import { db, STORES, keyOf, isReadyMade } from '../core/db.js';
 import { packStore, onPackStore, storeAllPacks } from '../matura/readymade.js';
@@ -6,27 +6,16 @@ import { mergeRecord } from '../sync/merge.js';
 import { testKey } from '../ai/claude.js';
 import { getUsage } from '../core/usage.js';
 import { download } from './common.js';
-import { loadDemo, loadMathDemo } from './home.js';
+import { loadDemo, loadMathDemo } from './knowledge.js';
 import { render } from '../core/router.js';
 import { currentVersion } from '../core/update.js';
-import { onSyncStatus } from '../sync/service.js';
 
 let installPrompt = null;
 window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installPrompt = e; });
 
-export default async function settingsView(root) {
+/** Settings, rendered into the Profile screen. */
+export async function settingsPanel(root) {
   const s = await getSettings();
-  root.append(topbar('Settings', { back: '#/' }));
-
-  // Sync entry
-  const syncLine = h('div', { class: 'small muted' }, '…');
-  const offSync = onSyncStatus((st) => {
-    syncLine.textContent = { off: 'Off — keep iPad, iPhone and laptop in step', 'signed-out': 'Connected — sign in to start', syncing: 'Syncing…', ok: `On · ${st.email || ''}`, offline: 'Offline — will sync later', error: `Problem: ${st.error || ''}` }[st.state] || '';
-  });
-  root.append(h('a', { class: 'card link', href: '#/sync' },
-    h('div', { class: 'row' }, h('div', { class: 'emoji' }, '☁️'),
-      h('div', { class: 'grow' }, h('h3', null, 'Sync between devices'), syncLine),
-      h('span', { class: 'faint' }, '→'))));
 
   const key = h('input', { class: 'input', type: 'password', value: s.apiKey, placeholder: 'sk-ant-…', autocomplete: 'off', spellcheck: false });
   const model = h('select', { class: 'input' }, MODELS.map((m) => h('option', { value: m.id, selected: m.id === s.model }, m.label)));
@@ -65,7 +54,7 @@ export default async function settingsView(root) {
     h('div', { class: 'section-title' }, 'App'),
     h('div', { class: 'card stack' },
       offlineLine(),
-      installPrompt ? h('button', { class: 'btn primary block', onclick: async () => { installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; render(); } }, '⤓ Install Lumen on this device') : h('div', { class: 'small muted' }, 'To install: use your browser’s “Install app” / “Add to Home Screen”. Once installed, everything you’ve added works offline.'),
+      installPrompt ? h('button', { class: 'btn primary block', onclick: async () => { installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; render(); } }, 'Install Lumen on this device') : h('div', { class: 'small muted' }, 'To install: use your browser’s “Install app” / “Add to Home Screen”. Once installed, everything you’ve added works offline.'),
       h('button', { class: 'btn block', onclick: async () => { await loadDemo(); } }, 'Add demo topic'),
       h('button', { class: 'btn block', onclick: async () => { await loadMathDemo(); } }, 'Add math demo (quadratische Gleichungen)'),
       h('button', { class: 'btn block', onclick: async () => {
@@ -113,7 +102,6 @@ export default async function settingsView(root) {
       } }, 'Check now'))));
 
   root.append(h('p', { class: 'small faint center', style: { marginTop: '2rem' } }, 'Lumen · works offline · without sync, your data stays on this device (except text sent to Claude when generating).'));
-  return offSync;
 }
 
 const blobToDataUrl = (blob) => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsDataURL(blob); });
@@ -165,7 +153,7 @@ function offlineLine() {
       : st.stored >= st.total ? `all ${st.total} ready-made packs ✓`
         : st.running ? `the ready-made packs (storing… ${st.stored}/${st.total})`
           : `${st.stored} of ${st.total} ready-made packs (the rest follow when you’re online)`;
-    el.textContent = `💾 Stored on this device: everything you add, your progress and ${packs}${used}. Lumen works without internet — only Claude (generating) and sync need a connection.${persisted ? '' : ' Your browser may clear stored data when space runs low; installing the app protects it.'}`;
+    el.textContent = `Stored on this device: everything you add, your progress and ${packs}${used}. Lumen works without internet — only Claude (generating) and sync need a connection.${persisted ? '' : ' Your browser may clear stored data when space runs low; installing the app protects it.'}`;
   };
   show();
   const off = onPackStore(() => { if (!el.isConnected) return off(); show(); });

@@ -42,13 +42,13 @@ function render(item) {
  * A card that shows one fully worked example and steps through more ("Another example").
  * opts: { start = 0, collapsed = false, label }
  */
-export function workedExampleCard(lb, { start = 0, collapsed = false, label = '📝 Show a worked example first' } = {}) {
+export function workedExampleCard(lb, { start = 0, collapsed = false, label = 'Show a worked example first' } = {}) {
   const get = exampleSource(lb);
   if (!get) return null;
   let k = start;
   const body = h('div');
-  const more = h('button', { class: 'btn block', onclick: () => { k++; show(); } }, '🔁 Another example');
-  const box = h('div', { class: 'card stack' }, h('div', { class: 'section-title', style: { margin: 0 } }, '📝 Worked example'), body, more);
+  const more = h('button', { class: 'btn block', onclick: () => { k++; show(); } }, 'Another example');
+  const box = h('div', { class: 'card stack' }, h('div', { class: 'section-title', style: { margin: 0 } }, 'Worked example'), body, more);
   const show = () => { const item = get(k); body.replaceChildren(item ? render(item) : h('div', { class: 'muted' }, 'No example available.')); };
   if (!collapsed) { show(); return box; }
   const wrap = h('div');
@@ -98,7 +98,7 @@ export function symbolCard(lb, { h, rich }) {
   }
   if (!pick.length) return null;
   return h('div', { class: 'card' },
-    h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, '🔣 Symbols first'),
+    h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Symbols first'),
     h('div', { class: 'stack', style: { gap: '.45rem' } }, pick.slice(0, 10).map((t) => h('div', null,
       h('b', null, rich(t.term)), t.definition ? h('div', { class: 'small muted' }, rich(t.definition)) : null))));
 }

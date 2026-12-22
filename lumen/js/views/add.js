@@ -1,4 +1,5 @@
 // Add material: pick a source plugin, generate with Claude — or import a pack (free route).
+import { icon } from '../core/icons.js';
 import { h, topbar, bar, toast } from '../core/ui.js';
 import { listSources } from '../core/registry.js';
 import { getSettings, setSettings, saveTopic, progressMap, getActivity } from '../core/store.js';
@@ -47,27 +48,27 @@ export default async function addView(root) {
   const seg = h('div', { class: 'seg' });
   const panel = h('div', { style: { marginTop: '1rem' } });
   const list = h('div', { class: 'stack' });
-  const addBtn = h('button', { class: 'btn block', disabled: true, style: { marginTop: '.75rem' } }, '＋ Add another source');
+  const addBtn = h('button', { class: 'btn block', disabled: true, style: { marginTop: '.75rem' } }, 'Add another source');
   const sourcesBox = h('div', null, list, addBtn);
   const options = h('div', { class: 'stack', style: { marginTop: '1.25rem' } });
-  const go_ = h('button', { class: 'btn primary block', disabled: true, style: { marginTop: '1.25rem' } }, '✨ Generate learning blocks');
+  const go_ = h('button', { class: 'btn primary block', disabled: true, style: { marginTop: '1.25rem' } }, 'Generate learning blocks');
 
-  const ICON = { pdf: '📕', url: '🔗', text: '📝' };
+  const ICON = { pdf: 'file', url: 'link', text: 'text' };
   const refresh = () => {
     list.replaceChildren(...(added.length ? [
       h('div', { class: 'section-title', style: { margin: '1.25rem 0 0' } }, `Sources in this topic (${added.length})`),
       ...added.map((src, i) => h('div', { class: 'card fade-in', style: { padding: '.7rem .9rem' } },
         h('div', { class: 'row' },
           h('span', { class: 'chip accent' }, i + 1),
-          h('span', null, ICON[src.kind] || '📄'),
+          h('span', { class: 'faint' }, icon(ICON[src.kind] || 'file', 18)),
           h('div', { class: 'grow small', style: { overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, src.name),
-          h('button', { class: 'iconbtn', style: { width: '32px', height: '32px' }, 'aria-label': `Remove ${src.name}`, onclick: () => { added.splice(i, 1); refresh(); } }, '✕')))),
+          h('button', { class: 'iconbtn', style: { width: '32px', height: '32px' }, 'aria-label': `Remove ${src.name}`, onclick: () => { added.splice(i, 1); refresh(); } }, icon('close', 20))))),
     ] : []));
     addBtn.disabled = !source;
-    addBtn.textContent = added.length ? '＋ Add this source too' : '＋ Add this source, then add more';
+    addBtn.textContent = added.length ? 'Add this source too' : 'Add this source, then add more';
     const total = added.length + (source ? 1 : 0);
     go_.disabled = total === 0;
-    go_.textContent = total > 1 ? `✨ Generate from ${total} sources` : '✨ Generate learning blocks';
+    go_.textContent = total > 1 ? `Generate from ${total} sources` : 'Generate learning blocks';
   };
   const takePending = () => {
     if (!source) return;
@@ -81,7 +82,7 @@ export default async function addView(root) {
   options.append(
     h('div', { class: 'field' }, h('label', null, 'Block size'), sizeSel),
     h('div', { class: 'field' }, h('label', null, 'Focus'), focus),
-    settings.apiKey ? null : h('div', { class: 'card small' }, '🔑 Generating uses your Anthropic API key — add it in ', h('a', { href: '#/settings' }, 'Settings'), '. No key? Use ', h('a', { href: '#', onclick: (e) => { e.preventDefault(); select('import'); } }, 'Import pack'), ' with a free Claude chat instead.'));
+    settings.apiKey ? null : h('div', { class: 'card small' }, 'Generating uses your Anthropic API key — add it in ', h('a', { href: '#/settings' }, 'Settings'), '. No key? Use ', h('a', { href: '#', onclick: (e) => { e.preventDefault(); select('import'); } }, 'Import pack'), ' with a free Claude chat instead.'));
 
   function select(id) {
     current = id; source = null;
@@ -167,7 +168,7 @@ function showRunning(root) {
     log.replaceChildren(...r.log.map((m) => h('div', null, m)));
     log.scrollTop = log.scrollHeight;
     if (r.done) {
-      status.replaceChildren(h('div', { style: { fontSize: '1.4rem' } }, '✅'), h('h2', null, r.done.topic.title));
+      status.replaceChildren(h('span', { style: { color: 'var(--good)' } }, icon('check')), h('h2', null, r.done.topic.title));
       const ef = r.done.effort;
       actions.replaceChildren(...[
         ef ? h('div', { class: 'card hero stack' },
@@ -176,12 +177,12 @@ function showRunning(root) {
           h('div', { class: 'small muted' }, Math.round(ef.after) > Math.round(ef.before)
             ? 'This material turned out to be more (or harder) than the rough estimate — the plan now counts it with its real difficulty and size.'
             : Math.round(ef.after) < Math.round(ef.before) ? 'Less than estimated — your daily load went down.' : 'About what the plan expected.'),
-          h('a', { class: 'small', href: '#/plan', onclick: () => { running = null; } }, 'See the full plan →')) : null,
+          h('a', { class: 'small', href: '#/plan', onclick: () => { running = null; } }, 'See the full plan')) : null,
         r.done.failed.length ? h('div', { class: 'small', style: { color: 'var(--warn)' } }, `${r.done.failed.length} block(s) failed and were skipped.`) : null,
         h('button', { class: 'btn primary block', onclick: () => { running = null; go(r.done.topic.subjectId ? `/subject/${r.done.topic.subjectId}` : `/topic/${r.done.topic.id}`); } }, r.done.topic.subjectId ? 'Back to subject' : 'Open topic'),
       ].filter(Boolean));
     } else if (r.error) {
-      status.replaceChildren(h('div', { style: { fontSize: '1.4rem' } }, '⚠️'), h('h2', null, 'Generation stopped'));
+      status.replaceChildren(h('span', { style: { color: 'var(--bad)' } }, icon('alert')), h('h2', null, 'Generation stopped'));
       actions.replaceChildren(h('div', { class: 'feedback bad' }, r.error), h('button', { class: 'btn block', onclick: () => { running = null; go(`/add?t=${Date.now()}`); } }, 'Back'));
     } else {
       status.replaceChildren(h('div', { class: 'spinner' }), h('div', null, h('h2', null, 'Building your learning blocks'), h('div', { class: 'small muted' }, 'A book can take several minutes. You can leave this screen — it keeps running while the app is open.')));
@@ -214,14 +215,14 @@ function renderImport(panel, granularity, subject) {
 
   panel.append(h('div', { class: 'stack' },
     h('details', { class: 'card' },
-      h('summary', null, '🆓 No API key? Use a Claude chat (free)'),
+      h('summary', null, 'No API key? Use a Claude chat (free)'),
       h('ol', { class: 'small muted', style: { paddingLeft: '1.2rem', margin: 0 } },
         h('li', null, 'Copy the prompt below.'),
         h('li', null, 'Open a chat at claude.ai, paste it, then attach or paste your material — several sources are fine.'),
         h('li', null, 'Copy the JSON Claude replies with and paste it here.')),
       h('button', { class: 'btn block', style: { marginTop: '.8rem' }, onclick: async () => {
         try { await navigator.clipboard.writeText(manualPrompt(granularity, subject)); toast('Prompt copied', 'good'); } catch { toast('Could not access clipboard', 'bad'); }
-      } }, '📋 Copy prompt'),
+      } }, 'Copy prompt'),
       h('div', { class: 'small faint', style: { marginTop: '.5rem' } }, 'Tip: for a whole book, do one chapter per chat and import each as its own pack.')),
     area,
     h('div', { class: 'btn-row' },

@@ -2,7 +2,7 @@
 export default {
   id: 'cloze',
   name: 'Fill the gap',
-  icon: '🧩',
+  icon: 'gap',
   blurb: 'Complete the sentence',
   minutes: 2,
   available: (lb) => lb.cloze.length >= 3,
@@ -31,7 +31,7 @@ export default {
       const choices = shuffle([c.answer, ...distract]);
       let used = false, hinted = false;
       const fb = h('div');
-      const hintBtn = c.hint ? h('button', { class: 'btn ghost small', onclick: () => { hinted = true; hintBtn.replaceWith(h('div', { class: 'small muted' }, '💡 ', rich(c.hint))); } }, '💡 Hint (−½)') : null;
+      const hintBtn = c.hint ? h('button', { class: 'btn ghost small', onclick: () => { hinted = true; hintBtn.replaceWith(h('div', { class: 'small muted' }, '', rich(c.hint))); } }, 'Hint (−½)') : null;
       const pills = h('div', { class: 'pills' }, choices.map((ch) => h('button', { class: 'pill', 'data-v': ch, onclick: (e) => {
         if (used) return;
         used = true;

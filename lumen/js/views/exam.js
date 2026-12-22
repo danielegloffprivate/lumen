@@ -1,8 +1,12 @@
 // Exams: one per learning block (unlocked after its story), and one for the whole topic
 // (unlocked when every block is complete). No hints during the exam; full review after.
+import { icon } from '../core/icons.js';
 import { h, dots, rich, scoreRing, shuffle, sample, shuffleOptions, toast } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, getProgress, updateProgress, logActivity } from '../core/store.js';
 import { go, query } from '../core/router.js';
+import { stepDone } from '../matura/mega.js';
+import { takeLead } from './common.js';
+import { skipButton } from './mega.js';
 import { instantiate, usableTemplates, answerText } from '../math/templates.js';
 import { checkAnswer } from '../math/expr.js';
 import { mathInput } from '../math/input.js';
@@ -39,7 +43,7 @@ export default async function examView(root, { kind, id }) {
   if (kind === 'lb') {
     const lb = await getBlock(id);
     if (!lb) return go('/');
-    title = `${lb.emoji} ${lb.title}`;
+    title = `${lb.title}`;
     questions = shuffle(questionsFrom(lb, { exam: 10, quiz: 2, facts: 2, cloze: 2, gen: 4 }));
     progressId = id; back = `#/lb/${id}`; topicId = lb.topicId;
   } else {
@@ -47,7 +51,7 @@ export default async function examView(root, { kind, id }) {
     if (!topic) return go('/');
     const blocks = await getBlocks(id);
     const per = Math.max(2, Math.ceil(30 / blocks.length));
-    title = `🎓 ${topic.title}`;
+    title = `${topic.title}`;
     questions = shuffle(blocks.flatMap((b) => questionsFrom(b, { exam: per - 1, facts: 1, gen: 1 }))).slice(0, 40);
     progressId = `topic:${id}`; back = `#/topic/${id}`; topicId = id;
   }
@@ -56,17 +60,16 @@ export default async function examView(root, { kind, id }) {
     return;
   }
   const mega = query().get('mega') === '1'; // started from Mega Story: return there
-  if (mega) back = '#/mega';
   questions = questions.map((q) => (q.fixed ? q : { ...q, ...shuffleOptions(q.options, q.answer) }));
   const answers = new Array(questions.length).fill(null);
   let i = 0;
 
   const head = h('div', { class: 'topbar' },
-    h('a', { class: 'iconbtn', href: back, 'aria-label': 'Quit exam' }, '✕'),
+    h('a', { class: 'iconbtn', href: mega ? '#/' : back, 'aria-label': 'Quit exam' }, icon('close', 20)),
     h('div', { class: 'grow' }, h('div', { style: { fontWeight: 650 } }, 'Exam'), h('div', { class: 'small muted' }, title)));
   const progressDots = h('div', { style: { marginBottom: '1.25rem' } });
   const stage = h('div');
-  root.append(head, progressDots, stage);
+  root.append(head, progressDots, (mega && takeLead()) || '', stage);
 
   function intro() {
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
@@ -90,10 +93,10 @@ export default async function examView(root, { kind, id }) {
         return m;
       });
       stage.replaceChildren(h('div', { class: 'stack fade-in' },
-        h('div', { class: 'section-title' }, `Question ${i + 1} of ${questions.length} · ✏️ exercise`),
+        h('div', { class: 'section-title' }, `Question ${i + 1} of ${questions.length} · exercise`),
         h('div', { class: 'card', style: { fontSize: '1.05rem', lineHeight: 1.6 } }, rich(q.prompt)),
         ...fields.map((f) => f.el),
-        h('div', { class: 'btn-row' }, i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, '← Back') : null, next)));
+        h('div', { class: 'btn-row' }, i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, 'Back') : null, next)));
       fields[0]?.focus();
       return;
     }
@@ -110,7 +113,7 @@ export default async function examView(root, { kind, id }) {
       h('div', { class: 'section-title' }, `Question ${i + 1} of ${questions.length}`),
       h('h2', { style: { lineHeight: 1.4 } }, rich(q.prompt)),
       opts,
-      h('div', { class: 'btn-row' }, i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, '← Back') : null, next)));
+      h('div', { class: 'btn-row' }, i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, 'Back') : null, next)));
   }
 
   async function grade() {
@@ -131,8 +134,10 @@ export default async function examView(root, { kind, id }) {
     if (passed && !before.examPassed) {
       const lbNow = kind === 'lb' ? await getBlock(id) : null;
       const mustTrain = lbNow && usableTemplates(lbNow).length && !before.mathSecure;
-      toast(kind === 'lb' ? (mustTrain ? 'Exam passed ✓ — now get secure in the exercise trainer' : 'Block complete! 🏅') : 'Topic mastered! 🎓', 'good');
+      toast(kind === 'lb' ? (mustTrain ? 'Exam passed ✓ — now get secure in the exercise trainer' : 'Block complete') : 'Topic mastered', 'good');
     }
+
+    if (mega) await stepDone();
 
     const wrong = questions.map((q, k) => ({ q, a: answers[k] })).filter(({ q, a }) => !correct(q, a));
     const review = ({ q, a }) => (q.exercise
@@ -157,8 +162,9 @@ export default async function examView(root, { kind, id }) {
       wrong.length ? h('div', { class: 'section-title', style: { marginTop: '1.5rem' } }, `Review (${wrong.length})`) : null,
       ...wrong.map(review),
       h('button', { class: 'btn block', onclick: () => go(`/exam/${kind}/${id}?r=${Date.now()}${mega ? '&mega=1' : ''}`) }, 'Retry with new questions'),
-      h('a', { class: `btn block ${passed || mega ? 'primary' : ''}`, href: back }, mega ? 'Continue Mega Story →' : 'Done')));
+      h('a', { class: `btn block ${passed || mega ? 'primary' : ''}`, href: mega ? '#/mega' : back }, mega ? 'Continue Mega Story' : 'Done'),
+      mega && !passed && kind === 'lb' ? skipButton(await getBlock(id)) : null));
   }
 
-  intro();
+  if (mega) show(); else intro();
 }

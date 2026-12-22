@@ -8,9 +8,9 @@ import { logActivity } from '../core/store.js';
 /**
  * @param stage   element to render into
  * @param entries [{ item, lb }] from memory.js
- * @param opts    { icon, title, intro, doneLabel, onDone({ score, max }), onSkip }
+ * @param opts    { title, intro, doneLabel, onDone({ score, max }), onSkip }
  */
-export function echoRound(stage, entries, { icon = '🔔', title = 'Echoes', intro = '', doneLabel = 'Continue →', onDone, onSkip } = {}) {
+export function echoRound(stage, entries, { title = 'Echoes', intro = '', doneLabel = 'Continue', onDone, onSkip } = {}) {
   let i = 0, score = 0;
   const startedAt = Date.now();
   const top = h('div', { style: { marginBottom: '.8rem' } });
@@ -20,10 +20,10 @@ export function echoRound(stage, entries, { icon = '🔔', title = 'Echoes', int
     if (i >= entries.length) return end();
     const { item, lb, flag } = entries[i];
     top.replaceChildren(h('div', { class: 'row spread' },
-      h('b', null, `${icon} ${title}`),
+      h('b', null, title),
       entries.length > 1 ? dots(entries.length, i, i) : null));
     body.replaceChildren(mcCard(item, {
-      kicker: `${lb.emoji} ${lb.title}${flag === 'surprise' ? ' · 💥 you were sure last time — and wrong' : ''}`,
+      kicker: `${lb.title}${flag === 'surprise' ? ' · you were sure last time — and wrong' : ''}`,
       onAnswer: ({ ok, sure }) => { if (ok) score++; recordAnswer({ blockId: lb.id, key: item.key, ok, sure }); },
       nextLabel: i + 1 < entries.length ? 'Next' : 'Done',
       onNext: () => { i++; show(); },
@@ -37,7 +37,6 @@ export function echoRound(stage, entries, { icon = '🔔', title = 'Echoes', int
     const all = score === entries.length;
     top.replaceChildren();
     body.replaceChildren(h('div', { class: 'stack center fade-in', style: { paddingTop: '.5rem' } },
-      h('div', { style: { fontSize: '2.2rem' } }, all ? '✨' : '🔁'),
       h('h2', null, `${score} / ${entries.length} remembered`),
       bar(entries.length ? score / entries.length : 0, all ? 'good' : ''),
       h('p', { class: 'small muted' }, all ? 'Locked in — these come back later, at longer intervals.' : 'The ones you missed come back tomorrow. That’s exactly how they stick.'),

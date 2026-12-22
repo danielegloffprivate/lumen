@@ -14,7 +14,7 @@ const specOf = (c) => (c.kind === 'expression'
 export default {
   id: 'worked',
   name: 'Worked examples',
-  icon: '🧮',
+  icon: 'steps',
   blurb: 'Study the method, then do the steps yourself',
   minutes: 5,
   available: (lb) => (lb.math?.workedExamples?.length || 0) > 0,
@@ -30,7 +30,7 @@ export default {
         h('div', { class: 'small muted' }, 'Pick a level — start with Study, then make it harder.'),
         examples.length > 1 ? h('select', { class: 'input', onchange: (e) => { ex = examples[+e.target.value]; } },
           examples.map((x, i) => h('option', { value: i, selected: x === ex }, x.title || `Example ${i + 1}`))) : null,
-        ...[['study', '📖 Study', 'See the whole solution, step by step.'], ['gaps', '✍️ Fill the gaps', 'Explanations shown — you calculate the key steps.'], ['solve', '🧠 Solve it yourself', 'Only the questions. Explanations only if you ask.']]
+        ...[['study', 'Study', 'See the whole solution, step by step.'], ['gaps', 'Fill the gaps', 'Explanations shown — you calculate the key steps.'], ['solve', 'Solve it yourself', 'Only the questions. Explanations only if you ask.']]
           .map(([id, name, d]) => h('button', { class: 'option', onclick: () => { mode = id; run(); } }, h('b', null, name), h('div', { class: 'small muted' }, d)))));
     };
 
@@ -68,7 +68,7 @@ export default {
         }
         // Interactive step
         li.classList.add('hiddenstep');
-        const hint = h('button', { class: 'btn ghost', style: { minHeight: '34px', padding: '.3rem .7rem', alignSelf: 'flex-start' }, onclick: () => { hint.replaceWith(explain); } }, '💡 What do I do here?');
+        const hint = h('button', { class: 'btn ghost', style: { minHeight: '34px', padding: '.3rem .7rem', alignSelf: 'flex-start' }, onclick: () => { hint.replaceWith(explain); } }, 'What do I do here?');
         let tries = 0;
         const fb = h('div');
         const inp = mathInput({ kind: st.check.kind, vars: st.check.vars, onSubmit: () => check() });

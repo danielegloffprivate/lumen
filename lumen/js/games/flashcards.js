@@ -2,7 +2,7 @@
 export default {
   id: 'flashcards',
   name: 'Flashcards',
-  icon: '🃏',
+  icon: 'cards',
   blurb: 'Flip, recall, repeat',
   minutes: 2,
   available: (lb) => lb.terms.length >= 3,

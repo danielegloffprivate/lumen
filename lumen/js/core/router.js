@@ -1,5 +1,6 @@
 // Hash router: works from file servers, GitHub Pages, and offline.
 import { h } from './ui.js';
+import { markSection } from './sidebar.js';
 
 const routes = [];
 let cleanup = null;
@@ -30,17 +31,16 @@ export async function render() {
     app.replaceChildren(root);
     document.body.classList.toggle('immersive', r.immersive);
     window.scrollTo(0, 0);
+    markSection((path.split('/')[1] || '').split('?')[0]);
     let fn = null;
     try {
       fn = await r.handler(root, params);
     } catch (e) {
       console.error(e);
-      if (my === seq) root.replaceChildren(h('div', { class: 'card' }, h('h2', null, 'Something went wrong'), h('p', { class: 'muted' }, e.message), h('a', { class: 'btn', href: '#/' }, 'Back to library')));
+      if (my === seq) root.replaceChildren(h('div', { class: 'card' }, h('h2', null, 'Something went wrong'), h('p', { class: 'muted' }, e.message), h('a', { class: 'btn', href: '#/' }, 'Back home')));
     }
     if (my !== seq) { root.remove(); if (typeof fn === 'function') { try { fn(); } catch { /* ignore */ } } return; }
     cleanup = fn;
-    const base = '/' + (path.split('/')[1] || '').split('?')[0];
-    document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('active', a.dataset.nav === base));
     return;
   }
   go('/');

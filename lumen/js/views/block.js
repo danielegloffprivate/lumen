@@ -1,3 +1,4 @@
+import { icon } from '../core/icons.js';
 import { h, topbar, paragraphs, dots, rich } from '../core/ui.js';
 import { getBlock, getTopic, getProgress, blockStatus, needsSecure } from '../core/store.js';
 import { tex } from '../math/render.js';
@@ -15,7 +16,7 @@ export default async function blockView(root, { id }) {
   const st = blockStatus(p, lb);
   const scenes = lb.story.scenes.length;
 
-  root.append(topbar(`${lb.emoji} ${lb.title}`, { back: `#/topic/${lb.topicId}`, right: h('span', { class: `chip ${st.cls}` }, st.label) }));
+  root.append(topbar(`${lb.title}`, { back: `#/topic/${lb.topicId}`, right: h('span', { class: `chip ${st.cls}` }, st.label) }));
 
   // 1 — Story: the main progression
   const storyLabel = p.storyDone ? 'Replay story' : p.storyStep > 0 ? `Continue — scene ${p.storyStep + 1} of ${scenes}` : 'Start the story';
@@ -24,7 +25,7 @@ export default async function blockView(root, { id }) {
     h('h2', null, lb.story.title || lb.title),
     lb.story.setting ? h('p', { class: 'muted', style: { margin: '.4rem 0 .9rem' } }, rich(lb.story.setting)) : null,
     dots(scenes, p.storyDone ? scenes : p.storyStep),
-    h('div', { class: 'row spread', style: { marginTop: '.9rem' } }, h('b', null, storyLabel), h('span', { class: 'faint' }, '→'))));
+    h('div', { class: 'row spread', style: { marginTop: '.9rem' } }, h('b', null, storyLabel), h('span', { class: 'faint' }, icon('next', 18)))));
 
   // 2 — Overview
   root.append(h('section', null,
@@ -63,13 +64,13 @@ export default async function blockView(root, { id }) {
       h('div', { class: 'section-title' }, 'Exercises'),
       h('a', { class: `card link ${p.mathSecure ? '' : 'hero'}`, href: `#/play/${id}/drill` },
         h('div', { class: 'row' },
-          h('div', { class: 'emoji' }, p.mathSecure ? '✅' : '✏️'),
+          h('div', { class: 'emoji' }, p.mathSecure ? icon('check') : icon('pen')),
           h('div', { class: 'grow' },
             h('h3', null, p.mathSecure ? 'Secure ✓' : 'Get secure'),
             h('div', { class: 'small muted' }, p.mathSecure
               ? `You solved 3 in a row. Keep it fresh — unlimited new exercises (${lb.math.templates.length} types).`
               : `Solve 3 fresh exercises in a row correctly (first try, no hint). Needed to complete this block. ${lb.math.templates.length} exercise types, unlimited numbers.`)),
-          h('span', { class: 'faint' }, '→')))));
+          h('span', { class: 'faint' }, icon('next', 18))))));
   }
 
   // 3 — Minigames (whatever plugins have enough data for this block)
@@ -77,7 +78,7 @@ export default async function blockView(root, { id }) {
   root.append(h('section', null,
     h('div', { class: 'section-title' }, 'Minigames'),
     h('div', { class: 'grid' }, games.map((g) => h('a', { class: 'tile', href: `#/play/${id}/${g.id}` },
-      h('span', { class: 'ti' }, g.icon),
+      h('span', { class: 'ti' }, icon(g.icon)),
       h('span', { class: 'tn' }, g.name),
       h('span', { class: 'td' }, g.blurb),
       h('span', { class: 'td faint' }, `${p.plays[g.id] ? `played ${p.plays[g.id]}× · best ${Math.round((p.best[g.id] || 0) * 100)}%` : `~${g.minutes || 2} min`}`))))));
@@ -88,7 +89,7 @@ export default async function blockView(root, { id }) {
     h('div', { class: 'section-title' }, 'Exam'),
     h(unlocked ? 'a' : 'div', { class: `card ${unlocked ? 'link' : 'locked'}`, href: unlocked ? `#/exam/lb/${id}` : null },
       h('div', { class: 'row' },
-        h('div', { class: 'emoji' }, p.examPassed ? '🏅' : unlocked ? '📝' : '🔒'),
+        h('div', { class: 'emoji' }, p.examPassed ? icon('award') : unlocked ? icon('exam') : icon('lock')),
         h('div', { class: 'grow' },
           h('h3', null, 'Block exam'),
           h('div', { class: 'small muted' }, !unlocked ? 'Finish the story to unlock.'

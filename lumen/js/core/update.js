@@ -2,6 +2,7 @@
 // The app checks for a new version on start, when it comes back to the foreground, when it
 // goes online again, and every 30 minutes. A new version installs in the background; then a
 // banner offers "Update" — tapping it activates the new version and reloads. Your data stays.
+import { icon } from './icons.js';
 import { h } from './ui.js';
 
 let banner = null;
@@ -10,13 +11,13 @@ let requested = false; // the user tapped "Update"
 function showBanner(worker) {
   if (banner) return;
   banner = h('div', { class: 'update-banner fade-in', role: 'status' },
-    h('span', { class: 'grow' }, '✨ New version available'),
+    h('span', { class: 'grow' }, 'New version available'),
     h('button', { class: 'btn', onclick: () => {
       banner.querySelector('button').textContent = 'Updating…';
       requested = true;
       worker.postMessage('skipWaiting');
     } }, 'Update'),
-    h('button', { class: 'iconbtn', 'aria-label': 'Later', onclick: () => { banner.remove(); banner = null; } }, '✕'));
+    h('button', { class: 'iconbtn', 'aria-label': 'Later', onclick: () => { banner.remove(); banner = null; } }, icon('close', 20)));
   document.body.append(banner);
 }
 

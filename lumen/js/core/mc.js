@@ -6,7 +6,7 @@ import { h, rich, feedback, shuffleOptions, vibrate } from './ui.js';
 const MSG = {
   'ok-sure': ['Correct', ''],
   'ok-guess': ['Correct — but you guessed', 'A lucky guess isn’t knowledge yet, so this one comes back soon.'],
-  'bad-sure': ['💥 Surprise — you were sure!', 'Mistakes you were confident about stick best once corrected. It comes back tomorrow.'],
+  'bad-sure': ['Surprise — you were sure!', 'Mistakes you were confident about stick best once corrected. It comes back tomorrow.'],
   'bad-guess': ['Not quite', 'It comes back tomorrow.'],
 };
 
@@ -51,8 +51,8 @@ export function mcCard(q, { confidence = true, onAnswer, nextLabel = 'Next', onN
     conf.replaceChildren(h('div', { class: 'stack fade-in', style: { gap: '.4rem' } },
       h('div', { class: 'small faint center' }, 'How sure are you?'),
       h('div', { class: 'btn-row' },
-        h('button', { class: 'btn', style: { flex: 1, minHeight: '52px' }, onclick: () => reveal(false) }, '🤔 Guessing'),
-        h('button', { class: 'btn primary', style: { flex: 1, minHeight: '52px' }, onclick: () => reveal(true) }, '🎯 Sure'))));
+        h('button', { class: 'btn', style: { flex: 1, minHeight: '52px' }, onclick: () => reveal(false) }, 'Guessing'),
+        h('button', { class: 'btn primary', style: { flex: 1, minHeight: '52px' }, onclick: () => reveal(true) }, 'Sure'))));
   } }, rich(text))));
 
   return h('div', { class: 'stack fade-in' },

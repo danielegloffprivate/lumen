@@ -1,22 +1,26 @@
 // Hosts any minigame plugin: header, results screen, progress and the study log.
+import { icon } from '../core/icons.js';
 import * as ui from '../core/ui.js';
 import { h, scoreRing } from '../core/ui.js';
 import { getBlock, updateProgress, logActivity } from '../core/store.js';
 import { getGame, gamesFor } from '../core/registry.js';
 import { go, query } from '../core/router.js';
+import { stepDone } from '../matura/mega.js';
+import { takeLead } from './common.js';
+import { skipButton } from './mega.js';
 
 export default async function playView(root, { id, game }) {
   const lb = await getBlock(id);
   const g = getGame(game);
   if (!lb || !g) return go('/');
-  const quick = query().get('quick') === '1';
   const mega = query().get('mega') === '1'; // started from Mega Story
-  const exit = mega ? '#/mega' : quick ? '#/' : `#/lb/${id}`;
+  const exit = mega ? '#/' : `#/lb/${id}`;
 
   root.append(h('div', { class: 'topbar' },
-    h('a', { class: 'iconbtn', href: exit, 'aria-label': 'Close' }, '✕'),
-    h('div', { class: 'grow' }, h('div', { style: { fontWeight: 650 } }, `${g.icon} ${g.name}`), h('div', { class: 'small muted' }, `${lb.emoji} ${lb.title}`))));
+    h('a', { class: 'iconbtn', href: exit, 'aria-label': 'Close' }, icon('close', 20)),
+    h('div', { class: 'grow' }, h('div', { style: { fontWeight: 650 } }, `${g.name}`), h('div', { class: 'small muted' }, `${lb.title}`))));
   const stage = h('div', { class: 'fade-in' });
+  if (mega) root.append(takeLead() || '');
   root.append(stage);
 
   let cleanup = null;
@@ -42,6 +46,7 @@ export default async function playView(root, { id, game }) {
       if (secure) { p.mathSecure = true; p.mathSecureAt = Date.now(); } // exercise trainer: 3 in a row
     });
     await logActivity({ type: 'game', game: g.id, ms: Date.now() - startedAt, score, max, blockId: id, topicId: lb.topicId });
+    if (mega) await stepDone();
     const others = gamesFor(lb).filter((x) => x.id !== g.id);
     const other = others[Math.floor(Math.random() * others.length)];
     stage.replaceChildren(h('div', { class: 'stack center fade-in', style: { paddingTop: '1rem' } },
@@ -50,10 +55,10 @@ export default async function playView(root, { id, game }) {
       h('div', { class: 'muted' }, `${score} / ${max} correct`),
       note ? h('div', { class: 'small muted' }, note) : null,
       h('div', { class: 'stack', style: { marginTop: '1.25rem', textAlign: 'left' } },
-        mega ? h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story →') : null,
-        quick ? h('a', { class: 'btn primary block', href: `#/quick?t=${Date.now()}` }, '⚡ Next quick round') : null,
-        h('button', { class: `btn block ${quick || mega ? '' : 'primary'}`, onclick: start }, 'Play again'),
-        !mega && other ? h('a', { class: 'btn block', href: `#/play/${id}/${other.id}${quick ? '?quick=1' : ''}` }, `Try ${other.icon} ${other.name}`) : null,
+        mega ? h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story') : null,
+        mega && g.id === 'drill' && !secure ? skipButton(lb) : null,
+        h('button', { class: `btn block ${mega ? '' : 'primary'}`, onclick: start }, 'Play again'),
+        !mega && other ? h('a', { class: 'btn block', href: `#/play/${id}/${other.id}` }, `Try ${other.name}`) : null,
         mega ? null : h('a', { class: 'btn ghost block', href: exit }, 'Done'))));
   }
 

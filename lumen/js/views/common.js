@@ -1,7 +1,8 @@
-import { h, toast } from '../core/ui.js';
+import { icon } from '../core/icons.js';
+import { h, toast, rich } from '../core/ui.js';
 import { getSourceFile } from '../core/store.js';
 
-const ICONS = { pdf: '📕', url: '🔗', text: '📝', import: '📄' };
+const ICONS = { pdf: 'file', url: 'link', text: 'text', import: 'file' };
 
 /** A card that opens one original source (works offline for stored files). */
 export function sourceButton(topic, src, location) {
@@ -9,8 +10,8 @@ export function sourceButton(topic, src, location) {
   const label = h('div', { class: 'grow', style: { minWidth: 0 } },
     h('div', { style: { fontWeight: 600, overflow: 'hidden', textOverflow: 'ellipsis' } }, src.name || 'Source material'),
     location ? h('div', { class: 'small muted' }, location) : null);
-  const icon = h('div', { class: 'emoji', style: { fontSize: '1.2rem' } }, ICONS[src.kind] || '📄');
-  const row = (arrow) => h('div', { class: 'row' }, icon, label, arrow ? h('span', { class: 'faint' }, '↗') : null);
+  const kind = h('div', { class: 'emoji' }, icon(ICONS[src.kind] || 'file'));
+  const row = (arrow) => h('div', { class: 'row' }, kind, label, arrow ? h('span', { class: 'faint' }, icon('external', 18)) : null);
 
   if (src.url && /^https?:\/\//i.test(src.url)) {
     return h('a', { class: 'card link', href: src.url, target: '_blank', rel: 'noopener' }, row(true));
@@ -45,6 +46,13 @@ export function download(filename, data) {
   const a = h('a', { href: URL.createObjectURL(blob), download: filename });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
+}
+
+/** The expedition's words for this step, handed over by the Mega Story. Shown once, above the first thing you do. */
+export function takeLead() {
+  let text = '';
+  try { text = sessionStorage.getItem('lumen-lead') || ''; sessionStorage.removeItem('lumen-lead'); } catch { /* storage blocked */ }
+  return text ? h('p', { class: 'narration lead' }, rich(text)) : null;
 }
 
 export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'topic';

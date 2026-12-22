@@ -22,7 +22,7 @@ export function photoCheckButton(ui, getContext) {
     if (!(await getSettings()).apiKey) return toast('Photo check uses Claude — add your API key in Settings.', 'bad');
     if (!navigator.onLine) return toast('Photo check needs internet.', 'bad');
     file.click();
-  } }, '📷 Check my handwritten work');
+  } }, 'Check my handwritten work');
   file.addEventListener('change', async () => {
     const f = file.files[0];
     file.value = '';
@@ -36,14 +36,14 @@ export function photoCheckButton(ui, getContext) {
         : r.verdict === 'correct' ? 'Correct! ✓' : r.verdict === 'partly' ? 'Partly right' : 'There’s a mistake';
       out.replaceChildren(h('div', { class: `feedback ${r.verdict === 'correct' && r.readable ? 'good' : 'bad'} fade-in` },
         h('b', null, title),
-        r.firstMistake ? h('div', { style: { marginBottom: '.3rem' } }, '👉 ', rich(r.firstMistake)) : null,
+        r.firstMistake ? h('div', { style: { marginBottom: '.3rem' } }, '', rich(r.firstMistake)) : null,
         h('div', null, rich(r.feedback)),
         h('img', { src: img.url, alt: 'Your photo', style: { maxWidth: '100%', borderRadius: '8px', marginTop: '.6rem', opacity: '.85' } })));
     } catch (e) {
       toast(e.message, 'bad');
     }
     btn.disabled = false;
-    btn.textContent = '📷 Check my handwritten work';
+    btn.textContent = 'Check my handwritten work';
   });
   return h('div', { class: 'stack' }, btn, file, out);
 }

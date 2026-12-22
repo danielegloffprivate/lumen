@@ -133,9 +133,21 @@ export async function startStep(step) {
   const reviewed = { ...(m.reviewed || {}) };
   if (step.kind === 'review' && step.block?.id) reviewed[step.block.id] = (reviewed[step.block.id] || 0) + 1;
   await saveMega({
-    ...m, legs: n, history: [...m.history, step.subject.slot].slice(-12), blocks, current, reviewed,
+    ...m, legs: n, open: { date: dayKey(), href: step.href, blockId: step.block?.id || null, lead: step.intro }, history: [...m.history, step.subject.slot].slice(-12), blocks, current, reviewed,
     ...(step.kind === 'explain' ? { lastExplain: n } : step.kind === 'oral' ? { lastOral: n } : step.kind === 'material' ? { lastMaterial: n } : {}),
   });
+}
+
+/** A step was finished (or given up): the next tap on Mega Story brings a new one instead of reopening it. */
+export async function stepDone() {
+  const m = await getMega();
+  if (m.open) await saveMega({ ...m, open: null });
+}
+/** The step you left halfway today, if it can still be opened. */
+export async function openStep() {
+  const { open } = await getMega();
+  if (open?.date !== dayKey()) return null;
+  return !open.blockId || await db.get('blocks', open.blockId) ? open : null;
 }
 
 /** "Skip for now": leave this block out for DEFER_DAYS days (the subject goes on with its next block). */
@@ -219,7 +231,7 @@ function storyIntro(ep, region, n, course, prog) {
  * The next episode. ctx = { config, subjects, prog, activity }. skip = subject slots to leave out this time.
  * Returns { plan, episode } — episode null when nothing can be done (no material at all).
  */
-export async function nextStep(ctx, { skip = [], plan: given, mini = false, prefer = null } = {}) {
+export async function nextStep(ctx, { skip = [], plan: given, mini = false, prefer = null, material: withMaterial = true } = {}) {
   const plan = given || await computePlan(ctx);
   if (!plan.ready) return { plan, episode: null };
   const [mega, settings, courses] = await Promise.all([getMega(), getSettings(), getCourses()]);
@@ -252,7 +264,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
   reviews.sort((a, b) => (b.stale * variety(b.x.subject.slot)) - (a.stale * variety(a.x.subject.slot)));
 
   // 3) Subjects with Lernziele that have no blocks yet (most urgent first; ones with nothing else to do first).
-  const material = plan.subjects.filter((x) => x.openLz && allowed(x)).sort((a, b) => (!a.next - !b.next) * -1 || b.urgency - a.urgency);
+  const material = !withMaterial ? [] : plan.subjects.filter((x) => x.openLz && allowed(x)).sort((a, b) => (!a.next - !b.next) * -1 || b.urgency - a.urgency);
   const materialDue = !mini && n - (mega.lastMaterial || 0) >= MATERIAL_EVERY;
 
   // 4) Teach it back: a block whose story you've done, not touched today, explained the fewest times.
@@ -284,11 +296,11 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
   const or = !review && !gapStep && !ex && !mini && n - (mega.lastOral ?? (4 - ORAL_EVERY)) >= ORAL_EVERY && settings.apiKey && navigator.onLine ? oral() : null;
   if (review) {
     const r = review;
-    ep = { kind: 'review', x: r.x, block: r.block, title: r.block.title, label: `Review: ${r.game.icon} ${r.game.name}`, href: `#/play/${r.block.id}/${r.game.id}?mega=1`, min: r.game.minutes || 2, extra: `${Math.round(r.stale)} days since you last practised it.` };
+    ep = { kind: 'review', x: r.x, block: r.block, title: r.block.title, label: `Review: ${r.game.name}`, href: `#/play/${r.block.id}/${r.game.id}?mega=1`, min: r.game.minutes || 2, extra: `${Math.round(r.stale)} days since you last practised it.` };
   } else if (or) {
-    ep = { kind: 'oral', x: or, title: `${or.subject.name}: oral exam`, label: '🗣️ Oral exam practice: 1 question, speak 2–3 min', href: `#/oral/${or.subject.slot}?mega=1`, min: 7 };
+    ep = { kind: 'oral', x: or, title: `${or.subject.name}: oral exam`, label: 'Oral exam practice: 1 question, speak 2–3 min', href: `#/oral/${or.subject.slot}?mega=1`, min: 7 };
   } else if (ex) {
-    ep = { kind: 'explain', x: ex.x, block: ex.block, title: ex.block.title, label: '🗣️ Teach it back: explain in 2 sentences', href: `#/play/${ex.block.id}/explain?mega=1`, min: 3 };
+    ep = { kind: 'explain', x: ex.x, block: ex.block, title: ex.block.title, label: 'Teach it back: explain in 2 sentences', href: `#/play/${ex.block.id}/explain?mega=1`, min: 3 };
   } else if (gapStep) {
     const x = gapStep;
     const ready = (await readyFor(x.subject)).size > 0;

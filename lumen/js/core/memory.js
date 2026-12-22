@@ -93,10 +93,10 @@ export async function allMemory() {
 }
 
 /** Echoes due now, most important first (surprises, then the most overdue), spread over different blocks. */
-export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [] } = {}) {
+export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], only = null } = {}) {
   const due = [];
   for (const { blockId, items } of await allMemory()) {
-    if (skipBlocks.includes(blockId)) continue;
+    if (skipBlocks.includes(blockId) || (only && !only.has(blockId))) continue;
     for (const [key, s] of Object.entries(items)) if (s.due && s.due <= now) due.push({ blockId, key, s });
   }
   due.sort((a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise') || a.s.due - b.s.due || b.s.wrong - a.s.wrong);
@@ -130,10 +130,10 @@ async function resolve(list, limit) {
 }
 
 /** Warm-up: questions about what you did on your last study day before today (yesterday, usually). */
-export async function warmupItems(limit = 3) {
+export async function warmupItems(limit = 3, only = null) {
   const today = dayKey();
   const hidden = (await hiddenIds()).blocks;
-  const log = (await getActivity()).filter((a) => a.day < today && a.blockId && !hidden.has(a.blockId));
+  const log = (await getActivity()).filter((a) => a.day < today && a.blockId && !hidden.has(a.blockId) && (!only || only.has(a.blockId)));
   if (!log.length) return { day: null, items: [] };
   const lastDay = log[log.length - 1].day;
   const blockIds = [...new Set(log.filter((a) => a.day === lastDay).map((a) => a.blockId))];

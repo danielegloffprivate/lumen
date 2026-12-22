@@ -1,5 +1,6 @@
 // Take a Probeprüfung (past Matura exam): write answers, then compare with model answers and grade
 // yourself — or let Claude grade (online). Works offline except for Claude grading.
+import { icon } from '../core/icons.js';
 import { h, rich, toast, dots } from '../core/ui.js';
 import { getTrial, saveTrial, getSettings, logActivity } from '../core/store.js';
 import { db } from '../core/db.js';
@@ -23,7 +24,7 @@ export default async function trialView(root, { id }) {
 
   const clock = h('div', { class: 'small muted', style: { fontVariantNumeric: 'tabular-nums' } });
   root.append(h('div', { class: 'topbar' },
-    h('a', { class: 'iconbtn', href: back, 'aria-label': 'Quit' }, '✕'),
+    h('a', { class: 'iconbtn', href: back, 'aria-label': 'Quit' }, icon('close', 20)),
     h('div', { class: 'grow' }, h('div', { style: { fontWeight: 650 } }, 'Probeprüfung'), h('div', { class: 'small muted' }, trial.title)),
     clock));
   const stage = h('div');
@@ -55,7 +56,7 @@ export default async function trialView(root, { id }) {
       h('h1', null, trial.title),
       h('p', { class: 'muted' }, `${qs.length} tasks · ${maxPts} points${trial.durationMinutes ? ` · ${trial.durationMinutes} minutes` : ''}. Answer like in the real exam — on screen, or on paper and note the key points here. Afterwards you compare with model answers.`),
       trial.durationMinutes ? h('label', { class: 'row', style: { cursor: 'pointer' } }, tToggle, `Exam timer (${trial.durationMinutes} min)`) : null,
-      trial.hasFile ? h('button', { class: 'btn', onclick: () => openPdf(0) }, '📄 Open original paper (for figures)') : null,
+      trial.hasFile ? h('button', { class: 'btn', onclick: () => openPdf(0) }, 'Open original paper (for figures)') : null,
       h('button', { class: 'btn primary block', onclick: () => { startedAt = Date.now(); tick(); timer = setInterval(tick, 1000); show(); } }, 'Start')));
   }
 
@@ -73,10 +74,10 @@ export default async function trialView(root, { id }) {
       h('div', { class: 'row spread' }, h('div', { class: 'section-title', style: { margin: 0 } }, `Aufgabe ${q.number}`), h('span', { class: 'chip' }, `${q.points} P.`)),
       q.context ? h('div', { class: 'card small', style: { whiteSpace: 'pre-wrap' } }, q.context) : null,
       h('div', { style: { whiteSpace: 'pre-wrap', fontSize: '1.05rem', lineHeight: 1.6 } }, q.prompt),
-      trial.hasFile && q.page ? h('button', { class: 'btn ghost', style: { alignSelf: 'flex-start' }, onclick: () => openPdf(q.page) }, `📄 Original, page ${q.page}`) : null,
+      trial.hasFile && q.page ? h('button', { class: 'btn ghost', style: { alignSelf: 'flex-start' }, onclick: () => openPdf(q.page) }, `Original, page ${q.page}`) : null,
       input,
       h('div', { class: 'btn-row' },
-        i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, '← Back') : null,
+        i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, 'Back') : null,
         h('button', { class: 'btn primary', onclick: () => { if (++i < qs.length) show(); else review(); } }, i + 1 < qs.length ? 'Next' : 'Hand in'))));
     window.scrollTo({ top: 0 });
   }
@@ -122,7 +123,7 @@ export default async function trialView(root, { id }) {
             e.currentTarget.disabled = true; e.currentTarget.textContent = '…';
             try { grades[k] = await gradeAnswer(subject.name, q, answers[k]); } catch (err) { toast(err.message, 'bad'); }
             paint(); paintTotal();
-          } }, '🤖 Claude grades') : null].filter(Boolean));
+          } }, 'Claude grades') : null].filter(Boolean));
       };
       paint();
       painters.push(paint);
@@ -141,12 +142,12 @@ export default async function trialView(root, { id }) {
       btn.disabled = true;
       for (let k = 0; k < qs.length; k++) {
         if (grades[k] || qs[k].type !== 'open') continue;
-        btn.textContent = `🤖 Grading ${k + 1} / ${qs.length}…`;
+        btn.textContent = `Grading ${k + 1} / ${qs.length}…`;
         try { grades[k] = await gradeAnswer(subject.name, qs[k], answers[k]); } catch (err) { toast(err.message, 'bad'); break; }
         painters[k](); paintTotal();
       }
-      btn.textContent = '🤖 Done';
-    } }, '🤖 Let Claude grade all open answers') : null;
+      btn.textContent = 'Done';
+    } }, 'Let Claude grade all open answers') : null;
 
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
       h('h1', null, 'Correction'),

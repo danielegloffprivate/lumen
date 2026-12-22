@@ -2,7 +2,7 @@
 export default {
   id: 'order',
   name: 'Sequence',
-  icon: '🔢',
+  icon: 'order',
   blurb: 'Put things in order',
   minutes: 2,
   available: (lb) => lb.sequences.length >= 1,

@@ -5,7 +5,7 @@ const SECONDS = 7;
 export default {
   id: 'truefalse',
   name: 'Lightning T/F',
-  icon: '⚡',
+  icon: 'bolt',
   blurb: 'True or false? Beat the clock',
   minutes: 1,
   available: (lb) => lb.facts.length >= 4,
@@ -30,7 +30,7 @@ export default {
         return finish({ score, max: items.length, note: missed.length ? `Watch out: ${missed[0].statement} → ${missed[0].isTrue ? 'true' : 'false'}` : 'Flawless!' });
       }
       locked = false;
-      hud.replaceChildren(h('span', null, `${i + 1} / ${items.length}`), h('span', null, combo >= 2 ? `🔥 combo ×${combo}` : ''));
+      hud.replaceChildren(h('span', null, `${i + 1} / ${items.length}`), h('span', null, combo >= 2 ? `combo ×${combo}` : ''));
       statement.replaceChildren(h('div', { class: 'fade-in' }, rich(items[i].statement)));
       note.replaceChildren();
       const bar = clock.firstChild;
@@ -51,7 +51,7 @@ export default {
       const bar = clock.firstChild;
       bar.style.transition = 'none'; bar.style.transform = getComputedStyle(bar).transform;
       note.replaceChildren(h('span', { style: { color: ok ? 'var(--good)' : 'var(--bad)', fontWeight: 600 } },
-        choice === null ? '⏱ Time! ' : ok ? '✓ ' : '✗ ', `It's ${f.isTrue ? 'true' : 'false'}. `), h('span', { class: 'muted' }, rich(f.explain)));
+        choice === null ? 'Time! ' : ok ? '✓ ' : '✗ ', `It's ${f.isTrue ? 'true' : 'false'}. `), h('span', { class: 'muted' }, rich(f.explain)));
       i++;
       timer = setTimeout(show, ok ? 1100 : 2600);
     }

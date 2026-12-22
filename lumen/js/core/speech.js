@@ -1,6 +1,6 @@
 // Speak instead of type: a microphone button that writes what you say into a text field.
 // Uses the browser's speech recognition where it exists (Chrome, Edge, Safari). Where it doesn't,
-// the keyboard's own dictation key (🎤 on iPhone/iPad) works in the same text field.
+// the keyboard's own dictation key (on iPhone/iPad) works in the same text field.
 import { h, toast } from './ui.js';
 
 const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -16,15 +16,15 @@ export function speechLang(language) {
 }
 
 /**
- * A 🎤 button for a textarea. Returns { el, stop() }. el is a small hint when recognition isn't available.
+ * A button for a textarea. Returns { el, stop() }. el is a small hint when recognition isn't available.
  */
 export function micButton(textarea, lang = 'de-CH') {
   if (!Recognition) {
-    return { el: h('div', { class: 'small faint' }, '🎤 To speak instead of typing, tap the microphone on your keyboard.'), stop() {} };
+    return { el: h('div', { class: 'small faint' }, 'To speak instead of typing, tap the microphone on your keyboard.'), stop() {} };
   }
   let rec = null, base = '';
-  const btn = h('button', { class: 'btn', type: 'button', style: { minHeight: '52px' } }, '🎤 Speak');
-  const set = (on) => { btn.textContent = on ? '⏹ Stop' : '🎤 Speak'; btn.classList.toggle('primary', on); };
+  const btn = h('button', { class: 'btn', type: 'button', style: { minHeight: '52px' } }, 'Speak');
+  const set = (on) => { btn.textContent = on ? 'Stop' : 'Speak'; btn.classList.toggle('primary', on); };
   const stop = () => { try { rec?.stop(); } catch { /* already stopped */ } rec = null; set(false); };
   btn.addEventListener('click', () => {
     if (rec) return stop();
@@ -43,7 +43,7 @@ export function micButton(textarea, lang = 'de-CH') {
       textarea.dispatchEvent(new Event('input'));
     };
     rec.onerror = (e) => {
-      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') toast('Microphone not allowed — use the 🎤 on your keyboard instead.', 'bad');
+      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') toast('Microphone not allowed — use the microphone key on your keyboard instead.', 'bad');
       stop();
     };
     rec.onend = () => { if (rec) { rec = null; set(false); } };

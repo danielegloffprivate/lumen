@@ -5,7 +5,7 @@ import { recordAnswer, keyFor } from '../core/memory.js';
 export default {
   id: 'quiz',
   name: 'Quick quiz',
-  icon: '❓',
+  icon: 'quiz',
   blurb: '5 questions · sure or guessing?',
   minutes: 2,
   available: (lb) => lb.quiz.length >= 3,

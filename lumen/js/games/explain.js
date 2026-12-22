@@ -7,15 +7,15 @@ import { getTopic } from '../core/store.js';
 
 const ROUND = 2;
 const VERDICT = {
-  solid: { icon: '✅', title: 'Solid', points: 1, ok: true },
-  partly: { icon: '🟡', title: 'Partly there', points: 0.5, ok: false },
-  off: { icon: '❌', title: 'Not yet', points: 0, ok: false },
+  solid: { title: 'Solid', points: 1, ok: true },
+  partly: { title: 'Partly there', points: 0.5, ok: false },
+  off: { title: 'Not yet', points: 0, ok: false },
 };
 
 export default {
   id: 'explain',
   name: 'Teach it back',
-  icon: '🗣️',
+  icon: 'speak',
   blurb: 'Explain it in 2 sentences',
   minutes: 3,
   available: (lb) => lb.terms.length >= 2 || lb.keyPoints.length >= 3,
@@ -52,11 +52,11 @@ export default {
         try {
           const r = await checkExplanation({ concept: p.concept, reference: p.reference, context: lb.keyPoints.slice(0, 5), answer: area.value.trim(), language: topic?.language || 'German', signal: ctrl.signal });
           const v = VERDICT[r.verdict];
-          result(p, fb, v, h('div', null, rich(r.feedback), r.missing ? h('div', { class: 'small', style: { marginTop: '.3rem' } }, '➕ ', rich(r.missing)) : null));
+          result(p, fb, v, h('div', null, rich(r.feedback), r.missing ? h('div', { class: 'small', style: { marginTop: '.3rem' } }, '', rich(r.missing)) : null));
         } catch { selfCheck(p, fb); }
       });
       stage.replaceChildren(h('div', { class: 'stack fade-in' },
-        h('div', { class: 'section-title', style: { margin: 0 } }, '🗣️ Teach it back'),
+        h('div', { class: 'section-title', style: { margin: 0 } }, 'Teach it back'),
         h('h2', { style: { lineHeight: 1.4 } }, rich(p.ask)),
         area,
         h('div', { class: 'btn-row' }, mic.el.tagName === 'BUTTON' ? mic.el : null, check),
@@ -72,14 +72,14 @@ export default {
         h('div', null, rich(p.reference)),
         h('div', { class: 'small faint' }, 'How close were you?'),
         h('div', { class: 'btn-row' },
-          ...['off', 'partly', 'solid'].map((k) => h('button', { class: `btn ${k === 'solid' ? 'primary' : ''}`, style: { flex: 1 }, onclick: () => result(p, fb, VERDICT[k], null, true) }, `${VERDICT[k].icon} ${VERDICT[k].title}`)))));
+          ...['off', 'partly', 'solid'].map((k) => h('button', { class: `btn ${k === 'solid' ? 'primary' : ''}`, style: { flex: 1 }, onclick: () => result(p, fb, VERDICT[k], null, true) }, VERDICT[k].title)))));
     }
 
     function result(p, fb, v, body, self = false) {
       score += v.points;
       if (p.key) recordAnswer({ blockId: lb.id, key: p.key, ok: v.ok, sure: null });
       fb.replaceChildren(h('div', { class: `feedback ${v.ok ? 'good' : v.points ? '' : 'bad'} fade-in` },
-        h('b', null, `${v.icon} ${v.title}`), body,
+        h('b', null, `${v.title}`), body,
         !self && !v.ok ? h('div', { class: 'small muted', style: { marginTop: '.4rem' } }, 'Block says: ', rich(p.reference)) : null),
         h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: () => { i++; show(); } }, i + 1 < prompts.length ? 'Next' : 'See result'));
     }

@@ -124,7 +124,7 @@ export async function buildTopic(sources, { granularity, focus, subject = null, 
           } catch (e) { if (signal?.aborted) throw e; onStep(`  ↳ calculation check skipped (${e.message})`); }
         }
         results[i] = lb;
-        onStep(`✓ ${lb.emoji} ${lb.title}${lb.figures.length ? ` · ${lb.figures.length} figure${lb.figures.length > 1 ? 's' : ''}` : ''}`);
+        onStep(`✓ ${lb.title}${lb.figures.length ? ` · ${lb.figures.length} figure${lb.figures.length > 1 ? 's' : ''}` : ''}`);
         break;
       } catch (e) {
         if (signal?.aborted) throw e;

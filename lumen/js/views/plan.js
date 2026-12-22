@@ -4,12 +4,19 @@ import { progressMap, getActivity } from '../core/store.js';
 import { loadMatura } from '../matura/model.js';
 import { computePlan, setPlanSettings, fmtMin, DEFAULT_LZ_MIN } from '../matura/plan.js';
 import { render } from '../core/router.js';
-import { PACE } from './home.js';
 
+const PACE = {
+  start: { label: 'Getting started', cls: 'accent' },
+  'on-track': { label: 'On track', cls: 'good' },
+  'slightly-behind': { label: 'A bit behind', cls: 'warn' },
+  behind: { label: 'Behind', cls: 'warn' },
+  overdue: { label: 'Deadline passed', cls: 'warn' },
+  done: { label: 'All done', cls: 'good' },
+};
 const fmtDate = (d) => d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
 
 export default async function planView(root) {
-  root.append(topbar('Study plan', { back: '#/' }));
+  root.append(topbar('Study plan', { back: '#/matura' }));
   const [{ config, subjects }, prog, activity] = await Promise.all([loadMatura(), progressMap(), getActivity()]);
   const plan = await computePlan({ config, subjects, prog, activity });
 
@@ -64,7 +71,7 @@ export default async function planView(root) {
           const doneShare = s.st.total ? s.st.mastered / s.st.total : 0;
           return h('a', { href: `#/subject/${s.subject.slot}`, style: { color: 'inherit', display: 'block', padding: '.55rem 0', borderTop: '1px solid var(--line)' } },
             h('div', { class: 'row spread' },
-              h('span', null, `${s.subject.emoji} ${s.subject.name}`),
+              h('span', null, `${s.subject.name}`),
               h('span', { class: 'small muted' }, s.minutes ? `≈ ${fmtMin(perDay)}/day` : '✓ done')),
             h('div', { class: 'small faint', style: { margin: '.2rem 0 .35rem' } },
               s.minutes ? [s.blocksLeft ? `${s.blocksLeft} blocks left` : '', s.openLz ? `${s.openLz} Lernziele without blocks (≈ ${fmtMin(s.openMinutes)})` : '', speedChip(s.pace)].filter(Boolean).join(' · ') : 'All Lernziele mastered'),
@@ -86,7 +93,7 @@ const speedChip = (f) => (f && Math.abs(f - 1) >= 0.1 ? `your speed ×${f.toFixe
 // Encouraging, concrete wording: a daily target to aim for, never a scary far-away date.
 function paceText(pace, total, deadline) {
   const aim = `≈ ${fmtMin(total.perDay)} on study days`;
-  if (pace.status === 'done') return 'Every block is complete — use the time for Probeprüfungen and revision. 🎉';
+  if (pace.status === 'done') return 'Every block is complete — use the time for Probeprüfungen and revision. ';
   if (pace.status === 'start') return `Build the habit first: aim for ${aim}. The pace check starts after a few study days.`;
   const early = pace.finishDate ? Math.round((deadline - pace.finishDate) / 864e5) : -1;
   if (early >= 0) return `Last 7 days: ≈ ${fmtMin(pace.avgPerDay)} per day. At this pace you’re done on ${fmtDate(pace.finishDate)} — ${early ? `${early} days before your goal` : 'right on your goal'} ✓`;

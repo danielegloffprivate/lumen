@@ -1,5 +1,6 @@
 // Sync screen: connect your Supabase project, sign in, see status.
-import { h, topbar, toast, confirmDialog } from '../core/ui.js';
+import { icon } from '../core/icons.js';
+import { h, toast, confirmDialog } from '../core/ui.js';
 import { render } from '../core/router.js';
 import {
   getSyncConfig, setSyncConfig, getRemote, syncNow, onSyncStatus, signOutSync,
@@ -15,8 +16,8 @@ const ago = (t) => {
   return s < 60 ? 'just now' : s < 3600 ? `${Math.round(s / 60)} min ago` : s < 86400 ? `${Math.round(s / 3600)} h ago` : new Date(t).toLocaleString();
 };
 
-export default async function syncView(root) {
-  root.append(topbar('Sync', { back: '#/settings' }));
+/** Account and sync, rendered into the Profile screen. */
+export async function syncPanel(root) {
   const cfg = await getSyncConfig();
   if (!cfg) return connectStep(root);
 
@@ -50,7 +51,7 @@ function connectStep(root) {
     h('section', null, h('div', { class: 'section-title' }, 'Second device? Paste the connection code'),
       h('div', { class: 'card stack' }, code,
         h('button', { class: 'btn primary block', onclick: (e) => { try { connect(decodeConnection(code.value), e.currentTarget); } catch (err) { toast(err.message, 'bad'); } } }, 'Connect'),
-        h('div', { class: 'small faint' }, 'On a device that is already connected: Settings → Sync → “Copy connection code”.'))),
+        h('div', { class: 'small faint' }, 'On a device that is already connected: Profile → “Copy connection code”.'))),
     h('section', null, h('div', { class: 'section-title' }, 'First device: connect your Supabase project'),
       h('div', { class: 'card stack' },
         h('div', { class: 'small' }, 'Takes ~10 minutes, once. Follow the ', h('a', { href: GUIDE, target: '_blank', rel: 'noopener' }, 'step-by-step guide'), '.'),
@@ -104,9 +105,9 @@ function signInStep(root, remote, cfg) {
 function statusStep(root, user, cfg) {
   const statusEl = h('div', { class: 'row', style: { gap: '.6rem' } });
   const off = onSyncStatus((s) => {
-    const icon = { syncing: h('span', { class: 'spinner' }), ok: '✅', error: '⚠️', offline: '📴', 'signed-out': '🔒', off: '⏸' }[s.state] || '☁️';
+    const mark = s.state === 'syncing' ? h('span', { class: 'spinner' }) : icon({ ok: 'check', error: 'alert', offline: 'offline', 'signed-out': 'lock' }[s.state] || 'check');
     statusEl.replaceChildren(
-      typeof icon === 'string' ? h('span', { style: { fontSize: '1.2rem' } }, icon) : icon,
+      mark,
       h('div', null,
         h('div', null, s.state === 'syncing' ? 'Syncing…' : s.state === 'offline' ? 'Offline — will sync when you’re back online' : s.state === 'error' ? 'Last sync failed' : 'Up to date'),
         h('div', { class: 'small muted' }, s.state === 'error' ? s.error : `Last sync: ${ago(s.lastSync)}`)));
@@ -122,11 +123,11 @@ function statusStep(root, user, cfg) {
       } }, 'Sync now')),
     h('section', null, h('div', { class: 'section-title' }, 'Add another device'),
       h('div', { class: 'card stack small' },
-        h('div', null, '1. On the other device open Lumen (from its Home Screen icon) → Settings → Sync.'),
+        h('div', null, '1. On the other device open Lumen (from its Home Screen icon) → Profile.'),
         h('div', null, '2. Paste this connection code there, then sign in with the same email and password.'),
         h('button', { class: 'btn block', onclick: async () => {
           try { await navigator.clipboard.writeText(encodeConnection(cfg)); toast('Connection code copied — send it to your other device (e.g. AirDrop or Notes).', 'good'); } catch { toast('Could not access the clipboard', 'bad'); }
-        } }, '📋 Copy connection code'))),
+        } }, 'Copy connection code'))),
     h('section', null, h('div', { class: 'section-title' }, 'What syncs'),
       h('div', { class: 'card small muted' }, 'Topics and learning blocks, your source files, progress, exams, Matura setup and Lernziele coverage, trial exams, and your study statistics. Not synced: your API key and app settings — enter them on each device.')),
     h('div', { class: 'btn-row', style: { marginTop: '1rem' } },

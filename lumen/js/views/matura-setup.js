@@ -9,7 +9,7 @@ const LEVEL_SLOTS = SLOTS.filter((s) => s.level).map((s) => s.id);
 export default async function maturaSetup(root) {
   const saved = await getMatura();
   const config = structuredClone({ ...DEFAULT_CONFIG, ...(saved || {}) });
-  root.append(topbar('Your Matura', { back: '#/' }));
+  root.append(topbar('Your Matura', { back: '#/matura' }));
   root.append(h('p', { class: 'muted small' }, 'Schweizerische Maturitätsprüfung (SBFI) · 12 subjects in two partial exams. Choose your options — the Lernziele follow from them. Based on the ',
     h('a', { href: OFFICIAL.richtlinien, target: '_blank', rel: 'noopener' }, 'official Richtlinien, valid from 1 Oct 2026'), '.'));
 
@@ -21,10 +21,10 @@ export default async function maturaSetup(root) {
         const field = h('div', { class: 'field' }, h('label', null, slot.label));
         if (slot.options.length > 1) {
           const sel = h('select', { class: 'input', onchange: () => { config.choices[slot.id] = sel.value; paint(); } },
-            slot.options.map((o) => h('option', { value: o.id, selected: config.choices[slot.id] === o.id }, `${o.emoji} ${o.name}`)));
+            slot.options.map((o) => h('option', { value: o.id, selected: config.choices[slot.id] === o.id }, `${o.name}`)));
           field.append(sel);
         } else {
-          field.append(h('div', null, `${slot.options[0].emoji} ${slot.options[0].name}`));
+          field.append(h('div', null, `${slot.options[0].name}`));
         }
         if (slot.level) {
           const ext = config.levels[slot.id] === 'erweitert';
@@ -62,6 +62,6 @@ export default async function maturaSetup(root) {
     config.configured = true;
     await setMatura(config);
     toast('Saved', 'good');
-    go('/');
+    go('/matura');
   } }, 'Save'));
 }

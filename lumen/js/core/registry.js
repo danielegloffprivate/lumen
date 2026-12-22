@@ -5,7 +5,7 @@
 //   {
 //     id: 'flashcards',              unique, stable (used in saved progress)
 //     name: 'Flashcards',
-//     icon: '🃏',
+//     icon: 'cards',                name in core/icons.js
 //     blurb: 'Flip, recall, repeat',
 //     minutes: 2,                    rough play time shown in the UI
 //     available(lb) -> boolean,      does this learning block have enough data?

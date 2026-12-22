@@ -38,7 +38,7 @@ Open **Project Settings → API** (also called *Data API* or *API Keys*) and cop
 ⚠️ Never use the **service_role / secret** key. It bypasses all protection. The app refuses it.
 
 ## 5. Connect the first device
-1. In Lumen, open **Settings → Sync between devices**.
+1. In Lumen, open the menu, then **Profile → Account and sync**.
 2. Paste the Project URL and the key, then tap **Connect**.
 3. Tap **Create account**, using your email and a password of at least 8 characters.
 4. Open the confirmation email, tap the link, then come back to Lumen and **Sign in**.
@@ -46,9 +46,9 @@ Open **Project Settings → API** (also called *Data API* or *API Keys*) and cop
 Everything already on this device is now uploaded.
 
 ## 6. Add your other devices
-1. On the connected device: **Settings → Sync → 📋 Copy connection code**.
+1. On the connected device: **Profile → Account and sync → Copy connection code**.
 2. Send the code to the other device, for example by AirDrop or in Notes.
-3. On the other device, open Lumen **from its Home Screen icon**, go to **Settings → Sync**, paste the code, tap **Connect**, and **Sign in** with the same email and password.
+3. On the other device, open Lumen **from its Home Screen icon**, go to **Profile → Account and sync**, paste the code, tap **Connect**, and **Sign in** with the same email and password.
 
 ## How it behaves
 - **When it syncs:** when the app starts, when you open it or switch away, a few seconds after you change something, when you come back online, and every 5 minutes while it's open.

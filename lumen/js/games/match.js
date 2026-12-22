@@ -2,7 +2,7 @@
 export default {
   id: 'match',
   name: 'Pair up',
-  icon: '🔗',
+  icon: 'link',
   blurb: 'Match terms to meanings',
   minutes: 1,
   available: (lb) => lb.terms.length >= 4,
