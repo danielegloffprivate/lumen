@@ -174,7 +174,7 @@ export default async function storyView(root, { id }) {
       h('h1', null, 'Step complete'),
       scenes[i]?.heading ? h('div', { class: 'card', style: { textAlign: 'left' } },
         h('div', { class: 'small faint' }, 'Coming up next…'),
-        h('div', { class: 'narration', style: { fontWeight: 600 } }, `“${scenes[i].heading}”`)) : null,
+        h('div', { class: 'narration hang', style: { fontWeight: 600 } }, `“${scenes[i].heading}”`)) : null,
       h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” ${scenes.length - i === 1 ? 'is' : 'are'} waiting for a later step.`),
       h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story'),
       h('button', { class: 'btn ghost block', onclick: () => { playedThisEpisode = -Infinity; showScene(); } }, 'Keep going with this story')));

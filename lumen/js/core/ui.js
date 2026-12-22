@@ -1,6 +1,7 @@
 // Small DOM helpers. No framework — keeps the app tiny and fully offline.
 import { withMath } from '../math/render.js';
 import { icon } from './icons.js';
+import { holdButton } from './motion.js';
 
 // Lumen shows no emojis. Our own labels have none; topics and packs may still carry some in their text.
 const EMOJI = /(?:\p{Emoji_Presentation}|\p{Extended_Pictographic}(?=\uFE0F)|[\u{1F000}-\u{1FAFF}])[\uFE0F\u200D\p{Emoji_Presentation}\p{Emoji_Modifier}]*\s?/gu;
@@ -57,7 +58,7 @@ export function panel(id, title, { open = true, summary = null } = {}, ...conten
     h('summary', null, h('div', { class: 'grow' }, h('h2', null, title), summary ? h('div', { class: 'small muted' }, summary) : null), icon('down', 20)),
     h('div', { class: 'panel-body' }, content));
   // Only a tap is remembered, not a panel opened by a link.
-  el.firstChild.addEventListener('click', () => { try { localStorage.setItem(key, el.open ? '0' : '1'); } catch { /* storage blocked */ } });
+  el.firstChild.addEventListener('click', () => { el.classList.add('used'); try { localStorage.setItem(key, el.open ? '0' : '1'); } catch { /* storage blocked */ } });
   return el;
 }
 
@@ -94,8 +95,47 @@ export function notice(msg) {
   toast(msg, 'bad');
 }
 
-export function confirmDialog(message) {
-  return Promise.resolve(window.confirm(message));
+/** Asks before something happens, in a sheet from the bottom. hold = the button must be held (for deleting). */
+export function confirmDialog(message, { ok = 'Continue', hold = false } = {}) {
+  return new Promise((resolve) => {
+    const opener = document.activeElement;
+    const [title, ...more] = message.split('\n\n');
+    const close = (yes) => {
+      if (!el.isConnected) return;
+      window.removeEventListener('hashchange', away);
+      el.close(); el.remove(); opener?.focus?.({ preventScroll: true }); resolve(yes);
+    };
+    const away = () => close(false);
+    const el = h('dialog', { class: 'sheet', 'aria-label': 'Please confirm' },
+      h('div', { class: 'stack' }, h(title.length > 140 ? 'p' : 'h2', null, title), more.map((t) => h('p', { class: 'muted' }, t)),
+        hold ? holdButton(ok, () => close(true)) : h('button', { class: 'btn primary block', onclick: () => close(true) }, ok),
+        h('button', { class: 'btn ghost block', autofocus: '', onclick: away }, 'Cancel')));
+    el.addEventListener('cancel', (e) => { e.preventDefault(); away(); });
+    el.addEventListener('click', (e) => { if (e.target === el) away(); });
+    window.addEventListener('hashchange', away);
+    document.body.append(el);
+    el.showModal();
+  });
+}
+
+/** Copies text; the copy icon blurs over into a tick. */
+export function copyButton(label, getText, done = null) {
+  const pair = h('span', { class: 'swap', 'aria-hidden': 'true' }, icon('copy', 20), icon('check', 20));
+  const text = h('span', null, label);
+  let back = 0;
+  return h('button', { class: 'btn block', onclick: async (e) => {
+    const btn = e.currentTarget;
+    try { await navigator.clipboard.writeText(getText()); } catch { toast('Could not access the clipboard', 'bad'); return; }
+    btn.classList.add('copied'); text.textContent = 'Copied'; clearTimeout(back);
+    back = setTimeout(() => { btn.classList.remove('copied'); text.textContent = label; }, 2200);
+    toast(done || 'Copied', 'good');
+  } }, pair, text);
+}
+
+/** Puts text where a shimmering placeholder was: the shimmer sweeps across and leaves the text. */
+export function handoff(el, text) {
+  el.textContent = plain(text);
+  if (el.classList.contains('skeleton')) { el.classList.remove('skeleton'); el.classList.add('revealed'); }
 }
 
 export function scoreRing(score, max) {

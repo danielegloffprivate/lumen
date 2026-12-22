@@ -1,6 +1,6 @@
 // Sync screen: connect your Supabase project, sign in, see status.
 import { icon } from '../core/icons.js';
-import { h, toast, confirmDialog } from '../core/ui.js';
+import { h, toast, confirmDialog, copyButton } from '../core/ui.js';
 import { render } from '../core/router.js';
 import {
   getSyncConfig, setSyncConfig, getRemote, syncNow, onSyncStatus, signOutSync,
@@ -125,15 +125,13 @@ function statusStep(root, user, cfg) {
       h('div', { class: 'card stack small' },
         h('div', null, '1. On the other device open Lumen (from its Home Screen icon) → Profile.'),
         h('div', null, '2. Paste this connection code there, then sign in with the same email and password.'),
-        h('button', { class: 'btn block', onclick: async () => {
-          try { await navigator.clipboard.writeText(encodeConnection(cfg)); toast('Connection code copied — send it to your other device (e.g. AirDrop or Notes).', 'good'); } catch { toast('Could not access the clipboard', 'bad'); }
-        } }, 'Copy connection code'))),
+        copyButton('Copy connection code', () => encodeConnection(cfg), 'Copied. Send it to your other device, e.g. with AirDrop or Notes.'))),
     h('section', null, h('div', { class: 'section-title' }, 'What syncs'),
       h('div', { class: 'card small muted' }, 'Topics and learning blocks, your source files, progress, exams, Matura setup and Lernziele coverage, trial exams, and your study statistics. Not synced: your API key and app settings — enter them on each device.')),
     h('div', { class: 'btn-row', style: { marginTop: '1rem' } },
       h('button', { class: 'btn ghost', onclick: async () => { await signOutSync(); render(); } }, 'Sign out'),
       h('button', { class: 'btn ghost danger', onclick: async () => {
-        if (!(await confirmDialog('Disconnect sync on this device? Your data stays on this device and in the cloud.'))) return;
+        if (!(await confirmDialog('Disconnect sync on this device?\n\nYour data stays on this device and in the cloud.', { ok: 'Disconnect' }))) return;
         await signOutSync(); await setSyncConfig(null); await setSyncState({ lastPull: null, seededFor: null }); render();
       } }, 'Disconnect')));
   return off;

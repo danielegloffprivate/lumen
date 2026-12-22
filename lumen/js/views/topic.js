@@ -12,14 +12,14 @@ export default async function topicView(root, { id }) {
   const byId = new Map(blocks.map((b) => [b.id, b]));
   const P = (b) => prog.get(b.id) || { storyStep: 0 };
 
-  const menu = h('details', { style: { position: 'relative' } },
+  const menu = h('details', { class: 'more' },
     h('summary', { class: 'iconbtn', style: { listStyle: 'none' }, 'aria-label': 'More' }, icon('more', 20)),
-    h('div', { class: 'card', style: { position: 'absolute', right: 0, top: '46px', zIndex: 5, width: '220px', padding: '.4rem' } },
+    h('div', { class: 'more-menu' },
       h('button', { class: 'btn ghost block', onclick: () => download(`${slug(topic.title)}.lumen.json`, topicToPack(topic, blocks)) }, 'Export / share pack'),
       h('button', {
         class: 'btn ghost block danger',
         onclick: async () => {
-          if (await confirmDialog(`Delete “${topic.title}” and all its progress? This cannot be undone.`)) {
+          if (await confirmDialog(`Delete “${topic.title}” and all its progress?\n\nThis cannot be undone.`, { ok: 'Delete', hold: true })) {
             await deleteTopic(id); toast('Topic deleted'); go(topic.subjectId ? `/subject/${topic.subjectId}` : '/knowledge');
           }
         },
@@ -49,7 +49,7 @@ export default async function topicView(root, { id }) {
     const st = blockStatus(P(next), next);
     const verb = st.key === 'secure' ? 'Train exercises' : st.key === 'exam' ? 'Take the exam' : st.key === 'learning' ? 'Continue' : 'Start';
     const href = st.key === 'secure' ? `#/play/${next.id}/drill` : st.key === 'exam' ? `#/exam/lb/${next.id}` : `#/story/${next.id}`;
-    root.append(h('a', { class: 'btn primary block', href, style: { marginTop: '.8rem' } }, `${verb}: ${next.title}`));
+    root.append(h('a', { class: 'btn primary block two-line', href, style: { marginTop: '.8rem' } }, h('b', null, verb), h('span', { class: 'ellipsis' }, next.title)));
   }
 
   for (const g of topic.groups) {

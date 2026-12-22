@@ -56,7 +56,7 @@ export async function settingsPanel(root) {
       offlineLine(),
       installPrompt ? h('button', { class: 'btn primary block', onclick: async () => { installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; render(); } }, 'Install Lumen on this device') : h('div', { class: 'small muted' }, 'To install: use your browser’s “Install app” / “Add to Home Screen”. Once installed, everything you’ve added works offline.'),
       h('button', { class: 'btn block', onclick: async () => { await loadDemo(); } }, 'Add demo topic'),
-      h('button', { class: 'btn block', onclick: async () => { await loadMathDemo(); } }, 'Add math demo (quadratische Gleichungen)'),
+      h('button', { class: 'btn block', onclick: async () => { await loadMathDemo(); } }, 'Add the math demo'),
       h('button', { class: 'btn block', onclick: async () => {
         const data = {};
         for (const st of STORES.filter((x) => x !== 'sources' && x !== 'tombstones')) data[st] = await db.all(st);
@@ -67,7 +67,7 @@ export async function settingsPanel(root) {
         // Figures: a Blob doesn't survive JSON — store it as a data URL.
         data.media = await Promise.all(data.media.map(async (m) => (m.blob instanceof Blob ? { ...m, blob: undefined, blobData: await blobToDataUrl(m.blob) } : { ...m, blob: undefined })));
         download(`lumen-backup-${new Date().toISOString().slice(0, 10)}.json`, { format: 'lumen-backup', version: 2, data });
-      } }, 'Download backup (progress + topics)'),
+      } }, 'Download a backup'),
       h('button', { class: 'btn block', onclick: () => {
         const inp = h('input', { type: 'file', accept: '.json' });
         inp.addEventListener('change', async () => {
@@ -81,7 +81,7 @@ export async function settingsPanel(root) {
         inp.click();
       } }, 'Restore backup'),
       h('button', { class: 'btn ghost danger block', onclick: async () => {
-        if (!(await confirmDialog('Erase ALL topics, progress and settings on THIS device? This cannot be undone here. (If sync is on, your cloud copy stays — connect sync again to get it back.)'))) return;
+        if (!(await confirmDialog('Erase ALL topics, progress and settings on THIS device?\n\nThis cannot be undone here. (If sync is on, your cloud copy stays — connect sync again to get it back.)', { ok: 'Erase', hold: true }))) return;
         for (const st of STORES) await db.clear(st);
         try { localStorage.removeItem('lumen-sync-auth'); } catch { /* ignore */ }
         toast('This device was erased'); location.hash = '/';

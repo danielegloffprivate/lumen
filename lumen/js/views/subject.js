@@ -1,6 +1,6 @@
 // One Matura subject: Material (your sources → blocks), Lernziele (coverage), Probeprüfung (trial exams).
 import { icon } from '../core/icons.js';
-import { h, topbar, bar, toast, confirmDialog, uid } from '../core/ui.js';
+import { h, topbar, bar, toast, confirmDialog, copyButton, uid } from '../core/ui.js';
 import { getSettings, setCoverage, getTrials, saveTrial, deleteTrial, progressMap, blockPct, blockDone, getBlocks, getAiSources, setAiMaster, restoreAiSlot, setAiLz, aiOn, isFound } from '../core/store.js';
 import { foundBySubject, queueLernziele, cancelJob, clearError, jobOf, onJobs, importChatPack, subjectLanguage } from '../matura/autosource.js';
 import { readyFor, ensureReady, wantedLernziele, onReady, readyState } from '../matura/readymade.js';
@@ -31,9 +31,9 @@ export default async function subjectView(root, { slot }) {
   root.append(topbar(`${subject.name}`, { back: '#/matura' }));
   root.append(h('div', { class: 'card hero fade-in' },
     h('div', { class: 'row spread small muted' }, h('span', null, `${subject.slotLabel}${subject.extended ? ' · erweitertes Niveau' : ''} · ${subject.part}. Teilprüfung`)),
-    h('div', { class: 'row spread', style: { margin: '.7rem 0 .35rem' } }, h('span', { class: 'small' }, 'Lernziele covered'), h('b', { class: 'small' }, `${st.covered} / ${st.total}`)),
+    h('div', { class: 'row spread', style: { margin: '.7rem 0 .35rem' } }, h('span', { class: 'small' }, 'Lernziele covered'), h('b', { class: 'small num' }, `${st.covered} / ${st.total}`)),
     bar(st.coveredPct),
-    h('div', { class: 'row spread', style: { margin: '.7rem 0 .35rem' } }, h('span', { class: 'small' }, 'Lernziele mastered (blocks completed)'), h('b', { class: 'small' }, `${st.mastered} / ${st.total}`)),
+    h('div', { class: 'row spread', style: { margin: '.7rem 0 .35rem' } }, h('span', { class: 'small' }, 'Lernziele mastered (blocks completed)'), h('b', { class: 'small num' }, `${st.mastered} / ${st.total}`)),
     bar(st.masteredPct, 'good')));
 
   const seg = h('div', { class: 'seg', style: { marginTop: '1rem' } }, TABS.map(([id, label]) =>
@@ -50,7 +50,7 @@ export default async function subjectView(root, { slot }) {
 
 /* ---------------- Material ---------------- */
 async function materialTab(body, subject, st, prog) {
-  body.append(h('a', { class: 'btn primary block', href: `#/add?subject=${subject.slot}` }, `Add sources for ${subject.name}`));
+  body.append(h('a', { class: 'btn primary block', href: `#/add?subject=${subject.slot}` }, 'Add sources'));
   if (!st.topics.length) {
     body.append(h('div', { class: 'card center muted', style: { marginTop: '1rem', padding: '2rem 1rem' } },
       h('p', null, 'No material yet. Add your textbook chapters, scripts, documentaries or articles for this subject — Lumen turns them into learning blocks aimed at the official Lernziele.')));
@@ -100,7 +100,7 @@ function lernzieleTab(body, subject, st, aiCfg, found) {
   const blockById = new Map(st.blocks.map((b) => [b.id, b]));
 
   // Coverage check
-  const checkBtn = h('button', { class: 'btn block', disabled: !st.blocks.length }, 'Check my sources against the Lernziele');
+  const checkBtn = h('button', { class: 'btn block', disabled: !st.blocks.length }, 'Check my sources');
   const checkInfo = h('div', { class: 'small faint' }, !st.blocks.length
     ? 'Add material first — then Lumen can check it against every Lernziel.'
     : st.coverage.checkedAt ? `Last checked ${new Date(st.coverage.checkedAt).toLocaleString()}. Blocks made for this subject are matched automatically; the check also finds Lernziele your blocks only partly cover.` : 'Blocks made for this subject are matched automatically. Run the check to also find Lernziele your material only partly covers.');
@@ -117,7 +117,7 @@ function lernzieleTab(body, subject, st, aiCfg, found) {
     } catch (e) {
       toast(e.message, 'bad');
       checkBtn.disabled = false;
-      checkBtn.textContent = 'Check my sources against the Lernziele';
+      checkBtn.textContent = 'Check my sources';
     }
   });
   body.append(h('div', { class: 'stack' }, checkBtn, checkInfo));
@@ -144,7 +144,7 @@ function lernzieleTab(body, subject, st, aiCfg, found) {
           if (manual[lz.id]) delete manual[lz.id]; else manual[lz.id] = true;
           await setCoverage(subject.slot, { ...st.coverage, manual });
           render();
-        } }, lz.manual ? 'Unmark' : 'Mark as covered (I learned it elsewhere)'));
+        } }, lz.manual ? 'Unmark' : 'I learned it elsewhere'));
       sec.append(h('div', { class: 'card', style: { padding: '.75rem .9rem', cursor: 'pointer' }, onclick: () => details.classList.toggle('hidden') },
         h('div', { class: 'row', style: { alignItems: 'flex-start' } },
           h('span', { style: { color: lz.mastered ? 'var(--good)' : s.color, fontWeight: 700, width: '1.3rem', flex: 'none' } }, lz.mastered ? icon('award', 18) : s.icon),
@@ -178,7 +178,7 @@ async function confirmCost(n) {
   const { apiKey, model } = await getSettings();
   if (!apiKey) { toast('Generating uses Claude — add your API key in Settings.', 'bad'); return false; }
   const each = lernzielEstimate(model);
-  return confirmDialog(`Claude searches the web for the best sources on ${n === 1 ? 'this Lernziel' : `${n} Lernziele`} and turns them into learning blocks (every calculation is double-checked).\n\nRough cost with your API key: ${money(each * n)}${n > 1 ? ` (${money(each)} per Lernziel)` : ''}. Takes a few minutes per Lernziel; keep Lumen open.\n\nSwitch it off any time — then everything made this way is hidden.`);
+  return confirmDialog(`Claude searches the web for the best sources on ${n === 1 ? 'this Lernziel' : `${n} Lernziele`} and turns them into learning blocks (every calculation is double-checked).\n\nRough cost with your API key: ${money(each * n)}${n > 1 ? ` (${money(each)} per Lernziel)` : ''}. Takes a few minutes per Lernziel; keep Lumen open.\n\nSwitch it off any time — then everything made this way is hidden.`, { ok: 'Generate' });
 }
 
 function generateCard(subject, st, aiCfg, found) {
@@ -341,7 +341,7 @@ async function trialTab(body, subject, st) {
           h('div', { class: 'grow' }, h('h3', null, t.title),
             h('div', { class: 'small muted' }, `${t.questions.length} tasks · ${pts} points${t.durationMinutes ? ` · ${t.durationMinutes} min` : ''}${best != null ? ` · best ${Math.round(best * 100)}% (Note ≈ ${swissGrade(best)})` : ''}`)),
           h('button', { class: 'iconbtn', 'aria-label': 'Delete', onclick: async () => {
-            if (await confirmDialog(`Delete “${t.title}” and its results?`)) { await deleteTrial(t.id); await db.del('sources', `trial:${t.id}`); render(); }
+            if (await confirmDialog(`Delete “${t.title}” and its results?`, { ok: 'Delete', hold: true })) { await deleteTrial(t.id); await db.del('sources', `trial:${t.id}`); render(); }
           } }, icon('trash', 20))),
         st.trialUnlocked ? h('a', { class: 'btn primary block', href: `#/trial/${t.id}`, style: { marginTop: '.8rem' } }, t.attempts?.length ? 'Take again' : 'Start Probeprüfung') : null));
     }
@@ -397,9 +397,7 @@ function importTrial(subject, st) {
         h('li', null, 'Copy the prompt, open claude.ai, paste it and attach the exam PDF.'),
         h('li', null, 'Paste Claude’s JSON reply below.')),
       h('div', { class: 'stack' },
-        h('button', { class: 'btn block', onclick: async () => {
-          try { await navigator.clipboard.writeText(manualTrialPrompt(subject.name, st.syllabus.lernziele)); toast('Prompt copied', 'good'); } catch { toast('Could not access clipboard', 'bad'); }
-        } }, 'Copy prompt'),
+        copyButton('Copy prompt', () => manualTrialPrompt(subject.name, st.syllabus.lernziele), 'Prompt copied'),
         area,
         h('button', { class: 'btn primary block', onclick: async () => {
           try { await store(JSON.parse(area.value.trim().replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '')), null); } catch (e) { toast(e instanceof SyntaxError ? 'That is not valid JSON.' : e.message, 'bad'); }

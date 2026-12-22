@@ -14,6 +14,7 @@ import profile, { settingsView, syncView } from './views/profile.js';
 import matura from './views/matura.js';
 import knowledge from './views/knowledge.js';
 import { setupSidebar } from './core/sidebar.js';
+import { setupMotion } from './core/motion.js';
 import maturaSetup from './views/matura-setup.js';
 import subject from './views/subject.js';
 import trial from './views/trial.js';
@@ -26,6 +27,7 @@ import { purgeClaudeWritten } from './core/store.js';
 import { ensureAllReady, storeAllPacks } from './matura/readymade.js';
 
 setupSidebar();
+setupMotion();
 
 route('/', home);
 route('/profile', profile);

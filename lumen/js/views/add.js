@@ -1,6 +1,6 @@
 // Add material: pick a source plugin, generate with Claude — or import a pack (free route).
 import { icon } from '../core/icons.js';
-import { h, topbar, bar, toast } from '../core/ui.js';
+import { h, topbar, bar, toast, copyButton } from '../core/ui.js';
 import { listSources } from '../core/registry.js';
 import { getSettings, setSettings, saveTopic, progressMap, getActivity } from '../core/store.js';
 import { db } from '../core/db.js';
@@ -220,9 +220,7 @@ function renderImport(panel, granularity, subject) {
         h('li', null, 'Copy the prompt below.'),
         h('li', null, 'Open a chat at claude.ai, paste it, then attach or paste your material — several sources are fine.'),
         h('li', null, 'Copy the JSON Claude replies with and paste it here.')),
-      h('button', { class: 'btn block', style: { marginTop: '.8rem' }, onclick: async () => {
-        try { await navigator.clipboard.writeText(manualPrompt(granularity, subject)); toast('Prompt copied', 'good'); } catch { toast('Could not access clipboard', 'bad'); }
-      } }, 'Copy prompt'),
+      h('div', { style: { marginTop: '.8rem' } }, copyButton('Copy prompt', () => manualPrompt(granularity, subject), 'Prompt copied')),
       h('div', { class: 'small faint', style: { marginTop: '.5rem' } }, 'Tip: for a whole book, do one chapter per chat and import each as its own pack.')),
     area,
     h('div', { class: 'btn-row' },

@@ -47,7 +47,7 @@ export function setupSidebar() {
   let from = null;
   document.addEventListener('touchstart', (e) => {
     const t = e.touches[0];
-    const busy = document.body.classList.contains('immersive') || e.target.closest?.('.seg, .math-display, .math-preview, input, textarea, select, .lightbox');
+    const busy = document.body.classList.contains('immersive') || e.target.closest?.('.seg, .math-display, .math-preview, input, textarea, select, .lightbox, dialog');
     from = e.touches.length === 1 && (isOpen() || (!busy && t.clientX > 24)) ? { x: t.clientX, y: t.clientY } : null;
   }, { passive: true });
   document.addEventListener('touchend', (e) => {

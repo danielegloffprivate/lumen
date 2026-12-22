@@ -1,5 +1,5 @@
 // Home: one thing to do (the Mega Story), and one way to add material. Everything else lives in the sidebar.
-import { h, menuButton } from '../core/ui.js';
+import { h, menuButton, handoff } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { progressMap, getActivity } from '../core/store.js';
 import { loadMatura } from '../matura/model.js';
@@ -9,7 +9,7 @@ import { episodeToday } from '../matura/mega.js';
 export default async function home(root) {
   root.classList.add('home');
   const title = h('b', null, 'Start Mega Story');
-  const sub = h('span', null, '\u00a0');
+  const sub = h('span', { class: 'skeleton' }, 'Episode 1, about 2 h');
   const map = expeditionMap();
   root.append(
     h('div', { class: 'topbar' }, menuButton()),
@@ -21,10 +21,14 @@ export default async function home(root) {
   // The button works right away; today's numbers follow.
   const [prog, activity, { config, subjects }] = await Promise.all([progressMap(), getActivity(), loadMatura()]);
   const plan = await computePlan({ config, subjects, prog, activity });
-  if (!plan.ready) { sub.textContent = plan.reason === 'setup' ? 'Choose your Matura subjects first' : 'Enter your exam dates first'; return; }
+  if (!plan.ready) { handoff(sub, plan.reason === 'setup' ? 'Choose your Matura subjects first' : 'Enter your exam dates first'); return; }
   const ep = await episodeToday(plan);
   const left = fmtMin(Math.max(1, ep.goal - ep.progress));
-  if (ep.state === 'complete') { title.textContent = 'Keep going'; sub.textContent = `Episode ${ep.n} is done for today`; } else if (ep.state === 'running') { title.textContent = 'Continue Mega Story'; sub.textContent = `Episode ${ep.n}, ${left} left`; } else sub.textContent = ep.bonus ? `Bonus episode, ${left}` : `Episode ${ep.n}, about ${left}`;
+  if (ep.state === 'complete') title.textContent = 'Keep going';
+  if (ep.state === 'running') title.textContent = 'Continue Mega Story';
+  handoff(sub, ep.state === 'complete' ? `Episode ${ep.n} is done for today`
+    : ep.state === 'running' ? `Episode ${ep.n}, ${left} left`
+      : ep.bonus ? `Bonus episode, ${left}` : `Episode ${ep.n}, about ${left}`);
   map.progress(ep.state === 'complete' ? 1 : ep.state === 'new' ? 0 : ep.progress / ep.goal);
 }
 

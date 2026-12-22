@@ -32,6 +32,7 @@ const SHELL = [
   './js/core/icons.js',
   './js/core/mc.js',
   './js/core/memory.js',
+  './js/core/motion.js',
   './js/core/registry.js',
   './js/core/router.js',
   './js/core/schema.js',

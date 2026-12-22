@@ -8,7 +8,7 @@ import { loadMatura } from '../matura/model.js';
 import { nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, pendingChronicle, markTold, openStep, deferBlock, DEFER_DAYS } from '../matura/mega.js';
 import { chartStale, getCourses, courseStale } from '../matura/course.js';
 import { computePlan, fmtMin } from '../matura/plan.js';
-import { readyFor, ensureAllReady } from '../matura/readymade.js';
+import { readyFor, ensureAllReady, onReady, readyState } from '../matura/readymade.js';
 import { dueEchoes, warmupItems } from '../core/memory.js';
 import { query, go } from '../core/router.js';
 import { echoRound } from './echo.js';
@@ -22,7 +22,7 @@ export const skipButton = (lb) => h('button', { class: 'btn ghost block', onclic
 
 export default async function megaView(root) {
   const straight = query().get('go') === '1';
-  const stage = h('div', null, h('div', { class: 'opening' }, h('span', { class: 'spinner' }), h('span', { class: 'muted' }, 'Opening your episode…')));
+  const stage = h('div', null, h('div', { class: 'opening', role: 'status', 'aria-label': 'Opening your episode' }, [100, 92, 97, 60].map((w) => h('i', { class: 'skeleton line', style: { width: `${w}%` } }))));
   root.append(stage);
   const alive = () => root.isConnected;
   // Replaces this screen in the history, so "back" leads home and not into a loop.
@@ -117,9 +117,18 @@ export default async function megaView(root) {
       : 'There is no material to play right now. Add some for one of your Matura subjects.',
     ready.length ? h('button', { class: 'btn primary block', onclick: async (e) => {
       e.currentTarget.disabled = true;
-      e.currentTarget.replaceChildren(h('span', { class: 'spinner' }), 'Loading blocks…');
+      const btn = e.currentTarget; // the button turns into the progress bar
+      const fill = h('i');
+      const text = h('span', { class: 'num' }, 'Loading blocks…');
+      btn.classList.add('progress');
+      btn.replaceChildren(fill, text);
+      const off = onReady(() => {
+        const all = ready.map((s) => readyState(s.slot)).filter(Boolean);
+        const total = all.reduce((n, s) => n + s.total, 0), done = all.reduce((n, s) => n + s.done, 0);
+        if (total) { fill.style.transform = `scaleX(${done / total})`; text.textContent = `${done} of ${total} blocks`; }
+      });
       for (const s of ready) await setAiMaster(s.slot, true);
-      await ensureAllReady();
+      try { await ensureAllReady(); } finally { off(); }
       if (alive()) go(`/mega?go=1&t=${Date.now()}`);
     } }, 'Use the ready-made blocks') : null,
     h('a', { class: `btn block ${ready.length ? '' : 'primary'}`, href: '#/matura' }, 'Open my subjects'));

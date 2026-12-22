@@ -40,7 +40,7 @@ export default {
         vibrate(ok ? 10 : [25, 30, 25]);
         blank.textContent = c.answer;
         blank.style.color = ok ? 'var(--good)' : 'var(--bad)';
-        if (inMath) sentence.replaceChildren(rich(c.sentence.replace('___', `\\textcolor{${ok ? '#4ade80' : '#f87171'}}{${c.answer}}`)));
+        if (inMath) sentence.replaceChildren(rich(c.sentence.replace('___', `\\textcolor{${ok ? '#7cc98f' : '#f28b7d'}}{${c.answer}}`)));
         pills.querySelectorAll('.pill').forEach((p) => { p.disabled = true; if (p.dataset.v === c.answer) p.classList.add('right'); });
         if (!ok) e.currentTarget.classList.add('wrong');
         fb.replaceChildren(feedback(ok, ok ? 'Yes!' : `It's “${c.answer}”`, null),
