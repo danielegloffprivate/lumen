@@ -1,8 +1,9 @@
 import { h, toast, confirmDialog } from '../core/ui.js';
-import { getSettings, setSettings, resetProgress, MODELS } from '../core/store.js';
+import { getSettings, setSettings, MODELS } from '../core/store.js';
 import { db, STORES, keyOf, isReadyMade } from '../core/db.js';
 import { packStore, onPackStore, storeAllPacks } from '../matura/readymade.js';
 import { mergeRecord } from '../sync/merge.js';
+import { clearProgress } from '../matura/journeys.js';
 import { testKey } from '../ai/claude.js';
 import { getUsage } from '../core/usage.js';
 import { download } from './common.js';
@@ -50,10 +51,10 @@ export async function settingsPanel(root) {
     h('div', { class: 'section-title' }, 'Learning'),
     h('div', { class: 'card' }, h('div', { class: 'field' }, h('label', null, 'Exam pass mark'), pass)),
     h('div', { class: 'card stack', style: { marginTop: '.6rem' } },
-      h('div', { class: 'small muted' }, 'Start again from zero: deletes your finished stories, exams, study time, streak and the Mega Story so far. Your subjects, exam dates, settings and blocks stay.'),
+      h('div', { class: 'small muted' }, 'Deletes the progress of the journey you are playing for good. To start again and keep it, use “Start new journey” on the Matura tab. Other saves, subjects, dates and settings stay.'),
       h('button', { class: 'btn ghost danger block', onclick: async () => {
-        if (!(await confirmDialog('Delete all your progress?\n\nThis cannot be undone. If sync is on, it is deleted on your other devices too.', { ok: 'Delete', hold: true }))) return;
-        await resetProgress();
+        if (!(await confirmDialog('Delete the progress of this journey?\n\nThis cannot be undone. If sync is on, it is deleted on your other devices too.', { ok: 'Delete', hold: true }))) return;
+        await clearProgress();
         toast('Progress deleted. You start from zero.', 'good');
         render();
       } }, 'Delete my progress'))));

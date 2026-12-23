@@ -29,9 +29,8 @@ function mergeProgress(a, b) {
 function mergeTrial(a, b) {
   const base = newer(a, b);
   const seen = new Map();
-  const resetAt = Math.max(a.resetAt || 0, b.resetAt || 0); // progress deleted: older attempts stay gone
   [...(a.attempts || []), ...(b.attempts || [])].forEach((x) => seen.set(x.at, x));
-  return { ...base, ...(resetAt ? { resetAt } : {}), attempts: [...seen.values()].filter((x) => !(x.at <= resetAt)).sort((x, y) => x.at - y.at) };
+  return { ...base, attempts: [...seen.values()].sort((x, y) => x.at - y.at) };
 }
 
 function mergeStats(a, b) {
@@ -76,6 +75,8 @@ const mergeAiSources = (a, b) => ({ ...newer(a, b), value: mergeAiSourceValues(a
 export function mergeRecord(store, a, b) {
   if (!a) return b;
   if (!b) return a;
+  // Progress of two different journeys is never mixed: the one started or loaded later wins (matura/journeys.js).
+  if ((a.epoch || 0) !== (b.epoch || 0)) return (a.epoch || 0) > (b.epoch || 0) ? a : b;
   if (store === 'progress') return mergeProgress(a, b);
   if (store === 'trials') return mergeTrial(a, b);
   if (store === 'kv' && a.key === 'stats') return mergeStats(a, b);

@@ -5,6 +5,7 @@ import { getTopics, progressMap, getActivity, getTrials } from '../core/store.js
 import { loadMatura, subjectState } from '../matura/model.js';
 import { performance, ranking, MIN_ANSWERS } from '../matura/performance.js';
 import { fmtMin } from '../matura/plan.js';
+import { journeyBar } from './journeys.js';
 import { daysUntil } from '../data/matura.js';
 
 const pct = (x) => `${Math.round(x * 100)}%`;
@@ -26,6 +27,8 @@ export default async function maturaView(root) {
     const tag = { schwerpunkt: 'SF', ergaenzung: 'EF' }[st.subject.slot];
     if (twice && tag) st.subject.name += ` (${tag})`;
   }
+
+  root.append(await journeyBar());
 
   /* ---- Subjects ---- */
   const list = h('div');

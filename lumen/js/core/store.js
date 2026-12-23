@@ -168,21 +168,6 @@ export async function progressMap() {
   return new Map(all.map((p) => [p.id, { ...blank(p.id), ...p }]));
 }
 
-/**
- * Start from zero: everything you've done is deleted (stories, exams, exercises, study time, streak, echoes, trial
- * exam attempts, the Mega Story campaign). Your subjects, dates, settings, blocks and materials stay. With sync on,
- * the deletion reaches your other devices too.
- */
-export async function resetProgress() {
-  const [progress, activity, kv, trials] = await Promise.all(['progress', 'activity', 'kv', 'trials'].map((st) => db.all(st)));
-  await db.delMany('progress', progress.map((p) => p.id));
-  await db.delMany('activity', activity.map((a) => a.id));
-  await db.delMany('kv', kv.map((r) => r.key).filter((k) => ['stats', 'mega', 'speed'].includes(k) || String(k).startsWith('mem:')));
-  const resetAt = Date.now(); // so attempts from another device don't come back through sync (see sync/merge.js)
-  const tried = trials.filter((t) => t.attempts?.length);
-  if (tried.length) await db.putMany('trials', tried.map((t) => ({ ...t, attempts: [], resetAt })));
-}
-
 // Math blocks (with exercise templates) also need "secure": 3 generated exercises in a row in the trainer.
 export const needsSecure = (lb) => (lb?.math?.templates?.length || 0) > 0;
 export const blockDone = (p, lb) => !!p?.examPassed && (!needsSecure(lb) || !!p.mathSecure);

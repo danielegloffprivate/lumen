@@ -13,7 +13,7 @@ export const STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activit
 export const SYNCED_STORES = ['topics', 'blocks', 'progress', 'sources', 'kv', 'activity', 'trials', 'media'];
 // Stores whose records carry a file (blob): synced through file storage, not the table.
 export const BLOB_STORES = ['sources', 'media'];
-const kvSynced = (key) => ['matura', 'stats', 'plan', 'mega', 'aiSources'].includes(key) || /^(coverage|lzEstimates|mem|course):/.test(String(key));
+const kvSynced = (key) => ['matura', 'stats', 'plan', 'mega', 'aiSources', 'journey'].includes(key) || /^(coverage|lzEstimates|mem|course|save):/.test(String(key));
 // Ready-made packs (ids 'rm-…') are rebuilt on each device from the app's own files: only your progress on them syncs.
 export const isReadyMade = (key) => String(key).startsWith('rm-');
 export const isSynced = (store, key) => SYNCED_STORES.includes(store) && (store !== 'kv' || kvSynced(key)) && !((store === 'topics' || store === 'blocks') && isReadyMade(key));
