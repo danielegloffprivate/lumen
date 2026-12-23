@@ -21,7 +21,7 @@
 // an opening for each region and an outro when a block is mastered (shown as the "chronicle").
 import { db } from '../core/db.js';
 import { blockDone, dayKey } from '../core/store.js';
-import { gamesFor, mathsFor } from '../core/registry.js';
+import { gamesFor, handsOnFor } from '../core/registry.js';
 import { computePlan } from './plan.js';
 import { getSettings } from '../core/store.js';
 import { getCourses } from './course.js';
@@ -263,7 +263,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
       const gap = Math.min(REVIEW_MAX_DAYS, REVIEW_AFTER_DAYS * 2 ** (mega.reviewed?.[b.id] || 0));
       if (stale < gap) continue;
       const games = gamesFor(b);
-      if (games.length) reviews.push({ x, block: b, stale, game: mathsFor(b, p)[0] || pickOne(games, n + b.title.length) });
+      if (games.length) reviews.push({ x, block: b, stale, game: handsOnFor(b, p)[0] || pickOne(games, n + b.title.length) });
     }
   }
   reviews.sort((a, b) => (b.stale * variety(b.x.subject.slot)) - (a.stale * variety(a.x.subject.slot)));

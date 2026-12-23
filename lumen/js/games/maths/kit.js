@@ -171,33 +171,34 @@ const keyOf = (lb) => String(lb?.id || '').replace(/^rm-(sf-physik-am|mathematik
  */
 export function exercise({ bank, play, rounds = 3, ...def }) {
   return {
-    minutes: 4, maths: true, ...def, bank, play,
+    minutes: 4, hands: true, ...def, bank, play,
     available: (lb) => (bank[keyOf(lb)]?.length || 0) > 0,
-    mount(root, { lb, finish }) {
-      const gens = bank[keyOf(lb)];
-      let queue = [], round = 0, score = 0;
-      const pips = h('div', { class: 'streak-pips', 'aria-hidden': 'true' }), count = h('div', { class: 'small muted' }), stage = h('div');
-      const marks = [];
-      root.append(h('div', { class: 'row', style: { marginBottom: '1rem' } }, pips, count), stage);
-      const next = () => {
-        if (round >= rounds) return finish({ score, max: rounds });
-        if (!queue.length) queue = shuffle(gens);
-        const task = queue.pop()();
-        round++;
-        const paint = () => { pips.replaceChildren(...Array.from({ length: rounds }, (_, i) => h('i', { class: marks[i] === true ? 'on' : marks[i] === false ? 'off' : '' }))); count.textContent = `${round} of ${rounds}`; };
-        paint();
-        runTask(stage, task, play, (right) => {
-          marks[round - 1] = right; if (right) score++;
-          paint();
-          const btn = h('button', { class: 'btn primary block', onclick: next }, round < rounds ? 'Next one' : 'See result');
-          stage.append(btn);
-          btn.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-        });
-        window.scrollTo(0, 0);
-      };
-      next();
-    },
+    mount(root, { lb, finish }) { playRounds(root, bank[keyOf(lb)], { play, rounds, finish }); },
   };
+}
+/** Plays `rounds` tasks one after the other; gens = functions that make a task. */
+export function playRounds(root, gens, { play, rounds, finish }) {
+  let queue = [], round = 0, score = 0;
+  const pips = h('div', { class: 'streak-pips', 'aria-hidden': 'true' }), count = h('div', { class: 'small muted' }), stage = h('div');
+  const marks = [];
+  root.append(h('div', { class: 'row', style: { marginBottom: '1rem' } }, pips, count), stage);
+  const next = () => {
+    if (round >= rounds) return finish({ score, max: rounds });
+    if (!queue.length) queue = shuffle(gens);
+    const task = queue.pop()();
+    round++;
+    const paint = () => { pips.replaceChildren(...Array.from({ length: rounds }, (_, i) => h('i', { class: marks[i] === true ? 'on' : marks[i] === false ? 'off' : '' }))); count.textContent = `${round} of ${rounds}`; };
+    paint();
+    runTask(stage, task, play, (right) => {
+      marks[round - 1] = right; if (right) score++;
+      paint();
+      const btn = h('button', { class: 'btn primary block', onclick: next }, round < rounds ? 'Next one' : 'See result');
+      stage.append(btn);
+      btn.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
+    window.scrollTo(0, 0);
+  };
+  next();
 }
 /** Plays one task in `stage`; calls onDone(right) once. Also used by the checker. */
 export function runTask(stage, task, play, onDone) {

@@ -6,7 +6,7 @@
 //   Lernziele without blocks — the course map's estimate (same method, from the ready-made pack),
 //     else Claude's per-Lernziel estimate from your uploads;
 //   both × your speed in that subject, measured once a day on the blocks you finished.
-import { mathsFor } from '../core/registry.js';
+import { handsOnFor } from '../core/registry.js';
 import { db } from '../core/db.js';
 import { blockDone, needsSecure, dayKey, getTopics } from '../core/store.js';
 import { subjectState } from './model.js';
@@ -41,7 +41,7 @@ export function blockWork(lb, p = {}, speed = 1) {
   const secureMin = part.secure * speed;
   const minutes = (storyMin + (p.examPassed ? 0 : examMin) + (secure && !p.mathSecure ? secureMin : 0)) * REVIEW;
   // Between story and exam: one of the maths exercises, once per block.
-  const maths = p.examPassed ? [] : mathsFor(lb, p);
+  const maths = p.examPassed ? [] : handsOnFor(lb, p);
   const practice = maths.length && !maths.some((g) => p.plays?.[g.id]) ? maths[0] : null;
   const practiceMin = practice ? practice.minutes * speed : 0;
   const r = (m) => Math.max(2, Math.round(m));

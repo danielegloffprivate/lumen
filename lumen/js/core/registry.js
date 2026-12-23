@@ -28,10 +28,10 @@ export const getGame = (id) => games.get(id);
 export const listGames = () => [...games.values()];
 export const gamesFor = (lb) => listGames().filter((g) => { try { return g.available(lb); } catch { return false; } });
 
-/** The maths exercises of a block (js/games/maths), least played first; ties are broken by the block, so blocks differ. */
-export function mathsFor(lb, p) {
+/** The hands-on exercises of a block (js/games/maths, js/games/hands), least played first; ties are broken by the block, so blocks differ. */
+export function handsOnFor(lb, p) {
   const seed = [...String(lb.id)].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 9973, 7);
-  const list = gamesFor(lb).filter((g) => g.maths);
+  const list = gamesFor(lb).filter((g) => g.hands);
   return list.map((g, i) => ({ g, n: p?.plays?.[g.id] || 0, k: (i + seed) % list.length })).sort((a, b) => a.n - b.n || a.k - b.k).map((x) => x.g);
 }
 

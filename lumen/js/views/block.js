@@ -90,13 +90,13 @@ export default async function blockView(root, { id }) {
     h('span', { class: 'tn' }, g.name),
     h('span', { class: 'td' }, g.blurb),
     h('span', { class: 'td faint' }, `${p.plays[g.id] ? `played ${p.plays[g.id]}× · best ${Math.round((p.best[g.id] || 0) * 100)}%` : `~${g.minutes || 2} min`}`));
-  const maths = games.filter((g) => g.maths);
+  const maths = games.filter((g) => g.hands);
   if (maths.length) root.append(h('section', null, h('div', { class: 'section-title' }, 'Hands-on exercises'), h('div', { class: 'grid' }, maths.map(tile))));
 
   // 3 — Minigames (whatever plugins have enough data for this block)
   root.append(h('section', null,
     h('div', { class: 'section-title' }, 'Minigames'),
-    h('div', { class: 'grid' }, games.filter((g) => !g.maths).map(tile))));
+    h('div', { class: 'grid' }, games.filter((g) => !g.hands).map(tile))));
 
   // 4 — Exam
   const unlocked = p.storyDone;
