@@ -3,6 +3,7 @@ import { h, topbar, paragraphs, dots, rich } from '../core/ui.js';
 import { getBlock, getTopic, getProgress, blockStatus, needsSecure } from '../core/store.js';
 import { tex } from '../math/render.js';
 import { figureEl } from './figure.js';
+import { drawingsFor, drawingEl } from './drawing.js';
 import { gamesFor } from '../core/registry.js';
 import { go } from '../core/router.js';
 import { sourceList } from './common.js';
@@ -41,6 +42,10 @@ export default async function blockView(root, { id }) {
   if (exList || worked) {
     root.append(h('section', null, h('div', { class: 'section-title' }, 'Examples'), exList, exList && worked ? h('div', { style: { height: '.6rem' } }) : null, worked));
   }
+
+  // 2b — Illustrations drawn for the ready-made blocks
+  const drawings = (await drawingsFor(id)).map(drawingEl).filter(Boolean);
+  if (drawings.length) root.append(h('section', null, h('div', { class: 'section-title' }, 'Illustrations'), h('div', { class: 'drawings' }, drawings)));
 
   // 2b — Figures from the material
   if (lb.figures?.length) {
