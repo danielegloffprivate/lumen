@@ -28,6 +28,7 @@ const SHELL = [
   './js/ai/prompts.js',
   './js/ai/verify.js',
   './js/app.js',
+  './js/core/calculator.js',
   './js/core/db.js',
   './js/core/icons.js',
   './js/core/mc.js',

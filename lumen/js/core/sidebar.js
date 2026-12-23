@@ -1,6 +1,7 @@
 // The sidebar: slides in from the left, closes on a tap outside, Escape, a swipe left, or when you go somewhere.
 import { h } from './ui.js';
 import { icon } from './icons.js';
+import { openCalculator } from './calculator.js';
 
 const ITEMS = [
   ['/', 'home', 'Home', ['']],
@@ -35,7 +36,8 @@ export function setupSidebar() {
     h('div', { class: 'row spread side-head' }, h('span', { class: 'wordmark' }, 'Lumen'),
       h('button', { class: 'iconbtn', 'aria-label': 'Close menu', onclick: () => set(false) }, icon('close', 20))),
     h('nav', { 'aria-label': 'Main' }, ITEMS.map(([path, ic, label, bases]) =>
-      h('a', { href: `#${path}`, 'data-bases': bases.join(','), onclick: () => set(false) }, icon(ic), h('span', null, label)))));
+      h('a', { href: `#${path}`, 'data-bases': bases.join(','), onclick: () => set(false) }, icon(ic), h('span', null, label))),
+      h('button', { onclick: () => { set(false); openCalculator(); } }, icon('calculator'), h('span', null, 'Calculator'))));
   bar.inert = true;
   document.body.append(scrim, bar);
 

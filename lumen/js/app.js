@@ -15,6 +15,7 @@ import matura from './views/matura.js';
 import knowledge from './views/knowledge.js';
 import { setupSidebar } from './core/sidebar.js';
 import { setupMotion } from './core/motion.js';
+import { setupCalculator } from './core/calculator.js';
 import maturaSetup from './views/matura-setup.js';
 import subject from './views/subject.js';
 import trial from './views/trial.js';
@@ -28,6 +29,7 @@ import { ensureAllReady, storeAllPacks } from './matura/readymade.js';
 
 setupSidebar();
 setupMotion();
+setupCalculator();
 
 route('/', home);
 route('/profile', profile);
