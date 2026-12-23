@@ -456,6 +456,15 @@ p, li, .option { text-wrap: pretty; }
 .sheet::backdrop { background: rgb(4 10 11 / .66); animation: dim .2s; }
 .sheet .btn { }
 .sheet h2, .sheet p { padding-inline: .25rem; }
+/* A sheet to read in (the introduction, from any scene) */
+.sheet.tall { width: min(100% - 1rem, 600px); max-height: calc(100dvh - env(safe-area-inset-top, 0px) - 2.5rem); padding: 0; overflow-y: auto; overscroll-behavior: contain; margin-bottom: 0; }
+.sheet-head { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: .75rem; padding: .9rem .75rem .75rem 1.1rem; background: var(--card-2); box-shadow: 0 6px 14px rgb(4 10 11 / .35); }
+.sheet-head h2 { padding: 0; font-size: 1.1rem; }
+.sheet.tall .sheet-body { padding: 1.1rem 1.1rem calc(var(--safe-b) + 1.25rem); }
+.story-head { position: sticky; top: 0; z-index: 10; margin: calc(-1 * env(safe-area-inset-top, 0px) - .6rem) -1.1rem .65rem; padding: calc(env(safe-area-inset-top, 0px) + .6rem) 1.1rem .6rem; background: linear-gradient(var(--bg) 84%, transparent); }
+.stack > .narration + .figure, .stack > .figure { margin-block: 1rem; }
+.intro-btn { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: 0 .75rem; border: 0; background: var(--card); color: var(--text); font: inherit; font-weight: 600; font-size: .9rem; box-shadow: var(--lift); cursor: pointer; }
+.intro-btn[hidden] { display: none; }
 @keyframes sheet { from { transform: translateY(60%); opacity: 0; } }
 @keyframes dim { from { opacity: 0; } }
 /* Hold to confirm */

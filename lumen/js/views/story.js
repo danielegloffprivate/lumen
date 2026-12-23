@@ -32,9 +32,10 @@ export default async function storyView(root, { id }) {
   let playedThisEpisode = 0;
   const exit = mega ? '#/' : `#/lb/${id}`;
 
-  const head = h('div', { class: 'topbar' },
+  const head = h('div', { class: 'topbar story-head' },
     h('a', { class: 'iconbtn', href: exit, 'aria-label': 'Close' }, icon('close', 20)),
-    h('div', { class: 'grow' }));
+    h('div', { class: 'grow' }),
+    h('button', { class: 'intro-btn', hidden: '', 'aria-haspopup': 'dialog', onclick: () => openIntro() }, icon('knowledge', 20), 'Intro'));
   const stage = h('div');
   root.append(head, stage);
 
@@ -43,7 +44,8 @@ export default async function storyView(root, { id }) {
   // The block's introduction: why it's worth it, what you'll be able to do, a first example — then the story.
   // Blocks made before intros existed fall back to their overview and key points.
   // open: the hook and the opening drawing already stand above (Mega Story), so leave them out here.
-  function introParts(open = false) {
+  // again: looked up from a later scene, so the wording fits and the opening setting is left out.
+  function introParts(open = false, again = false) {
     const intro = lb.intro || {};
     const hook = intro.hook || lb.overview[0] || '';
     const goals = intro.goals?.length ? intro.goals : lb.keyPoints.slice(0, 3);
@@ -63,9 +65,26 @@ export default async function storyView(root, { id }) {
       example ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, `Example${example.concept ? ` · ${example.concept}` : ''}`),
         h('div', { style: { lineHeight: 1.55 } }, rich(example.example))) : null,
-      workedExampleCard(lb, { collapsed: true, label: 'See a worked example before you start' }),
-      lb.story.setting ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
+      workedExampleCard(lb, { collapsed: true, label: again ? 'See a worked example' : 'See a worked example before you start' }),
+      lb.story.setting && !again ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
     ];
+  }
+
+  // The introduction in a sheet over any scene. It is built once and only hidden, so the scene below keeps its
+  // answers and the sheet opens again where you left it.
+  let introSheet = null;
+  function openIntro() {
+    if (!introSheet) {
+      const close = () => introSheet.close();
+      introSheet = h('dialog', { class: 'sheet tall', 'aria-label': `Introduction: ${lb.title}` },
+        h('div', { class: 'sheet-head' },
+          h('div', { class: 'grow' }, h('div', { class: 'section-title', style: { margin: 0 } }, 'Introduction'), h('h2', null, lb.title)),
+          h('button', { class: 'iconbtn', 'aria-label': 'Close introduction', autofocus: '', onclick: close }, icon('close', 20))),
+        h('div', { class: 'stack sheet-body' }, introParts(false, true), h('button', { class: 'btn primary block', onclick: close }, 'Back to the scene')));
+      introSheet.addEventListener('click', (e) => { if (e.target === introSheet) close(); });
+      root.append(introSheet);
+    }
+    introSheet.showModal();
   }
 
   function showIntro() {
@@ -82,6 +101,7 @@ export default async function storyView(root, { id }) {
 
   function showScene() {
     setDots();
+    head.lastChild.hidden = false;
     const sc = scenes[i];
     const body = h('div', { class: 'fade-in stack' },
       mega ? takeLead() : null,
@@ -194,6 +214,7 @@ export default async function storyView(root, { id }) {
 
   async function finish() {
     if (mega) await stepDone();
+    head.lastChild.hidden = true;
     head.children[1].replaceChildren(dots(scenes.length, scenes.length));
     if (!replay) {
       await updateProgress(id, (pp) => { pp.storyDone = true; });

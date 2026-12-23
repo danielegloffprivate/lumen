@@ -12,7 +12,7 @@ const server = http.createServer((q, r) => {
   r.setHeader('content-type', TYPES[path.extname(f)] || 'application/octet-stream'); fs.createReadStream(f).pipe(r);
 });
 const blockOf = (id) => {
-  const m = id.match(/^rm-(mathematik|physik|sf-physik-am)-(.+)-(\d+)$/); if (!m) return null;
+  const m = id.match(new RegExp(`^rm-(${fs.readdirSync(path.join(root, 'js/data/found')).sort((a, b) => b.length - a.length).join('|')})-(.+)-(\\d+)$`)); if (!m) return null;
   const p = path.join(root, `js/data/found/${m[1]}/${m[2]}.json`); if (!fs.existsSync(p)) return null;
   return JSON.parse(fs.readFileSync(p, 'utf8')).groups.flatMap((g) => g.blocks)[m[3] - 1];
 };

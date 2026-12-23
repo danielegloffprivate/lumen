@@ -19,7 +19,7 @@ errors, overlapping or clipped labels, and writes contact sheets).
 - `axes` (optional, for graphs): `{ "x": "$t$ in s", "y": "$v$ in m/s", "xs": 1, "ys": 5, "grid": true }`.
   `xs`/`ys` = tick spacing, or `xt`/`yt` = explicit ticks `[1, [2.5, "$t_1$"]]`. Graphs stretch to `h` px (default 190, set beside
   `view`); `"equal": true` keeps circles round (geometry, vectors). Leave a little room beyond the last tick.
-- Labels are text with `$LaTeX$`, at most a few words. German number style in LaTeX: `$2{,}5$`.
+- Labels are text with `$LaTeX$`, at most a few words. A list `["first line", "second line"]` makes several lines. German number style in LaTeX: `$2{,}5$`.
 - Points are `[x, y]`, or `[x, y, z]` for 3D (x towards the viewer, y right, z up; draw the three axes as arrows).
 - Colours `c`: `a` yellow (the main thing), `b` blue, `c` red, `t` white, `m` grey (helper lines). No others.
 - Common to all items: `c`, `w` line width, `dash: true`, `label`, `size` (label size, default 13), and where the label sits:
@@ -44,6 +44,12 @@ errors, overlapping or clipped labels, and writes contact sheets).
 | `into`, `outof` | `at`: field or current into / out of the page |
 | `bars` | `data: [[x, height, "name", "value"], …]`, `bw` width; needs `axes` (use `"xt": []`) |
 | `part` | circuit part with its wires from `from` to `to`; `p` = resistor, lamp, battery (long line = plus on the `from` side), capacitor, switch, closed, coil, source (AC), meter (`s: "A"` or `"V"`) |
+| `curve` | `pts` (3 or more): smooth line through the points; `closed: true` = rounded tinted shape (cell, organ, leaf; `fill: false`, `solid: true`), `arrow: true` = head at the end, `label` with `at` 0–1 |
+| `person` | `at` = between the feet, `h` height in units (default 1.6), `arms: "up"` / `"out"`, `label` below |
+| `bubble` | speech bubble: `at` lower left corner, `wh`, `tail: [x, y]` = the speaker's mouth, `label` |
+| `bond` | chemical bond `from`, `to`, `n` = 1, 2, 3, `"wedge"`, `"dash"`; `gap: [px, px]` = room for atom letters (about 9); `inner: 1` or `-1` = second line inside a ring. Atoms are `text` |
+| `staff` | music: `at` = left end of the bottom line, `w` width, `clef` g, f, c, tenor or `""`, `key` "2#" / "3b", `time` "3/4", `sp` line distance in px (default 8), `notes`: `{ "p": "f#4" or ["c4","e4"], "d": 1, 2, 4, 8, 16, "dot": true, "s": "label", "c": colour, "beam": "a", "up": true }`, `{ "r": 4 }` rest, `"\|"`, `"\|\|"`, `"\|]"` bar lines, `""` gap. Pitches in English (c4 = middle C, b = H, bb = B); a 5-line staff is 4·sp px high. `sy` = common label height in px below the staff |
+| `keys` | piano keys: `at` lower left, `wh`, `from` first white key, `n` white keys, `marks: [["c","1"], "e", "f#2"]` (2 = next octave) |
 | `field` | direction field of y' = `f` in x and y, `nx`, `ny` |
 
 ## What makes a good figure here
@@ -58,3 +64,9 @@ errors, overlapping or clipped labels, and writes contact sheets).
 5. **It is calm.** One idea, at most about 8 labels, yellow for the main thing. Text belongs in the caption.
 6. Caption and labels in the language of the block (German, Swiss spelling: ss, no ß). The caption says what to notice, in one or
    two short sentences.
+
+## Maps
+
+`tools/figures/geo.py` turns real outlines (Natural Earth, Swiss Federal Statistical Office) into items: coasts, countries, cantons, lakes, and places by
+longitude and latitude. Never draw a coast or a border by hand. The country outlines are today's: for a historical map use the coast only (or
+merged countries where the borders really agree) and say in the caption when a border is simplified.

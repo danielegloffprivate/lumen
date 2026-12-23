@@ -1,11 +1,12 @@
-// Illustrations for the ready-made maths and physics blocks: small figure descriptions (js/data/figures/*.json)
+// Illustrations for the ready-made blocks: small figure descriptions (js/data/figures/*.json)
 // drawn as line art in the app's own colours. The format is described in tools/figures/FORMAT.md.
 import { h, rich, plain } from '../core/ui.js';
 import { parse, evaluate } from '../math/expr.js';
+import { GLYPHS } from './music-glyphs.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const W = 340;                       // every drawing is 340 units wide; its height follows from what it shows
-const OPTIONS = ['mathematik', 'physik', 'sf-physik-am'];
+const OPTIONS = ['mathematik', 'physik', 'sf-physik-am', 'biologie', 'chemie', 'deutsch', 'ef-pp', 'englisch', 'franzoesisch', 'geographie', 'geschichte', 'musik'];
 const COLORS = { a: 'var(--accent)', b: 'var(--draw-b)', c: 'var(--draw-c)', t: 'var(--text)', m: 'var(--faint)' };
 const RAD = Math.PI / 180;
 
@@ -55,9 +56,10 @@ export function draw(fig) {
   // A label in drawing units. pos: where it sits seen from the point (n, ne, e, …, c = centred on it).
   const label = (x, y, s, { pos = 'c', c, size = 13, gap = 7 } = {}) => {
     if (s == null || s === '') return;
+    if (pos !== 'c' && !/^[ns]?[ew]?$/.test(pos)) throw new Error(`unknown pos "${pos}"`);
     const dx = /e/.test(pos) ? 1 : /w/.test(pos) ? -1 : 0, dy = /n/.test(pos) ? -1 : /s/.test(pos) ? 1 : 0;
     const g = dx && dy ? gap * 0.72 : gap;
-    labels.push({ x: x + dx * g, y: y + dy * g, dx, dy, s: String(s), c, size });
+    labels.push({ x: x + dx * g, y: y + dy * g, dx, dy, s: Array.isArray(s) ? s : String(s), c, size });
   };
   const head = (x, y, a, color, size = 8) => el('path', { d: `M${x} ${y}L${x - size * Math.cos(a - 0.42)} ${y - size * Math.sin(a - 0.42)}L${x - size * Math.cos(a + 0.42)} ${y - size * Math.sin(a + 0.42)}Z`, fill: color });
   const arrow = (p, q, it, w = 2.4) => {
@@ -208,6 +210,102 @@ export function draw(fig) {
       if (it.p === 'meter') label(mx, my, it.s || 'A', { size: 12 });
       if (it.label != null) { const side = it.side || 1, nx = Math.sin(a) * side, ny = -Math.cos(a) * side; label(mx + nx * 11, my + ny * 11, it.label, { pos: `${ny < -0.38 ? 'n' : ny > 0.38 ? 's' : ''}${nx > 0.38 ? 'e' : nx < -0.38 ? 'w' : ''}`, gap: 5, size: it.size }); }
     },
+    curve(it) { // a smooth line through points; closed = a rounded, tinted shape (fill: false = outline)
+      const q = it.pts.map(P), n = q.length, cl = !!it.closed, k = (it.tension ?? 1) / 6, g = (i) => (cl ? q[(i + n) % n] : q[Math.max(0, Math.min(n - 1, i))]);
+      if (n < 3) throw new Error('curve needs at least 3 points');
+      let d = `M${q[0][0].toFixed(1)} ${q[0][1].toFixed(1)}`;
+      for (let i = 0; i < (cl ? n : n - 1); i++) { const [a, b, c, e] = [g(i - 1), g(i), g(i + 1), g(i + 2)]; d += `C${[b[0] + (c[0] - a[0]) * k, b[1] + (c[1] - a[1]) * k, c[0] - (e[0] - b[0]) * k, c[1] - (e[1] - b[1]) * k, c[0], c[1]].map((v) => v.toFixed(1)).join(' ')}`; }
+      const s = stroke(it); let end = null;
+      if (it.arrow) { const a = q[n - 2], b = q[n - 1], c = g(n - 3); end = Math.atan2(b[1] - (a[1] + (b[1] - c[1]) * k), b[0] - (a[0] + (b[0] - c[0]) * k)); }
+      el('path', { d: d + (cl ? 'Z' : ''), ...s, 'stroke-linejoin': 'round', fill: cl && it.fill !== false ? col(it.c) : 'none', 'fill-opacity': cl && it.fill !== false ? (it.solid ? 0.85 : 0.18) : null });
+      if (end != null) head(q[n - 1][0] + 3 * Math.cos(end), q[n - 1][1] + 3 * Math.sin(end), end, col(it.c), 9);
+      if (it.label != null) { if (cl) label(q.reduce((u, v) => u + v[0], 0) / n, q.reduce((u, v) => u + v[1], 0) / n, it.label, { size: it.size, pos: it.pos || 'c' }); else { const m = q[Math.floor((n - 1) * (it.at ?? 0.5))]; label(m[0], m[1], it.label, { pos: it.pos || 'n', size: it.size }); } }
+    },
+    person(it) { // at = between the feet, h = height in units; arms: "up", "out" or down
+      const [x, y] = P(it.at), u = (it.h || 1.6) * sy, s = { ...stroke(it, 2), 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, a = { up: [-0.02, 0.8], out: [0.62, 0.62] }[it.arms] || [0.4, 0.4];
+      el('circle', { cx: x, cy: y - u * 0.87, r: u * 0.13, ...stroke(it, 2), fill: col(it.c), 'fill-opacity': 0.25 });
+      const arm = (d) => `M${x} ${y - u * 0.66}L${x + d * u * 0.21} ${y - u * (it.arms === 'up' ? 0.84 : it.arms === 'out' ? 0.66 : 0.4)}`;
+      if (a) el('path', { d: `M${x} ${y - u * 0.74}V${y - u * 0.36}M${x - u * 0.16} ${y}L${x} ${y - u * 0.36}L${x + u * 0.16} ${y}${arm(-1)}${arm(1)}`, ...s });
+      label(x, y, it.label, { pos: it.pos || 's', size: it.size, gap: 5 });
+    },
+    bubble(it) { // speech bubble: at lower left corner, wh, tail = where the voice comes from, label = text (a list = several lines)
+      const [x, y] = P(it.at), w = it.wh[0] * sx, hh = it.wh[1] * sy, s = { ...stroke(it, 1.8), fill: 'var(--card)', 'stroke-linejoin': 'round' };
+      let d = `M${x} ${y - hh}H${x + w}V${y}H${x}Z`;
+      if (it.tail) {
+        const [u, v] = P(it.tail), up = v < y - hh, m = Math.max(x + 12, Math.min(x + w - 12, u)), side = v >= y - hh && v <= y;
+        d = side ? (u < x ? `M${x} ${y - hh}H${x + w}V${y}H${x}V${v + 5}L${u} ${v}L${x} ${v - 5}Z` : `M${x} ${y - hh}H${x + w}V${v - 5}L${u} ${v}L${x + w} ${v + 5}V${y}H${x}Z`)
+          : up ? `M${x} ${y - hh}H${m - 6}L${u} ${v}L${m + 6} ${y - hh}H${x + w}V${y}H${x}Z` : `M${x} ${y - hh}H${x + w}V${y}H${m + 6}L${u} ${v}L${m - 6} ${y}H${x}Z`;
+      }
+      el('path', { d, ...s }); label(x + w / 2, y - hh / 2, it.label, { size: it.size });
+    },
+    bond(it) { // chemical bond: n = 1, 2 or 3 lines, n = "wedge" or "dash"; gap = room in px for the atom letters at both ends
+      const p = P(it.from), q = P(it.to), len = Math.hypot(q[0] - p[0], q[1] - p[1]), ux = (q[0] - p[0]) / len, uy = (q[1] - p[1]) / len, [g1, g2] = Array.isArray(it.gap) ? it.gap : [it.gap ?? 0, it.gap ?? 0];
+      if (len <= g1 + g2 + 4) throw new Error('bond is too short for its gap');
+      const at = (d, o) => [p[0] + ux * d - uy * o, p[1] + uy * d + ux * o], a = g1, b = len - g2, n = it.n || 1;
+      if (n === 'wedge') path([at(a, 0), at(b, 4.5), at(b, -4.5)], { fill: col(it.c) }, true);
+      else if (n === 'dash') { for (let i = 0; i <= 6; i++) { const t = a + ((b - a) * i) / 6, o = 0.6 + (4 * i) / 6; path([at(t, -o), at(t, o)], stroke({ c: it.c }, 1.6)); } }
+      else (n === 1 ? [0] : n === 2 ? (it.inner ? [0, 5 * it.inner] : [-2.6, 2.6]) : [-4.4, 0, 4.4]).forEach((o) => { const cut = it.inner && o ? 5 : 0; path([at(a + cut, o), at(b - cut, o)], stroke(it, 2)); });
+    },
+    keys(it) { // piano keys: from = first white key (c … b), n = how many white keys; marks: [["c", "label"], "e", "f#2"] (2 = next octave)
+      const [x, y] = P(it.at), w = (it.wh[0] * sx) / it.n, hh = it.wh[1] * sy, L = 'cdefgab', f = L.indexOf(it.from || 'c');
+      const names = Array.from({ length: it.n }, (_, i) => [L[(f + i) % 7], 1 + Math.floor((f + i) / 7)]);
+      const marks = (it.marks || []).map((m) => (Array.isArray(m) ? m : [m, null])).map(([k, s]) => { const m = String(k).match(/^([a-g])([#b]?)([1-4]?)$/); if (!m) throw new Error(`unknown key "${k}"`); let i = L.indexOf(m[1]) + 7 * ((+m[3] || 1) - 1) - f; const black = !!m[2]; if (m[2] === 'b') i--; if (i < 0 || i >= it.n) throw new Error(`key "${k}" is not on the keyboard`); if (black && 'eb'.includes(names[i][0])) throw new Error(`"${k}" is a white key, name it as one`); return { i, black, s }; });
+      const on = (i, black) => marks.some((m) => m.i === i && m.black === black);
+      names.forEach((_, i) => el('rect', { x: x + i * w, y: y - hh, width: w, height: hh, stroke: 'var(--faint)', 'stroke-width': 1.2, fill: on(i, false) ? 'var(--accent)' : 'var(--text)', 'fill-opacity': on(i, false) ? 0.95 : 0.85 }));
+      names.forEach(([k], i) => { if (!'eb'.includes(k) && i < it.n - 1) el('rect', { x: x + (i + 1) * w - w * 0.3, y: y - hh, width: w * 0.6, height: hh * 0.6, stroke: 'var(--card)', 'stroke-width': 1, fill: on(i, true) ? 'var(--accent)' : 'var(--card)' }); });
+      marks.forEach((m) => label(x + (m.i + (m.black ? 1 : 0.5)) * w, m.black ? y - hh : y, m.s, { pos: m.black ? 'n' : 's', size: it.size || 12, gap: 4 }));
+    },
+    staff(it) { // a line of music, see tools/figures/FORMAT.md
+      const [x, yb] = P(it.at), w = it.w * sx, sp = it.sp || 8, z = sp / 10, C = col(it.c, 't'), LET = 'cdefgab';
+      const glyph = (g, gx, gy, c = C) => { if (!GLYPHS[g]) throw new Error(`no music sign "${g}"`); el('path', { d: GLYPHS[g][0], fill: c, transform: `translate(${gx.toFixed(1)} ${gy.toFixed(1)}) scale(${z})` }); return GLYPHS[g][1] * z; };
+      for (let i = 0; i < 5; i++) el('line', { x1: x, x2: x + w, y1: yb - i * sp, y2: yb - i * sp, stroke: 'var(--faint)', 'stroke-width': 1.1 });
+      const clef = it.clef ?? 'g', base = { g: 30, f: 18, c: 24, tenor: 22 }[clef || 'g'];
+      if (base == null) throw new Error(`unknown clef "${clef}"`);
+      const yOf = (step) => yb - ((step - base) * sp) / 2;
+      const read = (n) => { const m = String(n).match(/^([a-g])(##|bb|#|b|n)?([0-8])$/); if (!m) throw new Error(`unknown note "${n}" (write c4, f#4, bb3)`); return { step: +m[3] * 7 + LET.indexOf(m[1]), acc: m[2] }; };
+      let cx = x + 5;
+      if (clef) cx += (clef === 'g' ? glyph('g', cx, yb - sp) : clef === 'f' ? glyph('f', cx, yb - 3 * sp) : glyph('c', cx, yb - (clef === 'c' ? 2 : 3) * sp)) + 5;
+      if (it.key) {
+        const m = String(it.key).match(/^([1-7])([#b])$/); if (!m) throw new Error('key must be like "2#" or "3b"');
+        const off = { g: 0, f: -2, c: -1, tenor: 1 }[clef || 'g'];
+        (m[2] === '#' ? [8, 5, 9, 6, 3, 7, 4] : [4, 7, 3, 6, 2, 5, 1]).slice(0, +m[1]).forEach((s) => { cx += glyph(m[2] === '#' ? 'sharp' : 'flat', cx, yOf(base + s + off)) + 1; }); cx += 5;
+      }
+      if (it.time) { const [a, b] = String(it.time).split('/'); const wide = (s) => [...s].reduce((q, d) => q + GLYPHS[`t${d}`][1] * z, 0), m = Math.max(wide(a), wide(b)); [[a, 3], [b, 1]].forEach(([s, l]) => { let q = cx + (m - wide(s)) / 2; [...s].forEach((d) => { q += glyph(`t${d}`, q, yb - l * sp); }); }); cx += m + 7; }
+      const notes = it.notes || [], left = cx + 8, room = x + w - 8 - left, slots = notes.map((n) => (typeof n === 'string' ? 0.7 : n.w || 1)), total = slots.reduce((a, b) => a + b, 0) || 1;
+      let acc = 0; const beams = {};
+      notes.forEach((n, i) => {
+        const nx = left + (room * (acc + slots[i] / 2)) / total; acc += slots[i];
+        if (typeof n === 'string') { if (!/^(\||\|\||\|\]|)$/.test(n)) throw new Error(`unknown sign "${n}"`); if (n) { el('line', { x1: nx, x2: nx, y1: yb, y2: yb - 4 * sp, stroke: C, 'stroke-width': 1.3 }); if (n.length > 1) el('line', { x1: nx + 4, x2: nx + 4, y1: yb, y2: yb - 4 * sp, stroke: C, 'stroke-width': n === '||' ? 1.3 : 3.2 }); } return; }
+        const c = n.c ? col(n.c) : C;
+        if (n.r) { const gw = GLYPHS[`r${n.r}`]?.[1] * z; glyph(`r${n.r}`, nx - gw / 2, yb - (n.r === 1 ? 3 : 2) * sp, c); if (n.dot) el('circle', { cx: nx + gw / 2 + 4, cy: yb - 2.5 * sp, r: sp * 0.2, fill: c }); if (n.s) label(nx, yb + (n.sy || 0), n.s, { pos: 's', size: it.size || 12, gap: 8 }); return; }
+        const d = n.d || 4, ps = (Array.isArray(n.p) ? n.p : [n.p]).map(read).sort((a, b) => a.step - b.step), hg = d === 1 ? 'n1' : d === 2 ? 'n2' : 'n4', hw = GLYPHS[hg][1] * z;
+        const mid = base + 4, up = n.up ?? it.up ?? ps[0].step + ps.at(-1).step < 2 * mid;
+        let flip = false;
+        ps.forEach((q, j) => {
+          const y = yOf(q.step); flip = j > 0 && q.step - ps[j - 1].step === 1 ? !flip : false;
+          for (let s = base - 2; s >= q.step; s -= 2) el('line', { x1: nx - hw * 0.8, x2: nx + hw * 0.8, y1: yOf(s), y2: yOf(s), stroke: 'var(--faint)', 'stroke-width': 1.1 });
+          for (let s = base + 10; s <= q.step; s += 2) el('line', { x1: nx - hw * 0.8, x2: nx + hw * 0.8, y1: yOf(s), y2: yOf(s), stroke: 'var(--faint)', 'stroke-width': 1.1 });
+          glyph(hg, nx - hw / 2 + (flip ? hw * 0.92 : 0), y, c);
+          if (q.acc) { let q2 = nx - hw / 2 - 2; (q.acc === 'n' ? ['nat'] : [...q.acc].map((k) => (k === '#' ? 'sharp' : 'flat'))).forEach((g) => { q2 -= GLYPHS[g][1] * z; glyph(g, q2, y, c); }); }
+          if (n.dot) el('circle', { cx: nx + hw / 2 + 4 + (flip ? hw : 0), cy: y - (q.step % 2 === base % 2 ? sp / 2 : 0), r: sp * 0.2, fill: c });
+        });
+        if (d >= 2) {
+          const px = nx + (up ? hw / 2 - 0.6 : -hw / 2 + 0.6), y1 = yOf(up ? ps[0].step : ps.at(-1).step), tip = yOf(up ? ps.at(-1).step : ps[0].step) + (up ? -1 : 1) * 3.5 * sp;
+          if (n.beam != null) (beams[n.beam] ||= []).push({ px, y1, tip, up, d, c });
+          else { el('line', { x1: px, x2: px, y1, y2: tip, stroke: c, 'stroke-width': 1.3 }); if (d >= 8) glyph(`${up ? 'u' : 'd'}${d}`, px - 0.6, tip, c); }
+        }
+        const low = Math.max(yb, yOf(ps[0].step) + sp / 2, d >= 2 && !up ? yOf(ps[0].step) + 3.5 * sp : 0);
+        if (n.s != null) label(nx, it.sy != null ? yb + it.sy : low, n.s, { pos: 's', size: it.size || 12, gap: 6 });
+      });
+      Object.values(beams).forEach((g) => {
+        const up = g[0].up; if (g.some((n) => n.up !== up)) throw new Error('notes under one beam need the same stem direction, set up: true or false');
+        const y = up ? Math.min(...g.map((n) => n.tip)) : Math.max(...g.map((n) => n.tip)), th = sp * 0.5, dir = up ? 1 : -1;
+        g.forEach((n) => el('line', { x1: n.px, x2: n.px, y1: n.y1, y2: y, stroke: n.c, 'stroke-width': 1.3 }));
+        const bar = (a, b, k) => path([[a, y + dir * k * sp * 0.75], [b, y + dir * k * sp * 0.75], [b, y + dir * (k * sp * 0.75 + th)], [a, y + dir * (k * sp * 0.75 + th)]], { fill: C }, true);
+        bar(g[0].px, g.at(-1).px, 0);
+        g.forEach((n, i) => { if (n.d >= 16) { const nb = g[i + 1]?.d >= 16 ? g[i + 1].px : g[i - 1]?.d >= 16 ? null : n.px + (i ? -1 : 1) * sp; if (nb != null) bar(n.px, nb, 1); } });
+      });
+    },
     field(it) { // direction field of y' = f(x, y)
       const f = fnOf(it.f, ['x', 'y']), nx = it.nx || 12, ny = it.ny || 9; let d = '';
       for (let i = 0; i < nx; i++) for (let j = 0; j < ny; j++) { const x = x0 + ((i + 0.5) * (x1 - x0)) / nx, y = y0 + ((j + 0.5) * (y1 - y0)) / ny, m = f(x, y); if (!Number.isFinite(m)) continue; const a = Math.atan2(-m * sy, sx); d += `M${(X(x) - 6 * Math.cos(a)).toFixed(1)} ${(Y(y) - 6 * Math.sin(a)).toFixed(1)}L${(X(x) + 6 * Math.cos(a)).toFixed(1)} ${(Y(y) + 6 * Math.sin(a)).toFixed(1)}`; }
@@ -223,7 +321,7 @@ export function draw(fig) {
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   svg.setAttribute('aria-hidden', 'true');
   return h('div', { class: 'drawing', role: 'img', 'aria-label': plain(fig.alt || fig.cap || 'Illustration').replace(/\$/g, ''), style: { aspectRatio: `${W} / ${H}` } }, svg,
-    labels.map((l) => h('span', { class: `dl ${l.c === 'm' ? 'dim' : ''}`, 'aria-hidden': 'true', style: { left: `${(l.x / W) * 100}%`, top: `${(l.y / H) * 100}%`, fontSize: `calc(var(--u) * ${l.size || 13})`, transform: `translate(${l.dx > 0 ? 0 : l.dx < 0 ? -100 : -50}%, ${l.dy > 0 ? 0 : l.dy < 0 ? -100 : -50}%)` } }, rich(l.s))));
+    labels.map((l) => h('span', { class: `dl ${l.c === 'm' ? 'dim' : ''}`, 'aria-hidden': 'true', style: { left: `${(l.x / W) * 100}%`, top: `${(l.y / H) * 100}%`, fontSize: `calc(var(--u) * ${l.size || 13})`, transform: `translate(${l.dx > 0 ? 0 : l.dx < 0 ? -100 : -50}%, ${l.dy > 0 ? 0 : l.dy < 0 ? -100 : -50}%)` } }, Array.isArray(l.s) ? l.s.flatMap((s, i) => [i ? h('br') : null, rich(s)]) : rich(l.s))));
 }
 
 /** The drawings that explain formula number k of a block (shown right under that formula). */

@@ -65,7 +65,7 @@ export function setupMotion() {
 }
 
 /* ---- Press: the tile dips towards the finger, lights up there, and springs back ---- */
-const TILES = '.btn, .iconbtn, .pill, .option, .slot, .tile, .math-key, .mega-btn, .add-btn, .list-row, .rank, .stat, .card, .panel, .steps > li';
+const TILES = '.btn, .iconbtn, .intro-btn, .pill, .option, .slot, .tile, .math-key, .mega-btn, .add-btn, .list-row, .rank, .stat, .card, .panel, .steps > li';
 const QUIET = 'input, textarea, select, label, .seg, .flash, .math-display, .more-menu, .figure';
 let down = null, pressedAt = 0;
 
