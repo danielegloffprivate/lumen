@@ -32,7 +32,7 @@ errors, overlapping or clipped labels, and writes contact sheets).
 | `area` | `f`, `g` (default 0), `from`, `to`, `label` |
 | `dot` | `at`, `open: true` hollow, `r` in px; `dots`: `pts` |
 | `circle` | `at`, `r` (or `rx`, `ry`, `rot`), `fill: true`, `solid: true` |
-| `rect` | `at` lower left corner, `wh: [w, h]`, `rot` degrees around that corner, `label` in the middle |
+| `rect` | `at` lower left corner, `wh: [w, h]`, `rot` degrees around that corner, `label` in the middle, `lw` line width |
 | `angle` | `at`, `from`, `to` degrees counter-clockwise, `r` in px, `label`, `right: true` right-angle mark, `arrow: true` turning direction |
 | `text` | `at`, `s`, `pos` |
 | `dim` | `from`, `to`, `label`: a measured length |
