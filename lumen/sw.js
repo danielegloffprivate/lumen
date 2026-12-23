@@ -99,6 +99,7 @@ const SHELL = [
   './js/games/truefalse.js',
   './js/games/worked.js',
   './js/math/ai.js',
+  './js/math/decimals.js',
   './js/math/expr.js',
   './js/math/input.js',
   './js/math/photo.js',

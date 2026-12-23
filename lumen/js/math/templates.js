@@ -13,6 +13,7 @@
 // }
 // Placeholders: {name} value · {name:+} "+ 3"/"- 3" · {name:c} coefficient (1→"", -1→"-") ·
 // {name:c+} signed coefficient ("+ ", "- 3") · {name:frac} fraction · {name:.2} 2 decimals · {=expr} computed.
+import { localDecimals, isGerman } from './decimals.js';
 import { calc, holds, fmt, parse, evaluate } from './expr.js';
 
 const r = (min, max, step) => {
@@ -52,6 +53,8 @@ export function fill(text, scope) {
 
 /** Make one concrete exercise. Returns null if the template can't produce a valid one. */
 export function instantiate(t) {
+  const de = isGerman([t.text, t.hint, ...(t.steps || [])].join(' '));
+  const show = (s) => (de ? localDecimals(s) : s);
   for (let attempt = 0; attempt < 400; attempt++) {
     try {
       const scope = {};
@@ -67,20 +70,20 @@ export function instantiate(t) {
       const answers = (t.answers || []).map((a) => {
         if (a.kind === 'expression') {
           const ast = parse(a.exprs[0], { decimalComma: false, names: new Set([...Object.keys(scope), ...(a.vars || [])]) });
-          return { label: fill(a.label, scope), kind: 'expression', vars: a.vars?.length ? a.vars : ['x'], fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope) };
+          return { label: fill(a.label, scope), kind: 'expression', vars: a.vars?.length ? a.vars : ['x'], fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope), de };
         }
         const values = a.exprs.map((e) => calc(e, scope));
         if (values.some((v) => !Number.isFinite(v))) throw new Error('bad answer');
         const label = fill(a.label, scope); // labels may use the numbers too, e.g. f'({x0})
-        return a.kind === 'set' ? { label, kind: 'set', values } : { label, kind: 'number', value: values[0] };
+        return a.kind === 'set' ? { label, kind: 'set', values, de } : { label, kind: 'number', value: values[0], de };
       });
       if (!answers.length) return null;
       return {
         templateId: t.id,
         title: t.title,
-        text: fill(t.text, scope),
-        hint: fill(t.hint, scope),
-        steps: (t.steps || []).map((s) => fill(s, scope)),
+        text: show(fill(t.text, scope)),
+        hint: show(fill(t.hint, scope)),
+        steps: (t.steps || []).map((s) => show(fill(s, scope))),
         answers,
         scope,
       };
@@ -92,7 +95,8 @@ export function instantiate(t) {
 export const usableTemplates = (lb) => (lb?.math?.templates || []).filter((t) => instantiate(t));
 
 /** How to show the correct answer. */
-export function answerText(a) {
+export const answerText = (a) => (a.de ? localDecimals(answerTex(a), true) : answerTex(a));
+function answerTex(a) {
   if (a.kind === 'number') return `${a.label ? `${a.label} = ` : ''}${fmt(a.value, { frac: true })}`;
   if (a.kind === 'set') return `${a.label ? `${a.label} \\in ` : ''}\\{${a.values.map((v) => fmt(v, { frac: true })).join(';\\ ')}\\}`;
   return a.display || '';

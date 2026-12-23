@@ -85,6 +85,45 @@ export async function recordAnswers(list) {
 }
 export const recordAnswer = (a) => recordAnswers([a]);
 
+// Every question text of a block with its kind, by position.
+const textsOf = (lb) => [
+  ['s', (lb?.story?.scenes || []).map((sc) => sc.challenge?.prompt)],
+  ['q', (lb?.quiz || []).map((q) => q.question)],
+  ['x', (lb?.exam || []).map((q) => q.question)],
+  ['f', (lb?.facts || []).map((f) => f.statement)],
+  ['c', (lb?.cloze || []).map((c) => c.sentence)],
+  ['t', (lb?.terms || []).map((t) => t.term)],
+];
+
+/**
+ * A block got new wording (an updated ready-made pack). Keys come from the question text, so move what is
+ * remembered from the old wording to the new one, question by question. Lists that changed length are left alone.
+ * The old key stays as an empty marker without a due date, so a sync with another device can't bring it back.
+ */
+export async function carryMemory(oldLb, newLb) {
+  if (!oldLb || !newLb) return 0;
+  const row = await db.get('kv', memKey(newLb.id));
+  if (!row?.value?.items) return 0;
+  const before = row.value.items, items = { ...before };
+  const now = textsOf(newLb);
+  const kept = new Set(now.flatMap(([kind, list]) => list.map((t) => keyFor(kind, t))));
+  let moved = 0;
+  textsOf(oldLb).forEach(([kind, list], k) => {
+    const fresh = now[k][1];
+    if (fresh.length !== list.length) return;
+    list.forEach((text, i) => {
+      const from = keyFor(kind, text), to = keyFor(kind, fresh[i]);
+      const s = before[from];
+      if (from === to || kept.has(from) || !s?.due) return;
+      if (!before[to]) items[to] = s;
+      items[from] = { ...s, due: null, flag: null, last: (s.last || 0) + 1 };
+      moved++;
+    });
+  });
+  if (moved) await db.put('kv', { key: memKey(newLb.id), value: { ...row.value, items } });
+  return moved;
+}
+
 /** Memory of every block you can see (blocks whose "Generate with Claude" switch is off are left out). */
 export async function allMemory() {
   const [rows, hidden] = await Promise.all([db.all('kv'), hiddenIds()]);

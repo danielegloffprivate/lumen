@@ -11,6 +11,7 @@
 // • The pack files aren't part of the offline download: offline, imports wait and retry when you're online.
 import { db } from '../core/db.js';
 import { packToTopic } from '../core/schema.js';
+import { carryMemory } from '../core/memory.js';
 import { getTopics, getAiSources, aiOn, deleteTopic } from '../core/store.js';
 import { invalidateSnapshot } from './model.js';
 import { notice } from '../core/ui.js';
@@ -110,7 +111,10 @@ async function importOne(subject, lz, hash) {
   });
   topic.sources.forEach((x) => { if (x.url) x.kind = 'url'; });
   const keep = new Set(blocks.map((b) => b.id));
-  const gone = (await db.byIndex('blocks', 'topicId', tid)).map((b) => b.id).filter((id) => !keep.has(id));
+  const before = await db.byIndex('blocks', 'topicId', tid);
+  // Before the old wording is overwritten: what you remember of each question moves to its new wording.
+  for (const b of before) await carryMemory(b, blocks.find((x) => x.id === b.id));
+  const gone = before.map((b) => b.id).filter((id) => !keep.has(id));
   if (gone.length) await db.delMany('blocks', gone);
   await db.putMany('blocks', blocks);
   await db.put('topics', topic);

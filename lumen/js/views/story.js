@@ -10,6 +10,7 @@ import { drawingsFor, drawingEl } from './drawing.js';
 import { stepDone } from '../matura/mega.js';
 import { takeLead } from './common.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
+import { localDecimals, isGerman } from '../math/decimals.js';
 import { recordAnswer, keyFor } from '../core/memory.js';
 import { workedExampleCard, symbolCard } from './examples.js';
 import { tex } from '../math/render.js';
@@ -114,7 +115,8 @@ export default async function storyView(root, { id }) {
           if (!r.ok) firstTry = false;
           inp.disable(); btn.remove();
           vibrate(r.ok ? 15 : [30, 40, 30]);
-          const answerTex = ex.exprs.map((e) => { try { return toTex(parse(e, { decimalComma: false })); } catch { return e; } }).join(';\\ ');
+          let answerTex = ex.exprs.map((e) => { try { return toTex(parse(e, { decimalComma: false })); } catch { return e; } }).join(';\\ ');
+          if (isGerman(sc.narration.join(' '))) answerTex = localDecimals(answerTex, true);
           fb.replaceChildren(feedback(r.ok, r.ok ? 'Right!' : 'Not this time — here’s the answer:', `${r.ok ? '' : `$${answerTex}$ — `}${sc.challenge.explain}`),
             h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: advance }, i + 1 < scenes.length ? 'Next scene' : 'Finish story'));
         } else {
