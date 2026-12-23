@@ -4,7 +4,7 @@ import { icon } from '../core/icons.js';
 import { h, dots, rich, scoreRing, shuffle, sample, shuffleOptions, toast } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, getProgress, updateProgress, logActivity } from '../core/store.js';
 import { go, query } from '../core/router.js';
-import { stepDone } from '../matura/mega.js';
+import { stepDone, setReplay, getReplay } from '../matura/mega.js';
 import { takeLead } from './common.js';
 import { skipButton } from './mega.js';
 import { instantiate, usableTemplates, answerText } from '../math/templates.js';
@@ -138,6 +138,18 @@ export default async function examView(root, { kind, id }) {
     }
 
     if (mega) await stepDone();
+    if (passed && kind === 'lb') await setReplay(id, null);
+
+    // Failed in the Mega Story: choose what comes first the next time this block is up.
+    const choice = (label, step, on) => h('button', { class: `option ${on ? 'picked' : ''}`, 'aria-pressed': String(on), onclick: async (e) => {
+      const me = e.currentTarget;
+      me.parentNode.querySelectorAll('.option').forEach((b) => { b.classList.toggle('picked', b === me); b.setAttribute('aria-pressed', String(b === me)); });
+      await setReplay(id, step);
+    } }, label);
+    const replaying = (await getReplay(id)) != null;
+    const nextTime = mega && !passed && kind === 'lb' ? h('div', { class: 'stack' },
+      h('div', { class: 'section-title', style: { margin: 0 } }, 'Next time for this block'),
+      h('div', { class: 'options' }, choice('Take the exam again', null, !replaying), choice('Replay the block first, then the exam', 0, replaying))) : null;
 
     const wrong = questions.map((q, k) => ({ q, a: answers[k] })).filter(({ q, a }) => !correct(q, a));
     const review = ({ q, a }) => (q.exercise
@@ -159,6 +171,7 @@ export default async function examView(root, { kind, id }) {
       h('p', { class: 'center muted' }, passed
         ? `${score} of ${questions.length} correct`
         : `${score} of ${questions.length} — you need ${Math.ceil(pass * questions.length)}. Review below, play a minigame, then retry.`),
+      nextTime,
       wrong.length ? h('div', { class: 'section-title', style: { marginTop: '1.5rem' } }, `Review (${wrong.length})`) : null,
       ...wrong.map(review),
       h('button', { class: 'btn block', onclick: () => go(`/exam/${kind}/${id}?r=${Date.now()}${mega ? '&mega=1' : ''}`) }, 'Retry with new questions'),

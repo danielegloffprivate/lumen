@@ -28,6 +28,8 @@ export default async function blockView(root, { id }) {
     dots(scenes, p.storyDone ? scenes : p.storyStep),
     h('div', { class: 'row spread', style: { marginTop: '.9rem' } }, h('b', null, storyLabel), h('span', { class: 'faint' }, icon('next', 18)))));
 
+  root.append(h('a', { class: 'btn block', style: { margin: '.75rem 0' }, href: `#/story/${id}?intro=1` }, 'Introduction'));
+
   // The opening drawing: the block's main idea at a glance
   const figs = await drawingsFor(id);
   root.append(...figs.filter((d) => d.scene === 'intro').map(drawingEl).filter(Boolean));

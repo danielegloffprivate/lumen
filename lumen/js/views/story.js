@@ -7,7 +7,7 @@ import { go, query } from '../core/router.js';
 import { mathInput } from '../math/input.js';
 import { figureEl } from './figure.js';
 import { drawingsFor, drawingEl, formulaDrawings } from './drawing.js';
-import { stepDone } from '../matura/mega.js';
+import { stepDone, getReplay, setReplay } from '../matura/mega.js';
 import { takeLead } from './common.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 import { localDecimals, isGerman } from '../math/decimals.js';
@@ -22,7 +22,8 @@ export default async function storyView(root, { id }) {
   const scenes = lb.story.scenes;
   const drawings = await drawingsFor(id);
   const introDrawing = () => drawings.filter((d) => d.scene === 'intro').map(drawingEl);
-  let i = p.storyDone ? 0 : Math.min(p.storyStep, scenes.length - 1);
+  let again = p.storyDone && !p.examPassed ? await getReplay(id) : null; // replaying before the next exam try
+  let i = p.storyDone ? (query().get('mega') === '1' && again < scenes.length ? again || 0 : 0) : Math.min(p.storyStep, scenes.length - 1);
   const replay = p.storyDone;
   let sceneStart = Date.now();
   let firstTry = true;
@@ -43,17 +44,16 @@ export default async function storyView(root, { id }) {
 
   // The block's introduction: why it's worth it, what you'll be able to do, a first example — then the story.
   // Blocks made before intros existed fall back to their overview and key points.
-  // open: the hook and the opening drawing already stand above (Mega Story), so leave them out here.
-  // again: looked up from a later scene, so the wording fits and the opening setting is left out.
-  function introParts(open = false, again = false) {
+  // lookup: opened from a later scene, so the wording fits and the opening setting is left out.
+  function introParts(lookup = false) {
     const intro = lb.intro || {};
     const hook = intro.hook || lb.overview[0] || '';
     const goals = intro.goals?.length ? intro.goals : lb.keyPoints.slice(0, 3);
-    const formulas = (lb.math?.formulas || []).slice(0, 3);
+    const formulas = lb.math?.formulas || [];
     const example = lb.examples?.[0];
     return [
-      !open && hook ? h('p', { class: 'narration', style: { margin: 0, fontSize: '1.08rem' } }, rich(hook)) : null,
-      open ? null : introDrawing(),
+      hook ? h('p', { class: 'narration', style: { margin: 0, fontSize: '1.08rem' } }, rich(hook)) : null,
+      introDrawing(),
       intro.why ? h('div', { class: 'small muted' }, '', rich(intro.why)) : null,
       goals.length ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, intro.goals?.length ? 'After this block you can' : 'In this block'),
@@ -61,12 +61,12 @@ export default async function storyView(root, { id }) {
       formulas.length ? symbolCard(lb, { h, rich }) : null,
       formulas.length ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Key formulas'),
-        formulas.map((f, k) => h('div', { class: 'formula' }, f.name ? h('div', { class: 'small muted' }, f.name) : null, tex(f.latex, true), formulaDrawings(drawings, k)))) : null,
+        formulas.map((f, k) => h('div', { class: 'formula' }, f.name ? h('div', { class: 'small muted' }, f.name) : null, tex(f.latex, true), formulaDrawings(drawings, k), f.explain ? h('div', { class: 'small faint' }, rich(f.explain)) : null))) : null,
       example ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, `Example${example.concept ? ` · ${example.concept}` : ''}`),
         h('div', { style: { lineHeight: 1.55 } }, rich(example.example))) : null,
-      workedExampleCard(lb, { collapsed: true, label: again ? 'See a worked example' : 'See a worked example before you start' }),
-      lb.story.setting && !again ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
+      workedExampleCard(lb, { collapsed: true, label: lookup ? 'See a worked example' : 'See a worked example before you start' }),
+      lb.story.setting && !lookup ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
     ];
   }
 
@@ -80,7 +80,7 @@ export default async function storyView(root, { id }) {
         h('div', { class: 'sheet-head' },
           h('div', { class: 'grow' }, h('div', { class: 'section-title', style: { margin: 0 } }, 'Introduction'), h('h2', null, lb.title)),
           h('button', { class: 'iconbtn', 'aria-label': 'Close introduction', autofocus: '', onclick: close }, icon('close', 20))),
-        h('div', { class: 'stack sheet-body' }, introParts(false, true), h('button', { class: 'btn primary block', onclick: close }, 'Back to the scene')));
+        h('div', { class: 'stack sheet-body' }, introParts(true), h('button', { class: 'btn primary block', onclick: close }, 'Back to the scene')));
       introSheet.addEventListener('click', (e) => { if (e.target === introSheet) close(); });
       root.append(introSheet);
     }
@@ -90,13 +90,15 @@ export default async function storyView(root, { id }) {
   function showIntro() {
     const introStart = Date.now();
     stage.replaceChildren(h('div', { class: 'fade-in stack' },
+      mega ? takeLead() : null,
       h('div', { class: 'section-title' }, lb.title),
       h('h1', null, lb.story.title || lb.title),
       introParts(),
       h('button', { class: 'btn primary block', style: { minHeight: '54px' }, onclick: () => {
         logActivity({ type: 'intro', ms: Date.now() - introStart, blockId: id, topicId: lb.topicId });
         showScene();
-      } }, 'Begin the story')));
+      } }, i ? `Continue — scene ${i + 1} of ${scenes.length}` : 'Begin the story')));
+    window.scrollTo({ top: 0 });
   }
 
   function showScene() {
@@ -105,11 +107,6 @@ export default async function storyView(root, { id }) {
     const sc = scenes[i];
     const body = h('div', { class: 'fade-in stack' },
       mega ? takeLead() : null,
-      mega && i === 0 && introDrawing().length ? h('div', { class: 'stack' },
-        h('div', { class: 'section-title' }, lb.title),
-        lb.intro?.hook ? h('p', { class: 'narration', style: { margin: 0 } }, rich(lb.intro.hook)) : null,
-        introDrawing()) : null,
-      mega && i === 0 ? h('details', { class: 'card' }, h('summary', null, `About “${lb.title}”`), h('div', { class: 'stack' }, introParts(introDrawing().length > 0 && !!lb.intro?.hook))) : null,
       h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
       sc.heading ? h('h2', null, sc.heading) : null,
       sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null,
@@ -194,6 +191,7 @@ export default async function storyView(root, { id }) {
     if (!replay) {
       await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i); pp.lastPlayed = Date.now(); });
     }
+    if (again != null && i > again) await setReplay(id, again = i >= scenes.length ? null : i);
     if (i >= scenes.length) return finish();
     playedThisEpisode++;
     if (episodeScenes && playedThisEpisode >= episodeScenes) return episodeBreak();
@@ -230,6 +228,6 @@ export default async function storyView(root, { id }) {
       h('a', { class: 'btn block', href: `#/lb/${id}` }, 'Back to block')));
   }
 
-  // In the Mega Story you land in the scene itself; the introduction is one tap away above it.
-  if (i === 0 && !mega) showIntro(); else showScene();
+  // Every block opens with its introduction; from later scenes it is one tap away (and on the block page: ?intro=1).
+  if (i === 0 || query().get('intro') === '1') showIntro(); else showScene();
 }

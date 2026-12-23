@@ -29,8 +29,9 @@ function mergeProgress(a, b) {
 function mergeTrial(a, b) {
   const base = newer(a, b);
   const seen = new Map();
+  const resetAt = Math.max(a.resetAt || 0, b.resetAt || 0); // progress deleted: older attempts stay gone
   [...(a.attempts || []), ...(b.attempts || [])].forEach((x) => seen.set(x.at, x));
-  return { ...base, attempts: [...seen.values()].sort((x, y) => x.at - y.at) };
+  return { ...base, ...(resetAt ? { resetAt } : {}), attempts: [...seen.values()].filter((x) => !(x.at <= resetAt)).sort((x, y) => x.at - y.at) };
 }
 
 function mergeStats(a, b) {

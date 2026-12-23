@@ -28,12 +28,14 @@ export const DEFAULT_LZ_MIN = 20; // per Lernziel, only until Claude has estimat
 
 /**
  * What's left in one block, and the next concrete step.
+ * `again`: scenes already replayed, if you chose to replay the story before the next exam try (see mega.js).
  * `minutes` (for the plan) includes revision and your speed; a step's `min` is just that step at your speed.
  */
-export function blockWork(lb, p = {}, speed = 1) {
+export function blockWork(lb, p = {}, speed = 1, again = null) {
   if (blockDone(p, lb)) return null;
   const scenes = lb.story?.scenes?.length || 0;
-  const left = Math.max(0, scenes - (p.storyDone ? scenes : p.storyStep || 0));
+  const replay = again != null && p.storyDone && !p.examPassed && again < scenes;
+  const left = Math.max(0, scenes - (replay ? again : p.storyDone ? scenes : p.storyStep || 0));
   const secure = needsSecure(lb);
   const part = blockParts(lb);
   const storyMin = (scenes ? part.story * (left / scenes) : (p.storyDone ? 0 : part.story)) * speed;
@@ -47,6 +49,7 @@ export function blockWork(lb, p = {}, speed = 1) {
   const r = (m) => Math.max(2, Math.round(m));
   let step;
   if (!p.storyDone) step = { kind: 'story', label: p.storyStep ? `Continue the story (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story', href: `#/story/${lb.id}`, min: r(storyMin) };
+  else if (replay) step = { kind: 'story', scene: again, label: again ? `Continue the replay (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story again', href: `#/story/${lb.id}`, min: r(storyMin) };
   else if (practice) step = { kind: 'practice', label: `Exercise: ${practice.name}`, href: `#/play/${lb.id}/${practice.id}`, min: r(practiceMin) };
   else if (!p.examPassed) step = { kind: 'exam', label: 'Take the block exam', href: `#/exam/lb/${lb.id}`, min: r(examMin) };
   else step = { kind: 'secure', label: 'Exercise trainer: 3 in a row', href: `#/play/${lb.id}/drill`, min: r(secureMin) };
@@ -114,7 +117,7 @@ export async function computePlan({ config, subjects, prog, activity }) {
     const blocks = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
     let minutes = 0, blocksLeft = 0, next = null, firstDeferred = null;
     for (const b of blocks) {
-      const w = blockWork(b, prog.get(b.id), pace);
+      const w = blockWork(b, prog.get(b.id), pace, mega?.value?.replay?.[b.id]);
       if (!w) continue;
       minutes += w.minutes; blocksLeft++;
       if (deferred.has(b.id)) { firstDeferred ||= { ...w.step, block: b }; continue; }

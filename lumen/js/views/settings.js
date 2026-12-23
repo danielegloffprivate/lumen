@@ -1,5 +1,5 @@
 import { h, toast, confirmDialog } from '../core/ui.js';
-import { getSettings, setSettings, MODELS } from '../core/store.js';
+import { getSettings, setSettings, resetProgress, MODELS } from '../core/store.js';
 import { db, STORES, keyOf, isReadyMade } from '../core/db.js';
 import { packStore, onPackStore, storeAllPacks } from '../matura/readymade.js';
 import { mergeRecord } from '../sync/merge.js';
@@ -48,7 +48,15 @@ export async function settingsPanel(root) {
 
   root.append(h('section', null,
     h('div', { class: 'section-title' }, 'Learning'),
-    h('div', { class: 'card' }, h('div', { class: 'field' }, h('label', null, 'Exam pass mark'), pass))));
+    h('div', { class: 'card' }, h('div', { class: 'field' }, h('label', null, 'Exam pass mark'), pass)),
+    h('div', { class: 'card stack', style: { marginTop: '.6rem' } },
+      h('div', { class: 'small muted' }, 'Start again from zero: deletes your finished stories, exams, study time, streak and the Mega Story so far. Your subjects, exam dates, settings and blocks stay.'),
+      h('button', { class: 'btn ghost danger block', onclick: async () => {
+        if (!(await confirmDialog('Delete all your progress?\n\nThis cannot be undone. If sync is on, it is deleted on your other devices too.', { ok: 'Delete', hold: true }))) return;
+        await resetProgress();
+        toast('Progress deleted. You start from zero.', 'good');
+        render();
+      } }, 'Delete my progress'))));
 
   root.append(h('section', null,
     h('div', { class: 'section-title' }, 'App'),

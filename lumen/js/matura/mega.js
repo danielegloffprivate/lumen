@@ -10,6 +10,7 @@
 //    one waits for the next free step instead of being lost when a review takes its turn,
 //  • every 10th step, if a subject still has Lernziele without blocks: a step to fill that gap,
 //  • a block you're stuck on can be skipped for now ("Skip for now": it comes back in 2 days),
+//  • after a failed exam you can choose to play the block's story again before the next try,
 //  • steps are short: a few story scenes, an exam, the exercise trainer, or a review round.
 // Around the steps (views/mega.js): a 60-second warm-up on what you did last time, memory echoes
 // (single questions that are due) between steps, and a cliffhanger for tomorrow when the episode is done.
@@ -159,6 +160,15 @@ export async function deferBlock(blockId) {
   deferred[blockId] = now + DEFER_DAYS * 864e5;
   await saveMega({ ...m, deferred });
 }
+
+/** After a failed exam: play the block's story again before the next try ({ replay: { blockId: scenes replayed } }). */
+export async function setReplay(blockId, step) {
+  const m = await getMega();
+  const replay = { ...(m.replay || {}) };
+  if (step == null) { if (!(blockId in replay)) return; delete replay[blockId]; } else replay[blockId] = step;
+  await saveMega({ ...m, replay });
+}
+export const getReplay = async (blockId) => (await getMega()).replay?.[blockId];
 
 /** Chronicle: the outro of a recently played block that is now mastered and hasn't been told yet. */
 export async function pendingChronicle(prog, blocksById) {
@@ -323,7 +333,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
       label: isStory ? (scenesPer === 1 ? 'Story: 1 scene' : `Story: up to ${scenesPer} scenes`) : s.label,
       href: `${s.href}?mega=1${isStory ? `&scenes=${scenesPer}` : ''}`,
       min: isStory ? sceneMin + (s.label.startsWith('Start') ? 3 : 0) : s.min,
-      nextScene: isStory ? s.block.story?.scenes?.[p?.storyStep || 0]?.heading || '' : '',
+      nextScene: isStory ? s.block.story?.scenes?.[s.scene ?? p?.storyStep ?? 0]?.heading || '' : '',
     };
   } else if (material.length) {
     const x = material.find((m) => !m.next) || material[0];
