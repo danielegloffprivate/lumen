@@ -1,9 +1,9 @@
 // Answer field for math: typing helpers (x, ^, √, π, …) and a live preview of what was understood.
 import { h } from '../core/ui.js';
-import { parse, toTex, splitAnswer } from './expr.js';
+import { parse, readExpr, toTex, splitAnswer } from './expr.js';
 import { tex } from './render.js';
 
-export function mathInput({ kind = 'number', vars = ['x'], label = '', placeholder, onSubmit } = {}) {
+export function mathInput({ kind = 'number', vars = ['x'], names = null, pi = true, many = false, label = '', placeholder, onSubmit } = {}) {
   const input = h('input', {
     class: 'input math-field', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: false,
     enterkeyhint: 'done', inputmode: 'text',
@@ -11,7 +11,7 @@ export function mathInput({ kind = 'number', vars = ['x'], label = '', placehold
   });
   const preview = h('div', { class: 'math-preview', 'aria-live': 'polite' });
   const keys = [
-    ...(kind === 'expression' ? vars : []), '^', '√', 'π', '(', ')', '/', ...(kind === 'set' ? [';'] : []), '−',
+    ...(kind === 'expression' || kind === 'equation' ? vars : []), '^', '√', ...(pi ? ['π'] : []), '(', ')', '/', ...(kind === 'set' || many ? [';'] : []), ...(kind === 'equation' ? ['+', '−', '='] : ['−']),
   ];
   const insert = (k) => {
     const map = { '√': 'sqrt(', '−': '-', 'π': 'pi' };
@@ -33,6 +33,10 @@ export function mathInput({ kind = 'number', vars = ['x'], label = '', placehold
     wrap.classList.remove('ok', 'bad');
     if (!v) { preview.replaceChildren(); return; }
     try {
+      if (kind === 'equation') {
+        preview.replaceChildren(tex(v.split(';').filter((l) => l.trim()).map((l) => l.split('=').map((p) => (p.trim() ? toTex(readExpr(p, names)) : '')).join(' = ')).join(';\\quad ')));
+        return;
+      }
       const parts = kind === 'expression' ? [v.replace(/^\s*[a-zA-Z]('?)\s*(\([a-z]\))?\s*=\s*/, '')] : splitAnswer(v);
       preview.replaceChildren(tex(parts.map((p) => toTex(parse(p))).join(';\\quad ')));
     } catch {

@@ -47,7 +47,8 @@ export default async function playView(root, { id, game }) {
     });
     await logActivity({ type: 'game', game: g.id, ms: Date.now() - startedAt, score, max, blockId: id, topicId: lb.topicId });
     if (mega) await stepDone();
-    const others = gamesFor(lb).filter((x) => x.id !== g.id);
+    const all = gamesFor(lb).filter((x) => x.id !== g.id), same = all.filter((x) => x.maths);
+    const others = g.maths && same.length ? same : all;
     const other = others[Math.floor(Math.random() * others.length)];
     stage.replaceChildren(h('div', { class: 'stack center fade-in', style: { paddingTop: '1rem' } },
       scoreRing(score, max),

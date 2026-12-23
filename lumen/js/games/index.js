@@ -11,6 +11,7 @@ import order from './order.js';
 import drill from './drill.js';
 import worked from './worked.js';
 import explain from './explain.js';
+import maths from './maths/index.js';
 
 // Math games first: they appear first on blocks that have exercises.
-[drill, worked, flashcards, quiz, truefalse, match, cloze, order, explain].forEach(registerGame);
+[...maths, drill, worked, flashcards, quiz, truefalse, match, cloze, order, explain].forEach(registerGame);

@@ -21,7 +21,7 @@
 // an opening for each region and an outro when a block is mastered (shown as the "chronicle").
 import { db } from '../core/db.js';
 import { blockDone, dayKey } from '../core/store.js';
-import { gamesFor } from '../core/registry.js';
+import { gamesFor, mathsFor } from '../core/registry.js';
 import { computePlan } from './plan.js';
 import { getSettings } from '../core/store.js';
 import { getCourses } from './course.js';
@@ -115,6 +115,7 @@ export function cliffhanger(step) {
     story: `Tomorrow the path leads into the ${region}. ${setting || `A new story is waiting: “${title}”.`}`,
     continue: step.nextScene ? `The story of “${title}” isn’t over. Tomorrow, back in the ${region}: “${step.nextScene}”…` : `The story of “${title}” isn’t over. What happens next in the ${region}?`,
     exam: `Tomorrow the guardians of the ${region} wait at the gate. They will test you on “${title}”. Will you be ready?`,
+    practice: `Tomorrow a workshop in the ${region}: there you try out “${title}” with your own hands.`,
     secure: `Tomorrow a fragile bridge in the ${region}: it only holds if your method sits — “${title}”.`,
     review: `Tomorrow an old path in the ${region} needs clearing. Do you still remember “${title}”?`,
     explain: `Tomorrow someone in the ${region} asks you to explain “${title}” — in your own words.`,
@@ -193,6 +194,10 @@ function introFor(kind, region, title, n, extra = '') {
       `The Keeper of the ${region} blocks the way. “Show me what you know about ‘${title}’.” Pim holds his breath.`,
       `A gate in the ${region} only opens for those who pass the Keeper’s test on “${title}”.`,
     ],
+    practice: [
+      `In a workshop in the ${region}, Mira lays out her tools. “Now you do it”, she says: “${title}”.`,
+      `Pim has scratched “${title}” into the sand of the ${region}. “Show me how it works”, he says.`,
+    ],
     secure: [
       `A rope bridge in the ${region}. Mira: “It holds only if your method sits.” Three in a row on “${title}”.`,
       `Pim wobbles on the bridge of the ${region}. Steady it: three exercises in a row on “${title}”.`,
@@ -258,7 +263,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
       const gap = Math.min(REVIEW_MAX_DAYS, REVIEW_AFTER_DAYS * 2 ** (mega.reviewed?.[b.id] || 0));
       if (stale < gap) continue;
       const games = gamesFor(b);
-      if (games.length) reviews.push({ x, block: b, stale, game: pickOne(games, n + b.title.length) });
+      if (games.length) reviews.push({ x, block: b, stale, game: mathsFor(b, p)[0] || pickOne(games, n + b.title.length) });
     }
   }
   reviews.sort((a, b) => (b.stale * variety(b.x.subject.slot)) - (a.stale * variety(a.x.subject.slot)));

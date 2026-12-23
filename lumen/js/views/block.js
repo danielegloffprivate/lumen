@@ -83,15 +83,20 @@ export default async function blockView(root, { id }) {
           h('span', { class: 'faint' }, icon('next', 18))))));
   }
 
-  // 3 — Minigames (whatever plugins have enough data for this block)
+  // 2c — Maths exercises: solve it step by step, with your hands
   const games = gamesFor(lb);
+  const tile = (g) => h('a', { class: 'tile', href: `#/play/${id}/${g.id}` },
+    h('span', { class: 'ti' }, icon(g.icon)),
+    h('span', { class: 'tn' }, g.name),
+    h('span', { class: 'td' }, g.blurb),
+    h('span', { class: 'td faint' }, `${p.plays[g.id] ? `played ${p.plays[g.id]}× · best ${Math.round((p.best[g.id] || 0) * 100)}%` : `~${g.minutes || 2} min`}`));
+  const maths = games.filter((g) => g.maths);
+  if (maths.length) root.append(h('section', null, h('div', { class: 'section-title' }, 'Hands-on exercises'), h('div', { class: 'grid' }, maths.map(tile))));
+
+  // 3 — Minigames (whatever plugins have enough data for this block)
   root.append(h('section', null,
     h('div', { class: 'section-title' }, 'Minigames'),
-    h('div', { class: 'grid' }, games.map((g) => h('a', { class: 'tile', href: `#/play/${id}/${g.id}` },
-      h('span', { class: 'ti' }, icon(g.icon)),
-      h('span', { class: 'tn' }, g.name),
-      h('span', { class: 'td' }, g.blurb),
-      h('span', { class: 'td faint' }, `${p.plays[g.id] ? `played ${p.plays[g.id]}× · best ${Math.round((p.best[g.id] || 0) * 100)}%` : `~${g.minutes || 2} min`}`))))));
+    h('div', { class: 'grid' }, games.filter((g) => !g.maths).map(tile))));
 
   // 4 — Exam
   const unlocked = p.storyDone;

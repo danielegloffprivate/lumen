@@ -139,6 +139,13 @@ export function parse(src, opts = {}) {
   return ast;
 }
 
+/** Reads what a student typed. names: variables with several characters (v0), also when written right next to others (v0t). */
+export function readExpr(src, names = null) {
+  if (!names?.length) return parse(src);
+  const s = [...names].sort((a, b) => b.length - a.length).reduce((t, n) => t.split(n).join(` ${n} `), String(src));
+  return parse(s, { names: new Set(names) });
+}
+
 /* ---------------- evaluate ---------------- */
 export function evaluate(ast, scope = {}) {
   switch (ast.t) {
@@ -184,16 +191,18 @@ export function holds(src, scope) {
 
 /* ---------------- LaTeX (for the live preview) ---------------- */
 const PREC = { '+': 1, '-': 1, '*': 2, '/': 2, '^': 4 };
+// Does it start with a minus (-4x)? Then it needs brackets after an operator, but not at the start.
+const leadsNeg = (n) => n.t === 'neg' || (n.t === 'bin' && n.op === '*' && leadsNeg(n.a));
 export function toTex(ast) {
   const wrap = (node, min) => {
     const s = toTex(node);
-    const prec = node.t === 'bin' ? PREC[node.op] : node.t === 'neg' ? 1.5 : 5;
+    const prec = leadsNeg(node) ? 1.5 : node.t === 'bin' ? PREC[node.op] : 5;
     return prec < min ? `\\left(${s}\\right)` : s;
   };
   switch (ast.t) {
     case 'num': return String(ast.v);
     case 'const': return ast.n === 'pi' ? '\\pi' : 'e';
-    case 'var': return ast.n;
+    case 'var': return ast.n.replace(/^([a-zA-Z])(\w+)$/, '$1_{$2}');
     case 'neg': return `-${wrap(ast.a, 2)}`;
     case 'fact': return `${wrap(ast.a, 5)}!`;
     case 'fn': {
@@ -210,11 +219,11 @@ export function toTex(ast) {
       if (op === '/') return `\\frac{${toTex(ast.a)}}{${toTex(ast.b)}}`;
       if (op === '^') return `{${wrap(ast.a, 5)}}^{${toTex(ast.b)}}`;
       if (op === '*') {
-        const l = wrap(ast.a, 2), r = wrap(ast.b, 2.5);
+        const l = wrap(ast.a, 1.5), r = wrap(ast.b, ast.b.t === 'bin' && ast.b.op === '/' ? 2 : 2.5);
         const tight = ast.implicit || (ast.a.t === 'num' && ast.b.t !== 'num');
-        return tight ? `${l}${/^\d/.test(r) ? '\\cdot ' : ''}${r}` : `${l} \\cdot ${r}`;
+        return tight ? `${l}${/^\{?\d/.test(r) ? '\\cdot ' : ''}${r}` : `${l} \\cdot ${r}`;
       }
-      return `${wrap(ast.a, 1)} ${op} ${wrap(ast.b, op === '-' ? 1.5 : 1)}`;
+      return `${wrap(ast.a, 1)} ${op} ${wrap(ast.b, 1.6)}`;
     }
     default: return '';
   }

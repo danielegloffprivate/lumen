@@ -6,6 +6,7 @@
 //   Lernziele without blocks — the course map's estimate (same method, from the ready-made pack),
 //     else Claude's per-Lernziel estimate from your uploads;
 //   both × your speed in that subject, measured once a day on the blocks you finished.
+import { mathsFor } from '../core/registry.js';
 import { db } from '../core/db.js';
 import { blockDone, needsSecure, dayKey, getTopics } from '../core/store.js';
 import { subjectState } from './model.js';
@@ -39,12 +40,17 @@ export function blockWork(lb, p = {}, speed = 1) {
   const examMin = part.exam * speed;
   const secureMin = part.secure * speed;
   const minutes = (storyMin + (p.examPassed ? 0 : examMin) + (secure && !p.mathSecure ? secureMin : 0)) * REVIEW;
+  // Between story and exam: one of the maths exercises, once per block.
+  const maths = p.examPassed ? [] : mathsFor(lb, p);
+  const practice = maths.length && !maths.some((g) => p.plays?.[g.id]) ? maths[0] : null;
+  const practiceMin = practice ? practice.minutes * speed : 0;
   const r = (m) => Math.max(2, Math.round(m));
   let step;
   if (!p.storyDone) step = { kind: 'story', label: p.storyStep ? `Continue the story (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story', href: `#/story/${lb.id}`, min: r(storyMin) };
+  else if (practice) step = { kind: 'practice', label: `Exercise: ${practice.name}`, href: `#/play/${lb.id}/${practice.id}`, min: r(practiceMin) };
   else if (!p.examPassed) step = { kind: 'exam', label: 'Take the block exam', href: `#/exam/lb/${lb.id}`, min: r(examMin) };
   else step = { kind: 'secure', label: 'Exercise trainer: 3 in a row', href: `#/play/${lb.id}/drill`, min: r(secureMin) };
-  return { minutes, step };
+  return { minutes: minutes + practiceMin, step };
 }
 
 /** Claude's per-Lernziel estimates, per subject: { slot: { lzId: { minutes, difficulty } } }. */
