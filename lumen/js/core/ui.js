@@ -24,12 +24,14 @@ export function h(tag, props, ...children) {
   return el;
 }
 
-// Safe "rich text": **bold** and LaTeX math ($…$, $$…$$). Never injects user HTML.
+// Safe "rich text": **bold**, *italics* and LaTeX math ($…$, $$…$$). Never injects user HTML.
 const textNode = (t) => document.createTextNode(plain(t));
 export function rich(text) {
   const frag = document.createDocumentFragment();
-  String(text ?? '').split(/(\*\*[^*]+\*\*)/g).forEach((part) => {
+  // Italics need a word right inside the asterisks and none right outside, so 2*x*3 stays as it is.
+  String(text ?? '').split(/(\*\*[^*]+\*\*|(?<![\p{L}\p{N}*)])\*(?=[^\s*])[^*$\n]*[^\s*$]\*(?![\p{L}\p{N}*(]))/gu).forEach((part) => {
     if (/^\*\*[^*]+\*\*$/.test(part)) frag.append(h('strong', null, withMath(part.slice(2, -2), textNode)));
+    else if (/^\*[^*]+\*$/.test(part)) frag.append(h('em', null, textNode(part.slice(1, -1))));
     else if (part) frag.append(withMath(part, textNode));
   });
   return frag;

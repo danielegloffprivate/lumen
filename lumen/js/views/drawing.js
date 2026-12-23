@@ -17,7 +17,7 @@ function load(option) {
 }
 /** The illustrations of a ready-made block: [{ scene, cap, alt, … }]. Empty for every other block. */
 export async function drawingsFor(blockId) {
-  const option = OPTIONS.find((o) => String(blockId).startsWith(`rm-${o}-${o}-`));
+  const option = OPTIONS.find((o) => String(blockId).startsWith(`rm-${o}-`));
   return option ? (await load(option))[blockId] || [] : [];
 }
 
