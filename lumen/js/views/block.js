@@ -3,7 +3,7 @@ import { h, topbar, paragraphs, dots, rich } from '../core/ui.js';
 import { getBlock, getTopic, getProgress, blockStatus, needsSecure } from '../core/store.js';
 import { tex } from '../math/render.js';
 import { figureEl } from './figure.js';
-import { drawingsFor, drawingEl } from './drawing.js';
+import { drawingsFor, drawingEl, formulaDrawings } from './drawing.js';
 import { gamesFor } from '../core/registry.js';
 import { go } from '../core/router.js';
 import { sourceList } from './common.js';
@@ -28,6 +28,10 @@ export default async function blockView(root, { id }) {
     dots(scenes, p.storyDone ? scenes : p.storyStep),
     h('div', { class: 'row spread', style: { marginTop: '.9rem' } }, h('b', null, storyLabel), h('span', { class: 'faint' }, icon('next', 18)))));
 
+  // The opening drawing: the block's main idea at a glance
+  const figs = await drawingsFor(id);
+  root.append(...figs.filter((d) => d.scene === 'intro').map(drawingEl).filter(Boolean));
+
   // 2 — Overview
   root.append(h('section', null,
     h('div', { class: 'section-title' }, 'Overview'),
@@ -44,7 +48,7 @@ export default async function blockView(root, { id }) {
   }
 
   // 2b — Illustrations drawn for the ready-made blocks
-  const drawings = (await drawingsFor(id)).map(drawingEl).filter(Boolean);
+  const drawings = figs.filter((d) => Number.isInteger(d.scene)).map(drawingEl).filter(Boolean);
   if (drawings.length) root.append(h('section', null, h('div', { class: 'section-title' }, 'Illustrations'), h('div', { class: 'drawings' }, drawings)));
 
   // 2b — Figures from the material
@@ -59,9 +63,10 @@ export default async function blockView(root, { id }) {
     root.append(h('section', null,
       h('div', { class: 'section-title' }, 'Formulas'),
       symbolCard(lb, { h, rich }),
-      h('div', { class: 'card' }, lb.math.formulas.map((f) => h('div', { class: 'formula' },
+      h('div', { class: 'card' }, lb.math.formulas.map((f, k) => h('div', { class: 'formula' },
         h('div', { class: 'small muted' }, f.name),
         tex(f.latex, true),
+        formulaDrawings(figs, k),
         f.explain ? h('div', { class: 'small faint' }, rich(f.explain)) : null)))));
   }
   if (needsSecure(lb)) {

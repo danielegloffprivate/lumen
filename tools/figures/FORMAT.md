@@ -10,7 +10,10 @@ errors, overlapping or clipped labels, and writes contact sheets).
     "view": [xmin, xmax, ymin, ymax], "items": [ … ] } ] }
 ```
 
-- `scene`: 0-based scene of the story. The figure stands between the scene's text and its question.
+- `scene`: 0-based scene of the story. The figure stands between the scene's text and its question. `"intro"` = the opening
+  drawing on the block's introduction (one per block, first in the list): the block's main idea at a glance, for someone who
+  has not learned it yet. `"formula"` with `"formula": k` = a small drawing under formula k (0-based) of `math.formulas`:
+  what the formula means, every letter of it visible in the picture. No drawing may answer a question of the story.
 - `view`: the visible part of the plane, y upwards. Without `axes` both directions share one scale (a scene), so choose
   about 10 wide × 4–7 high. The drawing is 340 units ("px") wide; taller than 420 px is an error.
 - `axes` (optional, for graphs): `{ "x": "$t$ in s", "y": "$v$ in m/s", "xs": 1, "ys": 5, "grid": true }`.

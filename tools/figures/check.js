@@ -11,19 +11,20 @@ const server = http.createServer((q, r) => {
   if (!f.startsWith(root) || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); }
   r.setHeader('content-type', TYPES[path.extname(f)] || 'application/octet-stream'); fs.createReadStream(f).pipe(r);
 });
-const scenesOf = (id) => {
-  const m = id.match(/^rm-(mathematik|physik|sf-physik-am)-(.+)-(\d+)$/); if (!m) return -1;
-  const p = path.join(root, `js/data/found/${m[1]}/${m[2]}.json`); if (!fs.existsSync(p)) return -1;
-  return JSON.parse(fs.readFileSync(p, 'utf8')).groups.flatMap((g) => g.blocks)[m[3] - 1]?.story.scenes.length ?? -1;
+const blockOf = (id) => {
+  const m = id.match(/^rm-(mathematik|physik|sf-physik-am)-(.+)-(\d+)$/); if (!m) return null;
+  const p = path.join(root, `js/data/found/${m[1]}/${m[2]}.json`); if (!fs.existsSync(p)) return null;
+  return JSON.parse(fs.readFileSync(p, 'utf8')).groups.flatMap((g) => g.blocks)[m[3] - 1];
 };
 (async () => {
   let bad = 0; const say = (id, i, msg) => { bad++; console.log(`${id} #${i}: ${msg}`); };
   const list = [];
   for (const [id, figs] of Object.entries(data)) {
     if (only && !id.startsWith(only)) continue;
-    const n = scenesOf(id);
+    const block = blockOf(id), n = block?.story.scenes.length ?? -1, nf = block?.math?.formulas?.length ?? 0;
     figs.forEach((f, i) => {
-      if (!(Number.isInteger(f.scene) && f.scene >= 0 && f.scene < n)) say(id, i, `scene ${f.scene} does not exist (block has ${n})`);
+      if (f.scene === 'formula') { if (!(f.formula >= 0 && f.formula < nf)) say(id, i, `formula ${f.formula} does not exist (block has ${nf})`); }
+      else if (f.scene === 'intro' ? !block : !(Number.isInteger(f.scene) && f.scene >= 0 && f.scene < n)) say(id, i, `scene ${f.scene} does not exist (block has ${n})`);
       if (!f.cap || !f.alt) say(id, i, 'cap or alt is missing');
       if (/ß/.test(JSON.stringify(f))) say(id, i, 'ß');
       list.push({ id, i, f });
@@ -40,7 +41,7 @@ const scenesOf = (id) => {
       document.body.replaceChildren(); document.body.style.cssText = 'display:grid;grid-template-columns:repeat(4,358px);gap:12px;padding:12px;align-items:start';
       const msgs = [];
       for (const x of part) {
-        const box = document.createElement('div'); box.innerHTML = `<div style="font-size:12px">${x.id} #${x.i} (scene ${x.f.scene})</div>`; document.body.append(box);
+        const box = document.createElement('div'); box.innerHTML = `<div style="font-size:12px">${x.id} #${x.i} (${x.f.scene === 'formula' ? 'formula ' + x.f.formula : 'scene ' + x.f.scene})</div>`; document.body.append(box);
         try { draw(x.f); } catch (e) { msgs.push([x.id, x.i, e.message]); continue; }
         const el = drawingEl(x.f); el.style.margin = 0; box.append(el); x.el = el;
       }

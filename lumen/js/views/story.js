@@ -6,7 +6,7 @@ import { getBlock, getProgress, updateProgress, logActivity } from '../core/stor
 import { go, query } from '../core/router.js';
 import { mathInput } from '../math/input.js';
 import { figureEl } from './figure.js';
-import { drawingsFor, drawingEl } from './drawing.js';
+import { drawingsFor, drawingEl, formulaDrawings } from './drawing.js';
 import { stepDone } from '../matura/mega.js';
 import { takeLead } from './common.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
@@ -21,6 +21,7 @@ export default async function storyView(root, { id }) {
   const p = await getProgress(id);
   const scenes = lb.story.scenes;
   const drawings = await drawingsFor(id);
+  const introDrawing = () => drawings.filter((d) => d.scene === 'intro').map(drawingEl);
   let i = p.storyDone ? 0 : Math.min(p.storyStep, scenes.length - 1);
   const replay = p.storyDone;
   let sceneStart = Date.now();
@@ -41,14 +42,16 @@ export default async function storyView(root, { id }) {
 
   // The block's introduction: why it's worth it, what you'll be able to do, a first example — then the story.
   // Blocks made before intros existed fall back to their overview and key points.
-  function introParts() {
+  // open: the hook and the opening drawing already stand above (Mega Story), so leave them out here.
+  function introParts(open = false) {
     const intro = lb.intro || {};
     const hook = intro.hook || lb.overview[0] || '';
     const goals = intro.goals?.length ? intro.goals : lb.keyPoints.slice(0, 3);
     const formulas = (lb.math?.formulas || []).slice(0, 3);
     const example = lb.examples?.[0];
     return [
-      hook ? h('p', { class: 'narration', style: { margin: 0, fontSize: '1.08rem' } }, rich(hook)) : null,
+      !open && hook ? h('p', { class: 'narration', style: { margin: 0, fontSize: '1.08rem' } }, rich(hook)) : null,
+      open ? null : introDrawing(),
       intro.why ? h('div', { class: 'small muted' }, '', rich(intro.why)) : null,
       goals.length ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, intro.goals?.length ? 'After this block you can' : 'In this block'),
@@ -56,7 +59,7 @@ export default async function storyView(root, { id }) {
       formulas.length ? symbolCard(lb, { h, rich }) : null,
       formulas.length ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Key formulas'),
-        formulas.map((f) => h('div', { class: 'formula' }, f.name ? h('div', { class: 'small muted' }, f.name) : null, tex(f.latex, true)))) : null,
+        formulas.map((f, k) => h('div', { class: 'formula' }, f.name ? h('div', { class: 'small muted' }, f.name) : null, tex(f.latex, true), formulaDrawings(drawings, k)))) : null,
       example ? h('div', { class: 'card' },
         h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, `Example${example.concept ? ` · ${example.concept}` : ''}`),
         h('div', { style: { lineHeight: 1.55 } }, rich(example.example))) : null,
@@ -82,7 +85,11 @@ export default async function storyView(root, { id }) {
     const sc = scenes[i];
     const body = h('div', { class: 'fade-in stack' },
       mega ? takeLead() : null,
-      mega && i === 0 ? h('details', { class: 'card' }, h('summary', null, `About “${lb.title}”`), h('div', { class: 'stack' }, introParts())) : null,
+      mega && i === 0 && introDrawing().length ? h('div', { class: 'stack' },
+        h('div', { class: 'section-title' }, lb.title),
+        lb.intro?.hook ? h('p', { class: 'narration', style: { margin: 0 } }, rich(lb.intro.hook)) : null,
+        introDrawing()) : null,
+      mega && i === 0 ? h('details', { class: 'card' }, h('summary', null, `About “${lb.title}”`), h('div', { class: 'stack' }, introParts(introDrawing().length > 0 && !!lb.intro?.hook))) : null,
       h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
       sc.heading ? h('h2', null, sc.heading) : null,
       sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null,

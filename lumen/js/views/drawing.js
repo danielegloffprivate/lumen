@@ -226,6 +226,9 @@ export function draw(fig) {
     labels.map((l) => h('span', { class: `dl ${l.c === 'm' ? 'dim' : ''}`, 'aria-hidden': 'true', style: { left: `${(l.x / W) * 100}%`, top: `${(l.y / H) * 100}%`, fontSize: `calc(var(--u) * ${l.size || 13})`, transform: `translate(${l.dx > 0 ? 0 : l.dx < 0 ? -100 : -50}%, ${l.dy > 0 ? 0 : l.dy < 0 ? -100 : -50}%)` } }, rich(l.s))));
 }
 
+/** The drawings that explain formula number k of a block (shown right under that formula). */
+export const formulaDrawings = (figs, k) => (figs || []).filter((d) => d.scene === 'formula' && d.formula === k).map(drawingEl);
+
 /** The figure with its caption, or nothing if it can't be drawn. */
 export function drawingEl(fig) {
   try {
