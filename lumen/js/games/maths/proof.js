@@ -1,6 +1,8 @@
 // Put the proof in order: every line of a derivation is there, shuffled. You tap the one that comes next.
-import { exercise, h, rich, tex, R, plus, poly, frac, plane, gcd, num, shuffle } from './kit.js';
+import { exercise, h, rich as plainRich, tex, R, plus, poly, frac, plane, gcd, num, shuffle } from './kit.js';
 import { localDecimals } from '../../math/decimals.js';
+/** Texts with numbers from the task: a hyphen before a digit is a minus sign (outside the formulas). */
+const rich = (s) => plainRich(String(s).split('$').map((x, i) => (i % 2 ? x : x.replace(/(^|[\s(])-(?=\d)/g, '$1−'))).join('$'));
 
 /* A task: { goal, start: ['given line'], lines: [{ why, tex, need?, c? }], extra: [{ tex, no, c? }], ask?: { i, no: ['wrong reason', …] }, end, fig?, … }
    why = the reason written above the line. need = the lines (numbers) that have to stand before it; without it: all lines before.
@@ -145,6 +147,8 @@ function truth(task) {
 const r = String.raw, bank = {};
 const FILE = { m: 'mathematik-', p: 'physik-', s: 'sf-physik-am-' };
 const clean = (s) => localDecimals(String(s), !String(s).includes('$') && !String(s).startsWith('~'));
+/** German text: decimal comma and a real minus sign outside of $…$ */
+const words = (s) => localDecimals(String(s)).split('$').map((x, i) => (i % 2 ? x : x.replace(/(^|[\s(])-(?=\d)/g, '$1−'))).join('$');
 /** Adds a generator to blocks: put('m02-1 s48-1', () => T(…)). A generator may return null: these numbers were ugly, take new ones. */
 function put(keys, f) {
   const g = () => { for (let k = 0; k < 400; k++) { const t = f(); if (!t) continue; const all = [...t.start, ...t.lines.map((l) => l.tex)]; if (new Set(all).size === all.length) return t; } throw new Error(`no task for ${keys}`); };
@@ -153,12 +157,12 @@ function put(keys, f) {
 }
 /** lines: [why, tex, { ask, need, c }], extras: [tex, why it is wrong, c?] */
 function T(goal, start, lines, extras, end, o = {}) {
-  const L = lines.map(([why, x, q = {}]) => ({ why: localDecimals(why), tex: clean(x), ...(q.need ? { need: q.need } : {}), ...('c' in q ? { c: q.c } : {}) }));
-  const t = { goal: localDecimals(goal), start: (vec(start) ? start : [start]).filter(Boolean).map(clean), lines: L, extra: [], end: localDecimals(end), ...o };
-  const asks = lines.map(([, , q], i) => (q?.ask ? { i, no: q.ask.map((x) => localDecimals(x)) } : null)).filter((x) => x && !x.no.includes(L[x.i].why));
+  const L = lines.map(([why, x, q = {}]) => ({ why: words(why), tex: clean(x), ...(q.need ? { need: q.need } : {}), ...('c' in q ? { c: q.c } : {}) }));
+  const t = { goal: words(goal), start: (vec(start) ? start : [start]).filter(Boolean).map(clean), lines: L, extra: [], end: words(end), ...o };
+  const asks = lines.map(([, , q], i) => (q?.ask ? { i, no: q.ask.map((x) => words(x)) } : null)).filter((x) => x && !x.no.includes(L[x.i].why));
   if (asks.length && Math.random() < 0.6) t.ask = R.pick(asks);
   const probe = truth(t), seen = new Set([...t.start, ...L.map((l) => l.tex)]); (t.startC || t.start).forEach((s) => probe.ok(s)); L.forEach((l) => probe.ok(l));
-  const all = extras.map(([x, no, c]) => ({ tex: clean(x), no: localDecimals(no), ...(c !== undefined ? { c } : {}) })).filter((x) => !seen.has(x.tex) && seen.add(x.tex) && (x.c === 0 || probe.wrong(x)));
+  const all = extras.map(([x, no, c]) => ({ tex: clean(x), no: words(no), ...(c !== undefined ? { c } : {}) })).filter((x) => !seen.has(x.tex) && seen.add(x.tex) && (x.c === 0 || probe.wrong(x)));
   t.extra = shuffle(all).slice(0, R.pick([1, 2, 2]));
   return t;
 }
@@ -179,7 +183,7 @@ put('m01-1', () => {
     [`$${lin(c)}$ auf beiden Seiten wegnehmen`, `${poly([k, a * q])}=${d}`],
     ['Die Zahl ohne $x$ auf die rechte Seite bringen', `${k}x=${d - a * q}`, { ask: ['Durch die Zahl vor $x$ teilen', 'Klammer ausmultiplizieren'] }],
     [`Durch ${k} teilen`, `x=${x}`],
-  ], [[`${poly([a, q])}=${poly([c, d])}`, `Der Faktor ${a} multipliziert jeden Summanden in der Klammer, auch ${q}.`], [`${k}x=${d + a * q}`, `Auf beiden Seiten musst du dasselbe tun: links verschwindet ${b(a * q)}, also ziehst du ${b(a * q)} auch rechts ab.`], [`x=${d - a * q - k}`, `$${k}x$ heisst ${k} mal $x$. Du musst teilen, nicht subtrahieren.`]],
+  ], [[`${poly([a, q])}=${poly([c, d])}`, `Der Faktor ${a} multipliziert jeden Summanden in der Klammer, auch ${q}.`], [`${k}x=${d + a * q}`, `Auf beiden Seiten musst du dasselbe tun: Was du links wegnimmst, nimmst du auch rechts weg.`], [`x=${d - a * q - k}`, `$${k}x$ heisst ${k} mal $x$. Du musst teilen, nicht subtrahieren.`]],
   'Jede Zeile ist eine Äquivalenzumformung: Auf beiden Seiten passiert dasselbe.', { root: 'x' });
 });
 put('m01-2 s48-1', () => {
@@ -847,7 +851,7 @@ put('m68-1', () => T('Zeige: Der Schwerpunkt $S$ hat den Ortsvektor $\\frac{1}{3
 ], [[r`\overrightarrow{AM}=\vec a-\frac{1}{2}(\vec b+\vec c)`, 'Das ist der Vektor von $M$ nach $A$, also die falsche Richtung.'], [r`\vec s=\frac{1}{2}(\vec a+\vec b+\vec c)`, 'Bei drei Punkten wird durch 3 geteilt.'], [r`\vec s=\vec a+\frac{1}{3}(\vec b+\vec c)-\vec a`, 'Auch $\\vec a$ in der Klammer wird mit $\\frac{2}{3}$ multipliziert.']],
 'Das Ergebnis ist in $A$, $B$ und $C$ gleich aufgebaut: Alle drei Seitenhalbierenden treffen sich in $S$.', { env: { [r`\vec a`]: [1, 2, -1], [r`\vec b`]: [4, -1, 3], [r`\vec c`]: [0, 5, 2], [r`\vec m`]: [2, 2, 2.5], [r`\overrightarrow{AM}`]: [1, 0, 3.5], [r`\vec s`]: r`\begin{pmatrix}5/3\\2\\4/3\end{pmatrix}` } }));
 const some = (k, lo = -4, hi = 5, ...not) => Array.from({ length: k }, () => R.int(lo, hi, ...not));
-const minus = (a, c) => a.map((x, i) => x - c[i]), dot = (a, c) => times(a, c), pt = (a) => `(${a.join('\\,|\\,')})`;
+const minus = (a, c) => a.map((x, i) => x - c[i]), dot = (a, c) => times(a, c), pt = (a) => `(${a.map((x) => (x < 0 ? `{${x}}` : x)).join('\\,|\\,')})`;
 const terms = (a, op = '+') => a.map((x, i) => (i ? op : '') + x).join('');
 put('m69-1 m70-1 m67-3', () => {
   const N = [[1, 2, 2], [2, 1, 2], [2, 3, 6], [6, 2, 3], [1, 4, 8], [4, 4, 7], [2, 2, 1], [4, 0, 3]], a = R.shuffle(R.pick(N)).map((x) => x * R.pick([1, -1])), q = R.shuffle(R.pick(N)).map((x) => x * R.pick([1, -1])), s = dot(a, q), la = Math.hypot(...a), lb = Math.hypot(...q), w = rd((Math.acos(s / la / lb) * 180) / Math.PI, 1);
@@ -875,7 +879,7 @@ put('m71-2', () => {
     ['Den Vektor von $A$ nach $B$ bestimmen', r`\vec u=\overrightarrow{AB}=${V(...u)}`],
     ['Den Vektor von $A$ nach $C$ bestimmen', r`\vec v=\overrightarrow{AC}=${V(...v)}`, { need: [] }],
     ['Die Determinante $u_1v_2-u_2v_1$ ausrechnen', `${u[0]}\\cdot ${b(v[1])}-${b(u[1])}\\cdot ${b(v[0])}=${d}`],
-    ['Halber Betrag der Determinante', r`A_D=\frac{1}{2}\cdot|${d}|=${Math.abs(d) / 2}`, { ask: ['Ganzer Betrag der Determinante', 'Quadratwurzel der Determinante'] }],
+    ['Halber Betrag der Determinante', r`A_D=\frac{1}{2}\cdot|{${d}}|=${Math.abs(d) / 2}`, { ask: ['Ganzer Betrag der Determinante', 'Quadratwurzel der Determinante'] }],
   ], [[r`\vec u=\overrightarrow{AB}=${V(...B.map((x, i) => x + A[i]))}`, 'Spitze minus Fuss: Die Koordinaten werden abgezogen.'], [`${u[0]}\\cdot ${b(v[1])}+${b(u[1])}\\cdot ${b(v[0])}=${u[0] * v[1] + u[1] * v[0]}`, 'In der Determinante steht ein Minus zwischen den Produkten.', `u_1v_2-u_2v_1=${u[0] * v[1] + u[1] * v[0]}`], [`A_D=${Math.abs(d)}`, 'Das ist das Parallelogramm. Das Dreieck ist halb so gross.']],
   'Das Vorzeichen der Determinante zeigt nur den Umlaufsinn. Die Fläche ist positiv.', { env: { [r`\overrightarrow{AB}`]: u, [r`\overrightarrow{AC}`]: v, [r`\vec u`]: u, [r`\vec v`]: v, u_1: u[0], u_2: u[1], v_1: v[0], v_2: v[1], A_D: `|${d}|/2` } });
 });
@@ -893,8 +897,8 @@ put('m74-1', () => {
   const m1 = R.int(-5, 6, 0), m2 = R.int(-5, 6, 0, m1), x = R.int(-6, 6, 0), y = R.int(-12, 12, 0), t1 = y - m1 * x, t2 = y - m2 * x;
   return t1 && t2 && t1 !== t2 && Math.abs(m1 - m2) > 1 && T('Bestimme den Schnittpunkt der beiden Geraden.', [`f(x)=${poly([m1, t1])}`, `g(x)=${poly([m2, t2])}`], [
     ['Die Steigungen vergleichen: Es gibt genau einen Schnittpunkt', `${m1}\\neq ${m2}`],
-    ['Im Schnittpunkt sind die Funktionswerte gleich', `${poly([m1, t1])}=${poly([m2, t2])}`],
-    ['$x$ auf eine Seite, Zahlen auf die andere', `${m1 - m2}x=${t2 - t1}`],
+    ['Im Schnittpunkt sind die Funktionswerte gleich', `${poly([m1, t1])}=${poly([m2, t2])}`, { need: [] }],
+    ['$x$ auf eine Seite, Zahlen auf die andere', `${m1 - m2}x=${t2 - t1}`, { need: [1] }],
     [`Durch ${m1 - m2} teilen`, `x_S=${x}`],
     ['In eine der Funktionen einsetzen', `y_S=f(${x})=${y}`, { ask: ['Beide Funktionswerte addieren', '$x=0$ einsetzen'] }],
   ], [[`${m1 + m2}x=${t2 - t1}`, `$${lin(m2)}$ wechselt beim Hinüberbringen das Vorzeichen.`], [`x_S=${-x}`, 'Achte beim Teilen auf das Vorzeichen.'], [`y_S=f(0)=${t1}`, 'Das ist der Schnittpunkt mit der y-Achse, nicht mit der anderen Geraden.']],
@@ -935,7 +939,7 @@ put('m75-2', () => {
   return c && T(`Berechne den Abstand $d$ des Punktes $Q${pt([x, y])}$ von der Geraden $g$.`, `g:\\ ${a}x${pl(B, 'y')}${plus(c)}=0`, [
     ['Die Länge des Normalenvektors berechnen', r`|\vec n|=\sqrt{${a}^2+${b(B)}^2}=${L}`],
     ['Den Punkt in die Geradengleichung einsetzen', `${a}\\cdot ${b(x)}${plus(B)}\\cdot ${b(y)}${plus(c)}=${s * d * L}`, { need: [] }],
-    ['Betrag nehmen und durch die Länge des Normalenvektors teilen', r`d=\frac{|${s * d * L}|}{${L}}`, { ask: ['Mit der Länge des Normalenvektors multiplizieren', 'Die Wurzel ziehen'] }],
+    ['Betrag nehmen und durch die Länge des Normalenvektors teilen', r`d=\frac{|{${s * d * L}}|}{${L}}`, { ask: ['Mit der Länge des Normalenvektors multiplizieren', 'Die Wurzel ziehen'] }],
     ['Ausrechnen', `d=${d}`],
   ], [[`d=${d * L}`, 'So viel gibt das Einsetzen. Es muss noch durch die Länge des Normalenvektors geteilt werden.'], [r`|\vec n|=${a}+${Math.abs(B)}=${a + Math.abs(B)}`, 'Die Länge kommt aus dem Satz des Pythagoras.'], ['d=0', 'Null wäre der Abstand nur, wenn $Q$ auf $g$ liegt. Das Einsetzen gibt aber nicht null.']],
   'Das ist die Hessesche Normalenform: Der Betrag macht den Abstand positiv.', { startC: ['1=1'], env: { [r`\vec n`]: [a, B], d: r`\frac{|${a}\cdot ${b(x)}${plus(B)}\cdot ${b(y)}${plus(c)}|}{\sqrt{${a * a + B * B}}}` } });
@@ -1623,7 +1627,7 @@ put('s37-1', () => {
     ['Quadrate der Abweichungen in $y$', r`\sum(y_i-\bar y)^2=${rd(Q)}`, { need: [0] }],
     ['Durch die Wurzel aus dem Produkt teilen', r`r=\frac{${rd(Sxy)}}{\sqrt{10\cdot ${rd(Q)}}}\approx ${c}`, { ask: ['Durch das Produkt teilen', 'Mit der Wurzel multiplizieren'] }],
   ], [[r`r=\frac{${rd(Sxy)}}{10\cdot ${rd(Q)}}\approx ${rd(Sxy / 10 / Q, 3)}`, 'Im Nenner fehlt die Wurzel.'], [r`r=\frac{\sqrt{10\cdot ${rd(Q)}}}{${rd(Sxy)}}\approx ${rd(1 / c, 3)}`, 'Der Betrag von $r$ ist nie grösser als 1. Der Bruch steht verkehrt.'], [r`r=\frac{${rd(Sxy)}}{10}=${rd(Sxy / 10, 3)}`, 'Das ist die Steigung der Regressionsgeraden, nicht $r$.']],
-  Math.abs(c) > 0.8 ? 'Der Betrag ist nahe bei 1: Die Punkte liegen fast auf einer Geraden.' : 'Der Betrag ist deutlich kleiner als 1: Die Punkte streuen stark.', { list: { x, y }, startC: ['1=1'], env: { [r`\bar x`]: r`\frac{1}{5}\sum x_i`, [r`\bar y`]: r`\frac{1}{5}\sum y_i`, r: Sxy / Math.sqrt(10 * Q) } });
+  Math.abs(c) > 0.9 ? 'Der Betrag ist nahe bei 1: Die Punkte liegen fast auf einer Geraden.' : 'Je kleiner der Betrag, desto stärker streuen die Punkte um eine Gerade.', { list: { x, y }, startC: ['1=1'], env: { [r`\bar x`]: r`\frac{1}{5}\sum x_i`, [r`\bar y`]: r`\frac{1}{5}\sum y_i`, r: Sxy / Math.sqrt(10 * Q) } });
 });
 put('s39-1', () => {
   const n = R.pick([100, 200, 400, 500, 1000]), p = R.pick([0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.7]), k = rd(n * p), se = Math.sqrt((p * (1 - p)) / n), d = rd(1.96 * se, 4), P = r`\hat p`;
@@ -1710,13 +1714,12 @@ put('s45-2', () => {
   `Der genaue Wert ist ${num(rd(Math.sqrt(a), 4))}. Schon der nächste Schritt gibt ${num(n[2])}.`, { env: { x_n: 2.3, 'x_{n+1}': `(2.3+${a}/2.3)/2`, x_1: `(${x}+${a}/${x})/2` }, fn: { f: `x^2-${a}` } });
 });
 put('s46-1', () => {
-  const g = R.int(2, 15), qs = [R.int(1, 3), R.int(1, 4), R.int(1, 4), R.int(2, 4)], v = [0, 1]; for (const q of qs) v.push(q * v.at(-1) + v.at(-2)); const n = v.map((x) => x * g).reverse(), A = n[0], B = n[1], G = r`\text{ggT}`;
+  const g = R.int(2, 15), qs = [R.int(2, 4), R.int(1, 4), R.int(1, 4), R.int(2, 4)], v = [0, 1]; for (const q of qs) v.push(q * v.at(-1) + v.at(-2)); const n = v.map((x) => x * g).reverse(), A = n[0], B = n[1], G = r`\text{ggT}`;
   return A < 1200 && n[3] < n[2] && T(`Bestimme $\\text{ggT}(${A};${B})$ mit dem euklidischen Algorithmus.`, '', [
     ['Die grössere Zahl durch die kleinere teilen, mit Rest', `${A}=${qs[3]}\\cdot ${B}+${n[2]}`],
     ['Den Teiler durch den Rest teilen', `${B}=${qs[2]}\\cdot ${n[2]}+${n[3]}`],
     ['Wieder den Teiler durch den Rest teilen', `${n[2]}=${qs[1]}\\cdot ${n[3]}+${n[4]}`, { ask: ['Den Rest durch den Teiler teilen', 'Die beiden Reste addieren'] }],
     ['Weiter, bis der Rest null ist', `${n[3]}=${qs[0]}\\cdot ${n[4]}+${n[5]}`],
-    ...(n[5] ? [] : []),
     ['Der letzte Rest vor der Null ist der ggT', `${G}(${A};${B})=${n[4]}`, { c: `G=${n[4]}` }],
   ], [[`${G}(${A};${B})=0`, 'Der Rest null zeigt nur, dass du fertig bist.', 'G=0'], [`${G}(${A};${B})=${n[3]}`, `${n[3]} ist nicht der letzte Rest vor der Null.`, `G=${n[3]}`], [`${A}=${qs[3]}\\cdot ${B}+${n[2] + g}`, 'Rechne nach: Der Rest ist zu gross.']],
   'Jeder gemeinsame Teiler teilt auch den Rest. Darum darf man die Zahlen verkleinern.', { env: { G: g } });
@@ -1781,7 +1784,7 @@ export default exercise({
       const next = t.lines.findIndex((_, i) => !has(i));
       if (next < 0) {
         const no = falseLines ? h('div', { class: 'card' }, h('div', { class: 'small muted', style: { marginBottom: '.6rem' } }, falseLines > 1 ? 'These two lines were wrong' : 'This line was wrong'),
-          h('div', { class: 'eq-lines' }, t.extra.map((l) => h('div', { class: 'eq-line' }, h('div', { style: { gridColumn: '1 / -1', minWidth: 0, opacity: 0.7 } }, box(l.tex)), h('div', { class: 'small eq-note' }, rich(l.no)))))) : null;
+          h('div', { class: 'eq-lines' }, t.extra.map((l) => h('div', { class: 'eq-line' }, h('div', { style: { gridColumn: '1 / -1', minWidth: 0, opacity: 0.7 } }, box(l.tex)), h('div', { class: 'small eq-note', style: { marginTop: '.35rem' } }, rich(l.no)))))) : null;
         stage.replaceChildren(...top, ...(no ? [no] : [])); fit(stage);
         return ctx.done(true, t.end);
       }
@@ -1798,7 +1801,7 @@ export default exercise({
         } }, rich(w)));
       } else {
         const warn = falseLines - out.size;
-        ask = h('p', { class: 'small muted', style: { margin: 0 } }, `${placed.length ? 'What comes next?' : t.start.length ? 'Which line follows?' : 'Which line comes first?'}${warn ? ` Careful: ${warn > 1 ? 'two lines are' : 'one line is'} wrong and never fit${warn > 1 ? '' : 's'}.` : ''}`);
+        ask = h('p', { class: 'small muted', style: { margin: '.9rem 0 .5rem' } }, `${placed.length ? 'What comes next?' : t.start.length ? 'Which line follows?' : 'Which line comes first?'}${warn ? ` Careful: ${warn > 1 ? 'two lines are' : 'one line is'} wrong and never fit${warn > 1 ? '' : 's'}.` : ''}`);
         options = pool.filter((l) => !has(l.i)).map((l) => h('button', { class: `option${out.has(l) ? ' wrong' : ''}`, disabled: out.has(l), style: { overflow: 'hidden' }, onclick(e) {
           stage.querySelectorAll('.option.wrong:not(:disabled)').forEach((x) => x.classList.remove('wrong'));
           if (l.i < 0) { out.add(l); e.currentTarget.classList.add('wrong'); e.currentTarget.disabled = true; ctx.slip(`This line is wrong. ${l.no}`); fit(stage); return hint(); }
