@@ -310,7 +310,7 @@ const G = {
     h: [[`${d}*sin(${a})`, 'Die Entfernung ist die Ankathete, nicht die Hypotenuse. Gegenkathete durch Ankathete ist der Tangens.'], [`${d}*cos(${a})`, 'Gegenkathete durch Ankathete ist der Tangens, nicht der Kosinus.'], [`${d}/tan(${a})`, 'Du hast geteilt statt multipliziert: $\\tan\\alpha = \\frac{h}{d}$.']],
     why: 'Bei 45° ist der Turm genau so hoch, wie du entfernt bist. Darüber wächst die Höhe schnell.' }; },
   ([d, a]) => (d * Math.sin(rad(a))) / Math.sin(rad(90 - a))],
-  roadAngle: [() => { const p = st(8, 48); return {
+  roadAngle: [() => { const p = st(6, 36); return {
     q: `Ein Bergsträsschen hat ${p} % Steigung: Auf 100 m horizontal geht es ${p} m hinauf. Wie gross ist der Steigungswinkel?`, u: '°', d: 1, deg: true, r: {}, f: 'm = \\tan\\alpha', c: `arctan(${p}/100)`,
     h: [[`${p}*90/100`, '100 % Steigung sind nicht 90°, sondern 45°. Nimm den Arkustangens.'], [`${p}/100`, 'Das ist die Steigung $m$. Der Winkel ist $\\arctan m$.'], [`tan(${p})`, 'Du brauchst die Umkehrfunktion: $\\alpha = \\arctan m$.']],
     why: 'Strassen fühlen sich steiler an, als sie sind: Schon 20 % sind nur gut 11°.' }; },
@@ -325,7 +325,7 @@ const G = {
     h: [[`${2 * r}*${t}/(${T}/2)`, 'So steigst du gleichmässig. Unten und oben geht es aber langsamer: Rechne mit dem Kosinus.'], [`${r}*cos(360*${t}/${T})`, 'Das ist der Abstand zur Höhe der Nabe. Zieh ihn vom Radius ab.'], [`${r}*sin(360*${t}/${T})`, 'Der Sinus gibt hier den seitlichen Abstand. Für die Höhe brauchst du den Kosinus.'], [`${r}+${r}*cos(360*${t}/${T})`, 'So startest du ganz oben. Du steigst aber unten ein.']],
     why: 'Unten und oben ändert sich die Höhe kaum, auf halber Höhe am schnellsten.' }; },
   ([r, T, t]) => integ((x) => ((2 * Math.PI * r) / T) * Math.sin((2 * Math.PI * x) / T), 0, t)],
-  sunAngle: [() => { const hh = st(1.5, 2, 0.1), s = st(0.6, 7, 0.2); return {
+  sunAngle: [() => { const hh = st(1.5, 2, 0.1), s = st(1, 7, 0.2); return {
     q: `Eine Person ist ${N(hh)} m gross. Ihr Schatten auf dem ebenen Boden ist ${N(s)} m lang. Wie hoch steht die Sonne über dem Horizont (Winkel)?`, u: '°', d: 1, deg: true, r: [0, 90], f: '\\tan\\alpha = \\frac{\\text{Höhe}}{\\text{Schatten}}', c: `arctan(${hh}/${s})`,
     h: [[`arctan(${s}/${hh})`, 'Das ist der Winkel zur Senkrechten. Höhe durch Schatten, nicht umgekehrt.'], [`arcsin(${hh}/${s})`, 'Der Schatten ist die Ankathete, nicht die Hypotenuse: Nimm den Tangens.'], [`${hh}/${s}`, 'Das ist der Tangens des Winkels. Den Winkel gibt der Arkustangens.']],
     why: 'Ist der Schatten so lang wie du, steht die Sonne auf 45°. In der Schweiz steigt sie nie über 68°.' }; },
@@ -581,7 +581,7 @@ const G = {
   goldBar: [() => { const [s, d] = R.pick([['Gold', 19.3], ['Silber', 10.5], ['Blei', 11.3], ['Aluminium', 2.7], ['Eisen', 7.9]]), a = R.pick([20, 25]), b = R.pick([6, 8, 10]), c = R.pick([4, 5]); return {
     q: `Ein Barren aus ${s} (Dichte ${N(d)} g/cm³) ist ${a} cm lang, ${b} cm breit und ${c} cm hoch. Wie viele Kilogramm wiegt er?`, u: 'kg', d: 1, rel: 0.004, r: { log: 60 }, f: 'm = \\rho\\cdot V', c: `${d}*${a}*${b}*${c}/1000`,
     h: [[`${a}*${b}*${c}/${d}/1000`, 'Masse ist Dichte mal Volumen, nicht Volumen durch Dichte.'], [`${a}*${b}*${c}/1000`, 'Das ist das Volumen in Litern, also das Gewicht von Wasser. Rechne noch mal die Dichte.']],
-    why: 'Einen Liter Gold hebst du kaum mit einer Hand: Er wiegt gut 19 kg.' }; },
+    why: 'Zum Vergleich: Ein Liter Wasser wiegt 1 kg, ein Liter Gold gut 19 kg.' }; },
   ([d, a, b, c]) => d * 1000 * (a / 100) * (b / 100) * (c / 100)],
   carForce: [() => { const m = st(900, 2000, 100), v = R.pick([50, 80, 100]), t = st(4, 12); return {
     q: `Ein Auto von ${N(m)} kg soll in ${t} s von 0 auf ${v} km/h kommen. Welche resultierende Kraft braucht es?`, u: 'N', r: { log: 100 }, sig: 3, f: 'F_{res} = m\\cdot a = m\\cdot\\frac{\\Delta v}{\\Delta t}', c: `${m}*${v}/3.6/${t}`,
@@ -821,7 +821,7 @@ const G = {
   battery: [() => { const Q = st(3000, 5500, 250), p = R.pick([0.25, 0.3, 0.35]); return {
     q: `Ein Handyakku fasst ${N(Q)} mAh bei 3,8 V. Die Kilowattstunde kostet ${fr(p)} Franken. Wie viele Rappen kostet einmal volladen?`, u: 'Rp.', d: 2, rel: 0.012, r: { log: 1000 }, f: 'W = U\\cdot Q', pre: [['Energie in Wattstunden', `W = 3{,}8\\,\\text{V}\\cdot ${String(Q / 1000).replace('.', '{,}')}\\,\\text{Ah} = ${String(+(3.8 * Q / 1000).toFixed(3)).replace('.', '{,}')}\\,\\text{Wh}`]], c: `3.8*${Q / 1000}/1000*${p}*100`,
     h: [[`3.8*${Q / 1000}/1000*${p}`, 'Das ist in Franken. Gefragt sind Rappen.'], [`${Q / 1000}/1000*${p}*100`, 'Die Spannung fehlt: Energie ist Spannung mal Ladung.']],
-    why: 'Ein ganzes Jahr Handyladen kostet weniger als zwei Franken.' }; },
+    why: 'Ein ganzes Jahr Handyladen kostet weniger als drei Franken.' }; },
   ([Q, U, p]) => { const J = (Q / 1000) * 3600 * U; return (J / 3.6e6) * p * 100; }],
   electrons: [() => { const [s, I] = R.pick([['eine LED', 20], ['ein Handyladegerät', 2000], ['eine Uhr', 0.002], ['ein Hörgerät', 1.2], ['eine Taschenlampe', 300]]); return {
     q: `Durch ${s} fliessen ${N(I)} mA. Wie viele Elektronen sind das pro Sekunde?`, need: EC, u: '', sig: 3, r: { log: 1e6 }, rel: 0.008, f: 'N = \\frac{Q}{e} = \\frac{I\\cdot t}{e}', c: `${I}*10^(-3)/(1.6*10^(-19))`,
@@ -940,8 +940,8 @@ const G = {
     h: [[`${f}*10^${e}/${c}*100`, 'Der Bruch steht auf dem Kopf: $\\lambda = \\frac vf$.']],
     why: 'Hohe Frequenz heisst kurze Welle. Hindernisse stören vor allem Wellen, die kürzer sind als sie selbst.' }; },
   ([f, c], t) => { const k = { GHz: 1e9, MHz: 1e6, kHz: 1e3 }[/[GMk]Hz/.exec(t.q)?.[0]] || 1; const T = 1 / (f * k); return c * T * 100; }],
-  waterWave: [() => { const l = st(2, 12), T = st(2, 9); return {
-    q: `Auf dem Bodensee treffen Wellen im Abstand von ${l} m ein, alle ${T} s eine. Wie schnell laufen sie?`, u: 'km/h', d: 1, f: 'v = \\frac{\\lambda}{T}', c: `${l}/${T}*3.6`,
+  waterWave: [() => { const [l, T] = R.pick([[1, 0.8], [2, 1.1], [3, 1.4], [4, 1.6], [6, 2], [8, 2.3], [10, 2.5], [12, 2.8]]); return { // deep water: λ ≈ 1.56 T²
+    q: `Auf dem Bodensee treffen Wellen im Abstand von ${l} m ein, alle ${N(T)} s eine. Wie schnell laufen sie?`, u: 'km/h', d: 1, f: 'v = \\frac{\\lambda}{T}', c: `${l}/${T}*3.6`,
     h: [[`${T}/${l}*3.6`, 'Der Bruch steht auf dem Kopf: Weg durch Zeit.'], [`${l}*${T}*3.6`, 'Geschwindigkeit ist Weg durch Zeit, nicht mal Zeit.']],
     why: 'In einer Periode läuft die Welle genau eine Wellenlänge weiter.' }; },
   ([l, T]) => ((l / 1000) * 3600) / T],
@@ -1000,7 +1000,7 @@ const G = {
   seesaw: [() => { const m = st(20, 40, 5), M = st(60, 90, 5), r = R.pick([1.5, 1.8, 2, 2.5]); return {
     q: `Ein Kind (${m} kg) sitzt ${N(r)} m von der Drehachse einer Wippe. Wie weit von der Achse muss eine erwachsene Person (${M} kg) sitzen, damit die Wippe im Gleichgewicht ist?`, u: 'm', d: 2, rel: 0.008, r: [0, r], f: 'F_1\\cdot r_1 = F_2\\cdot r_2', c: `${m}*${r}/${M}`,
     h: [[`${M}*${r}/${m}`, 'Der Bruch steht auf dem Kopf: Wer schwerer ist, sitzt näher bei der Achse.'], [`${r}`, 'Das gilt nur bei gleichen Massen.']],
-    why: 'Doppelt so schwer, halb so weit weg: Beide Drehmomente sind gleich gross.' }; },
+    why: 'Dreimal so schwer heisst dreimal näher an der Drehachse: Beide Drehmomente sind gleich gross.' }; },
   ([m, r, M]) => { let x = 0; while (M * x < m * r) x += 1e-6; return x; }],
   centreMass: [() => { const [a, b, m1, m2, d, e] = R.pick([['Erde', 'Mond', 81, 1, 384000, 'Der Erdradius ist 6370 km.'], ['Pluto', 'Charon', 8.2, 1, 19600, 'Plutos Radius ist 1190 km.'], ['Sonne', 'Jupiter', 1047, 1, 778000000, 'Der Sonnenradius ist 696 000 km.'], ['Sonne', 'Erde', 333000, 1, 150000000, 'Der Sonnenradius ist 696 000 km.']]); return {
     q: `${a} und ${b} haben Massen im Verhältnis ${N(m1)} : 1 und sind ${group(String(d))} km voneinander entfernt. Wie weit vom Mittelpunkt ${a === 'Pluto' ? 'von' : 'der'} ${a} liegt der gemeinsame Schwerpunkt? ${e}`, u: 'km', sig: 3, r: { log: 1000 }, f: 'x_s = \\frac{m_1x_1+m_2x_2}{m_1+m_2}', pre: [[`Nullpunkt in der Mitte ${a === 'Pluto' ? 'von' : 'der'} ${a}`, 'x_1 = 0']], c: `${d}/(${m1}+1)`,

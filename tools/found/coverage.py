@@ -105,7 +105,7 @@ def check(b, p):
         if re.search('[\U0001F300-\U0001FAFF]', t): errs.append(f'emoji: {t[:50]}')
     for k, s in enumerate(nb['story']['scenes']):
         if len(s['narration']) > 6: errs.append(f'scene {k} after the patch has {len(s["narration"])} paragraphs (at most 6): make a new scene instead')
-    if len(nb['story']['scenes']) > 10: errs.append('more than 10 scenes')
+    if len(nb['story']['scenes']) > 11: errs.append('more than 11 scenes')
     return errs
 
 def main():

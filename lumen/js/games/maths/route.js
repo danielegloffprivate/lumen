@@ -154,7 +154,7 @@ const planeGuess = named('planeGuess', () => {
   const x = planeData(true); if (!x) return null;
   const { p, u, v, k, q, box } = x;
   return { kind: 'predict', type: 'plane', goal: `$${P('P', q)}$ liegt in der Ebene $E$. Sage $s$ und $t$ voraus, dann laufen die Pfeile.`, known: [E3(p, u, v)], d: { p, u, v, q }, names: ['A', 'P'], start: p, target: q, vecs: [{ n: 'u', v: u, c: 'a' }, { n: 'v', v, c: 'b' }], box, eq: 'line', k, reach: true, par: ['s', 't'],
-    hint: `Zwei Zeilen genügen: ${[0, 1, 2].filter((i) => u[i] || v[i]).slice(0, 2).map((i) => `$${row(u[i], v[i], ['s', 't'])} = ${q[i] - p[i]}$`).join(' und ')}. Prüfe mit der dritten.`, end: 'Zwei Zeilen liefern $s$ und $t$, die dritte ist die Probe.' };
+    hint: `Zwei Zeilen genügen: ${[[0, 1], [0, 2], [1, 2]].find(([i, j]) => u[i] * v[j] - u[j] * v[i]).map((i) => `$${row(u[i], v[i], ['s', 't'])} = ${q[i] - p[i]}$`).join(' und ')}. Prüfe mit der dritten.`, end: 'Zwei unabhängige Zeilen liefern $s$ und $t$, die dritte ist die Probe.' };
 });
 const planeTex = (n, c) => { const s = n.map((x, i) => (x ? `${x < 0 ? '-' : '+'}${Math.abs(x) === 1 ? '' : Math.abs(x)}x_${i + 1}` : '')).join('').replace(/^\+/, ''); return `${s}=${c}`; };
 const pierceTask = (type, trace) => named(type, () => {

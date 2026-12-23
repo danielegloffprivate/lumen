@@ -416,7 +416,7 @@ const forms = (...list) => {
     const names = NAMES.filter((n) => new RegExp(`(^|[^A-Za-z0-9])${n}([^A-Za-z0-9]|$)`).test(start));
     const extra = [/\+.*\)|-.*\)/.test(start) && 'expand', /\^2|\^4/.test(start) && 'root', /sqrt/.test(start) && 'square', /\^\(|\^n/.test(start) && 'ln'].filter(Boolean);
     if (extra.includes('square') && !extra.includes('root')) extra.push('root'); else if (extra.includes('root') && !extra.includes('square')) extra.push('square');
-    const why = extra.includes('ln') ? 'Steht die Grösse im Exponenten, hilft der Logarithmus.' : `Trage von aussen nach innen ab, was bei $${nameTex(x)}$ steht${new RegExp(`(^|[^A-Za-z0-9])${x}\\^[24]`).test(start) ? '. Das Gegenstück zum Quadrat ist die Wurzel.' : ': Plus löst du mit minus, mal mit geteilt.'}`;
+    const why = extra.includes('ln') ? 'Steht die Grösse im Exponenten, hilft der Logarithmus.' : `Trage von aussen nach innen ab, was bei $${nameTex(x)}$ steht${new RegExp(`(^|[^A-Za-z0-9])${x}\\^[24]`).test(start) ? (new RegExp(`(^|[^A-Za-z0-9])${x}\\^4`).test(start) ? '. Das Gegenstück zu «hoch 4» ist die vierte Wurzel.' : '. Das Gegenstück zum Quadrat ist die Wurzel.') : ': Plus löst du mit minus, mal mit geteilt.'}`;
     return { goal: `Löse nach $${nameTex(x)}$ auf.${note ? ` ${note}` : ''}`, start, x, names, extra, formula: true, why };
   };
   let good = null; // one-step formulas would be too easy
