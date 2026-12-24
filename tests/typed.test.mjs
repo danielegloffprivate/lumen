@@ -38,6 +38,7 @@ test('one number', () => check([
   ['956.9187', 956.9187, 'auf 2 Dezimalen', 'right'], ['2.5', 2.47, 'auf 3 Dezimalen', 'told why'],
   ['2.47', 2.47, 'auf 3 Dezimalen', 'right'], ['16', '230/14', '(auf eine ganze Zahl)', 'right'],
   ['16.43', '230/14', '(auf eine ganze Zahl)', 'right'], ['17', '230/14', '(auf eine ganze Zahl)', 'wrong'],
+  ['0.403', 0.4, 'auf 2 Dezimalen', 'wrong'], ['0.4', 0.4, 'auf 2 Dezimalen', 'right'], ['72.6', 72.39, 'auf eine ganze Zahl', 'wrong'],
   ['17.01', 17, '', 'wrong'], ['162.10', 162, '', 'wrong'], ['1000.50', 1000, '', 'wrong'], ['2024.50', 2025, '', 'wrong'],
   ['117', 116.88, '', 'right'], ['327', 327.15, '', 'right'], ['486', 486.17, '', 'right'],
   ['6,85*10^-5', 0.000068476, '', 'right'], ['3.01*10^23', 3.011e+23, '', 'right'], ['3.0*10^23', 3.011e+23, '', 'told why'],

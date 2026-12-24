@@ -97,7 +97,6 @@ function roomFor(items, key) {
   return waiting < PER_BLOCK / 2 || (waiting < PER_BLOCK && parseInt(key.slice(2), 36) % 3 === 0);
 }
 
-let saving = Promise.resolve(); // answers wait for each other: two quick ones would overwrite each other
 /** Record answers: [{ blockId, key, ok, sure }] (sure: true | false | null = not asked). */
 export function recordAnswers(list) {
   const now = Date.now();
@@ -107,15 +106,18 @@ export function recordAnswers(list) {
     if (!byBlock.has(a.blockId)) byBlock.set(a.blockId, []);
     byBlock.get(a.blockId).push(a);
   }
-  const run = saving.then(async () => {
+  if (!byBlock.size) return Promise.resolve();
+  // One step, so two quick answers, another tab and the sync can't overwrite each other.
+  return db.atomic(['kv'], async (t) => {
+    const epoch = (await t.get('kv', 'journey'))?.value?.epoch;
     for (const [blockId, answers] of byBlock) {
-      const m = await getMem(blockId);
-      for (const a of answers) m.items[a.key] = nextState(m.items[a.key], !!a.ok, a.sure ?? null, now, roomFor(m.items, a.key));
-      await db.put('kv', { key: memKey(blockId), value: m });
+      const row = await t.get('kv', memKey(blockId)), items = { ...row?.value?.items };
+      for (const a of answers) items[a.key] = nextState(items[a.key], !!a.ok, a.sure ?? null, now, roomFor(items, a.key));
+      const next = { key: memKey(blockId), value: { ...row?.value, items } };
+      if (!row && epoch) next.epoch = epoch; // which journey it belongs to (sync/merge.js)
+      t.put('kv', next);
     }
   });
-  saving = run.catch(() => {});
-  return run;
 }
 export const recordAnswer = (a) => recordAnswers([a]);
 

@@ -103,3 +103,22 @@ test('after the first exam part, its work leaves the day at once', async () => {
   if (kept) await db.put('kv', kept);
   at(NOW);
 });
+
+test('a failed exam rests for today; the next day come the mistakes, then the exam, or first the story if you chose that', async (t) => {
+  t.after(() => at(NOW));
+  await emptyDevice(); await student(['chemie']);
+  const { recordAnswers, keyFor } = await app('core/memory.js');
+  const id = 'rm-chemie-chemie-01-1', lb = await db.get('blocks', id);
+  const step = async () => (await context()).plan.subjects.find((s) => s.subject.optionId === 'chemie').next;
+  const plays = Object.fromEntries((await app('core/registry.js')).gamesFor(lb).map((g) => [g.id, 1]));
+  await store.updateProgress(id, (p) => Object.assign(p, { storyDone: true, storyStep: 99, plays, examAttempts: 1, examBest: 0.4, lastPlayed: Date.now() }));
+  await recordAnswers(lb.exam.slice(0, 3).map((q) => ({ blockId: id, key: keyFor('x', q.question), ok: false, sure: null })));
+  await store.logActivity({ type: 'exam', ms: 6e5, score: 4, max: 10, passed: false, blockId: id });
+  assert.notEqual((await step()).block.id, id, 'not twice on one day');
+  at(NOW + 864e5);
+  assert.deepEqual([(await step()).block.id, (await step()).kind], [id, 'repair']);
+  await store.logActivity({ type: 'game', game: 'repair', ms: 6e4, blockId: id });
+  assert.equal((await step()).kind, 'exam');
+  await mega.setReplay(id, 0);
+  assert.equal((await step()).kind, 'story');
+});

@@ -11,8 +11,8 @@ import { changeText, dayLeft, dayLine, legBar, plural, setupLink } from './mega-
 const DAY = 864e5;
 // Changing a date leads back here; what is missing at the very start goes on in the Mega Story (setupLink).
 const setup = (step) => `#/matura/setup?from=plan&step=${step}`;
-const longDate = (d) => d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
-const shortDate = (d) => d.toLocaleDateString(undefined, { day: 'numeric', month: 'long' });
+const longDate = (d) => d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
+const shortDate = (d) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' });
 const german = (text) => h('span', { lang: 'de' }, text);
 
 export default async function planView(root) {

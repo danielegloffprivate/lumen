@@ -380,6 +380,7 @@ details[open]:is(.panel, .card, .fold, :not([class])) > summary > .icon:last-chi
 .pill.right { border-color: var(--good); color: var(--good); }
 .pill.wrong { border-color: var(--bad); color: var(--bad); }
 .blank { display: inline-block; min-width: 4.5em; padding: 0 var(--s1); border-bottom: 2px solid var(--accent); font-weight: var(--w-strong); text-align: center; }
+.nowrap > .blank { max-width: 100%; white-space: normal; }
 .match { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
 .match .option { min-width: 0; padding: var(--s3); font-size: var(--t-s); overflow-wrap: anywhere; hyphens: auto; }
 .match .option.gone { opacity: 0; pointer-events: none; transition: opacity .35s; }
