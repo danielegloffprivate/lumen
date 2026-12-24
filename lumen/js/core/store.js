@@ -10,11 +10,14 @@ export const MODELS = [
 ];
 // smallModel: model for short checks and grading ('' = same as model).
 // genVia: how "Generate with Claude" runs: 'chat' = copy a prompt into claude.ai (no API cost), 'api' = API key.
+export const MIN_PASS = 0.8;
 const DEFAULT_SETTINGS = { apiKey: '', model: 'claude-opus-5-5', smallModel: '', genVia: 'chat', granularity: 'balanced', passMark: 0.8 };
 
 export async function getSettings() {
   const r = await db.get('kv', 'settings');
-  return { ...DEFAULT_SETTINGS, ...(r?.value || {}) };
+  const s = { ...DEFAULT_SETTINGS, ...(r?.value || {}) };
+  s.passMark = Math.max(MIN_PASS, s.passMark || 0); // exams never get easier than this
+  return s;
 }
 export async function setSettings(patch) {
   const s = await getSettings();
@@ -24,7 +27,13 @@ export async function setSettings(patch) {
 /* ---------- study log & streak ----------
    Every finished activity is logged: { id, at, day, type, ms, score, max, blockId, topicId, subject }
    type: 'scene' | 'story' | 'game' | 'exam' | 'topic-exam' | 'trial'. Statistics are computed from this log. */
-export const dayKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+export const DAY_STARTS = 4; // a study day ends at 4 in the morning, so midnight never cuts through a session
+/** The date on the calendar, for exam dates and the like. */
+export const dateKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+/** The study day a moment belongs to (03:59 still belongs to the day before). Works on clock changes too. */
+export const dayKey = (d = new Date()) => dateKey(new Date(d.getFullYear(), d.getMonth(), d.getDate() - (d.getHours() < DAY_STARTS ? 1 : 0), 12));
+/** A study day n days before or after another one: addDays('2027-03-29', -1). */
+export const addDays = (key, n) => { const [y, m, d] = key.split('-').map(Number); return dateKey(new Date(y, m - 1, d + n, 12)); };
 const MAX_MS = 45 * 60 * 1000; // an activity left open longer than this counts as 45 min
 
 export async function logActivity(entry) {
@@ -35,7 +44,7 @@ export async function logActivity(entry) {
   const s = { streak: 0, lastDay: null, ...(r?.value || {}) };
   const today = dayKey();
   if (s.lastDay !== today) {
-    s.streak = s.lastDay === dayKey(new Date(Date.now() - 864e5)) ? s.streak + 1 : 1;
+    s.streak = s.lastDay === addDays(today, -1) ? s.streak + 1 : 1;
     s.lastDay = today;
     await db.put('kv', { key: 'stats', value: { streak: s.streak, lastDay: s.lastDay } });
   }
@@ -45,7 +54,7 @@ export const getActivity = async () => (await db.all('activity')).sort((a, b) =>
 export async function getStats() {
   const r = await db.get('kv', 'stats');
   const s = { streak: 0, lastDay: null, ...(r?.value || {}) };
-  const alive = s.lastDay === dayKey() || s.lastDay === dayKey(new Date(Date.now() - 864e5));
+  const alive = s.lastDay === dayKey() || s.lastDay === addDays(dayKey(), -1);
   return { streak: alive ? s.streak : 0, playedToday: s.lastDay === dayKey() };
 }
 
@@ -154,10 +163,12 @@ export async function getSourceFile(topicId, sourceId) {
 /* ---------- progress ---------- */
 const blank = (id) => ({ id, storyStep: 0, storyDone: false, plays: {}, best: {}, lastPlayed: 0, examBest: 0, examPassed: false, examAttempts: 0 });
 
-/** A story you started but didn't finish starts again the next day. storyAt: when you last finished a scene. */
+/** A story left unfinished on an earlier day keeps its finished scenes. `recall` is then true: it opens with a few
+    questions on those scenes before it goes on (views/story.js). storyAt: when you last finished a scene. */
 export function freshProgress(p) {
-  if (p.storyDone || !p.storyStep || dayKey(new Date(p.storyAt || p.lastPlayed || 0)) === dayKey()) return p;
-  return { ...p, storyStep: 0 };
+  const { recall, ...rest } = p; // worked out on every read, never stored
+  if (p.storyDone || !p.storyStep || p.recalledOn === dayKey() || dayKey(new Date(p.storyAt || p.lastPlayed || 0)) === dayKey()) return rest;
+  return { ...rest, recall: true };
 }
 
 export async function getProgress(id) {
@@ -166,6 +177,7 @@ export async function getProgress(id) {
 export async function updateProgress(id, fn) {
   const p = await getProgress(id);
   fn(p);
+  delete p.recall;
   await db.put('progress', p);
   return p;
 }

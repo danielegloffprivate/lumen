@@ -18,6 +18,10 @@
   --serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
   --out: cubic-bezier(.22, 1, .36, 1); /* starts fast, lands softly */
   --safe-b: env(safe-area-inset-bottom, 0px);
+  /* Sizes: use only these. Text (7), weights (3), spacing (6). */
+  --t-xs: .8rem; --t-s: .875rem; --t-m: 1rem; --t-l: 1.125rem; --t-xl: 1.35rem; --t-2xl: 1.75rem; --t-3xl: 2.25rem;
+  --w-normal: 400; --w-strong: 600; --w-head: 700;
+  --s1: .25rem; --s2: .5rem; --s3: .75rem; --s4: 1rem; --s5: 1.5rem; --s6: 2.25rem;
   color-scheme: dark;
 }
 
@@ -629,3 +633,59 @@ body::before {
 .label-above > .math-label { flex: 0 0 100%; min-width: 0; white-space: normal; }
 .several .math-input:not(.active) .math-keys { display: none; }
 .several .math-preview:empty { min-height: 0; }
+
+/* ===== new: answers ===== */
+/* (rules of this part go here) */
+/* ===== end: answers ===== */
+
+
+
+
+/* ===== new: exams ===== */
+/* (rules of this part go here) */
+/* ===== end: exams ===== */
+
+
+
+
+/* ===== new: data ===== */
+/* (rules of this part go here) */
+/* ===== end: data ===== */
+
+
+
+
+/* ===== new: mega ===== */
+/* (rules of this part go here) */
+/* ===== end: mega ===== */
+
+
+
+
+/* ===== new: story ===== */
+/* (rules of this part go here) */
+/* ===== end: story ===== */
+
+
+
+
+/* ===== new: pages ===== */
+/* (rules of this part go here) */
+/* ===== end: pages ===== */
+
+
+
+
+/* ===== new: games ===== */
+/* (rules of this part go here) */
+/* ===== end: games ===== */
+
+
+
+
+/* ===== new: maths ===== */
+/* (rules of this part go here) */
+/* ===== end: maths ===== */
+
+
+

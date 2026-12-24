@@ -12,6 +12,8 @@ export function route(pattern, handler, { immersive = false } = {}) {
 }
 
 export const go = (path) => { location.hash = path; };
+/** Leaves a screen the way the phone's "back" does; `fallback` when Lumen was opened right here (a link, a reload). */
+export const goBack = (fallback = '/') => { if (history.length > 1) history.back(); else location.replace(`#${fallback}`); };
 export const query = () => new URLSearchParams(location.hash.split('?')[1] || '');
 
 // Each render builds its screen in its own container. When a newer render has started meanwhile (a fast tap,
