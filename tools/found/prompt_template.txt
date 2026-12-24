@@ -7,7 +7,7 @@ Step 2 — build a "Lumen pack" (JSON for my learning app) ONLY from what those 
 In topic.sources list exactly the sources you used, each with "kind": "url", its title as "name" and its full "url". In every block set "lernziele": ["{{ID}}"].
 If you have a code or analysis tool, use it to check every number and every worked example before you answer; fix anything that does not check out.
 
-The learner has ADHD. Design for that:
+Write so that it is easy to start and hard to drift off:
 - Short, concrete sentences. One idea per sentence. No filler, no throat-clearing.
 - Vivid examples and analogies beat abstract definitions.
 - Bold (**like this**) only the 1–3 words per paragraph that carry the key fact.

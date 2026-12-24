@@ -7,12 +7,12 @@ npm pack swiss-maps (Swiss Federal Statistical Office); set GEO to the folder th
     m.borders()                              # all modern borders, thin (only when the topic is the present!)
     m.cantons() / m.cantons('ZH','BE',c='a') / m.lakes()   # Switzerland: Map(5.9, 10.6, 45.75, 47.85)
 """
-import json, math, os
+import json, math, os, sys
 from functools import lru_cache
 from shapely.geometry import shape, box, Polygon, MultiPolygon, LineString, MultiLineString
 from shapely.ops import unary_union
 from shapely.affinity import translate
-GEO = os.environ.get('GEO', '/tmp/claude-0/s/242322387724/scratchpad/geo')
+GEO = os.environ.get('GEO') or sys.exit('Set GEO to the folder with the map files, e.g. GEO=~/geo python3 …')
 
 @lru_cache(None)
 def topo(path): return json.load(open(f'{GEO}/{path}'))
