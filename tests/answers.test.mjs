@@ -6,7 +6,7 @@ import { app } from './app.mjs';
 
 const { checkAnswer, calc } = await app('math/expr.js');
 const { instantiate } = await app('math/templates.js');
-const { detailsOf } = await app('math/ask.js');
+const { detailsOf, specFrom } = await app('math/ask.js');
 const ok = (typed, spec) => checkAnswer(typed, spec).ok;
 const number = (value) => ({ kind: 'number', value });
 const set = (...values) => ({ kind: 'set', values });
@@ -45,6 +45,28 @@ test('the question typed once more is not an answer', () => {
   assert.ok(ok('e^x', task('Leite $f(x) = e^x$ ab.', 'e^x')), 'here it is the result');
 });
 
+test('a factorisation counts when it is complete, however it is written', () => {
+  const check = (prompt, exprs, vars, right, open, wrong = []) => {
+    const spec = specFrom({ kind: 'expression', exprs: [exprs], vars }, prompt);
+    for (const typed of right) assert.deepEqual([typed, checkAnswer(typed, spec).ok], [typed, true]);
+    for (const typed of open) { const r = checkAnswer(typed, spec); assert.ok(!r.ok && /right/i.test(r.message), `${typed} is right, but not finished: ${r.message}`); }
+    for (const typed of wrong) { const r = checkAnswer(typed, spec); assert.ok(!r.ok && !r.message, `${typed} is wrong: ${r.message}`); }
+  };
+  check('Zerlege $4x^2 + 28x + 24$ vollständig.', '4*(x+1)*(x+6)', ['x'],
+    ['4(x+1)(x+6)', '(x+6)·4·(x+1)', '4 (x + 6) (x + 1)', '-4(-x-1)(x+6)', '2²(x+1)(x+6)', '(1+x)(6+x)*4', '4*[x+1]*[x+6]', '((x+1)*(x+6))*4', '4(X+1)(X+6)', '-(x+1)*(-4)*(x+6)', 'f(x) = 4(x+1)(x+6)'],
+    ['4(x²+7x+6)', '28x+4x²+24', '(4x+4)(x+6)', '2(2x+2)(x+6)', '4(x(x+7)+6)', '4x²+4*7x+24', '(x+1)(4x+24)', '4(x²+7x)+24'], ['4(x+2)(x+3)', '(x+1)(x+6)']);
+  check('Faktorisiere $7x^2 + 35x$.', '7*x*(x+5)', ['x'], ['7x(x+5)', '(x+5)*7x', 'x*7*(5+x)', '-7x(-x-5)'], ['x(7x+35)', '7(x²+5x)', '35x+7x²']);
+  check('Faktorisiere $4x^2 + 20x + 25$.', '(2*x+5)^2', ['x'], ['(2x+5)²', '(2x+5)(2x+5)', '(-2x-5)^2', '(5+2x)^2', '4(x+2.5)^2', '4(x+5/2)²'], ['4x(x+5)+25', '25+20x+4x²']);
+  check('Zerlege $3x^2 + 11x + 10$ in Linearfaktoren.', '(3*x+5)*(x+2)', ['x'], ['(3x+5)(x+2)', '3(x+5/3)(x+2)', '3(x+2)(x+1 2/3)'], ['x(3x+11)+10']);
+  check('Faktorisiere $x^2 - 2$.', '(x-sqrt(2))*(x+sqrt(2))', ['x'], ['(x+√2)(x-√2)'], ['-2+x²']);
+  check('Zerlege $2a^2b - 8b^3$ vollständig.', '2*b*(a-2*b)*(a+2*b)', ['a', 'b'], ['2b(a-2b)(a+2b)', '-2b(2b-a)(a+2b)'], ['2b(a²-4b²)', 'b(2a-4b)(a+2b)', '2(a-2b)(ab+2b²)']);
+  check('Berechne $(x^3 - 6x^2 + 5x + 12) : (x - 3)$.', 'x^2-3*x-4', ['x'], ['x²-3x-4', '-4-3x+x²', '(x-4)(x+1)', 'x(x-3)-4'], ['(x^3-6x^2+5x+12)/(x-3)*1', 'x²-5x+2x-4', 'x²-3x-3-1']);
+  check('Multipliziere $(x - 3)(4x + 1)$ aus und fasse zusammen.', '4*x^2-11*x-3', ['x'], ['4x²-11x-3', '-3-11x+4x^2'], ['4x²+x-12x-3', 'x(4x-11)-3', '(4x+1)(x-3)'], ['4x²-11x+3']);
+  check('Vereinfache $(x + 5)^2 - (x - 2)^2$.', '14*x+21', ['x'], ['14x+21', '7(2x+3)', '21+14x'], ['x²+10x+25-x²+4x-4', '10x+4x+21']);
+  check('Vereinfache $\\sin(5x)\\cos(x)+\\cos(5x)\\sin(x)$.', 'sin(6*x)', ['x'], ['sin(6x)', 'sin 6x', 'sin(5x+x)', '-sin(-6x)'], ['cos(x)sin(5x)+cos(5x)sin(x)'], ['cos(6x)']);
+  check("Leite $f(x) = (2x + 1)(x - 3)$ ab.", '4*x-5', ['x'], ['4x-5', '2(x-3)+(2x+1)'], []);
+});
+
 test('every exercise of the ready-made packs accepts its own solution, however it is written, and no wrong one', () => {
   const root = new URL('../lumen/js/data/found/', import.meta.url), wrong = [];
   let n = 0;
@@ -56,6 +78,11 @@ test('every exercise of the ready-made packs accepts its own solution, however i
       blocks.forEach((b, i) => [...(b.math?.templates || []), ...(b.math?.hard || [])].forEach((t) => {
         const ex = instantiate(t);
         if (!ex) return wrong.push(`${file} block ${i + 1} ${t.id}: no valid numbers found`);
+        ex.answers.forEach((a, k) => {
+          if (a.kind !== 'expression') return;
+          const own = t.answers[k].exprs[0].replace(/[a-z_]\w*/gi, (v) => (v in ex.scope ? `(${typed(ex.scope[v])})` : v));
+          if (!ok(own, a)) wrong.push(`${file} block ${i + 1} ${t.id}: its own solution ${own} is refused`);
+        });
         for (const a of ex.answers.filter((x) => x.kind !== 'expression')) {
           n++;
           const say = (answer, what) => wrong.push(`${file} block ${i + 1} ${t.id}: ${answer} for ${a.label || 'the result'} is ${what}`);

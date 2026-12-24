@@ -1,5 +1,6 @@
 // What a question asks for: how to round, in which unit, and its parts a), b), c).
-import { calc } from './expr.js';
+import { calc, parse } from './expr.js';
+import { formOf } from './form.js';
 import { askedUnit } from './units.js';
 
 /* ---------------- rounding ---------------- */
@@ -63,7 +64,10 @@ export function detailsOf({ kind = 'number', label = '', display = '', text = ''
 
 /** A stored task { kind, exprs, vars } with its question → something checkAnswer can check. */
 export function specFrom(t, prompt = t.prompt || '') {
-  if (t.kind === 'expression') return { kind: 'expression', vars: t.vars, fn: (pt) => calc(t.exprs[0], pt), ...detailsOf({ kind: 'expression', text: prompt }) };
+  if (t.kind === 'expression') {
+    const vars = t.vars?.length ? t.vars : ['x'];
+    return { kind: 'expression', vars: t.vars, fn: (pt) => calc(t.exprs[0], pt), form: formOf(prompt, parse(t.exprs[0], { decimalComma: false, names: new Set(vars) }), vars), ...detailsOf({ kind: 'expression', text: prompt }) };
+  }
   const raw = t.kind === 'number' ? unrounded(t.exprs[0]) : null;
   const more = detailsOf({ text: prompt, ...(raw ? exactOf(raw, {}, prompt) : {}) });
   return t.kind === 'set' ? { kind: 'set', values: t.exprs.map((e) => calc(e)), ordered: !!t.ordered, ...more } : { kind: 'number', value: calc(t.exprs[0]), ...more };

@@ -2,6 +2,7 @@
 // Understands what students type: 2x^2-3x+1, 3(x+1), sqrt(2)/2, √2, π, 0,5 (decimal comma), x², |x|, 5!, sin(x), ln(x),
 // 1'200, 1 200, 1 1/2, ½, 2e5, 10⁴, 2,5x10^-3, sin 2x, sin²(x), log2(8), sin(30°)…
 import { readUnit, sameUnit, looksSame } from './units.js';
+import { toDo } from './form.js';
 
 /** Rounding as in school: a half goes away from zero (-2.875 → -2.88), also when the computer stores 1.575 as 1.57499…. */
 export const roundTo = (x, d = 0) => { const y = Math.abs(x) * 10 ** d; return (Math.sign(x) * Math.round(y + 1e-9 * Math.max(1, y / 1e4))) / 10 ** d || 0; };
@@ -463,7 +464,8 @@ export function inDegrees(ast) {
 /**
  * Check a typed answer against an expected answer.
  * spec: { kind: 'number', value } | { kind: 'set', values: [], ordered? } | { kind: 'expression', fn: (vars)=>number, vars: ['x'] },
- *       and, from ask.js: ask (rounding rule), unit, words (the question), degrees
+ *       and, from ask.js: ask (rounding rule), unit, words (the question), degrees; for an expression asked, plusC and form
+ *       (form.js: factorised, simplified, … as the question wants it)
  * returns { ok, message, near }: a message means "not counted as a try, please type it differently"; near = within 1 %
  */
 export function checkAnswer(userSrc, spec) {
@@ -471,7 +473,9 @@ export function checkAnswer(userSrc, spec) {
     if (spec.kind === 'expression') {
       const { ast, other, vars, message } = readExpression(userSrc, spec);
       if (message) return { ok: false, message };
-      return { ok: sameFunction(ast, spec, vars) || (!!other && sameFunction(other, spec, vars)), ast };
+      const right = sameFunction(ast, spec, vars) ? ast : other && sameFunction(other, spec, vars) ? other : null;
+      const open = right && toDo(right, spec.form, vars); // 4(x² + 7x + 6) is right, but not "vollständig zerlegt"
+      return open ? { ok: false, message: open, ast } : { ok: !!right, ast };
     }
     if (spec.kind !== 'number' && spec.kind !== 'set') return { ok: false };
     const vals = splitAnswer(userSrc, spec.kind === 'set' ? spec.values.length : 0).map((x) => readValue(x, spec));

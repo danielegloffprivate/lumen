@@ -16,6 +16,7 @@
 import { localDecimals, isGerman } from './decimals.js';
 import { calc, holds, fmt, parse, evaluate, toFraction, roundTo, numTex, numbersMatch } from './expr.js';
 import { detailsOf, exactOf, splitParts, stepsOfParts, unrounded } from './ask.js';
+import { formOf } from './form.js';
 
 const r = (min, max, step) => {
   const n = Math.floor((max - min) / step + 1e-9) + 1;
@@ -98,7 +99,8 @@ export function instantiate(t, given = null) {
       const answers = (t.answers || []).map((a) => {
         if (a.kind === 'expression') {
           const ast = parse(a.exprs[0], { decimalComma: false, names: new Set([...Object.keys(scope), ...(a.vars || [])]) });
-          return { label: fill(a.label, scope), kind: 'expression', vars: a.vars?.length ? a.vars : ['x'], fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope), de, ...detailsOf({ kind: 'expression', label: a.label, ...wordsFor(a) }) };
+          const vars = a.vars?.length ? a.vars : ['x'], words = wordsFor(a);
+          return { label: fill(a.label, scope), kind: 'expression', vars, fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope), de, form: formOf(`${a.label} ${words.text}`, ast, vars, scope), ...detailsOf({ kind: 'expression', label: a.label, ...words }) };
         }
         const values = a.exprs.map((e) => calc(e, scope));
         if (values.some((v) => !Number.isFinite(v))) throw new Error('bad answer');
