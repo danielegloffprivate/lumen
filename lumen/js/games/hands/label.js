@@ -1,6 +1,6 @@
 // Label the drawing: an illustration of the block (views/drawing.js) with some of its names taken away.
 // Every missing name is a numbered place: tap a place, then a name (or the other way round) and the name flies there.
-import { exercise, h, rich, shuffle, vibrate } from './kit.js';
+import { exercise, h, rich, shuffle, vibrate, langOf, wayOut } from './kit.js';
 import { calm } from '../../core/motion.js';
 
 const files = () => import('../../views/drawing.js');
@@ -52,8 +52,8 @@ export default exercise({
       const names = new Map(t.hide.map((s) => [textOf(s), whole(s)]));
       const alt = pic.getAttribute('aria-label');
       const figure = h('figure', { class: 'figure drawn' }, pic, h('div', { style: { height: '.9rem' } }));
-      const ask = h('p', { class: 'ex-goal', 'aria-live': 'polite', style: { minHeight: '3.2em' } }), pool = h('div', { class: 'pick-row', lang: { englisch: 'en', franzoesisch: 'fr' }[ctx.option] || 'de' });
-      const show = h('button', { class: 'btn ghost block', onclick: help }, 'Show me one');
+      const ask = h('p', { class: 'ex-goal', 'aria-live': 'polite', style: { minHeight: '3.2em' } }), pool = h('div', { class: 'pick-row', lang: langOf(ctx) });
+      const show = wayOut('Show me one', help);
       stage.append(h('p', { class: 'ex-goal' }, 'Some names have fallen off this drawing. Put them back.'), figure, ask, pool, show);
       pic.setAttribute('role', 'group'); pic.setAttribute('aria-label', 'Drawing with numbered places');
 

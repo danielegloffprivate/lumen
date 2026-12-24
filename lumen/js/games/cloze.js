@@ -47,7 +47,7 @@ export default {
         blank.replaceChildren(rich(c.answer)); blank.classList.add('filled');
         if (inMath) sentence.replaceChildren(rich(c.sentence.replace('___', `\\textcolor{${GOOD}}{${c.answer.replace(/\$/g, '')}}`)));
         const why = [ok && hinted ? '' : c.hint, definition(c.answer), ok || !given ? '' : definition(given)].filter(Boolean);
-        fb.replaceChildren(feedbackBox(ok, ok ? 'Right' : 'Not quite', ok ? '' : 'The right word now stands in the sentence.'),
+        fb.replaceChildren(feedbackBox(ok, '', ok ? '' : 'The right word now stands in the sentence.'),
           ...(why.length ? [h('div', { class: 'gap-why', lang }, why.map((x) => h('p', null, rich(x))))] : []));
         fb.firstChild.append(...(fb.children[1] ? [fb.children[1]] : []));
         const next = nextButton(i + 1 < items.length ? 'Next' : 'See result', () => { i++; show(); });

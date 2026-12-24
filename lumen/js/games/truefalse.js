@@ -82,7 +82,7 @@ export default {
       const f = items[i], ok = choice === f.isTrue;
       recordAnswer({ blockId: lb.id, key: keyFor('f', f.statement), ok, sure: null });
       if (ok) { score++; combo++; vibrate(10); } else { combo = 0; missed.push(f); vibrate([25, 30, 25]); }
-      fb.replaceChildren(feedbackBox(ok, `${ok ? 'Right' : 'Not quite'}: this is ${f.isTrue ? 'true' : 'false'}`, '', f.explain, lang));
+      fb.replaceChildren(feedbackBox(ok, `${ok ? 'Correct' : 'Not quite'}: this is ${f.isTrue ? 'true' : 'false'}`, '', f.explain, lang));
       i++;
       const next = nextButton(i < items.length ? 'Next' : 'See result', show);
       foot.replaceChildren(next);

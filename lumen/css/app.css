@@ -678,7 +678,8 @@ body::before {
 
 /* ===== new: games ===== */
 /* The frame of every game and exercise (js/games/frame.js) */
-.round-head { display: grid; gap: var(--s2); margin-bottom: var(--s4); }
+.round-head { display: grid; gap: var(--s1); margin-bottom: var(--s4); }
+.progress-steps { display: flex; align-items: center; gap: var(--s3); }
 .ex-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .quiet-focus:not(button, a, input):focus { outline: none; }
 .next-btn, .ex-fb { scroll-margin-bottom: calc(var(--safe-b) + 1.25rem); }
@@ -693,6 +694,8 @@ body::before {
 .key-hint { display: none; }
 @media (hover: hover) and (pointer: fine) { .key-hint { display: block; } }
 .wide-math { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; scrollbar-width: none; }
+.ex-wait { margin: 0; animation-delay: .25s; } /* only seen when loading takes a while */
+.swap-to .icon { display: inline-block; vertical-align: -.15em; margin-inline: .25em; }
 .recap { display: grid; gap: var(--s4); overflow-wrap: anywhere; hyphens: auto; }
 .ex-task { font-size: var(--t-l); line-height: 1.4; }
 /* Pair up: the terms are short, the meanings long */

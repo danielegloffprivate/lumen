@@ -1,8 +1,10 @@
 // The frame every game and exercise shares: where you are in the round, one look for feedback, the main button at the
 // same place, scrolling that respects "reduce motion", and the language of the lesson texts.
-import { h, rich, dots, vibrate, shuffle } from '../core/ui.js';
+import * as ui from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { calm } from '../core/motion.js';
+
+const { h, rich, dots, vibrate, shuffle } = ui;
 
 /* ---------------- language ---------------- */
 /** Language of a subject's lesson texts, so that they are hyphenated and read out correctly. Takes "englisch" or "rm-englisch-…". */
@@ -51,14 +53,12 @@ export function fitMath(root) {
 }
 
 /* ---------------- the round ---------------- */
-/** "Where am I in this round": the segments and "2 of 8". set(i, extra) with i from 0; extra = a short word at the left. */
+/** "Where am I in this round": the segments and "2 of 8". set(i, extra) with i from 0; extra = a short word below. */
 export function roundHead(total) {
-  const bar = h('div', { 'aria-hidden': 'true' }), count = h('span', { class: 'num' }), more = h('span', { class: 'grow' });
-  const el = h('div', { class: 'round-head' }, bar, h('div', { class: 'row spread small muted' }, more, count));
-  return {
-    el,
-    set(i, extra = '') { bar.replaceChildren(dots(total, i, i)); count.textContent = `${Math.min(i + 1, total)} of ${total}`; more.replaceChildren(extra); },
-  };
+  const el = h('div', { class: 'round-head' });
+  const steps = ui.progressSteps || ((i, n) => h('div', { class: 'progress-steps' }, h('div', { class: 'grow', 'aria-hidden': 'true' }, dots(n, i, i)),
+    h('span', { class: 'num small muted' }, `${Math.min(i + 1, n)} of ${n}`)));
+  return { el, set(i, extra = '') { el.replaceChildren(steps(i, total, { unit: 'Task' }), extra ? h('div', { class: 'small muted' }, extra) : ''); } };
 }
 
 /**
@@ -67,7 +67,7 @@ export function roundHead(total) {
  */
 export function feedbackBox(ok, title, text, lesson, lang = 'de') {
   return h('div', { class: `feedback fade-in ${ok == null ? 'neutral' : ok ? 'good' : 'bad'}` },
-    title || ok != null ? h('b', { class: 'fb-title' }, icon(ok == null ? 'alert' : ok ? 'check' : 'close', 18), title || (ok ? 'Right' : 'Not quite')) : null,
+    title || ok != null ? h('b', { class: 'fb-title' }, icon(ok == null ? 'alert' : ok ? 'check' : 'close', 18), title || (ok ? 'Correct' : 'Not quite')) : null,
     text ? h('div', null, rich(text)) : null,
     lesson ? h('div', { lang }, rich(lesson)) : null);
 }
@@ -101,6 +101,7 @@ export function playRounds(root, gens, { play, rounds, finish, lang }) {
       if (right) score++;
       const btn = nextButton(round < rounds ? 'Next' : 'See result', next);
       stage.firstChild.append(btn);
+      focusOn(btn);
       bring(btn);
     }, { lang });
     window.scrollTo(0, 0);
@@ -109,23 +110,30 @@ export function playRounds(root, gens, { play, rounds, finish, lang }) {
   next();
 }
 
-/** Plays one task in `stage`; calls onDone(right) once. Also used by the checker. */
+/**
+ * Plays one task in `stage`; calls onDone(right) once. Also used by the checker. The exercise gets:
+ *   ctx.say(ok, text, o)   feedback: ok = true, false or null (neutral); without text it disappears
+ *   ctx.slip(text, o)      notes a mistake; ctx.done() then counts as not right
+ *   ctx.done(true, end)    ends the task, exactly once. `end` is the explanation from the lesson.
+ *   o.title instead of "Correct" / "Not quite" · o.lesson = words from the lesson, in its language
+ */
 export function runTask(stage, task, play, onDone, { lang = 'de' } = {}) {
   let slips = 0, over = false;
   const body = h('div', { class: 'stack' }), fb = h('div', { class: 'ex-fb', 'aria-live': 'polite' });
   stage.replaceChildren(h('div', { class: 'stack fade-in' }, body, fb));
-  const say = (ok, text, lesson, title) => {
-    fb.replaceChildren(text || lesson ? feedbackBox(ok, title, text, lesson, lang) : '');
-    if (text || lesson) bring(fb);
+  const say = (ok, text, { title, lesson } = {}) => {
+    const box = text || lesson ? feedbackBox(ok, title, text, lesson, lang) : null;
+    fb.replaceChildren(box || '');
+    if (box) requestAnimationFrame(() => over || bring(fb)); // not before the exercise has finished drawing
   };
   play(body, task, {
     say,
-    slip(text, lesson, title) { slips++; vibrate([25, 30, 25]); if (text || lesson) say(false, text, lesson, title); },
-    done(right = true, lesson) {
+    slip(text, o) { slips++; vibrate([25, 30, 25]); if (text || o?.lesson) say(false, text, o); },
+    done(right = true, end) {
       if (over) return;
       over = true;
       if (right) vibrate(15);
-      if (lesson) say(right, '', lesson, right && slips ? 'Done, though not on the first try' : '');
+      say(right || null, '', { lesson: end, title: !right ? 'The solution' : slips ? 'Solved, but not at the first go' : 'Correct' });
       onDone(right && !slips);
     },
   });

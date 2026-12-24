@@ -62,7 +62,7 @@ export default {
         // say where the misplaced ones belong, not only that they are wrong
         const why = placed.filter((_, k) => !fine.has(k)).sort((a, b) => a - b).slice(0, 2)
           .map((t) => (t ? `«${seq.items[t]}» comes right after «${seq.items[t - 1]}».` : `«${seq.items[t]}» comes first.`)).join(' ');
-        const box = feedbackBox(right === n, right === n ? 'Right, everything is in order' : right ? `${right} of ${n} in the right order` : 'Not quite', right === n ? '' : why);
+        const box = feedbackBox(right === n, right === n ? 'Correct, everything is in order' : right ? `${right} of ${n} in the right order` : 'Not quite', right === n ? '' : why);
         if (right < n) box.append(h('div', { class: 'seq-right' }, h('div', { class: 'small muted' }, 'The right order'), h('ol', { lang }, seq.items.map((t) => h('li', null, rich(t))))));
         fb.replaceChildren(box);
         pills.remove();
