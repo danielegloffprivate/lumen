@@ -64,10 +64,13 @@ export default {
 
       stage.replaceChildren(h('div', { class: 'stack fade-in' },
         h('div', { class: 'row spread small faint' }, h('span', null, ex.title || ''), h('span', null, exam ? 'Exam level' : '')),
-        h('div', { class: 'card', style: { fontSize: '1.08rem', lineHeight: 1.6 } }, rich(ex.text)),
-        ...inputs.map((x) => x.inp.el),
+        // Parts a), b), c) each start on a new line.
+        h('div', { class: 'card', style: { fontSize: '1.08rem', lineHeight: 1.6 } }, ex.text.split(/(?<=[.?!:)])\s+(?=[a-d]\) )/).map((t, k) => h('div', k ? { style: { marginTop: '.5rem' } } : null, rich(t)))),
+        h('div', { class: `stack ${inputs.length > 1 ? 'several' : ''}` }, inputs.map((x) => x.inp.el)),
         actions, fb, giveUp, sol,
         photoCheckButton(ui, () => ({ problem: ex.text, solution: `${ex.steps.join('\n')}\nAntwort: ${ex.answers.map(answerText).join(', ')}` }))));
+      // Several fields: the keys (√, π, …) belong to the one you are in.
+      inputs.forEach(({ inp }, k) => { inp.el.classList.toggle('active', !k); inp.el.addEventListener('focusin', () => inputs.forEach((y) => y.inp.el.classList.toggle('active', y.inp === inp))); });
       inputs[0]?.inp.focus();
 
       function check() {
@@ -101,7 +104,8 @@ export default {
         actions.remove(); giveUp.remove();
         fb.replaceChildren(feedback(ok, ok ? (tries === 1 && !hinted ? 'Correct! ✓' : 'Correct.') : 'Solution', null));
         sol.replaceChildren(h('div', { class: 'card stack' },
-          h('div', null, h('b', null, 'Answer: '), tex(ex.answers.map(answerText).join(',\\quad '))),
+          ex.answers.length > 1 ? h('div', null, h('b', null, 'Answers'), ex.answers.map((a) => h('div', { style: { marginTop: '.35rem' } }, tex(answerText(a)))))
+            : h('div', null, h('b', null, 'Answer: '), tex(answerText(ex.answers[0]))),
           ex.steps.length ? h('ol', { class: 'steps' }, ex.steps.map((s) => h('li', null, rich(s)))) : null),
         h('div', { class: 'btn-row', style: { marginTop: '.8rem' } },
           attempted >= MAX_PROBLEMS || secure && streak >= STREAK_GOAL + 2

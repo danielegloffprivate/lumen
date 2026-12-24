@@ -623,3 +623,9 @@ body::before {
 .plan-warn { color: var(--warn); }
 .plan-choice { margin: .9rem 0 1.3rem; }
 .plan-choice .seg { margin-top: .55rem; }
+
+/* Answer fields: long labels stand above the field; with several fields only the one in use shows its keys */
+.label-above { flex-wrap: wrap; }
+.label-above > .math-label { flex: 0 0 100%; min-width: 0; white-space: normal; }
+.several .math-input:not(.active) .math-keys { display: none; }
+.several .math-preview:empty { min-height: 0; }

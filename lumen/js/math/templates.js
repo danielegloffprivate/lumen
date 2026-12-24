@@ -14,7 +14,7 @@
 // Placeholders: {name} value · {name:+} "+ 3"/"- 3" · {name:c} coefficient (1→"", -1→"-") ·
 // {name:c+} signed coefficient ("+ ", "- 3") · {name:frac} fraction · {name:.2} 2 decimals · {=expr} computed.
 import { localDecimals, isGerman } from './decimals.js';
-import { calc, holds, fmt, parse, evaluate } from './expr.js';
+import { calc, holds, fmt, parse, evaluate, toFraction } from './expr.js';
 
 const r = (min, max, step) => {
   const n = Math.floor((max - min) / step + 1e-9) + 1;
@@ -98,8 +98,26 @@ export const usableTemplates = (lb) => (lb?.math?.templates || []).filter((t) =>
 
 /** How to show the correct answer. */
 export const answerText = (a) => (a.de ? localDecimals(answerTex(a), true) : answerTex(a));
+// Labels are formulas ("x_1", "f'(x)") or words, often with the part in front ("b) Zeit in s"): words stay text.
+function labelTex(label) {
+  const [, part, name] = /^([a-z]\)\s*)?(.*)$/s.exec(label);
+  const words = !/\\/.test(name) && /[a-zäöü]{3,}|\s\S*[a-zäöü]|[A-Z]{2}|[A-Z][a-z]?\d/i.test(name.replace(/\b(sin|cos|tan|log|lim)\b/g, ''));
+  return (part ? `\\text{${part.trim()} }` : '') + (words ? wordsTex(name) : name);
+}
+// Words with a unit such as "p in 10^-30 C·m" or "I in kg·m²".
+const UNIT_TEX = { '·': '\\cdot ', '°': '^\\circ ', '^': '\\wedge ' };
+const wordsTex = (s) => (s.replace(/[²³]+/g, (m) => `^${[...m].map((c) => (c === '²' ? 2 : 3)).join('')}`).match(/\^-?\w+|[·°^]|[^·°^\s]*\s+|[^·°^\s]+/g) || []).map((w) => (/^\^./.test(w) ? `^{${w.slice(1)}}` : UNIT_TEX[w]
+  || `\\text{${w.replace(/[_{}$%#&]/g, '\\$&')}}${/\s$/.test(w) ? '\\allowbreak ' : ''}`)).join(''); // a long label may break between words
+// A simple fraction stays exact (with its decimal value), everything else is a decimal number.
+function valueTex(v) {
+  const short = fmt(v), exact = Math.abs(parseFloat(short) - v) <= 1e-9 * Math.max(1, Math.abs(v));
+  const f = Math.abs(v - Math.round(v)) < 1e-9 ? null : toFraction(v, 100);
+  if (!f) return [exact ? '=' : '\\approx', short];
+  return ['=', `${fmt(v, { frac: true })}${exact && short.length < 7 ? ` = ${short}` : ` \\approx ${fmt(v, { decimals: 4 })}`}`];
+}
 function answerTex(a) {
-  if (a.kind === 'number') return `${a.label ? `${a.label} = ` : ''}${fmt(a.value, { frac: true })}`;
-  if (a.kind === 'set') return `${a.label ? `${a.label} \\in ` : ''}\\{${a.values.map((v) => fmt(v, { frac: true })).join(';\\ ')}\\}`;
-  return a.display || '';
+  if (a.kind === 'number') { const [sign, v] = valueTex(a.value); return a.label ? `${labelTex(a.label)} ${/[≥≤<>]\s*$/.test(a.label) && sign === '=' ? '' : sign} ${v}` : `${sign === '=' ? '' : `${sign} `}${v}`; }
+  if (a.kind === 'set') return `${a.label ? `${labelTex(a.label)} \\in ` : ''}\\{${a.values.map((v) => (toFraction(v, 100) ? fmt(v, { frac: true }) : fmt(v))).join(';\\ ')}\\}`;
+  const part = /^[a-z]\)/.exec(a.label || '')?.[0], display = (a.display || '').replace(/^\$|\$$/g, '');
+  return `${part && !display.startsWith(part) ? `\\text{${part} }` : ''}${display}`;
 }

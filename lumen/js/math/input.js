@@ -3,6 +3,12 @@ import { h } from '../core/ui.js';
 import { parse, readExpr, toTex, splitAnswer } from './expr.js';
 import { tex } from './render.js';
 
+// "a) x_1 =": the part in front stays text, the rest is a formula; labels with words stay as they are.
+function partLabel(label) {
+  const [, part, name] = /^([a-z]\)\s*)?(.*)$/s.exec(label);
+  return [part || null, /\\/.test(name) || !/[a-zäöü]{3,}/i.test(name) ? tex(name.replace('∈', '\\in')) : name];
+}
+
 export function mathInput({ kind = 'number', vars = ['x'], names = null, pi = true, many = false, label = '', placeholder, onSubmit } = {}) {
   const input = h('input', {
     class: 'input math-field', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: false,
@@ -47,7 +53,7 @@ export function mathInput({ kind = 'number', vars = ['x'], names = null, pi = tr
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); onSubmit?.(input.value); } });
 
   const wrap = h('div', { class: 'math-input' },
-    h('div', { class: 'row', style: { gap: '.5rem' } }, label ? h('span', { class: 'math-label' }, /[\\^_{}]/.test(label) ? tex(label.replace('∈', '\\in')) : label) : null, input), // labels may be LaTeX (\varphi_{n})
+    h('div', { class: `row ${label.length > 14 && !/\\/.test(label) ? 'label-above' : ''}`, style: { gap: '.5rem' } }, label ? h('span', { class: 'math-label' }, /[\\^_{}]/.test(label) ? partLabel(label) : label) : null, input), // labels may be LaTeX (\varphi_{n})
     preview, pad);
   return {
     el: wrap,

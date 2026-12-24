@@ -1,13 +1,16 @@
 // A small, safe math expression engine (no eval): parse → evaluate → LaTeX, plus answer checking.
 // Understands what students type: 2x^2-3x+1, 3(x+1), sqrt(2)/2, √2, π, 0,5 (decimal comma), x², |x|, 5!, sin(x), ln(x)…
 
+/** Rounding as in school: a half goes away from zero (-2.875 → -2.88), also when the computer stores 1.575 as 1.57499…. */
+export const roundTo = (x, d = 0) => { const y = Math.abs(x) * 10 ** d; return (Math.sign(x) * Math.round(y + 1e-9 * Math.max(1, y / 1e4))) / 10 ** d || 0; };
+
 const FUNCS = {
   sin: Math.sin, cos: Math.cos, tan: Math.tan, asin: Math.asin, acos: Math.acos, atan: Math.atan,
   arcsin: Math.asin, arccos: Math.acos, arctan: Math.atan, sinh: Math.sinh, cosh: Math.cosh, tanh: Math.tanh,
   sqrt: Math.sqrt, exp: Math.exp, ln: Math.log, lg: Math.log10, abs: Math.abs,
   log: (x, b) => (b === undefined ? Math.log10(x) : Math.log(x) / Math.log(b)),
   root: (x, n) => (n % 2 === 1 && x < 0 ? -Math.pow(-x, 1 / n) : Math.pow(x, 1 / n)),
-  round: (x, d = 0) => Math.round(x * 10 ** d) / 10 ** d, floor: Math.floor, ceil: Math.ceil,
+  round: (x, d = 0) => roundTo(x, d), floor: Math.floor, ceil: Math.ceil,
   min: Math.min, max: Math.max, sign: Math.sign,
   isint: (x) => (Math.abs(x - Math.round(x)) < 1e-9 ? 1 : 0),
   gcd: (a, b) => { a = Math.abs(Math.round(a)); b = Math.abs(Math.round(b)); while (b) [a, b] = [b, a % b]; return a; },
@@ -249,8 +252,10 @@ export function numbersMatch(userSrc, userVal, expected) {
   // Relative tolerance, also for tiny answers (10^-12 mol/l must not accept 0).
   if (diff <= (mag ? 1e-9 * mag : 1e-12)) return true;
   const d = decimalsOf(userSrc);
+  // 37 for 37.00 and 0.2 for 0.20: the zeros at the end may be left out.
+  if (d < 2 && userVal !== 0 && /^\s*-?\d+([.,]\d)?\s*$/.test(String(userSrc)) && Math.abs(roundTo(expected, 2) - userVal) < 1e-9) return true;
   if (d > 0 && /^\s*-?\d+[.,]\d+\s*$/.test(String(userSrc))) {
-    const rounded = Math.round(expected * 10 ** d) / 10 ** d;
+    const rounded = roundTo(expected, d);
     // Correctly rounded counts — but 1 decimal only if that's still within 1 % (0.3 for 1/3 is not enough),
     // and never when rounding wipes the answer out (0.00 for 0.0004).
     if (Math.abs(rounded - userVal) < 10 ** -(d + 3) && (rounded !== 0 || !mag) && (d >= 2 || diff <= 0.01 * mag)) return true;
@@ -315,7 +320,7 @@ export function fmt(v, { frac = false, decimals = null } = {}) {
     const f = toFraction(v);
     if (f) return `${f[0] < 0 ? '-' : ''}\\frac{${Math.abs(f[0])}}{${f[1]}}`;
   }
-  if (decimals != null) return String(Math.round(v * 10 ** decimals) / 10 ** decimals);
+  if (decimals != null) return String(roundTo(v, decimals));
   return String(parseFloat(v.toPrecision(6)));
 }
 
