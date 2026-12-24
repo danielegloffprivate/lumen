@@ -39,6 +39,7 @@ export default async function storyView(root, { id }) {
   /* ---- where you are: the draft ----
      { i, replay, intro: seen, shown: parts of the text, wrong: [options tried], solved, tasks: { list, k },
        over: its last answer is given, right, max: this scene's score, sum: { right, max } of the story, log: this scene's entry in the study log,
+       told: the expedition's words you have read,
        round: { kind: 'opening' | 'end', list, k, score, max, again: [keys] } } */
   const draftKey = `story:${id}`;
   const freshScene = () => ({ shown: 1, wrong: [], solved: false, over: false, tasks: null, right: 0, max: 0, log: null });
@@ -68,13 +69,14 @@ export default async function storyView(root, { id }) {
   const stage = h('div');
   root.append(head, stage);
   let lead = mega ? takeLead() : null; // the expedition's words, above the first thing you do
+  if (lead && d.told === lead.textContent && (d.intro || i)) lead = null; // read already, before you left
 
   function show(body, focus) {
     stage.replaceChildren(body);
     window.scrollTo({ top: 0 });
     focusOn(focus || body.querySelector('h1, h2, .section-title'));
   }
-  const takeOnce = () => { const l = lead; lead = null; return l; };
+  const takeOnce = () => { const l = lead; lead = null; if (l) d.told = l.textContent; return l; };
 
   // How much of the current scene is done: its text parts, the question, the tasks.
   function setProgress() {

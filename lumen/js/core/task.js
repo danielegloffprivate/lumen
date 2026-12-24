@@ -158,7 +158,8 @@ export function taskCard(t, { kicker, nextLabel = 'Next', lang, onNext, onAnswer
   if (t.type === 'gap') {
     const [before, after = ''] = t.prompt.split('___');
     const blank = h('span', { class: 'blank' }, '?');
-    question = [rich(before), blank, rich(after)];
+    const stop = after.match(/^[.,;:!?)»]*/)[0]; // the full stop never stands alone on the next line
+    question = [rich(before), h('span', { class: 'nowrap' }, blank, stop), rich(after.slice(stop.length))];
     fillIn = () => { blank.textContent = t.answers[0]; blank.style.color = 'var(--good)'; };
   }
   return h('div', { class: 'stack fade-in' },
