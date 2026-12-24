@@ -571,18 +571,7 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 .calc-key.equals { grid-column: span 2; background: var(--accent); color: var(--accent-ink); font-size: min(var(--t-xl), 26px); font-weight: var(--w-head); }
 .calc-key[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
 .calc-key:active { filter: brightness(1.25); }
-/* Low screens: the line above the keys gets smaller, so more of the exercise stays in view */
-@media (max-height: 700px) { .calc-screen { height: 76px; } }
-/* Turned sideways: line on the left, keys on the right; the head with X is always on the screen */
-@media (orientation: landscape) and (max-height: 520px) {
-  .calc:not([hidden]) {
-    --key: min(44px, (100dvh - var(--safe-t) - var(--safe-b) - 4rem) / 6);
-    display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 2fr) minmax(0, 3fr); gap: 0 var(--s3);
-    width: min(100%, 860px); margin-left: calc(-.5 * min(100%, 860px)); padding-inline: max(var(--s2), env(safe-area-inset-left, 0px)) max(var(--s2), env(safe-area-inset-right, 0px));
-  }
-  .calc-screen { height: auto; min-height: 0; margin: 0; }
-  .calc-pad { grid-area: 1 / 2 / 3 / 3; }
-}
+/* Low and wide screens: see the part of the calculator below */
 
 /* ==== 17. Edit Mega Story: filled = the path (fixed), hollow = repetition (varies) ==== */
 .plan-top { margin-bottom: var(--s5); }
