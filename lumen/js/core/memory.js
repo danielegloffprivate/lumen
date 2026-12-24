@@ -10,15 +10,16 @@
 //
 // Not everything comes back, or the pile would grow without end: a question you get right the first time joins only
 // while its block has few waiting (PER_BLOCK). Mistakes always join. item = { box, n, wrong, last, ok, due, flag,
-// guess, fixed: when a mistake was put right on a later day, stuck: when it reached the two-week box }.
+// guess, fixed: when a mistake was put right on a later day, stuck: when it had been right three times, days apart }.
 import { db } from './db.js';
 import { getBlock, getActivity, dayKey, addDays, DAY_STARTS, hiddenIds, progressMap } from './store.js';
 import { sample, shuffle } from './ui.js';
+import { wrongOptions } from '../games/gaps.js';
 
 const DAY = 864e5;
 export const INTERVALS = [1, 3, 7, 14, 30, 60]; // days until a question comes back, per box
 const PER_BLOCK = 8;  // questions of one block that wait at the same time, not counting mistakes
-const STUCK_BOX = 3;  // remembered over two weeks: it stuck
+const STUCK_BOX = 3;  // right three times with days between: it stuck
 /** The start of the study day n days after the one `t` belongs to. */
 const dayStart = (t, n) => new Date(`${addDays(dayKey(new Date(t)), n)}T00:00:00`).setHours(DAY_STARTS);
 
@@ -35,8 +36,7 @@ export const practiceOf = (lb) => (lb?.story?.scenes || []).flatMap((sc, scene) 
 
 /** The answer of a gap (first) and up to three wrong words from the same block, or null if there are too few. */
 export function gapOptions(lb, c) {
-  const pool = [...new Set([...(lb.cloze || []).map((x) => x.answer), ...(lb.terms || []).map((t) => t.term)])];
-  const wrong = sample(pool.filter((x) => x.toLowerCase() !== c.answer.toLowerCase()), 3);
+  const wrong = wrongOptions(lb, c.answer);
   return wrong.length >= 2 ? [c.answer, ...wrong] : null;
 }
 

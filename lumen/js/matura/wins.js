@@ -35,7 +35,7 @@ export function countWins({ activity, prog, items, today, weeks = 8 }) {
 
 /**
  * { today, week, weeks: [… the last 8, oldest first], total }, each { blocks, stories, repaired, stuck, minutes }.
- * repaired: questions you once got wrong and later got right. stuck: questions you still knew more than a week later.
+ * repaired: questions you once got wrong and later got right. stuck: questions you knew three times, with days between.
  */
 export async function getWins(weeks) {
   const [activity, prog, items] = await Promise.all([getActivity(), progressMap(), allItems()]);
