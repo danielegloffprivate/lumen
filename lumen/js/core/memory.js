@@ -206,8 +206,9 @@ export async function missedItems(blockId, limit = 10) {
     .sort((a, b) => (items[b.key].flag === 'surprise') - (items[a.key].flag === 'surprise') || items[b.key].last - items[a.key].last).slice(0, limit);
 }
 
-// Mistakes first: surprises, then the ones due today (yesterday's), then older ones. After them what is latest for its gap.
-const lateness = ({ s }, now) => (now - s.due) / DAY / INTERVALS[s.box || 0];
+// Mistakes first: surprises, then the ones due today (yesterday's), then older ones. After them the youngest: they are
+// forgotten the fastest. When more is due than a day can hold, the ones you have known for weeks are the ones that wait.
+const youngFirst = (a, b) => (a.s.box || 0) - (b.s.box || 0) || a.s.due - b.s.due;
 const mistakesFirst = (now) => (a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise')
   || (now - b.s.due < DAY) - (now - a.s.due < DAY) || a.s.due - b.s.due;
 
@@ -219,7 +220,7 @@ export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], 
     for (const [key, s] of Object.entries(items)) if (s.due <= now) due.push({ blockId, key, s });
   }
   const missed = due.filter((d) => isMissed(d.s)).sort(mistakesFirst(now));
-  const rest = due.filter((d) => !isMissed(d.s)).sort((a, b) => lateness(b, now) - lateness(a, now));
+  const rest = due.filter((d) => !isMissed(d.s)).sort(youngFirst);
   const first = await resolve(missed, limit);
   return first.length < limit ? [...first, ...await resolve(rest, limit - first.length)] : first;
 }
