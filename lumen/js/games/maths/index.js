@@ -25,26 +25,24 @@ function has(id, lb) {
 function mount(load, root, ctx) {
   let gone = false,
     cleanup = null;
-  const start = () => {
-    const wait = h('p', { class: 'small muted', role: 'status' });
-    root.replaceChildren(wait);
-    // Only a slow connection gets to read this
-    const slow = setTimeout(() => wait.append('Loading the exercise …'), 400);
-    load()
-      .then((module) => {
-        if (gone) return;
-        root.replaceChildren();
-        cleanup = module.default.mount(root, ctx);
-      })
-      .catch((e) => {
-        console.warn(e);
-        if (gone) return;
-        const again = h('button', { class: 'btn primary', onclick: start }, 'Try again');
-        root.replaceChildren(empty('offline', 'This exercise could not be loaded', 'Check your connection and try again.', again));
-      })
-      .finally(() => clearTimeout(slow));
-  };
-  start();
+  const wait = h('p', { class: 'small muted', role: 'status' });
+  root.replaceChildren(wait);
+  // Only a slow connection gets to read this
+  const slow = setTimeout(() => wait.append('Loading the exercise …'), 400);
+  load()
+    .then((module) => {
+      if (gone) return;
+      root.replaceChildren();
+      cleanup = module.default.mount(root, ctx);
+    })
+    .catch((e) => {
+      console.warn(e);
+      if (gone) return;
+      // The browser remembers a failed import, so only a reload tries again; the address leads back here.
+      const again = h('button', { class: 'btn primary', onclick: () => location.reload() }, 'Try again');
+      root.replaceChildren(empty('offline', 'This exercise could not be loaded', 'Check your connection and try again.', again));
+    })
+    .finally(() => clearTimeout(slow));
   return () => {
     gone = true;
     cleanup?.();
