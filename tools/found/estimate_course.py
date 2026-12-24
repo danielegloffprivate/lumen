@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2] / "lumen" / "js" / "data"
 WORDS_PER_MIN, CHALLENGE_MIN, QUESTION_MIN, EXERCISE_MIN, SECURE_MIN = 120, 0.6, 0.6, 2.5, 8
+PRACTICE_MIN = 0.4
 DIFFICULTY = {1: 0.7, 2: 0.85, 3: 1, 4: 1.25, 5: 1.5}
 REVIEW = 1.4
 
@@ -20,17 +21,19 @@ def block_minutes(b, level):
     w = words(intro.get("hook") or (b.get("overview") or [""])[0]) + words(intro.get("why"))
     w += sum(words(g) for g in (intro.get("goals") or (b.get("keyPoints") or [])[:3]))
     w += words(((b.get("examples") or [{}])[0] or {}).get("example")) + words(st.get("setting"))
-    ch = 0
+    ch = pr = 0
     for sc in st.get("scenes") or []:
         w += sum(words(n) for n in sc.get("narration") or [])
         c = sc.get("challenge")
+        if sc.get("practice"):
+            pr += len(sc["practice"]) + 1
         if c:
             ch += 1
             w += words(c.get("prompt")) + sum(words(o) for o in c.get("options") or [])
     secure = bool(((b.get("math") or {}).get("templates")))
     q = sum(min(n, len(b.get(k) or [])) for k, n in (("exam", 10), ("quiz", 2), ("facts", 2), ("cloze", 2)))
     d = DIFFICULTY.get(int(round(level or 3)), 1)
-    story = max(3, w / WORDS_PER_MIN + ch * CHALLENGE_MIN) * d
+    story = max(3, w / WORDS_PER_MIN + ch * CHALLENGE_MIN + pr * PRACTICE_MIN) * d
     exam = max(3, q * QUESTION_MIN + (4 * EXERCISE_MIN if secure else 0)) * d
     return (story + exam + (SECURE_MIN * d if secure else 0)) * REVIEW
 

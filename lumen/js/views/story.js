@@ -1,8 +1,8 @@
 // The main progression: a scene-by-scene story with a decision at the end of each scene.
 // Progress is saved after every scene, so it's fine to stop any time.
 import { icon } from '../core/icons.js';
-import { h, dots, rich, feedback, shuffleOptions, vibrate, toast } from '../core/ui.js';
-import { getBlock, getProgress, updateProgress, logActivity } from '../core/store.js';
+import { h, dots, rich, feedback, shuffleOptions, shuffle, vibrate, toast } from '../core/ui.js';
+import { getBlock, getBlocks, getProgress, updateProgress, logActivity } from '../core/store.js';
 import { go, query } from '../core/router.js';
 import { mathInput } from '../math/input.js';
 import { figureEl } from './figure.js';
@@ -11,7 +11,8 @@ import { stepDone, getReplay, setReplay } from '../matura/mega.js';
 import { takeLead } from './common.js';
 import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 import { localDecimals, isGerman } from '../math/decimals.js';
-import { recordAnswer, keyFor } from '../core/memory.js';
+import { recordAnswer, keyFor, getMem, practiceOf } from '../core/memory.js';
+import { taskCard } from '../core/task.js';
 import { workedExampleCard, symbolCard } from './examples.js';
 import { tex } from '../math/render.js';
 
@@ -27,6 +28,8 @@ export default async function storyView(root, { id }) {
   const replay = p.storyDone;
   let sceneStart = Date.now();
   let firstTry = true;
+  let right = 0, tasks = 0; // practice in this scene
+  const recall = await recaller(lb);
   // Mega Story episode: play a few scenes, then hand back to the campaign.
   const mega = query().get('mega') === '1';
   const episodeScenes = mega ? parseInt(query().get('scenes'), 10) || 0 : 0;
@@ -116,8 +119,9 @@ export default async function storyView(root, { id }) {
     window.scrollTo({ top: 0 });
     sceneStart = Date.now();
     firstTry = true;
+    right = tasks = 0;
 
-    if (!sc.challenge) { body.append(h('button', { class: 'btn primary block', onclick: advance }, 'Continue')); return; }
+    if (!sc.challenge) { body.append(h('button', { class: 'btn primary block', onclick: practise }, 'Continue')); return; }
 
     if (sc.challenge.exercise) {
       // A real exercise: type the answer, checked automatically.
@@ -142,7 +146,7 @@ export default async function storyView(root, { id }) {
           let answerTex = ex.exprs.map((e) => { try { return toTex(parse(e, { decimalComma: false })); } catch { return e; } }).join(';\\ ');
           if (isGerman(sc.narration.join(' '))) answerTex = localDecimals(answerTex, true);
           fb.replaceChildren(feedback(r.ok, r.ok ? 'Right!' : 'Not this time — here’s the answer:', `${r.ok ? '' : `$${answerTex}$ — `}${sc.challenge.explain}`),
-            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: advance }, i + 1 < scenes.length ? 'Next scene' : 'Finish story'));
+            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: practise }, nextLabel()));
         } else {
           firstTry = false;
           vibrate([30, 40, 30]);
@@ -170,7 +174,7 @@ export default async function storyView(root, { id }) {
           btn.classList.add('right', 'pop'); vibrate(15);
           opts.querySelectorAll('button').forEach((b) => { b.disabled = true; });
           fb.replaceChildren(feedback(true, 'Right!', sc.challenge.explain),
-            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: advance }, i + 1 < scenes.length ? 'Next scene' : 'Finish story'));
+            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: practise }, nextLabel()));
           fb.lastChild.focus();
         } else {
           firstTry = false;
@@ -184,10 +188,76 @@ export default async function storyView(root, { id }) {
     body.append(box);
   }
 
+  const nextLabel = () => (scenes[i].practice?.length ? 'Practise it' : i + 1 < scenes.length ? 'Next scene' : 'Finish story');
+
+  // After the scene's own question: its practice tasks, without the text in view, and one question from earlier.
+  function practise() {
+    const list = (scenes[i].practice || []).map((task) => ({ task, key: keyFor('p', task.prompt), blockId: id, scene: i }));
+    const old = recall.earlier(i);
+    if (old) list.push(old);
+    let k = 0;
+    const show = () => {
+      if (k >= list.length) return advance();
+      const x = list[k++];
+      askTask(x, {
+        kicker: x === old ? `Do you still know? ${x.from}` : `Practice ${k} of ${scenes[i].practice.length}`,
+        nextLabel: k < list.length ? 'Next' : i + 1 < scenes.length ? 'Next scene' : 'Finish story',
+        onNext: show,
+        onResult: (ok, change) => { if (!change) tasks++; if (ok) right++; },
+      });
+    };
+    show();
+  }
+
+  function askTask(x, { kicker, nextLabel: label, onNext, onResult }) {
+    const sc = x.blockId === id ? scenes[x.scene] : null;
+    let looked = false, answered = false;
+    const text = sc ? h('details', { class: 'card', ontoggle: () => { looked = true; } },
+      h('summary', { class: 'small muted' }, 'Read the scene again'),
+      h('div', { class: 'narration', style: { marginTop: '.8rem' } }, sc.narration.map((t) => h('p', null, rich(t)))),
+      drawings.filter((d) => d.scene === x.scene).map(drawingEl)) : null;
+    stage.replaceChildren(h('div', { class: 'stack' },
+      mega ? takeLead() : null,
+      taskCard(x.task, { kicker, nextLabel: label, onNext, onAnswer: ({ ok, sure }) => {
+        recordAnswer({ blockId: x.blockId, key: x.key, ok, sure: looked ? false : sure });
+        recall.answered(x.key, ok);
+        onResult?.(ok, answered);
+        answered = true;
+      } }),
+      text));
+    window.scrollTo({ top: 0 });
+  }
+
+  // The end of a story: questions from all its scenes, first the ones you got wrong. A wrong one comes back once.
+  function recallRound(done) {
+    const list = recall.round();
+    if (list.length < 3) return done();
+    const startedAt = Date.now(), max = list.length, again2 = new Set();
+    let k = 0, score = 0;
+    const show = async () => {
+      if (k >= list.length) {
+        await logActivity({ type: 'echo', ms: Date.now() - startedAt, score, max, blockId: id, topicId: lb.topicId });
+        return done(score, max);
+      }
+      const x = list[k++];
+      const second = again2.has(x.key);
+      askTask(x, {
+        kicker: second ? 'Once more' : `Recall round: ${k} of ${max}`,
+        nextLabel: 'Next',
+        onNext: () => show(),
+        onResult: (ok) => {
+          if (second) return;
+          if (ok) { score++; const j = list.lastIndexOf(x); if (j >= k) list.splice(j, 1); again2.delete(x.key); } else { list.push(x); again2.add(x.key); }
+        },
+      });
+    };
+    show();
+  }
+
   async function advance() {
     const hadChallenge = !!scenes[i].challenge;
     i++;
-    await logActivity({ type: 'scene', ms: Date.now() - sceneStart, score: hadChallenge && firstTry ? 1 : 0, max: hadChallenge ? 1 : 0, blockId: id, topicId: lb.topicId });
+    await logActivity({ type: 'scene', ms: Date.now() - sceneStart, score: right + (hadChallenge && firstTry ? 1 : 0), max: tasks + (hadChallenge ? 1 : 0), blockId: id, topicId: lb.topicId });
     if (!replay) {
       await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i); pp.lastPlayed = Date.now(); });
     }
@@ -217,10 +287,16 @@ export default async function storyView(root, { id }) {
     if (!replay) {
       await updateProgress(id, (pp) => { pp.storyDone = true; });
       await logActivity({ type: 'story', ms: 0, blockId: id, topicId: lb.topicId });
-      toast('Story done · block exam unlocked', 'good');
     }
+    recallRound((score, max) => finale(score, max));
+  }
+
+  function finale(score, max) {
+    if (!replay) toast('Story done · block exam unlocked', 'good');
+    window.scrollTo({ top: 0 });
     stage.replaceChildren(h('div', { class: 'fade-in stack' },
       h('h1', { class: 'center' }, 'Story complete'),
+      max ? h('p', { class: 'center muted' }, `${score} of ${max} remembered in the recall round.${score < max ? ' The others come back tomorrow.' : ''}`) : null,
       lb.story.ending ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.ending))) : null,
       h('div', { class: 'card' }, h('div', { class: 'section-title' }, 'Remember'), h('ul', { class: 'keypoints' }, lb.keyPoints.map((k) => h('li', null, rich(k))))),
       mega ? h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story') : null,
@@ -230,4 +306,30 @@ export default async function storyView(root, { id }) {
 
   // Every block opens with its introduction; from later scenes it is one tap away (and on the block page: ?intro=1).
   if (i === 0 || query().get('intro') === '1') showIntro(); else showScene();
+}
+
+/** Picks what to ask again: wrong answers first, then what you haven't been asked for the longest time. */
+async function recaller(lb) {
+  const mem = (await getMem(lb.id)).items;
+  const all = practiceOf(lb).map((x) => ({ ...x, blockId: lb.id, from: `From scene ${x.scene + 1}` }));
+  const missed = new Set(all.filter((x) => mem[x.key]?.ok === false).map((x) => x.key));
+  const last = new Map(all.map((x) => [x.key, mem[x.key]?.last || 0]));
+  const asked = new Map(); // key → how often it was repeated in this sitting
+  const order = (list) => shuffle(list).sort((a, b) => missed.has(b.key) - missed.has(a.key) || (asked.get(a.key) || 0) - (asked.get(b.key) || 0) || last.get(a.key) - last.get(b.key));
+  const take = (x) => { if (x) asked.set(x.key, (asked.get(x.key) || 0) + 1); return x || null; };
+
+  // The first scene has nothing earlier: ask about the block before it, if you have done its story.
+  let before = null;
+  const row = await getBlocks(lb.topicId);
+  const prev = row[row.findIndex((b) => b.id === lb.id) - 1];
+  if (prev && (await getProgress(prev.id)).storyDone) {
+    const m = (await getMem(prev.id)).items;
+    before = shuffle(practiceOf(prev)).sort((a, b) => (m[b.key]?.ok === false) - (m[a.key]?.ok === false) || (m[a.key]?.last || 0) - (m[b.key]?.last || 0))[0];
+    if (before) before = { ...before, blockId: prev.id, from: `From “${prev.title}”` };
+  }
+  return {
+    earlier: (scene) => (scene === 0 ? before : take(order(all.filter((x) => x.scene < scene))[0])),
+    round: (n = 5) => order(all).slice(0, n),
+    answered: (key, ok) => { if (ok) missed.delete(key); else missed.add(key); last.set(key, Date.now()); },
+  };
 }

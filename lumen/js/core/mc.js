@@ -1,6 +1,7 @@
 // One multiple-choice question with a CONFIDENCE TAP: pick an answer, then say "Sure" or "Guessing"
 // before you see whether it was right. Being wrong while sure is the best moment to learn (hypercorrection),
 // so those mistakes are called out and come back first.
+import { taskCard } from './task.js';
 import { h, rich, feedback, shuffleOptions, vibrate } from './ui.js';
 
 const MSG = {
@@ -16,6 +17,7 @@ const MSG = {
  * @returns element
  */
 export function mcCard(q, { confidence = true, onAnswer, nextLabel = 'Next', onNext, kicker } = {}) {
+  if (q.task) return taskCard(q.task, { onAnswer, nextLabel, onNext, kicker }); // a typed task
   const { options, answer } = shuffleOptions(q.options, q.answer);
   let picked = -1, locked = false;
   const fb = h('div');

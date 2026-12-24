@@ -40,6 +40,7 @@ const SHELL = [
   './js/core/sidebar.js',
   './js/core/speech.js',
   './js/core/store.js',
+  './js/core/task.js',
   './js/core/ui.js',
   './js/core/update.js',
   './js/core/usage.js',

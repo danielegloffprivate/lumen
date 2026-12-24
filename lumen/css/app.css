@@ -265,8 +265,8 @@ textarea.input { min-height: 160px; resize: vertical; line-height: 1.5; }
 .katex { color: inherit; }
 .math-input { display: flex; flex-direction: column; gap: .45rem; }
 .math-field { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 1.05rem; }
-.math-input.ok .math-field { border-color: var(--good); }
-.math-input.bad .math-field { border-color: var(--bad); }
+.input.ok, .math-input.ok .math-field { border-color: var(--good); }
+.input.bad, .math-input.bad .math-field { border-color: var(--bad); }
 .math-label { font-weight: 650; white-space: nowrap; }
 .math-preview { min-height: 1.6em; color: var(--muted); padding-left: .2rem; overflow-x: auto; }
 .math-keys { display: flex; flex-wrap: wrap; gap: .35rem; }

@@ -14,6 +14,7 @@ import { blockDone, needsSecure, dayKey } from '../core/store.js';
 
 export const WORDS_PER_MIN = 120;
 export const CHALLENGE_MIN = 0.6;   // per story challenge, on top of reading it
+export const PRACTICE_MIN = 0.4;    // per practice task of a scene, and the question from earlier that follows them
 export const QUESTION_MIN = 0.6;    // per multiple-choice / true-false / cloze question in the block exam
 export const EXERCISE_MIN = 2.5;    // per generated exercise in the block exam (maths blocks get 4)
 export const SECURE_MIN = 8;        // exercise trainer: 3 in a row
@@ -29,15 +30,16 @@ export function blockParts(lb) {
   let w = words(intro.hook || lb.overview?.[0]) + words(intro.why)
     + (intro.goals?.length ? intro.goals : (lb.keyPoints || []).slice(0, 3)).reduce((s, g) => s + words(g), 0)
     + words(lb.examples?.[0]?.example) + words(st.setting);
-  let challenges = 0;
+  let challenges = 0, practice = 0;
   for (const sc of st.scenes || []) {
     w += (sc.narration || []).reduce((s, n) => s + words(n), 0);
+    if (sc.practice?.length) practice += sc.practice.length + 1;
     if (sc.challenge) { challenges++; w += words(sc.challenge.prompt) + (sc.challenge.options || []).reduce((s, o) => s + words(o), 0); }
   }
   const secure = needsSecure(lb);
   const questions = Math.min(10, lb.exam?.length || 0) + Math.min(2, lb.quiz?.length || 0) + Math.min(2, lb.facts?.length || 0) + Math.min(2, lb.cloze?.length || 0);
   const diff = DIFFICULTY[Math.round(lb.effort?.difficulty || 3)] || 1;
-  const story = Math.max(3, w / WORDS_PER_MIN + challenges * CHALLENGE_MIN) * diff;
+  const story = Math.max(3, w / WORDS_PER_MIN + challenges * CHALLENGE_MIN + practice * PRACTICE_MIN) * diff;
   const exam = Math.max(3, questions * QUESTION_MIN + (secure ? 4 * EXERCISE_MIN : 0)) * diff;
   const sec = secure ? SECURE_MIN * diff : 0;
   return { story, exam, secure: sec, total: story + exam + sec };

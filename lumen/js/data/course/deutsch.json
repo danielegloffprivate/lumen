@@ -5,28 +5,28 @@
   "deutsch-01": {
    "level": 1,
    "after": [],
-   "minutes": 12,
+   "minutes": 28,
    "intro": "Mira unrolls a blank sheet at the Library's door. \"We begin with your own voice,\" she says. Pim clears his throat, far too loudly.",
    "outro": "The first corner of the map darkens with ink. Pim grins: \"Echoes carry far in here.\""
   },
   "deutsch-02": {
    "level": 1,
    "after": [],
-   "minutes": 13,
+   "minutes": 26,
    "intro": "Pim trips over a stack of letters by the entrance. Mira picks one up, reads it twice, and points you to the first writing desk.",
    "outro": "Mira inks a narrow corridor onto the map. Somewhere deeper, a quill scratches on its own."
   },
   "deutsch-03": {
    "level": 2,
    "after": [],
-   "minutes": 53,
+   "minutes": 105,
    "intro": "Beneath the reading hall lie the Library's foundations. Mira lowers a lantern. \"Everything up there stands on this,\" she says quietly.",
    "outro": "The foundations appear on the map in firm lines. Pim stamps the floor, satisfied it holds."
   },
   "deutsch-04": {
    "level": 2,
    "after": [],
-   "minutes": 15,
+   "minutes": 30,
    "intro": "A gallery of shelves stretches further than the lantern reaches. Pim whistles. Mira only says: \"Choose carefully. Each one fits a different room.\"",
    "outro": "Mira shades the long gallery onto the map. Pim pockets a word he likes, just in case."
   },
@@ -35,7 +35,7 @@
    "after": [
     "deutsch-02"
    ],
-   "minutes": 12,
+   "minutes": 23,
    "intro": "In a quiet alcove sit heavy volumes chained to a desk. \"Even I ask them,\" Mira admits. Pim tries to lift one and fails.",
    "outro": "A small alcove is inked in. Pim promises to visit it again, sooner than he admits."
   },
@@ -45,7 +45,7 @@
     "deutsch-03",
     "deutsch-04"
    ],
-   "minutes": 18,
+   "minutes": 45,
    "intro": "A room full of mirrors. Every sentence you speak here comes back to you, slightly changed. Mira watches you listen.",
    "outro": "The mirror room takes its place on the map. Mira nods once; that is high praise from her."
   },
@@ -55,7 +55,7 @@
     "deutsch-02",
     "deutsch-03"
    ],
-   "minutes": 15,
+   "minutes": 30,
    "intro": "Mira hands you a blank page and a ruler. \"Before the long halls,\" she says, \"learn to build a single room.\"",
    "outro": "A neat, square chamber appears on the map. Pim admires its corners a little too long."
   },
@@ -64,7 +64,7 @@
    "after": [
     "deutsch-08"
    ],
-   "minutes": 18,
+   "minutes": 33,
    "intro": "A red thread runs along the floor into the dark stacks. Pim wants to cut it. Mira stops his hand. \"Follow it instead.\"",
    "outro": "The thread is drawn onto the map, winding but unbroken. Pim finally lets go of it."
   },
@@ -73,7 +73,7 @@
    "after": [
     "deutsch-08"
    ],
-   "minutes": 18,
+   "minutes": 38,
    "intro": "Doors of different shapes line the next hallway. Pim asks which one is right. Mira smiles. \"That depends on what you carry.\"",
    "outro": "Every door in the hallway is now inked. Mira leaves one sketched lightly, for later."
   },
@@ -82,7 +82,7 @@
    "after": [
     "deutsch-07"
    ],
-   "minutes": 18,
+   "minutes": 32,
    "intro": "In a hall of echoes, two voices argue behind a curtain. Mira gestures: \"Listen first. Then build something they cannot knock down.\"",
    "outro": "A pillar rises on the map where the hall stood. Pim leans on it; it does not move."
   },
@@ -91,7 +91,7 @@
    "after": [
     "deutsch-10"
    ],
-   "minutes": 23,
+   "minutes": 46,
    "intro": "Scales hang from the ceiling of the next chamber, swaying gently. Pim pokes one. Mira says nothing, only waits for you.",
    "outro": "The scales come to rest on the map. Somewhere above, a new staircase creaks into view."
   },
@@ -101,7 +101,7 @@
     "deutsch-09",
     "deutsch-23"
    ],
-   "minutes": 22,
+   "minutes": 44,
    "intro": "Mira spreads older maps beside her own. \"Some paths only make sense,\" she says, \"when you see where they once led.\"",
    "outro": "Thin lines connect old maps to the new one. Pim traces them with a careful finger."
   },
@@ -111,7 +111,7 @@
     "deutsch-04",
     "deutsch-09"
    ],
-   "minutes": 21,
+   "minutes": 45,
    "intro": "A tailor's room, oddly, in the middle of a library. Fabrics hang everywhere. Mira runs her hand along them, choosing.",
    "outro": "The tailor's room appears in fine ink. Pim leaves wearing something far too elegant."
   },
@@ -120,7 +120,7 @@
    "after": [
     "deutsch-01"
    ],
-   "minutes": 16,
+   "minutes": 28,
    "intro": "A small stage stands in an empty reading room. Pim pushes you gently towards it. \"I'll clap either way,\" he whispers.",
    "outro": "The stage is drawn onto the map. Pim's applause still echoes through the shelves."
   },
@@ -130,7 +130,7 @@
     "deutsch-01",
     "deutsch-04"
    ],
-   "minutes": 16,
+   "minutes": 31,
    "intro": "Travellers sit at a long table, each speaking differently. Mira takes a seat and gestures for you to join, and to listen.",
    "outro": "The long table finds its place on the map. One traveller raises a cup towards you."
   },
@@ -140,14 +140,14 @@
     "deutsch-14",
     "deutsch-15"
    ],
-   "minutes": 23,
+   "minutes": 46,
    "intro": "A robed figure steps out from the stacks and asks you a question. Then another. Pim hides behind Mira. Mira does not.",
    "outro": "The figure bows and fades back into the stacks. Mira marks the spot with a small star."
   },
   "deutsch-19": {
    "level": 2,
    "after": [],
-   "minutes": 33,
+   "minutes": 85,
    "intro": "Six lit windows glow high in the Library's tower. Mira looks up at them a long time. \"Those six will be yours to know,\" she says.",
    "outro": "Six small windows are inked into the tower on the map. Pim counts them twice, to be sure.",
    "prep": [
@@ -159,7 +159,7 @@
    "after": [
     "deutsch-19"
    ],
-   "minutes": 35,
+   "minutes": 68,
    "intro": "The six windows lead to six heavy books, untouched by any copyist. Pim offers to read the short parts. Mira shakes her head.",
    "outro": "Six bookmarks now rest in six books. Mira draws a tiny ribbon onto the map.",
    "prep": [
@@ -169,7 +169,7 @@
   "deutsch-24": {
    "level": 2,
    "after": [],
-   "minutes": 35,
+   "minutes": 69,
    "intro": "Three great wings branch off the central hall, each with its own doorway. Pim spins, unsure which way to look first.",
    "outro": "All three wings appear on the map. Pim decides he has a favourite, then changes his mind."
   },
@@ -180,7 +180,7 @@
     "deutsch-03",
     "deutsch-19"
    ],
-   "minutes": 40,
+   "minutes": 70,
    "intro": "Mira hands you a magnifying glass. A single page lies on the table, waiting. \"Slowly,\" she says. \"Pages keep secrets from the hasty.\"",
    "outro": "The reading table is inked in. Pim borrows the glass and studies his own thumb.",
    "prep": [
@@ -192,7 +192,7 @@
    "after": [
     "deutsch-28"
    ],
-   "minutes": 18,
+   "minutes": 34,
    "intro": "Dust swirls in a reading room full of loose pages. Mira sweeps it aside. \"Find what remains when the dust settles.\"",
    "outro": "The dusty room becomes a clear chamber on the map. Pim sneezes, proudly."
   },
@@ -202,7 +202,7 @@
     "deutsch-28",
     "deutsch-03"
    ],
-   "minutes": 18,
+   "minutes": 32,
    "intro": "In the workshop, pages lie dissected like old clocks. Pim stares at the tiny gears. Mira hands you the tweezers.",
    "outro": "The workshop is drawn in fine detail. Pim swears one of the gears is still ticking."
   },
@@ -211,7 +211,7 @@
    "after": [
     "deutsch-30"
    ],
-   "minutes": 48,
+   "minutes": 106,
    "intro": "Music drifts from a room where the shelves seem to breathe in rhythm. Pim taps his foot. Mira listens with her eyes closed.",
    "outro": "The music room appears on the map, its lines slightly wavy. Pim keeps humming."
   },
@@ -221,7 +221,7 @@
     "deutsch-24",
     "deutsch-28"
    ],
-   "minutes": 18,
+   "minutes": 35,
    "intro": "A hall of windows, each showing the same garden from another angle. \"Who is looking?\" Mira asks. Pim doesn't know. Yet.",
    "outro": "The hall of windows is inked in. Pim waves through one, just in case someone waves back."
   },
@@ -231,7 +231,7 @@
     "deutsch-29",
     "deutsch-32"
    ],
-   "minutes": 23,
+   "minutes": 50,
    "intro": "A puppet theatre stands in the Library's heart, its figures still. Mira lights the lamps. \"Watch closely who moves, and why.\"",
    "outro": "The theatre takes its place at the map's heart. Pim bows to the puppets on the way out."
   },
@@ -241,7 +241,7 @@
     "deutsch-28",
     "deutsch-19"
    ],
-   "minutes": 17,
+   "minutes": 38,
    "intro": "Before any long journey, Mira sketches the route first. Today she passes you the pencil. Pim holds the lantern steady.",
    "outro": "Your own route sketch is pinned beside Mira's map. She does not correct a single line."
   },
@@ -252,7 +252,7 @@
     "deutsch-29",
     "deutsch-31"
    ],
-   "minutes": 22,
+   "minutes": 46,
    "intro": "Back on the small stage, a single page waits on the lectern. Pim sits in the front row, chin in his hands.",
    "outro": "Mira inks a path from the page to the stage. Pim's applause is louder than last time."
   },
@@ -262,7 +262,7 @@
     "deutsch-19",
     "deutsch-20"
    ],
-   "minutes": 18,
+   "minutes": 29,
    "intro": "Portraits line a dim corridor, each beside a shelf of books. Pim stares at one too long. Mira draws him along gently.",
    "outro": "The portrait corridor is added to the map. One painted face seems to follow you out."
   },
@@ -271,7 +271,7 @@
    "after": [
     "deutsch-25"
    ],
-   "minutes": 19,
+   "minutes": 38,
    "intro": "Behind each portrait, a narrow door opens onto a whole private shelf. Mira lifts her lantern. \"Never judge one book alone.\"",
    "outro": "The private shelves branch out on the map like roots. Pim gets lost in one, briefly."
   },
@@ -281,7 +281,7 @@
     "deutsch-19",
     "deutsch-24"
    ],
-   "minutes": 53,
+   "minutes": 109,
    "intro": "A spiral staircase winds up through floors that seem built in different centuries. Mira climbs slowly, touching each wall.",
    "outro": "Each floor of the staircase is inked in. From the top, Pim glimpses the Keeper's lamp.",
    "prep": [
@@ -295,7 +295,7 @@
     "deutsch-33",
     "deutsch-20"
    ],
-   "minutes": 23,
+   "minutes": 50,
    "intro": "In a candlelit chapel of the Library, the books seem to whisper. Mira lowers her voice. \"Listen for what they believe.\"",
    "outro": "The chapel is drawn on the map in soft ink. Pim leaves without a word, unusually."
   },
@@ -307,7 +307,7 @@
     "deutsch-19",
     "deutsch-24"
    ],
-   "minutes": 29,
+   "minutes": 64,
    "intro": "A cellar of old tapestries and broken statues. Mira holds up the lantern. \"Everything in the tower above rests on these.\"",
    "outro": "The cellar joins the map, connecting quietly to the tower. Pim keeps glancing back at the statues."
   },
@@ -317,7 +317,7 @@
     "deutsch-33",
     "deutsch-24"
    ],
-   "minutes": 22,
+   "minutes": 44,
    "intro": "A small gallery where every book has its own pedestal. Mira asks you to stand before each one, and to judge it fairly.",
    "outro": "The gallery is inked in, every pedestal in place. Pim insists his favourite deserves two."
   },
@@ -328,7 +328,7 @@
     "deutsch-20",
     "deutsch-24"
    ],
-   "minutes": 23,
+   "minutes": 40,
    "intro": "A torn page drifts down from the stacks. Pim catches it. Mira smiles: \"Now find where it belongs.\"",
    "outro": "The page returns to its book, and its book to the map. Pim feels oddly proud."
   },
@@ -338,7 +338,7 @@
     "deutsch-23",
     "deutsch-19"
    ],
-   "minutes": 60,
+   "minutes": 137,
    "intro": "Three doors at the far end of the Library open onto three different landscapes. Mira steps through each, and returns quieter.",
    "outro": "Three new borders are drawn onto the map. Pim asks if you can visit all three again."
   },
@@ -350,7 +350,7 @@
     "deutsch-23",
     "deutsch-20"
    ],
-   "minutes": 27,
+   "minutes": 57,
    "intro": "At last, the Keeper's chamber. Questions hang in the air like dust. Mira steps aside. \"This part,\" she says, \"is yours.\"",
    "outro": "The Keeper presses the seal of the Library of Words into your map. Pim cheers; the Summit feels closer."
   }

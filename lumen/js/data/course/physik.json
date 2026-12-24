@@ -5,7 +5,7 @@
   "physik-01": {
    "level": 1,
    "after": [],
-   "minutes": 47,
+   "minutes": 76,
    "intro": "Mira unrolls a fresh sheet at the Observatory gate. \"Before we chart anything here,\" she says, \"we learn the names of the instruments.\"",
    "outro": "The gate is inked in; Pim proudly labels every drawer in the hall."
   },
@@ -15,7 +15,7 @@
     "physik-01",
     "physik-04"
    ],
-   "minutes": 78,
+   "minutes": 112,
    "intro": "On a workbench lie notebooks full of half-finished readings. Mira taps one. \"Numbers alone tell no story. Let's make them honest.\"",
    "outro": "Another corner of the map darkens with ink; Pim tidies the notebooks with new care."
   },
@@ -24,21 +24,21 @@
    "after": [
     "physik-02"
    ],
-   "minutes": 80,
+   "minutes": 110,
    "intro": "Pim asks what you both wondered: \"Do we always need exact answers?\" Mira smiles faintly and opens the next door.",
    "outro": "The workbench is inked in. Pim whispers that some guesses feel like small magic."
   },
   "physik-04": {
    "level": 1,
    "after": [],
-   "minutes": 94,
+   "minutes": 138,
    "intro": "Pim squints at a dial covered in tiny markings. \"Some of these are huge, some are tiny.\" Mira hands you a lens. \"Then learn to read both.\"",
    "outro": "Mira inks the dial room, and Pim finally stops squinting."
   },
   "physik-05": {
    "level": 1,
    "after": [],
-   "minutes": 130,
+   "minutes": 195,
    "intro": "A spiral staircase leads to the first tower. Pim leans over the rail. \"Everything up there keeps moving!\" Mira opens her map. \"Then we start by describing it.\"",
    "outro": "The foot of the tower is inked in, and the staircase feels a little shorter.",
    "prep": [
@@ -51,7 +51,7 @@
    "after": [
     "physik-05"
    ],
-   "minutes": 55,
+   "minutes": 99,
    "intro": "Halfway up, the walls are covered in strange drawings. Mira hands you charcoal. \"Draw what you see, and the tower will talk back.\"",
    "outro": "Your drawings join Mira's map. Pim insists on signing one of them."
   },
@@ -61,7 +61,7 @@
     "physik-05",
     "physik-06"
    ],
-   "minutes": 91,
+   "minutes": 144,
    "intro": "At a narrow window, a brass rail runs into the distance. Pim counts the bolts aloud and loses track. Mira only says, \"Let's calculate instead.\"",
    "outro": "The rail is inked onto the map; somewhere above, something turns in circles."
   },
@@ -70,7 +70,7 @@
    "after": [
     "physik-05"
    ],
-   "minutes": 47,
+   "minutes": 70,
    "intro": "At the top of the tower, a great wheel turns slowly in the dusk. Pim stares, dizzy. Mira sits down and begins to sketch.",
    "outro": "The wheel finds its place on the map. Pim's dizziness has turned into curiosity."
   },
@@ -79,7 +79,7 @@
    "after": [
     "physik-01"
    ],
-   "minutes": 76,
+   "minutes": 104,
    "intro": "Back down, a room of stone blocks and glass jars waits. Pim tries to lift one and fails. Mira chuckles. \"Let's understand why first.\"",
    "outro": "Mira inks the room of blocks; Pim carries a jar without dropping it."
   },
@@ -89,7 +89,7 @@
     "physik-05",
     "physik-09"
    ],
-   "minutes": 143,
+   "minutes": 233,
    "intro": "The Keeper appears at a heavy door. \"This is the heart of my Observatory,\" she says. Mira nods to you. \"Go in. I'll draw behind you.\"",
    "outro": "The heart of the Observatory is on the map. The Keeper watches you a little longer than before."
   },
@@ -98,7 +98,7 @@
    "after": [
     "physik-10"
    ],
-   "minutes": 95,
+   "minutes": 143,
    "intro": "Inside, springs, ropes and polished floors fill a workshop. Pim slips at once. Mira helps him up. \"Every piece here has its own character.\"",
    "outro": "The workshop is inked in. Pim bows to the floor that tripped him."
   },
@@ -109,7 +109,7 @@
     "physik-05",
     "physik-10"
    ],
-   "minutes": 94,
+   "minutes": 149,
    "intro": "Mira pins a single object to the centre of her map. \"Now look at everything around it,\" she says. \"Name what you see.\"",
    "outro": "Arrows appear in Mira's careful hand; Pim asks to keep the pinned object as a souvenir."
   },
@@ -120,7 +120,7 @@
     "physik-07",
     "physik-08"
    ],
-   "minutes": 114,
+   "minutes": 177,
    "intro": "The rail and the great wheel return, now in the workshop's light. Pim gasps. \"They're connected?\" Mira lets you find out.",
    "outro": "Two distant rooms are joined by a fine ink line. Mira looks satisfied, briefly."
   },
@@ -130,7 +130,7 @@
     "physik-10",
     "physik-05"
    ],
-   "minutes": 46,
+   "minutes": 77,
    "intro": "In a gallery, steel balls hang from long threads. Pim nudges one, and the room comes alive. Mira writes one word: \"Watch.\"",
    "outro": "The gallery is inked in; Pim keeps nudging the balls when he thinks nobody notices."
   },
@@ -140,7 +140,7 @@
     "physik-11",
     "physik-10"
    ],
-   "minutes": 47,
+   "minutes": 78,
    "intro": "Beyond the gallery, a ramp climbs into the dark. Pim pushes a cart up and sits down, panting. \"There must be a way to count this.\"",
    "outro": "Mira draws the ramp onto the map. Pim's cart now waits at the top."
   },
@@ -149,7 +149,7 @@
    "after": [
     "physik-15"
    ],
-   "minutes": 47,
+   "minutes": 77,
    "intro": "At the top, the cart rests, quiet and patient. Mira sketches it with a strange care. \"It holds something,\" she murmurs. \"Find out what.\"",
    "outro": "The top of the ramp is inked; Pim swears the cart looks restless."
   },
@@ -158,7 +158,7 @@
    "after": [
     "physik-16"
    ],
-   "minutes": 59,
+   "minutes": 93,
    "intro": "Mira lets the cart go. It rattles down, over hills, through loops. Pim cheers. Mira asks you quietly, \"What stayed the same?\"",
    "outro": "A long, winding line crosses the map. Pim says he will never see a ramp the same way."
   },
@@ -168,7 +168,7 @@
     "physik-15",
     "physik-28"
    ],
-   "minutes": 93,
+   "minutes": 139,
    "intro": "Deep in the cellar, old machines hum. Some work hard, some waste their breath. Mira dusts off a plaque. \"Let's judge them fairly.\"",
    "outro": "The cellar machines are inked in; the Keeper's footsteps sound somewhere above."
   },
@@ -177,7 +177,7 @@
    "after": [
     "physik-10"
    ],
-   "minutes": 92,
+   "minutes": 128,
    "intro": "A stair leads down to a basin of still, dark water. Pim dips a finger and shivers. Mira opens a new page. \"Down here, things press.\"",
    "outro": "The basin appears on the map, its edge drawn in blue ink."
   },
@@ -186,7 +186,7 @@
    "after": [
     "physik-19"
    ],
-   "minutes": 48,
+   "minutes": 68,
    "intro": "Beside the basin stand two pistons, one huge, one tiny. Pim pushes the tiny one and jumps back. Mira smiles. \"Again. Slowly.\"",
    "outro": "Mira inks the pistons; Pim asks if he can take the tiny one home."
   },
@@ -196,7 +196,7 @@
     "physik-19",
     "physik-09"
    ],
-   "minutes": 117,
+   "minutes": 165,
    "intro": "Pim drops a wooden block into the basin and then a stone. One floats, one does not. \"Why?\" he asks. Mira points at the water.",
    "outro": "The whole basin is inked in. Pim fishes out his stone, a little wiser."
   },
@@ -205,7 +205,7 @@
    "after": [
     "physik-13"
    ],
-   "minutes": 57,
+   "minutes": 84,
    "intro": "At last you reach the great telescope under the dome. Night opens above you. Mira is silent for a long time, then begins to draw the sky.",
    "outro": "The first stars appear on Mira's map. Pim whispers so as not to wake them."
   },
@@ -214,7 +214,7 @@
    "after": [
     "physik-22"
    ],
-   "minutes": 80,
+   "minutes": 130,
    "intro": "An old astronomer's journal lies beside the telescope, its pages full of careful notes. Mira hands it to you. \"Someone walked this path before.\"",
    "outro": "The sky on the map gains its paths. Pim closes the journal gently."
   },
@@ -223,7 +223,7 @@
    "after": [
     "physik-16"
    ],
-   "minutes": 48,
+   "minutes": 80,
    "intro": "Through a side door, warm air meets you: the Furnace Wing. Thermometers line the walls. Pim taps one. Mira says, \"Read them first.\"",
    "outro": "The entrance of the Furnace Wing is inked in, and your hands feel warm."
   },
@@ -233,7 +233,7 @@
     "physik-24",
     "physik-15"
    ],
-   "minutes": 41,
+   "minutes": 63,
    "intro": "Pim holds a mug of tea and a small hot stone. \"Which one is more?\" he asks. Mira raises an eyebrow. \"More of what?\"",
    "outro": "Mira draws a small mug onto the map; Pim finally drinks his tea."
   },
@@ -242,7 +242,7 @@
    "after": [
     "physik-24"
    ],
-   "minutes": 81,
+   "minutes": 118,
    "intro": "An iron bridge inside the wing creaks as the furnace breathes. Pim looks worried. Mira pats the railing. \"It knows what it's doing.\"",
    "outro": "The creaking bridge finds its place on the map; Pim crosses it without worry now."
   },
@@ -253,7 +253,7 @@
     "physik-31",
     "physik-30"
    ],
-   "minutes": 111,
+   "minutes": 166,
    "intro": "The cart from the ramp turns up again, now beside the furnace. Pim laughs. \"It followed us!\" Mira looks at you. \"Remember what stayed the same?\"",
    "outro": "A thread on the map now links the ramp and the furnace. Pim calls it the secret tunnel."
   },
@@ -262,7 +262,7 @@
    "after": [
     "physik-27"
    ],
-   "minutes": 204,
+   "minutes": 309,
    "intro": "At the end of the Furnace Wing, a great engine sleeps, its pistons still. The Keeper stands beside it. \"Two old laws keep it honest,\" she says.",
    "outro": "The sleeping engine is inked in. Mira closes the Furnace Wing page with care.",
    "prep": [
@@ -274,7 +274,7 @@
    "after": [
     "physik-25"
    ],
-   "minutes": 35,
+   "minutes": 63,
    "intro": "Three doors lead out of the furnace room, each warm in a different way. Mira opens all three. \"Feel, then name.\"",
    "outro": "Three small arrows appear on the map. Pim argues which door felt nicest."
   },
@@ -283,7 +283,7 @@
    "after": [
     "physik-24"
    ],
-   "minutes": 42,
+   "minutes": 60,
    "intro": "In the next room, ice, water and steam share one glass case. Pim presses his nose against it. Mira waits for your questions.",
    "outro": "The glass case is inked in, its three shapes drawn side by side."
   },
@@ -293,7 +293,7 @@
     "physik-25",
     "physik-30"
    ],
-   "minutes": 89,
+   "minutes": 129,
    "intro": "On shelves sit samples of every material, each labelled in faded ink. Mira hands you a blank label. \"Each one has a secret number.\"",
    "outro": "Your labels join the shelves. Mira inks the room with quiet approval."
   },
@@ -302,7 +302,7 @@
    "after": [
     "physik-27"
    ],
-   "minutes": 120,
+   "minutes": 164,
    "intro": "Mira fills two copper pots and pours them together. \"What happens next is your calculation,\" she says. Pim holds his breath.",
    "outro": "The copper pots are inked in. Pim calls you the Furnace Wing's best cook."
   },
@@ -312,7 +312,7 @@
     "physik-10",
     "physik-37"
    ],
-   "minutes": 46,
+   "minutes": 71,
    "intro": "A crackle runs through the air of the eastern wing. Pim's hair stands up. Mira laughs, a rare sound. \"Welcome to the Spark Rooms.\"",
    "outro": "The first Spark Room is inked in; Pim's hair still refuses to lie down."
   },
@@ -321,7 +321,7 @@
    "after": [
     "physik-33"
    ],
-   "minutes": 66,
+   "minutes": 106,
    "intro": "Mira sprinkles fine dust on a glass plate, and patterns bloom. Pim gasps. \"It's drawing itself!\" Mira hands you a pen. \"Then copy it.\"",
    "outro": "The patterns join Mira's map, drawn in thin, fine lines."
   },
@@ -330,7 +330,7 @@
    "after": [
     "physik-34"
    ],
-   "minutes": 56,
+   "minutes": 83,
    "intro": "Between two large metal plates, the air hums. Pim keeps a respectful distance. Mira measures the gap and waits for you.",
    "outro": "The plates are inked in. Pim inches a little closer, bravely."
   },
@@ -340,7 +340,7 @@
     "physik-35",
     "physik-15"
    ],
-   "minutes": 58,
+   "minutes": 86,
    "intro": "A small lantern hangs between the plates, unlit. Mira looks from it to you. \"What would it take to light it?\"",
    "outro": "The lantern glows on the map, a small spot of yellow ink."
   },
@@ -349,7 +349,7 @@
    "after": [
     "physik-05"
    ],
-   "minutes": 80,
+   "minutes": 121,
    "intro": "Copper wires run through the walls like veins. Pim follows one with his finger. \"Where does it go?\" Mira follows too, drawing.",
    "outro": "The copper veins are inked in, winding through the wall of the map.",
    "prep": [
@@ -362,7 +362,7 @@
     "physik-37",
     "physik-36"
    ],
-   "minutes": 116,
+   "minutes": 178,
    "intro": "A wall of switches, lamps and wires waits in the next room. Pim flips one switch and everything goes dark. Mira sighs. \"Let's do it properly.\"",
    "outro": "The switch wall is inked in, with every lamp burning. Pim promises not to touch it again."
   },
@@ -371,7 +371,7 @@
    "after": [
     "physik-38"
    ],
-   "minutes": 47,
+   "minutes": 72,
    "intro": "A drawer of wires: thick, thin, long, short, of every metal. Pim holds two up. \"Are they all the same?\" Mira shakes her head.",
    "outro": "The drawer of wires joins the map; Pim keeps the shiniest one."
   },
@@ -381,7 +381,7 @@
     "physik-38",
     "physik-18"
    ],
-   "minutes": 92,
+   "minutes": 133,
    "intro": "Mira points to a row of lamps burning with different brightness. \"Each one eats differently,\" she says. \"Find out how much.\"",
    "outro": "The row of lamps is inked in. Somewhere a needle begins to tremble."
   },
@@ -390,7 +390,7 @@
    "after": [
     "physik-37"
    ],
-   "minutes": 50,
+   "minutes": 68,
    "intro": "A compass on the table twitches whenever a current flows nearby. Pim gasps. \"It's alive!\" Mira only smiles and opens the map.",
    "outro": "The twitching compass appears on the map, its needle drawn mid-swing."
   },
@@ -401,14 +401,14 @@
     "physik-10",
     "physik-37"
    ],
-   "minutes": 116,
+   "minutes": 162,
    "intro": "In the last Spark Room, a wire jumps whenever the switch is closed. Pim jumps too. The Keeper watches from the doorway, silent.",
    "outro": "The Spark Rooms are complete on the map. The Keeper gives you a slow nod."
   },
   "physik-43": {
    "level": 2,
    "after": [],
-   "minutes": 40,
+   "minutes": 55,
    "intro": "A long pool fills the western hall, its surface rippling softly. Mira kneels at its edge. \"Watch carefully,\" she says. \"It is speaking.\"",
    "outro": "The ripple pool is inked in, its rings spreading across the map."
   },
@@ -417,7 +417,7 @@
    "after": [
     "physik-43"
    ],
-   "minutes": 19,
+   "minutes": 32,
    "intro": "Pim stretches a long rope across the hall and shakes it, then a coiled spring. \"They move differently!\" Mira lets you tell him how.",
    "outro": "Mira draws the rope and the spring side by side. Pim keeps waving them happily."
   },
@@ -427,7 +427,7 @@
     "physik-43",
     "physik-10"
    ],
-   "minutes": 92,
+   "minutes": 134,
    "intro": "Mirrors and glass blocks fill the Hall of Light. A single beam enters through a slit. Pim follows it and gets lost. Mira draws the way.",
    "outro": "The Hall of Light is inked in. Pim finds his way out by following the beam."
   },
@@ -436,14 +436,14 @@
    "after": [
     "physik-43"
    ],
-   "minutes": 118,
+   "minutes": 163,
    "intro": "Two small dippers tap the pool at once, and a strange pattern appears. Pim stares. \"Where did that come from?\" Mira hands you the lens.",
    "outro": "The pattern is inked onto the map. Only one closed door remains."
   },
   "physik-47": {
    "level": 3,
    "after": [],
-   "minutes": 67,
+   "minutes": 98,
    "intro": "At the deepest point of the Observatory, a sealed door hums quietly. The Keeper herself unlocks it. \"Here lies the smallest room,\" she says.",
    "outro": "The smallest room appears on the map, drawn in Mira's finest pen."
   },
@@ -452,7 +452,7 @@
    "after": [
     "physik-47"
    ],
-   "minutes": 60,
+   "minutes": 84,
    "intro": "Inside, glass jars flicker and click. Some glow faintly. Pim whispers, \"Something is changing in there.\" Mira writes and waits.",
    "outro": "The flickering jars are inked in. Pim speaks normally again, almost."
   },
@@ -463,7 +463,7 @@
     "physik-50",
     "physik-04"
    ],
-   "minutes": 117,
+   "minutes": 171,
    "intro": "A cabinet of lead, paper and metal sheets stands beside the jars. Mira looks at the clock on the wall. \"Time matters here,\" she says.",
    "outro": "The last corner of the Observatory is inked in. The Keeper waits at the door with the seal."
   },
@@ -472,7 +472,7 @@
    "after": [
     "physik-04"
    ],
-   "minutes": 75,
+   "minutes": 120,
    "intro": "A long corridor is lined with framed curves. Mira stops before them. \"Every line on these walls is a sentence. Learn to read them.\"",
    "outro": "The corridor of curves appears on the map; Pim waves goodbye to his favourite frame."
   },
@@ -482,7 +482,7 @@
     "physik-50",
     "physik-02"
    ],
-   "minutes": 94,
+   "minutes": 142,
    "intro": "Behind the corridor waits a library of chalk slates. Mira runs a finger along one. \"Each rule here has its borders. Find them.\"",
    "outro": "Mira inks the library. Pim says the slates look less frightening now."
   }

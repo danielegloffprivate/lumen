@@ -19,10 +19,14 @@ export function hashText(s) {
   for (const c of String(s || '')) x = ((x << 5) + x + c.charCodeAt(0)) | 0;
   return (x >>> 0).toString(36);
 }
-// Stable keys: kind + hash of the question text. Kinds: s story, q quiz, x exam, f fact, c cloze, t term.
+// Stable keys: kind + hash of the question text. Kinds: s story, p practice, q quiz, x exam, f fact, c cloze, t term.
 export const keyFor = (kind, text) => `${kind}:${hashText(text)}`;
 
-/** Every question of a block that can come back as an echo: [{ key, blockId, prompt, options, answer, explain, label }]. */
+/** The practice tasks of a story with their scene: [{ scene, task, key }]. */
+export const practiceOf = (lb) => (lb?.story?.scenes || []).flatMap((sc, scene) => (sc.practice || []).map((task) => ({ scene, task, key: keyFor('p', task.prompt) })));
+
+/** Every question of a block that can come back as an echo: [{ key, blockId, prompt, options, answer, explain, label }].
+ *  Typed practice tasks have `task` instead of options (see core/task.js). */
 export function itemsOf(lb) {
   if (!lb) return [];
   const out = [];
@@ -31,6 +35,7 @@ export function itemsOf(lb) {
     const c = sc.challenge;
     if (c && !c.exercise && c.options?.length) add('s', c.prompt, { prompt: c.prompt, options: c.options, answer: c.answer, explain: c.explain });
   });
+  practiceOf(lb).forEach(({ task: t }) => add('p', t.prompt, t.type === 'choice' ? { prompt: t.prompt, options: t.options, answer: t.answer, explain: t.explain } : { prompt: t.prompt, task: t, explain: t.explain }));
   (lb.quiz || []).forEach((q) => add('q', q.question, { prompt: q.question, options: q.options, answer: q.answer, explain: q.explain }));
   (lb.exam || []).forEach((q) => add('x', q.question, { prompt: q.question, options: q.options, answer: q.answer, explain: q.explain }));
   (lb.facts || []).forEach((f) => add('f', f.statement, { prompt: f.statement, options: ['True', 'False'], answer: f.isTrue ? 0 : 1, explain: f.explain, label: 'True or false?' }));
@@ -48,12 +53,14 @@ export function itemsOf(lb) {
 }
 
 const memKey = (blockId) => `mem:${blockId}`;
-async function getMem(blockId) {
+export async function getMem(blockId) {
   return { items: {}, ...((await db.get('kv', memKey(blockId)))?.value || {}) };
 }
 
 function next(s, ok, sure, now) {
-  const r = { box: 0, n: 0, wrong: 0, ...s, n: (s?.n || 0) + 1, last: now };
+  const r = { box: 0, n: 0, wrong: 0, ...s, n: (s?.n || 0) + 1, last: now, ok: !!ok };
+  // Again on the same day: right doesn't move it further up. Knowing it minutes later says little about next week.
+  if (ok && s?.due && dayKey(new Date(s.last)) === dayKey(new Date(now))) return r;
   if (!ok) {
     r.box = 0; r.wrong++; r.flag = sure === true ? 'surprise' : null;
     r.due = startOfDay(now) + INTERVALS[0] * DAY;
@@ -88,6 +95,7 @@ export const recordAnswer = (a) => recordAnswers([a]);
 // Every question text of a block with its kind, by position.
 const textsOf = (lb) => [
   ['s', (lb?.story?.scenes || []).map((sc) => sc.challenge?.prompt)],
+  ['p', practiceOf(lb).map((x) => x.task.prompt)],
   ['q', (lb?.quiz || []).map((q) => q.question)],
   ['x', (lb?.exam || []).map((q) => q.question)],
   ['f', (lb?.facts || []).map((f) => f.statement)],

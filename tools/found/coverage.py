@@ -172,4 +172,4 @@ def main():
             raw2 = re.sub(r'"(rm-[\w-]+-\d+)"\s*:|"(scene)":( ?)(\d+)', move, raw)
             json.loads(raw2); open(f, 'w', encoding='utf-8').write(raw2)
     sys.exit(bool(bad))
-main()
+if __name__ == "__main__": main()

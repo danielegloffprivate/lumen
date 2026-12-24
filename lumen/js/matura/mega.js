@@ -28,7 +28,7 @@ import { getSettings } from '../core/store.js';
 import { getCourses } from './course.js';
 import { readyFor } from './readymade.js';
 
-export const STORY_SCENES_PER_EPISODE = 3; // story scenes per step
+export const STORY_SCENES_PER_EPISODE = 2; // story scenes per step, each with its practice
 const REVIEW_AFTER_DAYS = 3;   // first review after 3 days; each review doubles the gap (max 30)
 const REVIEW_MAX_DAYS = 30;
 const MATERIAL_EVERY = 10;     // every 10th step: fill a gap (Lernziele without blocks), if there is one
@@ -326,7 +326,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     const { x } = learn[0];
     const s = x.next;
     const isStory = s.kind === 'story';
-    const sceneMin = Math.min(scenesPer * 2, s.min);
+    const sceneMin = Math.min(scenesPer * 4, s.min);
     const p = ctx.prog.get(s.block.id);
     ep = {
       kind: isStory && !s.label.startsWith('Start') ? 'continue' : s.kind, x, block: s.block, title: s.block.title,

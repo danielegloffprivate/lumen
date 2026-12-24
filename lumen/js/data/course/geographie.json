@@ -5,14 +5,14 @@
   "geographie-01": {
    "level": 1,
    "after": [],
-   "minutes": 77,
+   "minutes": 130,
    "intro": "Mira unrolls the first sheet on the Keeper's table. \"Before we draw, we learn to read,\" she says. Pim leans in, nose almost touching the paper.",
    "outro": "The first corner of the table map darkens with ink; Pim grins and reaches for the next roll."
   },
   "geographie-03": {
    "level": 1,
    "after": [],
-   "minutes": 27,
+   "minutes": 51,
    "intro": "Pim spins a brass compass on the table until it wobbles to a stop. Mira taps the blank margin. \"Every map needs its anchors first.\"",
    "outro": "Mira pins the margins in place, and the blank sheet suddenly feels like somewhere real."
   },
@@ -22,7 +22,7 @@
     "geographie-01",
     "geographie-03"
    ],
-   "minutes": 35,
+   "minutes": 61,
    "intro": "Mira lays three maps side by side, each a different size. \"One place, many views,\" she murmurs. Pim squints, trying to see how they fit together.",
    "outro": "The three sheets click together into one; Pim whistles softly at the larger picture taking shape."
   },
@@ -32,7 +32,7 @@
     "geographie-01",
     "geographie-02"
    ],
-   "minutes": 46,
+   "minutes": 91,
    "intro": "The Keeper slides a stack of worn reports across the table. \"Not everything written down is true,\" she says. Mira hands you her sharpest pencil.",
    "outro": "You strike out a false line and ink a true one; the Keeper nods, almost smiling."
   },
@@ -41,7 +41,7 @@
    "after": [
     "geographie-03"
    ],
-   "minutes": 36,
+   "minutes": 66,
    "intro": "A great brass globe hangs from the ceiling of the Map Room. Pim gives it a nudge, and it starts to turn. Mira watches you, waiting.",
    "outro": "The globe slows, and a fresh band of the map fills in; Pim wants to spin it again."
   },
@@ -51,14 +51,14 @@
     "geographie-05",
     "geographie-12"
    ],
-   "minutes": 68,
+   "minutes": 116,
    "intro": "Mira draws a faint line across the new band. \"Now see what it means for those who live there.\" Pim is already sketching tiny fields in the margin.",
    "outro": "Green ink spreads along the line; Mira murmurs that the deep drawers come next."
   },
   "geographie-07": {
    "level": 2,
    "after": [],
-   "minutes": 53,
+   "minutes": 93,
    "intro": "Beneath the table, a trapdoor opens onto a narrow stair. Mira lights a lamp. \"The map goes down as well as across,\" she says.",
    "outro": "A cross-section of the map appears in the lamplight; Pim's echo rolls further down the stairs.",
    "prep": [
@@ -70,7 +70,7 @@
    "after": [
     "geographie-07"
    ],
-   "minutes": 32,
+   "minutes": 58,
    "intro": "Shelves of heavy samples line the lower room, each one labelled in Mira's tiny hand. Pim picks one up and nearly drops it.",
    "outro": "Three new symbols join the legend; Pim carefully sets the last sample back on its shelf."
   },
@@ -79,7 +79,7 @@
    "after": [
     "geographie-07"
    ],
-   "minutes": 60,
+   "minutes": 119,
    "intro": "Mira lays a cracked old map over a newer one. They do not quite match. \"Nothing down here stays still,\" she says quietly.",
    "outro": "The cracks on the map become lines you understand; somewhere far below, something rumbles."
   },
@@ -88,7 +88,7 @@
    "after": [
     "geographie-08"
    ],
-   "minutes": 44,
+   "minutes": 84,
    "intro": "Back upstairs, rain taps on the tall windows of the Map Room. Pim presses his face to the glass. Mira opens a drawer of landscape sketches.",
    "outro": "Valleys and coastlines appear in fine strokes; Pim traces one with his finger, careful not to smudge it."
   },
@@ -98,14 +98,14 @@
     "geographie-09",
     "geographie-10"
    ],
-   "minutes": 75,
+   "minutes": 154,
    "intro": "The Keeper places a heavy ledger beside the map. \"Now the people,\" she says. Mira's pencil pauses over the spots where towns are drawn.",
    "outro": "Little warning marks and treasure marks dot the map; the Keeper turns her gaze to the sky."
   },
   "geographie-12": {
    "level": 2,
    "after": [],
-   "minutes": 57,
+   "minutes": 107,
    "intro": "A ladder leads up to a glass dome above the Map Room. Pim climbs first, wobbling. Mira follows, the empty sky-chart rolled under her arm.",
    "outro": "The sky-chart fills with layers of ink and curling arrows; Pim waves down from the very top of the ladder.",
    "prep": [
@@ -118,7 +118,7 @@
     "geographie-01",
     "geographie-12"
    ],
-   "minutes": 43,
+   "minutes": 75,
    "intro": "Under the dome, a row of strange instruments ticks and hums. Mira sets a notebook in front of you. \"Read what they tell us.\"",
    "outro": "Your notebook fills with neat columns, and Mira copies them onto the sky-chart without a word."
   },
@@ -129,7 +129,7 @@
     "geographie-13",
     "geographie-12"
    ],
-   "minutes": 40,
+   "minutes": 81,
    "intro": "Mira lays coloured ribbons around the great globe, one after another. Pim asks which one is home. \"Find out,\" Mira says.",
    "outro": "Broad bands of colour wrap the globe; Pim finally finds his ribbon and beams."
   },
@@ -138,7 +138,7 @@
    "after": [
     "geographie-12"
    ],
-   "minutes": 44,
+   "minutes": 84,
    "intro": "A thin haze clouds part of the glass dome. The Keeper frowns at it. Mira hands you a cloth. \"Let's understand it before we judge it.\"",
    "outro": "The haze on the sky-chart gets a careful outline; the Keeper's frown softens, but only a little."
   },
@@ -147,7 +147,7 @@
    "after": [
     "geographie-01"
    ],
-   "minutes": 15,
+   "minutes": 30,
    "intro": "Down the corridor, a room full of tiny wooden figures waits on long tables. Pim starts counting them and loses track at once.",
    "outro": "The figures fall into neat shapes on the table; Pim says he will never lose count again."
   },
@@ -156,7 +156,7 @@
    "after": [
     "geographie-16"
    ],
-   "minutes": 54,
+   "minutes": 97,
    "intro": "Mira places two very different figure-tables next to each other. \"Same world,\" she says. \"Different lives.\" Pim walks slowly between them.",
    "outro": "Two sides of the map are inked in different shades; Pim asks whether they will ever meet.",
    "prep": [
@@ -168,14 +168,14 @@
    "after": [
     "geographie-16"
    ],
-   "minutes": 40,
+   "minutes": 68,
    "intro": "The Keeper opens a cabinet of old decrees, sealed with wax. Pim reads one aloud and stops halfway, surprised. Mira waits for your thoughts.",
    "outro": "The decrees go back into the cabinet, each one now understood; Mira closes the door gently."
   },
   "geographie-19": {
    "level": 2,
    "after": [],
-   "minutes": 14,
+   "minutes": 27,
    "intro": "Pim sets the wooden figures in motion, sliding them along the table. Some travel far, some only a step. Mira inks tiny arrows behind them.",
    "outro": "Arrows criss-cross the map like threads; Pim wonders aloud why anyone leaves home."
   },
@@ -185,14 +185,14 @@
     "geographie-17",
     "geographie-19"
    ],
-   "minutes": 91,
+   "minutes": 165,
    "intro": "Mira lays out a stack of letters from distant places, each one with a story. Pim picks the first. \"Why did they go?\" he asks.",
    "outro": "Each letter earns its place on the map; Pim tucks one into his coat for later."
   },
   "geographie-21": {
    "level": 2,
    "after": [],
-   "minutes": 39,
+   "minutes": 73,
    "intro": "In a corner of the Map Room stands a model city, half finished. Mira dusts off its oldest streets. Pim kneels to look through the tiny gates.",
    "outro": "Districts of the model city light up one by one; Pim says he can almost hear it."
   },
@@ -201,7 +201,7 @@
    "after": [
     "geographie-21"
    ],
-   "minutes": 54,
+   "minutes": 99,
    "intro": "Mira points to scattered pins on the big map. \"Why here, and not there?\" she asks. Pim shrugs and looks at you.",
    "outro": "Every pin now has a reason beside it in Mira's hand; Pim nods as if he knew all along."
   },
@@ -211,7 +211,7 @@
     "geographie-16",
     "geographie-21"
    ],
-   "minutes": 39,
+   "minutes": 73,
    "intro": "The model city begins to grow under your hands, street by street. Pim adds houses faster than Mira can ink them in.",
    "outro": "The city spreads across its table; Mira marks the edges and wonders where it will stop.",
    "prep": [
@@ -223,7 +223,7 @@
    "after": [
     "geographie-21"
    ],
-   "minutes": 18,
+   "minutes": 32,
    "intro": "Three more model cities appear from under dust sheets, each built differently. Pim walks around them twice. \"They're not the same at all.\"",
    "outro": "Three cities sit side by side on the map, each in its own colour; Pim has a favourite already."
   },
@@ -232,14 +232,14 @@
    "after": [
     "geographie-23"
    ],
-   "minutes": 45,
+   "minutes": 86,
    "intro": "Something is wrong in the model city: the streets are jammed and some corners have gone dark. The Keeper looks at you. \"Fix it, or explain it.\"",
    "outro": "Light returns to the dark corners of the model; the Keeper makes a small note in her ledger."
   },
   "geographie-26": {
    "level": 3,
    "after": [],
-   "minutes": 17,
+   "minutes": 39,
    "intro": "Mira unrolls a crisp new map of home, still mostly blank, with careful pencilled boxes. \"Here, every square is precious,\" she says.",
    "outro": "Neat boxes and borders fill the home map; Pim asks who decides what goes where."
   },
@@ -248,14 +248,14 @@
    "after": [
     "geographie-26"
    ],
-   "minutes": 19,
+   "minutes": 33,
    "intro": "Voices rise in the next room: several figures argue over one small square of the home map. Pim covers his ears. Mira pulls up a chair.",
    "outro": "The argument quiets as each side is drawn into the map; Mira blows the ink dry."
   },
   "geographie-28": {
    "level": 3,
    "after": [],
-   "minutes": 68,
+   "minutes": 119,
    "intro": "Pim lays out tiny tracks, roads and threads between the pins on the home map. Some cross, some tangle. Mira hands you the tweezers.",
    "outro": "Lines of every kind run through the home map; Pim proudly untangles the last knot.",
    "prep": [
@@ -265,7 +265,7 @@
   "geographie-29": {
    "level": 3,
    "after": [],
-   "minutes": 41,
+   "minutes": 78,
    "intro": "A lamp in the Map Room flickers. The Keeper looks up at it, then at you. \"Everything here runs on something,\" she says.",
    "outro": "The lamp burns steady again, and new symbols join the legend; Mira turns back to the home map."
   },
@@ -274,7 +274,7 @@
    "after": [
     "geographie-29"
    ],
-   "minutes": 44,
+   "minutes": 78,
    "intro": "Mira traces the lamp's wire back through the wall and onto the home map. \"Where does ours come from?\" Pim asks. Mira only smiles.",
    "outro": "The home map glows with fresh marks; Pim says the lamp looks brighter now, and maybe it does."
   },
@@ -283,7 +283,7 @@
    "after": [
     "geographie-17"
    ],
-   "minutes": 34,
+   "minutes": 70,
    "intro": "The Keeper opens the last wing of the Map Room: a busy hall of workbenches and ledgers. Pim's eyes go wide. Mira unrolls a timeline.",
    "outro": "The timeline fills from end to end; Pim wants to try every workbench in the hall."
   },
@@ -292,7 +292,7 @@
    "after": [
     "geographie-31"
    ],
-   "minutes": 32,
+   "minutes": 57,
    "intro": "Near a window, trays of soil and tiny seedlings line the sill. Mira kneels beside them. Pim waters one a little too eagerly.",
    "outro": "Patterns of fields spread across the map in soft green ink; Pim's seedling has survived, just."
   },
@@ -302,7 +302,7 @@
     "geographie-31",
     "geographie-32"
    ],
-   "minutes": 18,
+   "minutes": 38,
    "intro": "Mira turns back to the home map and its small, steep fields. \"Now look closer to home,\" she says. Pim pulls up a stool.",
    "outro": "The home fields are inked in carefully; Mira glances towards the harbour drawings on the far wall."
   },
@@ -311,7 +311,7 @@
    "after": [
     "geographie-32"
    ],
-   "minutes": 78,
+   "minutes": 145,
    "intro": "Model ships crowd a long table, loaded with tiny sacks and crates. Pim tries to follow one across the room and loses it among the others.",
    "outro": "Shipping routes stretch across the map; the Keeper studies them and taps one, thoughtful.",
    "prep": [
@@ -324,7 +324,7 @@
     "geographie-14",
     "geographie-32"
    ],
-   "minutes": 18,
+   "minutes": 39,
    "intro": "Mira holds two sketches of the same field, years apart. She says nothing, only lays them side by side. Pim's smile fades a little.",
    "outro": "Both sketches find their place on the map; Pim plants one more seedling on the sill, quietly."
   },
@@ -334,7 +334,7 @@
     "geographie-22",
     "geographie-31"
    ],
-   "minutes": 22,
+   "minutes": 41,
    "intro": "Smoke-grey drawings of old workshops hang along one wall. Pim taps a chimney on the paper. Mira takes the drawings down one by one.",
    "outro": "Grey and fresh colour share the map now; Mira rolls up the oldest drawing with care."
   },
@@ -343,7 +343,7 @@
    "after": [
     "geographie-31"
    ],
-   "minutes": 39,
+   "minutes": 74,
    "intro": "Pim finds a bundle of faded postcards in a drawer, each showing mountains and smiling travellers. Mira raises an eyebrow. \"Let's see the whole picture.\"",
    "outro": "The postcards go up on the wall beside the map; Pim already plans his own trip."
   },
@@ -353,7 +353,7 @@
     "geographie-17",
     "geographie-31"
    ],
-   "minutes": 23,
+   "minutes": 44,
    "intro": "Mira pulls a long string from the home map and pins it to a far corner of the world. Then another. And another. Pim stares at the web.",
    "outro": "The strings hold, taut and clear; Mira says there is one last layer still to draw."
   },
@@ -362,7 +362,7 @@
    "after": [
     "geographie-38"
    ],
-   "minutes": 49,
+   "minutes": 94,
    "intro": "The Keeper stands. She lays a final transparent sheet over the whole world map. Pim holds his breath. Mira passes you the pen.",
    "outro": "The world map is complete; the Keeper presses her seal into the warm wax, and Pim cheers."
   }

@@ -95,6 +95,19 @@ function normMC(q) {
   return { question: s(q.question ?? q.prompt), options, answer, explain: s(q.explain) };
 }
 
+// Practice tasks of a scene (see core/task.js); a broken one is left out.
+function normTask(t) {
+  const prompt = s(t?.prompt), explain = s(t?.explain);
+  if (!prompt) return null;
+  if (t.type === 'choice') { const q = normMC(t); return q && { type: 'choice', prompt, options: q.options, answer: q.answer, explain }; }
+  if (t.type === 'gap') {
+    const answers = arr(t.answers).map((x) => s(x)).filter(Boolean);
+    return answers.length && prompt.split('___').length === 2 ? { type: 'gap', prompt, answers, hint: s(t.hint), explain } : null;
+  }
+  const spec = t.type === 'number' ? normSpec(t) : null;
+  return spec && { type: 'number', prompt, ...spec, explain };
+}
+
 /* ---------- sources ----------
    topic.sources = [{ id, kind, name, url, hasFile }]
    block.sources = [{ source: <0-based index into topic.sources>, location }]
@@ -194,7 +207,8 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
     const challenge = exercise ? { prompt: s(c.prompt ?? c.question), options: [], answer: -1, explain: s(c.explain), exercise }
       : ch ? { prompt: ch.question, options: ch.options, answer: ch.answer, explain: ch.explain } : null;
     const figure = Number.isInteger(sc.figure) && sc.figure >= 0 ? sc.figure : -1;
-    return { heading: s(sc.heading), narration, challenge, figure };
+    const practice = arr(sc.practice).map(normTask).filter(Boolean);
+    return { heading: s(sc.heading), narration, challenge, figure, ...(practice.length ? { practice } : {}) };
   }).filter(Boolean);
 
   // Figures: stored ones have an id (already cut out); fresh ones from Claude are requests (source/page/description).
