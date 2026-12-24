@@ -1,0 +1,41 @@
+// The light list of games says the same as the games themselves.
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { app, readJson } from './app.mjs';
+
+await app('games/index.js');
+const { listGames, handsOnFor } = await app('core/registry.js');
+const { normalizeBlock } = await app('core/schema.js');
+const modules = [...(await app('games/maths/index.js')).default, ...(await app('games/hands/index.js')).default];
+for (const id of ['drill', 'worked', 'flashcards', 'quiz', 'truefalse', 'match', 'cloze', 'order', 'explain']) modules.push((await app(`games/${id}.js`)).default);
+
+test('every game is registered, with its own name and minutes', () => {
+  const facts = ({ id, name, icon, blurb, minutes, hands = false }) => ({ id, name, icon, blurb, minutes, hands });
+  assert.deepEqual(listGames().map(facts), modules.map(facts));
+});
+
+test('each block gets the same games as the code would say', async () => {
+  const { packs } = await readJson('js/data/found-index.json'), wrong = [];
+  let blocks = 0;
+  for (const [option, list] of Object.entries(packs)) {
+    for (const lz of Object.keys(list)) {
+      let i = 0;
+      for (const raw of (await readJson(`js/data/found/${option}/${lz}.json`)).groups.flatMap((g) => g.blocks)) {
+        const lb = { ...normalizeBlock(raw), id: `rm-${option}-${lz}-${++i}` };
+        blocks++;
+        const light = listGames().filter((g) => g.available(lb)).map((g) => g.id).join(' ');
+        const real = modules.filter((g) => g.available(lb)).map((g) => g.id).join(' ');
+        if (light !== real) wrong.push(`${lb.id}: ${light} / ${real}`);
+      }
+    }
+  }
+  assert.ok(blocks > 700);
+  assert.deepEqual(wrong.slice(0, 5), []);
+});
+
+test('least played exercises come first', () => {
+  const lb = { id: 'rm-biologie-biologie-01-1', terms: [], quiz: [], facts: [], cloze: [], sequences: [], keyPoints: [] };
+  const [first, ...rest] = handsOnFor(lb, { plays: {} });
+  assert.ok(rest.length >= 2);
+  assert.equal(handsOnFor(lb, { plays: { [first.id]: 1 } }).at(-1).id, first.id);
+});

@@ -67,7 +67,7 @@ const keyOf = (label) => /^([a-e])\)/.exec(label || '')?.[1] || '';
 export function instantiate(t, given = null) {
   const de = isGerman([t.text, t.hint, ...(t.steps || [])].join(' '));
   const show = (s) => (de ? localDecimals(s) : s);
-  for (let attempt = 0; attempt < (given ? 1 : 400); attempt++) {
+  for (let attempt = 0; attempt < (given ? 1 : 3000); attempt++) {
     try {
       const scope = {};
       for (const p of t.params || []) {

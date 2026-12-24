@@ -14,3 +14,7 @@ desktop.ini
 # Python
 __pycache__/
 *.pyc
+
+# Tools for checking (npm ci)
+node_modules/
+tests/results/

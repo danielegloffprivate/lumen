@@ -1,0 +1,63 @@
+// Questions that come back: when, and which first.
+import assert from 'node:assert/strict';
+import test, { beforeEach, mock } from 'node:test';
+import { app, emptyDevice } from './app.mjs';
+
+const memory = await app('core/memory.js');
+beforeEach(emptyDevice);
+const DAY = 864e5, START = new Date(2027, 4, 11, 18).getTime();
+const on = (day, hour = 0) => { mock.timers.reset(); mock.timers.enable({ apis: ['Date'], now: START + day * DAY + hour * 36e5 }); };
+test.after(() => mock.timers.reset());
+
+const key = memory.keyFor('q', 'Was ist ein Reinstoff?');
+const state = async () => (await memory.getMem('b1')).items[key];
+const answer = (ok, sure = true) => memory.recordAnswer({ blockId: 'b1', key, ok, sure });
+const daysUntilDue = async () => Math.round(((await state()).due - Date.now()) / DAY);
+
+test('a wrong answer is due on the next study day', async () => {
+  on(0);
+  await answer(false);
+  const { due } = await state();
+  on(1, -6); // noon on the next day
+  assert.ok(due <= Date.now());
+});
+
+test('right answers come back later and later; a mistake starts again', async () => {
+  let day = 0, before = 0;
+  on(day);
+  await answer(true);
+  for (let i = 0; i < 4; i++) {
+    const gap = await daysUntilDue();
+    assert.ok(gap > before, `${gap} days after ${before}`);
+    before = gap;
+    on(day += gap + 1);
+    await answer(true);
+  }
+  await answer(false);
+  assert.ok(await daysUntilDue() <= 1);
+});
+
+test('answering again early does not push the question away', async () => {
+  on(0);
+  await answer(true);
+  const { due } = await state();
+  await answer(true);
+  await answer(true);
+  assert.equal((await state()).due, due);
+});
+
+test('guessing brings a question back sooner than knowing', async () => {
+  on(0);
+  await answer(true, false);
+  const guessed = await daysUntilDue();
+  await emptyDevice();
+  await answer(true, true);
+  assert.ok(guessed < await daysUntilDue());
+});
+
+test('answers given at the same moment are all kept', async () => {
+  on(0);
+  const keys = ['a', 'b', 'c', 'd'].map((x) => memory.keyFor('q', x));
+  await Promise.all(keys.map((k) => memory.recordAnswer({ blockId: 'b1', key: k, ok: false, sure: true })));
+  assert.deepEqual(Object.keys((await memory.getMem('b1')).items).sort(), keys.sort());
+});

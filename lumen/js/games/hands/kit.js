@@ -2,7 +2,7 @@
 // One exercise = one file here: play(stage, task, ctx) and verify(task). The tasks are data: js/data/exercises/<subject>.json,
 // described in tools/exercises/FORMAT.md. index.js there says which block has which exercise, so nothing big loads at the start.
 import { h, rich, vibrate, shuffle, empty } from '../../core/ui.js';
-import { R, C } from '../maths/kit.js';
+import { R, C } from '../basics.js';
 import { runTask, playRounds, feedbackBox, bring, focusOn, guard, fitMath, langFor, nameOf, spoken } from '../frame.js';
 import has from '../../data/exercises/index.js';
 

@@ -37,6 +37,7 @@ const blockOf = (id) => {
   fs.mkdirSync(out, { recursive: true });
   for (let k = 0; k < list.length; k += 12) {
     const res = await p.evaluate(async (part) => {
+      await (await import('/js/math/render.js')).mathReady?.();
       const { draw, drawingEl } = await import('/js/views/drawing.js');
       document.body.replaceChildren(); document.body.style.cssText = 'display:grid;grid-template-columns:repeat(4,358px);gap:12px;padding:12px;align-items:start';
       const msgs = [];

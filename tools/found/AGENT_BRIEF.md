@@ -4,7 +4,7 @@ Lumen is a Matura study app. For each Lernziel assigned to you, find the best te
 exactly those sources into a "Lumen pack" (JSON). Lumen shows these packs only when the learner switches
 "Generate with Claude" on for that Lernziel, labelled "From sources Claude found".
 
-Files (repository root = C:\Users\Egloff Daniel\Desktop\LernenApp):
+Files (paths from the repository root):
 - `tools/found/manifest.json`: every Lernziel: option, subject, lang, id, area, text, out (where the pack goes).
 - `tools/found/prompt_template.txt`: the full instructions and the exact JSON shape. Read it fully first. Fill
   {{SUBJECT}}, {{ID}}, {{AREA}}, {{TEXT}}, {{LANG}} from the manifest entry and follow it exactly. Its "reply with a

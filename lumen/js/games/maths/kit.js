@@ -6,28 +6,10 @@ import { localDecimals } from '../../math/decimals.js';
 import { mathInput } from '../../math/input.js';
 import { tex } from '../../math/render.js';
 import { h, rich, vibrate, shuffle } from '../../core/ui.js';
+import { R, C, gcd } from '../basics.js';
 import { playRounds, runTask, reveal } from './frame.js';
 
-export { h, rich, tex, shuffle, vibrate, mathInput, playRounds, runTask, reveal };
-
-/* ---------------- random numbers ---------------- */
-export const R = {
-  /** whole number from a to b, never one of `not` */
-  int(a, b, ...not) {
-    let v;
-    do v = a + Math.floor(Math.random() * (b - a + 1));
-    while (not.includes(v));
-    return v;
-  },
-  pick: (list) => list[Math.floor(Math.random() * list.length)],
-  shuffle,
-};
-export const gcd = (a, b) => {
-  a = Math.abs(a);
-  b = Math.abs(b);
-  while (b) [a, b] = [b, a % b];
-  return a;
-};
+export { h, rich, tex, shuffle, vibrate, mathInput, playRounds, runTask, reveal, R, C, gcd };
 
 /* ---------------- writing maths as typed text ("3x-4", "5x/3") ---------------- */
 /** "+3" / "-3" / "" for 0 */
@@ -104,7 +86,6 @@ export function same(a, b, { names, positive = false, tol = 1e-7 } = {}) {
 
 /* ---------------- drawing ---------------- */
 const NS = 'http://www.w3.org/2000/svg';
-export const C = { a: 'var(--accent)', b: 'var(--draw-b)', c: 'var(--draw-c)', t: 'var(--text)', m: 'var(--faint)', g: 'var(--good)' };
 /**
  * A coordinate plane that is redrawn as often as you like.
  *   const p = plane({ x: [-3, 5], y: [-5, 5], label: 'your curve and the target' });   el: p.el
