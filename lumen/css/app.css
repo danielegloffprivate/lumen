@@ -677,7 +677,56 @@ body::before {
 
 
 /* ===== new: games ===== */
-/* (rules of this part go here) */
+/* The frame of every game and exercise (js/games/frame.js) */
+.round-head { display: grid; gap: var(--s2); margin-bottom: var(--s4); }
+.ex-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.quiet-focus:not(button, a, input):focus { outline: none; }
+.next-btn, .ex-fb { scroll-margin-bottom: calc(var(--safe-b) + 1.25rem); }
+.has-calc :is(.next-btn, .ex-fb) { scroll-margin-bottom: calc(var(--safe-b) + 4.75rem); }
+.feedback.neutral { background: rgb(205 240 234 / .06); }
+.feedback .fb-title { display: flex; align-items: center; gap: var(--s2); }
+.feedback.good .fb-title .icon { color: var(--good); }
+.feedback.bad .fb-title .icon { color: var(--bad); }
+.feedback.neutral .fb-title .icon { color: var(--muted); }
+.feedback .fb-title + div:last-child:empty { display: none; }
+.feedback > div + div { margin-top: var(--s1); }
+.key-hint { display: none; }
+@media (hover: hover) and (pointer: fine) { .key-hint { display: block; } }
+.wide-math { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; scrollbar-width: none; }
+.recap { display: grid; gap: var(--s4); overflow-wrap: anywhere; hyphens: auto; }
+.ex-task { font-size: var(--t-l); line-height: 1.4; }
+/* Pair up: the terms are short, the meanings long */
+.match.pairs { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+.pairs .option { min-width: 0; padding: var(--s3); font-size: var(--t-s); overflow-wrap: anywhere; hyphens: auto; }
+.pairs .option.right, .pairs .option.wrong { padding-right: var(--s3); }
+.pairs .option.right::after, .pairs .option.wrong::after { top: 4px; right: 4px; margin: 0; width: 16px; height: 16px; }
+/* Fill the gap */
+.gap-sentence { font-size: var(--t-l); line-height: 1.7; overflow-wrap: anywhere; hyphens: auto; }
+.blank.filled { color: var(--good); border-color: var(--good); }
+.gap-why p { margin: var(--s1) 0 0; }
+.pills > .pill { min-height: 44px; max-width: 100%; overflow-wrap: anywhere; }
+/* Flashcards: both sides lie in one grid cell, so the card is as high as its longer side */
+.flash.fit { height: auto; user-select: auto; }
+.flash.fit .flash-inner { display: grid; min-height: 260px; height: auto; }
+.flash.fit .flash-face { position: static; grid-area: 1 / 1; min-width: 0; width: 100%; color: inherit; font-weight: var(--w-normal); overflow-wrap: anywhere; hyphens: auto; }
+.flash-text { max-width: 100%; }
+.flash.fit button.flash-face { cursor: pointer; }
+.flash.fit button.flash-face:active { background: var(--card-2); }
+/* Lightning T/F */
+.tf-switch { min-height: 44px; }
+.tf-clock { display: grid; grid-template-columns: minmax(0, 1fr) 2.4rem; gap: var(--s2); align-items: center; text-align: right; }
+.tf-clock[hidden] { display: none; }
+.tf-statement { min-height: 150px; display: flex; align-items: center; font-size: var(--t-l); line-height: 1.5; overflow-wrap: anywhere; hyphens: auto; }
+.tf-answers .btn { min-height: 64px; font-size: var(--t-m); }
+/* Sequence */
+.seq-list { padding: var(--s3); }
+.seq-list .slot { width: 100%; min-height: 48px; text-align: left; color: inherit; overflow-wrap: anywhere; hyphens: auto; }
+.seq-list .slot .grow { min-width: 0; }
+.seq-list button.slot .icon { color: var(--muted); }
+.seq-list div.slot { cursor: default; }
+.seq-empty { padding: var(--s3); }
+.seq-right { margin-top: var(--s3); }
+.seq-right ol { margin: var(--s1) 0 0; padding-left: 1.3rem; }
 /* ===== end: games ===== */
 
 
