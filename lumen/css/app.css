@@ -670,7 +670,33 @@ body::before {
 
 
 /* ===== new: pages ===== */
-/* (rules of this part go here) */
+/* Matura setup: one question per screen */
+.setup .topbar { margin-bottom: var(--s4); }
+.phases { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s2); list-style: none; margin: 0 0 var(--s5); padding: 0; }
+.phases li { padding-top: var(--s2); border-top: 4px solid var(--line-2); color: var(--muted); font-size: var(--t-s); }
+.phases .was { border-color: var(--good); }
+.phases .now { border-color: var(--accent); color: var(--text); font-weight: var(--w-strong); }
+.ask { font: var(--w-strong) var(--t-2xl)/1.2 var(--serif); margin-bottom: var(--s2); }
+.setup-group { margin-top: var(--s5); }
+.setup-group h3 { margin-bottom: var(--s1); }
+.setup-group .options { margin-top: var(--s3); }
+.setup-option { display: grid; gap: var(--s1); box-shadow: var(--lift); }
+.setup-option:disabled { background: rgb(205 240 234 / .04); box-shadow: none; }
+.setup-option:disabled b { color: var(--muted); font-weight: var(--w-normal); }
+.setup .mega-btn { margin-top: var(--s5); }
+.setup-next, .setup-second { margin-top: var(--s4); }
+.setup-date { margin: var(--s4) 0; }
+.setup-date p { margin: 0; }
+.setup-note { margin-top: var(--s4); }
+.setup-sum { display: grid; grid-template-columns: auto 1fr; gap: var(--s2) var(--s4); margin: var(--s4) 0; }
+.setup-sum dt { color: var(--muted); }
+.setup-sum dd { margin: 0; font-weight: var(--w-strong); }
+.setup-list { padding: var(--s4); }
+.setup-row { width: 100%; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; font: inherit; cursor: pointer; }
+.setup-row .grow { display: grid; gap: var(--s1); justify-items: start; }
+.setup-save { position: sticky; bottom: calc(var(--safe-b) + var(--s3)); z-index: 5; margin-top: var(--s5); padding: var(--s4); background: var(--float); box-shadow: var(--lift); }
+.field-error { margin: 0; color: var(--bad); font-size: var(--t-s); font-weight: var(--w-strong); }
+.field-error:empty { display: none; }
 /* ===== end: pages ===== */
 
 
