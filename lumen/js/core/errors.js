@@ -22,11 +22,11 @@ export function noteError(err, { where = '', quiet = false } = {}) {
   const list = [...read(), { at: new Date().toISOString(), page, text: tidy(err?.message || err), where: place }];
   try { localStorage.setItem(KEY, JSON.stringify(list.slice(-KEEP))); } catch { /* storage full: still show it */ }
   const offline = err instanceof TypeError && /fetch|load failed|network/i.test(err.message); // the screens tell about that themselves
-  if (quiet || offline || Date.now() - lastShown < QUIET) return;
-  lastShown = Date.now();
+  // Storage that is full or gone: core/storage-alert.js shows that with a banner that stays.
   const storage = /Quota|InvalidState|TransactionInactive|UnknownError/.test(err?.name || '') || /indexed ?db|quota/i.test(err?.message || '');
-  toast(storage ? 'This could not be saved on your device. Free some space or reload Lumen, then try again.'
-    : 'Something did not work. If a button stays stuck, reload Lumen. Your progress is saved.', 'bad');
+  if (quiet || offline || storage || Date.now() - lastShown < QUIET) return;
+  lastShown = Date.now();
+  toast('Something did not work. If a button stays stuck, reload Lumen. Your progress is saved.', 'bad');
 }
 
 export function setupErrors() {

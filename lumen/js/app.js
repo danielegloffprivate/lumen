@@ -1,6 +1,7 @@
 // Entry point: register plugins, define routes, start.
 // Only the first screen is loaded with the app. Every other screen comes with its own import(), so the first visit is
 // quick; the service worker stores all of them in the background, so they also open offline.
+import './core/text-size.js';
 import './games/index.js';
 import { route, render } from './core/router.js';
 import { setupUpdates, isBusy, savesData } from './core/update.js';
@@ -20,6 +21,17 @@ setupSidebar();
 setupMotion();
 setupCalculator();
 
+// The browser offers the installation once, early. views/settings.js listens for it, but may be loaded much later:
+// keep the offer and hand it over then.
+let installOffer = null;
+window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installOffer = e; }, { once: true });
+const profile = (name) => () => import('./views/profile.js').then((m) => {
+  const offer = installOffer;
+  installOffer = null;
+  if (offer) window.dispatchEvent(offer);
+  return m[name];
+});
+
 /* ---------------- screens ---------------- */
 const formulas = () => math.mathReady?.(); // KaTeX
 const views = {
@@ -34,11 +46,11 @@ const views = {
   oral: () => import('./views/oral.js').then((m) => m.default),
   plan: () => import('./views/plan.js').then((m) => m.default),
   play: () => import('./views/play.js').then((m) => m.default),
-  profile: () => import('./views/profile.js').then((m) => m.default),
-  settings: () => import('./views/profile.js').then((m) => m.settingsView),
+  profile: profile('default'),
+  settings: profile('settingsView'),
   story: () => import('./views/story.js').then((m) => m.default),
   subject: () => Promise.all([import('./views/subject.js'), import('./sources/index.js')]).then(([m]) => m.default),
-  sync: () => import('./views/profile.js').then((m) => m.syncView),
+  sync: profile('syncView'),
   topic: () => import('./views/topic.js').then((m) => m.default),
   trial: () => import('./views/trial.js').then((m) => m.default),
 };
