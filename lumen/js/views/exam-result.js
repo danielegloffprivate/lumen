@@ -10,8 +10,7 @@ import { instantiate, answerText } from '../math/templates.js';
 import { checkAnswer } from '../math/expr.js';
 import { mathInput } from '../math/input.js';
 import { tex } from '../math/render.js';
-import { skipButton } from './mega.js';
-import { megaLink, wayOn, stepButton, dayLine, megaDay } from './common.js';
+import { megaLink, wayOn, stepButton, dayLine, megaDay, skipButton } from './common.js';
 import { mark, look, lookAt } from './exam-core.js';
 import { pips, toTop } from './exam-parts.js';
 

@@ -15,6 +15,7 @@ const rules = {
   'no-duplicate-case': 'error', 'no-unreachable': 'error', 'no-const-assign': 'error', 'no-class-assign': 'error', 'no-func-assign': 'error',
   'no-import-assign': 'error', 'no-self-assign': 'error', 'no-self-compare': 'error', 'no-unsafe-negation': 'error',
   'no-unsafe-finally': 'error', 'no-loss-of-precision': 'error', 'use-isnan': 'error', 'valid-typeof': 'error', 'getter-return': 'error',
+  'no-unused-vars': ['error', { args: 'none', caughtErrors: 'none', ignoreRestSiblings: true }],
   'no-this-before-super': 'error', 'constructor-super': 'error', 'no-invalid-regexp': 'error', 'no-async-promise-executor': 'error',
 };
 export default [

@@ -4,7 +4,7 @@
 // Handing in is saved too, before anything is shown: there is no way back into an exam whose result you have seen.
 import { h, rich, toast } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, logActivity } from '../core/store.js';
-import { goBack, query } from '../core/router.js';
+import { query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
 import { takeLead, megaLink } from './common.js';
 import { mathInput } from '../math/input.js';

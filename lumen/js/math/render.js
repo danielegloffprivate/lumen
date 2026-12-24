@@ -26,7 +26,7 @@ const plainTex = (src) => String(src ?? '').replace(/\\,|\\;|\\!/g, ' ').replace
 
 function draw(span, src, display) {
   // htmlAndMathml: visual HTML plus hidden MathML, so screen readers can read formulas.
-  const opts = { throwOnError: true, displayMode: display, strict: 'ignore', output: 'htmlAndMathml' };
+  const opts = { throwOnError: true, displayMode: display, strict: 'ignore', trust: false, output: 'htmlAndMathml' };
   try { span.innerHTML = katex.renderToString(fixTex(src), opts); } catch { span.textContent = plainTex(src); }
 }
 

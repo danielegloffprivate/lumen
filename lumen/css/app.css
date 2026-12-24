@@ -405,9 +405,6 @@ details[open]:is(.panel, .card, .fold, :not([class])) > summary > .icon:last-chi
 .feedback.good > .icon:first-child { color: var(--good); }
 .feedback.bad > .icon:first-child { color: var(--bad); }
 .feedback.warn > .icon:first-child { color: var(--warn); }
-.result { display: grid; gap: var(--s3); padding-top: 6svh; text-align: center; }
-.result > p { margin: 0; }
-.result .end-actions { margin-top: var(--s4); }
 .score-ring { position: relative; width: 140px; height: 140px; margin: 0 auto; }
 .score-ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
 .score-ring b { position: absolute; inset: 0; display: grid; place-items: center; font-size: 30px; font-weight: var(--w-head); }
@@ -483,7 +480,7 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
   .home { max-width: none; }
   .home > .mega-btn { width: min(100%, 460px); margin: auto auto 0; }
   .home > .add-btn { margin-bottom: auto; }
-  .opening, .finale, .result { padding-top: var(--s4); }
+  .opening, .finale { padding-top: var(--s4); }
 }
 
 /* ==== 13. Formulas and answer fields ==== */

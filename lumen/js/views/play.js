@@ -7,8 +7,7 @@ import { getGame, gamesFor } from '../core/registry.js';
 import { goBack, query } from '../core/router.js';
 import { activeTimer } from '../core/active-time.js';
 import { stepDone } from '../matura/mega.js';
-import { takeLead, focusOn, gone, megaLink, megaDay, dayLine, wayOn, stepButton } from './common.js';
-import { skipButton } from './mega.js';
+import { takeLead, focusOn, gone, megaLink, megaDay, dayLine, wayOn, stepButton, skipButton } from './common.js';
 
 export default async function playView(root, { id, game }) {
   const lb = await getBlock(id);

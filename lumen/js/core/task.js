@@ -41,9 +41,6 @@ export function checkWord(typed, answers) {
 }
 
 /* ---------------- typed results ---------------- */
-/** Checked with the same rounding rule as the exercises and the exams (math/expr.js). */
-export const checkResult = (src, t) => checkAnswer(src, specFrom(t));
-
 function resultTex(t) {
   const one = (e) => {
     if (t.kind === 'expression') return toTex(parse(e, { decimalComma: false }));
