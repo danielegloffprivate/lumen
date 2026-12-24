@@ -1,7 +1,8 @@
 // Answer field for math: typing helpers (x, ^, √, π, …) and a live preview of what was understood.
 import { h } from '../core/ui.js';
 import { icon } from '../core/icons.js';
-import { parse, readExpr, toTex, splitAnswer } from './expr.js';
+import { parse, readExpr, toTex, splitAnswer, cutTail } from './expr.js';
+import { readUnit } from './units.js';
 import { tex } from './render.js';
 import { speakTex } from './speak.js';
 import { askText } from './ask.js';
@@ -22,7 +23,10 @@ let ids = 0;
  * answer: what the field is checked against (from templates.js or specFrom); gives kind, letters, unit and rounding rule.
  * rule: also say how to round when the question says nothing.
  */
-export function mathInput({ answer = null, kind = answer?.kind || 'number', vars = answer?.vars || ['x'], names = null, pi = true, many = false, label = '', placeholder, rule = false, onSubmit } = {}) {
+export function mathInput({
+  answer = null, kind = answer?.kind || 'number', vars = answer?.vars || ['x'], names = null, pi = true, many = false,
+  label = '', placeholder, rule = false, onSubmit,
+} = {}) {
   const numeric = kind === 'number' || kind === 'set';
   const id = `math-${++ids}`;
   const input = h('input', {
@@ -42,7 +46,10 @@ export function mathInput({ answer = null, kind = answer?.kind || 'number', vars
     ...(kind === 'equation' ? ['+', '−', '='] : ['−']), ...(kind === 'set' || many ? [';'] : []), '/', '(', ')', '^', '√', ...(pi ? ['π'] : []),
     ...(numeric ? ['×10ˣ'] : []), ...(numeric && matchMedia('(pointer: coarse)').matches ? ['abc'] : []),
   ];
-  const NAMES = { '^': 'to the power', '√': 'square root', 'π': 'pi', '/': 'divided by', '(': 'open bracket', ')': 'close bracket', '−': 'minus', '+': 'plus', '=': 'equals', ';': 'semicolon, separates two values', '×10ˣ': 'times ten to the power', abc: 'keyboard with letters' };
+  const NAMES = {
+    '^': 'to the power', '√': 'square root', 'π': 'pi', '/': 'divided by', '(': 'open bracket', ')': 'close bracket',
+    '−': 'minus', '+': 'plus', '=': 'equals', ';': 'semicolon, separates two values', '×10ˣ': 'times ten to the power', abc: 'keyboard with letters',
+  };
   const insert = (k) => {
     if (k === 'abc') return letters();
     const map = { '√': 'sqrt(', '−': '-', 'π': 'pi', '×10ˣ': '*10^' };
@@ -65,6 +72,12 @@ export function mathInput({ answer = null, kind = answer?.kind || 'number', vars
     onclick: () => { insert(k); input.focus(); },
   }, k)), numeric ? calcKey() : null);
 
+  /** One typed value as a formula; a unit behind it stays upright text ("15 m/s" is not 15·m/s). */
+  function valueTex(p) {
+    const { num, tail } = numeric ? cutTail(p) : { num: p, tail: '' }, u = tail && readUnit(tail);
+    return u ? `${toTex(parse(num))}\\,\\text{${u.text.replace(/[%$]/g, '\\$&')}}` : toTex(parse(p));
+  }
+
   function update() {
     const v = input.value.trim();
     wrap.classList.remove('ok', 'bad');
@@ -76,7 +89,7 @@ export function mathInput({ answer = null, kind = answer?.kind || 'number', vars
         return;
       }
       const parts = kind === 'expression' ? [v.replace(/^\s*[a-zA-Z]('?)\s*(\([a-z]\))?\s*=\s*/, '')] : splitAnswer(v);
-      preview.replaceChildren(tex(parts.map((p) => toTex(parse(p))).join(';\\quad ')));
+      preview.replaceChildren(tex(parts.map(valueTex).join(';\\quad ')));
     } catch {
       preview.replaceChildren(h('span', { class: 'faint small' }, '…'));
     }
@@ -87,7 +100,8 @@ export function mathInput({ answer = null, kind = answer?.kind || 'number', vars
   const longLabel = label.length > 14 && !/\\/.test(label);
   const wrap = h('div', { class: 'math-input' },
     h('div', { class: `row math-row ${longLabel ? 'label-above' : ''}` },
-      label ? h('span', { class: 'math-label' }, /[\\^_{}]/.test(label) ? partLabel(label) : label) : null, input, unit ? h('span', { class: 'math-label' }, unit) : null), // labels may be LaTeX (\varphi_{n})
+      label ? h('span', { class: 'math-label' }, /[\\^_{}]/.test(label) ? partLabel(label) : label) : null, // may be LaTeX (\varphi_{n})
+      input, unit ? h('span', { class: 'math-label' }, unit) : null),
     note, preview, pad);
   return {
     el: wrap,
@@ -114,4 +128,7 @@ export function mathInput({ answer = null, kind = answer?.kind || 'number', vars
 }
 
 /** Opens the calculator for this field (core/calculator.js listens for it). */
-export const calcKey = () => h('button', { type: 'button', class: 'math-key calc-open-key', 'data-calc': '', 'aria-label': 'Calculator', 'aria-controls': 'calculator', 'aria-expanded': 'false', onpointerdown: (e) => e.preventDefault() }, icon('calculator', 20));
+export const calcKey = () => h('button', {
+  type: 'button', class: 'math-key calc-open-key', 'data-calc': '', onpointerdown: (e) => e.preventDefault(),
+  'aria-label': 'Calculator', 'aria-controls': 'calculator', 'aria-expanded': 'false',
+}, icon('calculator', 20));

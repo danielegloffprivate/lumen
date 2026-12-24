@@ -308,7 +308,7 @@ export function splitAnswer(src, want = 0) {
 
 const CURRENCY = /^(CHF|Fr\.?|€|\$)\s*(?=[-\d.])/i;
 /** "48 km/h" → { num: "48", tail: "km/h" }: the words or units behind a number. Functions and constants belong to the number. */
-function cutTail(src) {
+export function cutTail(src) {
   const s = src.trim().replace(CURRENCY, '').replace(/\.-+$/, '');
   // "3 sin(2)", "2 pi", "4 sqrt(2)" are calculations, not units ("5 min" is not the function min)
   const calculation = new RegExp(`^(${FUNC_NAMES.filter((f) => !/^(min|max|sign|ceil|floor|binom|isint|gcd)$/.test(f)).join('|')}|pi|e)(?![a-zäöüV])`);

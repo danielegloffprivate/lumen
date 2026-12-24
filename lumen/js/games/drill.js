@@ -85,13 +85,15 @@ export default {
       open = ex.templateId === 'claude' ? null : { id: ex.templateId, hard: isHard, scope: ex.scope, at, parts: state, typed: saved?.typed || {} };
       save();
 
-      const given = h('div', { class: `card given ${many ? 'pinned' : ''}`, lang, tabindex: many ? '0' : null, role: many ? 'region' : null, 'aria-label': many ? 'Given' : null },
+      const region = many ? { tabindex: '0', role: 'region', 'aria-label': 'Given' } : {}; // scrolls on its own when long
+      const given = h('div', { class: `card given ${many ? 'pinned' : ''}`, lang, ...region },
         paragraphs(ex.lead ?? ex.text), ex.lead != null && !many ? h('div', null, rich(parts[0].text)) : null,
         ex.rule ? h('div', { class: 'small muted' }, rich(ex.rule)) : null);
       if (!ex.lead && ex.lead != null && many && !ex.rule) given.hidden = true;
       const found = h('div', { class: 'found' }), place = h('div');
       stage.replaceChildren(h('div', { class: 'stack fade-in' },
-        h('div', { class: 'row spread small muted' }, h('span', { lang }, ex.title || ''), h('span', null, again ? 'Back again: you missed this kind before' : isHard ? 'Exam level' : '')),
+        h('div', { class: 'row spread small muted' }, h('span', { lang }, ex.title || ''),
+          h('span', null, again ? 'Back again: you missed this kind before' : isHard ? 'Exam level' : '')),
         given, found, place,
         photoCheckButton(ui, () => ({ problem: ex.text, solution: `${ex.steps.join('\n')}\nAntwort: ${ex.answers.map(answerText).join(', ')}` }))));
       paintFound();
@@ -107,7 +109,8 @@ export default {
           const a = ex.answers[i], good = !state[k].shown || state[k].solved.includes(i);
           const body = [h('span', { class: good ? 'good-mark' : 'faint', 'aria-hidden': 'true' }, good ? '✓' : '·'), tex(answerText(a))];
           return a.kind === 'number'
-            ? h('button', { class: 'found-item', type: 'button', title: 'Put this result into the field', onpointerdown: (e) => e.preventDefault(), onclick: () => current?.insert(typedForm(a)) }, body)
+            ? h('button', { class: 'found-item', type: 'button', title: 'Put this result into the field',
+              onpointerdown: (e) => e.preventDefault(), onclick: () => current?.insert(typedForm(a)) }, body)
             : h('div', { class: 'found-item' }, body);
         })));
       }
@@ -127,7 +130,8 @@ export default {
         const say = h('div', { class: 'stack', role: 'status' }), help = h('ol', { class: 'steps small', lang, hidden: true });
         const checkBtn = h('button', { class: 'btn primary', onclick: () => check() }, many && at < parts.length - 1 ? `Check ${part.key || at + 1})` : 'Check');
         const helpBtn = h('button', { class: 'btn', onclick: () => nextHelp() });
-        const giveUp = h('button', { class: 'btn ghost block', hidden: !(st.tries || st.helped), onclick: () => showSolution() }, many ? `Show the solution of ${part.key || at + 1})` : 'Show the solution');
+        const giveUp = h('button', { class: 'btn ghost block', hidden: !(st.tries || st.helped), onclick: () => showSolution() },
+          many ? `Show the solution of ${part.key || at + 1})` : 'Show the solution');
         const actions = h('div', { class: 'btn-row' }, checkBtn, helpBtn);
 
         // The help ladder: hint → first step → next step … → solution. The last step holds the result, so it counts as the solution.
@@ -149,7 +153,7 @@ export default {
 
         place.replaceChildren(h('div', { class: 'stack fade-in' },
           many ? h('div', { class: 'small muted' }, `Part ${at + 1} of ${parts.length}`) : null,
-          part.text && many ? h('div', { class: 'part-text', lang }, h('b', null, `${part.key}) `), rich(part.text)) : many && part.key ? h('b', null, `${part.key})`) : null,
+          !many || !part.key ? null : h('div', { class: 'part-text', lang }, h('b', null, `${part.key}) `), rich(part.text || '')),
           h('div', { class: `stack ${fields.length > 1 ? 'several' : ''}` }, fields.map((f) => f.inp.el)),
           say, actions, help, giveUp));
         // Several fields: the keys (√, π, …) belong to the one you are in.
@@ -173,7 +177,8 @@ export default {
           if (!bad.length) return nextPart();
           bad.forEach((x) => { x.inp.mark(false); x.inp.say(`${slipOf(x.r, x.a) || `Not right yet. ${lookAgain()}`}`, { focus: false }); });
           const good = fields.length - bad.length;
-          say.replaceChildren(fields.length > 1 && good ? h('div', { class: 'small muted' }, `${good} of ${fields.length} right. Only the other ${bad.length === 1 ? 'one is' : 'ones are'} left.`) : '');
+          const rest = `${good} of ${fields.length} right. Only the other ${bad.length === 1 ? 'one is' : 'ones are'} left.`;
+          say.replaceChildren(fields.length > 1 && good ? h('div', { class: 'small muted' }, rest) : '');
           checkBtn.textContent = 'Check again';
           paintHelp();
           bad[0].inp.focus();
@@ -187,7 +192,8 @@ export default {
           const go = h('button', { class: 'btn primary block', onclick: nextPart }, last ? 'Continue' : `Go on with ${parts[at + 1].key || 'the next part'})`);
           actions.remove(); giveUp.remove(); help.hidden = true;
           if (last) return finishExercise();
-          say.replaceChildren(answersCard(part.answers, part.steps), h('p', { class: 'small muted' }, 'Read it through. The next part goes on with the right result.'), go);
+          say.replaceChildren(answersCard(part.answers, part.steps),
+            h('p', { class: 'small muted' }, 'Read it through. The next part goes on with the right result.'), go);
           go.focus({ preventScroll: true });
           say.scrollIntoView({ block: 'nearest' });
         }
@@ -205,7 +211,8 @@ export default {
       }
 
       const answersCard = (list, steps) => h('div', { class: 'card stack' },
-        h('div', null, h('b', null, list.length > 1 ? 'Answers' : 'Answer: '), list.length > 1 ? list.map((i) => h('div', null, tex(answerText(ex.answers[i])))) : tex(answerText(ex.answers[list[0]]))),
+        h('div', null, h('b', null, list.length > 1 ? 'Answers' : 'Answer: '),
+          list.length > 1 ? list.map((i) => h('div', null, tex(answerText(ex.answers[i])))) : tex(answerText(ex.answers[list[0]]))),
         steps.length ? h('ol', { class: 'steps', lang }, steps.map((s) => h('li', null, rich(s)))) : null);
 
       function finishExercise() {
@@ -226,7 +233,8 @@ export default {
         const all = answersCard(ex.answers.map((_, i) => i), ex.steps);
         const fb = feedback(own > 0, title, null);
         place.replaceChildren(h('div', { class: 'stack fade-in' }, fb,
-          right ? h('details', { class: 'card fold' }, h('summary', null, 'See the solution'), all) : all, nextButton(right, ex.templateId === 'claude' ? null : { id: ex.templateId, isHard })));
+          right ? h('details', { class: 'card fold' }, h('summary', null, 'See the solution'), all) : all,
+          nextButton(right, ex.templateId === 'claude' ? null : { id: ex.templateId, isHard })));
         given.classList.remove('pinned');
         fb.scrollIntoView({ block: 'nearest' });
         place.querySelector('.btn.primary')?.focus({ preventScroll: true });
@@ -236,16 +244,21 @@ export default {
     /** After an exercise: the main way on is the same type again when it did not work, else the next one. */
     function nextButton(right, type = null) {
       const enough = attempted >= MAX_PROBLEMS || (secure && streak >= STREAK_GOAL + 2);
-      const next = (cls) => (enough ? h('button', { class: cls, onclick: end }, 'Finish') : h('button', { class: cls, onclick: () => show(pick()) }, secure ? 'Keep practising' : 'Next exercise'));
+      const next = (cls) => (enough ? h('button', { class: cls, onclick: end }, 'Finish')
+        : h('button', { class: cls, onclick: () => show(pick()) }, secure ? 'Keep practising' : 'Next exercise'));
       const same = !right && type && find(type.id, type.isHard);
       return h('div', { class: 'stack' },
-        same ? h('button', { class: 'btn primary block', onclick: () => { lastId = type.id; show({ ex: make(same), isHard: type.isHard }); } }, 'Same type, new numbers') : next('btn primary block'),
+        same ? h('button', { class: 'btn primary block', onclick: () => { lastId = type.id; show({ ex: make(same), isHard: type.isHard }); } },
+          'Same type, new numbers') : next('btn primary block'),
         h('div', { class: 'btn-row' }, same ? next('btn') : null, h('button', { class: 'btn', onclick: harder }, 'Exam level')),
         secure && !enough ? h('button', { class: 'btn ghost block', onclick: end }, 'Finish: this block is secure') : null);
     }
 
     /** A result the way it would be typed, with all its digits. */
-    const typedForm = (a) => { const v = String(+a.value.toPrecision(10)).replace(/e\+?(-?\d+)/, '*10^($1)'); return /^-|\*/.test(v) ? `(${v})` : a.de ? v.replace('.', ',') : v; };
+    function typedForm(a) {
+      const v = String(+a.value.toPrecision(10)).replace(/e\+?(-?\d+)/, '*10^($1)').replace('.', a.de ? ',' : '.');
+      return /^-|\*/.test(v) ? `(${v})` : v;
+    }
     const paragraphs = (text) => String(text).split('\n').filter((t) => t.trim()).map((t) => h('div', null, rich(t)));
 
     async function harder(e) {
