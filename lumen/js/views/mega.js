@@ -55,6 +55,7 @@ export default async function megaView(root) {
     if (left) { open(left.href, left.lead); return undefined; }
   }
 
+  let rounds = 0; // of questions, one after the other
   let ctx, plan, ep, mega, blocks, why = ''; // why: when there is no next step
   let opening = null; // the next step that is just being opened
   await load();
@@ -160,7 +161,6 @@ export default async function megaView(root) {
   /* ---- Questions that come back ---- */
   // After the first step what you still know from last time, later questions that are due: mistakes always, the others
   // as long as there is room for them. With time left for repetition, up to MORE_ROUNDS short rounds follow each other.
-  let rounds = 0;
   async function dueQuestions(more = false) {
     const ask = plan.rhythm.echoes;
     if (!ask || (!more && ep.steps <= (ep.echoAt || 0))) return null;

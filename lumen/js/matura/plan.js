@@ -197,7 +197,7 @@ export const finalBlocks = (subjects) => subjects.filter((x) => x.final).flatMap
 // Minutes of repetition that wait now: { all, last }, last = only the last round before an exam.
 async function waitingFor(subjects, { prog, mega, rhythm }) {
   const open = subjects.filter((x) => !x.over), only = new Set(open.flatMap((x) => x.st.blocks.map((b) => b.id))), final = finalBlocks(open);
-  const [all, last] = rhythm.echoes ? await Promise.all([countWaiting({ only, final }), final.length ? countWaiting({ only: new Set(), final }) : 0]) : [0, 0];
+  const { all, last } = rhythm.echoes ? await countWaiting({ only, final }) : { all: 0, last: 0 };
   const due = rhythm.review ? finishedBlocks({ plan: { subjects: open }, prog, mega: mega || {}, now: Date.now(), allowed: () => true }).filter((e) => e.over >= 1).length : 0;
   return { all: all * QUESTION_MIN + due * REVIEW_MIN, last: last * QUESTION_MIN };
 }

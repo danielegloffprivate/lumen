@@ -122,6 +122,6 @@ test('without time only mistakes come; before an exam every block is asked once 
   assert.deepEqual(await ask({}), ['b1c', 'b2a']);
   const final = await Promise.all(['b1', 'b2'].map(async (id) => ({ lb: await db.get('blocks', id), since: Date.now() - 21 * DAY })));
   assert.deepEqual(await ask({ final }), ['b1c', 'b2b', 'b1b', 'b2a', 'b1a']);
-  assert.equal(await memory.countWaiting({ final }), 5);
-  assert.equal(await memory.countWaiting({ only: new Set() }), 0);
+  assert.deepEqual(await memory.countWaiting({ final }), { all: 5, last: 4 });
+  assert.equal((await memory.countWaiting({ only: new Set() })).all, 0);
 });

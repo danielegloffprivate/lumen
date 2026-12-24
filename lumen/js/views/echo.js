@@ -72,7 +72,7 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
     await note({ ms, score, max: entries.length });
     const all = score === entries.length;
     top.replaceChildren();
-    const next = h('button', { class: 'btn primary block btn-main', onclick: () => onDone?.({ score, max: entries.length }) }, doneLabel);
+    const next = h('button', { class: 'btn primary block btn-main', onclick: () => { next.disabled = true; onDone?.({ score, max: entries.length }); } }, doneLabel); // one tap is enough: the next step is worked out
     body.replaceChildren(h('div', { class: 'stack center fade-in' },
       h('h1', null, `${score} of ${entries.length} remembered`),
       bar(entries.length ? score / entries.length : 0, all ? 'good' : ''),

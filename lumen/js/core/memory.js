@@ -209,6 +209,13 @@ async function askedScenes(blockId, items) {
   return sceneKeys.get(blockId);
 }
 
+// What is remembered of these blocks: Map id → items. Many blocks are read in one go, that is much faster on a phone.
+async function itemsFor(ids) {
+  const want = new Set(ids);
+  const rows = ids.length > 20 ? await db.prefix('kv', memKey('')) : await Promise.all(ids.map((id) => db.get('kv', memKey(id))));
+  return new Map(rows.filter(Boolean).map((r) => [r.key.slice(4), r.value?.items || {}]).filter(([id]) => want.has(id)));
+}
+
 /** What is remembered of every question of the finished blocks, for counting (matura/wins.js). */
 export async function allItems() {
   const rows = await Promise.all((await finishedIds()).map((id) => db.get('kv', memKey(id))));
@@ -219,11 +226,10 @@ export async function allItems() {
 export async function allMemory() {
   const [hidden, finished] = await Promise.all([hiddenIds(), finishedIds()]);
   const ids = finished.filter((id) => !hidden.blocks.has(id));
-  // One read per finished block: the kv store also holds saved journeys, which are big.
-  const rows = await Promise.all(ids.map((id) => db.get('kv', memKey(id))));
-  const list = await Promise.all(rows.map(async (r, i) => {
-    const items = r?.value?.items || {};
-    return { blockId: ids[i], items: comingBack(items, await askedScenes(ids[i], items)) };
+  const all = await itemsFor(ids);
+  const list = await Promise.all(ids.map(async (blockId) => {
+    const items = all.get(blockId) || {};
+    return { blockId, items: comingBack(items, await askedScenes(blockId, items)) };
   }));
   return list.filter((m) => Object.keys(m.items).length);
 }
@@ -257,23 +263,24 @@ const askable = (lb) => { if (!keysOf.has(lb)) keysOf.set(lb, new Set(itemsOf(lb
  */
 async function onceMore(final) {
   if (!final?.length) return [];
-  const finished = new Set(await finishedIds()), out = [];
-  await Promise.all(final.filter((f) => finished.has(f.lb.id)).map(async ({ lb, since }) => {
-    const list = Object.entries((await getMem(lb.id)).items).filter(([key]) => askable(lb).has(key));
+  const finished = new Set(await finishedIds()), blocks = final.filter((f) => finished.has(f.lb.id)), out = [];
+  const all = await itemsFor(blocks.map((f) => f.lb.id));
+  for (const { lb, since } of blocks) {
+    const list = Object.entries(all.get(lb.id) || {}).filter(([key]) => askable(lb).has(key));
     const again = list.filter(([, s]) => s.last < since)
       .sort(([, a], [, b]) => isMissed(b) - isMissed(a) || (a.box || 0) - (b.box || 0) || a.last - b.last);
     again.slice(0, Math.max(0, PER_BLOCK - (list.length - again.length))).forEach(([key, s], turn) => out.push({ blockId: lb.id, key, s, turn }));
-  }));
+  }
   return out.sort((a, b) => a.turn - b.turn || (a.s.box || 0) - (b.s.box || 0) || a.s.last - b.s.last);
 }
 
-/** How many questions wait now: the ones that are due, and the last round before an exam (final, see onceMore). */
+/** How many questions wait now: { all, last }. last: the last round before an exam (final, see onceMore); all: with the ones that are due. */
 export async function countWaiting({ now = Date.now(), only = null, final = null } = {}) {
-  const ids = new Set((await onceMore(final)).map((d) => `${d.blockId}|${d.key}`));
+  const ids = new Set((await onceMore(final)).map((d) => `${d.blockId}|${d.key}`)), last = ids.size;
   for (const { blockId, items } of await allMemory()) {
     if (!only || only.has(blockId)) for (const [key, s] of Object.entries(items)) if (s.due <= now) ids.add(`${blockId}|${key}`);
   }
-  return ids.size;
+  return { all: ids.size, last };
 }
 
 /** Questions to ask now, spread over different blocks: every mistake that is due, then the last round before an exam
