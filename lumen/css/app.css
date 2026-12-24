@@ -338,6 +338,7 @@ details[open]:is(.panel, .card, .fold, :not([class])) > summary > .icon:last-chi
 .dots i.cur { background: var(--text); }
 .progress-steps { display: flex; align-items: center; gap: var(--s3); margin-bottom: var(--s4); color: var(--muted); font-size: var(--t-s); }
 .progress-steps > :is(.dots, .bar) { flex: 1; }
+.round-head .progress-steps { margin: 0; }
 /* Three in a row */
 .streak-pips { display: flex; gap: 6px; }
 .streak-pips i { width: 14px; height: 14px; background: var(--line-2); }
@@ -472,7 +473,8 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 /* Turned sideways: the top bar stays in its corner, the rest stands in the middle */
 @media (orientation: landscape) and (max-height: 520px) {
   .greeting, .map { display: none; }
-  .home > .mega-btn { margin-top: auto; }
+  .home { max-width: none; }
+  .home > .mega-btn { width: min(100%, 460px); margin: auto auto 0; }
   .home > .add-btn { margin-bottom: auto; }
   .opening, .finale, .result { padding-top: var(--s4); }
 }
