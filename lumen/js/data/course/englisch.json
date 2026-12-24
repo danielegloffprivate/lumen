@@ -5,7 +5,7 @@
   "zweitsprache-01": {
    "level": 1,
    "after": [],
-   "minutes": 51,
+   "minutes": 55,
    "intro": "The Tower's first floor is a hall of open books, their pages turning on their own. Mira unrolls a blank corner of the map. \"Read before you climb,\" she says.",
    "outro": "Ink spreads across the first corner. Pim grins at the turning pages. Somewhere above, a door creaks open."
   },
@@ -44,7 +44,7 @@
     "zweitsprache-10",
     "zweitsprache-11"
    ],
-   "minutes": 100,
+   "minutes": 101,
    "intro": "A workshop full of broken and half-built pieces sits behind a low door. Mira sets down her tools. \"Take them apart. Then build them again.\"",
    "outro": "The workshop takes its shape on the map. Pim holds up something he made. Mira almost smiles."
   },
@@ -71,14 +71,14 @@
   "zweitsprache-10": {
    "level": 1,
    "after": [],
-   "minutes": 24,
+   "minutes": 25,
    "intro": "In a quiet side room, thousands of small tiles hang from threads, each one humming softly. Pim reaches for one. Mira nods. \"Start with these.\"",
    "outro": "The side room is inked in. Pim pockets a tile for luck. The humming follows you up the stairs."
   },
   "zweitsprache-11": {
    "level": 2,
    "after": [],
-   "minutes": 28,
+   "minutes": 30,
    "intro": "A stairwell of gears and hinges turns slowly, each piece fitting the next. Mira traces it with her finger. \"Everything here holds together. Learn how.\"",
    "outro": "Mira draws the gears into place. Pim stops tripping on the steps. The stairwell now leads somewhere new."
   },
@@ -116,7 +116,7 @@
    "after": [
     "zweitsprache-12"
    ],
-   "minutes": 70,
+   "minutes": 79,
    "intro": "An echo chamber returns every sound you make, softly, a moment later. Pim hums and laughs at the echo. Mira listens closely to yours.",
    "outro": "The echo chamber turns to ink. Your voice comes back steadier. Pim swears the walls are listening now.",
    "prep": [
@@ -126,7 +126,7 @@
   "zweitsprache-16": {
    "level": 2,
    "after": [],
-   "minutes": 36,
+   "minutes": 44,
    "intro": "A side wing holds old maps of distant shores, tapestries and worn coins. Mira lingers here longer than anywhere. \"Some roads start far away.\"",
    "outro": "Mira inks the side wing with care. Pim asks to come back someday. A second wing waits across the hall."
   },
@@ -135,7 +135,7 @@
    "after": [
     "zweitsprache-16"
    ],
-   "minutes": 35,
+   "minutes": 41,
    "intro": "Across the hall, a gallery hangs two portraits face to face. One looks a lot like home. Pim stares at both, puzzled.",
    "outro": "The twin gallery joins the map. Pim decides he likes both portraits. Mira says nothing, but she nods."
   },
@@ -160,7 +160,7 @@
   "zweitsprache-22": {
    "level": 1,
    "after": [],
-   "minutes": 49,
+   "minutes": 51,
    "intro": "A library door bears a long list of names carved into its frame. Mira runs her hand along them. \"Choose your companions for the climb.\"",
    "outro": "The library entrance is inked in. Pim reads the names aloud, badly. Shelves rise behind the door."
   },
@@ -170,7 +170,7 @@
     "zweitsprache-22",
     "zweitsprache-16"
    ],
-   "minutes": 31,
+   "minutes": 33,
    "intro": "A portrait corridor lines the library, each painted face beside a window onto its own time. Pim stops at every one. Mira lets him.",
    "outro": "The corridor of faces joins the map. Pim waves goodbye to a portrait. The windows seem to follow you."
   },
@@ -180,7 +180,7 @@
     "zweitsprache-18",
     "zweitsprache-01"
    ],
-   "minutes": 67,
+   "minutes": 68,
    "intro": "In a puppet theatre between the shelves, little figures wait on strings. Pim tugs one. Mira sits in the front row. \"Watch who moves, and why.\"",
    "outro": "The theatre is drawn in, curtain and all. Pim bows to the puppets. Mira points to a stained-glass window ahead."
   },
@@ -190,7 +190,7 @@
     "zweitsprache-23",
     "zweitsprache-24"
    ],
-   "minutes": 130,
+   "minutes": 131,
    "intro": "A stained-glass window throws coloured light across the floor. Each pane was made with care, in its own age. Mira asks you to look closely.",
    "outro": "The window's colours spill onto the map in ink. Pim tries to name them all. A hushed chamber opens beyond.",
    "prep": [
