@@ -94,5 +94,11 @@ export default async function playView(root, { id, game }) {
   }
 
   start();
-  return () => { timer.stop(); if (typeof cleanup === 'function') cleanup(); };
+  return () => {
+    // Left before the end: the time was study time all the same, but it is no play and no result.
+    const ms = timer.ms();
+    if (!finished && ms > 20000) logActivity({ type: 'game-part', game: g.id, ms, blockId: id, topicId: lb.topicId }).catch(() => {});
+    timer.stop();
+    if (typeof cleanup === 'function') cleanup();
+  };
 }

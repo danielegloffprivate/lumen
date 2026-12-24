@@ -69,11 +69,11 @@ export function firstPass(activity) {
     if (!a.blockId) continue;
     const s = seen.get(a.blockId) || { exam: false, drill: false };
     seen.set(a.blockId, s);
-    const drill = a.type === 'game' && a.game === 'drill';
+    const drill = (a.type === 'game' || a.type === 'game-part') && a.game === 'drill'; // the trainer goes on where you left it
     const story = a.type === 'intro' || a.type === 'scene' || a.type === 'story';
     if (!(story && !s.exam) && !(a.type === 'exam' && !s.exam) && !(drill && !s.drill)) continue;
     if (a.type === 'exam') s.exam = true;
-    if (drill) s.drill = true;
+    if (drill && a.type === 'game') s.drill = true;
     out.set(a.blockId, (out.get(a.blockId) || 0) + a.ms / 60000);
   }
   return out;

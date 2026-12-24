@@ -79,7 +79,7 @@ export function restoreButton(onDone, { cls = 'btn block', label = 'Restore a ba
     if (!file) return;
     msg.say('');
     btn.disabled = true; btn.textContent = 'Restoring…';
-    try { const text = await restoreFile(file); if (text) onDone(text); } catch (e) { msg.say(e.message); }
+    try { const text = await restoreFile(file); if (text) await onDone(text); } catch (e) { msg.say(e.message); }
     btn.disabled = false; btn.textContent = label;
   });
   return h('div', { class: 'stack' }, btn, input, msg);

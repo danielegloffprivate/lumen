@@ -8,6 +8,7 @@ import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
 import { OFFICIAL, SLOTS, subjectsFor } from '../data/matura.js';
 import { readyIndex, ensureAllReady, onReady } from '../matura/readymade.js';
 import { go, goBack, query, render } from '../core/router.js';
+import { restoreButton } from './backup.js';
 import {
   CHOICES, STEPS, ASK, FIXED, LEVELS, optionOf, clash, hardClash, assumedDate, lastSession, dateProblem, niceDate,
   draftFrom, isOpen, isComplete, isChanged, datesClash, saveSetup, ownTopics,
@@ -128,36 +129,18 @@ const nextButton = (ctx) => h('button', { class: 'btn primary block setup-next',
 
 /** Somebody who used Lumen before: their progress comes back instead of a new setup. */
 function haveProgress() {
-  const input = h('input', { type: 'file', accept: '.json,application/json', class: 'hidden', 'aria-label': 'Backup file' });
-  const error = h('p', { class: 'say-error', role: 'alert' });
-  input.addEventListener('change', async () => {
-    const file = input.files[0];
-    input.value = '';
-    if (!file) return;
-    error.textContent = '';
-    try {
-      const { restoreBackup } = await import('./settings.js');
-      let b = null;
-      try { b = JSON.parse(await file.text()); } catch { /* not a backup: said below */ }
-      if (b?.format !== 'lumen-backup') {
-        error.textContent = 'This is not a Lumen backup. Choose a file named lumen-backup-….json.';
-        return;
-      }
-      await restoreBackup(b.data);
-      if (!(await getMatura())?.configured) { error.textContent = 'The backup was restored, but it has no Matura setup in it. Go on here.'; return; }
-      await clearDraft(DRAFT);
-      toast('Backup restored. Welcome back.', 'good');
-      go('/');
-    } catch (e) {
-      console.warn(e);
-      error.textContent = 'The backup could not be restored. Nothing was lost, you can try again.';
-    }
-  });
+  const say = h('p', { class: 'say-error', role: 'alert' });
+  const restored = async (text) => {
+    if (!(await getMatura())?.configured) { say.textContent = 'The backup was restored, but it has no Matura setup in it. Go on here.'; return; }
+    await clearDraft(DRAFT);
+    toast(`${text} Welcome back.`, 'good');
+    go('/');
+  };
   return h('section', { class: 'setup-group' }, h('h3', null, 'Used Lumen before?'),
     h('div', { class: 'btn-row' },
-      h('button', { class: 'btn ghost', onclick: () => input.click() }, 'Restore a backup'),
+      restoreButton(restored, { cls: 'btn ghost block', label: 'Restore a backup' }),
       h('a', { class: 'btn ghost', href: '#/sync' }, 'Connect sync')),
-    error, input);
+    say);
 }
 
 function levelStep(ctx) {

@@ -16,6 +16,8 @@ import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
 import { examClock } from './exam-clock.js';
 
 const points = (n) => `${n} ${n === 1 ? 'point' : 'points'}`;
+// Answers Claude is grading: 'draft key:task' → promise of the grade. They go on when you leave, and the grade goes into the draft.
+const running = new Map();
 const LOG_MAX = 45 * 60000; // the study log takes at most 45 minutes per entry
 
 export default async function trialView(root, { id }) {
@@ -170,6 +172,7 @@ export default async function trialView(root, { id }) {
     line.replaceChildren();
     alarm.replaceChildren(saver.note);
     const { grades } = state;
+    let grading = 0, saving = false;
     const settings = await getSettings();
     qs.forEach((q, k) => { if (q.type === 'mc' && q.answer >= 0) grades[k] ||= { points: state.answers[k] === String(q.answer) ? q.points : 0, feedback: '' }; });
     const sum = () => grades.reduce((s, g) => s + (g?.points || 0), 0);
@@ -186,19 +189,31 @@ export default async function trialView(root, { id }) {
       const open = missing(), blanks = grades.filter((g, k) => !g && blank(k)).length;
       total.replaceChildren(h('b', { class: 'exam-sum' }, `${sum()} of ${points(maxPts)}`),
         h('div', { class: 'small muted' }, open ? `${qs.length - open} of ${qs.length} tasks graded` : `${Math.round((sum() / maxPts) * 100)}% · grade ≈ ${swissGrade(sum() / maxPts)}`));
-      saveBtn.disabled = open > 0;
-      saveBtn.textContent = open ? `${open} ${open === 1 ? 'task' : 'tasks'} still to grade` : 'Save the result';
+      saveBtn.disabled = open > 0 || grading > 0 || saving;
+      saveBtn.textContent = grading ? 'Claude is still grading…' : open ? `${open} ${open === 1 ? 'task' : 'tasks'} still to grade` : 'Save the result';
       zero.hidden = !blanks;
       zero.textContent = blanks === 1 ? 'Give the blank task 0 points' : `Give the ${blanks} blank tasks 0 points`;
     };
 
-    /** Asks Claude for one task. Returns false when it did not work. */
+    /** The grade goes straight into the draft: it is kept even when this screen is gone by then. */
+    async function grade(k) {
+      const answer = state.answers[k], g = await gradeAnswer(subject.name, qs[k], answer);
+      await db.update('kv', `draft:${key}`, (r) => {
+        if (r?.value.phase !== 'correct' || r.value.answers[k] !== answer) return undefined;
+        return { ...r, value: { ...r.value, grades: r.value.grades.map((x, n) => (n === k ? g : x)) } };
+      }).catch((e) => console.warn('Grade:', e));
+      return g;
+    }
+    /** Asks Claude for one task (or waits for the answer already on its way). Returns false when it did not work. */
     async function ask(k, say) {
+      const job = `${key}:${k}`;
+      if (!running.has(job)) running.set(job, grade(k).finally(() => running.delete(job)));
       say('Claude is grading…');
-      try { grades[k] = await gradeAnswer(subject.name, qs[k], state.answers[k]); say(''); return true; } catch (e) {
+      grading++; paintTotal();
+      try { grades[k] = await running.get(job); say(''); return true; } catch (e) {
         say(`Not graded: ${e.message} Give the points yourself or try again.`);
         return false;
-      } finally { cards[k].paint(); changed(); }
+      } finally { grading--; cards[k].paint(); if (stage.isConnected) changed(); }
     }
 
     const cards = qs.map((q, k) => {
@@ -241,22 +256,26 @@ export default async function trialView(root, { id }) {
       total, all, zero, cards.map((c) => c.el), saveBtn));
     paintTotal();
     toTop(stage);
+    qs.forEach((q, k) => { if (running.has(`${key}:${k}`)) ask(k, cards[k].say); }); // asked before you left
 
     async function finish() {
-      const score = sum(), ms = state.finalMs ??= timer.ms();
-      saveBtn.disabled = true;
+      if (saving) return;
+      saving = stage.inert = true; // no other points while these are being saved
+      paintTotal();
+      const score = sum(), ms = state.finalMs ??= timer.ms(), at = state.savedAt ??= Date.now();
       const base = { subject: trial.subject, trialId: trial.id };
       const parts = {
         attempt: async () => {
           const now = await getTrial(id) || trial;
-          await saveTrial({ ...now, attempts: [...(now.attempts || []), { at: Date.now(), ms: state.used, score, max: maxPts, perQuestion: grades.map((g) => g.points) }] });
+          const others = (now.attempts || []).filter((a) => a.at !== at); // saved again after an error: still one attempt
+          await saveTrial({ ...now, attempts: [...others, { at, ms: state.used, score, max: maxPts, perQuestion: grades.map((g) => g.points) }] });
         },
         log: () => logActivity({ type: 'trial', ms: Math.min(ms, LOG_MAX), score, max: maxPts, ...base }),
       };
       for (let rest = ms - LOG_MAX, n = 1; rest > 0; rest -= LOG_MAX, n++) parts[`log${n}`] = () => logActivity({ type: 'trial', ms: Math.min(rest, LOG_MAX), ...base });
       try {
         for (const [name, run] of Object.entries(parts)) {
-          if (state.done.includes(name)) continue;
+          if (name !== 'attempt' && state.done.includes(name)) continue; // the attempt again: the points may be others now
           await run();
           state.done.push(name);
           await saver.now();
@@ -265,10 +284,12 @@ export default async function trialView(root, { id }) {
       } catch (e) {
         console.error(e);
         toast('The result could not be saved on this device. Your points are still here: try again.', 'bad');
-        saveBtn.disabled = false;
+        saving = stage.inert = false;
+        paintTotal();
         return;
       }
       timer.stop(); saver = null;
+      if (!stage.isConnected) return; // left meanwhile
       toast(`Saved · grade ≈ ${swissGrade(score / maxPts)}`, 'good');
       goBack(back);
     }

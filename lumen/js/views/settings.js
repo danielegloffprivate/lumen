@@ -6,7 +6,6 @@ import { packStore, onPackStore, storeAllPacks } from '../matura/readymade.js';
 import { clearProgress } from '../matura/journeys.js';
 import { signOutSync, setSyncConfig } from '../sync/service.js';
 import { syncIdle } from '../sync/engine.js';
-import { restore } from '../core/backup.js';
 import { getTextSize, setTextSize, TEXT_SIZES } from '../core/text-size.js';
 import { testKey } from '../ai/claude.js';
 import { getUsage } from '../core/usage.js';
@@ -16,9 +15,6 @@ import { act, choices, messageLine } from './form.js';
 
 let installPrompt = null;
 window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installPrompt = e; });
-
-/** Puts a backup and this device together (views/matura-setup.js, first start). Returns how many records changed. */
-export const restoreBackup = async (data) => (await restore(data)).changed;
 
 /* ---------- learning ---------- */
 export async function learningPanel(root) {

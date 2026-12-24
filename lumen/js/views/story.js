@@ -6,7 +6,7 @@
 // In the Mega Story a STEP is a few scenes (?scenes=). At its end the story simply goes on, unless the day has something
 // due there (questions that come back, the end of a leg or of the day): then it hands over to #/mega.
 import { icon } from '../core/icons.js';
-import { h, rich, toast } from '../core/ui.js';
+import { h, rich, toast, uid } from '../core/ui.js';
 import { reveal as scrollTo } from '../core/motion.js';
 import { getBlock, getProgress, updateProgress, logActivity, dayKey } from '../core/store.js';
 import { goBack, query, render } from '../core/router.js';
@@ -56,6 +56,7 @@ export default async function storyView(root, { id }) {
   const openRound = savedToday?.round?.kind === 'end' ? savedToday : null;
   if (openRound) { d = openRound; i = scenes.length; }
   const save = () => saveDraft(draftKey, d).catch(() => {}); // the story goes on, even when the device can't save
+  if (d.round && !savedToday) d.round.log = null; // that day has its own entry in the study log
   const timer = activeTimer(savedToday && d.round ? d.round.ms || 0 : d.log?.day === dayKey() ? d.log.ms : 0);
 
   /* ---- the frame ---- */
@@ -92,12 +93,19 @@ export default async function storyView(root, { id }) {
   async function logScene() {
     if (paused || i >= scenes.length || d.round || !(d.intro || i)) return;
     const today = dayKey();
-    if (d.log?.day !== today) { if (d.log) timer.reset(); d.log = { id: crypto.randomUUID?.() || `scene-${Date.now()}-${Math.random()}`, day: today, ms: 0 }; }
+    if (d.log?.day !== today) { if (d.log) timer.reset(); d.log = { id: uid(), day: today, ms: 0 }; }
     d.log.ms = timer.ms();
     if (d.log.ms < 5000 && !d.max) return;
     await logActivity({ id: d.log.id, type: 'scene', ms: d.log.ms, score: d.right, max: d.max, blockId: id, topicId: lb.topicId });
   }
+  /** The same for a round of questions; its result comes with the last answer. */
+  function logRound(result = {}) {
+    const r = d.round, today = dayKey();
+    if (r.log?.day !== today) { if (r.log) timer.reset(); r.log = { id: uid(), day: today }; }
+    return logActivity({ id: r.log.id, type: 'echo', ms: timer.ms(), blockId: id, topicId: lb.topicId, ...result });
+  }
   const onLeave = () => {
+    if (d.round && timer.ms() > 20000) logRound().catch(() => {}); // left halfway: the time counts already
     if (d.round) d.round.ms = timer.ms();
     logScene().catch(() => {});
     save();
@@ -366,7 +374,7 @@ export default async function storyView(root, { id }) {
     const step = async () => {
       if (r.k >= list.length) {
         lock();
-        await logActivity({ type: 'echo', ms: timer.ms(), score: r.score, max: r.max, blockId: id, topicId: lb.topicId });
+        await logRound({ score: r.score, max: r.max });
         timer.reset();
         return done(r.score, r.max);
       }

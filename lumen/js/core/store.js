@@ -31,7 +31,8 @@ export const setSettings = (patch) => updateKv('settings', (v) => withDefaults({
 
 /* ---------- study log & streak ----------
    Every finished activity is logged: { id, at, day, type, ms, score, max, blockId, topicId, subject }
-   type: 'scene' | 'story' | 'game' | 'exam' | 'topic-exam' | 'trial'. Statistics are computed from this log. */
+   type: 'scene' | 'story' | 'game' | 'exam' | 'topic-exam' | 'trial' …; 'game-part' and 'exam-part': left before the end,
+   so only the time counts, it is no play and no result. Statistics are computed from this log. */
 export const DAY_STARTS = 4; // a study day ends at 4 in the morning, so midnight never cuts through a session
 /** The date on the calendar, for exam dates and the like. */
 export const dateKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
