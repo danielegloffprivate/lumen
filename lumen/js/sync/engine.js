@@ -17,7 +17,7 @@ const MAX_BATCH_BYTES = 1.5e6;
 const MAX_FILE = 50 * 1024 * 1024; // limit of the storage bucket (supabase/schema.sql)
 const MIN = 60 * 1000;
 
-const strip = (rec) => { const { _dirty, _mtime, blob, ...rest } = rec; return rest; };
+const strip = (rec) => { const { _dirty, _mtime, _base, blob, ...rest } = rec; return rest; };
 const safe = (id) => String(id).replace(/[^a-zA-Z0-9_-]/g, '_');
 // Source PDFs keep their original path (already uploaded ones stay valid); figures go into a sub-folder.
 const filePath = (uid, id, store = 'sources') => (store === 'sources' ? `${uid}/${safe(id)}` : `${uid}/${store}/${safe(id)}`);
@@ -54,10 +54,12 @@ function decide(row, local, tomb, first) {
   const incoming = { ...row.data, _mtime: row.client_updated };
   if (store === 'kv') incoming.key = key; else incoming.id = key;
   if (local?._dirty) {
+    // What this device uploaded itself comes back with the next pull. Combining with it would undo what was cleared since.
+    if (!first && row.client_updated <= (local._base || 0)) return null;
     // Both sides changed: combine. If something of this device is in it, it stays dirty and is uploaded.
     const merged = first ? mergeFirst(store, local, incoming) : mergeRecord(store, local, incoming);
     const unchanged = first && same(merged, incoming);
-    return { put: { ...merged, _dirty: unchanged ? 0 : 1, _mtime: unchanged ? row.client_updated : Math.max(local._mtime || 0, row.client_updated + 1) } };
+    return { put: { ...merged, _dirty: unchanged ? 0 : 1, _base: row.client_updated, _mtime: unchanged ? row.client_updated : Math.max(local._mtime || 0, row.client_updated + 1) } };
   }
   if (local && (local._mtime || 0) >= row.client_updated && (!hasBlob(store) || local.blob)) return null; // already have it
   return { put: { ...incoming, _dirty: 0 } };
@@ -92,6 +94,7 @@ async function applyRows(remote, rows, first) {
       else {
         const blob = files.get(row) || local?.blob;
         t.put(row.store, blob ? { ...step.put, blob } : step.put);
+        if (tomb) t.del('tombstones', tomb.id); // the newer version wins: its file must not be deleted by push()
       }
       n++;
     }));
@@ -163,6 +166,7 @@ async function push(remote, uid, state, force) {
       await db.atomic(recs.map((x) => x.store), (t) => Promise.all(recs.map(async (x) => {
         const cur = await t.get(x.store, x.key);
         if (cur && cur._mtime === x.mtime) t.put(x.store, { ...cur, ...x.extra, _dirty: 0 });
+        else if (cur?._dirty) t.put(x.store, { ...cur, _base: x.mtime }); // changed again during the upload
       })), { fromSync: true });
     }
     const tombs = items.filter((x) => x.row.deleted);
@@ -284,7 +288,7 @@ async function markUnsent(which, mtime, stores = SYNCED_STORES) {
     if (!keys.length) continue;
     await db.atomic([store], (t) => Promise.all(keys.map(async (k) => {
       const r = await t.get(store, k); // as it is now, not as it was read above
-      if (r && wanted(r)) t.put(store, { ...r, _dirty: 1, _mtime: mtime(r) });
+      if (r && wanted(r)) t.put(store, { ...r, _dirty: 1, _base: 0, _mtime: mtime(r) });
     })), { fromSync: true });
   }
 }

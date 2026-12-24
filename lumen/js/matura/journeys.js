@@ -17,7 +17,7 @@ import { uid } from '../core/ui.js';
 const STORES = ['progress', 'activity', 'kv', 'trials'];
 const FIRST = { id: 'first', name: 'Journey 1', startedAt: null };
 const inJourney = (key) => !!kvKind(key).journey;
-const clean = ({ _mtime, _dirty, epoch, ...rest }) => rest;
+const clean = ({ _mtime, _dirty, _base, epoch, ...rest }) => rest;
 const parkedOf = (kv) => kv.filter((r) => kvKind(r.key).park).map(clean); // half-finished exams and rounds
 const isSave = (r) => String(r.key).startsWith('save:');
 

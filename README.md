@@ -17,7 +17,7 @@ Needs Node 22.21 or newer and Python 3. Once: `npm ci && npx playwright install 
 ```
 npm run check
 ```
-It checks that all code loads, that the lessons and exercises are sound, runs the unit tests, goes through the app in a real browser from an empty device, and tries offline use, updates and the repair screen. `npm run check:quick` leaves out the browser. After changes to the exercises, `npm run check:exercises` also plays every single one (several minutes).
+It checks that all code loads, that the lessons and exercises are sound, runs the unit tests, goes through the app in a real browser from an empty device, and tries offline use, updates and the repair screen. `npm run check:quick` leaves out the browser. After changes to the exercises, `npm run check:exercises` also plays every single one (about 20 minutes).
 
 ## Release a new version
 Push to `main`. [The workflow](.github/workflows/pages.yml) runs the same checks and publishes `lumen/` to GitHub Pages only if they pass; every device then shows "New version available". The version and the offline file list are written during the deploy, so there is nothing to update by hand. Other branches are checked, but not published.

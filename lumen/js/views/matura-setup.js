@@ -38,7 +38,13 @@ export default async function maturaSetup(root) {
   let step = query().get('step') || '';
   if (step === 'dates') step = 'part1';
   if (step === 'done' && saved?.configured) return doneScreen(ctx);
-  if (first && !STEPS.includes(step)) step = STEPS.find((s) => isOpen(s, draft)) || 'part2';
+  if (first && !STEPS.includes(step)) {
+    step = STEPS.find((s) => isOpen(s, draft)) || 'part2';
+    // The address names the question, otherwise "back" would open the next unanswered one again.
+    if (/^#\/matura\/setup(\?|$)/.test(location.hash)) {
+      history.replaceState(history.state, '', `#/matura/setup?step=${step}${origin ? `&from=${origin}` : ''}`);
+    }
+  }
   if (!STEPS.includes(step)) return overview(ctx);
   ctx.step = step;
   if (step === 'level') return levelStep(ctx);
@@ -228,7 +234,7 @@ function doneScreen({ root, saved, packs }) {
   const subjects = subjectsFor(saved);
   const own = subjects.filter((s) => !packs[s.optionId]);
   const { part1, part2 } = saved.dates;
-  root.append(topbar('Set up your Matura', { back: '#/matura' }), phases('done'),
+  root.append(...[topbar('Set up your Matura', { back: '#/matura' }), phases('done'),
     h('h2', { class: 'ask' }, 'You are ready'),
     h('dl', { class: 'setup-sum' },
       h('dt', null, part2 ? 'First part' : 'Exam'), h('dd', null, part1 && part1 < dateKey() ? 'already taken' : dateText(part1 || part2, saved.assumed?.part1)),
@@ -237,7 +243,7 @@ function doneScreen({ root, saved, packs }) {
     own.length ? h('p', { class: 'muted' }, 'For ', own.map((s, i) => [i ? (i === own.length - 1 ? ' and ' : ', ') : '', de(s.name)]),
       ' you add your own material later. That does not stop you from starting.') : '',
     startButton(),
-    h('a', { class: 'btn ghost block setup-second', href: '#/matura' }, 'Look at my subjects first'));
+    h('a', { class: 'btn ghost block setup-second', href: '#/matura' }, 'Look at my subjects first')].filter(Boolean));
 }
 
 /** The big way into the story. On the very first start it waits the moment until there is a first block. */
@@ -252,8 +258,13 @@ function startButton() {
     sub.textContent = 'Opening your first story…';
     await firstBlocks();
     going = false;
-    if (e.target.isConnected) go('/mega?go=1');
+    if (e.target.isConnected) startFromHome();
   } }, title, sub);
+}
+/** The setup is over: Home takes its place behind the story, so closing the story doesn't lead back into the setup. */
+function startFromHome() {
+  window.addEventListener('hashchange', () => { location.hash = '#/mega?go=1'; }, { once: true });
+  go('/', { top: true });
 }
 const hasBlocks = async () => (await db.all('topics')).some((t) => t.subjectId);
 async function firstBlocks(limit = 12000) {
