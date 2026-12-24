@@ -2,7 +2,7 @@
 // type "salt" = stack cations and anions until the charges cancel, then the formula of the salt appears.
 import { exercise, h, rich, vibrate, wayOut as way } from './kit.js';
 import { calm } from '../../core/motion.js';
-import { gcd } from '../maths/kit.js';
+import { gcd } from '../basics.js';
 
 /* ---------------- reading formulas ---------------- */
 /** "Ca(OH)2", "SO4^2-", "e^-", "NaCl(aq)" → { atoms: {Ca: 1, …}, charge, f }. Throws when it can't be read. */
