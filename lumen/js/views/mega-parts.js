@@ -1,7 +1,7 @@
 // Pieces the Mega Story screens and Home share: the next step in words, the day's total with its legs, what you achieved.
 import { safetyNotice } from '../sync/notice.js';
 import { h, rich } from '../core/ui.js';
-import { dayKey, getBlock, getTopic } from '../core/store.js';
+import { getBlock, getTopic } from '../core/store.js';
 import { getGame } from '../core/registry.js';
 import { blockWork, fmtMin } from '../matura/plan.js';
 import { openStep, STORY_SCENES_PER_EPISODE, MINI_EPISODE } from '../matura/mega.js';
@@ -110,16 +110,6 @@ export async function safetyLine() {
     h('button', { class: 'btn small', onclick: () => n.open() }, n.label),
     h('button', { class: 'btn ghost small', onclick: async () => { await n.later(); el.remove(); } }, 'Later'));
   return el;
-}
-
-/** After a day or more away: where you were. No count of the days, nothing to catch up on. */
-export async function whereYouWere(activity) {
-  const last = activity.at(-1);
-  if (!last || last.day === dayKey()) return null;
-  const block = [...activity].reverse().find((a) => a.blockId)?.blockId;
-  const lb = block ? await getBlock(block) : null;
-  const long = Date.now() - last.at > 2.5 * 864e5;
-  return { long, title: lb?.title || '' };
 }
 
 /** The day got longer or shorter since the last one: one line that says why. '' when it didn't. */
