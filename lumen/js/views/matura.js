@@ -36,7 +36,7 @@ export default async function maturaView(root) {
   const list = h('div');
   if (all.scenes) list.append(h('p', { class: 'so-far' }, h('b', null, 'So far: '), progressText(all), '.'));
   for (const part of [1, 2]) {
-    list.append(h('h3', { class: 'group' }, h('span', { lang: 'de' }, `${part}. Teilprüfung`), partDate(config, part)),
+    list.append(h('h3', { class: 'group' }, part === 1 ? 'First part ' : 'Second part ', h('span', { class: 'small muted', lang: 'de' }, `(${part}. Teilprüfung)`), partDate(config, part)),
       h('div', { class: 'rows' }, states.filter((s) => s.subject.part === part).map((st) => subjectRow(st, done.get(st)))));
   }
   list.append(h('div', { class: 'row small muted legend' }, h('i', { class: 'swatch soft' }), 'learned in stories', h('i', { class: 'swatch' }), 'exam passed'));

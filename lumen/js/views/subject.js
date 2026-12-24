@@ -1,6 +1,6 @@
 // One Matura subject: Topics (what to learn, in order), Lernziele (what the exam asks for), Probeprüfung (trial exams).
 import { icon } from '../core/icons.js';
-import { h, topbar, bar, toast, confirmDialog, copyButton, uid, missing, field, fold } from '../core/ui.js';
+import { h, topbar, bar, percent, toast, confirmDialog, copyButton, uid, missing, field, fold } from '../core/ui.js';
 import {
   getSettings, setCoverage, getTrials, saveTrial, deleteTrial, progressMap, blockPct, blockDone,
   getAiSources, setAiMaster, restoreAiSlot, setAiLz, aiOn, isFound,
@@ -47,9 +47,9 @@ export default async function subjectView(root, { slot }) {
   // ready: Lernziele with a ready-made pack shipped in the app (free, instant).
   const ctx = { subject, st, prog, settings, ready, lang, via: settings.genVia || 'chat' };
 
-  const kind = [subject.slotLabel === subject.name ? '' : subject.slotLabel, subject.extended ? 'erweitertes Niveau' : '', `${subject.part}. Teilprüfung`];
+  const kind = [subject.slotLabel === subject.name ? '' : subject.slotLabel, subject.extended ? 'extended level' : '', subject.part === 2 ? 'second part' : 'first part'];
   root.append(topbar(de(subject.name), { back: '#/matura' }),
-    h('p', { class: 'small muted subject-kind', lang: 'de' }, kind.filter(Boolean).join(', ')),
+    h('p', { class: 'small muted subject-kind' }, kind.filter(Boolean).flatMap((x, i) => [i ? ', ' : '', x === subject.slotLabel ? de(x) : x])),
     h('div', { class: 'row spread small' }, h('span', null, 'Lernziele (learning goals) mastered'), h('b', { class: 'num' }, `${st.mastered} of ${st.total}`)),
     bar(st.masteredPct),
     h('div', { class: 'seg subject-tabs', role: 'group', 'aria-label': 'Parts of this subject' }, TABS.map(([id, text]) =>
@@ -183,7 +183,7 @@ async function lernzieleTab(body, ctx) {
   const counts = { all: st.total, open: st.missing + st.partial, covered: st.covered, mastered: st.mastered };
   body.append(h('p', { class: 'small muted lz-help' }, h('b', null, 'Lernziele'), ' are the official learning goals. ', h('b', null, 'Covered'), ': you have blocks for it. ',
     h('b', null, 'Mastered'), ': those blocks are complete, exam passed.'),
-  h('div', { class: 'seg', role: 'group', 'aria-label': 'Show Lernziele' }, [['all', 'All'], ['open', 'No blocks'], ['covered', 'Covered'], ['mastered', 'Mastered']].map(([id, label]) =>
+  h('div', { class: 'seg four', role: 'group', 'aria-label': 'Show Lernziele' }, [['all', 'All'], ['open', 'No blocks'], ['covered', 'Covered'], ['mastered', 'Mastered']].map(([id, label]) =>
     h('button', { class: filter === id ? 'on' : '', 'aria-pressed': String(filter === id), onclick: () => go(`/subject/${subject.slot}?tab=lernziele&filter=${id}`) }, `${label} ${counts[id]}`))));
 
   const shown = st.items.filter((x) => filter === 'all' || (filter === 'open' ? x.status !== 'covered' : filter === 'covered' ? x.status === 'covered' : x.mastered));
@@ -411,7 +411,7 @@ async function trialTab(body, ctx) {
       return h('div', { class: 'card stack' },
         h('div', { class: 'row' }, h('div', { class: 'grow' }, de(t.title, 'h3'),
           h('div', { class: 'small muted' }, `${plural(t.questions.length, 'task')}, ${plural(points, 'point')}${t.durationMinutes ? `, ${t.durationMinutes} min` : ''}`,
-            best != null ? `. Best: ${Math.round(best * 100)}%, about grade ${swissGrade(best)}` : '')),
+            best != null ? `. Best: ${percent(best)}, about grade ${swissGrade(best)}` : '')),
         h('button', { class: 'iconbtn', 'aria-label': `Delete ${t.title}`, onclick: async () => {
           if (!(await confirmDialog(`Delete “${t.title}” and its results?`, { ok: 'Delete', hold: true }))) return;
           await deleteTrial(t.id); await db.del('sources', `trial:${t.id}`); render();

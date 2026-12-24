@@ -1,4 +1,4 @@
-// Sync on the Profile screen: connect your Supabase project, sign in, see how it is going.
+// Sync on the Settings screen: connect your Supabase project, sign in, see how it is going.
 import { icon } from '../core/icons.js';
 import { h, toast, confirmDialog, copyButton, field, fold } from '../core/ui.js';
 import { render } from '../core/router.js';
@@ -53,7 +53,7 @@ export async function syncPanel(root) {
 function connectStep(root) {
   const text = (props) => h('input', { class: 'input', autocapitalize: 'off', autocomplete: 'off', spellcheck: false, ...props });
   const code = text({ placeholder: 'lumen-sync:…' }), url = text({ placeholder: 'https://xxxx.supabase.co', inputmode: 'url' }), key = text({ placeholder: 'sb_publishable_… or eyJ…' });
-  const codeField = field('Connection code', code, { hint: 'On your other device: Profile, Sync between devices, “Copy connection code”.' });
+  const codeField = field('Connection code', code, { hint: 'On your other device: Settings, Sync between devices, “Copy connection code”.' });
   const urlField = field('Project URL', url), keyField = field('Public key (anon or publishable)', key);
   const connect = async (cfg, at) => {
     try {
@@ -144,7 +144,7 @@ function statusStep(root, user, cfg) {
     msg,
     h('h3', null, 'Add another device'),
     h('ol', { class: 'small' }, h('li', null, 'Copy the connection code and send it to the other device, for example with AirDrop.'),
-      h('li', null, 'There, open Lumen from its Home Screen icon, then Profile, Sync between devices.'), h('li', null, 'Paste the code and sign in with the same email and password.')),
+      h('li', null, 'There, open Lumen from its Home Screen icon, then Settings, Sync between devices.'), h('li', null, 'Paste the code and sign in with the same email and password.')),
     copyButton('Copy connection code', () => encodeConnection(cfg), 'Copied. Send it to your other device.'),
     fold('What syncs, and signing out', {}, h('div', { class: 'stack' },
       h('p', { class: 'small muted' }, 'Synced: topics, blocks, your files, progress, exams, the Mega Story with your changes to it, saves, subjects and exam dates, study time. Not synced: your API key, settings and half-finished exams.'),

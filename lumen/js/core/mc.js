@@ -6,8 +6,8 @@ import { h, rich, feedback, shuffleOptions, vibrate } from './ui.js';
 import { langOf } from '../math/decimals.js';
 
 const MSG = {
-  'ok-sure': ['Correct', ''],
-  'ok-guess': ['Correct, but you guessed', 'A lucky guess isn’t knowledge yet, so this one comes back soon.'],
+  'ok-sure': ['Right!', ''],
+  'ok-guess': ['Right, but you guessed', 'A lucky guess isn’t knowledge yet, so this one comes back soon.'],
   'bad-sure': ['Surprise: you were sure!', 'Mistakes you were confident about stick best once corrected. It comes back first.'],
   'bad-guess': ['Not quite', 'It comes back soon.'],
 };
@@ -39,7 +39,7 @@ export function mcCard(q, { confidence = true, onAnswer, nextLabel = 'Next', onN
     conf.replaceChildren();
     const [title, note] = MSG[`${ok ? 'ok' : 'bad'}-${sure === false ? 'guess' : 'sure'}`];
     fb.replaceChildren(
-      feedback(ok, confidence ? title : ok ? 'Correct' : 'Not quite', [q.explain, confidence ? note : ''].filter(Boolean).join(' ')),
+      feedback(ok, confidence ? title : ok ? 'Right!' : 'Not quite', [q.explain, confidence ? note : ''].filter(Boolean).join(' ')),
       onNext ? h('button', { class: 'btn primary block gap-top-3', onclick: onNext }, nextLabel) : '');
     fb.querySelector('button')?.focus({ preventScroll: true });
     fb.scrollIntoView?.({ block: 'nearest' });

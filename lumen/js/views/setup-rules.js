@@ -74,7 +74,7 @@ export function dateProblem(part, iso, dates, today = dateKey()) {
   if (!iso) return 'Enter the whole date, or use one of the buttons below.';
   if (iso < today) return 'This day has already passed. Enter a day from today on.';
   if (+iso.slice(0, 4) > +today.slice(0, 4) + 6) return 'That is more than six years away. Check the year.';
-  if (part === 2 && dates.part1 && iso < dates.part1) return `This is before your 1. Teilprüfung (${niceDate(dates.part1)}).`;
+  if (part === 2 && dates.part1 && iso < dates.part1) return `This is before your first part (${niceDate(dates.part1)}).`;
   return '';
 }
 export const niceDate = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });

@@ -1,6 +1,6 @@
 // A block's own page: what it is about, one gold button with the next step, and everything else folded below.
 import { icon } from '../core/icons.js';
-import { h, topbar, paragraphs, bar, rich } from '../core/ui.js';
+import { h, topbar, paragraphs, bar, percent, rich } from '../core/ui.js';
 import { getBlock, getTopic, getProgress, getSettings, blockStatus, blockPct, blockDone, needsSecure } from '../core/store.js';
 import { fmtMin } from '../matura/plan.js';
 import { figureEl } from './figure.js';
@@ -69,8 +69,8 @@ export default async function blockView(root, { id }) {
       h('span', { class: 'faint' }, icon('next', 18)))) : null;
   const unlocked = p.storyDone;
   const examText = !unlocked ? 'Finish the story to unlock it.'
-    : p.examPassed ? `Passed, best ${Math.floor(p.examBest * 100 + 1e-6)}%${done ? '' : '. Now the exercise trainer'}`
-      : p.examAttempts ? `Best ${Math.floor(p.examBest * 100 + 1e-6)}%, ${pass}% to pass` : `Covers this whole block. ${pass}% to pass.`;
+    : p.examPassed ? `Passed, best ${percent(p.examBest)}${done ? '' : '. Now the exercise trainer'}`
+      : p.examAttempts ? `Best ${percent(p.examBest)}, ${pass}% to pass` : `Covers this whole block. ${pass}% to pass.`;
   root.append(h('section', { class: 'folds' },
     h('div', { class: 'section-title' }, 'Practice and exam'),
     fold('Practice', `${games.length} game${games.length === 1 ? '' : 's'} and exercises`, () => h('div', { class: 'stack' },

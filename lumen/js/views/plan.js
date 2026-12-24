@@ -73,7 +73,7 @@ function sentence(plan, ep, activity) {
 
 function pastCard(part) {
   return h('div', { class: 'card stack' },
-    h('h2', null, german(`${part.part}. Teilprüfung`), ': this date has passed'),
+    h('h2', null, `${part.part === 1 ? 'First' : 'Second'} part: this date has passed`),
     h('p', { class: 'muted' }, 'If you take this part again, enter the next date and the plan starts from there. If it is done, leave everything as it is.'),
     h('a', { class: 'btn block', href: setup(`part${part.part}`) }, 'Enter the next date'));
 }
@@ -112,7 +112,7 @@ function subjectRow(s) {
         : s.readyLz ? 'can be switched on' : s.gapLz ? 'needs material' : 'done')),
     h('div', { class: 'small muted' }, [
       s.blocks.length ? `${done} of ${plural(s.blocks.length, 'block')} done` : '',
-      s.gapLz ? `${plural(s.gapLz, 'learning goal')} without a block` : '',
+      s.gapLz ? `${s.gapLz} ${s.gapLz === 1 ? 'Lernziel' : 'Lernziele'} without a block` : '',
     ].filter(Boolean).join(' · ')),
     bar(share, share >= 1 ? 'good' : '')), icon('next', 18));
 }

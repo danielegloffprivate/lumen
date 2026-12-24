@@ -27,7 +27,8 @@ function tabs(seg) {
     const on = seg.querySelector('button.on');
     if (!on?.offsetWidth) return;
     const to = { left: on.offsetLeft, width: on.offsetWidth };
-    Object.assign(thumb.style, { left: `${to.left}px`, width: `${to.width}px` });
+    // Tabs may stand in two rows, so the pill also knows its row.
+    Object.assign(thumb.style, { left: `${to.left}px`, width: `${to.width}px`, top: `${on.offsetTop}px`, height: `${on.offsetHeight}px` });
     if (glide && from && from.left !== to.left && !calm()) {
       const left = Math.min(from.left, to.left);
       const span = Math.max(from.left + from.width, to.left + to.width) - left;

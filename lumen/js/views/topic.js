@@ -1,5 +1,5 @@
 import { icon } from '../core/icons.js';
-import { h, topbar, bar, paragraphs, confirmDialog, toast } from '../core/ui.js';
+import { h, topbar, bar, percent, paragraphs, confirmDialog, toast } from '../core/ui.js';
 import { getTopic, getBlocks, progressMap, getProgress, getSettings, blockStatus, blockPct, blockDone, deleteTopic } from '../core/store.js';
 import { topicToPack, topicSources } from '../core/schema.js';
 import { go } from '../core/router.js';
@@ -66,8 +66,8 @@ export default async function topicView(root, { id }) {
   if (topic.found) {
     root.append(h('div', { class: 'card small mt3' },
       h('b', null, 'Ready-made blocks'),
-      h('div', { class: 'muted mt1' }, 'Made only from web sources found for one Lernziel. They are listed below. You can switch these blocks off in the subject’s Lernziele tab.'),
-      h('a', { href: `#/subject/${topic.found.slot}?tab=lernziele` }, 'Lernziele')));
+      h('div', { class: 'muted mt1' }, 'Made only from web sources found for one Lernziel. They are listed below. You can switch these blocks off under ',
+        h('a', { href: `#/subject/${topic.found.slot}?tab=lernziele` }, 'Lernziele'), '.')));
   }
 
   for (const g of topic.groups) {
@@ -94,7 +94,7 @@ export default async function topicView(root, { id }) {
         h('div', { class: 'grow' },
           h('h3', null, 'Topic exam'),
           h('div', { class: 'small muted' }, unlocked
-            ? (finalP.examAttempts ? `Best: ${Math.floor(finalP.examBest * 100 + 1e-6)}%${finalP.examPassed ? ', passed' : ''}` : `Everything, mixed together. ${pass}% to pass.`)
+            ? (finalP.examAttempts ? `Best: ${percent(finalP.examBest)}${finalP.examPassed ? ', passed' : ''}` : `Everything, mixed together. ${pass}% to pass.`)
             : `Unlocks when all blocks are complete (${blocks.length - done} to go).`)))),
     mistakes));
 

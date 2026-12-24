@@ -164,8 +164,8 @@ function dateStep(ctx) {
   const { root, step, draft, saved } = ctx;
   const part = step === 'part1' ? 1 : 2;
   head(ctx, ASK[step],
-    part === 1 ? [de('1. Teilprüfung'), ' (first partial exam). Lumen plans your days back from here. You can change the date at any time.']
-      : [de('2. Teilprüfung'), ' (second partial exam), usually one session later.']);
+    part === 1 ? ['First part (', de('1. Teilprüfung'), '). Lumen plans your days back from here. You can change the date at any time.']
+      : ['Second part (', de('2. Teilprüfung'), '), usually one session later.']);
 
   const input = h('input', { class: 'input', type: 'date', id: 'exam-date', min: dateKey(), value: draft.dates[step] || '' });
   const box = field('First exam day of this part', input);
@@ -294,7 +294,7 @@ async function overview(ctx) {
   const complete = isComplete(draft);
   root.append(topbar('Matura setup', { back: '#/matura' }),
     h('section', { class: 'panel setup-list' }, h('h2', null, 'Exam dates'),
-      date('part1', [de('1. Teilprüfung'), ' (first part)'], part1), date('part2', [de('2. Teilprüfung'), ' (second part)'], part2)),
+      date('part1', ['First part (', de('1. Teilprüfung'), ')'], part1), date('part2', ['Second part (', de('2. Teilprüfung'), ')'], part2)),
     h('section', { class: 'panel setup-list' }, h('h2', null, 'Your choices'), choices,
       row('level', [de('Erweitertes Niveau'), ' (extended level)'], level)),
     h('p', { class: 'small muted setup-note' }, 'Always included: ', de(FIXED.join(', ')), '.'),

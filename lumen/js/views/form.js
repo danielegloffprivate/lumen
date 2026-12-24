@@ -1,4 +1,4 @@
-// Small helpers for buttons and choices in Profile and its sheets.
+// Small helpers for buttons and choices in Settings and its sheets.
 import { h, toast } from '../core/ui.js';
 
 /** An onclick that runs once at a time. An error is shown at `say` (stays there) or as a message, and the button works again. */

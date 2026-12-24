@@ -237,7 +237,7 @@ export default {
         save();
         paintPips();
         found.hidden = true;
-        const title = right ? 'Correct' : own === parts.length ? 'Solved. It counts for the row when it works at the first try, without help.'
+        const title = right ? 'Right!' : own === parts.length ? 'Solved. It counts for the row when it works at the first try, without help.'
           : many ? `${own} of ${parts.length} parts on your own.` : 'Here is the solution.';
         const all = answersCard(ex.answers.map((_, i) => i), ex.steps);
         const fb = feedback(own > 0, title, null);

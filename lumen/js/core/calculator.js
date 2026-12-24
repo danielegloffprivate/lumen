@@ -173,6 +173,7 @@ export function open() {
   back = document.activeElement;
   if (/^(INPUT|TEXTAREA)$/.test(back?.tagName)) back.blur(); // the phone's keyboard makes room
   if (!panel.el.isConnected) document.body.append(panel.el);
+  if (!fits(field)) field = [...document.querySelectorAll('#app .math-input input')].find((x) => fits(x) && !x.value) || field; // opened from the top bar
   panel.el.hidden = false; document.body.classList.add('calc-open');
   release = openLayer(() => close()); // the phone's "back" closes it, and so does leaving the screen
   panel.start();

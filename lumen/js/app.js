@@ -68,8 +68,9 @@ const lazy = (load, { withMath = false } = {}) => async (root, params) => {
     clearTimeout(timer);
     root.replaceChildren(h('div', { class: 'card stack' }, h('h1', null, 'This screen could not be loaded'),
       h('p', { class: 'muted' }, navigator.onLine ? 'Your progress is safe. Please try again.' : 'You are offline, and this screen is not stored on your device yet. It opens as soon as you are online again.'),
-      h('button', { class: 'btn primary', onclick: () => location.reload() }, 'Try again'),
-      h('a', { class: 'btn', href: '#/' }, 'Home')));
+      h('div', { class: 'btn-row' },
+        h('button', { class: 'btn primary', onclick: () => location.reload() }, 'Try again'),
+        h('a', { class: 'btn', href: '#/' }, 'Home'))));
     return null;
   }
   clearTimeout(timer);

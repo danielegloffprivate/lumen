@@ -148,6 +148,28 @@ export function progressSteps(i, n, { done = i, unit = 'Question', extra = null 
 }
 
 /**
+ * Moves the messages where they lie on no button: at the bottom, else over the title at the top, else in the lowest gap.
+ * In a page full of buttons they stay at the bottom, and the page has room below.
+ */
+function placeToasts() {
+  const box = document.getElementById('toasts');
+  if (!box?.children.length) return;
+  box.style.translate = '';
+  const all = [...box.children].map((e) => e.getBoundingClientRect()), { bottom, height } = box.getBoundingClientRect();
+  const left = Math.min(...all.map((r) => r.left)), right = Math.max(...all.map((r) => r.right)), GAP = 8, high = height + GAP;
+  const taken = [...document.querySelectorAll('button, a[href], input, textarea, select, summary, [role="button"]')]
+    .filter((e) => !box.contains(e)).map((e) => e.getBoundingClientRect())
+    .filter((r) => r.width && r.right > left && r.left < right && r.bottom > 0 && r.top < bottom);
+  const free = (end) => !taken.some((r) => r.top < end && r.bottom > end - height);
+  const gaps = taken.map((r) => r.top - GAP).filter((end) => end - height > innerHeight / 3).sort((a, b) => b - a);
+  const at = [bottom, high, ...gaps].find(free);
+  if (at && at !== bottom) box.style.translate = `0 ${at - bottom}px`;
+}
+addEventListener('scrollend', placeToasts);
+addEventListener('hashchange', () => setTimeout(placeToasts, 450));
+addEventListener('resize', placeToasts);
+
+/**
  * A short message at the bottom. Errors stay until they are closed, everything else as long as it takes to read.
  * action = { label, onclick } adds a button (e.g. "Undo") and keeps the message for 10 seconds.
  */
@@ -163,6 +185,8 @@ export function toast(msg, kind = '', action = null) {
   if (bad) el.append(h('button', { class: 'toast-x', 'aria-label': 'Close message', onclick: drop }, icon('close', 18)));
   el.addEventListener('click', (e) => { if (!e.target.closest('button')) drop(); });
   box.append(el);
+  placeToasts();
+  setTimeout(placeToasts, 450); // the screen it belongs to may only now be there
   if (bad) return el;
   // The time starts again when the message is touched, so it never leaves under your finger.
   const time = action ? 10000 : Math.min(9000, Math.max(4000, 1500 + text.length * 65));
@@ -242,6 +266,9 @@ export function copyButton(label, getText, done = null) {
   } }, pair, text);
 }
 
+/** A result in per cent, rounded down: 79.6% must not look like a passed 80%. */
+export const percent = (part) => `${Math.floor(part * 100 + 1e-9)}%`;
+
 /** Result as a ring. Green from the pass mark on (pass = 0 to 1), otherwise neutral progress colour. */
 export function scoreRing(score, max, { pass = 0.8 } = {}) {
   const pct = max ? score / max : 0;
@@ -258,7 +285,7 @@ export function scoreRing(score, max, { pass = 0.8 } = {}) {
     return el;
   };
   svg.append(circle('var(--line)', `${c} ${c}`), circle(pct >= pass ? 'var(--good)' : 'var(--accent)', `${c * pct} ${c}`));
-  return h('div', { class: 'score-ring' }, svg, h('b', null, `${Math.floor(pct * 100 + 1e-9)}%`));
+  return h('div', { class: 'score-ring' }, svg, h('b', null, percent(pct)));
 }
 
 export const shuffle = (arr) => {

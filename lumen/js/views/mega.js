@@ -1,6 +1,7 @@
 // Mega Story: no hub, no choices. This screen works out what comes next, and shows the day between two steps.
 //   from the home button (?go=1)     → the round or step you left halfway, else the next step, straight away
 //   "Only 5 minutes today" (&mini=1) → the same, but the day is done after about 5 minutes
+//   opened without go=1              → the step you left halfway if there is one (the one Home shows), else:
 //   back from a finished step        → what you did, the leg, the total left today, and one button that goes on
 //   at the end of a leg              → a finish with an offered break; at the end of the day a finish that doesn't push on
 import { h, topbar, rich, toast } from '../core/ui.js';
@@ -17,7 +18,7 @@ import { warmupItems } from '../core/memory.js';
 import { query } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
 import { whoIs } from './common.js';
-import { describe, stepLine, lessonTitle, dayLine, legBar, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
+import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
 
 /** Works this screen out again and goes straight to the next step; the history doesn't grow. */
 const reopen = () => location.replace(`#/mega?go=1&t=${Date.now()}`);
@@ -73,7 +74,7 @@ export default async function megaView(root) {
   if (straight) session.set('lumen-break', null); // coming from Home: the break is over
   if (+session.get('lumen-break') > Date.now()) pause(+session.get('lumen-break'));
   else if (round) playRound(round.entries, round.state);
-  else if (straight || ep.state === 'new') await advance();
+  else if (straight || ep.state === 'new') await resumeOrAdvance();
   else if (ep.state === 'complete') await dayDone();
   else await between();
   return () => tidy.forEach((fn) => fn());
@@ -116,15 +117,17 @@ export default async function megaView(root) {
     const legsDone = (ep.legs || []).filter(legDone).length;
     const legEnd = legsDone > (mega.current?.legSeen || 0) && legsDone < (ep.legs?.length || 0);
     if (legEnd) await patchEpisode({ legSeen: legsDone });
-    const [questions, step] = await Promise.all([dueQuestions(), findStep()]);
+    const left = await openStep(); // the same one as on Home
+    const [questions, step] = await Promise.all([left ? null : dueQuestions(), findStep()]);
+    const halfway = left && await describeOpen(ctx.prog, step, plan.subjects.map((s) => s.subject));
     if (!alive()) return undefined;
-    if (!step && !questions) return nothingReady();
-    const next = questions ? h('button', { class: 'btn primary block btn-main', onclick: () => startQuestions(questions) },
+    if (!left && !step && !questions) return nothingReady();
+    const next = halfway ? bigButton('Go on', halfway, () => open(left.href, left.lead)) : questions ? h('button', { class: 'btn primary block btn-main', onclick: () => startQuestions(questions) },
       h('b', null, questions.title), h('span', null, `${plural(questions.items.length, 'question')} · about ${fmtMin(Math.ceil(questions.items.length / 2))}`))
       : stepButton(step, legEnd || !since().length ? 'Go on' : 'Next');
     const pauseBtn = h('button', { class: `btn block ${legEnd ? '' : 'ghost'}`, onclick: () => pause() }, `Take a ${BREAK_MIN}-minute break`);
     return show(
-      h('h1', null, legEnd ? `Leg ${legsDone} of ${ep.legs.length} done` : since().length ? 'Step done' : 'Your next step'),
+      h('h1', null, legEnd ? `Leg ${legsDone} of ${ep.legs.length} done` : !left && since().length ? 'Step done' : 'Your next step'),
       factList(facts(since())),
       dayStatus(),
       next,
@@ -153,9 +156,10 @@ export default async function megaView(root) {
       plan.today.done >= 1 ? h('p', { class: 'small muted num' }, `${fmtMin(plan.today.done)} done today`) : null);
   }
   function stepButton(step, kicker, kind = 'primary') {
-    const d = describe(step, ctx.prog);
-    return h('button', { class: `btn ${kind} block btn-main`, onclick: () => advance(step) },
-      h('b', null, `${kicker}: `, lessonTitle(d.title)), h('span', null, stepLine(d)));
+    return bigButton(kicker, describe(step, ctx.prog), () => advance(step), kind);
+  }
+  function bigButton(kicker, d, onclick, kind = 'primary') {
+    return h('button', { class: `btn ${kind} block btn-main`, onclick }, h('b', null, `${kicker}: `, lessonTitle(d.title)), h('span', null, stepLine(d)));
   }
 
   /* ---- Questions that come back ---- */
@@ -181,7 +185,9 @@ export default async function megaView(root) {
     playRound(items, null, title, intro);
   }
   function playRound(items, state, title = state?.title, intro = state?.intro) {
-    const on = echoRound(stage, items, {
+    const box = h('div');
+    stage.replaceChildren(topbar('Mega Story'), box); // the way out, as on every other screen; the round is kept
+    const on = echoRound(box, items, {
       title, intro, start: state,
       onDone: async () => { await load(); if (ep.state === 'complete') await dayDone(); else if (!await anotherRound()) await resumeOrAdvance(); },
       onSkip: async (undo) => {
