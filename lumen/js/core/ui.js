@@ -347,7 +347,7 @@ const NOTE = { good: 'check', bad: 'close', warn: 'alert', info: 'speak' };
 /** A coloured box with an icon and a title. kind: good · bad · warn (time, risk) · info (neutral). */
 export function note(kind, title, text = null, ...more) {
   return h('div', { class: `feedback ${kind} fade-in`, role: 'status' }, icon(NOTE[kind] || 'speak', 20),
-    h('div', { class: 'grow' }, title ? h('b', null, title) : null, typeof text === 'string' ? rich(text) : text, more));
+    h('div', { class: 'grow' }, title ? h('b', null, title) : null, text && typeof text === 'string' ? h('div', null, rich(text)) : text, more));
 }
 export const feedback = (ok, title, explain) => note(ok ? 'good' : 'bad', title, explain);
 
