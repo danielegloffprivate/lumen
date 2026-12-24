@@ -16,6 +16,7 @@ import { carryMemory } from '../core/memory.js';
 import { getTopics, getAiSources, aiOn, deleteTopic } from '../core/store.js';
 import { invalidateSnapshot, loadMatura, subjectState } from './model.js';
 import { orderBlocks } from './course.js';
+import { moveScenes } from './recut.js';
 import { notice } from '../core/ui.js';
 
 export const rmTopicId = (optionId, lzId) => `rm-${optionId}-${lzId}`;
@@ -47,7 +48,11 @@ const emit = () => listeners.forEach((fn) => { try { fn(); } catch { /* ignore *
 const courseFiles = new Map();
 export function courseFile(option) {
   if (!courseFiles.has(option)) {
-    courseFiles.set(option, fetch(`js/data/course/${option}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => { courseFiles.delete(option); return null; }));
+    const load = async () => { // only options with packs have a course file
+      const r = option in (await readyIndex()) ? await fetch(`js/data/course/${option}.json`) : null;
+      return r?.ok ? r.json() : null;
+    };
+    courseFiles.set(option, load().catch(() => { courseFiles.delete(option); return null; }));
   }
   return courseFiles.get(option);
 }
@@ -130,19 +135,28 @@ async function buildPack(subject, lz, hash) {
   return { topic, blocks, had: !!old };
 }
 
-/** Save built packs together: few writes, so the screens don't re-read their blocks after each pack. */
+/**
+ * Save built packs in one step: few writes, so the screens don't re-read their blocks after each pack, and an update
+ * never leaves new scenes with an old place in the story.
+ */
 async function savePacks(packs) {
-  for (const { topic, blocks, had } of packs) {
-    if (!had) continue;
-    const keep = new Map(blocks.map((b) => [b.id, b]));
-    const before = await db.byIndex('blocks', 'topicId', topic.id);
-    // Before the old wording is overwritten: what you remember of each question moves to its new wording.
-    for (const b of before) await carryMemory(b, keep.get(b.id));
-    const gone = before.map((b) => b.id).filter((id) => !keep.has(id));
-    if (gone.length) await db.delMany('blocks', gone);
-  }
-  await db.putMany('blocks', packs.flatMap((p) => p.blocks));
-  await db.putMany('topics', packs.map((p) => p.topic));
+  const rows = await Promise.all(packs.filter((p) => p.had).map((p) => db.byIndex('blocks', 'topicId', p.topic.id)));
+  const before = new Map(rows.flat().map((b) => [b.id, b]));
+  await db.atomic(['blocks', 'topics', 'progress', 'kv'], async (t) => {
+    const pairs = [];
+    for (const { topic, blocks } of packs) {
+      for (const after of blocks) {
+        if (before.has(after.id)) pairs.push({ before: before.get(after.id), after });
+        t.put('blocks', after);
+      }
+      const keep = new Set(blocks.map((b) => b.id));
+      for (const b of before.values()) if (b.topicId === topic.id && !keep.has(b.id)) t.del('blocks', b.id);
+      t.put('topics', topic);
+    }
+    // What you remember of each question moves to its new wording, your place in a story to its new scenes.
+    for (const { before: old, after } of pairs) await carryMemory(old, after, t);
+    await moveScenes(t, pairs);
+  });
 }
 
 /* ---- The queue ---- */

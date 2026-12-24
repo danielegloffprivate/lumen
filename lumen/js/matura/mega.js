@@ -165,17 +165,19 @@ export async function startStep(step) {
 // A finished review moves the block's next one: 80 % and more doubles the gap, 50 to 79 % keeps it, less starts again at 3 days.
 export const nextReviewLevel = (level, share) => (share >= 0.8 ? level + 1 : share >= 0.5 ? level : 0);
 
-/** A step was finished (or given up): the next tap on Mega Story brings a new one instead of reopening it. */
-export async function stepDone() {
-  const { open } = await getMega();
-  if (!open) return;
-  // A review counts only now, by its result in the study log: opening it and leaving again changes nothing.
-  const played = open.kind !== 'review' ? null
-    : (await getActivity()).filter((a) => a.type === 'game' && a.blockId === open.blockId && a.at >= (open.at || 0)).at(-1);
-  await updateMega((m) => ({
-    ...m, open: null,
-    ...(played?.max ? { reviewed: { ...(m.reviewed || {}), [open.blockId]: nextReviewLevel(m.reviewed?.[open.blockId] || 0, played.score / played.max) } } : {}),
-  }));
+/**
+ * A step was finished (or given up): the next tap on Mega Story brings a new one instead of reopening it.
+ * result: { score, max } of the game. A review counts only now and by its result: opened and left again, it changes nothing.
+ */
+export async function stepDone(result = null) {
+  await updateMega((m) => {
+    const { open } = m;
+    if (!open) return null;
+    const counts = open.kind === 'review' && result?.max > 0 && (!result.blockId || result.blockId === open.blockId);
+    if (!counts) return { ...m, open: null };
+    const level = nextReviewLevel(m.reviewed?.[open.blockId] || 0, result.score / result.max);
+    return { ...m, open: null, reviewed: { ...(m.reviewed || {}), [open.blockId]: level } };
+  });
 }
 /** The step you left halfway today, if it can still be opened. */
 export async function openStep() {

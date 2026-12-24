@@ -353,19 +353,15 @@ function recentLog(activity, states) {
 
 /* One plan for all screens: worked out again only after something was saved, or on a new study day. */
 let shared = null;
-let own = 0; // the plan's own notes (speed, dayGoal) don't make it outdated
-onAnyChange((changes) => {
-  const notes = Array.isArray(changes) ? changes.every((c) => c.store === 'kv' && ['speed', 'dayGoal'].includes(c.key)) : own > 0;
-  if (!notes) shared = null;
-});
+const isOwnNote = (c) => c.store === 'kv' && ['speed', 'dayGoal'].includes(c.key); // these don't make it outdated
+onAnyChange((changes) => { if (!changes?.every(isOwnNote)) shared = null; });
 /** { config, subjects, prog, activity, plan }: Home and the Mega Story ask for it one after the other and pay only once. */
 export function loadPlan() {
   const day = dayKey();
   if (shared?.day === day) return shared.promise;
   const promise = (async () => {
     const [{ config, subjects }, prog, activity] = await Promise.all([loadMatura(), progressMap(), getActivity()]);
-    own++;
-    try { return { config, subjects, prog, activity, plan: await computePlan({ config, subjects, prog, activity }) }; } finally { own--; }
+    return { config, subjects, prog, activity, plan: await computePlan({ config, subjects, prog, activity }) };
   })();
   const mine = shared = { day, promise };
   promise.catch(() => { if (shared === mine) shared = null; });

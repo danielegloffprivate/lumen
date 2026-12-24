@@ -132,12 +132,12 @@ const textsOf = (lb) => [
 
 /**
  * A block got new wording (an updated ready-made pack). Keys come from the question text, so move what is
- * remembered from the old wording to the new one, question by question. Lists that changed length are left alone.
+ * remembered from the old wording to the new one, question by question. In a list that changed length only the same wording stays.
  * The old key stays as an empty marker without a due date, so a sync with another device can't bring it back.
  */
-export async function carryMemory(oldLb, newLb) {
+export async function carryMemory(oldLb, newLb, t = db) {
   if (!oldLb || !newLb) return 0;
-  const row = await db.get('kv', memKey(newLb.id));
+  const row = await t.get('kv', memKey(newLb.id));
   if (!row?.value?.items) return 0;
   const before = row.value.items, items = { ...before };
   const now = textsOf(newLb);
@@ -145,7 +145,14 @@ export async function carryMemory(oldLb, newLb) {
   let moved = 0;
   textsOf(oldLb).forEach(([kind, list], k) => {
     const fresh = now[k][1];
-    if (fresh.length !== list.length) return;
+    if (fresh.length !== list.length) { // no telling which became which: what is gone stops coming back
+      for (const from of list.map((text) => keyFor(kind, text))) {
+        if (kept.has(from) || !before[from]?.due) continue;
+        items[from] = { ...before[from], due: null, flag: null, last: (before[from].last || 0) + 1 };
+        moved++;
+      }
+      return;
+    }
     list.forEach((text, i) => {
       const from = keyFor(kind, text), to = keyFor(kind, fresh[i]);
       const s = before[from];
@@ -155,7 +162,7 @@ export async function carryMemory(oldLb, newLb) {
       moved++;
     });
   });
-  if (moved) await db.put('kv', { key: memKey(newLb.id), value: { ...row.value, items } });
+  if (moved) await t.put('kv', { key: memKey(newLb.id), value: { ...row.value, items } });
   return moved;
 }
 
