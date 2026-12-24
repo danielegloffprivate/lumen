@@ -225,9 +225,6 @@ export function ensureAllReady() {
   })().catch((e) => notice(`Ready-made blocks: ${e.message}`)).finally(() => { running = null; });
   return running;
 }
-// Offline earlier? Retry as soon as the connection is back.
-window.addEventListener('online', () => { state.clear(); emit(); ensureAllReady(); storeAllPacks(); });
-
 // ---- Everything on the device ----
 // Every ready-made pack (all subjects, switched on or not) is kept in its own cache, PACK_CACHE, so you
 // can switch any Lernziel on without a connection. sw.js serves js/data/found/… from it; app updates

@@ -93,6 +93,12 @@ export async function mergeLzEstimates(slot, estimates) {
   await db.put('kv', { key: `lzEstimates:${slot}`, value: { ...cur, ...estimates } });
 }
 
+/** The plan is about the Matura only: time spent on "More knowledge" topics doesn't count towards it. */
+export async function maturaOnly(activity) {
+  const other = new Set((await getTopics({ includeHidden: true })).filter((t) => !t.subjectId).map((t) => t.id));
+  return activity.filter((a) => a.subject || !other.has(a.topicId));
+}
+
 /**
  * states: plan.states of an earlier call, to work the plan out again without reading all blocks.
  * @returns {
@@ -110,9 +116,7 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
   const examDate = { 1: config.dates?.part1 || config.dates?.part2, 2: config.dates?.part2 || config.dates?.part1 };
   if (!examDate[1] && !examDate[2]) return { ready: false, reason: 'dates', settings };
 
-  // The plan is about the Matura only: time spent on "More knowledge" topics doesn't count towards it.
-  const other = new Set((await getTopics({ includeHidden: true })).filter((t) => !t.subjectId).map((t) => t.id));
-  activity = activity.filter((a) => a.subject || !other.has(a.topicId));
+  activity = await maturaOnly(activity);
 
   const today = day0();
   const studyShare = Math.min(7, Math.max(1, settings.studyDays)) / 7;
