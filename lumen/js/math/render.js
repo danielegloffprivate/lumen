@@ -1,7 +1,7 @@
 // Renders text with LaTeX math: $…$ inline, $$…$$ display (also \( \) and \[ \]). Uses the bundled KaTeX.
 import { speakTex } from './speak.js';
 
-// KaTeX (150 KB) is loaded with the first formula, not with the app. mathReady() → loaded.
+// KaTeX (77 KB) is loaded with the first formula, not with the app. mathReady() → loaded.
 let katex = null, katexP = null;
 export const mathReady = () => (katexP ||= import('../../vendor/katex/katex.mjs').then((m) => { katex = m.default; }).catch((e) => { katexP = null; throw e; }));
 
