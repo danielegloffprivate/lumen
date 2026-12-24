@@ -4,7 +4,7 @@ import { h, menuButton } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { dayKey } from '../core/store.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
-import { episodeToday, nextStep, getMega } from '../matura/mega.js';
+import { episodeToday, nextStep, getMega, MINI_EPISODE } from '../matura/mega.js';
 import { onReady } from '../matura/readymade.js';
 import { getWins } from '../matura/wins.js';
 import { onSyncState } from '../sync/service.js';
@@ -65,7 +65,7 @@ export default async function home(root) {
     // Before the first blocks are here, the day has no real number yet.
     if (plan.subjects.some((s) => s.st.blocks.length)) today.replaceChildren(dayLine(ep), legBar(ep) || '');
     else today.replaceChildren(h('p', { class: 'small muted' }, 'Your time for today is worked out when the blocks are here.'));
-    small.hidden = done || ep.mini || !d;
+    small.hidden = done || ep.mini || !d || ep.left <= MINI_EPISODE;
     // Never a count of missed days: only what is safe, and where it goes on.
     fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. Enough to stay on course.`]
       : back?.long ? ['Good to see you again. Everything you finished is saved.', ...(back.title ? [' You were at ', lessonTitle(back.title), '.'] : [])]
