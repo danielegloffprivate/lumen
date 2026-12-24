@@ -23,9 +23,15 @@ export function performance({ states, activity, topics, trials = [], since = 0 }
   });
 }
 
-/** Up to three strongest and three weakest subjects. No subject is ever in both lists. */
+const GAP = 0.1; // closer together than this, "strongest" and "weakest" would say nothing
+/** Up to three strongest and three weakest subjects, or { even: true } when all are about the same. No subject is in both lists. */
 export function ranking(rows) {
   const rated = rows.filter((r) => r.answers >= MIN_ANSWERS).sort((a, b) => b.accuracy - a.accuracy);
   if (rated.length < 2) return { strongest: [], weakest: [] };
-  return { strongest: rated.slice(0, Math.min(3, Math.ceil(rated.length / 2))), weakest: rated.slice(-Math.min(3, Math.floor(rated.length / 2))).reverse() };
+  const [best, worst] = [rated[0].accuracy, rated.at(-1).accuracy];
+  if (best - worst < GAP) return { strongest: [], weakest: [], even: true };
+  return {
+    strongest: rated.slice(0, Math.min(3, Math.ceil(rated.length / 2))).filter((r) => r.accuracy - worst >= GAP),
+    weakest: rated.slice(-Math.min(3, Math.floor(rated.length / 2))).reverse().filter((r) => best - r.accuracy >= GAP),
+  };
 }
