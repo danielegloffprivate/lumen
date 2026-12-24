@@ -75,7 +75,8 @@ export function spoken(src) {
       if (number) {
         i += number[0].length;
         out.push(number[0].replace('{,}', ','));
-      } else if (s[i] === '^') {
+      } else if (s[i] === ' ') i++;
+      else if (s[i] === '^') {
         i++;
         const e = one();
         out.push(/^(Strich|Grad)/.test(e) ? e : `hoch ${e}`);

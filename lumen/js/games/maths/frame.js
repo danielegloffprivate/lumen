@@ -63,7 +63,9 @@ function keepFocus(stage) {
       if (!lost() || !stage.isConnected) return;
       const all = buttons(),
         twin = all[was.at] && name(all[was.at]) === was.name ? all[was.at] : all.find((b) => name(b) === was.name);
-      if (twin && !twin.disabled) twin.focus({ preventScroll: true });
+      // A wrong answer is switched off: go on with the next one below it.
+      const go = twin?.disabled ? all.slice(was.at).find((b) => !b.disabled) : twin;
+      if (go) go.focus({ preventScroll: true });
       else start(stage);
     });
   });
@@ -113,8 +115,14 @@ export function runTask(stage, task, play, onDone) {
         input.addEventListener('input', () => input.removeAttribute('aria-invalid'), { once: true });
       }
     }
-    // Not before the exercise has finished drawing
-    if (box) requestAnimationFrame(() => over || reveal(fb));
+    // Not before the exercise has finished drawing. A message at a field pushes the buttons down: keep them in view, too.
+    if (box)
+      requestAnimationFrame(() => {
+        if (over) return;
+        reveal((field && fb.parentNode.querySelector('.btn-row')) || fb);
+        const { top } = fb.getBoundingClientRect();
+        if (top < 0) reveal(fb, 'start');
+      });
   };
   const note = (title, text) => h('div', { class: 'feedback note fade-in' }, title ? h('b', null, title) : null, text ? rich(text) : null);
   const say = (ok, text, o = {}) =>

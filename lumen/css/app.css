@@ -687,7 +687,7 @@ body::before {
 /* The frame of the maths and hands-on exercises (js/games/maths/frame.js) */
 .ex-round { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s3); align-items: center; margin-bottom: var(--s4); }
 .ex-goal:focus, .ex-do:focus { outline: none; } /* gets the focus only to start reading there */
-.ex-fb, .ex-fb + .btn { scroll-margin-block: var(--s4) calc(var(--safe-b) + 5rem); } /* clear of the calculator button */
+.ex-fb, .ex-fb + .btn, .ex-fb ~ .btn-row { scroll-margin-block: var(--s4) calc(var(--safe-b) + 5rem); } /* clear of the calculator button */
 .ex-fb .feedback b:last-child { margin-bottom: 0; }
 .feedback.note { background: oklch(.78 .11 58 / .1); } /* neither right nor wrong */
 .options > .option.later { opacity: .4; }
@@ -702,7 +702,7 @@ body::before {
   color: var(--good); font-size: var(--t-s); font-weight: var(--w-head); line-height: 1.4;
 }
 /* name − [slider] + value: the two buttons move it by one step */
-.slide:has(.slide-step) { grid-template-columns: minmax(2rem, auto) 44px minmax(0, 1fr) 44px 3rem; gap: var(--s1); }
+.slide:has(.slide-step) { grid-template-columns: minmax(2rem, auto) 44px minmax(0, 1fr) 44px 3rem; gap: var(--s1); padding-block: var(--s1); }
 .slide-step {
   width: 44px; height: 44px; padding: 0; border: 0; background: var(--card-2); box-shadow: var(--lift-s);
   font-size: var(--t-l); font-weight: var(--w-strong); cursor: pointer;

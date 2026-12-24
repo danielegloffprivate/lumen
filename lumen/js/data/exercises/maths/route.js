@@ -702,21 +702,21 @@ const sum2 = (type, w) =>
 const sumTap = sum2('sumTap', {
   n: ['a', 'b'],
   known: true,
-  goal: 'Tappe auf die Spitze von $\\vec a + \\vec b$. Der Pfeil beginnt beim Punkt.',
+  goal: 'Tippe auf die Spitze von $\\vec a + \\vec b$. Der Pfeil beginnt beim Punkt.',
   ask: (s) => askLen(s, '|\\vec a+\\vec b|'),
   end: 'Pfeil an Pfeil hängen oder komponentenweise addieren: Beides führt zum selben Punkt. Beträge addierst du nicht.',
 });
 const vSum = sum2('vSum', {
   n: ['v_1', 'v_2'],
   known: true,
-  goal: 'Ein Boot fährt mit $\\vec v_1$ durchs Wasser, die Strömung trägt es mit $\\vec v_2$ (in m/s). Tappe die Spitze der Gesamtgeschwindigkeit.',
+  goal: 'Ein Boot fährt mit $\\vec v_1$ durchs Wasser, die Strömung trägt es mit $\\vec v_2$ (in m/s). Tippe auf die Spitze der Gesamtgeschwindigkeit.',
   ask: (s) => askLen(s, 'v', 'm/s', 1, 'Wie schnell ist das Boot über Grund?'),
   end: 'Geschwindigkeiten addieren sich als Vektoren: erst die Komponenten, dann der Betrag.',
 });
 const resultant = sum2('resultant', {
   n: ['F_1', 'F_2'],
   unit: '1 Kästchen = 10 N',
-  goal: 'Zwei Kräfte ziehen am selben Punkt. Tappe die Spitze der Resultierenden.',
+  goal: 'Zwei Kräfte ziehen am selben Punkt. Tippe auf die Spitze der Resultierenden.',
   nice: true,
   ask: (s) => askLen(s, 'F', 'N', 10, 'Wie gross ist die Resultierende?'),
   end: 'Die Resultierende ist die Diagonale im Kräfteparallelogramm.',
@@ -724,7 +724,7 @@ const resultant = sum2('resultant', {
 const newton = sum2('newton', {
   n: ['F_1', 'F_2'],
   unit: '1 Kästchen = 1 N',
-  goal: 'Zwei Kräfte wirken auf einen Körper mit $m = 2\\,\\mathrm{kg}$. Tappe die Spitze der resultierenden Kraft.',
+  goal: 'Zwei Kräfte wirken auf einen Körper mit $m = 2\\,\\mathrm{kg}$. Tippe auf die Spitze der resultierenden Kraft.',
   nice: true,
   ask: (s) => ({
     q: 'Welche Beschleunigung bewirkt sie?',
@@ -736,7 +736,7 @@ const newton = sum2('newton', {
 const fieldSum = sum2('fieldSum', {
   n: ['E_1', 'E_2'],
   unit: '1 Kästchen = 1000 N/C',
-  goal: 'Zwei Ladungen erzeugen am selben Punkt die Felder $\\vec E_1$ und $\\vec E_2$. Tappe die Spitze des Gesamtfeldes.',
+  goal: 'Zwei Ladungen erzeugen am selben Punkt die Felder $\\vec E_1$ und $\\vec E_2$. Tippe auf die Spitze des Gesamtfeldes.',
   nice: true,
   ask: (s) => ({
     q: 'Wie stark ist das Gesamtfeld?',
@@ -748,7 +748,7 @@ const fieldSum = sum2('fieldSum', {
 const coulomb = sum2('coulomb', {
   n: ['F_1', 'F_2'],
   unit: '1 Kästchen = 1 mN',
-  goal: 'Zwei Ladungen üben auf eine dritte die Kräfte $\\vec F_1$ und $\\vec F_2$ aus. Tappe die Spitze der Gesamtkraft.',
+  goal: 'Zwei Ladungen üben auf eine dritte die Kräfte $\\vec F_1$ und $\\vec F_2$ aus. Tippe auf die Spitze der Gesamtkraft.',
   nice: true,
   ask: (s) => ({
     q: 'Wie gross ist die Gesamtkraft?',
@@ -766,7 +766,7 @@ const diffTap = named('diffTap', () => {
   if (big(box)) return null;
   return tap({
     type: 'diff',
-    goal: 'Tappe auf die Spitze von $\\vec a - \\vec b$. Der Pfeil beginnt beim Punkt.',
+    goal: 'Tippe auf die Spitze von $\\vec a - \\vec b$. Der Pfeil beginnt beim Punkt.',
     known: [D('a', a), D('b', b)],
     d: { a, b },
     box,
@@ -799,7 +799,7 @@ const scaleTap = named(
     if (big(box)) return null;
     return tap({
       type: 'scale',
-      goal: `Tappe auf die Spitze von $${k === -1 ? '-' : `${T(k)}\\cdot`}\\vec a$. Der Pfeil beginnt beim Punkt.`,
+      goal: `Tippe auf die Spitze von $${k === -1 ? '-' : `${T(k)}\\cdot`}\\vec a$. Der Pfeil beginnt beim Punkt.`,
       known: [D('a', a)],
       d: { a, k },
       box,
@@ -839,7 +839,7 @@ const connVec = named('connVec', () => {
   return tap({
     type: 'conn',
     num: true,
-    goal: `Zeichne den Vektor $\\overrightarrow{AB}$ so, dass er im Ursprung beginnt. Tappe auf seine Spitze.`,
+    goal: `Zeichne den Vektor $\\overrightarrow{AB}$ so, dass er im Ursprung beginnt. Tippe auf seine Spitze.`,
     known: [P('A', A), P('B', B)],
     d: { A, B },
     box,
@@ -872,7 +872,7 @@ const pointFrom = named('pointFrom', () => {
   return tap({
     type: 'from',
     num: true,
-    goal: `Tappe auf den Punkt $${back ? 'A' : 'B'}$.`,
+    goal: `Tippe auf den Punkt $${back ? 'A' : 'B'}$.`,
     known: [P(back ? 'B' : 'A', g), `\\overrightarrow{AB}=${V(v)}`],
     d: { g, v, back },
     box,
@@ -902,7 +902,7 @@ const fourth = named('fourth', () => {
   return tap({
     type: 'fourth',
     num: true,
-    goal: '$ABCD$ soll ein Parallelogramm werden, die Ecken der Reihe nach. Tappe auf $D$.',
+    goal: '$ABCD$ soll ein Parallelogramm werden, die Ecken der Reihe nach. Tippe auf $D$.',
     known: [P('A', A), P('B', B), P('C', C)],
     d: { A, B, C },
     box,
@@ -940,7 +940,7 @@ const midpoint = named('midpoint', () => {
   return tap({
     type: 'mid',
     num: true,
-    goal: 'Tappe auf den Mittelpunkt $M$ der Strecke $AB$.',
+    goal: 'Tippe auf den Mittelpunkt $M$ der Strecke $AB$.',
     known: [P('A', A), P('B', B)],
     d: { A, B, C },
     box,
@@ -970,7 +970,7 @@ const mirror = named('mirror', () => {
   return tap({
     type: 'mirror',
     num: true,
-    goal: '$M$ ist der Mittelpunkt der Strecke $AB$. Tappe auf $B$.',
+    goal: '$M$ ist der Mittelpunkt der Strecke $AB$. Tippe auf $B$.',
     known: [P('A', A), P('M', M)],
     d: { A, M },
     box,
@@ -997,7 +997,7 @@ const centroid = named('centroid', () => {
   return tap({
     type: 'centroid',
     num: true,
-    goal: 'Tappe auf den Schwerpunkt $S$ des Dreiecks.',
+    goal: 'Tippe auf den Schwerpunkt $S$ des Dreiecks.',
     known: [P('A', A), P('B', B), P('C', C)],
     d: { A, B, C, n },
     box,
@@ -1037,7 +1037,7 @@ const massCentre = named('massCentre', () => {
   return tap({
     type: 'mass',
     num: true,
-    goal: 'Die Punktmassen sind starr und masselos verbunden. Tappe auf den gemeinsamen Schwerpunkt.',
+    goal: 'Die Punktmassen sind starr und masselos verbunden. Tippe auf den gemeinsamen Schwerpunkt.',
     known: r.map((p, i) => `m_${i + 1}=${m[i]}\\,\\mathrm{kg}\\text{ bei }${P('', p)}`),
     d: { r, m },
     box,
@@ -1089,13 +1089,13 @@ const perp = (type, w) =>
   });
 const perpTap = perp('perpTap', {
   n: 'a',
-  goal: 'Tappe die Spitze eines Pfeils, der senkrecht auf $\\vec a$ steht. Er beginnt im Ursprung, die Länge ist egal.',
+  goal: 'Tippe auf die Spitze eines Pfeils, der senkrecht auf $\\vec a$ steht. Er beginnt im Ursprung, die Länge ist egal.',
   end: 'Komponenten tauschen und ein Vorzeichen drehen: Dann ist das Skalarprodukt null und der Winkel ein rechter.',
 });
 const onb = perp('onb', {
   n: 'b_1',
   len: true,
-  goal: 'Ergänze $\\vec b_1$ zu einer Orthogonalbasis mit gleich langen Vektoren: Tappe die Spitze von $\\vec b_2$. Er beginnt im Ursprung.',
+  goal: 'Ergänze $\\vec b_1$ zu einer Orthogonalbasis mit gleich langen Vektoren: Tippe auf die Spitze von $\\vec b_2$. Er beginnt im Ursprung.',
   end: 'Senkrecht und gleich lang. Durch die Länge geteilt wird daraus eine Orthonormalbasis.',
 });
 const normalTap = named('normalTap', () => {
@@ -1111,7 +1111,7 @@ const normalTap = named('normalTap', () => {
   return tap({
     type: 'normal',
     num: true,
-    goal: 'Die Gerade geht durch $A$ und $B$. Tappe die Spitze eines Normalenvektors, der bei $A$ beginnt.',
+    goal: 'Die Gerade geht durch $A$ und $B$. Tippe auf die Spitze eines Normalenvektors, der bei $A$ beginnt.',
     known: [P('A', A), P('B', B)],
     d: { A, B, n },
     box,
@@ -1137,7 +1137,7 @@ const coordDir = named('coordDir', () => {
   return tap({
     type: dir ? 'coordDir' : 'coordNormal',
     num: true,
-    goal: `Tappe die Spitze eines ${dir ? 'Richtungsvektors' : 'Normalenvektors'} dieser Geraden. Er beginnt im Ursprung, die Länge ist egal.`,
+    goal: `Tippe auf die Spitze eines ${dir ? 'Richtungsvektors' : 'Normalenvektors'} dieser Geraden. Er beginnt im Ursprung, die Länge ist egal.`,
     known: [`${row(n[0], n[1], ['x', 'y'])}=${c}`],
     d: { n, c },
     box: [
@@ -1167,7 +1167,7 @@ const slopeDir = named('slopeDir', () => {
   return tap({
     type: 'slopeDir',
     num: true,
-    goal: 'Tappe die Spitze eines Richtungsvektors dieser Geraden. Er beginnt im Ursprung.',
+    goal: 'Tippe auf die Spitze eines Richtungsvektors dieser Geraden. Er beginnt im Ursprung.',
     known: [`y=${v[1] < 0 ? '-' : ''}\\frac{${Math.abs(v[1])}}{${v[0]}}x${q ? (q < 0 ? '-' : '+') + Math.abs(q) : ''}`],
     d: { m: [v[1], v[0]], q },
     box: [
@@ -1200,7 +1200,7 @@ const paramTap = named('paramTap', () => {
   return tap({
     type: 'param',
     num: true,
-    goal: `Tappe auf den Punkt der Geraden mit $\\lambda = ${l}$.`,
+    goal: `Tippe auf den Punkt der Geraden mit $\\lambda = ${l}$.`,
     known: [G('g', p, u, '\\lambda')],
     d: { p, u, l },
     box,
@@ -1233,7 +1233,7 @@ const foot = named('foot', () => {
   return tap({
     type: 'foot',
     num: true,
-    goal: `Tappe auf den Lotfusspunkt $F$ von $P$ auf der Geraden: Dort ist der Abstand am kleinsten.`,
+    goal: `Tippe auf den Lotfusspunkt $F$ von $P$ auf der Geraden: Dort ist der Abstand am kleinsten.`,
     known: [P('P', Q)],
     d: { p, u, Q },
     box,
@@ -1254,7 +1254,7 @@ const lenTap = named('lenTap', () => {
   return tap({
     type: 'len',
     num: true,
-    goal: `Tappe die Spitze eines Pfeils mit dem Betrag $${root(n)}$. Er beginnt im Ursprung und liegt nicht auf einer Achse.`,
+    goal: `Tippe auf die Spitze eines Pfeils mit dem Betrag $${root(n)}$. Er beginnt im Ursprung und liegt nicht auf einer Achse.`,
     d: { n },
     box: [
       [-7, 7],
@@ -1288,7 +1288,7 @@ const dotTap = named('dotTap', () => {
   return tap({
     type: 'dot',
     num: true,
-    goal: `$\\vec b$ beginnt im Ursprung und endet auf der gestrichelten Linie. Tappe seine Spitze so, dass $\\vec a\\cdot\\vec b = ${k}$.`,
+    goal: `$\\vec b$ beginnt im Ursprung und endet auf der gestrichelten Linie. Tippe auf seine Spitze so, dass $\\vec a\\cdot\\vec b = ${k}$.`,
     known: [D('a', a)],
     d: { a, k, v, c },
     box,
@@ -1331,7 +1331,7 @@ const rightAngle = named('rightAngle', () => {
   return tap({
     type: 'right',
     num: true,
-    goal: 'Das Dreieck soll bei $B$ einen rechten Winkel haben. $C$ liegt auf der gestrichelten Linie. Tappe auf $C$.',
+    goal: 'Das Dreieck soll bei $B$ einen rechten Winkel haben. $C$ liegt auf der gestrichelten Linie. Tippe auf $C$.',
     known: [P('A', A), P('B', B)],
     d: { A, B, y: C[1] },
     box,
@@ -1357,7 +1357,7 @@ const circle = named('circle', () => {
   return tap({
     type: 'circle',
     num: true,
-    goal: 'Tappe auf den Mittelpunkt des Kreises.',
+    goal: 'Tippe auf den Mittelpunkt des Kreises.',
     known: [`${sq('x', m[0])}+${sq('y', m[1])}=${r * r}`],
     d: { m, r },
     box,
@@ -1383,7 +1383,7 @@ const tangentDir = named('tangentDir', () => {
   return tap({
     type: 'tangent',
     num: true,
-    goal: 'Tappe die Spitze eines Richtungsvektors der Tangente. Er beginnt im Berührpunkt $B$.',
+    goal: 'Tippe auf die Spitze eines Richtungsvektors der Tangente. Er beginnt im Berührpunkt $B$.',
     known: [P('M', m), P('B', B)],
     d: { m, B },
     box,
@@ -1418,7 +1418,7 @@ const balance = (n, w = {}) =>
     }).filter(Boolean);
     return tap({
       type: 'balance',
-      goal: `${n === 2 ? 'Zwei' : 'Drei'} Kräfte ziehen an einem Ring. Er soll in Ruhe bleiben. Tappe die Spitze der fehlenden Kraft $\\vec F_${n + 1}$.`,
+      goal: `${n === 2 ? 'Zwei' : 'Drei'} Kräfte ziehen an einem Ring. Er soll in Ruhe bleiben. Tippe auf die Spitze der fehlenden Kraft $\\vec F_${n + 1}$.`,
       unit: '1 Kästchen = 10 N',
       d: { F },
       box,
@@ -1444,7 +1444,7 @@ const freeBody = named('freeBody', () => {
     box = fit([[0, -W], pull, s, [-d * px, 0], [0, W]]);
   return tap({
     type: 'free',
-    goal: 'Eine Kiste wird mit $\\vec F$ schräg nach oben gezogen und gleitet mit konstanter Geschwindigkeit über den waagrechten Boden. Tappe die Spitze der Normalkraft.',
+    goal: 'Eine Kiste wird mit $\\vec F$ schräg nach oben gezogen und gleitet mit konstanter Geschwindigkeit über den waagrechten Boden. Tippe auf die Spitze der Normalkraft.',
     unit: '1 Kästchen = 10 N',
     d: { pull, W },
     box,
@@ -1490,8 +1490,8 @@ const incline = named('incline', () => {
   return tap({
     type: 'incline',
     goal: press
-      ? 'Zerlege die Gewichtskraft auf der Rampe. Tappe die Spitze der Komponente **senkrecht** zur Rampe.'
-      : 'Zerlege die Gewichtskraft auf der Rampe. Tappe die Spitze der Hangabtriebskraft $\\vec F_H$.',
+      ? 'Zerlege die Gewichtskraft auf der Rampe. Tippe auf die Spitze der Komponente **senkrecht** zur Rampe.'
+      : 'Zerlege die Gewichtskraft auf der Rampe. Tippe auf die Spitze der Hangabtriebskraft $\\vec F_H$.',
     unit: '1 Kästchen = 10 N',
     d: { dn, W, press },
     box,
@@ -1536,7 +1536,7 @@ const tipFromLength = named('tipFromLength', () => {
     box = fit([O, [x * sx, r * sy]]);
   return tap({
     type: 'tip',
-    goal: `Ein Ball fliegt mit $v = ${r}\\,\\mathrm{m/s}$ schräg nach ${sy > 0 ? 'oben' : 'unten'}. Seine waagrechte Komponente ist $v_x = ${sx * x}\\,\\mathrm{m/s}$. Tappe die Spitze von $\\vec v$.`,
+    goal: `Ein Ball fliegt mit $v = ${r}\\,\\mathrm{m/s}$ schräg nach ${sy > 0 ? 'oben' : 'unten'}. Seine waagrechte Komponente ist $v_x = ${sx * x}\\,\\mathrm{m/s}$. Tippe auf die Spitze von $\\vec v$.`,
     unit: '1 Kästchen = 1 m/s',
     d: { x: sx * x, r, up: sy },
     box,
@@ -1576,7 +1576,7 @@ const dvTap = named('dvTap', () => {
   if (big(box)) return null;
   return tap({
     type: 'dv',
-    goal: 'Ein Wagen fährt zuerst mit $\\vec v_1$, 2 Sekunden später mit $\\vec v_2$. Tappe die Spitze der Geschwindigkeitsänderung $\\Delta\\vec v$, vom Punkt aus gezeichnet.',
+    goal: 'Ein Wagen fährt zuerst mit $\\vec v_1$, 2 Sekunden später mit $\\vec v_2$. Tippe auf die Spitze der Geschwindigkeitsänderung $\\Delta\\vec v$, vom Punkt aus gezeichnet.',
     unit: '1 Kästchen = 1 m/s',
     d: { v, w, t },
     box,
@@ -1644,7 +1644,7 @@ const momentum = named('momentum', () => {
   if (big(box, 12)) return null;
   return tap({
     type: 'momentum',
-    goal: `Schiefer Stoss: ${z ? 'Kugel 1 trifft mit $\\vec p_1$ auf die ruhende Kugel 2.' : 'Vorher haben die Kugeln die Impulse $\\vec p_1$ und $\\vec p_2$.'} Nachher hat Kugel 1 den Impuls $\\vec p_1^{\\,\\prime}$. Tappe die Spitze des Impulses $\\vec p_2^{\\,\\prime}$ von Kugel 2.`,
+    goal: `Schiefer Stoss: ${z ? 'Kugel 1 trifft mit $\\vec p_1$ auf die ruhende Kugel 2.' : 'Vorher haben die Kugeln die Impulse $\\vec p_1$ und $\\vec p_2$.'} Nachher hat Kugel 1 den Impuls $\\vec p_1^{\\,\\prime}$. Tippe auf die Spitze des Impulses $\\vec p_2^{\\,\\prime}$ von Kugel 2.`,
     unit: '1 Kästchen = 1 kg·m/s',
     d: { a, b, c, m },
     box,
@@ -1678,7 +1678,7 @@ const stick = named('stick', () => {
   if (big(box)) return null;
   return tap({
     type: 'stick',
-    goal: `Zwei Wagen stossen schräg zusammen und bleiben aneinander hängen. $m_1 = ${m[0]}\\,\\mathrm{kg}$, $m_2 = ${m[1]}\\,\\mathrm{kg}$, Geschwindigkeiten in m/s. Tappe die Spitze des Gesamtimpulses.`,
+    goal: `Zwei Wagen stossen schräg zusammen und bleiben aneinander hängen. $m_1 = ${m[0]}\\,\\mathrm{kg}$, $m_2 = ${m[1]}\\,\\mathrm{kg}$, Geschwindigkeiten in m/s. Tippe auf die Spitze des Gesamtimpulses.`,
     known: [D('v_1', v[0]), D('v_2', v[1])],
     unit: '1 Kästchen = 1 kg·m/s',
     d: { m, v },
@@ -1711,7 +1711,7 @@ const throwV = named('throwV', () => {
   if (!s[1] || len(sub(v, s)) > 8) return null;
   return tap({
     type: 'throwV',
-    goal: `Schiefer Wurf mit der Startgeschwindigkeit $\\vec v_0$. Tappe die Spitze der Geschwindigkeit nach $t = ${T(t)}\\,\\mathrm{s}$. Rechne mit $\\text{}{g = 10\\,\\mathrm{m/s^2}}$.`,
+    goal: `Schiefer Wurf mit der Startgeschwindigkeit $\\vec v_0$. Tippe auf die Spitze der Geschwindigkeit nach $t = ${T(t)}\\,\\mathrm{s}$. Rechne mit $\\text{}{g = 10\\,\\mathrm{m/s^2}}$.`,
     unit: '1 Kästchen = 5 m/s',
     d: { v, t },
     box,
@@ -1787,7 +1787,7 @@ const circV = named('circV', () => {
   if (big(box, 14)) return null;
   return tap({
     type: acc ? 'circA' : 'circV',
-    goal: `Ein Körper $K$ kreist gleichförmig ${side > 0 ? 'im Gegenuhrzeigersinn' : 'im Uhrzeigersinn'} um $M$. Tappe die Spitze eines Pfeils in Richtung ${acc ? 'der Beschleunigung' : 'der Geschwindigkeit'}. Er beginnt bei $K$, die Länge ist egal.`,
+    goal: `Ein Körper $K$ kreist gleichförmig ${side > 0 ? 'im Gegenuhrzeigersinn' : 'im Uhrzeigersinn'} um $M$. Tippe auf die Spitze eines Pfeils in Richtung ${acc ? 'der Beschleunigung' : 'der Geschwindigkeit'}. Er beginnt bei $K$, die Länge ist egal.`,
     d: { r, side },
     box,
     from: r,
@@ -1820,7 +1820,7 @@ const lorentz = (wire) =>
       s = mul(out * q, [v[1], -v[0]]);
     return tap({
       type: 'lorentz',
-      goal: `Das Magnetfeld zeigt ${out > 0 ? 'aus der Zeichenebene **heraus** zu dir (Kreis mit Punkt)' : 'in die Zeichenebene **hinein** (Kreis mit Kreuz)'}. ${wire ? 'Im Leiter fliesst der Strom in Richtung $\\vec I$.' : `Ein ${q > 0 ? 'positiv' : 'negativ'} geladenes Teilchen fliegt mit $\\vec v$.`} Tappe die Spitze eines Pfeils in Richtung der Kraft. Die Länge ist egal.`,
+      goal: `Das Magnetfeld zeigt ${out > 0 ? 'aus der Zeichenebene **heraus** zu dir (Kreis mit Punkt)' : 'in die Zeichenebene **hinein** (Kreis mit Kreuz)'}. ${wire ? 'Im Leiter fliesst der Strom in Richtung $\\vec I$.' : `Ein ${q > 0 ? 'positiv' : 'negativ'} geladenes Teilchen fliegt mit $\\vec v$.`} Tippe auf die Spitze eines Pfeils in Richtung der Kraft. Die Länge ist egal.`,
       d: { v, out, q },
       box: [
         [-5, 5],
@@ -1869,7 +1869,7 @@ const reflect = named('reflect', () => {
   if (a === b) return null;
   return tap({
     type: 'reflect',
-    goal: 'Der Strahl trifft auf den waagrechten Spiegel. Tappe die Spitze des reflektierten Strahls. Die Länge ist egal.',
+    goal: 'Der Strahl trifft auf den waagrechten Spiegel. Tippe auf die Spitze des reflektierten Strahls. Die Länge ist egal.',
     d: { i: [d * a, -b] },
     box: [
       [-6, 6],

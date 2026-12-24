@@ -1,5 +1,6 @@
 // Vector route: walk to the goal with the given vectors, call the coefficients first and watch, or tap the point / arrow on the grid.
 import { exercise, h, rich, tex, num, plane, actions, reveal } from './kit.js';
+import { calm } from '../../core/motion.js';
 import { readExpr, evaluate } from '../../math/expr.js';
 import {
   bank,
@@ -478,15 +479,20 @@ function playWalk(stage, t, ctx) {
       reveal(p.el);
       let n = 0;
       draw();
-      timer = setInterval(() => {
-        if (n < plan.length) {
-          way.push(plan[n++]);
-          draw();
-        } else {
-          clearInterval(timer);
-          then();
-        }
-      }, 220);
+      if (calm()) {
+        way = plan;
+        draw();
+        timer = setTimeout(then);
+      } else
+        timer = setInterval(() => {
+          if (n < plan.length) {
+            way.push(plan[n++]);
+            draw();
+          } else {
+            clearInterval(timer);
+            then();
+          }
+        }, 220);
     };
     const lock = (v) =>
       [...ctl.querySelectorAll('button, input')].forEach((e) => {
@@ -587,7 +593,8 @@ function playWalk(stage, t, ctx) {
     if (!t.reach) return ctx.done(false, t.end);
     way = [];
     const plan = shortest(t);
-    draw();
+    if (calm()) way = plan.splice(0); // the whole way at once
+    draw(!plan.length);
     timer = setInterval(() => {
       if (plan.length) {
         way.push(plan.shift());

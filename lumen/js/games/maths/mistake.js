@@ -146,7 +146,7 @@ export default exercise({
       }
       rows[i].classList.add('wrong');
       rows[i].disabled = true;
-      ctx.slip(why(i), { at: rows[i], title: 'Not this line' });
+      ctx.slip(why(i), { at: rows[i], title: 'This line is correct. Keep looking' });
     }
 
     /* the second half: write the line correctly */
