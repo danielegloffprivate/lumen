@@ -5,6 +5,8 @@
 import { dayKey, addDays } from '../core/store.js';
 import { gamesFor, handsOnFor } from '../core/registry.js';
 import { complete } from './model.js';
+import { REPEAT_MAX } from './rhythm.js';
+import { QUESTION_MIN } from './estimate.js';
 
 export const STORY_SCENES_PER_EPISODE = 2; // story scenes per step, each with its practice
 const REVIEW_AFTER_DAYS = 3;  // first review of a finished block after 3 days; each good one doubles the gap
@@ -13,6 +15,7 @@ const MAX_IN_A_ROW = 40;      // minutes in one subject, then another one has it
 const WINDOW = 7;             // days: what a subject got lately is compared with what it needs
 const HEAD_START = 10;        // minutes: so a subject you haven't seen for a week comes soon, but not all of them at once
 const IDLE_DAYS = 8;           // after this long a subject counts twice, after two weeks four times
+const STEPS = 0.08;           // of the days: for reviews, explaining and oral questions; the rest of REPEAT_MAX for single questions
 const FLOOR = 0.25;           // a subject with little left still counts as this share of the average one
 
 const DAY = 864e5;
@@ -21,6 +24,27 @@ const pick = (arr, seed) => arr[Math.abs(seed) % arr.length];
 
 /** Is this the first step of the study day? It opens with learning, not with a repetition. */
 export const isFirstToday = ({ mega, now }) => mega.current?.date !== dayOf(now) || !mega.current.steps;
+
+/**
+ * Is there room for `min` more minutes of repetition? While there are blocks left to learn, it gets at most its share of
+ * your last seven days (REPEAT_MAX in rhythm.js), so the plan's number holds; what doesn't fit waits. The share has two
+ * purses, so neither eats up the other: steps of their own (review, explain, oral), and single questions together with
+ * what must be (further exam tries, recall rounds of the stories).
+ */
+export function roomToRepeat(plan, now, min, questions = false) {
+  if (!plan.subjects.some((x) => x.next)) return true;
+  const from = addDays(dayOf(now), -WINDOW), mine = (a) => !!a.step !== questions;
+  const share = questions ? REPEAT_MAX - STEPS : STEPS;
+  const fits = (since) => {
+    let all = min, used = min;
+    for (const a of plan.log || []) if (a.day > since && a.kind) { all += a.min; if (a.kind === 'again' && mine(a)) used += a.min; }
+    return used <= share * all;
+  };
+  // Questions keep to their share every single day: else one day has a hundred of them and the next one none.
+  return fits(from) && (!questions || fits(addDays(dayOf(now), -1)));
+}
+/** … for a round of n questions. */
+export const roomToAsk = (plan, n) => roomToRepeat(plan, Date.now(), n * QUESTION_MIN, true);
 
 /** Minutes per subject over the last week: Map slot → minutes. */
 export function lately({ plan, now }) {
@@ -162,14 +186,17 @@ export function freshStep(c, n) {
   return firstOf(list, (e) => repeatStep('fresh', e, n));
 }
 
-/** How often each repetition comes, counted in steps since the last one. One that is due waits for the next free step. */
+/** How often each repetition comes, counted in steps since the last one. The one that has waited the longest for its turn is
+    next, and it also waits until there is room for it: else the long oral question would never come. */
 function repetition(c, n) {
   const { mega, rhythm, mini } = c;
-  if (rhythm.review && n - (mega.lastReview || 0) >= rhythm.review) { const s = reviewStep(c, n); if (s) return s; }
-  if (mini) return null;
-  if (rhythm.explain && n - (mega.lastExplain || 0) >= rhythm.explain) { const s = explainStep(c); if (s) return s; }
-  if (rhythm.oral && n - (mega.lastOral ?? 4 - rhythm.oral) >= rhythm.oral) return oralStep(c);
-  return null;
+  const kinds = [
+    { every: rhythm.review, last: mega.lastReview || 0, make: () => reviewStep(c, n) },
+    ...(mini ? [] : [{ every: rhythm.explain, last: mega.lastExplain || 0, make: () => explainStep(c) },
+      { every: rhythm.oral, last: mega.lastOral ?? 4 - rhythm.oral, make: () => oralStep(c) }]),
+  ].filter((k) => k.every && n - k.last >= k.every).sort((a, b) => (n - b.last) / b.every - (n - a.last) / a.every);
+  const step = firstOf(kinds, (k) => k.make());
+  return step && roomToRepeat(c.plan, c.now, step.min) ? step : null;
 }
 
 /** The next step, or null when there is nothing at all to play. n: its number, it drives the rhythm. */

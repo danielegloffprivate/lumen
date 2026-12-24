@@ -7,7 +7,7 @@ import { h, topbar, rich, toast } from '../core/ui.js';
 import { getAiSources, setAiMaster, dayKey } from '../core/store.js';
 import { subjectBlocks } from '../matura/model.js';
 import {
-  nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, pendingChronicle, markTold,
+  nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, roomToAsk, pendingChronicle, markTold,
   openStep, deferBlock, undoDefer, shrinkEpisode, growEpisode, DEFER_DAYS, MINI_EPISODE,
 } from '../matura/mega.js';
 import { chartStale, getCourses, courseStale } from '../matura/course.js';
@@ -155,14 +155,14 @@ export default async function megaView(root) {
   }
 
   /* ---- Questions that come back ---- */
-  // After the first step what you still know from last time, later questions that are due.
+  // After the first step what you still know from last time, later questions that are due, as long as there is room for them.
   async function dueQuestions() {
     const ask = plan.rhythm.echoes;
     if (!ask || ep.steps <= (ep.echoAt || 0)) return null;
     const only = new Set(blocks.keys());
     let items = ep.steps === 1 ? (await warmupItems(ep.mini ? Math.min(3, ask) : ask, only)).items : [];
     const lastTime = items.length > 0;
-    if (!lastTime) items = await dueEchoes({ limit: ep.mini ? Math.min(2, ask) : ask, only });
+    if (!lastTime && roomToAsk(plan, ask)) items = await dueEchoes({ limit: ep.mini ? Math.min(2, ask) : ask, only });
     if (!items.length) return null;
     const topic = plan.subjects.find((s) => s.st.topics.some((t) => t.id === items[0].lb.topicId));
     return {

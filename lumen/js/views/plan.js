@@ -3,10 +3,10 @@
 import { h, topbar, bar, toast, panel } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { dayKey } from '../core/store.js';
-import { loadPlan, examParts, setPlanSettings, fmtMin, DEFAULT_LZ_MIN } from '../matura/plan.js';
+import { loadPlan, examParts, setPlanSettings, fmtMin, DEFAULT_LZ_MIN, MAX_DAY } from '../matura/plan.js';
 import { episodeToday } from '../matura/mega.js';
 import { render } from '../core/router.js';
-import { changeText, dayLeft, dayLine, legBar, plural, setupLink } from './mega-parts.js';
+import { changeText, dayLeft, dayLine, legBar, plural, setupLink, shortLine } from './mega-parts.js';
 
 const DAY = 864e5;
 // Changing a date leads back here; what is missing at the very start goes on in the Mega Story (setupLink).
@@ -46,7 +46,7 @@ function todayCard(plan, ep, activity) {
   return h('div', { class: 'card hero stack fade-in' },
     h('h2', null, left > 0 ? 'Today' : 'Done for today'),
     h('div', { class: 'day-status' }, dayLine(ep), legBar(ep)),
-    h('p', { class: 'plan-say' }, sentence(plan, ep, activity)),
+    h('p', { class: 'plan-say' }, sentence(plan, ep, activity)), shortLine(plan),
     left > 0 ? h('a', { class: 'btn primary block', href: '#/mega?go=1' }, ep.state === 'new' ? 'Start Mega Story' : 'Continue Mega Story') : null);
 }
 
@@ -55,6 +55,7 @@ function sentence(plan, ep, activity) {
   const { pace, total, today } = plan;
   const day = fmtMin(ep.full);
   if (pace.status === 'done') return 'Every block you have is finished. The time until the exam is for trial exams and repetition.';
+  if (today.restart?.day > 1) return `The days grow back step by step: ${day} is enough for today.`;
   if (today.restart) return `Good to have you back. Everything is already spread over the days you have, and today is an easier start: ${day} is enough.`;
   if (pace.status === 'start' || pace.status === 'restart') {
     const last = [...activity].reverse().find((a) => a.day !== dayKey())?.at; // the last study day before today
@@ -63,6 +64,7 @@ function sentence(plan, ep, activity) {
   }
   const change = changeText(plan);
   if (pace.status === 'on-track') return `Your pace fits. ${change}`.trim();
+  if (total.short) return `${day} is enough for today. A day never gets longer than ${fmtMin(MAX_DAY)}.`;
   const more = Math.round((total.perDay * plan.settings.studyDays) / 7 - pace.avgPerDay);
   if (more < 5) return `You are close to what the plan needs. ${change}`.trim();
   return `In the last 7 days you studied ${fmtMin(pace.avgPerDay)} a day on average. ${fmtMin(more)} more a day gets you there, or change the plan below.`;
@@ -150,12 +152,12 @@ function howPanel(plan, ep, total) {
   const reserve = !ep.fresh;
   return panel('plan-how', 'Where this number comes from', { open: false, summary: `${plural(total.blocksLeft, 'block')} left, spread over your study days` },
     h('div', { class: 'stack small' },
-      h('p', null, h('b', { class: 'num' }, fmtMin(total.playMinutes)), ` for ${plural(total.blocksLeft, 'block')}, repetition included.`),
+      h('p', null, h('b', { class: 'num' }, fmtMin(total.playMinutes)), ` for ${plural(total.blocksLeft, 'block')}. Repetition is included: about ${Math.round(plan.rhythm.share * 100)} % of the day${plan.speed.repeat ? ', measured on your last weeks' : ''}.`),
       total.gapLz ? h('p', null, h('b', { class: 'num' }, plural(total.gapLz, 'learning goal')), ' (', german('Lernziele'),
         ') without a block yet. They don’t make your days longer. ',
         total.readyLz ? `For ${total.readyLz} of them ready-made blocks are waiting: switch them on in the subject.` : 'You can add material in those subjects.') : null,
       reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. `,
-        'From one day to the next it changes by 10 % at most.') : null,
+        `From one day to the next it changes by 10 % at most, and it is never more than ${fmtMin(MAX_DAY)}.`) : null,
       h('p', { class: 'muted' }, 'The time of a block is estimated from what is in it (reading, questions, exercises) and its difficulty.',
         total.openLz > total.estimatedLz ? ` A learning goal without an estimate counts as ${DEFAULT_LZ_MIN} min.` : ''),
       h('p', { class: 'muted' }, speedText(plan.speed))));

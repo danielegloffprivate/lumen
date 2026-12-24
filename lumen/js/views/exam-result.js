@@ -132,7 +132,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
       const { q, a, parts: ok } = missed[i];
       const opts = {
         nextLabel: i + 1 < missed.length ? 'Next' : 'Done',
-        onAnswer: (r) => { if (r.ok) score++; if (q.key) recordAnswer({ blockId: q.blockId, key: q.key, ok: r.ok, sure: null }).catch(() => {}); },
+        onAnswer: (r) => { if (r.ok) score++; if (q.key) recordAnswer({ blockId: q.blockId, key: q.key, ok: r.ok, sure: null, change: r.change }).catch(() => {}); },
         onNext: () => { i++; show(); },
       };
       stage.replaceChildren(h('div', { class: 'stack' },

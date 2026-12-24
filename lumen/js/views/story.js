@@ -14,7 +14,7 @@ import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
 import { activeTimer } from '../core/active-time.js';
 import { recordAnswer, keyFor, dueEchoes, warmupItems } from '../core/memory.js';
 import { taskCard } from '../core/task.js';
-import { stepDone, startStep, nextStep, getReplay, setReplay } from '../matura/mega.js';
+import { stepDone, startStep, nextStep, getReplay, setReplay, roomToAsk } from '../matura/mega.js';
 import { getRhythm } from '../matura/rhythm.js';
 import { figureEl } from './figure.js';
 import { drawingSlot, drawingEl } from './drawing.js';
@@ -239,8 +239,8 @@ export default async function storyView(root, { id }) {
       h('summary', null, 'Read the scene again', icon('down', 20)),
       h('div', { class: 'narration', lang }, sc.narration.map((t) => h('p', null, rich(t)))),
       drawingSlot(id, (figs) => figs.filter((f) => f.scene === x.scene).map(drawingEl))) : null;
-    const onAnswer = ({ ok, sure = null }) => {
-      recordAnswer({ blockId: x.blockId, key: x.key, ok, sure: looked ? false : sure });
+    const onAnswer = ({ ok, sure = null, change }) => {
+      recordAnswer({ blockId: x.blockId, key: x.key, ok, sure: looked ? false : sure, change });
       recall.answered(x.key, ok);
       onResult?.(ok, answered, box);
       answered = true;
@@ -289,7 +289,7 @@ export default async function storyView(root, { id }) {
     const ask = plan.rhythm.echoes, only = new Set(plan.subjects.flatMap((s) => s.st.blocks.map((b) => b.id)));
     if (ask && ep.steps > (ep.echoAt || 0)) {
       if (ep.steps === 1 && (await warmupItems(1, only)).items.length) return { leave: true };
-      if ((await dueEchoes({ limit: 1, only })).length) return { leave: true };
+      if (roomToAsk(plan, ask) && (await dueEchoes({ limit: 1, only })).length) return { leave: true };
     }
     const { episode: step } = await nextStep(ctx, { plan, mini: ep.mini, material: false });
     return step?.block?.id === id && /#\/story\//.test(step.href) ? { step } : { leave: true };

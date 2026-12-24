@@ -4,16 +4,16 @@
 // 1. Content: the words you read on the way through the story (intro, setting, scenes), its challenges,
 //    the block exam (as many questions as exam.js asks) and, for maths blocks, the exercise trainer.
 // 2. Difficulty 1–5 (course map or Claude's rating at upload): harder material is read and answered slower.
-// 3. Revision: Mega Story spends about every third step on reviews, echoes and "Teach it back" — REVIEW
-//    adds that time, so the plan's daily minimum is the time you really spend. The practice tasks inside a story
-//    are repetition themselves, so they are not multiplied. Fewer reviews (rhythm.js) mean a smaller factor.
+// 3. Repetition: reviews, questions that come back, "Teach it back", further exam tries. The plan adds the share of the
+//    day they really take (rhythm.js: at most a good third), corrected once a day by your own last weeks (measureRepeat).
 // 4. Your speed (once a day): your logged minutes on finished blocks ÷ their estimate, per subject,
 //    pulled towards 1 while there are only a few blocks to judge. Only the first way through a block counts:
 //    replays, further exam tries and later exercises are practice, not slowness. It moves slowly (SPEED_STEP).
-// tools/found/estimate_course.py does steps 1–3 in Python for the course maps' per-Lernziel minutes.
+// tools/found/estimate_course.py does steps 1 and 2 in Python for the course maps' per-Lernziel minutes, with some
+// revision on top (MAP_REVISION).
 import { db } from '../core/db.js';
-import { blockDone, needsSecure, dayKey } from '../core/store.js';
-import { DEFAULTS, reviewFactor } from './rhythm.js';
+import { blockDone, needsSecure, dayKey, addDays } from '../core/store.js';
+import { DEFAULTS, repeatShare } from './rhythm.js';
 
 export const WORDS_PER_MIN = 120;
 export const CHALLENGE_MIN = 0.6;   // per story challenge, on top of reading it
@@ -22,7 +22,7 @@ export const QUESTION_MIN = 0.6;    // per multiple-choice / true-false / cloze 
 export const EXERCISE_MIN = 2.5;    // per generated exercise in the block exam (maths blocks get 4)
 export const SECURE_MIN = 8;        // exercise trainer: 3 in a row
 export const DIFFICULTY = { 1: 0.7, 2: 0.85, 3: 1, 4: 1.25, 5: 1.5 };
-export const REVIEW = reviewFactor(); // 1.4
+export const MAP_REVISION = 1.17;   // the course maps' minutes per minute of path (hands-on exercises included)
 
 const words = (s) => (String(s || '').replace(/\$[^$]*\$/g, 'x').match(/\S+/g) || []).length;
 
@@ -79,13 +79,46 @@ export function firstPass(activity) {
   return out;
 }
 
+/** What each entry of the log was: 'path' (the first way through a block), 'again' (repetition) or null (trial exams, …). */
+export function pathOrAgain(activity) {
+  const seen = new Map();
+  return activity.map((a) => {
+    if (['echo', 'oral', 'oral-self'].includes(a.type)) return 'again';
+    if (!a.blockId) return null;
+    const s = seen.get(a.blockId) || {};
+    seen.set(a.blockId, s);
+    const first = (what) => { const is = !s[what]; s[what] = true; return is ? 'path' : 'again'; };
+    if (['intro', 'scene', 'story'].includes(a.type)) return s.exam ? 'again' : 'path';
+    if (a.type === 'exam-part') return s.exam ? 'again' : 'path'; // the time of a try you left
+    if (a.type === 'exam') return first('exam');
+    if (a.type !== 'game') return null;
+    if (a.game === 'drill') return first('drill');
+    return s.exam || ['explain', 'repair'].includes(a.game) ? 'again' : first('game'); // one exercise before the exam
+  });
+}
+
+const SHARE_DAYS = 28, SHARE_PRIOR = 600; // the last four weeks, pulled towards the usual share by ten hours of it
+const SHARE_STEP = 0.01, SHARE_OFF = 0.1; // per study day, and at most
+/** How far the share of your repetition is from the usual one (`usual`, see repeatShare), once a day. */
+export function measureRepeat(activity, usual, before = 0, today = dayKey()) {
+  const kind = pathOrAgain(activity), from = addDays(today, -SHARE_DAYS);
+  let path = 0, again = 0;
+  activity.forEach((a, k) => {
+    if (a.day < from || a.day >= today) return;
+    if (kind[k] === 'path') path += a.ms / 60000; else if (kind[k]) again += a.ms / 60000;
+  });
+  const off = (again + usual * SHARE_PRIOR) / (path + again + SHARE_PRIOR) - usual;
+  return clamp(clamp(off, [before - SHARE_STEP, before + SHARE_STEP]), [-SHARE_OFF, SHARE_OFF]);
+}
+
 /**
- * Your speed per subject: { day, global, subjects: { slot: { factor, blocks, actual, est } } }.
+ * Your speed per subject: { day, global, repeat, subjects: { slot: { factor, blocks, actual, est } } }.
+ * repeat: see measureRepeat; usual: the share of repetition your settings give.
  * factor 1.3 = you take 30 % longer than the estimate. Worked out once a day (first plan of the day),
  * so today's goal doesn't move while you play; kept on this device only (it follows from synced data).
  * @param bySubject [{ slot, blocks }]
  */
-export async function getSpeed(bySubject, prog, activity) {
+export async function getSpeed(bySubject, prog, activity, usual = repeatShare()) {
   const today = dayKey();
   const stored = (await db.get('kv', 'speed'))?.value;
   const cached = stored?.v === VERSION ? stored : null;
@@ -109,7 +142,7 @@ export async function getSpeed(bySubject, prog, activity) {
   for (const [slot, s] of Object.entries(subj)) {
     s.factor = towards(clamp((s.actual + PRIOR_MIN * global) / (s.est + PRIOR_MIN), CLAMP), cached?.subjects?.[slot]?.factor);
   }
-  const value = { v: VERSION, day: today, global, blocks: N, subjects: subj };
+  const value = { v: VERSION, day: today, global, blocks: N, subjects: subj, repeat: measureRepeat(activity, usual, cached?.repeat, today) };
   await db.put('kv', { key: 'speed', value });
   return value;
 }

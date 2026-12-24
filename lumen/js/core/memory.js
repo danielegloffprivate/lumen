@@ -91,13 +91,21 @@ export function nextState(s, ok, sure, now, room = true) {
   return r;
 }
 
+// "My answer means the same" takes the wrong answer back: the state before it, while the question is still on the screen.
+const before = new Map();
+/** The state after a wrong answer was counted as right: as if it had been right, coming back soon. It is no mistake. */
+function corrected(was, now, room) {
+  const s = nextState(was, true, false, now, room);
+  return isMissed(s) ? { ...s, box: 1, fixed: now, flag: null, due: dayStart(now, INTERVALS[1]) } : s;
+}
+
 // Right the first time: the first few of a block join, then every third, so all scenes are represented.
 function roomFor(items, key) {
   const waiting = Object.values(items).filter((s) => s.due && !isMissed(s)).length;
   return waiting < PER_BLOCK / 2 || (waiting < PER_BLOCK && parseInt(key.slice(2), 36) % 3 === 0);
 }
 
-/** Record answers: [{ blockId, key, ok, sure }] (sure: true | false | null = not asked). */
+/** Record answers: [{ blockId, key, ok, sure, change }] (sure: true | false | null = not asked; change: this replaces the last answer). */
 export function recordAnswers(list) {
   const now = Date.now();
   const byBlock = new Map();
@@ -112,7 +120,12 @@ export function recordAnswers(list) {
     const epoch = (await t.get('kv', 'journey'))?.value?.epoch;
     for (const [blockId, answers] of byBlock) {
       const row = await t.get('kv', memKey(blockId)), items = { ...row?.value?.items };
-      for (const a of answers) items[a.key] = nextState(items[a.key], !!a.ok, a.sure ?? null, now, roomFor(items, a.key));
+      for (const a of answers) {
+        const id = `${blockId}|${a.key}`, room = roomFor(items, a.key);
+        if (a.change && before.has(id)) { items[a.key] = corrected(before.get(id), now, room); before.delete(id); continue; }
+        if (!a.ok) before.set(id, items[a.key]); else before.delete(id);
+        items[a.key] = nextState(items[a.key], !!a.ok, a.sure ?? null, now, room);
+      }
       const next = { key: memKey(blockId), value: { ...row?.value, items } };
       if (!row && epoch) next.epoch = epoch; // which journey it belongs to (sync/merge.js)
       t.put('kv', next);

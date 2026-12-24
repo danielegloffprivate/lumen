@@ -27,7 +27,7 @@ if (!getGame('repair')) registerGame({
       stage.replaceChildren(mcCard(item, {
         kicker: `Question ${i + 1} of ${list.length}`,
         nextLabel: i + 1 < list.length ? 'Next' : 'Done',
-        onAnswer: ({ ok, sure }) => { if (ok) score++; recordAnswer({ blockId: lb.id, key: item.key, ok, sure }); },
+        onAnswer: ({ ok, sure, change }) => { if (ok) score++; recordAnswer({ blockId: lb.id, key: item.key, ok, sure, change }); },
         onNext: () => { i++; show(); },
       }));
       window.scrollTo({ top: 0 });

@@ -10,7 +10,7 @@ import { getWins } from '../matura/wins.js';
 import { onSyncState } from '../sync/service.js';
 import { savedRound } from './echo.js';
 import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsText, safetyLine, whereYouWere, changeText, about,
-  setupLink } from './mega-parts.js';
+  setupLink, shortLine } from './mega-parts.js';
 
 export default async function home(root) {
   root.classList.add('home');
@@ -63,11 +63,11 @@ export default async function home(root) {
     } else put('Mega Story', 'Start your first story', navigator.onLine ? 'Your blocks load once, then it opens' : 'Needs the internet once');
 
     // Before the first blocks are here, the day has no real number yet.
-    if (plan.subjects.some((s) => s.st.blocks.length)) today.replaceChildren(dayLine(ep), legBar(ep) || '');
+    if (plan.subjects.some((s) => s.st.blocks.length)) today.replaceChildren(dayLine(ep), legBar(ep) || '', shortLine(plan) || '');
     else today.replaceChildren(h('p', { class: 'small muted' }, 'Your time for today is worked out when the blocks are here.'));
     small.hidden = done || ep.mini || !d || ep.left <= MINI_EPISODE;
     // Never a count of missed days: only what is safe, and where it goes on.
-    fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. Enough to stay on course.`]
+    fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. ${plan.total.short ? 'That is enough for one day.' : 'Enough to stay on course.'}`]
       : back?.long ? ['Good to see you again. Everything you finished is saved.', ...(back.title ? [' You were at ', lessonTitle(back.title), '.'] : [])]
         : ep.fresh ? ['All your blocks are done. A short day keeps them fresh.'] : changeText(plan) ? [changeText(plan)]
           : back?.title && !open ? ['Last time: ', lessonTitle(back.title)] : []));
