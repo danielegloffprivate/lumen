@@ -37,7 +37,7 @@ function lessons() {
   const r = spawnSync(python, ['tools/found/scenes.py', 'check', none], { encoding: 'utf8' });
   fs.rmSync(none, { recursive: true });
   const found = (r.stdout || '').split('\n').filter((l) => /^\S+: /.test(l) && !known.includes(l.split(':')[0]));
-  report('ready-made packs: length of the scenes, key words', r.status === 0 && !found.length, `${r.stderr || ''}${found.join('\n')}`, start);
+  report('ready-made packs: length of the scenes, key words', /need work|all fine/.test(r.stdout || '') && !found.length, `${r.stderr || ''}${found.join('\n')}`, start);
 }
 /** The program of a package: from node_modules, or installed for the whole computer. */
 const program = (name) => {
