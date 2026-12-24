@@ -62,6 +62,22 @@ test('answers given at the same moment are all kept', async () => {
   assert.deepEqual(Object.keys((await memory.getMem('b1')).items).sort(), keys.sort());
 });
 
+test('a scene without practice asks its own question again; one with practice asks its tasks', async () => {
+  const options = ['a', 'b', 'c'], scene = (prompt, practice) => ({ narration: ['Text'], challenge: { prompt, options, answer: 0 }, practice });
+  const task = { type: 'choice', prompt: 'Task?', options, answer: 0 };
+  await db.put('blocks', { id: 'b1', topicId: 't', story: { scenes: [scene('With?', [task]), scene('Without?', [])] } });
+  await db.put('progress', { id: 'b1', storyDone: true });
+  on(0);
+  const keys = [memory.keyFor('s', 'With?'), memory.keyFor('s', 'Without?'), memory.keyFor('p', 'Task?')];
+  await memory.recordAnswers(keys.map((k) => ({ blockId: 'b1', key: k, ok: false, sure: true })));
+  on(2);
+  const asked = (await memory.dueEchoes({ limit: 9 })).map((x) => x.item.key).sort();
+  assert.deepEqual(asked, keys.slice(1).sort());
+  assert.equal(await memory.countDue(), 2, 'only questions that are really asked are counted');
+  await db.put('blocks', { ...await db.get('blocks', 'b1'), story: { scenes: [scene('With?', [task])] } });
+  assert.equal(await memory.countDue(), 1, 'the block has changed');
+});
+
 test('more is due than there is time for: mistakes first, then the youngest, the well-known ones wait', async () => {
   on(0);
   const quiz = ['old', 'young', 'missed'].map((question) => ({ question, options: ['a', 'b'], answer: 0 }));
@@ -71,4 +87,21 @@ test('more is due than there is time for: mistakes first, then the youngest, the
   const items = { [memory.keyFor('q', 'old')]: due(80, 4), [memory.keyFor('q', 'young')]: due(1, 1), [memory.keyFor('q', 'missed')]: due(0, 0, 1) };
   await db.put('kv', { key: 'mem:b1', value: { items } });
   assert.deepEqual((await memory.dueEchoes({ limit: 3 })).map((d) => d.item.prompt), ['missed', 'young', 'old']);
+});
+
+test('"My answer means the same" takes the mistake back, also when it had been one before', async () => {
+  const same = () => memory.recordAnswer({ blockId: 'b1', key, ok: true, sure: false, change: true });
+  on(0);
+  await answer(false);
+  await same();
+  assert.equal((await state()).wrong, 0);
+  assert.ok(!memory.isMissed(await state()) && await daysUntilDue() >= 1);
+  on(2);
+  await answer(false);
+  assert.ok(memory.isMissed(await state()));
+  on(4);
+  await answer(false);
+  await same();
+  assert.equal((await state()).wrong, 1, 'only the real mistake counts');
+  assert.ok(!memory.isMissed(await state()));
 });

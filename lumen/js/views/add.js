@@ -87,8 +87,8 @@ export default async function addView(root) {
     return h('div', { class: 'card stack' }, h('h2', null, 'Claude makes the blocks'),
       h('p', { class: 'small muted' }, 'The free way takes a claude.ai chat and some copying. With an API key it runs by itself and costs a little. What you entered here stays.'),
       h('div', { class: 'btn-row' },
-        h('button', { class: 'btn primary', onclick: () => { take(); select(CHAT); } }, 'Use a free chat'),
-        h('a', { class: 'btn', href: '#/settings?open=claude', onclick: draft.flush }, 'Add an API key')));
+        h('a', { class: 'btn', href: '#/settings?open=claude', onclick: draft.flush }, 'Add an API key'),
+        h('button', { class: 'btn primary', onclick: () => { take(); select(CHAT); } }, 'Use a free chat')));
   }
 
   const paint = () => {
@@ -268,7 +268,10 @@ function renderChat(panel, { subject, draft, size }) {
     add();
   });
 
+  let adding = false; // a double tap must not make the topic twice
   async function add() {
+    if (adding) return;
+    adding = true;
     try {
       const { topic, blocks } = packToTopic(readReply(area.value));
       if (subject) {
@@ -280,7 +283,7 @@ function renderChat(panel, { subject, draft, size }) {
       await draft.clear();
       toast(`“${topic.title}” added with ${blocks.length} block${blocks.length === 1 ? '' : 's'}`, 'good');
       go(`/topic/${topic.id}`);
-    } catch (e) { box.error(friendlyError(e).message); }
+    } catch (e) { box.error(friendlyError(e).message); adding = false; }
   }
 
   panel.append(h('div', { class: 'stack' },

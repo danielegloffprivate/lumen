@@ -6,7 +6,7 @@ import { fmtMin } from '../matura/plan.js';
 import { figureEl } from './figure.js';
 import { drawingsFor, drawingEl } from './drawing.js';
 import { gamesFor } from '../core/registry.js';
-import { sourceList, langOf, gone, fold, blockStep, nextBlock, stepButton } from './common.js';
+import { sourceList, langOf, gone, fold, blockStep, nextBlock, stepButton, mistakesLink } from './common.js';
 import { formulaSheet } from './story-parts.js';
 import { exampleList, workedExampleCard, hasWorkedExamples } from './examples.js';
 import { topicSources, blockSources } from '../core/schema.js';
@@ -14,7 +14,7 @@ import { topicSources, blockSources } from '../core/schema.js';
 export default async function blockView(root, { id }) {
   const lb = await getBlock(id);
   if (!lb) return gone();
-  const [topic, p, settings, figs] = await Promise.all([getTopic(lb.topicId), getProgress(id), getSettings(), drawingsFor(id)]);
+  const [topic, p, settings, figs, mistakes] = await Promise.all([getTopic(lb.topicId), getProgress(id), getSettings(), drawingsFor(id), mistakesLink('lb', id)]);
   const st = blockStatus(p, lb), done = blockDone(p, lb), lang = langOf(lb);
   const scenes = lb.story.scenes.length, pass = Math.round(settings.passMark * 100);
 
@@ -81,7 +81,8 @@ export default async function blockView(root, { id }) {
       h('div', { class: 'row' },
         h('div', { class: 'emoji' }, icon(p.examPassed ? 'award' : unlocked ? 'exam' : 'lock')),
         h('div', { class: 'grow' }, h('h3', null, 'Block exam'), h('div', { class: 'small muted' }, examText)),
-        unlocked ? h('span', { class: 'faint' }, icon('next', 18)) : null))));
+        unlocked ? h('span', { class: 'faint' }, icon('next', 18)) : null)),
+    mistakes));
 
   const all = topicSources(topic);
   const refs = blockSources(lb).map((r) => ({ src: all[r.source] || all[0], location: r.location })).filter((r) => r.src);

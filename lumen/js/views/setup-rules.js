@@ -16,6 +16,11 @@ export const CHOICES = [
   { id: 'ergaenzung', ask: 'What is your second elective?', name: 'Ergänzungsfach', gloss: 'second elective' },
 ];
 export const STEPS = [...CHOICES.map((c) => c.id), 'level', 'part1', 'part2'];
+/** Every question in words, also for Home when the setup was left halfway. */
+export const ASK = {
+  ...Object.fromEntries(CHOICES.map((c) => [c.id, c.ask])),
+  level: 'One subject on the extended level?', part1: 'When is your first exam part?', part2: 'And the second part?',
+};
 export const FIXED = SLOTS.filter((s) => s.options.length === 1).map((s) => s.options[0].name);
 export const LEVELS = SLOTS.filter((s) => s.level).map((s) => s.id);
 

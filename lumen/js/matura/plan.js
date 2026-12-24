@@ -18,7 +18,8 @@ import { handsOnFor } from '../core/registry.js';
 import { db, onAnyChange } from '../core/db.js';
 import { needsSecure, dayKey, addDays, dateKey, getTopics, getAiSources, progressMap, getActivity } from '../core/store.js';
 import { getMem, isMissed } from '../core/memory.js';
-import { subjectState, loadMatura, complete, hasStory, hasExam, isEmpty, canDrill } from './model.js';
+import { missedKinds } from '../core/drafts.js';
+import { subjectState, loadMatura, complete, hasStory, hasExam, isEmpty } from './model.js';
 import { orderBlocks, coreFirst, getCourses } from './course.js';
 import { blockParts, MAP_REVISION, getSpeed, pathOrAgain } from './estimate.js';
 import { getRhythm, applyOrder, repeatShare, repeatFactor, DEFAULTS } from './rhythm.js';
@@ -158,7 +159,7 @@ export function failedExams(activity, prog) {
 async function openFails(activity, prog) {
   const today = dayKey(), out = new Map();
   await Promise.all([...failedExams(activity, prog)].map(async ([id, f]) => {
-    const missed = f.repaired ? 0 : Object.entries((await getMem(id)).items).filter(([k, s]) => !k.startsWith('s:') && isMissed(s)).length;
+    const missed = f.repaired ? 0 : Object.entries((await getMem(id)).items).filter(([k, s]) => !k.startsWith('s:') && isMissed(s)).length + (await missedKinds(id)).length;
     out.set(id, { today: f.day === today, missed });
   }));
   return out;
@@ -380,7 +381,7 @@ function recentLog(activity, states) {
   const kinds = pathOrAgain(activity);
   return activity.map((a, k) => ({ a, kind: kinds[k] })).filter(({ a }) => a.day >= from)
     .map(({ a, kind }) => ({ kind, at: a.at, day: a.day, min: a.ms / 60000, slot: a.subject || slotOf.get(a.topicId) || null, type: a.type, blockId: a.blockId || null,
-      step: kind === 'again' && (a.type.startsWith('oral') || (a.type === 'game' && a.game !== 'repair')) }));
+      step: kind === 'again' && (a.type.startsWith('oral') || (a.type.startsWith('game') && a.game !== 'repair')) }));
 }
 
 /* One plan for all screens: worked out again only after something was saved, or on a new study day. */

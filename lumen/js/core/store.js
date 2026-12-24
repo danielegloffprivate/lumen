@@ -31,7 +31,8 @@ export const setSettings = (patch) => updateKv('settings', (v) => withDefaults({
 
 /* ---------- study log & streak ----------
    Every finished activity is logged: { id, at, day, type, ms, score, max, blockId, topicId, subject }
-   type: 'scene' | 'story' | 'game' | 'exam' | 'topic-exam' | 'trial'. Statistics are computed from this log. */
+   type: 'scene' | 'story' | 'game' | 'exam' | 'topic-exam' | 'trial' …; 'game-part' and 'exam-part': left before the end,
+   so only the time counts, it is no play and no result. Statistics are computed from this log. */
 export const DAY_STARTS = 4; // a study day ends at 4 in the morning, so midnight never cuts through a session
 /** The date on the calendar, for exam dates and the like. */
 export const dateKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -53,13 +54,6 @@ export async function logActivity(entry) {
   });
 }
 export const getActivity = async () => (await db.all('activity')).sort((a, b) => a.at - b.at);
-
-export async function getStats() {
-  const r = await db.get('kv', 'stats');
-  const s = { streak: 0, lastDay: null, ...(r?.value || {}) };
-  const alive = s.lastDay === dayKey() || s.lastDay === addDays(dayKey(), -1);
-  return { streak: alive ? s.streak : 0, playedToday: s.lastDay === dayKey() };
-}
 
 /* ---------- Matura ---------- */
 // config: { choices: { slotId: optionId }, levels: { slotId: 'normal'|'erweitert' }, dates: { part1, part2 } }
@@ -86,7 +80,6 @@ export const deleteTrial = (id) => db.del('trials', id);
    While a topic's switch is off, the topic and its blocks are hidden everywhere (lists, Mega Story, plan,
    coverage, memory echoes) — kept on the device, so switching on again costs nothing. */
 export async function getAiSources() { return (await db.get('kv', 'aiSources'))?.value || {}; }
-export const setAiSources = (value) => db.put('kv', { key: 'aiSources', value });
 /** Master switch of a subject (clears the Lernziel switches). Returns the previous state, for "Undo". */
 export async function setAiMaster(slot, on) {
   let prev = null;
@@ -166,6 +159,7 @@ export async function deleteTopic(id) {
     del('media', figures);
     del('progress', [...ids, `topic:${id}`]);
     del('kv', ids.map((b) => `mem:${b}`)); // questions of these blocks that would come back
+    del('kv', [`result:topic:${id}`, ...ids.map((b) => `result:lb:${b}`)]);
     del('sources', [id, ...(topic?.sources || []).map((x) => `${id}:${x.id}`)]);
     del('topics', [id]);
   });
@@ -224,7 +218,7 @@ export const blockDone = (p, lb) => examDone(p, lb) && (!needsSecure(lb) || !!p?
 
 export function blockStatus(p, lb) {
   if (blockDone(p, lb)) return { key: 'complete', label: 'Complete', cls: 'good' };
-  if (p.examPassed) return { key: 'secure', label: 'Exam ✓ · train to secure', cls: 'warn' };
+  if (p.examPassed) return { key: 'secure', label: 'Exam passed, trainer open', cls: 'warn' };
   if (p.storyDone || nothingIn(lb?.story?.scenes)) return { key: 'exam', label: 'Exam ready', cls: 'warn' };
   if (p.storyStep > 0) return { key: 'learning', label: 'In progress', cls: 'accent' };
   return { key: 'new', label: 'New', cls: '' };

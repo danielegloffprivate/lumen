@@ -163,7 +163,9 @@ function fit() {
   document.body.style.setProperty('--calc-h', `${panel.el.offsetHeight}px`);
   if (!fits(field)) return;
   const row = (field.closest('.math-row') || field).getBoundingClientRect(), top = innerHeight - panel.el.offsetHeight;
-  if (row.bottom > top - 12 || row.top < 8) window.scrollBy(0, row.bottom - (top - 12));
+  // What is given stays pinned at the top; it must not cover the field and its question.
+  const card = document.querySelector('.given.pinned'), pinned = card && getComputedStyle(card).position === 'sticky' ? Math.max(0, card.getBoundingClientRect().bottom) : 0;
+  if (row.bottom > top - 12 || row.top < 8 + pinned) window.scrollBy(0, row.bottom - (top - 12));
 }
 export function open() {
   if (isOpen()) return;

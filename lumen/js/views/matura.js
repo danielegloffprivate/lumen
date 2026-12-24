@@ -1,10 +1,12 @@
 // Matura: all subjects and how far you are, then plan and setup, statistics, and at the end the story's settings and saves.
-import { h, topbar, panel, mark, empty } from '../core/ui.js';
+import { h, rich, topbar, panel, fold, mark, empty } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { getTopics, progressMap, getActivity, getTrials } from '../core/store.js';
 import { loadMatura, subjectState } from '../matura/model.js';
 import { performance, ranking, MIN_ANSWERS } from '../matura/performance.js';
 import { fmtMin } from '../matura/plan.js';
+import { openMistakes, itemsOf } from '../core/memory.js';
+import { answerOf } from '../core/task.js';
 import { journeyBar } from './journeys.js';
 import { daysUntil } from '../data/matura.js';
 
@@ -49,8 +51,25 @@ export default async function maturaView(root) {
   root.append(panel('stats', 'Statistics', { open: false, summary: total.length ? `${fmtMin(total.reduce((s, r) => s + r.ms, 0) / 6e4)} studied so far` : 'Starts with your first scene' },
     total.length ? [strengths(total), time(states, activity, topics), results(total)] : h('p', { class: 'muted' }, 'Finish a story scene and your results appear here.')));
 
+  const wrong = await mistakes(states);
+  if (wrong) root.append(wrong);
+
   /* ---- Rarely needed: the story's settings and the saves ---- */
   root.append(panel('journeys', 'Edit Mega Story and saves', { open: false, summary: 'Change the plan, load a save, start again' }, await journeyBar()));
+}
+
+const SHOWN = 5; // a short look, not a debt: the Mega Story asks them again by itself
+/** The latest questions you got wrong, with the right answer. null when there are none. */
+async function mistakes(states) {
+  const blocks = new Map(states.flatMap((st) => st.blocks.map((b) => [b.id, { b, st }])));
+  const open = (await openMistakes(new Set(blocks.keys()))).map(({ blockId, key }) => ({ ...blocks.get(blockId), item: itemsOf(blocks.get(blockId).b).find((x) => x.key === key) })).filter((x) => x.item);
+  if (!open.length) return null;
+  const rows = open.map(({ st, item }) => fold(h('span', null, h('span', { class: 'small muted', lang: 'de' }, st.subject.name), h('br'), rich(item.prompt)), {},
+    h('b', null, rich(item.task ? answerOf(item.task) : item.options[item.answer])), item.explain ? h('p', { class: 'small' }, rich(item.explain)) : null));
+  const list = h('div', { class: 'folds' }, rows.slice(0, SHOWN));
+  const more = rows.length > SHOWN ? h('button', { class: 'btn ghost block', onclick: () => { list.append(...rows.slice(SHOWN)); more.remove(); } }, 'Show the older ones') : null;
+  return panel('mistakes', 'Your last mistakes', { open: false, summary: 'Look up the right answers' },
+    h('div', { class: 'stack' }, h('p', { class: 'small muted' }, 'You need not do anything here: the Mega Story asks these again until you know them.'), list, more));
 }
 
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;

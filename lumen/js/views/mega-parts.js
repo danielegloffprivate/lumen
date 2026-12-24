@@ -4,7 +4,7 @@ import { h, rich } from '../core/ui.js';
 import { dayKey, getBlock, getTopic } from '../core/store.js';
 import { getGame } from '../core/registry.js';
 import { blockWork, fmtMin } from '../matura/plan.js';
-import { openStep, STORY_SCENES_PER_EPISODE } from '../matura/mega.js';
+import { openStep, STORY_SCENES_PER_EPISODE, MINI_EPISODE } from '../matura/mega.js';
 
 export const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 export const about = (min) => `about ${fmtMin(Math.max(1, min))}`;
@@ -57,7 +57,7 @@ export const dayLeft = (ep) => ep.fullLeft;
 /** The whole day in one line, always the same words: what is left in total and which leg you are in. */
 export function dayLine(ep) {
   if (ep.mini) {
-    const short = ep.left > 0 ? `${fmtMin(Math.max(1, ep.left))} left of your 5 minutes` : 'Short day done';
+    const short = ep.left > 0 ? `${fmtMin(Math.min(MINI_EPISODE, Math.max(1, ep.left)))} left of your 5 minutes` : 'Short day done';
     return h('p', { class: 'today-line' }, h('b', { class: 'num' }, short), h('span', { class: 'num' }, `${fmtMin(dayLeft(ep))} left in the full day`));
   }
   if (ep.left <= 0) return h('p', { class: 'today-line' }, h('b', { class: 'num' }, 'Nothing left today'));

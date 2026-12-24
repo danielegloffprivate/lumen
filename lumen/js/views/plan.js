@@ -150,9 +150,14 @@ async function apply(patch, before) {
 /* ---- Where the number comes from ---- */
 function howPanel(plan, ep, total) {
   const reserve = !ep.fresh;
-  return panel('plan-how', 'Where this number comes from', { open: false, summary: `${plural(total.blocksLeft, 'block')} left, spread over your study days` },
+  // This week's share of the blocks. The number of all blocks until the exam would only put you off.
+  const share = plan.subjects.reduce((n, s) => n + (s.over ? 0 : (s.blocksLeft * Math.min(plan.settings.studyDays, s.studyDays)) / s.studyDays), 0);
+  const week = Math.ceil(total.short ? Math.min(share, total.blocksPerWeek) : share); // no more than the days can hold
+  return panel('plan-how', 'Where this number comes from', { open: false, summary: week ? `This week’s share: about ${plural(week, 'block')}` : 'Every block is done' },
     h('div', { class: 'stack small' },
-      h('p', null, h('b', { class: 'num' }, fmtMin(total.playMinutes)), ` for ${plural(total.blocksLeft, 'block')}. Repetition is included: about ${Math.round(plan.rhythm.share * 100)} % of the day${plan.speed.repeat ? ', measured on your last weeks' : ''}.`),
+      week ? h('p', null, 'This week: about ', h('b', { class: 'num' }, plural(week, 'block')), ' in ', h('b', { class: 'num' }, fmtMin(total.perWeek)),
+        `. ${total.short ? '' : 'The same each week, and everything is done in time. '}`,
+        `About ${Math.round(plan.rhythm.share * 100)} % of it is repetition${plan.speed.repeat ? ', measured on your last weeks' : ''}.`) : null,
       total.gapLz ? h('p', null, h('b', { class: 'num' }, plural(total.gapLz, 'learning goal')), ' (', german('Lernziele'),
         ') without a block yet. They don’t make your days longer. ',
         total.readyLz ? `For ${total.readyLz} of them ready-made blocks are waiting: switch them on in the subject.` : 'You can add material in those subjects.') : null,

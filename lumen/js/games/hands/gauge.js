@@ -52,7 +52,7 @@ export default exercise({
       }, L);
       const way = wayOut('Show me the answer', () => {
         ctx.slip(); const b = [...list.children].find((x) => !x.disabled && x.dataset.right);
-        markOption(list, b, true); way.remove(); ctx.say(); ctx.done(true, t.end);
+        markOption(list, b, true); way.remove(); ctx.say(); ctx.done(false, t.end);
       });
       const want = h('div', null, rich(t.ask.o[0])).textContent;
       [...list.children].forEach((b) => { if (b.textContent === want) b.dataset.right = 1; });

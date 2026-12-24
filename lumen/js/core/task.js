@@ -41,9 +41,6 @@ export function checkWord(typed, answers) {
 }
 
 /* ---------------- typed results ---------------- */
-/** Checked with the same rounding rule as the exercises and the exams (math/expr.js). */
-export const checkResult = (src, t) => checkAnswer(src, specFrom(t));
-
 function resultTex(t) {
   const one = (e) => {
     if (t.kind === 'expression') return toTex(parse(e, { decimalComma: false }));
@@ -54,6 +51,9 @@ function resultTex(t) {
   const out = t.exprs.map((e) => { try { return one(e); } catch { return e; } }).join(';\\ ');
   return `$${isGerman(t.prompt + t.explain) ? localDecimals(out, true) : out}$`;
 }
+
+/** The right answer of a typed task, as text. */
+export const answerOf = (t) => (t.type === 'gap' ? t.answers[0] : resultTex(t));
 
 /** Marks an option after the answer; the hidden words say the same as the tick and the cross. */
 export function markOption(btn, state) { // 'right' | 'wrong'

@@ -145,7 +145,7 @@ export function normSpec(x) {
   try {
     if (kind === 'expression') { parse(exprs[0], { decimalComma: false }); return { kind, exprs: [exprs[0]], vars: vars.length ? vars : ['x'] }; }
     if (exprs.some((e) => !Number.isFinite(calc(e)))) return null;
-    return { kind, exprs: kind === 'number' ? [exprs[0]] : exprs, vars: [] };
+    return { kind, exprs: kind === 'number' ? [exprs[0]] : exprs, vars: [], ...(kind === 'set' && x.ordered ? { ordered: true } : {}) };
   } catch { return null; }
 }
 

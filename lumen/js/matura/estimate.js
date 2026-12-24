@@ -69,11 +69,12 @@ export function firstPass(activity) {
     if (!a.blockId) continue;
     const s = seen.get(a.blockId) || { exam: false, drill: false };
     seen.set(a.blockId, s);
-    const drill = a.type === 'game' && a.game === 'drill';
+    const drill = (a.type === 'game' || a.type === 'game-part') && a.game === 'drill'; // the trainer goes on where you left it
     const story = a.type === 'intro' || a.type === 'scene' || a.type === 'story';
-    if (!(story && !s.exam) && !(a.type === 'exam' && !s.exam) && !(drill && !s.drill)) continue;
+    const exam = a.type === 'exam' || a.type === 'exam-part'; // a try you left belongs to the first one
+    if (!(story && !s.exam) && !(exam && !s.exam) && !(drill && !s.drill)) continue;
     if (a.type === 'exam') s.exam = true;
-    if (drill) s.drill = true;
+    if (drill && a.type === 'game') s.drill = true;
     out.set(a.blockId, (out.get(a.blockId) || 0) + a.ms / 60000);
   }
   return out;
@@ -89,7 +90,9 @@ export function pathOrAgain(activity) {
     seen.set(a.blockId, s);
     const first = (what) => { const is = !s[what]; s[what] = true; return is ? 'path' : 'again'; };
     if (['intro', 'scene', 'story'].includes(a.type)) return s.exam ? 'again' : 'path';
-    if (a.type === 'exam-part') return s.exam ? 'again' : 'path'; // the time of a try you left
+    if (a.type === 'exam-part') return s.exam ? 'again' : 'path'; // left before the end: it goes on later
+    if (a.type === 'game-part' && a.game === 'drill') return s.drill ? 'again' : 'path';
+    if (a.type === 'game-part') return s.exam || s.game || ['explain', 'repair'].includes(a.game) ? 'again' : 'path';
     if (a.type === 'exam') return first('exam');
     if (a.type !== 'game') return null;
     if (a.game === 'drill') return first('drill');

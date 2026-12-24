@@ -8,8 +8,9 @@ import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
 import { OFFICIAL, SLOTS, subjectsFor } from '../data/matura.js';
 import { readyIndex, ensureAllReady, onReady } from '../matura/readymade.js';
 import { go, goBack, query, render } from '../core/router.js';
+import { restoreButton } from './backup.js';
 import {
-  CHOICES, STEPS, FIXED, LEVELS, optionOf, clash, hardClash, assumedDate, lastSession, dateProblem, niceDate,
+  CHOICES, STEPS, ASK, FIXED, LEVELS, optionOf, clash, hardClash, assumedDate, lastSession, dateProblem, niceDate,
   draftFrom, isOpen, isComplete, isChanged, datesClash, saveSetup, ownTopics,
 } from './setup-rules.js';
 
@@ -128,41 +129,22 @@ const nextButton = (ctx) => h('button', { class: 'btn primary block setup-next',
 
 /** Somebody who used Lumen before: their progress comes back instead of a new setup. */
 function haveProgress() {
-  const input = h('input', { type: 'file', accept: '.json,application/json', class: 'hidden', 'aria-label': 'Backup file' });
-  const error = h('p', { class: 'say-error', role: 'alert' });
-  input.addEventListener('change', async () => {
-    const file = input.files[0];
-    input.value = '';
-    if (!file) return;
-    error.textContent = '';
-    try {
-      const { restoreBackup } = await import('./settings.js');
-      let b = null;
-      try { b = JSON.parse(await file.text()); } catch { /* not a backup: said below */ }
-      if (b?.format !== 'lumen-backup') {
-        error.textContent = 'This is not a Lumen backup. Choose a file named lumen-backup-….json.';
-        return;
-      }
-      await restoreBackup(b.data);
-      if (!(await getMatura())?.configured) { error.textContent = 'The backup was restored, but it has no Matura setup in it. Go on here.'; return; }
-      await clearDraft(DRAFT);
-      toast('Backup restored. Welcome back.', 'good');
-      go('/');
-    } catch (e) {
-      console.warn(e);
-      error.textContent = 'The backup could not be restored. Nothing was lost, you can try again.';
-    }
-  });
+  const say = h('p', { class: 'say-error', role: 'alert' });
+  const restored = async (text) => {
+    if (!(await getMatura())?.configured) { say.textContent = 'The backup was restored, but it has no Matura setup in it. Go on here.'; return; }
+    await clearDraft(DRAFT);
+    toast(`${text} Welcome back.`, 'good');
+    go('/');
+  };
   return h('section', { class: 'setup-group' }, h('h3', null, 'Used Lumen before?'),
-    h('div', { class: 'btn-row' },
-      h('button', { class: 'btn ghost', onclick: () => input.click() }, 'Restore a backup'),
-      h('a', { class: 'btn ghost', href: '#/sync' }, 'Connect sync')),
-    error, input);
+    h('div', { class: 'stack' },
+      restoreButton(restored, { cls: 'btn ghost block', label: 'Restore a backup' }), say,
+      h('a', { class: 'btn ghost block', href: '#/sync' }, 'Connect sync')));
 }
 
 function levelStep(ctx) {
   const { root, draft } = ctx;
-  head(ctx, 'One subject on the extended level?', [de('Erweitertes Niveau'), ' (extended level): harder, and it counts three times. At most one of these.']);
+  head(ctx, ASK.level, [de('Erweitertes Niveau'), ' (extended level): harder, and it counts three times. At most one of these.']);
   const pick = (id, title, note) => h('button', {
     class: `option setup-option ${draft.level === id ? 'picked' : ''}`, 'aria-pressed': String(draft.level === id),
     onclick: () => { draft.level = id; answered(ctx); },
@@ -181,7 +163,7 @@ function levelStep(ctx) {
 function dateStep(ctx) {
   const { root, step, draft, saved } = ctx;
   const part = step === 'part1' ? 1 : 2;
-  head(ctx, part === 1 ? 'When is your first exam part?' : 'And the second part?',
+  head(ctx, ASK[step],
     part === 1 ? [de('1. Teilprüfung'), ' (first partial exam). Lumen plans your days back from here. You can change the date at any time.']
       : [de('2. Teilprüfung'), ' (second partial exam), usually one session later.']);
 
@@ -241,7 +223,7 @@ function doneScreen({ root, saved, packs }) {
       part2 && part1 ? [h('dt', null, 'Second part'), h('dd', null, dateText(part2, saved.assumed?.part2))] : null,
       h('dt', null, 'Ready to learn'), h('dd', null, `${subjects.length - own.length} of ${subjects.length} subjects`)),
     own.length ? h('p', { class: 'muted' }, 'For ', own.map((s, i) => [i ? (i === own.length - 1 ? ' and ' : ', ') : '', de(s.name)]),
-      ' you add your own material later. That does not stop you from starting.') : null,
+      ' you add your own material later. That does not stop you from starting.') : '',
     startButton(),
     h('a', { class: 'btn ghost block setup-second', href: '#/matura' }, 'Look at my subjects first')].filter(Boolean));
 }
