@@ -681,7 +681,7 @@ body::before {
 .home .add-btn { display: flex; align-items: center; justify-content: center; gap: var(--s2); width: auto; height: 52px; margin: var(--s4) auto 0; padding: 0 var(--s5) 0 var(--s4); }
 .safety:empty { display: none; }
 .safety-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s2); margin-top: var(--s4); color: var(--muted); }
-.safety-line p { flex: 1 1 180px; margin: 0; }
+.safety-line p { flex: 1 0 100%; margin: 0; text-align: center; }
 @media (orientation: landscape) and (max-height: 520px) {
   .home { max-width: none; justify-content: flex-start; }
   .home .greeting { display: block; font-size: var(--t-xl); margin: 0 0 var(--s2); }
