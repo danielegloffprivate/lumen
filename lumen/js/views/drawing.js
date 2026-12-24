@@ -10,15 +10,34 @@ const OPTIONS = ['mathematik', 'physik', 'sf-physik-am', 'biologie', 'chemie', '
 const COLORS = { a: 'var(--accent)', b: 'var(--draw-b)', c: 'var(--draw-c)', t: 'var(--text)', m: 'var(--faint)' };
 const RAD = Math.PI / 180;
 
-const files = new Map();
-function load(option) {
-  if (!files.has(option)) files.set(option, fetch(`js/data/figures/${option}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => { files.delete(option); return {}; }));
-  return files.get(option);
+// Each subject's file holds one block per line ("rm-…": […],). Only the line a story needs is read and kept;
+// the browser's own cache holds the file for the next story.
+const blocks = new Map();
+async function load(option, blockId) {
+  const r = await fetch(`js/data/figures/${option}.json`);
+  if (!r.ok) return [];
+  const text = await r.text(), key = `"${blockId}":`;
+  const line = text.split('\n').find((l) => l.trimStart().startsWith(key));
+  try { return JSON.parse(line.trim().slice(key.length).replace(/,$/, '')); } catch { return JSON.parse(text)[blockId] || []; }
 }
 /** The illustrations of a ready-made block: [{ scene, cap, alt, … }]. Empty for every other block. */
-export async function drawingsFor(blockId) {
+export function drawingsFor(blockId) {
   const option = OPTIONS.find((o) => String(blockId).startsWith(`rm-${o}-`));
-  return option ? (await load(option))[blockId] || [] : [];
+  if (!option) return Promise.resolve([]);
+  if (!blocks.has(blockId)) blocks.set(blockId, load(option, blockId).catch(() => { blocks.delete(blockId); return []; }));
+  return blocks.get(blockId);
+}
+
+/** Shows what build(figs) makes of a block's drawings. Text never waits for them: until they arrive, a quiet space is kept free. */
+export function drawingSlot(blockId, build) {
+  const slot = h('div', { class: 'drawing-slot' });
+  const wait = setTimeout(() => slot.append(h('div', { class: 'skeleton drawing-wait' })), 120);
+  drawingsFor(blockId).then((figs) => {
+    clearTimeout(wait);
+    const els = [build(figs)].flat(Infinity).filter(Boolean);
+    if (els.length) slot.replaceChildren(...els); else slot.remove();
+  });
+  return slot;
 }
 
 const fnOf = (src, names) => {
