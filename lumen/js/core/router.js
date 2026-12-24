@@ -126,6 +126,16 @@ function settleAt(y) {
   watch.observe(app);
 }
 
+/** A screen that is only drawn again gives the focus back to the same button (tabs, filters, switches). */
+function rememberFocus(app) {
+  const el = document.activeElement;
+  if (!el || !app.contains(el)) return () => {};
+  const says = (x) => `${x.textContent}|${x.getAttribute('aria-label')}`, me = says(el);
+  const twins = () => [...app.querySelectorAll(el.tagName)].filter((x) => says(x) === me);
+  const nth = twins().indexOf(el);
+  return () => { if (document.activeElement === document.body) twins()[nth]?.focus({ preventScroll: true }); };
+}
+
 /** Screen readers and keyboards start at the heading of the new screen. */
 function focusHeading(root) {
   if (root.contains(document.activeElement) || layersOpen()) return;
@@ -173,6 +183,7 @@ export async function render() {
   if (typeof cleanup === 'function') { try { cleanup(); } catch { /* ignore */ } }
   cleanup = null;
   if (same && y) app.style.minHeight = `${app.offsetHeight}px`; // the page does not collapse while it is drawn again
+  const refocus = same ? rememberFocus(app) : null;
   const root = h('div', { class: 'screen' });
   app.replaceChildren(root);
   document.body.classList.toggle('immersive', immersive);
@@ -196,7 +207,7 @@ export async function render() {
   cleanup = fn;
   if (y) settleAt(y);
   nameScreen(root, path);
-  if (!same && !first) focusHeading(root);
+  if (refocus) refocus(); else if (!first) focusHeading(root);
 }
 
 /** New data arrived: draws the screen again, but not under someone's hands (typing, a sheet, a game). True when it did. */

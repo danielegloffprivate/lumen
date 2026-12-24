@@ -670,6 +670,9 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
   .two-col, .plan-key, .match { grid-template-columns: minmax(0, 1fr); }
   .spread { flex-wrap: wrap; }
   .num { white-space: normal; }
+  .topbar:has([data-back]) { flex-wrap: wrap; }
+  .topbar:has([data-back]) > .iconbtn:first-child { margin-right: auto; }
+  .topbar:has([data-back]) .topbar-title { order: 9; flex: 0 0 100%; }
 }
 
 /* ===== new: answers ===== */

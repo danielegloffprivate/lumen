@@ -356,6 +356,6 @@ export function empty(iconName, title, text, ...actions) {
 
 /** A page that does not exist (any more), with a way home. In a view: return missing(root, 'This block no longer exists'). */
 export function missing(root, title = 'This page does not exist', text = 'It may have been deleted, or the link is not complete. Your progress is safe.') {
-  root.replaceChildren(topbar('Lumen', { back: null }), empty('search', title, text, h('a', { class: 'btn primary', href: '#/' }, 'Go to Home')));
+  root.replaceChildren(topbar('Page not found', { back: null }), empty('search', title, text, h('a', { class: 'btn primary', href: '#/' }, 'Go to Home')));
   setTitle(title);
 }
