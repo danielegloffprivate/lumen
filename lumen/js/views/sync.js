@@ -140,7 +140,7 @@ function statusStep(root, user, cfg) {
       const r = await syncNow({ quiet: false });
       if (r) msg.say(r.pulled || r.pushed ? `Done: ${r.pulled} received, ${r.pushed} sent.` : 'Everything was up to date.', 'good');
       else msg.say(navigator.onLine ? 'Sign in first.' : 'You are offline. Try again when you are connected.');
-    }, msg.say) }, 'Sync now'),
+    }, (t) => { if (!t) msg.say(''); }) }, 'Sync now'),
     msg,
     h('h3', null, 'Add another device'),
     h('ol', { class: 'small' }, h('li', null, 'Copy the connection code and send it to the other device, for example with AirDrop.'),
