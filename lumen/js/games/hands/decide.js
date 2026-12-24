@@ -16,25 +16,25 @@ export default exercise({
 
     function step(i) {
       const s = t.steps[i], tried = new Set(), order = shuffle(s.o.map((_, k) => k));
-      const where = h('div', { class: 'card', style: slim }, h('div', { class: 'small muted', style: { marginBottom: '.2rem' } }, `Situation ${i + 1} of ${n}`), words(ctx, s.text));
+      const where = h('div', { class: 'card', style: slim }, h('div', { class: 'small muted small-head' }, `Situation ${i + 1} of ${n}`), words(ctx, s.text));
       function choose(first) {
         const tap = guard(first && !i ? 0 : 250);
         const buttons = order.map((k) => h('button', { class: `option${tried.has(k) ? ' wrong' : ''}`, disabled: tried.has(k), onclick: tap((e) => pick(k, e.currentTarget.getBoundingClientRect())) },
-          words(ctx, s.o[k][0]), tried.has(k) ? words(ctx, s.o[k][1], { class: 'small muted', style: { marginTop: '.3rem' } }) : null));
+          words(ctx, s.o[k][0]), tried.has(k) ? words(ctx, s.o[k][1], { class: 'small muted decide-result' }) : null));
         scene.replaceChildren(where, h('div', { class: 'small muted' }, h('b', null, tried.size ? 'Choose again' : 'What do you do?')), h('div', { class: 'options' }, buttons),
           wayOut('Show me the good choice', tap(() => { ctx.slip(); pick(0); })));
         if (first) move(where, [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'none' }]);
         if (!first || i) { focus(where); show(where, scene); }
       }
       function pick(k, from) {
-        const tap = guard(), mine = h('div', { class: 'card', style: { ...slim } }, h('div', { class: 'small muted', style: { marginBottom: '.2rem' } }, 'Your choice'), words(ctx, s.o[k][0], { style: { fontWeight: 600 } }));
+        const tap = guard(), mine = h('div', { class: 'card', style: { ...slim } }, h('div', { class: 'small muted small-head' }, 'Your choice'), words(ctx, s.o[k][0], { class: 'strong' }));
         const then = outcome(k, s.o[k][1]);
         if (k) { tried.add(k); ctx.slip(); }
         if (!k && i === n - 1) return finish();
         scene.replaceChildren(where, mine, then, h('button', { class: `btn block${k ? '' : ' primary'}`, onclick: tap(() => {
           if (k) return choose(false);
           path.hidden = false;
-          path.append(h('div', { class: 'small', style: { display: 'grid', gridTemplateColumns: '1.4rem minmax(0, 1fr)', marginTop: '.4rem' } }, h('b', { style: { color: 'var(--good)' } }, i + 1), words(ctx, s.o[0][0], { class: 'muted' })));
+          path.append(h('div', { class: 'small decide-step' }, h('b', { class: 'good-mark' }, i + 1), words(ctx, s.o[0][0], { class: 'muted' })));
           step(i + 1);
         }) }, k ? 'Go back and choose again' : 'Go on'));
         if (from) { const to = mine.getBoundingClientRect(); move(mine, [{ transform: `translateY(${from.top - to.top}px)` }, { transform: 'none' }]); }
@@ -47,7 +47,7 @@ export default exercise({
       path.remove();
       scene.replaceChildren(h('div', { class: 'small muted' }, h('b', null, 'Your story')), ...t.steps.map((s, i) => h('div', { class: 'card', style: slim },
         words(ctx, s.text, { class: 'small muted' }),
-        h('div', { style: { display: 'grid', gridTemplateColumns: '1.4rem minmax(0, 1fr)', margin: '.45rem 0' } }, h('b', { style: { color: 'var(--good)' } }, i + 1), words(ctx, s.o[0][0], { style: { fontWeight: 600 } })),
+        h('div', { class: 'decide-line' }, h('b', { class: 'good-mark' }, i + 1), words(ctx, s.o[0][0], { class: 'strong' })),
         words(ctx, s.o[0][1], { class: 'small' }))));
       [...scene.children].forEach((c) => move(c, [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }]));
       focus(scene.lastChild);

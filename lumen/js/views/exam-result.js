@@ -156,7 +156,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
         onNext: () => { i++; show(); },
       };
       stage.replaceChildren(h('div', { class: 'stack' },
-        h('div', { class: 'row spread' }, h('h2', { class: 'section-title exam-focus', tabindex: '-1' }, `Mistake ${i + 1} of ${missed.length}`),
+        h('div', { class: 'row spread' }, h('h1', { class: 'section-title exam-focus', tabindex: '-1' }, `Mistake ${i + 1} of ${missed.length}`),
           h('button', { class: 'btn ghost', onclick: () => { practice = null; logRound(score, i); paint(); toTop(stage); } }, 'Stop')),
         pips(missed.map((_, k) => (k < i ? 'ok' : 'open')), i),
         q.exercise ? again(q, a, ok, opts) : mcCard(q, { confidence: false, ...opts })));

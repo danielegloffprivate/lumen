@@ -24,7 +24,7 @@ export default [
   {"id":"balance","name":"Balance it","icon":"plus","blurb":"Same atoms, same charge on both sides","minutes":3,"hands":true,"file":"./hands/balance.js"},
   {"id":"genes","name":"Gene lab","icon":"link","blurb":"Cross, copy and translate","minutes":3,"hands":true,"file":"./hands/genes.js"},
   {"id":"keys","name":"Play it","icon":"speak","blurb":"Play notes and chords, listen closely, tap rhythms","minutes":3,"hands":true,"file":"./hands/keys.js"},
-  {"id":"drill","name":"Exercise trainer","icon":"pen","blurb":"Endless fresh exercises. 3 in a row = secure","minutes":5,"file":"./drill.js"},
+  {"id":"drill","name":"Exercise trainer","icon":"pen","blurb":"Endless fresh exercises. Done after 3 in a row","minutes":5,"file":"./drill.js"},
   {"id":"worked","name":"Worked examples","icon":"steps","blurb":"Study the method, then do the steps yourself","minutes":5,"file":"./worked.js"},
   {"id":"flashcards","name":"Flashcards","icon":"cards","blurb":"Flip, recall, repeat","minutes":2,"file":"./flashcards.js"},
   {"id":"quiz","name":"Quick quiz","icon":"quiz","blurb":"5 questions · sure or guessing?","minutes":2,"file":"./quiz.js"},

@@ -7,7 +7,7 @@ import { calm } from '../../core/motion.js';
 export const words = (option) => ({ lang: langFor(option), style: { hyphens: 'auto', webkitHyphens: 'auto', overflowWrap: 'anywhere', minWidth: 0 } });
 export const longest = (list) => Math.max(...list.map((t) => (/\$/.test(t) ? 99 : Math.max(...t.split(/[\s–-]+/).map((w) => w.length)))));
 /** All cards in one grid cell, only one visible: the pile keeps its size, whatever the card says. */
-export const pile = (cards) => h('div', { style: { display: 'grid' } }, cards.map((c) => { c.style.gridArea = '1 / 1'; c.style.visibility = 'hidden'; return c; }));
+export const pile = (cards) => h('div', { class: 'is-grid' }, cards.map((c) => { c.style.gridArea = '1 / 1'; c.style.visibility = 'hidden'; return c; }));
 /** Dragging as an extra. find(element under the finger) → target or null, drop(target) */
 export function drag(card, find, drop) {
   let start = null, over = null, was = '';
@@ -46,15 +46,15 @@ export default exercise({
     const text = words(ctx.option), cards = shuffle(t.cards.map(([s, box, hint]) => ({ s, box, hint, tries: 0 })));
     const two = t.boxes.length !== 3 && longest(t.boxes) <= 13; // long names get the whole width
     let at = 0, slips = 0;
-    const els = cards.map((c) => h('div', { class: 'card', style: { position: 'relative', margin: 0, display: 'grid', placeItems: 'center', minHeight: '6rem', textAlign: 'center', fontSize: 'var(--t-l)', lineHeight: 1.4, background: 'var(--card-2)' } }, h('div', text, rich(c.s))));
-    const under = [8, 4].map((d) => h('div', { 'aria-hidden': 'true', style: { gridArea: '1 / 1', background: 'var(--card)', boxShadow: 'var(--lift-s)', transform: `translateY(${d}px) scaleX(${1 - d / 160})` } }));
+    const els = cards.map((c) => h('div', { class: 'card sort-card' }, h('div', text, rich(c.s))));
+    const under = [8, 4].map((d) => h('div', { class: 'sort-under', 'aria-hidden': 'true', style: { transform: `translateY(${d}px) scaleX(${1 - d / 160})` } }));
     const heap = pile(els); heap.prepend(...under); heap.setAttribute('aria-live', 'polite');
     // question and hints stand right between card and boxes, so nobody has to scroll for them
-    const note = h('div', { class: 'small', 'aria-live': 'polite', style: { margin: '1rem 0 .5rem', minHeight: '1.6em' } });
+    const note = h('div', { class: 'small sort-note', 'aria-live': 'polite' });
     const say = (s) => note.replaceChildren(h('span', { class: 'muted' }, rich(s)));
     const boxes = t.boxes.map((b, i) => {
-      const inside = h('span', { 'aria-hidden': 'true', style: { display: 'flex', gap: '4px', height: '6px', marginTop: '.55rem' } });
-      const el = h('button', { class: 'option', 'data-box': i, style: { marginTop: 0 }, onclick: () => choose(i) }, h('b', { ...text, style: { ...text.style, display: 'block' } }, rich(b)), inside);
+      const inside = h('span', { 'aria-hidden': 'true', class: 'sort-tally' });
+      const el = h('button', { class: 'option no-gap-top', 'data-box': i, onclick: () => choose(i) }, h('b', { ...text, style: { ...text.style, display: 'block' } }, rich(b)), inside);
       return { el, inside };
     });
     const show = wayOut('Show me the box', () => {
@@ -77,7 +77,7 @@ export default exercise({
     function put() {
       const { box } = cards[at];
       fly(els[at], boxes[box].el);
-      boxes[box].inside.append(h('i', { style: { width: '14px', background: 'var(--accent)' } }));
+      boxes[box].inside.append(h('i', { class: 'sort-dot' }));
       els[at++].style.visibility = 'hidden';
       deal();
     }
@@ -92,14 +92,14 @@ export default exercise({
     /** the end: every box shows what is in it */
     function open() {
       const wide = t.boxes.length === 3 || longest([...t.boxes, ...t.cards.map((c) => c[0])]) > 13;
-      stage.replaceChildren(goal, h('div', { style: { display: 'grid', gridTemplateColumns: wide ? 'minmax(0, 1fr)' : 'repeat(2, minmax(0, 1fr))', gap: '.75rem' } }, t.boxes.map((b, i) => h('div', { class: 'card fade-in', 'data-open': i, style: { margin: 0, padding: '.85rem .9rem' } },
+      stage.replaceChildren(goal, h('div', { class: 'sort-boxes', style: { gridTemplateColumns: wide ? 'minmax(0, 1fr)' : 'repeat(2, minmax(0, 1fr))' } }, t.boxes.map((b, i) => h('div', { class: 'card fade-in sort-box', 'data-open': i },
         h('b', { ...text, style: { ...text.style, display: 'block', color: 'var(--accent)', marginBottom: '.3rem' } }, rich(b)),
-        h('ul', { style: { listStyle: 'none', margin: 0, padding: 0 } }, cards.filter((c) => c.box === i).map((c) => h('li', { style: { padding: '.4rem 0', borderTop: '1px solid var(--line)', lineHeight: 1.4 } },
+        h('ul', { class: 'sort-items' }, cards.filter((c) => c.box === i).map((c) => h('li', { class: 'sort-item' },
           h('div', text, rich(c.s)), c.tries ? h('div', { class: 'small muted' }, 'Look at this one again') : null)))))));
       ctx.done(true, t.end);
     }
     const goal = h('p', { class: 'ex-goal', ...text }, rich(t.goal));
-    stage.append(goal, heap, note, h('div', { style: { display: 'grid', gridTemplateColumns: two ? 'repeat(2, minmax(0, 1fr))' : 'minmax(0, 1fr)', gap: '.75rem', marginTop: 0 } }, boxes.map((b) => b.el)), show);
+    stage.append(goal, heap, note, h('div', { class: 'sort-targets', style: { gridTemplateColumns: two ? 'repeat(2, minmax(0, 1fr))' : 'minmax(0, 1fr)' } }, boxes.map((b) => b.el)), show);
     deal();
   },
 

@@ -87,7 +87,7 @@ export default exercise({
       label: t.facts ? 'Your curve' : 'Your curve and the dashed target',
     });
     const eq = h('div', {
-      style: { textAlign: 'center', fontSize: '1.1rem', overflowX: 'auto', overflowY: 'hidden', padding: '.15rem 0' },
+      class: 'curve-fn',
     });
     const count = h('div', { class: 'small muted', 'aria-live': 'polite' });
     const curve = (fam, q, o) => {
@@ -134,7 +134,7 @@ export default exercise({
         t.pts
           ? h(
               'div',
-              { class: 'small', style: { marginTop: '.3rem' } },
+              { class: 'small curve-hint' },
               rich(`$\\sum r_i^2=${N(+squares(t.pts, fOf(t.fam, q)).toFixed(2))}$`),
             )
           : '',
@@ -175,7 +175,7 @@ export default exercise({
           t.table
             ? h(
                 'table',
-                { style: { width: '100%', borderCollapse: 'collapse' } },
+                { class: 'curve-table' },
                 h(
                   'tr',
                   null,

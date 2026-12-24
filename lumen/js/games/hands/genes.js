@@ -39,15 +39,15 @@ function ratios(t, c) {
 
 function playCross(stage, t, ctx) {
   const c = crossOf(t), miss = misses(ctx), pheno = t.ask !== 'genotype';
-  const swatch = (look) => { const f = Object.values(c.looks).every(colour) ? colour(look) : null; return f ? h('i', { 'aria-hidden': 'true', style: { display: 'inline-block', width: '.8em', height: '.8em', marginRight: '.4em', verticalAlign: '-.06em', background: f, boxShadow: '0 0 0 1px rgb(255 255 255 / .35)' } }) : null; };
+  const swatch = (look) => { const f = Object.values(c.looks).every(colour) ? colour(look) : null; return f ? h('i', { class: 'gene-dot', 'aria-hidden': 'true', style: { background: f } }) : null; };
   const look = (k) => h('span', null, swatch(c.looks[k]), rich(c.looks[k]));
   // slots 0–3: alleles (two of parent 1 on top, two of parent 2 at the side), 4–7: children
   const got = Array(8).fill(null);
   let now = 0;
   const slots = got.map((_, i) => h('button', { onclick: () => pick(i), style: { border: 0, minWidth: '44px', minHeight: '44px', padding: '.3rem', color: 'var(--text)', cursor: 'pointer', transition: 'background .2s', ...(i > 3 ? { background: 'var(--card)', minHeight: '78px', boxShadow: 'var(--lift-s)' } : { background: 'none', fontSize: 'var(--t-xl)', fontWeight: 700 }) } }));
-  const parent = (i) => h('div', { class: 'card', style: { flex: 1, minWidth: 0, margin: 0, padding: '.55rem .7rem', lineHeight: 1.4 } }, h('div', { class: 'small muted' }, i ? 'Parent 2, left side' : 'Parent 1, on top'), h('b', { style: { fontSize: 'var(--t-l)' } }, c.parents[i]), h('div', { class: 'small', style: text }, look(c.parents[i])));
-  const square = h('div', { style: { display: 'grid', gridTemplateColumns: '44px minmax(0, 1fr) minmax(0, 1fr)', gap: '.45rem' } }, h('span'), slots[0], slots[1], slots[2], slots[4], slots[5], slots[3], slots[6], slots[7]);
-  const ask = h('p', { style: { margin: '0 0 .5rem' } }), keys = h('div', { class: 'pick-row' }), dock = h('div', { class: 'ex-do', 'aria-live': 'polite' }, ask, keys);
+  const parent = (i) => h('div', { class: 'card gene-side' }, h('div', { class: 'small muted' }, i ? 'Parent 2, left side' : 'Parent 1, on top'), h('b', { class: 'gene-pair' }, c.parents[i]), h('div', { class: 'small', style: text }, look(c.parents[i])));
+  const square = h('div', { class: 'gene-rows' }, h('span'), slots[0], slots[1], slots[2], slots[4], slots[5], slots[3], slots[6], slots[7]);
+  const ask = h('p', { class: 'gene-goal' }), keys = h('div', { class: 'pick-row' }), dock = h('div', { class: 'ex-do', 'aria-live': 'polite' }, ask, keys);
   const help = way('Show me this one', () => { ctx.slip(); if (now < 8) put(now, need(now)); else end(); });
   const legend = h('p', { class: 'small muted', style: { margin: '.35rem 0 0', ...text } }, h('b', null, c.A), ` = ${t.big[1]}, `, h('b', null, c.a), ` = ${t.small[1]}. `, t.mode === 'intermediate' ? ['Neither wins: ', h('b', null, c.kinds[1]), ` = ${t.mid}.`] : [h('b', null, c.A), ' is dominant.']);
   const kidKeys = shuffle(c.kinds);
@@ -70,15 +70,15 @@ function playCross(stage, t, ctx) {
   function paint() {
     slots.forEach((s, i) => {
       const v = got[i], on = i === now, name = i < 4 ? `Parent ${(i >> 1) + 1}, allele ${(i % 2) + 1}` : `Child ${i - 3}`;
-      if (v && s.dataset.v !== v) { s.dataset.v = v; s.replaceChildren(h('div', { style: { lineHeight: 1.35 } }, h('b', { style: i > 3 ? { fontSize: 'var(--t-xl)' } : null }, v), i > 3 ? h('div', { class: 'small', lang: 'de', style: text }, look(v)) : null)); }
-      if (!v) s.replaceChildren(h('b', { style: { fontSize: 'var(--t-xl)', color: on ? 'var(--accent)' : 'var(--faint)' } }, on ? '?' : '·'));
+      if (v && s.dataset.v !== v) { s.dataset.v = v; s.replaceChildren(h('div', { class: 'gene-line' }, h('b', { style: i > 3 ? { fontSize: 'var(--t-xl)' } : null }, v), i > 3 ? h('div', { class: 'small', lang: 'de', style: text }, look(v)) : null)); }
+      if (!v) s.replaceChildren(h('b', { class: 'gene-now', style: { color: on ? 'var(--accent)' : 'var(--faint)' } }, on ? '?' : '·'));
       s.style.background = on ? 'oklch(.82 .14 80 / .2)' : i > 3 ? 'var(--card)' : 'none'; s.disabled = !!v || now > 7 || (i > 3 && now < 4);
       s.setAttribute('aria-label', `${name}: ${v ? v + (i > 3 ? `, ${c.looks[v]}` : '') : on ? 'marked' : 'empty'}`);
     });
     if (now > 7) return question();
     ask.replaceChildren(now < 4 ? rich(`Parent ${(now >> 1) + 1} is **${c.parents[now >> 1]}**. Which allele goes to the marked place?`) : 'Which child stands in the marked square?');
     const list = now < 4 ? [c.A, c.a] : kidKeys;
-    if (keys.dataset.k !== list.join()) { keys.dataset.k = list.join(); keys.replaceChildren(...list.map((v) => h('button', { class: 'btn', 'data-v': v, style: { fontSize: 'var(--t-l)', textTransform: 'none' }, onclick: () => tap(v) }, v))); }
+    if (keys.dataset.k !== list.join()) { keys.dataset.k = list.join(); keys.replaceChildren(...list.map((v) => h('button', { class: 'btn gene-btn', 'data-v': v, onclick: () => tap(v) }, v))); }
   }
   function question() {
     ask.textContent = pheno ? 'What do you expect among many children, by look?' : 'What do you expect among many children, by genotype?';
@@ -93,12 +93,12 @@ function playCross(stage, t, ctx) {
   }
   function end() {
     const of = (k) => (pheno ? c.looks[k] : k), names = [...new Set(c.kinds.map(of))], all = c.kids.map(of);
-    const bars = names.filter((w) => all.includes(w)).map((w) => { const n = count(all, w), i = h('i', { style: { display: 'block', height: '100%', width: `${n * 25}%`, background: 'var(--accent)' } });
-      return h('div', null, h('div', { class: 'row spread', style: { alignItems: 'baseline' } }, h('span', { lang: 'de', style: { minWidth: 0, ...text } }, pheno ? swatch(w) : null, pheno ? rich(w) : h('b', null, w)), h('b', { class: 'num', style: { whiteSpace: 'nowrap' } }, `${n} of 4 = ${n * 25} %`)), h('div', { 'aria-hidden': 'true', style: { height: '8px', marginTop: '.25rem', background: 'var(--bg-2)' } }, i)); });
-    const card = h('div', { class: 'card', 'data-result': ratios(t, c)[0], style: { display: 'grid', gap: '.65rem' } }, h('b', { lang: 'de', style: { wordSpacing: '.12em', ...text } }, ratios(t, c)[0]), bars);
+    const bars = names.filter((w) => all.includes(w)).map((w) => { const n = count(all, w), i = h('i', { class: 'gene-bar', style: { width: `${n * 25}%` } });
+      return h('div', null, h('div', { class: 'row spread gene-spread' }, h('span', { lang: 'de', style: { minWidth: 0, ...text } }, pheno ? swatch(w) : null, pheno ? rich(w) : h('b', null, w)), h('b', { class: 'num nowrap' }, `${n} of 4 = ${n * 25} %`)), h('div', { 'aria-hidden': 'true', class: 'gene-track' }, i)); });
+    const card = h('div', { class: 'card gene-list', 'data-result': ratios(t, c)[0] }, h('b', { lang: 'de', style: { wordSpacing: '.12em', ...text } }, ratios(t, c)[0]), bars);
     dock.replaceWith(card); help.remove(); pop(card); ctx.done(true, t.end);
   }
-  stage.append(h('div', { lang: 'de' }, h('p', { class: 'ex-goal', style: text }, h('b', null, rich(t.trait))), legend), h('div', { lang: 'de', style: { display: 'flex', gap: '.5rem' } }, parent(0), parent(1)), square, dock, help);
+  stage.append(h('div', { lang: 'de' }, h('p', { class: 'ex-goal', style: text }, h('b', null, rich(t.trait))), legend), h('div', { lang: 'de', class: 'gene-pick' }, parent(0), parent(1)), square, dock, help);
   paint();
 }
 
@@ -111,11 +111,11 @@ function playCopy(stage, t, ctx) {
   let i = 0;
   const cell = (k, more) => ({ minWidth: 0, display: 'grid', placeItems: 'center', height: '2.3rem', fontWeight: 700, gridColumn: k + 2 + Math.floor(k / 3), transition: 'background .2s', ...more });
   const tops = seq.map((b, k) => h('div', { style: cell(k, { background: 'var(--card-2)' }) }, b)), lows = seq.map((_, k) => h('div', { style: cell(k, { background: 'var(--bg-2)' }) }));
-  const bonds = seq.map((b, k) => h('div', { 'aria-hidden': 'true', style: cell(k, { height: '18px', display: 'flex', gap: '2px', justifyContent: 'center', visibility: 'hidden' }) }, Array.from({ length: 'GC'.includes(b) ? 3 : 2 }, () => h('i', { style: { width: '2px', height: '100%', background: 'var(--muted)' } }))));
-  const end = (x, right) => h('span', { class: 'small muted', style: { gridColumn: right ? '-2' : '1', alignSelf: 'center', textAlign: 'center' } }, x);
-  const grid = h('div', { role: 'img', style: { display: 'grid', gridTemplateColumns: `1.1rem ${Array(n / 3).fill('repeat(3, minmax(0, 1fr))').join(' 2px ')} 1.1rem`, gap: '2px', margin: '.35rem 0' } }, end(ends[0]), tops, end(ends[1], true), bonds, end(ends[1]), lows, end(ends[0], true));
-  const from = t.from === 'dna' && t.to === 'mrna' ? 'DNA template strand' : NAME[t.from], label = h('p', { style: { margin: '0 0 .5rem' } });
-  const keys = h('div', { class: 'pick-row' }, [...'ACGTU'].map((b) => h('button', { class: 'btn', 'data-v': b, style: { fontSize: 'var(--t-l)' }, onclick: () => tap(b) }, b)));
+  const bonds = seq.map((b, k) => h('div', { 'aria-hidden': 'true', style: cell(k, { height: '18px', display: 'flex', gap: '2px', justifyContent: 'center', visibility: 'hidden' }) }, Array.from({ length: 'GC'.includes(b) ? 3 : 2 }, () => h('i', { class: 'base-link' }))));
+  const end = (x, right) => h('span', { class: 'small muted strand-end', style: { gridColumn: right ? '-2' : '1' } }, x);
+  const grid = h('div', { class: 'strand', role: 'img', style: { gridTemplateColumns: `1.1rem ${Array(n / 3).fill('repeat(3, minmax(0, 1fr))').join(' 2px ')} 1.1rem` } }, end(ends[0]), tops, end(ends[1], true), bonds, end(ends[1]), lows, end(ends[0], true));
+  const from = t.from === 'dna' && t.to === 'mrna' ? 'DNA template strand' : NAME[t.from], label = h('p', { class: 'gene-goal' });
+  const keys = h('div', { class: 'pick-row' }, [...'ACGTU'].map((b) => h('button', { class: 'btn big-btn', 'data-v': b, onclick: () => tap(b) }, b)));
   const dock = h('div', { class: 'ex-do' }, label, keys), help = way('Show me this base', () => { const b = seq[i], p = partner(b, t.to); ctx.slip(); ctx.say(null, `Opposite **${b}** stands **${p}**.`); put(); });
   function tap(b) {
     const want = partner(seq[i], t.to);
@@ -131,23 +131,23 @@ function playCopy(stage, t, ctx) {
     grid.dataset.result = built; dock.remove(); help.remove(); ctx.done(true, t.end);
   }
   stage.append(h('p', { class: 'ex-goal' }, `Build the ${t.to === 'dna' ? 'matching DNA strand' : 'mRNA'} base by base.`),
-    h('div', { class: 'card', style: { padding: '.8rem .6rem' } }, h('div', { class: 'small muted' }, `${from}, ${ends.join(' → ')}`), grid, h('div', { class: 'small muted' }, `New ${NAME[t.to]}, ${[...ends].reverse().join(' → ')}`)), dock, help);
+    h('div', { class: 'card strand-card' }, h('div', { class: 'small muted' }, `${from}, ${ends.join(' → ')}`), grid, h('div', { class: 'small muted' }, `New ${NAME[t.to]}, ${[...ends].reverse().join(' → ')}`)), dock, help);
   paint();
 }
 
 function playProtein(stage, t, ctx) {
   const miss = misses(ctx), codons = t.seq.match(/.../g), stop = codons.findIndex((c) => amino(c) === 'Stopp'), last = stop < 0 ? codons.length - 1 : stop;
   let i = 0;
-  const beads = codons.map(() => h('div', { style: { height: '2.3rem', display: 'grid', placeItems: 'center', fontWeight: 700, fontSize: 'var(--t-s)', position: 'relative' } }));
-  const words = codons.map((c) => h('div', { class: 'num', style: { height: '2.4rem', display: 'grid', placeItems: 'center', fontWeight: 700, fontSize: 'var(--t-l)', letterSpacing: '.06em', transition: 'background .2s', boxShadow: 'var(--lift-s)' } }, c));
-  const strip = h('div', { role: 'img', style: { display: 'grid', gridTemplateColumns: `repeat(${codons.length}, minmax(0, 1fr))`, gap: '.35rem', margin: '.35rem 0 0' } }, words, beads);
+  const beads = codons.map(() => h('div', { class: 'codon-base' }));
+  const words = codons.map((c) => h('div', { class: 'num codon' }, c));
+  const strip = h('div', { class: 'codon-row', role: 'img', style: { gridTemplateColumns: `repeat(${codons.length}, minmax(0, 1fr))` } }, words, beads);
   // the whole code as a 4 × 4 table: row = 1st base, column = 2nd base, inside: 3rd base(s) and amino acid
   const groups = (a, b) => { const out = []; for (const z of B) { const w = amino(a + b + z), g = out.find((x) => x[1] === w); if (g) g[0] += z; else out.push([z, w]); } return out; };
-  const boxes = {}, head = (x) => h('b', { 'aria-hidden': 'true', style: { display: 'grid', placeItems: 'center', color: 'var(--muted)' } }, x);
-  const table = h('div', { style: { display: 'grid', gridTemplateColumns: '1.1rem repeat(4, minmax(0, 1fr))', gap: '3px' } }, h('span'), [...B].map(head), [...B].map((a) => [head(a), [...B].map((b) => (boxes[a + b] = h('button', { 'data-v': a + b, 'aria-label': `${a}${b}: ${groups(a, b).map(([z, w]) => `${[...z].join(' ')} ${w}`).join(', ')}`, onclick: () => tapBox(a + b), style: { border: 0, padding: '.2rem 0 .2rem .2rem', minHeight: '46px', textAlign: 'left', background: 'var(--card)', color: 'var(--text)', cursor: 'pointer', fontSize: '.72rem', lineHeight: 1.3, transition: 'background .2s' } },
-    groups(a, b).map(([z, w]) => h('div', { style: { whiteSpace: 'nowrap' } }, h('span', { class: 'muted' }, z), ' ', h('b', null, w))))))]));
-  const label = h('p', { style: { margin: 0 } }), keys = h('div', { class: 'pick-row', style: { marginTop: '.5rem' } }), dock = h('div', { class: 'ex-do', 'aria-live': 'polite', style: { padding: '.7rem .9rem' } }, label, keys);
-  const lab = h('div', null, h('div', { class: 'small muted', style: { marginBottom: '.3rem' } }, 'Row = 1st base, column = 2nd base, grey letters = 3rd base'), table);
+  const boxes = {}, head = (x) => h('b', { 'aria-hidden': 'true', class: 'codon-first' }, x);
+  const table = h('div', { class: 'codon-table' }, h('span'), [...B].map(head), [...B].map((a) => [head(a), [...B].map((b) => (boxes[a + b] = h('button', { 'data-v': a + b, 'aria-label': `${a}${b}: ${groups(a, b).map(([z, w]) => `${[...z].join(' ')} ${w}`).join(', ')}`, onclick: () => tapBox(a + b), class: 'codon-cell' },
+    groups(a, b).map(([z, w]) => h('div', { class: 'nowrap' }, h('span', { class: 'muted' }, z), ' ', h('b', null, w))))))]));
+  const label = h('p', { class: 'no-gap' }), keys = h('div', { class: 'pick-row codon-pick' }), dock = h('div', { class: 'ex-do codon-ask', 'aria-live': 'polite' }, label, keys);
+  const lab = h('div', null, h('div', { class: 'small muted codon-head' }, 'Row = 1st base, column = 2nd base, grey letters = 3rd base'), table);
   const help = way('Show me this one', () => { ctx.slip(); ctx.say(null, `**${codons[i]}** stands for **${amino(codons[i])}**.`); put(); });
   let open = false;
   function tapBox(ab) {
@@ -158,20 +158,20 @@ function playProtein(stage, t, ctx) {
   }
   function tapAmino(w) { const c = codons[i]; if (w === amino(c)) { ctx.say(); return put(); } miss(`The 3rd base is ${c[2]}. Which line in the box has a ${c[2]}?`); }
   function put() {
-    const w = amino(codons[i]), end = w === 'Stopp', bead = h('span', { style: { position: 'relative', zIndex: 1, width: '100%', maxWidth: '4.2rem', textAlign: 'center', padding: '.25rem 0', borderRadius: end ? 0 : '1rem', background: end ? 'var(--bg-2)' : 'var(--accent)', color: end ? 'var(--text)' : 'var(--accent-ink)' } }, w);
-    beads[i].replaceChildren(i && !end ? h('i', { 'aria-hidden': 'true', style: { position: 'absolute', right: '50%', width: '100%', height: '3px', background: 'var(--accent)' } }) : '', bead);
+    const w = amino(codons[i]), end = w === 'Stopp', bead = h('span', { class: 'acid', style: { borderRadius: end ? 0 : '1rem', background: end ? 'var(--bg-2)' : 'var(--accent)', color: end ? 'var(--text)' : 'var(--accent-ink)' } }, w);
+    beads[i].replaceChildren(i && !end ? h('i', { 'aria-hidden': 'true', class: 'acid-link' }) : '', bead);
     pop(bead, 'translateY(-12px)'); vibrate(6); i++; open = false; paint();
   }
   function paint() {
     const c = codons[i], done = i > last;
-    words.forEach((el, k) => { mark(el, !done && k === i); if (k > last && done) { el.style.opacity = 0.45; beads[k].replaceChildren(h('span', { class: 'small muted', style: { fontWeight: 400 } }, 'not read')); } });
+    words.forEach((el, k) => { mark(el, !done && k === i); if (k > last && done) { el.style.opacity = 0.45; beads[k].replaceChildren(h('span', { class: 'small muted not-bold' }, 'not read')); } });
     if (!done) beads[i].textContent = '?';
     const chain = codons.slice(0, i).map(amino);
     strip.setAttribute('aria-label', `mRNA ${codons.join(' ')}, protein so far: ${chain.join(', ') || 'empty'}`);
     for (const [ab, el] of Object.entries(boxes)) el.style.background = open && ab === c.slice(0, 2) ? 'oklch(.82 .14 80 / .25)' : 'var(--card)';
     if (done) {
       strip.dataset.result = chain.join(' '); dock.remove(); lab.remove(); help.remove();
-      const names = h('div', { class: 'small', style: { marginTop: '.7rem', lineHeight: 1.6 } }, h('span', { class: 'muted' }, 'Chain: '), chain.filter((w) => w !== 'Stopp').map((w) => NAMES[w]).join(' – ')); strip.after(names);
+      const names = h('div', { class: 'small codon-text' }, h('span', { class: 'muted' }, 'Chain: '), chain.filter((w) => w !== 'Stopp').map((w) => NAMES[w]).join(' – ')); strip.after(names);
       return ctx.done(true, t.end);
     }
     label.replaceChildren(rich(open ? `**${c}**: the 3rd base is **${c[2]}**. Which one is it?` : `Find **${c}** in the table and tap its box.`));
@@ -180,7 +180,7 @@ function playProtein(stage, t, ctx) {
     if (open) bring(keys);
   }
   stage.append(h('p', { class: 'ex-goal' }, 'Read the mRNA like a ribosome and grow the protein.'),
-    h('div', { class: 'card', style: { padding: '.8rem .7rem' } }, h('div', { class: 'small muted' }, "mRNA, 5' → 3'"), strip), lab, dock, help);
+    h('div', { class: 'card codon-card' }, h('div', { class: 'small muted' }, "mRNA, 5' → 3'"), strip), lab, dock, help);
   paint();
 }
 

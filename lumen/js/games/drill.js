@@ -1,5 +1,5 @@
 // Exercise trainer: endless fresh exercises from the block's templates, checked automatically.
-// Difficulty adapts. 3 in a row right (every part at the first try, without help) = this block is "secure".
+// Difficulty adapts. 3 in a row right (every part at the first try, without help) = the trainer of this block is done.
 //
 // An exercise is done one part at a time: what is given stays pinned at the top, results you have found stay visible.
 // A right part stays right, only the wrong one is done again. Help comes in small steps: hint, first step, next step, solution.
@@ -25,7 +25,7 @@ export default {
   id: 'drill',
   name: 'Exercise trainer',
   icon: 'pen',
-  blurb: 'Endless fresh exercises. 3 in a row = secure',
+  blurb: 'Endless fresh exercises. Done after 3 in a row',
   minutes: 5,
   available: (lb) => usableTemplates(lb).length > 0,
 
@@ -50,7 +50,7 @@ export default {
 
     const paintPips = () => {
       pips.replaceChildren(...Array.from({ length: STREAK_GOAL }, (_, k) => h('i', { class: k < streak ? 'on' : '' })));
-      status.textContent = secure ? 'Secure' : `${streak} of ${STREAK_GOAL} in a row · level ${level}`;
+      status.textContent = secure ? 'Trainer done: 3 in a row' : `${streak} of ${STREAK_GOAL} in a row · level ${level}`;
     };
     const find = (id, isHard) => (isHard ? hard : templates).find((t) => t.id === id);
 
@@ -69,7 +69,7 @@ export default {
 
     function end() {
       const result = { score: clean, max: Math.max(1, attempted), secure,
-        note: secure ? 'Secure. You can do this block’s exercises.' : `${clean} of ${attempted} right at the first try.` };
+        note: secure ? 'Trainer done. You can do this block’s exercises.' : `${clean} of ${attempted} right at the first try.` };
       open = null; streak = 0; clean = 0; attempted = 0; secure = false; // the next round starts fresh, the kinds that went wrong stay
       save();
       finish(result);
@@ -229,9 +229,9 @@ export default {
         if (!right && ex.templateId !== 'claude') missed.push({ id: ex.templateId, hard: isHard, wait: COMES_BACK + 1 });
         if (streak >= STREAK_GOAL && !secure) {
           secure = true;
-          toast('Secure: 3 in a row!', 'good');
+          toast('Trainer done: 3 in a row!', 'good');
           // Saved now: it stays reached, also when you leave without "Finish".
-          updateProgress(lb.id, (p) => { p.mathSecure = true; p.mathSecureAt = Date.now(); }).catch((e) => console.warn('Secure:', e));
+          updateProgress(lb.id, (p) => { p.mathSecure = true; p.mathSecureAt = Date.now(); }).catch((e) => console.warn('Trainer done:', e));
         }
         open = null;
         save();
@@ -260,7 +260,7 @@ export default {
         same ? h('button', { class: 'btn primary block', onclick: () => { lastId = type.id; show({ ex: make(same), isHard: type.isHard }); } },
           'Same type, new numbers') : next('btn primary block'),
         h('div', { class: 'btn-row' }, same ? next('btn') : null, h('button', { class: 'btn', onclick: harder }, 'Exam level')),
-        secure && !enough ? h('button', { class: 'btn ghost block', onclick: end }, 'Finish: this block is secure') : null);
+        secure && !enough ? h('button', { class: 'btn ghost block', onclick: end }, 'Finish, the trainer is done') : null);
     }
 
     /** A result the way it would be typed, with all its digits. */

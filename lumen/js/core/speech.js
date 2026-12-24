@@ -22,7 +22,7 @@ export function micButton(textarea, lang = 'de-CH') {
     return { el: h('div', { class: 'small faint' }, 'To speak instead of typing, tap the microphone on your keyboard.'), stop() {} };
   }
   let rec = null, base = '';
-  const btn = h('button', { class: 'btn', type: 'button', style: { minHeight: '52px' } }, 'Speak');
+  const btn = h('button', { class: 'btn speak-btn', type: 'button' }, 'Speak');
   const set = (on) => { btn.textContent = on ? 'Stop' : 'Speak'; btn.classList.toggle('primary', on); btn.setAttribute('aria-pressed', String(on)); };
   const stop = () => { try { rec?.stop(); } catch { /* already stopped */ } rec = null; set(false); };
   btn.addEventListener('click', () => {

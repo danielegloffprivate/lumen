@@ -24,7 +24,7 @@ export default exercise({
     const wrap = { display: 'flex', flexWrap: 'wrap', gap: '.5rem', ...(col ? { flexDirection: 'column', flexWrap: 'nowrap' } : {}) };
     const row = h('div', { class: 'card', role: 'group', 'aria-label': 'Your line', style: { ...wrap, alignContent: 'flex-start', minHeight: col ? '4.6rem' : '7.4rem', padding: '.8rem' } });
     const tray = h('div', { role: 'group', 'aria-label': 'Tiles', style: { ...wrap, justifyContent: 'center' } });
-    const status = h('p', { class: 'small muted', style: { margin: '.75rem 0 .6rem' } });
+    const status = h('p', { class: 'small muted build-status' });
     const check = h('button', { class: 'btn primary', onclick: test }, 'Check');
     const show = h('button', { class: 'btn ghost', onclick: help }, 'Show me the next');
     pool.forEach((p) => {
@@ -34,7 +34,7 @@ export default exercise({
     });
     const lang = langOf(ctx);
     [row, tray].forEach((e) => { e.lang = lang; });
-    stage.append(h('p', { class: 'ex-goal', lang, style: { overflowWrap: 'anywhere', hyphens: 'auto' } }, rich(t.goal)), row, status, tray, h('div', { class: 'btn-row' }, show, check));
+    stage.append(h('p', { class: 'ex-goal any-break', lang }, rich(t.goal)), row, status, tray, h('div', { class: 'btn-row' }, show, check));
     draw();
 
     /** Draws line and tray; tiles glide from where they were. */
@@ -42,7 +42,7 @@ export default exercise({
       const before = pool.map((p) => (p.b.isConnected ? p.b.getBoundingClientRect() : null));
       const n = line.filter(Boolean).length, spare = extras.length;
       row.replaceChildren(...(line.length ? line.map((p, i) => (p ? p.b : h('button', { 'aria-label': `Gap ${i + 1}, tap to close it`, onclick: () => { if (over) return; line.splice(i, 1); draw(); }, style: { ...look, width: col ? '100%' : '3.4rem', background: 'transparent', boxShadow: 'none', border: '2px dashed var(--line-2)' } })))
-        : [h('span', { class: 'muted', style: { alignSelf: 'center', margin: 'auto' } }, col ? 'The first step goes here' : 'Your line grows here')]));
+        : [h('span', { class: 'muted build-empty' }, col ? 'The first step goes here' : 'Your line grows here')]));
       tray.replaceChildren(...pool.map((p) => (!line.includes(p) ? p.b : col ? null : p.hole)).filter(Boolean));
       status.textContent = `${n} of ${size} tiles placed.${spare ? ` ${spare > 1 ? `${spare} tiles don’t` : 'One tile doesn’t'} belong.` : ''}${n ? ' Tap a placed tile to take it back.' : ''}`;
       if (!calm()) pool.forEach((p, i) => {
@@ -85,11 +85,11 @@ export default exercise({
       over = true;
       const others = orders.filter((x) => x !== o && x.join('|') !== o.join('|'));
       if (col) {
-        row.style.gap = '0'; row.replaceChildren(h('div', { class: 'eq-lines' }, line.map((p, i) => h('div', { style: { display: 'grid', gridTemplateColumns: '1.6rem minmax(0, 1fr)', padding: '.6rem 0', borderTop: i ? '1px solid var(--line)' : '' } }, h('b', { class: 'num', style: { color: 'var(--accent)' } }, String(i + 1)), h('div', { style: { overflowWrap: 'anywhere', hyphens: 'auto' } }, rich(p.s))))));
+        row.style.gap = '0'; row.replaceChildren(h('div', { class: 'eq-lines' }, line.map((p, i) => h('div', { class: 'build-line', style: { borderTop: i ? '1px solid var(--line)' : '' } }, h('b', { class: 'num accent-text' }, String(i + 1)), h('div', { class: 'any-break' }, rich(p.s))))));
       } else if (!text) row.replaceChildren(...line.map((p) => h('div', { style: { ...look, display: 'grid', alignContent: 'center', cursor: 'default', boxShadow: 'none', background: 'var(--card-2)', fontWeight: 600 } }, rich(p.s))));
-      else row.replaceChildren(h('p', { class: 'fade-in', style: { margin: 0, fontSize: 'var(--t-xl)', lineHeight: 1.5, overflowWrap: 'anywhere', hyphens: 'auto' } }, rich(joined(o))));
+      else row.replaceChildren(h('p', { class: 'fade-in build-text' }, rich(joined(o))));
       row.style.minHeight = '';
-      const note = (label, items) => h('p', { class: 'small muted', style: { margin: '.6rem 0 0' } }, label, items.flatMap((x, i) => [i ? ' · ' : '', rich(x)]));
+      const note = (label, items) => h('p', { class: 'small muted build-note' }, label, items.flatMap((x, i) => [i ? ' · ' : '', rich(x)]));
       [status, tray, show.parentNode].forEach((e) => e.remove());
       if (others.length) stage.append(...others.slice(0, 2).map((x) => note('Also right: ', [text && !col ? joined(x) : x.join(' | ')])));
       if (extras.length) stage.append(note('Left over: ', extras));

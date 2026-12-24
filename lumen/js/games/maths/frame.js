@@ -132,7 +132,7 @@ export function runTask(stage, task, play, onDone) {
     slip(text, o) {
       slips++;
       vibrate([25, 30, 25]);
-      if (text) say(false, text, o);
+      if (text) say(o?.ok === null ? null : false, text, o);
     },
     done(right = true, text, { missed } = {}) {
       if (over) return;

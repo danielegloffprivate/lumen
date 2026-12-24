@@ -15,7 +15,7 @@ export function show(high, low = high) {
 export const move = (el, frames, ms = 240) => { if (!calm()) el.animate(frames, { duration: ms, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' }); };
 
 const arrow = () => {
-  const el = h('div', { 'aria-hidden': 'true', style: { height: '26px', width: '16px', marginLeft: '1.1rem', color: 'var(--accent)', transformOrigin: 'top' } });
+  const el = h('div', { 'aria-hidden': 'true', class: 'chain-arrow' });
   el.innerHTML = '<svg viewBox="0 0 16 26" width="16" height="26" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M8 0V23M2 16l6 7 6-7"/></svg>';
   return el;
 };
@@ -24,15 +24,15 @@ export default exercise({
   id: 'chain', name: 'What happens next?', icon: 'bolt', blurb: 'Build the chain of causes, link by link',
 
   play(stage, t, ctx) {
-    const n = t.steps.length, chain = h('div'), ask = h('div', { style: { marginTop: 0 } });
+    const n = t.steps.length, chain = h('div'), ask = h('div', { class: 'no-gap-top' });
     const whys = [];
     stage.append(chain, ask);
-    const link = (label, text) => h('div', { class: 'card', style: { margin: 0, padding: '.8rem 1rem' } }, h('div', { class: 'small muted' }, label), words(ctx, text, { style: { fontWeight: 600, lineHeight: 1.45 } }));
+    const link = (label, text) => h('div', { class: 'card chain-card' }, h('div', { class: 'small muted' }, label), words(ctx, text, { class: 'chain-text' }));
     let last = link('It starts here', t.goal);
     chain.append(last);
 
     function place(i, from) {
-      const s = t.steps[i], why = words(ctx, s.why, { class: 'small muted', style: { marginTop: '.35rem', lineHeight: 1.5 } }), line = arrow();
+      const s = t.steps[i], why = words(ctx, s.why, { class: 'small muted chain-why' }), line = arrow();
       whys.forEach((w) => { w.hidden = true; }); // only the newest reason is open while the chain grows
       whys.push(why);
       last = link(`${i + 1} of ${n}`, s.o[0]); last.append(why);
@@ -53,9 +53,9 @@ export default exercise({
         ctx.slip('This does not follow directly. Look at the last link: what does it set off right away?');
       }) }, words(ctx, text))));
       const line = arrow(); line.style.opacity = 0.45;
-      ask.replaceChildren(line, h('div', { class: 'ex-do', style: { padding: '.6rem 1rem', margin: '0 0 .75rem' } }, h('b', null, 'What happens next?')),
+      ask.replaceChildren(line, h('div', { class: 'ex-do chain-ask' }, h('b', null, 'What happens next?')),
         h('div', { class: 'options' }, options),
-        h('div', { style: { marginTop: 'var(--s3)' } }, wayOut('Show me the next link', tap(() => { ctx.slip(); go(); }))));
+        h('div', { class: 'gap-top-3' }, wayOut('Show me the next link', tap(() => { ctx.slip(); go(); }))));
     }
     draw(0);
   },

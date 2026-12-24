@@ -84,7 +84,7 @@ export default async function storyView(root, { id }) {
 
   // How much of the current scene is done: its text parts, the question, the tasks.
   function setProgress() {
-    if (i >= scenes.length) return progress.set(scenes.length, d.round ? d.round.k / d.round.list.length : 1, d.round ? `Recall round, question ${d.round.k + 1}` : 'Story complete');
+    if (i >= scenes.length) return progress.set(scenes.length, d.round ? d.round.k / d.round.list.length : 1, d.round ? `Last questions, question ${d.round.k + 1}` : 'Story complete');
     const sc = scenes[i], parts = partsOf(sc.narration).length, tasks = d.tasks?.list.length ?? tasksOf(sc).length + (rhythm.practice && i ? 1 : 0);
     const units = parts + (sc.challenge ? 1 : 0) + tasks;
     const done = d.solved ? parts + (sc.challenge ? 1 : 0) + (d.tasks?.k || 0) : d.shown - 1;
@@ -217,7 +217,7 @@ export default async function storyView(root, { id }) {
     return box;
   }
 
-  const endLabel = () => (i + 1 < scenes.length ? 'Next scene' : withRound ? 'To the recall round' : 'Finish the story');
+  const endLabel = () => (i + 1 < scenes.length ? 'Next scene' : withRound ? 'To the last questions' : 'Finish the story');
 
   /* ---- practice: the scene's tasks, without the text in view, and one question from earlier ---- */
   async function practise() {
@@ -396,7 +396,7 @@ export default async function storyView(root, { id }) {
       const x = list[r.k], second = r.again.includes(x.key);
       setProgress();
       askTask(x, {
-        kicker: second ? 'Once more' : opening ? `Question ${r.k + 1} of ${r.max}. ${x.from}` : `Recall round: ${r.k + 1} of ${r.max}`,
+        kicker: second ? 'Once more' : opening ? `Question ${r.k + 1} of ${r.max}. ${x.from}` : `Last questions: ${r.k + 1} of ${r.max}`,
         intro: opening && r.k === 0 ? h('p', { class: 'muted' }, `Good to have you back. ${r.max === 1 ? 'One short question' : `${r.max} short questions`} on what you did last time, then scene ${i + 1}.`) : null,
         nextLabel: r.k + 1 < list.length ? 'Next' : opening ? `Go on with scene ${i + 1}` : 'Next',
         onNext: step,
@@ -450,7 +450,7 @@ export default async function storyView(root, { id }) {
     const facts = [`${scenes.length} scenes`, d.sum.max ? `${d.sum.right} of ${d.sum.max} questions right` : ''].filter(Boolean).join(', ');
     show(h('div', { class: 'fade-in stack' },
       h('h1', { class: 'center' }, 'Story complete'),
-      h('p', { class: 'center muted' }, `${facts}.${max ? ` Recall round: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
+      h('p', { class: 'center muted' }, `${facts}.${max ? ` Last questions: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
       lb.story.ending ? h('div', { class: 'narration muted', lang }, h('p', null, rich(lb.story.ending))) : null,
       now ? h('p', { class: 'day-line num' }, leftToday(now.left)) : null,
       mega ? megaLink() : on ? stepButton(on) : null,
