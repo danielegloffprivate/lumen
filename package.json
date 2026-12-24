@@ -1,0 +1,18 @@
+{
+  "name": "lumen-tools",
+  "private": true,
+  "description": "Only for checking the app before it is published. The app itself has no build step and no packages.",
+  "engines": { "node": ">=22.21" },
+  "scripts": {
+    "start": "node tests/server.mjs lumen 5174",
+    "check": "node tests/check.mjs",
+    "check:quick": "node tests/check.mjs quick",
+    "check:exercises": "node tools/exercises/check.js all && node tools/exercises/play.js all",
+    "test": "node --test --test-force-exit \"tests/*.test.mjs\"",
+    "games": "node tools/games.mjs"
+  },
+  "devDependencies": {
+    "eslint": "10.17.0",
+    "playwright": "1.63.0"
+  }
+}
