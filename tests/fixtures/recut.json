@@ -1,0 +1,287 @@
+{
+ "pack": "sf-physik-am-06",
+ "block": 1,
+ "old": [
+  {
+   "heading": "Jeder Punkt ein Sender",
+   "narration": [
+    "Eine gerade Welle rollt heran. Du stellst dir vor: Jeder Punkt der Front wirft einen kleinen Stein ins Wasser.",
+    "Jeder Stein erzeugt einen Kreis. Nach kurzer Zeit legst du ein Lineal so, dass es alle Kreise berührt. Das ist die neue Front.",
+    "So dachte Christiaan **Huygens** im 17. Jahrhundert: Jeder Punkt, den eine Welle erreicht, sendet selbst eine kleine Welle aus, die **Elementarwelle**. Alle zusammen ergeben die neue Front. Das gilt für Wasser und Schall, aber auch für Licht.",
+    "Senkrecht auf der Front steht die **Wellennormale**. Sie zeigt, wohin die Welle läuft.",
+    "Rund 130 Jahre später ergänzte Augustin Jean **Fresnel** das Prinzip: Er nahm die Interferenz dazu. Die Elementarwellen überlagern sich und können sich verstärken oder auslöschen."
+   ],
+   "challenge": {
+    "prompt": "Wie heisst die Linie, die alle Elementarwellen berührt?"
+   }
+  },
+  {
+   "heading": "Die Mauer",
+   "narration": [
+    "Die Welle trifft schräg auf die Mauer. Die Mauer wird nicht überall gleichzeitig getroffen.",
+    "Wo die Front zuerst ankommt, hat der Kreis am längsten Zeit zu wachsen. Spätere Treffpunkte haben kleinere Kreise. Alle Kreise wachsen gleich schnell, weil das Medium dasselbe bleibt.",
+    "Jeder Kreis hat den Radius $c\\cdot t$. Der Radius ist also proportional zur Zeit, die seit dem Auftreffen verging. Deshalb werden die Kreise entlang der Mauer gleichmässig kleiner, und ihre gemeinsame Tangente ist eine Gerade.",
+    "Das **Lot** ist die Senkrechte auf der Mauer. Gleiches Tempo vorher und nachher heisst: Einfallendes und reflektiertes Dreieck sind deckungsgleich. Darum ist der Reflexionswinkel gleich dem Einfallswinkel, $\\alpha' = \\alpha$.",
+    "In Kästchen ist es noch einfacher. Liegt die Mauer waagrecht, bleibt der waagrechte Teil gleich, der senkrechte dreht um. Kommt die Welle mit $3$ nach rechts und $2$ nach unten, läuft sie mit $3$ nach rechts und $2$ nach oben weg.",
+    "Den Winkel zum Lot gibt der Tangens, Gegenkathete durch Ankathete: $\\tan\\alpha = \\frac32$. Zurück zum Winkel führt die Umkehrtaste $\\tan^{-1}$, Taschenrechner auf Grad: $\\alpha \\approx 56{,}3^\\circ$. Das Lot steht senkrecht, darum steht die $2$ unten."
+   ],
+   "challenge": {
+    "prompt": "Die Welle trifft unter $40^\\circ$ zum Lot auf die Mauer. Unter welchem Winkel zum Lot läuft sie zurück?"
+   }
+  },
+  {
+   "heading": "Die flache Zone",
+   "narration": [
+    "Neben der Mauer läuft die Welle in flaches Wasser. Dort sind Wasserwellen langsamer.",
+    "Die Kreise im flachen Wasser wachsen also langsamer. In der Zeit $t$ läuft die Front im tiefen Wasser $L_1 = c_1 t$, die Elementarwelle im flachen Wasser nur $L_2 = c_2 t$. Die Tangente knickt ab: Brechung.",
+    "Die Frequenz ist in beiden Zonen gleich, denn es kommen gleich viele Berge pro Sekunde an. Brechung entsteht allein, weil die Ausbreitungsgeschwindigkeit eine andere ist."
+   ],
+   "challenge": {
+    "prompt": "Die Welle läuft ins langsamere Medium. Wie verändert sich der Winkel zum Lot?"
+   }
+  },
+  {
+   "heading": "Das Dreieck im Sand",
+   "narration": [
+    "Du zeichnest die Brechung in den Sand. Die Front trifft zuerst in A auf die Grenze, später am anderen Rand in B′. Die Strecke $|AB'|$ auf der Grenze gehört zu zwei rechtwinkligen Dreiecken. Sie ist für beide die Hypotenuse.",
+    "Im ersten Dreieck liegt der Laufweg $L_1$ dem Winkel $\\delta_1$ gegenüber, im zweiten $L_2$ dem Winkel $\\delta_2$. Also gilt $\\sin\\delta_1 = \\frac{L_1}{|AB'|}$ und $\\sin\\delta_2 = \\frac{L_2}{|AB'|}$.",
+    "Beispiel: $L_1 = 0{,}4\\,\\mathrm{m}$, $L_2 = 0{,}3\\,\\mathrm{m}$, $|AB'| = 0{,}6\\,\\mathrm{m}$. Dann ist $\\sin\\delta_2 = 0{,}3/0{,}6 = 0{,}5$, also $\\delta_2 = 30^\\circ$.",
+    "Vom Sinuswert zum Winkel kommst du mit der Umkehrtaste $\\sin^{-1}$, auch **Arkussinus** genannt. Stell den Taschenrechner auf Grad (DEG): $\\sin^{-1}(0{,}5) = 30^\\circ$.",
+    "Teilst du die beiden Sinus, kürzt sich die Hypotenuse weg: $\\frac{\\sin\\delta_1}{\\sin\\delta_2} = \\frac{L_1}{L_2} = \\frac{c_1 t}{c_2 t} = \\frac{c_1}{c_2}$. Das ist das **Brechungsgesetz**, hergeleitet nur mit Kreisen."
+   ],
+   "challenge": {
+    "prompt": "In einer anderen Zeichnung ist $L_1 = L_2$. Was heisst das?"
+   }
+  },
+  {
+   "heading": "Nachrechnen",
+   "narration": [
+    "Du misst: Im tiefen Wasser ist die Welle doppelt so schnell wie im flachen, also $\\frac{c_1}{c_2} = 2$.",
+    "Aufgelöst: $\\sin\\delta_2 = \\frac{c_2}{c_1}\\sin\\delta_1$. Achtung: Das Verhältnis gilt für die Sinuswerte, nicht für die Winkel selbst.",
+    "Beispiel: Bei $\\delta_1 = 90^\\circ$ wäre $\\sin\\delta_2 = \\frac{1}{2}$, also $\\delta_2 = 30^\\circ$. Jetzt fällt die Welle unter $\\delta_1 = 30^\\circ$ ein."
+   ],
+   "challenge": {
+    "prompt": "Berechne $\\delta_2$ in Grad für $\\delta_1 = 30^\\circ$ und $\\frac{c_1}{c_2} = 2$."
+   }
+  },
+  {
+   "heading": "Licht statt Wasser",
+   "narration": [
+    "Am Abend leuchtest du mit einem Laser in ein Glas. Für Licht schreibt man das Gesetz mit Brechzahlen: $n_1 \\sin\\delta_1 = n_2 \\sin\\delta_2$.",
+    "Die **Brechzahl** $n$ sagt, wievielmal langsamer das Licht im Stoff ist als im Vakuum: $n = c/c_M$. Luft hat fast genau $n = 1$. Für Luft und Glas bleibt darum $\\sin\\delta_{Luft} = n_{Glas}\\cdot\\sin\\delta_{Glas}$.",
+    "Es ist dasselbe Gesetz wie beim Wasser. Im Stoff ist $c_1 = \\frac{c}{n_1}$ und $c_2 = \\frac{c}{n_2}$. Setz das ein, dann kürzt sich $c$: $\\frac{\\sin\\delta_1}{\\sin\\delta_2} = \\frac{c_1}{c_2} = \\frac{n_2}{n_1}$. Über Kreuz multipliziert: $n_1\\sin\\delta_1 = n_2\\sin\\delta_2$.",
+    "Suchst du den Winkel, löst du zuerst nach dem Sinus auf: $\\sin\\delta_2 = \\frac{n_1\\sin\\delta_1}{n_2}$. Beispiel Luft nach Eis ($n_2 = 1{,}31$) unter $50^\\circ$: $\\frac{0{,}766}{1{,}31} \\approx 0{,}585$. Dann $\\sin^{-1}$: $\\delta_2 \\approx 35{,}8^\\circ$.",
+    "Beispiel: Fällt Licht unter $60^\\circ$ ein und läuft im Glas unter $35^\\circ$, dann ist $n_{Glas} = \\frac{\\sin 60^\\circ}{\\sin 35^\\circ} \\approx 1{,}51$."
+   ],
+   "challenge": {
+    "prompt": "Licht fällt aus Luft ($n_1 = 1$) unter $45^\\circ$ auf Wasser mit $n_2 = 1{,}33$. Berechne den Brechungswinkel in Grad."
+   }
+  },
+  {
+   "heading": "Aus dem Glas heraus",
+   "narration": [
+    "Jetzt leuchtest du umgekehrt, aus dem Glas in die Luft. Das Licht wird schneller, der Strahl knickt **vom Lot weg**. Ins langsamere Medium knickt er zum Lot hin.",
+    "Beispiel mit Wasser: $n_1 = 1{,}33$, $\\delta_1 = 40^\\circ$. Dann ist $\\sin\\delta_2 = 1{,}33\\cdot\\sin 40^\\circ \\approx 0{,}855$, also $\\delta_2 \\approx 58{,}8^\\circ$.",
+    "Drehst du weiter, läuft der Strahl irgendwann flach an der Grenze entlang: $\\delta_2 = 90^\\circ$. Der Einfallswinkel dazu heisst **Grenzwinkel** $\\delta_g$. Aus $n_1\\sin\\delta_g = n_2\\sin 90^\\circ$ folgt $\\sin\\delta_g = \\frac{n_2}{n_1}$.",
+    "Über dem Grenzwinkel müsste $\\sin\\delta_2$ grösser als 1 sein. Das geht nicht. Alles Licht bleibt drin: **Totalreflexion**. Sie gibt es nur, wenn das Licht aus dem Stoff mit der grösseren Brechzahl kommt.",
+    "Beispiel Diamant gegen Luft: $\\sin\\delta_g = \\frac{1}{2{,}4} \\approx 0{,}417$, also $\\delta_g \\approx 24{,}6^\\circ$. Prüfe bei solchen Aufgaben immer zuerst, ob der Einfallswinkel darunter liegt. Dann wird noch normal gebrochen."
+   ],
+   "challenge": {
+    "prompt": "Licht läuft aus Luft auf Wasser. Bei welchem Winkel gibt es Totalreflexion?"
+   }
+  },
+  {
+   "heading": "Farbe und Wellenlänge",
+   "narration": [
+    "Der Laser hat in Luft $\\lambda = 600\\,\\mathrm{nm}$. Im Glas schwingt das Licht gleich oft pro Sekunde: Die Frequenz bleibt.",
+    "Weil das Licht langsamer ist, werden die Wellenberge enger. Es gilt $\\lambda_M = \\frac{\\lambda}{n}$. Bei $n = 1{,}2$ wären es $500\\,\\mathrm{nm}$.",
+    "Grössere Brechzahl heisst also: langsameres Licht und kleinere Wellenlänge."
+   ],
+   "challenge": {
+    "prompt": "Berechne $\\lambda_M$ in nm für $\\lambda = 600\\,\\mathrm{nm}$ und $n = 1{,}5$."
+   }
+  }
+ ],
+ "next": [
+  {
+   "heading": "Jeder Punkt ein Sender",
+   "narration": [
+    "Eine gerade Welle rollt heran. Du stellst dir vor: Jeder Punkt der Front wirft einen kleinen Stein ins Wasser.",
+    "Jeder Stein erzeugt einen Kreis. Nach kurzer Zeit legst du ein Lineal so, dass es alle Kreise berührt. Das ist die **neue Front**, die **Einhüllende** aller Kreise."
+   ],
+   "challenge": {
+    "prompt": "Wie heisst die Linie, die alle Elementarwellen berührt?"
+   }
+  },
+  {
+   "heading": "Die Idee von Huygens",
+   "narration": [
+    "So dachte Christiaan **Huygens** im 17. Jahrhundert: Jeder Punkt, den eine Welle erreicht, sendet selbst eine kleine Welle aus, die **Elementarwelle**. Alle zusammen ergeben die neue Front. Das gilt für Wasser und Schall, aber auch für Licht.",
+    "Senkrecht auf der Front steht die **Wellennormale**. Sie zeigt, wohin die Welle läuft."
+   ],
+   "challenge": {
+    "prompt": "Eine gerade Wellenfront liegt genau in Nord-Süd-Richtung. Wohin kann die Welle laufen?"
+   }
+  },
+  {
+   "heading": "Fresnel ergänzt",
+   "narration": [
+    "Rund 130 Jahre später ergänzte Augustin Jean **Fresnel** das Prinzip: Er nahm die **Interferenz** dazu. Die Elementarwellen überlagern sich und können sich verstärken oder auslöschen."
+   ],
+   "challenge": {
+    "prompt": "Was lässt sich erst mit Fresnels Ergänzung erklären?"
+   }
+  },
+  {
+   "heading": "Die Mauer",
+   "narration": [
+    "Die Welle trifft schräg auf die Mauer. Die Mauer wird nicht überall gleichzeitig getroffen.",
+    "Wo die Front zuerst ankommt, hat der Kreis am längsten Zeit zu wachsen. Spätere Treffpunkte haben kleinere Kreise. Alle Kreise wachsen gleich schnell, weil das Medium dasselbe bleibt.",
+    "Jeder Kreis hat den Radius $c\\cdot t$. Der Radius ist also **proportional zur Zeit**, die seit dem Auftreffen verging. Deshalb werden die Kreise entlang der Mauer gleichmässig kleiner, und ihre gemeinsame Tangente ist eine Gerade."
+   ],
+   "challenge": {
+    "prompt": "Ein Punkt der Mauer wurde vor $2$ s getroffen, ein anderer vor $1$ s. Was gilt für ihre Kreise?"
+   }
+  },
+  {
+   "heading": "Gleicher Winkel zurück",
+   "narration": [
+    "Das **Lot** ist die Senkrechte auf der Mauer. Gleiches Tempo vorher und nachher heisst: Einfallendes und reflektiertes Dreieck sind deckungsgleich. Darum ist der **Reflexionswinkel** gleich dem Einfallswinkel, $\\alpha' = \\alpha$."
+   ],
+   "challenge": {
+    "prompt": "Die Welle trifft unter $40^\\circ$ zum Lot auf die Mauer. Unter welchem Winkel zum Lot läuft sie zurück?"
+   }
+  },
+  {
+   "heading": "Abprallen auf Kästchenpapier",
+   "narration": [
+    "In Kästchen ist es noch einfacher. Liegt die Mauer waagrecht, bleibt der waagrechte Teil gleich, **der senkrechte dreht um**. Kommt die Welle mit $3$ nach rechts und $2$ nach unten, läuft sie mit $3$ nach rechts und $2$ nach oben weg.",
+    "Den Winkel zum Lot gibt der **Tangens**, Gegenkathete durch Ankathete: $\\tan\\alpha = \\frac32$. Zurück zum Winkel führt die Umkehrtaste $\\tan^{-1}$, Taschenrechner auf Grad: $\\alpha \\approx 56{,}3^\\circ$. Das Lot steht senkrecht, darum steht die $2$ unten."
+   ],
+   "challenge": {
+    "prompt": "Jetzt steht die Mauer senkrecht. Die Welle kommt mit $3$ nach rechts und $2$ nach unten. Wie läuft sie weg?"
+   }
+  },
+  {
+   "heading": "Die flache Zone",
+   "narration": [
+    "Neben der Mauer läuft die Welle in flaches Wasser. Dort sind Wasserwellen langsamer.",
+    "Die Kreise im flachen Wasser wachsen also langsamer. In der Zeit $t$ läuft die Front im tiefen Wasser $L_1 = c_1 t$, die Elementarwelle im flachen Wasser nur $L_2 = c_2 t$. Die Tangente knickt ab: **Brechung**. Die neue Front liegt flacher an der Grenze als die alte.",
+    "Die Frequenz ist in beiden Zonen gleich, denn es kommen gleich viele Berge pro Sekunde an. Brechung entsteht allein, weil die **Ausbreitungsgeschwindigkeit** eine andere ist."
+   ],
+   "challenge": {
+    "prompt": "Die Welle läuft ins langsamere Medium. Wie verändert sich der Winkel zum Lot?"
+   }
+  },
+  {
+   "heading": "Das Dreieck im Sand",
+   "narration": [
+    "Du zeichnest die Brechung in den Sand. Die Front trifft zuerst in A auf die Grenze, später am anderen Rand in B′. Die Strecke $|AB'|$ auf der Grenze gehört zu zwei rechtwinkligen Dreiecken. Sie ist für beide die **Hypotenuse**.",
+    "Im ersten Dreieck liegt der Laufweg $L_1$ dem Winkel $\\delta_1$ gegenüber, im zweiten $L_2$ dem Winkel $\\delta_2$. Also gilt $\\sin\\delta_1 = \\frac{L_1}{|AB'|}$ und $\\sin\\delta_2 = \\frac{L_2}{|AB'|}$."
+   ],
+   "challenge": {
+    "prompt": "In einer Zeichnung ist $L_1 = 0{,}6$ m und $|AB'| = 1{,}2$ m. Wie gross ist $\\sin\\delta_1$?"
+   }
+  },
+  {
+   "heading": "Vom Sinus zum Winkel",
+   "narration": [
+    "Beispiel: $L_1 = 0{,}4\\,\\mathrm{m}$, $L_2 = 0{,}3\\,\\mathrm{m}$, $|AB'| = 0{,}6\\,\\mathrm{m}$. Dann ist $\\sin\\delta_2 = 0{,}3/0{,}6 = 0{,}5$, also $\\delta_2 = 30^\\circ$.",
+    "Vom Sinuswert zum Winkel kommst du mit der Umkehrtaste $\\sin^{-1}$, auch **Arkussinus** genannt. Stell den Taschenrechner auf Grad (DEG): $\\sin^{-1}(0{,}5) = 30^\\circ$."
+   ],
+   "challenge": {
+    "prompt": "Wie gross ist in diesem Beispiel der andere Winkel, $\\delta_1$?"
+   }
+  },
+  {
+   "heading": "Das Brechungsgesetz",
+   "narration": [
+    "Teilst du die beiden Sinus, kürzt sich die Hypotenuse weg: $\\frac{\\sin\\delta_1}{\\sin\\delta_2} = \\frac{L_1}{L_2} = \\frac{c_1 t}{c_2 t} = \\frac{c_1}{c_2}$. Das ist das **Brechungsgesetz**, hergeleitet nur mit Kreisen."
+   ],
+   "challenge": {
+    "prompt": "In einer anderen Zeichnung ist $L_1 = L_2$. Was heisst das?"
+   }
+  },
+  {
+   "heading": "Nachrechnen",
+   "narration": [
+    "Du misst: Im tiefen Wasser ist die Welle doppelt so schnell wie im flachen, also $\\frac{c_1}{c_2} = 2$.",
+    "Aufgelöst: $\\sin\\delta_2 = \\frac{c_2}{c_1}\\sin\\delta_1$. Achtung: Das Verhältnis gilt für die Sinuswerte, nicht für die Winkel selbst.",
+    "Beispiel: Bei $\\delta_1 = 90^\\circ$ wäre $\\sin\\delta_2 = \\frac{1}{2}$, also $\\delta_2 = 30^\\circ$. Jetzt fällt die Welle unter $\\delta_1 = 30^\\circ$ ein."
+   ],
+   "challenge": {
+    "prompt": "Berechne $\\delta_2$ in Grad für $\\delta_1 = 30^\\circ$ und $\\frac{c_1}{c_2} = 2$."
+   }
+  },
+  {
+   "heading": "Licht statt Wasser",
+   "narration": [
+    "Am Abend leuchtest du mit einem Laser in ein Glas. Für Licht schreibt man das Gesetz mit Brechzahlen: $n_1 \\sin\\delta_1 = n_2 \\sin\\delta_2$.",
+    "Die **Brechzahl** $n$ sagt, wievielmal langsamer das Licht im Stoff ist als im Vakuum: $n = c/c_M$. Luft hat fast genau $n = 1$. Für Luft und Glas bleibt darum $\\sin\\delta_{Luft} = n_{Glas}\\cdot\\sin\\delta_{Glas}$."
+   ],
+   "challenge": {
+    "prompt": "Eis hat $n = 1{,}31$, ein Glas $n = 1{,}5$. Wo läuft das Licht schneller?"
+   }
+  },
+  {
+   "heading": "Dasselbe Gesetz wie beim Wasser",
+   "narration": [
+    "Es ist dasselbe Gesetz wie beim Wasser. Im Stoff ist $c_1 = \\frac{c}{n_1}$ und $c_2 = \\frac{c}{n_2}$. Setz das ein, dann kürzt sich $c$: $\\frac{\\sin\\delta_1}{\\sin\\delta_2} = \\frac{c_1}{c_2} = \\frac{n_2}{n_1}$. **Über Kreuz multipliziert**: $n_1\\sin\\delta_1 = n_2\\sin\\delta_2$."
+   ],
+   "challenge": {
+    "prompt": "Licht kommt aus Luft ($n_1 = 1$). Du misst $\\frac{\\sin\\delta_1}{\\sin\\delta_2} = 1{,}5$. Welche Brechzahl hat der Stoff?"
+   }
+  },
+  {
+   "heading": "Den Winkel ausrechnen",
+   "narration": [
+    "Suchst du den Winkel, löst du **zuerst nach dem Sinus** auf: $\\sin\\delta_2 = \\frac{n_1\\sin\\delta_1}{n_2}$. Beispiel Luft nach Eis ($n_2 = 1{,}31$) unter $50^\\circ$: $\\frac{0{,}766}{1{,}31} \\approx 0{,}585$. Dann $\\sin^{-1}$: $\\delta_2 \\approx 35{,}8^\\circ$.",
+    "Beispiel: Fällt Licht unter $60^\\circ$ ein und läuft im Glas unter $35^\\circ$, dann ist $n_{Glas} = \\frac{\\sin 60^\\circ}{\\sin 35^\\circ} \\approx 1{,}51$."
+   ],
+   "challenge": {
+    "prompt": "Licht fällt aus Luft ($n_1 = 1$) unter $45^\\circ$ auf Wasser mit $n_2 = 1{,}33$. Berechne den Brechungswinkel in Grad."
+   }
+  },
+  {
+   "heading": "Aus dem Glas heraus",
+   "narration": [
+    "Jetzt leuchtest du umgekehrt, aus dem Glas in die Luft. Das Licht wird schneller, der Strahl knickt **vom Lot weg**. Ins langsamere Medium knickt er zum Lot hin.",
+    "Beispiel mit Wasser: $n_1 = 1{,}33$, $\\delta_1 = 40^\\circ$. Dann ist $\\sin\\delta_2 = 1{,}33\\cdot\\sin 40^\\circ \\approx 0{,}855$, also $\\delta_2 \\approx 58{,}8^\\circ$."
+   ],
+   "challenge": {
+    "prompt": "Licht trifft im Wasser unter $20^\\circ$ zum Lot auf die Grenze zur Luft. Unter welchem Winkel läuft es in der Luft weiter?"
+   }
+  },
+  {
+   "heading": "Der Grenzwinkel",
+   "narration": [
+    "Drehst du weiter, läuft der Strahl irgendwann flach an der Grenze entlang: $\\delta_2 = 90^\\circ$. Der Einfallswinkel dazu heisst **Grenzwinkel** $\\delta_g$. Aus $n_1\\sin\\delta_g = n_2\\sin 90^\\circ$ folgt $\\sin\\delta_g = \\frac{n_2}{n_1}$.",
+    "Beispiel Diamant gegen Luft: $\\sin\\delta_g = \\frac{1}{2{,}4} \\approx 0{,}417$, also $\\delta_g \\approx 24{,}6^\\circ$."
+   ],
+   "challenge": {
+    "prompt": "Ein Stoff hat eine kleinere Brechzahl als Diamant. Was gilt für seinen Grenzwinkel gegen Luft?"
+   }
+  },
+  {
+   "heading": "Totalreflexion",
+   "narration": [
+    "Über dem Grenzwinkel müsste $\\sin\\delta_2$ grösser als 1 sein. Das geht nicht. Alles Licht bleibt drin: **Totalreflexion**. Sie gibt es nur, wenn das Licht aus dem Stoff mit der grösseren Brechzahl kommt.",
+    "Prüfe bei solchen Aufgaben immer zuerst, ob der Einfallswinkel unter dem Grenzwinkel liegt. Dann wird noch normal gebrochen."
+   ],
+   "challenge": {
+    "prompt": "Licht läuft aus Luft auf Wasser. Bei welchem Winkel gibt es Totalreflexion?"
+   }
+  },
+  {
+   "heading": "Farbe und Wellenlänge",
+   "narration": [
+    "Der Laser hat in Luft $\\lambda = 600\\,\\mathrm{nm}$. Im Glas schwingt das Licht gleich oft pro Sekunde: Die Frequenz bleibt.",
+    "Weil das Licht langsamer ist, werden die Wellenberge enger. Es gilt $\\lambda_M = \\frac{\\lambda}{n}$. Bei $n = 1{,}2$ wären es $500\\,\\mathrm{nm}$.",
+    "Grössere Brechzahl heisst also: langsameres Licht und kleinere Wellenlänge."
+   ],
+   "challenge": {
+    "prompt": "Berechne $\\lambda_M$ in nm für $\\lambda = 600\\,\\mathrm{nm}$ und $n = 1{,}5$."
+   }
+  }
+ ]
+}
