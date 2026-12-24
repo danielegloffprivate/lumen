@@ -1,5 +1,6 @@
 // The clock of a trial exam. A tap changes how it looks: minutes left, a bar without numbers, hidden.
 // It never blocks anything: when the time is over it says so once and counts on.
+// It stands still while you are away: another screen, another app, the phone locked.
 import { h } from '../core/ui.js';
 
 const LOOKS = ['time', 'bar', 'off'], KEY = 'lumen-exam-clock';
@@ -10,10 +11,19 @@ const read = () => { try { return localStorage.getItem(KEY); } catch { return nu
  * @param limit  minutes; 0 = no limit, the clock only counts
  * @param told   names of the notices already shown (kept in the draft)
  * @param where  () => a sentence that says where you are
+ * @param away   () => called when the clock stops because you left: save it
  */
-export function examClock({ used = 0, limit = 0, told = [], where = () => '' }) {
-  const from = Date.now();
-  const time = () => used + Date.now() - from;
+export function examClock({ used = 0, limit = 0, told = [], where = () => '', away = () => {} }) {
+  let from = document.hidden ? 0 : Date.now(), lock = null, stopped = false; // from: 0 = standing still
+  const time = () => used + (from ? Date.now() - from : 0);
+  // The screen stays on while the clock runs, so that working on paper doesn't lock the phone and stop the clock.
+  async function stayOn() {
+    if (!limit || document.hidden || stopped) return;
+    try { const l = await navigator.wakeLock?.request('screen'); if (stopped) l?.release(); else lock = l; } catch { /* low battery or an old phone */ }
+  }
+  const seen = () => {
+    if (document.hidden) { used = time(); from = 0; away(); } else { from ||= Date.now(); paint(); stayOn(); }
+  };
   let look = LOOKS.includes(read()) ? read() : 'time';
   const el = h('button', { class: 'btn exam-count num', onclick: () => {
     look = LOOKS[(LOOKS.indexOf(look) + 1) % LOOKS.length];
@@ -45,10 +55,12 @@ export function examClock({ used = 0, limit = 0, told = [], where = () => '' }) 
   }
   paint();
   const timer = setInterval(paint, 1000);
+  document.addEventListener('visibilitychange', seen);
+  stayOn();
   return {
     el, note, used: time,
     /** On to the next task: a notice you had time to read goes away. */
     quiet: () => { if (Date.now() - shown > 5000) note.textContent = ''; paint(); },
-    stop: () => clearInterval(timer),
+    stop: () => { stopped = true; clearInterval(timer); document.removeEventListener('visibilitychange', seen); lock?.release().catch(() => {}); },
   };
 }

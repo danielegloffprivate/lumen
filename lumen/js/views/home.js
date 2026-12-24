@@ -120,14 +120,14 @@ function greeting() {
 
 // Mira's map: contour lines around the summit. The trail lights up as today's episode fills.
 function expeditionMap() {
-  const rings = Array.from({ length: 9 }, (_, k) => {
+  const rings = Array.from({ length: 14 }, (_, k) => { // the outer ones only show where the map is wider than high
     const r = 16 + k * 21;
     const pts = Array.from({ length: 72 }, (_, i) => {
       const a = (i / 72) * Math.PI * 2;
-      const w = 1 + (k / 9) * (0.16 * Math.sin(2 * a + 0.6 + k * 0.12) + 0.1 * Math.sin(3 * a - 1 + k * 0.2) + 0.05 * Math.sin(5 * a + k * 0.35));
+      const w = 1 + (Math.min(k, 9) / 9) * (0.16 * Math.sin(2 * a + 0.6 + k * 0.12) + 0.1 * Math.sin(3 * a - 1 + k * 0.2) + 0.05 * Math.sin(5 * a + k * 0.35));
       return `${(212 + r * w * 1.12 * Math.cos(a)).toFixed(1)} ${(112 + r * w * Math.sin(a)).toFixed(1)}`;
     });
-    return `<path d="M${pts.join('L')}Z" opacity="${(0.95 - k * 0.085).toFixed(2)}"/>`;
+    return `<path d="M${pts.join('L')}Z" opacity="${Math.max(0.2, 0.95 - k * 0.085).toFixed(2)}"/>`;
   }).join('');
   const trail = 'M28 292C70 286 62 236 104 232S150 262 172 222 128 172 168 160 214 158 212 112';
   const el = h('div', { class: 'map', 'aria-hidden': 'true' });

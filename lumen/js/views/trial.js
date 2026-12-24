@@ -2,7 +2,7 @@
 // answers and give yourself points, or let Claude grade (online). Everything but Claude's grading works offline.
 // Answers, points and the clock are saved while you type (draft 'trial:<id>'), also during the correction.
 import { h, rich, toast, setTitle } from '../core/ui.js';
-import { getTrial, saveTrial, getSettings, logActivity, dayKey } from '../core/store.js';
+import { getTrial, saveTrial, getSettings, logActivity } from '../core/store.js';
 import { db } from '../core/db.js';
 import { loadMatura, subjectState, swissGrade } from '../matura/model.js';
 import { gradeAnswer } from '../matura/ai.js';
@@ -38,7 +38,7 @@ export default async function trialView(root, { id }) {
   const guide = (q) => Math.max(1, Math.round((q.points / maxPts) * limit)); // minutes a task deserves by its points
 
   // used = exam time on the clock, ms = study time not yet in the log, at = task in view (qs.length = overview).
-  const fresh = () => ({ answers: qs.map(() => ''), grades: qs.map(() => null), at: 0, phase: 'write', used: 0, timed: !!limit, told: [], ms: 0, seen: Date.now(), done: [] });
+  const fresh = () => ({ answers: qs.map(() => ''), grades: qs.map(() => null), at: 0, phase: 'write', used: 0, timed: !!limit, told: [], ms: 0, done: [] });
   const kept = draft?.answers?.length === qs.length;
   let state = kept ? draft : fresh();
   let timer = null, saver = null, clock = null, leaving = null;
@@ -51,7 +51,7 @@ export default async function trialView(root, { id }) {
   function begin() {
     if (saver) return;
     timer = activeTimer(state.ms);
-    saver = autosave(key, () => ({ ...state, ms: timer.ms(), used: clock ? clock.used() : state.used, seen: Date.now() }));
+    saver = autosave(key, () => ({ ...state, ms: timer.ms(), used: clock ? clock.used() : state.used }));
     alarm.replaceChildren(saver.note);
   }
   const blank = (k) => !String(state.answers[k]).trim();
@@ -72,18 +72,15 @@ export default async function trialView(root, { id }) {
       h('h1', { lang }, trial.title),
       h('p', { class: 'muted' }, `${qs.length} tasks · ${points(maxPts)}${limit ? ` · ${limit} minutes` : ''}`),
       h('p', { class: 'muted' }, 'A Probeprüfung is made from a real past exam. Answer on screen, or on paper with the key points here. After handing in, you compare your answers with model answers.'),
-      h('p', { class: 'muted' }, `Everything you write is saved at once.${limit ? ' The clock runs on when you leave, like in the real exam.' : ''}`),
+      h('p', { class: 'muted' }, `Everything you write is saved at once.${limit ? ' The clock pauses when you leave.' : ''}`),
       limit ? h('label', { class: 'exam-switch' }, h('span', { class: 'grow' }, `Exam clock, ${limit} minutes`), timed) : null,
       trial.hasFile ? h('button', { class: 'btn block', onclick: () => openPdf(0) }, 'Open the original paper (for figures)') : null,
       h('button', { class: 'btn primary block', onclick: () => { begin(); write(); saver.now(); } }, 'Start')));
   }
 
   function resume() {
-    // The clock ran on while Lumen was closed. After a night it would say nothing any more, so then it stood still.
-    const sameDay = dayKey(new Date(state.seen)) === dayKey();
-    if (sameDay) state.used += Date.now() - state.seen;
     const left = limit - Math.floor(state.used / 60000);
-    const time = !state.timed ? '' : left > 0 ? ` ${left} minutes left${sameDay ? ', the clock ran on' : ''}.` : ' The time is over, but you can still finish.';
+    const time = !state.timed ? '' : left > 0 ? ` ${left} minutes left, the clock was paused.` : ' The time is over, but you can still finish.';
     stage.replaceChildren(comeBack({
       title: 'Your trial exam is waiting', where: state.at < qs.length ? `task ${qs[state.at].number}` : 'overview',
       note: `${answered()} of ${qs.length} tasks answered, everything is saved.${time}`,
@@ -95,7 +92,7 @@ export default async function trialView(root, { id }) {
 
   /* ---------------- writing ---------------- */
   function write() {
-    clock = examClock({ used: state.used, limit: state.timed ? limit : 0, told: state.told, where: () => `You are at task ${Math.min(state.at + 1, qs.length)} of ${qs.length}.` });
+    clock = examClock({ used: state.used, limit: state.timed ? limit : 0, told: state.told, away: () => saver.now(), where: () => `You are at task ${Math.min(state.at + 1, qs.length)} of ${qs.length}.` });
     clockSlot.replaceChildren(clock.el);
     alarm.append(clock.note);
     show(state.at);
@@ -103,9 +100,9 @@ export default async function trialView(root, { id }) {
 
   // Thinking and writing on paper leave the screen untouched: up to the guide time of a task counts as study time all the same.
   function watchTask(q) {
-    const from = Date.now(), active = timer.ms();
+    const from = clock.used(), active = timer.ms();
     return () => {
-      const extra = Math.min(Date.now() - from, (limit ? guide(q) : 5) * 60000) - (timer.ms() - active);
+      const extra = Math.min((clock?.used() ?? from) - from, (limit ? guide(q) : 5) * 60000) - (timer.ms() - active);
       if (extra > 0) { const sum = timer.ms() + extra; timer.stop(); timer = activeTimer(sum); }
       leaving = null;
     };
