@@ -7,6 +7,7 @@
 // due there (questions that come back, the end of a leg or of the day): then it hands over to #/mega.
 import { icon } from '../core/icons.js';
 import { h, rich, toast } from '../core/ui.js';
+import { reveal as scrollTo } from '../core/motion.js';
 import { getBlock, getProgress, updateProgress, logActivity, dayKey } from '../core/store.js';
 import { goBack, query, render } from '../core/router.js';
 import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
@@ -149,8 +150,7 @@ export default async function storyView(root, { id }) {
       save(); setProgress();
       if (d.shown >= parts.length) { more.remove(); end(); }
       focusOn(next);
-      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      next.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
+      scrollTo(next, 'start');
     } }, 'Read on');
     d.shown = Math.min(d.shown, parts.length);
     for (let k = 0; k < d.shown; k++) body.append(part(k));

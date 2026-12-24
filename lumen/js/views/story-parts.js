@@ -1,5 +1,6 @@
 // The building blocks of the story screen (story.js): introduction, text in steps, key words, progress, the pick-then-check question.
 import { icon } from '../core/icons.js';
+import { reveal as scrollTo } from '../core/motion.js';
 import { h, rich, feedback, shuffleOptions, vibrate } from '../core/ui.js';
 import { openLayer } from '../core/layers.js';
 import { tex } from '../math/render.js';
@@ -152,7 +153,7 @@ export function pickCard(q, { kicker, note, lang, retry = false, wrong = [], nex
 
 /** Scrolls just enough that it can be seen, clear of the edge. */
 export function reveal(el) {
-  requestAnimationFrame(() => el.scrollIntoView?.({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+  requestAnimationFrame(() => scrollTo(el, 'nearest'));
 }
 
 /* ---------------- the introduction ---------------- */

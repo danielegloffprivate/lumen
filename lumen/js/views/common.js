@@ -12,8 +12,8 @@ const ICONS = { pdf: 'file', url: 'link', text: 'text', import: 'file' };
 /** A card that opens one original source (works offline for stored files). */
 export function sourceButton(topic, src, location) {
   src = src || {};
-  const label = h('div', { class: 'grow', style: { minWidth: 0 } },
-    h('div', { style: { fontWeight: 600, overflow: 'hidden', textOverflow: 'ellipsis' } }, src.name || 'Source material'),
+  const label = h('div', { class: 'grow' },
+    h('div', { class: 'strong wrap-words' }, src.name || 'Source material'),
     location ? h('div', { class: 'small muted' }, location) : null);
   const kind = h('div', { class: 'emoji' }, icon(ICONS[src.kind] || 'file'));
   const row = (arrow) => h('div', { class: 'row' }, kind, label, arrow ? h('span', { class: 'faint' }, icon('external', 18)) : null);
@@ -23,7 +23,7 @@ export function sourceButton(topic, src, location) {
   }
   if (src.hasFile) {
     return h('button', {
-      class: 'card link', style: { width: '100%', textAlign: 'left' },
+      class: 'card link full',
       onclick: async () => {
         const f = await getSourceFile(topic.id, src.id);
         if (!f) return toast('The source file is no longer stored.', 'bad');

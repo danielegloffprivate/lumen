@@ -15,7 +15,7 @@ export default async function topicView(root, { id }) {
   const P = (b) => prog.get(b.id) || { storyStep: 0 };
 
   const menu = h('details', { class: 'more' },
-    h('summary', { class: 'iconbtn', style: { listStyle: 'none' }, 'aria-label': 'More' }, icon('more', 20)),
+    h('summary', { class: 'iconbtn', 'aria-label': 'More' }, icon('more', 20)),
     h('div', { class: 'more-menu' },
       h('button', { class: 'btn ghost block', onclick: () => download(`${slug(topic.title)}.lumen.json`, topicToPack(topic, blocks)) }, 'Export / share pack'),
       h('button', {
@@ -45,9 +45,9 @@ export default async function topicView(root, { id }) {
   const done = blocks.filter((b) => blockDone(P(b), b)).length;
   const pct = blocks.length ? blocks.reduce((s, b) => s + blockPct(P(b), b), 0) / blocks.length : 0;
   root.append(h('div', { class: 'card hero fade-in' },
-    h('div', { class: 'row', style: { alignItems: 'flex-start' } },
+    h('div', { class: 'row top' },
       h('div', { class: 'grow' }, paragraphs(topic.summary, 'prose muted'))),
-    h('div', { class: 'row spread small muted', style: { margin: '.4rem 0 .5rem' } }, h('span', null, `${done} / ${blocks.length} blocks complete`), h('span', null, `${Math.round(pct * 100)}%`)),
+    h('div', { class: 'row spread small muted mt2' }, h('span', null, `${done} / ${blocks.length} blocks complete`), h('span', null, `${Math.round(pct * 100)}%`)),
     bar(pct, pct >= 1 ? 'good' : '')));
 
   // One gold button: the next open block's next step, else the topic exam, else the next topic.
@@ -61,10 +61,10 @@ export default async function topicView(root, { id }) {
 
   // Made from web sources for one Lernziel: say so plainly.
   if (topic.found) {
-    root.append(h('div', { class: 'card small', style: { marginTop: '.75rem' } },
+    root.append(h('div', { class: 'card small mt3' },
       h('b', null, 'Ready-made blocks'),
-      h('div', { class: 'muted', style: { marginTop: '.25rem' } }, 'Made only from web sources found for one Lernziel. They are listed below. You can switch these blocks off in the subject’s Lernziele tab.'),
-      h('a', { href: `#/subject/${topic.found.slot}?tab=lernziele`, style: { display: 'inline-block', marginTop: '.4rem' } }, 'Lernziele')));
+      h('div', { class: 'muted mt1' }, 'Made only from web sources found for one Lernziel. They are listed below. You can switch these blocks off in the subject’s Lernziele tab.'),
+      h('a', { href: `#/subject/${topic.found.slot}?tab=lernziele` }, 'Lernziele')));
   }
 
   for (const g of topic.groups) {
@@ -75,9 +75,9 @@ export default async function topicView(root, { id }) {
       const p = P(b), st = blockStatus(p, b);
       sec.append(h('a', { class: 'card link fade-in', href: `#/lb/${b.id}` },
         h('div', { class: 'row' },
-          h('div', { class: 'grow', style: { minWidth: 0 } },
+          h('div', { class: 'grow' },
             h('div', { class: 'row spread' }, h('h3', null, b.title), h('span', { class: `chip ${st.cls}` }, st.label)),
-            h('div', { style: { marginTop: '.55rem' } }, bar(blockPct(p, b), blockDone(p, b) ? 'good' : ''))))));
+            h('div', { class: 'mt2' }, bar(blockPct(p, b), blockDone(p, b) ? 'good' : ''))))));
     }
     root.append(sec);
   }
