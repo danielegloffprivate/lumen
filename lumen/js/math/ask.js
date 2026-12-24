@@ -28,7 +28,7 @@ export function askText(ask) {
   if (ask?.fixed && ask.places == null) return '';
   if (ask?.sig) return `${ask.sig} significant figures`;
   if (ask?.places != null) return ask.places === 0 ? 'Round to a whole number' : `Round to ${ask.places} ${ask.places === 1 ? 'decimal' : 'decimals'}`;
-  return 'If you round: at least 3 significant figures';
+  return `If you round: at least ${ask?.factor ? 4 : 3} significant figures`; // of a factor such as 1.035, the part behind the 1 counts
 }
 
 /** The stored result is `round(E, k)`: E is the exact one. null when nothing is rounded. */
@@ -42,9 +42,16 @@ export function unrounded(expr) {
   return cut < 0 ? { expr: m[1], places: '0' } : { expr: m[1].slice(0, cut), places: m[1].slice(cut + 1) };
 }
 
+/** "Zerlege $x^2 - 1$", "Berechne $(…) : (…)$": the expressions of the question. The same function, but not a result. */
+function askedForms(text) {
+  const math = [...text.matchAll(/\$([^$]+)\$/g)].map((m) => m[1].split('=').at(-1));
+  return math.filter((s) => /\) *: *\(/.test(s) || /\b(?:Zerlege|Faktorisiere|Vereinfache|Klammere|Multipliziere|factori[sz]e|simplify|expand)\b/i.test(text))
+    .map((s) => s.replace(/\\(?:left|right|[,;! ])/g, '').replace(/\\cdot/g, '*').replace(/\\d?frac\{([^{}]*)\}\{([^{}]*)\}/g, '($1)/($2)').replace(/\\([a-z]+)/g, '$1'));
+}
+
 /** Everything the checker needs to know from the words of a question. */
 export function detailsOf({ kind = 'number', label = '', display = '', text = '', rule = '', exact = null, places = null }) {
-  if (kind === 'expression') return { plusC: /\bF\b|\\int/.test(label) || /Stammfunktion|unbestimmte|antiderivative|primitive/i.test(text) };
+  if (kind === 'expression') return { asked: askedForms(text), plusC: /\bF\b|\\int/.test(label) || /Stammfunktion|unbestimmte|antiderivative|primitive/i.test(text) };
   let ask = askOf(label) || askOf(text) || askOf(rule);
   if (places != null) ask = { ...(ask || {}), places: ask?.sig ? undefined : places, fixed: true };
   if (exact != null) ask = { ...(ask || {}), exact };

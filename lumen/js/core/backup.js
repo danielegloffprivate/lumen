@@ -104,7 +104,7 @@ export async function restore(data, { journey = 'merge' } = {}) {
       todo.push([store, row]);
     }
   }
-  const strip = ({ _dirty, _mtime, epoch: _, blob, ...rest }) => JSON.stringify(rest);
+  const strip = ({ _dirty, _mtime, _base, epoch: _, blob, ...rest }) => JSON.stringify(rest);
   /** One record of the backup together with the one that is here. */
   const combine = (store, local, row) => {
     if (!local) return row;
@@ -120,7 +120,7 @@ export async function restore(data, { journey = 'merge' } = {}) {
       let next;
       try { next = combine(store, local, row); } catch (e) { console.warn('backup: record skipped', store, e); broken++; return; }
       if (local && strip(next) === strip(local)) return;
-      const { _dirty, _mtime, ...rec } = next;
+      const { _dirty, _mtime, _base, ...rec } = next;
       if (epoch && (store === 'trials' || inJourney(store, row))) {
         if (rec.key === 'journey') rec.value = { ...rec.value, epoch };
         else rec.epoch = epoch;

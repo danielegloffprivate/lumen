@@ -4,7 +4,7 @@
 import { h, vibrate } from './ui.js';
 import { icon } from './icons.js';
 import { openLayer } from './layers.js';
-import { getBlock, getTrial } from './store.js';
+import { getBlock, getBlocks, getTrial } from './store.js';
 import { parse, evaluate } from '../math/expr.js';
 
 const HISTORY = 'lumen-calc', MODE = 'lumen-calc-rad';
@@ -197,9 +197,10 @@ const NO_SUMS = /^(flashcards|match|order|cloze|truefalse|explain)$/;
 async function calculates(hash) {
   const [, view, a, b] = hash.split('?')[0].split('/');
   if (view === 'trial') return (await getTrial(a))?.questions?.some((q) => /\$|berechne|rechne|\bbestimme/i.test(JSON.stringify(q)));
-  const id = view === 'exam' ? (a === 'lb' ? b : null) : view === 'story' || (view === 'play' && !NO_SUMS.test(b)) ? a : null;
-  const math = id && (await getBlock(decodeURIComponent(id)))?.math;
-  return !!(math && (math.formulas?.length || math.templates?.length || math.workedExamples?.length));
+  const works = ({ math } = {}) => !!(math && (math.formulas?.length || math.templates?.length || math.workedExamples?.length));
+  if (view === 'exam' && a === 'topic') return (await getBlocks(decodeURIComponent(b))).some(works);
+  const id = view === 'exam' ? b : view === 'story' || (view === 'play' && !NO_SUMS.test(b)) ? a : null;
+  return works(id && await getBlock(decodeURIComponent(id)) || {});
 }
 export function setupCalculator() {
   let wanted = false, planned = 0;
