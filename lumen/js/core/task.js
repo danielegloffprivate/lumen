@@ -55,6 +55,9 @@ function resultTex(t) {
   return `$${isGerman(t.prompt + t.explain) ? localDecimals(out, true) : out}$`;
 }
 
+/** The right answer of a typed task, as text. */
+export const answerOf = (t) => (t.type === 'gap' ? t.answers[0] : resultTex(t));
+
 /** Marks an option after the answer; the hidden words say the same as the tick and the cross. */
 export function markOption(btn, state) { // 'right' | 'wrong'
   btn.classList.add(...(state === 'wrong' ? ['wrong', 'shake'] : [state]));

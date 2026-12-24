@@ -61,7 +61,7 @@
 /* ==== 2. Ground rules ==== */
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; background: var(--bg); color: var(--text); }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overscroll-behavior-y: none; } /* pulling down must not reload the page */
 body {
   font: var(--w-normal) 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
   -webkit-font-smoothing: antialiased; min-height: 100dvh; overflow-wrap: break-word;
@@ -776,7 +776,8 @@ h2.exam-focus { line-height: 1.4; }
 .exam-answer > .icon { margin-top: 2px; }
 .exam-answer.good > .icon { color: var(--good); }
 .exam-answer.bad > .icon { color: var(--bad); }
-.exam-part { display: flex; align-items: center; gap: var(--s1); }
+.exam-part { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--s1); }
+.exam-part > .slip { flex: 0 0 100%; }
 /* ===== end: exams ===== */
 
 /* ===== new: data ===== */

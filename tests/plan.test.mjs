@@ -122,3 +122,23 @@ test('after the first exam part, its work leaves the day at once', async () => {
   if (kept) await db.put('kv', kept);
   at(NOW);
 });
+
+test('a wrong calculation in a failed exam is asked again the next day, before the next try', async (t) => {
+  t.after(() => at(NOW));
+  await emptyDevice(); await student(['chemie']);
+  const drafts = await app('core/drafts.js'), id = 'rm-chemie-chemie-01-1';
+  const planned = async () => (await context()).plan.subjects.find((s) => s.subject.optionId === 'chemie').next;
+  const { handsOnFor } = await app('core/registry.js');
+  const plays = Object.fromEntries(handsOnFor(await db.get('blocks', id), await store.getProgress(id)).map((g) => [g.id, 1]));
+  await store.updateProgress(id, (p) => { p.storyDone = true; p.storyStep = 99; p.plays = plays; p.examPassed = false; p.lastPlayed = Date.now(); });
+  await store.logActivity({ type: 'exam', ms: 6e5, score: 9, max: 19, passed: false, blockId: id, topicId: 'rm-chemie-chemie-01' });
+  await drafts.rememberKinds(id, ['t1', 't2']);
+  await drafts.rememberKinds(id, ['t2']);
+  assert.deepEqual(await drafts.missedKinds(id), ['t1', 't2']);
+  assert.notEqual((await planned()).block.id, id, 'not again on the same day');
+  at(NOW + 864e5);
+  assert.equal((await planned()).kind, 'repair');
+  await drafts.forgetKind(id, 't1');
+  await drafts.forgetKind(id, 't2');
+  assert.equal((await planned()).kind, 'exam');
+});
