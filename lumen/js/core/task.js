@@ -52,6 +52,9 @@ function resultTex(t) {
   return `$${isGerman(t.prompt + t.explain) ? localDecimals(out, true) : out}$`;
 }
 
+/** The right answer of a typed task, as text. */
+export const answerOf = (t) => (t.type === 'gap' ? t.answers[0] : resultTex(t));
+
 /** Marks an option after the answer; the hidden words say the same as the tick and the cross. */
 export function markOption(btn, state) { // 'right' | 'wrong'
   btn.classList.add(...(state === 'wrong' ? ['wrong', 'shake'] : [state]));
@@ -81,9 +84,7 @@ export function taskCard(t, { kicker, nextLabel = 'Next', lang, onNext, onAnswer
     const next = onNext ? h('button', { class: 'btn primary block', onclick: onNext }, nextLabel) : null;
     const say = (good, head) => {
       const text = [good && !own ? '' : answerText(), t.explain].filter(Boolean).join(' ');
-      const box = feedback(good, head, null);
-      if (text) box.append(h('div', { lang: tongue(t.explain || t.prompt) }, rich(text)));
-      return box;
+      return feedback(good, head, text ? h('div', { lang: tongue(t.explain || t.prompt) }, rich(text)) : null);
     };
     // Your own wording may be right too: nobody can list every synonym.
     const mine = own ? h('button', { class: 'btn ghost block small', onclick: () => {
@@ -157,7 +158,8 @@ export function taskCard(t, { kicker, nextLabel = 'Next', lang, onNext, onAnswer
   if (t.type === 'gap') {
     const [before, after = ''] = t.prompt.split('___');
     const blank = h('span', { class: 'blank' }, '?');
-    question = [rich(before), blank, rich(after)];
+    const stop = after.match(/^[.,;:!?)»]*/)[0]; // the full stop never stands alone on the next line
+    question = [rich(before), h('span', { class: 'nowrap' }, blank, stop), rich(after.slice(stop.length))];
     fillIn = () => { blank.textContent = t.answers[0]; blank.style.color = 'var(--good)'; };
   }
   return h('div', { class: 'stack fade-in' },

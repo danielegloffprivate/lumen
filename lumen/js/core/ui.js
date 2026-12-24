@@ -78,6 +78,7 @@ export function topbar(title, { back = '#/', right = null, sub = null } = {}) {
     chip ? null : right,
     back ? menuButton() : null);
 }
+
 /** Opens the sidebar (see sidebar.js). Main pages show it where other pages have "Back"; those have it on the right. */
 export const menuButton = () =>
   h('button', { class: 'iconbtn', 'aria-label': 'Open menu', 'aria-controls': 'sidebar', 'aria-expanded': 'false', 'data-menu': '' }, icon('menu'));
@@ -258,14 +259,6 @@ export function scoreRing(score, max, { pass = 0.8 } = {}) {
   };
   svg.append(circle('var(--line)', `${c} ${c}`), circle(pct >= pass ? 'var(--good)' : 'var(--accent)', `${c * pct} ${c}`));
   return h('div', { class: 'score-ring' }, svg, h('b', null, `${Math.floor(pct * 100 + 1e-9)}%`));
-}
-
-/** The buttons at the end of a round, always in this order: the next step (primary), then others, then quiet ones. */
-export function endActions(...buttons) {
-  const rank = (b) => (b.classList.contains('primary') ? 0 : b.classList.contains('ghost') ? 2 : 1);
-  const list = buttons.flat().filter(Boolean).sort((a, b) => rank(a) - rank(b));
-  list.forEach((b) => b.classList.add('block'));
-  return h('div', { class: 'end-actions' }, list);
 }
 
 export const shuffle = (arr) => {

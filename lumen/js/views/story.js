@@ -39,6 +39,7 @@ export default async function storyView(root, { id }) {
   /* ---- where you are: the draft ----
      { i, replay, intro: seen, shown: parts of the text, wrong: [options tried], solved, tasks: { list, k },
        over: its last answer is given, right, max: this scene's score, sum: { right, max } of the story, log: this scene's entry in the study log,
+       told: the expedition's words you have read,
        round: { kind: 'opening' | 'end', list, k, score, max, again: [keys] } } */
   const draftKey = `story:${id}`;
   const freshScene = () => ({ shown: 1, wrong: [], solved: false, over: false, tasks: null, right: 0, max: 0, log: null });
@@ -68,13 +69,14 @@ export default async function storyView(root, { id }) {
   const stage = h('div');
   root.append(head, stage);
   let lead = mega ? takeLead() : null; // the expedition's words, above the first thing you do
+  if (lead && d.told === lead.textContent && (d.intro || i)) lead = null; // read already, before you left
 
   function show(body, focus) {
     stage.replaceChildren(body);
     window.scrollTo({ top: 0 });
     focusOn(focus || body.querySelector('h1, h2, .section-title'));
   }
-  const takeOnce = () => { const l = lead; lead = null; return l; };
+  const takeOnce = () => { const l = lead; lead = null; if (l) d.told = l.textContent; return l; };
 
   // How much of the current scene is done: its text parts, the question, the tasks.
   function setProgress() {
@@ -294,9 +296,11 @@ export default async function storyView(root, { id }) {
     return step?.block?.id === id && /#\/story\//.test(step.href) ? { step } : { leave: true };
   }
 
+  /** While the next screen is worked out, one tap is enough. */
+  const lock = () => stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; });
   async function nextScene() {
     if (!ending) { d.solved = true; await sceneEnd(stage); } // a scene without any question
-    stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; }); // one tap is enough
+    lock();
     const end = await ending;
     ending = null;
     if (!root.isConnected) return;
@@ -344,6 +348,7 @@ export default async function storyView(root, { id }) {
     const opening = r.kind === 'opening';
     const step = async () => {
       if (r.k >= list.length) {
+        lock();
         await logActivity({ type: 'echo', ms: timer.ms(), score: r.score, max: r.max, blockId: id, topicId: lb.topicId });
         timer.reset();
         return done(r.score, r.max);
@@ -405,7 +410,7 @@ export default async function storyView(root, { id }) {
     const facts = [`${scenes.length} scenes`, d.sum.max ? `${d.sum.right} of ${d.sum.max} questions right` : ''].filter(Boolean).join(', ');
     show(h('div', { class: 'fade-in stack' },
       h('h1', { class: 'center' }, 'Story complete'),
-      h('p', { class: 'center muted num' }, `${facts}.${max ? ` Recall round: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
+      h('p', { class: 'center muted' }, `${facts}.${max ? ` Recall round: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
       lb.story.ending ? h('div', { class: 'narration muted', lang }, h('p', null, rich(lb.story.ending))) : null,
       now ? h('p', { class: 'day-line num' }, leftToday(now.left)) : null,
       mega ? megaLink() : on ? stepButton(on) : null,

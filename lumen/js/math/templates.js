@@ -14,7 +14,7 @@
 // Placeholders: {name} value · {name:+} "+ 3"/"- 3" · {name:c} coefficient (1→"", -1→"-") ·
 // {name:c+} signed coefficient ("+ ", "- 3") · {name:frac} fraction · {name:.2} 2 decimals · {=expr} computed.
 import { localDecimals, isGerman } from './decimals.js';
-import { calc, holds, fmt, parse, evaluate, toFraction, roundTo, numTex } from './expr.js';
+import { calc, holds, fmt, parse, evaluate, toFraction, roundTo, numTex, groupTex } from './expr.js';
 import { detailsOf, exactOf, splitParts, stepsOfParts, unrounded } from './ask.js';
 
 const r = (min, max, step) => {
@@ -66,7 +66,7 @@ const keyOf = (label) => /^([a-e])\)/.exec(label || '')?.[1] || '';
  */
 export function instantiate(t, given = null) {
   const de = isGerman([t.text, t.hint, ...(t.steps || [])].join(' '));
-  const show = (s) => (de ? localDecimals(s) : s);
+  const show = (s) => { const g = String(s ?? '').replace(/(?<!\\)\$[^$\n]+?(?<!\\)\$/g, groupTex); return de ? localDecimals(g) : g; };
   for (let attempt = 0; attempt < (given ? 1 : 3000); attempt++) {
     try {
       const scope = {};
@@ -141,7 +141,7 @@ export function usableTemplates(lb) {
 }
 
 /** How to show the correct answer. */
-export const answerText = (a) => (a.de ? localDecimals(answerTex(a), true) : answerTex(a));
+export const answerText = (a) => { const s = groupTex(answerTex(a)); return a.de ? localDecimals(s, true) : s; };
 // Labels are formulas ("x_1", "f'(x)") or words, often with the part in front ("b) Zeit in s"): words stay text.
 function labelTex(label) {
   const [, part, name] = /^([a-z]\)\s*)?(.*)$/s.exec(label);
@@ -155,7 +155,7 @@ const wordsTex = (s) => (s.replace(/[²³]+/g, (m) => `^${[...m].map((c) => (c =
 // A simple fraction stays exact (with its decimal value), everything else is a decimal number.
 function valueTex(v, ask) {
   const short = numTex(fmt(v)), exact = Math.abs(parseFloat(fmt(v)) - v) <= 1e-9 * Math.max(Math.abs(v), 1e-300);
-  if (Math.abs(v) >= 1e4 && exact && !/\\/.test(short)) return ['=', short.replace(/^(-?)(\d+)/, (_, m, d) => m + d.replace(/\B(?=(\d{3})+(?!\d))/g, '\\,'))];
+  if (Math.abs(v) >= 1e4 && exact && !/\\/.test(short)) return ['=', short];
   const f = Math.abs(v - Math.round(v)) < 1e-9 ? null : toFraction(v, 100);
   const p = ask?.places;
   // The rounding the task asks for is shown, not six figures.

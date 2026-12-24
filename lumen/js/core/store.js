@@ -216,7 +216,7 @@ export const blockDone = (p, lb) => examDone(p, lb) && (!needsSecure(lb) || !!p?
 
 export function blockStatus(p, lb) {
   if (blockDone(p, lb)) return { key: 'complete', label: 'Complete', cls: 'good' };
-  if (p.examPassed) return { key: 'secure', label: 'Exam ✓ · train to secure', cls: 'warn' };
+  if (p.examPassed) return { key: 'secure', label: 'Exam passed, trainer open', cls: 'warn' };
   if (p.storyDone || nothingIn(lb?.story?.scenes)) return { key: 'exam', label: 'Exam ready', cls: 'warn' };
   if (p.storyStep > 0) return { key: 'learning', label: 'In progress', cls: 'accent' };
   return { key: 'new', label: 'New', cls: '' };

@@ -97,7 +97,6 @@ function roomFor(items, key) {
   return waiting < PER_BLOCK / 2 || (waiting < PER_BLOCK && parseInt(key.slice(2), 36) % 3 === 0);
 }
 
-let saving = Promise.resolve(); // answers wait for each other: two quick ones would overwrite each other
 /** Record answers: [{ blockId, key, ok, sure }] (sure: true | false | null = not asked). */
 export function recordAnswers(list) {
   const now = Date.now();
@@ -107,15 +106,18 @@ export function recordAnswers(list) {
     if (!byBlock.has(a.blockId)) byBlock.set(a.blockId, []);
     byBlock.get(a.blockId).push(a);
   }
-  const run = saving.then(async () => {
+  if (!byBlock.size) return Promise.resolve();
+  // One step, so two quick answers, another tab and the sync can't overwrite each other.
+  return db.atomic(['kv'], async (t) => {
+    const epoch = (await t.get('kv', 'journey'))?.value?.epoch;
     for (const [blockId, answers] of byBlock) {
-      const m = await getMem(blockId);
-      for (const a of answers) m.items[a.key] = nextState(m.items[a.key], !!a.ok, a.sure ?? null, now, roomFor(m.items, a.key));
-      await db.put('kv', { key: memKey(blockId), value: m });
+      const row = await t.get('kv', memKey(blockId)), items = { ...row?.value?.items };
+      for (const a of answers) items[a.key] = nextState(items[a.key], !!a.ok, a.sure ?? null, now, roomFor(items, a.key));
+      const next = { key: memKey(blockId), value: { ...row?.value, items } };
+      if (!row && epoch) next.epoch = epoch; // which journey it belongs to (sync/merge.js)
+      t.put('kv', next);
     }
   });
-  saving = run.catch(() => {});
-  return run;
 }
 export const recordAnswer = (a) => recordAnswers([a]);
 
@@ -213,6 +215,12 @@ export async function allMemory() {
   return list.filter((m) => Object.keys(m.items).length);
 }
 
+/** Mistakes not put right yet: [{ blockId, key, s }], newest first. only: Set of block ids. */
+export async function openMistakes(only = null) {
+  return (await allMemory()).filter((m) => !only || only.has(m.blockId))
+    .flatMap(({ blockId, items }) => Object.entries(items).filter(([, s]) => isMissed(s)).map(([key, s]) => ({ blockId, key, s })))
+    .sort((a, b) => b.s.last - a.s.last);
+}
 /** The open mistakes of one block as questions to ask, for the round before the next exam. */
 export async function missedItems(blockId, limit = 10) {
   const [lb, { items }] = await Promise.all([getBlock(blockId), getMem(blockId)]);
@@ -220,8 +228,9 @@ export async function missedItems(blockId, limit = 10) {
     .sort((a, b) => (items[b.key].flag === 'surprise') - (items[a.key].flag === 'surprise') || items[b.key].last - items[a.key].last).slice(0, limit);
 }
 
-// Mistakes first: surprises, then the ones due today (yesterday's), then older ones. After them what is latest for its gap.
-const lateness = ({ s }, now) => (now - s.due) / DAY / INTERVALS[s.box || 0];
+// Mistakes first: surprises, then the ones due today (yesterday's), then older ones. After them the youngest: they are
+// forgotten the fastest. When more is due than a day can hold, the ones you have known for weeks are the ones that wait.
+const youngFirst = (a, b) => (a.s.box || 0) - (b.s.box || 0) || a.s.due - b.s.due;
 const mistakesFirst = (now) => (a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise')
   || (now - b.s.due < DAY) - (now - a.s.due < DAY) || a.s.due - b.s.due;
 
@@ -233,7 +242,7 @@ export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], 
     for (const [key, s] of Object.entries(items)) if (s.due <= now) due.push({ blockId, key, s });
   }
   const missed = due.filter((d) => isMissed(d.s)).sort(mistakesFirst(now));
-  const rest = due.filter((d) => !isMissed(d.s)).sort((a, b) => lateness(b, now) - lateness(a, now));
+  const rest = due.filter((d) => !isMissed(d.s)).sort(youngFirst);
   const first = await resolve(missed, limit);
   return first.length < limit ? [...first, ...await resolve(rest, limit - first.length)] : first;
 }

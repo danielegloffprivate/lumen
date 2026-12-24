@@ -50,7 +50,7 @@ export default async function subjectView(root, { slot }) {
   const kind = [subject.slotLabel === subject.name ? '' : subject.slotLabel, subject.extended ? 'erweitertes Niveau' : '', `${subject.part}. Teilprüfung`];
   root.append(topbar(de(subject.name), { back: '#/matura' }),
     h('p', { class: 'small muted subject-kind', lang: 'de' }, kind.filter(Boolean).join(', ')),
-    h('div', { class: 'row spread small' }, h('span', null, 'Lernziele mastered'), h('b', { class: 'num' }, `${st.mastered} of ${st.total}`)),
+    h('div', { class: 'row spread small' }, h('span', null, 'Lernziele (learning goals) mastered'), h('b', { class: 'num' }, `${st.mastered} of ${st.total}`)),
     bar(st.masteredPct),
     h('div', { class: 'seg subject-tabs', role: 'group', 'aria-label': 'Parts of this subject' }, TABS.map(([id, text]) =>
       h('button', { class: tab === id ? 'on' : '', 'aria-pressed': String(tab === id), onclick: () => go(`/subject/${slot}?tab=${id}`) },
@@ -224,7 +224,7 @@ function coverageCheck({ subject, st }, settings) {
   const btn = h('button', { class: 'btn block' }, 'Check my material');
   btn.addEventListener('click', async () => {
     error.textContent = '';
-    if (!settings.apiKey) { error.replaceChildren('This check uses Claude and needs an API key. ', h('a', { href: '#/settings' }, 'Add it in Settings')); return; }
+    if (!settings.apiKey) { error.replaceChildren('This check uses Claude and needs an API key. ', h('a', { href: '#/settings?open=claude' }, 'Add it in Settings')); return; }
     btn.disabled = true;
     btn.replaceChildren(h('span', { class: 'spinner' }), ' Checking…');
     try {
@@ -256,7 +256,7 @@ const money = (usd) => (usd < 0.1 ? 'less than $0.10' : `about $${usd.toFixed(us
 
 async function confirmCost({ settings }, n) {
   if (!settings.apiKey) {
-    toast('Claude needs an API key for this. Add it in Settings, or switch there to the free claude.ai chat.', 'bad', { label: 'Settings', onclick: () => go('/settings') });
+    toast('Claude needs an API key for this. Add it in Settings, or switch there to the free claude.ai chat.', 'bad', { label: 'Settings', onclick: () => go('/settings?open=claude') });
     return false;
   }
   const each = lernzielEstimate(settings.model);
@@ -289,8 +289,8 @@ function blocksCard(ctx) {
       h('p', { class: 'small muted' }, ready.size
         ? `For ${ready.size >= st.total ? `all ${st.total}` : `${ready.size} of ${st.total}`} Lernziele. Free, and they work offline.`
         : 'Claude looks for good sources on the web and makes blocks from them. Switch it on here or for single Lernziele below.')), sw),
-    ready.size && rest.length ? h('p', { class: 'small muted' }, `For the other ${rest.length} Claude can make blocks ${how}. `, h('a', { href: '#/settings' }, 'Change')) : null,
-    !ready.size ? h('p', { class: 'small muted' }, `This runs ${how}. `, h('a', { href: '#/settings' }, 'Change')) : null,
+    ready.size && rest.length ? h('p', { class: 'small muted' }, `For the other ${rest.length} Claude can make blocks ${how}. `, h('a', { href: '#/settings?open=claude' }, 'Change')) : null,
+    !ready.size ? h('p', { class: 'small muted' }, `This runs ${how}. `, h('a', { href: '#/settings?open=claude' }, 'Change')) : null,
     hidden ? h('p', { class: 'small muted' }, `${plural(hidden, 'topic is', 'topics are')} hidden because the switch is off.`) : null);
 }
 
@@ -444,7 +444,7 @@ function importTrial(subject, st) {
   convert.addEventListener('click', async () => {
     error.textContent = '';
     if (!(await getSettings()).apiKey) {
-      error.replaceChildren('This needs a Claude API key. ', h('a', { href: '#/settings' }, 'Add it in Settings'), ', or use the free way below.');
+      error.replaceChildren('This needs a Claude API key. ', h('a', { href: '#/settings?open=claude' }, 'Add it in Settings'), ', or use the free way below.');
       return;
     }
     convert.disabled = true;

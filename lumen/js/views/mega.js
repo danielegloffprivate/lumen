@@ -8,7 +8,7 @@ import { getAiSources, setAiMaster, dayKey } from '../core/store.js';
 import { subjectBlocks } from '../matura/model.js';
 import {
   nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, pendingChronicle, markTold,
-  openStep, shrinkEpisode, growEpisode,
+  openStep, shrinkEpisode, growEpisode, MINI_EPISODE,
 } from '../matura/mega.js';
 import { chartStale, getCourses, courseStale } from '../matura/course.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
@@ -123,7 +123,7 @@ export default async function megaView(root) {
       pauseBtn,
       questions && step ? h('p', { class: 'small muted center' }, 'After that: ', lessonTitle(step.title)) : null,
       h('div', { class: 'quiet-row' },
-        ep.mini ? null : h('button', { class: 'btn ghost block', onclick: async () => { await shrinkEpisode(); reopen(); } }, 'Only 5 more minutes'),
+        ep.mini || ep.left <= MINI_EPISODE ? null : h('button', { class: 'btn ghost block', onclick: async () => { await shrinkEpisode(); reopen(); } }, 'Only 5 more minutes'),
         h('a', { class: 'btn ghost block', href: '#/' }, 'Stop here')),
       h('p', { class: 'small muted center' }, 'Stopping is fine at any time. Your place is saved.'));
   }

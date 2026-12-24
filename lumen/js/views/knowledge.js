@@ -33,7 +33,7 @@ export default async function knowledgeView(root) {
   root.append(topbar('More knowledge', { back: null, right: h('a', { class: 'iconbtn', href: '#/add', 'aria-label': 'Add material' }, icon('plus')) }));
   if (!others.length) {
     root.append(empty('knowledge', 'Nothing here yet', 'A documentary, a book, an article: anything you want to learn beyond the Matura.',
-      h('a', { class: 'btn primary', href: '#/add' }, 'Add material'), demoButton('Try a demo topic', loadDemo)));
+      demoButton('Try a demo topic', loadDemo), h('a', { class: 'btn primary', href: '#/add' }, 'Add material')));
     return;
   }
   const rows = await Promise.all(others.map(async (t) => {
