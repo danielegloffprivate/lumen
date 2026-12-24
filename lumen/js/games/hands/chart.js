@@ -1,7 +1,8 @@
 // Read the chart: climate chart (temperature line, rain columns, 10 °C = 20 mm), population pyramid, bars or line.
 // Tapping reads the values; a question is answered by marking months, bars … or by picking a sentence.
-import { exercise, h, rich, feedback, vibrate, options, markOption, C } from './kit.js';
+import { exercise, h, rich, feedbackBox, vibrate, options, markOption, bring, langOf, wayOut, C } from './kit.js';
 import { calm } from '../../core/motion.js';
+import { icon } from '../../core/icons.js';
 
 const WORDS = {
   de: { temp: 'Temperatur', rain: 'Niederschlag', m: 'Männer', f: 'Frauen', months: 'Januar Februar März April Mai Juni Juli August September Oktober November Dezember' },
@@ -9,7 +10,6 @@ const WORDS = {
   fr: { temp: 'Température', rain: 'Précipitations', m: 'Hommes', f: 'Femmes', months: 'janvier février mars avril mai juin juillet août septembre octobre novembre décembre' },
 };
 const NOUN = { climate: ['month', 'months'], pyramid: ['age group', 'age groups'], bars: ['bar', 'bars'], line: ['point', 'points'] };
-const lang = (o) => ({ englisch: 'en', franzoesisch: 'fr' })[o] || 'de';
 const names = (t, L) => (t.kind === 'climate' ? WORDS[L].months.split(' ') : t.kind === 'pyramid' ? t.ages : t.x).map(String);
 /** 1234.5 → "1234,5", 1250000 → "1 250 000" */
 function fmt(v, L) {
@@ -146,9 +146,9 @@ function chartEl(t, L, onTap) {
   const values = (i) => (t.kind === 'climate' ? [[C.c, withUnit(t.temp[i], '°C', L)], [C.b, withUnit(t.rain[i], 'mm', L)]] : t.kind === 'pyramid' ? [[C.b, `${WORDS[L].m} ${withUnit(t.m[i], t.unit, L)}`], [C.c, `${WORDS[L].f} ${withUnit(t.f[i], t.unit, L)}`]] : [[t.kind === 'line' ? C.c : C.b, withUnit(t.y[i], t.unit, L)]]);
   const taps = list.map((name, i) => h('button', { type: 'button', 'data-i': i, 'aria-label': `${name}: ${values(i).map((v) => v[1]).join(', ')}`, style: { position: 'absolute', padding: 0, border: 0, background: 'none', boxShadow: 'none', cursor: 'pointer', touchAction: 'manipulation' }, onclick: () => { vibrate(8); onTap(i); } }));
   const box = h('div', { style: { position: 'relative' } }, svg, taps), read = h('div', { style: { minHeight: '3.2rem', display: 'grid', flex: 1, minWidth: 0, placeItems: 'center', textAlign: 'center', margin: '.2rem 0 .5rem', lineHeight: 1.35 }, 'aria-live': 'polite' });
-  const arrow = (d, label, sign) => h('button', { class: 'btn ghost', 'aria-label': label, style: { width: '44px', minHeight: '44px', padding: 0, flex: 'none', fontSize: '1.3rem' }, onclick: () => onTap(s.cur < 0 ? (d * dir > 0 ? 0 : list.length - 1) : (s.cur + d * dir + list.length) % list.length) }, sign);
-  const back = arrow(-1, 'previous one', '‹'), on = arrow(1, 'next one', '›');
-  const el = h('div', { class: 'card', style: { padding: '.8rem .7rem' } }, h('b', { style: { display: 'block', textAlign: 'center', hyphens: 'auto', textWrap: 'balance', marginBottom: '.4rem' } }, rich(t.title)), h('div', { class: 'row', style: { gap: '.3rem' } }, back, read, on), box, note);
+  const arrow = (d, label, sign) => h('button', { class: 'btn ghost', 'aria-label': label, style: { width: '44px', minHeight: '44px', padding: 0, flex: 'none', }, onclick: () => onTap(s.cur < 0 ? (d * dir > 0 ? 0 : list.length - 1) : (s.cur + d * dir + list.length) % list.length) }, icon(sign, 20));
+  const back = arrow(-1, 'previous one', 'back'), on = arrow(1, 'next one', 'next');
+  const el = h('div', { class: 'card', style: { padding: '.8rem .7rem' } }, h('b', { lang: L, style: { display: 'block', textAlign: 'center', hyphens: 'auto', textWrap: 'balance', marginBottom: '.4rem' } }, rich(t.title)), h('div', { class: 'row', style: { gap: '.3rem' } }, back, read, on), box, note);
   let s = { marks: new Map(), cur: -1, over: false, step: false }, width = 0, dir = 1;
   const valueEl = (i) => h('div', null, h('div', { class: 'small' }, list[i]), h('div', { class: 'row num', style: { justifyContent: 'center', flexWrap: 'wrap', gap: '0 .9rem', fontWeight: 700, fontSize: t.kind === 'pyramid' ? '.9rem' : null } }, values(i).map(([c, v]) => h('span', null, h('i', { style: { display: 'inline-block', width: '10px', height: '10px', background: c, marginRight: '.4rem' } }), v))));
   /** keeps room for the longest values, so that the chart never jumps away under the finger */
@@ -159,7 +159,7 @@ function chartEl(t, L, onTap) {
     svg.setAttribute('viewBox', `0 0 ${width} ${r.H}`); svg.style.height = `${r.H}px`; note.textContent = r.note || ''; note.hidden = !r.note;
     taps.forEach((b, i) => { const [x, y, w, ht] = r.zones[i]; Object.assign(b.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${ht}px`, cursor: s.over ? 'default' : 'pointer' }); b.setAttribute('aria-pressed', String(s.marks.has(i))); b.disabled = s.over; });
     const small = r.zones.some((z) => (z[2] === width ? z[3] : z[2]) < 32), walk = small ? (s.step && !s.over ? 'visible' : 'hidden') : null;
-    dir = t.kind === 'pyramid' && r.zones[0][1] > r.zones[1]?.[1] ? -1 : 1; // the arrow › always goes on downwards or to the right
+    dir = t.kind === 'pyramid' && r.zones[0][1] > r.zones[1]?.[1] ? -1 : 1; // the arrow "next" always goes on downwards or to the right
     for (const b of [back, on]) { b.style.display = small && !s.over ? '' : 'none'; b.style.visibility = walk; }
     if (!s.over && w0 !== width) reserve();
     const sum = (a) => a.reduce((x, y) => x + y, 0);
@@ -177,7 +177,7 @@ export default exercise({
   id: 'chart', name: 'Read the chart', icon: 'knowledge', blurb: 'Read values by tapping and find the answer in the diagram',
 
   play(stage, t, ctx) {
-    const L = lang(ctx.option), [one, many] = NOUN[t.kind], top = h('div'), below = h('div', { class: 'stack' });
+    const L = langOf(ctx), [one, many] = NOUN[t.kind], top = h('div'), below = h('div', { class: 'stack' });
     let k = 0, picked = new Set(), cur = -1, open = true, missed = new Set();
     const chart = chartEl(t, L, (i) => {
       const a = t.asks[k]; cur = i;
@@ -189,11 +189,11 @@ export default exercise({
 
     function ask() {
       const a = t.asks[k]; picked = new Set(); missed = new Set(); cur = -1; open = true;
-      top.replaceChildren(h('div', { class: 'ex-do' }, h('div', { class: 'small muted' }, `Question ${k + 1} of ${t.asks.length}`), rich(a.q), a.tap ? h('div', { class: 'small', style: { marginTop: '.2rem' } }, h('b', null, `Mark ${a.tap.length > 1 ? `${a.tap.length} ${many}` : `one ${one}`} in the chart.`)) : null));
-      const way = h('button', { class: 'btn ghost', onclick: () => { ctx.slip(); solved(); } }, 'Show me');
-      if (a.tap) return below.replaceChildren(h('div', { class: 'btn-row' }, h('button', { class: 'btn primary', onclick: check }, 'Check'), way));
-      const list = options(a.o, 0, (ok, i, b) => { markOption(list, b, ok); if (ok) return solved(); ctx.slip(`Not this one. Compare the ${many} again: a tap shows the exact values.`); });
-      way.classList.add('block'); below.replaceChildren(list, way);
+      top.replaceChildren(h('div', { class: 'ex-do' }, h('div', { class: 'small muted' }, `Question ${k + 1} of ${t.asks.length}`), h('div', { lang: L }, rich(a.q)), a.tap ? h('div', { class: 'small', style: { marginTop: '.2rem' } }, h('b', null, `Mark ${a.tap.length > 1 ? `${a.tap.length} ${many}` : `one ${one}`} in the chart.`)) : null));
+      const way = wayOut('Show me', () => { ctx.slip(); solved(); });
+      if (a.tap) { way.classList.remove('block'); return below.replaceChildren(h('div', { class: 'btn-row' }, way, h('button', { class: 'btn primary', onclick: check }, 'Check'))); }
+      const list = options(a.o, 0, (ok, i, b) => { markOption(list, b, ok); if (ok) return solved(); ctx.slip(`Not this one. Compare the ${many} again: a tap shows the exact values.`); }, L);
+      below.replaceChildren(list, way);
     }
     function check() {
       const a = t.asks[k], n = a.tap.length;
@@ -208,9 +208,9 @@ export default exercise({
       ctx.say(); vibrate(12);
       if (k === t.asks.length - 1) return end();
       show();
-      const next = h('button', { class: 'btn primary block', onclick: () => { k++; ask(); show(); top.scrollIntoView({ block: 'start', behavior: calm() ? 'auto' : 'smooth' }); } }, 'Next question');
-      below.replaceChildren(...[a.tap ? null : h('button', { class: 'option right', disabled: true }, rich(a.o[0])), feedback(true, '', a.why), next].filter(Boolean));
-      next.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
+      const next = h('button', { class: 'btn primary block', onclick: () => { k++; ask(); show(); window.scrollTo(0, 0); } }, 'Next question');
+      below.replaceChildren(...[a.tap ? null : h('button', { class: 'option right', disabled: true }, rich(a.o[0])), feedbackBox(true, '', '', a.why, L), next].filter(Boolean));
+      bring(next);
     }
     function end() {
       const no = new Map(), several = t.asks.filter((a) => a.tap).length > 1; // two marked questions: the chart shows which mark belongs to which

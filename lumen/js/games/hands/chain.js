@@ -1,11 +1,10 @@
 // What happens next?: a causal chain that grows downwards. The learner picks the event that follows directly from the last link;
 // the picked card moves up into the chain. At the end the whole chain stands there with its reasons.
 // Also holds the few helpers that decide.js and clues.js share with it.
-import { exercise, h, rich, shuffle } from './kit.js';
+import { exercise, h, rich, shuffle, focusOn as focus, guard, langOf, wayOut } from './kit.js';
 import { calm } from '../../core/motion.js';
 
-/** language of the task texts, so that long words are hyphenated and read out correctly */
-export const langOf = (ctx) => ({ englisch: 'en', franzoesisch: 'fr' })[ctx.option] || 'de';
+export { focus, guard };
 /** a piece of task text that wraps anywhere rather than running off the screen */
 export const words = (ctx, text, props = {}) => h('div', { lang: langOf(ctx), ...props, style: { hyphens: 'auto', overflowWrap: 'anywhere', minWidth: 0, ...props.style } }, rich(text));
 /** Scrolls just far enough to show `low`, but never so far that `high` leaves the top. */
@@ -14,10 +13,6 @@ export function show(high, low = high) {
   if (by > 4) scrollBy({ top: by, behavior: calm() ? 'auto' : 'smooth' });
 }
 export const move = (el, frames, ms = 240) => { if (!calm()) el.animate(frames, { duration: ms, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' }); };
-/** Ignores taps for a moment, so that a double tap doesn't hit what has just appeared under the finger. */
-export const guard = (ms = 250) => { const t = performance.now(); return (f) => (e) => { if (performance.now() - t > ms) f(e); }; };
-/** Puts screen reader and keyboard on something new. */
-export const focus = (el) => { el.tabIndex = -1; el.style.outline = 'none'; el.focus({ preventScroll: true }); };
 
 const arrow = () => {
   const el = h('div', { 'aria-hidden': 'true', style: { height: '26px', width: '16px', marginLeft: '1.1rem', color: 'var(--accent)', transformOrigin: 'top' } });
@@ -56,12 +51,11 @@ export default exercise({
         if (!k) return go(b.getBoundingClientRect());
         b.disabled = true; b.classList.add('wrong');
         ctx.slip('This does not follow directly. Look at the last link: what does it set off right away?');
-        show(last, stage.nextElementSibling);
       }) }, words(ctx, text))));
       const line = arrow(); line.style.opacity = 0.45;
       ask.replaceChildren(line, h('div', { class: 'ex-do', style: { padding: '.6rem 1rem', margin: '0 0 .75rem' } }, h('b', null, 'What happens next?')),
         h('div', { class: 'options' }, options),
-        h('button', { class: 'btn ghost block', style: { marginTop: '.75rem' }, onclick: tap(() => { ctx.slip(); go(); }) }, 'Show me the next link'));
+        h('div', { style: { marginTop: 'var(--s3)' } }, wayOut('Show me the next link', tap(() => { ctx.slip(); go(); }))));
     }
     draw(0);
   },
