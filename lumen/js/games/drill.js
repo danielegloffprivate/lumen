@@ -7,6 +7,7 @@ import { tex } from '../math/render.js';
 import { photoCheckButton } from '../math/photo.js';
 import { harderProblem } from '../math/ai.js';
 import { getSettings } from '../core/store.js';
+import { shuffle } from '../core/ui.js';
 
 const STREAK_GOAL = 3;
 const MAX_PROBLEMS = 12;
@@ -22,6 +23,7 @@ export default {
   mount(root, { lb, finish, ui }) {
     const { h, rich, feedback, vibrate, toast } = ui;
     const templates = usableTemplates(lb);
+    const exam = shuffle((lb.math.hard || []).filter((t) => instantiate(t))); // ready-made exam-level problems, taken in turn
     let level = Math.min(...templates.map((t) => t.difficulty || 1));
     let streak = 0, clean = 0, attempted = 0, lastId = null, secure = false;
 
@@ -48,7 +50,7 @@ export default {
       finish({ score: clean, max: Math.max(1, attempted), secure, note: secure ? 'Secure ✓ — this block’s exercises sit.' : `${clean} of ${attempted} right on the first try.` });
     }
 
-    function show(ex, { fromClaude = false } = {}) {
+    function show(ex, { exam = false } = {}) {
       paintPips();
       if (!ex) { stage.replaceChildren(h('p', { class: 'muted' }, 'Could not create an exercise.')); return; }
       let tries = 0, hinted = false, resolved = false;
@@ -61,7 +63,7 @@ export default {
       const actions = h('div', { class: 'btn-row' }, checkBtn, hintBtn);
 
       stage.replaceChildren(h('div', { class: 'stack fade-in' },
-        h('div', { class: 'row spread small faint' }, h('span', null, ex.title || ''), h('span', null, fromClaude ? 'Claude · exam level' : '')),
+        h('div', { class: 'row spread small faint' }, h('span', null, ex.title || ''), h('span', null, exam ? 'Exam level' : '')),
         h('div', { class: 'card', style: { fontSize: '1.08rem', lineHeight: 1.6 } }, rich(ex.text)),
         ...inputs.map((x) => x.inp.el),
         actions, fb, giveUp, sol,
@@ -105,26 +107,27 @@ export default {
           attempted >= MAX_PROBLEMS || secure && streak >= STREAK_GOAL + 2
             ? h('button', { class: 'btn primary', onclick: end }, 'Finish')
             : h('button', { class: 'btn primary', onclick: () => show(pick()) }, secure ? 'Keep practising' : 'Next exercise'),
-          h('button', { class: 'btn', onclick: harder }, 'Exam-level (Claude)')),
-        secure ? h('button', { class: 'btn ghost block', style: { marginTop: '.5rem' }, onclick: end }, 'Finish — I’m secure') : null);
+          h('button', { class: 'btn', onclick: harder }, 'Exam level')),
+        secure ? h('button', { class: 'btn ghost block', style: { marginTop: '.5rem' }, onclick: end }, 'Finish — I’m secure') : '');
       }
     }
 
     async function harder(e) {
+      if (exam.length) { exam.push(exam.shift()); return show(instantiate(exam.at(-1)), { exam: true }); }
       const s = await getSettings();
       if (!s.apiKey) return toast('Exam-level problems come from Claude — add your API key in Settings.', 'bad');
       if (!navigator.onLine) return toast('This needs internet. The normal exercises work offline.', 'bad');
       const btn = e.currentTarget;
       btn.disabled = true;
-      btn.replaceChildren(h('span', { class: 'spinner' }), ' Writing a problem…');
+      btn.replaceChildren(h('span', { class: 'spinner' }), ' Writing…');
       try {
         const p = await harderProblem(lb);
         const ex = instantiate({ id: 'claude', title: 'Exam-level problem', text: p.problem, hint: p.hint, steps: p.steps, params: [], answers: p.answers });
         if (!ex) throw new Error('Claude’s problem could not be checked automatically — try again.');
-        show(ex, { fromClaude: true });
+        show(ex, { exam: true });
       } catch (err) {
         toast(err.message, 'bad');
-        btn.disabled = false; btn.textContent = 'Exam-level (Claude)';
+        btn.disabled = false; btn.textContent = 'Exam level';
       }
     }
 

@@ -35,7 +35,8 @@ def block_minutes(b, level):
     d = DIFFICULTY.get(int(round(level or 3)), 1)
     story = max(3, w / WORDS_PER_MIN + ch * CHALLENGE_MIN + pr * PRACTICE_MIN) * d
     exam = max(3, q * QUESTION_MIN + (4 * EXERCISE_MIN if secure else 0)) * d
-    return (story + exam + (SECURE_MIN * d if secure else 0)) * REVIEW
+    # Practice tasks are repetition themselves: no revision on top.
+    return (story - pr * PRACTICE_MIN * d + exam + (SECURE_MIN * d if secure else 0)) * REVIEW + pr * PRACTICE_MIN * d
 
 def main():
     for f in sorted((ROOT / "course").glob("*.json")):

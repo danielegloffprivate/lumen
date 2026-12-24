@@ -74,10 +74,12 @@ export default async function megaView(root) {
 
   // Between steps: after the first one, what you still know from last time; later, questions that are due.
   async function echoBreak() {
+    const ask = plan.rhythm.echoes;
+    if (!ask) return false;
     const only = new Set(blocks.keys());
-    let items = ep.steps === 1 ? (await warmupItems(ep.mini ? 3 : 5, only)).items : [];
+    let items = ep.steps === 1 ? (await warmupItems(ep.mini ? Math.min(3, ask) : ask, only)).items : [];
     const lastTime = items.length > 0;
-    if (!items.length) items = await dueEchoes({ limit: ep.mini ? 2 : 5, only });
+    if (!items.length) items = await dueEchoes({ limit: ep.mini ? Math.min(2, ask) : ask, only });
     await patchEpisode({ echoAt: ep.steps });
     if (!items.length || !alive()) return false;
     const topic = plan.subjects.find((s) => s.st.topics.some((t) => t.id === items[0].lb.topicId));

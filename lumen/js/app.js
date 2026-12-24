@@ -21,6 +21,7 @@ import subject from './views/subject.js';
 import trial from './views/trial.js';
 import plan from './views/plan.js';
 import mega from './views/mega.js';
+import megaEdit from './views/mega-edit.js';
 import oral from './views/oral.js';
 import { startAutoSync, onSyncedData } from './sync/service.js';
 import { toast } from './core/ui.js';
@@ -36,6 +37,7 @@ route('/profile', profile);
 route('/matura', matura);
 route('/knowledge', knowledge);
 route('/matura/setup', maturaSetup);
+route('/matura/mega', megaEdit);
 route('/subject/:slot', subject);
 route('/trial/:id', trial, { immersive: true });
 route('/stats', matura); // old address

@@ -64,5 +64,6 @@ export async function journeyBar() {
   const cur = await currentJourney();
   return h('section', { class: 'journeys', style: { marginBottom: '1rem' } },
     h('div', { class: 'small muted', style: { marginBottom: '.5rem' } }, `${cur.name}${cur.startedAt ? `, started ${day(cur.startedAt)}` : ''}`),
-    h('div', { class: 'btn-row' }, h('button', { class: 'btn', onclick: loadSheet }, 'Load saves'), h('button', { class: 'btn', onclick: startSheet }, 'Start new journey')));
+    h('div', { class: 'btn-row' }, h('button', { class: 'btn', onclick: loadSheet }, 'Load saves'), h('button', { class: 'btn', onclick: startSheet }, 'Start new journey')),
+    h('a', { class: 'btn block', style: { marginTop: '.6rem' }, href: '#/matura/mega' }, icon('sliders', 18), 'Edit Mega Story'));
 }

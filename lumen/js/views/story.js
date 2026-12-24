@@ -13,6 +13,7 @@ import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
 import { localDecimals, isGerman } from '../math/decimals.js';
 import { recordAnswer, keyFor, getMem, practiceOf } from '../core/memory.js';
 import { taskCard } from '../core/task.js';
+import { getRhythm } from '../matura/rhythm.js';
 import { workedExampleCard, symbolCard } from './examples.js';
 import { tex } from '../math/render.js';
 
@@ -29,7 +30,9 @@ export default async function storyView(root, { id }) {
   let sceneStart = Date.now();
   let firstTry = true;
   let right = 0, tasks = 0; // practice in this scene
-  const recall = await recaller(lb);
+  const rhythm = await getRhythm(); // how much practice (Edit Mega Story)
+  const tasksOf = (sc) => (sc.practice || []).slice(0, rhythm.practice);
+  const recall = await recaller(lb, rhythm);
   // Mega Story episode: play a few scenes, then hand back to the campaign.
   const mega = query().get('mega') === '1';
   const episodeScenes = mega ? parseInt(query().get('scenes'), 10) || 0 : 0;
@@ -188,19 +191,19 @@ export default async function storyView(root, { id }) {
     body.append(box);
   }
 
-  const nextLabel = () => (scenes[i].practice?.length ? 'Practise it' : i + 1 < scenes.length ? 'Next scene' : 'Finish story');
+  const nextLabel = () => (tasksOf(scenes[i]).length ? 'Practise it' : i + 1 < scenes.length ? 'Next scene' : 'Finish story');
 
   // After the scene's own question: its practice tasks, without the text in view, and one question from earlier.
   function practise() {
-    const list = (scenes[i].practice || []).map((task) => ({ task, key: keyFor('p', task.prompt), blockId: id, scene: i }));
-    const old = recall.earlier(i);
+    const list = tasksOf(scenes[i]).map((task) => ({ task, key: keyFor('p', task.prompt), blockId: id, scene: i }));
+    const old = rhythm.practice ? recall.earlier(i) : null;
     if (old) list.push(old);
     let k = 0;
     const show = () => {
       if (k >= list.length) return advance();
       const x = list[k++];
       askTask(x, {
-        kicker: x === old ? `Do you still know? ${x.from}` : `Practice ${k} of ${scenes[i].practice.length}`,
+        kicker: x === old ? `Do you still know? ${x.from}` : `Practice ${k} of ${tasksOf(scenes[i]).length}`,
         nextLabel: k < list.length ? 'Next' : i + 1 < scenes.length ? 'Next scene' : 'Finish story',
         onNext: show,
         onResult: (ok, change) => { if (!change) tasks++; if (ok) right++; },
@@ -309,9 +312,11 @@ export default async function storyView(root, { id }) {
 }
 
 /** Picks what to ask again: wrong answers first, then what you haven't been asked for the longest time. */
-async function recaller(lb) {
+async function recaller(lb, rhythm) {
   const mem = (await getMem(lb.id)).items;
-  const all = practiceOf(lb).map((x) => ({ ...x, blockId: lb.id, from: `From scene ${x.scene + 1}` }));
+  // Only tasks you meet in the scenes (all of them when the practice in the scenes is off).
+  const shown = new Set((lb.story.scenes || []).flatMap((sc) => (sc.practice || []).slice(0, rhythm.practice || undefined).map((t) => keyFor('p', t.prompt))));
+  const all = practiceOf(lb).filter((x) => shown.has(x.key)).map((x) => ({ ...x, blockId: lb.id, from: `From scene ${x.scene + 1}` }));
   const missed = new Set(all.filter((x) => mem[x.key]?.ok === false).map((x) => x.key));
   const last = new Map(all.map((x) => [x.key, mem[x.key]?.last || 0]));
   const asked = new Map(); // key → how often it was repeated in this sitting
@@ -329,7 +334,7 @@ async function recaller(lb) {
   }
   return {
     earlier: (scene) => (scene === 0 ? before : take(order(all.filter((x) => x.scene < scene))[0])),
-    round: (n = 5) => order(all).slice(0, n),
+    round: () => order(all).slice(0, rhythm.round),
     answered: (key, ok) => { if (ok) missed.delete(key); else missed.add(key); last.set(key, Date.now()); },
   };
 }

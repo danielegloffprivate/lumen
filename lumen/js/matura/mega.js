@@ -28,18 +28,18 @@ import { computePlan, replayStep } from './plan.js';
 import { getSettings } from '../core/store.js';
 import { getCourses } from './course.js';
 import { readyFor } from './readymade.js';
+import { getRhythm } from './rhythm.js';
 
 export const STORY_SCENES_PER_EPISODE = 2; // story scenes per step, each with its practice
 const REVIEW_AFTER_DAYS = 3;   // first review after 3 days; each review doubles the gap (max 30)
 const REVIEW_MAX_DAYS = 30;
 const MATERIAL_EVERY = 10;     // every 10th step: fill a gap (Lernziele without blocks), if there is one
 export const DEFER_DAYS = 2;   // "Skip for now": the block comes back after this
-const EXTRA = 1.1;      // "or even a bit more": +10 % over the daily minimum
-const MIN_EPISODE = 10; // minutes
+export const EXTRA = 1.1;      // "or even a bit more": +10 % over the daily minimum
+export const MIN_EPISODE = 10; // minutes
 const BONUS_EPISODE = 15;
 export const MINI_EPISODE = 5; // low-energy day: warm-up + one scene
-const EXPLAIN_EVERY = 5;       // Teach it back: at least every 5 steps
-const ORAL_EVERY = 8;          // a short oral exam question at least every 8 steps, the first at step 4 (needs Claude)
+// How often reviews, "Teach it back" and oral questions come: rhythm.js (the learner can change it).
 
 // Each subject is a region of the expedition map.
 const REGIONS = {
@@ -245,12 +245,13 @@ function storyIntro(ep, region, n, course, prog) {
 
 /**
  * The next episode. ctx = { config, subjects, prog, activity }. skip = subject slots to leave out this time.
+ * mega, now: another state and time than the saved one, to look ahead (preview.js).
  * Returns { plan, episode } — episode null when nothing can be done (no material at all).
  */
-export async function nextStep(ctx, { skip = [], plan: given, mini = false, prefer = null, material: withMaterial = true } = {}) {
+export async function nextStep(ctx, { skip = [], plan: given, mini = false, prefer = null, material: withMaterial = true, mega: state = null, now = Date.now() } = {}) {
   const plan = given || await computePlan(ctx);
   if (!plan.ready) return { plan, episode: null };
-  const [mega, settings, courses] = await Promise.all([getMega(), getSettings(), getCourses()]);
+  const [mega, settings, courses, rhythm] = await Promise.all([state || getMega(), ctx.settings || getSettings(), ctx.courses || getCourses(), plan.rhythm || getRhythm()]);
   const scenesPer = mini ? 1 : STORY_SCENES_PER_EPISODE;
   const n = (mega.legs || 0) + 1; // step counter drives the review rhythm
   const last = mega.history.at(-1), before = mega.history.at(-2);
@@ -265,9 +266,8 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
   const inStory = !!learn[0]?.x.next.open;
 
   // 2) Reviews: finished blocks you haven't touched for a few days (stalest first).
-  const now = Date.now();
   const reviews = [];
-  for (const x of plan.subjects.filter(allowed)) {
+  for (const x of rhythm.review ? plan.subjects.filter(allowed) : []) {
     for (const b of x.st.blocks) {
       const p = ctx.prog.get(b.id);
       if (!blockDone(p, b)) continue;
@@ -303,14 +303,14 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     .sort((a, b) => b.urgency - a.urgency)[0];
 
   let ep = null;
-  // Every 3rd step is a review — from a different subject than the last episode when possible.
-  let review = inStory ? null : (mega.lastReview ? n - mega.lastReview >= 3 : n >= 3) ? (reviews.find((r) => r.x.subject.slot !== last) || (learn.length ? null : reviews[0])) : (!learn.length ? reviews[0] : null);
+  // Every 3rd step (rhythm.review) is a review — from a different subject than the last episode when possible.
+  let review = inStory ? null : (mega.lastReview ? n - mega.lastReview >= rhythm.review : n >= rhythm.review) ? (reviews.find((r) => r.x.subject.slot !== last) || (learn.length ? null : reviews[0])) : (!learn.length ? reviews[0] : null);
   // A low-energy day never starts an 8-minute exam if a short review is possible.
   if (!review && mini && !inStory && learn.length && ['exam', 'secure'].includes(learn[0].x.next.kind)) review = reviews.find((r) => r.x.subject.slot !== last) || reviews[0] || null;
   // Due by distance from the last one, so a review taking a step doesn't cancel them — they move to the next step.
   const gapStep = !review && !inStory && materialDue && learn.length && material.length ? material[0] : null;
-  const ex = !review && !inStory && !gapStep && !mini && n - (mega.lastExplain || 0) >= EXPLAIN_EVERY ? explain() : null;
-  const or = !review && !inStory && !gapStep && !ex && !mini && n - (mega.lastOral ?? (4 - ORAL_EVERY)) >= ORAL_EVERY && settings.apiKey && navigator.onLine ? oral() : null;
+  const ex = !review && !inStory && !gapStep && !mini && rhythm.explain && n - (mega.lastExplain || 0) >= rhythm.explain ? explain() : null;
+  const or = !review && !inStory && !gapStep && !ex && !mini && rhythm.oral && n - (mega.lastOral ?? (4 - rhythm.oral)) >= rhythm.oral && settings.apiKey && navigator.onLine ? oral() : null;
   if (review) {
     const r = review;
     ep = { kind: 'review', x: r.x, block: r.block, title: r.block.title, label: `Review: ${r.game.name}`, href: `#/play/${r.block.id}/${r.game.id}?mega=1`, min: r.game.minutes || 2, extra: `${Math.round(r.stale)} days since you last practised it.` };
@@ -328,14 +328,14 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     const { x } = learn[0];
     const s = x.next;
     const isStory = s.kind === 'story';
-    const sceneMin = Math.min(scenesPer * 4, s.min);
     const p = ctx.prog.get(s.block.id);
+    const scenesLeft = (s.block.story?.scenes?.length || 0) - (s.scene ?? p?.storyStep ?? 0);
     ep = {
       kind: isStory && !s.label.startsWith('Start') ? 'continue' : s.kind, x, block: s.block, title: s.block.title,
       label: isStory ? (scenesPer === 1 ? 'Story: 1 scene' : `Story: up to ${scenesPer} scenes`) : s.label,
       href: `${s.href}?mega=1${isStory ? `&scenes=${scenesPer}` : ''}`,
-      min: isStory ? sceneMin + (s.label.startsWith('Start') ? 3 : 0) : s.min,
-      left: s.open ? { scenes: (s.block.story?.scenes?.length || 0) - (s.scene ?? p?.storyStep ?? 0), min: s.min } : null,
+      min: isStory ? Math.max(2, Math.round((s.min * Math.min(scenesPer, scenesLeft)) / Math.max(1, scenesLeft))) : s.min,
+      left: s.open ? { scenes: scenesLeft, min: s.min } : null,
       nextScene: isStory ? s.block.story?.scenes?.[s.scene ?? p?.storyStep ?? 0]?.heading || '' : '',
     };
   } else if (material.length) {

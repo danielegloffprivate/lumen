@@ -12,6 +12,7 @@ import { blockDone, needsSecure, dayKey, getTopics } from '../core/store.js';
 import { subjectState } from './model.js';
 import { orderBlocks, getCourses } from './course.js';
 import { blockParts, REVIEW, getSpeed } from './estimate.js';
+import { getRhythm, applyOrder, reviewFactor, DEFAULTS } from './rhythm.js';
 import { courseFile } from './readymade.js';
 
 export const MIN = { scene: 2, read: 3, exam: 8, secure: 10, newBlock: 25, addMaterial: 10 };
@@ -36,18 +37,21 @@ export function replayStep(mega, id) {
  * What's left in one block, and the next concrete step.
  * `again`: scenes already replayed, if you chose to replay the story before the next exam try (see mega.js).
  * `minutes` (for the plan) includes revision and your speed; a step's `min` is just that step at your speed.
+ * `fixed`: the part of the minutes that is the story, exams and exercises; the rest is repetition (see rhythm.js).
  */
-export function blockWork(lb, p = {}, speed = 1, again = null) {
+export function blockWork(lb, p = {}, speed = 1, again = null, rhythm = DEFAULTS) {
   if (blockDone(p, lb)) return null;
   const scenes = lb.story?.scenes?.length || 0;
   const replay = again != null && p.storyDone && !p.examPassed && again < scenes;
   const left = Math.max(0, scenes - (replay ? again : p.storyDone ? scenes : p.storyStep || 0));
   const secure = needsSecure(lb);
-  const part = blockParts(lb);
+  const part = blockParts(lb, rhythm.practice);
   const storyMin = (scenes ? part.story * (left / scenes) : (p.storyDone ? 0 : part.story)) * speed;
   const examMin = part.exam * speed;
   const secureMin = part.secure * speed;
-  const minutes = (storyMin + (p.examPassed ? 0 : examMin) + (secure && !p.mathSecure ? secureMin : 0)) * REVIEW;
+  const inScenes = scenes ? part.practice * (left / scenes) * speed : 0; // practice tasks: repetition already
+  const fixed = Math.max(0, storyMin - inScenes) + (p.examPassed ? 0 : examMin) + (secure && !p.mathSecure ? secureMin : 0);
+  const minutes = fixed * reviewFactor(rhythm) + inScenes;
   // Between story and exam: one of the maths exercises, once per block.
   const maths = p.examPassed ? [] : handsOnFor(lb, p);
   const practice = maths.length && !maths.some((g) => p.plays?.[g.id]) ? maths[0] : null;
@@ -59,7 +63,22 @@ export function blockWork(lb, p = {}, speed = 1, again = null) {
   else if (practice) step = { kind: 'practice', label: `Exercise: ${practice.name}`, href: `#/play/${lb.id}/${practice.id}`, min: r(practiceMin) };
   else if (!p.examPassed) step = { kind: 'exam', label: 'Take the block exam', href: `#/exam/lb/${lb.id}`, min: r(examMin) };
   else step = { kind: 'secure', label: 'Exercise trainer: 3 in a row', href: `#/play/${lb.id}/drill`, min: r(secureMin) };
-  return { minutes: minutes + practiceMin, step };
+  return { minutes: minutes + practiceMin, fixed: fixed + practiceMin, step };
+}
+
+/** What's left in a subject's blocks (in learning order) and its next step. mega: the story's state (skipped blocks, replays). */
+export function subjectWork(blocks, prog, pace, mega, rhythm, now = Date.now()) {
+  let minutes = 0, fixed = 0, blocksLeft = 0, next = null, firstDeferred = null, open = null;
+  for (const b of blocks) {
+    const w = blockWork(b, prog.get(b.id), pace, replayStep(mega, b.id), rhythm);
+    if (!w) continue;
+    minutes += w.minutes; fixed += w.fixed; blocksLeft++;
+    if (mega?.deferred?.[b.id] > now) { firstDeferred ||= { ...w.step, block: b }; continue; } // "Skip for now"
+    if (!next) next = { ...w.step, block: b };
+    if (w.step.open) open ||= { ...w.step, block: b };
+  }
+  // An open story first; when everything left is skipped, the skipped one after all.
+  return { minutes, fixed, blocksLeft, next: open || next || firstDeferred };
 }
 
 /** Claude's per-Lernziel estimates, per subject: { slot: { lzId: { minutes, difficulty } } }. */
@@ -75,6 +94,7 @@ export async function mergeLzEstimates(slot, estimates) {
 }
 
 /**
+ * states: plan.states of an earlier call, to work the plan out again without reading all blocks.
  * @returns {
  *   ready, reason,                      ready = dates set and Matura configured
  *   parts: [{ part, examDate, deadline, daysLeft, studyDaysLeft, minutes, perDay }],
@@ -84,7 +104,7 @@ export async function mergeLzEstimates(slot, estimates) {
  *   pace: { avgPerDay, status, finishDate }
  * }
  */
-export async function computePlan({ config, subjects, prog, activity }) {
+export async function computePlan({ config, subjects, prog, activity, states: loaded = null }) {
   const settings = await getPlanSettings();
   if (!config.configured) return { ready: false, reason: 'setup', settings };
   const examDate = { 1: config.dates?.part1 || config.dates?.part2, 2: config.dates?.part2 || config.dates?.part1 };
@@ -104,13 +124,10 @@ export async function computePlan({ config, subjects, prog, activity }) {
     partInfo[part] = { part, examDate: exam, deadline, daysLeft, studyDaysLeft: Math.max(0, Math.round(daysLeft * studyShare)), minutes: 0 };
   }
 
-  const [allEstimates, courses, mega] = await Promise.all([getLzEstimates(), getCourses(), db.get('kv', 'mega')]);
-  // Blocks skipped for now in the Mega Story ("Skip for now"): the subject goes on with its next block meanwhile.
-  const now = Date.now();
-  const deferred = new Set(Object.entries(mega?.value?.deferred || {}).filter(([, until]) => until > now).map(([id]) => id));
+  const [allEstimates, courses, mega, rhythm] = await Promise.all([getLzEstimates(), getCourses(), db.get('kv', 'mega'), getRhythm()]);
 
-  const states = [];
-  for (const subject of subjects) {
+  const states = loaded || [];
+  if (!loaded) for (const subject of subjects) {
     try { states.push({ subject, st: await subjectState(subject, prog) }); } catch { /* skip */ }
   }
   const speed = await getSpeed(states.map(({ subject, st }) => ({ slot: subject.slot, blocks: st.blocks })), prog, activity);
@@ -120,18 +137,11 @@ export async function computePlan({ config, subjects, prog, activity }) {
     const pace = speed.subjects[subject.slot]?.factor || speed.global || 1;
     // Work through material in the order you added it, blocks in their topic order.
     // Learning order: easiest first, but never before the blocks it builds on (see course.js).
-    const blocks = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
-    let minutes = 0, blocksLeft = 0, next = null, firstDeferred = null, open = null;
-    for (const b of blocks) {
-      const w = blockWork(b, prog.get(b.id), pace, replayStep(mega?.value, b.id));
-      if (!w) continue;
-      minutes += w.minutes; blocksLeft++;
-      if (deferred.has(b.id)) { firstDeferred ||= { ...w.step, block: b }; continue; }
-      if (!next) next = { ...w.step, block: b };
-      if (w.step.open) open ||= { ...w.step, block: b };
-    }
-    next = open || next;
-    next ||= firstDeferred; // everything left is skipped: then the skipped one after all
+    // Your own order (Edit Mega Story) wins.
+    const usual = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
+    const blocks = applyOrder(usual, rhythm.order[subject.slot]);
+    const work = subjectWork(blocks, prog, pace, mega?.value, rhythm);
+    const { blocksLeft, next } = work;
     // Lernziele without (enough) material: the course map's estimate (content × difficulty × revision of the
     // ready-made pack), else Claude's from your uploads; fallbacks: the average of those, else a default.
     const openLz = st.missing + st.partial;
@@ -150,10 +160,12 @@ export async function computePlan({ config, subjects, prog, activity }) {
       if (e?.minutes) estimated++;
       openMinutes += (e?.minutes || fallback) * (lz.status === 'partial' ? 0.5 : 1) * pace;
     }
-    minutes += openMinutes;
+    openMinutes *= reviewFactor(rhythm) / REVIEW; // the estimates include the usual revision
+    const minutes = work.minutes + openMinutes;
+    const fixed = work.fixed + openMinutes / reviewFactor(rhythm);
     const pi = partInfo[subject.part];
     pi.minutes += minutes;
-    out.push({ subject, st, part: subject.part, minutes, openMinutes, pace, blocksLeft, newBlocks, openLz, estimated, next, deadline: pi.deadline, urgency: minutes / Math.max(1, pi.studyDaysLeft) });
+    out.push({ subject, st, part: subject.part, blocks, usual, minutes, fixed, openMinutes, pace, blocksLeft, newBlocks, openLz, estimated, next, deadline: pi.deadline, studyDays: Math.max(1, pi.studyDaysLeft), urgency: minutes / Math.max(1, pi.studyDaysLeft) });
   }
 
   // Per day: each Teilprüfung spreads its own remaining work over its own study days.
@@ -161,6 +173,7 @@ export async function computePlan({ config, subjects, prog, activity }) {
   const perDay = parts.reduce((s, p) => s + (p.daysLeft > 0 ? p.perDay : 0), 0);
   const total = {
     minutes: out.reduce((s, x) => s + x.minutes, 0),
+    fixed: out.reduce((s, x) => s + x.fixed, 0), // story, exams, exercises; the rest of `minutes` is repetition
     blocksLeft: out.reduce((s, x) => s + x.blocksLeft, 0),
     newBlocks: out.reduce((s, x) => s + x.newBlocks, 0),
     openMinutes: out.reduce((s, x) => s + x.openMinutes, 0),
@@ -202,7 +215,7 @@ export async function computePlan({ config, subjects, prog, activity }) {
     : avgPerDay >= perDay * 0.9 ? 'on-track' : avgPerDay >= perDay * 0.6 ? 'slightly-behind' : 'behind';
   const finishDate = avgPerDay > 0 ? addDays(today, Math.ceil(total.minutes / (avgPerDay))) : null;
 
-  return { ready: true, settings, parts, subjects: out, total, today: { target, done, tasks }, pace: { avgPerDay, status, finishDate }, speed, overdue };
+  return { ready: true, settings, parts, subjects: out, total, today: { target, done, tasks }, pace: { avgPerDay, status, finishDate }, speed, rhythm, states, overdue };
 }
 
 export const fmtMin = (m) => {

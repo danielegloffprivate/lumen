@@ -5,7 +5,7 @@
   "musik-01": {
    "level": 1,
    "after": [],
-   "minutes": 25,
+   "minutes": 23,
    "intro": "The Keeper points to an empty stage in the middle of the Hall. Mira unrolls a blank sheet. \"Everything here begins with you,\" she says.",
    "outro": "Mira draws the first line: a small stage at the heart of the Hall. Pim claps far too loudly."
   },
@@ -14,7 +14,7 @@
    "after": [
     "musik-01"
    ],
-   "minutes": 30,
+   "minutes": 27,
    "intro": "Back on the small stage, the Keeper watches without a word. Mira sets down her pen. \"Again. Slower this time.\"",
    "outro": "Mira draws a second ring around the stage. The Keeper, for the first time, almost nods."
   },
@@ -23,7 +23,7 @@
    "after": [
     "musik-02"
    ],
-   "minutes": 111,
+   "minutes": 100,
    "intro": "Two curtains hang beside the stage. Behind one, words wait; behind the other, nothing is written at all. Pim cannot choose. You can.",
    "outro": "Mira adds both curtains to the map. Pim says the empty one scared him most. It does not anymore.",
    "prep": [
@@ -36,7 +36,7 @@
     "musik-13",
     "musik-09"
    ],
-   "minutes": 77,
+   "minutes": 70,
    "intro": "Your piece's letter has more pages. Mira spreads them on the table beside her map. \"Where does it come from?\" Pim asks.",
    "outro": "Mira links your piece to the halls on the map with a thin line. Pim traces it with his finger."
   },
@@ -46,14 +46,14 @@
     "musik-04",
     "musik-02"
    ],
-   "minutes": 42,
+   "minutes": 38,
    "intro": "The Keeper finally speaks: \"Why this piece? Why your way?\" Mira says nothing. This answer is yours to give.",
    "outro": "Mira writes your name beside the stage. Pim reads it aloud, proudly. Only one door remains."
   },
   "musik-06": {
    "level": 1,
    "after": [],
-   "minutes": 55,
+   "minutes": 49,
    "intro": "In a side room, sheets lie stacked on a long table, lines stacked on lines. Pim turns one upside down. Mira just smiles.",
    "outro": "The reading room takes shape on the map. Pim keeps one sheet folded in his pocket, for later."
   },
@@ -62,7 +62,7 @@
    "after": [
     "musik-06"
    ],
-   "minutes": 50,
+   "minutes": 45,
    "intro": "Pim finds a staircase carved into the wall and counts its steps twice, getting a different number each time. Mira nods you towards it.",
    "outro": "A spiral stair appears on the map. Pim finally counts it right, and grins up at the next landing.",
    "prep": [
@@ -74,7 +74,7 @@
    "after": [
     "musik-07"
    ],
-   "minutes": 27,
+   "minutes": 24,
    "intro": "At the top of the stair, a row of locked doors, each marked with small signs. Pim tries every handle. Mira lets him.",
    "outro": "Each door gets its own mark on the map. Pim holds the ring of keys like a treasure."
   },
@@ -83,7 +83,7 @@
    "after": [
     "musik-07"
    ],
-   "minutes": 58,
+   "minutes": 53,
    "intro": "A gallery of bells hangs from the ceiling, in pairs and threes. Pim rings one by accident. Mira listens closely to the silence after.",
    "outro": "The bell gallery joins the map. Pim hums all the way down the next hallway."
   },
@@ -93,7 +93,7 @@
     "musik-09",
     "musik-08"
    ],
-   "minutes": 28,
+   "minutes": 25,
    "intro": "In the centre of the bell gallery stands one great bell, and a door that always pulls you back to it. Mira raises an eyebrow.",
    "outro": "Mira marks the centre of the gallery with a tiny house. Pim says it finally feels like home here."
   },
@@ -102,7 +102,7 @@
    "after": [
     "musik-06"
    ],
-   "minutes": 19,
+   "minutes": 18,
    "intro": "A faint pulse runs through the floor of the Hall. Pim taps along, off the beat. Mira waits for you to listen first.",
    "outro": "Mira inks a steady row of marks along the corridor. Somewhere deeper, a different pulse is waiting."
   },
@@ -111,7 +111,7 @@
    "after": [
     "musik-09"
    ],
-   "minutes": 26,
+   "minutes": 24,
    "intro": "Two corridors leave the chapel and meet again further on. Pim wonders if they are walking in circles. Mira hands you the pen.",
    "outro": "Two paths, one returning, now drawn clean. Mira says the Hall likes its patterns. Pim looks uneasy."
   },
@@ -120,7 +120,7 @@
    "after": [
     "musik-12"
    ],
-   "minutes": 31,
+   "minutes": 28,
    "intro": "The corridors grow into a maze of halls, each built from its own plan. Pim wants a map of the map. Mira hands you hers.",
    "outro": "Six halls drawn, each with its own shape. Mira rolls the sheet tighter; the maze goes on."
   },
@@ -130,7 +130,7 @@
     "musik-13",
     "musik-03"
    ],
-   "minutes": 32,
+   "minutes": 29,
    "intro": "Beyond the maze, theatres and concert rooms open one after another. Pim wants to sit in every seat. Mira lets him try three.",
    "outro": "The theatres are drawn in a curved row. Pim keeps one ticket stub. Mira pretends not to notice."
   },
@@ -141,7 +141,7 @@
     "musik-11",
     "musik-09"
    ],
-   "minutes": 38,
+   "minutes": 34,
    "intro": "The Keeper hands you a single sealed letter: your own piece, waiting to be opened. Mira slides her lantern closer.",
    "outro": "Mira draws your piece's first outline on the map. Pim reads the letter twice, just to be sure."
   },
@@ -151,7 +151,7 @@
     "musik-13",
     "musik-15"
    ],
-   "minutes": 44,
+   "minutes": 40,
    "intro": "Back to your own piece. Something in it keeps returning, like a face in a crowd. Mira asks you to find it.",
    "outro": "Mira draws your piece as a small house with rooms. Pim names every room, badly."
   },
@@ -161,14 +161,14 @@
     "musik-16",
     "musik-03"
    ],
-   "minutes": 40,
+   "minutes": 37,
    "intro": "Inside your piece, some walls were built long ago and some are being built right now. Pim cannot tell them apart. Mira can wait.",
    "outro": "Mira draws the fixed walls solid and the others dotted. Pim says the dotted ones look alive."
   },
   "musik-18": {
    "level": 2,
    "after": [],
-   "minutes": 59,
+   "minutes": 54,
    "intro": "Pim finds a narrow workshop full of tools and half-built things. \"What is all this inside?\" he asks. Mira shrugs. \"Yours to find out.\"",
    "outro": "The workshop is on the map now. Pim leaves it with dust on his nose and a question answered."
   },
@@ -179,7 +179,7 @@
     "musik-24",
     "musik-22"
    ],
-   "minutes": 97,
+   "minutes": 88,
    "intro": "Mira asks you to place your piece on the map yourself: which hall, which wing, whose hand. Pim holds the lantern.",
    "outro": "Your piece now has its place on the map. Mira nods once. That is a lot, from her."
   },
@@ -189,14 +189,14 @@
     "musik-24",
     "musik-22"
    ],
-   "minutes": 55,
+   "minutes": 49,
    "intro": "The Keeper opens a private archive. One chapter, any you like, to know deeper than the rest. Pim is already reading.",
    "outro": "A single room of the archive gets Mira's richest ink. Pim calls it your room now."
   },
   "musik-21": {
    "level": 2,
    "after": [],
-   "minutes": 52,
+   "minutes": 47,
    "intro": "Behind a heavy door, a stone chapel. Cold air, a long echo. Mira lowers her voice. \"This is the oldest wing of the Hall.\"",
    "outro": "Mira shades the chapel in dark ink. Pim whispers that he can still hear it, even outside."
   },
@@ -205,7 +205,7 @@
    "after": [
     "musik-21"
    ],
-   "minutes": 73,
+   "minutes": 66,
    "intro": "Past the chapel, a vaulted room where many voices seem to weave together. Pim tries to follow just one and gets lost.",
    "outro": "Mira draws the vaults in fine, crossing lines. Pim says it looks like a tapestry. She agrees, quietly.",
    "prep": [
@@ -218,7 +218,7 @@
     "musik-22",
     "musik-09"
    ],
-   "minutes": 39,
+   "minutes": 35,
    "intro": "A grand staircase rises, gilded and restless, a long stretch of the Hall. Pim stares at the ornaments. Mira starts climbing.",
    "outro": "The golden stair is inked in, from bottom step to top. Pim is out of breath. The landing above is quieter."
   },
@@ -229,7 +229,7 @@
     "musik-14",
     "musik-22"
    ],
-   "minutes": 91,
+   "minutes": 82,
    "intro": "Upstairs, three tall portraits watch over a bright, orderly room. Pim straightens his collar without knowing why.",
    "outro": "Mira inks the bright room with careful, even lines. Pim glances back at the portraits once more.",
    "prep": [
@@ -241,7 +241,7 @@
    "after": [
     "musik-24"
    ],
-   "minutes": 54,
+   "minutes": 48,
    "intro": "Past the bright room, the corridors darken and widen. Candles, long shadows, a door left half open. Pim hesitates. You go first.",
    "outro": "The shadowed wing takes shape on the map. Pim admits he liked it more than he expected."
   },
@@ -250,7 +250,7 @@
    "after": [
     "musik-25"
    ],
-   "minutes": 41,
+   "minutes": 37,
    "intro": "A vast stage with red curtains fills the next hall. Pim gasps. Mira sits in the last row and waits for the lights.",
    "outro": "The great stage is drawn, curtain and all. Pim keeps humming something. Mira lets him."
   },
@@ -259,7 +259,7 @@
    "after": [
     "musik-25"
    ],
-   "minutes": 54,
+   "minutes": 49,
    "intro": "Doors in the shadowed wing lead to far-off lands, each with its own flag. Pim wants to open all of them. Choose one.",
    "outro": "A distant land is pinned to the edge of the map. Pim says the Hall is larger than he thought."
   },
@@ -268,21 +268,21 @@
    "after": [
     "musik-25"
    ],
-   "minutes": 58,
+   "minutes": 52,
    "intro": "At the top of the Hall, a room where the walls seem to shift. Three doors, three strange keys. Pim steps back. Mira steps forward.",
    "outro": "The shifting room is inked in, with difficulty. Mira's hand was steady. Pim's was not."
   },
   "musik-29": {
    "level": 3,
    "after": [],
-   "minutes": 40,
+   "minutes": 36,
    "intro": "A side door hums with a looser, warmer sound. Pim's foot starts tapping before he even steps in. Mira follows, smiling.",
    "outro": "A crowded little club appears on the map. Pim does not want to leave. Mira tugs his sleeve."
   },
   "musik-30": {
    "level": 2,
    "after": [],
-   "minutes": 30,
+   "minutes": 27,
    "intro": "Through a window in the Hall, distant hills and a village. Faint sounds drift up. Pim leans out too far. Mira catches his collar.",
    "outro": "A small village sits at the map's edge now. Pim waves to it, though no one can see him."
   },
@@ -291,7 +291,7 @@
    "after": [
     "musik-02"
    ],
-   "minutes": 32,
+   "minutes": 29,
    "intro": "In a practice room, three music stands, three different pieces. Mira sits by the door and waits. Pim brings water.",
    "outro": "Three small stands appear on the map. Pim cheers each one, louder every time."
   },
@@ -302,7 +302,7 @@
     "musik-28",
     "musik-29"
    ],
-   "minutes": 54,
+   "minutes": 49,
    "intro": "The last room is dark. Music drifts in from nowhere. The Keeper waits beside the seal. Mira closes her map. \"Listen.\"",
    "outro": "The Hall of the Arts is fully inked. The Keeper hands you the seal. Pim is already looking towards the next region."
   }

@@ -154,8 +154,8 @@ export function normSpec(x) {
 function normMath(m) {
   const formulas = arr(m?.formulas).map((f) => ({ name: s(f?.name), latex: s(f?.latex), explain: s(f?.explain) })).filter((f) => f.latex);
   const workedExamples = arr(m?.workedExamples).map(normWorked).filter(Boolean);
-  const templates = arr(m?.templates).map((t, i) => ({
-    id: s(t?.id) || `t${i + 1}`, title: s(t?.title), skill: s(t?.skill), difficulty: Math.min(3, Math.max(1, parseInt(t?.difficulty, 10) || 2)),
+  const list = (from, id) => arr(from).map((t, i) => ({
+    id: s(t?.id) || `${id}${i + 1}`, title: s(t?.title), skill: s(t?.skill), difficulty: Math.min(3, Math.max(1, parseInt(t?.difficulty, 10) || 2)),
     text: s(t?.text), hint: s(t?.hint), steps: arr(t?.steps).map((x) => s(x)).filter(Boolean),
     params: arr(t?.params).filter((p) => /^[a-zA-Z]\w*$/.test(s(p?.name)) && Number.isFinite(+p.min) && Number.isFinite(+p.max))
       .map((p) => ({ name: s(p.name), min: +p.min, max: +p.max, step: +p.step > 0 ? +p.step : 1, exclude: arr(p.exclude).map(Number).filter(Number.isFinite) })),
@@ -163,7 +163,8 @@ function normMath(m) {
     constraints: arr(t?.constraints).map((c) => s(c)).filter(Boolean),
     answers: arr(t?.answers).map((a) => ({ label: s(a?.label), kind: ['number', 'set', 'expression'].includes(a?.kind) ? a.kind : 'number', exprs: arr(a?.exprs).map((e) => s(e)).filter(Boolean), vars: arr(a?.vars).map((v) => s(v)).filter(Boolean), display: s(a?.display) })).filter((a) => a.exprs.length),
   })).filter((t) => t.text && t.answers.length && templateSound(t)); // drop templates that can't produce valid exercises
-  return { formulas, workedExamples, templates };
+  const templates = list(m?.templates, 't'), hard = list(m?.hard, 'h'); // hard: exam-level problems (trainer)
+  return { formulas, workedExamples, templates, ...(hard.length ? { hard } : {}) };
 }
 
 export function normWorked(w) {
