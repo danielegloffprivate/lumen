@@ -6,7 +6,7 @@ import { h, rich, toast } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, getProgress, logActivity } from '../core/store.js';
 import { goBack, query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
-import { takeLead, megaLink } from './common.js';
+import { takeLead, leadEl, megaLink } from './common.js';
 import { mathInput } from '../math/input.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
@@ -50,7 +50,7 @@ export default async function examView(root, { kind, id }) {
   // The expedition's words for this exam, also after a reload.
   const step = mega ? await openStep().catch(() => null) : null;
   const here = isBlock && step?.blockId === id;
-  const lead = mega ? takeLead() || (here && step.lead ? h('p', { class: 'narration lead' }, rich(step.lead)) : null) : null;
+  const lead = mega ? takeLead() || (here && step.lead ? leadEl(step.lead) : null) : null;
 
   const facts = () => `${total()} questions · ${needed(pass, total())} right to pass · no clock, no hints`;
   const paper = () => (state.questions.some((q) => q.exercise) ? 'Get paper and a pen: some questions need a calculation.' : '');
