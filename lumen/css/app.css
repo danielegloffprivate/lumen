@@ -675,11 +675,13 @@ body::before {
 .legs i { flex: 1 1 0; height: 8px; background: rgb(205 240 234 / .2); overflow: hidden; }
 .legs b { display: block; height: 100%; background: var(--accent); transform-origin: left; transition: transform .6s var(--out); }
 .mini-link { display: grid; place-items: center; min-height: 44px; margin-top: var(--s2); color: var(--muted); text-decoration: underline; text-underline-offset: 4px; }
-.mini-link[hidden], .sync-note[hidden] { display: none; }
+.mini-link[hidden] { display: none; }
 .wins { margin: var(--s2) 0 0; text-align: center; text-wrap: balance; }
 .wins b { font-weight: var(--w-strong); }
 .home .add-btn { display: flex; align-items: center; justify-content: center; gap: var(--s2); width: auto; height: 52px; margin: var(--s4) auto 0; padding: 0 var(--s5) 0 var(--s4); }
-.sync-note { display: flex; align-items: center; gap: var(--s2); min-height: 44px; color: var(--muted); }
+.safety:empty { display: none; }
+.safety-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--s2); margin-top: var(--s4); color: var(--muted); }
+.safety-line p { flex: 1 1 180px; margin: 0; }
 @media (orientation: landscape) and (max-height: 520px) {
   .home { max-width: none; justify-content: flex-start; }
   .home .greeting { display: block; font-size: var(--t-xl); margin: 0 0 var(--s2); }

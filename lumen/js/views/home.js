@@ -6,9 +6,11 @@ import { dayKey } from '../core/store.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
 import { episodeToday, nextStep, getMega } from '../matura/mega.js';
 import { onReady } from '../matura/readymade.js';
-import { onSyncStatus } from '../sync/service.js';
+import { getWins } from '../matura/wins.js';
+import { onSyncState } from '../sync/service.js';
 import { savedRound } from './echo.js';
-import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsOfWeek, whereYouWere, changeText, about, setupLink } from './mega-parts.js';
+import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsText, safetyLine, whereYouWere, changeText, about,
+  setupLink } from './mega-parts.js';
 
 export default async function home(root) {
   root.classList.add('home');
@@ -22,11 +24,11 @@ export default async function home(root) {
   const today = h('div', { class: 'day-status' }, h('p', { class: 'today-line' }, h('b', { class: 'skeleton' }, '2 h 30 min left today')));
   const small = h('a', { class: 'mini-link', href: '#/mega?go=1&mini=1', hidden: true }, 'Only 5 minutes today');
   const wins = h('p', { class: 'wins small muted', hidden: true });
-  const sync = h('a', { class: 'sync-note small', href: '#/sync', hidden: true });
-  root.append(h('div', { class: 'topbar' }, menuButton(), h('div', { class: 'grow' }), sync),
+  const safety = h('div', { class: 'safety' }); // sync trouble or a reminder of a backup, below everything else
+  root.append(h('div', { class: 'topbar' }, menuButton()),
     map.el,
     h('div', { class: 'home-main' }, hello, where, button, today, small, wins,
-      h('a', { class: 'add-btn', href: '#/add' }, icon('plus', 22), 'Add material')));
+      h('a', { class: 'add-btn', href: '#/add' }, icon('plus', 22), 'Add material'), safety));
 
   const put = (k, t, s) => { kicker.replaceChildren(k); title.replaceChildren(t); sub.classList.remove('skeleton'); sub.replaceChildren(s); };
   const fill = (el, ...content) => { el.hidden = !content.length; el.replaceChildren(...content); };
@@ -44,7 +46,9 @@ export default async function home(root) {
     const ep = await episodeToday(plan);
     const cliff = ep.state === 'new' ? (await getMega()).cliff : null; // last night's teaser comes true
     const { episode: next, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer: cliff && cliff.date !== day ? cliff.slot : null });
-    const [open, round, back] = await Promise.all([describeOpen(prog, next, subjects), savedRound(), whereYouWere(activity)]);
+    const [open, round, back, won] = await Promise.all([
+      describeOpen(prog, next, subjects), savedRound(), whereYouWere(activity), getWins().then((w) => winsText(w.week)),
+    ]);
     if (stale()) return;
 
     const done = ep.state === 'complete';
@@ -56,8 +60,7 @@ export default async function home(root) {
     else if (d) put(done ? 'If you like' : d.started ? 'Continue' : 'Next', lessonTitle(d.title), stepLine(d));
     else if (plan.subjects.some((s) => s.st.blocks.length)) {
       put('Mega Story', reason === 'rest' ? 'The rest waits until tomorrow' : 'Everything is done', 'You are free for today');
-    }
-    else put('Mega Story', 'Start your first story', navigator.onLine ? 'Your blocks load once, then it opens' : 'Needs the internet once');
+    } else put('Mega Story', 'Start your first story', navigator.onLine ? 'Your blocks load once, then it opens' : 'Needs the internet once');
 
     today.replaceChildren(dayLine(ep), legBar(ep) || '');
     small.hidden = done || ep.mini || !d;
@@ -66,8 +69,7 @@ export default async function home(root) {
       : back?.long ? ['Good to see you again. Everything you finished is saved.', ...(back.title ? [' You were at ', lessonTitle(back.title), '.'] : [])]
         : ep.fresh ? ['All your blocks are done. A short day keeps them fresh.'] : changeText(plan) ? [changeText(plan)]
           : back?.title && !open ? ['Last time: ', lessonTitle(back.title)] : []));
-    const won = winsOfWeek(activity);
-    fill(wins, ...(won.length ? [h('b', null, 'Last 7 days: '), won.join(', ')] : []));
+    fill(wins, ...(won.length ? [h('b', null, 'This week: '), won.join(', ')] : []));
     map.progress(ep.total ? 1 - Math.max(0, ep.left) / ep.total : 0);
   }
 
@@ -80,9 +82,9 @@ export default async function home(root) {
     small.hidden = true;
   }
 
-  const offSync = onSyncStatus((s) => {
-    const text = { 'signed-out': 'Sync is paused: sign in', error: 'Sync has a problem' }[s.state];
-    fill(sync, ...(text ? [icon('alert', 16), h('span', null, text)] : []));
+  const offSync = onSyncState(async () => {
+    const line = await safetyLine().catch(() => null);
+    if (!gone) safety.replaceChildren(line || '');
   });
   const wake = () => { if (!document.hidden) paint().catch(console.warn); };
   const newDay = setInterval(() => { if (!document.hidden && day !== dayKey()) wake(); }, 60000);

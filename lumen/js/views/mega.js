@@ -16,7 +16,7 @@ import { readyFor, ensureAllReady, onReady, readyProgress } from '../matura/read
 import { dueEchoes, warmupItems } from '../core/memory.js';
 import { query, go } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
-import { describe, stepLine, lessonTitle, dayLine, legBar, legDone, facts, factList, focusHeading, plural, setupLink } from './mega-parts.js';
+import { describe, stepLine, lessonTitle, dayLine, legBar, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
 
 /** "Stuck?" on a failed exam or trainer round: park the block for a few days and go on. */
 export const skipButton = (lb) => h('button', { class: 'btn ghost block', onclick: async () => {
@@ -230,6 +230,7 @@ export default async function megaView(root) {
     const cliff = step ? await saveCliff(cliffhanger({ ...step, n: ep.n })) : null;
     const told = await pendingChronicle(ctx.prog, blocks);
     if (told) await markTold(told.id);
+    const safety = await safetyLine().catch(() => null);
     if (!alive()) return;
     const today = ctx.activity.filter((a) => a.day === dayKey());
     const min = today.reduce((s, a) => s + a.ms, 0) / 60000;
@@ -243,7 +244,8 @@ export default async function megaView(root) {
       cliff ? h('p', { class: 'narration lead' }, rich(cliff.text)) : null,
       h('a', { class: 'btn primary block btn-main', href: '#/' }, 'Finish'),
       ep.mini ? h('button', { class: 'btn ghost block', onclick: async () => { await growEpisode(); reopen(); } }, 'I have more energy: back to the normal day')
-        : step ? h('button', { class: 'btn ghost block', onclick: () => advance(step) }, 'One more step') : null);
+        : step ? h('button', { class: 'btn ghost block', onclick: () => advance(step) }, 'One more step') : null,
+      safety);
   }
 
   /* ---- Nothing to play: load the blocks, or everything is done ---- */

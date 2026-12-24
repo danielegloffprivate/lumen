@@ -147,7 +147,7 @@ async function apply(patch, before) {
 
 /* ---- Where the number comes from ---- */
 function howPanel(plan, ep, total) {
-  const reserve = !ep.bonus && !ep.fresh;
+  const reserve = !ep.fresh;
   return panel('plan-how', 'Where this number comes from', { open: false, summary: `${plural(total.blocksLeft, 'block')} left, spread over your study days` },
     h('div', { class: 'stack small' },
       h('p', null, h('b', { class: 'num' }, fmtMin(total.playMinutes)), ` for ${plural(total.blocksLeft, 'block')}, repetition included.`),

@@ -1,4 +1,5 @@
 // Pieces the Mega Story screens and Home share: the next step in words, the day's total with its legs, what you achieved.
+import { safetyNotice } from '../sync/notice.js';
 import { h, rich } from '../core/ui.js';
 import { dayKey, getBlock } from '../core/store.js';
 import { getGame } from '../core/registry.js';
@@ -89,20 +90,25 @@ export function facts(list) {
 }
 export const factList = (list) => (list.length ? h('ul', { class: 'facts' }, list.map((t) => h('li', null, t))) : null);
 
-/** The wins of the last seven days. Only what went well; nothing about days off. */
-export function winsOfWeek(activity, now = Date.now()) {
-  const week = activity.filter((a) => a.at > now - 7 * 864e5);
-  const n = (fn) => week.filter(fn).length;
-  const stories = n((a) => a.type === 'story'), exams = n((a) => (a.type === 'exam' || a.type === 'topic-exam') && a.passed);
-  const right = week.filter((a) => ['scene', 'echo', 'exam', 'topic-exam'].includes(a.type)).reduce((s, a) => s + (a.score || 0), 0);
+/** What went well this week (getWins().week), at most three things; nothing about days off. */
+export function winsText(w) {
   const list = [
-    stories && `${plural(stories, 'story', 'stories')} finished`,
-    exams && `${plural(exams, 'block exam')} passed`,
-    right && `${plural(right, 'right answer')}`,
-  ].filter(Boolean);
-  if (list.length) return list;
-  const min = week.reduce((s, a) => s + a.ms, 0) / 60000;
-  return min >= 5 ? [`${fmtMin(min)} studied`] : [];
+    w.blocks && `${plural(w.blocks, 'block')} passed`,
+    w.stories && `${plural(w.stories, 'story', 'stories')} finished`,
+    w.repaired && `${plural(w.repaired, 'mistake')} put right`,
+    w.stuck && `${plural(w.stuck, 'question')} still known after a week`,
+  ].filter(Boolean).slice(0, 3);
+  return list.length || w.minutes < 5 ? list : [`${fmtMin(w.minutes)} studied`];
+}
+
+/** One quiet line when your progress has no second copy (sync/notice.js), or null. */
+export async function safetyLine() {
+  const n = await safetyNotice();
+  if (!n) return null;
+  const el = h('div', { class: 'safety-line small' }, h('p', null, n.text),
+    h('button', { class: 'btn small', onclick: () => n.open() }, n.label),
+    h('button', { class: 'btn ghost small', onclick: async () => { await n.later(); el.remove(); } }, 'Later'));
+  return el;
 }
 
 /** After a day or more away: where you were. No count of the days, nothing to catch up on. */
