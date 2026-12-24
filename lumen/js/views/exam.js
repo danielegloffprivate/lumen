@@ -6,7 +6,7 @@ import { h, rich, toast } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, logActivity } from '../core/store.js';
 import { goBack, query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
-import { takeLead } from './common.js';
+import { takeLead, megaLink } from './common.js';
 import { mathInput } from '../math/input.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
@@ -36,7 +36,7 @@ export default async function examView(root, { kind, id }) {
   if (!total()) {
     root.append(examHead('Exam', title, mega ? '/' : back), h('div', { class: 'card stack' },
       h('p', null, 'This block has no exam questions yet.'),
-      h('a', { class: 'btn', href: mega ? '#/mega' : `#${back}` }, mega ? 'Continue Mega Story' : 'Back')));
+      mega ? megaLink() : h('a', { class: 'btn', href: `#${back}` }, 'Back')));
     return;
   }
 
@@ -188,7 +188,7 @@ export default async function examView(root, { kind, id }) {
     count.hidden = true;
     line.replaceChildren();
     if (!timer) begin();
-    result = examResult(stage, { kind, id, block, topic, mega, pass, state, saver, timer, back, lang });
+    result = examResult(stage, { kind, id, block, topic, mega, pass, state, saver, timer, back });
   }
 
   if (kept && state.handedIn) grade(); // the app closed before the result was saved

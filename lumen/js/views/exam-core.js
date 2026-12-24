@@ -3,6 +3,7 @@ import { shuffle, sample, shuffleOptions } from '../core/ui.js';
 import { keyFor } from '../core/memory.js';
 import { instantiate, usableTemplates } from '../math/templates.js';
 import * as math from '../math/expr.js';
+import { wrongOptions } from '../games/gaps.js';
 
 /* ---------------- the language of the questions ---------------- */
 /** 'de', 'fr', 'en' … for the lang attribute: lesson content is German unless the subject is another language. */
@@ -16,14 +17,6 @@ export function langOf(topic) {
 }
 
 /* ---------------- drawing the questions ---------------- */
-const bare = (s) => String(s).toLowerCase().replace(/\$[^$]*\$|\([^)]*\)/g, ' ').replace(/^\s*(der|die|das|the|le|la|les|un|une|l[’'])\s*(?=\S)/, '')
-  .replace(/\s+/g, ' ').trim() || String(s).trim();
-/** "Joule" and "Joule (J)", "Aldose" and "Aldosen": only one of them may be among the choices. */
-export function sameWord(a, b) {
-  const [x, y] = [bare(a), bare(b)].sort((p, q) => p.length - q.length);
-  return x === y || (x.length >= 4 && y.startsWith(x) && y.length - x.length <= 2);
-}
-
 // Every kind of block material becomes the same kind of question: multiple choice, or (maths) an exercise to solve.
 function questionsFrom(lb, lang, { exam = Infinity, quiz = 0, facts = 0, cloze = 0, gen = 0 } = {}) {
   const out = [];
@@ -37,10 +30,8 @@ function questionsFrom(lb, lang, { exam = Infinity, quiz = 0, facts = 0, cloze =
   sample(lb.exam || [], exam).forEach((q) => mc('x', q));
   sample(lb.quiz || [], quiz).forEach((q) => mc('q', q));
   sample(lb.facts || [], facts).forEach((f) => add({ prompt: f.statement, label: 'True or false?', options: ['True', 'False'], answer: f.isTrue ? 0 : 1, explain: f.explain, fixed: true, key: keyFor('f', f.statement) }));
-  const pool = [...(lb.cloze || []).map((c) => c.answer), ...(lb.terms || []).map((t) => t.term)];
   sample(lb.cloze || [], cloze).forEach((c) => {
-    const others = [];
-    for (const x of shuffle(pool)) if (others.length < 3 && ![c.answer, ...others].some((y) => sameWord(x, y))) others.push(x);
+    const others = wrongOptions(lb, c.answer);
     if (others.length >= 2) add({ prompt: c.sentence, label: 'Fill the gap', options: [c.answer, ...others], answer: 0, explain: c.hint, key: keyFor('c', c.sentence) });
   });
   return out;

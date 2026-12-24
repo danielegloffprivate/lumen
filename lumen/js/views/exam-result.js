@@ -1,7 +1,7 @@
 // After handing in: the result with the next step on top, then saving, then the mistakes (folded) and a short round on them.
 import { icon } from '../core/icons.js';
 import { h, rich, scoreRing } from '../core/ui.js';
-import { getBlock, getBlocks, updateProgress, logActivity, needsSecure, progressMap, blockDone } from '../core/store.js';
+import { getBlock, updateProgress, logActivity, needsSecure, getProgress } from '../core/store.js';
 import { goBack } from '../core/router.js';
 import { stepDone, setReplay, getReplay } from '../matura/mega.js';
 import { recordAnswers, recordAnswer } from '../core/memory.js';
@@ -11,6 +11,7 @@ import { checkAnswer } from '../math/expr.js';
 import { mathInput } from '../math/input.js';
 import { tex } from '../math/render.js';
 import { skipButton } from './mega.js';
+import { megaLink, wayOn, stepButton } from './common.js';
 import { mark, look, lookAt } from './exam-core.js';
 import { pips, toTop } from './exam-parts.js';
 import { dayLeft } from './exam-day.js';
@@ -18,7 +19,7 @@ import { dayLeft } from './exam-day.js';
 const REPLAY_BELOW = 0.6; // with fewer right answers, playing the story again helps more than another try
 
 /** Shows and saves the result. Returns { stop } for leaving the screen. */
-export function examResult(stage, { kind, id, block, topic, mega, pass, state, saver, timer, back, lang }) {
+export function examResult(stage, { kind, id, block, topic, mega, pass, state, saver, timer, back }) {
   const isBlock = kind === 'lb';
   const { questions, answers } = state;
   const m = mark(questions, answers, pass);
@@ -64,14 +65,11 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
     if (!practice) paint();
   }
 
-  // What comes after this block: its exercise trainer, or the next block of the topic.
+  // What comes after this block: its exercise trainer, or the next open block.
   async function whatNext() {
     if (!m.passed || !isBlock) return;
-    const prog = await progressMap();
-    train = needsSecure(block) && !prog.get(id)?.mathSecure;
-    if (train || mega) return;
-    const list = await getBlocks(block.topicId), at = list.findIndex((b) => b.id === id);
-    next = [...list.slice(at + 1), ...list.slice(0, Math.max(0, at))].find((b) => !blockDone(prog.get(b.id), b)) || null;
+    train = needsSecure(block) && !(await getProgress(id)).mathSecure;
+    if (!mega) next = await wayOn(block);
   }
 
   /* ---------------- the result ---------------- */
@@ -89,11 +87,9 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
     const mistakes = missed.length === 1 ? 'mistake' : `${missed.length} mistakes`;
     const round = (main) => (missed.length && !practised ? h('button', { class: `btn block ${main ? 'primary' : ''}`, onclick: startRound }, `Go through the ${mistakes}`) : null);
     const done = (main) => h('button', { class: `btn block ${main ? 'primary' : ''}`, onclick: () => goBack(back) }, 'Done');
-    const steps = mega ? [h('button', { class: 'btn primary block', onclick: () => location.replace('#/mega') }, 'Continue Mega Story'), round(false)]
+    const steps = mega ? [megaLink(), round(false)]
       : !m.passed ? [round(true), done(practised)]
-        : [train ? h('a', { class: 'btn primary block', href: `#/play/${id}/drill` }, 'Exercise trainer: 3 in a row')
-          : next ? h('a', { class: 'btn primary block', href: `#/lb/${next.id}` }, h('span', { class: 'ellipsis', lang }, `Next block: ${next.title}`)) : null,
-        round(false), done(!train && !next)];
+        : [next ? stepButton(next) : null, round(false), done(!next)];
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
       scoreRing(m.score, m.max, { pass }),
       h('h1', { class: 'center exam-focus', tabindex: '-1' }, m.passed ? 'Passed' : 'Not yet'),
