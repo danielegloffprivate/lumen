@@ -9,7 +9,7 @@ import { OFFICIAL, SLOTS, subjectsFor } from '../data/matura.js';
 import { readyIndex, ensureAllReady, onReady } from '../matura/readymade.js';
 import { go, goBack, query, render } from '../core/router.js';
 import {
-  CHOICES, STEPS, FIXED, LEVELS, optionOf, clash, hardClash, assumedDate, lastSession, dateProblem, niceDate,
+  CHOICES, STEPS, ASK, FIXED, LEVELS, optionOf, clash, hardClash, assumedDate, lastSession, dateProblem, niceDate,
   draftFrom, isOpen, isComplete, isChanged, datesClash, saveSetup, ownTopics,
 } from './setup-rules.js';
 
@@ -162,7 +162,7 @@ function haveProgress() {
 
 function levelStep(ctx) {
   const { root, draft } = ctx;
-  head(ctx, 'One subject on the extended level?', [de('Erweitertes Niveau'), ' (extended level): harder, and it counts three times. At most one of these.']);
+  head(ctx, ASK.level, [de('Erweitertes Niveau'), ' (extended level): harder, and it counts three times. At most one of these.']);
   const pick = (id, title, note) => h('button', {
     class: `option setup-option ${draft.level === id ? 'picked' : ''}`, 'aria-pressed': String(draft.level === id),
     onclick: () => { draft.level = id; answered(ctx); },
@@ -181,7 +181,7 @@ function levelStep(ctx) {
 function dateStep(ctx) {
   const { root, step, draft, saved } = ctx;
   const part = step === 'part1' ? 1 : 2;
-  head(ctx, part === 1 ? 'When is your first exam part?' : 'And the second part?',
+  head(ctx, ASK[step],
     part === 1 ? [de('1. Teilprüfung'), ' (first partial exam). Lumen plans your days back from here. You can change the date at any time.']
       : [de('2. Teilprüfung'), ' (second partial exam), usually one session later.']);
 
