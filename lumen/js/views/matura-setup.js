@@ -1,6 +1,6 @@
 // Matura setup. The first time: one decision per screen (subjects, dates, done), then straight into the Mega Story.
 // Later: everything on one page, each line opens its own question. Every answer is kept as a draft at once.
-import { h, topbar, toast } from '../core/ui.js';
+import { h, topbar, toast, field } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { db } from '../core/db.js';
 import { getMatura, dateKey } from '../core/store.js';
@@ -123,7 +123,7 @@ const nextButton = (ctx) => h('button', { class: 'btn primary block setup-next',
 /** Somebody who used Lumen before: their progress comes back instead of a new setup. */
 function haveProgress() {
   const input = h('input', { type: 'file', accept: '.json,application/json', class: 'hidden', 'aria-label': 'Backup file' });
-  const error = h('p', { class: 'field-error', role: 'alert' });
+  const error = h('p', { class: 'say-error', role: 'alert' });
   input.addEventListener('change', async () => {
     const file = input.files[0];
     input.value = '';
@@ -179,9 +179,8 @@ function dateStep(ctx) {
     part === 1 ? [de('1. Teilprüfung'), ' (first partial exam). Lumen plans your days back from here. You can change the date at any time.']
       : [de('2. Teilprüfung'), ' (second partial exam), usually one session later.']);
 
-  const error = h('p', { class: 'field-error', id: 'exam-date-error', role: 'alert' });
-  const input = h('input', { class: 'input', type: 'date', id: 'exam-date', min: dateKey(), value: draft.dates[step] || '', 'aria-describedby': 'exam-date-error' });
-  const show = (text) => { error.textContent = text; input.setAttribute('aria-invalid', String(!!text)); input.classList.toggle('bad', !!text); };
+  const input = h('input', { class: 'input', type: 'date', id: 'exam-date', min: dateKey(), value: draft.dates[step] || '' });
+  const box = field('First exam day of this part', input);
   const past = saved?.dates?.[step]; // a date that has passed since it was entered may stay
   const problem = () => (input.value && input.value === past ? '' : dateProblem(part, input.value, draft.dates));
   const set = (iso, { assumed = false, same = false } = {}) => {
@@ -192,19 +191,18 @@ function dateStep(ctx) {
   };
   const next = h('button', { class: 'btn primary block', onclick: () => {
     const text = problem();
-    show(text);
-    if (text) return input.focus();
+    box.error(text);
+    if (text) return;
     // Untouched: an assumed date stays marked as assumed.
     set(input.value, { assumed: input.value === draft.dates[step] && !!draft.assumed[step] });
   } }, ctx.first ? 'Next' : 'Use this date');
-  // Typing a year passes through impossible dates, so the check waits until the field holds a whole date or is left.
-  input.addEventListener('change', () => { if (input.value) show(+input.value.slice(0, 4) < 1000 ? '' : problem()); });
-  input.addEventListener('blur', () => { if (input.value) show(problem()); });
+  // Typing a year passes through impossible dates, so the check waits until the field holds a whole date.
+  input.addEventListener('change', () => { if (input.value) box.error(+input.value.slice(0, 4) < 1000 ? '' : problem()); });
 
   const guess = assumedDate(part, draft.dates.part1);
   const other = (title, note, fn) => h('button', { class: 'option setup-option', onclick: fn }, h('b', null, title), h('span', { class: 'small muted' }, note));
   root.append(
-    h('div', { class: 'field setup-date' }, h('label', { for: 'exam-date' }, 'First exam day of this part'), input, error,
+    h('div', { class: 'setup-date' }, box,
       draft.assumed[step] && draft.dates[step] ? h('p', { class: 'small muted' }, 'This is an assumed date. Enter the real one as soon as you know it.') : null),
     next,
     h('section', { class: 'setup-group' }, h('h3', null, 'No date yet?'), h('div', { class: 'options' },
@@ -276,7 +274,7 @@ async function overview(ctx) {
   const row = (step, label, value, { error = '', note = '', chip = null } = {}) => h('button', {
     class: 'list-row setup-row', onclick: () => openStep(step, ''),
   }, h('span', { class: 'grow' }, h('span', { class: 'small muted' }, label), h('b', null, value), chip,
-    error ? h('span', { class: 'field-error' }, error) : null, note ? h('span', { class: 'small muted' }, note) : null), icon('next', 18));
+    error ? h('span', { class: 'say-error' }, error) : null, note ? h('span', { class: 'small muted' }, note) : null), icon('next', 18));
 
   const choices = await Promise.all(CHOICES.map(async ({ id, name, gloss }) => {
     const opt = optionOf(id, draft.choices[id]);

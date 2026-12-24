@@ -686,7 +686,7 @@ body::before {
 .setup .mega-btn { margin-top: var(--s5); }
 .setup-next, .setup-second { margin-top: var(--s4); }
 .setup-date { margin: var(--s4) 0; }
-.setup-date p { margin: 0; }
+.setup-date p { margin: var(--s2) 0 0; }
 .setup-note { margin-top: var(--s4); }
 .setup-sum { display: grid; grid-template-columns: auto 1fr; gap: var(--s2) var(--s4); margin: var(--s4) 0; }
 .setup-sum dt { color: var(--muted); }
@@ -695,8 +695,14 @@ body::before {
 .setup-row { width: 100%; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; font: inherit; cursor: pointer; }
 .setup-row .grow { display: grid; gap: var(--s1); justify-items: start; }
 .setup-save { position: sticky; bottom: calc(var(--safe-b) + var(--s3)); z-index: 5; margin-top: var(--s5); padding: var(--s4); background: var(--float); box-shadow: var(--lift); }
-.field-error { margin: 0; color: var(--bad); font-size: var(--t-s); font-weight: var(--w-strong); }
-.field-error:empty { display: none; }
+/* Matura tab */
+.so-far { margin: var(--s1) 0 0; }
+.part-date { font-weight: var(--w-normal); }
+.part-date::before { content: "· "; margin-left: var(--s1); }
+.page-links { padding: var(--s1) 1.1rem; }
+.page-links .grow { display: grid; }
+.say-error { margin: 0; color: var(--bad); font-size: var(--t-s); font-weight: var(--w-strong); }
+.say-error:empty { display: none; }
 /* ===== end: pages ===== */
 
 
