@@ -21,6 +21,7 @@ export const BLOB_STORES = ['sources', 'media'];
      sync    → travels to your other devices
      backup  → is part of a backup file
      journey → belongs to one journey: saved, cleared and loaded with it (matura/journeys.js)
+     park    → stays on this device, but is put aside and brought back with its journey
      reset   → only cleared with it */
 export const KV_KINDS = {
   matura: { sync: true, backup: true },         // subjects, levels, exam dates (core/store.js)
@@ -35,7 +36,8 @@ export const KV_KINDS = {
   mega: { sync: true, backup: true, journey: true },   // the state of the Mega Story (matura/mega.js)
   stats: { sync: true, backup: true, journey: true },
   'mem:': { sync: true, backup: true, journey: true }, // questions that come back (core/memory.js)
-  'draft:': { backup: true, journey: true },    // half-finished exams, stories and rounds (core/drafts.js)
+  'draft:': { park: true },                     // half-finished exams, stories and rounds (core/drafts.js)
+  'parked:': {},                                // those of a saved journey, until it is loaded again
   'draft:add': {}, 'draft:add:': {}, 'draft:add-files:': {}, 'draft:chat:': {}, 'draft:matura-setup': {}, // half-filled forms
   speed: { reset: true }, dayGoal: { reset: true },    // worked out again from the progress; gone when that is cleared
   settings: {}, syncConfig: {}, syncState: {}, usage: {}, backupState: {}, // this device only

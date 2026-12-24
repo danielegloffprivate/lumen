@@ -224,7 +224,6 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
   const lb = {
     id: extra.id || r.id || uid(),
     title: s(r.title, 'Untitled block'),
-    emoji: s(r.emoji, '📘').slice(0, 4) || '📘',
     intro: normIntro(r.intro),
     overview: paras(r.overview),
     keyPoints: arr(r.keyPoints).map((x) => s(x)).filter(Boolean),
@@ -248,7 +247,7 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
 
 /* ---------- packs (import / export) ---------- */
 // { format: 'lumen-pack', version: 2,
-//   topic: { title, emoji, summary, sources: [ { kind, name, url } ] },
+//   topic: { title, summary, sources: [ { kind, name, url } ] },
 //   groups: [ { title, blocks: [ <BLOCK_SCHEMA objects, with sources: [{ source: 1, location }]> ] } ] }
 // Version-1 packs (topic.source + block.sourceLocation) still import.
 const hasContent = (lb) => lb.story.scenes.length > 0 || lb.exam.length > 0 || lb.quiz.length > 0 || lb.math.templates.length > 0;
@@ -276,7 +275,6 @@ export function packToTopic(pack) {
   const topic = {
     id: topicId,
     title: s(t.title, 'Imported topic'),
-    emoji: s(t.emoji, '📚').slice(0, 4),
     summary: s(t.summary),
     sources,
     subjectId: s(t.subjectId) || null,
@@ -295,7 +293,7 @@ export function topicToPack(topic, blocks) {
   return {
     format: 'lumen-pack',
     version: 2,
-    topic: { title: topic.title, emoji: topic.emoji, summary: topic.summary, subjectId: topic.subjectId || undefined, sources: topicSources(topic).map(({ kind, name, url }) => ({ kind, name, url })) },
+    topic: { title: topic.title, summary: topic.summary, subjectId: topic.subjectId || undefined, sources: topicSources(topic).map(({ kind, name, url }) => ({ kind, name, url })) },
     groups: topic.groups.map((g) => ({ title: g.title, blocks: g.blockIds.map((id) => byId.get(id)).filter(Boolean).map(strip) })),
   };
 }

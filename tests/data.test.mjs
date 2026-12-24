@@ -64,6 +64,20 @@ test('a save is never replaced by one with less in it', async () => {
   assert.deepEqual((await journeys.listSaves()).map((s) => s.data.progress.map((p) => p.id).join()).sort(), ['b1', 'b2']);
 });
 
+test('a half-finished exam waits until its journey is loaded again', async () => {
+  const drafts = await app('core/drafts.js');
+  await store.updateProgress('b1', (p) => { p.storyDone = true; });
+  await drafts.saveDraft('exam:lb:b1', { i: 3 });
+  await drafts.saveDraft('add:topic', 'my text');
+  await journeys.startJourney('One');
+  assert.equal(await drafts.loadDraft('exam:lb:b1'), null);
+  assert.equal(await drafts.loadDraft('add:topic'), 'my text');
+  const [save] = await journeys.listSaves();
+  assert.ok(!JSON.stringify(save).includes('draft:')); // never leaves the device
+  await journeys.loadJourney(save.id);
+  assert.deepEqual(await drafts.loadDraft('exam:lb:b1'), { i: 3 });
+});
+
 test('savings at the same moment all count', async () => {
   await Promise.all([1, 2, 3].map(() => store.updateProgress('b1', (p) => { p.examAttempts++; })));
   assert.equal((await store.getProgress('b1')).examAttempts, 3);

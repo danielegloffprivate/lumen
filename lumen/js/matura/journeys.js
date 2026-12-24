@@ -2,8 +2,9 @@
 // Exactly one journey is live: its progress sits in the normal stores, so the rest of the app knows nothing about this.
 //   Start new journey → the live one is put into a save, then everything you've done goes back to zero.
 //   Load a save       → the live one is put into its save first, then the chosen one comes back exactly as you left it.
-// A journey is: stories, exams, exercises, half-finished exams, study time and streak, questions that come back,
+// A journey is: stories, exams, exercises, study time and streak, questions that come back,
 // trial exam attempts, the Mega Story (the kv kinds marked `journey` in core/db.js).
+// Half-finished exams and rounds wait on this device until their journey is loaded again (kv 'parked:<id>').
 // Shared by all journeys: subjects, dates, settings, blocks and materials.
 // kv 'journey' = { id, name, startedAt, epoch } (the live one) · kv 'save:<id>' = { …journey, savedAt, sum, data }. Both sync.
 //
@@ -17,6 +18,7 @@ const STORES = ['progress', 'activity', 'kv', 'trials'];
 const FIRST = { id: 'first', name: 'Journey 1', startedAt: null };
 const inJourney = (key) => !!kvKind(key).journey;
 const clean = ({ _mtime, _dirty, epoch, ...rest }) => rest;
+const parkedOf = (kv) => kv.filter((r) => kvKind(r.key).park).map(clean); // half-finished exams and rounds
 const isSave = (r) => String(r.key).startsWith('save:');
 
 export async function currentJourney() {
@@ -69,6 +71,7 @@ async function keep(t, { data, kv, journey }, name) {
     key: `save:${id}`,
     value: { id, name: other ? freeName(wanted, names) : wanted, startedAt: journey.startedAt, savedAt: Date.now(), sum: summary(data), data },
   });
+  await t.put('kv', { key: `parked:${id}`, value: parkedOf(kv) });
   return true;
 }
 
@@ -79,7 +82,7 @@ async function wipe(t, { data, kv, trials }, epoch) {
   data.activity.forEach((a) => t.del('activity', a.id));
   // These two are set to zero instead of deleted: the zero has to win over the old state of another device.
   const zero = { mega: { episode: 0, legs: 0, history: [] }, stats: { streak: 0, lastDay: null } };
-  kv.filter((r) => (inJourney(r.key) && !zero[r.key]) || kvKind(r.key).reset).forEach((r) => t.del('kv', r.key));
+  kv.filter((r) => (inJourney(r.key) && !zero[r.key]) || kvKind(r.key).reset || kvKind(r.key).park).forEach((r) => t.del('kv', r.key));
   await Promise.all(Object.entries(zero).map(([key, value]) => t.put('kv', { key, value, epoch })));
   await Promise.all(trials.filter((x) => x.attempts?.length).map((x) => t.put('trials', { ...x, attempts: [], epoch })));
 }
@@ -109,7 +112,7 @@ export async function listSaves() {
     .map((s) => ({ ...s, own: s.id === cur.id }))
     .sort((a, b) => (b.sum?.last || b.savedAt) - (a.sum?.last || a.savedAt));
 }
-export const deleteSave = (id) => db.del('kv', `save:${id}`);
+export const deleteSave = (id) => db.delMany('kv', [`save:${id}`, `parked:${id}`]);
 /** Is there anything done in the live journey? */
 export const hasProgress = async () => !isEmpty((await live(db)).data);
 
@@ -134,9 +137,10 @@ async function replaceLive(t, now, data, journey) {
 
 /** Save the live journey and bring another one back. Its save stays as a safety copy until you leave it again. */
 export const loadJourney = (id) => db.atomic(STORES, async (t) => {
-  const save = (await t.get('kv', `save:${id}`))?.value;
+  const [save, parked] = await Promise.all([t.get('kv', `save:${id}`), t.get('kv', `parked:${id}`)]).then((l) => l.map((r) => r?.value));
   if (!save?.data) throw new Error('This save could not be found.');
   await replaceLive(t, await live(t), save.data, save);
+  (parked || []).forEach((r) => t.put('kv', r));
 });
 
 /** The journey of a backup file becomes the live one (core/backup.js); the live one goes into the saves. */

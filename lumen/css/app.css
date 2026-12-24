@@ -663,7 +663,7 @@ body::before {
 .panel-body ol { padding-left: 1.2em; }
 .panel-body li + li { margin-top: var(--s1); }
 .row-line { display: inline-flex; align-items: center; gap: var(--s1); }
-.choice-label { color: var(--muted); font-size: var(--t-s); font-weight: var(--w-strong); }
+.choice-label { font-size: var(--t-s); font-weight: var(--w-strong); }
 .choice-label + .seg button { flex: 1; min-height: 44px; }
 .say:empty { display: none; }
 .sync-status { display: flex; align-items: flex-start; gap: var(--s3); }

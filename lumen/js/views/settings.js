@@ -100,8 +100,8 @@ export async function claudePanel(root) {
 
   root.append(h('div', { class: 'stack' },
     h('p', { class: 'muted' }, 'Optional. Claude makes blocks from your own material and checks answers in your own words. The ready-made blocks don’t need it.'),
-    field('How to make new blocks', select('genVia', [['chat', 'Claude chat: copy and paste, no extra cost'], ['api', 'API key: by itself, you pay per use']], s.genVia || 'chat'),
-      { hint: 'With Claude chat, Lumen gives you a text to paste into claude.ai, and you paste the answer back.' }),
+    field('How to make new blocks', select('genVia', [['chat', 'Claude chat (no extra cost)'], ['api', 'API key (you pay per use)']], s.genVia || 'chat'),
+      { hint: 'With Claude chat you copy a text into claude.ai and paste the answer back. With an API key it runs by itself.' }),
     keyField,
     h('div', { class: 'btn-row' }, h('button', { class: 'btn', onclick: act(async () => {
       if (!key.value.trim()) { keyField.error('Enter your key first.'); return; }
