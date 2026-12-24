@@ -680,9 +680,9 @@ h2.exam-focus { line-height: 1.4; }
 .exam-total { position: sticky; top: calc(env(safe-area-inset-top, 0px) + var(--s2)); z-index: 3; }
 .exam-sum { display: block; font-size: var(--t-xl); }
 .exam-model { color: var(--good); }
+/* Oral */
+.oral-clock { display: block; font-size: var(--t-2xl); }
 /* Result */
-.exam-day:empty { display: none; }
-.exam-day .bar { margin-bottom: var(--s2); }
 .exam-review b, .exam-review .small { display: block; }
 .exam-mistake + .exam-mistake { margin-top: var(--s4); padding-top: var(--s4); border-top: 1px solid var(--line); }
 .exam-mistake > * + * { margin-top: var(--s3); }
