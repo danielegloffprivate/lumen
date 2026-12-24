@@ -406,9 +406,9 @@ export default async function storyView(root, { id }) {
       h('h1', { class: 'center' }, 'Story complete'),
       h('p', { class: 'center muted num' }, `${facts}.${max ? ` Recall round: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
       lb.story.ending ? h('div', { class: 'narration muted', lang }, h('p', null, rich(lb.story.ending))) : null,
-      h('div', { class: 'card' }, h('div', { class: 'section-title' }, 'Remember'), h('ul', { class: 'keypoints', lang }, lb.keyPoints.map((k) => h('li', null, rich(k))))),
       now ? h('p', { class: 'day-line num' }, leftToday(now.left)) : null,
       mega ? megaLink() : on ? stepButton(on) : null,
+      h('div', { class: 'card' }, h('div', { class: 'section-title' }, 'Remember'), h('ul', { class: 'keypoints', lang }, lb.keyPoints.map((k) => h('li', null, rich(k))))),
       h('a', { class: 'btn ghost block', href: `#/lb/${id}` }, 'Back to the block')));
   }
 

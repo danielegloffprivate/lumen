@@ -672,7 +672,7 @@ body::before {
 
 /* Introduction: one screen, the start button always in view */
 .intro-screen .narration { margin: var(--s3) 0 0; line-height: 1.55; }
-.intro-goal { margin: 0; color: var(--muted); }
+.stack > .intro-goal { margin: var(--s2) 0 var(--s4); color: var(--muted); }
 .intro-goal b { color: var(--text); font-weight: var(--w-strong); }
 .intro-picture .drawing { max-width: 340px; }
 .intro-picture .figure { margin: 0; padding-bottom: var(--s3); }
@@ -690,8 +690,8 @@ body::before {
 .guess { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) var(--s3); color: var(--muted); font-size: var(--t-s); }
 .guess b { padding: .15rem .6rem; background: var(--card-2); color: var(--text); font-weight: var(--w-strong); }
 .scene-end { margin-top: var(--s4); }
-.day-line { margin: 0; text-align: center; color: var(--muted); font-size: var(--t-s); min-height: 1.4em; }
-.day-line + .day-line { margin-top: 0; }
+.stack > .day-line { margin: var(--s4) 0 0; text-align: center; color: var(--muted); font-size: var(--t-s); min-height: 1.4em; }
+.stack > .day-line + .day-line { margin-top: 0; }
 .reread { padding: 0; }
 .reread > summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: var(--s2) 1.15rem; color: var(--muted); font-size: var(--t-s); }
 .reread > :not(summary) { padding-inline: 1.15rem; }
