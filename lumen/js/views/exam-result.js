@@ -88,7 +88,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
     const done = (main) => h('button', { class: `btn block ${main ? 'primary' : ''}`, onclick: () => goBack(back) }, 'Done');
     const steps = mega ? [megaLink(), round(false)]
       : !m.passed ? [round(true), done(practised)]
-        : [next ? stepButton(next) : null, round(false), done(!next)];
+        : [next ? stepButton(next) : done(true), round(false), next ? done(false) : null];
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
       scoreRing(m.score, m.max, { pass }),
       h('h1', { class: 'center exam-focus', tabindex: '-1' }, m.passed ? 'Passed' : 'Not yet'),
@@ -202,10 +202,10 @@ function mistake(q, a, ok, withBlock, open = false) {
   const why = (k) => (ok[k] || notes[k] ? '' : checkAnswer(a[k], specs[k]).message || '');
   const mine = blank ? 'Left open'
     : !q.exercise ? h('span', { lang: q.fixed ? null : q.lang }, rich(q.options[a]))
-      : q.exercise.answers.map((s, k) => h('div', { class: 'exam-part' }, many ? icon(ok[k] ? 'check' : 'close', 16) : null,
+      : q.exercise.answers.map((s, k) => [h('div', { class: 'exam-part' }, many ? icon(ok[k] ? 'check' : 'close', 16) : null,
         h('span', null, `${many ? `${/^[a-z]\)/.exec(s.label || '')?.[0] || `${k + 1}.`} ` : ''}${String(a[k] || '').trim() || 'left open'}`),
-        notes[k] && String(a[k] || '').trim() ? h('span', { class: 'small muted' }, ' (could not be read)') : null,
-        why(k) ? h('div', { class: 'small muted' }, why(k)) : null));
+        notes[k] && String(a[k] || '').trim() ? h('span', { class: 'small muted' }, ' (could not be read)') : null),
+      why(k) ? h('div', { class: 'small muted' }, why(k)) : null]);
   return h('div', { class: `exam-mistake ${open ? 'card' : ''}` },
     withBlock ? h('div', { class: 'small muted', lang: q.lang }, q.from) : null,
     q.label && !q.exercise ? h('div', { class: 'small muted' }, q.label) : null,

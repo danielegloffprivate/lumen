@@ -3,7 +3,7 @@
 // Every answer is saved at once (draft 'exam:<kind>:<id>'), so an exam goes on at the same question after a closed app.
 // Handing in is saved too, before anything is shown: there is no way back into an exam whose result you have seen.
 import { h, rich, toast } from '../core/ui.js';
-import { getBlock, getBlocks, getTopic, getSettings, logActivity } from '../core/store.js';
+import { getBlock, getBlocks, getTopic, getSettings, getProgress, logActivity } from '../core/store.js';
 import { goBack, query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
 import { takeLead, megaLink } from './common.js';
@@ -19,7 +19,7 @@ const gone = (text) => { toast(text, 'bad'); location.replace('#/'); };
 
 export default async function examView(root, { kind, id }) {
   const isBlock = kind === 'lb', key = `exam:${kind}:${id}`;
-  const [settings, block] = await Promise.all([getSettings(), isBlock ? getBlock(id) : null]);
+  const [settings, block, before] = await Promise.all([getSettings(), isBlock ? getBlock(id) : null, getProgress(isBlock ? id : `topic:${id}`)]);
   const topic = await getTopic(isBlock ? block?.topicId : id);
   if (isBlock ? !block : !topic) return gone(isBlock ? 'This block no longer exists.' : 'This topic no longer exists.');
   const mega = query().get('mega') === '1'; // started from Mega Story: return there
@@ -68,6 +68,8 @@ export default async function examView(root, { kind, id }) {
       lead,
       h('h1', null, 'Ready?'),
       h('p', { class: 'muted' }, `${facts()}. Take your time.`),
+      // Also after a reload of the result: the last try was not lost.
+      before.examAttempts ? h('p', { class: 'muted' }, `Best result so far: ${Math.floor(before.examBest * 100 + 1e-6)}%${before.examPassed ? ', passed' : ''}. It stays saved.`) : null,
       h('p', { class: 'muted' }, [paper(), 'Stuck on a question? Skip it and come back to it. Every answer is saved at once.'].filter(Boolean).join(' ')),
       h('button', { class: 'btn primary block', onclick: running }, 'Start exam'),
       mega ? h('button', { class: 'btn ghost block', onclick: () => location.replace('#/mega') }, 'Back to the Mega Story') : null));
