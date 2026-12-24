@@ -67,7 +67,7 @@ registerSource({
     const error = h('p', { class: 'say-error', role: 'alert' });
     const drop = h('button', { class: 'drop', type: 'button', onclick: () => input.click() });
     const show = (source) => drop.replaceChildren(...(source
-      ? [icon('check', 28), h('b', null, source.name), h('span', { class: 'small muted' }, `${(source.blob.size / MB).toFixed(1)} MB. Tap to choose another file.`)]
+      ? [icon('check', 28), h('b', null, source.name), h('span', { class: 'small muted' }, `${source.blob.size < MB ? `${Math.max(1, Math.round(source.blob.size / 1024))} KB` : `${(source.blob.size / MB).toFixed(1)} MB`}. Tap to choose another file.`)]
       : [icon('file', 28), h('b', null, 'Choose a file'), h('span', { class: 'small muted' }, 'PDF, photo of a page, or text')]));
     const handle = async (file) => {
       if (!file) return;
