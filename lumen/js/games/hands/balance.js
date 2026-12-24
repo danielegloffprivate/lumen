@@ -114,7 +114,7 @@ function playEq(stage, t, ctx) {
   const task = h('p', { class: 'small muted', style: { margin: '.3rem 0 0' } }, 'Change the numbers in front until every beam is level.');
   const help = way('Show me one number', () => {
     const i = x.findIndex((v, j) => v !== sol[j]); if (i < 0 || over) return;
-    ctx.slip(`This one is filled in for you: **${sol[i]}** in front of ${inText(q.all[i].f)}.`); x[i] = sol[i]; paint(i);
+    ctx.slip(); ctx.say(null, `This one is filled in for you: **${sol[i]}** in front of ${inText(q.all[i].f)}.`); x[i] = sol[i]; paint(i);
   });
 
   function step(i, d) { const v = x[i] + d; if (over || v < 1 || v > top) return; x[i] = v; vibrate(6); ctx.say(); paint(i, d); }
@@ -163,7 +163,7 @@ function playSalt(stage, t, ctx) {
   const help = way('Show me one ion', () => {
     if (over) return;
     const i = n[0] !== sol[0] ? 0 : 1, d = Math.sign(sol[i] - n[i]);
-    ctx.slip(`${d > 0 ? 'One more' : 'One less'} ${inText(label(i))}. The salt needs ${sol[i]} of them.`); change(i, d);
+    ctx.slip(); ctx.say(null, `${d > 0 ? 'One more' : 'One less'} ${inText(label(i))}. The salt needs ${sol[i]} of them.`); change(i, d);
   });
   function step(i, d) { if (over || n[i] + d < 0 || total(i) + d * ions[i][1] > LIMIT) return; vibrate(6); ctx.say(); change(i, d); }
   function change(i, d) {

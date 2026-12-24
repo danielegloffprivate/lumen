@@ -142,7 +142,7 @@ function playNotes(stage, t, ctx) {
   const help = h('button', { class: 'btn ghost', 'aria-pressed': 'false', style: { flex: '1.6 1 0', paddingInline: '.4rem' }, onclick() { names = !names; help.textContent = names ? 'Hide names' : 'Note names'; help.setAttribute('aria-pressed', names); p.whites(names); slots.forEach((s) => s.given && p.name(s.n)); draw(); } }, 'Note names');
   const undo = h('button', { class: 'btn ghost', onclick() { stop(); const s = order.pop(); if (s) { s.got = null; ctx.say(); draw(); } } }, 'Undo');
   const check = h('button', { class: 'btn primary', onclick: test }, 'Check');
-  const show = h('button', { class: 'btn ghost', onclick() { ctx.slip(); slots.forEach((s) => { s.got = s.n; }); finish(); } }, 'Show me');
+  const show = h('button', { class: 'btn ghost', onclick() { ctx.slip(); slots.forEach((s) => { s.got = s.n; }); finish(false); } }, 'Show me');
   const foot = h('div', { class: 'stack' }, row(undo, show, check), quiet());
   function draw() {
     const on = new Map();
@@ -186,13 +186,13 @@ function playNotes(stage, t, ctx) {
     if (free) { free--; ctx.say(false, where, o); } else ctx.slip(where, o);
     clear(wrong);
   }
-  function finish() {
+  function finish(own = true) {
     over = true; stop(); p.off(); draw();
     const played = slots.map((s) => s.got); played.forEach((n) => p.name(n)); p.show(played);
     const beats = [...played.map((n) => [n]), ...(chord ? [[...new Set(played)]] : [])];
     const again = () => { wake(); stop(); stop = perform(stage, beats, p, { gap: 420 }); };
     help.remove(); foot.replaceChildren(h('button', { class: 'btn block', onclick: again }, 'Play it again')); again();
-    ctx.done(true, t.end || 'That is it.');
+    ctx.done(own, t.end || 'That is it.');
   }
   stage.replaceChildren(h('p', { class: 'ex-goal', lang: langOf(ctx) }, rich(t.goal)), strip, p.box, row(p.lower, help, p.higher), foot);
   slots.forEach((s) => s.given && p.name(s.n));
@@ -286,7 +286,7 @@ function rhythm(stage, t, ctx) {
   const dot = (x, ok, word) => tapLine.append(h('i', { style: { position: 'absolute', left: pct(x), top: ok === false ? '6px' : '2px', bottom: ok === false ? '6px' : '2px', width: '6px', background: ok ? 'var(--good)' : ok === false ? 'transparent' : 'var(--accent)', border: ok === false ? '2px solid var(--bad)' : 0 }, title: word || '' }));
 
   const demo = h('button', { class: 'btn', onclick() { if (state !== 'idle') return; listenTo(() => idle(tries > 0)); } }, 'Hear it');
-  const skip = h('button', { class: 'btn ghost hidden', onclick() { if (state !== 'idle') return; ctx.slip(); listenTo(() => {}); end(); } }, 'Show me and move on');
+  const skip = h('button', { class: 'btn ghost hidden', onclick() { if (state !== 'idle') return; ctx.slip(); listenTo(() => {}); end(false); } }, 'Show me and move on');
   const buttons = row(demo, skip), note = h('p', { class: 'small muted', style: { marginBottom: 0 } }, 'No sound? Turn off silent mode, or follow the numbers: they light up on every beat.');
   /** plays the rhythm, blocks light up */
   function listenTo(then) {
@@ -330,10 +330,10 @@ function rhythm(stage, t, ctx) {
     if (free) { free--; ctx.say(false, text, o); } else ctx.slip(text, o);
     skip.classList.remove('hidden'); idle(true);
   }
-  function end() {
+  function end(own = true) {
     state = 'done'; pattern.classList.remove('hidden'); pad.remove(); note.remove(); skip.remove();
     buttons.replaceChildren(h('button', { class: 'btn', onclick: () => listenTo(() => { state = 'done'; }) }, 'Play it again'));
-    ctx.done(true, t.end || 'That is the rhythm.');
+    ctx.done(own, t.end || 'That is the rhythm.');
   }
   let last = 0;
   pad.addEventListener('pointerdown', (e) => { if (e.button) return; last = performance.now(); tap(e); });

@@ -116,7 +116,7 @@ function playCopy(stage, t, ctx) {
   const grid = h('div', { role: 'img', style: { display: 'grid', gridTemplateColumns: `1.1rem ${Array(n / 3).fill('repeat(3, minmax(0, 1fr))').join(' 2px ')} 1.1rem`, gap: '2px', margin: '.35rem 0' } }, end(ends[0]), tops, end(ends[1], true), bonds, end(ends[1]), lows, end(ends[0], true));
   const from = t.from === 'dna' && t.to === 'mrna' ? 'DNA template strand' : NAME[t.from], label = h('p', { style: { margin: '0 0 .5rem' } });
   const keys = h('div', { class: 'pick-row' }, [...'ACGTU'].map((b) => h('button', { class: 'btn', 'data-v': b, style: { fontSize: 'var(--t-l)' }, onclick: () => tap(b) }, b)));
-  const dock = h('div', { class: 'ex-do' }, label, keys), help = way('Show me this base', () => { const b = seq[i], p = partner(b, t.to); ctx.slip(`Opposite **${b}** stands **${p}**.`); put(); });
+  const dock = h('div', { class: 'ex-do' }, label, keys), help = way('Show me this base', () => { const b = seq[i], p = partner(b, t.to); ctx.slip(); ctx.say(null, `Opposite **${b}** stands **${p}**.`); put(); });
   function tap(b) {
     const want = partner(seq[i], t.to);
     if (b === want) { ctx.say(); return put(); }
@@ -148,7 +148,7 @@ function playProtein(stage, t, ctx) {
     groups(a, b).map(([z, w]) => h('div', { style: { whiteSpace: 'nowrap' } }, h('span', { class: 'muted' }, z), ' ', h('b', null, w))))))]));
   const label = h('p', { style: { margin: 0 } }), keys = h('div', { class: 'pick-row', style: { marginTop: '.5rem' } }), dock = h('div', { class: 'ex-do', 'aria-live': 'polite', style: { padding: '.7rem .9rem' } }, label, keys);
   const lab = h('div', null, h('div', { class: 'small muted', style: { marginBottom: '.3rem' } }, 'Row = 1st base, column = 2nd base, grey letters = 3rd base'), table);
-  const help = way('Show me this one', () => { ctx.slip(`**${codons[i]}** stands for **${amino(codons[i])}**.`); put(); });
+  const help = way('Show me this one', () => { ctx.slip(); ctx.say(null, `**${codons[i]}** stands for **${amino(codons[i])}**.`); put(); });
   let open = false;
   function tapBox(ab) {
     const c = codons[i]; if (i > last) return;
