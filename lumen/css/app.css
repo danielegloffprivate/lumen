@@ -1089,7 +1089,7 @@ dialog.lightbox:not([open]) { display: none; }
 .beam-name { display: flex; gap: .2rem; align-items: center; justify-content: center; min-width: 3.1rem; font-weight: var(--w-head); }
 .beam { display: flex; align-items: flex-end; gap: .35rem; padding: .15rem 0 .2rem; border-bottom: 3px solid var(--line-2); transition: transform .25s var(--out), border-color .25s; }
 .formula-n { color: var(--accent); display: inline-block; margin-right: .3em; }
-.formula-tile { padding: var(--s2); margin: 0; }
+.card.formula-tile { padding: var(--s2); margin: 0; }
 .formula-line { line-height: 1.5; margin-bottom: .35rem; overflow-wrap: anywhere; }
 .tile-steps { display: flex; gap: .4rem; }
 .formula-col { display: grid; gap: .6rem; align-content: center; }
@@ -1170,7 +1170,7 @@ dialog.lightbox:not([open]) { display: none; }
 .gauge-text { margin: .7rem 0 0; }
 /* hands/genes.js */
 .gene-dot { display: inline-block; width: .8em; height: .8em; margin-right: .4em; vertical-align: -.06em; box-shadow: 0 0 0 1px rgb(255 255 255 / .35); }
-.gene-side { flex: 1; min-width: 0; margin: 0; padding: .55rem .7rem; line-height: 1.4; }
+.card.gene-side { flex: 1; min-width: 0; margin: 0; padding: .55rem .7rem; line-height: 1.4; }
 .gene-rows { display: grid; grid-template-columns: 44px minmax(0, 1fr) minmax(0, 1fr); gap: .45rem; }
 .gene-goal { margin: 0 0 var(--s2); }
 .gene-line { line-height: 1.35; }
@@ -1202,12 +1202,12 @@ dialog.lightbox:not([open]) { display: none; }
 .piano { position: relative; height: 176px; margin: 0 auto; }
 .piano-name { font-size: var(--t-xs); font-weight: var(--w-head); line-height: 1.1; }
 .piano-tag { line-height: 1.1; }
-.piano-key { position: absolute; top: 0; padding: 0 0 .45rem; margin: 0; border-top: 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: var(--s1); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: background-color .12s, transform .1s; transform-origin: top; }
+.piano-key { position: absolute; top: 0; padding: 0 0 .45rem; margin: 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: var(--s1); touch-action: manipulation; user-select: none; -webkit-user-select: none; transition: background-color .12s, transform .1s; transform-origin: top; }
 .piano-scroll { overflow-x: auto; overflow-y: hidden; background: #0b1314; padding-top: 6px; box-shadow: var(--lift); overscroll-behavior-x: contain; }
-.tone-btn { flex: 1 1 0; padding-inline: .4rem; }
+.btn-row > .tone-btn { flex: 1 1 0; padding-inline: .4rem; }
 .is-block { display: block; }
 .no-gap-below { margin-bottom: 0; }
-.tone-btn-wide { flex: 1.6 1 0; padding-inline: .4rem; }
+.btn-row > .tone-btn-wide { flex: 1.6 1 0; padding-inline: .4rem; }
 .tone-slot { min-height: 52px; background: var(--bg-2); display: grid; place-content: center; text-align: center; line-height: 1.2; }
 .tone-slot-name { display: block; line-height: 1.1; }
 .beat-bar { flex: 1 1 0; max-width: 44px; height: 34px; background: var(--accent); opacity: 0.22; transform: scaleY(.35); transition: transform .16s var(--out), opacity .16s; }
@@ -1228,19 +1228,19 @@ dialog.lightbox:not([open]) { display: none; }
 .label-room { height: .9rem; }
 .label-ask { min-height: 3.2em; }
 .label-spot { position: absolute; padding: 0; border: 0; font: 700 14px/1 system-ui, sans-serif; cursor: pointer; box-shadow: 0 2px 6px rgb(0 0 0 / .45); transition: transform .18s var(--out), background .15s; }
-.label-name { flex: 0 1 auto; min-width: var(--tap); min-height: 46px; max-width: 100%; padding: var(--s2) .85rem; display: block; white-space: normal; overflow-wrap: anywhere; hyphens: auto; text-align: center; }
+.pick-row > .label-name { flex: 0 1 auto; min-width: var(--tap); min-height: 46px; max-width: 100%; padding: var(--s2) .85rem; display: block; white-space: normal; overflow-wrap: anywhere; hyphens: auto; text-align: center; }
 .label-n { opacity: 0.7; font-weight: var(--w-normal); }
 /* hands/mark.js */
 .mark-text { font-size: var(--t-l); line-height: 2.75rem; white-space: pre-line; overflow-wrap: break-word; padding: .6rem 1.15rem; }
 /* hands/sort.js */
 .is-grid { display: grid; }
-.sort-card { position: relative; margin: 0; display: grid; place-items: center; min-height: 6rem; text-align: center; font-size: var(--t-l); line-height: 1.4; background: var(--card-2); }
+.card.sort-card { position: relative; margin: 0; display: grid; place-items: center; min-height: 6rem; text-align: center; font-size: var(--t-l); line-height: 1.4; background: var(--card-2); }
 .sort-under { grid-area: 1 / 1; background: var(--card); box-shadow: var(--lift-s); }
 .sort-note { margin: var(--s4) 0 var(--s2); min-height: 1.6em; }
 .sort-tally { display: flex; gap: 4px; height: 6px; margin-top: .55rem; }
 .sort-dot { width: 14px; background: var(--accent); }
 .sort-boxes { display: grid; gap: var(--s3); }
-.sort-box { margin: 0; padding: .85rem .9rem; }
+.card.sort-box { margin: 0; padding: .85rem .9rem; }
 .sort-items { list-style: none; margin: 0; padding: 0; }
 .sort-item { padding: .4rem 0; border-top: 1px solid var(--line); line-height: 1.4; }
 .sort-targets { display: grid; gap: var(--s3); margin-top: 0; }
@@ -1255,7 +1255,7 @@ dialog.lightbox:not([open]) { display: none; }
 .swap-why { margin-top: .7rem; }
 .struck { text-decoration: line-through; }
 /* hands/timeline.js */
-.time-card { position: relative; margin: 0; padding: .7rem .9rem; display: grid; place-items: center; min-height: 3.6rem; text-align: center; font-size: var(--t-l); line-height: 1.35; background: var(--float); }
+.card.time-card { position: relative; margin: 0; padding: .7rem .9rem; display: grid; place-items: center; min-height: 3.6rem; text-align: center; font-size: var(--t-l); line-height: 1.35; background: var(--float); }
 .time-note { margin-top: var(--s2); min-height: 1.6em; }
 .time-top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 8; background: var(--bg); padding: var(--s2) 0 .35rem; box-shadow: 0 10px 10px -8px rgb(4 10 11 / .5); }
 .time-end { padding: .15rem 0 .15rem 2.6rem; }
@@ -1290,8 +1290,9 @@ dialog.lightbox:not([open]) { display: none; }
 .area-name { font-size: 1.1rem; }
 .area-check { padding: .6rem .8rem; overflow-x: auto; }
 /* maths/choose.js */
-.step-num { flex: 1 1 auto; min-width: 48px; }
-.step-word { flex: 1 1 auto; font-weight: 500; padding-inline: .7rem; }
+.step-choice { min-height: 46px; white-space: nowrap; }
+.pick-row > .step-num { flex: 1 1 auto; min-width: 48px; }
+.pick-row > .step-word { flex: 1 1 auto; font-weight: 500; padding-inline: .7rem; }
 .step-row { gap: .6rem; align-items: center; flex-wrap: nowrap; }
 .step-name { width: 2.3rem; flex: none; }
 .step-grow { flex: 1; }
@@ -1328,7 +1329,7 @@ dialog.lightbox:not([open]) { display: none; }
 .route-note { text-align: center; margin-top: var(--s2); }
 .route-line { min-height: 1.5em; }
 /* maths/slope.js */
-.slope-option { padding: .3rem; text-align: center; }
+.option.slope-option { padding: .3rem; text-align: center; }
 .slope-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); }
 .slope-list { line-height: 1.8; }
 /* core/mc.js */

@@ -74,10 +74,9 @@ const press = (on, o, content) =>
   h(
     'button',
     {
-      class: 'btn',
+      class: `btn step-choice ${o.class || ''}`,
       type: 'button',
       'aria-pressed': String(on),
-      style: { minHeight: '46px', whiteSpace: 'nowrap', ...o.style },
       onclick: o.onclick,
     },
     content,

@@ -76,7 +76,7 @@ function piano(notes, name, onKey) {
   const inner = h('div', { class: 'piano', style: { minWidth: `${n * (n > 8 ? 44 : 40)}px`, maxWidth: `${n * 62}px` } });
   for (const k of all) {
     const b = black(k), mark = h('span', { class: 'piano-name' }), label = h('span', { class: 'piano-tag', style: { fontSize: b ? '.72rem' : '.88rem' } });
-    const el = h('button', { class: 'piano-key', 'aria-label': spoken(k), 'data-midi': k, style: { height: b ? '62%' : '100%', width: `${b ? W * 0.64 : W}%`, left: `${b ? white * W - W * 0.32 : white * W}%`, zIndex: b ? 1 : 0, border: b ? '0' : '1px solid #8d9791' } }, mark, label);
+    const el = h('button', { class: 'piano-key', 'aria-label': spoken(k), 'data-midi': k, style: { height: b ? '62%' : '100%', width: `${b ? W * 0.64 : W}%`, left: `${b ? white * W - W * 0.32 : white * W}%`, zIndex: b ? 1 : 0, border: b ? '0' : '1px solid #8d9791', borderTop: '0' } }, mark, label);
     if (!b) white++;
     const hit = () => { wake(); if (!off) onKey(k); };
     // On a piano that doesn't scroll the note starts with the touch, otherwise with the tap (a swipe must stay silent).
