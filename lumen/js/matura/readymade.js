@@ -263,7 +263,6 @@ export async function migrateReadyMade(subjects) {
   const old = (await getTopics({ includeHidden: true })).filter((t) => t.found?.via === 'bundled' && !String(t.id).startsWith('rm-'));
   if (!old.length) return 0;
   const bySlot = new Map(subjects.map((s) => [s.slot, s]));
-  const mega = (await db.get('kv', 'mega'))?.value;
   const moved = new Map();
   for (const t of old) {
     const subject = bySlot.get(t.found.slot);
@@ -283,9 +282,9 @@ export async function migrateReadyMade(subjects) {
       await deleteTopic(t.id);
     } catch (e) { console.warn('ready-made migration', t.id, e); } // offline: try again next start
   }
-  if (mega && moved.size) {
+  if (moved.size) {
     const map = (l) => (l || []).map((id) => moved.get(id) || id);
-    await db.put('kv', { key: 'mega', value: { ...mega, blocks: map(mega.blocks), told: map(mega.told) } });
+    await db.update('kv', 'mega', (r) => (r?.value ? { key: 'mega', value: { ...r.value, blocks: map(r.value.blocks), told: map(r.value.told) } } : undefined));
   }
   invalidateSnapshot();
   return old.length;

@@ -41,19 +41,12 @@ const blankMega = () => ({ episode: 0, legs: 0, history: [], current: null, clif
 export async function getMega() {
   return { ...blankMega(), ...((await db.get('kv', 'mega'))?.value || {}) };
 }
-// Changes wait for each other: two quick ones (a replay choice and "Skip") would otherwise overwrite each other.
-let saving = Promise.resolve();
-/** Change the state: fn gets the current one and returns the new one (or nothing, to leave it). Resolves to the new state. */
-function updateMega(fn) {
-  const run = saving.then(async () => {
-    const m = await getMega();
-    const next = await fn(m);
-    if (next) await db.put('kv', { key: 'mega', value: next });
-    return next || m;
-  });
-  saving = run.catch(() => {});
-  return run;
-}
+/** Change the state in one step, so nothing from another tab or the sync gets lost: fn gets the current one and returns
+    the new one (or nothing, to leave it). Resolves to the new state. */
+const updateMega = async (fn) => ({ ...blankMega(), ...(await db.update('kv', 'mega', (r) => {
+  const value = fn({ ...blankMega(), ...r?.value });
+  return value ? { key: 'mega', value } : undefined;
+}))?.value });
 const isToday = (m) => m.current?.date === dayKey();
 const doneToday = async () => (await maturaOnly(await getActivity())).filter((a) => a.day === dayKey()).reduce((s, a) => s + (a.ms || 0), 0) / 60000;
 
