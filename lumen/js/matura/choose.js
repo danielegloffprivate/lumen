@@ -1,0 +1,176 @@
+// Which step comes next. Small functions on plain data: nothing is read or saved here (mega.js does that).
+//
+// c = { plan, prog, mega, rhythm, now, mini, prefer, allowed(x), canOral }
+// An answer is { kind, x, block?, title, label, href, min, … } with x = the subject's entry in the plan.
+import { dayKey, addDays } from '../core/store.js';
+import { gamesFor, handsOnFor } from '../core/registry.js';
+import { complete } from './model.js';
+
+export const STORY_SCENES_PER_EPISODE = 2; // story scenes per step, each with its practice
+const REVIEW_AFTER_DAYS = 3;  // first review of a finished block after 3 days; each good one doubles the gap
+const REVIEW_MAX_DAYS = 30;
+const MAX_IN_A_ROW = 40;      // minutes in one subject, then another one has its turn (a started story is finished first)
+const WINDOW = 7;             // days: what a subject got lately is compared with what it needs
+const HEAD_START = 10;        // minutes: so a subject you haven't seen for a week comes soon, but not all of them at once
+const FLOOR = 0.25;           // a subject with little left still counts as this share of the average one
+
+const DAY = 864e5;
+const dayOf = (t) => dayKey(new Date(t));
+const pick = (arr, seed) => arr[Math.abs(seed) % arr.length];
+
+/** Is this the first step of the study day? It opens with learning, not with a repetition. */
+export const isFirstToday = ({ mega, now }) => mega.current?.date !== dayOf(now) || !mega.current.steps;
+
+/** Minutes per subject over the last week: Map slot → minutes. */
+export function lately({ plan, now }) {
+  const from = addDays(dayOf(now), -WINDOW), out = new Map();
+  for (const a of plan.log || []) if (a.day > from && a.type !== 'echo' && a.slot) out.set(a.slot, (out.get(a.slot) || 0) + a.min);
+  return out;
+}
+
+/** Today's last subject and for how many minutes in a row: { slot, min }. Questions in between don't interrupt it. */
+export function inARow({ plan, now }) {
+  const today = dayOf(now), log = plan.log || [];
+  let slot = null, min = 0;
+  for (let k = log.length - 1; k >= 0 && log[k].day === today; k--) {
+    if (log[k].type === 'echo' || !log[k].slot) continue;
+    slot ||= log[k].slot;
+    if (log[k].slot !== slot) break;
+    min += log[k].min;
+  }
+  return { slot, min };
+}
+
+/**
+ * The subjects with something to learn, the best first. Each one should get the minutes per day it needs before its
+ * exam: the one furthest behind on that is next. So the urgent ones come often, and the others come back as well.
+ */
+export function rankSubjects(c) {
+  const { plan, prefer, mega } = c;
+  const list = plan.subjects.filter((x) => x.next && c.allowed(x));
+  const got = lately(c), row = inARow(c);
+  const average = list.reduce((s, x) => s + x.urgency, 0) / (list.length || 1);
+  const last = row.slot || mega.history?.at(-1);
+  const score = (x) => {
+    const slot = x.subject.slot, step = x.next;
+    let days = ((got.get(slot) || 0) + HEAD_START) / Math.max(x.urgency, average * FLOOR, 0.01); // how many days' worth it already got
+    if (step.retry) days *= 0.15;                              // a failed exam from another day: now is the time
+    else if (step.kind !== 'story' || step.scene > 0) days *= 0.3; // what was started gets finished soon
+    if (slot === prefer) days *= 0.01;                         // the subject of last night's teaser
+    if (slot === last) days *= row.slot && row.min + step.min > MAX_IN_A_ROW ? 1000 : 4;
+    return days;
+  };
+  return list.map((x) => ({ x, score: score(x) }))
+    .sort((a, b) => !!b.x.next.open - !!a.x.next.open || a.score - b.score).map((e) => e.x);
+}
+
+/** Days after which a finished block is reviewed again. */
+export const reviewGap = (mega, id) => Math.min(REVIEW_MAX_DAYS, REVIEW_AFTER_DAYS * 2 ** (mega.reviewed?.[id] || 0));
+
+/** Every finished block with its waiting time: [{ x, block, stale, over }]; over ≥ 1: due. The most overdue first. */
+export function finishedBlocks(c) {
+  const out = [];
+  for (const x of c.plan.subjects) {
+    if (x.over || !c.allowed(x)) continue;
+    for (const block of x.st.blocks) {
+      const p = c.prog.get(block.id);
+      if (!p || !complete(p, block)) continue;
+      const stale = (c.now - (p.lastPlayed || 0)) / DAY;
+      out.push({ x, block, p, stale, over: stale / reviewGap(c.mega, block.id) });
+    }
+  }
+  return out.sort((a, b) => b.over - a.over);
+}
+
+// The game for repeating a block: one of its hands-on exercises, else any other game that asks something.
+function gameOf({ block, p }, seed) {
+  const hands = handsOnFor(block, p)[0];
+  if (hands) return hands;
+  const games = gamesFor(block);
+  return games.length ? pick(games, seed + block.title.length) : null;
+}
+function repeatStep(kind, entry, n) {
+  const game = gameOf(entry, n);
+  if (!game) return null;
+  const days = Math.round(entry.stale);
+  return {
+    kind, x: entry.x, block: entry.block, title: entry.block.title,
+    label: kind === 'fresh' ? `Keep it fresh: ${game.name}` : `Repetition: ${game.name}`,
+    href: `#/play/${entry.block.id}/${game.id}?mega=1`, min: game.minutes || 2,
+    extra: days > 0 && days < 9999 ? `${days} day${days === 1 ? '' : 's'} since you last practised it.` : '',
+  };
+}
+const firstOf = (entries, make) => { for (const e of entries) { const s = make(e); if (s) return s; } return null; };
+
+/** Repeat a finished block that is due, from another subject than the last one if possible. */
+export function reviewStep(c, n) {
+  const due = finishedBlocks(c).filter((e) => e.over >= 1);
+  const last = c.mega.history?.at(-1);
+  return firstOf([...due.filter((e) => e.x.subject.slot !== last), ...due.filter((e) => e.x.subject.slot === last)], (e) => repeatStep('review', e, n));
+}
+
+/** Explain a block in your own words: story done, not touched today, explained the fewest times. */
+export function explainStep(c) {
+  const last = c.mega.history?.at(-1), today = dayOf(c.now);
+  const list = c.plan.subjects.filter((x) => !x.over && c.allowed(x)).flatMap((x) => x.st.blocks
+    .map((block) => ({ x, block, p: c.prog.get(block.id) }))
+    .filter(({ p }) => p?.storyDone && dayOf(p.lastPlayed || 0) !== today));
+  list.sort((a, b) => (a.x.subject.slot === last) - (b.x.subject.slot === last) || (a.p.plays?.explain || 0) - (b.p.plays?.explain || 0));
+  const e = list.find(({ block }) => gamesFor(block).some((g) => g.id === 'explain'));
+  return e ? { kind: 'explain', x: e.x, block: e.block, title: e.block.title, label: 'Explain it back in 2 sentences', href: `#/play/${e.block.id}/explain?mega=1`, min: 3 } : null;
+}
+
+/** One oral exam question in a subject with an oral exam and something covered (needs Claude). */
+export function oralStep(c) {
+  const last = c.mega.history?.at(-1);
+  const [x] = c.plan.subjects.filter((s) => !s.over && c.allowed(s) && s.st.covered > 0 && s.st.syllabus?.exam?.oral && s.subject.slot !== last)
+    .sort((a, b) => b.urgency - a.urgency);
+  return x ? { kind: 'oral', x, title: `${x.subject.name}: oral exam`, label: 'Oral exam: 1 question, speak 2–3 min', href: `#/oral/${x.subject.slot}?mega=1`, min: 7 } : null;
+}
+
+/** The next piece of a subject's path: story scenes, an exercise, the round on the mistakes, the exam, the trainer. */
+export function learnStep(c, x) {
+  const s = x.next;
+  if (s.kind !== 'story') return { kind: s.kind, x, block: s.block, title: s.block.title, label: s.label, href: `${s.href}?mega=1`, min: s.min };
+  const scenes = s.block.story.scenes, from = s.scene || 0, left = scenes.length - from;
+  const per = Math.min(c.mini ? 1 : STORY_SCENES_PER_EPISODE, left);
+  return {
+    kind: from > 0 ? 'continue' : 'story', x, block: s.block, title: s.block.title,
+    label: per === 1 ? 'Story: 1 scene' : `Story: ${per} scenes`, href: `${s.href}?mega=1&scenes=${per}`,
+    min: Math.max(2, Math.round((s.min * per) / left)),
+    left: s.open ? { scenes: left, min: s.min } : null, nextScene: scenes[from]?.heading || '',
+  };
+}
+
+/** Everything is done: go back to the block you haven't seen for the longest time, by turns playing and explaining. */
+export function freshStep(c, n) {
+  const list = finishedBlocks(c);
+  if (n % 3 === 0) { const e = explainStep(c); if (e) return { ...e, kind: 'fresh', label: 'Keep it fresh: explain it back' }; }
+  return firstOf(list, (e) => repeatStep('fresh', e, n));
+}
+
+/** How often each repetition comes, counted in steps since the last one. One that is due waits for the next free step. */
+function repetition(c, n) {
+  const { mega, rhythm, mini } = c;
+  if (rhythm.review && n - (mega.lastReview || 0) >= rhythm.review) { const s = reviewStep(c, n); if (s) return s; }
+  if (mini) return null;
+  if (rhythm.explain && n - (mega.lastExplain || 0) >= rhythm.explain) { const s = explainStep(c); if (s) return s; }
+  if (c.canOral && rhythm.oral && n - (mega.lastOral ?? 4 - rhythm.oral) >= rhythm.oral) return oralStep(c);
+  return null;
+}
+
+/** The next step, or null when there is nothing at all to play. n: its number, it drives the rhythm. */
+export function chooseStep(c, n) {
+  const [best] = rankSubjects(c);
+  if (best?.next.open) return learnStep(c, best);           // 1. a started story is finished first
+  if (best && !isFirstToday(c)) {                           // 2. a repetition that is due
+    const s = repetition(c, n);
+    if (s) return s;
+  }
+  if (best && c.mini && ['exam', 'secure'].includes(best.next.kind)) { // 3. a short day has no long exam if something shorter is due
+    const s = reviewStep(c, n) || explainStep(c);
+    if (s) return s;
+  }
+  if (best) return learnStep(c, best);                      // 4. learn
+  return reviewStep(c, n) || freshStep(c, n);               // 5. all done, or the rest waits for tomorrow
+}
