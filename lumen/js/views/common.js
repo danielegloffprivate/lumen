@@ -107,7 +107,9 @@ export async function megaDay() {
   const plan = await computePlan(ctx);
   if (!plan.ready) return null;
   const ep = await episodeToday(plan);
-  return { ctx, plan, ep, left: Math.max(0, Math.round(ep.left ?? ep.goal - ep.progress)) };
+  // On a short day ("5 minutes today") the total still means the whole day.
+  const left = ep.mini && ep.full ? ep.full - (ep.total - ep.left) : ep.left ?? ep.goal - ep.progress;
+  return { ctx, plan, ep, left: Math.max(0, Math.round(left)) };
 }
 export const leftToday = (min) => (min > 0 ? `${fmtMin(min)} left today` : 'Everything for today is done');
 /** One quiet line with the study time left today. It fills itself; the space is there from the start. */

@@ -544,10 +544,6 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 .pick-row > .btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
 
 /* ==== 16. Calculator (core/calculator.js): docked at the bottom, the screen above stays usable ==== */
-.calc-btn { display: none; position: fixed; z-index: 34; right: max(var(--s3), env(safe-area-inset-right, 0px)); bottom: calc(var(--safe-b) + var(--s3)); width: 50px; height: 50px; place-items: center; border: 0; background: var(--float); color: var(--text); box-shadow: var(--lift); cursor: pointer; }
-.has-calc .calc-btn { display: grid; }
-.has-calc #app { padding-bottom: calc(var(--safe-b) + 5rem); }
-.calc-open .calc-btn { display: none; }
 .calc-open #app { padding-bottom: calc(var(--calc-h, 400px) + var(--s5)); }
 .calc-open #toasts { bottom: calc(var(--calc-h, 400px) + 12px); }
 .calc { --key: 44px; position: fixed; z-index: 36; left: 50%; bottom: 0; width: min(100%, 460px); max-height: calc(100dvh - var(--safe-t)); margin-left: calc(-.5 * min(100%, 460px)); padding: var(--s1) var(--s2) calc(var(--safe-b) + var(--s2)); background: var(--card); box-shadow: 0 -10px 30px rgb(2 9 11 / .45); animation: calc .22s var(--out); }
@@ -629,7 +625,7 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 @media (hover: hover) {
   .iconbtn:hover { color: var(--text); }
   .card.link:hover, .tile:hover, .option:hover:not(:disabled, .right, .wrong, .picked), .pill:hover:not(:disabled) { background-color: var(--card-2); }
-  .btn.primary:hover, .math-key:hover, #sidebar nav button:hover, .calc-btn:hover { filter: brightness(1.08); }
+  .btn.primary:hover, .math-key:hover, #sidebar nav button:hover { filter: brightness(1.08); }
   .drop:hover { border-color: var(--text); }
 }
 
@@ -846,7 +842,6 @@ h2.exam-focus { line-height: 1.4; }
 .intro-picture .figure { margin: 0; padding-bottom: var(--s3); }
 .intro-actions { position: sticky; bottom: 0; z-index: 5; margin-inline: -1.1rem; padding: var(--s3) 1.1rem calc(var(--safe-b) + var(--s3)); background: linear-gradient(transparent, var(--bg) var(--s3)); }
 .intro-actions .btn.ghost { min-height: 44px; }
-.has-calc:has(.intro-screen) .calc-btn { display: none; } /* nothing to calculate yet, and it would sit on the button */
 .immersive:has(.intro-screen) #app { padding-bottom: 0; }
 
 /* A scene */
@@ -981,7 +976,6 @@ dialog.lightbox:not([open]) { display: none; }
 .ex-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .quiet-focus:not(button, a, input):focus { outline: none; }
 .next-btn, .ex-fb { scroll-margin-bottom: calc(var(--safe-b) + 1.25rem); }
-.has-calc :is(.next-btn, .ex-fb) { scroll-margin-bottom: calc(var(--safe-b) + 4.75rem); }
 .feedback.neutral { background: rgb(205 240 234 / .06); }
 .feedback .fb-title { display: flex; align-items: center; gap: var(--s2); }
 .feedback.good .fb-title .icon { color: var(--good); }

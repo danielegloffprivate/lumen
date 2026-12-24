@@ -11,10 +11,9 @@ import { checkAnswer } from '../math/expr.js';
 import { mathInput } from '../math/input.js';
 import { tex } from '../math/render.js';
 import { skipButton } from './mega.js';
-import { megaLink, wayOn, stepButton } from './common.js';
+import { megaLink, wayOn, stepButton, dayLine, megaDay } from './common.js';
 import { mark, look, lookAt } from './exam-core.js';
 import { pips, toTop } from './exam-parts.js';
-import { dayLeft } from './exam-day.js';
 
 const REPLAY_BELOW = 0.6; // with fewer right answers, playing the story again helps more than another try
 
@@ -96,7 +95,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
       h('p', { class: 'center' }, message()),
       advice(),
       alarm,
-      mega ? dayLeft(saved) : null,
+      mega ? dayLine(saved ? megaDay() : null) : null,
       steps,
       mega && !m.passed && isBlock ? nextTime() : null,
       missed.length ? h('details', { class: 'panel exam-review' },
@@ -161,7 +160,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
       const t = (lb?.math?.templates || []).find((x) => x.id === q.exercise.templateId);
       const ex = t && instantiate(t);
       if (!ex) return onNext();
-      const fields = ex.answers.map((s) => mathInput({ ...s, label: s.label ? (s.kind === 'set' ? `${s.label} ∈` : `${s.label} =`) : '', onSubmit: () => check.click() }));
+      const fields = ex.answers.map((s) => mathInput({ ...s, answer: s, label: s.label ? (s.kind === 'set' ? `${s.label} ∈` : `${s.label} =`) : '', onSubmit: () => check.click() }));
       const note = h('p', { class: 'small exam-note', role: 'status' });
       const check = h('button', { class: 'btn primary block', onclick: () => {
         const typed = fields.map((f) => f.value());

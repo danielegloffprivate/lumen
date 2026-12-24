@@ -140,7 +140,7 @@ export default async function examView(root, { kind, id }) {
     let warned = false;
     const fields = q.exercise.answers.map((a, k) => {
       const last = k === q.exercise.answers.length - 1;
-      const m = mathInput({ ...a, label: a.label ? (a.kind === 'set' ? `${a.label} ∈` : `${a.label} =`) : '', onSubmit: () => (last ? submit() : fields[k + 1].m.input.focus()) });
+      const m = mathInput({ ...a, answer: a, label: a.label ? (a.kind === 'set' ? `${a.label} ∈` : `${a.label} =`) : '', onSubmit: () => (last ? submit() : fields[k + 1].m.input.focus()) });
       const note = h('p', { class: 'small exam-note', id: `exam-note-${k}`, 'aria-live': 'polite' });
       m.input.setAttribute('aria-describedby', note.id);
       if (!a.label) m.input.setAttribute('aria-label', 'Your answer');

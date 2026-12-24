@@ -16,7 +16,7 @@
 // Keepers of the regions, see THE_SAGA in course.js and saga.js). Inside a subject, blocks come in learning order. The
 // course map adds a lead-in per block, an opening for each region and an outro when a block is mastered (the "chronicle").
 import { db } from '../core/db.js';
-import { dayKey, addDays, getActivity, getSettings, DAY_STARTS } from '../core/store.js';
+import { dayKey, addDays, getActivity, DAY_STARTS } from '../core/store.js';
 import { computePlan, maturaOnly, replayStep } from './plan.js';
 import { complete } from './model.js';
 import { getCourses } from './course.js';
@@ -251,12 +251,12 @@ export function nextReview(c) {
 export async function nextStep(ctx, { skip = [], plan: given, mini = false, prefer = null, mega: state = null, now = Date.now() } = {}) {
   const plan = given || await computePlan(ctx);
   if (!plan.ready) return { plan, episode: null, reason: 'plan' };
-  const [mega, settings, courses, rhythm] = await Promise.all([
-    state || getMega(), ctx.settings || getSettings(), ctx.courses || getCourses(), plan.rhythm || getRhythm(),
+  const [mega, courses, rhythm] = await Promise.all([
+    state || getMega(), ctx.courses || getCourses(), plan.rhythm || getRhythm(),
   ]);
   const c = {
     plan, prog: ctx.prog, mega, rhythm, now, mini, prefer,
-    allowed: (x) => !skip.includes(x.subject.slot), canOral: !!settings.apiKey && navigator.onLine,
+    allowed: (x) => !skip.includes(x.subject.slot),
   };
   const n = (mega.legs || 0) + 1;
   const step = chooseStep(c, n);

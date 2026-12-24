@@ -1,6 +1,6 @@
 // Which step comes next. Small functions on plain data: nothing is read or saved here (mega.js does that).
 //
-// c = { plan, prog, mega, rhythm, now, mini, prefer, allowed(x), canOral }
+// c = { plan, prog, mega, rhythm, now, mini, prefer, allowed(x) }
 // An answer is { kind, x, block?, title, label, href, min, … } with x = the subject's entry in the plan.
 import { dayKey, addDays } from '../core/store.js';
 import { gamesFor, handsOnFor } from '../core/registry.js';
@@ -129,7 +129,7 @@ export function explainStep(c) {
   return e ? { kind: 'explain', x: e.x, block: e.block, title: e.block.title, label: 'Explain it back in 2 sentences', href: `#/play/${e.block.id}/explain?mega=1`, min: 3 } : null;
 }
 
-/** One oral exam question in a subject with an oral exam and something covered (needs Claude). */
+/** One oral exam question in a subject with an oral exam and something covered. */
 export function oralStep(c) {
   const last = c.mega.history?.at(-1);
   const [x] = c.plan.subjects.filter((s) => !s.over && c.allowed(s) && s.st.covered > 0 && s.st.syllabus?.exam?.oral && s.subject.slot !== last)
@@ -164,7 +164,7 @@ function repetition(c, n) {
   if (rhythm.review && n - (mega.lastReview || 0) >= rhythm.review) { const s = reviewStep(c, n); if (s) return s; }
   if (mini) return null;
   if (rhythm.explain && n - (mega.lastExplain || 0) >= rhythm.explain) { const s = explainStep(c); if (s) return s; }
-  if (c.canOral && rhythm.oral && n - (mega.lastOral ?? 4 - rhythm.oral) >= rhythm.oral) return oralStep(c);
+  if (rhythm.oral && n - (mega.lastOral ?? 4 - rhythm.oral) >= rhythm.oral) return oralStep(c);
   return null;
 }
 

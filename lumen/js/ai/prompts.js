@@ -42,7 +42,7 @@ Group related blocks (usually following the material's own chapters or themes). 
 Together the blocks must cover everything exam-relevant in the material, without overlap.
 ${focus ? `\nThe learner asked to focus on: ${focus}\n` : ''}
 Fields:
-- title: the topic's name. emoji: one fitting emoji. summary: 2–3 sentences on what the learner will know afterwards.
+- title: the topic's name. summary: 2–3 sentences on what the learner will know afterwards.
 - language: the language of the material, e.g. "English".
 - groups[].blocks[].scope: 2–4 sentences listing exactly which facts, concepts, names, dates and arguments this block must teach.
 - groups[].blocks[].sources: every source this block draws on. source = the source's number (1-based, in the order attached); location = where in that source (chapter, section heading, page range, or timestamp).
@@ -122,10 +122,10 @@ Vary the position of the correct answer across all multiple-choice questions.`;
 const PACK_REPLY = `Reply with ONLY one JSON code block in exactly this shape:
 {
   "format": "lumen-pack", "version": 2,
-  "topic": { "title": "", "emoji": "📚", "summary": "",
+  "topic": { "title": "", "summary": "",
     "sources": [ { "kind": "text", "name": "name of source 1", "url": "" }, { "kind": "url", "name": "name of source 2", "url": "https://…" } ] },
   "groups": [ { "title": "", "blocks": [ {
-    "title": "", "emoji": "",
+    "title": "",
     "sources": [ { "source": 1, "location": "chapter/section/page/timestamp" }, { "source": 2, "location": "" } ],
     "overview": ["paragraph", "paragraph"],
     "intro": { "hook": "", "why": "", "goals": ["You can …"] },

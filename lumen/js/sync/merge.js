@@ -17,6 +17,7 @@ const mergeMap = (a, b, pick) => ({ ...pick(older(a, b)), ...pick(newer(a, b)) }
 function mergeProgress(a, b) {
   return {
     ...newer(a, b),
+    storyOf: Math.max(a.storyOf || 0, b.storyOf || 0) || undefined, // the scene count that storyStep belongs to
     storyStep: Math.max(a.storyStep || 0, b.storyStep || 0), // finished scenes are kept, whichever day they are from
     storyAt: Math.max(a.storyAt || 0, b.storyAt || 0) || undefined,
     recalledOn: [a.recalledOn, b.recalledOn].filter(Boolean).sort().at(-1),

@@ -159,7 +159,7 @@ function normMath(m) {
       .map((p) => ({ name: s(p.name), min: +p.min, max: +p.max, step: +p.step > 0 ? +p.step : 1, exclude: arr(p.exclude).map(Number).filter(Number.isFinite) })),
     derived: arr(t?.derived).filter((d) => s(d?.name) && s(d?.expr)).map((d) => ({ name: s(d.name), expr: s(d.expr) })),
     constraints: arr(t?.constraints).map((c) => s(c)).filter(Boolean),
-    answers: arr(t?.answers).map((a) => ({ label: s(a?.label), kind: ['number', 'set', 'expression'].includes(a?.kind) ? a.kind : 'number', exprs: arr(a?.exprs).map((e) => s(e)).filter(Boolean), vars: arr(a?.vars).map((v) => s(v)).filter(Boolean), display: s(a?.display) })).filter((a) => a.exprs.length),
+    answers: arr(t?.answers).map((a) => ({ label: s(a?.label), kind: ['number', 'set', 'expression'].includes(a?.kind) ? a.kind : 'number', exprs: arr(a?.exprs).map((e) => s(e)).filter(Boolean), vars: arr(a?.vars).map((v) => s(v)).filter(Boolean), display: s(a?.display), ...(a?.ordered ? { ordered: true } : {}) })).filter((a) => a.exprs.length),
   })).filter((t) => t.text && t.answers.length && templateSound(t)); // drop templates that can't produce valid exercises
   const templates = list(m?.templates, 't'), hard = list(m?.hard, 'h'); // hard: exam-level problems (trainer)
   return { formulas, workedExamples, templates, ...(hard.length ? { hard } : {}) };

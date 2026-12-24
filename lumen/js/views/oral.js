@@ -13,10 +13,9 @@ import { stepDone } from '../matura/mega.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
-import { takeLead, megaLink } from './common.js';
+import { takeLead, megaLink, dayLine } from './common.js';
 import { langOf } from './exam-core.js';
 import { examHead, toTop } from './exam-parts.js';
-import { dayLeft } from './exam-day.js';
 
 const PREP_SECONDS = 120;
 const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.max(0, s) % 60).padStart(2, '0')}`;
@@ -182,7 +181,7 @@ export default async function oralView(root, { slot }) {
     }
   }
   const onward = () => [
-    mega ? [dayLeft(), megaLink()] : null,
+    mega ? [dayLine(), megaLink()] : null,
     h('button', { class: `btn block ${mega ? '' : 'primary'}`, onclick: ask }, 'Another question'),
     mega ? null : h('button', { class: 'btn block', onclick: () => goBack(back) }, 'Done')];
 

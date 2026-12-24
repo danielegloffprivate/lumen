@@ -152,7 +152,6 @@ export async function buildTopic(sources, { granularity, focus, subject = null, 
   const topic = {
     id: topicId,
     title: outline.title,
-    emoji: (outline.emoji || '').slice(0, 4),
     summary: outline.summary,
     language: outline.language,
     sources: sources.map((s) => ({ id: s.id, kind: s.kind, name: s.name, url: s.url || null, hasFile: false })),
