@@ -2,9 +2,9 @@
 // (it varies). Every change is saved at once. Below, folded: what comes next, as a short list that opens to the whole day.
 import { h, topbar, panel, mark, toast, empty } from '../core/ui.js';
 import { icon } from '../core/icons.js';
-import { progressMap, getActivity, getSettings, blockDone, needsSecure } from '../core/store.js';
-import { loadMatura } from '../matura/model.js';
-import { computePlan, fmtMin } from '../matura/plan.js';
+import { getSettings, needsSecure } from '../core/store.js';
+import { complete } from '../matura/model.js';
+import { computePlan, loadPlan, fmtMin } from '../matura/plan.js';
 import { getCourses } from '../matura/course.js';
 import { previewEpisodes } from '../matura/preview.js';
 import { setRhythm, applyOrder, DEFAULTS } from '../matura/rhythm.js';
@@ -17,12 +17,13 @@ const SHORT = 3; // steps shown before "Show the whole day"
 
 export default async function megaEdit(root) {
   root.append(topbar('Edit Mega Story', { back: '#/matura' }));
-  const [{ config, subjects }, prog, activity, settings, courses] = await Promise.all([loadMatura(), progressMap(), getActivity(), getSettings(), getCourses()]);
-  const ctx = { config, subjects, prog, activity, settings, courses };
-  let plan = await computePlan(ctx);
+  const [shared, settings, courses] = await Promise.all([loadPlan(), getSettings(), getCourses()]);
+  const { prog } = shared;
+  const ctx = { ...shared, settings, courses };
+  let { plan } = shared;
   if (!plan.ready) {
-    root.append(empty('matura', 'No plan yet', plan.reason === 'setup' ? 'Choose your Matura subjects first.' : 'Enter your exam dates. Lumen plans the Mega Story back from them.',
-      h('a', { class: 'btn primary', href: setupLink(plan.reason).replace('from=mega', 'from=edit') }, plan.reason === 'setup' ? 'Choose subjects' : 'Enter exam dates')));
+    root.append(empty('matura', 'No plan yet', plan.reason === 'setup' ? 'Choose your Matura subjects first.' : 'Enter your next exam date. Lumen plans the Mega Story back from it.',
+      h('a', { class: 'btn primary', href: setupLink(plan.reason) }, plan.reason === 'setup' ? 'Choose subjects' : 'Enter exam dates')));
     return;
   }
   let ep = await episodeToday(plan);
@@ -50,7 +51,7 @@ export default async function megaEdit(root) {
   /* ---- Today's time: path and repetition ---- */
   function paintTop() {
     const goal = ep.full;
-    const share = plan.total.minutes ? plan.total.fixed / plan.total.minutes : 1;
+    const share = plan.total.playMinutes ? plan.total.fixed / plan.total.playMinutes : 1;
     const fixed = Math.round(goal * share);
     top.replaceChildren(
       h('div', { class: 'small muted' }, 'Today'),
@@ -116,7 +117,7 @@ export default async function megaEdit(root) {
   const what = (s) => !s.to ? s.label : `${s.replay ? 'Story again' : 'Story'}, ${s.from === 0 && s.to === s.scenes ? `all ${s.scenes} scenes` : s.to - s.from === 1 ? `scene ${s.to} of ${s.scenes}` : `scenes ${s.from + 1} to ${s.to} of ${s.scenes}`}`;
   function stepRow(s) {
     const extra = inside(s);
-    const name = { review: 'Repetition', explain: 'Explain it in your own words', oral: 'Oral exam question' }[s.kind];
+    const name = { review: 'Repetition', repair: 'Your mistakes', fresh: 'Keep it fresh', explain: 'Explain it in your own words', oral: 'Oral exam question' }[s.kind];
     return h('li', { class: s.fixed ? '' : 'vary' }, h('i', { class: `knot ${s.fixed ? '' : 'vary'}` }),
       h('div', { class: 'grow' },
         h('div', { class: 'row spread' }, h('span', { class: 'small muted ellipsis' }, name ? `${name}, ${s.subject.name}` : s.subject.name), h('span', { class: 'small muted num' }, `${Math.round(s.min)} min`)),
@@ -139,7 +140,7 @@ export default async function megaEdit(root) {
     const body = h('div');
     const note = h('div', { class: 'small muted' });
     const own = () => !!plan.rhythm.order[slot]?.length;
-    const isDone = (b) => blockDone(prog.get(b.id), b);
+    const isDone = (b) => complete(prog.get(b.id), b);
     const el = h('details', { class: 'plan-subject', ontoggle: () => { if (el.open) paint(); } },
       h('summary', { class: 'list-row' }, mark(x.subject), h('div', { class: 'grow' }, h('b', { class: 'ellipsis' }, x.subject.name), note), icon('down', 18)), body);
     paintNote();

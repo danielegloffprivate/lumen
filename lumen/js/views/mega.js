@@ -4,15 +4,15 @@
 //   back from a finished step        → what you did, the leg, the total left today, and one button that goes on
 //   at the end of a leg              → a finish with an offered break; at the end of the day a finish that doesn't push on
 import { h, topbar, rich, toast } from '../core/ui.js';
-import { progressMap, getActivity, getAiSources, setAiMaster, dayKey } from '../core/store.js';
-import { loadMatura, subjectBlocks } from '../matura/model.js';
+import { getAiSources, setAiMaster, dayKey } from '../core/store.js';
+import { subjectBlocks } from '../matura/model.js';
 import {
   nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, pendingChronicle, markTold,
   openStep, deferBlock, undoDefer, shrinkEpisode, growEpisode, DEFER_DAYS,
 } from '../matura/mega.js';
 import { chartStale, getCourses, courseStale } from '../matura/course.js';
-import { computePlan, fmtMin } from '../matura/plan.js';
-import { readyFor, ensureAllReady, onReady, readyState } from '../matura/readymade.js';
+import { loadPlan, fmtMin } from '../matura/plan.js';
+import { readyFor, ensureAllReady, onReady, readyProgress } from '../matura/readymade.js';
 import { dueEchoes, warmupItems } from '../core/memory.js';
 import { query, go } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
@@ -64,7 +64,7 @@ export default async function megaView(root) {
     if (left) { open(left.href, left.lead); return undefined; }
   }
 
-  let ctx, plan, ep, mega, blocks;
+  let ctx, plan, ep, mega, blocks, why = ''; // why: when there is no next step
   await load();
   if (!alive()) return undefined;
   if (!plan.ready) { location.replace(setupLink(plan.reason)); return undefined; }
@@ -86,17 +86,18 @@ export default async function megaView(root) {
   return () => tidy.forEach((fn) => fn());
 
   async function load() {
-    const [{ config, subjects }, prog, activity] = await Promise.all([loadMatura(), progressMap(), getActivity()]);
-    ctx = { config, subjects, prog, activity };
-    plan = await computePlan(ctx);
+    ctx = await loadPlan();
+    plan = ctx.plan;
     if (!plan.ready) return;
     [ep, mega] = await Promise.all([episodeToday(plan), getMega()]);
     blocks = new Map(plan.subjects.flatMap((s) => s.st.blocks.map((b) => [b.id, b])));
   }
 
-  async function findStep(opts = {}) {
+  async function findStep() {
     const prefer = ep.state === 'new' && mega.cliff && mega.cliff.date !== dayKey() ? mega.cliff.slot : null;
-    return (await nextStep(ctx, { plan, mini: ep.mini, prefer, material: false, ...opts })).episode;
+    const { episode, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer });
+    why = reason || '';
+    return episode;
   }
 
   /** Opens the next step. `step`: the one already shown on the button. */
@@ -234,7 +235,7 @@ export default async function megaView(root) {
     show(
       h('h1', null, ep.mini ? 'Your 5 minutes are done' : 'Done for today'),
       h('p', { class: 'muted' }, ep.mini ? 'A short day counts as well. Everything is saved, and the plan spreads the rest over the coming days.'
-        : `${fmtMin(min)} studied. That is enough to stay on course.`),
+        : `${fmtMin(min)} studied. ${ep.fresh ? 'All your blocks are done, and this keeps them fresh.' : 'That is enough to stay on course.'}`),
       factList(facts(today)),
       ep.mini ? dayLine(ep) : legBar(ep),
       told ? h('p', { class: 'narration' }, rich(told.text)) : null,
@@ -246,7 +247,7 @@ export default async function megaView(root) {
 
   /* ---- Nothing to play: load the blocks, or everything is done ---- */
   async function nothingReady() {
-    if (blocks.size) return allDone();
+    if (blocks.size) return restToday(why);
     const cfg = await getAiSources();
     const ready = [];
     for (const s of plan.subjects) if ((await readyFor(s.subject)).size) ready.push(s.subject);
@@ -273,38 +274,38 @@ export default async function megaView(root) {
       h('a', { class: 'btn ghost block', href: '#/' }, 'Back home'));
   }
 
-  // One bar, for the first subject only: then the story opens, and the other subjects load in the background.
+  // One bar, only up to the moment the first story can open: when every subject has its first blocks. The rest follows by itself.
   async function loadBlocks(list) {
     const fill = h('i'), text = h('span', { class: 'num' }, 'Starting…');
-    const track = h('div', { class: 'load-bar', role: 'progressbar', 'aria-label': 'Loading your blocks', 'aria-valuemin': 0, 'aria-valuemax': 100 }, fill);
-    show(h('h1', null, 'Your blocks are loading'),
-      h('p', { class: 'muted' }, 'This happens once. Your first story opens by itself; the other subjects follow in the background.'), track, text);
+    const track = h('div', { class: 'load-bar', role: 'progressbar', 'aria-label': 'Loading your first blocks', 'aria-valuemin': 0, 'aria-valuemax': 100 }, fill);
+    show(h('h1', null, 'Your first blocks are loading'),
+      h('p', { class: 'muted' }, 'This happens once. Your first story opens by itself; everything else loads in the background.'), track, text);
     const cfg = await getAiSources();
     for (const s of list) if (!cfg[s.slot]?.all) await setAiMaster(s.slot, true);
-    let slot = null, best = 0, opened = false;
-    const paint = () => {
-      slot ||= list.find((s) => readyState(s.slot)?.total)?.slot || null;
-      const st = slot && readyState(slot);
-      if (st) best = Math.max(best, Math.min(1, st.done / st.total)); // never runs backwards
-      if (st) text.textContent = `${Math.min(st.done, st.total)} of ${st.total} · ${list.find((s) => s.slot === slot).name}`;
-      fill.style.transform = `scaleX(${best})`;
-      track.setAttribute('aria-valuenow', Math.round(best * 100));
-      if (slot && !st) start(); // the first subject is complete
-    };
-    const start = async () => {
-      if (opened || !alive()) return;
+    let opened = false, best = 0;
+    const openIfReady = async () => {
+      if (opened || !alive()) return opened;
+      const have = await Promise.all(list.map(async (s) => (await subjectBlocks(s.slot)).blocks.length));
+      if (opened || !alive() || !have.some(Boolean)) return opened;
       opened = true;
-      if (!(await subjectBlocks(slot)).blocks.length) { opened = false; slot = null; return; } // nothing came: wait for the next subject
       off();
       reopen();
+      return true;
+    };
+    const paint = () => {
+      const { total, done } = readyProgress(), enough = Math.min(total, list.length);
+      if (!enough) return;
+      best = Math.max(best, Math.min(1, done / enough)); // never runs backwards
+      text.textContent = `${Math.min(done, enough)} of ${enough}`;
+      fill.style.transform = `scaleX(${best})`;
+      track.setAttribute('aria-valuenow', Math.round(best * 100));
+      if (done >= enough) openIfReady();
     };
     const off = onReady(paint);
     tidy.push(off);
-    // The first call may still be running from the start of the app, without these subjects: then a second one brings them.
-    for (let k = 0; k < 2 && !opened && alive(); k++) await ensureAllReady();
-    if (opened || !alive()) return;
+    await ensureAllReady();
+    if (await openIfReady() || !alive()) return;
     off();
-    for (const s of list) if ((await subjectBlocks(s.slot)).blocks.length) { reopen(); return; }
     if (!navigator.onLine) { offline(); return; }
     show(h('h1', null, 'The blocks didn’t load'),
       h('p', { class: 'muted' }, 'The connection dropped or is very slow. Nothing is lost; Lumen goes on where it stopped.'),
@@ -312,18 +313,15 @@ export default async function megaView(root) {
       h('a', { class: 'btn ghost block', href: '#/' }, 'Back home'));
   }
 
-  /** Every block is finished and no repetition is due. */
-  async function allDone() {
-    const DAY = 864e5, at = (d) => findStep({ now: Date.now() + d * DAY });
-    let early = await at(31), lo = 0, hi = 31; // the first day on which something comes back
-    if (early) while (hi - lo > 1) { const mid = (lo + hi) >> 1; const s = await at(mid); if (s) { hi = mid; early = s; } else lo = mid; }
-    if (!alive()) return;
-    const when = new Date(Date.now() + hi * DAY).toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
-    show(h('h1', null, 'Everything you have is done'),
-      h('p', { class: 'muted' }, early ? `The next repetition is planned for ${hi === 1 ? 'tomorrow' : when}. You’re free until then.` : 'There is no repetition planned right now.'),
-      plan.total.openLz ? h('p', { class: 'small muted' }, `${plan.total.openLz} Lernziele (learning goals) have no blocks yet. You can add material for them in your subjects.`) : null,
+  /** There are blocks, but none to play now: a failed exam waits for tomorrow, or all of it is done. */
+  function restToday(reason) {
+    const rest = reason === 'rest';
+    show(h('h1', null, rest ? 'The rest waits until tomorrow' : 'Everything you have is done'),
+      h('p', { class: 'muted' }, rest ? 'An exam you didn’t pass yet comes back on your next study day, after a short round on what you missed.'
+        : 'You are free until something comes back.'),
+      plan.total.gapLz ? h('p', { class: 'small muted' },
+        `${plural(plan.total.gapLz, 'learning goal')} (Lernziele) without a block yet. You can add material in your subjects.`) : null,
       h('a', { class: 'btn primary block btn-main', href: '#/' }, 'Finish'),
-      early ? stepButton(early, 'Repeat something now', '') : null,
       h('a', { class: 'btn ghost block', href: '#/matura' }, 'Open my subjects'));
   }
 }

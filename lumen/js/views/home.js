@@ -2,14 +2,13 @@
 // Everything else lives in the sidebar.
 import { h, menuButton } from '../core/ui.js';
 import { icon } from '../core/icons.js';
-import { progressMap, getActivity, dayKey } from '../core/store.js';
-import { loadMatura } from '../matura/model.js';
-import { computePlan, fmtMin } from '../matura/plan.js';
-import { episodeToday, nextStep } from '../matura/mega.js';
+import { dayKey } from '../core/store.js';
+import { loadPlan, fmtMin } from '../matura/plan.js';
+import { episodeToday, nextStep, getMega } from '../matura/mega.js';
 import { onReady } from '../matura/readymade.js';
 import { onSyncStatus } from '../sync/service.js';
 import { savedRound } from './echo.js';
-import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsOfWeek, whereYouWere, about, setupLink } from './mega-parts.js';
+import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsOfWeek, whereYouWere, changeText, about, setupLink } from './mega-parts.js';
 
 export default async function home(root) {
   root.classList.add('home');
@@ -20,7 +19,7 @@ export default async function home(root) {
   const title = h('b', null, 'Start');
   const sub = h('span', { class: 'skeleton' }, 'scene 1 of 9 · about 8 min');
   const button = h('a', { class: 'mega-btn', href: '#/mega?go=1' }, kicker, title, sub);
-  const today = h('div', { class: 'day-status' }, h('p', { class: 'day-line' }, h('b', { class: 'skeleton' }, '2 h 30 min left today')));
+  const today = h('div', { class: 'day-status' }, h('p', { class: 'today-line' }, h('b', { class: 'skeleton' }, '2 h 30 min left today')));
   const small = h('a', { class: 'mini-link', href: '#/mega?go=1&mini=1', hidden: true }, 'Only 5 minutes today');
   const wins = h('p', { class: 'wins small muted', hidden: true });
   const sync = h('a', { class: 'sync-note small', href: '#/sync', hidden: true });
@@ -37,14 +36,14 @@ export default async function home(root) {
   async function paint() {
     const my = ++seq;
     day = dayKey();
-    const [prog, activity, { config, subjects }] = await Promise.all([progressMap(), getActivity(), loadMatura()]);
-    const plan = await computePlan({ config, subjects, prog, activity });
+    const ctx = await loadPlan();
+    const { plan, prog, activity, subjects } = ctx;
     const stale = () => gone || my !== seq;
     if (stale()) return;
     if (!plan.ready) { needsSetup(plan.reason); return; }
     const ep = await episodeToday(plan);
-    const ctx = { config, subjects, prog, activity };
-    const next = (await nextStep(ctx, { plan, mini: ep.mini, material: false })).episode;
+    const cliff = ep.state === 'new' ? (await getMega()).cliff : null; // last night's teaser comes true
+    const { episode: next, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer: cliff && cliff.date !== day ? cliff.slot : null });
     const [open, round, back] = await Promise.all([describeOpen(prog, next, subjects), savedRound(), whereYouWere(activity)]);
     if (stale()) return;
 
@@ -54,8 +53,8 @@ export default async function home(root) {
     button.classList.toggle('done', done);
     button.href = '#/mega?go=1';
     if (round) put('Continue', round.state.title, `question ${Math.min(round.state.i + 1, round.entries.length)} of ${round.entries.length}`);
-    else if (d) put(done ? 'If you like' : d.started ? 'Continue' : 'Next', lessonTitle(d.title), stepLine(d));
-    else if (plan.subjects.some((s) => s.st.blocks.length)) put('Mega Story', 'Everything is done', 'See when something comes back');
+    else if (d) put(done ? 'If you like' : d.started ? 'Continue' : ep.fresh ? 'Keep it fresh' : 'Next', lessonTitle(d.title), stepLine(d));
+    else if (plan.subjects.some((s) => s.st.blocks.length)) put('Mega Story', reason === 'rest' ? 'The rest waits until tomorrow' : 'Everything is done', 'You are free for today');
     else put('Mega Story', 'Start your first story', navigator.onLine ? 'Your blocks load once, then it opens' : 'Needs the internet once');
 
     today.replaceChildren(dayLine(ep), legBar(ep) || '');
@@ -63,7 +62,8 @@ export default async function home(root) {
     // Never a count of missed days: only what is safe, and where it goes on.
     fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. Enough to stay on course.`]
       : back?.long ? ['Good to see you again. Everything you finished is saved.', ...(back.title ? [' You were at ', lessonTitle(back.title), '.'] : [])]
-        : back?.title && !open ? ['Last time: ', lessonTitle(back.title)] : []));
+        : ep.fresh ? ['All your blocks are done.'] : changeText(plan) ? [changeText(plan)]
+          : back?.title && !open ? ['Last time: ', lessonTitle(back.title)] : []));
     const won = winsOfWeek(activity);
     fill(wins, ...(won.length ? [h('b', null, 'Last 7 days: '), won.join(', ')] : []));
     map.progress(ep.total ? 1 - Math.max(0, ep.left) / ep.total : 0);
@@ -72,6 +72,7 @@ export default async function home(root) {
   function needsSetup(reason) {
     button.href = setupLink(reason);
     if (reason === 'setup') put('Start', 'Choose your subjects', `${about(2)}, then your first story`);
+    else if (reason === 'past') put('Your exam dates have passed', 'Enter the next date', 'Then the plan starts from there');
     else put('One thing is missing', 'Enter your exam date', 'Lumen plans every day back from it');
     fill(today); fill(where); fill(wins);
     small.hidden = true;

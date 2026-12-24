@@ -668,8 +668,8 @@ body::before {
 .mega-btn.done { background: var(--card); color: var(--text); }
 .mega-btn.done b { font-size: var(--t-l); }
 .day-status { margin-top: var(--s4); }
-.day-line { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s1) var(--s3); flex-wrap: wrap; margin: 0; color: var(--muted); }
-.day-line b { color: var(--text); font-size: var(--t-l); font-weight: var(--w-strong); }
+.today-line { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s1) var(--s3); flex-wrap: wrap; margin: 0; color: var(--muted); }
+.today-line b { color: var(--text); font-size: var(--t-l); font-weight: var(--w-strong); }
 .day-status > .small { margin: var(--s2) 0 0; }
 .legs { display: flex; gap: 4px; margin-top: var(--s2); }
 .legs i { flex: 1 1 0; height: 8px; background: rgb(205 240 234 / .2); overflow: hidden; }
@@ -705,7 +705,7 @@ body::before {
 .quiet-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); }
 .quiet-row > .btn { white-space: normal; padding-inline: var(--s2); line-height: 1.3; }
 .facts { list-style: none; display: grid; gap: var(--s2); margin-block: 0; padding: 0; }
-.mega-stage > .facts, .mega-stage > .day-line { margin-top: var(--s4); }
+.mega-stage > .facts, .mega-stage > .today-line { margin-top: var(--s4); }
 .facts li { display: flex; align-items: center; gap: var(--s2); }
 .facts li::before { content: ""; width: 8px; height: 8px; background: var(--good); }
 .break-bar, .load-bar { height: 8px; background: rgb(205 240 234 / .2); overflow: hidden; }

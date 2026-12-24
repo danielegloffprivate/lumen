@@ -11,7 +11,7 @@ export const about = (min) => `about ${fmtMin(Math.max(1, min))}`;
 /** What kind of step it is, in one or two words (a story says which scene instead). */
 const KIND = {
   practice: 'Exercise', exam: 'Block exam', secure: 'Exercise trainer: 3 in a row', review: 'Repetition',
-  explain: 'Explain it in your own words', oral: 'Oral exam question', material: 'Add material',
+  explain: 'Explain it in your own words', oral: 'Oral exam question', repair: 'Your mistakes from the last try', fresh: 'Keep it fresh',
 };
 export const isStory = (step) => step.kind === 'story' || step.kind === 'continue';
 
@@ -56,11 +56,11 @@ export const dayLeft = (ep) => (ep.mini ? Math.max(0, ep.full - (ep.total - ep.l
 export function dayLine(ep) {
   if (ep.mini) {
     const short = ep.left > 0 ? `${fmtMin(Math.max(1, ep.left))} left of your 5 minutes` : 'Short day done';
-    return h('p', { class: 'day-line' }, h('b', { class: 'num' }, short), h('span', { class: 'num' }, `${fmtMin(dayLeft(ep))} left in the full day`));
+    return h('p', { class: 'today-line' }, h('b', { class: 'num' }, short), h('span', { class: 'num' }, `${fmtMin(dayLeft(ep))} left in the full day`));
   }
-  if (ep.left <= 0) return h('p', { class: 'day-line' }, h('b', { class: 'num' }, 'Nothing left today'));
+  if (ep.left <= 0) return h('p', { class: 'today-line' }, h('b', { class: 'num' }, 'Nothing left today'));
   const leg = ep.leg?.of > 1 ? `Leg ${ep.leg.n} of ${ep.leg.of}` : '';
-  return h('p', { class: 'day-line' }, h('b', { class: 'num' }, `${fmtMin(ep.left)} left today`), leg ? h('span', { class: 'num' }, leg) : null);
+  return h('p', { class: 'today-line' }, h('b', { class: 'num' }, `${fmtMin(ep.left)} left today`), leg ? h('span', { class: 'num' }, leg) : null);
 }
 /** One piece per leg; each fills while you work on it. */
 export function legBar(ep) {
@@ -115,6 +115,16 @@ export async function whereYouWere(activity) {
   return { long, title: lb?.title || '' };
 }
 
+/** The day got longer or shorter since the last one: one line that says why. '' when it didn't. */
+export function changeText(plan) {
+  const c = plan.today.change;
+  if (plan.today.restart) return `An easier day to get back in: ${fmtMin(plan.today.target)}.`;
+  if (!c) return '';
+  const how = `${fmtMin(Math.abs(c.to - c.from))} ${c.to > c.from ? 'longer' : 'shorter'}`;
+  const reason = { pace: 'your measured speed changed', more: 'a little more is left per day', less: 'less is left per day' }[c.why];
+  return `Today is ${how} than last time, because ${reason}.`;
+}
+
 /** Moves the focus to the heading of a new screen, so a screen reader starts there. */
 export function focusHeading(el) {
   const top = el.querySelector('h1');
@@ -124,4 +134,4 @@ export function focusHeading(el) {
 }
 
 /** Where the setup should open when something is missing, and that it leads back here. */
-export const setupLink = (reason) => `#/matura/setup?from=mega${reason === 'dates' ? '&step=dates' : ''}`;
+export const setupLink = (reason) => `#/matura/setup?from=mega${reason !== 'setup' ? '&step=dates' : ''}`;
