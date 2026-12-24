@@ -1,18 +1,26 @@
-// Memory echoes: spaced repetition for SINGLE questions (not whole blocks).
+// Questions that come back: spaced repetition for SINGLE questions (not whole blocks).
 //
-// Every question you answer — in the story, a quiz, Lightning T/F, an exam, an echo — is remembered
-// per block in kv `mem:<blockId>` (synced). A Leitner box decides when it comes back:
-//   wrong            → box 0, back tomorrow
-//   right, guessing  → stays in its box, back tomorrow-ish (a lucky guess isn't knowledge yet)
+// Every question you answer — in the story, a quiz, an exam, a warm-up — is remembered per block in
+// kv `mem:<blockId>` (synced). A Leitner box decides when it comes back:
+//   wrong            → box 0, back on the next study day, before anything else
+//   right, guessing  → stays in its box, back soon (a lucky guess isn't knowledge yet)
 //   right, sure      → one box up: back in 3, 7, 14, 30, 60 days
+//   right, but early → nothing moves: knowing it after one day says little about two weeks
 // "Sure but wrong" is flagged as a surprise: those come back first (hypercorrection effect).
+//
+// Not everything comes back, or the pile would grow without end: a question you get right the first time joins only
+// while its block has few waiting (PER_BLOCK). Mistakes always join. item = { box, n, wrong, last, ok, due, flag,
+// guess, fixed: when a mistake was put right on a later day, stuck: when it reached the two-week box }.
 import { db } from './db.js';
-import { getBlock, getActivity, dayKey, hiddenIds, progressMap } from './store.js';
+import { getBlock, getActivity, dayKey, addDays, DAY_STARTS, hiddenIds, progressMap } from './store.js';
 import { sample, shuffle } from './ui.js';
 
 const DAY = 864e5;
-export const INTERVALS = [1, 3, 7, 14, 30, 60]; // days until the next echo, per box
-const startOfDay = (t = Date.now()) => { const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); };
+export const INTERVALS = [1, 3, 7, 14, 30, 60]; // days until a question comes back, per box
+const PER_BLOCK = 8;  // questions of one block that wait at the same time, not counting mistakes
+const STUCK_BOX = 3;  // remembered over two weeks: it stuck
+/** The start of the study day n days after the one `t` belongs to. */
+const dayStart = (t, n) => new Date(`${addDays(dayKey(new Date(t)), n)}T00:00:00`).setHours(DAY_STARTS);
 
 export function hashText(s) {
   let x = 5381;
@@ -24,6 +32,13 @@ export const keyFor = (kind, text) => `${kind}:${hashText(text)}`;
 
 /** The practice tasks of a story with their scene: [{ scene, task, key }]. */
 export const practiceOf = (lb) => (lb?.story?.scenes || []).flatMap((sc, scene) => (sc.practice || []).map((task) => ({ scene, task, key: keyFor('p', task.prompt) })));
+
+/** The answer of a gap (first) and up to three wrong words from the same block, or null if there are too few. */
+export function gapOptions(lb, c) {
+  const pool = [...new Set([...(lb.cloze || []).map((x) => x.answer), ...(lb.terms || []).map((t) => t.term)])];
+  const wrong = sample(pool.filter((x) => x.toLowerCase() !== c.answer.toLowerCase()), 3);
+  return wrong.length >= 2 ? [c.answer, ...wrong] : null;
+}
 
 /** Every question of a block that can come back as an echo: [{ key, blockId, prompt, options, answer, explain, label }].
  *  Typed practice tasks have `task` instead of options (see core/task.js). */
@@ -41,10 +56,9 @@ export function itemsOf(lb) {
   (lb.quiz || []).forEach((q) => add('q', q.question, { prompt: q.question, options: q.options, answer: q.answer, explain: q.explain }));
   (lb.exam || []).forEach((q) => add('x', q.question, { prompt: q.question, options: q.options, answer: q.answer, explain: q.explain }));
   (lb.facts || []).forEach((f) => add('f', f.statement, { prompt: f.statement, options: ['True', 'False'], answer: f.isTrue ? 0 : 1, explain: f.explain, label: 'True or false?' }));
-  const pool = [...new Set([...(lb.cloze || []).map((c) => c.answer), ...(lb.terms || []).map((t) => t.term)])];
   (lb.cloze || []).forEach((c) => {
-    const distract = sample(pool.filter((x) => x.toLowerCase() !== c.answer.toLowerCase()), 3);
-    if (distract.length >= 2) add('c', c.sentence, { prompt: c.sentence, options: [c.answer, ...distract], answer: 0, explain: c.hint, label: 'Fill the gap' });
+    const options = gapOptions(lb, c);
+    if (options) add('c', c.sentence, { prompt: c.sentence, options, answer: 0, explain: c.hint, label: 'Fill the gap' });
   });
   const terms = lb.terms || [];
   if (terms.length >= 3) terms.forEach((t) => {
@@ -59,26 +73,33 @@ export async function getMem(blockId) {
   return { items: {}, ...((await db.get('kv', memKey(blockId)))?.value || {}) };
 }
 
-function next(s, ok, sure, now) {
-  const r = { box: 0, n: 0, wrong: 0, ...s, n: (s?.n || 0) + 1, last: now, ok: !!ok };
-  // Again on the same day: right doesn't move it further up. Knowing it minutes later says little about next week.
-  if (ok && s?.due && dayKey(new Date(s.last)) === dayKey(new Date(now))) return r;
-  if (!ok) {
-    r.box = 0; r.wrong++; r.flag = sure === true ? 'surprise' : null;
-    r.due = startOfDay(now) + INTERVALS[0] * DAY;
-  } else if (sure === false) {
-    r.flag = null; // right, but guessed: not knowledge yet
-    r.due = startOfDay(now) + INTERVALS[Math.min(r.box, 1)] * DAY;
-  } else {
-    r.flag = null;
-    r.box = Math.min(INTERVALS.length - 1, r.box + 1);
-    r.due = startOfDay(now) + INTERVALS[r.box] * DAY;
-  }
+/** A mistake that hasn't been put right on a later day yet. */
+export const isMissed = (s) => !!s?.due && !s.box && s.wrong > 0;
+
+/** The question's state after an answer. room: may a question that was right the first time join the ones that come back? */
+export function nextState(s, ok, sure, now, room = true) {
+  const r = { box: 0, n: 0, wrong: 0, ...s, n: (s?.n || 0) + 1, last: now, ok: !!ok, guess: ok && sure === false };
+  if (!ok) return { ...r, box: 0, wrong: r.wrong + 1, flag: sure === true ? 'surprise' : null, due: dayStart(now, INTERVALS[0]), fixed: null, stuck: null };
+  if (s?.due && s.due > now) return r; // early: right doesn't move it further away
+  r.flag = null;
+  if (sure === false) return { ...r, due: dayStart(now, INTERVALS[Math.min(r.box, 1)]) };
+  if (s && !s.due) return r; // it never joined the ones that come back, and it is still known
+  if (isMissed(s)) r.fixed = now;
+  r.box = Math.min(INTERVALS.length - 1, r.box + 1);
+  if (r.box >= STUCK_BOX) r.stuck ||= now;
+  r.due = s || room ? dayStart(now, INTERVALS[r.box]) : null;
   return r;
 }
 
+// Right the first time: the first few of a block join, then every third, so all scenes are represented.
+function roomFor(items, key) {
+  const waiting = Object.values(items).filter((s) => s.due && !isMissed(s)).length;
+  return waiting < PER_BLOCK / 2 || (waiting < PER_BLOCK && parseInt(key.slice(2), 36) % 3 === 0);
+}
+
+let saving = Promise.resolve(); // answers wait for each other: two quick ones would overwrite each other
 /** Record answers: [{ blockId, key, ok, sure }] (sure: true | false | null = not asked). */
-export async function recordAnswers(list) {
+export function recordAnswers(list) {
   const now = Date.now();
   const byBlock = new Map();
   for (const a of list || []) {
@@ -86,11 +107,15 @@ export async function recordAnswers(list) {
     if (!byBlock.has(a.blockId)) byBlock.set(a.blockId, []);
     byBlock.get(a.blockId).push(a);
   }
-  for (const [blockId, answers] of byBlock) {
-    const m = await getMem(blockId);
-    for (const a of answers) m.items[a.key] = next(m.items[a.key], !!a.ok, a.sure ?? null, now);
-    await db.put('kv', { key: memKey(blockId), value: m });
-  }
+  const run = saving.then(async () => {
+    for (const [blockId, answers] of byBlock) {
+      const m = await getMem(blockId);
+      for (const a of answers) m.items[a.key] = nextState(m.items[a.key], !!a.ok, a.sure ?? null, now, roomFor(m.items, a.key));
+      await db.put('kv', { key: memKey(blockId), value: m });
+    }
+  });
+  saving = run.catch(() => {});
+  return run;
 }
 export const recordAnswer = (a) => recordAnswers([a]);
 
@@ -134,30 +159,59 @@ export async function carryMemory(oldLb, newLb) {
   return moved;
 }
 
-/** Only blocks whose story you finished get refreshers: an unfinished one starts again anyway. */
-const finishedIds = async () => new Set([...(await progressMap()).values()].filter((p) => p.storyDone || p.examPassed).map((p) => p.id));
+/** Only blocks whose story you finished: an unfinished one asks about its own scenes when it goes on. */
+const finishedIds = async () => [...(await progressMap()).values()].filter((p) => p.storyDone || p.examPassed).map((p) => p.id);
 
-/** Memory of every finished block you can see (blocks whose "Generate with Claude" switch is off are left out). */
-export async function allMemory() {
-  const [rows, hidden, finished] = await Promise.all([db.all('kv'), hiddenIds(), finishedIds()]);
-  return rows.filter((r) => String(r.key).startsWith('mem:') && finished.has(r.key.slice(4)) && !hidden.blocks.has(r.key.slice(4)))
-    .map((r) => ({ blockId: r.key.slice(4), items: r.value?.items || {} }));
+// What really comes back of a block: every mistake, and at most PER_BLOCK others (older versions let everything join).
+// A scene's own question isn't asked if the scene has practice tasks, see itemsOf.
+function comingBack(items) {
+  const hasPractice = Object.keys(items).some((k) => k.startsWith('p:'));
+  const list = Object.entries(items).filter(([k, s]) => s.due && !(hasPractice && k.startsWith('s:')));
+  const rest = list.filter(([, s]) => !isMissed(s)).sort((a, b) => a[1].due - b[1].due).slice(0, PER_BLOCK);
+  return Object.fromEntries([...list.filter(([, s]) => isMissed(s)), ...rest]);
 }
 
-/** Echoes due now, most important first (surprises, then the most overdue), spread over different blocks. */
+/** The questions that come back, per finished block you can see: [{ blockId, items: { key: state } }]. */
+export async function allMemory() {
+  const [hidden, finished] = await Promise.all([hiddenIds(), finishedIds()]);
+  const ids = finished.filter((id) => !hidden.blocks.has(id));
+  // One read per finished block: the kv store also holds saved journeys, which are big.
+  const rows = await Promise.all(ids.map((id) => db.get('kv', memKey(id))));
+  return rows.map((r, i) => ({ blockId: ids[i], items: comingBack(r?.value?.items || {}) })).filter((m) => Object.keys(m.items).length);
+}
+
+/** Mistakes not put right yet: [{ blockId, key, s }], newest first. only: Set of block ids. */
+export async function openMistakes(only = null) {
+  return (await allMemory()).filter((m) => !only || only.has(m.blockId))
+    .flatMap(({ blockId, items }) => Object.entries(items).filter(([, s]) => isMissed(s)).map(([key, s]) => ({ blockId, key, s })))
+    .sort((a, b) => b.s.last - a.s.last);
+}
+/** The open mistakes of one block as questions to ask, for the round before the next exam. */
+export async function missedItems(blockId, limit = 10) {
+  const [lb, { items }] = await Promise.all([getBlock(blockId), getMem(blockId)]);
+  return itemsOf(lb).filter((x) => isMissed(items[x.key]))
+    .sort((a, b) => (items[b.key].flag === 'surprise') - (items[a.key].flag === 'surprise') || items[b.key].last - items[a.key].last).slice(0, limit);
+}
+
+// Mistakes first: surprises, then the ones due today (yesterday's), then older ones. After them what is latest for its gap.
+const lateness = ({ s }, now) => (now - s.due) / DAY / INTERVALS[s.box || 0];
+const mistakesFirst = (now) => (a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise')
+  || (now - b.s.due < DAY) - (now - a.s.due < DAY) || a.s.due - b.s.due;
+
+/** Questions due now, spread over different blocks: every mistake comes before the rest. */
 export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], only = null } = {}) {
   const due = [];
   for (const { blockId, items } of await allMemory()) {
     if (skipBlocks.includes(blockId) || (only && !only.has(blockId))) continue;
-    for (const [key, s] of Object.entries(items)) if (s.due && s.due <= now) due.push({ blockId, key, s });
+    for (const [key, s] of Object.entries(items)) if (s.due <= now) due.push({ blockId, key, s });
   }
-  due.sort((a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise') || a.s.due - b.s.due || b.s.wrong - a.s.wrong);
-  return resolve(due, limit);
+  const missed = due.filter((d) => isMissed(d.s)).sort(mistakesFirst(now));
+  const rest = due.filter((d) => !isMissed(d.s)).sort((a, b) => lateness(b, now) - lateness(a, now));
+  const first = await resolve(missed, limit);
+  return first.length < limit ? [...first, ...await resolve(rest, limit - first.length)] : first;
 }
-export async function countDue(now = Date.now()) {
-  let n = 0;
-  for (const { items } of await allMemory()) for (const s of Object.values(items)) if (s.due && s.due <= now) n++;
-  return n;
+export async function countDue(now = Date.now(), only = null) {
+  return (await allMemory()).filter((m) => !only || only.has(m.blockId)).reduce((n, m) => n + Object.values(m.items).filter((s) => s.due <= now).length, 0);
 }
 
 // Turn { blockId, key } into playable items, at most `limit`, one per block first (variety), then fill up.
@@ -181,32 +235,28 @@ async function resolve(list, limit) {
   return out;
 }
 
-/** Warm-up: questions about what you did on your last study day before today (yesterday, usually). */
+/**
+ * Warm-up: questions about what you did on your last study day before today. Mistakes first, then guesses, then what
+ * is due, then anything else you met that day; the blocks take turns inside each group.
+ */
 export async function warmupItems(limit = 3, only = null) {
-  const today = dayKey();
-  const [{ blocks: hidden }, finished] = await Promise.all([hiddenIds(), finishedIds()]);
+  const today = dayKey(), now = Date.now();
+  const [{ blocks: hidden }, ids] = await Promise.all([hiddenIds(), finishedIds()]);
+  const finished = new Set(ids);
   const log = (await getActivity()).filter((a) => a.day < today && a.blockId && finished.has(a.blockId) && !hidden.has(a.blockId) && (!only || only.has(a.blockId)));
   if (!log.length) return { day: null, items: [] };
   const lastDay = log[log.length - 1].day;
-  const blockIds = [...new Set(log.filter((a) => a.day === lastDay).map((a) => a.blockId))];
-  const mem = new Map((await allMemory()).map((m) => [m.blockId, m.items]));
-  const picks = [];
-  for (const blockId of shuffle(blockIds)) {
-    const lb = await getBlock(blockId);
-    const items = itemsOf(lb);
-    if (!items.length) continue;
-    const seen = mem.get(blockId) || {};
-    // Prefer questions you met that day (recall, not first exposure); else anything from the block.
-    const met = items.filter((x) => seen[x.key] && dayKey(new Date(seen[x.key].last)) === lastDay);
-    picks.push({ lb, pool: shuffle(met.length ? met : items) });
-  }
-  const out = [];
-  for (let round = 0; out.length < limit && picks.some((p) => p.pool.length); round++) {
-    for (const p of picks) {
-      if (out.length >= limit) break;
-      const item = p.pool.shift();
-      if (item) out.push({ item, lb: p.lb });
+  const blockIds = shuffle([...new Set(log.filter((a) => a.day === lastDay).map((a) => a.blockId))]);
+  const groups = [[], [], [], [], []];
+  for (const blockId of blockIds) {
+    const [lb, { items: seen }] = await Promise.all([getBlock(blockId), getMem(blockId)]);
+    let turn = 0;
+    for (const item of shuffle(itemsOf(lb))) {
+      const s = seen[item.key];
+      const g = isMissed(s) ? 0 : s?.guess ? 1 : s?.due && s.due <= now ? 2 : s && dayKey(new Date(s.last)) === lastDay ? 3 : 4;
+      groups[g].push({ item, lb, flag: s?.flag, turn: turn++ });
     }
   }
-  return { day: lastDay, items: out };
+  const items = groups.flatMap((g) => g.sort((a, b) => a.turn - b.turn)).slice(0, limit).map(({ turn, ...x }) => x);
+  return { day: lastDay, items };
 }

@@ -8,7 +8,8 @@
 //    adds that time, so the plan's daily minimum is the time you really spend. The practice tasks inside a story
 //    are repetition themselves, so they are not multiplied. Fewer reviews (rhythm.js) mean a smaller factor.
 // 4. Your speed (once a day): your logged minutes on finished blocks ÷ their estimate, per subject,
-//    pulled towards 1 while there are only a few blocks to judge.
+//    pulled towards 1 while there are only a few blocks to judge. Only the first way through a block counts:
+//    replays, further exam tries and later exercises are practice, not slowness. It moves slowly (SPEED_STEP).
 // tools/found/estimate_course.py does steps 1–3 in Python for the course maps' per-Lernziel minutes.
 import { db } from '../core/db.js';
 import { blockDone, needsSecure, dayKey } from '../core/store.js';
@@ -25,8 +26,15 @@ export const REVIEW = reviewFactor(); // 1.4
 
 const words = (s) => (String(s || '').replace(/\$[^$]*\$/g, 'x').match(/\S+/g) || []).length;
 
+// Counting the words of every block takes time and the content rarely changes: remembered per block object.
+const partsCache = new WeakMap();
 /** The block's parts in minutes for an average learner, before revision: { story, practice (part of story), exam, secure, total }. */
 export function blockParts(lb, perScene = DEFAULTS.practice) {
+  let known = partsCache.get(lb);
+  if (!known) partsCache.set(lb, known = {});
+  return (known[perScene] ||= countParts(lb, perScene));
+}
+function countParts(lb, perScene) {
   const intro = lb.intro || {};
   const st = lb.story || {};
   let w = words(intro.hook || lb.overview?.[0]) + words(intro.why)
@@ -41,20 +49,35 @@ export function blockParts(lb, perScene = DEFAULTS.practice) {
   const secure = needsSecure(lb);
   const questions = Math.min(10, lb.exam?.length || 0) + Math.min(2, lb.quiz?.length || 0) + Math.min(2, lb.facts?.length || 0) + Math.min(2, lb.cloze?.length || 0);
   const diff = DIFFICULTY[Math.round(lb.effort?.difficulty || 3)] || 1;
-  const story = Math.max(3, w / WORDS_PER_MIN + challenges * CHALLENGE_MIN + practice * PRACTICE_MIN) * diff;
-  const exam = Math.max(3, questions * QUESTION_MIN + (secure ? 4 * EXERCISE_MIN : 0)) * diff;
+  const story = !st.scenes?.length ? 0 : Math.max(3, w / WORDS_PER_MIN + challenges * CHALLENGE_MIN + practice * PRACTICE_MIN) * diff;
+  const exam = !questions && !secure ? 0 : Math.max(3, questions * QUESTION_MIN + (secure ? 4 * EXERCISE_MIN : 0)) * diff;
   const sec = secure ? SECURE_MIN * diff : 0;
   return { story, practice: practice * PRACTICE_MIN * diff, exam, secure: sec, total: story + exam + sec };
 }
 
-/** Minutes to plan for a whole block, revision included (before your personal speed). */
-export const blockMinutes = (lb) => { const p = blockParts(lb); return (p.total - p.practice) * REVIEW + p.practice; };
-
-// Activity that belongs to working through a block (not reviews, which aren't in blockParts).
-const PATH = (a) => a.type === 'intro' || a.type === 'scene' || a.type === 'story' || a.type === 'exam' || (a.type === 'game' && a.game === 'drill');
-const PRIOR_MIN = 60;          // until you've finished about an hour of blocks, trust the estimate more than the measurement
-const CLAMP = [0.5, 2.5];
+const PRIOR_MIN = 120;         // until you've finished about two hours of blocks, trust the estimate more than the measurement
+const CLAMP = [0.6, 2];
+const SPEED_STEP = 0.04;       // the factor moves at most this much from one study day to the next
+const VERSION = 2;             // factors measured the old way (with retakes) are not carried on
 const clamp = (x, [lo, hi]) => Math.min(hi, Math.max(lo, x));
+const towards = (x, from) => (from ? clamp(x, [from - SPEED_STEP, from + SPEED_STEP]) : clamp(x, [1 - SPEED_STEP, 1 + SPEED_STEP]));
+
+/** Minutes of the first way through each block: Map blockId → minutes. activity in the order it happened. */
+export function firstPass(activity) {
+  const out = new Map(), seen = new Map();
+  for (const a of activity) {
+    if (!a.blockId) continue;
+    const s = seen.get(a.blockId) || { exam: false, drill: false };
+    seen.set(a.blockId, s);
+    const drill = a.type === 'game' && a.game === 'drill';
+    const story = a.type === 'intro' || a.type === 'scene' || a.type === 'story';
+    if (!(story && !s.exam) && !(a.type === 'exam' && !s.exam) && !(drill && !s.drill)) continue;
+    if (a.type === 'exam') s.exam = true;
+    if (drill) s.drill = true;
+    out.set(a.blockId, (out.get(a.blockId) || 0) + a.ms / 60000);
+  }
+  return out;
+}
 
 /**
  * Your speed per subject: { day, global, subjects: { slot: { factor, blocks, actual, est } } }.
@@ -64,28 +87,29 @@ const clamp = (x, [lo, hi]) => Math.min(hi, Math.max(lo, x));
  */
 export async function getSpeed(bySubject, prog, activity) {
   const today = dayKey();
-  const cached = (await db.get('kv', 'speed'))?.value;
+  const stored = (await db.get('kv', 'speed'))?.value;
+  const cached = stored?.v === VERSION ? stored : null;
   if (cached?.day === today) return cached;
-  const ms = new Map();
-  for (const a of activity) if (a.blockId && PATH(a)) ms.set(a.blockId, (ms.get(a.blockId) || 0) + a.ms);
+  const minutes = firstPass(activity);
   const subj = {};
   let A = 0, E = 0, N = 0;
   for (const { slot, blocks } of bySubject) {
     let act = 0, est = 0, n = 0;
     for (const b of blocks) {
-      const p = prog.get(b.id);
-      const spent = (ms.get(b.id) || 0) / 60000;
-      if (!blockDone(p, b) || !spent) continue;
+      const spent = minutes.get(b.id) || 0;
+      if (!spent || !blockDone(prog.get(b.id), b)) continue;
       const e = blockParts(b).total;
       if (spent < e * 0.2) continue; // finished mostly before time was logged (or elsewhere): says nothing
-      act += Math.min(spent, e * 3); est += e; n++;
+      act += Math.min(spent, e * 2.5); est += e; n++;
     }
     subj[slot] = { actual: act, est, blocks: n };
     A += act; E += est; N += n;
   }
-  const global = clamp((A + PRIOR_MIN) / (E + PRIOR_MIN), CLAMP);
-  for (const s of Object.values(subj)) s.factor = clamp((s.actual + PRIOR_MIN * global) / (s.est + PRIOR_MIN), CLAMP);
-  const value = { day: today, global, blocks: N, subjects: subj };
+  const global = towards(clamp((A + PRIOR_MIN) / (E + PRIOR_MIN), CLAMP), cached?.global);
+  for (const [slot, s] of Object.entries(subj)) {
+    s.factor = towards(clamp((s.actual + PRIOR_MIN * global) / (s.est + PRIOR_MIN), CLAMP), cached?.subjects?.[slot]?.factor);
+  }
+  const value = { v: VERSION, day: today, global, blocks: N, subjects: subj };
   await db.put('kv', { key: 'speed', value });
   return value;
 }
