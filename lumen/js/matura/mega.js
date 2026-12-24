@@ -31,7 +31,6 @@ export const DEFER_DAYS = 2;   // "Skip for now": the block comes back after thi
 export const EXTRA = 1;        // (the plan's daily goal already includes its reserve, see plan.js)
 export const MIN_EPISODE = 10; // minutes
 export const MINI_EPISODE = 5; // "5 minutes today": one scene or something as short
-const BONUS_EPISODE = 15;      // you already did today's share outside the story
 const FRESH_EPISODE = 15;      // everything is done: a short day to keep it fresh
 const LEG_MIN = 38;            // a leg of the day: about 30 to 45 minutes
 
@@ -76,7 +75,7 @@ export function legsOf(total, done) {
 
 /**
  * Today's episode. Minutes throughout:
- *   state 'new' | 'running' | 'complete', n, bonus, steps, mini, echoAt
+ *   state 'new' | 'running' | 'complete', n, steps, mini, echoAt
  *   goal, progress — since the episode began
  *   total, left    — the whole study day (also what you did before the episode) and what is left of it
  *   full           — the normal day, also while the short one (mini) is on
@@ -90,11 +89,18 @@ export async function episodeToday(plan) {
   const fresh = !!plan.allDone;
   const target = fresh ? FRESH_EPISODE : plan.today.target * EXTRA;
   const start = cur ? cur.startDone || 0 : done;
-  const bonus = cur ? !!cur.bonus : !fresh && target - done <= 0;
+  if (!cur && done > 0 && done >= target) { // today's share is done outside the story: nothing left, more if you like
+    const total = Math.ceil(done);
+    return {
+      state: 'complete', n: m.episode + 1, goal: total, bonus: false, fresh, progress: done, steps: 0, mini: false, echoAt: 0,
+      total, full: total, left: 0, ...legsOf(total, total),
+    };
+  }
+  const bonus = !!cur?.bonus; // (older versions began an extra episode then)
   const mini = !!cur?.mini;
   const progress = Math.max(0, done - start);
   // A normal episode follows the plan as it is now, so it always matches the home screen.
-  const normal = bonus ? (cur?.goal || BONUS_EPISODE) : Math.max(MIN_EPISODE, Math.ceil(target - start));
+  const normal = bonus ? cur.goal : Math.max(MIN_EPISODE, Math.ceil(target - start));
   const goal = mini ? Math.ceil((cur.miniAt ?? start) - start) + MINI_EPISODE : normal;
   const out = {
     state: !cur ? 'new' : progress >= goal ? 'complete' : 'running',
