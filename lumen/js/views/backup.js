@@ -1,4 +1,4 @@
-// Backup files on the Profile screen, "Keep a copy" and "Used Lumen before?" (sheets any screen can open).
+// Backup files on the Profile screen and "Keep a copy" (a sheet any screen can open).
 import { h, sheet, toast } from '../core/ui.js';
 import { render, go } from '../core/router.js';
 import { makeBackup, readBackup, lookAtBackup, restore, sourceFiles, getBackupState, patchBackupState } from '../core/backup.js';
@@ -105,16 +105,5 @@ export async function protectSheet() {
     installed() ? null : [h('h3', null, 'Add Lumen to the Home Screen'),
       h('p', { class: 'muted' }, 'Safari may delete the data of a website you don’t open for 7 days; an app on the Home Screen is kept longer. On an iPhone: save a backup first, tap Share, then “Add to Home Screen”, open Lumen there and restore the backup.')]),
   { title: 'Keep a copy of your progress', tall: true });
-  return s.closed;
-}
-
-/** "Used Lumen before?" for the first start: brings progress back from a backup file or from sync. onDone() after a restore. */
-export function bringBackSheet(onDone = () => { go('/'); render(); }) {
-  const s = sheet(h('div', { class: 'stack' },
-    h('p', null, 'Your progress can come back from a backup file or from your other device.'),
-    restoreButton((text) => { s.close(); toast(text, 'good'); onDone(); }, { label: 'I have a backup file' }),
-    h('button', { class: 'btn block', onclick: () => { s.close(); go('/sync'); } }, 'I use sync on another device'),
-    h('p', { class: 'small muted' }, 'The file is called lumen-backup-….json. For sync you need the connection code from Profile on your other device.')),
-  { title: 'Used Lumen before?' });
   return s.closed;
 }

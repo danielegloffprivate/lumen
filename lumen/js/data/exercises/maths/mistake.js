@@ -2742,8 +2742,7 @@ const M = again({
   },
   standingWave() {
     const L = R.int(2, 12) / 4,
-      k = R.int(2, 5),
-      c = R.pick([60, 120, 240]);
+      k = R.int(2, 5);
     return dec(2, (2 * L) / k, L / k)
       ? C(
           `Eine beidseitig eingespannte Saite ($L=${L}$ m) schwingt mit ${k} Bäuchen. Gesucht ist die Wellenlänge.`,

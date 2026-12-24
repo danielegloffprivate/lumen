@@ -151,3 +151,13 @@ test('with several started stories, the one you are in goes on', async () => {
   const [first] = rankSubjects({ plan, mega: { history: ['physik'] }, prefer: null, now, allowed: () => true });
   assert.equal(first.subject.slot, 'physik');
 });
+
+test('the time left between the steps is the one Home shows, also right after something was saved', async () => {
+  const { megaDay } = await app('views/common.js');
+  for (const min of [0, 12, 7]) {
+    if (min) await study(min);
+    const { ep } = await today(), day = await megaDay();
+    assert.equal(day.left, Math.round(ep.fullLeft));
+    assert.deepEqual(day.ep, ep);
+  }
+});

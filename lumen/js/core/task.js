@@ -40,6 +40,7 @@ export function checkWord(typed, answers) {
   return want.some((w) => w.length >= 5 && !/\d/.test(w) && editDistance(t, w) <= (w.length >= 9 ? 2 : 1)) ? 'close' : 'wrong';
 }
 
+/* ---------------- typed results ---------------- */
 function resultTex(t) {
   const one = (e) => {
     if (t.kind === 'expression') return toTex(parse(e, { decimalComma: false }));

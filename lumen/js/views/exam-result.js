@@ -12,8 +12,7 @@ import { slipOf } from '../math/slips.js';
 import { alike } from '../math/alike.js';
 import { rememberKinds } from '../core/drafts.js';
 import { tex } from '../math/render.js';
-import { skipButton } from './mega.js';
-import { megaLink, wayOn, stepButton, dayLine, megaDay } from './common.js';
+import { megaLink, wayOn, stepButton, dayLine, megaDay, skipButton } from './common.js';
 import { mark, look, specsOf } from './exam-core.js';
 import { pips, toTop } from './exam-parts.js';
 

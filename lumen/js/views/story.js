@@ -201,7 +201,8 @@ export default async function storyView(root, { id }) {
       note: guess, lang, retry: true, wrong: d.wrong, nextLabel, onNext: practise,
       onWrong: (text) => { d.wrong.push(text); save(); },
       onAnswer: ({ first }) => {
-        recordAnswer({ blockId: id, key: keyFor('s', c.prompt), ok: first, sure: null });
+        // Only a question that can come back: a scene with practice tasks sends those instead (itemsOf in core/memory.js).
+        if (!sc.practice?.length) recordAnswer({ blockId: id, key: keyFor('s', c.prompt), ok: first, sure: null });
         answered(first);
       },
     }));
