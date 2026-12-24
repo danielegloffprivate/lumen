@@ -17,7 +17,7 @@ if (!getGame('repair')) registerGame({
   available: () => false,
 
   mount(root, { lb, finish, ui }) {
-    const { h, dots, shuffle } = ui;
+    const { h, progressSteps, shuffle } = ui;
     const top = h('div', { class: 'repair-top' }), stage = h('div');
     root.append(top, stage);
     let list = [], i = 0, score = 0, gone = false, alike = null;
@@ -25,18 +25,17 @@ if (!getGame('repair')) registerGame({
     function show() {
       if (i >= list.length) { finish({ score, max: list.length, note: NOTE }); return; }
       const item = list[i];
-      top.replaceChildren(dots(list.length, i, i));
+      top.replaceChildren(progressSteps(i, list.length));
       const next = () => { i++; show(); };
       if (item.kind) {
         const el = alike(lb, item.kind, { nextLabel: i + 1 < list.length ? 'Next' : 'Done', onNext: next,
           onAnswer: ({ ok }) => { if (ok) { score++; forgetKind(lb.id, item.kind).catch(() => {}); } } });
         if (!el) { list.splice(i, 1); show(); return; }
-        stage.replaceChildren(h('p', { class: 'small muted' }, `Question ${i + 1} of ${list.length}`), el);
+        stage.replaceChildren(el);
         window.scrollTo({ top: 0 });
         return;
       }
       stage.replaceChildren(mcCard(item, {
-        kicker: `Question ${i + 1} of ${list.length}`,
         nextLabel: i + 1 < list.length ? 'Next' : 'Done',
         onAnswer: ({ ok, sure }) => { if (ok) score++; recordAnswer({ blockId: lb.id, key: item.key, ok, sure }); },
         onNext: next,

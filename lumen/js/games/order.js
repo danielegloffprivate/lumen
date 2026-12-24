@@ -63,7 +63,7 @@ export default {
         const why = placed.filter((_, k) => !fine.has(k)).sort((a, b) => a - b).slice(0, 2)
           .map((t) => (t ? `«${seq.items[t]}» comes right after «${seq.items[t - 1]}».` : `«${seq.items[t]}» comes first.`)).join(' ');
         const box = feedbackBox(right === n, right === n ? 'Correct, everything is in order' : right ? `${right} of ${n} in the right order` : 'Not quite', right === n ? '' : why);
-        if (right < n) box.append(h('div', { class: 'seq-right' }, h('div', { class: 'small muted' }, 'The right order'), h('ol', { lang }, seq.items.map((t) => h('li', null, rich(t))))));
+        if (right < n) box.querySelector('.grow').append(h('div', { class: 'seq-right' }, h('div', { class: 'small muted' }, 'The right order'), h('ol', { lang }, seq.items.map((t) => h('li', null, rich(t))))));
         fb.replaceChildren(box);
         pills.remove();
         const next = nextButton(s + 1 < seqs.length ? 'Next' : 'See result', () => { s++; show(); });

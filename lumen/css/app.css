@@ -490,6 +490,8 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 /* ==== 13. Formulas and answer fields ==== */
 .katex { color: inherit; }
 .math-inline .katex { font-size: 1.05em; }
+.math-inline.short { white-space: nowrap; }
+:is(.match, [data-tile]) .math-inline.short { white-space: normal; } /* narrow tiles */
 .math-display { padding: var(--s1) 0; overflow-x: auto; overflow-y: hidden; }
 .math-input { display: flex; flex-direction: column; gap: var(--s2); }
 .math-field { font-family: var(--mono); }
@@ -1058,12 +1060,13 @@ dialog.lightbox:not([open]) { display: none; }
 .ex-fields { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s4); }
 .ex-fact { padding: var(--s1) 0; }
 .ex-fact.ok { color: var(--good); }
-.ex-fact.ok::after { content: " ✓"; font-weight: var(--w-head); }
-[data-tile] { position: relative; }
-[data-tile].ok::after {
-  content: "✓"; position: absolute; top: 0; right: var(--s1);
-  color: var(--good); font-size: var(--t-s); font-weight: var(--w-head); line-height: 1.4;
+.ex-fact.ok::after, [data-tile].ok::after {
+  content: ""; display: inline-block; width: 16px; height: 16px; background: var(--good);
+  -webkit-mask: var(--tick) center / contain no-repeat; mask: var(--tick) center / contain no-repeat;
 }
+.ex-fact.ok::after { margin-left: var(--s2); vertical-align: -.15em; }
+[data-tile] { position: relative; }
+[data-tile].ok::after { position: absolute; top: 2px; right: 2px; }
 /* name − [slider] + value: the two buttons move it by one step */
 .slide:has(.slide-step) { grid-template-columns: minmax(2rem, auto) 44px minmax(0, 1fr) 44px 3rem; gap: var(--s1); padding-block: var(--s1); }
 .slide-step {

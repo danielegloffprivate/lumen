@@ -241,7 +241,7 @@ function doneScreen({ root, saved, packs }) {
       part2 && part1 ? [h('dt', null, 'Second part'), h('dd', null, dateText(part2, saved.assumed?.part2))] : null,
       h('dt', null, 'Ready to learn'), h('dd', null, `${subjects.length - own.length} of ${subjects.length} subjects`)),
     own.length ? h('p', { class: 'muted' }, 'For ', own.map((s, i) => [i ? (i === own.length - 1 ? ' and ' : ', ') : '', de(s.name)]),
-      ' you add your own material later. That does not stop you from starting.') : null,
+      ' you add your own material later. That does not stop you from starting.') : '',
     startButton(),
     h('a', { class: 'btn ghost block setup-second', href: '#/matura' }, 'Look at my subjects first')].filter(Boolean));
 }

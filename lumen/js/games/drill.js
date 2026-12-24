@@ -15,6 +15,7 @@ import { harderProblem } from '../math/ai.js';
 import { getSettings, dayKey } from '../core/store.js';
 import { saveDraft, loadDraft } from '../core/drafts.js';
 import { shuffle } from '../core/ui.js';
+import { icon } from '../core/icons.js';
 
 const STREAK_GOAL = 3;
 const MAX_PROBLEMS = 12;
@@ -49,7 +50,7 @@ export default {
 
     const paintPips = () => {
       pips.replaceChildren(...Array.from({ length: STREAK_GOAL }, (_, k) => h('i', { class: k < streak ? 'on' : '' })));
-      status.textContent = secure ? 'Secure ✓' : `${streak} of ${STREAK_GOAL} in a row · level ${level}`;
+      status.textContent = secure ? 'Secure' : `${streak} of ${STREAK_GOAL} in a row · level ${level}`;
     };
     const find = (id, isHard) => (isHard ? hard : templates).find((t) => t.id === id);
 
@@ -68,7 +69,7 @@ export default {
 
     function end() {
       const result = { score: clean, max: Math.max(1, attempted), secure,
-        note: secure ? 'Secure ✓. You can do this block’s exercises.' : `${clean} of ${attempted} right at the first try.` };
+        note: secure ? 'Secure. You can do this block’s exercises.' : `${clean} of ${attempted} right at the first try.` };
       open = null; streak = 0; clean = 0; attempted = 0; secure = false; // the next round starts fresh, the kinds that went wrong stay
       save();
       finish(result);
@@ -107,7 +108,7 @@ export default {
         found.hidden = !done.length;
         found.replaceChildren(...done.flatMap((p, k) => p.answers.map((i) => {
           const a = ex.answers[i], good = !state[k].shown || state[k].solved.includes(i);
-          const body = [h('span', { class: good ? 'good-mark' : 'faint', 'aria-hidden': 'true' }, good ? '✓' : '·'), tex(answerText(a))];
+          const body = [h('span', { class: good ? 'good-mark' : 'faint', 'aria-hidden': 'true' }, good ? icon('check', 16) : '·'), tex(answerText(a))];
           return a.kind === 'number'
             ? h('button', { class: 'found-item', type: 'button', title: 'Put this result into the field',
               onpointerdown: (e) => e.preventDefault(), onclick: () => current?.insert(typedForm(a)) }, body)
@@ -132,7 +133,7 @@ export default {
         const helpBtn = h('button', { class: 'btn', onclick: () => nextHelp() });
         const giveUp = h('button', { class: 'btn ghost block', hidden: !(st.tries || st.helped), onclick: () => showSolution() },
           many ? `Show the solution of ${part.key || at + 1})` : 'Show the solution');
-        const actions = h('div', { class: 'btn-row' }, checkBtn, helpBtn);
+        const actions = h('div', { class: 'btn-row' }, helpBtn, checkBtn);
 
         // The help ladder: hint → first step → next step … → solution. The last step holds the result, so it counts as the solution.
         const ladder = [...(ex.hint && at === 0 ? [['Hint', ex.hint]] : []), ...part.steps.slice(0, -1).map((s, k) => [k ? 'Next step' : 'First step', s])];
@@ -223,12 +224,12 @@ export default {
         if (right) { clean++; streak++; level = Math.min(3, level + 1); } else { streak = 0; if (wrong) level = Math.max(lowest, level - 1); }
         missed = missed.filter((m) => m.id !== ex.templateId || !!m.hard !== isHard);
         if (!right && ex.templateId !== 'claude') missed.push({ id: ex.templateId, hard: isHard, wait: COMES_BACK + 1 });
-        if (streak >= STREAK_GOAL && !secure) { secure = true; toast('Secure ✓ 3 in a row!', 'good'); }
+        if (streak >= STREAK_GOAL && !secure) { secure = true; toast('Secure: 3 in a row!', 'good'); }
         open = null;
         save();
         paintPips();
         found.hidden = true;
-        const title = right ? 'Correct! ✓' : own === parts.length ? 'Solved. It counts for the row when it works at the first try, without help.'
+        const title = right ? 'Correct' : own === parts.length ? 'Solved. It counts for the row when it works at the first try, without help.'
           : many ? `${own} of ${parts.length} parts on your own.` : 'Here is the solution.';
         const all = answersCard(ex.answers.map((_, i) => i), ex.steps);
         const fb = feedback(own > 0, title, null);
