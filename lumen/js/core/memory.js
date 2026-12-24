@@ -171,6 +171,12 @@ function comingBack(items) {
   return Object.fromEntries([...list.filter(([, s]) => isMissed(s)), ...rest]);
 }
 
+/** What is remembered of every question of the finished blocks, for counting (matura/wins.js). */
+export async function allItems() {
+  const rows = await Promise.all((await finishedIds()).map((id) => db.get('kv', memKey(id))));
+  return rows.flatMap((r) => Object.values(r?.value?.items || {}));
+}
+
 /** The questions that come back, per finished block you can see: [{ blockId, items: { key: state } }]. */
 export async function allMemory() {
   const [hidden, finished] = await Promise.all([hiddenIds(), finishedIds()]);

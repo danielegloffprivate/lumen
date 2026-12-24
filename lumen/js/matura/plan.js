@@ -321,7 +321,7 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
     perDay: day.goal, needPerDay: raw, perWeek: day.goal * settings.studyDays,
   };
   total.blocksPerWeek = playMinutes ? (total.blocksLeft * total.perWeek) / playMinutes : 0;
-  const allDone = !playMinutes && out.some((x) => !x.over && x.st.blocks.length);
+  const allDone = out.every((x) => !x.blocksLeft) && out.some((x) => !x.over && x.st.blocks.length);
 
   const pace = playMinutes ? paceOf({ perDay, asked: day.asked, target: day.goal, studyDays: settings.studyDays, today, back })
     : { avgPerDay: 0, status: 'done' };
@@ -343,10 +343,10 @@ function changeOf(day, speed) {
   return { from: Math.round(day.before), to: Math.round(day.goal), why: Math.abs(by) > 0.02 && by > 0 === up ? 'pace' : up ? 'more' : 'less' };
 }
 
-/** What you did in the last two weeks, by subject: [{ at, day, min, slot, type, blockId }]. */
+/** What you did in the last five weeks, by subject: [{ at, day, min, slot, type, blockId }], oldest first. */
 function recentLog(activity, states) {
   const slotOf = new Map(states.flatMap(({ subject, st }) => st.topics.map((t) => [t.id, subject.slot])));
-  const from = addDays(dayKey(), -14);
+  const from = addDays(dayKey(), -35);
   return activity.filter((a) => a.day >= from)
     .map((a) => ({ at: a.at, day: a.day, min: a.ms / 60000, slot: a.subject || slotOf.get(a.topicId) || null, type: a.type, blockId: a.blockId || null }));
 }

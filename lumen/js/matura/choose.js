@@ -12,6 +12,7 @@ const REVIEW_MAX_DAYS = 30;
 const MAX_IN_A_ROW = 40;      // minutes in one subject, then another one has its turn (a started story is finished first)
 const WINDOW = 7;             // days: what a subject got lately is compared with what it needs
 const HEAD_START = 10;        // minutes: so a subject you haven't seen for a week comes soon, but not all of them at once
+const IDLE_DAYS = 8;           // after this long a subject counts twice, after two weeks four times
 const FLOOR = 0.25;           // a subject with little left still counts as this share of the average one
 
 const DAY = 864e5;
@@ -26,6 +27,13 @@ export function lately({ plan, now }) {
   const from = addDays(dayOf(now), -WINDOW), out = new Map();
   for (const a of plan.log || []) if (a.day > from && a.type !== 'echo' && a.slot) out.set(a.slot, (out.get(a.slot) || 0) + a.min);
   return out;
+}
+
+/** Days since each subject had its turn (at most since the log begins): (slot) => days. */
+export function idleDays({ plan, now }) {
+  const log = (plan.log || []).filter((a) => a.type !== 'echo' && a.slot), last = new Map();
+  for (const a of log) last.set(a.slot, a.at);
+  return (slot) => Math.max(0, (now - (last.get(slot) ?? log[0]?.at ?? now)) / DAY);
 }
 
 /** Today's last subject and for how many minutes in a row: { slot, min }. Questions in between don't interrupt it. */
@@ -48,12 +56,13 @@ export function inARow({ plan, now }) {
 export function rankSubjects(c) {
   const { plan, prefer, mega } = c;
   const list = plan.subjects.filter((x) => x.next && c.allowed(x));
-  const got = lately(c), row = inARow(c);
+  const got = lately(c), idle = idleDays(c), row = inARow(c);
   const average = list.reduce((s, x) => s + x.urgency, 0) / (list.length || 1);
   const last = row.slot || mega.history?.at(-1);
   const score = (x) => {
     const slot = x.subject.slot, step = x.next;
     let days = ((got.get(slot) || 0) + HEAD_START) / Math.max(x.urgency, average * FLOOR, 0.01); // how many days' worth it already got
+    days /= 1 + (idle(slot) / IDLE_DAYS) ** 2;                 // not seen for a week or two: its turn comes, even on small days
     if (step.retry) days *= 0.15;                              // a failed exam from another day: now is the time
     else if (step.kind !== 'story' || step.scene > 0) days *= 0.3; // what was started gets finished soon
     if (slot === prefer) days *= 0.01;                         // the subject of last night's teaser
