@@ -62,8 +62,12 @@ self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     await store(Object.keys(FILES).filter((p) => !LATER.test(p)), 6);
     // Extras this device already has in an older version: bring them along, so nothing is missing offline after the update.
-    const had = new Set((await (await caches.open(CACHE)).keys()).map((r) => r.url.split('?')[0]));
-    await store(Object.keys(FILES).filter((p) => LATER.test(p) && had.has(toUrl(p))), 2).catch(() => { /* fetched when needed */ });
+    // (Before FILES had hashes, each version kept its files in a cache of its own: 'lumen-…'.)
+    const had = new Set();
+    for (const k of await caches.keys()) if (k === CACHE || k.startsWith('lumen-')) for (const r of await (await caches.open(k)).keys()) had.add(r.url.split('?')[0]);
+    // The maths exercises import each other, so with one of them come all, also files that are new.
+    const maths = /\/maths\//, hadMaths = [...had].some((u) => maths.test(u));
+    await store(Object.keys(FILES).filter((p) => LATER.test(p) && (had.has(toUrl(p)) || (hadMaths && maths.test(p)))), 2).catch(() => { /* fetched when needed */ });
   })());
   // No skipWaiting: the new version waits until the user taps "Update".
 });

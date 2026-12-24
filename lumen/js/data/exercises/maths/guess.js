@@ -185,7 +185,6 @@ export const G = {
   effective: [
     () => {
       const p = R.pick([9, 10, 11, 12, 13, 14, 15]),
-        i = +(p / 1200).toFixed(6),
         K = st(1000, 4000, 500);
       return {
         q: `Bei einem Kredit über ${N(K)} Franken kommen jeden Monat ${N(p / 12, 4)} % Zins dazu, mit Zinseszins. Wie viel schuldest du nach 12 Monaten?`,
@@ -4853,7 +4852,6 @@ export const G = {
   damped: [
     () => {
       const A = st(10, 60, 10),
-        T = R.pick([1, 2, 3]),
         p = R.pick([5, 10, 15, 20]),
         n = st(4, 14);
       return {
@@ -4969,8 +4967,7 @@ export const G = {
   ],
   sonar: [
     () => {
-      const f = R.pick([2, 3, 5, 10]),
-        v = R.pick([1540, 1540, 1500]),
+      const v = R.pick([1540, 1540, 1500]),
         d = R.pick([5, 8, 10, 15, 20]);
       return {
         q: `Beim Ultraschall läuft der Schall mit ${N(v)} m/s durch den Körper, ${d} cm tief und wieder zurück. Wie viele Mikrosekunden dauert das?`,

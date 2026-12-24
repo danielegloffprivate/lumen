@@ -17,7 +17,7 @@ import { db, onAnyChange } from '../core/db.js';
 import { needsSecure, dayKey, addDays, dateKey, getTopics, getAiSources, progressMap, getActivity } from '../core/store.js';
 import { getMem, isMissed } from '../core/memory.js';
 import { missedKinds } from '../core/drafts.js';
-import { subjectState, loadMatura, complete, hasStory, hasExam, isEmpty, canDrill } from './model.js';
+import { subjectState, loadMatura, complete, hasStory, hasExam, isEmpty } from './model.js';
 import { orderBlocks, getCourses } from './course.js';
 import { blockParts, REVIEW, getSpeed } from './estimate.js';
 import { getRhythm, applyOrder, reviewFactor, DEFAULTS } from './rhythm.js';

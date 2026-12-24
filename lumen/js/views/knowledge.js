@@ -3,28 +3,16 @@ import { h, topbar, bar, empty, toast } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { getTopics, progressMap, getBlocks, blockPct, blockDone, saveTopic } from '../core/store.js';
 import { packToTopic } from '../core/schema.js';
-import { loadMatura, topicBlocks } from '../matura/model.js';
+import { topicBlocks } from '../matura/model.js';
 import { go } from '../core/router.js';
 
 const CODES = { german: 'de', deutsch: 'de', french: 'fr', italian: 'it', spanish: 'es' }; // the interface itself is English
 
-// The demo topics are only loaded when somebody asks for them.
-export async function loadDemo() {
+// The demo topic is only loaded when somebody asks for it.
+async function loadDemo() {
   const { DEMO_PACK } = await import('../data/demo.js');
   const { topic, blocks } = packToTopic(DEMO_PACK);
   await saveTopic(topic, blocks);
-  return topic;
-}
-
-// Math demo: filed under Mathematik when the Matura is set up, otherwise under "More knowledge".
-export async function loadMathDemo() {
-  const { DEMO_MATH_PACK } = await import('../data/demo-math.js');
-  const { topic, blocks } = packToTopic(DEMO_MATH_PACK);
-  const { config } = await loadMatura();
-  if (config.configured) topic.subjectId = 'mathematik';
-  else blocks.forEach((b) => { b.lernziele = []; });
-  await saveTopic(topic, blocks);
-  toast(config.configured ? 'Math demo added to Mathematik' : 'Math demo added', 'good');
   return topic;
 }
 

@@ -2,7 +2,6 @@
 // The sound comes from the Web Audio API (no files). Everything also works by eye: keys light up, beats pulse.
 import { exercise, h, rich, options, markOption, langOf } from './kit.js';
 import { calm } from '../../core/motion.js';
-import { icon } from '../../core/icons.js';
 
 /* ---------------- sound ---------------- */
 let ac = null, out = null, woke = 0;

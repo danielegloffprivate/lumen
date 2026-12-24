@@ -1,4 +1,4 @@
-// Backup files on the Profile screen, and "Keep a copy" (a sheet any screen can open).
+// Backup files on the Profile screen and in the first setup, and "Keep a copy" (a sheet any screen can open).
 import { h, sheet, toast } from '../core/ui.js';
 import { render, go } from '../core/router.js';
 import { makeBackup, readBackup, lookAtBackup, restore, sourceFiles, getBackupState, patchBackupState } from '../core/backup.js';

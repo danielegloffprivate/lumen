@@ -137,10 +137,9 @@ function haveProgress() {
     go('/');
   };
   return h('section', { class: 'setup-group' }, h('h3', null, 'Used Lumen before?'),
-    h('div', { class: 'btn-row' },
-      restoreButton(restored, { cls: 'btn ghost block', label: 'Restore a backup' }),
-      h('a', { class: 'btn ghost', href: '#/sync' }, 'Connect sync')),
-    say);
+    h('div', { class: 'stack' },
+      restoreButton(restored, { cls: 'btn ghost block', label: 'Restore a backup' }), say,
+      h('a', { class: 'btn ghost block', href: '#/sync' }, 'Connect sync')));
 }
 
 function levelStep(ctx) {

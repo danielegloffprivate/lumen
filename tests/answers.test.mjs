@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import { app } from './app.mjs';
+import { app, readJson } from './app.mjs';
 
 const { checkAnswer, calc } = await app('math/expr.js');
 const { instantiate } = await app('math/templates.js');
@@ -70,4 +70,18 @@ test('every exercise of the ready-made packs accepts its own solution, however i
   }
   assert.ok(n > 1000, `only ${n} answers checked`);
   assert.deepEqual(wrong.slice(0, 10), [], `${wrong.length} of ${n}`);
+});
+
+test('two values with their own names count only in their order', async () => {
+  const { packToTopic } = await app('core/schema.js'), { specFrom } = await app('math/ask.js'), { checkAnswer } = await app('math/expr.js');
+  const { blocks } = packToTopic(await readJson('js/data/found/sf-physik-am/sf-physik-am-29.json'));
+  const spec = specFrom(blocks[0].story.scenes[8].practice[1]);
+  assert.deepEqual([checkAnswer('5; 4', spec).ok, checkAnswer('4; 5', spec).ok], [true, false]);
+});
+
+test('long numbers in a solution stand in groups of three, and typing them that way is right', async () => {
+  const { answerText } = await app('math/templates.js'), { groupTex, checkAnswer } = await app('math/expr.js');
+  assert.equal(answerText({ kind: 'number', label: 'a', value: 31244900000 }), 'a = 31\\,244\\,900\\,000');
+  assert.equal(groupTex('0.123456 + 1{,}23456 + 1234 + 12345.678'), '0.123456 + 1{,}23456 + 1234 + 12\\,345.678');
+  for (const typed of ['31244900000', '31 244 900 000', '31\u202f244\u202f900\u202f000']) assert.ok(checkAnswer(typed, { kind: 'number', value: 31244900000 }).ok, typed);
 });
