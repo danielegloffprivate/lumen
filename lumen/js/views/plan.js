@@ -109,7 +109,7 @@ function subjectRow(s) {
         : s.readyLz ? 'can be switched on' : s.gapLz ? 'needs material' : 'done')),
     h('div', { class: 'small muted' }, [
       s.blocks.length ? `${done} of ${plural(s.blocks.length, 'block')} done` : '',
-      s.gapLz ? `${plural(s.gapLz, 'learning goal')} without a block` : '',
+      s.gapLz ? `${s.gapLz} ${s.gapLz === 1 ? 'Lernziel' : 'Lernziele'} without a block` : '',
     ].filter(Boolean).join(' · ')),
     bar(share, share >= 1 ? 'good' : '')), icon('next', 18));
 }

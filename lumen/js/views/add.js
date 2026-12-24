@@ -74,7 +74,7 @@ export default async function addView(root) {
   const say = h('p', { class: 'say-error', role: 'alert' });
 
   const size = h('select', { class: 'input' }, Object.entries(GRANULARITY).map(([k, v]) =>
-    h('option', { value: k, selected: k === (typed.granularity || settings.granularity) }, `${v.label} (about ${v.minutes} min each)`)));
+    h('option', { value: k, selected: k === (typed.granularity || settings.granularity) }, `${v.label} (${v.minutes} min each)`)));
   size.addEventListener('change', () => { typed.granularity = size.value; draft.save(); });
   const focus = h('input', { class: 'input', value: typed.focus, autocomplete: 'off' });
   focus.addEventListener('input', () => { typed.focus = focus.value; draft.save(); });
