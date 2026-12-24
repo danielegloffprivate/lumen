@@ -1,6 +1,11 @@
 import { icon } from '../core/icons.js';
 import { h, toast, rich } from '../core/ui.js';
-import { getSourceFile } from '../core/store.js';
+import { getSourceFile, getTopic, getTopics, getBlocks, getProgress, progressMap, getActivity, blockDone } from '../core/store.js';
+import { isGerman } from '../math/decimals.js';
+import { loadMatura } from '../matura/model.js';
+import { computePlan, blockWork, fmtMin } from '../matura/plan.js';
+import { episodeToday } from '../matura/mega.js';
+import { getRhythm } from '../matura/rhythm.js';
 
 const ICONS = { pdf: 'file', url: 'link', text: 'text', import: 'file' };
 
@@ -56,3 +61,94 @@ export function takeLead() {
 }
 
 export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'topic';
+
+/** The language of a block's lesson text, for `lang`. The screen around it stays English. */
+export function langOf(lb) {
+  const option = /^rm-([a-z]+)/.exec(lb?.id || '')?.[1];
+  if (option) return { englisch: 'en', franzoesisch: 'fr' }[option] || 'de';
+  return isGerman([lb?.title, ...(lb?.overview || []), ...(lb?.keyPoints || [])].join(' ')) ? 'de' : null;
+}
+
+/** Keyboard and screen reader go on at the new content, without the page jumping. */
+export function focusOn(el) {
+  if (!el) return;
+  el.tabIndex = -1;
+  el.focus({ preventScroll: true });
+}
+
+/** A link to something that was deleted: say so, and keep the dead address out of the history. */
+export function gone(what = 'block') {
+  toast(`This ${what} no longer exists`);
+  location.replace('#/');
+}
+
+/** A closed row that is only built when it is opened (formulas and drawings are heavy). */
+export function fold(title, summary, build, { open = false } = {}) {
+  const body = h('div', { class: 'panel-body' });
+  let built = false;
+  const fill = () => { if (!built) { built = true; body.append(...[build()].flat(Infinity).filter(Boolean)); } };
+  const el = h('details', { class: 'panel', open, ontoggle: () => el.open && fill() },
+    h('summary', null, h('div', { class: 'grow' }, h('h2', null, title), summary ? h('div', { class: 'small muted' }, summary) : null), icon('down', 20)),
+    body);
+  if (open) fill();
+  return el;
+}
+
+/** Back to the Mega Story. It takes this screen's place in the history, so "back" leads home and not into a finished step. */
+export const megaLink = (label = 'Continue Mega Story') => h('a', { class: 'btn primary block', href: '#/mega', onclick: (e) => {
+  e.preventDefault();
+  location.replace('#/mega');
+} }, label);
+
+/** Where the Mega Story stands right now: { ctx, plan, ep, left } (left = minutes left today), or null without a plan. */
+export async function megaDay() {
+  const [{ config, subjects }, prog, activity] = await Promise.all([loadMatura(), progressMap(), getActivity()]);
+  const ctx = { config, subjects, prog, activity };
+  const plan = await computePlan(ctx);
+  if (!plan.ready) return null;
+  const ep = await episodeToday(plan);
+  // On a short day ("5 minutes today") the total still means the whole day.
+  const left = ep.mini && ep.full ? ep.full - (ep.total - ep.left) : ep.left ?? ep.goal - ep.progress;
+  return { ctx, plan, ep, left: Math.max(0, Math.round(left)) };
+}
+export const leftToday = (min) => (min > 0 ? `${fmtMin(min)} left today` : 'Everything for today is done');
+/** One quiet line with the study time left today. It fills itself; the space is there from the start. */
+export function dayLine(day = megaDay()) {
+  const el = h('p', { class: 'day-line num' }, '\u00a0');
+  Promise.resolve(day).then((d) => { if (d) el.textContent = leftToday(d.left); }).catch(() => {});
+  return el;
+}
+
+/** The next step inside a block, in the order of the Mega Story: { kind, label, href, min }, or null when it is complete. */
+export async function blockStep(lb, p = null) {
+  const [prog, rhythm] = await Promise.all([p || getProgress(lb.id), getRhythm()]);
+  return blockWork(lb, prog, 1, null, rhythm)?.step || null;
+}
+
+/** The first block after this one that isn't complete: in its topic, then in the following topics of the subject. */
+export async function nextBlock(lb) {
+  const [topic, prog] = await Promise.all([getTopic(lb.topicId), progressMap()]);
+  const open = (b) => !blockDone(prog.get(b.id), b);
+  const row = await getBlocks(lb.topicId), at = row.findIndex((b) => b.id === lb.id);
+  const here = row.slice(at + 1).find(open) || row.slice(0, at).find(open);
+  if (here || !topic?.subjectId) return here || null;
+  const topics = (await getTopics()).filter((t) => t.subjectId === topic.subjectId)
+    .sort((a, b) => String(a.id).localeCompare(String(b.id), 'de', { numeric: true }));
+  const k = topics.findIndex((t) => t.id === topic.id);
+  for (const t of [...topics.slice(k + 1), ...topics.slice(0, Math.max(0, k))]) {
+    const b = (await getBlocks(t.id)).find(open);
+    if (b) return b;
+  }
+  return null;
+}
+
+/** The clear way on after anything in a block: its own next step, else the next block. { label, title, href, min } or null. */
+export async function wayOn(lb) {
+  const step = await blockStep(lb);
+  if (step) return { ...step, title: lb.title };
+  const b = await nextBlock(lb);
+  return b ? { kind: 'next', label: 'Next block', title: b.title, href: `#/lb/${b.id}` } : null;
+}
+/** A gold (or plain) button for such a step, with what it is about below. */
+export const stepButton = (step, { primary = true, about = step.title } = {}) => h('a', { class: `btn block two-line ${primary ? 'primary' : ''}`, href: step.href },
+  h('b', null, step.label), about ? h('span', null, rich(about)) : null);

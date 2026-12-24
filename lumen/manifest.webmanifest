@@ -1,7 +1,12 @@
 {
-  "name": "Lumen — learning blocks",
+  "id": "/lumen/",
+  "name": "Lumen — study for the Matura",
   "short_name": "Lumen",
-  "description": "Turn any material into bite-sized learning blocks, stories and minigames.",
+  "description": "Study for the Swiss Matura as one long story: every day the next steps, with practice, exams and questions that come back.",
+  "lang": "en",
+  "categories": [
+    "education"
+  ],
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,6 +16,6 @@
     { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

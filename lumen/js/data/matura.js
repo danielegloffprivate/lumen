@@ -86,5 +86,5 @@ export async function lernzieleFor(subject) {
 export const daysUntil = (iso) => {
   if (!iso) return null;
   const d = new Date(`${iso}T00:00:00`);
-  return Math.ceil((d - new Date(new Date().toDateString())) / 864e5);
+  return Math.round((d - new Date(new Date().toDateString())) / 864e5);
 };

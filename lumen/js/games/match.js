@@ -1,4 +1,7 @@
-// Pair up: tap a term, then its definition. Pairs vanish when matched.
+// Pair up: tap a term, then its definition. Pairs vanish when matched; a wrong pair says what the meaning belongs to.
+import { recordAnswers, keyFor } from '../core/memory.js';
+import { roundHead, feedbackBox, bring, fitMath, langFor, nameOf, recap } from './frame.js';
+
 export default {
   id: 'match',
   name: 'Pair up',
@@ -9,39 +12,52 @@ export default {
 
   mount(root, { lb, finish, ui }) {
     const { h, sample, shuffle, vibrate } = ui;
-    const pairs = sample(lb.terms, 5);
-    let mistakes = 0, matched = 0, picked = null;
-    const t0 = Date.now();
-    const hud = h('div', { class: 'row spread small muted', style: { marginBottom: '.8rem' } });
-    const paintHud = () => hud.replaceChildren(h('span', null, `${matched} / ${pairs.length} matched`), h('span', null, mistakes ? `${mistakes} miss${mistakes > 1 ? 'es' : ''}` : ''));
-    paintHud();
+    const pairs = sample(lb.terms, 5), lang = langFor(lb.id), missed = new Set(), head = roundHead(pairs.length), stage = h('div');
+    let matched = 0, picked = null;
 
-    const mk = (text, idx, side) => h('button', { class: 'option', 'data-idx': idx, 'data-side': side, onclick: (e) => pick(e.currentTarget) }, text);
-    const left = shuffle(pairs.map((p, i) => mk(p.term, i, 'L')));
-    const right = shuffle(pairs.map((p, i) => mk(p.definition, i, 'R')));
-    const grid = h('div', { class: 'match' });
-    for (let i = 0; i < pairs.length; i++) grid.append(left[i], right[i]);
-    root.append(hud, grid);
+    const mk = (text, idx, side) => h('button', { class: 'option', 'data-idx': idx, 'data-side': side, 'aria-pressed': 'false', 'aria-label': nameOf(text), onclick: (e) => pick(e.currentTarget) }, ui.rich(text));
+    const left = shuffle(pairs.map((p, i) => mk(p.term, i, 'L'))), right = shuffle(pairs.map((p, i) => mk(p.definition, i, 'R')));
+    const grid = h('div', { class: 'match pairs', lang }, pairs.map((_, i) => [left[i], right[i]]));
+    const fb = h('div', { class: 'ex-fb', 'aria-live': 'polite' });
+    stage.append(h('div', { class: 'stack' }, h('p', { class: 'ex-goal' }, 'Tap a term, then what it means.'), grid, fb));
+    root.append(head.el, stage);
+    head.set(0);
+    fitMath(grid);
 
+    const mark = (btn, on) => { btn.classList.toggle('picked', on); btn.setAttribute('aria-pressed', String(on)); };
     function pick(btn) {
-      if (!picked) { picked = btn; btn.classList.add('picked'); return; }
-      if (picked === btn) { btn.classList.remove('picked'); picked = null; return; }
-      if (picked.dataset.side === btn.dataset.side) { picked.classList.remove('picked'); picked = btn; btn.classList.add('picked'); return; }
-      const a = picked, b = btn;
+      if (btn.classList.contains('right')) return;
+      if (!picked) { picked = btn; return mark(btn, true); }
+      if (picked === btn) { picked = null; return mark(btn, false); }
+      if (picked.dataset.side === btn.dataset.side) { mark(picked, false); picked = btn; return mark(btn, true); }
+      const two = [picked, btn];
       picked = null;
-      if (a.dataset.idx === b.dataset.idx) {
-        matched++; vibrate(10);
-        [a, b].forEach((x) => { x.classList.remove('picked'); x.classList.add('right'); setTimeout(() => x.classList.add('gone'), 250); });
-        paintHud();
-        if (matched === pairs.length) {
-          const secs = Math.round((Date.now() - t0) / 1000);
-          setTimeout(() => finish({ score: Math.max(0, pairs.length - mistakes), max: pairs.length, note: `${secs}s · ${mistakes} mistake(s)` }), 500);
-        }
-      } else {
-        mistakes++; vibrate([25, 30, 25]);
-        [a, b].forEach((x) => { x.classList.remove('picked'); x.classList.add('wrong', 'shake'); setTimeout(() => x.classList.remove('wrong', 'shake'), 450); });
-        paintHud();
+      two.forEach((x) => mark(x, false));
+      if (two[0].dataset.idx === two[1].dataset.idx) return good(two);
+      wrong(two);
+    }
+
+    function good(two) {
+      matched++; vibrate(10); fb.replaceChildren();
+      two.forEach((x) => { x.classList.add('right'); setTimeout(() => { x.classList.add('gone'); x.disabled = true; }, 250); });
+      if (matched < pairs.length) {
+        head.set(matched);
+        if (two.includes(document.activeElement)) left.find((x) => !x.classList.contains('right')).focus({ preventScroll: true });
+        return;
       }
+      recordAnswers(pairs.map((p, i) => ({ blockId: lb.id, key: keyFor('t', p.term), ok: !missed.has(i), sure: null })));
+      const end = () => finish({ score: pairs.length - missed.size, max: pairs.length, note: missed.size ? '' : 'Every pair at the first try' });
+      const list = pairs.filter((_, i) => missed.has(i)).map((p) => ({ head: p.term, text: p.definition }));
+      setTimeout(() => { if (stage.isConnected) { if (list.length) recap(stage, list, lang, end); else end(); } }, 500);
+    }
+
+    function wrong(two) {
+      const term = two.find((x) => x.dataset.side === 'L'), meaning = two.find((x) => x.dataset.side === 'R');
+      const a = pairs[term.dataset.idx], b = pairs[meaning.dataset.idx];
+      missed.add(+term.dataset.idx); vibrate([25, 30, 25]);
+      two.forEach((x) => { x.classList.add('wrong', 'shake'); setTimeout(() => x.classList.remove('wrong', 'shake'), 700); });
+      fb.replaceChildren(feedbackBox(false, 'Not a pair', `That meaning belongs to **${b.term}**, not to **${a.term}**.`));
+      bring(fb);
     }
   },
 };

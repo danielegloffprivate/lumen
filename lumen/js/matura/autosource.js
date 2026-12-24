@@ -17,7 +17,6 @@ export const onJobs = (fn) => { listeners.add(fn); return () => listeners.delete
 const emit = () => listeners.forEach((fn) => { try { fn(); } catch { /* ignore */ } });
 const jobKey = (slot, lzId) => `${slot}|${lzId}`; // (not db.keyOf, which is a record's key)
 export const jobOf = (slot, lzId) => jobs.get(jobKey(slot, lzId)) || null;
-export const activeJobs = (slot) => [...jobs.values()].filter((j) => j.slot === slot && j.state !== 'error');
 
 export const subjectLanguage = (id = '') => (/englisch/.test(id) ? 'English' : /franzoesisch/.test(id) ? 'French' : /italienisch/.test(id) ? 'Italian' : /spanisch/.test(id) ? 'Spanish' : 'German');
 
@@ -102,7 +101,7 @@ async function runOne(j) {
     signal: ctrl.signal,
     onStep: (m) => { if (!m.startsWith('  ↳')) step('write', m); },
   });
-  topic.found = { slot: subject.slot, lz: lz.id, at: Date.now(), why: pages.map((p) => p.why || '') };
+  topic.found = { slot: subject.slot, option: subject.optionId, lz: lz.id, at: Date.now(), why: pages.map((p) => p.why || '') };
   // Keep found PDFs on the device so they open offline; web pages open via their link.
   const files = sources.filter((s) => s.pdfBase64).map((s) => ({ sourceId: s.id, blob: b64ToBlob(s.pdfBase64, 'application/pdf'), name: s.name, type: 'application/pdf' }));
   topic.sources.forEach((ts) => { ts.hasFile = files.some((f) => f.sourceId === ts.id); });
@@ -127,7 +126,7 @@ async function importPack(subject, lz, pack, via) {
   topic.subjectId = subject.slot;
   topic.sources.forEach((x) => { if (x.url) x.kind = 'url'; });
   blocks.forEach((x) => { x.lernziele = [lz.id]; });
-  topic.found = { slot: subject.slot, lz: lz.id, at: Date.now(), why: [], via };
+  topic.found = { slot: subject.slot, option: subject.optionId, lz: lz.id, at: Date.now(), why: [], via };
   await saveTopic(topic, blocks);
   return topic;
 }

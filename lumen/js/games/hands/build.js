@@ -1,6 +1,6 @@
 // Build the sentence: tiles jump into a line in the order they are tapped; tapped again they go back and leave a gap
 // that the next tile fills. Long tiles (steps of an argument) stand below each other instead of in a line.
-import { exercise, h, rich, shuffle, vibrate } from './kit.js';
+import { exercise, h, rich, shuffle, vibrate, langOf } from './kit.js';
 import { calm } from '../../core/motion.js';
 
 const ordersOf = (t) => [t.tiles.map((_, i) => i), ...(t.alt || [])].map((o) => o.map((i) => t.tiles[i]));
@@ -9,7 +9,7 @@ const list = (t) => [...t.tiles, ...(t.extra || [])].reduce((n, s) => n + s.repl
 const joined = (o) => o.reduce((s, x) => s + (s && !/^[.,;:!?…)]/.test(x) ? ' ' : '') + x, '');
 /** Does it read as one sentence or formula? If not (stations of a path, layers …), the finished tiles stay separate. */
 const flows = (t, option) => ['deutsch', 'englisch', 'franzoesisch'].includes(option) || /[.!?…»”"]$/.test(t.tiles.at(-1).trim()) || t.tiles.some((x) => /^\$?\s*([=+→⇌<>≈]|\\(to|rightarrow|longrightarrow|rightleftharpoons|approx)\b)\s*\$?$/.test(x));
-const SHELL = { minHeight: '44px', maxWidth: '100%', padding: '.5rem .8rem', border: 0, background: 'var(--float)', boxShadow: 'var(--lift-s)', cursor: 'pointer', overflowWrap: 'anywhere', hyphens: 'auto', lineHeight: 1.35, fontSize: '1rem' };
+const SHELL = { minHeight: '44px', maxWidth: '100%', padding: '.5rem .8rem', border: 0, background: 'var(--float)', boxShadow: 'var(--lift-s)', cursor: 'pointer', overflowWrap: 'anywhere', hyphens: 'auto', lineHeight: 1.35, fontSize: 'var(--t-m)' };
 
 export default exercise({
   id: 'build', name: 'Build the sentence', icon: 'steps', blurb: 'Tap the tiles into the right order',
@@ -32,7 +32,7 @@ export default exercise({
       p.hole = h('div', { 'aria-hidden': 'true', style: { ...look, background: 'var(--bg-2)', boxShadow: 'none', color: 'transparent', cursor: 'default', userSelect: 'none' } }, rich(p.s)); // keeps its place in the tray
       p.hole.querySelectorAll('*').forEach((e) => { e.style.color = 'transparent'; });
     });
-    const lang = { englisch: 'en', franzoesisch: 'fr' }[ctx.option] || 'de';
+    const lang = langOf(ctx);
     [row, tray].forEach((e) => { e.lang = lang; });
     stage.append(h('p', { class: 'ex-goal', lang, style: { overflowWrap: 'anywhere', hyphens: 'auto' } }, rich(t.goal)), row, status, tray, h('div', { class: 'btn-row' }, show, check));
     draw();
@@ -87,7 +87,7 @@ export default exercise({
       if (col) {
         row.style.gap = '0'; row.replaceChildren(h('div', { class: 'eq-lines' }, line.map((p, i) => h('div', { style: { display: 'grid', gridTemplateColumns: '1.6rem minmax(0, 1fr)', padding: '.6rem 0', borderTop: i ? '1px solid var(--line)' : '' } }, h('b', { class: 'num', style: { color: 'var(--accent)' } }, String(i + 1)), h('div', { style: { overflowWrap: 'anywhere', hyphens: 'auto' } }, rich(p.s))))));
       } else if (!text) row.replaceChildren(...line.map((p) => h('div', { style: { ...look, display: 'grid', alignContent: 'center', cursor: 'default', boxShadow: 'none', background: 'var(--card-2)', fontWeight: 600 } }, rich(p.s))));
-      else row.replaceChildren(h('p', { class: 'fade-in', style: { margin: 0, fontSize: '1.25rem', lineHeight: 1.5, overflowWrap: 'anywhere', hyphens: 'auto' } }, rich(joined(o))));
+      else row.replaceChildren(h('p', { class: 'fade-in', style: { margin: 0, fontSize: 'var(--t-xl)', lineHeight: 1.5, overflowWrap: 'anywhere', hyphens: 'auto' } }, rich(joined(o))));
       row.style.minHeight = '';
       const note = (label, items) => h('p', { class: 'small muted', style: { margin: '.6rem 0 0' } }, label, items.flatMap((x, i) => [i ? ' · ' : '', rich(x)]));
       [status, tray, show.parentNode].forEach((e) => e.remove());

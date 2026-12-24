@@ -5,7 +5,7 @@
   "biologie-01": {
    "level": 1,
    "after": [],
-   "minutes": 97,
+   "minutes": 105,
    "intro": "Mira kneels at the forest's edge and sharpens her pen. \"We start with the smallest things,\" she says. Pim leans in, squinting at nothing.",
    "outro": "The first thin line of ink appears on the blank sheet; Pim grins as if he drew it himself.",
    "prep": [
@@ -17,14 +17,14 @@
    "after": [
     "biologie-01"
    ],
-   "minutes": 60,
+   "minutes": 65,
    "intro": "Pim trips over a root and laughs. Mira does not look up from the map: \"Next path. Small helpers, big work.\"",
    "outro": "Another stroke of ink; Mira hums quietly, and somewhere ahead the canopy rustles."
   },
   "biologie-03": {
    "level": 1,
    "after": [],
-   "minutes": 50,
+   "minutes": 54,
    "intro": "Mira hands you a lens of polished glass. \"Look closer,\" she says. Pim presses his nose to it first.",
    "outro": "A tiny chamber is inked onto the map, and Pim asks how many more there are."
   },
@@ -33,7 +33,7 @@
    "after": [
     "biologie-03"
    ],
-   "minutes": 59,
+   "minutes": 64,
    "intro": "Two paths split under the ferns. Mira draws them side by side and waits for you to walk both.",
    "outro": "Both paths are inked in now; the Keeper's shadow moves somewhere between the trees."
   },
@@ -44,7 +44,7 @@
     "biologie-04",
     "biologie-06"
    ],
-   "minutes": 124,
+   "minutes": 130,
    "intro": "The light falls in bright columns through the leaves. Mira points upward, then downward. \"This chapter is long. Take it slowly.\"",
    "outro": "A wide stretch of the map fills with ink, and Pim cheers loudly enough to startle a bird.",
    "prep": [
@@ -56,7 +56,7 @@
    "after": [
     "biologie-01"
    ],
-   "minutes": 53,
+   "minutes": 58,
    "intro": "Pim yawns and asks where all the energy comes from. Mira taps a small blank spot on the map. \"Find out.\"",
    "outro": "Mira inks a small mark that will matter later; Pim suddenly looks wide awake."
   },
@@ -65,7 +65,7 @@
    "after": [
     "biologie-04"
    ],
-   "minutes": 69,
+   "minutes": 73,
    "intro": "A thin mist hangs over a stream. Mira draws a dotted line along its bank. \"Not everything passes through,\" she murmurs.",
    "outro": "The dotted line becomes solid ink; Mira gives you a rare, small nod."
   },
@@ -84,7 +84,7 @@
     "biologie-04",
     "biologie-13"
    ],
-   "minutes": 58,
+   "minutes": 64,
    "intro": "Mira draws a circle and does not close it. \"Everything here begins again,\" she says. Pim frowns and follows you in.",
    "outro": "The circle is closed in ink, and Pim walks round it twice just to be sure."
   },
@@ -94,7 +94,7 @@
     "biologie-09",
     "biologie-13"
    ],
-   "minutes": 57,
+   "minutes": 63,
    "intro": "The trail splits in two and then in two again. Pim counts on his fingers and gives up. Mira waits for you.",
    "outro": "Mira inks the forked trail in careful strokes; deeper in, the forest grows quieter."
   },
@@ -103,7 +103,7 @@
    "after": [
     "biologie-10"
    ],
-   "minutes": 73,
+   "minutes": 78,
    "intro": "Mira lays out a sheet of small paired marks and points at one that looks wrong. \"Can you see it?\"",
    "outro": "The odd mark is circled in ink, and Pim whispers that you have sharp eyes."
   },
@@ -119,7 +119,7 @@
   "biologie-13": {
    "level": 1,
    "after": [],
-   "minutes": 65,
+   "minutes": 67,
    "intro": "A clearing opens, full of old carved names. Pim asks what they all mean. Mira hands you the pen instead.",
    "outro": "The carved names are copied onto the map; Pim says them aloud, now without stumbling.",
    "prep": [
@@ -132,7 +132,7 @@
     "biologie-12",
     "biologie-15"
    ],
-   "minutes": 133,
+   "minutes": 149,
    "intro": "Mira unrolls a long scroll of branching lines, generations deep. \"Read it like a trail,\" she says.",
    "outro": "The branching scroll is copied into the map; Pim says it looks like the forest itself."
   },
@@ -142,7 +142,7 @@
     "biologie-10",
     "biologie-13"
    ],
-   "minutes": 33,
+   "minutes": 34,
    "intro": "Pim asks a question he has clearly been saving for a while. Mira lets you answer this one.",
    "outro": "Pim blushes and nods; another small field on the map turns dark with ink."
   },
@@ -152,7 +152,7 @@
     "biologie-12",
     "biologie-10"
    ],
-   "minutes": 113,
+   "minutes": 125,
    "intro": "The garden rows cross each other now. Pim scratches his head twice. Mira only says: \"Same rules, more paths.\"",
    "outro": "The crossed rows are inked in, and the garden falls behind you as the trees grow taller."
   },
@@ -162,7 +162,7 @@
     "biologie-01",
     "biologie-09"
    ],
-   "minutes": 73,
+   "minutes": 75,
    "intro": "Deep in the forest, a twisted vine climbs an ancient trunk. Mira traces its curve with her finger, slowly.",
    "outro": "The twisting vine is drawn onto the map, and Pim tries to climb it, without success."
   },
@@ -171,7 +171,7 @@
    "after": [
     "biologie-17"
    ],
-   "minutes": 91,
+   "minutes": 97,
    "intro": "Mira finds a carved message in the bark and copies it letter by letter. \"Now we learn to read it,\" she says.",
    "outro": "The message is inked in clear letters; Pim reads it twice and claps."
   },
@@ -180,7 +180,7 @@
    "after": [
     "biologie-18"
    ],
-   "minutes": 86,
+   "minutes": 93,
    "intro": "Pim copies the bark message and makes a tiny mistake. Mira raises an eyebrow. \"Interesting. Look closer.\"",
    "outro": "Mira inks a small note in the margin, and Pim promises to copy more carefully next time."
   },
@@ -189,7 +189,7 @@
    "after": [
     "biologie-18"
    ],
-   "minutes": 87,
+   "minutes": 89,
    "intro": "Behind the vines stands a strange workshop, half overgrown. Mira hesitates at the door, then lets you go first.",
    "outro": "The workshop is marked on the map with a careful symbol; Pim keeps glancing back at it."
   },
@@ -200,7 +200,7 @@
     "biologie-02",
     "biologie-08"
    ],
-   "minutes": 57,
+   "minutes": 59,
    "intro": "Your stomach growls as the path turns inward. Pim hands you bread. Mira says, \"Today the map goes inside you.\"",
    "outro": "A new kind of map begins, drawn inward, and Pim stares at it in wonder."
   },
@@ -209,7 +209,7 @@
    "after": [
     "biologie-08"
    ],
-   "minutes": 104,
+   "minutes": 113,
    "intro": "Mira sketches rivers that flow in a loop and never reach the sea. Pim asks where they start. \"Follow them,\" she says.",
    "outro": "The looping rivers are inked in red-brown; Pim traces them until he gets dizzy."
   },
@@ -218,7 +218,7 @@
    "after": [
     "biologie-22"
    ],
-   "minutes": 59,
+   "minutes": 60,
    "intro": "The trail climbs, and you are breathing hard. Mira stops and listens. \"Pay attention to that,\" she says.",
    "outro": "Another inner chamber is mapped, and Pim takes a long, exaggerated breath of relief."
   },
@@ -227,7 +227,7 @@
    "after": [
     "biologie-22"
    ],
-   "minutes": 66,
+   "minutes": 75,
    "intro": "Pim scrapes his knee on a thorn and complains. Mira bandages it and asks, \"Who guards you now?\"",
    "outro": "The guards of the inner map are drawn in; Pim's knee already looks better."
   },
@@ -237,7 +237,7 @@
     "biologie-24",
     "biologie-12"
    ],
-   "minutes": 79,
+   "minutes": 83,
    "intro": "Mira draws four small symbols and a fifth, separate one. Pim insists he knows which is his. Mira doubts it.",
    "outro": "The symbols are inked in; Pim checks which one he is, then checks again."
   },
@@ -246,7 +246,7 @@
    "after": [
     "biologie-10"
    ],
-   "minutes": 103,
+   "minutes": 107,
    "intro": "The forest grows soft and quiet, full of new shoots. Mira speaks gently: \"Here everything starts small.\"",
    "outro": "A tender part of the map is inked in, and Mira lingers over it a moment."
   },
@@ -255,7 +255,7 @@
    "after": [
     "biologie-26"
    ],
-   "minutes": 97,
+   "minutes": 99,
    "intro": "Pim asks an awkward question and turns red. Mira answers calmly and hands you the next page.",
    "outro": "Another short stretch is inked; Pim, relieved, starts whistling again.",
    "prep": [
@@ -268,14 +268,14 @@
     "biologie-26",
     "biologie-21"
    ],
-   "minutes": 90,
+   "minutes": 92,
    "intro": "Mira hangs a tiny bell on a branch. \"Quiet signals travel far,\" she says. Pim waits for it to ring.",
    "outro": "The bell's paths are mapped in thin lines; far ahead, something in the forest answers."
   },
   "biologie-29": {
    "level": 2,
    "after": [],
-   "minutes": 83,
+   "minutes": 88,
    "intro": "At the forest's heart stands a tree with a crown so dense the light barely reaches in. Mira looks up for a long time.",
    "outro": "The great crown is sketched onto the map, still full of mysteries Mira leaves blank on purpose.",
    "prep": [
@@ -297,7 +297,7 @@
     "biologie-07",
     "biologie-30"
    ],
-   "minutes": 99,
+   "minutes": 106,
    "intro": "Mira takes out her finest pen. \"This part is hard,\" she says simply. Pim sits closer to you, quiet for once.",
    "outro": "The hardest lines so far are drawn; Pim cheers so loudly that Mira actually laughs."
   },
@@ -325,7 +325,7 @@
    "after": [
     "biologie-29"
    ],
-   "minutes": 91,
+   "minutes": 97,
    "intro": "Mira polishes her glasses and hands them to Pim, who blinks at the blurry forest. \"Now let's learn to see,\" she says.",
    "outro": "A bright window is drawn onto the map; Pim gives the glasses back, squinting."
   },
@@ -338,14 +338,14 @@
     "biologie-24",
     "biologie-28"
    ],
-   "minutes": 138,
+   "minutes": 144,
    "intro": "You sit by the fire with the whole inner map spread out. Mira asks, \"How does it all hold together?\"",
    "outro": "The inner map is complete, and Pim says it feels like looking at yourself."
   },
   "biologie-36": {
    "level": 1,
    "after": [],
-   "minutes": 50,
+   "minutes": 51,
    "intro": "The trail leads out into open woodland. Mira draws a large empty circle. \"Now the forest as a whole,\" she says.",
    "outro": "The circle fills with its first names, and Pim says the forest feels bigger now."
   },
@@ -354,7 +354,7 @@
    "after": [
     "biologie-36"
    ],
-   "minutes": 66,
+   "minutes": 68,
    "intro": "Wind, stone, water, and every living thing. Pim lists what he sees. Mira writes each one down without a word.",
    "outro": "Pim's long list becomes a neat legend on the map's edge."
   },
@@ -363,7 +363,7 @@
    "after": [
     "biologie-37"
    ],
-   "minutes": 74,
+   "minutes": 77,
    "intro": "Mira balances a twig on her finger. It tilts, then steadies. \"Remember this,\" she says, and walks on.",
    "outro": "The great circle is shaded with careful ink; the twig is still balanced in Pim's hand."
   },
@@ -372,7 +372,7 @@
    "after": [
     "biologie-41"
    ],
-   "minutes": 76,
+   "minutes": 84,
    "intro": "Mira draws two wavy lines that chase each other across the page. Pim asks who wins. \"Watch,\" she says.",
    "outro": "The chasing lines are inked in, and Pim is still not sure who wins."
   },
@@ -381,7 +381,7 @@
    "after": [
     "biologie-38"
    ],
-   "minutes": 70,
+   "minutes": 74,
    "intro": "You reach an old burned clearing, already turning green again. Mira lets the silence say something.",
    "outro": "The healing clearing is marked on the map with a hopeful little symbol."
   },
@@ -390,7 +390,7 @@
    "after": [
     "biologie-38"
    ],
-   "minutes": 62,
+   "minutes": 63,
    "intro": "Pim watches a beetle, a bird, and a fox, one after another. Mira starts drawing arrows between them.",
    "outro": "The arrows on the map become a web; Pim tries to follow every thread."
   },
@@ -399,7 +399,7 @@
    "after": [
     "biologie-41"
    ],
-   "minutes": 71,
+   "minutes": 75,
    "intro": "Mira follows one arrow on her web, then the next, and frowns. \"Something travels along with it,\" she says.",
    "outro": "A thin warning line is added to the web, and Mira's frown softens a little."
   },
@@ -409,7 +409,7 @@
     "biologie-41",
     "biologie-05"
    ],
-   "minutes": 123,
+   "minutes": 137,
    "intro": "Mira draws great slow loops around the whole map. Pim asks if they ever stop. \"Let's find out,\" she says.",
    "outro": "The great loops are inked in; the forest map now hums with movement."
   },
@@ -420,7 +420,7 @@
     "biologie-42",
     "biologie-20"
    ],
-   "minutes": 192,
+   "minutes": 209,
    "intro": "At the forest's edge you find a road and a fence. Mira stops, and for once Pim stays silent.",
    "outro": "The forest's edge is drawn with care; Mira says the map now has to look forward too."
   },
@@ -448,7 +448,7 @@
     "biologie-45",
     "biologie-41"
    ],
-   "minutes": 59,
+   "minutes": 62,
    "intro": "Pim looks for the smallest inhabitants of the forest and finds nothing. Mira smiles: \"They are everywhere.\"",
    "outro": "The invisible ones get their own corner of the map, and Pim waves at them, just in case."
   },
@@ -457,7 +457,7 @@
    "after": [
     "biologie-45"
    ],
-   "minutes": 55,
+   "minutes": 58,
    "intro": "In a still pond, Mira dips her lens into the water. Pim peers in and gasps at what moves there.",
    "outro": "The pond is inked onto the map, crowded with tiny drawings."
   },
@@ -467,7 +467,7 @@
     "biologie-48",
     "biologie-47"
    ],
-   "minutes": 99,
+   "minutes": 102,
    "intro": "After the rain, strange caps rise from the forest floor. Pim reaches for one. Mira catches his hand.",
    "outro": "The caps are drawn on the map, and Pim keeps his hands in his pockets for a while."
   },
@@ -488,7 +488,7 @@
    "after": [
     "biologie-50"
    ],
-   "minutes": 74,
+   "minutes": 77,
    "intro": "Pim collects seeds and flowers until his pockets overflow. Mira empties them carefully onto the map.",
    "outro": "Every seed finds its place in ink, and Pim's pockets are finally light again."
   },
@@ -497,7 +497,7 @@
    "after": [
     "biologie-45"
    ],
-   "minutes": 63,
+   "minutes": 64,
    "intro": "Something crawls, something swims, something stings. Pim jumps back. Mira opens a fresh page for each one.",
    "outro": "The fresh pages fill with careful sketches, and Pim forgets to be scared."
   },
@@ -506,7 +506,7 @@
    "after": [
     "biologie-52"
    ],
-   "minutes": 57,
+   "minutes": 59,
    "intro": "Five creatures cross the path in one morning. Pim counts them proudly. Mira asks what makes each one itself.",
    "outro": "Five small portraits are inked onto the map, and Pim names the one he likes best."
   },
@@ -534,7 +534,7 @@
     "biologie-19",
     "biologie-12"
    ],
-   "minutes": 85,
+   "minutes": 88,
    "intro": "The forest shifts as you watch: some paths widen, others close. Mira draws slowly. \"Change has its reasons.\"",
    "outro": "The shifting paths are inked in, and the trail starts to rise towards the Keeper."
   },
@@ -543,7 +543,7 @@
    "after": [
     "biologie-56"
    ],
-   "minutes": 87,
+   "minutes": 91,
    "intro": "Mira lays stones, bones, and old drawings on the ground. \"Each one is a witness,\" she says. \"Listen to them.\"",
    "outro": "The witnesses are recorded on the map; Pim treats each stone with new respect."
   },
@@ -563,7 +563,7 @@
     "biologie-50",
     "biologie-53"
    ],
-   "minutes": 70,
+   "minutes": 72,
    "intro": "You stand at the shore, where water meets solid ground. Mira asks: \"What would it take to step out?\"",
    "outro": "The shoreline is inked in sharp detail; Pim takes one big step onto dry land."
   },
@@ -572,7 +572,7 @@
    "after": [
     "biologie-57"
    ],
-   "minutes": 80,
+   "minutes": 83,
    "intro": "Near the Keeper's clearing, Mira shows you old footprints in the stone, leading towards you. Pim falls silent.",
    "outro": "The last blank space is inked in; the Keeper rises, and the Forest of Life's seal is within reach."
   }

@@ -1,6 +1,6 @@
 // You decide: a little story. Every choice shows what follows from it; after a bad one the learner goes back and chooses again.
 // The way taken so far stays visible, at the end the whole story can be read.
-import { exercise, h, shuffle } from './kit.js';
+import { exercise, h, shuffle, feedbackBox, langOf, wayOut } from './kit.js';
 import { words, show, move, guard, focus } from './chain.js';
 
 export default exercise({
@@ -12,8 +12,7 @@ export default exercise({
     path.hidden = true;
     const slim = { marginBottom: 0, padding: '.85rem 1rem', lineHeight: 1.55 };
     // what one choice leads to
-    const outcome = (k, text) => h('div', { class: 'card', style: { ...slim, background: k ? 'oklch(.78 .11 28 / .1)' : 'oklch(.78 .11 150 / .11)' } },
-      h('div', { class: 'small', style: { fontWeight: 600, color: k ? 'var(--bad)' : 'var(--good)', marginBottom: '.2rem' } }, k ? 'That goes wrong' : 'That works'), words(ctx, text));
+    const outcome = (k, text) => feedbackBox(!k, k ? 'That goes wrong' : 'That works', '', text, langOf(ctx));
 
     function step(i) {
       const s = t.steps[i], tried = new Set(), order = shuffle(s.o.map((_, k) => k));
@@ -23,7 +22,7 @@ export default exercise({
         const buttons = order.map((k) => h('button', { class: `option${tried.has(k) ? ' wrong' : ''}`, disabled: tried.has(k), onclick: tap((e) => pick(k, e.currentTarget.getBoundingClientRect())) },
           words(ctx, s.o[k][0]), tried.has(k) ? words(ctx, s.o[k][1], { class: 'small muted', style: { marginTop: '.3rem' } }) : null));
         scene.replaceChildren(where, h('div', { class: 'small muted' }, h('b', null, tried.size ? 'Choose again' : 'What do you do?')), h('div', { class: 'options' }, buttons),
-          h('button', { class: 'btn ghost block', onclick: tap(() => { ctx.slip(); pick(0); }) }, 'Show me the good choice'));
+          wayOut('Show me the good choice', tap(() => { ctx.slip(); pick(0); })));
         if (first) move(where, [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'none' }]);
         if (!first || i) { focus(where); show(where, scene); }
       }

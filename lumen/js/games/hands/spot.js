@@ -1,9 +1,8 @@
 // Catch the error: a running text with one wrong sentence. Tap it, it is struck through, and the chosen correction takes its place.
-import { exercise, h, rich, options, markOption } from './kit.js';
+import { exercise, h, rich, options, markOption, bring, langOf, wayOut } from './kit.js';
 import { icon } from '../../core/icons.js';
 
 /* ---------- tappable running text, also used by mark.js and swap.js ---------- */
-export const langOf = (ctx) => ({ englisch: 'en', franzoesisch: 'fr' })[ctx.option] || 'de';
 /** A piece of running text that works like a button but breaks across lines (a real <button> cannot). `tap` = its number. */
 export const piece = (tap, content, style, props) => h('span', { role: 'button', tabindex: '0', 'data-tap': String(tap), style: { cursor: 'pointer', ...style }, ...props }, content);
 /** Switches a piece off; it stays as plain text. */
@@ -29,9 +28,11 @@ export function wipe(el, color, thick = '100%', y = '50%') {
   Object.assign(el.style, { backgroundImage: `linear-gradient(${color}, ${color})`, backgroundRepeat: 'no-repeat', backgroundPosition: `0 ${y}`, backgroundSize: `0% ${thick}`, transition: 'background-size .25s var(--out), opacity .2s, color .2s' });
   return (on = true) => { void el.offsetWidth; el.style.backgroundSize = `${on ? 100 : 0}% ${thick}`; };
 }
-export const showNote = (stage) => stage.nextElementSibling?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
 /** Small check mark inside running text */
 export const tick = (label) => h('span', { style: { color: 'var(--good)', whiteSpace: 'nowrap' }, role: 'img', 'aria-label': label }, '\u2060', h('span', { style: { display: 'inline-block', verticalAlign: '-.15em', marginLeft: '.15em' }, 'aria-hidden': 'true' }, icon('check', 16)));
+
+/** Hints begin with "Dieser Satz stimmt." for a tapped sentence that is right. At the corrections only the rest fits. */
+const cue = (hint) => hint.replace(/^(?:Dies|Das|Die|Der|This|That|The|Cett?e?|C'est|Le|La|L')[^.!?:]*[.!]\s*/, '');
 
 export default exercise({
   id: 'spot', name: 'Catch the error', icon: 'search', blurb: 'One sentence is wrong. Find it, fix it',
@@ -40,9 +41,9 @@ export default exercise({
     const lang = langOf(ctx), under = 'underline dotted 1px var(--faint)';
     let found = false;
     const sentences = t.text.map((s, i) => piece(i, rich(s), { textDecoration: under, textUnderlineOffset: '.4em' }));
-    const text = h('div', { class: 'card', lang, style: { lineHeight: 2.1, fontSize: '1.05rem', overflowWrap: 'break-word', hyphens: 'auto', hyphenateLimitChars: '12 5 4' } }, sentences.map((s) => [s, ' ']));
+    const text = h('div', { class: 'card', lang, style: { lineHeight: 2.1, fontSize: 'var(--t-m)', overflowWrap: 'break-word', hyphens: 'auto', hyphenateLimitChars: '12 5 4' } }, sentences.map((s) => [s, ' ']));
     const ask = h('p', { class: 'small muted' }, 'One sentence is wrong. Tap it.');
-    const out = h('button', { class: 'btn ghost block', onclick: () => { ctx.slip(); if (found) solve(); else open(); } }, 'Show me the sentence');
+    const out = wayOut('Show me the sentence', () => { ctx.slip(); if (found) solve(); else open(); });
     const below = h('div', { class: 'stack' }, out);
 
     function open() {
@@ -54,12 +55,12 @@ export default exercise({
       const list = options(t.fixes, 0, (ok, i, b) => {
         markOption(list, b, ok);
         if (ok) return solve();
-        ctx.slip(`This version is not right either. ${t.hint}`); showNote(stage);
-      });
-      list.lang = lang; list.classList.add('fade-in');
+        ctx.slip('This version is not right either.', { lesson: cue(t.hint) });
+      }, lang);
+      list.classList.add('fade-in');
       out.textContent = 'Show me the right version';
       below.replaceChildren(list, out);
-      list.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      bring(list);
     }
     function solve() {
       const bad = sentences[t.wrong], good = h('ins', { class: 'fade-in', style: { textDecoration: 'none', fontWeight: 600 } }, rich(t.fixes[0]), tick('corrected'));
@@ -71,7 +72,7 @@ export default exercise({
     tappable(text, (i, s) => {
       if (i === t.wrong) return open();
       plainPiece(s); s.style.textDecoration = 'none'; s.style.opacity = '.65'; s.append(tick('is right'));
-      ctx.slip(`This sentence is right. ${t.hint}`); showNote(stage);
+      ctx.slip('', { title: 'This sentence is right, keep looking', lesson: t.hint });
     });
     stage.append(h('p', { class: 'ex-goal', lang }, rich(t.goal)), ask, text, below);
   },

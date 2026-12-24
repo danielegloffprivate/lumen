@@ -1,6 +1,6 @@
 // Guess the number: set your gut feeling with a slider, see guess and result on one scale, then answer the question behind it.
 // A guess that is far off costs nothing; only the follow-up question counts.
-import { exercise, h, rich, options, markOption } from './kit.js';
+import { exercise, h, rich, options, markOption, bring, langOf, wayOut } from './kit.js';
 import { calm } from '../../core/motion.js';
 
 const sig = (v, n) => +v.toPrecision(n);
@@ -22,10 +22,10 @@ export default exercise({
   id: 'gauge', name: 'Guess the number', icon: 'sliders', blurb: 'Set your gut feeling, then see how close you were',
 
   play(stage, t, ctx) {
-    const L = { englisch: 'en', franzoesisch: 'fr' }[ctx.option] || 'de', unit = t.u ? (/^°$/.test(t.u) ? '°' : `\u00a0${t.u}`) : '', N = (v) => show(v, L) + unit;
+    const L = langOf(ctx), unit = t.u ? (/^°$/.test(t.u) ? '°' : `\u00a0${t.u}`) : '', N = (v) => show(v, L) + unit;
     const step = Math.max(nice((t.max - t.min) / 200), whole(t) ? 1 : 0), steps = t.log ? 160 : Math.round((t.max - t.min) / step);
     const at = (i) => (i <= 0 ? t.min : i >= steps ? t.max : t.log ? (whole(t) ? Math.round : (x) => x)(sig(t.min * (t.max / t.min) ** (i / steps), 2)) : sig(t.min + i * step, 8));
-    const question = () => h('p', { class: 'ex-goal' }, rich(t.q));
+    const question = () => h('p', { class: 'ex-goal', lang: L }, rich(t.q));
     let pos = Math.round(steps / 2), moved = false;
 
     const guess = () => {
@@ -34,7 +34,7 @@ export default exercise({
       const input = h('input', { type: 'range', min: 0, max: steps, step: 1, 'aria-label': 'your guess', style: { display: 'block', width: '100%', height: '44px', margin: 0, accentColor: 'var(--accent)', touchAction: 'pan-y' }, oninput: () => set(+input.value) });
       const paint = () => { out.textContent = N(at(pos)); input.setAttribute('aria-valuetext', N(at(pos))); };
       const set = (p) => { moved = true; pos = Math.min(steps, Math.max(0, p)); input.value = pos; paint(); };
-      const nudge = (d, label, sign) => h('button', { class: 'btn', 'aria-label': label, style: { minWidth: '48px', padding: 0, fontSize: '1.4rem' }, onclick: () => set(pos + d) }, sign);
+      const nudge = (d, label, sign) => h('button', { class: 'btn', 'aria-label': label, style: { minWidth: '48px', padding: 0, fontSize: 'var(--t-xl)' }, onclick: () => set(pos + d) }, sign);
       input.value = pos; paint();
       stage.replaceChildren(question(), h('div', { class: 'card' },
         h('div', { class: 'small muted center' }, 'What does your gut say?'), out,
@@ -49,23 +49,23 @@ export default exercise({
         markOption(list, b, ok);
         if (!ok) return ctx.slip('Not this one. Look at the number again and choose once more.');
         way.remove(); ctx.say(); ctx.done(true, t.end);
-      });
-      const way = h('button', { class: 'btn ghost block', onclick: () => {
+      }, L);
+      const way = wayOut('Show me the answer', () => {
         ctx.slip(); const b = [...list.children].find((x) => !x.disabled && x.dataset.right);
         markOption(list, b, true); way.remove(); ctx.say(); ctx.done(true, t.end);
-      } }, 'Show me the answer');
+      });
       const want = h('div', null, rich(t.ask.o[0])).textContent;
       [...list.children].forEach((b) => { if (b.textContent === want) b.dataset.right = 1; });
-      const ask = h('div', { class: 'ex-do' }, h('b', null, 'Now this one counts. '), rich(t.ask.q));
+      const ask = h('div', { class: 'ex-do' }, h('b', null, 'Now this one counts. '), h('span', { lang: L }, rich(t.ask.q)));
       stage.replaceChildren(question(), scale(g, hit), ask, list, way);
-      list.lastChild.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      bring(list.lastChild);
     };
 
     /** guess (above) and result (below) on the same line, the way between them hatched */
     const scale = (g, hit) => {
       const a = place(t, g), b = place(t, t.v), ticks = [], lo = Math.min(a, b);
       if (t.log) for (let k = Math.ceil(Math.log10(t.min) - 1e-9); 10 ** k <= t.max * 1.0001; k++) ticks.push(place(t, 10 ** k)); else ticks.push(0, 25, 50, 75, 100);
-      const label = (p, c, what, v) => h('div', { style: { display: 'flex' } }, h('div', { style: { flex: `${p} 1 0` } }), h('div', { style: { flex: '0 1 auto', color: c, lineHeight: 1.3 } }, h('span', { class: 'small' }, `${what} `), h('b', { class: 'num', style: { overflowWrap: 'anywhere', fontSize: '1.1rem' } }, N(v))), h('div', { style: { flex: `${100 - p} 1 0` } }));
+      const label = (p, c, what, v) => h('div', { style: { display: 'flex' } }, h('div', { style: { flex: `${p} 1 0` } }), h('div', { style: { flex: '0 1 auto', color: c, lineHeight: 1.3 } }, h('span', { class: 'small' }, `${what} `), h('b', { class: 'num', style: { overflowWrap: 'anywhere', fontSize: 'var(--t-l)' } }, N(v))), h('div', { style: { flex: `${100 - p} 1 0` } }));
       const pin = (p, c, up) => h('i', { style: { position: 'absolute', left: `calc(${p}% - 3px)`, top: up ? 0 : '14px', width: '6px', height: '22px', background: c } });
       const gap = h('i', { style: { position: 'absolute', left: `${lo}%`, width: `${Math.abs(a - b)}%`, top: '13px', height: '10px', transformOrigin: a < b ? 'left' : 'right', background: 'repeating-linear-gradient(135deg, var(--faint) 0 2px, transparent 2px 7px)' } });
       if (!calm()) gap.animate([{ transform: 'scaleX(0)' }, { transform: 'none' }], { duration: 250, easing: 'ease-out' });

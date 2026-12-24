@@ -14,7 +14,8 @@
 // Placeholders: {name} value · {name:+} "+ 3"/"- 3" · {name:c} coefficient (1→"", -1→"-") ·
 // {name:c+} signed coefficient ("+ ", "- 3") · {name:frac} fraction · {name:.2} 2 decimals · {=expr} computed.
 import { localDecimals, isGerman } from './decimals.js';
-import { calc, holds, fmt, parse, evaluate, toFraction } from './expr.js';
+import { calc, holds, fmt, parse, evaluate, toFraction, roundTo, numTex } from './expr.js';
+import { detailsOf, exactOf, splitParts, stepsOfParts, unrounded } from './ask.js';
 
 const r = (min, max, step) => {
   const n = Math.floor((max - min) / step + 1e-9) + 1;
@@ -44,48 +45,64 @@ export function fill(text, scope) {
     if (!isExpr && !spec && /\\(?:text|mathrm|operatorname)$/.test(str.slice(0, at))) return whole;
     const name = body.trim();
     let out;
+    // Very small or large numbers: 3.4 \cdot 10^{-7} inside a formula, 3.4·10⁻⁷ in a sentence.
+    const inMath = (str.slice(0, at).match(/(?<!\\)\$/g) || []).length % 2 === 1;
     if (isExpr) { try { out = format(calc(name, scope), spec); } catch { return whole; } }
     else if (!(name in scope)) return whole; // ordinary LaTeX braces like \frac{1}{2}
     else out = format(scope[name], spec);
+    if (/\de[+-]?\d/.test(out)) out = inMath ? numTex(out) : numTex(out).replace(/ \\cdot 10\^\{(-?\d+)\}/, (_, e) => `·10${[...e].map((c) => (c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[c])).join('')}`);
     // In \frac{b}{T}, x^{n} or \sqrt{q} the braces are also LaTeX's: keep them, or
     // \frac{b}10500 would show as b/1 followed by 0500.
     return /(?:[}^_]|\\[a-zA-Z]+)$/.test(str.slice(0, at)) ? `{${out}}` : out;
   });
 }
 
-/** Make one concrete exercise. Returns null if the template can't produce a valid one. */
-export function instantiate(t) {
+const keyOf = (label) => /^([a-e])\)/.exec(label || '')?.[1] || '';
+
+/**
+ * Make one concrete exercise. Returns null if the template can't produce a valid one.
+ * given: the numbers (scope) of an exercise that was open before; it comes back exactly as it was.
+ * The exercise also carries its parts: { lead, parts: [{ key, text, answers: [index], steps }], rule } (see ask.js).
+ */
+export function instantiate(t, given = null) {
   const de = isGerman([t.text, t.hint, ...(t.steps || [])].join(' '));
   const show = (s) => (de ? localDecimals(s) : s);
-  for (let attempt = 0; attempt < 400; attempt++) {
+  for (let attempt = 0; attempt < (given ? 1 : 400); attempt++) {
     try {
       const scope = {};
       for (const p of t.params || []) {
         const step = p.step > 0 ? p.step : 1;
         let v, guard = 0;
         do { v = r(p.min, p.max, step); } while ((p.exclude || []).some((x) => Math.abs(x - v) < 1e-9) && guard++ < 50);
-        scope[p.name] = v;
+        scope[p.name] = given && Number.isFinite(given[p.name]) ? given[p.name] : v;
       }
       for (const d of t.derived || []) scope[d.name] = calc(d.expr, scope);
       if (Object.values(scope).some((v) => !Number.isFinite(v))) continue;
       if (!(t.constraints || []).every((c) => holds(c, scope))) continue;
+      const text = fill(t.text, scope), keys = [...new Set((t.answers || []).map((a) => keyOf(a.label)))];
+      const split = keys[0] ? splitParts(text, keys) : null;
+      const wordsFor = (a) => (split ? { text: split.parts.find((p) => p.key === keyOf(a.label)).text, rule: `${split.lead} ${split.rule}` } : { text });
       const answers = (t.answers || []).map((a) => {
         if (a.kind === 'expression') {
           const ast = parse(a.exprs[0], { decimalComma: false, names: new Set([...Object.keys(scope), ...(a.vars || [])]) });
-          return { label: fill(a.label, scope), kind: 'expression', vars: a.vars?.length ? a.vars : ['x'], fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope), de };
+          return { label: fill(a.label, scope), kind: 'expression', vars: a.vars?.length ? a.vars : ['x'], fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope), de, ...detailsOf({ kind: 'expression', label: a.label, ...wordsFor(a) }) };
         }
         const values = a.exprs.map((e) => calc(e, scope));
         if (values.some((v) => !Number.isFinite(v))) throw new Error('bad answer');
         const label = fill(a.label, scope); // labels may use the numbers too, e.g. f'({x0})
-        return a.kind === 'set' ? { label, kind: 'set', values, de } : { label, kind: 'number', value: values[0], de };
+        const src = (t.derived || []).find((d) => d.name === a.exprs[0].trim())?.expr || a.exprs[0], raw = unrounded(src);
+        const more = detailsOf({ label, display: a.display || '', ...wordsFor(a), ...(raw ? exactOf(raw, scope, text) : {}) });
+        return a.kind === 'set' ? { label, kind: 'set', values, ordered: a.ordered || inOrder(label, text), de, ...more } : { label, kind: 'number', value: values[0], de, ...more };
       });
       if (!answers.length) return null;
+      const steps = (t.steps || []).map((s) => show(fill(s, scope)));
       return {
         templateId: t.id,
         title: t.title,
-        text: show(fill(t.text, scope)),
+        text: show(text),
+        ...partsOf(split, keys, answers, steps, show),
         hint: show(fill(t.hint, scope)),
-        steps: (t.steps || []).map((s) => show(fill(s, scope))),
+        steps,
         answers,
         scope,
       };
@@ -94,7 +111,34 @@ export function instantiate(t) {
   return null;
 }
 
-export const usableTemplates = (lb) => (lb?.math?.templates || []).filter((t) => instantiate(t));
+/** Values that belong to a first and a second place ("C₁ und C₂"): then the order counts. */
+const inOrder = (label, text) => /[₁1]\S*\s*(?:und|,|;)\s*\S*[₂2]/.test(label) && !/Lösung|Nullstelle/i.test(label)
+  || /\bwelche\w* \S+ in der ersten\b.*\bin der zweiten\b/i.test(text) || /Gib \$?C_?\{?[₁1]\}?\$? und \$?C_?\{?[₂2]\}?\$? an/.test(text);
+
+function partsOf(split, keys, answers, steps, show) {
+  const results = keys.map((k) => answers.filter((a) => keyOf(a.label) === k).flatMap((a) => (a.kind === 'expression' ? [] : a.values || [a.value])
+    .flatMap((v) => [v, roundTo(v, 2), roundTo(v, 3), roundTo(v, 1), roundTo(v, 4), roundTo(v, 0)])));
+  const owner = keys.length > 1 ? stepsOfParts(steps, keys, results) : steps.map(() => 0);
+  return {
+    lead: split ? show(split.lead) : null,
+    rule: split ? show(split.rule) : '',
+    // Without letters in the text: one part with every field.
+    parts: (split || keys.length > 1 ? keys : ['']).map((key, k) => ({
+      key, text: split ? show(split.parts[k].text) : '',
+      answers: answers.map((a, i) => (keys.length < 2 || keyOf(a.label) === key ? i : -1)).filter((i) => i >= 0),
+      steps: owner ? steps.filter((_, i) => owner[i] === k) : [],
+    })),
+  };
+}
+
+// Trying out every template of a block costs time, and the answer never changes.
+const usable = new WeakMap();
+export function usableTemplates(lb) {
+  const list = lb?.math?.templates;
+  if (!list) return [];
+  if (!usable.has(list)) usable.set(list, list.filter((t) => instantiate(t)));
+  return usable.get(list);
+}
 
 /** How to show the correct answer. */
 export const answerText = (a) => (a.de ? localDecimals(answerTex(a), true) : answerTex(a));
@@ -109,15 +153,19 @@ const UNIT_TEX = { '·': '\\cdot ', '°': '^\\circ ', '^': '\\wedge ' };
 const wordsTex = (s) => (s.replace(/[²³]+/g, (m) => `^${[...m].map((c) => (c === '²' ? 2 : 3)).join('')}`).match(/\^-?\w+|[·°^]|[^·°^\s]*\s+|[^·°^\s]+/g) || []).map((w) => (/^\^./.test(w) ? `^{${w.slice(1)}}` : UNIT_TEX[w]
   || `\\text{${w.replace(/[_{}$%#&]/g, '\\$&')}}${/\s$/.test(w) ? '\\allowbreak ' : ''}`)).join(''); // a long label may break between words
 // A simple fraction stays exact (with its decimal value), everything else is a decimal number.
-function valueTex(v) {
-  const short = fmt(v), exact = Math.abs(parseFloat(short) - v) <= 1e-9 * Math.max(1, Math.abs(v));
+function valueTex(v, ask) {
+  const short = numTex(fmt(v)), exact = Math.abs(parseFloat(fmt(v)) - v) <= 1e-9 * Math.max(Math.abs(v), 1e-300);
+  if (Math.abs(v) >= 1e4 && exact && !/\\/.test(short)) return ['=', short.replace(/^(-?)(\d+)/, (_, m, d) => m + d.replace(/\B(?=(\d{3})+(?!\d))/g, '\\,'))];
   const f = Math.abs(v - Math.round(v)) < 1e-9 ? null : toFraction(v, 100);
+  const p = ask?.places;
+  // The rounding the task asks for is shown, not six figures.
+  if (p > 0 && !exact && roundTo(v, p)) return ['\\approx', roundTo(v, p).toFixed(p)];
   if (!f) return [exact ? '=' : '\\approx', short];
   return ['=', `${fmt(v, { frac: true })}${exact && short.length < 7 ? ` = ${short}` : ` \\approx ${fmt(v, { decimals: 4 })}`}`];
 }
 function answerTex(a) {
-  if (a.kind === 'number') { const [sign, v] = valueTex(a.value); return a.label ? `${labelTex(a.label)} ${/[≥≤<>]\s*$/.test(a.label) && sign === '=' ? '' : sign} ${v}` : `${sign === '=' ? '' : `${sign} `}${v}`; }
-  if (a.kind === 'set') return `${a.label ? `${labelTex(a.label)} \\in ` : ''}\\{${a.values.map((v) => (toFraction(v, 100) ? fmt(v, { frac: true }) : fmt(v))).join(';\\ ')}\\}`;
+  if (a.kind === 'number') { const [sign, v] = valueTex(a.value, a.ask); return a.label ? `${labelTex(a.label)} ${/[≥≤<>]\s*$/.test(a.label) && sign === '=' ? '' : sign} ${v}` : `${sign === '=' ? '' : `${sign} `}${v}`; }
+  if (a.kind === 'set') return `${a.label ? `${labelTex(a.label)} \\in ` : ''}\\{${a.values.map((v) => (toFraction(v, 100) ? fmt(v, { frac: true }) : a.ask?.places > 0 ? roundTo(v, a.ask.places).toFixed(a.ask.places) : numTex(fmt(v)))).join(';\\ ')}\\}`;
   const part = /^[a-z]\)/.exec(a.label || '')?.[0], display = (a.display || '').replace(/^\$|\$$/g, '');
   return `${part && !display.startsWith(part) ? `\\text{${part} }` : ''}${display}`;
 }

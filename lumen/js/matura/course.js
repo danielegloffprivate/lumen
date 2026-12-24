@@ -13,6 +13,7 @@ import { db } from '../core/db.js';
 import { generateJSON } from '../ai/claude.js';
 import { getSettings } from '../core/store.js';
 import { notice } from '../core/ui.js';
+import { SLOTS } from '../data/matura.js';
 import { readyCourses } from './readymade.js';
 
 export const THE_SAGA = `THE MATURA EXPEDITION (frame story of the learner's daily episodes)
@@ -31,15 +32,14 @@ const COURSE_SCHEMA = obj({
 
 const key = (slot) => `course:${slot}`;
 export async function getCourse(slot) { return (await db.get('kv', key(slot)))?.value || null; }
-export async function getCourses() {
+export async function getCourses(slots = SLOTS.map((s) => s.id)) {
+  const [own, ready] = await Promise.all([Promise.all(slots.map((slot) => getCourse(slot))), readyCourses()]);
   const out = {};
-  for (const r of await db.all('kv')) if (String(r.key).startsWith('course:')) out[r.key.slice(7)] = r.value;
-  // Ready-made packs bring their own course map (shipped with the app); a map Claude made for your blocks wins.
-  const ready = await readyCourses();
-  for (const [slot, c] of Object.entries(ready)) {
-    const own = out[slot];
-    out[slot] = { ...(own || {}), opening: own?.opening || c.opening, blocks: { ...c.blocks, ...(own?.blocks || {}) } };
-  }
+  slots.forEach((slot, i) => {
+    // Ready-made packs bring their own course map (shipped with the app); a map Claude made for your blocks wins.
+    const mine = own[i], c = ready[slot];
+    if (mine || c) out[slot] = { ...(mine || {}), opening: mine?.opening || c?.opening || '', blocks: { ...(c?.blocks || {}), ...(mine?.blocks || {}) } };
+  });
   return out;
 }
 /** True if the subject has blocks the map doesn't know yet. */

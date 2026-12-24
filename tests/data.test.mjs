@@ -1,0 +1,85 @@
+// The learner's data: what is imported, merged, saved, backed up. Helpers: app.mjs.
+import assert from 'node:assert/strict';
+import test, { beforeEach } from 'node:test';
+import { app, db, emptyDevice } from './app.mjs';
+
+const { normalizeBlock, packToTopic } = await app('core/schema.js');
+const { mergeRecord, mergeFirst } = await app('sync/merge.js');
+const { assertPublicKey } = await app('sync/supabase.js');
+const store = await app('core/store.js'), journeys = await app('matura/journeys.js');
+beforeEach(emptyDevice);
+
+test('"Guess first" of a scene survives the import, for choices and typed answers', () => {
+  const scene = (challenge) => ({ heading: 'A', narration: ['Text'], challenge });
+  const choice = { prompt: 'Q?', options: ['a', 'b'], answer: 0, explain: '' };
+  const typed = { prompt: 'Q?', exercise: { kind: 'number', exprs: ['3'], vars: [] } };
+  const lb = normalizeBlock({ title: 'B', story: { scenes: [{ ...choice, guess: true }, { ...typed, guess: true }, choice, { ...choice, guess: 'yes' }].map(scene) } });
+  assert.deepEqual(lb.story.scenes.map((s) => s.challenge.guess), [true, true, undefined, undefined]);
+  assert.ok(lb.story.scenes[1].challenge.exercise);
+  assert.ok(!('guess' in lb.story.scenes[2].challenge));
+});
+
+test('a block with nothing to learn is left out of a pack', () => {
+  const block = (title, more) => ({ title, ...more });
+  const quiz = [{ question: 'Q', options: ['a', 'b'], answer: 1 }];
+  const { blocks, skipped } = packToTopic({ topic: { title: 'T' }, groups: [{ title: 'G', blocks: [block('Full', { quiz }), block('Empty')] }] });
+  assert.deepEqual([blocks.map((b) => b.title), skipped], [['Full'], ['Empty']]);
+});
+
+test('a new device never takes the Mega Story or the exam dates back', () => {
+  const cloud = { key: 'mega', value: { episode: 42, legs: 200, told: ['a'] }, _mtime: 10 };
+  const phone = { key: 'mega', value: { episode: 1, legs: 1, told: ['b'] }, _mtime: 99 };
+  for (const m of [mergeRecord('kv', cloud, phone), mergeRecord('kv', phone, cloud), mergeFirst('kv', phone, cloud)]) {
+    assert.equal(m.value.episode, 42);
+    assert.deepEqual([...m.value.told].sort(), ['a', 'b']);
+  }
+  const setup = (dates, choices, _mtime) => ({ key: 'matura', value: { configured: true, dates, choices }, _mtime });
+  const old = setup({ part1: '2027-08-20', part2: '' }, { sprache3: 'italienisch' }, 10), fresh = setup({ part1: '', part2: '2028-01-20' }, { sprache3: 'englisch' }, 99);
+  assert.deepEqual(mergeRecord('kv', fresh, old).value, { configured: true, dates: { part1: '2027-08-20', part2: '2028-01-20' }, choices: { sprache3: 'englisch' } });
+  assert.equal(mergeFirst('kv', fresh, old).value.choices.sprache3, 'italienisch');
+});
+
+test('streaks of two devices are put together when they touch', () => {
+  const s = (lastDay, streak, _mtime) => ({ key: 'stats', value: { lastDay, streak }, _mtime });
+  assert.equal(mergeRecord('kv', s('2027-03-29', 1, 9), s('2027-03-28', 20, 1)).value.streak, 21);
+  assert.equal(mergeRecord('kv', s('2027-03-29', 1, 9), s('2027-03-20', 20, 1)).value.streak, 1);
+});
+
+test('only the two public kinds of Supabase keys are accepted', () => {
+  const jwt = (role) => ['{"alg":"HS256"}', JSON.stringify({ role }), 'x'].map((x) => btoa(x).replace(/=/g, '')).join('.');
+  assert.equal(assertPublicKey(` ${jwt('anon')}\n`), jwt('anon'));
+  assert.equal(assertPublicKey('sb_publishable_abcdefghij'), 'sb_publishable_abcdefghij');
+  for (const bad of [jwt('service_role'), `Bearer ${jwt('service_role')}`, jwt('postgres'), 'sb_secret_abcdefghijklmnop', '"sb_secret_abc"', 'something else', '']) assert.throws(() => assertPublicKey(bad));
+});
+
+test('a save is never replaced by one with less in it', async () => {
+  await store.updateProgress('b1', (p) => { p.storyDone = true; });
+  await journeys.startJourney('Long');
+  const [long] = await journeys.listSaves();
+  await journeys.loadJourney(long.id);
+  await journeys.clearProgress();
+  assert.ok((await journeys.listSaves())[0].own); // the safety copy shows up again
+  await store.updateProgress('b2', (p) => { p.storyDone = true; });
+  await journeys.startJourney();
+  assert.deepEqual((await journeys.listSaves()).map((s) => s.data.progress.map((p) => p.id).join()).sort(), ['b1', 'b2']);
+});
+
+test('a half-finished exam waits until its journey is loaded again', async () => {
+  const drafts = await app('core/drafts.js');
+  await store.updateProgress('b1', (p) => { p.storyDone = true; });
+  await drafts.saveDraft('exam:lb:b1', { i: 3 });
+  await drafts.saveDraft('add:topic', 'my text');
+  await journeys.startJourney('One');
+  assert.equal(await drafts.loadDraft('exam:lb:b1'), null);
+  assert.equal(await drafts.loadDraft('add:topic'), 'my text');
+  const [save] = await journeys.listSaves();
+  assert.ok(!JSON.stringify(save).includes('draft:')); // never leaves the device
+  await journeys.loadJourney(save.id);
+  assert.deepEqual(await drafts.loadDraft('exam:lb:b1'), { i: 3 });
+});
+
+test('savings at the same moment all count', async () => {
+  await Promise.all([1, 2, 3].map(() => store.updateProgress('b1', (p) => { p.examAttempts++; })));
+  assert.equal((await store.getProgress('b1')).examAttempts, 3);
+  await assert.rejects(db.atomic(['kv'], (t) => { t.put('kv', { key: 'x' }); throw new Error('stop'); }), /stop/);
+});

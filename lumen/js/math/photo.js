@@ -19,7 +19,7 @@ export function photoCheckButton(ui, getContext) {
   const out = h('div');
   const file = h('input', { type: 'file', accept: 'image/*', capture: 'environment', class: 'hidden' });
   const btn = h('button', { class: 'btn ghost block', onclick: async () => {
-    if (!(await getSettings()).apiKey) return toast('Photo check uses Claude — add your API key in Settings.', 'bad');
+    if (!(await getSettings()).apiKey) return toast('Photo check uses Claude. Add your API key in Settings.', 'bad');
     if (!navigator.onLine) return toast('Photo check needs internet.', 'bad');
     file.click();
   } }, 'Check my handwritten work');
@@ -32,13 +32,13 @@ export function photoCheckButton(ui, getContext) {
     try {
       const img = await toJpeg(f);
       const r = await checkHandwritten({ ...getContext(), image: img });
-      const title = !r.readable ? 'I can’t read that well — try a sharper photo in good light.'
+      const title = !r.readable ? 'I can’t read that well. Try a sharper photo in good light.'
         : r.verdict === 'correct' ? 'Correct! ✓' : r.verdict === 'partly' ? 'Partly right' : 'There’s a mistake';
       out.replaceChildren(h('div', { class: `feedback ${r.verdict === 'correct' && r.readable ? 'good' : 'bad'} fade-in` },
         h('b', null, title),
-        r.firstMistake ? h('div', { style: { marginBottom: '.3rem' } }, '', rich(r.firstMistake)) : null,
+        r.firstMistake ? h('div', null, rich(r.firstMistake)) : null,
         h('div', null, rich(r.feedback)),
-        h('img', { src: img.url, alt: 'Your photo', style: { maxWidth: '100%', marginTop: '.6rem', opacity: '.85' } })));
+        h('img', { src: img.url, alt: 'Your photo', class: 'photo-checked' })));
     } catch (e) {
       toast(e.message, 'bad');
     }
