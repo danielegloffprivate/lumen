@@ -1,6 +1,6 @@
 // Mark it in the text: tap the pieces you are looking for, a highlighter runs over them, then Check.
-import { exercise, h, rich } from './kit.js';
-import { langOf, piece, plainPiece, tappable, wipe, showNote } from './spot.js';
+import { exercise, h, rich, langOf } from './kit.js';
+import { piece, plainPiece, tappable, wipe } from './spot.js';
 
 const EDGE = '[\\s.,;:!?«»„“”"()…–—]*'; // spaces and punctuation at the ends of a piece are not highlighted
 const cut = (p) => p.match(new RegExp(`^(${EDGE})([^]*?)(${EDGE})$`)).slice(1);
@@ -12,7 +12,7 @@ export default exercise({
   play(stage, t, ctx) {
     const lang = langOf(ctx), all = t.hits.length, on = new Set(), done = new Set(), els = {}, ink = {};
     let misses = 0;
-    const text = h('div', { class: 'card', lang, style: { fontSize: '1.2rem', lineHeight: '2.75rem', whiteSpace: 'pre-line', overflowWrap: 'break-word', padding: '.6rem 1.15rem' } },
+    const text = h('div', { class: 'card', lang, style: { fontSize: 'var(--t-l)', lineHeight: '2.75rem', whiteSpace: 'pre-line', overflowWrap: 'break-word', padding: '.6rem 1.15rem' } },
       t.parts.map((p, i) => {
         if (!wordy(p)) return p;
         const [a, b, c] = cut(p);
@@ -30,15 +30,14 @@ export default exercise({
     tappable(text, (i) => { set(i, !on.has(i)); ctx.say(); paint(); });
     function test() {
       const n = on.size + done.size;
-      if (n !== all) { ctx.say(null, n ? `There are ${all} to find, you have marked ${n}.` : 'Tap the places in the text first.'); return showNote(stage); }
+      if (n !== all) return ctx.say(null, n ? `There are ${all} to find, you have marked ${n}.` : 'Tap the places in the text first.');
       const wrong = [...on].filter((i) => !t.hits.includes(i));
       [...on].filter((i) => t.hits.includes(i)).forEach(lock);
       if (!wrong.length) return finish();
       wrong.forEach((i) => { set(i, false); plainPiece(els[i]); Object.assign(els[i].style, { textDecoration: 'line-through 2px var(--bad)', color: 'var(--muted)' }); });
       const before = misses; misses += wrong.length; paint();
-      const note = `${wrong.length > 1 ? `${wrong.length} of your marks do` : 'One of your marks does'} not belong here (crossed out). ${t.why}`;
-      if (!before && wrong.length === 1) ctx.say(false, note); else ctx.slip(note); // one single miss is free
-      showNote(stage);
+      const note = `${wrong.length > 1 ? `${wrong.length} of your marks do` : 'One of your marks does'} not belong here (crossed out).`;
+      if (!before && wrong.length === 1) ctx.say(false, note, { lesson: t.why }); else ctx.slip(note, { lesson: t.why }); // one single miss is free
     }
     function finish() {
       [...on].forEach((i) => { if (!t.hits.includes(i)) set(i, false); });

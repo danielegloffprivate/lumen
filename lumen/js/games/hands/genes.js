@@ -1,6 +1,7 @@
 // Gene lab: type "cross" = put the alleles on the edges, fill the Punnett square, then name the ratio;
 // type "strand" = build the matching strand base by base, or read codons in the code table and grow the protein.
-import { exercise, h, rich, vibrate, shuffle, options, markOption } from './kit.js';
+import { exercise, h, rich, vibrate, shuffle, options, markOption, bring, wayOut as way } from './kit.js';
+import { calm } from '../../core/motion.js';
 
 /* ---------------- the standard genetic code ---------------- */
 const B = 'UCAG', NAMES = { Phe: 'Phenylalanin', Leu: 'Leucin', Ile: 'Isoleucin', Met: 'Methionin', Val: 'Valin', Ser: 'Serin', Pro: 'Prolin', Thr: 'Threonin', Ala: 'Alanin', Tyr: 'Tyrosin', His: 'Histidin', Gln: 'Glutamin', Asn: 'Asparagin', Lys: 'Lysin', Asp: 'Asparaginsäure', Glu: 'Glutaminsäure', Cys: 'Cystein', Trp: 'Tryptophan', Arg: 'Arginin', Gly: 'Glycin', Stopp: 'Stopp' };
@@ -10,14 +11,11 @@ export const amino = (c) => ONE[CODE[B.indexOf(c[0]) * 16 + B.indexOf(c[1]) * 4 
 /** partner of a base in a strand of DNA or mRNA */
 export const partner = (b, to) => ({ A: to === 'dna' ? 'T' : 'U', T: 'A', U: 'A', G: 'C', C: 'G' })[b];
 
-const moves = () => !matchMedia('(prefers-reduced-motion: reduce)').matches;
+const moves = () => !calm();
 const pop = (el, from = 'translateY(14px)') => { if (moves()) el.animate([{ transform: from, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 220, easing: 'cubic-bezier(.22, 1, .36, 1)' }); };
-const way = (text, onclick) => h('button', { class: 'btn ghost block', onclick }, text);
 const text = { hyphens: 'auto', overflowWrap: 'anywhere' };
 /** many small steps: the first miss is free */
-const misses = (ctx, stage) => { let n = 0; return (hint) => { if (n++) ctx.slip(hint); else { vibrate([25, 30, 25]); ctx.say(false, hint); } seen(stage); }; };
-/** the feedback stands under the stage: bring it into view */
-const seen = (stage) => stage.nextElementSibling?.scrollIntoView({ block: 'nearest', behavior: moves() ? 'smooth' : 'auto' });
+const misses = (ctx) => { let n = 0; return (hint) => { if (n++) ctx.slip(hint); else { vibrate([25, 30, 25]); ctx.say(false, hint); } }; };
 
 /* ---------------- cross ---------------- */
 const COLOURS = [['rot', '#c8443c'], ['wei(?:ss|ß)', '#f3f1ea'], ['rosa', '#eba0b2'], ['gelb', '#e8c53f'], ['grün', '#5f9e52'], ['schwarz', '#101010'], ['braun', '#80522f'], ['blau', '#4a7fc4'], ['violett|lila|purpurn?', '#8a56a8'], ['orange', '#e58b36'], ['grau', '#8d9494']];
@@ -40,14 +38,14 @@ function ratios(t, c) {
 }
 
 function playCross(stage, t, ctx) {
-  const c = crossOf(t), miss = misses(ctx, stage), pheno = t.ask !== 'genotype';
+  const c = crossOf(t), miss = misses(ctx), pheno = t.ask !== 'genotype';
   const swatch = (look) => { const f = Object.values(c.looks).every(colour) ? colour(look) : null; return f ? h('i', { 'aria-hidden': 'true', style: { display: 'inline-block', width: '.8em', height: '.8em', marginRight: '.4em', verticalAlign: '-.06em', background: f, boxShadow: '0 0 0 1px rgb(255 255 255 / .35)' } }) : null; };
   const look = (k) => h('span', null, swatch(c.looks[k]), rich(c.looks[k]));
   // slots 0–3: alleles (two of parent 1 on top, two of parent 2 at the side), 4–7: children
   const got = Array(8).fill(null);
   let now = 0;
-  const slots = got.map((_, i) => h('button', { onclick: () => pick(i), style: { border: 0, minWidth: '44px', minHeight: '44px', padding: '.3rem', color: 'var(--text)', cursor: 'pointer', transition: 'background .2s', ...(i > 3 ? { background: 'var(--card)', minHeight: '78px', boxShadow: 'var(--lift-s)' } : { background: 'none', fontSize: '1.35rem', fontWeight: 700 }) } }));
-  const parent = (i) => h('div', { class: 'card', style: { flex: 1, minWidth: 0, margin: 0, padding: '.55rem .7rem', lineHeight: 1.4 } }, h('div', { class: 'small muted' }, i ? 'Parent 2, left side' : 'Parent 1, on top'), h('b', { style: { fontSize: '1.2rem' } }, c.parents[i]), h('div', { class: 'small', style: text }, look(c.parents[i])));
+  const slots = got.map((_, i) => h('button', { onclick: () => pick(i), style: { border: 0, minWidth: '44px', minHeight: '44px', padding: '.3rem', color: 'var(--text)', cursor: 'pointer', transition: 'background .2s', ...(i > 3 ? { background: 'var(--card)', minHeight: '78px', boxShadow: 'var(--lift-s)' } : { background: 'none', fontSize: 'var(--t-xl)', fontWeight: 700 }) } }));
+  const parent = (i) => h('div', { class: 'card', style: { flex: 1, minWidth: 0, margin: 0, padding: '.55rem .7rem', lineHeight: 1.4 } }, h('div', { class: 'small muted' }, i ? 'Parent 2, left side' : 'Parent 1, on top'), h('b', { style: { fontSize: 'var(--t-l)' } }, c.parents[i]), h('div', { class: 'small', style: text }, look(c.parents[i])));
   const square = h('div', { style: { display: 'grid', gridTemplateColumns: '44px minmax(0, 1fr) minmax(0, 1fr)', gap: '.45rem' } }, h('span'), slots[0], slots[1], slots[2], slots[4], slots[5], slots[3], slots[6], slots[7]);
   const ask = h('p', { style: { margin: '0 0 .5rem' } }), keys = h('div', { class: 'pick-row' }), dock = h('div', { class: 'ex-do', 'aria-live': 'polite' }, ask, keys);
   const help = way('Show me this one', () => { ctx.slip(); if (now < 8) put(now, need(now)); else end(); });
@@ -72,15 +70,15 @@ function playCross(stage, t, ctx) {
   function paint() {
     slots.forEach((s, i) => {
       const v = got[i], on = i === now, name = i < 4 ? `Parent ${(i >> 1) + 1}, allele ${(i % 2) + 1}` : `Child ${i - 3}`;
-      if (v && s.dataset.v !== v) { s.dataset.v = v; s.replaceChildren(h('div', { style: { lineHeight: 1.35 } }, h('b', { style: i > 3 ? { fontSize: '1.25rem' } : null }, v), i > 3 ? h('div', { class: 'small', lang: 'de', style: text }, look(v)) : null)); }
-      if (!v) s.replaceChildren(h('b', { style: { fontSize: '1.3rem', color: on ? 'var(--accent)' : 'var(--faint)' } }, on ? '?' : '·'));
+      if (v && s.dataset.v !== v) { s.dataset.v = v; s.replaceChildren(h('div', { style: { lineHeight: 1.35 } }, h('b', { style: i > 3 ? { fontSize: 'var(--t-xl)' } : null }, v), i > 3 ? h('div', { class: 'small', lang: 'de', style: text }, look(v)) : null)); }
+      if (!v) s.replaceChildren(h('b', { style: { fontSize: 'var(--t-xl)', color: on ? 'var(--accent)' : 'var(--faint)' } }, on ? '?' : '·'));
       s.style.background = on ? 'oklch(.82 .14 80 / .2)' : i > 3 ? 'var(--card)' : 'none'; s.disabled = !!v || now > 7 || (i > 3 && now < 4);
       s.setAttribute('aria-label', `${name}: ${v ? v + (i > 3 ? `, ${c.looks[v]}` : '') : on ? 'marked' : 'empty'}`);
     });
     if (now > 7) return question();
     ask.replaceChildren(now < 4 ? rich(`Parent ${(now >> 1) + 1} is **${c.parents[now >> 1]}**. Which allele goes to the marked place?`) : 'Which child stands in the marked square?');
     const list = now < 4 ? [c.A, c.a] : kidKeys;
-    if (keys.dataset.k !== list.join()) { keys.dataset.k = list.join(); keys.replaceChildren(...list.map((v) => h('button', { class: 'btn', 'data-v': v, style: { fontSize: '1.15rem', textTransform: 'none' }, onclick: () => tap(v) }, v))); }
+    if (keys.dataset.k !== list.join()) { keys.dataset.k = list.join(); keys.replaceChildren(...list.map((v) => h('button', { class: 'btn', 'data-v': v, style: { fontSize: 'var(--t-l)', textTransform: 'none' }, onclick: () => tap(v) }, v))); }
   }
   function question() {
     ask.textContent = pheno ? 'What do you expect among many children, by look?' : 'What do you expect among many children, by genotype?';
@@ -91,7 +89,7 @@ function playCross(stage, t, ctx) {
     Object.assign(el.style, { display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '.5rem' }); el.lang = 'de';
     el.querySelectorAll('.option').forEach((b) => Object.assign(b.style, { padding: '.65rem .7rem', lineHeight: 1.4, wordSpacing: '.12em', ...text }));
     keys.replaceWith(el); help.textContent = 'Show me the ratio'; if (moves()) pop(el);
-    dock.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    bring(dock);
   }
   function end() {
     const of = (k) => (pheno ? c.looks[k] : k), names = [...new Set(c.kinds.map(of))], all = c.kids.map(of);
@@ -109,7 +107,7 @@ const mark = (el, on) => { el.style.background = on ? 'oklch(.82 .14 80 / .25)' 
 const NAME = { dna: 'DNA', mrna: 'mRNA' };
 
 function playCopy(stage, t, ctx) {
-  const miss = misses(ctx, stage), seq = [...t.seq], n = seq.length, ends = t.from === 'dna' ? ["3'", "5'"] : ["5'", "3'"];
+  const miss = misses(ctx), seq = [...t.seq], n = seq.length, ends = t.from === 'dna' ? ["3'", "5'"] : ["5'", "3'"];
   let i = 0;
   const cell = (k, more) => ({ minWidth: 0, display: 'grid', placeItems: 'center', height: '2.3rem', fontWeight: 700, gridColumn: k + 2 + Math.floor(k / 3), transition: 'background .2s', ...more });
   const tops = seq.map((b, k) => h('div', { style: cell(k, { background: 'var(--card-2)' }) }, b)), lows = seq.map((_, k) => h('div', { style: cell(k, { background: 'var(--bg-2)' }) }));
@@ -117,8 +115,8 @@ function playCopy(stage, t, ctx) {
   const end = (x, right) => h('span', { class: 'small muted', style: { gridColumn: right ? '-2' : '1', alignSelf: 'center', textAlign: 'center' } }, x);
   const grid = h('div', { role: 'img', style: { display: 'grid', gridTemplateColumns: `1.1rem ${Array(n / 3).fill('repeat(3, minmax(0, 1fr))').join(' 2px ')} 1.1rem`, gap: '2px', margin: '.35rem 0' } }, end(ends[0]), tops, end(ends[1], true), bonds, end(ends[1]), lows, end(ends[0], true));
   const from = t.from === 'dna' && t.to === 'mrna' ? 'DNA template strand' : NAME[t.from], label = h('p', { style: { margin: '0 0 .5rem' } });
-  const keys = h('div', { class: 'pick-row' }, [...'ACGTU'].map((b) => h('button', { class: 'btn', 'data-v': b, style: { fontSize: '1.2rem' }, onclick: () => tap(b) }, b)));
-  const dock = h('div', { class: 'ex-do' }, label, keys), help = way('Show me this base', () => { const b = seq[i], p = partner(b, t.to); ctx.slip(`Opposite **${b}** stands **${p}**.`); put(); seen(stage); });
+  const keys = h('div', { class: 'pick-row' }, [...'ACGTU'].map((b) => h('button', { class: 'btn', 'data-v': b, style: { fontSize: 'var(--t-l)' }, onclick: () => tap(b) }, b)));
+  const dock = h('div', { class: 'ex-do' }, label, keys), help = way('Show me this base', () => { const b = seq[i], p = partner(b, t.to); ctx.slip(`Opposite **${b}** stands **${p}**.`); put(); });
   function tap(b) {
     const want = partner(seq[i], t.to);
     if (b === want) { ctx.say(); return put(); }
@@ -138,10 +136,10 @@ function playCopy(stage, t, ctx) {
 }
 
 function playProtein(stage, t, ctx) {
-  const miss = misses(ctx, stage), codons = t.seq.match(/.../g), stop = codons.findIndex((c) => amino(c) === 'Stopp'), last = stop < 0 ? codons.length - 1 : stop;
+  const miss = misses(ctx), codons = t.seq.match(/.../g), stop = codons.findIndex((c) => amino(c) === 'Stopp'), last = stop < 0 ? codons.length - 1 : stop;
   let i = 0;
-  const beads = codons.map(() => h('div', { style: { height: '2.3rem', display: 'grid', placeItems: 'center', fontWeight: 700, fontSize: '.95rem', position: 'relative' } }));
-  const words = codons.map((c) => h('div', { class: 'num', style: { height: '2.4rem', display: 'grid', placeItems: 'center', fontWeight: 700, fontSize: '1.1rem', letterSpacing: '.06em', transition: 'background .2s', boxShadow: 'var(--lift-s)' } }, c));
+  const beads = codons.map(() => h('div', { style: { height: '2.3rem', display: 'grid', placeItems: 'center', fontWeight: 700, fontSize: 'var(--t-s)', position: 'relative' } }));
+  const words = codons.map((c) => h('div', { class: 'num', style: { height: '2.4rem', display: 'grid', placeItems: 'center', fontWeight: 700, fontSize: 'var(--t-l)', letterSpacing: '.06em', transition: 'background .2s', boxShadow: 'var(--lift-s)' } }, c));
   const strip = h('div', { role: 'img', style: { display: 'grid', gridTemplateColumns: `repeat(${codons.length}, minmax(0, 1fr))`, gap: '.35rem', margin: '.35rem 0 0' } }, words, beads);
   // the whole code as a 4 × 4 table: row = 1st base, column = 2nd base, inside: 3rd base(s) and amino acid
   const groups = (a, b) => { const out = []; for (const z of B) { const w = amino(a + b + z), g = out.find((x) => x[1] === w); if (g) g[0] += z; else out.push([z, w]); } return out; };
@@ -150,7 +148,7 @@ function playProtein(stage, t, ctx) {
     groups(a, b).map(([z, w]) => h('div', { style: { whiteSpace: 'nowrap' } }, h('span', { class: 'muted' }, z), ' ', h('b', null, w))))))]));
   const label = h('p', { style: { margin: 0 } }), keys = h('div', { class: 'pick-row', style: { marginTop: '.5rem' } }), dock = h('div', { class: 'ex-do', 'aria-live': 'polite', style: { padding: '.7rem .9rem' } }, label, keys);
   const lab = h('div', null, h('div', { class: 'small muted', style: { marginBottom: '.3rem' } }, 'Row = 1st base, column = 2nd base, grey letters = 3rd base'), table);
-  const help = way('Show me this one', () => { ctx.slip(`**${codons[i]}** stands for **${amino(codons[i])}**.`); put(); seen(stage); });
+  const help = way('Show me this one', () => { ctx.slip(`**${codons[i]}** stands for **${amino(codons[i])}**.`); put(); });
   let open = false;
   function tapBox(ab) {
     const c = codons[i]; if (i > last) return;
@@ -179,7 +177,7 @@ function playProtein(stage, t, ctx) {
     label.replaceChildren(rich(open ? `**${c}**: the 3rd base is **${c[2]}**. Which one is it?` : `Find **${c}** in the table and tap its box.`));
     keys.style.display = open ? '' : 'none';
     keys.replaceChildren(...(open ? [...new Set(groups(...c.slice(0, 2)).map((g) => g[1]))].map((w) => h('button', { class: 'btn', 'data-w': w, onclick: () => tapAmino(w) }, w)) : []));
-    if (open) keys.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    if (open) bring(keys);
   }
   stage.append(h('p', { class: 'ex-goal' }, 'Read the mRNA like a ribosome and grow the protein.'),
     h('div', { class: 'card', style: { padding: '.8rem .7rem' } }, h('div', { class: 'small muted' }, "mRNA, 5' → 3'"), strip), lab, dock, help);

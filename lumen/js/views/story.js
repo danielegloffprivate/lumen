@@ -1,340 +1,422 @@
-// The main progression: a scene-by-scene story with a decision at the end of each scene.
-// Progress is saved after every scene, so it's fine to stop any time.
+// The main progression: a scene-by-scene story with a question at the end of each scene and its practice after it.
+// Nothing is lost when you leave: finished scenes are progress (synced), the place inside a scene is a draft on this device.
+//
+//   introduction → scene (text in steps → question → practice → one question from earlier) → … → recall round → end
+//
+// In the Mega Story a STEP is a few scenes (?scenes=). At its end the story simply goes on, unless the day has something
+// due there (questions that come back, the end of a leg or of the day): then it hands over to #/mega.
 import { icon } from '../core/icons.js';
-import { h, dots, rich, feedback, shuffleOptions, shuffle, vibrate, toast } from '../core/ui.js';
-import { getBlock, getBlocks, getProgress, updateProgress, logActivity } from '../core/store.js';
-import { go, query } from '../core/router.js';
-import { mathInput } from '../math/input.js';
-import { figureEl } from './figure.js';
-import { drawingsFor, drawingEl, formulaDrawings } from './drawing.js';
-import { stepDone, getReplay, setReplay } from '../matura/mega.js';
-import { takeLead } from './common.js';
-import { checkAnswer, calc, parse, toTex } from '../math/expr.js';
-import { localDecimals, isGerman } from '../math/decimals.js';
-import { recordAnswer, keyFor, getMem, practiceOf } from '../core/memory.js';
+import { h, rich, toast } from '../core/ui.js';
+import { getBlock, getProgress, updateProgress, logActivity, dayKey } from '../core/store.js';
+import { goBack, query, render } from '../core/router.js';
+import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
+import { activeTimer } from '../core/active-time.js';
+import { recordAnswer, keyFor, dueEchoes, warmupItems } from '../core/memory.js';
 import { taskCard } from '../core/task.js';
+import { stepDone, startStep, nextStep, getReplay, setReplay } from '../matura/mega.js';
 import { getRhythm } from '../matura/rhythm.js';
-import { workedExampleCard, symbolCard } from './examples.js';
-import { tex } from '../math/render.js';
+import { figureEl } from './figure.js';
+import { drawingSlot, drawingEl } from './drawing.js';
+import { workedExampleCard } from './examples.js';
+import { takeLead, langOf, focusOn, gone, megaLink, megaDay, leftToday, wayOn, stepButton } from './common.js';
+import { partsOf, markTerms, storyProgress, pickCard, introScreen, introSheet } from './story-parts.js';
+import { recaller, packList, unpackList } from './story-recall.js';
 
 export default async function storyView(root, { id }) {
   const lb = await getBlock(id);
-  if (!lb) return go('/');
-  const p = await getProgress(id);
-  const scenes = lb.story.scenes;
-  const drawings = await drawingsFor(id);
-  const introDrawing = () => drawings.filter((d) => d.scene === 'intro').map(drawingEl);
-  let again = p.storyDone && !p.examPassed ? await getReplay(id) : null; // replaying before the next exam try
-  let i = p.storyDone ? (query().get('mega') === '1' && again < scenes.length ? again || 0 : 0) : Math.min(p.storyStep, scenes.length - 1);
-  const replay = p.storyDone;
-  let sceneStart = Date.now();
-  let firstTry = true;
-  let right = 0, tasks = 0; // practice in this scene
-  const rhythm = await getRhythm(); // how much practice (Edit Mega Story)
-  const tasksOf = (sc) => (sc.practice || []).slice(0, rhythm.practice);
-  const recall = await recaller(lb, rhythm);
-  // Mega Story episode: play a few scenes, then hand back to the campaign.
+  if (!lb) return gone();
+  const [p, rhythm] = await Promise.all([getProgress(id), getRhythm()]);
+  const scenes = lb.story?.scenes || [], lang = langOf(lb);
   const mega = query().get('mega') === '1';
-  const episodeScenes = mega ? parseInt(query().get('scenes'), 10) || 0 : 0;
-  let playedThisEpisode = 0;
-  const exit = mega ? '#/' : `#/lb/${id}`;
+  const openedOn = dayKey();
+  const replay = p.storyDone;
+  let again = replay && !p.examPassed ? await getReplay(id) : null; // replaying before the next exam try
+  const recall = await recaller(lb, rhythm);
+  const tasksOf = (sc) => (sc.practice || []).slice(0, rhythm.practice);
+  const withRound = Math.min(rhythm.round, scenes.reduce((n, sc) => n + (sc.practice?.length || 0), 0)) >= 3;
 
+  /* ---- where you are: the draft ----
+     { i, replay, intro: seen, shown: parts of the text, wrong: [options tried], solved, tasks: { list, k },
+       over: its last answer is given, right, max: this scene's score, sum: { right, max } of the story, log: this scene's entry in the study log,
+       round: { kind: 'opening' | 'end', list, k, score, max, again: [keys] } } */
+  const draftKey = `story:${id}`;
+  const freshScene = () => ({ shown: 1, wrong: [], solved: false, over: false, tasks: null, right: 0, max: 0, log: null });
+  /** The draft of the scene after this one. */
+  const onward = (x) => ({ ...x, i: x.i + 1, intro: true, sum: { right: x.sum.right + x.right, max: x.sum.max + x.max }, ...freshScene() });
+  const load = async (opts) => { const x = await loadDraft(draftKey, opts); return x?.over ? onward(x) : x; };
+  const saved = await load();
+  const savedToday = saved && await load({ sameDay: true });
+  const megaStart = again < scenes.length ? again || 0 : 0;
+  let i = !replay ? Math.min(p.storyStep, scenes.length) : savedToday?.replay && !(mega && savedToday.i !== megaStart) ? savedToday.i : mega ? megaStart : 0;
+  const fits = saved && saved.i === i && !!saved.replay === replay && (!replay || savedToday);
+  let d = fits ? { ...freshScene(), ...saved } : { i, replay, intro: false, sum: { right: 0, max: 0 }, round: null, ...freshScene() };
+  // The recall round was open when you left: it goes on where it was, on the same day.
+  const openRound = savedToday?.round?.kind === 'end' ? savedToday : null;
+  if (openRound) { d = openRound; i = scenes.length; }
+  const save = () => saveDraft(draftKey, d).catch(() => {}); // the story goes on, even when the device can't save
+  const timer = activeTimer(openRound ? d.round.ms || 0 : d.log?.day === dayKey() ? d.log.ms : 0);
+
+  /* ---- the frame ---- */
+  const progress = storyProgress(scenes.length, withRound);
+  const openIntro = introSheet(lb, { lang, backLabel: 'Back to the scene' });
+  const introBtn = h('button', { class: 'intro-btn', hidden: true, 'aria-haspopup': 'dialog', onclick: () => openIntro(root, 'Back to the scene') }, icon('knowledge', 20), 'Intro');
+  const leave = () => goBack(mega ? '/' : `/lb/${id}`);
   const head = h('div', { class: 'topbar story-head' },
-    h('a', { class: 'iconbtn', href: exit, 'aria-label': 'Close' }, icon('close', 20)),
-    h('div', { class: 'grow' }),
-    h('button', { class: 'intro-btn', hidden: '', 'aria-haspopup': 'dialog', onclick: () => openIntro() }, icon('knowledge', 20), 'Intro'));
+    h('button', { class: 'iconbtn', 'aria-label': 'Close, your place is kept', onclick: leave }, icon('close', 20)),
+    h('div', { class: 'grow' }, progress.el), introBtn);
   const stage = h('div');
   root.append(head, stage);
+  let lead = mega ? takeLead() : null; // the expedition's words, above the first thing you do
 
-  const setDots = () => head.children[1].replaceChildren(dots(scenes.length, i, i));
-
-  // The block's introduction: why it's worth it, what you'll be able to do, a first example — then the story.
-  // Blocks made before intros existed fall back to their overview and key points.
-  // lookup: opened from a later scene, so the wording fits and the opening setting is left out.
-  function introParts(lookup = false) {
-    const intro = lb.intro || {};
-    const hook = intro.hook || lb.overview[0] || '';
-    const goals = intro.goals?.length ? intro.goals : lb.keyPoints.slice(0, 3);
-    const formulas = lb.math?.formulas || [];
-    const example = lb.examples?.[0];
-    return [
-      hook ? h('p', { class: 'narration', style: { margin: 0, fontSize: '1.08rem' } }, rich(hook)) : null,
-      introDrawing(),
-      intro.why ? h('div', { class: 'small muted' }, '', rich(intro.why)) : null,
-      goals.length ? h('div', { class: 'card' },
-        h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, intro.goals?.length ? 'After this block you can' : 'In this block'),
-        h('ul', { class: 'keypoints' }, goals.map((g) => h('li', null, rich(g))))) : null,
-      formulas.length ? symbolCard(lb, { h, rich }) : null,
-      formulas.length ? h('div', { class: 'card' },
-        h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Key formulas'),
-        formulas.map((f, k) => h('div', { class: 'formula' }, f.name ? h('div', { class: 'small muted' }, f.name) : null, tex(f.latex, true), formulaDrawings(drawings, k), f.explain ? h('div', { class: 'small faint' }, rich(f.explain)) : null))) : null,
-      example ? h('div', { class: 'card' },
-        h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, `Example${example.concept ? ` · ${example.concept}` : ''}`),
-        h('div', { style: { lineHeight: 1.55 } }, rich(example.example))) : null,
-      workedExampleCard(lb, { collapsed: true, label: lookup ? 'See a worked example' : 'See a worked example before you start' }),
-      lb.story.setting && !lookup ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.setting))) : null,
-    ];
-  }
-
-  // The introduction in a sheet over any scene. It is built once and only hidden, so the scene below keeps its
-  // answers and the sheet opens again where you left it.
-  let introSheet = null;
-  function openIntro() {
-    if (!introSheet) {
-      const close = () => introSheet.close();
-      introSheet = h('dialog', { class: 'sheet tall', 'aria-label': `Introduction: ${lb.title}` },
-        h('div', { class: 'sheet-head' },
-          h('div', { class: 'grow' }, h('div', { class: 'section-title', style: { margin: 0 } }, 'Introduction'), h('h2', null, lb.title)),
-          h('button', { class: 'iconbtn', 'aria-label': 'Close introduction', autofocus: '', onclick: close }, icon('close', 20))),
-        h('div', { class: 'stack sheet-body' }, introParts(true), h('button', { class: 'btn primary block', onclick: close }, 'Back to the scene')));
-      introSheet.addEventListener('click', (e) => { if (e.target === introSheet) close(); });
-      root.append(introSheet);
-    }
-    introSheet.showModal();
-  }
-
-  function showIntro() {
-    const introStart = Date.now();
-    stage.replaceChildren(h('div', { class: 'fade-in stack' },
-      mega ? takeLead() : null,
-      h('div', { class: 'section-title' }, lb.title),
-      h('h1', null, lb.story.title || lb.title),
-      introParts(),
-      h('button', { class: 'btn primary block', style: { minHeight: '54px' }, onclick: () => {
-        logActivity({ type: 'intro', ms: Date.now() - introStart, blockId: id, topicId: lb.topicId });
-        showScene();
-      } }, i ? `Continue — scene ${i + 1} of ${scenes.length}` : 'Begin the story')));
-    window.scrollTo({ top: 0 });
-  }
-
-  function showScene() {
-    setDots();
-    head.lastChild.hidden = false;
-    const sc = scenes[i];
-    const body = h('div', { class: 'fade-in stack' },
-      mega ? takeLead() : null,
-      h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
-      sc.heading ? h('h2', null, sc.heading) : null,
-      sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null,
-      h('div', { class: 'narration' }, sc.narration.map((t) => h('p', null, rich(t)))),
-      drawings.filter((d) => d.scene === i).map(drawingEl));
+  function show(body, focus) {
     stage.replaceChildren(body);
     window.scrollTo({ top: 0 });
-    sceneStart = Date.now();
-    firstTry = true;
-    right = tasks = 0;
+    focusOn(focus || body.querySelector('h1, h2, .section-title'));
+  }
+  const takeOnce = () => { const l = lead; lead = null; return l; };
 
-    if (!sc.challenge) { body.append(h('button', { class: 'btn primary block', onclick: practise }, 'Continue')); return; }
+  // How much of the current scene is done: its text parts, the question, the tasks.
+  function setProgress() {
+    if (i >= scenes.length) return progress.set(scenes.length, d.round ? d.round.k / d.round.list.length : 1, d.round ? `Recall round, question ${d.round.k + 1}` : 'Story complete');
+    const sc = scenes[i], parts = partsOf(sc.narration).length, tasks = d.tasks?.list.length ?? tasksOf(sc).length + (rhythm.practice && i ? 1 : 0);
+    const units = parts + (sc.challenge ? 1 : 0) + tasks;
+    const done = d.solved ? parts + (sc.challenge ? 1 : 0) + (d.tasks?.k || 0) : d.shown - 1;
+    progress.set(i, done / units, `Scene ${i + 1} of ${scenes.length}`);
+  }
 
-    if (sc.challenge.exercise) {
-      // A real exercise: type the answer, checked automatically.
-      const ex = sc.challenge.exercise;
-      const spec = ex.kind === 'expression' ? { kind: 'expression', vars: ex.vars, fn: (pt) => calc(ex.exprs[0], pt) }
-        : ex.kind === 'set' ? { kind: 'set', values: ex.exprs.map((e) => calc(e)) } : { kind: 'number', value: calc(ex.exprs[0]) };
-      const fb = h('div');
-      let tries = 0, done = false;
-      const inp = mathInput({ kind: ex.kind, vars: ex.vars, onSubmit: () => check() });
-      const btn = h('button', { class: 'btn primary block', onclick: () => check() }, 'Check');
-      function check() {
-        if (done) return;
-        const r = checkAnswer(inp.value(), spec);
-        if (!r.ok && r.message) { fb.replaceChildren(h('div', { class: 'small', style: { color: 'var(--warn)' } }, r.message)); return; }
-        tries++;
-        inp.mark(r.ok);
-        if (r.ok || tries >= 3) {
-          done = true;
-          if (!r.ok) firstTry = false;
-          inp.disable(); btn.remove();
-          vibrate(r.ok ? 15 : [30, 40, 30]);
-          let answerTex = ex.exprs.map((e) => { try { return toTex(parse(e, { decimalComma: false })); } catch { return e; } }).join(';\\ ');
-          if (isGerman(sc.narration.join(' '))) answerTex = localDecimals(answerTex, true);
-          fb.replaceChildren(feedback(r.ok, r.ok ? 'Right!' : 'Not this time — here’s the answer:', `${r.ok ? '' : `$${answerTex}$ — `}${sc.challenge.explain}`),
-            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: practise }, nextLabel()));
-        } else {
-          firstTry = false;
-          vibrate([30, 40, 30]);
-          fb.replaceChildren(feedback(false, tries === 1 ? 'Not quite — check your calculation.' : 'Still not right. Look at the example in the text above — last try.', null));
+  /* ---- time: one entry per scene in the study log, written again as the scene goes on ---- */
+  let paused = false;
+  async function logScene() {
+    if (paused || i >= scenes.length || d.round || !(d.intro || i)) return;
+    const today = dayKey();
+    if (d.log?.day !== today) { if (d.log) timer.reset(); d.log = { id: crypto.randomUUID?.() || `scene-${Date.now()}-${Math.random()}`, day: today, ms: 0 }; }
+    d.log.ms = timer.ms();
+    if (d.log.ms < 5000 && !d.max) return;
+    await logActivity({ id: d.log.id, type: 'scene', ms: d.log.ms, score: d.right, max: d.max, blockId: id, topicId: lb.topicId });
+  }
+  const onLeave = () => {
+    if (d.round) d.round.ms = timer.ms();
+    logScene().catch(() => {});
+    save();
+  };
+  const onVisible = () => {
+    if (document.hidden) return onLeave();
+    if (d.round || finished || dayKey() === openedOn) return;
+    // Left open overnight: the Mega Story begins its new day at home, a single story comes back in with the recall questions.
+    if (mega) location.replace('#/'); else render();
+  };
+  document.addEventListener('visibilitychange', onVisible);
+  const cleanup = () => { document.removeEventListener('visibilitychange', onVisible); if (!finished) onLeave(); timer.stop(); };
+  let finished = false;
+
+  /* ---- introduction ---- */
+  function showIntro() {
+    introBtn.hidden = true;
+    progress.set(i, 0, 'Introduction');
+    show(introScreen(lb, {
+      lead: takeOnce(), lang, startLabel: i || d.solved || d.shown > 1 ? `Go on with scene ${i + 1} of ${scenes.length}` : 'Begin the story',
+      onMore: () => openIntro(root, 'Back'),
+      onStart: async () => {
+        if (!d.intro && !d.log) {
+          logActivity({ type: 'intro', ms: timer.ms(), blockId: id, topicId: lb.topicId }).catch(() => {});
+          timer.reset();
         }
-      }
-      body.append(h('div', { class: 'stack', style: { marginTop: '1.5rem' } },
-        h('div', { class: 'card' }, h('div', { class: 'small faint', style: { marginBottom: '.3rem' } }, 'Exercise'), h('b', null, rich(sc.challenge.prompt))),
-        workedExampleCard(lb, { collapsed: true, start: i }),
-        inp.el, btn, fb));
-      return;
+        d.intro = true;
+        save();
+        enter();
+      },
+    }));
+  }
+
+  /** Into the current scene, exactly where you were. */
+  function enter() { if (d.solved) practise(); else showScene(); }
+
+  /* ---- a scene ---- */
+  function showScene() {
+    introBtn.hidden = false;
+    const sc = scenes[i], parts = partsOf(markTerms(sc.narration, lb.terms, sc.challenge));
+    const body = h('div', { class: 'fade-in stack' },
+      takeOnce(),
+      h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
+      sc.heading ? h('h2', { lang }, rich(sc.heading)) : null,
+      sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null);
+    const part = (k) => h('div', { class: 'narration story-part', lang }, parts[k].map((t) => h('p', null, rich(t))));
+    const more = h('button', { class: 'btn primary block', onclick: () => {
+      const next = part(d.shown);
+      next.classList.add('fade-in');
+      more.before(next);
+      d.shown++;
+      save(); setProgress();
+      if (d.shown >= parts.length) { more.remove(); end(); }
+      focusOn(next);
+      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      next.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
+    } }, 'Read on');
+    d.shown = Math.min(d.shown, parts.length);
+    for (let k = 0; k < d.shown; k++) body.append(part(k));
+    show(body);
+    if (d.shown < parts.length) body.append(more); else end();
+    setProgress();
+
+    function end() {
+      body.append(drawingSlot(id, (figs) => figs.filter((x) => x.scene === i).map(drawingEl)));
+      body.append(sc.challenge ? question(sc) : h('button', { class: 'btn primary block', onclick: () => { d.solved = true; practise(); } }, 'Go on'));
     }
-
-    const { options, answer } = shuffleOptions(sc.challenge.options, sc.challenge.answer);
-    const box = h('div', { class: 'stack', style: { marginTop: '1.5rem' } });
-    const opts = h('div', { class: 'options' });
-    const fb = h('div');
-    let solved = false;
-    options.forEach((text, k) => {
-      const btn = h('button', { class: 'option', onclick: () => {
-        if (solved) return;
-        if (k === answer) {
-          solved = true;
-          recordAnswer({ blockId: id, key: keyFor('s', sc.challenge.prompt), ok: firstTry, sure: null });
-          btn.classList.add('right', 'pop'); vibrate(15);
-          opts.querySelectorAll('button').forEach((b) => { b.disabled = true; });
-          fb.replaceChildren(feedback(true, 'Right!', sc.challenge.explain),
-            h('button', { class: 'btn primary block', style: { marginTop: '.75rem' }, onclick: practise }, nextLabel()));
-          fb.lastChild.focus();
-        } else {
-          firstTry = false;
-          btn.classList.add('wrong', 'shake'); btn.disabled = true; vibrate([30, 40, 30]);
-          fb.replaceChildren(feedback(false, 'Not quite — try again.', null));
-        }
-      } }, rich(text));
-      opts.append(btn);
-    });
-    box.append(h('div', { class: 'card' }, h('b', null, rich(sc.challenge.prompt))), opts, fb);
-    body.append(box);
   }
 
-  const nextLabel = () => (tasksOf(scenes[i]).length ? 'Practise it' : i + 1 < scenes.length ? 'Next scene' : 'Finish story');
-
-  // After the scene's own question: its practice tasks, without the text in view, and one question from earlier.
-  function practise() {
-    const list = tasksOf(scenes[i]).map((task) => ({ task, key: keyFor('p', task.prompt), blockId: id, scene: i }));
-    const old = rhythm.practice ? recall.earlier(i) : null;
-    if (old) list.push(old);
-    let k = 0;
-    const show = () => {
-      if (k >= list.length) return advance();
-      const x = list[k++];
-      askTask(x, {
-        kicker: x === old ? `Do you still know? ${x.from}` : `Practice ${k} of ${tasksOf(scenes[i]).length}`,
-        nextLabel: k < list.length ? 'Next' : i + 1 < scenes.length ? 'Next scene' : 'Finish story',
-        onNext: show,
-        onResult: (ok, change) => { if (!change) tasks++; if (ok) right++; },
-      });
+  function question(sc) {
+    const c = sc.challenge;
+    const guess = c.guess ? h('div', { class: 'guess' }, h('b', null, 'Guess first'), h('span', null, 'Guessing is fine here. The story answers it next.')) : null;
+    const last = !tasksOf(sc).length && !(rhythm.practice && i); // nothing follows in this scene
+    const nextLabel = last ? endLabel() : 'Practise it';
+    const answered = (ok) => {
+      if (d.solved) return;
+      d.solved = true;
+      d.max++; if (ok) d.right++;
+      save(); setProgress();
+      if (last) sceneEnd(box);
     };
-    show();
+    if (c.exercise) { // a real exercise: type the answer, checked automatically
+      const worked = workedExampleCard(lb, { collapsed: true, start: i });
+      const box = h('div', { class: 'stack story-question' }, guess, taskCard({ type: 'number', prompt: c.prompt, explain: c.explain, ...c.exercise }, {
+        kicker: 'Exercise', lang, nextLabel, onNext: practise,
+        onAnswer: ({ ok, sure }) => { worked?.remove(); answered(ok && sure !== false && !box.dataset.looked); },
+      }), worked);
+      worked?.addEventListener('click', () => { box.dataset.looked = '1'; }); // solved with an example open: not a first try
+      return box;
+    }
+    const box = h('div', { class: 'stack story-question' }, pickCard(c, {
+      note: guess, lang, retry: true, wrong: d.wrong, nextLabel, onNext: practise,
+      onWrong: (text) => { d.wrong.push(text); save(); },
+      onAnswer: ({ first }) => {
+        recordAnswer({ blockId: id, key: keyFor('s', c.prompt), ok: first, sure: null });
+        answered(first);
+      },
+    }));
+    return box;
   }
 
-  function askTask(x, { kicker, nextLabel: label, onNext, onResult }) {
-    const sc = x.blockId === id ? scenes[x.scene] : null;
-    let looked = false, answered = false;
-    const text = sc ? h('details', { class: 'card', ontoggle: () => { looked = true; } },
-      h('summary', { class: 'small muted' }, 'Read the scene again'),
-      h('div', { class: 'narration', style: { marginTop: '.8rem' } }, sc.narration.map((t) => h('p', null, rich(t)))),
-      drawings.filter((d) => d.scene === x.scene).map(drawingEl)) : null;
-    stage.replaceChildren(h('div', { class: 'stack' },
-      mega ? takeLead() : null,
-      taskCard(x.task, { kicker, nextLabel: label, onNext, onAnswer: ({ ok, sure }) => {
-        recordAnswer({ blockId: x.blockId, key: x.key, ok, sure: looked ? false : sure });
-        recall.answered(x.key, ok);
-        onResult?.(ok, answered);
-        answered = true;
-      } }),
-      text));
-    window.scrollTo({ top: 0 });
-  }
+  const endLabel = () => (i + 1 < scenes.length ? 'Next scene' : withRound ? 'To the recall round' : 'Finish the story');
 
-  // The end of a story: questions from all its scenes, first the ones you got wrong. A wrong one comes back once.
-  function recallRound(done) {
-    const list = recall.round();
-    if (list.length < 3) return done();
-    const startedAt = Date.now(), max = list.length, again2 = new Set();
-    let k = 0, score = 0;
-    const show = async () => {
-      if (k >= list.length) {
-        await logActivity({ type: 'echo', ms: Date.now() - startedAt, score, max, blockId: id, topicId: lb.topicId });
-        return done(score, max);
-      }
-      const x = list[k++];
-      const second = again2.has(x.key);
+  /* ---- practice: the scene's tasks, without the text in view, and one question from earlier ---- */
+  async function practise() {
+    const n = tasksOf(scenes[i]).length;
+    if (!d.tasks) {
+      const list = tasksOf(scenes[i]).map((task) => ({ key: keyFor('p', task.prompt), blockId: id, from: '' }));
+      const old = rhythm.practice && !d.over ? recall.earlier(i) : null;
+      if (old) list.push(...packList([old]));
+      d.tasks = { list, k: 0 };
+      save();
+    }
+    const list = await unpackList(d.tasks.list, lb);
+    introBtn.hidden = false;
+    const step = () => {
+      const k = d.tasks.k, x = list[k];
+      if (!x) return nextScene();
+      setProgress();
       askTask(x, {
-        kicker: second ? 'Once more' : `Recall round: ${k} of ${max}`,
-        nextLabel: 'Next',
-        onNext: () => show(),
-        onResult: (ok) => {
-          if (second) return;
-          if (ok) { score++; const j = list.lastIndexOf(x); if (j >= k) list.splice(j, 1); again2.delete(x.key); } else { list.push(x); again2.add(x.key); }
+        kicker: x.from ? `Do you still know? ${x.from}` : `Practice ${k + 1} of ${n}`,
+        nextLabel: k + 1 < list.length ? 'Next' : endLabel(),
+        onNext: step,
+        onResult: (ok, change, box) => {
+          if (!change) { d.max++; d.tasks.k++; }
+          if (ok) d.right++;
+          save(); setProgress();
+          if (k + 1 >= list.length) sceneEnd(box, change); else logScene().catch(() => {});
         },
       });
     };
-    show();
+    step();
   }
 
-  async function advance() {
-    const hadChallenge = !!scenes[i].challenge;
-    i++;
-    await logActivity({ type: 'scene', ms: Date.now() - sceneStart, score: right + (hadChallenge && firstTry ? 1 : 0), max: tasks + (hadChallenge ? 1 : 0), blockId: id, topicId: lb.topicId });
-    if (!replay) {
-      await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i); pp.storyAt = pp.lastPlayed = Date.now(); });
+  /** One practice task. onResult(ok, change, box): change = you counted your own wording as right afterwards. */
+  function askTask(x, { kicker, intro = null, nextLabel, onNext, onResult }) {
+    const sc = x.blockId === id ? scenes[x.scene] : null;
+    let looked = false, answered = false;
+    const text = sc ? h('details', { class: 'card reread', ontoggle: () => { looked = true; } },
+      h('summary', null, 'Read the scene again', icon('down', 20)),
+      h('div', { class: 'narration', lang }, sc.narration.map((t) => h('p', null, rich(t)))),
+      drawingSlot(id, (figs) => figs.filter((f) => f.scene === x.scene).map(drawingEl))) : null;
+    const onAnswer = ({ ok, sure = null }) => {
+      recordAnswer({ blockId: x.blockId, key: x.key, ok, sure: looked ? false : sure });
+      recall.answered(x.key, ok);
+      onResult?.(ok, answered, box);
+      answered = true;
+    };
+    const card = x.task.type === 'choice' ? pickCard(x.task, { kicker, lang, nextLabel, onNext, onAnswer })
+      : taskCard(x.task, { kicker, lang, nextLabel, onNext, onAnswer });
+    const box = h('div', { class: 'stack' }, takeOnce(), intro, card, text);
+    show(box, box.querySelector('.card'));
+  }
+
+  /* ---- the end of a scene ---- */
+  let ending = null; // what the Mega Story has waiting: { leave, left }, worked out while you read the last explanation
+  let scenesPer = mega ? parseInt(query().get('scenes'), 10) || 0 : 0;
+  let played = 0, legAtStart = null;
+
+  /** Counts the scene as done as soon as its last answer is given, and offers a pause next to "Next scene". */
+  async function sceneEnd(box, change = false) {
+    if (change) return logScene();
+    d.over = true;
+    save();
+    const atStep = scenesPer && played + 1 >= scenesPer;
+    const day = h('p', { class: 'day-line num' }, '\u00a0');
+    const left = scenes.length - i - 1;
+    const foot = h('div', { class: 'scene-end stack' },
+      left ? h('button', { class: 'btn ghost block', onclick: pause }, 'Pause here') : null,
+      h('p', { class: 'day-line' }, left ? `${i + 1} of ${scenes.length} scenes done` : 'All scenes done'), mega ? day : null);
+    const own = box.querySelector('.reread');
+    if (own) own.before(foot); else box.append(foot);
+    ending = (async () => {
+      await logScene();
+      if (!replay) await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i + 1); pp.storyAt = pp.lastPlayed = Date.now(); });
+      if (again != null && i + 1 > again) await setReplay(id, again = i + 1 >= scenes.length ? null : i + 1);
+      if (!mega) return {};
+      await new Promise((r) => setTimeout(r, 60)); // the explanation is on the screen first
+      const now = await megaDay();
+      if (!now) return {};
+      day.textContent = leftToday(now.left);
+      return atStep && left ? { now, ...(await stepEnd(now)) } : { now };
+    })().catch((e) => { console.warn('Scene end:', e); return {}; });
+  }
+
+  /** At the end of a Mega Story step: is something due there, or does this story simply go on? */
+  async function stepEnd({ ctx, plan, ep }) {
+    if (ep.state === 'complete') return { leave: true };
+    if (ep.leg && (ep.leg.left <= 0 || (legAtStart != null && ep.leg.n > legAtStart))) return { leave: true };
+    const ask = plan.rhythm.echoes, only = new Set(plan.subjects.flatMap((s) => s.st.blocks.map((b) => b.id)));
+    if (ask && ep.steps > (ep.echoAt || 0)) {
+      if (ep.steps === 1 && (await warmupItems(1, only)).items.length) return { leave: true };
+      if ((await dueEchoes({ limit: 1, only })).length) return { leave: true };
     }
-    if (again != null && i > again) await setReplay(id, again = i >= scenes.length ? null : i);
+    const { episode: step } = await nextStep(ctx, { plan, mini: ep.mini, material: false });
+    return step?.block?.id === id && /#\/story\//.test(step.href) ? { step } : { leave: true };
+  }
+
+  async function nextScene() {
+    if (!ending) { d.solved = true; await sceneEnd(stage); } // a scene without any question
+    stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; }); // one tap is enough
+    const end = await ending;
+    ending = null;
+    if (!root.isConnected) return;
+    d = onward(d);
+    i = d.i;
+    timer.reset();
     if (i >= scenes.length) return finish();
-    playedThisEpisode++;
-    if (episodeScenes && playedThisEpisode >= episodeScenes) return episodeBreak();
+    save();
+    played++;
+    if (end.leave) { await stepDone(); return location.replace('#/mega'); }
+    if (end.step) {
+      // The next step is this story again: count it and stay here.
+      await stepDone(); await startStep(end.step);
+      played = 0;
+      scenesPer = parseInt(new URLSearchParams(end.step.href.split('?')[1]).get('scenes'), 10) || scenesPer;
+    }
+    legAtStart ??= end.now?.ep.leg?.n ?? null;
     showScene();
   }
 
-  async function episodeBreak() {
-    await stepDone();
-    stage.replaceChildren(h('div', { class: 'fade-in stack center', style: { paddingTop: '1rem' } },
-      h('h1', null, 'Step complete'),
-      scenes[i]?.heading ? h('div', { class: 'card', style: { textAlign: 'left' } },
-        h('div', { class: 'small faint' }, 'Coming up next…'),
-        h('div', { class: 'narration hang', style: { fontWeight: 600 } }, `“${scenes[i].heading}”`)) : null,
-      h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” left. Finish today: tomorrow an unfinished story starts again from the beginning.`),
-      h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story'),
-      h('button', { class: 'btn ghost block', onclick: () => { playedThisEpisode = -Infinity; showScene(); } }, 'Keep going with this story')));
+  async function pause() {
+    const end = await ending;
+    paused = true;
+    introBtn.hidden = true;
+    const next = scenes[i + 1];
+    show(h('div', { class: 'fade-in stack' },
+      h('h1', null, 'Take your time'),
+      h('p', { class: 'muted' }, `Everything is kept: ${i + 1} of ${scenes.length} scenes, your answers and your place. There is no hurry to come back.`),
+      h('div', { class: 'card' }, h('div', { class: 'small muted' }, `You go on with scene ${i + 2}`), next.heading ? h('b', { lang }, rich(next.heading)) : null),
+      end?.now ? h('p', { class: 'day-line num' }, leftToday(end.now.left)) : null,
+      h('button', { class: 'btn primary block', onclick: () => { paused = false; timer.reset(); nextScene(); } }, 'Go on now'),
+      h('button', { class: 'btn ghost block', onclick: async () => {
+        d = onward(d);
+        finished = true;
+        await save();
+        leave();
+      } }, mega ? 'Stop for now' : 'Back to the block')));
+  }
+
+  /* ---- rounds of questions: when you come back on another day, and at the end ---- */
+  // At the end a wrong one comes back once. On coming back each is asked once, then the story goes on.
+  async function playRound(done) {
+    const list = await unpackList(d.round.list, lb), r = d.round;
+    if (list.length !== r.list.length) { r.list = packList(list); r.k = Math.min(r.k, list.length); }
+    const opening = r.kind === 'opening';
+    const step = async () => {
+      if (r.k >= list.length) {
+        await logActivity({ type: 'echo', ms: timer.ms(), score: r.score, max: r.max, blockId: id, topicId: lb.topicId });
+        timer.reset();
+        return done(r.score, r.max);
+      }
+      const x = list[r.k], second = r.again.includes(x.key);
+      setProgress();
+      askTask(x, {
+        kicker: second ? 'Once more' : opening ? `Question ${r.k + 1} of ${r.max}. ${x.from}` : `Recall round: ${r.k + 1} of ${r.max}`,
+        intro: opening && r.k === 0 ? h('p', { class: 'muted' }, `Good to have you back. ${r.max === 1 ? 'One short question' : `${r.max} short questions`} on what you did last time, then scene ${i + 1}.`) : null,
+        nextLabel: r.k + 1 < list.length ? 'Next' : opening ? `Go on with scene ${i + 1}` : 'Next',
+        onNext: step,
+        onResult: (ok, change) => {
+          if (!change) r.k++;
+          if (!second && ok) r.score++;
+          if (!second && !opening) {
+            if (!ok) { list.push(x); r.again.push(x.key); } else if (change) { list.splice(list.lastIndexOf(x), 1); r.again = r.again.filter((k) => k !== x.key); }
+            r.list = packList(list);
+          }
+          save();
+        },
+      });
+    };
+    step();
+  }
+  const newRound = (kind, list) => ({ kind, list: packList(list), k: 0, score: 0, max: list.length, again: [] });
+
+  /** An unfinished story from an earlier day: a few questions on the finished scenes, then on you go. */
+  async function openAgain(then) {
+    if (d.round?.kind !== 'opening') {
+      const list = recall.opening(i);
+      d.round = list.length ? newRound('opening', list) : null;
+    }
+    const over = async () => { d.round = null; await updateProgress(id, (pp) => { pp.recalledOn = dayKey(); }); await save(); then(); };
+    if (!d.round) return over();
+    introBtn.hidden = false;
+    playRound(over);
   }
 
   async function finish() {
-    if (mega) await stepDone();
-    head.lastChild.hidden = true;
-    head.children[1].replaceChildren(dots(scenes.length, scenes.length));
     if (!replay) {
       await updateProgress(id, (pp) => { pp.storyDone = true; });
       await logActivity({ type: 'story', ms: 0, blockId: id, topicId: lb.topicId });
     }
-    recallRound((score, max) => finale(score, max));
+    const list = recall.round();
+    d.round = withRound && list.length >= 3 ? newRound('end', list) : null;
+    await save();
+    if (d.round) playRound(finale); else finale();
   }
 
-  function finale(score, max) {
+  async function finale(score, max) {
+    finished = true;
+    d.round = null;
+    await clearDraft(draftKey);
+    if (mega) await stepDone();
+    introBtn.hidden = true;
+    setProgress();
     if (!replay) toast('Story done · block exam unlocked', 'good');
-    window.scrollTo({ top: 0 });
-    stage.replaceChildren(h('div', { class: 'fade-in stack' },
+    const [on, now] = await Promise.all([mega ? null : wayOn(lb), mega ? megaDay().catch(() => null) : null]);
+    const facts = [`${scenes.length} scenes`, d.sum.max ? `${d.sum.right} of ${d.sum.max} questions right` : ''].filter(Boolean).join(', ');
+    show(h('div', { class: 'fade-in stack' },
       h('h1', { class: 'center' }, 'Story complete'),
-      max ? h('p', { class: 'center muted' }, `${score} of ${max} remembered in the recall round.${score < max ? ' The others come back tomorrow.' : ''}`) : null,
-      lb.story.ending ? h('div', { class: 'narration muted' }, h('p', null, rich(lb.story.ending))) : null,
-      h('div', { class: 'card' }, h('div', { class: 'section-title' }, 'Remember'), h('ul', { class: 'keypoints' }, lb.keyPoints.map((k) => h('li', null, rich(k))))),
-      mega ? h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story') : null,
-      h('a', { class: `btn block ${mega ? '' : 'primary'}`, href: `#/exam/lb/${id}${mega ? '?mega=1' : ''}` }, 'Take the block exam'),
-      h('a', { class: 'btn block', href: `#/lb/${id}` }, 'Back to block')));
+      h('p', { class: 'center muted num' }, `${facts}.${max ? ` Recall round: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
+      lb.story.ending ? h('div', { class: 'narration muted', lang }, h('p', null, rich(lb.story.ending))) : null,
+      now ? h('p', { class: 'day-line num' }, leftToday(now.left)) : null,
+      mega ? megaLink() : on ? stepButton(on) : null,
+      h('div', { class: 'card' }, h('div', { class: 'section-title' }, 'Remember'), h('ul', { class: 'keypoints', lang }, lb.keyPoints.map((k) => h('li', null, rich(k))))),
+      h('a', { class: 'btn ghost block', href: `#/lb/${id}` }, 'Back to the block')));
   }
 
-  // Every block opens with its introduction; from later scenes it is one tap away (and on the block page: ?intro=1).
-  if (i === 0 || query().get('intro') === '1') showIntro(); else showScene();
-}
-
-/** Picks what to ask again: wrong answers first, then what you haven't been asked for the longest time. */
-async function recaller(lb, rhythm) {
-  const mem = (await getMem(lb.id)).items;
-  // Only tasks you meet in the scenes (all of them when the practice in the scenes is off).
-  const shown = new Set((lb.story.scenes || []).flatMap((sc) => (sc.practice || []).slice(0, rhythm.practice || undefined).map((t) => keyFor('p', t.prompt))));
-  const all = practiceOf(lb).filter((x) => shown.has(x.key)).map((x) => ({ ...x, blockId: lb.id, from: `From scene ${x.scene + 1}` }));
-  const missed = new Set(all.filter((x) => mem[x.key]?.ok === false).map((x) => x.key));
-  const last = new Map(all.map((x) => [x.key, mem[x.key]?.last || 0]));
-  const asked = new Map(); // key → how often it was repeated in this sitting
-  const order = (list) => shuffle(list).sort((a, b) => missed.has(b.key) - missed.has(a.key) || (asked.get(a.key) || 0) - (asked.get(b.key) || 0) || last.get(a.key) - last.get(b.key));
-  const take = (x) => { if (x) asked.set(x.key, (asked.get(x.key) || 0) + 1); return x || null; };
-
-  // The first scene has nothing earlier: ask about the block before it, if you have done its story.
-  let before = null;
-  const row = await getBlocks(lb.topicId);
-  const prev = row[row.findIndex((b) => b.id === lb.id) - 1];
-  if (prev && (await getProgress(prev.id)).storyDone) {
-    const m = (await getMem(prev.id)).items;
-    before = shuffle(practiceOf(prev)).sort((a, b) => (m[b.key]?.ok === false) - (m[a.key]?.ok === false) || (m[a.key]?.last || 0) - (m[b.key]?.last || 0))[0];
-    if (before) before = { ...before, blockId: prev.id, from: `From “${prev.title}”` };
-  }
-  return {
-    earlier: (scene) => (scene === 0 ? before : take(order(all.filter((x) => x.scene < scene))[0])),
-    round: () => order(all).slice(0, rhythm.round),
-    answered: (key, ok) => { if (ok) missed.delete(key); else missed.add(key); last.set(key, Date.now()); },
-  };
+  // Every block opens with its introduction, once. From later scenes it is one tap away (and on the block page: ?intro=1).
+  const start = () => (query().get('intro') === '1' || (!i && !d.intro) ? showIntro() : enter());
+  if (openRound) playRound(finale);
+  else if (!scenes.length || i >= scenes.length) finish();
+  else if (p.recall && !replay) openAgain(start);
+  else start();
+  return cleanup;
 }

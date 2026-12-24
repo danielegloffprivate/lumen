@@ -1,162 +1,293 @@
-// Take a Probeprüfung (past Matura exam): write answers, then compare with model answers and grade
-// yourself — or let Claude grade (online). Works offline except for Claude grading.
-import { icon } from '../core/icons.js';
-import { h, rich, toast, dots } from '../core/ui.js';
-import { getTrial, saveTrial, getSettings, logActivity } from '../core/store.js';
+// A trial exam (Probeprüfung, made from a past Matura paper): write the answers, hand in, then compare with the model
+// answers and give yourself points, or let Claude grade (online). Everything but Claude's grading works offline.
+// Answers, points and the clock are saved while you type (draft 'trial:<id>'), also during the correction.
+import { h, rich, toast } from '../core/ui.js';
+import { getTrial, saveTrial, getSettings, logActivity, dayKey } from '../core/store.js';
 import { db } from '../core/db.js';
 import { loadMatura, subjectState, swissGrade } from '../matura/model.js';
 import { gradeAnswer } from '../matura/ai.js';
-import { go } from '../core/router.js';
+import { goBack } from '../core/router.js';
+import { activeTimer } from '../core/active-time.js';
+import { autosave } from '../core/autosave.js';
+import { loadDraft } from '../core/drafts.js';
+import { langOf } from './exam-core.js';
+import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
+import { examClock } from './exam-clock.js';
+
+const points = (n) => `${n} ${n === 1 ? 'point' : 'points'}`;
+const LOG_MAX = 45 * 60000; // the study log takes at most 45 minutes per entry
 
 export default async function trialView(root, { id }) {
   const trial = await getTrial(id);
-  if (!trial) return go('/');
+  if (!trial) { toast('This trial exam no longer exists.', 'bad'); return location.replace('#/'); }
   const { subjects } = await loadMatura();
   const subject = subjects.find((s) => s.slot === trial.subject);
-  const back = `#/subject/${trial.subject}?tab=trial`;
-  if (!subject || !(await subjectState(subject)).trialUnlocked) { toast('This Probeprüfung is still locked.', 'bad'); return go(`/subject/${trial.subject}?tab=trial`); }
+  const back = `/subject/${trial.subject}?tab=trial`, key = `trial:${id}`;
+  const draft = await loadDraft(key).catch(() => null);
+  if (!subject || !(draft || (await subjectState(subject)).trialUnlocked)) {
+    toast('This trial exam is still locked.', 'bad');
+    return location.replace(`#${back}`);
+  }
 
-  const qs = trial.questions;
+  const qs = trial.questions, lang = langOf({ subjectId: subject.optionId });
   const maxPts = qs.reduce((s, q) => s + q.points, 0);
-  const answers = qs.map(() => '');
-  const grades = qs.map(() => null); // { points, feedback }
-  let i = 0, startedAt = 0, timer = null, useTimer = !!trial.durationMinutes;
+  const limit = trial.durationMinutes || 0;
+  const guide = (q) => Math.max(1, Math.round((q.points / maxPts) * limit)); // minutes a task deserves by its points
 
-  const clock = h('div', { class: 'small muted', style: { fontVariantNumeric: 'tabular-nums' } });
-  root.append(h('div', { class: 'topbar' },
-    h('a', { class: 'iconbtn', href: back, 'aria-label': 'Quit' }, icon('close', 20)),
-    h('div', { class: 'grow' }, h('div', { style: { fontWeight: 650 } }, 'Probeprüfung'), h('div', { class: 'small muted' }, trial.title)),
-    clock));
-  const stage = h('div');
-  root.append(stage);
+  // used = exam time on the clock, ms = study time not yet in the log, at = task in view (qs.length = overview).
+  const fresh = () => ({ answers: qs.map(() => ''), grades: qs.map(() => null), at: 0, phase: 'write', used: 0, timed: !!limit, told: [], ms: 0, seen: Date.now(), done: [] });
+  const kept = draft?.answers?.length === qs.length;
+  let state = kept ? draft : fresh();
+  let timer = null, saver = null, clock = null, leaving = null;
 
-  const tick = () => {
-    const ms = Date.now() - startedAt;
-    if (useTimer) {
-      const left = trial.durationMinutes * 60000 - ms;
-      const m = Math.floor(Math.abs(left) / 60000), s = Math.floor((Math.abs(left) % 60000) / 1000);
-      clock.textContent = `${left < 0 ? '+' : ''}${m}:${String(s).padStart(2, '0')}`;
-      clock.style.color = left < 0 ? 'var(--bad)' : left < 300000 ? 'var(--warn)' : '';
-    } else {
-      clock.textContent = `${Math.floor(ms / 60000)} min`;
-    }
-  };
+  const clockSlot = h('div');
+  const line = h('div', { class: 'exam-line' }), alarm = h('div'), stage = h('div');
+  root.append(examHead('Trial exam', h('span', { lang }, trial.title), back, clockSlot), line, alarm, stage);
+
+  function begin() {
+    if (saver) return;
+    timer = activeTimer(state.ms);
+    saver = autosave(key, () => ({ ...state, ms: timer.ms(), used: clock ? clock.used() : state.used, seen: Date.now() }));
+    alarm.replaceChildren(saver.note);
+  }
+  const blank = (k) => !String(state.answers[k]).trim();
+  const answered = () => qs.filter((_, k) => !blank(k)).length;
 
   const openPdf = async (page) => {
     const f = await db.get('sources', `trial:${trial.id}`);
     if (!f) return toast('The original PDF is not stored.', 'bad');
-    const url = URL.createObjectURL(new Blob([f.blob], { type: 'application/pdf' })) // trial exams are PDFs: always open as one;
+    const url = URL.createObjectURL(new Blob([f.blob], { type: 'application/pdf' })); // trial exams are PDFs: always open as one
     window.open(page ? `${url}#page=${page}` : url, '_blank');
     setTimeout(() => URL.revokeObjectURL(url), 60000);
   };
 
+  /* ---------------- before the start, or coming back ---------------- */
   function intro() {
-    const tToggle = h('input', { type: 'checkbox', checked: useTimer, disabled: !trial.durationMinutes, onchange: (e) => { useTimer = e.target.checked; } });
+    const timed = h('input', { type: 'checkbox', class: 'switch', role: 'switch', checked: state.timed, onchange: (e) => { state.timed = e.target.checked; } });
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
-      h('h1', null, trial.title),
-      h('p', { class: 'muted' }, `${qs.length} tasks · ${maxPts} points${trial.durationMinutes ? ` · ${trial.durationMinutes} minutes` : ''}. Answer like in the real exam — on screen, or on paper and note the key points here. Afterwards you compare with model answers.`),
-      trial.durationMinutes ? h('label', { class: 'row', style: { cursor: 'pointer' } }, tToggle, `Exam timer (${trial.durationMinutes} min)`) : null,
-      trial.hasFile ? h('button', { class: 'btn', onclick: () => openPdf(0) }, 'Open original paper (for figures)') : null,
-      h('button', { class: 'btn primary block', onclick: () => { startedAt = Date.now(); tick(); timer = setInterval(tick, 1000); show(); } }, 'Start')));
+      h('h1', { lang }, trial.title),
+      h('p', { class: 'muted' }, `${qs.length} tasks · ${points(maxPts)}${limit ? ` · ${limit} minutes` : ''}`),
+      h('p', { class: 'muted' }, 'A Probeprüfung is made from a real past exam. Answer on screen, or on paper with the key points here. After handing in, you compare your answers with model answers.'),
+      h('p', { class: 'muted' }, `Everything you write is saved at once.${limit ? ' The clock runs on when you leave, like in the real exam.' : ''}`),
+      limit ? h('label', { class: 'exam-switch' }, h('span', { class: 'grow' }, `Exam clock, ${limit} minutes`), timed) : null,
+      trial.hasFile ? h('button', { class: 'btn block', onclick: () => openPdf(0) }, 'Open the original paper (for figures)') : null,
+      h('button', { class: 'btn primary block', onclick: () => { begin(); write(); saver.now(); } }, 'Start')));
   }
 
-  function show() {
-    const q = qs[i];
-    const input = q.type === 'mc'
-      ? h('div', { class: 'options' }, q.options.map((o, k) => h('button', { class: `option ${answers[i] === String(k) ? 'picked' : ''}`, onclick: (e) => {
-        answers[i] = String(k);
-        e.currentTarget.parentElement.querySelectorAll('.option').forEach((b) => b.classList.remove('picked'));
-        e.currentTarget.classList.add('picked');
-      } }, rich(o))))
-      : h('textarea', { class: 'input', placeholder: 'Your answer…', style: { minHeight: '180px' }, oninput: (e) => { answers[i] = e.target.value; } }, answers[i]);
-    stage.replaceChildren(h('div', { class: 'stack fade-in' },
-      qs.length <= 30 ? dots(qs.length, i, i) : h('div', { class: 'small muted' }, `${i + 1} / ${qs.length}`),
-      h('div', { class: 'row spread' }, h('div', { class: 'section-title', style: { margin: 0 } }, `Aufgabe ${q.number}`), h('span', { class: 'chip' }, `${q.points} P.`)),
-      q.context ? h('div', { class: 'card small', style: { whiteSpace: 'pre-wrap' } }, q.context) : null,
-      h('div', { style: { whiteSpace: 'pre-wrap', fontSize: '1.05rem', lineHeight: 1.6 } }, q.prompt),
-      trial.hasFile && q.page ? h('button', { class: 'btn ghost', style: { alignSelf: 'flex-start' }, onclick: () => openPdf(q.page) }, `Original, page ${q.page}`) : null,
-      input,
-      h('div', { class: 'btn-row' },
-        i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, 'Back') : null,
-        h('button', { class: 'btn primary', onclick: () => { if (++i < qs.length) show(); else review(); } }, i + 1 < qs.length ? 'Next' : 'Hand in'))));
-    window.scrollTo({ top: 0 });
+  function resume() {
+    // The clock ran on while Lumen was closed. After a night it would say nothing any more, so then it stood still.
+    const sameDay = dayKey(new Date(state.seen)) === dayKey();
+    if (sameDay) state.used += Date.now() - state.seen;
+    const left = limit - Math.floor(state.used / 60000);
+    const time = !state.timed ? '' : left > 0 ? ` ${left} minutes left${sameDay ? ', the clock ran on' : ''}.` : ' The time is over, but you can still finish.';
+    stage.replaceChildren(comeBack({
+      title: 'Your trial exam is waiting', where: state.at < qs.length ? `task ${qs[state.at].number}` : 'overview',
+      note: `${answered()} of ${qs.length} tasks answered, everything is saved.${time}`,
+      answered: answered(), onContinue: () => { begin(); write(); },
+      restart: 'Start over', warn: `Your ${answered()} answers are deleted.`,
+      onRestart: () => { state = { ...fresh(), ms: state.ms }; intro(); },
+    }));
   }
 
-  async function review() {
-    clearInterval(timer);
-    const ms = Date.now() - startedAt;
-    const settings = await getSettings();
-    qs.forEach((q, k) => { if (q.type === 'mc' && q.answer >= 0) grades[k] = { points: answers[k] === String(q.answer) ? q.points : 0, feedback: '' }; });
-    const painters = [];
+  /* ---------------- writing ---------------- */
+  function write() {
+    clock = examClock({ used: state.used, limit: state.timed ? limit : 0, told: state.told, where: () => `You are at task ${Math.min(state.at + 1, qs.length)} of ${qs.length}.` });
+    clockSlot.replaceChildren(clock.el);
+    alarm.append(clock.note);
+    show(state.at);
+  }
 
-    const total = h('div', { class: 'card hero center', style: { position: 'sticky', top: '.5rem', zIndex: 3 } });
-    const paintTotal = () => {
-      const graded = grades.filter(Boolean).length;
-      const pts = grades.reduce((s, g) => s + (g?.points || 0), 0);
-      total.replaceChildren(
-        h('div', { style: { fontSize: '1.6rem', fontWeight: 700 } }, `${pts} / ${maxPts} P.`),
-        h('div', { class: 'small muted' }, `${graded} of ${qs.length} graded${graded === qs.length ? ` · ${Math.round((pts / maxPts) * 100)}% · Note ≈ ${swissGrade(pts / maxPts)}` : ''}`));
-      saveBtn.disabled = graded < qs.length;
+  // Thinking and writing on paper leave the screen untouched: up to the guide time of a task counts as study time all the same.
+  function watchTask(q) {
+    const from = Date.now(), active = timer.ms();
+    return () => {
+      const extra = Math.min(Date.now() - from, (limit ? guide(q) : 5) * 60000) - (timer.ms() - active);
+      if (extra > 0) { const sum = timer.ms() + extra; timer.stop(); timer = activeTimer(sum); }
+      leaving = null;
     };
-    const saveBtn = h('button', { class: 'btn primary block', disabled: true, onclick: async () => {
-      const score = grades.reduce((s, g) => s + (g?.points || 0), 0);
-      trial.attempts = [...(trial.attempts || []), { at: Date.now(), ms, score, max: maxPts, perQuestion: grades.map((g) => g.points) }];
-      await saveTrial(trial);
-      await logActivity({ type: 'trial', ms, score, max: maxPts, subject: trial.subject, trialId: trial.id });
-      toast(`Saved · Note ≈ ${swissGrade(score / maxPts)}`, 'good');
-      go(back.slice(1));
-    } }, 'Save result');
+  }
+
+  const states = () => qs.map((_, k) => (blank(k) ? 'open' : 'ok'));
+  function show(at, fromOverview = false) {
+    leaving?.();
+    if (at !== state.at) { state.at = at; saver.now(); }
+    if (at >= qs.length) return showOverview();
+    clock.quiet();
+    const q = qs[at];
+    leaving = watchTask(q);
+    const paintLine = () => line.replaceChildren(pips(states(), at));
+    paintLine();
+    const next = h('button', { class: 'btn', onclick: () => show(fromOverview ? qs.length : at + 1) });
+    const paint = () => { next.textContent = blank(at) ? 'Skip for now' : 'Next'; next.classList.toggle('primary', !blank(at)); paintLine(); };
+    const options = q.type === 'mc' && h('div', { class: 'options', role: 'group', 'aria-label': 'Answers', lang }, q.options.map((o, k) => h('button', {
+      class: `option ${state.answers[at] === String(k) ? 'picked' : ''}`, 'aria-pressed': String(state.answers[at] === String(k)),
+      onclick: () => {
+        state.answers[at] = String(k);
+        options.childNodes.forEach((b, j) => { b.classList.toggle('picked', j === k); b.setAttribute('aria-pressed', String(j === k)); });
+        saver.now(); paint();
+      },
+    }, rich(o))));
+    const field = options || h('textarea', { class: 'input exam-text', 'aria-label': `Your answer to task ${q.number}`, placeholder: 'Your answer', lang,
+      oninput: (e) => { state.answers[at] = e.target.value; saver.soon(); paint(); } }, state.answers[at]);
+    stage.replaceChildren(h('div', { class: 'stack fade-in' },
+      h('div', { class: 'row spread' },
+        h('h2', { class: 'section-title exam-kicker exam-focus', tabindex: '-1' }, `Task ${q.number}`, h('span', { class: 'sr-only' }, `, ${at + 1} of ${qs.length}`)),
+        h('span', { class: 'small muted' }, points(q.points), limit ? ` · about ${guide(q)} min` : '')),
+      q.context ? h('div', { class: 'card exam-original', lang }, rich(q.context)) : null,
+      h('div', { class: 'exam-original exam-task', lang }, rich(q.prompt)),
+      trial.hasFile && q.page ? h('button', { class: 'btn ghost', onclick: () => openPdf(q.page) }, `Original paper, page ${q.page}`) : null,
+      field,
+      h('div', { class: 'btn-row' },
+        at > 0 && !fromOverview ? h('button', { class: 'btn', onclick: () => show(at - 1) }, 'Back') : null,
+        h('button', { class: 'btn', onclick: () => show(qs.length) }, 'Overview'), next)));
+    paint();
+    toTop(stage);
+  }
+
+  function showOverview() {
+    const now = states();
+    line.replaceChildren(pips(now));
+    stage.replaceChildren(overview(qs.map((q, k) => ({ name: q.number, text: q.prompt, lang, state: now[k] })), {
+      word: 'task', openNote: 'If you solved it on paper, note the key points here first.', onGo: (k) => show(k, true), onHandIn: handIn,
+    }));
+    toTop(stage);
+  }
+
+  async function handIn() {
+    leaving?.();
+    state.used = clock.used();
+    state.phase = 'correct';
+    if (!await saver.now()) { state.phase = 'write'; saver.note.scrollIntoView({ block: 'center' }); return; }
+    correct();
+  }
+
+  /* ---------------- the correction ---------------- */
+  async function correct() {
+    clock?.stop(); clock = null;
+    clockSlot.replaceChildren();
+    line.replaceChildren();
+    alarm.replaceChildren(saver.note);
+    const { grades } = state;
+    const settings = await getSettings();
+    qs.forEach((q, k) => { if (q.type === 'mc' && q.answer >= 0) grades[k] ||= { points: state.answers[k] === String(q.answer) ? q.points : 0, feedback: '' }; });
+    const sum = () => grades.reduce((s, g) => s + (g?.points || 0), 0);
+    const missing = () => grades.filter((g) => !g).length;
+    const changed = () => { saver.now(); paintTotal(); };
+
+    const total = h('div', { class: 'card hero center exam-total', role: 'status' });
+    const saveBtn = h('button', { class: 'btn primary block', onclick: () => finish() }, 'Save the result');
+    const zero = h('button', { class: 'btn block', onclick: () => {
+      grades.forEach((g, k) => { if (!g && blank(k)) grades[k] = { points: 0, feedback: '' }; });
+      cards.forEach((c) => c.paint()); changed();
+    } });
+    const paintTotal = () => {
+      const open = missing(), blanks = grades.filter((g, k) => !g && blank(k)).length;
+      total.replaceChildren(h('b', { class: 'exam-sum' }, `${sum()} of ${points(maxPts)}`),
+        h('div', { class: 'small muted' }, open ? `${qs.length - open} of ${qs.length} tasks graded` : `${Math.round((sum() / maxPts) * 100)}% · grade ≈ ${swissGrade(sum() / maxPts)}`));
+      saveBtn.disabled = open > 0;
+      saveBtn.textContent = open ? `${open} ${open === 1 ? 'task' : 'tasks'} still to grade` : 'Save the result';
+      zero.hidden = !blanks;
+      zero.textContent = blanks === 1 ? 'Give the blank task 0 points' : `Give the ${blanks} blank tasks 0 points`;
+    };
+
+    /** Asks Claude for one task. Returns false when it did not work. */
+    async function ask(k, say) {
+      say('Claude is grading…');
+      try { grades[k] = await gradeAnswer(subject.name, qs[k], state.answers[k]); say(''); return true; } catch (e) {
+        say(`Not graded: ${e.message} Give the points yourself or try again.`);
+        return false;
+      } finally { cards[k].paint(); changed(); }
+    }
 
     const cards = qs.map((q, k) => {
-      const gradeRow = h('div', { class: 'row wrap' });
-      const fb = h('div', { class: 'small muted' });
+      const row = h('div', { class: 'row wrap', role: 'group', 'aria-label': `Points for task ${q.number}` });
+      const fb = h('div', { class: 'small', role: 'status' });
+      const own = q.type === 'mc' ? (blank(k) ? '' : q.options[+state.answers[k]]) : state.answers[k];
+      const model = q.type === 'mc' && q.answer >= 0 ? q.options[q.answer] : q.solution;
       const paint = () => {
-        fb.textContent = grades[k]?.feedback || '';
-        const g = grades[k];
-        fb.textContent = g?.feedback || '';
-        gradeRow.replaceChildren(...[
-          ...[0, q.points / 2, q.points].filter((v, idx, a) => a.indexOf(v) === idx).map((v) => h('button', {
-            class: `pill ${g && g.points === v ? 'right' : ''}`,
-            onclick: () => { grades[k] = { points: v, feedback: g?.feedback || '' }; paint(); paintTotal(); },
-          }, v === 0 ? '0 P.' : v === q.points ? `${v} P. ✓` : `${v} P.`)),
-          q.type === 'open' && settings.apiKey ? h('button', { class: 'pill', onclick: async (e) => {
-            e.currentTarget.disabled = true; e.currentTarget.textContent = '…';
-            try { grades[k] = await gradeAnswer(subject.name, q, answers[k]); } catch (err) { toast(err.message, 'bad'); }
-            paint(); paintTotal();
-          } }, 'Claude grades') : null].filter(Boolean));
+        const g = grades[k], steps = [...new Set([0, ...(q.type === 'mc' ? [] : [q.points / 2]), q.points, ...(g ? [g.points] : [])])].sort((a, b) => a - b);
+        row.replaceChildren(...steps.map((v) => h('button', { class: `pill ${g?.points === v ? 'on' : ''}`, 'aria-pressed': String(g?.points === v), onclick: () => {
+          grades[k] = { points: v, feedback: g?.feedback || '' }; paint(); changed();
+        } }, points(v))));
+        if (q.type === 'open' && settings.apiKey) row.append(h('button', { class: 'pill', onclick: () => ask(k, (t) => { fb.textContent = t; }) }, 'Let Claude grade'));
+        fb.lang = g?.feedback ? 'de' : 'en';
+        if (g?.feedback) fb.textContent = g.feedback;
       };
       paint();
-      painters.push(paint);
-      return h('div', { class: 'card stack' },
-        h('div', { class: 'row spread' }, h('b', null, `Aufgabe ${q.number}`), h('span', { class: 'chip' }, `${q.points} P.`)),
-        h('div', { class: 'small', style: { whiteSpace: 'pre-wrap' } }, q.prompt),
-        h('div', { class: 'small' }, h('div', { class: 'section-title', style: { margin: '.4rem 0 .2rem' } }, 'Your answer'),
-          h('div', { style: { whiteSpace: 'pre-wrap' } }, q.type === 'mc' ? (answers[k] ? q.options[+answers[k]] : '—') : (answers[k] || '—'))),
-        h('div', { class: 'small' }, h('div', { class: 'section-title', style: { margin: '.4rem 0 .2rem', color: 'var(--good)' } }, 'Musterlösung (AI-written)'),
-          h('div', { style: { whiteSpace: 'pre-wrap' } }, q.type === 'mc' && q.answer >= 0 ? q.options[q.answer] : (q.solution || '—'))),
-        gradeRow, fb);
+      const part = (title, text, cls = '') => h('div', null, h('div', { class: `small ${cls || 'muted'}` }, title), h('div', { class: 'exam-original', lang: text ? lang : null }, text ? rich(text) : '–'));
+      return { paint, say: (t) => { fb.textContent = t; }, el: h('div', { class: 'card stack' },
+        h('div', { class: 'row spread' }, h('h2', null, `Task ${q.number}`), h('span', { class: 'small muted' }, points(q.points))),
+        h('div', { class: 'exam-original', lang }, rich(q.prompt)),
+        part('Your answer', own.trim()), part('Model answer (written by AI)', model, 'exam-model'),
+        row, fb) };
     });
 
-    const gradeAll = settings.apiKey ? h('button', { class: 'btn block', onclick: async (e) => {
-      const btn = e.currentTarget;
-      btn.disabled = true;
-      for (let k = 0; k < qs.length; k++) {
-        if (grades[k] || qs[k].type !== 'open') continue;
-        btn.textContent = `Grading ${k + 1} / ${qs.length}…`;
-        try { grades[k] = await gradeAnswer(subject.name, qs[k], answers[k]); } catch (err) { toast(err.message, 'bad'); break; }
-        painters[k](); paintTotal();
+    const all = settings.apiKey ? h('button', { class: 'btn block', onclick: async () => {
+      all.disabled = true;
+      const todo = qs.map((q, k) => k).filter((k) => !grades[k] && qs[k].type === 'open');
+      for (const [n, k] of todo.entries()) {
+        all.textContent = `Grading ${n + 1} of ${todo.length}…`;
+        if (!stage.isConnected || !await ask(k, cards[k].say)) break;
       }
-      btn.textContent = 'Done';
-    } }, 'Let Claude grade all open answers') : null;
+      all.disabled = false;
+      all.textContent = missing() ? 'Let Claude grade the open answers' : 'All graded';
+    } }, 'Let Claude grade the open answers') : null;
 
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
-      h('h1', null, 'Correction'),
-      h('p', { class: 'muted small' }, 'Compare each answer with the model answer and give yourself points — be as strict as an examiner.'),
-      total, gradeAll, ...cards, saveBtn));
+      h('h1', { class: 'exam-focus', tabindex: '-1' }, 'Correction'),
+      h('p', { class: 'muted' }, 'Compare each answer with the model answer and give yourself points, as strictly as an examiner would. You can stop at any time: your points are saved.'),
+      total, all, zero, cards.map((c) => c.el), saveBtn));
     paintTotal();
-    window.scrollTo({ top: 0 });
+    toTop(stage);
+
+    async function finish() {
+      const score = sum(), ms = state.finalMs ??= timer.ms();
+      saveBtn.disabled = true;
+      const base = { subject: trial.subject, trialId: trial.id };
+      const parts = {
+        attempt: async () => {
+          const now = await getTrial(id) || trial;
+          await saveTrial({ ...now, attempts: [...(now.attempts || []), { at: Date.now(), ms: state.used, score, max: maxPts, perQuestion: grades.map((g) => g.points) }] });
+        },
+        log: () => logActivity({ type: 'trial', ms: Math.min(ms, LOG_MAX), score, max: maxPts, ...base }),
+      };
+      for (let rest = ms - LOG_MAX, n = 1; rest > 0; rest -= LOG_MAX, n++) parts[`log${n}`] = () => logActivity({ type: 'trial', ms: Math.min(rest, LOG_MAX), ...base });
+      try {
+        for (const [name, run] of Object.entries(parts)) {
+          if (state.done.includes(name)) continue;
+          await run();
+          state.done.push(name);
+          await saver.now();
+        }
+        await saver.clear();
+      } catch (e) {
+        console.error(e);
+        toast('The result could not be saved on this device. Your points are still here: try again.', 'bad');
+        saveBtn.disabled = false;
+        return;
+      }
+      timer.stop(); saver = null;
+      toast(`Saved · grade ≈ ${swissGrade(score / maxPts)}`, 'good');
+      goBack(back);
+    }
   }
 
-  intro();
-  return () => clearInterval(timer);
+  if (kept && state.phase === 'correct') { begin(); correct(); } // handed in: no way back to the answers
+  else if (kept) resume();
+  else intro();
+
+  return () => {
+    leaving?.();
+    if (saver) {
+      state.used = clock ? clock.used() : state.used;
+      const ms = timer.ms();
+      if (ms > 20000 && !state.finalMs) {
+        for (let rest = ms; rest > 0; rest -= LOG_MAX) logActivity({ type: 'trial', ms: Math.min(rest, LOG_MAX), subject: trial.subject, trialId: trial.id }).catch(() => {});
+        timer.reset();
+      }
+      toast(state.phase === 'correct' ? 'Your points are saved' : 'Your trial exam is saved');
+      saver.now(); saver.stop(); timer.stop();
+    }
+    clock?.stop();
+  };
 }

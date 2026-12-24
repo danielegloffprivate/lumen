@@ -1,11 +1,11 @@
 -- Lumen sync: run this once in your Supabase project (SQL Editor → New query → paste → Run).
--- It creates one table for all synced data and a private file bucket for your PDFs,
+-- It creates one table for all synced data and a private file bucket for your PDFs and pictures,
 -- both protected so that every account only ever sees its own data.
 
 -- 1) Synced records ---------------------------------------------------------
 create table if not exists public.records (
   user_id        uuid        not null default auth.uid() references auth.users (id) on delete cascade,
-  store          text        not null,          -- topics, blocks, progress, activity, trials, sources, kv
+  store          text        not null,          -- topics, blocks, progress, activity, trials, sources, media, kv
   id             text        not null,          -- the record's key inside the app
   data           jsonb,                         -- the record (null when deleted)
   deleted        boolean     not null default false,

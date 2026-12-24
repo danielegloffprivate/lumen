@@ -15,22 +15,33 @@ const loadSdk = () => (sdkPromise ||= import(SDK_URL).then((m) => m.default || m
 async function client(task = 'main') {
   const { apiKey, model: main, smallModel } = await getSettings();
   const model = task === 'small' && smallModel ? smallModel : main;
-  if (!apiKey) throw new Error('Add your Anthropic API key in Settings first (or use the free “Import pack” route).');
-  if (!navigator.onLine) throw new Error('You are offline. Generating new blocks needs an internet connection.');
+  if (!apiKey) throw new Error('This needs a Claude API key. Add it in Settings, or use a free Claude chat instead.');
+  if (!navigator.onLine) throw new Error('You are offline. Claude needs a connection.');
   let Anthropic;
-  try { Anthropic = await loadSdk(); } catch { sdkPromise = null; throw new Error('Could not load the Anthropic SDK. Check your connection.'); }
+  try { Anthropic = await loadSdk(); } catch { sdkPromise = null; throw new Error('The connection broke off. Try again.'); }
   return { Anthropic, c: new Anthropic({ apiKey, dangerouslyAllowBrowser: true }), model };
 }
 
-function friendly(e, Anthropic) {
-  if (!Anthropic || !(e instanceof Error)) return e;
-  if (e instanceof Anthropic.AuthenticationError) return new Error('Your API key was rejected. Check it in Settings.');
-  if (e instanceof Anthropic.PermissionDeniedError) return new Error('Your API key is not allowed to do this (permission denied).');
-  if (e instanceof Anthropic.RateLimitError) return new Error('Rate limit reached. Wait a minute and try again.');
-  if (e instanceof Anthropic.BadRequestError) return new Error(`The API rejected the request: ${e.message}`);
-  if (e instanceof Anthropic.APIUserAbortError) return new Error('Cancelled.');
-  if (e instanceof Anthropic.APIConnectionError) return new Error('Network problem while talking to Claude.');
-  return e;
+/** An error in words that say what to do. Also takes errors from other places (network, files); the original stays in .cause. */
+export function friendlyError(e, Anthropic = null) {
+  if (e?.friendly) return e;
+  const raw = String(e?.message ?? e ?? '');
+  const say = (text) => Object.assign(new Error(text, { cause: e }), { friendly: true });
+  const is = (kind) => !!Anthropic?.[kind] && e instanceof Anthropic[kind];
+  if (is('APIUserAbortError') || e?.name === 'AbortError') return say('Cancelled.');
+  if (is('AuthenticationError') || e?.status === 401) return say('Claude did not accept your API key. Check it in Settings.');
+  if (is('PermissionDeniedError') || e?.status === 403) return say('Your API key is not allowed to use this model. Choose another one in Settings.');
+  if (/credit balance|billing|spend limit/i.test(raw)) return say('Your Anthropic account has no credit left. Top it up at console.anthropic.com, then try again.');
+  if (is('RateLimitError') || e?.status === 429) return say('Too many requests in a short time. Wait a minute and try again.');
+  if (e?.status === 413 || /prompt is too long|too large|maximum.*tokens/i.test(raw)) return say('This is too much material at once. Use one chapter instead of the whole book.');
+  if (e?.status >= 500 || /overloaded/i.test(raw)) return say('Claude is overloaded right now. Try again in a few minutes.');
+  if (is('APIConnectionError') || /failed to fetch|networkerror|load failed|network request/i.test(raw)) {
+    return say(navigator.onLine ? 'The connection to Claude broke off. Try again.' : 'You are offline. Try again when you are connected.');
+  }
+  if (is('BadRequestError') || e?.status === 400) return say('Claude could not work with this material. Try a smaller part of it, or paste the text.');
+  if (e instanceof SyntaxError || /JSON/.test(raw)) return say('The answer was not complete. Try again.');
+  if (e instanceof TypeError || e instanceof ReferenceError || !raw) return say('Something went wrong in Lumen. Your material is still here, try again.');
+  return e instanceof Error ? e : new Error(raw);
 }
 
 function stream(c, model, params, signal) {
@@ -53,11 +64,11 @@ export async function generateJSON({ system, content, schema, effort = 'medium',
       messages: [{ role: 'user', content }],
       output_config: { effort, format: { type: 'json_schema', schema } },
     }, signal).finalMessage();
-  } catch (e) { throw friendly(e, Anthropic); }
+  } catch (e) { throw friendlyError(e, Anthropic); }
   recordUsage(msg.model || model, msg.usage, label);
   if (msg.stop_reason === 'refusal') throw new Error('Claude declined to process this material.');
-  if (msg.stop_reason === 'max_tokens') throw new Error('The answer was too long and got cut off.');
-  try { return { data: JSON.parse(textOf(msg)), usage: msg.usage }; } catch { throw new Error('Claude returned malformed JSON.'); }
+  if (msg.stop_reason === 'max_tokens') throw new Error('The answer was too long and was cut off. Try with less material at once.');
+  try { return { data: JSON.parse(textOf(msg)), usage: msg.usage }; } catch { throw new Error('Claude’s answer was not complete. Try again.'); }
 }
 
 /** Get the readable text of a web page. Tries the browser first, then Claude's web-fetch tool. */
@@ -74,7 +85,7 @@ export async function fetchUrlText(url, { signal, onStep } = {}) {
     }
   } catch { /* usually CORS — fall through to Claude */ }
 
-  onStep?.('Page blocks direct access — asking Claude to fetch it…');
+  onStep?.('The page cannot be read directly. Claude fetches it…');
   const { Anthropic, c, model } = await client();
   const messages = [{ role: 'user', content: `Fetch ${url} and reply with the page title on the first line, then the complete main text of the page (the article/transcript itself, verbatim, without menus, ads or comments). Plain text only.` }];
   const tools = [{ type: 'web_fetch_20260318', name: 'web_fetch', max_uses: 3 }];
@@ -85,12 +96,12 @@ export async function fetchUrlText(url, { signal, onStep } = {}) {
       if (msg.stop_reason === 'pause_turn') { messages.push({ role: 'assistant', content: msg.content }); continue; }
       if (msg.stop_reason === 'refusal') throw new Error('Claude declined to fetch this page.');
       const out = textOf(msg).trim();
-      if (out.length < 200) throw new Error('Could not read that page. Copy its text and use “Paste text” instead.');
+      if (out.length < 200) throw new Error('This page could not be read. Copy its text and add it with “Paste text”.');
       const [first, ...rest] = out.split('\n');
       return { title: first.replace(/^#+\s*/, '').slice(0, 140), text: rest.join('\n').trim() };
     }
-    throw new Error('Fetching the page took too long.');
-  } catch (e) { throw friendly(e, Anthropic); }
+    throw new Error('Reading the page took too long. Copy its text and add it with “Paste text”.');
+  } catch (e) { throw friendlyError(e, Anthropic); }
 }
 
 /**
@@ -138,7 +149,7 @@ Reply with ONLY this JSON, no other text: {"sources":[{"url":"…","title":"…"
       answer = textOf(msg);
       break;
     }
-  } catch (e) { throw friendly(e, Anthropic); }
+  } catch (e) { throw friendlyError(e, Anthropic); }
   let picks = [];
   try { picks = JSON.parse(answer.slice(answer.indexOf('{'), answer.lastIndexOf('}') + 1)).sources || []; } catch { /* use what was fetched */ }
   const norm = (u) => String(u || '').replace(/[#?].*$/, '').replace(/\/$/, '');
@@ -151,7 +162,7 @@ Reply with ONLY this JSON, no other text: {"sources":[{"url":"…","title":"…"
     out.push({ ...page, title: p.title || page.title, why: p.why || '' });
   }
   if (!out.length) out.push(...[...fetched.values()].slice(0, 2).map((f) => ({ ...f, why: '' })));
-  if (!out.length) throw new Error('No usable source found for this Lernziel.');
+  if (!out.length) throw new Error('Claude found no good source for this Lernziel. Try again, or add your own material.');
   return out;
 }
 
@@ -161,5 +172,5 @@ export async function testKey() {
   try {
     await c.messages.create({ model, max_tokens: 16, messages: [{ role: 'user', content: 'Reply with OK.' }], output_config: { effort: 'low' } });
     return true;
-  } catch (e) { throw friendly(e, Anthropic); }
+  } catch (e) { throw friendlyError(e, Anthropic); }
 }

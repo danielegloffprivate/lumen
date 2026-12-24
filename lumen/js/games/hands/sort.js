@@ -1,10 +1,10 @@
 // Sort the cards: one card at a time lies on a small pile. Tap a box (or drag the card there) and it flies in; at the end the boxes open.
-import { exercise, h, rich, shuffle, vibrate } from './kit.js';
+import { exercise, h, rich, shuffle, vibrate, feedbackBox, langFor, wayOut } from './kit.js';
 import { calm } from '../../core/motion.js';
 
 /* ---- shared with timeline.js ---- */
 /** Texts of the task: right language for the hyphens, and no word ever leaves its tile */
-export const words = (option) => ({ lang: { englisch: 'en', franzoesisch: 'fr' }[option] || 'de', style: { hyphens: 'auto', webkitHyphens: 'auto', overflowWrap: 'anywhere', minWidth: 0 } });
+export const words = (option) => ({ lang: langFor(option), style: { hyphens: 'auto', webkitHyphens: 'auto', overflowWrap: 'anywhere', minWidth: 0 } });
 export const longest = (list) => Math.max(...list.map((t) => (/\$/.test(t) ? 99 : Math.max(...t.split(/[\s–-]+/).map((w) => w.length)))));
 /** All cards in one grid cell, only one visible: the pile keeps its size, whatever the card says. */
 export const pile = (cards) => h('div', { style: { display: 'grid' } }, cards.map((c) => { c.style.gridArea = '1 / 1'; c.style.visibility = 'hidden'; return c; }));
@@ -46,18 +46,22 @@ export default exercise({
     const text = words(ctx.option), cards = shuffle(t.cards.map(([s, box, hint]) => ({ s, box, hint, tries: 0 })));
     const two = t.boxes.length !== 3 && longest(t.boxes) <= 13; // long names get the whole width
     let at = 0, slips = 0;
-    const els = cards.map((c) => h('div', { class: 'card', style: { position: 'relative', margin: 0, display: 'grid', placeItems: 'center', minHeight: '6rem', textAlign: 'center', fontSize: '1.15rem', lineHeight: 1.4, background: 'var(--card-2)' } }, h('div', text, rich(c.s))));
+    const els = cards.map((c) => h('div', { class: 'card', style: { position: 'relative', margin: 0, display: 'grid', placeItems: 'center', minHeight: '6rem', textAlign: 'center', fontSize: 'var(--t-l)', lineHeight: 1.4, background: 'var(--card-2)' } }, h('div', text, rich(c.s))));
     const under = [8, 4].map((d) => h('div', { 'aria-hidden': 'true', style: { gridArea: '1 / 1', background: 'var(--card)', boxShadow: 'var(--lift-s)', transform: `translateY(${d}px) scaleX(${1 - d / 160})` } }));
     const heap = pile(els); heap.prepend(...under); heap.setAttribute('aria-live', 'polite');
     // question and hints stand right between card and boxes, so nobody has to scroll for them
     const note = h('div', { class: 'small', 'aria-live': 'polite', style: { margin: '1rem 0 .5rem', minHeight: '1.6em' } });
-    const say = (s, warn) => { note.style.color = warn ? 'var(--warn)' : 'var(--muted)'; note.replaceChildren(rich(s)); };
+    const say = (s) => note.replaceChildren(h('span', { class: 'muted' }, rich(s)));
     const boxes = t.boxes.map((b, i) => {
       const inside = h('span', { 'aria-hidden': 'true', style: { display: 'flex', gap: '4px', height: '6px', marginTop: '.55rem' } });
       const el = h('button', { class: 'option', 'data-box': i, style: { marginTop: 0 }, onclick: () => choose(i) }, h('b', { ...text, style: { ...text.style, display: 'block' } }, rich(b)), inside);
       return { el, inside };
     });
-    const show = h('button', { class: 'btn ghost block', onclick: () => { const c = cards[at]; slips += 2; c.tries++; ctx.slip(); put(); if (at < cards.length) say(`«${c.s}» belongs in «${t.boxes[c.box]}». ${c.hint}`); } }, 'Show me the box');
+    const show = wayOut('Show me the box', () => {
+      const c = cards[at];
+      slips += 2; c.tries++; ctx.slip(); put();
+      if (at < cards.length) note.replaceChildren(feedbackBox(null, `«${c.s}» belongs in «${t.boxes[c.box]}»`.replace(/[*$]/g, ''), '', c.hint, text.lang));
+    });
     els.forEach((el) => drag(el, (x) => x.closest('[data-box]:not(:disabled)'), (x) => choose(+x.dataset.box)));
 
     function choose(i) {
@@ -68,7 +72,7 @@ export default exercise({
       boxes[i].el.disabled = true; boxes[i].el.classList.add('wrong');
       if (!calm()) els[at].animate([0, -7, 6, -3, 0].map((x) => ({ transform: `translateX(${x}px)` })), { duration: 240 });
       if (++slips === 1) vibrate(25); else ctx.slip(); // one miss is free
-      say(`Not in there. ${c.hint}`, true);
+      note.replaceChildren(feedbackBox(false, 'Not in there', '', c.hint, text.lang));
     }
     function put() {
       const { box } = cards[at];

@@ -8,7 +8,8 @@
 //   missing  — nothing in your material teaches it yet.
 // It is mastered when it is covered and every block that covers it is complete (block exam passed).
 // The trial exam unlocks when ALL Lernziele of the subject are mastered.
-import { getMatura, getTopics, progressMap, getCoverage, blockDone } from '../core/store.js';
+import { getMatura, getTopics, progressMap, getCoverage, blockDone, needsSecure } from '../core/store.js';
+import { getGame } from '../core/registry.js';
 import { db, onAnyChange } from '../core/db.js';
 import { s, arr } from '../core/schema.js';
 import { subjectsFor, lernzieleFor, DEFAULT_CONFIG } from '../data/matura.js';
@@ -18,47 +19,90 @@ export async function loadMatura() {
   return { config, subjects: subjectsFor(config) };
 }
 
-// All visible topics and their blocks, read once and shared by all 12 subjects and screens.
-// Kept until anything in the database changes (locally or by sync).
-let snap = null;
-export const invalidateSnapshot = () => { snap = null; };
-onAnyChange(invalidateSnapshot);
-async function snapshot() {
-  if (snap) return snap;
-  const data = (async () => {
-    const topics = await getTopics();
-    const lists = await Promise.all(topics.map((t) => db.byIndex('blocks', 'topicId', t.id))); // hidden topics' blocks aren't read
-    const byTopic = new Map(topics.map((t, i) => [t.id, lists[i].sort((a, b) => a.order - b.order)]));
-    return { topics, byTopic };
-  })();
-  snap = data;
-  data.catch(() => { if (snap === data) snap = null; });
-  return data;
+/* ---- What a block can offer ----
+   An imported pack can bring a block without scenes or without exam questions. What isn't there counts as done,
+   so it never stops the Mega Story. */
+export const hasStory = (lb) => (lb?.story?.scenes?.length || 0) > 0;
+export const hasExam = (lb) => ['exam', 'quiz', 'facts'].some((k) => lb?.[k]?.length) || needsSecure(lb);
+export const isEmpty = (lb) => !hasStory(lb) && !hasExam(lb);
+const drills = new WeakMap(); // asking the exercise trainer is slow: it builds a set of exercises to find out
+export function canDrill(lb) {
+  if (!needsSecure(lb)) return false;
+  if (!drills.has(lb)) { const g = getGame('drill'); drills.set(lb, !g || g.available(lb)); }
+  return drills.get(lb);
 }
-/** Blocks of one topic from the shared snapshot (sorted), or null if the topic isn't visible. */
-export async function topicBlocks(topicId) { return (await snapshot()).byTopic.get(topicId) || null; }
+/** Is the block complete? As blockDone, but parts the block doesn't have count as done. */
+export function complete(p, lb) {
+  if (blockDone(p, lb)) return true;
+  if (!p || isEmpty(lb)) return false;
+  const exam = p.examPassed || (!hasExam(lb) && p.storyDone);
+  return exam && (!needsSecure(lb) || !!p.mathSecure || !canDrill(lb));
+}
 
-export async function subjectBlocks(slot) {
-  const { topics: all, byTopic } = await snapshot();
-  const topics = all.filter((t) => t.subjectId === slot);
-  const blocks = topics.flatMap((t) => byTopic.get(t.id) || []);
+/* ---- All visible topics and their blocks, read once and shared by all 12 subjects and screens ----
+   Kept until topics, blocks or the switches change (locally or by sync). db.js tells what was
+   written; an answer or a log entry then costs nothing. Without that it is dropped after every write. */
+let topicsP = null;
+let lists = new Map(); // topic id → promise of its blocks, sorted
+export const invalidateSnapshot = () => { topicsP = null; lists = new Map(); };
+const topicOfReady = (id) => String(id).replace(/-\d+$/, ''); // rm-physik-physik-01-1 → rm-physik-physik-01
+// changes = [{ store, key }], key null = the whole store.
+function forgetChanged(changes) {
+  if (!Array.isArray(changes)) return invalidateSnapshot();
+  for (const { store, key } of changes) {
+    if (store === 'topics' || (store === 'kv' && (key == null || key === 'aiSources' || key === 'matura'))) topicsP = null;
+    if (store !== 'blocks') continue;
+    if (String(key).startsWith('rm-')) lists.delete(topicOfReady(key)); else lists = new Map();
+  }
+  return undefined;
+}
+onAnyChange(forgetChanged);
+const remember = (p, forget) => { p.catch(forget); return p; };
+function visibleTopics() {
+  if (!topicsP) { const p = topicsP = getTopics(); remember(p, () => { if (topicsP === p) topicsP = null; }); }
+  return topicsP;
+}
+function blocksOf(topicId) {
+  if (!lists.has(topicId)) {
+    const p = db.byIndex('blocks', 'topicId', topicId).then((l) => l.sort((a, b) => a.order - b.order));
+    lists.set(topicId, p);
+    remember(p, () => { if (lists.get(topicId) === p) lists.delete(topicId); });
+  }
+  return lists.get(topicId);
+}
+/** Blocks of one topic (sorted), or null if the topic isn't visible. */
+export async function topicBlocks(topicId) {
+  return (await visibleTopics()).some((t) => t.id === topicId) ? blocksOf(topicId) : null;
+}
+
+/** Made for another choice of this subject (you switched, say, from Physik to Wirtschaft): kept, but not shown until you switch back. */
+export const otherChoice = (t, optionId) => !!optionId && !!t.found?.option && t.found.option !== optionId;
+
+/** The visible topics of a subject slot and their blocks; with `optionId` only what belongs to that choice. */
+export async function subjectBlocks(slot, optionId = null) {
+  const topics = (await visibleTopics()).filter((t) => t.subjectId === slot && !otherChoice(t, optionId));
+  const blocks = (await Promise.all(topics.map((t) => blocksOf(t.id)))).flat();
   return { topics, blocks };
 }
 
 /** Full state of one subject. `prog` (progress map) can be passed in to avoid re-reading it. */
 export async function subjectState(subject, prog) {
   const [syllabus, { topics, blocks }, coverage, progress] = await Promise.all([
-    lernzieleFor(subject), subjectBlocks(subject.slot), getCoverage(subject.slot), prog || progressMap(),
+    lernzieleFor(subject), subjectBlocks(subject.slot, subject.optionId), getCoverage(subject.slot), prog || progressMap(),
   ]);
   const blockIds = new Set(blocks.map((b) => b.id));
   const byId = new Map(blocks.map((b) => [b.id, b]));
-  const done = (id) => blockDone(progress.get(id), byId.get(id));
+  const done = (id) => complete(progress.get(id), byId.get(id));
+  const byLz = new Map(); // Lernziel → the blocks tagged with it; an empty block teaches nothing
+  for (const b of blocks) if (!isEmpty(b)) for (const lz of b.lernziele || []) byLz.set(lz, [...(byLz.get(lz) || []), b.id]);
+  // What you marked yourself belongs to the choice it was marked for (languages share their Lernziele).
+  const manualMarks = coverage.option && coverage.option !== subject.optionId ? {} : coverage.manual;
 
   const items = syllabus.lernziele.map((lz) => {
-    const tagged = blocks.filter((b) => (b.lernziele || []).includes(lz.id)).map((b) => b.id);
+    const tagged = byLz.get(lz.id) || [];
     const checked = coverage.results[lz.id];
     const checkedBlocks = (checked?.blocks || []).filter((id) => blockIds.has(id));
-    const manual = !!coverage.manual[lz.id];
+    const manual = !!manualMarks[lz.id];
     let status = 'missing';
     let covering = [];
     if (tagged.length || (checked?.status === 'covered' && checkedBlocks.length)) {

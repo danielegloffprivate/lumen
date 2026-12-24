@@ -34,12 +34,12 @@ export const DEMO_MATH_PACK = {
           scenes: [
             {
               heading: 'Die Normalform',
-              narration: ['„Erst Ordnung schaffen“, sagt die Ingenieurin. Jede Gleichung kommt in die Form $ax^2 + bx + c = 0$.', 'Bei $2x^2 - 3x + 1 = 0$ ist $a = 2$, $b = -3$, $c = 1$. **Das Vorzeichen gehört dazu.**'],
+              narration: ['«Erst Ordnung schaffen», sagt die Ingenieurin. Jede Gleichung kommt in die Form $ax^2 + bx + c = 0$.', 'Bei $2x^2 - 3x + 1 = 0$ ist $a = 2$, $b = -3$, $c = 1$. **Das Vorzeichen gehört dazu.**'],
               challenge: { prompt: 'In $3x^2 - 5x + 2 = 0$: Wie gross ist $b$?', options: ['$3$', '$-5$', '$2$', '$5$'], answer: 1, explain: 'b ist der Faktor vor $x$, mit Vorzeichen: $b = -5$.' },
             },
             {
               heading: 'Die Diskriminante',
-              narration: ['„Bevor wir rechnen: Gibt es überhaupt Lösungen?“ Dafür gibt es $D = b^2 - 4ac$.', 'Beispiel $x^2 + 4x + 3 = 0$: $D = 4^2 - 4 \\cdot 1 \\cdot 3 = 16 - 12 = 4$. Positiv — also zwei Lösungen.'],
+              narration: ['«Bevor wir rechnen: Gibt es überhaupt Lösungen?» Dafür gibt es $D = b^2 - 4ac$.', 'Beispiel $x^2 + 4x + 3 = 0$: $D = 4^2 - 4 \\cdot 1 \\cdot 3 = 16 - 12 = 4$. Positiv — also zwei Lösungen.'],
               challenge: { prompt: 'Berechne $D$ für $x^2 - 2x - 8 = 0$.', options: [], answer: -1, explain: '$D = (-2)^2 - 4 \\cdot 1 \\cdot (-8) = 4 + 32 = 36$.', exercise: { kind: 'number', exprs: ['36'], vars: [] } },
             },
             {
@@ -49,7 +49,7 @@ export const DEMO_MATH_PACK = {
             },
             {
               heading: 'Wenn D negativ ist',
-              narration: ['Beim letzten Entwurf rechnet die Ingenieurin $D$ und erhält eine negative Zahl.', '„Dann trifft der Strahl diese Höhe nie“, sagt sie. Aus einer negativen Zahl kann man keine reelle Wurzel ziehen — **keine Lösung**.'],
+              narration: ['Beim letzten Entwurf rechnet die Ingenieurin $D$ und erhält eine negative Zahl.', '«Dann trifft der Strahl diese Höhe nie», sagt sie. Aus einer negativen Zahl kann man keine reelle Wurzel ziehen — **keine Lösung**.'],
               challenge: { prompt: 'Wie viele reelle Lösungen hat $x^2 + 2x + 5 = 0$?', options: ['$0$', '$1$', '$2$'], answer: 0, explain: '$D = 4 - 20 = -16 < 0$: keine reelle Lösung.' },
             },
           ],
@@ -57,7 +57,7 @@ export const DEMO_MATH_PACK = {
         },
         terms: [
           { term: 'Diskriminante', definition: '$D = b^2 - 4ac$, entscheidet über die Anzahl reeller Lösungen.' },
-          { term: 'Lösungsformel', definition: '$x_{1,2} = \\frac{-b \\pm \\sqrt{D}}{2a}$ („Mitternachtsformel“).' },
+          { term: 'Lösungsformel', definition: '$x_{1,2} = \\frac{-b \\pm \\sqrt{D}}{2a}$ («Mitternachtsformel»).' },
           { term: 'Normalform', definition: 'Die Form $ax^2 + bx + c = 0$ mit $a \\neq 0$.' },
           { term: 'Doppellösung', definition: 'Bei $D = 0$ fallen beide Lösungen zusammen: $x = -\\frac{b}{2a}$.' },
           { term: 'Probe', definition: 'Lösung in die Gleichung einsetzen und prüfen, ob $0$ herauskommt.' },
@@ -165,7 +165,7 @@ export const DEMO_MATH_PACK = {
           scenes: [
             {
               heading: 'Summe und Produkt',
-              narration: ['Auf dem Schloss steht $x^2 - 5x + 6$. Die Kuratorin flüstert: „Suche zwei Zahlen mit **Summe 5** und **Produkt 6**.“', 'Das sind $2$ und $3$: also $x^2 - 5x + 6 = (x - 2)(x - 3)$.'],
+              narration: ['Auf dem Schloss steht $x^2 - 5x + 6$. Die Kuratorin flüstert: «Suche zwei Zahlen mit **Summe 5** und **Produkt 6**.»', 'Das sind $2$ und $3$: also $x^2 - 5x + 6 = (x - 2)(x - 3)$.'],
               challenge: { prompt: 'Zerlege $x^2 - 7x + 10 = (x - u)(x - v)$. Gib $u$ und $v$ an (getrennt mit ;).', options: [], answer: -1, explain: 'Summe 7, Produkt 10: $2$ und $5$.', exercise: { kind: 'set', exprs: ['2', '5'], vars: [] } },
             },
             {
@@ -175,7 +175,7 @@ export const DEMO_MATH_PACK = {
             },
             {
               heading: 'Offen!',
-              narration: ['Das Schloss klickt. „Vieta spart dir die ganze Formel“, sagt die Kuratorin, „wenn die Zahlen schön sind.“'],
+              narration: ['Das Schloss klickt. «Vieta spart dir die ganze Formel», sagt die Kuratorin, «wenn die Zahlen schön sind.»'],
               challenge: { prompt: 'Was gilt nach Vieta für $x^2 + bx + c = 0$?', options: ['$x_1 + x_2 = b$', '$x_1 \\cdot x_2 = c$', '$x_1 \\cdot x_2 = -c$', '$x_1 - x_2 = b$'], answer: 1, explain: '$x_1 x_2 = c$ und $x_1 + x_2 = -b$.' },
             },
           ],

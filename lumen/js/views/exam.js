@@ -1,183 +1,211 @@
-// Exams: one per learning block (unlocked after its story), and one for the whole topic
-// (unlocked when every block is complete). No hints during the exam; full review after.
-import { icon } from '../core/icons.js';
-import { h, dots, rich, scoreRing, shuffle, sample, shuffleOptions, toast } from '../core/ui.js';
-import { getBlock, getBlocks, getTopic, getSettings, getProgress, updateProgress, logActivity } from '../core/store.js';
-import { go, query } from '../core/router.js';
-import { stepDone, setReplay, getReplay } from '../matura/mega.js';
-import { takeLead } from './common.js';
-import { skipButton } from './mega.js';
-import { instantiate, usableTemplates, answerText } from '../math/templates.js';
-import { checkAnswer } from '../math/expr.js';
+// Exams: one per learning block (unlocked after its story), and one for the whole topic (unlocked when every
+// block is complete). No hints during the exam, everything explained after it.
+// Every answer is saved at once (draft 'exam:<kind>:<id>'), so an exam goes on at the same question after a closed app.
+// Handing in is saved too, before anything is shown: there is no way back into an exam whose result you have seen.
+import { h, rich, toast } from '../core/ui.js';
+import { getBlock, getBlocks, getTopic, getSettings, logActivity } from '../core/store.js';
+import { goBack, query } from '../core/router.js';
+import { openStep } from '../matura/mega.js';
+import { takeLead, megaLink } from './common.js';
 import { mathInput } from '../math/input.js';
-import { tex } from '../math/render.js';
-import { recordAnswers, keyFor } from '../core/memory.js';
+import { activeTimer } from '../core/active-time.js';
+import { autosave } from '../core/autosave.js';
+import { loadDraft } from '../core/drafts.js';
+import { langOf, blockQuestions, topicQuestions, look, needed } from './exam-core.js';
+import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
+import { examResult } from './exam-result.js';
 
-// Turn every kind of block material into uniform questions: multiple choice, or (math) a fresh exercise to solve.
-function questionsFrom(lb, { exam = Infinity, quiz = 0, facts = 0, cloze = 0, gen = 0 } = {}) {
-  const out = [];
-  const tag = (q) => ({ ...q, from: lb.title, blockId: lb.id });
-  const templates = usableTemplates(lb);
-  for (let k = 0; k < gen && templates.length; k++) {
-    const ex = instantiate(templates[k % templates.length]);
-    if (ex) out.push(tag({ prompt: ex.text, exercise: ex, fixed: true, explain: ex.steps.join(' ') }));
-  }
-  sample(lb.exam, exam).forEach((q) => out.push(tag({ prompt: q.question, options: q.options, answer: q.answer, explain: q.explain, key: keyFor('x', q.question) })));
-  sample(lb.quiz, quiz).forEach((q) => out.push(tag({ prompt: q.question, options: q.options, answer: q.answer, explain: q.explain, key: keyFor('q', q.question) })));
-  sample(lb.facts, facts).forEach((f) => out.push(tag({ prompt: `True or false: ${f.statement}`, options: ['True', 'False'], answer: f.isTrue ? 0 : 1, explain: f.explain, fixed: true, key: keyFor('f', f.statement) })));
-  const pool = [...new Set([...lb.cloze.map((c) => c.answer), ...lb.terms.map((t) => t.term)])];
-  sample(lb.cloze, cloze).forEach((c) => {
-    const distract = sample(pool.filter((x) => x.toLowerCase() !== c.answer.toLowerCase()), 3);
-    if (distract.length < 2) return;
-    out.push(tag({ prompt: `Fill the gap: ${c.sentence}`, options: [c.answer, ...distract], answer: 0, explain: c.hint, key: keyFor('c', c.sentence) }));
-  });
-  return out;
-}
+const gone = (text) => { toast(text, 'bad'); location.replace('#/'); };
 
 export default async function examView(root, { kind, id }) {
-  const settings = await getSettings();
-  const pass = settings.passMark || 0.8;
-  let title, questions, progressId, back, topicId;
-  let startedAt = Date.now();
+  const isBlock = kind === 'lb', key = `exam:${kind}:${id}`;
+  const [settings, block] = await Promise.all([getSettings(), isBlock ? getBlock(id) : null]);
+  const topic = await getTopic(isBlock ? block?.topicId : id);
+  if (isBlock ? !block : !topic) return gone(isBlock ? 'This block no longer exists.' : 'This topic no longer exists.');
+  const mega = query().get('mega') === '1'; // started from Mega Story: return there
+  const back = isBlock ? `/lb/${id}` : `/topic/${id}`;
+  const title = (block || topic).title, lang = langOf(topic), pass = settings.passMark;
+  const draw = async () => (isBlock ? blockQuestions(block, lang) : topicQuestions(await getBlocks(id), lang));
 
-  if (kind === 'lb') {
-    const lb = await getBlock(id);
-    if (!lb) return go('/');
-    title = `${lb.title}`;
-    questions = shuffle(questionsFrom(lb, { exam: 10, quiz: 2, facts: 2, cloze: 2, gen: 4 }));
-    progressId = id; back = `#/lb/${id}`; topicId = lb.topicId;
-  } else {
-    const topic = await getTopic(id);
-    if (!topic) return go('/');
-    const blocks = await getBlocks(id);
-    const per = Math.max(2, Math.ceil(30 / blocks.length));
-    title = `${topic.title}`;
-    questions = shuffle(blocks.flatMap((b) => questionsFrom(b, { exam: per - 1, facts: 1, gen: 1 }))).slice(0, 40);
-    progressId = `topic:${id}`; back = `#/topic/${id}`; topicId = id;
-  }
-  if (!questions.length) {
-    root.append(h('div', { class: 'card' }, h('p', null, 'This block has no exam questions.'), h('a', { class: 'btn', href: back }, 'Back')));
+  // What the draft holds. at = the question in view, or the number of questions for the overview; ms = time not yet in the study log.
+  const fresh = async () => ({ questions: await draw(), answers: [], at: 0, ms: 0, handedIn: false, done: [] });
+  const draft = await loadDraft(key).catch(() => null);
+  const kept = !!draft?.questions?.length;
+  let state = kept ? draft : await fresh();
+  const total = () => state.questions.length;
+  if (!total()) {
+    root.append(examHead('Exam', title, mega ? '/' : back), h('div', { class: 'card stack' },
+      h('p', null, 'This block has no exam questions yet.'),
+      mega ? megaLink() : h('a', { class: 'btn', href: `#${back}` }, 'Back')));
     return;
   }
-  const mega = query().get('mega') === '1'; // started from Mega Story: return there
-  questions = questions.map((q) => (q.fixed ? q : { ...q, ...shuffleOptions(q.options, q.answer) }));
-  const answers = new Array(questions.length).fill(null);
-  let i = 0;
 
-  const head = h('div', { class: 'topbar' },
-    h('a', { class: 'iconbtn', href: mega ? '#/' : back, 'aria-label': 'Quit exam' }, icon('close', 20)),
-    h('div', { class: 'grow' }, h('div', { style: { fontWeight: 650 } }, 'Exam'), h('div', { class: 'small muted' }, title)));
-  const progressDots = h('div', { style: { marginBottom: '1.25rem' } });
+  let timer = null, saver = null, result = null;
+  const count = h('button', { class: 'btn exam-count num', hidden: true, onclick: () => show(total()) });
+  const line = h('div', { class: 'exam-line' });
+  const alarm = h('div');
   const stage = h('div');
-  root.append(head, progressDots, (mega && takeLead()) || '', stage);
+  root.append(examHead(isBlock ? 'Block exam' : 'Topic exam', h('span', { lang }, title), mega ? '/' : back, count), line, alarm, stage);
+
+  // The expedition's words for this exam, also after a reload.
+  const step = mega ? await openStep().catch(() => null) : null;
+  const here = isBlock && step?.blockId === id;
+  const lead = mega ? takeLead() || (here && step.lead ? h('p', { class: 'narration lead' }, rich(step.lead)) : null) : null;
+
+  const facts = () => `${total()} questions · ${needed(pass, total())} right to pass · no clock, no hints`;
+  const paper = () => (state.questions.some((q) => q.exercise) ? 'Get paper and a pen: some questions need a calculation.' : '');
+  const answered = () => state.questions.filter((q, k) => !look(q, state.answers[k]).open).length;
+
+  function begin() {
+    timer = activeTimer(state.ms || 0);
+    saver = autosave(key, () => ({ ...state, ms: timer.ms() }));
+    alarm.replaceChildren(saver.note);
+  }
+  const running = () => { if (!timer) begin(); show(state.at); };
 
   function intro() {
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
+      lead,
       h('h1', null, 'Ready?'),
-      h('p', { class: 'muted' }, `${questions.length} questions · ${Math.round(pass * 100)}% to pass · no hints until the end. Take your time — there's no clock.`),
-      h('button', { class: 'btn primary block', onclick: () => { startedAt = Date.now(); show(); } }, 'Start exam')));
+      h('p', { class: 'muted' }, `${facts()}. Take your time.`),
+      h('p', { class: 'muted' }, [paper(), 'Stuck on a question? Skip it and come back to it. Every answer is saved at once.'].filter(Boolean).join(' ')),
+      h('button', { class: 'btn primary block', onclick: running }, 'Start exam'),
+      mega ? h('button', { class: 'btn ghost block', onclick: () => location.replace('#/mega') }, 'Back to the Mega Story') : null));
   }
 
-  function show() {
-    const q = questions[i];
-    progressDots.replaceChildren(dots(questions.length, i, i));
-    const next = h('button', { class: 'btn primary block', disabled: answers[i] == null, onclick: () => { if (++i < questions.length) show(); else grade(); } }, i + 1 < questions.length ? 'Next' : 'Finish & grade');
-    if (q.exercise) {
-      // Exercise: type the answer(s). Checked only at the end, like a real exam.
-      const cur = answers[i] || q.exercise.answers.map(() => '');
-      const fields = q.exercise.answers.map((a, k) => {
-        const m = mathInput({ kind: a.kind, vars: a.vars, label: a.label ? (a.kind === 'set' ? `${a.label} ∈` : `${a.label} =`) : '' });
-        m.input.value = cur[k];
-        m.input.dispatchEvent(new Event('input'));
-        m.input.addEventListener('input', () => { cur[k] = m.value(); answers[i] = cur.some((x) => x.trim()) ? [...cur] : null; next.disabled = answers[i] == null; });
-        return m;
-      });
-      stage.replaceChildren(h('div', { class: 'stack fade-in' },
-        h('div', { class: 'section-title' }, `Question ${i + 1} of ${questions.length} · exercise`),
-        h('div', { class: 'card', style: { fontSize: '1.05rem', lineHeight: 1.6 } }, rich(q.prompt)),
-        ...fields.map((f) => f.el),
-        h('div', { class: 'btn-row' }, i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, 'Back') : null, next)));
-      fields[0]?.focus();
-      return;
-    }
-    const opts = h('div', { class: 'options' }, q.options.map((text, k) => h('button', {
-      class: `option ${answers[i] === k ? 'picked' : ''}`,
-      onclick: (e) => {
-        answers[i] = k;
-        opts.querySelectorAll('.option').forEach((b) => b.classList.remove('picked'));
-        e.currentTarget.classList.add('picked');
-        next.disabled = false;
+  function resume() {
+    const n = answered();
+    stage.replaceChildren(comeBack({
+      title: 'Your exam is waiting',
+      where: state.at < total() ? `question ${state.at + 1} of ${total()}` : 'overview',
+      note: `${n} of ${total()} questions answered, everything is saved. ${needed(pass, total())} right to pass, no clock.`,
+      answered: n, onContinue: running,
+      restart: 'Start over with new questions', warn: `Your ${n === 1 ? 'answer is' : `${n} answers are`} deleted.`,
+      onRestart: async () => { state = { ...await fresh(), ms: state.ms }; running(); saver.now(); },
+    }));
+  }
+
+  /* ---------------- one question ---------------- */
+  const states = () => state.questions.map((q, k) => { const l = look(q, state.answers[k]); return l.open ? 'open' : l.notes.some(Boolean) ? 'bad' : 'ok'; });
+
+  function show(at, fromOverview = false) {
+    const firstLook = !state.answers.length && !state.at && !kept;
+    if (at !== state.at) { state.at = at; saver.now(); }
+    count.hidden = false;
+    if (at >= total()) return showOverview();
+    const q = state.questions[at];
+    count.textContent = `${at + 1} / ${total()}`;
+    count.setAttribute('aria-label', `Question ${at + 1} of ${total()}. Overview of all questions`);
+    const paintLine = () => line.replaceChildren(pips(states(), at));
+    paintLine();
+
+    const onward = () => show(fromOverview ? total() : at + 1);
+    const next = h('button', { class: 'btn', onclick: () => field.leave(onward) });
+    const paint = (text) => {
+      const open = look(q, state.answers[at]).open;
+      next.textContent = open ? 'Skip for now' : text || 'Next';
+      next.classList.toggle('primary', !open);
+      paintLine();
+    };
+    // Enter in the last field does what the button does, but never skips an empty question.
+    const submit = () => { if (!look(q, state.answers[at]).open) next.click(); };
+    const field = q.exercise ? typed(q, at, paint, submit) : choices(q, at, paint);
+    stage.replaceChildren(h('div', { class: 'stack fade-in' },
+      firstLook && mega ? [lead, h('p', { class: 'small muted' }, [`${facts()}.`, paper()].filter(Boolean).join(' '))] : null,
+      h('div', { class: 'section-title exam-kicker' }, [`Question ${at + 1}`, q.label].filter(Boolean).join(' · ')),
+      q.exercise ? h('div', { class: 'card exam-task exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)) : h('h2', { class: 'exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)),
+      field.el,
+      h('div', { class: 'btn-row' },
+        at > 0 && !fromOverview ? h('button', { class: 'btn', onclick: () => show(at - 1) }, 'Back') : null,
+        fromOverview ? h('button', { class: 'btn', onclick: () => show(total()) }, 'Overview') : null, next)));
+    paint();
+    toTop(stage);
+  }
+
+  function choices(q, at, paint) {
+    const el = h('div', { class: 'options', role: 'group', 'aria-label': 'Answers' }, q.options.map((text, k) => h('button', {
+      class: `option ${state.answers[at] === k ? 'picked' : ''}`, 'aria-pressed': String(state.answers[at] === k), lang: q.fixed ? null : q.lang,
+      onclick: () => {
+        state.answers[at] = k;
+        el.childNodes.forEach((b, j) => { b.classList.toggle('picked', j === k); b.setAttribute('aria-pressed', String(j === k)); });
+        saver.now(); paint();
       },
     }, rich(text))));
-    stage.replaceChildren(h('div', { class: 'stack fade-in' },
-      h('div', { class: 'section-title' }, `Question ${i + 1} of ${questions.length}`),
-      h('h2', { style: { lineHeight: 1.4 } }, rich(q.prompt)),
-      opts,
-      h('div', { class: 'btn-row' }, i > 0 ? h('button', { class: 'btn', onclick: () => { i--; show(); } }, 'Back') : null, next)));
+    return { el, leave: (go) => go() };
   }
 
-  async function grade() {
-    progressDots.replaceChildren();
-    const correct = (q, a) => (q.exercise ? !!a && q.exercise.answers.every((spec, k) => checkAnswer(a[k] || '', spec).ok) : a === q.answer);
-    const score = questions.reduce((s, q, k) => s + (correct(q, answers[k]) ? 1 : 0), 0);
-    const pct = score / questions.length;
-    const passed = pct >= pass;
-    await recordAnswers(questions.map((q, k) => (q.key ? { blockId: q.blockId, key: q.key, ok: correct(q, answers[k]), sure: null } : null)).filter(Boolean));
-    const before = await getProgress(progressId);
-    await updateProgress(progressId, (p) => {
-      p.examAttempts = (p.examAttempts || 0) + 1;
-      p.examBest = Math.max(p.examBest || 0, pct);
-      p.examPassed = p.examPassed || passed;
-      p.lastPlayed = Date.now();
+  // Typed answers are only read here, never judged: marks come at the end, like in a real exam.
+  function typed(q, at, paint, submit) {
+    const cur = q.exercise.answers.map((_, k) => state.answers[at]?.[k] || '');
+    let warned = false;
+    const fields = q.exercise.answers.map((a, k) => {
+      const last = k === q.exercise.answers.length - 1;
+      const m = mathInput({ ...a, answer: a, label: a.label ? (a.kind === 'set' ? `${a.label} ∈` : `${a.label} =`) : '', onSubmit: () => (last ? submit() : fields[k + 1].m.input.focus()) });
+      const note = h('p', { class: 'small exam-note', id: `exam-note-${k}`, 'aria-live': 'polite' });
+      m.input.setAttribute('aria-describedby', note.id);
+      if (!a.label) m.input.setAttribute('aria-label', 'Your answer');
+      m.input.value = cur[k];
+      m.input.dispatchEvent(new Event('input'));
+      m.input.addEventListener('input', () => {
+        cur[k] = m.value(); note.textContent = ''; warned = false;
+        state.answers[at] = cur.some((x) => x.trim()) ? [...cur] : null;
+        saver.soon(); paint();
+      });
+      m.el.firstChild.after(note); // right under the field, above its keys
+      m.el.classList.toggle('active', !k);
+      m.el.addEventListener('focusin', () => fields.forEach((f) => f.m.el.classList.toggle('active', f.m === m)));
+      return { m, note };
     });
-    await logActivity({ type: kind === 'lb' ? 'exam' : 'topic-exam', ms: Date.now() - startedAt, score, max: questions.length, passed, blockId: kind === 'lb' ? id : null, topicId });
-    if (passed && !before.examPassed) {
-      const lbNow = kind === 'lb' ? await getBlock(id) : null;
-      const mustTrain = lbNow && usableTemplates(lbNow).length && !before.mathSecure;
-      toast(kind === 'lb' ? (mustTrain ? 'Exam passed ✓ — now get secure in the exercise trainer' : 'Block complete') : 'Topic mastered', 'good');
+    function leave(go) {
+      const notes = look(q, state.answers[at]).notes;
+      if (warned || !notes.some(Boolean)) return go();
+      warned = true;
+      fields.forEach((f, k) => { f.note.textContent = notes[k] || ''; });
+      fields[notes.findIndex(Boolean)].m.input.focus();
+      paint('Leave it like this');
     }
-
-    if (mega) await stepDone();
-    if (passed && kind === 'lb') await setReplay(id, null);
-
-    // Failed in the Mega Story: choose what comes first the next time this block is up.
-    const choice = (label, step, on) => h('button', { class: `option ${on ? 'picked' : ''}`, 'aria-pressed': String(on), onclick: async (e) => {
-      const me = e.currentTarget;
-      me.parentNode.querySelectorAll('.option').forEach((b) => { b.classList.toggle('picked', b === me); b.setAttribute('aria-pressed', String(b === me)); });
-      await setReplay(id, step);
-    } }, label);
-    const replaying = (await getReplay(id)) != null;
-    const nextTime = mega && !passed && kind === 'lb' ? h('div', { class: 'stack' },
-      h('div', { class: 'section-title', style: { margin: 0 } }, 'Next time for this block'),
-      h('div', { class: 'options' }, choice('Take the exam again', null, !replaying), choice('Replay the block first, then the exam', 0, replaying))) : null;
-
-    const wrong = questions.map((q, k) => ({ q, a: answers[k] })).filter(({ q, a }) => !correct(q, a));
-    const review = ({ q, a }) => (q.exercise
-      ? h('div', { class: 'card' },
-        kind === 'topic' ? h('div', { class: 'small faint' }, q.from) : null,
-        h('b', null, rich(q.prompt)),
-        h('div', { class: 'small', style: { color: 'var(--bad)', marginTop: '.4rem' } }, '✗ ', a ? a.filter(Boolean).join(' · ') : '—'),
-        h('div', { class: 'small', style: { color: 'var(--good)', marginTop: '.2rem' } }, '✓ ', tex(q.exercise.answers.map(answerText).join(',\\quad '))),
-        q.exercise.steps.length ? h('ol', { class: 'steps small', style: { marginTop: '.6rem' } }, q.exercise.steps.map((s) => h('li', null, rich(s)))) : null)
-      : h('div', { class: 'card' },
-        kind === 'topic' ? h('div', { class: 'small faint' }, q.from) : null,
-        h('b', null, rich(q.prompt)),
-        a != null ? h('div', { class: 'small', style: { color: 'var(--bad)', marginTop: '.4rem' } }, '✗ ', rich(q.options[a])) : null,
-        h('div', { class: 'small', style: { color: 'var(--good)', marginTop: '.2rem' } }, '✓ ', rich(q.options[q.answer])),
-        q.explain ? h('div', { class: 'small muted', style: { marginTop: '.4rem' } }, rich(q.explain)) : null));
-    stage.replaceChildren(h('div', { class: 'stack fade-in' },
-      scoreRing(score, questions.length),
-      h('h1', { class: 'center' }, passed ? 'Passed!' : 'Not yet'),
-      h('p', { class: 'center muted' }, passed
-        ? `${score} of ${questions.length} correct`
-        : `${score} of ${questions.length} — you need ${Math.ceil(pass * questions.length)}. Review below, play a minigame, then retry.`),
-      nextTime,
-      wrong.length ? h('div', { class: 'section-title', style: { marginTop: '1.5rem' } }, `Review (${wrong.length})`) : null,
-      ...wrong.map(review),
-      h('button', { class: 'btn block', onclick: () => go(`/exam/${kind}/${id}?r=${Date.now()}${mega ? '&mega=1' : ''}`) }, 'Retry with new questions'),
-      h('a', { class: `btn block ${passed || mega ? 'primary' : ''}`, href: mega ? '#/mega' : back }, mega ? 'Continue Mega Story' : 'Done'),
-      mega && !passed && kind === 'lb' ? skipButton(await getBlock(id)) : null));
+    return { el: h('div', { class: `stack ${fields.length > 1 ? 'several' : ''}` }, fields.map((f) => f.m.el)), leave };
   }
 
-  if (mega) show(); else intro();
+  function showOverview() {
+    count.hidden = true;
+    const now = states();
+    line.replaceChildren(pips(now));
+    stage.replaceChildren(overview(state.questions.map((q, k) => ({
+      name: String(k + 1), text: q.prompt, lang: q.lang, state: now[k],
+      note: look(q, state.answers[k]).notes.filter(Boolean)[0] || '',
+    })), { onGo: (k) => show(k, true), onHandIn: handIn }));
+    toTop(stage);
+  }
+
+  async function handIn() {
+    state.handedIn = true;
+    if (!await saver.now()) { state.handedIn = false; saver.note.scrollIntoView({ block: 'center' }); return; } // nothing is lost and nothing shown
+    grade();
+  }
+
+  function grade() {
+    count.hidden = true;
+    line.replaceChildren();
+    if (!timer) begin();
+    result = examResult(stage, { kind, id, block, topic, mega, pass, state, saver, timer, back });
+  }
+
+  if (kept && state.handedIn) grade(); // the app closed before the result was saved
+  else if (kept && (state.at || answered())) resume();
+  else if (mega && here) running(); // a step that is open: no extra screen, the facts stand above question 1
+  else intro();
+
+  return () => {
+    if (result) return result.stop();
+    if (!saver) return;
+    // Closed halfway: the time so far goes into the study log now, the draft goes on from zero.
+    const ms = timer.ms();
+    if (ms > 20000) {
+      logActivity({ type: 'exam-part', ms, blockId: isBlock ? id : null, topicId: topic?.id || block?.topicId }).catch(() => {});
+      timer.reset();
+    }
+    if (answered()) toast('Your exam is saved');
+    saver.now(); saver.stop(); timer.stop();
+  };
 }

@@ -1,6 +1,8 @@
 // Play it: a small piano with sound. play = tap the notes, hear = listen and choose, rhythm = count-in, then tap along on a pad.
 // The sound comes from the Web Audio API (no files). Everything also works by eye: keys light up, beats pulse.
-import { exercise, h, rich, options, markOption } from './kit.js';
+import { exercise, h, rich, options, markOption, langOf } from './kit.js';
+import { calm } from '../../core/motion.js';
+import { icon } from '../../core/icons.js';
 
 /* ---------------- sound ---------------- */
 let ac = null, out = null, woke = 0;
@@ -73,7 +75,7 @@ function piano(notes, name, onKey) {
   const keys = new Map(); let white = 0, off = false, live = false;
   const inner = h('div', { style: { position: 'relative', height: '176px', minWidth: `${n * (n > 8 ? 44 : 40)}px`, maxWidth: `${n * 62}px`, margin: '0 auto' } });
   for (const k of all) {
-    const b = black(k), mark = h('span', { style: { fontSize: '.8rem', fontWeight: 700, lineHeight: 1.1 } }), label = h('span', { style: { fontSize: b ? '.72rem' : '.88rem', lineHeight: 1.1 } });
+    const b = black(k), mark = h('span', { style: { fontSize: 'var(--t-xs)', fontWeight: 700, lineHeight: 1.1 } }), label = h('span', { style: { fontSize: b ? '.72rem' : '.88rem', lineHeight: 1.1 } });
     const el = h('button', { 'aria-label': spoken(k), 'data-midi': k, style: {
       position: 'absolute', top: 0, height: b ? '62%' : '100%', width: `${b ? W * 0.64 : W}%`, left: `${b ? white * W - W * 0.32 : white * W}%`, zIndex: b ? 1 : 0, padding: '0 0 .45rem', margin: 0,
       border: b ? '0' : '1px solid #8d9791', borderTop: '0', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'flex-end', gap: '.25rem', touchAction: 'manipulation', userSelect: 'none', webkitUserSelect: 'none', transition: 'background-color .12s, transform .1s', transformOrigin: 'top' } }, mark, label);
@@ -91,7 +93,7 @@ function piano(notes, name, onKey) {
     const x = keys.get(k), lit = x.flash || x.held;
     Object.assign(x.el.style, { backgroundColor: lit ? 'var(--accent)' : x.b ? '#17201f' : '#f1ede2', color: lit || !x.b ? '#1b1608' : '#f1ede2', transform: lit ? 'scaleY(.985)' : 'none', boxShadow: x.b ? '0 3px 5px rgb(0 0 0 / .45)' : 'none' });
   };
-  const swipe = (d) => h('button', { class: 'btn ghost', 'aria-label': d < 0 ? 'Show lower keys' : 'Show higher keys', style: { flex: '1 1 0', paddingInline: '.4rem' }, onclick: () => box.scrollBy({ left: d * box.clientWidth * 0.7, behavior: 'smooth' }) }, d < 0 ? 'Lower' : 'Higher');
+  const swipe = (d) => h('button', { class: 'btn ghost', 'aria-label': d < 0 ? 'Show lower keys' : 'Show higher keys', style: { flex: '1 1 0', paddingInline: '.4rem' }, onclick: () => box.scrollBy({ left: d * box.clientWidth * 0.7, behavior: calm() ? 'auto' : 'smooth' }) }, d < 0 ? 'Lower' : 'Higher');
   const lower = swipe(-1), higher = swipe(1);
   const api = {
     box, lower, higher,
@@ -122,7 +124,6 @@ function perform(el, beats, p, { gap = 520, onBeat, onEnd } = {}) {
   return sequence(el, [...beats.map((b, i) => [i * gap, () => { p?.follow(b); b.forEach((n) => { tone(n, b.length > 1 ? 2 : 1.5, 0.26 / Math.sqrt(b.length)); p?.flash(n, gap * 0.85); }); onBeat?.(i); }]), [beats.length * gap, () => onEnd?.()]]);
 }
 const quiet = () => h('p', { class: 'small muted', style: { marginBottom: 0 } }, 'No sound? Turn off silent mode and turn up the volume. It also works by eye.');
-const reveal = (stage) => stage.nextElementSibling?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); // the feedback
 const row = (...x) => h('div', { class: 'btn-row' }, x);
 
 /* ---------------- play: tap the notes ---------------- */
@@ -139,10 +140,10 @@ function playNotes(stage, t, ctx) {
   const p = piano(slots.map((s) => s.n), name, press);
   const many = slots.length > 6, strip = h('div', { style: { display: 'grid', gridTemplateColumns: `repeat(${slots.length > 8 ? 5 : slots.length}, minmax(0, 92px))`, gap: many ? '.25rem' : '.4rem' }, role: 'status' });
   const help = h('button', { class: 'btn ghost', 'aria-pressed': 'false', style: { flex: '1.6 1 0', paddingInline: '.4rem' }, onclick() { names = !names; help.textContent = names ? 'Hide names' : 'Note names'; help.setAttribute('aria-pressed', names); p.whites(names); slots.forEach((s) => s.given && p.name(s.n)); draw(); } }, 'Note names');
-  const undo = h('button', { class: 'btn', onclick() { stop(); const s = order.pop(); if (s) { s.got = null; ctx.say(); draw(); } } }, 'Undo');
+  const undo = h('button', { class: 'btn ghost', onclick() { stop(); const s = order.pop(); if (s) { s.got = null; ctx.say(); draw(); } } }, 'Undo');
   const check = h('button', { class: 'btn primary', onclick: test }, 'Check');
-  const show = h('button', { class: 'btn ghost block', onclick() { ctx.slip(); slots.forEach((s) => { s.got = s.n; }); finish(); } }, 'Show me the notes');
-  const foot = h('div', { class: 'stack' }, row(undo, check), show, quiet());
+  const show = h('button', { class: 'btn ghost', onclick() { ctx.slip(); slots.forEach((s) => { s.got = s.n; }); finish(); } }, 'Show me');
+  const foot = h('div', { class: 'stack' }, row(undo, show, check), quiet());
   function draw() {
     const on = new Map();
     slots.forEach((s, i) => { if (s.got != null) on.set(s.got, [...(on.get(s.got) || []), i + 1]); });
@@ -181,9 +182,8 @@ function playNotes(stage, t, ctx) {
     if (!t.given?.length && shift % 12 === 0 && todo.every((s) => s.got - s.n === shift)) { ctx.say(null, `Right notes, but too ${shift > 0 ? 'high' : 'low'}. Play them an octave ${shift > 0 ? 'lower' : 'higher'}.`); return clear(todo); }
     if (!chord && sorted((s) => s.got) === sorted((s) => s.n)) { ctx.say(null, 'These are the right notes, but the order is not right yet.'); return clear(wrong); }
     const s = wrong[0], where = chord ? `${wrong.length > 1 ? `${wrong.length} notes do` : 'One note does'} not belong and ${wrong.length > 1 ? 'are' : 'is'} off again.` : `Note ${slots.indexOf(s) + 1} is ${t.any ? 'not right yet' : `too ${s.got > s.n ? 'high' : 'low'}`}.`;
-    const text = t.hint ? `${where} ${t.hint}` : where;
-    if (free) { free--; ctx.say(false, text); } else ctx.slip(text);
-    reveal(stage);
+    const o = { lesson: t.hint };
+    if (free) { free--; ctx.say(false, where, o); } else ctx.slip(where, o);
     clear(wrong);
   }
   function finish() {
@@ -194,7 +194,7 @@ function playNotes(stage, t, ctx) {
     help.remove(); foot.replaceChildren(h('button', { class: 'btn block', onclick: again }, 'Play it again')); again();
     ctx.done(true, t.end || 'That is it.');
   }
-  stage.replaceChildren(h('p', { class: 'ex-goal' }, rich(t.goal)), strip, p.box, row(p.lower, help, p.higher), foot);
+  stage.replaceChildren(h('p', { class: 'ex-goal', lang: langOf(ctx) }, rich(t.goal)), strip, p.box, row(p.lower, help, p.higher), foot);
   slots.forEach((s) => s.given && p.name(s.n));
   draw(); // first view: the given notes (with room above them if the way leads up), otherwise the octave where it starts
   const low = Math.min(...slots.map((s) => s.n)), first = Math.min(...todo.map((s) => s.n));
@@ -214,7 +214,7 @@ function hear(stage, t, ctx) {
   const list = options(t.o, 0, (ok, i, btn) => {
     if (!heard) return ctx.say(null, 'Listen first.');
     markOption(list, btn, ok);
-    if (!ok) return ctx.slip(t.hint || 'Not this one. Listen again, and hum along if you can.');
+    if (!ok) return ctx.slip(t.hint ? '' : 'Listen again, and hum along if you can.', { lesson: t.hint });
     [...list.children].forEach((b) => b !== btn && b.remove()); // room for the piano
     watch = true; eye.remove(); note.remove(); keyboard.classList.remove('hidden'); p.off();
     const used = [...new Set(t.notes.flat())]; used.forEach((k) => { p.hold(k, true); p.name(k); if (t.notes.length > 1 && !chords) p.mark(k, t.notes.flatMap((b, j) => (b.includes(k) ? [j + 1] : [])).slice(0, 2).join(' ')); else p.mark(k, '●'); });
@@ -222,7 +222,7 @@ function hear(stage, t, ctx) {
     p.show(used); run(); ctx.done(true, t.end || 'That is it.');
   });
   const note = quiet();
-  stage.replaceChildren(h('p', { class: 'ex-goal' }, rich(t.goal)), h('div', { class: 'card stack' }, h('div', { 'aria-hidden': 'true', style: { display: 'flex', gap: '.3rem', justifyContent: 'center', alignItems: 'center', height: '40px' } }, lamps), listen, eye), keyboard, list, note);
+  stage.replaceChildren(h('p', { class: 'ex-goal', lang: langOf(ctx) }, rich(t.goal)), h('div', { class: 'card stack' }, h('div', { 'aria-hidden': 'true', style: { display: 'flex', gap: '.3rem', justifyContent: 'center', alignItems: 'center', height: '40px' } }, lamps), listen, eye), keyboard, list, note);
 }
 
 /* ---------------- rhythm: tap along ---------------- */
@@ -269,14 +269,14 @@ function rhythm(stage, t, ctx) {
   const beat = 60000 / (t.bpm || 80), total = sum(t.beats), on = onsets(t.beats), cells = Math.max(1, Math.ceil(total - 0.01)), count = t.count || (total % 4 && total % 3 === 0 ? 3 : 4);
   let state = 'idle', go = 0, taps = [], stop = () => {}, tries = 0, free = 1, locked = 0, judged = 0;
   const pct = (b) => `${Math.max(0, Math.min(99, (b / cells) * 100))}%`;
-  const label = (s) => h('div', { class: 'muted', style: { fontSize: '.78rem' } }, s);
-  const nums = Array.from({ length: cells }, (_, i) => h('span', { class: 'faint', style: { flex: '1 1 0', fontSize: '.8rem', paddingLeft: '3px', borderLeft: '1px solid var(--line-2)', fontVariantNumeric: 'tabular-nums' } }, cells > 12 ? '' : String((i % count) + 1)));
+  const label = (s) => h('div', { class: 'muted', style: { fontSize: 'var(--t-xs)' } }, s);
+  const nums = Array.from({ length: cells }, (_, i) => h('span', { class: 'faint', style: { flex: '1 1 0', fontSize: 'var(--t-xs)', paddingLeft: '3px', borderLeft: '1px solid var(--line-2)', fontVariantNumeric: 'tabular-nums' } }, cells > 12 ? '' : String((i % count) + 1)));
   const blocks = t.beats.map((b, i) => h('i', { style: { position: 'absolute', left: pct(on[i]), width: `calc(${(b / cells) * 100}% - 3px)`, top: 0, bottom: 0, background: 'var(--draw-b)', opacity: 0.55, transition: 'opacity .12s' } }));
   const line = (...x) => h('div', { style: { position: 'relative', height: '26px', background: 'var(--bg-2)' } }, x);
   const pattern = h('div', { class: 'hidden' }, label('The rhythm'), line(blocks)), tapLine = line();
   const result = h('div', { class: 'small', style: { minHeight: '1.4em' } });
   const lane = h('div', { class: 'card', style: { display: 'grid', gap: '.45rem', padding: '.9rem' } }, notation(t), h('div', { 'aria-hidden': 'true', style: { display: 'flex' } }, nums), pattern, h('div', null, label('Your taps'), tapLine), result);
-  const big = h('b', { style: { fontSize: '1.7rem', lineHeight: 1.2 } }), small = h('span', { class: 'small', style: { fontWeight: 500 } });
+  const big = h('b', { style: { fontSize: 'var(--t-2xl)', lineHeight: 1.2 } }), small = h('span', { class: 'small', style: { fontWeight: 500 } });
   const pad = h('button', { class: 'btn block', 'data-pad': '', style: { minHeight: '150px', flexDirection: 'column', whiteSpace: 'normal', touchAction: 'none', userSelect: 'none', webkitUserSelect: 'none', transition: 'background-color .1s, transform .1s' } }, big, small);
   const face = (a, b, hot = false) => { big.textContent = a; small.textContent = b; pad.classList.toggle('primary', hot); };
   const light = (el, ms) => { el.style.color = 'var(--accent)'; el.style.fontWeight = '700'; setTimeout(() => { el.style.color = ''; el.style.fontWeight = ''; }, ms); };
@@ -326,9 +326,8 @@ function rhythm(stage, t, ctx) {
     }
     const i = ok.indexOf(false), miss = taps.length < n ? `${n - taps.length} ${n - taps.length > 1 ? 'taps are' : 'tap is'} missing: ${n} notes, ${taps.length} ${taps.length > 1 ? 'taps' : 'tap'}.` : taps.length > n ? `${taps.length} taps for ${n} notes. Tap once per note.` : `${hits} of ${n} on time. Tap ${i + 1} came too ${dev[i] < 0 ? 'early' : 'late'}.`;
     result.textContent = taps.length === n ? 'Filled bars were on time, hollow ones were not.' : '';
-    const text = `${miss} ${t.hint || 'Compare your taps with the blocks, or hear it once.'}`;
-    if (free) { free--; ctx.say(false, text); } else ctx.slip(text);
-    reveal(stage);
+    const text = t.hint ? miss : `${miss} Compare your taps with the blocks, or hear it once.`, o = { lesson: t.hint };
+    if (free) { free--; ctx.say(false, text, o); } else ctx.slip(text, o);
     skip.classList.remove('hidden'); idle(true);
   }
   function end() {
@@ -341,7 +340,7 @@ function rhythm(stage, t, ctx) {
   pad.addEventListener('keydown', (e) => { if (e.key !== ' ' && e.key !== 'Enter') return; e.preventDefault(); if (!e.repeat) tap(e); });
   pad.addEventListener('click', (e) => { wake(); if (!e.detail && performance.now() - last > 500) tap(e); }); // screen readers
   idle(false); locked = 0;
-  stage.replaceChildren(h('p', { class: 'ex-goal' }, rich(t.goal)), lane, pad, buttons, note);
+  stage.replaceChildren(h('p', { class: 'ex-goal', lang: langOf(ctx) }, rich(t.goal)), lane, pad, buttons, note);
 }
 
 export default exercise({

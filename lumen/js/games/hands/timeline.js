@@ -1,5 +1,5 @@
 // Put it in line: one card already lies on the line, the next one waits on top. Tap the gap where it belongs (or drag it there), then its date appears.
-import { exercise, h, rich, shuffle, vibrate } from './kit.js';
+import { exercise, h, rich, shuffle, vibrate, feedbackBox, wayOut } from './kit.js';
 import { calm } from '../../core/motion.js';
 import { icon } from '../../core/icons.js';
 import { words, pile, drag } from './sort.js';
@@ -13,7 +13,7 @@ export default exercise({
     const text = words(ctx.option), [first, ...queue] = shuffle(t.items.map(([s, v, shown]) => ({ s, v, shown, tries: 0 })));
     const line = [first];
     let at = 0, slips = 0;
-    const waiting = queue.map((c) => h('div', { class: 'card', style: { position: 'relative', margin: 0, padding: '.7rem .9rem', display: 'grid', placeItems: 'center', minHeight: '3.6rem', textAlign: 'center', fontSize: '1.1rem', lineHeight: 1.35, background: 'var(--float)' } }, h('div', text, rich(c.s))));
+    const waiting = queue.map((c) => h('div', { class: 'card', style: { position: 'relative', margin: 0, padding: '.7rem .9rem', display: 'grid', placeItems: 'center', minHeight: '3.6rem', textAlign: 'center', fontSize: 'var(--t-l)', lineHeight: 1.35, background: 'var(--float)' } }, h('div', text, rich(c.s))));
     const note = h('div', { class: 'small', 'aria-live': 'polite', style: { marginTop: '.5rem', minHeight: '1.6em' } });
     // stays in view while the line below scrolls
     const top = h('div', { style: { position: 'sticky', top: 'env(safe-area-inset-top, 0px)', zIndex: 8, background: 'var(--bg)', padding: '.5rem 0 .35rem', boxShadow: '0 10px 10px -8px rgb(4 10 11 / .5)' } }, pile(waiting), note);
@@ -23,8 +23,12 @@ export default exercise({
     const fill = h('i', { 'aria-hidden': 'true', style: { position: 'absolute', inset: 0, background: 'var(--accent)', transformOrigin: 'top', transition: 'transform .25s' } });
     rail.append(fill);
     const list = h('div'), track = h('div', { style: { position: 'relative' } }, rail, end(t.from), list, end(t.to));
-    const show = h('button', { class: 'btn ghost block', onclick() { const c = queue[at]; slips += 2; c.tries++; ctx.slip(); put(); if (at < queue.length) say(`«${c.s}»: ${c.shown}. Next card.`); } }, 'Show me the place');
-    const say = (s, warn) => { note.style.color = warn ? 'var(--warn)' : 'var(--muted)'; note.replaceChildren(rich(s)); };
+    const show = wayOut('Show me the place', () => {
+      const c = queue[at];
+      slips += 2; c.tries++; ctx.slip(); put();
+      if (at < queue.length) say(`«${c.s}»: ${c.shown}. Next card.`);
+    });
+    const say = (s) => note.replaceChildren(h('span', { class: 'muted' }, rich(s)));
     const ask = () => say(queue.length - at > 1 ? `Where does it belong? ${queue.length - at} cards left` : 'Where does it belong? The last card');
     const place = (c) => { const i = line.findIndex((x) => x.v > c.v); return i < 0 ? line.length : i; };
     waiting.forEach((el) => drag(el, (x) => x.closest('[data-gap]:not(:disabled)'), (x) => choose(+x.dataset.gap)));
@@ -49,7 +53,7 @@ export default exercise({
       list.querySelectorAll('[data-gap]').forEach((g) => { const k = +g.dataset.gap; if (down ? k <= i : k >= i) { g.disabled = true; g.style.opacity = 0.3; g.style.cursor = 'default'; } });
       if (!calm()) waiting[at].animate([0, -7, 6, -3, 0].map((x) => ({ transform: `translateX(${x}px)` })), { duration: 240 });
       if (++slips === 1) vibrate(25); else ctx.slip(); // one miss is free
-      say(`Not there. It belongs further ${down ? 'down' : 'up'}, towards «${down ? t.to : t.from}».`, true);
+      note.replaceChildren(feedbackBox(false, 'Not there', `It belongs further ${down ? 'down' : 'up'}, towards «${down ? t.to : t.from}».`));
     }
     function put() {
       const c = queue[at], from = waiting[at].getBoundingClientRect(), before = new Map(line.map((x) => [x, x.el.getBoundingClientRect().top]));
