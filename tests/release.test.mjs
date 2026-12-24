@@ -18,6 +18,7 @@ test('everything the app imports, links to or fetches by a fixed name is in the 
   const missing = [];
   const want = (from, target) => {
     const f = path.posix.normalize(path.posix.join(path.posix.dirname(from), target));
+    if (!fs.existsSync(path.join(dir, f)) && !f.startsWith('js/data/found/')) missing.push(`${f} does not exist (from ${from})`);
     if (!/^(js\/data\/found|icons\/start-)/.test(f) && !list[`./${f}`]) missing.push(`${f} (from ${from})`);
   };
   for (const f of app.filter((x) => !x.startsWith('vendor/'))) {
