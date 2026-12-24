@@ -103,6 +103,7 @@ export function playRounds(root, gens, { play, rounds, finish, lang }) {
       stage.firstChild.append(btn);
       focusOn(btn);
       bring(btn);
+      setTimeout(() => bring(btn), 450); // an exercise that is still opening its solution pushes the button down again
     }, { lang });
     window.scrollTo(0, 0);
     if (round > 1) focusOn(stage.querySelector('.ex-goal') || stage.firstChild);
