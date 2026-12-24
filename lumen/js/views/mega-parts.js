@@ -1,7 +1,7 @@
 // Pieces the Mega Story screens and Home share: the next step in words, the day's total with its legs, what you achieved.
 import { safetyNotice } from '../sync/notice.js';
 import { h, rich } from '../core/ui.js';
-import { dayKey, getBlock } from '../core/store.js';
+import { dayKey, getBlock, getTopic } from '../core/store.js';
 import { getGame } from '../core/registry.js';
 import { blockWork, fmtMin } from '../matura/plan.js';
 import { openStep, STORY_SCENES_PER_EPISODE } from '../matura/mega.js';
@@ -37,12 +37,13 @@ export async function describeOpen(prog, step, subjects) {
   const block = open.blockId ? await getBlock(open.blockId) : null;
   const subject = subjects.find((s) => path === `#/oral/${s.slot}`) || null;
   if (!block) return { title: subject?.name || 'Your last step', detail: subject ? KIND.oral : '', min: 0, subject: '', started: true };
+  const slot = (await getTopic(block.topicId))?.subjectId;
   const p = prog.get(block.id) || {}, work = blockWork(block, p)?.step;
   const kind = open.kind;
   const scenes = block.story?.scenes?.length || 0, left = Math.max(1, scenes - (p.storyStep || 0));
   const same = work && work.href === path;
   const min = !same ? getGame(path.split('/')[3])?.minutes || 0 : kind === 'story' ? (work.min * Math.min(STORY_SCENES_PER_EPISODE, left)) / left : work.min;
-  return { ...describe({ kind, block, title: block.title, min, left: { scenes: left } }), started: true };
+  return { ...describe({ kind, block, title: block.title, subject: subjects.find((s) => s.slot === slot), min, left: { scenes: left } }), started: true };
 }
 
 /** "Physik · scene 4 of 9 · about 8 min" */

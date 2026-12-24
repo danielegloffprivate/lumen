@@ -1,7 +1,7 @@
 // Oral exam practice: one question, a short time to prepare, a spoken answer. With a Claude key and a connection,
 // Claude asks in the subject's real oral format and grades like an examiner. Without them the question comes from your
 // blocks and you tick the points you said. Question, notes and answer are saved (draft 'oral:<slot>').
-import { h, rich, sample, bar, toast } from '../core/ui.js';
+import { h, rich, sample, bar, toast, missing } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { getSettings, logActivity, progressMap } from '../core/store.js';
 import { db } from '../core/db.js';
@@ -44,8 +44,8 @@ export default async function oralView(root, { slot }) {
   const mega = query().get('mega') === '1', back = mega ? '/' : `/subject/${slot}?tab=trial`;
   const lead = mega ? takeLead() : null;
   const alarm = h('div'), stage = h('div');
-  root.append(examHead('Oral exam practice', subject?.name || '', back), lead || '', alarm, stage);
-  if (!subject) { stage.append(h('p', null, 'This subject is not in your Matura setup.')); return null; }
+  if (!subject) return missing(root, 'This subject does not exist', 'It is not one of your Matura subjects. You find them all under “Matura” in the menu.');
+  root.append(examHead('Oral exam practice', subject.name, back), lead || '', alarm, stage);
 
   const [prog, settings] = await Promise.all([progressMap(), getSettings()]);
   const st = await subjectState(subject, prog);

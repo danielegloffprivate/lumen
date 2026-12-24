@@ -82,7 +82,7 @@ export function mathInput({
     const v = input.value.trim();
     wrap.classList.remove('ok', 'bad');
     if (note.textContent !== hint) quiet();
-    if (!v) { preview.replaceChildren(); return; }
+    if (!v || /^-?\d+(\.\d+)?$/.test(v)) { preview.replaceChildren(); return; } // a plain number needs no preview
     try {
       if (kind === 'equation') {
         preview.replaceChildren(tex(v.split(';').filter((l) => l.trim()).map((l) => l.split('=').map((p) => (p.trim() ? toTex(readExpr(p, names)) : '')).join(' = ')).join(';\\quad ')));
@@ -102,7 +102,7 @@ export function mathInput({
     h('div', { class: `row math-row ${longLabel ? 'label-above' : ''}` },
       label ? h('span', { class: 'math-label' }, /[\\^_{}]/.test(label) ? partLabel(label) : label) : null, // may be LaTeX (\varphi_{n})
       input, unit ? h('span', { class: 'math-label' }, unit) : null),
-    note, preview, pad);
+    note, pad, preview); // the preview last: the keys stay under the finger when it appears
   return {
     el: wrap,
     input,

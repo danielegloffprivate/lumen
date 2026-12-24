@@ -1,5 +1,5 @@
 import { icon } from '../core/icons.js';
-import { h, topbar, bar, paragraphs, confirmDialog, toast } from '../core/ui.js';
+import { h, topbar, bar, percent, paragraphs, confirmDialog, toast } from '../core/ui.js';
 import { getTopic, getBlocks, progressMap, getProgress, getSettings, blockStatus, blockPct, blockDone, deleteTopic } from '../core/store.js';
 import { topicToPack, topicSources } from '../core/schema.js';
 import { go } from '../core/router.js';
@@ -47,14 +47,14 @@ export default async function topicView(root, { id }) {
   root.append(h('div', { class: 'card hero fade-in' },
     h('div', { class: 'row top' },
       h('div', { class: 'grow' }, paragraphs(topic.summary, 'prose muted'))),
-    h('div', { class: 'row spread small muted mt2' }, h('span', null, `${done} / ${blocks.length} blocks complete`), h('span', null, `${Math.round(pct * 100)}%`)),
+    h('div', { class: 'row spread small muted mt2' }, h('span', null, `${done} of ${blocks.length} blocks complete`), h('span', null, `${Math.round(pct * 100)}%`)),
     bar(pct, pct >= 1 ? 'good' : '')));
 
   // One gold button: the next open block's next step, else the topic exam, else the next topic.
   const next = blocks.find((b) => P(b).storyStep > 0 && !P(b).storyDone) || blocks.find((b) => !blockDone(P(b), b));
   const step = next && await blockStep(next);
   const on = step ? { ...step, title: next.title }
-    : blocks.length && !finalP.examPassed ? { label: 'Take the whole-topic exam', title: `${pass}% to pass`, href: `#/exam/topic/${id}` } : null;
+    : blocks.length && !finalP.examPassed ? { label: 'Take the topic exam', title: `${pass}% to pass`, href: `#/exam/topic/${id}` } : null;
   const after = on || !blocks.length ? null : await nextBlock(blocks.at(-1));
   const button = on ? stepButton(on) : after ? stepButton({ label: 'Next block', title: after.title, href: `#/lb/${after.id}` }) : null;
   if (button) { button.classList.add('topic-next'); root.append(button); }
@@ -63,8 +63,8 @@ export default async function topicView(root, { id }) {
   if (topic.found) {
     root.append(h('div', { class: 'card small mt3' },
       h('b', null, 'Ready-made blocks'),
-      h('div', { class: 'muted mt1' }, 'Made only from web sources found for one Lernziel. They are listed below. You can switch these blocks off in the subject’s Lernziele tab.'),
-      h('a', { href: `#/subject/${topic.found.slot}?tab=lernziele` }, 'Lernziele')));
+      h('div', { class: 'muted mt1' }, 'Made only from web sources found for one Lernziel. They are listed below. You can switch these blocks off under ',
+        h('a', { href: `#/subject/${topic.found.slot}?tab=lernziele` }, 'Lernziele'), '.')));
   }
 
   for (const g of topic.groups) {
@@ -84,14 +84,14 @@ export default async function topicView(root, { id }) {
 
   const unlocked = done === blocks.length;
   root.append(h('section', null,
-    h('div', { class: 'section-title' }, 'Final exam'),
+    h('div', { class: 'section-title' }, 'Topic exam'),
     h(unlocked ? 'a' : 'div', { class: `card ${unlocked ? 'link hero' : 'locked'}`, href: unlocked ? `#/exam/topic/${id}` : null },
       h('div', { class: 'row' },
         h('div', { class: 'emoji' }, unlocked ? icon('award') : icon('lock')),
         h('div', { class: 'grow' },
-          h('h3', null, 'Whole-topic exam'),
+          h('h3', null, 'All blocks of this topic'),
           h('div', { class: 'small muted' }, unlocked
-            ? (finalP.examAttempts ? `Best: ${Math.round(finalP.examBest * 100)}%${finalP.examPassed ? ', passed' : ''}` : `Everything, mixed together. ${pass}% to pass.`)
+            ? (finalP.examAttempts ? `Best: ${percent(finalP.examBest)}${finalP.examPassed ? ', passed' : ''}` : `Everything, mixed together. ${pass}% to pass.`)
             : `Unlocks when all blocks are complete (${blocks.length - done} to go).`))))));
 
   const sources = topicSources(topic);

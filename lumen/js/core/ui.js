@@ -291,6 +291,9 @@ export function handoff(el, text) {
   if (el.classList.contains('skeleton')) { el.classList.remove('skeleton'); el.classList.add('revealed'); }
 }
 
+/** A result in per cent, rounded down: 79.6% must not look like a passed 80%. */
+export const percent = (part) => `${Math.floor(part * 100 + 1e-9)}%`;
+
 /** Result as a ring. Green from the pass mark on (pass = 0 to 1), otherwise neutral progress colour. */
 export function scoreRing(score, max, { pass = 0.8 } = {}) {
   const pct = max ? score / max : 0;
@@ -307,7 +310,7 @@ export function scoreRing(score, max, { pass = 0.8 } = {}) {
     return el;
   };
   svg.append(circle('var(--line)', `${c} ${c}`), circle(pct >= pass ? 'var(--good)' : 'var(--accent)', `${c * pct} ${c}`));
-  return h('div', { class: 'score-ring' }, svg, h('b', null, `${Math.floor(pct * 100 + 1e-9)}%`));
+  return h('div', { class: 'score-ring' }, svg, h('b', null, percent(pct)));
 }
 
 /** The buttons at the end of a round, always in this order: the next step (primary), then others, then quiet ones. */

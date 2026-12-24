@@ -1,6 +1,6 @@
 // One Matura subject: Topics (what to learn, in order), Lernziele (what the exam asks for), Probeprüfung (trial exams).
 import { icon } from '../core/icons.js';
-import { h, topbar, bar, toast, confirmDialog, copyButton, uid, missing, field, fold } from '../core/ui.js';
+import { h, topbar, bar, percent, toast, confirmDialog, copyButton, uid, missing, field, fold } from '../core/ui.js';
 import {
   getSettings, setCoverage, getTrials, saveTrial, deleteTrial, progressMap, blockPct, blockDone,
   getAiSources, setAiMaster, restoreAiSlot, setAiLz, aiOn, isFound,
@@ -397,7 +397,7 @@ async function trialTab(body, { subject, st }) {
       return h('div', { class: 'card stack' },
         h('div', { class: 'row' }, h('div', { class: 'grow' }, de(t.title, 'h3'),
           h('div', { class: 'small muted' }, `${plural(t.questions.length, 'task')}, ${plural(points, 'point')}${t.durationMinutes ? `, ${t.durationMinutes} min` : ''}`,
-            best != null ? `. Best: ${Math.round(best * 100)}%, about grade ${swissGrade(best)}` : '')),
+            best != null ? `. Best: ${percent(best)}, about grade ${swissGrade(best)}` : '')),
         h('button', { class: 'iconbtn', 'aria-label': `Delete ${t.title}`, onclick: async () => {
           if (!(await confirmDialog(`Delete “${t.title}” and its results?`, { ok: 'Delete', hold: true }))) return;
           await deleteTrial(t.id); await db.del('sources', `trial:${t.id}`); render();

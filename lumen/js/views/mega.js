@@ -176,7 +176,9 @@ export default async function megaView(root) {
     playRound(items, null, title, intro);
   }
   function playRound(items, state, title = state?.title, intro = state?.intro) {
-    const on = echoRound(stage, items, {
+    const box = h('div');
+    stage.replaceChildren(topbar('Mega Story'), box); // the way out, as on every other screen; the round is kept
+    const on = echoRound(box, items, {
       title, intro, start: state,
       onDone: async () => { await load(); if (ep.state === 'complete') await dayDone(); else await resumeOrAdvance(); },
       onSkip: async (undo) => {
