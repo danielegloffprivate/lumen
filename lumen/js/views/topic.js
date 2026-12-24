@@ -4,12 +4,13 @@ import { getTopic, getBlocks, progressMap, getProgress, getSettings, blockStatus
 import { topicToPack, topicSources } from '../core/schema.js';
 import { go } from '../core/router.js';
 import { openLayer } from '../core/layers.js';
-import { sourceList, download, slug, gone, blockStep, nextBlock, stepButton, langOf } from './common.js';
+import { sourceList, download, slug, gone, blockStep, nextBlock, stepButton, langOf, mistakesLink } from './common.js';
 
 export default async function topicView(root, { id }) {
   const topic = await getTopic(id);
   if (!topic) return gone('topic');
-  const [blocks, prog, finalP, settings] = await Promise.all([getBlocks(id), progressMap(), getProgress(`topic:${id}`), getSettings()]);
+  const [blocks, prog, finalP, settings, mistakes] = await Promise.all([
+    getBlocks(id), progressMap(), getProgress(`topic:${id}`), getSettings(), mistakesLink('topic', id)]);
   const pass = Math.round(settings.passMark * 100);
   const byId = new Map(blocks.map((b) => [b.id, b]));
   const lang = langOf(blocks[0]);
@@ -85,7 +86,7 @@ export default async function topicView(root, { id }) {
   }
 
   const unlocked = done === blocks.length;
-  root.append(h('section', null,
+  root.append(h('section', { class: 'folds' },
     h('div', { class: 'section-title' }, 'Whole topic'),
     h(unlocked ? 'a' : 'div', { class: `card ${unlocked ? 'link hero' : 'locked'}`, href: unlocked ? `#/exam/topic/${id}` : null },
       h('div', { class: 'row' },
@@ -94,7 +95,8 @@ export default async function topicView(root, { id }) {
           h('h3', null, 'Topic exam'),
           h('div', { class: 'small muted' }, unlocked
             ? (finalP.examAttempts ? `Best: ${Math.floor(finalP.examBest * 100 + 1e-6)}%${finalP.examPassed ? ', passed' : ''}` : `Everything, mixed together. ${pass}% to pass.`)
-            : `Unlocks when all blocks are complete (${blocks.length - done} to go).`))))));
+            : `Unlocks when all blocks are complete (${blocks.length - done} to go).`)))),
+    mistakes));
 
   const sources = topicSources(topic);
   root.append(h('section', null,

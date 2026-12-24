@@ -36,6 +36,7 @@ export const KV_KINDS = {
   mega: { sync: true, backup: true, journey: true },   // the state of the Mega Story (matura/mega.js)
   stats: { sync: true, backup: true, journey: true },
   'mem:': { sync: true, backup: true, journey: true }, // questions that come back (core/memory.js)
+  'result:': { sync: true, backup: true, journey: true }, // the last exam results with their mistakes (core/results.js)
   'draft:': { park: true },                     // half-finished exams, stories and rounds (core/drafts.js)
   'parked:': {},                                // those of a saved journey, until it is loaded again
   'draft:add': {}, 'draft:add:': {}, 'draft:add-files:': {}, 'draft:chat:': {}, 'draft:matura-setup': {}, // half-filled forms

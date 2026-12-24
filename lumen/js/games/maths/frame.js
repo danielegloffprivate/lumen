@@ -1,5 +1,5 @@
 // The frame around every maths exercise: the round, the feedback, and where the eyes and the focus go next.
-import { h, rich, note, progressSteps, vibrate, shuffle } from '../../core/ui.js';
+import { h, note, progressSteps, vibrate, shuffle } from '../../core/ui.js';
 import { calm } from '../../core/motion.js';
 import { watch } from './speak.js';
 

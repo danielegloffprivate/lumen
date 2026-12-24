@@ -57,7 +57,7 @@ export async function appPanel(root) {
 // What's stored on this device: your data (IndexedDB) and the ready-made packs of all subjects (storeAllPacks).
 function offlineLine() {
   const text = h('p', { class: 'muted' }, '…');
-  const more = h('button', { class: 'btn block', hidden: true, onclick: act(async () => { await storeAllPacks(); }) }, 'Store all subjects now');
+  const more = h('button', { class: 'btn block', hidden: true, onclick: act(async () => { await storeAllPacks({ force: true }); }) }, 'Store all subjects now');
   const show = async () => {
     const st = packStore();
     let used = '';

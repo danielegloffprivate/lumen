@@ -1,13 +1,20 @@
 import { icon } from '../core/icons.js';
 import { h, toast, rich } from '../core/ui.js';
-import { getSourceFile, getTopic, getTopics, getBlocks, getProgress, progressMap, getActivity, blockDone } from '../core/store.js';
+import { getSourceFile, getTopic, getTopics, getBlocks, getProgress, progressMap, blockDone } from '../core/store.js';
 import { isGerman } from '../math/decimals.js';
-import { loadMatura } from '../matura/model.js';
-import { computePlan, blockWork, fmtMin } from '../matura/plan.js';
-import { episodeToday } from '../matura/mega.js';
+import { loadPlan, blockWork, fmtMin } from '../matura/plan.js';
+import { episodeToday, deferBlock, undoDefer, DEFER_DAYS } from '../matura/mega.js';
+import { go } from '../core/router.js';
 import { getRhythm } from '../matura/rhythm.js';
+import { mistakesToSee } from '../core/results.js';
 
 const ICONS = { pdf: 'file', url: 'link', text: 'text', import: 'file' };
+
+/** To the mistakes of the last exam (views/exam.js), as long as they are kept; null when there are none. */
+export async function mistakesLink(kind, id) {
+  const n = await mistakesToSee(kind, id);
+  return n ? h('a', { class: 'btn block', href: `#/exam/${kind}/${id}?result=mistakes` }, `Look at your ${n === 1 ? 'mistake' : `${n} mistakes`}`) : null;
+}
 
 /** A card that opens one original source (works offline for stored files). */
 export function sourceButton(topic, src, location) {
@@ -121,9 +128,7 @@ export const megaLink = (label = 'Continue Mega Story') => h('a', { class: 'btn 
 
 /** Where the Mega Story stands right now: { ctx, plan, ep, left } (left = minutes left today), or null without a plan. */
 export async function megaDay() {
-  const [{ config, subjects }, prog, activity] = await Promise.all([loadMatura(), progressMap(), getActivity()]);
-  const ctx = { config, subjects, prog, activity };
-  const plan = await computePlan(ctx);
+  const { plan, ...ctx } = await loadPlan();
   if (!plan.ready) return null;
   const ep = await episodeToday(plan);
   // On a short day ("5 minutes today") the total still means the whole day.
@@ -170,3 +175,14 @@ export async function wayOn(lb) {
 /** A gold (or plain) button for such a step, with what it is about below. */
 export const stepButton = (step, { primary = true, about = step.title } = {}) => h('a', { class: `btn block two-line ${primary ? 'primary' : ''}`, href: step.href },
   h('b', null, step.label), about ? h('span', null, rich(about)) : null);
+
+/** "Stuck?" on a failed exam or trainer round: park the block for a few days and go on. */
+export const skipButton = (lb) => h('button', { class: 'btn ghost block', onclick: async () => {
+  await deferBlock(lb.id);
+  go('/mega');
+  toast(`“${lb.title}” comes back in ${DEFER_DAYS} days`, '', { label: 'Undo', onclick: async () => {
+    await undoDefer(lb.id);
+    toast('The block is back in today’s story', 'good');
+    if (location.hash.startsWith('#/mega')) location.replace(`#/mega?t=${Date.now()}`); // show the right next step again
+  } });
+} }, `Skip this block for ${DEFER_DAYS} days`);

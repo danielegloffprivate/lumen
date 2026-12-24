@@ -93,7 +93,7 @@ test('solutions: very small numbers are not shown as 0, and no explanation round
   assert.equal(answerText(make('a*10^(-11)', '').answers[0]), 'x = 10^{-11}');
   assert.equal(answerText(make('a*sin(pi)', '').answers[0]), 'x = 0');
   assert.equal(make('a*0.89185', '$x \\approx {=round(a*0.89185,2)}$').steps[0], '$x \\approx 0{,}892$');
-  assert.equal(make('a*24063.0912', '$x \\approx {=a*24063.0912}$').steps[0], '$x \\approx 24063{,}09$');
+  assert.equal(make('a*24063.0912', '$x \\approx {=a*24063.0912}$').steps[0], '$x \\approx 24\\,063{,}09$');
 });
 
 test('the rounding rule of a task reaches every part it is meant for', () => {

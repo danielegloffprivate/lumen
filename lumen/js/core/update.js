@@ -86,7 +86,7 @@ export function setupUpdates() {
     reg.addEventListener('updatefound', () => watch(reg.installing));
     const check = () => { if (navigator.onLine) reg.update().catch(() => {}); };
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
-    window.addEventListener('online', check);
+    window.addEventListener('online', () => { check(); storeRest(); });
     setInterval(check, 30 * 60 * 1000);
     storeRest();
   }).catch((e) => console.warn('Service worker not registered:', e));

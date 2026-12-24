@@ -142,3 +142,22 @@ test('a wrong calculation in a failed exam is asked again the next day, before t
   await drafts.forgetKind(id, 't2');
   assert.equal((await planned()).kind, 'exam');
 });
+
+test('with several started stories, the one you are in goes on', async () => {
+  const { rankSubjects } = await app('matura/choose.js');
+  const now = Date.now(), day = store.dayKey(new Date(now));
+  const subject = (slot, urgency) => ({ subject: { slot }, urgency, next: { kind: 'story', open: true, scene: 3, min: 10 } });
+  const plan = { subjects: [subject('chemie', 9), subject('physik', 1)], log: [{ slot: 'physik', at: now, day, min: 20, type: 'scene' }] };
+  const [first] = rankSubjects({ plan, mega: { history: ['physik'] }, prefer: null, now, allowed: () => true });
+  assert.equal(first.subject.slot, 'physik');
+});
+
+test('the time left between the steps is the one Home shows, also right after something was saved', async () => {
+  const { megaDay } = await app('views/common.js');
+  for (const min of [0, 12, 7]) {
+    if (min) await study(min);
+    const { ep } = await today(), day = await megaDay();
+    assert.equal(day.left, Math.round(ep.fullLeft));
+    assert.deepEqual(day.ep, ep);
+  }
+});

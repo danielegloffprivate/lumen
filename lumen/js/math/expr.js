@@ -244,6 +244,8 @@ export function holds(src, scope) {
 /* ---------------- LaTeX (for the live preview) ---------------- */
 /** 1.2e+24 → 1.2 \cdot 10^{24}; other numbers stay as they are */
 export const numTex = (s) => String(s).replace(/(\d)e\+?(-?\d+)/, '$1 \\cdot 10^{$2}').replace(/^(-?)1 \\cdot /, '$1');
+/** Whole numbers with five digits or more in groups of three: 31\,244\,900. Only for showing; tex = LaTeX without $ around it. */
+export const groupTex = (tex) => String(tex).replace(/(?<![\d.,}])\d{5,}/g, (d) => d.replace(/\B(?=(\d{3})+$)/g, '\\,'));
 const PREC = { '+': 1, '-': 1, '*': 2, '/': 2, '^': 4 };
 // Does it start with a minus (-4x)? Then it needs brackets after an operator, but not at the start.
 const leadsNeg = (n) => n.t === 'neg' || (n.t === 'bin' && n.op === '*' && leadsNeg(n.a));
