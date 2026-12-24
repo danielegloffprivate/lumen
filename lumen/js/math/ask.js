@@ -107,7 +107,11 @@ export function splitParts(text, keys) {
   for (const s of own) {
     // "Runde a) und c) auf ganze Ohm, b) auf 2 Dezimalen": every part gets its own half.
     const halves = s.split(new RegExp(`[,;]\\s+(?=(?:und )?[${keys.join('')}]\\))`));
-    parts.forEach((p) => { const mine = halves.filter((x) => x.includes(`${p.key})`)); if (mine.length) p.text += ` ${mine.join(', ')}`; });
+    // "a) bis c)" means b) too; "Alle Ergebnisse auf 2 Dezimalen, c) auf 3": the first half is for the parts without their own.
+    const all = halves.map((x) => x.replace(/([a-e])\) bis ([a-e])\)/g, (_, a, z) => keys.filter((k) => k >= a && k <= z).map((k) => `${k})`).join(' ')));
+    const whole = (x) => (/^\([^()]*$/.test(x) ? x.slice(1) : /^[^(]*\w\w\)$/.test(x) ? x.slice(0, -1) : x).replace(/(?<=\w)$/, '.'); // a half of "(… , …)"
+    const common = all.length > 1 && !/[a-e]\)/.test(all[0]) ? halves.slice(0, 1) : [];
+    parts.forEach((p) => { const mine = halves.filter((_, i) => all[i].includes(`${p.key})`)); const add = mine.length ? mine : common; if (add.length) p.text += ` ${whole(add.join(', '))}`; });
   }
   return { lead: verb && /\$/.test(verb) ? `${lead} ${verb}`.trim() : lead, parts, rule: rule.join(' ') };
 }

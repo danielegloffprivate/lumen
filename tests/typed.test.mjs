@@ -4,7 +4,8 @@ import test from 'node:test';
 import { app } from './app.mjs';
 
 const { checkAnswer } = await app('math/expr.js');
-const { specFrom } = await app('math/ask.js');
+const { specFrom, splitParts, askOf } = await app('math/ask.js');
+const { instantiate, answerText } = await app('math/templates.js');
 const verdict = (typed, spec) => { const r = checkAnswer(typed, spec); return r.ok ? 'right' : r.message ? 'told why' : 'wrong'; };
 const check = (rows, spec) => {
   const wrong = rows.map(([typed, ...x]) => ({ typed, want: x.at(-1), got: verdict(typed, spec(...x)), x })).filter((r) => r.want !== r.got);
@@ -49,6 +50,13 @@ test('one number', () => check([
   ['5/13', 'round(5/13,4)', 'auf 4 Dezimalen', 'right'], ['0', '0.00004', 'auf 2 Dezimalen', 'wrong'], ['0', 0, '', 'right'],
   ['1/0', 5, '', 'told why'], ['abc', 5, '', 'told why'], ['(3+4', 7, '', 'told why'], ['3*', 7, '', 'told why'],
   ['5;6', 5, '', 'told why'], ['', '5', '', 'told why'], ['5!', 120, '', 'right'], ['3 000 000', 3000000, '', 'right'],
+  ['1/√2', 'sqrt(2)/2', '', 'right'], ['2/√2', 'sqrt(2)/2', '', 'wrong'], ['5/pi', '5/pi', '', 'right'], ['3/ln(2)', '3/ln(2)', '', 'right'],
+  ['1/e', '1/e', '', 'right'], ['1/sin(30°)', 2, '', 'right'], ['8 1/s', 8, 'Frequenz in 1/s', 'right'], ['9Pi', '9*pi', '', 'right'],
+  ['1  1/2', 1.5, '', 'right'], ['33,3 %', '1/3', 'Wahrscheinlichkeit', 'right'], ['33 %', '1/3', 'Wahrscheinlichkeit', 'told why'],
+  ['33,4 %', '1/3', 'Wahrscheinlichkeit', 'wrong'], ['12 Prozent', 0.12, 'Anteil', 'right'], ['0,333…', '1/3', '', 'right'], ['2.5.', 2.5, '', 'right'],
+  ['ca. 28,3', '9*pi', '', 'right'], ['~28.3', '9*pi', '', 'right'], ['tan⁻¹(0,75)', 'atan(0.75)*180/pi', 'Winkel in Grad', 'right'],
+  ['9.11*10^-31', 9.109e-31, 'Masse in kg', 'right'], ['9.12*10^-31', 9.109e-31, 'Masse in kg', 'wrong'], ['0', 9.109e-31, 'Masse in kg', 'wrong'],
+  ['0', 'sin(pi)', '', 'right'], ['0', '3*cos(pi/2)', '', 'right'], ['0', '0.3-3*0.1', '', 'right'],
   ['tan(30°)*5', '5*tan(pi/6)', '', 'right'], ['4,2 Fr.', 4.2, 'Preis in Fr.', 'right'],
 ], (v, prompt) => specFrom({ kind: 'number', exprs: [String(v).replace(/e\+?(-?\d+)/, '*10^($1)')] }, prompt)));
 
@@ -77,3 +85,17 @@ test('expressions', () => check([
   ['sin⁻¹(x/4)', 'asin(x/4)', 'x', '', 'right'], ['1/2 x²', 'x^2/2', 'x', '', 'right'], ['x 1/2', 'x/2', 'x', '', 'right'],
   ['3z', '3*x', 'x', '', 'told why'],
 ], (e, v, prompt) => specFrom({ kind: 'expression', exprs: [e], vars: [v] }, prompt)));
+
+test('solutions: very small numbers are not shown as 0, and no explanation rounds more coarsely than the answer field allows', () => {
+  const make = (expr, step) => instantiate({ id: 't', text: 'Berechne den Wert.', params: [{ name: 'a', min: 1, max: 1, step: 1 }], answers: [{ label: 'x', kind: 'number', exprs: [expr] }], steps: [step] });
+  assert.equal(answerText(make('a*10^(-11)', '').answers[0]), 'x = 10^{-11}');
+  assert.equal(answerText(make('a*sin(pi)', '').answers[0]), 'x = 0');
+  assert.equal(make('a*0.89185', '$x \\approx {=round(a*0.89185,2)}$').steps[0], '$x \\approx 0{,}892$');
+  assert.equal(make('a*24063.0912', '$x \\approx {=a*24063.0912}$').steps[0], '$x \\approx 24063{,}09$');
+});
+
+test('the rounding rule of a task reaches every part it is meant for', () => {
+  const places = (end) => splitParts(`Gegeben. a) Weg? b) Zeit? c) Anzahl? ${end}`, ['a', 'b', 'c']).parts.map((p) => askOf(p.text)?.places);
+  assert.deepEqual(places('Gib alle Ergebnisse auf 2 Dezimalen an, c) auf 3 Dezimalen.'), [2, 2, 3]);
+  assert.deepEqual(places('Runde a) bis b) auf 2 Dezimalen, c) auf eine ganze Zahl.'), [2, 2, 0]);
+});

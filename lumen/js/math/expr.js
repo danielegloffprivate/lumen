@@ -6,8 +6,11 @@ import { readUnit, sameUnit, looksSame } from './units.js';
 /** Rounding as in school: a half goes away from zero (-2.875 → -2.88), also when the computer stores 1.575 as 1.57499…. */
 export const roundTo = (x, d = 0) => { const y = Math.abs(x) * 10 ** d; return (Math.sign(x) * Math.round(y + 1e-9 * Math.max(1, y / 1e4))) / 10 ** d || 0; };
 
+// Computers miss zero by a hair: 0.3 - 3·0.1 and sin(π) are 0 here, so that 1.6·10⁻¹⁶ always means a real, small number.
+const offZero = (x, a, b) => (Math.abs(x) < 2e-15 * Math.max(Math.abs(a), Math.abs(b)) ? 0 : x);
+const trig = (f) => (x) => { const y = f(x); return Math.abs(x) > 0.1 && Math.abs(y) < 4e-16 * Math.max(1, Math.abs(x)) ? 0 : y; };
 const FUNCS = {
-  sin: Math.sin, cos: Math.cos, tan: Math.tan, asin: Math.asin, acos: Math.acos, atan: Math.atan,
+  sin: trig(Math.sin), cos: trig(Math.cos), tan: trig(Math.tan), asin: Math.asin, acos: Math.acos, atan: Math.atan,
   arcsin: Math.asin, arccos: Math.acos, arctan: Math.atan, sinh: Math.sinh, cosh: Math.cosh, tanh: Math.tanh,
   sqrt: Math.sqrt, exp: Math.exp, ln: Math.log, lg: Math.log10, abs: Math.abs,
   log: (x, b) => (b === undefined ? Math.log10(x) : Math.log(x) / Math.log(b)),
@@ -35,7 +38,7 @@ function normalise(src) {
   return String(src)
     .replace(/[\u200b-\u200d\u2060\ufeff]/g, '').replace(/[\u00a0\u2000-\u200a\u202f\u205f]/g, ' ')
     .replace(/[−–—‐‑‒﹣－]/g, '-').replace(/[·×∙⋅•]/g, '*').replace(/[÷⁄∕:]/g, '/').replace(/π/g, 'pi')
-    .replace(/√/g, 'sqrt').replace(/[⁰¹²³⁴-⁹⁻⁺ⁿ]+/g, (m) => { const e = [...m].map((c) => UP[c]).join(''); return e.length > 1 ? `^(${e})` : `^${e}`; })
+    .replace(/(?<![a-zA-Z])P[iI](?![a-zA-Z])/g, 'pi').replace(/√/g, 'sqrt').replace(/[⁰¹²³⁴-⁹⁻⁺ⁿ]+/g, (m) => { const e = [...m].map((c) => UP[c]).join(''); return e.length > 1 ? `^(${e})` : `^${e}`; })
     .replace(/[₀-₉]/g, (c) => String(c.charCodeAt(0) - 0x2080)).replace(/\*\*/g, '^');
 }
 /** How numbers are typed: 1'200, 1 200, 1,234,567 · 1 1/2, 2½ · 2e5, 2,5x10^-3 · ,5. euler: "2e-1" is 2·e − 1, not 0.2. */
@@ -47,7 +50,7 @@ function typedNumbers(s, euler = false) {
     .replace(/(?<=[.,]\d{3}(?: \d{3})*) (?=\d{1,3}(?!\d|\/))/g, '')
     .replace(/(?<![\w.,])\d{1,3}(?:(?:,\d{3}){2,}|(?:\.\d{3}){2,})(?![\d.,])/g, (m) => m.replace(/[.,]/g, ''))
     .replace(/(^|[-+*/(;=^]\s*),(?=\d)/g, (_, a) => `${a}0.`)
-    .replace(/(?<![\w.,)^/])(\d+) (\d+)\/(\d+)(?![\d.,])/g, (m, a, b, c) => (+b < +c ? `(${a}+${b}/${c})` : m))
+    .replace(/(?<![\w.,)^/])(\d+) +(\d+) ?\/ ?(\d+)(?![\d.,])/g, (m, a, b, c) => (+b < +c ? `(${a}+${b}/${c})` : m))
     .replace(/(\d)\s*[xX]\s*(?=10\s*\^)/g, '$1*').replace(/(\d) +(?=10\s*\^)/g, '$1*')
     .replace(/(\d+(?:[.,]\d+)?)\s*E\s*([-+]?\d+)/g, '($1*10^($2))')
     .replace(/(\d+(?:[.,]\d+)?)e([-+]?\d+)(?![\d.,]*\s*[a-zA-Z(^])/g, euler ? '$&' : '($1*10^($2))');
@@ -206,7 +209,7 @@ export function evaluate(ast, scope = {}) {
     case 'bin': {
       const a = evaluate(ast.a, scope), b = evaluate(ast.b, scope);
       switch (ast.op) {
-        case '+': return a + b; case '-': return a - b; case '*': return a * b; case '/': return a / b;
+        case '+': return offZero(a + b, a, b); case '-': return offZero(a - b, a, b); case '*': return a * b; case '/': return a / b;
         case '^': return a < 0 && Number.isFinite(b) && Math.abs(b) < 1 && Math.round(1 / b) % 2 === 1 && Math.abs(1 / b - Math.round(1 / b)) < 1e-9 ? -Math.pow(-a, b) : Math.pow(a, b);
         default: return NaN;
       }
@@ -283,7 +286,7 @@ export function toTex(ast) {
 /* ---------------- reading a typed answer ---------------- */
 /** What is behind the last "=": x₁ = 3, f'(2) = 5, y = 2x + 1. A name that stands behind it (2x + 1 = y) is dropped too. */
 function withoutLabel(s, vars = []) {
-  s = s.trim().replace(/^.*[∈]\s*/, '').replace(/^\(?\s*[a-zA-Z]?\w*\s*(?:<=|>=|[<>≤≥])\s*=?\s*(?=[-+\d(.,])/, '');
+  s = s.trim().replace(/^(~|ca\.?|circa|etwa|rund)\s*(?=[-+\d.,])/i, '').replace(/^.*[∈]\s*/, '').replace(/^\(?\s*[a-zA-Z]?\w*\s*(?:<=|>=|[<>≤≥])\s*=?\s*(?=[-+\d(.,])/, '');
   const parts = s.split(/[=≈≔]/).map((x) => x.trim());
   if (parts.length < 2) return s;
   const last = parts.at(-1);
@@ -309,11 +312,11 @@ export function splitAnswer(src, want = 0) {
 const CURRENCY = /^(CHF|Fr\.?|€|\$)\s*(?=[-\d.])/i;
 /** "48 km/h" → { num: "48", tail: "km/h" }: the words or units behind a number. Functions and constants belong to the number. */
 export function cutTail(src) {
-  const s = src.trim().replace(CURRENCY, '').replace(/\.-+$/, '');
+  const s = src.trim().replace(CURRENCY, '').replace(/\.-+$|(?<=[\d)%])[.…]+$/, '');
   // "3 sin(2)", "2 pi", "4 sqrt(2)" are calculations, not units ("5 min" is not the function min)
   const calculation = new RegExp(`^(${FUNC_NAMES.filter((f) => !/^(min|max|sign|ceil|floor|binom|isint|gcd)$/.test(f)).join('|')}|pi|e)(?![a-zäöüV])`);
   const m = [/^(.*?[\d)!}])(\s*)((?:°\s*C\b|1?\/\s*(?=[a-zA-Zµμ°])|[a-zA-ZäöüÄÖÜµμΩ°%‰€$Å])(?:[^=;]*))$/, /^(.*(?:pi|[)\d]\s*e))(\s+)([a-zA-ZäöüµμΩ°%‰€$Å][^=;]*)$/]
-    .map((re) => re.exec(s)).find((x) => x && !calculation.test(x[3]) && !/\)[^(]*$/.test(x[3].replace(/\([^()]*\)/g, '')));
+    .map((re) => re.exec(s)).find((x) => x && !calculation.test(x[3].replace(/^1?\/\s*/, '')) && !/\)[^(]*$/.test(x[3].replace(/\([^()]*\)/g, '')));
   if (!m) return { num: s, tail: '' };
   return { num: m[1], tail: m[3].trim() };
 }
@@ -332,7 +335,7 @@ function readValue(part, spec = {}) {
     if (power && +power[2] === want.power && sameUnit({ dim: got.dim, f: got.f * 10 ** want.power }, want)) return value(power[1].replace(/\*\s*$/, ''));
     if (/^°$/.test(tail) && want?.dim !== 'deg1') { // 30° is an angle; in a task without degrees it is π/6
       if (!spec.degrees) return value(`${num}°`);
-    } else if (/^%$/.test(tail) && want?.dim !== 'pct1') {
+    } else if (/^(%|Prozent)$/.test(tail) && want?.dim !== 'pct1') {
       if (want) return { message: `Give the result in ${want.text}.` };
       share = !/%|Prozent|percent/i.test(spec.words || '');
       if (!share) { const x = value(num); return { ...x, other: x.v / 100 }; }
@@ -343,7 +346,7 @@ function readValue(part, spec = {}) {
     }
   }
   const x = value(num);
-  return share ? { ...x, v: x.v / 100, src: null } : x;
+  return share ? { ...x, v: x.v / 100, src: shape(num) ? `(${num})*10^(-2)` : null } : x; // 33,3 % is 0.333
 }
 function value(src) {
   const ast = parse(src), v = evaluate(ast), other = /\de[-+]?\d/.test(src) ? evaluate(parse(src, { euler: true })) : undefined;
@@ -412,7 +415,7 @@ export function judgeNumber(src, v, expected, ask = null) {
   if (!mag) return 'no';
   // The stored result is rounded already: the exact one counts as well.
   if (ask?.exact != null && judgeNumber(src, v, ask.exact, { places: ask.places, sig: ask.sig }) === 'ok') return 'ok';
-  const near = diff <= 0.01 * mag ? 'near' : 'no', f = shape(src), p = ask?.places, whole = Math.abs(expected - Math.round(expected)) < 1e-9 * Math.max(1, mag);
+  const near = diff <= 0.01 * mag ? 'near' : 'no', f = shape(src), p = ask?.places, whole = mag > 0.5 && Math.abs(expected - Math.round(expected)) < 1e-9 * Math.max(1, mag);
   if (whole && mag < 1e5 && !(p > 0)) return near;
   const wiped = p != null && roundTo(expected, p) === 0;
   const s = ask?.sig || 3;
@@ -476,7 +479,7 @@ export function checkAnswer(userSrc, spec) {
       if (r !== 'ok' && x.other != null && judgeNumber(null, x.other, w, spec.ask) === 'ok') return 'ok';
       if (r !== 'ok' && x.ast && /[a-z]/.test(x.src || '')) {
         const d = evaluate(inDegrees(x.ast));
-        if (Math.abs(d - x.v) > 1e-9 && judgeNumber(null, d, w, spec.ask) === 'ok') return /(asin|acos|atan|arc)/.test(x.src) && spec.unit?.dim === 'deg1' ? 'ok' : 'radians';
+        if (Math.abs(d - x.v) > 1e-9 && judgeNumber(null, d, w, spec.ask) === 'ok') return /asin|acos|atan|arc|(sin|cos|tan)\^\(?-1/.test(x.src) && spec.unit?.dim === 'deg1' ? 'ok' : 'radians';
       }
       return r;
     };
@@ -518,16 +521,17 @@ export function sameFunction(ast, spec, vars = spec.vars?.length ? spec.vars : [
 /** Pretty number for display in solutions. */
 export function fmt(v, { frac = false, decimals = null } = {}) {
   if (!Number.isFinite(v)) return '?';
-  if (Math.abs(v - Math.round(v)) < 1e-9) return String(Math.round(v));
+  if (!v || (Math.abs(v) > 0.5 && Math.abs(v - Math.round(v)) < 1e-9)) return String(Math.round(v)); // 10⁻¹¹ is not 0
   if (frac) {
     const f = toFraction(v);
     if (f) return `${f[0] < 0 ? '-' : ''}\\frac{${Math.abs(f[0])}}{${f[1]}}`;
   }
   if (decimals != null) return String(roundTo(v, decimals));
-  return String(parseFloat(v.toPrecision(6)));
+  return String(Math.abs(v) >= 1e4 && Math.abs(v) < 1e12 ? roundTo(v, 2) : parseFloat(v.toPrecision(6))); // 24063.09, not 24063.1
 }
 
 export function toFraction(v, maxDen = 1000) {
+  if (v && Math.abs(v) < 0.5 / maxDen) return null;
   let h1 = 1, h0 = 0, k1 = 0, k0 = 1, x = v;
   for (let i = 0; i < 25; i++) {
     const a = Math.floor(x);
