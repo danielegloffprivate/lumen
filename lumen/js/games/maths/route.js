@@ -203,7 +203,7 @@ const btn = (text, onclick, cls = 'btn') => h('button', { class: cls, type: 'but
 const cols = (list) =>
   h(
     'div',
-    { style: { display: 'flex', flexWrap: 'wrap', gap: '.5rem 1.2rem', alignItems: 'center' } },
+    { class: 'route-fields' },
     list.map((s) => tex(s)),
   );
 const readNum = (s) => {
@@ -236,9 +236,9 @@ function fields(list, onEnter) {
     list.map((f, i) =>
       h(
         'label',
-        { style: { display: 'flex', alignItems: 'center', gap: '.5rem', flex: `1 1 ${list.length > 2 ? 78 : 110}px`, minWidth: 0 } },
+        { class: 'route-field', style: { flex: `1 1 ${list.length > 2 ? 78 : 110}px` } },
         tex(`${f.l}=`),
-        h('span', { style: { flex: '1 1 0', minWidth: 0 } }, ins[i]),
+        h('span', { class: 'route-input' }, ins[i]),
         f.u ? h('span', { class: 'small muted' }, f.u) : null,
       ),
     ),
@@ -356,8 +356,8 @@ function playWalk(stage, t, ctx) {
     guess = t.kind === 'predict',
     best = t.reach && !guess ? shortest(t).length : 0;
   const p = plane({ x: t.box[0], y: t.box[1], equal: true, axes: false, label: 'Grid with the start, the goal and your route' });
-  const eqn = h('div', { style: { textAlign: 'center', margin: '.8rem 0 .2rem' } }),
-    note = h('div', { class: 'small muted', style: { textAlign: 'center' } }),
+  const eqn = h('div', { class: 'route-eq' }),
+    note = h('div', { class: 'small muted route-say' }),
     ctl = h('div', { class: 'stack' });
   let way = [],
     open = true,
@@ -448,7 +448,7 @@ function playWalk(stage, t, ctx) {
       eqn.append(
         h(
           'div',
-          { style: { marginTop: '.5rem' } },
+          { class: 'route-next' },
           tex(`${planeTex(t.plane.n, '').slice(0, -1)}=${dot(t.plane.n, q)}`),
           h('span', { class: 'small muted' }, `  goal: ${num(t.plane.c)}`),
         ),
@@ -638,7 +638,7 @@ function playWalk(stage, t, ctx) {
 
 function playTap(stage, t, ctx) {
   const p = plane({ x: t.box[0], y: t.box[1], equal: true, axes: !!t.num, label: 'Grid: tap a point' });
-  const note = h('div', { class: 'small muted', style: { textAlign: 'center', marginTop: '.5rem' } }),
+  const note = h('div', { class: 'small muted route-note' }),
     ctl = h('div', { class: 'stack' });
   let q = null,
     open = true;
@@ -657,7 +657,7 @@ function playTap(stage, t, ctx) {
       t.unit ? h('div', null, t.unit) : '',
       h(
         'div',
-        { style: { minHeight: '1.5em' } },
+        { class: 'route-line' },
         !q
           ? 'Tap the grid.'
           : t.arrow || !t.num

@@ -94,11 +94,11 @@ export default exercise({
     const shown = (s) =>
       h(
         'span',
-        { style: { display: 'block', overflowX: 'auto', overflowY: 'hidden', whiteSpace: 'nowrap', padding: '.15rem 0' } },
+        { class: 'line-scroll' },
         tex(`\\displaystyle ${s}`),
       );
     const rows = t.lines.map((l, i) =>
-      h('button', { class: 'option', style: { fontSize: '1.08rem', minHeight: '48px' }, onclick: () => tap(i) }, shown(texOf(t, i))),
+      h('button', { class: 'option line-option', onclick: () => tap(i) }, shown(texOf(t, i))),
     );
     const list = h('div', { class: 'options' }, rows);
     const fit = (r) => {
@@ -110,7 +110,7 @@ export default exercise({
     below.replaceChildren(
       h(
         'p',
-        { class: 'ex-do', style: { margin: 0 } },
+        { class: 'ex-do no-gap' },
         h('b', null, 'In welcher Zeile passiert der Fehler?'),
         h('br'),
         'Genau eine Zeile ist falsch. Danach wird mit ihr richtig weitergerechnet.',
@@ -245,7 +245,7 @@ export default exercise({
       below.replaceChildren(
         h(
           'p',
-          { class: 'ex-do', style: { margin: 0 } },
+          { class: 'ex-do no-gap' },
           h('b', null, 'Hier steckt der Fehler.'),
           h('br'),
           'Wie heisst diese Zeile richtig?',

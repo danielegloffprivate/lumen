@@ -7,13 +7,13 @@ export default exercise({
   id: 'clues', name: 'Who or what is it?', icon: 'quiz', blurb: 'Solve the riddle with as few clues as you can',
 
   play(stage, t, ctx) {
-    const n = t.clues.length, out = new Set(), list = h('div', { style: { display: 'grid', gap: '.5rem' } });
+    const n = t.clues.length, out = new Set(), list = h('div', { class: 'clue-list' });
     let open = 1, used = 0;
     const order = shuffle(t.answers.map((_, i) => i));
     const word = Math.max(...t.answers.flatMap((a) => a.split(/[\s-]+/)).map((w) => w.length)), two = word <= 10 && t.answers.every((a) => a.length <= 22);
     const row = { display: 'grid', gridTemplateColumns: '1.5rem minmax(0, 1fr)', alignItems: 'baseline', textAlign: 'left', margin: 0, padding: '.7rem .9rem', lineHeight: 1.5 };
-    const clue = (i) => h('div', { class: 'card', style: { ...row, opacity: used && i >= used ? 0.7 : 1 } }, h('b', { style: { color: 'var(--accent)' }, 'aria-label': `Clue ${i + 1}` }, i + 1),
-      h('div', { style: { minWidth: 0 } }, used && i >= used ? h('div', { class: 'small muted' }, 'Not needed') : null, words(ctx, t.clues[i])));
+    const clue = (i) => h('div', { class: 'card', style: { ...row, opacity: used && i >= used ? 0.7 : 1 } }, h('b', { class: 'accent-text', 'aria-label': `Clue ${i + 1}` }, i + 1),
+      h('div', { class: 'min-0' }, used && i >= used ? h('div', { class: 'small muted' }, 'Not needed') : null, words(ctx, t.clues[i])));
     const tiles = () => {
       const rest = n - open;
       list.replaceChildren(...t.clues.slice(0, open).map((_, i) => clue(i)));
@@ -35,8 +35,8 @@ export default exercise({
     function finish(found) {
       used = open; open = n; tiles();
       const how = !found ? 'This was the answer' : out.size ? `Found after ${out.size} wrong ${out.size > 1 ? 'guesses' : 'guess'}, with ${used} of ${n} clues` : used === n ? 'Solved with all the clues' : `Solved with ${used} of ${n} clues`;
-      const top = h('div', { class: 'card', style: { margin: 0 } }, words(ctx, t.answers[0], { style: { fontSize: 'var(--t-xl)', fontWeight: 600, lineHeight: 1.3 } }),
-        h('div', { class: 'small muted', style: { marginTop: '.3rem' } }, `${how}.${!found || out.size ? '' : used === 1 ? ' It does not get better than that.' : used < n ? ' The fewer, the more impressive.' : ' Next time, try with fewer: that is more impressive.'}`));
+      const top = h('div', { class: 'card no-gap' }, words(ctx, t.answers[0], { class: 'answer-big' }),
+        h('div', { class: 'small muted clue-how' }, `${how}.${!found || out.size ? '' : used === 1 ? ' It does not get better than that.' : used < n ? ' The fewer, the more impressive.' : ' Next time, try with fewer: that is more impressive.'}`));
       stage.replaceChildren(top, list);
       move(top, [{ opacity: 0, transform: 'scale(.96)' }, { opacity: 1, transform: 'none' }]);
       focus(top);

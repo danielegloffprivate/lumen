@@ -12,7 +12,7 @@ export default exercise({
   play(stage, t, ctx) {
     const lang = langOf(ctx), all = t.hits.length, on = new Set(), done = new Set(), els = {}, ink = {};
     let misses = 0;
-    const text = h('div', { class: 'card', lang, style: { fontSize: 'var(--t-l)', lineHeight: '2.75rem', whiteSpace: 'pre-line', overflowWrap: 'break-word', padding: '.6rem 1.15rem' } },
+    const text = h('div', { class: 'card mark-text', lang },
       t.parts.map((p, i) => {
         if (!wordy(p)) return p;
         const [a, b, c] = cut(p);

@@ -141,16 +141,16 @@ const lying = (t, W) => t.kind === 'bars' && Math.max(...t.x.map((x) => wide(x, 
 /** The chart with its tap areas and the line where values are read. onTap(index). set({ marks, cur, over, step }) redraws.
  *  step: arrows beside the values walk to the neighbour, where months or bars are too narrow to hit safely. */
 function chartEl(t, L, onTap) {
-  const list = names(t, L), svg = document.createElementNS(NS, 'svg'), note = h('div', { class: 'small muted', style: { marginTop: '.4rem' } });
+  const list = names(t, L), svg = document.createElementNS(NS, 'svg'), note = h('div', { class: 'small muted chart-hint' });
   svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', t.title); Object.assign(svg.style, { display: 'block', width: '100%' });
   const values = (i) => (t.kind === 'climate' ? [[C.c, withUnit(t.temp[i], '°C', L)], [C.b, withUnit(t.rain[i], 'mm', L)]] : t.kind === 'pyramid' ? [[C.b, `${WORDS[L].m} ${withUnit(t.m[i], t.unit, L)}`], [C.c, `${WORDS[L].f} ${withUnit(t.f[i], t.unit, L)}`]] : [[t.kind === 'line' ? C.c : C.b, withUnit(t.y[i], t.unit, L)]]);
-  const taps = list.map((name, i) => h('button', { type: 'button', 'data-i': i, 'aria-label': `${name}: ${values(i).map((v) => v[1]).join(', ')}`, style: { position: 'absolute', padding: 0, border: 0, background: 'none', boxShadow: 'none', cursor: 'pointer', touchAction: 'manipulation' }, onclick: () => { vibrate(8); onTap(i); } }));
-  const box = h('div', { style: { position: 'relative' } }, svg, taps), read = h('div', { style: { minHeight: '3.2rem', display: 'grid', flex: 1, minWidth: 0, placeItems: 'center', textAlign: 'center', margin: '.2rem 0 .5rem', lineHeight: 1.35 }, 'aria-live': 'polite' });
-  const arrow = (d, label, sign) => h('button', { class: 'btn ghost', 'aria-label': label, style: { width: '44px', minHeight: '44px', padding: 0, flex: 'none', }, onclick: () => onTap(s.cur < 0 ? (d * dir > 0 ? 0 : list.length - 1) : (s.cur + d * dir + list.length) % list.length) }, icon(sign, 20));
+  const taps = list.map((name, i) => h('button', { type: 'button', 'data-i': i, 'aria-label': `${name}: ${values(i).map((v) => v[1]).join(', ')}`, class: 'chart-spot', onclick: () => { vibrate(8); onTap(i); } }));
+  const box = h('div', { class: 'is-relative' }, svg, taps), read = h('div', { class: 'chart-read', 'aria-live': 'polite' });
+  const arrow = (d, label, sign) => h('button', { class: 'btn ghost chart-step', 'aria-label': label, onclick: () => onTap(s.cur < 0 ? (d * dir > 0 ? 0 : list.length - 1) : (s.cur + d * dir + list.length) % list.length) }, icon(sign, 20));
   const back = arrow(-1, 'previous one', 'back'), on = arrow(1, 'next one', 'next');
-  const el = h('div', { class: 'card', style: { padding: '.8rem .7rem' } }, h('b', { lang: L, style: { display: 'block', textAlign: 'center', hyphens: 'auto', textWrap: 'balance', marginBottom: '.4rem' } }, rich(t.title)), h('div', { class: 'row', style: { gap: '.3rem' } }, back, read, on), box, note);
+  const el = h('div', { class: 'card chart-card' }, h('b', { lang: L, class: 'chart-title' }, rich(t.title)), h('div', { class: 'row chart-steps' }, back, read, on), box, note);
   let s = { marks: new Map(), cur: -1, over: false, step: false }, width = 0, dir = 1;
-  const valueEl = (i) => h('div', null, h('div', { class: 'small' }, list[i]), h('div', { class: 'row num', style: { justifyContent: 'center', flexWrap: 'wrap', gap: '0 .9rem', fontWeight: 700, fontSize: t.kind === 'pyramid' ? '.9rem' : null } }, values(i).map(([c, v]) => h('span', null, h('i', { style: { display: 'inline-block', width: '10px', height: '10px', background: c, marginRight: '.4rem' } }), v))));
+  const valueEl = (i) => h('div', null, h('div', { class: 'small' }, list[i]), h('div', { class: 'row num chart-legend', style: { fontSize: t.kind === 'pyramid' ? '.9rem' : null } }, values(i).map(([c, v]) => h('span', null, h('i', { class: 'chart-dot', style: { background: c } }), v))));
   /** keeps room for the longest values, so that the chart never jumps away under the finger */
   const reserve = () => { read.style.minHeight = 0; read.style.minHeight = `${Math.max(44, ...list.map((_, i) => { read.replaceChildren(valueEl(i)); return read.offsetHeight; }))}px`; };
   function draw(first) {
@@ -189,7 +189,7 @@ export default exercise({
 
     function ask() {
       const a = t.asks[k]; picked = new Set(); missed = new Set(); cur = -1; open = true;
-      top.replaceChildren(h('div', { class: 'ex-do' }, h('div', { class: 'small muted' }, `Question ${k + 1} of ${t.asks.length}`), h('div', { lang: L }, rich(a.q)), a.tap ? h('div', { class: 'small', style: { marginTop: '.2rem' } }, h('b', null, `Mark ${a.tap.length > 1 ? `${a.tap.length} ${many}` : `one ${one}`} in the chart.`)) : null));
+      top.replaceChildren(h('div', { class: 'ex-do' }, h('div', { class: 'small muted' }, `Question ${k + 1} of ${t.asks.length}`), h('div', { lang: L }, rich(a.q)), a.tap ? h('div', { class: 'small chart-note' }, h('b', null, `Mark ${a.tap.length > 1 ? `${a.tap.length} ${many}` : `one ${one}`} in the chart.`)) : null));
       const way = wayOut('Show me', () => { ctx.slip(); solved(); });
       if (a.tap) { way.classList.remove('block'); return below.replaceChildren(h('div', { class: 'btn-row' }, way, h('button', { class: 'btn primary', onclick: check }, 'Check'))); }
       const list = options(a.o, 0, (ok, i, b) => { markOption(list, b, ok); if (ok) return solved(); ctx.slip(`Not this one. Compare the ${many} again: a tap shows the exact values.`); }, L);
@@ -216,7 +216,7 @@ export default exercise({
       const no = new Map(), several = t.asks.filter((a) => a.tap).length > 1; // two marked questions: the chart shows which mark belongs to which
       if (several) t.asks.forEach((a, i) => a.tap?.forEach((x) => no.set(x, no.has(x) ? `${no.get(x)}+${i + 1}` : `${i + 1}`)));
       picked = new Set(t.asks.flatMap((a) => a.tap || [])); cur = -1; show({ over: true, no }); top.remove();
-      below.replaceChildren(h('div', { class: 'card' }, h('div', { class: 'small muted' }, 'What the chart told you'), t.asks.map((a, i) => h('div', { style: { marginTop: '.7rem', lineHeight: 1.45 } }, h('div', { class: 'small muted' }, several ? `${i + 1}. ` : '', rich(a.q)), h('b', null, rich(answer(a))), h('div', { class: 'small' }, rich(a.why))))));
+      below.replaceChildren(h('div', { class: 'card' }, h('div', { class: 'small muted' }, 'What the chart told you'), t.asks.map((a, i) => h('div', { class: 'chart-end' }, h('div', { class: 'small muted' }, several ? `${i + 1}. ` : '', rich(a.q)), h('b', null, rich(answer(a))), h('div', { class: 'small' }, rich(a.why))))));
       ctx.done(true, t.end);
     }
     stage.append(top, chart.el, below); ask(); show(); chart.start();

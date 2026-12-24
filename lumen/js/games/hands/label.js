@@ -51,8 +51,8 @@ export default exercise({
     function start(pic, fig) {
       const names = new Map(t.hide.map((s) => [textOf(s), whole(s)]));
       const alt = pic.getAttribute('aria-label');
-      const figure = h('figure', { class: 'figure drawn' }, pic, h('div', { style: { height: '.9rem' } }));
-      const ask = h('p', { class: 'ex-goal', 'aria-live': 'polite', style: { minHeight: '3.2em' } }), pool = h('div', { class: 'pick-row', lang: langOf(ctx) });
+      const figure = h('figure', { class: 'figure drawn' }, pic, h('div', { class: 'label-room' }));
+      const ask = h('p', { class: 'ex-goal label-ask', 'aria-live': 'polite' }), pool = h('div', { class: 'pick-row', lang: langOf(ctx) });
       const show = wayOut('Show me one', help);
       stage.append(h('p', { class: 'ex-goal' }, 'Some names have fallen off this drawing. Put them back.'), figure, ask, pool, show);
       pic.setAttribute('role', 'group'); pic.setAttribute('aria-label', 'Drawing with numbered places');
@@ -71,9 +71,7 @@ export default exercise({
       let spot = null, chip = null, misses = 0, left = spots.length;
       spots.forEach((s, n) => {
         s.n = n + 1; s.el.style.visibility = 'hidden';
-        s.b = h('button', { 'data-place': s.i, 'aria-label': `Place ${s.n}`, 'aria-pressed': 'false', onclick: (e) => { e.stopPropagation(); pickSpot(nearest(e) || s); }, style: {
-          position: 'absolute', left: `${(s.x / W) * 100}%`, top: `${(s.y / H) * 100}%`, width: `${SIZE}px`, height: `${SIZE}px`, margin: `${-SIZE / 2}px 0 0 ${-SIZE / 2}px`, padding: 0, border: 0,
-          font: '700 14px/1 system-ui, sans-serif', cursor: 'pointer', boxShadow: '0 2px 6px rgb(0 0 0 / .45)', transition: 'transform .18s var(--out), background .15s' } }, String(s.n));
+        s.b = h('button', { class: 'label-spot', 'data-place': s.i, 'aria-label': `Place ${s.n}`, 'aria-pressed': 'false', onclick: (e) => { e.stopPropagation(); pickSpot(nearest(e) || s); }, style: { left: `${(s.x / W) * 100}%`, top: `${(s.y / H) * 100}%`, width: `${SIZE}px`, height: `${SIZE}px`, margin: `${-SIZE / 2}px 0 0 ${-SIZE / 2}px` } }, String(s.n));
         pic.append(s.b);
       });
       function nearest(e) {
@@ -88,7 +86,7 @@ export default exercise({
       const often = (k) => spots.filter((s) => s.k === k && !s.done).length;     // a name can stand at several places
       const chips = shuffle([...[...names].filter(([k]) => often(k)).map(([k, s]) => ({ k, s })), ...(t.extra || []).map((s) => ({ k: textOf(s), s: whole(s) }))]);
       chips.forEach((c) => {
-        c.b = h('button', { class: 'btn', 'aria-pressed': 'false', onclick: () => pickChip(c), style: { flex: '0 1 auto', minWidth: '44px', minHeight: '46px', maxWidth: '100%', padding: '.5rem .85rem', display: 'block', whiteSpace: 'normal', overflowWrap: 'anywhere', hyphens: 'auto', textAlign: 'center' } }, h('span', null, rich(c.s)), c.x = h('span', { class: 'num', style: { opacity: 0.7, fontWeight: 400 } }));
+        c.b = h('button', { class: 'btn label-name', 'aria-pressed': 'false', onclick: () => pickChip(c) }, h('span', null, rich(c.s)), c.x = h('span', { class: 'num label-n' }));
         pool.append(c.b);
       });
 

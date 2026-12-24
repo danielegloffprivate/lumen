@@ -29,7 +29,7 @@ export function wipe(el, color, thick = '100%', y = '50%') {
   return (on = true) => { void el.offsetWidth; el.style.backgroundSize = `${on ? 100 : 0}% ${thick}`; };
 }
 /** Small check mark inside running text */
-export const tick = (label) => h('span', { style: { color: 'var(--good)', whiteSpace: 'nowrap' }, role: 'img', 'aria-label': label }, '\u2060', h('span', { style: { display: 'inline-block', verticalAlign: '-.15em', marginLeft: '.15em' }, 'aria-hidden': 'true' }, icon('check', 16)));
+export const tick = (label) => h('span', { class: 'spot-good', role: 'img', 'aria-label': label }, '\u2060', h('span', { class: 'spot-sign', 'aria-hidden': 'true' }, icon('check', 16)));
 
 /** Hints begin with "Dieser Satz stimmt." for a tapped sentence that is right. At the corrections only the rest fits. */
 const cue = (hint) => hint.replace(/^(?:Dies|Das|Die|Der|This|That|The|Cett?e?|C'est|Le|La|L')[^.!?:]*[.!]\s*/, '');
@@ -41,7 +41,7 @@ export default exercise({
     const lang = langOf(ctx), under = 'underline dotted 1px var(--faint)';
     let found = false;
     const sentences = t.text.map((s, i) => piece(i, rich(s), { textDecoration: under, textUnderlineOffset: '.4em' }));
-    const text = h('div', { class: 'card', lang, style: { lineHeight: 2.1, fontSize: 'var(--t-m)', overflowWrap: 'break-word', hyphens: 'auto', hyphenateLimitChars: '12 5 4' } }, sentences.map((s) => [s, ' ']));
+    const text = h('div', { class: 'card spot-text', lang }, sentences.map((s) => [s, ' ']));
     const ask = h('p', { class: 'small muted' }, 'One sentence is wrong. Tap it.');
     const out = wayOut('Show me the sentence', () => { ctx.slip(); if (found) solve(); else open(); });
     const below = h('div', { class: 'stack' }, out);
@@ -63,7 +63,7 @@ export default exercise({
       bring(list);
     }
     function solve() {
-      const bad = sentences[t.wrong], good = h('ins', { class: 'fade-in', style: { textDecoration: 'none', fontWeight: 600 } }, rich(t.fixes[0]), tick('corrected'));
+      const bad = sentences[t.wrong], good = h('ins', { class: 'fade-in spot-fixed' }, rich(t.fixes[0]), tick('corrected'));
       sentences.forEach((s) => { s.style.opacity = ''; });
       bad.style.opacity = '.6'; bad.after(' ', good); wipe(good, 'oklch(.78 .11 150 / .2)', '1.6em')();
       ask.textContent = 'The corrected text'; below.remove();

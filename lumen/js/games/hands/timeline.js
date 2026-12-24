@@ -13,16 +13,16 @@ export default exercise({
     const text = words(ctx.option), [first, ...queue] = shuffle(t.items.map(([s, v, shown]) => ({ s, v, shown, tries: 0 })));
     const line = [first];
     let at = 0, slips = 0;
-    const waiting = queue.map((c) => h('div', { class: 'card', style: { position: 'relative', margin: 0, padding: '.7rem .9rem', display: 'grid', placeItems: 'center', minHeight: '3.6rem', textAlign: 'center', fontSize: 'var(--t-l)', lineHeight: 1.35, background: 'var(--float)' } }, h('div', text, rich(c.s))));
-    const note = h('div', { class: 'small', 'aria-live': 'polite', style: { marginTop: '.5rem', minHeight: '1.6em' } });
+    const waiting = queue.map((c) => h('div', { class: 'card time-card' }, h('div', text, rich(c.s))));
+    const note = h('div', { class: 'small time-note', 'aria-live': 'polite' });
     // stays in view while the line below scrolls
-    const top = h('div', { style: { position: 'sticky', top: 'env(safe-area-inset-top, 0px)', zIndex: 8, background: 'var(--bg)', padding: '.5rem 0 .35rem', boxShadow: '0 10px 10px -8px rgb(4 10 11 / .5)' } }, pile(waiting), note);
+    const top = h('div', { class: 'time-top' }, pile(waiting), note);
     const goal = h('p', { class: 'ex-goal', ...text }, rich(t.goal));
-    const end = (s) => h('div', { class: 'small muted', style: { padding: '.15rem 0 .15rem 2.6rem' } }, h('span', text, rich(s)));
-    const rail = h('i', { 'aria-hidden': 'true', style: { position: 'absolute', left: '13px', top: '.8rem', bottom: '.8rem', width: '3px', background: 'var(--line-2)' } });
-    const fill = h('i', { 'aria-hidden': 'true', style: { position: 'absolute', inset: 0, background: 'var(--accent)', transformOrigin: 'top', transition: 'transform .25s' } });
+    const end = (s) => h('div', { class: 'small muted time-end' }, h('span', text, rich(s)));
+    const rail = h('i', { 'aria-hidden': 'true', class: 'time-rail' });
+    const fill = h('i', { 'aria-hidden': 'true', class: 'time-fill' });
     rail.append(fill);
-    const list = h('div'), track = h('div', { style: { position: 'relative' } }, rail, end(t.from), list, end(t.to));
+    const list = h('div'), track = h('div', { class: 'is-relative' }, rail, end(t.from), list, end(t.to));
     const show = wayOut('Show me the place', () => {
       const c = queue[at];
       slips += 2; c.tries++; ctx.slip(); put();
@@ -33,15 +33,15 @@ export default exercise({
     const place = (c) => { const i = line.findIndex((x) => x.v > c.v); return i < 0 ? line.length : i; };
     waiting.forEach((el) => drag(el, (x) => x.closest('[data-gap]:not(:disabled)'), (x) => choose(+x.dataset.gap)));
 
-    const row = (c) => (c.el ??= h('div', { 'data-item': '', style: { position: 'relative', paddingLeft: '2.6rem' } },
-      h('i', { 'aria-hidden': 'true', style: { position: 'absolute', left: '8px', top: 'calc(50% - 6.5px)', width: '13px', height: '13px', background: 'var(--accent)' } }),
-      h('div', { class: 'card', style: { margin: 0, padding: '.55rem .8rem', lineHeight: 1.35 } },
+    const row = (c) => (c.el ??= h('div', { 'data-item': '', class: 'time-row' },
+      h('i', { 'aria-hidden': 'true', class: 'time-dot' }),
+      h('div', { class: 'card time-item' },
         h('div', text, rich(c.s)), h('b', { class: 'small', ...text, style: { ...text.style, display: 'block', color: 'var(--accent)' } }, rich(c.shown)))));
     // 44 px high for the finger, but only 28 px of room: the rest lies over the tiles beside it
     const gap = (i) => h('button', { 'data-gap': i, 'aria-label': i === 0 ? 'Put it at the top' : i === line.length ? 'Put it at the bottom' : `Put it between ${line[i - 1].s} and ${line[i].s}`.replace(/[*$]/g, ''), onclick: () => choose(i),
-      style: { position: 'relative', zIndex: 1, display: 'flex', alignItems: 'center', gap: '.7rem', width: '100%', height: '44px', margin: '-8px 0', padding: '0 0 0 3px', border: 0, background: 'none', color: 'var(--text)', cursor: 'pointer' } },
-    h('span', { style: { display: 'grid', placeItems: 'center', flex: 'none', width: '24px', height: '24px', background: 'var(--float)', boxShadow: 'var(--lift-s)' } }, icon('plus', 16)),
-    h('span', { style: { flex: 1, borderTop: '2px dashed var(--line-2)' } }));
+      class: 'time-gap' },
+    h('span', { class: 'time-plus' }, icon('plus', 16)),
+    h('span', { class: 'time-dash' }));
 
     function choose(i) {
       const c = queue[at], right = c && place(c);

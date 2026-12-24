@@ -99,7 +99,7 @@ export default {
       if (c.hint) {
         hintBox.append(h('button', { class: 'btn ghost block', onclick: () => {
           hinted = true;
-          hintBox.replaceChildren(h('p', { class: 'small muted', style: { margin: 0 } }, 'Hint: ', h('span', { lang }, rich(c.hint))));
+          hintBox.replaceChildren(h('p', { class: 'small muted no-gap' }, 'Hint: ', h('span', { lang }, rich(c.hint))));
         } }, 'Hint (−½ point)'));
       }
       const view = h('div', { class: 'stack fade-in' }, sentence, below, hintBox, fb);

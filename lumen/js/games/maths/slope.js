@@ -396,12 +396,12 @@ const MODES = {
       );
       return h(
         'button',
-        { class: 'option', style: { padding: '.3rem', textAlign: 'center' }, onclick: () => choose(i) },
+        { class: 'option slope-option', onclick: () => choose(i) },
         p.el,
         h('b', null, 'ABC'[i]),
       );
     });
-    const grid = h('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: '.5rem' } }, small),
+    const grid = h('div', { class: 'slope-grid' }, small),
       ask = h('div', { class: 'stack' });
     const right = t.opts.findIndex((o) => !o.hint);
     const show = btn(
@@ -989,7 +989,7 @@ const MODES = {
       x1 = t.start[0] + H * n,
       p = board({ x: [t.start[0] - 0.3, x1 + 0.4], y: t.r, height: 235, up: 'y', gx: H, label: 'Euler steps' }),
       what = h('div', { class: 'ex-do' }),
-      list = h('div', { class: 'small num', style: { lineHeight: 1.8 } });
+      list = h('div', { class: 'small num slope-list' });
     let m = 0,
       over = false;
     const sl = slider({

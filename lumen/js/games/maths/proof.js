@@ -72,7 +72,7 @@ export default exercise({
         'div',
         { class: 'eq-line' },
         l.why ? h('div', { class: 'small muted eq-note' }, rich(`${l.why}:`)) : null,
-        h('div', { style: { gridColumn: '1 / -1', minWidth: 0 } }, box(l.tex)),
+        h('div', { class: 'proof-line' }, box(l.tex)),
       );
     const falseLines = t.extra.length;
     function draw(first) {
@@ -88,7 +88,7 @@ export default exercise({
               { class: 'card' },
               h(
                 'div',
-                { class: 'small muted', style: { marginBottom: '.6rem' } },
+                { class: 'small muted proof-head' },
                 falseLines > 1 ? 'These two lines were wrong' : 'This line was wrong',
               ),
               h(
@@ -98,8 +98,8 @@ export default exercise({
                   h(
                     'div',
                     { class: 'eq-line' },
-                    h('div', { style: { gridColumn: '1 / -1', minWidth: 0, opacity: 0.7 } }, box(l.tex)),
-                    h('div', { class: 'small eq-note', style: { marginTop: '.35rem' } }, rich(l.no)),
+                    h('div', { class: 'proof-line-off' }, box(l.tex)),
+                    h('div', { class: 'small eq-note proof-why' }, rich(l.no)),
                   ),
                 ),
               ),
@@ -131,7 +131,7 @@ export default exercise({
         ask = h(
           'div',
           { class: 'ex-do' },
-          h('div', { class: 'small', style: { marginBottom: '.3rem' } }, 'The next line is there. Which step leads to it?'),
+          h('div', { class: 'small proof-ask' }, 'The next line is there. Which step leads to it?'),
           box(t.lines[next].tex),
         );
         options = shuffle([t.lines[next].why, ...t.ask.no]).map((w) =>
@@ -153,7 +153,7 @@ export default exercise({
         const warn = falseLines - out.size;
         ask = h(
           'p',
-          { class: 'small muted', style: { margin: '.9rem 0 .5rem' } },
+          { class: 'small muted proof-rest' },
           `${placed.length ? 'What comes next?' : t.start.length ? 'Which line follows?' : 'Which line comes first?'}${warn ? ` Careful: ${warn > 1 ? 'two lines are' : 'one line is'} wrong and never fit${warn > 1 ? '' : 's'}.` : ''}`,
         );
         options = pool
@@ -162,9 +162,8 @@ export default exercise({
             h(
               'button',
               {
-                class: `option${out.has(l) ? ' wrong' : ''}`,
+                class: `clip option${out.has(l) ? ' wrong' : ''}`,
                 disabled: out.has(l),
-                style: { overflow: 'hidden' },
                 onclick(e) {
                   stage.querySelectorAll('.option.wrong:not(:disabled)').forEach((x) => x.classList.remove('wrong'));
                   if (l.i < 0) {

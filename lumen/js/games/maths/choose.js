@@ -155,7 +155,7 @@ function play(stage, t0, ctx) {
         keys.map((key) =>
           press(
             pick.key?.id === key.id,
-            { style: { flex: '1 1 auto', minWidth: '48px' }, onclick: set({ op: pick.op, key }) },
+            { class: 'step-num', onclick: set({ op: pick.op, key }) },
             tex(keyTex(key)),
           ),
         ),
@@ -167,7 +167,7 @@ function play(stage, t0, ctx) {
             t.extra.map((sp) =>
               press(
                 pick.sp === sp,
-                { style: { flex: '1 1 auto', fontWeight: '500', paddingInline: '.7rem' }, onclick: set({ sp }) },
+                { class: 'step-word', onclick: set({ sp }) },
                 rich(SPECIAL[sp].name),
               ),
             ),
@@ -301,11 +301,11 @@ function play(stage, t0, ctx) {
     const row = (name, list, id) =>
       h(
         'div',
-        { class: 'row', style: { gap: '.6rem', alignItems: 'center', flexWrap: 'nowrap' } },
-        h('b', { style: { width: '2.3rem', flex: 'none' } }, name),
+        { class: 'row step-row' },
+        h('b', { class: 'step-name' }, name),
         h(
           'div',
-          { class: 'pick-row', style: { flex: '1' } },
+          { class: 'pick-row step-grow' },
           list.map((n) =>
             press(
               pick[id] === n,
