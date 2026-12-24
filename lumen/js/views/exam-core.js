@@ -74,12 +74,7 @@ export function specsOf(ex) {
 const GENERIC = 'I can’t read this yet.';
 /** Why a typed answer can't be read, or ''. */
 function unread(src, spec) {
-  if (math.readable) {
-    const r = math.readable(src, spec);
-    if (typeof r === 'string') return r;
-    if (r && typeof r === 'object') return r.ok ? '' : r.message || GENERIC;
-    return r === false ? GENERIC : '';
-  }
+  if (math.readable) return math.readable(src, spec) || '';
   try {
     if (spec.kind === 'expression') { math.parse(String(src).replace(/^\s*[a-zA-Z]('?)\s*(\([a-z]\))?\s*=\s*/, '')); return ''; }
     const parts = math.splitAnswer(src);

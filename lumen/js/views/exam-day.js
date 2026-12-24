@@ -16,8 +16,9 @@ export function dayLeft(ready = true) {
       const ep = await episodeToday(plan);
       if (ep.state === 'new') return;
       const total = ep.total ?? ep.goal, left = ep.left ?? Math.max(0, ep.goal - ep.progress), leg = ep.leg;
+      const day = ep.mini && ep.full ? Math.max(0, ep.full - (total - left)) : left; // on a short day the whole day stays in view
       el.append(bar(total ? 1 - left / total : 1), h('div', { class: 'row spread small' },
-        h('b', null, left > 0 ? `${fmtMin(left)} left today` : 'Enough for today'),
+        h('b', null, day > 0 ? `${fmtMin(day)} left today` : 'Everything for today is done'),
         leg?.of > 1 && left > 0 ? h('span', { class: 'muted' }, `Leg ${leg.n} of ${leg.of}`) : null));
     })().catch(() => {});
   }

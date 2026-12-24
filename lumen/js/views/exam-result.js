@@ -75,7 +75,6 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
   }
 
   /* ---------------- the result ---------------- */
-  const count = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
   function message() {
     if (m.passed) {
       return `${m.score} of ${m.max} right. ${!isBlock ? 'You know the whole topic.' : train ? 'The block is complete once you get 3 exercises in a row right.' : 'This block is complete.'}`;
@@ -87,7 +86,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
     : `That is normal, and useful: now you know what is missing. Go through ${missed.length === 1 ? 'the mistake' : `the ${missed.length} mistakes`} today, take the exam again tomorrow.`));
 
   function paint() {
-    const mistakes = missed.length ? count(missed.length, 'mistake') : '';
+    const mistakes = missed.length === 1 ? 'mistake' : `${missed.length} mistakes`;
     const round = (main) => (missed.length && !practised ? h('button', { class: `btn block ${main ? 'primary' : ''}`, onclick: startRound }, `Go through the ${mistakes}`) : null);
     const done = (main) => h('button', { class: `btn block ${main ? 'primary' : ''}`, onclick: () => goBack(back) }, 'Done');
     const steps = mega ? [h('button', { class: 'btn primary block', onclick: () => location.replace('#/mega') }, 'Continue Mega Story'), round(false)]
@@ -96,7 +95,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
           : next ? h('a', { class: 'btn primary block', href: `#/lb/${next.id}` }, h('span', { class: 'ellipsis', lang }, `Next block: ${next.title}`)) : null,
         round(false), done(!train && !next)];
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
-      scoreRing(m.score, m.max, pass),
+      scoreRing(m.score, m.max, { pass }),
       h('h1', { class: 'center exam-focus', tabindex: '-1' }, m.passed ? 'Passed' : 'Not yet'),
       h('p', { class: 'center' }, message()),
       advice(),
@@ -107,7 +106,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
       missed.length ? h('details', { class: 'panel exam-review' },
         h('summary', null, h('span', { class: 'grow' }, h('b', null, `Look at the ${mistakes}`), h('span', { class: 'small muted' }, 'Your answer, the right answer and why')), icon('down', 20)),
         h('div', { class: 'panel-body' }, missed.map(({ q, a, parts: ok }) => mistake(q, a, ok, kind === 'topic')))) : null,
-      !m.passed ? h('button', { class: 'btn ghost block', onclick: () => location.replace(`#/exam/${kind}/${id}?r=${Date.now()}${mega ? '&mega=1' : ''}`) }, 'Take it again now, with new questions') : null,
+      !m.passed ? h('button', { class: 'btn ghost block', onclick: () => location.replace(`#/exam/${kind}/${id}?r=${Date.now()}${mega ? '&mega=1' : ''}`) }, 'Try again now, new questions') : null,
       mega && !m.passed && isBlock ? skipButton(block) : null));
   }
 

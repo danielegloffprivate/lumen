@@ -151,6 +151,7 @@ export default async function examView(root, { kind, id }) {
         state.answers[at] = cur.some((x) => x.trim()) ? [...cur] : null;
         saver.soon(); paint();
       });
+      m.el.firstChild.after(note); // right under the field, above its keys
       m.el.classList.toggle('active', !k);
       m.el.addEventListener('focusin', () => fields.forEach((f) => f.m.el.classList.toggle('active', f.m === m)));
       return { m, note };
@@ -163,7 +164,7 @@ export default async function examView(root, { kind, id }) {
       fields[notes.findIndex(Boolean)].m.input.focus();
       paint('Leave it like this');
     }
-    return { el: h('div', { class: `stack ${fields.length > 1 ? 'several' : ''}` }, fields.map((f) => [f.m.el, f.note])), leave };
+    return { el: h('div', { class: `stack ${fields.length > 1 ? 'several' : ''}` }, fields.map((f) => f.m.el)), leave };
   }
 
   function showOverview() {
