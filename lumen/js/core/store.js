@@ -54,13 +54,6 @@ export async function logActivity(entry) {
 }
 export const getActivity = async () => (await db.all('activity')).sort((a, b) => a.at - b.at);
 
-export async function getStats() {
-  const r = await db.get('kv', 'stats');
-  const s = { streak: 0, lastDay: null, ...(r?.value || {}) };
-  const alive = s.lastDay === dayKey() || s.lastDay === addDays(dayKey(), -1);
-  return { streak: alive ? s.streak : 0, playedToday: s.lastDay === dayKey() };
-}
-
 /* ---------- Matura ---------- */
 // config: { choices: { slotId: optionId }, levels: { slotId: 'normal'|'erweitert' }, dates: { part1, part2 } }
 export async function getMatura() {
@@ -86,7 +79,6 @@ export const deleteTrial = (id) => db.del('trials', id);
    While a topic's switch is off, the topic and its blocks are hidden everywhere (lists, Mega Story, plan,
    coverage, memory echoes) — kept on the device, so switching on again costs nothing. */
 export async function getAiSources() { return (await db.get('kv', 'aiSources'))?.value || {}; }
-export const setAiSources = (value) => db.put('kv', { key: 'aiSources', value });
 /** Master switch of a subject (clears the Lernziel switches). Returns the previous state, for "Undo". */
 export async function setAiMaster(slot, on) {
   let prev = null;
