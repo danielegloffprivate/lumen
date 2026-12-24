@@ -55,7 +55,7 @@ async function apply() {
   if (!navigator.locks) return activate();
   applying = true;
   const held = (await navigator.locks.query()).held?.some((l) => l.name === LOCK);
-  if (held) paint('Lumen updates when the story, game or exam in your other tab is finished', 'Update now', activate);
+  if (held) paint('Waiting until your other tab is done', 'Update now', activate);
   await navigator.locks.request(LOCK, () => { if (asked && !isBusy()) activate(); });
   applying = false; // busy again meanwhile: refresh() tries when this tab is free
 }
