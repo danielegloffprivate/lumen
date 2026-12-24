@@ -19,7 +19,6 @@ export default async function blockView(root, { id }) {
   const scenes = lb.story.scenes.length, pass = Math.round(settings.passMark * 100);
 
   const top = topbar(lb.title, { back: `#/topic/${lb.topicId}` });
-  top.classList.add('full-title');
   top.querySelector('h1').lang = lang || '';
   root.append(top);
 

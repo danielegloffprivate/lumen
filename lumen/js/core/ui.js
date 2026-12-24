@@ -33,7 +33,18 @@ export function rich(text) {
   String(text ?? '').split(/(\$\$[^$]+\$\$|\$[^$\n]+\$|\*\*[^*]+\*\*|(?<![\p{L}\p{N}*)])\*(?=[^\s*])[^*$\n]*[^\s*$]\*(?![\p{L}\p{N}*(]))/gu).forEach((part) => {
     if (/^\*\*[^*]+\*\*$/.test(part)) frag.append(h('strong', null, withMath(part.slice(2, -2), textNode)));
     else if (/^\*[^*]+\*$/.test(part)) frag.append(h('em', null, textNode(part.slice(1, -1))));
-    else if (part) frag.append(withMath(part, textNode));
+    else if (part) {
+      // The full stop after a short formula stays on its line: browsers may break there, and the stop would open the next line
+      const formula = frag.lastChild, stop = part.match(/^[.,;:!?)»]+/)?.[0];
+      if (stop && formula?.className === 'math-inline' && formula.dataset.short) {
+        const keep = h('span', { class: 'nowrap' });
+        formula.replaceWith(keep);
+        keep.append(formula, textNode(stop));
+        part = part.slice(stop.length);
+      }
+      if (part) frag.append(withMath(part, textNode));
+      if (/^\$[^$]{1,30}\$$/.test(part) && frag.lastChild?.dataset) frag.lastChild.dataset.short = '1';
+    }
   });
   return frag;
 }
@@ -138,10 +149,10 @@ export function dots(total, done, current = -1) {
 
 /**
  * "Where am I in this round", the same everywhere: segments and "2 of 8" on the right, under the title.
- * i counts from 0. done = finished steps if that is not i. extra = one more element, e.g. a clock.
+ * i counts from 0. done = finished steps if that is not i (i + 1 once this one is answered). extra = one more element, e.g. a clock.
  */
 export function progressSteps(i, n, { done = i, unit = 'Question', extra = null } = {}) {
-  const segments = dots(n, done, i);
+  const segments = dots(n, done, done > i ? -1 : i);
   segments.setAttribute('aria-hidden', 'true');
   return h('div', { class: 'progress-steps' }, segments, extra,
     h('span', { class: 'num' }, srOnly(`${unit} `), `${Math.min(i + 1, n)} of ${n}`));
@@ -336,7 +347,7 @@ const NOTE = { good: 'check', bad: 'close', warn: 'alert', info: 'speak' };
 /** A coloured box with an icon and a title. kind: good · bad · warn (time, risk) · info (neutral). */
 export function note(kind, title, text = null, ...more) {
   return h('div', { class: `feedback ${kind} fade-in`, role: 'status' }, icon(NOTE[kind] || 'speak', 20),
-    h('div', { class: 'grow' }, title ? h('b', null, title) : null, typeof text === 'string' ? rich(text) : text, more));
+    h('div', { class: 'grow' }, title ? h('b', null, title) : null, text && typeof text === 'string' ? h('div', null, rich(text)) : text, more));
 }
 export const feedback = (ok, title, explain) => note(ok ? 'good' : 'bad', title, explain);
 

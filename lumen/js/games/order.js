@@ -56,7 +56,7 @@ export default {
         over = true;
         const fine = inOrder(placed), right = fine.size === n ? n : fine.size > 1 ? fine.size : 0;
         answer.replaceChildren(...placed.map((t, k) => h('div', { class: `slot ${fine.has(k) && right ? 'right' : 'wrong'}` }, h('span', { class: 'n' }, k + 1), h('span', { class: 'grow', lang }, rich(seq.items[t])),
-          h('span', { class: 'ex-sr' }, fine.has(k) && right ? 'right' : 'in the wrong place'))));
+          h('span', { class: 'sr-only' }, fine.has(k) && right ? 'right' : 'in the wrong place'))));
         score += right; max += n;
         vibrate(right === n ? 15 : [25, 30, 25]);
         // say where the misplaced ones belong, not only that they are wrong

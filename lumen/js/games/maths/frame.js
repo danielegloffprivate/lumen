@@ -1,32 +1,19 @@
 // The frame around every maths exercise: the round, the feedback, and where the eyes and the focus go next.
-import * as ui from '../../core/ui.js';
-import { icon } from '../../core/icons.js';
+import { h, rich, note, progressSteps, vibrate, shuffle } from '../../core/ui.js';
 import { calm } from '../../core/motion.js';
 import { watch } from './speak.js';
-
-const { h, rich, dots, vibrate, shuffle } = ui;
 
 /** Brings something into view; jumps instead of gliding when the phone asks for less motion. */
 export const reveal = (el, block = 'nearest') => el?.isConnected && el.scrollIntoView({ block, behavior: calm() ? 'auto' : 'smooth' });
 
-/** Feedback looks like in every other game (js/games/frame.js): icon, title, reason. ok: true, false, or null for a neutral note. */
-const box = (ok, title, text) =>
-  h(
-    'div',
-    { class: `feedback fade-in ${ok == null ? 'neutral' : ok ? 'good' : 'bad'}` },
-    title ? h('b', { class: 'fb-title' }, icon(ok == null ? 'alert' : ok ? 'check' : 'close', 18), title) : null,
-    text ? h('div', null, rich(text)) : null,
-  );
+/** Feedback looks like everywhere else: icon, title, reason. ok: true, false, or null for a neutral note. */
+const box = (ok, title, text) => {
+  const el = note(ok == null ? 'info' : ok ? 'good' : 'bad', title || null, text || null);
+  el.removeAttribute('role'); // it stands in a place that is read out already
+  return el;
+};
 /** Where am I in this round: segments and "2 of 3" */
-const steps = (i, n, done) =>
-  ui.progressSteps
-    ? ui.progressSteps(i, n, { unit: 'Task' })
-    : h(
-        'div',
-        { class: 'progress-steps' },
-        h('div', { class: 'grow', 'aria-hidden': 'true' }, done ? dots(n, i + 1) : dots(n, i, i)),
-        h('span', { class: 'num small muted' }, `${i + 1} of ${n}`),
-      );
+const steps = (i, n, done) => progressSteps(i, n, { unit: 'Task', done: done ? i + 1 : i });
 
 /** Plays `rounds` tasks one after the other; gens = functions that make a task. */
 export function playRounds(root, gens, { play, rounds, finish }) {

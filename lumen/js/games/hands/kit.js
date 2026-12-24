@@ -66,7 +66,7 @@ export function markOption(el, button, ok) {
   button.classList.add(ok ? 'right' : 'wrong'); button.disabled = true;
   const said = ok ? 'right answer' : 'not this one';
   if (button.hasAttribute('aria-label')) button.setAttribute('aria-label', `${button.getAttribute('aria-label')}, ${said}`);
-  else button.append(h('span', { class: 'ex-sr', lang: 'en' }, `, ${said}`));
+  else button.append(h('span', { class: 'sr-only', lang: 'en' }, `, ${said}`));
   if (ok) el.querySelectorAll('.option').forEach((b) => { b.disabled = true; });
 }
 /** The quiet way out at the left or under everything: shows (a part of) the answer, which then counts as not right. */

@@ -31,7 +31,7 @@ export default {
       const inMath = (before.match(/(?<!\\)\$/g) || []).length % 2 === 1;
       const plainWord = (x) => /^[A-Za-zÄÖÜäöüßéèàç -]{4,}$/.test(x);
       const asText = (x) => (inMath && !plainWord(x) && !x.includes('$') ? `$${x}$` : x);
-      const blank = h('span', { class: 'blank' }, h('span', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'ex-sr' }, 'gap'));
+      const blank = h('span', { class: 'blank' }, h('span', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'sr-only' }, 'gap'));
       const sentence = h('div', { class: 'card gap-sentence', lang }, ...(inMath ? [rich(c.sentence)] : [rich(before), blank, rich(after ?? '')]));
       const wrong = wrongOptions(lb, c.answer), word = /\p{L}{2}/u.test(c.answer) && !/[$\\^_=]/.test(c.answer) && !inMath;
       const below = h('div', { class: 'stack' }), fb = h('div', { class: 'ex-fb', 'aria-live': 'polite' }), hintBox = h('div');

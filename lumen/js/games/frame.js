@@ -1,10 +1,7 @@
 // The frame every game and exercise shares: where you are in the round, one look for feedback, the main button at the
 // same place, scrolling that respects "reduce motion", and the language of the lesson texts.
-import * as ui from '../core/ui.js';
-import { icon } from '../core/icons.js';
+import { h, rich, note, progressSteps, vibrate, shuffle } from '../core/ui.js';
 import { calm } from '../core/motion.js';
-
-const { h, rich, dots, vibrate, shuffle } = ui;
 
 /* ---------------- language ---------------- */
 /** Language of a subject's lesson texts, so that they are hyphenated and read out correctly. Takes "englisch" or "rm-englisch-…". */
@@ -35,7 +32,6 @@ export function bring(el, block = 'nearest') {
 export function focusOn(el) {
   if (!el) return;
   if (!/^(BUTTON|INPUT|A)$/.test(el.tagName)) el.tabIndex = -1;
-  el.classList.add('quiet-focus');
   el.focus({ preventScroll: true });
 }
 /** Ignores taps for a moment, so that a double tap doesn't hit what has just appeared under the finger. */
@@ -56,9 +52,7 @@ export function fitMath(root) {
 /** "Where am I in this round": the segments and "2 of 8". set(i, extra) with i from 0; extra = a short word below. */
 export function roundHead(total) {
   const el = h('div', { class: 'round-head' });
-  const steps = ui.progressSteps || ((i, n) => h('div', { class: 'progress-steps' }, h('div', { class: 'grow', 'aria-hidden': 'true' }, dots(n, i, i)),
-    h('span', { class: 'num small muted' }, `${Math.min(i + 1, n)} of ${n}`)));
-  return { el, set(i, extra = '') { el.replaceChildren(steps(i, total, { unit: 'Task' }), extra ? h('div', { class: 'small muted' }, extra) : ''); } };
+  return { el, set(i, extra = '') { el.replaceChildren(progressSteps(i, total, { unit: 'Task' }), extra ? h('div', { class: 'small muted' }, extra) : ''); } };
 }
 
 /**
@@ -66,10 +60,10 @@ export function roundHead(total) {
  * text = our own (English) words, lesson = words from the lesson, in its language.
  */
 export function feedbackBox(ok, title, text, lesson, lang = 'de') {
-  return h('div', { class: `feedback fade-in ${ok == null ? 'neutral' : ok ? 'good' : 'bad'}` },
-    title || ok != null ? h('b', { class: 'fb-title' }, icon(ok == null ? 'alert' : ok ? 'check' : 'close', 18), title || (ok ? 'Correct' : 'Not quite')) : null,
-    text ? h('div', null, rich(text)) : null,
-    lesson ? h('div', { lang }, rich(lesson)) : null);
+  const kind = ok == null ? 'info' : ok ? 'good' : 'bad';
+  const box = note(kind, title || (ok == null ? null : ok ? 'Correct' : 'Not quite'), text || null, lesson ? h('div', { lang }, rich(lesson)) : null);
+  box.removeAttribute('role'); // it stands in a place that is read out already
+  return box;
 }
 
 /** The main button of a screen: always full width and last. After a double tap nothing is skipped. */
