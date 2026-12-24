@@ -6,13 +6,15 @@ import { goBack } from '../core/router.js';
 import { stepDone, setReplay, getReplay } from '../matura/mega.js';
 import { recordAnswers, recordAnswer } from '../core/memory.js';
 import { mcCard } from '../core/mc.js';
-import { instantiate, answerText } from '../math/templates.js';
+import { answerText } from '../math/templates.js';
 import { checkAnswer } from '../math/expr.js';
-import { mathInput } from '../math/input.js';
+import { slipOf } from '../math/slips.js';
+import { alike } from '../math/alike.js';
+import { rememberKinds } from '../core/drafts.js';
 import { tex } from '../math/render.js';
 import { skipButton } from './mega.js';
 import { megaLink, wayOn, stepButton, dayLine, megaDay } from './common.js';
-import { mark, look, lookAt, specsOf } from './exam-core.js';
+import { mark, look, specsOf } from './exam-core.js';
 import { pips, toTop } from './exam-parts.js';
 
 const REPLAY_BELOW = 0.6; // with fewer right answers, playing the story again helps more than another try
@@ -42,6 +44,10 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
       if (!isBlock) return;
       if (m.passed) await setReplay(id, null);
       else if (mega && m.pct < REPLAY_BELOW && await getReplay(id) == null) await setReplay(id, 0);
+    },
+    kinds: async () => { // wrong calculations come back too, with new numbers
+      const wrong = missed.filter(({ q }) => q.exercise);
+      for (const b of new Set(wrong.map(({ q }) => q.blockId))) await rememberKinds(b, wrong.filter(({ q }) => q.blockId === b).map(({ q }) => q.exercise.templateId));
     },
     step: () => (mega ? stepDone() : null),
   };
@@ -157,25 +163,9 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
     const skip = h('button', { class: 'btn block', onclick: onNext }, nextLabel);
     const go = h('button', { class: 'btn primary block', onclick: async () => {
       const lb = q.blockId === block?.id ? block : await getBlock(q.blockId);
-      const t = (lb?.math?.templates || []).find((x) => x.id === q.exercise.templateId);
-      const ex = t && instantiate(t);
-      if (!ex) return onNext();
-      const fields = ex.answers.map((s) => mathInput({ ...s, answer: s, rule: true, label: s.label ? (s.kind === 'set' ? `${s.label} ∈` : `${s.label} =`) : '', onSubmit: () => check.click() }));
-      const note = h('p', { class: 'small exam-note', role: 'status' });
-      const check = h('button', { class: 'btn primary block', onclick: () => {
-        const typed = fields.map((f) => f.value());
-        const bad = lookAt(ex.answers, typed);
-        if (bad.open || bad.notes.some(Boolean)) { note.textContent = bad.notes.find(Boolean) || 'Type your result first.'; return; }
-        const right = ex.answers.map((s, k) => checkAnswer(typed[k], s).ok), all = right.every(Boolean);
-        fields.forEach((f, k) => { f.mark(right[k]); f.disable(); });
-        note.remove(); quit.remove();
-        check.replaceWith(h('div', { class: `feedback ${all ? 'good' : 'bad'}`, role: 'status' }, h('b', null, all ? 'Right!' : 'Not quite'), all ? null : solution(ex)),
-          h('button', { class: 'btn primary block', onclick: onNext }, nextLabel));
-        onAnswer({ ok: all });
-      } }, 'Check');
-      const quit = h('button', { class: 'btn ghost block', onclick: onNext }, 'Leave this one');
-      box.replaceChildren(h('p', { class: 'small muted' }, 'The same kind of exercise with new numbers.'),
-        h('div', { class: 'card exam-task', lang: q.lang }, rich(ex.text)), ...fields.map((f) => f.el), note, check, quit);
+      const el = alike(lb, q.exercise.templateId, { onAnswer, onNext, nextLabel, lang: q.lang });
+      if (!el) return onNext();
+      box.replaceChildren(el);
       toTop(stage);
     } }, 'Try one like it');
     box.append(go, skip);
@@ -189,9 +179,6 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
 }
 
 /* ---------------- one mistake ---------------- */
-const solution = (ex) => h('div', { class: 'stack' }, h('div', null, tex(ex.answers.map(answerText).join(',\\quad '))),
-  ex.steps.length ? h('ol', { class: 'steps small' }, ex.steps.map((s) => h('li', null, rich(s)))) : null);
-
 /** Your answer, the right answer, why. */
 function mistake(q, a, ok, withBlock, open = false) {
   const row = (good, label, ...content) => h('div', { class: `exam-answer ${good ? 'good' : 'bad'}` }, icon(good ? 'check' : 'close', 18), h('div', { class: 'grow' }, h('span', { class: 'small muted' }, label), ...content));
@@ -199,7 +186,8 @@ function mistake(q, a, ok, withBlock, open = false) {
   const many = q.exercise?.answers.length > 1;
   // A result rounded too much, or an angle read in radians: say so, it isn't the calculation that was wrong.
   const specs = q.exercise && !blank ? specsOf(q.exercise) : [];
-  const why = (k) => (ok[k] || notes[k] ? '' : checkAnswer(a[k], specs[k]).message || '');
+  // Otherwise the likely slip behind a wrong number: a wrong sign is something else than not knowing how.
+  const why = (k) => { if (ok[k] || notes[k] || !specs[k]) return ''; const r = checkAnswer(a[k], specs[k]); return r.message || slipOf(r, specs[k]) || ''; };
   const mine = blank ? 'Left open'
     : !q.exercise ? h('span', { lang: q.fixed ? null : q.lang }, rich(q.options[a]))
       : q.exercise.answers.map((s, k) => [h('div', { class: 'exam-part' }, many ? icon(ok[k] ? 'check' : 'close', 16) : null,

@@ -195,6 +195,12 @@ export async function allMemory() {
   return rows.map((r, i) => ({ blockId: ids[i], items: comingBack(r?.value?.items || {}) })).filter((m) => Object.keys(m.items).length);
 }
 
+/** Mistakes not put right yet: [{ blockId, key, s }], newest first. only: Set of block ids. */
+export async function openMistakes(only = null) {
+  return (await allMemory()).filter((m) => !only || only.has(m.blockId))
+    .flatMap(({ blockId, items }) => Object.entries(items).filter(([, s]) => isMissed(s)).map(([key, s]) => ({ blockId, key, s })))
+    .sort((a, b) => b.s.last - a.s.last);
+}
 /** The open mistakes of one block as questions to ask, for the round before the next exam. */
 export async function missedItems(blockId, limit = 10) {
   const [lb, { items }] = await Promise.all([getBlock(blockId), getMem(blockId)]);
