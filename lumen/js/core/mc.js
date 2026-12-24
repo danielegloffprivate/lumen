@@ -46,7 +46,7 @@ export function mcCard(q, { confidence = true, onAnswer, nextLabel = 'Next', onN
     onAnswer?.({ ok, sure: confidence ? sure : null });
   }
 
-  options.forEach((text, k) => opts.append(h('button', { class: 'option', lang: langOf(text), 'aria-pressed': 'false', onclick: (e) => {
+  options.forEach((text, k) => opts.append(h('button', { class: 'option', lang: q.lang || langOf(text), 'aria-pressed': 'false', onclick: (e) => {
     if (locked) return;
     picked = k;
     if (!confidence) return reveal(null);
@@ -61,6 +61,6 @@ export function mcCard(q, { confidence = true, onAnswer, nextLabel = 'Next', onN
   return h('div', { class: 'stack fade-in' },
     kicker ? h('div', { class: 'small faint' }, kicker) : null,
     q.label ? h('div', { class: 'section-title flush' }, q.label) : null,
-    h('h2', { class: 'question', lang: langOf(q.prompt) }, rich(q.prompt)),
+    h('h2', { class: 'question', lang: q.lang || langOf(q.prompt) }, rich(q.prompt)),
     opts, conf, fb);
 }

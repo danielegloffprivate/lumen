@@ -682,6 +682,7 @@ button [data-say], [role="button"] [data-say] { position: relative; }
 .given { line-height: 1.55; }
 .given.pinned { position: sticky; top: 0; z-index: 3; max-height: 34dvh; overflow-y: auto; overscroll-behavior: contain; }
 .calc-open .given.pinned { max-height: 20dvh; padding-block: var(--s2); }
+@media (max-height: 780px) { body:has(.calc.all-keys:not([hidden])) .given.pinned { max-height: 12dvh; } }
 @media (max-height: 520px) { .given.pinned, .calc-open .given.pinned { position: static; max-height: none; } }
 .found { display: flex; flex-wrap: wrap; gap: var(--s2); }
 .found[hidden], .given[hidden] { display: none; }

@@ -124,7 +124,7 @@ export default {
           return { i, a, inp };
         });
         current = fields[0].inp;
-        const say = h('div', { role: 'status' }), help = h('ol', { class: 'steps small', lang, hidden: true });
+        const say = h('div', { class: 'stack', role: 'status' }), help = h('ol', { class: 'steps small', lang, hidden: true });
         const checkBtn = h('button', { class: 'btn primary', onclick: () => check() }, many && at < parts.length - 1 ? `Check ${part.key || at + 1})` : 'Check');
         const helpBtn = h('button', { class: 'btn', onclick: () => nextHelp() });
         const giveUp = h('button', { class: 'btn ghost block', hidden: !(st.tries || st.helped), onclick: () => showSolution() }, many ? `Show the solution of ${part.key || at + 1})` : 'Show the solution');

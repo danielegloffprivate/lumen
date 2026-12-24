@@ -13,7 +13,7 @@ function numberSlip(x, v, spec) {
   if (Math.abs(r - 1) <= 0.012) return 'Very close. Calculate with all digits and round only at the end.';
   if (r <= 0 || Math.abs(v - 1) < 1e-9) return null; // everything is a "factor" of 1
   if (unit === 'pct1' && is(r, 0.01)) return 'That is the share as a decimal number. In percent it is 100 times as much.';
-  if (is(r, 3.6) || is(r, 1 / 3.6)) return 'You are off by the factor 3.6. Look at km/h and m/s again.';
+  if ([3.6, 12.96].some((k) => is(r, k) || is(r, 1 / k))) return 'Look at km/h and m/s again: do you multiply by 3.6 or divide?';
   const k = Math.round(Math.log10(r));
   if (k && is(r, 10 ** k)) return `Right digits, but ${k > 0 ? 'too big' : 'too small'} by a factor of ${tens(Math.abs(k))}. Check the units and the powers of ten.`;
   if (is(r, 60) || is(r, 1 / 60) || is(r, 3600) || is(r, 1 / 3600)) return 'Check the time: seconds, minutes or hours?';
