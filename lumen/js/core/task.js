@@ -84,9 +84,7 @@ export function taskCard(t, { kicker, nextLabel = 'Next', lang, onNext, onAnswer
     const next = onNext ? h('button', { class: 'btn primary block', onclick: onNext }, nextLabel) : null;
     const say = (good, head) => {
       const text = [good && !own ? '' : answerText(), t.explain].filter(Boolean).join(' ');
-      const box = feedback(good, head, null);
-      if (text) box.append(h('div', { lang: tongue(t.explain || t.prompt) }, rich(text)));
-      return box;
+      return feedback(good, head, text ? h('div', { lang: tongue(t.explain || t.prompt) }, rich(text)) : null);
     };
     // Your own wording may be right too: nobody can list every synonym.
     const mine = own ? h('button', { class: 'btn ghost block small', onclick: () => {

@@ -38,7 +38,13 @@ export default async function maturaSetup(root) {
   let step = query().get('step') || '';
   if (step === 'dates') step = 'part1';
   if (step === 'done' && saved?.configured) return doneScreen(ctx);
-  if (first && !STEPS.includes(step)) step = STEPS.find((s) => isOpen(s, draft)) || 'part2';
+  if (first && !STEPS.includes(step)) {
+    step = STEPS.find((s) => isOpen(s, draft)) || 'part2';
+    // The address names the question, otherwise "back" would open the next unanswered one again.
+    if (/^#\/matura\/setup(\?|$)/.test(location.hash)) {
+      history.replaceState(history.state, '', `#/matura/setup?step=${step}${origin ? `&from=${origin}` : ''}`);
+    }
+  }
   if (!STEPS.includes(step)) return overview(ctx);
   ctx.step = step;
   if (step === 'level') return levelStep(ctx);
