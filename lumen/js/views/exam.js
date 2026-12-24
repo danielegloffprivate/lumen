@@ -6,7 +6,7 @@ import { h, rich, toast } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, logActivity } from '../core/store.js';
 import { goBack, query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
-import { takeLead, megaLink } from './common.js';
+import { takeLead, megaLink, gone } from './common.js';
 import { mathInput } from '../math/input.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
@@ -15,13 +15,11 @@ import { langOf, blockQuestions, topicQuestions, look, needed } from './exam-cor
 import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
 import { examResult } from './exam-result.js';
 
-const gone = (text) => { toast(text, 'bad'); location.replace('#/'); };
-
 export default async function examView(root, { kind, id }) {
   const isBlock = kind === 'lb', key = `exam:${kind}:${id}`;
   const [settings, block] = await Promise.all([getSettings(), isBlock ? getBlock(id) : null]);
-  const topic = await getTopic(isBlock ? block?.topicId : id);
-  if (isBlock ? !block : !topic) return gone(isBlock ? 'This block no longer exists.' : 'This topic no longer exists.');
+  const topic = isBlock && !block ? null : await getTopic(isBlock ? block.topicId : id);
+  if (isBlock ? !block : !topic) return gone(isBlock ? 'block' : 'topic');
   const mega = query().get('mega') === '1'; // started from Mega Story: return there
   const back = isBlock ? `/lb/${id}` : `/topic/${id}`;
   const title = (block || topic).title, lang = langOf(topic), pass = settings.passMark;

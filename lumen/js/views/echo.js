@@ -1,7 +1,7 @@
 // A short round of single questions (questions that come back, the daily warm-up): one at a time, with the confidence tap.
 // Answers feed the spaced-repetition memory; the time counts as study time.
 // The round is kept as a draft after every answer: close the app in the middle, and it goes on at the same question.
-import { h, dots, bar, rich } from '../core/ui.js';
+import { h, progressSteps, bar, rich } from '../core/ui.js';
 import { mcCard } from '../core/mc.js';
 import { recordAnswer, itemsOf } from '../core/memory.js';
 import { logActivity, getBlock } from '../core/store.js';
@@ -42,10 +42,7 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
   function show() {
     if (i >= entries.length) return end();
     const { item, lb, flag } = entries[i];
-    top.replaceChildren(h('div', { class: 'row spread' },
-      h('h1', { class: 'round-title' }, title),
-      h('span', { class: 'small muted num' }, `${i + 1} of ${entries.length}`)),
-    entries.length > 1 ? dots(entries.length, i, i) : '');
+    top.replaceChildren(h('h1', { class: 'round-title' }, title), entries.length > 1 ? progressSteps(i, entries.length) : '');
     const context = item.context?.length ? h('div', { class: 'narration round-context', lang: 'de' }, item.context.map((t) => h('p', null, rich(t)))) : '';
     let answered = false;
     body.replaceChildren(context, mcCard(item, {

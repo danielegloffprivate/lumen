@@ -7,7 +7,7 @@ import { getGame, gamesFor } from '../core/registry.js';
 import { goBack, query } from '../core/router.js';
 import { activeTimer } from '../core/active-time.js';
 import { stepDone } from '../matura/mega.js';
-import { takeLead, focusOn, gone, megaLink, megaDay, dayLine, wayOn, stepButton } from './common.js';
+import { langOf, takeLead, focusOn, gone, megaLink, megaDay, dayLine, wayOn, stepButton } from './common.js';
 import { skipButton } from './mega.js';
 
 export default async function playView(root, { id, game }) {
@@ -19,7 +19,7 @@ export default async function playView(root, { id, game }) {
 
   root.append(h('div', { class: 'topbar' },
     h('button', { class: 'iconbtn', 'aria-label': 'Close', onclick: leave }, icon('close', 20)),
-    h('div', { class: 'grow play-title' }, h('h1', null, g.name), h('div', { class: 'small muted' }, lb.title))));
+    h('div', { class: 'grow play-title' }, h('h1', null, g.name), h('div', { class: 'small muted', lang: langOf(lb) }, lb.title))));
   const stage = h('div', { class: 'fade-in' });
   if (mega) root.append(takeLead() || '');
   root.append(stage);

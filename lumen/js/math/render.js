@@ -27,7 +27,9 @@ const plainTex = (src) => String(src ?? '').replace(/\\,|\\;|\\!/g, ' ').replace
 function draw(span, src, display) {
   // htmlAndMathml: visual HTML plus hidden MathML, so screen readers can read formulas.
   const opts = { throwOnError: true, displayMode: display, strict: 'ignore', output: 'htmlAndMathml' };
-  try { span.innerHTML = katex.renderToString(fixTex(src), opts); } catch { span.textContent = plainTex(src); }
+  try { span.innerHTML = katex.renderToString(fixTex(src), opts); } catch { span.textContent = plainTex(src); return; }
+  // A short equation stays on one line instead of breaking after "+" or "=".
+  if (!display && (span.querySelector?.('.katex-html')?.textContent.length || 99) <= 18) span.classList.add('short');
 }
 
 // Formulas that were asked for before KaTeX was there. They are drawn in the same place as soon as it is, also after a failed try.
