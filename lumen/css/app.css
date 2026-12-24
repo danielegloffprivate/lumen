@@ -683,7 +683,29 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 
 
 /* ===== new: data ===== */
-/* (rules of this part go here) */
+/* Can't save: stays on top of everything until it works again (core/storage-alert.js) */
+.storage-alert {
+  position: fixed; z-index: 90; left: 50%; transform: translateX(-50%); bottom: calc(var(--safe-b) + var(--s3)); width: min(94vw, 480px);
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); padding: var(--s4); background: var(--float); box-shadow: var(--lift);
+}
+.storage-alert .grow { flex: 1 1 220px; }
+/* Profile and its sheets */
+.panel-body > div > .stack > * + *, .sheet-body > .stack > * + * { margin-top: var(--s4); }
+.panel-body .stack > .field + .field, .fold-body .stack > * + * { margin-top: var(--s4); }
+.panel-body p, .sheet-body p { margin-bottom: 0; }
+.panel-body .stack > h3, .sheet-body .stack > h3 { margin-top: var(--s5); }
+.panel-body ol { padding-left: 1.2em; }
+.panel-body li + li { margin-top: var(--s1); }
+.row-line { display: inline-flex; align-items: center; gap: var(--s1); }
+.choice-label { font-size: var(--t-s); font-weight: var(--w-strong); }
+.choice-label + .seg button { flex: 1; min-height: 44px; }
+.say:empty { display: none; }
+.sync-status { display: flex; align-items: flex-start; gap: var(--s3); }
+.save + .save { border-top: 1px solid var(--line); padding-top: var(--s4); }
+.save .btn-row { margin-top: var(--s3); }
+.journeys > * + * { margin-top: var(--s3); }
+.journeys .feedback .btn { margin-top: var(--s3); }
+.profile-foot { margin-top: var(--s5); }
 /* ===== end: data ===== */
 
 

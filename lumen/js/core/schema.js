@@ -35,7 +35,6 @@ const MATH_SCHEMA = obj({
 
 export const OUTLINE_SCHEMA = obj({
   title: str,
-  emoji: str,
   summary: str,
   language: str,
   groups: {
@@ -51,7 +50,6 @@ export const OUTLINE_SCHEMA = obj({
 
 export const BLOCK_SCHEMA = obj({
   title: str,
-  emoji: str,
   // The block's introduction, shown before its story starts: a hook, why it matters, what you'll be able to do.
   intro: obj({ hook: str, why: str, goals: strArr }),
   overview: strArr,
@@ -207,6 +205,7 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
     if (!narration.length) return null;
     const challenge = exercise ? { prompt: s(c.prompt ?? c.question), options: [], answer: -1, explain: s(c.explain), exercise }
       : ch ? { prompt: ch.question, options: ch.options, answer: ch.answer, explain: ch.explain } : null;
+    if (challenge && c.guess === true) challenge.guess = true; // asked before it is explained: a wrong answer is no mistake
     const figure = Number.isInteger(sc.figure) && sc.figure >= 0 ? sc.figure : -1;
     const practice = arr(sc.practice).map(normTask).filter(Boolean);
     return { heading: s(sc.heading), narration, challenge, figure, ...(practice.length ? { practice } : {}) };
@@ -225,7 +224,6 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
   const lb = {
     id: extra.id || r.id || uid(),
     title: s(r.title, 'Untitled block'),
-    emoji: s(r.emoji, '📘').slice(0, 4) || '📘',
     intro: normIntro(r.intro),
     overview: paras(r.overview),
     keyPoints: arr(r.keyPoints).map((x) => s(x)).filter(Boolean),
@@ -249,40 +247,41 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
 
 /* ---------- packs (import / export) ---------- */
 // { format: 'lumen-pack', version: 2,
-//   topic: { title, emoji, summary, sources: [ { kind, name, url } ] },
+//   topic: { title, summary, sources: [ { kind, name, url } ] },
 //   groups: [ { title, blocks: [ <BLOCK_SCHEMA objects, with sources: [{ source: 1, location }]> ] } ] }
 // Version-1 packs (topic.source + block.sourceLocation) still import.
+const hasContent = (lb) => lb.story.scenes.length > 0 || lb.exam.length > 0 || lb.quiz.length > 0 || lb.math.templates.length > 0;
 export function packToTopic(pack) {
-  if (!pack || typeof pack !== 'object') throw new Error('That is not valid JSON.');
+  if (!pack || typeof pack !== 'object') throw new Error('This is not a Lumen pack. Copy the whole answer, from the first { to the last }.');
   const t = pack.topic || pack;
   const groupsIn = arr(pack.groups ?? t.groups);
-  if (!groupsIn.length) throw new Error('No "groups" found in the pack.');
+  if (!groupsIn.length) throw new Error('The pack has no "groups", so there are no blocks in it. Copy the whole answer once more.');
   const sourcesIn = arr(t.sources).length ? arr(t.sources) : [t.source || {}];
   const sources = sourcesIn.map(normSource);
-  if (t.aiAuthored || sources.some((x) => x.kind === 'claude')) throw new Error('This pack was written by Claude without your own material — Lumen only uses blocks made from your material.');
+  if (t.aiAuthored || sources.some((x) => x.kind === 'claude')) throw new Error('This pack was written by Claude without your own material. Lumen only uses blocks made from your material.');
   const topicId = uid();
-  const blocks = [];
+  const blocks = [], skipped = [];
   const groups = groupsIn.map((g) => {
     const gid = uid();
     const ids = arr(g?.blocks).map((b) => {
       const lb = normalizeBlock(b, { topicId, groupId: gid, order: blocks.length, id: uid() }, { sourceCount: sources.length });
+      if (!hasContent(lb)) { skipped.push(lb.title); return null; }
       blocks.push(lb);
       return lb.id;
-    });
+    }).filter(Boolean);
     return { id: gid, title: s(g?.title, 'Group'), blockIds: ids };
   }).filter((g) => g.blockIds.length);
-  if (!blocks.length) throw new Error('The pack contains no learning blocks.');
+  if (!blocks.length) throw new Error('The pack contains no blocks with something to learn (a story, questions or exercises).');
   const topic = {
     id: topicId,
     title: s(t.title, 'Imported topic'),
-    emoji: s(t.emoji, '📚').slice(0, 4),
     summary: s(t.summary),
     sources,
     subjectId: s(t.subjectId) || null,
     groups,
     createdAt: Date.now(),
   };
-  return { topic, blocks };
+  return { topic, blocks, skipped }; // skipped: titles of blocks without anything to learn
 }
 
 export function topicToPack(topic, blocks) {
@@ -294,7 +293,7 @@ export function topicToPack(topic, blocks) {
   return {
     format: 'lumen-pack',
     version: 2,
-    topic: { title: topic.title, emoji: topic.emoji, summary: topic.summary, subjectId: topic.subjectId || undefined, sources: topicSources(topic).map(({ kind, name, url }) => ({ kind, name, url })) },
+    topic: { title: topic.title, summary: topic.summary, subjectId: topic.subjectId || undefined, sources: topicSources(topic).map(({ kind, name, url }) => ({ kind, name, url })) },
     groups: topic.groups.map((g) => ({ title: g.title, blocks: g.blockIds.map((id) => byId.get(id)).filter(Boolean).map(strip) })),
   };
 }

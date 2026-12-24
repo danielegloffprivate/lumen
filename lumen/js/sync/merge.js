@@ -1,6 +1,7 @@
 // How two versions of the same record are combined when both devices changed it.
 // Learning progress is never lost: counts and best scores take the maximum,
-// "done" flags stay done, attempt lists are combined. Everything else: the newer edit wins.
+// "done" flags stay done, attempt lists are combined. The Mega Story keeps the further state, exam dates that are
+// filled in are never replaced by empty ones. Everything else: the newer edit wins.
 
 const newer = (a, b) => ((a._mtime || 0) >= (b._mtime || 0) ? a : b);
 const maxMap = (a = {}, b = {}) => {
@@ -9,16 +10,16 @@ const maxMap = (a = {}, b = {}) => {
   return out;
 };
 
+const older = (a, b) => (newer(a, b) === a ? b : a);
+/** Two sets of settings by name: all entries of both, the newer edit wins where both have one. */
+const mergeMap = (a, b, pick) => ({ ...pick(older(a, b)), ...pick(newer(a, b)) });
+
 function mergeProgress(a, b) {
-  const base = newer(a, b);
-  // An unfinished story starts again the next day: scenes from an earlier day don't count (see freshProgress).
-  const storyAt = Math.max(a.storyAt || 0, b.storyAt || 0);
-  const day = (t) => new Date(t).toDateString();
-  const step = (p) => (storyAt && day(p.storyAt || 0) !== day(storyAt) ? 0 : p.storyStep || 0);
   return {
-    ...base,
-    storyStep: Math.max(step(a), step(b)),
-    storyAt: storyAt || undefined,
+    ...newer(a, b),
+    storyStep: Math.max(a.storyStep || 0, b.storyStep || 0), // finished scenes are kept, whichever day they are from
+    storyAt: Math.max(a.storyAt || 0, b.storyAt || 0) || undefined,
+    recalledOn: [a.recalledOn, b.recalledOn].filter(Boolean).sort().at(-1),
     storyDone: !!(a.storyDone || b.storyDone),
     plays: maxMap(a.plays, b.plays),
     best: maxMap(a.best, b.best),
@@ -38,10 +39,63 @@ function mergeTrial(a, b) {
   return { ...base, attempts: [...seen.values()].sort((x, y) => x.at - y.at) };
 }
 
+const dayNo = (key) => { const [y, m, d] = String(key).split('-').map(Number); return Date.UTC(y, m - 1, d) / 864e5; };
+// The streak: study days of both devices together, as long as they touch each other.
 function mergeStats(a, b) {
-  const va = a.value || {}, vb = b.value || {};
-  const pick = (va.lastDay || '') >= (vb.lastDay || '') ? va : vb;
-  return { ...newer(a, b), value: { ...pick, streak: pick.streak || 0 } };
+  const [last, other] = [a.value || {}, b.value || {}].sort((x, y) => (y.lastDay || '').localeCompare(x.lastDay || ''));
+  let streak = last.streak || 0;
+  if (last.lastDay && other.lastDay) {
+    const end = dayNo(last.lastDay), first = end - streak + 1, otherEnd = dayNo(other.lastDay);
+    if (otherEnd >= first - 1) streak = end - Math.min(first, otherEnd - (other.streak || 0) + 1) + 1;
+  }
+  return { ...newer(a, b), value: { ...last, streak } };
+}
+
+// The Mega Story: the further one (more episodes, more steps) is the base, so a device that has just been set up
+// can't take you back to episode 1. What both know is put together.
+function mergeMega(a, b) {
+  const far = (x) => [x.value?.episode || 0, x.value?.legs || 0, x._mtime || 0];
+  const [fa, fb] = [far(a), far(b)];
+  const k = fa.findIndex((x, i) => x !== fb[i]);
+  const [base, rest] = k < 0 || fa[k] > fb[k] ? [a, b] : [b, a];
+  const v = base.value || {}, w = rest.value || {}, late = newer(a, b).value || {}, early = older(a, b).value || {};
+  const later = (key) => ((w[key]?.date || '') > (v[key]?.date || '') ? w[key] : v[key] ?? w[key] ?? null); // on the same day: the further one
+  let episode = Math.max(v.episode || 0, w.episode || 0), current = later('current');
+  if (current && current === w.current && current !== v.current) { // today was started on the device that was behind
+    episode = Math.max(episode, (v.episode || 0) + 1);
+    current = { ...current, n: episode };
+  }
+  // As a whole from the newer one, so that what was undone or finished there stays undone.
+  const whole = Object.fromEntries(['open', 'deferred', 'replay', 'replayDay'].filter((key) => key in late || key in early)
+    .map((key) => [key, key in late ? late[key] : early[key]]));
+  return {
+    ...newer(a, b),
+    value: {
+      ...w, ...v, ...whole, episode, legs: Math.max(v.legs || 0, w.legs || 0), current, cliff: later('cliff'),
+      reviewed: { ...early.reviewed, ...late.reviewed },
+      told: [...new Set([...(w.told || []), ...(v.told || [])])].slice(-200),
+    },
+  };
+}
+
+/** Subjects, levels and exam dates: the newer choice, but what is missing in it comes from the other one. */
+function mergeMatura(a, b) {
+  let [win, lose] = [newer(a, b), older(a, b)];
+  if (lose.value?.configured && !win.value?.configured) [win, lose] = [lose, win];
+  const dates = { ...lose.value?.dates };
+  for (const [part, date] of Object.entries(win.value?.dates || {})) if (date || !dates[part]) dates[part] = date;
+  return { ...newer(a, b), value: { ...lose.value, ...win.value, dates } };
+}
+
+const mergeMegaPlan = (a, b) => ({
+  ...newer(a, b), value: { ...mergeMap(a, b, (x) => x.value), order: mergeMap(a, b, (x) => x.value?.order) },
+});
+
+/** Two versions of the same saved journey: the one with more in it. A save is never replaced by a poorer one. */
+function mergeSave(a, b) {
+  const size = ({ value }) => [value?.sum?.exams || 0, value?.sum?.stories || 0, value?.data?.activity?.length || 0, value?.savedAt || 0];
+  const [x, y] = [size(a), size(b)], k = x.findIndex((n, i) => n !== y[i]);
+  return { ...newer(a, b), value: (k < 0 || x[k] > y[k] ? a : b).value };
 }
 
 // Memory echoes: per question, the most recently answered version wins.
@@ -76,6 +130,22 @@ export function mergeAiSourceValues(va = {}, vb = {}) {
 }
 const mergeAiSources = (a, b) => ({ ...newer(a, b), value: mergeAiSourceValues(a.value, b.value) });
 
+const KV = { stats: mergeStats, mega: mergeMega, matura: mergeMatura, megaPlan: mergeMegaPlan, aiSources: mergeAiSources };
+
+// Set up again on every new device, so there "newer" says nothing about "better".
+const SETUP = ['matura', 'plan', 'megaPlan', 'journey'];
+/**
+ * A device meets its account (or a backup) for the first time: nothing is wound back, and the subjects, exam dates and
+ * journey from there win over what was just tapped together here. Missing dates are still filled in from here.
+ */
+export function mergeFirst(store, local, incoming) {
+  if (!local) return incoming;
+  const mine = { ...local, epoch: incoming.epoch };
+  if (store !== 'kv' || !SETUP.includes(incoming.key)) return mergeRecord(store, mine, incoming);
+  const merged = mergeRecord(store, { ...mine, _mtime: 0 }, { ...incoming, _mtime: Math.max(1, incoming._mtime || 0) });
+  return { ...merged, _mtime: incoming._mtime };
+}
+
 /** Combine local (a) and remote (b). Both carry _mtime. */
 export function mergeRecord(store, a, b) {
   if (!a) return b;
@@ -84,8 +154,8 @@ export function mergeRecord(store, a, b) {
   if ((a.epoch || 0) !== (b.epoch || 0)) return (a.epoch || 0) > (b.epoch || 0) ? a : b;
   if (store === 'progress') return mergeProgress(a, b);
   if (store === 'trials') return mergeTrial(a, b);
-  if (store === 'kv' && a.key === 'stats') return mergeStats(a, b);
+  if (store === 'kv' && KV[a.key]) return KV[a.key](a, b);
+  if (store === 'kv' && String(a.key).startsWith('save:')) return mergeSave(a, b);
   if (store === 'kv' && String(a.key).startsWith('mem:')) return mergeMemory(a, b);
-  if (store === 'kv' && a.key === 'aiSources') return mergeAiSources(a, b);
   return newer(a, b);
 }
