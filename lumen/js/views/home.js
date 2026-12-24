@@ -1,40 +1,104 @@
-// Home: one thing to do (the Mega Story), and one way to add material. Everything else lives in the sidebar.
-import { h, menuButton, handoff } from '../core/ui.js';
+// Home: one thing to do (the next small step of the Mega Story), what is left today in total, and one way to add material.
+// Everything else lives in the sidebar.
+import { h, menuButton } from '../core/ui.js';
 import { icon } from '../core/icons.js';
-import { progressMap, getActivity } from '../core/store.js';
+import { progressMap, getActivity, dayKey } from '../core/store.js';
 import { loadMatura } from '../matura/model.js';
 import { computePlan, fmtMin } from '../matura/plan.js';
-import { episodeToday } from '../matura/mega.js';
+import { episodeToday, nextStep } from '../matura/mega.js';
+import { onReady } from '../matura/readymade.js';
+import { onSyncStatus } from '../sync/service.js';
+import { savedRound } from './echo.js';
+import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsOfWeek, whereYouWere, about, setupLink } from './mega-parts.js';
 
 export default async function home(root) {
   root.classList.add('home');
-  const title = h('b', null, 'Start Mega Story');
-  const sub = h('span', { class: 'skeleton' }, 'Episode 1, about 2 h');
   const map = expeditionMap();
-  root.append(
-    h('div', { class: 'topbar' }, menuButton()),
+  const hello = h('h1', { class: 'greeting' }, greeting());
+  const where = h('p', { class: 'where muted', hidden: true });
+  const kicker = h('span', { class: 'mega-kicker' }, 'Mega Story');
+  const title = h('b', null, 'Start');
+  const sub = h('span', { class: 'skeleton' }, 'scene 1 of 9 · about 8 min');
+  const button = h('a', { class: 'mega-btn', href: '#/mega?go=1' }, kicker, title, sub);
+  const today = h('div', { class: 'day-status' }, h('p', { class: 'day-line' }, h('b', { class: 'skeleton' }, '2 h 30 min left today')));
+  const small = h('a', { class: 'mini-link', href: '#/mega?go=1&mini=1', hidden: true }, 'Only 5 minutes today');
+  const wins = h('p', { class: 'wins small muted', hidden: true });
+  const sync = h('a', { class: 'sync-note small', href: '#/sync', hidden: true });
+  root.append(h('div', { class: 'topbar' }, menuButton(), h('div', { class: 'grow' }), sync),
     map.el,
-    h('h1', { class: 'greeting' }, greeting()),
-    h('a', { class: 'mega-btn', href: '#/mega?go=1' }, title, sub),
-    h('a', { class: 'add-btn', href: '#/add', 'aria-label': 'Add material' }, icon('plus', 26)));
+    h('div', { class: 'home-main' }, hello, where, button, today, small, wins,
+      h('a', { class: 'add-btn', href: '#/add' }, icon('plus', 22), 'Add material')));
 
-  // The button works right away; today's numbers follow.
-  const [prog, activity, { config, subjects }] = await Promise.all([progressMap(), getActivity(), loadMatura()]);
-  const plan = await computePlan({ config, subjects, prog, activity });
-  if (!plan.ready) { handoff(sub, plan.reason === 'setup' ? 'Choose your Matura subjects first' : 'Enter your exam dates first'); return; }
-  const ep = await episodeToday(plan);
-  const left = fmtMin(Math.max(1, ep.goal - ep.progress));
-  if (ep.state === 'complete') title.textContent = 'Keep going';
-  if (ep.state === 'running') title.textContent = 'Continue Mega Story';
-  handoff(sub, ep.state === 'complete' ? `Episode ${ep.n} is done for today`
-    : ep.state === 'running' ? `Episode ${ep.n}, ${left} left`
-      : ep.bonus ? `Bonus episode, ${left}` : `Episode ${ep.n}, about ${left}`);
-  map.progress(ep.state === 'complete' ? 1 : ep.state === 'new' ? 0 : ep.progress / ep.goal);
+  const put = (k, t, s) => { kicker.replaceChildren(k); title.replaceChildren(t); sub.classList.remove('skeleton'); sub.replaceChildren(s); };
+  const fill = (el, ...content) => { el.hidden = !content.length; el.replaceChildren(...content); };
+
+  // The button works right away; the numbers follow. Painted again when you come back to an app that was left open.
+  let day = '', seq = 0, gone = false;
+  async function paint() {
+    const my = ++seq;
+    day = dayKey();
+    const [prog, activity, { config, subjects }] = await Promise.all([progressMap(), getActivity(), loadMatura()]);
+    const plan = await computePlan({ config, subjects, prog, activity });
+    const stale = () => gone || my !== seq;
+    if (stale()) return;
+    if (!plan.ready) { needsSetup(plan.reason); return; }
+    const ep = await episodeToday(plan);
+    const ctx = { config, subjects, prog, activity };
+    const next = (await nextStep(ctx, { plan, mini: ep.mini, material: false })).episode;
+    const [open, round, back] = await Promise.all([describeOpen(prog, next, subjects), savedRound(), whereYouWere(activity)]);
+    if (stale()) return;
+
+    const done = ep.state === 'complete';
+    const d = open || (next && describe(next, prog));
+    hello.textContent = done ? 'Done for today' : greeting();
+    button.classList.toggle('done', done);
+    button.href = '#/mega?go=1';
+    if (round) put('Continue', round.state.title, `question ${Math.min(round.state.i + 1, round.entries.length)} of ${round.entries.length}`);
+    else if (d) put(done ? 'If you like' : d.started ? 'Continue' : 'Next', lessonTitle(d.title), stepLine(d));
+    else if (plan.subjects.some((s) => s.st.blocks.length)) put('Mega Story', 'Everything is done', 'See when something comes back');
+    else put('Mega Story', 'Start your first story', navigator.onLine ? 'Your blocks load once, then it opens' : 'Needs the internet once');
+
+    today.replaceChildren(dayLine(ep), legBar(ep) || '');
+    small.hidden = done || ep.mini || !d;
+    // Never a count of missed days: only what is safe, and where it goes on.
+    fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. Enough to stay on course.`]
+      : back?.long ? ['Good to see you again. Everything you finished is saved.', ...(back.title ? [' You were at ', lessonTitle(back.title), '.'] : [])]
+        : back?.title && !open ? ['Last time: ', lessonTitle(back.title)] : []));
+    const won = winsOfWeek(activity);
+    fill(wins, ...(won.length ? [h('b', null, 'Last 7 days: '), won.join(', ')] : []));
+    map.progress(ep.total ? 1 - Math.max(0, ep.left) / ep.total : 0);
+  }
+
+  function needsSetup(reason) {
+    button.href = setupLink(reason);
+    if (reason === 'setup') put('Start', 'Choose your subjects', `${about(2)}, then your first story`);
+    else put('One thing is missing', 'Enter your exam date', 'Lumen plans every day back from it');
+    fill(today); fill(where); fill(wins);
+    small.hidden = true;
+  }
+
+  const offSync = onSyncStatus((s) => {
+    const text = { 'signed-out': 'Sync is paused: sign in', error: 'Sync has a problem' }[s.state];
+    fill(sync, ...(text ? [icon('alert', 16), h('span', null, text)] : []));
+  });
+  const wake = () => { if (!document.hidden) paint().catch(console.warn); };
+  const newDay = setInterval(() => { if (!document.hidden && day !== dayKey()) wake(); }, 60000);
+  let soon = 0; // blocks that arrive in the background can change the next step
+  const offReady = onReady(() => { clearTimeout(soon); soon = setTimeout(wake, 1500); });
+  document.addEventListener('visibilitychange', wake);
+  window.addEventListener('online', wake);
+  await paint();
+  return () => {
+    gone = true;
+    offSync(); offReady(); clearInterval(newDay); clearTimeout(soon);
+    document.removeEventListener('visibilitychange', wake);
+    window.removeEventListener('online', wake);
+  };
 }
 
 function greeting() {
   const hr = new Date().getHours();
-  return hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
+  return hr >= 4 && hr < 12 ? 'Good morning' : hr >= 12 && hr < 18 ? 'Good afternoon' : 'Good evening';
 }
 
 // Mira's map: contour lines around the summit. The trail lights up as today's episode fills.
