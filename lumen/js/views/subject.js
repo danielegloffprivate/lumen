@@ -158,7 +158,8 @@ async function topicsTab(body, ctx) {
 }
 
 /* ---------------- Lernziele ---------------- */
-function lernzieleTab(body, ctx) {
+const openAreas = new Map(); // subject → the groups you opened or closed, while the app is open
+async function lernzieleTab(body, ctx) {
   const { subject, st, aiCfg, ready, settings, lang } = ctx;
   body.append(blocksCard(ctx));
   // Ready-made packs for the Lernziele that are switched on (missing ones are added, outdated ones updated).
@@ -189,8 +190,18 @@ function lernzieleTab(body, ctx) {
   if (!shown.length) {
     body.append(h('p', { class: 'muted center subject-more' }, { open: 'Everything has blocks.', mastered: 'Nothing mastered yet. The first one comes with your first complete blocks.' }[filter] || 'Nothing here yet.'));
   }
+  // One group per area; the one with your next block is open.
+  const next = await nextHere(ctx);
+  const current = (next && st.items.find((x) => x.covering.includes(next.block.id))?.area) || st.items[0]?.area;
   for (const area of new Set(shown.map((x) => x.area))) {
-    body.append(h('section', { class: 'lz-area' }, de(area, 'h2'), shown.filter((x) => x.area === area).map((lz) => lzCard(ctx, lz, blockById))));
+    const list = shown.filter((x) => x.area === area), key = `${subject.slot}|${area}`;
+    const rows = h('div', { class: 'panel-body' });
+    const fill = () => { if (!rows.firstChild) rows.append(...list.map((lz) => lzCard(ctx, lz, blockById))); };
+    const el = h('details', { class: 'panel lz-area', open: openAreas.get(key) ?? (shown.length <= 8 || area === current), ontoggle: () => { if (el.open) fill(); } },
+    h('summary', { onclick: () => openAreas.set(key, !el.open) }, h('div', { class: 'grow' }, de(area, 'h2'),
+      h('div', { class: 'small muted' }, area === current ? 'You are here. ' : '', `${list.filter((x) => x.mastered).length} of ${list.length} mastered`)), icon('down', 20)), rows);
+    if (el.open) fill();
+    body.append(el);
   }
   if (st.topics.some((t) => !isFound(t))) body.append(coverageCheck(ctx, settings));
   body.append(h('p', { class: 'small muted subject-more' }, `Lernziele summarised from the ${st.syllabus.source}. `,
@@ -375,18 +386,21 @@ function chatControls(subject, lz) {
 }
 
 /* ---------------- Probeprüfung (trial exam) ---------------- */
-async function trialTab(body, { subject, st }) {
+async function trialTab(body, ctx) {
+  const { subject, st } = ctx;
   const trials = await getTrials(subject.slot);
   const exam = st.syllabus.exam || {};
   body.append(h('p', { class: 'small muted' }, 'A ', de('Probeprüfung'), ' is a trial exam with real tasks from past sessions.'));
 
   if (!st.trialUnlocked) {
-    const open = st.missing + st.partial;
+    const open = st.missing + st.partial, step = await nextHere(ctx);
     body.append(h('div', { class: 'card stack' },
       h('div', { class: 'row' }, icon('lock'), h('h2', { class: 'grow' }, 'Still locked')),
-      h('p', { class: 'small muted' }, `Opens when all ${st.total} Lernziele are mastered, which means the block exams of their blocks are passed. ${st.total - st.mastered} to go.`),
+      h('p', { class: 'small muted' }, 'Opens when the block exams of this subject are passed. You get there one block at a time.'),
       bar(st.masteredPct),
-      h('div', { class: 'btn-row' }, h('a', { class: 'btn', href: `#/subject/${subject.slot}` }, 'Go on learning'),
+      step ? h('a', { class: 'btn block btn-main', href: step.href }, h('b', null, 'Next: ', de(step.block.title)),
+        h('span', null, `${step.label}${step.min ? `, about ${fmtMin(step.min)}` : ''}`)) : null,
+      h('div', { class: 'btn-row' }, step ? null : h('a', { class: 'btn', href: `#/subject/${subject.slot}` }, 'Go on learning'),
         open ? h('a', { class: 'btn ghost', href: `#/subject/${subject.slot}?tab=lernziele&filter=open` }, `${open} without blocks`) : null)));
   }
 

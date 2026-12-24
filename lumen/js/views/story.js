@@ -69,14 +69,14 @@ export default async function storyView(root, { id }) {
   const stage = h('div');
   root.append(head, stage);
   let lead = mega ? takeLead() : null; // the expedition's words, above the first thing you do
-  if (lead && d.told === lead.textContent && (d.intro || i)) lead = null; // read already, before you left
+  if (lead && d.told === lead.dataset.text && (d.intro || i)) lead = null; // read already, before you left
 
   function show(body, focus) {
     stage.replaceChildren(body);
     window.scrollTo({ top: 0 });
     focusOn(focus || body.querySelector('h1, h2, .section-title'));
   }
-  const takeOnce = () => { const l = lead; lead = null; if (l) d.told = l.textContent; return l; };
+  const takeOnce = () => { const l = lead; lead = null; if (l) d.told = l.dataset.text; return l; };
 
   // How much of the current scene is done: its text parts, the question, the tasks.
   function setProgress() {
@@ -132,7 +132,14 @@ export default async function storyView(root, { id }) {
   }
 
   /** Into the current scene, exactly where you were. */
-  function enter() { if (d.solved) practise(); else showScene(); }
+  function enter() {
+    if (d.solved) return practise();
+    const back = d.shown > 1 && !lead; // left in the middle of the text
+    showScene();
+    // It opens at the top and glides down to the part you were reading, so you see where it is.
+    if (back) requestAnimationFrame(() => scrollTo([...stage.querySelectorAll('.story-part')].at(-1), 'start'));
+    return undefined;
+  }
 
   /* ---- a scene ---- */
   function showScene() {
@@ -278,6 +285,12 @@ export default async function storyView(root, { id }) {
       const now = await megaDay();
       if (!now) return {};
       day.textContent = leftToday(now.left);
+      // A short day ends with the scene in which its minutes are up. (After the last scene the recall round belongs to it.)
+      if (now.ep.mini && now.ep.state === 'complete' && left) {
+        const next = [...box.querySelectorAll('.btn.primary')].at(-1);
+        if (next) next.textContent = 'Finish the 5 minutes';
+        return { now, leave: true };
+      }
       return atStep && left ? { now, ...(await stepEnd(now)) } : { now };
     })().catch((e) => { console.warn('Scene end:', e); return {}; });
   }

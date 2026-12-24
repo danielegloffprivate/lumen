@@ -16,6 +16,7 @@ import { readyFor, ensureAllReady, onReady, readyProgress } from '../matura/read
 import { dueEchoes, warmupItems } from '../core/memory.js';
 import { query, go } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
+import { whoIs } from './common.js';
 import { describe, stepLine, lessonTitle, dayLine, legBar, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
 
 /** "Stuck?" on a failed exam or trainer round: park the block for a few days and go on. */
@@ -134,9 +135,16 @@ export default async function megaView(root) {
       pauseBtn,
       questions && step ? h('p', { class: 'small muted center' }, 'After that: ', lessonTitle(step.title)) : null,
       h('div', { class: 'quiet-row' },
-        ep.mini || ep.left <= MINI_EPISODE ? null : h('button', { class: 'btn ghost block', onclick: async () => { await shrinkEpisode(); reopen(); } }, 'Only 5 more minutes'),
+        ep.mini ? h('button', { class: 'btn ghost block', onclick: wholeDay }, 'Do the whole day after all') : ep.left <= MINI_EPISODE ? null : h('button', { class: 'btn ghost block', onclick: async () => { await shrinkEpisode(); reopen(); } }, 'Only 5 more minutes'),
         h('a', { class: 'btn ghost block', href: '#/' }, 'Stop here')),
       h('p', { class: 'small muted center' }, 'Stopping is fine at any time. Your place is saved.'));
+  }
+
+  /** The short day was enough of a start: the normal one is back, and nothing opens by itself. */
+  async function wholeDay() {
+    await growEpisode();
+    await load();
+    if (alive()) await (ep.state === 'complete' ? dayDone() : between());
   }
 
   /** Everything logged since the last step was opened. */
@@ -240,10 +248,10 @@ export default async function megaView(root) {
         : `${fmtMin(min)} studied. ${ep.fresh ? 'All your blocks are done, and this keeps them fresh.' : 'That is enough to stay on course.'}`),
       factList(facts(today)),
       ep.mini ? dayLine(ep) : legBar(ep),
-      told ? h('p', { class: 'narration' }, rich(told.text)) : null,
-      cliff ? h('p', { class: 'narration lead' }, rich(cliff.text)) : null,
+      told ? [h('p', { class: 'narration' }, rich(told.text)), whoIs(told.text)] : null,
+      cliff ? [h('p', { class: 'narration lead' }, rich(cliff.text)), whoIs(cliff.text)] : null,
       h('a', { class: 'btn primary block btn-main', href: '#/' }, 'Finish'),
-      ep.mini ? h('button', { class: 'btn ghost block', onclick: async () => { await growEpisode(); reopen(); } }, 'I have more energy: back to the normal day')
+      ep.mini ? h('button', { class: 'btn ghost block', onclick: wholeDay }, 'Do the whole day after all')
         : step ? h('button', { class: 'btn ghost block', onclick: () => advance(step) }, 'One more step') : null,
       safety);
   }
