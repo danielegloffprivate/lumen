@@ -58,7 +58,7 @@ function resultTex(t) {
 /** Marks an option after the answer; the hidden words say the same as the tick and the cross. */
 export function markOption(btn, state) { // 'right' | 'wrong'
   btn.classList.add(...(state === 'wrong' ? ['wrong', 'shake'] : [state]));
-  btn.append(h('span', { class: 'sr', lang: 'en' }, state === 'right' ? ' (right answer)' : ' (your answer, wrong)'));
+  btn.append(h('span', { class: 'sr-only', lang: 'en' }, state === 'right' ? ' (right answer)' : ' (your answer, wrong)'));
 }
 
 /* ---------------- the card ---------------- */

@@ -40,7 +40,6 @@ export default async function topicView(root, { id }) {
   document.addEventListener('pointerdown', outside);
 
   const top = topbar(topic.title, { back: topic.subjectId ? `#/subject/${topic.subjectId}` : '#/knowledge', right: menu });
-  top.classList.add('full-title');
   root.append(top);
 
   const done = blocks.filter((b) => blockDone(P(b), b)).length;

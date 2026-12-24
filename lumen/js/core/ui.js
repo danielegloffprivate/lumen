@@ -138,10 +138,10 @@ export function dots(total, done, current = -1) {
 
 /**
  * "Where am I in this round", the same everywhere: segments and "2 of 8" on the right, under the title.
- * i counts from 0. done = finished steps if that is not i. extra = one more element, e.g. a clock.
+ * i counts from 0. done = finished steps if that is not i (i + 1 once this one is answered). extra = one more element, e.g. a clock.
  */
 export function progressSteps(i, n, { done = i, unit = 'Question', extra = null } = {}) {
-  const segments = dots(n, done, i);
+  const segments = dots(n, done, done > i ? -1 : i);
   segments.setAttribute('aria-hidden', 'true');
   return h('div', { class: 'progress-steps' }, segments, extra,
     h('span', { class: 'num' }, srOnly(`${unit} `), `${Math.min(i + 1, n)} of ${n}`));

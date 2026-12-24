@@ -113,7 +113,7 @@ export function pickCard(q, { kicker, note, lang, retry = false, wrong = [], nex
   } }, rich(text)));
   const mark = (k, cls, say) => {
     btns[k].classList.remove('picked'); btns[k].classList.add(cls); btns[k].disabled = true;
-    btns[k].append(h('span', { class: 'only-read', lang: 'en' }, ` (${say})`));
+    btns[k].append(h('span', { class: 'sr-only', lang: 'en' }, ` (${say})`));
   };
   options.forEach((text, k) => { if (wrong.includes(text)) mark(k, 'wrong', 'wrong'); });
 

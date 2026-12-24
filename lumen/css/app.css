@@ -295,7 +295,7 @@ input[type="checkbox"]:checked:active::after { transform: translateX(11px); }
 input[type="checkbox"]:disabled { opacity: .5; cursor: default; }
 .switch-row, label:has(> input[type="checkbox"]) { display: flex; align-items: center; gap: var(--s3); min-height: var(--tap); cursor: pointer; }
 .switch-label { display: block; font-weight: var(--w-strong); }
-.drop { display: block; padding: var(--s6) var(--s4); border: 2px dashed var(--edge); color: var(--muted); text-align: center; cursor: pointer; }
+.drop { display: grid; gap: var(--s2); justify-items: center; width: 100%; padding: var(--s6) var(--s4); border: 2px dashed var(--edge); background: none; color: var(--text); text-align: center; cursor: pointer; }
 .drop.over { border-color: var(--accent); background: var(--accent-soft); }
 
 /* ==== 8. Fold-outs: a line of at least 44 px, always with the same arrow ==== */
@@ -340,6 +340,7 @@ details[open]:is(.panel, .card, .fold, :not([class])) > summary > .icon:last-chi
 .dots i.cur { background: var(--text); }
 .progress-steps { display: flex; align-items: center; gap: var(--s3); margin-bottom: var(--s4); color: var(--muted); font-size: var(--t-s); }
 .progress-steps > :is(.dots, .bar) { flex: 1; }
+.round-head { display: grid; gap: var(--s1); margin-bottom: var(--s4); }
 .round-head .progress-steps { margin: 0; }
 /* Three in a row */
 .streak-pips { display: flex; gap: 6px; }
@@ -393,6 +394,7 @@ details[open]:is(.panel, .card, .fold, :not([class])) > summary > .icon:last-chi
 .feedback:has(> .icon:first-child) { display: flex; align-items: flex-start; gap: var(--s3); }
 .feedback > .icon:first-child { margin-top: .15rem; color: var(--muted); stroke-width: 2.4; }
 .feedback b { display: block; }
+.feedback > .grow > div + div { margin-top: var(--s1); }
 .feedback > b:not(:last-child), .feedback > .grow > b:not(:last-child) { margin-bottom: var(--s1); }
 .feedback.good { background: var(--good-soft); }
 .feedback.bad { background: var(--bad-soft); }
@@ -546,10 +548,10 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 /* ==== 16. Calculator (core/calculator.js): docked at the bottom, the screen above stays usable ==== */
 .calc-open #app { padding-bottom: calc(var(--calc-h, 400px) + var(--s5)); }
 .calc-open #toasts { bottom: calc(var(--calc-h, 400px) + 12px); }
-.calc { --key: 44px; position: fixed; z-index: 36; left: 50%; bottom: 0; width: min(100%, 460px); max-height: calc(100dvh - var(--safe-t)); margin-left: calc(-.5 * min(100%, 460px)); padding: var(--s1) var(--s2) calc(var(--safe-b) + var(--s2)); background: var(--card); box-shadow: 0 -10px 30px rgb(2 9 11 / .45); animation: calc .22s var(--out); }
+.calc { --key: 44px; position: fixed; z-index: 36; left: 50%; bottom: 0; width: min(100%, 460px); max-height: calc(100dvh - var(--safe-t)); overflow-y: auto; outline: none; margin-left: calc(-.5 * min(100%, 460px)); padding: var(--s1) var(--s2) calc(var(--safe-b) + var(--s2)); background: var(--card); box-shadow: 0 -10px 30px rgb(2 9 11 / .45); animation: calc .22s var(--out); }
 .calc-head { display: flex; align-items: center; gap: var(--s2); }
 .calc-head .iconbtn { box-shadow: none; background: none; }
-.calc-small { min-width: 52px; height: var(--tap); padding: 0 var(--s3); border: 0; background: none; color: var(--muted); font-size: var(--t-s); font-weight: var(--w-strong); cursor: pointer; }
+.calc-small { min-width: 52px; white-space: nowrap; height: var(--tap); padding: 0 var(--s3); border: 0; background: none; color: var(--muted); font-size: var(--t-s); font-weight: var(--w-strong); cursor: pointer; }
 .calc-use { color: var(--accent); }
 .calc-use:disabled { opacity: .55; }
 .calc-screen { height: 92px; margin-bottom: var(--s2); padding: var(--s2) var(--s3); overflow-y: auto; overscroll-behavior: contain; background: var(--bg); font-variant-numeric: tabular-nums; }
@@ -667,14 +669,11 @@ html[style*="font-size"] .btn { white-space: normal; }
 }
 
 /* ===== new: answers ===== */
-/* Words only for screen readers */
-.sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 /* A formula inside a button: MathML gives a button no name, so the formula in words does */
 button .katex-mathml, [role="button"] .katex-mathml { display: none; }
 button [data-say]::after, [role="button"] [data-say]::after { content: attr(data-say); position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 button [data-say], [role="button"] [data-say] { position: relative; }
 .section-title.flush { margin: 0; }
-.question { line-height: 1.4; }
 .task-text { font-weight: var(--w-strong); line-height: 1.6; }
 /* The line under an answer field: how to round, or what is missing */
 .math-row { gap: var(--s2); }
@@ -685,9 +684,7 @@ button [data-say], [role="button"] [data-say] { position: relative; }
 .math-field[aria-invalid="true"] { box-shadow: inset 0 -2px 0 var(--warn); }
 .calc-open-key { display: grid; place-items: center; color: var(--muted); }
 /* Calculator: function keys fold away on low screens, everything side by side when the phone lies on its side */
-.calc { outline: none; max-height: calc(100dvh - env(safe-area-inset-top, 0px)); overflow-y: auto; }
 .calc-keys { display: grid; gap: 5px; }
-.calc-small { white-space: nowrap; font-size: var(--t-s); }
 .calc-more { display: none; }
 .calc-more[aria-pressed="true"] { color: var(--accent); }
 @media (max-height: 780px) and (orientation: portrait), (max-height: 520px) {
@@ -704,7 +701,6 @@ button [data-say], [role="button"] [data-say] { position: relative; }
   .calc-keys { grid-column: 2; grid-row: 1 / 3; grid-template-columns: 1fr 2fr; }
   .calc-fn { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-/* (rules of this part go here) */
 /* Exercise trainer: what is given stays in view while you work on the parts */
 .stack.tight { gap: var(--s2); }
 .part-text { font-weight: var(--w-strong); line-height: 1.5; }
@@ -717,44 +713,33 @@ button [data-say], [role="button"] [data-say] { position: relative; }
 @media (max-height: 780px) { body:has(.calc.all-keys:not([hidden])) .given.pinned { max-height: 12dvh; } }
 @media (max-height: 520px) { .given.pinned, .calc-open .given.pinned { position: static; max-height: none; } }
 .found { display: flex; flex-wrap: wrap; gap: var(--s2); }
-.found[hidden], .given[hidden] { display: none; }
 .found-item { display: inline-flex; align-items: center; gap: var(--s2); min-height: 44px; max-width: 100%; padding: var(--s1) var(--s3); border: 0; overflow-x: auto;
   background: var(--bg-2); color: inherit; font-size: var(--t-s); }
 button.found-item { cursor: pointer; background: var(--card-2); }
 .good-mark { color: var(--good); }
-.steps > li.result { border-color: var(--good); }
-.steps[hidden], .btn[hidden] { display: none; }
+.steps > li.result { box-shadow: inset 4px 0 0 var(--good), var(--lift-s); }
 .stack > .steps:not(:first-child) { margin-top: var(--s3); }
-.fold { padding: 0; }
-.fold > summary { padding: var(--s3) var(--s4); min-height: 44px; cursor: pointer; font-weight: var(--w-strong); }
 .fold > .card { box-shadow: none; padding-top: 0; }
 .photo-checked { max-width: 100%; margin-top: var(--s2); opacity: .85; }
 /* ===== end: answers ===== */
 
-
-
-
 /* ===== new: exams ===== */
-.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .exam-title { min-width: 0; }
 .exam-title b { display: block; font-weight: var(--w-strong); }
 .exam-title .small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35; }
 .exam-count { min-height: 44px; padding: 0 var(--s3); font-size: var(--t-s); }
-.btn[hidden] { display: none; }
 .exam-line { margin-bottom: var(--s5); }
 .exam-line:empty { margin: 0; }
 .exam-pips { gap: 3px; }
 .exam-pips i { height: 6px; background: none; box-shadow: inset 0 0 0 1px var(--line-2); }
 .exam-pips i.on { background: var(--accent); box-shadow: none; }
 .exam-pips i.cur { background: var(--text); box-shadow: none; }
-.exam-focus:focus { outline: none; }
 h2.exam-focus { line-height: 1.4; }
 .exam-kicker { margin: 0; }
 .exam-task { font-size: var(--t-m); line-height: 1.6; overflow-wrap: break-word; }
 .exam-note { margin: var(--s1) 0 0; color: var(--text); }
 .exam-note:empty { display: none; }
 .save-note { margin: 0 0 var(--s4); padding: var(--s4); background: var(--card-2); box-shadow: var(--lift); }
-.save-note[hidden] { display: none; }
 /* Overview: filled = answered, outlined = open. Problems stand above it with words. */
 .exam-todo { background: var(--card); box-shadow: var(--lift); padding: 0 var(--s4); }
 .exam-todo .list-row { width: 100%; border-width: 0 0 1px; background: none; text-align: left; cursor: pointer; }
@@ -789,9 +774,6 @@ h2.exam-focus { line-height: 1.4; }
 .exam-part { display: flex; align-items: center; gap: var(--s1); }
 /* ===== end: exams ===== */
 
-
-
-
 /* ===== new: data ===== */
 /* Can't save: stays on top of everything until it works again (core/storage-alert.js) */
 .storage-alert {
@@ -818,23 +800,14 @@ h2.exam-focus { line-height: 1.4; }
 .profile-foot { margin-top: var(--s5); }
 /* ===== end: data ===== */
 
-
-
-
 /* ===== new: mega ===== */
-/* (rules of this part go here) */
 /* ===== end: mega ===== */
-
-
-
 
 /* ===== new: story ===== */
 /* Progress: one segment per scene, the current one fills bit by bit */
 .story-bar { display: flex; gap: 4px; }
 .story-bar i { flex: 1; height: 6px; background: var(--line-2); overflow: hidden; }
 .story-bar b { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .4s var(--out); }
-.only-read { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.screen [tabindex="-1"]:focus { outline: none; }
 
 /* Introduction: one screen, the start button always in view */
 .intro-screen .narration { margin: var(--s3) 0 0; line-height: 1.55; }
@@ -875,9 +848,6 @@ h2.exam-focus { line-height: 1.4; }
 .formula-sheet .formula { content-visibility: auto; contain-intrinsic-size: auto 160px; }
 .block-links .btn { flex: 1; }
 .topic-next { margin-top: var(--s3); }
-.topbar.full-title { align-items: flex-start; }
-.topbar.full-title h1 { padding-top: .6rem; white-space: normal; overflow: visible; overflow-wrap: anywhere; hyphens: auto; }
-.btn.two-line span { white-space: normal; }
 
 /* Games */
 .play-title { min-width: 0; }
@@ -892,9 +862,6 @@ dialog.lightbox:not([open]) { display: none; }
 .lightbox-close { position: absolute; z-index: 1; top: calc(env(safe-area-inset-top, 0px) + var(--s3)); right: var(--s3); }
 .lightbox-caption { margin-top: var(--s2); }
 /* ===== end: story ===== */
-
-
-
 
 /* ===== new: pages ===== */
 /* Matura setup: one question per screen */
@@ -958,7 +925,6 @@ dialog.lightbox:not([open]) { display: none; }
 .exam-facts dd { margin: 0 0 var(--s3); }
 /* Add material */
 .add-panel { margin: var(--s4) 0; }
-.drop { width: 100%; display: grid; gap: var(--s2); justify-items: center; background: none; color: var(--text); font: inherit; }
 .tall-text { min-height: 220px; }
 .add-panel .field + .small { margin: var(--s2) 0 var(--s4); }
 .source-row .grow { min-width: 0; overflow-wrap: anywhere; }
@@ -968,25 +934,8 @@ dialog.lightbox:not([open]) { display: none; }
 .say-error:empty { display: none; }
 /* ===== end: pages ===== */
 
-
-
-
 /* ===== new: games ===== */
 /* The frame of every game and exercise (js/games/frame.js) */
-.round-head { display: grid; gap: var(--s1); margin-bottom: var(--s4); }
-.progress-steps { display: flex; align-items: center; gap: var(--s3); }
-.ex-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.quiet-focus:not(button, a, input):focus { outline: none; }
-.next-btn, .ex-fb { scroll-margin-bottom: calc(var(--safe-b) + 1.25rem); }
-.feedback.neutral { background: rgb(205 240 234 / .06); }
-.feedback .fb-title { display: flex; align-items: center; gap: var(--s2); }
-.feedback.good .fb-title .icon { color: var(--good); }
-.feedback.bad .fb-title .icon { color: var(--bad); }
-.feedback.neutral .fb-title .icon { color: var(--muted); }
-.feedback .fb-title + div:last-child:empty { display: none; }
-.feedback > div + div { margin-top: var(--s1); }
-.key-hint { display: none; }
-@media (hover: hover) and (pointer: fine) { .key-hint { display: block; } }
 .wide-math { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; scrollbar-width: none; }
 .ex-wait { margin: 0; animation-delay: .25s; } /* only seen when loading takes a while */
 .swap-to .icon { display: inline-block; vertical-align: -.15em; margin-inline: .25em; }
@@ -1012,7 +961,6 @@ dialog.lightbox:not([open]) { display: none; }
 /* Lightning T/F */
 .tf-switch { min-height: 44px; }
 .tf-clock { display: grid; grid-template-columns: minmax(0, 1fr) 2.4rem; gap: var(--s2); align-items: center; text-align: right; }
-.tf-clock[hidden] { display: none; }
 .tf-statement { min-height: 150px; display: flex; align-items: center; font-size: var(--t-l); line-height: 1.5; overflow-wrap: anywhere; hyphens: auto; }
 .tf-answers .btn { min-height: 64px; font-size: var(--t-m); }
 /* Sequence */
@@ -1026,21 +974,10 @@ dialog.lightbox:not([open]) { display: none; }
 .seq-right ol { margin: var(--s1) 0 0; padding-left: 1.3rem; }
 /* ===== end: games ===== */
 
-
-
-
 /* ===== new: maths ===== */
 /* The frame of the maths exercises (js/games/maths/frame.js); same look as js/games/frame.js */
-.round-head { display: grid; gap: var(--s1); margin-bottom: var(--s4); }
-.progress-steps { display: flex; align-items: center; gap: var(--s3); }
-.ex-goal:focus, .ex-do:focus { outline: none; } /* gets the focus only to start reading there */
 .next-btn, .ex-fb, .ex-fb ~ .btn-row { scroll-margin-block: var(--s4) calc(var(--safe-b) + 1.25rem); }
 .has-calc :is(.next-btn, .ex-fb, .ex-fb ~ .btn-row) { scroll-margin-bottom: calc(var(--safe-b) + 4.75rem); } /* clear of the calculator button */
-.feedback.neutral { background: rgb(205 240 234 / .06); }
-.feedback .fb-title { display: flex; align-items: center; gap: var(--s2); }
-.feedback.good .fb-title .icon { color: var(--good); }
-.feedback.bad .fb-title .icon { color: var(--bad); }
-.feedback.neutral .fb-title .icon { color: var(--muted); }
 .options > .option.later { opacity: .4; }
 .math-field[aria-invalid="true"], .ex-fields .input[aria-invalid="true"] { border-color: var(--bad); }
 .ex-fields { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s4); }
@@ -1060,6 +997,4 @@ dialog.lightbox:not([open]) { display: none; }
 }
 .slide-step:disabled { opacity: .35; cursor: default; }
 /* ===== end: maths ===== */
-
-
 
