@@ -417,18 +417,18 @@ export function judgeNumber(src, v, expected, ask = null) {
   const wiped = p != null && roundTo(expected, p) === 0;
   const s = ask?.sig || 3;
   if (!f) { // a calculation such as 3.14*5^2
-    if (p != null && !wiped) return diff <= 0.5 * 10 ** -p ? 'ok' : near;
+    if (p != null && !wiped) return diff <= 0.5 * 10 ** -p && diff <= 0.05 * mag ? 'ok' : near;
     return diff <= 5e-5 * mag ? 'ok' : near;
   }
   const rounded = diff <= 0.5 * f.u * (1 + 1e-6) + 1e-12 * mag && v !== 0;
   if (diff <= f.u * (1 + 1e-6) && f.u <= 2e-4 * mag && (p == null || f.d >= p || f.power)) return 'ok'; // 1 off in the fifth figure: rounding in between
   if (p != null && !wiped) {
     if (same(v, roundTo(expected, p)) || (rounded && f.u <= 10 ** -p * 1.001)) return 'ok';
-    if (f.d > p && diff <= 0.5 * 10 ** -p && !ask.fixed) return 'ok';
+    if (f.d > p && diff <= 0.5 * 10 ** -p && diff <= 0.05 * mag && !ask.fixed) return 'ok';
     if (f.power && rounded && f.n > Math.min(p, 2)) return 'ok'; // decimals of a·10^n
   } else {
-    // A factor such as 1.035: what counts is the part behind the 1.
-    const fine = !ask?.factor || Math.abs(mag - 1) > 0.1 || whole ? true : f.u <= 10 ** (Math.floor(Math.log10(Math.abs(mag - 1)) + 1e-9) - 1) * 1.001;
+    // A factor such as 1.035: what counts is the part behind the 1 (four figures are always enough).
+    const fine = !ask?.factor || Math.abs(mag - 1) > 0.1 || whole || f.n > s ? true : f.u <= 10 ** (Math.floor(Math.log10(Math.abs(mag - 1)) + 1e-9) - 1) * 1.001;
     if (fine && ((rounded && f.n >= s) || [s, s + 1, s + 2, s + 3].some((n) => same(v, toSig(expected, n))))) return 'ok';
     if (!ask?.sig && !ask?.fixed && f.n > 4 && diff <= 5e-5 * mag) return 'ok';
   }
@@ -438,7 +438,7 @@ export function judgeNumber(src, v, expected, ask = null) {
 export const numbersMatch = (userSrc, userVal, expected, ask = null) => judgeNumber(userSrc, userVal, expected, ask) === 'ok';
 
 const morePlaces = (ask) => (ask?.places != null ? `Right so far. Give ${ask.places === 1 ? '1 decimal' : `${ask.places} decimals`}.`
-  : `Right so far. Give at least ${ask?.sig || 3} significant figures.`);
+  : ask?.factor ? 'Right so far. Give one more digit.' : `Right so far. Give at least ${ask?.sig || 3} significant figures.`);
 
 /** The same calculation with every angle in degrees (sin 30 → sin 30°, asin → degrees). */
 export function inDegrees(ast) {
@@ -464,7 +464,7 @@ export function checkAnswer(userSrc, spec) {
     if (spec.kind === 'expression') {
       const { ast, other, vars, message } = readExpression(userSrc, spec);
       if (message) return { ok: false, message };
-      return { ok: sameFunction(ast, spec, vars) || (!!other && sameFunction(other, spec, vars)) };
+      return { ok: sameFunction(ast, spec, vars) || (!!other && sameFunction(other, spec, vars)), ast };
     }
     if (spec.kind !== 'number' && spec.kind !== 'set') return { ok: false };
     const vals = splitAnswer(userSrc, spec.kind === 'set' ? spec.values.length : 0).map((x) => readValue(x, spec));

@@ -635,7 +635,67 @@ body::before {
 .several .math-preview:empty { min-height: 0; }
 
 /* ===== new: answers ===== */
+/* Words only for screen readers */
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* A formula inside a button: MathML gives a button no name, so the formula in words does */
+button .katex-mathml, [role="button"] .katex-mathml { display: none; }
+button [data-say]::after, [role="button"] [data-say]::after { content: attr(data-say); position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+button [data-say], [role="button"] [data-say] { position: relative; }
+.section-title.flush { margin: 0; }
+.question { line-height: 1.4; }
+.task-text { font-weight: var(--w-strong); line-height: 1.6; }
+/* The line under an answer field: how to round, or what is missing */
+.math-row { gap: var(--s2); }
+.math-row > .input { min-width: 0; }
+.field-note { color: var(--warn); font-size: var(--t-s); line-height: 1.4; }
+.field-note.quiet { color: var(--muted); }
+.field-note:empty { display: none; }
+.math-field[aria-invalid="true"] { box-shadow: inset 0 -2px 0 var(--warn); }
+.calc-open-key { display: grid; place-items: center; color: var(--muted); }
+/* Calculator: function keys fold away on low screens, everything side by side when the phone lies on its side */
+.calc { outline: none; max-height: calc(100dvh - env(safe-area-inset-top, 0px)); overflow-y: auto; }
+.calc-keys { display: grid; gap: 5px; }
+.calc-small { white-space: nowrap; font-size: var(--t-s); }
+.calc-more { display: none; }
+.calc-more[aria-pressed="true"] { color: var(--accent); }
+@media (max-height: 780px) and (orientation: portrait), (max-height: 520px) {
+  .calc-screen { height: 72px; margin-bottom: var(--s1); padding-block: var(--s1); }
+}
+@media (max-height: 780px) and (orientation: portrait) {
+  .calc-more { display: block; }
+  .calc:not(.all-keys) .calc-fn { display: none; }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .calc { display: grid; grid-template: auto 1fr / minmax(200px, 1fr) 2.4fr; column-gap: var(--s2); width: min(100%, 900px); margin-left: calc(-.5 * min(100%, 900px));
+    padding-inline: max(var(--s2), env(safe-area-inset-left)) max(var(--s2), env(safe-area-inset-right)); }
+  .calc-screen { height: auto; min-height: 0; max-height: 132px; margin: 0; }
+  .calc-keys { grid-column: 2; grid-row: 1 / 3; grid-template-columns: 1fr 2fr; }
+  .calc-fn { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 /* (rules of this part go here) */
+/* Exercise trainer: what is given stays in view while you work on the parts */
+.stack.tight { gap: var(--s2); }
+.part-text { font-weight: var(--w-strong); line-height: 1.5; }
+.part-text b { font-weight: var(--w-head); }
+.drill-head { margin-bottom: var(--s3); }
+.btn.slim { min-height: 44px; padding: var(--s2) var(--s3); align-self: flex-start; }
+.given { line-height: 1.55; }
+.given.pinned { position: sticky; top: 0; z-index: 3; max-height: 34dvh; overflow-y: auto; overscroll-behavior: contain; }
+.calc-open .given.pinned { max-height: 20dvh; padding-block: var(--s2); }
+@media (max-height: 520px) { .given.pinned, .calc-open .given.pinned { position: static; max-height: none; } }
+.found { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.found[hidden], .given[hidden] { display: none; }
+.found-item { display: inline-flex; align-items: center; gap: var(--s2); min-height: 44px; max-width: 100%; padding: var(--s1) var(--s3); border: 0; overflow-x: auto;
+  background: var(--bg-2); color: inherit; font-size: var(--t-s); }
+button.found-item { cursor: pointer; background: var(--card-2); }
+.good-mark { color: var(--good); }
+.steps > li.result { border-color: var(--good); }
+.steps[hidden], .btn[hidden] { display: none; }
+.stack > .steps:not(:first-child) { margin-top: var(--s3); }
+.fold { padding: 0; }
+.fold > summary { padding: var(--s3) var(--s4); min-height: 44px; cursor: pointer; font-weight: var(--w-strong); }
+.fold > .card { box-shadow: none; padding-top: 0; }
+.photo-checked { max-width: 100%; margin-top: var(--s2); opacity: .85; }
 /* ===== end: answers ===== */
 
 
