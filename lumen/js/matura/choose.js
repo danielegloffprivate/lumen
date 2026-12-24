@@ -2,10 +2,10 @@
 //
 // c = { plan, prog, mega, rhythm, now, mini, prefer, allowed(x) }
 // An answer is { kind, x, block?, title, label, href, min, … } with x = the subject's entry in the plan.
-import { dayKey, addDays } from '../core/store.js';
-import { gamesFor, handsOnFor } from '../core/registry.js';
+import { dayKey, addDays, needsSecure } from '../core/store.js';
+import { gamesFor, getGame, handsOnFor } from '../core/registry.js';
 import { complete } from './model.js';
-import { REPEAT_MAX } from './rhythm.js';
+import { REPEAT_MAX, finalShare } from './rhythm.js';
 import { QUESTION_MIN } from './estimate.js';
 
 export const STORY_SCENES_PER_EPISODE = 2; // story scenes per step, each with its practice
@@ -25,16 +25,24 @@ const pick = (arr, seed) => arr[Math.abs(seed) % arr.length];
 /** Is this the first step of the study day? It opens with learning, not with a repetition. */
 export const isFirstToday = ({ mega, now }) => mega.current?.date !== dayOf(now) || !mega.current.steps;
 
+/** Is today's learning done, and the rest of the day is for repetition (plan.today.path: minutes of learning today, see plan.js)? */
+export function learnedToday(plan, now) {
+  const { path } = plan.today || {};
+  return path != null && (plan.log || []).reduce((sum, a) => sum + (a.kind === 'path' && a.day === dayOf(now) ? a.min : 0), 0) >= path;
+}
+/** The share of repetition now: more in the last weeks before an exam. */
+const shareNow = (plan) => Math.max(REPEAT_MAX, ...(plan.parts || []).filter((p) => p.final).map((p) => finalShare(p.toExam)));
+
 /**
  * Is there room for `min` more minutes of repetition? While there are blocks left to learn, it gets at most its share of
  * your last seven days (REPEAT_MAX in rhythm.js), so the plan's number holds; what doesn't fit waits. The share has two
  * purses, so neither eats up the other: steps of their own (review, explain, oral), and single questions together with
- * what must be (further exam tries, recall rounds of the stories).
+ * what must be (further exam tries, recall rounds of the stories). When today's learning is done, there is no limit.
  */
 export function roomToRepeat(plan, now, min, questions = false) {
-  if (!plan.subjects.some((x) => x.next)) return true;
+  if (!plan.subjects.some((x) => x.next) || learnedToday(plan, now)) return true;
   const from = addDays(dayOf(now), -WINDOW), mine = (a) => !!a.step !== questions;
-  const share = questions ? REPEAT_MAX - STEPS : STEPS;
+  const max = shareNow(plan), steps = STEPS * (max / REPEAT_MAX), share = questions ? max - steps : steps;
   const fits = (since) => {
     let all = min, used = min;
     for (const a of plan.log || []) if (a.day > since && a.kind) { all += a.min; if (a.kind === 'again' && mine(a)) used += a.min; }
@@ -43,6 +51,8 @@ export function roomToRepeat(plan, now, min, questions = false) {
   // Questions keep to their share every single day: else one day has a hundred of them and the next one none.
   return fits(from) && (!questions || fits(addDays(dayOf(now), -1)));
 }
+/** Time that is there for repetition: today's learning is done, or an exam is near. Then it needn't wait for its turn. */
+export const timeToRepeat = (plan, now = Date.now()) => learnedToday(plan, now) || shareNow(plan) > REPEAT_MAX;
 /** … for a round of n questions. */
 export const roomToAsk = (plan, n) => roomToRepeat(plan, Date.now(), n * QUESTION_MIN, true);
 
@@ -110,15 +120,18 @@ export function finishedBlocks(c) {
       const p = c.prog.get(block.id);
       if (!p || !complete(p, block)) continue;
       const stale = (c.now - (p.lastPlayed || 0)) / DAY;
-      out.push({ x, block, p, stale, over: stale / reviewGap(c.mega, block.id) });
+      const over = stale / reviewGap(c.mega, block.id);
+      out.push({ x, block, p, stale, over: over >= 1 && x.final ? over + 100 : over }); // the subjects of the next exam first
     }
   }
   return out.sort((a, b) => b.over - a.over);
 }
 
 // The game for repeating a block: one of its hands-on exercises, else any other game that asks something.
+// The exercise trainer takes turns with them: it goes up to exam level.
 function gameOf({ block, p }, seed) {
   const hands = handsOnFor(block, p)[0];
+  if (needsSecure(block) && (p.plays?.drill || 0) <= (hands ? p.plays?.[hands.id] || 0 : 0) && getGame('drill')) return getGame('drill');
   if (hands) return hands;
   const games = gamesFor(block);
   return games.length ? pick(games, seed + block.title.length) : null;
@@ -162,7 +175,7 @@ export function oralStep(c) {
   const at = (s) => asked.get(s.subject.slot) || 0;
   const [x] = c.plan.subjects.filter((s) => !s.over && c.allowed(s) && s.st.syllabus?.exam?.oral && s.subject.slot !== last
     && !(at(s) && dayOf(at(s)) === today) && s.st.blocks.some((b) => c.prog.get(b.id)?.storyDone))
-    .sort((a, b) => at(a) - at(b) || b.urgency - a.urgency);
+    .sort((a, b) => !!b.final - !!a.final || at(a) - at(b) || b.urgency - a.urgency);
   return x ? { kind: 'oral', x, title: `${x.subject.name}: oral exam`, label: 'Oral exam: 1 question, speak 2–3 min', href: `#/oral/${x.subject.slot}?mega=1`, min: 7 } : null;
 }
 
@@ -190,9 +203,9 @@ export function freshStep(c, n) {
 /** How often each repetition comes, counted in steps since the last one. The one that has waited the longest for its turn is
     next, and it also waits until there is room for it: else the long oral question would never come. */
 function repetition(c, n) {
-  const { mega, rhythm, mini } = c;
+  const { mega, rhythm, mini } = c, soon = timeToRepeat(c.plan, c.now); // reviews that are due needn't wait for their turn then
   const kinds = [
-    { every: rhythm.review, last: mega.lastReview || 0, make: () => reviewStep(c, n) },
+    { every: rhythm.review && soon ? 1 : rhythm.review, last: mega.lastReview || 0, make: () => reviewStep(c, n) },
     ...(mini ? [] : [{ every: rhythm.explain, last: mega.lastExplain || 0, make: () => explainStep(c) },
       { every: rhythm.oral, last: mega.lastOral ?? 4 - rhythm.oral, make: () => oralStep(c) }]),
   ].filter((k) => k.every && n - k.last >= k.every).sort((a, b) => (n - b.last) / b.every - (n - a.last) / a.every);
@@ -213,5 +226,5 @@ export function chooseStep(c, n) {
     if (s) return s;
   }
   if (best) return learnStep(c, best);                      // 4. learn
-  return reviewStep(c, n) || freshStep(c, n);               // 5. all done, or the rest waits for tomorrow
+  return repetition(c, n) || reviewStep(c, n) || freshStep(c, n);               // 5. all done, or the rest waits for tomorrow
 }

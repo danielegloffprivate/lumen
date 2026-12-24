@@ -18,16 +18,17 @@
 // course map adds a lead-in per block, an opening for each region and an outro when a block is mastered (the "chronicle").
 import { db } from '../core/db.js';
 import { dayKey, addDays, getActivity, DAY_STARTS } from '../core/store.js';
-import { computePlan, maturaOnly, replayStep } from './plan.js';
+import { computePlan, maturaOnly, replayStep, finalBlocks } from './plan.js';
 import { complete } from './model.js';
 import { getCourses } from './course.js';
 import { getRhythm } from './rhythm.js';
-import { chooseStep, finishedBlocks, reviewGap } from './choose.js';
+import { chooseStep, finishedBlocks, reviewGap, roomToAsk } from './choose.js';
+import { dueEchoes } from '../core/memory.js';
 import { regionOf, stepIntro } from './saga.js';
 import './repair.js';
 
 export { regionOf, cliffhanger } from './saga.js';
-export { STORY_SCENES_PER_EPISODE, roomToRepeat, roomToAsk } from './choose.js';
+export { STORY_SCENES_PER_EPISODE, roomToRepeat, roomToAsk, timeToRepeat } from './choose.js';
 export const DEFER_DAYS = 2;   // "Skip for now": the block comes back after this
 export const EXTRA = 1;        // (the plan's daily goal already includes its reserve, see plan.js)
 export const MIN_EPISODE = 10; // minutes
@@ -80,7 +81,7 @@ export async function episodeToday(plan) {
   const m = await getMega();
   const done = plan.today.done;
   const cur = isToday(m) ? m.current : null;
-  const fresh = !!plan.allDone;
+  const fresh = !!plan.allDone && !(plan.today.target > FRESH_EPISODE); // (more: repetition is waiting before an exam)
   const target = fresh ? FRESH_EPISODE : plan.today.target * EXTRA;
   const start = cur ? cur.startDone || 0 : done;
   if (!cur && done > 0 && done >= target) { // today's share is done outside the story: nothing left, more if you like
@@ -145,6 +146,12 @@ export async function saveCliff(cliff) {
   });
   return m.cliff;
 }
+
+/** The questions to ask between two steps, at most `limit`: mistakes always, anything else as long as there is room for it. */
+export const questionsNow = (plan, limit = plan.rhythm.echoes) => dueEchoes({
+  limit, only: new Set(plan.subjects.filter((x) => !x.over).flatMap((x) => x.st.blocks.map((b) => b.id))),
+  final: finalBlocks(plan.subjects), mistakesOnly: !roomToAsk(plan, plan.rhythm.echoes),
+});
 
 /** Start one step: remembers the subject (for variety) and counts the step. */
 export async function startStep(step) {

@@ -2,7 +2,7 @@
 // (nextStep). It assumes that every exam is passed at the first try. Nothing is saved.
 import { dayKey, addDays, getSettings } from '../core/store.js';
 import { getCourses } from './course.js';
-import { nextStep, getMega, episodeToday, nextReviewLevel, roomToRepeat, MIN_EPISODE, STORY_SCENES_PER_EPISODE } from './mega.js';
+import { nextStep, getMega, episodeToday, nextReviewLevel, roomToRepeat, timeToRepeat, MIN_EPISODE, STORY_SCENES_PER_EPISODE } from './mega.js';
 import { subjectWork, easyShare } from './plan.js';
 import { QUESTION_MIN } from './estimate.js';
 
@@ -49,7 +49,7 @@ export async function previewEpisodes(ctx, plan, days = 2) {
       now += s.min * 60000;
       finished ||= [...prog.values()].some((p) => p.storyDone);
       const min = rhythm.echoes * QUESTION_MIN; // the questions between the steps take their time too
-      if (finished && min && roomToRepeat(p2, now, min, true)) {
+      for (let k = 0; finished && min && k < (timeToRepeat(p2, now) ? 3 : 1) && roomToRepeat(p2, now, min, true); k++) {
         p2.log.push({ at: now, day: dayKey(new Date(now)), min, slot: s.subject.slot, type: 'echo', kind: 'again', blockId: null });
         done += min; now += min * 60000;
       }

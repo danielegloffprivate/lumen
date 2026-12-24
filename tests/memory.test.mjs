@@ -105,3 +105,23 @@ test('"My answer means the same" takes the mistake back, also when it had been o
   assert.equal((await state()).wrong, 1, 'only the real mistake counts');
   assert.ok(!memory.isMissed(await state()));
 });
+
+test('without time only mistakes come; before an exam every block is asked once more, the weakest question first', async () => {
+  on(0);
+  const names = ['a', 'b', 'c'], quiz = names.map((question) => ({ question, options: ['1', '2'], answer: 0 }));
+  for (const id of ['b1', 'b2']) {
+    await db.put('blocks', { id, topicId: 't', order: 0, quiz });
+    await db.put('progress', { id, storyDone: true });
+  }
+  const s = (box, last, due, wrong = 0) => ({ box, wrong, n: 1, last: Date.now() + last * DAY, due: due == null ? null : Date.now() + due * DAY });
+  const put = (id, ...l) => db.put('kv', { key: `mem:${id}`, value: { items: Object.fromEntries(l.map((x, k) => [memory.keyFor('q', names[k]), x])) } });
+  await put('b1', s(4, -30, 20), s(1, -30, 5), s(0, -1, 0, 1));
+  await put('b2', s(3, -30, -1), s(0, -40, null), s(2, -2, 9));
+  const ask = async (o) => (await memory.dueEchoes({ limit: 9, ...o })).map((d) => d.lb.id + d.item.prompt);
+  assert.deepEqual(await ask({ mistakesOnly: true }), ['b1c']);
+  assert.deepEqual(await ask({}), ['b1c', 'b2a']);
+  const final = await Promise.all(['b1', 'b2'].map(async (id) => ({ lb: await db.get('blocks', id), since: Date.now() - 21 * DAY })));
+  assert.deepEqual(await ask({ final }), ['b1c', 'b2b', 'b1b', 'b2a', 'b1a']);
+  assert.equal(await memory.countWaiting({ final }), 5);
+  assert.equal(await memory.countWaiting({ only: new Set() }), 0);
+});

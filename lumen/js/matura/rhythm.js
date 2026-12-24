@@ -22,6 +22,9 @@ export async function setRhythm(patch) {
 /** Repetition gets at most this share of a day while there are blocks left to learn: what is due would fill half of it,
     and the blocks would never be finished in time. Mistakes and the youngest questions come first (core/memory.js). */
 export const REPEAT_MAX = 0.35;
+/** The last weeks before an exam: its subjects' blocks are repeated once more, and repetition gets the bigger share. */
+export const FINAL_DAYS = 21;
+export const finalShare = (toExam) => (toExam <= 10 ? 0.8 : 0.65);
 
 /** The share of the day your settings give to repetition, before it is measured (estimate.js). The weights are measured in
     simulated weeks: minutes of repetition per minute of path. Questions inside the stories belong to the path. */

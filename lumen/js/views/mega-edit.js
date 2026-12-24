@@ -52,7 +52,7 @@ export default async function megaEdit(root) {
   /* ---- Today's time: path and repetition ---- */
   function paintTop() {
     const goal = ep.full;
-    const share = plan.total.playMinutes ? plan.total.fixed / plan.total.playMinutes : 1;
+    const share = plan.total.playMinutes ? (plan.total.learnShare * plan.total.fixed) / plan.total.playMinutes : 0;
     const fixed = Math.round(goal * share);
     top.replaceChildren(
       h('div', { class: 'small muted' }, 'Today'),

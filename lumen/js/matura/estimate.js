@@ -101,7 +101,7 @@ export function pathOrAgain(activity) {
 }
 
 const SHARE_DAYS = 28, SHARE_PRIOR = 600; // the last four weeks, pulled towards the usual share by ten hours of it
-const SHARE_STEP = 0.01, SHARE_OFF = 0.1; // per study day, and at most
+const SHARE_STEP = 0.01, SHARE_OFF = [-0.1, 0.02]; // per study day, and at most: more than that was time left over for repetition
 /** How far the share of your repetition is from the usual one (`usual`, see repeatShare), once a day. */
 export function measureRepeat(activity, usual, before = 0, today = dayKey()) {
   const kind = pathOrAgain(activity), from = addDays(today, -SHARE_DAYS);
@@ -111,7 +111,7 @@ export function measureRepeat(activity, usual, before = 0, today = dayKey()) {
     if (kind[k] === 'path') path += a.ms / 60000; else if (kind[k]) again += a.ms / 60000;
   });
   const off = (again + usual * SHARE_PRIOR) / (path + again + SHARE_PRIOR) - usual;
-  return clamp(clamp(off, [before - SHARE_STEP, before + SHARE_STEP]), [-SHARE_OFF, SHARE_OFF]);
+  return clamp(clamp(off, [before - SHARE_STEP, before + SHARE_STEP]), SHARE_OFF);
 }
 
 /**

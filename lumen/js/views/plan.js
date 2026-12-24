@@ -54,7 +54,8 @@ function todayCard(plan, ep, activity) {
 function sentence(plan, ep, activity) {
   const { pace, total, today } = plan;
   const day = fmtMin(ep.full);
-  if (pace.status === 'done') return 'Every block you have is finished. The time until the exam is for trial exams and repetition.';
+  if (pace.status === 'done') return plan.today.target ? 'Every block you have is finished. Until the exam the time goes into repetition, the weakest things first.'
+    : 'Every block you have is finished. The time until the exam is for trial exams and repetition.';
   if (today.restart?.day > 1) return `The days grow back step by step: ${day} is enough for today.`;
   if (today.restart) return `Good to have you back. Everything is already spread over the days you have, and today is an easier start: ${day} is enough.`;
   if (pace.status === 'start' || pace.status === 'restart') {
@@ -161,9 +162,10 @@ function howPanel(plan, ep, total) {
       total.gapLz ? h('p', null, h('b', { class: 'num' }, plural(total.gapLz, 'learning goal')), ' (', german('Lernziele'),
         ') without a block yet. They don’t make your days longer. ',
         total.readyLz ? `For ${total.readyLz} of them ready-made blocks are waiting: switch them on in the subject.` : 'You can add material in those subjects.') : null,
-      reserve && total.perDay >= MAX_DAY ? h('p', null, `A day is never more than ${fmtMin(MAX_DAY)}, however much is left.`)
-        : reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. `,
+      reserve && week && total.perDay >= MAX_DAY ? h('p', null, `A day is never more than ${fmtMin(MAX_DAY)}, however much is left.`)
+        : reserve && week ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. `,
         `From one day to the next it changes by 10 % at most, and it is never more than ${fmtMin(MAX_DAY)}.`) : null,
+      week && total.learnShare < 1 ? h('p', null, `The blocks that are left need about ${fmtMin(total.perDay * total.learnShare)} of it. The rest goes into repetition that is waiting, so you still know it at the exam.`) : null,
       h('p', { class: 'muted' }, 'The time of a block is estimated from what is in it (reading, questions, exercises) and its difficulty.',
         total.openLz > total.estimatedLz ? ` A learning goal without an estimate counts as ${DEFAULT_LZ_MIN} min.` : ''),
       h('p', { class: 'muted' }, speedText(plan.speed))));

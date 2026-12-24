@@ -12,9 +12,9 @@ import { getBlock, getProgress, updateProgress, logActivity, dayKey } from '../c
 import { goBack, query, render } from '../core/router.js';
 import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
 import { activeTimer } from '../core/active-time.js';
-import { recordAnswer, keyFor, dueEchoes, warmupItems } from '../core/memory.js';
+import { recordAnswer, keyFor, warmupItems } from '../core/memory.js';
 import { taskCard } from '../core/task.js';
-import { stepDone, startStep, nextStep, getReplay, setReplay, roomToAsk } from '../matura/mega.js';
+import { stepDone, startStep, nextStep, getReplay, setReplay, questionsNow } from '../matura/mega.js';
 import { getRhythm } from '../matura/rhythm.js';
 import { freshPack } from '../matura/readymade.js';
 import { newStep } from '../matura/recut.js';
@@ -325,7 +325,7 @@ export default async function storyView(root, { id }) {
     const ask = plan.rhythm.echoes, only = new Set(plan.subjects.flatMap((s) => s.st.blocks.map((b) => b.id)));
     if (ask && ep.steps > (ep.echoAt || 0)) {
       if (ep.steps === 1 && (await warmupItems(1, only)).items.length) return { leave: true };
-      if (roomToAsk(plan, ask) && (await dueEchoes({ limit: 1, only })).length) return { leave: true };
+      if ((await questionsNow(plan, 1)).length) return { leave: true };
     }
     const { episode: step } = await nextStep(ctx, { plan, mini: ep.mini });
     return step?.block?.id === id && /#\/story\//.test(step.href) ? { step } : { leave: true };

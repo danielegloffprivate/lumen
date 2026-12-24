@@ -7,13 +7,13 @@ import { h, topbar, rich, toast } from '../core/ui.js';
 import { getAiSources, setAiMaster, dayKey } from '../core/store.js';
 import { subjectBlocks } from '../matura/model.js';
 import {
-  nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, roomToAsk, pendingChronicle, markTold,
+  nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, questionsNow, timeToRepeat, pendingChronicle, markTold,
   openStep, shrinkEpisode, growEpisode, MINI_EPISODE,
 } from '../matura/mega.js';
 import { chartStale, getCourses, courseStale } from '../matura/course.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
 import { readyFor, ensureAllReady, onReady, readyProgress } from '../matura/readymade.js';
-import { dueEchoes, warmupItems } from '../core/memory.js';
+import { warmupItems } from '../core/memory.js';
 import { query } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
 import { whoIs } from './common.js';
@@ -23,6 +23,7 @@ import { describe, stepLine, lessonTitle, dayLine, legBar, legDone, facts, factL
 const reopen = () => location.replace(`#/mega?go=1&t=${Date.now()}`);
 
 const BREAK_MIN = 5;
+const MORE_ROUNDS = 2; // of questions, right after the first one
 const session = {
   get: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } },
   set: (k, v) => { try { if (v == null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, v); } catch { /* storage blocked */ } },
@@ -157,14 +158,16 @@ export default async function megaView(root) {
   }
 
   /* ---- Questions that come back ---- */
-  // After the first step what you still know from last time, later questions that are due, as long as there is room for them.
-  async function dueQuestions() {
+  // After the first step what you still know from last time, later questions that are due: mistakes always, the others
+  // as long as there is room for them. With time left for repetition, up to MORE_ROUNDS short rounds follow each other.
+  let rounds = 0;
+  async function dueQuestions(more = false) {
     const ask = plan.rhythm.echoes;
-    if (!ask || ep.steps <= (ep.echoAt || 0)) return null;
+    if (!ask || (!more && ep.steps <= (ep.echoAt || 0))) return null;
     const only = new Set(blocks.keys());
-    let items = ep.steps === 1 ? (await warmupItems(ep.mini ? Math.min(3, ask) : ask, only)).items : [];
+    let items = ep.steps === 1 && !more ? (await warmupItems(ep.mini ? Math.min(3, ask) : ask, only)).items : [];
     const lastTime = items.length > 0;
-    if (!lastTime && roomToAsk(plan, ask)) items = await dueEchoes({ limit: ep.mini ? Math.min(2, ask) : ask, only });
+    if (!lastTime) items = await questionsNow(plan, ep.mini ? Math.min(2, ask) : ask);
     if (!items.length) return null;
     const topic = plan.subjects.find((s) => s.st.topics.some((t) => t.id === items[0].lb.topicId));
     return {
@@ -180,13 +183,19 @@ export default async function megaView(root) {
   function playRound(items, state, title = state?.title, intro = state?.intro) {
     const on = echoRound(stage, items, {
       title, intro, start: state,
-      onDone: async () => { await load(); if (ep.state === 'complete') await dayDone(); else await resumeOrAdvance(); },
+      onDone: async () => { await load(); if (ep.state === 'complete') await dayDone(); else if (!await anotherRound()) await resumeOrAdvance(); },
       onSkip: async (undo) => {
         toast('Round skipped', '', { label: 'Undo', onclick: async () => { await undo(); reopen(); } });
         await resumeOrAdvance();
       },
     });
     tidy.push(on.stop);
+  }
+  async function anotherRound() {
+    if (ep.mini || ++rounds > MORE_ROUNDS || !timeToRepeat(plan) || await openStep()) return false;
+    const questions = await dueQuestions(true);
+    if (questions && alive()) startQuestions(questions);
+    return !!questions;
   }
   // A round brought back by "Undo" lies in front of a step that was already opened.
   async function resumeOrAdvance() {

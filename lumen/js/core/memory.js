@@ -247,17 +247,49 @@ const youngFirst = (a, b) => (a.s.box || 0) - (b.s.box || 0) || a.s.due - b.s.du
 const mistakesFirst = (now) => (a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise')
   || (now - b.s.due < DAY) - (now - a.s.due < DAY) || a.s.due - b.s.due;
 
-/** Questions due now, spread over different blocks: every mistake comes before the rest. */
-export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], only = null } = {}) {
+// The keys of a block's questions that can be asked, worked out once per block object.
+const keysOf = new WeakMap();
+const askable = (lb) => { if (!keysOf.has(lb)) keysOf.set(lb, new Set(itemsOf(lb).map((x) => x.key))); return keysOf.get(lb); };
+
+/**
+ * Once more before the exam: every finished block gets up to PER_BLOCK of its questions asked again since `since`.
+ * final: [{ lb, since }]. Every block has its weakest question first, then every block its second one, and so on.
+ */
+async function onceMore(final) {
+  if (!final?.length) return [];
+  const finished = new Set(await finishedIds()), out = [];
+  await Promise.all(final.filter((f) => finished.has(f.lb.id)).map(async ({ lb, since }) => {
+    const list = Object.entries((await getMem(lb.id)).items).filter(([key]) => askable(lb).has(key));
+    const again = list.filter(([, s]) => s.last < since)
+      .sort(([, a], [, b]) => isMissed(b) - isMissed(a) || (a.box || 0) - (b.box || 0) || a.last - b.last);
+    again.slice(0, Math.max(0, PER_BLOCK - (list.length - again.length))).forEach(([key, s], turn) => out.push({ blockId: lb.id, key, s, turn }));
+  }));
+  return out.sort((a, b) => a.turn - b.turn || (a.s.box || 0) - (b.s.box || 0) || a.s.last - b.s.last);
+}
+
+/** How many questions wait now: the ones that are due, and the last round before an exam (final, see onceMore). */
+export async function countWaiting({ now = Date.now(), only = null, final = null } = {}) {
+  const ids = new Set((await onceMore(final)).map((d) => `${d.blockId}|${d.key}`));
+  for (const { blockId, items } of await allMemory()) {
+    if (!only || only.has(blockId)) for (const [key, s] of Object.entries(items)) if (s.due <= now) ids.add(`${blockId}|${key}`);
+  }
+  return ids.size;
+}
+
+/** Questions to ask now, spread over different blocks: every mistake that is due, then the last round before an exam
+    (final, see onceMore), then the rest that is due. mistakesOnly: there is no time for anything else. */
+export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], only = null, final = null, mistakesOnly = false } = {}) {
   const due = [];
   for (const { blockId, items } of await allMemory()) {
     if (skipBlocks.includes(blockId) || (only && !only.has(blockId))) continue;
     for (const [key, s] of Object.entries(items)) if (s.due <= now) due.push({ blockId, key, s });
   }
   const missed = due.filter((d) => isMissed(d.s)).sort(mistakesFirst(now));
-  const rest = due.filter((d) => !isMissed(d.s)).sort(youngFirst);
-  const first = await resolve(missed, limit);
-  return first.length < limit ? [...first, ...await resolve(rest, limit - first.length)] : first;
+  const out = await resolve(missed, limit), has = (d) => out.some((o) => o.lb.id === d.blockId && o.item.key === d.key);
+  if (mistakesOnly || out.length >= limit) return out;
+  out.push(...await resolve((await onceMore(final)).filter((d) => !has(d)), limit - out.length));
+  const rest = due.filter((d) => !isMissed(d.s) && !has(d)).sort(youngFirst);
+  return out.length < limit ? [...out, ...await resolve(rest, limit - out.length)] : out;
 }
 export async function countDue(now = Date.now(), only = null) {
   return (await allMemory()).filter((m) => !only || only.has(m.blockId)).reduce((n, m) => n + Object.values(m.items).filter((s) => s.due <= now).length, 0);

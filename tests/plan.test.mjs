@@ -211,3 +211,42 @@ test('an exam you left before the end belongs to the first way through the block
   const a = (type, min) => ({ type, blockId: 'x', ms: min * 6e4 });
   assert.equal(firstPass([a('scene', 10), a('exam-part', 3), a('exam', 6), a('exam-part', 4), a('exam', 9)]).get('x'), 19);
 });
+
+test('a day keeps the length it began with while repetition waits, and never gets longer than it needs to be', async () => {
+  const { withRepeat, MAX_DAY } = await app('matura/plan.js');
+  assert.equal(withRepeat({ learn: 50, base: 190, waiting: 500 }), 190);
+  assert.equal(withRepeat({ learn: 50, base: 190, waiting: 20 }), 70, 'no artificial work');
+  assert.equal(withRepeat({ learn: 50, base: 190, waiting: 0 }), 50);
+  assert.equal(withRepeat({ learn: 200, base: 190, waiting: 500 }), 200, 'the usual repetition is in it already');
+  assert.equal(withRepeat({ learn: 200, base: 190, waiting: 500, last: 30 }), 230);
+  assert.equal(withRepeat({ learn: 290, base: 190, waiting: 500, last: 30 }), MAX_DAY);
+});
+
+test('today\'s learning is done: the rest of the day is for repetition; near an exam repetition gets the bigger share', async () => {
+  const now = Date.now(), day = store.dayKey(), log = [{ day, at: now, kind: 'path', min: 40 }, { day, at: now, kind: 'again', min: 60 }];
+  const plan = (path, parts = []) => ({ subjects: [{ next: {} }], log, today: { path }, parts });
+  assert.ok(!choose.roomToRepeat(plan(null), now, 3, true));
+  assert.ok(!choose.roomToRepeat(plan(41), now, 3, true), 'first the learning');
+  assert.ok(choose.roomToRepeat(plan(40), now, 3, true));
+  assert.ok(choose.roomToRepeat(plan(null, [{ final: true, toExam: 5 }]), now, 3, true));
+});
+
+test('all blocks are done early: the day stays as long as questions wait, then it is short', async (t) => {
+  t.after(() => at(NOW));
+  await emptyDevice(); await student(['chemie']);
+  const blocks = (await db.all('blocks')), { recordAnswers, itemsOf } = await app('core/memory.js');
+  const first = (await context()).plan.total.perDay;
+  for (const b of blocks) await store.updateProgress(b.id, (p) => Object.assign(p, { storyDone: true, storyStep: 99, examPassed: true, mathSecure: true, lastPlayed: Date.now() }));
+  const answers = blocks.flatMap((b) => itemsOf(b).filter((x) => /^[px]:/.test(x.key)).slice(0, 8).map((x) => ({ blockId: b.id, key: x.key, ok: true, sure: true })));
+  await recordAnswers(answers);
+  at(NOW + 864e5);
+  const quiet = (await context()).plan;
+  assert.ok(quiet.allDone && quiet.today.target <= 15, 'nothing is due yet');
+  at(NOW + 10 * 864e5);
+  const { plan } = await context();
+  assert.ok(plan.total.perDay > quiet.total.perDay && plan.total.perDay <= first + 1);
+  assert.ok(Number.isFinite(plan.total.perWeek));
+  const ep = await mega.episodeToday(plan);
+  assert.ok(!ep.fresh && ep.fullLeft > 15);
+  assert.ok((await mega.questionsNow(plan)).length > 0);
+});

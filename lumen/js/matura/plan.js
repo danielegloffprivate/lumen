@@ -13,16 +13,20 @@
 // after a longer break it grows back over a few days, and after a Teilprüfung it follows at once. When the blocks don't fit
 // before the exam even with full days, the plan says so (total.short) and the most important ones come first (coreFirst). Lernziele without material are listed
 // apart (gap…), they never make the day longer.
+// When less is left to learn than on the first day (blocks finished early, the last weeks, after the first Teilprüfung), the
+// day keeps the length it began with as long as repetition is waiting (withRepeat): questions and blocks that are due, and in
+// the last FINAL_DAYS before an exam its subjects' blocks once more. When nothing waits, the day is as short as it needs.
 // A Teilprüfung that is over drops out of the plan; in the last days before it, its open work is spread up to the exam.
 import { handsOnFor } from '../core/registry.js';
 import { db, onAnyChange } from '../core/db.js';
-import { needsSecure, dayKey, addDays, dateKey, getTopics, getAiSources, progressMap, getActivity } from '../core/store.js';
-import { getMem, isMissed } from '../core/memory.js';
+import { needsSecure, dayKey, addDays, dateKey, DAY_STARTS, getTopics, getAiSources, progressMap, getActivity } from '../core/store.js';
+import { getMem, isMissed, countWaiting } from '../core/memory.js';
 import { missedKinds } from '../core/drafts.js';
 import { subjectState, loadMatura, complete, hasStory, hasExam, isEmpty } from './model.js';
 import { orderBlocks, coreFirst, getCourses } from './course.js';
-import { blockParts, MAP_REVISION, getSpeed, pathOrAgain } from './estimate.js';
-import { getRhythm, applyOrder, repeatShare, repeatFactor, DEFAULTS } from './rhythm.js';
+import { finishedBlocks } from './choose.js';
+import { blockParts, MAP_REVISION, QUESTION_MIN, getSpeed, pathOrAgain } from './estimate.js';
+import { getRhythm, applyOrder, repeatShare, repeatFactor, DEFAULTS, FINAL_DAYS } from './rhythm.js';
 import { courseFile, readyIndex, wantedLernziele } from './readymade.js';
 
 export const DEFAULT_PLAN = { bufferDays: 10, studyDays: 6 };
@@ -32,6 +36,7 @@ const MAX_CHANGE = 0.1;       // from one study day to the next
 const BREAK_DAYS = 4;         // this long without studying, and the first days back are smaller
 const RAMP = [0.5, 0.6, 0.7, 0.8, 0.9]; // the first study days back
 const MISSED_MIN = 0.6;       // per question in the round on the missed ones
+const REVIEW_MIN = 3;         // per block that is due for a review
 
 export async function getPlanSettings() { return { ...DEFAULT_PLAN, ...((await db.get('kv', 'plan'))?.value || {}) }; }
 export const setPlanSettings = (v) => db.put('kv', { key: 'plan', value: v });
@@ -141,7 +146,8 @@ export function examParts(config, settings, today = dateKey()) {
     const over = toExam <= 0;
     return {
       part: i + 1, exam, examDate: dateOf(exam), deadline: dateOf(deadline), over, inBuffer: !over && toDeadline <= 0,
-      daysLeft, studyDaysLeft: over ? 0 : Math.max(1, Math.round(daysLeft * share)), minutes: 0, perDay: 0,
+      daysLeft, toExam, final: !over && toExam <= FINAL_DAYS, finalFrom: new Date(`${addDays(exam, -FINAL_DAYS)}T00:00:00`).setHours(DAY_STARTS),
+      studyDaysLeft: over ? 0 : Math.max(1, Math.round(daysLeft * share)), minutes: 0, perDay: 0,
     };
   });
 }
@@ -176,6 +182,24 @@ export function restart(days, today) {
     if (away >= BREAK_DAYS) return { away, day: list.length - k, since: list[k] };
   }
   return null;
+}
+
+/**
+ * How long the day has to be. learn: minutes for the blocks left (their usual share of repetition included); base: the
+ * length the days began with; waiting: minutes of repetition that wait; last: those a day needs before the next exam.
+ */
+export const withRepeat = ({ learn, base, waiting, last = 0 }) => Math.min(MAX_DAY,
+  learn < base ? Math.max(learn, Math.min(base, learn + waiting)) : learn + last);
+
+/** The blocks to repeat once more before the next exam: [{ lb, since }] (see core/memory.js). */
+export const finalBlocks = (subjects) => subjects.filter((x) => x.final).flatMap((x) => x.st.blocks.map((lb) => ({ lb, since: x.finalFrom })));
+
+// Minutes of repetition that wait now: { all, last }, last = only the last round before an exam.
+async function waitingFor(subjects, { prog, mega, rhythm }) {
+  const open = subjects.filter((x) => !x.over), only = new Set(open.flatMap((x) => x.st.blocks.map((b) => b.id))), final = finalBlocks(open);
+  const [all, last] = rhythm.echoes ? await Promise.all([countWaiting({ only, final }), final.length ? countWaiting({ only: new Set(), final }) : 0]) : [0, 0];
+  const due = rhythm.review ? finishedBlocks({ plan: { subjects: open }, prog, mega: mega || {}, now: Date.now(), allowed: () => true }).filter((e) => e.over >= 1).length : 0;
+  return { all: all * QUESTION_MIN + due * REVIEW_MIN, last: last * QUESTION_MIN };
 }
 
 /**
@@ -239,7 +263,7 @@ async function planSubject(state, cx) {
   // Learning order: easiest first, but never before the blocks it builds on (course.js). Your own order wins.
   const usual = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
   const blocks = applyOrder(usual, rhythm.order[subject.slot]);
-  const base = { subject, st, part: subject.part, over: part.over, blocks, usual, pace, deadline: part.deadline, studyDays: Math.max(1, part.studyDaysLeft) };
+  const base = { subject, st, part: subject.part, over: part.over, final: part.final, finalFrom: part.finalFrom, blocks, usual, pace, deadline: part.deadline, studyDays: Math.max(1, part.studyDaysLeft) };
   if (part.over) {
     return { ...base, minutes: 0, playMinutes: 0, fixed: 0, openMinutes: 0, comingMinutes: 0, gapMinutes: 0, blocksLeft: 0, newBlocks: 0, openLz: 0, gapLz: 0, readyLz: 0, estimated: 0, next: null, urgency: 0 };
   }
@@ -269,7 +293,7 @@ async function planSubject(state, cx) {
  *       gapMinutes, gapLz            Lernziele without material; readyLz of them only need their switch }],
  *   total: the same sums, perDay (what a day asks for, reserve included), needPerDay (the exact share, also when it is more than MAX_DAY), perWeek, blocksPerWeek,
  *          short (minutes that don't fit before the exam even with full days; 0 = all fits),
- *   today: { target, done, change: { from, to, why } | null, restart: { away, day } | null },
+ *   today: { target, done, path (minutes of learning, when the rest of the day is for repetition; else null), change: { from, to, why } | null, restart: { away, day } | null },
  *   pace: { avgPerDay, status, finishDate, catchUp }     status: done, start, restart, on-track, slightly-behind, behind
  *   allDone: every block you have is complete · log: what you studied lately, for choosing the next step
  * }
@@ -308,7 +332,6 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
     p.perDay = p.studyDaysLeft ? p.minutes / p.studyDaysLeft : 0;
     if (playMinutes && p.studyDaysLeft) need += (p.minutes + (done * p.minutes) / playMinutes) / p.studyDaysLeft;
   }
-  const raw = Math.min(MAX_DAY, need * RESERVE);
   const short = shortOf(parts, settings, playMinutes ? 1 + done / playMinutes : 1);
   if (short) {
     for (const x of out) {
@@ -321,13 +344,28 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
   const on = states.map(({ subject: s }) => [s.optionId, s.extended ? 1 : 0, +!!aiCfg[s.slot]?.all, Object.values(aiCfg[s.slot]?.lz || {}).filter(Boolean).length]);
   const own = states.reduce((n, { st }) => n + st.blocks.filter((b) => !String(b.id).startsWith('rm-')).length, 0);
   const sig = JSON.stringify([config.dates.part1, config.dates.part2, parts.map((x) => x.over), settings.bufferDays, settings.studyDays, on, own, repeatShare(rhythm).toFixed(3), rhythm.practice]);
-  const day = dayGoal({ raw, stored: storedDay?.value, sig, today });
+  const steady = JSON.stringify([config.dates.part1, config.dates.part2, settings.bufferDays, settings.studyDays, on, own]);
+  const day = await goalToday();
+  // How long the days began: kept while dates, subjects and study days stay the same.
+  async function goalToday() {
+    const old = storedDay?.value, learn = Math.min(MAX_DAY, need * RESERVE);
+    if (old?.sig === sig && old.day === today && old.learn != null) return old;
+    const base = old?.steady === steady ? old.base : old && !old.steady && old.sig === sig ? Math.min(MAX_DAY, Math.max(old.goal, learn)) : learn;
+    const near = parts.filter((p) => p.final), week = Math.min(7, Math.max(1, settings.studyDays)) / 7;
+    const waiting = learn < base || near.length ? await waitingFor(out, cx) : { all: 0, last: 0 };
+    const last = near.length ? waiting.last / Math.max(1, Math.round(near[0].toExam * week)) : 0;
+    const raw = withRepeat({ learn, base, waiting: waiting.all, last });
+    return { ...dayGoal({ raw, stored: old, sig, today }), learn, base, steady };
+  }
   const back = restart([...perDay.keys()].sort(), today);
   const easy = easyShare(back) < 1;
   const full = easy ? Math.max(20, day.goal * easyShare(back)) : day.goal;
   // Never more than what is left to do.
-  const target = playMinutes ? Math.ceil(Math.min(full, done + playMinutes * RESERVE)) : 0;
-  if (day !== storedDay?.value && playMinutes) {
+  const toLearn = done + playMinutes * RESERVE;
+  const waiting = full > toLearn ? (await waitingFor(out, cx)).all : 0;
+  const target = playMinutes || waiting ? Math.ceil(Math.min(full, toLearn + waiting)) : 0;
+  const held = day.learn < day.base && day.goal > day.learn + 1; // part of the day is for repetition
+  if (day !== storedDay?.value && target) {
     await db.put('kv', { key: 'dayGoal', value: { ...day, speed: speed.global, speedWas: storedDay?.value?.speed ?? null, asked: { ...day.asked, [today]: Math.ceil(full) } } });
   }
 
@@ -336,7 +374,9 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
     blocksLeft: sum('blocksLeft'), newBlocks: sum('newBlocks'),
     openMinutes: sum('openMinutes'), openLz: sum('openLz'), estimatedLz: sum('estimated'),
     gapMinutes: sum('gapMinutes'), gapLz: sum('gapLz'), readyLz: sum('readyLz'),
-    perDay: day.goal, needPerDay: need * RESERVE, short, perWeek: day.goal * settings.studyDays,
+    perDay: day.goal, needPerDay: need * RESERVE, short,
+    learnShare: held ? day.learn / day.goal : 1, // of the day; the rest is for repetition that waits
+    perWeek: (held ? day.learn : day.goal) * settings.studyDays, // for the blocks
   };
   total.blocksPerWeek = playMinutes ? (total.blocksLeft * total.perWeek) / playMinutes : 0;
   const allDone = out.every((x) => !x.blocksLeft) && out.some((x) => !x.over && x.st.blocks.length);
@@ -344,11 +384,11 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
   const pace = playMinutes ? paceOf({ perDay, asked: day.asked, target: day.goal, studyDays: settings.studyDays, today, back })
     : { avgPerDay: 0, status: 'done' };
   pace.finishDate = pace.avgPerDay > 0 ? dateOf(addDays(today, Math.min(3650, Math.ceil(playMinutes / pace.avgPerDay)))) : null;
-  pace.catchUp = Math.max(0, Math.round(raw - day.goal)); // minutes a day still to come, because the goal grows slowly
+  pace.catchUp = Math.max(0, Math.round(day.raw - day.goal)); // minutes a day still to come, because the goal grows slowly
 
   return {
     ready: true, settings, parts, subjects: out, total, allDone, pace, speed, rhythm, states, failed,
-    today: { target, done, change: changeOf(day.speedWas === undefined ? { ...day, speedWas: storedDay?.value?.speed } : day, speed.global), restart: easy ? back : null },
+    today: { target, done, path: held ? day.learn * (1 - rhythm.share) * easyShare(back) : null, change: changeOf(day.speedWas === undefined ? { ...day, speedWas: storedDay?.value?.speed } : day, speed.global), restart: easy ? back : null },
     log: recentLog(mine, states),
   };
 }
