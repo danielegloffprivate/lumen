@@ -1,7 +1,7 @@
 // A trial exam (Probeprüfung, made from a past Matura paper): write the answers, hand in, then compare with the model
 // answers and give yourself points, or let Claude grade (online). Everything but Claude's grading works offline.
 // Answers, points and the clock are saved while you type (draft 'trial:<id>'), also during the correction.
-import { h, rich, toast } from '../core/ui.js';
+import { h, rich, toast, setTitle } from '../core/ui.js';
 import { getTrial, saveTrial, getSettings, logActivity, dayKey } from '../core/store.js';
 import { db } from '../core/db.js';
 import { loadMatura, subjectState, swissGrade } from '../matura/model.js';
@@ -43,6 +43,7 @@ export default async function trialView(root, { id }) {
 
   const clockSlot = h('div');
   const line = h('div', { class: 'exam-line' }), alarm = h('div'), stage = h('div');
+  setTitle(`Trial exam: ${trial.title}`);
   root.append(examHead('Trial exam', h('span', { lang }, trial.title), back, clockSlot), line, alarm, stage);
 
   function begin() {
@@ -132,7 +133,7 @@ export default async function trialView(root, { id }) {
       oninput: (e) => { state.answers[at] = e.target.value; saver.soon(); paint(); } }, state.answers[at]);
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
       h('div', { class: 'row spread' },
-        h('h2', { class: 'section-title exam-kicker exam-focus', tabindex: '-1' }, `Task ${q.number}`, h('span', { class: 'sr-only' }, `, ${at + 1} of ${qs.length}`)),
+        h('h1', { class: 'section-title exam-kicker exam-focus', tabindex: '-1' }, `Task ${q.number}`, h('span', { class: 'sr-only' }, `, ${at + 1} of ${qs.length}`)),
         h('span', { class: 'small muted' }, points(q.points), limit ? ` · about ${guide(q)} min` : '')),
       q.context ? h('div', { class: 'card exam-original', lang }, rich(q.context)) : null,
       h('div', { class: 'exam-original exam-task', lang }, rich(q.prompt)),

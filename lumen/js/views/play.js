@@ -48,7 +48,7 @@ export default async function playView(root, { id, game }) {
     const onward = h('div', { class: 'stack' });
     const unsaved = h('div', { 'aria-live': 'assertive' });
     const again = h('button', { class: `btn block ${mega ? '' : 'primary'}`, onclick: start }, 'Play again');
-    const title = h('h2', null, pct >= 0.9 ? 'Brilliant!' : pct >= 0.7 ? 'Nice work!' : pct >= 0.4 ? 'Getting there' : 'A good warm-up');
+    const title = h('h2', null, pct >= 0.9 ? 'Brilliant!' : pct >= 0.7 ? 'Nice work!' : pct >= 0.4 ? 'Getting there' : 'A good start');
     stage.replaceChildren(h('div', { class: 'stack center fade-in play-result' },
       scoreRing(score, max),
       title,

@@ -2,7 +2,7 @@
 // block is complete). No hints during the exam, everything explained after it.
 // Every answer is saved at once (draft 'exam:<kind>:<id>'), so an exam goes on at the same question after a closed app.
 // Handing in is saved too, before anything is shown: there is no way back into an exam whose result you have seen.
-import { h, rich, toast } from '../core/ui.js';
+import { h, rich, toast, setTitle } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, getProgress, logActivity } from '../core/store.js';
 import { goBack, query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
@@ -23,6 +23,7 @@ export default async function examView(root, { kind, id }) {
   const mega = query().get('mega') === '1'; // started from Mega Story: return there
   const back = isBlock ? `/lb/${id}` : `/topic/${id}`;
   const title = (block || topic).title, lang = langOf(topic), pass = settings.passMark;
+  setTitle(`${isBlock ? 'Block exam' : 'Topic exam'}: ${title}`);
   const draw = async () => (isBlock ? blockQuestions(block, lang) : topicQuestions(await getBlocks(id), lang));
 
   // What the draft holds. at = the question in view, or the number of questions for the overview; ms = time not yet in the study log.
@@ -112,7 +113,7 @@ export default async function examView(root, { kind, id }) {
     const field = q.exercise ? typed(q, at, paint, submit) : choices(q, at, paint);
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
       firstLook && mega ? [lead, h('p', { class: 'small muted' }, [`${facts()}.`, paper()].filter(Boolean).join(' '))] : null,
-      h('div', { class: 'section-title exam-kicker' }, [`Question ${at + 1}`, q.label].filter(Boolean).join(' · ')),
+      h('h1', { class: 'section-title exam-kicker' }, [`Question ${at + 1}`, q.label].filter(Boolean).join(' · ')),
       q.exercise ? h('div', { class: 'card exam-task exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)) : h('h2', { class: 'exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)),
       field.el,
       h('div', { class: 'btn-row' },

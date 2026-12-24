@@ -144,16 +144,16 @@ export default exercise({
         ctx.say();
         return correct();
       }
-      rows[i].classList.add('wrong');
+      rows[i].classList.add('fine');
       rows[i].disabled = true;
-      ctx.slip(why(i), { at: rows[i], title: 'This line is correct. Keep looking' });
+      ctx.slip(why(i), { at: rows[i], ok: null, title: 'This line is correct, look further' });
     }
 
     /* the second half: write the line correctly */
     function correct() {
       rows.forEach((r, i) => {
         r.disabled = true;
-        r.classList.remove('wrong');
+        r.classList.remove('fine');
         r.classList.toggle('later', i > bad);
       });
       rows[bad].classList.add('wrong');

@@ -119,7 +119,7 @@ export default async function oralView(root, { slot }) {
   }
 
   const qCard = () => h('div', { class: 'card stack' },
-    h('h2', { class: 'exam-focus', tabindex: '-1', lang }, rich(state.q.question)),
+    h('h1', { class: 'exam-focus as-h2', tabindex: '-1', lang }, rich(state.q.question)),
     state.q.context ? h('div', { class: 'exam-original', lang }, rich(state.q.context)) : null);
 
   /* ---------------- prepare, answer ---------------- */

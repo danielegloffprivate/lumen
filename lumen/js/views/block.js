@@ -64,7 +64,7 @@ export default async function blockView(root, { id }) {
     h('div', { class: 'row' },
       h('div', { class: 'emoji' }, icon(p.mathSecure ? 'check' : 'pen')),
       h('div', { class: 'grow' }, h('h3', null, 'Exercise trainer'),
-        h('div', { class: 'small muted' }, p.mathSecure ? 'Secure: you solved 3 in a row. New numbers every time.'
+        h('div', { class: 'small muted' }, p.mathSecure ? 'Done: you solved 3 in a row. New numbers every time.'
           : 'Solve 3 in a row, first try and without a hint. The block needs this to be complete.')),
       h('span', { class: 'faint' }, icon('next', 18)))) : null;
   const unlocked = p.storyDone;
