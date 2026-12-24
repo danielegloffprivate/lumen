@@ -18,6 +18,7 @@ function exampleSource(lb) {
     return ex ? { kind: 'generated', ex, difficulty: t.difficulty } : fixed[0] || null;
   };
 }
+export const hasWorkedExamples = (lb) => !!exampleSource(lb);
 
 function render(item) {
   if (item.kind === 'worked') {
