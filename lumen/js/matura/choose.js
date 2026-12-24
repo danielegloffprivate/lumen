@@ -69,8 +69,9 @@ export function rankSubjects(c) {
     if (slot === last) days *= row.slot && row.min + step.min > MAX_IN_A_ROW ? 1000 : 4;
     return days;
   };
-  return list.map((x) => ({ x, score: score(x) }))
-    .sort((a, b) => !!b.x.next.open - !!a.x.next.open || a.score - b.score).map((e) => e.x);
+  // Several started stories (after an update from a version that began them anew each day): the one you are in goes on.
+  const open = (x) => (x.next.open ? 1 + (x.subject.slot === row.slot) : 0);
+  return list.map((x) => ({ x, score: score(x) })).sort((a, b) => open(b.x) - open(a.x) || a.score - b.score).map((e) => e.x);
 }
 
 /** Days after which a finished block is reviewed again. */

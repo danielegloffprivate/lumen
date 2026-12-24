@@ -16,6 +16,8 @@ import { recordAnswer, keyFor, dueEchoes, warmupItems } from '../core/memory.js'
 import { taskCard } from '../core/task.js';
 import { stepDone, startStep, nextStep, getReplay, setReplay } from '../matura/mega.js';
 import { getRhythm } from '../matura/rhythm.js';
+import { freshPack } from '../matura/readymade.js';
+import { newStep } from '../matura/recut.js';
 import { figureEl } from './figure.js';
 import { drawingSlot, drawingEl } from './drawing.js';
 import { workedExampleCard } from './examples.js';
@@ -24,6 +26,7 @@ import { partsOf, markTerms, storyProgress, pickCard, introScreen, introSheet } 
 import { recaller, packList, unpackList } from './story-recall.js';
 
 export default async function storyView(root, { id }) {
+  const current = await freshPack(id).catch(() => true); // right after an app update: first the new scenes, then the story
   const lb = await getBlock(id);
   if (!lb) return gone();
   const [p, rhythm] = await Promise.all([getProgress(id), getRhythm()]);
@@ -159,7 +162,7 @@ export default async function storyView(root, { id }) {
     setProgress();
 
     function end() {
-      body.append(drawingSlot(id, (figs) => figs.filter((x) => x.scene === i).map(drawingEl)));
+      if (current) body.append(drawingSlot(id, (figs) => figs.filter((x) => x.scene === i).map(drawingEl)));
       body.append(sc.challenge ? question(sc) : h('button', { class: 'btn primary block', onclick: () => { d.solved = true; practise(); } }, 'Go on'));
     }
   }
@@ -236,7 +239,7 @@ export default async function storyView(root, { id }) {
     const text = sc ? h('details', { class: 'card reread', ontoggle: () => { looked = true; } },
       h('summary', null, 'Read the scene again', icon('down', 20)),
       h('div', { class: 'narration', lang }, sc.narration.map((t) => h('p', null, rich(t)))),
-      drawingSlot(id, (figs) => figs.filter((f) => f.scene === x.scene).map(drawingEl))) : null;
+      current ? drawingSlot(id, (figs) => figs.filter((f) => f.scene === x.scene).map(drawingEl)) : null) : null;
     const onAnswer = ({ ok, sure = null }) => {
       recordAnswer({ blockId: x.blockId, key: x.key, ok, sure: looked ? false : sure });
       recall.answered(x.key, ok);
@@ -250,6 +253,7 @@ export default async function storyView(root, { id }) {
   }
 
   /* ---- the end of a scene ---- */
+  let recut = false; // the block got other scenes while this story was open
   let ending = null; // what the Mega Story has waiting: { leave, left }, worked out while you read the last explanation
   let scenesPer = mega ? parseInt(query().get('scenes'), 10) || 0 : 0;
   let played = 0, legAtStart = null;
@@ -269,8 +273,18 @@ export default async function storyView(root, { id }) {
     if (own) own.before(foot); else box.append(foot);
     ending = (async () => {
       await logScene();
-      if (!replay) await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i + 1); pp.storyAt = pp.lastPlayed = Date.now(); });
-      if (again != null && i + 1 > again) await setReplay(id, again = i + 1 >= scenes.length ? null : i + 1);
+      // Opened offline after an app update, the story may have got its new scenes meanwhile: your place counts in those.
+      const latest = (await getBlock(id))?.story?.scenes || scenes;
+      recut = latest.length !== scenes.length;
+      const step = recut ? newStep(scenes, latest, i + 1) : i + 1;
+      if (!replay) {
+        await updateProgress(id, (pp) => {
+          if (recut) pp.storyOf = latest.length;
+          pp.storyStep = Math.max(pp.storyStep, step);
+          pp.storyAt = pp.lastPlayed = Date.now();
+        });
+      }
+      if (again != null && step > again) await setReplay(id, again = step >= latest.length ? null : step);
       if (!mega) return {};
       await new Promise((r) => setTimeout(r, 60)); // the explanation is on the screen first
       const now = await megaDay();
@@ -303,7 +317,7 @@ export default async function storyView(root, { id }) {
     i = d.i;
     timer.reset();
     if (i >= scenes.length) return finish();
-    save();
+    if (recut) { finished = true; await clearDraft(draftKey); if (!end.leave) return render(); } else save(); // on with the new scenes
     played++;
     if (end.leave) { await stepDone(); return location.replace('#/mega'); }
     if (end.step) {
