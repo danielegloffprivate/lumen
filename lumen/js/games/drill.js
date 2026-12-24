@@ -206,9 +206,10 @@ export default {
         if (open) { open.at = at; save(); }
         paintFound();
         showPart();
-        // The next question right under what is given
-        const top = (found.hidden ? given : found).getBoundingClientRect().top;
-        if (top < 0 || top > innerHeight / 2) window.scrollBy(0, top - 12);
+        // Results so far and the next question right under what is given; that card stays at the top and would cover them.
+        const first = found.hidden ? place : found, top = first.getBoundingClientRect().top;
+        const room = 12 + (getComputedStyle(given).position === 'sticky' && !given.hidden ? given.offsetHeight : 0);
+        if (top < room || top > innerHeight / 2) window.scrollBy(0, top - room);
       }
 
       function answersCard(list, steps) { // hoisted: an exercise that was solved before is finished at once
