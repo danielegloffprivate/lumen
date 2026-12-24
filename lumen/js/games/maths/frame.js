@@ -132,7 +132,7 @@ export function runTask(stage, task, play, onDone) {
         if (top < 0) reveal(fb, 'start');
       });
   };
-  const say = (ok, text, o = {}) => show(text ? box(ok, o.title || (ok == null ? '' : ok ? 'Correct' : 'Not quite'), text) : null, o);
+  const say = (ok, text, o = {}) => show(text ? box(ok, o.title || (ok == null ? '' : ok ? 'Right!' : 'Not quite'), text) : null, o);
 
   play(body, task, {
     say,
@@ -145,7 +145,7 @@ export function runTask(stage, task, play, onDone) {
       if (over) return;
       over = true;
       if (right) vibrate(15);
-      const title = slips ? 'Solved, but not at the first go' : 'Correct';
+      const title = slips ? 'Solved, but not at the first go' : 'Right!';
       show(right ? box(true, title, text) : missed ? box(false, 'Not quite', text) : box(null, 'The solution', text));
       onDone(right && !slips);
     },

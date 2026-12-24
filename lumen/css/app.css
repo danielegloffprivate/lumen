@@ -252,7 +252,7 @@ body::before {
   position: relative; z-index: 1; flex: 1 0 auto; min-height: var(--tap); padding: var(--s2) var(--s3); border: 0; background: transparent;
   color: var(--muted); font-size: var(--t-s); font-weight: var(--w-strong); white-space: nowrap; cursor: pointer; transition: color .2s;
 }
-@media (max-width: 370px) { .seg button { padding-inline: var(--s2); } } /* three tabs fit side by side */
+@media (max-width: 430px) { .seg button { padding-inline: var(--s2); } } /* all tabs fit side by side, also in large text */
 .seg button.on { background: var(--card-2); color: var(--text); }
 .seg.glides button.on { background-color: transparent; }
 .seg button .icon { display: inline-block; vertical-align: -2px; }
@@ -429,7 +429,7 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 .update-banner .btn { min-height: var(--tap); padding-block: var(--s2); background: var(--accent); color: var(--accent-ink); }
 .more { position: relative; }
 .more-menu { position: absolute; right: 0; top: 50px; z-index: 20; width: 230px; padding: 6px; background: var(--float); transform-origin: calc(100% - 22px) -8px; animation: grow .28s var(--out); }
-.more-menu .btn { justify-content: flex-start; background: none; box-shadow: none; }
+.more-menu .btn { justify-content: flex-start; text-align: left; background: none; box-shadow: none; }
 .more-menu .btn.danger { color: var(--bad-light); }
 .sheet { width: min(100% - 1.5rem, 460px); max-width: none; max-height: calc(100dvh - var(--safe-t) - var(--safe-b) - 1.5rem); margin: auto auto calc(var(--safe-b) + var(--s3)); padding: var(--s5) var(--page) var(--page); overflow-y: auto; overscroll-behavior: contain; border: 0; background: var(--card-2); color: var(--text); animation: sheet .35s var(--out); }
 .sheet::backdrop { background: rgb(4 10 11 / .66); animation: dim .2s; }

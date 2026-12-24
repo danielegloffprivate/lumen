@@ -44,7 +44,7 @@ export default async function oralView(root, { slot }) {
   const mega = query().get('mega') === '1', back = mega ? '/' : `/subject/${slot}?tab=trial`;
   const lead = mega ? takeLead() : null;
   const alarm = h('div'), stage = h('div');
-  if (!subject) return missing(root, 'This subject does not exist', 'It is not one of your Matura subjects. You find them all under “Matura” in the menu.');
+  if (!subject) return missing(root, 'This subject does not exist', 'It is not one of your 12 Matura subjects. You find them all under “Matura” in the menu.');
   root.append(examHead('Oral exam practice', subject.name, back), lead || '', alarm, stage);
 
   const [prog, settings] = await Promise.all([progressMap(), getSettings()]);

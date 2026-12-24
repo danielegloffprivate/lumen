@@ -61,7 +61,7 @@ export function roundHead(total) {
  */
 export function feedbackBox(ok, title, text, lesson, lang = 'de') {
   const kind = ok == null ? 'info' : ok ? 'good' : 'bad';
-  const box = note(kind, title || (ok == null ? null : ok ? 'Correct' : 'Not quite'), text || null, lesson ? h('div', { lang }, rich(lesson)) : null);
+  const box = note(kind, title || (ok == null ? null : ok ? 'Right!' : 'Not quite'), text || null, lesson ? h('div', { lang }, rich(lesson)) : null);
   box.removeAttribute('role'); // it stands in a place that is read out already
   return box;
 }
@@ -128,7 +128,7 @@ export function runTask(stage, task, play, onDone, { lang = 'de' } = {}) {
       if (over) return;
       over = true;
       if (right) vibrate(15);
-      say(right || null, '', { lesson: end, title: !right ? 'The solution' : slips ? 'Solved, but not at the first go' : 'Correct' });
+      say(right || null, '', { lesson: end, title: !right ? 'The solution' : slips ? 'Solved, but not at the first go' : 'Right!' });
       onDone(right && !slips);
     },
   });
