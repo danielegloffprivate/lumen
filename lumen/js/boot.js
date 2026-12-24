@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var started = false, shown = false, reason = '';
-  var WAIT = 8000; // after everything has arrived; a slow download is not a failure
+  var FRESH = 'lumen-fresh', WAIT = 8000; // after everything has arrived; a slow download is not a failure
 
   window.lumenStarted = function () { started = true; };
 
@@ -23,6 +23,15 @@
     var note = document.getElementById('boot-note');
     if (!started && !shown && note) note.textContent = 'Still loading. The first time takes a little longer.';
   }, 6000);
+
+  // Second half of "without the cache": the browser also keeps its own copies for a few minutes. They can only be
+  // refreshed now, on a page that the service worker no longer answers for.
+  var list = null;
+  try { list = JSON.parse(sessionStorage.getItem(FRESH)); sessionStorage.removeItem(FRESH); } catch (e) { /* storage blocked */ }
+  if (list) {
+    Promise.all(list.map(function (u) { return fetch(u, { cache: 'reload' }).catch(function () { /* the start will tell */ }); }))
+      .then(function () { if (!started) location.reload(); });
+  }
 
   function make(tag, cls, text) {
     var el = document.createElement(tag);
@@ -89,7 +98,8 @@
   // the stored copy is all there is.
   function reloadFresh(fail) {
     if (!window.fetch) { location.reload(); return; }
-    fetch('./index.html', { cache: 'reload' }).then(function (res) {
+    // sw.js itself never comes from the stored copy, so this tells whether there is a connection.
+    fetch('./sw.js', { cache: 'no-store' }).then(function (res) {
       if (!res.ok) throw new Error(String(res.status));
       return navigator.serviceWorker ? navigator.serviceWorker.getRegistrations() : [];
     }).then(function (regs) {
@@ -99,10 +109,9 @@
     }).then(function (keys) {
       return Promise.all(keys.filter(function (k) { return k === 'files' || k.indexOf('lumen-') === 0; }).map(function (k) { return caches.delete(k); }));
     }).then(function () {
-      // The browser keeps its own copies for a few minutes: refresh those too.
       var seen = {};
       performance.getEntriesByType('resource').forEach(function (r) { if (r.name.indexOf(location.origin) === 0) seen[r.name] = 1; });
-      return Promise.all(Object.keys(seen).map(function (u) { return fetch(u, { cache: 'reload' }).catch(function () { /* the next start tells */ }); }));
+      try { sessionStorage.setItem(FRESH, JSON.stringify(Object.keys(seen))); } catch (e) { /* works without, too */ }
     }).then(function () { location.reload(); }, function () {
       fail('There is no connection right now. Your stored copy was kept. Please try again when you are online.');
     });

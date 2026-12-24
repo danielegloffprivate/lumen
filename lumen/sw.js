@@ -105,6 +105,7 @@ self.addEventListener('fetch', (e) => {
   }
 
   const path = req.mode === 'navigate' ? './index.html' : `.${url.pathname.slice(new URL('.', self.location).pathname.length - 1)}`;
+  if (path === './sw.js') return; // js/boot.js asks for it to see whether there is a connection
   if (DEV) e.respondWith(preview(req, path));
   else if (FILES[path]) e.respondWith(serve(req, path));
 });
