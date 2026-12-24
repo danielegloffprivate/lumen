@@ -239,7 +239,8 @@ export default async function megaEdit(root) {
       toast('Back to the usual settings', '', { label: 'Undo', onclick: async () => { await change(before); paintRepeat(); } });
     } }, 'Usual settings');
     repeat.replaceChildren(
-      h('p', { class: 'small muted' }, 'While there are blocks left to learn, repetition takes at most about a third of the day. Mistakes and new things come first.'),
+      h('p', { class: 'small muted' }, 'While there are blocks left to learn, repetition takes about a third of the day. '
+        + 'It gets more when there is time left over, and in the last three weeks before an exam. Mistakes always come back.'),
       h('h3', { class: 'group' }, 'Inside a story'),
       choice('practice', 'Practice after each scene', 'New tasks on the scene and one question from an earlier scene.', [[2, '2 tasks'], [1, '1 task'], [0, 'Off']]),
       choice('round', 'Last questions', 'Questions from the whole story at its end, wrong ones first.', [[5, '5'], [3, '3'], [0, 'Off']]),

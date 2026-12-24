@@ -7,7 +7,7 @@
 //    40 minutes in a row for sure, and every subject with material keeps coming back,
 //  • now and then a repetition: a finished block (after 3 days, then 6, 12, 24, 30; a bad result brings it back sooner),
 //    "Teach it back" or an oral exam question. Never inside a story, never as the first step of a day; rhythm.js: how often,
-//    and at most a good third of the day,
+//    and a good third of the day (more with time left over or shortly before an exam; mistakes always come back),
 //  • a failed exam comes back on the next study day, after a round on the questions you missed (repair.js) and, if you
 //    chose that, after the story. A block you are stuck on can be skipped for DEFER_DAYS days,
 //  • when everything is done, short days keep it fresh.
