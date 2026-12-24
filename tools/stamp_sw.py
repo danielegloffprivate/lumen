@@ -15,7 +15,10 @@ import sys
 
 SKIP_NAMES = {"preview.png", "sw.js", ".DS_Store", "Thumbs.db"}
 SKIP_SUFFIXES = {".md", ".map"}
-SKIP_DIRS = ("js/data/found/",)  # ready-made packs: stored in their own cache (readymade.js storeAllPacks)
+SKIP_PATHS = (
+    "js/data/found/",  # ready-made packs: stored in their own cache (readymade.js storeAllPacks)
+    "icons/start-",  # start pictures: iOS keeps them itself when the app is put on the Home Screen
+)
 IMPORT = re.compile(r"""^\s*(?:import|export)\b(?:[^'";]*?\bfrom)?\s*['"](\.[^'"]+)['"]""", re.M)
 
 
@@ -60,7 +63,7 @@ def main() -> int:
     for p in sorted(root.rglob("*")):
         rel = p.relative_to(root)
         if (p.is_file() and p.name not in SKIP_NAMES and p.suffix not in SKIP_SUFFIXES
-                and not any(part.startswith(".") for part in rel.parts) and not rel.as_posix().startswith(SKIP_DIRS)):
+                and not any(part.startswith(".") for part in rel.parts) and not rel.as_posix().startswith(SKIP_PATHS)):
             files[f"./{rel.as_posix()}"] = hashlib.sha256(p.read_bytes()).hexdigest()[:16]
 
     sw = root / "sw.js"

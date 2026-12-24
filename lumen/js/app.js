@@ -3,7 +3,7 @@
 // quick; the service worker stores all of them in the background, so they also open offline.
 import './core/text-size.js';
 import './games/index.js';
-import { route, render } from './core/router.js';
+import { route, render, refresh } from './core/router.js';
 import { setupUpdates, isBusy, savesData } from './core/update.js';
 import { setupErrors, noteError } from './core/errors.js';
 import { setupSidebar } from './core/sidebar.js';
@@ -11,7 +11,7 @@ import { setupMotion } from './core/motion.js';
 import { setupCalculator } from './core/calculator.js';
 import { h, toast } from './core/ui.js';
 import { purgeClaudeWritten } from './core/store.js';
-import * as math from './math/render.js';
+import { mathReady } from './math/render.js';
 import { startAutoSync, onSyncedData } from './sync/service.js';
 import * as ready from './matura/readymade.js';
 import home from './views/home.js';
@@ -33,7 +33,7 @@ const profile = (name) => () => import('./views/profile.js').then((m) => {
 });
 
 /* ---------------- screens ---------------- */
-const formulas = () => math.mathReady?.(); // KaTeX
+const formulas = () => mathReady(); // KaTeX
 const views = {
   add: () => Promise.all([import('./views/add.js'), import('./sources/index.js')]).then(([m]) => m.default),
   block: () => import('./views/block.js').then((m) => m.default),
@@ -128,20 +128,18 @@ function storePacks() {
   if (!packsDue && !savesData()) idle(() => ready.storeAllPacks());
 }
 window.addEventListener('hashchange', () => setTimeout(() => { if (packsDue && !isBusy()) storePacks(); }, 1000));
-window.addEventListener('online', () => { ready.retryOffline?.(); syncReady(); });
+window.addEventListener('online', () => { ready.retryOffline(); syncReady(); });
 syncReady();
 
 /* ---------------- sync ---------------- */
 startAutoSync();
-// New data from another device: refresh the screen, but never in the middle of a story, game or exam, or of a form.
-const REFRESH = ['', 'profile', 'stats', 'subject', 'topic', 'lb', 'settings', 'sync', 'matura', 'knowledge', 'plan'];
+// New data from another device: draw the screen again (refresh() leaves it when you type, a sheet is open or a game runs).
 onSyncedData(async () => {
   syncReady(); // switches may have changed on another device
-  if (await purgeClaudeWritten().catch(() => 0) && !isBusy()) return render();
-  const [, base = '', sub] = (location.hash.slice(1) || '/').split(/[/?]/);
-  const typing = document.activeElement?.matches?.('#app input, #app textarea, #app select');
-  if (REFRESH.includes(base) && !(base === 'matura' && sub === 'setup') && !isBusy() && !typing) render();
-  else toast('Synced new data from another device');
+  const gone = await purgeClaudeWritten().catch(() => 0);
+  if (gone && !isBusy()) return render();
+  const setup = location.hash.startsWith('#/matura/setup') || /^#\/add/.test(location.hash); // forms, also between two fields
+  if (setup || !refresh()) toast('Synced new data from another device');
 });
 // Ask the browser not to evict our offline data.
 navigator.storage?.persist?.();
