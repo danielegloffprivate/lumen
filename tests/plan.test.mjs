@@ -6,6 +6,7 @@ import { app, context, db, emptyDevice, student } from './app.mjs';
 await app('games/index.js');
 const store = await app('core/store.js');
 const mega = await app('matura/mega.js');
+const choose = await app('matura/choose.js');
 const NOW = new Date(2026, 10, 10, 18).getTime();
 const at = (ms) => { mock.timers.reset(); mock.timers.enable({ apis: ['Date'], now: ms }); };
 before(async () => { at(NOW); await emptyDevice(); await student(['chemie']); });
@@ -47,12 +48,29 @@ test('"5 minutes today" makes the day short, and it can be taken back', async ()
   let e = (await today()).ep;
   assert.equal(e.mini, true);
   assert.ok(e.left <= 6, `${e.left} min left`);
-  await study(6);
-  assert.equal((await today()).ep.state, 'complete');
+  const normal = e.full;
+  await study(8); // longer than the 5 minutes: the whole day shrinks by all of it
+  e = (await today()).ep;
+  assert.equal(e.state, 'complete');
+  assert.ok(Math.abs(e.fullLeft - (normal - ctx.plan.today.done - 8)) < 1.5, `${e.fullLeft} of ${normal}`);
   await mega.growEpisode();
   e = (await today()).ep;
   assert.equal(e.mini, false);
   assert.equal(e.state, 'running');
+  assert.equal(e.left, e.fullLeft);
+});
+
+test('an oral question needs a finished story, the subjects take turns, each once a day', () => {
+  const now = Date.now(), day = store.dayKey(new Date(now));
+  const subject = (slot, urgency) => ({ subject: { slot, name: slot }, urgency, st: { covered: 5, blocks: [{ id: `${slot}-1` }], syllabus: { exam: { oral: 'x' } } } });
+  const asked = (slot, days) => ({ slot, type: 'oral', at: now - days * 864e5, day, min: 7 });
+  const pick = (log, done) => choose.oralStep({
+    now, allowed: () => true, mega: { history: [] }, prog: new Map(done.map((s) => [`${s}-1`, { storyDone: true }])), plan: { log, subjects: [subject('a', 9), subject('b', 1)] },
+  })?.x.subject.slot;
+  assert.equal(pick([], []), undefined);
+  assert.equal(pick([], ['b']), 'b');
+  assert.equal(pick([asked('b', 5), asked('a', 2)], ['a', 'b']), 'b');
+  assert.equal(pick([asked('a', 0)], ['a']), undefined);
 });
 
 test('"Skip for now" leaves a block out, and it can be taken back', async () => {
