@@ -20,7 +20,8 @@ export const BLOB_STORES = ['sources', 'media'];
 /* Every kind of record in `kv`, in one place. A name ending in ':' stands for all keys that start with it.
      sync    → travels to your other devices
      backup  → is part of a backup file
-     journey → belongs to one journey: saved, cleared and loaded with it (matura/journeys.js) */
+     journey → belongs to one journey: saved, cleared and loaded with it (matura/journeys.js)
+     reset   → only cleared with it */
 export const KV_KINDS = {
   matura: { sync: true, backup: true },         // subjects, levels, exam dates (core/store.js)
   aiSources: { sync: true, backup: true },      // which Lernziele use ready-made / found blocks (core/store.js)
@@ -34,10 +35,10 @@ export const KV_KINDS = {
   mega: { sync: true, backup: true, journey: true },   // the state of the Mega Story (matura/mega.js)
   stats: { sync: true, backup: true, journey: true },
   'mem:': { sync: true, backup: true, journey: true }, // questions that come back (core/memory.js)
-  'draft:': { backup: true },                   // half-finished work (core/drafts.js)
-  'draft:exam:': { backup: true, journey: true },
-  'draft:trial:': { backup: true, journey: true },
-  settings: {}, syncConfig: {}, syncState: {}, usage: {}, speed: {}, backupState: {}, // this device only
+  'draft:': { backup: true, journey: true },    // half-finished exams, stories and rounds (core/drafts.js)
+  'draft:add': {}, 'draft:add:': {}, 'draft:add-files:': {}, 'draft:chat:': {}, 'draft:matura-setup': {}, // half-filled forms
+  speed: { reset: true }, dayGoal: { reset: true },    // worked out again from the progress; gone when that is cleared
+  settings: {}, syncConfig: {}, syncState: {}, usage: {}, backupState: {}, // this device only
 };
 const KV_PREFIXES = Object.keys(KV_KINDS).filter((k) => k.endsWith(':')).sort((a, b) => b.length - a.length); // the longest name wins
 /** What a kv key is: { sync, backup, journey }. Unknown keys stay on the device, but are kept in backups. */

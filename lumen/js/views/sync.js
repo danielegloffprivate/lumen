@@ -1,138 +1,163 @@
-// Sync screen: connect your Supabase project, sign in, see status.
+// Sync on the Profile screen: connect your Supabase project, sign in, see how it is going.
 import { icon } from '../core/icons.js';
-import { h, toast, confirmDialog, copyButton } from '../core/ui.js';
+import { h, toast, confirmDialog, copyButton, field, fold } from '../core/ui.js';
 import { render } from '../core/router.js';
 import {
-  getSyncConfig, setSyncConfig, getRemote, syncNow, onSyncStatus, signOutSync,
+  getSyncConfig, setSyncConfig, getRemote, syncNow, onSyncStatus, signOutSync, disconnectSync,
   encodeConnection, decodeConnection,
 } from '../sync/service.js';
-import { createSupabaseRemote, normalizeUrl } from '../sync/supabase.js';
-import { setSyncState } from '../sync/engine.js';
+import { createSupabaseRemote, normalizeUrl, isProjectUrl, assertPublicKey } from '../sync/supabase.js';
+import { act, messageLine } from './form.js';
 
 const GUIDE = 'https://github.com/danielegloffprivate/lumen/blob/main/SETUP-SYNC.md';
+const link = (href, text) => h('a', { href, target: '_blank', rel: 'noopener' }, text);
 const ago = (t) => {
   if (!t) return 'never';
   const s = Math.round((Date.now() - t) / 1000);
-  return s < 60 ? 'just now' : s < 3600 ? `${Math.round(s / 60)} min ago` : s < 86400 ? `${Math.round(s / 3600)} h ago` : new Date(t).toLocaleString();
+  if (s < 60) return 'just now';
+  if (s < 3600) return `${Math.round(s / 60)} min ago`;
+  return s < 86400 ? `${Math.round(s / 3600)} h ago` : new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 };
 
-/** Account and sync, rendered into the Profile screen. */
+/** The state of sync in one short line. */
+export const statusText = (s) => ({
+  off: 'Not set up. Your data is only on this device.',
+  idle: `Last sync: ${ago(s.lastSync)}`,
+  syncing: 'Syncing…',
+  ok: s.waiting?.length ? `Up to date, except ${s.waiting.length === 1 ? 'one file' : `${s.waiting.length} files`}` : 'Up to date',
+  offline: 'Offline. It goes on when you are connected again.',
+  'signed-out': 'Paused: sign in again',
+  error: 'The last sync did not work',
+}[s.state]);
+
 export async function syncPanel(root) {
   const cfg = await getSyncConfig();
   if (!cfg) return connectStep(root);
 
-  let remote;
-  try { remote = await getRemote(); } catch (e) {
-    root.append(h('div', { class: 'card' }, h('p', null, navigator.onLine ? `Could not load sync: ${e.message}` : 'You’re offline. Sync settings need a connection the first time.')));
-    return;
+  let remote, user;
+  try {
+    remote = await getRemote();
+    user = await remote.user();
+  } catch (e) {
+    if (e.kind === 'network' || e.kind === 'paused') return statusStep(root, null, cfg); // signed in, only out of reach
+    root.append(h('div', { class: 'stack' },
+      h('p', null, e.kind === 'key' ? `Sync is stopped: a secret key was saved here by an older version. ${e.message} Then make a new secret key in Supabase, so the old one stops working.`
+        : navigator.onLine ? `Sync could not be opened. ${e.message}` : 'You are offline. Sync opens as soon as you are connected.'),
+      e.kind === 'key' ? h('button', { class: 'btn block', onclick: act(async () => { await disconnectSync(); render(); }) }, 'Remove this key') : null));
+    return null;
   }
-  const user = await remote.user().catch(() => null);
-  if (!user) return signInStep(root, remote, cfg);
-  return statusStep(root, user, cfg);
+  return user ? statusStep(root, user, cfg) : signInStep(root, remote);
 }
 
+/* ---------- 1. connect ---------- */
 function connectStep(root) {
-  const url = h('input', { class: 'input', placeholder: 'https://xxxx.supabase.co', inputmode: 'url', autocapitalize: 'off', spellcheck: false });
-  const key = h('input', { class: 'input', placeholder: 'anon / publishable key', autocapitalize: 'off', spellcheck: false });
-  const code = h('input', { class: 'input', placeholder: 'lumen-sync:…', autocapitalize: 'off', spellcheck: false });
-  const connect = async (c, btn) => {
-    btn.disabled = true;
+  const text = (props) => h('input', { class: 'input', autocapitalize: 'off', autocomplete: 'off', spellcheck: false, ...props });
+  const code = text({ placeholder: 'lumen-sync:…' }), url = text({ placeholder: 'https://xxxx.supabase.co', inputmode: 'url' }), key = text({ placeholder: 'sb_publishable_… or eyJ…' });
+  const codeField = field('Connection code', code, { hint: 'On your other device: Profile, Sync between devices, “Copy connection code”.' });
+  const urlField = field('Project URL', url), keyField = field('Public key (anon or publishable)', key);
+  const connect = async (cfg, at) => {
     try {
-      const r = await createSupabaseRemote(c);
-      await r.ping();
-      await setSyncConfig(c);
-      toast('Connected ✓', 'good');
-      render();
-    } catch (e) { toast(`Could not connect: ${e.message}`, 'bad'); }
-    btn.disabled = false;
+      await (await createSupabaseRemote(cfg)).ping();
+      await setSyncConfig(cfg);
+    } catch (e) { (e.kind === 'key' ? (at.key || at.any) : at.any).error(e.message); return; }
+    toast('Connected. Now sign in.', 'good');
+    render();
   };
-  root.append(
-    h('p', { class: 'muted' }, 'Sync keeps your topics, progress, Matura setup, statistics and files the same on iPad, iPhone and laptop. It uses your own free Supabase project — your data stays in your account. Your API key is never synced.'),
-    h('section', null, h('div', { class: 'section-title' }, 'Second device? Paste the connection code'),
-      h('div', { class: 'card stack' }, code,
-        h('button', { class: 'btn primary block', onclick: (e) => { try { connect(decodeConnection(code.value), e.currentTarget); } catch (err) { toast(err.message, 'bad'); } } }, 'Connect'),
-        h('div', { class: 'small faint' }, 'On a device that is already connected: Profile → “Copy connection code”.'))),
-    h('section', null, h('div', { class: 'section-title' }, 'First device: connect your Supabase project'),
-      h('div', { class: 'card stack' },
-        h('div', { class: 'small' }, 'Takes ~10 minutes, once. Follow the ', h('a', { href: GUIDE, target: '_blank', rel: 'noopener' }, 'step-by-step guide'), '.'),
-        h('div', { class: 'field' }, h('label', null, 'Project URL'), url),
-        h('div', { class: 'field' }, h('label', null, 'Public key (anon / publishable)'), key),
-        h('button', { class: 'btn primary block', onclick: (e) => {
-          const u = normalizeUrl(url.value);
-          if (!/^https:\/\/[\w.-]+\.supabase\.co$/.test(u)) return toast('The URL should look like https://xxxx.supabase.co', 'bad');
-          if (key.value.trim().length < 20) return toast('Paste the full key.', 'bad');
-          if (/service_role|sb_secret_/.test(key.value)) return toast('That is the SECRET key — never put it in the app. Use the anon / publishable key.', 'bad');
-          connect({ url: u, key: key.value.trim() }, e.currentTarget);
-        } }, 'Connect'))));
+  root.append(h('div', { class: 'stack' },
+    h('p', { class: 'muted' }, 'The same progress on phone, tablet and laptop, and always a copy online. It uses your own free Supabase project, so your data stays yours.'),
+    h('h3', null, 'I already use sync on another device'),
+    codeField,
+    h('button', { class: 'btn block', onclick: act(async () => {
+      codeField.error(null);
+      let cfg;
+      try { cfg = decodeConnection(code.value); } catch (e) { codeField.error(e.message); return; }
+      await connect(cfg, { any: codeField });
+    }) }, 'Connect with the code'),
+    fold('Set up sync for the first time', {}, h('div', { class: 'stack' },
+      h('p', null, 'About 10 minutes, once. Follow the ', link(GUIDE, 'step-by-step guide'), ', then paste the two values here.'),
+      urlField, keyField,
+      h('button', { class: 'btn block', onclick: act(async () => {
+        urlField.error(null); keyField.error(null);
+        const u = normalizeUrl(url.value);
+        if (!isProjectUrl(u)) { urlField.error('It should look like https://xxxx.supabase.co'); return; }
+        try { assertPublicKey(key.value); } catch (e) { keyField.error(e.message); return; }
+        await connect({ url: u, key: key.value }, { any: urlField, key: keyField });
+      }) }, 'Connect')))));
+  return null;
 }
 
-function signInStep(root, remote, cfg) {
+/* ---------- 2. sign in ---------- */
+function signInStep(root, remote) {
   const email = h('input', { class: 'input', type: 'email', autocomplete: 'email', placeholder: 'you@example.com', autocapitalize: 'off' });
-  const pw = h('input', { class: 'input', type: 'password', autocomplete: 'current-password', placeholder: 'at least 8 characters' });
-  const msg = h('div');
-  const go = async (btn, kind) => {
-    if (!email.value.includes('@') || pw.value.length < 8) return toast('Enter your email and a password with at least 8 characters.', 'bad');
-    btn.disabled = true;
-    try {
-      if (kind === 'up') {
-        const r = await remote.signUp(email.value.trim(), pw.value, location.origin + location.pathname);
-        if (r.needsConfirmation) {
-          msg.replaceChildren(h('div', { class: 'feedback good' }, h('b', null, 'Almost done'), 'We sent you an email. Tap the link in it, then come back here and sign in.'));
-          btn.disabled = false;
-          return;
-        }
-      } else {
-        await remote.signIn(email.value.trim(), pw.value);
-      }
-      toast('Signed in — syncing…', 'good');
-      await syncNow({ quiet: false }).catch((e) => toast(e.message, 'bad'));
-      render();
-    } catch (e) { toast(e.message, 'bad'); }
-    btn.disabled = false;
+  const pw = h('input', { class: 'input', type: 'password', autocomplete: 'current-password' });
+  const emailField = field('Email', email), pwField = field('Password', pw, { hint: 'At least 8 characters.' });
+  const msg = messageLine();
+  const valid = () => {
+    emailField.error(/\S@\S/.test(email.value) ? null : 'Enter your email address.');
+    if (!/\S@\S/.test(email.value)) return false;
+    pwField.error(pw.value.length >= 8 ? null : 'The password has at least 8 characters.');
+    return pw.value.length >= 8;
   };
-  root.append(
-    h('p', { class: 'muted' }, 'Connected to your Supabase project. Sign in with the same account on every device.'),
-    h('div', { class: 'card stack' },
-      h('div', { class: 'field' }, h('label', null, 'Email'), email),
-      h('div', { class: 'field' }, h('label', null, 'Password'), pw),
+  const go = (kind) => act(async () => {
+    if (!valid()) return;
+    if (kind === 'up') {
+      const r = await remote.signUp(email.value.trim(), pw.value, location.origin + location.pathname);
+      if (r.needsConfirmation) { msg.say('Almost done: we sent you an email. Tap the link in it, then come back here and sign in.', 'good'); return; }
+    } else await remote.signIn(email.value.trim(), pw.value);
+    msg.say('Signed in. Bringing everything together…', 'good');
+    try { await syncNow({ quiet: false }); toast('Signed in, everything is up to date', 'good'); } catch (e) { console.warn(e); } // the status shows it
+    render();
+  }, msg.say);
+  root.append(h('div', { class: 'stack' },
+    h('p', { class: 'muted' }, 'Your project is connected. Use the same account on every device. Until you sign in, progress stays on this device.'),
+    h('form', { class: 'stack', onsubmit: (e) => { e.preventDefault(); e.currentTarget.querySelector('.primary').click(); } },
+      emailField, pwField,
       h('div', { class: 'btn-row' },
-        h('button', { class: 'btn primary', onclick: (e) => go(e.currentTarget, 'in') }, 'Sign in'),
-        h('button', { class: 'btn', onclick: (e) => go(e.currentTarget, 'up') }, 'Create account')),
-      msg),
-    h('button', { class: 'btn ghost block', style: { marginTop: '1rem' }, onclick: async () => { await setSyncConfig(null); render(); } }, 'Disconnect this project'));
+        h('button', { class: 'btn primary', type: 'button', onclick: go('in') }, 'Sign in'),
+        h('button', { class: 'btn', type: 'button', onclick: go('up') }, 'Create account')),
+      h('button', { type: 'submit', class: 'hidden', tabindex: '-1', 'aria-hidden': 'true' })),
+    msg,
+    h('button', { class: 'btn ghost block', onclick: act(async () => { await disconnectSync(); render(); }) }, 'Use another project')));
+  return null;
 }
 
+/* ---------- 3. running ---------- */
 function statusStep(root, user, cfg) {
-  const statusEl = h('div', { class: 'row', style: { gap: '.6rem' } });
+  const status = h('div', { class: 'sync-status', role: 'status' }), msg = messageLine();
   const off = onSyncStatus((s) => {
-    const mark = s.state === 'syncing' ? h('span', { class: 'spinner' }) : icon({ ok: 'check', error: 'alert', offline: 'offline', 'signed-out': 'lock' }[s.state] || 'check');
-    statusEl.replaceChildren(
-      mark,
-      h('div', null,
-        h('div', null, s.state === 'syncing' ? 'Syncing…' : s.state === 'offline' ? 'Offline — will sync when you’re back online' : s.state === 'error' ? 'Last sync failed' : 'Up to date'),
-        h('div', { class: 'small muted' }, s.state === 'error' ? s.error : `Last sync: ${ago(s.lastSync)}`)));
+    const mark = s.state === 'syncing' ? h('span', { class: 'spinner' }) : icon({ error: 'alert', offline: 'offline', 'signed-out': 'lock' }[s.state] || 'check');
+    const more = s.state === 'error' ? s.error : s.state === 'ok' && s.waiting?.length ? `Still waiting: ${[...new Set(s.waiting)].join(', ')}. Lumen tries again by itself.` : null;
+    status.replaceChildren(mark, h('div', { class: 'grow' }, h('div', null, statusText(s)),
+      s.state === 'idle' ? '' : h('div', { class: 'small muted' }, `Last sync: ${ago(s.lastSync)}`),
+      more ? h('div', { class: 'small' }, more) : '',
+      ['paused', 'network'].includes(s.kind) && s.state === 'error' ? h('div', { class: 'small' }, link('https://supabase.com/dashboard', 'Open supabase.com')) : ''));
   });
-  root.append(
-    h('div', { class: 'card hero stack' },
-      h('div', { class: 'small muted' }, `Signed in as ${user.email}`),
-      statusEl,
-      h('button', { class: 'btn primary block', onclick: async (e) => {
-        e.currentTarget.disabled = true;
-        try { const r = await syncNow({ quiet: false }); toast(r ? `Synced · ${r.pulled} in, ${r.pushed} out` : 'Not synced', r ? 'good' : 'bad'); } catch (err) { toast(err.message, 'bad'); }
-        e.currentTarget.disabled = false;
-      } }, 'Sync now')),
-    h('section', null, h('div', { class: 'section-title' }, 'Add another device'),
-      h('div', { class: 'card stack small' },
-        h('div', null, '1. On the other device open Lumen (from its Home Screen icon) → Profile.'),
-        h('div', null, '2. Paste this connection code there, then sign in with the same email and password.'),
-        copyButton('Copy connection code', () => encodeConnection(cfg), 'Copied. Send it to your other device, e.g. with AirDrop or Notes.'))),
-    h('section', null, h('div', { class: 'section-title' }, 'What syncs'),
-      h('div', { class: 'card small muted' }, 'Topics and learning blocks, your source files, progress, exams, Matura setup and Lernziele coverage, trial exams, and your study statistics. Not synced: your API key and app settings — enter them on each device.')),
-    h('div', { class: 'btn-row', style: { marginTop: '1rem' } },
-      h('button', { class: 'btn ghost', onclick: async () => { await signOutSync(); render(); } }, 'Sign out'),
-      h('button', { class: 'btn ghost danger', onclick: async () => {
-        if (!(await confirmDialog('Disconnect sync on this device?\n\nYour data stays on this device and in the cloud.', { ok: 'Disconnect' }))) return;
-        await signOutSync(); await setSyncConfig(null); await setSyncState({ lastPull: null, seededFor: null }); render();
-      } }, 'Disconnect')));
+  const email = user?.email;
+  root.append(h('div', { class: 'stack' },
+    status,
+    email ? h('div', { class: 'small muted' }, `Signed in as ${email}`) : null,
+    h('button', { class: 'btn block', onclick: act(async () => {
+      const r = await syncNow({ quiet: false });
+      if (r) msg.say(r.pulled || r.pushed ? `Done: ${r.pulled} received, ${r.pushed} sent.` : 'Everything was up to date.', 'good');
+      else msg.say(navigator.onLine ? 'Sign in first.' : 'You are offline. Try again when you are connected.');
+    }, msg.say) }, 'Sync now'),
+    msg,
+    h('h3', null, 'Add another device'),
+    h('ol', { class: 'small' }, h('li', null, 'Copy the connection code and send it to the other device, for example with AirDrop.'),
+      h('li', null, 'There, open Lumen from its Home Screen icon, then Profile, Sync between devices.'), h('li', null, 'Paste the code and sign in with the same email and password.')),
+    copyButton('Copy connection code', () => encodeConnection(cfg), 'Copied. Send it to your other device.'),
+    fold('What syncs, and signing out', {}, h('div', { class: 'stack' },
+      h('p', { class: 'small muted' }, 'Synced: topics, blocks, your files, progress, exams, the Mega Story with your changes to it, saves, subjects and exam dates, study time. Not synced: your API key, settings and half-finished exams.'),
+      h('button', { class: 'btn ghost block', onclick: act(async () => { await signOutSync(); render(); }) }, 'Sign out on this device'),
+      h('button', { class: 'btn ghost block', onclick: act(async () => {
+        if (!(await confirmDialog('Sign out on all devices?\n\nFor example after losing a phone. You sign in again on each device you still use.', { ok: 'Sign out everywhere' }))) return;
+        await signOutSync({ everywhere: true });
+        render();
+      }, msg.say) }, 'Sign out on all devices'),
+      h('button', { class: 'btn ghost danger block', onclick: act(async () => {
+        if (!(await confirmDialog('Disconnect sync on this device?\n\nYour data stays on this device and online.', { ok: 'Disconnect' }))) return;
+        await disconnectSync();
+        render();
+      }) }, 'Disconnect this device')))));
   return off;
 }

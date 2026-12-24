@@ -79,7 +79,7 @@ async function wipe(t, { data, kv, trials }, epoch) {
   data.activity.forEach((a) => t.del('activity', a.id));
   // These two are set to zero instead of deleted: the zero has to win over the old state of another device.
   const zero = { mega: { episode: 0, legs: 0, history: [] }, stats: { streak: 0, lastDay: null } };
-  kv.filter((r) => (inJourney(r.key) && !zero[r.key]) || r.key === 'speed').forEach((r) => t.del('kv', r.key));
+  kv.filter((r) => (inJourney(r.key) && !zero[r.key]) || kvKind(r.key).reset).forEach((r) => t.del('kv', r.key));
   await Promise.all(Object.entries(zero).map(([key, value]) => t.put('kv', { key, value, epoch })));
   await Promise.all(trials.filter((x) => x.attempts?.length).map((x) => t.put('trials', { ...x, attempts: [], epoch })));
 }
@@ -143,3 +143,16 @@ export const loadJourney = (id) => db.atomic(STORES, async (t) => {
 export const loadForeign = (data, journey) => db.atomic(STORES, async (t) => {
   await replaceLive(t, await live(t), data, { ...FIRST, ...journey });
 });
+
+/** Puts a journey from a backup file into the saves, unless what is live or saved already has all of it. */
+export const addSave = (data, journey) => db.atomic(STORES, async (t) => {
+  if (isEmpty(data)) return false;
+  const now = await live(t), saves = now.kv.filter(isSave).map((r) => r.value);
+  if ([now.data, ...saves.map((x) => x?.data)].some((d) => d && covers(d, data))) return false;
+  const id = uid(), name = freeName(journey?.name || FIRST.name, [now.journey.name, ...saves.map((x) => x?.name)]);
+  await t.put('kv', { key: `save:${id}`, value: { id, name, startedAt: journey?.startedAt || null, savedAt: Date.now(), sum: summary(data), data } });
+  return true;
+});
+/** What a journey looks like in one line: { episodes, stories, exams, last } of journeyData(). */
+export { summary as journeySummary };
+export const liveJourneyData = async () => (await live(db)).data;

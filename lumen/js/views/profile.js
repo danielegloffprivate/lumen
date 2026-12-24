@@ -1,27 +1,43 @@
-// Profile: account and sync on top, settings below. Both fold away.
+// Profile: learning, sync, backup, app, Claude, deleting. Everything folds away; only the first is open.
 import { h, topbar, panel } from '../core/ui.js';
+import { icon } from '../core/icons.js';
 import { onSyncStatus } from '../sync/service.js';
-import { syncPanel } from './sync.js';
-import { settingsPanel } from './settings.js';
-
-const LINE = {
-  off: () => 'Not connected. Your data stays on this device.', 'signed-out': () => 'Signed out', syncing: () => 'Syncing…',
-  ok: (s) => `${s.email ? `${s.email}, ` : ''}up to date`, offline: () => 'Offline. Syncs when you’re back online.', error: () => 'The last sync failed',
-};
+import { syncPanel, statusText } from './sync.js';
+import { backupPanel, lastBackupText } from './backup.js';
+import { learningPanel, appPanel, claudePanel, deletePanel } from './settings.js';
 
 async function profileView(root, focus) {
-  root.append(topbar('Profile', { back: null }));
-  const line = h('span', null, '');
-  const offLine = onSyncStatus((s) => { line.textContent = (LINE[s.state] || LINE.off)(s); });
-  const account = h('div'), settings = h('div');
-  const a = panel('account', 'Account and sync', { open: true, summary: line }, account);
-  const b = panel('settings', 'Settings', { open: false, summary: 'Claude, learning, app data' }, settings);
-  if (focus === 'account') a.open = true;
-  if (focus === 'settings') { a.open = false; b.open = true; }
-  root.append(a, b);
-  const [offSync] = await Promise.all([syncPanel(account), settingsPanel(settings)]);
-  if (focus === 'settings') b.scrollIntoView({ block: 'start' });
-  return () => { offLine(); if (typeof offSync === 'function') offSync(); };
+  root.append(topbar(focus === 'settings' ? 'Settings' : 'Profile', { back: null }));
+  const line = h('span', { class: 'row-line' }, '');
+  const offLine = onSyncStatus((s) => {
+    const bad = ['error', 'signed-out'].includes(s.state);
+    line.replaceChildren(...(bad ? [icon('alert', 16)] : []), statusText(s));
+  });
+  const parts = [
+    ['learning', 'Learning', 'Pass mark, text size', learningPanel],
+    ['account', 'Sync between devices', line, syncPanel],
+    ['backup', 'Backup file', await lastBackupText(), backupPanel],
+    ['app', 'App and offline use', 'Storage, version, updates', appPanel],
+    ['claude', 'Claude', 'Optional, for your own material', claudePanel],
+    ['delete', 'Delete', 'Progress, or everything on this device', deletePanel],
+  ];
+  const bodies = parts.map(([id, title, summary, fill]) => {
+    const body = h('div'), el = panel(id, title, { open: id === 'learning', summary }, body);
+    if (id === focus) el.open = true;
+    root.append(el);
+    return { id, el, body, fill };
+  });
+  // One panel that fails doesn't take the others with it.
+  const offs = await Promise.all(bodies.map(async ({ body, fill }) => {
+    try { return await fill(body); } catch (e) {
+      console.warn(e);
+      body.replaceChildren(h('p', { class: 'muted' }, 'This part could not be opened. Reload Lumen and try again.'));
+      return null;
+    }
+  }));
+  root.append(h('p', { class: 'small muted center profile-foot' }, 'Without sync, your data stays on this device. Only texts you send to Claude leave it.'));
+  if (focus && focus !== 'settings') bodies.find((b) => b.id === focus)?.el.scrollIntoView({ block: 'start' });
+  return () => { offLine(); offs.forEach((off) => { if (typeof off === 'function') off(); }); };
 }
 export default (root) => profileView(root, null);
 export const settingsView = (root) => profileView(root, 'settings');
