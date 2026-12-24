@@ -91,3 +91,15 @@ test('the block exam comes after the story, and passing it leads on', async () =
   const lb = await db.get('blocks', id);
   assert.ok(store.blockDone(await store.getProgress(id), lb));
 });
+
+test('after the first exam part, its work leaves the day at once', async () => {
+  const goalOn = async (date) => { at(new Date(`${date}T10:00:00`).getTime()); return (await context()).plan; };
+  const cfg = await store.getMatura(), kept = await db.get('kv', 'dayGoal');
+  await store.setMatura({ ...cfg, dates: { part1: '2026-12-01', part2: '2027-08-20' } });
+  assert.ok((await goalOn('2026-11-30')).total.perDay > 100);
+  const after = await goalOn('2026-12-01');
+  assert.equal(after.total.perDay, after.total.needPerDay);
+  await store.setMatura(cfg);
+  if (kept) await db.put('kv', kept);
+  at(NOW);
+});

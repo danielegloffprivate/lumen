@@ -9,7 +9,8 @@
 //
 // What the day asks for (dayGoal): only work the Mega Story can give, spread over the study days left, plus a small
 // reserve. It is worked out once a day and moves by at most 10 % from one day to the next; after a longer break it
-// starts smaller. Lernziele without material are listed apart (gap…), they never make the day longer.
+// starts smaller, and after a Teilprüfung it follows at once. Lernziele without material are listed
+// apart (gap…), they never make the day longer.
 // A Teilprüfung that is over drops out of the plan; in the last days before it, its open work is spread up to the exam.
 import { handsOnFor } from '../core/registry.js';
 import { db, onAnyChange } from '../core/db.js';
@@ -173,7 +174,7 @@ export function restart(days, today) {
 
 /**
  * The minutes the plan asks for today. raw: the exact share of the open work; stored: what was saved last time
- * ({ day, sig, goal }); sig: dates, subjects and settings: when you change those, the goal follows at once.
+ * ({ day, sig, goal }); sig: dates, subjects and settings: when those change, the goal follows at once.
  */
 export function dayGoal({ raw, stored, sig, today }) {
   const known = stored?.sig === sig ? stored : null;
@@ -302,7 +303,7 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
   const raw = Math.min(MAX_DAY, need * RESERVE);
   const on = states.map(({ subject: s }) => [s.optionId, s.extended ? 1 : 0, +!!aiCfg[s.slot]?.all, Object.values(aiCfg[s.slot]?.lz || {}).filter(Boolean).length]);
   const own = states.reduce((n, { st }) => n + st.blocks.filter((b) => !String(b.id).startsWith('rm-')).length, 0);
-  const sig = JSON.stringify([config.dates.part1, config.dates.part2, settings.bufferDays, settings.studyDays, on, own, reviewFactor(rhythm).toFixed(3), rhythm.practice]);
+  const sig = JSON.stringify([config.dates.part1, config.dates.part2, parts.map((x) => x.over), settings.bufferDays, settings.studyDays, on, own, reviewFactor(rhythm).toFixed(3), rhythm.practice]);
   const day = dayGoal({ raw, stored: storedDay?.value, sig, today });
   const back = restart([...perDay.keys()].sort(), today);
   const easy = back && back.day <= RAMP.length;
