@@ -161,3 +161,53 @@ test('the time left between the steps is the one Home shows, also right after so
     assert.deepEqual(day.ep, ep);
   }
 });
+
+/* ---- the numbers of the plan ---- */
+test('no day is longer than five hours; what does not fit is said, and the order takes the important blocks first', async (t) => {
+  t.after(() => at(NOW));
+  await emptyDevice(); await student(['chemie']);
+  const cfg = await store.getMatura(), { MAX_DAY } = await app('matura/plan.js'), { coreFirst } = await app('matura/course.js');
+  assert.equal((await context()).plan.total.short, 0);
+  await store.setMatura({ ...cfg, dates: { part1: '2026-11-15', part2: '2026-11-15' } });
+  const { plan } = await context(), x = plan.subjects.find((s) => s.subject.optionId === 'chemie');
+  assert.equal(plan.total.perDay, MAX_DAY);
+  assert.ok(plan.today.target <= MAX_DAY && plan.total.short > 0);
+  assert.deepEqual(new Set(x.blocks.map((b) => b.id)), new Set(x.st.blocks.map((b) => b.id)), 'nothing is dropped');
+  const b = (id, topicId) => ({ id, topicId, order: 0 });
+  const course = { blocks: { a1: {}, a2: { after: ['a1'] }, a3: { after: ['a2'] }, b1: {}, b2: {}, b3: { after: ['b2'] }, c1: { after: ['a2'] } } };
+  const list = [b('a1', 'a'), b('a2', 'a'), b('a3', 'a'), b('b1', 'b'), b('b2', 'b'), b('b3', 'b'), b('c1', 'c')];
+  assert.deepEqual(coreFirst(list, course, () => 'new').map((y) => y.id), ['a1', 'b2', 'a2', 'c1', 'b1', 'a3', 'b3']);
+  assert.equal(coreFirst(list, course, (y) => (y.id === 'b1' ? 'begun' : 'new'))[0].id, 'b1');
+});
+
+test('after a break the day grows back in small steps', async () => {
+  const { restart, easyShare } = await app('matura/plan.js');
+  const days = ['2026-10-01', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-23', '2026-10-24', '2026-10-25'];
+  const share = days.slice(1).map((d, k) => easyShare(restart(days.slice(0, k + 1), d)));
+  assert.deepEqual(share, [0.5, 0.6, 0.7, 0.8, 0.9, 1]);
+});
+
+test('repetition keeps to its share, and the plan counts with the share you really had', async () => {
+  const { roomToRepeat } = choose, { measureRepeat, pathOrAgain } = await app('matura/estimate.js');
+  const { repeatShare, repeatFactor, REPEAT_MAX } = await app('matura/rhythm.js');
+  assert.equal(repeatShare(), REPEAT_MAX);
+  assert.ok(repeatShare({ echoes: 3, review: 5, explain: 10, oral: 0 }) < REPEAT_MAX);
+  assert.equal(repeatFactor({ share: 0.5 }), 2);
+  const now = Date.now(), day = store.dayKey(), log = (kind, min, step = false) => ({ day, at: now, kind, min, step });
+  const plan = (...l) => ({ subjects: [{ next: {} }], log: l });
+  assert.ok(roomToRepeat(plan(log('path', 40)), now, 3, true));
+  assert.ok(!roomToRepeat(plan(log('path', 40), log('again', 14)), now, 3, true), 'enough questions for now');
+  assert.ok(roomToRepeat(plan(log('path', 80), log('again', 30)), now, 3), 'a review has its own part');
+  assert.ok(roomToRepeat({ subjects: [{ next: null }], log: [log('again', 90)] }, now, 3), 'no limit when everything is learned');
+  const a = (type, d, min, game) => ({ type, game, day: d, ms: min * 6e4, blockId: 'x' });
+  const acts = [a('scene', '2026-11-01', 10), a('game', '2026-11-01', 3, 'sort'), a('game', '2026-11-01', 3, 'sort'), a('exam-part', '2026-11-01', 2),
+    a('exam', '2026-11-01', 8), a('exam-part', '2026-11-02', 2), a('exam', '2026-11-02', 8), a('echo', '2026-11-02', 900), a('trial', '2026-11-02', 90)];
+  assert.deepEqual(pathOrAgain(acts), ['path', 'path', 'again', 'path', 'path', 'again', 'again', 'again', null]);
+  assert.equal(measureRepeat(acts, 0.35, 0, '2026-11-03'), 0.01, 'it moves slowly');
+});
+
+test('an exam you left before the end belongs to the first way through the block', async () => {
+  const { firstPass } = await app('matura/estimate.js');
+  const a = (type, min) => ({ type, blockId: 'x', ms: min * 6e4 });
+  assert.equal(firstPass([a('scene', 10), a('exam-part', 3), a('exam', 6), a('exam-part', 4), a('exam', 9)]).get('x'), 19);
+});

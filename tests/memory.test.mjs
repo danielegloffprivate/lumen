@@ -88,3 +88,20 @@ test('more is due than there is time for: mistakes first, then the youngest, the
   await db.put('kv', { key: 'mem:b1', value: { items } });
   assert.deepEqual((await memory.dueEchoes({ limit: 3 })).map((d) => d.item.prompt), ['missed', 'young', 'old']);
 });
+
+test('"My answer means the same" takes the mistake back, also when it had been one before', async () => {
+  const same = () => memory.recordAnswer({ blockId: 'b1', key, ok: true, sure: false, change: true });
+  on(0);
+  await answer(false);
+  await same();
+  assert.equal((await state()).wrong, 0);
+  assert.ok(!memory.isMissed(await state()) && (await state()).due > Date.now());
+  on(2);
+  await answer(false);
+  assert.ok(memory.isMissed(await state()));
+  on(4);
+  await answer(false);
+  await same();
+  assert.equal((await state()).wrong, 1, 'only the real mistake counts');
+  assert.ok(!memory.isMissed(await state()));
+});

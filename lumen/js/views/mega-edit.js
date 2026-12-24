@@ -139,7 +139,8 @@ export default async function megaEdit(root) {
   /* ---- Order of the blocks ---- */
   function paintOrder() {
     order.replaceChildren(
-      h('p', { class: 'small muted' }, 'Inside a subject the blocks always come in this order. Which subject is next depends on how much is left before its exam. Tap a block to move it.'),
+      h('p', { class: 'small muted' }, 'Inside a subject the blocks always come in this order. Which subject is next depends on how much is left before its exam. Tap a block to move it.',
+        plan.total.short ? ' Not everything fits before your exam any more: what others build on comes first, and a bit of every topic. Your own order stays as it is.' : ''),
       ...plan.subjects.filter((x) => x.blocks.length).map(subjectOrder));
   }
 
@@ -238,6 +239,7 @@ export default async function megaEdit(root) {
       toast('Back to the usual settings', '', { label: 'Undo', onclick: async () => { await change(before); paintRepeat(); } });
     } }, 'Usual settings');
     repeat.replaceChildren(
+      h('p', { class: 'small muted' }, 'While there are blocks left to learn, repetition takes at most about a third of the day. Mistakes and new things come first.'),
       h('h3', { class: 'group' }, 'Inside a story'),
       choice('practice', 'Practice after each scene', 'New tasks on the scene and one question from an earlier scene.', [[2, '2 tasks'], [1, '1 task'], [0, 'Off']]),
       choice('round', 'Last questions', 'Questions from the whole story at its end, wrong ones first.', [[5, '5'], [3, '3'], [0, 'Off']]),

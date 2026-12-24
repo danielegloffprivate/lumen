@@ -14,13 +14,23 @@ export const DEFAULTS = {
 
 export async function getRhythm() { return { order: {}, ...DEFAULTS, ...((await db.get('kv', 'megaPlan'))?.value || {}) }; }
 export async function setRhythm(patch) {
-  const value = { ...((await db.get('kv', 'megaPlan'))?.value || {}), ...patch };
+  const { share, ...value } = { ...((await db.get('kv', 'megaPlan'))?.value || {}), ...patch }; // share is measured, not chosen
   await db.put('kv', { key: 'megaPlan', value });
   return { order: {}, ...DEFAULTS, ...value };
 }
 
-/** Time for revision on top of the learning steps: 1.4 with the usual settings (practice in the scenes is counted apart). */
-export const reviewFactor = (r = DEFAULTS) => 1 + (r.review ? 0.6 / r.review : 0) + r.echoes * 0.02 + (r.explain ? 0.25 / r.explain : 0) + (r.oral ? 0.4 / r.oral : 0);
+/** Repetition gets at most this share of a day while there are blocks left to learn: what is due would fill half of it,
+    and the blocks would never be finished in time. Mistakes and the youngest questions come first (core/memory.js). */
+export const REPEAT_MAX = 0.35;
+
+/** The share of the day your settings give to repetition, before it is measured (estimate.js). The weights are measured in
+    simulated weeks: minutes of repetition per minute of path. Questions inside the stories belong to the path. */
+export function repeatShare(r = DEFAULTS) {
+  const extra = r.echoes * 0.08 + (r.review ? 0.57 / r.review : 0) + (r.explain ? 0.73 / r.explain : 0) + (r.oral ? 1 / r.oral : 0);
+  return Math.min(REPEAT_MAX, extra / (1 + extra));
+}
+/** Minutes of a whole day per minute of path. r.share: the measured share, if there is one. */
+export const repeatFactor = (r = DEFAULTS) => 1 / (1 - (r.share ?? repeatShare(r)));
 
 /** Your own order. Blocks that came later (new material) follow the block they would normally follow. */
 export function applyOrder(blocks, ids) {

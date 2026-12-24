@@ -125,12 +125,17 @@ export async function whereYouWere(activity) {
 /** The day got longer or shorter since the last one: one line that says why. '' when it didn't. */
 export function changeText(plan) {
   const c = plan.today.change;
-  if (plan.today.restart) return `An easier day to get back in: ${fmtMin(plan.today.target)}.`;
+  const back = plan.today.restart;
+  if (back) return `${back.day === 1 ? 'An easier day to get back in' : 'The days grow back step by step. Today'}: ${fmtMin(plan.today.target)}.`;
   if (!c) return '';
   const how = `${fmtMin(Math.abs(c.to - c.from))} ${c.to > c.from ? 'longer' : 'shorter'}`;
   const reason = { pace: 'your measured speed changed', more: 'a little more is left per day', less: 'less is left per day' }[c.why];
   return `Today is ${how} than last time, because ${reason}.`;
 }
+
+/** When not everything fits before the exam any more: said once, calmly, with the way to the order. null when it fits. */
+export const shortLine = (plan) => (plan.total?.short ? h('p', { class: 'small muted' },
+  'Not everything fits before your exam any more, so the most important blocks come first. ', h('a', { href: '#/matura/mega' }, 'See the order')) : null);
 
 /** Moves the focus to the heading of a new screen, so a screen reader starts there. */
 export function focusHeading(el) {

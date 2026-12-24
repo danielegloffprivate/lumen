@@ -2,14 +2,16 @@
 // `bufferDays` (default 10) before your exam — per Teilprüfung, since they have different dates.
 //
 // Workload in minutes (see estimate.js):
-//   blocks — estimated from their content and difficulty, revision included, minus what you've done;
+//   blocks — estimated from their content and difficulty, minus what you've done, plus the share of the day that
+//     repetition really takes (rhythm.js; measured on your last weeks);
 //   Lernziele without blocks — the course map's estimate (same method, from the ready-made pack),
 //     else Claude's per-Lernziel estimate from your uploads;
 //   both × your speed in that subject, measured once a day on the blocks you finished.
 //
 // What the day asks for (dayGoal): only work the Mega Story can give, spread over the study days left, plus a small
-// reserve. It is worked out once a day and moves by at most 10 % from one day to the next; after a longer break it
-// starts smaller, and after a Teilprüfung it follows at once. Lernziele without material are listed
+// reserve, and never more than MAX_DAY. It is worked out once a day and moves by at most 10 % from one day to the next;
+// after a longer break it grows back over a few days, and after a Teilprüfung it follows at once. When the blocks don't fit
+// before the exam even with full days, the plan says so (total.short) and the most important ones come first (coreFirst). Lernziele without material are listed
 // apart (gap…), they never make the day longer.
 // A Teilprüfung that is over drops out of the plan; in the last days before it, its open work is spread up to the exam.
 import { handsOnFor } from '../core/registry.js';
@@ -18,17 +20,17 @@ import { needsSecure, dayKey, addDays, dateKey, getTopics, getAiSources, progres
 import { getMem, isMissed } from '../core/memory.js';
 import { missedKinds } from '../core/drafts.js';
 import { subjectState, loadMatura, complete, hasStory, hasExam, isEmpty } from './model.js';
-import { orderBlocks, getCourses } from './course.js';
-import { blockParts, REVIEW, getSpeed } from './estimate.js';
-import { getRhythm, applyOrder, reviewFactor, DEFAULTS } from './rhythm.js';
+import { orderBlocks, coreFirst, getCourses } from './course.js';
+import { blockParts, MAP_REVISION, getSpeed, pathOrAgain } from './estimate.js';
+import { getRhythm, applyOrder, repeatShare, repeatFactor, DEFAULTS } from './rhythm.js';
 import { courseFile, readyIndex, wantedLernziele } from './readymade.js';
 
 export const DEFAULT_PLAN = { bufferDays: 10, studyDays: 6 };
 export const RESERVE = 1.1;   // "enough for the day, and a bit more"
-const MAX_DAY = 600;          // minutes; more than this is no plan
+export const MAX_DAY = 300;   // minutes; more than this is no plan
 const MAX_CHANGE = 0.1;       // from one study day to the next
 const BREAK_DAYS = 4;         // this long without studying, and the first days back are smaller
-const RAMP = [0.5, 0.75];     // the first and second day back
+const RAMP = [0.5, 0.6, 0.7, 0.8, 0.9]; // the first study days back
 const MISSED_MIN = 0.6;       // per question in the round on the missed ones
 
 export async function getPlanSettings() { return { ...DEFAULT_PLAN, ...((await db.get('kv', 'plan'))?.value || {}) }; }
@@ -46,7 +48,7 @@ export const replayStep = (mega, id) => mega?.replay?.[id] ?? null;
  * What's left in one block, and the next concrete step.
  * `again`: scenes already replayed, if you chose to replay the story before the next exam try (see mega.js).
  * `failed`: { today, missed } after a failed exam: no second try the same day, then first a round on what you missed.
- * `minutes` (for the plan) includes revision and your speed; a step's `min` is just that step at your speed.
+ * `minutes` (for the plan) includes repetition and your speed; a step's `min` is just that step at your speed.
  * `fixed`: the part of the minutes that is the story, exams and exercises; the rest is repetition (see rhythm.js).
  */
 export function blockWork(lb, p = {}, speed = 1, again = null, rhythm = DEFAULTS, failed = null) {
@@ -63,11 +65,11 @@ export function blockWork(lb, p = {}, speed = 1, again = null, rhythm = DEFAULTS
   const secureMin = part.secure * speed;
   const inScenes = scenes ? part.practice * (left / scenes) * speed : 0; // practice tasks: repetition already
   const fixed = Math.max(0, storyMin - inScenes) + (passed ? 0 : examMin) + (secure ? secureMin : 0);
-  const minutes = fixed * reviewFactor(rhythm) + inScenes;
   // Between story and exam: one of the hands-on exercises, once per block.
   const hands = p.examPassed ? [] : handsOnFor(lb, p);
   const practice = hands.length && !hands.some((g) => p.plays?.[g.id]) ? hands[0] : null;
   const practiceMin = practice ? practice.minutes * speed : 0;
+  const minutes = (fixed + inScenes + practiceMin) * repeatFactor(rhythm);
   const r = (m) => Math.max(2, Math.round(m));
   const more = `${left} scene${left === 1 ? '' : 's'} left`;
   // open: a story you started: the Mega Story finishes it before anything else. rest: not again today.
@@ -85,7 +87,7 @@ export function blockWork(lb, p = {}, speed = 1, again = null, rhythm = DEFAULTS
   else step = { kind: 'secure', label: 'Exercise trainer: 3 in a row', href: `#/play/${lb.id}/drill`, min: r(secureMin) };
   if (failed?.today) step.rest = true;
   if (failed && !failed.today) step.retry = true;
-  return { minutes: minutes + practiceMin, fixed: fixed + practiceMin, step };
+  return { minutes, fixed: fixed + practiceMin, step };
 }
 
 /**
@@ -163,6 +165,9 @@ async function openFails(activity, prog) {
   return out;
 }
 
+/** On the first study days after a break (see restart) the day grows back: 0.5 … 0.9, then 1. ahead: study days from today. */
+export const easyShare = (back, ahead = 0) => (back && RAMP[back.day - 1 + ahead]) || 1;
+
 /** The last longer break: { away: days off, day: 1 on the first study day back, since } or null. days: study days, sorted. */
 export function restart(days, today) {
   const list = [...days.filter((d) => d < today), today];
@@ -182,7 +187,7 @@ export function dayGoal({ raw, stored, sig, today }) {
   if (known?.day === today) return known;
   const asked = Object.entries({ ...(stored?.asked || {}) }).filter(([d]) => d >= addDays(today, -14));
   const before = known?.goal || 0;
-  const goal = before ? Math.min(before * (1 + MAX_CHANGE), Math.max(before * (1 - MAX_CHANGE), raw)) : raw;
+  const goal = Math.min(MAX_DAY, before ? Math.min(before * (1 + MAX_CHANGE), Math.max(before * (1 - MAX_CHANGE), raw)) : raw);
   return { day: today, sig, goal, before: before || null, raw, asked: Object.fromEntries(asked) };
 }
 
@@ -219,8 +224,8 @@ async function openWork({ subject, st }, { estimates, packs, aiCfg, pace, rhythm
   for (const lz of st.items) {
     if (lz.status === 'covered') continue;
     if (est[lz.id]?.minutes) out.estimated++;
-    // The estimates include the usual revision; yours may be more or less.
-    const min = ((est[lz.id]?.minutes || fallback) * (lz.status === 'partial' ? 0.5 : 1) * pace * reviewFactor(rhythm)) / REVIEW;
+    // The estimates have some revision in them; what counts here is the share it really takes.
+    const min = ((est[lz.id]?.minutes || fallback) * (lz.status === 'partial' ? 0.5 : 1) * pace * repeatFactor(rhythm)) / MAP_REVISION;
     if (loads.has(lz.id)) { out.coming += min; out.comingLz++; } else { out.gap += min; out.gapLz++; if (lz.id in ready) out.readyLz++; }
   }
   return out;
@@ -247,7 +252,7 @@ async function planSubject(state, cx) {
   return {
     ...base,
     minutes: work.minutes + openMinutes, playMinutes, openMinutes, comingMinutes: open.coming, gapMinutes: open.gap,
-    fixed: work.fixed + open.coming / reviewFactor(rhythm),
+    fixed: work.fixed + open.coming / repeatFactor(rhythm),
     blocksLeft: work.blocksLeft, newBlocks: Math.ceil(openLz / lzPerBlock), openLz, gapLz: open.gapLz, readyLz: open.readyLz, estimated: open.estimated,
     next: work.next, urgency: playMinutes / base.studyDays,
   };
@@ -262,7 +267,8 @@ async function planSubject(state, cx) {
  *       minutes                      all open work; of it
  *       playMinutes                  what the Mega Story can give (blocks here, and packs that are loading: comingMinutes)
  *       gapMinutes, gapLz            Lernziele without material; readyLz of them only need their switch }],
- *   total: the same sums, perDay (what a day asks for, reserve included), needPerDay (the exact share), perWeek, blocksPerWeek,
+ *   total: the same sums, perDay (what a day asks for, reserve included), needPerDay (the exact share, also when it is more than MAX_DAY), perWeek, blocksPerWeek,
+ *          short (minutes that don't fit before the exam even with full days; 0 = all fits),
  *   today: { target, done, change: { from, to, why } | null, restart: { away, day } | null },
  *   pace: { avgPerDay, status, finishDate, catchUp }     status: done, start, restart, on-track, slightly-behind, behind
  *   allDone: every block you have is complete · log: what you studied lately, for choosing the next step
@@ -284,8 +290,9 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
     try { return { subject, st: await subjectState(subject, prog) }; } catch { return null; } // Lernziele not on this device yet
   }))).filter(Boolean);
   const [speed, failed] = await Promise.all([
-    getSpeed(states.map(({ subject, st }) => ({ slot: subject.slot, blocks: st.blocks })), prog, mine), openFails(mine, prog),
+    getSpeed(states.map(({ subject, st }) => ({ slot: subject.slot, blocks: st.blocks })), prog, mine, repeatShare(rhythm)), openFails(mine, prog),
   ]);
+  rhythm.share = repeatShare(rhythm) + (speed.repeat || 0); // of the day; what the plan counts with
   const cx = { speed, rhythm, prog, mega: megaRow?.value, failed, courses, parts, estimates, packs, aiCfg };
   const out = await Promise.all(states.map((s) => planSubject(s, cx)));
 
@@ -302,13 +309,22 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
     if (playMinutes && p.studyDaysLeft) need += (p.minutes + (done * p.minutes) / playMinutes) / p.studyDaysLeft;
   }
   const raw = Math.min(MAX_DAY, need * RESERVE);
+  const short = shortOf(parts, settings, playMinutes ? 1 + done / playMinutes : 1);
+  if (short) {
+    for (const x of out) {
+      if (x.over || rhythm.order[x.subject.slot]?.length) continue; // your own order wins
+      const state = (b) => { const p = prog.get(b.id); return complete(p || {}, b) ? 'done' : p?.storyStep || p?.storyDone ? 'begun' : 'new'; };
+      x.blocks = x.usual = coreFirst(x.usual, courses[x.subject.slot], state);
+      x.next = subjectWork(x.blocks, prog, x.pace, cx.mega, rhythm, Date.now(), failed).next;
+    }
+  }
   const on = states.map(({ subject: s }) => [s.optionId, s.extended ? 1 : 0, +!!aiCfg[s.slot]?.all, Object.values(aiCfg[s.slot]?.lz || {}).filter(Boolean).length]);
   const own = states.reduce((n, { st }) => n + st.blocks.filter((b) => !String(b.id).startsWith('rm-')).length, 0);
-  const sig = JSON.stringify([config.dates.part1, config.dates.part2, parts.map((x) => x.over), settings.bufferDays, settings.studyDays, on, own, reviewFactor(rhythm).toFixed(3), rhythm.practice]);
+  const sig = JSON.stringify([config.dates.part1, config.dates.part2, parts.map((x) => x.over), settings.bufferDays, settings.studyDays, on, own, repeatShare(rhythm).toFixed(3), rhythm.practice]);
   const day = dayGoal({ raw, stored: storedDay?.value, sig, today });
   const back = restart([...perDay.keys()].sort(), today);
-  const easy = back && back.day <= RAMP.length;
-  const full = easy ? Math.max(20, day.goal * RAMP[back.day - 1]) : day.goal;
+  const easy = easyShare(back) < 1;
+  const full = easy ? Math.max(20, day.goal * easyShare(back)) : day.goal;
   // Never more than what is left to do.
   const target = playMinutes ? Math.ceil(Math.min(full, done + playMinutes * RESERVE)) : 0;
   if (day !== storedDay?.value && playMinutes) {
@@ -320,7 +336,7 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
     blocksLeft: sum('blocksLeft'), newBlocks: sum('newBlocks'),
     openMinutes: sum('openMinutes'), openLz: sum('openLz'), estimatedLz: sum('estimated'),
     gapMinutes: sum('gapMinutes'), gapLz: sum('gapLz'), readyLz: sum('readyLz'),
-    perDay: day.goal, needPerDay: raw, perWeek: day.goal * settings.studyDays,
+    perDay: day.goal, needPerDay: need * RESERVE, short, perWeek: day.goal * settings.studyDays,
   };
   total.blocksPerWeek = playMinutes ? (total.blocksLeft * total.perWeek) / playMinutes : 0;
   const allDone = out.every((x) => !x.blocksLeft) && out.some((x) => !x.over && x.st.blocks.length);
@@ -337,6 +353,18 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
   };
 }
 
+/** Minutes that don't fit before the exams even if every study day until then is as long as a day may be. */
+export function shortOf(parts, settings, today = 1) {
+  const week = Math.min(7, Math.max(1, settings.studyDays)) / 7;
+  let sum = 0, short = 0;
+  for (const p of parts.filter((x) => !x.over).sort((a, b) => a.examDate - b.examDate)) {
+    sum += p.minutes * today;
+    const days = Math.max(1, Math.round(daysBetween(dateKey(), p.exam) * week));
+    short = Math.max(short, sum - days * MAX_DAY);
+  }
+  return Math.round(short);
+}
+
 // The goal moved by more than a few minutes since the last study day. why: 'pace' (your speed), 'more' or 'less' (to do per day).
 function changeOf(day, speed) {
   if (!day.before || Math.abs(day.goal / day.before - 1) < 0.05) return null;
@@ -345,12 +373,15 @@ function changeOf(day, speed) {
   return { from: Math.round(day.before), to: Math.round(day.goal), why: Math.abs(by) > 0.02 && by > 0 === up ? 'pace' : up ? 'more' : 'less' };
 }
 
-/** What you did in the last five weeks, by subject: [{ at, day, min, slot, type, blockId }], oldest first. */
+/** What you did in the last five weeks, by subject: [{ at, day, min, slot, type, kind, blockId }], oldest first. kind: see pathOrAgain;
+    step: a repetition as a step of its own. */
 function recentLog(activity, states) {
   const slotOf = new Map(states.flatMap(({ subject, st }) => st.topics.map((t) => [t.id, subject.slot])));
   const from = addDays(dayKey(), -35);
-  return activity.filter((a) => a.day >= from)
-    .map((a) => ({ at: a.at, day: a.day, min: a.ms / 60000, slot: a.subject || slotOf.get(a.topicId) || null, type: a.type, blockId: a.blockId || null }));
+  const kinds = pathOrAgain(activity);
+  return activity.map((a, k) => ({ a, kind: kinds[k] })).filter(({ a }) => a.day >= from)
+    .map(({ a, kind }) => ({ kind, at: a.at, day: a.day, min: a.ms / 60000, slot: a.subject || slotOf.get(a.topicId) || null, type: a.type, blockId: a.blockId || null,
+      step: kind === 'again' && (a.type.startsWith('oral') || (a.type.startsWith('game') && a.game !== 'repair')) }));
 }
 
 /* One plan for all screens: worked out again only after something was saved, or on a new study day. */
