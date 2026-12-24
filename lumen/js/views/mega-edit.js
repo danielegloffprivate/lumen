@@ -1,6 +1,6 @@
-// "Edit Mega Story" (Matura tab): the plan as a map. What is fixed (the blocks and their order), what varies
-// (repetition), and the next episodes step by step. Order and repetition can be changed; both are saved at once.
-import { h, topbar, panel, mark, rich, toast, empty } from '../core/ui.js';
+// "Edit Mega Story" (Matura tab). First what you can change: the order of the blocks (the fixed path) and the repetition
+// (it varies). Every change is saved at once. Below, folded: what comes next, as a short list that opens to the whole day.
+import { h, topbar, panel, mark, toast, empty } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { progressMap, getActivity, getSettings, blockDone, needsSecure } from '../core/store.js';
 import { loadMatura } from '../matura/model.js';
@@ -8,11 +8,12 @@ import { computePlan, fmtMin } from '../matura/plan.js';
 import { getCourses } from '../matura/course.js';
 import { previewEpisodes } from '../matura/preview.js';
 import { setRhythm, applyOrder, DEFAULTS } from '../matura/rhythm.js';
-import { EXTRA } from '../matura/mega.js';
-import { allMemory } from '../core/memory.js';
+import { episodeToday } from '../matura/mega.js';
+import { countDue } from '../core/memory.js';
+import { dayLeft, lessonTitle, plural, setupLink } from './mega-parts.js';
 
 const DAY = 864e5;
-const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const SHORT = 3; // steps shown before "Show the whole day"
 
 export default async function megaEdit(root) {
   root.append(topbar('Edit Mega Story', { back: '#/matura' }));
@@ -21,72 +22,106 @@ export default async function megaEdit(root) {
   let plan = await computePlan(ctx);
   if (!plan.ready) {
     root.append(empty('matura', 'No plan yet', plan.reason === 'setup' ? 'Choose your Matura subjects first.' : 'Enter your exam dates. Lumen plans the Mega Story back from them.',
-      h('a', { class: 'btn primary', href: '#/matura/setup' }, plan.reason === 'setup' ? 'Choose subjects' : 'Enter exam dates')));
+      h('a', { class: 'btn primary', href: setupLink(plan.reason).replace('from=mega', 'from=edit') }, plan.reason === 'setup' ? 'Choose subjects' : 'Enter exam dates')));
     return;
   }
-  let days = 1, seq = 0;
+  let ep = await episodeToday(plan);
+  let days = 1, seq = 0, whole = false;
   const top = h('section', { class: 'plan-top' });
   const coming = h('div'), order = h('div'), repeat = h('div');
+  const next = panel('mega-coming', 'Coming up', { open: false, summary: 'The next steps, one after the other' }, coming);
   root.append(top,
-    panel('mega-next', 'Coming up', { summary: 'The next steps, one after the other' }, coming),
-    panel('mega-order', 'Order of the blocks', { open: false, summary: 'Fixed. You can move blocks.' }, order),
-    panel('mega-repeat', 'Repetition', { summary: 'Varies with what you remember. You decide how much.' }, repeat));
+    panel('mega-order', 'Order of the blocks', { open: false, summary: 'The fixed path. You can move blocks.' }, order),
+    panel('mega-repeat', 'Repetition', { summary: 'Varies with what you remember. You decide how much.' }, repeat),
+    next);
+  // Looking ahead takes a moment, so it is only worked out while the list is open.
+  next.addEventListener('toggle', () => { if (next.open && !coming.childElementCount) paintComing(); });
 
   /** Something changed: save it, then work the plan out again. */
   let queue = Promise.resolve(); // quick taps wait for each other
   const change = (patch) => (queue = queue.then(async () => {
     await setRhythm(typeof patch === 'function' ? patch(plan.rhythm) : patch);
     plan = await computePlan({ ...ctx, states: plan.states });
-    paintTop(); await paintComing();
+    ep = await episodeToday(plan);
+    paintTop();
+    if (next.open) await paintComing(); else coming.replaceChildren();
   }));
 
   /* ---- Today's time: path and repetition ---- */
   function paintTop() {
-    const goal = Math.ceil(plan.today.target * EXTRA);
+    const goal = ep.full;
     const share = plan.total.minutes ? plan.total.fixed / plan.total.minutes : 1;
     const fixed = Math.round(goal * share);
     top.replaceChildren(
-      h('div', { class: 'small muted' }, 'Your daily episode'),
+      h('div', { class: 'small muted' }, 'Today'),
       h('div', { class: 'plan-goal num' }, fmtMin(goal)),
+      ep.progress >= 1 || plan.today.done >= 1 ? h('div', { class: 'small muted num' }, dayLeft(ep) > 0 ? `${fmtMin(dayLeft(ep))} left` : 'Done for today') : '',
       h('div', { class: 'plan-split', role: 'img', 'aria-label': `${fmtMin(fixed)} path, ${fmtMin(goal - fixed)} repetition` },
         h('i', { style: { flexGrow: fixed } }), h('i', { class: 'vary', style: { flexGrow: goal - fixed } })),
       h('div', { class: 'plan-key' },
-        h('div', null, h('i', { class: 'knot' }), h('div', null, h('b', { class: 'num' }, fmtMin(fixed)), h('div', { class: 'small muted' }, 'Path: stories, exercises, exams'))),
-        h('div', null, h('i', { class: 'knot vary' }), h('div', null, h('b', { class: 'num' }, fmtMin(goal - fixed)), h('div', { class: 'small muted' }, 'Repetition: practice, reviews, questions')))),
-      h('p', { class: 'small muted', style: { margin: '.9rem 0 0' } }, `${plural(plan.total.blocksLeft, 'block')} left. The time follows from your exam dates and `, h('a', { href: '#/plan' }, 'study plan'), '.'));
+        h('div', null, h('i', { class: 'knot' }), h('div', null, h('b', { class: 'num' }, fmtMin(fixed)), h('div', { class: 'small muted' }, 'Fixed: stories, exercises, exams'))),
+        h('div', null, h('i', { class: 'knot vary' }), h('div', null, h('b', { class: 'num' }, fmtMin(goal - fixed)), h('div', { class: 'small muted' }, 'Varies: practice, repetition, questions')))),
+      h('p', { class: 'small muted plan-note' }, `${plural(plan.total.blocksLeft, 'block')} left. The time follows from your exam dates and `, h('a', { href: '#/plan' }, 'study plan'), '.'));
   }
 
   /* ---- Coming up ---- */
   async function paintComing() {
     const my = ++seq;
-    const [eps, mem] = await Promise.all([previewEpisodes(ctx, plan, days), allMemory()]);
-    if (my !== seq) return;
-    const due = (t) => mem.reduce((n, m) => n + Object.values(m.items).filter((s) => s.due && s.due <= t).length, 0);
+    if (!coming.childElementCount) coming.replaceChildren(h('p', { class: 'small muted', role: 'status' }, 'Working out the next steps…'));
+    await new Promise((done) => { setTimeout(done, 30); }); // the screen reacts first
+    const [eps, waiting] = await Promise.all([
+      previewEpisodes(ctx, plan, days), Promise.all(Array.from({ length: days }, (_, d) => countDue(Date.now() + d * DAY)))]);
+    if (my !== seq || !root.isConnected) return;
     const rhythm = plan.rhythm;
-    coming.replaceChildren(...eps.map((ep) => {
-      const rows = ep.steps.map(stepRow);
-      if (ep.warmup && rows.length) rows.splice(1, 0, varyRow('Warm-up', `Up to ${ep.warmup} questions about your last study day`));
-      const waiting = due(Date.now() + ep.day * DAY);
+    const total = merge(eps[0]?.steps || []).length;
+    const more = !whole && (total > SHORT || days > 1);
+    const button = (label, act) => h('button', { class: 'btn block plan-more', onclick: async (e) => {
+      e.currentTarget.disabled = true;
+      act();
+      await paintComing();
+      coming.querySelector('.plan-more')?.focus({ preventScroll: true });
+    } }, label);
+    coming.replaceChildren(...(whole ? eps : eps.slice(0, 1)).map((e) => {
+      const rows = merge(e.steps).map(stepRow);
+      if (e.warmup && rows.length) rows.splice(1, 0, varyRow('Warm-up', `Up to ${e.warmup} questions about your last study day`));
+      const due = waiting[e.day];
       return h('div', { class: 'plan-day' },
-        h('div', { class: 'row spread' }, h('h3', { class: 'group' }, ep.day === 0 ? 'Today' : ep.day === 1 ? 'Tomorrow' : `In ${ep.day} days`),
-          h('span', { class: 'small muted num' }, ep.day === 0 && ep.done >= 1 ? `${fmtMin(ep.done)} of ${fmtMin(ep.goal)}` : fmtMin(ep.goal))),
-        ep.complete ? h('p', { class: 'small muted' }, 'Today’s episode is done.') : null,
-        rhythm.echoes && waiting && !ep.complete ? h('p', { class: 'small muted', style: { margin: '0 0 .6rem' } }, `${plural(waiting, 'question')} due. They come between the steps, up to ${rhythm.echoes} at a time.`) : null,
-        rows.length ? h('ol', { class: 'path' }, rows) : ep.complete ? null : h('p', { class: 'small muted' }, 'Nothing left to play. Add material or switch on the ready-made blocks.'));
-    }), days < 7 ? h('button', { class: 'btn block', style: { marginTop: '1rem' }, onclick: async (e) => { e.currentTarget.disabled = true; days++; await paintComing(); } }, 'Show the next day') : null,
-    h('p', { class: 'small muted', style: { margin: '1rem 0 0' } }, 'A preview: it assumes that you pass each exam at the first try.'));
+        h('div', { class: 'row spread' }, h('h3', { class: 'group' }, e.day === 0 ? 'Today' : e.day === 1 ? 'Tomorrow' : `In ${e.day} days`),
+          h('span', { class: 'small muted num' }, e.day === 0 ? (dayLeft(ep) > 0 ? `${fmtMin(dayLeft(ep))} left` : 'done') : fmtMin(e.goal))),
+        e.complete ? h('p', { class: 'small muted' }, 'Today’s part is done.') : null,
+        whole && rhythm.echoes && due && !e.complete
+          ? h('p', { class: 'small muted' }, `${plural(due, 'question')} will come back, between the steps, up to ${rhythm.echoes} at a time.`) : null,
+        rows.length ? h('ol', { class: 'path' }, whole ? rows : rows.slice(0, SHORT))
+          : e.complete ? null : h('p', { class: 'small muted' }, 'Nothing left to play. Add material or switch on the ready-made blocks.'));
+    }), ...[
+      more ? button('Show the whole day', () => { whole = true; }) : null,
+      !more && days < 7 ? button('Show the next day', () => { whole = true; days++; }) : null,
+      whole ? h('button', { class: 'btn ghost block', onclick: () => { whole = false; days = 1; paintComing(); next.scrollIntoView({ block: 'start' }); } }, 'Show less') : null,
+      h('p', { class: 'small muted plan-note' }, 'A preview: it assumes that you pass each exam at the first try.')].filter(Boolean));
   }
 
-  const inside = (s) => [s.tasks ? plural(s.tasks, 'practice task') : '', s.tasks ? 'questions from earlier' : '', s.recall ? `recall round (${s.recall} questions)` : ''].filter(Boolean);
+  /** Steps of the same block in a row are one line: story, exercise, exam. */
+  function merge(steps) {
+    const out = [];
+    for (const s of steps) {
+      const last = out.at(-1);
+      if (last?.block && s.fixed && last.fixed && last.block.id === s.block?.id) {
+        Object.assign(last, { min: last.min + s.min, tasks: last.tasks + s.tasks, recall: last.recall || s.recall, what: [...last.what, what(s)] });
+      } else out.push({ ...s, what: [what(s)] });
+    }
+    return out;
+  }
+
+  const inside = (s) => [s.tasks ? plural(s.tasks, 'practice task') : '', s.tasks ? 'questions from earlier' : '', s.recall ? `a recall round (${s.recall} questions)` : ''].filter(Boolean);
   const what = (s) => !s.to ? s.label : `${s.replay ? 'Story again' : 'Story'}, ${s.from === 0 && s.to === s.scenes ? `all ${s.scenes} scenes` : s.to - s.from === 1 ? `scene ${s.to} of ${s.scenes}` : `scenes ${s.from + 1} to ${s.to} of ${s.scenes}`}`;
   function stepRow(s) {
     const extra = inside(s);
-    const name = { review: 'Review', explain: 'Teach it back', oral: 'Oral exam question' }[s.kind];
+    const name = { review: 'Repetition', explain: 'Explain it in your own words', oral: 'Oral exam question' }[s.kind];
     return h('li', { class: s.fixed ? '' : 'vary' }, h('i', { class: `knot ${s.fixed ? '' : 'vary'}` }),
       h('div', { class: 'grow' },
         h('div', { class: 'row spread' }, h('span', { class: 'small muted ellipsis' }, name ? `${name}, ${s.subject.name}` : s.subject.name), h('span', { class: 'small muted num' }, `${Math.round(s.min)} min`)),
-        h('b', null, rich(s.title)),
-        s.fixed ? h('div', { class: 'small muted' }, what(s)) : null,
+        h('b', null, lessonTitle(s.title)),
+        s.fixed ? h('div', { class: 'small muted' }, s.what.join(', then ')) : null,
         extra.length ? h('div', { class: 'inside small' }, h('i', { class: 'knot vary' }), h('span', null, `With ${extra.join(', ')}`)) : null));
   }
   const varyRow = (title, text) => h('li', { class: 'vary' }, h('i', { class: 'knot vary' }), h('div', { class: 'grow' }, h('b', null, title), h('div', { class: 'small muted' }, text)));
@@ -94,7 +129,7 @@ export default async function megaEdit(root) {
   /* ---- Order of the blocks ---- */
   function paintOrder() {
     order.replaceChildren(
-      h('p', { class: 'small muted', style: { margin: '0 0 .4rem' } }, 'Inside a subject the blocks always come in this order. Which subject is next depends on how much is left before its exam. Tap a block to move it.'),
+      h('p', { class: 'small muted' }, 'Inside a subject the blocks always come in this order. Which subject is next depends on how much is left before its exam. Tap a block to move it.'),
       ...plan.subjects.filter((x) => x.blocks.length).map(subjectOrder));
   }
 
@@ -143,7 +178,7 @@ export default async function megaEdit(root) {
         return h('div', { class: `plan-block ${b.id === chosen ? 'on' : ''}` },
           h('button', { class: 'plan-pick', 'aria-expanded': String(b.id === chosen), disabled: isDone(b), onclick: () => { chosen = chosen === b.id ? null : b.id; paint(); } },
             h('span', { class: 'num muted' }, isDone(b) ? icon('check', 16) : k + 1),
-            h('span', { class: 'grow' }, h('span', { class: 'plan-name' }, rich(b.title)),
+            h('span', { class: 'grow' }, h('span', { class: 'plan-name' }, lessonTitle(b.title)),
               h('span', { class: 'small muted' }, [state, plural(scenes, 'scene')].filter(Boolean).join(', ')),
               late.length ? h('span', { class: 'small plan-warn' }, `Builds on “${late[0].title}”, which comes later`) : null)),
           b.id === chosen ? h('div', { class: 'btn-row' },
@@ -154,7 +189,7 @@ export default async function megaEdit(root) {
       body.replaceChildren(
         done.length ? h('button', { class: 'btn ghost block', onclick: () => { showDone = !showDone; paint(); } }, showDone ? 'Hide finished blocks' : `Show ${plural(done.length, 'finished block')}`) : '',
         ...(showDone ? done.map(row) : []), ...todo.map(row),
-        own() ? h('button', { class: 'btn block', style: { margin: '.8rem 0' }, onclick: async () => {
+        own() ? h('button', { class: 'btn block', onclick: async () => {
           const before = plan.rhythm.order[slot];
           list = x.usual; chosen = null;
           await change((r) => ({ order: { ...r.order, [slot]: [] } }));
@@ -166,6 +201,7 @@ export default async function megaEdit(root) {
   }
 
   /* ---- Repetition ---- */
+  let usual = null; // "Usual settings": only there while something differs from them
   function paintRepeat() {
     const r = plan.rhythm;
     const choice = (key, title, text, options) => {
@@ -178,20 +214,25 @@ export default async function megaEdit(root) {
       return h('div', { class: 'plan-choice' }, h('b', null, title), h('div', { class: 'small muted' }, text), seg);
     };
     const isUsual = () => Object.entries(DEFAULTS).every(([k, v]) => plan.rhythm[k] === v);
-    const usual = h('button', { class: 'btn block', hidden: isUsual(), style: { marginTop: '1.2rem' }, onclick: async () => { await change({ ...DEFAULTS }); paintRepeat(); } }, 'Usual settings');
+    usual = h('button', { class: 'btn block plan-more', hidden: isUsual(), onclick: async () => {
+      const before = Object.fromEntries(Object.keys(DEFAULTS).map((k) => [k, plan.rhythm[k]]));
+      await change({ ...DEFAULTS });
+      paintRepeat();
+      toast('Back to the usual settings', '', { label: 'Undo', onclick: async () => { await change(before); paintRepeat(); } });
+    } }, 'Usual settings');
     repeat.replaceChildren(
       h('h3', { class: 'group' }, 'Inside a story'),
       choice('practice', 'Practice after each scene', 'New tasks on the scene and one question from an earlier scene.', [[2, '2 tasks'], [1, '1 task'], [0, 'Off']]),
       choice('round', 'Recall round', 'Questions from the whole story at its end, wrong ones first.', [[5, '5'], [3, '3'], [0, 'Off']]),
       h('h3', { class: 'group' }, 'Between the steps'),
-      choice('echoes', 'Warm-up and memory questions', 'A question comes back after 1, 3, 7, 14, 30 and 60 days. A wrong answer starts again at 1 day.', [[5, 'Up to 5'], [3, 'Up to 3'], [0, 'Off']]),
+      choice('echoes', 'Warm-up and questions that come back', 'A question comes back after 1, 3, 7, 14, 30 and 60 days. A wrong answer starts again at 1 day.', [[5, 'Up to 5'], [3, 'Up to 3'], [0, 'Off']]),
       h('h3', { class: 'group' }, 'As a step of its own: how often'),
-      choice('review', 'Review of a finished block', 'After 3 days, then 6, 12, 24 and 30. Never in the middle of a story.', [[3, 'Every 3rd'], [5, 'Every 5th'], [0, 'Off']]),
-      choice('explain', 'Teach it back', 'You explain a block in your own words.', [[5, 'Every 5th'], [10, 'Every 10th'], [0, 'Off']]),
+      choice('review', 'Repetition of a finished block', 'After 3 days, then 6, 12, 24 and 30. Never in the middle of a story.', [[3, 'Every 3rd'], [5, 'Every 5th'], [0, 'Off']]),
+      choice('explain', 'Explain it in your own words', 'Two sentences about a block you finished.', [[5, 'Every 5th'], [10, 'Every 10th'], [0, 'Off']]),
       choice('oral', 'Oral exam question', settings.apiKey ? 'For subjects with an oral exam.' : 'For subjects with an oral exam. Needs a Claude API key in Settings.', [[8, 'Every 8th'], [16, 'Every 16th'], [0, 'Off']]),
       usual);
   }
 
   paintTop(); paintOrder(); paintRepeat();
-  await paintComing();
+  if (next.open) await paintComing();
 }

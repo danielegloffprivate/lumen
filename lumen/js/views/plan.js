@@ -1,19 +1,19 @@
-// Study plan: how much per day/week so all blocks are done `bufferDays` before each exam.
-import { h, topbar, bar, toast } from '../core/ui.js';
-import { progressMap, getActivity } from '../core/store.js';
+// Study plan: what today asks for, whether that is enough for the exam, and what you can change about it.
+// The number for today is the one Home and the Mega Story show; how it comes about is folded away below.
+import { h, topbar, bar, toast, panel } from '../core/ui.js';
+import { icon } from '../core/icons.js';
+import { progressMap, getActivity, dayKey } from '../core/store.js';
 import { loadMatura } from '../matura/model.js';
 import { computePlan, setPlanSettings, fmtMin, DEFAULT_LZ_MIN } from '../matura/plan.js';
+import { episodeToday } from '../matura/mega.js';
 import { render } from '../core/router.js';
+import { dayLeft, dayLine, legBar, plural } from './mega-parts.js';
 
-const PACE = {
-  start: { label: 'Getting started', cls: 'accent' },
-  'on-track': { label: 'On track', cls: 'good' },
-  'slightly-behind': { label: 'A bit behind', cls: 'warn' },
-  behind: { label: 'Behind', cls: 'warn' },
-  overdue: { label: 'Deadline passed', cls: 'warn' },
-  done: { label: 'All done', cls: 'good' },
-};
-const fmtDate = (d) => d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
+const DAY = 864e5;
+const setup = (step = '') => `#/matura/setup?from=plan${step ? `&step=${step}` : ''}`;
+const longDate = (d) => d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
+const shortDate = (d) => d.toLocaleDateString(undefined, { day: 'numeric', month: 'long' });
+const german = (text) => h('span', { lang: 'de' }, text);
 
 export default async function planView(root) {
   root.append(topbar('Study plan', { back: '#/matura' }));
@@ -21,99 +21,165 @@ export default async function planView(root) {
   const plan = await computePlan({ config, subjects, prog, activity });
 
   if (!plan.ready) {
+    const dates = plan.reason !== 'setup';
     root.append(h('div', { class: 'card stack' },
-      h('p', null, plan.reason === 'setup' ? 'Set up your Matura subjects first.' : 'Enter your exam date(s) first — the plan counts back from them.'),
-      h('a', { class: 'btn primary', href: '#/matura/setup' }, 'Open Matura setup')));
-    root.append(settingsCard(plan.settings));
+      h('h2', null, dates ? 'Your exam date is missing' : 'Choose your subjects first'),
+      h('p', { class: 'muted' }, dates ? 'Lumen counts back from it and tells you what is enough for each day. A rough date is fine.'
+        : 'Then Lumen knows what there is to learn.'),
+      h('a', { class: 'btn primary block', href: setup(dates ? 'dates' : '') }, dates ? 'Enter my exam date' : 'Choose subjects')));
     return;
   }
 
-  const { total, pace, parts, settings } = plan;
-  const p = PACE[pace.status] || PACE['on-track'];
-  const activeParts = parts.filter((x) => x.minutes > 0 || x.daysLeft > 0);
-  const lastDeadline = new Date(Math.max(...activeParts.map((x) => x.deadline)));
+  const ep = await episodeToday(plan);
+  const { total, settings } = plan;
+  const now = new Date();
+  const parts = plan.parts.filter((p) => plan.subjects.some((s) => s.part === p.part));
+  const past = parts.filter((p) => new Date(p.examDate).setHours(24) <= now && p.minutes > 0);
 
-  // Headline
-  root.append(h('div', { class: 'card hero stack fade-in' },
-    h('div', { class: 'row spread' }, h('div', { class: 'small muted' }, `Goal: every block done ${settings.bufferDays} days before the exam`), h('span', { class: `chip ${p.cls}` }, p.label)),
-    h('div', { class: 'stats' },
-      h('div', { class: 'stat' }, h('b', null, `≈ ${fmtMin(total.perDay)}`), h('span', null, `per study day (${settings.studyDays} days/week)`)),
-      h('div', { class: 'stat' }, h('b', null, `≈ ${fmtMin(total.perWeek)}`), h('span', null, 'per week')),
-      h('div', { class: 'stat' }, h('b', null, `≈ ${Math.max(0, total.blocksPerWeek).toFixed(1)}`), h('span', null, 'blocks per week'))),
-    h('div', { class: 'small' }, paceText(pace, total, lastDeadline)),
-    plan.overdue ? h('div', { class: 'feedback bad small' }, 'A deadline (exam date minus buffer) has already passed. Lower the buffer below, or focus on the subjects of the next exam.') : null));
+  root.append(todayCard(plan, ep, activity));
+  if (past.length) root.append(pastCard(past, parts));
+  root.append(...examPanels(plan, parts), choices(plan, ep, parts), howPanel(plan, ep, total), settingsPanel(settings));
+}
 
-  // Total work
-  root.append(h('section', null, h('div', { class: 'section-title' }, 'What’s left'),
-    h('div', { class: 'card small stack' },
-      h('div', null, h('b', null, `${total.blocksLeft} blocks`), ` to finish (≈ ${fmtMin(total.minutes - total.openMinutes)})`),
-      total.openLz ? h('div', null, h('b', null, `${total.openLz} Lernziele`), ` without blocks yet (≈ ${fmtMin(total.openMinutes)}) — switch on their ready-made blocks (or add material) in those subjects.`) : null,
-      h('div', { class: 'faint' }, `Estimated from what's in each block (reading, questions, exercises), weighted by its difficulty (1–5), plus time for reviews.${total.openLz > total.estimatedLz ? ` Lernziele without an estimate: ≈ ${DEFAULT_LZ_MIN} min.` : ''}`),
-      h('div', { class: 'faint' }, speedText(plan.speed)))));
+/* ---- Today ---- */
+function todayCard(plan, ep, activity) {
+  const left = dayLeft(ep);
+  return h('div', { class: 'card hero stack fade-in' },
+    h('h2', null, left > 0 ? 'Today' : 'Done for today'),
+    h('div', { class: 'day-status' }, dayLine(ep), legBar(ep)),
+    h('p', { class: 'plan-say' }, sentence(plan, ep, activity)),
+    left > 0 ? h('a', { class: 'btn primary block', href: '#/mega?go=1' }, ep.state === 'new' ? 'Start Mega Story' : 'Continue Mega Story') : null);
+}
 
-  // Per Teilprüfung
-  for (const part of activeParts) {
-    const subs = plan.subjects.filter((s) => s.part === part.part).sort((a, b) => b.urgency - a.urgency);
-    const sameDates = parts[0].examDate.getTime() === parts[1].examDate.getTime();
-    if (sameDates && part.part === 2 && activeParts.length === 2) continue; // one exam date: show one list
-    const list = sameDates ? plan.subjects.sort((a, b) => b.urgency - a.urgency) : subs;
-    root.append(h('section', null,
-      h('div', { class: 'section-title' }, sameDates ? 'All subjects' : `${part.part}. Teilprüfung`),
-      h('div', { class: 'card stack' },
-        h('div', { class: 'row spread small' },
-          h('span', null, `Exam ${fmtDate(part.examDate)}`),
-          h('span', { class: 'muted' }, `done by ${part.deadline.toLocaleDateString()}`)),
-        h('div', { class: 'small muted' }, part.daysLeft > 0
-          ? `${part.daysLeft} days left (${part.studyDaysLeft} study days) · ≈ ${fmtMin(sameDates ? total.perDay : part.perDay)} per study day`
-          : 'Deadline passed'),
-        ...list.map((s) => {
-          const perDay = s.minutes / Math.max(1, (sameDates ? parts[0] : part).studyDaysLeft);
-          const doneShare = s.st.total ? s.st.mastered / s.st.total : 0;
-          return h('a', { href: `#/subject/${s.subject.slot}`, style: { color: 'inherit', display: 'block', padding: '.55rem 0', borderTop: '1px solid var(--line)' } },
-            h('div', { class: 'row spread' },
-              h('span', null, `${s.subject.name}`),
-              h('span', { class: 'small muted' }, s.minutes ? `≈ ${fmtMin(perDay)}/day` : '✓ done')),
-            h('div', { class: 'small faint', style: { margin: '.2rem 0 .35rem' } },
-              s.minutes ? [s.blocksLeft ? `${s.blocksLeft} blocks left` : '', s.openLz ? `${s.openLz} Lernziele without blocks (≈ ${fmtMin(s.openMinutes)})` : '', speedChip(s.pace)].filter(Boolean).join(' · ') : 'All Lernziele mastered'),
-            bar(doneShare, doneShare >= 1 ? 'good' : ''));
-        }))));
+/** One calm sentence: is it enough, and if not, what gets you there. Never a verdict. */
+function sentence(plan, ep, activity) {
+  const { pace, total } = plan;
+  if (!total.minutes) return 'Every block is finished. The time until the exam is for trial exams and repetition.';
+  const day = fmtMin(ep.full);
+  const last = [...activity].reverse().find((a) => a.day !== dayKey())?.at; // the last study day before today
+  if (pace.status === 'start') {
+    return last && Date.now() - last > 2.5 * DAY ? `Good to have you back. The plan has already spread everything over the days you have: ${day} is enough for today.`
+      : `${day} is enough for today. After a few more study days you also see here how your pace fits.`;
   }
+  const done = pace.finishDate && plan.parts.some((p) => p.minutes > 0) ? Math.round((lastDeadline(plan) - pace.finishDate) / DAY) : -1;
+  if (done >= 0) return `Your pace fits: at the speed of the last 7 days you finish everything around ${longDate(pace.finishDate)}.`;
+  const more = Math.max(0, Math.round(plan.today.target * plan.settings.studyDays / 7 - pace.avgPerDay));
+  return more >= 5 ? `In the last 7 days you studied ${fmtMin(pace.avgPerDay)} a day on average. ${fmtMin(more)} more a day gets you there, or change the plan below.`
+    : 'You are close to what the plan needs. Keep going like this.';
+}
+const lastDeadline = (plan) => new Date(Math.max(...plan.parts.filter((p) => p.minutes > 0).map((p) => +p.deadline)));
 
-  root.append(settingsCard(settings));
+function pastCard(past, parts) {
+  const names = past.map((p) => `${p.part}. Teilprüfung`);
+  return h('div', { class: 'card stack' },
+    h('h2', null, past.length === parts.length ? 'Your exam date has passed' : [german(names[0]), ': this date has passed']),
+    h('p', { class: 'muted' }, 'If you take it again, enter the next date and the plan starts from there. If it is done, you can leave everything as it is.'),
+    h('a', { class: 'btn block', href: setup('dates') }, 'Enter the next date'));
+}
+
+/* ---- Each exam part with its subjects ---- */
+function examPanels(plan, parts) {
+  const same = parts.length === 2 && +parts[0].examDate === +parts[1].examDate;
+  return (same ? [parts[0]] : parts).map((part) => {
+    const list = plan.subjects.filter((s) => same || s.part === part.part).sort((a, b) => b.urgency - a.urgency);
+    const days = Math.round((new Date(part.examDate).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / DAY);
+    const spare = plan.settings.bufferDays;
+    const title = same ? 'Your exam' : h('span', null, part.part === 1 ? 'First part ' : 'Second part ', h('span', { class: 'muted plan-gloss' }, '(', german(`${part.part}. Teilprüfung`), ')'));
+    const el = panel(`plan-part-${part.part}`, '', { open: false, summary: ' ' },
+      h('p', { class: 'small muted' }, days <= 0 ? 'This date has passed.'
+        : part.daysLeft > 0 ? `All blocks done by ${shortDate(part.deadline)}. Then ${plural(spare, 'day')} just for trial exams and repetition.`
+          : `The last days before the exam: repetition and trial exams now help more than new blocks.`),
+      list.map((s) => subjectRow(s)));
+    el.querySelector('h2').replaceChildren(title);
+    el.querySelector('summary .small').textContent = `${longDate(part.examDate)}${days > 0 ? `, ${days === 1 ? 'tomorrow' : `${plural(days, 'day')} to use`}` : ''}`;
+    return el;
+  });
+}
+
+function subjectRow(s) {
+  const share = s.st.total ? s.st.mastered / s.st.total : 0;
+  const done = s.blocks.length - s.blocksLeft;
+  const perDay = s.minutes / Math.max(1, s.studyDays);
+  return h('a', { class: 'list-row plan-row', href: `#/subject/${s.subject.slot}` }, h('div', { class: 'grow' },
+    h('div', { class: 'row spread' }, h('b', { lang: 'de' }, s.subject.name),
+      h('span', { class: 'small muted num' }, !s.minutes ? 'done' : perDay >= 1 ? `about ${fmtMin(perDay)} a day` : 'under a minute a day')),
+    h('div', { class: 'small muted' }, [
+      s.blocks.length ? `${done} of ${plural(s.blocks.length, 'block')} done` : '',
+      s.openLz ? `${plural(s.openLz, 'learning goal')} without a block` : '',
+    ].filter(Boolean).join(' · ')),
+    bar(share, share >= 1 ? 'good' : '')), icon('next', 18));
+}
+
+/* ---- What makes the days shorter ---- */
+// Each choice with its effect in minutes a day, so the date becomes something to decide with.
+function choices(plan, ep, parts) {
+  const { settings } = plan;
+  const perDay = ({ bufferDays, studyDays }) => parts.reduce((sum, p) => {
+    const days = p.daysLeft + settings.bufferDays - bufferDays;
+    return days > 0 ? sum + p.minutes / Math.max(1, Math.round((days * studyDays) / 7)) : sum;
+  }, 0);
+  const usual = perDay(settings);
+  if (!usual || !plan.total.minutes) return '';
+  const base = ep.full;
+  const option = (label, patch) => {
+    const min = Math.ceil((base * perDay({ ...settings, ...patch })) / usual);
+    if (Math.abs(min - base) < 2) return null;
+    return h('button', { class: 'list-row plan-option', onclick: () => apply(patch, settings) },
+      h('span', { class: 'grow' }, h('b', null, label), h('span', { class: 'small muted num' }, `about ${fmtMin(min)} a day instead of ${fmtMin(base)}`)), icon('next', 18));
+  };
+  const { studyDays: d, bufferDays: b } = settings;
+  const list = [
+    d < 7 ? option(`Study ${d + 1} days a week`, { studyDays: d + 1 }) : null,
+    d > 3 ? option(`Study ${d - 1} days a week`, { studyDays: d - 1 }) : null,
+    b >= 5 ? option(`Finish ${plural(b - 5, 'day')} before the exam`, { bufferDays: b - 5 }) : null,
+  ].filter(Boolean);
+  return list.length ? panel('plan-choices', 'Change the days', { open: false, summary: 'Longer or shorter days, and what each choice means' }, list,
+    h('p', { class: 'small muted plan-note' }, 'A later exam date makes the days shorter too: ', h('a', { href: setup('dates') }, 'change the date'), '.')) : '';
+}
+
+async function apply(patch, before) {
+  await setPlanSettings({ ...before, ...patch });
+  toast('Plan updated', 'good', { label: 'Undo', onclick: async () => { await setPlanSettings(before); render(); } });
+  render();
+}
+
+/* ---- Where the number comes from ---- */
+function howPanel(plan, ep, total) {
+  const reserve = !ep.bonus && !ep.fresh;
+  return panel('plan-how', 'Where this number comes from', { open: false, summary: `${plural(total.blocksLeft, 'block')} left, spread over your study days` },
+    h('div', { class: 'stack small' },
+      h('p', null, h('b', { class: 'num' }, fmtMin(total.minutes - total.openMinutes)), ` for ${plural(total.blocksLeft, 'block')}, repetition included.`),
+      total.openLz ? h('p', null, h('b', { class: 'num' }, plural(total.openLz, 'learning goal')), ' (', german('Lernziele'),
+        ') have no block yet. Switch on the ready-made blocks or add material in those subjects.') : null,
+      reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter.`) : null,
+      h('p', { class: 'muted' }, 'The time of a block is estimated from what is in it (reading, questions, exercises) and its difficulty.',
+        total.openLz > total.estimatedLz ? ` A learning goal without an estimate counts as ${DEFAULT_LZ_MIN} min.` : ''),
+      h('p', { class: 'muted' }, speedText(plan.speed))));
 }
 
 // Your measured speed (estimate.js): updated once a day from the blocks you finished.
 function speedText(sp) {
-  if (!sp?.blocks) return 'Your speed: not measured yet — after your first finished blocks, Lumen compares your real time with the estimate every day and adjusts the plan.';
-  const f = sp.global;
-  return `Your speed (updated today, from ${sp.blocks} finished block${sp.blocks === 1 ? '' : 's'}): ${Math.abs(f - 1) < 0.05 ? 'about as estimated' : f > 1 ? `you take about ${Math.round((f - 1) * 100)} % longer than estimated` : `you're about ${Math.round((1 - f) * 100)} % faster than estimated`} — the plan already counts with that, per subject.`;
-}
-const speedChip = (f) => (f && Math.abs(f - 1) >= 0.1 ? `your speed ×${f.toFixed(1)}` : '');
-
-// Encouraging, concrete wording: a daily target to aim for, never a scary far-away date.
-function paceText(pace, total, deadline) {
-  const aim = `≈ ${fmtMin(total.perDay)} on study days`;
-  if (pace.status === 'done') return 'Every block is complete — use the time for Probeprüfungen and revision. ';
-  if (pace.status === 'start') return `Build the habit first: aim for ${aim}. The pace check starts after a few study days.`;
-  const early = pace.finishDate ? Math.round((deadline - pace.finishDate) / 864e5) : -1;
-  if (early >= 0) return `Last 7 days: ≈ ${fmtMin(pace.avgPerDay)} per day. At this pace you’re done on ${fmtDate(pace.finishDate)} — ${early ? `${early} days before your goal` : 'right on your goal'} ✓`;
-  return `Last 7 days: ≈ ${fmtMin(pace.avgPerDay)} per day. Aim for ${aim} to get there in time — the home screen shows exactly what to do today.`;
+  if (!sp?.blocks) return 'After your first finished blocks, Lumen compares your real time with the estimate and adjusts the plan to you.';
+  const f = sp.global, pct = Math.round(Math.abs(f - 1) * 100);
+  const how = pct < 5 ? 'you need about as long as estimated' : f > 1 ? `you take about ${pct} % more time than estimated` : `you need about ${pct} % less time than estimated`;
+  return `Measured on ${plural(sp.blocks, 'finished block')}: ${how}. The plan already counts with your own speed.`;
 }
 
-function settingsCard(s) {
-  const buffer = h('input', { class: 'input', type: 'number', min: 0, max: 60, value: s.bufferDays, style: { width: '6rem' } });
-  const days = h('select', { class: 'input', style: { width: '9rem' } }, [3, 4, 5, 6, 7].map((n) => h('option', { value: n, selected: n === s.studyDays }, `${n} days`)));
-  const save = async () => {
-    const b = Math.min(60, Math.max(0, parseInt(buffer.value, 10) || 0));
-    await setPlanSettings({ bufferDays: b, studyDays: +days.value });
-    toast('Plan updated', 'good');
-    render();
-  };
-  buffer.addEventListener('change', save);
-  days.addEventListener('change', save);
-  return h('section', null, h('div', { class: 'section-title' }, 'Plan settings'),
-    h('div', { class: 'card stack' },
-      h('div', { class: 'row spread' }, h('label', null, 'Finish all blocks … days before the exam'), buffer),
-      h('div', { class: 'row spread' }, h('label', null, 'Study days per week'), days),
-      h('div', { class: 'small faint' }, 'The remaining days before the exam are for revision and Probeprüfungen. Exam dates: ', h('a', { href: '#/matura/setup' }, 'Matura setup'), '.')));
+/* ---- Settings ---- */
+function settingsPanel(s) {
+  const error = h('p', { class: 'small plan-warn', id: 'plan-buffer-error', role: 'alert' });
+  const buffer = h('input', { class: 'input', id: 'plan-buffer', type: 'number', inputmode: 'numeric', min: 0, max: 60, value: s.bufferDays, 'aria-describedby': 'plan-buffer-error' });
+  const days = h('select', { class: 'input', id: 'plan-days' }, [3, 4, 5, 6, 7].map((n) => h('option', { value: n, selected: n === s.studyDays }, `${n} days`)));
+  buffer.addEventListener('change', () => {
+    const n = Number(buffer.value);
+    const bad = buffer.value === '' || !Number.isInteger(n) || n < 0 || n > 60;
+    error.textContent = bad ? 'Enter a whole number of days from 0 to 60.' : '';
+    buffer.setAttribute('aria-invalid', String(bad));
+    if (!bad) apply({ bufferDays: n }, s);
+  });
+  days.addEventListener('change', () => apply({ studyDays: +days.value }, s));
+  return panel('plan-settings', 'Plan settings', { open: false, summary: `${s.studyDays} days a week, done ${plural(s.bufferDays, 'day')} before the exam` },
+    h('div', { class: 'plan-set' }, h('label', { for: 'plan-days' }, 'Study days per week'), days,
+      h('label', { for: 'plan-buffer' }, 'Days to spare before the exam'), buffer), error,
+    h('p', { class: 'small muted plan-note' }, 'The spare days are for trial exams and repetition. ', h('a', { href: setup('dates') }, 'Change the exam dates'), '.'));
 }

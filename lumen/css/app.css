@@ -668,7 +668,7 @@ body::before {
 .mega-btn.done { background: var(--card); color: var(--text); }
 .mega-btn.done b { font-size: var(--t-l); }
 .day-status { margin-top: var(--s4); }
-.day-line { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s3); flex-wrap: wrap; margin: 0; color: var(--muted); }
+.day-line { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s1) var(--s3); flex-wrap: wrap; margin: 0; color: var(--muted); }
 .day-line b { color: var(--text); font-size: var(--t-l); font-weight: var(--w-strong); }
 .day-status > .small { margin: var(--s2) 0 0; }
 .legs { display: flex; gap: 4px; margin-top: var(--s2); }
@@ -718,6 +718,21 @@ body::before {
 .round-intro { margin: 0; }
 .round-context { margin-bottom: var(--s4); }
 @media (orientation: landscape) and (max-height: 520px) { .mega-stage { padding-top: 0; } }
+
+/* Edit Mega Story and the study plan */
+.card + .panel { margin-top: var(--s4); }
+.plan-note { margin: var(--s4) 0 0; }
+.plan-more { margin-top: var(--s4); }
+.plan-more[hidden], .mega-stage [hidden] { display: none; }
+.plan-say { margin: var(--s4) 0; }
+.plan-gloss { font-weight: var(--w-normal); font-size: var(--t-m); }
+.plan-row .grow > .small { margin-top: var(--s1); }
+.plan-row b { min-width: 0; overflow-wrap: anywhere; }
+.plan-option { width: 100%; border-width: 0 0 1px; background: none; text-align: left; cursor: pointer; }
+.plan-option .grow > * { display: block; }
+.plan-set { display: grid; grid-template-columns: minmax(0, 1fr) 7.5rem; gap: var(--s3) var(--s4); align-items: center; }
+.plan-set .input { width: 100%; min-height: 44px; }
+.plan-warn:empty { display: none; }
 /* ===== end: mega ===== */
 
 
