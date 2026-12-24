@@ -1,19 +1,24 @@
-// Add material: pick a source plugin, generate with Claude — or import a pack (free route).
+// Add material: pick one or more sources, then let Claude make blocks from them, with an API key or in a free chat.
+// Everything entered is kept as a draft until the blocks are saved, so no error, "back" or closed app loses it.
 import { icon } from '../core/icons.js';
-import { h, topbar, bar, toast, copyButton } from '../core/ui.js';
+import { h, topbar, bar, toast, copyButton, field, fold } from '../core/ui.js';
 import { listSources } from '../core/registry.js';
 import { getSettings, setSettings, saveTopic, progressMap, getActivity } from '../core/store.js';
+import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
 import { db } from '../core/db.js';
 import { computePlan, fmtMin, mergeLzEstimates } from '../matura/plan.js';
 import { packToTopic } from '../core/schema.js';
 import { buildTopic } from '../ai/pipeline.js';
-import { fetchUrlText } from '../ai/claude.js';
+import { fetchUrlText, friendlyError } from '../ai/claude.js';
 import { GRANULARITY, manualPrompt } from '../ai/prompts.js';
-import { go, query } from '../core/router.js';
+import { withFileData, readReply } from '../sources/index.js';
+import { go, query, render } from '../core/router.js';
 import { loadMatura } from '../matura/model.js';
 import { lernzieleFor } from '../data/matura.js';
 
 let running = null; // survives navigation so a long generation isn't lost
+const ICON = { pdf: 'file', image: 'file', url: 'link', text: 'text' };
+const CHAT = 'chat'; // the tab for the free way
 
 /** Minutes per study day the plan currently asks for (null if no plan yet). */
 async function dailyEffort() {
@@ -33,100 +38,134 @@ async function subjectFromQuery() {
   return { ...s, lernziele: (await lernzieleFor(s)).lernziele };
 }
 
+/** What is half-finished on this page: `typed` changes with every key, `files` only when a source comes or goes. */
+async function openDraft(place) {
+  const names = { typed: `add:${place}`, files: `add-files:${place}` };
+  const typed = { tab: null, url: '', text: null, focus: '', reply: '', ...(await loadDraft(names.typed)) };
+  const files = { sources: [], file: null, ...(await loadDraft(names.files)) };
+  let timer = 0;
+  const flush = () => { clearTimeout(timer); timer = 0; return saveDraft(names.typed, typed); };
+  // Kept in memory always; without storage it still works until the page is closed.
+  return {
+    typed, files,
+    save() { clearTimeout(timer); timer = setTimeout(() => flush().catch(() => {}), 400); },
+    flush: () => (timer ? flush().catch(() => {}) : null),
+    saveFiles: () => saveDraft(names.files, files).catch(() => toast('This file could not be kept for later. The storage of this device may be full.', 'bad')),
+    async clear() { clearTimeout(timer); timer = 0; await Promise.all([clearDraft(names.typed), clearDraft(names.files)]); },
+  };
+}
+
 export default async function addView(root) {
   const subject = await subjectFromQuery();
-  root.append(topbar(subject ? `Add sources · ${subject.name}` : 'Add material', { back: subject ? `#/subject/${subject.slot}` : '#/' }));
+  root.append(topbar(subject ? ['Add material: ', h('span', { lang: 'de' }, subject.name)] : 'Add material', { back: subject ? `#/subject/${subject.slot}` : '#/knowledge' }));
   if (running) return showRunning(root);
 
-  const settings = await getSettings();
-  const tabs = [...listSources().map((s) => ({ id: s.id, label: s.label })), { id: 'import', label: 'Import pack' }];
-  let current = tabs[0].id;
-  let source = null;     // the source currently being entered in the panel
-  const added = [];      // sources already added to this topic
-  let nextId = 1;
+  const [settings, draft] = await Promise.all([getSettings(), openDraft(subject?.slot || 'free')]);
+  const { typed, files } = draft;
+  const tabs = [...listSources().map((s) => ({ id: s.id, label: s.label })), { id: CHAT, label: 'Free chat' }];
+  let current = null;
+  let source = null; // the source in the open tab, not yet in the list
 
-  const seg = h('div', { class: 'seg' });
-  const panel = h('div', { style: { marginTop: '1rem' } });
+  const seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'How to add material' });
+  const panel = h('div', { class: 'add-panel' });
   const list = h('div', { class: 'stack' });
-  const addBtn = h('button', { class: 'btn block', disabled: true, style: { marginTop: '.75rem' } }, 'Add another source');
-  const sourcesBox = h('div', null, list, addBtn);
-  const options = h('div', { class: 'stack', style: { marginTop: '1.25rem' } });
-  const go_ = h('button', { class: 'btn primary block', disabled: true, style: { marginTop: '1.25rem' } }, 'Generate learning blocks');
+  const more = h('button', { class: 'btn ghost block', hidden: true, onclick: () => { take(); select(current); } }, icon('plus', 18), 'Add another source to this topic');
+  const makeBtn = h('button', { class: 'btn primary block' });
+  const say = h('p', { class: 'say-error', role: 'alert' });
 
-  const ICON = { pdf: 'file', url: 'link', text: 'text' };
-  const refresh = () => {
-    list.replaceChildren(...(added.length ? [
-      h('div', { class: 'section-title', style: { margin: '1.25rem 0 0' } }, `Sources in this topic (${added.length})`),
-      ...added.map((src, i) => h('div', { class: 'card fade-in', style: { padding: '.7rem .9rem' } },
-        h('div', { class: 'row' },
-          h('span', { class: 'chip accent' }, i + 1),
-          h('span', { class: 'faint' }, icon(ICON[src.kind] || 'file', 18)),
-          h('div', { class: 'grow small', style: { overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, src.name),
-          h('button', { class: 'iconbtn', style: { width: '32px', height: '32px' }, 'aria-label': `Remove ${src.name}`, onclick: () => { added.splice(i, 1); refresh(); } }, icon('close', 20))))),
+  const size = h('select', { class: 'input' }, Object.entries(GRANULARITY).map(([k, v]) =>
+    h('option', { value: k, selected: k === (typed.granularity || settings.granularity) }, `${v.label} (about ${v.minutes} min each)`)));
+  size.addEventListener('change', () => { typed.granularity = size.value; draft.save(); });
+  const focus = h('input', { class: 'input', value: typed.focus, autocomplete: 'off' });
+  focus.addEventListener('input', () => { typed.focus = focus.value; draft.save(); });
+
+  const make = h('div', { class: 'stack' }, list, more, settings.apiKey ? [makeBtn, say] : withoutKey());
+  const options = fold('Options', { open: !!typed.focus }, h('div', { class: 'stack' },
+    field('Size of the blocks', size), field('Focus (optional)', focus, { hint: 'For example: only chapters 3 to 5' })));
+
+  function withoutKey() {
+    return h('div', { class: 'card stack' }, h('h2', null, 'Claude makes the blocks'),
+      h('p', { class: 'small muted' }, 'The free way takes a claude.ai chat and some copying. With an API key it runs by itself and costs a little. What you entered here stays.'),
+      h('div', { class: 'btn-row' },
+        h('button', { class: 'btn primary', onclick: () => { take(); select(CHAT); } }, 'Use a free chat'),
+        h('a', { class: 'btn', href: '#/settings', onclick: draft.flush }, 'Add an API key')));
+  }
+
+  const paint = () => {
+    list.replaceChildren(...(files.sources.length ? [
+      h('h2', null, 'In this topic'),
+      ...files.sources.map((src, i) => h('div', { class: 'card row source-row' }, h('span', { class: 'faint' }, icon(ICON[src.kind] || 'file', 18)),
+        h('div', { class: 'grow' }, src.name),
+        h('button', { class: 'iconbtn', 'aria-label': `Remove ${src.name}`, onclick: () => { files.sources.splice(i, 1); draft.saveFiles(); paint(); } }, icon('close', 20)))),
     ] : []));
-    addBtn.disabled = !source;
-    addBtn.textContent = added.length ? 'Add this source too' : 'Add this source, then add more';
-    const total = added.length + (source ? 1 : 0);
-    go_.disabled = total === 0;
-    go_.textContent = total > 1 ? `Generate from ${total} sources` : 'Generate learning blocks';
+    more.hidden = !source;
+    const total = files.sources.length + (source ? 1 : 0);
+    makeBtn.disabled = !total;
+    makeBtn.textContent = total > 1 ? `Make blocks from ${total} sources` : 'Make blocks';
   };
-  const takePending = () => {
+  /** The source in the open tab moves into the list, and its tab is empty again. */
+  function take() {
     if (!source) return;
-    added.push({ ...source, id: `s${nextId++}` });
-    select(current); // fresh, empty input for the next source
-  };
-  addBtn.addEventListener('click', takePending);
-
-  const sizeSel = h('select', { class: 'input' }, Object.entries(GRANULARITY).map(([k, v]) => h('option', { value: k, selected: k === settings.granularity }, `${v.label} (~${v.minutes} min each)`)));
-  const focus = h('input', { class: 'input', placeholder: 'Optional — e.g. “only chapters 3–5” or “exam focuses on dates”' });
-  options.append(
-    h('div', { class: 'field' }, h('label', null, 'Block size'), sizeSel),
-    h('div', { class: 'field' }, h('label', null, 'Focus'), focus),
-    settings.apiKey ? null : h('div', { class: 'card small' }, 'Generating uses your Anthropic API key — add it in ', h('a', { href: '#/settings' }, 'Settings'), '. No key? Use ', h('a', { href: '#', onclick: (e) => { e.preventDefault(); select('import'); } }, 'Import pack'), ' with a free Claude chat instead.'));
+    files.sources.push({ ...source, id: `s${1 + Math.max(0, ...files.sources.map((s) => +s.id.slice(1) || 0))}` });
+    if (current === 'file') files.file = null; else typed[current] = current === 'url' ? '' : null;
+    source = null;
+    draft.saveFiles(); draft.save();
+  }
 
   function select(id) {
     current = id; source = null;
-    seg.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.id === id));
+    typed.tab = id; draft.save();
+    seg.querySelectorAll('button').forEach((b) => { b.classList.toggle('on', b.dataset.id === id); b.setAttribute('aria-pressed', String(b.dataset.id === id)); });
     panel.replaceChildren();
-    const isImport = id === 'import';
-    [options, go_, sourcesBox].forEach((el) => el.classList.toggle('hidden', isImport));
-    if (isImport) { renderImport(panel, sizeSel.value, subject); return; }
-    listSources().find((s) => s.id === id).render(panel, (src) => { source = src; refresh(); });
-    refresh();
+    say.textContent = '';
+    [make, options].forEach((el) => el.classList.toggle('hidden', id === CHAT));
+    if (id === CHAT) return renderChat(panel, { subject, draft, size, settings });
+    listSources().find((s) => s.id === id).render(panel, (src) => {
+      source = src;
+      if (id === 'file' && files.file !== src) { files.file = src; draft.saveFiles(); }
+      paint();
+    }, { value: id === 'file' ? files.file : typed[id], onInput: (v) => { typed[id] = v; draft.save(); } });
+    paint();
   }
   tabs.forEach((t) => seg.append(h('button', { 'data-id': t.id, onclick: () => select(t.id) }, t.label)));
 
-  go_.addEventListener('click', async () => {
-    if (source) takePending(); // whatever is still in the input counts too
-    if (!added.length) return;
-    await setSettings({ granularity: sizeSel.value });
-    start(root, added.splice(0), { granularity: sizeSel.value, focus: focus.value.trim(), subject });
+  makeBtn.addEventListener('click', async () => {
+    say.textContent = '';
+    if (!navigator.onLine) { say.textContent = 'You are offline. Everything stays here until you are connected.'; return; }
+    take();
+    if (!files.sources.length) return;
+    await setSettings({ granularity: size.value });
+    await draft.flush();
+    start([...files.sources], { granularity: size.value, focus: focus.value.trim(), subject }, draft);
+    render();
+    window.scrollTo(0, 0);
   });
 
-  root.append(
-    h('p', { class: 'small muted', style: { margin: '-.5rem 0 1rem' } }, subject
-      ? `Add your material for ${subject.name} — textbook chapters, scripts, documentaries, articles. Lumen builds learning blocks aimed at the ${subject.lernziele.length} official Lernziele and records which ones each block teaches.`
-      : 'Add one or more sources — e.g. a book chapter, a documentary transcript and an article on the same subject. They become one topic, and each block links to the sources it draws on.'),
-    seg, panel, sourcesBox, options, go_);
-  select(current);
+  root.append(h('p', { class: 'small muted' }, subject
+    ? `Lumen makes blocks from your chapters, scripts or articles, aimed at the ${subject.lernziele.length} official Lernziele.`
+    : 'A chapter, a transcript, an article: Lumen makes one topic from it.'),
+  seg, panel, make, options);
+  select(tabs.some((t) => t.id === typed.tab) ? typed.tab : tabs[0].id);
+  return draft.flush;
 }
 
-function start(root, sources, opts) {
+/* ---------------- making the blocks ---------------- */
+function start(sources, opts, draft) {
   const ctrl = new AbortController();
-  running = { log: [], progress: 0, done: null, error: null, ctrl, listeners: new Set() };
-  const emit = () => running?.listeners.forEach((fn) => fn());
-  const step = (m) => { running.log.push(m); emit(); };
+  const job = { now: 'Starting…', log: [], progress: 0, done: null, error: null, ctrl, listeners: new Set(), again: () => start(sources, opts, draft) };
+  running = job;
+  const emit = () => job.listeners.forEach((fn) => fn());
+  const step = (m) => { job.now = m.replace(/^\s*[↳✓✗]\s*/, ''); job.log.push(m.trim()); emit(); };
 
   (async () => {
     try {
       const ready = [];
       for (const s of sources) {
-        let src = s;
+        let src = await withFileData(s);
         if (src.needsFetch) {
-          step(`Fetching ${src.url}…`);
+          step(`Reading ${src.url}…`);
           const page = await fetchUrlText(src.url, { signal: ctrl.signal, onStep: step });
           src = { id: s.id, kind: 'url', name: page.title || src.url, url: src.url, text: page.text };
-          step(`Got ${page.text.split(/\s+/).length.toLocaleString()} words from “${src.name}”.`);
         }
         if (src.text && !src.blob && !src.url) src.blob = new Blob([src.text], { type: 'text/plain' });
         ready.push(src);
@@ -134,97 +173,125 @@ function start(root, sources, opts) {
       const before = await dailyEffort();
       const { topic, blocks, media, lernzielEstimates, failed } = await buildTopic(ready, {
         ...opts, signal: ctrl.signal, onStep: step,
-        onProgress: (p) => { running.progress = p; emit(); },
+        onProgress: (p) => { job.progress = p; emit(); },
       });
       // Keep the original files on the device so every source opens offline.
       const files = ready.filter((s) => s.blob && !s.url).map((s) => ({ sourceId: s.id, blob: s.blob, name: s.name, type: s.blob.type || (s.pdfBase64 ? 'application/pdf' : 'text/plain') }));
       topic.sources.forEach((ts) => { ts.hasFile = files.some((f) => f.sourceId === ts.id); });
       if (media.length) await db.putMany('media', media);
       await saveTopic(topic, blocks, files);
+      await draft.clear(); // only now: until here "back" brings everything back
       if (opts.subject) await mergeLzEstimates(opts.subject.slot, lernzielEstimates);
       const after = await dailyEffort();
-      running.done = { topic, failed, effort: before != null && after != null ? { before, after } : null, figures: media.length };
-      step(`Done — ${blocks.length} blocks${media.length ? ` and ${media.length} figures` : ''} saved. They now work offline.`);
+      job.done = { topic, failed, blocks: blocks.length, figures: media.length, effort: before != null && after != null ? { before, after } : null };
     } catch (e) {
-      running.error = ctrl.signal.aborted ? 'Cancelled.' : e.message;
+      job.error = ctrl.signal.aborted ? 'You stopped it.' : friendlyError(e).message;
     }
     emit();
   })();
-  showRunning(root);
 }
 
 function showRunning(root) {
   const r = running;
+  const leave = () => { running = null; };
+  const title = h('h2');
+  const now = h('p', { class: 'small muted', role: 'status' });
+  const meter = h('div', { role: 'progressbar', 'aria-label': 'Making the blocks', 'aria-valuemin': 0, 'aria-valuemax': 100 });
   const log = h('div', { class: 'log' });
-  const status = h('div', { class: 'row' });
-  const prog = h('div');
+  const details = fold('Details', {}, log);
   const actions = h('div', { class: 'stack' });
-  const card = h('div', { class: 'card stack fade-in' }, status, prog, log, actions);
-  root.append(card);
+  root.append(h('div', { class: 'card stack' }, title, meter, now, actions), details);
 
+  let state = null;
   const paint = () => {
     if (!root.isConnected) { r.listeners.delete(paint); return; }
-    prog.replaceChildren(bar(r.progress));
+    meter.replaceChildren(bar(r.progress));
+    meter.setAttribute('aria-valuenow', String(Math.round(r.progress * 100)));
     log.replaceChildren(...r.log.map((m) => h('div', null, m)));
     log.scrollTop = log.scrollHeight;
+    const next = r.done ? 'done' : r.error ? 'error' : 'busy';
+    if (next === 'busy') now.textContent = r.now;
+    if (next === state) return; // the buttons stay the same while only the text moves
+    state = next;
+    meter.hidden = next !== 'busy';
     if (r.done) {
-      status.replaceChildren(h('span', { style: { color: 'var(--good)' } }, icon('check')), h('h2', null, r.done.topic.title));
-      const ef = r.done.effort;
+      const { topic, failed, blocks, figures, effort } = r.done;
+      const change = effort ? Math.round(effort.after) - Math.round(effort.before) : 0;
+      title.replaceChildren(topic.title);
+      now.textContent = `${blocks} block${blocks === 1 ? '' : 's'}${figures ? ` and ${figures} picture${figures === 1 ? '' : 's'}` : ''} saved. They work offline.`;
       actions.replaceChildren(...[
-        ef ? h('div', { class: 'card hero stack' },
-          h('div', { class: 'section-title', style: { margin: 0 } }, 'Your study plan was updated'),
-          h('div', { style: { fontSize: '1.25rem', fontWeight: 700 } }, `${fmtMin(ef.before)} → ${fmtMin(ef.after)} per study day`),
-          h('div', { class: 'small muted' }, Math.round(ef.after) > Math.round(ef.before)
-            ? 'This material turned out to be more (or harder) than the rough estimate — the plan now counts it with its real difficulty and size.'
-            : Math.round(ef.after) < Math.round(ef.before) ? 'Less than estimated — your daily load went down.' : 'About what the plan expected.'),
-          h('a', { class: 'small', href: '#/plan', onclick: () => { running = null; } }, 'See the full plan')) : null,
-        r.done.failed.length ? h('div', { class: 'small', style: { color: 'var(--warn)' } }, `${r.done.failed.length} block(s) failed and were skipped.`) : null,
-        h('button', { class: 'btn primary block', onclick: () => { running = null; go(r.done.topic.subjectId ? `/subject/${r.done.topic.subjectId}` : `/topic/${r.done.topic.id}`); } }, r.done.topic.subjectId ? 'Back to subject' : 'Open topic'),
+        failed.length ? h('p', { class: 'small' }, `${failed.length === 1 ? 'One block' : `${failed.length} blocks`} could not be made: ${failed.join(', ')}.`) : null,
+        change ? h('p', { class: 'small muted' }, `Your study plan counts the new topic: ${fmtMin(effort.after)} per study day (${fmtMin(effort.before)} before). `, h('a', { href: '#/plan', onclick: leave }, 'Study plan')) : null,
+        h('button', { class: 'btn primary block', onclick: () => { leave(); go(`/topic/${topic.id}`); } }, 'Open the topic'),
+        topic.subjectId ? h('button', { class: 'btn ghost block', onclick: () => { leave(); go(`/subject/${topic.subjectId}`); } }, 'Back to the subject') : null,
       ].filter(Boolean));
     } else if (r.error) {
-      status.replaceChildren(h('span', { style: { color: 'var(--bad)' } }, icon('alert')), h('h2', null, 'Generation stopped'));
-      actions.replaceChildren(h('div', { class: 'feedback bad' }, r.error), h('button', { class: 'btn block', onclick: () => { running = null; go(`/add?t=${Date.now()}`); } }, 'Back'));
+      title.textContent = 'No blocks were made';
+      now.textContent = 'Your material is still here.';
+      actions.replaceChildren(h('p', { class: 'say-error', role: 'alert' }, r.error),
+        h('button', { class: 'btn primary block', onclick: () => { r.again(); render(); } }, 'Try again'),
+        h('button', { class: 'btn block', onclick: () => { leave(); render(); } }, 'Back to my material'));
     } else {
-      status.replaceChildren(h('div', { class: 'spinner' }), h('div', null, h('h2', null, 'Building your learning blocks'), h('div', { class: 'small muted' }, 'A book can take several minutes. You can leave this screen — it keeps running while the app is open.')));
-      actions.replaceChildren(h('button', { class: 'btn ghost danger block', onclick: () => r.ctrl.abort() }, 'Cancel'));
+      title.textContent = 'Making your blocks';
+      actions.replaceChildren(h('p', { class: 'small muted' }, 'A chapter takes a few minutes, a book longer. You can use Lumen meanwhile, but keep it open.'),
+        h('button', { class: 'btn ghost block', onclick: () => r.ctrl.abort() }, 'Stop'));
     }
   };
   r.listeners.add(paint);
   paint();
 }
 
-function renderImport(panel, granularity, subject) {
-  const area = h('textarea', { class: 'input', placeholder: 'Paste the JSON pack here…' });
-  const fileIn = h('input', { type: 'file', accept: '.json,application/json', class: 'hidden' });
-  fileIn.addEventListener('change', async () => { area.value = await fileIn.files[0].text(); });
+/* ---------------- the free way ---------------- */
+function renderChat(panel, { subject, draft, size }) {
+  const { typed, files } = draft;
+  // What was already entered goes along: texts and links in the prompt, files have to be attached in the chat.
+  const texts = [...files.sources, typed.text?.text?.trim() ? { kind: 'text', name: typed.text.title || 'Pasted text', text: typed.text.text } : null].filter((s) => s?.text);
+  const links = [...files.sources.filter((s) => s.url).map((s) => s.url), typed.url?.trim()].filter(Boolean);
+  const attach = [...files.sources, files.file].filter((s) => s?.blob && !s.text).map((s) => s.name);
+  const prompt = () => [
+    manualPrompt(size.value, subject),
+    typed.focus?.trim() ? `Focus: ${typed.focus.trim()}` : '',
+    ...links.map((u) => `Read this page: ${u}`),
+    ...texts.map((s) => `--- ${s.name} ---\n${s.text}`),
+  ].filter(Boolean).join('\n\n');
+  const along = [texts.length ? 'your text' : '', links.length ? `your link${links.length > 1 ? 's' : ''}` : ''].filter(Boolean).join(' and ');
 
-  const doImport = async () => {
+  const area = h('textarea', { class: 'input', placeholder: 'Paste the whole reply here' });
+  area.value = typed.reply;
+  area.addEventListener('input', () => { typed.reply = area.value; draft.save(); });
+  const box = field('Claude’s reply', area);
+  const file = h('input', { type: 'file', accept: '.json,application/json', class: 'hidden', 'aria-label': 'Topic file' });
+  file.addEventListener('change', async () => {
+    if (!file.files[0]) return;
+    area.value = await file.files[0].text();
+    typed.reply = area.value; draft.save();
+    add();
+  });
+
+  async function add() {
     try {
-      const raw = area.value.trim().replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '');
-      const { topic, blocks } = packToTopic(JSON.parse(raw));
+      const { topic, blocks } = packToTopic(readReply(area.value));
       if (subject) {
         topic.subjectId = subject.slot;
         const known = new Set(subject.lernziele.map((x) => x.id));
         blocks.forEach((b) => { b.lernziele = b.lernziele.filter((x) => known.has(x)); });
       }
       await saveTopic(topic, blocks);
-      toast(`Imported ${blocks.length} blocks`, 'good');
+      await draft.clear();
+      toast(`“${topic.title}” added with ${blocks.length} block${blocks.length === 1 ? '' : 's'}`, 'good');
       go(`/topic/${topic.id}`);
-    } catch (e) { toast(e instanceof SyntaxError ? 'That is not valid JSON — copy the whole code block.' : e.message, 'bad'); }
-  };
+    } catch (e) { box.error(friendlyError(e).message); }
+  }
 
   panel.append(h('div', { class: 'stack' },
-    h('details', { class: 'card' },
-      h('summary', null, 'No API key? Use a Claude chat (free)'),
-      h('ol', { class: 'small muted', style: { paddingLeft: '1.2rem', margin: 0 } },
-        h('li', null, 'Copy the prompt below.'),
-        h('li', null, 'Open a chat at claude.ai, paste it, then attach or paste your material — several sources are fine.'),
-        h('li', null, 'Copy the JSON Claude replies with and paste it here.')),
-      h('div', { style: { marginTop: '.8rem' } }, copyButton('Copy prompt', () => manualPrompt(granularity, subject), 'Prompt copied')),
-      h('div', { class: 'small faint', style: { marginTop: '.5rem' } }, 'Tip: for a whole book, do one chapter per chat and import each as its own pack.')),
-    area,
-    h('div', { class: 'btn-row' },
-      h('button', { class: 'btn', onclick: () => fileIn.click() }, 'Open .json file'),
-      h('button', { class: 'btn primary', onclick: doImport }, 'Import')),
-    fileIn));
+    h('ol', { class: 'plain-steps' },
+      h('li', null, along ? `Copy the prompt. It already contains ${along}.` : 'Copy the prompt.'),
+      h('li', null, 'Paste it into a new chat on claude.ai', attach.length ? ` and attach ${attach.join(', ')}.` : along ? '.' : ' and add your material there: a file, a photo or text.'),
+      h('li', null, 'Copy the whole reply and paste it here.')),
+    h('div', { class: 'btn-row' }, copyButton('Copy prompt', prompt, 'Prompt copied'),
+      h('a', { class: 'btn', href: 'https://claude.ai/new', target: '_blank', rel: 'noopener' }, 'Open claude.ai')),
+    box,
+    h('button', { class: 'btn primary block', onclick: add }, 'Make the topic'),
+    h('p', { class: 'small muted' }, 'For a book, use one chapter per chat.'),
+    h('button', { class: 'btn ghost block', onclick: () => file.click() }, 'Open a saved topic file (.json)'), file));
 }
