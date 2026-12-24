@@ -25,6 +25,7 @@ for (const id in bank) if (bank[id].length > +most) { const step = bank[id].leng
     await p.goto(`${base}/blank.html`); return p;
   };
   const load = async ([id, list]) => {
+    await (await import('/js/math/render.js')).mathReady?.(); // formulas appear at once
     window.def = (await import(`/js/games/hands/${id}.js`)).default; window.kit = await import('/js/games/hands/kit.js'); window.gens = list;
     const out = []; for (const { k, i, t } of list) { try { (def.verify(structuredClone(t)) || []).forEach((e) => out.push(`${k} #${i}: ${e}`)); } catch (e) { out.push(`${k} #${i}: verify threw ${e.message}`); } }
     return out;

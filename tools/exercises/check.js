@@ -25,6 +25,7 @@ const [, , which = 'all', per = '60', shots] = process.argv;
     await p.goto(`${base}/blank.html`); return p;
   };
   const load = async ([id, per]) => {
+      await (await import('/js/math/render.js')).mathReady?.(); // formulas appear at once
       const def = (await import(`/js/games/maths/${id}.js`)).default; const out = [], blocks = Object.keys(def.bank); window.def = def; window.kit = await import('/js/games/maths/kit.js');
       window.gens = []; for (const k of blocks) def.bank[k].forEach((g, i) => { const j = gens.findIndex((x) => x.g === g); if (j < 0) gens.push({ g, k, i }); });
       for (const { g, k, i } of gens) { const seen = new Set(), errs = new Set(); for (let n = 0; n < per; n++) { try { const t = g(); seen.add(JSON.stringify(t)); (def.verify(t) || []).forEach((e) => errs.add(e)); } catch (e) { errs.add(`threw ${e.message}`); } } for (const e of [...errs].slice(0, 3)) out.push(`${k}#${i} ${g.name}: ${e}`); }

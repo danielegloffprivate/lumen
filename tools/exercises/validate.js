@@ -44,4 +44,5 @@ for (const f of process.argv.slice(2)) {
   }
 }
 if (multi > 20 && long / multi > 0.5) say(`the right option is the longest in ${Math.round(100 * long / multi)} % of ${multi} choices; must be ≤ 50 %`);
+if (!n) say('no tasks found: give the files to check, e.g. lumen/js/data/exercises/*.json');
 console.log(n, 'tasks,', bad ? `${bad} problem(s)` : 'all fine'); process.exit(bad ? 1 : 0);
