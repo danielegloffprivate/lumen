@@ -58,7 +58,26 @@ export function download(filename, data) {
 export function takeLead() {
   let text = '';
   try { text = sessionStorage.getItem('lumen-lead') || ''; sessionStorage.removeItem('lumen-lead'); } catch { /* storage blocked */ }
-  return text ? h('p', { class: 'narration lead' }, rich(text)) : null;
+  return leadEl(text);
+}
+export const leadEl = (text) => (text ? h('div', { class: 'lead-box', 'data-text': text }, h('p', { class: 'narration lead' }, rich(text)), whoIs(text)) : null);
+
+const CAST = [
+  ['Mira', 'Mira is an old mapmaker and your guide. With every lesson she draws a new piece of her map.'],
+  ['Pim', 'Pim is Mira’s apprentice. He asks the questions that others don’t dare to ask.'],
+];
+/** Who is that? One line below the first text in which somebody of the frame story turns up (kept on this device). */
+export function whoIs(text) {
+  let met = {};
+  try { met = JSON.parse(localStorage.getItem('lumen-met')) || {}; } catch { /* storage blocked */ }
+  // The same text once more (left before you read on) still says it.
+  // Pim is explained through Mira, so whoever meets him first hears about her too.
+  const inText = (name) => new RegExp(`\\b${name}\\b`).test(text) || (name === 'Mira' && /\bPim\b/.test(text));
+  const now = CAST.filter(([name]) => inText(name) && (!met[name] || met[name] === text));
+  if (!now.length) return null;
+  now.forEach(([name]) => { met[name] = text; });
+  try { localStorage.setItem('lumen-met', JSON.stringify(met)); } catch { /* storage blocked */ }
+  return h('p', { class: 'small muted who-is' }, now.map(([, line]) => line).join(' '));
 }
 
 export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'topic';
@@ -108,6 +127,7 @@ export async function megaDay() {
   const plan = await computePlan(ctx);
   if (!plan.ready) return null;
   const ep = await episodeToday(plan);
+  // On a short day ("5 minutes today") the total still means the whole day.
   return { ctx, plan, ep, left: Math.round(dayLeft(ep)) };
 }
 export const leftToday = (min) => (min > 0 ? `${fmtMin(min)} left today` : 'Everything for today is done');

@@ -4,7 +4,6 @@
 import { h, toast } from './ui.js';
 
 const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-export const canListen = () => !!Recognition;
 
 const LANGS = { german: 'de-CH', deutsch: 'de-CH', french: 'fr-CH', französisch: 'fr-CH', english: 'en-GB', englisch: 'en-GB', italian: 'it-CH', italienisch: 'it-CH', spanish: 'es-ES', spanisch: 'es-ES' };
 /** "German" / "Deutsch" / "fr" → a speech language tag. */

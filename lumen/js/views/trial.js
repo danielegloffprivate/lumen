@@ -11,6 +11,7 @@ import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
 import { langOf } from './exam-core.js';
+import { gone } from './common.js';
 import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
 import { examClock } from './exam-clock.js';
 
@@ -19,7 +20,7 @@ const LOG_MAX = 45 * 60000; // the study log takes at most 45 minutes per entry
 
 export default async function trialView(root, { id }) {
   const trial = await getTrial(id);
-  if (!trial) { toast('This trial exam no longer exists.', 'bad'); return location.replace('#/'); }
+  if (!trial) return gone('trial exam');
   const { subjects } = await loadMatura();
   const subject = subjects.find((s) => s.slot === trial.subject);
   const back = `/subject/${trial.subject}?tab=trial`, key = `trial:${id}`;

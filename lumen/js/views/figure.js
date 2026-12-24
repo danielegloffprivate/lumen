@@ -39,7 +39,7 @@ export function figureEl(fig, { compact = false } = {}) {
     el.append(
       h('button', { class: 'figure-open', 'aria-label': `Enlarge picture: ${fig.caption || fig.alt || 'figure from your material'}`, onclick: () => lightbox(src, fig) },
         h('img', { src, alt: '', loading: 'lazy' })),
-      fig.caption ? h('figcaption', null, rich(fig.caption)) : null);
+      fig.caption ? h('figcaption', null, rich(fig.caption)) : '');
   });
   return el;
 }

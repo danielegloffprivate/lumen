@@ -54,13 +54,6 @@ export async function logActivity(entry) {
 }
 export const getActivity = async () => (await db.all('activity')).sort((a, b) => a.at - b.at);
 
-export async function getStats() {
-  const r = await db.get('kv', 'stats');
-  const s = { streak: 0, lastDay: null, ...(r?.value || {}) };
-  const alive = s.lastDay === dayKey() || s.lastDay === addDays(dayKey(), -1);
-  return { streak: alive ? s.streak : 0, playedToday: s.lastDay === dayKey() };
-}
-
 /* ---------- Matura ---------- */
 // config: { choices: { slotId: optionId }, levels: { slotId: 'normal'|'erweitert' }, dates: { part1, part2 } }
 export async function getMatura() {
@@ -86,7 +79,6 @@ export const deleteTrial = (id) => db.del('trials', id);
    While a topic's switch is off, the topic and its blocks are hidden everywhere (lists, Mega Story, plan,
    coverage, memory echoes) — kept on the device, so switching on again costs nothing. */
 export async function getAiSources() { return (await db.get('kv', 'aiSources'))?.value || {}; }
-export const setAiSources = (value) => db.put('kv', { key: 'aiSources', value });
 /** Master switch of a subject (clears the Lernziel switches). Returns the previous state, for "Undo". */
 export async function setAiMaster(slot, on) {
   let prev = null;
@@ -224,7 +216,7 @@ export const blockDone = (p, lb) => examDone(p, lb) && (!needsSecure(lb) || !!p?
 
 export function blockStatus(p, lb) {
   if (blockDone(p, lb)) return { key: 'complete', label: 'Complete', cls: 'good' };
-  if (p.examPassed) return { key: 'secure', label: 'Exam ✓ · train to secure', cls: 'warn' };
+  if (p.examPassed) return { key: 'secure', label: 'Exam passed, trainer open', cls: 'warn' };
   if (p.storyDone || nothingIn(lb?.story?.scenes)) return { key: 'exam', label: 'Exam ready', cls: 'warn' };
   if (p.storyStep > 0) return { key: 'learning', label: 'In progress', cls: 'accent' };
   return { key: 'new', label: 'New', cls: '' };

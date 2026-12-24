@@ -312,7 +312,7 @@ export function cutTail(src) {
   const s = src.trim().replace(CURRENCY, '').replace(/\.-+$/, '');
   // "3 sin(2)", "2 pi", "4 sqrt(2)" are calculations, not units ("5 min" is not the function min)
   const calculation = new RegExp(`^(${FUNC_NAMES.filter((f) => !/^(min|max|sign|ceil|floor|binom|isint|gcd)$/.test(f)).join('|')}|pi|e)(?![a-zäöüV])`);
-  const m = [/^(.*?[\d)!}])(\s*)((?:°\s*C\b|1?\/\s*(?=[a-zA-Zµμ°])|[a-zA-ZäöüÄÖÜµμΩ°%‰€$Å])(?:[^=;]*))$/, /^(.*(?:pi|[)\d]\s*e))(\s+)([a-zA-ZäöüµμΩ°%‰€$Å][^=;]*)$/]
+  const m = [/^(.*\d[eE][-+]?\d+)(\s*)([a-zA-ZäöüÄÖÜµμΩ°%‰€$Å][^=;]*)$/, /^(.*?[\d)!}])(\s*)((?:°\s*C\b|1?\/\s*(?=[a-zA-Zµμ°])|[a-zA-ZäöüÄÖÜµμΩ°%‰€$Å])(?:[^=;]*))$/, /^(.*(?:pi|[)\d]\s*e))(\s+)([a-zA-ZäöüµμΩ°%‰€$Å][^=;]*)$/]
     .map((re) => re.exec(s)).find((x) => x && !calculation.test(x[3]) && !/\)[^(]*$/.test(x[3].replace(/\([^()]*\)/g, '')));
   if (!m) return { num: s, tail: '' };
   return { num: m[1], tail: m[3].trim() };
@@ -357,9 +357,11 @@ function value(src) {
 const unread = (e) => `I can’t read that yet: ${/too early|Empty/.test(e.message) ? 'something is missing at the end'
   : /Expected “\)”/.test(e.message) ? 'a bracket is not closed' : e.message.replace(/^U/, 'u').replace(/^I/, 'i')}.`;
 
+const bare = (s) => normalise(s).replace(/[\s*]/g, '').replace(/[[{]/g, '(').replace(/[\]}]/g, ')').toLowerCase();
 function readExpression(src, spec) {
   const vars = spec.vars?.length ? spec.vars : ['x'];
   let s = withoutLabel(normalise(src), vars);
+  if (spec.asked?.some((q) => bare(q) === bare(s))) return { message: 'This is the expression from the question. Type your result.' };
   let ast = parse(s);
   const strayIn = () => [...freeVars(ast)].filter((v) => !vars.includes(v));
   // A phone writes the first letter as a capital: X^2 is x^2.
@@ -416,15 +418,17 @@ export function judgeNumber(src, v, expected, ask = null) {
   if (whole && mag < 1e5 && !(p > 0)) return near;
   const wiped = p != null && roundTo(expected, p) === 0;
   const s = ask?.sig || 3;
+  // More digits than asked for, the last ones off: only as much as rounding in between can do (0.403 is not 0.40).
+  const between = mag >= 1 ? 0.0011 * mag : f ? Math.min(1.1 * f.u, 0.01 * mag) : 5e-5 * mag;
   if (!f) { // a calculation such as 3.14*5^2
-    if (p != null && !wiped) return diff <= 0.5 * 10 ** -p && diff <= 0.05 * mag ? 'ok' : near;
+    if (p != null && !wiped) return diff <= 0.5 * 10 ** -p && diff <= between ? 'ok' : near;
     return diff <= 5e-5 * mag ? 'ok' : near;
   }
   const rounded = diff <= 0.5 * f.u * (1 + 1e-6) + 1e-12 * mag && v !== 0;
   if (diff <= f.u * (1 + 1e-6) && f.u <= 2e-4 * mag && (p == null || f.d >= p || f.power)) return 'ok'; // 1 off in the fifth figure: rounding in between
   if (p != null && !wiped) {
     if (same(v, roundTo(expected, p)) || (rounded && f.u <= 10 ** -p * 1.001)) return 'ok';
-    if (f.d > p && diff <= 0.5 * 10 ** -p && diff <= 0.05 * mag && !ask.fixed) return 'ok';
+    if (f.d > p && diff <= 0.5 * 10 ** -p && diff <= between && !ask.fixed) return 'ok';
     if (f.power && rounded && f.n > Math.min(p, 2)) return 'ok'; // decimals of a·10^n
   } else {
     // A factor such as 1.035: what counts is the part behind the 1 (four figures are always enough).

@@ -6,6 +6,7 @@ import { app } from './app.mjs';
 
 const { checkAnswer, calc } = await app('math/expr.js');
 const { instantiate } = await app('math/templates.js');
+const { detailsOf } = await app('math/ask.js');
 const ok = (typed, spec) => checkAnswer(typed, spec).ok;
 const number = (value) => ({ kind: 'number', value });
 const set = (...values) => ({ kind: 'set', values });
@@ -33,6 +34,15 @@ test('expressions: every equivalent form', () => {
   const f = expression('2*x^2 - 4*x');
   for (const typed of ['2x^2-4x', '-4x+2x^2', '2x(x-2)', '2*x*(x - 2)', 'f(x) = 2x² − 4x']) assert.ok(ok(typed, f), typed);
   for (const typed of ['2x^2+4x', '2x-4', 'x', '2x^2']) assert.ok(!ok(typed, f), typed);
+});
+
+test('the question typed once more is not an answer', () => {
+  const task = (text, src) => ({ ...expression(src), ...detailsOf({ kind: 'expression', text }) });
+  const factors = task('Zerlege $ x^2 - 8x + 7 $ in Linearfaktoren.', '(x-1)*(x-7)');
+  assert.ok(!ok('x² - 8x+7', factors));
+  assert.ok(ok('(x-7)(x-1)', factors));
+  assert.ok(!ok('(x^2-1):(x-1)', task('Berechne $(x^2 - 1) : (x - 1)$.', 'x+1')));
+  assert.ok(ok('e^x', task('Leite $f(x) = e^x$ ab.', 'e^x')), 'here it is the result');
 });
 
 test('every exercise of the ready-made packs accepts its own solution, however it is written, and no wrong one', () => {

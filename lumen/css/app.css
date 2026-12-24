@@ -58,7 +58,7 @@
 /* ==== 2. Ground rules ==== */
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; background: var(--bg); color: var(--text); }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overscroll-behavior-y: none; } /* pulling down must not reload the page */
 body {
   font: var(--w-normal) 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
   -webkit-font-smoothing: antialiased; min-height: 100dvh; overflow-wrap: break-word;
@@ -114,7 +114,9 @@ p, li, .option { text-wrap: pretty; }
 .spread > :not(.chip, .num, .btn, .iconbtn) { min-width: 0; }
 .stack > * + * { margin-top: var(--s3); }
 .stack > * + .section-title { margin-top: var(--s5); }
-.stack > .lead { margin-block: var(--s4); }
+.stack > .lead, .stack > .lead-box { margin-block: var(--s4); }
+.lead-box > .lead { margin: 0; }
+.lead-box > .who-is { margin: var(--s2) 0 0; }
 .stack > .figure, .stack > .narration + .figure { margin-block: var(--s4); }
 .grow { flex: 1; min-width: 0; }
 .full { width: 100%; }
@@ -369,6 +371,7 @@ details[open]:is(.panel, .card, .fold, :not([class])) > summary > .icon:last-chi
 .pill.right { border-color: var(--good); color: var(--good); }
 .pill.wrong { border-color: var(--bad); color: var(--bad); }
 .blank { display: inline-block; min-width: 4.5em; padding: 0 var(--s1); border-bottom: 2px solid var(--accent); font-weight: var(--w-strong); text-align: center; }
+.nowrap > .blank { max-width: 100%; white-space: normal; }
 .match { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
 .match .option { min-width: 0; padding: var(--s3); font-size: var(--t-s); overflow-wrap: anywhere; hyphens: auto; }
 .match .option.gone { opacity: 0; pointer-events: none; transition: opacity .35s; }
@@ -478,6 +481,8 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 /* ==== 13. Formulas and answer fields ==== */
 .katex { color: inherit; }
 .math-inline .katex { font-size: 1.05em; }
+.math-inline.short { white-space: nowrap; }
+:is(.match, [data-tile]) .math-inline.short { white-space: normal; } /* narrow tiles */
 .math-display { padding: var(--s1) 0; overflow-x: auto; overflow-y: hidden; }
 .math-input { display: flex; flex-direction: column; gap: var(--s2); }
 .math-field { font-family: var(--mono); }
@@ -764,7 +769,8 @@ h2.exam-focus { line-height: 1.4; }
 .exam-answer > .icon { margin-top: 2px; }
 .exam-answer.good > .icon { color: var(--good); }
 .exam-answer.bad > .icon { color: var(--bad); }
-.exam-part { display: flex; align-items: center; gap: var(--s1); }
+.exam-part { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--s1); }
+.exam-part > .slip { flex: 0 0 100%; }
 /* ===== end: exams ===== */
 
 /* ===== new: data ===== */
@@ -809,6 +815,7 @@ h2.exam-focus { line-height: 1.4; }
 .legs i { flex: 1 1 0; height: 8px; background: rgb(205 240 234 / .2); overflow: hidden; }
 .legs b { display: block; height: 100%; background: var(--accent); transform-origin: left; transition: transform .6s var(--out); }
 .mini-link { display: grid; place-items: center; min-height: 44px; margin-top: var(--s2); color: var(--muted); text-decoration: underline; text-underline-offset: 4px; }
+button.mini-link { width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
 .wins { margin: var(--s2) 0 0; text-align: center; text-wrap: balance; }
 .wins b { font-weight: var(--w-strong); }
 .home .add-btn { display: flex; align-items: center; justify-content: center; gap: var(--s2); width: auto; height: 52px; margin: var(--s4) auto 0; padding: 0 var(--s5) 0 var(--s4); }
@@ -825,7 +832,7 @@ h2.exam-focus { line-height: 1.4; }
   .home-main { grid-template-columns: 1fr 1fr; }
   .home-main > * { grid-column: 1 / -1; }
   .home .mini-link { grid-column: 1; justify-self: start; }
-  .home .mini-link:not([hidden]) + .wins + .add-btn { grid-column: 2; grid-row: 5; justify-self: end; margin: var(--s3) 0 0; }
+  .home .mini-link:not([hidden]) ~ .add-btn { grid-column: 2; grid-row: 5; justify-self: end; margin: var(--s3) 0 0; }
 }
 @media (max-height: 640px) { .home .map { display: none; } .home { justify-content: space-between; } }
 
@@ -1044,12 +1051,13 @@ dialog.lightbox:not([open]) { display: none; }
 .ex-fields { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s4); }
 .ex-fact { padding: var(--s1) 0; }
 .ex-fact.ok { color: var(--good); }
-.ex-fact.ok::after { content: " ✓"; font-weight: var(--w-head); }
-[data-tile] { position: relative; }
-[data-tile].ok::after {
-  content: "✓"; position: absolute; top: 0; right: var(--s1);
-  color: var(--good); font-size: var(--t-s); font-weight: var(--w-head); line-height: 1.4;
+.ex-fact.ok::after, [data-tile].ok::after {
+  content: ""; display: inline-block; width: 16px; height: 16px; background: var(--good);
+  -webkit-mask: var(--tick) center / contain no-repeat; mask: var(--tick) center / contain no-repeat;
 }
+.ex-fact.ok::after { margin-left: var(--s2); vertical-align: -.15em; }
+[data-tile] { position: relative; }
+[data-tile].ok::after { position: absolute; top: 2px; right: 2px; }
 /* name − [slider] + value: the two buttons move it by one step */
 .slide:has(.slide-step) { grid-template-columns: minmax(2rem, auto) 44px minmax(0, 1fr) 44px 3rem; gap: var(--s1); padding-block: var(--s1); }
 .slide-step {

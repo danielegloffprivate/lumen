@@ -33,7 +33,7 @@ export function photoCheckButton(ui, getContext) {
       const img = await toJpeg(f);
       const r = await checkHandwritten({ ...getContext(), image: img });
       const title = !r.readable ? 'I can’t read that well. Try a sharper photo in good light.'
-        : r.verdict === 'correct' ? 'Correct! ✓' : r.verdict === 'partly' ? 'Partly right' : 'There’s a mistake';
+        : r.verdict === 'correct' ? 'Correct' : r.verdict === 'partly' ? 'Partly right' : 'There’s a mistake';
       out.replaceChildren(h('div', { class: `feedback ${r.verdict === 'correct' && r.readable ? 'good' : 'bad'} fade-in` },
         h('b', null, title),
         r.firstMistake ? h('div', null, rich(r.firstMistake)) : null,

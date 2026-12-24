@@ -11,8 +11,8 @@ import { changeText, dayLeft, dayLine, legBar, plural, setupLink } from './mega-
 const DAY = 864e5;
 // Changing a date leads back here; what is missing at the very start goes on in the Mega Story (setupLink).
 const setup = (step) => `#/matura/setup?from=plan&step=${step}`;
-const longDate = (d) => d.toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
-const shortDate = (d) => d.toLocaleDateString(undefined, { day: 'numeric', month: 'long' });
+const longDate = (d) => d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' });
+const shortDate = (d) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long' });
 const german = (text) => h('span', { lang: 'de' }, text);
 
 export default async function planView(root) {
@@ -148,9 +148,12 @@ async function apply(patch, before) {
 /* ---- Where the number comes from ---- */
 function howPanel(plan, ep, total) {
   const reserve = !ep.fresh;
-  return panel('plan-how', 'Where this number comes from', { open: false, summary: `${plural(total.blocksLeft, 'block')} left, spread over your study days` },
+  // This week's share of the blocks. The number of all blocks until the exam would only put you off.
+  const week = Math.ceil(plan.subjects.reduce((n, s) => n + (s.over ? 0 : (s.blocksLeft * Math.min(plan.settings.studyDays, s.studyDays)) / s.studyDays), 0));
+  return panel('plan-how', 'Where this number comes from', { open: false, summary: week ? `This week’s share: about ${plural(week, 'block')}` : 'Every block is done' },
     h('div', { class: 'stack small' },
-      h('p', null, h('b', { class: 'num' }, fmtMin(total.playMinutes)), ` for ${plural(total.blocksLeft, 'block')}, repetition included.`),
+      week ? h('p', null, 'This week: about ', h('b', { class: 'num' }, plural(week, 'block')), ' in ', h('b', { class: 'num' }, fmtMin(total.perWeek)),
+        ', repetition included. The same each week, and everything is done in time.') : null,
       total.gapLz ? h('p', null, h('b', { class: 'num' }, plural(total.gapLz, 'learning goal')), ' (', german('Lernziele'),
         ') without a block yet. They don’t make your days longer. ',
         total.readyLz ? `For ${total.readyLz} of them ready-made blocks are waiting: switch them on in the subject.` : 'You can add material in those subjects.') : null,
