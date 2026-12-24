@@ -40,6 +40,8 @@ function format(v, spec) {
 export function fill(text, scope) {
   const str = String(text || '');
   return str.replace(/\{(=)?([^{}:]+?)(?::([+a-z.0-9]+))?\}/g, (whole, isExpr, body, spec, at) => {
+    // \text{ m} is the unit metre, also when a parameter is called m.
+    if (!isExpr && !spec && /\\(?:text|mathrm|operatorname)$/.test(str.slice(0, at))) return whole;
     const name = body.trim();
     let out;
     if (isExpr) { try { out = format(calc(name, scope), spec); } catch { return whole; } }
