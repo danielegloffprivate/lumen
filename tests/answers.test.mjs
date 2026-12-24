@@ -59,6 +59,8 @@ test('a factorisation counts when it is complete, however it is written', () => 
   check('Faktorisiere $4x^2 + 20x + 25$.', '(2*x+5)^2', ['x'], ['(2x+5)²', '(2x+5)(2x+5)', '(-2x-5)^2', '(5+2x)^2', '4(x+2.5)^2', '4(x+5/2)²'], ['4x(x+5)+25', '25+20x+4x²']);
   check('Zerlege $3x^2 + 11x + 10$ in Linearfaktoren.', '(3*x+5)*(x+2)', ['x'], ['(3x+5)(x+2)', '3(x+5/3)(x+2)', '3(x+2)(x+1 2/3)'], ['x(3x+11)+10']);
   check('Faktorisiere $x^2 - 2$.', '(x-sqrt(2))*(x+sqrt(2))', ['x'], ['(x+√2)(x-√2)'], ['-2+x²']);
+  check('Zerlege $3x^2 - 21x + 36$ in Linearfaktoren.', '3*(x-3)*(x-4)', ['x'], ['3(x-3)(x-4)', '(3x-9)(x-4)', '(x-3)(3x-12)'], ['3(x²-7x+12)', 'x(3x-21)+36']);
+  check('Zerlege $3x^2 - 21x + 36$ vollständig in Linearfaktoren.', '3*(x-3)*(x-4)', ['x'], ['3(x-3)(x-4)'], ['(3x-9)(x-4)']);
   check('Zerlege $2a^2b - 8b^3$ vollständig.', '2*b*(a-2*b)*(a+2*b)', ['a', 'b'], ['2b(a-2b)(a+2b)', '-2b(2b-a)(a+2b)'], ['2b(a²-4b²)', 'b(2a-4b)(a+2b)', '2(a-2b)(ab+2b²)']);
   check('Berechne $(x^3 - 6x^2 + 5x + 12) : (x - 3)$.', 'x^2-3*x-4', ['x'], ['x²-3x-4', '-4-3x+x²', '(x-4)(x+1)', 'x(x-3)-4'], ['(x^3-6x^2+5x+12)/(x-3)*1', 'x²-5x+2x-4', 'x²-3x-3-1']);
   check('Multipliziere $(x - 3)(4x + 1)$ aus und fasse zusammen.', '4*x^2-11*x-3', ['x'], ['4x²-11x-3', '-3-11x+4x^2'], ['4x²+x-12x-3', 'x(4x-11)-3', '(4x+1)(x-3)'], ['4x²-11x+3']);

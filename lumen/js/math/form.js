@@ -65,8 +65,9 @@ export function formOf(words, ast, vars, scope = {}) {
   if (/Stammfunktion|unbestimmte|Partialbr|antiderivative/i.test(words)) return null;
   const expanded = EXPANDED.test(words);
   if (FACTORS.test(words) && !expanded) {
+    // (3x − 9)(x − 4) is a product of linear factors: the common number only has to go in front when the question says "vollständig".
     const list = factors(ast, vars, scope), open = ast.t === 'bin' && ast.op === '*';
-    return list?.length > 1 || (list?.length && open) ? { is: 'factors', n: list.length, whole: !hidesNumber(list) } : null;
+    return list?.length > 1 || (list?.length && open) ? { is: 'factors', n: list.length, whole: !hidesNumber(list) && !(/linearfaktor/i.test(words) && !/vollständig|so weit wie/i.test(words)) } : null;
   }
   if (/vereinfach|simplif/i.test(words) && trigs(ast, scope) === 1) return { is: 'one' };
   if ((!expanded && !SIMPLE.test(words)) || !poly(ast, vars, scope) || likeTerms(ast, vars, scope)) return null;
