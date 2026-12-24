@@ -49,11 +49,11 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
     let answered = false;
     body.replaceChildren(context, mcCard(item, {
       kicker: `${lb.title}${flag === 'surprise' ? ' · last time you were sure, but it was wrong' : ''}`,
-      onAnswer: ({ ok, sure }) => {
-        if (answered && !ok) return;
-        answered = true; // a second call: you counted your own wording as right
+      onAnswer: ({ ok, sure, change }) => {
+        if (answered && !change) return; // change: you counted your own wording as right
+        answered = true;
         if (ok) score++;
-        recordAnswer({ blockId: lb.id, key: item.key, ok, sure });
+        recordAnswer({ blockId: lb.id, key: item.key, ok, sure, change });
         save(i + 1);
       },
       nextLabel: i + 1 < entries.length ? 'Next' : 'Done',

@@ -3,10 +3,10 @@
 import { h, topbar, bar, toast, panel } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { dayKey } from '../core/store.js';
-import { loadPlan, examParts, setPlanSettings, fmtMin, DEFAULT_LZ_MIN } from '../matura/plan.js';
+import { loadPlan, examParts, setPlanSettings, fmtMin, DEFAULT_LZ_MIN, MAX_DAY } from '../matura/plan.js';
 import { episodeToday } from '../matura/mega.js';
 import { render } from '../core/router.js';
-import { changeText, dayLeft, dayLine, legBar, plural, setupLink } from './mega-parts.js';
+import { changeText, dayLeft, dayLine, legBar, plural, setupLink, shortLine } from './mega-parts.js';
 
 const DAY = 864e5;
 // Changing a date leads back here; what is missing at the very start goes on in the Mega Story (setupLink).
@@ -46,7 +46,7 @@ function todayCard(plan, ep, activity) {
   return h('div', { class: 'card hero stack fade-in' },
     h('h2', null, left > 0 ? 'Today' : 'Done for today'),
     h('div', { class: 'day-status' }, dayLine(ep), legBar(ep)),
-    h('p', { class: 'plan-say' }, sentence(plan, ep, activity)),
+    h('p', { class: 'plan-say' }, sentence(plan, ep, activity)), shortLine(plan),
     left > 0 ? h('a', { class: 'btn primary block', href: '#/mega?go=1' }, ep.state === 'new' ? 'Start Mega Story' : 'Continue Mega Story') : null);
 }
 
@@ -55,6 +55,7 @@ function sentence(plan, ep, activity) {
   const { pace, total, today } = plan;
   const day = fmtMin(ep.full);
   if (pace.status === 'done') return 'Every block you have is finished. The time until the exam is for trial exams and repetition.';
+  if (today.restart?.day > 1) return `The days grow back step by step: ${day} is enough for today.`;
   if (today.restart) return `Good to have you back. Everything is already spread over the days you have, and today is an easier start: ${day} is enough.`;
   if (pace.status === 'start' || pace.status === 'restart') {
     const last = [...activity].reverse().find((a) => a.day !== dayKey())?.at; // the last study day before today
@@ -63,6 +64,7 @@ function sentence(plan, ep, activity) {
   }
   const change = changeText(plan);
   if (pace.status === 'on-track') return `Your pace fits. ${change}`.trim();
+  if (total.short) return `${day} is enough for today. A day never gets longer than ${fmtMin(MAX_DAY)}.`;
   const more = Math.round((total.perDay * plan.settings.studyDays) / 7 - pace.avgPerDay);
   if (more < 5) return `You are close to what the plan needs. ${change}`.trim();
   return `In the last 7 days you studied ${fmtMin(pace.avgPerDay)} a day on average. ${fmtMin(more)} more a day gets you there, or change the plan below.`;
@@ -123,7 +125,7 @@ function choices(plan, config) {
     .reduce((sum, p, i) => sum + (p.studyDaysLeft ? plan.parts[i].minutes / p.studyDaysLeft : 0), 0);
   const usual = need({}), base = Math.ceil(total.perDay);
   const option = (label, patch) => {
-    const min = Math.ceil((total.needPerDay * need(patch)) / usual);
+    const min = Math.min(MAX_DAY, Math.ceil((total.needPerDay * need(patch)) / usual));
     if (!Number.isFinite(min) || Math.abs(min - base) < 2) return null;
     return h('button', { class: 'list-row plan-option', onclick: () => apply(patch, settings) },
       h('span', { class: 'grow' }, h('b', null, label),
@@ -149,16 +151,19 @@ async function apply(patch, before) {
 function howPanel(plan, ep, total) {
   const reserve = !ep.fresh;
   // This week's share of the blocks. The number of all blocks until the exam would only put you off.
-  const week = Math.ceil(plan.subjects.reduce((n, s) => n + (s.over ? 0 : (s.blocksLeft * Math.min(plan.settings.studyDays, s.studyDays)) / s.studyDays), 0));
+  const share = plan.subjects.reduce((n, s) => n + (s.over ? 0 : (s.blocksLeft * Math.min(plan.settings.studyDays, s.studyDays)) / s.studyDays), 0);
+  const week = Math.ceil(total.short ? Math.min(share, total.blocksPerWeek) : share); // no more than the days can hold
   return panel('plan-how', 'Where this number comes from', { open: false, summary: week ? `This week’s share: about ${plural(week, 'block')}` : 'Every block is done' },
     h('div', { class: 'stack small' },
       week ? h('p', null, 'This week: about ', h('b', { class: 'num' }, plural(week, 'block')), ' in ', h('b', { class: 'num' }, fmtMin(total.perWeek)),
-        ', repetition included. The same each week, and everything is done in time.') : null,
+        `. ${total.short ? '' : 'The same each week, and everything is done in time. '}`,
+        `About ${Math.round(plan.rhythm.share * 100)} % of it is repetition${plan.speed.repeat ? ', measured on your last weeks' : ''}.`) : null,
       total.gapLz ? h('p', null, h('b', { class: 'num' }, plural(total.gapLz, 'learning goal')), ' (', german('Lernziele'),
         ') without a block yet. They don’t make your days longer. ',
         total.readyLz ? `For ${total.readyLz} of them ready-made blocks are waiting: switch them on in the subject.` : 'You can add material in those subjects.') : null,
-      reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. `,
-        'From one day to the next it changes by 10 % at most.') : null,
+      reserve && total.perDay >= MAX_DAY ? h('p', null, `A day is never more than ${fmtMin(MAX_DAY)}, however much is left.`)
+        : reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. `,
+        `From one day to the next it changes by 10 % at most, and it is never more than ${fmtMin(MAX_DAY)}.`) : null,
       h('p', { class: 'muted' }, 'The time of a block is estimated from what is in it (reading, questions, exercises) and its difficulty.',
         total.openLz > total.estimatedLz ? ` A learning goal without an estimate counts as ${DEFAULT_LZ_MIN} min.` : ''),
       h('p', { class: 'muted' }, speedText(plan.speed))));

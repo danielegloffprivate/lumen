@@ -53,19 +53,7 @@ const levelOf = (b, course) => course?.blocks?.[b.id]?.level || b.effort?.diffic
  * the easiest available block next; ties keep the order of your material.
  */
 export function orderBlocks(blocks, topics, course) {
-  const tInfo = topicInfo(topics);
-  const ids = new Set(blocks.map((b) => b.id));
-  const byTopic = new Map();
-  blocks.forEach((b) => { if (!byTopic.has(b.topicId)) byTopic.set(b.topicId, []); byTopic.get(b.topicId).push(b); });
-  byTopic.forEach((l) => l.sort((a, b) => a.order - b.order));
-  const preds = (b) => {
-    const known = course?.blocks?.[b.id];
-    if (known) return (known.after || []).filter((id) => ids.has(id) && id !== b.id);
-    // No map: within a topic each block builds on the one before it.
-    const list = byTopic.get(b.topicId);
-    const k = list.indexOf(b);
-    return k > 0 ? [list[k - 1].id] : [];
-  };
+  const tInfo = topicInfo(topics), preds = buildsOn(blocks, course);
   const tie = (a, b) => levelOf(a, course) - levelOf(b, course)
     || (tInfo.get(a.topicId)?.createdAt || 0) - (tInfo.get(b.topicId)?.createdAt || 0)
     || a.order - b.order;
@@ -78,6 +66,55 @@ export function orderBlocks(blocks, topics, course) {
     ready.sort(tie);
     const next = ready[0];
     out.push(next); placed.add(next.id);
+    rest.splice(rest.indexOf(next), 1);
+  }
+  return out;
+}
+
+// (block) => ids of the blocks it builds on directly.
+function buildsOn(blocks, course) {
+  const ids = new Set(blocks.map((b) => b.id));
+  const byTopic = new Map();
+  blocks.forEach((b) => { if (!byTopic.has(b.topicId)) byTopic.set(b.topicId, []); byTopic.get(b.topicId).push(b); });
+  byTopic.forEach((l) => l.sort((a, b) => a.order - b.order));
+  return (b) => {
+    const known = course?.blocks?.[b.id];
+    if (known) return (known.after || []).filter((id) => ids.has(id) && id !== b.id);
+    // No map: within a topic each block builds on the one before it.
+    const list = byTopic.get(b.topicId);
+    const k = list.indexOf(b);
+    return k > 0 ? [list[k - 1].id] : [];
+  };
+}
+
+/**
+ * When not everything fits before the exam: the same blocks, the most important first. What you began comes first, then
+ * the topics take turns (the one with the smallest finished share is next: a bit of everything before all of one thing);
+ * inside a topic the blocks that the most others build on. Never before a block it builds on itself.
+ * blocks: in learning order. state(block) => 'done' | 'begun' | 'new'.
+ */
+export function coreFirst(blocks, course, state) {
+  const preds = buildsOn(blocks, course), byId = new Map(blocks.map((b) => [b.id, b]));
+  const under = new Map(blocks.map((b) => [b.id, 0])); // how many open blocks build on it, also indirectly
+  for (const b of blocks) {
+    if (state(b) === 'done') continue;
+    const seen = new Set([b.id]), todo = [...preds(b)];
+    while (todo.length) {
+      const id = todo.pop();
+      if (seen.has(id)) continue;
+      seen.add(id); under.set(id, under.get(id) + 1); todo.push(...preds(byId.get(id)));
+    }
+  }
+  const size = new Map(), got = new Map(), placed = new Set(), out = [];
+  const put = (b) => { out.push(b); placed.add(b.id); got.set(b.topicId, (got.get(b.topicId) || 0) + 1); };
+  for (const b of blocks) size.set(b.topicId, (size.get(b.topicId) || 0) + 1);
+  for (const what of ['done', 'begun']) blocks.filter((b) => state(b) === what).forEach(put);
+  const rest = blocks.filter((b) => !placed.has(b.id));
+  const share = (b) => (got.get(b.topicId) || 0) / size.get(b.topicId);
+  while (rest.length) {
+    const ready = rest.filter((b) => preds(b).every((id) => placed.has(id)));
+    const next = (ready.length ? ready : rest).reduce((a, b) => (share(b) - share(a) || under.get(a.id) - under.get(b.id)) < 0 ? b : a);
+    put(next);
     rest.splice(rest.indexOf(next), 1);
   }
   return out;

@@ -64,8 +64,8 @@ export function markOption(btn, state) { // 'right' | 'wrong'
 /* ---------------- the card ---------------- */
 /**
  * @param t    the task
- * @param opts { kicker, nextLabel, lang, onNext, onAnswer({ ok, sure }) } — lang: language of the lesson; sure is false after the hint or a second try,
- *             so the question comes back sooner. onAnswer runs again if you count your own wording as right.
+ * @param opts { kicker, nextLabel, lang, onNext, onAnswer({ ok, sure, change }) } — lang: language of the lesson; sure is false after the hint or a second try,
+ *             so the question comes back sooner. onAnswer runs again, with change: true, if you count your own wording as right.
  */
 export function taskCard(t, { kicker, nextLabel = 'Next', lang, onNext, onAnswer } = {}) {
   const tongue = (text) => lang || langOf(text);
@@ -88,7 +88,7 @@ export function taskCard(t, { kicker, nextLabel = 'Next', lang, onNext, onAnswer
     };
     // Your own wording may be right too: nobody can list every synonym.
     const mine = own ? h('button', { class: 'btn ghost block small', onclick: () => {
-      mine.remove(); fb.firstChild.replaceWith(say(true, 'Counted as right')); onAnswer?.({ ok: true, sure: false });
+      mine.remove(); fb.firstChild.replaceWith(say(true, 'Counted as right')); onAnswer?.({ ok: true, sure: false, change: true });
     } }, 'My answer means the same') : null;
     fb.hidden = false;
     fb.replaceChildren(...[say(ok, title), next, mine].filter(Boolean));

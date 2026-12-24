@@ -2,10 +2,12 @@
 // (nextStep). It assumes that every exam is passed at the first try. Nothing is saved.
 import { dayKey, addDays, getSettings } from '../core/store.js';
 import { getCourses } from './course.js';
-import { nextStep, getMega, episodeToday, nextReviewLevel, MIN_EPISODE, STORY_SCENES_PER_EPISODE } from './mega.js';
-import { subjectWork } from './plan.js';
+import { nextStep, getMega, episodeToday, nextReviewLevel, roomToRepeat, MIN_EPISODE, STORY_SCENES_PER_EPISODE } from './mega.js';
+import { subjectWork, easyShare } from './plan.js';
+import { QUESTION_MIN } from './estimate.js';
 
 const VARIABLE = new Set(['review', 'explain', 'oral', 'repair', 'fresh']);
+const STEP = new Set(['review', 'explain', 'oral']);
 const breathe = () => new Promise((r) => setTimeout(r)); // working days out takes a while: let taps and drawing through
 
 /**
@@ -25,7 +27,7 @@ export async function previewEpisodes(ctx, plan, days = 2) {
   let prefer = today.state === 'new' && mega.cliff && mega.cliff.date !== dayKey() ? mega.cliff.slot : null;
   for (let day = 0; day < days; day++) {
     const first = day === 0;
-    const goal = first ? today.goal : Math.max(MIN_EPISODE, Math.ceil(plan.today.restart ? plan.total.perDay : plan.today.target));
+    const goal = first ? today.goal : Math.max(MIN_EPISODE, Math.ceil(plan.today.restart ? plan.total.perDay * easyShare(plan.today.restart, day) : plan.today.target));
     let done = first ? today.progress : 0;
     const ep = { day, goal, done, complete: first && today.state === 'complete', warmup: finished && (!first || today.steps < 1) ? rhythm.echoes : 0, steps: [] };
     out.push(ep);
@@ -46,6 +48,11 @@ export async function previewEpisodes(ctx, plan, days = 2) {
       done += s.min;
       now += s.min * 60000;
       finished ||= [...prog.values()].some((p) => p.storyDone);
+      const min = rhythm.echoes * QUESTION_MIN; // the questions between the steps take their time too
+      if (finished && min && roomToRepeat(p2, now, min, true)) {
+        p2.log.push({ at: now, day: dayKey(new Date(now)), min, slot: s.subject.slot, type: 'echo', kind: 'again', blockId: null });
+        done += min; now += min * 60000;
+      }
     }
     now = new Date(`${addDays(dayKey(new Date(now)), 1)}T08:00:00`).getTime();
   }
@@ -66,7 +73,7 @@ export async function previewEpisodes(ctx, plan, days = 2) {
     const n = (mega.legs || 0) + 1;
     mega.legs = n;
     mega.history = [...(mega.history || []), s.subject.slot].slice(-12);
-    p2.log.push({ at: now, day: dayKey(new Date(now)), min: s.min, slot: s.subject.slot, type: s.kind, blockId: s.block?.id || null });
+    p2.log.push({ at: now, day: dayKey(new Date(now)), min: s.min, slot: s.subject.slot, type: s.kind, kind: VARIABLE.has(s.kind) ? 'again' : 'path', step: STEP.has(s.kind), blockId: s.block?.id || null });
     const mark = { review: 'lastReview', explain: 'lastExplain', oral: 'lastOral' }[s.kind];
     if (mark) mega[mark] = n;
     if (!s.block) return;
