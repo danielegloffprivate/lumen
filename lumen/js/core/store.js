@@ -1,28 +1,33 @@
 // Domain-level storage: topics, learning blocks (LBs), progress, settings, study log.
 import { db } from './db.js';
 import { uid } from './ui.js';
+import { subjectsFor } from '../data/matura.js';
 
 /* ---------- settings ---------- */
 export const MODELS = [
-  { id: 'claude-opus-5-5', label: 'Claude Opus 5.5 — best quality' },
-  { id: 'claude-sonnet-5-5', label: 'Claude Sonnet 5.5 — faster, cheaper' },
-  { id: 'claude-haiku-5-5', label: 'Claude Haiku 5.5 — fastest, cheapest' },
+  { id: 'claude-opus-5-5', label: 'Claude Opus 5.5, best quality' },
+  { id: 'claude-sonnet-5-5', label: 'Claude Sonnet 5.5, faster and cheaper' },
+  { id: 'claude-haiku-5-5', label: 'Claude Haiku 5.5, fastest and cheapest' },
 ];
 // smallModel: model for short checks and grading ('' = same as model).
 // genVia: how "Generate with Claude" runs: 'chat' = copy a prompt into claude.ai (no API cost), 'api' = API key.
 export const MIN_PASS = 0.8;
+export const PASS_MARKS = [MIN_PASS, 0.9]; // the only choices: exams never get easier than 80 %
 const DEFAULT_SETTINGS = { apiKey: '', model: 'claude-opus-5-5', smallModel: '', genVia: 'chat', granularity: 'balanced', passMark: 0.8 };
 
-export async function getSettings() {
-  const r = await db.get('kv', 'settings');
-  const s = { ...DEFAULT_SETTINGS, ...(r?.value || {}) };
-  s.passMark = Math.max(MIN_PASS, s.passMark || 0); // exams never get easier than this
+/** Changes one kv value in a single step: fn(value or null) returns the new value (undefined = leave it). */
+const updateKv = async (key, fn) => (await db.update('kv', key, (r) => {
+  const value = fn(r?.value ?? null);
+  return value === undefined ? undefined : { key, value };
+}))?.value;
+
+const withDefaults = (value) => {
+  const s = { ...DEFAULT_SETTINGS, ...(value || {}) };
+  s.passMark = s.passMark > 0.85 ? 0.9 : MIN_PASS; // older versions also offered 60 and 70 %
   return s;
-}
-export async function setSettings(patch) {
-  const s = await getSettings();
-  await db.put('kv', { key: 'settings', value: { ...s, ...patch } });
-}
+};
+export const getSettings = async () => withDefaults((await db.get('kv', 'settings'))?.value);
+export const setSettings = (patch) => updateKv('settings', (v) => withDefaults({ ...v, ...patch }));
 
 /* ---------- study log & streak ----------
    Every finished activity is logged: { id, at, day, type, ms, score, max, blockId, topicId, subject }
@@ -37,17 +42,15 @@ export const addDays = (key, n) => { const [y, m, d] = key.split('-').map(Number
 const MAX_MS = 45 * 60 * 1000; // an activity left open longer than this counts as 45 min
 
 export async function logActivity(entry) {
-  const at = Date.now();
-  const ms = Math.max(0, Math.min(MAX_MS, entry.ms || 0));
-  await db.put('activity', { id: uid(), at, day: dayKey(), ...entry, ms });
-  const r = await db.get('kv', 'stats');
-  const s = { streak: 0, lastDay: null, ...(r?.value || {}) };
   const today = dayKey();
-  if (s.lastDay !== today) {
-    s.streak = s.lastDay === addDays(today, -1) ? s.streak + 1 : 1;
-    s.lastDay = today;
-    await db.put('kv', { key: 'stats', value: { streak: s.streak, lastDay: s.lastDay } });
-  }
+  const record = { id: uid(), at: Date.now(), day: today, ...entry, ms: Math.max(0, Math.min(MAX_MS, entry.ms || 0)) };
+  await db.atomic(['activity', 'kv'], async (t) => {
+    t.put('activity', record);
+    const s = { streak: 0, lastDay: null, ...((await t.get('kv', 'stats'))?.value || {}) };
+    if (s.lastDay === today) return;
+    const streak = s.lastDay === addDays(today, -1) ? s.streak + 1 : 1;
+    t.put('kv', { key: 'stats', value: { streak, lastDay: today } });
+  });
 }
 export const getActivity = async () => (await db.all('activity')).sort((a, b) => a.at - b.at);
 
@@ -86,25 +89,28 @@ export async function getAiSources() { return (await db.get('kv', 'aiSources'))?
 export const setAiSources = (value) => db.put('kv', { key: 'aiSources', value });
 /** Master switch of a subject (clears the Lernziel switches). Returns the previous state, for "Undo". */
 export async function setAiMaster(slot, on) {
-  const cfg = await getAiSources();
-  const prev = cfg[slot] ? JSON.parse(JSON.stringify(cfg[slot])) : null;
-  cfg[slot] = { all: on, at: Date.now(), lz: {}, lzAt: {} };
-  await setAiSources(cfg);
+  let prev = null;
+  await updateKv('aiSources', (cfg) => {
+    prev = cfg?.[slot] ? structuredClone(cfg[slot]) : null;
+    return { ...cfg, [slot]: { all: on, at: Date.now(), lz: {}, lzAt: {} } };
+  });
   return prev;
 }
 export async function restoreAiSlot(slot, prev) {
-  const cfg = await getAiSources();
-  if (prev) cfg[slot] = { ...prev, at: Date.now(), lzAt: Object.fromEntries(Object.keys(prev.lz || {}).map((id) => [id, Date.now()])) };
-  else delete cfg[slot];
-  await setAiSources(cfg);
+  const now = Date.now();
+  await updateKv('aiSources', (cfg) => {
+    const next = { ...cfg };
+    if (prev) next[slot] = { ...prev, at: now, lzAt: Object.fromEntries(Object.keys(prev.lz || {}).map((id) => [id, now])) };
+    else delete next[slot];
+    return next;
+  });
 }
 /** One Lernziel's own switch (wins over the master switch). */
 export async function setAiLz(slot, lzId, on) {
-  const cfg = await getAiSources();
-  const c = cfg[slot] ||= { all: false, at: 0, lz: {}, lzAt: {} };
-  c.lz = { ...(c.lz || {}), [lzId]: on };
-  c.lzAt = { ...(c.lzAt || {}), [lzId]: Date.now() };
-  await setAiSources(cfg);
+  await updateKv('aiSources', (cfg) => {
+    const c = { all: false, at: 0, ...cfg?.[slot] };
+    return { ...cfg, [slot]: { ...c, lz: { ...c.lz, [lzId]: on }, lzAt: { ...c.lzAt, [lzId]: Date.now() } } };
+  });
 }
 export const aiOn = (cfg, slot, lzId) => {
   const c = cfg?.[slot];
@@ -112,19 +118,30 @@ export const aiOn = (cfg, slot, lzId) => {
   return lzId in (c.lz || {}) ? !!c.lz[lzId] : !!c.all;
 };
 export const isFound = (t) => !!t?.found;
-const hiddenBy = (cfg) => (t) => isFound(t) && !aiOn(cfg, t.found.slot, t.found.lz);
-/** Ids of all hidden topics and their blocks (from the topic records — no block reads). */
+/* Hidden: found for a Lernziel whose switch is off, or for a subject you no longer take. A topic belongs to the subject
+   it was found for (found.option), not to the slot: after Physik/Mathematik → Wirtschaft und Recht the old blocks leave
+   every list. Nothing is deleted; choosing the old subject again brings them back. */
+const hiddenBy = ([cfg, matura]) => {
+  const chosen = new Map(matura?.configured ? subjectsFor(matura).map((x) => [x.slot, x.optionId]) : []);
+  return (t) => {
+    if (!isFound(t)) return false;
+    const { slot, lz, option } = t.found;
+    return (!!option && chosen.has(slot) && option !== chosen.get(slot)) || !aiOn(cfg, slot, lz);
+  };
+};
+const hiddenRule = async () => hiddenBy(await Promise.all([getAiSources(), getMatura()]));
+/** Ids of all hidden topics and their blocks (from the topic records, no block reads). */
 export async function hiddenIds() {
-  const [topics, cfg] = await Promise.all([db.all('topics'), getAiSources()]);
-  const hidden = topics.filter(hiddenBy(cfg));
+  const [topics, isHidden] = await Promise.all([db.all('topics'), hiddenRule()]);
+  const hidden = topics.filter(isHidden);
   return { topics: new Set(hidden.map((t) => t.id)), blocks: new Set(hidden.flatMap((t) => (t.groups || []).flatMap((g) => g.blockIds || []))) };
 }
 
 /* ---------- topics & blocks ---------- */
-/** Your topics, newest first. Topics whose "Generate with Claude" switch is off are left out unless asked for. */
+/** Your topics, newest first. Hidden ones (see above) are left out unless asked for. */
 export async function getTopics({ includeHidden = false } = {}) {
-  const [all, cfg] = await Promise.all([db.all('topics'), includeHidden ? null : getAiSources()]);
-  return (includeHidden ? all : all.filter((t) => !hiddenBy(cfg)(t))).sort((a, b) => b.createdAt - a.createdAt);
+  const [all, isHidden] = await Promise.all([db.all('topics'), includeHidden ? null : hiddenRule()]);
+  return (includeHidden ? all : all.filter((t) => !isHidden(t))).sort((a, b) => b.createdAt - a.createdAt);
 }
 export const getTopic = (id) => db.get('topics', id);
 export const getBlock = (id) => db.get('blocks', id);
@@ -133,19 +150,25 @@ export async function getBlocks(topicId) {
 }
 // files = [{ sourceId, blob, name, type }] — the original materials, kept for offline viewing.
 export async function saveTopic(topic, blocks, files = []) {
-  await db.putMany('blocks', blocks);
-  if (files.length) await db.putMany('sources', files.map((f) => ({ id: `${topic.id}:${f.sourceId}`, blob: f.blob, name: f.name, type: f.type })));
-  await db.put('topics', topic);
+  await db.atomic(['topics', 'blocks', 'sources'], (t) => {
+    blocks.forEach((b) => { t.put('blocks', b); });
+    files.forEach((f) => { t.put('sources', { id: `${topic.id}:${f.sourceId}`, blob: f.blob, name: f.name, type: f.type }); });
+    t.put('topics', topic);
+  });
 }
 export async function deleteTopic(id) {
   const [blocks, topic] = await Promise.all([getBlocks(id), getTopic(id)]);
-  await db.delMany('blocks', blocks.map((b) => b.id));
-  const figureIds = blocks.flatMap((b) => (b.figures || []).map((f) => f.id)).filter(Boolean);
-  if (figureIds.length) await db.delMany('media', figureIds);
-  await db.delMany('progress', [...blocks.map((b) => b.id), `topic:${id}`]);
-  await db.delMany('kv', blocks.map((b) => `mem:${b.id}`)); // memory echoes of these blocks
-  await db.delMany('sources', [id, ...(topic?.sources || []).map((s) => `${id}:${s.id}`)]);
-  await db.del('topics', id);
+  const ids = blocks.map((b) => b.id);
+  const figures = blocks.flatMap((b) => (b.figures || []).map((f) => f.id)).filter(Boolean);
+  await db.atomic(['topics', 'blocks', 'progress', 'kv', 'sources', 'media'], (t) => {
+    const del = (store, keys) => keys.forEach((k) => { t.del(store, k); });
+    del('blocks', ids);
+    del('media', figures);
+    del('progress', [...ids, `topic:${id}`]);
+    del('kv', ids.map((b) => `mem:${b}`)); // questions of these blocks that would come back
+    del('sources', [id, ...(topic?.sources || []).map((x) => `${id}:${x.id}`)]);
+    del('topics', [id]);
+  });
 }
 // Lumen only uses blocks made from YOUR material. Topics Claude wrote without material (a removed
 // feature, Dec 2026) are deleted wherever they still exist; the deletion syncs to the other devices.
@@ -174,12 +197,17 @@ export function freshProgress(p) {
 export async function getProgress(id) {
   return freshProgress({ ...blank(id), ...((await db.get('progress', id)) || {}) });
 }
-export async function updateProgress(id, fn) {
-  const p = await getProgress(id);
-  fn(p);
-  delete p.recall;
-  await db.put('progress', p);
-  return p;
+/** Changes the progress of one block: fn(p) edits it in place. One step, so two savings at the same moment both count. */
+export function updateProgress(id, fn) {
+  return db.atomic(['progress', 'kv'], async (t) => {
+    const [saved, journey] = await Promise.all([t.get('progress', id), t.get('kv', 'journey')]);
+    const p = freshProgress({ ...blank(id), ...(saved || {}) });
+    fn(p);
+    delete p.recall;
+    if (!saved && journey?.value?.epoch) p.epoch = journey.value.epoch; // which journey it belongs to (sync/merge.js)
+    t.put('progress', p);
+    return p;
+  });
 }
 export async function progressMap() {
   const all = await db.all('progress');
@@ -188,12 +216,16 @@ export async function progressMap() {
 
 // Math blocks (with exercise templates) also need "secure": 3 generated exercises in a row in the trainer.
 export const needsSecure = (lb) => (lb?.math?.templates?.length || 0) > 0;
-export const blockDone = (p, lb) => !!p?.examPassed && (!needsSecure(lb) || !!p.mathSecure);
+/** What an imported block lacks counts as done, otherwise the Mega Story would wait for it forever. */
+const nothingIn = (list) => Array.isArray(list) && !list.length;
+const noExam = (lb) => nothingIn(lb?.exam) && nothingIn(lb?.quiz) && nothingIn(lb?.facts) && !needsSecure(lb);
+const examDone = (p, lb) => !!p?.examPassed || (noExam(lb) && (!!p?.storyDone || nothingIn(lb?.story?.scenes)));
+export const blockDone = (p, lb) => examDone(p, lb) && (!needsSecure(lb) || !!p?.mathSecure);
 
 export function blockStatus(p, lb) {
   if (blockDone(p, lb)) return { key: 'complete', label: 'Complete', cls: 'good' };
   if (p.examPassed) return { key: 'secure', label: 'Exam ✓ · train to secure', cls: 'warn' };
-  if (p.storyDone) return { key: 'exam', label: 'Exam ready', cls: 'warn' };
+  if (p.storyDone || nothingIn(lb?.story?.scenes)) return { key: 'exam', label: 'Exam ready', cls: 'warn' };
   if (p.storyStep > 0) return { key: 'learning', label: 'In progress', cls: 'accent' };
   return { key: 'new', label: 'New', cls: '' };
 }

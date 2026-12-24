@@ -649,7 +649,12 @@ body::before {
 
 
 /* ===== new: data ===== */
-/* (rules of this part go here) */
+/* Can't save: stays on top of everything until it works again (core/storage-alert.js) */
+.storage-alert {
+  position: fixed; z-index: 90; left: 50%; transform: translateX(-50%); bottom: calc(var(--safe-b) + var(--s3)); width: min(94vw, 480px);
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); padding: var(--s4); background: var(--float); box-shadow: var(--lift);
+}
+.storage-alert .grow { flex: 1 1 220px; }
 /* ===== end: data ===== */
 
 
