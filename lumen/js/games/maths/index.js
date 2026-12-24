@@ -16,9 +16,9 @@ const LIST = [
   ['guess', 'Guess first, then calculate', 'bolt', 'Set your gut feeling, then see how close you were', () => import('./guess.js')],
 ];
 
-/** 'rm-mathematik-01-1' → does this exercise have tasks for it? */
+/** 'rm-mathematik-mathematik-01-1' (subject, then block) → does this exercise have tasks for it? */
 function has(id, lb) {
-  const [, course, block] = /^rm-(sf-physik-am|mathematik|physik)-(.+)$/.exec(String(lb?.id || '')) || [];
+  const [, course, block] = /^rm-(?:sf-physik-am|mathematik|physik)-(.+)-(\d+-\d+)$/.exec(String(lb?.id || '')) || [];
   return !!course && (blocks[id][course] || '').split(' ').includes(block);
 }
 
