@@ -166,6 +166,7 @@ function placeToasts() {
   if (at && at !== bottom) box.style.translate = `0 ${at - bottom}px`;
 }
 addEventListener('scrollend', placeToasts);
+addEventListener('hashchange', () => setTimeout(placeToasts, 450));
 addEventListener('resize', placeToasts);
 
 /**

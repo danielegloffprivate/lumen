@@ -145,7 +145,7 @@ function playProtein(stage, t, ctx) {
   const groups = (a, b) => { const out = []; for (const z of B) { const w = amino(a + b + z), g = out.find((x) => x[1] === w); if (g) g[0] += z; else out.push([z, w]); } return out; };
   const boxes = {}, head = (x) => h('b', { 'aria-hidden': 'true', class: 'codon-first' }, x);
   const table = h('div', { class: 'codon-table' }, h('span'), [...B].map(head), [...B].map((a) => [head(a), [...B].map((b) => (boxes[a + b] = h('button', { 'data-v': a + b, 'aria-label': `${a}${b}: ${groups(a, b).map(([z, w]) => `${[...z].join(' ')} ${w}`).join(', ')}`, onclick: () => tapBox(a + b), class: 'codon-cell' },
-    groups(a, b).map(([z, w]) => h('div', { class: 'nowrap' }, h('span', { class: 'muted' }, z), ' ', h('b', null, w))))))]));
+    groups(a, b).map(([z, w]) => h('div', null, h('span', { class: 'muted' }, z), ' ', h('b', null, w))))))]));
   const label = h('p', { class: 'no-gap' }), keys = h('div', { class: 'pick-row codon-pick' }), dock = h('div', { class: 'ex-do codon-ask', 'aria-live': 'polite' }, label, keys);
   const lab = h('div', null, h('div', { class: 'small muted codon-head' }, 'Row = 1st base, column = 2nd base, grey letters = 3rd base'), table);
   const help = way('Show me this one', () => { ctx.slip(); ctx.say(null, `**${codons[i]}** stands for **${amino(codons[i])}**.`); put(); });
