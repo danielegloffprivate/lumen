@@ -11,9 +11,14 @@ const maxMap = (a = {}, b = {}) => {
 
 function mergeProgress(a, b) {
   const base = newer(a, b);
+  // An unfinished story starts again the next day: scenes from an earlier day don't count (see freshProgress).
+  const storyAt = Math.max(a.storyAt || 0, b.storyAt || 0);
+  const day = (t) => new Date(t).toDateString();
+  const step = (p) => (storyAt && day(p.storyAt || 0) !== day(storyAt) ? 0 : p.storyStep || 0);
   return {
     ...base,
-    storyStep: Math.max(a.storyStep || 0, b.storyStep || 0),
+    storyStep: Math.max(step(a), step(b)),
+    storyAt: storyAt || undefined,
     storyDone: !!(a.storyDone || b.storyDone),
     plays: maxMap(a.plays, b.plays),
     best: maxMap(a.best, b.best),

@@ -259,7 +259,7 @@ export default async function storyView(root, { id }) {
     i++;
     await logActivity({ type: 'scene', ms: Date.now() - sceneStart, score: right + (hadChallenge && firstTry ? 1 : 0), max: tasks + (hadChallenge ? 1 : 0), blockId: id, topicId: lb.topicId });
     if (!replay) {
-      await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i); pp.lastPlayed = Date.now(); });
+      await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i); pp.storyAt = pp.lastPlayed = Date.now(); });
     }
     if (again != null && i > again) await setReplay(id, again = i >= scenes.length ? null : i);
     if (i >= scenes.length) return finish();
@@ -275,7 +275,7 @@ export default async function storyView(root, { id }) {
       scenes[i]?.heading ? h('div', { class: 'card', style: { textAlign: 'left' } },
         h('div', { class: 'small faint' }, 'Coming up next…'),
         h('div', { class: 'narration hang', style: { fontWeight: 600 } }, `“${scenes[i].heading}”`)) : null,
-      h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” ${scenes.length - i === 1 ? 'is' : 'are'} waiting for a later step.`),
+      h('p', { class: 'muted' }, `${scenes.length - i === 1 ? 'One more scene' : `${scenes.length - i} more scenes`} of “${lb.story.title || lb.title}” left. Finish today: tomorrow an unfinished story starts again from the beginning.`),
       h('a', { class: 'btn primary block', href: '#/mega' }, 'Continue Mega Story'),
       h('button', { class: 'btn ghost block', onclick: () => { playedThisEpisode = -Infinity; showScene(); } }, 'Keep going with this story')));
   }

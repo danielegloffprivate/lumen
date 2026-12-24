@@ -154,8 +154,14 @@ export async function getSourceFile(topicId, sourceId) {
 /* ---------- progress ---------- */
 const blank = (id) => ({ id, storyStep: 0, storyDone: false, plays: {}, best: {}, lastPlayed: 0, examBest: 0, examPassed: false, examAttempts: 0 });
 
+/** A story you started but didn't finish starts again the next day. storyAt: when you last finished a scene. */
+export function freshProgress(p) {
+  if (p.storyDone || !p.storyStep || dayKey(new Date(p.storyAt || p.lastPlayed || 0)) === dayKey()) return p;
+  return { ...p, storyStep: 0 };
+}
+
 export async function getProgress(id) {
-  return { ...blank(id), ...((await db.get('progress', id)) || {}) };
+  return freshProgress({ ...blank(id), ...((await db.get('progress', id)) || {}) });
 }
 export async function updateProgress(id, fn) {
   const p = await getProgress(id);
@@ -165,7 +171,7 @@ export async function updateProgress(id, fn) {
 }
 export async function progressMap() {
   const all = await db.all('progress');
-  return new Map(all.map((p) => [p.id, { ...blank(p.id), ...p }]));
+  return new Map(all.map((p) => [p.id, freshProgress({ ...blank(p.id), ...p })]));
 }
 
 // Math blocks (with exercise templates) also need "secure": 3 generated exercises in a row in the trainer.

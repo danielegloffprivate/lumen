@@ -104,8 +104,14 @@ export default async function megaView(root) {
       bar(1),
       told ? h('p', { class: 'narration' }, rich(told.text)) : null,
       cliff ? h('p', { class: 'narration lead' }, rich(cliff.text)) : null,
-      h('a', { class: 'btn primary block', href: '#/' }, 'Done for today'),
-      step ? h('button', { class: 'btn ghost block', onclick: advance }, 'One more step') : null));
+      // An unfinished story starts again tomorrow, so finishing it is the first choice.
+      step?.left ? [
+        h('button', { class: 'btn primary block', onclick: advance }, `Finish the story: ${step.left.scenes} scene${step.left.scenes === 1 ? '' : 's'}, about ${fmtMin(step.left.min)}`),
+        h('a', { class: 'btn ghost block', href: '#/' }, 'Stop and start it again tomorrow'),
+      ] : [
+        h('a', { class: 'btn primary block', href: '#/' }, 'Done for today'),
+        step ? h('button', { class: 'btn ghost block', onclick: advance }, 'One more step') : null,
+      ]));
   }
 
   async function nothingReady() {

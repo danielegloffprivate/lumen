@@ -26,6 +26,12 @@ const daysBetween = (a, b) => Math.round((day0(b) - day0(a)) / 864e5);
 
 export const DEFAULT_LZ_MIN = 20; // per Lernziel, only until Claude has estimated the subject
 
+/** Scenes already replayed after a failed exam (null: no replay). An unfinished replay starts again the next day. */
+export function replayStep(mega, id) {
+  const step = mega?.replay?.[id];
+  return step > 0 && mega.replayDay?.[id] !== dayKey() ? 0 : step ?? null;
+}
+
 /**
  * What's left in one block, and the next concrete step.
  * `again`: scenes already replayed, if you chose to replay the story before the next exam try (see mega.js).
@@ -47,9 +53,9 @@ export function blockWork(lb, p = {}, speed = 1, again = null) {
   const practice = maths.length && !maths.some((g) => p.plays?.[g.id]) ? maths[0] : null;
   const practiceMin = practice ? practice.minutes * speed : 0;
   const r = (m) => Math.max(2, Math.round(m));
-  let step;
-  if (!p.storyDone) step = { kind: 'story', label: p.storyStep ? `Continue the story (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story', href: `#/story/${lb.id}`, min: r(storyMin) };
-  else if (replay) step = { kind: 'story', scene: again, label: again ? `Continue the replay (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story again', href: `#/story/${lb.id}`, min: r(storyMin) };
+  let step; // open: started today and not finished — Mega Story finishes it before anything else
+  if (!p.storyDone) step = { kind: 'story', open: p.storyStep > 0, label: p.storyStep ? `Continue the story (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story', href: `#/story/${lb.id}`, min: r(storyMin) };
+  else if (replay) step = { kind: 'story', open: again > 0, scene: again, label: again ? `Continue the replay (${left} scene${left === 1 ? '' : 's'} left)` : 'Start the story again', href: `#/story/${lb.id}`, min: r(storyMin) };
   else if (practice) step = { kind: 'practice', label: `Exercise: ${practice.name}`, href: `#/play/${lb.id}/${practice.id}`, min: r(practiceMin) };
   else if (!p.examPassed) step = { kind: 'exam', label: 'Take the block exam', href: `#/exam/lb/${lb.id}`, min: r(examMin) };
   else step = { kind: 'secure', label: 'Exercise trainer: 3 in a row', href: `#/play/${lb.id}/drill`, min: r(secureMin) };
@@ -115,14 +121,16 @@ export async function computePlan({ config, subjects, prog, activity }) {
     // Work through material in the order you added it, blocks in their topic order.
     // Learning order: easiest first, but never before the blocks it builds on (see course.js).
     const blocks = orderBlocks(st.blocks, st.topics, courses[subject.slot]);
-    let minutes = 0, blocksLeft = 0, next = null, firstDeferred = null;
+    let minutes = 0, blocksLeft = 0, next = null, firstDeferred = null, open = null;
     for (const b of blocks) {
-      const w = blockWork(b, prog.get(b.id), pace, mega?.value?.replay?.[b.id]);
+      const w = blockWork(b, prog.get(b.id), pace, replayStep(mega?.value, b.id));
       if (!w) continue;
       minutes += w.minutes; blocksLeft++;
       if (deferred.has(b.id)) { firstDeferred ||= { ...w.step, block: b }; continue; }
       if (!next) next = { ...w.step, block: b };
+      if (w.step.open) open ||= { ...w.step, block: b };
     }
+    next = open || next;
     next ||= firstDeferred; // everything left is skipped: then the skipped one after all
     // Lernziele without (enough) material: the course map's estimate (content × difficulty × revision of the
     // ready-made pack), else Claude's from your uploads; fallbacks: the average of those, else a default.

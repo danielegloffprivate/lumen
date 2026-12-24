@@ -3,8 +3,9 @@
 // One EPISODE per day: it lasts until you've done today's minimum from the study plan, plus a bit
 // (EXTRA), so one episode = enough for the day. An episode is a chain of short STEPS:
 //  • the most urgent subject according to your study plan comes first,
-//  • subjects alternate (never the same twice in a row — interleaving helps memory),
-//  • every 3rd step is a quick review of something you finished a while ago (spaced repetition: a block comes back
+//  • a story you started is finished first, because an unfinished one starts again the next day (see freshProgress),
+//  • otherwise subjects alternate (never the same twice in a row — interleaving helps memory),
+//  • at the latest every 3rd step (but never inside a story) is a quick review of something you finished a while ago (spaced repetition: a block comes back
 //    after 3 days, then 6, 12, 24, 30 — each review doubles the gap),
 //  • now and then: "Teach it back" (at least 5 steps apart) or a short oral exam question (at least 8 apart) — each
 //    one waits for the next free step instead of being lost when a review takes its turn,
@@ -23,7 +24,7 @@
 import { db } from '../core/db.js';
 import { blockDone, dayKey } from '../core/store.js';
 import { gamesFor, handsOnFor } from '../core/registry.js';
-import { computePlan } from './plan.js';
+import { computePlan, replayStep } from './plan.js';
 import { getSettings } from '../core/store.js';
 import { getCourses } from './course.js';
 import { readyFor } from './readymade.js';
@@ -114,7 +115,7 @@ export function cliffhanger(step) {
   const setting = step.lead || step.block?.story?.setting;
   const text = {
     story: `Tomorrow the path leads into the ${region}. ${setting || `A new story is waiting: “${title}”.`}`,
-    continue: step.nextScene ? `The story of “${title}” isn’t over. Tomorrow, back in the ${region}: “${step.nextScene}”…` : `The story of “${title}” isn’t over. What happens next in the ${region}?`,
+    continue: `The story of “${title}” isn’t finished. Tomorrow it starts again from the beginning, in the ${region}.`,
     exam: `Tomorrow the guardians of the ${region} wait at the gate. They will test you on “${title}”. Will you be ready?`,
     practice: `Tomorrow a workshop in the ${region}: there you try out “${title}” with your own hands.`,
     secure: `Tomorrow a fragile bridge in the ${region}: it only holds if your method sits — “${title}”.`,
@@ -136,7 +137,7 @@ export async function startStep(step) {
   if (step.kind === 'review' && step.block?.id) reviewed[step.block.id] = (reviewed[step.block.id] || 0) + 1;
   await saveMega({
     ...m, legs: n, open: { date: dayKey(), href: step.href, blockId: step.block?.id || null, lead: step.intro }, history: [...m.history, step.subject.slot].slice(-12), blocks, current, reviewed,
-    ...(step.kind === 'explain' ? { lastExplain: n } : step.kind === 'oral' ? { lastOral: n } : step.kind === 'material' ? { lastMaterial: n } : {}),
+    ...(step.kind === 'review' ? { lastReview: n } : step.kind === 'explain' ? { lastExplain: n } : step.kind === 'oral' ? { lastOral: n } : step.kind === 'material' ? { lastMaterial: n } : {}),
   });
 }
 
@@ -166,9 +167,9 @@ export async function setReplay(blockId, step) {
   const m = await getMega();
   const replay = { ...(m.replay || {}) };
   if (step == null) { if (!(blockId in replay)) return; delete replay[blockId]; } else replay[blockId] = step;
-  await saveMega({ ...m, replay });
+  await saveMega({ ...m, replay, replayDay: { ...(m.replayDay || {}), [blockId]: dayKey() } });
 }
-export const getReplay = async (blockId) => (await getMega()).replay?.[blockId];
+export const getReplay = async (blockId) => replayStep(await getMega(), blockId);
 
 /** Chronicle: the outro of a recently played block that is now mastered and hasn't been told yet. */
 export async function pendingChronicle(prog, blocksById) {
@@ -260,7 +261,8 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
   // 1) Learning steps: urgency from the plan, damped for subjects you just did.
   const learn = plan.subjects.filter((x) => x.next && allowed(x))
     .map((x) => ({ x, score: (x.urgency + 0.01) * variety(x.subject.slot) }))
-    .sort((a, b) => b.score - a.score);
+    .sort((a, b) => !!b.x.next.open - !!a.x.next.open || b.score - a.score);
+  const inStory = !!learn[0]?.x.next.open;
 
   // 2) Reviews: finished blocks you haven't touched for a few days (stalest first).
   const now = Date.now();
@@ -301,14 +303,14 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     .sort((a, b) => b.urgency - a.urgency)[0];
 
   let ep = null;
-  // Every 3rd episode is a review — from a different subject than the last episode when possible.
-  let review = n % 3 === 0 ? (reviews.find((r) => r.x.subject.slot !== last) || (learn.length ? null : reviews[0])) : (!learn.length ? reviews[0] : null);
+  // Every 3rd step is a review — from a different subject than the last episode when possible.
+  let review = inStory ? null : (mega.lastReview ? n - mega.lastReview >= 3 : n >= 3) ? (reviews.find((r) => r.x.subject.slot !== last) || (learn.length ? null : reviews[0])) : (!learn.length ? reviews[0] : null);
   // A low-energy day never starts an 8-minute exam if a short review is possible.
-  if (!review && mini && learn.length && ['exam', 'secure'].includes(learn[0].x.next.kind)) review = reviews.find((r) => r.x.subject.slot !== last) || reviews[0] || null;
+  if (!review && mini && !inStory && learn.length && ['exam', 'secure'].includes(learn[0].x.next.kind)) review = reviews.find((r) => r.x.subject.slot !== last) || reviews[0] || null;
   // Due by distance from the last one, so a review taking a step doesn't cancel them — they move to the next step.
-  const gapStep = !review && materialDue && learn.length && material.length ? material[0] : null;
-  const ex = !review && !gapStep && !mini && n - (mega.lastExplain || 0) >= EXPLAIN_EVERY ? explain() : null;
-  const or = !review && !gapStep && !ex && !mini && n - (mega.lastOral ?? (4 - ORAL_EVERY)) >= ORAL_EVERY && settings.apiKey && navigator.onLine ? oral() : null;
+  const gapStep = !review && !inStory && materialDue && learn.length && material.length ? material[0] : null;
+  const ex = !review && !inStory && !gapStep && !mini && n - (mega.lastExplain || 0) >= EXPLAIN_EVERY ? explain() : null;
+  const or = !review && !inStory && !gapStep && !ex && !mini && n - (mega.lastOral ?? (4 - ORAL_EVERY)) >= ORAL_EVERY && settings.apiKey && navigator.onLine ? oral() : null;
   if (review) {
     const r = review;
     ep = { kind: 'review', x: r.x, block: r.block, title: r.block.title, label: `Review: ${r.game.name}`, href: `#/play/${r.block.id}/${r.game.id}?mega=1`, min: r.game.minutes || 2, extra: `${Math.round(r.stale)} days since you last practised it.` };
@@ -333,6 +335,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
       label: isStory ? (scenesPer === 1 ? 'Story: 1 scene' : `Story: up to ${scenesPer} scenes`) : s.label,
       href: `${s.href}?mega=1${isStory ? `&scenes=${scenesPer}` : ''}`,
       min: isStory ? sceneMin + (s.label.startsWith('Start') ? 3 : 0) : s.min,
+      left: s.open ? { scenes: (s.block.story?.scenes?.length || 0) - (s.scene ?? p?.storyStep ?? 0), min: s.min } : null,
       nextScene: isStory ? s.block.story?.scenes?.[s.scene ?? p?.storyStep ?? 0]?.heading || '' : '',
     };
   } else if (material.length) {
@@ -346,7 +349,7 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     plan,
     episode: {
       n, kind: ep.kind, subject: ep.x.subject, region, title: ep.title, label: ep.label, href: ep.href, min: ep.min,
-      block: ep.block || null, nextScene: ep.nextScene || '',
+      block: ep.block || null, left: ep.left || null, nextScene: ep.nextScene || '',
       intro: storyIntro(ep, region, n, courses[ep.x.subject.slot], ctx.prog),
       lead: ep.block ? courses[ep.x.subject.slot]?.blocks?.[ep.block.id]?.intro || '' : '',
     },

@@ -7,7 +7,7 @@
 //   right, sure      → one box up: back in 3, 7, 14, 30, 60 days
 // "Sure but wrong" is flagged as a surprise: those come back first (hypercorrection effect).
 import { db } from './db.js';
-import { getBlock, getActivity, dayKey, hiddenIds } from './store.js';
+import { getBlock, getActivity, dayKey, hiddenIds, progressMap } from './store.js';
 import { sample, shuffle } from './ui.js';
 
 const DAY = 864e5;
@@ -132,10 +132,13 @@ export async function carryMemory(oldLb, newLb) {
   return moved;
 }
 
-/** Memory of every block you can see (blocks whose "Generate with Claude" switch is off are left out). */
+/** Only blocks whose story you finished get refreshers: an unfinished one starts again anyway. */
+const finishedIds = async () => new Set([...(await progressMap()).values()].filter((p) => p.storyDone || p.examPassed).map((p) => p.id));
+
+/** Memory of every finished block you can see (blocks whose "Generate with Claude" switch is off are left out). */
 export async function allMemory() {
-  const [rows, hidden] = await Promise.all([db.all('kv'), hiddenIds()]);
-  return rows.filter((r) => String(r.key).startsWith('mem:') && !hidden.blocks.has(r.key.slice(4)))
+  const [rows, hidden, finished] = await Promise.all([db.all('kv'), hiddenIds(), finishedIds()]);
+  return rows.filter((r) => String(r.key).startsWith('mem:') && finished.has(r.key.slice(4)) && !hidden.blocks.has(r.key.slice(4)))
     .map((r) => ({ blockId: r.key.slice(4), items: r.value?.items || {} }));
 }
 
@@ -179,8 +182,8 @@ async function resolve(list, limit) {
 /** Warm-up: questions about what you did on your last study day before today (yesterday, usually). */
 export async function warmupItems(limit = 3, only = null) {
   const today = dayKey();
-  const hidden = (await hiddenIds()).blocks;
-  const log = (await getActivity()).filter((a) => a.day < today && a.blockId && !hidden.has(a.blockId) && (!only || only.has(a.blockId)));
+  const [{ blocks: hidden }, finished] = await Promise.all([hiddenIds(), finishedIds()]);
+  const log = (await getActivity()).filter((a) => a.day < today && a.blockId && finished.has(a.blockId) && !hidden.has(a.blockId) && (!only || only.has(a.blockId)));
   if (!log.length) return { day: null, items: [] };
   const lastDay = log[log.length - 1].day;
   const blockIds = [...new Set(log.filter((a) => a.day === lastDay).map((a) => a.blockId))];
