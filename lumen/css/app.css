@@ -684,7 +684,30 @@ body::before {
 
 
 /* ===== new: maths ===== */
-/* (rules of this part go here) */
+/* The frame of the maths and hands-on exercises (js/games/maths/frame.js) */
+.ex-round { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s3); align-items: center; margin-bottom: var(--s4); }
+.ex-goal:focus, .ex-do:focus { outline: none; } /* gets the focus only to start reading there */
+.ex-fb, .ex-fb + .btn { scroll-margin-block: var(--s4) calc(var(--safe-b) + 5rem); } /* clear of the calculator button */
+.ex-fb .feedback b:last-child { margin-bottom: 0; }
+.feedback.note { background: oklch(.78 .11 58 / .1); } /* neither right nor wrong */
+.options > .option.later { opacity: .4; }
+.math-field[aria-invalid="true"], .ex-fields .input[aria-invalid="true"] { border-color: var(--bad); }
+.ex-fields { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s4); }
+.ex-fact { padding: var(--s1) 0; }
+.ex-fact.ok { color: var(--good); }
+.ex-fact.ok::after { content: " ✓"; font-weight: var(--w-head); }
+[data-tile] { position: relative; }
+[data-tile].ok::after {
+  content: "✓"; position: absolute; top: 0; right: var(--s1);
+  color: var(--good); font-size: var(--t-s); font-weight: var(--w-head); line-height: 1.4;
+}
+/* name − [slider] + value: the two buttons move it by one step */
+.slide:has(.slide-step) { grid-template-columns: minmax(2rem, auto) 44px minmax(0, 1fr) 44px 3rem; gap: var(--s1); }
+.slide-step {
+  width: 44px; height: 44px; padding: 0; border: 0; background: var(--card-2); box-shadow: var(--lift-s);
+  font-size: var(--t-l); font-weight: var(--w-strong); cursor: pointer;
+}
+.slide-step:disabled { opacity: .35; cursor: default; }
 /* ===== end: maths ===== */
 
 
