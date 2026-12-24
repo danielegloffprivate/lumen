@@ -17,7 +17,7 @@ const EXPLAIN_SCHEMA = obj({ verdict: { type: 'string', enum: ['solid', 'partly'
 /** Check a 2-sentence explanation. Returns { verdict: solid|partly|off, feedback, missing }. */
 export async function checkExplanation({ concept, reference, context = [], answer, language = 'German', signal }) {
   const { data } = await generateJSON({
-    system: `You are a warm, precise tutor for a Swiss Matura student with ADHD. The student explained a concept in their own words (it may be dictated, so ignore typos and missing punctuation). Judge only whether the MEANING is right and complete enough for the Matura.
+    system: `You are a warm, precise tutor for a Swiss Matura student. Keep it short and concrete. The student explained a concept in their own words (it may be dictated, so ignore typos and missing punctuation). Judge only whether the MEANING is right and complete enough for the Matura.
 verdict: "solid" = correct and covers the core; "partly" = right direction but something important is missing or vague; "off" = wrong or confused.
 feedback: ONE short, encouraging sentence (max 20 words) that names what was good or what is wrong.
 missing: the one most important thing missing or wrong, in max 15 words, or "" if solid.

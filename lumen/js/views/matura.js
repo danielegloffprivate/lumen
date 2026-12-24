@@ -1,4 +1,4 @@
-// Matura: all subjects on top, your statistics below. Both fold away.
+// Matura: all subjects and how far you are, then plan and setup, statistics, and at the end the story's settings and saves.
 import { h, topbar, panel, mark, empty } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { getTopics, progressMap, getActivity, getTrials } from '../core/store.js';
@@ -14,50 +14,110 @@ export default async function maturaView(root) {
   root.append(topbar('Matura', { back: null }));
   const [topics, prog, activity, { config, subjects }] = await Promise.all([getTopics({ includeHidden: true }), progressMap(), getActivity(), loadMatura()]);
   if (!config.configured) {
-    root.append(empty('matura', 'Set up your Matura', 'Choose your 12 subjects and exam dates. Lumen loads the official Lernziele for each.', h('a', { class: 'btn primary', href: '#/matura/setup' }, 'Choose subjects')));
+    root.append(empty('matura', 'Set up your Matura', 'A few short questions about your subjects and exam dates. Then you can start.',
+      h('a', { class: 'btn primary', href: '#/matura/setup' }, 'Set up my Matura')));
     return;
   }
   const states = (await Promise.all(subjects.map((s) => subjectState(s, prog).catch(() => null)))).filter(Boolean);
   const trials = (await Promise.all(subjects.map((s) => getTrials(s.slot)))).flat();
-  const days = [config.dates?.part1, config.dates?.part2].map(daysUntil).filter((d) => d != null && d >= 0);
 
   // The same subject can be both a Grundlagenfach and your Ergänzungsfach: say which is which.
   for (const st of states) {
     const twice = states.filter((x) => x.subject.name.split(' (')[0] === st.subject.name.split(' (')[0]).length > 1;
-    const tag = { schwerpunkt: 'SF', ergaenzung: 'EF' }[st.subject.slot];
+    const tag = { schwerpunkt: 'Schwerpunktfach', ergaenzung: 'Ergänzungsfach' }[st.subject.slot];
     if (twice && tag) st.subject.name += ` (${tag})`;
   }
 
-  root.append(await journeyBar());
-
   /* ---- Subjects ---- */
+  const done = new Map(states.map((st) => [st, soFar(st, prog)]));
+  const all = [...done.values()].reduce((s, x) => ({ scenes: s.scenes + x.scenes, stories: s.stories + x.stories, blocks: s.blocks + x.blocks }), { scenes: 0, stories: 0, blocks: 0 });
   const list = h('div');
+  if (all.scenes) list.append(h('p', { class: 'so-far' }, h('b', null, 'So far: '), progressText(all), '.'));
   for (const part of [1, 2]) {
-    list.append(h('h3', { class: 'group' }, `${part}. Teilprüfung`), h('div', { class: 'rows' }, states.filter((s) => s.subject.part === part).map((st) =>
-      h('a', { class: 'list-row', href: `#/subject/${st.subject.slot}` }, mark(st.subject),
-        h('div', { class: 'grow' },
-          h('div', { class: 'row spread' }, h('b', { class: 'ellipsis' }, st.subject.name), h('span', { class: 'small muted num' }, `${st.mastered} / ${st.total}`)),
-          h('div', { class: 'bar two', role: 'img', 'aria-label': `${st.mastered} of ${st.total} Lernziele mastered, ${st.covered} covered` },
-            h('i', { class: 'soft', style: { width: pct(st.coveredPct) } }), h('i', { style: { width: pct(st.masteredPct) } }))),
-        icon('next', 18)))));
+    list.append(h('h3', { class: 'group' }, h('span', { lang: 'de' }, `${part}. Teilprüfung`), partDate(config, part)),
+      h('div', { class: 'rows' }, states.filter((s) => s.subject.part === part).map((st) => subjectRow(st, done.get(st)))));
   }
-  list.append(
-    h('div', { class: 'row small muted legend' }, h('i', { class: 'swatch' }), 'mastered', h('i', { class: 'swatch soft' }), 'covered by your blocks'),
-    h('div', { class: 'btn-row' }, h('a', { class: 'btn', href: '#/plan' }, 'Study plan'), h('a', { class: 'btn', href: '#/matura/setup' }, 'Edit subjects')));
-  root.append(panel('subjects', 'Subjects', { summary: days.length ? `${Math.min(...days)} days to your next exam` : 'No exam date set' }, list));
+  list.append(h('div', { class: 'row small muted legend' }, h('i', { class: 'swatch soft' }), 'learned in stories', h('i', { class: 'swatch' }), 'exam passed'));
+  root.append(panel('subjects', 'Subjects', { summary: nextExam(config) }, list));
+
+  root.append(h('nav', { class: 'panel page-links', 'aria-label': 'Plan and setup' },
+    pageLink('#/plan', 'target', 'Study plan', 'What is left until your exams'),
+    pageLink('#/matura/setup', 'calendar', 'Subjects and exam dates', 'Change a choice or a date')));
 
   /* ---- Statistics ---- */
   const total = activity.length ? performance({ states, activity, topics, trials }) : [];
-  root.append(panel('stats', 'Statistics', { summary: total.length ? `${fmtMin(total.reduce((s, r) => s + r.ms, 0) / 6e4)} studied so far` : 'Starts with your first episode' },
-    total.length ? [strengths(total), time(states, activity, topics), results(total)] : h('p', { class: 'muted' }, 'Play a story scene and your results appear here.')));
+  root.append(panel('stats', 'Statistics', { open: false, summary: total.length ? `${fmtMin(total.reduce((s, r) => s + r.ms, 0) / 6e4)} studied so far` : 'Starts with your first scene' },
+    total.length ? [strengths(total), time(states, activity, topics), results(total)] : h('p', { class: 'muted' }, 'Finish a story scene and your results appear here.')));
+
+  /* ---- Rarely needed: the story's settings and the saves ---- */
+  root.append(panel('journeys', 'Edit Mega Story and saves', { open: false, summary: 'Change the plan, load a save, start again' }, await journeyBar()));
 }
 
+const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+/** What is behind you in one subject. A single scene already counts, long before a whole Lernziel is mastered. */
+function soFar(st, prog) {
+  let scenes = 0, stories = 0, blocks = 0, allScenes = 0;
+  for (const b of st.blocks) {
+    const n = b.story?.scenes?.length || 1, p = prog.get(b.id);
+    allScenes += n;
+    if (!p) continue;
+    scenes += p.storyDone ? n : Math.min(n, p.storyStep || 0);
+    if (p.storyDone) stories++;
+    if (p.examPassed) blocks++;
+  }
+  return { scenes, stories, blocks, learned: allScenes ? scenes / allScenes : 0, passed: st.blocks.length ? blocks / st.blocks.length : 0 };
+}
+const progressText = ({ scenes, stories, blocks }) => [
+  plural(scenes, 'scene'), stories ? plural(stories, 'story', 'stories') : '', blocks ? `${plural(blocks, 'exam')} passed` : '',
+].filter(Boolean).join(', ');
+
+function subjectRow(st, d) {
+  const open = st.missing + st.partial;
+  const text = !st.blocks.length ? 'No blocks yet' : d.scenes ? progressText(d) : 'Not started yet';
+  // A bar over everything the exam asks: parts without blocks stay empty.
+  const width = (x) => (x ? `max(4px, ${pct(x * st.coveredPct)})` : '0');
+  return h('a', { class: 'list-row', href: `#/subject/${st.subject.slot}` }, mark({ name: st.subject.name.split(' (')[0] }),
+    h('div', { class: 'grow' }, h('b', { class: 'subject-name', lang: 'de' }, st.subject.name),
+      h('div', { class: 'small muted' }, text, st.blocks.length && open ? `, ${open} of ${st.total} Lernziele without blocks` : ''),
+      h('div', { class: 'bar two', 'aria-hidden': 'true' }, h('i', { class: 'soft', style: { width: width(d.learned) } }), h('i', { style: { width: width(d.passed) } }))),
+    icon('next', 18));
+}
+
+const inDays = (d) => (d === 0 ? 'today' : d === 1 ? 'tomorrow' : `in ${d} days`);
+function nextExam(config) {
+  const next = ['part1', 'part2'].map((k) => ({ days: daysUntil(config.dates?.[k]), assumed: config.assumed?.[k] }))
+    .filter((x) => x.days != null && x.days >= 0).sort((a, b) => a.days - b.days)[0];
+  return next ? `Next exam ${inDays(next.days)}${next.assumed ? ' (assumed date)' : ''}` : 'No exam date ahead';
+}
+function partDate(config, part) {
+  const key = config.dates?.[`part${part}`] ? `part${part}` : `part${3 - part}`;
+  const iso = config.dates?.[key];
+  if (!iso) return null;
+  const days = daysUntil(iso);
+  const text = new Date(`${iso}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  return h('span', { class: 'part-date' }, days < 0 ? `over since ${text}` : `${text}${config.assumed?.[key] ? ' (assumed)' : ''}`);
+}
+
+const pageLink = (href, ic, title, text) => h('a', { class: 'list-row', href }, h('span', { class: 'mark', 'aria-hidden': 'true' }, icon(ic, 20)),
+  h('span', { class: 'grow' }, h('b', null, title), h('span', { class: 'small muted' }, text)), icon('next', 18));
+
+const CLEAR_GAP = 0.1; // closer than ten points is no difference worth a label
 function strengths(rows) {
+  const title = (text) => h('h3', { class: 'group' }, text);
+  const rated = rows.filter((r) => r.answers >= MIN_ANSWERS);
+  if (rated.length < 2) {
+    return h('div', null, title('Strongest and weakest'), h('p', { class: 'small muted' }, `Shown once you have answered ${MIN_ANSWERS} questions in at least two subjects.`));
+  }
+  const scores = rated.map((r) => r.accuracy), low = Math.min(...scores), high = Math.max(...scores);
   const { strongest, weakest } = ranking(rows);
-  const col = (title, items) => h('div', null, h('h3', { class: 'group' }, title), items.map((r) =>
-    h('a', { class: 'rank', href: `#/subject/${r.subject.slot}` }, h('span', { class: 'ellipsis' }, r.subject.name), h('b', { class: 'num' }, pct(r.accuracy)))));
-  return strongest.length ? h('div', { class: 'two-col' }, col('Strongest', strongest), col('Weakest', weakest))
-    : h('div', null, h('h3', { class: 'group' }, 'Strongest and weakest'), h('p', { class: 'small muted' }, `Shown once you have answered ${MIN_ANSWERS} questions in at least two subjects.`));
+  const top = strongest.filter((r) => r.accuracy - low >= CLEAR_GAP), bottom = weakest.filter((r) => high - r.accuracy >= CLEAR_GAP);
+  if (!top.length || !bottom.length) {
+    return h('div', null, title('Strongest and weakest'),
+      h('p', { class: 'small muted' }, `Your ${rated.length} subjects are all about the same: ${pct(low)}${pct(low) === pct(high) ? '' : ` to ${pct(high)}`} correct.`));
+  }
+  const col = (text, items) => h('div', null, title(text), items.map((r) =>
+    h('a', { class: 'rank', href: `#/subject/${r.subject.slot}` }, h('span', { class: 'ellipsis', lang: 'de' }, r.subject.name), h('b', { class: 'num' }, pct(r.accuracy)))));
+  return h('div', { class: 'two-col' }, col('Strongest', top), col('Needs practice', bottom));
 }
 
 const RANGES = [['7 days', 7], ['30 days', 30], ['All time', 0]];
@@ -66,9 +126,10 @@ function time(states, activity, topics) {
   const seg = h('div', { class: 'seg', role: 'group', 'aria-label': 'Time range' });
   const show = (n) => {
     seg.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('on', RANGES[k][1] === n); b.setAttribute('aria-pressed', String(RANGES[k][1] === n)); });
-    const rows = performance({ states, activity, topics, since: n ? Date.now() - n * 864e5 : 0 }).sort((a, b) => b.recentMs - a.recentMs);
+    const rows = performance({ states, activity, topics, since: n ? Date.now() - n * 864e5 : 0 }).filter((r) => r.recentMs > 0).sort((a, b) => b.recentMs - a.recentMs);
+    if (!rows.length) { body.replaceChildren(h('p', { class: 'small muted' }, 'Nothing studied in this time.')); return; }
     const max = Math.max(1, ...rows.map((r) => r.recentMs));
-    body.replaceChildren(...rows.map((r) => meter(r.subject, r.recentMs / max, r.recentMs ? fmtMin(Math.max(1, r.recentMs / 6e4)) : '–')));
+    body.replaceChildren(...rows.map((r) => meter(r.subject, r.recentMs / max, fmtMin(Math.max(1, r.recentMs / 6e4)))));
   };
   RANGES.forEach(([label, n]) => seg.append(h('button', { onclick: () => show(n) }, label)));
   show(30);
@@ -76,13 +137,15 @@ function time(states, activity, topics) {
 }
 
 function results(rows) {
-  const sorted = [...rows].sort((a, b) => (b.answers > 0) - (a.answers > 0) || (b.accuracy || 0) - (a.accuracy || 0));
+  const sorted = rows.filter((r) => r.answers || r.grade || r.oral).sort((a, b) => (b.answers > 0) - (a.answers > 0) || (b.accuracy || 0) - (a.accuracy || 0));
+  const rest = rows.length - sorted.length;
   return h('div', null, h('h3', { class: 'group' }, 'Your performance'), h('p', { class: 'small muted' }, 'Share of questions you answered correctly.'),
     sorted.map((r) => meter(r.subject, r.accuracy || 0, r.accuracy == null ? '–' : pct(r.accuracy),
-      [r.answers ? `${Math.round(r.right)} of ${r.answers} correct` : 'No answers yet', r.grade ? `Probeprüfung: Note ${r.grade}` : '', r.oral ? `Oral: Note ${r.oral.toFixed(1)}` : ''].filter(Boolean).join(', '))));
+      [r.answers ? `${Math.round(r.right)} of ${r.answers} correct` : 'No answers yet', r.grade ? `Probeprüfung (trial exam): grade ${r.grade}` : '', r.oral ? `Oral: grade ${r.oral.toFixed(1)}` : ''].filter(Boolean).join(', '))),
+    rest ? h('p', { class: 'small muted' }, sorted.length ? `${plural(rest, 'subject')} without answers yet.` : 'No answers yet.') : null);
 }
 
 const meter = (subject, share, value, note) => h('div', { class: 'meter' },
-  h('div', { class: 'row spread' }, h('span', { class: 'ellipsis' }, subject.name), h('b', { class: 'num' }, value)),
+  h('div', { class: 'row spread' }, h('span', { lang: 'de' }, subject.name), h('b', { class: 'num' }, value)),
   h('div', { class: 'bar', 'aria-hidden': 'true' }, h('i', { style: { width: share ? `max(4px, ${share * 100}%)` : '0' } })),
   note ? h('div', { class: 'small muted' }, note) : null);

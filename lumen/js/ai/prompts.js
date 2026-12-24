@@ -1,6 +1,6 @@
 // All prompt text in one place, so it can be tuned without touching logic.
 
-const LEARNER = `The learner has ADHD. Design for that:
+const LEARNER = `The learner works best in short, clear steps. Design for that:
 - Short, concrete sentences. One idea per sentence. No filler, no throat-clearing.
 - Vivid examples and analogies beat abstract definitions.
 - Bold (**like this**) only the 1–3 words per paragraph that carry the key fact.
