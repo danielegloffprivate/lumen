@@ -248,7 +248,7 @@ export default async function megaEdit(root) {
       choice('review', 'Repetition of a finished block', 'After 3 days, then 6, 12, 24 and 30. Never in the middle of a story.',
         [[3, 'Every 3rd'], [5, 'Every 5th'], [0, 'Off']]),
       choice('explain', 'Explain it in your own words', 'Two sentences about a block you finished.', [[5, 'Every 5th'], [10, 'Every 10th'], [0, 'Off']]),
-      choice('oral', 'Oral exam question', settings.apiKey ? 'For subjects with an oral exam.' : 'For subjects with an oral exam. Needs a Claude API key in Settings.',
+      choice('oral', 'Oral exam question', 'For subjects with an oral exam.',
         [[8, 'Every 8th'], [16, 'Every 16th'], [0, 'Off']]),
       usual);
   }

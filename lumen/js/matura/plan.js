@@ -15,6 +15,7 @@ import { handsOnFor } from '../core/registry.js';
 import { db, onAnyChange } from '../core/db.js';
 import { needsSecure, dayKey, addDays, dateKey, getTopics, getAiSources, progressMap, getActivity } from '../core/store.js';
 import { getMem, isMissed } from '../core/memory.js';
+import { missedKinds } from '../core/drafts.js';
 import { subjectState, loadMatura, complete, hasStory, hasExam, isEmpty, canDrill } from './model.js';
 import { orderBlocks, getCourses } from './course.js';
 import { blockParts, REVIEW, getSpeed } from './estimate.js';
@@ -155,7 +156,7 @@ export function failedExams(activity, prog) {
 async function openFails(activity, prog) {
   const today = dayKey(), out = new Map();
   await Promise.all([...failedExams(activity, prog)].map(async ([id, f]) => {
-    const missed = f.repaired ? 0 : Object.entries((await getMem(id)).items).filter(([k, s]) => !k.startsWith('s:') && isMissed(s)).length;
+    const missed = f.repaired ? 0 : Object.entries((await getMem(id)).items).filter(([k, s]) => !k.startsWith('s:') && isMissed(s)).length + (await missedKinds(id)).length;
     out.set(id, { today: f.day === today, missed });
   }));
   return out;
