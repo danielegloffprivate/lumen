@@ -409,7 +409,7 @@ export default async function storyView(root, { id }) {
     const facts = [`${scenes.length} scenes`, d.sum.max ? `${d.sum.right} of ${d.sum.max} questions right` : ''].filter(Boolean).join(', ');
     show(h('div', { class: 'fade-in stack' },
       h('h1', { class: 'center' }, 'Story complete'),
-      h('p', { class: 'center muted num' }, `${facts}.${max ? ` Recall round: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
+      h('p', { class: 'center muted' }, `${facts}.${max ? ` Recall round: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
       lb.story.ending ? h('div', { class: 'narration muted', lang }, h('p', null, rich(lb.story.ending))) : null,
       now ? h('p', { class: 'day-line num' }, leftToday(now.left)) : null,
       mega ? megaLink() : on ? stepButton(on) : null,
