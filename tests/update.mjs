@@ -87,7 +87,7 @@ await step('load again without the cache', async () => {
   site.change(broken);
   await look();
   await reloads(() => banner.locator('.btn').click({ timeout: 20000 }));
-  const fresh = page.getByRole('button', { name: 'Load Lumen again without the cache' });
+  const fresh = page.getByRole('button', { name: 'Reload without the cache' });
   await fresh.waitFor({ timeout: 20000 });
   await page.context().setOffline(true);
   await fresh.click();

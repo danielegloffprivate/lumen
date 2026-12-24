@@ -51,7 +51,7 @@
     var status = make('p', 'boot-status');
     status.setAttribute('role', 'status');
     var again = make('button', 'btn primary block', 'Try again');
-    var fresh = make('button', 'btn block', 'Load Lumen again without the cache');
+    var fresh = make('button', 'btn block', 'Reload without the cache');
     again.type = fresh.type = 'button';
     again.onclick = function () { run([again, fresh], status, 'Looking for a repaired version…', tryAgain); };
     fresh.onclick = function () { run([again, fresh], status, 'Loading Lumen again…', reloadFresh); };
