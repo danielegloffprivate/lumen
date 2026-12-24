@@ -676,7 +676,58 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 
 
 /* ===== new: exams ===== */
-/* (rules of this part go here) */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.exam-title { min-width: 0; }
+.exam-title b { display: block; font-weight: var(--w-strong); }
+.exam-title .small { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.35; }
+.exam-count { min-height: 44px; padding: 0 var(--s3); font-size: var(--t-s); }
+.btn[hidden] { display: none; }
+.exam-line { margin-bottom: var(--s5); }
+.exam-line:empty { margin: 0; }
+.exam-pips { gap: 3px; }
+.exam-pips i { height: 6px; background: none; box-shadow: inset 0 0 0 1px var(--line-2); }
+.exam-pips i.on { background: var(--accent); box-shadow: none; }
+.exam-pips i.cur { background: var(--text); box-shadow: none; }
+.exam-focus:focus { outline: none; }
+h2.exam-focus { line-height: 1.4; }
+.exam-kicker { margin: 0; }
+.exam-task { font-size: var(--t-m); line-height: 1.6; overflow-wrap: break-word; }
+.exam-note { margin: var(--s1) 0 0; color: var(--text); }
+.exam-note:empty { display: none; }
+.save-note { margin: 0 0 var(--s4); padding: var(--s4); background: var(--card-2); box-shadow: var(--lift); }
+.save-note[hidden] { display: none; }
+/* Overview: filled = answered, outlined = open. Problems stand above it with words. */
+.exam-todo { background: var(--card); box-shadow: var(--lift); padding: 0 var(--s4); }
+.exam-todo .list-row { width: 100%; border-width: 0 0 1px; background: none; text-align: left; cursor: pointer; }
+.exam-todo .list-row:last-child { border-bottom: 0; }
+.exam-snip { display: block; }
+.exam-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: var(--s2); }
+.exam-cell { min-height: 48px; padding: 0 var(--s1); border: 0; background: var(--card-2); box-shadow: var(--lift-s); font-variant-numeric: tabular-nums; cursor: pointer; }
+.exam-cell.open, .exam-cell.bad { background: none; box-shadow: inset 0 0 0 1px var(--line-2); color: var(--muted); }
+/* Trial exam */
+.exam-notice { margin: 0 0 var(--s4); padding: var(--s3) var(--s4); background: var(--card); box-shadow: var(--lift-s); }
+.exam-notice:empty { display: none; }
+.exam-count .bar { display: block; width: 64px; }
+.exam-switch { display: flex; align-items: center; gap: var(--s3); min-height: 48px; cursor: pointer; }
+.exam-original { white-space: pre-wrap; overflow-wrap: break-word; }
+.exam-text { min-height: 180px; }
+.exam-total { position: sticky; top: calc(env(safe-area-inset-top, 0px) + var(--s2)); z-index: 3; }
+.exam-sum { display: block; font-size: var(--t-xl); }
+.exam-model { color: var(--good); }
+/* Oral */
+.oral-clock { display: block; font-size: var(--t-2xl); }
+/* Result */
+.exam-review b, .exam-review .small { display: block; }
+.exam-mistake + .exam-mistake { margin-top: var(--s4); padding-top: var(--s4); border-top: 1px solid var(--line); }
+.exam-mistake > * + * { margin-top: var(--s3); }
+.exam-asked { font-weight: var(--w-strong); overflow-wrap: break-word; }
+.exam-answer { display: flex; gap: var(--s2); overflow-x: auto; }
+.exam-answer .small { display: block; }
+.exam-answer .grow { min-width: 0; }
+.exam-answer > .icon { margin-top: 2px; }
+.exam-answer.good > .icon { color: var(--good); }
+.exam-answer.bad > .icon { color: var(--bad); }
+.exam-part { display: flex; align-items: center; gap: var(--s1); }
 /* ===== end: exams ===== */
 
 
