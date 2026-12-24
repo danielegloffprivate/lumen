@@ -91,7 +91,7 @@ export default async function topicView(root, { id }) {
         h('div', { class: 'grow' },
           h('h3', null, 'Whole-topic exam'),
           h('div', { class: 'small muted' }, unlocked
-            ? (finalP.examAttempts ? `Best: ${Math.round(finalP.examBest * 100)}%${finalP.examPassed ? ', passed' : ''}` : `Everything, mixed together. ${pass}% to pass.`)
+            ? (finalP.examAttempts ? `Best: ${Math.floor(finalP.examBest * 100 + 1e-6)}%${finalP.examPassed ? ', passed' : ''}` : `Everything, mixed together. ${pass}% to pass.`)
             : `Unlocks when all blocks are complete (${blocks.length - done} to go).`))))));
 
   const sources = topicSources(topic);
