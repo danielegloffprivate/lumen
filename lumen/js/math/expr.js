@@ -316,7 +316,7 @@ export function cutTail(src) {
   const s = src.trim().replace(CURRENCY, '').replace(/\.-+$|(?<=[\d)%])[.…]+$/, '');
   // "3 sin(2)", "2 pi", "4 sqrt(2)" are calculations, not units ("5 min" is not the function min)
   const calculation = new RegExp(`^(${FUNC_NAMES.filter((f) => !/^(min|max|sign|ceil|floor|binom|isint|gcd)$/.test(f)).join('|')}|pi|e)(?![a-zäöüV])`);
-  const m = [/^(.*?[\d)!}])(\s*)((?:°\s*C\b|1?\/\s*(?=[a-zA-Zµμ°])|[a-zA-ZäöüÄÖÜµμΩ°%‰€$Å])(?:[^=;]*))$/, /^(.*(?:pi|[)\d]\s*e))(\s+)([a-zA-ZäöüµμΩ°%‰€$Å][^=;]*)$/]
+  const m = [/^(.*\d[eE][-+]?\d+)(\s*)([a-zA-ZäöüÄÖÜµμΩ°%‰€$Å][^=;]*)$/, /^(.*?[\d)!}])(\s*)((?:°\s*C\b|1?\/\s*(?=[a-zA-Zµμ°])|[a-zA-ZäöüÄÖÜµμΩ°%‰€$Å])(?:[^=;]*))$/, /^(.*(?:pi|[)\d]\s*e))(\s+)([a-zA-ZäöüµμΩ°%‰€$Å][^=;]*)$/]
     .map((re) => re.exec(s)).find((x) => x && !calculation.test(x[3].replace(/^1?\/\s*/, '')) && !/\)[^(]*$/.test(x[3].replace(/\([^()]*\)/g, '')));
   if (!m) return { num: s, tail: '' };
   return { num: m[1], tail: m[3].trim() };

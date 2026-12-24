@@ -1,7 +1,7 @@
 // Questions that come back: when, and which first.
 import assert from 'node:assert/strict';
 import test, { beforeEach, mock } from 'node:test';
-import { app, emptyDevice } from './app.mjs';
+import { app, db, emptyDevice } from './app.mjs';
 
 const memory = await app('core/memory.js');
 beforeEach(emptyDevice);
@@ -60,4 +60,15 @@ test('answers given at the same moment are all kept', async () => {
   const keys = ['a', 'b', 'c', 'd'].map((x) => memory.keyFor('q', x));
   await Promise.all(keys.map((k) => memory.recordAnswer({ blockId: 'b1', key: k, ok: false, sure: true })));
   assert.deepEqual(Object.keys((await memory.getMem('b1')).items).sort(), keys.sort());
+});
+
+test('more is due than there is time for: mistakes first, then the youngest, the well-known ones wait', async () => {
+  on(0);
+  const quiz = ['old', 'young', 'missed'].map((question) => ({ question, options: ['a', 'b'], answer: 0 }));
+  await db.put('blocks', { id: 'b1', topicId: 't', order: 0, quiz });
+  await db.put('progress', { id: 'b1', storyDone: true });
+  const due = (days, box, wrong = 0) => ({ box, wrong, n: 3, last: 0, due: Date.now() - days * DAY });
+  const items = { [memory.keyFor('q', 'old')]: due(80, 4), [memory.keyFor('q', 'young')]: due(1, 1), [memory.keyFor('q', 'missed')]: due(0, 0, 1) };
+  await db.put('kv', { key: 'mem:b1', value: { items } });
+  assert.deepEqual((await memory.dueEchoes({ limit: 3 })).map((d) => d.item.prompt), ['missed', 'young', 'old']);
 });

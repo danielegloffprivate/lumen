@@ -2,13 +2,15 @@
 // Everything else lives in the sidebar.
 import { h, menuButton } from '../core/ui.js';
 import { icon } from '../core/icons.js';
-import { dayKey } from '../core/store.js';
+import { dayKey, dateKey } from '../core/store.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
-import { episodeToday, nextStep, getMega } from '../matura/mega.js';
+import { episodeToday, nextStep, getMega, growEpisode, MINI_EPISODE } from '../matura/mega.js';
 import { onReady } from '../matura/readymade.js';
 import { getWins } from '../matura/wins.js';
 import { onSyncState } from '../sync/service.js';
+import { loadDraft } from '../core/drafts.js';
 import { savedRound } from './echo.js';
+import { ASK, STEPS, isOpen } from './setup-rules.js';
 import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsText, safetyLine, whereYouWere, changeText, about,
   setupLink } from './mega-parts.js';
 
@@ -23,11 +25,12 @@ export default async function home(root) {
   const button = h('a', { class: 'mega-btn', href: '#/mega?go=1' }, kicker, title, sub);
   const today = h('div', { class: 'day-status' }, h('p', { class: 'today-line' }, h('b', { class: 'skeleton' }, '2 h 30 min left today')));
   const small = h('a', { class: 'mini-link', href: '#/mega?go=1&mini=1', hidden: true }, 'Only 5 minutes today');
+  const whole = h('button', { class: 'mini-link', hidden: true, onclick: async () => { await growEpisode(); await paint(); } }, 'Do the whole day after all');
   const wins = h('p', { class: 'wins small muted', hidden: true });
   const safety = h('div', { class: 'safety' }); // sync trouble or a reminder of a backup, below everything else
   root.append(h('div', { class: 'topbar' }, menuButton()),
     map.el,
-    h('div', { class: 'home-main' }, hello, where, button, today, small, wins,
+    h('div', { class: 'home-main' }, hello, where, button, today, small, whole, wins,
       h('a', { class: 'add-btn', href: '#/add' }, icon('plus', 22), 'Add material'), safety));
 
   const put = (k, t, s) => { kicker.replaceChildren(k); title.replaceChildren(t); sub.classList.remove('skeleton'); sub.replaceChildren(s); };
@@ -42,7 +45,11 @@ export default async function home(root) {
     const { plan, prog, activity, subjects } = ctx;
     const stale = () => gone || my !== seq;
     if (stale()) return;
-    if (!plan.ready) { needsSetup(plan.reason); return; }
+    if (!plan.ready) {
+      const draft = plan.reason === 'setup' ? await loadDraft('matura-setup').catch(() => null) : null; // the setup, left halfway
+      if (!stale()) needsSetup(plan, draft && STEPS.find((s) => isOpen(s, draft)));
+      return;
+    }
     const ep = await episodeToday(plan);
     const cliff = ep.state === 'new' ? (await getMega()).cliff : null; // last night's teaser comes true
     const { episode: next, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer: cliff && cliff.date !== day ? cliff.slot : null });
@@ -65,7 +72,8 @@ export default async function home(root) {
     // Before the first blocks are here, the day has no real number yet.
     if (plan.subjects.some((s) => s.st.blocks.length)) today.replaceChildren(dayLine(ep), legBar(ep) || '');
     else today.replaceChildren(h('p', { class: 'small muted' }, 'Your time for today is worked out when the blocks are here.'));
-    small.hidden = done || ep.mini || !d;
+    small.hidden = done || ep.mini || !d || ep.left <= MINI_EPISODE;
+    whole.hidden = !ep.mini;
     // Never a count of missed days: only what is safe, and where it goes on.
     fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. Enough to stay on course.`]
       : back?.long ? ['Good to see you again. Everything you finished is saved.', ...(back.title ? [' You were at ', lessonTitle(back.title), '.'] : [])]
@@ -75,13 +83,15 @@ export default async function home(root) {
     map.progress(ep.total ? 1 - Math.max(0, ep.left) / ep.total : 0);
   }
 
-  function needsSetup(reason) {
+  function needsSetup({ reason, parts = [] }, asked) {
     button.href = setupLink(reason);
-    if (reason === 'setup') put('Start', 'Choose your subjects', `${about(2)}, then your first story`);
+    if (reason === 'setup' && asked) put('Continue', ASK[asked], `Setup: question ${STEPS.indexOf(asked) + 1} of ${STEPS.length}`);
+    else if (reason === 'setup') put('Start', 'Choose your subjects', `${about(2)}, then your first story`);
+    else if (parts.some((p) => dateKey(p.examDate) === dateKey())) put('Exam day', 'Good luck today', 'After it you can enter a new date here');
     else if (reason === 'past') put('Your exam dates have passed', 'Enter the next date', 'Then the plan starts from there');
     else put('One thing is missing', 'Enter your exam date', 'Lumen plans every day back from it');
     fill(today); fill(where); fill(wins);
-    small.hidden = true;
+    small.hidden = whole.hidden = true;
   }
 
   const offSync = onSyncState(async () => {

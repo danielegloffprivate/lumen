@@ -137,8 +137,7 @@ export function pickCard(q, { kicker, note, lang, retry = false, wrong = [], nex
     btns.forEach((b) => { b.disabled = true; b.classList.remove('picked'); });
     mark(answer, 'right', 'right answer');
     check.remove(); skip?.remove();
-    const say = feedback(ok, title, null);
-    if (q.explain) say.append(h('span', { lang }, rich(q.explain)));
+    const say = feedback(ok, title, q.explain ? h('div', { lang }, rich(q.explain)) : null);
     const next = h('button', { class: 'btn primary block', onclick: onNext }, nextLabel);
     fb.replaceChildren(h('div', { class: 'stack' }, say, next));
     next.focus({ preventScroll: true });

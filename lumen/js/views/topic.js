@@ -4,7 +4,7 @@ import { getTopic, getBlocks, progressMap, getProgress, getSettings, blockStatus
 import { topicToPack, topicSources } from '../core/schema.js';
 import { go } from '../core/router.js';
 import { openLayer } from '../core/layers.js';
-import { sourceList, download, slug, gone, blockStep, nextBlock, stepButton } from './common.js';
+import { sourceList, download, slug, gone, blockStep, nextBlock, stepButton, langOf } from './common.js';
 
 export default async function topicView(root, { id }) {
   const topic = await getTopic(id);
@@ -12,6 +12,7 @@ export default async function topicView(root, { id }) {
   const [blocks, prog, finalP, settings] = await Promise.all([getBlocks(id), progressMap(), getProgress(`topic:${id}`), getSettings()]);
   const pass = Math.round(settings.passMark * 100);
   const byId = new Map(blocks.map((b) => [b.id, b]));
+  const lang = langOf(blocks[0]);
   const P = (b) => prog.get(b.id) || { storyStep: 0 };
 
   const menu = h('details', { class: 'more' },
@@ -40,21 +41,22 @@ export default async function topicView(root, { id }) {
   document.addEventListener('pointerdown', outside);
 
   const top = topbar(topic.title, { back: topic.subjectId ? `#/subject/${topic.subjectId}` : '#/knowledge', right: menu });
+  top.querySelector('h1').lang = lang || '';
   root.append(top);
 
   const done = blocks.filter((b) => blockDone(P(b), b)).length;
   const pct = blocks.length ? blocks.reduce((s, b) => s + blockPct(P(b), b), 0) / blocks.length : 0;
   root.append(h('div', { class: 'card hero fade-in' },
     h('div', { class: 'row top' },
-      h('div', { class: 'grow' }, paragraphs(topic.summary, 'prose muted'))),
-    h('div', { class: 'row spread small muted mt2' }, h('span', null, `${done} / ${blocks.length} blocks complete`), h('span', null, `${Math.round(pct * 100)}%`)),
+      h('div', { class: 'grow', lang }, paragraphs(topic.summary, 'prose muted'))),
+    h('div', { class: 'row spread small muted mt2' }, h('span', null, `${done} of ${blocks.length} blocks complete`), h('span', null, `${Math.round(pct * 100)}%`)),
     bar(pct, pct >= 1 ? 'good' : '')));
 
   // One gold button: the next open block's next step, else the topic exam, else the next topic.
   const next = blocks.find((b) => P(b).storyStep > 0 && !P(b).storyDone) || blocks.find((b) => !blockDone(P(b), b));
   const step = next && await blockStep(next);
   const on = step ? { ...step, title: next.title }
-    : blocks.length && !finalP.examPassed ? { label: 'Take the whole-topic exam', title: `${pass}% to pass`, href: `#/exam/topic/${id}` } : null;
+    : blocks.length && !finalP.examPassed ? { label: 'Take the topic exam', title: `${pass}% to pass`, href: `#/exam/topic/${id}` } : null;
   const after = on || !blocks.length ? null : await nextBlock(blocks.at(-1));
   const button = on ? stepButton(on) : after ? stepButton({ label: 'Next block', title: after.title, href: `#/lb/${after.id}` }) : null;
   if (button) { button.classList.add('topic-next'); root.append(button); }
@@ -68,7 +70,7 @@ export default async function topicView(root, { id }) {
   }
 
   for (const g of topic.groups) {
-    const sec = h('section', null, h('div', { class: 'section-title' }, g.title));
+    const sec = h('section', null, h('div', { class: 'section-title', lang }, g.title));
     for (const bid of g.blockIds) {
       const b = byId.get(bid);
       if (!b) continue;
@@ -76,7 +78,7 @@ export default async function topicView(root, { id }) {
       sec.append(h('a', { class: 'card link fade-in', href: `#/lb/${b.id}` },
         h('div', { class: 'row' },
           h('div', { class: 'grow' },
-            h('div', { class: 'row spread' }, h('h3', null, b.title), h('span', { class: `chip ${st.cls}` }, st.label)),
+            h('div', { class: 'row spread' }, h('h3', { lang }, b.title), h('span', { class: `chip ${st.cls}` }, st.label)),
             h('div', { class: 'mt2' }, bar(blockPct(p, b), blockDone(p, b) ? 'good' : ''))))));
     }
     root.append(sec);
@@ -84,12 +86,12 @@ export default async function topicView(root, { id }) {
 
   const unlocked = done === blocks.length;
   root.append(h('section', null,
-    h('div', { class: 'section-title' }, 'Final exam'),
+    h('div', { class: 'section-title' }, 'Whole topic'),
     h(unlocked ? 'a' : 'div', { class: `card ${unlocked ? 'link hero' : 'locked'}`, href: unlocked ? `#/exam/topic/${id}` : null },
       h('div', { class: 'row' },
         h('div', { class: 'emoji' }, unlocked ? icon('award') : icon('lock')),
         h('div', { class: 'grow' },
-          h('h3', null, 'Whole-topic exam'),
+          h('h3', null, 'Topic exam'),
           h('div', { class: 'small muted' }, unlocked
             ? (finalP.examAttempts ? `Best: ${Math.floor(finalP.examBest * 100 + 1e-6)}%${finalP.examPassed ? ', passed' : ''}` : `Everything, mixed together. ${pass}% to pass.`)
             : `Unlocks when all blocks are complete (${blocks.length - done} to go).`))))));

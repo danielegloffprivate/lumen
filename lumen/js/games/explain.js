@@ -26,7 +26,7 @@ export default {
   available: (lb) => lb.terms.length >= 2 || lb.keyPoints.length >= 3,
 
   mount(root, { lb, finish, ui }) {
-    const { h, sample, rich, dots } = ui;
+    const { h, sample, rich, progressSteps } = ui;
     const draw = () => (lb.terms.length >= 2
       ? sample(lb.terms, ROUND).map((t) => ({ concept: t.term, reference: t.definition, key: keyFor('t', t.term) }))
       : sample(lb.keyPoints, ROUND).map((k) => ({ concept: k, reference: k, key: null })));
@@ -49,7 +49,7 @@ export default {
       const { prompts, i } = state;
       if (i >= prompts.length) return end();
       const p = prompts[i];
-      top.replaceChildren(dots(prompts.length, i, i));
+      top.replaceChildren(progressSteps(i, prompts.length));
       const area = h('textarea', { class: 'input', rows: 4, lang, 'aria-label': 'Your explanation', placeholder: 'Type or speak' }, state.text);
       mic?.stop();
       mic = micButton(area, speechLang(LANGUAGE[lang]));

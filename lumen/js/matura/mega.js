@@ -71,7 +71,7 @@ export function legsOf(total, done) {
  *   state 'new' | 'running' | 'complete', n, steps, mini, echoAt
  *   goal, progress — since the episode began
  *   total, left    — the whole study day (also what you did before the episode) and what is left of it
- *   full           — the normal day, also while the short one (mini) is on
+ *   full, fullLeft — the normal day and what is left of it, also while the short one (mini) is on
  *   legs: [{ goal, done }], leg: { n, of, goal, done, left } — the leg you are in
  *   fresh          — everything is done: a short day to keep it fresh
  */
@@ -86,7 +86,7 @@ export async function episodeToday(plan) {
     const total = Math.ceil(done);
     return {
       state: 'complete', n: m.episode + 1, goal: total, bonus: false, fresh, progress: done, steps: 0, mini: false, echoAt: 0,
-      total, full: total, left: 0, ...legsOf(total, total),
+      total, full: total, left: 0, fullLeft: 0, ...legsOf(total, total),
     };
   }
   const bonus = !!cur?.bonus; // (older versions began an extra episode then)
@@ -99,6 +99,7 @@ export async function episodeToday(plan) {
     state: !cur ? 'new' : progress >= goal ? 'complete' : 'running',
     n: cur ? cur.n : m.episode + 1, goal, bonus, fresh, progress, steps: cur?.steps || 0, mini, echoAt: cur?.echoAt || 0,
     total: Math.ceil(start + goal), full: Math.ceil(start + normal), left: Math.max(0, goal - progress),
+    fullLeft: Math.max(0, normal - progress),
   };
   // The short day and a bonus stand on their own: one leg, counted from where they began.
   if (mini) return { ...out, ...legsOf(MINI_EPISODE, Math.max(0, done - (cur.miniAt ?? start))) };
