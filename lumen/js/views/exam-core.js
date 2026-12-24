@@ -62,21 +62,11 @@ export function specsOf(ex) {
 }
 
 /* ---------------- reading an answer (says nothing about right or wrong) ---------------- */
-const GENERIC = 'I can’t read this yet.';
-/** Why a typed answer can't be read, or ''. */
-function unread(src, spec) {
-  if (math.readable) return math.readable(src, spec) || '';
-  try {
-    if (spec.kind === 'expression') { math.parse(String(src).replace(/^\s*[a-zA-Z]('?)\s*(\([a-z]\))?\s*=\s*/, '')); return ''; }
-    const parts = math.splitAnswer(src);
-    return parts.length && parts.every((p) => Number.isFinite(math.evaluate(math.parse(p)))) ? '' : GENERIC;
-  } catch { return GENERIC; }
-}
 /** What is missing in typed fields: { open: nothing typed, notes: [text per field, '' = fine] } */
 export function lookAt(specs, a) {
   const typed = specs.map((_, k) => String(a?.[k] || '').trim());
   if (!typed.some(Boolean)) return { open: true, notes: [] };
-  return { open: false, notes: specs.map((s, k) => (typed[k] ? unread(typed[k], s) : 'This field is still empty.')) };
+  return { open: false, notes: specs.map((s, k) => (typed[k] ? math.readable(typed[k], s) || '' : 'This field is still empty.')) };
 }
 /** The same for any question of the exam. */
 export const look = (q, a) => (q.exercise ? lookAt(specsOf(q.exercise), a) : { open: a == null, notes: [] });

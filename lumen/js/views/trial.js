@@ -154,6 +154,7 @@ export default async function trialView(root, { id }) {
   }
 
   async function handIn() {
+    if (state.phase !== 'write') return; // a double tap: already handed in
     leaving?.();
     state.used = clock.used();
     state.phase = 'correct';

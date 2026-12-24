@@ -6,6 +6,7 @@ import { loadMatura } from '../matura/model.js';
 import { computePlan, blockWork, fmtMin } from '../matura/plan.js';
 import { episodeToday } from '../matura/mega.js';
 import { getRhythm } from '../matura/rhythm.js';
+import { dayLeft } from './mega-parts.js';
 
 const ICONS = { pdf: 'file', url: 'link', text: 'text', import: 'file' };
 
@@ -107,9 +108,7 @@ export async function megaDay() {
   const plan = await computePlan(ctx);
   if (!plan.ready) return null;
   const ep = await episodeToday(plan);
-  // On a short day ("5 minutes today") the total still means the whole day.
-  const left = ep.mini && ep.full ? ep.full - (ep.total - ep.left) : ep.left ?? ep.goal - ep.progress;
-  return { ctx, plan, ep, left: Math.max(0, Math.round(left)) };
+  return { ctx, plan, ep, left: Math.round(dayLeft(ep)) };
 }
 export const leftToday = (min) => (min > 0 ? `${fmtMin(min)} left today` : 'Everything for today is done');
 /** One quiet line with the study time left today. It fills itself; the space is there from the start. */

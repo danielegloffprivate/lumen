@@ -268,7 +268,10 @@ function renderChat(panel, { subject, draft, size }) {
     add();
   });
 
+  let adding = false; // a double tap must not make the topic twice
   async function add() {
+    if (adding) return;
+    adding = true;
     try {
       const { topic, blocks } = packToTopic(readReply(area.value));
       if (subject) {
@@ -280,7 +283,7 @@ function renderChat(panel, { subject, draft, size }) {
       await draft.clear();
       toast(`“${topic.title}” added with ${blocks.length} block${blocks.length === 1 ? '' : 's'}`, 'good');
       go(`/topic/${topic.id}`);
-    } catch (e) { box.error(friendlyError(e).message); }
+    } catch (e) { box.error(friendlyError(e).message); adding = false; }
   }
 
   panel.append(h('div', { class: 'stack' },

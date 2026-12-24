@@ -72,21 +72,23 @@ export default async function playView(root, { id, game }) {
     onward.append(stepButton(on, { primary: gold }));
     if (gold) again.classList.remove('primary');
 
-    async function save() {
+    async function save(todo = [
+      () => updateProgress(id, (p) => {
+        p.plays[g.id] = (p.plays[g.id] || 0) + 1;
+        p.best[g.id] = Math.max(p.best[g.id] || 0, pct);
+        p.lastPlayed = Date.now();
+        if (secure) { p.mathSecure = true; p.mathSecureAt = Date.now(); } // exercise trainer: 3 in a row
+      }),
+      () => logActivity({ type: 'game', game: g.id, ms, score, max, blockId: id, topicId: lb.topicId }),
+      () => (mega ? stepDone({ blockId: id, game: g.id, score, max }) : null),
+    ]) {
       try {
-        await updateProgress(id, (p) => {
-          p.plays[g.id] = (p.plays[g.id] || 0) + 1;
-          p.best[g.id] = Math.max(p.best[g.id] || 0, pct);
-          p.lastPlayed = Date.now();
-          if (secure) { p.mathSecure = true; p.mathSecureAt = Date.now(); } // exercise trainer: 3 in a row
-        });
-        await logActivity({ type: 'game', game: g.id, ms, score, max, blockId: id, topicId: lb.topicId });
-        if (mega) await stepDone({ blockId: id, game: g.id, score, max });
+        while (todo.length) { await todo[0](); todo.shift(); } // what is saved is not saved again by "Try again"
         if (unsaved.firstChild) { unsaved.replaceChildren(); toast('Saved', 'good'); }
       } catch (e) {
         console.warn('Saving the result:', e);
         unsaved.replaceChildren(h('div', { class: 'feedback bad' }, h('b', null, 'Not saved yet'), 'Your device could not store the result. Free some space, then try again.',
-          h('button', { class: 'btn block', onclick: save }, 'Try again')));
+          h('button', { class: 'btn block', onclick: (e) => { e.currentTarget.disabled = true; save(todo); } }, 'Try again')));
       }
     }
   }

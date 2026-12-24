@@ -32,7 +32,7 @@ export async function savedRound() {
  * @returns { stop } call it when the screen goes away
  */
 export function echoRound(stage, entries, { title = 'Questions that come back', intro = '', doneLabel = 'Go on', start = null, onDone, onSkip } = {}) {
-  let i = start?.i || 0, score = start?.score || 0;
+  let i = start?.i || 0, score = start?.score || 0, over = false;
   const timer = activeTimer(start?.ms || 0);
   const top = h('div', { class: 'round-head' });
   const body = h('div');
@@ -51,8 +51,8 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
     body.replaceChildren(context, mcCard(item, {
       kicker: `${lb.title}${flag === 'surprise' ? ' · last time you were sure, but it was wrong' : ''}`,
       onAnswer: ({ ok, sure }) => {
-        if (answered) return;
-        answered = true;
+        if (answered && !ok) return;
+        answered = true; // a second call: you counted your own wording as right
         if (ok) score++;
         recordAnswer({ blockId: lb.id, key: item.key, ok, sure });
         save(i + 1);
@@ -64,6 +64,8 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
   }
 
   async function end() {
+    if (over) return; // a double tap must not log the round twice
+    over = true;
     const ms = timer.ms();
     timer.stop();
     skip?.remove();
@@ -82,6 +84,8 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
   }
 
   const skip = onSkip ? h('button', { class: 'btn ghost block', onclick: async () => {
+    if (over) return;
+    over = true;
     const ms = timer.ms();
     timer.stop();
     const state = { list, i, score, ms: 0, title, intro }; // the time so far is logged now, also when Undo brings the round back

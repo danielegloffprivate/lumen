@@ -55,7 +55,7 @@ export default async function storyView(root, { id }) {
   const openRound = savedToday?.round?.kind === 'end' ? savedToday : null;
   if (openRound) { d = openRound; i = scenes.length; }
   const save = () => saveDraft(draftKey, d).catch(() => {}); // the story goes on, even when the device can't save
-  const timer = activeTimer(openRound ? d.round.ms || 0 : d.log?.day === dayKey() ? d.log.ms : 0);
+  const timer = activeTimer(savedToday && d.round ? d.round.ms || 0 : d.log?.day === dayKey() ? d.log.ms : 0);
 
   /* ---- the frame ---- */
   const progress = storyProgress(scenes.length, withRound);
@@ -289,19 +289,23 @@ export default async function storyView(root, { id }) {
       if (ep.steps === 1 && (await warmupItems(1, only)).items.length) return { leave: true };
       if ((await dueEchoes({ limit: 1, only })).length) return { leave: true };
     }
-    const { episode: step } = await nextStep(ctx, { plan, mini: ep.mini, material: false });
+    const { episode: step } = await nextStep(ctx, { plan, mini: ep.mini });
     return step?.block?.id === id && /#\/story\//.test(step.href) ? { step } : { leave: true };
   }
 
+  const oneTap = () => stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; });
+
   async function nextScene() {
     if (!ending) { d.solved = true; await sceneEnd(stage); } // a scene without any question
-    stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; }); // one tap is enough
+    oneTap();
+    await logScene().catch(() => {}); // the time you read the last explanation
     const end = await ending;
     ending = null;
     if (!root.isConnected) return;
     d = onward(d);
     i = d.i;
     timer.reset();
+    paused = false;
     if (i >= scenes.length) return finish();
     save();
     played++;
@@ -317,7 +321,10 @@ export default async function storyView(root, { id }) {
   }
 
   async function pause() {
+    oneTap();
+    await logScene().catch(() => {});
     const end = await ending;
+    if (!root.isConnected) return;
     paused = true;
     introBtn.hidden = true;
     const next = scenes[i + 1];
@@ -326,7 +333,7 @@ export default async function storyView(root, { id }) {
       h('p', { class: 'muted' }, `Everything is kept: ${i + 1} of ${scenes.length} scenes, your answers and your place. There is no hurry to come back.`),
       h('div', { class: 'card' }, h('div', { class: 'small muted' }, `You go on with scene ${i + 2}`), next.heading ? h('b', { lang }, rich(next.heading)) : null),
       end?.now ? h('p', { class: 'day-line num' }, leftToday(end.now.left)) : null,
-      h('button', { class: 'btn primary block', onclick: () => { paused = false; timer.reset(); nextScene(); } }, 'Go on now'),
+      h('button', { class: 'btn primary block', onclick: nextScene }, 'Go on now'),
       h('button', { class: 'btn ghost block', onclick: async () => {
         d = onward(d);
         finished = true;
@@ -341,8 +348,11 @@ export default async function storyView(root, { id }) {
     const list = await unpackList(d.round.list, lb), r = d.round;
     if (list.length !== r.list.length) { r.list = packList(list); r.k = Math.min(r.k, list.length); }
     const opening = r.kind === 'opening';
+    let over = false;
     const step = async () => {
       if (r.k >= list.length) {
+        if (over) return; // a double tap must not log the round twice
+        over = true;
         await logActivity({ type: 'echo', ms: timer.ms(), score: r.score, max: r.max, blockId: id, topicId: lb.topicId });
         timer.reset();
         return done(r.score, r.max);

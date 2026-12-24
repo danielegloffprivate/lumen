@@ -12,7 +12,7 @@ import { tex } from '../math/render.js';
 import { langOf } from '../math/decimals.js';
 import { photoCheckButton } from '../math/photo.js';
 import { harderProblem } from '../math/ai.js';
-import { getSettings, dayKey } from '../core/store.js';
+import { getSettings, dayKey, updateProgress } from '../core/store.js';
 import { saveDraft, loadDraft } from '../core/drafts.js';
 import { shuffle } from '../core/ui.js';
 
@@ -210,10 +210,12 @@ export default {
         if (top < 0 || top > innerHeight / 2) window.scrollBy(0, top - 12);
       }
 
-      const answersCard = (list, steps) => h('div', { class: 'card stack' },
-        h('div', null, h('b', null, list.length > 1 ? 'Answers' : 'Answer: '),
-          list.length > 1 ? list.map((i) => h('div', null, tex(answerText(ex.answers[i])))) : tex(answerText(ex.answers[list[0]]))),
-        steps.length ? h('ol', { class: 'steps', lang }, steps.map((s) => h('li', null, rich(s)))) : null);
+      function answersCard(list, steps) { // hoisted: an exercise that was solved before is finished at once
+        return h('div', { class: 'card stack' },
+          h('div', null, h('b', null, list.length > 1 ? 'Answers' : 'Answer: '),
+            list.length > 1 ? list.map((i) => h('div', null, tex(answerText(ex.answers[i])))) : tex(answerText(ex.answers[list[0]]))),
+          steps.length ? h('ol', { class: 'steps', lang }, steps.map((s) => h('li', null, rich(s)))) : null);
+      }
 
       function finishExercise() {
         const right = state.every((s) => s.tries === 1 && !s.helped && !s.shown), own = state.filter((s) => !s.shown).length;
@@ -223,7 +225,12 @@ export default {
         if (right) { clean++; streak++; level = Math.min(3, level + 1); } else { streak = 0; if (wrong) level = Math.max(lowest, level - 1); }
         missed = missed.filter((m) => m.id !== ex.templateId || !!m.hard !== isHard);
         if (!right && ex.templateId !== 'claude') missed.push({ id: ex.templateId, hard: isHard, wait: COMES_BACK + 1 });
-        if (streak >= STREAK_GOAL && !secure) { secure = true; toast('Secure ✓ 3 in a row!', 'good'); }
+        if (streak >= STREAK_GOAL && !secure) {
+          secure = true;
+          toast('Secure ✓ 3 in a row!', 'good');
+          // Saved now: it stays reached, also when you leave without "Finish".
+          updateProgress(lb.id, (p) => { p.mathSecure = true; p.mathSecureAt = Date.now(); }).catch((e) => console.warn('Secure:', e));
+        }
         open = null;
         save();
         paintPips();

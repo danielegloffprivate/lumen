@@ -4,8 +4,6 @@ import { wrongOptions, sameMeaning } from './gaps.js';
 import { checkWord } from '../core/task.js';
 import { recordAnswer, keyFor } from '../core/memory.js';
 
-export { wrongOptions, sameMeaning }; // the exams use the same choices
-
 const GOOD = '#7cc98f'; // KaTeX can't read CSS variables
 
 export default {

@@ -65,6 +65,7 @@ export default async function megaView(root) {
   }
 
   let ctx, plan, ep, mega, blocks, why = ''; // why: when there is no next step
+  let opening = null; // the next step that is just being opened
   await load();
   if (!alive()) return undefined;
   if (!plan.ready) { location.replace(setupLink(plan.reason)); return undefined; }
@@ -100,8 +101,12 @@ export default async function megaView(root) {
     return episode;
   }
 
-  /** Opens the next step. `step`: the one already shown on the button. */
-  async function advance(step = null) {
+  /** Opens the next step. `step`: the one already shown on the button. A double tap opens (and counts) it once. */
+  function advance(step = null) {
+    opening ||= openNext(step).catch((e) => { opening = null; throw e; });
+    return opening;
+  }
+  async function openNext(step) {
     step ||= await findStep();
     if (!alive()) return undefined;
     if (!step) return nothingReady();
@@ -268,7 +273,7 @@ export default async function megaView(root) {
   }
 
   function offline() {
-      window.addEventListener('online', reopen, { once: true });
+    window.addEventListener('online', reopen, { once: true });
     tidy.push(() => window.removeEventListener('online', reopen));
     show(h('h1', null, 'You’re offline'),
       h('p', { class: 'muted' }, 'Lumen needs the internet once to load your blocks. After that it works without a connection.'),
