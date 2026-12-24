@@ -26,10 +26,10 @@ test('there is a plan: minutes for today and a concrete next step', async () => 
 test('the total of the day stays visible and only shrinks by studying', async () => {
   const a = (await today()).ep;
   assert.ok(a.total >= a.left && a.left > 0);
-  await study(20);
+  await study(5); // (the last stretch of a day is never under 10 minutes, so not too much here)
   const b = (await today()).ep;
   assert.equal(b.total, a.total);
-  assert.ok(Math.abs(a.left - b.left - 20) < 1.5, `${a.left} → ${b.left}`);
+  assert.ok(Math.abs(a.left - b.left - 5) < 1.5, `${a.left} → ${b.left}`);
 });
 
 test('the legs add up to the day', async () => {

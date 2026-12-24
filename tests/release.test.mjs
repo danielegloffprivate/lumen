@@ -22,8 +22,8 @@ test('everything the app imports, links to or fetches by a fixed name is in the 
   };
   for (const f of app.filter((x) => !x.startsWith('vendor/'))) {
     const src = fs.readFileSync(path.join(dir, f), 'utf8');
-    for (const m of src.matchAll(/^\s*(?:import|export)\b[^'";]*?(?:from\s*)?'(\.[^']+)'/gm)) want(f, m[1]);
-    for (const m of src.matchAll(/\bimport\(\s*'(\.[^']+)'|new URL\('(\.[^']+)', import\.meta\.url\)/g)) want(f, m[1] || m[2]);
+    for (const m of src.matchAll(/^\s*(?:import|export)\b[^'";]*?(?:from\s*)?'(\.\.?\/[^']+)'/gm)) want(f, m[1]);
+    for (const m of src.matchAll(/\bimport\(\s*'(\.\.?\/[^']+)'|new URL\('(\.\.?\/[^']+)', import\.meta\.url\)/g)) want(f, m[1] || m[2]);
     for (const m of src.matchAll(/fetch\('(js\/[^']+)'/g)) want('index.html', m[1]);
   }
   for (const m of fs.readFileSync(path.join(dir, 'index.html'), 'utf8').matchAll(/<(?:link|script)\b[^>]*?\b(?:href|src)="([^":]+)"/g)) want('index.html', m[1]);
