@@ -108,6 +108,9 @@ function mergeMemory(a, b) {
   return { ...base, value: { ...(base.value || {}), items } };
 }
 
+/** The last result of an exam: the later try. */
+const mergeResult = (a, b) => ({ ...newer(a, b), value: ((a.value?.at || 0) >= (b.value?.at || 0) ? a : b).value });
+
 // "Generate with Claude" switches: per subject the newer master switch wins, per Lernziel the newer switch wins —
 // so switches flipped on two devices at the same time don't overwrite each other. A master switch clears the
 // Lernziel switches set before it (that is what "all on / all off" means).
@@ -158,5 +161,6 @@ export function mergeRecord(store, a, b) {
   if (store === 'kv' && KV[a.key]) return KV[a.key](a, b);
   if (store === 'kv' && String(a.key).startsWith('save:')) return mergeSave(a, b);
   if (store === 'kv' && String(a.key).startsWith('mem:')) return mergeMemory(a, b);
+  if (store === 'kv' && String(a.key).startsWith('result:')) return mergeResult(a, b);
   return newer(a, b);
 }
