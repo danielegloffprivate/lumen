@@ -1,13 +1,21 @@
 import { icon } from '../core/icons.js';
 import { h, toast, rich } from '../core/ui.js';
-import { getSourceFile, getTopic, getTopics, getBlocks, getProgress, progressMap, getActivity, blockDone } from '../core/store.js';
+import { getSourceFile, getTopic, getTopics, getBlocks, getProgress, progressMap, blockDone } from '../core/store.js';
 import { isGerman } from '../math/decimals.js';
-import { loadMatura } from '../matura/model.js';
-import { computePlan, blockWork, fmtMin } from '../matura/plan.js';
-import { episodeToday } from '../matura/mega.js';
+import { loadPlan, blockWork, fmtMin } from '../matura/plan.js';
+import { episodeToday, deferBlock, undoDefer, DEFER_DAYS } from '../matura/mega.js';
+import { go } from '../core/router.js';
 import { getRhythm } from '../matura/rhythm.js';
+import { dayLeft } from './mega-parts.js';
+import { mistakesToSee } from '../core/results.js';
 
 const ICONS = { pdf: 'file', url: 'link', text: 'text', import: 'file' };
+
+/** To the mistakes of the last exam (views/exam.js), as long as they are kept; null when there are none. */
+export async function mistakesLink(kind, id) {
+  const n = await mistakesToSee(kind, id);
+  return n ? h('a', { class: 'btn block', href: `#/exam/${kind}/${id}?result=mistakes` }, `Look at your ${n === 1 ? 'mistake' : `${n} mistakes`}`) : null;
+}
 
 /** A card that opens one original source (works offline for stored files). */
 export function sourceButton(topic, src, location) {
@@ -57,7 +65,26 @@ export function download(filename, data) {
 export function takeLead() {
   let text = '';
   try { text = sessionStorage.getItem('lumen-lead') || ''; sessionStorage.removeItem('lumen-lead'); } catch { /* storage blocked */ }
-  return text ? h('p', { class: 'narration lead' }, rich(text)) : null;
+  return leadEl(text);
+}
+export const leadEl = (text) => (text ? h('div', { class: 'lead-box', 'data-text': text }, h('p', { class: 'narration lead' }, rich(text)), whoIs(text)) : null);
+
+const CAST = [
+  ['Mira', 'Mira is an old mapmaker and your guide. With every lesson she draws a new piece of her map.'],
+  ['Pim', 'Pim is Mira’s apprentice. He asks the questions that others don’t dare to ask.'],
+];
+/** Who is that? One line below the first text in which somebody of the frame story turns up (kept on this device). */
+export function whoIs(text) {
+  let met = {};
+  try { met = JSON.parse(localStorage.getItem('lumen-met')) || {}; } catch { /* storage blocked */ }
+  // The same text once more (left before you read on) still says it.
+  // Pim is explained through Mira, so whoever meets him first hears about her too.
+  const inText = (name) => new RegExp(`\\b${name}\\b`).test(text) || (name === 'Mira' && /\bPim\b/.test(text));
+  const now = CAST.filter(([name]) => inText(name) && (!met[name] || met[name] === text));
+  if (!now.length) return null;
+  now.forEach(([name]) => { met[name] = text; });
+  try { localStorage.setItem('lumen-met', JSON.stringify(met)); } catch { /* storage blocked */ }
+  return h('p', { class: 'small muted who-is' }, now.map(([, line]) => line).join(' '));
 }
 
 export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'topic';
@@ -102,14 +129,11 @@ export const megaLink = (label = 'Continue Mega Story') => h('a', { class: 'btn 
 
 /** Where the Mega Story stands right now: { ctx, plan, ep, left } (left = minutes left today), or null without a plan. */
 export async function megaDay() {
-  const [{ config, subjects }, prog, activity] = await Promise.all([loadMatura(), progressMap(), getActivity()]);
-  const ctx = { config, subjects, prog, activity };
-  const plan = await computePlan(ctx);
+  const { plan, ...ctx } = await loadPlan();
   if (!plan.ready) return null;
   const ep = await episodeToday(plan);
   // On a short day ("5 minutes today") the total still means the whole day.
-  const left = ep.mini && ep.full ? ep.full - (ep.total - ep.left) : ep.left ?? ep.goal - ep.progress;
-  return { ctx, plan, ep, left: Math.max(0, Math.round(left)) };
+  return { ctx, plan, ep, left: Math.round(dayLeft(ep)) };
 }
 export const leftToday = (min) => (min > 0 ? `${fmtMin(min)} left today` : 'Everything for today is done');
 /** One quiet line with the study time left today. It fills itself; the space is there from the start. */
@@ -152,3 +176,14 @@ export async function wayOn(lb) {
 /** A gold (or plain) button for such a step, with what it is about below. */
 export const stepButton = (step, { primary = true, about = step.title } = {}) => h('a', { class: `btn block two-line ${primary ? 'primary' : ''}`, href: step.href },
   h('b', null, step.label), about ? h('span', null, rich(about)) : null);
+
+/** "Stuck?" on a failed exam or trainer round: park the block for a few days and go on. */
+export const skipButton = (lb) => h('button', { class: 'btn ghost block', onclick: async () => {
+  await deferBlock(lb.id);
+  go('/mega');
+  toast(`“${lb.title}” comes back in ${DEFER_DAYS} days`, '', { label: 'Undo', onclick: async () => {
+    await undoDefer(lb.id);
+    toast('The block is back in today’s story', 'good');
+    if (location.hash.startsWith('#/mega')) location.replace(`#/mega?t=${Date.now()}`); // show the right next step again
+  } });
+} }, `Skip this block for ${DEFER_DAYS} days`);

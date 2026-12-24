@@ -63,15 +63,15 @@ const small = { fontSize: '.68em', lineHeight: 1 };
 /** a formula with real indices and charges; a charge right after an index stands above it */
 function show(f) {
   const [body, ch] = f.split('^'), parts = body.split(/(?<=[A-Za-z)\]])(\d+)/).filter(Boolean), last = ch && /^\d+$/.test(parts.at(-1)) ? parts.pop() : '';
-  return h('span', { class: 'num', style: { whiteSpace: 'nowrap' } }, parts.map((p) => (/^\d+$/.test(p) ? h('sub', { style: small }, p) : p)),
-    ch ? h('span', { style: { ...small, display: 'inline-block', position: 'relative', top: '-.6em', marginLeft: '.06em', minWidth: last ? '.62em' : 0 } }, ch.replace('-', '−'), last ? h('span', { style: { position: 'absolute', left: 0, top: '.92em' } }, last) : null) : null);
+  return h('span', { class: 'num nowrap' }, parts.map((p) => (/^\d+$/.test(p) ? h('sub', { style: small }, p) : p)),
+    ch ? h('span', { style: { ...small, display: 'inline-block', position: 'relative', top: '-.6em', marginLeft: '.06em', minWidth: last ? '.62em' : 0 } }, ch.replace('-', '−'), last ? h('span', { class: 'charge-low' }, last) : null) : null);
 }
 const inText = (f) => { const [b, ch] = f.split('^'); return `$\\mathrm{${b.replace(/(?<=[A-Za-z)\]])\d+/g, '_{$&}')}${ch ? `^{${ch}}` : ''}}$`; };
 const spoken = (f) => f.replace('^', ' ').replace(/-$/, ' minus').replace(/\+$/, ' plus');
 const signed = (n) => (n > 0 ? `${n}+` : n < 0 ? `${-n}−` : '0');
 const moves = () => !calm();
 const pop = (el, from) => { if (moves()) el.animate([from, { transform: 'none', opacity: 1 }], { duration: 220, easing: 'cubic-bezier(.22, 1, .36, 1)' }); };
-const stepper = (sign, label, onclick) => h('button', { class: 'btn', 'aria-label': label, onclick, style: { flex: 1, minWidth: '44px', minHeight: '44px', padding: 0, fontSize: 'var(--t-xl)', lineHeight: 1 } }, sign);
+const stepper = (sign, label, onclick) => h('button', { class: 'btn step-btn', 'aria-label': label, onclick }, sign);
 
 /* ---------------- equation ---------------- */
 function playEq(stage, t, ctx) {
@@ -81,10 +81,10 @@ function playEq(stage, t, ctx) {
 
   // one beam per element: atoms as weights on both arms, tilted towards the heavier side
   const beams = q.keys.map((k) => {
-    const charge = k === 'charge', side = (right) => ({ n: h('b', { class: 'num', style: { minWidth: '1.6rem', textAlign: right ? 'right' : 'left' } }), w: h('div', { style: { flex: 1, minWidth: 0, display: 'flex', flexWrap: 'wrap-reverse', gap: '3px', alignContent: 'flex-start', justifyContent: right ? 'flex-start' : 'flex-end' } }) });
-    const a = side(false), b = side(true), sign = h('span', { class: 'num', style: { width: '.8rem', textAlign: 'center' } });
-    const mid = h('div', { style: { display: 'flex', gap: '.2rem', alignItems: 'center', justifyContent: 'center', minWidth: '3.1rem', fontWeight: 700, fontSize: charge ? '.8rem' : '' } }, charge ? 'charge' : k, sign);
-    const el = h('div', { role: 'img', style: { display: 'flex', alignItems: 'flex-end', gap: '.35rem', padding: '.15rem 0 .2rem', borderBottom: '3px solid var(--line-2)', transition: 'transform .25s var(--out), border-color .25s' } }, a.n, a.w, mid, b.w, b.n);
+    const charge = k === 'charge', side = (right) => ({ n: h('b', { class: 'num beam-n', style: { textAlign: right ? 'right' : 'left' } }), w: h('div', { class: 'beam-dots', style: { justifyContent: right ? 'flex-start' : 'flex-end' } }) });
+    const a = side(false), b = side(true), sign = h('span', { class: 'num beam-sign' });
+    const mid = h('div', { class: 'beam-name', style: { fontSize: charge ? '.8rem' : '' } }, charge ? 'charge' : k, sign);
+    const el = h('div', { role: 'img', class: 'beam' }, a.n, a.w, mid, b.w, b.n);
     const fill = (box, n) => {
       const want = Math.min(Math.abs(n), 30), kind = charge ? (n < 0 ? '−' : '+') : '';
       if (box.dataset.kind !== kind) { box.replaceChildren(); box.dataset.kind = kind; }
@@ -103,18 +103,18 @@ function playEq(stage, t, ctx) {
 
   const nums = [], ups = [], downs = [];
   const tile = (m, i) => {
-    nums[i] = h('b', { class: 'num', style: { color: 'var(--accent)', display: 'inline-block', marginRight: '.3em' } }, '1');
+    nums[i] = h('b', { class: 'num formula-n' }, '1');
     downs[i] = stepper('−', `one ${spoken(m.f)} less`, () => step(i, -1)); ups[i] = stepper('+', `one ${spoken(m.f)} more`, () => step(i, 1));
-    return h('div', { class: 'card', role: 'group', 'aria-label': spoken(m.f), style: { padding: '.5rem', margin: 0 } },
-      h('div', { class: 'center', style: { fontSize: m.f.length > 9 ? '1rem' : '1.25rem', lineHeight: 1.5, marginBottom: '.35rem', overflowWrap: 'anywhere' } }, nums[i], show(m.f)), h('div', { style: { display: 'flex', gap: '.4rem' } }, downs[i], ups[i]));
+    return h('div', { class: 'card formula-tile', role: 'group', 'aria-label': spoken(m.f) },
+      h('div', { class: 'center formula-line', style: { fontSize: m.f.length > 9 ? '1rem' : '1.25rem' } }, nums[i], show(m.f)), h('div', { class: 'tile-steps' }, downs[i], ups[i]));
   };
-  const column = (list, from) => h('div', { style: { display: 'grid', gap: '.6rem', alignContent: 'center' } }, list.map((m, i) => tile(m, from + i)));
-  const arrow = () => h('span', { 'aria-label': 'becomes', style: { fontSize: 'var(--t-xl)', color: 'var(--muted)' } }, '→');
-  const field = h('div', { style: { display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) auto minmax(0, 1fr)', gap: '.5rem', alignItems: 'center' } }, column(q.left, 0), arrow(), column(q.right, nl));
-  const task = h('p', { class: 'small muted', style: { margin: '.3rem 0 0' } }, 'Change the numbers in front until every beam is level.');
+  const column = (list, from) => h('div', { class: 'formula-col' }, list.map((m, i) => tile(m, from + i)));
+  const arrow = () => h('span', { 'aria-label': 'becomes', class: 'formula-arrow' }, '→');
+  const field = h('div', { class: 'formula-row' }, column(q.left, 0), arrow(), column(q.right, nl));
+  const task = h('p', { class: 'small muted hand-task' }, 'Change the numbers in front until every beam is level.');
   const help = way('Show me one number', () => {
     const i = x.findIndex((v, j) => v !== sol[j]); if (i < 0 || over) return;
-    ctx.slip(`This one is filled in for you: **${sol[i]}** in front of ${inText(q.all[i].f)}.`); x[i] = sol[i]; paint(i);
+    ctx.slip(); ctx.say(null, `This one is filled in for you: **${sol[i]}** in front of ${inText(q.all[i].f)}.`); x[i] = sol[i]; paint(i);
   });
 
   function step(i, d) { const v = x[i] + d; if (over || v < 1 || v > top) return; x[i] = v; vibrate(6); ctx.say(); paint(i, d); }
@@ -127,13 +127,13 @@ function playEq(stage, t, ctx) {
     over = true; finish();
   }
   function finish() {
-    const side = (list, from) => list.map((m, i) => [i ? h('span', { class: 'muted' }, '+') : null, h('span', { style: { whiteSpace: 'nowrap' } }, x[from + i] > 1 ? h('b', { class: 'num', style: { color: 'var(--accent)', marginRight: '.25em' } }, x[from + i]) : null, show(m.f))]);
-    const whole = h('div', { class: 'card', 'data-result': x.join(' '), style: { display: 'flex', flexWrap: 'wrap', gap: '.2rem .5rem', justifyContent: 'center', alignItems: 'baseline', fontSize: 'var(--t-xl)', lineHeight: 1.7 } }, side(q.left, 0), arrow(), side(q.right, nl));
+    const side = (list, from) => list.map((m, i) => [i ? h('span', { class: 'muted' }, '+') : null, h('span', { class: 'nowrap' }, x[from + i] > 1 ? h('b', { class: 'num formula-n-end' }, x[from + i]) : null, show(m.f))]);
+    const whole = h('div', { class: 'card formula-sum', 'data-result': x.join(' ') }, side(q.left, 0), arrow(), side(q.right, nl));
     field.replaceWith(whole); task.remove(); help.remove(); pop(whole, { transform: 'translateY(12px)', opacity: 0 });
     ctx.done(true, t.end);
   }
   stage.append(h('div', null, h('p', { class: 'ex-goal' }, h('b', null, rich(t.name))), task),
-    h('div', { class: 'card', style: { padding: '.7rem .8rem .9rem', display: 'grid', gap: '.55rem', overflow: 'hidden' } }, beams.map((b) => b.el)), field, help);
+    h('div', { class: 'card beam-card' }, beams.map((b) => b.el)), field, help);
   paint();
 }
 
@@ -148,22 +148,22 @@ function playSalt(stage, t, ctx) {
   const label = (i) => `${ions[i][0]}^${ions[i][1] > 1 ? ions[i][1] : ''}${i ? '-' : '+'}`;
   let over = false;
   const total = (i) => n[i] * ions[i][1];
-  const towers = [0, 1].map((i) => h('div', { role: 'img', style: { height: '184px', display: 'flex', flexDirection: 'column-reverse', borderBottom: '3px solid var(--line-2)', transition: 'border-color .25s' } }));
-  const sums = [0, 1].map(() => h('b', { class: 'num', style: { fontSize: 'var(--t-l)' } })), rest = h('div', { class: 'small center', 'aria-live': 'polite', style: { minHeight: '1.6em', marginTop: '.6rem' } });
-  const block = (i) => h('div', { style: { height: `${unit * ions[i][1]}px`, flex: 'none', display: 'flex', alignItems: 'center', background: i ? 'var(--draw-b)' : 'var(--accent)', color: '#10191a', boxShadow: 'inset 0 1px 0 rgb(0 0 0 / .55)' } },
-    h('span', { 'aria-hidden': 'true', style: { width: '1.6rem', alignSelf: 'stretch', display: 'flex', flexDirection: 'column', background: 'rgb(0 0 0 / .14)' } }, Array.from({ length: ions[i][1] }, () => h('span', { style: { flex: 1, display: 'grid', placeItems: 'center', fontWeight: 700, fontSize: 'var(--t-s)', lineHeight: 1 } }, i ? '−' : '+'))),
-    h('span', { class: 'center', style: { flex: 1, fontWeight: 600, fontSize: unit * ions[i][1] < 20 ? '.78rem' : ions[i][0].length > 7 ? '.85rem' : '1rem', lineHeight: 1 } }, show(label(i))));
+  const towers = [0, 1].map((i) => h('div', { role: 'img', class: 'tower' }));
+  const sums = [0, 1].map(() => h('b', { class: 'num tower-sum' })), rest = h('div', { class: 'small center tower-rest', 'aria-live': 'polite' });
+  const block = (i) => h('div', { class: 'ion-block', style: { height: `${unit * ions[i][1]}px`, background: i ? 'var(--draw-b)' : 'var(--accent)' } },
+    h('span', { 'aria-hidden': 'true', class: 'ion-signs' }, Array.from({ length: ions[i][1] }, () => h('span', { class: 'ion-sign' }, i ? '−' : '+'))),
+    h('span', { class: 'center ion-name', style: { fontSize: unit * ions[i][1] < 20 ? '.78rem' : ions[i][0].length > 7 ? '.85rem' : '1rem' } }, show(label(i))));
   const downs = [], ups = [];
   const column = (i) => {
     downs[i] = stepper('−', `one ${spoken(label(i))} less`, () => step(i, -1)); ups[i] = stepper('+', `one ${spoken(label(i))} more`, () => step(i, 1));
-    return h('div', { style: { minWidth: 0, display: 'flex', flexDirection: 'column' } }, h('div', { class: 'center', style: { marginBottom: '.4rem' } }, sums[i]), towers[i],
-      h('div', { class: 'center', lang: 'de', style: { margin: '.5rem 0', lineHeight: 1.35, hyphens: 'auto', overflowWrap: 'anywhere' } }, h('b', null, show(label(i))), h('div', { class: 'small muted' }, rich(ions[i][2]))), rows[i] = h('div', { style: { display: 'flex', gap: '.4rem', marginTop: 'auto' } }, downs[i], ups[i]));
+    return h('div', { class: 'tower-col' }, h('div', { class: 'center tower-head' }, sums[i]), towers[i],
+      h('div', { class: 'center ion-label', lang: 'de' }, h('b', null, show(label(i))), h('div', { class: 'small muted' }, rich(ions[i][2]))), rows[i] = h('div', { class: 'tower-steps' }, downs[i], ups[i]));
   };
-  const rows = [], task = h('p', { class: 'small muted', style: { margin: '.3rem 0 0' } }, 'Stack ions until plus and minus cancel. Use as few as possible.');
+  const rows = [], task = h('p', { class: 'small muted hand-task' }, 'Stack ions until plus and minus cancel. Use as few as possible.');
   const help = way('Show me one ion', () => {
     if (over) return;
     const i = n[0] !== sol[0] ? 0 : 1, d = Math.sign(sol[i] - n[i]);
-    ctx.slip(`${d > 0 ? 'One more' : 'One less'} ${inText(label(i))}. The salt needs ${sol[i]} of them.`); change(i, d);
+    ctx.slip(); ctx.say(null, `${d > 0 ? 'One more' : 'One less'} ${inText(label(i))}. The salt needs ${sol[i]} of them.`); change(i, d);
   });
   function step(i, d) { if (over || n[i] + d < 0 || total(i) + d * ions[i][1] > LIMIT) return; vibrate(6); ctx.say(); change(i, d); }
   function change(i, d) {
@@ -182,12 +182,12 @@ function playSalt(stage, t, ctx) {
     const g = gcd(...n); if (g > 1) { ctx.say(null, `The charges cancel, but fewer ions are enough. You can divide both numbers by ${g}.`); return }
     over = true; rows.forEach((r) => r.remove()); help.remove(); task.remove();
     const f = saltFormula(ions, n);
-    const out = h('div', { class: 'card center', 'data-result': f }, h('div', { class: 'small muted', style: { marginBottom: '.2rem' } }, n[0], ' × ', show(label(0)), '  and  ', n[1], ' × ', show(label(1))), h('div', { style: { fontSize: 'var(--t-2xl)', fontWeight: 600, lineHeight: 1.5 } }, show(f)));
+    const out = h('div', { class: 'card center', 'data-result': f }, h('div', { class: 'small muted ion-count' }, n[0], ' × ', show(label(0)), '  and  ', n[1], ' × ', show(label(1))), h('div', { class: 'ion-formula' }, show(f)));
     stage.append(out); pop(out, { transform: 'translateY(12px)', opacity: 0 });
     ctx.done(true, t.end);
   }
-  const card = h('div', { class: 'card', style: { padding: '.8rem' } }, h('div', { style: { display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: '.8rem' } }, column(0), column(1)), rest);
-  stage.append(h('div', null, h('p', { class: 'ex-goal', lang: 'de', style: { hyphens: 'auto', overflowWrap: 'anywhere' } }, h('b', null, rich(t.name))), task), card, help);
+  const card = h('div', { class: 'card tower-card' }, h('div', { class: 'tower-pair' }, column(0), column(1)), rest);
+  stage.append(h('div', null, h('p', { class: 'ex-goal any-break', lang: 'de' }, h('b', null, rich(t.name))), task), card, help);
   paint();
 }
 

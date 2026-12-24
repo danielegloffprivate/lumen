@@ -83,3 +83,27 @@ test('savings at the same moment all count', async () => {
   assert.equal((await store.getProgress('b1')).examAttempts, 3);
   await assert.rejects(db.atomic(['kv'], (t) => { t.put('kv', { key: 'x' }); throw new Error('stop'); }), /stop/);
 });
+
+test('a backup brings everything back to an emptied device, and nothing is wound back by restoring it again', async () => {
+  const backup = await app('core/backup.js'), memory = await app('core/memory.js');
+  await store.setMatura({ configured: true, dates: { part1: '2027-08-20', part2: '2028-01-20' }, choices: { sprache3: 'englisch' } });
+  await store.updateProgress('b1', (p) => { p.storyDone = true; p.examPassed = true; });
+  await store.logActivity({ type: 'story', ms: 60000, blockId: 'b1', topicId: 't1' });
+  await memory.recordAnswer({ blockId: 'b1', key: 'q:1', ok: false, sure: true });
+  await store.saveTopic({ id: 't1', title: 'Own topic' }, [{ id: 'b1', topicId: 't1', title: 'Own block', order: 0 }]);
+  const seen = async () => {
+    const plain = ({ _dirty, _mtime, _base, epoch, ...r }) => r;
+    const kv = (await db.all('kv')).filter((r) => ['matura', 'mem:b1'].includes(r.key));
+    return JSON.stringify([await db.all('topics'), await db.all('blocks'), await db.all('progress'), await db.all('activity'), kv].map((l) => l.map(plain)), (k, v) => (v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort()) : v));
+  };
+  const before = await seen();
+  const { blob } = await backup.makeBackup();
+  await emptyDevice();
+  const data = await backup.readBackup(await blob.text());
+  assert.equal((await backup.restore(data)).broken, 0);
+  assert.equal(await seen(), before);
+  await store.updateProgress('b2', (p) => { p.storyDone = true; });
+  await backup.restore(data);
+  assert.ok((await store.getProgress('b1')).examPassed && (await store.getProgress('b2')).storyDone);
+  await assert.rejects(backup.readBackup('{"something":1}'), /not a Lumen backup/);
+});

@@ -88,14 +88,14 @@ export default async function megaEdit(root) {
     } }, label);
     coming.replaceChildren(...(whole ? eps : eps.slice(0, 1)).map((e) => {
       const rows = merge(e.steps).map(stepRow);
-      if (e.warmup && rows.length) rows.splice(1, 0, varyRow('Warm-up', `Up to ${e.warmup} questions about your last study day`));
+      if (e.warmup && rows.length) rows.splice(1, 0, varyRow('Questions that come back', `Up to ${e.warmup} about your last study day`));
       const due = waiting[e.day];
       return h('div', { class: 'plan-day' },
         h('div', { class: 'row spread' }, h('h3', { class: 'group' }, e.day === 0 ? 'Today' : e.day === 1 ? 'Tomorrow' : `In ${e.day} days`),
           h('span', { class: 'small muted num' }, e.day === 0 ? (dayLeft(ep) > 0 ? `${fmtMin(dayLeft(ep))} left` : 'done') : fmtMin(e.goal))),
         e.complete ? h('p', { class: 'small muted' }, 'Today’s part is done.') : null,
         whole && rhythm.echoes && due && !e.complete
-          ? h('p', { class: 'small muted' }, `${plural(due, 'question')} will come back, between the steps, up to ${rhythm.echoes} at a time.`) : null,
+          ? h('p', { class: 'small muted' }, `Questions come back between the steps, up to ${rhythm.echoes} at a time.`) : null,
         rows.length ? h('ol', { class: 'path' }, whole ? rows : rows.slice(0, SHORT))
           : e.complete ? null : h('p', { class: 'small muted' }, 'Nothing left to play. Add material or switch on the ready-made blocks.'));
     }), ...[
@@ -118,7 +118,7 @@ export default async function megaEdit(root) {
   }
 
   const inside = (s) => [s.tasks ? plural(s.tasks, 'practice task') : '', s.tasks ? 'questions from earlier' : '',
-    s.recall ? `a recall round (${s.recall} questions)` : ''].filter(Boolean);
+    s.recall ? `${s.recall} last questions about the whole story` : ''].filter(Boolean);
   const scenesOf = (s) => (s.from === 0 && s.to === s.scenes ? `all ${s.scenes} scenes`
     : s.to - s.from === 1 ? `scene ${s.to} of ${s.scenes}` : `scenes ${s.from + 1} to ${s.to} of ${s.scenes}`);
   const what = (s) => !s.to ? s.label : `${s.replay ? 'Story again' : 'Story'}, ${scenesOf(s)}`;
@@ -240,15 +240,15 @@ export default async function megaEdit(root) {
     repeat.replaceChildren(
       h('h3', { class: 'group' }, 'Inside a story'),
       choice('practice', 'Practice after each scene', 'New tasks on the scene and one question from an earlier scene.', [[2, '2 tasks'], [1, '1 task'], [0, 'Off']]),
-      choice('round', 'Recall round', 'Questions from the whole story at its end, wrong ones first.', [[5, '5'], [3, '3'], [0, 'Off']]),
+      choice('round', 'Last questions', 'Questions from the whole story at its end, wrong ones first.', [[5, '5'], [3, '3'], [0, 'Off']]),
       h('h3', { class: 'group' }, 'Between the steps'),
-      choice('echoes', 'Warm-up and questions that come back', 'A question comes back after 1, 3, 7, 14, 30 and 60 days. A wrong answer starts again at 1 day.',
+      choice('echoes', 'Questions that come back', 'A question comes back after 1, 3, 7, 14, 30 and 60 days. A wrong answer starts again at 1 day.',
         [[5, 'Up to 5'], [3, 'Up to 3'], [0, 'Off']]),
       h('h3', { class: 'group' }, 'As a step of its own: how often'),
       choice('review', 'Repetition of a finished block', 'After 3 days, then 6, 12, 24 and 30. Never in the middle of a story.',
         [[3, 'Every 3rd'], [5, 'Every 5th'], [0, 'Off']]),
       choice('explain', 'Explain it in your own words', 'Two sentences about a block you finished.', [[5, 'Every 5th'], [10, 'Every 10th'], [0, 'Off']]),
-      choice('oral', 'Oral exam question', settings.apiKey ? 'For subjects with an oral exam.' : 'For subjects with an oral exam. Needs a Claude API key in Settings.',
+      choice('oral', 'Oral exam question', 'In subjects with an oral exam, after your first story there. At most once a day per subject.',
         [[8, 'Every 8th'], [16, 'Every 16th'], [0, 'Off']]),
       usual);
   }

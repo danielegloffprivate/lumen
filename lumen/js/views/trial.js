@@ -1,7 +1,7 @@
 // A trial exam (Probeprüfung, made from a past Matura paper): write the answers, hand in, then compare with the model
 // answers and give yourself points, or let Claude grade (online). Everything but Claude's grading works offline.
 // Answers, points and the clock are saved while you type (draft 'trial:<id>'), also during the correction.
-import { h, rich, toast } from '../core/ui.js';
+import { h, rich, toast, setTitle } from '../core/ui.js';
 import { getTrial, saveTrial, getSettings, logActivity, dayKey } from '../core/store.js';
 import { db } from '../core/db.js';
 import { loadMatura, subjectState, swissGrade } from '../matura/model.js';
@@ -11,15 +11,18 @@ import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
 import { langOf } from './exam-core.js';
+import { gone } from './common.js';
 import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
 import { examClock } from './exam-clock.js';
 
 const points = (n) => `${n} ${n === 1 ? 'point' : 'points'}`;
+// Answers Claude is grading: 'draft key:task' → promise of the grade. They go on when you leave, and the grade goes into the draft.
+const running = new Map();
 const LOG_MAX = 45 * 60000; // the study log takes at most 45 minutes per entry
 
 export default async function trialView(root, { id }) {
   const trial = await getTrial(id);
-  if (!trial) { toast('This trial exam no longer exists.', 'bad'); return location.replace('#/'); }
+  if (!trial) return gone('trial exam');
   const { subjects } = await loadMatura();
   const subject = subjects.find((s) => s.slot === trial.subject);
   const back = `/subject/${trial.subject}?tab=trial`, key = `trial:${id}`;
@@ -42,6 +45,7 @@ export default async function trialView(root, { id }) {
 
   const clockSlot = h('div');
   const line = h('div', { class: 'exam-line' }), alarm = h('div'), stage = h('div');
+  setTitle(`Trial exam: ${trial.title}`);
   root.append(examHead('Trial exam', h('span', { lang }, trial.title), back, clockSlot), line, alarm, stage);
 
   function begin() {
@@ -131,7 +135,7 @@ export default async function trialView(root, { id }) {
       oninput: (e) => { state.answers[at] = e.target.value; saver.soon(); paint(); } }, state.answers[at]);
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
       h('div', { class: 'row spread' },
-        h('h2', { class: 'section-title exam-kicker exam-focus', tabindex: '-1' }, `Task ${q.number}`, h('span', { class: 'sr-only' }, `, ${at + 1} of ${qs.length}`)),
+        h('h1', { class: 'section-title exam-kicker exam-focus', tabindex: '-1' }, `Task ${q.number}`, h('span', { class: 'sr-only' }, `, ${at + 1} of ${qs.length}`)),
         h('span', { class: 'small muted' }, points(q.points), limit ? ` · about ${guide(q)} min` : '')),
       q.context ? h('div', { class: 'card exam-original', lang }, rich(q.context)) : null,
       h('div', { class: 'exam-original exam-task', lang }, rich(q.prompt)),
@@ -154,6 +158,7 @@ export default async function trialView(root, { id }) {
   }
 
   async function handIn() {
+    if (state.phase !== 'write') return; // a double tap: already handed in
     leaving?.();
     state.used = clock.used();
     state.phase = 'correct';
@@ -168,6 +173,7 @@ export default async function trialView(root, { id }) {
     line.replaceChildren();
     alarm.replaceChildren(saver.note);
     const { grades } = state;
+    let grading = 0, saving = false;
     const settings = await getSettings();
     qs.forEach((q, k) => { if (q.type === 'mc' && q.answer >= 0) grades[k] ||= { points: state.answers[k] === String(q.answer) ? q.points : 0, feedback: '' }; });
     const sum = () => grades.reduce((s, g) => s + (g?.points || 0), 0);
@@ -184,19 +190,31 @@ export default async function trialView(root, { id }) {
       const open = missing(), blanks = grades.filter((g, k) => !g && blank(k)).length;
       total.replaceChildren(h('b', { class: 'exam-sum' }, `${sum()} of ${points(maxPts)}`),
         h('div', { class: 'small muted' }, open ? `${qs.length - open} of ${qs.length} tasks graded` : `${Math.round((sum() / maxPts) * 100)}% · grade ≈ ${swissGrade(sum() / maxPts)}`));
-      saveBtn.disabled = open > 0;
-      saveBtn.textContent = open ? `${open} ${open === 1 ? 'task' : 'tasks'} still to grade` : 'Save the result';
+      saveBtn.disabled = open > 0 || grading > 0 || saving;
+      saveBtn.textContent = grading ? 'Claude is still grading…' : open ? `${open} ${open === 1 ? 'task' : 'tasks'} still to grade` : 'Save the result';
       zero.hidden = !blanks;
       zero.textContent = blanks === 1 ? 'Give the blank task 0 points' : `Give the ${blanks} blank tasks 0 points`;
     };
 
-    /** Asks Claude for one task. Returns false when it did not work. */
+    /** The grade goes straight into the draft: it is kept even when this screen is gone by then. */
+    async function grade(k) {
+      const answer = state.answers[k], g = await gradeAnswer(subject.name, qs[k], answer);
+      await db.update('kv', `draft:${key}`, (r) => {
+        if (r?.value.phase !== 'correct' || r.value.answers[k] !== answer) return undefined;
+        return { ...r, value: { ...r.value, grades: r.value.grades.map((x, n) => (n === k ? g : x)) } };
+      }).catch((e) => console.warn('Grade:', e));
+      return g;
+    }
+    /** Asks Claude for one task (or waits for the answer already on its way). Returns false when it did not work. */
     async function ask(k, say) {
+      const job = `${key}:${k}`;
+      if (!running.has(job)) running.set(job, grade(k).finally(() => running.delete(job)));
       say('Claude is grading…');
-      try { grades[k] = await gradeAnswer(subject.name, qs[k], state.answers[k]); say(''); return true; } catch (e) {
+      grading++; paintTotal();
+      try { grades[k] = await running.get(job); say(''); return true; } catch (e) {
         say(`Not graded: ${e.message} Give the points yourself or try again.`);
         return false;
-      } finally { cards[k].paint(); changed(); }
+      } finally { grading--; cards[k].paint(); if (stage.isConnected) changed(); }
     }
 
     const cards = qs.map((q, k) => {
@@ -239,22 +257,26 @@ export default async function trialView(root, { id }) {
       total, all, zero, cards.map((c) => c.el), saveBtn));
     paintTotal();
     toTop(stage);
+    qs.forEach((q, k) => { if (running.has(`${key}:${k}`)) ask(k, cards[k].say); }); // asked before you left
 
     async function finish() {
-      const score = sum(), ms = state.finalMs ??= timer.ms();
-      saveBtn.disabled = true;
+      if (saving) return;
+      saving = stage.inert = true; // no other points while these are being saved
+      paintTotal();
+      const score = sum(), ms = state.finalMs ??= timer.ms(), at = state.savedAt ??= Date.now();
       const base = { subject: trial.subject, trialId: trial.id };
       const parts = {
         attempt: async () => {
           const now = await getTrial(id) || trial;
-          await saveTrial({ ...now, attempts: [...(now.attempts || []), { at: Date.now(), ms: state.used, score, max: maxPts, perQuestion: grades.map((g) => g.points) }] });
+          const others = (now.attempts || []).filter((a) => a.at !== at); // saved again after an error: still one attempt
+          await saveTrial({ ...now, attempts: [...others, { at, ms: state.used, score, max: maxPts, perQuestion: grades.map((g) => g.points) }] });
         },
         log: () => logActivity({ type: 'trial', ms: Math.min(ms, LOG_MAX), score, max: maxPts, ...base }),
       };
       for (let rest = ms - LOG_MAX, n = 1; rest > 0; rest -= LOG_MAX, n++) parts[`log${n}`] = () => logActivity({ type: 'trial', ms: Math.min(rest, LOG_MAX), ...base });
       try {
         for (const [name, run] of Object.entries(parts)) {
-          if (state.done.includes(name)) continue;
+          if (name !== 'attempt' && state.done.includes(name)) continue; // the attempt again: the points may be others now
           await run();
           state.done.push(name);
           await saver.now();
@@ -263,10 +285,12 @@ export default async function trialView(root, { id }) {
       } catch (e) {
         console.error(e);
         toast('The result could not be saved on this device. Your points are still here: try again.', 'bad');
-        saveBtn.disabled = false;
+        saving = stage.inert = false;
+        paintTotal();
         return;
       }
       timer.stop(); saver = null;
+      if (!stage.isConnected) return; // left meanwhile
       toast(`Saved · grade ≈ ${swissGrade(score / maxPts)}`, 'good');
       goBack(back);
     }

@@ -10,7 +10,7 @@
 // • One queue (run): a few packs at a time are fetched together and saved in one go. The first pack of every subject
 //   comes first, in learning order, so the first story can open while the rest loads in the background.
 // • The pack files aren't part of the offline download: offline, imports wait and retry when you're online.
-import { db } from '../core/db.js';
+import { db, isReadyMade } from '../core/db.js';
 import { packToTopic } from '../core/schema.js';
 import { carryMemory } from '../core/memory.js';
 import { getTopics, getAiSources, aiOn, deleteTopic } from '../core/store.js';
@@ -145,6 +145,9 @@ async function savePacks(packs) {
   await db.atomic(['blocks', 'topics', 'progress', 'kv'], async (t) => {
     const pairs = [];
     for (const { topic, blocks } of packs) {
+      // Two tabs may update at the same time. Your place in a story must not be moved twice.
+      const now = (await t.get('topics', topic.id))?.found?.hash;
+      if (now && now === topic.found.hash) continue;
       for (const after of blocks) {
         if (before.has(after.id)) pairs.push({ before: before.get(after.id), after });
         t.put('blocks', after);
@@ -240,6 +243,21 @@ export async function ensureReady(subject, lernziele) {
   return res;
 }
 
+/**
+ * Before a story opens: its pack in the version that belongs to this app, ahead of everything else that is loading.
+ * Resolves to false if that isn't possible now (offline, slow): then the scenes are older than the app's drawings.
+ */
+export async function freshPack(blockId, wait = 6000) {
+  const tid = String(blockId).replace(/-\d+$/, '');
+  const found = isReadyMade(blockId) ? (await db.get('topics', tid))?.found : null;
+  const hash = found && (await readyIndex())[found.option]?.[found.lz];
+  if (!hash || found.hash === hash) return true;
+  const subject = navigator.onLine ? (await loadMatura()).subjects.find((s) => s.optionId === found.option) : null;
+  if (!subject) return false;
+  await Promise.race([ensureReady(subject, [{ id: found.lz }]), new Promise((r) => { setTimeout(r, wait); })]);
+  return (await db.get('topics', tid))?.found?.hash === hash;
+}
+
 /** Lernziele in learning order (the shipped course map), so what loads first can also be played first. */
 async function inLearningOrder(subject, lernziele) {
   const map = (await courseFile(subject.optionId))?.lz || {};
@@ -263,7 +281,6 @@ export async function migrateReadyMade(subjects) {
   const old = (await getTopics({ includeHidden: true })).filter((t) => t.found?.via === 'bundled' && !String(t.id).startsWith('rm-'));
   if (!old.length) return 0;
   const bySlot = new Map(subjects.map((s) => [s.slot, s]));
-  const mega = (await db.get('kv', 'mega'))?.value;
   const moved = new Map();
   for (const t of old) {
     const subject = bySlot.get(t.found.slot);
@@ -283,9 +300,9 @@ export async function migrateReadyMade(subjects) {
       await deleteTopic(t.id);
     } catch (e) { console.warn('ready-made migration', t.id, e); } // offline: try again next start
   }
-  if (mega && moved.size) {
+  if (moved.size) {
     const map = (l) => (l || []).map((id) => moved.get(id) || id);
-    await db.put('kv', { key: 'mega', value: { ...mega, blocks: map(mega.blocks), told: map(mega.told) } });
+    await db.update('kv', 'mega', (r) => (r?.value ? { key: 'mega', value: { ...r.value, blocks: map(r.value.blocks), told: map(r.value.told) } } : undefined));
   }
   invalidateSnapshot();
   return old.length;

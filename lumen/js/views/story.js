@@ -6,7 +6,7 @@
 // In the Mega Story a STEP is a few scenes (?scenes=). At its end the story simply goes on, unless the day has something
 // due there (questions that come back, the end of a leg or of the day): then it hands over to #/mega.
 import { icon } from '../core/icons.js';
-import { h, rich, toast } from '../core/ui.js';
+import { h, rich, toast, uid } from '../core/ui.js';
 import { reveal as scrollTo } from '../core/motion.js';
 import { getBlock, getProgress, updateProgress, logActivity, dayKey } from '../core/store.js';
 import { goBack, query, render } from '../core/router.js';
@@ -16,6 +16,8 @@ import { recordAnswer, keyFor, dueEchoes, warmupItems } from '../core/memory.js'
 import { taskCard } from '../core/task.js';
 import { stepDone, startStep, nextStep, getReplay, setReplay } from '../matura/mega.js';
 import { getRhythm } from '../matura/rhythm.js';
+import { freshPack } from '../matura/readymade.js';
+import { newStep } from '../matura/recut.js';
 import { figureEl } from './figure.js';
 import { drawingSlot, drawingEl } from './drawing.js';
 import { workedExampleCard } from './examples.js';
@@ -24,6 +26,7 @@ import { partsOf, markTerms, storyProgress, pickCard, introScreen, introSheet } 
 import { recaller, packList, unpackList } from './story-recall.js';
 
 export default async function storyView(root, { id }) {
+  const current = await freshPack(id).catch(() => true); // right after an app update: first the new scenes, then the story
   const lb = await getBlock(id);
   if (!lb) return gone();
   const [p, rhythm] = await Promise.all([getProgress(id), getRhythm()]);
@@ -39,6 +42,7 @@ export default async function storyView(root, { id }) {
   /* ---- where you are: the draft ----
      { i, replay, intro: seen, shown: parts of the text, wrong: [options tried], solved, tasks: { list, k },
        over: its last answer is given, right, max: this scene's score, sum: { right, max } of the story, log: this scene's entry in the study log,
+       told: the expedition's words you have read,
        round: { kind: 'opening' | 'end', list, k, score, max, again: [keys] } } */
   const draftKey = `story:${id}`;
   const freshScene = () => ({ shown: 1, wrong: [], solved: false, over: false, tasks: null, right: 0, max: 0, log: null });
@@ -55,7 +59,8 @@ export default async function storyView(root, { id }) {
   const openRound = savedToday?.round?.kind === 'end' ? savedToday : null;
   if (openRound) { d = openRound; i = scenes.length; }
   const save = () => saveDraft(draftKey, d).catch(() => {}); // the story goes on, even when the device can't save
-  const timer = activeTimer(openRound ? d.round.ms || 0 : d.log?.day === dayKey() ? d.log.ms : 0);
+  if (d.round && !savedToday) d.round.log = null; // that day has its own entry in the study log
+  const timer = activeTimer(savedToday && d.round ? d.round.ms || 0 : d.log?.day === dayKey() ? d.log.ms : 0);
 
   /* ---- the frame ---- */
   const progress = storyProgress(scenes.length, withRound);
@@ -68,17 +73,18 @@ export default async function storyView(root, { id }) {
   const stage = h('div');
   root.append(head, stage);
   let lead = mega ? takeLead() : null; // the expedition's words, above the first thing you do
+  if (lead && d.told === lead.dataset.text && (d.intro || i)) lead = null; // read already, before you left
 
   function show(body, focus) {
     stage.replaceChildren(body);
     window.scrollTo({ top: 0 });
     focusOn(focus || body.querySelector('h1, h2, .section-title'));
   }
-  const takeOnce = () => { const l = lead; lead = null; return l; };
+  const takeOnce = () => { const l = lead; lead = null; if (l) d.told = l.dataset.text; return l; };
 
   // How much of the current scene is done: its text parts, the question, the tasks.
   function setProgress() {
-    if (i >= scenes.length) return progress.set(scenes.length, d.round ? d.round.k / d.round.list.length : 1, d.round ? `Recall round, question ${d.round.k + 1}` : 'Story complete');
+    if (i >= scenes.length) return progress.set(scenes.length, d.round ? d.round.k / d.round.list.length : 1, d.round ? `Last questions, question ${d.round.k + 1}` : 'Story complete');
     const sc = scenes[i], parts = partsOf(sc.narration).length, tasks = d.tasks?.list.length ?? tasksOf(sc).length + (rhythm.practice && i ? 1 : 0);
     const units = parts + (sc.challenge ? 1 : 0) + tasks;
     const done = d.solved ? parts + (sc.challenge ? 1 : 0) + (d.tasks?.k || 0) : d.shown - 1;
@@ -90,12 +96,19 @@ export default async function storyView(root, { id }) {
   async function logScene() {
     if (paused || i >= scenes.length || d.round || !(d.intro || i)) return;
     const today = dayKey();
-    if (d.log?.day !== today) { if (d.log) timer.reset(); d.log = { id: crypto.randomUUID?.() || `scene-${Date.now()}-${Math.random()}`, day: today, ms: 0 }; }
+    if (d.log?.day !== today) { if (d.log) timer.reset(); d.log = { id: uid(), day: today, ms: 0 }; }
     d.log.ms = timer.ms();
     if (d.log.ms < 5000 && !d.max) return;
     await logActivity({ id: d.log.id, type: 'scene', ms: d.log.ms, score: d.right, max: d.max, blockId: id, topicId: lb.topicId });
   }
+  /** The same for a round of questions; its result comes with the last answer. */
+  function logRound(result = {}) {
+    const r = d.round, today = dayKey();
+    if (r.log?.day !== today) { if (r.log) timer.reset(); r.log = { id: uid(), day: today }; }
+    return logActivity({ id: r.log.id, type: 'echo', ms: timer.ms(), blockId: id, topicId: lb.topicId, ...result });
+  }
   const onLeave = () => {
+    if (d.round && timer.ms() > 20000) logRound().catch(() => {}); // left halfway: the time counts already
     if (d.round) d.round.ms = timer.ms();
     logScene().catch(() => {});
     save();
@@ -130,7 +143,14 @@ export default async function storyView(root, { id }) {
   }
 
   /** Into the current scene, exactly where you were. */
-  function enter() { if (d.solved) practise(); else showScene(); }
+  function enter() {
+    if (d.solved) return practise();
+    const back = d.shown > 1 && !lead; // left in the middle of the text
+    showScene();
+    // It opens at the top and glides down to the part you were reading, so you see where it is.
+    if (back) requestAnimationFrame(() => scrollTo([...stage.querySelectorAll('.story-part')].at(-1), 'start'));
+    return undefined;
+  }
 
   /* ---- a scene ---- */
   function showScene() {
@@ -159,7 +179,7 @@ export default async function storyView(root, { id }) {
     setProgress();
 
     function end() {
-      body.append(drawingSlot(id, (figs) => figs.filter((x) => x.scene === i).map(drawingEl)));
+      if (current) body.append(drawingSlot(id, (figs) => figs.filter((x) => x.scene === i).map(drawingEl)));
       body.append(sc.challenge ? question(sc) : h('button', { class: 'btn primary block', onclick: () => { d.solved = true; practise(); } }, 'Go on'));
     }
   }
@@ -189,14 +209,15 @@ export default async function storyView(root, { id }) {
       note: guess, lang, retry: true, wrong: d.wrong, nextLabel, onNext: practise,
       onWrong: (text) => { d.wrong.push(text); save(); },
       onAnswer: ({ first }) => {
-        recordAnswer({ blockId: id, key: keyFor('s', c.prompt), ok: first, sure: null });
+        // Only a question that can come back: a scene with practice tasks sends those instead (itemsOf in core/memory.js).
+        if (!sc.practice?.length) recordAnswer({ blockId: id, key: keyFor('s', c.prompt), ok: first, sure: null });
         answered(first);
       },
     }));
     return box;
   }
 
-  const endLabel = () => (i + 1 < scenes.length ? 'Next scene' : withRound ? 'To the recall round' : 'Finish the story');
+  const endLabel = () => (i + 1 < scenes.length ? 'Next scene' : withRound ? 'To the last questions' : 'Finish the story');
 
   /* ---- practice: the scene's tasks, without the text in view, and one question from earlier ---- */
   async function practise() {
@@ -236,7 +257,7 @@ export default async function storyView(root, { id }) {
     const text = sc ? h('details', { class: 'card reread', ontoggle: () => { looked = true; } },
       h('summary', null, 'Read the scene again', icon('down', 20)),
       h('div', { class: 'narration', lang }, sc.narration.map((t) => h('p', null, rich(t)))),
-      drawingSlot(id, (figs) => figs.filter((f) => f.scene === x.scene).map(drawingEl))) : null;
+      current ? drawingSlot(id, (figs) => figs.filter((f) => f.scene === x.scene).map(drawingEl)) : null) : null;
     const onAnswer = ({ ok, sure = null }) => {
       recordAnswer({ blockId: x.blockId, key: x.key, ok, sure: looked ? false : sure });
       recall.answered(x.key, ok);
@@ -250,6 +271,7 @@ export default async function storyView(root, { id }) {
   }
 
   /* ---- the end of a scene ---- */
+  let recut = false; // the block got other scenes while this story was open
   let ending = null; // what the Mega Story has waiting: { leave, left }, worked out while you read the last explanation
   let scenesPer = mega ? parseInt(query().get('scenes'), 10) || 0 : 0;
   let played = 0, legAtStart = null;
@@ -269,13 +291,29 @@ export default async function storyView(root, { id }) {
     if (own) own.before(foot); else box.append(foot);
     ending = (async () => {
       await logScene();
-      if (!replay) await updateProgress(id, (pp) => { pp.storyStep = Math.max(pp.storyStep, i + 1); pp.storyAt = pp.lastPlayed = Date.now(); });
-      if (again != null && i + 1 > again) await setReplay(id, again = i + 1 >= scenes.length ? null : i + 1);
+      // Opened offline after an app update, the story may have got its new scenes meanwhile: your place counts in those.
+      const latest = (await getBlock(id))?.story?.scenes || scenes;
+      recut = latest.length !== scenes.length;
+      const step = recut ? newStep(scenes, latest, i + 1) : i + 1;
+      if (!replay) {
+        await updateProgress(id, (pp) => {
+          if (recut) pp.storyOf = latest.length;
+          pp.storyStep = Math.max(pp.storyStep, step);
+          pp.storyAt = pp.lastPlayed = Date.now();
+        });
+      }
+      if (again != null && step > again) await setReplay(id, again = step >= latest.length ? null : step);
       if (!mega) return {};
       await new Promise((r) => setTimeout(r, 60)); // the explanation is on the screen first
       const now = await megaDay();
       if (!now) return {};
       day.textContent = leftToday(now.left);
+      // A short day ends with the scene in which its minutes are up. (After the last scene the recall round belongs to it.)
+      if (now.ep.mini && now.ep.state === 'complete' && left) {
+        const next = [...box.querySelectorAll('.btn.primary')].at(-1);
+        if (next) next.textContent = 'Finish the 5 minutes';
+        return { now, leave: true };
+      }
       return atStep && left ? { now, ...(await stepEnd(now)) } : { now };
     })().catch((e) => { console.warn('Scene end:', e); return {}; });
   }
@@ -289,21 +327,25 @@ export default async function storyView(root, { id }) {
       if (ep.steps === 1 && (await warmupItems(1, only)).items.length) return { leave: true };
       if ((await dueEchoes({ limit: 1, only })).length) return { leave: true };
     }
-    const { episode: step } = await nextStep(ctx, { plan, mini: ep.mini, material: false });
+    const { episode: step } = await nextStep(ctx, { plan, mini: ep.mini });
     return step?.block?.id === id && /#\/story\//.test(step.href) ? { step } : { leave: true };
   }
 
+  /** While the next screen is worked out, one tap is enough. */
+  const lock = () => stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; });
   async function nextScene() {
     if (!ending) { d.solved = true; await sceneEnd(stage); } // a scene without any question
-    stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; }); // one tap is enough
+    lock();
+    await logScene().catch(() => {}); // the time you read the last explanation
     const end = await ending;
     ending = null;
     if (!root.isConnected) return;
     d = onward(d);
     i = d.i;
     timer.reset();
+    paused = false;
     if (i >= scenes.length) return finish();
-    save();
+    if (recut) { finished = true; await clearDraft(draftKey); if (!end.leave) return render(); } else save(); // on with the new scenes
     played++;
     if (end.leave) { await stepDone(); return location.replace('#/mega'); }
     if (end.step) {
@@ -317,7 +359,10 @@ export default async function storyView(root, { id }) {
   }
 
   async function pause() {
+    lock();
+    await logScene().catch(() => {});
     const end = await ending;
+    if (!root.isConnected) return;
     paused = true;
     introBtn.hidden = true;
     const next = scenes[i + 1];
@@ -326,7 +371,7 @@ export default async function storyView(root, { id }) {
       h('p', { class: 'muted' }, `Everything is kept: ${i + 1} of ${scenes.length} scenes, your answers and your place. There is no hurry to come back.`),
       h('div', { class: 'card' }, h('div', { class: 'small muted' }, `You go on with scene ${i + 2}`), next.heading ? h('b', { lang }, rich(next.heading)) : null),
       end?.now ? h('p', { class: 'day-line num' }, leftToday(end.now.left)) : null,
-      h('button', { class: 'btn primary block', onclick: () => { paused = false; timer.reset(); nextScene(); } }, 'Go on now'),
+      h('button', { class: 'btn primary block', onclick: nextScene }, 'Go on now'),
       h('button', { class: 'btn ghost block', onclick: async () => {
         d = onward(d);
         finished = true;
@@ -343,14 +388,15 @@ export default async function storyView(root, { id }) {
     const opening = r.kind === 'opening';
     const step = async () => {
       if (r.k >= list.length) {
-        await logActivity({ type: 'echo', ms: timer.ms(), score: r.score, max: r.max, blockId: id, topicId: lb.topicId });
+        lock();
+        await logRound({ score: r.score, max: r.max });
         timer.reset();
         return done(r.score, r.max);
       }
       const x = list[r.k], second = r.again.includes(x.key);
       setProgress();
       askTask(x, {
-        kicker: second ? 'Once more' : opening ? `Question ${r.k + 1} of ${r.max}. ${x.from}` : `Recall round: ${r.k + 1} of ${r.max}`,
+        kicker: second ? 'Once more' : opening ? `Question ${r.k + 1} of ${r.max}. ${x.from}` : `Last questions: ${r.k + 1} of ${r.max}`,
         intro: opening && r.k === 0 ? h('p', { class: 'muted' }, `Good to have you back. ${r.max === 1 ? 'One short question' : `${r.max} short questions`} on what you did last time, then scene ${i + 1}.`) : null,
         nextLabel: r.k + 1 < list.length ? 'Next' : opening ? `Go on with scene ${i + 1}` : 'Next',
         onNext: step,
@@ -404,7 +450,7 @@ export default async function storyView(root, { id }) {
     const facts = [`${scenes.length} scenes`, d.sum.max ? `${d.sum.right} of ${d.sum.max} questions right` : ''].filter(Boolean).join(', ');
     show(h('div', { class: 'fade-in stack' },
       h('h1', { class: 'center' }, 'Story complete'),
-      h('p', { class: 'center muted num' }, `${facts}.${max ? ` Recall round: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
+      h('p', { class: 'center muted' }, `${facts}.${max ? ` Last questions: ${score} of ${max} remembered${score < max ? ', the others come back soon' : ''}.` : ''}`),
       lb.story.ending ? h('div', { class: 'narration muted', lang }, h('p', null, rich(lb.story.ending))) : null,
       now ? h('p', { class: 'day-line num' }, leftToday(now.left)) : null,
       mega ? megaLink() : on ? stepButton(on) : null,

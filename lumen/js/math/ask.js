@@ -1,5 +1,6 @@
 // What a question asks for: how to round, in which unit, and its parts a), b), c).
-import { calc } from './expr.js';
+import { calc, parse } from './expr.js';
+import { formOf } from './form.js';
 import { askedUnit } from './units.js';
 
 /* ---------------- rounding ---------------- */
@@ -28,7 +29,7 @@ export function askText(ask) {
   if (ask?.fixed && ask.places == null) return '';
   if (ask?.sig) return `${ask.sig} significant figures`;
   if (ask?.places != null) return ask.places === 0 ? 'Round to a whole number' : `Round to ${ask.places} ${ask.places === 1 ? 'decimal' : 'decimals'}`;
-  return 'If you round: at least 3 significant figures';
+  return `If you round: at least ${ask?.factor ? 4 : 3} significant figures`; // of a factor such as 1.035, the part behind the 1 counts
 }
 
 /** The stored result is `round(E, k)`: E is the exact one. null when nothing is rounded. */
@@ -42,9 +43,16 @@ export function unrounded(expr) {
   return cut < 0 ? { expr: m[1], places: '0' } : { expr: m[1].slice(0, cut), places: m[1].slice(cut + 1) };
 }
 
+/** "Zerlege $x^2 - 1$", "Berechne $(…) : (…)$": the expressions of the question. The same function, but not a result. */
+function askedForms(text) {
+  const math = [...text.matchAll(/\$([^$]+)\$/g)].map((m) => m[1].split('=').at(-1));
+  return math.filter((s) => /\) *: *\(/.test(s) || /\b(?:Zerlege|Faktorisiere|Vereinfache|Klammere|Multipliziere|factori[sz]e|simplify|expand)\b/i.test(text))
+    .map((s) => s.replace(/\\(?:left|right|[,;! ])/g, '').replace(/\\cdot/g, '*').replace(/\\d?frac\{([^{}]*)\}\{([^{}]*)\}/g, '($1)/($2)').replace(/\\([a-z]+)/g, '$1'));
+}
+
 /** Everything the checker needs to know from the words of a question. */
 export function detailsOf({ kind = 'number', label = '', display = '', text = '', rule = '', exact = null, places = null }) {
-  if (kind === 'expression') return { plusC: /\bF\b|\\int/.test(label) || /Stammfunktion|unbestimmte|antiderivative|primitive/i.test(text) };
+  if (kind === 'expression') return { asked: askedForms(text), plusC: /\bF\b|\\int/.test(label) || /Stammfunktion|unbestimmte|antiderivative|primitive/i.test(text) };
   let ask = askOf(label) || askOf(text) || askOf(rule);
   if (places != null) ask = { ...(ask || {}), places: ask?.sig ? undefined : places, fixed: true };
   if (exact != null) ask = { ...(ask || {}), exact };
@@ -56,7 +64,10 @@ export function detailsOf({ kind = 'number', label = '', display = '', text = ''
 
 /** A stored task { kind, exprs, vars } with its question → something checkAnswer can check. */
 export function specFrom(t, prompt = t.prompt || '') {
-  if (t.kind === 'expression') return { kind: 'expression', vars: t.vars, fn: (pt) => calc(t.exprs[0], pt), ...detailsOf({ kind: 'expression', text: prompt }) };
+  if (t.kind === 'expression') {
+    const vars = t.vars?.length ? t.vars : ['x'];
+    return { kind: 'expression', vars: t.vars, fn: (pt) => calc(t.exprs[0], pt), form: formOf(prompt, parse(t.exprs[0], { decimalComma: false, names: new Set(vars) }), vars), ...detailsOf({ kind: 'expression', text: prompt }) };
+  }
   const raw = t.kind === 'number' ? unrounded(t.exprs[0]) : null;
   const more = detailsOf({ text: prompt, ...(raw ? exactOf(raw, {}, prompt) : {}) });
   return t.kind === 'set' ? { kind: 'set', values: t.exprs.map((e) => calc(e)), ordered: !!t.ordered, ...more } : { kind: 'number', value: calc(t.exprs[0]), ...more };
@@ -107,7 +118,11 @@ export function splitParts(text, keys) {
   for (const s of own) {
     // "Runde a) und c) auf ganze Ohm, b) auf 2 Dezimalen": every part gets its own half.
     const halves = s.split(new RegExp(`[,;]\\s+(?=(?:und )?[${keys.join('')}]\\))`));
-    parts.forEach((p) => { const mine = halves.filter((x) => x.includes(`${p.key})`)); if (mine.length) p.text += ` ${mine.join(', ')}`; });
+    // "a) bis c)" means b) too; "Alle Ergebnisse auf 2 Dezimalen, c) auf 3": the first half is for the parts without their own.
+    const all = halves.map((x) => x.replace(/([a-e])\) bis ([a-e])\)/g, (_, a, z) => keys.filter((k) => k >= a && k <= z).map((k) => `${k})`).join(' ')));
+    const whole = (x) => (/^\([^()]*$/.test(x) ? x.slice(1) : /^[^(]*\w\w\)$/.test(x) ? x.slice(0, -1) : x).replace(/(?<=\w)$/, '.'); // a half of "(… , …)"
+    const common = all.length > 1 && !/[a-e]\)/.test(all[0]) ? halves.slice(0, 1) : [];
+    parts.forEach((p) => { const mine = halves.filter((_, i) => all[i].includes(`${p.key})`)); const add = mine.length ? mine : common; if (add.length) p.text += ` ${whole(add.join(', '))}`; });
   }
   return { lead: verb && /\$/.test(verb) ? `${lead} ${verb}`.trim() : lead, parts, rule: rule.join(' ') };
 }

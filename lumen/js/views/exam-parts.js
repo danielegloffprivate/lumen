@@ -40,8 +40,8 @@ export function overview(list, { word = 'question', openNote = 'An open question
         h('span', { class: 'small muted ellipsis exam-snip', lang: x.lang }, rich(x.text))),
       icon('next', 18)))) : null,
     h('div', { class: 'btn-row' },
-      todo.length ? h('button', { class: 'btn primary', onclick: () => onGo(todo[0].k) }, `Go to ${word} ${todo[0].name}`) : null,
-      h('button', { class: `btn ${todo.length ? '' : 'primary'}`, onclick: handIn }, todo.length ? 'Hand in anyway' : 'Hand in')),
+      h('button', { class: `btn ${todo.length ? '' : 'primary'}`, onclick: handIn }, todo.length ? 'Hand in anyway' : 'Hand in'),
+      todo.length ? h('button', { class: 'btn primary', onclick: () => onGo(todo[0].k) }, `Go to ${word} ${todo[0].name}`) : null),
     h('h2', { class: 'section-title' }, `All ${word}s`),
     h('div', { class: 'exam-grid' }, list.map((x, k) => h('button', { class: `exam-cell ${x.state}`, 'aria-label': `${Word} ${x.name}, ${said[x.state]}`, onclick: () => onGo(k) }, x.name))),
     h('p', { class: 'small muted' }, 'Filled: answered. Outlined: open or worth a second look.'));

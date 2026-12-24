@@ -9,7 +9,7 @@ export default exercise({
   play(stage, t, ctx) {
     const lang = langOf(ctx), spots = [], TINT = 'oklch(.82 .14 80 / .16)';
     let open = null;
-    const text = h('div', { class: 'card', lang, style: { fontSize: 'var(--t-m)', lineHeight: 2.1, whiteSpace: 'pre-line', overflowWrap: 'break-word', hyphens: 'auto', hyphenateLimitChars: '14 5 5' } }, t.parts.map((p) => {
+    const text = h('div', { class: 'card swap-text', lang }, t.parts.map((p) => {
       if (typeof p === 'string') return rich(p);
       const s = { ...p, now: 1, tried: new Set(), order: shuffle([0, 1, 2]), done: false };
       s.el = piece(spots.push(s) - 1, rich(p.o[1]), { background: TINT, padding: '.2em .15em', textDecoration: 'underline dotted 2px var(--accent)', textUnderlineOffset: '.3em', transition: 'background-color .2s' }, { 'aria-pressed': 'false' });
@@ -24,7 +24,7 @@ export default exercise({
       spots.forEach((x) => { if (x.done) return; const me = x === s; x.el.setAttribute('aria-pressed', String(me)); Object.assign(x.el.style, { background: me ? 'var(--accent)' : TINT, color: me ? 'var(--accent-ink)' : '' }); });
       ask.textContent = 'Which version is best here?';
       const list = h('div', { class: 'options fade-in', lang }, s.order.map((i) => {
-        const b = h('button', { class: 'option', disabled: s.tried.has(i), onclick: () => choose(s, i, b, list) }, rich(s.o[i].trim()), i === 1 ? h('span', { class: 'small muted', lang: 'en', style: { display: 'block' } }, 'in the text now') : null);
+        const b = h('button', { class: 'option', disabled: s.tried.has(i), onclick: () => choose(s, i, b, list) }, rich(s.o[i].trim()), i === 1 ? h('span', { class: 'small muted is-block', lang: 'en' }, 'in the text now') : null);
         if (s.tried.has(i)) b.classList.add('wrong');
         return b;
       }));
@@ -45,8 +45,8 @@ export default exercise({
       below.replaceChildren();
       if (left()) { say(); return ctx.say(true, '', { lesson: s.why }); }
       ask.textContent = 'The finished text';
-      below.append(h('div', { class: 'card' }, h('div', { class: 'small muted' }, 'What you changed'), h('div', { lang, style: { overflowWrap: 'break-word', hyphens: 'auto' } }, spots.map((x) => h('div', { style: { marginTop: '.7rem' } },
-        h('span', { class: 'muted', style: { textDecoration: 'line-through' } }, rich(x.o[1].trim())), h('span', { class: 'muted swap-to', role: 'img', 'aria-label': 'becomes' }, icon('next', 16)), h('strong', null, rich(x.o[0].trim())), h('div', { class: 'small muted' }, rich(x.why)))))));
+      below.append(h('div', { class: 'card' }, h('div', { class: 'small muted' }, 'What you changed'), h('div', { lang, class: 'soft-break' }, spots.map((x) => h('div', { class: 'swap-why' },
+        h('span', { class: 'muted struck' }, rich(x.o[1].trim())), h('span', { class: 'muted swap-to', role: 'img', 'aria-label': 'becomes' }, icon('next', 16)), h('strong', null, rich(x.o[0].trim())), h('div', { class: 'small muted' }, rich(x.why)))))));
       ctx.done(true, t.end);
     }
     tappable(text, (n) => { if (spots[n] !== open) pick(n); });

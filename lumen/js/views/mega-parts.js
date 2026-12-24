@@ -4,7 +4,7 @@ import { h, rich } from '../core/ui.js';
 import { dayKey, getBlock, getTopic } from '../core/store.js';
 import { getGame } from '../core/registry.js';
 import { blockWork, fmtMin } from '../matura/plan.js';
-import { openStep, STORY_SCENES_PER_EPISODE } from '../matura/mega.js';
+import { openStep, STORY_SCENES_PER_EPISODE, MINI_EPISODE } from '../matura/mega.js';
 
 export const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 export const about = (min) => `about ${fmtMin(Math.max(1, min))}`;
@@ -43,7 +43,7 @@ export async function describeOpen(prog, step, subjects) {
   const scenes = block.story?.scenes?.length || 0, left = Math.max(1, scenes - (p.storyStep || 0));
   const same = work && work.href === path;
   const min = !same ? getGame(path.split('/')[3])?.minutes || 0 : kind === 'story' ? (work.min * Math.min(STORY_SCENES_PER_EPISODE, left)) / left : work.min;
-  return { ...describe({ kind, block, title: block.title, subject: subjects.find((s) => s.slot === slot), min, left: { scenes: left } }), started: true };
+  return { ...describe({ kind, block, title: block.title, min, left: { scenes: left }, subject: subjects.find((s) => s.slot === slot) }), started: true };
 }
 
 /** "Physik · scene 4 of 9 · about 8 min" */
@@ -52,12 +52,12 @@ export const stepLine = (d) => [d.subject, d.detail, d.min ? about(d.min) : ''].
 export const lessonTitle = (text) => h('span', { lang: 'de' }, rich(text));
 
 /** Minutes left of the whole day; on a short day ("5 minutes today") still those of the normal one. */
-export const dayLeft = (ep) => (ep.mini ? Math.max(0, ep.full - (ep.total - ep.left)) : ep.left);
+export const dayLeft = (ep) => ep.fullLeft;
 
 /** The whole day in one line, always the same words: what is left in total and which leg you are in. */
 export function dayLine(ep) {
   if (ep.mini) {
-    const short = ep.left > 0 ? `${fmtMin(Math.max(1, ep.left))} left of your 5 minutes` : 'Short day done';
+    const short = ep.left > 0 ? `${fmtMin(Math.min(MINI_EPISODE, Math.max(1, ep.left)))} left of your 5 minutes` : 'Short day done';
     return h('p', { class: 'today-line' }, h('b', { class: 'num' }, short), h('span', { class: 'num' }, `${fmtMin(dayLeft(ep))} left in the full day`));
   }
   if (ep.left <= 0) return h('p', { class: 'today-line' }, h('b', { class: 'num' }, 'Nothing left today'));

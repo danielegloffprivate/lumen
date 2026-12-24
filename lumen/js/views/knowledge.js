@@ -3,28 +3,16 @@ import { h, topbar, bar, empty, toast } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { getTopics, progressMap, getBlocks, blockPct, blockDone, saveTopic } from '../core/store.js';
 import { packToTopic } from '../core/schema.js';
-import { loadMatura, topicBlocks } from '../matura/model.js';
+import { topicBlocks } from '../matura/model.js';
 import { go } from '../core/router.js';
 
 const CODES = { german: 'de', deutsch: 'de', french: 'fr', italian: 'it', spanish: 'es' }; // the interface itself is English
 
-// The demo topics are only loaded when somebody asks for them.
-export async function loadDemo() {
+// The demo topic is only loaded when somebody asks for it.
+async function loadDemo() {
   const { DEMO_PACK } = await import('../data/demo.js');
   const { topic, blocks } = packToTopic(DEMO_PACK);
   await saveTopic(topic, blocks);
-  return topic;
-}
-
-// Math demo: filed under Mathematik when the Matura is set up, otherwise under "More knowledge".
-export async function loadMathDemo() {
-  const { DEMO_MATH_PACK } = await import('../data/demo-math.js');
-  const { topic, blocks } = packToTopic(DEMO_MATH_PACK);
-  const { config } = await loadMatura();
-  if (config.configured) topic.subjectId = 'mathematik';
-  else blocks.forEach((b) => { b.lernziele = []; });
-  await saveTopic(topic, blocks);
-  toast(config.configured ? 'Math demo added to Mathematik' : 'Math demo added', 'good');
   return topic;
 }
 
@@ -45,7 +33,7 @@ export default async function knowledgeView(root) {
   root.append(topbar('More knowledge', { back: null, right: h('a', { class: 'iconbtn', href: '#/add', 'aria-label': 'Add material' }, icon('plus')) }));
   if (!others.length) {
     root.append(empty('knowledge', 'Nothing here yet', 'A documentary, a book, an article: anything you want to learn beyond the Matura.',
-      h('a', { class: 'btn primary', href: '#/add' }, 'Add material'), demoButton('Try a demo topic', loadDemo)));
+      demoButton('Try a demo topic', loadDemo), h('a', { class: 'btn primary', href: '#/add' }, 'Add material')));
     return;
   }
   const rows = await Promise.all(others.map(async (t) => {

@@ -4,7 +4,7 @@
 //   Solve  — only the problem and the step questions; every other step stays covered until you have done it on paper
 import { mathInput } from '../math/input.js';
 import { checkAnswer } from '../math/expr.js';
-import { specFrom } from '../math/ask.js';
+import { specFrom, askOf } from '../math/ask.js';
 import { slipOf, lookAgain } from '../math/slips.js';
 import { langOf } from '../math/decimals.js';
 import { tex } from '../math/render.js';
@@ -80,6 +80,9 @@ export default {
 
         // A step to work out. Without a question of its own the explanation is the question.
         const question = st.check.prompt || st.explain, spec = specFrom(st.check, question);
+        // The last result may be rounded the way the example asks for.
+        const rule = !spec.ask && !steps.slice(revealed).some((s) => s.check) ? askOf(ex.problem) : null;
+        const read = (typed) => { const r = checkAnswer(typed, spec), asked = !r.ok && rule && checkAnswer(typed, { ...spec, ask: rule }); return asked?.ok ? asked : r; };
         let tries = 0;
         const hint = h('button', { class: 'btn ghost slim', lang: 'en', onclick: () => { hint.replaceWith(explain); } }, 'What do I do here?');
         const fb = h('div', { role: 'status', lang: 'en' });
@@ -91,7 +94,7 @@ export default {
         inp.focus();
 
         function check() {
-          const r = inp.value().trim() ? checkAnswer(inp.value(), spec) : { ok: false, message: 'Type your result first.' };
+          const r = inp.value().trim() ? read(inp.value()) : { ok: false, message: 'Type your result first.' };
           if (r.message && !r.ok) return inp.say(r.message);
           tries++;
           inp.mark(r.ok);

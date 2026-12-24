@@ -69,8 +69,9 @@ export function rankSubjects(c) {
     if (slot === last) days *= row.slot && row.min + step.min > MAX_IN_A_ROW ? 1000 : 4;
     return days;
   };
-  return list.map((x) => ({ x, score: score(x) }))
-    .sort((a, b) => !!b.x.next.open - !!a.x.next.open || a.score - b.score).map((e) => e.x);
+  // Several started stories (after an update from a version that began them anew each day): the one you are in goes on.
+  const open = (x) => (x.next.open ? 1 + (x.subject.slot === row.slot) : 0);
+  return list.map((x) => ({ x, score: score(x) })).sort((a, b) => open(b.x) - open(a.x) || a.score - b.score).map((e) => e.x);
 }
 
 /** Days after which a finished block is reviewed again. */
@@ -129,11 +130,15 @@ export function explainStep(c) {
   return e ? { kind: 'explain', x: e.x, block: e.block, title: e.block.title, label: 'Explain it back in 2 sentences', href: `#/play/${e.block.id}/explain?mega=1`, min: 3 } : null;
 }
 
-/** One oral exam question in a subject with an oral exam and something covered. */
+/** One oral exam question in a subject with an oral exam, once you have finished a story there.
+    The subjects take turns, each at most once a study day. */
 export function oralStep(c) {
-  const last = c.mega.history?.at(-1);
-  const [x] = c.plan.subjects.filter((s) => !s.over && c.allowed(s) && s.st.covered > 0 && s.st.syllabus?.exam?.oral && s.subject.slot !== last)
-    .sort((a, b) => b.urgency - a.urgency);
+  const last = c.mega.history?.at(-1), asked = new Map(), today = dayOf(c.now);
+  for (const a of c.plan.log || []) if (a.type === 'oral') asked.set(a.slot, a.at);
+  const at = (s) => asked.get(s.subject.slot) || 0;
+  const [x] = c.plan.subjects.filter((s) => !s.over && c.allowed(s) && s.st.syllabus?.exam?.oral && s.subject.slot !== last
+    && !(at(s) && dayOf(at(s)) === today) && s.st.blocks.some((b) => c.prog.get(b.id)?.storyDone))
+    .sort((a, b) => at(a) - at(b) || b.urgency - a.urgency);
   return x ? { kind: 'oral', x, title: `${x.subject.name}: oral exam`, label: 'Oral exam: 1 question, speak 2–3 min', href: `#/oral/${x.subject.slot}?mega=1`, min: 7 } : null;
 }
 

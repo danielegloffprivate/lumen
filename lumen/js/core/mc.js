@@ -40,7 +40,7 @@ export function mcCard(q, { confidence = true, onAnswer, nextLabel = 'Next', onN
     const [title, note] = MSG[`${ok ? 'ok' : 'bad'}-${sure === false ? 'guess' : 'sure'}`];
     fb.replaceChildren(
       feedback(ok, confidence ? title : ok ? 'Right!' : 'Not quite', [q.explain, confidence ? note : ''].filter(Boolean).join(' ')),
-      onNext ? h('button', { class: 'btn primary block', style: { marginTop: 'var(--s3)' }, onclick: onNext }, nextLabel) : '');
+      onNext ? h('button', { class: 'btn primary block gap-top-3', onclick: onNext }, nextLabel) : '');
     fb.querySelector('button')?.focus({ preventScroll: true });
     fb.scrollIntoView?.({ block: 'nearest' });
     onAnswer?.({ ok, sure: confidence ? sure : null });
@@ -51,7 +51,7 @@ export function mcCard(q, { confidence = true, onAnswer, nextLabel = 'Next', onN
     picked = k;
     if (!confidence) return reveal(null);
     opts.querySelectorAll('button').forEach((b) => { const on = b === e.currentTarget; b.classList.toggle('picked', on); b.setAttribute('aria-pressed', String(on)); });
-    conf.replaceChildren(h('div', { class: 'stack fade-in', style: { gap: 'var(--s2)' } },
+    conf.replaceChildren(h('div', { class: 'stack fade-in gap-2' },
       h('div', { class: 'small faint center' }, 'How sure are you?'),
       h('div', { class: 'btn-row' },
         h('button', { class: 'btn', onclick: () => reveal(false) }, 'Guessing'),

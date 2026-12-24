@@ -128,43 +128,35 @@ function scaleEl(t, g) {
   const label = (v, c, text) =>
     h(
       'div',
-      { style: { position: 'relative', height: '1.5rem' } },
+      { class: 'guess-labels' },
       h(
         'span',
         {
-          style: {
-            position: 'absolute',
-            left: `${at(v)}%`,
-            transform: `translateX(-${at(v)}%)`,
-            whiteSpace: 'nowrap',
-            color: c,
-            fontWeight: 650,
-            fontSize: text.length > 27 ? 'var(--fs-sm, .85rem)' : null,
-          },
+          class: 'guess-label', style: { left: `${at(v)}%`, transform: `translateX(-${at(v)}%)`, color: c, fontSize: text.length > 27 ? 'var(--fs-sm, .85rem)' : null },
         },
         text,
       ),
     );
   const bar = (v, c) =>
-    h('i', { style: { position: 'absolute', left: `calc(${at(v)}% - 3px)`, top: 0, width: '6px', height: '24px', background: c } });
+    h('i', { class: 'guess-mark', style: { left: `calc(${at(v)}% - 3px)`, background: c } });
   return h(
     'div',
     { class: 'card' },
     label(g, 'var(--accent)', `Your guess: ${showGuess(t, g)}`),
     h(
       'div',
-      { style: { position: 'relative', height: '24px', margin: '.2rem 0' }, 'aria-hidden': 'true' },
-      h('i', { style: { position: 'absolute', left: 0, right: 0, top: '11px', height: '2px', background: 'var(--line)' } }),
+      { class: 'guess-scale', 'aria-hidden': 'true' },
+      h('i', { class: 'guess-line' }),
       ticks.map((p) =>
         h('i', {
-          style: { position: 'absolute', left: `calc(${p}% - 1px)`, top: '7px', width: '2px', height: '10px', background: 'var(--faint)' },
+          class: 'guess-tick', style: { left: `calc(${p}% - 1px)` },
         }),
       ),
       bar(t.v, 'var(--draw-b)'),
       bar(g, 'var(--accent)'),
     ),
     label(t.v, 'var(--draw-b)', `Result: ${show(t, t.v)}`),
-    h('p', { style: { margin: '.6rem 0 0' } }, distance(t, g)),
+    h('p', { class: 'guess-text' }, distance(t, g)),
     t.log ? h('div', { class: 'small muted' }, 'Each tick on the line is ten times the one before.') : null,
   );
 }
@@ -243,7 +235,7 @@ export default exercise({
               .flatMap((x, i, l) => [
                 h(
                   'span',
-                  { style: { whiteSpace: 'nowrap', display: 'inline-block' } },
+                  { class: 'number-unit' },
                   rich(x.replace(/\$(.+)\$/, '${$1}$') + (i < l.length - 1 ? ',' : '.')),
                 ),
                 ' ',
@@ -269,8 +261,8 @@ export default exercise({
       const out = h(
         'div',
         {
-          class: 'num',
-          style: { fontSize: len > 20 ? '1.15rem' : len > 16 ? '1.35rem' : '1.9rem', fontWeight: 700, color: 'var(--accent)' },
+          class: 'num guess-value',
+          style: { fontSize: len > 20 ? '1.15rem' : len > 16 ? '1.35rem' : '1.9rem' },
           'aria-live': 'polite',
         },
         showGuess(t, g),
@@ -281,7 +273,7 @@ export default exercise({
         max: steps,
         step: 1,
         'aria-label': 'your guess',
-        style: { width: '100%', height: '44px', margin: 0, accentColor: 'var(--accent)' },
+        class: 'hand-range-plain',
         oninput: () => {
           moved = true;
           g = at(+input.value);
@@ -301,7 +293,7 @@ export default exercise({
           input,
           h(
             'div',
-            { class: 'row small muted', style: { justifyContent: 'space-between', flexWrap: 'wrap' } },
+            { class: 'row small muted spread-wrap' },
             h('span', null, showGuess(t, t.min)),
             h('span', null, showGuess(t, t.max)),
           ),
@@ -369,7 +361,7 @@ export default exercise({
       const SHOW = 'Show me the calculation';
       stage.replaceChildren(
         ...question().filter(Boolean),
-        h('div', { class: 'small' }, 'Your guess: ', h('b', { style: { color: 'var(--accent)' } }, showGuess(t, g))),
+        h('div', { class: 'small' }, 'Your guess: ', h('b', { class: 'accent-text' }, showGuess(t, g))),
         h('div', { class: 'ex-do' }, h('b', null, 'Rechne jetzt nach. '), rounding(t)),
         help,
         answer.el,

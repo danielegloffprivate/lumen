@@ -72,9 +72,9 @@ export function setupMotion() {
 /* ---- Press: the tile dips towards the finger, lights up there, and springs back ---- */
 const TILES = '.btn, .iconbtn, .intro-btn, .pill, .option, .slot, .tile, .math-key, .mega-btn, .add-btn, .list-row, .rank, .stat, .card, .panel, .flash, .drop, .steps > li';
 // Everything else that can be tapped lights up under the finger but stays flat (menu entries, tabs, links, keys).
-const FLAT = 'a[href], button, summary, [role="button"], .switch-row';
+const FLAT = 'a[href], button, summary, [role="button"]';
 const HEADS = '.panel > summary, details.card > summary, .flash button'; // here the whole tile answers
-const QUIET = 'input, textarea, select, label:not(.switch-row, .drop), .math-display, .more-menu, .figure';
+const QUIET = 'input, textarea, select, label:not(.drop), .math-display, .more-menu, .figure';
 /** What answers a press at this spot: { el, flat }, or null. */
 function target(t) {
   let el = t.closest?.(`${TILES}, ${FLAT}`);

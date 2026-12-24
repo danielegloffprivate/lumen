@@ -7,7 +7,7 @@ import { act, messageLine } from './form.js';
 
 const day = (t) => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 const n = (x, one, many = `${one}s`) => `${x || 0} ${x === 1 ? one : many}`;
-const contents = (sum = {}) => [n(sum.episodes, 'episode'), n(sum.stories, 'story', 'stories'), `${n(sum.exams, 'exam')} passed`].join(', ');
+const contents = (sum = {}) => [n(sum.episodes, 'study day'), n(sum.stories, 'story', 'stories'), `${n(sum.exams, 'exam')} passed`].join(', ');
 const FAILED = 'That did not work. Nothing was changed, you can try again.';
 
 async function startSheet() {

@@ -14,8 +14,9 @@
 // Placeholders: {name} value · {name:+} "+ 3"/"- 3" · {name:c} coefficient (1→"", -1→"-") ·
 // {name:c+} signed coefficient ("+ ", "- 3") · {name:frac} fraction · {name:.2} 2 decimals · {=expr} computed.
 import { localDecimals, isGerman } from './decimals.js';
-import { calc, holds, fmt, parse, evaluate, toFraction, roundTo, numTex } from './expr.js';
+import { calc, holds, fmt, parse, evaluate, toFraction, roundTo, numTex, groupTex, numbersMatch } from './expr.js';
 import { detailsOf, exactOf, splitParts, stepsOfParts, unrounded } from './ask.js';
+import { formOf } from './form.js';
 
 const r = (min, max, step) => {
   const n = Math.floor((max - min) / step + 1e-9) + 1;
@@ -38,7 +39,8 @@ function format(v, spec) {
   }
 }
 
-export function fill(text, scope) {
+/** better(body, scope): a closer value for a number that would be shown too coarsely (see closer), else null. */
+export function fill(text, scope, better = null) {
   const str = String(text || '');
   return str.replace(/\{(=)?([^{}:]+?)(?::([+a-z.0-9]+))?\}/g, (whole, isExpr, body, spec, at) => {
     // \text{ m} is the unit metre, also when a parameter is called m.
@@ -50,12 +52,24 @@ export function fill(text, scope) {
     if (isExpr) { try { out = format(calc(name, scope), spec); } catch { return whole; } }
     else if (!(name in scope)) return whole; // ordinary LaTeX braces like \frac{1}{2}
     else out = format(scope[name], spec);
+    const more = /^(\.\d)?$/.test(spec || '') && better?.(name, parseFloat(out));
+    if (more) out = fmt(more);
     if (/\de[+-]?\d/.test(out)) out = inMath ? numTex(out) : numTex(out).replace(/ \\cdot 10\^\{(-?\d+)\}/, (_, e) => `·10${[...e].map((c) => (c === '-' ? '⁻' : '⁰¹²³⁴⁵⁶⁷⁸⁹'[c])).join('')}`);
     // In \frac{b}{T}, x^{n} or \sqrt{q} the braces are also LaTeX's: keep them, or
     // \frac{b}10500 would show as b/1 followed by 0500.
     return /(?:[}^_]|\\[a-zA-Z]+)$/.test(str.slice(0, at)) ? `{${out}}` : out;
   });
 }
+
+/** The explanation follows the rounding rule of the answer field: 0.89 for 0.89185 becomes 0.892, or the app would refuse its own result. */
+const closer = (answers, derived, scope) => {
+  const own = answers.filter((a) => a.kind === 'number' && !a.ask && a.value).map((a) => a.value);
+  return !own.length ? null : (body, shown) => {
+    const expr = derived.find((d) => d.name === body)?.expr || body, raw = unrounded(expr), exact = calc(raw ? raw.expr : body, scope);
+    const v = own.find((x) => Math.abs(x - exact) <= 1e-9 * Math.abs(x));
+    return v && !numbersMatch(String(shown), shown, v) ? +v.toPrecision(3) : null;
+  };
+};
 
 const keyOf = (label) => /^([a-e])\)/.exec(label || '')?.[1] || '';
 
@@ -66,7 +80,7 @@ const keyOf = (label) => /^([a-e])\)/.exec(label || '')?.[1] || '';
  */
 export function instantiate(t, given = null) {
   const de = isGerman([t.text, t.hint, ...(t.steps || [])].join(' '));
-  const show = (s) => (de ? localDecimals(s) : s);
+  const show = (s) => { const g = String(s ?? '').replace(/(?<!\\)\$[^$\n]+?(?<!\\)\$/g, groupTex); return de ? localDecimals(g) : g; };
   for (let attempt = 0; attempt < (given ? 1 : 3000); attempt++) {
     try {
       const scope = {};
@@ -85,7 +99,8 @@ export function instantiate(t, given = null) {
       const answers = (t.answers || []).map((a) => {
         if (a.kind === 'expression') {
           const ast = parse(a.exprs[0], { decimalComma: false, names: new Set([...Object.keys(scope), ...(a.vars || [])]) });
-          return { label: fill(a.label, scope), kind: 'expression', vars: a.vars?.length ? a.vars : ['x'], fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope), de, ...detailsOf({ kind: 'expression', label: a.label, ...wordsFor(a) }) };
+          const vars = a.vars?.length ? a.vars : ['x'], words = wordsFor(a);
+          return { label: fill(a.label, scope), kind: 'expression', vars, fn: (pt) => evaluate(ast, { ...scope, ...pt }), display: fill(a.display || '', scope), de, form: formOf(`${a.label} ${words.text}`, ast, vars, scope), ...detailsOf({ kind: 'expression', label: a.label, ...words }) };
         }
         const values = a.exprs.map((e) => calc(e, scope));
         if (values.some((v) => !Number.isFinite(v))) throw new Error('bad answer');
@@ -95,7 +110,8 @@ export function instantiate(t, given = null) {
         return a.kind === 'set' ? { label, kind: 'set', values, ordered: a.ordered || inOrder(label, text), de, ...more } : { label, kind: 'number', value: values[0], de, ...more };
       });
       if (!answers.length) return null;
-      const steps = (t.steps || []).map((s) => show(fill(s, scope)));
+      const better = closer(answers, t.derived || [], scope);
+      const steps = (t.steps || []).map((s) => show(fill(s, scope, better)));
       return {
         templateId: t.id,
         title: t.title,
@@ -141,7 +157,7 @@ export function usableTemplates(lb) {
 }
 
 /** How to show the correct answer. */
-export const answerText = (a) => (a.de ? localDecimals(answerTex(a), true) : answerTex(a));
+export const answerText = (a) => { const s = groupTex(answerTex(a)); return a.de ? localDecimals(s, true) : s; };
 // Labels are formulas ("x_1", "f'(x)") or words, often with the part in front ("b) Zeit in s"): words stay text.
 function labelTex(label) {
   const [, part, name] = /^([a-z]\)\s*)?(.*)$/s.exec(label);
@@ -150,12 +166,12 @@ function labelTex(label) {
 }
 // Words with a unit such as "p in 10^-30 C·m" or "I in kg·m²".
 const UNIT_TEX = { '·': '\\cdot ', '°': '^\\circ ', '^': '\\wedge ' };
-const wordsTex = (s) => (s.replace(/[²³]+/g, (m) => `^${[...m].map((c) => (c === '²' ? 2 : 3)).join('')}`).match(/\^-?\w+|[·°^]|[^·°^\s]*\s+|[^·°^\s]+/g) || []).map((w) => (/^\^./.test(w) ? `^{${w.slice(1)}}` : UNIT_TEX[w]
+const wordsTex = (s) => (s.replace(/⁻?[⁰¹²³⁴-⁹]+(?![⁰¹²³⁴-⁹⁺⁻])/g, (m) => `^${[...m].map((c) => (c === '⁻' ? '-' : '⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c))).join('')}`).match(/\^-?\w+|[·°^]|[^·°^\s]*\s+|[^·°^\s]+/g) || []).map((w) => (/^\^./.test(w) ? `^{${w.slice(1)}}` : UNIT_TEX[w]
   || `\\text{${w.replace(/[_{}$%#&]/g, '\\$&')}}${/\s$/.test(w) ? '\\allowbreak ' : ''}`)).join(''); // a long label may break between words
 // A simple fraction stays exact (with its decimal value), everything else is a decimal number.
 function valueTex(v, ask) {
   const short = numTex(fmt(v)), exact = Math.abs(parseFloat(fmt(v)) - v) <= 1e-9 * Math.max(Math.abs(v), 1e-300);
-  if (Math.abs(v) >= 1e4 && exact && !/\\/.test(short)) return ['=', short.replace(/^(-?)(\d+)/, (_, m, d) => m + d.replace(/\B(?=(\d{3})+(?!\d))/g, '\\,'))];
+  if (Math.abs(v) >= 1e4 && exact && !/\\/.test(short)) return ['=', short];
   const f = Math.abs(v - Math.round(v)) < 1e-9 ? null : toFraction(v, 100);
   const p = ask?.places;
   // The rounding the task asks for is shown, not six figures.

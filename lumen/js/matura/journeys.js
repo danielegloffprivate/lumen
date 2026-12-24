@@ -3,7 +3,7 @@
 //   Start new journey → the live one is put into a save, then everything you've done goes back to zero.
 //   Load a save       → the live one is put into its save first, then the chosen one comes back exactly as you left it.
 // A journey is: stories, exams, exercises, study time and streak, questions that come back,
-// trial exam attempts, the Mega Story (the kv kinds marked `journey` in core/db.js).
+// the mistakes of the last exams, trial exam attempts, the Mega Story (the kv kinds marked `journey` in core/db.js).
 // Half-finished exams and rounds wait on this device until their journey is loaded again (kv 'parked:<id>').
 // Shared by all journeys: subjects, dates, settings, blocks and materials.
 // kv 'journey' = { id, name, startedAt, epoch } (the live one) · kv 'save:<id>' = { …journey, savedAt, sum, data }. Both sync.
@@ -17,7 +17,7 @@ import { uid } from '../core/ui.js';
 const STORES = ['progress', 'activity', 'kv', 'trials'];
 const FIRST = { id: 'first', name: 'Journey 1', startedAt: null };
 const inJourney = (key) => !!kvKind(key).journey;
-const clean = ({ _mtime, _dirty, epoch, ...rest }) => rest;
+const clean = ({ _mtime, _dirty, _base, epoch, ...rest }) => rest;
 const parkedOf = (kv) => kv.filter((r) => kvKind(r.key).park).map(clean); // half-finished exams and rounds
 const isSave = (r) => String(r.key).startsWith('save:');
 

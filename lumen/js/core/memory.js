@@ -11,7 +11,7 @@
 // Not everything comes back, or the pile would grow without end: a question you get right the first time joins only
 // while its block has few waiting (PER_BLOCK). Mistakes always join. item = { box, n, wrong, last, ok, due, flag,
 // guess, fixed: when a mistake was put right on a later day, stuck: when it had been right three times, days apart }.
-import { db } from './db.js';
+import { db, onAnyChange } from './db.js';
 import { getBlock, getActivity, dayKey, addDays, DAY_STARTS, hiddenIds, progressMap } from './store.js';
 import { sample, shuffle } from './ui.js';
 import { wrongOptions } from '../games/gaps.js';
@@ -93,11 +93,10 @@ export function nextState(s, ok, sure, now, room = true) {
 
 // Right the first time: the first few of a block join, then every third, so all scenes are represented.
 function roomFor(items, key) {
-  const waiting = Object.values(items).filter((s) => s.due && !isMissed(s)).length;
+  const waiting = Object.entries(items).filter(([k, s]) => s.due && !k.startsWith('s:') && !isMissed(s)).length; // (older versions kept scene questions that are never asked)
   return waiting < PER_BLOCK / 2 || (waiting < PER_BLOCK && parseInt(key.slice(2), 36) % 3 === 0);
 }
 
-let saving = Promise.resolve(); // answers wait for each other: two quick ones would overwrite each other
 /** Record answers: [{ blockId, key, ok, sure }] (sure: true | false | null = not asked). */
 export function recordAnswers(list) {
   const now = Date.now();
@@ -107,15 +106,18 @@ export function recordAnswers(list) {
     if (!byBlock.has(a.blockId)) byBlock.set(a.blockId, []);
     byBlock.get(a.blockId).push(a);
   }
-  const run = saving.then(async () => {
+  if (!byBlock.size) return Promise.resolve();
+  // One step, so two quick answers, another tab and the sync can't overwrite each other.
+  return db.atomic(['kv'], async (t) => {
+    const epoch = (await t.get('kv', 'journey'))?.value?.epoch;
     for (const [blockId, answers] of byBlock) {
-      const m = await getMem(blockId);
-      for (const a of answers) m.items[a.key] = nextState(m.items[a.key], !!a.ok, a.sure ?? null, now, roomFor(m.items, a.key));
-      await db.put('kv', { key: memKey(blockId), value: m });
+      const row = await t.get('kv', memKey(blockId)), items = { ...row?.value?.items };
+      for (const a of answers) items[a.key] = nextState(items[a.key], !!a.ok, a.sure ?? null, now, roomFor(items, a.key));
+      const next = { key: memKey(blockId), value: { ...row?.value, items } };
+      if (!row && epoch) next.epoch = epoch; // which journey it belongs to (sync/merge.js)
+      t.put('kv', next);
     }
   });
-  saving = run.catch(() => {});
-  return run;
 }
 export const recordAnswer = (a) => recordAnswers([a]);
 
@@ -170,12 +172,28 @@ export async function carryMemory(oldLb, newLb, t = db) {
 const finishedIds = async () => [...(await progressMap()).values()].filter((p) => p.storyDone || p.examPassed).map((p) => p.id);
 
 // What really comes back of a block: every mistake, and at most PER_BLOCK others (older versions let everything join).
-// A scene's own question isn't asked if the scene has practice tasks, see itemsOf.
-function comingBack(items) {
-  const hasPractice = Object.keys(items).some((k) => k.startsWith('p:'));
-  const list = Object.entries(items).filter(([k, s]) => s.due && !(hasPractice && k.startsWith('s:')));
+// A scene's own question comes back only if the scene has no practice tasks (itemsOf): `asked` has the keys of those.
+function comingBack(items, asked) {
+  const list = Object.entries(items).filter(([k, s]) => s.due && (!k.startsWith('s:') || asked.has(k)));
   const rest = list.filter(([, s]) => !isMissed(s)).sort((a, b) => a[1].due - b[1].due).slice(0, PER_BLOCK);
   return Object.fromEntries([...list.filter(([, s]) => isMissed(s)), ...rest]);
+}
+
+// Block → the keys of its scene questions that come back. Worked out once, until the block changes.
+const sceneKeys = new Map(), NONE = new Set();
+onAnyChange((changes) => {
+  if (!Array.isArray(changes)) return sceneKeys.clear();
+  for (const { store, key } of changes) if (store === 'blocks') { if (key == null) sceneKeys.clear(); else sceneKeys.delete(key); }
+  return undefined;
+});
+async function askedScenes(blockId, items) {
+  if (!Object.entries(items).some(([k, s]) => s.due && k.startsWith('s:'))) return NONE;
+  if (!sceneKeys.has(blockId)) {
+    const p = getBlock(blockId).then((lb) => new Set(itemsOf(lb).map((x) => x.key).filter((k) => k.startsWith('s:'))));
+    sceneKeys.set(blockId, p);
+    p.catch(() => { if (sceneKeys.get(blockId) === p) sceneKeys.delete(blockId); });
+  }
+  return sceneKeys.get(blockId);
 }
 
 /** What is remembered of every question of the finished blocks, for counting (matura/wins.js). */
@@ -190,7 +208,11 @@ export async function allMemory() {
   const ids = finished.filter((id) => !hidden.blocks.has(id));
   // One read per finished block: the kv store also holds saved journeys, which are big.
   const rows = await Promise.all(ids.map((id) => db.get('kv', memKey(id))));
-  return rows.map((r, i) => ({ blockId: ids[i], items: comingBack(r?.value?.items || {}) })).filter((m) => Object.keys(m.items).length);
+  const list = await Promise.all(rows.map(async (r, i) => {
+    const items = r?.value?.items || {};
+    return { blockId: ids[i], items: comingBack(items, await askedScenes(ids[i], items)) };
+  }));
+  return list.filter((m) => Object.keys(m.items).length);
 }
 
 /** Mistakes not put right yet: [{ blockId, key, s }], newest first. only: Set of block ids. */
@@ -206,8 +228,9 @@ export async function missedItems(blockId, limit = 10) {
     .sort((a, b) => (items[b.key].flag === 'surprise') - (items[a.key].flag === 'surprise') || items[b.key].last - items[a.key].last).slice(0, limit);
 }
 
-// Mistakes first: surprises, then the ones due today (yesterday's), then older ones. After them what is latest for its gap.
-const lateness = ({ s }, now) => (now - s.due) / DAY / INTERVALS[s.box || 0];
+// Mistakes first: surprises, then the ones due today (yesterday's), then older ones. After them the youngest: they are
+// forgotten the fastest. When more is due than a day can hold, the ones you have known for weeks are the ones that wait.
+const youngFirst = (a, b) => (a.s.box || 0) - (b.s.box || 0) || a.s.due - b.s.due;
 const mistakesFirst = (now) => (a, b) => (b.s.flag === 'surprise') - (a.s.flag === 'surprise')
   || (now - b.s.due < DAY) - (now - a.s.due < DAY) || a.s.due - b.s.due;
 
@@ -219,7 +242,7 @@ export async function dueEchoes({ limit = 3, now = Date.now(), skipBlocks = [], 
     for (const [key, s] of Object.entries(items)) if (s.due <= now) due.push({ blockId, key, s });
   }
   const missed = due.filter((d) => isMissed(d.s)).sort(mistakesFirst(now));
-  const rest = due.filter((d) => !isMissed(d.s)).sort((a, b) => lateness(b, now) - lateness(a, now));
+  const rest = due.filter((d) => !isMissed(d.s)).sort(youngFirst);
   const first = await resolve(missed, limit);
   return first.length < limit ? [...first, ...await resolve(rest, limit - first.length)] : first;
 }

@@ -1,7 +1,7 @@
 // A short round of single questions (questions that come back, the daily warm-up): one at a time, with the confidence tap.
 // Answers feed the spaced-repetition memory; the time counts as study time.
 // The round is kept as a draft after every answer: close the app in the middle, and it goes on at the same question.
-import { h, dots, bar, rich } from '../core/ui.js';
+import { h, progressSteps, bar, rich, uid } from '../core/ui.js';
 import { mcCard } from '../core/mc.js';
 import { recordAnswer, itemsOf } from '../core/memory.js';
 import { logActivity, getBlock } from '../core/store.js';
@@ -22,7 +22,7 @@ export async function savedRound() {
     if (item) entries.push({ item, lb, flag }); else if (k < d.i) i--;
   }
   if (!entries.length) { await clearDraft(DRAFT); return null; }
-  return { entries, state: { i, score: d.score, ms: d.ms, title: d.title, intro: d.intro } };
+  return { entries, state: { i, score: d.score, ms: d.ms, log: d.log, title: d.title, intro: d.intro } };
 }
 
 /**
@@ -32,27 +32,26 @@ export async function savedRound() {
  * @returns { stop } call it when the screen goes away
  */
 export function echoRound(stage, entries, { title = 'Questions that come back', intro = '', doneLabel = 'Go on', start = null, onDone, onSkip } = {}) {
-  let i = start?.i || 0, score = start?.score || 0;
+  let i = start?.i || 0, score = start?.score || 0, over = false, kept = i;
+  const log = start?.log || uid(); // one entry in the study log, written again when the round goes on
   const timer = activeTimer(start?.ms || 0);
   const top = h('div', { class: 'round-head' });
   const body = h('div');
   const list = entries.map(({ item, lb, flag }) => ({ blockId: lb.id, key: item.key, flag }));
-  const save = (next) => saveDraft(DRAFT, { list, i: next, score, ms: timer.ms(), title, intro });
+  const save = (next) => saveDraft(DRAFT, { list, i: kept = next, score, ms: timer.ms(), log, title, intro });
+  const note = (more) => logActivity({ id: log, type: 'echo', score: 0, max: 0, blockId: list[0]?.blockId || null, topicId: entries[0]?.lb.topicId || null, ...more });
 
   function show() {
     if (i >= entries.length) return end();
     const { item, lb, flag } = entries[i];
-    top.replaceChildren(h('div', { class: 'row spread' },
-      h('h1', { class: 'round-title' }, title),
-      h('span', { class: 'small muted num' }, `${i + 1} of ${entries.length}`)),
-    entries.length > 1 ? dots(entries.length, i, i) : '');
+    top.replaceChildren(h('h1', { class: 'round-title' }, title), entries.length > 1 ? progressSteps(i, entries.length) : '');
     const context = item.context?.length ? h('div', { class: 'narration round-context', lang: 'de' }, item.context.map((t) => h('p', null, rich(t)))) : '';
     let answered = false;
     body.replaceChildren(context, mcCard(item, {
       kicker: `${lb.title}${flag === 'surprise' ? ' · last time you were sure, but it was wrong' : ''}`,
       onAnswer: ({ ok, sure }) => {
-        if (answered) return;
-        answered = true;
+        if (answered && !ok) return;
+        answered = true; // a second call: you counted your own wording as right
         if (ok) score++;
         recordAnswer({ blockId: lb.id, key: item.key, ok, sure });
         save(i + 1);
@@ -64,11 +63,13 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
   }
 
   async function end() {
+    if (over) return; // a double tap must not log the round twice
+    over = true;
     const ms = timer.ms();
     timer.stop();
     skip?.remove();
     await clearDraft(DRAFT); // first the draft: a reload in between must not log the round twice
-    await logActivity({ type: 'echo', ms, score, max: entries.length, blockId: list[0]?.blockId || null, topicId: entries[0]?.lb.topicId || null });
+    await note({ ms, score, max: entries.length });
     const all = score === entries.length;
     top.replaceChildren();
     const next = h('button', { class: 'btn primary block btn-main', onclick: () => onDone?.({ score, max: entries.length }) }, doneLabel);
@@ -82,11 +83,13 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
   }
 
   const skip = onSkip ? h('button', { class: 'btn ghost block', onclick: async () => {
+    if (over) return;
+    over = true;
     const ms = timer.ms();
     timer.stop();
     const state = { list, i, score, ms: 0, title, intro }; // the time so far is logged now, also when Undo brings the round back
     await clearDraft(DRAFT);
-    if (i) await logActivity({ type: 'echo', ms, score: 0, max: 0, blockId: list[0].blockId, topicId: entries[0].lb.topicId || null });
+    if (i) await note({ ms });
     onSkip(() => saveDraft(DRAFT, state)); // the caller's Undo puts it back
   } }, 'Skip this round') : null;
 
@@ -95,5 +98,12 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
     top, body, skip));
   save(i);
   show();
-  return { stop: () => timer.stop() };
+  return { stop: () => {
+    const ms = timer.ms();
+    timer.stop();
+    if (over) return;
+    over = true;
+    save(kept).catch(() => {});
+    if (ms > 20000) note({ ms }).catch(() => {}); // left halfway: the time counts already
+  } };
 }

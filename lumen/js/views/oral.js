@@ -119,7 +119,7 @@ export default async function oralView(root, { slot }) {
   }
 
   const qCard = () => h('div', { class: 'card stack' },
-    h('h2', { class: 'exam-focus', tabindex: '-1', lang }, rich(state.q.question)),
+    h('h1', { class: 'exam-focus as-h2', tabindex: '-1', lang }, rich(state.q.question)),
     state.q.context ? h('div', { class: 'exam-original', lang }, rich(state.q.context)) : null);
 
   /* ---------------- prepare, answer ---------------- */
@@ -225,7 +225,7 @@ export default async function oralView(root, { slot }) {
       return ctrl.signal.aborted ? null : answer(`${e.message} Your answer is saved.`);
     }
     if (!await close({ type: 'oral', score: r.grade, max: 6 })) return answer('The result could not be saved on this device.');
-    const list = (title, items) => (items.length ? h('div', { class: 'card' }, h('h2', { class: 'section-title' }, title), h('ul', { class: 'keypoints', lang }, items.map((x) => h('li', null, rich(x))))) : null);
+    const list = (title, items) => (items.length ? h('div', { class: 'card' }, h('h2', { class: 'section-title' }, title), h('ul', { class: 'keypoints', lang }, items.map((x) => h('li', null, rich(String(x).replace(/^\s*[•–-]\s+/, '')))))) : null);
     return screen(
       h('h1', { class: 'center exam-focus', tabindex: '-1' }, `Grade ≈ ${r.grade.toFixed(1)}`),
       h('p', { class: 'center small muted' }, 'An estimate for a short answer of 2 to 3 minutes.'),

@@ -2,7 +2,7 @@
 // so it all works offline once a topic has been generated or imported.
 //
 // Sync support: every local write to a synced record stamps it with _mtime (when it changed)
-// and _dirty (not yet uploaded). Deleting a synced record leaves a tombstone, so the deletion
+// and _dirty (not yet uploaded). _base is the _mtime of the last version the server has seen. Deleting a synced record leaves a tombstone, so the deletion
 // reaches the other devices too. Writes made BY the sync engine pass { fromSync: true }.
 //
 // Read, change and write again? Use db.update() (one record) or db.atomic() (several): both happen in ONE
@@ -36,6 +36,7 @@ export const KV_KINDS = {
   mega: { sync: true, backup: true, journey: true },   // the state of the Mega Story (matura/mega.js)
   stats: { sync: true, backup: true, journey: true },
   'mem:': { sync: true, backup: true, journey: true }, // questions that come back (core/memory.js)
+  'result:': { sync: true, backup: true, journey: true }, // the last exam results with their mistakes (core/results.js)
   'draft:': { park: true },                     // half-finished exams, stories and rounds (core/drafts.js)
   'parked:': {},                                // those of a saved journey, until it is loaded again
   'draft:add': {}, 'draft:add:': {}, 'draft:add-files:': {}, 'draft:chat:': {}, 'draft:matura-setup': {}, // half-filled forms
@@ -160,6 +161,8 @@ function stamp(prev, value) {
   const next = { ...value, _dirty: 1 };
   // Always later than the version before, also when another device's clock runs ahead: otherwise the server would ignore it.
   next._mtime = Math.max(Date.now(), (prev?._mtime || 0) + 1);
+  // The server's copy this change is based on: the sync must not combine the change with its own old version again.
+  next._base = (prev?._dirty ? prev._base : prev?._mtime) || 0;
   if (prev?.epoch && next.epoch == null) next.epoch = prev.epoch; // which journey it belongs to (sync/merge.js)
   return next;
 }

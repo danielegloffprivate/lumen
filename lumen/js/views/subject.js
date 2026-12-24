@@ -50,7 +50,7 @@ export default async function subjectView(root, { slot }) {
   const kind = [subject.slotLabel === subject.name ? '' : subject.slotLabel, subject.extended ? 'erweitertes Niveau' : '', `${subject.part}. Teilprüfung`];
   root.append(topbar(de(subject.name), { back: '#/matura' }),
     h('p', { class: 'small muted subject-kind', lang: 'de' }, kind.filter(Boolean).join(', ')),
-    h('div', { class: 'row spread small' }, h('span', null, 'Lernziele mastered'), h('b', { class: 'num' }, `${st.mastered} of ${st.total}`)),
+    h('div', { class: 'row spread small' }, h('span', null, 'Lernziele (learning goals) mastered'), h('b', { class: 'num' }, `${st.mastered} of ${st.total}`)),
     bar(st.masteredPct),
     h('div', { class: 'seg subject-tabs', role: 'group', 'aria-label': 'Parts of this subject' }, TABS.map(([id, text]) =>
       h('button', { class: tab === id ? 'on' : '', 'aria-pressed': String(tab === id), onclick: () => go(`/subject/${slot}?tab=${id}`) },
@@ -158,7 +158,8 @@ async function topicsTab(body, ctx) {
 }
 
 /* ---------------- Lernziele ---------------- */
-function lernzieleTab(body, ctx) {
+const openAreas = new Map(); // subject → the groups you opened or closed, while the app is open
+async function lernzieleTab(body, ctx) {
   const { subject, st, aiCfg, ready, settings, lang } = ctx;
   body.append(blocksCard(ctx));
   // Ready-made packs for the Lernziele that are switched on (missing ones are added, outdated ones updated).
@@ -189,8 +190,18 @@ function lernzieleTab(body, ctx) {
   if (!shown.length) {
     body.append(h('p', { class: 'muted center subject-more' }, { open: 'Everything has blocks.', mastered: 'Nothing mastered yet. The first one comes with your first complete blocks.' }[filter] || 'Nothing here yet.'));
   }
+  // One group per area; the one with your next block is open.
+  const next = await nextHere(ctx);
+  const current = (next && st.items.find((x) => x.covering.includes(next.block.id))?.area) || st.items[0]?.area;
   for (const area of new Set(shown.map((x) => x.area))) {
-    body.append(h('section', { class: 'lz-area' }, de(area, 'h2'), shown.filter((x) => x.area === area).map((lz) => lzCard(ctx, lz, blockById))));
+    const list = shown.filter((x) => x.area === area), key = `${subject.slot}|${area}`;
+    const rows = h('div', { class: 'panel-body' });
+    const fill = () => { if (!rows.firstChild) rows.append(...list.map((lz) => lzCard(ctx, lz, blockById))); };
+    const el = h('details', { class: 'panel lz-area', open: openAreas.get(key) ?? (shown.length <= 8 || area === current), ontoggle: () => { if (el.open) fill(); } },
+    h('summary', { onclick: () => openAreas.set(key, !el.open) }, h('div', { class: 'grow' }, de(area, 'h2'),
+      h('div', { class: 'small muted' }, area === current ? 'You are here. ' : '', `${list.filter((x) => x.mastered).length} of ${list.length} mastered`)), icon('down', 20)), rows);
+    if (el.open) fill();
+    body.append(el);
   }
   if (st.topics.some((t) => !isFound(t))) body.append(coverageCheck(ctx, settings));
   body.append(h('p', { class: 'small muted subject-more' }, `Lernziele summarised from the ${st.syllabus.source}. `,
@@ -224,7 +235,7 @@ function coverageCheck({ subject, st }, settings) {
   const btn = h('button', { class: 'btn block' }, 'Check my material');
   btn.addEventListener('click', async () => {
     error.textContent = '';
-    if (!settings.apiKey) { error.replaceChildren('This check uses Claude and needs an API key. ', h('a', { href: '#/settings' }, 'Add it in Settings')); return; }
+    if (!settings.apiKey) { error.replaceChildren('This check uses Claude and needs an API key. ', h('a', { href: '#/settings?open=claude' }, 'Add it in Settings')); return; }
     btn.disabled = true;
     btn.replaceChildren(h('span', { class: 'spinner' }), ' Checking…');
     try {
@@ -256,7 +267,7 @@ const money = (usd) => (usd < 0.1 ? 'less than $0.10' : `about $${usd.toFixed(us
 
 async function confirmCost({ settings }, n) {
   if (!settings.apiKey) {
-    toast('Claude needs an API key for this. Add it in Settings, or switch there to the free claude.ai chat.', 'bad', { label: 'Settings', onclick: () => go('/settings') });
+    toast('Claude needs an API key for this. Add it in Settings, or switch there to the free claude.ai chat.', 'bad', { label: 'Settings', onclick: () => go('/settings?open=claude') });
     return false;
   }
   const each = lernzielEstimate(settings.model);
@@ -289,8 +300,8 @@ function blocksCard(ctx) {
       h('p', { class: 'small muted' }, ready.size
         ? `For ${ready.size >= st.total ? `all ${st.total}` : `${ready.size} of ${st.total}`} Lernziele. Free, and they work offline.`
         : 'Claude looks for good sources on the web and makes blocks from them. Switch it on here or for single Lernziele below.')), sw),
-    ready.size && rest.length ? h('p', { class: 'small muted' }, `For the other ${rest.length} Claude can make blocks ${how}. `, h('a', { href: '#/settings' }, 'Change')) : null,
-    !ready.size ? h('p', { class: 'small muted' }, `This runs ${how}. `, h('a', { href: '#/settings' }, 'Change')) : null,
+    ready.size && rest.length ? h('p', { class: 'small muted' }, `For the other ${rest.length} Claude can make blocks ${how}. `, h('a', { href: '#/settings?open=claude' }, 'Change')) : null,
+    !ready.size ? h('p', { class: 'small muted' }, `This runs ${how}. `, h('a', { href: '#/settings?open=claude' }, 'Change')) : null,
     hidden ? h('p', { class: 'small muted' }, `${plural(hidden, 'topic is', 'topics are')} hidden because the switch is off.`) : null);
 }
 
@@ -375,18 +386,21 @@ function chatControls(subject, lz) {
 }
 
 /* ---------------- Probeprüfung (trial exam) ---------------- */
-async function trialTab(body, { subject, st }) {
+async function trialTab(body, ctx) {
+  const { subject, st } = ctx;
   const trials = await getTrials(subject.slot);
   const exam = st.syllabus.exam || {};
   body.append(h('p', { class: 'small muted' }, 'A ', de('Probeprüfung'), ' is a trial exam with real tasks from past sessions.'));
 
   if (!st.trialUnlocked) {
-    const open = st.missing + st.partial;
+    const open = st.missing + st.partial, step = await nextHere(ctx);
     body.append(h('div', { class: 'card stack' },
       h('div', { class: 'row' }, icon('lock'), h('h2', { class: 'grow' }, 'Still locked')),
-      h('p', { class: 'small muted' }, `Opens when all ${st.total} Lernziele are mastered, which means the block exams of their blocks are passed. ${st.total - st.mastered} to go.`),
+      h('p', { class: 'small muted' }, 'Opens when the block exams of this subject are passed. You get there one block at a time.'),
       bar(st.masteredPct),
-      h('div', { class: 'btn-row' }, h('a', { class: 'btn', href: `#/subject/${subject.slot}` }, 'Go on learning'),
+      step ? h('a', { class: 'btn block btn-main', href: step.href }, h('b', null, 'Next: ', de(step.block.title)),
+        h('span', null, `${step.label}${step.min ? `, about ${fmtMin(step.min)}` : ''}`)) : null,
+      h('div', { class: 'btn-row' }, step ? null : h('a', { class: 'btn', href: `#/subject/${subject.slot}` }, 'Go on learning'),
         open ? h('a', { class: 'btn ghost', href: `#/subject/${subject.slot}?tab=lernziele&filter=open` }, `${open} without blocks`) : null)));
   }
 
@@ -444,7 +458,7 @@ function importTrial(subject, st) {
   convert.addEventListener('click', async () => {
     error.textContent = '';
     if (!(await getSettings()).apiKey) {
-      error.replaceChildren('This needs a Claude API key. ', h('a', { href: '#/settings' }, 'Add it in Settings'), ', or use the free way below.');
+      error.replaceChildren('This needs a Claude API key. ', h('a', { href: '#/settings?open=claude' }, 'Add it in Settings'), ', or use the free way below.');
       return;
     }
     convert.disabled = true;

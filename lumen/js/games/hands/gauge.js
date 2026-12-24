@@ -30,16 +30,16 @@ export default exercise({
 
     const guess = () => {
       const len = Math.max(N(t.max).length, N(at(pos)).length, N(at(1)).length); // long numbers must fit a 320 px phone
-      const out = h('div', { class: 'num', style: { fontSize: len > 24 ? '1.05rem' : len > 14 ? '1.3rem' : '2.1rem', lineHeight: '1.25', fontWeight: 700, color: 'var(--accent)', textAlign: 'center', minHeight: '2.6rem', display: 'grid', placeItems: 'center' } });
-      const input = h('input', { type: 'range', min: 0, max: steps, step: 1, 'aria-label': 'your guess', style: { display: 'block', width: '100%', height: '44px', margin: 0, accentColor: 'var(--accent)', touchAction: 'pan-y' }, oninput: () => set(+input.value) });
+      const out = h('div', { class: 'num gauge-value', style: { fontSize: len > 24 ? '1.05rem' : len > 14 ? '1.3rem' : '2.1rem' } });
+      const input = h('input', { type: 'range', min: 0, max: steps, step: 1, 'aria-label': 'your guess', class: 'hand-range', oninput: () => set(+input.value) });
       const paint = () => { out.textContent = N(at(pos)); input.setAttribute('aria-valuetext', N(at(pos))); };
       const set = (p) => { moved = true; pos = Math.min(steps, Math.max(0, p)); input.value = pos; paint(); };
-      const nudge = (d, label, sign) => h('button', { class: 'btn', 'aria-label': label, style: { minWidth: '48px', padding: 0, fontSize: 'var(--t-xl)' }, onclick: () => set(pos + d) }, sign);
+      const nudge = (d, label, sign) => h('button', { class: 'btn gauge-step', 'aria-label': label, onclick: () => set(pos + d) }, sign);
       input.value = pos; paint();
       stage.replaceChildren(question(), h('div', { class: 'card' },
         h('div', { class: 'small muted center' }, 'What does your gut say?'), out,
-        h('div', { class: 'row', style: { gap: '.7rem' } }, nudge(-1, 'a little less', '−'), h('div', { class: 'grow', style: { minWidth: 0 } }, input), nudge(1, 'a little more', '+')),
-        h('div', { class: 'row small muted', style: { justifyContent: 'space-between', marginTop: '.35rem' } }, [t.min, t.max].map((v, i) => h('span', { style: { flex: '0 1 auto', minWidth: 0, textAlign: i ? 'right' : 'left' } }, N(v).replace(/\u00a0/g, ' '))))),
+        h('div', { class: 'row gauge-row' }, nudge(-1, 'a little less', '−'), h('div', { class: 'grow min-0' }, input), nudge(1, 'a little more', '+')),
+        h('div', { class: 'row small muted gauge-ends' }, [t.min, t.max].map((v, i) => h('span', { class: 'gauge-end', style: { textAlign: i ? 'right' : 'left' } }, N(v).replace(/\u00a0/g, ' '))))),
       h('button', { class: 'btn primary block', onclick: () => { if (!moved) return ctx.say(null, 'Move the slider to your guess first. A wrong guess costs nothing.'); ctx.say(); reveal(); } }, 'That’s my guess'));
     };
 
@@ -52,7 +52,7 @@ export default exercise({
       }, L);
       const way = wayOut('Show me the answer', () => {
         ctx.slip(); const b = [...list.children].find((x) => !x.disabled && x.dataset.right);
-        markOption(list, b, true); way.remove(); ctx.say(); ctx.done(true, t.end);
+        markOption(list, b, true); way.remove(); ctx.say(); ctx.done(false, t.end);
       });
       const want = h('div', null, rich(t.ask.o[0])).textContent;
       [...list.children].forEach((b) => { if (b.textContent === want) b.dataset.right = 1; });
@@ -65,18 +65,18 @@ export default exercise({
     const scale = (g, hit) => {
       const a = place(t, g), b = place(t, t.v), ticks = [], lo = Math.min(a, b);
       if (t.log) for (let k = Math.ceil(Math.log10(t.min) - 1e-9); 10 ** k <= t.max * 1.0001; k++) ticks.push(place(t, 10 ** k)); else ticks.push(0, 25, 50, 75, 100);
-      const label = (p, c, what, v) => h('div', { style: { display: 'flex' } }, h('div', { style: { flex: `${p} 1 0` } }), h('div', { style: { flex: '0 1 auto', color: c, lineHeight: 1.3 } }, h('span', { class: 'small' }, `${what} `), h('b', { class: 'num', style: { overflowWrap: 'anywhere', fontSize: 'var(--t-l)' } }, N(v))), h('div', { style: { flex: `${100 - p} 1 0` } }));
-      const pin = (p, c, up) => h('i', { style: { position: 'absolute', left: `calc(${p}% - 3px)`, top: up ? 0 : '14px', width: '6px', height: '22px', background: c } });
-      const gap = h('i', { style: { position: 'absolute', left: `${lo}%`, width: `${Math.abs(a - b)}%`, top: '13px', height: '10px', transformOrigin: a < b ? 'left' : 'right', background: 'repeating-linear-gradient(135deg, var(--faint) 0 2px, transparent 2px 7px)' } });
+      const label = (p, c, what, v) => h('div', { class: 'is-flex' }, h('div', { style: { flex: `${p} 1 0` } }), h('div', { class: 'gauge-label', style: { color: c } }, h('span', { class: 'small' }, `${what} `), h('b', { class: 'num gauge-num' }, N(v))), h('div', { style: { flex: `${100 - p} 1 0` } }));
+      const pin = (p, c, up) => h('i', { class: 'gauge-mark', style: { left: `calc(${p}% - 3px)`, top: up ? 0 : '14px', background: c } });
+      const gap = h('i', { class: 'gauge-gap', style: { left: `${lo}%`, width: `${Math.abs(a - b)}%`, transformOrigin: a < b ? 'left' : 'right' } });
       if (!calm()) gap.animate([{ transform: 'scaleX(0)' }, { transform: 'none' }], { duration: 250, easing: 'ease-out' });
       const f = Math.max(g / t.v, t.v / g), d = Math.abs(sig(g - t.v, 7)), more = g > t.v;
       const off = d < 1e-9 ? 'Exactly right.' : t.log && f >= 1.95 ? `The result is about ${show(sig(f, 2), L)} times ${more ? 'smaller' : 'bigger'}.` : `Your guess is ${show(d, L)}${/^%/.test(t.u || '') ? ' points' : unit} too ${more ? 'high' : 'low'}.`;
       return h('div', { class: 'card' }, label(a, 'var(--accent)', 'Your guess', g),
-        h('div', { style: { position: 'relative', height: '36px', margin: '.35rem 0' }, 'aria-hidden': 'true' },
-          h('i', { style: { position: 'absolute', left: 0, right: 0, top: '17px', height: '2px', background: 'var(--line-2)' } }),
-          ticks.map((p) => h('i', { style: { position: 'absolute', left: `calc(${p}% - 1px)`, top: '12px', width: '2px', height: '12px', background: 'var(--line-2)' } })), gap, pin(a, 'var(--accent)', true), pin(b, 'var(--text)')),
+        h('div', { class: 'gauge-scale', 'aria-hidden': 'true' },
+          h('i', { class: 'gauge-line' }),
+          ticks.map((p) => h('i', { class: 'gauge-tick', style: { left: `calc(${p}% - 1px)` } })), gap, pin(a, 'var(--accent)', true), pin(b, 'var(--text)')),
         label(b, 'var(--text)', 'Result', t.v),
-        h('p', { class: 'small', style: { margin: '.7rem 0 0' } }, h('b', null, hit ? 'Good feeling. ' : ''), off, hit ? '' : ' That costs nothing.'),
+        h('p', { class: 'small gauge-text' }, h('b', null, hit ? 'Good feeling. ' : ''), off, hit ? '' : ' That costs nothing.'),
         t.log ? h('div', { class: 'small muted' }, 'Each tick on the line is ten times the one before.') : null);
     };
     guess();

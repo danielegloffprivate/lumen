@@ -8,26 +8,16 @@ import { getAiSources, setAiMaster, dayKey } from '../core/store.js';
 import { subjectBlocks } from '../matura/model.js';
 import {
   nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, pendingChronicle, markTold,
-  openStep, deferBlock, undoDefer, shrinkEpisode, growEpisode, DEFER_DAYS,
+  openStep, shrinkEpisode, growEpisode, MINI_EPISODE,
 } from '../matura/mega.js';
 import { chartStale, getCourses, courseStale } from '../matura/course.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
 import { readyFor, ensureAllReady, onReady, readyProgress } from '../matura/readymade.js';
 import { dueEchoes, warmupItems } from '../core/memory.js';
-import { query, go } from '../core/router.js';
+import { query } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
+import { whoIs } from './common.js';
 import { describe, stepLine, lessonTitle, dayLine, legBar, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
-
-/** "Stuck?" on a failed exam or trainer round: park the block for a few days and go on. */
-export const skipButton = (lb) => h('button', { class: 'btn ghost block', onclick: async () => {
-  await deferBlock(lb.id);
-  go('/mega');
-  toast(`“${lb.title}” comes back in ${DEFER_DAYS} days`, '', { label: 'Undo', onclick: async () => {
-    await undoDefer(lb.id);
-    toast('The block is back in today’s story', 'good');
-    if (location.hash.startsWith('#/mega')) location.replace(`#/mega?t=${Date.now()}`); // show the right next step again
-  } });
-} }, `Skip this block for ${DEFER_DAYS} days`);
 
 /** Works this screen out again and goes straight to the next step; the history doesn't grow. */
 const reopen = () => location.replace(`#/mega?go=1&t=${Date.now()}`);
@@ -65,6 +55,7 @@ export default async function megaView(root) {
   }
 
   let ctx, plan, ep, mega, blocks, why = ''; // why: when there is no next step
+  let opening = null; // the next step that is just being opened
   await load();
   if (!alive()) return undefined;
   if (!plan.ready) { location.replace(setupLink(plan.reason)); return undefined; }
@@ -100,8 +91,12 @@ export default async function megaView(root) {
     return episode;
   }
 
-  /** Opens the next step. `step`: the one already shown on the button. */
-  async function advance(step = null) {
+  /** Opens the next step. `step`: the one already shown on the button. A double tap opens (and counts) it once. */
+  function advance(step = null) {
+    opening ||= openNext(step).catch((e) => { opening = null; throw e; });
+    return opening;
+  }
+  async function openNext(step) {
     step ||= await findStep();
     if (!alive()) return undefined;
     if (!step) return nothingReady();
@@ -134,9 +129,16 @@ export default async function megaView(root) {
       pauseBtn,
       questions && step ? h('p', { class: 'small muted center' }, 'After that: ', lessonTitle(step.title)) : null,
       h('div', { class: 'quiet-row' },
-        ep.mini ? null : h('button', { class: 'btn ghost block', onclick: async () => { await shrinkEpisode(); reopen(); } }, 'Only 5 more minutes'),
+        ep.mini ? h('button', { class: 'btn ghost block', onclick: wholeDay }, 'Do the whole day after all') : ep.left <= MINI_EPISODE ? null : h('button', { class: 'btn ghost block', onclick: async () => { await shrinkEpisode(); reopen(); } }, 'Only 5 more minutes'),
         h('a', { class: 'btn ghost block', href: '#/' }, 'Stop here')),
       h('p', { class: 'small muted center' }, 'Stopping is fine at any time. Your place is saved.'));
+  }
+
+  /** The short day was enough of a start: the normal one is back, and nothing opens by itself. */
+  async function wholeDay() {
+    await growEpisode();
+    await load();
+    if (alive()) await (ep.state === 'complete' ? dayDone() : between());
   }
 
   /** Everything logged since the last step was opened. */
@@ -242,10 +244,10 @@ export default async function megaView(root) {
         : `${fmtMin(min)} studied. ${ep.fresh ? 'All your blocks are done, and this keeps them fresh.' : 'That is enough to stay on course.'}`),
       factList(facts(today)),
       ep.mini ? dayLine(ep) : legBar(ep),
-      told ? h('p', { class: 'narration' }, rich(told.text)) : null,
-      cliff ? h('p', { class: 'narration lead' }, rich(cliff.text)) : null,
+      told ? [h('p', { class: 'narration' }, rich(told.text)), whoIs(told.text)] : null,
+      cliff ? [h('p', { class: 'narration lead' }, rich(cliff.text)), whoIs(cliff.text)] : null,
       h('a', { class: 'btn primary block btn-main', href: '#/' }, 'Finish'),
-      ep.mini ? h('button', { class: 'btn ghost block', onclick: async () => { await growEpisode(); reopen(); } }, 'I have more energy: back to the normal day')
+      ep.mini ? h('button', { class: 'btn ghost block', onclick: wholeDay }, 'Do the whole day after all')
         : step ? h('button', { class: 'btn ghost block', onclick: () => advance(step) }, 'One more step') : null,
       safety);
   }
@@ -270,7 +272,7 @@ export default async function megaView(root) {
   }
 
   function offline() {
-      window.addEventListener('online', reopen, { once: true });
+    window.addEventListener('online', reopen, { once: true });
     tidy.push(() => window.removeEventListener('online', reopen));
     show(h('h1', null, 'You’re offline'),
       h('p', { class: 'muted' }, 'Lumen needs the internet once to load your blocks. After that it works without a connection.'),

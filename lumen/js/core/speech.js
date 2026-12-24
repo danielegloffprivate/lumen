@@ -4,7 +4,6 @@
 import { h, toast } from './ui.js';
 
 const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-export const canListen = () => !!Recognition;
 
 const LANGS = { german: 'de-CH', deutsch: 'de-CH', french: 'fr-CH', französisch: 'fr-CH', english: 'en-GB', englisch: 'en-GB', italian: 'it-CH', italienisch: 'it-CH', spanish: 'es-ES', spanisch: 'es-ES' };
 /** "German" / "Deutsch" / "fr" → a speech language tag. */
@@ -23,7 +22,7 @@ export function micButton(textarea, lang = 'de-CH') {
     return { el: h('div', { class: 'small faint' }, 'To speak instead of typing, tap the microphone on your keyboard.'), stop() {} };
   }
   let rec = null, base = '';
-  const btn = h('button', { class: 'btn', type: 'button', style: { minHeight: '52px' } }, 'Speak');
+  const btn = h('button', { class: 'btn speak-btn', type: 'button' }, 'Speak');
   const set = (on) => { btn.textContent = on ? 'Stop' : 'Speak'; btn.classList.toggle('primary', on); btn.setAttribute('aria-pressed', String(on)); };
   const stop = () => { try { rec?.stop(); } catch { /* already stopped */ } rec = null; set(false); };
   btn.addEventListener('click', () => {

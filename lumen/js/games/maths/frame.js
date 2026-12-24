@@ -1,17 +1,10 @@
 // The frame around every maths exercise: the round, the feedback, and where the eyes and the focus go next.
-import { h, rich, note, progressSteps, vibrate, shuffle } from '../../core/ui.js';
-import { calm } from '../../core/motion.js';
+import { h, progressSteps, vibrate, shuffle } from '../../core/ui.js';
+import { bring as reveal, feedbackBox as box } from '../frame.js';
 import { watch } from './speak.js';
 
-/** Brings something into view; jumps instead of gliding when the phone asks for less motion. */
-export const reveal = (el, block = 'nearest') => el?.isConnected && el.scrollIntoView({ block, behavior: calm() ? 'auto' : 'smooth' });
+export { reveal };
 
-/** Feedback looks like everywhere else: icon, title, reason. ok: true, false, or null for a neutral note. */
-const box = (ok, title, text) => {
-  const el = note(ok == null ? 'info' : ok ? 'good' : 'bad', title || null, text || null);
-  el.removeAttribute('role'); // it stands in a place that is read out already
-  return el;
-};
 /** Where am I in this round: segments and "2 of 3" */
 const steps = (i, n, done) => progressSteps(i, n, { unit: 'Task', done: done ? i + 1 : i });
 
@@ -139,7 +132,7 @@ export function runTask(stage, task, play, onDone) {
     slip(text, o) {
       slips++;
       vibrate([25, 30, 25]);
-      if (text) say(false, text, o);
+      if (text) say(o?.ok === null ? null : false, text, o);
     },
     done(right = true, text, { missed } = {}) {
       if (over) return;

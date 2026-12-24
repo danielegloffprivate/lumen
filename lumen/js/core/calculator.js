@@ -163,7 +163,9 @@ function fit() {
   document.body.style.setProperty('--calc-h', `${panel.el.offsetHeight}px`);
   if (!fits(field)) return;
   const row = (field.closest('.math-row') || field).getBoundingClientRect(), top = innerHeight - panel.el.offsetHeight;
-  if (row.bottom > top - 12 || row.top < 8) window.scrollBy(0, row.bottom - (top - 12));
+  // What is given stays pinned at the top; it must not cover the field and its question.
+  const card = document.querySelector('.given.pinned'), pinned = card && getComputedStyle(card).position === 'sticky' ? Math.max(0, card.getBoundingClientRect().bottom) : 0;
+  if (row.bottom > top - 12 || row.top < 8 + pinned) window.scrollBy(0, row.bottom - (top - 12));
 }
 export function open() {
   if (isOpen()) return;
@@ -195,10 +197,10 @@ const NO_SUMS = /^(flashcards|match|order|cloze|truefalse|explain)$/;
 async function calculates(hash) {
   const [, view, a, b] = hash.split('?')[0].split('/');
   if (view === 'trial') return (await getTrial(a))?.questions?.some((q) => /\$|berechne|rechne|\bbestimme/i.test(JSON.stringify(q)));
-  const works = (m) => !!(m && (m.formulas?.length || m.templates?.length || m.workedExamples?.length));
-  if (view === 'exam' && a === 'topic') return (await getBlocks(decodeURIComponent(b))).some((x) => works(x.math));
+  const works = ({ math } = {}) => !!(math && (math.formulas?.length || math.templates?.length || math.workedExamples?.length));
+  if (view === 'exam' && a === 'topic') return (await getBlocks(decodeURIComponent(b))).some(works);
   const id = view === 'exam' ? b : view === 'story' || (view === 'play' && !NO_SUMS.test(b)) ? a : null;
-  return !!id && works((await getBlock(decodeURIComponent(id)))?.math);
+  return works(id && await getBlock(decodeURIComponent(id)) || {});
 }
 export function setupCalculator() {
   let wanted = false, planned = 0;

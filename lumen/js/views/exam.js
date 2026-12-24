@@ -2,38 +2,40 @@
 // block is complete). No hints during the exam, everything explained after it.
 // Every answer is saved at once (draft 'exam:<kind>:<id>'), so an exam goes on at the same question after a closed app.
 // Handing in is saved too, before anything is shown: there is no way back into an exam whose result you have seen.
-import { h, rich, toast } from '../core/ui.js';
-import { getBlock, getBlocks, getTopic, getSettings, logActivity } from '../core/store.js';
-import { goBack, query } from '../core/router.js';
+import { h, rich, toast, setTitle, percent } from '../core/ui.js';
+import { getBlock, getBlocks, getTopic, getSettings, getProgress, logActivity } from '../core/store.js';
+import { query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
-import { takeLead, megaLink } from './common.js';
+import { takeLead, leadEl, megaLink, gone, mistakesLink } from './common.js';
 import { mathInput } from '../math/input.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
+import { loadResult } from '../core/results.js';
 import { langOf, blockQuestions, topicQuestions, look, needed } from './exam-core.js';
 import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
 import { examResult } from './exam-result.js';
 
-const gone = (text) => { toast(text, 'bad'); location.replace('#/'); };
-
 export default async function examView(root, { kind, id }) {
   const isBlock = kind === 'lb', key = `exam:${kind}:${id}`;
-  const [settings, block] = await Promise.all([getSettings(), isBlock ? getBlock(id) : null]);
-  const topic = await getTopic(isBlock ? block?.topicId : id);
-  if (isBlock ? !block : !topic) return gone(isBlock ? 'This block no longer exists.' : 'This topic no longer exists.');
+  const [settings, block, before] = await Promise.all([getSettings(), isBlock ? getBlock(id) : null, getProgress(isBlock ? id : `topic:${id}`)]);
+  const topic = isBlock && !block ? null : await getTopic(isBlock ? block.topicId : id);
+  if (isBlock ? !block : !topic) return gone(isBlock ? 'block' : 'topic');
   const mega = query().get('mega') === '1'; // started from Mega Story: return there
   const back = isBlock ? `/lb/${id}` : `/topic/${id}`;
   const title = (block || topic).title, lang = langOf(topic), pass = settings.passMark;
+  setTitle(`${isBlock ? 'Block exam' : 'Topic exam'}: ${title}`);
   const draw = async () => (isBlock ? blockQuestions(block, lang) : topicQuestions(await getBlocks(id), lang));
 
   // What the draft holds. at = the question in view, or the number of questions for the overview; ms = time not yet in the study log.
   const fresh = async () => ({ questions: await draw(), answers: [], at: 0, ms: 0, handedIn: false, done: [] });
   const draft = await loadDraft(key).catch(() => null);
   const kept = !!draft?.questions?.length;
+  // The last result again: after a reload of it (?result=1), or from "Look at your mistakes" (?result=mistakes).
+  const asked = query().get('result'), old = asked && !kept ? await loadResult(kind, id).catch(() => null) : null;
   let state = kept ? draft : await fresh();
   const total = () => state.questions.length;
-  if (!total()) {
+  if (!total() && !old) {
     root.append(examHead('Exam', title, mega ? '/' : back), h('div', { class: 'card stack' },
       h('p', null, 'This block has no exam questions yet.'),
       mega ? megaLink() : h('a', { class: 'btn', href: `#${back}` }, 'Back')));
@@ -50,7 +52,9 @@ export default async function examView(root, { kind, id }) {
   // The expedition's words for this exam, also after a reload.
   const step = mega ? await openStep().catch(() => null) : null;
   const here = isBlock && step?.blockId === id;
-  const lead = mega ? takeLead() || (here && step.lead ? h('p', { class: 'narration lead' }, rich(step.lead)) : null) : null;
+  const lead = mega ? takeLead() || (here && step.lead ? leadEl(step.lead) : null) : null;
+
+  const mistakes = kept || old ? null : await mistakesLink(kind, id).catch(() => null);
 
   const facts = () => `${total()} questions · ${needed(pass, total())} right to pass · no clock, no hints`;
   const paper = () => (state.questions.some((q) => q.exercise) ? 'Get paper and a pen: some questions need a calculation.' : '');
@@ -68,8 +72,11 @@ export default async function examView(root, { kind, id }) {
       lead,
       h('h1', null, 'Ready?'),
       h('p', { class: 'muted' }, `${facts()}. Take your time.`),
+      // Also after a reload of the result: the last try was not lost.
+      before.examAttempts ? h('p', { class: 'muted' }, `Best result so far: ${percent(before.examBest)}${before.examPassed ? ', passed' : ''}. It stays saved.`) : null,
       h('p', { class: 'muted' }, [paper(), 'Stuck on a question? Skip it and come back to it. Every answer is saved at once.'].filter(Boolean).join(' ')),
       h('button', { class: 'btn primary block', onclick: running }, 'Start exam'),
+      mistakes,
       mega ? h('button', { class: 'btn ghost block', onclick: () => location.replace('#/mega') }, 'Back to the Mega Story') : null));
   }
 
@@ -112,7 +119,7 @@ export default async function examView(root, { kind, id }) {
     const field = q.exercise ? typed(q, at, paint, submit) : choices(q, at, paint);
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
       firstLook && mega ? [lead, h('p', { class: 'small muted' }, [`${facts()}.`, paper()].filter(Boolean).join(' '))] : null,
-      h('div', { class: 'section-title exam-kicker' }, [`Question ${at + 1}`, q.label].filter(Boolean).join(' · ')),
+      h('h1', { class: 'section-title exam-kicker' }, [`Question ${at + 1}`, q.label].filter(Boolean).join(' · ')),
       q.exercise ? h('div', { class: 'card exam-task exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)) : h('h2', { class: 'exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)),
       field.el,
       h('div', { class: 'btn-row' },
@@ -140,7 +147,7 @@ export default async function examView(root, { kind, id }) {
     let warned = false;
     const fields = q.exercise.answers.map((a, k) => {
       const last = k === q.exercise.answers.length - 1;
-      const m = mathInput({ ...a, answer: a, label: a.label ? (a.kind === 'set' ? `${a.label} ∈` : `${a.label} =`) : '', onSubmit: () => (last ? submit() : fields[k + 1].m.input.focus()) });
+      const m = mathInput({ ...a, answer: a, rule: true, label: a.label ? (a.kind === 'set' ? `${a.label} ∈` : `${a.label} =`) : '', onSubmit: () => (last ? submit() : fields[k + 1].m.input.focus()) });
       const note = h('p', { class: 'small exam-note', id: `exam-note-${k}`, 'aria-live': 'polite' });
       m.input.setAttribute('aria-describedby', note.id);
       if (!a.label) m.input.setAttribute('aria-label', 'Your answer');
@@ -179,6 +186,7 @@ export default async function examView(root, { kind, id }) {
   }
 
   async function handIn() {
+    if (state.handedIn) return; // a double tap must not count the exam twice
     state.handedIn = true;
     if (!await saver.now()) { state.handedIn = false; saver.note.scrollIntoView({ block: 'center' }); return; } // nothing is lost and nothing shown
     grade();
@@ -191,7 +199,8 @@ export default async function examView(root, { kind, id }) {
     result = examResult(stage, { kind, id, block, topic, mega, pass, state, saver, timer, back });
   }
 
-  if (kept && state.handedIn) grade(); // the app closed before the result was saved
+  if (old) result = examResult(stage, { kind, id, block, topic, mega, pass, old, timer: activeTimer(), back, unfold: asked === 'mistakes' });
+  else if (kept && state.handedIn) grade(); // the app closed before the result was saved
   else if (kept && (state.at || answered())) resume();
   else if (mega && here) running(); // a step that is open: no extra screen, the facts stand above question 1
   else intro();

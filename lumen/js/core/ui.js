@@ -78,9 +78,6 @@ export function topbar(title, { back = '#/', right = null, sub = null } = {}) {
     chip ? null : right,
     back ? menuButton() : null);
 }
-/** X of a game, story or exam: closes to where you came from. */
-export const closeButton = (fallback = '#/', label = 'Close') =>
-  h('a', { class: 'iconbtn', href: fallback, 'data-back': '', 'aria-label': label }, icon('close'));
 
 /** Opens the sidebar (see sidebar.js). Main pages show it where other pages have "Back"; those have it on the right. */
 export const menuButton = () =>
@@ -102,14 +99,6 @@ export function field(label, input, { hint = null, error = null } = {}) {
   };
   el.error(error);
   return el;
-}
-
-/** An on/off switch in a row you can tap anywhere. onchange(checked, event) */
-export function switchRow(label, { checked = false, hint = null, onchange, disabled = false } = {}) {
-  const box = h('input', { class: 'switch', type: 'checkbox', role: 'switch', checked, disabled, id: newId('switch'), onchange: (e) => onchange?.(box.checked, e) });
-  const note = hint ? h('span', { class: 'field-hint', id: newId('hint') }, hint) : null;
-  if (note) box.setAttribute('aria-describedby', note.id);
-  return h('label', { class: 'switch-row', for: box.id }, h('span', { class: 'grow' }, h('span', { class: 'switch-label' }, label), note), box);
 }
 
 /** A small fold-out: one line with an arrow. For whole sections use panel(). */
@@ -239,38 +228,6 @@ export function confirmDialog(message, { ok = 'Continue', cancel = 'Cancel', hol
   return s.closed.then((yes) => yes === true);
 }
 
-/** The "…" menu of a page. items = [{ label, icon, onclick, danger }]. Closes on a tap outside, Escape and "back". */
-export function moreMenu(items, { label = 'More' } = {}) {
-  let release = null;
-  const list = h('div', { class: 'more-menu', hidden: true, role: 'menu' }, items.filter(Boolean).map((x) =>
-    h('button', { class: `btn block ${x.danger ? 'danger' : ''}`, role: 'menuitem', onclick: () => { close(); x.onclick(); } }, x.icon ? icon(x.icon, 20) : null, x.label)));
-  const btn = h('button', { class: 'iconbtn', 'aria-label': label, 'aria-haspopup': 'menu', 'aria-expanded': 'false', onclick: () => (release ? close() : open()) }, icon('more'));
-  const el = h('div', { class: 'more' }, btn, list);
-  const outside = (e) => { if (!el.contains(e.target)) close(); };
-  function open() {
-    list.hidden = false;
-    btn.setAttribute('aria-expanded', 'true');
-    release = openLayer(close);
-    document.addEventListener('pointerdown', outside, true);
-    list.querySelector('button')?.focus({ preventScroll: true });
-  }
-  function close() {
-    if (!release) return;
-    release(); release = null;
-    list.hidden = true;
-    btn.setAttribute('aria-expanded', 'false');
-    document.removeEventListener('pointerdown', outside, true);
-  }
-  el.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && release) { close(); btn.focus(); }
-    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
-    const all = [...list.querySelectorAll('button')], i = all.indexOf(document.activeElement);
-    e.preventDefault();
-    all.at((i + (e.key === 'ArrowDown' ? 1 : -1)) % all.length)?.focus();
-  });
-  return el;
-}
-
 /** Copies text; the copy icon blurs over into a tick. */
 export function copyButton(label, getText, done = null) {
   const pair = h('span', { class: 'swap', 'aria-hidden': 'true' }, icon('copy', 20), icon('check', 20));
@@ -283,12 +240,6 @@ export function copyButton(label, getText, done = null) {
     back = setTimeout(() => { btn.classList.remove('copied'); text.textContent = label; }, 2200);
     toast(done || 'Copied', 'good');
   } }, pair, text);
-}
-
-/** Puts text where a shimmering placeholder was: the shimmer sweeps across and leaves the text. */
-export function handoff(el, text) {
-  el.textContent = plain(text);
-  if (el.classList.contains('skeleton')) { el.classList.remove('skeleton'); el.classList.add('revealed'); }
 }
 
 /** A result in per cent, rounded down: 79.6% must not look like a passed 80%. */
@@ -311,23 +262,6 @@ export function scoreRing(score, max, { pass = 0.8 } = {}) {
   };
   svg.append(circle('var(--line)', `${c} ${c}`), circle(pct >= pass ? 'var(--good)' : 'var(--accent)', `${c * pct} ${c}`));
   return h('div', { class: 'score-ring' }, svg, h('b', null, percent(pct)));
-}
-
-/** The buttons at the end of a round, always in this order: the next step (primary), then others, then quiet ones. */
-export function endActions(...buttons) {
-  const rank = (b) => (b.classList.contains('primary') ? 0 : b.classList.contains('ghost') ? 2 : 1);
-  const list = buttons.flat().filter(Boolean).sort((a, b) => rank(a) - rank(b));
-  list.forEach((b) => b.classList.add('block'));
-  return h('div', { class: 'end-actions' }, list);
-}
-
-/** One look for every result: ring (if there is a score), title, one sentence, then the buttons. */
-export function resultScreen({ score = null, max = 0, pass = 0.8, title, text = null, actions = [] }, ...more) {
-  return h('div', { class: 'result fade-in' },
-    score != null && max ? scoreRing(score, max, { pass }) : null,
-    h('h1', null, title),
-    text ? h('p', { class: 'muted' }, text) : null,
-    endActions(actions), more);
 }
 
 export const shuffle = (arr) => {
@@ -353,15 +287,6 @@ export function note(kind, title, text = null, ...more) {
     h('div', { class: 'grow' }, title ? h('b', null, title) : null, text && typeof text === 'string' ? h('div', null, rich(text)) : text, more));
 }
 export const feedback = (ok, title, explain) => note(ok ? 'good' : 'bad', title, explain);
-
-/** Marks an answer after checking: colour and sign for the eye, words for screen readers. state: 'right' | 'wrong' */
-export function markAnswer(btn, state, { yours = state === 'wrong' } = {}) {
-  btn.classList.remove('picked');
-  btn.classList.add(state);
-  btn.querySelector('.answer-says')?.remove();
-  const says = state === 'right' ? (yours ? 'your answer, right' : 'right answer') : 'your answer, wrong';
-  btn.append(h('span', { class: 'sr-only answer-says' }, ` (${says})`));
-}
 
 export function empty(iconName, title, text, ...actions) {
   return h('div', { class: 'card center empty fade-in' }, icon(iconName, 32), h('h2', null, title), h('p', { class: 'muted' }, text),

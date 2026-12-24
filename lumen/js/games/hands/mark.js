@@ -12,7 +12,7 @@ export default exercise({
   play(stage, t, ctx) {
     const lang = langOf(ctx), all = t.hits.length, on = new Set(), done = new Set(), els = {}, ink = {};
     let misses = 0;
-    const text = h('div', { class: 'card', lang, style: { fontSize: 'var(--t-l)', lineHeight: '2.75rem', whiteSpace: 'pre-line', overflowWrap: 'break-word', padding: '.6rem 1.15rem' } },
+    const text = h('div', { class: 'card mark-text', lang },
       t.parts.map((p, i) => {
         if (!wordy(p)) return p;
         const [a, b, c] = cut(p);
@@ -21,7 +21,7 @@ export default exercise({
       }));
     const count = h('p', { class: 'small muted', 'aria-live': 'polite' });
     const check = h('button', { class: 'btn primary', onclick: test }, 'Check');
-    const show = h('button', { class: 'btn ghost', onclick: () => { ctx.slip(); finish(); } }, 'Show me');
+    const show = h('button', { class: 'btn ghost', onclick: () => { ctx.slip(); finish(false); } }, 'Show me');
     const row = h('div', { class: 'btn-row' }, show, check);
     const paint = () => { count.textContent = `${all} to find · ${on.size + done.size} marked${done.size ? `, ${done.size} of them right` : ''}`; };
     const set = (i, yes) => { if (yes) on.add(i); else on.delete(i); els[i].setAttribute('aria-pressed', String(yes)); els[i].style.color = yes ? 'var(--accent-ink)' : ''; ink[i](yes); };
@@ -39,12 +39,12 @@ export default exercise({
       const note = `${wrong.length > 1 ? `${wrong.length} of your marks do` : 'One of your marks does'} not belong here (crossed out).`;
       if (!before && wrong.length === 1) ctx.say(false, note, { lesson: t.why }); else ctx.slip(note, { lesson: t.why }); // one single miss is free
     }
-    function finish() {
+    function finish(own = true) {
       [...on].forEach((i) => { if (!t.hits.includes(i)) set(i, false); });
       t.hits.forEach((i) => { if (!done.has(i)) lock(i); });
       Object.values(els).forEach(plainPiece);
       count.textContent = all > 2 ? `All ${all} places` : all > 1 ? 'Both places' : 'The place'; row.remove();
-      ctx.done(true, t.end);
+      ctx.done(own, t.end);
     }
     paint();
     stage.append(h('p', { class: 'ex-goal', lang }, rich(t.goal)), count, text, row);

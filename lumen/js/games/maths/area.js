@@ -93,7 +93,7 @@ const tile = {
   minWidth: 0,
   transition: 'background .2s',
 };
-const small = (t) => h('div', { style: { fontSize: '.8rem', color: 'var(--muted)', whiteSpace: 'nowrap' } }, tex(t));
+const small = (t) => h('div', { class: 'area-small' }, tex(t));
 export default exercise({
   id: 'area',
   bank,
@@ -110,7 +110,7 @@ export default exercise({
     const make = (want, label, hint, o = {}) => {
       const f = { want: String(want), hint, val: '', ...o };
       f.el = h('input', {
-        class: 'input math-field',
+        class: 'input math-field area-field',
         type: 'text',
         autocomplete: 'off',
         autocapitalize: 'off',
@@ -120,7 +120,7 @@ export default exercise({
         enterkeyhint: 'next',
         placeholder: '?',
         'aria-label': label,
-        style: { textAlign: 'center', padding: '.3rem .15rem', minHeight: '44px', width: '100%', maxWidth: o.wide ? 'none' : '8rem' },
+        style: { maxWidth: o.wide ? 'none' : '8rem' },
       });
       f.el.addEventListener('focus', () => {
         last = f.el;
@@ -151,14 +151,7 @@ export default exercise({
             ? h(
                 'div',
                 {
-                  style: {
-                    minHeight: '44px',
-                    display: 'grid',
-                    placeItems: 'center',
-                    fontSize: '1.1rem',
-                    maxWidth: '100%',
-                    overflowX: 'auto',
-                  },
+                  class: 'area-value',
                 },
                 tex(show(f.val)),
               )
@@ -174,7 +167,7 @@ export default exercise({
 
     /* the board */
     const board = h('div'),
-      live = h('p', { class: 'small muted', style: { margin: '.6rem 0 0', minHeight: '1.6em' } });
+      live = h('p', { class: 'small muted area-live' });
     const E = { cols: [], rows: [] }; // the edge fields (or their fixed text)
     if (t.kind === 'grid') {
       const nc = t.cols.length,
@@ -225,7 +218,7 @@ export default exercise({
             box.append(f.el);
             (E.asked ||= []).push(f);
           } else {
-            const v = h('div', { style: { fontSize: '1.15rem' } }, mode === 'given' ? tex(exprTex(t.cells[j][i])) : '');
+            const v = h('div', { class: 'area-num' }, mode === 'given' ? tex(exprTex(t.cells[j][i])) : '');
             box.append(v);
             (E.live ||= []).push({ box, v, i, j, mode });
           }
@@ -236,13 +229,7 @@ export default exercise({
         h(
           'div',
           {
-            style: {
-              display: 'grid',
-              gridTemplateColumns: `${left}px ${t.cols.map((c) => `minmax(${nc > 2 ? 60 : 90}px, ${w(c).toFixed(2)}fr)`).join(' ')}`,
-              gap: '4px',
-              maxWidth: '460px',
-              margin: '0 auto',
-            },
+            class: 'area-grid', style: { gridTemplateColumns: `${left}px ${t.cols.map((c) => `minmax(${nc > 2 ? 60 : 90}px, ${w(c).toFixed(2)}fr)`).join(' ')}` },
           },
           out,
         ),
@@ -254,22 +241,16 @@ export default exercise({
         h(
           'div',
           {
-            style: {
-              display: 'grid',
-              gridTemplateColumns: t.cols.map((c) => `minmax(0, ${cl(c.w).toFixed(3)}fr)`).join(' '),
-              gap: '4px',
-              maxWidth: '460px',
-              margin: '0 auto',
-            },
+            class: 'area-grid', style: { gridTemplateColumns: t.cols.map((c) => `minmax(0, ${cl(c.w).toFixed(3)}fr)`).join(' ') },
           },
           t.cols.map((c, i) =>
             h(
               'div',
-              { style: { minWidth: 0 } },
-              h('div', { style: { textAlign: 'center', minHeight: '2.4rem', display: 'grid', placeItems: 'center' } }, tex(c.head)),
+              { class: 'min-0' },
+              h('div', { class: 'area-head' }, tex(c.head)),
               h(
                 'div',
-                { style: { display: 'flex', flexDirection: 'column', gap: '4px' } },
+                { class: 'area-col' },
                 c.cells.map((k, j) => {
                   const box = h(
                     'div',
@@ -278,7 +259,7 @@ export default exercise({
                   );
                   if (k.given)
                     box.append(
-                      h('div', { style: { fontSize: '1.15rem', minHeight: '44px', display: 'grid', placeItems: 'center' } }, tex(T(k.v))),
+                      h('div', { class: 'area-num-tap' }, tex(T(k.v))),
                     );
                   else {
                     const f = field(
@@ -345,16 +326,11 @@ export default exercise({
         });
       };
       board.append(
-        h('div', { class: 'card', style: { padding: '.6rem .3rem' } }, p.el),
+        h('div', { class: 'card area-card' }, p.el),
         h(
           'div',
           {
-            style: {
-              display: 'grid',
-              gridTemplateColumns: `repeat(${t.pieces.length === 4 ? 2 : t.pieces.length}, minmax(0, 1fr))`,
-              gap: '4px',
-              marginTop: '4px',
-            },
+            class: 'area-pieces', style: { gridTemplateColumns: `repeat(${t.pieces.length === 4 ? 2 : t.pieces.length}, minmax(0, 1fr))` },
           },
           t.pieces.map((q) => {
             const area = q.say === 'Dreieck' ? 'A triangle is half of width times height' : 'A rectangle is width times height',
@@ -363,8 +339,8 @@ export default exercise({
                 { 'data-tile': 1, style: tile },
                 h(
                   'div',
-                  { style: { fontSize: '.85rem', color: 'var(--muted)' } },
-                  h('b', { style: { color: 'var(--text)' } }, q.n),
+                  { class: 'area-label' },
+                  h('b', { class: 'text-main' }, q.n),
                   ` ${q.say}`,
                 ),
               );
@@ -375,7 +351,7 @@ export default exercise({
               { neg: q.neg },
             );
             f2.box = box;
-            box.append(f2.el, A.u ? h('div', { style: { fontSize: '.8rem', color: 'var(--muted)' } }, A.u) : '');
+            box.append(f2.el, A.u ? h('div', { class: 'area-unit' }, A.u) : '');
             return box;
           }),
         ),
@@ -453,14 +429,13 @@ export default exercise({
     const cubic = /\^3|\(x.*x\^2|h\^2\)/.test(`${t.expr || ''}`);
     const pad = h(
       'div',
-      { class: 'math-keys', style: { flexWrap: 'nowrap', gap: '4px' } },
+      { class: 'math-keys area-keys' },
       (alg ? [...letters, '²', ...(cubic ? ['³'] : []), '+', '−', '/'] : ['+', '−', '·', '/', '(', ')']).map((k) =>
         h(
           'button',
           {
             type: 'button',
-            class: 'math-key',
-            style: { flex: '1 1 0', minWidth: 0, height: '44px' },
+            class: 'math-key area-key',
             onpointerdown: (e) => e.preventDefault(),
             onclick: () => press(k),
           },
@@ -479,7 +454,7 @@ export default exercise({
       head
         ? h(
             'div',
-            { style: { fontSize: '1.2rem', overflowX: 'auto', padding: '.1rem 0' } },
+            { class: 'area-sum' },
             tex(`${head}${t.free || t.square ? '' : ' = \\;?'}`),
           )
         : '',
@@ -511,7 +486,7 @@ export default exercise({
       extra.replaceChildren(
         h(
           'div',
-          { class: 'card', style: { overflowX: 'auto' } },
+          { class: 'card can-scroll' },
           tex(
             `${exprTex(t.expr)} = ${
               t.free === 'factor'
@@ -536,9 +511,9 @@ export default exercise({
       if (!alg) fin.el.style.maxWidth = '11rem';
       fin.box = h(
         'div',
-        { style: { display: 'flex', flexWrap: 'wrap', gap: '.6rem', alignItems: 'center' } },
-        F.label ? h('span', { style: { fontSize: '1.1rem' } }, tex(F.label)) : '',
-        h('div', { style: { flex: alg ? '1 1 8rem' : '0 1 11rem', minWidth: 0 } }, fin.el),
+        { class: 'area-row' },
+        F.label ? h('span', { class: 'area-name' }, tex(F.label)) : '',
+        h('div', { class: 'min-0', style: { flex: alg ? '1 1 8rem' : '0 1 11rem' } }, fin.el),
         F.unit ? h('span', null, F.unit) : '',
       );
       extra.replaceChildren(h('div', { class: 'ex-do' }, h('b', null, say(/[?]$/.test(F.do) ? F.do : `${F.do}.`))), fin.box);
@@ -661,7 +636,7 @@ export default exercise({
     const finishFinal = (right, text) => {
       const ok = fin.val;
       fin.el.replaceWith(
-        h('div', { style: { background: right ? TINT : 'var(--card)', padding: '.6rem .8rem', overflowX: 'auto' } }, tex(show(ok))),
+        h('div', { class: 'area-check', style: { background: right ? TINT : 'var(--card)' } }, tex(show(ok))),
       );
       finish(right, text);
     };
