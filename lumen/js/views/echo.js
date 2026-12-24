@@ -1,31 +1,62 @@
-// A short round of single questions (memory echoes, the daily warm-up): one at a time, with the confidence tap.
+// A short round of single questions (questions that come back, the daily warm-up): one at a time, with the confidence tap.
 // Answers feed the spaced-repetition memory; the time counts as study time.
+// The round is kept as a draft after every answer: close the app in the middle, and it goes on at the same question.
 import { h, dots, bar, rich } from '../core/ui.js';
 import { mcCard } from '../core/mc.js';
-import { recordAnswer } from '../core/memory.js';
-import { logActivity } from '../core/store.js';
+import { recordAnswer, itemsOf } from '../core/memory.js';
+import { logActivity, getBlock } from '../core/store.js';
+import { activeTimer } from '../core/active-time.js';
+import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
+
+const DRAFT = 'round';
+
+/** The round you left today: { entries, state } or null. Questions whose block is gone are left out. */
+export async function savedRound() {
+  const d = await loadDraft(DRAFT, { sameDay: true });
+  if (!d) return null;
+  const entries = [];
+  let i = d.i;
+  for (const [k, { blockId, key, flag }] of d.list.entries()) {
+    const lb = await getBlock(blockId);
+    const item = itemsOf(lb).find((x) => x.key === key);
+    if (item) entries.push({ item, lb, flag }); else if (k < d.i) i--;
+  }
+  if (!entries.length) { await clearDraft(DRAFT); return null; }
+  return { entries, state: { i, score: d.score, ms: d.ms, title: d.title, intro: d.intro } };
+}
 
 /**
  * @param stage   element to render into
  * @param entries [{ item, lb }] from memory.js
- * @param opts    { title, intro, doneLabel, onDone({ score, max }), onSkip }
+ * @param opts    { title, intro, doneLabel, start, onDone({ score, max }), onSkip(undo) }; start: the state of savedRound()
+ * @returns { stop } call it when the screen goes away
  */
-export function echoRound(stage, entries, { title = 'Echoes', intro = '', doneLabel = 'Continue', onDone, onSkip } = {}) {
-  let i = 0, score = 0;
-  const startedAt = Date.now();
-  const top = h('div', { style: { marginBottom: '.8rem' } });
+export function echoRound(stage, entries, { title = 'Questions that come back', intro = '', doneLabel = 'Go on', start = null, onDone, onSkip } = {}) {
+  let i = start?.i || 0, score = start?.score || 0;
+  const timer = activeTimer(start?.ms || 0);
+  const top = h('div', { class: 'round-head' });
   const body = h('div');
+  const list = entries.map(({ item, lb, flag }) => ({ blockId: lb.id, key: item.key, flag }));
+  const save = (next) => saveDraft(DRAFT, { list, i: next, score, ms: timer.ms(), title, intro });
 
   function show() {
     if (i >= entries.length) return end();
     const { item, lb, flag } = entries[i];
     top.replaceChildren(h('div', { class: 'row spread' },
-      h('b', null, title),
-      entries.length > 1 ? dots(entries.length, i, i) : null));
-    const context = item.context?.length ? h('div', { class: 'narration', style: { marginBottom: '1rem' } }, item.context.map((t) => h('p', null, rich(t)))) : '';
+      h('h1', { class: 'round-title' }, title),
+      h('span', { class: 'small muted num' }, `${i + 1} of ${entries.length}`)),
+    entries.length > 1 ? dots(entries.length, i, i) : '');
+    const context = item.context?.length ? h('div', { class: 'narration round-context', lang: 'de' }, item.context.map((t) => h('p', null, rich(t)))) : '';
+    let answered = false;
     body.replaceChildren(context, mcCard(item, {
-      kicker: `${lb.title}${flag === 'surprise' ? ' · you were sure last time — and wrong' : ''}`,
-      onAnswer: ({ ok, sure }) => { if (ok) score++; recordAnswer({ blockId: lb.id, key: item.key, ok, sure }); },
+      kicker: `${lb.title}${flag === 'surprise' ? ' · last time you were sure, but it was wrong' : ''}`,
+      onAnswer: ({ ok, sure }) => {
+        if (answered) return;
+        answered = true;
+        if (ok) score++;
+        recordAnswer({ blockId: lb.id, key: item.key, ok, sure });
+        save(i + 1);
+      },
       nextLabel: i + 1 < entries.length ? 'Next' : 'Done',
       onNext: () => { i++; show(); },
     }));
@@ -33,20 +64,36 @@ export function echoRound(stage, entries, { title = 'Echoes', intro = '', doneLa
   }
 
   async function end() {
-    const ms = Date.now() - startedAt;
-    await logActivity({ type: 'echo', ms, score, max: entries.length, blockId: entries[0]?.lb.id || null, topicId: entries[0]?.lb.topicId || null });
+    const ms = timer.ms();
+    timer.stop();
+    skip?.remove();
+    await clearDraft(DRAFT); // first the draft: a reload in between must not log the round twice
+    await logActivity({ type: 'echo', ms, score, max: entries.length, blockId: list[0]?.blockId || null, topicId: entries[0]?.lb.topicId || null });
     const all = score === entries.length;
     top.replaceChildren();
-    body.replaceChildren(h('div', { class: 'stack center fade-in', style: { paddingTop: '.5rem' } },
-      h('h2', null, `${score} / ${entries.length} remembered`),
+    const next = h('button', { class: 'btn primary block btn-main', onclick: () => onDone?.({ score, max: entries.length }) }, doneLabel);
+    body.replaceChildren(h('div', { class: 'stack center fade-in' },
+      h('h1', null, `${score} of ${entries.length} remembered`),
       bar(entries.length ? score / entries.length : 0, all ? 'good' : ''),
-      h('p', { class: 'small muted' }, all ? 'Locked in — these come back later, at longer intervals.' : 'The ones you missed come back tomorrow. That’s exactly how they stick.'),
-      h('button', { class: 'btn primary block', style: { minHeight: '54px' }, onclick: () => onDone?.({ score, max: entries.length }) }, doneLabel)));
+      h('p', { class: 'small muted' }, all ? 'These come back later, after a longer break each time.' : 'The missed ones come back soon. That is how they stick.'),
+      next));
+    window.scrollTo({ top: 0 });
+    next.focus({ preventScroll: true });
   }
 
+  const skip = onSkip ? h('button', { class: 'btn ghost block', onclick: async () => {
+    const ms = timer.ms();
+    timer.stop();
+    const state = { list, i, score, ms: 0, title, intro }; // the time so far is logged now, also when Undo brings the round back
+    await clearDraft(DRAFT);
+    if (i) await logActivity({ type: 'echo', ms, score: 0, max: 0, blockId: list[0].blockId, topicId: entries[0].lb.topicId || null });
+    onSkip(() => saveDraft(DRAFT, state)); // the caller's Undo puts it back
+  } }, 'Skip this round') : null;
+
   stage.replaceChildren(h('div', { class: 'card stack fade-in' },
-    intro ? h('p', { class: 'narration', style: { margin: 0, whiteSpace: 'pre-line' } }, intro) : null,
-    top, body,
-    onSkip ? h('button', { class: 'btn ghost block small', onclick: onSkip }, 'Skip') : null));
+    intro && !i ? h('p', { class: 'narration round-intro' }, intro) : null,
+    top, body, skip));
+  save(i);
   show();
+  return { stop: () => timer.stop() };
 }
