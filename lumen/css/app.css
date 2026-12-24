@@ -841,7 +841,10 @@ h2.exam-focus { line-height: 1.4; }
   .home-main { grid-template-columns: 1fr 1fr; }
   .home-main > * { grid-column: 1 / -1; }
   .home .mini-link { grid-column: 1; justify-self: start; }
-  .home .mini-link:not([hidden]) + .wins + .add-btn { grid-column: 2; grid-row: 5; justify-self: end; margin: var(--s3) 0 0; }
+  .home .mini-link:not([hidden]), .home .mini-link:not([hidden]) + .wins + .add-btn { grid-row: 6; align-self: center; margin: var(--s3) 0 0; }
+  .home .mini-link:not([hidden]) + .wins { grid-row: 7; }
+  .home .mini-link:not([hidden]) + .wins + .add-btn ~ * { grid-row: 8; }
+  .home .mini-link:not([hidden]) + .wins + .add-btn { grid-column: 2; justify-self: end; }
 }
 @media (max-height: 640px) { .home .map { display: none; } .home { justify-content: space-between; } }
 
