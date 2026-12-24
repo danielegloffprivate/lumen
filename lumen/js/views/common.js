@@ -6,8 +6,15 @@ import { loadMatura } from '../matura/model.js';
 import { computePlan, blockWork, fmtMin } from '../matura/plan.js';
 import { episodeToday } from '../matura/mega.js';
 import { getRhythm } from '../matura/rhythm.js';
+import { mistakesToSee } from '../core/results.js';
 
 const ICONS = { pdf: 'file', url: 'link', text: 'text', import: 'file' };
+
+/** To the mistakes of the last exam (views/exam.js), as long as they are kept; null when there are none. */
+export async function mistakesLink(kind, id) {
+  const n = await mistakesToSee(kind, id);
+  return n ? h('a', { class: 'btn block', href: `#/exam/${kind}/${id}?result=mistakes` }, `Look at your ${n === 1 ? 'mistake' : `${n} mistakes`}`) : null;
+}
 
 /** A card that opens one original source (works offline for stored files). */
 export function sourceButton(topic, src, location) {

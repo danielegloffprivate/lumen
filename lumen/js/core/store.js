@@ -158,6 +158,7 @@ export async function deleteTopic(id) {
     del('media', figures);
     del('progress', [...ids, `topic:${id}`]);
     del('kv', ids.map((b) => `mem:${b}`)); // questions of these blocks that would come back
+    del('kv', [`result:topic:${id}`, ...ids.map((b) => `result:lb:${b}`)]);
     del('sources', [id, ...(topic?.sources || []).map((x) => `${id}:${x.id}`)]);
     del('topics', [id]);
   });

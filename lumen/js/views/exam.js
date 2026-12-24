@@ -6,11 +6,12 @@ import { h, rich, toast } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, getProgress, logActivity } from '../core/store.js';
 import { goBack, query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
-import { takeLead, megaLink, gone } from './common.js';
+import { takeLead, megaLink, gone, mistakesLink } from './common.js';
 import { mathInput } from '../math/input.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
+import { loadResult } from '../core/results.js';
 import { langOf, blockQuestions, topicQuestions, look, needed } from './exam-core.js';
 import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
 import { examResult } from './exam-result.js';
@@ -29,9 +30,11 @@ export default async function examView(root, { kind, id }) {
   const fresh = async () => ({ questions: await draw(), answers: [], at: 0, ms: 0, handedIn: false, done: [] });
   const draft = await loadDraft(key).catch(() => null);
   const kept = !!draft?.questions?.length;
+  // The last result again: after a reload of it (?result=1), or from "Look at your mistakes" (?result=mistakes).
+  const asked = query().get('result'), old = asked && !kept ? await loadResult(kind, id).catch(() => null) : null;
   let state = kept ? draft : await fresh();
   const total = () => state.questions.length;
-  if (!total()) {
+  if (!total() && !old) {
     root.append(examHead('Exam', title, mega ? '/' : back), h('div', { class: 'card stack' },
       h('p', null, 'This block has no exam questions yet.'),
       mega ? megaLink() : h('a', { class: 'btn', href: `#${back}` }, 'Back')));
@@ -49,6 +52,8 @@ export default async function examView(root, { kind, id }) {
   const step = mega ? await openStep().catch(() => null) : null;
   const here = isBlock && step?.blockId === id;
   const lead = mega ? takeLead() || (here && step.lead ? h('p', { class: 'narration lead' }, rich(step.lead)) : null) : null;
+
+  const mistakes = kept || old ? null : await mistakesLink(kind, id).catch(() => null);
 
   const facts = () => `${total()} questions · ${needed(pass, total())} right to pass · no clock, no hints`;
   const paper = () => (state.questions.some((q) => q.exercise) ? 'Get paper and a pen: some questions need a calculation.' : '');
@@ -70,6 +75,7 @@ export default async function examView(root, { kind, id }) {
       before.examAttempts ? h('p', { class: 'muted' }, `Best result so far: ${Math.floor(before.examBest * 100 + 1e-6)}%${before.examPassed ? ', passed' : ''}. It stays saved.`) : null,
       h('p', { class: 'muted' }, [paper(), 'Stuck on a question? Skip it and come back to it. Every answer is saved at once.'].filter(Boolean).join(' ')),
       h('button', { class: 'btn primary block', onclick: running }, 'Start exam'),
+      mistakes,
       mega ? h('button', { class: 'btn ghost block', onclick: () => location.replace('#/mega') }, 'Back to the Mega Story') : null));
   }
 
@@ -191,7 +197,8 @@ export default async function examView(root, { kind, id }) {
     result = examResult(stage, { kind, id, block, topic, mega, pass, state, saver, timer, back });
   }
 
-  if (kept && state.handedIn) grade(); // the app closed before the result was saved
+  if (old) result = examResult(stage, { kind, id, block, topic, mega, pass, old, timer: activeTimer(), back, unfold: asked === 'mistakes' });
+  else if (kept && state.handedIn) grade(); // the app closed before the result was saved
   else if (kept && (state.at || answered())) resume();
   else if (mega && here) running(); // a step that is open: no extra screen, the facts stand above question 1
   else intro();
