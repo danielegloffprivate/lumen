@@ -115,6 +115,7 @@ p, li, .option { text-wrap: pretty; }
 .wrap-words { overflow-wrap: anywhere; hyphens: auto; }
 .row { display: flex; gap: var(--s2); align-items: center; }
 .row.wrap { flex-wrap: wrap; }
+.row > :is(.group, .section-title), .plan-day .row > .group { margin: 0; }
 .row.top { align-items: flex-start; }
 .spread { justify-content: space-between; }
 .spread > :not(.chip, .num, .btn, .iconbtn) { min-width: 0; }
@@ -184,8 +185,8 @@ body::before {
 .tile .td { font-size: var(--t-xs); color: var(--muted); }
 
 .stats { display: flex; flex-wrap: wrap; gap: var(--s2); }
-.stat { flex: 1; min-width: 8.5rem; padding: var(--s3) var(--s4); }
-.stat b { display: block; font-size: var(--t-xl); font-weight: var(--w-strong); }
+.stat { flex: 1 1 8.5rem; min-width: min-content; padding: var(--s3) var(--s4); }
+.stat b { display: block; white-space: nowrap; font-size: var(--t-xl); font-weight: var(--w-strong); }
 .stat span { font-size: var(--t-xs); color: var(--muted); }
 
 .chip {
@@ -269,6 +270,7 @@ body::before {
 .input { width: 100%; min-height: 50px; padding: var(--s3); border: 1px solid var(--edge); background: var(--bg-2); font-size: max(16px, 1rem); /* smaller text makes iOS zoom in */ }
 .input::placeholder { color: var(--muted); opacity: .85; }
 .input:focus { border-color: var(--text); }
+.input:focus-visible { outline-width: 1px; outline-offset: 0; }
 .input.ok, .math-input.ok .math-field { border-color: var(--good); }
 .input.bad, .input[aria-invalid="true"], .math-input.bad .math-field { border-color: var(--bad); }
 textarea.input { min-height: 160px; resize: vertical; line-height: 1.5; }
@@ -487,7 +489,7 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 .math-field { font-family: var(--mono); }
 .math-label { font-weight: var(--w-strong); white-space: nowrap; }
 .math-preview { min-height: 1.6em; padding-left: var(--s1); overflow-x: auto; color: var(--muted); }
-.math-keys { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.math-keys { display: flex; flex-wrap: wrap; gap: var(--s1); }
 .math-key { min-width: var(--tap); height: var(--tap); border: 0; background: var(--card-2); font: var(--t-m) var(--mono); cursor: pointer; }
 /* Long labels stand above the field; with several fields only the one in use shows its keys */
 .label-above { flex-wrap: wrap; }
