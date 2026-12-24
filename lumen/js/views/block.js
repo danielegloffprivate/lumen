@@ -1,119 +1,92 @@
+// A block's own page: what it is about, one gold button with the next step, and everything else folded below.
 import { icon } from '../core/icons.js';
-import { h, topbar, paragraphs, dots, rich } from '../core/ui.js';
-import { getBlock, getTopic, getProgress, blockStatus, needsSecure } from '../core/store.js';
-import { tex } from '../math/render.js';
+import { h, topbar, paragraphs, bar, rich } from '../core/ui.js';
+import { getBlock, getTopic, getProgress, getSettings, blockStatus, blockPct, blockDone, needsSecure } from '../core/store.js';
+import { fmtMin } from '../matura/plan.js';
 import { figureEl } from './figure.js';
-import { drawingsFor, drawingEl, formulaDrawings } from './drawing.js';
+import { drawingsFor, drawingEl } from './drawing.js';
 import { gamesFor } from '../core/registry.js';
-import { go } from '../core/router.js';
-import { sourceList } from './common.js';
-import { exampleList, workedExampleCard, symbolCard } from './examples.js';
+import { sourceList, langOf, gone, fold, blockStep, nextBlock, stepButton } from './common.js';
+import { formulaSheet } from './story-parts.js';
+import { exampleList, workedExampleCard, hasWorkedExamples } from './examples.js';
 import { topicSources, blockSources } from '../core/schema.js';
 
 export default async function blockView(root, { id }) {
   const lb = await getBlock(id);
-  if (!lb) return go('/');
-  const [topic, p] = await Promise.all([getTopic(lb.topicId), getProgress(id)]);
-  const st = blockStatus(p, lb);
-  const scenes = lb.story.scenes.length;
+  if (!lb) return gone();
+  const [topic, p, settings, figs] = await Promise.all([getTopic(lb.topicId), getProgress(id), getSettings(), drawingsFor(id)]);
+  const st = blockStatus(p, lb), done = blockDone(p, lb), lang = langOf(lb);
+  const scenes = lb.story.scenes.length, pass = Math.round(settings.passMark * 100);
 
-  root.append(topbar(`${lb.title}`, { back: `#/topic/${lb.topicId}`, right: h('span', { class: `chip ${st.cls}` }, st.label) }));
+  const top = topbar(lb.title, { back: `#/topic/${lb.topicId}` });
+  top.classList.add('full-title');
+  top.querySelector('h1').lang = lang || '';
+  root.append(top);
 
-  // 1 — Story: the main progression
-  const storyLabel = p.storyDone ? 'Replay story' : p.storyStep > 0 ? `Continue — scene ${p.storyStep + 1} of ${scenes}` : 'Start the story';
-  root.append(h('a', { class: 'card link hero fade-in', href: `#/story/${id}` },
-    h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Story'),
-    h('h2', null, lb.story.title || lb.title),
-    lb.story.setting ? h('p', { class: 'muted', style: { margin: '.4rem 0 .9rem' } }, rich(lb.story.setting)) : null,
-    dots(scenes, p.storyDone ? scenes : p.storyStep),
-    h('div', { class: 'row spread', style: { marginTop: '.9rem' } }, h('b', null, storyLabel), h('span', { class: 'faint' }, icon('next', 18)))));
+  /* ---- the next step ---- */
+  const step = await blockStep(lb, p);
+  const following = step ? null : await nextBlock(lb);
+  const about = !step ? '' : step.kind === 'story' ? `${p.storyStep ? `Scene ${p.storyStep + 1} of ${scenes}` : `${scenes} scenes`}, about ${fmtMin(step.min)}`
+    : step.kind === 'exam' ? `${pass}% to pass, about ${fmtMin(step.min)}` : `About ${fmtMin(step.min)}`;
+  root.append(h('div', { class: 'stack fade-in' },
+    h('div', { class: 'row spread small muted' }, h('span', { class: `chip ${st.cls}` }, st.label), h('span', { class: 'num' }, `${Math.round(blockPct(p, lb) * 100)}%`)),
+    bar(blockPct(p, lb), done ? 'good' : ''),
+    lb.story.setting ? h('p', { class: 'muted', lang }, rich(lb.story.setting)) : null,
+    step ? stepButton({ ...step, label: step.kind === 'story' && p.storyStep ? 'Continue the story' : step.label }, { about })
+      : following ? stepButton({ label: 'Next block', href: `#/lb/${following.id}` }, { about: following.title })
+        : h('a', { class: 'btn primary block', href: `#/topic/${lb.topicId}` }, 'Back to the topic'),
+    h('div', { class: 'btn-row block-links' },
+      p.storyDone ? h('a', { class: 'btn ghost', href: `#/story/${id}` }, 'Replay story') : null,
+      h('a', { class: 'btn ghost', href: `#/story/${id}?intro=1` }, 'Introduction'))));
 
-  root.append(h('a', { class: 'btn block', style: { margin: '.75rem 0' }, href: `#/story/${id}?intro=1` }, 'Introduction'));
+  /* ---- look it up ---- */
+  const drawings = figs.filter((d) => d.scene === 'intro' || Number.isInteger(d.scene)), own = lb.figures || [];
+  const formulas = lb.math?.formulas || [], pictures = drawings.length + own.length;
+  root.append(h('section', { class: 'folds' },
+    h('div', { class: 'section-title' }, 'Look it up'),
+    fold('Key points', null, () => h('div', { lang }, paragraphs(lb.overview),
+      lb.keyPoints.length ? h('ul', { class: 'keypoints' }, lb.keyPoints.map((k) => h('li', null, rich(k)))) : null)),
+    formulas.length ? fold('Symbols and formulas', `${formulas.length} formula${formulas.length === 1 ? '' : 's'}`, () => formulaSheet(lb, lang)) : null,
+    lb.examples?.length || hasWorkedExamples(lb) ? fold('Examples', null,
+      () => h('div', { class: 'stack' }, h('div', { lang }, exampleList(lb)), workedExampleCard(lb))) : null,
+    pictures ? fold('Pictures', `${pictures} in all`, () => [
+      h('div', { class: 'drawings', lang }, drawings.map(drawingEl)),
+      own.length ? h('div', { class: 'figures-grid' }, own.map((f) => figureEl(f, { compact: true }))) : null]) : null));
 
-  // The opening drawing: the block's main idea at a glance
-  const figs = await drawingsFor(id);
-  root.append(...figs.filter((d) => d.scene === 'intro').map(drawingEl).filter(Boolean));
-
-  // 2 — Overview
-  root.append(h('section', null,
-    h('div', { class: 'section-title' }, 'Overview'),
-    h('div', { class: 'card' },
-      paragraphs(lb.overview),
-      lb.keyPoints.length ? h('details', { open: true }, h('summary', { class: 'small muted', style: { cursor: 'pointer', margin: '.4rem 0' } }, 'Key points'),
-        h('ul', { class: 'keypoints' }, lb.keyPoints.map((k) => h('li', null, rich(k))))) : null)));
-
-  // 2a — Examples: concrete ones from the material, and fully worked math examples (fresh numbers each time)
-  const exList = exampleList(lb);
-  const worked = workedExampleCard(lb);
-  if (exList || worked) {
-    root.append(h('section', null, h('div', { class: 'section-title' }, 'Examples'), exList, exList && worked ? h('div', { style: { height: '.6rem' } }) : null, worked));
-  }
-
-  // 2b — Illustrations drawn for the ready-made blocks
-  const drawings = figs.filter((d) => Number.isInteger(d.scene)).map(drawingEl).filter(Boolean);
-  if (drawings.length) root.append(h('section', null, h('div', { class: 'section-title' }, 'Illustrations'), h('div', { class: 'drawings' }, drawings)));
-
-  // 2b — Figures from the material
-  if (lb.figures?.length) {
-    root.append(h('section', null,
-      h('div', { class: 'section-title' }, 'Figures from your material'),
-      h('div', { class: 'figures-grid' }, lb.figures.map((f) => figureEl(f, { compact: true })))));
-  }
-
-  // 2b — Math: formula sheet + exercise security
-  if (lb.math?.formulas?.length) {
-    root.append(h('section', null,
-      h('div', { class: 'section-title' }, 'Formulas'),
-      symbolCard(lb, { h, rich }),
-      h('div', { class: 'card' }, lb.math.formulas.map((f, k) => h('div', { class: 'formula' },
-        h('div', { class: 'small muted' }, f.name),
-        tex(f.latex, true),
-        formulaDrawings(figs, k),
-        f.explain ? h('div', { class: 'small faint' }, rich(f.explain)) : null)))));
-  }
-  if (needsSecure(lb)) {
-    root.append(h('section', null,
-      h('div', { class: 'section-title' }, 'Exercises'),
-      h('a', { class: `card link ${p.mathSecure ? '' : 'hero'}`, href: `#/play/${id}/drill` },
-        h('div', { class: 'row' },
-          h('div', { class: 'emoji' }, p.mathSecure ? icon('check') : icon('pen')),
-          h('div', { class: 'grow' },
-            h('h3', null, p.mathSecure ? 'Secure ✓' : 'Get secure'),
-            h('div', { class: 'small muted' }, p.mathSecure
-              ? `You solved 3 in a row. Keep it fresh — unlimited new exercises (${lb.math.templates.length} types).`
-              : `Solve 3 fresh exercises in a row correctly (first try, no hint). Needed to complete this block. ${lb.math.templates.length} exercise types, unlimited numbers.`)),
-          h('span', { class: 'faint' }, icon('next', 18))))));
-  }
-
-  // 2c — Maths exercises: solve it step by step, with your hands
+  /* ---- practice and exam ---- */
   const games = gamesFor(lb);
   const tile = (g) => h('a', { class: 'tile', href: `#/play/${id}/${g.id}` },
     h('span', { class: 'ti' }, icon(g.icon)),
     h('span', { class: 'tn' }, g.name),
     h('span', { class: 'td' }, g.blurb),
-    h('span', { class: 'td faint' }, `${p.plays[g.id] ? `played ${p.plays[g.id]}× · best ${Math.round((p.best[g.id] || 0) * 100)}%` : `~${g.minutes || 2} min`}`));
-  const maths = games.filter((g) => g.hands);
-  if (maths.length) root.append(h('section', null, h('div', { class: 'section-title' }, 'Hands-on exercises'), h('div', { class: 'grid' }, maths.map(tile))));
-
-  // 3 — Minigames (whatever plugins have enough data for this block)
-  root.append(h('section', null,
-    h('div', { class: 'section-title' }, 'Minigames'),
-    h('div', { class: 'grid' }, games.filter((g) => !g.hands).map(tile))));
-
-  // 4 — Exam
+    h('span', { class: 'td' }, p.plays[g.id] ? `Played ${p.plays[g.id]}×, best ${Math.round((p.best[g.id] || 0) * 100)}%` : `About ${g.minutes || 2} min`));
+  const hands = games.filter((g) => g.hands), rest = games.filter((g) => !g.hands && g.id !== 'drill');
+  const trainer = needsSecure(lb) ? h('a', { class: 'card link', href: `#/play/${id}/drill` },
+    h('div', { class: 'row' },
+      h('div', { class: 'emoji' }, icon(p.mathSecure ? 'check' : 'pen')),
+      h('div', { class: 'grow' }, h('h3', null, 'Exercise trainer'),
+        h('div', { class: 'small muted' }, p.mathSecure ? 'Secure: you solved 3 in a row. New numbers every time.'
+          : 'Solve 3 in a row, first try and without a hint. The block needs this to be complete.')),
+      h('span', { class: 'faint' }, icon('next', 18)))) : null;
   const unlocked = p.storyDone;
-  root.append(h('section', null,
-    h('div', { class: 'section-title' }, 'Exam'),
+  const examText = !unlocked ? 'Finish the story to unlock it.'
+    : p.examPassed ? `Passed, best ${Math.round(p.examBest * 100)}%${done ? '' : '. Now the exercise trainer'}`
+      : p.examAttempts ? `Best ${Math.round(p.examBest * 100)}%, ${pass}% to pass` : `Covers this whole block. ${pass}% to pass.`;
+  root.append(h('section', { class: 'folds' },
+    h('div', { class: 'section-title' }, 'Practice and exam'),
+    fold('Practice', `${games.length} game${games.length === 1 ? '' : 's'} and exercises`, () => h('div', { class: 'stack' },
+      trainer,
+      hands.length ? [h('div', { class: 'section-title' }, 'Hands-on exercises'), h('div', { class: 'grid' }, hands.map(tile))] : null,
+      rest.length ? [h('div', { class: 'section-title' }, 'Games'), h('div', { class: 'grid' }, rest.map(tile))] : null)),
     h(unlocked ? 'a' : 'div', { class: `card ${unlocked ? 'link' : 'locked'}`, href: unlocked ? `#/exam/lb/${id}` : null },
       h('div', { class: 'row' },
-        h('div', { class: 'emoji' }, p.examPassed ? icon('award') : unlocked ? icon('exam') : icon('lock')),
-        h('div', { class: 'grow' },
-          h('h3', null, 'Block exam'),
-          h('div', { class: 'small muted' }, !unlocked ? 'Finish the story to unlock.'
-            : p.examAttempts ? `Best ${Math.round(p.examBest * 100)}% · ${p.examPassed ? 'passed ✓' : '80% to pass'}${p.examPassed && needsSecure(lb) && !p.mathSecure ? ' · now get secure in the exercise trainer' : ''}` : 'Covers this whole block. 80% to pass.'))))));
+        h('div', { class: 'emoji' }, icon(p.examPassed ? 'award' : unlocked ? 'exam' : 'lock')),
+        h('div', { class: 'grow' }, h('h3', null, 'Block exam'), h('div', { class: 'small muted' }, examText)),
+        unlocked ? h('span', { class: 'faint' }, icon('next', 18)) : null))));
 
-  // 5 — Sources this block draws on
   const all = topicSources(topic);
   const refs = blockSources(lb).map((r) => ({ src: all[r.source] || all[0], location: r.location })).filter((r) => r.src);
-  root.append(h('section', null, h('div', { class: 'section-title' }, refs.length > 1 ? `Sources (${refs.length})` : 'Source'), sourceList(topic, refs)));
+  if (refs.length) {
+    root.append(h('section', { class: 'folds' }, fold(refs.length > 1 ? 'Sources' : 'Source', refs.length > 1 ? `${refs.length} in all` : null, () => sourceList(topic, refs))));
+  }
 }

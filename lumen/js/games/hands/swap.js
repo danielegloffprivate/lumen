@@ -1,6 +1,7 @@
 // Upgrade the text: tap a weak spot, choose from three versions, and the text changes before your eyes.
-import { exercise, h, rich, shuffle, markOption } from './kit.js';
-import { langOf, piece, plainPiece, tappable, wipe, showNote, tick } from './spot.js';
+import { exercise, h, rich, shuffle, markOption, bring, langOf, wayOut } from './kit.js';
+import { icon } from '../../core/icons.js';
+import { piece, plainPiece, tappable, wipe, tick } from './spot.js';
 
 export default exercise({
   id: 'swap', name: 'Upgrade the text', icon: 'pen', blurb: 'Swap the weak spots for strong ones',
@@ -8,7 +9,7 @@ export default exercise({
   play(stage, t, ctx) {
     const lang = langOf(ctx), spots = [], TINT = 'oklch(.82 .14 80 / .16)';
     let open = null;
-    const text = h('div', { class: 'card', lang, style: { fontSize: '1.05rem', lineHeight: 2.1, whiteSpace: 'pre-line', overflowWrap: 'break-word', hyphens: 'auto', hyphenateLimitChars: '14 5 5' } }, t.parts.map((p) => {
+    const text = h('div', { class: 'card', lang, style: { fontSize: 'var(--t-m)', lineHeight: 2.1, whiteSpace: 'pre-line', overflowWrap: 'break-word', hyphens: 'auto', hyphenateLimitChars: '14 5 5' } }, t.parts.map((p) => {
       if (typeof p === 'string') return rich(p);
       const s = { ...p, now: 1, tried: new Set(), order: shuffle([0, 1, 2]), done: false };
       s.el = piece(spots.push(s) - 1, rich(p.o[1]), { background: TINT, padding: '.2em .15em', textDecoration: 'underline dotted 2px var(--accent)', textUnderlineOffset: '.3em', transition: 'background-color .2s' }, { 'aria-pressed': 'false' });
@@ -27,14 +28,14 @@ export default exercise({
         if (s.tried.has(i)) b.classList.add('wrong');
         return b;
       }));
-      below.replaceChildren(list, h('button', { class: 'btn ghost block', onclick: () => { ctx.slip(); settle(s); } }, 'Show me the best version'));
-      below.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      below.replaceChildren(list, wayOut('Show me the best version', () => { ctx.slip(); settle(s); }));
+      bring(below);
     }
     function choose(s, i, b, list) {
-      if (i === 1) { ctx.say(null, 'This is what the text says now. It can be better.'); return showNote(stage); }
+      if (i === 1) return ctx.say(null, 'This is what the text says now. It can be better.');
       markOption(list, b, i === 0);
       if (i === 0) return settle(s);
-      s.tried.add(i); ctx.slip(s.why); showNote(stage);
+      s.tried.add(i); ctx.slip('', { lesson: s.why });
     }
     function settle(s) {
       s.done = true; open = null; plainPiece(s.el);
@@ -42,10 +43,10 @@ export default exercise({
       const words = h('span', { class: 'fade-in' }, rich(s.o[0]));
       s.el.replaceChildren(words); wipe(s.el, 'oklch(.78 .11 150 / .22)')(); s.el.after(tick('improved'));
       below.replaceChildren();
-      if (left()) { say(); ctx.say(true, s.why); return showNote(stage); }
+      if (left()) { say(); return ctx.say(true, '', { lesson: s.why }); }
       ask.textContent = 'The finished text';
       below.append(h('div', { class: 'card' }, h('div', { class: 'small muted' }, 'What you changed'), h('div', { lang, style: { overflowWrap: 'break-word', hyphens: 'auto' } }, spots.map((x) => h('div', { style: { marginTop: '.7rem' } },
-        h('span', { class: 'muted', style: { textDecoration: 'line-through' } }, rich(x.o[1].trim())), h('span', { class: 'muted', 'aria-label': 'becomes' }, ' → '), h('strong', null, rich(x.o[0].trim())), h('div', { class: 'small muted' }, rich(x.why)))))));
+        h('span', { class: 'muted', style: { textDecoration: 'line-through' } }, rich(x.o[1].trim())), h('span', { class: 'muted swap-to', role: 'img', 'aria-label': 'becomes' }, icon('next', 16)), h('strong', null, rich(x.o[0].trim())), h('div', { class: 'small muted' }, rich(x.why)))))));
       ctx.done(true, t.end);
     }
     tappable(text, (n) => { if (spots[n] !== open) pick(n); });

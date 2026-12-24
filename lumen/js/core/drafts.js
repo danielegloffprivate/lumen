@@ -12,5 +12,5 @@ export async function loadDraft(key, { sameDay = false } = {}) {
 }
 export const clearDraft = (key) => db.del('kv', `draft:${key}`);
 /** { key, at, value } of every draft whose key starts with `prefix`, newest first. */
-export const listDrafts = async (prefix = '') => (await db.all('kv')).filter((r) => String(r.key).startsWith(`draft:${prefix}`))
+export const listDrafts = async (prefix = '') => (await db.prefix('kv', `draft:${prefix}`))
   .map((r) => ({ key: r.key.slice(6), at: r.at, value: r.value })).sort((a, b) => b.at - a.at);

@@ -1,15 +1,21 @@
-// The sidebar: slides in from the left, closes on a tap outside, Escape, a swipe left, or when you go somewhere.
+// The sidebar: slides in from the left, closes on a tap outside, Escape, "back", a swipe left, or when you go somewhere.
 import { h } from './ui.js';
 import { icon } from './icons.js';
 import { openCalculator } from './calculator.js';
+import { openLayer } from './layers.js';
 
-const ITEMS = [
+// path, icon, label, the screens it stands for (first part of the address). Matura topics and blocks belong to "Matura".
+const MAIN = [
   ['/', 'home', 'Home', ['']],
-  ['/profile', 'profile', 'Profile', ['profile', 'settings', 'sync']],
-  ['/matura', 'matura', 'Matura', ['matura', 'subject', 'plan', 'stats']],
-  ['/knowledge', 'knowledge', 'More knowledge', ['knowledge', 'topic', 'lb']],
+  ['/matura', 'matura', 'Matura', ['matura', 'subject', 'stats', 'topic', 'lb']],
+  ['/knowledge', 'knowledge', 'More knowledge', ['knowledge']],
+  ['/profile', 'profile', 'Profile', ['profile', 'sync']],
 ];
-let bar, scrim, opener = null;
+const QUICK = [
+  ['/plan', 'calendar', 'Study plan', ['plan']],
+  ['/settings', 'sliders', 'Settings', ['settings']],
+];
+let bar, scrim, opener = null, release = null;
 
 const isOpen = () => document.body.classList.contains('menu-open');
 function set(open) {
@@ -18,25 +24,36 @@ function set(open) {
   bar.inert = !open;
   document.getElementById('app').inert = open;
   document.querySelectorAll('[data-menu]').forEach((b) => b.setAttribute('aria-expanded', String(open)));
-  if (open) { opener = document.activeElement; bar.querySelector('.active, a')?.focus({ preventScroll: true }); } else opener?.focus?.({ preventScroll: true });
+  if (open) {
+    opener = document.activeElement;
+    release = openLayer(() => set(false));
+    bar.querySelector('.active, a')?.focus({ preventScroll: true });
+  } else {
+    release?.(); release = null;
+    if (opener?.isConnected) opener.focus({ preventScroll: true });
+  }
 }
 
-/** Marks the current section. */
-export function markSection(base) {
+/** Marks the current section. knowledge = a topic or block that does not belong to the Matura. */
+export function markSection(base, { knowledge = false } = {}) {
+  const here = knowledge ? 'knowledge' : base;
   bar?.querySelectorAll('nav a').forEach((a) => {
-    const on = a.dataset.bases.split(',').includes(base);
+    const on = a.dataset.bases.split(',').includes(here);
     a.classList.toggle('active', on);
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
 }
+
+const link = ([path, ic, label, bases]) =>
+  h('a', { href: `#${path}`, 'data-top': '', 'data-bases': bases.join(','), onclick: () => set(false) }, icon(ic), h('span', null, label));
 
 export function setupSidebar() {
   scrim = h('div', { class: 'scrim', onclick: () => set(false) });
   bar = h('aside', { id: 'sidebar', 'aria-label': 'Menu' },
     h('div', { class: 'row spread side-head' }, h('span', { class: 'wordmark' }, 'Lumen'),
       h('button', { class: 'iconbtn', 'aria-label': 'Close menu', onclick: () => set(false) }, icon('close', 20))),
-    h('nav', { 'aria-label': 'Main' }, ITEMS.map(([path, ic, label, bases]) =>
-      h('a', { href: `#${path}`, 'data-bases': bases.join(','), onclick: () => set(false) }, icon(ic), h('span', null, label))),
+    h('nav', { 'aria-label': 'Main' }, MAIN.map(link)),
+    h('nav', { 'aria-label': 'Quick links', class: 'side-quick' }, QUICK.map(link),
       h('button', { onclick: () => { set(false); openCalculator(); } }, icon('calculator'), h('span', null, 'Calculator'))));
   bar.inert = true;
   document.body.append(scrim, bar);
@@ -49,7 +66,8 @@ export function setupSidebar() {
   let from = null;
   document.addEventListener('touchstart', (e) => {
     const t = e.touches[0];
-    const busy = document.body.classList.contains('immersive') || e.target.closest?.('.seg, .math-display, .math-preview, input, textarea, select, .lightbox, dialog');
+    const busy = document.body.classList.contains('immersive')
+      || e.target.closest?.('.seg, .math-display, .math-preview, .calc, input, textarea, select, .lightbox, dialog');
     from = e.touches.length === 1 && (isOpen() || (!busy && t.clientX > 24)) ? { x: t.clientX, y: t.clientY } : null;
   }, { passive: true });
   document.addEventListener('touchend', (e) => {

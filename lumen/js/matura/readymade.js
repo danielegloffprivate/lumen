@@ -7,13 +7,16 @@
 //   themselves don't (they are rebuilt from the app's files on each device, see isSynced in db.js).
 // • Updates: when a pack's hash changes in a new app version, it is imported again under the same ids, so your
 //   progress carries over.
-// • One queue: imports run one at a time, and each one re-checks the database first.
+// • One queue (run): a few packs at a time are fetched together and saved in one go. The first pack of every subject
+//   comes first, in learning order, so the first story can open while the rest loads in the background.
 // • The pack files aren't part of the offline download: offline, imports wait and retry when you're online.
 import { db } from '../core/db.js';
 import { packToTopic } from '../core/schema.js';
 import { carryMemory } from '../core/memory.js';
 import { getTopics, getAiSources, aiOn, deleteTopic } from '../core/store.js';
-import { invalidateSnapshot } from './model.js';
+import { invalidateSnapshot, loadMatura, subjectState } from './model.js';
+import { orderBlocks } from './course.js';
+import { moveScenes } from './recut.js';
 import { notice } from '../core/ui.js';
 
 export const rmTopicId = (optionId, lzId) => `rm-${optionId}-${lzId}`;
@@ -30,8 +33,11 @@ export const readyIndex = () => (indexP ||= fetch('js/data/found-index.json').th
 /** Lernziel ids of this subject that have a ready-made pack. */
 export async function readyFor(subject) { return new Set(Object.keys((await readyIndex())[subject.optionId] || {})); }
 
-// Progress per subject, for the screen: { total, done, offline } while a run is going.
+// Progress for the screen while packs are loading: per subject { total, done, offline }, and one for everything.
 const state = new Map();
+let overall = { total: 0, done: 0, failed: 0, running: false, offline: false };
+/** Everything that is loading right now, over all subjects: { total, done, failed, running, offline } in packs. */
+export const readyProgress = () => overall;
 const listeners = new Set();
 export const onReady = (fn) => { listeners.add(fn); return () => listeners.delete(fn); };
 export const readyState = (slot) => state.get(slot) || null;
@@ -42,7 +48,11 @@ const emit = () => listeners.forEach((fn) => { try { fn(); } catch { /* ignore *
 const courseFiles = new Map();
 export function courseFile(option) {
   if (!courseFiles.has(option)) {
-    courseFiles.set(option, fetch(`js/data/course/${option}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => { courseFiles.delete(option); return null; }));
+    const load = async () => { // only options with packs have a course file
+      const r = option in (await readyIndex()) ? await fetch(`js/data/course/${option}.json`) : null;
+      return r?.ok ? r.json() : null;
+    };
+    courseFiles.set(option, load().catch(() => { courseFiles.delete(option); return null; }));
   }
   return courseFiles.get(option);
 }
@@ -55,6 +65,7 @@ export function courseFile(option) {
  */
 export async function readyCourses() {
   const topics = (await db.all('topics')).filter((t) => String(t.id).startsWith('rm-') && t.found?.option);
+  const byId = new Map(topics.map((t) => [t.id, t]));
   const out = {};
   for (const t of topics) {
     const c = await courseFile(t.found.option);
@@ -64,7 +75,7 @@ export async function readyCourses() {
     const course = out[slot] ||= { opening: c.opening || '', blocks: {} };
     const ids = (t.groups || []).flatMap((g) => g.blockIds || []);
     const lastOf = (lzId) => {
-      const pt = topics.find((x) => x.id === rmTopicId(t.found.option, lzId));
+      const pt = byId.get(rmTopicId(t.found.option, lzId));
       return pt ? (pt.groups || []).flatMap((g) => g.blockIds || []).at(-1) : null;
     };
     ids.forEach((id, i) => {
@@ -79,11 +90,22 @@ export async function readyCourses() {
   return out;
 }
 
-async function importOne(subject, lz, hash) {
-  const tid = rmTopicId(subject.optionId, lz.id);
-  const r = await fetch(`js/data/found/${subject.optionId}/${lz.id}.json${hash ? `?v=${hash}` : ''}`);
+/** A pack file: from the offline cache, else from the server (and then kept for offline use, so it is fetched only once). */
+async function packFile(option, lzId, hash) {
+  const url = packUrl(option, lzId, hash);
+  const cache = hash && 'caches' in globalThis ? await caches.open(PACK_CACHE).catch(() => null) : null;
+  const hit = await cache?.match(url).catch(() => null);
+  if (hit) return hit.json();
+  const r = await fetch(url);
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  const { topic, blocks } = packToTopic(await r.json());
+  if (cache) cache.put(url, r.clone()).catch(() => {}); // no room left: it still works, just not offline
+  return r.json();
+}
+
+/** Fetch a pack and turn it into a topic and blocks with their fixed ids. Nothing is saved yet. */
+async function buildPack(subject, lz, hash) {
+  const tid = rmTopicId(subject.optionId, lz.id);
+  const { topic, blocks } = packToTopic(await packFile(subject.optionId, lz.id, hash));
   const old = await db.get('topics', tid);
   const ids = new Map(blocks.map((b, i) => [b.id, `${tid}-${i + 1}`]));
   const gids = new Map(topic.groups.map((g, i) => [g.id, `${tid}-g${i + 1}`]));
@@ -110,57 +132,120 @@ async function importOne(subject, lz, hash) {
     found: { slot: subject.slot, lz: lz.id, option: subject.optionId, at: Date.now(), why: [], via: 'bundled', hash },
   });
   topic.sources.forEach((x) => { if (x.url) x.kind = 'url'; });
-  const keep = new Set(blocks.map((b) => b.id));
-  const before = await db.byIndex('blocks', 'topicId', tid);
-  // Before the old wording is overwritten: what you remember of each question moves to its new wording.
-  for (const b of before) await carryMemory(b, blocks.find((x) => x.id === b.id));
-  const gone = before.map((b) => b.id).filter((id) => !keep.has(id));
-  if (gone.length) await db.delMany('blocks', gone);
-  await db.putMany('blocks', blocks);
-  await db.put('topics', topic);
-  return topic;
+  return { topic, blocks, had: !!old };
 }
 
-let queue = Promise.resolve();
 /**
- * Make sure these Lernziele of a subject have their ready-made pack, in its current version.
- * Runs after any earlier call (one queue). Returns { added, updated, failed, offline }.
+ * Save built packs in one step: few writes, so the screens don't re-read their blocks after each pack, and an update
+ * never leaves new scenes with an old place in the story.
  */
-export function ensureReady(subject, lernziele) {
-  const run = queue.then(async () => {
-    const packs = (await readyIndex())[subject.optionId] || {};
-    const todo = [];
-    for (const lz of lernziele) {
-      if (!(lz.id in packs)) continue;
-      const t = await db.get('topics', rmTopicId(subject.optionId, lz.id));
-      if (!t || (packs[lz.id] && t.found?.hash !== packs[lz.id])) todo.push([lz, !!t]);
-    }
-    const res = { added: 0, updated: 0, failed: 0, offline: false };
-    if (!todo.length) return res;
-    const st = { total: todo.length, done: 0, offline: false };
-    state.set(subject.slot, st); emit();
-    for (const [lz, had] of todo) {
-      try {
-        await importOne(subject, lz, packs[lz.id]);
-        res[had ? 'updated' : 'added']++;
-      } catch (e) {
-        res.failed++;
-        if (!navigator.onLine || e instanceof TypeError) res.offline = st.offline = true;
-        console.warn('ready-made pack', lz.id, e);
+async function savePacks(packs) {
+  const rows = await Promise.all(packs.filter((p) => p.had).map((p) => db.byIndex('blocks', 'topicId', p.topic.id)));
+  const before = new Map(rows.flat().map((b) => [b.id, b]));
+  await db.atomic(['blocks', 'topics', 'progress', 'kv'], async (t) => {
+    const pairs = [];
+    for (const { topic, blocks } of packs) {
+      for (const after of blocks) {
+        if (before.has(after.id)) pairs.push({ before: before.get(after.id), after });
+        t.put('blocks', after);
       }
-      st.done++; emit();
+      const keep = new Set(blocks.map((b) => b.id));
+      for (const b of before.values()) if (b.topicId === topic.id && !keep.has(b.id)) t.del('blocks', b.id);
+      t.put('topics', topic);
     }
-    invalidateSnapshot();
-    if (res.offline) {
-      st.done = st.total; // stop the spinner; the online listener retries
-    } else state.delete(subject.slot);
-    emit();
-    return res;
+    // What you remember of each question moves to its new wording, your place in a story to its new scenes.
+    for (const { before: old, after } of pairs) await carryMemory(old, after, t);
+    await moveScenes(t, pairs);
   });
-  queue = run.catch(() => {});
-  return run;
 }
-export const clearReadyState = (slot) => { if (state.delete(slot)) emit(); };
+
+/* ---- The queue ---- */
+const AT_ONCE = 6;
+let waiting = []; // jobs: { tid, subject, lz, hash, res, done }
+let active = null; // the promise of the run that is going
+const isOffline = (e) => !navigator.onLine || e instanceof TypeError; // fetch rejects with a TypeError without a connection
+
+function count(job, patch) {
+  const st = state.get(job.subject.slot);
+  if (st) st.done++;
+  if (st && st.done >= st.total && !st.offline) state.delete(job.subject.slot);
+  overall = { ...overall, done: overall.done + 1, ...patch };
+  job.finish();
+}
+
+async function run() {
+  let first = true, lost = 0;
+  while (waiting.length) {
+    const batch = waiting.splice(0, first ? 2 : AT_ONCE); // two to begin with: the first story opens sooner
+    first = false;
+    const built = await Promise.allSettled(batch.map(async (job) => {
+      const t = await db.get('topics', job.tid); // an earlier job may have brought it already
+      return t && t.found?.hash === job.hash ? null : buildPack(job.subject, job.lz, job.hash);
+    }));
+    const packs = built.map((r) => (r.status === 'fulfilled' ? r.value : null));
+    let problem = null;
+    try { if (packs.some(Boolean)) await savePacks(packs.filter(Boolean)); } catch (e) { problem = e; }
+    batch.forEach((job, i) => {
+      const error = built[i].status === 'rejected' ? built[i].reason : packs[i] ? problem : null;
+      if (!error) { if (packs[i]) job.res[packs[i].had ? 'updated' : 'added']++; lost = 0; return count(job); }
+      console.warn('ready-made pack', job.lz.id, error);
+      job.res.failed++;
+      const off = isOffline(error);
+      if (off) { lost++; job.res.offline = true; const st = state.get(job.subject.slot); if (st) st.offline = true; }
+      return count(job, { failed: overall.failed + 1, offline: overall.offline || off });
+    });
+    if (lost >= AT_ONCE) { // no connection: don't try the other hundreds; retryOffline() goes on later
+      for (const job of waiting.splice(0)) {
+        const st = state.get(job.subject.slot);
+        if (st) st.offline = true;
+        job.res.failed++; job.res.offline = true;
+        count(job, { failed: overall.failed + 1, offline: true });
+      }
+    }
+    emit();
+  }
+}
+
+/** Put jobs into the queue (soon: before the others). Resolves when all of them are through. */
+function enqueue(jobs, { soon = false } = {}) {
+  if (!jobs.length) return Promise.resolve();
+  const all = jobs.map((job) => new Promise((resolve) => { job.finish = resolve; }));
+  for (const { subject } of jobs) {
+    const st = state.get(subject.slot);
+    if (!st || st.offline) state.set(subject.slot, { total: 1, done: 0, offline: false }); else st.total++;
+  }
+  overall = overall.running ? { ...overall, total: overall.total + jobs.length } : { total: jobs.length, done: 0, failed: 0, running: true, offline: false };
+  waiting = soon ? [...jobs, ...waiting] : [...waiting, ...jobs];
+  emit();
+  active ||= run().finally(() => { active = null; overall = { ...overall, running: false }; emit(); });
+  return Promise.all(all);
+}
+
+const result = () => ({ added: 0, updated: 0, failed: 0, offline: false });
+/** The packs of these Lernziele that are missing or outdated on this device, as jobs. */
+async function missing(subject, lernziele, res) {
+  const packs = (await readyIndex())[subject.optionId] || {};
+  const have = await Promise.all(lernziele.map((lz) => (lz.id in packs ? db.get('topics', rmTopicId(subject.optionId, lz.id)) : null)));
+  return lernziele.filter((lz, i) => lz.id in packs && (!have[i] || (packs[lz.id] && have[i].found?.hash !== packs[lz.id])))
+    .map((lz) => ({ tid: rmTopicId(subject.optionId, lz.id), subject, lz, hash: packs[lz.id], res }));
+}
+
+/**
+ * Make sure these Lernziele of a subject have their ready-made pack, in its current version. They come before
+ * whatever else is loading. Returns { added, updated, failed, offline }.
+ */
+export async function ensureReady(subject, lernziele) {
+  const res = result();
+  await enqueue(await missing(subject, lernziele, res), { soon: true });
+  return res;
+}
+
+/** Lernziele in learning order (the shipped course map), so what loads first can also be played first. */
+async function inLearningOrder(subject, lernziele) {
+  const map = (await courseFile(subject.optionId))?.lz || {};
+  const entries = lernziele.map((lz, i) => ({ id: lz.id, topicId: lz.id, order: i, lz }));
+  return orderBlocks(entries, [], { blocks: map }).map((e) => e.lz);
+}
 
 /** Lernziele of a subject whose ready-made pack should be there: switched on and not covered by your own material. */
 export function wantedLernziele(subject, st, cfg) {
@@ -184,7 +269,7 @@ export async function migrateReadyMade(subjects) {
     const subject = bySlot.get(t.found.slot);
     const tid = subject && rmTopicId(subject.optionId, t.found.lz);
     try {
-      if (subject && !(await db.get('topics', tid))) await importOne(subject, { id: t.found.lz }, ((await readyIndex())[subject.optionId] || {})[t.found.lz] || '');
+      if (subject && !(await db.get('topics', tid))) await savePacks([await buildPack(subject, { id: t.found.lz }, ((await readyIndex())[subject.optionId] || {})[t.found.lz] || '')]);
       if (subject) {
         const oldBlocks = (await db.byIndex('blocks', 'topicId', t.id)).sort((a, b) => a.order - b.order);
         const newBlocks = (await db.byIndex('blocks', 'topicId', tid)).sort((a, b) => a.order - b.order);
@@ -206,27 +291,38 @@ export async function migrateReadyMade(subjects) {
   return old.length;
 }
 
-/** All subjects: migrate old copies, then bring in / update every pack that is switched on. */
-let running = null;
-export function ensureAllReady() {
-  if (running) return running;
-  running = (async () => {
-    const { loadMatura, subjectState } = await import('./model.js');
+/**
+ * All subjects: migrate old copies, then bring in / update every pack that is switched on. First the first pack of each
+ * subject, then subject by subject. Calling it again while it loads adds what is new (a subject just switched on).
+ * To open the first story early, listen with onReady and look for the first block. Returns { added, updated, failed, offline }.
+ */
+export async function ensureAllReady() {
+  const res = result();
+  try {
     const { config, subjects } = await loadMatura();
-    if (!config.configured) return;
+    if (!config.configured) return res;
     await migrateReadyMade(subjects);
     const cfg = await getAiSources();
-    for (const subject of subjects) {
-      if (!cfg[subject.slot]) continue;
-      const st = await subjectState(subject);
-      const want = wantedLernziele(subject, st, cfg);
-      if (want.length) await ensureReady(subject, want);
-    }
-  })().catch((e) => notice(`Ready-made blocks: ${e.message}`)).finally(() => { running = null; });
-  return running;
+    const queued = new Set(waiting.map((j) => j.tid));
+    const lists = await Promise.all(subjects.filter((s) => cfg[s.slot]).map(async (subject) => {
+      const want = wantedLernziele(subject, await subjectState(subject), cfg);
+      const jobs = await missing(subject, want, res);
+      if (!jobs.length) return [];
+      const byId = new Map(jobs.map((j) => [j.lz.id, j]));
+      return (await inLearningOrder(subject, want)).map((lz) => byId.get(lz.id)).filter((j) => j && !queued.has(j.tid));
+    }));
+    const some = lists.filter((l) => l.length);
+    await enqueue([...some.map((l) => l[0]), ...some.flatMap((l) => l.slice(1))]);
+    await active; // also what an earlier call brought in
+  } catch (e) { notice(`The ready-made blocks could not be loaded. Lumen tries again next time. (${e.message})`); }
+  return res;
 }
-// Offline earlier? Retry as soon as the connection is back.
-window.addEventListener('online', () => { state.clear(); emit(); ensureAllReady(); storeAllPacks(); });
+/** Back online (app.js): forget the failed tries, then call ensureAllReady() again. */
+export function retryOffline() {
+  for (const [slot, st] of state) if (st.offline) state.delete(slot);
+  overall = { ...overall, offline: false };
+  emit();
+}
 
 // ---- Everything on the device ----
 // Every ready-made pack (all subjects, switched on or not) is kept in its own cache, PACK_CACHE, so you
@@ -240,35 +336,55 @@ let storeInfo = { total: 0, stored: 0, running: false };
 export const packStore = () => storeInfo;
 export const onPackStore = (fn) => { storeListeners.add(fn); return () => storeListeners.delete(fn); };
 const storeEmit = (patch) => { storeInfo = { ...storeInfo, ...patch }; storeListeners.forEach((fn) => { try { fn(storeInfo); } catch { /* ignore */ } }); };
+const STORE_AT_ONCE = 2; // gently: the learner's own taps come first
+const net = () => navigator.connection || {}; // iPhones don't tell
+const savesData = () => !!net().saveData || /2g/.test(net().effectiveType || '');
 
-export function storeAllPacks() {
-  if (storeRun || !('caches' in window)) return storeRun;
+/** Every pack with its address, the chosen subjects first: [{ url, mine }]. */
+async function packList() {
+  const { config, subjects } = await loadMatura();
+  const chosen = new Set(config.configured ? subjects.map((s) => s.optionId) : []);
+  return Object.entries(await readyIndex())
+    .flatMap(([o, lzs]) => Object.entries(lzs).map(([lz, hash]) => ({ url: packUrl(o, lz, hash), mine: chosen.has(o) })))
+    .sort((a, b) => b.mine - a.mine);
+}
+
+/**
+ * Keep the packs of all subjects on the device. On a connection that saves data or is very slow only those of the
+ * chosen subjects, unless `force` (the button in Settings).
+ */
+export function storeAllPacks({ force = false } = {}) {
+  if (storeRun || !('caches' in globalThis)) return storeRun;
   storeRun = (async () => {
     // Ask the browser not to clear Lumen's storage when space runs low (IndexedDB + caches).
     try { await navigator.storage?.persist?.(); } catch { /* ignore */ }
-    const idx = await readyIndex();
-    const want = new Map();
-    for (const [o, lzs] of Object.entries(idx)) for (const [lz, hash] of Object.entries(lzs)) want.set(packUrl(o, lz, hash), true);
-    if (!want.size) return;
+    const list = await packList();
+    if (!list.length) return;
+    const urls = new Set(list.map((p) => p.url));
     const cache = await caches.open(PACK_CACHE);
     const have = new Set((await cache.keys()).map((r) => r.url));
-    for (const url of have) if (!want.has(url)) await cache.delete(url); // outdated versions
-    const missing = [...want.keys()].filter((u) => !have.has(u));
-    storeEmit({ total: want.size, stored: want.size - missing.length, running: missing.length > 0 });
+    for (const url of have) if (!urls.has(url)) await cache.delete(url); // outdated versions
+    const todo = list.filter((p) => !have.has(p.url) && (force || p.mine || !savesData())).map((p) => p.url);
+    storeEmit({ total: list.length, stored: list.length - list.filter((p) => !have.has(p.url)).length, running: todo.length > 0 });
     let failed = 0;
     const next = async () => {
-      for (let url; (url = missing.shift());) {
+      for (let url; (url = todo.shift());) {
+        await active; // first the blocks somebody is waiting for
         try {
-          const r = await fetch(url, { cache: 'no-store' });
-          if (!r.ok) throw new Error(r.status);
-          await cache.put(url, r);
+          if (!await cache.match(url)) {
+            const r = await fetch(url, { cache: 'no-store' });
+            if (!r.ok) throw new Error(r.status);
+            await cache.put(url, r);
+          }
           storeEmit({ stored: storeInfo.stored + 1 });
-        } catch { failed++; }
+        } catch {
+          failed++;
+          if (!navigator.onLine) { failed += todo.length; todo.length = 0; }
+        }
       }
     };
-    await Promise.all(Array.from({ length: 6 }, next));
+    await Promise.all(Array.from({ length: STORE_AT_ONCE }, next));
     storeEmit({ running: false, failed });
   })().catch(() => storeEmit({ running: false })).finally(() => { storeRun = null; });
   return storeRun;
 }
-

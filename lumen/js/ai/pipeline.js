@@ -59,7 +59,7 @@ async function attachFigures(lb, sources, signal) {
 export async function buildTopic(sources, { granularity, focus, subject = null, maxBlocks = MAX_BLOCKS, signal, onStep = () => {}, onProgress = () => {} }) {
   if (!sources.length) throw new Error('Add at least one source.');
   const bytes = sources.reduce((n, s) => n + (s.pdfBase64?.length || 0) + (s.text?.length || 0) + (s.kind === 'image' ? Math.min(s.blob.size, 4e6) : 0), 0);
-  if (bytes > MAX_REQUEST_BYTES) throw new Error('Together these sources are too large for one topic (over ~30 MB). Split them into two topics.');
+  if (bytes > MAX_REQUEST_BYTES) throw new Error('Together these sources are larger than 30 MB. Make two topics from them.');
   const docs = await documentBlocks(sources);
   const hasVisuals = sources.some((s) => s.kind === 'pdf' || s.kind === 'image' || s.pdfBase64);
   const allMedia = [];
@@ -82,7 +82,7 @@ export async function buildTopic(sources, { granularity, focus, subject = null, 
   const plan = [];
   for (const g of outline.groups || []) for (const b of g.blocks || []) if (plan.length < Math.min(maxBlocks, MAX_BLOCKS)) plan.push({ group: g, block: b });
   if (!plan.length) throw new Error('Claude could not find anything to learn in this material.');
-  onStep(`Planned ${plan.length} learning blocks in ${outline.groups.length} group(s): “${outline.title}”.`);
+  onStep(`Planned ${plan.length} blocks: “${outline.title}”.`);
   onProgress(0.1);
 
   const topicId = uid();
@@ -112,19 +112,19 @@ export async function buildTopic(sources, { granularity, focus, subject = null, 
           lb.lernziele = lb.lernziele.filter((x) => known.has(x));
         } else lb.lernziele = [];
         if (hasVisuals && lb._figureRequests?.length) {
-          onStep(`  ↳ cutting out ${Math.min(lb._figureRequests.length, MAX_FIGURES_PER_BLOCK)} figure(s) for “${lb.title}”…`);
+          onStep(`  ↳ Cutting out pictures for “${lb.title}”…`);
           allMedia.push(...await attachFigures(lb, sources, signal));
         }
         delete lb._figureRequests;
         if (isMathBlock(lb)) {
-          onStep(`  ↳ checking every calculation in “${lb.title}”…`);
+          onStep(`  ↳ Checking every calculation in “${lb.title}”…`);
           try {
             const { fixed } = await verifyBlock(lb, { signal });
-            if (fixed) onStep(`  ↳ corrected ${fixed} item${fixed > 1 ? 's' : ''} in “${lb.title}”`);
-          } catch (e) { if (signal?.aborted) throw e; onStep(`  ↳ calculation check skipped (${e.message})`); }
+            if (fixed) onStep(`  ↳ Corrected ${fixed} ${fixed > 1 ? 'mistakes' : 'mistake'} in “${lb.title}”`);
+          } catch (e) { if (signal?.aborted) throw e; onStep(`  ↳ The calculation check was left out (${e.message})`); }
         }
         results[i] = lb;
-        onStep(`✓ ${lb.title}${lb.figures.length ? ` · ${lb.figures.length} figure${lb.figures.length > 1 ? 's' : ''}` : ''}`);
+        onStep(`✓ ${lb.title}${lb.figures.length ? `, ${lb.figures.length} picture${lb.figures.length > 1 ? 's' : ''}` : ''}`);
         break;
       } catch (e) {
         if (signal?.aborted) throw e;
@@ -142,7 +142,7 @@ export async function buildTopic(sources, { granularity, focus, subject = null, 
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
   const blocks = results.filter(Boolean);
-  if (!blocks.length) throw new Error('No learning blocks could be generated.');
+  if (!blocks.length) throw new Error('None of the blocks could be made. Try again.');
   const groups = outline.groups.map((g) => ({
     id: groupIds.get(g),
     title: g.title,
@@ -152,7 +152,6 @@ export async function buildTopic(sources, { granularity, focus, subject = null, 
   const topic = {
     id: topicId,
     title: outline.title,
-    emoji: (outline.emoji || '📚').slice(0, 4),
     summary: outline.summary,
     language: outline.language,
     sources: sources.map((s) => ({ id: s.id, kind: s.kind, name: s.name, url: s.url || null, hasFile: false })),

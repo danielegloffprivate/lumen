@@ -3,6 +3,7 @@
 import { h, rich } from '../core/ui.js';
 import { tex } from '../math/render.js';
 import { instantiate, usableTemplates, answerText } from '../math/templates.js';
+import { langOf } from '../math/decimals.js';
 
 /** All worked math examples a block can show, as a function that returns the k-th one. null if none. */
 function exampleSource(lb) {
@@ -22,20 +23,20 @@ export const hasWorkedExamples = (lb) => !!exampleSource(lb);
 function render(item) {
   if (item.kind === 'worked') {
     const w = item.w;
-    return h('div', { class: 'stack fade-in', style: { gap: '.5rem' } },
+    return h('div', { class: 'stack tight fade-in', lang: langOf(w.problem) },
       w.title ? h('div', { class: 'small faint' }, w.title) : null,
-      h('div', { style: { fontWeight: 600, lineHeight: 1.5 } }, rich(w.problem)),
+      h('div', { class: 'part-text' }, rich(w.problem)),
       h('ol', { class: 'steps small' }, w.steps.map((st) => h('li', null,
         st.explain ? h('div', null, rich(st.explain)) : null,
-        st.work ? h('div', { style: { overflowX: 'auto' } }, tex(st.work, true)) : null))),
-      w.result ? h('div', { class: 'feedback good', style: { margin: 0 } }, h('b', null, 'Result: '), rich(w.result)) : null);
+        st.work ? tex(st.work, true) : null))),
+      w.result ? h('div', { class: 'feedback good' }, h('b', { lang: 'en' }, 'Result: '), rich(w.result)) : null);
   }
   const { ex } = item;
-  return h('div', { class: 'stack fade-in', style: { gap: '.5rem' } },
-    h('div', { class: 'small faint' }, `${ex.title || 'Example'} · fresh numbers${item.difficulty === 1 ? ' · basic' : item.difficulty === 3 ? ' · exam level' : ''}`),
-    h('div', { style: { fontWeight: 600, lineHeight: 1.5 } }, rich(ex.text)),
+  return h('div', { class: 'stack tight fade-in', lang: langOf(ex.text) },
+    h('div', { class: 'small faint', lang: 'en' }, `${ex.title || 'Example'} · fresh numbers${item.difficulty === 1 ? ' · basic' : item.difficulty === 3 ? ' · exam level' : ''}`),
+    h('div', { class: 'part-text' }, rich(ex.text)),
     ex.steps.length ? h('ol', { class: 'steps small' }, ex.steps.map((s) => h('li', null, rich(s)))) : null,
-    h('div', { class: 'feedback good', style: { margin: 0 } }, h('b', null, 'Answer: '), tex(ex.answers.map(answerText).join(',\\quad '))));
+    h('div', { class: 'feedback good' }, h('b', { lang: 'en' }, ex.answers.length > 1 ? 'Answers: ' : 'Answer: '), ex.answers.map((a) => h('div', null, tex(answerText(a))))));
 }
 
 /**
@@ -48,7 +49,7 @@ export function workedExampleCard(lb, { start = 0, collapsed = false, label = 'S
   let k = start;
   const body = h('div');
   const more = h('button', { class: 'btn block', onclick: () => { k++; show(); } }, 'Another example');
-  const box = h('div', { class: 'card stack' }, h('div', { class: 'section-title', style: { margin: 0 } }, 'Worked example'), body, more);
+  const box = h('div', { class: 'card stack' }, h('div', { class: 'section-title flush' }, 'Worked example'), body, more);
   const show = () => { const item = get(k); body.replaceChildren(item ? render(item) : h('div', { class: 'muted' }, 'No example available.')); };
   if (!collapsed) { show(); return box; }
   const wrap = h('div');
@@ -59,9 +60,9 @@ export function workedExampleCard(lb, { start = 0, collapsed = false, label = 'S
 /** The block's concrete examples (from its material). null if it has none. */
 export function exampleList(lb) {
   if (!lb.examples?.length) return null;
-  return h('div', { class: 'stack', style: { gap: '.5rem' } }, lb.examples.map((e) => h('div', { class: 'card', style: { margin: 0 } },
-    e.concept ? h('div', { class: 'small faint', style: { marginBottom: '.25rem' } }, e.concept) : null,
-    h('div', { style: { lineHeight: 1.55 } }, rich(e.example)))));
+  return h('div', { class: 'stack tight' }, lb.examples.map((e) => h('div', { class: 'card', lang: langOf(e.example) },
+    e.concept ? h('div', { class: 'small faint' }, e.concept) : null,
+    h('div', null, rich(e.example)))));
 }
 
 /**
@@ -98,7 +99,7 @@ export function symbolCard(lb, { h, rich }) {
   }
   if (!pick.length) return null;
   return h('div', { class: 'card' },
-    h('div', { class: 'section-title', style: { marginBottom: '.4rem' } }, 'Symbols first'),
-    h('div', { class: 'stack', style: { gap: '.45rem' } }, pick.slice(0, 10).map((t) => h('div', null,
+    h('div', { class: 'section-title' }, 'Symbols first'),
+    h('div', { class: 'stack tight', lang: 'de' }, pick.slice(0, 10).map((t) => h('div', null,
       h('b', null, rich(t.term)), t.definition ? h('div', { class: 'small muted' }, rich(t.definition)) : null))));
 }
