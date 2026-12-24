@@ -12,7 +12,7 @@ import { mathInput } from '../math/input.js';
 import { tex } from '../math/render.js';
 import { skipButton } from './mega.js';
 import { megaLink, wayOn, stepButton, dayLine, megaDay } from './common.js';
-import { mark, look, lookAt } from './exam-core.js';
+import { mark, look, lookAt, specsOf } from './exam-core.js';
 import { pips, toTop } from './exam-parts.js';
 
 const REPLAY_BELOW = 0.6; // with fewer right answers, playing the story again helps more than another try
@@ -160,7 +160,7 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
       const t = (lb?.math?.templates || []).find((x) => x.id === q.exercise.templateId);
       const ex = t && instantiate(t);
       if (!ex) return onNext();
-      const fields = ex.answers.map((s) => mathInput({ ...s, answer: s, label: s.label ? (s.kind === 'set' ? `${s.label} ∈` : `${s.label} =`) : '', onSubmit: () => check.click() }));
+      const fields = ex.answers.map((s) => mathInput({ ...s, answer: s, rule: true, label: s.label ? (s.kind === 'set' ? `${s.label} ∈` : `${s.label} =`) : '', onSubmit: () => check.click() }));
       const note = h('p', { class: 'small exam-note', role: 'status' });
       const check = h('button', { class: 'btn primary block', onclick: () => {
         const typed = fields.map((f) => f.value());
@@ -197,11 +197,15 @@ function mistake(q, a, ok, withBlock, open = false) {
   const row = (good, label, ...content) => h('div', { class: `exam-answer ${good ? 'good' : 'bad'}` }, icon(good ? 'check' : 'close', 18), h('div', { class: 'grow' }, h('span', { class: 'small muted' }, label), ...content));
   const { open: blank, notes } = look(q, a);
   const many = q.exercise?.answers.length > 1;
+  // A result rounded too much, or an angle read in radians: say so, it isn't the calculation that was wrong.
+  const specs = q.exercise && !blank ? specsOf(q.exercise) : [];
+  const why = (k) => (ok[k] || notes[k] ? '' : checkAnswer(a[k], specs[k]).message || '');
   const mine = blank ? 'Left open'
     : !q.exercise ? h('span', { lang: q.fixed ? null : q.lang }, rich(q.options[a]))
       : q.exercise.answers.map((s, k) => h('div', { class: 'exam-part' }, many ? icon(ok[k] ? 'check' : 'close', 16) : null,
         h('span', null, `${many ? `${/^[a-z]\)/.exec(s.label || '')?.[0] || `${k + 1}.`} ` : ''}${String(a[k] || '').trim() || 'left open'}`),
-        notes[k] && String(a[k] || '').trim() ? h('span', { class: 'small muted' }, ' (could not be read)') : null));
+        notes[k] && String(a[k] || '').trim() ? h('span', { class: 'small muted' }, ' (could not be read)') : null,
+        why(k) ? h('div', { class: 'small muted' }, why(k)) : null));
   return h('div', { class: `exam-mistake ${open ? 'card' : ''}` },
     withBlock ? h('div', { class: 'small muted', lang: q.lang }, q.from) : null,
     q.label && !q.exercise ? h('div', { class: 'small muted' }, q.label) : null,
