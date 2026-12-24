@@ -62,7 +62,9 @@ export default async function home(root) {
       put('Mega Story', reason === 'rest' ? 'The rest waits until tomorrow' : 'Everything is done', 'You are free for today');
     } else put('Mega Story', 'Start your first story', navigator.onLine ? 'Your blocks load once, then it opens' : 'Needs the internet once');
 
-    today.replaceChildren(dayLine(ep), legBar(ep) || '');
+    // Before the first blocks are here, the day has no real number yet.
+    if (plan.subjects.some((s) => s.st.blocks.length)) today.replaceChildren(dayLine(ep), legBar(ep) || '');
+    else today.replaceChildren(h('p', { class: 'small muted' }, 'Your time for today is worked out when the blocks are here.'));
     small.hidden = done || ep.mini || !d;
     // Never a count of missed days: only what is safe, and where it goes on.
     fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. Enough to stay on course.`]
