@@ -77,7 +77,8 @@ self.addEventListener('message', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
     for (const k of await caches.keys()) if (k.startsWith('lumen-')) await caches.delete(k); // caches of versions before FILES had hashes
-    if (!DEV) {
+    // An even newer version may be storing its files right now: then it tidies up when its turn comes.
+    if (!DEV && !self.registration.installing && !self.registration.waiting) {
       const cache = await caches.open(CACHE), mine = new Set(Object.keys(FILES).map((p) => toUrl(keyOf(p))));
       for (const r of await cache.keys()) if (!mine.has(r.url)) await cache.delete(r);
     }
