@@ -656,6 +656,8 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 }
 
 /* ==== 19. Large text (em = the text size set in the browser) and very narrow phones ==== */
+/* Text size chosen in Lumen (core/text-size.js sets it on <html>) */
+html[style*="font-size"] .btn { white-space: normal; }
 @media (max-width: 21em) { .btn-row > .btn { padding-inline: var(--s2); } }
 @media (max-width: 19em) {
   .btn, .seg button, .chip { white-space: normal; }

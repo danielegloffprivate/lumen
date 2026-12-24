@@ -155,7 +155,7 @@ export function toast(msg, kind = '', action = null) {
   const box = document.getElementById('toasts');
   const bad = kind === 'bad', text = plain(msg);
   [...box.children].forEach((x) => { if (x.dataset.text === text || (!bad && !x.classList.contains('bad') && !x.querySelector('.toast-act'))) x.remove(); });
-  const el = h('div', { class: `toast ${kind}`, role: bad ? 'alert' : 'status', 'data-text': text },
+  const el = h('div', { class: `toast ${kind}`, role: bad ? 'alert' : null, 'data-text': text },
     bad ? icon('alert', 20) : kind === 'good' ? icon('check', 20) : null,
     h('span', { class: 'grow' }, text));
   const drop = () => el.remove();

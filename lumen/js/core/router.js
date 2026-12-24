@@ -232,3 +232,4 @@ document.addEventListener('visibilitychange', () => {
 });
 // Only short messages are announced, not every new screen as a whole.
 document.getElementById('app')?.removeAttribute('aria-live');
+document.getElementById('toasts')?.setAttribute('role', 'status');
