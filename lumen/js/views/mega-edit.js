@@ -22,7 +22,8 @@ export default async function megaEdit(root) {
   const ctx = { ...shared, settings, courses };
   let { plan } = shared;
   if (!plan.ready) {
-    root.append(empty('matura', 'No plan yet', plan.reason === 'setup' ? 'Choose your Matura subjects first.' : 'Enter your next exam date. Lumen plans the Mega Story back from it.',
+    root.append(empty('matura', 'No plan yet',
+      plan.reason === 'setup' ? 'Choose your Matura subjects first.' : 'Enter your next exam date. Lumen plans the Mega Story back from it.',
       h('a', { class: 'btn primary', href: setupLink(plan.reason) }, plan.reason === 'setup' ? 'Choose subjects' : 'Enter exam dates')));
     return;
   }
@@ -60,9 +61,12 @@ export default async function megaEdit(root) {
       h('div', { class: 'plan-split', role: 'img', 'aria-label': `${fmtMin(fixed)} path, ${fmtMin(goal - fixed)} repetition` },
         h('i', { style: { flexGrow: fixed } }), h('i', { class: 'vary', style: { flexGrow: goal - fixed } })),
       h('div', { class: 'plan-key' },
-        h('div', null, h('i', { class: 'knot' }), h('div', null, h('b', { class: 'num' }, fmtMin(fixed)), h('div', { class: 'small muted' }, 'Fixed: stories, exercises, exams'))),
-        h('div', null, h('i', { class: 'knot vary' }), h('div', null, h('b', { class: 'num' }, fmtMin(goal - fixed)), h('div', { class: 'small muted' }, 'Varies: practice, repetition, questions')))),
-      h('p', { class: 'small muted plan-note' }, `${plural(plan.total.blocksLeft, 'block')} left. The time follows from your exam dates and `, h('a', { href: '#/plan' }, 'study plan'), '.'));
+        h('div', null, h('i', { class: 'knot' }), h('div', null, h('b', { class: 'num' }, fmtMin(fixed)),
+          h('div', { class: 'small muted' }, 'Fixed: stories, exercises, exams'))),
+        h('div', null, h('i', { class: 'knot vary' }), h('div', null, h('b', { class: 'num' }, fmtMin(goal - fixed)),
+          h('div', { class: 'small muted' }, 'Varies: practice, repetition, questions')))),
+      h('p', { class: 'small muted plan-note' }, `${plural(plan.total.blocksLeft, 'block')} left. The time follows from your exam dates and `,
+        h('a', { href: '#/plan' }, 'study plan'), '.'));
   }
 
   /* ---- Coming up ---- */
@@ -113,19 +117,24 @@ export default async function megaEdit(root) {
     return out;
   }
 
-  const inside = (s) => [s.tasks ? plural(s.tasks, 'practice task') : '', s.tasks ? 'questions from earlier' : '', s.recall ? `a recall round (${s.recall} questions)` : ''].filter(Boolean);
-  const what = (s) => !s.to ? s.label : `${s.replay ? 'Story again' : 'Story'}, ${s.from === 0 && s.to === s.scenes ? `all ${s.scenes} scenes` : s.to - s.from === 1 ? `scene ${s.to} of ${s.scenes}` : `scenes ${s.from + 1} to ${s.to} of ${s.scenes}`}`;
+  const inside = (s) => [s.tasks ? plural(s.tasks, 'practice task') : '', s.tasks ? 'questions from earlier' : '',
+    s.recall ? `a recall round (${s.recall} questions)` : ''].filter(Boolean);
+  const scenesOf = (s) => (s.from === 0 && s.to === s.scenes ? `all ${s.scenes} scenes`
+    : s.to - s.from === 1 ? `scene ${s.to} of ${s.scenes}` : `scenes ${s.from + 1} to ${s.to} of ${s.scenes}`);
+  const what = (s) => !s.to ? s.label : `${s.replay ? 'Story again' : 'Story'}, ${scenesOf(s)}`;
   function stepRow(s) {
     const extra = inside(s);
     const name = { review: 'Repetition', repair: 'Your mistakes', fresh: 'Keep it fresh', explain: 'Explain it in your own words', oral: 'Oral exam question' }[s.kind];
     return h('li', { class: s.fixed ? '' : 'vary' }, h('i', { class: `knot ${s.fixed ? '' : 'vary'}` }),
       h('div', { class: 'grow' },
-        h('div', { class: 'row spread' }, h('span', { class: 'small muted ellipsis' }, name ? `${name}, ${s.subject.name}` : s.subject.name), h('span', { class: 'small muted num' }, `${Math.round(s.min)} min`)),
+        h('div', { class: 'row spread' }, h('span', { class: 'small muted ellipsis' }, name ? `${name}, ${s.subject.name}` : s.subject.name),
+          h('span', { class: 'small muted num' }, `${Math.round(s.min)} min`)),
         h('b', null, lessonTitle(s.title)),
         s.fixed ? h('div', { class: 'small muted' }, s.what.join(', then ')) : null,
         extra.length ? h('div', { class: 'inside small' }, h('i', { class: 'knot vary' }), h('span', null, `With ${extra.join(', ')}`)) : null));
   }
-  const varyRow = (title, text) => h('li', { class: 'vary' }, h('i', { class: 'knot vary' }), h('div', { class: 'grow' }, h('b', null, title), h('div', { class: 'small muted' }, text)));
+  const varyRow = (title, text) => h('li', { class: 'vary' }, h('i', { class: 'knot vary' }),
+    h('div', { class: 'grow' }, h('b', null, title), h('div', { class: 'small muted' }, text)));
 
   /* ---- Order of the blocks ---- */
   function paintOrder() {
@@ -177,7 +186,8 @@ export default async function megaEdit(root) {
         const p = prog.get(b.id) || {}, late = missing(b), scenes = b.story?.scenes?.length || 0;
         const state = isDone(b) ? 'Done' : p.examPassed && needsSecure(b) ? 'Exam passed, trainer open' : p.storyDone ? 'Story done, exam open' : b.id === now ? 'Next' : '';
         return h('div', { class: `plan-block ${b.id === chosen ? 'on' : ''}` },
-          h('button', { class: 'plan-pick', 'aria-expanded': String(b.id === chosen), disabled: isDone(b), onclick: () => { chosen = chosen === b.id ? null : b.id; paint(); } },
+          h('button', { class: 'plan-pick', 'aria-expanded': String(b.id === chosen), disabled: isDone(b),
+            onclick: () => { chosen = chosen === b.id ? null : b.id; paint(); } },
             h('span', { class: 'num muted' }, isDone(b) ? icon('check', 16) : k + 1),
             h('span', { class: 'grow' }, h('span', { class: 'plan-name' }, lessonTitle(b.title)),
               h('span', { class: 'small muted' }, [state, plural(scenes, 'scene')].filter(Boolean).join(', ')),
@@ -188,14 +198,20 @@ export default async function megaEdit(root) {
             h('button', { class: 'btn', 'data-move': '1', disabled: k === todo.length - 1, onclick: () => move(b, 1) }, 'Later')) : null);
       };
       body.replaceChildren(
-        done.length ? h('button', { class: 'btn ghost block', onclick: () => { showDone = !showDone; paint(); } }, showDone ? 'Hide finished blocks' : `Show ${plural(done.length, 'finished block')}`) : '',
+        done.length ? h('button', { class: 'btn ghost block', onclick: () => { showDone = !showDone; paint(); } },
+          showDone ? 'Hide finished blocks' : `Show ${plural(done.length, 'finished block')}`) : '',
         ...(showDone ? done.map(row) : []), ...todo.map(row),
         own() ? h('button', { class: 'btn block', onclick: async () => {
           const before = plan.rhythm.order[slot];
           list = x.usual; chosen = null;
           await change((r) => ({ order: { ...r.order, [slot]: [] } }));
           paintNote(); paint();
-          toast('Back to Lumen’s order', '', { label: 'Undo', onclick: async () => { list = applyOrder(x.usual, before); await change((r) => ({ order: { ...r.order, [slot]: before } })); paintNote(); paint(); } });
+          toast('Back to Lumen’s order', '', { label: 'Undo', onclick: async () => {
+            list = applyOrder(x.usual, before);
+            await change((r) => ({ order: { ...r.order, [slot]: before } }));
+            paintNote();
+            paint();
+          } });
         } }, 'Back to Lumen’s order') : '');
       if (focus != null) body.querySelector(`[data-move="${focus}"]:not(:disabled)`)?.focus({ preventScroll: true });
     }
@@ -226,11 +242,14 @@ export default async function megaEdit(root) {
       choice('practice', 'Practice after each scene', 'New tasks on the scene and one question from an earlier scene.', [[2, '2 tasks'], [1, '1 task'], [0, 'Off']]),
       choice('round', 'Recall round', 'Questions from the whole story at its end, wrong ones first.', [[5, '5'], [3, '3'], [0, 'Off']]),
       h('h3', { class: 'group' }, 'Between the steps'),
-      choice('echoes', 'Warm-up and questions that come back', 'A question comes back after 1, 3, 7, 14, 30 and 60 days. A wrong answer starts again at 1 day.', [[5, 'Up to 5'], [3, 'Up to 3'], [0, 'Off']]),
+      choice('echoes', 'Warm-up and questions that come back', 'A question comes back after 1, 3, 7, 14, 30 and 60 days. A wrong answer starts again at 1 day.',
+        [[5, 'Up to 5'], [3, 'Up to 3'], [0, 'Off']]),
       h('h3', { class: 'group' }, 'As a step of its own: how often'),
-      choice('review', 'Repetition of a finished block', 'After 3 days, then 6, 12, 24 and 30. Never in the middle of a story.', [[3, 'Every 3rd'], [5, 'Every 5th'], [0, 'Off']]),
+      choice('review', 'Repetition of a finished block', 'After 3 days, then 6, 12, 24 and 30. Never in the middle of a story.',
+        [[3, 'Every 3rd'], [5, 'Every 5th'], [0, 'Off']]),
       choice('explain', 'Explain it in your own words', 'Two sentences about a block you finished.', [[5, 'Every 5th'], [10, 'Every 10th'], [0, 'Off']]),
-      choice('oral', 'Oral exam question', settings.apiKey ? 'For subjects with an oral exam.' : 'For subjects with an oral exam. Needs a Claude API key in Settings.', [[8, 'Every 8th'], [16, 'Every 16th'], [0, 'Off']]),
+      choice('oral', 'Oral exam question', settings.apiKey ? 'For subjects with an oral exam.' : 'For subjects with an oral exam. Needs a Claude API key in Settings.',
+        [[8, 'Every 8th'], [16, 'Every 16th'], [0, 'Off']]),
       usual);
   }
 

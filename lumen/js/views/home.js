@@ -53,8 +53,10 @@ export default async function home(root) {
     button.classList.toggle('done', done);
     button.href = '#/mega?go=1';
     if (round) put('Continue', round.state.title, `question ${Math.min(round.state.i + 1, round.entries.length)} of ${round.entries.length}`);
-    else if (d) put(done ? 'If you like' : d.started ? 'Continue' : ep.fresh ? 'Keep it fresh' : 'Next', lessonTitle(d.title), stepLine(d));
-    else if (plan.subjects.some((s) => s.st.blocks.length)) put('Mega Story', reason === 'rest' ? 'The rest waits until tomorrow' : 'Everything is done', 'You are free for today');
+    else if (d) put(done ? 'If you like' : d.started ? 'Continue' : 'Next', lessonTitle(d.title), stepLine(d));
+    else if (plan.subjects.some((s) => s.st.blocks.length)) {
+      put('Mega Story', reason === 'rest' ? 'The rest waits until tomorrow' : 'Everything is done', 'You are free for today');
+    }
     else put('Mega Story', 'Start your first story', navigator.onLine ? 'Your blocks load once, then it opens' : 'Needs the internet once');
 
     today.replaceChildren(dayLine(ep), legBar(ep) || '');
@@ -62,7 +64,7 @@ export default async function home(root) {
     // Never a count of missed days: only what is safe, and where it goes on.
     fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. Enough to stay on course.`]
       : back?.long ? ['Good to see you again. Everything you finished is saved.', ...(back.title ? [' You were at ', lessonTitle(back.title), '.'] : [])]
-        : ep.fresh ? ['All your blocks are done.'] : changeText(plan) ? [changeText(plan)]
+        : ep.fresh ? ['All your blocks are done. A short day keeps them fresh.'] : changeText(plan) ? [changeText(plan)]
           : back?.title && !open ? ['Last time: ', lessonTitle(back.title)] : []));
     const won = winsOfWeek(activity);
     fill(wins, ...(won.length ? [h('b', null, 'Last 7 days: '), won.join(', ')] : []));
@@ -115,7 +117,9 @@ function expeditionMap() {
   }).join('');
   const trail = 'M28 292C70 286 62 236 104 232S150 262 172 222 128 172 168 160 214 158 212 112';
   const el = h('div', { class: 'map', 'aria-hidden': 'true' });
-  el.innerHTML = `<svg viewBox="0 0 360 310" fill="none"><g class="contours">${rings}</g><path class="trail" d="${trail}"/><path class="trail lit" pathLength="1" d="${trail}"/><circle class="summit" cx="212" cy="112" r="5.500"/></svg>`;
+  el.innerHTML = `<svg viewBox="0 0 360 310" fill="none"><g class="contours">${rings}</g>
+    <path class="trail" d="${trail}"/><path class="trail lit" pathLength="1" d="${trail}"/>
+    <circle class="summit" cx="212" cy="112" r="5.500"/></svg>`;
   const lit = el.querySelector('.lit');
   return { el, progress: (p) => { lit.style.strokeDashoffset = String(1 - Math.max(0, Math.min(1, p))); } };
 }

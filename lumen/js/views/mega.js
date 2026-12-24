@@ -150,7 +150,8 @@ export default async function megaView(root) {
   }
   function stepButton(step, kicker, kind = 'primary') {
     const d = describe(step, ctx.prog);
-    return h('button', { class: `btn ${kind} block btn-main`, onclick: () => advance(step) }, h('b', null, `${kicker}: `, lessonTitle(d.title)), h('span', null, stepLine(d)));
+    return h('button', { class: `btn ${kind} block btn-main`, onclick: () => advance(step) },
+      h('b', null, `${kicker}: `, lessonTitle(d.title)), h('span', null, stepLine(d)));
   }
 
   /* ---- Questions that come back ---- */

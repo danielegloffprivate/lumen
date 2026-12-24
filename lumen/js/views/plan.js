@@ -23,7 +23,8 @@ export default async function planView(root) {
     const dates = plan.reason !== 'setup';
     root.append(h('div', { class: 'card stack' },
       h('h2', null, plan.reason === 'past' ? 'Your exam dates have passed' : dates ? 'Your exam date is missing' : 'Choose your subjects first'),
-      h('p', { class: 'muted' }, dates ? 'Lumen counts back from it and tells you what is enough for each day. A rough date is fine.'
+      h('p', { class: 'muted' }, plan.reason === 'past' ? 'Taking a part again? Enter the next date and the plan starts from there.'
+        : dates ? 'Lumen counts back from it and tells you what is enough for each day. A rough date is fine.'
         : 'Then Lumen knows what there is to learn.'),
       h('a', { class: 'btn primary block', href: setupLink(plan.reason) }, dates ? 'Enter my exam date' : 'Choose subjects')));
     return;
@@ -81,7 +82,9 @@ function examPanels(plan, parts, assumed = {}) {
     const list = plan.subjects.filter((s) => same || s.part === part.part).sort((a, b) => b.urgency - a.urgency);
     const days = Math.round((new Date(part.examDate).setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / DAY);
     const spare = plan.settings.bufferDays;
-    const title = same ? h('span', null, 'Your exam') : h('span', null, part.part === 1 ? 'First part ' : 'Second part ', h('span', { class: 'muted plan-gloss' }, '(', german(`${part.part}. Teilprüfung`), ')'));
+    const title = same ? h('span', null, 'Your exam')
+      : h('span', null, part.part === 1 ? 'First part ' : 'Second part ',
+        h('span', { class: 'muted plan-gloss' }, '(', german(`${part.part}. Teilprüfung`), ')'));
     const el = panel(`plan-part-${part.part}`, '', { open: false, summary: ' ' },
       h('p', { class: 'small muted' }, days <= 0 ? 'This date has passed.'
         : !part.inBuffer ? `All blocks done by ${shortDate(part.deadline)}. Then ${plural(spare, 'day')} just for trial exams and repetition.`
@@ -102,7 +105,8 @@ function subjectRow(s) {
   const perDay = s.playMinutes / Math.max(1, s.studyDays);
   return h('a', { class: 'list-row plan-row', href: `#/subject/${s.subject.slot}` }, h('div', { class: 'grow' },
     h('div', { class: 'row spread' }, h('b', { lang: 'de' }, s.subject.name),
-      h('span', { class: 'small muted num' }, s.over ? '' : s.playMinutes ? `about ${fmtMin(Math.max(1, perDay))} a day` : s.gapLz ? 'needs material' : 'done')),
+      h('span', { class: 'small muted num' }, s.over ? '' : s.playMinutes ? `about ${fmtMin(Math.max(1, perDay))} a day`
+        : s.readyLz ? 'can be switched on' : s.gapLz ? 'needs material' : 'done')),
     h('div', { class: 'small muted' }, [
       s.blocks.length ? `${done} of ${plural(s.blocks.length, 'block')} done` : '',
       s.gapLz ? `${plural(s.gapLz, 'learning goal')} without a block` : '',
@@ -150,7 +154,8 @@ function howPanel(plan, ep, total) {
       total.gapLz ? h('p', null, h('b', { class: 'num' }, plural(total.gapLz, 'learning goal')), ' (', german('Lernziele'),
         ') without a block yet. They don’t make your days longer. ',
         total.readyLz ? `For ${total.readyLz} of them ready-made blocks are waiting: switch them on in the subject.` : 'You can add material in those subjects.') : null,
-      reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. From one day to the next it changes by 10 % at most.`) : null,
+      reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. `,
+        'From one day to the next it changes by 10 % at most.') : null,
       h('p', { class: 'muted' }, 'The time of a block is estimated from what is in it (reading, questions, exercises) and its difficulty.',
         total.openLz > total.estimatedLz ? ` A learning goal without an estimate counts as ${DEFAULT_LZ_MIN} min.` : ''),
       h('p', { class: 'muted' }, speedText(plan.speed))));
@@ -160,14 +165,16 @@ function howPanel(plan, ep, total) {
 function speedText(sp) {
   if (!sp?.blocks) return 'After your first finished blocks, Lumen compares your real time with the estimate and adjusts the plan to you.';
   const f = sp.global, pct = Math.round(Math.abs(f - 1) * 100);
-  const how = pct < 5 ? 'you need about as long as estimated' : f > 1 ? `you take about ${pct} % more time than estimated` : `you need about ${pct} % less time than estimated`;
+  const how = pct < 5 ? 'you need about as long as estimated'
+    : f > 1 ? `you take about ${pct} % more time than estimated` : `you need about ${pct} % less time than estimated`;
   return `Measured on ${plural(sp.blocks, 'finished block')}: ${how}. The plan already counts with your own speed.`;
 }
 
 /* ---- Settings ---- */
 function settingsPanel(s) {
   const error = h('p', { class: 'small plan-warn', id: 'plan-buffer-error', role: 'alert' });
-  const buffer = h('input', { class: 'input', id: 'plan-buffer', type: 'number', inputmode: 'numeric', min: 0, max: 60, value: s.bufferDays, 'aria-describedby': 'plan-buffer-error' });
+  const buffer = h('input', { class: 'input', id: 'plan-buffer', type: 'number', inputmode: 'numeric', min: 0, max: 60,
+    value: s.bufferDays, 'aria-describedby': 'plan-buffer-error' });
   const days = h('select', { class: 'input', id: 'plan-days' }, [3, 4, 5, 6, 7].map((n) => h('option', { value: n, selected: n === s.studyDays }, `${n} days`)));
   buffer.addEventListener('change', () => {
     const n = Number(buffer.value);
