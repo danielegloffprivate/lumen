@@ -95,7 +95,7 @@ test('"My answer means the same" takes the mistake back, also when it had been o
   await answer(false);
   await same();
   assert.equal((await state()).wrong, 0);
-  assert.ok(!memory.isMissed(await state()) && await daysUntilDue() >= 1);
+  assert.ok(!memory.isMissed(await state()) && (await state()).due > Date.now());
   on(2);
   await answer(false);
   assert.ok(memory.isMissed(await state()));

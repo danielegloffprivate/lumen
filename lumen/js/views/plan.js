@@ -125,7 +125,7 @@ function choices(plan, config) {
     .reduce((sum, p, i) => sum + (p.studyDaysLeft ? plan.parts[i].minutes / p.studyDaysLeft : 0), 0);
   const usual = need({}), base = Math.ceil(total.perDay);
   const option = (label, patch) => {
-    const min = Math.ceil((total.needPerDay * need(patch)) / usual);
+    const min = Math.min(MAX_DAY, Math.ceil((total.needPerDay * need(patch)) / usual));
     if (!Number.isFinite(min) || Math.abs(min - base) < 2) return null;
     return h('button', { class: 'list-row plan-option', onclick: () => apply(patch, settings) },
       h('span', { class: 'grow' }, h('b', null, label),
@@ -161,7 +161,8 @@ function howPanel(plan, ep, total) {
       total.gapLz ? h('p', null, h('b', { class: 'num' }, plural(total.gapLz, 'learning goal')), ' (', german('Lernziele'),
         ') without a block yet. They don’t make your days longer. ',
         total.readyLz ? `For ${total.readyLz} of them ready-made blocks are waiting: switch them on in the subject.` : 'You can add material in those subjects.') : null,
-      reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. `,
+      reserve && total.perDay >= MAX_DAY ? h('p', null, `A day is never more than ${fmtMin(MAX_DAY)}, however much is left.`)
+        : reserve ? h('p', null, `Today’s ${fmtMin(ep.full)} has a reserve of 10 % in it, so a slower day does not matter. `,
         `From one day to the next it changes by 10 % at most, and it is never more than ${fmtMin(MAX_DAY)}.`) : null,
       h('p', { class: 'muted' }, 'The time of a block is estimated from what is in it (reading, questions, exercises) and its difficulty.',
         total.openLz > total.estimatedLz ? ` A learning goal without an estimate counts as ${DEFAULT_LZ_MIN} min.` : ''),

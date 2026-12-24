@@ -267,7 +267,7 @@ async function planSubject(state, cx) {
  *       minutes                      all open work; of it
  *       playMinutes                  what the Mega Story can give (blocks here, and packs that are loading: comingMinutes)
  *       gapMinutes, gapLz            Lernziele without material; readyLz of them only need their switch }],
- *   total: the same sums, perDay (what a day asks for, reserve included), needPerDay (the exact share), perWeek, blocksPerWeek,
+ *   total: the same sums, perDay (what a day asks for, reserve included), needPerDay (the exact share, also when it is more than MAX_DAY), perWeek, blocksPerWeek,
  *          short (minutes that don't fit before the exam even with full days; 0 = all fits),
  *   today: { target, done, change: { from, to, why } | null, restart: { away, day } | null },
  *   pace: { avgPerDay, status, finishDate, catchUp }     status: done, start, restart, on-track, slightly-behind, behind
@@ -336,7 +336,7 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
     blocksLeft: sum('blocksLeft'), newBlocks: sum('newBlocks'),
     openMinutes: sum('openMinutes'), openLz: sum('openLz'), estimatedLz: sum('estimated'),
     gapMinutes: sum('gapMinutes'), gapLz: sum('gapLz'), readyLz: sum('readyLz'),
-    perDay: day.goal, needPerDay: raw, short, perWeek: day.goal * settings.studyDays,
+    perDay: day.goal, needPerDay: need * RESERVE, short, perWeek: day.goal * settings.studyDays,
   };
   total.blocksPerWeek = playMinutes ? (total.blocksLeft * total.perWeek) / playMinutes : 0;
   const allDone = out.every((x) => !x.blocksLeft) && out.some((x) => !x.over && x.st.blocks.length);
