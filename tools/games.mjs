@@ -17,8 +17,14 @@ const line = (def, file, more = {}) => {
   const { id, name, icon, blurb, minutes, ...rest } = facts(def);
   return `  ${JSON.stringify({ id, name, icon, blurb, minutes, ...rest, file, ...more })},`;
 };
-/** The blocks of a maths exercise, without the subject in front ("mathematik-01-1"). */
-const blocks = (def) => Object.keys(def.bank).filter((k) => def.bank[k].length);
+// Every ready-made block of the subjects with calculations, as "<option>-<lernziel>-<number>".
+const FOUND = new URL('../lumen/js/data/found/', import.meta.url);
+const allBlocks = ['mathematik', 'physik', 'sf-physik-am'].flatMap((option) => fs.readdirSync(new URL(`${option}/`, FOUND)).sort().flatMap((f) => {
+  const pack = JSON.parse(fs.readFileSync(new URL(`${option}/${f}`, FOUND), 'utf8'));
+  return pack.groups.flatMap((g) => g.blocks).map((_, i) => `${option}-${f.replace('.json', '')}-${i + 1}`);
+}));
+/** The blocks a maths exercise has tasks for. */
+const blocks = (def) => allBlocks.filter((id) => def.available({ id: `rm-${id}` }));
 
 const rows = [
   ...(await load('./maths/index.js')).map((d) => line(d, `./maths/${d.id}.js`, { blocks: blocks(d).join(' ') })),

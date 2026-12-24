@@ -27,7 +27,7 @@ function availableFor({ id, blocks }) {
   if (NEEDS[id]) return (lb) => !!NEEDS[id](lb);
   if (blocks) {
     const has = new Set(blocks.split(' '));
-    return (lb) => has.has(idOf(lb).replace(/^rm-(sf-physik-am|mathematik|physik)-/, ''));
+    return (lb) => idOf(lb).startsWith('rm-') && has.has(idOf(lb).slice(3));
   }
   return (lb) => idOf(lb).startsWith('rm-') && (handsOn[idOf(lb).slice(3)] || '').split(' ').includes(id);
 }
@@ -35,17 +35,23 @@ function availableFor({ id, blocks }) {
 /** Loads the game, then lets it draw itself. Leaving in the meantime cancels it. */
 function mountLater(file, root, ctx) {
   let gone = false, cleanup = null;
-  const wait = h('div', { class: 'skeleton line', role: 'status', 'aria-label': 'Loading' });
-  root.append(wait);
-  const problem = (title, text) => { if (!gone) root.replaceChildren(empty('offline', title, text)); };
-  import(file).then((m) => {
+  const problem = (title, text, again) => {
     if (gone) return;
-    wait.remove();
-    try { cleanup = m.default.mount(root, ctx); } catch (e) {
-      noteError(e, { quiet: true });
-      problem('This exercise does not work right now', 'Please choose another one.');
-    }
-  }, () => problem('This exercise could not be loaded', 'Check your connection and try again.'));
+    root.replaceChildren(empty('offline', title, text), again ? h('button', { class: 'btn primary block', onclick: start }, 'Try again') : '');
+  };
+  function start() {
+    const wait = h('div', { class: 'skeleton line', role: 'status', 'aria-label': 'Loading' });
+    root.replaceChildren(wait);
+    import(file).then((m) => {
+      if (gone) return;
+      wait.remove();
+      try { cleanup = m.default.mount(root, ctx); } catch (e) {
+        noteError(e, { quiet: true });
+        problem('This exercise does not work right now', 'Please choose another one.');
+      }
+    }, () => problem('This exercise could not be loaded', 'Check your connection and try again.', true));
+  }
+  start();
   return () => { gone = true; if (typeof cleanup === 'function') cleanup(); };
 }
 
