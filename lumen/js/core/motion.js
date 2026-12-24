@@ -1,8 +1,10 @@
 // Small touches that need a little script: the pill that glides between tabs, scroll edges that fade
-// while there is more to see, tiles that give under the finger, and the "hold to confirm" button. Everything else is plain CSS.
+// while there is more to see, everything that answers a press, and the "hold to confirm" button. The rest is plain CSS.
 import { h } from './ui.js';
 
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+/** Scrolls something into view: smoothly, or at once when motion is reduced. Use this instead of scrollIntoView({ behavior: 'smooth' }). */
+export const reveal = (el, block = 'center') => el?.scrollIntoView({ block, behavior: calm() ? 'auto' : 'smooth' });
 const SCROLLERS = '.seg, .math-display, .math-preview';
 
 /** Fades the side of a sideways scroller that still hides something. */
@@ -43,6 +45,9 @@ function tabs(seg) {
   seg.addEventListener('click', () => { last = { ...last, key, at: Date.now(), scroll: seg.scrollLeft }; }, true);
   new MutationObserver(() => place(true)).observe(seg, { subtree: true, attributes: true, attributeFilter: ['class'], childList: true });
   place(true);
+  // A button can change its width later (a number arrives, a font loads): watch them too, not only the bar.
+  const widths = new ResizeObserver(() => place(false));
+  seg.querySelectorAll('button').forEach((b) => widths.observe(b));
   return () => place(false);
 }
 
@@ -65,12 +70,24 @@ export function setupMotion() {
 }
 
 /* ---- Press: the tile dips towards the finger, lights up there, and springs back ---- */
-const TILES = '.btn, .iconbtn, .intro-btn, .pill, .option, .slot, .tile, .math-key, .mega-btn, .add-btn, .list-row, .rank, .stat, .card, .panel, .steps > li';
-const QUIET = 'input, textarea, select, label, .seg, .flash, .math-display, .more-menu, .figure';
+const TILES = '.btn, .iconbtn, .intro-btn, .calc-btn, .pill, .option, .slot, .tile, .math-key, .mega-btn, .add-btn, .list-row, .rank, .stat, .card, .panel, .flash, .drop, .steps > li';
+// Everything else that can be tapped lights up under the finger but stays flat (menu entries, tabs, links, keys).
+const FLAT = 'a[href], button, summary, [role="button"], .switch-row';
+const HEADS = '.panel > summary, details.card > summary, .flash button'; // here the whole tile answers
+const QUIET = 'input, textarea, select, label:not(.switch-row, .drop), .math-display, .more-menu, .figure';
+/** What answers a press at this spot: { el, flat }, or null. */
+function target(t) {
+  let el = t.closest?.(`${TILES}, ${FLAT}`);
+  if (el?.matches(HEADS)) el = el.parentElement.closest(TILES);
+  if (!el || !(el instanceof HTMLElement) || el.disabled || el.matches('.locked, .progress')) return null;
+  const quiet = t.closest(QUIET);
+  if (quiet && el !== quiet && el.contains(quiet)) return null;
+  return { el, flat: !el.matches(TILES) || !!el.closest('.more-menu') };
+}
 let down = null, pressedAt = 0;
 
 function dip(p) {
-  const { el, x, y } = p;
+  const { el, x, y, flat } = p;
   const r = el.getBoundingClientRect();
   const long = Math.max(r.width, r.height, 1);
   const fx = (x - r.left) / r.width, fy = (y - r.top) / r.height; // where on the tile, 0 to 1
@@ -82,7 +99,7 @@ function dip(p) {
   set('--ry', `${((fx - 0.5) * tilt).toFixed(2)}deg`);
   set('--s', String(1 - Math.min(0.07, 11 / long)));
   clearTimeout(el.liveTimer);
-  el.classList.add('live');
+  el.classList.add(flat ? 'glow' : 'live');
   el.offsetWidth; // start from rest, so the way down is animated too
   el.classList.add('press');
   p.at = pressedAt = performance.now();
@@ -93,35 +110,26 @@ function rise(p, tapped) {
   const { el } = p;
   el.liveTimer = setTimeout(() => {
     el.classList.remove('press');
-    el.liveTimer = setTimeout(() => el.classList.remove('live'), 700);
+    el.liveTimer = setTimeout(() => el.classList.remove('live', 'glow'), 700);
   }, Math.max(0, 130 - (performance.now() - p.at)));
 }
 function setupPress() {
   const end = (tapped) => () => { if (down) rise(down, tapped); down = null; };
   document.addEventListener('pointerdown', (e) => {
-    if (!e.isPrimary || e.button || calm()) return;
+    if (!e.isPrimary || e.button) return;
     end(false)();
-    if (e.target.closest?.(QUIET)) return;
-    const el = e.target.closest?.(TILES);
-    if (!el || el.disabled || el.matches('.locked, .progress')) return;
-    const p = { el, x: e.clientX, y: e.clientY, at: 0 };
+    const hit = target(e.target);
+    if (!hit) return;
+    const p = { ...hit, x: e.clientX, y: e.clientY, at: 0 };
     // A finger may be about to scroll: wait a blink before reacting.
     p.wait = setTimeout(() => dip(p), e.pointerType === 'touch' ? 45 : 0);
     down = p;
   }, { passive: true });
   document.addEventListener('pointerup', end(true), { passive: true });
   document.addEventListener('pointercancel', end(false), { passive: true });
-  // A quick tap on a tile that leads somewhere: let the press be seen before the screen changes.
-  document.addEventListener('click', (e) => {
-    const a = e.target.closest?.('a[href^="#"]');
-    if (!a?.matches(TILES) || !a.classList.contains('press') || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    const left = 110 - (performance.now() - (pressedAt || 0));
-    if (left <= 0) return;
-    e.preventDefault();
-    const from = location.hash;
-    setTimeout(() => { if (location.hash === from) location.hash = a.getAttribute('href'); }, left);
-  });
 }
+/** A quick tap on something that leads elsewhere: how long the press should still be seen (ms) before the screen changes. */
+export const pressLeft = (el) => (el.classList.contains('press') ? Math.max(0, 110 - (performance.now() - pressedAt)) : 0);
 
 const HOLD = 850;
 /** A button you have to hold. Letting go early drains it. With a keyboard or VoiceOver: press twice. */
