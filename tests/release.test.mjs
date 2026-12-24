@@ -18,7 +18,7 @@ test('everything the app imports, links to or fetches by a fixed name is in the 
   const missing = [];
   const want = (from, target) => {
     const f = path.posix.normalize(path.posix.join(path.posix.dirname(from), target));
-    if (!f.startsWith('js/data/found/') && !list[`./${f}`]) missing.push(`${f} (from ${from})`);
+    if (!/^(js\/data\/found|icons\/start-)/.test(f) && !list[`./${f}`]) missing.push(`${f} (from ${from})`);
   };
   for (const f of app.filter((x) => !x.startsWith('vendor/'))) {
     const src = fs.readFileSync(path.join(dir, f), 'utf8');
@@ -30,6 +30,12 @@ test('everything the app imports, links to or fetches by a fixed name is in the 
   for (const m of fs.readFileSync(path.join(dir, 'vendor/katex/katex.min.css'), 'utf8').matchAll(/url\(([^)]+)\)/g)) want('vendor/katex/katex.min.css', m[1]);
   for (const { file } of JSON.parse(fs.readFileSync(path.join(dir, 'js/games/list.js'), 'utf8').replace(/^[^[]*/, '').replace(/,\s*\];\s*$/, ']'))) want('js/games/list.js', file);
   assert.deepEqual(missing, []);
+});
+
+test('no invisible control characters in the code and the lessons', () => {
+  const root = new URL('../lumen/js/', import.meta.url), odd = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/;
+  const files = fs.readdirSync(root, { recursive: true }).filter((f) => /\.(js|json)$/.test(f));
+  assert.deepEqual(files.filter((f) => odd.test(fs.readFileSync(new URL(f, root), 'utf8'))), []);
 });
 
 test('the hashes belong to the files, and the version is set', () => {

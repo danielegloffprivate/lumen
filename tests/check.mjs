@@ -2,6 +2,7 @@
 // The GitHub workflow runs the same. All steps run, so one look shows every problem.
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 
 const ROOT = path.join(import.meta.dirname, '..');
@@ -30,6 +31,14 @@ function generated(name, files, command, ...args) {
   files.forEach((f, i) => { if (changed.includes(f)) fs.writeFileSync(f, before[i]); });
   report(name, r.status === 0 && !changed.length, `${r.stderr || ''}${changed.length ? `Out of date: ${changed.join(', ')}\nRun: ${[command, ...args].join(' ')}` : ''}`, start);
 }
+/** Scenes that are too long or lack key words. scenes.py lists them; the ones below are fine as they are. */
+function lessons() {
+  const start = Date.now(), known = ['en-zweitsprache-22-1'], none = fs.mkdtempSync(path.join(os.tmpdir(), 'lumen-edits-'));
+  const r = spawnSync(python, ['tools/found/scenes.py', 'check', none], { encoding: 'utf8' });
+  fs.rmSync(none, { recursive: true });
+  const found = (r.stdout || '').split('\n').filter((l) => /^\S+: /.test(l) && !known.includes(l.split(':')[0]));
+  report('ready-made packs: length of the scenes, key words', r.status === 0 && !found.length, `${r.stderr || ''}${found.join('\n')}`, start);
+}
 /** The program of a package: from node_modules, or installed for the whole computer. */
 const program = (name) => {
   const local = path.join('node_modules/.bin', process.platform === 'win32' ? `${name}.cmd` : name);
@@ -43,8 +52,10 @@ step('games: light list is up to date', node, '--no-warnings', 'tools/games.mjs'
 const exercises = find('lumen/js/data/exercises', '.json');
 step('exercises: format', node, 'tools/exercises/validate.js', ...exercises);
 generated('exercises: index is up to date', [...exercises, 'lumen/js/data/exercises/index.js'], python, 'tools/exercises/merge.py');
+step('exercises: maths index is up to date', node, '--no-warnings', 'tools/exercises/maths-index.mjs', '--check');
 step('ready-made packs: format', python, 'tools/found/check_pack.py', ...find('lumen/js/data/found', '.json'));
 generated('ready-made packs: index is up to date', ['lumen/js/data/found-index.json'], python, 'tools/found/build_index.py');
+lessons();
 step('unit tests', node, '--no-warnings', '--test', '--test-force-exit', '--test-reporter=spec', ...find('tests', '.test.mjs'));
 if (!quick) {
   step('browser: first start and every screen', node, '--no-warnings', 'tests/smoke.mjs');

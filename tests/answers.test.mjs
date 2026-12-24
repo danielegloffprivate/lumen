@@ -35,7 +35,7 @@ test('expressions: every equivalent form', () => {
   for (const typed of ['2x^2+4x', '2x-4', 'x', '2x^2']) assert.ok(!ok(typed, f), typed);
 });
 
-test('every exercise of the ready-made packs accepts its own solution', () => {
+test('every exercise of the ready-made packs accepts its own solution, however it is written, and no wrong one', () => {
   const root = new URL('../lumen/js/data/found/', import.meta.url), wrong = [];
   let n = 0;
   // Full precision, written without an exponent: 1.5e-7 would be read as 1.5·e − 7.
@@ -48,8 +48,12 @@ test('every exercise of the ready-made packs accepts its own solution', () => {
         if (!ex) return wrong.push(`${file} block ${i + 1} ${t.id}: no valid numbers found`);
         for (const a of ex.answers.filter((x) => x.kind !== 'expression')) {
           n++;
+          const say = (answer, what) => wrong.push(`${file} block ${i + 1} ${t.id}: ${answer} for ${a.label || 'the result'} is ${what}`);
           const answer = a.kind === 'set' ? a.values.map(typed).join('; ') : typed(a.value);
-          if (!ok(answer, a)) wrong.push(`${file} block ${i + 1} ${t.id}: ${answer} for ${a.label || 'the result'}`);
+          const ways = [answer, answer.replaceAll('.', ',')];
+          if (a.kind === 'number' && a.unit) ways.push(`${answer} ${a.unit.text}`);
+          for (const w of ways) if (!ok(w, a)) say(w, 'refused');
+          if (a.kind === 'number' && a.value) for (const f of [-1, 10, 2, 0.5]) if (ok(typed(a.value * f), a)) say(typed(a.value * f), 'accepted');
         }
       }));
     }
