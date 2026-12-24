@@ -105,7 +105,7 @@ function words(el) {
 }
 
 const GERMAN = /[äöüÄÖÜ]|\b(der|das|ist|sind|und|nicht|ein|eine|einen|auf|für|von|zu|im|wie|wird|bei|durch|aus|nach|gibt|dem|den|mit)\b/;
-const TEXTS = '.ex-goal, .ex-do, .ex-do > *, .option, .eq-note, .feedback';
+const TEXTS = '.ex-goal, .ex-do, .ex-do > *, .option, .eq-note, .feedback > div';
 const own = new WeakMap(); // buttons named here → their name without the mark
 
 function tidy(root) {
