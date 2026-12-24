@@ -24,7 +24,7 @@ export function micButton(textarea, lang = 'de-CH') {
   }
   let rec = null, base = '';
   const btn = h('button', { class: 'btn', type: 'button', style: { minHeight: '52px' } }, 'Speak');
-  const set = (on) => { btn.textContent = on ? 'Stop' : 'Speak'; btn.classList.toggle('primary', on); };
+  const set = (on) => { btn.textContent = on ? 'Stop' : 'Speak'; btn.classList.toggle('primary', on); btn.setAttribute('aria-pressed', String(on)); };
   const stop = () => { try { rec?.stop(); } catch { /* already stopped */ } rec = null; set(false); };
   btn.addEventListener('click', () => {
     if (rec) return stop();
@@ -34,6 +34,7 @@ export function micButton(textarea, lang = 'de-CH') {
     rec.interimResults = true;
     base = textarea.value ? `${textarea.value.trim()} ` : '';
     rec.onresult = (e) => {
+      if (!textarea.isConnected) return stop(); // the screen was left while listening
       let finalText = '', interim = '';
       for (let k = 0; k < e.results.length; k++) {
         const r = e.results[k];
@@ -44,6 +45,8 @@ export function micButton(textarea, lang = 'de-CH') {
     };
     rec.onerror = (e) => {
       if (e.error === 'not-allowed' || e.error === 'service-not-allowed') toast('Microphone not allowed — use the microphone key on your keyboard instead.', 'bad');
+      else if (e.error === 'network') toast('Speech recognition needs the internet. The microphone key on your keyboard may still work.', 'bad');
+      else if (e.error === 'no-speech') toast('Nothing heard. Tap Speak and try again.');
       stop();
     };
     rec.onend = () => { if (rec) { rec = null; set(false); } };
