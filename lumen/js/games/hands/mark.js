@@ -16,7 +16,7 @@ export default exercise({
       t.parts.map((p, i) => {
         if (!wordy(p)) return p;
         const [a, b, c] = cut(p);
-        els[i] = piece(i, rich(b), { paddingBlock: '.25em', hyphens: /\S{17}/.test(b) ? 'auto' : 'manual' }, { 'aria-pressed': 'false' }); ink[i] = wipe(els[i], 'var(--accent)');
+        els[i] = piece(i, rich(b), { paddingBlock: '.5em', hyphens: /\S{17}/.test(b) ? 'auto' : 'manual' }, { 'aria-pressed': 'false' }); ink[i] = wipe(els[i], 'var(--accent)');
         return [a, els[i], c];
       }));
     const count = h('p', { class: 'small muted', 'aria-live': 'polite' });

@@ -1,4 +1,4 @@
-// Text size of the whole app (Profile, Learning): an installed app has no browser menu for it. Kept on this device.
+// Text size of the whole app (Settings, Learning): an installed app has no browser menu for it. Kept on this device.
 const KEY = 'lumen-text';
 export const TEXT_SIZES = [['100', 'Normal'], ['112.5', 'Large'], ['125', 'Extra large']];
 

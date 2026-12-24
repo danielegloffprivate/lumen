@@ -9,11 +9,10 @@ const MAIN = [
   ['/', 'home', 'Home', ['']],
   ['/matura', 'matura', 'Matura', ['matura', 'subject', 'stats', 'topic', 'lb']],
   ['/knowledge', 'knowledge', 'More knowledge', ['knowledge']],
-  ['/profile', 'profile', 'Profile', ['profile', 'sync']],
+  ['/settings', 'sliders', 'Settings', ['settings', 'profile', 'sync']],
 ];
 const QUICK = [
   ['/plan', 'calendar', 'Study plan', ['plan']],
-  ['/settings', 'sliders', 'Settings', ['settings']],
 ];
 let bar, scrim, opener = null, release = null;
 

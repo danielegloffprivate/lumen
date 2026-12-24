@@ -164,8 +164,8 @@ function dateStep(ctx) {
   const { root, step, draft, saved } = ctx;
   const part = step === 'part1' ? 1 : 2;
   head(ctx, ASK[step],
-    part === 1 ? [de('1. Teilprüfung'), ' (first partial exam). Lumen plans your days back from here. You can change the date at any time.']
-      : [de('2. Teilprüfung'), ' (second partial exam), usually one session later.']);
+    part === 1 ? [de('1. Teilprüfung'), ' (first part). Lumen plans your days back from here. You can change the date at any time.']
+      : [de('2. Teilprüfung'), ' (second part), usually one session later.']);
 
   const input = h('input', { class: 'input', type: 'date', id: 'exam-date', min: dateKey(), value: draft.dates[step] || '' });
   const box = field('First exam day of this part', input);

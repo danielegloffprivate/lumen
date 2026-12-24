@@ -12,7 +12,7 @@ export default exercise({
     const text = h('div', { class: 'card swap-text', lang }, t.parts.map((p) => {
       if (typeof p === 'string') return rich(p);
       const s = { ...p, now: 1, tried: new Set(), order: shuffle([0, 1, 2]), done: false };
-      s.el = piece(spots.push(s) - 1, rich(p.o[1]), { background: TINT, padding: '.2em .15em', textDecoration: 'underline dotted 2px var(--accent)', textUnderlineOffset: '.3em', transition: 'background-color .2s' }, { 'aria-pressed': 'false' });
+      s.el = piece(spots.push(s) - 1, rich(p.o[1]), { background: TINT, padding: '.6em .15em', textDecoration: 'underline dotted 2px var(--accent)', textUnderlineOffset: '.3em', transition: 'background-color .2s' }, { 'aria-pressed': 'false' });
       return s.el;
     }));
     const ask = h('p', { class: 'small muted', 'aria-live': 'polite' }), below = h('div', { class: 'stack' });

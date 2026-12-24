@@ -40,7 +40,7 @@ export default exercise({
   play(stage, t, ctx) {
     const lang = langOf(ctx), under = 'underline dotted 1px var(--faint)';
     let found = false;
-    const sentences = t.text.map((s, i) => piece(i, rich(s), { textDecoration: under, textUnderlineOffset: '.4em' }));
+    const sentences = t.text.map((s, i) => piece(i, rich(s), { paddingBlock: '.6em', textDecoration: under, textUnderlineOffset: '.4em' }));
     const text = h('div', { class: 'card spot-text', lang }, sentences.map((s) => [s, ' ']));
     const ask = h('p', { class: 'small muted' }, 'One sentence is wrong. Tap it.');
     const out = wayOut('Show me the sentence', () => { ctx.slip(); if (found) solve(); else open(); });

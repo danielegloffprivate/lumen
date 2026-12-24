@@ -1,4 +1,4 @@
-// The settings on the Profile screen, one function per panel. What you use most comes first, technical things fold away.
+// The settings on the Settings screen, one function per panel. What you use most comes first, technical things fold away.
 import { h, toast, confirmDialog, field, fold } from '../core/ui.js';
 import { getSettings, setSettings, MODELS, PASS_MARKS } from '../core/store.js';
 import { db, STORES } from '../core/db.js';

@@ -1,4 +1,4 @@
-// Profile: learning, sync, backup, app, Claude, deleting. Everything folds away; only the first is open.
+// Settings: learning, sync, backup, app, Claude, deleting. Everything folds away; only the first is open.
 import { h, topbar, panel } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { query } from '../core/router.js';
@@ -9,7 +9,7 @@ import { learningPanel, appPanel, claudePanel, deletePanel } from './settings.js
 
 async function profileView(root, focus) {
   const wanted = query().get('open') || focus; // #/settings?open=claude: straight to that part
-  root.append(topbar(focus === 'settings' ? 'Settings' : 'Profile', { back: null }));
+  root.append(topbar('Settings', { back: null }));
   const line = h('span', { class: 'row-line' }, '');
   const offLine = onSyncStatus((s) => {
     const bad = ['error', 'signed-out'].includes(s.state);

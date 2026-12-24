@@ -19,8 +19,14 @@ def('Prozent', { pct: 1 }); def('Prozentpunkte', { pct: 1 });
 const WORDS = { Meter: 'm', Kilometer: 'km', Zentimeter: 'cm', Millimeter: 'mm', Gramm: 'g', Kilogramm: 'kg', Tonnen: 't', Tonne: 't', Liter: 'l', Milliliter: 'ml',
   Sekunden: 's', Sekunde: 's', Minuten: 'min', Minute: 'min', Stunden: 'h', Stunde: 'h', Std: 'h', Tage: 'd', Tagen: 'd', Tag: 'd', Jahre: 'a', Jahren: 'a', Jahr: 'a',
   Newton: 'N', Joule: 'J', Kilojoule: 'kJ', Watt: 'W', Kilowatt: 'kW', Volt: 'V', Ampere: 'A', Pascal: 'Pa', Kelvin: 'K', Kilowattstunden: 'kWh' };
+const ENGLISH = { m: 'metres', km: 'kilometres', cm: 'centimetres', mm: 'millimetres', g: 'grams', kg: 'kilograms', t: 'tonnes', l: 'litres', ml: 'millilitres',
+  s: 'seconds', min: 'minutes', h: 'hours', d: 'days', a: 'years', N: 'newtons', J: 'joules', kJ: 'kilojoules', W: 'watts', kW: 'kilowatts', V: 'volts', A: 'amperes',
+  Pa: 'pascals', K: 'kelvins', kWh: 'kilowatt hours' };
 const PREFIX = { T: 1e12, G: 1e9, M: 1e6, k: 1e3, h: 1e2, d: 0.1, c: 0.01, m: 1e-3, 'µ': 1e-6, n: 1e-9, p: 1e-12, f: 1e-15 };
 const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+
+/** A unit in an English message: Meter → metres; m/s stays. */
+export const unitName = (text) => (own(WORDS, text) ? ENGLISH[WORDS[text]] : text === 'Prozent' ? '%' : text);
 
 /** One symbol, also with a prefix or written together with others (kWh, Nm, kgm). */
 function symbol(s) {

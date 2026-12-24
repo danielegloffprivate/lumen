@@ -70,7 +70,7 @@ function sentence(plan, ep, activity) {
 
 function pastCard(part) {
   return h('div', { class: 'card stack' },
-    h('h2', null, german(`${part.part}. Teilprüfung`), ': this date has passed'),
+    h('h2', null, `${part.part === 1 ? 'First' : 'Second'} part: this date has passed`),
     h('p', { class: 'muted' }, 'If you take this part again, enter the next date and the plan starts from there. If it is done, leave everything as it is.'),
     h('a', { class: 'btn block', href: setup(`part${part.part}`) }, 'Enter the next date'));
 }

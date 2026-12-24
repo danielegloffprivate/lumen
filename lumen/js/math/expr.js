@@ -1,7 +1,7 @@
 // A small, safe math expression engine (no eval): parse → evaluate → LaTeX, plus answer checking.
 // Understands what students type: 2x^2-3x+1, 3(x+1), sqrt(2)/2, √2, π, 0,5 (decimal comma), x², |x|, 5!, sin(x), ln(x),
 // 1'200, 1 200, 1 1/2, ½, 2e5, 10⁴, 2,5x10^-3, sin 2x, sin²(x), log2(8), sin(30°)…
-import { readUnit, sameUnit, looksSame } from './units.js';
+import { readUnit, sameUnit, looksSame, unitName } from './units.js';
 import { toDo } from './form.js';
 
 /** Rounding as in school: a half goes away from zero (-2.875 → -2.88), also when the computer stores 1.575 as 1.57499…. */
@@ -339,11 +339,11 @@ function readValue(part, spec = {}) {
     if (/^°$/.test(tail) && want?.dim !== 'deg1') { // 30° is an angle; in a task without degrees it is π/6
       if (!spec.degrees) return value(`${num}°`);
     } else if (/^(%|Prozent)$/.test(tail) && want?.dim !== 'pct1') {
-      if (want) return { message: `Give the result in ${want.text}.` };
+      if (want) return { message: `Give the result in ${unitName(want.text)}.` };
       share = !/%|Prozent|percent/i.test(spec.words || '');
       if (!share) { const x = value(num); return { ...x, other: x.v / 100 }; }
     } else if (want && !(got && sameUnit(got, want)) && !looksSame(tail, want.text)) {
-      if (!inText(tail, spec) || got) return { message: `Give the result in ${want.text}.` };
+      if (!inText(tail, spec) || got) return { message: `Give the result in ${unitName(want.text)}.` };
     } else if (!want && !inText(tail, spec)) {
       return { message: got ? 'Type only the number, without a unit.' : `Type only the number. I can’t read “${tail.slice(0, 20)}”.` };
     }
