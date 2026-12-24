@@ -52,7 +52,7 @@ export const stepLine = (d) => [d.subject, d.detail, d.min ? about(d.min) : ''].
 export const lessonTitle = (text) => h('span', { lang: 'de' }, rich(text));
 
 /** Minutes left of the whole day; on a short day ("5 minutes today") still those of the normal one. */
-export const dayLeft = (ep) => (ep.mini ? Math.max(0, ep.full - (ep.total - ep.left)) : ep.left);
+export const dayLeft = (ep) => ep.fullLeft;
 
 /** The whole day in one line, always the same words: what is left in total and which leg you are in. */
 export function dayLine(ep) {

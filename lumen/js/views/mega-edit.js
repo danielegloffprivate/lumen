@@ -95,7 +95,7 @@ export default async function megaEdit(root) {
           h('span', { class: 'small muted num' }, e.day === 0 ? (dayLeft(ep) > 0 ? `${fmtMin(dayLeft(ep))} left` : 'done') : fmtMin(e.goal))),
         e.complete ? h('p', { class: 'small muted' }, 'Today’s part is done.') : null,
         whole && rhythm.echoes && due && !e.complete
-          ? h('p', { class: 'small muted' }, `${plural(due, 'question')} will come back, between the steps, up to ${rhythm.echoes} at a time.`) : null,
+          ? h('p', { class: 'small muted' }, `Questions come back between the steps, up to ${rhythm.echoes} at a time.`) : null,
         rows.length ? h('ol', { class: 'path' }, whole ? rows : rows.slice(0, SHORT))
           : e.complete ? null : h('p', { class: 'small muted' }, 'Nothing left to play. Add material or switch on the ready-made blocks.'));
     }), ...[
@@ -248,7 +248,7 @@ export default async function megaEdit(root) {
       choice('review', 'Repetition of a finished block', 'After 3 days, then 6, 12, 24 and 30. Never in the middle of a story.',
         [[3, 'Every 3rd'], [5, 'Every 5th'], [0, 'Off']]),
       choice('explain', 'Explain it in your own words', 'Two sentences about a block you finished.', [[5, 'Every 5th'], [10, 'Every 10th'], [0, 'Off']]),
-      choice('oral', 'Oral exam question', 'For subjects with an oral exam, after your first finished story there.',
+      choice('oral', 'Oral exam question', 'In subjects with an oral exam, after your first story there. At most once a day per subject.',
         [[8, 'Every 8th'], [16, 'Every 16th'], [0, 'Off']]),
       usual);
   }

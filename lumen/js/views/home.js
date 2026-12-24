@@ -2,7 +2,7 @@
 // Everything else lives in the sidebar.
 import { h, menuButton } from '../core/ui.js';
 import { icon } from '../core/icons.js';
-import { dayKey } from '../core/store.js';
+import { dayKey, dateKey } from '../core/store.js';
 import { loadPlan, fmtMin } from '../matura/plan.js';
 import { episodeToday, nextStep, getMega, MINI_EPISODE } from '../matura/mega.js';
 import { onReady } from '../matura/readymade.js';
@@ -42,7 +42,7 @@ export default async function home(root) {
     const { plan, prog, activity, subjects } = ctx;
     const stale = () => gone || my !== seq;
     if (stale()) return;
-    if (!plan.ready) { needsSetup(plan.reason); return; }
+    if (!plan.ready) { needsSetup(plan); return; }
     const ep = await episodeToday(plan);
     const cliff = ep.state === 'new' ? (await getMega()).cliff : null; // last night's teaser comes true
     const { episode: next, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer: cliff && cliff.date !== day ? cliff.slot : null });
@@ -75,9 +75,10 @@ export default async function home(root) {
     map.progress(ep.total ? 1 - Math.max(0, ep.left) / ep.total : 0);
   }
 
-  function needsSetup(reason) {
+  function needsSetup({ reason, parts = [] }) {
     button.href = setupLink(reason);
     if (reason === 'setup') put('Start', 'Choose your subjects', `${about(2)}, then your first story`);
+    else if (parts.some((p) => dateKey(p.examDate) === dateKey())) put('Exam day', 'Good luck today', 'After it you can enter a new date here');
     else if (reason === 'past') put('Your exam dates have passed', 'Enter the next date', 'Then the plan starts from there');
     else put('One thing is missing', 'Enter your exam date', 'Lumen plans every day back from it');
     fill(today); fill(where); fill(wins);
