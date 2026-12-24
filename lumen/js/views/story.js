@@ -295,9 +295,11 @@ export default async function storyView(root, { id }) {
     return step?.block?.id === id && /#\/story\//.test(step.href) ? { step } : { leave: true };
   }
 
+  /** While the next screen is worked out, one tap is enough. */
+  const lock = () => stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; });
   async function nextScene() {
     if (!ending) { d.solved = true; await sceneEnd(stage); } // a scene without any question
-    stage.querySelectorAll('.btn').forEach((b) => { b.disabled = true; }); // one tap is enough
+    lock();
     const end = await ending;
     ending = null;
     if (!root.isConnected) return;
@@ -345,6 +347,7 @@ export default async function storyView(root, { id }) {
     const opening = r.kind === 'opening';
     const step = async () => {
       if (r.k >= list.length) {
+        lock();
         await logActivity({ type: 'echo', ms: timer.ms(), score: r.score, max: r.max, blockId: id, topicId: lb.topicId });
         timer.reset();
         return done(r.score, r.max);

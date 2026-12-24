@@ -129,10 +129,11 @@ export function explainStep(c) {
   return e ? { kind: 'explain', x: e.x, block: e.block, title: e.block.title, label: 'Explain it back in 2 sentences', href: `#/play/${e.block.id}/explain?mega=1`, min: 3 } : null;
 }
 
-/** One oral exam question in a subject with an oral exam and something covered. */
+/** One oral exam question in a subject with an oral exam and a finished story: nobody is asked about what they never learned. */
 export function oralStep(c) {
   const last = c.mega.history?.at(-1);
-  const [x] = c.plan.subjects.filter((s) => !s.over && c.allowed(s) && s.st.covered > 0 && s.st.syllabus?.exam?.oral && s.subject.slot !== last)
+  const [x] = c.plan.subjects.filter((s) => !s.over && c.allowed(s) && s.st.syllabus?.exam?.oral && s.subject.slot !== last
+    && s.st.blocks.some((b) => c.prog.get(b.id)?.storyDone))
     .sort((a, b) => b.urgency - a.urgency);
   return x ? { kind: 'oral', x, title: `${x.subject.name}: oral exam`, label: 'Oral exam: 1 question, speak 2–3 min', href: `#/oral/${x.subject.slot}?mega=1`, min: 7 } : null;
 }
