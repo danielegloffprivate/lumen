@@ -33,7 +33,18 @@ export function rich(text) {
   String(text ?? '').split(/(\$\$[^$]+\$\$|\$[^$\n]+\$|\*\*[^*]+\*\*|(?<![\p{L}\p{N}*)])\*(?=[^\s*])[^*$\n]*[^\s*$]\*(?![\p{L}\p{N}*(]))/gu).forEach((part) => {
     if (/^\*\*[^*]+\*\*$/.test(part)) frag.append(h('strong', null, withMath(part.slice(2, -2), textNode)));
     else if (/^\*[^*]+\*$/.test(part)) frag.append(h('em', null, textNode(part.slice(1, -1))));
-    else if (part) frag.append(withMath(part, textNode));
+    else if (part) {
+      // The full stop after a short formula stays on its line: browsers may break there, and the stop would open the next line
+      const formula = frag.lastChild, stop = part.match(/^[.,;:!?)»]+/)?.[0];
+      if (stop && formula?.className === 'math-inline' && formula.dataset.short) {
+        const keep = h('span', { class: 'nowrap' });
+        formula.replaceWith(keep);
+        keep.append(formula, textNode(stop));
+        part = part.slice(stop.length);
+      }
+      if (part) frag.append(withMath(part, textNode));
+      if (/^\$[^$]{1,30}\$$/.test(part) && frag.lastChild?.dataset) frag.lastChild.dataset.short = '1';
+    }
   });
   return frag;
 }
