@@ -31,9 +31,11 @@ export function itemsOf(lb) {
   if (!lb) return [];
   const out = [];
   const add = (kind, text, q) => out.push({ key: keyFor(kind, text), blockId: lb.id, ...q });
+  // A scene's own question often needs the scene's text ("How fast is the drone?"). Its practice tasks stand on
+  // their own and come back instead; scenes without practice bring their text along (context).
   (lb.story?.scenes || []).forEach((sc) => {
     const c = sc.challenge;
-    if (c && !c.exercise && c.options?.length) add('s', c.prompt, { prompt: c.prompt, options: c.options, answer: c.answer, explain: c.explain });
+    if (c && !sc.practice?.length && !c.exercise && c.options?.length) add('s', c.prompt, { context: sc.narration, prompt: c.prompt, options: c.options, answer: c.answer, explain: c.explain });
   });
   practiceOf(lb).forEach(({ task: t }) => add('p', t.prompt, t.type === 'choice' ? { prompt: t.prompt, options: t.options, answer: t.answer, explain: t.explain } : { prompt: t.prompt, task: t, explain: t.explain }));
   (lb.quiz || []).forEach((q) => add('q', q.question, { prompt: q.question, options: q.options, answer: q.answer, explain: q.explain }));

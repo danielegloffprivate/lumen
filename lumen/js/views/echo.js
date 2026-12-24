@@ -1,6 +1,6 @@
 // A short round of single questions (memory echoes, the daily warm-up): one at a time, with the confidence tap.
 // Answers feed the spaced-repetition memory; the time counts as study time.
-import { h, dots, bar } from '../core/ui.js';
+import { h, dots, bar, rich } from '../core/ui.js';
 import { mcCard } from '../core/mc.js';
 import { recordAnswer } from '../core/memory.js';
 import { logActivity } from '../core/store.js';
@@ -22,7 +22,8 @@ export function echoRound(stage, entries, { title = 'Echoes', intro = '', doneLa
     top.replaceChildren(h('div', { class: 'row spread' },
       h('b', null, title),
       entries.length > 1 ? dots(entries.length, i, i) : null));
-    body.replaceChildren(mcCard(item, {
+    const context = item.context?.length ? h('div', { class: 'narration', style: { marginBottom: '1rem' } }, item.context.map((t) => h('p', null, rich(t)))) : '';
+    body.replaceChildren(context, mcCard(item, {
       kicker: `${lb.title}${flag === 'surprise' ? ' · you were sure last time — and wrong' : ''}`,
       onAnswer: ({ ok, sure }) => { if (ok) score++; recordAnswer({ blockId: lb.id, key: item.key, ok, sure }); },
       nextLabel: i + 1 < entries.length ? 'Next' : 'Done',
