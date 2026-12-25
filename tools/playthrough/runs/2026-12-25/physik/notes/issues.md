@@ -18,3 +18,5 @@
 - D1 B3 "Vorsätze: von Piko bis Tera" comes after B2, but B2 already uses mega, milli, micro, nano, pico everywhere (B2 scene 1, 4) and its exam tests them. The prefixes should come first. Much is repeated: same rain on roof example, same fingernail example, M/m, cm2 to m2. Order wrong + repetition. Middle.
 - D1 B3 scene 12: "Am Rechner tippst du die Zehnerpotenz mit der Taste EXP oder EE", but Lumen's own calculator shows no such key (looked at the key list; "2nd" not tried yet). Small.
 - D2 B4 "Exponentialschreibweise" comes after B2 and B3, which already needed 10^-9, 832 mA, 8e-9/... , division of powers (B3 scene 8, 12). Should be first of the four blocks. Order wrong, middle for a pupil who does not know negative powers.
+- D1-2: the first six blocks are pure tools (units, powers, logarithm, vectors); ln/half-life comes 2 days in, long before anything that needs it. Order questionable: by the time of radioactivity it is forgotten. Small/middle.
+- D2 B6 "Vector route": feedback for a downward arrow reads "-6 across, -8 up", English and odd. Small.

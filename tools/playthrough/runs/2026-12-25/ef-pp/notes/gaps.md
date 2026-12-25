@@ -8,3 +8,8 @@
 - D2 B3 exam Q13 "Was liest man bei einem Buch im Überblicksschritt zuerst?" (Inhaltsverzeichnis / Register / Klappentext / letztes Kapitel): books never mentioned in the story, only Titel and Zwischenüberschriften of a text. (a) guessed Inhaltsverzeichnis.
 - D3 B4 scene 10: "Wie heisst dieser Aufbau?" -> "Dialektisch": word not in the scene, only "linear" is explained; solved by exclusion. (c Deutsch / small)
 - D3 B4 exam Q7 "beim dritten Analyseschritt (Gegenargumente suchen)": the numbered steps of the analysis are never listed in the story. (a) small, answer clear from the brackets.
+- D5 B6 exam Q4: Rousseaus «negative Erziehung» is asked, term never appeared in the story of B6. (b, taught on the same day in the NEXT block B7 scene 4: order wrong) guessed from Rousseau = optimistic. small.
+- D5 B6 exam Q10: Montessori «Baumeister seiner selbst» quoted, Montessori not introduced yet (b, the B6 end text announces her for the next block). small, solvable.
+- D5 B7 end summary: "Schulpflicht", "Freiarbeit", "Elementarbildung", "Lernen durch Tun" stand only in "Remember" (or as an option in scene 4), never explained in a scene. small (a).
+- D6 B7 exam Q4: options "Polarisation der Aufmerksamkeit" (Montessori) and "Pansophie" (Comenius): terms never taught, never explained afterwards. (a) small here, but probably wanted knowledge.
+- D6 B3 repetition exercise: "Die pädagogische Intervention hat subsidiär zu bleiben" in own words: "subsidiär" never explained (a), chosen by exclusion. small. Learned from it: subsidiär = nur eingreifen, wenn es das Kind allein nicht schafft.

@@ -7,4 +7,4 @@ Tiles exercise: tapped tile goes to top; tiles that were before it move +1, thos
 RULE: knowledge file = only what screens taught, complete but short; it is all I may use in the exam (LEARNER.md "Rule for the exam"). Doubts about app content -> issues.md.
 ./c = filter for card sorting (hides boxes, check their order first).
 ## Where
-Day 1 done. B1-B4 complete, B5 Procyte+Eucyte only exam missing (first thing day 2).
+Day 1 done. Day 2: B5 exam ok, B6 Mikroskop complete, B7 Chromosomen started.

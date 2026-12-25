@@ -1,14 +1,11 @@
 # State
-Instructions: /tmp/claude-0/s/814436315727/scratchpad/learners/LEARNER.md + /home/user/lumen/tools/playthrough/student.md
-Scripts in /tmp/claude-0/s/814436315727/scratchpad/learners/mathematik (only shorten clicking/output, do not answer): 
- p = the tool; q = p with shortened output (hides [n] keypad, Close, Hint=14 …); after an action all controls are shown, "look" shows everything
- c <option> <checkbtn> [think] = story choice: choose, check, go on;  n <number> [think] = story number (field 4, check 15, next 5);  w <word> = missing word (4,5,5)
- e <option> <next> [think] = exam choice; en <num> = exam number (next 16); en2 x y (next 17); en3 x y z <next> 
- d <num> = trainer (check 16, next 5); d2 x y = trainer two fields (check 17). After 3rd in a row: ./q tap 7 / tap 3 / tap 2 (finish, continue, next step)
- After story end: ./q tap 3 / tap 2 / look. After exam: hand in ./q tap 3 ; continue ./q tap 3 / tap 2
-Order per block: story → "you choose the step"/other exercise → block exam → trainer 3 in a row = complete.
-Day done when "Done for today" → ./p sleep , then look.
+Instructions: /tmp/claude-0/s/814436315727/scratchpad/learners/LEARNER.md + /home/user/lumen/tools/playthrough/student.md . Knowledge rule: only what the APP taught goes to notes/knowledge/mathematik.md (complete per block, own words).
+## My helper scripts (in /tmp/claude-0/s/814436315727/scratchpad/learners/mathematik; they only click/shorten, never answer)
+- ./p = tool; ./q = p with short output ("look" as last action = whole screen). Story numeric keypad hidden.
+- Story: ./c <option> <check> [think] ; ./n <number> [think] (field 4, check 15) ; ./f <term> (check 13) ; ./t <check> <text> ; ./w <word> ; "Read on" = ./q tap 4
+- Exam: at question 1: ./leaf (leafs through all questions, prints them, back to Q1) → ./ans opt:next =value:next "=2;-6:17" "=x,,y:next" … (next = number of "next" shown by leaf; for Q1 the first screen number) → ./hand (hands in; if passed goes on to trainer)
+- Trainer: ./d <value> (check 16) ; ./d2 x y ; ./d3 x y z ; third one: ./fin <check> value [v2 v3] (finishes and opens the next step)
+- After story end: ./q tap 3 / tap 2 / look . Warm-up: ./r <number>. Explain exercise: ./x "text" then ./q tap 5 / tap 3 ; end tap 2. Guess exercise: type 3 <slider>, tap 4, type 3 <value>, tap 17, tap 3.
+- Mega page: ./q tap 2 = go on. "Done for today" → diary/state, then ./q sleep / look , ./q tap 2
 ## Now
-Day 2 (29.12.26) running: B01-3 done; now B16-1 story (Lineare Funktionen).
-
-## Knowledge rule: only what app taught goes to knowledge (LEARNER.md last section "Rule for the exam"); write complete notes per block.
+Day 2 finished (29.12.26). Next: sleep → day 3: B55-1 scene 6 (Pythagoras).

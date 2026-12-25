@@ -11,3 +11,5 @@
 - D1 order (medium): block 40-3 (Exponentialfunktion, e, Logarithmus; uses Bernoulli Zinseszins, scene 15) comes BEFORE 40-1 (Einfache Zinsen und Zinseszins). The easier money block should come first; the compound-interest idea is assumed in 40-3.
 - D1 B40-1 exercise "Area fields" (small): task 3 of 3 is identical to task 1 (8000 Franken, 2 Jahre, 2 %).
 - D2 B40-2 scene 3 (small): formula "K = K0(1+[n m + k] i_rel)" – k is never explained (extra periods).
+- D2 B46-1 block exam (small): question 3 (gap) and question 7 (choice) ask the same ggT(1071,462). Gap options contain silly words ("ab", "Terminierung"), so gap questions are easy to guess.
+- D2 end (small, confusing): after the exam the result page says "Everything for today is done", but the Mega Story page then says "0 min left today · Leg 6 of 6" and still offers "Next: … trainer · about 7 min". Unclear whether the day is over.

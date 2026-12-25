@@ -37,3 +37,24 @@
 - B3: Lipide hydrophob, dissolve in unpolar solvents. Natural C=C mostly cis (only named). Fat also insulates and cushions organs; not a catalyst. Phosphatidylcholin = example of Phospholipid. Skin makes Vit D with sunlight. Amphiphile substances hold oil droplets in water: tails in oil, heads in water. Soap: same.
 - B4: proteins usually more than half of a cell's dry mass. Folding needs water, narrow pH range, right warmth. Keratin: many Disulfidbrücken; perm = open and re-tie them. Mutation of such a Cystein: Tertiärstruktur less stable. Transferrin = transport protein (only met in exercise). 250 AS = 750 bases mRNA.
 - B5: Penicillin disturbs building of Murein; cells without wall are spared. Bacterial Geissel = protein thread turning like propeller; sperm tail = bulge of the membrane, bends. S = how fast a particle sinks in the centrifuge (mass and shape). Kernhülle has pores.
+## B6 Eucyte im Mikroskop (day 2)
+- Sizes: Haar just under 0.1 mm, Hautzelle 20 µm, rotes Blutkörperchen 7.5 µm, Bakterium ~2 µm, Ribosom 20-30 nm, DNA 2 nm thick, H2O 0.3 nm, Atom 0.1 nm. Image size = size x magnification (7.5 µm x1000 = 7.5 mm).
+- Lichtmikroskop: max ~1500-2000x, colour, living cells, little preparation; no organelle details.
+- EM: electrons, much shorter wavelength -> finer detail, up to ~1 000 000x; coils' magnetic field bundles the beam; vacuum (air deflects electrons); black-white (colour added on computer); big, expensive, no living samples; embedding, cutting, Schwermetalle can alter structures.
+- TEM: beam goes through very thin section, flat picture of the inside; membranes dark. Path: source, high voltage, coil, section, more coils, Leuchtschirm/Kamera. REM (Raster): scans surface coated with metal (gold, conductive), spatial relief, no inside.
+- Mitochondrium: 0.5-1.5 µm thick, 0.8-4 µm long, Doppelmembran (outer smooth, inner folded = more area), own DNA, makes ATP with O2, "Kraftwerk".
+- Zellkern: biggest ball, Doppelmembran = Kernhülle with Kernporen (RNA goes out), Chromosomen; Nukleolus makes ribosomale RNA (for Ribosomen).
+- raues ER (Ribosomen): builds+folds proteins; glattes ER: no ribosomes, transport of substances; Golgi: stacks, modifies, sorts, distributes; way: raues ER -> Golgi -> Bläschen -> out. Lysosomen: break down with enzymes (old cell parts).
+- Pflanzenzelle: Zellwand, Chloroplasten (Plastiden; plants+algae, Photosynthese, own genome; 2 hulls, Stroma, Thylakoide with green pigment), Vakuole with Zellsaft up to 90 % volume.
+- History: Hooke 1665 "Zellen" in Kork; Brown 1831 Zellkern; Schwann 1839 all animals of cells; Golgi 1898 (light microscope); Ruska+Knoll 1931 first EM (TEM); REM 1965 on market.
+## B7 Chromosomen (day 2)
+- Chromatin = DNA wound around Histone (proteins) + other proteins, loose, single chromosomes not visible. Before division it condenses (verdichtet) to Chromosomen, visible in light microscope; information stays the same (doubling happened before).
+- X-form = ONE chromosome of 2 identical Schwesterchromatiden (each one DNA double strand) joined at Zentromer; at division each daughter cell gets one. 46 chromosomes doubled = 92 double strands.
+- Homologe Chromosomen: one from mother, one from father, same genes at same place, maybe different Allele (e.g. chromosome 9 blood group gene: A / 0). heterozygot = mischerbig.
+- haploid n = 1 set, diploid 2n = 2 sets. Human 2n=46, n=23. Fruchtfliege 8, Erbse 14, Zwiebel 16, Katze 38, Schimpanse 48, Hund 78; more is not smarter.
+- 44 Autosomen (22 pairs) + 2 Geschlechtschromosomen: XY man, XX woman.
+- Keimzellen haploid (22+1), else number would double each generation; Zygote = fertilised egg. Egg always X; sperm X or Y decides sex.
+## B8 Gen und Allel (day 2)
+- Gen = DNA-Abschnitt, usually plan for a Protein, determines a Merkmal; genes are inherited, not the trait/pigment itself. Allel = variant of a gene, new ones mostly by Mutation; Wildtyp-Allel = most frequent in nature. Genlocus = fixed place of a gene on the chromosome (same on homologous ones).
+- homozygot/reinerbig GG, gg (dominant or not doesn't matter); heterozygot/mischerbig Gg = Hybrid/Bastard. Diploid: 2 alleles per gene, one per parent. Keimzellen: only 1; Zygote again 2.
+- AB0: 3 alleles A, B, 0 in the population = multiple Allelie, each person only 2. AB = A+B; Blutgruppe 0 only with 00 (child of A0 x B0 can be 00).

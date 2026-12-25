@@ -38,3 +38,31 @@
 - Trübes Filtrat: Teilchen kleiner als Poren (oder kolloidal), Riss, falsch gefaltet, zu hoher Druck -> feinere Poren.
 - Gelöste Stoffe (Salz, Zucker, Alkohol) laufen durch: nicht filtrierbar, dafür z. B. Destillation. Klar heisst nicht rein; Bachwasser abkochen (Keime).
 - Auch Gase: Staubsaugerbeutel, Schutzmaske.
+## 02-2 Destillation (D2)
+- Trennt nach Siedetemperatur (thermisches Trennverfahren), auch gelöste Stoffe und Flüssigkeitsgemische. Meerwasser: Wasser siedet 100 °C, Salz weit über 1000 °C, bleibt im Kolben (wird immer salziger). Sand+Salz+Wasser: zuerst filtrieren, dann Filtrat destillieren.
+- Aufbau: Heizplatte, Rundkolben mit Siedesteinchen (gleichmässiges Sieden, kein Hochspritzen; oder Rührmagnet), Thermometer oben am Kopf (misst Dampf = Kopftemperatur), Liebigkühler, Vorlage. Kühlwasser unten hinein, oben hinaus (Gegenstrom, Mantel immer voll). Aufgefangene Flüssigkeit = Destillat.
+- Teilchen: Verdampfen = schnellste Teilchen überwinden die gegenseitige Anziehung, Abstand wird gross, Teilchen bleiben gleich. Kondensieren = Dampf gibt Energie ab, Teilchen langsamer, wieder flüssig.
+- Rechnen: 500 g mit 20 g Salz, 400 g Wasser weg -> 20/100 = 20 %.
+- Tiefster Siedepunkt geht zuerst über (Methanol 65, Wasser 100). Dampf nur angereichert, nicht rein -> einfache Destillation unvollständig.
+- Fraktionierte Destillation: Vorlage wechseln, wenn Kopftemperatur sich ändert; Zwischenfraktion separat. Nahe Siedepunkte: Kolonne (viele Male kondensieren+verdampfen).
+- Azeotrop: Gemisch siedet als Ganzes, Dampf = gleiche Zusammensetzung wie Flüssigkeit, nicht weiter trennbar. Ethanol (78 °C)/Wasser: Schluss bei ca. 96 %.
+- Luft verflüssigen und destillieren: N2 -196, Ar -186, O2 -183 °C. Edelgase: He -269, Ne -246, Ar -186, Kr -153, Xe -108: kleine leichte Teilchen sieden tief, grosse schwere höher.
+- Erdöl-Fraktionen: Gase, Benzin, Kerosin, Diesel, Heizöl; Schmieröl im Vakuum; Rückstand Bitumen (Strassenbau).
+- Siedetabelle: Aceton 56, Ethanol 78, Wasser 100, Glycerin ca. 290, Quecksilber 357 °C.
+- Filtration Pumpen: Wasserstrahl- oder Membranpumpe (02-1).
+## 05-1 Element und Isotope (D2)
+- Element = alle Atome mit gleicher Protonenzahl (Ordnungszahl Z). Massenzahl A = Z + N. Nukleonen = Protonen und Neutronen. Schreibweise C-14 = 14 oben links am C, 6 unten links.
+- Nuklid = Atomsorte festgelegt durch p- und n-Zahl. Isotope = gleiches Z, anderes N (isos gleich, topos Ort: gleicher Platz im PSE). Gleiche Massenzahl != gleiches Element (Ar-40 18 p, Ca-40 20 p, K 19).
+- Deuterium 1p 1n, schweres Wasser D2O (10 Neutronen). Tritium radioaktiv.
+- Isotope reagieren gleich (gleiche Elektronenhülle), nur etwas anders schnell; Isotopeneffekt am grössten bei H (Massen 1:2:3), klein bei Uran.
+- Reinelement: natürlich nur ein Nuklid (22 Elemente, z. B. Bismut). Mischelement: Isotopengemisch (69; Cl 76 % Cl-35, 24 % Cl-37; Cu-63/65). Zahl im PSE = nach Häufigkeit gewichteter Mittelwert (Cl 35,45; Cu 63,55 -> Cu-63 häufiger).
+- Z: H 1, He 2, Li 3, Be 4, B 5, O 8, Cl 17, Cu 29, U 92.
+- 02-1 (explain D3): kolloidal = so fein verteilt, dass Teilchen in der Schwebe bleiben und Filter passieren können.
+## 06-1 Ordnungszahl, Kernladung, Valenzelektronen (D3)
+- Ordnungszahl Z (ganze Zahl im PSE-Feld, unten links) = Protonenzahl = Kernladungszahl (Kernladung +Z) = Elektronenzahl im neutralen Atom. Kommazahl = Atommasse.
+- Valenzelektronen: Schalen füllen (2, 8, Rest). Z 14: 14-10 = 4. Z 7: 5 aussen, 3 fehlen bis voll.
+- Periode = Zahl der Schalen, Hauptgruppe (I-VIII) = Valenzelektronen. Rückwärts: P3, HG VI: 2+8+6 = 16; P2, HG IV: 2+4 = 6.
+- Ion: Na gibt Aussenelektron ab -> Na+, Z bleibt 11. Al gibt 3 ab: Z 13, 10 Elektronen.
+- Gleiche Hauptgruppe = gleich viele Valenzelektronen = ähnliche Reaktionen (Li, Na, K; F und Cl). Reaktionen laufen über die äusserste Schale.
+- Ausnahme Helium: HG VIII, aber nur 2 Valenzelektronen, Schale voll.
+- HCl: Chlor benutzt nur ein Elektron für die Bindung, sechs bleiben bei ihm.

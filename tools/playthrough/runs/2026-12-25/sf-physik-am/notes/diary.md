@@ -1,2 +1,3 @@
 # diary
 - Day 1 (28.12.26), 3 h 54 min: blocks 35-1 (Stichprobe), 40-3 (Exp/Log), 40-1 (Zinsen) all complete. 3 exams: 19/19, 20/20, 19/19. Logs were new and went surprisingly smoothly thanks to tiny steps; long day in one single sitting, the last hour of interest calculation is tiring. Lots of repeats with identical numbers.
+- Day 2 (29.12.26), 4 h 4 min: 40-2 (unterjährig/stetig), 46-1 (euklidischer Algorithmus), 08-3 (Vektoren) complete. Exams 20/20 each. Explain-in-own-words tasks and 5-question review are good. Interest rates again and again with nearly the same numbers: boring. sin/cos had to be taken on trust.

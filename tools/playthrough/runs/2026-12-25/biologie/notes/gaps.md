@@ -9,3 +9,6 @@
 - Day 1, B4 scene 4: "Wasserstoffbrücken" used without explanation what they are/why they form. (c: Chemie, Bindungen) small.
 - Day 1, B4 sort exercise 3: card "Transferrin" -> box Transport; never mentioned in the block. Guessed from the name (trans-). (a) small, guessed.
 - Day 1, exams B3 Q6 / B4 Q4: "Katalyse", "katalysieren" never explained (story only says "beschleunigen Reaktionen"). (b?) small.
+- Day 2, B7 "Chromosomen" scene 4: word "Allel" and "heterozygot, also mischerbig" used without saying what an Allel is (variant of a gene is only to be guessed from "Allel A / Allel 0"). (b, check genetics later) small-medium.
+- Day 2, B7 swap exercise: feedback says "Das passt zur Metaphase"; Metaphase never explained yet. (b) small.
+- Day 2: "Allel/heterozygot" (needed in B7 incl. its exam Q3 "heterozygot (Aa)") is explained only in the NEXT block B8 "Gen und Allel". (b) order: B8 should come before B7.

@@ -2,3 +2,5 @@
 - D1 22-1 scene 4 (small, b): explanation says "parnassien" before the word is introduced.
 - D1 11-4 scene 14 practice 2 (medium, a): "Elle parle de son travail à Marie" wants order "lui en". Only le/la/les before lui/leur was taught; "En vient toujours en dernier" comes only in the correction. Guessed "en lui" -> wrong.
 - D1 11-1 scene 8 (small, a): extra -t- in "a-t-il" used, not explained.
+- D2 11-3 scene 3 (small, a/b): "Elle les leur a envoyées" shows participle agreement with preceding COD; never explained so far.
+- D2 15-1 (medium, a): phonetic alphabet (IPA) used from the first scene, never introduced.

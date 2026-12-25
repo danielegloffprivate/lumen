@@ -11,3 +11,11 @@
 - D1 b02 exam: gap questions with impossible options of another word type ("10 °C ... wie ___ mm": 20 / Arid / Kontinentales Klima / 5), so guessable without knowledge. Moderate.
 - D1 b04 sc9 (Luftbilder): in the picture of the false-colour coding the boxes "Grün" are drawn white/grey, not green, while Rot is red and Blau is blue. In a lesson exactly about which colour is shown. Moderate. ir.png
 - D1 general: distractors from other topics ("Eine Wahlumfrage", "Ein Klimadiagramm" for "Welches Hilfsmittel beim Verorten?") make questions trivial.
+- D2 b06 exercise (cause chain): wrong options absurd ("Dein Velo wird im Kanal gebaut", "Der Regen fliesst bergauf", "Die Schweiz bekommt einen Hafen am Meer") -> no thinking needed. Small-moderate.
+- D2 b05 sc8 (Seemeile): question "Wie weit ist das ungefähr?" refers to a pilot's sentence three paragraphs and one picture higher; unclear on its own. Small.
+- D2 explain-exercise (b03) "Explain Lineare / logarithmische Skala": model answer "Zwei Arten von Skalen; welche vorliegt, klärst du vor dem Ablesen." explains nothing, so I can't check myself. Moderate.
+- D2 explain-exercise: self-rating only ("Solid" counts as right); a lazy learner gets 100 % for anything. Small.
+- D2 b08 exam gaps: grammar/capital letters give away the answer: "Die ___ Ebene umfasst die ganze Welt": nationalen / globale / Kontinentale Ebene / regionalen; "gehört zur ___ Ebene": globale / Lokale Ebene / regionalen / Massstabsebene. Only one option fits the sentence. Moderate (happens in every exam, see b02).
+- D2 b04 exam: Q2 ("Zur Deutung nutzt man auch Texte, Grafiken und Tabellen") gives the answer to Q6 ("Texte, Grafiken oder ___"). Small.
+- D1-2 general: the "last questions" and "Do you still know" repeat the same items with identical wording; true recall not tested. Exam questions are new, good.
+- D2 b09 sc2 practice 2 "Wie viele Minuten früher geht die Sonne in A auf?": answer field shows the unit "A" (ampere? place name) instead of min. Bug, second wrong unit after b02 (°C for months). Small-moderate. unitA.png

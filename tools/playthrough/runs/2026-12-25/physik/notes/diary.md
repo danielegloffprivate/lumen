@@ -1,2 +1,3 @@
 # Diary
 - D1 (28.12.26, 4 h 03): B1 SI-Basisgrössen (exam 15/15), B2 Abgeleitete Einheiten (19/19, trainer done), B3 Vorsätze (19/19, trainer open). Easy, everything right, many repeats. 3-4 times the same question is dull. Four hours of physics in one go is long. About 1 h of it was my own detour in the B2 exam overview.
+- D2 (29.12.26, about 4 h): trainer B3, recall 5/5, explained in own words 4x, B4 Exponentialschreibweise (18/18), B5 Logarithmus (20/20), B6 Vektoren (20/20), started B7 Grenzwert (4 of 16). ln and vectors were new but well explained in small steps. Still no real physics (all tools). Tiring at the end.

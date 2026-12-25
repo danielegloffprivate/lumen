@@ -4,3 +4,4 @@ Story: 3 options -> tap N / tap 6 / tap 6; 4 options -> tap N / tap 7 / tap 7; t
 Day loop: play until "Done for today", then sleep, look.
 Next: day 2 (after sleep), block 03-2 scene 3.
 RULE: knowledge file only from app screens, complete but short (LEARNER.md last section "Rule for the exam"). Exam checker compares with screen log.
+Next: day 3, exam of 14-1. hand = hand in + continue + begin next.

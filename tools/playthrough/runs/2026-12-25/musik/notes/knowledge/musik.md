@@ -52,3 +52,27 @@
 - Phrase = musikalischer Gedanke, aus Motiven (kleine Tongruppen). Phrasierung = Lautstärke, Rhythmik, Artikulation, Pausen. Phrasierungsbogen = als Einheit gestaltete Phrase; eingeführt von Hugo Riemann; Gegner Heinrich Schenker 1925 "Weg mit dem Phrasierungsbogen". Nötig ab Wiener Klassik: Musik komplexer, metrisch freier. Grenze erkennen: lange Note oder Pause auf schwerer Zählzeit.
 - Barock: Komma (Couperin), Atemzeichen (Schütz) = frühe Gliederungszeichen; gilt auch am Klavier.
 - Zählzeit = Grundschlag innerhalb des Takts (B6).
+
+## Block 8 Alle Tonarten mit ihren Vorzeichen
+- Kreuze: fis cis gis dis ais eis his. b: b es as des ges ces fes. Immer die ersten, ohne Lücke.
+- Kreuz-Dur: G1 D2 A3 E4 H5 Fis6 ("Geh Du Alter Esel Hol Fische"). Letztes Kreuz + Halbton = Dur-Grundton.
+- b-Dur: F1 (Ausnahme, auswendig), B2, Es3, As4, Des5, Ges6, Ces7. Vorletztes b = Grundton. C-Dur/a-Moll: keine.
+- Moll = kleine Terz (3 Halbtöne) unter Dur: e/G, h/D, fis/A, d/F, g/B, c/Es. Schlusston entscheidet Dur/Moll. Molltonart: erst kleine Terz hinauf zu Dur.
+- Enharmonisch gleiche Tonarten: Vorzeichen zusammen immer 12 (H-Dur 5# = Ces-Dur 7b; Fis 6# = Ges 6b).
+- Quintenzirkel: oben C; rechts +1 Kreuz (G,D,A..), links +1 b (F,B,Es,As). Nachbarn liegen eine Quinte auseinander.
+- B8 weitere Beispiele: h-Moll 2#, cis-Moll 4#, dis-Moll 6# = es-Moll 6b, b-Moll 5b (Des).
+
+## Block 9 Intervalle und Dreiklänge in Dur und Moll
+- Intervall = Abstand zweier Töne, in Halbtönen: Prime 0, kl. Sekunde 1, gr. Sekunde 2, kl. Terz 3, gr. Terz 4, Quarte 5, Tritonus 6, Quinte 7, kl. Sexte 8, gr. Sexte 9, kl. Septime 10, gr. Septime 11, Oktave 12.
+- Rein: Prime, Quarte, Quinte, Oktave. Gross/klein: Sekunde, Terz, Sexte, Septime.
+- Merklieder: O Tannenbaum = Quarte (g-c); Alle meine Entchen = grosse Sekunde (c-d); Alle Vögel sind schon da = grosse Terz (gebrochener Durakkord); Morgen kommt der Weihnachtsmann = Quinte.
+- Dreiklang = zwei Terzen übereinander: Grundton, Terz, Quinte. Dur 4+3 (c e g, f a c), Moll 3+4 (c es g, a c e, e g h), vermindert 3+3 (aussen 6), übermässig 4+4 (aussen 8). Dur oft fröhlich, Moll oft traurig; beide aussen reine Quinte.
+- Tritonus F-H = übermässige Quarte, 6 HT. Dissonant: Sekunden, Septimen, Tritonus (reiben sich). Konsonant: Terzen, Sexten (seit etwa 1500), Quinte, Oktave.
+- Umkehrung (unterer Ton Oktave höher): Stufenzahlen zusammen 9, Halbtöne zusammen 12; gross<->klein, rein bleibt rein. Kl. Sexte -> gr. Terz; kl. Terz -> gr. Sexte.
+
+## Block 10 Akkorde auf den Stufen: Tonika, Subdominante, Dominante und Kadenz
+- Auf jeder Stufe der Tonleiter zwei leitereigene Terzen stapeln, römische Zahlen: C-Dur I c-e-g, II d-f-a, III e-g-h, IV f-a-c, V g-h-d, VI a-c-e. In Dur: I, IV, V = Dur; II, III, VI = Moll; VII = vermindert.
+- Funktionen: Tonika (I) Ruhepol, zu Hause; Subdominante (IV) führt weg; Dominante (V) Spannung, zieht zur Tonika (Name lat. "herrschen").
+- Kadenz = Schlussformel aus Akkorden, rundet ab wie Satzzeichen. Vollkadenz I-IV-V-I = T-S-D-T (C-F-G-C).
+- Andere Tonarten: Leiter abzählen. G-Dur: T G, S C, D D (d-fis-a). D-Dur: S G. F-Dur: S B (b-d-f), D C (c-e-g).
+- Halbschluss: Zeile endet auf der Dominante, offen wie Komma. Ganzschluss: V-I, wie Punkt.

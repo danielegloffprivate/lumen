@@ -45,3 +45,45 @@
 - Short of time: read first + last sentence of each paragraph. Last sentence jobs: sum up, stress the point, restate topic sentence, lead into next paragraph.
 - Paragraph types: introductory (previews main ideas, scope, writer's attitude), transitional (short, links parts), summarizing (restates, may draw conclusions).
 - (exercise) Small words like 'slightly' carry meaning; 'twice' makes a claim too big. slightly more = a little more. Transitional paragraph = short bridge.
+## Block 7 Tracking speakers in a discussion (listening)
+- Before listening: read the questions, count speakers, dialogue or monologue (one speaker)? In an interview the interviewer's questions match the sheet's questions = cue that the answer comes.
+- Turn-taking (Sacks, Schegloff, Jefferson): one at a time; transition relevance place = spot where a turn may end. 3 rules in order: 1 current speaker selects next ("What do you think, Ben?"), 2 a listener self-selects ("Well, I see it differently"), 3 current speaker goes on.
+- End of turn: timing, pitch, gaze (look back at next speaker), gestures. Terminal overlap = starts a moment too early, no rudeness; interruption = cuts in although the other wants to go on. Continuer = "mm hm", "uh huh": listening, no claim to the turn.
+- Discourse markers: do not change truth, organise the talk. Interpersonal: Exactly (agree), I'm not sure (polite disagreement). Cognitive: oh (just realised), uhh (hesitation), I mean (rephrase). Structural: first of all, then, secondly, in the end, all in all, to sum up, so. Contrast: but, however, on the other hand. in other words = same more simply. Benefit + but + drawback = mixed view.
+- (exercise) Polite disagreement: "I see your point, but I am not sure that it works for everyone." The opinion comes after the "but".
+## Block 8 Word forms and sentence structure
+- Plural: -(e)s; irregular foot-feet, woman-women, child-children; no change: sheep, series.
+- Possessive: singular 's (my friend's bag, the teacher's cars), irregular plural 's (the children's room), plural in -s only ' (my friends' bags).
+- Verb forms: write - writes - writing - wrote - written; go-went-gone; speak-spoke-spoken; eat-eaten. Only be has more. Perfect = have/has + past participle (I have written). Passive = be + past participle (was built). Progressive = be + -ing.
+- Questions: do-support when no special verb: Does he play? (does takes -s, main verb base form); Did you hear (not heard). No do with be, helping have, modals (can, must, will, never -s; Must she go?), and when the question word is the subject (Who lives here?).
+- Negation: do/does/did not + base form. Only one negative: I don't know anything / I know nothing.
+- Word order SVO, no case endings; object pronouns me, him, her, us, them. Nothing between verb and object: He opened the door quietly (adverb of manner after object).
+- Comparison: fast-faster-fastest; big-bigger-biggest (double consonant); happy-happier-happiest (y->i); interesting - more - most; good-better-best; bad-worse-worst; never both.
+- Indirect question: statement order, no do: Do you know when the bus leaves? / where he went? (tense goes to the verb).
+## Block 9 UK and USA: why they think the way they do
+UK
+- Romans 43-410 (almost 400 years); Hadrian's Wall begun 122, northern border; -chester from Latin castra = camp (Manchester, Winchester). Vikings: Lindisfarne 793, York 866; -by = village (Whitby, Kirkby, Derby, Grimsby). Normans 1066: French words (beef, court); Domesday Book 1086 (King William's land list).
+- 1707 England + Scotland = Great Britain. Church of England = mother church of Anglican Communion; Church of Scotland = separate, Presbyterian.
+- Empire -> Commonwealth of Nations (most former colonies): language, law, institutions stay (Kenya). India independent 1947.
+- Industrial Revolution from late 18th c. in Britain; owners rich, workers poor -> class conflict. Elizabeth Gaskell North and South 1854-55 (village south vs mill town "Milton" = Manchester). Stockton-Darlington railway 1825, Great Exhibition 1851.
+- Social mobility = rising into a higher class; Dickens Great Expectations (Pip).
+- Stiff upper lip = stoicism, self-discipline, hide feelings; Kipling's poem "If-" (1910: keep your head when all about you are losing theirs).
+- Pride and Prejudice satirises class and courtship (time before marriage; money and rank) in Regency England; yearly incomes Bennet 2000, Bingley 4000-5000, Darcy 10,000 pounds.
+USA
+- Jamestown 1607, Mayflower 1620; Declaration of Independence 1776 "all men are created equal" = root of the American Dream. First Amendment (1791) protects free speech, also sharp criticism of government.
+- Core values: individualism, egalitarianism (equal worth), faith in freedom. Melting pot of immigrants (Germans, Scotch-Irish 1720s-1775). Bible Belt = South, evangelical Protestantism.
+- Civil War began 1861, above all over slavery, ended slavery; Martin Luther King 1963 "I have a dream" (equality promised, not real for all).
+- American Dream = everyone free to build a better life through hard work; phrase popular through James Truslow Adams, The Epic of America 1931. Statue of Liberty = symbol; Ellis Island from 1892 checked immigrants.
+- Frederick Jackson Turner, Frontier Thesis 1893: moving border formed American democracy. Gold Rush 1849 = "California Dream", instant success. Shift: first democracy, liberty, equality; later wealth, upward mobility.
+- Willy Loman in Death of a Salesman (1949): chases success, never reaches it = dream as illusion.
+- (author not named) The Great Gatsby (1925): rich, huge parties, lonely; satirises materialism (belief that possessions matter most). Arthur Miller, Death of a Salesman (1949): Willy dies a broken man. Poll: dream still true 50% in 2010, 27% in 2024; social mobility in USA lower than in many European, esp. Nordic countries. Critics: dream hides slavery and genocide of Native Americans.
+- Gatsby is by Fitzgerald (named only in the summary list of block 9).
+- Commonwealth: voluntary, own sports games; Canada, India, Kenya in, USA not. Melting pot: differences blend; critics prefer "salad bowl": pieces stay visible side by side.
+- Subject-auxiliary inversion = special (helping) verb before the subject to form a question: She can dance -> Can she dance?
+## Block 10 Reading list: 3 works, 3 authors, 2 periods, 2 genres
+- Rules: at least 3 works, 3 different authors, 2 periods, 2 genres. Genre = category: poetry (lyric, epic; sonnet = 14 lines), drama (plays: tragedy, comedy), prose (novel, novella, short story). Period = stretch of literary history.
+- Chart: Elizabethan 1558-1603, Jacobean 1603-1625, Augustan 1714-1745, Romanticism 1798-1837, Victorian 1837-1901, Modernism from c.1901. Robinson Crusoe 1719 = Augustan.
+- New works: Bram Stoker Dracula 1897 (Victorian); Austen Emma 1815 (Romantic); Vanity Fair 1847; Hamlet c.1600.
+- Jane Eyre: orphan tells her own story, governess in the house of Mr Rochester, who hides a secret. Macbeth: three witches' prophecy drives a Scottish general to murder.
+- Valid list e.g. Macbeth + Jane Eyre + Mrs Dalloway. Lyrical Ballads has two authors, so the others must be by other writers.
+- turn-constructional unit (TCU) = unit a speaker turn is built from (only seen in the explain round).

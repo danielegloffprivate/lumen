@@ -41,3 +41,25 @@ RULE: only what the app showed on screen, nothing from outside. (Numbers B1..: o
 - Finanzkrise 1788: Einnahmen 503, Ausgaben 629 Mio Livres; ca. Hälfte Schuldendienst, Militär 1/4, Hof nur 6 %. Auch Krieg in Amerika kostete. Privilegierte sperrten sich gegen Steuern (auch Notabelnversammlungen 1787/88).
 - Generalstände = Versammlung aller 3 Stände, bestimmten über Steuern mit; zuletzt 1614 (absolute Könige wollten keine Mitsprache). Ludwig XVI. beruft sie ein, Eröffnung 5. Mai 1789 Versailles. Cahiers de doléances = Beschwerdehefte.
 - (Ergänzung B4) Konföderationsartikel = Übergangsverfassung, 1777 beschlossen, ab 1781 in Kraft.
+## B7 Aufklärung (ca. 1650-1800, Kernphase 1750-1780)
+- Kant 1784: Ausgang aus der selbstverschuldeten Unmündigkeit (= Verstand nur unter Leitung anderer nutzen; selbstverschuldet, wenn Mut fehlt). «Sapere aude!» Massstab Vernunft statt Tradition, Vorurteil, kirchliche Autorität; religiöse Toleranz.
+- Locke, «Zwei Abhandlungen über die Regierung» (um 1690): Menschen von Natur frei und gleich, Rechte auf Leben, Freiheit, Eigentum; Staat durch Vertrag, soll Rechte schützen; verletzt er sie -> Widerstandsrecht, Volk darf Regierung ersetzen.
+- Montesquieu, «Vom Geist der Gesetze» 1748: Gewaltenteilung Legislative (macht Gesetze), Exekutive (führt aus), Judikative (spricht Recht); begrenzt Macht, schützt Freiheit.
+- Rousseau, «Gesellschaftsvertrag» 1762: Volkssouveränität, Gemeinwille (volonté générale); Gegenidee zum Gottesgnadentum.
+- Wirkung: Unabhängigkeitserklärung 1776 (Jefferson) = Locke (statt Eigentum: Streben nach Glück; Zustimmung der Regierten; Recht, Regierung abzuschaffen); US-Verfassung 1787 = Montesquieu, erste mit Gewaltenteilung als Programm; Erklärung der Menschen- und Bürgerrechte 1789: Art. 3 Souveränität bei der Nation (Rousseau), Art. 16 ohne Gewaltenteilung keine Verfassung (Montesquieu).
+## B8 Revolution 1789
+- Definition Revolution: baut System grundlegend um, meist in kurzer Zeit, breite Basis im Volk; kann blutig oder friedlich sein. Putsch: kleine Gruppe übernimmt Macht, Gesellschaft bleibt. Reform: langsamer Wandel ohne radikalen Bruch.
+- 5.5.1789 Generalstände Versailles (ca. 1200 Abgeordnete); Abstimmung nach Ständen = 2:1 gegen 3. Stand (besser: nach Köpfen). Brot 3x so teuer. 17.6. Nationalversammlung (Vorschlag Sieyès) = Nation statt König als Quelle der Macht. 20.6. Ballhausschwur (Verfassung). 14.7. Sturm auf Bastille (nur 7 Gefangene, Symbol). 4.8. Verzicht auf Feudalprivilegien, Ende der Ständegesellschaft. 26.8. Erklärung der Menschen- und Bürgerrechte, 17 Artikel.
+- Art.1 frei und gleich an Rechten geboren; Art.2 Freiheit, Eigentum, Sicherheit, Widerstand gegen Unterdrückung; Art.3 Souveränität bei Nation; Art.6 Gesetz = Ausdruck des allgemeinen Willens, Ämter nach Fähigkeit; Art.16 Gewaltenteilung; Art.17 Eigentum heilig.
+- Vorbilder: Virginia Bill of Rights 1776, La Fayettes Entwurf; Montesquieu, Rousseau.
+- Verfassung 1791: Steuerzensus, nur Aktivbürger (Männer mit Mindeststeuer) wählen; Robespierre protestiert; Olympe de Gouges 1791 «Erklärung der Rechte der Frau und Bürgerin».
+## B9 Industrialisierung (England, Schweiz)
+- Beginn in England mit Textilindustrie: Hargreaves Spinning Jenny 1764, Arkwright Water Frame (Wasserkraft), Cartwright mechanischer Webstuhl 1784. Fabriken an Flüssen.
+- Dampfmaschine: Kohlefeuer->Kessel->Dampf->Zylinder->Kolben. James Watt Patent 1769: getrennter Kondensator, spart Kohle. Wasserkraft wichtiger bis 1830er; um 1870 Dampf ca. 90 % in GB.
+- Ludditen 1811/12 zerstören Maschinen (Schutz von Arbeit/Lohn). Heimgewerbe bricht zusammen -> Zug in Städte.
+- Stephenson Rocket 1829; Bahn = billiger Transport -> billige Kohle, mehr Käufer.
+- Manchester "Schockstadt"; Engels 1845 «Die Lage der arbeitenden Klasse in England». Soziale Frage = Massenelend der Arbeiter (Wohnungsnot, Kinderarbeit, tiefe Löhne). Factory Act 1833 mit Inspektoren.
+- Schweiz: wenig Kohle, Heimarbeit lange wichtig (1850: 130 000 Heim-, 42 000 Fabrikarbeiter); um 1800 Maschinengarn aus England -> vom Spinnen zum Weben, Spinnereien an Bächen; Eisenbahnnetz erst nach 1848, ca. 20 J. später. Liberales Handelsbürgertum (Zürich), Adam Smith «Wealth of Nations» 1776 (freie Wirtschaft, wenig Staat, gegen Zünfte/feste Preise). 1855 Polytechnikum (ETH). Strukturwandel: Landwirtschaft 57 % (1850) -> 37 % (1888). 1877 erstes eidg. Fabrikgesetz (nur teilweise Verbesserung, nicht für Heimarbeiter).
+- Landflucht lässt Städte rasant wachsen; Fabrikarbeit = lange Tage, harte Disziplin, Kinderarbeit.
+- (Übung B9) Fabrikgesetz 1833: 10-jährige Kinder höchstens 9 Std./Tag; staatliche Kontrolle war neu.
+- Manchester ca. 300 000 Einw.; Wohnungen/Kanalisation kamen nicht nach.

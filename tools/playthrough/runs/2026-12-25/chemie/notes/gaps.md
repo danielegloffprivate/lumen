@@ -5,3 +5,9 @@
 - D1, 04-1, scene 1: "α-Teilchen aus einem radioaktiven Strahler" never says what they are (charge comes in scene 2; that it is a He nucleus: not said). (c physics / a) small.
 - D2, 04-1 "Explain it in your own words" 2 of 2: "Explain Nuklid" - the word Nuklid was in no scene. Also "Nukleonen" used in the exam options of 04-1 (Q3, Q8) without explanation. (a) blocked (I had to say Not yet).
 - D2, 02-1 scene 5: feedback uses "kolloidal" without explanation (only one line in the 01-2 Remember card). (a) small.
+- D2, 02-2 Remember card: "nach Siedetemperatur (Dampfdruck)" - Dampfdruck never explained. (a) small.
+- correction D2: Nukleonen is explained in 05-1 scene 2, but the 04-1 exam (D1) already used it. (b) order. guessed/small.
+- correction D2: Nuklid is taught in 05-1 scene 3, three hours AFTER the "Explain Nuklid" task of 04-1. So (b): wrong order, blocked.
+- D2, 05-1 exercise "mark": Pair "Na und Na⁺" - ions not explained yet. (b) small, excluded by count "3 to find".
+- D3, "Explain kolloidal" (02-1): asked to explain a word that no scene explained; only the one-line card of 01-2 helped. (a) guessed.
+- D3, 06-1 scene 3: "in Elementarladungen" and "Bindung" (HCl benutzt nur ein Elektron) used without explanation. (c physics)/(b) small.

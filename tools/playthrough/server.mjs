@@ -146,6 +146,25 @@ const DO = {
     now = d.getTime(); await page.clock.setSystemTime(now); await page.reload(); before = new Set();
   },
 };
+/* Presses only what needs no decision: "Read on", "Next", "Begin the story" … Every screen on the way is shown. It stops at every
+   question, at every choice, and at everything it doesn't know. */
+const ON = /^(Read on|Next|Next scene|Practise it|Go on|Go on now|Begin the story|Start the story|To the last questions|Go on with scene \d+( of \d+)?|Finish the story)$/;
+const plain = () => page.evaluate((on) => {
+  const seen = (e) => e.checkVisibility() && !e.disabled && e.getAttribute('aria-disabled') !== 'true';
+  const top = document.querySelector('dialog[open]') || document.querySelector('#app');
+  if (!top || document.querySelector('dialog[open]')) return 0;
+  const open = [...top.querySelectorAll('.option, [role=radio], [role=slider], input, select, textarea')].filter(seen);
+  const next = [...top.querySelectorAll('.btn.primary')].filter(seen).filter((b) => new RegExp(on).test(b.innerText.trim()));
+  return !open.length && next.length === 1 ? +next[0].dataset.pn || 0 : 0;
+}, ON.source);
+async function* walk() {
+  for (let i = 0; i < 8; i++) { const n = await plain(); if (!n) return; await DO.tap(String(n)); yield `(pressed ${n})`; }
+}
+const check = async () => {
+  const n = await page.evaluate(() => { const b = [...document.querySelectorAll('#app .btn')].find((x) => x.checkVisibility() && !x.disabled && x.innerText.trim() === 'Check'); return b ? +b.dataset.pn || 0 : 0; });
+  if (n) await DO.tap(String(n));
+  return n;
+};
 /** Numbers only, no contents: how far the learner is. */
 const status = () => page.evaluate(async () => {
   const [store, { complete }, { db }] = await Promise.all(['core/store.js', 'matura/model.js', 'core/db.js'].map((f) => import(`/js/${f}`)));
@@ -173,7 +192,17 @@ http.createServer((req, res) => {
           if (cmd === 'status') { out.push(JSON.stringify(await status(), null, 1)); continue; }
           if (cmd === 'shot') { const f = path.join(dir, 'shots', `${args[0] || Date.now()}.png`); await page.screenshot({ path: f }); out.push(f); continue; }
           if (cmd === 'stop') { res.end('stopped'); await keepTime(); await context.close(); process.exit(0); }
-          if (!DO[cmd]) throw new Error(`Unknown: ${cmd}. Known: ${[...Object.keys(DO), 'status', 'shot', 'stop'].join(', ')}`);
+          if (['go', 'pick', 'answer'].includes(cmd)) {
+            const say = (t) => { fs.appendFileSync(path.join(dir, 'screens.txt'), `\n> ${cmd} ${args.join(' ')}\n${t}\n`); out.push(t); };
+            log('do', { cmd, args });
+            if (cmd === 'pick') await DO.tap(String(args[0]));
+            if (cmd === 'answer') await DO.type(...args.map(String));
+            if (cmd !== 'go') { const chosen = await screen(); const n = await check(); say(n ? await screen() : `(no Check to press)\n${chosen}`); }
+            for await (const x of walk()) say(`${x}\n${await screen()}`);
+            if (!out.length) say(await screen({ full: true }));
+            continue;
+          }
+          if (!DO[cmd]) throw new Error(`Unknown: ${cmd}. Known: ${[...Object.keys(DO), 'go', 'pick', 'answer', 'status', 'shot', 'stop'].join(', ')}`);
           await DO[cmd](...args.map(String));
           log('do', { cmd, args });
           const text = await screen({ full: ['look', 'open', 'reload', 'sleep'].includes(cmd) });

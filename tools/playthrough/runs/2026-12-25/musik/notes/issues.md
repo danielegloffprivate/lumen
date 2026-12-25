@@ -12,3 +12,12 @@
 - (TOOL/note) Listening tasks ("Welche Tonleiter hörst du?") I solved with "No sound? Watch the keys" (l1-l7.png), by eye, not by ear. So hearing was never really trained in this playthrough. Good fallback of the app, though.
 - Day 1, block 6 exam: Q10 (gap "Schläge 1 und ___ betont"), Q12 (true/false same sentence), Q8 ask the same fact three times in 12 questions. Small.
 - Day 1 end: after the 6th exam "Everything for today is done", but "Continue Mega Story" opens a page that shows a big "Next: Sauber und ausdrucksvoll vortragen" and doesn't say that the day is complete. A keen learner goes on without noticing. Small.
+- Day 2, block 8 scene 6: the Quintenzirkel is described in words ("malt sie einen Kreis an die Tafel") but not drawn; the picture shows another thing (12 fields). A circle to look at would help much (quint.png). Medium.
+- Day 2, exercise "Teach it back": I grade myself (Not yet/Partly/Solid); nobody checks the text and the model answer is one short line. An empty head can press "Solid". And the task itself is English ("Explain Alla breve in your own words"), the block German. Small.
+- Day 2, exercise "Who or what is it?" (block 8): first "More clues cost nothing", then "Solved with all the clues. Next time, try with fewer: that is more impressive." Contradiction. Small.
+- Day 2: "Explain Ganzton in your own words" came twice within 40 minutes (as homework of block 4 and again of block 5). Small.
+- Day 2, block 9 exam Q1: "Ein Sänger trifft beim Anfang von «Morgen kommt der Weihnachtsmann» den zweiten Ton. Wie viele Halbtöne ist er gesprungen?" The story said the fifth comes "wenn die Tonhöhe zum ersten Mal wechselt", so the second tone is the same tone again (0). Wording unclear. Small.
+- Day 2, block 9 is about hearing intervals ("Du hörst zwei Töne"), but no tone is played in the story; you read the note names. Medium.
+- (TOOL) Day 2, block 10 exercise "Höre das Ende einer Phrase": the clock jumps over the chords, so I can neither hear nor see which chord is last. I guessed by exclusion (Halbschluss).
+- Day 2, block 10 same task: options Ganzschluss / Halbschluss / Vollkadenz are not exclusive: C-F-G-C ends as Ganzschluss AND is a Vollkadenz. The question "Wie schliesst sie?" could have two right answers. Small.
+- Keyboard picture ("Watch the keys"): keys of earlier chords seem to stay lit together with the new ones (kad.png), so by eye you can't tell the chords apart. Perhaps the tool; not sure.

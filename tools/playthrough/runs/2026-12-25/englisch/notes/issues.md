@@ -27,3 +27,9 @@ Block ids: number in order played.
 - D2 GOOD: 'One sentence is wrong' exercise (find + correct) trains exact reading; best preparation so far for true/false reading tasks.
 - D2 B7 CONTENT: university linguistics (transition relevance place; Sacks, Schegloff and Jefferson) in a listening block; I wonder what a Matura candidate needs it for. And: listening block, so far with no audio, only written quotes. High if it stays so.
 - D2 B7 scene 3 BUG again: "The second case is a terminal overlap" - on screen it was the third.
+- D2 B7 end: whole listening block + exam finished without hearing one sound. High: Lumen says "In the Matura listening test you must follow several speakers", but it trains only written quotes. Exam Q11 "Which cue does NOT signal the end of a turn? ... The colour of clothes" is a joke option.
+- D2 B8 scene 2 BUG: raw asterisks on screen: "*They have ? (go) home already.* Write the past participle." (italic marks not turned into italics when a gap is inside). Small. stars.png
+- D2 B8 LEVEL: grammar basics of Sek (children's, doesn't, easier) in a block after 7 theory blocks; for an extended-level exam much too easy, but should stand at the very beginning. Order: grammar basics come after literature periods. Small/medium.
+- D2 B9 scene 14: The Great Gatsby named without its author (the block before taught that author+title belong together), and title "Gatsby's green light" is never explained. Small.
+- D3 B10 ORDER/overlap: "3 works, 3 authors..." repeats much of block 4 (author/title/genre/period); genre/list rules should come before or with block 4. Small.
+- D3 B10 scene 7 BUG again: "The first two lists break several rules, the last one is valid." On screen the last list was "Jane Eyre, Dracula, Middlemarch" = NOT valid; the valid one was third. Here the wrong counting teaches something false. Serious.

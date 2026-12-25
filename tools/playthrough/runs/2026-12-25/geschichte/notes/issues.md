@@ -9,3 +9,7 @@
 - D1 B4 cloze "Konföderationsartikel": typed "Konfederationsartikel" -> "Very close. Look at your word again." and a second try. Good. (Second tap on Check with the same word then counted as wrong.)
 - D2 B5 exam: Q2 "Der britische Aussenminister ___ schlug eine gemeinsame Erklärung vor" is followed directly by Q3 "Der britische Vorschlag kam von Aussenminister George Canning. True/False": same fact twice, one gives away the other. Small-medium.
 - D2 B6 sc.3: the calculation "28 Millionen, vier Fünftel Bauern" comes back 10 min later with identical numbers: you just type 22.4 from memory, no value. Also in B2/B4 ("640->480 Einwohner", "1783-1776"). Small.
+- D2 B8 exam Q2: "Nach Art. 3 liegt die Souveränität bei der ___." options Frau / Putsch / Willens / Nation: nonsense distractors again (seen in every exam so far).
+- D2 B9 exercise "Guess the number": wording "Your guess is 1 Stunden too high." mixes English and wrong German plural. Small.
+- D2 B9 exercise: "Wie viele Menschen lebten in der Schockstadt Manchester ungefähr?" gives no year; not taught either. Small.
+- D2 B10: after Industrialisierung the path returns to Philadelphia 1787 (US-Verfassung), content partly repeated from B4 ("Konföderationsartikel", checks and balances) - no time line order: USA 1607-89 -> 1823 -> France 1789 -> industry -> USA 1787. Confusing order. Medium.

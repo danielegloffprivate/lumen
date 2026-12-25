@@ -22,3 +22,10 @@
 - D2, 03-3 sc.7: "Es [Relativpronomen] richtet sich nach dem Nomen" - but the example task needs «den» for «der Saal»; that the case comes from the relative clause is not explained. Incomplete, medium.
 - D2, 03-3 sc.7: the feedback after the gap task («Die Frau, der ich geholfen habe») does explain the case. So the theory text is late, not missing.
 - D2, 03-3 exam Q5: "Er ist ein Attributsatz zum Nomen Laptop" - the noun Laptop is not in the question ("der einen grossen Bildschirm hat"); sentence was cut. Small.
+- D2, 08-1: essay block never lets the learner write even a sentence of an essay (only choice/gap). Matura Deutsch is one essay. Big, watch later blocks.
+- D2, 14-1 sc.6 practice 2: feedback "Der erste Satz zählt nur auf, der dritte bringt etwas Neues", but the options are shuffled: the new thing (Schlafwandeln) stood fourth, third was the right answer. Feedback points at the wrong sentence. Real bug, medium.
+- D2, all 15 blocks-exams so far: 100 % on first try with only the story; exam questions often repeat the story wording. Exams may be too easy (watch).
+- D3, "Questions that come back": some questions show the whole theory text of the scene above the question (Inventio/Dispositio..., four cases), so nothing has to be remembered. Small-medium.
+- D3, 04-1 explain Jargon: "(Duden-Beispiele: hip, Frauenpower)" - both words are understood by everybody, so they do not fit "für Aussenstehende oft unverständlich". Doubtful example. Small.
+- D3, 15-1 sc.1: "Eine Sprachebene, auch Register genannt" - but 04-1 says the two are only "eng verwandt" and explains a difference (bereichstypisch). Contradiction, small-medium.
+- D3, 09:11-09:46: four review rounds of 5 questions in the first leg (one normal, three "Questions that come back"), two directly after each other. 20 questions, all known. Interrupts the new story after 2 scenes. Medium.

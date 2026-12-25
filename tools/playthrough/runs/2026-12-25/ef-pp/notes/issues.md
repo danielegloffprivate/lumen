@@ -30,3 +30,6 @@
 - D4: "What do you still know?" (5) is followed at once by "Questions that come back" (5), says "Something you learned is fading". First question "Lernpsychologie" was right on D1 (3x), D2, D3 and comes again on D4: "These come back later, after a longer break each time" is not true here. Medium.
 - D4 B5 exam: Q3/Q6/Q12 options like "Ein Wort", "An einem Komma", "Gar nicht", "Mit einer Internetsuche", "Fünfundzwanzig": far too easy, passable without the story. Medium (pattern: block exams B1-B5 all 100%).
 - D4 B6 (Grundbegriffe) scene 6: "Welche Zuordnung stimmt?" does not say for whom. After reading about Rousseau, Hobbes AND Locke, "Kind ist leer; Mittel: Auswendiglernen" could be Locke. Meant is Rousseau. Small.
+- D5: three review rounds of 5 back to back (09:10-09:22), each says "Something you learned is fading" although every answer so far was right. Feels endless; "Go on" just leads to the next five. Medium.
+- D6 B8: the story is interrupted after scene 2 of 13 for "Questions that come back - 1 question". Breaks the flow. Small.
+- D6 B8: "Der Krieg, der 1618 begann ... heisst ? Krieg" asked 4 times in 25 minutes (scenes 1, 2, 3, 7), always right. Too much of the same easy question. Medium.

@@ -10,3 +10,6 @@
 - Day 1, B4/B2: scenes speak of "Du erinnerst dich" / "zu dir" (liver cell role) that do not fit unless you follow the role play closely. Minor.
 - Day 1: questions almost always repeat the sentence just read; a careful reader scores 100% without understanding. Medium (checks recall, not understanding).
 - Day 2, morning review "What do you still know?": one question showed the full source paragraph right above it ("Aminosäuren halten durch Peptidbindungen zusammen ...") so nothing has to be remembered. Minor.
+- Day 2, B6 "Eucyte im Mikroskop" scene 10: text ends with the neighbour picture ("So sieht eine Tierzelle aus") and then the Stroma; question "Was für eine Zelle ist das?" - unclear which cell "das" is. Minor.
+- Day 2, B6 scene 9: the question asks for the name Golgi-Apparat, but the scene itself never names it (only known from the drawing in B5). Minor.
+- Day 2, order: B7 "Chromosomen" uses Allel/heterozygot before B8 "Gen und Allel" explains them. Swap the two. Medium.

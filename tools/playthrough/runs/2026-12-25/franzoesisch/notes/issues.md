@@ -18,3 +18,8 @@
 - D1 11-1 after 11-4 (small, order): variable/invariable word classes and COD/COI pronouns (11-4) come before the gentler basics (accord of adjective "la veste bleue", morphology) in 11-1; the easier block should come first.
 - D2 11-2 (medium, repetition): "Les quatre modes personnels sont..." asked as recap at 09:01 and again as "Do you still know?" at 09:05 (one scene later), identical. "vertes" and "syntaxe" came 3 times each in 11-1 on D1.
   4th time same item at 09:21 (scene 6).
+- D2 "Explain it in your own words" 11-4 (small, design): only self-graded ("How close were you?"); 100 % whatever is written if you tap Solid. The instruction is in English inside an all-French block; unclear which language to answer in.
+- D2 11-3 scene 1 (medium, content doubt): "Pour insister, on peut mettre l objet en tête : « Ce roman, j aime. »" contradicts 11-1 scene 13 where the object is taken up by a pronoun ("Ce film, je l ai vu").
+- D2 15-1 (high for the subject): pronunciation block has no sound at all; sounds only as IPA signs ([ø], [ɑ̃], [ɔ̃]) (liaison1.png). A Sek learner does not read IPA; nothing can be heard or spoken and checked.
+- D2 15-1 scene 1 (small, layout): French guillemets break from their word at line ends ("[z] : «" / "deux amis"; "comme «" / "bus »") (liaison1.png).
+- D2 15-1 scene 2 (medium): options give the answer away: "il est | absent", "pas | encore", "ils‿écoutent" - only the right one carries the liaison sign.

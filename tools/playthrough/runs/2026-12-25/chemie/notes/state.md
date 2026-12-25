@@ -9,6 +9,4 @@ Dir: /tmp/claude-0/s/814436315727/scratchpad/learners/chemie . Helper wrappers a
 - After story: tap 2+o Continue, tap 2 next.
 Daily routine: play until "Everything for today is done"/"Nothing left today", close with tap 1, write notes, ./p sleep.
 ## Now
-D1 done. Next: sleep, then 04-2 scene 8.
-## Rule for the exam (LEARNER.md, last section): notes/knowledge/chemie.md is the ONLY source later; contains only what the screen taught, nothing from outside. Per block: definitions, formulas+conditions, methods, examples, block number. If app is wrong, note as taught + doubt in issues.md. baseline.md counts fully in the exam too, but never add to it.
-More wrappers: ./b 0|1 begin story (1 = calculator button), ./v <opt> <n options> = "What do you still know" round (says Sure), ./h hand in+continue+next, ./t <value> trainer, ./tl <value> last trainer exercise + continue.
+D2 done. Next: ./p sleep, then trainer 05-1, then what Lumen proposes. (Exam o: .o file set by ./b)

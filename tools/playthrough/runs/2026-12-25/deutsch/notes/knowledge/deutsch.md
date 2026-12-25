@@ -47,3 +47,25 @@
 - falls = Konditionalsatz (Bedingung), obwohl = Konzessivsatz (Einräumung), ob = indirekter Fragesatz.
 - 05-1 (Übung): Lemmatisierung = gebeugte Formen auf Grundform zurückführen und die Lemmata ordnen.
   Lemmastrecke = Folge direkt aufeinanderfolgender Lemmata.
+## 08-1 Aufsatz mit rotem Faden
+- Längen: Einleitung 5-10 % (600 W. = 30-60), Hauptteil 80-90 %, Schluss höchstens 10 %.
+- Arbeitsfolge: Ideen sammeln (Mindmap) - ordnen - gliedern - schreiben. Roter Faden = logischer Zusammenhang durch den ganzen Text.
+- Einleitung: neugierig machen, zur Frage führen (z.B. kurze Szene, dann Frage), Antwort noch nicht geben.
+- Hauptteil: chronologisch (zeitlich) oder thematisch (Gleiches beisammen, gut für Streitfrage: erst Pro, dann Contra). Neuer Gedanke = neuer Absatz.
+- Überleitungen: weiterer Grund: ausserdem, hinzu kommt; Gegenseite: dagegen, allerdings, auf der anderen Seite.
+- Zeitform (Streitfrage: Präsens), Stilebene (sachlich, kein Chat), Perspektive (ich ODER man) einheitlich.
+- Schluss: knapp zusammenfassen + Fazit, je nach Aufsatzart eigene Meinung; keine neuen Argumente; nicht abrupt enden.
+- Beispielzeitreihe Telefon: Morse 1844, Bell 1876, Arpanet 1969, Handy 1973, SMS 1992, iPhone 2007.
+## 04-1 Sprachebenen, Register
+- Sprachebenen = Formen derselben Sprache mit eigenem Wortschatz, nicht regional (anders als Dialekt). Register = typische Rede-/Schreibweise eines Bereichs (Beruf, Freunde).
+- Wahl: Verhältnis, Bekanntheit, mündlich/schriftlich, beruflich/privat.
+- Duden-Markierungen: gehoben (wehklagen, Antlitz, Edelmut; Feste, Literatur), bildungssprachlich (Koryphäe, adäquat), neutral = ohne Markierung (Gesicht), umgangssprachlich (Medienrummel; verbreitet, aber nicht Standardsprache), salopp (behämmert, Visage), derb (Fresse; gröbste). Dazu familiär (Frechdachs), veraltet (Muhme; heute scherzhaft), Jargon = Wortschatz einer Gruppe/eines Fachs (für Fachleute genau, für andere unverständlich).
+- Nicht mischen («mega ... adäquat»). Aufsatz, Brief, Bewerbung: neutral, höflich («nicht nachvollziehbar»).
+- Bewusster Wechsel der Ebene = Stilmittel (Zitat im Originalton: authentisch, Kontrast); versehentlich = Stilbruch.
+## 14-1 Kurzreferat
+- 5-10 Min.: ca. 2 Unterpunkte; 20 Min.: 4-5. Hauptteil am längsten (10 Min.: 1-8-1).
+- Karten nur mit Stichpunkten, frei sprechen (sonst liest man ab); laut üben (Zeit prüfen).
+- Einleitung: neugierig machen (Bild, Frage), Thema nennen, Ablauf zeigen («Zuerst ..., dann ..., am Schluss ...»); keine Details.
+- Hauptteil: vom Allgemeinen zum Besonderen, erst Begriffe, dann Details/Zahlen. Überleitungen («Ein weiterer wichtiger Punkt ist»).
+- Folien: nur Bilder, die etwas erklären; Grafik aktiv deuten.
+- Schluss: Hauptpunkte zusammenfassen, Fazit = was folgt daraus, nichts Neues, Diskussion eröffnen.
