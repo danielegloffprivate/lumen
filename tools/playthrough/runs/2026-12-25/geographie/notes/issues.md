@@ -1,0 +1,13 @@
+# Issues
+- D1 b01 general: story frame ("The door creaks open...", "Mira is an old mapmaker"), buttons and feedback words ("Right!", "Practise it") are English, content German. Two languages on one screen; confusing for a learner. Moderate. (May be a setting: app language.) intro.png
+- D1 b01: same practice question asked again after 1-2 minutes: "Im Ludwigsburger Modell folgt direkt auf das Beschreiben das ?" came 3 times within 4 minutes (scene 1, 2, 3), always identical wording. Right after the scene it tests nothing. Every practice question comes at least twice identically. Moderate.
+- D1 b01 sc9: picture of contour lines (Karte/Schnitt) stands in scene "Beschreiben mit System", belongs to scene 6 "Das Relief lesen". Small. s9.png
+- D1 b01 sc11: Greenland/Africa picture belongs to scene 8 (Projektion), stands in "Das Urteil". Small. s11.png
+- D1 b01 sc7: wrong option "nicht flächentreu" uses a word first explained in scene 8. Very small.
+- D1 b01: many wrong options are silly ("Weil Legenden immer falsch sind"), can be answered without the lesson. Small.
+- D1 b02 sc3 (Klimadiagramme): picture shows ANOTHER climate (Mediterranean, 3-4 arid months); directly below: "Wie viele Monate sind an dieser Station humid?" expected "Alle zwölf" (Nürnberg, no diagram of it shown). Whoever answers from the picture is wrong. Moderate. b2s3.png
+- D1 b02 sc4 practice 1: "Wie viele Monate dauert die Vegetationszeit?" the answer field shows the unit "°C" (should be Monate). Bug, small-moderate. unitbug.png
+- D1 b02 exam+trainer: "Berechne die Jahresamplitude" came 4x in the exam (Q5, 8, 13, 15) and 3x again in the trainer straight after a 100 % exam. "level 1/2/3" changes nothing: the same subtraction. Repetitive, no arid/humid or altitude calculation. Moderate.
+- D1 b02 exam: gap questions with impossible options of another word type ("10 °C ... wie ___ mm": 20 / Arid / Kontinentales Klima / 5), so guessable without knowledge. Moderate.
+- D1 b04 sc9 (Luftbilder): in the picture of the false-colour coding the boxes "Grün" are drawn white/grey, not green, while Rot is red and Blau is blue. In a lesson exactly about which colour is shown. Moderate. ir.png
+- D1 general: distractors from other topics ("Eine Wahlumfrage", "Ein Klimadiagramm" for "Welches Hilfsmittel beim Verorten?") make questions trivial.

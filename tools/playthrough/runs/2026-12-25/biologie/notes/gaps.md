@@ -1,0 +1,11 @@
+# Gaps (a = never taught before, b = taught later in biology, c = other subject)
+- Day 1, "Bausteine der organischen Chemie", scenes 1-2: very first block of the subject uses structural formulas, "C-Atom", bonds, C=O double bond, "Kohlenstoffgerüst" with no intro what a covalent bond / a line in a formula is. (c: chemistry). small, answers can be read off the text.
+- same block, scene 6: "Ein Enzym, eine Hydrolase, ..." word Enzym not explained. small (b probably).
+- Day 1, B1 block exam Q7: word "Carbonylgruppe" (C=O) never introduced in the story (only Aldehyd-/Ketogruppe). (a) small, guessable.
+- Day 1, B2 "Kohlenhydrate" scene 1: "Du erinnerst dich: Glycerinaldehyd ist eine Aldotriose, Dihydroxyaceton ist das Gegenstück" - nothing to remember, never shown before. (a) small.
+- Day 1, B2 scene 4: "Carbonyl-C-Atom", "Halbacetal-Ring", "Stereozentrum", "optische Drehung der Lösung" all in five sentences, none explained. (c: Chemie organic/stereochemistry). medium, only parrot.
+- Day 1, B2 scene 8 "Der Brennofen": Glykolyse, Pyruvat, Citratzyklus, Atmungskette, Gärung, Calvin-Zyklus (as distractor) dropped into the carbohydrate block with names only. (b, check) medium.
+- Day 1, B4 "Proteine" scene 1: starts "Am Ribosom ... in der DNA codiert und Codon für Codon abgelesen". Ribosom and Codon never explained. (b) small-medium.
+- Day 1, B4 scene 4: "Wasserstoffbrücken" used without explanation what they are/why they form. (c: Chemie, Bindungen) small.
+- Day 1, B4 sort exercise 3: card "Transferrin" -> box Transport; never mentioned in the block. Guessed from the name (trans-). (a) small, guessed.
+- Day 1, exams B3 Q6 / B4 Q4: "Katalyse", "katalysieren" never explained (story only says "beschleunigen Reaktionen"). (b?) small.

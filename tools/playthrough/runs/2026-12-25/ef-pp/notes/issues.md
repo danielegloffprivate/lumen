@@ -1,0 +1,28 @@
+# Issues
+- D1 B1 scenes 2-9: "Do you still know?" repeats the exact same question from 4-8 minutes earlier (same words, same options, only shuffled), then "Last questions" repeats 5 more the same way. 33 questions, about 20 different ones. Can be answered from memory of the sentence, not of the idea. Medium.
+- D1 B1 scene 8: wrong options are silly ("Sie war gesetzlich verboten", "zu teuer für die Labors"), the right one ("Sie hatte methodische Probleme") is word for word in the text ("wegen methodischer Probleme"). Feedback says "Laut Quelle": the learner sees no source. Small.
+- D1 B1 scenes 4/8: Selbstbeobachtung is "empirisch", four scenes later Introspektion was given up for method problems. Difference between the two never explained. Small-medium.
+- D1 B1 scene 6: "Wenn die Fehlerzahl sich unterscheidet, bleibt nur ein Grund übrig": ignores that the two groups are different people (chance, random assignment). Content too simple. Medium.
+- D1 B1 scene 9: after the scene "Practise it" leads to a review question of scene 4, no practice for Watson. Watson's experiment told without a word on ethics. Small.
+- D1 B1: interface in English ("Check", "Practise it"), lesson in German. Small.
+- D1 B1 exam Q6: "Im Experiment wird die ___ Variable gezielt verändert": options unabhängige / empirisch / Verhalten / Gütekriterien. Only one fits grammatically, the real rival "abhängige" is missing. Q8 the same (Erleben / Fremdbeobachtung / Befragung / unabhängige). Tests nothing. Medium.
+- D1 B1 exam: only multiple choice and true/false; no own sentence in the exam. (Day 2: "Teach it back" does ask for 2 own sentences, but you rate yourself.) Medium.
+- D1 B2 (Vier Brillen) scene 5 practice 2: BUG content. Feedback "Nur die erste Studie fragt nach der Veränderung über das Leben", but answers are shuffled: the right one stood 4th. Confusing. Medium.
+- D1 B2 scene 1: the B1 question "Was man von aussen sehen oder hören kann, heisst ?" asked a third time on the same day (scene 1 practice, scene 2 review, next block). Small-medium.
+- D2 warm-up "What do you still know?": the "Nur die erste Studie ..." feedback appears here again with the right option in 2nd place (confirmed twice more).
+- D2 warm-up, "Im Experiment wird die ___ Variable gezielt verändert": feedback after the right answer is only "die Ursache", a fragment. Small.
+- D2 B2 exam Q5: "der klassischen ___": Unterschieden / Ebbinghaus / Beobachtungslernen / Konditionierung. Q9 "Hermann ___": only Ebbinghaus is a name. Gap questions are solved by grammar. Medium (pattern).
+## Good
+- D2 B3 scene 3: gap "Du verlierst die ? im Text": I typed "Übersicht", solution "Orientierung", accepted as right. Good.
+- "Teach it back" (own words, compare), "Read the chart", "You decide": varied and useful.
+- D2 B3 exercise "Mark it in the text": real little texts, very good practice for the method.
+- D2 B3 exam Q1: gap options "Schlüsselbegriff / Sinnabschnitte / Einleitung (Analyse) / These" for "teilt man den Text in ___ ein": only the plural fits. Q12 the same ("mit einem ___"). Q10 "Für Gedichtvortrag / Für Rechnen und Schätzen": silly options.
+- D2 B4 (Argumentationsweise) scene 3 practice 2: feedback "Danach folgen ein Faktenargument und ein Vergleich" names answers by position, while answers are shuffled (here it happened to fit). Same type as "Nur die erste Studie".
+- D3 B4 review of the same question: answers now in the order Autorität / Vergleich / Fakten, feedback still says "Danach folgen ein Faktenargument und ein Vergleich" = wrong. Confirmed bug.
+- D3 warm-up: the question about the "schwache Kommentar" shows the scene text above it, with the rule that gives the answer ("Eine Bewertung hat hier noch nichts zu suchen"). Not a memory question. Small.
+- D3 B4 scene 8 practice 2: "Nur der erste Satz liefert eine echte Begründung", right one stood 2nd. Same bug, third question.
+- D3 Mega screen after an exercise: says "Leg 1 of 2 done" and below again "Leg 1 of 2". Unclear which leg I am in. Small.
+- D3 B4 exam Q13 «Ich habe das nur getan, weil ich sonst den Bus verpasst hätte.»: expected Mitleid (ad misericordiam). It is just a reason, hardly begging for pity; I only chose it by exclusion. Unclear example. Small-medium.
+- D3 B5 scene 2: a count of paragraphs (answer 3) shows a full maths keypad (√, π, ×10ˣ, Calculator, "e.g. 2.5 or 3/4"). Odd in a text lesson. Small.
+- D3 B5: "Zielgruppe" accepted for "Leserschaft", "Struktur" for "Textstruktur", "widerlegt" for "entkräftet". Very good.
+- D4 B5 exercise "Upgrade the text": you improve a summary of a text that you never see ("Lehrpersonen an Primarschulen", "vom freien Spiel überzeugen"), so the most precise wording wins, not the true one. In all of B3-B5 there is never a real excerpt of 20-60 lines to work on, though the exam goal is exactly that. Medium.

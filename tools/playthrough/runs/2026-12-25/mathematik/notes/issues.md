@@ -1,0 +1,12 @@
+# Issues (day, block, what)
+- D1 B01-1 (general): "Do you still know?" and "Last questions" use the exact same exercise again (same numbers: `Löse 7x + 4 = 2x + 29` 3x, `Schritte … heissen ?` 4x within one hour), sometimes only 1-2 scenes later. I remember the number, not the method. Medium: repetition should have new numbers.
+- D1 B01-1 scene 2: "Show a worked example first" solves exactly the equation of the scene (3x+2=6+x) and shows the result x = 2, which is the answer asked. Small.
+- D1 B01-1 counter says "42 of 43 answers right" although every answer was right (presumably opening the worked example counted as a wrong answer, but nothing says so). Small.
+- D1 general: buttons and story intro English ("Check", "Practise it", the Citadel story), the whole subject German. Mixed languages on one screen. Small/taste (may be a setting of the user).
+- D1 B01-2 scene 14 "Der doppelte Hinweis": text is about identical lines (0 = 0), but the drawing shows two PARALLEL lines C and D from the scene before ("Die Geraden treffen sich nie"), right above the question "Wie viele Lösungen gibt es?". Confusing; expected one double line. Picture data/shots/b2s14.png. Medium-small. Also the answer is told one sentence earlier.
+- D1 B01-2 scene 4: three exercises in a row all have the solution -3. Small.
+- D1 B01-2 block exam Q2: "Im Serlo-Beispiel wird I: … mit 2 multipliziert." The learner never heard of "Serlo"; refers to a source. Small.
+- D1 B01-3 block exam: Q17 "Wie viele Variablen hat das System nach der ersten Eliminationsrunde?" and Q18 "Nach der ersten Runde bleibt ein System mit ___ Variablen." are the same question directly after each other. Small.
+- D1 B01-1..3 block exams, "Fill the gap": distractors are random words of the block that can't fit the sentence ("… Runde bleibt ein System mit [Stufenform / rückwärts / Probe / zwei] Variablen"). Solvable by grammar without knowledge. Small-medium.
+- D1 B01-2/3 exams: systems as multiple choice can be solved by just testing the given pairs, no method needed (typed exercises are there too, good). Small.
+- D2 B16-1: y-axis intercept is called n ("f(x) = mx + n"), Swiss schools write y = mx + q. Small, but confusing for Swiss exam papers.

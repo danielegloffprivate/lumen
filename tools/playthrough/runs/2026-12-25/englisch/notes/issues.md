@@ -1,0 +1,26 @@
+# issues
+Block ids: number in order played.
+- D1 B1 REPETITION: "Do you still know?" brings back exactly the same item with the same options/sentence minutes later (KWL volcano question 3x within 6 min: 09:06, 09:08, 09:11). "Last questions" again are word-for-word the same items. You recognise the sentence instead of knowing the idea. Medium.
+- D1 B1 UX: scene 2 "Practise it" does not practise scene 2 (text vs story) but only repeats scene 1. Small.
+- D1 B1 end screen: "31 of 31 questions right. Last questions: 4 of 5 remembered" - contradictory, I had one wrong. Small.
+- D1 B1 CONTENT: story questions very easy; wrong options are obviously silly ("The house stands on a street with ten others"). Never a real passage of literature, only single sentences. Medium for exam preparation.
+- GOOD: synonyms accepted (atmosphere for mood, information for knowledge); after a wrong answer a "My answer means the same" button; wrong item comes "Once more".
+- D1 B1 EXAM: 12 questions, all multiple choice/true-false; distractors in "Fill the gap" are grammatically impossible ("making an ___": "Third-person narration", "Reading comprehension"), so it can be solved without knowing. Medium.
+- D1 B2 scene 3 BUG: answers are shuffled, but the explanation counts them: "The second version also shows Tom's thoughts, the last one shows no thoughts at all" - on my screen the version with Tom's thoughts was the FIRST. Medium (wrong reference).
+- D1 B2 scene 4 BUG (same kind): "The others are first-person, limited and objective" - order fits the unshuffled list; happened to fit half here. "objective" had not been explained yet at that point.
+- D1 B2 scene 3 confirmed at 10:18: in the recall the "second version" was "You were sure that Tom had lied to you", the "last one" was the one WITH Tom's thoughts, so the explanation is plainly false on screen.
+- D1 B2 EXAM: Question 9 ("Mr Stevens ... reports events correctly but judges them wrongly") gives away question 1 (true/false on the same thing). Several distractors plainly silly ("It only decides the length of the chapters"). Exam passes 15/15 without effort; no question makes me analyse an unseen passage. Medium.
+- D1: a leg may end in the middle of a block (after scene 8 of 10). Not bad, place kept.
+- GOOD: "Who or what is it?" clue exercise is fun and really trains inferring.
+- D1 B3 scene 1 UX: "Count the lemmas ... (whole number)" shows a maths keyboard (√, π, ^, calculator) and the placeholder "e.g. 2.5 or 3/4". Confusing, small. Picture numberpad.png
+- D1 B3 CONTENT: "Core vocabulary: know it, use it" teaches ABOUT vocabulary (Laufer 1992, West's GSL 1953, 3000/8000 word families) but almost no English words. A learner needs the words. High for an extended-level exam, if no later block gives word lists.
+- D1 B3 exam Q1 WORDING: "Which approach fits the sources best?" - I never saw any "sources". Leftover from the author. Small.
+- D1 B4 QUESTIONS: gaps ask the easiest half: "Big ?", "Old ?", "Thomas ?", "Joseph ?". I never had to produce title+author+period myself, which is the goal ("Can you give its full address?"). Medium.
+- D1 B4 CONTENT: about 30 works/authors in one block of 9 scenes, most mentioned once in half a sentence; half are never asked. Too much at once for a list you need by heart. Medium.
+- D1 B4 GOOD: 'Put it in line' timeline exercise is the best part for learning the dates.
+- D1 B4 exam Q4: "The Victorian era ends in the year ___." options: play / Romanticism / 1901 / Victorian era. Only one is a year: free point. Medium (same fault in every "Fill the gap" so far).
+- D1 end UX: story end says "Everything for today is done", the next page says "0 min left today, Leg 6 of 6" and still offers "Next: ... Exercise". Unclear whether the day is finished. Small. (dayend.png)
+- D1 B5: "Remember" list names Marlowe, Spenser, Dryden, Interregnum - never mentioned in the scenes. Small.
+- D2 B4 "Explain Romanticism in your own words: 2 sentences": the comparison only says "Literary period in England from 1798 to 1837." A date is no explanation, and no scene ever said what Romantic writing is about. Medium. Also no feedback on my English in this free text (self-rating only).
+- GOOD D2: short review round of 5 old questions at the start of the day, with "How sure are you?"; explaining to Pim in own words is the first time I write English.
+- D2 B6 scene 1 BUG again: "the second option is a full statement" - on screen it was the 4th (options shuffled).

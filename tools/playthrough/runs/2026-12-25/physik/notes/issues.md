@@ -1,0 +1,20 @@
+# Issues
+
+## Faults of the playthrough tool
+- My way of reading the exam overview again and again in B2 cost about 55 simulated minutes (10:58-12:06) that a real pupil would not need.
+
+## Lumen
+- D1 B1: languages mixed: frame story, buttons, exam texts English ("Do you still know? From scene 1", "Practise it"), lesson German. A 15-year-old Swiss pupil has to switch all the time. Small. (shot intro1)
+- D1 B1: the introduction (goal, examples with formulas) is hidden behind "Look at the whole introduction". Small.
+- D1 B1: home card says "scene 1 of 10, about 3 min"; the block really took about 35 min. OK as time for one scene, but misleading. Small.
+- D1 B1: practice questions reappear word for word as "Do you still know?" and then again as "Last questions" (3x same question in 35 min). Trains recognising, not knowing. Middle.
+- D1 B1 exam Q7, Q10 "Fill the gap": the wrong options do not fit the grammar ("Das SI kennt genau ___ Basisgrössen": sieben / Ampere / Kelvin / Meter). Solvable without knowledge. Middle.
+- D1 B2: 'Do you still know' brings the same numbers again (hair 0.08 mm: 4 times in 1 h; 27 km/h twice+). After the second time I type the remembered number and calculate nothing. Middle.
+- D1 B2 scene 5: "Welche Angabe verletzt die Schreibregeln der Einheiten NICHT?" double negation. Small.
+- D1 B2 "Find the mistake": in all 3 tasks the mistake was in the FIRST line, one can tap line 1 blindly. Small/middle. (In task 1 I pressed "Show me the line" by mistake.)
+- D1 B2 exam: once the overview ("8 / 19" button) was opened, "Next" and "Skip for now" always go back to the overview instead of the next question, even after closing and reopening the exam. Annoying: extra tap and long list per question. Middle. (tried twice)
+- D1 B2: "Exercise trainer: 3 in a row" comes AFTER the exam with easier tasks (12 km in m) than the exam. Feels like a step back. Small.
+- D1 B2 fill-the-gap in exam again absurd options ("Die elektrische Spannung hat die Einheit ___": Vorsatz / Becquerel / 10^-9 / Volt). Middle.
+- D1 B3 "Vorsätze: von Piko bis Tera" comes after B2, but B2 already uses mega, milli, micro, nano, pico everywhere (B2 scene 1, 4) and its exam tests them. The prefixes should come first. Much is repeated: same rain on roof example, same fingernail example, M/m, cm2 to m2. Order wrong + repetition. Middle.
+- D1 B3 scene 12: "Am Rechner tippst du die Zehnerpotenz mit der Taste EXP oder EE", but Lumen's own calculator shows no such key (looked at the key list; "2nd" not tried yet). Small.
+- D2 B4 "Exponentialschreibweise" comes after B2 and B3, which already needed 10^-9, 832 mA, 8e-9/... , division of powers (B3 scene 8, 12). Should be first of the four blocks. Order wrong, middle for a pupil who does not know negative powers.

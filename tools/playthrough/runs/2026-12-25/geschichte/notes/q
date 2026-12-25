@@ -1,0 +1,8 @@
+#!/bin/bash
+# display filter only: same tool, fewer repeated lines. Drops controls of screens already left within one call, and greyed-out options.
+"$(dirname "$0")/../p" "$@" | grep -vE '^\[[0-9]+ button "(Close, your place is kept|Intro|Restart block|Pause here|Hint)"|"Read the scene again"|^\([0-9]+ lines unchanged|^$|today$' | awk '
+/^== /{sec++} {l[NR]=$0;s[NR]=sec} END{for(i=1;i<=NR;i++){ if(l[i]~/^== /){ if(s[i]==sec) {split(l[i],a,"#"); print substr(a[1],1)}; continue}
+ if(s[i]<sec && l[i]~/^\[[0-9]+ /) continue
+ if(l[i]~/· off[],]/ && l[i]!~/right answer|your answer|wrong|chosen|Check/) continue
+ if(l[i]~/"Check".*off/) sub(/ · off/,"",l[i])
+ print l[i]}}'

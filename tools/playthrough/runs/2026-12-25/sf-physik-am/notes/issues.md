@@ -1,0 +1,13 @@
+# issues
+- D1 B35-1 scene 6 (small): "Show a worked example first" for the question "wie viele Personen bei Auswahlsatz 10 %" (find n) shows an example that asks for the opposite (find N: "Grundgesamtheit zurückrechnen · exam level"). Not the same kind of task.
+- D1 B35-1 scene 6 (content, small): "Als grober Richtwert gelten 10 %" as sample size, while scene 4 praises 1000 of a whole country/city. Contradictory for a learner.
+- D1 B35-1 end (small): "34 of 35 questions right" though I had no wrong answer; probably the task where I opened "Show a worked example first" counts as not right. Not explained.
+- D1 B35-1 (praise): synonyms accepted ("Population" for "Grundgesamtheit"), each task has a short reason, spaced questions from earlier scenes.
+- D1 B40-3 scene 1 (medium): right after pressing Check on the first task, toast "Something did not work. If a button stays stuck, reload Lumen." Script error: "Cannot access 'box' before initialization". The answer was still accepted; the toast stays and covers the next question (picture err.png).
+- D1 B40-3 scenes 2-5 (small): the same review question "Welche Zahlenfolge wächst exponentiell?" with the same numbers comes three times within 10 minutes; the 5000·1,04^10 one twice in a row. One remembers the answer, not the method.
+- D1 B40-3 scene 17 practice (small): formula answer needs "e", but the key row (x − / ( ) ^ √ π) has no e key; only the phone keyboard has it. Picture formula.png.
+- D1 B40-3 scene 24 practice (medium, misleading): "N(t)=600·e^(-t/4) (t in Stunden). Wie gross ist N nach 6 Stunden?" The answer field shows the unit "Stunden", but N is an amount, not a time. Picture unit.png.
+- D1 B40-3 exercise "You choose the step" (praise): solving 5·3^x+7=57 step by step with "do this on both sides" is excellent practice of the order of steps.
+- D1 order (medium): block 40-3 (Exponentialfunktion, e, Logarithmus; uses Bernoulli Zinseszins, scene 15) comes BEFORE 40-1 (Einfache Zinsen und Zinseszins). The easier money block should come first; the compound-interest idea is assumed in 40-3.
+- D1 B40-1 exercise "Area fields" (small): task 3 of 3 is identical to task 1 (8000 Franken, 2 Jahre, 2 %).
+- D2 B40-2 scene 3 (small): formula "K = K0(1+[n m + k] i_rel)" – k is never explained (extra periods).

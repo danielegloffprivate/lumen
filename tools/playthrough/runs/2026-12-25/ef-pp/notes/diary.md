@@ -1,0 +1,4 @@
+# Diary
+**Day 1 (28.12.26, 09:02-10:34, 87 min):** B1 Was ist Psychologie? story + exercise + exam 15/15 (100%). B2 Vier Brillen: story done (28/28 + 5/5). Easy, short scenes, everyday examples. The method words (unabhängig/abhängig, reliabel/valide) were new and needed a second reading. Lots of repeats of the same questions.
+**Day 2 (29.12.26, 09:00-10:25, 79 min):** B2 chart exercise + exam 12/12. B1 "Teach it back". B3 (Texte lesen) story, mark exercise, exam 14/14 (one guess: Buch-Überblick). B4 Argumentation scenes 1-4. Method blocks feel like German class: useful, dry, easy. Suddenly away from psychology.
+**Day 3 (30.12.26, 09:00-10:22, ~80 min):** B4 Argumentation finished: story, find-the-error exercise, exam 15/15. "Teach it back" B3. B5 Hauptgedanken story done. All text-analysis today, no psychology at all; a bit dull but clear. Everything right.

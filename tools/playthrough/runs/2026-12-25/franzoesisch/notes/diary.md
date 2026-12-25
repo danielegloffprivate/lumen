@@ -1,0 +1,1 @@
+- D1 (part) blocks 10-1, 10-2: exams 100 %, 100 %. Easy; collocations are really useful, list-ranks and Zipf feel odd for a French beginner.
