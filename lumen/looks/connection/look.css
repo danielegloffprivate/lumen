@@ -207,9 +207,9 @@ html[data-look="connection"] :is(.stack, section, .folds) > .section-title { pad
 html[data-look="connection"] .scene-title > .section-title, html[data-look="connection"] .exam-ask > .section-title { padding: 0; color: var(--muted); }
 html[data-look="connection"] .btn.primary { font-weight: var(--w-head); }
 html[data-look="connection"] .btn:not(.primary, .ghost, .on, .progress, .hold, [aria-pressed="true"]) { background-color: var(--card); }
-html[data-look="connection"] :is(.card, .panel, .sheet) .btn:not(.primary, .ghost, .on, .progress, .hold, [aria-pressed="true"]) { background-color: var(--bg-2); } /* on white it must be seen as a button */
+html[data-look="connection"] :is(.card, .panel, .sheet) .btn:not(.primary, .ghost, .on, .progress, .hold, [aria-pressed="true"]) { background-color: color-mix(in srgb, var(--bg-2), var(--text) 5%); } /* on white it must be seen as a button */
 html[data-look="connection"] .btn.ghost { background-color: var(--bg-2); }
-html[data-look="connection"] :is(.card, .panel) .btn.ghost { background-color: var(--bg); }
+html[data-look="connection"] :is(.card, .panel, .sheet) .btn.ghost { background-color: color-mix(in srgb, var(--bg), var(--bg-2)); } /* quieter than a plain one, but not lost */
 html[data-look="connection"] .sheet, html[data-look="connection"] .sheet-head { background: var(--card); }
 html[data-look="connection"] .sheet-head { box-shadow: 0 1px 0 var(--line); }
 html[data-look="connection"] .calc { background: var(--bg-2); box-shadow: 0 -8px 28px rgb(33 33 33 / .25); }
