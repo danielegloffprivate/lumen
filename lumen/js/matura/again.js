@@ -55,8 +55,8 @@ export async function restartBlock(id) {
       if (was.mega.open?.blockId === id) m.open = was.mega.open;
       t.put('kv', { ...mega, value: m });
     }
-    // The story's draft belongs to one path (views/story.js): it moves along.
-    for (const r of was.rows) t.put('kv', r.key === `draft:story:${id}` ? { ...r, value: { ...r.value, path: pathAt } } : r);
+    // The drafts of story, exam and trainer belong to one path: they move along.
+    for (const r of was.rows) t.put('kv', r.key === round ? r : { ...r, value: { ...r.value, path: pathAt } });
     t.del('activity', log);
   });
 }

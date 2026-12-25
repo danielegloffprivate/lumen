@@ -28,9 +28,11 @@ export default async function examView(root, { kind, id }) {
   const draw = async () => (isBlock ? blockQuestions(block, lang) : topicQuestions(await getBlocks(id), lang));
 
   // What the draft holds. at = the question in view, or the number of questions for the overview; ms = time not yet in the study log.
-  const fresh = async () => ({ questions: await draw(), answers: [], at: 0, ms: 0, handedIn: false, done: [] });
+  // path: the way through the block it belongs to; an exam begun before a restart is over (matura/again.js).
+  const path = before.pathAt || 0;
+  const fresh = async () => ({ questions: await draw(), answers: [], at: 0, ms: 0, handedIn: false, done: [], path });
   const draft = await loadDraft(key).catch(() => null);
-  const kept = !!draft?.questions?.length;
+  const kept = !!draft?.questions?.length && (draft.path || 0) === path;
   // The last result again: after a reload of it (?result=1), or from "Look at your mistakes" (?result=mistakes).
   const asked = query().get('result'), old = asked && !kept ? await loadResult(kind, id).catch(() => null) : null;
   let state = kept ? draft : await fresh();

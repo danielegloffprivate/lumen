@@ -12,7 +12,7 @@ import { tex } from '../math/render.js';
 import { langOf } from '../math/decimals.js';
 import { photoCheckButton } from '../math/photo.js';
 import { harderProblem } from '../math/ai.js';
-import { getSettings, dayKey, updateProgress } from '../core/store.js';
+import { getProgress, getSettings, dayKey, updateProgress } from '../core/store.js';
 import { saveDraft, loadDraft } from '../core/drafts.js';
 import { shuffle } from '../core/ui.js';
 import { icon } from '../core/icons.js';
@@ -45,8 +45,9 @@ export default {
       h('button', { class: 'btn ghost slim', onclick: () => end() }, 'Stop')), stage);
 
     /* ---------- what survives a reload: the row, the level, the open exercise, the kinds that went wrong ---------- */
+    let path = 0; // the way through the block: after a restart the row begins again (matura/again.js)
     let open = null; // { id, hard, scope, at, parts: [{ tries, helped, shown, solved }], typed }
-    const save = () => saveDraft(key, { day: dayKey(), level, streak, clean, attempted, secure, missed: missed.slice(-12), open }).catch(() => {});
+    const save = () => saveDraft(key, { path, day: dayKey(), level, streak, clean, attempted, secure, missed: missed.slice(-12), open }).catch(() => {});
 
     const paintPips = () => {
       pips.replaceChildren(...Array.from({ length: STREAK_GOAL }, (_, k) => h('i', { class: k < streak ? 'on' : '' })));
@@ -295,11 +296,13 @@ export default {
       }
     }
 
-    loadDraft(key).catch(() => null).then((d) => {
+    Promise.all([loadDraft(key).catch(() => null), getProgress(lb.id).catch(() => null)]).then(([d, p]) => {
       if (gone) return;
+      path = p?.pathAt || 0;
+      const today = d?.day === dayKey() && (d.path || 0) === path;
       missed = (d?.missed || []).map((m) => ({ ...m, wait: 0 }));
-      if (d?.day === dayKey()) ({ level = lowest, streak = 0, clean = 0, attempted = 0, secure = false } = d);
-      const o = d?.day === dayKey() ? d.open : null, t = o && find(o.id, o.hard), ex = t && instantiate(t, o.scope);
+      if (today) ({ level = lowest, streak = 0, clean = 0, attempted = 0, secure = false } = d);
+      const o = today ? d.open : null, t = o && find(o.id, o.hard), ex = t && instantiate(t, o.scope);
       if (ex) { lastId = o.id; show({ ex, isHard: o.hard, saved: o }); } else show(pick());
     });
     return () => { gone = true; };

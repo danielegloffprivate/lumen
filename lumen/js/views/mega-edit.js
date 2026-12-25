@@ -1,5 +1,6 @@
 // "Edit Mega Story" (Matura tab). First what you can change: the order of the blocks (the fixed path) and the repetition
-// (it varies). Every change is saved at once. Above them the active blocks: started, not complete. Below, folded: what comes next, as a short list that opens to the whole day.
+// (it varies). Every change is saved at once. Above them the active blocks: started, not complete.
+// Below, folded: what comes next, as a short list that opens to the whole day.
 import { h, topbar, panel, mark, toast, empty } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { getSettings } from '../core/store.js';
@@ -8,7 +9,8 @@ import { blockWork, computePlan, loadPlan, fmtMin, replayStep } from '../matura/
 import { getCourses } from '../matura/course.js';
 import { previewEpisodes } from '../matura/preview.js';
 import { setRhythm, applyOrder, DEFAULTS } from '../matura/rhythm.js';
-import { episodeToday } from '../matura/mega.js';
+import { episodeToday, goOnWith } from '../matura/mega.js';
+import { go } from '../core/router.js';
 import { countDue } from '../core/memory.js';
 import { listDrafts } from '../core/drafts.js';
 import { restartAfterAsking } from './common.js';
@@ -143,7 +145,7 @@ export default async function megaEdit(root) {
   /* ---- Active blocks: what you started and didn't finish, by Lernziel ---- */
   // In scene 1 there is only a draft: it counts as soon as the introduction is behind you.
   const reading = new Map(stories.filter((d) => d.value?.intro).map((d) => [d.key.slice(6), d.at]));
-  const isActive = (b) => started(prog.get(b.id), b) || (reading.has(b.id) && !isEmpty(b) && !complete(prog.get(b.id), b));
+  const isActive = (b) => started(prog.get(b.id), b, reading.has(b.id));
   const restart = (b, x) => restartAfterAsking(b, { passed: !!prog.get(b.id)?.examPassed, trial: complete(prog.get(b.id), b) && x.st.trialUnlocked });
   const workOf = (b) => blockWork(b, prog.get(b.id), 1, replayStep(plan.mega, b.id), plan.rhythm, plan.failed?.get(b.id))?.step;
 
@@ -151,10 +153,10 @@ export default async function megaEdit(root) {
   function placeIn(b) {
     const p = prog.get(b.id) || {}, step = workOf(b), scenes = b.story?.scenes?.length || 0;
     if (!step) return '';
-    const place = step.kind === 'story' ? (p.storyDone ? `Story again, scene ${step.scene + 1} of ${scenes}`
+    const before = scenes ? 'Story done, ' : '', say = (text) => (before + text).replace(/^./, (c) => c.toUpperCase());
+    const place = step.rest ? say('exam again tomorrow') : step.kind === 'story' ? (p.storyDone ? `Story again, scene ${step.scene + 1} of ${scenes}`
       : p.restartedAt && !step.scene && !reading.has(b.id) ? 'Restarted, begins at the introduction' : `Scene ${step.scene + 1} of ${scenes}`)
-      : step.rest ? 'Story done, exam again tomorrow'
-        : { practice: 'Story done, exercise next', repair: 'Story done, your mistakes next', exam: 'Story done, exam next', secure: 'Exam passed, trainer next' }[step.kind];
+      : step.kind === 'secure' ? 'Exam passed, trainer next' : say({ practice: 'exercise next', repair: 'your mistakes next', exam: 'exam next' }[step.kind]);
     return plan.mega?.deferred?.[b.id] > Date.now() ? `${place}. Skipped for now` : place;
   }
 
@@ -162,7 +164,7 @@ export default async function megaEdit(root) {
   function activeGoals() {
     const out = [];
     for (const x of plan.subjects.filter((y) => !y.over)) {
-      const byId = new Map(x.blocks.map((b) => [b.id, b])), listed = new Set();
+      const listed = new Set();
       const add = (title, blocks) => {
         const open = blocks.filter((b) => isActive(b) && !listed.has(b.id)), done = blocks.filter((b) => complete(prog.get(b.id), b)).length;
         open.forEach((b) => listed.add(b.id));
@@ -171,9 +173,10 @@ export default async function megaEdit(root) {
         const at = Math.max(...blocks.map((b) => { const p = prog.get(b.id) || {}; return Math.max(p.storyAt || 0, p.lastPlayed || 0, p.restartedAt || 0, reading.get(b.id) || 0); }));
         out.push({ x, title, blocks: open, done, of: blocks.length, next, at });
       };
-      for (const lz of x.st.items) if (!lz.mastered) add(lz.text, lz.covering.map((id) => byId.get(id)).filter(Boolean));
-      // Your own blocks may belong to no Lernziel.
-      for (const t of x.st.topics) add(t.title, x.blocks.filter((b) => b.topicId === t.id && !b.lernziele?.length));
+      for (const lz of x.st.items) if (!lz.mastered) add(lz.text, x.blocks.filter((b) => lz.covering.includes(b.id)));
+      // Your own blocks may belong to no Lernziel, or to one that isn't part of your choice of subjects.
+      const covered = new Set(x.st.items.flatMap((lz) => lz.covering));
+      for (const t of x.st.topics) add(t.title, x.blocks.filter((b) => b.topicId === t.id && !covered.has(b.id)));
     }
     return out.sort((a, b) => !!b.blocks.length - !!a.blocks.length || b.at - a.at);
   }
@@ -189,7 +192,8 @@ export default async function megaEdit(root) {
         return h('div', { class: 'plan-open' },
           h('div', { class: 'plan-name' }, lessonTitle(b.title)), h('div', { class: 'small muted' }, placeIn(b)),
           h('div', { class: 'btn-row' },
-            h('a', { class: 'btn', href: wait ? `#/lb/${b.id}` : step.href }, wait ? 'Open block' : 'Go on'),
+            wait ? h('a', { class: 'btn', href: `#/lb/${b.id}` }, 'Open block')
+              : h('button', { class: 'btn', onclick: async (e) => { e.currentTarget.disabled = true; go((await goOnWith(plan, g.x, { ...step, block: b })).slice(1)); } }, 'Go on'),
             h('button', { class: 'btn ghost', onclick: () => restart(b, g.x) }, 'Restart block')));
       }) : h('div', { class: 'small muted' }, 'Next: ', lessonTitle(g.next.title)))),
     !all && goals.length > ACTIVE ? h('button', { class: 'btn block', onclick: () => paintActive(true) }, `Show all ${goals.length}`) : '');

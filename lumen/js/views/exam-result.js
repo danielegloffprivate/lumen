@@ -46,7 +46,8 @@ export function examResult(stage, { kind, id, block, topic, mega, pass, state, s
     progress: () => updateProgress(isBlock ? id : `topic:${id}`, (p) => {
       p.examAttempts = (p.examAttempts || 0) + 1;
       p.examBest = Math.max(p.examBest || 0, m.pct);
-      p.examPassed = p.examPassed || m.passed;
+      // An exam still open somewhere when the block was restarted counts as a result, but it doesn't finish the new way through.
+      if (m.passed && (!isBlock || (state.path || 0) === (p.pathAt || 0))) p.examPassed = true;
       p.lastPlayed = Date.now();
     }),
     log: () => logActivity({ type: isBlock ? 'exam' : 'topic-exam', ms, score: m.score, max: m.max, passed: m.passed, blockId: isBlock ? id : null, topicId: isBlock ? block.topicId : id }),

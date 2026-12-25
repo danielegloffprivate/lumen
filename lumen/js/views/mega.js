@@ -149,7 +149,7 @@ export default async function megaView(root) {
   /** Everything logged since the last step was opened. */
   function since() {
     const from = mega.current?.shownAt || 0;
-    return from ? ctx.activity.filter((a) => a.at > from) : [];
+    return from ? ctx.activity.filter((a) => a.at > from && a.type !== 'restart') : [];
   }
   function dayStatus() {
     return h('div', { class: 'day-status' }, dayLine(ep), legBar(ep),

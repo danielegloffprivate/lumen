@@ -39,6 +39,7 @@ test('everything on the path is open again, the best result stays, and undo brin
   const back = await db.get('progress', id);
   assert.deepEqual(plain(back), plain(was));
   assert.deepEqual((await db.get('kv', 'mega')).value, wasMega);
+  assert.equal((await drafts.loadDraft(`exam:lb:${id}`)).path, back.pathAt);
   assert.equal((await drafts.loadDraft(`story:${id}`)).path, back.pathAt, 'the draft belongs to the path that is valid now');
   assert.equal((await drafts.loadDraft('round')).list.length, 3);
   assert.equal((await store.getActivity()).length, log);
@@ -53,6 +54,14 @@ test('the Mega Story goes on with a restarted block, and it counts as active', a
   assert.deepEqual([x.next.block.id, x.next.kind, x.next.scene, x.next.open], [id, 'story', 0, true]);
   assert.ok(started(p, lb) && !complete(p, lb));
   assert.ok(!started(await store.getProgress('rm-chemie-chemie-03-1'), lb), 'a new one is not');
+});
+
+test('"Go on" in the list makes the block the open step of the Mega Story', async () => {
+  await store.updateProgress(id, (p) => { p.storyStep = 3; p.storyAt = NOW; });
+  const { plan } = await context(), x = plan.subjects.find((s) => s.subject.optionId === 'chemie');
+  const href = await mega.goOnWith(plan, x, x.next), m = await mega.getMega();
+  assert.match(href, new RegExp(`^#/story/${id}\\?mega=1&scenes=\\d$`));
+  assert.deepEqual([m.open.blockId, m.open.href, m.current.steps, m.episode], [id, href, 1, 1]);
 });
 
 test('two devices: the restart wins over the further place, the undo over the restart; without one the further place counts', async () => {

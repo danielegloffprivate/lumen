@@ -22,7 +22,7 @@ import { computePlan, maturaOnly, replayStep, finalBlocks } from './plan.js';
 import { complete } from './model.js';
 import { getCourses } from './course.js';
 import { getRhythm } from './rhythm.js';
-import { chooseStep, finishedBlocks, reviewGap, roomToAsk } from './choose.js';
+import { chooseStep, learnStep, finishedBlocks, reviewGap, roomToAsk } from './choose.js';
 import { dueEchoes } from '../core/memory.js';
 import { regionOf, stepIntro } from './saga.js';
 import './repair.js';
@@ -168,6 +168,16 @@ export async function startStep(step) {
       ...(last ? { [last]: n } : {}),
     };
   });
+}
+
+/** "Go on" with a block you picked yourself: its next step becomes the one of the Mega Story. Resolves to its address.
+    x: the subject in the plan, next: { ...the step from blockWork(), block }. */
+export async function goOnWith(plan, x, next) {
+  const step = learnStep({}, { ...x, next }), ep = await episodeToday(plan);
+  if (ep.state === 'new') await beginEpisode(ep, plan);
+  await startStep({ ...step, subject: x.subject, intro: '' });
+  await patchEpisode({ shownAt: Date.now() });
+  return step.href;
 }
 
 // A finished review moves the block's next one: 80 % and more doubles the gap, 50 to 79 % keeps it, less starts again at 3 days.

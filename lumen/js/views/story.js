@@ -80,6 +80,7 @@ export default async function storyView(root, { id }) {
   const restartBtn = h('button', { class: 'btn ghost block restart-btn', hidden: true, onclick: () => restartAfterAsking(lb, { before: async () => {
     lock();
     await ending; // the scene that just ended is saved first
+    if (d.round && timer.ms() > 20000) await logRound().catch(() => {});
     await logScene().catch(() => {});
     finished = true;
   } }) }, 'Restart block');
