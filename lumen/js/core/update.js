@@ -31,11 +31,11 @@ function holdLock() {
 }
 
 /* ---------------- banner ---------------- */
-function paint(text, button, onTap) {
+export function paint(text, button, onTap) {
   banner?.remove();
   banner = h('div', { class: 'update-banner fade-in', role: 'status' },
     h('span', { class: 'grow' }, text),
-    h('button', { class: 'btn', onclick: onTap }, button),
+    h('button', { class: 'btn primary', onclick: onTap }, button),
     h('button', { class: 'iconbtn', 'aria-label': 'Later', onclick: () => { later = true; asked = false; hide(); } }, icon('close', 20)));
   document.body.append(banner);
 }
