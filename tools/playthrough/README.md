@@ -13,6 +13,8 @@ node tools/playthrough/p.mjs look              everything that happens goes thro
 | `go` | press on through everything that needs no decision ("Read on", "Next" …) up to the next question; shows every screen |
 | `pick 3` | choose option 3, press Check, show the result, then like `go` |
 | `answer 5 3,2` | write into field 5, press Check, show the result, then like `go` |
+| `questions` | in a block exam: leaf through it and show every question, enter nothing |
+| `exam 3 5 =2,5 - 4+6` | then: your answers in order. A number taps that option, `=` writes (several fields: `=2;;7`), `-` leaves open, `4+6` taps both. Shows what was entered; handing in is up to you |
 | `tap 3`, `tap 120,400` | press number 3, or a point on the screen |
 | `type 5 3,2` | write into field 5 |
 | `choose 4 Meter` | pick from a list |
@@ -24,6 +26,6 @@ node tools/playthrough/p.mjs look              everything that happens goes thro
 | `shot name` | a picture of the screen, for everything words don't show |
 | `stop` | close; the next start goes on at the same place |
 
-Several in a row: `p.mjs tap 2 / think 30 / look`. After an action only new lines are shown, together with all controls. Reading costs simulated time by the length of the new text. After a restart, `look` first: the numbers are given by looking.
+Several in a row: `p.mjs tap 2 / think 30 / look`. After an action only new lines are shown, without the buttons that are always there (Close, Intro, keypad, break …); their numbers still count, and `look` shows them. Reading costs simulated time by the length of the new text. After a restart, `look` first: the numbers are given by looking.
 
 - [student.md](student.md): the task of the learner. [examiner.md](examiner.md): the task of the person who marks the exam, who knows nothing about the learner.

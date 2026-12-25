@@ -5,4 +5,4 @@ D=/tmp/claude-0/s/814436315727/scratchpad/learners/$1; mkdir -p $D/notes/knowled
 cd /home/user/lumen
 (PLAY_PORT=${P[$1]} PLAY_SUBJECT=$1 setsid nohup node --no-warnings tools/playthrough/server.mjs $D/data >> $D/server.log 2>&1 &)
 printf '#!/bin/bash\nPLAY_PORT=%s exec node /home/user/lumen/tools/playthrough/p.mjs "$@"\n' ${P[$1]} > $D/p; chmod +x $D/p
-sleep 15; cat $D/server.log
+for i in $(seq 30); do sleep 0.7; $D/p status 2>/dev/null | grep -q complete && break; done; cat $D/server.log

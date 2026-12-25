@@ -181,6 +181,56 @@ const status = () => page.evaluate(async () => {
   return { by, blocks: blocks.length, complete: blocks.filter((b) => complete(prog.get(b.id) || {}, b)).length, studyDays: days.size, minutesToday: min(act.filter((a) => a.day === today)), minutesAll: min(act), exams: exams.length, failed: exams.filter((a) => a.passed === false).length };
 });
 
+/* Only for the output: the learner reads everything once, but not the same furniture on every screen. "look" and screens.txt keep it all.
+   Numbers stay as they are, so a hidden button can still be used. */
+const FURNITURE = /^\[\d+ (button|summary|a) "(Close, your place is kept|Close|Intro|Restart block|Read the scene again|Pause here|Calculator|Take a 5-minute break|Only 5 more minutes|Stop here|Skip this round)"|^\[\d+ button ".+" \((minus|divided by|open bracket|close bracket|to the power|square root|pi|times ten to the power|keyboard with letters|Question \d+, answered)\)|^Stopping is fine at any time|^Filled: answered|lines unchanged, "look"|^\(good\)$|^\(pressed \d+\)$/;
+let lastPlace = '';
+function brief(text, last) {
+  return text.split('\n').filter((l) => {
+    if (l.startsWith('!') || l.startsWith('==')) return true;
+    if (FURNITURE.test(l)) return false;
+    if (/^\[\d+ /.test(l) && !/\(right answer\)/.test(l) && (/· off(, chosen)?\]$/.test(l) ? !/chosen\]$/.test(l) : !last)) return false;
+    return true;
+  }).map((l) => {
+    if (!l.startsWith('== ')) return l;
+    const [, when, place] = /^== (.*?)  (.*)$/.exec(l) || [, l, ''], same = place === lastPlace; lastPlace = place;
+    return same ? `== ${when.split(', ').at(-1)}` : l;
+  }).join('\n');
+}
+
+// A block exam: "questions" leafs through it with "Skip for now" and shows every question; "exam" puts in the learner's own answers.
+const EXAM = () => page.evaluate(() => {
+  const app = document.querySelector('#app'), b = [...app.querySelectorAll('button')].filter((x) => x.checkVisibility() && !x.disabled);
+  const at = b.map((x) => /Question (\d+) of (\d+)\. Overview/.exec(x.getAttribute('aria-label') || '')).find(Boolean);
+  const nr = (t) => +b.find((x) => x.innerText.trim() === t)?.dataset.pn || 0;
+  return { at: at ? +at[1] : 0, of: at ? +at[2] : 0, on: nr('Next') || nr('Skip for now'), back: nr('Back'), fields: [...app.querySelectorAll('input, textarea')].filter((x) => x.checkVisibility() && !x.disabled).map((x) => +x.dataset.pn) };
+});
+async function* exam(answers) {
+  let x = await EXAM();
+  if (!x.at) throw new Error('This is not a question of a block exam. Look.');
+  while (x.at > 1 && x.back) { await DO.tap(String(x.back)); await screen(); x = await EXAM(); }
+  if (!answers) {
+    for (;;) {
+      const t = await screen({ full: true }); yield x.at > 1 ? t.replace(/^(?!==)(?!Question)[^\n[]*\n/gm, (l, i) => (i < t.indexOf('\nQuestion ') ? '' : l)) : t; x = await EXAM();
+      if (x.at >= x.of || !x.on) break;
+      const at = x.at; await DO.tap(String(x.on)); await settle(); await read(); x = await EXAM();
+      if (x.at === at) throw new Error(`Question ${at} did not let go. Look.`);
+    }
+    while (x.at > 1 && x.back) { await DO.tap(String(x.back)); await settle(); await read(); x = await EXAM(); }
+    return;
+  }
+  if (answers.length !== x.of) throw new Error(`${x.of} questions, but ${answers.length} answers. Use - for one you leave open. Nothing was entered.`);
+  for (const a of answers) {
+    if (a.startsWith('=')) { const parts = a.slice(1).split(';;'); if (parts.length > x.fields.length) throw new Error(`Question ${x.at} has ${x.fields.length} field(s). Stopped there.`); for (const [i, v] of parts.entries()) await DO.type(String(x.fields[i]), v); }
+    else if (a !== '-') for (const n of a.split('+')) await DO.tap(n);
+    const text = await screen(), mine = text.split('\n').filter((l) => /· chosen\]$|^\[\d+ (text|textarea|number) ".*" = "[^"]/.test(l)).map((l) => l.replace(/^\[\d+ \w+ /, '').replace(/ · chosen\]$|\]$/, ''));
+    yield `${x.at}: ${mine.join(' | ') || (a === '-' ? 'left open' : '! nothing entered')}`;
+    const at = x.at; x = await EXAM(); if (at === x.of || !x.on) break;
+    await DO.tap(String(x.on)); await screen(); x = await EXAM();
+    if (x.at !== at + 1) throw new Error(`After question ${at} came something else. Look.`);
+  }
+}
+
 let queue = Promise.resolve();
 http.createServer((req, res) => {
   let body = '';
@@ -192,22 +242,30 @@ http.createServer((req, res) => {
           if (cmd === 'status') { out.push(JSON.stringify(await status(), null, 1)); continue; }
           if (cmd === 'shot') { const f = path.join(dir, 'shots', `${args[0] || Date.now()}.png`); await page.screenshot({ path: f }); out.push(f); continue; }
           if (cmd === 'stop') { res.end('stopped'); await keepTime(); await context.close(); process.exit(0); }
+          const keep = (t) => fs.appendFileSync(path.join(dir, 'screens.txt'), `\n> ${cmd} ${args.join(' ')}\n${t}\n`);
+          if (['questions', 'exam'].includes(cmd)) {
+            log('do', { cmd, args });
+            for await (const t of exam(cmd === 'exam' && args.map(String))) { keep(t); out.push(cmd === 'exam' ? t : brief(t, true).replace(/^==.*\n/, '').replace(/^\[\d+ button "(\d+ \/ \d+|Back|Skip for now|Next|Overview)".*\n?/gm, '')); }
+            continue;
+          }
           if (['go', 'pick', 'answer'].includes(cmd)) {
-            const say = (t) => { fs.appendFileSync(path.join(dir, 'screens.txt'), `\n> ${cmd} ${args.join(' ')}\n${t}\n`); out.push(t); };
+            const say = (t) => { keep(t); shown.push(t); };
+            const shown = [];
             log('do', { cmd, args });
             if (cmd === 'pick') await DO.tap(String(args[0]));
             if (cmd === 'answer') await DO.type(...args.map(String));
             if (cmd !== 'go') { const chosen = await screen(); const n = await check(); say(n ? await screen() : `(no Check to press)\n${chosen}`); }
             for await (const x of walk()) say(`${x}\n${await screen()}`);
-            if (!out.length) say(await screen({ full: true }));
+            if (!shown.length) say(await screen({ full: true }));
+            out.push(...shown.map((t, i) => brief(t, i === shown.length - 1)));
             continue;
           }
-          if (!DO[cmd]) throw new Error(`Unknown: ${cmd}. Known: ${[...Object.keys(DO), 'go', 'pick', 'answer', 'status', 'shot', 'stop'].join(', ')}`);
+          if (!DO[cmd]) throw new Error(`Unknown: ${cmd}. Known: ${[...Object.keys(DO), 'go', 'pick', 'answer', 'questions', 'exam', 'status', 'shot', 'stop'].join(', ')}`);
           await DO[cmd](...args.map(String));
           log('do', { cmd, args });
           const text = await screen({ full: ['look', 'open', 'reload', 'sleep'].includes(cmd) });
-          fs.appendFileSync(path.join(dir, 'screens.txt'), `\n> ${cmd} ${args.join(' ')}\n${text}\n`);
-          out.push(text);
+          keep(text);
+          out.push(cmd === 'look' ? text : brief(text, true));
         }
       } catch (e) { out.push(`FAILED: ${e.message.split('\n').slice(0, 4).join(' ')}`); }
       res.end(out.join('\n\n'));
