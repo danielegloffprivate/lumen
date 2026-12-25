@@ -145,7 +145,7 @@ function playNotes(stage, t, ctx) {
     const on = new Map();
     slots.forEach((s, i) => { if (s.got != null) on.set(s.got, [...(on.get(s.got) || []), i + 1]); });
     for (let k = 0; k < 128; k++) if (p.has(k)) { p.hold(k, on.has(k)); p.mark(k, !on.has(k) ? '' : chord ? '●' : on.get(k).length > 2 ? `${on.get(k)[0]} …` : on.get(k).join(' ')); }
-    strip.replaceChildren(...slots.map((s, i) => h('div', { class: 'tone-slot', style: { borderBottom: `3px solid ${s.got != null ? 'var(--accent)' : 'var(--line-2)'}` } },
+    strip.replaceChildren(...slots.map((s, i) => h('div', { class: 'tone-slot', style: { borderBottom: `3px solid ${s.got != null ? 'var(--accent-sign)' : 'var(--line-2)'}` } },
       s.got == null ? h('span', { class: 'faint' }, chord ? '?' : String(i + 1)) : h('b', null, over || s.given || (names && !black(s.got)) ? many ? name(s.got).map((x) => h('span', { class: 'tone-slot-name' }, x)) : name(s.got).join('/') : '●'), s.given ? h('span', { class: 'muted', style: { fontSize: many ? '.62rem' : '.72rem' } }, 'given') : null)));
     undo.disabled = !order.length;
   }
@@ -276,7 +276,7 @@ function rhythm(stage, t, ctx) {
   const big = h('b', { class: 'beat-big' }), small = h('span', { class: 'small not-strong' });
   const pad = h('button', { class: 'btn block tap-pad', 'data-pad': '' }, big, small);
   const face = (a, b, hot = false) => { big.textContent = a; small.textContent = b; pad.classList.toggle('primary', hot); };
-  const light = (el, ms) => { el.style.color = 'var(--accent)'; el.style.fontWeight = '700'; setTimeout(() => { el.style.color = ''; el.style.fontWeight = ''; }, ms); };
+  const light = (el, ms) => { el.style.color = 'var(--accent-sign)'; el.style.fontWeight = '700'; setTimeout(() => { el.style.color = ''; el.style.fontWeight = ''; }, ms); };
   const bump = () => { pad.style.transform = 'scale(.975)'; setTimeout(() => { pad.style.transform = ''; }, 110); };
   const idle = (again) => { state = 'idle'; demo.disabled = skip.disabled = false; pad.dataset.state = state; locked = performance.now() + 600; face(again ? 'Try again' : 'Start', `${count} clicks, then tap the rhythm here`, true); };
   /** a tap on the line, `x` in beats; with a verdict it also gets a tick or a word */

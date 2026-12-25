@@ -187,6 +187,7 @@ export async function render() {
   const root = h('div', { class: 'screen' });
   app.replaceChildren(root);
   document.body.classList.toggle('immersive', immersive);
+  document.body.dataset.view = base(path).split('/').slice(1, path.startsWith('/matura/') ? 3 : 2).join('-') || 'home'; // for the css of a look
   if (!y) settleAt(0);
   const section = base(path).split('/')[1] || '';
   // A topic reached through "More knowledge" is marked there, one of a subject under "Matura".

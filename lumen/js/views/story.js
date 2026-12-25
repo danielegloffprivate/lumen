@@ -23,7 +23,8 @@ import { figureEl } from './figure.js';
 import { drawingSlot, drawingEl } from './drawing.js';
 import { workedExampleCard } from './examples.js';
 import { restartAfterAsking, takeLead, langOf, focusOn, gone, megaLink, megaDay, leftToday, wayOn, stepButton } from './common.js';
-import { partsOf, markTerms, storyProgress, pickCard, introScreen, introSheet } from './story-parts.js';
+import { markBlock, subjectOfBlock } from './subject-mark.js';
+import { partsOf, markTerms, sceneHead, sceneTitle, pickCard, introScreen, introSheet } from './story-parts.js';
 import { recaller, packList, unpackList } from './story-recall.js';
 
 export default async function storyView(root, { id }) {
@@ -69,14 +70,15 @@ export default async function storyView(root, { id }) {
   const timer = activeTimer(savedToday && d.round ? d.round.ms || 0 : d.log?.day === dayKey() ? d.log.ms : 0);
 
   /* ---- the frame ---- */
-  const progress = storyProgress(scenes.length, withRound);
+  markBlock(root, lb);
+  const subject = subjectOfBlock(id);
   const openIntro = introSheet(lb, { lang, backLabel: 'Back to the scene' });
   const introBtn = h('button', { class: 'intro-btn', hidden: true, 'aria-haspopup': 'dialog', onclick: () => openIntro(root, 'Back to the scene') }, icon('knowledge', 20), 'Intro');
   const leave = () => goBack(mega ? '/' : `/lb/${id}`);
-  const head = h('div', { class: 'topbar story-head' },
-    h('button', { class: 'iconbtn', 'aria-label': 'Close, your place is kept', onclick: leave }, icon('close', 20)),
-    h('div', { class: 'grow' }, progress.el), introBtn);
+  const head = sceneHead({ lb, lang, subject, scenes, withRound, intro: introBtn,
+    close: h('button', { class: 'iconbtn', 'aria-label': 'Close, your place is kept', onclick: leave }, icon('close', 20)) });
   const stage = h('div');
+  const mark = (phase, ...where) => { root.dataset.phase = phase; head.set(phase, ...where); };
   const restartBtn = h('button', { class: 'btn ghost block restart-btn', hidden: true, onclick: () => restartAfterAsking(lb, { before: async () => {
     lock();
     await ending; // the scene that just ended is saved first
@@ -84,7 +86,7 @@ export default async function storyView(root, { id }) {
     await logScene().catch(() => {});
     finished = true;
   } }) }, 'Restart block');
-  root.append(head, stage, restartBtn);
+  root.append(head.el, stage, restartBtn);
   let lead = mega ? takeLead() : null; // the expedition's words, above the first thing you do
   if (lead && d.told === lead.dataset.text && (d.intro || i)) lead = null; // read already, before you left
 
@@ -99,11 +101,12 @@ export default async function storyView(root, { id }) {
   function setProgress() {
     // There from the moment there is something to restart. A block you passed is only read again ("Replay story").
     restartBtn.hidden = p.examPassed || (i >= scenes.length ? !d.round : !i && d.shown < 2 && !d.solved);
-    if (i >= scenes.length) return progress.set(scenes.length, d.round ? d.round.k / d.round.list.length : 1, d.round ? `Last questions, question ${d.round.k + 1}` : 'Story complete');
+    if (i >= scenes.length) return mark(d.round ? 'round' : 'done', scenes.length, d.round ? d.round.k / d.round.list.length : 1, d.round ? `Last questions, question ${d.round.k + 1}` : 'Story complete');
     const sc = scenes[i], parts = partsOf(sc.narration).length, tasks = d.tasks?.list.length ?? tasksOf(sc).length + (rhythm.practice && i ? 1 : 0);
     const units = parts + (sc.challenge ? 1 : 0) + tasks;
     const done = d.solved ? parts + (sc.challenge ? 1 : 0) + (d.tasks?.k || 0) : d.shown - 1;
-    progress.set(i, done / units, `Scene ${i + 1} of ${scenes.length}`);
+    mark(d.round ? 'recall' : d.solved ? 'practice' : 'scene', i, done / units, `Scene ${i + 1} of ${scenes.length}`);
+    return undefined;
   }
 
   /* ---- time: one entry per scene in the study log, written again as the scene goes on ---- */
@@ -141,7 +144,7 @@ export default async function storyView(root, { id }) {
   /* ---- introduction ---- */
   function showIntro() {
     introBtn.hidden = restartBtn.hidden = true;
-    progress.set(i, 0, 'Introduction');
+    mark('intro', i, 0, 'Introduction');
     show(introScreen(lb, {
       lead: takeOnce(), lang, startLabel: i || d.solved || d.shown > 1 ? `Go on with scene ${i + 1} of ${scenes.length}` : 'Begin the story',
       onMore: () => openIntro(root, 'Back'),
@@ -173,8 +176,7 @@ export default async function storyView(root, { id }) {
     const sc = scenes[i], parts = partsOf(markTerms(sc.narration, lb.terms, sc.challenge));
     const body = h('div', { class: 'fade-in stack' },
       takeOnce(),
-      h('div', { class: 'section-title' }, `Scene ${i + 1} of ${scenes.length}`),
-      sc.heading ? h('h2', { lang }, rich(sc.heading)) : null,
+      sceneTitle(scenes, i, { lang, subject }),
       sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null);
     const part = (k) => h('div', { class: 'narration story-part', lang }, parts[k].map((t) => h('p', null, rich(t))));
     const more = h('button', { class: 'btn primary block', onclick: () => {
@@ -383,6 +385,7 @@ export default async function storyView(root, { id }) {
     const end = await ending;
     if (!root.isConnected) return;
     paused = true;
+    mark('pause', i, 1, `Scene ${i + 1} of ${scenes.length}`);
     introBtn.hidden = restartBtn.hidden = true;
     const next = scenes[i + 1];
     show(h('div', { class: 'fade-in stack' },

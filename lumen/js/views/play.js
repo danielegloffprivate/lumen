@@ -6,6 +6,7 @@ import { getBlock, updateProgress, logActivity } from '../core/store.js';
 import { getGame, gamesFor } from '../core/registry.js';
 import { goBack, query } from '../core/router.js';
 import { activeTimer } from '../core/active-time.js';
+import { markBlock } from './subject-mark.js';
 import { stepDone } from '../matura/mega.js';
 import { langOf, takeLead, focusOn, gone, megaLink, megaDay, dayLine, wayOn, stepButton, skipButton } from './common.js';
 
@@ -14,6 +15,7 @@ export default async function playView(root, { id, game }) {
   const g = getGame(game);
   if (!lb || !g) return gone(lb ? 'game' : 'block');
   const mega = query().get('mega') === '1'; // started from Mega Story
+  markBlock(root, lb);
   const leave = () => goBack(mega ? '/' : `/lb/${id}`);
 
   root.append(h('div', { class: 'topbar' },

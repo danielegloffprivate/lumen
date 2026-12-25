@@ -71,10 +71,10 @@ export default exercise({
       if (!calm()) gap.animate([{ transform: 'scaleX(0)' }, { transform: 'none' }], { duration: 250, easing: 'ease-out' });
       const f = Math.max(g / t.v, t.v / g), d = Math.abs(sig(g - t.v, 7)), more = g > t.v;
       const off = d < 1e-9 ? 'Exactly right.' : t.log && f >= 1.95 ? `The result is about ${show(sig(f, 2), L)} times ${more ? 'smaller' : 'bigger'}.` : `Your guess is ${show(d, L)}${/^%/.test(t.u || '') ? ' points' : unit} too ${more ? 'high' : 'low'}.`;
-      return h('div', { class: 'card' }, label(a, 'var(--accent)', 'Your guess', g),
+      return h('div', { class: 'card' }, label(a, 'var(--accent-sign)', 'Your guess', g),
         h('div', { class: 'gauge-scale', 'aria-hidden': 'true' },
           h('i', { class: 'gauge-line' }),
-          ticks.map((p) => h('i', { class: 'gauge-tick', style: { left: `calc(${p}% - 1px)` } })), gap, pin(a, 'var(--accent)', true), pin(b, 'var(--text)')),
+          ticks.map((p) => h('i', { class: 'gauge-tick', style: { left: `calc(${p}% - 1px)` } })), gap, pin(a, 'var(--accent-sign)', true), pin(b, 'var(--text)')),
         label(b, 'var(--text)', 'Result', t.v),
         h('p', { class: 'small gauge-text' }, h('b', null, hit ? 'Good feeling. ' : ''), off, hit ? '' : ' That costs nothing.'),
         t.log ? h('div', { class: 'small muted' }, 'Each tick on the line is ten times the one before.') : null);

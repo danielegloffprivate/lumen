@@ -1,0 +1,25 @@
+/* Red Hat Display and Red Hat Text, SIL Open Font License 1.1 (licence text: OFL-*.txt in this folder).
+   Source: github.com/google/fonts, folder ofl/. Changed: cut to the characters Lumen uses and to the weights below.
+   Tabular figures: digits only, ":" and "," stay narrow.
+   Signs a font does not have in full (superscripts, subscripts, Greek ...) are left out as a group,
+   so that a formula does not change font halfway; the system font draws them.
+   "... Fallback" is a font of the device, scaled so that lines keep their length while the real font loads.
+   Use: font-family: "Red Hat Display", "Red Hat Display Fallback", system-ui, sans-serif; font-family: "Red Hat Text", "Red Hat Text Fallback", system-ui, sans-serif. */
+
+@font-face { font-family: "Red Hat Display"; src: url("red-hat-display.woff2") format("woff2"); font-weight: 400 800; font-display: swap;
+  unicode-range: U+20-AC, U+AE-17A, U+218-219, U+2BB, U+303-308, U+2002-200A, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+2080-2089, U+20AC, U+2212, U+2215, U+2260; }
+@font-face { font-family: "Red Hat Display Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"); font-weight: 400 549;
+  size-adjust: 98.5%; ascent-override: 103.3%; descent-override: 31.0%; line-gap-override: 0%;
+  unicode-range: U+20-AC, U+AE-17A, U+218-219, U+2BB, U+303-308, U+2002-200A, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+2080-2089, U+20AC, U+2212, U+2215, U+2260; }
+@font-face { font-family: "Red Hat Display Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 550 900;
+  size-adjust: 95.7%; ascent-override: 106.4%; descent-override: 31.9%; line-gap-override: 0%;
+  unicode-range: U+20-AC, U+AE-17A, U+218-219, U+2BB, U+303-308, U+2002-200A, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+2080-2089, U+20AC, U+2212, U+2215, U+2260; }
+
+@font-face { font-family: "Red Hat Text"; src: url("red-hat-text.woff2") format("woff2"); font-weight: 400 700; font-display: swap;
+  unicode-range: U+20-AC, U+AE-17A, U+218-219, U+2BB, U+303-308, U+2002-200A, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+2080-2089, U+20AC, U+2212, U+2215, U+2260; }
+@font-face { font-family: "Red Hat Text Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"); font-weight: 400 549;
+  size-adjust: 100.1%; ascent-override: 101.7%; descent-override: 30.5%; line-gap-override: 0%;
+  unicode-range: U+20-AC, U+AE-17A, U+218-219, U+2BB, U+303-308, U+2002-200A, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+2080-2089, U+20AC, U+2212, U+2215, U+2260; }
+@font-face { font-family: "Red Hat Text Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 550 900;
+  size-adjust: 101.5%; ascent-override: 100.3%; descent-override: 30.0%; line-gap-override: 0%;
+  unicode-range: U+20-AC, U+AE-17A, U+218-219, U+2BB, U+303-308, U+2002-200A, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+2080-2089, U+20AC, U+2212, U+2215, U+2260; }

@@ -1,13 +1,32 @@
 // What the block exam and the trial exam share: the head, the progress line, the overview before handing in, the way back in.
 import { icon } from '../core/icons.js';
-import { h, rich, confirmDialog } from '../core/ui.js';
+import { h, rich, confirmDialog, keepParts } from '../core/ui.js';
+import { slot } from '../core/look.js';
 import { goBack } from '../core/router.js';
 
-/** X, title, and one place on the right (overview button, clock). */
-export const examHead = (title, sub, back, right = null) => h('div', { class: 'topbar' },
-  h('button', { class: 'iconbtn', 'aria-label': 'Close', onclick: () => goBack(back) }, icon('close', 20)),
-  h('div', { class: 'grow exam-title' }, h('b', null, title), h('div', { class: 'small muted' }, sub)),
-  right);
+/**
+ * X, title, one place on the right (overview button, clock), and below it the questions as a line.
+ * examHead({ kind: 'block' | 'topic' | 'trial' | 'oral', title, sub, back, right, subject: { id, name } }) → { el, line(states, at) }
+ * line: states ['ok' | 'open' | 'bad'], at = the question in view, -1 = the overview; without states the line goes away.
+ */
+export function examHead({ kind, title, sub, back, right = null, subject = null }) {
+  const data = {
+    kind, title, subject, states: [], at: -1,
+    parts: {
+      close: h('button', { class: 'iconbtn', 'aria-label': 'Close', onclick: () => goBack(back) }, icon('close', 20)),
+      title: h('b', null, title), sub: h('div', { class: 'small muted' }, sub), right,
+    },
+  };
+  const head = keepParts(slot('examHead', data, nightHead), data.parts);
+  return { el: head.el, line(states = [], at = -1) { Object.assign(data, { states, at }); head.update(data); } };
+}
+function nightHead(data) {
+  const el = document.createDocumentFragment(), line = h('div', { class: 'exam-line' });
+  el.append(h('div', { class: 'topbar' }, data.parts.close, h('div', { class: 'grow exam-title' }, data.parts.title, data.parts.sub), data.parts.right), line);
+  const update = ({ states, at }) => line.replaceChildren(...(states.length ? [pips(states, at)] : []));
+  update(data);
+  return { el, update };
+}
 
 /** The questions as a line: filled = answered, hollow = still open, white = here. states: ['ok' | 'open' | 'bad'] */
 export const pips = (states, at = -1) => h('div', { class: 'dots exam-pips', 'aria-hidden': 'true' },

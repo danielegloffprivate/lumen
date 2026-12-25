@@ -18,7 +18,7 @@ import { warmupItems } from '../core/memory.js';
 import { query } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
 import { whoIs } from './common.js';
-import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
+import { describe, describeOpen, stepLine, lessonTitle, dayPart, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
 
 /** Works this screen out again and goes straight to the next step; the history doesn't grow. */
 const reopen = () => location.replace(`#/mega?go=1&t=${Date.now()}`);
@@ -43,8 +43,9 @@ export default async function megaView(root) {
     session.set('lumen-lead', lead || '');
     location.replace(href);
   };
-  const show = (...parts) => {
-    stage.replaceChildren(topbar('Mega Story'), h('div', { class: 'stack fade-in mega-stage' }, parts));
+  // moment: which of these screens it is, for looks: step, leg-end, break, done, empty, offline, loading or rest.
+  const show = (moment, ...parts) => {
+    stage.replaceChildren(topbar('Mega Story'), h('div', { class: 'stack fade-in mega-stage', 'data-moment': moment }, parts));
     window.scrollTo({ top: 0 });
     focusHeading(stage.lastChild);
   };
@@ -126,7 +127,7 @@ export default async function megaView(root) {
       h('b', null, questions.title), h('span', null, `${plural(questions.items.length, 'question')} · about ${fmtMin(Math.ceil(questions.items.length / 2))}`))
       : stepButton(step, legEnd || !since().length ? 'Go on' : 'Next');
     const pauseBtn = h('button', { class: `btn block ${legEnd ? '' : 'ghost'}`, onclick: () => pause() }, `Take a ${BREAK_MIN}-minute break`);
-    return show(
+    return show(legEnd ? 'leg-end' : 'step',
       h('h1', null, legEnd ? `Leg ${legsDone} of ${ep.legs.length} done` : !left && since().length ? 'Step done' : 'Your next step'),
       factList(facts(since())),
       dayStatus(),
@@ -152,14 +153,14 @@ export default async function megaView(root) {
     return from ? ctx.activity.filter((a) => a.at > from && a.type !== 'restart') : [];
   }
   function dayStatus() {
-    return h('div', { class: 'day-status' }, dayLine(ep), legBar(ep),
+    return h('div', { class: 'day-status' }, dayPart(ep),
       plan.today.done >= 1 ? h('p', { class: 'small muted num' }, `${fmtMin(plan.today.done)} done today`) : null);
   }
   function stepButton(step, kicker, kind = 'primary') {
     return bigButton(kicker, describe(step, ctx.prog), () => advance(step), kind);
   }
   function bigButton(kicker, d, onclick, kind = 'primary') {
-    return h('button', { class: `btn ${kind} block btn-main`, onclick }, h('b', null, `${kicker}: `, lessonTitle(d.title)), h('span', null, stepLine(d)));
+    return h('button', { class: `btn ${kind} block btn-main next-step`, 'data-subject': d.subjectId || null, 'data-kind': d.kind, onclick }, h('b', null, `${kicker}: `, lessonTitle(d.title)), h('span', null, stepLine(d)));
   }
 
   /* ---- Questions that come back ---- */
@@ -234,7 +235,7 @@ export default async function megaView(root) {
     };
     const tick = setInterval(paint, 5000);
     tidy.push(() => clearInterval(tick));
-    show(title, word, track, dayStatus(),
+    show('break', title, word, track, dayStatus(),
       h('button', { class: 'btn primary block btn-main', onclick: () => { clearInterval(tick); session.set('lumen-break', null); reopen(); } }, 'Go on'),
       toggle,
       h('a', { class: 'btn ghost block', href: '#/', onclick: () => session.set('lumen-break', null) }, 'Stop here'));
@@ -251,12 +252,12 @@ export default async function megaView(root) {
     if (!alive()) return;
     const today = ctx.activity.filter((a) => a.day === dayKey());
     const min = today.reduce((s, a) => s + a.ms, 0) / 60000;
-    show(
+    show('done',
       h('h1', null, ep.mini ? 'Your 5 minutes are done' : 'Done for today'),
       h('p', { class: 'muted' }, ep.mini ? 'A short day counts as well. Everything is saved, and the plan spreads the rest over the coming days.'
         : `${fmtMin(min)} studied. ${ep.fresh ? 'All your blocks are done, and this keeps them fresh.' : 'That is enough to stay on course.'}`),
       factList(facts(today)),
-      ep.mini ? dayLine(ep) : legBar(ep),
+      dayPart(ep, ep.mini ? { legs: false } : { line: false }),
       told ? [h('p', { class: 'narration' }, rich(told.text)), whoIs(told.text)] : null,
       cliff ? [h('p', { class: 'narration lead' }, rich(cliff.text)), whoIs(cliff.text)] : null,
       h('a', { class: 'btn primary block btn-main', href: '#/' }, 'Finish'),
@@ -276,7 +277,7 @@ export default async function megaView(root) {
     // Never decided about a subject: its free blocks are simply loaded. Switched off on purpose: ask first.
     const fresh = ready.filter((s) => !cfg[s.slot] || cfg[s.slot].all);
     if (fresh.length) return loadBlocks(fresh);
-    return show(h('h1', null, 'There is nothing to play yet'),
+    return show('empty', h('h1', null, 'There is nothing to play yet'),
       h('p', { class: 'muted' }, ready.length
         ? `The free, ready-made blocks of ${plural(ready.length, 'subject')} are switched off. Switch them on, or add your own material.`
         : 'Add material for one of your Matura subjects, and Lumen makes the first story from it.'),
@@ -287,7 +288,7 @@ export default async function megaView(root) {
   function offline() {
     window.addEventListener('online', reopen, { once: true });
     tidy.push(() => window.removeEventListener('online', reopen));
-    show(h('h1', null, 'You’re offline'),
+    show('offline', h('h1', null, 'You’re offline'),
       h('p', { class: 'muted' }, 'Lumen needs the internet once to load your blocks. After that it works without a connection.'),
       h('p', { class: 'muted' }, 'As soon as you’re connected, your first story opens by itself.'),
       h('button', { class: 'btn primary block btn-main', onclick: reopen }, 'Try again'),
@@ -298,7 +299,7 @@ export default async function megaView(root) {
   async function loadBlocks(list) {
     const fill = h('i'), text = h('span', { class: 'num' }, 'Starting…');
     const track = h('div', { class: 'load-bar', role: 'progressbar', 'aria-label': 'Loading your first blocks', 'aria-valuemin': 0, 'aria-valuemax': 100 }, fill);
-    show(h('h1', null, 'Your first blocks are loading'),
+    show('loading', h('h1', null, 'Your first blocks are loading'),
       h('p', { class: 'muted' }, 'This happens once. Your first story opens by itself; everything else loads in the background.'), track, text);
     const cfg = await getAiSources();
     for (const s of list) if (!cfg[s.slot]?.all) await setAiMaster(s.slot, true);
@@ -327,7 +328,7 @@ export default async function megaView(root) {
     if (await openIfReady() || !alive()) return;
     off();
     if (!navigator.onLine) { offline(); return; }
-    show(h('h1', null, 'The blocks didn’t load'),
+    show('offline', h('h1', null, 'The blocks didn’t load'),
       h('p', { class: 'muted' }, 'The connection dropped or is very slow. Nothing is lost; Lumen goes on where it stopped.'),
       h('button', { class: 'btn primary block btn-main', onclick: () => loadBlocks(list) }, 'Try again'),
       h('a', { class: 'btn ghost block', href: '#/' }, 'Back home'));
@@ -336,7 +337,7 @@ export default async function megaView(root) {
   /** There are blocks, but none to play now: a failed exam waits for tomorrow, or all of it is done. */
   function restToday(reason) {
     const rest = reason === 'rest';
-    show(h('h1', null, rest ? 'The rest waits until tomorrow' : 'Everything you have is done'),
+    show('rest', h('h1', null, rest ? 'The rest waits until tomorrow' : 'Everything you have is done'),
       h('p', { class: 'muted' }, rest ? 'An exam you didn’t pass yet comes back on your next study day, after a short round on what you missed.'
         : 'You are free until something comes back.'),
       plan.total.gapLz ? h('p', { class: 'small muted' },

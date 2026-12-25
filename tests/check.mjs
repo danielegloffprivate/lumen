@@ -59,6 +59,7 @@ lessons();
 step('unit tests', node, '--no-warnings', '--test', '--test-force-exit', '--test-reporter=spec', ...find('tests', '.test.mjs'));
 if (!quick) {
   step('browser: first start and every screen', node, '--no-warnings', 'tests/smoke.mjs');
+  step('browser: every look on the main screens', node, '--no-warnings', 'tests/looks.mjs');
   step('browser: offline, updates and repair', node, '--no-warnings', 'tests/update.mjs');
 }
 console.log(failed.length ? `\n${failed.length} of the checks failed: ${failed.join(' · ')}` : '\nEverything is fine.');

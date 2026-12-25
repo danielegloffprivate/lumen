@@ -5,6 +5,7 @@ import { h, progressSteps, bar, rich, uid } from '../core/ui.js';
 import { mcCard } from '../core/mc.js';
 import { recordAnswer, itemsOf } from '../core/memory.js';
 import { logActivity, getBlock } from '../core/store.js';
+import { markBlock } from './subject-mark.js';
 import { activeTimer } from '../core/active-time.js';
 import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
 
@@ -44,6 +45,7 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
   function show() {
     if (i >= entries.length) return end();
     const { item, lb, flag } = entries[i];
+    markBlock(card, lb); // each question can be from another subject
     top.replaceChildren(h('h1', { class: 'round-title' }, title), entries.length > 1 ? progressSteps(i, entries.length) : '');
     const context = item.context?.length ? h('div', { class: 'narration round-context', lang: 'de' }, item.context.map((t) => h('p', null, rich(t)))) : '';
     let answered = false;
@@ -93,9 +95,10 @@ export function echoRound(stage, entries, { title = 'Questions that come back', 
     onSkip(() => saveDraft(DRAFT, state)); // the caller's Undo puts it back
   } }, 'Skip this round') : null;
 
-  stage.replaceChildren(h('div', { class: 'card stack fade-in' },
+  const card = h('div', { class: 'card stack fade-in echo' },
     intro && !i ? h('p', { class: 'narration round-intro' }, intro) : null,
-    top, body, skip));
+    top, body, skip);
+  stage.replaceChildren(card);
   save(i);
   show();
   return { stop: () => {

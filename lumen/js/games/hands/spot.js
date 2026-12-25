@@ -65,7 +65,7 @@ export default exercise({
     function solve() {
       const bad = sentences[t.wrong], good = h('ins', { class: 'fade-in spot-fixed' }, rich(t.fixes[0]), tick('corrected'));
       sentences.forEach((s) => { s.style.opacity = ''; });
-      bad.style.opacity = '.6'; bad.after(' ', good); wipe(good, 'oklch(.78 .11 150 / .2)', '1.6em')();
+      bad.style.opacity = '.6'; bad.after(' ', good); wipe(good, 'oklch(var(--good-lch) / .2)', '1.6em')();
       ask.textContent = 'The corrected text'; below.remove();
       ctx.done(true, t.end);
     }

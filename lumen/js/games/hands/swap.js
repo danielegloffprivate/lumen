@@ -7,12 +7,12 @@ export default exercise({
   id: 'swap', name: 'Upgrade the text', icon: 'pen', blurb: 'Swap the weak spots for strong ones',
 
   play(stage, t, ctx) {
-    const lang = langOf(ctx), spots = [], TINT = 'oklch(.82 .14 80 / .16)';
+    const lang = langOf(ctx), spots = [], TINT = 'oklch(var(--accent-lch) / .16)';
     let open = null;
     const text = h('div', { class: 'card swap-text', lang }, t.parts.map((p) => {
       if (typeof p === 'string') return rich(p);
       const s = { ...p, now: 1, tried: new Set(), order: shuffle([0, 1, 2]), done: false };
-      s.el = piece(spots.push(s) - 1, rich(p.o[1]), { background: TINT, padding: '.6em .15em', textDecoration: 'underline dotted 2px var(--accent)', textUnderlineOffset: '.3em', transition: 'background-color .2s' }, { 'aria-pressed': 'false' });
+      s.el = piece(spots.push(s) - 1, rich(p.o[1]), { background: TINT, padding: '.6em .15em', textDecoration: 'underline dotted 2px var(--accent-sign)', textUnderlineOffset: '.3em', transition: 'background-color .2s' }, { 'aria-pressed': 'false' });
       return s.el;
     }));
     const ask = h('p', { class: 'small muted', 'aria-live': 'polite' }), below = h('div', { class: 'stack' });
@@ -41,7 +41,7 @@ export default exercise({
       s.done = true; open = null; plainPiece(s.el);
       Object.assign(s.el.style, { background: 'none', color: '', textDecoration: 'none', fontWeight: 600 });
       const words = h('span', { class: 'fade-in' }, rich(s.o[0]));
-      s.el.replaceChildren(words); wipe(s.el, 'oklch(.78 .11 150 / .22)')(); s.el.after(tick('improved'));
+      s.el.replaceChildren(words); wipe(s.el, 'oklch(var(--good-lch) / .22)')(); s.el.after(tick('improved'));
       below.replaceChildren();
       if (left()) { say(); return ctx.say(true, '', { lesson: s.why }); }
       ask.textContent = 'The finished text';

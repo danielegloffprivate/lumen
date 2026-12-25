@@ -1,8 +1,10 @@
 // "Edit Mega Story" (Matura tab). First what you can change: the order of the blocks (the fixed path) and the repetition
 // (it varies). Every change is saved at once. Above them the active blocks: started, not complete.
 // Below, folded: what comes next, as a short list that opens to the whole day.
-import { h, topbar, panel, mark, toast, empty } from '../core/ui.js';
+import { h, topbar, panel, mark, toast, empty, keepParts } from '../core/ui.js';
 import { icon } from '../core/icons.js';
+import { slot } from '../core/look.js';
+import { subjectKey } from './subject-mark.js';
 import { getSettings } from '../core/store.js';
 import { complete, isEmpty, started } from '../matura/model.js';
 import { blockWork, computePlan, loadPlan, fmtMin, replayStep } from '../matura/plan.js';
@@ -21,12 +23,16 @@ const ACTIVE = 5; // active Lernziele shown before "Show all"
 const SHORT = 3; // steps shown before "Show the whole day"
 
 export default async function megaEdit(root) {
-  root.append(topbar('Edit Mega Story', { back: '#/matura' }));
+  const parts = { bar: topbar('Edit Mega Story', { back: '#/matura' }), note: null };
+  const data = { state: 'loading', goal: 0, goalText: '', leftText: '', fixed: 0, vary: 0, parts };
+  const head = keepParts(slot('editHead', data, nightEdit), { bar: parts.bar });
+  root.append(head.el);
   const [shared, settings, courses, stories] = await Promise.all([loadPlan(), getSettings(), getCourses(), listDrafts('story:')]);
   const { prog } = shared;
   const ctx = { ...shared, settings, courses };
   let { plan } = shared;
   if (!plan.ready) {
+    head.update(Object.assign(data, { state: 'no-plan' }));
     root.append(empty('matura', 'No plan yet',
       plan.reason === 'setup' ? 'Choose your Matura subjects first.' : 'Enter your next exam date. Lumen plans the Mega Story back from it.',
       h('a', { class: 'btn primary', href: setupLink(plan.reason) }, plan.reason === 'setup' ? 'Choose subjects' : 'Enter exam dates')));
@@ -34,10 +40,9 @@ export default async function megaEdit(root) {
   }
   let ep = await episodeToday(plan);
   let days = 1, seq = 0, whole = false;
-  const top = h('section', { class: 'plan-top' });
   const active = h('div'), coming = h('div'), order = h('div'), repeat = h('div');
   const next = panel('mega-coming', 'Coming up', { open: false, summary: 'The next steps, one after the other' }, coming);
-  root.append(top,
+  root.append(
     panel('mega-active', 'Active blocks', { summary: 'Started, not finished yet' }, active),
     panel('mega-order', 'Order of the blocks', { open: false, summary: 'The fixed path. You can move blocks.' }, order),
     panel('mega-repeat', 'Repetition', { summary: 'Varies with what you remember. You decide how much.' }, repeat),
@@ -60,19 +65,14 @@ export default async function megaEdit(root) {
     const goal = ep.full;
     const share = plan.total.playMinutes ? (plan.total.learnShare * plan.total.fixed) / plan.total.playMinutes : 0;
     const fixed = Math.round(goal * share);
-    top.replaceChildren(
-      h('div', { class: 'small muted' }, 'Today'),
-      h('div', { class: 'plan-goal num' }, fmtMin(goal)),
-      ep.progress >= 1 || plan.today.done >= 1 ? h('div', { class: 'small muted num' }, dayLeft(ep) > 0 ? `${fmtMin(dayLeft(ep))} left` : 'Done for today') : '',
-      h('div', { class: 'plan-split', role: 'img', 'aria-label': `${fmtMin(fixed)} path, ${fmtMin(goal - fixed)} repetition` },
-        h('i', { style: { flexGrow: fixed } }), h('i', { class: 'vary', style: { flexGrow: goal - fixed } })),
-      h('div', { class: 'plan-key' },
-        h('div', null, h('i', { class: 'knot' }), h('div', null, h('b', { class: 'num' }, fmtMin(fixed)),
-          h('div', { class: 'small muted' }, 'Fixed: stories, exercises, exams'))),
-        h('div', null, h('i', { class: 'knot vary' }), h('div', null, h('b', { class: 'num' }, fmtMin(goal - fixed)),
-          h('div', { class: 'small muted' }, 'Varies: practice, repetition, questions')))),
-      h('p', { class: 'small muted plan-note' }, `${plural(plan.total.blocksLeft, 'block')} left. The time follows from your exam dates and `,
-        h('a', { href: '#/plan' }, 'study plan'), '.'));
+    parts.note = h('p', { class: 'small muted plan-note' }, `${plural(plan.total.blocksLeft, 'block')} left. The time follows from your exam dates and `,
+      h('a', { href: '#/plan' }, 'study plan'), '.');
+    Object.assign(data, {
+      state: 'ready', goal, goalText: fmtMin(goal), fixed, vary: goal - fixed, fixedText: fmtMin(fixed), varyText: fmtMin(goal - fixed),
+      leftText: ep.progress >= 1 || plan.today.done >= 1 ? (dayLeft(ep) > 0 ? `${fmtMin(dayLeft(ep))} left` : 'Done for today') : '',
+    });
+    head.update(data);
+    keepParts(head, parts);
   }
 
   /* ---- Coming up ---- */
@@ -131,7 +131,7 @@ export default async function megaEdit(root) {
   function stepRow(s) {
     const extra = inside(s);
     const name = { review: 'Repetition', repair: 'Your mistakes', fresh: 'Keep it fresh', explain: 'Explain it in your own words', oral: 'Oral exam question' }[s.kind];
-    return h('li', { class: s.fixed ? '' : 'vary' }, h('i', { class: `knot ${s.fixed ? '' : 'vary'}` }),
+    return h('li', { class: s.fixed ? '' : 'vary', 'data-kind': s.kind, 'data-subject': subjectKey(s.subject.optionId) }, h('i', { class: `knot ${s.fixed ? '' : 'vary'}` }),
       h('div', { class: 'grow' },
         h('div', { class: 'row spread' }, h('span', { class: 'small muted ellipsis' }, name ? `${name}, ${s.subject.name}` : s.subject.name),
           h('span', { class: 'small muted num' }, `${Math.round(s.min)} min`)),
@@ -184,12 +184,13 @@ export default async function megaEdit(root) {
   function paintActive(all = false) {
     const goals = activeGoals();
     if (!goals.length) { active.replaceChildren(h('p', { class: 'small muted' }, 'Nothing started yet. The Mega Story opens your first block.')); return; }
-    active.replaceChildren(...(all ? goals : goals.slice(0, ACTIVE)).map((g) => h('section', { class: 'plan-active' },
+    active.replaceChildren(...(all ? goals : goals.slice(0, ACTIVE)).map((g) => h('section', { class: 'plan-active', 'data-subject': subjectKey(g.x.subject.optionId), 'data-state': g.blocks.length ? 'open' : 'next' },
       h('div', { class: 'small muted' }, `${g.x.subject.name}${g.of > 1 ? `, ${g.done} of ${g.of} blocks done` : ''}`),
       h('h3', { lang: 'de' }, g.title),
       g.blocks.length ? g.blocks.map((b) => {
         const step = workOf(b), wait = !step || step.rest;
-        return h('div', { class: 'plan-open' },
+        const at = step?.kind === 'story' ? step.scene + 1 : null; // for a look that draws the way through the scenes
+        return h('div', { class: 'plan-open', 'data-kind': step?.kind || null, style: at ? `--scene:${at};--scenes:${b.story.scenes.length}` : null },
           h('div', { class: 'plan-name' }, lessonTitle(b.title)), h('div', { class: 'small muted' }, placeIn(b)),
           h('div', { class: 'btn-row' },
             wait ? h('a', { class: 'btn', href: `#/lb/${b.id}` }, 'Open block')
@@ -214,7 +215,7 @@ export default async function megaEdit(root) {
     const note = h('div', { class: 'small muted' });
     const own = () => !!plan.rhythm.order[slot]?.length;
     const isDone = (b) => complete(prog.get(b.id), b);
-    const el = h('details', { class: 'plan-subject', ontoggle: () => { if (el.open) paint(); } },
+    const el = h('details', { class: 'plan-subject', 'data-subject': subjectKey(x.subject.optionId), ontoggle: () => { if (el.open) paint(); } },
       h('summary', { class: 'list-row' }, mark(x.subject), h('div', { class: 'grow' }, h('b', { class: 'ellipsis' }, x.subject.name), note), icon('down', 18)), body);
     paintNote();
     return el;
@@ -249,7 +250,7 @@ export default async function megaEdit(root) {
       const row = (b, k) => {
         const late = missing(b), scenes = b.story?.scenes?.length || 0;
         const state = isDone(b) ? 'Done' : isActive(b) ? placeIn(b) : b.id === now ? 'Next' : '';
-        return h('div', { class: `plan-block ${b.id === chosen ? 'on' : ''}` },
+        return h('div', { class: `plan-block ${b.id === chosen ? 'on' : ''}`, 'data-state': isDone(b) ? 'done' : isActive(b) ? 'open' : b.id === now ? 'next' : 'later' },
           h('button', { class: 'plan-pick', 'aria-expanded': String(b.id === chosen),
             onclick: () => { chosen = chosen === b.id ? null : b.id; paint(); } },
             h('span', { class: 'num muted' }, isDone(b) ? icon('check', 16) : k + 1),
@@ -322,4 +323,28 @@ export default async function megaEdit(root) {
 
   paintTop(); paintActive(); paintOrder(); paintRepeat();
   if (next.open) await paintComing();
+}
+
+/** Night map's head: the bar, then today's time split into path and repetition. */
+function nightEdit(first) {
+  const el = document.createDocumentFragment(), top = h('section', { class: 'plan-top' });
+  el.append(first.parts.bar);
+  const update = (d) => {
+    if (d.state !== 'ready') return;
+    if (!top.parentNode) d.parts.bar.after(top);
+    top.replaceChildren(
+      h('div', { class: 'small muted' }, 'Today'),
+      h('div', { class: 'plan-goal num' }, d.goalText),
+      d.leftText ? h('div', { class: 'small muted num' }, d.leftText) : '',
+      h('div', { class: 'plan-split', role: 'img', 'aria-label': `${d.fixedText} path, ${d.varyText} repetition` },
+        h('i', { style: { flexGrow: d.fixed } }), h('i', { class: 'vary', style: { flexGrow: d.vary } })),
+      h('div', { class: 'plan-key' },
+        h('div', null, h('i', { class: 'knot' }), h('div', null, h('b', { class: 'num' }, d.fixedText),
+          h('div', { class: 'small muted' }, 'Fixed: stories, exercises, exams'))),
+        h('div', null, h('i', { class: 'knot vary' }), h('div', null, h('b', { class: 'num' }, d.varyText),
+          h('div', { class: 'small muted' }, 'Varies: practice, repetition, questions')))),
+      d.parts.note);
+  };
+  update(first);
+  return { el, update };
 }

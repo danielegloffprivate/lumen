@@ -15,6 +15,7 @@ import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
 import { takeLead, megaLink, dayLine } from './common.js';
 import { langOf } from './exam-core.js';
+import { mark, subjectData } from './subject-mark.js';
 import { examHead, toTop } from './exam-parts.js';
 
 const PREP_SECONDS = 120;
@@ -45,7 +46,8 @@ export default async function oralView(root, { slot }) {
   const lead = mega ? takeLead() : null;
   const alarm = h('div'), stage = h('div');
   if (!subject) return missing(root, 'This subject does not exist', 'It is not one of your 12 Matura subjects. You find them all under “Matura” in the menu.');
-  root.append(examHead('Oral exam practice', subject.name, back), lead || '', alarm, stage);
+  mark(root, subjectData(subject)?.id);
+  root.append(examHead({ kind: 'oral', title: 'Oral exam practice', sub: subject.name, back, subject: subjectData(subject) }).el, lead || '', alarm, stage);
 
   const [prog, settings] = await Promise.all([progressMap(), getSettings()]);
   const st = await subjectState(subject, prog);

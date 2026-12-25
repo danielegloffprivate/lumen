@@ -71,8 +71,8 @@ function playCross(stage, t, ctx) {
     slots.forEach((s, i) => {
       const v = got[i], on = i === now, name = i < 4 ? `Parent ${(i >> 1) + 1}, allele ${(i % 2) + 1}` : `Child ${i - 3}`;
       if (v && s.dataset.v !== v) { s.dataset.v = v; s.replaceChildren(h('div', { class: 'gene-line' }, h('b', { style: i > 3 ? { fontSize: 'var(--t-xl)' } : null }, v), i > 3 ? h('div', { class: 'small', lang: 'de', style: text }, look(v)) : null)); }
-      if (!v) s.replaceChildren(h('b', { class: 'gene-now', style: { color: on ? 'var(--accent)' : 'var(--faint)' } }, on ? '?' : '·'));
-      s.style.background = on ? 'oklch(.82 .14 80 / .2)' : i > 3 ? 'var(--card)' : 'none'; s.disabled = !!v || now > 7 || (i > 3 && now < 4);
+      if (!v) s.replaceChildren(h('b', { class: 'gene-now', style: { color: on ? 'var(--accent-sign)' : 'var(--faint)' } }, on ? '?' : '·'));
+      s.style.background = on ? 'oklch(var(--accent-lch) / .2)' : i > 3 ? 'var(--card)' : 'none'; s.disabled = !!v || now > 7 || (i > 3 && now < 4);
       s.setAttribute('aria-label', `${name}: ${v ? v + (i > 3 ? `, ${c.looks[v]}` : '') : on ? 'marked' : 'empty'}`);
     });
     if (now > 7) return question();
@@ -103,7 +103,7 @@ function playCross(stage, t, ctx) {
 }
 
 /* ---------------- strand ---------------- */
-const mark = (el, on) => { el.style.background = on ? 'oklch(.82 .14 80 / .25)' : 'var(--card-2)'; el.style.color = on ? 'var(--accent)' : 'var(--text)'; };
+const mark = (el, on) => { el.style.background = on ? 'oklch(var(--accent-lch) / .25)' : 'var(--card-2)'; el.style.color = on ? 'var(--accent-sign)' : 'var(--text)'; };
 const NAME = { dna: 'DNA', mrna: 'mRNA' };
 
 function playCopy(stage, t, ctx) {
@@ -168,7 +168,7 @@ function playProtein(stage, t, ctx) {
     if (!done) beads[i].textContent = '?';
     const chain = codons.slice(0, i).map(amino);
     strip.setAttribute('aria-label', `mRNA ${codons.join(' ')}, protein so far: ${chain.join(', ') || 'empty'}`);
-    for (const [ab, el] of Object.entries(boxes)) el.style.background = open && ab === c.slice(0, 2) ? 'oklch(.82 .14 80 / .25)' : 'var(--card)';
+    for (const [ab, el] of Object.entries(boxes)) el.style.background = open && ab === c.slice(0, 2) ? 'oklch(var(--accent-lch) / .25)' : 'var(--card)';
     if (done) {
       strip.dataset.result = chain.join(' '); dock.remove(); lab.remove(); help.remove();
       const names = h('div', { class: 'small codon-text' }, h('span', { class: 'muted' }, 'Chain: '), chain.filter((w) => w !== 'Stopp').map((w) => NAMES[w]).join(' – ')); strip.after(names);

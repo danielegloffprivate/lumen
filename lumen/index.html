@@ -31,11 +31,12 @@
   <link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)" href="icons/start-430x932.png">
   <link rel="apple-touch-startup-image" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3)" href="icons/start-440x956.png">
   <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/looks.css">
   <!-- Skeleton and repair screen: here, so that they also work when the style sheet didn't arrive. -->
   <style>
-    html, body { background: #152527; color: #edf1ea; }
+    html, body { background: var(--bg, #152527); color: var(--text, #edf1ea); }
     .boot { max-width: 460px; margin: 0 auto; padding-top: 4.5rem; }
-    .boot i { display: block; background: rgb(205 240 234 / .09); }
+    .boot i { display: block; background: rgb(var(--tint, 205 240 234) / .09); }
     .boot .t { height: 2rem; width: 62%; margin: 0 auto 1.5rem; }
     .boot .b { height: 92px; margin-bottom: 1rem; }
     .boot .b + .b { height: 64px; }

@@ -20,6 +20,7 @@ import { getCourses, orderBlocks } from '../matura/course.js';
 import { getRhythm, applyOrder } from '../matura/rhythm.js';
 import { subjectWork, fmtMin } from '../matura/plan.js';
 import { getMega } from '../matura/mega.js';
+import { mark, subjectKey } from './subject-mark.js';
 import { OFFICIAL } from '../data/matura.js';
 import { go, query, render } from '../core/router.js';
 
@@ -48,6 +49,7 @@ export default async function subjectView(root, { slot }) {
   const ctx = { subject, st, prog, settings, ready, lang, via: settings.genVia || 'chat' };
 
   const kind = [subject.slotLabel === subject.name ? '' : subject.slotLabel, subject.extended ? 'extended level' : '', subject.part === 2 ? 'second part' : 'first part'];
+  mark(root, subjectKey(subject.optionId));
   root.append(topbar(de(subject.name), { back: '#/matura' }),
     h('p', { class: 'small muted subject-kind' }, kind.filter(Boolean).flatMap((x, i) => [i ? ', ' : '', x === subject.slotLabel ? de(x) : x])),
     h('div', { class: 'row spread small' }, h('span', null, 'Lernziele (learning goals) mastered'), h('b', { class: 'num' }, `${st.mastered} of ${st.total}`)),

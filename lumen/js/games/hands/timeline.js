@@ -36,7 +36,7 @@ export default exercise({
     const row = (c) => (c.el ??= h('div', { 'data-item': '', class: 'time-row' },
       h('i', { 'aria-hidden': 'true', class: 'time-dot' }),
       h('div', { class: 'card time-item' },
-        h('div', text, rich(c.s)), h('b', { class: 'small', ...text, style: { ...text.style, display: 'block', color: 'var(--accent)' } }, rich(c.shown)))));
+        h('div', text, rich(c.s)), h('b', { class: 'small', ...text, style: { ...text.style, display: 'block', color: 'var(--accent-sign)' } }, rich(c.shown)))));
     // 44 px high for the finger, but only 28 px of room: the rest lies over the tiles beside it
     const gap = (i) => h('button', { 'data-gap': i, 'aria-label': i === 0 ? 'Put it at the top' : i === line.length ? 'Put it at the bottom' : `Put it between ${line[i - 1].s} and ${line[i].s}`.replace(/[*$]/g, ''), onclick: () => choose(i),
       class: 'time-gap' },

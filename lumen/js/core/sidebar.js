@@ -51,7 +51,7 @@ export function setupSidebar() {
   bar = h('aside', { id: 'sidebar', 'aria-label': 'Menu' },
     h('div', { class: 'row spread side-head' }, h('span', { class: 'wordmark' }, 'Lumen'),
       h('button', { class: 'iconbtn', 'aria-label': 'Close menu', onclick: () => set(false) }, icon('close', 20))),
-    h('nav', { 'aria-label': 'Main' }, MAIN.map(link)),
+    h('nav', { 'aria-label': 'Main', class: 'side-main' }, MAIN.map(link)),
     h('nav', { 'aria-label': 'Quick links', class: 'side-quick' }, QUICK.map(link),
       h('button', { onclick: () => { set(false); openCalculator(); } }, icon('calculator'), h('span', null, 'Calculator'))));
   bar.inert = true;

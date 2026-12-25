@@ -6,11 +6,14 @@ Plain JavaScript modules, no framework, no build step, no CDN. How to run, check
 ```
 index.html          security policy, skeleton, start pictures
 sw.js               offline copy and updates
+css/                app.css (Night map and everything shared), looks.css (colours and fonts of the other looks)
+looks/              one folder per look: look.css, look.js (parts it draws itself), fonts; previews/ for Settings
 js/
-  boot.js           repair screen, if the app doesn't start
+  boot.js           the chosen look before the first paint; repair screen, if the app doesn't start
   app.js            start and routes; every screen but Home is loaded when it is opened
   core/             db (IndexedDB), store (topics, progress, settings), schema (format of a block), registry (plugins), router, layers
-                    (what the phone's "back" closes), ui, memory (questions that come back), drafts (half-finished work), backup, update, errors
+                    (what the phone's "back" closes), ui, memory (questions that come back), drafts (half-finished work), backup, update, errors,
+                    look (the looks: switching, parts a look may draw)
   matura/           model (what is covered and mastered), plan (minutes per day), mega + choose + saga (Mega Story), rhythm (your changes to it),
                     readymade + recut (ready-made lessons), course (order of learning), estimate, performance, journeys, repair, autosource, ai
   games/            minigames; maths/ and hands/ hold the bigger exercises; frame.js is the round they share
