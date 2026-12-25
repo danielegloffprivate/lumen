@@ -26,13 +26,24 @@ if (!await pressOn(page, async () => (await (await import('/js/core/store.js')).
 await page.goto(`${site.url}/#/`);
 await checkScreen(page, 'home', { few: 10 });
 // Two fingers must not zoom the app, one finger must still scroll it.
+await open('/settings');
 const touch = await page.context().newCDPSession(page);
-await touch.send('Input.synthesizePinchGesture', { x: 195, y: 420, scaleFactor: 2, gestureSourceType: 'touch' });
-await touch.send('Input.synthesizeScrollGesture', { x: 195, y: 600, yDistance: -200, gestureSourceType: 'touch' });
-const [scale, down, long] = await page.evaluate(() => [visualViewport.scale, scrollY, document.documentElement.scrollHeight - innerHeight]);
-if (scale !== 1) problem('home', `two fingers zoom it to ${scale}`);
-if (long > 20 && !down) problem('home', 'one finger does not scroll it');
-await page.evaluate(() => scrollTo(0, 0));
+const drag = async (fingers) => { // where each finger is at step i
+  for (let i = 0; i <= 12; i++) {
+    await touch.send('Input.dispatchTouchEvent', { type: i ? 'touchMove' : 'touchStart', touchPoints: fingers(i).map(([x, y], id) => ({ x, y, id })) });
+    await page.waitForTimeout(16);
+  }
+  await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await page.waitForTimeout(300);
+};
+await drag((i) => [[180 - i * 10, 400], [210 + i * 10, 400]]);
+if (await page.evaluate(() => visualViewport.scale) !== 1) problem('settings', 'two fingers zoom the app');
+await page.setViewportSize({ width: 390, height: 500 });
+await drag((i) => [[195, 450 - i * 20]]);
+if (!await page.evaluate(() => scrollY)) problem('settings', 'one finger does not scroll');
+await page.setViewportSize({ width: 390, height: 844 });
+await page.goto(`${site.url}/#/`);
+await checkScreen(page, 'home again', { few: 10 });
 await page.locator('.mega-btn').click();
 if (!await pressOn(page, () => location.hash.startsWith('#/story/'), { most: 250 })) problem('Mega Story', 'no story opened');
 await checkScreen(page, 'story');
