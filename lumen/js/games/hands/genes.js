@@ -103,7 +103,7 @@ function playCross(stage, t, ctx) {
 }
 
 /* ---------------- strand ---------------- */
-const mark = (el, on) => { el.style.background = on ? 'oklch(var(--accent-lch) / .25)' : 'var(--card-2)'; el.style.color = on ? 'var(--accent-sign)' : 'var(--text)'; };
+const mark = (el, on) => { el.style.background = on ? 'oklch(var(--accent-lch) / .25)' : 'var(--card-2)'; el.style.color = on ? 'var(--strand-ink, var(--accent-sign))' : 'var(--text)'; };
 const NAME = { dna: 'DNA', mrna: 'mRNA' };
 
 function playCopy(stage, t, ctx) {

@@ -88,7 +88,7 @@ function piano(notes, name, onKey) {
   const box = h('div', { role: 'group', 'aria-label': 'Piano', class: 'piano-scroll' }, inner);
   const paint = (k) => {
     const x = keys.get(k), lit = x.flash || x.held;
-    Object.assign(x.el.style, { backgroundColor: lit ? 'var(--accent)' : x.b ? '#17201f' : '#f1ede2', color: lit || !x.b ? '#1b1608' : '#f1ede2', transform: lit ? 'scaleY(.985)' : 'none', boxShadow: x.b ? '0 3px 5px rgb(0 0 0 / .45)' : 'none' });
+    Object.assign(x.el.style, { backgroundColor: lit ? 'var(--accent)' : x.b ? '#17201f' : '#f1ede2', color: lit ? 'var(--accent-ink)' : !x.b ? '#1b1608' : '#f1ede2', transform: lit ? 'scaleY(.985)' : 'none', boxShadow: x.b ? '0 3px 5px rgb(0 0 0 / .45)' : 'none' });
   };
   const swipe = (d) => h('button', { class: 'btn ghost tone-btn', 'aria-label': d < 0 ? 'Show lower keys' : 'Show higher keys', onclick: () => box.scrollBy({ left: d * box.clientWidth * 0.7, behavior: calm() ? 'auto' : 'smooth' }) }, d < 0 ? 'Lower' : 'Higher');
   const lower = swipe(-1), higher = swipe(1);

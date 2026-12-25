@@ -80,7 +80,12 @@ let last = 0;
 export async function setLook(id) {
   const turn = ++last;
   const loaded = await loadLook(id);
-  await loaded?.extras();
+  try { await loaded?.extras(); } catch (e) {
+    // A font that failed stays failed as long as its stylesheet is there: the next tap has to begin again.
+    loading.delete(id);
+    if (id !== currentLook()) document.querySelector(`link[data-look-css="${id}"]`)?.remove();
+    throw e;
+  }
   if (turn !== last) return; // another look was tapped in the meantime
   show(id, loaded);
   try { localStorage.setItem(KEY, id); } catch { /* storage blocked: until the app is closed */ }
@@ -91,7 +96,8 @@ export async function startLook() {
   const id = currentLook();
   if (id === NIGHT) return;
   try {
-    const loaded = await loadLook(id);
+    // A look that takes very long must not keep the app from starting (boot.js would show its repair screen).
+    const loaded = await Promise.race([loadLook(id), new Promise((_, no) => setTimeout(() => no(new Error(`The look "${id}" took too long`)), 4000))]);
     parts = loaded.parts;
     await Promise.race([loaded.extras().catch(() => { /* other fonts until then */ }), new Promise((r) => setTimeout(r, 500))]);
   } catch (e) {

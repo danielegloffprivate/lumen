@@ -207,6 +207,7 @@ html[data-look="prism"] .screen:has(.exam-ask) > .px-exam::before { clip-path: n
 html[data-look="prism"] .exam-ask { position: relative; isolation: isolate; margin: 0 calc(-1 * var(--side-r)) var(--s2) calc(-1 * var(--side-l)); padding: var(--s4) var(--side-r) calc(var(--s) + 4px) var(--side-l); color: var(--head-text); }
 html[data-look="prism"] .exam-ask::before { content: ""; position: absolute; inset: -1px 0 0; z-index: -1; background: var(--head); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--s)), 0 100%); }
 html[data-look="prism"] .exam-ask :is(.section-title, h2) { color: inherit; }
+html[data-look="prism"] .exam-ask .card { color: var(--text); }
 html[data-look="prism"] .exam-ask h2 { font-size: clamp(1.25rem, 6vw, 1.7rem); line-height: 1.14; letter-spacing: -.03em; }
 
 /* ==== 8. Matura: one spectrum. Full colour where there is something to learn, a breath of it where there is nothing yet ==== */

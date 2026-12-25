@@ -252,3 +252,5 @@ html[data-look="lamplight"] .calc-out.final { font-family: var(--font-head); }
   html[data-look="lamplight"] .home .lp-home .mini-link:not([hidden]) ~ .add-btn { margin: var(--s2) 0 0; }
   html[data-look="lamplight"] .lp-home .mega-btn { min-height: 9rem; }
 }
+/* Home is still being worked out: the button would jump under the finger. */
+html[data-look="lamplight"] .home[data-state="loading"] .add-btn { visibility: hidden; }

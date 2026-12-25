@@ -8,13 +8,13 @@
    --draw-a, -b and -c stay a yellow, a blue and a red in every look: hundreds of lessons and exercises say "die gelbe
    Linie". On light paper the yellow has to be a dark one. */
 
-.on-head, html[data-look="timetable"] :is(.topbar, .exam-ask), html[data-look="timetable"] body[data-view="home"] #app, html[data-look="trail"] #sidebar, html[data-look="trail"] .story-question, html[data-look="connection"] :is(.topbar, .side-head, .exam-line:not(:empty), .mega-stage > h1:first-child), .on-lit, html[data-look="timetable"] .topbar .more-menu, html[data-look="timetable"] #app dialog, html[data-look="connection"] .topbar .more-menu {
+.on-head, html[data-look="timetable"] :is(.topbar, .exam-ask), html[data-look="timetable"] body[data-view="home"] #app, html[data-look="trail"] #sidebar, html[data-look="trail"] .story-question, html[data-look="connection"] :is(.topbar, .side-head, .topbar + .exam-line:not(:empty), .mega-stage > h1:first-child), .on-lit, html[data-look="timetable"] .topbar .more-menu, html[data-look="timetable"] #app dialog, html[data-look="connection"] .topbar .more-menu {
   --line: rgb(var(--tint) / .16); --line-2: rgb(var(--tint) / .32); --field: var(--bg-2); --faint: var(--muted);
   --accent-soft: rgb(var(--tint) / .14); --accent-line: rgb(var(--tint) / .4);
   color: var(--text); background: var(--bg);
 }
 
-.on-head, html[data-look="timetable"] :is(.topbar, .exam-ask), html[data-look="timetable"] body[data-view="home"] #app, html[data-look="trail"] #sidebar, html[data-look="trail"] .story-question, html[data-look="connection"] :is(.topbar, .side-head, .exam-line:not(:empty), .mega-stage > h1:first-child) {
+.on-head, html[data-look="timetable"] :is(.topbar, .exam-ask), html[data-look="timetable"] body[data-view="home"] #app, html[data-look="trail"] #sidebar, html[data-look="trail"] .story-question, html[data-look="connection"] :is(.topbar, .side-head, .topbar + .exam-line:not(:empty), .mega-stage > h1:first-child) {
   --bg: var(--head); --bg-2: var(--head-bg-2); --card: var(--head-card); --card-2: var(--head-card-2); --text: var(--head-text); --muted: var(--head-muted); --edge: var(--head-edge);
   --tint: var(--head-tint); --accent: var(--head-accent); --accent-ink: var(--head-accent-ink); --accent-sign: var(--head-sign); --good: var(--head-good); --bad: var(--head-bad); --bad-light: var(--head-bad); --warn: var(--head-warn);
 }
@@ -73,6 +73,8 @@ html[data-look="prism"] {
   --font-head: "Archivo", "Archivo Fallback", system-ui, sans-serif;
   --font-read: "Archivo", "Archivo Fallback", system-ui, sans-serif;
   --lift: 0 2px 4px rgb(24 36 96 / 0.08), 0 10px 24px rgb(24 36 96 / 0.16); --lift-s: 0 1px 2px rgb(24 36 96 / 0.16), 0 3px 8px rgb(24 36 96 / 0.12); --down: 0 1px 2px rgb(24 36 96 / .24);
+  --marker: #000000; --marker-ink: #ffffff; --marker-ok: var(--good); --marker-ok-ink: #ffffff; /* some subjects are red */
+  --strand-ink: #000000;
 }
 
 /* Timetable: white cards on a pale ground, yellow to tap. Header (and Home, exams): deep blue. */
@@ -142,6 +144,7 @@ html[data-look="connection"] {
   --warn: #7a4b00; --warn-soft: #fff2cc; --good-soft: #e3f1e8; --bad-soft: #f6e6f6; --strip: linear-gradient(#eb0000, #eb0000);
   --draw-a: #966c00; --draw-b: #1a65a8; --draw-c: #c60018; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff;
   --head: #eb0000; --head-bg-2: #c60018; --head-card: #c60018; --head-card-2: #a80014; --head-text: #ffffff; --head-muted: #ffffff; --head-edge: #ffffff; --head-tint: 255 255 255;
+  --marker: #212121; --marker-ink: #ffffff; --marker-ok: var(--good); --marker-ok-ink: #ffffff; /* a marked word: the red would look like a mistake */
   --head-accent: #ffffff; --head-accent-ink: #212121; --head-sign: #ffffff; --head-good: #ffffff; --head-bad: #ffffff; --head-warn: #ffffff;
   --lit: #ffffff; --lit-bg-2: #ececec; --lit-card: #ffffff; --lit-card-2: #f6f6f6; --lit-text: #212121; --lit-muted: #595959; --lit-edge: #767676; --lit-tint: 33 33 33;
   --lit-accent: #eb0000; --lit-accent-ink: #ffffff; --lit-sign: #212121; --lit-good: #00702c; --lit-bad: #8a1a8f; --lit-warn: #7a4b00;
@@ -152,4 +155,4 @@ html[data-look="connection"] {
 }
 
 /* Paper in a dark room: there the drawings need the dark ones. */
-html[data-look="lamplight"] .on-lit { --draw-a: #8a6000; --draw-b: #2468b8; --draw-c: #b01f3c; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff; --dot-edge: rgb(var(--tint) / .5); }
+html[data-look="lamplight"] .on-lit { --good-hex: #1c5a3a; --draw-a: #8a6000; --draw-b: #2468b8; --draw-c: #b01f3c; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff; --dot-edge: rgb(var(--tint) / .5); }

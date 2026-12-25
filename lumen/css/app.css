@@ -1215,6 +1215,7 @@ dialog.lightbox:not([open]) { display: none; }
 .chart-end { margin-top: .7rem; line-height: 1.45; }
 /* hands/clues.js */
 .clue-list { display: grid; gap: var(--s2); }
+.in-pairs > .option { padding-left: .8rem; }
 .min-0 { min-width: 0; }
 .no-gap { margin: 0; }
 .answer-big { font-size: var(--t-xl); font-weight: var(--w-strong); line-height: 1.3; }

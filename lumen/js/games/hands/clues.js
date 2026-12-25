@@ -31,7 +31,7 @@ export default exercise({
       out.add(i); b.disabled = true; b.classList.add('wrong');
       ctx.slip(out.size === t.answers.length - 1 ? 'Only one is left now. Check it against the clues.' : open < n ? 'Not this one. Turn over the next clue and compare.' : 'Not this one. One of the clues rules it out: compare them one by one.');
     };
-    const answers = h('div', { class: 'options', style: two ? { display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' } : {} }, order.map((i) => h('button', { class: 'option', style: two ? { paddingLeft: '.8rem' } : {}, onclick: (e) => pick(i, e.currentTarget) }, words(ctx, t.answers[i]))));
+    const answers = h('div', { class: `options${two ? ' in-pairs' : ''}`, style: two ? { display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' } : {} }, order.map((i) => h('button', { class: 'option', onclick: (e) => pick(i, e.currentTarget) }, words(ctx, t.answers[i]))));
     function finish(found) {
       used = open; open = n; tiles();
       const how = !found ? 'This was the answer' : out.size ? `Found after ${out.size} wrong ${out.size > 1 ? 'guesses' : 'guess'}, with ${used} of ${n} clues` : used === n ? 'Solved with all the clues' : `Solved with ${used} of ${n} clues`;

@@ -5,8 +5,8 @@ import { checkScreen, finish, openPage, pressOn, problem } from './browser.mjs';
 import { serve } from './server.mjs';
 
 const site = await serve(new URL('../lumen', import.meta.url).pathname);
-const block = 'rm-physik-physik-01-1', next = 'rm-physik-physik-02-1';
-const SCREENS = ['/', `/story/${block}`, '/matura', '/matura/mega', `/exam/lb/${block}`, '/settings?open=look', `/play/${next}/cloze`, `/lb/${block}`, '/add', '/mega'];
+const block = 'rm-physik-physik-01-1', next = 'rm-physik-physik-02-1', typed = 'rm-physik-physik-07-1';
+const SCREENS = ['/', `/story/${block}`, '/matura', '/matura/mega', `/exam/lb/${block}`, `/exam/lb/${typed}`, '/settings?open=look', `/play/${next}/cloze`, `/lb/${block}`, '/add', '/mega'];
 
 /** Someone who has learned for a while. */
 async function learner(page) {
@@ -40,6 +40,16 @@ const pale = () => {
     let faded = false, unsure = false;
     for (let p = el; p; p = p.parentElement) {
       const s = getComputedStyle(p);
+      // A ground drawn by ::before, behind the text and as wide as the element (slanted heads and buttons).
+      const g = getComputedStyle(p, '::before');
+      if (g.content !== 'none' && g.position === 'absolute' && g.zIndex === '-1' && parseFloat(g.width) >= p.clientWidth * 0.9 && parseFloat(g.height) >= p.clientHeight * 0.7) {
+        if (g.backgroundImage !== 'none') { unsure = true; break; }
+        const c = rgba(g.backgroundColor);
+        if (c[3]) layers.push(c);
+        if (c[3] === 1) break;
+      }
+      const thumb = p.matches('.seg') && el.closest('.on') && p.querySelector('.seg-thumb'); // the slide under the chosen half
+      if (thumb) { layers.push(rgba(getComputedStyle(thumb).backgroundColor)); break; }
       if (s.opacity !== '1') faded = true;
       if (s.backgroundImage !== 'none') { unsure = true; break; }
       const c = rgba(s.backgroundColor);
@@ -64,6 +74,11 @@ async function check(page, id) {
     await checkScreen(page, where(''), { few: 10 });
     if (path.startsWith('/exam/')) await pressOn(page, () => document.querySelectorAll('#app .option').length > 1, { most: 10 });
     for (const text of await page.evaluate(pale)) problem(where('pale text'), text);
+    if (path === `/exam/lb/${typed}`) { // on to the first question with a field to type in: it stands on a card
+      for (let k = 0; k < 25 && !await page.locator('.exam-ask .card').count(); k++) { await page.locator('.exam-next, #app .btn-row .btn:last-child').last().click(); await page.waitForTimeout(60); }
+      if (!await page.locator('.exam-ask .card').count()) problem(where(''), 'no question with a field found');
+      for (const text of await page.evaluate(pale)) problem(where('pale text, typed answer'), text);
+    }
     for (const [width, size] of [[320, ''], [390, '125%'], [320, '125%']]) {
       await page.setViewportSize({ width, height: 640 });
       await page.evaluate((v) => { document.documentElement.style.fontSize = v; }, size);
@@ -98,6 +113,30 @@ async function switching(page) {
   await checkScreen(page, 'a look that is missing at the start', { few: 10 });
   if (await page.evaluate(() => document.documentElement.dataset.look) !== 'night') problem('switch', 'a missing look does not fall back to Night map');
   await page.unroute('**/looks/trail/**');
+  // Only the fonts are missing: the next tap has to work once they are there again.
+  await page.evaluate(() => localStorage.setItem('lumen-look', 'night'));
+  await page.goto(`${site.url}/?fonts#/settings?open=look`);
+  await checkScreen(page, 'switch again', { few: 10 });
+  await page.route('**/looks/trail/**/*.woff2', (r) => r.abort());
+  await pick('trail');
+  await page.locator('.look-say .feedback').waitFor();
+  await want('night night #/settings?open=look Night map night', 'a look without its fonts');
+  await page.unroute('**/looks/trail/**/*.woff2');
+  await pick('trail');
+  await want('trail trail #/settings?open=look Trail trail', 'the second try');
+  // Two quick taps: the last one counts, even when the first look arrives later.
+  await page.route('**/looks/prism/look.js', (r) => setTimeout(() => r.continue(), 1200));
+  await pick('prism');
+  await pick('daylight');
+  await page.waitForTimeout(1600);
+  await want('daylight daylight #/settings?open=look Daylight daylight', 'two quick taps');
+  await page.unroute('**/looks/prism/look.js');
+  // A look that takes very long must not keep the app from starting.
+  await page.route('**/looks/daylight/look.js', () => {});
+  await page.goto(`${site.url}/?slow#/`);
+  await page.waitForSelector('.home .mega-btn', { timeout: 9000 }).catch(() => problem('switch', 'the app does not start while a look is very slow'));
+  if (await page.evaluate(() => document.documentElement.dataset.look) !== 'night') problem('switch', 'a very slow look does not give way to Night map');
+  await page.unroute('**/looks/daylight/look.js');
   const words = await page.evaluate(async () => {
     const m = await import('/js/core/look.js'), own = { homeTop: () => ({ el: Object.assign(document.createElement('p'), { textContent: 'own' }), update() { throw new Error('test'); } }), dayLine() { throw new Error('test'); } };
     await m.setLook('prism');

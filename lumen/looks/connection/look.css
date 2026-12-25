@@ -12,9 +12,9 @@
 /* ==== The red, and white panels that lie over its lower edge ==== */
 html[data-look="connection"] { --side-l: max(12px, env(safe-area-inset-left, 0px)); --side-r: max(12px, env(safe-area-inset-right, 0px)); --page: 1rem; --ground: var(--bg); --over: 44px; }
 html[data-look="connection"] :is(.card, .panel, .cn-list .day-status) { --ground: var(--card); }
-html[data-look="connection"] :is(.topbar, .exam-line, .on-head) { --ground: var(--bg); }
+html[data-look="connection"] :is(.topbar, .topbar + .exam-line, .on-head) { --ground: var(--bg); }
 html[data-look="connection"] #app .topbar { gap: var(--s1); min-height: 0; margin: calc(-1 * var(--safe-t) - var(--s3)) calc(-1 * var(--side-r)) var(--s4) calc(-1 * var(--side-l)); padding: calc(var(--safe-t) + 6px) 4px 6px; }
-html[data-look="connection"] :is(#app .topbar, .exam-line:not(:empty), .cn-top, .cn-count, .mega-stage > h1:first-child) { border-image: linear-gradient(var(--head), var(--head)) fill 0 / 0 / 0 100vmax; } /* the red goes on to both edges of a wide screen */
+html[data-look="connection"] :is(#app .topbar, .topbar + .exam-line:not(:empty), .cn-top, .cn-count, .mega-stage > h1:first-child) { border-image: linear-gradient(var(--head), var(--head)) fill 0 / 0 / 0 100vmax; } /* the red goes on to both edges of a wide screen */
 html[data-look="connection"] .on-head .topbar { border-image: none; }
 html[data-look="connection"] #app .topbar .iconbtn, html[data-look="connection"] #app .topbar .intro-btn { background: none; box-shadow: none; color: var(--text); }
 html[data-look="connection"] #app .topbar .intro-btn { padding: 0 var(--s2); }
@@ -151,7 +151,7 @@ html[data-look="connection"] .topbar :is(.exam-title, .play-title) .small { padd
 html[data-look="connection"] #app .topbar .exam-count { margin-right: 6px; box-shadow: none; }
 html[data-look="connection"] .topbar + .exam-line { margin: 0 calc(-1 * var(--side-r)) var(--s4) calc(-1 * var(--side-l)); }
 html[data-look="connection"] .topbar + .exam-line:empty { margin: 0 0 var(--s4); }
-html[data-look="connection"] .exam-line:not(:empty) { padding: var(--s1) var(--s4) var(--s3); }
+html[data-look="connection"] .topbar + .exam-line:not(:empty) { padding: var(--s1) var(--s4) var(--s3); }
 html[data-look="connection"] .topbar + .exam-line:has(.cur) { margin-bottom: calc(-1 * var(--over) + 4px); padding-bottom: calc(var(--over) + var(--s2)); }
 html[data-look="connection"] .topbar:has(.play-title) + * { margin-top: var(--s4); }
 html[data-look="connection"] .exam-ask { padding: var(--s4); background: var(--card); box-shadow: var(--lift); }
@@ -216,3 +216,5 @@ html[data-look="connection"] .calc { background: var(--bg-2); box-shadow: 0 -8px
 html[data-look="connection"] .calc-screen { background: var(--card); }
 html[data-look="connection"] .calc-key { box-shadow: 0 1px 2px rgb(33 33 33 / .18); }
 html[data-look="connection"] .calc-key:not(.digit, .equals, [aria-pressed="true"]) { color: var(--text); }
+/* Home is still being worked out: the button would jump under the finger. */
+html[data-look="connection"] .home[data-state="loading"] .add-btn { visibility: hidden; }

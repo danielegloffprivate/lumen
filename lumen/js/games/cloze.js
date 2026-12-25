@@ -4,7 +4,7 @@ import { wrongOptions, sameMeaning } from './gaps.js';
 import { checkWord } from '../core/task.js';
 import { recordAnswer, keyFor } from '../core/memory.js';
 
-const good = () => getComputedStyle(document.documentElement).getPropertyValue('--good-hex').trim(); // KaTeX can't read CSS variables
+const good = (el) => getComputedStyle(el).getPropertyValue('--good-hex').trim(); // KaTeX can't read CSS variables
 
 export default {
   id: 'cloze',
@@ -43,7 +43,7 @@ export default {
         vibrate(ok ? 10 : [25, 30, 25]);
         // the right word is green even after a wrong pick: green = this is what belongs here
         blank.replaceChildren(rich(c.answer)); blank.classList.add('filled');
-        if (inMath) sentence.replaceChildren(rich(c.sentence.replace('___', `\\textcolor{${good()}}{${c.answer.replace(/\$/g, '')}}`)));
+        if (inMath) sentence.replaceChildren(rich(c.sentence.replace('___', `\\textcolor{${good(sentence)}}{${c.answer.replace(/\$/g, '')}}`)));
         const why = [ok && hinted ? '' : c.hint, definition(c.answer), ok || !given ? '' : definition(given)].filter(Boolean);
         const box = feedbackBox(ok, '', ok ? '' : 'The right word now stands in the sentence.');
         if (why.length) box.querySelector('.grow').append(h('div', { class: 'gap-why', lang }, why.map((x) => h('p', null, rich(x)))));

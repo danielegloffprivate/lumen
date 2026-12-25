@@ -21,7 +21,7 @@ export default exercise({
 
     function pick(n) {
       const s = spots[n]; ctx.say(); open = s;
-      spots.forEach((x) => { if (x.done) return; const me = x === s; x.el.setAttribute('aria-pressed', String(me)); Object.assign(x.el.style, { background: me ? 'var(--accent)' : TINT, color: me ? 'var(--accent-ink)' : '' }); });
+      spots.forEach((x) => { if (x.done) return; const me = x === s; x.el.setAttribute('aria-pressed', String(me)); Object.assign(x.el.style, { background: me ? 'var(--marker, var(--accent))' : TINT, color: me ? 'var(--marker-ink, var(--accent-ink))' : '' }); });
       ask.textContent = 'Which version is best here?';
       const list = h('div', { class: 'options fade-in', lang }, s.order.map((i) => {
         const b = h('button', { class: 'option', disabled: s.tried.has(i), onclick: () => choose(s, i, b, list) }, rich(s.o[i].trim()), i === 1 ? h('span', { class: 'small muted is-block', lang: 'en' }, 'in the text now') : null);
