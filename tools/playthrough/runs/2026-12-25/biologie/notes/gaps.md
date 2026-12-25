@@ -20,3 +20,6 @@
 - Day 4, B17 ATP-ADP-Zyklus: Glykolyse, Atmungskette, Protonen(gefälle), NADH, Elektronentransport, Calvin-Zyklus used as known, no explanation what NADH or a proton/H+ pump is; Zellatmung block comes later. (b, order: Zellatmung before) medium, questions still answerable from the text.
 - Day 4, B17 scene 8: mol, molare Masse in two sentences (n=m/M). (c: Chemie) small, formula and example given.
 - Day 4, B15/B17: exotherm/endotherm only half explained. (c: Chemie) small.
+- Day 4, B18 Zellzyklus scene 4: "Spindelfasern", "Anaphase", "Apoptose" (asked in the option, explained only in the feedback), "Zentriolen", "Replikation" used before Mitose/Replikation blocks. (b) small-medium.
+- Day 4, B18 exercise "You decide": Metaphase, Äquatorialebene, "Schwesterchromatiden" vs "homologe Paare" needed before the Mitose block. (b) small, partly guessed (B7 had chromosomes).
+- Day 4, B19 Mitose scene 2: "Lamine" (asked in a practice question) and "Mikrotubuli" never explained. (a) small, answer readable from the text.

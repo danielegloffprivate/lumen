@@ -143,3 +143,20 @@
 - Gleichungen: abgegebene Elektronen rechts (Ca -> Ca2+ + 2 e-), aufgenommene links (Br2 + 2 e- -> 2 Br-; O2 + 4 e- -> 2 O2-). Zwei Kontrollen: Atome gleich, Summe der Ladungen gleich.
 - Eisen = Nebengruppenmetall: Fe2+ oder Fe3+; Spalte verrät Ladung nicht. Elektronen eines Ions = Protonen minus Ladung: Fe (26 p): Fe2+ 24, Fe3+ 23; Ca2+ 18 (Argon); Cl- 18. F-, Na+ je 10 (Neon); Cl-, K+ je 18 (Argon).
 - Edelgase bilden keine Ionen (Aussenschale schon voll).
+## 15-2 Salzformeln ableiten und Salze benennen (D5)
+- Salzformel = Verhältnisformel: immer das kleinste ganzzahlige Verhältnis (KCl, nicht K2Cl2). Summe aller Ladungen = 0. In der fertigen Formel keine Ladungen und keine 1.
+- Methode: 1. Ladungen (aus Hauptgruppe: Metall I-III = Nummer, Nichtmetall 8 - Nummer). 2. kgV der beiden Beträge (kleinste Zahl, durch beide teilbar). 3. kgV : Ladung = Anzahl dieses Ions. 4. Probe. Al3+/O2-: kgV 6 -> 2 Al, 3 O = Al2O3. Ca3P2, Fe2O3, Cr2O3, Na2O, AlCl3, K2S, Li3N, CaF2, SrBr2.
+- Falle: Ladung eines Ions ist nicht seine Anzahl (Cr3O2 falsch: +9/-4).
+- Name: Metall + (wenn nötig römische Zahl) + Anion auf -id: Fluorid, Chlorid, Bromid, Iodid, Oxid O2-, Nitrid N3-, Sulfid S2-, Phosphid P3-. Anzahl steht nicht im Namen (K2S = Kaliumsulfid, BaCl2 = Bariumchlorid). Sulfat, Sulfit, Nitrat = Ionen mit Sauerstoff.
+- Römische Zahl = Ladung des Metall-Ions, nur bei Metallen mit verschiedenen Ladungen (Fe, Cu, Pb, Cr): FeCl2 = Eisen(II)-chlorid, FeCl3 = Eisen(III)-chlorid, CuO = Kupfer(II)-oxid, CuCl = Kupfer(I)-chlorid.
+- Rückwärts: negative Ladungen zählen, auf die Metall-Ionen verteilen: PbO2 2·2 = 4 : 1 -> Blei(IV)-oxid; Cu2O: 2 : 2 -> Cu+ = Kupfer(I)-oxid; V2O5: 10 : 2 = 5; Cr2O3 -> Chrom(III)-oxid.
+- 15-3 (exercise): NaCl schmilzt bei 801 °C; MgO dient als feuerfestes Material. Na+ und Cl- zusammen 28 Elektronen wie die Atome vorher (11+17 = 10+18): Elektron wandert nur, keines geht verloren.
+- 08-1 (explain D5): Gruppe = senkrechte Spalte, bei Hauptgruppen gibt die Nummer die Zahl der Valenzelektronen an. Periode = waagrechte Zeile, Nummer = Hauptquantenzahl der äussersten Elektronen.
+- 09-1 (explain D5): Bindigkeit = Zahl der Bindungen, die ein Atom eingehen kann = Zahl seiner ungepaarten Valenzelektronen. Freies Elektronenpaar = zwei gepaarte Valenzelektronen, die nur diesem Atom gehören.
+- 01-1/01-2 (Repetition D5): Trockeneis = festes CO2 = Reinstoff (Verbindung). Hahnenwasser, Sirup = Gemische. Form, Volumen, Gefäss spielen für die Phase keine Rolle. Salbe, Milch, Blut enthalten kein Gas. Bauschaum heterogen.
+- 15-2 (exercise): Mg2O2 -> kürzen zu MgO; Na3N; nur Anzahl der Ionen ändern, nie ihre Ladung.
+## 16-1 Sulfat, Phosphat, Nitrat, Carbonat (scenes 1-2 and start of 3, D5)
+- Molekül-Ion = Ion aus mehreren Atomen, ganze Gruppe trägt gemeinsam eine Ladung. Zentralatom in der Mitte (Sulfat: S), 3 oder 4 O rundherum. Alle vier sind Anionen.
+- Sulfat SO4^2-, Nitrat NO3^-, Phosphat PO4^3-. (Carbonat kommt noch.)
+- Endung -it = ein O weniger als -at, gleiche Ladung: Sulfit SO3^2-, Nitrit NO2^-, Chlorat ClO3^- / Chlorit ClO2^-. -id = ohne Sauerstoff (Cl- Chlorid, Li3N Lithiumnitrid).
+- Salze: KNO3 Kaliumnitrat (Dünger), LiNO3, Na3PO4 (3·+1 und 3-: Summe null; Gruppe wird nicht zerlegt).

@@ -11,3 +11,5 @@ Exams B10-B14 all passed first try (14/14, 15/15, 12/12, 15/15, 14/14). Stories 
 11:45 B17 (Helvetik bis Bundesstaat) story + exam 12/12.
 12:52 B18 (Aufbau Bundesstaat) story + exam 12/12.
 B19 (Rechte, Pflichten) scenes 1-8 of 9. Lumen counts 229 of 229 right. 4 exams passed first try, 18 of 62 blocks complete. Swiss line 1798-1848-today is the clearest part so far, in good order; timeline and sorting exercises helped. Still very easy, the word-for-word repeats inside a story are tiring. Today's civics I half knew from school.
+## Day 5 (1.1.27) first half 09:00-11:19
+09:13 B19 story finished, 09:46 exam 12/12. B20 Wiener Kongress story + exam 12/12 (11:19). Repetitions of B3, B4, B16, B1 (one wrong tap in B3 was my own double tap). 20 of 62 complete. The Wiener Kongress finally explains words used since B5; good story, easy questions. Label-the-drawing with maps is the best repetition so far; "Ultramontane" I could only guess.

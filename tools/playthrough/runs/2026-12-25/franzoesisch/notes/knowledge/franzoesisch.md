@@ -157,3 +157,20 @@
 - fait = vérifiable (durée, nombre, signature, date); opinion = jugement personnel ("pour moi", injuste, magnifique, trop). "Selon la mairie, -20 %" = fait rapporté. Compétence de niveau B2.
 - compte rendu: neutre, sans "à mon avis"/"je pense que"; ouvrir "Il s'agit d'une émission de radio sur..."; classer par importance, intervenant et thème (pas par ordre de parole), arguments reliés par connecteurs.
 - 03-1 exercices: l opinion se cache souvent derrière "mais"/"pourtant" (L idée est belle. Mais qui va payer? = réserve); inférence = déduire ce qui n est pas dit; rapporter aussi les arguments qu on n aime pas; corriger son hypothèse si besoin; séparer le chiffre (fait) et le jugement.
+## 05-1 Morphosyntaxe et lexique dans un texte d'examen (day 5)
+- question d'examen sur un mot souligné: Nature? Fonction? Formation? nature = ce qu'il est (nom propre, verbe, adj.), fonction = son rôle. Préciser genre, nombre, personne; pour un verbe: mode, temps, voix.
+- verbe = noyau de la proposition, le reste = satellites. sujet: "qui est-ce qui / qu'est-ce qui?".
+- voix passive: le sujet subit l'action (La branche est cassée par le vent). "Elle est partie", "sont arrivés" = actif (être = seulement auxiliaire du passé composé).
+- COD: sans préposition, quoi?/qui?. Mais "Il loge place du Marché" répond à où? = complément du verbe, pas COD. COI: avec préposition (à, de); "y" peut être COI (elle y pense, tu y obéis), pas toujours un lieu.
+- complément du nom: complète un nom (le vélo de Marc, la clé de la cave), pas le verbe; "je parle de Paul" = COI.
+- pronom: ce qu'il remplace se décide par le sens du verbe, pas par la distance (Le vélo est contre le mur. Il faut le gonfler -> le vélo).
+- épithète: adjectif collé au nom, sans verbe entre les deux, facultatif (la voiture électrique, une pomme verte). attribut du sujet: relié par une copule = être, sembler, devenir (La voiture est électrique). attribut du COD: Je trouve ce film drôle -> Je le trouve drôle.
+- phrase complexe: propositions reliées par coordination (et, mais) ou subordination. analyse logique = relations entre propositions; analyse grammaticale = chaque mot.
+- 05-1 relative = satellite d'un NOM (Le livre que tu lis; La fille qui chante). conjonctive = commence par une conjonction (pendant que, depuis que, parce que, quand), satellite du VERBE (Je lis pendant que tu cuisines). et/mais coordonnent; que/quand/parce que subordonnent.
+- formation: dérivation = ajouter un affixe à un radical/une base. préfixe avant la base: change le sens, pas la catégorie (refaire, défaire). suffixe après: nation -> national, sautiller (-iller). -er de l'infinitif = flexion (terminaison de conjugaison), pas un suffixe de dérivation.
+- préfixes: in- = pas, s'adapte (impossible, irrégulier, illégal); dé- défait une action (décoller, débrancher); re- encore; mal- de la mauvaise façon; sur-.
+- suffixes: -eur personne (chanteur); -age, -ation action (lavage, collage, formation); -ité qualité (rapidité); -ment + féminin de l'adj. = adverbe (lentement).
+- parasynthèse = préfixe + suffixe en même temps, aucune forme intermédiaire n'existe (embellir, apeuré, enrichir; ni embel ni bellir). Ici la terminaison du verbe -ir compte comme suffixe. refaire non (faire existe).
+- conversion = dérivation impropre: change de catégorie sans changer de forme, sans affixe (le rire, le dîner, ma petite, le pouvoir, le rouge).
+- 05-1 fonctions principales: sujet et prédicat; secondaires: COD, COI, épithète, complément du nom...
+- 05-1 exercices: relatives commencent par qui, que, dont, attachées à un nom (un poisson dont il raffole; raffoler de). Conversion: déterminant + verbe/adjectif/adverbe -> nom (le lever, le bleu, son pourquoi). malhonnête, déchiffrer = préfixes; vendeur = suffixe.

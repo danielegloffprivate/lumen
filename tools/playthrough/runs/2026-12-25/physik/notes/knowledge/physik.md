@@ -131,3 +131,15 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - Position is not the way covered: 8 m forward, 5 m back: way 13 m, position 3 m from start. The graph of the way covered never falls.
 - a-t line on the time axis: rest OR uniform motion; only sure that v doesn't change.
 - Spickzettel: uniform forward: s-t rising line, v-t horizontal above axis, a-t on the axis. Uniformly accelerated from rest: s-t parabola, v-t rising line through the origin, a-t horizontal above the axis.
+## B15 Steigung und Fläche: Werte aus Diagrammen ablesen
+- Slope triangle (Steigungsdreieck): change upwards / change to the right, always "later minus earlier". s-t: slope Ds/Dt = velocity (2 m to 5 m in 6 s: 0.5 m/s; 20 m to 12 m from t=1 to 5 s: -2 m/s). v-t: slope Dv/Dt = acceleration (2 to 5 m/s in 6 s: 0.5 m/s2). Sign stays. Height difference alone says nothing, divide by the time. Secant = average.
+- Start place s0 = value at t=0. Line through (2 s, 11 m), (5 s, 20 m): v=3, back 2 s: 11-6 = 5 m. s = s0 + v t.
+- Area under the v-t graph = way covered. Constant v: rectangle s = v*t. From rest: triangle s = 1/2 * t * v_end (4 s, 6 m/s: 12 m). Standing: area 0. Several parts: add the areas. v_end = 2s/t (24 m in 6 s: 8 m/s, mean speed only 4).
+- With start speed: trapezium = rectangle + triangle (3 to 8 m/s in 4 s: 12+10 = 22 m) = mean speed (v1+v2)/2 * t (only for uniform change). Also when v falls (12 to 4 in 4 s: 32 m).
+- Area below the time axis counts negative for the distance from the start, positive for the way driven (4 s at 3, 3 s at -2: 6 m from start, 18 m driven). v from -2 to 2 in 4 s: -2+2 = 0, back at the start.
+- Unit of an area = unit y-axis * unit x-axis (m/s*s = m; m/s2*s = m/s), unit of a slope = y unit / x unit.
+- Start, drive, brake: triangle + rectangle + triangle (4 s to 10 m/s, 10 s, 2 s to 0: 20+100+10 = 130 m).
+- Only a known, from rest: v = a t, s = 1/2 a t^2 (a=4, 3 s: 18 m; 5 s: 50 m); only the time is squared. km/h first : 3.6 (0 to 90 km/h = 25 m/s in 5 s: 5 m/s2).
+- Backwards from way to speed: mean = s/t, lies in the middle between start and end speed: start 10, 78 m in 6 s: mean 13, end 16, a = 1.
+- Area under the a-t graph = change of velocity Dv = a*Dt (not the way), below the axis negative; start speed counts too (5 + 2*4 - 3*3 = 4 m/s). a = 0: v stays.
+- Curved s-t: tangent (touches in one point) slope = instantaneous speed: tangent through (3 s, 9 m), (5 s, 21 m): 6 m/s. Secant (two points) = mean speed in the interval, not the speed at an end point. Curved v-t: count the little boxes under the curve; exactly with an integral.

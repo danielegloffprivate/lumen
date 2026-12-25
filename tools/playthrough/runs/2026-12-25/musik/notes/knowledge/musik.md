@@ -174,3 +174,27 @@
 - Fuge: ein Thema setzt zeitversetzt in mehreren Stimmen auf verschiedenen Tonstufen ein, frühere Stimmen spielen weiter; Hauptprinzip Imitation (Nachahmen); Höhepunkt Barock, Bach und Händel. Einsätze überlappen sich (Unterschied zur Variation).
 - Sonatenform: meist 1. Satz von Sonaten/Sinfonien. Exposition (2 gegensätzliche Themen, oft in verschiedenen Tonarten) - Durchführung (Themen zerlegt, neu kombiniert) - Reprise (beide Themen in der Grundtonart) - oft Coda (kurzer Schlussteil).
 - B21 Übung/Prüfung: übliche Reihenfolge der Suite: Allemande, Courante, Sarabande, Gigue (der schnellste Tanz macht meist den Schluss). Rondo beginnt und endet mit A.
+
+## Block 22 Dein Stück verstehen: Form, Bausteine, Epoche
+- Analyse vom Groben zum Feinen: zuerst Zäsuren und Kadenzen, dann Themen, Taktgruppen, Motive. Zäsur = hörbarer Einschnitt; Kadenz = Schlusswendung der Harmonie; dort endet ein Abschnitt. Melodie + Harmonie entscheiden, nicht die Taktzahl. Nutzen: leichter auswendig lernen, logischer gestalten.
+- Motiv = kleinste Einheit, mind. zwei Töne. Thema = grösser, markanter, klar abgegrenzter Hauptgedanke.
+- Wirkung: Wiederholung und Variante wecken Erinnerung; Verschiedenheit, Kontrast, Beziehungslosigkeit wecken Erwartung.
+- Periode = 8 Takte aus zwei entsprechenden Vierern: Vordersatz endet mit Halbschluss (Dominante, offen, Frage), Nachsatz mit Ganzschluss (Tonika, geschlossen, Antwort). Satz (nur in der Merkliste) = Idee, Wiederholung, Entwicklung (2+2+4 Takte). Funktionstheorie (Dominante = Spannung, Tonika = Ruhe) von Hugo Riemann.
+- Rondo: Wurzeln in französischen Refrainliedern des Mittelalters (Einzelner singt Couplets, Chor den Refrain).
+- Barform A-A'-B: Mittelalter, Troubadours und Minnesänger ab 12. Jh., später Meistersinger (Handwerker, z.B. Nürnberg, feste Regeln). Abgesang oft etwa doppelt so lang wie ein Stollen (4 -> 8 Takte). Reprisenbarform = am Schluss kehrt ein Stollen zurück (A-A'-B-A); Reprise = Wiederkehr.
+- Epoche: polyphon = mehrere selbständige Stimmen zugleich; Fortspinnung = Motiv ohne Einschnitt weitergesponnen, kaum symmetrische Taktgruppen: bis Mitte 18. Jh. Homophon = meist eine Melodie mit Begleitung; klare Vierer/Achter, Satz und Periode: 18./19. Jh., nach etwa 1750 (z.B. 1790).
+- Variation = veränderte Wiederholung eines Motivs/Themas (Rhythmus, Melodie, Harmonie, Dynamik, Klangfarbe). Ostinato = kurzer Bass, der sich ständig wiederholt, Musik darüber verändert sich: Chaconne, Passacaglia. Rhythmus ändern: zwei Viertel -> punktierte Viertel (1,5 Schläge) + Achtel (0,5): lang-kurz.
+- 20. Jh.: Chorus (Jazz) = ein Durchgang durch das Thema; Standard-Chorus 32 Takte A-A-B-A, Blues-Chorus 12 Takte. Zwölftonmusik: Arnold Schönberg, frühe 1920er; Reihen, alle zwölf Halbtöne gleichberechtigt. Aleatorik: Ende 1950er; gelenkter Zufall in der Ausführung (z.B. Reihenfolge der Abschnitte frei).
+- (Zusatz B7: Klavier-Intonation ist Sache des Instrumentenbauers, der Klang und Lautstärke angleicht.)
+
+## Block 23 Dein Stück im Kontext: Gattung, Funktion, Zeit, Rezeption
+- Gattung = Werktyp (Sonate, Sinfonie, Streichquartett, Messe, Oper, Oratorium); keine allgemein anerkannte Definition. Form = Bau innerhalb eines Satzes (Sonatensatzform, Rondo, Barform, A-B-A). Zwei Sonaten können ganz verschieden gebaut sein. Sinfonie = das ganze Haus (4 Sätze im Bild).
+- Gattungskriterien: Besetzung, Text, Funktion, Aufführungsort, Satzstruktur, Liturgie, Stil, Ton.
+- Streichquartett: 2 Violinen (tiefster Ton g), 1 Viola (ab c), 1 Cello (ab C), ohne Dirigent; je grösser das Instrument, desto tiefer. Opéra-Comique = Pariser Theater und Name der dort gespielten Opern (Aufführungsort prägt Gattung); im 19. Jh. auch auf deutschen Bühnen.
+- Vor der Romantik: Gattung eng an Funktion gebunden, Musik meist Gebrauchsmusik; Musik soll zum Zweck passen. Oratorium = grosses geistliches Werk für Sänger, Chor, Orchester; durfte nicht zu opernhaft sein.
+- Gebrauchsmusik = Musik in aussermusikalischem Zusammenhang (Tanz, Marsch, Choral im Gottesdienst); Paul Nettl 1922: Tanzmusik, zu der wirklich getanzt wird. Gegenbegriff absolute Musik = kein äusserer Zweck, nur zuhören (Sinfonie im Konzert).
+- Walzer von Johann Strauss (Sohn): früher Tanz im Ballsaal, heute Konzert; später Konzertwalzer zum Zuhören. Spätes 18. Jh.: Menuett wandert vom Tanz in die Sinfonie (meist 3. Satz, A-B-A, Mittelteil B = Trio); Kammermusik zieht aus privaten Räumen in den bürgerlichen Konzertsaal.
+- Weimarer Republik (1920er): Gebrauchsmusik wird Schlagwort; Kritik: Konzertleben zu weit weg von den Menschen. Paul Hindemith: Kinderoper "Wir bauen eine Stadt" 1930, für Kinder und Laien.
+- Angewandte Musik = für Theater, Film, Radio (Kurt Weill, "Dreigroschenoper" 1928). Theodor W. Adorno (Philosoph) zog absolute Musik vor, misstraute Gemeinschaft/Laienmusik. Ab 1933 nutzte das NS-Regime Musik für eigene Zwecke, unterdrückte Hindemith und Weill.
+- 20. Jh.: Mischformen (Kammersinfonie: kleine Besetzung + Aufbau der Sinfonie; Werke mit Tanz und Theater). John Cage lehnte Begriffe Gattung und Werk ab.
+- Rezeption (lat. recipere, aufnehmen) = deutende Aufnahme eines Kunstwerks durch Betrachter, Leser, Hörer; ändert sich mit der Zeit. Kontextfragen: Wozu entstanden? Wo aufgeführt? Wie aufgenommen?

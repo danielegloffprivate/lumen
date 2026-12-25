@@ -12,3 +12,4 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D4 B14 scene 5: the sign "~" in "s ~ t^2" is used without saying that it means "proportional". (a) small.
 - D4 B12 scene 12 + exam Q9: "Relativitätstheorie / relativistische Effekte" used as example, only told "important near the speed of light". (b) small, options give it away.
 - D4 B13 scene 5: E = 1/2 m v^2 appears without explanation (only the 1/2 as exact number). (b) small.
+- D5 B14, B15: nothing expected that was not taught. Only B15 scene 15 "Genau wird es mit einem Integral": method not taught, only named, (c) Mathematik, not asked. Small.

@@ -133,3 +133,19 @@
 - n results → 2ⁿ Ereignisse (∅ and Ω included). One result makes exactly half of them happen (4 results: 16, 8 happen).
 - Gegenereignis Ā = everything of Ω not in A; happens exactly when A doesn't; together Ω, nothing in common, never both. «beide Kopf» → «mindestens eine zeigt Zahl».
 - Written: A ∪ Ā = Ω, A ∩ Ā = ∅; |Ω| = n = number of results.
+- Potenzmenge 2^Ω = 𝒫(Ω) = set of ALL Teilmengen of Ω, ∅ and Ω included; Ω={a;b}: ∅,{a},{b},{a;b} = 2² = 4 (from the explain exercise).
+- Mächtigkeit |A| = number of elements of a finite set, |{1;3;5}| = 3 (not a Betrag).
+## B101-2 Wahrscheinlichkeit eines Ereignisses
+- P(∅) = 0 (unmöglich), P(Ω) = 1 (sicher); every Wahrscheinlichkeit lies between 0 and 1. 0,02 = possible but unlikely. Can be given as fraction, decimal, %.
+- Laplace-Experiment = finitely many, equally likely results (fair dice, coin, equal fields: 1/8 = 12,5 %). Not: Reisszwecke, Kronkorken, wheel with unequal fields (two results doesn't mean ½ each).
+- Laplace-Regel: P(A) = günstige : mögliche Ergebnisse; only for a Laplace-Experiment. «mindestens 5» = 2/6 = 1/3; 1–12 divisible by 4: 3/12 = 1/4.
+- Urne: divide by ALL balls, not by the other colour (2 green, 7 yellow: P(grün) = 2/9). «nicht rot» = all others (9/15 = 3/5).
+- «oder»: collect all fitting numbers, count each once: «ungerade oder 6» = {1;3;5;6} → 4/6 = 2/3.
+- Two throws of a Tetraeder: 16 equally likely pairs (table 4×4), (1;3) and (3;1) are different. Both even 4/16; sum 4: 3/16; at least one 4: 7/16 ((4;4) counted once); most likely sum 5 (4 pairs).
+- A-priori-Ansatz = calculated before the experiment, without trying; also klassische Wahrscheinlichkeit; result always a fraction of whole numbers = rationale Zahl (never √2/2).
+- For Laplace you need number of günstige and of mögliche results, no Versuche. π/4 is irrational: never possible either.
+- Zwei Würfel: 36 pairs (table 6×6, equal sums on a diagonal). Pairs per sum: 2:1, 3:2, 4:3, 5:4, 6:5, 7:6 (most), 8:5, 9:4, 10:3, 11:2, 12:1. «mindestens 9» = 10/36 = 5/18; «mindestens 11» = 3/36; «höchstens 4» = 6/36.
+- Choosing without order (Lotto 3 of 10): 10·9·8 = 720 ordered, divided by 3·2·1 = 6 orders = 120 Tipps. 2 of 5 people: 20 : 2 = 10.
+- Fakultät n! = n·(n−1)·…·1 = number of orders of n different things (4 books: 24). Binomialkoeffizient (n tief k) = n!/(k!(n−k)!), calculator nCr. (6 tief 2) = 6·5/(2·1) = 15; (9 tief 4) = 126. One Tipp wins: P = 1/(n tief k).
+- De Méré, three dice: 6·6·6 = 216 ordered Tripel, only these are equally likely. Zusammensetzung with 3 different numbers = 6 Tripel, two equal (2,2,6) = 3 Tripel. Sum 11: 27/216 = 1/8; sum 12: 25/216; sum 4: 3/216.
+- Unequal fields (no Laplace): P(A) = sum of the P of the results in A ({1;2}: 0,2+0,3 = 0,5). All together = 1 → missing one = 1 − rest. Gezinkter Würfel P(6)=0,25: others 0,75:5 = 0,15 each; P(gerade) = 0,55.

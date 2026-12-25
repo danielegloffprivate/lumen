@@ -8,5 +8,6 @@
 - Better exam way (D4): press the exam button, then `./xr` (reads all questions ahead, answers nothing), decide, then `./xa <option of LAST question> ... <option of question 1>` (last first), then `./q tap 2 / tap 2`. Never open the overview before.
 - Quick review (5 questions): `./r <option> <number of options>` or `./r w "word"`, at the end `./q tap 2` (once). Number questions there: ./q type 2 n / tap 13, then tap 3.
 - Guess-the-number slider: `./p type 3 <pos>`, position = 160*ln(value)/ln(max), then tap 5. After a Mega Story exercise one `./q tap 2` = continue.
-- Finished: D1 10-1,10-2,22-1,11-4,11-1; D2 11-2,11-3,01-3,15-1; D3 01-1,15-2,01-2; D4 18-1,19-1,19-2,02-1. 16 of 38 blocks, all exams 100 %.
-- Now: day 4 complete and slept. Day 5: `./q look`, open Mega Story, next block (listening / market square by the preview).
+- NEWEST, best way: exam = `./p questions` (reads all), then `./p exam 5 3 ...` (button numbers in order Q1..Q12), then `./q tap 8 / tap 2` hands in. Pick N = the button number shown. Exercises "touch the words": `./q tap a / tap b / tap <Check>`, then `./q tap 2`. "Go on" after quick review = `./q tap 2`. Explain: `./q type 2 "..." / tap 4 / tap 5 / tap 3`.
+- Finished: D1 10-1,10-2,22-1,11-4,11-1; D2 11-2,11-3,01-3,15-1; D3 01-1,15-2,01-2; D4 18-1,19-1,19-2,02-1; D5 03-1,05-1. 18 of 38 blocks, all exams 100 %.
+- Now: day 5, 11:47, leg 4 of 5 nearly done, about 44 min left today. Next: `./q look`, go on in the Mega Story until the day is complete, add the end of D5 to diary, `./p sleep`.

@@ -45,3 +45,10 @@
 - D4 positive: end of day clear, exercises of b14-b17 varied and with useful one-line reasons.
 - D5 b18: scene questions often give the answer away by silly options ("Durch Vulkane", "Dort trieben Eisberge"); "Warum war die Zone am Äquator gefürchtet?" and "Wo Luft aufsteigt ... tief" came 3x each within 45 min. small.
 - D5 positive b18: sailing trip story works very well; "find the wrong sentence" good.
+- D5 b19 sc3: text "Du siehst eine Alterspyramide. Unten ist sie schmal, oben bei den Älteren breit", but the only picture shows the opposite, a classic pyramid with a broad base. The question "Welche Form ist das?" means the text, not the picture; a learner looking at the drawing answers "Pyramide" and is marked wrong. Moderate. Picture b19_pyramide.png. (Same kind as b02 sc3: picture shows another example than the text.)
+- D5 b19: the calculation "80 000 Geburten / 95 000 ..." (13 000) came 3x in 35 min with the same numbers, 8,8 Mio./40 000 and 31/8 also 3x: answers remembered, not calculated. Same as D4 b16. small-moderate.
+- D5 b19 order: population (b19) follows directly after wind cells (b18), no link. "Glocke" explained twice differently (option sc3: "stabile Geburtenzahl, kein Wachstum"; sc4: Geburten steigen wieder). small.
+- D5 b02 repetition (Singapur): note "Above the dashed line (100 mm) the rain scale is squeezed: each step stands for ten times as much", but the labels go 20 -> 40 below and 100 -> 200 above: five times per labelled step (ten times only per same height). Confusing. small. Picture b02_singapur.png
+- D5 b19 exam Q5: gap "Todesfälle pro ___ Einwohner": options 1000 / Demographischer Übergang / 35 / Sterberate: only one fits, given away. Q8 options "Urnen". Same kind as b02, b08, b12.
+- D5 tool or app: after "3 of 3 right" the calculator opened by tapping an unseen top button number (my slip, `tap 2` is the calculator there); no fault.
+- D5 recall rounds: 5 rounds of 5 before 11:30, nearly all b05-b09, all right; feels too much, one round per hour would do. small-moderate.

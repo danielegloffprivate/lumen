@@ -43,3 +43,7 @@
 - D4 B14 scene 6: "Nach 4 s sind es 24 m": this is the way covered, but the parabola starts at 4 m, so the wagon is at 28 m. In the same text "nach 2 s bei 10 m" was the place. Mixed up easily. Small/middle.
 - D4 order: B10-B13 are four tool blocks in a row between acceleration (B9) and the motion diagrams (B14). Motion is interrupted for a whole day of rounding and units. Middle.
 - (Own slip, D5 09:47, "Hit the curve" B14 task 3: joined tap 8 expecting "Next", but an extra question had appeared and I hit "Gleich viel". Not a learner mistake.) Lumen: after "Check" the exercise adds a question to task 1 and 3 but not to task 2, unannounced; small.
+- D5 10:28 B15 scene 1, first question (v = 2 m/s), after a right answer: script error "Cannot access 'box' before initialization" and the toast "Something did not work. If a button stays stuck, reload Lumen." Answer counted, went on normally. Seen once so far (picture err15.png). Medium: frightens the learner.
+- D5 B15 "Find the mistake": tasks 2 and 3 are the same task with other numbers and the same mistake (v0 - v1 swapped); task 3 needs no thought.
+- D5 B15: "Do you still know" and "Last questions" repeat word for word: line (2 s, 7 m)-(6 s, 27 m) 4 times and line (2 s, 11 m)-(5 s, 20 m) 4 times in 1 h; "Wagen A/B" 3 times. I know the number, not the way. Exam is easier than the story (no a-t diagram, no area below the axis, no tram journey). Medium/small.
+- D5: in the 2 h between the B14 exam and the B15 exam the round "Questions that come back" came 6 times, only from B4-B7; none from B8-B9. Small.

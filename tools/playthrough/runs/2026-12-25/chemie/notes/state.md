@@ -12,5 +12,7 @@ Daily routine: play until "Everything for today is done"/"Nothing left today", c
 - Exam reading, Skip numbers: MC 8+o (first question 7+o), true/false 6+o (first 5+o), number field 15+o. After reading ./r, then hand in with ./p tap 2+o.
 - New D4: ./k <nr> = think+pick; ./a <nr> <text> [think] = think+answer; ./vn <number> = number field in review rounds. o=1 (echo 1 > .o) when a Calculator button is on the page: story options start at 4 (else 3), text field at 4 (else 3).
 - Exam reading with ./n: number for Skip = 8+o (first 7+o), true/false 6+o; it stops at true/false, look and go on.
+- New D5: ./bg <nr of "Look at the whole introduction"> = read introduction, begin, first scene; ./vl <option> [n=4], ./vwl <word>, ./vnl <number> = last question of a review round (goes on to the next step). ./r codes: two number fields 2+3. In exams number field Skip = 15+o, with two fields 16+o; pressing 8+o there only types ^ (r overwrites it).
+- Sort/decide/clue exercises: ./q think 5 / tap <nr>.
 ## Now
-D4 done (31.12.26), 13 of 76 blocks complete, slept (now 01.01.27 09:00). Next: D5: ./p look, take what Lumen proposes (block exam 08-2 Trends).
+D5 done (01.01.27), 17 of 76 blocks complete, 0 exams failed, slept (now 02.01.27 09:00). Next: D6: ./p look, take what Lumen proposes (16-1 goes on at scene 3 of 9: Phosphat).

@@ -14,4 +14,6 @@ Instructions: /tmp/claude-0/s/814436315727/scratchpad/learners/LEARNER.md + /hom
 - After "Continue Mega Story" the go-on button is 2 on the Mega page; don't tap 2 on a story/result page (there it opens the calculator; close = 7 or 6).
 - Exercise "Vector route": type r, s, tap Walk it; tap the grid by coordinates after a ./p shot; buttons +a −a +b −b.
 ## Now
-Day 4 finished (31.12.26), 11 of 98 complete, 0 exams failed. Sleep done -> day 5 (01.01.27): next new block "Stabdiagramm und Kreisdiagramm" (scene 1 of 8), perhaps warm-up first.
+Day 5 finished (01.01.27), 14 of 98 complete, 0 exams failed. Sleep done -> day 6 (02.01.27): goes on with B101-2 "Wahrscheinlichkeit eines Ereignisses" scene 6 of 12 (knowledge for scenes 1-5 is noted), perhaps warm-up first.
+More helpers since day 5: ./o <p actions> = do silently, then show whole screen (best for Mega page: ./o tap 2); ./wend = end of a warm-up whose last question was a number/word (Done, Go on, next screen); after ./s as last question use ./o tap 2. Exam: ./leaf | tail -n +4, then ./ans … ; ./hand . "Area fields" exercise (histogram): ./p shot, read areas, type 3/4/5, tap 13, then type 3, tap 11.
+"Explain" exercise: ./q type 2 "text" / think 40 / tap 4 ; ./o tap 5 / tap 3 (Solid, next). Day over = "Everything for today is done" during a story: ./o tap 1 closes it.

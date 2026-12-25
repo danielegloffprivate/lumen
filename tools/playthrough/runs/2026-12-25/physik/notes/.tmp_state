@@ -1,1 +1,0 @@
-- D5: "Guess" slider: `type 3 N` works directly, N from 0 to 160 = 160*log(value/min)/log(max/min) usually (screen shows the value); then tap 4, type 3 / tap 17 / tap 3.

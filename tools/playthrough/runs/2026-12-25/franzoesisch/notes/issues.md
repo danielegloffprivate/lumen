@@ -58,3 +58,7 @@
 - D5 03-1 (high for the subject): block on listening comprehension without any sound: voices, tone, speed only described in text ("Une femme parle vite"). Listening itself is never practised. Same root as 15-1.
 - D5 03-1 (medium, repetition): "situation d'énonciation" gap 3x, "infirmée" 3x, "ironique" 2x, loup title 3x word for word within 50 min.
 - D5 03-1 (small): right options stand out: distractors are absurd ("Le nombre exact d'habitants", "Rien, tu attends"); almost all solvable without the text.
+- D5 03-1 exam (small, distractors): fill-the-gap again of the wrong kind; Q1 and Q3 ask the same ("faits / opinions, niveau B2"), Q1 answers Q3.
+- D5 05-1 (medium, content): scene 14 says the infinitive ending -er is no derivational suffix but inflection; scene 17 counts -ir of "embellir" as a suffix ("Ici, on compte la terminaison du verbe comme un suffixe"). The learner cannot tell when which rule counts.
+- D5 05-1 (medium, repetition): 18 scenes are long but short each; every gap/choice returns word for word about 2-3 scenes later ("La lettre est écrite par Léa" 3x).
+- D5 05-1 (good): tests to apply (qui est-ce qui?, remove the adjective, does the intermediate form exist?) with new example words in practice.

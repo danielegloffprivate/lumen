@@ -1,5 +1,5 @@
 # State
-After D4 (31.12.26). B1-B13 complete (13 of 90). B14 "Bewegungsarten und ihre Diagrammformen" scene 6 of 10 open (first question unanswered). Next: home screen, big button, go on.
+D5 (01.01.27) half played, about 12:13, about 1 h 15 left today. B1-B15 complete (15 of 90, no exam failed). Next: home/Mega Story page, press "Continue"/"Next" (new block B16 "Träge und schwere Masse", scene 1 of 6), go on; when the day is complete: sleep.
 ## How to play (tool)
 - $D = this learner folder. $D/q = my display filter around $D/p (only hides fixed controls such as Close/Intro/Restart/Back/Skip/keypad; answers nothing). Use $D/p look when something is missing.
 - Numbers: blocks without calculator button: options from 3, with calculator button: options from 4. Choice: tap X / tap Check(last option+1) / tap same number again = next. Missing word: type 4 W / tap 5 / tap 5 (3/4/4 without calc). Number: type 4 N / tap 15 / tap 5. Pop open calculator accidentally: "Close calculator".
@@ -16,3 +16,7 @@ Knowledge notes may hold ONLY what the app showed on screen, own words, short bu
 - D3, faster: q pick N / q answer N W (check, result, next in one). Exam: choice tap X / tap 9 (question 1: 8), number type 4 N / tap 16 (question 1: 15), true/false tap X / tap 7; three fields next = 18; go straight forward, after Q19 tap 3 = hand in, then tap 3, tap 2. Trainer: q answer 4 N / tap 5; three fields: type 4, 15, 16 / tap 18; at the end tap 7 / tap 3 / tap 2.
 - New block: tap 4 (introduction), tap 2 (symbols and formulas), tap 1 / tap 3 (close, begin). Slope exercise: type 9 N sets the slider, a shot shows the graph. Grid exercise: arrows start at A or at the origin.
 - D4: home/story begin: some blocks have no calculator button, then all numbers are one lower: look before joining taps (tap 1 = close; on the home page "Only 5 minutes today" is 3, never press it). Guess slider: question 2 lines y 388, 3 lines y 414, 4 lines y 440, x = 36+318*share (scale mostly logarithmic). Recall round choice: tap X / tap (last+2 = Sure) / tap (last+1 = Next). Close an opened calculator: "Close calculator".
+
+- D5, shortest way: ./q pick N and ./q answer FIELD VALUE show the next question by themselves. Step done page: tap 2 = next step. Recall round choice question: q pick N / tap (last+2 = Sure) / tap (last+1). Block exam: use ./p (not q) for "questions" and "exam ..."; then tap Next (last number), tap Hand in. Extra questions can appear after Check in slider exercises: look before tapping on.
+- Guess slider: `type 3 N` sets it directly, N 0 to 160, N = 160*log(value/min)/log(max/min); the screen shows the value; then tap 4, type 3 result / tap 17 / tap 3. Close calculator first (tap "Close calculator").
+- Find the mistake: tap line / look (the numbers vary) / type 6 value / tap "Check line" / tap 6. Hit the curve: shot, then type 3 slope / type 6 start / tap 9.

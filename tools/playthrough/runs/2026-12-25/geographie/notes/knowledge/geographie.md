@@ -153,3 +153,14 @@
 - Drei Zellen wegen der Erddrehung; langsame Drehung (Venus) -> eine grosse Hadley-Walze fast bis zum Pol.
 - Jetstream = Starkwindband hoch über der Polarfront. Arktis erwärmt sich schneller -> Temperaturunterschied kleiner -> Jetstream schwächer, schlingert mehr -> Kaltluft weiter nach Süden, mehr Extremwetter.
 - 18 Prüfung: Polarfront "mäandriert" (= schlingert) .
+## 19 Wie wächst und altert eine Bevölkerung
+- Natürliche Bevölkerungsbewegung = Geburten - Sterbefälle; Wanderungssaldo = Zuwanderung - Abwanderung; Bevölkerungsentwicklung = Summe beider (900-1000=-100; +400 -> +300). Kann schrumpfen trotz Geburtenüberschuss.
+- Geburten-/Sterberate: pro 1000 Einwohner und Jahr. (Geburtenrate - Sterberate) : 10 = natürliches Wachstum in % (31-8=23 -> 2,3 %). Raten statt absoluter Zahlen, um Länder zu vergleichen. Dichte = Einwohner : km² (8,8 Mio. : 40'000 = 220).
+- Alterspyramide: senkrecht Alter, waagrecht Anzahl, links Männer, rechts Frauen; breite Basis = viele Geburten. Frauen leben im Mittel länger.
+- Formen: Pyramide = viele Geburten, rasches Wachstum. Pagode = extrem breite Basis, rasch schmal: sehr arme Länder (Nigeria, Uganda); Hälfte oder mehr unter 20 = meist Entwicklungsland. Glocke = Geburten steigen wieder nach kinderarmer Zeit (Babyboom um 1960) bzw. stabile Geburtenzahl. Bienenkorb = gleich bleibend: hohe Lebenserwartung, ~2,1 Kinder pro Frau (jede Generation ersetzt die vorige). Urne/Zwiebel = schmale Basis, oben breit: wenige Geburten, Überalterung. Tannenbaum/Tropfen = Bauch bei 20-30: Universitätsstadt, Innenstadt; Bergdorf ohne Arbeit = Einbuchtung bei 20-30.
+- Demographischer Übergang: Sterberate sinkt zuerst (Ernährung, Hygiene, Medizin), Geburtenrate später (Gewohnheit ändert sich langsam). Phase I beide hoch (42/38); II Sterberate sinkt, Geburten hoch, Überschuss wächst (40/14); III Geburtenrate sinkt, Überschuss schrumpft (22/9); IV beide tief, kaum Wachstum (10/9).
+- Verdopplungszeit = 70 : Wachstum in % (2 % -> 35 J., 2,5 % -> 28, 7 % -> 10). 3 Mio., alle 35 J. doppelt, 105 J. -> 24 Mio. Folge: mehr Schulen, Spitäler.
+- Weltwachstum: Höchstwert 1963 mit 2,27 %, 2020 unter 1 %. 2014: Nigeria 2,5 %, Japan -0,2 %.
+- 02 Wdh. Tag 5: über 100 mm ist die Regenskala im Klimadiagramm gestaucht (gestrichelte Linie). Singapur: ~27-28 °C das ganze Jahr, Dez 330 mm, alle Monate humid.
+- 02 Wdh. Tag 5 Muster: flache Kurve + viel Regen = immerfeuchte Tropen (Singapur, Amplitude 1 K); Jakutsk: 58 K (-39 bis 19), fern vom Meer = kontinental, nur Mai-Sept über 5 °C, wenig Niederschlag; Rom: Juni-Aug arid = Mittelmeer (sommertrocken, wintermild), ohne Bewässerung fehlt im Sommer Regen.
+- 19 Übung: Deutschland heute Urne (wenige Geburten, hohe Lebenserwartung), schrumpft ohne Zuwanderung. Dichte ist nur ein Durchschnitt (Stadt viel mehr als Berge).

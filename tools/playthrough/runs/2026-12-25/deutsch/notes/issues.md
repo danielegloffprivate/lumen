@@ -53,3 +53,9 @@
 - D5, 06-1 sc.8: example "Alle Eltern lieben ihre Kinder. Alle Kinder lieben Schokolade" as Quaternio Terminorum: "Kinder" ("ihre eigenen" / "allgemein") is hardly a word with two meanings; Bank/Bart are much clearer. Confusing, small-medium.
 - D5, 06-1 sc.7: text says "das Landleben erklärt beides" (Störche), the picture right below names the spring as common reason, "ist damit noch offen". Two different explanations on one screen. Small.
 - D5, 06-1 sc.13 practice 2: feedback "Die zweite Antwort begeht denselben Fehler umgekehrt", on my screen that answer («von Kindern stammen die besten Rezepte») was the third. Fourth case of the shuffle bug (14-1, 20-2, 24-1). Medium.
+- D5, my own slip (not Lumen): 20-2 explain exercise 2 of 2, I typed the explanation of "Werkimmanent" before reading the question ("Benutzung (Eco)") and therefore pressed "Not yet". Its result/early return says nothing about Lumen.
+- D5, 06-1 exam: distractors "Bejahung des Nachsatzes" and "Syllogismus" are never explained in the block (seen only as wrong options). Small.
+- D5, 07-1: again no own writing. The block on the Erörterung (the core of the Matura essay) lets the learner write no argument and no introduction, only choice/gap/"decide". See D2 08-1. Big, watch 09-1 and later.
+- D5, 07-1 sc.4: four steps (inventio, dispositio, elocutio, Niederschrift) without a word on the five stages of 01-1 (inventio ... memoria, actio). Learner may mix them up. Small.
+- D5, 07-1 sc.7 vs 08-1: 08-1 says "erst Pro, dann Contra", 07-1 says Gegenposition first (depends on own view). The app does not point out the difference. Small-medium.
+- D5, plan: day ends again in the middle of a story (09-1 scene 4 of 11), see D4. Small.

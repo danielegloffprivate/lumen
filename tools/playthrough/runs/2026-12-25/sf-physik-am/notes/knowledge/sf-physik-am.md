@@ -131,3 +131,25 @@
 - Example with Produktregel (rule not explained): y=t e^t -> y'=(1+t)e^t, y''=(2+t)e^t; solves y''−2y'+y=0.
 - Rest-trick: all on one side, R must be 0 everywhere. x^n in x y'=a y -> n=a. x² in xy'−3y: R=−x².
 (40-3, mistake exercise D5) ln a − ln b = ln(a/b) (not ln(a−b)). 6x=ln12 -> x=ln(12)/6 (divide the whole ln, not the number inside). 4·3^x=108 -> 3^x=27.
+
+## 07-1 Vollkommen elastischer zentraler Stoss
+- Impuls p = m·v (kg m/s), takes the sign of v; choose "right = positive", left negative. Gesamtimpuls = sum with signs (0.5·(−4)+0.3·5=−0.5).
+- Zentral: centres of mass (Schwerpunkte) on the Stossnormale (line perpendicular to the touching surface); if both also move along it, all on one line.
+- Elastisch: Gesamtimpuls AND total kinetic energy (½ m v²) same before and after. m1v1+m2v2=m1u1+m2u2; ½m1v1²+½m2v2²=½m1u1²+½m2u2² (u = after). 2 unknowns -> 2 equations.
+- Conditions: closed system (abgeschlossen), no friction, height unchanged, bodies don't stick. Idealisation (you hear a click -> some energy lost). Clay = not elastic. Energy less after -> not elastic, though momentum same.
+- Wall/very heavy m2 at rest: u1=−v1. Momentum change of ball = 2mv (0.1 kg, 5 m/s -> 1.0).
+- v2=0: u1=(m1−m2)v1/(m1+m2), u2=2m1v1/(m1+m2). m1 heavier: rolls on slower; lighter: bounces back (1 kg,3 kg,4 m/s -> −2, 2).
+- General: u1=[2m2v2+(m1−m2)v1]/(m1+m2); u2=[2m1v1+(m2−m1)v2]/(m1+m2). (1 kg 5 m/s against 3 kg −3 -> −7, 1.)
+- Derivation: sort by bodies m1(v1−u1)=m2(u2−v2); m1(v1²−u1²)=m2(u2²−v2²); a²−b²=(a−b)(a+b); divide -> v1+u1=v2+u2 (without masses!). So v1−v2=u2−u1: approach speed = leaving speed. Check every result with it + momentum (+ energy).
+- Equal masses: swap speeds (u1=v2, u2=v1); if 2 rested, 1 stands still (only then).
+- Kugelstossapparat: n balls hit -> n fly off, same speed; 1 ball with 2v would fit momentum but has double energy.
+(07-1 exercise) derivation order: Impulssatz sorted by masses -> Energiesatz sorted -> 3. binomische Formel -> divide -> v1+u1=u2+v2 -> v1−v2=u2−u1. v1²−u1² is not (v1−u1)². E of body 2 after: first u2, then ½m2u2² (2 kg 6 m/s on 1 kg -> 8 m/s, 32 J). Frontal 3 kg 1 m/s, 1 kg −7 -> −3, 5.
+
+## 07-2 Vollkommen unelastischer zentraler Stoss (scenes 1-10 of 11, rest day 6)
+- Unelastisch (= plastisch): part of kinetic energy -> innere Energie (Verformung, Wärme). Vollkommen unelastisch: bodies stick, same speed after; most kinetic energy possible converted. Dents but different speeds after: unelastisch, not vollkommen.
+- Gesamtimpuls stays in EVERY collision (forces between the cars equal and opposite; outer forces neglected for the short moment). What one loses the other gains.
+- v^N = (m1v1+m2v2)/(m1+m2) (also written u). 1000 kg 20 m/s on resting 1500 kg -> 8 m/s. Backwards: v1=((m1+m2)u − m2v2)/m1.
+- ΔE = ½·m1m2/(m1+m2)·(v1−v2)², always positive; = E before − E after. Crash above: 120000 J. 1000 J = 1 kJ.
+- Equal masses, one at rest: v^N=½v1, exactly half of the kinetic energy converted (share does not depend on speed; double speed -> 4x joules).
+- Second at rest: share ΔE/E = m2/(m1+m2) (resting mass on top). 3 kg on 2 kg: 40 %. Light on very heavy: nearly all converted; heavy on light: little. Arrow 0.05 kg 60 m/s in 2.95 kg -> 1 m/s.
+- Frontal: signs! 3 kg·4 + 1 kg·(−6)=6 -> 1.5 m/s. Both stand still if total momentum 0 (5·2=2·v -> 5 m/s). Mistake: forgetting the minus -> v^N too big. In ΔE v1−v2 also with sign: driving towards each other -> speeds add (2 kg 5, 3 kg −5: v^N=−1, ΔE=½·(6/5)·10²=60 J).

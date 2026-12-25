@@ -31,3 +31,8 @@
 - D5 review B08-3 (small, content): "Eine Drohne sinkt mit dem Tempo 10 m/s, waagrecht fliegt sie 6 m/s. Wie gross ist v_y?" expects −8; "sinkt mit 10 m/s" reads like v_y=−10. Should say total speed 10.
 - D5 B29-1 (small, repetition): "Welche Gleichung ist eine DGL 2. Ordnung?" and "Diese Kontrolle heisst Probe" come 3-4 times unchanged in 45 minutes. Same remark as D1/D3/D4.
 - D5 B29-1 exercise "find the wrong line" (medium): 3 of 3 tasks have the same mistake (inner derivative forgotten, always line 2), and none tests the block itself (inserting into the DGL). Same pattern as D3 B08-1.
+- D5 B07-1 exercise "proof" (small-medium): again 3 of 3 the same derivation (v1−v2=u2−u1), like D4 B08-2; the third time is just clicking.
+- D5 B07-1 -> 07-2 (small, naming): speed after the collision is u1,u2 in 07-1, v^N in 07-2, then again "schreib kurz u"; v^N looks like a power.
+- D5 "worked example" exercise, 35-1 (praise + small): Study -> Fill the gaps -> Solve yourself is a good idea; but in "Study" merely reading gives "100 % Brilliant! 1 of 1 right", though nothing was answered. "3 days since you last practised it" fits.
+- D5 (praise): block 07-1 has good variety (energy, signs, backwards), and the check v1+u1=v2+u2 makes every result testable. Curve exercise 40-1 gives new numbers each time.
+- D5 (small): when the day is over, Lumen shows "Everything for today is done" but moves straight on to the next scene; no page that ends the day (unlike D3).

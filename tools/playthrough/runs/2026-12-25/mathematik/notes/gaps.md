@@ -13,3 +13,5 @@
 - D3 B65-3 (Komponenten, Ortsvektor) comes BEFORE the block "Vektor, Vektoraddition und Multiplikation mit Skalar" (proposed next). Scene 8 already uses a+b and 3a. (b) small, explained enough there.
 - D4 B96-1: "statistische Einheiten", "Merkmalsträger", "statistische Masse", H_n(a) appear only in the summary at the end, never in a scene. (a) small.
 - D5 B101-1 "Remember" page: A ∪ Ā = Ω, A ∩ Ā = ∅ and |Ω| used without explaining ∪, ∩, | | (scene says it only in words). (a/b, to check) small, readable from the words of scene 9.
+- D6 B101-2 scenes 9/10: Fakultät and Binomialkoeffizient introduced in two short scenes inside a probability block, before any combinatorics block. (b, to check) small, explained with the Lotto example; practice 9 needs 4! before "!" is named.
+- D6 B101-1 "Explain it" asks for "Potenzmenge 2^Ω"; the story only said 2^n Ereignisse, I had no note of the word. (a) small (same pattern as D3 "Parabel n-ter Ordnung").

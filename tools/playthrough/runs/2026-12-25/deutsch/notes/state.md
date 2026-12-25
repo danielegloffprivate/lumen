@@ -1,6 +1,6 @@
 # state
-Day 4 (31.12.) finished, slept. 15 of 46 blocks complete, 0 exams failed.
-Done: 01-1 02-1 05-1 03-1 03-2 03-3 08-1 04-1 14-1 15-1 19-2 19-1 20-2 20-1 24-1. In work: 24-2 Der Aufbau eines Dramas, story at scene 6 of 9 (day 5 goes on there).
+Day 5 (01.01.27) finished, slept. 18 of 46 blocks complete, 0 exams failed.
+Done: 01-1 02-1 05-1 03-1 03-2 03-3 08-1 04-1 14-1 15-1 19-2 19-1 20-2 20-1 24-1 24-2 06-1 07-1. In work: 09-1 Die richtige Aufsatzart, story at scene 5 of 11 (day 6 goes on there).
 RULE: knowledge only from the app's screens, complete but short; the exam checker compares with the screen log.
 Use plain ./p or my own helpers in this folder (they only join taps / hide repeated lines):
 - f <actions>: p without the buttons that are always there. f pick 3 / f answer 3 Wort / f go / f tap 2
@@ -10,3 +10,6 @@ Use plain ./p or my own helpers in this folder (they only join taps / hide repea
 Do not use the old dt helpers. "go" does not press "See result", "Done", "Continue Mega Story".
 - t "Label" ...: presses the buttons with these words (t "Begin the story", t Compare Solid). n: presses on through See result / Continue / Go on / Done / Next / Read on until a real screen comes.
 - Story rhythm: f pick N, f answer 3 Wort ; after a text answer that ends a scene add ./n . Exam: f tap 2 >/dev/null; xread; xb ...; f tap 2; t "Hand in"; n. Explain: f type 2 "..." / think 40 ; t Compare Solid ; n.
+- SHORTEST (day 5): k N (choose) / k 3 Wort (gap) = answer + press on to the next question, for story and review text questions. r N S for reviews with "Sure" (3 options S=6, 4 options S=7, true/false: f tap N, then f tap 5, n). c = press main button 2 on "Step done" and go on.
+- Explain: x 2 "text" 40 (read the question first!), then f tap 5 (Solid) / 4 / 3, ./n. Exam: xread, then ex N N ... (enters all, hands in, goes on).
+- Build a sentence: t '"tile"' '"tile"' ... '"Check"'. Sorting with bold parts: cs N (then look at data/shots/c.png).

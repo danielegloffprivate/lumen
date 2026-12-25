@@ -177,3 +177,20 @@
 - Genetischer Fehlschluss (Genese = Herkunft): These nach ihrer Herkunft statt nach dem Inhalt beurteilt («schlecht, weil vom Werbebüro»). Man muss die Sache selbst prüfen.
 - Mehrdeutige Wörter = Homonymie. Spielerfehlschluss: nur als Name gesehen, nicht erklärt.
 - 05-1: Alphabet im Duden: Buchstabe für Buchstabe; kürzeres Wort vor dem längeren mit gleichem Anfang (Bau, Bauch, Bauer, Baum); Umlaut wie einfacher Vokal (Bär = Bar). Immer nach der Grundform suchen (besser -> gut, ass -> essen).
+## 07-1 Die Erörterung: vom Stoff zum roten Faden
+- Erörterung: zeigt die Kernaspekte (= Topoi, nach der «Topik» von Aristoteles) einer Streitfrage, damit die Leser selbst urteilen können.
+- Textgebunden: Vorlage liegt bei; zuerst deren Gedanken wiedergeben, dann Stellung nehmen. Frei: nur ein Thema, keine Vorlage.
+- Linear: nur eine Richtung, steigert sich. Dialektisch: Pro-Teil und Kontra-Teil (Aufgabe «Vor- und Nachteile»).
+- 4 Schritte: 1 Stoffsammlung (inventio, z.B. mit W-Fragen), 2 Aufbau planen (dispositio: Topoi auf Einleitung, Hauptteil, Schluss verteilen; fehlt sie, fehlt der rote Faden), 3 sprachliche Gestaltung (elocutio: Wortwahl, Stil), 4 Niederschrift.
+- Einleitung: Anlass (aktuelles Ereignis, Umfrage, Zitat), dann Fragestellung. Noch keine Meinung, keine Argumente.
+- Argument = Behauptung (was ich meine) + Begründung (warum) + Beleg/Beispiel (zeigt, dass es stimmt: Statistik, Studie, Pressemeldung, Fachperson). «Viele denken so» ist nichts davon.
+- Dialektischer Hauptteil: zuerst Gegenposition = Antithese, vom stärksten zum schwächsten Argument; dann eigene Position = These, vom schwächsten zum stärksten. Das Letzte bleibt am besten im Gedächtnis. Bin ich dafür: Kontra zuerst; bin ich dagegen: Pro zuerst.
+- Schluss: Bilanz, Argumente bewerten, eigene Position, evtl. Prognose/Ausblick; kein neues Argument. Synthese = Kompromiss oder eingeschränkte These (Stimmrecht ab 16, vorerst nur in der Gemeinde); bei linearer Erörterung kann sie wegfallen.
+- 20-1 Figurenkonstellation: Beziehungen der Figuren zueinander, z.B. Helfer gegen Antagonist (Übung).
+- 02-1 Komma: bei «Ohne zu frühstücken, rannte sie los» steht es am Ende der Gruppe; bei «um» davor. Schritttempo.
+- 07-1 Übung: Aufgabe «Erläutere, was dafür spricht» = linear. Roter Faden retten: gleiche Aspekte zusammenrücken und überleiten.
+## 09-1 Die richtige Aufsatzart für jedes Thema (Szenen 1-4 von 11, Rest Tag 6)
+- Immer zuerst Aufgabe lesen (zweimal) und Aufsatzart bestimmen, dann Aufbau + Stil.
+- Informieren: Inhaltsangabe (Wesentliches eines Textes knapp zusammenfassen), Beschreibung (wie etwas aussieht oder abläuft, z.B. Veloschlauch wechseln), Bericht (einmaliges Geschehen knapp, objektiv, ohne Meinung).
+- Literatur: Interpretation (deutet Bedeutung + Wirkung eines Textes, z.B. Gedicht); Charakterisierung (beschreibt eine Figur): von aussen nach innen: Aussehen + Lebensumstände, Verhalten, Gefühle + Beziehungen; jede Aussage mit Textstelle belegen, nichts erfinden, auch nicht mit «vermutlich».
+- Argumentieren: Erörterung oder Essay. Linear: nur eine Position, Gegenseite weglassen, schwächstes -> stärkstes Argument («Begründen Sie, warum ...»). Dialektisch: Pro + Contra mit gleich vielen Argumenten, sonst unfair.

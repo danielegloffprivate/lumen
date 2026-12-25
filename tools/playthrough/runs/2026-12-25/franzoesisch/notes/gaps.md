@@ -9,3 +9,5 @@
 - D3 01-2 exam Q5 (small, a): Montesquieu's text on slavery not taught, but the question explains itself.
 - D4 10-2 "Guess the number" (small, a): rank of "vouloir" (1133) never given before; guessed 200, no effect on the result (only the follow-up question counts).
 - D4 19-2 scene 1 (small, b): Hugo's verse needs the rule that the mute e drops before a vowel; at that point only "counts before a consonant" and "not at the end" were said, the rule comes in scene 3.
+- D5 05-1 scenes 2, 8 (small, b): "épithète", "complément circonstanciel", "attribut" as options before / without being introduced; "complément circonstanciel" not explained in any scene of the story.
+- D5 05-1 exercise 1/3 (small, a): relative with "dont" never taught so far, found by elimination.

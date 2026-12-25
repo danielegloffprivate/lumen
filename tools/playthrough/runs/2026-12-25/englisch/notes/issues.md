@@ -73,3 +73,6 @@ Block ids: number in order played.
 - D5 review: two rounds directly after one another (09:37 and 09:41; 09:55 and 09:59), same heading, no word why; 7 rounds in the first hour. Tiring. Small.
 - D5 end screen "160 of 160 answers right" although one exercise task counted as not right at the first go (66 %). Small.
 - D5 GOOD: "Repair the analysis" (author -> narrator) and "Remove what Nora cannot know" are the best practice of point of view so far; repetition of B2 after 3 days came at the right moment.
+- (me) D6 B7 exercise 1: one wrong tap ("I mean" -> Order points) was a slip of mine (a tap joined blindly after a review round), not an error of knowledge or the app.
+- D6 repetition: three rounds of 5 old questions directly one after another (09:51, 09:55, 10:00), all from B10, B11 and B13, plus 3 more at 10:11, with 3 old exercises (B8, B9, B10/B7) between. Of the first 77 min of the day only the B20 exercise + exam were new work; the new block began at 10:24. All right, tiring. Medium.
+- D6 B7/B9/B8/B10 GOOD: repeat exercises as sorting cards / decision stories are more fun than the question rounds.

@@ -21,3 +21,6 @@
 - D5 B29-1 scene 12: "Bei y = t e^t brauchst du die Produktregel" – rule never taught (28-2 has none), result just given. (a) so far / (c) Mathematik. Small here (question answerable from given derivatives), medium for a real exam.
 - D5 B29-1 scene 10: k²−3k+2=(k−1)(k−2) – factorising a quadratic / quadratic formula used without explanation. (c) Mathematik. Small-medium, solved by trying numbers.
 - D5 B29-1 block exam Q16 "Ist y = t e^(−t) eine Lösung von y″+2y′+y=0?" needs the Produktregel, never taught; guessed "Ja" by likeness with the example t e^t. (a)/(c) Mathematik. Guessed.
+- D5 order (medium): B07-1 (elastischer Stoss) is the first mechanics-of-forces block: momentum conservation (Impulserhaltung) and kinetic energy ½mv² are simply used, never explained or derived; "abgeschlossenes System" not defined. (b) maybe later / (c) Physik GF. Small for the tasks (formulas given), but the reason is missing.
+- D5 B07-2 scene 2: momentum conservation is now given a reason (forces equal and opposite), one block AFTER 07-1 used it -> type (b), small. "Innere Energie", "äussere Kräfte" without definition. Small.
+- D5 B07-2 scenes 5, 8: formula ΔE=½·m1m2/(m1+m2)·(v1−v2)² and share m2/(m1+m2) are only stated (one numeric check), no derivation. (a). Small.

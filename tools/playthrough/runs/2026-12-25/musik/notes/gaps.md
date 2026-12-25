@@ -13,3 +13,5 @@
 - Day 4, block 19 scene 5: chord symbols "C7", "F7" in the picture before they are explained; the 7th on the dominant (G7) comes only in block 20 scene 4. (b, one block later) small. Same scene: option "Bordun" used 4 scenes before it is explained. small.
 - Day 4, block 19 exercise "Who or what is it?": option "Rezitativ" was never explained. (a so far) small.
 - Day 4, block 21 scene 1: "Welche Form hörst du?" with Rondo/Variation/Fuge before any is explained; the word "Kettenrondo" in the text gives it away. (b, same block) small.
+- Day 5, block 22: "Satz" (as opposed to Periode) is a goal of the block ("Motiv, Thema, Satz und Periode unterscheiden") but appears in no scene, only in the "Remember" list (2+2+4). (a) small/medium. Scene 3: "Periode"/"Fortspinnung" as options before explained (guessed from "achttaktig"). Scene 6: "homophon" and "aleatorisch" as options before explained; solved by exclusion. (b, same block) small.
+- Day 5, block 23 scene 4: option "Programmmusik" next to "absolute Musik" was never explained. (a so far) small. Criterion "Ton" (of a genre) is only listed, never explained. (a) small.

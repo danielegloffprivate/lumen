@@ -16,3 +16,6 @@
 - D4 B17: "Tagsatzung" is explained only in a practice question of sc.7 (closes the B16 line). Why the Aargau abolished the monasteries is not said (a) small. "Napoleonhandel" only a wrong option.
 - D4 B18: which cantons are the 6 Halbkantone is not listed; the exercise card "Basel-Stadt schickt genau eine Person" expects it. Solvable by "one person = half canton". (a) small.
 - D4 B17/B16: a Swiss constitution block (civics of today, B18-B19) comes before WWI etc.; Bundesstaat 1848 -> 1874 revision named only by year, content (Referendum 1874 etc.) not told: check whether a later block does.
+- D5 B20 tells the Wiener Kongress at last: closes B5/B14/B16 lines. Order wrong (b): it should stand before B16 (Strömungen) and B17 (CH 1815), which use "Ordnung von 1815", Restauration, Bundesvertrag.
+- D5 B20 sc.2: "Legitimität" had to be chosen before it was explained (taught in the feedback). Small. "Krimkrieg" sc.8 only a name so far.
+- D5 B16 "Explain Ultramontane in your own words": the word was only a wrong option before; definition appears after answering. (a until here) small, guessed.

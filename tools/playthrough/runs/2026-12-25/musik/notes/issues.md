@@ -42,3 +42,7 @@
 - Day 4, gap questions in the exams of blocks 17-20 solved by grammar/form again ("Der Akkord auf der ___ Stufe": Hauptfunktionen / Dominantseptakkord / Dominante / I.). Same as block 1. Medium.
 - Day 4, "Who or what is it?" (block 19) all three solved with 1 clue; "More clues cost nothing" contradiction again. Small.
 - Day 4, positive: this time "Done for today" came as a clear page with "Finish", at the end of a step, not in the middle of a story.
+- Day 5, block 7 question in "Questions that come back": "Welche Erklärung passt am besten zur Quelle?" but no source is shown; answerable without. Same in block 22 exam Q10 ("Welche Begründung stützt die Quelle?"). small.
+- Day 5, "Questions that come back" cut into the middle of the story of block 22 three times (after scenes 2, 4, 6): 30 repeated questions inside the story, 10 more just before it (09:21-10:17), many already asked several times. The thread of the story is lost.
+- Day 5, block 22 exam Q12 (gap "Hugo ___", options Periode/Variation/Thema/Riemann) and Q3: solved by form alone, as in blocks 17-20. Q4 "Form A–A–B–A, wobei A ein Stollen ist" while the block also teaches A-A-B-A as jazz chorus; clear only through the word Stollen. small.
+- (TOOL) Day 5, listening task of block 4 (two notes back and forth): lit keys showed the answer (e-f), so solved by eye, not by ear.

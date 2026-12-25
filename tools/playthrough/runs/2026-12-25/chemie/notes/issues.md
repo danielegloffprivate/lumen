@@ -18,3 +18,11 @@
 - D4, 08-1 practice (scene 3): "In jeder Periode wiederholen sich ähnliche Eigenschaften" fine. Alkalimetalle asked 4 times word for word in one story. small.
 - D4: again 201 of 201 right; 08-1/08-2/08-3 overlap strongly (Abschirmung, EN trend, neue Schale, IE max. at Edelgas each taught twice or three times). small.
 - D4, 08-3 "Fill the gap" in the exam: options "Elektronenvolt $eV$", "Einheit" for a verb gap ("Innere Elektronen ___ die Kernladung ab"): guessable by grammar, same as D1/D3. small.
+- D5, 15-3: the text says "Dem Natrium sein Elektron zu entreissen, kostet Energie" - reads colloquial. small.
+- D5, 15-1: "Ein Metallatom wird zum positiven Ion, weil es ? abgibt" asked 4x and "Strontium 38 Elektronen" 3x word for word in one story; 15-3 "Aussenelektron" 3x, "Helium" 3x, "Oktett" 3x. Same complaint as D1/D3/D4: from the second time on answered from memory. small/medium.
+- D5, 15-1/15-2 exams: the trainer tasks after the exam (3 in a row) are the same task types with the same easy numbers as in the exam (15-1: "Nichtmetall HG 7" and "Metall HG 3" word for word) - adds nothing. small.
+- D5, 15-1 trainer and exam number fields: Q asks "Ein Metall steht in der Hauptgruppe 3" (Arabic) while the lesson uses III. small.
+- D5, 15-2 exam Q19 and trainer: "2 Metall-Ion(en) auf 1 Oxid-Ion(en)" - clumsy template text. small.
+- D5, 15-1 / 15-2 exams "Fill the gap": again options that do not fit the sentence ("Ladung z und Hauptgruppennummer n_HG", "kgV" for "ist null"). small.
+- D5: "Everything for today is done" came in the middle of scene work (16-1 after scene 2), fine; day 4 h 21 min. No fault.
+- (own slip, tool heading) D6 09:11: in "What do you still know?" (question 1 of 5) I tapped "Skip this round" by a wrong number; the round of 5 older questions was skipped, the "Undo" toast was gone about 1 min later. NOT a fault of Lumen: the 5 questions were not answered.

@@ -25,3 +25,4 @@
 - Day 4, B15: "Ein Molekül aus Base, Zucker und Phosphat nennt man ?" 5x in 20 min. (see repetition, minor)
 - Day 4, B17 scene 4: text says "Die ATP-Synthase arbeitet wie eine Turbine", drawing hides the enzyme behind "?" and then asks "Welches Enzym bildet dabei ATP?" - gives itself away. Minor.
 - Day 4, B17 scenes 1-2: "Phosphorylierung ist endotherm" (see B15 exotherm/exergon). Medium with B15.
+- Day 4, B18 exam Q7: "laut Tabelle" - no table shown in the exam, the numbers must be remembered from scene 6. Minor.

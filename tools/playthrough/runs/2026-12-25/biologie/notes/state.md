@@ -11,5 +11,6 @@ Punnett exercise ("genes"): marked cell, press allele/child button; button order
 Clue exercise: `tap 2` = next clue; answer only when sure.
 Exam, best way (day 3): enter exam, `./skim` = shows all questions (stops at the last); decide; `./p think 90`; `./back a15 a14 ... a1` = my answers from the LAST question to the first; check the printout; `./p tap 2` overview, `./p tap 2` hand in. (./x N = answer one question and go on.)
 Explain task: `./l type 2 "text" / tap 4`, then `tap 5` Solid / `tap 3`. Mega page: `./l tap 2 / go`.
+Reviews (mega page, no story): MC = `./l tap N / tap 7 / go` (4 options; Sure = 7; with 3 options Sure = 6); word = `./l answer 2 WORD`; at the end `tap 6|5|3` Done, `./l tap 2 / go`. After a story is finished never chain two `./l tap 2 / go` without reading. Stories: `./l pick N`, `./l answer 3 WORD`.
 ## Where
-Day 3 done (sleep after it -> 31.12. morning). B1-B14 complete = 14 of 133. Next: day 4, `p look`, continue B15 ATP (scene 2 of 8).
+Day 4 done (sleep after it -> 1.1. morning). B1-B18 complete = 18 of 133. Next: day 5, `p look`, continue B19 Die Mitose Schritt für Schritt (scene 4 of 8, question "Welche Phase spielt gerade?").

@@ -17,3 +17,4 @@
 - D4 b17: "Edelgas", "Ozon", "UV-Strahlung" used without explanation (what ozone is). (c) Chemie. small.
 - D5 b18 exam Q5: "mäandrierende Polarfront": word never explained (story says "Schlingen"). (a) very small. sc6-9: "subpolare Tiefdruckrinne" only as wrong option. very small.
 - D5 b18 sc5: "relative Feuchte" used without a definition first (only what makes it sink). (b?) small.
+- D5 b19 sc3: options "Glocke", "Pyramide", "Urne" before the forms are explained (sc4); shape names had to be guessed from the text. (b) small.

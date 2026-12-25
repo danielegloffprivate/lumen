@@ -35,3 +35,7 @@
 - D4 B19 sc.7: the scene and the feedback say "ziviler Ersatzdienst", the gap wants "Zivildienst", a word not shown before (typed it by joining the words: accepted; not tried whether "zivilen Ersatzdienst" is accepted). Small-medium.
 - D4 B19 sc.8 task asks for "Grundschulunterricht" for the gap "Der ? ist ... ein Recht und eine Pflicht": a learner may well write "Schulbesuch" (word of the scene question above); not tried. Small.
 - D5 (own mistake, not Lumen): in the return round 'Kolonien' one wrong tap (London verspricht, nie mehr Zölle zu erheben) came from joining two taps without reading; does not count as a learner error.
+- D5 B20: the cloze "Gleichgewicht der Mächte" 3x word for word in 25 min (sc.1, end of sc.2, end of sc.6), "Metternich Forderung" 3x, "Dynastien" 3x; same pattern as D4 B16/B18 (word-for-word repeats). Small.
+- D5 B20 exam Q4: gap "Die Wiener Schlussakte umfasste ___ Artikel" options: Heilige Allianz / Karlsbader / 121 / Wiener Schlussakte: only one is a number, no knowledge needed (same as D1 B3, D2 B8 gap options); Q11 has "Juni" as option. B19 exam Q3/Q8 likewise. Small-medium.
+- D5 B20 exam Q2/Q3: options "Rheinschifffahrtskommission", "Rangordnung der Diplomaten" never taught, only wrong options. Small.
+- D5 B20 exercise "improve the text": right version "Diese setzten sich später durch, etwa 1848" - scene 9 only says the Märzrevolution broke out in 1848, not that it succeeded; doubt about "setzten sich durch". Small.
