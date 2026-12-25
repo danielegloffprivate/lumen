@@ -9,7 +9,7 @@ import { need } from '../../tests/browser.mjs';
 import { serve } from '../../tests/server.mjs';
 process.env.TZ = 'Europe/Zurich';
 
-const dir = path.resolve(process.argv[2] || 'playthrough-data'), PORT = +(process.env.PLAY_PORT || 5190), APP_PORT = 5191;
+const dir = path.resolve(process.argv[2] || 'playthrough-data'), PORT = +(process.env.PLAY_PORT || 5190), APP_PORT = PORT + 100, SUBJECT = process.env.PLAY_SUBJECT || '';
 fs.mkdirSync(path.join(dir, 'shots'), { recursive: true });
 const clockFile = path.join(dir, 'clock.json');
 let now = fs.existsSync(clockFile) ? JSON.parse(fs.readFileSync(clockFile)).now : new Date(process.env.PLAY_START || '2026-12-28T09:00:00').getTime();
@@ -186,3 +186,24 @@ http.createServer((req, res) => {
   });
 }).listen(PORT, '127.0.0.1', () => console.log(`Ready. Device: ${dir}`));
 await page.goto(`${site.url}/`);
+
+// One subject only (PLAY_SUBJECT = its option id, e.g. chemie): the setup is filled in and just this subject gets its lessons, so the
+// Mega Story consists of it alone. The exam is as far away as about four hours a day need, repetition included.
+if (SUBJECT) {
+  await settle();
+  const minutes = Object.values(JSON.parse(fs.readFileSync(new URL(`../../lumen/js/data/course/${SUBJECT}.json`, import.meta.url))).lz).reduce((n, x) => n + (x.minutes || 0), 0);
+  const day = new Date(now + (10 + Math.ceil(((minutes * 1.4) / 240) * (7 / 6))) * 864e5).toISOString().slice(0, 10);
+  const made = await page.evaluate(async ([option, date]) => {
+    const [store, model, packs, { DEFAULT_CONFIG }] = await Promise.all(['core/store.js', 'matura/model.js', 'matura/readymade.js', 'data/matura.js'].map((f) => import(`/js/${f}`)));
+    if ((await store.getMatura())?.configured) return false;
+    await store.setMatura({
+      ...structuredClone(DEFAULT_CONFIG), configured: true, dates: { part1: date, part2: date }, levels: { sprache3: 'erweitert' },
+      choices: { ...DEFAULT_CONFIG.choices, kunst: 'musik', landessprache: 'franzoesisch', sprache3: 'englisch', schwerpunkt: 'sf-physik-am', ergaenzung: 'ef-pp' },
+    });
+    const { subjects } = await model.loadMatura();
+    await store.setAiMaster(subjects.find((s) => s.optionId === option).slot, true);
+    await packs.ensureAllReady();
+    return true;
+  }, [SUBJECT, day]);
+  if (made) { await page.reload(); await settle(); console.log(`Set up for ${SUBJECT}, exam on ${day}`); }
+}
