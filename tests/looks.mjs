@@ -70,6 +70,8 @@ async function check(page, id) {
   for (const path of SCREENS) {
     const where = (w) => `${id} #${path} ${w}`;
     await page.setViewportSize({ width: 390, height: 844 });
+    // A new exam for each look: one that is half done goes on where the last look left it, in the end behind all typed questions.
+    if (path.startsWith('/exam/')) await page.evaluate(async (key) => (await import('/js/core/drafts.js')).clearDraft(key), path.slice(1).replaceAll('/', ':'));
     await page.goto(`${site.url}/?${id}#${path}`);
     await checkScreen(page, where(''), { few: 10 });
     if (path.startsWith('/exam/')) await pressOn(page, () => document.querySelectorAll('#app .option').length > 1, { most: 10 });
