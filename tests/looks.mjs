@@ -75,7 +75,12 @@ async function check(page, id) {
     if (path.startsWith('/exam/')) await pressOn(page, () => document.querySelectorAll('#app .option').length > 1, { most: 10 });
     for (const text of await page.evaluate(pale)) problem(where('pale text'), text);
     if (path === `/exam/lb/${typed}`) { // on to the first question with a field to type in: it stands on a card
-      for (let k = 0; k < 25 && !await page.locator('.exam-ask .card').count(); k++) { await page.locator('.exam-next, #app .btn-row .btn:last-child').last().click(); await page.waitForTimeout(60); }
+      const at = () => document.querySelector('.exam-count')?.innerText || '';
+      for (let k = 0; k < 25 && !await page.locator('.exam-ask .card').count(); k++) {
+        const before = await page.evaluate(at);
+        await page.locator('.exam-next, #app .btn-row .btn:last-child').last().click();
+        await page.waitForFunction((b) => document.querySelector('.exam-count')?.innerText !== b, before, { timeout: 5000 }); // a slow machine must not skip one
+      }
       if (!await page.locator('.exam-ask .card').count()) problem(where(''), 'no question with a field found');
       for (const text of await page.evaluate(pale)) problem(where('pale text, typed answer'), text);
     }
