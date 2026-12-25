@@ -8,7 +8,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#152527">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default"><!-- not black-translucent: iOS 26 and later blur everything under it. An iPhone reads this when the icon is added. -->
   <title>Lumen</title>
   <meta name="description" content="Study for the Swiss Matura as one long story: a new episode every day, built from your own material.">
   <meta property="og:type" content="website">
@@ -51,6 +51,7 @@
   <!-- <preload> filled in by tools/stamp_sw.py when the app is published --><!-- </preload> -->
 </head>
 <body>
+  <div id="clock-ground" aria-hidden="true"></div><!-- its colour is what iOS puts behind the clock; css/app.css -->
   <main id="app">
     <div class="boot" role="status" aria-label="Lumen is starting"><i class="t"></i><i class="b"></i><i class="b"></i><p id="boot-note"></p></div>
   </main>

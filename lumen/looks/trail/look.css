@@ -45,7 +45,7 @@ html[data-look="trail"] .btn-main b { font-size: 1.3rem; font-weight: 800; lette
 /* ==== Home ==== */
 html[data-look="trail"] .home { min-height: 0; max-width: none; }
 html[data-look="trail"] .tr-home { position: relative; display: flex; flex-direction: column; min-height: calc(100svh - var(--safe-t) - var(--s3)); }
-@media (display-mode: standalone) and (orientation: portrait) { html[data-look="trail"] .tr-home { min-height: calc(100lvh - var(--safe-t) - var(--s3)); } }
+@media (display-mode: standalone) and (orientation: portrait) { html[data-look="trail"] .tr-home { min-height: calc(var(--screen, 100lvh) - var(--safe-t) - var(--s3)); } }
 html[data-look="trail"] .tr-home > :not(.tr-map) { position: relative; width: 100%; max-width: 460px; margin-inline: auto; }
 html[data-look="trail"] .tr-map { position: absolute; top: calc(-1 * var(--safe-t) - var(--s3)); left: calc(-1 * var(--side-l)); right: calc(-1 * var(--side-r)); height: 100lvh; pointer-events: none; background: url("map.webp") top center / cover no-repeat; }
 html[data-look="trail"] .tr-route { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke-linejoin: round; stroke-linecap: round; }

@@ -6,7 +6,7 @@ import { journeyData, liveJourneyData, journeySummary, currentJourney, loadForei
 
 const KEPT = STORES.filter((s) => s !== 'tombstones');
 const JOURNEY_STORES = ['progress', 'activity'];
-const kvInBackup = (key) => !!kvKind(key).backup;
+const kvInBackup = (key) => !!(kvKind(key).backup || kvKind(key).move);
 // Ready-made packs are rebuilt from the app's own files; your progress on them is in 'progress'.
 const wanted = (store, key) => key != null && (store !== 'kv' || kvInBackup(key)) && !((store === 'topics' || store === 'blocks') && isReadyMade(key));
 
@@ -91,11 +91,13 @@ export async function restore(data, { journey = 'merge' } = {}) {
   const young = isYoung(await liveJourneyData()), epoch = (await currentJourney()).epoch || 0;
   const apart = journey !== 'merge'; // the progress is handled as a whole, see the end
   const inJourney = (store, row) => JOURNEY_STORES.includes(store) || (store === 'kv' && (kvKind(row.key).journey || row.key === 'journey'));
+  const moving = (store, row) => store === 'kv' && !!kvKind(row.key).move; // half-finished work: only for a new device
   let broken = 0;
   const todo = [];
   for (const store of KEPT) {
     for (let row of rowsOf(data, store)) {
       if (apart && inJourney(store, row)) continue;
+      if (moving(store, row) && (apart || !young)) continue;
       if (apart && store === 'trials') row = { ...row, attempts: [] };
       if (BLOB_STORES.includes(store)) {
         const { blobData, blob, ...rest } = row; // (old backups stored figures as {}: useless)
@@ -108,6 +110,7 @@ export async function restore(data, { journey = 'merge' } = {}) {
   /** One record of the backup together with the one that is here. */
   const combine = (store, local, row) => {
     if (!local) return row;
+    if (moving(store, row)) return row.at < local.at ? local : row;
     // "Delete my progress" marks everything as a new journey (epoch); here it is wanted back.
     const incoming = { ...row, epoch: local.epoch, _mtime: journey === 'keep' ? 0 : row._mtime || 0 };
     return young || journey === 'backup' ? mergeFirst(store, local, incoming) : mergeRecord(store, local, incoming);
