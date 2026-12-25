@@ -52,3 +52,51 @@
 - Add component by component = Pfeilkette. Ground speed = air speed + wind. Gegenvektor −v: all signs change, sum = zero vector. Difference = nachher minus vorher; arrow from tip v1 to tip v2. Mean acceleration a=Δv/Δt (m/s²), points in direction of the change, not of flight.
 - |sum| <= sum of Beträge (only equal in same direction); between |F1−F2| and F1+F2; right angle: Pythagoras (30,40->50).
 - Resultierende of slanted forces: 1 decompose (cos, sin), 2 add components, 3 Betrag. 40 N right + 20 N at 60° -> (50|17.3) -> 52.9 N.
+
+## 08-4 Geradlinige Bewegung (gleichförmig, gleichmässig beschleunigt)
+- s(t) = place at time t from a zero point (m); s0 = start place, v0 = start speed (rest: 0). Δ = nachher − vorher. km/h : 3.6 = m/s.
+- Gleichförmig (v const): s=s0+v t. (Train s0=50, 20 m/s, 5 s -> 150 m.)
+- v=Δs/Δt=ṡ = slope in s-t diagram (steeper = faster). a=Δv/Δt=v̇=s̈ = slope in v-t diagram, m/s² = m/s more per second. Dot = change per time at this moment (Ableitung nach der Zeit). a against v -> slower.
+- a const: v=v0+a t; s=s0+v0 t+½ a t². Way = area under v-t line (rectangle v0 t + triangle ½ a t²) = mean speed (v0+v)/2 times t.
+- Bremsen: a<0, stop at t=v0/|a|; 20 m/s, −5 -> 4 s, 40 m.
+- Freier Fall, y up: y=y0+v0y t − g/2 t², vy=v0y − g t, g≈9.81 down, same for all bodies without air resistance. From rest height h: t=sqrt(2h/g). 5 m: 1.01 s, 9.9 m/s; 100 m: 4.52 s, 44.3 m/s.
+- Area below the t axis (driving back) counts negative: place = plus areas − minus areas; driven distance adds both (18−8=10 m from start, driven 26 m). Falling s-t line: v negative. s0 backwards: v from two points, then s − v t.
+- Stop: v(t)=0. Bremsweg s=v0²/(2|a|); double speed -> 4x. Reaktionsweg = v·t_reaction (double speed -> 2x). Anhalteweg = both (72 km/h, 8 m/s², 1 s: 20+25=45 m).
+- Without time: v²=v0²+2 a s (t=(v−v0)/a put into s). From rest v=sqrt(2as), t=sqrt(2s/a); double way -> speed ×√2.
+- Free fall from rest: v = g t at the bottom; 4x height -> 2x time. Mass plays no role; only air slows a feather (in a tube without air same time).
+- Thrown up: top at t=v0y/g (vy=0), back at start after twice that. Acceleration at the top is still −g, only the speed is 0. Sign of vy: + rising, − falling. Example y0=2, 12 m/s, 2 s: 6.38 m, vy=−7.62.
+- Uniform: s-t line straight, v-t line horizontal. Accelerated: v-t straight with slope a, s-t = Parabel; from rest: double time -> 4x way.
+- Ableiten (recipe): t² -> 2t, t -> 1, lone number falls away. s=3t²+4 -> v=6t, a=6. s=20t−5t² -> v=20−10t, a=−10. Stands still where v=0. ÿ=−g: acceleration constantly −g.
+- (08-3, from explain D3) sin β = Gegenkathete : Hypotenuse in the right triangle; so Gegenkathete = v sin β. β = angle between arrow and horizontal (x-axis).
+
+## 08-1 Schiefer Wurf
+- Without gravity straight; gravity pulls ball g/2·t² below that line (g≈10: 5 m, 20 m, 80 m after 1, 2, 4 s; triple time -> 9x). Without air: Wurfparabel, open downwards.
+- v0x=v0 cosβ (Ankathete), v0y=v0 sinβ (Gegenkathete); v0=v0y/sinβ. Directions independent: x no acceleration, vx constant; y: vy=v0 sinβ − g t. Acceleration always g straight down.
+- x=v0 t cosβ; y=v0 t sinβ − g/2 t². Speed v=sqrt(vx²+vy²). vy>0 rises, <0 falls. As column vectors: v0=(8|15), g=10 -> after 1 s (8|5), place (8|10); after 2 s (8|−5).
+- Bahngleichung (t=x/(v0 cosβ) put into y): y=x tanβ − g/(2 v0² cos²β)·x² . g=0 -> straight line.
+- vy=±sqrt(v²−vx²), minus when sinking. tanβ=|vy|/|vx|, β=tan^-1 (arctan), DEG; |vy|>|vx| -> steeper than 45°.
+- Scheitel: vy=0, vx stays (ball not still, speed v0 cosβ). Steigzeit ts=v0 sinβ/g; height yS=v0² sin²β/(2g)=v0y²/(2g). Angle from height: sinβ=sqrt(2 g yS)/v0 (15 m/s, 3 m -> 0.511 -> 30.8°, sin^-1).
+- Straight up: height v0²/(2g); up time = down time, back at throwing height with same speed after 2ts. Slanted: path symmetric to Scheitel, Scheitel at half the range (same landing height).
+- Flugzeit (flat ground, y=0): t=2 v0 sinβ/g. Wurfweite R=v0²/g·sin(2β) (since 2 sinβ cosβ = sin2β, Formelsammlung). 3x speed -> 9x range. Max at 45° (only without start height; thrown from higher: best angle smaller). β and 90°−β give same R; the steep one is higher and longer in the air.
+- Hit a target: sin(2β)=gR/v0², sin^-1, halve (!), second angle 90°−β. sin>1 -> too far. Minimum speed v0=sqrt(gR). 30 m, 20 m/s -> 23.7° / 66.3°.
+- Wall halfway: compare Scheitel height with wall; elsewhere: put its distance as x into the Bahngleichung.
+- Waagrechter Wurf (β=0): x=v0 t, y=−g/2 t², vy=−g t; fall time t=sqrt(2h/g) depends only on h (same as dropped ball). Backwards: h=½ g t², v0=x/t (3 s, 24 m, g=10 -> 45 m, 8 m/s).
+- (46-1, explain D3) Index r_i: numbers the rests r1, r2, r3...; r_{i+1} is the rest right after r_i, r_{i-1} the one before.
+
+## 08-2 Gleichförmige Kreisbewegung (scenes 1-6 of 14, rest on day 4)
+- Constant speed (Betrag) but direction of v changes all the time -> v is a vector -> beschleunigt. Straight + constant speed is the only not accelerated case.
+- Umlaufzeit T = time for one round. v=2πr/T, r=vT/(2π), T=2πr/v. Drehzahl n=1/T (rounds per second, s^-1), T=1/n, v=2πrn. Per minute: divide by 60 first. km and h give km/h. Same T, double v -> double r. (r=4 m, T=4 s: 6.28 m/s.)
+- Winkelgeschwindigkeit ω=v/r=2πn=2π/T (s^-1), T=2π/ω, v=ωr. Full round = angle 2π in Bogenmass. ω counts angle, not rounds.
+- v is tangential (perpendicular to the radius, in driving direction); acceleration points to the centre (Mittelpunkt), 90° to v -> only direction changes, not speed. String breaks -> ball flies off tangentially.
+(08-2 continued, scenes 7-14, day 4)
+- Zentripetalbeschleunigung a = v²/r = ω² r = v ω (swap with v=ωr), towards Mittelpunkt (Drehzentrum). F = m a -> Zentripetalkraft F = m v²/r = m ω² r = 4π² m r/T². Force only changes direction. 50 kg, π/2 s^-1, 4 m -> 493.5 N. T half -> F 4x.
+- f in Hz = rounds per second (same as n): a=(2πf)² r. Rounds/min : 60. Radius = half diameter! 1200/min, 50 cm -> 3948 m/s² = 402 g (divide by 9.81).
+- Same ω (carousel): a proportional to r, outside stronger. Same v (road): a ~ 1/r, tight curves need more; v 3x -> a 9x. Mass changes only the force, not a.
+- Max speed v=sqrt(a r) (5 m/s², 20 m -> 10 m/s). Radius r = m v²/F. km/h : 3.6 first. 1500 kg, 72 km/h, 60 m -> 10000 N.
+- Place (centre = origin, start (r|0), anticlockwise): x=r cos(ωt), y=r sin(ωt), angle φ=ωt=2πt/T in Bogenmass (calculator to RAD). π = half round = 180°, 2π/3 = 120°, π/3 = 60°. After quarter round x negative. r=2, T=6: 1 s -> (1|1.73); 2 s -> (−1|1.73).
+
+## 28-2 Ableitungen bilden: Steigung, Änderungsrate, Regeln
+- f'(x0) = slope of the Tangente in the point (x0|f(x0)) = momentary rate of change (Tachoanzeige; not the average). Push second point closer: Sekante becomes Tangente.
+- Differenzenquotient (f(x+h)−f(x))/h = Sekantensteigung. h-Methode for x²: ((x+h)²−x²)/h = (2xh+h²)/h = 2x+h -> h→0 -> 2x. First cancel h, then let h→0 (else 0/0). For 3x²: 6x+3h -> 6x.
+- Potenzregel (x^n)' = n x^(n−1); factor stays, constant falls away, (2x)'=2. (4x³−2x+9)'=12x²−2. Slope 0: solve f'(x)=0 (x³−12x -> x=±2).
+- Tangente y=mx+b: point (x0|f(x0)), m=f'(x0), b=f(x0)−f'(x0)·x0 (where it cuts the y-axis). x²+2x at 1 -> y=4x−1. x³ at 2 -> b=−16.

@@ -66,3 +66,43 @@
 - Gleiche Hauptgruppe = gleich viele Valenzelektronen = ähnliche Reaktionen (Li, Na, K; F und Cl). Reaktionen laufen über die äusserste Schale.
 - Ausnahme Helium: HG VIII, aber nur 2 Valenzelektronen, Schale voll.
 - HCl: Chlor benutzt nur ein Elektron für die Bindung, sechs bleiben bei ihm.
+## 07-1 Atommasse, u (D3)
+- Atommasse = Masse eines einzelnen Atoms. 1 u = 1/12 der Masse eines C-12-Atoms (C-12 genau 12 u). H-1 = 1,008 u (nicht der Bezug). Relative Atommasse A_r = nur Zahlenwert in u, ohne Einheit (früher Atomgewicht).
+- u -> kg: mal 1,66054·10^-27 kg (C-12: 1,99·10^-26 kg; 56 u = 92,99·10^-27 kg).
+- Molekülmasse: Atommassen aller Atome zusammenzählen: H2O 2·1+16 = 18 u, CO2 12+2·16 = 44 u.
+- Massenspektrometer: sortiert Isotope nach Masse, zeigt Häufigkeit. Mittlere Atommasse = Summe (Isotopenmasse · Anteil): Cu 62,93·0,6915 + 64,93·0,3085 = 63,55 u. Liegt näher beim häufigeren.
+- Gleichung ausgleichen: kein Atom geht verloren, links und rechts von jeder Sorte gleich viele; Zahlen VOR die Formeln. 2 Na + Cl2 -> 2 NaCl; H2 + Cl2 -> 2 HCl; 4 Al + 3 O2 -> 2 Al2O3.
+- 07-1 Ausgleichen: kleine Zahl in der Formel gehört zum Stoff, nie ändern (KBr2 wäre anderer Stoff). Element, das in zwei Stoffen vorkommt, zuletzt. Kontrolle mit u: 2·23+2·35,5 = 117 = 2·58,5. Atommassen: Na 23, Cl 35,5, H 1, C 12, O 16.
+- 07-1 Warum krumm (63,55)? Isotopengemisch -> gewichteter Mittelwert. Einzelne Isotope nahe bei ganzer Zahl (Massenzahl), nicht genau: p und n nicht exakt 1 u, und Massendefekt = beim Bau des Kerns geht winziger Teil der Masse als Energie weg. 65,38(2) = letzte Ziffer um etwa 2 unsicher.
+- 07-1 Hebelregel (2 Isotope): Anteil leichtes = (schwere Masse - Mittelwert)/(schwere - leichte). Bor 10,8: (11-10,8)/1 = 20 % B-10.
+- 07-1 Fast ganze Masse im Kern; Ion hat praktisch gleiche Masse; Bindungen ändern Masse nicht messbar. Masse auch in eV/c2 (nur Wort).
+- 04-2 (explain D3): Schale = nach Bohr eine Energiestufe, gedeutet als Bereich in festem Abstand vom Kern. Angeregter Zustand = nach Energieaufnahme besetzt ein Elektron eine höhere Energiestufe.
+- 07-1 Übung: Elektronen eines C-Atoms: 6·0,0005 u = 0,003 u, nur ca. 0,03 % -> für Massenzahl weglassen. Gold A_r 197, Z 79. Relative Molekülmasse hat keine Einheit (reine Zahl).
+## 07-2 Metalle und Nichtmetalle (D3)
+- Treppenlinie im PSE von Bor bis Astat: links/unterhalb Metalle (ca. 80 %; alle Nebengruppenelemente: Fe, Cu, Zn), oben rechts Nichtmetalle + Ausnahme Wasserstoff oben links. Metallcharakter nimmt nach unten und nach links zu (Cs stärker als Li). Metalle bilden mit Nichtmetallen meist Kationen und Salze.
+- Aggregatzustand/Härte entscheidet nicht. Bei 20 °C nur 2 Elemente flüssig: Quecksilber (Metall, Smp. -38,83) und Brom (einziges flüssiges Nichtmetall, braun, Halogen). Natrium weich, mit Messer schneidbar. Smp. °C: Na 98, Sn 232, Al 660, Cu 1085.
+- Metall: positive Atomrümpfe im Gitter, umgeben von frei beweglichen Elektronen = Elektronengas -> leitet Strom und Wärme, glänzt. Nur mit vielen Atomen; einzelnes Atom nicht. Leitungen: Cu, Al; Ag leitet besser, zu teuer.
+- Biegbar/walzbar: Schichten der Atomrümpfe gleiten aneinander vorbei, Elektronengas hält zusammen.
+- Legierung = Gemisch von Metallen (Bronze Cu+Sn), kein Element; oft härter als reine Metalle.
+- Halogene: F, Cl, Br, I, alle Nichtmetalle. Bester Test Metall/Nichtmetall: Leitfähigkeit.
+- 07-2 Nichtmetalle: H, C, N, O, P, S, Se, Halogene, Edelgase. Bei Raumtemp. fest: C, P, S, Se, I; gasförmig: H, N, O, F, Cl, Edelgase; flüssig: Br. Zweiatomig: H2, N2, O2, Halogene (Cl2 ...). Edelgase einzelne Atome (Ar).
+- 07-2 Metallatome: wenige Valenzelektronen, niedrige Ionisierungsenergie -> geben leicht ab -> Kation (positiv geladen). Nichtmetalle nehmen gern auf. Metall + Nichtmetall -> Salz (Na+Cl -> Kochsalz; Ca gibt an F ab -> Calciumfluorid; K+Br).
+- 07-2 Modifikationen = verschiedene Formen desselben Elements, Atome gleich, anders verbunden. Graphit (Schichten, weich, färbt ab, leitet gut), Diamant (Raumgitter, extrem hart, leitet schlecht): beide C, Nichtmetall. Leitfähigkeit allein reicht nicht.
+- 07-2 Halbmetalle = Grenzfälle: B, Si, Ge, As, Sb (auch Zinn hat beide Formen, zählt meist zu Metallen). Grenze fliessend. Si leitet ein wenig, Computerchips.
+- 04-1 (explain D3): Proton Masse genauer ca. 1,0073 u.
+## 09-1 Atome in Lewis-Schreibweise (D4)
+- Lewis (1916): nur Valenzelektronen als Punkte; Symbol = Kern + innere Elektronen. Punktzahl = Hauptgruppennummer (B 3, C/Si 4, N/P 5, O/S/Se 6, F/Cl 7, K 1, Al 3).
+- Verteilen: zuerst je 1 Punkt auf die vier Seiten, ab dem 5. Elektron Paare bilden. O/S: 2 Paare + 2 Einzelelektronen; N/P: 1 Paar + 3; F/Cl: 3 Paare + 1; Ne/Ar/Kr: 4 Paare, keine Bindung.
+- Bindungen = Zahl der Einzelelektronen: C 4, N 3, O 2 (zweibindig), Halogene 1 (einbindig). Rückwärts: Paare·2 + Einzelne = Hauptgruppe; die Periode sagt erst, welches Element.
+- Oktettregel: Atome streben 8 Aussenelektronen (Oktett) an. F2: zwei Einzelelektronen bilden gemeinsames Paar, beide haben Oktett.
+- Freies Elektronenpaar = gehört nur einem Atom, bindet nicht. Bindendes Elektronenpaar = aus je einem Einzelelektron von zwei Atomen.
+## 08-3 Elektronegativität, Ionisierungsenergie, Elektronenaffinität (D4)
+- Ionisierungsenergie (IE) = Energie, die man BRAUCHT, um einem einzelnen Atom (Gasphase) ein Elektron zu entreissen -> Kation (positives Ion). 2. IE > 1. IE (Ion hält Rest fester); grosser Sprung, sobald volle innere Schale dran ist (Mg: zwischen 2. und 3.; 6,19,28,120 eV -> 3 Valenzelektronen).
+- Umrechnen: 1 eV pro Atom = 96,485 kJ/mol. Na 5,14 eV = 496 kJ/mol; Cl 3,61 eV = 348; F 3,40 eV = 328.
+- Elektronenaffinität = Energie, die FREI wird, wenn ein Atom ein Elektron aufnimmt (Cl -> Cl-). Cl 3,61 eV > F 3,40 eV, trotzdem F höhere EN.
+- Elektronengleichungen: Abgabe: Elektronen rechts (Mg -> Mg2+ + 2 e-; Ca -> Ca2+ + 2 e-); Aufnahme: links (Br2 + 2 e- -> 2 Br-). Atome und Ladungen links = rechts. Abgegebene = aufgenommene Elektronen: kleinstes gemeinsames Vielfaches (2 Al + 3 Br2 -> 2 AlBr3; Al 3 e-, O2 4 e- -> 12: 4 Al + 3 O2).
+- Elektronegativität (EN) = Vergleichszahl ohne Einheit (Pauling-Skala): wie stark ein Atom IN EINER BINDUNG das gemeinsame Elektronenpaar anzieht. F 3,98 (höchste, ca. 4,0), O 3,44, Cl 3,16, N 3,04, C 2,55, H 2,2, Li 0,98, Na 0,93, Cs 0,79.
+- Delta EN = grösser - kleiner: C-H 0,35; O-H 1,24; H-Cl 0,96; H-F 1,78; C-F 1,43; H-N 0,84. Gleiche Atome: 0, unpolar (H2). Verschiedene: mehr oder weniger polar.
+- Trend: EN steigt nach rechts, sinkt nach unten; Metalle tief, Nichtmetalle hoch. Edelgase meist kein Wert (kaum Bindungen). IE gleiches Muster: in jeder Periode Alkalimetall am kleinsten, Edelgas am grössten.
+- Erklärung mit 3 Dingen: Kernladung (viele Protonen = mehr Zug), Atomradius (klein = mehr Zug), Abschirmung (innere Elektronen schwächen die Kernanziehung auf Aussenelektronen). Cs: 55 p, aber 6 Schalen -> schwächer als Li.
+- 07-2 (explain D4): Halbmetall = Element zwischen Metallen und Nichtmetallen, mit metallischen UND nichtmetallischen Formen. Elektronenaffinität = Neigung eines Atoms, Elektronen aufzunehmen; bei Nichtmetallen sehr hoch.

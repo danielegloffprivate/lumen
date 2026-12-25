@@ -8,3 +8,6 @@
 - D2 B16-2 scenes 11–19: "Die Parabel y = a(x−u)²+v", Scheitel, shifting/stretching: fast, the word Parabel is used without introduction (quadratic functions had no block before). (b, to check). Medium-small.
 - D2 B16-2 scene 15: "Die Steigung an jeder Stelle heisst Ableitung f′(x)" – derivative named in one sentence, long before calculus. (b) solvable, but a big concept in passing.
 - D3 B55-1 scene 13: Kosinussatz with cos γ before cos was taught; the app says itself "die du im nächsten Block kennenlernst". (b) small.
+- D3 B55-2 scene 5: "Auch in der Flächenformel lässt sich umstellen. Aus A = ½ab·sin γ …" – formula used as if known, never introduced or explained before. (b, to check) Usable, but not understood. Small-medium.
+- D3 B16-2 "Explain it" asks for the term "Parabel n-ter Ordnung", which I had not noted from the story (appeared at most in passing). (a) small.
+- D3 B65-3 (Komponenten, Ortsvektor) comes BEFORE the block "Vektor, Vektoraddition und Multiplikation mit Skalar" (proposed next). Scene 8 already uses a+b and 3a. (b) small, explained enough there.

@@ -69,3 +69,65 @@
 - Hauptteil: vom Allgemeinen zum Besonderen, erst Begriffe, dann Details/Zahlen. Überleitungen («Ein weiterer wichtiger Punkt ist»).
 - Folien: nur Bilder, die etwas erklären; Grafik aktiv deuten.
 - Schluss: Hauptpunkte zusammenfassen, Fazit = was folgt daraus, nichts Neues, Diskussion eröffnen.
+## 15-1 Passend sprechen, respektvoll zuhören
+- Sprachebene/Register = Form mit eigenem Wortschatz + Satzbau, nicht an Region gebunden (Dialekt schon). Wahl: Verhältnis (übergeordnet?), Bekanntheit, mündlich/schriftlich, beruflich/privat. Mail an Lehrperson: «Guten Tag, Frau Meier», «Freundliche Grüsse»; «Hey», «LG» zu salopp, «untertänigst» gekünstelt.
+- Jargon: Wortschatz einer Gruppe/eines Fachs (Sepsis, Vitalparameter), für Aussenstehende oft unverständlich.
+- Aktives Zuhören: Psychologe Carl Rogers (Gesprächspsychotherapie). 3 Grundhaltungen: Empathie (sich einfühlen), Kongruenz (echt sein), Akzeptanz (annehmen, wie er ist).
+- Lyman K. Steil: WIBR = Wahrnehmung, Interpretation, Bewertung, Reaktion. Typischer Fehler: zu früh reagieren.
+- Mittel: nonverbal (nicken, Blickkontakt), verbal («Mhm», Nachfrage, kurze Zusammenfassung; am Telefon nur verbal). Gefühl spiegeln: «Das hat dich enttäuscht, oder?»
+- Respektvoll widersprechen: ausreden lassen, nachfragen, dann Bedenken äussern. Zuhören heisst nicht zustimmen.
+- Du-Botschaft wertet den anderen, greift an -> er verteidigt sich. Ich-Botschaft: eigenes Gefühl + Grund («Ich ärgere mich, wenn ..., weil ...»). «Ich finde, du bist faul» ist keine echte Ich-Botschaft.
+- 15-1 sc.4: Ratschläge, Trostfloskeln («Kopf hoch»), eigene Geschichten («Mir ging es auch so») lenken ab; eigene Meinung zurückhalten; das Gefühl hinter den Worten aussprechen («Du machst dir grosse Sorgen»).
+- 15-1 Merke: Registerpaare gesprochen-geschrieben, lässig-förmlich, grob-höflich; auch gesellschaftliche Stellung zählt; Pausen aushalten.
+- 15-1: Du-Botschaften verallgemeinern gern («total», «immer», «nur») -> Gegenwehr.
+## 19-2 Epochen im Überblick (Jahreszahlen nur Richtwerte, Epochen überschneiden sich; Reihenfolge + Leitidee merken)
+- Barock 1600-1720: Vanitas = alles Irdische ist nichtig und vergeht (Totenkopf); Dreissigjähriger Krieg (ab 1618); Sonett (streng, 14 Verse); Andreas Gryphius.
+- Aufklärung 1720-1800: Vernunft, Fortschritt, Toleranz, Kritik an Kirche und Staat; Fabel, bürgerliches Trauerspiel; Lessing.
+- Sturm und Drang 1765-1785: Gefühl, Genie, Jugendprotest gegen Vernunft; Briefroman; junger Goethe, junger Schiller.
+- Weimarer Klassik 1786-1805: Vorbild Antike; Humanität, Mass, Harmonie; Ideendrama, Ballade; Goethe + Schiller (ihre frühen Werke = Sturm und Drang, späte = Klassik).
+- Romantik 1795-1835 (neben der Klassik): Sehnsucht nach Ferne, Nacht, Natur; Märchen + Volkslieder sammeln, liedhafter Ton; Vorbild Mittelalter (Burgen, Ritter, Klöster), nicht Antike; Eichendorff, Novalis.
+- Biedermeier 1815-1848: nach den Napoleon-Kriegen ist Politik gefährlich; Rückzug ins Private, Ruhe, Idylle, gemütliche Stube; Mörike.
+- Vormärz / Junges Deutschland (gleiche Jahre, bis Märzrevolution 1848, daher der Name): politisch, Satire gegen Zensur (Zensur ab 1819) und Staat; Heine, Büchner.
+- Realismus 1850-1890: Bürgertum genau gezeigt, Gesellschaftsroman; Fontane, Keller.
+- Naturalismus 1880-1900 = radikalisierter Realismus: Armut, Elend, Sozialkritik, Milieu prägt den Menschen; soziales Drama, Dialekt/Alltagssprache, sehr genaue Bühnenanweisungen; Gerhart Hauptmann (Weber).
+- Expressionismus 1910-1925: bildet Wirklichkeit nicht ab, zeigt innere Not: Ich zerfällt, Welt geht unter; Bruch mit alten Formen; Reihungsstil = Bilder aneinandergereiht, die nicht zusammengehören; Trakl, nahe Kafka.
+- Dadaismus 1915-1925: im 1. Weltkrieg in Zürich (Cabaret Voltaire, Hugo Ball); Protest gegen alles, auch Logik; Zufall, Lautgedichte (nur Klänge).
+- Exilliteratur 1933-1945: nach Hitlers Machtergreifung 1933 fliehen viele, schreiben im Ausland gegen den Nationalsozialismus; Thomas Mann, Brecht.
+- Trümmerliteratur (Teil der Nachkriegsliteratur) ab 1945: Städte in Trümmern, Heimkehrer; knappe Kurzgeschichte, Trümmerlyrik, Hörspiel; Borchert, Böll. Gruppe 47: erstes Treffen 1947, prägt die Nachkriegsliteratur.
+- Literatur der Weimarer Republik 1918-1933: oft nüchtern, arbeitet mit Montage. Exil: Th. Mann in der Schweiz, dann USA; Brecht u.a. in Dänemark. «Moderne» ab 1890 (Zeitleiste, nur Name).
+- Anker-Ereignisse: 1618 Dreissigjähriger Krieg (Barock); 1789 Französische Revolution (Bastille); 1815 Wiener Kongress endet -> Biedermeier; 1819 Karlsbader Beschlüsse verschärfen Zensur (Vormärz); 1848 Märzrevolution; 1914 1. Weltkrieg (mitten im Expressionismus); 1933 Hitler; 1945 Kriegsende.
+- Werke: Lessing «Emilia Galotti» 1772 (bürgerl. Trauerspiel, Aufklärung); Goethe «Werther» 1774 (S+D), «Iphigenie» 1787 (Klassik); Heine «Buch der Lieder» 1827 (Vormärz-Autor); Hauptmann «Die Weber» 1892 (Naturalismus); Kafka «Die Verwandlung» 1915 (Expressionismus); Borchert «Draussen vor der Tür» 1947 (Heimkehrer). Droste-Hülshoff = meist Biedermeier; Anna Seghers = Exil. Merkmale zählen, nicht das Jahr allein.
+- 19-2 Merke (zusätzlich): S+D auch Erlebnislyrik; Romantik = Flucht aus der Wirklichkeit; Biedermeier: Novelle; Vormärz 1825-1848; Naturalismus: Sekundenstil (jede Sekunde einer Szene genau); Moderne 1890-1920.
+- Geburtsjahre (nur einmal gezeigt, wacklig): Gryphius 1616, Lessing 1729, Goethe 1749, Eichendorff 1788, Fontane 1819, Hauptmann 1862, Kafka 1883, Borchert 1921.
+## 19-1 Sechs Werke, drei Epochen, drei Gattungen (Werkliste Matura)
+- Regel: 6 Werke, 6 verschiedene Autor/innen, 3 Epochen (ganze Liste zusammen), verschiedene Gattungen; zwei Personen aus derselben Epoche erlaubt. Eingeordnet wird das einzelne Werk, nicht die Person (Goethe: Werther 1774 S+D, Iphigenie 1787 Klassik).
+- Epoche (griech. Wort für Einschnitt) = Zeitabschnitt, dessen Werke Gemeinsames haben: Themen, Weltbild, Form. Ordnungshilfe, kein Naturgesetz; Grenzen = Richtwerte, Überschneidung (Romantik/Biedermeier).
+- Epochennamen: «Barock» erst nachträglich vergeben (Dichter des 17. Jh. kannten das Wort nicht); «Expressionismus» schon von Zeitgenossen.
+- Henne-Ei-Problem: verkörpern Autoren eine Epoche, oder wurden sie ausgewählt, weil sie zum Begriff passen? Nicht entscheidbar.
+- Barock genauer: Memento mori = denk daran, dass du stirbst; Emblem = Sinnbild mit Text; Sonett: 14 Verse in 4 Strophen (4-4-3-3).
+- Bürgerliches Trauerspiel = Drama, in dem nicht Könige, sondern eine bürgerliche Familie tragisch scheitert. Aufklärung auch: Fabel, Aphorismus.
+- Sturm und Drang: Genie = Dichter, der aus sich selbst schafft; Protest der Jungen, Regelbruch.
+- Romantik: auch das unvollendete Fragment.
+- Naturalismus: Herkunft + Umfeld (Vererbung, Milieu) bestimmen den Menschen. Sekundenstil: jede Kleinigkeit so genau, dass Lesen und Geschehen gleich lang dauern.
+- Expressionismus reagiert auf Krieg, Grossstadt, Entfremdung: Ich-Zerfall, Endzeitstimmung, Reihungsstil.
+- Epoche in der Prüfung begründen: Epoche nennen + mehrere typische Merkmale, die man im Text zeigen kann; ein einzelnes Motiv (Mond) genügt nicht.
+- 3 Hauptgattungen (zurückgeführt auf Poetik des Aristoteles; Goethe: «Naturformen» der Dichtung): Epik = erzählend (Roman, Novelle, Erzählung, Kurzgeschichte); Lyrik = Gedichte (Sonett, Ballade, Lied); Dramatik = fürs Theater (Tragödie, Komödie, Farce = derbes Lustspiel).
+- Lessing «Nathan der Weise» 1779 (Aufklärung): reicher Kaufmann Nathan kehrt heim, sein Haus hat gebrannt; berühmte Ringparabel über drei Religionen.
+- Schiller: «Die Räuber» (erstes Stück, wild, S+D); «Maria Stuart» (zwei Königinnen, streng gebaut, Klassik). Goethe «Iphigenie auf Tauris» 1787: antiker Stoff, Klassik.
+- Hauptmann «Die Weber»: hungernde Weber in Schlesien erheben sich gegen den Fabrikanten.
+- Epik-Werke: Goethe «Die Leiden des jungen Werthers» 1774 (Briefroman, S+D); Fontane «Effi Briest» (Effi heiratet mit 17 den viel älteren Baron von Innstetten; Gesellschaftsroman, Realismus); Keller «Kleider machen Leute» (Novelle, Realismus).
+- Kafka «Die Verwandlung» 1915 (Erzählung): Gregor Samsa erwacht als Ungeziefer; oft Expressionismus. Epik auch: Fabel, Epos = lange Erzählung in Versen.
+- Lyrik: Eichendorff «Mondnacht» (Romantik); Ode = feierliches Gedicht; Sonett 14 Verse, 2x4 + 2x3, vorne oft umarmender Reim (abba); Anapher = mehrere Verse beginnen mit demselben Wort.
+- 19-1 Übung: Die Verwandlung = Prosa, die Familie schämt sich für den Sohn; Nathan wirbt für Toleranz; Sonett: 2 Quartette (4 Verse) + 2 Terzette (3).
+## 20-2 Werkimmanent und werkübergreifend deuten
+- Werkimmanent (immanent = innerhalb): nur der Text zählt: Inhalt, Form, Sprache (Bilder, Reime, Satzbau, Zeitformen). Werkübergreifend: Text mit etwas ausserhalb verbinden (Autor, Zeit, andere Bücher).
+- Reihenfolge: zuerst Text deuten (logische Voraussetzung: erst verstehen, was dasteht), dann Biografie/Kontext holen, am Text prüfen. Leben kann stützen, nicht ersetzen; Beleg immer am Text.
+- 4 werkübergreifende Zugänge:
+  1 biografisch: Schluss vom Leben des Autors aufs Werk oder umgekehrt (autororientiert).
+  2 psychologisch/psychoanalytisch: Träume, Ängste, verdrängte Wünsche, meist Psyche des Autors (autororientiert). Freud: vieles ist unbewusst, Verdrängtes zeigt sich in Träumen, Versprechern («Sitzung geschlossen»).
+  3 historisch-sozial: Geschichte, Schichten, Macht, Arbeit, gesellschaftliche Funktion der Literatur (kontextorientiert). Bsp.: arme Weber/reiche Fabrikanten.
+  4 geistesgeschichtlich: Ideen, Werte, religiöse + philosophische Vorstellungen der Epoche (z.B. Aufklärung: selbst denken).
+- Umberto Eco: interpretieren (Text ist das Ziel) oder benutzen (Text nur Material für fremden Zweck, z.B. Privatleben beweisen oder Lieblingstheorie). Beispiel Marie Bonaparte liest Edgar Allan Poe, um auf sein Privatleben zu schliessen.
+- Gut: Text kurz verlassen, Wissen holen, zum Text zurück; Text = Massstab (bei Widerspruch Deutung überdenken). Mehrere Zugänge verbinden erlaubt.
+- Geschichte: werkimmanente Methode herrschte in der Germanistik der 1950er/60er (Grund: Nazis hatten Literatur missbraucht, Politik draussen halten). Kritik ab spätere 1950er: übernimmt fertige Begriffe (Epochennamen) unkritisch. Ab ca. 1970 Gesellschaft wieder im Blick.
+- 14-1 (Übung): Handout = Zusammenfassung der wichtigsten Informationen zum Mitlesen und Markieren.

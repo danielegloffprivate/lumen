@@ -33,3 +33,21 @@ Block ids: number in order played.
 - D2 B9 scene 14: The Great Gatsby named without its author (the block before taught that author+title belong together), and title "Gatsby's green light" is never explained. Small.
 - D3 B10 ORDER/overlap: "3 works, 3 authors..." repeats much of block 4 (author/title/genre/period); genre/list rules should come before or with block 4. Small.
 - D3 B10 scene 7 BUG again: "The first two lists break several rules, the last one is valid." On screen the last list was "Jane Eyre, Dracula, Middlemarch" = NOT valid; the valid one was third. Here the wrong counting teaches something false. Serious.
+- D3 B11 CONTENT: a whole block on exam rules + sums (400-315 pages) and reading advice; hardly any English learned. "What counts" question is answered in the sentence before it. Small/medium.
+- D3 B12 scene 2 practice 1 BUG again: "The first version only swaps synonyms, the second only turns the sentence round. The last one changes the meaning." On screen the first turned the sentence round, the second changed the meaning, the last swapped synonyms: all three wrong. Serious (teaches false).
+- GOOD D3 B12: "build a sentence from tiles" (new structure, same meaning) finally trains real English sentences.
+- D3 B13 scene 6 practice 1 BUG again: "In the third sentence the subject is box" - on screen it was the first. Also raw asterisks "*The list of names ? on the table.*" as in B8. Small.
+- D3 B13 scene 2: "Practise it" brings no new practice on inflection, only a repeat of scene 1. Small.
+- D3 B13 ORDER: this repeats much of B3 (lemma/word family) and B8 (plurals), with new names (lexeme for lemma) and no link between them. Small.
+- D3 B14 scenes 1-2: raw asterisks again in every gap task ("*They ? (buy) the house in 2015.*"). Small.
+- D3 B14 ORDER: present perfect vs simple past comes only as block 14, after 13 blocks of theory, although it is what a B1 learner needs most. Medium.
+- D4 B14 scene 4 BUG again (shuffled counting): "The second sentence is a timetable" - on screen it was the third (later the first). Small.
+- D4 morning review: "What does backchannel mean?" offers TWO right answers: "A listener's short signal given while the other person speaks" (accepted) and "A short sound like mm hm or uh huh that shows listening without taking the turn" (= continuer). By my notes both are the same. Medium: a right answer can be marked wrong.
+- D4 B14 GOOD: six tense/clause scenes are the clearest block so far; but one scene each for all conditionals and the whole passive with 2 practices is thin; no reported speech, no relative clauses although the title says "clause forms". Medium.
+- D4 B14 exercise "Repair the text" (tap weak spots, choose the better form): GOOD, real correcting in a running text; still choice, never typing a whole sentence. Screenshot repair_conditionals.png
+- D4 B14 exam: "Fill the gap" again with impossible options ("I would have ___ angry": Aspect / Conditional sentence / left / been). Same fault as B1/B4. Small.
+- D4 B15 scenes 5 and 7: "Practise it" has no practice at all, only an old question; so heavy rain/strong wind and the collocation types get no practice in the story. Small.
+- D4 B15 "Remember/Do you still know" repeats the same 5 items up to 4x in 40 min (swap test, connotation slim/skinny, expired). See D1 B1. Medium.
+- D4 B15 GOOD: useful topic, real words at last; but only about 12 collocations and 10 formal twins: far too few words for the vocabulary part of the exam. Medium.
+- D4 daily load: review rounds of 5 old questions come after EVERY step (7 rounds by 11:00, about 30 questions), always one from each of the first 5 blocks in the same order. Good for memory, but tiring. Small.
+- D4 B15 exam: question 2 "Feline is more ___ than cat" and question 3 (true/false) "Feline is more formal than cat": the next question prints the answer (you can go "Back"). 4 of 15 questions are about cat/feline or dad/kid. Medium.

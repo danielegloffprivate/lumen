@@ -11,3 +11,6 @@
 - D2, 05-1 exercise "mark": Pair "Na und Na⁺" - ions not explained yet. (b) small, excluded by count "3 to find".
 - D3, "Explain kolloidal" (02-1): asked to explain a word that no scene explained; only the one-line card of 01-2 helped. (a) guessed.
 - D3, 06-1 scene 3: "in Elementarladungen" and "Bindung" (HCl benutzt nur ein Elektron) used without explanation. (c physics)/(b) small.
+- D3, 07-2 intro and scene 7: "Kationen"/"Kation" used without definition; the practice then asks for the word (gap "positiv geladenen ?"), only the scene sentence helped. (b) small.
+- D3, 07-2 block exam (Q3, Q6, Q10, Q13): "Elektronenaffinität" appears four times as an option, never explained so far. (b probably, later block) small, could be excluded.
+- D4, 08-3 scene 1 practice 2: conversion eV -> kJ/mol: "mol" was never explained so far; solvable only because the factor was given. (b) small.

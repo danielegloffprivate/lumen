@@ -7,3 +7,5 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D1 B3 scenes 4, 11, 12: "Kondensator", "Farad", "Feldstärke", "Elektron trägt e" used as calculation material without saying what they are. (b) small, only the units matter.
 - D2 B5 scenes 3, 9-11: "Zerfallsgesetz", "Nuklid", "Kerne", "Cäsium-137", "C-14": radioactive decay used as examples, not explained what decays and why. (b) taught later I guess; small, only calculation.
 - D2 B5: logarithm, ln and e are taught here inside physics from scratch, quickly but understandable. (c) is Mathematik content, taught here: not a gap.
+- D3 B8 scene 7: the integral sign (Dr = ∫v dt, s = ∫|v| dt) appears for the first time with one sentence "du summierst viele kleine Stücke". Never taught in physik so far, (c) Mathematik. Small, the tasks work with speed*time.
+- D3 B10 scene 6: F = m*a is used for calculations (force, acceleration) before Newton's laws are taught; only the formula is given, not why. (b) small, calculation is easy.

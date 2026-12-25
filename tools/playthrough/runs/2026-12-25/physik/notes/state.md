@@ -1,5 +1,5 @@
 # State
-After D2 (29.12.26). B1-B6 complete. B7 "Vom Mittelwert zum Momentanwert" scene 5 of 16 open. Next: home screen, big button, go on.
+After D3 (30.12.26). B1-B9 complete. B10 "Grössen, Einheiten und Dimensionen" scene 9 of 14 open (8 done). Next: home screen, big button, go on.
 ## How to play (tool)
 - $D = this learner folder. $D/q = my display filter around $D/p (only hides fixed controls such as Close/Intro/Restart/Back/Skip/keypad; answers nothing). Use $D/p look when something is missing.
 - Numbers: blocks without calculator button: options from 3, with calculator button: options from 4. Choice: tap X / tap Check(last option+1) / tap same number again = next. Missing word: type 4 W / tap 5 / tap 5 (3/4/4 without calc). Number: type 4 N / tap 15 / tap 5. Pop open calculator accidentally: "Close calculator".
@@ -12,3 +12,6 @@ Knowledge notes may hold ONLY what the app showed on screen, own words, short bu
 
 - More numbers: two-field questions: type 4 a / type 15 b / tap 17 (exam next 17, back 16). Expressions like ln(50)/ln(3), atan(3/4), √(5^2+12^2), 10^-4*2^33 are accepted (quote brackets in the shell). Guess slider: tap a point on it first (x 36-354, y 421), tap 4, type 3 N / tap 17 / tap 3. Fire recall round: choice tap X / tap (last+2 = Sure) / tap (last+1). Explain: type 2 text / tap 4 / tap 5 / tap 3.
 - When "Everything for today is done" shows during a story: tap 1 (close), sleep, go on.
+
+- D3, faster: q pick N / q answer N W (check, result, next in one). Exam: choice tap X / tap 9 (question 1: 8), number type 4 N / tap 16 (question 1: 15), true/false tap X / tap 7; three fields next = 18; go straight forward, after Q19 tap 3 = hand in, then tap 3, tap 2. Trainer: q answer 4 N / tap 5; three fields: type 4, 15, 16 / tap 18; at the end tap 7 / tap 3 / tap 2.
+- New block: tap 4 (introduction), tap 2 (symbols and formulas), tap 1 / tap 3 (close, begin). Slope exercise: type 9 N sets the slider, a shot shows the graph. Grid exercise: arrows start at A or at the origin.

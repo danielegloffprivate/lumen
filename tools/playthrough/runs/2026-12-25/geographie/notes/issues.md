@@ -19,3 +19,13 @@
 - D2 b04 exam: Q2 ("Zur Deutung nutzt man auch Texte, Grafiken und Tabellen") gives the answer to Q6 ("Texte, Grafiken oder ___"). Small.
 - D1-2 general: the "last questions" and "Do you still know" repeat the same items with identical wording; true recall not tested. Exam questions are new, good.
 - D2 b09 sc2 practice 2 "Wie viele Minuten früher geht die Sonne in A auf?": answer field shows the unit "A" (ampere? place name) instead of min. Bug, second wrong unit after b02 (°C for months). Small-moderate. unitA.png
+- D2 b09 exercise (guess slider): "Your gut" questions ask exactly the numbers of the story read just before (15°, 4 min, 1670 km/h), so nothing is estimated. Small.
+- D2 end of day: "Everything for today is done" / "0 min left today", yet the page still shows "Next: Block exam, about 7 min" as the main button and never says plainly that the day is over. Small.
+- D3 general, recall round "What do you still know?": the button place "Sure" moves with the number of options and "Skip this round" follows directly; skipping happens at once, only a short Undo toast. I skipped the last question by accident (my mistake). Very small.
+- D3 b12 exam gap Q9: "Der äussere Erdkern ist ___": options Übergangszone / Peridotit / Äusserer Erdkern / flüssig: only one is an adjective and one repeats the subject; answer given away (same type as b08). Small.
+- D3 plan: "about 8 min" block exams, story of 7-10 scenes 25-45 min: fine; the day (4 h 19) holds about 4 blocks.
+- D3 end of day: this time clear: "Done for today ... That is enough to stay on course", button "Finish" (compare the D2 entry about the unclear end; there I may have seen only the home screen).
+- D3 end of day: "201 of 201 answers right", although I rated one explanation "Partly there" (1.5 of 2, 75 %) and one recall question was skipped. Partly right counts as right in the day summary. Very small.
+- D3 b01 recall by explaining: "Diskontinuierlicher Text" asked again only 2 days later, as the first repetition I noticed; the word was forgotten (not in my notes). Useful repetition, positive.
+- D3 blocks 11/12/13 overlap: liquid outer core from missing S-waves is taught and asked in b11 sc9, b12 and again b13 sc3; boring but it sticks. Small.
+- D3 b13 exercise (guess slider): Kola 19 cm, 100 km, 6371 km were all in the story just before (same as b09). Small.

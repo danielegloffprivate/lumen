@@ -7,3 +7,7 @@
 - D2: the Aufklärung block (B7: Naturrecht, Gewaltenteilung, Locke, Montesquieu) comes AFTER the American colonies (B3) and the US constitution (B4) that already use these ideas: (b) wrong order. Medium.
 - D2 B8: "Mirabeau" listed under Remember as an actor, never appears in the story. (a) small.
 - D2 B9: French Revolution stops at 1791 (no execution of the king, Terror, Napoleon) and the path jumps to the Industrial Revolution. B9 exam options/feedback mention "Kontinentalsperre", "Regeneration", "People`s Charter". Check whether Napoleon/Terror come later: (b).
+- D3 B11 sc.8: "Bürgerkrieg 1861-65" is only a label, no cause or sides told; check whether a later block does. (a?/b?) small.
+- D3 B12: Terror and execution of the king are taught here (answers the D2 B9 line): order wrong (b), after industrialisation and the USA. Not explained: why the monarchy was abolished 1792, which war, how Robespierre fell. Small-medium. "Bodin", "Hobbes" only as wrong options, never taught.
+- D3 B14: "Laizismus" stands under Remember and as an exam option, never explained in the story. (a) small. "Restauration 1815" only a wrong option in the exam; Wiener Kongress still open.
+- D3: B5 (Monroe, 1823) used Heilige Allianz/Restauration; Napoleon + Wiener Kongress come only here in B15 (b) wrong order confirmed.

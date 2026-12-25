@@ -63,3 +63,61 @@ RULE: only what the app showed on screen, nothing from outside. (Numbers B1..: o
 - Landflucht lässt Städte rasant wachsen; Fabrikarbeit = lange Tage, harte Disziplin, Kinderarbeit.
 - (Übung B9) Fabrikgesetz 1833: 10-jährige Kinder höchstens 9 Std./Tag; staatliche Kontrolle war neu.
 - Manchester ca. 300 000 Einw.; Wohnungen/Kanalisation kamen nicht nach.
+## B10 US-Verfassung: Volk, Wahlen, Gewaltenteilung (Szenen 3-7; 1-2 nur aus Wiederholungen)
+- Konföderationsartikel: Änderung nur einstimmig, ein Staat konnte alles blockieren. Shays' Rebellion (1786/87, Massachusetts) = Beweis, dass der Bund zu schwach war.
+- «We the People» = Volkssouveränität. Artikel I Kongress, II Präsident, III Gerichte, VII Ratifizierung; Präambel nennt nur Ziele.
+- Kongress = 2 Kammern: Repräsentantenhaus (alle 2 J. direkt vom Volk, Sitze nach Bevölkerung), Senat (2 pro Staat, 6 J., ursprünglich von Staatsparlamenten gewählt; Direktwahl erst 17. Zusatzartikel). Föderalismus = Teilung der Macht Bund/Einzelstaaten.
+- Präsident = Exekutive, 4 Jahre, gewählt durch Wahlmänner (Electoral College): Zahl = Sitze Repräsentantenhaus + 2. Supreme Court = Spitze der Judikative; Kongress = Legislative.
+- Bund: Steuern, Handel, stehendes Heer, Münzen. Staaten: Gouverneur wählen u. eigene Rechte. Streit zwischen Staaten -> Supreme Court. Keine Adelstitel.
+- Checks and Balances: Veto des Präsidenten, überstimmbar mit 2/3 beider Kammern; Impeachment: Repräsentantenhaus klagt an, Senat urteilt (2/3 der Anwesenden); Senat muss Richtern zustimmen, Verträge 2/3 der anwesenden Senatoren. Niemand kann Kongress auflösen.
+- 9 von 13 Staaten mussten zustimmen: Delaware als 1. am 7.12.1787, New Hampshire als 9. am 21.6.1788, Rhode Island als letzter 29.5.1790. Federalist Papers: Hamilton, Madison, Jay werben für die Verfassung.
+- (Merkkasten B10) Konföderation: Kongress ohne Steuerrecht, ohne Exekutive und Judikative. Konvent: 55 Delegierte aus 12 Staaten. In Kraft 4. März 1789.
+- (Ergänzung B10, 3. Tag) Artikel VII: ab 9 Staaten gilt die Verfassung, aber nur für Staaten, die zugestimmt haben (Rhode Island 1789 noch nicht gebunden).
+- (Ergänzung B9) Industrialisierung = Übergang zu Fabrikproduktion mit Maschinen und neuen Energiequellen. Heimarbeit = Produktion zu Hause im Auftrag eines Händlers.
+## B11 Früher Rechtsstaat USA und seine Grenzen
+- Rechtsstaat = auch Regierung und Kongress müssen sich ans Recht halten, niemand steht über dem Gesetz. Art. VI: Verfassung, Bundesgesetze, Verträge = oberstes Recht; Beamte schwören auf Verfassung; kein religiöser Test für Ämter.
+- Art. I: keine Ex-post-facto-Gesetze (rückwirkende Strafgesetze); Habeas Corpus = Verhafteter darf Gericht prüfen lassen, ob Haft rechtmässig (aussetzbar nur bei Aufstand/Invasion); keine Adelstitel.
+- Art. III: Strafprozesse vor Geschworenen (Bürger); Bundesrichter bleiben bei guter Amtsführung, Gehalt nicht kürzbar -> Unabhängigkeit. Hochverrat: 2 Zeugen oder Geständnis vor Gericht.
+- Bill of Rights = erste 10 Zusatzartikel, 1789 vom Kongress vorgeschlagen, 1791 ratifiziert (fehlten 1787). 1.: Rede, Presse, Religion, Versammlung, Petition. 10.: was nicht dem Bund übertragen ist, bleibt bei Staaten oder Volk.
+- Marbury v. Madison 1803: Supreme Court spricht sich selbst Judicial Review zu (verfassungswidrige Gesetze aufheben); nicht ausdrücklich in der Verfassung; nur konkrete Fälle, macht keine Gesetze.
+- Grenzen/Widerspruch: Sklaverei indirekt anerkannt, Wort steht nicht im Text: Drei-Fünftel-Klausel (Versklavte zählen 3/5 für Sitze -> Süden mehr Macht, dürfen nicht wählen), Art. IV Rückgabe Entflohener, Eigentumsschutz.
+- Änderung (Art. V): Vorschlag 2/3 beider Kammern oder Konvent der Staaten; Ratifikation 3/4 der Staaten (heute 38 von 50). Bis heute 27 Zusatzartikel.
+- Nach Bürgerkrieg (1861-65): 13. (1865) Sklaverei abgeschafft; 14. (1868) wer in USA geboren = Bürger, gleicher Schutz durch Gesetz; 15. (1870) Wahlrecht nicht wegen Hautfarbe verweigern.
+- Weltweites Vorbild: Gewaltenteilung, Grundrechte, Föderalismus.
+- (Übung B11) In der Verfassung steht "andere Personen" statt Sklaverei. Merksatz: 13 frei, 14 Bürger, 15 wählen. Frauenwahlrecht USA erst 1920. Auch Richter der Einzelstaaten sind an die Verfassung gebunden.
+## B12 Neue Staatsformen in Frankreich 1789-1799
+- Absolute Monarchie: König macht Gesetze, regiert, richtet; legibus absolutus = von den Gesetzen losgelöst; Gottesgnadentum.
+- 26.8.1789 Erklärung: Volk statt Gott = Quelle der Macht (Volkssouveränität); König bleibt, aber Macht neu begründet.
+- 1791 konstitutionelle Monarchie: Verfassung bindet König; Versammlung macht Gesetze, König führt aus (Veto nur aufschiebend, 2 Legislaturperioden), Gerichte urteilen. Kompromiss alt/neu, Idee: Montesquieu (1748). Zensuswahlrecht = Wahlrecht hängt von Besitz/Steuern ab; Robespierre: verletzt Rechtsgleichheit.
+- 21.9.1792 Republik, (National-)Konvent, von Männern aller Schichten gewählt (ohne Zensus, ohne Frauen); Rousseau (volonté générale) prägt radikale Phase 1792-94, Montesquieu 1789-91.
+- 21.1.1793 Ludwig XVI. hingerichtet. Verfassung 1793 durch Volksabstimmung bestätigt, trat nie in Kraft (Krieg). Terreur 1793/94: Wohlfahrtsausschuss, Robespierre, Revolutionstribunal; Widerspruch = Feind des Volkes; Zehntausende hingerichtet; es fehlte Kontrolle der Macht.
+- 1795 (nach Sturz Robespierres) Direktorium: 5 Direktoren (keiner zu mächtig), 2 Kammern: Rat der 500, Rat der Alten. 1799 Staatsstreich General Bonaparte: 3 Konsuln, er Erster.
+- Reihenfolge: konst. Monarchie 1791 - Konvent 1792 - Direktorium 1795 - Konsuln 1799.
+## B13 Die drei Phasen der Revolution
+- Phase 1 (1789-91): bürgerliche Freiheiten, konstitutionelle Monarchie. Phase 2 (1792-94): radikale Republik, Terror, Guillotine. Phase 3 (1795-99): Direktorium, gestützt auf besitzendes Bürgertum. Ursachen am Anfang: Hunger + Staatsschulden -> Generalstände.
+- 1789: 17.6. Nationalversammlung; 20.6. Ballhausschwur (Saal verschlossen; kein Auseinandergehen ohne Verfassung = Angriff auf absolute Monarchie); 14.7. Bastille (Truppen des Königs um Paris machten Angst); Bauern stürmen Schlösser, verbrennen Abgabenlisten -> Nacht 4./5.8. Feudalsystem abgeschafft (Augustdekrete); 26.8. Erklärung.
+- Juni 1791 Flucht des Königs nach Varennes -> Vertrauen weg. 1.10.1791 neues Parlament = Legislative: Mehrheit Feuillants (König behalten), links Jakobiner. Zensus begründet: nur wirtschaftlich Unabhängige nicht käuflich.
+- 1792: 20.4. Krieg gegen Österreich (Girondisten um Brissot drängen; Montagnards zögerlich/dagegen); 10.8. Tuileriensturm -> Konvent gewählt; 2.-6.9. Septembermorde (über 1000 Gefangene, Angst vor Verrätern); 21.9. Monarchie abgeschafft; 22.9. Tag 1 des Jahres I.
+- 1793: 21.1. Ludwig XVI. hingerichtet; Wohlfahrtsausschuss seit April (erst Danton, dann Robespierre); 31.5.-2.6. Aufstand der Pariser: gemässigtere Girondisten ausgeschaltet, radikale Montagnards (Robespierre) setzen sich durch; 24.6. sehr demokratische Verfassung, auf Frieden verschoben, nie in Kraft.
+- Terreur: rund 17 000 nach Urteil hingerichtet, mit Opfern ohne Urteil/in Haft bis 50 000. 9. Thermidor (Juli 1794) Sturz Robespierres (Abgeordnete fürchten, die Nächsten zu sein), hingerichtet 28.7.1794 = Ende der Terreur.
+- Direktorium: 5 Mitglieder = Exekutive; Rat der 500 schlägt Gesetze vor, Rat der Alten (250) stimmt ab. Gegner: Arme (soziale Gleichheit) + Monarchisten -> braucht Armee -> Generäle mächtig. 18. Brumaire (9./10.11.1799) Staatsstreich Napoleon Bonapartes -> Erster Konsul, Ende der Revolution. Kaiser 1804.
+- "Wohlfahrt" im Wohlfahrtsausschuss = Wohl des Staats, nicht Hilfe für Arme (Übung B13).
+## B14 Auswirkungen auf Frankreich und Europa
+- Adel und Klerus verlieren Privilegien, bürgerlicher Stand rückt nach oben; Ämter nicht mehr nach Geburt. Atlantische Revolutionen: 1. amerikanische, 2. französische.
+- Druckmedien (Flugblätter, Zeitungen) -> neue politische Öffentlichkeit, auch einfache Leute. Meter/Kilogramm, Dezimalsystem. Revolutionskalender ab 22.9.1792, Woche mit 10 Tagen (seltener Ruhetag -> unbeliebt); Brumaire = Nebelmonat, Thermidor = Hitzemonat; 1802 Sonntag zurück, Ende 1805 aufgegeben.
+- Losung Liberté, Égalité, Fraternité (1793), in preussischer Rheinprovinz verboten = Ideen wirken über Frankreich hinaus. Viele Deutsche (Dichter Wieland) erst begeistert, nach Terror enttäuscht; trotzdem Vorbild fürs demokratische Denken.
+- Erster Koalitionskrieg: 1.2.1793 Kriegserklärung auch an GB; Friede von Basel 5.4.1795 mit Preussen; Campo Formio 1797 mit Österreich. Bürgerarmee: Aufstieg nach Leistung ohne Adelstitel (Napoleon).
+- Tochterrepubliken (durch Krieg, abhängig von Paris): Batavische 1795 (Niederlande), Cisalpinische und Ligurische 1797 (Norditalien), Helvetische 1798 (Schweiz: Einheitsstaat, Kantone nur Verwaltungsbezirke).
+- Napoleon: Konkordat Juli 1801 mit Papst Pius VII. (beendet Trennung Kirche/Staat seit 1795; Katholizismus = Religion der Mehrheit, nicht Staatsreligion; Staat bezahlt Geistliche; Religionsfreiheit bleibt; endgültige Trennung 1905). Code civil 24.3.1804 (so in der App): Eigentum + Rechtsgleichheit. Kaiser Dez. 1804.
+- (Prüfung B14) Napoleon am 2.12.1804 in Notre Dame zum Kaiser gekrönt.
+## B15 Napoleon: vom Konsul zum Kaiser, Sturz
+- Offizier aus Korsika. Staatsstreich 9./10.11.1799 (Soldaten vertreiben Abgeordnete); Verfassung 24.12.1799: Erster Konsul für 10 Jahre; 1802 Konsul auf Lebenszeit per Volksabstimmung (3,6 Mio Ja, ca. 8000 Nein = 99,8 %; keine freie Wahl, keine Demokratie); 2.12.1804 krönt er sich in Notre-Dame zum Kaiser (Papst Pius VII. anwesend).
+- 2.12.1805 Sieg bei Austerlitz -> Juli 1806 Rheinbund (16 Staaten, bis 1808 fast alle ausser Österreich, Preussen; Napoleon = Protektor) -> 6.8.1806 Franz II. löst Heiliges Römisches Reich auf.
+- Brüder auf Thronen: Louis Holland, Jérôme Westfalen, Joseph Neapel, 1808 Spanien.
+- Kontinentalsperre Nov. 1806 (Berlin): Handelsverbot gegen GB, weil Flotte GB auf See zu stark; schadet auch dem Kontinent. Russland öffnet ab Ende 1810 Häfen -> Bruch.
+- Schweiz: Mediationsakte 1803: Ende des Einheitsstaats (Helvetik), Bund mit 19 Kantonen (13 alte + neu SG, GR, AG, TG, TI, VD); abhängig: Truppen (16 000 Frieden, 25 000 Krieg), kaum eigene Aussenpolitik.
+- Russlandfeldzug 1812: Juni über Memel, Borodino, Moskau; 18.10. Rückzug (Hunger, Kälte, Reiter), Beresina Ende Nov. Von 422 000 kommen 10 000 zurück (Grafik Minard); von ca. 9000 Schweizern ca. 700.
+- Okt. 1813 Völkerschlacht bei Leipzig: Russland, Preussen, Österreich, Schweden siegen (Bayern wechselt Seite); Rheinbund löst sich auf; Ende Dez. 1813 heben 10 alte Kantone Mediation auf.
+- 1814 Abdankung, Elba; 1.3.1815 Rückkehr, 20.3. Paris = Hundert Tage; 18.6.1815 Waterloo (Wellington, Blücher) -> St. Helena.
+- Wiener Kongress: Sieger ordnen Europa nach vorrevolutionären Grundsätzen, alte Fürstenhäuser zurück = Restauration.
+- (Merkkasten B15) Austerlitz = Dreikaiserschlacht, Sieg über Österreich und Russland. Berliner Dekret 21.11.1806 = Kontinentalsperre. Abdankung April 1814. Napoleon stirbt 5.5.1821 auf St. Helena.

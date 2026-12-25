@@ -58,3 +58,50 @@
 - Gen = DNA-Abschnitt, usually plan for a Protein, determines a Merkmal; genes are inherited, not the trait/pigment itself. Allel = variant of a gene, new ones mostly by Mutation; Wildtyp-Allel = most frequent in nature. Genlocus = fixed place of a gene on the chromosome (same on homologous ones).
 - homozygot/reinerbig GG, gg (dominant or not doesn't matter); heterozygot/mischerbig Gg = Hybrid/Bastard. Diploid: 2 alleles per gene, one per parent. Keimzellen: only 1; Zygote again 2.
 - AB0: 3 alleles A, B, 0 in the population = multiple Allelie, each person only 2. AB = A+B; Blutgruppe 0 only with 00 (child of A0 x B0 can be 00).
+## B9 Genotyp und Phänotyp (day 2)
+- Genotyp = genetische Ausstattung, "Erbbild", 2 letters per trait (Gg); capital = dominant, small same letter = rezessiv; mischerbig Vv. Phänotyp = observable Erscheinungsbild; comes from Genotyp + Umwelt.
+- Rezessives Merkmal shows only without a dominant allele (gg). Yellow pea = GG or Gg (phenotype doesn't tell). Dominant = setzt sich im Aussehen durch; says nothing about häufig, stark, gesund (allele for extra fingers is dominant but rare).
+- Method for any Kreuzung: each parent gives one of its 2 alleles, write all 4 combinations. Rr x Rr -> RR, Rr, Rr, rr (1/4, 1/2, 1/4). Rr x rr -> half Rr, half rr (60 plants: 30 rosa). gg x gg -> all gg.
+- intermediär: heterozygote shows Mischform (Löwenmäulchen rot RR, rosa Rr, weiss rr). kodominant: both alleles shown at once, equally strong, side by side (Blutgruppe AB: A- and B-Antigene on red blood cells). Allele 0 rezessiv to A and B: Gruppe A = AA or A0. AB x 0 -> children only A or B.
+- phänotypische Plastizität = how strongly environment can change the phenotype; Genotyp stays (Körpergewicht strong, Blutgruppe hardly). Eineiige Zwillinge same Genotyp, can look different. Same plant divided: smaller on the Alp = other Umwelt.
+- B9 additions from exercise+exam: Punnett square: parent 1 alleles on top, parent 2 at left side, each child = top + left. GG x Gg -> 2 GG, 2 Gg, all yellow. RR x Rr -> 1 rot : 1 rosa. Gg x gg -> 1 gelb : 1 grün. GG x gg -> all Gg, yellow.
+## B10 Biotop und Biozönose (day 2)
+- Biotop (bios Leben + topos Ort) = unbelebter, abgrenzbarer Lebensraum, shaped by abiotische Faktoren (Temperatur, Klima, Wasser, Licht, also Strömung, Sauerstoffgehalt, Tiefe). Biotische Faktoren = influences of living things (Fressfeinde, Konkurrenz, Parasiten).
+- Size and origin don't matter: hohler Baum/Pfütze, Bach, Nadelwald, Korallenriff (natural); Stadtgebiet, Park, Kiesdach (man-made).
+- Population = all individuals of ONE species in one area (4 species = 4 populations; same species in 2 separate lakes = 2 populations).
+- Habitat = typical place of one species in the Biotop (Frosch: shallow bank; Specht: old trunks); one Biotop has several Habitate. English "habitat" often translated as Biotop.
+- Biozönose (bios + koinós gemeinsam) = Lebensgemeinschaft, all populations of different species in a Biotop. Parts: Phytozönose (plants, algae), Zoozönose (animals), Mikrobiozönose (Bakterien, Pilze). All living things removed: Biotop stays, Biozönose gone.
+- Geotop = Gesteine und Böden. Ökotop = Biotop + Geotop, no living things.
+- B10 additions from exercise: Population members can reproduce with each other. Zugvögel have two Habitate. Habitat = "Adresse" of a species. Geotop: Schlamm, Kies, Fels; many plants need it.
+## B11 Ökosystem (day 3)
+- Ökosystem = Biotop + Biozönose; one missing -> no ecosystem (sterile Erde/Sandgrube = only Biotop). No minimum size (Tümpel = Wald). Border: where Biotop AND Biozönose change (Waldrand).
+- Abiotische Faktoren: Licht, Luftfeuchtigkeit, Sauerstoff, gelöste Nährstoffe, Trockenheit. Biotische = relations between living things (Habicht jagt Taube, Raupen fressen Eiche).
+- Biotop and Biozönose influence each other: Bäume beschatten + Laub düngt Boden -> new trees; Regenwürmer lockern Boden -> roots grow better; Bäume gefällt -> less shade -> soil dries out.
+- Properties: komplex (net of countless relations, effects of interference hard to predict); offen (exchange Stoffe, Energie, Lebewesen with neighbours: Graureiher, Laub im Bach, Dünger from field -> algae in pond; no closed ones in nature); dynamisch (changes even without humans).
+- Roles: Produzenten (plants, algae: build organic matter with sunlight), Konsumenten 1. Ordnung = Pflanzenfresser (Reh, Raupe), höherer Ordnung = Fleischfresser (Fuchs, Habicht, Meise), Destruenten (Pilze, Bakterien): turn organic matter into inorganic Mineralstoffe that producers reuse.
+- Stoffe (C, N) kreisen; Energie flows in one direction, from sun via Fotosynthese, lost as Wärme at each level -> must be supplied constantly (closed glass garden needs only light).
+- Ökologisches Gleichgewicht = Artenzusammensetzung stays similar for long (single trees still die/grow). Störungen natural (Blitz, Waldbrand, Überschwemmung, Altern) or human (Holzeinschlag, Beweidung). Sukzession = stepwise rebuilding by different plant+animal species after a Störung.
+- By human influence: natürlich (Urwald), naturnah (influenced but similar to nature: natürliches Grasland), künstlich (Stadt, Hafen, Flughafen).
+- terrestrisch = land; aquatisch = water: limnisch (Süsswasser: Teich, See, Bach, Bodensee) or marin (Meer, Korallenriff). Biom = ecosystems with similar conditions (Taiga, Savanne, tropischer Regenwald). Biosphäre = all ecosystems of the earth.
+- B11 additions: griech. oikos = Haus, systema = Ganzes.
+## B12 Enzyme: aktives Zentrum, Spezifität (day 3)
+- Enzym = Biokatalysator, names mostly end in -ase. Fast alle are Proteine; exception Ribozyme = katalytisch aktive RNA. Lets reactions run fast at 37 °C.
+- Aktivierungsenergie = energy molecules need for the reaction to start ("Energieberg"); top of it = Übergangszustand. Enzym stabilises the Übergangszustand with many weak, nicht-kovalente Kräfte -> lowers Aktivierungsenergie -> faster. Fewer contacts = hill sinks less. Without enzyme the reaction also runs, only much slower.
+- Enzym does NOT change ΔG (freie Reaktionsenthalpie; ΔG<0 = energy is released) and does NOT shift the Gleichgewicht (80 % stays 80 %, only reached faster); gives no energy; is not verbraucht -> one enzyme converts very many molecules (500/s x 4 x 60 s = 120 000).
+- Steps: Substrat (stuff bound and converted) binds in aktives Zentrum by Wasserstoffbrücken + elektrostatische Kräfte -> Enzym-Substrat-Komplex -> converted -> Produkte leave -> enzyme free again. Saccharase: Saccharose -> Glucose + Fructose.
+- Aktives Zentrum = pocket formed by folding of the chain (amino acids far apart in the chain come together). Unfolded = no pocket = no work.
+- Schlüssel-Schloss-Prinzip (Emil Fischer 1894): starr, fits before; explains why it is choosy. Induced Fit (Daniel Koshland 1958): centre changes form only when substrate binds (glove), fits measurements better.
+- Substratspezifität: only certain substrate (Glucokinase takes Glucose, not Galactose = Stereoisomere: same Summenformel, one OH points another way). Wirkungsspezifität: always the same kind of reaction (Alkoholdehydrogenase: several alcohols = low Substratspezifität, but same reaction).
+- Apoenzym (protein) + Cofaktor (non-protein helper, e.g. Zn2+ in Carboanhydrase) = Holoenzym (holo = ganz), only this works.
+- B12 additions: Substrat binding also by hydrophobe Effekte; Metallionen Mg, Zn, Fe often help form the active centre; made of functional groups of neighbouring amino acids.
+## B13 Enzyme bremsen/antreiben: Temperatur, pH, Substrat, Hemmung (day 3)
+- RGT-Regel (Reaktionsgeschwindigkeit-Temperatur): warmer = particles faster, meet more often = faster reaction. For enzymes only up to the optimum (human ~37 °C); above it weak bonds of the Tertiärstruktur break -> Denaturierung, active centre lost, activity drops steeply, mostly permanent (cooling doesn't bring it back). Cold (5 °C) only slows, form stays.
+- Optimum depends on enzyme: DNA-Polymerase of Thermus aquaticus (hot springs ~70 °C) hitzestabil -> used in PCR (copies DNA in test tube, heated again and again to ~95 °C to separate strands). Human polymerase would have to be added new after each heating.
+- pH changes charge of important amino acids in the active centre -> can't bind/work; each enzyme own pH-Optimum. Pepsin (stomach, splits protein) optimum pH 1,5-3; from pH 7 irreversibly denatured.
+- Pepsinogen = harmless Vorstufe; stomach Salzsäure turns it into Pepsin, so cells don't digest themselves.
+- Kontrolle in experiment: second glass, all the same except the tested thing missing (Eiweiss at pH 2 without Pepsin). Same result in both -> cause is something else.
+- Substratkonzentration up: speed rises strongly, then nears maximum Vmax = all active centres occupied = gesättigt; then only more enzyme helps. Km = Substratkonzentration at half Vmax; small Km = needs little substrate to work well (good with lack of substrate).
+- Kompetitive Hemmung: Hemmstoff resembles the Substrat in form, blocks the active centre, both compete; much Substrat displaces it -> Hemmung weaker.
+- Allosterische Hemmung (allo = anders): binds at another place (allosterisches Zentrum), deforms the active centre (Konformation); more Substrat hardly helps.
+- Irreversible Hemmung: Hemmstoff never leaves. Penicillin binds permanently to Transpeptidase of bacteria (cross-links building blocks of their Zellwand) -> wall leaky -> water flows in -> cell bursts. Human cells have no wall and not this enzyme.
+- Endprodukthemmung (Feedback-Hemmung): end product inhibits an early enzyme of its own pathway (Isoleucin from Threonin in bacteria); stock falls -> it leaves the enzyme -> production starts again. No waste of material.

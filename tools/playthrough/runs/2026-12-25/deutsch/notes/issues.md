@@ -29,3 +29,16 @@
 - D3, 04-1 explain Jargon: "(Duden-Beispiele: hip, Frauenpower)" - both words are understood by everybody, so they do not fit "für Aussenstehende oft unverständlich". Doubtful example. Small.
 - D3, 15-1 sc.1: "Eine Sprachebene, auch Register genannt" - but 04-1 says the two are only "eng verwandt" and explains a difference (bereichstypisch). Contradiction, small-medium.
 - D3, 09:11-09:46: four review rounds of 5 questions in the first leg (one normal, three "Questions that come back"), two directly after each other. 20 questions, all known. Interrupts the new story after 2 scenes. Medium.
+- D3 (cont.), 15-1: after "Questions that come back" 5/5 and "Go on", a further round of 5 starts at once (10:17-10:26, then 1 scene). See line above: same day, 6 review rounds before noon. Medium.
+- D3, 15-1 exam: I read the questions first, the overview was read many times: about 15 min of the 26 exam minutes are my tool, not Lumen.
+- D3, 19-2 sc.8: question "Was beginnt 1933?" and practice "Exilliteratur" (with "Weimarer Republik" as distractor) come BEFORE scene 9, which explains Exil and Weimarer Republik. Small: order of two scenes.
+- D3, order: 19-2 (epochs) comes before 19-1 (six works); 19-1 sc.5-9 then teach the same epochs again in detail (Barock, Aufklärung, S+D, Romantik, Realismus). Good repetition, but much overlap, the first 9 scenes bring few new things. Small.
+- D3, 19-1 sc.9: option "Empfindsamkeit" was never named before on any screen (only a distractor). Small.
+- D3, 19-1 sc.10: the scene is about a Trakl poem (Expressionismus), but the question "Welche Begründung überzeugt am meisten?" offers only Romantik/Romantik/Barock, no text shown. First look: none of the options fits the Trakl poem. Confusing, medium.
+- D3, "Do you still know?" and "Last questions" in 19-1 and 19-2 are the same questions word for word as minutes before (e.g. "Ein Totenkopf, das Wort «Vanitas»" 3 times and "der bekannteste Dramatiker ... Gotthold Ephraim ?" 3 times in 45 min; Vanitas, "das einzelne ?" and the overlap of 20 years also 3 times in 19-1). Known fault, see D1; still there. Medium.
+- D3, 19-1 "Mega Story" card promised "scene 1 of 17 - about 4 min"; the 17 scenes took 58 min. Same as D1. Medium.
+- D3, 19-1: works are presented with one sentence each (Effi Briest, Nathan, Verwandlung ...). Matura asks for six READ works; so far the learner could not say anything about their content. Watch later blocks. Big if nothing follows.
+- D4, 09:30-09:43 + 09:52-10:00 + 10:07: 6 rounds of "Questions that come back"/"What do you still know?" (30 questions) in the first 70 min, three rounds directly after each other, all known, against 4 new scenes. Same as D3 09:11. Medium.
+- D4, 20-2 sc.6: feedback "Die erste Frage ist historisch-sozial, die zweite bleibt werkimmanent", but options are shuffled: on my screen the first was the right (psychoanalytic) one. Same bug as D2 14-1 sc.6. Medium.
+- D4, 20-2: the story talks all the time about an autumn poem ("Das Gedicht zeigt Vergänglichkeit"), but the poem is never shown; an immanent interpretation is never done on a real text. Big for the Matura if nothing follows (watch).
+- D4, 20-2 sc.6-8: right answers are always the longest/most sensible; 37/37. Small.

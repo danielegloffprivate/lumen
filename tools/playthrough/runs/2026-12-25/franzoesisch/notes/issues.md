@@ -23,3 +23,24 @@
 - D2 15-1 (high for the subject): pronunciation block has no sound at all; sounds only as IPA signs ([ø], [ɑ̃], [ɔ̃]) (liaison1.png). A Sek learner does not read IPA; nothing can be heard or spoken and checked.
 - D2 15-1 scene 1 (small, layout): French guillemets break from their word at line ends ("[z] : «" / "deux amis"; "comme «" / "bus »") (liaison1.png).
 - D2 15-1 scene 2 (medium): options give the answer away: "il est | absent", "pas | encore", "ils‿écoutent" - only the right one carries the liaison sign.
+- D2 15-1 exam (medium, distractors): same fault as 10-2: fill-the-gap options of the wrong kind ("compte ___ voyelles nasales": [t] / aspiré / voyelle nasale / quatre). "les euros [z]" asked as true/false and then printed as option "les‿euros" in Q12; exam 12/12 without real thinking.
+- D2 01-1 (small, repetition): "Les dernières lignes s'appellent l'?" and "la situation ?" come back word for word one or two scenes later (a few minutes).
+- D2 01-1 (small, order): 01-3 (day 2, earlier) already named the focalisations zéro/interne/externe without explaining them; the explanation comes only in 01-1.
+- D2 (small, plan): the day ends in the middle of a story (scene 5 of 9 of 01-1); "Everything for today is done" is only a small line between controls, "Next scene" still is the main button, so one easily goes on.
+## Good (D2)
+- "Catch the error" (find the wrong sentence, then choose the correction) is clear and useful; drawing of the analepse (two time lines) explains it at once.
+- D3 15-2 (small, order): "malgré", "car" appear in option lists of scene 6 without ever being sorted to a function (cause/concession).
+- D3 15-2 (medium, repetition): "la fluidité" gap asked 3x word for word (scenes 1, 2, 6) within 18 min; "familier", "automatique", "connecteurs" 2x each; 3 of 5 "Last questions" are word-for-word repeats of scenes 7, 8, 10.
+- D3 15-2 (good): "néanmoins" and "en résumé" accepted where the app expected "cependant"/"en somme".
+- D3 15-2 exam (small, distractors): fill-the-gap again with options of the wrong kind ("La correction grammaticale s'appelle la ___": soutenu / registre de langue / précision / registre familier).
+- D3 01-2 (medium, repetition): "dépêches" gap 3x and "Quelle première phrase convient... pyramide inversée" 3x word for word in 33 min; "moins" 3x, "repeint au mois de mai" 3x.
+- D3 01-2 exercise Build 1/3 (medium, ambiguous): "deux cas particuliers dans l'ordre des saisons": I put Au printemps, then Cet hiver (order of the year); app wants Cet hiver, then Au printemps -> marked wrong ("the beginning is a different one"), although the logic is the same. Picture build-saisons.
+- D3 01-2 exam: again fill-the-gap with impossible options ("on coupe par la ___": fin / Argument d'autorité / inductif / Dépêche d'agence); Q15/16 both "True"; Q11 and Q15 ask the same thing (l'essentiel au début), Q11's sentence answers Q15.
+- D3 day summary (small): "204 of 204 answers right" although one task of the 01-2 Build exercise was marked wrong (66 %).
+- D3 18-1 (medium, content): pure lists of authors, works and dates (scenes 9-11: about 20 titles) learned by name only; the learner never sees a line of these texts. Exercises ask few of them back; La Bruyère, Rostand, Villon hardly practised.
+- D3 18-1 (small, wording): "pour changer d'époque" = other century, defined only by use; Heptaméron explained as "nouvelles", yet scene 12 counts it as own genre "Nouvelles".
+- D3 18-1 (small): overlap with 22-1 (day 1, same authors and movements); order 22-1 before 18-1 helps, but triade lyrique/dramatique/épique would belong before 22-1.
+## Good (D3)
+- 01-2: the reasoning types with one running text about screens; clear explanations also of the wrong options. Sorting registers / connectors is quick and useful. Day end is now clear ("Done for today").
+## Playthrough tool / own handling
+- Build task: tiles taken back leave a "Gap"; numbers then shift.

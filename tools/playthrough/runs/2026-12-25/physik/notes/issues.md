@@ -20,3 +20,11 @@
 - D2 B4 "Exponentialschreibweise" comes after B2 and B3, which already needed 10^-9, 832 mA, 8e-9/... , division of powers (B3 scene 8, 12). Should be first of the four blocks. Order wrong, middle for a pupil who does not know negative powers.
 - D1-2: the first six blocks are pure tools (units, powers, logarithm, vectors); ln/half-life comes 2 days in, long before anything that needs it. Order questionable: by the time of radioactivity it is forgotten. Small/middle.
 - D2 B6 "Vector route": feedback for a downward arrow reads "-6 across, -8 up", English and odd. Small.
+- D3 B7 "Find the mistake" (workshop): all 3 tasks have the identical mistake (double product forgotten) in the same line 2, only the numbers differ. After task 1 no thinking needed. Middle.
+- D3 B8 scene 3, practice 2 ("Nach wie vielen Sekunden bist du am Ziel?"): beside the answer field stands the unit "m", but seconds are asked. Wrong content, small/middle. (shot unit-m-for-seconds)
+- D3 B7+B8 exam "Fill the gap" options again do not fit the sentence (B8 Q19 "zeigt vom ___ zum Punkt": Index / Querstrich / tangential / Ursprung). Same fault as B1-B2.
+- D3 B8 exam Q11 "Betrag der mittleren Geschwindigkeit aus der vorigen Aufgabe?" depends on Q10; if Q10 is wrong or skipped, both are lost. Small.
+- D3 B9 exam Q10: "Im Beispiel oben bleibt das Tempo 4 m/s. Ist a = 0?" There is no example above, neither on the screen nor in the question before (Q9 is a fill-the-gap). Only solvable by remembering scene 6. Text taken over from the lesson. Middle. (shot exam-b9-q10)
+  (same Q10: the example it means comes only later as Q15, v1=(4,0), v2=(0,4). So the shuffled order breaks questions that refer to another one, as B8 exam Q11 may do too.)
+- D3 B10 "Grössen, Einheiten und Dimensionen" is a fourth units block (after B1-B3) and comes only after velocity and acceleration. Its goal "Einheiten umrechnen, auch bei Potenzen" was already done in B2/B3. Order odd + repetition. Middle.
+- D3 B10 scene 4 "Regen auf dem Dach": third time the same rain-on-roof example (B2, B3, B10); scene 2 (km/h) is also the third time (B2, B8, B10). Repetition, middle. D4: exercise "Guess first" has it twice more in 3 tasks (38 mm, 42 mm), last questions once more.

@@ -16,7 +16,7 @@ Read exactly these two files first: /home/user/lumen/tools/playthrough/student.m
 ## One simulated day at a time
 The learner sleeps between the days, and so do you: you play **one simulated day**, then you stop, and somebody goes on tomorrow with nothing but the notes. (This keeps the run inside the user's usage limit.)
 1. Read notes/state.md, notes/baseline.md, notes/diary.md (the last days) and the end of notes/knowledge/<subject>.md. When you need something older, search your knowledge file (grep) instead of reading it all: that is the learner remembering. What is not in the notes, the learner has forgotten. On the first day there may be no state.md yet: then just `look`.
-2. `p look` shows where the device is; it counts, also if state.md is a little behind. A day begun earlier is finished first.
+2. `p look` shows where the device is; it counts, also if state.md is a little behind. A day begun earlier is finished first; if that took less than about two hours of simulated time, sleep and play the next whole day too before you end.
 3. Play until Lumen says the day is complete. Then write the notes, `p sleep`, and end.
 4. Save steps, not thinking: `p pick 3` (choose, Check, result, on to the next question), `p answer 5 3,2` (write, Check, result, on), `p go` (press on up to the next question). They show every screen on the way: read them. Use single taps where a screen is new or odd. Write notes for several blocks at once with one command.
 5. Your last message is ONE line: subject, day, blocks complete of all, exams failed, "sleep done" or what is left. If every block is complete: "ALL COMPLETE". Everything else belongs into the notes.

@@ -1,3 +1,4 @@
 # Diary
 - **D1** (28.12.26): 239 min. Blocks 01-1, 01-2, 04-1 complete (exams 14/14, 15/15, 19/19, trainer 3/3), 04-2 until scene 8. Felt easy and clear; much was half known from school. Annoying: every practice question twice word for word within minutes. 4 hours of the same is long.
 - **D2** (29.12.26): 258 min. 04-2 finished (exam 19/19, trainer), 02-1 (14/14), 02-2 (14/14), 05-1 story + exam 19/19 (trainer tomorrow). Good: warm-up questions on return, "What do you still know?" mix. Hard: "Explain Nuklid" before it was taught. Exercises vary (chart, decide, timeline, mark, explain).
+- **D3** (30.12.26): 246 min. 06-1 (exam 19/19, trainer; 06-1 story too), 07-1 (story 29/29, exam 19/19, trainer 3/3), 07-2 (story 34/34, exam 15/15). Also 05-1 trainer, explain tasks 02-1, 04-2 (partly: forgot "fester Abstand vom Kern"), 04-1. 159 of 159 right. Felt easy; calculating with isotopes was the most interesting, new: ausgleichen, Hebelregel, Elektronengas, Modifikationen.

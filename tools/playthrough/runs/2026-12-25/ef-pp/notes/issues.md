@@ -33,3 +33,19 @@
 - D5: three review rounds of 5 back to back (09:10-09:22), each says "Something you learned is fading" although every answer so far was right. Feels endless; "Go on" just leads to the next five. Medium.
 - D6 B8: the story is interrupted after scene 2 of 13 for "Questions that come back - 1 question". Breaks the flow. Small.
 - D6 B8: "Der Krieg, der 1618 begann ... heisst ? Krieg" asked 4 times in 25 minutes (scenes 1, 2, 3, 7), always right. Too much of the same easy question. Medium.
+- D7 B8 exam: Q9/Q11 gaps ("selbstverschuldeten ___": Kindes / Pauk- und Drillschule / Epoche) again solvable by grammar. Small.
+- D7 B9: 6 of the story questions (Es/Triebe, Reiter, Angst, Verdrängung ...) asked twice or three times word for word within 25 min; "die Instanz der Triebe heisst ? " 3x. Pattern as in B1/B8. Medium. Otherwise a very good scene set (Party evening as one thread).
+- D7: day ends with "Everything for today is done" and "0 min left today", but the same screen still offers "Next: Vier Brillen" as the main button. Unclear if one is finished. Small.
+- D8 B10 (Menschenbild): "John B. Watson gab 1913 einer Strömung den Namen ..." asked 4 times word for word in 20 min (scenes 2, 3, 5, 8); "Zwischen Trieb und Verbot vermittelt ... das ?" 3 times; the Bub-räumt-nie-auf question 3 times. Pattern as B1/B8/B9. Medium.
+- D8: review rounds 5 + 5 + 2 in a row (09:09-09:22), then a repetition exercise: 20 min before anything new. Pattern as D5. Medium.
+- D8 B10 overlaps strongly with B9: Freud's Es/Ich/Über-Ich is introduced as new right after the whole block on it, and Eisberg (presupposed in B9) is explained only now: B10 should come before B9. Medium.
+- Good D8: sort exercise (cards into boxes) and the museum with four glasses; cube picture for Kognitivismus fits.
+- D8 B10 exam: Q3/Q8 gaps solvable by grammar ("im ___": positives / Introspektion ...). Options "Psychobiologie" and "Keines" (Q10, Q11): Psychobiologie never introduced. Small.
+- D9 B11 (Vorgehensweise) scene 2: "Was passiert, wenn auf den Ton dauerhaft kein Futter mehr folgt?" is asked, but the scene says nothing about it; only guessable. Term for it not given. Small.
+- D9 B11 scene 3: only "manifester" is explained; then the hidden wish is asked, "Latenter" only by exclusion (explained in the feedback). Acceptable, small.
+- D9 B8 review: "Er verlor Frau und Kinder an die Pest" and next sentence "Mit der Familie, die ihm blieb, ging er ins Exil": sounds contradictory. Small.
+- D9 B11: story interrupted after scene 2 of 9 for 10 review questions (09:10-09:20), all right. As B8. Small-medium. "Folge formt das Verhalten" asked 3x word for word in 30 min.
+- Good D9: scene 9 "one case, four reports" is the best scene so far, exactly what a comparison in an exam needs.
+- D9 B11 ordering exercise: a card already placed shows its rank ("5. Schritt", "6. Verhalten", "3. Vergleich", year), so the last cards are given away by the missing number. Small-medium.
+- D9 B11 exam: Q9 gap "Bei der ___ Konditionierung": only "operanten" is an adjective; Q12 "sind ___": only "wiederholbar" fits. Small (pattern).
+- D9 B12 scene 3 to 4: "Everything for today is done" appears only as a line in the feedback; the button still leads straight into the next scene. Easy to miss. Small.

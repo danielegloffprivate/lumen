@@ -7,3 +7,10 @@
 - Opening the exam overview after each answer costs 1-2 simulated minutes of "reading" every time; on D1 exam 04-1 this added ca. 25 min that a real learner would not need.
 - (own slip) D2, exercise 02-1 'decide', task 2 situation 1: I tapped one time too many and chose an option without wanting to; counted as wrong.
 - D2: with "2 min left today" Lumen still proposes "Block exam, about 17 min": the day plan overruns. small.
+- D3, 07-1 scenes 4-5: balancing equations is taught inside "Atommasse und u", but none of the 19 exam questions nor the 3 trainer exercises tested it. small/medium: easily forgotten.
+- D3, 07-2 mark, task 1: Zinn must be marked as metal although scene 9 calls it a borderline case; "4 to find" helps and the feedback explains it. small.
+- D3, 07-2 exam Q6/Q13 "Fill the gap": options do not fit grammatically ("... Halbmetall ist / leitet ist"), same as D1. small.
+- D3: 159 of 159 right; practice questions again come 2-3x word for word in one story (Wasserstoff 3x, Quecksilber 3x), so nothing challenges me. small/medium.
+- (note) D3, 07-1 gauge "Goldatom": the mass of gold was not taught; a pure guess, costs nothing. fine.
+- D4, 09-1 Remember card: "Edelgase haben acht Valenzelektronen, also vier Paare" - Helium (2, taught in 06-1) is not mentioned as an exception. small.
+- D4: "Elektronenaffinität" has two different definitions: 07-2 explain "Neigung eines Atoms, Elektronen aufzunehmen", 08-3 "Energie, die frei wird, wenn ein neutrales Atom ein Elektron aufnimmt". The learner has to judge himself which counts. small/medium.

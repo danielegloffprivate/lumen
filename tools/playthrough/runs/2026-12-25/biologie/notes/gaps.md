@@ -12,3 +12,7 @@
 - Day 2, B7 "Chromosomen" scene 4: word "Allel" and "heterozygot, also mischerbig" used without saying what an Allel is (variant of a gene is only to be guessed from "Allel A / Allel 0"). (b, check genetics later) small-medium.
 - Day 2, B7 swap exercise: feedback says "Das passt zur Metaphase"; Metaphase never explained yet. (b) small.
 - Day 2: "Allel/heterozygot" (needed in B7 incl. its exam Q3 "heterozygot (Aa)") is explained only in the NEXT block B8 "Gen und Allel". (b) order: B8 should come before B7.
+- Day 2, B9 scenes 4+5: "intermediär" / "kodominant" are asked right after the story that describes them but before the words are explained (only as options). (a) small, guessable from the word.
+- Day 3, B12 "Biokatalysator" scene 2: option and explanation use ΔG before it is explained (scene 3 does it right after). (b, one scene later) small.
+- Day 3, B12 exercise/exam: distractors Vmax, Hemmstoff, "endergonisch", "exergon", Edukte, Coenzym never explained. (b probably / c chemistry) small, only wrong options.
+- Day 3, B13 exam: distractor "Primer" (PCR), Trypsin/Gallensäure not explained. (b gene technology?) small.

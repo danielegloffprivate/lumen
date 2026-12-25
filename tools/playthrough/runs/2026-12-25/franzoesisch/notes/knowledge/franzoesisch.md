@@ -74,3 +74,50 @@
 - Genette: hétérodiégétique (hétéro=autre) absent de l'histoire; homodiégétique (homo=même) présent, p.ex. témoin; autodiégétique (auto=soi-même) héros de sa propre histoire.
 - 3e personne ne fixe pas le point de vue ("Pierre sentait la jalousie monter en lui", Pierre et Jean, Maupassant): focalisation = qui voit / que sait-on: zéro, interne, externe. La personne dit qui parle.
 - transformer 1re -> 3e personne: changer toutes les marques (ma->sa, me->le).
+## 15-1 Liaisons, nasales, lettres muettes (day 2)
+- consonnes finales c d g p r s t x z en général muettes; c f l r s'entendent souvent à la fin d'un mot court (chef). d, p, z muets.
+- liaison = une consonne finale muette se prononce devant une voyelle (deux‿amis [z]).
+- obligatoire: déterminant + nom (un‿enfant, trois‿heures), pronom + verbe (nous‿avons), préposition d'une syllabe + complément (sous‿un abri, en‿avion).
+- interdite: après "et" (toujours, même soigné), devant h aspiré (les | haricots, homards, héros, hibou, hérisson). h muet: liaison (les‿hôtels, un grand‿homme).
+- facultative: après être (ils sont‿arrivés), après un adverbe (très‿aimable). La faire = style soigné; entre amis on l'omet, pas une faute.
+- sons: s, x -> [z]; d -> [t] (grand‿homme, quand‿il pleut); n [n], t [t], p [p] (trop‿aimable).
+- 4 voyelles nasales (l'air passe aussi par le nez): /œ̃/ un, um (lundi, parfum); /ɛ̃/ in, ain, ein (vin, pain, plein); /ɑ̃/ an am en em (blanc, temps); /ɔ̃/ on om (bon, nom, -tion). "un bon vin blanc" = les quatre. enfin = ɑ̃+ɛ̃; content = ɔ̃+ɑ̃.
+- voyelle après n/m ou lettre double: plus de nasale, on prononce le n (bon/bonne, brun/brune, américain/américaine).
+- (15-1, end) verbe + y / en: liaison obligatoire (allons‿y [z]). vingt‿euros, un‿ours [n]. attention = deux nasales ɑ̃+ɔ̃. maison ɔ̃, faisan = vent ɑ̃, brin ɛ̃, brun œ̃.
+## 01-1 Structure et point de vue d'un récit (day 2, scenes 1-5 of 9; rest day 3)
+- schéma narratif = 5 étapes: 1 situation initiale (état stable, calme; lieu + personnages; "chaque dimanche"), 2 élément déclencheur (rompt l'équilibre; "un matin, il reçut une lettre de menace"), 3 péripéties (événements et obstacles qui s'enchaînent, la tension monte jusqu'au point culminant = moment le plus tendu, rien n'est encore résolu), 4 dénouement = élément de résolution (résout le problème, met fin à l'action), 5 situation finale (calme de nouveau; "depuis ce jour, il vit en paix").
+- incipit = premières lignes du texte; explicit = dernières lignes. Pas la même chose que la situation initiale: un récit qui s'ouvre en pleine action a un incipit, mais pas de situation initiale au début.
+- chronologie = ordre des événements dans le temps; le récit n'est pas obligé de la suivre. analepse = retour en arrière (aide à comprendre la psychologie et les actes; "vingt ans plus tôt"); prolepse = saut en avant.
+- focalisation: qui voit et qui sait? interne = seulement ce qu'UN personnage perçoit et ressent, même à la 3e personne (elle voit le geste du frère, mais pas ses pensées). zéro = narrateur omniscient, sait plus que les personnages, connaît les pensées de tous. externe: pas encore expliqué en détail. Genette, Figures III, 1972: trois types.
+- (10-1) français fondamental, définition Lumen: liste de mots et d'indications grammaticales des années 1950 pour enseigner le français aux étrangers. Zipf: fréquence inversement proportionnelle au rang.
+## 01-1 (scenes 6-9, day 3)
+- focalisation zéro: narrateur omniscient, en sait plus que les personnages, connaît les pensées de tous ("Ali mentait, et sa soeur s'en doutait déjà"). externe: comme une caméra, seulement gestes et paroles, jamais pensées/sentiments ("Paul se leva et claqua la porte"). interne: dans la tête d'un seul personnage, avec "je" mais aussi "il/elle" (début de L'Éducation sentimentale, Flaubert).
+- situation finale: stable ne veut pas dire heureux; meilleure (contes) ou pire qu'au début (village détruit).
+- élément déclencheur = aussi "perturbateur". Le point culminant est souvent vers la fin.
+## 15-2 Fluidité, registres, connecteurs (day 3)
+- fluidité = parler de façon continue, aisée, naturelle (sans pauses inhabituelles, faux départs, répétitions). précision = correction grammaticale. complexité = richesse du vocabulaire et des stratégies. Distinctes mais liées. automaticité = utiliser la langue sans réfléchir / sans traduire mot à mot; vient de l'entraînement (raconter souvent à voix haute, mêmes tournures); pas = parler vite.
+- 3 registres: familier (amis; "ne" tombe: Je sais pas; Où tu vas?; claqué, esquinté, vanné = très fatigué; J'en sais rien; T'as quoi). courant (inconnus, magasin, travail; neutre: Je ne sais pas; Où est-ce que tu vas?). soutenu (exposé, discours, jury: vocabulaire riche, inversion Où vas-tu?; passé simple + subjonctif imparfait: Elle exigea qu'il partît / qu'elle vînt; J'ignore la date; Je ne saurais vous le dire; Pourriez-vous me recevoir?; Auriez-vous l'obligeance de...).
+- triplet: passer l'arme à gauche / mourir / trépasser. épuisé = version correcte de claqué.
+- registres = continuum, pas de frontières nettes; on peut changer (ironie); mauvais registre = fausse note.
+- connecteurs relient les idées: énumération d'abord, ensuite (milieu), enfin. cause: parce que, puisque, étant donné que. conséquence: donc, par conséquent, c'est pourquoi, de sorte que. opposition: mais, cependant, en revanche, néanmoins, tandis que. concession: bien que, quoique (+ subj.), même si (+ indicatif), certes. (malgré, car: only seen in option lists, never explained.) but: afin que, pour que (+ subj.). ajout: de plus, en outre. conclusion: en somme, bref, en résumé.
+## 01-2 Article de presse et texte argumentatif (day 3)
+- pyramide inversée (articles d'information, dépêches d'agence = nouvelles courtes envoyées aux journaux): l'essentiel au début; le 1er paragraphe répond à qui, quoi, où, quand, comment, pourquoi; ensuite du plus au moins important. On peut couper par la fin (détails secondaires). Peu de temps -> lire titre + 1er paragraphe.
+- texte argumentatif défend une thèse = point de vue de l'auteur (verbe d'opinion "je suis convaincu que", affirmation catégorique, "il faut"). thème = sujet (titre + champs lexicaux = mots autour d'une même idée; juge, tribunal, avocat, procès -> justice). Pascal: thème le bonheur, thèse "Tous les hommes le recherchent".
+- argument = preuve générale qui soutient la thèse; exemple = cas particulier (une personne, un jour) qui illustre l'argument.
+- convaincre = raison (arguments logiques, donc, or, par conséquent). persuader = émotions (questions, exclamations, tu/vous). délibérer = peser des thèses opposées, hésiter, puis prendre position.
+- raisonnements: concessif (Certes A, mais B: admet provisoirement l'idée adverse puis contredit; finit par SON argument). déductif: général -> particulier; syllogisme = 2 prémisses + conclusion (Tout A est B. Or C est A. Donc C est B). inductif: particulier -> général (plusieurs cas -> règle). par l'absurde: fait semblant d'adopter la thèse adverse pour la rendre ridicule, ironie. par analogie: compare avec une situation semblable.
+- 01-2 types d'arguments: d'autorité (citer un expert / personne reconnue: "Selon la neurologue..."), d'expérience (ce que l'auteur a vu ou vécu), de valeur (principe: justice, liberté, dignité), logique (cause / conséquence), ad hominem (attaque la personne au lieu de ses idées; ne prouve rien).
+- (11-2) mode = forme du verbe (indicatif, impératif, subjonctif, conditionnel); chacun a ses temps.
+- 01-2 exemples de l'examen: Montesquieu fait semblant de défendre l'esclavage = raisonnement par l'absurde; Hugo s'appuie sur la misère qu'il a vue = argument d'expérience.
+## 18-1 Composer ton programme (day 3)
+- triade: poésie = genre lyrique (seul l'auteur parle); théâtre = dramatique (seuls les personnages parlent; nom + réplique); récit/roman = épique (narrateur + personnages). roman épistolaire = fait de lettres. genre argumentatif = essai, pamphlet, fable (défendent une idée).
+- forme (poème, pièce) / registre = ton (comique, didactique, tragique): deux critères; classement ambigu ("comédie en vers"). Liste des genres ni officielle ni figée.
+- règle 3-2-2 (programme de lecture Matura): au moins 3 oeuvres de 3 auteurs différents, 2 époques, 2 genres. Ex.: Racine + Baudelaire + Balzac.
+- XVIe: Montaigne Essais (humanisme), Rabelais, Pléiade (Ronsard, Du Bellay), Marguerite de Navarre L'Heptaméron (recueil de nouvelles; nouvelle = récit court en prose).
+- mouvement = caractéristiques communes; école = mouvement appuyé sur un manifeste (texte qui annonce le programme). Moréas, Manifeste du symbolisme, 1886.
+- XVIIe classicisme: Corneille, Racine, Molière, La Fontaine; le mot n'apparaît qu'en 1820. XVIIIe Lumières: Voltaire, Rousseau, Diderot, Montesquieu.
+- XIXe dans l'ordre: romantisme (Hugo, rompt avec le classicisme) - réalisme (Stendhal, Balzac, Flaubert, Maupassant) - naturalisme (Zola).
+- XXe: surréalisme (Breton, Desnos, Éluard; naît en 1924, surtout poésie), existentialisme (Sartre), nouveau roman (Sarraute), théâtre de l'absurde (Beckett, Ionesco).
+- poésie par date: Villon Le Testament v. 1461 (Moyen Âge); Du Bellay Les Regrets 1558; Lamartine Méditations poétiques 1820; Baudelaire Les Fleurs du mal 1857; Apollinaire Alcools 1913 (sans ponctuation); Éluard Capitale de la douleur 1926.
+- 18-1 théâtre par date: Corneille Le Cid 1637; Racine Phèdre 1677 (tragédie); Molière L'Avare (comédie, sous Louis XIV); Beaumarchais Le Mariage de Figaro 1784 (juste avant la Révolution); Hugo Hernani 1830 (choque: rompt avec le classicisme, refuse ses règles); Rostand Cyrano de Bergerac 1897; Sartre Huis clos 1944; Ionesco La Cantatrice chauve 1950 (lance l'absurde).
+- 18-1 prose par date: Rabelais Gargantua v. 1534; Montaigne Essais 1580 (argumentatif); La Bruyère Les Caractères XVIIe (portraits, critique la société, argumentatif); Voltaire Candide 1759; Laclos Les Liaisons dangereuses 1782 (roman par lettres = épistolaire); Hugo Les Misérables 1862; Zola Germinal 1885; Camus L'Étranger 1942; nouveau roman années 1950.

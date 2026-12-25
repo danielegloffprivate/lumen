@@ -62,3 +62,49 @@
 - Sterntag 23 h 56 min (gegenüber Sternen); mittlerer Sonnentag 24 h, 4 min länger, weil die Erde pro Tag ~1° auf der Bahn weiterzieht. Stern geht täglich 4 min früher auf (30 Tage = 2 h) -> andere Sternbilder. Wahrer Sonnentag schwankt übers Jahr.
 - Bodentempo: Äquator 465 m/s (1670 km/h), 60° halb (232,5), Pol 0 (Kreise werden kleiner).
 - Bahn leichte Ellipse: Perihel (nächster Punkt) ~3. Jan, 147,1 Mio. km; Aphel ~5. Juli, 152,1 Mio. km (gut 3 %). Abstand ist NICHT Ursache der Jahreszeiten (sonst Januar überall Sommer); macht nur Nordwinter etwas milder, Südwinter härter. Ursache: Neigung der Erdachse. Ohne Neigung praktisch keine Jahreszeiten; stärkere Neigung -> grössere Unterschiede.
+- 09 Übung: 360° : 24 h = 15°. Stern heute 22.00 Uhr -> morgen 21.56 Uhr; darum im Winter andere Sternbilder als im Sommer. Tempo Zürich rund 1130 km/h (Kreis kleiner als am Äquator, dort 1670 km/h).
+- 09 Prüfung: Unterschied Perihel/Aphel = 5 Mio. km; mittlerer Sonnentag = Durchschnitt der schwankenden wahren Sonnentage; jeder Punkt ausser den Polen bewegt sich nach Osten.
+## 10 Schiefe Achse: Jahreszeiten, Polartag, Polarnacht
+- Äquator: Tag immer rund 12 h, Temperatur kaum anders, statt Sommer/Winter Regen- und Trockenzeiten (nahe Äquator zwei Regenzeiten). Je weiter weg vom Äquator, desto grösser Jahreszeiten- und Tageslängen-Unterschied (Quito 0° < Rom 42° < Oslo 60°).
+- Einstrahlwinkel: steiles Licht -> kleine Fläche -> mehr Energie pro m²; schräg -> grössere Fläche -> weniger (600 W auf 1,5 m² = 400 W/m²). Sommer = Sonne steiler + Tage länger (obwohl Juli am weitesten weg).
+- Ursache: Äquatorebene ~23,4° gegen die Bahnebene geneigt; Achse zeigt beim Umlauf fast immer in dieselbe Richtung -> mal Nord-, ein halbes Jahr später Südhalbkugel zur Sonne geneigt. Süden um ein halbes Jahr verschoben (Dezember Sydney Hochsommer; April Buenos Aires Herbst).
+- Deklination = über welcher Breite die Sonne senkrecht steht. Junisonnenwende: grösste nördliche (23,4° N), Sommerbeginn Nord; Dezembersonnenwende: grösste südliche, astronomischer Winter Nord; Tagundnachtgleichen (Äquinoktien): 0, Sonne überquert Himmelsäquator. 2024: 20.3., 20.6., 22.9., 21.12.
+- Wendekreise 23,4° N/S (so weit wandert der senkrechte Stand); dazwischen Tropen (46,8 Breitengrade). Polarkreise 90°-23,4° = 66,6°; dahinter Polarzonen. Allgemein Polarkreis = 90° - Achsneigung.
+- Polartag = Sonne geht nicht unter, Polarnacht = geht nicht auf (mind. 1 Tag). Am Polarkreis genau 1 Tag, zum Pol länger, am Pol ~1/2 Jahr. Nordpol: Aufgang einmal, Märztagundnachtgleiche; Untergang September; Sonne kreist fast gleich hoch, höchstens ~23,4° (Höhe = Deklination). Nach dem Untergang wochenlange Dämmerung. Juni-Mitternachtssonne nur nördlich 66,6° N, im Süden dann Polarnacht.
+- Ungleich lange Jahreszeiten: elliptische Bahn, in Sonnennähe (Anfang Jan) stärkere Anziehung -> Erde schneller. Nordwinter ~89 Tage (kürzeste) = Südsommer; Nordsommer ~94 Tage (längste). Darum Polartag in der Arktis einige Tage länger als in der Antarktis.
+- Refraktion: Lufthülle bricht das Licht, hebt die Sonne scheinbar an -> Mitternachtssonne auch wenig ausserhalb der Polargebiete.
+- 10 Merksatz: Mittagshöhe der Sonne schwankt (ausserhalb der Polargebiete) übers Jahr um ±23,4°.
+- 10 Übung: Schatten: kurz am Mittag = steil, lang = flach; kleiner heller Fleck = steil. "Zenit" kam vor (Sonne senkrecht; nur in den Tropen möglich, Zürich nie) [Wort nur aus der Übung]. 21. Juni: Südpol dunkel, Buenos Aires Winteranfang, Nordkap Mitternachtssonne, Zürich längster Tag; 21. Dez.: Südpol Sonne geht nicht unter, Sydney Sommer, Tromsø keine Sonne. Klassischer Irrtum: Abstand zur Sonne.
+## 11 Erdbebenwellen (P, S)
+- P-Welle (Primär = die erste): Druckwelle, longitudinal = Schwingung in Laufrichtung vor/zurück (Spiralfeder). Kruste 5–7 km/s, Mantel über 8 km/s. Läuft durch feste und flüssige Stoffe (Wasser lässt sich zusammendrücken).
+- S-Welle (Sekundär = die zweite): Scherwelle, transversal = quer zur Laufrichtung (geschütteltes Seil), Kruste 3–4 km/s. Nur durch feste Stoffe: Flüssigkeit lässt sich nicht scheren, federt nicht zurück.
+- Raumwellen = P + S (durchs Erdinnere). Oberflächenwellen: nur an der Oberfläche, am langsamsten, zuletzt, grösster Ausschlag. Reihenfolge P, S, Oberfläche.
+- Zeit = Weg : Tempo (270 km : 6 = 45 s). Zeitabstand P–S wächst mit der Entfernung (120 km: 40 s - 20 s = 20 s). Kleiner Abstand = nahe.
+- 1 Station = nur Entfernung -> Kreis; 2 Kreise -> 2 Punkte; 3. Station -> der Ort.
+- Bebenherd = Hypozentrum (Tiefe, Gestein bricht); Epizentrum = Punkt genau darüber an der Oberfläche (epi darüber, hypo darunter).
+- An Materialgrenzen ändern Wellen Tempo und Richtung -> aus vielen Ankunftszeiten liest man den Schalenbau. Bohrlöcher nur ~12 km, Erdmittelpunkt 6371 km. Weit weg kommt P früher als gedacht: lief durch den Mantel (schneller).
+- Andere Seite der Erde: P ja, direkte S nein -> äusserer Kern flüssig. Eismond: S gestoppt, P kommt = flüssiger Ozean.
+- 11 Merke: P wie Schall; S im oberen Mantel ~4,5 km/s; S auch nicht durch Gase.
+## 12 Kruste, Mantel, Kern
+- Modell trennt nach Material = chemische Zusammensetzung: Kruste, Mantel, Kern. Nach unten heisser, mehr Druck, dichter. Oberfläche 2,7 g/cm³, ganze Erde im Mittel 5,5 -> innen viel Dichteres (Eisen).
+- Ozeanische Kruste: Basalt (tiefer Gabbro), 5–8 km. Kontinentale: granitisch (Quarz, Alkalifeldspat), ~35 km, Himalaya bis 80 km, weniger dicht. Beim Zusammenschieben taucht die dichtere ozeanische in den Mantel ab (Dichte zählt, nicht Dicke).
+- Moho (Mohorovičić-Diskontinuität, 1909): Grenze Kruste/Mantel, Dichte steigt sprunghaft; unter Kontinenten viel tiefer.
+- Oberer Mantel bis 660 km: Peridotit (Olivin + Pyroxen); Übergangszone 410–660 km. Unterer Mantel 660–2900 km (2240 km dick), fest wegen hohem Druck (Gestein schmilzt dann erst bei höherer Temperatur). Mantel ~2900 km, ~2/3 der Erdmasse.
+- Bei 2900 km Sprung der Dichte 5 -> 10 g/cm³: äusserer Kern flüssig, Nickel-Eisen, 3000–5000 °C; bewegte Schmelze erzeugt das Erdmagnetfeld. Kern ab 2900, innerer ab 5100 km (Bild), Mittelpunkt 6371 km.
+- 12 Innerer Kern 5100–6371 km (Radius 1271): fest, obwohl heisser, weil der Druck (~3,6 Mio. bar) den Schmelzpunkt von Eisen/Nickel erhöht. Äusserer Kern 2900–5100. Mantel = Silikate mit viel Eisen und Magnesium.
+## 13 Lithosphäre, Asthenosphäre und Erdbebenwellen
+- Tiefste Bohrung Kola 12,3 km (nur Kruste, 0,19 % des Erdradius), KTB 9,1 km; darunter zu heiss. Seismograph = Messgerät für Erdbebenwellen, schaut indirekt hinein. Direkte Mantelproben nur aus Vulkanen (Peridotit-Brocken).
+- Sprung in Tempo/Richtung = Schichtgrenze. Schneller bei ~35 km unter Kontinent = Moho. Keine S-Wellen hinter dem Kern -> äusserer Kern flüssig. Beide Wellen brauchen Stoff, nicht im leeren Weltraum. P und S beide quer durch Planeten = keine durchgehend flüssige Schale.
+- Asthenosphäre (griech. asthenes = schwach): ab ~100 km im oberen Mantel, teilweise geschmolzen, zähplastisch (nicht flüssig, fliesst langsam wie zäher Honig), bremst die Wellen.
+- Lithosphäre: starr, spröde = Kruste + oberster fester Mantel; dicker als die Kruste; in Platten zerbrochen, die auf der Asthenosphäre gleiten. (Lithosphäre 100 km, Kruste 35 -> 65 km Mantelanteil.)
+- Zwei Modelle derselben Erde: chemisch (Material): Kruste/Mantel/Kern, Grenze Moho; mechanisch = rheologisch (Festigkeit; Rheologie = Lehre vom Verformen/Fliessen): Litho-/Asthenosphäre, Grenze tiefer im oberen Mantel. Starr gleich unter Moho = Mantel + Lithosphäre; 200 km fliessfähig = Mantel + Asthenosphäre.
+- 13 Konvektion: heisses Gestein steigt auf, kühlt ab, sinkt (Suppentopf) -> bewegt die Platten; braucht Temperaturunterschiede (Erde ausgekühlt -> Platten stehen still).
+- 01 (Wiederholung Tag 3): Diskontinuierlicher Text = Text, der nicht fortlaufend gelesen wird, z.B. Karte, Diagramm, Tabelle. (war vergessen)
+- 13 Übung: Erde als Kugel mit 100 m Radius -> Kola-Bohrloch nur 19 cm tief. Wissen über Mantel/Kern vor allem aus Erdbebenwellen. S-Wellen werden ab ~100 km langsamer (weiches, teilweise geschmolzenes Gestein).
+## 14 Magmatite und Sedimentgesteine
+- Anatexis = Aufschmelzen von Gestein in der Tiefe -> Magma. Lava = dasselbe Material an der Oberfläche. Erstarrt -> Magmatit (Erstarrungsgestein).
+- Plutonit: langsam in der Tiefe -> grosse, sichtbare Kristalle; Granit (Feldspat, Quarz, Glimmer). Ans Licht: Hebung + Erosion der Decke (Mio. Jahre). Vulkanit: schnell an der Oberfläche -> winzige Kristalle; Basalt (dunkel, hart). Basaltsäulen: Lava schrumpft beim Abkühlen, reisst in Sechsecken, Risse wachsen nach unten.
+- Verwitterung = Gestein zerfällt an Ort und Stelle. Physikalisch (Stoff bleibt gleich): Frostsprengung (Wasser dehnt sich beim Gefrieren um ~1/11 aus), Salzsprengung (Salzkristalle in Ritzen), Insolation (Wechsel heiss/kalt, Wüste). Chemisch (Wasser löst Stoff auf): Auslaugung von Kalk/Salz -> Höhlen.
+- Sedimentgestein: Verwitterung -> Transport (Fluss, Wind, Eis, Brandung) -> Ablagerung -> Diagenese (Druck neuer Schichten presst zusammen, verkittet). Sand -> Sandstein. Marin = aus dem Meer, terrestrisch = Festland (Dünen, Seen).
+- Merkmale der Sedimentgesteine: Schichtung + Fossilien (nicht in Magmatiten).
+- Arten: klastisch (griech. zerbrochen, Bruchstücke: Sandstein); chemisch (aus Wasser ausgefallen beim Verdunsten: Steinsalz, Gips, Kalisalz); organogen = biogen (von Lebewesen: Muschelkalk, Kreide, Korallenkalk, Kohle aus Pflanzen, Erdöl aus Kleinstlebewesen).

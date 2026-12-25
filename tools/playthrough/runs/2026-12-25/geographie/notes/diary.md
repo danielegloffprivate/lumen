@@ -1,3 +1,7 @@
 # Diary
 **Day 1 (Mo 28.12.26)** 4 h 4 min. Blocks 01-04 (Karten, Klimadiagramme, Statistiken, Luft-/Satellitenbilder) complete. Exams 4/4 passed, all 100 %. 227/227 right.
 Felt: easy, method blocks, clear short texts. Tiring: the same practice question comes back word for word after 1-3 min, up to 4 times. Nothing really hard; exam options often give the answer away.
+**Day 2 (Di 29.12.26)** 4 h 10 min. Blocks 05-08 complete (Lage/Massstab, Beziehungen und Wandel, Raumanalyse, Massstabsebenen), exams 4/4 passed (8 of 8 so far, none failed). Block 09 Erdrotation: story + exercise done (3/3 right), exam still open.
+(Written at the end of the day after a memory break: numbers from `status`; exam percentages of day 2 were not noted, so unknown.) Felt: the exercise of 09 was short and easy, it repeats numbers straight from the story.
+**Day 3 (Mi 30.12.26)** 4 h 21 min (09:00-13:37). Exam of 09 passed 14/14; blocks 10 (schiefe Achse, 15/15), 11 (Erdbebenwellen, 15/15), 12 (Kruste, Mantel, Kern, 14/14) complete. Block 13 (Lithosphäre/Asthenosphäre): story + exercise done, exam tomorrow. 12 of 82 blocks, 12 exams passed, 0 failed. All story questions right; one explanation only half known ("Diskontinuierlicher Text" forgotten).
+Felt: good, stories with pictures and real reasons, small sums help. Harder: two models of the Earth (chemical / mechanical). Tiring: identical questions again after a few minutes.

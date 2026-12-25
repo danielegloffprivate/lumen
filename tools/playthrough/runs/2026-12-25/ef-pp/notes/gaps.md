@@ -13,3 +13,7 @@
 - D5 B7 end summary: "Schulpflicht", "Freiarbeit", "Elementarbildung", "Lernen durch Tun" stand only in "Remember" (or as an option in scene 4), never explained in a scene. small (a).
 - D6 B7 exam Q4: options "Polarisation der Aufmerksamkeit" (Montessori) and "Pansophie" (Comenius): terms never taught, never explained afterwards. (a) small here, but probably wanted knowledge.
 - D6 B3 repetition exercise: "Die pädagogische Intervention hat subsidiär zu bleiben" in own words: "subsidiär" never explained (a), chosen by exclusion. small. Learned from it: subsidiär = nur eingreifen, wenn es das Kind allein nicht schafft.
+- D7 B9 (Freud Instanzen) scene 1: "Vielleicht kennst du Freuds Eisberg: bewusst, vorbewusst, unbewusst" is presupposed, never taught before (a, maybe later). small-medium: difference vorbewusst/unbewusst unclear.  -> D8: taught in B10 scene 4 (so b: order wrong).
+- D7 B7 explain: model answer "1657; erste systematisch aufgebaute Didaktik der Neuzeit" had not been in my notes of the story (a or only in the glossary). small.
+- D9 B12 scene 1: "Du weisst: Zuerst kommen die Basisangaben" and scene 2 "Du erinnerst dich: Das Glaubensbekenntnis des savoyischen Vikars steht im vierten Buch": neither the five books of "Émile" nor the Vikar were taught before (a; maybe b). small, the screen gives the answer itself.
+- D9 B12: "Wahlwerk" used as a known word, never explained (that you choose a work for the exam). (a) small.

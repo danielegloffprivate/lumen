@@ -21,3 +21,15 @@
 - (TOOL) Day 2, block 10 exercise "Höre das Ende einer Phrase": the clock jumps over the chords, so I can neither hear nor see which chord is last. I guessed by exclusion (Halbschluss).
 - Day 2, block 10 same task: options Ganzschluss / Halbschluss / Vollkadenz are not exclusive: C-F-G-C ends as Ganzschluss AND is a Vollkadenz. The question "Wie schliesst sie?" could have two right answers. Small.
 - Keyboard picture ("Watch the keys"): keys of earlier chords seem to stay lit together with the new ones (kad.png), so by eye you can't tell the chords apart. Perhaps the tool; not sure.
+- Day 2, block 11 "AB und ABA": scene 2/3 say "Ein Marsch erklingt", "Welche Form hörst du?" with no sound; answered from the text only. Same as block 9. Medium.
+- (TOOL) Day 2, block 11 exercise "Welche Form ist es?" (3 listening tasks): the clock jumps between pictures, lit keys show no order (aba.png). All three guessed: 1 and 2 wrong at the first go (one also a slip on a shifted button number), 3 right by luck. Says nothing about hearing.
+- Day 2, block 12 scene 6: "Everything for today is done" pops up in the middle of the story, right before the 5 "Last questions"; the block exam is then left for tomorrow. The learner must decide himself to finish. Small.
+- Day 2, block 11 exam: Q1/Q12 (Dominante), Q3/Q4/Q9 (ABA) ask the same facts again; gap options senseless again ("endet oft auf der ___: Zweiteilige Form (AB) / Marx"). Small, same as block 1-2.
+- Day 2 end page: "248 of 248 answers right", although the listening exercise of block 11 ended with 33% (1 of 3). Exercises seem not to count there. Too flattering. Small.
+- Day 3, block 14 exercise "Kann dieser Ausschnitt ein Gregorianischer Choral sein?": pictures show only c d e f lit; chose "nur eine Linie" by eye. (tool, no hearing)
+- Day 3, ORDER: blocks jump Notre-Dame (1200) -> Appenzeller Streichmusik (19th c.) -> Generalbass (1600-1800). No overview of the epochs yet, so I can't place them on a time line. Medium.
+- Day 3, blocks 13-17: same word-for-word repetition (each practice question returns 2 scenes later and again in "Last questions"); 226 of 227 right. Same as block 1. Medium.
+- Day 3, block 14/15/16: no real sound of a chant, organum or Hackbrett in the story, although the text says "Welche Singweise hörst du?". Same as blocks 9, 11. Medium.
+- (TOOL) Day 3, block 16 exercise "Spiele auf jedem ersten Schlag einen Viertel, dann Achtel": tapping in time impossible, "Show me and move on", 66%. Same as block 3.
+- Day 3, "Who or what is it?" (block 15) solved three times with 1 clue: only one option fits already the first clue ("Meinen richtigen Namen kennt niemand"). Small. "More clues cost nothing" contradiction again (blocks 13, 15).
+- Day 3, block 17 scene 7: "Everything for today is done" pops up in the middle of the story again. Small (as block 12).

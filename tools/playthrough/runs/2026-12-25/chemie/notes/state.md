@@ -8,5 +8,7 @@ Dir: /tmp/claude-0/s/814436315727/scratchpad/learners/chemie . Helper wrappers a
 - Story begin: ./q tap 4 / tap 1 / tap 3 (o=1) or 3/1/2 (o=0). Recall questions come in same order as the practice questions were; the 5 "last questions" are the next five in this queue.
 - After story: tap 2+o Continue, tap 2 next.
 Daily routine: play until "Everything for today is done"/"Nothing left today", close with tap 1, write notes, ./p sleep.
+- Better than m/w/c in stories (D3): `./q think 5 / pick <nr>` and `./q think 5 / answer <field nr> <text>`: show result and next question. Range slider: `./p type <nr> <value>`. Explain: ./ex "text", then tap 5 solid / 4 partly / 3 not yet, tap 3 next.
+- Exam reading, Skip numbers: MC 8+o (first question 7+o), true/false 6+o (first 5+o), number field 15+o. After reading ./r, then hand in with ./p tap 2+o.
 ## Now
-D2 done. Next: ./p sleep, then trainer 05-1, then what Lumen proposes. (Exam o: .o file set by ./b)
+D3 done (30.12.26), 10 of 76 blocks complete, slept (now 31.12.26 09:00). Next: D4 (31.12.26): ./p look, take what Lumen proposes (tomorrow: "slate covered in dots").

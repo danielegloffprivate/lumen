@@ -1,11 +1,10 @@
 # State
-- Finished day 1 (28.12.26). Next: sleep, then tap Next (exercise Monroe, B5).
+- Finished day 3 (30.12.26), slept. Next: day 4 (31.12.26): `look`, Next/Continue Mega Story; expected: explain B3 in own words, exercise and exam of B15 (Napoleon).
+- Complete: B1-B14. Story of B15 (Napoleon) done, exam open.
 ## How I work (commands)
-- short command: /tmp/claude-0/s/814436315727/scratchpad/gq <actions> (= p with a display filter only, notes/q). "look" for full view.
-- Pattern: choice: tap X / tap CHECK / tap CHECK (second tap = Next). Cloze: type 3 word / tap 4 / tap 4. Numbers: type 3 n / tap 14 / tap 4. Exam: tap answer / tap 8 (T/F 6). Last exam question: ... / tap 2 (hand in) / tap 2 / tap 2.
-- Sort/timeline/clue exercises: one card per call.
-- Things to watch: B5 said "Kuba an Deutschland verkaufen" 1870 (Germany founded 1871 - check once taught). Does a later block explain Aufklärung, Franz. Revolution, Wiener Kongress, Heilige Allianz?
-- Day 1 done, slept; now day 2 (29.12.26).
-- After day: diary, state, then "sleep" and "look".
-- RULE (LEARNER.md last section): knowledge file = only screen content, complete but short, after each block; doubts to issues.md; exam answers only from knowledge file.
-- baseline.md counts fully in the exam but must never be changed.
+- notes/q <actions> (= p with a display filter only). "notes/q look" or "p look" for full view.
+- `notes/q pick N`, `notes/q answer N word`, `go`. Guess-the-number exercise: type 3 n / tap 5.
+- `notes/q tap N / go` shows each new screen fully once. Exam: `tap <answer> / tap 8` (8 = Next with 4 options, 6 with True/False, 7 on question 1). "What do you still know?" round: after the answer choose Guessing (lower number) or Sure (higher).
+- Exam (old note): tap answer / tap Check; last question then hand in. Sort/timeline/clue exercises: one card per call.
+- Things to watch: B5 said "Kuba an Deutschland verkaufen" 1870 (Germany founded 1871 - check once taught). Napoleon/Terror came in B12-B15; Wiener Kongress only touched in B15: does a later block explain it, and the US civil war?
+- RULE: knowledge file = only screen content, complete but short, after each block; doubts to issues.md; exam answers only from knowledge file or baseline.md (never change baseline).

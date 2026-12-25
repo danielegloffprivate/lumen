@@ -1,7 +1,10 @@
 # state
-Helpers in /tmp/claude-0/s/814436315727/scratchpad/dt (only shorten output / join taps): r = last 2 screens, e = last screen, q = all. xread = read whole exam by skipping; x "6 3t 5 ..." = enter my answers q1..n (t = true/false, s = 3 options), then `q tap 2` to hand in.
-Story: 3 options -> tap N / tap 6 / tap 6; 4 options -> tap N / tap 7 / tap 7; text -> type 3 W / tap 4 / tap 4. End: tap 2 / tap 2.
-Day loop: play until "Done for today", then sleep, look.
-Next: day 2 (after sleep), block 03-2 scene 3.
-RULE: knowledge file only from app screens, complete but short (LEARNER.md last section "Rule for the exam"). Exam checker compares with screen log.
-Next: day 3, exam of 14-1. hand = hand in + continue + begin next.
+Day 3 (30.12.) finished, slept. 11 of 46 blocks complete, 0 exams failed.
+Done: 01-1 02-1 05-1 03-1 03-2 03-3 08-1 04-1 14-1 15-1 19-2. Story of 19-1 done; its exercise and exam are next (day 4 starts with explaining 03-3 Satzbau).
+RULE: knowledge only from the app's screens, complete but short; the exam checker compares with the screen log.
+Use plain ./p or my own helpers in this folder (they only join taps / hide repeated lines):
+- f <actions>: p without the buttons that are always there. f pick 3 / f answer 3 Wort / f go / f tap 2
+- r <option> <number of Sure>: review question with "How sure are you?" (3 options: Sure = 6, 4 options: Sure = 7), then on. Text ones: f answer 2 Wort. End of round: f tap 3 (Done) / tap 2 / go
+- xread: shows all exam questions, stops on the last; then xb N N ...: my options for q1..qn (entered backwards); then f tap 2 (overview) and tap "Hand in".
+- "Read the scene again" and "Intro" show old text if notes are missing.
+Do not use the old dt helpers. "go" does not press "See result", "Done", "Continue Mega Story".

@@ -6,3 +6,9 @@
 - D2 B40-2 scene 9: "Der Zusatzgewinn ist etwa (m-1)/(2m)·i_nom^2" thrown in without reason, unit (it is an interest share, not €) or exercise. (a) never explained. Small/annoying.
 - D2 B08-3 scene 4: sin and cos used right away ("v_x = v cos β, v_y = v sin β") without defining them as ratio Ankathete/Hypotenuse, Gegenkathete/Hypotenuse; (c) Mathematik (trigonometry) / maybe (b). Medium for someone who never met them; formula can be copied.
 - D2 B08-3 scenes 7-9, 14: Hangabtrieb with F_G=m·g, g=9.81 m/s², and "mittlere Beschleunigung" (m/s²) used before acceleration is introduced: (b) taught D3 in B08-4 scene 4. Small.
+- D3 B08-4 scene 22 "Ableiten": rule t²→2t, t→1 given as pure recipe in two sentences, no reason, no rule for t³ etc. (c) Mathematik. Small, recipe enough for the tasks.
+- D3 B08-1 scene 8/9: tan^-1/sin^-1 = "Umkehrfunktion", explained with a calculator recipe; enough. sin(2β)=2 sinβ cosβ only "steht in der Formelsammlung": (c) Mathematik (Trigonometrie). Small.
+- D3 B08-2 scene 5: "Eine volle Runde ist der Winkel 2π im Bogenmass" - Bogenmass (radian) never explained, here or before. (c) Mathematik (Trigonometrie), maybe (b). Small-medium: formula can be copied, meaning stays unclear.
+- D4 B08-2 scene 7: "Mit F = m a folgt ..." - Newton's law F=m·a is used as known, never introduced. Also a=ω²r is just stated, no reason why. (b) dynamics block probably later / (c) Physik GF. Small-medium: formula can be copied.
+- D4 B08-2 scene 9: symbol f and unit Hz used for what was n and s^-1 before, without saying they are the same. (a). Small, seen from the example.
+- D4 B08-2 scene 13/14: "Rechne im Bogenmass", "Taschenrechner auf Bogenmass stellen": still no explanation of what Bogenmass is or how to convert (only 2π/3 = 120° in a feedback). (c) Mathematik. Medium: without it cos π cannot be understood.

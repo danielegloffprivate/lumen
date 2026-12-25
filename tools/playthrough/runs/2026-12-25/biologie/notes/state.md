@@ -6,5 +6,8 @@ Tiles exercise: tapped tile goes to top; tiles that were before it move +1, thos
 133 blocks, ~7 legs/day. Notes after each block; diary+state after each day; day over -> `p sleep`.
 RULE: knowledge file = only what screens taught, complete but short; it is all I may use in the exam (LEARNER.md "Rule for the exam"). Doubts about app content -> issues.md.
 ./c = filter for card sorting (hides boxes, check their order first).
+Better exam way: answer forward, `./s tap ANSWER / tap 8` (4 options), true/false `tap ANSWER / tap 6` (question 1: tap 5); at the end `./p tap 2` = hand in. Use `./l pick N` / `./l answer 3 WORD` in stories.
+Punnett exercise ("genes"): marked cell, press allele/child button; button order of children changes per task.
+Clue exercise: `tap 2` = next clue; answer only when sure.
 ## Where
-Day 1 done. Day 2: B5 exam ok, B6 Mikroskop complete, B7 Chromosomen started.
+Day 2 done (30.12. morning after sleep). B1-B10 complete = 10 of 133. Next: day 3, `p look`, continue Mega Story (B11, ecosystem story with a forester).

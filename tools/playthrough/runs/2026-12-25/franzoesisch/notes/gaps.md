@@ -4,3 +4,6 @@
 - D1 11-1 scene 8 (small, a): extra -t- in "a-t-il" used, not explained.
 - D2 11-3 scene 3 (small, a/b): "Elle les leur a envoyées" shows participle agreement with preceding COD; never explained so far.
 - D2 15-1 (medium, a): phonetic alphabet (IPA) used from the first scene, never introduced.
+- D3 15-2 scene 4 (small, a): subjonctif imparfait (partît, vînt) shown only as sign of the soutenu register, its forms are not taught.
+- D3 15-2 scene 12 (small, a): "à cause de" as an option, never explained; "en somme" asked before it is taught (found by elimination).
+- D3 01-2 exam Q5 (small, a): Montesquieu's text on slavery not taught, but the question explains itself.

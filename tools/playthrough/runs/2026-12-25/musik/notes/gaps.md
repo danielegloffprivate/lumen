@@ -4,3 +4,9 @@
 - Day 1, block 2 scene 7: options "rit." and "a tempo" asked before they are explained; solved by exclusion. small.
 - Day 1, block 5 scene 4: question "Welche Tonleiter ist das?" with options "harmonisch"/"natürlich" before these words were ever explained. Guessed. (b, one scene later) small.
 - Day 1, block 5: the word "Tetrachord" is never in a scene, it first appears in the "Remember" list ("Eine Durtonleiter besteht aus zwei Tetrachorden") and the exercise then asks "Baue ab d einen Dur-Tetrachord". (a) small, the pattern is given.
+- Day 2, block 12 scene 6: "Obertöne" and "Grundton" (of a sound) are used in the picture without explanation of what an overtone is. (a so far) small.
+- Day 2, block 12 scene 3: "Welcher Knorpel bildet den Adamsapfel?" asked before told; can be worked out from picture + text. small.
+- Day 3, block 14 scene 2: "Welche Singweise hörst du?" (neumatisch/melismatisch/syllabisch) before any of the words is explained; marked "Guess first", explained right after. Guessed wrong (syllabisch). (b, one scene later) small. Scene 1 "acht Kirchentonarten": only named, not which ones. (a so far) small.
+- Day 3, block 15 scene 1/3: questions ask names not yet told ("Parallelorganum", "Magnus liber organi" next to "Liber Usualis"); solved by the word itself / exclusion; confirmed right after. small.
+- Day 3, block 16 exam Q11: the word "Saitenchöre" was never explained (and "Stimmwirbel"); answerable without. (a) small.
+- Day 3, block 17 scene 8 practice: "Triosonate" named as answer, never explained; solved by the date. (a so far) small. Scene 6: "Basso continuo" next to "Basso ostinato"/"Concertino" before told; guessed from "fortlaufend". small.

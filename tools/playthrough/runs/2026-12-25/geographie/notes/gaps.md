@@ -3,3 +3,11 @@
 - D1 b03 summary: Netzdiagramm, Punktdiagramm only named, never shown. (a) small.
 - D1 b03 sc1 option "linear oder logarithmisch" before scene 3 explains it. (b) very small.
 - D1 b04 general: "Meile/acre" conversions given; ok.
+- D3 b10 sc4: "Himmelsäquator" used (Tagundnachtgleiche: "überquert sie den Himmelsäquator") without any explanation. (a) small.
+- D3 b10 summary: "Mittagshöhe der Sonne schwankt um ±23,4°" stands only in the Remember list, never explained or practised in the story. (a) small.
+- D3 b10 exercise task 2: "In den Tropen kann die Sonne im Zenit stehen", "In Zürich ... im Zenit": the word "Zenit" was never explained (story says "senkrecht"). (a) small, guessable.
+- D3 b11 (Erdbebenwellen): uses Kruste, Mantel, "äusserer / innerer Kern" (sc1, sc9, exercise task 3) before block 12 "Kruste, Mantel, Kern" introduces them. (b) small (crust/mantle/core known from school, outer/inner not).
+- D3 b12 sc2 question "Du bohrst zwei Löcher bis zur Moho": word "Moho" explained only in sc3. (b) very small.
+- D3 b12 sc3 options "Gutenberg-/Conrad-Diskontinuität" never explained there. small.
+- D4 b14 sc4 question "Wie heisst die Verfestigung zu Sedimentgestein": Diagenese was not in the scene text (only seen as a wrong option in sc3, "Diagenese (Verfestigung)"). (a) small, guessable.
+- D4 b14 sc2/4 options "Metamorphit", "Metamorphose, Gneis" before the metamorphic rocks are taught. (b) very small.

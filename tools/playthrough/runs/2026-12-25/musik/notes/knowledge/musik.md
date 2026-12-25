@@ -76,3 +76,61 @@
 - Kadenz = Schlussformel aus Akkorden, rundet ab wie Satzzeichen. Vollkadenz I-IV-V-I = T-S-D-T (C-F-G-C).
 - Andere Tonarten: Leiter abzählen. G-Dur: T G, S C, D D (d-fis-a). D-Dur: S G. F-Dur: S B (b-d-f), D C (c-e-g).
 - Halbschluss: Zeile endet auf der Dominante, offen wie Komma. Ganzschluss: V-I, wie Punkt.
+
+## Block 11 AB und ABA: Formen hören und benennen
+- Gleiche Teile = gleicher Buchstabe, neuer Teil = neuer Buchstabe, verändert = Strich (A'). Drei verschiedene Teile A-B-C.
+- Liedform = einfachste Satzform, Begriff von Adolf Bernhard Marx 1839, gilt auch für Instrumentalmusik.
+- Zweiteilig: zwei klar getrennte Abschnitte, A-B (oder A-A'). 1. Teil endet oft offen auf der Dominante (Komma), 2. führt zur Tonika zurück. Die meisten Tänze und Märsche.
+- Dreiteilig A-B-A: Anfang, Kontrast, Rückkehr des Anfangs (z.B. "Alle Vögel sind schon da"). Die Rückkehr unterscheidet ABA von AB.
+- Kontrast im Mittelteil: andere Tonart (oft Dominante oder gleichnamige Molltonart; C-Dur -> G-Dur oder c-Moll), oder bei gleicher Tonart neue Melodie/neuer Charakter.
+- Da-capo-Arie (da capo = von Anfang an): A-B-A', Wiederkehr mit Verzierungen der Sängerin, vom Publikum erwartet. Barockoper + Oratorium. Händel "The trumpet shall sound" im "Messias".
+- Menuett-Trio-Menuett = ABA, Trio = kontrastierender Mittelteil B; beim 2. Mal Menuett ohne Wiederholungen. Bei Haydn/Mozart meist 3. Satz der Sinfonie.
+
+## Block 12 Atmung, Kehlkopf, Resonanz: So funktioniert deine Stimme 
+- Drei Teile: Atmung = Motor, Stimmlippen (im Kehlkopf) = Tonerzeuger, Resonanzräume = Verstärker.
+- Atmung: Zwerchfell = Muskel unter der Lunge; beim Einatmen zieht es sich zusammen und senkt sich, Bauch wölbt sich vor, Lunge gross, Luft strömt ein. Bauchatmung füllt die ganze Lunge gleichmässig; Brustatmung (Schultern hoch) nur den oberen Teil, Ton gepresst.
+- Ton entsteht beim Ausatmen. Stütze = Gleichgewicht von Atemdruck und Spannung der Stimmlippen. Kerzentest: flackert = Luft entweicht ungenutzt; ruhig = Atem wird zu Klang.
+- Kehlkopf, 5 Knorpel: Schildknorpel (vorne, Adamsapfel), Ringknorpel, zwei Stellknorpel (hinten; drehen sich, öffnen/schliessen den Spalt), Kehldeckel (verschliesst beim Schlucken die Luftröhre, macht keinen Ton). Stimmlippen von oben = V, vorne am Schildknorpel, hinten an den Stellknorpeln.
+- Stimmlippen: Einatmen offen + entspannt; Singen aneinandergelegt. Luft drückt sie auseinander, Unterdruck zieht sie zusammen; schnelles Öffnen/Schliessen = Primärton (leise, geräuschhaft). Ohne Luftstrom kein Ton.
+- Hoher Ton: stärker gespannt, schneller. Lange Stimmlippen = langsamer = tiefer; kürzer, schmaler, gespannter = höher. Neugeborenes 6 mm, Sopranistin 15, tiefer Bass 25. Kehlkopf wandert bei hohen Tönen meist hinauf, bei tiefen hinunter. Kammerton a 440 pro Sekunde, Oktave tiefer 220, höher 880.
+- Resonanzräume: Rachen, Mundhöhle, Nasenhöhle; geben Kraft, Volumen, Klangfarbe (auch Zahnstellung, Zungengrösse, Lippenform). Gleicher Grundton, verschieden starke Obertöne. Kehlkopf bewusst tiefer = Rachenraum grösser = dunkler, voller, wärmer.
+
+## Block 13 Instrumente: Tonerzeuger, Anregung, Resonator, Familie
+- Ordnung von Hornbostel und Sachs (1914): danach, was zuerst schwingt (nicht Material, nicht Spielweise). Chordophone = Saiten (Violine, Gitarre, Klavier, Harfe; chorde = Saite). Idiophone = Selbstklinger, Material selbst (Triangel, Glocke, Xylophon, Becken). Membranophone = Fell (Trommel, Pauke). Aerophone = Luft (Flöte, egal ob Holz/Metall). Elektrophone = mit Strom, von Sachs erst 1940 ergänzt.
+- Chordophone feiner: Zithern = nur Saiten + Träger (Klavier); Lauten = mit Hals + Korpus (Gitarre, Violine, Cello). Anregung: gestrichen (Violine), gezupft (Gitarre), Tasten (Klavier).
+- Aerophone, Anregung: Luftstrahl auf Kante (Flöte, Blockflöte, Lippenpfeife der Orgel), Rohrblatt lässt Luft stossweise durch (Oboe, Klarinette, Fagott), schwingende Lippen (Trompete, Posaune). Bläser brauchen keinen Resonanzkörper; bei Zungenpfeifen der Orgel ist der Becher Resonator.
+- Resonanzkörper: schwingt mit, gibt Klang lauter an die Luft; Saite allein bewegt wenig Luft. Beim Klavier = Resonanzboden (Holzplatte). Eigenfrequenzen = Tonhöhen, bei denen ein Körper besonders gut mitschwingt; guter Körper hat viele über den ganzen Tonumfang. Grösser = tiefere Eigenfrequenzen (Kontrabass 180 cm, Violine 60 cm; Viola grösser als Violine).
+- E-Gitarre: Tonabnehmer nimmt Saitenschwingung auf, elektrisch verstärkt, kein Resonanzkörper nötig. Elektroakustischer Wandler = z.B. Lautsprecher, macht aus Strom Luftbewegung.
+- B13 Übung: Maultrommel = Idiophon (kein Fell, gezupft am Mund). Klavier: Hämmer bringen Saiten zum Klingen.
+
+## Block 14 Gregorianischer Gesang
+- Merkmale: einstimmig, unbegleitet (ursprünglich), lateinisch, kein Takt, Rhythmus frei nach den Worten; Texte meist aus der Bibel, v.a. Psalmen. Acht Kirchentonarten = Tonleitern, älter als Dur/Moll. Beim Alleluia singt der Kantor (nicht erklärt). Wurzel fast aller westlichen Musik.
+- Singweisen: syllabisch = meist 1 Ton pro Silbe (Gloria, Credo, Text zügig); neumatisch = wenige (etwa 2-4); melismatisch = viele Töne pro Silbe (Alleluia). Melisma = lange Tonkette auf einer Silbe. Melismatisch dauert bei gleichem Text länger.
+- Notation: Neumen (ab 9. Jh.) = Zeichen über dem Text ohne Linien, Gedächtnisstütze, zeigen ungefähren Verlauf, keine genaue Tonhöhe. Guido von Arezzo um 1025: vier Linien -> genaue Tonhöhe, vom Blatt singen (kein Takt). Daraus Quadratnotation (eckige Köpfe).
+- Graduale = Gesänge der Messe; Antiphonale = Gesänge des Stundengebets (Gebetszeiten am Tag).
+- Name: nach Papst Gregor I. (um 600); er hat sie NICHT komponiert (Legende), sollte ehrwürdig, gottgegeben wirken. "cantus gregorianus" erst im 9. Jh.
+- B14 Übung: Hymnus "Ut queant laxis": jede Zeile beginnt einen Ton höher: ut re mi fa sol la (c d e f g a) -> daraus do re mi fa sol la. Dorisch = erster Kirchenton: auf d nur weisse Tasten (d e f g a h c d), klingt wie Moll, hat aber grosse Sexte d-h.
+
+## Block 15 Notre-Dame-Epoche (Paris, um 1200)
+- Organum = früheste Mehrstimmigkeit, aus dem Gregorianischen Choral. vox principalis = Choralmelodie, vox organalis = hinzugefügte Stimme. Parallelorganum: 2. Stimme strikt parallel, meist eine Quarte tiefer (c->g, a->e). Quelle: Musica enchiriadis, um 895. Später freier, auch gegeneinander.
+- Notre-Dame-Schule: etwa 1160/80 bis 1230/50. Neu: Choral (Cantus firmus) liegt unten (seit dem 12. Jh.), neue Stimmen darüber; komponiert (vorher ausgearbeitet) statt beim Singen erfunden.
+- Magnus liber organi (Organa für Messe + Stundengebet): Léonin begann es; Pérotin kürzte und ersetzte Abschnitte = Klauseln.
+- Quadruplum = Organum mit vier Stimmen; Pérotin: Viderunt (Weihnachten), Sederunt. Eine Choralsilbe dauert manchmal minutenlang, 3 Oberstimmen bewegen sich über dem langen Ton.
+- Modalrhythmus: sechs rhythmische Modi = feste Muster aus langen und kurzen Tönen (z.B. lang-kurz), damit die Stimmen sich treffen. Einstimmige Gregorianik brauchte das nicht.
+- Anonymus IV = unbekannter Engländer, schrieb um 1270-1280 fast alles, was wir wissen; unsicher, weil Jahrzehnte später + viele Handschriften verloren.
+- Motette: Sänger legten neue Texte auf die Oberstimmen der Klauseln. Ars antiqua = "alte Kunst", 13. Jh.
+
+## Block 16 Die Appenzeller Streichmusik
+- Original Appenzeller Streichmusik = 5 Instrumente: 2 Geigen, Hackbrett, Cello, Kontrabass. Um 1800 meist Trio (Geige, Hackbrett, Bass); Quintett erst Ende 19. Jh., Vorbild Streich-Quintett Appenzell (gegründet ca. 1892-1895). Keine Ländlermusik; stützt sich auf Musik des 19. Jh.
+- Rollen: 1. Geige Melodie; 2. Geige zweite Stimme in Terzen/Sexten darunter; Walzer: Kontrabass "Bum" auf 1, Cello "pa-pa" auf 2 und 3 mit Doppelgriffen (= Bogen streicht zwei Saiten zugleich); Hackbrett begleitet rhythmisch scharf, löst Akkorde in Einzeltöne auf (Achtel/Sechzehntel), improvisiert, spielt Soli mit der Melodie. Manche Tänze aus Innerrhoden in Moll. Danach oft mehrstimmiger Gesang.
+- Hackbrett: trapezförmiger Kasten, 110-130 Messingsaiten, mit zwei Ruten (Hämmerchen, zwischen Zeige- und Mittelfinger) geschlagen. Steg teilt Saite in zwei Töne (kurz = höher); andere Saiten laufen durch Löcher in voller Länge = tiefer. Früher an vielen Höfen, vom Spinett (Tasten, gezupfte Saiten) verdrängt.
+- Andere Besetzungen: Klavier statt Cello, Handorgel/Schwyzerörgeli statt Geigen; mit Blasinstrumenten = Stegreifmusik. Naturjodel ohne Worte: Rugguusseli (Innerrhoden), Zäuerli (Ausserrhoden).
+
+## Block 17 Generalbass: der bezifferte Bass (story done, exam open)
+- Generalbass = notierte Basslinie + Ziffern darunter; Ziffern = Intervalle über dem Basston (Basston = 1), der Spieler ergänzt die Akkorde aus den Tönen der Tonart. Melodie (Violine) und Bass sind ausgeschrieben, die Akkorde nicht.
+- Keine Ziffer = Grunddreiklang: Basston+Terz+Quinte (C: c e g; F: f a c; G: g h d; D in C-Dur: d f a, nicht fis).
+- 6 = Terz + Sexte = Sextakkord (E: g c; A: c f; H: d g). 7 = Terz, Quinte, Septime = Septakkord, Vierklang (D: f a c; A: c e g; F: a c e). 6 über 4 = Quarte + Sexte, keine Terz = Quartsextakkord (C: f a).
+- Einzelnes Kreuz/b ohne Zahl ändert die Terz: E mit # -> gis, D mit # -> fis, C mit b -> c es g. Basston bleibt.
+- Basso continuo ("fortlaufender Bass") = Akkordinstrument (Cembalo, Orgel, Laute, Theorbe) + Bassinstrument (Cello, Gambe, Fagott). Beide Rollen nötig.
+- Ausführung improvisiert: gebrochen, verziert, andere Lage erlaubt; Akkord austauschen nicht. Aussetzen = aus Ziffern konkrete Akkorde machen; ausgesetzter Generalbass in modernen Ausgaben = Vorschlag des Herausgebers, nicht Pflicht.
+- Zeit: ca. 1600-1800, Hugo Riemann: "Generalbasszeitalter"; kam mit dem Stil der Klassik im letzten Viertel des 18. Jh. aus der Mode, Reste bis ins 19. Jh. (Kirchenmusik). Typisch: Triosonate von 1700.

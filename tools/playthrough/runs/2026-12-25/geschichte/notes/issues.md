@@ -13,3 +13,13 @@
 - D2 B9 exercise "Guess the number": wording "Your guess is 1 Stunden too high." mixes English and wrong German plural. Small.
 - D2 B9 exercise: "Wie viele Menschen lebten in der Schockstadt Manchester ungefähr?" gives no year; not taught either. Small.
 - D2 B10: after Industrialisierung the path returns to Philadelphia 1787 (US-Verfassung), content partly repeated from B4 ("Konföderationsartikel", checks and balances) - no time line order: USA 1607-89 -> 1823 -> France 1789 -> industry -> USA 1787. Confusing order. Medium.
+- D2 B10: the 5 "Last questions" are the practice questions from 5-15 minutes earlier with identical numbers (13x2=26, 14-2=12, 96x2/3=64): answered from memory, nothing recalculated. Same kind as the B6 line. Small.
+- D2 B10 / B4: B4 (as I noted it) puts Madison on Jefferson's side against the Federalists, B10 shows him as author of the Federalist Papers beside Hamilton and Jay; scenes 3-7 of B10 do not explain the change of sides. Small-medium.
+- D3 B12 sc.5 cloze "Die 1792 gewählte Versammlung ... heisst ?": typed "Konvent" -> accepted, but the solved sentence shows "Nationalkonvent", a word the scene never used. Small.
+- D3 B11 exercise "Catch the error": NOT a fault: the wrong sentence is struck through on the screen (picture d3-fix-mistake); only the words-only view hides that.
+- D3 B12 exam: Q8 "Die Republik wurde am 21. September 1792 vom Nationalkonvent ausgerufen. True/False" gives away Q12 "Am 21. September 1792 rief der Nationalkonvent die ___ aus". Same kind as B5 exam. Q9 gap "Vorbild von ___": only one option is a person. Small-medium.
+- D3 B13: repeats B8 and B12 to a large part (Ballhaus, Bastille, 26.8., Zensus, Direktorium) in the same day; the learner answers from B12. The better overview comes last. Medium.
+- D3 B13 exam: Q12 (True/False "Verfassung von 1793 trat wegen des Krieges nie in Kraft") and Q13 ("wurde angenommen, trat aber nie in Kraft") ask the same fact back to back. Gap distractors again nonsense (Q11 one year, Q14 one place). Small-medium.
+- D3 B14 sc.6: "Am 24. März 1804 wird der Code civil verkündet" - doubt about the day (outside knowledge, not used by the learner: usually given as 21 March 1804). Please check against a source. Small-medium.
+- D3 B14 exam: Q2 (Wieland true/false) and Q4 (Wieland zuerst begeistert, später ernüchtert) ask the same fact. Q10 "wurde zum ___ gekrönt" next to options "civil", "absolutistische": gives itself away. Small.
+- D3 B15 cloze "bis zu 25 000 ? zu stellen": typed "Soldaten" -> accepted, solved sentence shows "Mann". Fine, only noted.

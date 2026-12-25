@@ -13,3 +13,7 @@
 - Day 2, B6 "Eucyte im Mikroskop" scene 10: text ends with the neighbour picture ("So sieht eine Tierzelle aus") and then the Stroma; question "Was für eine Zelle ist das?" - unclear which cell "das" is. Minor.
 - Day 2, B6 scene 9: the question asks for the name Golgi-Apparat, but the scene itself never names it (only known from the drawing in B5). Minor.
 - Day 2, order: B7 "Chromosomen" uses Allel/heterozygot before B8 "Gen und Allel" explains them. Swap the two. Medium.
+- Day 2, B9 exam Q15: alleles written "R" and "w", although the block taught that the recessive one gets the SAME letter in small (R/r). Minor.
+- Day 2, order: after Genetics B7-B9 the plan jumps to Ecology (B10 "Biotop und Biozönose"), no link to what came before. Minor (perhaps meant as interleaving).
+- Day 3, exam overview: each "Next" after answering an open question from the overview goes back to the overview (same as B2 note); via overview one exam took 24 simulated min. My way of working, not normal.
+- Day 3, B13 exam: Q15 (true/false "pH-Optimum von Pepsin liegt bei 1,5 bis 3") gives away the gap of Q4 ("pH 1,5 bis ___"). Also Q4 options are odd ("denaturiert", "aktiven"), the number is the only one that fits. Minor.
