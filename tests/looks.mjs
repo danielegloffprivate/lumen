@@ -85,6 +85,12 @@ async function check(page, id) {
       await checkScreen(page, where(`${width} px ${size}`), { few: 10 });
     }
   }
+  // iOS paints the space behind the clock in the colour of this box, and blurs the page there when it doesn't fit its rules.
+  const clock = await page.evaluate(() => {
+    const el = document.querySelector('#clock-ground'), s = getComputedStyle(el), box = el.getBoundingClientRect();
+    return [s.position, box.top === 0 && box.width >= innerWidth * 0.9 && box.height > 10, s.opacity, s.visibility, s.backgroundClip, /^rgb\(/.test(s.backgroundColor), document.querySelector('meta[name$="status-bar-style"]').content].join(' ');
+  });
+  if (clock !== 'fixed true 1 visible text true default') problem(id, `the box behind the clock: ${clock}`);
   const now = await page.evaluate(() => [document.documentElement.dataset.look, JSON.parse(localStorage.getItem('lumen-errors') || '[]').map((e) => `${e.page} ${e.text}`).join(', ')]);
   if (now[0] !== id) problem(id, `could not be loaded, ${now[0]} was shown`);
   if (now[1]) problem(id, `noted errors: ${now[1]}`);

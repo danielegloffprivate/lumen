@@ -108,6 +108,17 @@ if (/access_token=|type=signup|error_description=/.test(location.hash)) {
 }
 
 /* ---------------- start ---------------- */
+// An installed app that begins below the phone's clock: iOS still counts the clock in 100lvh, so Home would be too tall.
+if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) {
+  const root = document.documentElement;
+  const measure = () => {
+    if (parseFloat(getComputedStyle(root).getPropertyValue('--safe-t'))) root.style.removeProperty('--screen');
+    else root.style.setProperty('--screen', `${root.clientHeight}px`);
+  };
+  measure();
+  addEventListener('resize', measure);
+}
+
 const idle = (fn, timeout = 4000) => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout }) : setTimeout(fn, 300));
 const loaded = new Promise((r) => { if (document.readyState === 'complete') r(); else window.addEventListener('load', r, { once: true }); });
 

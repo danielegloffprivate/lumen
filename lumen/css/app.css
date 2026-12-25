@@ -168,7 +168,10 @@ kbd { padding: 0 var(--s1); border: 1px solid var(--line); background: var(--bg-
 /* ==== 4. Page ==== */
 #app { max-width: 720px; margin: 0 auto; padding: calc(var(--safe-t) + var(--s3)) var(--side-r) calc(var(--safe-b) + var(--s6)) var(--side-l); }
 section { margin-top: var(--s5); }
-/* Behind the phone's clock */
+/* Behind the phone's clock: an app added since iOS 26 begins below the clock. iOS fills the space above with the colour of a fixed
+   box at the top, as wide as the screen and more than 10px high; without one it blurs the page there. The box paints nothing itself. */
+#clock-ground { position: fixed; inset: 0 0 auto; z-index: 2147483647; height: 12px; pointer-events: none; background-color: var(--bar, var(--bg)); -webkit-background-clip: text; background-clip: text; }
+/* Icons added before that lie under the clock (--safe-t is not 0) and have a strip of their own. */
 body::before {
   content: ""; position: fixed; inset: 0 0 auto; z-index: 30; height: var(--strip-h); pointer-events: none;
   background: var(--strip);
@@ -515,8 +518,8 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 .map { flex: 1 1 0; position: relative; min-height: 190px; margin-inline: calc(-1 * var(--page)); overflow: hidden;
   -webkit-mask-image: linear-gradient(transparent, #000 14%, #000 97%, transparent); mask-image: linear-gradient(transparent, #000 14%, #000 97%, transparent); }
 .map svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-/* On the Home Screen of an iPhone 100svh leaves out the status bar. */
-@media (display-mode: standalone) and (orientation: portrait) { .home { min-height: calc(100lvh - var(--safe-t) - var(--safe-b) - 3rem); } }
+/* On the Home Screen of an iPhone 100svh leaves out the status bar, and 100lvh counts it although an app may begin below it (--screen, app.js). */
+@media (display-mode: standalone) and (orientation: portrait) { .home { min-height: calc(var(--screen, 100lvh) - var(--safe-t) - var(--safe-b) - 3rem); } }
 .contours path { stroke: var(--contour); stroke-width: 1.1; }
 .trail { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 1 7; stroke-linecap: round; }
 .trail.lit { stroke: var(--accent-sign); stroke-width: 3; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.2s var(--out); }
