@@ -6,7 +6,7 @@
   'use strict';
   // The look chosen in Settings (core/look.js), before anything is painted: its colours, its stylesheet and the colour
   // behind the phone's clock. Written into the page, so the first paint waits for it. The colours are a copy of LOOKS.
-  var LOOK_BARS = { daylight: '#24568f', prism: '#000000', timetable: '#2230c9', lamplight: '#3a2434', trail: '#143d30', connection: '#c60018' };
+  var LOOK_BARS = { daylight: '#24568f', prism: '#000000', timetable: '#2230c9', lamplight: '#3a2434', trail: '#143d30', connection: '#eb0000' };
   var look = 'night';
   try { look = localStorage.getItem('lumen-look') || look; } catch (e) { /* storage blocked */ }
   if (!Object.prototype.hasOwnProperty.call(LOOK_BARS, look)) look = 'night';

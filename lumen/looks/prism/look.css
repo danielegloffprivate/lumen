@@ -1,1 +1,263 @@
-/* prism. Everything stands under html[data-look="prism"]; the colours are in css/looks.css. */
+/* Prism: white light, black ink, and one flat colour per subject. The subject you are in floods the screen.
+   One angle, 8 degrees, for every cut: tilted shapes stand behind the text (::before), so that no word is ever cut off.
+   Everything stands under html[data-look="prism"]; the other colours are in css/looks.css. */
+
+/* Archivo, SIL Open Font License 1.1, see fonts/OFL-archivo.txt and fonts/fonts.css */
+@font-face { font-family: "Archivo"; src: url("fonts/archivo.woff2") format("woff2"); font-weight: 400 800; font-stretch: 100% 125%; font-display: swap;
+  unicode-range: U+20-17A, U+218-219, U+303-308, U+394, U+3A9, U+3BC, U+2010-2011, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+207F-2089, U+2099-20AC, U+2113, U+2190-2194, U+2205, U+2211-2212, U+2215, U+2219-221A, U+221E, U+2229, U+222B, U+2248, U+2260-2265; }
+@font-face { font-family: "Archivo Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"); font-weight: 400 549; font-stretch: 100% 106%;
+  size-adjust: 98.3%; ascent-override: 89.3%; descent-override: 21.4%; line-gap-override: 0%;
+  unicode-range: U+20-17A, U+218-219, U+303-308, U+394, U+3A9, U+3BC, U+2010-2011, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+207F-2089, U+2099-20AC, U+2113, U+2190-2194, U+2205, U+2211-2212, U+2215, U+2219-221A, U+221E, U+2229, U+222B, U+2248, U+2260-2265; }
+@font-face { font-family: "Archivo Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 550 900; font-stretch: 100% 106%;
+  size-adjust: 98.2%; ascent-override: 89.4%; descent-override: 21.4%; line-gap-override: 0%;
+  unicode-range: U+20-17A, U+218-219, U+303-308, U+394, U+3A9, U+3BC, U+2010-2011, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+207F-2089, U+2099-20AC, U+2113, U+2190-2194, U+2205, U+2211-2212, U+2215, U+2219-221A, U+221E, U+2229, U+222B, U+2248, U+2260-2265; }
+@font-face { font-family: "Archivo Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 400 900; font-stretch: 107% 118%;
+  size-adjust: 115.2%; ascent-override: 76.2%; descent-override: 18.2%; line-gap-override: 0%;
+  unicode-range: U+20-17A, U+218-219, U+303-308, U+394, U+3A9, U+3BC, U+2010-2011, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+207F-2089, U+2099-20AC, U+2113, U+2190-2194, U+2205, U+2211-2212, U+2215, U+2219-221A, U+221E, U+2229, U+222B, U+2248, U+2260-2265; }
+@font-face { font-family: "Archivo Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 400 900; font-stretch: 119% 125%;
+  size-adjust: 128.5%; ascent-override: 68.3%; descent-override: 16.3%; line-gap-override: 0%;
+  unicode-range: U+20-17A, U+218-219, U+303-308, U+394, U+3A9, U+3BC, U+2010-2011, U+2013-2026, U+2030-2033, U+2039-203A, U+2044, U+2070-2079, U+207F-2089, U+2099-20AC, U+2113, U+2190-2194, U+2205, U+2211-2212, U+2215, U+2219-221A, U+221E, U+2229, U+222B, U+2248, U+2260-2265; }
+
+/* ==== 1. Subjects: one strong colour each, related ones are neighbours. --c fills, --o writes on it, --g writes on white ==== */
+html[data-look="prism"] [data-subject="deutsch"] { --c: #de0f2c; }
+html[data-look="prism"] [data-subject="franzoesisch"] { --c: #ff6b1a; --g: #b34000; }
+html[data-look="prism"] [data-subject="italienisch"] { --c: #ff8a3d; --g: #a84600; }
+html[data-look="prism"] [data-subject="englisch"] { --c: #ff9d0a; --g: #935500; }
+html[data-look="prism"] [data-subject="spanisch"] { --c: #ffb224; --g: #8a5600; }
+html[data-look="prism"] [data-subject="mathematik"] { --c: #ffd500; --g: #7a6200; }
+html[data-look="prism"] [data-subject="am"] { --c: #f2c300; --g: #7a6000; }
+html[data-look="prism"] [data-subject="wr"] { --c: #bfe000; --g: #586800; }
+html[data-look="prism"] [data-subject="biologie"] { --c: #00a65a; --g: #007a42; }
+html[data-look="prism"] [data-subject="bio-chemie"] { --c: #00b588; --g: #007a5c; }
+html[data-look="prism"] [data-subject="chemie"] { --c: #00b9b4; --g: #007774; }
+html[data-look="prism"] [data-subject="griechisch"] { --c: #4cb8f0; --g: #0b6a9c; }
+html[data-look="prism"] [data-subject="physik"] { --c: #1440ff; }
+html[data-look="prism"] [data-subject="physik-am"] { --c: #0b5bd8; }
+html[data-look="prism"] [data-subject="geschichte"] { --c: #7418dc; }
+html[data-look="prism"] [data-subject="latein"] { --c: #8d3fd1; }
+html[data-look="prism"] [data-subject="philosophie"] { --c: #5a2bd0; }
+html[data-look="prism"] [data-subject="geographie"] { --c: #b80fbd; }
+html[data-look="prism"] [data-subject="pp"] { --c: #c2188c; }
+html[data-look="prism"] [data-subject="ppp"] { --c: #c2188c; }
+html[data-look="prism"] [data-subject="bg"] { --c: #ff5a9d; --g: #c01560; }
+html[data-look="prism"] [data-subject="musik"] { --c: #ff86a8; --g: #b81a50; }
+html[data-look="prism"] [data-subject="russisch"] { --c: #b3122a; }
+html[data-look="prism"] [data-subject] {
+  --o: #000; --card-mix: 32%; --o-tint: 0 0 0;
+  --accent: var(--c, #1440ff); --accent-ink: var(--o); --accent-tint: var(--o-tint); --accent-sign: var(--g, var(--c, #1440ff));
+  --accent-soft: color-mix(in srgb, var(--accent) 13%, #fff); --accent-line: color-mix(in srgb, var(--accent) 50%, #fff);
+  --head: var(--accent); --head-text: var(--o); --head-muted: var(--o); --head-edge: var(--o); --head-tint: var(--o-tint);
+  --head-bg-2: color-mix(in srgb, var(--accent) 86%, #000); --head-card: color-mix(in srgb, var(--accent), #fff var(--card-mix)); --head-card-2: var(--head-card);
+  --head-accent: var(--o); --head-accent-ink: var(--accent); --head-sign: var(--o); --head-good: var(--o); --head-bad: var(--o); --head-warn: var(--o);
+}
+html[data-look="prism"] :is([data-subject="deutsch"], [data-subject="physik"], [data-subject="physik-am"], [data-subject="geschichte"], [data-subject="latein"], [data-subject="philosophie"], [data-subject="geographie"], [data-subject="pp"], [data-subject="ppp"], [data-subject="russisch"]) { --o: #fff; --card-mix: 14%; --o-tint: 255 255 255; }
+
+/* ==== 2. Type and the one angle ==== */
+html[data-look="prism"] {
+  --cut: 8deg; --t: .1405; /* tan(8deg): every slanted edge in this look */
+  --s: calc(min(100vw, 720px) * var(--t)); /* how far a cut rises over the whole width */
+  --w-strong: 650; --w-head: 800;
+}
+@media (min-width: 600px) { html[data-look="prism"] { --cut: 4.5deg; --t: .0787; } } /* wide: a flatter cut, or it would run through the words */
+html[data-look="prism"] :is(h1, h2, h3, .as-h2, .ask, .wordmark, .plan-goal, .px-next, .mega-btn b, .btn-main b, .score-ring b, .stat b, .subject-name, .mark):not(.section-title, .group) {
+  font-family: var(--font-head); font-weight: 800; font-stretch: 125%; letter-spacing: -.03em; line-height: 1.12;
+}
+html[data-look="prism"] :is(h3, .as-h2, .ask, .stat b, .mark):not(.group) { font-stretch: 112%; letter-spacing: -.02em; line-height: 1.25; }
+html[data-look="prism"] .topbar h1 { font-size: 1.5rem; line-height: 1.08; hyphens: auto; }
+html[data-look="prism"] .topbar.long h1 { font-size: clamp(1.5rem, 7vw, 2.1rem); }
+html[data-look="prism"] h1:not(.section-title, .greeting, .topbar h1) { font-size: clamp(1.7rem, 8.4vw, 2.4rem); line-height: 1.04; hyphens: auto; }
+html[data-look="prism"] .panel > summary h2 { font-size: 1.2rem; }
+html[data-look="prism"] :is(.section-title, .group) { color: var(--text); font-size: var(--t-m); }
+html[data-look="prism"] .exam-title b { font-stretch: 100%; font-weight: 650; font-size: var(--t-m); }
+html[data-look="prism"] .narration { font-size: 1.0625rem; line-height: 1.6; }
+
+/* ==== 3. Tiles and buttons everywhere ==== */
+html[data-look="prism"] :is(.iconbtn, .topbar .btn.ghost) { background: none; box-shadow: none; color: var(--text); }
+html[data-look="prism"] .iconbtn .icon { stroke-width: 2.4; }
+html[data-look="prism"] .topbar > .iconbtn:first-child { margin-left: -12px; }
+html[data-look="prism"] .topbar > .iconbtn:last-child { margin-right: -12px; }
+/* The filled button leans like every cut. Its shape and shadow stand behind the words. */
+html[data-look="prism"] :is(.btn.primary, .update-banner .btn, .btn-main.primary) { position: relative; isolation: isolate; background: none; box-shadow: none; font-weight: 800; font-stretch: 112%; }
+html[data-look="prism"] :is(.btn.primary, .update-banner .btn)::before {
+  content: ""; position: absolute; inset: 0 3px; z-index: -1; background: var(--accent); box-shadow: var(--lift); transform: skewX(calc(-1 * var(--cut)));
+}
+html[data-look="prism"] .btn.primary:disabled::before { box-shadow: none; }
+html[data-look="prism"] :is(.btn.on, .btn[aria-pressed="true"], .pill.on) { background: var(--text); color: var(--bg); box-shadow: var(--lift-s); }
+html[data-look="prism"] .pick-row > .btn[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+/* A press: the tile goes down a little. No tilt, no glow; both would show the rectangle behind a cut. */
+html[data-look="prism"] :is(.live, .glow, .live.press, .glow.press) { background-image: none; filter: none; }
+html[data-look="prism"] .live { transition: transform .22s var(--out), background-color .15s, border-color .15s; }
+html[data-look="prism"] .live.press { transform: translateY(3px); box-shadow: var(--lift-s); transition: transform .08s; }
+html[data-look="prism"] :is(.btn.primary, .mega-btn, .btn-main).live.press { box-shadow: none; }
+html[data-look="prism"] .glow.press { opacity: .62; }
+/* Switches and tabs: black is on */
+html[data-look="prism"] .seg { padding: 0; gap: 0; background: var(--bg-2); }
+html[data-look="prism"] .seg button { min-height: 48px; }
+html[data-look="prism"] .seg button.on { background: none; color: #fff; }
+html[data-look="prism"] .seg.seg.seg:not(.glides) button.on { background: #000; }
+html[data-look="prism"] .seg.seg.seg.seg > .seg-thumb { background: #000; transform: skewX(calc(-1 * var(--cut))); border-inline: 0; }
+/* Progress in leaning pieces */
+html[data-look="prism"] :is(.dots, .story-bar) { padding-inline: 1px; }
+html[data-look="prism"] :is(.dots, .story-bar) i { height: 12px; transform: skewX(calc(-1 * var(--cut))); }
+html[data-look="prism"] .story-bar i { background: rgb(var(--tint) / .28); }
+html[data-look="prism"] .dots i { background: rgb(var(--tint) / .16); }
+html[data-look="prism"] .dots i.on { background: var(--accent-sign); }
+html[data-look="prism"] .dots i.cur { background: var(--text); }
+html[data-look="prism"] .bar { height: 8px; }
+html[data-look="prism"] :is(.option.picked, .option[aria-pressed="true"]:not(.right, .wrong)) { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+html[data-look="prism"] .options > .option.picked:not(.right, .wrong) { position: relative; padding-right: 2.6rem; }
+html[data-look="prism"] .options > .option.picked:not(.right, .wrong)::after { content: ""; position: absolute; right: .85rem; top: calc(50% - 10px); width: 20px; height: 20px; background: currentColor; -webkit-mask: var(--tick) center / contain no-repeat; mask: var(--tick) center / contain no-repeat; }
+html[data-look="prism"] .mark { background: var(--accent); color: var(--accent-ink); font-size: 1rem; letter-spacing: -.02em; clip-path: polygon(0 0, 100% 0, calc(100% - 5.6px) 100%, 0 100%); width: 46px; padding-right: 4px; height: 40px; }
+html[data-look="prism"] .page-links .mark { background: none; color: var(--text); width: 28px; clip-path: none; padding: 0; }
+html[data-look="prism"] :is(.figure.drawn, .drawings .figure) { box-shadow: none; }
+html[data-look="prism"] .calc-key.equals { background: #000; }
+html[data-look="prism"] .calc-key.digit { box-shadow: 0 1px 4px rgb(24 36 96 / .2); }
+html[data-look="prism"] .sheet { background: #fff; }
+html[data-look="prism"] .sheet-head { background: #fff; box-shadow: 0 6px 14px rgb(var(--shade) / .1); }
+html[data-look="prism"] .calc { box-shadow: 0 -10px 30px rgb(24 36 96 / .22); }
+html[data-look="prism"] .calc-screen { background: var(--bg-2); }
+
+/* ==== 4. The menu: a white sheet with one long cut, over the flood ==== */
+html[data-look="prism"] #sidebar { width: min(96vw, 420px); padding-inline: 0; box-shadow: none; clip-path: polygon(0 0, 100% 0, calc(100% - 100dvh * var(--t)) 100%, 0 100%); }
+html[data-look="prism"] .scrim { background: var(--accent); }
+html[data-look="prism"] .scrim::after { content: ""; position: absolute; inset: -10% auto -10% -200px; width: calc(min(96vw, 420px) + 200px - 50dvh * var(--t)); background: #000; box-shadow: 0 0 34px 6px rgb(0 0 60 / .55); transform: skewX(calc(-1 * var(--cut))); }
+html[data-look="prism"] .side-head { padding: 0 34px 0 var(--page); margin-bottom: var(--s3); }
+html[data-look="prism"] #sidebar nav a, html[data-look="prism"] #sidebar nav button { gap: 14px; width: 74%; min-height: 60px; padding-left: var(--page); font-weight: 800; font-stretch: 125%; font-size: clamp(1.1rem, 6vw, 1.6rem); letter-spacing: -.035em; white-space: nowrap; }
+html[data-look="prism"] #sidebar nav .icon { color: inherit; stroke-width: 2.3; }
+html[data-look="prism"] #sidebar nav a.active { position: relative; isolation: isolate; background: none; color: var(--accent-ink); }
+html[data-look="prism"] #sidebar nav a.active::before { content: ""; position: absolute; inset: 0 0 0 -20px; z-index: -1; background: var(--accent); transform: skewX(calc(-1 * var(--cut))); }
+html[data-look="prism"] #sidebar .side-quick { border: 0; margin-top: var(--s3); }
+html[data-look="prism"] #sidebar .side-quick :is(a, button) { width: 62%; min-height: 50px; font-size: var(--t-l); font-weight: 650; font-stretch: 100%; letter-spacing: 0; }
+
+/* ==== 5. Home ==== */
+html[data-look="prism"] .home { --s: calc(min(100vw, 460px + 2 * var(--page)) * var(--t)); }
+html[data-look="prism"] .px-home { flex: 1; display: flex; flex-direction: column; }
+html[data-look="prism"] .greeting { margin: var(--s2) 0 0; font-size: clamp(1.45rem, 7.2vw, 2rem); text-align: left; position: relative; z-index: 1; max-width: 76%; }
+html[data-look="prism"] .where { margin: var(--s2) 0 0; text-align: left; position: relative; z-index: 1; max-width: 62%; }
+html[data-look="prism"] .px-flood { flex: 1 1 auto; display: grid; position: relative; isolation: isolate; min-height: 40svh; max-height: 560px; margin: calc(var(--s) * -.2) calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); }
+html[data-look="prism"] .where:not([hidden]) + .px-flood { margin-top: 0; }
+html[data-look="prism"] .px-flood::before { content: ""; position: absolute; inset: calc(var(--s) / 2) 0; z-index: -1; background: var(--accent); box-shadow: 0 14px 26px rgb(24 36 96 / .2); transform: skewY(calc(-1 * var(--cut))); transition: transform .22s var(--out); }
+html[data-look="prism"] .px-flood:has(.press)::before { transform: translateY(4px) skewY(calc(-1 * var(--cut))); transition-duration: .08s; }
+html[data-look="prism"] .px-flood:has(.done)::before { background: var(--bg-2); }
+html[data-look="prism"] .mega-btn { position: relative; place-items: start; align-content: space-between; gap: var(--s3); min-height: 0; background: none; box-shadow: none; text-align: left; }
+html[data-look="prism"] .mega-btn:not(.px-flood *) { isolation: isolate; padding: 20px 28px; color: var(--accent-ink); --fit: 1.45rem; }
+html[data-look="prism"] .mega-btn:not(.px-flood *)::before { content: ""; position: absolute; inset: 0 8px; z-index: -1; background: var(--accent); box-shadow: var(--lift); transform: skewX(calc(-1 * var(--cut))); }
+html[data-look="prism"] .mega-btn:not(.px-flood *) > span:last-child { max-width: none; }
+html[data-look="prism"] .px-flood .mega-btn { grid-template-rows: auto 1fr auto; align-content: stretch; padding: calc(var(--s) + 18px) var(--side-r) 30px var(--side-l); }
+html[data-look="prism"] .mega-kicker { font-size: var(--t-l); font-weight: 650; }
+html[data-look="prism"] .mega-btn b { font-size: clamp(1.15rem, var(--fit, 9vw), 2.9rem); line-height: 1.03; letter-spacing: -.04em; text-wrap: wrap; hyphens: var(--hyphens, manual); }
+html[data-look="prism"] .mega-btn > span:last-child { display: grid; font-size: var(--t-l); font-weight: 650; line-height: 1.35; max-width: min(62%, 15em); }
+html[data-look="prism"] .mega-btn .s-sep { display: none; }
+html[data-look="prism"] .mega-btn span span { font-size: inherit; }
+html[data-look="prism"] .mega-btn .s-detail::first-letter, html[data-look="prism"] .mega-btn .s-min::first-letter { text-transform: uppercase; }
+html[data-look="prism"] .px-flood .mega-btn::after { content: ""; position: absolute; right: calc(var(--side-r) + 2px); bottom: calc(var(--s) + 8px); width: 48px; height: 54px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+html[data-look="prism"] .home .day-status { margin: 10px calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); }
+html[data-look="prism"] .home .day-status > :not(.px-day) { margin: var(--s2) var(--side-r) 0 var(--side-l); }
+html[data-look="prism"] .home .px-beam { padding-left: var(--side-l); }
+
+/* The day: a white beam that splits into the legs */
+html[data-look="prism"] .px-day { display: flex; align-items: stretch; margin-block: 28px; }
+html[data-look="prism"] .home[data-state="loading"] .day-status { min-height: 170px; } /* the flood keeps its size when the numbers come */
+html[data-look="prism"] .px-beam { position: relative; isolation: isolate; flex: 0 1 auto; display: grid; align-content: center; gap: 0; min-height: 60px; margin: 0; padding: 8px 20px 8px 14px; color: var(--text); }
+html[data-look="prism"] .px-beam::before { content: ""; position: absolute; inset: 0 4px 0 0; z-index: -1; background: #fff; box-shadow: 0 7px 16px rgb(24 36 96 / .24), 0 0 2px rgb(24 36 96 / .3); transform: skewX(calc(-1 * var(--cut))); transform-origin: 100% 50%; }
+html[data-look="prism"] .home .px-beam::before { left: -20px; }
+html[data-look="prism"] .px-beam b { font-size: clamp(1rem, 4.9vw, 1.2rem); font-weight: 800; font-stretch: 112%; letter-spacing: -.02em; line-height: 1.2; white-space: normal; }
+html[data-look="prism"] .px-beam .num { white-space: normal; }
+html[data-look="prism"] .px-beam span { font-size: var(--t-s); font-weight: 600; line-height: 1.3; }
+html[data-look="prism"] .bare .px-beam { visibility: hidden; width: 0; min-height: 38px; padding: 0; flex: none; }
+html[data-look="prism"] .mega-btn > span.skeleton:last-child { width: 45%; max-width: 45%; overflow: hidden; max-height: 1.4em; }
+html[data-look="prism"] .px-rays { position: relative; flex: 1 1 0; min-width: 84px; }
+html[data-look="prism"] .px-rays svg { position: absolute; left: 0; top: -40%; width: 100%; height: 180%; }
+html[data-look="prism"] .px-rays .ray { stroke: #fff; stroke-width: 2; vector-effect: non-scaling-stroke; }
+html[data-look="prism"] .px-rays .t0 { fill: color-mix(in srgb, var(--accent) 46%, #fff); }
+html[data-look="prism"] .px-rays .t1 { fill: color-mix(in srgb, var(--accent) 33%, #fff); }
+html[data-look="prism"] .px-rays .t2 { fill: color-mix(in srgb, var(--accent) 22%, #fff); }
+html[data-look="prism"] .px-rays .lit { fill: var(--accent); }
+html[data-look="prism"] .px-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s2) var(--s3); margin-top: var(--s2); }
+html[data-look="prism"] .mini-link { width: auto; margin: 0; color: var(--text); font-weight: 650; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+html[data-look="prism"] .px-foot > :is(.wins, div) { flex: 1 0 100%; margin: 0; text-align: left; }
+html[data-look="prism"] .home .add-btn { margin: 0; padding: 0 16px 0 12px; font-weight: 650; order: 0; }
+
+/* Between the steps */
+html[data-look="prism"] .mega-stage .day-status { padding: 0; background: none; box-shadow: none; }
+html[data-look="prism"] .btn-main { align-items: flex-start; text-align: left; padding-inline: 22px; min-height: 76px; }
+html[data-look="prism"] .btn-main b { font-size: 1.3rem; font-stretch: 118%; line-height: 1.12; }
+html[data-look="prism"] :is(.break-bar, .load-bar) { height: 14px; }
+
+/* ==== 6. A scene ==== */
+html[data-look="prism"] .story-head { margin-bottom: var(--s4); padding-bottom: var(--s3); background: var(--bg); }
+html[data-look="prism"] :is(.story-head, .px-exam) :is(.iconbtn, .intro-btn) { background: none; box-shadow: none; color: var(--text); }
+html[data-look="prism"] .story-head .intro-btn { padding-inline: var(--s2); font-size: var(--t-m); }
+html[data-look="prism"] .px-title { position: relative; isolation: isolate; background: none; margin: calc(-1 * var(--s4)) calc(-1 * var(--side-r)) var(--s4) calc(-1 * var(--side-l)); padding: var(--s2) var(--side-r) calc(var(--s) + 6px) var(--side-l); }
+html[data-look="prism"] :is(.px-title, .px-exam)::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--head); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--s)), 0 100%); }
+html[data-look="prism"] .px-title :is(.section-title, h2) { color: inherit; }
+html[data-look="prism"] .px-title h2 { margin-top: var(--s2); font-size: clamp(1.25rem, var(--fit, 9vw), 3.1rem); letter-spacing: -.045em; line-height: 1; text-wrap: wrap; hyphens: var(--hyphens, manual); }
+
+/* ==== 7. Exam ==== */
+html[data-look="prism"] .px-exam { position: relative; isolation: isolate; background: none; margin: calc(-1 * var(--safe-t) - var(--s3)) calc(-1 * var(--side-r)) var(--s4) calc(-1 * var(--side-l)); padding: calc(var(--safe-t) + var(--s3)) var(--side-r) calc(var(--s) + 4px) var(--side-l); }
+html[data-look="prism"] .px-exam .topbar { margin-bottom: var(--s2); }
+html[data-look="prism"] .px-exam .exam-line { margin: 0; }
+html[data-look="prism"] .px-exam .btn { background: var(--card); box-shadow: none; }
+html[data-look="prism"] .exam-pips i { background: rgb(var(--tint) / .28); box-shadow: none; }
+html[data-look="prism"] .exam-pips i.on { background: rgb(var(--tint) / .72); }
+html[data-look="prism"] .exam-pips i.cur { flex-grow: 2.4; background: var(--text); }
+/* The question belongs to the flood */
+html[data-look="prism"] .screen:has(.exam-ask) > .px-exam { margin-bottom: 0; padding-bottom: 0; }
+html[data-look="prism"] .screen:has(.exam-ask) > .px-exam::before { clip-path: none; }
+html[data-look="prism"] .exam-ask { position: relative; isolation: isolate; margin: 0 calc(-1 * var(--side-r)) var(--s2) calc(-1 * var(--side-l)); padding: var(--s4) var(--side-r) calc(var(--s) + 4px) var(--side-l); color: var(--head-text); }
+html[data-look="prism"] .exam-ask::before { content: ""; position: absolute; inset: -1px 0 0; z-index: -1; background: var(--head); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--s)), 0 100%); }
+html[data-look="prism"] .exam-ask :is(.section-title, h2) { color: inherit; }
+html[data-look="prism"] .exam-ask h2 { font-size: clamp(1.25rem, 6vw, 1.7rem); line-height: 1.14; letter-spacing: -.03em; }
+
+/* ==== 8. Matura: one spectrum. Full colour where there is something to learn, a breath of it where there is nothing yet ==== */
+html[data-look="prism"] .px-next { margin: 0 0 var(--s3); font-size: clamp(1.9rem, 10.8vw, 3rem); letter-spacing: -.045em; line-height: .98; text-wrap: balance; }
+html[data-look="prism"] .screen:has(.px-next:not([hidden])) #panel-subjects > summary .small { display: none; }
+html[data-look="prism"] #panel-subjects { margin-inline: calc(-1 * var(--side-l)) calc(-1 * var(--side-r)); box-shadow: none; background: none; }
+html[data-look="prism"] #panel-subjects > summary { padding-inline: var(--side-l) var(--side-r); min-height: 52px; }
+html[data-look="prism"] #panel-subjects > .panel-body { padding: 0 0 var(--s5); position: relative; isolation: isolate; overflow-x: clip; }
+html[data-look="prism"] #panel-subjects :is(.so-far, .group, .legend) { margin-inline: var(--side-l) var(--side-r); }
+html[data-look="prism"] #panel-subjects .group { margin-block: var(--s5) 0; padding-bottom: 34px; font-size: 1.15rem; font-weight: 800; font-stretch: 112%; letter-spacing: -.02em; }
+html[data-look="prism"] #panel-subjects .rows + .group { margin-top: var(--s4); }
+html[data-look="prism"] .part-date { display: block; font-size: var(--t-m); font-weight: 450; font-stretch: 100%; letter-spacing: 0; }
+html[data-look="prism"] .part-date::before { content: none; }
+html[data-look="prism"] #panel-subjects .legend { margin-top: var(--s3); }
+html[data-look="prism"] .subject-row { position: relative; align-items: flex-start; gap: 0; min-height: 0; padding: 12px var(--side-r) 38px var(--side-l); border: 0; color: var(--accent-ink); pointer-events: none; }
+html[data-look="prism"] .subject-row::before { content: ""; position: absolute; inset: 0 0 -1px; z-index: -1; background: var(--accent); transform: skewY(calc(-1 * var(--cut))); transform-origin: 0 50%; pointer-events: auto; cursor: pointer; }
+html[data-look="prism"] .subject-row > .mark { background: none; color: inherit; clip-path: none; place-items: start; width: 42px; height: auto; padding: 0; font-size: 1.15rem; line-height: 1.3; }
+html[data-look="prism"] .subject-row .subject-name { display: block; max-width: 84%; font-size: clamp(1.2rem, 6.1vw, 1.6rem); hyphens: auto; }
+html[data-look="prism"] .subject-row .muted { max-width: 78%; margin-top: 2px; color: inherit; font-weight: 550; line-height: 1.35; }
+html[data-look="prism"] .subject-row > .icon { color: inherit; stroke-width: 2.6; transform: translateY(calc(var(--s) * -.72)); margin-top: 14px; }
+html[data-look="prism"] .subject-row .bar { max-width: 66%; background: rgb(var(--o-tint) / .22); }
+html[data-look="prism"] .subject-row .bar > i { background: rgb(var(--o-tint)); }
+html[data-look="prism"] .subject-row .bar > .soft { opacity: .45; }
+html[data-look="prism"] .subject-row[data-state="started"] .subject-name { font-size: clamp(1.4rem, 8vw, 2.1rem); line-height: 1.04; }
+html[data-look="prism"] .subject-row:is([data-state="empty"], [data-state="new"]) .bar { display: none; }
+html[data-look="prism"] .subject-row[data-state="empty"] { color: #000; padding-block: 8px 24px; }
+html[data-look="prism"] .subject-row[data-state="empty"]::before { background: color-mix(in srgb, var(--accent) 24%, #fff); }
+html[data-look="prism"] .subject-row[data-state="empty"] .subject-name { font-size: 1.1rem; font-stretch: 112%; font-weight: 700; }
+html[data-look="prism"] .subject-row.press > * { transform: translateX(6px); }
+html[data-look="prism"] .subject-row.press { opacity: 1; }
+
+/* ==== 9. Edit Mega Story ==== */
+html[data-look="prism"] .plan-goal { font-size: clamp(2.2rem, 11vw, 3.2rem); letter-spacing: -.045em; line-height: 1; margin-top: 2px; }
+html[data-look="prism"] .px-split { display: flex; margin: var(--s4) calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); overflow-x: clip; overflow-clip-margin: 40px; }
+html[data-look="prism"] .px-split > div { position: relative; isolation: isolate; padding: 14px 16px 16px var(--side-l); flex: 1 1 0; }
+html[data-look="prism"] .px-split > .fix { flex: 0 0 calc(var(--share) * 100%); color: #fff; z-index: 1; }
+html[data-look="prism"] .px-split > div::before { content: ""; position: absolute; inset: 0 0 0 -30px; z-index: -1; background: #000; box-shadow: 0 10px 22px rgb(24 36 96 / .2); transform: skewX(calc(-1 * var(--cut))); }
+html[data-look="prism"] .px-split > .var::before { inset: 0 -30px 0 0; background: #fff; }
+html[data-look="prism"] .px-split b { display: block; font-size: 1.4rem; font-weight: 800; font-stretch: 125%; letter-spacing: -.04em; line-height: 1.15; }
+html[data-look="prism"] .px-split .small { display: block; margin-top: 3px; line-height: 1.35; }
+html[data-look="prism"] #panel-mega-active { margin-inline: calc(-1 * var(--side-l)) calc(-1 * var(--side-r)); background: none; box-shadow: none; }
+html[data-look="prism"] #panel-mega-active > summary { padding-inline: var(--side-l) var(--side-r); padding-bottom: calc(var(--s) - 4px); }
+html[data-look="prism"] #panel-mega-active > .panel-body { padding: 0; position: relative; isolation: isolate; }
+html[data-look="prism"] .plan-active { position: relative; margin: 0; padding: 6px var(--side-r) 50px var(--side-l); color: var(--accent-ink); }
+html[data-look="prism"] .plan-active + .plan-active { margin: 0; padding-top: 16px; border: 0; }
+html[data-look="prism"] .plan-active::before { content: ""; position: absolute; inset: 0 0 -1px; z-index: -1; background: var(--accent); transform: skewY(calc(-1 * var(--cut))); transform-origin: 0 50%; }
+html[data-look="prism"] .plan-active :is(.muted, a, .btn.ghost) { color: inherit; }
+html[data-look="prism"] .plan-active .btn { box-shadow: none; }
+html[data-look="prism"] .plan-active .btn:not(.ghost) { background: #fff; color: #000; }
+html[data-look="prism"] .plan-active .btn.ghost { background: rgb(var(--o-tint) / .14); }
+html[data-look="prism"] .plan-active.plan-active > h3:not(.group) { font-weight: 550; font-stretch: 100%; letter-spacing: 0; }
+html[data-look="prism"] #panel-subjects .legend .swatch { background: #000; }
+html[data-look="prism"] .safety-line { justify-content: flex-start; }
+html[data-look="prism"] .safety-line p { text-align: left; }

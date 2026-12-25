@@ -1,1 +1,251 @@
-/* trail. Everything stands under html[data-look="trail"]; the colours are in css/looks.css. */
+@import url("fonts/fonts.css");
+/* Trail. Everything stands under html[data-look="trail"]; the colours are in css/looks.css.
+   Three rules hold it together: a pointed sign leads on (the yellow one is the next step), a ridge shows how far you are,
+   white-red-white with a tick is done. The map is one still picture behind everything. */
+
+/* ==== The map ==== */
+html[data-look="trail"] { --ridge: url("profile.svg"); --yellow: #ffd400; --forest: #143d30; --pale: #a9c9b7; --ink: #14150f;
+  --blaze: linear-gradient(#fff 33%, #cf1f27 33% 67%, #fff 67%); --map-o: .24; }
+html[data-look="trail"] body { background: none; }
+html[data-look="trail"] body::after {
+  content: ""; position: fixed; inset: 0 0 auto; z-index: -1; height: 100lvh; pointer-events: none; opacity: var(--map-o);
+  background: url("map.webp") top center / cover no-repeat; transform: translateZ(0);
+}
+html[data-look="trail"] body:is([data-view="matura"], [data-view="mega"]) { --map-o: .24; }
+/* No map behind text that has to be read or thought about; Home has its own, with the way on it */
+html[data-look="trail"] body:is([data-view="home"], [data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="add"]) { --map-o: 0; }
+html[data-look="trail"] #app { overflow-x: clip; }
+
+/* ==== Type ==== */
+html[data-look="trail"] :is(h1, h2, h3, .as-h2, .ask, .wordmark) { font-weight: 750; letter-spacing: -.02em; }
+html[data-look="trail"] .topbar h1 { padding-top: .16em; font-size: 1.5rem; }
+html[data-look="trail"] :is(.narration, .prose p) { letter-spacing: 0; }
+html[data-look="trail"] :is(.btn, .intro-btn, .chip, .seg button, .pill) { line-height: 1.2; }
+
+/* ==== Signs: the shape and its soft shadow lie behind the text, so nothing is cut off and nothing is drawn again when pressed ==== */
+html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row, .plan-open) { position: relative; isolation: isolate; background: none; box-shadow: none; }
+html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row, .plan-open)::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--fill, var(--accent)); pointer-events: none;
+  clip-path: polygon(0 0, calc(100% - var(--tip, 18px)) 0, 100% 50%, calc(100% - var(--tip, 18px)) 100%, 0 100%);
+}
+html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row, .plan-open)::after {
+  content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none; transition: opacity .16s;
+  border: 0 solid transparent; border-image: url("shadow.webp") 56 136 56 56 fill / 28px calc(28px + var(--tip, 18px)) 28px 28px / 28px;
+}
+html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row).press { background: none; box-shadow: none; filter: none; }
+html[data-look="trail"] :is(.mega-btn, .btn.primary:not(.progress, .hold), .subject-row).press::after { opacity: .35; }
+html[data-look="trail"] .btn.primary:not(.progress, .hold) { padding-right: calc(var(--page) + var(--tip, 18px)); font-weight: 750; }
+html[data-look="trail"] .btn.primary.block:not(.progress, .hold) { --tip: 24px; min-height: 54px; justify-content: flex-start; text-align: left; font-size: var(--t-l); }
+html[data-look="trail"] .btn.primary.two-line { align-items: flex-start; justify-content: center; padding-block: .7rem .5rem; gap: 3px; }
+html[data-look="trail"] .btn.primary:disabled { --fill: color-mix(in srgb, var(--text) 13%, var(--bg)); color: var(--muted); opacity: 1; }
+html[data-look="trail"] .btn.primary:disabled::after { display: none; }
+html[data-look="trail"] .btn-main:not(.progress) { --tip: 34px !important; align-items: flex-start; justify-content: center !important; text-align: left; min-height: 84px !important; }
+html[data-look="trail"] .btn-main b { font-size: 1.3rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+
+/* ==== Home ==== */
+html[data-look="trail"] .home { min-height: 0; max-width: none; }
+html[data-look="trail"] .tr-home { position: relative; display: flex; flex-direction: column; min-height: calc(100svh - var(--safe-t) - var(--s3)); }
+@media (display-mode: standalone) and (orientation: portrait) { html[data-look="trail"] .tr-home { min-height: calc(100lvh - var(--safe-t) - var(--s3)); } }
+html[data-look="trail"] .tr-home > :not(.tr-map) { position: relative; width: 100%; max-width: 460px; margin-inline: auto; }
+html[data-look="trail"] .tr-map { position: absolute; top: calc(-1 * var(--safe-t) - var(--s3)); left: calc(-1 * var(--side-l)); right: calc(-1 * var(--side-r)); height: 100lvh; pointer-events: none; background: url("map.webp") top center / cover no-repeat; }
+html[data-look="trail"] .tr-route { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+html[data-look="trail"] .tr-edge { stroke: var(--ink); stroke-width: 7.5; }
+html[data-look="trail"] .tr-way { stroke: var(--yellow); stroke-width: 4; }
+html[data-look="trail"] .tr-top { fill: var(--ink); stroke: #fff; stroke-width: 2.5; }
+html[data-look="trail"] .greeting { margin: var(--s4) 0 0; font-size: 2.25rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; text-align: left; }
+html[data-look="trail"] .tr-home .where { margin-top: var(--s2); margin-bottom: 0; max-width: 17rem; margin-left: 0; color: var(--text); text-align: left; }
+html[data-look="trail"] .tr-post { margin-top: auto; padding: 3.2rem 0 2.6rem; z-index: 1; }
+html[data-look="trail"] .tr-home:is([data-state="done"], [data-state="rest"], [data-state="all-done"], .long) .tr-post { padding-top: 2.6rem; }
+/* The post itself */
+html[data-look="trail"] .tr-post::before { content: ""; position: absolute; left: 27px; bottom: -42px; top: calc(3.2rem - 24px); width: 11px; background: linear-gradient(90deg, #5b6d67, #a9b8b2 38%, #7d8f88 62%, #4d5e58); }
+html[data-look="trail"] .tr-home:is([data-state="done"], [data-state="rest"], [data-state="all-done"], .long) .tr-post::before { top: calc(2.6rem - 20px); }
+
+/* The sign on it: a white plate (where you are), then where to and how long */
+html[data-look="trail"] .mega-btn { --tip: 40px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; place-items: stretch; align-content: stretch; gap: 0; min-height: 0; padding: 0; text-align: left; }
+html[data-look="trail"] .mega-btn:not(:has(.s-subject, .s-detail)) { padding-block: 0; }
+html[data-look="trail"] .mega-btn > .mega-kicker { grid-row: 2; grid-column: 1 / 3; padding: 1.05rem 0 .35rem 1rem; font-size: 1.02rem; font-weight: 600; }
+html[data-look="trail"] .mega-btn > b { grid-row: 3; grid-column: 1 / 3; padding: 0 .4rem .8rem 1rem; font-size: clamp(1.6rem, 7.6vw, 1.95rem); font-weight: 800; letter-spacing: -.028em; line-height: 1.08; text-wrap: pretty; overflow-wrap: anywhere; hyphens: manual; }
+html[data-look="trail"] .long .mega-btn > b { font-size: 1.4rem; letter-spacing: -.022em; line-height: 1.12; }
+html[data-look="trail"] .mega-btn > span:last-child { grid-row: 4; grid-column: 1 / 3; padding: 0 .4rem 1rem 1rem; font-size: 1rem; }
+html[data-look="trail"] .mega-btn > span:last-child:has(.s-subject, .s-detail, .s-min) { display: contents; }
+html[data-look="trail"] .mega-btn .s-sep { display: none; }
+html[data-look="trail"] .mega-btn :is(.s-subject, .s-detail) { grid-row: 1; margin-bottom: 9px; padding: .62rem 1rem .4rem; background: #fff; color: var(--ink); font-size: 1rem; line-height: 1.25; }
+html[data-look="trail"] .mega-btn .s-subject { grid-column: 1; padding-right: 0; font-weight: 800; }
+html[data-look="trail"] .mega-btn .s-subject:not(:has(~ .s-detail)) { grid-column: 1 / -1; justify-self: start; padding-right: 1rem; }
+html[data-look="trail"] .mega-btn .s-detail { grid-column: 2 / -1; justify-self: start; }
+html[data-look="trail"] .mega-btn .s-subject ~ .s-detail { padding-left: .55rem; }
+html[data-look="trail"] .mega-btn .s-detail:first-child { grid-column: 1 / -1; }
+html[data-look="trail"] .mega-btn .s-min { grid-row: 2 / 4; grid-column: 3; align-self: center; width: min-content; padding: .3rem 0 0; font-size: 1.75rem; font-weight: 800; line-height: .98; letter-spacing: -.02em; text-align: center; overflow-wrap: normal; }
+html[data-look="trail"] .mega-btn .s-min::first-line { font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+html[data-look="trail"] .mega-btn { padding-right: calc(var(--tip) + 2px); }
+html[data-look="trail"] .mega-btn.go-on { align-content: center; min-height: 0; padding-block: 1.1rem .9rem; }
+html[data-look="trail"] .mega-btn.go-on > * { grid-column: 1 / -1; grid-row: auto; padding: 0 .4rem 0 1rem; font-size: 1rem; }
+html[data-look="trail"] .mega-btn.go-on > b { padding-bottom: .3rem; font-size: 1.6rem; }
+/* The yellow begins below the plate */
+html[data-look="trail"] .mega-btn:has(.s-subject, .s-detail)::before { grid-row: 2 / auto; }
+html[data-look="trail"] .mega-btn:has(.s-subject, .s-detail)::after { grid-row: 2 / auto; }
+html[data-look="trail"] .mega-btn.done { --fill: #fff; }
+html[data-look="trail"] .mega-btn.done b { font-size: 1.35rem; }
+html[data-look="trail"] .mega-btn.done .s-min { font-size: 1.2rem; }
+html[data-look="trail"] .tr-home[data-state="loading"] .mega-btn b { margin-right: 4rem; }
+
+/* The day, below: its ridge, what is left, the rest */
+html[data-look="trail"] .tr-home > .tr-foot { max-width: none; width: auto; z-index: 2; margin: -2px calc(-1 * var(--side-r)) calc(-1 * var(--safe-b) - var(--s6)) calc(-1 * var(--side-l)); padding: 0 var(--side-r) calc(var(--safe-b) + 1.25rem) var(--side-l); background: linear-gradient(transparent 52px, var(--bg) 52px); }
+html[data-look="trail"] .tr-foot { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--s3); }
+html[data-look="trail"] .tr-foot > * { flex: 0 0 100%; order: 3; }
+html[data-look="trail"] .tr-foot > :is(.tr-ridge, .day-status) { order: 0; }
+html[data-look="trail"] .tr-ridge { flex: 0 0 auto; width: calc(100% + var(--side-l) + var(--side-r)); height: 92px; margin: 0 calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); position: relative; background: var(--ridge) 0 0 / 100% 100% no-repeat; }
+html[data-look="trail"] .tr-walked { position: absolute; inset: 0; background: var(--yellow); -webkit-mask: var(--ridge) 0 0 / 100% 100%; mask: var(--ridge) 0 0 / 100% 100%; }
+html[data-look="trail"] .tr-walked::after { content: ""; position: absolute; inset: 5px 0 0; background: var(--forest); -webkit-mask: var(--ridge) 0 0 / 100% 92px; mask: var(--ridge) 0 0 / 100% 92px; }
+html[data-look="trail"] .tr-ridge.off :is(.tr-walked, .tr-marks, .tr-spot) { display: none; }
+html[data-look="trail"] .tr-spot { position: absolute; width: 21px; height: 21px; margin: -10.5px 0 0 -10.5px; border: 4px solid var(--ink); border-radius: 50%; background: var(--yellow); }
+html[data-look="trail"] .tr-end { position: absolute; bottom: 0; width: 2px; margin-left: -1px; background: rgb(255 255 255 / .42); }
+html[data-look="trail"] .tr-blaze { position: absolute; display: flex; align-items: center; justify-content: flex-end; width: 31px; height: 22px; margin: -29px 0 0 -15px; background: var(--blaze) 0 0 / 14px 100% no-repeat, #fff; box-shadow: 0 1px 3px rgb(4 22 16 / .5); }
+html[data-look="trail"] .tr-blaze.last { margin-left: -24px; }
+html[data-look="trail"] .tr-blaze .icon { width: 15px; height: 15px; margin-right: 1px; color: var(--ink); stroke-width: 4; }
+html[data-look="trail"] .tr-foot .day-status { margin-top: var(--s1); }
+html[data-look="trail"] .tr-foot .legs { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); }
+html[data-look="trail"] .tr-foot .today-line b { font-size: min(1.55rem, 7.4vw); font-weight: 800; letter-spacing: -.025em; line-height: 1.15; }
+html[data-look="trail"] .tr-foot .today-line { align-items: baseline; }
+html[data-look="trail"] .tr-foot .mini-link { justify-content: flex-start; justify-items: start; order: 1; flex: 1 0 auto; width: auto; max-width: 100%; margin-top: var(--s3); min-height: 52px; color: var(--text); font-weight: 600; text-align: left; text-underline-offset: 5px; }
+html[data-look="trail"] .tr-foot .add-btn { order: 2; flex: 0 0 auto; margin: var(--s3) 0 0; background: var(--card); font-weight: 700; }
+html[data-look="trail"] .tr-foot .wins { text-align: left; margin-top: var(--s3); }
+html[data-look="trail"] .tr-foot .safety-line { justify-content: flex-start; }
+html[data-look="trail"] .tr-foot .safety-line p { text-align: left; }
+
+/* ==== The menu ==== */
+html[data-look="trail"] #sidebar { padding-inline: 0; isolation: isolate; }
+html[data-look="trail"] #sidebar::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url("lines.webp") top right / auto 100lvh; opacity: .17; }
+html[data-look="trail"] .side-head { padding: 0 var(--s4) 0 1.15rem; margin-bottom: var(--s5); }
+html[data-look="trail"] .wordmark { padding-top: .16em; font-size: 1.75rem; font-weight: 800; }
+html[data-look="trail"] #sidebar nav :is(a, button) { min-height: 58px; padding: .2rem 1.15rem 0; font-size: 1.3rem; font-weight: 700; letter-spacing: -.015em; }
+html[data-look="trail"] #sidebar nav .icon { margin-top: -.2rem; }
+html[data-look="trail"] #sidebar nav a.active { width: calc(100% - 28px); background: #fff; color: #0f2c23; box-shadow: 0 6px 18px rgb(4 22 16 / .4); } /* a white plate: you are here */
+html[data-look="trail"] #sidebar nav a.active .icon { color: #0f2c23; }
+html[data-look="trail"] #sidebar .side-quick { margin-top: var(--s5); padding-top: var(--s4); border: 0; }
+html[data-look="trail"] #sidebar .side-quick :is(a, button) { min-height: 50px; font-size: 1.05rem; font-weight: 600; }
+
+/* ==== Ridges: how far along ==== */
+html[data-look="trail"] .bar > i, html[data-look="trail"] .swatch { background: var(--forest); }
+html[data-look="trail"] .legs { height: 34px; gap: 2px; -webkit-mask: var(--ridge) 0 0 / 100% 100%; mask: var(--ridge) 0 0 / 100% 100%; }
+html[data-look="trail"] .legs i { height: 100%; background: var(--pale); }
+html[data-look="trail"] .legs b { background: var(--forest); }
+html[data-look="trail"] .progress-steps > .dots { height: 26px; gap: 2px; -webkit-mask: var(--ridge) 0 0 / 100% 100%; mask: var(--ridge) 0 0 / 100% 100%; }
+html[data-look="trail"] .progress-steps > .dots i { height: 100%; background: var(--pale); }
+html[data-look="trail"] .progress-steps > .dots i.on { background: var(--forest); }
+html[data-look="trail"] .progress-steps > .dots i.cur { background: #3f7a66; box-shadow: inset 0 -8px var(--ink); }
+html[data-look="trail"] .tr-strip { position: relative; height: 42px; margin: 0 calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); }
+html[data-look="trail"] :is(.tr-strip > .story-bar, .tr-pieces) { display: flex; gap: 1.5px; height: 100%; background: rgb(230 239 233 / .55); -webkit-mask: var(--ridge) 0 0 / 100% 100%; mask: var(--ridge) 0 0 / 100% 100%; }
+html[data-look="trail"] :is(.tr-strip > .story-bar, .tr-pieces) i { flex: 1; height: 100%; background: var(--pale); }
+html[data-look="trail"] .tr-strip > .story-bar b { background: var(--forest); }
+html[data-look="trail"] .tr-strip > .tr-pieces > i.ok { background: var(--forest); }
+html[data-look="trail"] .tr-strip .tr-spot { width: 17px; height: 17px; margin: -8.5px 0 0 -8.5px; border-width: 3.5px; }
+html[data-look="trail"] .tr-passed { position: absolute; left: 0; bottom: 4px; display: flex; }
+html[data-look="trail"] .tr-passed i { flex: 1; height: 11px; background: var(--blaze) center / 7px 100% no-repeat; }
+
+/* ==== A story ==== */
+html[data-look="trail"] .tr-scene { flex-wrap: wrap; row-gap: 0; margin-bottom: 0; padding-bottom: 0; background: var(--ground); --ground: #e6efe9; }
+html[data-look="trail"] .tr-scene > .tr-strip { order: 9; flex: 0 0 calc(100% + var(--side-l) + var(--side-r)); }
+html[data-look="trail"] .story-head + * { margin-top: var(--s4); }
+/* A scene is read on white paper; its question stands on a dark green field */
+html[data-look="trail"] .screen:is([data-phase="scene"], :has(.story-question)) { --bg: #fff; --card: #e6efe9; --card-2: #d9e6df; }
+html[data-look="trail"]:has(.screen[data-phase="scene"], .story-question) { background: #fff; }
+html[data-look="trail"] .scene-title .section-title { color: var(--muted); font-size: 1rem; font-weight: 600; }
+html[data-look="trail"] .scene-title h2 { margin-top: var(--s1); font-size: 1.95rem; font-weight: 800; letter-spacing: -.028em; line-height: 1.12; }
+html[data-look="trail"] .intro-screen h1 { font-size: 2.1rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+html[data-look="trail"] .story-question { margin: var(--s5) calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); padding: var(--s5) var(--side-r) var(--s5) var(--side-l);
+  --float: #2b6353; --field: #fff; --press: 1.15; --good-lch: .87 .1 150; --bad-lch: .87 .07 22; --good-hex: #a5e8ba; --warn-soft: #ffdf9a22; --accent-soft: rgb(255 212 0 / .12); --accent-line: rgb(255 212 0 / .5);
+  --draw-a: #f0c04a; --draw-b: #8cc6ec; --draw-c: #ff8d88; --draw-a-ink: #14150f; --draw-b-ink: #0f2c23; --good-soft: rgb(165 232 186 / .15); --bad-soft: rgb(255 196 192 / .15); --dot-edge: rgb(255 255 255 / .4); --contour: #8fb3a6; }
+html[data-look="trail"] .story-question .card.question { padding: 0; background: none; box-shadow: none; font-size: 1.45rem; font-weight: 750; letter-spacing: -.015em; line-height: 1.3; }
+html[data-look="trail"] .story-question .input { color: #0f2c23; }
+html[data-look="trail"] .story-question .input::placeholder { color: #46605a; opacity: 1; }
+html[data-look="trail"] .option { box-shadow: var(--lift-s); }
+
+/* ==== An exam ==== */
+html[data-look="trail"] .tr-exam { margin-bottom: var(--s5); }
+html[data-look="trail"] .tr-exam .topbar { margin-bottom: 0; }
+html[data-look="trail"] .tr-exam .exam-title b { padding-top: .16em; font-weight: 800; letter-spacing: -.02em; }
+html[data-look="trail"] .tr-exam .tr-strip { margin-top: var(--s2); }
+html[data-look="trail"] .tr-scene > .tr-strip { margin-top: var(--s1); }
+html[data-look="trail"] .exam-ask .exam-focus:not(.section-title), html[data-look="trail"] .exam-ask h2 { font-size: 1.6rem; font-weight: 750; letter-spacing: -.02em; line-height: 1.22; }
+
+/* ==== Matura: two summits, then a signpost with the subjects ==== */
+html[data-look="trail"] .tr-matura .topbar { margin-bottom: 0; }
+html[data-look="trail"] .tr-matura:has(.tr-range[hidden]) .topbar { margin-bottom: var(--s4); }
+html[data-look="trail"] .tr-range { margin: 1.7rem calc(-1 * var(--side-r)) var(--s5) calc(-1 * var(--side-l)); background: none; }
+html[data-look="trail"] .tr-view { position: relative; height: 118px; }
+html[data-look="trail"] .tr-mount { display: block; width: 100%; height: 100%; }
+html[data-look="trail"] .tr-rock { fill: var(--forest); }
+html[data-look="trail"] :is(.tr-crest, .tr-lead) { fill: none; stroke: #fff; stroke-width: 3; stroke-opacity: .85; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+html[data-look="trail"] .tr-lead { stroke: var(--yellow); stroke-width: 5; stroke-opacity: 1; }
+html[data-look="trail"] .tr-flag { position: absolute; padding: .42rem .65rem .22rem; background: #fff; color: #0f2c23; box-shadow: var(--lift-s); font-size: .95rem; font-weight: 700; line-height: 1.2; transform: translate(-50%, calc(-100% - 11px)); }
+html[data-look="trail"] .tr-flag::after { content: ""; position: absolute; left: 50%; top: 100%; width: 3px; height: 12px; margin-left: -1.5px; background: var(--ink); }
+html[data-look="trail"] .tr-flag.p1 { left: 38.46%; top: 27.3%; }
+html[data-look="trail"] .tr-flag.p2 { left: 76.92%; top: 12.7%; }
+html[data-look="trail"] .tr-next { margin: -1px 0 0; padding: 0 var(--side-r) var(--s4) var(--side-l); background: var(--forest); font-size: 1.1rem; font-weight: 600; line-height: 1.2; }
+html[data-look="trail"] .tr-next:empty { padding-bottom: var(--s2); }
+html[data-look="trail"] .tr-next b { display: block; font-size: 2.9rem; font-weight: 800; letter-spacing: -.045em; line-height: 1; }
+html[data-look="trail"] .tr-matura:has(.tr-next b) ~ #panel-subjects > summary .small { display: none; }
+
+html[data-look="trail"] :is(#panel-subjects, #panel-mega-active) { background: none; box-shadow: none; }
+html[data-look="trail"] :is(#panel-subjects, #panel-mega-active) > :is(summary, .panel-body) { padding-inline: 0; }
+html[data-look="trail"] :is(#panel-subjects, #panel-mega-active) > summary h2 { font-size: 1.5rem; font-weight: 800; }
+html[data-look="trail"] #panel-subjects .group { position: relative; width: fit-content; max-width: 100%; margin: var(--s5) 0 0; padding: .75rem 1rem .5rem; background: #fff; box-shadow: var(--lift-s); color: var(--text); font-size: 1rem; }
+html[data-look="trail"] #panel-subjects .part-date { display: block; font-size: 1.4rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+html[data-look="trail"] #panel-subjects .part-date::before { content: none; }
+html[data-look="trail"] #panel-subjects .rows { position: relative; display: grid; gap: var(--s2); padding: var(--s3) 0 var(--s4); }
+html[data-look="trail"] #panel-subjects .rows::before { content: ""; position: absolute; left: 27px; top: 0; bottom: 0; width: 11px; background: linear-gradient(90deg, #5b6d67, #a9b8b2 38%, #7d8f88 62%, #4d5e58); }
+html[data-look="trail"] .subject-row { --tip: 24px; --fill: #fff; min-height: 60px; padding: .55rem 2.1rem .4rem 1rem; border: 0; }
+html[data-look="trail"] .subject-row > :is(.mark, .icon) { display: none; }
+html[data-look="trail"] .subject-row .subject-name { font-size: 1.12rem; font-weight: 750; letter-spacing: -.015em; line-height: 1.2; }
+html[data-look="trail"] .subject-row > .grow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 var(--s3); }
+html[data-look="trail"] .subject-row .bar { display: none; }
+html[data-look="trail"] .subject-row[data-state="started"] { padding-block: 1rem .9rem; }
+html[data-look="trail"] .subject-row[data-state="started"] .subject-name { flex: 0 0 100%; font-size: 1.6rem; font-weight: 800; letter-spacing: -.025em; }
+html[data-look="trail"] .subject-row[data-state="started"] .bar { display: block; flex: 0 0 100%; height: 30px; margin-top: var(--s2); background: var(--pale); -webkit-mask: var(--ridge) 0 0 / 100% 100%; mask: var(--ridge) 0 0 / 100% 100%; }
+
+/* ==== Edit Mega Story ==== */
+html[data-look="trail"] .plan-goal { font-size: 2.9rem; font-weight: 800; letter-spacing: -.045em; line-height: 1.05; }
+html[data-look="trail"] .plan-split { height: 84px; margin: var(--s2) calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); -webkit-mask: var(--ridge) 0 0 / 100% 100%; mask: var(--ridge) 0 0 / 100% 100%; }
+html[data-look="trail"] .plan-split i, html[data-look="trail"] .knot { background: var(--forest); }
+html[data-look="trail"] .plan-split .vary, html[data-look="trail"] .plan-top .knot.vary, html[data-look="trail"] .knot.vary { box-shadow: none; background: repeating-linear-gradient(135deg, var(--forest) 0 2.5px, #d3e5da 2.5px 8px); }
+html[data-look="trail"] .knot.vary { background: repeating-linear-gradient(135deg, var(--forest) 0 2px, #d3e5da 2px 4px); }
+html[data-look="trail"] .plan-key { margin: 0 calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); padding: var(--s4) var(--side-r) var(--s3) var(--side-l); background: #fff; }
+html[data-look="trail"] .plan-key b { font-size: 1.3rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+html[data-look="trail"] #panel-mega-active .panel-body > div { position: relative; padding-top: var(--s2); }
+html[data-look="trail"] .plan-active { position: relative; padding-bottom: var(--s2); }
+html[data-look="trail"] .plan-active + .plan-active { margin-top: 0; padding-top: var(--s4); border: 0; }
+html[data-look="trail"] .plan-active::before { content: ""; position: absolute; left: 27px; top: 0; bottom: 0; width: 11px; background: linear-gradient(90deg, #5b6d67, #a9b8b2 38%, #7d8f88 62%, #4d5e58); }
+html[data-look="trail"] .plan-active > * { position: relative; }
+html[data-look="trail"] .plan-active > .small, html[data-look="trail"] .plan-active > h3 { margin: 0; padding: .7rem 1rem 0; background: #fff; }
+html[data-look="trail"] .plan-active > .small { color: var(--text); font-weight: 750; font-size: 1rem; }
+html[data-look="trail"] .plan-active > h3 { padding: .1rem 1rem .6rem; color: var(--muted); font-size: .95rem; font-weight: 500; letter-spacing: 0; display: block; overflow: visible; }
+html[data-look="trail"] .plan-active > .small, html[data-look="trail"] .plan-active > h3 { margin-right: 24px; }
+html[data-look="trail"] .plan-active > h3 + .small { font-weight: 500; padding: .7rem 1rem .6rem; margin-top: var(--s2); }
+html[data-look="trail"] .plan-open { --tip: 24px; --fill: #fff; margin-top: var(--s2); padding: .9rem 2.4rem .9rem 1rem; }
+html[data-look="trail"] .plan-open .plan-name { font-size: 1.25rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.18; }
+html[data-look="trail"] .plan-open .btn { --tip: 18px; --fill: var(--accent); min-height: 48px; box-shadow: none; }
+
+/* ==== The rest ==== */
+html[data-look="trail"] .mark { background: var(--forest); color: #fff; font-weight: 700; padding-top: .16em; }
+html[data-look="trail"] .phases .was { border-color: var(--forest); }
+html[data-look="trail"] .setup .mega-btn { margin-top: var(--s5); }
+html[data-look="trail"] .seg button.on { font-weight: 750; }
+html[data-look="trail"] .calc-key.equals { background: var(--accent); }
+
+/* Turned sideways: no post, no ridge, all in one column */
+@media (orientation: landscape) and (max-height: 520px) {
+  html[data-look="trail"] .home .greeting { margin-top: 0; font-size: 1.75rem; }
+  html[data-look="trail"] .tr-home .tr-post { padding: 1.5rem 0 2.4rem; }
+  html[data-look="trail"] .tr-home .tr-post::before { top: 6px; }
+  html[data-look="trail"] .tr-route { display: none; }
+}
+@media (max-width: 350px) {
+  html[data-look="trail"] .mega-btn { --tip: 30px; }
+  html[data-look="trail"] .mega-btn .s-min { font-size: min(1.45rem, 7vw); }
+  html[data-look="trail"] .mega-btn > b { padding-right: 0; font-size: min(1.45rem, 7.2vw); hyphens: auto; }
+  html[data-look="trail"] .long .mega-btn > b { font-size: min(1.4rem, 6.2vw); }
+}
+/* On a wide screen all stands at the left edge of the ridge, and the map fades out at the sides */
+@media (min-width: 721px) { html[data-look="trail"] .tr-home > :not(.tr-map) { max-width: 500px; margin-inline: 0; } }
+@media (min-width: 721px) { html[data-look="trail"] .tr-map { -webkit-mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent); } }

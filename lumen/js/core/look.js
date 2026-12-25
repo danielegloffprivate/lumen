@@ -17,7 +17,7 @@ export const LOOKS = [
   { id: 'timetable', name: 'Timetable', text: 'Blue and white, one clear line', bar: '#2230c9' },
   { id: 'lamplight', name: 'Lamplight', text: 'Warm paper in a dark room', bar: '#3a2434' },
   { id: 'trail', name: 'Trail', text: 'A hiking map with yellow signs', bar: '#143d30' },
-  { id: 'connection', name: 'Connection', text: 'Red and white, like a journey', bar: '#c60018' },
+  { id: 'connection', name: 'Connection', text: 'Red and white, like a journey', bar: '#eb0000' },
 ];
 const known = (id) => LOOKS.some((l) => l.id === id);
 const folder = (id) => new URL(`../../looks/${id}/`, import.meta.url).href;

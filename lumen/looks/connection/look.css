@@ -1,1 +1,218 @@
-/* connection. Everything stands under html[data-look="connection"]; the colours are in css/looks.css. */
+/* Connection. A red head, white panels over its edge, wide rows, and for every way a thin line with dots.
+   The colours are in css/looks.css. Font: fonts/OFL-intertight.txt; "Fallback" is a font of the device, scaled so that lines keep their length. */
+@font-face { font-family: "Inter Tight"; src: url("fonts/inter-tight.woff2") format("woff2"); font-weight: 400 750; font-display: swap;
+  unicode-range: U+20-1B1, U+218-32F, U+391-3D1, U+1D49-1D63, U+2000-20AC, U+2113, U+2190-21B3, U+21D2-21D4, U+2205, U+2211-2212, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+232B, U+25CF, U+2713, U+2717; }
+@font-face { font-family: "Inter Tight Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"); font-weight: 400 549;
+  size-adjust: 96.2%; ascent-override: 100.7%; descent-override: 25.1%; line-gap-override: 0%;
+  unicode-range: U+20-1B1, U+218-32F, U+391-3D1, U+1D49-1D63, U+2000-20AC, U+2113, U+2190-21B3, U+21D2-21D4, U+2205, U+2211-2212, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+232B, U+25CF, U+2713, U+2717; }
+@font-face { font-family: "Inter Tight Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 550 900;
+  size-adjust: 95.1%; ascent-override: 101.8%; descent-override: 25.4%; line-gap-override: 0%;
+  unicode-range: U+20-1B1, U+218-32F, U+391-3D1, U+1D49-1D63, U+2000-20AC, U+2113, U+2190-21B3, U+21D2-21D4, U+2205, U+2211-2212, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+232B, U+25CF, U+2713, U+2717; }
+
+/* ==== The red, and white panels that lie over its lower edge ==== */
+html[data-look="connection"] { --side-l: max(12px, env(safe-area-inset-left, 0px)); --side-r: max(12px, env(safe-area-inset-right, 0px)); --page: 1rem; --ground: var(--bg); --over: 44px; }
+html[data-look="connection"] :is(.card, .panel, .cn-list .day-status) { --ground: var(--card); }
+html[data-look="connection"] :is(.topbar, .exam-line, .on-head) { --ground: var(--bg); }
+html[data-look="connection"] #app .topbar { gap: var(--s1); min-height: 0; margin: calc(-1 * var(--safe-t) - var(--s3)) calc(-1 * var(--side-r)) var(--s4) calc(-1 * var(--side-l)); padding: calc(var(--safe-t) + 6px) 4px 6px; }
+html[data-look="connection"] :is(#app .topbar, .exam-line:not(:empty), .cn-top, .cn-count, .mega-stage > h1:first-child) { border-image: linear-gradient(var(--head), var(--head)) fill 0 / 0 / 0 100vmax; } /* the red goes on to both edges of a wide screen */
+html[data-look="connection"] .on-head .topbar { border-image: none; }
+html[data-look="connection"] #app .topbar .iconbtn, html[data-look="connection"] #app .topbar .intro-btn { background: none; box-shadow: none; color: var(--text); }
+html[data-look="connection"] #app .topbar .intro-btn { padding: 0 var(--s2); }
+html[data-look="connection"] #app .topbar .chip { background: #fff; color: #212121; }
+html[data-look="connection"] .topbar .more-menu .btn { color: var(--text); }
+html[data-look="connection"] .topbar .more-menu .btn.danger { color: var(--bad); }
+html[data-look="connection"] .topbar h1 { font-size: 1.2rem; font-weight: var(--w-head); }
+html[data-look="connection"] .topbar:not(.long) > :is(.topbar-title, .exam-title) { text-align: center; }
+html[data-look="connection"] .topbar:not(.long) > .iconbtn:first-child + .topbar-title:last-child { padding-right: 48px; }
+html[data-look="connection"] #app .topbar.long { padding-bottom: var(--s4); }
+html[data-look="connection"] .topbar.long .topbar-title { padding: 0 var(--s4); }
+html[data-look="connection"] .topbar.long h1 { font-size: 1.6rem; }
+html[data-look="connection"] #app .topbar:has(+ :is(.card, .panel)) { margin-bottom: calc(-1 * var(--over) + 4px); padding-bottom: calc(var(--over) + 6px); }
+
+/* ==== The line with dots ==== */
+html[data-look="connection"] .cn-way { position: relative; height: 17px; margin: 0 8px; }
+html[data-look="connection"] .cn-way:not(:empty)::before { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 1px; background: var(--accent-sign); }
+html[data-look="connection"] .cn-way u { position: absolute; left: 0; right: 0; top: 7px; height: 3px; background: var(--accent-sign); transform-origin: left; transition: transform .4s var(--out); }
+html[data-look="connection"] .cn-way i { position: absolute; top: 5px; width: 7px; height: 7px; margin-left: -3.5px; border: 1.5px solid var(--accent-sign); border-radius: 50%; background: var(--ground); }
+html[data-look="connection"] .cn-way i.done { background: var(--accent-sign); }
+html[data-look="connection"] .cn-way i.here { top: 0; width: 17px; height: 17px; margin-left: -8.5px; border-width: 1.5px; background: radial-gradient(circle, var(--accent-sign) 3.4px, var(--ground) 4px); }
+html[data-look="connection"] .dots { position: relative; justify-content: space-between; align-items: center; gap: 0; height: 17px; }
+html[data-look="connection"] .dots::before { content: ""; position: absolute; left: 3px; right: 3px; top: 8px; height: 1px; background: var(--accent-sign); }
+html[data-look="connection"] .dots i { position: relative; flex: none; width: 9px; height: 9px; border: 1.5px solid var(--accent-sign); border-radius: 50%; background: var(--ground); box-shadow: none; }
+html[data-look="connection"] .dots i.on { background: var(--accent-sign); }
+html[data-look="connection"] .dots i.cur { width: 17px; height: 17px; background: radial-gradient(circle, var(--accent-sign) 3.4px, var(--ground) 4px); }
+html[data-look="connection"] .dots:has(i:nth-child(17)) i:not(.cur) { width: 7px; height: 7px; }
+html[data-look="connection"] .dots:has(i:nth-child(25)) i:not(.cur) { width: 5px; height: 5px; border-width: 1px; }
+html[data-look="connection"] .streak-pips i { border-radius: 50%; }
+html[data-look="connection"] .progress-steps .num { color: var(--text); font-weight: var(--w-strong); }
+
+html[data-look="connection"] :is(.options > .option, .cn-legs > div)::before, html[data-look="connection"] .cn-legs > div::after { box-sizing: border-box; }
+
+/* ==== Home: the next step as a connection ==== */
+html[data-look="connection"] .cn-home { display: flex; flex-direction: column; }
+html[data-look="connection"] .cn-top { margin: calc(-1 * var(--safe-t) - var(--s3)) calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); padding: calc(var(--safe-t) + 6px) var(--s4) calc(var(--over) + var(--s4)); }
+html[data-look="connection"] #app .cn-top .topbar { margin: 0 -12px var(--s1); padding: 0; }
+html[data-look="connection"] .cn-top .greeting { flex: 1; margin: 0; padding-right: 48px; font-size: 1.25rem; }
+html[data-look="connection"] .cn-top .where { margin: 0 0 var(--s3); font-size: var(--t-m); }
+html[data-look="connection"] .cn-list { display: flex; flex-direction: column; gap: var(--s2); margin-top: calc(-1 * var(--over)); }
+html[data-look="connection"] .cn-list > * { margin: 0; }
+html[data-look="connection"] .cn-list .mega-btn { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 0 10px; min-height: 0; padding: var(--s4); background-color: var(--card); color: var(--text); text-align: left; }
+html[data-look="connection"] .cn-list .mega-btn > b { order: 2; flex: 1 0 100%; margin: var(--s2) 0; font-size: var(--t-xl); font-weight: var(--w-head); line-height: 1.28; }
+html[data-look="connection"] .cn-list .mega-btn > span:last-child { order: 3; flex: 1 0 100%; color: var(--muted); }
+html[data-look="connection"] .cn-list .mega-btn > span:last-child:has(.s-detail, .s-min, .s-subject) { display: contents; }
+html[data-look="connection"] .cn-list .mega-btn :is(.s-detail, .s-min) { order: 3; color: var(--text); font-size: var(--t-m); font-weight: var(--w-head); }
+html[data-look="connection"] .cn-list .mega-btn .s-detail::first-letter { text-transform: uppercase; }
+html[data-look="connection"] .cn-list .mega-btn .s-subject { order: 1; padding: 0 var(--s2); background: var(--text); color: var(--card); font-weight: var(--w-head); line-height: 1.65; }
+html[data-look="connection"] .cn-list .mega-btn .s-sep { display: none; }
+html[data-look="connection"] .cn-list .mega-btn .s-detail + .s-sep { order: 3; display: block; flex: 1 1 24px; height: 9px; overflow: hidden; color: transparent; font-size: 0; background: radial-gradient(circle at 4.5px 50%, var(--text) 4px, transparent 4.5px), radial-gradient(circle at calc(100% - 4.5px) 50%, var(--text) 4px, transparent 4.5px), linear-gradient(var(--text), var(--text)) 50% / calc(100% - 9px) 1px no-repeat; }
+html[data-look="connection"] .cn-list .mega-btn > .mega-kicker { order: 5; flex: 1 0 100%; display: grid; place-items: center; min-height: 54px; margin-top: var(--s4); padding: var(--s2) var(--s3); background: var(--accent); color: var(--accent-ink); font-size: 1.15rem; font-weight: var(--w-head); text-align: center; }
+html[data-look="connection"] .cn-list .mega-btn.done > .mega-kicker { background: var(--bg); color: var(--text); }
+html[data-look="connection"] .cn-list .mega-btn .skeleton { background-image: linear-gradient(100deg, rgb(var(--tint) / .08) 40%, rgb(var(--tint) / .2) 50%, rgb(var(--tint) / .08) 60%); }
+/* Nothing to go on with: a sentence, not a button */
+html[data-look="connection"] .home:is([data-state="exam-day"], [data-state="rest"], [data-state="all-done"], [data-state="dates-past"], [data-state="no-dates"], [data-state="no-blocks"], [data-state="offline"]) .cn-list .mega-kicker { order: 1; display: block; min-height: 0; margin: 0; padding: 0; background: none; color: var(--muted); font-size: var(--t-m); font-weight: var(--w-strong); text-align: left; }
+html[data-look="connection"] .home:is([data-state="dates-past"], [data-state="no-dates"], [data-state="no-blocks"]) .cn-list .mega-btn > b { order: 5; display: grid; place-items: center; min-height: 54px; margin: var(--s4) 0 0; padding: var(--s2) var(--s3); background: var(--accent); color: var(--accent-ink); font-size: 1.15rem; text-align: center; }
+html[data-look="connection"] .cn-list .day-status { padding: var(--s4); background: var(--card); box-shadow: var(--lift); }
+html[data-look="connection"] .cn-list .day-status:empty { display: none; }
+html[data-look="connection"] .cn-list .day-status > p:only-child { margin: 0; }
+html[data-look="connection"] .cn-list :is(.mini-link, .add-btn) { display: flex; align-items: center; justify-content: flex-start; gap: var(--s3); width: 100%; height: auto; min-height: 56px; padding: var(--s2) var(--s4); background-color: var(--card); color: var(--text); box-shadow: var(--lift-s); font-weight: var(--w-strong); line-height: 1.3; text-align: left; text-decoration: none; }
+html[data-look="connection"] .cn-list .mini-link::before { content: ""; flex: none; width: 24px; height: 9px; background: radial-gradient(circle at 4.5px 50%, var(--text) 4px, transparent 4.5px), radial-gradient(circle at 19.5px 50%, var(--text) 4px, transparent 4.5px), linear-gradient(var(--text), var(--text)) 50% / 15px 1.5px no-repeat; }
+html[data-look="connection"] .cn-list .add-btn .icon { width: 24px; }
+html[data-look="connection"] .cn-list .wins { order: 1; margin: var(--s3) 0 0; }
+html[data-look="connection"] .cn-list .safety { order: 2; }
+html[data-look="connection"] .look-news { margin: 0; }
+
+/* ==== The day: three legs between dots, their minutes below ==== */
+html[data-look="connection"] .today-line b { font-size: 1.2rem; font-weight: var(--w-head); }
+html[data-look="connection"] .cn-legs { position: relative; display: flex; margin: var(--s3) 4px 0; padding-top: 5px; }
+html[data-look="connection"] .cn-legs > div { position: relative; flex: 1 1 0; min-width: 0; padding-top: var(--s3); border-top: 1px solid var(--edge); color: var(--muted); font-size: var(--t-s); line-height: 1.3; text-align: center; }
+html[data-look="connection"] .cn-legs u { position: absolute; left: 0; right: 0; top: -2px; height: 3px; background: var(--accent-sign); transform-origin: left; transition: transform .6s var(--out); }
+html[data-look="connection"] .cn-legs > div::before, html[data-look="connection"] .cn-legs > div:last-child::after { content: ""; position: absolute; z-index: 1; top: -5px; left: -4.5px; width: 9px; height: 9px; border: 1.5px solid var(--edge); border-radius: 50%; background: var(--card); }
+html[data-look="connection"] .cn-legs > div:last-child::after { left: auto; right: -4.5px; }
+html[data-look="connection"] .cn-legs > :is(.done, .now)::before, html[data-look="connection"] .cn-legs > .done + div::before, html[data-look="connection"] .cn-legs > .done:last-child::after { border-color: var(--accent-sign); background: var(--accent-sign); }
+html[data-look="connection"] .cn-legs > .now { color: var(--text); font-weight: var(--w-head); }
+html[data-look="connection"] .hero .cn-legs > div:not(.done, .now)::before, html[data-look="connection"] .hero .cn-legs > div:last-child:not(.done)::after { background-color: var(--card-2); }
+
+/* ==== Menu ==== */
+html[data-look="connection"] #sidebar { display: flex; flex-direction: column; padding: 0 0 calc(var(--safe-b) + var(--s2)); }
+html[data-look="connection"] #sidebar .side-head { flex: none; margin: 0; padding: calc(var(--safe-t) + 6px) 6px 6px max(var(--s4), env(safe-area-inset-left, 0px)); min-height: 68px; }
+html[data-look="connection"] #sidebar .side-head .iconbtn { background: none; box-shadow: none; color: var(--text); }
+html[data-look="connection"] #sidebar .wordmark { font-weight: var(--w-head); }
+html[data-look="connection"] #sidebar nav { gap: 0; }
+html[data-look="connection"] #sidebar nav :is(a, button) { min-height: 60px; padding: 0 var(--s4) 0 max(var(--s4), env(safe-area-inset-left, 0px)); border-bottom: 1px solid var(--line); }
+html[data-look="connection"] #sidebar nav a.active { background: var(--card-2); box-shadow: inset 5px 0 var(--text); font-weight: var(--w-head); }
+html[data-look="connection"] #sidebar .side-quick { margin-top: var(--s5); padding: 0; border: 0; border-top: 1px solid var(--line); }
+html[data-look="connection"] #sidebar .side-quick :is(a, button) { min-height: 56px; }
+
+/* ==== Between the steps ==== */
+html[data-look="connection"] .mega-stage { padding-top: 0; }
+html[data-look="connection"] .mega-stage > h1:first-child { margin: calc(-1 * var(--s4)) calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); padding: var(--s3) var(--s5) var(--s5); }
+html[data-look="connection"] .mega-stage > :is(.facts, p, .lead, .lead-box, .cn-day) { padding-inline: var(--s3); }
+html[data-look="connection"] .facts li::before { border-radius: 50%; }
+html[data-look="connection"] .mega-stage .day-status { box-shadow: var(--lift); }
+
+/* ==== Story ==== */
+html[data-look="connection"] #app .cn-scene { position: sticky; z-index: 10; flex-wrap: wrap; row-gap: 0; margin-bottom: var(--s3); padding-bottom: 7px; }
+html[data-look="connection"] .cn-subject { flex: 1; min-width: 0; font-weight: var(--w-head); font-size: 1.1rem; line-height: 1.2; text-align: center; }
+html[data-look="connection"] .cn-scene .cn-way { order: 9; flex: 0 0 calc(100% - 32px); margin: 2px 16px 0; }
+html[data-look="connection"] .screen[data-phase="scene"] { position: relative; isolation: isolate; }
+html[data-look="connection"] .screen[data-phase="scene"]:has(.scene-title)::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(-1 * var(--side-r)) auto calc(-1 * var(--side-l)); height: calc(76px + var(--over)); background: var(--head); border-image: linear-gradient(var(--head), var(--head)) fill 0 / 0 / 0 100vmax; }
+html[data-look="connection"] .scene-title { padding: var(--s4) var(--s4) 0; background: var(--card); box-shadow: var(--lift); }
+html[data-look="connection"] .scene-title h2 { margin-top: var(--s1); font-size: var(--t-2xl); font-weight: var(--w-head); }
+html[data-look="connection"] .scene-title:has(+ .story-part) { clip-path: inset(-40px -40px 0); }
+html[data-look="connection"] .scene-title:last-child, html[data-look="connection"] .scene-title:not(:has(+ .story-part)) { padding-bottom: var(--s4); }
+html[data-look="connection"] .screen[data-phase] .narration.story-part { padding: var(--s3) var(--s4); background: var(--card); box-shadow: var(--lift); }
+html[data-look="connection"] .screen[data-phase] :is(.scene-title, .story-part) + .narration.story-part { margin-top: -1px; clip-path: inset(0 -40px -50px); }
+html[data-look="connection"] .narration.story-part > p:last-child { margin-bottom: .3em; }
+html[data-look="connection"] .intro-screen > :is(h1, .narration, .intro-goal) { padding-inline: var(--s1); }
+html[data-look="connection"] .intro-actions { margin-inline: -12px; padding-inline: 12px; }
+html[data-look="connection"] .intro-screen h1 { font-weight: var(--w-head); }
+
+/* ==== Answers: wide rows with a ring ==== */
+html[data-look="connection"] .options { gap: 0; background: var(--card); box-shadow: var(--lift); }
+html[data-look="connection"] .options > .option { position: relative; min-height: 58px; padding-left: 50px; border: 0; background-color: var(--card); box-shadow: none; }
+html[data-look="connection"] .options > .option + .option { border-top: 1px solid var(--line); }
+html[data-look="connection"] .options > .option::before { content: ""; position: absolute; left: 16px; top: 50%; width: 20px; height: 20px; margin-top: -10px; border: 1.5px solid var(--edge); border-radius: 50%; background: var(--card); }
+html[data-look="connection"] .options > .option.picked, html[data-look="connection"] .options > .option[aria-pressed="true"]:not(.right, .wrong) { background-color: var(--card-2); box-shadow: inset 5px 0 var(--text); font-weight: var(--w-strong); }
+html[data-look="connection"] .options > .option.picked::before, html[data-look="connection"] .options > .option[aria-pressed="true"]::before { border: 6px solid var(--text); }
+html[data-look="connection"] .options > .option.right { background-color: var(--good-soft); box-shadow: inset 5px 0 var(--good); }
+html[data-look="connection"] .options > .option.wrong { background-color: var(--bad-soft); box-shadow: inset 5px 0 var(--bad); }
+html[data-look="connection"] .options > .option.right::before { border-color: var(--good); }
+html[data-look="connection"] .options > .option.wrong::before { border-color: var(--bad); }
+html[data-look="connection"] .feedback { box-shadow: inset 5px 0 var(--edge), var(--lift-s); background: var(--card); }
+html[data-look="connection"] .feedback.good { background: var(--good-soft); box-shadow: inset 5px 0 var(--good), var(--lift-s); }
+html[data-look="connection"] .feedback.bad { background: var(--bad-soft); box-shadow: inset 5px 0 var(--bad), var(--lift-s); }
+html[data-look="connection"] .feedback.warn { background: var(--warn-soft); box-shadow: inset 5px 0 var(--warn), var(--lift-s); }
+
+/* ==== Exams ==== */
+html[data-look="connection"] #app .topbar:has(.exam-title, .play-title) { margin-bottom: 0; padding-inline: 4px; }
+html[data-look="connection"] .topbar :is(.exam-title b, .play-title h1) { font-size: 1.2rem; line-height: 1.25; text-align: center; }
+html[data-look="connection"] .topbar > :is(.exam-title, .play-title):last-child :is(b, h1) { padding-right: 48px; }
+html[data-look="connection"] .topbar :is(.exam-title, .play-title) .small { padding: 0 var(--s4) var(--s1); text-align: center; }
+html[data-look="connection"] #app .topbar .exam-count { margin-right: 6px; box-shadow: none; }
+html[data-look="connection"] .topbar + .exam-line { margin: 0 calc(-1 * var(--side-r)) var(--s4) calc(-1 * var(--side-l)); }
+html[data-look="connection"] .topbar + .exam-line:empty { margin: 0 0 var(--s4); }
+html[data-look="connection"] .exam-line:not(:empty) { padding: var(--s1) var(--s4) var(--s3); }
+html[data-look="connection"] .topbar + .exam-line:has(.cur) { margin-bottom: calc(-1 * var(--over) + 4px); padding-bottom: calc(var(--over) + var(--s2)); }
+html[data-look="connection"] .topbar:has(.play-title) + * { margin-top: var(--s4); }
+html[data-look="connection"] .exam-ask { padding: var(--s4); background: var(--card); box-shadow: var(--lift); }
+html[data-look="connection"] .exam-ask .exam-focus { font-size: 1.35rem; font-weight: var(--w-head); line-height: 1.35; }
+html[data-look="connection"] .exam-ask + .options { margin-top: var(--s2); }
+
+/* ==== Matura ==== */
+html[data-look="connection"] .cn-count { margin: calc(-1 * var(--safe-t) - var(--s3)) calc(-1 * var(--side-r)) var(--s4) calc(-1 * var(--side-l)); padding-top: calc(var(--safe-t) + 6px); }
+html[data-look="connection"] #app .cn-count .topbar { margin: 0; padding: 0 4px 6px; }
+html[data-look="connection"] .cn-count.counts { margin-bottom: calc(-1 * var(--over)); padding-bottom: calc(var(--over) + var(--s4)); }
+html[data-look="connection"] .cn-big { margin: var(--s1) var(--s5) 0; line-height: 1.3; }
+html[data-look="connection"] .cn-big b { display: block; font-size: 2.75rem; font-weight: var(--w-normal); line-height: 1.12; letter-spacing: -.025em; word-spacing: .06em; }
+html[data-look="connection"] .cn-count.counts ~ #panel-subjects > summary .small { display: none; }
+html[data-look="connection"] .mark { width: auto; min-width: 34px; height: 24px; padding: 0 6px; background: var(--text); color: var(--card); font-size: var(--t-s); font-weight: var(--w-head); }
+html[data-look="connection"] .mark:has(.icon) { height: 34px; padding: 0; background: none; color: var(--text); }
+html[data-look="connection"] .subject-row { align-items: flex-start; padding-block: var(--s3); }
+html[data-look="connection"] .subject-row > .icon { align-self: center; }
+html[data-look="connection"] .subject-row[data-state="empty"] .mark { background: var(--bg-2); color: var(--text); }
+html[data-look="connection"] .subject-row:not([data-state="started"]) .bar { display: none; }
+html[data-look="connection"] .subject-row .bar.two { height: 9px; margin-top: var(--s2); overflow: visible; background: radial-gradient(circle at 4.5px 50%, var(--text) 4px, transparent 4.5px), radial-gradient(circle at calc(100% - 4.5px) 50%, var(--card) 2.6px, var(--edge) 3px 4px, transparent 4.5px), linear-gradient(var(--edge), var(--edge)) 50% / calc(100% - 9px) 1px no-repeat; }
+html[data-look="connection"] .subject-row .bar.two > i { top: 3px; bottom: auto; height: 3px; margin-left: 8px; }
+html[data-look="connection"] #panel-subjects h3.group { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--s1); margin: var(--s5) calc(-1 * var(--page)) 0; padding: var(--s2) var(--page); background: var(--card-2); color: var(--text); font-size: var(--t-m); font-weight: var(--w-head); }
+html[data-look="connection"] #panel-subjects .part-date { margin-left: auto; font-weight: var(--w-head); }
+html[data-look="connection"] #panel-subjects .part-date::before { content: none; }
+
+/* ==== Edit Mega Story and the plan ==== */
+html[data-look="connection"] .cn-edit { position: relative; }
+html[data-look="connection"] .cn-edit-head { margin-bottom: var(--s4); }
+html[data-look="connection"] .cn-goal { font-size: 2.6rem; font-weight: var(--w-normal); line-height: 1.15; letter-spacing: -.025em; word-spacing: .06em; }
+html[data-look="connection"] .cn-split { display: flex; gap: 0; height: 9px; margin: var(--s3) 0; }
+html[data-look="connection"] .cn-split i { position: relative; flex: 1 1 0; min-width: 14px; background: radial-gradient(circle at 4.5px 50%, var(--text) 4px, transparent 4.5px), linear-gradient(var(--text), var(--text)) 0 50% / 100% 3px no-repeat; }
+html[data-look="connection"] .cn-split .vary { background: radial-gradient(circle at 4.5px 50%, var(--text) 4px, transparent 4.5px), radial-gradient(circle at calc(100% - 4.5px) 50%, var(--text) 4px, transparent 4.5px), repeating-linear-gradient(90deg, var(--text) 0 5px, transparent 5px 9px) 9px 50% / calc(100% - 18px) 1.5px no-repeat; }
+html[data-look="connection"] .cn-key { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s4); }
+html[data-look="connection"] .cn-key b { font-size: var(--t-l); font-weight: var(--w-head); }
+html[data-look="connection"] .cn-key > div::before { content: ""; display: block; width: 28px; height: 3px; margin-bottom: var(--s1); background: var(--text); }
+html[data-look="connection"] .cn-key > .vary::before { background: repeating-linear-gradient(90deg, var(--text) 0 5px, transparent 5px 9px); }
+html[data-look="connection"] .plan-active > .small:first-child { color: var(--text); font-weight: var(--w-strong); }
+html[data-look="connection"] .plan-active > h3 { color: var(--muted); }
+html[data-look="connection"] .plan-name { font-size: var(--t-l); font-weight: var(--w-head); line-height: 1.3; }
+html[data-look="connection"] .plan-pick .plan-name { font-size: var(--t-m); font-weight: var(--w-strong); }
+html[data-look="connection"] .plan-open[data-kind="story"] > .small::after { content: ""; display: block; height: 17px; margin-top: var(--s2); background: radial-gradient(circle, var(--text) 3.4px, var(--card) 4px 6.6px, var(--text) 7px 8px, transparent 8.5px) calc(100% * (var(--scene, 1) - 1) / max(1, var(--scenes, 2) - 1)) 50% / 17px 17px no-repeat, radial-gradient(circle at 4.5px 50%, var(--text) 4px, transparent 4.5px), radial-gradient(circle at calc(100% - 4.5px) 50%, var(--card) 2.6px, var(--edge) 3px 4px, transparent 4.5px), linear-gradient(var(--edge), var(--edge)) 50% / calc(100% - 9px) 1px no-repeat; }
+html[data-look="connection"] .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }
+html[data-look="connection"] .knot, html[data-look="connection"] .path .inside .knot { border-radius: 50%; }
+html[data-look="connection"] .path > li:not(:last-child)::before { left: 5.5px; width: 1px; bottom: -.8rem; background: var(--text); }
+html[data-look="connection"] .path > li.vary:not(:last-child)::before { background: repeating-linear-gradient(var(--text) 0 4px, transparent 4px 8px); }
+html[data-look="connection"] .path .row .num { color: var(--text); font-weight: var(--w-strong); }
+
+/* ==== Everything else ==== */
+html[data-look="connection"] :is(h2, h3) { letter-spacing: -.005em; }
+html[data-look="connection"] .panel > summary h2 { font-weight: var(--w-head); }
+html[data-look="connection"] .section-title { color: var(--text); }
+html[data-look="connection"] :is(.stack, section, .folds) > .section-title { padding-left: var(--s1); }
+html[data-look="connection"] .scene-title > .section-title, html[data-look="connection"] .exam-ask > .section-title { padding: 0; color: var(--muted); }
+html[data-look="connection"] .btn.primary { font-weight: var(--w-head); }
+html[data-look="connection"] .btn:not(.primary, .ghost, .on, .progress, .hold, [aria-pressed="true"]) { background-color: var(--card); }
+html[data-look="connection"] :is(.card, .panel, .sheet) .btn:not(.primary, .ghost, .on, .progress, .hold, [aria-pressed="true"]) { background-color: var(--card-2); }
+html[data-look="connection"] .btn.ghost { background-color: var(--bg-2); }
+html[data-look="connection"] :is(.card, .panel) .btn.ghost { background-color: var(--bg); }
+html[data-look="connection"] .sheet, html[data-look="connection"] .sheet-head { background: var(--card); }
+html[data-look="connection"] .sheet-head { box-shadow: 0 1px 0 var(--line); }
+html[data-look="connection"] .calc { background: var(--bg-2); box-shadow: 0 -8px 28px rgb(33 33 33 / .25); }
+html[data-look="connection"] .calc-screen { background: var(--card); }
+html[data-look="connection"] .calc-key { box-shadow: 0 1px 2px rgb(33 33 33 / .18); }
+html[data-look="connection"] .calc-key:not(.digit, .equals, [aria-pressed="true"]) { color: var(--text); }

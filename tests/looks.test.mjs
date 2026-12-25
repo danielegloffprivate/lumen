@@ -72,7 +72,7 @@ test('every look has its files, and its styles touch no other look', () => {
     assert.match(read(`looks/${id}/look.js`), /export default/, `${id}/look.js`);
     const css = read(`looks/${id}/look.css`), loose = css.replace(/@keyframes[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}|@font-face\s*\{[^}]*\}/g, '');
     for (const m of loose.matchAll(/(?:^|[{}])\s*([^{}@;]+)\{/g)) assert.ok(m[1].includes(`[data-look="${id}"]`) || m[1].includes('&'), `${id}/look.css: "${m[1].trim()}" lacks html[data-look="${id}"]`);
-    for (const m of css.matchAll(/url\(["']?(?!data:|#)([^)"']+)/g)) assert.ok(fs.existsSync(new URL(`../lumen/looks/${id}/${m[1]}`, import.meta.url)), `${id}: ${m[1]} is missing`);
+    for (const m of css.matchAll(/url\(["']?(?!data:|#|%23)([^)"']+)/g)) assert.ok(fs.existsSync(new URL(`../lumen/looks/${id}/${m[1]}`, import.meta.url)), `${id}: ${m[1]} is missing`);
   }
 });
 
