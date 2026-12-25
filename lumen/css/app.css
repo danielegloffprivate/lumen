@@ -601,7 +601,11 @@ body:has(.update-banner) #toasts { bottom: calc(var(--safe-b) + 80px); }
 .plan-block { border-bottom: 1px solid var(--line); }
 .plan-block.on { padding-bottom: var(--s4); }
 .plan-pick { display: flex; align-items: flex-start; gap: var(--s3); width: 100%; min-height: 52px; padding: var(--s2) 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
-.plan-pick:disabled { cursor: default; color: var(--muted); }
+.plan-active + .plan-active { margin-top: var(--s5); padding-top: var(--s5); border-top: 1px solid var(--line); }
+.plan-active > h3 { margin: 0 0 var(--s3); font-size: var(--t-s); font-weight: var(--w-normal); line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.plan-open + .plan-open { margin-top: var(--s4); }
+.plan-open .btn-row { margin-top: var(--s3); }
+.plan-block > .btn-row + .btn { margin-top: var(--s2); }
 .plan-pick > .num { flex: none; width: 1.7rem; }
 .plan-pick .grow > span { display: block; }
 .plan-name { font-weight: var(--w-strong); }
@@ -924,6 +928,7 @@ button.mini-link { width: 100%; padding: 0; border: 0; background: none; cursor:
 .guess { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) var(--s3); color: var(--muted); font-size: var(--t-s); }
 .guess b { padding: .15rem .6rem; background: var(--card-2); color: var(--text); font-weight: var(--w-strong); }
 .scene-end { margin-top: var(--s4); }
+.restart-btn { margin-top: var(--s6); }
 .stack > .day-line { margin: var(--s4) 0 0; text-align: center; color: var(--muted); font-size: var(--t-s); min-height: 1.4em; }
 .stack > .day-line + .day-line { margin-top: 0; }
 .reread { padding: 0; }

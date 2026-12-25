@@ -24,7 +24,7 @@ export function describe(step, prog) {
   return {
     title: step.title, subject: step.subject?.name || '', min: step.min,
     detail: isStory(step) && scenes ? `scene ${scene} of ${scenes}` : KIND[step.kind] || step.label || '',
-    started: isStory(step) ? scene > 1 : !!prog?.get(step.block?.id)?.storyDone && step.kind === 'exam' && !!prog.get(step.block.id).examAttempts,
+    started: isStory(step) ? scene > 1 : !!prog?.get(step.block?.id)?.storyDone && step.kind === 'exam' && !!prog.get(step.block.id).examAttempts && !prog.get(step.block.id).restartedAt,
   };
 }
 

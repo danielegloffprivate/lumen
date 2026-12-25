@@ -178,7 +178,7 @@ export async function getSourceFile(topicId, sourceId) {
 }
 
 /* ---------- progress ---------- */
-const blank = (id) => ({ id, storyStep: 0, storyDone: false, plays: {}, best: {}, lastPlayed: 0, examBest: 0, examPassed: false, examAttempts: 0 });
+export const blankProgress = (id) => ({ id, storyStep: 0, storyDone: false, plays: {}, best: {}, lastPlayed: 0, examBest: 0, examPassed: false, examAttempts: 0 });
 
 /** A story left unfinished on an earlier day keeps its finished scenes. `recall` is then true: it opens with a few
     questions on those scenes before it goes on (views/story.js). storyAt: when you last finished a scene. */
@@ -189,13 +189,13 @@ export function freshProgress(p) {
 }
 
 export async function getProgress(id) {
-  return freshProgress({ ...blank(id), ...((await db.get('progress', id)) || {}) });
+  return freshProgress({ ...blankProgress(id), ...((await db.get('progress', id)) || {}) });
 }
 /** Changes the progress of one block: fn(p) edits it in place. One step, so two savings at the same moment both count. */
 export function updateProgress(id, fn) {
   return db.atomic(['progress', 'kv'], async (t) => {
     const [saved, journey] = await Promise.all([t.get('progress', id), t.get('kv', 'journey')]);
-    const p = freshProgress({ ...blank(id), ...(saved || {}) });
+    const p = freshProgress({ ...blankProgress(id), ...(saved || {}) });
     fn(p);
     delete p.recall;
     if (!saved && journey?.value?.epoch) p.epoch = journey.value.epoch; // which journey it belongs to (sync/merge.js)
@@ -205,7 +205,7 @@ export function updateProgress(id, fn) {
 }
 export async function progressMap() {
   const all = await db.all('progress');
-  return new Map(all.map((p) => [p.id, freshProgress({ ...blank(p.id), ...p })]));
+  return new Map(all.map((p) => [p.id, freshProgress({ ...blankProgress(p.id), ...p })]));
 }
 
 // Math blocks (with exercise templates) also need "secure": 3 generated exercises in a row in the trainer.

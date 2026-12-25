@@ -67,6 +67,8 @@ export function firstPass(activity) {
   const out = new Map(), seen = new Map();
   for (const a of activity) {
     if (!a.blockId) continue;
+    // Restarted (again.js) before the first exam: the way through begins now, or a second start would look like slowness.
+    if (a.type === 'restart') { if (!seen.get(a.blockId)?.exam) { out.delete(a.blockId); seen.delete(a.blockId); } continue; }
     const s = seen.get(a.blockId) || { exam: false, drill: false };
     seen.set(a.blockId, s);
     const drill = (a.type === 'game' || a.type === 'game-part') && a.game === 'drill'; // the trainer goes on where you left it
@@ -86,6 +88,7 @@ export function pathOrAgain(activity) {
   return activity.map((a) => {
     if (['echo', 'oral', 'oral-self'].includes(a.type)) return 'again';
     if (!a.blockId) return null;
+    if (a.type === 'restart') { seen.delete(a.blockId); return null; } // a first way through again
     const s = seen.get(a.blockId) || {};
     seen.set(a.blockId, s);
     const first = (what) => { const is = !s[what]; s[what] = true; return is ? 'path' : 'again'; };

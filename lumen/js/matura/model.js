@@ -38,6 +38,9 @@ export function complete(p, lb) {
   const exam = p.examPassed || (!hasExam(lb) && p.storyDone);
   return exam && (!needsSecure(lb) || !!p.mathSecure || !canDrill(lb));
 }
+/** Started and not complete. A block you restarted stays started. (Only the beginning of scene 1 read: the caller knows, it is a draft.) */
+export const started = (p, lb) => !!p && !isEmpty(lb) && !complete(p, lb)
+  && !!(p.storyStep || p.storyDone || p.examPassed || p.mathSecure || p.examAttempts || p.restartedAt);
 
 /* ---- All visible topics and their blocks, read once and shared by all 12 subjects and screens ----
    Kept until topics, blocks or the switches change (locally or by sync). db.js tells what was

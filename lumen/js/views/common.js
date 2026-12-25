@@ -1,10 +1,11 @@
 import { icon } from '../core/icons.js';
-import { h, toast, rich } from '../core/ui.js';
+import { h, toast, rich, confirmDialog } from '../core/ui.js';
 import { getSourceFile, getTopic, getTopics, getBlocks, getProgress, progressMap, blockDone } from '../core/store.js';
 import { isGerman } from '../math/decimals.js';
 import { loadPlan, blockWork, fmtMin } from '../matura/plan.js';
 import { episodeToday, deferBlock, undoDefer, DEFER_DAYS } from '../matura/mega.js';
-import { go } from '../core/router.js';
+import { go, render } from '../core/router.js';
+import { restartBlock } from '../matura/again.js';
 import { getRhythm } from '../matura/rhythm.js';
 import { dayLeft } from './mega-parts.js';
 import { mistakesToSee } from '../core/results.js';
@@ -176,6 +177,22 @@ export async function wayOn(lb) {
 /** A gold (or plain) button for such a step, with what it is about below. */
 export const stepButton = (step, { primary = true, about = step.title } = {}) => h('a', { class: `btn block two-line ${primary ? 'primary' : ''}`, href: step.href },
   h('b', null, step.label), about ? h('span', null, rich(about)) : null);
+
+/** "Restart block": asks, restarts, shows the screen again, offers Undo. before: what this screen has to finish first.
+    trial: the subject's trial exam is open and will close. */
+export async function restartAfterAsking(lb, { passed = false, trial = false, before = null } = {}) {
+  const text = `You begin again at the introduction${passed ? ' and take the exam again' : ''}. Your study time and best result stay.`
+    + (trial ? ' The trial exam of this subject opens again when the block is done.' : '');
+  if (!await confirmDialog(`Restart this block?\n\n${text}`, { ok: 'Restart' })) return;
+  await before?.();
+  const undo = await restartBlock(lb.id);
+  await render();
+  toast('Block restarted', '', { label: 'Undo', onclick: async () => {
+    await undo();
+    toast('Your place is back', 'good');
+    if (location.hash.includes(lb.id) || /^#\/(matura\/mega.*|mega.*)?$/.test(location.hash)) render();
+  } });
+}
 
 /** "Stuck?" on a failed exam or trainer round: park the block for a few days and go on. */
 export const skipButton = (lb) => h('button', { class: 'btn ghost block', onclick: async () => {

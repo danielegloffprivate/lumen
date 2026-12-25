@@ -1,23 +1,26 @@
 // "Edit Mega Story" (Matura tab). First what you can change: the order of the blocks (the fixed path) and the repetition
-// (it varies). Every change is saved at once. Below, folded: what comes next, as a short list that opens to the whole day.
+// (it varies). Every change is saved at once. Above them the active blocks: started, not complete. Below, folded: what comes next, as a short list that opens to the whole day.
 import { h, topbar, panel, mark, toast, empty } from '../core/ui.js';
 import { icon } from '../core/icons.js';
-import { getSettings, needsSecure } from '../core/store.js';
-import { complete } from '../matura/model.js';
-import { computePlan, loadPlan, fmtMin } from '../matura/plan.js';
+import { getSettings } from '../core/store.js';
+import { complete, isEmpty, started } from '../matura/model.js';
+import { blockWork, computePlan, loadPlan, fmtMin, replayStep } from '../matura/plan.js';
 import { getCourses } from '../matura/course.js';
 import { previewEpisodes } from '../matura/preview.js';
 import { setRhythm, applyOrder, DEFAULTS } from '../matura/rhythm.js';
 import { episodeToday } from '../matura/mega.js';
 import { countDue } from '../core/memory.js';
+import { listDrafts } from '../core/drafts.js';
+import { restartAfterAsking } from './common.js';
 import { dayLeft, lessonTitle, plural, setupLink } from './mega-parts.js';
 
 const DAY = 864e5;
+const ACTIVE = 5; // active Lernziele shown before "Show all"
 const SHORT = 3; // steps shown before "Show the whole day"
 
 export default async function megaEdit(root) {
   root.append(topbar('Edit Mega Story', { back: '#/matura' }));
-  const [shared, settings, courses] = await Promise.all([loadPlan(), getSettings(), getCourses()]);
+  const [shared, settings, courses, stories] = await Promise.all([loadPlan(), getSettings(), getCourses(), listDrafts('story:')]);
   const { prog } = shared;
   const ctx = { ...shared, settings, courses };
   let { plan } = shared;
@@ -30,9 +33,10 @@ export default async function megaEdit(root) {
   let ep = await episodeToday(plan);
   let days = 1, seq = 0, whole = false;
   const top = h('section', { class: 'plan-top' });
-  const coming = h('div'), order = h('div'), repeat = h('div');
+  const active = h('div'), coming = h('div'), order = h('div'), repeat = h('div');
   const next = panel('mega-coming', 'Coming up', { open: false, summary: 'The next steps, one after the other' }, coming);
   root.append(top,
+    panel('mega-active', 'Active blocks', { summary: 'Started, not finished yet' }, active),
     panel('mega-order', 'Order of the blocks', { open: false, summary: 'The fixed path. You can move blocks.' }, order),
     panel('mega-repeat', 'Repetition', { summary: 'Varies with what you remember. You decide how much.' }, repeat),
     next);
@@ -136,10 +140,65 @@ export default async function megaEdit(root) {
   const varyRow = (title, text) => h('li', { class: 'vary' }, h('i', { class: 'knot vary' }),
     h('div', { class: 'grow' }, h('b', null, title), h('div', { class: 'small muted' }, text)));
 
+  /* ---- Active blocks: what you started and didn't finish, by Lernziel ---- */
+  // In scene 1 there is only a draft: it counts as soon as the introduction is behind you.
+  const reading = new Map(stories.filter((d) => d.value?.intro).map((d) => [d.key.slice(6), d.at]));
+  const isActive = (b) => started(prog.get(b.id), b) || (reading.has(b.id) && !isEmpty(b) && !complete(prog.get(b.id), b));
+  const restart = (b, x) => restartAfterAsking(b, { passed: !!prog.get(b.id)?.examPassed, trial: complete(prog.get(b.id), b) && x.st.trialUnlocked });
+  const workOf = (b) => blockWork(b, prog.get(b.id), 1, replayStep(plan.mega, b.id), plan.rhythm, plan.failed?.get(b.id))?.step;
+
+  /** Where you are in a block, in words. */
+  function placeIn(b) {
+    const p = prog.get(b.id) || {}, step = workOf(b), scenes = b.story?.scenes?.length || 0;
+    if (!step) return '';
+    const place = step.kind === 'story' ? (p.storyDone ? `Story again, scene ${step.scene + 1} of ${scenes}`
+      : p.restartedAt && !step.scene && !reading.has(b.id) ? 'Restarted, begins at the introduction' : `Scene ${step.scene + 1} of ${scenes}`)
+      : step.rest ? 'Story done, exam again tomorrow'
+        : { practice: 'Story done, exercise next', repair: 'Story done, your mistakes next', exam: 'Story done, exam next', secure: 'Exam passed, trainer next' }[step.kind];
+    return plan.mega?.deferred?.[b.id] > Date.now() ? `${place}. Skipped for now` : place;
+  }
+
+  /** [{ x: subject, title, blocks: the started ones, done, of, next, at }], the latest first. A block is listed once. */
+  function activeGoals() {
+    const out = [];
+    for (const x of plan.subjects.filter((y) => !y.over)) {
+      const byId = new Map(x.blocks.map((b) => [b.id, b])), listed = new Set();
+      const add = (title, blocks) => {
+        const open = blocks.filter((b) => isActive(b) && !listed.has(b.id)), done = blocks.filter((b) => complete(prog.get(b.id), b)).length;
+        open.forEach((b) => listed.add(b.id));
+        const next = blocks.find((b) => !isEmpty(b) && !complete(prog.get(b.id), b));
+        if (!open.length && !(done && next && !listed.has(next.id))) return;
+        const at = Math.max(...blocks.map((b) => { const p = prog.get(b.id) || {}; return Math.max(p.storyAt || 0, p.lastPlayed || 0, p.restartedAt || 0, reading.get(b.id) || 0); }));
+        out.push({ x, title, blocks: open, done, of: blocks.length, next, at });
+      };
+      for (const lz of x.st.items) if (!lz.mastered) add(lz.text, lz.covering.map((id) => byId.get(id)).filter(Boolean));
+      // Your own blocks may belong to no Lernziel.
+      for (const t of x.st.topics) add(t.title, x.blocks.filter((b) => b.topicId === t.id && !b.lernziele?.length));
+    }
+    return out.sort((a, b) => !!b.blocks.length - !!a.blocks.length || b.at - a.at);
+  }
+
+  function paintActive(all = false) {
+    const goals = activeGoals();
+    if (!goals.length) { active.replaceChildren(h('p', { class: 'small muted' }, 'Nothing started yet. The Mega Story opens your first block.')); return; }
+    active.replaceChildren(...(all ? goals : goals.slice(0, ACTIVE)).map((g) => h('section', { class: 'plan-active' },
+      h('div', { class: 'small muted' }, `${g.x.subject.name}${g.of > 1 ? `, ${g.done} of ${g.of} blocks done` : ''}`),
+      h('h3', { lang: 'de' }, g.title),
+      g.blocks.length ? g.blocks.map((b) => {
+        const step = workOf(b), wait = !step || step.rest;
+        return h('div', { class: 'plan-open' },
+          h('div', { class: 'plan-name' }, lessonTitle(b.title)), h('div', { class: 'small muted' }, placeIn(b)),
+          h('div', { class: 'btn-row' },
+            h('a', { class: 'btn', href: wait ? `#/lb/${b.id}` : step.href }, wait ? 'Open block' : 'Go on'),
+            h('button', { class: 'btn ghost', onclick: () => restart(b, g.x) }, 'Restart block')));
+      }) : h('div', { class: 'small muted' }, 'Next: ', lessonTitle(g.next.title)))),
+    !all && goals.length > ACTIVE ? h('button', { class: 'btn block', onclick: () => paintActive(true) }, `Show all ${goals.length}`) : '');
+  }
+
   /* ---- Order of the blocks ---- */
   function paintOrder() {
     order.replaceChildren(
-      h('p', { class: 'small muted' }, 'Inside a subject the blocks always come in this order. Which subject is next depends on how much is left before its exam. Tap a block to move it.',
+      h('p', { class: 'small muted' }, 'Inside a subject the blocks always come in this order. Which subject is next depends on how much is left before its exam. Tap a block to move or restart it.',
         plan.total.short ? ' Not everything fits before your exam any more: what others build on comes first, and a bit of every topic. Your own order stays as it is.' : ''),
       ...plan.subjects.filter((x) => x.blocks.length).map(subjectOrder));
   }
@@ -184,19 +243,20 @@ export default async function megaEdit(root) {
       const done = list.filter(isDone), todo = list.filter((b) => !isDone(b));
       const now = plan.subjects.find((y) => y.subject.slot === slot)?.next?.block?.id;
       const row = (b, k) => {
-        const p = prog.get(b.id) || {}, late = missing(b), scenes = b.story?.scenes?.length || 0;
-        const state = isDone(b) ? 'Done' : p.examPassed && needsSecure(b) ? 'Exam passed, trainer open' : p.storyDone ? 'Story done, exam open' : b.id === now ? 'Next' : '';
+        const late = missing(b), scenes = b.story?.scenes?.length || 0;
+        const state = isDone(b) ? 'Done' : isActive(b) ? placeIn(b) : b.id === now ? 'Next' : '';
         return h('div', { class: `plan-block ${b.id === chosen ? 'on' : ''}` },
-          h('button', { class: 'plan-pick', 'aria-expanded': String(b.id === chosen), disabled: isDone(b),
+          h('button', { class: 'plan-pick', 'aria-expanded': String(b.id === chosen),
             onclick: () => { chosen = chosen === b.id ? null : b.id; paint(); } },
             h('span', { class: 'num muted' }, isDone(b) ? icon('check', 16) : k + 1),
             h('span', { class: 'grow' }, h('span', { class: 'plan-name' }, lessonTitle(b.title)),
-              h('span', { class: 'small muted' }, [state, plural(scenes, 'scene')].filter(Boolean).join(', ')),
+              h('span', { class: 'small muted' }, [state, /cene \d/.test(state) ? '' : plural(scenes, 'scene')].filter(Boolean).join(', ')),
               late.length ? h('span', { class: 'small plan-warn' }, `Builds on “${late[0].title}”, which comes later`) : null)),
-          b.id === chosen ? h('div', { class: 'btn-row' },
+          b.id === chosen && !isDone(b) ? h('div', { class: 'btn-row' },
             h('button', { class: 'btn', 'data-move': 'first', disabled: k === 0, onclick: () => move(b, 'first') }, 'Play next'),
             h('button', { class: 'btn', 'data-move': '-1', disabled: k === 0, onclick: () => move(b, -1) }, 'Earlier'),
-            h('button', { class: 'btn', 'data-move': '1', disabled: k === todo.length - 1, onclick: () => move(b, 1) }, 'Later')) : null);
+            h('button', { class: 'btn', 'data-move': '1', disabled: k === todo.length - 1, onclick: () => move(b, 1) }, 'Later')) : null,
+          b.id === chosen && (isDone(b) || isActive(b)) ? h('button', { class: 'btn ghost block', onclick: () => restart(b, x) }, 'Restart block') : null);
       };
       body.replaceChildren(
         done.length ? h('button', { class: 'btn ghost block', onclick: () => { showDone = !showDone; paint(); } },
@@ -256,6 +316,6 @@ export default async function megaEdit(root) {
       usual);
   }
 
-  paintTop(); paintOrder(); paintRepeat();
+  paintTop(); paintActive(); paintOrder(); paintRepeat();
   if (next.open) await paintComing();
 }

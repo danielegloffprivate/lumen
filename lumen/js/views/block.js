@@ -70,7 +70,7 @@ export default async function blockView(root, { id }) {
   const unlocked = p.storyDone;
   const examText = !unlocked ? 'Finish the story to unlock it.'
     : p.examPassed ? `Passed, best ${percent(p.examBest)}${done ? '' : '. Now the exercise trainer'}`
-      : p.examAttempts ? `Best ${percent(p.examBest)}, ${pass}% to pass` : `Covers this whole block. ${pass}% to pass.`;
+      : p.restartedAt && p.examBest * 100 >= pass ? `Before the restart: best ${percent(p.examBest)}. ${pass}% to pass` : p.examAttempts ? `Best ${percent(p.examBest)}, ${pass}% to pass` : `Covers this whole block. ${pass}% to pass.`;
   root.append(h('section', { class: 'folds' },
     h('div', { class: 'section-title' }, 'Practice and exam'),
     fold('Practice', `${games.length} game${games.length === 1 ? '' : 's'} and exercises`, () => h('div', { class: 'stack' },

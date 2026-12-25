@@ -105,6 +105,9 @@ function roomFor(items, key) {
   return waiting < PER_BLOCK / 2 || (waiting < PER_BLOCK && parseInt(key.slice(2), 36) % 3 === 0);
 }
 
+/** A question from before the block was restarted: you just read about it again, so it comes back soon, whatever its box was. */
+const afterRestart = (s, now) => (s.due ? { ...s, box: 0, wrong: isMissed(s) ? s.wrong : 0, due: now } : undefined);
+
 /** Record answers: [{ blockId, key, ok, sure, change }] (sure: true | false | null = not asked; change: this replaces the last answer). */
 export function recordAnswers(list) {
   const now = Date.now();
@@ -116,13 +119,15 @@ export function recordAnswers(list) {
   }
   if (!byBlock.size) return Promise.resolve();
   // One step, so two quick answers, another tab and the sync can't overwrite each other.
-  return db.atomic(['kv'], async (t) => {
+  return db.atomic(['kv', 'progress'], async (t) => {
     const epoch = (await t.get('kv', 'journey'))?.value?.epoch;
     for (const [blockId, answers] of byBlock) {
       const row = await t.get('kv', memKey(blockId)), items = { ...row?.value?.items };
+      const restarted = (await t.get('progress', blockId))?.restartedAt || 0;
       for (const a of answers) {
         const id = `${blockId}|${a.key}`, room = roomFor(items, a.key);
         if (a.change && before.has(id)) { items[a.key] = corrected(before.get(id), now, room); before.delete(id); continue; }
+        if (items[a.key]?.last < restarted) items[a.key] = afterRestart(items[a.key], now);
         if (!a.ok) before.set(id, items[a.key]); else before.delete(id);
         items[a.key] = nextState(items[a.key], !!a.ok, a.sure ?? null, now, room);
       }

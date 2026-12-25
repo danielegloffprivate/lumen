@@ -23,7 +23,9 @@ export const saveResult = (kind, id, value) => db.atomic(['kv'], async (t) => {
 
 export async function loadResult(kind, id) {
   const r = (await db.get('kv', `${PREFIX}${kind}:${id}`))?.value;
-  return useful(r) ? r : null;
+  if (!useful(r)) return null;
+  const restarted = kind === 'lb' && (await db.get('progress', id))?.restartedAt; // mistakes from before a restart: it is all taught again first
+  return restarted > r.at ? null : r;
 }
 /** How many mistakes there are to look at; none while a new try is open. */
 export async function mistakesToSee(kind, id) {

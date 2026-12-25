@@ -81,7 +81,7 @@ export function blockWork(lb, p = {}, speed = 1, again = null, rhythm = DEFAULTS
   let step;
   if (!told) {
     const from = p.storyStep || 0;
-    step = { kind: 'story', open: from > 0, scene: from, label: from ? `Continue the story (${more})` : 'Start the story', href: `#/story/${lb.id}`, min: r(storyMin) };
+    step = { kind: 'story', open: from > 0 || !!p.restartedAt, scene: from, label: from ? `Continue the story (${more})` : p.restartedAt ? 'Start the story again' : 'Start the story', href: `#/story/${lb.id}`, min: r(storyMin) };
   } else if (replay) {
     step = { kind: 'story', open: again > 0, scene: again, label: again ? `Continue the story again (${more})` : 'Play the story again', href: `#/story/${lb.id}`, min: r(storyMin) };
   } else if (practice) step = { kind: 'practice', label: `Exercise: ${practice.name}`, href: `#/play/${lb.id}/${practice.id}`, min: r(practiceMin) };
@@ -110,7 +110,7 @@ export function subjectWork(blocks, prog, pace, mega, rhythm, now = Date.now(), 
     const step = { ...w.step, block: b };
     if (mega?.deferred?.[b.id] > now) { skipped ||= step; continue; } // "Skip for now"
     if (!next) next = step;
-    const at = Math.max(p?.storyAt || 0, p?.lastPlayed || 0);
+    const at = Math.max(p?.storyAt || 0, p?.lastPlayed || 0, p?.restartedAt || 0);
     if (step.open && at > openAt) { open = step; openAt = at; } // several started stories: the latest first
   }
   // An open story first; when everything left is skipped, the skipped one after all.
@@ -157,6 +157,7 @@ export function failedExams(activity, prog) {
   const out = new Map();
   for (const a of activity) {
     if (!a.blockId) continue;
+    if (a.type === 'restart') out.delete(a.blockId);
     if (a.type === 'exam') { if (a.passed === false && !prog.get(a.blockId)?.examPassed) out.set(a.blockId, { at: a.at, day: a.day, repaired: false }); else out.delete(a.blockId); }
     if (a.type === 'game' && a.game === 'repair' && out.has(a.blockId)) out.get(a.blockId).repaired = true;
   }
@@ -322,7 +323,7 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
 
   const sum = (key) => out.reduce((s, x) => s + x[key], 0);
   const perDay = new Map(); // study day → minutes
-  for (const a of mine) perDay.set(a.day, (perDay.get(a.day) || 0) + a.ms / 60000);
+  for (const a of mine) if (a.type !== 'restart') perDay.set(a.day, (perDay.get(a.day) || 0) + a.ms / 60000);
   const done = perDay.get(today) || 0;
   const playMinutes = sum('playMinutes');
   // Each Teilprüfung spreads its own work over its own study days. What you did today already belongs to today.
@@ -387,7 +388,7 @@ export async function computePlan({ config, subjects, prog, activity, states: lo
   pace.catchUp = Math.max(0, Math.round(day.raw - day.goal)); // minutes a day still to come, because the goal grows slowly
 
   return {
-    ready: true, settings, parts, subjects: out, total, allDone, pace, speed, rhythm, states, failed,
+    ready: true, settings, parts, subjects: out, total, allDone, pace, speed, rhythm, states, failed, mega: cx.mega,
     today: { target, done, path: held ? day.learn * (1 - rhythm.share) * easyShare(back) : null, change: changeOf(day.speedWas === undefined ? { ...day, speedWas: storedDay?.value?.speed } : day, speed.global), restart: easy ? back : null },
     log: recentLog(mine, states),
   };
@@ -419,7 +420,7 @@ function recentLog(activity, states) {
   const slotOf = new Map(states.flatMap(({ subject, st }) => st.topics.map((t) => [t.id, subject.slot])));
   const from = addDays(dayKey(), -35);
   const kinds = pathOrAgain(activity);
-  return activity.map((a, k) => ({ a, kind: kinds[k] })).filter(({ a }) => a.day >= from)
+  return activity.map((a, k) => ({ a, kind: kinds[k] })).filter(({ a }) => a.day >= from && a.type !== 'restart')
     .map(({ a, kind }) => ({ kind, at: a.at, day: a.day, min: a.ms / 60000, slot: a.subject || slotOf.get(a.topicId) || null, type: a.type, blockId: a.blockId || null,
       step: kind === 'again' && (a.type.startsWith('oral') || (a.type.startsWith('game') && a.game !== 'repair')) }));
 }

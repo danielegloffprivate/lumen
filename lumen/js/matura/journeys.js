@@ -50,7 +50,7 @@ function covers(a, b) {
   const mine = new Map(a.progress.map((p) => [p.id, p])), acts = new Set(a.activity.map((x) => x.id));
   return b.progress.every((p) => {
     const q = mine.get(p.id) || {};
-    return (q.storyStep || 0) >= (p.storyStep || 0) && ['storyDone', 'examPassed', 'mathSecure'].every((k) => !p[k] || q[k]);
+    return (q.pathAt || 0) > (p.pathAt || 0) || ((q.storyStep || 0) >= (p.storyStep || 0) && ['storyDone', 'examPassed', 'mathSecure'].every((k) => !p[k] || q[k]));
   }) && b.activity.every((x) => acts.has(x.id))
     && Object.entries(b.attempts || {}).every(([id, list]) => (a.attempts[id]?.length || 0) >= list.length)
     && summary(a).episodes >= summary(b).episodes;

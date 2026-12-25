@@ -14,7 +14,16 @@ const older = (a, b) => (newer(a, b) === a ? b : a);
 /** Two sets of settings by name: all entries of both, the newer edit wins where both have one. */
 const mergeMap = (a, b, pick) => ({ ...pick(older(a, b)), ...pick(newer(a, b)) });
 
+// Where you are in a block. After a restart (matura/again.js) the later path counts as a whole, not the further one.
+const PATH = ['pathAt', 'restartedAt', 'storyOf', 'storyStep', 'storyAt', 'recalledOn', 'storyDone', 'plays', 'examPassed', 'mathSecure', 'mathSecureAt'];
 function mergeProgress(a, b) {
+  const out = furthest(a, b);
+  if ((a.pathAt || 0) === (b.pathAt || 0)) return out;
+  const later = (a.pathAt || 0) > (b.pathAt || 0) ? a : b;
+  for (const key of PATH) if (later[key] === undefined) delete out[key]; else out[key] = later[key];
+  return out;
+}
+function furthest(a, b) {
   return {
     ...newer(a, b),
     storyOf: Math.max(a.storyOf || 0, b.storyOf || 0) || undefined, // the scene count that storyStep belongs to

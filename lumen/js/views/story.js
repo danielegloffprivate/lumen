@@ -8,9 +8,10 @@
 import { icon } from '../core/icons.js';
 import { h, rich, toast, uid } from '../core/ui.js';
 import { reveal as scrollTo } from '../core/motion.js';
+import { db } from '../core/db.js';
 import { getBlock, getProgress, updateProgress, logActivity, dayKey } from '../core/store.js';
 import { goBack, query, render } from '../core/router.js';
-import { saveDraft, loadDraft, clearDraft } from '../core/drafts.js';
+import { loadDraft, clearDraft } from '../core/drafts.js';
 import { activeTimer } from '../core/active-time.js';
 import { recordAnswer, keyFor, warmupItems } from '../core/memory.js';
 import { taskCard } from '../core/task.js';
@@ -21,7 +22,7 @@ import { newStep } from '../matura/recut.js';
 import { figureEl } from './figure.js';
 import { drawingSlot, drawingEl } from './drawing.js';
 import { workedExampleCard } from './examples.js';
-import { takeLead, langOf, focusOn, gone, megaLink, megaDay, leftToday, wayOn, stepButton } from './common.js';
+import { restartAfterAsking, takeLead, langOf, focusOn, gone, megaLink, megaDay, leftToday, wayOn, stepButton } from './common.js';
 import { partsOf, markTerms, storyProgress, pickCard, introScreen, introSheet } from './story-parts.js';
 import { recaller, packList, unpackList } from './story-recall.js';
 
@@ -42,13 +43,15 @@ export default async function storyView(root, { id }) {
   /* ---- where you are: the draft ----
      { i, replay, intro: seen, shown: parts of the text, wrong: [options tried], solved, tasks: { list, k },
        over: its last answer is given, right, max: this scene's score, sum: { right, max } of the story, log: this scene's entry in the study log,
-       told: the expedition's words you have read,
+       told: the expedition's words you have read, path: the way through the block it belongs to (matura/again.js),
        round: { kind: 'opening' | 'end', list, k, score, max, again: [keys] } } */
   const draftKey = `story:${id}`;
   const freshScene = () => ({ shown: 1, wrong: [], solved: false, over: false, tasks: null, right: 0, max: 0, log: null });
   /** The draft of the scene after this one. */
   const onward = (x) => ({ ...x, i: x.i + 1, intro: true, sum: { right: x.sum.right + x.right, max: x.sum.max + x.max }, ...freshScene() });
-  const load = async (opts) => { const x = await loadDraft(draftKey, opts); return x?.over ? onward(x) : x; };
+  const path = p.pathAt || 0; // restarted elsewhere meanwhile (another tab or device): nothing of this story is written any more
+  let outdated = false;
+  const load = async (opts) => { const x = await loadDraft(draftKey, opts); return !x || (x.path || 0) !== path ? null : x.over ? onward(x) : x; };
   const saved = await load();
   const savedToday = saved && await load({ sameDay: true });
   const megaStart = again < scenes.length ? again || 0 : 0;
@@ -58,7 +61,10 @@ export default async function storyView(root, { id }) {
   // The recall round was open when you left: it goes on where it was, on the same day.
   const openRound = savedToday?.round?.kind === 'end' ? savedToday : null;
   if (openRound) { d = openRound; i = scenes.length; }
-  const save = () => saveDraft(draftKey, d).catch(() => {}); // the story goes on, even when the device can't save
+  const write = (value) => db.atomic(['progress', 'kv'], async (t) => {
+    if (((await t.get('progress', id))?.pathAt || 0) === path) t.put('kv', { key: `draft:${draftKey}`, value, at: Date.now() });
+  });
+  const save = () => write({ ...d, path }).catch(() => {}); // the story goes on, even when the device can't save
   if (d.round && !savedToday) d.round.log = null; // that day has its own entry in the study log
   const timer = activeTimer(savedToday && d.round ? d.round.ms || 0 : d.log?.day === dayKey() ? d.log.ms : 0);
 
@@ -71,7 +77,13 @@ export default async function storyView(root, { id }) {
     h('button', { class: 'iconbtn', 'aria-label': 'Close, your place is kept', onclick: leave }, icon('close', 20)),
     h('div', { class: 'grow' }, progress.el), introBtn);
   const stage = h('div');
-  root.append(head, stage);
+  const restartBtn = h('button', { class: 'btn ghost block restart-btn', hidden: true, onclick: () => restartAfterAsking(lb, { before: async () => {
+    lock();
+    await ending; // the scene that just ended is saved first
+    await logScene().catch(() => {});
+    finished = true;
+  } }) }, 'Restart block');
+  root.append(head, stage, restartBtn);
   let lead = mega ? takeLead() : null; // the expedition's words, above the first thing you do
   if (lead && d.told === lead.dataset.text && (d.intro || i)) lead = null; // read already, before you left
 
@@ -84,6 +96,8 @@ export default async function storyView(root, { id }) {
 
   // How much of the current scene is done: its text parts, the question, the tasks.
   function setProgress() {
+    // There from the moment there is something to restart. A block you passed is only read again ("Replay story").
+    restartBtn.hidden = p.examPassed || (i >= scenes.length ? !d.round : !i && d.shown < 2 && !d.solved);
     if (i >= scenes.length) return progress.set(scenes.length, d.round ? d.round.k / d.round.list.length : 1, d.round ? `Last questions, question ${d.round.k + 1}` : 'Story complete');
     const sc = scenes[i], parts = partsOf(sc.narration).length, tasks = d.tasks?.list.length ?? tasksOf(sc).length + (rhythm.practice && i ? 1 : 0);
     const units = parts + (sc.challenge ? 1 : 0) + tasks;
@@ -125,7 +139,7 @@ export default async function storyView(root, { id }) {
 
   /* ---- introduction ---- */
   function showIntro() {
-    introBtn.hidden = true;
+    introBtn.hidden = restartBtn.hidden = true;
     progress.set(i, 0, 'Introduction');
     show(introScreen(lb, {
       lead: takeOnce(), lang, startLabel: i || d.solved || d.shown > 1 ? `Go on with scene ${i + 1} of ${scenes.length}` : 'Begin the story',
@@ -297,11 +311,14 @@ export default async function storyView(root, { id }) {
       const step = recut ? newStep(scenes, latest, i + 1) : i + 1;
       if (!replay) {
         await updateProgress(id, (pp) => {
+          outdated = (pp.pathAt || 0) !== path;
+          if (outdated) return;
           if (recut) pp.storyOf = latest.length;
           pp.storyStep = Math.max(pp.storyStep, step);
           pp.storyAt = pp.lastPlayed = Date.now();
         });
       }
+      if (outdated) return {};
       if (again != null && step > again) await setReplay(id, again = step >= latest.length ? null : step);
       if (!mega) return {};
       await new Promise((r) => setTimeout(r, 60)); // the explanation is on the screen first
@@ -340,6 +357,7 @@ export default async function storyView(root, { id }) {
     const end = await ending;
     ending = null;
     if (!root.isConnected) return;
+    if (outdated) { finished = true; return render(); } // restarted elsewhere: from the beginning
     d = onward(d);
     i = d.i;
     timer.reset();
@@ -364,7 +382,7 @@ export default async function storyView(root, { id }) {
     const end = await ending;
     if (!root.isConnected) return;
     paused = true;
-    introBtn.hidden = true;
+    introBtn.hidden = restartBtn.hidden = true;
     const next = scenes[i + 1];
     show(h('div', { class: 'fade-in stack' },
       h('h1', null, 'Take your time'),
@@ -429,13 +447,15 @@ export default async function storyView(root, { id }) {
 
   async function finish() {
     if (!replay) {
-      await updateProgress(id, (pp) => { pp.storyDone = true; });
+      await updateProgress(id, (pp) => { outdated = (pp.pathAt || 0) !== path; if (!outdated) pp.storyDone = true; });
+      if (outdated) { finished = true; return render(); }
       await logActivity({ type: 'story', ms: 0, blockId: id, topicId: lb.topicId });
     }
     const list = recall.round();
     d.round = withRound && list.length >= 3 ? newRound('end', list) : null;
     await save();
     if (d.round) playRound(finale); else finale();
+    return undefined;
   }
 
   async function finale(score, max) {
