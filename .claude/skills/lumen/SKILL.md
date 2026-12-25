@@ -31,9 +31,31 @@ Start with one agent for each job, four in total. Add an agent only where the wo
 - The user prefers speed over saving tokens, so split work that can run side by side. Never go above 50 agents in total. Above 15, say in the team line that it will use a lot of their plan's limit.
 - Tell the user the team in one line before starting, for example: "Team of 5: goal, structure, efficiency, and 2 on accuracy (vectors, derivatives)."
 
+### Show the team
+
+The user wants to see each agent and what it is doing. `scripts/board.mjs` in this skill's folder draws that: a page with one card per agent, showing its job, its topic, its state and one line on what it is doing or found. Needs only Node.
+
+```
+node <skill folder>/scripts/board.mjs <board folder> start "New exercise: adding vectors"
+node <skill folder>/scripts/board.mjs <board folder> add accuracy-1 accuracy "Vectors"
+node <skill folder>/scripts/board.mjs <board folder> step 2
+node <skill folder>/scripts/board.mjs <board folder> say accuracy-1 working "Solving 12 tasks without the answers"
+```
+
+- Use a new board folder for each change, in the scratchpad or another temporary place, never in the repository. Add every agent, builders included, before you start it.
+- **Show it** right after the team line, in the first way that works here:
+  1. as a private artifact page: publish `board.html` once, give the link, and update that same page afterwards, never a new one for each update
+  2. as a file sent to the user, shown inline
+  3. on the user's own computer: the path of `board.html`, which reloads itself while it is open in a browser
+  4. a short table in the chat: agent, topic, state, what it is doing
+- **Keep it true.** Run `step` when the team moves on. When a report arrives, set that agent to `done` with its result, or to `fix` with its most serious finding, and set it to `done` once that is fixed. Then update the page. With way 2, send it again only when a step is finished, not for every agent.
+- Give every agent the full `say` command with its own id and the board folder, and ask it to run it when it begins and whenever it moves on to something new, about 3 to 5 times in all. These lines reach a published page only when you update it, so update it whenever you are active anyway; do not wake up or wait just for that.
+- Write the lines for someone who is not a programmer, under about 80 characters: "Trying 200 random tasks", not "running fuzz on gen()". No personal details, no invented progress and no percentages.
+- When everything is finished, run `end "Ready for your yes"`, or say what is still open, and update the page a last time.
+
 ## 3. The four jobs
 
-Agents see only what you put in their prompt. Give each one the user's request word for word, the source location, the part of `app.md` it needs, and its job below. These four only read and report. Editing is done by you, or by a builder agent as described in step 4 of section 4. That avoids two agents overwriting each other.
+Agents see only what you put in their prompt. Give each one the user's request word for word, the source location, the part of `app.md` it needs, its job below, and its `say` command for the board. These four only read and report; the one thing they write is their own line on the team board. Editing is done by you, or by a builder agent as described in step 4 of section 4. That avoids two agents overwriting each other.
 
 **Goal keeper.** Does this change help the learner do what Lumen is for? Looks for features that distract from learning, exercises that give the answer away or reward guessing, feedback that says "wrong" without helping, and anything that does not fit the rest of the app. Says what the simplest version that serves the goal would be.
 
