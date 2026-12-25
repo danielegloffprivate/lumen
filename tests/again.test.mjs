@@ -86,6 +86,9 @@ test('a failed exam from before does not hold it back, and its mistakes are not 
   const undo = await restartBlock(id);
   assert.equal((await chemie()).next.block.id, id);
   assert.equal(await results.loadResult('lb', id), null);
+  await store.logActivity({ id: 'late', type: 'exam', ms: 6e5, score: 4, max: 10, passed: false, blockId: id });
+  assert.equal((await chemie()).next.block.id, id, 'also when an exam from before is handed in only now');
+  await db.del('activity', 'late');
   await undo();
   assert.notEqual((await chemie()).next.block.id, id);
   assert.ok(await results.loadResult('lb', id));

@@ -161,6 +161,8 @@ export function failedExams(activity, prog) {
     if (a.type === 'exam') { if (a.passed === false && !prog.get(a.blockId)?.examPassed) out.set(a.blockId, { at: a.at, day: a.day, repaired: false }); else out.delete(a.blockId); }
     if (a.type === 'game' && a.game === 'repair' && out.has(a.blockId)) out.get(a.blockId).repaired = true;
   }
+  // Restarted, and its story isn't done yet: a try handed in since then was begun before the restart.
+  for (const id of [...out.keys()]) { const p = prog.get(id); if (p?.restartedAt && !p.storyDone) out.delete(id); }
   return out;
 }
 async function openFails(activity, prog) {
