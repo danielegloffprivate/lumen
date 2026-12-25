@@ -107,6 +107,10 @@ if (/access_token=|type=signup|error_description=/.test(location.hash)) {
   setTimeout(() => toast('Email confirmed. Now sign in here.', 'good'), 600);
 }
 
+/* ---------------- no zoom ---------------- */
+// Safari ignores the viewport's user-scalable=no in a tab. Only for fingers: on a computer zooming stays.
+if (matchMedia('(pointer: coarse)').matches) addEventListener('gesturestart', (e) => e.preventDefault(), { passive: false });
+
 /* ---------------- start ---------------- */
 // An installed app that begins below the phone's clock: iOS still counts the clock in 100lvh, so Home would be too tall.
 if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) {

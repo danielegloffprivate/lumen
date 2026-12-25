@@ -90,7 +90,8 @@
 /* ==== 2. Ground rules ==== */
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; background: var(--bg); color: var(--text); }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overscroll-behavior-y: none; } /* pulling down must not reload the page */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overscroll-behavior-y: none; /* pulling down must not reload the page */
+  touch-action: pan-x pan-y; } /* scrolling yes, zooming with two fingers or a double tap no */
 body {
   font: var(--w-normal) 1rem/1.55 var(--font-ui);
   -webkit-font-smoothing: antialiased; min-height: 100dvh; overflow-wrap: break-word;

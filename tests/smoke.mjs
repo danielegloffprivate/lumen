@@ -25,6 +25,14 @@ if (!await pressOn(page, async () => (await (await import('/js/core/store.js')).
 }
 await page.goto(`${site.url}/#/`);
 await checkScreen(page, 'home', { few: 10 });
+// Two fingers must not zoom the app, one finger must still scroll it.
+const touch = await page.context().newCDPSession(page);
+await touch.send('Input.synthesizePinchGesture', { x: 195, y: 420, scaleFactor: 2, gestureSourceType: 'touch' });
+await touch.send('Input.synthesizeScrollGesture', { x: 195, y: 600, yDistance: -200, gestureSourceType: 'touch' });
+const [scale, down, long] = await page.evaluate(() => [visualViewport.scale, scrollY, document.documentElement.scrollHeight - innerHeight]);
+if (scale !== 1) problem('home', `two fingers zoom it to ${scale}`);
+if (long > 20 && !down) problem('home', 'one finger does not scroll it');
+await page.evaluate(() => scrollTo(0, 0));
 await page.locator('.mega-btn').click();
 if (!await pressOn(page, () => location.hash.startsWith('#/story/'), { most: 250 })) problem('Mega Story', 'no story opened');
 await checkScreen(page, 'story');
