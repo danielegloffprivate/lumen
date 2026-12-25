@@ -32,7 +32,7 @@ const pale = () => {
   const over = (a, b) => a.slice(0, 3).map((v, i) => v * a[3] + b[i] * (1 - a[3]));
   const light = (c) => { const [r, g, b] = c.map((v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
   const found = [];
-  const walk = document.createTreeWalker(document.querySelector('dialog[open]') || document.querySelector('#app'), NodeFilter.SHOW_TEXT);
+  const walk = document.createTreeWalker(document.querySelector('dialog[open]') || document.querySelector('.update-banner, .toast') || document.querySelector('#app'), NodeFilter.SHOW_TEXT);
   for (let node = walk.nextNode(); node; node = walk.nextNode()) {
     const el = node.parentElement;
     if (!node.data.trim() || !el.checkVisibility({ opacityProperty: true, visibilityProperty: true }) || el.closest('.katex-mathml, .sr-only, svg, [disabled], [aria-hidden="true"], .skeleton')) continue;
@@ -92,6 +92,14 @@ async function check(page, id) {
       await checkScreen(page, where(`${width} px ${size}`), { few: 10 });
     }
   }
+  // The messages lie outside the screens: a new version, and a note with something to tap.
+  await page.evaluate(async () => (await import('/js/core/update.js')).paint('New version available', 'Update', () => {}));
+  const still = () => page.evaluate(() => document.getAnimations().forEach((a) => { try { a.finish(); } catch { /* endless */ } })); // fading text is not judged
+  await still();
+  for (const text of await page.evaluate(pale)) problem(`${id} pale text, new version`, text);
+  await page.evaluate(async () => { document.querySelector('.update-banner').remove(); (await import('/js/core/ui.js')).toast('Deleted', 'good', { label: 'Undo', onclick() {} }); });
+  await still();
+  for (const text of await page.evaluate(pale)) problem(`${id} pale text, note`, text);
   // iOS paints the space behind the clock in the colour of this box, and blurs the page there when it doesn't fit its rules.
   const clock = await page.evaluate(() => {
     const el = document.querySelector('#clock-ground'), s = getComputedStyle(el), box = el.getBoundingClientRect();

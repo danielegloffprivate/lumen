@@ -77,8 +77,8 @@ html[data-look="prism"] .iconbtn .icon { stroke-width: 2.4; }
 html[data-look="prism"] .topbar > .iconbtn:first-child { margin-left: -12px; }
 html[data-look="prism"] .topbar > .iconbtn:last-child { margin-right: -12px; }
 /* The filled button leans like every cut. Its shape and shadow stand behind the words. */
-html[data-look="prism"] :is(.btn.primary, .update-banner .btn, .btn-main.primary) { position: relative; isolation: isolate; background: none; box-shadow: none; font-weight: 800; font-stretch: 112%; }
-html[data-look="prism"] :is(.btn.primary, .update-banner .btn)::before {
+html[data-look="prism"] :is(.btn.primary, .btn-main.primary) { position: relative; isolation: isolate; background: none; box-shadow: none; font-weight: 800; font-stretch: 112%; }
+html[data-look="prism"] .btn.primary::before {
   content: ""; position: absolute; inset: 0 3px; z-index: -1; background: var(--accent); box-shadow: var(--lift); transform: skewX(calc(-1 * var(--cut)));
 }
 html[data-look="prism"] .btn.primary:disabled::before { box-shadow: none; }
