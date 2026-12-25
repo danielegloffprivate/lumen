@@ -2,6 +2,7 @@
 import { h, sheet, toast } from '../core/ui.js';
 import { render, go } from '../core/router.js';
 import { makeBackup, readBackup, lookAtBackup, restore, sourceFiles, getBackupState, patchBackupState } from '../core/backup.js';
+import { ensureAllReady } from '../matura/readymade.js';
 import { act, messageLine } from './form.js';
 
 const day = (t) => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -24,7 +25,7 @@ async function backupMaker(done = () => {}) {
   const what = h('div', { class: 'small muted' });
   const paint = () => {
     const missing = ['your API key', 'app settings', files.n && !box.checked ? `your ${count(files.n, 'original file')}` : null].filter(Boolean);
-    what.textContent = `In it: progress, Mega Story, saves, topics, pictures, subjects and exam dates${files.n && box.checked ? ', your original files' : ''}. Not in it: ${missing.join(', ')}.`;
+    what.textContent = `In it: progress, half-finished exams, Mega Story, saves, topics, pictures, subjects and exam dates${files.n && box.checked ? ', your original files' : ''}. Not in it: ${missing.join(', ')}.`;
   };
   box.addEventListener('change', paint);
   paint();
@@ -63,6 +64,8 @@ export async function restoreFile(file) {
     throw new Error(e?.name === 'QuotaExceededError' ? 'There is not enough space on this device for the backup. Free some space and try again. Nothing was changed.'
       : 'The backup could not be restored. Nothing was lost, you can try again.');
   }
+  // The blocks of the subjects from the file, before Home or Matura show what comes next. Offline they follow later.
+  await Promise.race([ensureAllReady(), new Promise((r) => setTimeout(r, 20_000))]).catch(() => {});
   if (!res.changed && !res.broken) return 'Everything from the backup is already here.';
   const back = look.backup.stories || look.backup.exams ? ` (${summaryLine(look.backup)})` : '';
   return `Backup restored${back}.${res.broken ? ` ${count(res.broken, 'record')} of the file could not be read.` : ''}`;

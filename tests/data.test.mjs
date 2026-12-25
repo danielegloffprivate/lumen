@@ -107,3 +107,19 @@ test('a backup brings everything back to an emptied device, and nothing is wound
   assert.ok((await store.getProgress('b1')).examPassed && (await store.getProgress('b2')).storyDone);
   await assert.rejects(backup.readBackup('{"something":1}'), /not a Lumen backup/);
 });
+
+test('a half-finished exam moves to a new device, but an old backup never brings a finished one back', async () => {
+  const backup = await app('core/backup.js'), drafts = await app('core/drafts.js');
+  await emptyDevice();
+  await store.updateProgress('b1', (p) => { p.storyDone = true; p.examPassed = true; });
+  await drafts.saveDraft('exam:lb:b2', { at: 3 });
+  await drafts.saveDraft('chat:s1', 'only here');
+  const data = await backup.readBackup(await (await backup.makeBackup()).blob.text());
+  await drafts.clearDraft('exam:lb:b2'); // handed in since then
+  await backup.restore(data);
+  assert.ok(!await db.get('kv', 'draft:exam:lb:b2'));
+  await emptyDevice();
+  await backup.restore(data);
+  assert.deepEqual((await db.get('kv', 'draft:exam:lb:b2')).value, { at: 3 });
+  assert.ok(!await db.get('kv', 'draft:chat:s1'));
+});

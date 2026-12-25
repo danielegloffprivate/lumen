@@ -20,6 +20,7 @@ export const BLOB_STORES = ['sources', 'media'];
 /* Every kind of record in `kv`, in one place. A name ending in ':' stands for all keys that start with it.
      sync    → travels to your other devices
      backup  → is part of a backup file
+     move    → is in a backup file too, but only a new device takes it from there: an old file must not bring back finished work
      journey → belongs to one journey: saved, cleared and loaded with it (matura/journeys.js)
      park    → stays on this device, but is put aside and brought back with its journey
      reset   → only cleared with it */
@@ -37,10 +38,10 @@ export const KV_KINDS = {
   stats: { sync: true, backup: true, journey: true },
   'mem:': { sync: true, backup: true, journey: true }, // questions that come back (core/memory.js)
   'result:': { sync: true, backup: true, journey: true }, // the last exam results with their mistakes (core/results.js)
-  'draft:': { park: true },                     // half-finished exams, stories and rounds (core/drafts.js)
-  'parked:': {},                                // those of a saved journey, until it is loaded again
+  'draft:': { park: true, move: true },         // half-finished exams, stories and rounds (core/drafts.js)
+  'parked:': { move: true },                    // those of a saved journey, until it is loaded again
   'draft:add': {}, 'draft:add:': {}, 'draft:add-files:': {}, 'draft:chat:': {}, 'draft:matura-setup': {}, // half-filled forms
-  speed: { reset: true }, dayGoal: { reset: true },    // worked out again from the progress; gone when that is cleared
+  speed: { reset: true, move: true }, dayGoal: { reset: true, move: true }, // worked out again from the progress; gone when that is cleared
   settings: {}, syncConfig: {}, syncState: {}, usage: {}, backupState: {}, // this device only
 };
 const KV_PREFIXES = Object.keys(KV_KINDS).filter((k) => k.endsWith(':')).sort((a, b) => b.length - a.length); // the longest name wins
