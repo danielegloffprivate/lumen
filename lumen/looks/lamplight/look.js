@@ -78,6 +78,7 @@ function lampOn(host, rail, find, { scale = 1 } = {}) {
     if (own) return own;
     if (mode === 'read') {
       if (from > 40 && to > geo.page - 40) return stops.at(-1);
+      if (from <= 40) return stops[0]; // a drawing after a short text would take the light from the text
       return stops.findLast((s) => s.top < from + geo.high * 0.5) || stops[0];
     }
     const [first] = stops;

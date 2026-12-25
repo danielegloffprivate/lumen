@@ -236,3 +236,6 @@ html[data-look="daylight"] #sidebar .side-quick { border: 0; }
   html[data-look="daylight"] .dl-home > .dl-way { display: none; }
 }
 @media (max-width: 345px) { html[data-look="daylight"] .dl-home > .greeting { font-size: 1.3rem; } html[data-look="daylight"] .mega-btn b { font-size: 1.35rem; } html[data-look="daylight"] .dl-names { font-size: .8125rem; } }
+
+/* Edit: "Go on" with the block that was started last is the next thing to do. */
+html[data-look="daylight"] .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }

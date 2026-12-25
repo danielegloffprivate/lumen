@@ -374,3 +374,6 @@ html[data-look="timetable"][data-look] body .story-question :is(.card.question, 
 }
 /* Home is still being worked out: the button would jump under the finger. */
 html[data-look="timetable"] .home[data-state="loading"] .add-btn { visibility: hidden; }
+
+/* Edit: "Go on" with the block that was started last is the next thing to do. */
+html[data-look="timetable"] #app .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }

@@ -249,3 +249,10 @@ html[data-look="trail"] .calc-key.equals { background: var(--accent); }
 /* On a wide screen all stands at the left edge of the ridge, and the map fades out at the sides */
 @media (min-width: 721px) { html[data-look="trail"] .tr-home > :not(.tr-map) { max-width: 500px; margin-inline: 0; } }
 @media (min-width: 721px) { html[data-look="trail"] .tr-map { -webkit-mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent); mask-image: linear-gradient(90deg, transparent, #000 12% 88%, transparent); } }
+
+/* Edit: "Go on" with the block that was started last is the next thing to do. */
+html[data-look="trail"] .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }
+
+/* The chosen answer has the dot from the map, not only another colour. (A tick would look like "right".) */
+html[data-look="trail"] .options > .option:is(.picked, [aria-pressed="true"]):not(.right, .wrong, .fine) { position: relative; padding-right: 2.6rem; }
+html[data-look="trail"] .options > .option:is(.picked, [aria-pressed="true"]):not(.right, .wrong, .fine)::after { content: ""; position: absolute; right: .8rem; top: 50%; width: 21px; height: 21px; margin-top: -10.5px; border: 4px solid var(--ink); border-radius: 50%; background: var(--yellow); }
