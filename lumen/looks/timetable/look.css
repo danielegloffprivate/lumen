@@ -224,8 +224,8 @@ html[data-look="timetable"] .story-head + div > .stack > .scene-title:first-chil
 /* the line between two tiles */
 html[data-look="timetable"] :is(.card.question, .card.task-text) { position: relative; }
 html[data-look="timetable"] .options { position: relative; }
-html[data-look="timetable"] .options::before { content: ""; position: absolute; left: calc(var(--ax) - 4px); bottom: 100%; width: 8px; height: var(--s3); background: var(--ln); }
-html[data-look="timetable"] .exam-ask + .options::before { height: var(--s5); }
+html[data-look="timetable"] .options::before, html[data-look="timetable"] .story-question .card.question:first-child::after { content: ""; position: absolute; left: calc(var(--ax) - 4px); bottom: 100%; width: 8px; height: var(--s3); background: var(--ln); }
+html[data-look="timetable"] .exam-ask + .options::before, html[data-look="timetable"] .story-question .card.question:first-child::after { height: var(--s5); }
 html[data-look="timetable"] :is(.scene-title, .exam-ask) > * { position: relative; margin: 0 !important; }
 html[data-look="timetable"][data-look] body :is(.scene-title .section-title, .exam-kicker)::before { left: calc(var(--ax) - var(--tx) - 16px); }
 html[data-look="timetable"] :is(.scene-title .section-title, .exam-kicker) { min-height: 34px; padding-top: 6px; color: var(--head-text); font-weight: 500; }
