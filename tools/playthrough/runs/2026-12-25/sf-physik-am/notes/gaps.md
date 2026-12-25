@@ -12,3 +12,12 @@
 - D4 B08-2 scene 7: "Mit F = m a folgt ..." - Newton's law F=m·a is used as known, never introduced. Also a=ω²r is just stated, no reason why. (b) dynamics block probably later / (c) Physik GF. Small-medium: formula can be copied.
 - D4 B08-2 scene 9: symbol f and unit Hz used for what was n and s^-1 before, without saying they are the same. (a). Small, seen from the example.
 - D4 B08-2 scene 13/14: "Rechne im Bogenmass", "Taschenrechner auf Bogenmass stellen": still no explanation of what Bogenmass is or how to convert (only 2π/3 = 120° in a feedback). (c) Mathematik. Medium: without it cos π cannot be understood.
+- D4 B28-2 (good): this block explains the derivative that D1 40-3 sc.17 and D3 08-4 sc.22 only used -> those two gaps are type (b), order: 28-2 should come before 08-4 (and 40-3).
+- D4 B28-2 scenes 4, 8, 11: Potenzregel for x^n, (e^x)'=e^x, (sin x)'=cos x and the Kettenregel are only given, no reason (only x² by h-Methode; sine by a picture). (c) Mathematik. Small, for calculating enough.
+- D4 B28-2: no Produktregel/Quotientenregel, no (ln x)', no derivative of roots/negative exponents in the story. (a) so far, (c) Mathematik.
+- D4 B28-1 (order): Differentialgleichungen come directly after the derivative and before any integral; scene 7 explains integrating in one sentence ("rückwärts ableiten"), no rule for x^n. (b/c Mathematik). Small so far, the examples can be reversed by trying.
+- D4 B28-1 scene 1: "DGL" is used without writing out what the abbreviation means and without a definition; that comes only in the feedback of the first practice. Drill title "DGL-Probe" already in B28-2. (b). Small.
+- D4 B28-1 scene 3: picture text mentions "Richtungsstrichlein" (direction field) that nobody explained; and e^(x+2)=e²·e^x (power law) is only stated. (b/c). Small.
+- D5 B29-1 scene 12: "Bei y = t e^t brauchst du die Produktregel" – rule never taught (28-2 has none), result just given. (a) so far / (c) Mathematik. Small here (question answerable from given derivatives), medium for a real exam.
+- D5 B29-1 scene 10: k²−3k+2=(k−1)(k−2) – factorising a quadratic / quadratic formula used without explanation. (c) Mathematik. Small-medium, solved by trying numbers.
+- D5 B29-1 block exam Q16 "Ist y = t e^(−t) eine Lösung von y″+2y′+y=0?" needs the Produktregel, never taught; guessed "Ja" by likeness with the example t e^t. (a)/(c) Mathematik. Guessed.

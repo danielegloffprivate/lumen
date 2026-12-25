@@ -22,10 +22,26 @@
 - D2 b09 exercise (guess slider): "Your gut" questions ask exactly the numbers of the story read just before (15°, 4 min, 1670 km/h), so nothing is estimated. Small.
 - D2 end of day: "Everything for today is done" / "0 min left today", yet the page still shows "Next: Block exam, about 7 min" as the main button and never says plainly that the day is over. Small.
 - D3 general, recall round "What do you still know?": the button place "Sure" moves with the number of options and "Skip this round" follows directly; skipping happens at once, only a short Undo toast. I skipped the last question by accident (my mistake). Very small.
-- D3 b12 exam gap Q9: "Der äussere Erdkern ist ___": options Übergangszone / Peridotit / Äusserer Erdkern / flüssig: only one is an adjective and one repeats the subject; answer given away (same type as b08). Small.
+- D3 b12 exam gap Q9: "Der äussere Erdkern ist ___": options Übergangszone / Peridotit / Äusserer Erdkern / flüssig: only one is an adjective and one repeats the subject; answer given away (same type as b08). Small. Also D5 b18 Q6 ("der subtropische ___": only one masculine option besides Passat).
 - D3 plan: "about 8 min" block exams, story of 7-10 scenes 25-45 min: fine; the day (4 h 19) holds about 4 blocks.
 - D3 end of day: this time clear: "Done for today ... That is enough to stay on course", button "Finish" (compare the D2 entry about the unclear end; there I may have seen only the home screen).
 - D3 end of day: "201 of 201 answers right", although I rated one explanation "Partly there" (1.5 of 2, 75 %) and one recall question was skipped. Partly right counts as right in the day summary. Very small.
 - D3 b01 recall by explaining: "Diskontinuierlicher Text" asked again only 2 days later, as the first repetition I noticed; the word was forgotten (not in my notes). Useful repetition, positive.
 - D3 blocks 11/12/13 overlap: liquid outer core from missing S-waves is taught and asked in b11 sc9, b12 and again b13 sc3; boring but it sticks. Small.
 - D3 b13 exercise (guess slider): Kola 19 cm, 100 km, 6371 km were all in the story just before (same as b09). Small.
+- D4 b02 recall "Wie viele Monate dauert die Vegetationszeit?" shows unit "°C" again (same bug as D1 unitbug.png, now a different question of the same block).
+- D4 recall rounds ("Questions that come back"): 4 rounds of 5 before 11:00, always b01-b04, one round per 20-30 min; new questions and variants, good, but nothing from b05-b13 so far. Small.
+- D4 b15 summary: "dauert laut Wikipedia etwa 200 Millionen Jahre": naming Wikipedia as source inside a lesson looks unprofessional. Very small.
+- D4 b15 sc2/sc3: the question names the answer nowhere in the text ("Welches Gestein entsteht aus Kalkstein?" Marmor; "Wie heisst das neue Gestein?" Gneis): only solvable via the intro (Marmor) or by excluding. Small.
+- D4 b16 explanations: formulas appear as raw code to the screen reader/text ("$1{,}5 \cdot 0{,}8 = 1{,}2$ m²"); maybe only the text form, picture not checked. Unsure, small.
+- D4 b16: "10 Tonnen ... Tisch 1,5 m x 0,8 m" came 3 times within 25 min with the same numbers: the third time you only type 12 from memory, no calculation. Moderate (general: number questions repeat without new numbers).
+- D4 b16 exam Q1: option "Hektopascal $\mathrm{hPa}$" (raw code in the text again), "Kalte Luft sinkt ab; am Boden entsteht ein ___": only "Hoch"/"Hitzetief" fit the grammar. Small (same type as b08).
+- D4 b16 exam contradicts nothing, but is almost the same as the "Last questions"/exercise done minutes before; passing says little about tomorrow. Small.
+- D4 b17 vs b02: b02 rule "-6 °C/1000 m", b17 "6,5 °C/1000 m"; no hint that both are rounded means. Small, can confuse in calculations.
+- D4 recall by explaining b10 "Ekliptik": word not in my notes, only guessed (partly there); it may have been shown on D3 only in passing. Useful, small.
+- D4 plan: rocks (b14, b15) are followed directly by air pressure (b16); plate tectonics (Subduktion, Gebirgsbildung) was only mentioned in one sentence in b15, not yet taught. Order feels jumpy. Small.
+- D4 b16/b17 order: b16 app id 12-3 "Luftdruck" comes before 12-1 "Stockwerke der Atmosphäre"; no harm noticed. Very small.
+- D4 end of day: "248 of 248 answers right" although one explanation was "Partly there" (75 %). Same as D3.
+- D4 positive: end of day clear, exercises of b14-b17 varied and with useful one-line reasons.
+- D5 b18: scene questions often give the answer away by silly options ("Durch Vulkane", "Dort trieben Eisberge"); "Warum war die Zone am Äquator gefürchtet?" and "Wo Luft aufsteigt ... tief" came 3x each within 45 min. small.
+- D5 positive b18: sailing trip story works very well; "find the wrong sentence" good.

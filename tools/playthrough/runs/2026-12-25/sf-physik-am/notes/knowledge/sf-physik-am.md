@@ -100,3 +100,34 @@
 - Differenzenquotient (f(x+h)−f(x))/h = Sekantensteigung. h-Methode for x²: ((x+h)²−x²)/h = (2xh+h²)/h = 2x+h -> h→0 -> 2x. First cancel h, then let h→0 (else 0/0). For 3x²: 6x+3h -> 6x.
 - Potenzregel (x^n)' = n x^(n−1); factor stays, constant falls away, (2x)'=2. (4x³−2x+9)'=12x²−2. Slope 0: solve f'(x)=0 (x³−12x -> x=±2).
 - Tangente y=mx+b: point (x0|f(x0)), m=f'(x0), b=f(x0)−f'(x0)·x0 (where it cuts the y-axis). x²+2x at 1 -> y=4x−1. x³ at 2 -> b=−16.
+- Notation: ẋ = dx/dt = velocity, ẍ = twice derived by time = acceleration; dy/dx (Leibniz, "dy nach dx") = y', a sign, not a normal fraction. v̇ = dv/dt.
+- (e^x)'=e^x, e^0=1. Kettenregel: outer derivative times inner derivative. (e^(3x))'=3e^(3x); (5e^(−2x)+3)'=−10e^(−2x). ((x²+5)³)'=3(x²+5)²·2x=6x(x²+5)². Common mistake: forget the inner derivative.
+- B=B0 e^(kt) -> B'=k·B: only the number in the exponent counts (rate proportional to stock). 300e^(0.2t): B'=0.2B, at t=5 about 163/h.
+- (sin x)'=cos x, (cos x)'=−sin x (Minus!). (sin ωt)'=ω cos ωt. 5cos(3t) -> −15 sin(3t). cos0=1, sin0=0. sin/cos between −1 and 1 -> biggest speed of A sin(ωt) is A·ω (0.3cos5t -> 1.5 m/s). Slope of the sine curve = value of cosine (0 at the top).
+- Second derivative = derive again. cos(ωt), sin(ωt): ẍ=−ω²x (−49x -> ω=7, amplitude plays no role). e^(kt): factor +k² (e^(−2t) -> +4). x^5−x² -> 20x³−2.
+- s=2t²+5t -> v=4t+5, a=4 m/s².
+
+## 28-1 Differentialgleichung (DGL), allgemeine Lösung, Anfangsbedingung
+- DGL = equation in which a derivative of the wanted function occurs; the unknown is a whole function, not a number. Test: insert y and y' and compare both sides for all x (e^x solves y'=y; e^(2x), e^x+3 don't).
+- Allgemeine Lösung contains a free constant C (y'=y: y=C e^x; infinitely many curves; C=0 gives y=0). e^(x+2)=e²·e^x; e^(x+ln3)=3e^x.
+- Anfangsbedingung y(x0)=y0 fixes C. DGL + Anfangsbedingung = Anfangswertproblem (AWP). C is the start value only at x=0 (y(1)=6: C=6/e=2.21).
+- y'=a y -> y=C e^(ax): number before y into the exponent, start value in front. Curve goes through (0|C); a<0 approaches x-axis, a>0 leaves it faster and faster; C<0 below the axis.
+- Integrieren = backwards deriving: y'=g(x) -> y=G(x)+C. Powers: exponent +1, then divide by the new exponent (3x²+4 -> x³+4x+C). 1/(x−2)² -> −1/(x−2)+C. Put in the point to find C (y'=6x²−2, y(1)=3 -> y=2x³−2x+3). F = Stammfunktion of f.
+- Ordnung of a DGL = highest derivative (powers don't count: y''+(y')³=y^5 is order 2). Order n -> n free constants -> n Anfangsbedingungen. Newton m r̈ = F: order 2, needs start place and start speed.
+- y''=6, y(0)=2, y'(0)=−1: integrate twice y'=6x+C1, y=3x²+C1 x+C2 -> C2=y(0), C1=y'(0): 3x²−x+2. Ball h''=−10, h(0)=2, h'(0)=15 -> h=−5t²+15t+2.
+- Satz von Picard-Lindelöf: under suitable conditions (not said which) an AWP has exactly one solution. Counterexample y'=3·cuberoot(y²), y(0)=0: solved by y=0 and y=x³ -> conditions violated.
+- Abkühlung (tea): T'=−a(T−U); D=T−U gives D'=−aD -> T(t)=U+(T0−U)e^(−at). The difference decays exponentially, T goes to U. 75° soup, room 20°, a=0.2: 20+55e^(−0.2t).
+- Richtungsfeld: DGL gives the slope in each point -> put point in, draw short line with it (y'=x−2y at (3|1): 1). Solution curve follows the lines; start point decides which. If x is missing on the right, all lines in one row (same y) are parallel; slope 0 = horizontal (y'=(4−y)/2 at y=4).
+(28-1 exercise, day 5) Abkühlung derivation: D=T−U -> derive (U constant) D'=−aD -> D=C e^(−at) -> t=0: C=T0−U -> T=U+(T0−U)e^(−at). Not T decays but the difference. Mistake: 9x² integrates to 3x³ (divide by the new exponent). C is a factor, not a summand (y=2e^(−4x), not e^(−4x)+2). Probe = derive and compare. AWP 1. Ordnung: y'=f(t,y), y(t0)=y0.
+
+## 29-1 Ist das eine Lösung? Die Probe
+- DGL = equation with wanted function y and its derivatives. Probe: 1 derive, 2 insert y (in brackets!) and derivatives, 3 compare both sides; must agree for ALL x of the interval. One fitting place (or three) proves nothing; one place that differs disproves (y=t in y''=−y: t=0 fits, t=1: 0 vs −1).
+- y=e^(kx) in y'=ay -> k=a; factor in front plays no role (2y'=10y -> k=5). y'=3y−6: y=C e^(3x)+2; general y=Ce^(ax)+b in y'=ay−c needs a b=c (y'=2y−10 -> b=5).
+- Pendulum without damping y''=−c y: sin(ωt), cos(ωt) with c=ω² (5t -> 25; 4cos6t -> 36). Start slope: A sin(ωt) -> Aω; A cos(ωt) -> 0 (starts at the top, horizontal).
+- Start slope from the DGL itself: y'=−4y, y(0)=3 -> y'(0)=−12, no solution needed.
+- Constant: factor for y'=ay (C=0 allowed), summand for y'=g(x) (x²+5 also solves y'=2x; 2x² not). y+3 is again a solution only if y does not occur on the right.
+- Order 2 -> two start values: y=C1e^t+C2e^(2t), y(0)=5,y'(0)=7: C1+C2=5, C1+2C2=7 -> subtract -> C2=2, C1=3. y=C1cos2t+C2 sin2t: C1=y(0), 2C2=y'(0).
+- y''−3y'+2y=0 with y=e^(kt): (k²−3k+2)e^(kt)=0, e never 0 -> bracket 0 -> (k−1)(k−2) -> k=1,2. y''−7y'+10y: 2,5; y''+2y'−8y: 2,−4. Backwards: e^(2t) in y''+y'+qy=0 -> 4+2+q=0, q=−6; also 5e^(2t) solves.
+- Example with Produktregel (rule not explained): y=t e^t -> y'=(1+t)e^t, y''=(2+t)e^t; solves y''−2y'+y=0.
+- Rest-trick: all on one side, R must be 0 everywhere. x^n in x y'=a y -> n=a. x² in xy'−3y: R=−x².
+(40-3, mistake exercise D5) ln a − ln b = ln(a/b) (not ln(a−b)). 6x=ln12 -> x=ln(12)/6 (divide the whole ln, not the number inside). 4·3^x=108 -> 3^x=27.

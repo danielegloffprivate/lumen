@@ -9,5 +9,7 @@ RULE: knowledge file = only what screens taught, complete but short; it is all I
 Better exam way: answer forward, `./s tap ANSWER / tap 8` (4 options), true/false `tap ANSWER / tap 6` (question 1: tap 5); at the end `./p tap 2` = hand in. Use `./l pick N` / `./l answer 3 WORD` in stories.
 Punnett exercise ("genes"): marked cell, press allele/child button; button order of children changes per task.
 Clue exercise: `tap 2` = next clue; answer only when sure.
+Exam, best way (day 3): enter exam, `./skim` = shows all questions (stops at the last); decide; `./p think 90`; `./back a15 a14 ... a1` = my answers from the LAST question to the first; check the printout; `./p tap 2` overview, `./p tap 2` hand in. (./x N = answer one question and go on.)
+Explain task: `./l type 2 "text" / tap 4`, then `tap 5` Solid / `tap 3`. Mega page: `./l tap 2 / go`.
 ## Where
-Day 2 done (30.12. morning after sleep). B1-B10 complete = 10 of 133. Next: day 3, `p look`, continue Mega Story (B11, ecosystem story with a forester).
+Day 3 done (sleep after it -> 31.12. morning). B1-B14 complete = 14 of 133. Next: day 4, `p look`, continue B15 ATP (scene 2 of 8).

@@ -9,3 +9,6 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D2 B5: logarithm, ln and e are taught here inside physics from scratch, quickly but understandable. (c) is Mathematik content, taught here: not a gap.
 - D3 B8 scene 7: the integral sign (Dr = ∫v dt, s = ∫|v| dt) appears for the first time with one sentence "du summierst viele kleine Stücke". Never taught in physik so far, (c) Mathematik. Small, the tasks work with speed*time.
 - D3 B10 scene 6: F = m*a is used for calculations (force, acceleration) before Newton's laws are taught; only the formula is given, not why. (b) small, calculation is easy.
+- D4 B14 scene 5: the sign "~" in "s ~ t^2" is used without saying that it means "proportional". (a) small.
+- D4 B12 scene 12 + exam Q9: "Relativitätstheorie / relativistische Effekte" used as example, only told "important near the speed of light". (b) small, options give it away.
+- D4 B13 scene 5: E = 1/2 m v^2 appears without explanation (only the 1/2 as exact number). (b) small.

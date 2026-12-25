@@ -10,5 +10,8 @@ Instructions: /tmp/claude-0/s/814436315727/scratchpad/learners/LEARNER.md + /hom
 - Best way in the story since day 3: ./q pick <option> ; ./q answer 4 <value> (check, result, on to the next question). Numbers with comma 4,59 work.
 - Exercise "Put the proof in order": tap line by line, look after every tap (sometimes it asks for the reason). "Find the mistake": tap the wrong line, type 7 <corrected right side> (if all numbers), tap 15, tap 7; end: tap 3 / tap 2.
 - Start a day: ./p look, then ./q tap 2 / look.
+- Since day 4: warm-up/"Questions that come back" choice questions: ./s <option> <skip number> (= option, Sure, Next; add g for guessing), numbers: ./q answer 2 <value>; last one: ./q tap 3 / look, then ./q tap 2 / look. (./fin and ./hand already open the next step.) Two values in one field: ./q answer 4 "4; 3".
+- After "Continue Mega Story" the go-on button is 2 on the Mega page; don't tap 2 on a story/result page (there it opens the calculator; close = 7 or 6).
+- Exercise "Vector route": type r, s, tap Walk it; tap the grid by coordinates after a ./p shot; buttons +a −a +b −b.
 ## Now
-Day 3 finished (30.12.26), 8 of 98 complete. Next: sleep done -> day 4 (31.12.26): probably warm-up, then the vector block "Vektor, Vektoraddition und Multiplikation mit Skalar" (scene 1).
+Day 4 finished (31.12.26), 11 of 98 complete, 0 exams failed. Sleep done -> day 5 (01.01.27): next new block "Stabdiagramm und Kreisdiagramm" (scene 1 of 8), perhaps warm-up first.

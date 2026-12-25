@@ -25,3 +25,10 @@
 - D4 B65-2 scene 8 practice 2: answers are shuffled, but the explanation counts them in the original order: "Beim ersten Paar ist überall k=3. Beim zweiten gibt die dritte Komponente k=2" – on my screen the right pair stood second and the k=2 pair first. Misleading. Medium.
 - D4 B65-1 "Find the mistake": all 3 tasks the same mistake (minus times minus) in the same third line again (see D3 B55-2/B65-3).
 - D4 intro page of B65-1: helpful, but it already contains formulas, examples and the tip; nobody is told to read it before the story. Small.
+- D4 B96-1 scene 6 exercise: BUG unit. "Um wie viele Prozentpunkte ist der Anteil in A grösser als in B?" shows the unit "A" behind the answer field (group name A taken as a unit, like Ampere). Same kind of bug as the candle "cm" (D2 B16-1). Medium. Picture data/shots/unitA.png (upper part only).
+- D4 B65-2: "linear abhängig/unabhängig" and the straight line in vector form come at the end of the story, but the block exam doesn't ask a single "proof of independence" question. Small.
+- D4 B96-1 "Guess" exercise: all 3 tasks are the same (share of pupils by bike → angle), only numbers change. Small-medium (same pattern as D3 "Find the mistake").
+- D4 order: B65-1 (what is a vector, adding) is played after B65-3 (coordinates), so about half of it (AB = Ziel minus Start, Betrag, adding by components) was only repetition. Medium-small. (see gaps D3 B65-3)
+- D5 B97-2 scene 4 practice 1 (and "Last questions"): BUG unit again (see D2 candle "cm", D4 "A"): "Wie hoch ist das Rechteck der letzten Klasse?" (a Häufigkeitsdichte, persons per minute) shows the unit "Minuten" behind the field, taken from "Fahrzeiten in Minuten". Medium. Picture data/shots/unitMinuten.png.
+- D5 B97-1 "Find the mistake": 3 times the same task, same mistake (·100 instead of ·360), same line 3 (see D3 B55-2). Also the B01-1/B01-2 ones: B01-1 has 3 different mistakes (good), B01-2 two of three the same.
+- D5 B97-1 exam question 11 "Für welche Daten ist ein Kreisdiagramm ungeeignet?" and others repeat scene examples; "Fill the gap" distractors can't fit grammatically ("geteilt durch die Kreisdiagramm / Entspricht-Zeichen"), see D1.

@@ -115,7 +115,7 @@
 - Organum = früheste Mehrstimmigkeit, aus dem Gregorianischen Choral. vox principalis = Choralmelodie, vox organalis = hinzugefügte Stimme. Parallelorganum: 2. Stimme strikt parallel, meist eine Quarte tiefer (c->g, a->e). Quelle: Musica enchiriadis, um 895. Später freier, auch gegeneinander.
 - Notre-Dame-Schule: etwa 1160/80 bis 1230/50. Neu: Choral (Cantus firmus) liegt unten (seit dem 12. Jh.), neue Stimmen darüber; komponiert (vorher ausgearbeitet) statt beim Singen erfunden.
 - Magnus liber organi (Organa für Messe + Stundengebet): Léonin begann es; Pérotin kürzte und ersetzte Abschnitte = Klauseln.
-- Quadruplum = Organum mit vier Stimmen; Pérotin: Viderunt (Weihnachten), Sederunt. Eine Choralsilbe dauert manchmal minutenlang, 3 Oberstimmen bewegen sich über dem langen Ton.
+- Quadruplum = Organum mit vier Stimmen (gilt als grösste Klangform des Mittelalters); Pérotin: Viderunt (Weihnachten), Sederunt. Eine Choralsilbe dauert manchmal minutenlang, 3 Oberstimmen bewegen sich über dem langen Ton.
 - Modalrhythmus: sechs rhythmische Modi = feste Muster aus langen und kurzen Tönen (z.B. lang-kurz), damit die Stimmen sich treffen. Einstimmige Gregorianik brauchte das nicht.
 - Anonymus IV = unbekannter Engländer, schrieb um 1270-1280 fast alles, was wir wissen; unsicher, weil Jahrzehnte später + viele Handschriften verloren.
 - Motette: Sänger legten neue Texte auf die Oberstimmen der Klauseln. Ars antiqua = "alte Kunst", 13. Jh.
@@ -126,7 +126,7 @@
 - Hackbrett: trapezförmiger Kasten, 110-130 Messingsaiten, mit zwei Ruten (Hämmerchen, zwischen Zeige- und Mittelfinger) geschlagen. Steg teilt Saite in zwei Töne (kurz = höher); andere Saiten laufen durch Löcher in voller Länge = tiefer. Früher an vielen Höfen, vom Spinett (Tasten, gezupfte Saiten) verdrängt.
 - Andere Besetzungen: Klavier statt Cello, Handorgel/Schwyzerörgeli statt Geigen; mit Blasinstrumenten = Stegreifmusik. Naturjodel ohne Worte: Rugguusseli (Innerrhoden), Zäuerli (Ausserrhoden).
 
-## Block 17 Generalbass: der bezifferte Bass (story done, exam open)
+## Block 17 Generalbass: der bezifferte Bass
 - Generalbass = notierte Basslinie + Ziffern darunter; Ziffern = Intervalle über dem Basston (Basston = 1), der Spieler ergänzt die Akkorde aus den Tönen der Tonart. Melodie (Violine) und Bass sind ausgeschrieben, die Akkorde nicht.
 - Keine Ziffer = Grunddreiklang: Basston+Terz+Quinte (C: c e g; F: f a c; G: g h d; D in C-Dur: d f a, nicht fis).
 - 6 = Terz + Sexte = Sextakkord (E: g c; A: c f; H: d g). 7 = Terz, Quinte, Septime = Septakkord, Vierklang (D: f a c; A: c e g; F: a c e). 6 über 4 = Quarte + Sexte, keine Terz = Quartsextakkord (C: f a).
@@ -134,3 +134,43 @@
 - Basso continuo ("fortlaufender Bass") = Akkordinstrument (Cembalo, Orgel, Laute, Theorbe) + Bassinstrument (Cello, Gambe, Fagott). Beide Rollen nötig.
 - Ausführung improvisiert: gebrochen, verziert, andere Lage erlaubt; Akkord austauschen nicht. Aussetzen = aus Ziffern konkrete Akkorde machen; ausgesetzter Generalbass in modernen Ausgaben = Vorschlag des Herausgebers, nicht Pflicht.
 - Zeit: ca. 1600-1800, Hugo Riemann: "Generalbasszeitalter"; kam mit dem Stil der Klassik im letzten Viertel des 18. Jh. aus der Mode, Reste bis ins 19. Jh. (Kirchenmusik). Typisch: Triosonate von 1700.
+- B17 Übung/Prüfung: G in C-Dur mit 7 = g h d f; H mit 6 = h d g; G mit 6 über 4 = g c e. Beziffert wurden meist nur Abweichungen vom Grunddreiklang. Vollständiges Continuo z.B. Orgel + Gambe (nicht Laute + Theorbe, nicht Cello + Fagott).
+
+## Block 18 Gesang: Aussprache und Textverständnis
+- Zuerst Aussprache der Sprache klären (gleicher Buchstabe klingt je Sprache anders), dann Artikulation = Deutlichkeit der Laute. Hauptproblem oft: Wortenden gehen im Nuscheln verloren.
+- Englisch: britisch "matter" hartes t (Luft steht kurz still, platzt heraus), helles l; amerikanisch "madder" weiches t (Zunge tippt nur an, Stimme klingt weiter), dunkles l in "feel" (weit hinten im Mund). Weich nur im Wortinnern zwischen Vokalen oder vor -le (better, bottle); am Wortanfang und nach s hart (top, stop). Eine Variante im ganzen Song beibehalten.
+- Riff = schnelle Verzierung aus vielen Tönen auf einer Silbe (Pop). Konsonanten am Anfang/Ende bilden den stabilen Rahmen ("night": n und t).
+- Vokale heller/dunkler färben mit Zunge, Lippen, Kiefer, Kehlkopf. Weicher Gaumen heben/senken: Wechsel nasal/oral.
+- Perkussiv (wie Schlagzeug): Vokale kürzer, Konsonanten präziser. Ballade/fliessend: Vokale länger halten und binden.
+- Üben: sich aufnehmen, Varianten vergleichen, Vorbilder analysieren (wie sie Vokale/Konsonanten formen).
+- Nuscheln/ungewohnte Betonung im Pop = Stilmittel, wenn bewusst gewählt und Text noch verständlich. Klassische Technik strebt einheitliches Klangideal an, Pop lebt von vielen Stimmfarben -> nur teilweise Vorbild.
+- Live helfen Mimik, Gestik, Körpersprache; im Studio trägt die Artikulation allein.
+
+## Block 19 Improvisation: Einfallsreichtum mit Bezug zum Grundmuster
+- Improvisation = Musik entsteht erst beim Spielen, nicht oder kaum notiert; meist über ein Gerüst (Grundmuster): Akkordfolge oder Melodie. "Sätze spontan, Grammatik bleibt." Akkordtöne (C-Dur: c e g) passen immer.
+- Barock: über den Generalbass (Basslinie + Akkorde gegeben, Rest erfunden). J. S. Bach berühmt für Orgelimprovisation; Organisten mussten in der Prüfung Fugen improvisieren, nur Vorbereitetes war verpönt. Bis heute Orgelimprovisation Hauptfach in der Kirchenmusik.
+- Kadenz (2. Bedeutung!) = Solo im Solokonzert, Orchester schweigt, meist gegen Satzende; zuerst improvisiert, später ausgeschrieben (Mozart, Beethoven).
+- Johann Friedrich Unger plante 1752 eine Fantasiermaschine, die Improvisationen aufzeichnen sollte; setzte sich nicht durch.
+- Lick = kurze geübte Phrase (Jazz/Rock). Peter Autschbach: Licks = Wörter, Harmonielehre = Grammatik. 3 Quellen für Ideen: fertige Licks, Wendungen beim Spielen, Zitate aus anderer Musik. Lick verschieben: gleiche Halbtonschritte ab neuem Startton (c-e-g -> d-fis-a; C7 -> F7 = Quarte höher).
+- Zitat + Variation des Themas = Bezug + eigene Idee (Beethoven Fantasie op. 77: Thema entsteht spontan, wird variiert).
+- New-Orleans-Jazz: 6 oder mehr improvisieren gleichzeitig. Bebop 1940er: komplexes Spiel über Akkordfolgen, Wegbereiter Charlie Parker (Saxofon), Soli im "Omnibook" = Transkriptionen (nach Gehör notierte Soli). Jazzer lernten durch Zuhören und Nachspielen.
+- Miles Davis "So What" (1959): Melodie frei, Bass + Klavier weichen nur in winzigen Details ab. Arabische, türkische, indische Musik: Skalenmodelle + Rhythmusmuster als Gerüst.
+- Bordun = tiefer Ton bleibt liegen, Melodie darüber (Mittelalter; Dudelsack, Drehleier). Diminution = Sprünge mit Zwischentönen füllen (d-a -> d e f g a). Scat = Stimme improvisiert mit sinnlosen Silben, klingt wie Instrument.
+- Free Jazz = voraussetzungsloses Spiel ohne Gerüst. In der Prüfung ist Bezug zum Grundmuster verlangt.
+- B19 Übung: Bordun liegt meist auf dem Grundton.
+
+## Block 20 Tonika, Dominante und Leitton
+- Hauptfunktionen: Tonika (I, Zentrum, Ruhepunkt), Subdominante (IV), Dominante (V, Quinte über der Tonika). V-I löst die Spannung; bleibt ein Abschnitt auf der Dominante stehen, klingt er offen. Kadenz I-IV-V-I: weg, Spannung, Heimkehr. F-Dur: F-B-C-F.
+- Leitton = 7. Stufe in Dur, Halbton unter dem Grundton, zieht hinauf (C-Dur h->c, D-Dur cis->d, F-Dur e->f).
+- Dominantseptakkord = Dominantdreiklang + Septime (10 Halbtöne über dem Grundton der Dominante). C-Dur: G7 = g h d f; G-Dur: d fis a c; F-Dur: c e g b.
+- Septime = Gleitton: löst sich abwärts zur Terz der Tonika (f->e), Leitton aufwärts (h->c).
+- Moll: natürliche 7. Stufe liegt Ganzton unter dem Grundton, zieht nicht -> erhöhen: a-Moll g->gis (Dominante E-Dur e gis h), d-Moll c->cis, e-Moll d->dis (h dis fis).
+
+## Block 21 Sechs Formen, sechs Baupläne
+- Rondo: Refrain A kehrt zwischen wechselnden Teilen (Couplets) wieder. Kettenrondo = jedes Couplet neu: A-B-A-C-A-D-A.
+- Thema mit Variationen: Thema wiederholt, jedes Mal verändert (Rhythmus, Harmonie, Melodie, Klangfarbe/Instrument), bleibt erkennbar; reiht Abschnitte. In Moll: 3. Tonleiterstufe um Halbton senken (f a c -> f as c).
+- Liedform: zweiteilig A-B oder A-A', dreiteilig A-B-A. Barform: A-A'-B = zwei gleich gebaute Stollen + neuer, längerer Abgesang; Anfang kehrt nicht zurück; sehr alt: Minnesänger, Meistersinger.
+- Suite: Folge stilisierter Tänze (Art eines Tanzes, zum Zuhören): Allemande, Courante, Sarabande, Gigue; typisch Barock.
+- Fuge: ein Thema setzt zeitversetzt in mehreren Stimmen auf verschiedenen Tonstufen ein, frühere Stimmen spielen weiter; Hauptprinzip Imitation (Nachahmen); Höhepunkt Barock, Bach und Händel. Einsätze überlappen sich (Unterschied zur Variation).
+- Sonatenform: meist 1. Satz von Sonaten/Sinfonien. Exposition (2 gegensätzliche Themen, oft in verschiedenen Tonarten) - Durchführung (Themen zerlegt, neu kombiniert) - Reprise (beide Themen in der Grundtonart) - oft Coda (kurzer Schlussteil).
+- B21 Übung/Prüfung: übliche Reihenfolge der Suite: Allemande, Courante, Sarabande, Gigue (der schnellste Tanz macht meist den Schluss). Rondo beginnt und endet mit A.

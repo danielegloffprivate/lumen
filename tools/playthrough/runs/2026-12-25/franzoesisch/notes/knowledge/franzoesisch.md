@@ -74,6 +74,7 @@
 - Genette: hétérodiégétique (hétéro=autre) absent de l'histoire; homodiégétique (homo=même) présent, p.ex. témoin; autodiégétique (auto=soi-même) héros de sa propre histoire.
 - 3e personne ne fixe pas le point de vue ("Pierre sentait la jalousie monter en lui", Pierre et Jean, Maupassant): focalisation = qui voit / que sait-on: zéro, interne, externe. La personne dit qui parle.
 - transformer 1re -> 3e personne: changer toutes les marques (ma->sa, me->le).
+- (01-3, day 5) Balzac, préface du Lys dans la vallée: reproche aux lecteurs de prêter à l auteur les sentiments de ses personnages.
 ## 15-1 Liaisons, nasales, lettres muettes (day 2)
 - consonnes finales c d g p r s t x z en général muettes; c f l r s'entendent souvent à la fin d'un mot court (chef). d, p, z muets.
 - liaison = une consonne finale muette se prononce devant une voyelle (deux‿amis [z]).
@@ -84,6 +85,7 @@
 - 4 voyelles nasales (l'air passe aussi par le nez): /œ̃/ un, um (lundi, parfum); /ɛ̃/ in, ain, ein (vin, pain, plein); /ɑ̃/ an am en em (blanc, temps); /ɔ̃/ on om (bon, nom, -tion). "un bon vin blanc" = les quatre. enfin = ɑ̃+ɛ̃; content = ɔ̃+ɑ̃.
 - voyelle après n/m ou lettre double: plus de nasale, on prononce le n (bon/bonne, brun/brune, américain/américaine).
 - (15-1, end) verbe + y / en: liaison obligatoire (allons‿y [z]). vingt‿euros, un‿ours [n]. attention = deux nasales ɑ̃+ɔ̃. maison ɔ̃, faisan = vent ɑ̃, brin ɛ̃, brun œ̃.
+- (15-1, day 5) liaison obligatoire aussi: dans‿un café, prends‿en, sans‿eau [z]; expressions fixes petit‿à petit, c est‿-à-dire.
 ## 01-1 Structure et point de vue d'un récit (day 2, scenes 1-5 of 9; rest day 3)
 - schéma narratif = 5 étapes: 1 situation initiale (état stable, calme; lieu + personnages; "chaque dimanche"), 2 élément déclencheur (rompt l'équilibre; "un matin, il reçut une lettre de menace"), 3 péripéties (événements et obstacles qui s'enchaînent, la tension monte jusqu'au point culminant = moment le plus tendu, rien n'est encore résolu), 4 dénouement = élément de résolution (résout le problème, met fin à l'action), 5 situation finale (calme de nouveau; "depuis ce jour, il vit en paix").
 - incipit = premières lignes du texte; explicit = dernières lignes. Pas la même chose que la situation initiale: un récit qui s'ouvre en pleine action a un incipit, mais pas de situation initiale au début.
@@ -121,3 +123,37 @@
 - poésie par date: Villon Le Testament v. 1461 (Moyen Âge); Du Bellay Les Regrets 1558; Lamartine Méditations poétiques 1820; Baudelaire Les Fleurs du mal 1857; Apollinaire Alcools 1913 (sans ponctuation); Éluard Capitale de la douleur 1926.
 - 18-1 théâtre par date: Corneille Le Cid 1637; Racine Phèdre 1677 (tragédie); Molière L'Avare (comédie, sous Louis XIV); Beaumarchais Le Mariage de Figaro 1784 (juste avant la Révolution); Hugo Hernani 1830 (choque: rompt avec le classicisme, refuse ses règles); Rostand Cyrano de Bergerac 1897; Sartre Huis clos 1944; Ionesco La Cantatrice chauve 1950 (lance l'absurde).
 - 18-1 prose par date: Rabelais Gargantua v. 1534; Montaigne Essais 1580 (argumentatif); La Bruyère Les Caractères XVIIe (portraits, critique la société, argumentatif); Voltaire Candide 1759; Laclos Les Liaisons dangereuses 1782 (roman par lettres = épistolaire); Hugo Les Misérables 1862; Zola Germinal 1885; Camus L'Étranger 1942; nouveau roman années 1950.
+## 19-1 400 pages: roman, essai, théâtre (day 4)
+- Liste de lecture, niveau normal: au moins 400 pages (minimum, pas maximum) en romans, essais et théâtre; mélanger les trois; un film ne remplace pas un livre. Exceptions possibles (pas automatiques, demander): recueil de poèmes, littérature plus ancienne; poèmes ne comptent pas double.
+- roman = fiction en prose, longueur libre, genre le moins défini; au Moyen Âge "roman" = récit en langue populaire, pas en latin. Zola = naturalisme (veut rivaliser avec la science).
+- essai = réflexion personnelle, "je", anecdotes + digressions (= détours), pas de réponse définitive: Montaigne, Essais 1580; Simone de Beauvoir, Le Deuxième Sexe 1949 (condition des femmes). traité = expose UNE thèse, systématique et définitif.
+- pamphlet = texte argumentatif court et polémique qui attaque: Zola, "J'accuse", 1898, journal L'Aurore. Pas une fiction.
+- théâtre: nom du personnage + réplique (ce qu'il dit à son tour) + didascalies (indications de jeu entre parenthèses, jamais dites; grec didaskalia = instruction).
+- tragédie classique XVIIe (Corneille, Racine): fait historique, destin humain, leçon morale. comédie (Molière, XVIIe): fait rire des défauts de son temps (l'avare). drame (XIXe, Hugo): entre les deux, événements romanesques.
+- poésie = forme dense (vers, rythme, strophes, rimes), lecture lente.
+- révision j4: Zipf 1932, Estoup y avait contribué déjà en 1912. Après préposition: pronom disjoint (pour eux).
+- (10-2, day 4) rangs: veux 60, vouloir 1133 (formes comptées à part); bon 81 < petit 156 < grand 219; chose 90, temps 110, vie 113.
+## 19-2 Lire un poème: vers, syllabes, rimes, strophes (day 4)
+- vers nommé par ses syllabes: octosyllabe 8, décasyllabe 10 (coupe souvent 4//6), alexandrin 12 (coupe 6//6 = césure, crée 2 hémistiches de 6 syllabes). Ex. Racine: "Qui veut voyager loin // ménage sa monture" = 12. "Demain, dès l'aube, à l'heure où blanchit la campagne" (Hugo) = 12.
+- e muet (aussi -es, -ent): compte devant consonne (tris-te soir, na-ge la); ne compte pas devant voyelle ou h muet (s'élide: grotte où, douce amie); jamais à la fin du vers. Dans un mot après voyelle il disparaît: "crierai" = cri-rai (2). "une grande école" en fin de vers = u-ne-gran-dé-cole = 5.
+- diérèse = sépare en 2 syllabes ce qu'on dit d'habitude en une (na-ti-on 3, pas-si-on 3; "La nation chérie a violé sa foi", Racine); ralentit, met le mot en valeur. synérèse = serre 2 voyelles en 1 syllabe (lion en 1); accélère.
+- rimes: AABB suivies = plates; ABAB croisées; ABBA embrassées.
+- strophes: tercet 3 vers, quatrain 4, sizain 6, dizain 10. sonnet = 14 vers: 2 quatrains + 2 tercets; dernier vers = chute (surprend ou résume).
+- enjambement = la phrase continue sur le vers suivant. rejet = un élément très court déborde au début du vers suivant avant une pause ("... la mer immense / Et pleure."): mis en valeur.
+- allitération = répétition d'une consonne ("Pour qui sont ces serpents qui sifflent sur vos têtes": s = sifflement; v = souffle du vent). assonance = répétition d'une voyelle (a, an). Toujours relier le son au sens.
+- 19-2 exam/exercice: "Trembla" (Hugo) = rejet. "Frères humains // qui après nous vivez" (Villon) = décasyllabe 4//6. "Je ne t'envierai pas ce beau titre d'honneur" (Corneille) = 12 (en-vie-rai: e intérieur perdu). La Fontaine, Le Corbeau: perché/fromage/alléché/langage = ABAB. "Dans la nuit éternelle // emportés sans retour" (Lamartine) = 6//6. "sifflent" devant "sur" = 2 syllabes.
+## 02-1 Thème, idée principale, idées secondaires (day 4, story)
+- thème = sujet, sans jugement ("De qui ou de quoi parle le texte?"; les jardins partagés). Première étape. idée principale = message essentiel, ce que l'auteur affirme sur le thème (Les jardins partagés changent le quartier). Dès qu'il y a un jugement ("il faut interdire") = plus le thème.
+- idées secondaires (exemples inclus) expliquent ou illustrent. Test: enlever une idée secondaire -> le sens reste; enlever l'idée principale -> le paragraphe perd son propos.
+- explicite = dite dans une phrase (début, milieu ou fin du paragraphe). implicite = écrite nulle part: relier les idées secondaires, chercher ce qu'elles ont en commun, formuler soi-même ("Le village perd peu à peu sa vie").
+- intention de l'auteur: informer (chercher le fait central), persuader (chercher l'argument principal), divertir. Texte argumentatif: souvent affirmation, puis appuis illustrés par des exemples.
+- réponse écrite: une phrase courte, avec ses propres mots = reformuler (ne pas copier, pas d'exemples, pas son propre avis).
+## 03-1 Qui dit quoi dans un débat? (écoute, day 5)
+- avant l'écoute: anticiper le contenu avec le titre et ses connaissances; noter des hypothèses (qui parle, qui est pour / contre). confirmer = l'hypothèse est juste; infirmer = rejeter (hypothèse fausse).
+- 1re écoute = globale: situation d'énonciation = qui parle, à qui, où, quand, de quoi (combien de voix). Accepter les zones d'ombre, noter l'essentiel, deviner un mot inconnu par le contexte. Détails (prix exact) aux écoutes suivantes.
+- séparer les locuteurs: voix (femme/homme, âge, nombre). Ton/intonation = émotion et attitude; peut contredire les mots ("Bravo, quelle réussite!" ironique = critique; "Tout va très bien" d'une voix qui tremble = inquiète).
+- 2e écoute: tableau, une colonne par locuteur: opinion + arguments, en mots-clés ("Commerçant: contre; 1/3 clients perdus"); un trait à chaque changement de voix; les mots-clés montrent à qui est la réplique.
+- connecteurs montrent la structure: ajouter de plus, en outre, par ailleurs; opposer cependant, pourtant, en revanche; conclure en conclusion, pour finir; d'abord, donc.
+- fait = vérifiable (durée, nombre, signature, date); opinion = jugement personnel ("pour moi", injuste, magnifique, trop). "Selon la mairie, -20 %" = fait rapporté. Compétence de niveau B2.
+- compte rendu: neutre, sans "à mon avis"/"je pense que"; ouvrir "Il s'agit d'une émission de radio sur..."; classer par importance, intervenant et thème (pas par ordre de parole), arguments reliés par connecteurs.
+- 03-1 exercices: l opinion se cache souvent derrière "mais"/"pourtant" (L idée est belle. Mais qui va payer? = réserve); inférence = déduire ce qui n est pas dit; rapporter aussi les arguments qu on n aime pas; corriger son hypothèse si besoin; séparer le chiffre (fait) et le jugement.

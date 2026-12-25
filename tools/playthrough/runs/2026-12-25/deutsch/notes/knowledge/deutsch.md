@@ -131,3 +131,49 @@
 - Gut: Text kurz verlassen, Wissen holen, zum Text zurück; Text = Massstab (bei Widerspruch Deutung überdenken). Mehrere Zugänge verbinden erlaubt.
 - Geschichte: werkimmanente Methode herrschte in der Germanistik der 1950er/60er (Grund: Nazis hatten Literatur missbraucht, Politik draussen halten). Kritik ab spätere 1950er: übernimmt fertige Begriffe (Epochennamen) unkritisch. Ab ca. 1970 Gesellschaft wieder im Blick.
 - 14-1 (Übung): Handout = Zusammenfassung der wichtigsten Informationen zum Mitlesen und Markieren.
+## 20-1 Ein ganzes Werk lesen und bearbeiten (Textanalyse in Einleitung, Hauptteil, Schluss)
+- Alle 6 Werke ungekürzt im Original lesen: in der Prüfung kommt oft nur eine Stelle; man muss sagen, was vorher geschah und welche Funktion sie im Ganzen hat. Zusammenfassung sagt nichts über Sprache/Entwicklung.
+- Einleitung (2-3 Sätze): Autor, Titel, Textsorte, Jahr, Epoche, Thema. Keine Bewertung, keine Stilmittel. «Es geht um ...» = Thema (abstrakt: Schuld, Neid); «handelt von ...» = Inhalt. Drama zusätzlich Situation der Szene: Ort, Zeit, Figuren, Anlass + Ziel des Gesprächs.
+- Hauptteil Erzähltext: Erzähltechnik, Figuren + Beziehungen (Figurenkonstellation), Zeit, Raum (Schauplätze).
+- Erzählzeit = Lesedauer; erzählte Zeit = Dauer der Handlung. Zeitraffung: erzählte Zeit viel länger («Drei Jahre später ...»); Zeitdehnung: Lesen dauert länger als das Geschehen (Sturz von 2 s auf 3 Seiten).
+- Drama: W-Fragen: wer mit wem, wann/wo, worüber, Absicht, Art und Weise, Ergebnis (was das Gespräch bewirkt). Abschnittsgrenze bei Auftritt/Abgang, Orts- oder Themenwechsel. Am Ende: Bedeutung der Szene für den Fortgang der Handlung.
+- Stilmittel: Begriff + Zitat + Textstelle (Seite/Zeile) + Funktion für die Aussage. Ohne Beleg nur Behauptung.
+- Vorgehen: linear (Text von oben nach unten) oder aspektgeleitet (nach Themen geordnet).
+- Zuerst immanente Analyse, dann Kontextuierung = Einordnung von aussen (Epoche/Literaturgeschichte, Zeitgeschichte, Biografie). Bsp. Weber-Drama: Milieu schuld -> Naturalismus, Elend der Industriearbeiter; «Effi Briest» (1895) Realismus.
+- Schluss: Ergebnisse bündeln, Funktion der Stelle im ganzen Werk, evtl. Bezug zu Epoche/Gegenwart. Keine neuen Stilmittel/Stellen, keine Nacherzählung. Eigene Bewertung nur, wenn der Auftrag sie verlangt, dann im Schluss.
+- 20-1 (Übung): gedehnt wird oft, was wichtig ist. Drama: Absicht und Ergebnis klaffen oft auseinander, dort liegt der Konflikt der Szene.
+## 24-1 Epik, Lyrik, Dramatik: Gattungen erkennen
+- Drei Grundgattungen (Goethe: «Naturformen» der Dichtung); neuere Modelle: Sachtexte (Zeitungsartikel, Anleitung, Bericht) als vierte Gruppe.
+- Epik: ein Erzähler vermittelt eine Geschichte (wichtigstes Merkmal); meist Prosa/Fliesstext, kann aber in Versen stehen. Roman, Novelle, Kurzgeschichte, Märchen, Fabel; Länge egal.
+- Lyrik: Verse + Strophen, Reimschema, Metrum (= Muster betonter/unbetonter Silben) geben Rhythmus; bildhaft. Sonett, Ode, Hymne. Selten: Prosagedicht (fortlaufende Prosa, dichte Bilder, keine Geschichte). Verse allein beweisen keine Lyrik.
+- Dramatik: Erzähler fehlt; Handlung aus Figurenrede = Dialog + Monolog (eine Figur allein); Akte, darin Szenen (in jedem Akt neu gezählt); Regieanweisungen in Klammern. Grundformen: Tragödie, Komödie.
+- Ballade = Mischform: Strophen (Lyrik), erzählt Geschichte (Epik), Figuren reden (Dramatik). Gattungen überschneiden sich.
+- Autor (Mensch, der schreibt) ≠ Erzähler (erfundene Stimme im Text), auch beim Ich-Roman. Im Gedicht: lyrisches Ich.
+- Gattungsregeln wandeln sich: Ständeklausel (nur Könige/Adlige als tragische Helden, wegen der Fallhöhe = Höhe des Sturzes; in Versen). 18. Jh.: bürgerliches Trauerspiel: Prosa, gewöhnliche Bürger als Helden, tragisches Ende. Lessing «Miss Sara Sampson» 1755.
+- 24-1 (Übung): auf der Bühne nicht gesprochen: Figurennamen + Regieanweisungen. Eichendorff «Mondnacht»: «Es war, als hätt' der Himmel / Die Erde still geküsst, / Dass sie im Blütenschimmer / Von ihm nun träumen müsst'.» Reime: Himmel/Blütenschimmer (nicht ganz rein), geküsst/müsst'.
+  -> Lösung: unreiner Reim (Himmel/-schimmer), reiner Reim (geküsst/müsst'); zusammen ein Kreuzreim (1. mit 3., 2. mit 4. Vers).
+## 24-2 Der Aufbau eines Dramas (Szenen 1-5 von 9, Rest Tag 5)
+- Gustav Freytag: Drama in 5 Akten = Pyramide = Verlauf der Spannung (steigt bis Mitte, fällt dann). Alles dreht sich um den Konflikt = Gegensatz zwischen Figuren oder Haltungen.
+- 1. Akt Exposition: Figuren, Beziehungen, Ausgangslage, Keim des Konflikts. 2. Akt steigende Handlung, gestartet durch das erregende Moment (Auslöser des Konflikts, z.B. ungerechtes Erbe). 3. Akt Höhepunkt mit Peripetie = Wendepunkt, Lage kippt ins Gegenteil. 4. Akt fallende Handlung mit retardierendem (verzögerndem) Moment: Rettung scheint kurz möglich, steigert die Spannung. 5. Akt Katastrophe oder Lösung.
+- Haupthandlung trägt den zentralen Konflikt; Nebenhandlung läuft daneben mit anderen Figuren/Themen.
+- 24-2 (Sz. 6-9): Bsp. Hauptstück: erzwungene Heirat der Königstochter = Haupthandlung, Köchin/Gärtner streiten um Geld = Nebenhandlung.
+- Tragödie endet mit Katastrophe (Tod, Scheitern), Komödie mit Lösung, meist Versöhnung. Deus ex machina («Gott aus der Maschine», antikes Theater: Gott am Kran): plötzliche Rettung von aussen, folgt nicht aus der Handlung; oft als Kritik gemeint.
+- Volker Klotz (1960): geschlossene Form: eine Handlung, Szenen kausal verknüpft (Ursache-Folge, nicht vertauschbar), wenige Orte, Einheit von Ort, Zeit, Handlung, Verse/gehobene Sprache, 5 Akte; Bsp. Goethe «Torquato Tasso». Offene Form: mehrere Handlungen, Szenen lose gereiht (vertauschbar), viele Orte, Zeitsprünge, Alltagssprache, keine klare Exposition, Aktzahl frei; Bsp. Büchner «Woyzeck».
+- Poesie = anderer Name für Lyrik (24-1 Übung).
+- 03-1 Trick: bei weiblichen Nomen ein männliches einsetzen (der, des, dem, den), dann sieht man den Fall.
+- 24-2 (Übung): Komödie und Tragödie haben denselben Spannungsbogen, nur das Ende ist anders. Bsp. «Romeo und Julia»: verfeindete Familien, heimliche Liebe (erregendes Moment), Duell-Toter (Peripetie), Fluchtplan (retardierend), beide sterben (Katastrophe).
+- 24-2 Prüfung: Brecht «Dreigroschenoper»: reitender Bote begnadigt den Verurteilten = deus ex machina.
+## 06-1 Über Sprache nachdenken und Fehlschlüsse entlarven
+- Objektsprache = Sprache, über die gesprochen wird; Metasprache = Sprache über Sprache (auch: «der Satz ist wahr/falsch»). Metasprache über Metasprache = Metametasprache. Wort gebrauchen («Bern liegt an der Aare») oder anführen («Bern» hat vier Buchstaben / zwei Silben: Anführungszeichen oder andere Schrift).
+- Lügner-Paradox: «Dieser Satz ist falsch» (wahr -> falsch, falsch -> wahr); auch über Umweg mit zwei Sätzen. Entsteht, weil Alltagssprache Objekt- und Metasprache mischt = semantisch geschlossen (Logiker Alfred Tarski). Logik trennt die Stufen.
+- Schluss = Prämissen (Voraussetzungen) + Folgerung. Gültig = Folgerung ergibt sich zwingend, auch wenn eine Prämisse falsch ist. Bsp.: Alle Hunde sind Tiere, Bello ist ein Hund, also ist Bello ein Tier.
+- Fehlschluss = Folgerung folgt nicht aus den Prämissen, auch wenn sie zufällig stimmt (Kühe fressen Gras, Dora frisst Gras). Absichtlich, um zu täuschen: Sophismus; unabsichtlich: Paralogismus. Von «einige» nie auf «alle» schliessen.
+- Wenn-dann: Gültig: Bedingung da -> Folge da; Folge fehlt -> Bedingung fehlt. Ungültig: von der Folge auf die Bedingung (Strasse nass -> Regen?), oder Bedingung fehlt -> Folge fehlt. «Alle Hunde sind Tiere» nicht umdrehen.
+- Post hoc ergo propter hoc = danach, also deswegen (Kaffee -> bessere Noten); cum hoc ergo propter hoc = gleichzeitig, also deswegen (Störche + Geburten). Beides nur Vermutung; oft dritter gemeinsamer Grund (Landleben; Sonne bei Glace + Sonnenbrand).
+- Quaternio Terminorum (Vierzahl der Begriffe): klassischer Schluss hat genau 3 Begriffe; ein mehrdeutiges Wort bringt einen vierten (Schlüsselbart / Bart, Bank).
+- Indiz = Spur, weist hin, beweist nicht (Fingerabdruck: hat nur das Glas berührt). Aus fehlendem Wissen/Beweis folgt nichts (Leben auf dem Mars), weder ja noch nein.
+- Ignoratio elenchi: bewiesen wird etwas anderes als das Thema (teure Billette -> Busse sind sauber). Absichtliche Ablenkung = Red Herring.
+- Zirkelschluss: was bewiesen werden soll, wird schon als Beweis benutzt («Zeitung lügt nie, sie schreibt es selbst»).
+- Genetischer Fehlschluss (Genese = Herkunft): These nach ihrer Herkunft statt nach dem Inhalt beurteilt («schlecht, weil vom Werbebüro»). Man muss die Sache selbst prüfen.
+- Mehrdeutige Wörter = Homonymie. Spielerfehlschluss: nur als Name gesehen, nicht erklärt.
+- 05-1: Alphabet im Duden: Buchstabe für Buchstabe; kürzeres Wort vor dem längeren mit gleichem Anfang (Bau, Bauch, Bauer, Baum); Umlaut wie einfacher Vokal (Bär = Bar). Immer nach der Grundform suchen (besser -> gut, ass -> essen).

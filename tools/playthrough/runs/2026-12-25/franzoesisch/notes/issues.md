@@ -44,3 +44,17 @@
 - 01-2: the reasoning types with one running text about screens; clear explanations also of the wrong options. Sorting registers / connectors is quick and useful. Day end is now clear ("Done for today").
 ## Playthrough tool / own handling
 - Build task: tiles taken back leave a "Gap"; numbers then shift.
+- D4 19-1 scene 8 (medium): again explanation by position: "La troisième liste n'a que 370 pages" - on my screen it was the FIRST list (options are shuffled). 22-1 explanations (« Le premier vers... ») also come back wrong in the review rounds.
+- D4 19-1 (medium, repetition): "latin" 3x, "90 pages, roman?" 3x, "traité" 3x, "pamphlet" 2x word for word in 45 min; all 5 "Last questions" are word-for-word repeats from scenes 5-7.
+- D4 review (medium): 8 rounds "Questions that come back" (39 questions, plus 5 warm-up questions) between 09:33 and 10:17, each announced as "5 questions, about 3 min", so one never sees how many follow; about 25 of the first 70 minutes, all on blocks of day 1, all answered right.
+- D4 19-1 (small): "le Lernziel" used in a French sentence.
+- D4 19-2 (good): counting syllables with boxes, rule of the mute e, real verses; best literature block so far because one applies something. (small) "ballade", "rondeau" only as wrong options, never explained.
+- D4 19-2 (medium, repetition): "césure" 3x, "Demain dès l'aube" 3x, "une grande école" 3x word for word in 27 min.
+- D4 02-1 scene 1 (medium): explanation by position again: "la 3e option est déjà l'idée principale" - on my screen it was the 2nd. Same scene (small): "Il ne contient pas encore l'? de l'auteur" gap has several fitting words.
+- D4 02-1 (small, order): thème / thèse / intention were already taught in 01-2 (day 3) with more difficult words; 02-1 is easier and would fit before it. "persuader" is used here in the wide sense, 01-2 separated convaincre/persuader.
+- D4 02-1 (small): every "Last question" is again a word-for-word repeat of the scenes minutes before.
+- D4 02-1 exam (small, repetition): Q5 ("Les exemples sont en général des idées secondaires", true/false) and Q12 (same sentence as a gap) are the same question; Q12's answer is printed in Q5. Q6 and Q1 also answer each other (main idea not always first).
+- D4 exams (small): with "Overview" opened once, "Next" leads back to the overview after each answer and not to the next question.
+- D5 03-1 (high for the subject): block on listening comprehension without any sound: voices, tone, speed only described in text ("Une femme parle vite"). Listening itself is never practised. Same root as 15-1.
+- D5 03-1 (medium, repetition): "situation d'énonciation" gap 3x, "infirmée" 3x, "ironique" 2x, loup title 3x word for word within 50 min.
+- D5 03-1 (small): right options stand out: distractors are absurd ("Le nombre exact d'habitants", "Rien, tu attends"); almost all solvable without the text.

@@ -106,3 +106,40 @@
 - Trend: EN steigt nach rechts, sinkt nach unten; Metalle tief, Nichtmetalle hoch. Edelgase meist kein Wert (kaum Bindungen). IE gleiches Muster: in jeder Periode Alkalimetall am kleinsten, Edelgas am grössten.
 - Erklärung mit 3 Dingen: Kernladung (viele Protonen = mehr Zug), Atomradius (klein = mehr Zug), Abschirmung (innere Elektronen schwächen die Kernanziehung auf Aussenelektronen). Cs: 55 p, aber 6 Schalen -> schwächer als Li.
 - 07-2 (explain D4): Halbmetall = Element zwischen Metallen und Nichtmetallen, mit metallischen UND nichtmetallischen Formen. Elektronenaffinität = Neigung eines Atoms, Elektronen aufzunehmen; bei Nichtmetallen sehr hoch.
+## 08-1 Gleiche Aussenelektronen, gleiches Verhalten (D4)
+- Ursache der Periodizität: Muster der Aussenschale (Valenzelektronen) wiederholen sich -> Eigenschaften wiederholen sich. Gleiche Hauptgruppe = gleich viele Valenzelektronen = ähnliches Verhalten, gleiche Formelmuster (NaCl, KCl, CsCl).
+- Alkalimetalle = I. HG: Li, Na, K, Rb, Cs (1 Valenzelektron, sehr reaktiv, geben 1 e- ab, Ion 1+). Erdalkalimetalle = II. HG, geben 2 ab (Mg2+, Ca2+). Halogene (VII) nehmen 1 auf (Cl-). Edelgase: volle Aussenschale (8, He 2), kaum Bindungen.
+- Geschichte: 1869 Mendelejew und Meyer ordneten nach Atommasse (kannten p, e nicht). Mendelejew liess Lücken, sagte voraus: Eka-Silicium = Germanium, Eka-Aluminium = Gallium, Eka-Bor = Scandium; stützte sich auf regelmässige Wiederholung der Eigenschaften. Heute: nach Ordnungszahl = Protonenzahl.
+- Neue Periode = neue Schale wird besetzt; Periodennummer = Zahl besetzter Schalen. Periodenlängen 2, 8, 8, 18, 18, 32, 32. Sprung Ne -> Na (Ar -> K): 1 Elektron allein in neuer Schale, geht leicht weg.
+- Elektronenkonfiguration = Verteilung der Elektronen auf die Schalen. Edelgaskonfiguration = volle Aussenschale, wird angestrebt. F-, Ne, Mg2+ (auch Na+) haben alle 10 Elektronen.
+- Maximale Wertigkeit = wie viele Elektronen ein Atom höchstens für Bindungen einsetzt = Hauptgruppennummer (S 6, K 1); beginnt in jeder Periode wieder bei 1.
+- Schale mit Hauptquantenzahl n fasst höchstens 2n^2 Elektronen: K (n=1) 2, L 8, M 18, N 32 (n=4). 50 -> n = 5.
+- Salzformel: Plus + Minus = 0: Ca2+ + 2 F- = CaF2; K2S; MgCl2; Al3+, O2- -> Al2O3 (Oxid-Ion O2-, Chlorid Cl-).
+- Halogene kommen als Paar: 2 Li + F2 -> 2 LiF; 2 Rb + I2 -> 2 RbI. Nur Zahlen VOR den Formeln ändern.
+## 08-2 Trends in Perioden und Gruppen (D4)
+- In der Periode nach rechts: Kernladung +1 pro Element, gleiche Schale -> Zug stärker: Atomradius SINKT (grösster beim ersten Element; Al < Mg < Na), Elektronegativität, Elektronenaffinität und Ionisierungsenergie steigen (IE am höchsten beim Edelgas, danach starker Abfall: neue Schale; 13,0 / 15,8 / 4,3 eV -> 15,8 = Edelgas), Metallcharakter nimmt ab (Na, Al, Si, S).
+- In der Gruppe nach unten: eine Schale mehr, Aussenelektron weiter weg und besser abgeschirmt: Radius steigt, IE sinkt, EN sinkt (meist), Metallcharakter nimmt zu. Deshalb gibt K sein Elektron leichter ab als Li trotz mehr Protonen. Iod: grösserer Radius, kleinere EN als Fluor.
+- Abschirmung = innere Elektronen schwächen Anziehung des Kerns auf Aussenelektronen.
+- Metalle: links, wenige Aussenelektronen, niedrige IE, positive Ionen (Kationen); Ladung = Gruppennummer (Al3+). Nichtmetalle nehmen auf -> negative Ionen = Anionen (Cl- Chlorid). Halbmetalle B, Si, Ge, As (HG III-V) bilden eher gemeinsame Elektronenpaare als Ionen; Si teilt mit 4 Nachbarn je ein Paar.
+- Dacheffekt: Wertigkeit gegenüber Wasserstoff steigt bis IV. HG, sinkt dann (8 - Gruppennummer): NaH, MgH2, AlH3, SiH4, PH3 (NH3), H2S, HCl = 1,2,3,4,3,2,1. Maximale Wertigkeit (z. B. gegenüber Sauerstoff) = Hauptgruppennummer (P: 3 gegen H, höchstens 5 gegen O).
+- Oxide: Metalloxid + Wasser -> Hydroxid (Natriumoxid -> Natriumhydroxid), Lösung = Lauge, basisch. Die meisten Nichtmetalloxide sauer (Schwefeldioxid). In der Periode von links nach rechts: basisch -> sauer.
+- 08-2 (exercise): Verbrennen = mit Sauerstoff reagieren. Mg -> MgO (weisses Pulver, Metalloxid) -> mit Wasser Hydroxid -> Hydroxid-Ionen machen basisch. Cl + e-: 18 Elektronen, 17 Protonen = Chlorid-Ion, bleibt Chlor. K reagiert heftiger als Li (Abstand gewinnt gegen Kernladung).
+- 08-1 (exercise): Natriumoxid Na2O (2 Na+ und 1 O2-); 2 K + Br2 -> 2 KBr.
+- 06-1 (explain D4): Hauptgruppe = senkrechte Spalte I-VIII, Nummer = Zahl der Valenzelektronen. Edelgase = HG VIII, kaum reaktiv, äusserste Schale voll. 07-1: Atomgewicht = veralteter Name für relative Atommasse.
+## 15-3 Ionenbindung (D5)
+- Na (Lewis Na·, 1 Aussenelektron): Na -> Na+ + e-; 10 Elektronen wie Neon = Edelgaskonfiguration. Li+ und Be2+: 2 Elektronen wie Helium (volle erste Schale). Mg2+ 10.
+- Cl hat 7 Punkte, Cl + e- -> Cl-: 8 Punkte (4 Paare) = volles Oktett, 18 Elektronen wie Argon. Elektron geht ganz über, nichts wird geteilt (geteiltes Paar = Elektronenpaarbindung). Metall gibt ab, Nichtmetall nimmt auf (Ca 2 an S; N braucht 3 Li).
+- 2 Na + Cl2 -> 2 NaCl (2 Elektronen gehen über, Energie wird frei); Ca + Cl2 -> CaCl2.
+- Ionenbindung = elektrostatische Anziehung entgegengesetzt geladener Ionen, ungerichtet (gleichmässig in alle Raumrichtungen, auf keinen Partner beschränkt) -> Ionengitter (Kristall), in allen 3 Richtungen abwechselnd + und -.
+- Koordinationszahl = Zahl der nächsten Nachbarn eines Ions; NaCl: 6.
+- Energie: Elektron entreissen und Cl2 zerlegen kosten Energie; Aufbau des Gitters setzt Gitterenergie frei, mehr als alle Kosten -> treibt die Reaktion an. Grössere Ladungen = stärkere Anziehung = höherer Schmelzpunkt: NaCl ca. 800 °C, MgO (2+/2-) ca. 2850 °C, CaO weit über 2000.
+- Laue-Versuch: Röntgenstrahlen durch Kristall -> scharfes Punktmuster auf Film -> Teilchen regelmässig geordnet. Ungeordnet: kein scharfes Muster.
+- Salz hat keine Moleküle; Formel = Verhältnisformel (NaCl 1:1, MgF2 1:2, 500 Mg2+ -> 1000 F-). Kleine Zahl sagt nichts über Nachbarn (Mg2+ hat 6 F- um sich).
+## 15-1 Ladungen einatomiger Ionen (D5)
+- Metall gibt Elektronen ab -> positiv = Kation (Protonen in Überzahl; Protonen werden nie abgegeben). HG I-III: Ladung = + Hauptgruppennummer (Na+, Mg2+, Al3+, Sr2+).
+- Nichtmetall nimmt auf -> negativ = Anion. HG V-VII: Ladung = -(8 - Hauptgruppennummer): P3-, S2- (Sulfid), O2- (Oxid), Halogene 1-.
+- Einatomige Anionen enden auf -id: Fluorid, Chlorid, Bromid, Iodid, Astatid, Oxid, Sulfid.
+- Betrag der Ladung = nur die Zahl ohne Vorzeichen (Mg2+ und O2-: beide 2).
+- Gleichungen: abgegebene Elektronen rechts (Ca -> Ca2+ + 2 e-), aufgenommene links (Br2 + 2 e- -> 2 Br-; O2 + 4 e- -> 2 O2-). Zwei Kontrollen: Atome gleich, Summe der Ladungen gleich.
+- Eisen = Nebengruppenmetall: Fe2+ oder Fe3+; Spalte verrät Ladung nicht. Elektronen eines Ions = Protonen minus Ladung: Fe (26 p): Fe2+ 24, Fe3+ 23; Ca2+ 18 (Argon); Cl- 18. F-, Na+ je 10 (Neon); Cl-, K+ je 18 (Argon).
+- Edelgase bilden keine Ionen (Aussenschale schon voll).

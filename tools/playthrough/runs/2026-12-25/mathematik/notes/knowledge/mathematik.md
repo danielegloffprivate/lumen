@@ -82,3 +82,54 @@
 - Rules: (k₁+k₂)a→ = k₁a→+k₂a→; (k₁k₂)a→ = k₁(k₂a→); 1·a→ = a→. 2(3a→)−a→ = 5a→.
 - Mixed: first the multiples, then line by line: 2a→−3b→. Reach a target z→ = m·a→+n·b→: solve by components; −z→: both numbers change sign. k·(2;−1)+2·(1;3)=(8;3) → k=3.
 - Betrag |a→| = √(a₁²+a₂²(+a₃²)), never negative; |(2;−3;6)| = 7. Unknown component: (8;y), Betrag 17, y>0 → y² = 289−64, y = 15.
+## B65-2 Linearkombination und kollineare Vektoren
+- Linearkombination = sum of multiples r·a→ + s·b→, result is a vector again; r, s = Linearfaktoren (any real number; negative = backwards). a=(1;2), b=(3;0): 2a+2b = (8;4). If z→ = r a→+s b→ then k·z→ = k r a→ + k s b→ (−3(4a−b) = −12a+3b).
+- Is u→ a Linearkombination of a→, b→? Set u→ = r a→+s b→, one equation per Komponente, solve the system; Lösung exists → yes; no Lösung → no (target not reachable). Solve by multiplying a row and subtracting (right side too) or by Einsetzen (r = 14−4s into the other row, whole bracket times). Probe in ALL rows. Ex. r(2;1)+s(1;3)=(7;11) → r=2, s=3. Buttons (1;1;2),(1;1;1),(3;3;5): first two components always equal → (1;0;0) impossible.
+- Parallelogramm, sides a→, c→ from one corner: diagonal = a→+c→; diagonals halve each other: centre m→ = 0,5(a→+c→); c→ = 2m→−a→.
+- Kollinear: b→ = k a→ with the same k in EVERY component (space: all three); arrows on the same or parallel lines; lengths may differ; k>0 same direction, k<0 opposite. (2;1),(−6;−3): opposite, three times as long. Adding the same number is not a multiple.
+- Unknown component for parallel vectors: k from a fully known component, then compute: (3;−2;5),(−9;6;t): k=−3, t=−15. (2;a),(5;10): k=2,5, 2,5a=10, a=4 (divide!).
+- linear abhängig (two vectors) = kollinear, one is superfluous; also shown by r a→+s b→ = 0→ with not both numbers zero → rearrange: 4a+5b=0 → a = −5/4 b.
+- linear unabhängig: r a→+s b→ = 0→ only with r = s = 0 (triviale Lösung). Proof: set up the system, show r=s=0 is the only solution.
+- Points kollinear = all on one line; two points always; A,B,C: AC→ is a multiple of AB→ → on one line.
+- Gerade: x→ = (1;2)+r(2;3): start point + r · Richtungsvektor. Point on the line? find r from each component; same r → yes, different → no. P(12|y) on (0;5)+r(3;1): r=4, y=9. Kollineare Richtungsvektoren → lines parallel or identisch (then they can't cut or be windschief = pass each other in space).
+- (B65-2 route exercise) Vector equation = two equations, one per row. Number in front changes the length, minus turns the direction. Multiplying z→ multiplies both Linearfaktoren.
+## B96-1 Population, Bestand und relative Häufigkeit
+- Grundgesamtheit = Population = all objects one wants to say something about (age of bikes in town → all bikes in town; the age is only what is measured). In reality always finite. Must be abgegrenzt: sachlich (was/wer?), räumlich (wo?), zeitlich (wann?). Number of units doesn't matter for that.
+- Bestandsmasse (Bestand) = what is there at one Zeitpunkt / Stichtag (Einwohner on 1 Jan, Lagerbestand 31 Dec, patients at 8 h). Bewegungsmasse = Ereignisse in a Zeitraum (births, weddings, removals of a year, Notrufe in a week).
+- Stichprobe = finite Teilmenge of the Grundgesamtheit; its Umfang = n.
+- absolute Häufigkeit H = how often (a count); relative Häufigkeit h = H/n = Anteil, between 0 and 1 (0–100 %). 12 of 30 → 0,4 = 40 %. Backwards: H = h·n; n = H/h (18/0,24 = 75).
+- All H together = n (each counted once; more → someone counted twice); all h together = 1 = 100 %, missing one = 1 − rest. Several values ("höchstens zwei" = 0, 1 or 2): add H first, divide by n.
+- Kreisdiagramm: angle = h·360°; 1 % = 3,6°; 90° = 0,25. 7 of 40 → 63°.
+- Compare groups of different size only with relative Häufigkeiten; difference of two percentages is in Prozentpunkte (30 % − 25 % = 5 Prozentpunkte). Absolute numbers can mislead (450 of 90 000 = 0,5 % < 200 of 25 000 = 0,8 %).
+- Also: statistische Masse = Grundgesamtheit; its single objects = statistische Einheiten / Merkmalsträger (same sachlich, räumlich, zeitlich criteria). Notation H_n(a) = how often value a among n observations, h_n(a) = H_n(a)/n.
+- (repeat questions on B16-2) Definitionsbereich D = all allowed x; Wertebereich W = set of all values that can come out (y).
+## B97-1 Stabdiagramm und Kreisdiagramm
+- Relative Häufigkeit f_i = h_i/n (Anzahl : Gesamtzahl; first add up the total: 14+6+12+8 = 40, Zug 8/40 = 0,2).
+- Kreisdiagramm shows how a whole is split into parts; only fits when data are Teile eines Ganzen (sum 100 %), few categories, no negative values. Winkel α_i = f_i·360°; p % → p·3,6° (12 % → 43,2°). 9 of 20 → 162°.
+- Kontrolle: all angles add to 360°; missing one = 360° − others. Round only at the end; 1–2° rounding error → correct the BIGGEST Sektor (121+85+77+78 = 361 → 121 becomes 120).
+- Backwards: Anteil = angle/360°, persons = Anteil·n; percent = angle : 3,6 (126° → 35 %). 60° for 15 persons → 90 in all.
+- More than about 7 Sektoren = unübersichtlich → smallest ones together as «Sonstige» (add the percentages first, then angle); never leave them out (sum would not be 100 %).
+- Not a Kreisdiagramm: losses/negative values, temperatures, several answers allowed (sum 140 %). Two Kreisdiagramme are hard to compare; bars are easier to compare.
+- Stabdiagramm: one thin vertical bar per Ausprägung, length proportional to the Häufigkeit (h_i or f_i). Allowed already for nominal data.
+- nominal = categories without order (hobby, Haarfarbe, Kanton); ordinal = natural order (Noten, Kleidergrösse S M L) → bars in that order; quantitativ = values are real numbers (Anzahl Geschwister) → axis massstäblich, gaps stay (1,3,8: 4 cm between 1 and 3 → 10 cm between 3 and 8). For pure categories distances mean nothing (draw equal).
+## B97-2 Histogramm
+- For stetige data (every Zwischenwert possible: Alter, Gewicht, Zeit, Körpergrösse), first divided into Klassen. Categories (Sportarten, Marken) → Säulendiagramm with gaps. In the Histogramm the rectangles touch, no gaps.
+- Klasse [a,b) = «a bis unter b»: [ belongs, ) does not; value 20 → [20,30). I choose limits and widths myself.
+- Klassenbreite = upper − lower; Klassenmitte = (lower+upper)/2. Mitte 42, Breite 12 → [36,48).
+- Grouping loses information: exact values unknown; Histogramm acts as if values were gleichmässig verteilt in the class.
+- Höhe = Häufigkeitsdichte = Anzahl/Breite (n_i/b_i), = persons per unit (0,6 = on average 0,6 persons per year of age); 8 in 160–165 → 1,6. May be below 1.
+- FLÄCHE = Anzahl (Breite·Höhe), not the height. Sum of all areas = total number. Breite = Anzahl/Höhe (12/0,8=15). A broad class with many values can be lower than a narrow one. Same number, 3 times as broad → height a third.
+- All classes equally broad: numbers may be used directly as heights. Different widths: Dichte is a must.
+- Relative Häufigkeitsdichte = n_i/(N·b_i) (first share, then : Breite): 15 of 50, Breite 10 → 0,03. Then area = Anteil, all areas together = 1. Good to compare groups of different size. Number = area·N (10·0,025·80 = 20).
+- A single exact value has width 0 → area 0 → Häufigkeit null.
+## B101-1 Zufallsexperiment, Ergebnis und Ereignis
+- Zufallsexperiment, 3 conditions: Ablauf genau festgelegt; all possible Ausgänge known before; Ausgang of a single Durchgang nicht vorhersagbar. (Würfel, Münze, Glücksrad, gemischte Karten; not: 8·5, urn with only red balls.)
+- Ergebnis = one single outcome (3). Ergebnismenge Ω = set of all results, {1;2;3;4;5;6}; Münze {Kopf; Zahl}.
+- Several throws: result = ordered pair (3;1) or n-Tupel (t₁;…;tₙ); order counts (KZ ≠ ZK). Number = multiply: Tetraeder (1–4) twice 4·4 = 16; coin and dice 2·6 = 12; coin 3 times 2³ = 8; coin 5 times beginning with KK: 2·2·2 = 8 (fixed throws don't count, free ones do).
+- mehrstufig = several Vorgänge one after the other (draw two balls), drawn as Baumdiagramm, each Stufe its own Äste; one spin = einstufig, no matter how many fields.
+- Ereignis = Teilmenge of Ω (set of all fitting results), odd: A = {1;3;5}. A tritt ein if the result lies in A. «höchstens 3» = {1;2;3}. Augensumme 6 with two Tetraeder: (2;4),(3;3),(4;2) = 3 elements.
+- 3 is an Ergebnis, {3} a set = Ereignis; exactly one result in it = Elementarereignis (as many as results).
+- sicheres Ereignis = Ω (always), unmögliches Ereignis = ∅ (never).
+- n results → 2ⁿ Ereignisse (∅ and Ω included). One result makes exactly half of them happen (4 results: 16, 8 happen).
+- Gegenereignis Ā = everything of Ω not in A; happens exactly when A doesn't; together Ω, nothing in common, never both. «beide Kopf» → «mindestens eine zeigt Zahl».
+- Written: A ∪ Ā = Ω, A ∩ Ā = ∅; |Ω| = n = number of results.

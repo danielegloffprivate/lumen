@@ -11,3 +11,8 @@
 - D3 B12: Terror and execution of the king are taught here (answers the D2 B9 line): order wrong (b), after industrialisation and the USA. Not explained: why the monarchy was abolished 1792, which war, how Robespierre fell. Small-medium. "Bodin", "Hobbes" only as wrong options, never taught.
 - D3 B14: "Laizismus" stands under Remember and as an exam option, never explained in the story. (a) small. "Restauration 1815" only a wrong option in the exam; Wiener Kongress still open.
 - D3: B5 (Monroe, 1823) used Heilige Allianz/Restauration; Napoleon + Wiener Kongress come only here in B15 (b) wrong order confirmed.
+- D4 B16: Regeneration, Julirevolution, Bundesvertrag 1815, Restauration, "Ordnung von 1815" used with one line each; Wiener Kongress itself still not told as a story (b? see later block). Why the July revolution broke out: not said. Medium.
+- D4 B16 exam Q5: "Vormärz" used, never explained (a), small. "Tagsatzung" (Q3 option) also unexplained so far.
+- D4 B17: "Tagsatzung" is explained only in a practice question of sc.7 (closes the B16 line). Why the Aargau abolished the monasteries is not said (a) small. "Napoleonhandel" only a wrong option.
+- D4 B18: which cantons are the 6 Halbkantone is not listed; the exercise card "Basel-Stadt schickt genau eine Person" expects it. Solvable by "one person = half canton". (a) small.
+- D4 B17/B16: a Swiss constitution block (civics of today, B18-B19) comes before WWI etc.; Bundesstaat 1848 -> 1874 revision named only by year, content (Referendum 1874 etc.) not told: check whether a later block does.

@@ -33,3 +33,12 @@
 - (TOOL) Day 3, block 16 exercise "Spiele auf jedem ersten Schlag einen Viertel, dann Achtel": tapping in time impossible, "Show me and move on", 66%. Same as block 3.
 - Day 3, "Who or what is it?" (block 15) solved three times with 1 clue: only one option fits already the first clue ("Meinen richtigen Namen kennt niemand"). Small. "More clues cost nothing" contradiction again (blocks 13, 15).
 - Day 3, block 17 scene 7: "Everything for today is done" pops up in the middle of the story again. Small (as block 12).
+- Day 4, block 19 scene 3: "Kadenz" = solo in the concerto, but in block 10 "Kadenz" = closing formula of chords. Block 19 never says that the word has two meanings, and block 20 uses the first one again. Medium.
+- Day 4, block 20 "Tonika, Dominante und Leitton" repeats a large part of block 10 (T, S, D, I-IV-V-I) and of block 5 (raised 7th in minor); new are only Leitton rules in detail, G7 and Gleitton. Small.
+- Day 4, block 21: six big forms (rondo, variation, Barform, suite, fugue, sonata form) in one story with one scene each; "Welche Form hörst du?" with no sound (as blocks 9, 11, 14). No real piece named as an example. Medium.
+- Day 4, ORDER: Generalbass/Barock (17) -> pop singing (18) -> improvisation in jazz (19) -> chord functions (20) -> forms (21): jumps every time; "Barock", "Klassik" still not placed on a time line. Same as day 3. Medium.
+- Day 4, "Questions that come back": ten rounds of 3-5 questions within 90 minutes (09:14-10:40), all from blocks 1-6, four times two rounds directly after each other. Good memory, but it breaks the story of block 18 apart (three interruptions in 7 scenes). Small.
+- Day 4, word-for-word repetition again in blocks 18-21 ("Artikulation" asked as gap three times in 50 min, "Lick", "Kadenz", "Free Jazz" twice). 227 of 227 right. Same as block 1. Medium.
+- Day 4, gap questions in the exams of blocks 17-20 solved by grammar/form again ("Der Akkord auf der ___ Stufe": Hauptfunktionen / Dominantseptakkord / Dominante / I.). Same as block 1. Medium.
+- Day 4, "Who or what is it?" (block 19) all three solved with 1 clue; "More clues cost nothing" contradiction again. Small.
+- Day 4, positive: this time "Done for today" came as a clear page with "Finish", at the end of a step, not in the middle of a story.

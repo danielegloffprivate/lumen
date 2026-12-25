@@ -7,3 +7,5 @@
 - D3 15-2 scene 4 (small, a): subjonctif imparfait (partît, vînt) shown only as sign of the soutenu register, its forms are not taught.
 - D3 15-2 scene 12 (small, a): "à cause de" as an option, never explained; "en somme" asked before it is taught (found by elimination).
 - D3 01-2 exam Q5 (small, a): Montesquieu's text on slavery not taught, but the question explains itself.
+- D4 10-2 "Guess the number" (small, a): rank of "vouloir" (1133) never given before; guessed 200, no effect on the result (only the follow-up question counts).
+- D4 19-2 scene 1 (small, b): Hugo's verse needs the rule that the mute e drops before a vowel; at that point only "counts before a consonant" and "not at the end" were said, the rule comes in scene 3.

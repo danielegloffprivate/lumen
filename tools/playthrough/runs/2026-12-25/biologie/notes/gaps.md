@@ -16,3 +16,7 @@
 - Day 3, B12 "Biokatalysator" scene 2: option and explanation use ΔG before it is explained (scene 3 does it right after). (b, one scene later) small.
 - Day 3, B12 exercise/exam: distractors Vmax, Hemmstoff, "endergonisch", "exergon", Edukte, Coenzym never explained. (b probably / c chemistry) small, only wrong options.
 - Day 3, B13 exam: distractor "Primer" (PCR), Trypsin/Gallensäure not explained. (b gene technology?) small.
+- Day 3, B14 scene 5: "Turgordruck" asked before it is explained (scene 6). (b, one scene later) small. Scene 5 options/feedback use ATP, mRNA before their blocks (ATP B15). (b) small. Exam distractors Chitin, Murein, Mikrotubuli never explained. (a/b) small.
+- Day 4, B17 ATP-ADP-Zyklus: Glykolyse, Atmungskette, Protonen(gefälle), NADH, Elektronentransport, Calvin-Zyklus used as known, no explanation what NADH or a proton/H+ pump is; Zellatmung block comes later. (b, order: Zellatmung before) medium, questions still answerable from the text.
+- Day 4, B17 scene 8: mol, molare Masse in two sentences (n=m/M). (c: Chemie) small, formula and example given.
+- Day 4, B15/B17: exotherm/endotherm only half explained. (c: Chemie) small.

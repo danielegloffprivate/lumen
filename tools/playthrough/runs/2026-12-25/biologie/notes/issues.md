@@ -17,3 +17,11 @@
 - Day 2, order: after Genetics B7-B9 the plan jumps to Ecology (B10 "Biotop und Biozönose"), no link to what came before. Minor (perhaps meant as interleaving).
 - Day 3, exam overview: each "Next" after answering an open question from the overview goes back to the overview (same as B2 note); via overview one exam took 24 simulated min. My way of working, not normal.
 - Day 3, B13 exam: Q15 (true/false "pH-Optimum von Pepsin liegt bei 1,5 bis 3") gives away the gap of Q4 ("pH 1,5 bis ___"). Also Q4 options are odd ("denaturiert", "aktiven"), the number is the only one that fits. Minor.
+- Day 3, B14: story uses "Photosynthese", B11 "Fotosynthese" - two spellings of the same word that has to be typed. Minor.
+- Day 3, B14 exercise task 2: card "Der Salat ist prall und knackig" -> Vakuole; the story says sap presses AGAINST THE WALL, so Zellwand is a fair answer too. Minor.
+- Day 3, "Do you still know?": "Zellen mit einem echten Zellkern heissen ?" 4x in one story, ATP/Enzym "Übergangszustand" 4x, "PCR 95 °C" 3x: identical wording, too much repetition. Minor.
+- Day 3: story tap positions: "Close/Intro" button is 2 in a scene, so "tap 2" (continue on map) opens the introduction by accident. Tool/own mistake, no harm.
+- Day 4, B15 ATP scene 5: "exotherm, sie braucht also keine Energie von aussen" / summary "exergon/exotherm" as if the same; B12 said energy released = ΔG<0. The two words are mixed up. Also "32,3 kJ/mol (laut Wikipedia)" as a source in the lesson. Medium (exact terms). Figure text shows "H $_2$ O" (perhaps tool).
+- Day 4, B15: "Ein Molekül aus Base, Zucker und Phosphat nennt man ?" 5x in 20 min. (see repetition, minor)
+- Day 4, B17 scene 4: text says "Die ATP-Synthase arbeitet wie eine Turbine", drawing hides the enzyme behind "?" and then asks "Welches Enzym bildet dabei ATP?" - gives itself away. Minor.
+- Day 4, B17 scenes 1-2: "Phosphorylierung ist endotherm" (see B15 exotherm/exergon). Medium with B15.

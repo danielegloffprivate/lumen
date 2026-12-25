@@ -10,5 +10,7 @@ Dir: /tmp/claude-0/s/814436315727/scratchpad/learners/chemie . Helper wrappers a
 Daily routine: play until "Everything for today is done"/"Nothing left today", close with tap 1, write notes, ./p sleep.
 - Better than m/w/c in stories (D3): `./q think 5 / pick <nr>` and `./q think 5 / answer <field nr> <text>`: show result and next question. Range slider: `./p type <nr> <value>`. Explain: ./ex "text", then tap 5 solid / 4 partly / 3 not yet, tap 3 next.
 - Exam reading, Skip numbers: MC 8+o (first question 7+o), true/false 6+o (first 5+o), number field 15+o. After reading ./r, then hand in with ./p tap 2+o.
+- New D4: ./k <nr> = think+pick; ./a <nr> <text> [think] = think+answer; ./vn <number> = number field in review rounds. o=1 (echo 1 > .o) when a Calculator button is on the page: story options start at 4 (else 3), text field at 4 (else 3).
+- Exam reading with ./n: number for Skip = 8+o (first 7+o), true/false 6+o; it stops at true/false, look and go on.
 ## Now
-D3 done (30.12.26), 10 of 76 blocks complete, slept (now 31.12.26 09:00). Next: D4 (31.12.26): ./p look, take what Lumen proposes (tomorrow: "slate covered in dots").
+D4 done (31.12.26), 13 of 76 blocks complete, slept (now 01.01.27 09:00). Next: D5: ./p look, take what Lumen proposes (block exam 08-2 Trends).

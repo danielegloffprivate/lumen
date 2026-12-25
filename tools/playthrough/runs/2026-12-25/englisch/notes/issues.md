@@ -12,7 +12,7 @@ Block ids: number in order played.
 - D1 B2 EXAM: Question 9 ("Mr Stevens ... reports events correctly but judges them wrongly") gives away question 1 (true/false on the same thing). Several distractors plainly silly ("It only decides the length of the chapters"). Exam passes 15/15 without effort; no question makes me analyse an unseen passage. Medium.
 - D1: a leg may end in the middle of a block (after scene 8 of 10). Not bad, place kept.
 - GOOD: "Who or what is it?" clue exercise is fun and really trains inferring.
-- D1 B3 scene 1 UX: "Count the lemmas ... (whole number)" shows a maths keyboard (√, π, ^, calculator) and the placeholder "e.g. 2.5 or 3/4". Confusing, small. Picture numberpad.png
+- D1 B3 scene 1 UX: "Count the lemmas ... (whole number)" shows a maths keyboard (√, π, ^, calculator) and the placeholder "e.g. 2.5 or 3/4". Confusing, small. Picture numberpad.png Again D5 B20 scenes 2 and 9: syllable and word counting with calculator and "e.g. 2.5 or 3/4".
 - D1 B3 CONTENT: "Core vocabulary: know it, use it" teaches ABOUT vocabulary (Laufer 1992, West's GSL 1953, 3000/8000 word families) but almost no English words. A learner needs the words. High for an extended-level exam, if no later block gives word lists.
 - D1 B3 exam Q1 WORDING: "Which approach fits the sources best?" - I never saw any "sources". Leftover from the author. Small.
 - D1 B4 QUESTIONS: gaps ask the easiest half: "Big ?", "Old ?", "Thomas ?", "Joseph ?". I never had to produce title+author+period myself, which is the goal ("Can you give its full address?"). Medium.
@@ -23,12 +23,12 @@ Block ids: number in order played.
 - D1 B5: "Remember" list names Marlowe, Spenser, Dryden, Interregnum - never mentioned in the scenes. Small.
 - D2 B4 "Explain Romanticism in your own words: 2 sentences": the comparison only says "Literary period in England from 1798 to 1837." A date is no explanation, and no scene ever said what Romantic writing is about. Medium. Also no feedback on my English in this free text (self-rating only).
 - GOOD D2: short review round of 5 old questions at the start of the day, with "How sure are you?"; explaining to Pim in own words is the first time I write English.
-- D2 B6 scene 1 BUG again: "the second option is a full statement" - on screen it was the 4th (options shuffled).
+- D2 B6 scene 1 BUG again: "the second option is a full statement" - on screen it was the 4th (options shuffled). Same item again in the review on D5, still wrong (2nd named, was the 4th on screen).
 - D2 GOOD: 'One sentence is wrong' exercise (find + correct) trains exact reading; best preparation so far for true/false reading tasks.
 - D2 B7 CONTENT: university linguistics (transition relevance place; Sacks, Schegloff and Jefferson) in a listening block; I wonder what a Matura candidate needs it for. And: listening block, so far with no audio, only written quotes. High if it stays so.
 - D2 B7 scene 3 BUG again: "The second case is a terminal overlap" - on screen it was the third.
 - D2 B7 end: whole listening block + exam finished without hearing one sound. High: Lumen says "In the Matura listening test you must follow several speakers", but it trains only written quotes. Exam Q11 "Which cue does NOT signal the end of a turn? ... The colour of clothes" is a joke option.
-- D2 B8 scene 2 BUG: raw asterisks on screen: "*They have ? (go) home already.* Write the past participle." (italic marks not turned into italics when a gap is inside). Small. stars.png
+- D2 B8 scene 2 BUG: raw asterisks on screen: "*They have ? (go) home already.* Write the past participle." (italic marks not turned into italics when a gap is inside). Small. stars.png Still there in the review rounds on D5.
 - D2 B8 LEVEL: grammar basics of Sek (children's, doesn't, easier) in a block after 7 theory blocks; for an extended-level exam much too easy, but should stand at the very beginning. Order: grammar basics come after literature periods. Small/medium.
 - D2 B9 scene 14: The Great Gatsby named without its author (the block before taught that author+title belong together), and title "Gatsby's green light" is never explained. Small.
 - D3 B10 ORDER/overlap: "3 works, 3 authors..." repeats much of block 4 (author/title/genre/period); genre/list rules should come before or with block 4. Small.
@@ -46,8 +46,30 @@ Block ids: number in order played.
 - D4 B14 GOOD: six tense/clause scenes are the clearest block so far; but one scene each for all conditionals and the whole passive with 2 practices is thin; no reported speech, no relative clauses although the title says "clause forms". Medium.
 - D4 B14 exercise "Repair the text" (tap weak spots, choose the better form): GOOD, real correcting in a running text; still choice, never typing a whole sentence. Screenshot repair_conditionals.png
 - D4 B14 exam: "Fill the gap" again with impossible options ("I would have ___ angry": Aspect / Conditional sentence / left / been). Same fault as B1/B4. Small.
-- D4 B15 scenes 5 and 7: "Practise it" has no practice at all, only an old question; so heavy rain/strong wind and the collocation types get no practice in the story. Small.
+- D4 B15 scenes 5 and 7: "Practise it" has no practice at all, only an old question; so heavy rain/strong wind and the collocation types get no practice in the story. Small. Also D5 B20 scene 5 (stress mark): no practice of its own.
 - D4 B15 "Remember/Do you still know" repeats the same 5 items up to 4x in 40 min (swap test, connotation slim/skinny, expired). See D1 B1. Medium.
 - D4 B15 GOOD: useful topic, real words at last; but only about 12 collocations and 10 formal twins: far too few words for the vocabulary part of the exam. Medium.
-- D4 daily load: review rounds of 5 old questions come after EVERY step (7 rounds by 11:00, about 30 questions), always one from each of the first 5 blocks in the same order. Good for memory, but tiring. Small.
+- D4 daily load: review rounds of 5 old questions come after nearly every step (10 rounds by 11:00, about 45 questions), mostly one from each of the first 5 blocks in the same order. Good for memory, but tiring. Small.
 - D4 B15 exam: question 2 "Feline is more ___ than cat" and question 3 (true/false) "Feline is more formal than cat": the next question prints the answer (you can go "Back"). 4 of 15 questions are about cat/feline or dad/kid. Medium.
+- D4 B16 scene 2 BUG again (shuffled counting): "The first sentence only describes it" - on screen the first was "The poet probably had little time"; the describing one was third (scene 2 and its repeat). Medium.
+- D4 B16 GOOD: most useful block so far for the interpretation part: claim, refine, quote, brackets. But I never read a real passage and never write a paragraph with a quote myself; only choosing. Serious for exam preparation: the exam asks for a written interpretation.
+- D4 B11 explain round: "Explain Essay in your own words: 2 sentences" - the comparison is only "A non-fiction prose form": five words can't tell me whether my two sentences are good (same as Romanticism, D2). Small.
+- D4 B16 exam distractor: Q7 "They admit that "they were totally free never."" and Q11 "brackets/phrase" as impossible options; again solvable without the block. Small.
+- D4 B16 exercise GOOD: three little decision stories (what do you do next?) show the method well.
+- D4 B17 scene 4: "Guess first. Guessing is fine here. The story answers it next." asks "Which of Joos's styles" before Joos is introduced (scene 5). The practice of scene 4 already tests consultative. Order wrong inside the block. Small/medium.
+- D4 B17 scene 3 ("Complexity") the text never says what complexity is before the question, only "So complexity is not about mistakes"; the definition comes in the explanation. Small.
+- D4 B17 CONTENT: names of linguists (Halliday/Hasan, Joos, Hymes 1966, Chomsky) for a learner who should write formal letters; only one line of a formal email is ever shown. Medium. Overlap with B15 (register, kid/child, dad/father) without a link. Small.
+- D4 end: plan went over its time (3 h 26 instead of 3 h 16) only because I finished the scene; no problem. "Everything for today is done" is shown inside scene 5/6 without a button to stop there. Small.
+- D4 home: "4 mistakes put right" this week (1 the day before), although I made no mistake today (211 of 211). Unclear what is counted. Small.
+- (tool/me) D5 B19 exercise: one wrong tap (task 3, "sum up his first sentence") was a slip of my joined taps, not a wrong answer. Not a fault of the app.
+- D5 B20 CONTENT: a whole pronunciation block (syllables, schwa, rhymes, stress; "An echo chamber returns every sound you make") without one sound: no play button on any scene (picture day5_pron.png). A learner cannot know how schwa, bough or reCORD sound from capitals and symbols. High.
+- D5 B18 scene 2: asks "What comes right after the Point in PEEL?" but PEEL is never spelled out before the question (only "the next step of PEEL", with Explanation and Link described). Solved by elimination. Small/medium.
+- D5 B18 GOOD: thesis, PEEL, concession/refutation: clear and directly useful for the essay; decision stories good. But only 5 scenes, and I never write a thesis or a paragraph myself. High for exam preparation, same as B16.
+- D5 B18/B16/B12: writing is trained only by choosing; the app's only free writing is 2 sentences per day to explain a term, rated by myself. Never corrected. High.
+- D5 B19 OVERLAP: repeats B7 (TRP, 3 rules, continuer, overlap) almost completely, new are only assessment, Yngve, Maynard, Goldberg; no link to B7. 12 blocks later the word "backchannel" is finally introduced, although the explain round asked it on D3. Medium.
+- D5 B19 exercise 1 "What happens next?" step 4: "You go on: And on Friday, sun!" fits the story "Then something goes wrong" just as well as the accepted "Sorry, you were saying...?"; you have to guess. Small.
+- D5 B20 ORDER: basics of pronunciation come as block 20, after university terms on conversation. Small.
+- D5 review round 09:44: question 4 ("the paragraph that previews ... is the introductory paragraph") gives the answer to question 5 ("What kind of paragraph starts like this?" - Introductory). Small.
+- D5 review: two rounds directly after one another (09:37 and 09:41; 09:55 and 09:59), same heading, no word why; 7 rounds in the first hour. Tiring. Small.
+- D5 end screen "160 of 160 answers right" although one exercise task counted as not right at the first go (66 %). Small.
+- D5 GOOD: "Repair the analysis" (author -> narrator) and "Remove what Nora cannot know" are the best practice of point of view so far; repetition of B2 after 3 days came at the right moment.

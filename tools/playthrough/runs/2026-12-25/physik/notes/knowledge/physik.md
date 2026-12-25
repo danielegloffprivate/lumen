@@ -100,3 +100,34 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - More digits of pi don't help; calculating never makes a measurement more exact. r = 17.5 cm +- 0.1: U = (110 +- 1) cm or 1.10 m. d = 24 cm: U = 75 cm.
 - Bracket in data sheets: 5.0314(12) g = (5.0314 +- 0.0012) g; 2.456(7) m = +-0.007: uncertainty in the last digits. GUM = international rules: round the uncertainty to at most 2 significant digits, the value to the same decimal place (7.38462, 0.0523 -> 7.385 +- 0.052). No uncertainty given: rounded to the last digit (4512 = between 4511.5 and 4512.5).
 - Repeat B3: prefixes for multiples have capital letters except da, h, k.
+## B12 Abschätzen wie Fermi
+- Fermi-Problem = question where almost all data are missing at the start. Enrico Fermi estimated the explosive force of the Trinity test with bits of paper before the instruments were read. Estimating is not guessing: step by step, with reasons.
+- Method: 1 split into sub-problems you know more about; 2 write down and justify every assumption (so each can be checked and improved); 3 estimate each; 4 combine; 5 give a rounded result (about 100, not 93.75).
+- Piano tuners in Chicago: demand / supply. 3 million people / 2 per household = 1.5 million households, every 20th has a piano, tuned once a year = 75 000. One tuner 40 weeks*5 days*8 h = 1600 h, 2 h per tuning = 800 a year. 75 000/800 = 94, about 100. Tuning takes twice as long -> twice as many tuners.
+- Works although rough: errors mostly not systematic, once too high, once too low, they often cancel.
+- 1 year = 525 600 min, about half a million. 15 breaths/min in 40 years: about 315 million. Heart 70/min: 36.8 million a year. Toothpaste Chicago 2.7e6*0.8*2*1 g = 4.3 t a day. Share of the day = share of life: 90 min/1440 min = 0.0625, in 40 years 2.5 years; 8 h sleep = 1/3.
+- Bounds (Schranken): smallest plausible values give the lower, largest the upper bound (every 40th: 47, every 10th: 188). For a fraction: upper bound = large numerator, small denominator.
+- Estimate enough: order of magnitude, plausibility, missing data. Exact needed: e.g. dose of a strong medicine.
+- Estimate = check of the exact result: a difference of a factor 10 nearly surely means a calculation mistake (shifted comma): check the way again. Estimate FIRST, else the exact result influences the estimate and it is no independent check. The estimate also shows how exact the calculation must be and which effects count (particle at 90 % of the speed of light: theory of relativity needed, important near the speed of light).
+## B13 Exakt rechnen mit Messwerten (mostly the same as B11)
+- Count: 0.03050 -> 4, 1.30 -> 3, 0.052 -> 2, 0.0007 -> 1. 45 000 ambiguous. 45 km exact to 100 m = 45.0 km; 3000 m pretends to be exact to the metre.
+- 28*pi = 88 (pi exact); 8.5*12.25 = 1.0e2 cm2; density 25.5 g/3.0 cm3 = 8.5 g/cm3; 12.00+1.234 = 13.23; 9.8+0.45 = 10.3; 48.6+5.482 = 54.1.
+- Exact: 2, pi, 1/2 in E = 1/2 m v^2, scale 5:1, counts. Times an exact number: number of significant digits stays: 1.35 m*2 = 2.70 m; 6*2.35 = 14.1 m.
+- Circumference U = 2 pi r = pi d. Wheel: rolls one circumference per turn; turns per second = v/U (d 0.60 m, 18 km/h = 5 m/s: 5/1.885 = 2.65 per s, 159 per min). Bigger wheel, same speed: fewer turns.
+- Ring at distance h round a ball/tank: longer by 2 pi h, radius falls away (5 cm: 0.31 m; 1 m: 6.28 m).
+- Round as late as possible; needed 3 digits -> go on with at least 4 (2.718). Rounding every step piles up rounding errors. Rundungsstelle = last digit still written.
+## B14 Bewegungsarten und ihre Diagrammformen
+- t on the horizontal axis, s, v or a upwards. ALWAYS look at the axis first: horizontal line in s-t = at rest; horizontal line in v-t (not zero) = constant speed.
+- At rest (Ruhe): s-t horizontal, v = 0 and a = 0 (lines on the time axis).
+- Uniform (gleichförmig): v constant on a straight way, a = 0; s-t straight line, steeper = faster, slope = v; v-t horizontal above the axis. Backwards uniform: s-t falls from upper left to lower right, v-t horizontal below the axis, a = 0.
+- Two s-t lines cross: same place at the same time; equally fast only with the same slope.
+- Uniformly accelerated (gleichmässig beschleunigt): a constant, a-t horizontal (above axis if positive), v-t straight line (steeper = bigger a), s-t parabola getting steeper (s ~ t^2). E.g. free fall. With start velocity v0: v-t line starts at v0 on the v axis. Bus starting: v-t curved = not uniform acceleration.
+- Read numbers: s-t: start place s0 at t=0, v = (s2-s1)/(t2-t1) (10 m to 18 m in 4 s: 2 m/s, s = 10+2t; 20 to 8 in 4 s: -3). Subtract the start place. v-t: start velocity at t=0, slope = a (12 to 8 m/s in 8 s: -0.5 m/s2).
+- From rest: s = 1/2 a t^2 + s0. s0 = 4 m, 10 m after 2 s: 6 m = 1/2 a 4 -> a = 3 m/s2. Double time = four times the way (6 m, 24 m).
+- (B14 rest) Way grows with the SQUARE of time from rest: 3x time = 9x way (5 m in 2 s -> 45 m in 6 s). Parabola from 3 m to 35 m in 4 s: 32 = 1/2 a 16, a = 4.
+- s-t parabola getting flatter until horizontal = braking to a stop, v-t falling line ending at 0. s-t curve falling and getting steeper: v negative and becoming faster (backwards).
+- Parallel v-t lines = same acceleration; v0 only shifts the line up; the speed difference stays the same.
+- Negative constant a = horizontal a-t line below the axis. Real car start: a strong first, then weaker: v-t curved, steep first, then flatter = ungleichmässig beschleunigt.
+- Position is not the way covered: 8 m forward, 5 m back: way 13 m, position 3 m from start. The graph of the way covered never falls.
+- a-t line on the time axis: rest OR uniform motion; only sure that v doesn't change.
+- Spickzettel: uniform forward: s-t rising line, v-t horizontal above axis, a-t on the axis. Uniformly accelerated from rest: s-t parabola, v-t rising line through the origin, a-t horizontal above the axis.

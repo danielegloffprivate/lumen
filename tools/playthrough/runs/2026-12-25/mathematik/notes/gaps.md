@@ -11,3 +11,5 @@
 - D3 B55-2 scene 5: "Auch in der Flächenformel lässt sich umstellen. Aus A = ½ab·sin γ …" – formula used as if known, never introduced or explained before. (b, to check) Usable, but not understood. Small-medium.
 - D3 B16-2 "Explain it" asks for the term "Parabel n-ter Ordnung", which I had not noted from the story (appeared at most in passing). (a) small.
 - D3 B65-3 (Komponenten, Ortsvektor) comes BEFORE the block "Vektor, Vektoraddition und Multiplikation mit Skalar" (proposed next). Scene 8 already uses a+b and 3a. (b) small, explained enough there.
+- D4 B96-1: "statistische Einheiten", "Merkmalsträger", "statistische Masse", H_n(a) appear only in the summary at the end, never in a scene. (a) small.
+- D5 B101-1 "Remember" page: A ∪ Ā = Ω, A ∩ Ā = ∅ and |Ω| used without explaining ∪, ∩, | | (scene says it only in words). (a/b, to check) small, readable from the words of scene 9.

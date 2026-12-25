@@ -4,3 +4,4 @@
 - D3, 19-2 Remember list: "Erlebnislyrik", "Sekundenstil", "Novelle" (Biedermeier) stand there but were never explained in the 12 scenes (sc.6 only "jede Sekunde einer Szene"). (b?) maybe taught in the single-epoch blocks later. Small. -> Sekundenstil IS explained next block, 19-1 sc.9 (b).
 - D3, 19-2 timeline task 3: order authors by YEAR OF BIRTH (Borchert, Eichendorff ...). (a) no birth year ever taught; can only be inferred from the epoch, within one epoch it is guessing. Useless for the Matura. Guessed, small.
 - D4, 14-1 explain exercise: asked to explain "Handout"; not in my notes from the 14-1 story (as far as I noted never explained there). (a?) guessed from English, small. Same kind as Lemmatisierung/Lemmastrecke (D2).
+- D4, 24-2 sc.3: "erregendes Moment" and "deus ex machina" in the options before being taught; the first is explained in the feedback right after (b), the second open so far. Guessed by exclusion, small.

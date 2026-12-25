@@ -14,3 +14,7 @@
 - (note) D3, 07-1 gauge "Goldatom": the mass of gold was not taught; a pure guess, costs nothing. fine.
 - D4, 09-1 Remember card: "Edelgase haben acht Valenzelektronen, also vier Paare" - Helium (2, taught in 06-1) is not mentioned as an exception. small.
 - D4: "Elektronenaffinität" has two different definitions: 07-2 explain "Neigung eines Atoms, Elektronen aufzunehmen", 08-3 "Energie, die frei wird, wenn ein neutrales Atom ein Elektron aufnimmt". The learner has to judge himself which counts. small/medium.
+- D4, 08-1 scene 4: "maximale Wertigkeit" of sulfur is 6, while 09-1 (same day) says S makes 2 bonds ("Ein Atom kann so viele Bindungen eingehen, wie es Einzelelektronen hat"). The contradiction is not explained there; 08-2 scene 6 (Dacheffekt) clears it one hour later. small/medium.
+- D4, 08-1 practice (scene 3): "In jeder Periode wiederholen sich ähnliche Eigenschaften" fine. Alkalimetalle asked 4 times word for word in one story. small.
+- D4: again 201 of 201 right; 08-1/08-2/08-3 overlap strongly (Abschirmung, EN trend, neue Schale, IE max. at Edelgas each taught twice or three times). small.
+- D4, 08-3 "Fill the gap" in the exam: options "Elektronenvolt $eV$", "Einheit" for a verb gap ("Innere Elektronen ___ die Kernladung ab"): guessable by grammar, same as D1/D3. small.

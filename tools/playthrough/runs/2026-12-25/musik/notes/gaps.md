@@ -10,3 +10,6 @@
 - Day 3, block 15 scene 1/3: questions ask names not yet told ("Parallelorganum", "Magnus liber organi" next to "Liber Usualis"); solved by the word itself / exclusion; confirmed right after. small.
 - Day 3, block 16 exam Q11: the word "Saitenchöre" was never explained (and "Stimmwirbel"); answerable without. (a) small.
 - Day 3, block 17 scene 8 practice: "Triosonate" named as answer, never explained; solved by the date. (a so far) small. Scene 6: "Basso continuo" next to "Basso ostinato"/"Concertino" before told; guessed from "fortlaufend". small.
+- Day 4, block 19 scene 5: chord symbols "C7", "F7" in the picture before they are explained; the 7th on the dominant (G7) comes only in block 20 scene 4. (b, one block later) small. Same scene: option "Bordun" used 4 scenes before it is explained. small.
+- Day 4, block 19 exercise "Who or what is it?": option "Rezitativ" was never explained. (a so far) small.
+- Day 4, block 21 scene 1: "Welche Form hörst du?" with Rondo/Variation/Fuge before any is explained; the word "Kettenrondo" in the text gives it away. (b, same block) small.

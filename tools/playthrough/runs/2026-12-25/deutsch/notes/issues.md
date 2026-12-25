@@ -42,3 +42,14 @@
 - D4, 20-2 sc.6: feedback "Die erste Frage ist historisch-sozial, die zweite bleibt werkimmanent", but options are shuffled: on my screen the first was the right (psychoanalytic) one. Same bug as D2 14-1 sc.6. Medium.
 - D4, 20-2: the story talks all the time about an autumn poem ("Das Gedicht zeigt Vergänglichkeit"), but the poem is never shown; an immanent interpretation is never done on a real text. Big for the Matura if nothing follows (watch).
 - D4, 20-2 sc.6-8: right answers are always the longest/most sensible; 37/37. Small.
+- D4, 20-1 exam Q8: distractor "Freytag-Schema" never named before on any screen. Small.
+- D4, 24-1 sc.7 practice 2: feedback "Das dritte Beispiel ist Epik", on my screen the Epik sentence ("Ein Erzähler berichtet vom Tod ...") was the first option. Third case of feedback counting shuffled options (see 14-1 sc.6, 20-2 sc.6). Medium.
+- D4, 20-1 exam uses "Freytag-Schema" as distractor, taught only in 24-2, two blocks later (see the line on 20-1 above). Small.
+- D4, 24-2 sc.3: question "Wie heisst der Auslöser ...?" is asked before "erregendes Moment" was ever named; solvable only by excluding "retardierend"; "deus ex machina" also unknown there. Small-medium.
+- D4, 24-2 sc.2+4: number questions "In welchem Akt" again with the maths keypad (see D1, 03-1). Small.
+- D4, plan: day ends in the middle of a story (scene 5 of 9), "Go on" leads straight into scene 6. Small.
+- D5, 10:04-10:13 two and 10:27-10:36 three "Questions that come back" rounds directly after each other (last one with a single question). 26 questions within 35 min, all known. See D3 09:11. Medium.
+- D5, 24-2 sc.8: question "Welche Bauform hat das Stück?" asks "geschlossene Form" before the term was named (only named in the feedback). Guessable. Small.
+- D5, 06-1 sc.8: example "Alle Eltern lieben ihre Kinder. Alle Kinder lieben Schokolade" as Quaternio Terminorum: "Kinder" ("ihre eigenen" / "allgemein") is hardly a word with two meanings; Bank/Bart are much clearer. Confusing, small-medium.
+- D5, 06-1 sc.7: text says "das Landleben erklärt beides" (Störche), the picture right below names the spring as common reason, "ist damit noch offen". Two different explanations on one screen. Small.
+- D5, 06-1 sc.13 practice 2: feedback "Die zweite Antwort begeht denselben Fehler umgekehrt", on my screen that answer («von Kindern stammen die besten Rezepte») was the third. Fourth case of the shuffle bug (14-1, 20-2, 24-1). Medium.

@@ -23,3 +23,15 @@
 - D3 B14 sc.6: "Am 24. März 1804 wird der Code civil verkündet" - doubt about the day (outside knowledge, not used by the learner: usually given as 21 March 1804). Please check against a source. Small-medium.
 - D3 B14 exam: Q2 (Wieland true/false) and Q4 (Wieland zuerst begeistert, später ernüchtert) ask the same fact. Q10 "wurde zum ___ gekrönt" next to options "civil", "absolutistische": gives itself away. Small.
 - D3 B15 cloze "bis zu 25 000 ? zu stellen": typed "Soldaten" -> accepted, solved sentence shows "Mann". Fine, only noted.
+- D4 B16 sc.7 map: "Blau: Siebnerkonkordat, sieben Kantone" but only six blue cantons carry a label (ZH BE LU AG TG SG); the seventh is not named anywhere, nor all Sarnerbund cantons (picture d4-lager). Small.
+- D4 B16 last questions + "Do you still know?": "Gewerbefreiheit" 3x, "Republik" 3x word for word within 40 min (same kind as B1, B10). Medium.
+- D4 B16 sc.2 asks "Wie nennt man seine Richtung in der Schweiz?" before "Radikale" was said in the story (only seen as option in sc.1); "Ultramontane", "Unitarier" only as wrong options. Small.
+- D4 "Questions that come back": after the 5th and last answer "Skip this round" still stands right under "Done"; I hit it by mistake (my slip in the numbers): "Round skipped", no 5-of-5 screen. Skipping makes no sense once all are answered; unclear whether the answers counted. Small.
+- D4 B17 exam: Q10 (1815 Staatenbund, 1848 Bundesstaat) gives away Q11 ("Der Bundesvertrag von 1815 machte die Schweiz zu einem ___", options Dufour/Staatenbund/Regeneration/Bundesvertrag). Q2 option "Napoleonhandel" never taught (only wrong option). Small.
+- D4 B18: "Ständerat" asked 3x, "Armee, Zölle ... Sache des Bundes" 3x, "20 x 2 = 40" 3x and "Kehricht/Polizei/Zölle" 3x word for word within 35 min. Medium (same kind as B1, B16).
+- D4 B18 sc.8: practice says "Das Bundesgericht gibt ihr recht" that a federal law violates the constitution, then must apply it; Remember says it "kann Bundesgesetze nicht auf Verfassungsmässigkeit prüfen". Checking vs. annulling is mixed: may it examine or not? Small-medium.
+- D4 B18 sc.9: deadline for the Volksinitiative is not given (only the 100 days of the Referendum). Small.
+- D4 "Explain in your own words": Gewaltenteilung asked twice the same day (B12 at 11:21, B10 at 12:35). Small.
+- D4 B19 sc.7: the scene and the feedback say "ziviler Ersatzdienst", the gap wants "Zivildienst", a word not shown before (typed it by joining the words: accepted; not tried whether "zivilen Ersatzdienst" is accepted). Small-medium.
+- D4 B19 sc.8 task asks for "Grundschulunterricht" for the gap "Der ? ist ... ein Recht und eine Pflicht": a learner may well write "Schulbesuch" (word of the scene question above); not tried. Small.
+- D5 (own mistake, not Lumen): in the return round 'Kolonien' one wrong tap (London verspricht, nie mehr Zölle zu erheben) came from joining two taps without reading; does not count as a learner error.

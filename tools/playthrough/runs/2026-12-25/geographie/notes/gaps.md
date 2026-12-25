@@ -11,3 +11,9 @@
 - D3 b12 sc3 options "Gutenberg-/Conrad-Diskontinuität" never explained there. small.
 - D4 b14 sc4 question "Wie heisst die Verfestigung zu Sedimentgestein": Diagenese was not in the scene text (only seen as a wrong option in sc3, "Diagenese (Verfestigung)"). (a) small, guessable.
 - D4 b14 sc2/4 options "Metamorphit", "Metamorphose, Gneis" before the metamorphic rocks are taught. (b) very small.
+- D4 b16 sc4 practice 1: option "Dort, wo die Isobaren sehr dicht liegen" before scene 5 explains Isobaren. (b) very small. sc2 option "Corioliskraft" before sc6. very small.
+- D4 b16 exercise: words "Isothermen", "Isohyeten" (wrong options), "Seewind", "Sommermonsun" (in feedback) not explained. (b) or (a), very small.
+- D4 b17 sc9 question "Welche Linie nutzt die FAI?": "Kármán-Linie", "Exobase" not in the scene text, only the 100 km (solvable). small.
+- D4 b17: "Edelgas", "Ozon", "UV-Strahlung" used without explanation (what ozone is). (c) Chemie. small.
+- D5 b18 exam Q5: "mäandrierende Polarfront": word never explained (story says "Schlingen"). (a) very small. sc6-9: "subpolare Tiefdruckrinne" only as wrong option. very small.
+- D5 b18 sc5: "relative Feuchte" used without a definition first (only what makes it sink). (b?) small.

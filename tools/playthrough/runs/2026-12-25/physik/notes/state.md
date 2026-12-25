@@ -1,5 +1,5 @@
 # State
-After D3 (30.12.26). B1-B9 complete. B10 "Grössen, Einheiten und Dimensionen" scene 9 of 14 open (8 done). Next: home screen, big button, go on.
+After D4 (31.12.26). B1-B13 complete (13 of 90). B14 "Bewegungsarten und ihre Diagrammformen" scene 6 of 10 open (first question unanswered). Next: home screen, big button, go on.
 ## How to play (tool)
 - $D = this learner folder. $D/q = my display filter around $D/p (only hides fixed controls such as Close/Intro/Restart/Back/Skip/keypad; answers nothing). Use $D/p look when something is missing.
 - Numbers: blocks without calculator button: options from 3, with calculator button: options from 4. Choice: tap X / tap Check(last option+1) / tap same number again = next. Missing word: type 4 W / tap 5 / tap 5 (3/4/4 without calc). Number: type 4 N / tap 15 / tap 5. Pop open calculator accidentally: "Close calculator".
@@ -15,3 +15,4 @@ Knowledge notes may hold ONLY what the app showed on screen, own words, short bu
 
 - D3, faster: q pick N / q answer N W (check, result, next in one). Exam: choice tap X / tap 9 (question 1: 8), number type 4 N / tap 16 (question 1: 15), true/false tap X / tap 7; three fields next = 18; go straight forward, after Q19 tap 3 = hand in, then tap 3, tap 2. Trainer: q answer 4 N / tap 5; three fields: type 4, 15, 16 / tap 18; at the end tap 7 / tap 3 / tap 2.
 - New block: tap 4 (introduction), tap 2 (symbols and formulas), tap 1 / tap 3 (close, begin). Slope exercise: type 9 N sets the slider, a shot shows the graph. Grid exercise: arrows start at A or at the origin.
+- D4: home/story begin: some blocks have no calculator button, then all numbers are one lower: look before joining taps (tap 1 = close; on the home page "Only 5 minutes today" is 3, never press it). Guess slider: question 2 lines y 388, 3 lines y 414, 4 lines y 440, x = 36+318*share (scale mostly logarithmic). Recall round choice: tap X / tap (last+2 = Sure) / tap (last+1 = Next). Close an opened calculator: "Close calculator".

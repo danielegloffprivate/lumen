@@ -16,4 +16,6 @@
 - D7 B9 (Freud Instanzen) scene 1: "Vielleicht kennst du Freuds Eisberg: bewusst, vorbewusst, unbewusst" is presupposed, never taught before (a, maybe later). small-medium: difference vorbewusst/unbewusst unclear.  -> D8: taught in B10 scene 4 (so b: order wrong).
 - D7 B7 explain: model answer "1657; erste systematisch aufgebaute Didaktik der Neuzeit" had not been in my notes of the story (a or only in the glossary). small.
 - D9 B12 scene 1: "Du weisst: Zuerst kommen die Basisangaben" and scene 2 "Du erinnerst dich: Das Glaubensbekenntnis des savoyischen Vikars steht im vierten Buch": neither the five books of "Émile" nor the Vikar were taught before (a; maybe b). small, the screen gives the answer itself.
-- D9 B12: "Wahlwerk" used as a known word, never explained (that you choose a work for the exam). (a) small.
+- D9 B12: "Wahlwerk" used as a known word, never explained (that you choose a work for the exam). (a) small. -> D10 B13 scene 8 ("dein eigenes Wahlwerk") shows the meaning, no real definition.
+- D11 B14: judging the ideas/arguments of a pedagogical work (instead of a novel's characters and suspense) is never taught. (a) medium: probably wanted when one has to justify a judgement on the own Wahlwerk.
+- D13 B15: "methodologischer / radikaler Behaviorismus" (answer option, summary) never explained as a pair; Transpersonale, Positive Psychologie, Gestalttherapie never explained. (a) small.

@@ -108,3 +108,48 @@
 - Sedimentgestein: Verwitterung -> Transport (Fluss, Wind, Eis, Brandung) -> Ablagerung -> Diagenese (Druck neuer Schichten presst zusammen, verkittet). Sand -> Sandstein. Marin = aus dem Meer, terrestrisch = Festland (Dünen, Seen).
 - Merkmale der Sedimentgesteine: Schichtung + Fossilien (nicht in Magmatiten).
 - Arten: klastisch (griech. zerbrochen, Bruchstücke: Sandstein); chemisch (aus Wasser ausgefallen beim Verdunsten: Steinsalz, Gips, Kalisalz); organogen = biogen (von Lebewesen: Muschelkalk, Kreide, Korallenkalk, Kohle aus Pflanzen, Erdöl aus Kleinstlebewesen).
+- 14 Prüfung/Übung: Gips = chemisch (nicht organogen). Sedimentgestein entsteht aus Verwitterungsprodukten ALLER Gesteine. Diagenese presst Wasser aus den Lücken zwischen den Körnern.
+## 15 Metamorphite und Gesteinskreislauf
+- Metamorphit (Umwandlungsgestein): Druck + Hitze in der Tiefe, bleibt immer FEST; Minerale wachsen neu, Gefüge ändert sich. Schmilzt es ganz -> Magma -> Magmatit. Tiefe: pro km rund 30 °C wärmer (10 km 300 °C, 20 km 600 °C).
+- Auslöser: Gebirgsbildung in der Tiefe oder Kontakt mit aufsteigendem Magma (heizt nur nahe Umgebung -> schmaler Streifen). Aus Sedimentgesteinen, Magmatiten, auch Metamorphiten.
+- Kalkstein -> Marmor (kristallin, glänzt); Granit -> Gneis; Tonschiefer -> Glimmerschiefer.
+- Erkennen: Bänderung oder Glanz von Glimmer. Druck richtet Minerale quer zur Druckrichtung in Lagen aus (Granit: ungeordnet; Gneis: Lagen).
+- Metamorphosegrad: niedrig Phyllit (feiner, seidig glänzender Schiefer), mittel Gneis, hoch Granulit (sehr grosse Hitze tief in der Kruste).
+- Subduktionszone = Verschluckungszone: eine Platte taucht unter eine andere, Gestein schmilzt auf (Anatexis) -> Magma, Kreis geschlossen.
+- Kreislauf: Magma -> Magmatit -> (Hebung, Verwitterung, Transport, Ablagerung, Diagenese) Sedimentgestein -> (Druck, Hitze) Metamorphit -> (Anatexis) Magma. ~200 Mio. Jahre pro Umlauf (4,6 Mrd. J. Erde -> rechnerisch 23), kein fester Fahrplan, Stationen werden übersprungen (Metamorphit -> Verwitterung -> Sediment).
+- Exogen (aussen, Oberfläche): Verwitterung, Abtragung, Sedimentation; Antrieb Sonne, Wasser, Schwerkraft. Endogen (innen): Metamorphose, Anatexis, Kristallisation, Hebung, Senkung; Energie aus dem Erdinneren.
+- Zirkon sehr hart, verwittert kaum -> kann älter sein als sein Sandstein. Korn im Sandstein ist mindestens so alt wie das Gestein.
+- 15 Übung/Prüfung: 3 Gesteinsarten im Kreislauf. Kein Gestein ist "fertig": an der Oberfläche greift Verwitterung an. Subduktionszonen bringen Gestein in die Tiefe.
+## 16 Luftdruck, Hoch/Tief, Wind, Corioliskraft
+- Luftdruck = Gewicht der Luftsäule über einem Ort; Meereshöhe im Mittel 1013,25 hPa (Hektopascal), ~10 t Luft pro m² (im Körper gleicher Druck). Barometer = Messgerät.
+- Sinkt mit der Höhe (weniger Luft darüber): am Boden ~1 hPa pro 8 m (Höhenunterschied : 8 = hPa; hPa x 8 = m); auf ~5400 m nur noch halb (507). Unten steil, oben flacher.
+- Tief: warmer Boden -> Luft warm, dehnt sich aus, steigt auf, fliesst oben weg -> am Boden tieferer Druck (Hitzetief, Spanien im Sommer). Druck fällt auf gleicher Höhe -> Tief nähert sich, Wetter kann umschlagen.
+- Hoch: kalte, schwere Luft sinkt ab -> hoher Druck am Boden (polare Hochdruckkappe); sinkende Luft erwärmt sich, Wolken lösen sich auf (warme Luft nimmt mehr Wasserdampf auf) -> klar, in der Mitte windschwach.
+- Wind = Ausgleichsströmung vom Hoch zum Tief; stärker, je grösser der Druckunterschied pro Strecke. Isobaren = Linien gleichen Luftdrucks: dicht = starker Wind, weit = schwach. Nortada: kräftiger Nordwind an Portugals Küste (kühler Atlantik -> Hitzetief).
+- Corioliskraft = Ablenkung durch die Erddrehung: Nord nach rechts, Süd nach links; am Äquator null, zu den Polen stärker. Passat: subtropisches Hoch (~30°) -> Tief am Äquator; Nordhalbkugel NO-Passat, Süd SO-Passat.
+- 16 Westwinde (Mittelbreiten): Luft strömt vom subtropischen Hoch polwärts, abgelenkt (N rechts, S links) nach Osten -> Wind aus Westen, auf beiden Halbkugeln. Wind heisst nach der Richtung, aus der er KOMMT (Nordostwind weht nach SW).
+- 16 Wirbel Nordhalbkugel: Tief gegen den Uhrzeigersinn, Luft hinein; Hoch im Uhrzeigersinn, Luft heraus. Süd umgekehrt. Am Äquator keine Ablenkung -> keine ausgeprägten Wirbel, keine Wirbelstürme. Badewanne: Coriolis viel zu schwach (nur über grosse Strecken), Beckenform + Vorbewegung entscheiden.
+- 04 Wdh.: Wärmestrahlung der Erde = Eigenstrahlung (Thermalkamera passiv). Radar aktiv.
+- 16 Übung: Hitzetief-Wind weht vom kühleren Meer zum Land; so entsteht im Kleinen der Seewind, im Grossen der Sommermonsun. "bar" steckt in Isobaren und Barometer (Merkhilfe).
+## 17 Stockwerke der Atmosphäre
+- Trockene Luft: Stickstoff 78,08 %, Sauerstoff 20,95 %, Argon 0,93 %, CO₂ ~0,04 % (Spurengas, 400 von 1 Mio. Teilchen), Neon 0,002 %. Dazu Wasserdampf fast 0–4 % je nach Ort. Masse der Lufthülle 5,15·10^18 kg, knapp ein Millionstel der Erdmasse.
+- Von unten: Troposphäre, Stratosphäre, Mesosphäre, Thermosphäre, Exosphäre.
+- Troposphäre: Wetter, Wolken, fast aller Wasserdampf, 80–90 % der Luftmasse (Gewicht presst die Luft unten zusammen). Temperatur sinkt im Mittel 6,5 °C pro 1000 m (Boden wird von der Sonne erwärmt und wärmt die Luft von unten). Beispiel 18 °C auf 400 m -> 2400 m: 5 °C.
+- Tropopause = Obergrenze: bis -80 °C; Tropen rund 17 km (warme Luft dehnt sich aus), Pole 7–8 km; dort hört die Abkühlung auf. Matterhorn 4,5 km, Everest 8,8 km, Flugzeuge 10–12 km.
+- 17 An jeder "Pause" (Grenze) kehrt sich der Temperaturverlauf um: Tropo kälter, Strato wärmer, Meso kälter, Thermo wärmer.
+- 17 Stratosphäre: bis ~50 km, von -80 auf ~0 °C (Stratopause); Ozon wandelt UV-Strahlung in Wärme um; Ozonschicht = meistes Ozon, ~20–45 km. Ohne Ozon: kälter + mehr UV.
+- 17 Mesosphäre: bis ~80–85 km, kälteste, bis -100 °C; Sternschnuppen (Staubteilchen/Meteore verglühen); Obergrenze Mesopause. Thermosphäre: bis ~500 km, über 1700 °C, aber so dünne Luft, dass kaum Wärme übertragen wird; ISS ~400 km. Exosphäre: ab ~500 km, äusserste, Gasteilchen entweichen ins All, keine scharfe Grenze.
+- 17 Grenze zum Weltraum: FAI (Weltluftsportverband) Kármán-Linie ~100 km; NASA ~80 km (Mesopause).
+- 10 (Wdh. Tag 4): Ekliptik = Ebene der Erdbahn um die Sonne. Sonnenwende heisst auch Solstitium. (Ekliptik hatte ich vergessen)
+## 18 Planetarische Zirkulation: drei Zellen
+- Antrieb: Sonne erwärmt den Äquator viel stärker als die Pole. Luft steigt auf = tiefer Druck am Boden; Luft sinkt ab = hoher Druck.
+- ITC = Innertropische Konvergenzzone: Tiefdruckrinne am Äquator, Passate strömen zusammen, Luft steigt, kühlt ab, Gewitterwolken (täglich nachmittags); windarm = Kalmengürtel (Segelschiffe blieben liegen).
+- ITC wandert mit dem Sonnenstand: Atlantik/Pazifik Nordsommer ~13° N, Nordwinter ~3° N (10° x 111 = 1110 km); Indischer Ozean im Nordwinter bis ~10° S. Liegt sie nördlich, überquert der Südost-Passat den Äquator, wird nun nach rechts abgelenkt -> feuchter Südwestwind (Westafrika Juli).
+- Hadley-Zelle (Äquator–30°): sehr stabil. Am Boden Passat (Nord: Nordost; Süd: Südost), das ganze Jahr. In der Höhe Antipassat polwärts zurück, entgegengesetzt (Nord aus SW, Süd aus NW).
+- Um 30°: Luft sinkt ab (oben Tropopause, Erdkugel wird schmaler -> Luft läuft zusammen), erwärmt sich, relative Feuchte sinkt (warme Luft könnte mehr Wasserdampf aufnehmen, Menge bleibt) -> Wolken weg, klar, trocken, windarm: subtropischer Hochdruckgürtel = Rossbreiten, viele Wüsten.
+- Ferrel-Zelle (30–60°): Westwinde, wechselhaftes Wetter, instabilste Zelle. Südhalbkugel stärker, weil kaum Land bremst: Roaring Forties um 40° S.
+- Polarfront bei 60–70°: milde Westwinde treffen eisige Luft; kalte Luft schwerer, bleibt unten, milde gleitet auf, kühlt ab, Wolken, Regen; Tiefs entstehen (Zyklogenese), ziehen nach Osten. Front schlägt Schlingen = Rossby-Wellen. Dort Tiefdruckrinne (subpolar).
+- Polarzelle (60–90°): kalte Luft sinkt, stabile polare Hochdruckkappe, polare Ostwinde. Absinken/Hoch bei 30° und 90°; Aufsteigen/Tief bei 0° und 60°.
+- Drei Zellen wegen der Erddrehung; langsame Drehung (Venus) -> eine grosse Hadley-Walze fast bis zum Pol.
+- Jetstream = Starkwindband hoch über der Polarfront. Arktis erwärmt sich schneller -> Temperaturunterschied kleiner -> Jetstream schwächer, schlingert mehr -> Kaltluft weiter nach Süden, mehr Extremwetter.
+- 18 Prüfung: Polarfront "mäandriert" (= schlingert) .

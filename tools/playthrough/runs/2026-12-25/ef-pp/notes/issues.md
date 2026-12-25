@@ -49,3 +49,36 @@
 - D9 B11 ordering exercise: a card already placed shows its rank ("5. Schritt", "6. Verhalten", "3. Vergleich", year), so the last cards are given away by the missing number. Small-medium.
 - D9 B11 exam: Q9 gap "Bei der ___ Konditionierung": only "operanten" is an adjective; Q12 "sind ___": only "wiederholbar" fits. Small (pattern).
 - D9 B12 scene 3 to 4: "Everything for today is done" appears only as a line in the feedback; the button still leads straight into the next scene. Easy to miss. Small.
+- D10 B12: the same three questions (Schreiner, Buch 5, Textsorte) at the start (09:00-09:03) and again as "Last questions" (09:20-09:23), word for word. Medium (pattern).
+- D10 B13 (Werk vorstellen) scene 1 to 5 repeats B12 (Basisangaben, five books of "Émile") and B6/B7 (Menschenbild/Ziel/Mittel, Gesellschaft verdirbt). Question "Verdorben wird er erst durch die ?" now in B7 and B13 almost identical. Small-medium.
+- D10 B13: "Wahlwerk" is only trained on "Émile"; the learner never gets another work to read or present, though the block tells you to do it with your own. No own text or list of works. Medium.
+- D10: day ends ("Everything for today is done") in the middle of the story, just before the 5 "Last questions". Small.
+- Good D10: sentence building with leftover tiles accepts a second right order; sort "nur aufgezählt / gedeutet" and the three levels are very useful.
+- D10/11 B13: I left at "Last questions 1 of 5" when the day was over; next morning Lumen offers the exercise at once, the five questions are skipped without a word. Small.
+- D11 warm-up (09:10-09:45): 5+5+5+5+4 = 24 review questions in one morning before the open block exam of B13, all right, many the 5th-8th time (Lernpsychologie, Verhalten, Watson 1913, Bub räumt nicht auf). First new content after 49 min. Pattern D5/D8, now worse. Medium.
+- D11 warm-up Q1-2: the scene text with the answer stands above the question ("vom Unbewussten gesteuert" / "Wo sucht diese Brille die Ursachen?"). As D3. Small.
+- D11 B1 repetition: "ethisch unhaltbar" is said about Watson only now, 10 days after the story (compare D1). Also: "The corrected text" shows the wrong sentence and the new one one after the other (in words; may be struck through in the picture). Small.
+- D11 B7 repetition: "Polarisation der Aufmerksamkeit" explained only here, after it was an exam option on D5. Small.
+- D11 B13 exam: Q4 options "Wahlwerk / Menschenbild / fünf / Fundstelle" for "Wie ein Werk den Menschen sieht, nennt man ___" (pattern: gap solvable by grammar/sense). Small.
+- D11 B14 (Urteil zum Wahlwerk): all criteria (Figuren, Spannung, Dialog, Krimi) fit a novel, not a pedagogical work; how to judge ideas of a Wahlwerk like "Émile" (is the Menschenbild convincing, is it outdated?) is never shown, though the title says "Wahlwerk". Medium-large.
+- D11 B14 scene 5: "Einleitung: Verlag" only in the final "Remember"; scene 6 says Verlagsangabe does not belong into the Schluss, never where it does. Small.
+- D11 B14: "Ein Text fasst ein Buch nur zusammen ..." and the other questions 2x word for word within 5-15 min, last 5 questions all repeats of scenes 3-5. Pattern. Small-medium.
+- Good D11: timeline of B8 (cards into an order) is a fine test of the dates; the "upgrade the text" of B13 trains real sentences for a Werkvorstellung.
+- D12 B14 exam: Q5 and Q6 ask the same thing (what a Rezension does / does not) one after the other, Q5 answers Q6. Small.
+- D12: again 15 review questions (09:08-09:31) plus 5 more straight after the exam. Pattern. Medium.
+- D12 B15 (Behav. vs. Human.) scene 1 "Guess first": the picture + text already say everything, fine, but the word Behaviorismus was taught in B10/B11, so no guess. Small.
+- D12 B15: "Ein Behaviorist fragt nicht nach dem Inneren ... das ?" (Verhalten) 3x word for word in 11 min (scenes 1, 2, 4). Pattern. Small-medium.
+- D12 B15 story is broken off after scene 2 of 14 for 2 review questions, then goes on. As B8/B11. Small.
+- D12 B15 scene 10: "Reinhard Tausch" and "Wissenschaftsfeindlichkeit" only in the feedback to a multiple choice. Small.
+- D13 B15: story broken off again, after scene 12 of 14, for 5 review questions. On re-entry 3 more repeats of yesterday. "Verhalten"/"dreimal auf" now asked 4x each in 24 h. Medium (pattern).
+- D13 B15 scenes 12/13 (Chomsky, Kognitive Wende, Black Box) repeat B11 almost word for word; useful as revision, but nothing new. Small.
+- D13 B15 scene 14: "Transpersonale Psychologie", "Positive Psychologie", "Gestalttherapie" named, never explained; the question about Gestalttherapie can only be answered by re-reading the sentence above. Small-medium.
+- D13 B15 end: "selection by consequences" only in the summary, in English. Small.
+- D13 B15 exercise 1: "Frau Meier führt ein: Wer ruhig arbeitet, bekommt einen Punkt": in the story the points belong to Herr Keller, Frau Meier is the humanistic teacher. In the B9 repetition the same day "Herr Keller" is an angry employee. Names mixed up, confusing right before the exam. Medium.
+- D13 B15 exercise 1 end: "Über Lucas Gefühle sagt der Behaviorist dabei nichts" fits Watson, but scene 3 taught that Skinner does study feelings as "verdecktes Verhalten". Small.
+- D13 B9 repetition task 3: "Zoe malt, weil es ihr Lust macht": wrong options in the chains are often silly ("Sie füllt einen Rechentest aus", "Du wartest auf Futter"), easy to solve without knowing the model. Small-medium.
+- D13 B4 review: feedback "Nur der erste Satz liefert eine echte Begründung", right one stood 3rd. Known bug again.
+- D13 five repetition exercises in a row on one day, exam of B15 postponed to the next day although only about 10 min were missing. Small.
+- Good D13: chains ("What happens next?") show Freud, Pawlow and Rogers as a process, clues game short and fun.
+- D14 B15 exam: Q3 (gap "formen die ___ das Verhalten") is answered word for word by Q5 ("... formen Konsequenzen das Verhalten", true/false). Q10 options "verwirklichende / Behaviorismus / Introspektion / Konsequenzen" solvable by grammar. Q4-Q12 mostly one plausible option. All 15 block exams passed with 100% (diary). Small-medium (pattern).
+- D14 B15 exam Q9: "Welche ist quellengestützt?": the learner never sees any source. Small.

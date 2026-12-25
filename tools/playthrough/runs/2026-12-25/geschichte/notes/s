@@ -1,0 +1,3 @@
+#!/bin/bash
+# taps only: s <answer number> <number of Sure> = choose, say how sure, go on to next question
+"$(dirname "$0")/q" tap $1 / tap $2 / go

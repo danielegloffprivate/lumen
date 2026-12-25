@@ -5,3 +5,7 @@
 - D3 B8 explain round: "Explain Subject-auxiliary inversion" - term never explained in the scenes (a), only as a wrong option in the exam and "Questions invert subject and special verb" in the summary list. Guessed the meaning. Small/medium.
 - D3 B7 explain round: "Explain turn-constructional unit (TCU) in your own words" - never mentioned in any scene or exam (a). Blocked, guessed from the words. Answer "A unit that a speaker's turn is built from" explains nothing. Also useless for a Matura candidate. Medium.
 - D3 B7 explain round: "Explain backchannel" - only ever a wrong option in the exam (a); the scenes call it "continuer". Guessed. Medium: the explain round asks glossary terms the story never used.
+- D4 B17 scene 4: "Which of Joos's styles fits best?" before any of the styles was explained (b: next scene). Guessed from the word consultative. Small, the screen allows guessing.
+- D4 B14: title "clause forms", but reported speech, relative clauses, participle clauses not taught up to now (check later blocks). Not yet asked. Mixed conditionals only as a wrong option.
+- D5 B18 scene 2: letters of PEEL not explained before the question about them (b: in the explanation right after). Small, solved by elimination.
+- D5 B20: words incite, bough, cough, dough, plough: meaning or sound not taught except "incite = stir up"; "secondary stress" shown but not practised. Small.

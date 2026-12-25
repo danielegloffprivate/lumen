@@ -5,5 +5,8 @@
 - Shortcuts: ./q pick N / ./q answer 3 word (N = option number, next question follows by itself). Catch the error: tap the wrong sentence, tap the correction, tap 2.
 - Exam quickly: read ahead with `./q tap 8` several times (skip; 4 options), true/false: answer with tap 3|4 / tap 6; then walk back: tap answer / tap 7 (Back; in true/false tap 5), at the end tap 2 (overview) / tap 2 (Hand in) / tap 2. In Q1 there is no Back, so next = 7 and not 8. Check choices with `./p ... | grep -E '^Question|chosen'`.
 - Build: to clear, take tiles back from the LAST to the first (otherwise gaps stay). Explain: type 2 "..." / tap 4, then tap 5 (Solid) / tap 3.
-- Finished: D1 10-1,10-2,22-1,11-4,11-1; D2 11-2,11-3,01-3,15-1; D3 01-1,15-2,01-2. 12 of 38 blocks, all exams 100 %.
-- Now: day 3 complete and slept. Day 4: open Mega Story, goes on with the exercise and exam of 18-1 (Composer ton programme).
+- Better exam way (D4): press the exam button, then `./xr` (reads all questions ahead, answers nothing), decide, then `./xa <option of LAST question> ... <option of question 1>` (last first), then `./q tap 2 / tap 2`. Never open the overview before.
+- Quick review (5 questions): `./r <option> <number of options>` or `./r w "word"`, at the end `./q tap 2` (once). Number questions there: ./q type 2 n / tap 13, then tap 3.
+- Guess-the-number slider: `./p type 3 <pos>`, position = 160*ln(value)/ln(max), then tap 5. After a Mega Story exercise one `./q tap 2` = continue.
+- Finished: D1 10-1,10-2,22-1,11-4,11-1; D2 11-2,11-3,01-3,15-1; D3 01-1,15-2,01-2; D4 18-1,19-1,19-2,02-1. 16 of 38 blocks, all exams 100 %.
+- Now: day 4 complete and slept. Day 5: `./q look`, open Mega Story, next block (listening / market square by the preview).
