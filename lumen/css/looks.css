@@ -1,0 +1,158 @@
+/* The six other looks: their colours and fonts. Always loaded and small; everything else is in looks/<id>/look.css.
+   They set the names that css/app.css, part 1, sets for Night map. tests/looks.test.mjs checks that none is missing and
+   that text has a contrast of 4.5:1, signs and the edges of fields 3:1.
+
+   Three grounds: the page (no class), .on-head (a coloured header) and .on-lit (paper that stands out). Put one of the
+   classes on an element, and everything inside gets colours that are readable there.
+
+   --draw-a, -b and -c stay a yellow, a blue and a red in every look: hundreds of lessons and exercises say "die gelbe
+   Linie". On light paper the yellow has to be a dark one. */
+
+.on-head, html[data-look="timetable"] :is(.topbar, .exam-ask), html[data-look="timetable"] body[data-view="home"] #app, html[data-look="trail"] #sidebar, html[data-look="trail"] .story-question, html[data-look="connection"] :is(.topbar, .side-head, .topbar + .exam-line:not(:empty), .mega-stage > h1:first-child), .on-lit, html[data-look="timetable"] .topbar .more-menu, html[data-look="timetable"] #app dialog, html[data-look="connection"] .topbar .more-menu {
+  --line: rgb(var(--tint) / .16); --line-2: rgb(var(--tint) / .32); --field: var(--bg-2); --faint: var(--muted);
+  --accent-soft: rgb(var(--tint) / .14); --accent-line: rgb(var(--tint) / .4);
+  color: var(--text); background: var(--bg);
+}
+
+.on-head, html[data-look="timetable"] :is(.topbar, .exam-ask), html[data-look="timetable"] body[data-view="home"] #app, html[data-look="trail"] #sidebar, html[data-look="trail"] .story-question, html[data-look="connection"] :is(.topbar, .side-head, .topbar + .exam-line:not(:empty), .mega-stage > h1:first-child) {
+  --bg: var(--head); --bg-2: var(--head-bg-2); --card: var(--head-card); --card-2: var(--head-card-2); --text: var(--head-text); --muted: var(--head-muted); --edge: var(--head-edge);
+  --tint: var(--head-tint); --accent: var(--head-accent); --accent-ink: var(--head-accent-ink); --accent-sign: var(--head-sign); --good: var(--head-good); --bad: var(--head-bad); --bad-light: var(--head-bad); --warn: var(--head-warn);
+}
+
+.on-lit, html[data-look="timetable"] .topbar .more-menu, html[data-look="timetable"] #app dialog, html[data-look="connection"] .topbar .more-menu {
+  --bg: var(--lit); --bg-2: var(--lit-bg-2); --card: var(--lit-card); --card-2: var(--lit-card-2); --text: var(--lit-text); --muted: var(--lit-muted); --edge: var(--lit-edge);
+  --tint: var(--lit-tint); --accent: var(--lit-accent); --accent-ink: var(--lit-accent-ink); --accent-sign: var(--lit-sign); --good: var(--lit-good); --bad: var(--lit-bad); --bad-light: var(--lit-bad); --warn: var(--lit-warn);
+}
+
+/* What light grounds need: a tile can't get brighter when it is pressed, and the phone's clock is always white. */
+:root:where([data-look]:not([data-look="night"])) {
+  --line: rgb(var(--tint) / .14); --line-2: rgb(var(--tint) / .3); --field: var(--card);
+  --accent: oklch(var(--accent-lch)); --good: oklch(var(--good-lch)); --bad: oklch(var(--bad-lch)); --faint: var(--muted);
+  --accent-soft: oklch(var(--accent-lch) / .16); --accent-line: oklch(var(--accent-lch) / .5);
+  --good-soft: oklch(var(--good-lch) / .1); --bad-soft: oklch(var(--bad-lch) / .1);
+  --press: .95; --press-fill: .9; --press-key: .94; --hover-fill: .96; --shine: var(--tint); --dot-edge: rgb(var(--tint) / .5);
+  --strip: linear-gradient(var(--bar), var(--bar)); --strip-h: var(--safe-t);
+}
+:root:where([data-look]:not([data-look="night"])) :is(h2, h3, .as-h2):where(:not(.section-title, .group)) { font-family: var(--font-head); }
+:root:where([data-look]:not([data-look="night"])) :is(.seg:not(.glides) button.on, .seg-thumb) { background: var(--card); }
+:root:where([data-look]:not([data-look="night"])) body::before { z-index: 41; } /* the clock stays readable above a light sidebar, too */
+
+/* Daylight: pale air, white tiles, a coral sun. Header: the sky. */
+html[data-look="daylight"] {
+  color-scheme: light; --bar: #24568f;
+  --bg: #f2f8fe; --bg-2: #dfecf9; --card: #ffffff; --card-2: #eaf3fd; --float: #ffffff; --menu: #ffffff; --edge: #6b87ab;
+  --text: #0b2a52; --muted: #456285; --tint: 11 42 82; --shade: 11 42 82; --contour: #6b87ab;
+  --accent-lch: 0.7275 0.1732 38.96; --accent-ink: #0b2a52; --accent-tint: 11 42 82; --accent-sign: #ad3e0e;
+  --good-lch: 0.4676 0.1021 159.35; --good-hex: #0e6b45; --bad-lch: 0.4948 0.1782 16.69; --bad-light: #b01f3c;
+  --warn: #835000; --warn-soft: #8350001a;
+  --draw-a: #966c00; --draw-b: #2468b8; --draw-c: #c4203a; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff;
+  --head: #c5ddf6; --head-bg-2: #b4d1f0; --head-card: #ffffff; --head-card-2: #eaf3fd; --head-text: #0b2a52; --head-muted: #2c4a72; --head-edge: #4f719b; --head-tint: 11 42 82;
+  --head-accent: #ff7a4d; --head-accent-ink: #0b2a52; --head-sign: #8f310a; --head-good: #0a5a39; --head-bad: #97152f; --head-warn: #6b4100;
+  --lit: #ffffff; --lit-bg-2: #e3effb; --lit-card: #f2f8fe; --lit-card-2: #eaf3fd; --lit-text: #0b2a52; --lit-muted: #456285; --lit-edge: #6b87ab; --lit-tint: 11 42 82;
+  --lit-accent: #ff7a4d; --lit-accent-ink: #0b2a52; --lit-sign: #ad3e0e; --lit-good: #0e6b45; --lit-bad: #b01f3c; --lit-warn: #835000;
+  --font-ui: "Red Hat Text", "Red Hat Text Fallback", system-ui, sans-serif;
+  --font-head: "Red Hat Display", "Red Hat Display Fallback", system-ui, sans-serif;
+  --font-read: "Red Hat Text", "Red Hat Text Fallback", system-ui, sans-serif;
+  --lift: 0 2px 4px rgb(38 92 156 / 0.08), 0 10px 24px rgb(38 92 156 / 0.16); --lift-s: 0 1px 2px rgb(38 92 156 / 0.16), 0 3px 8px rgb(38 92 156 / 0.12); --down: 0 1px 2px rgb(38 92 156 / .24);
+}
+
+/* Prism: pure white, black, one strong blue. Header: the blue. */
+html[data-look="prism"] {
+  color-scheme: light; --bar: #000000;
+  --bg: #ffffff; --bg-2: #eef0f6; --card: #ffffff; --card-2: #eef0f6; --float: #ffffff; --menu: #ffffff; --edge: #7a7e8e;
+  --text: #000000; --muted: #4a4d5c; --tint: 0 0 0; --shade: 0 0 40; --contour: #7a7e8e;
+  --accent-lch: 0.5036 0.2785 265.01; --accent-ink: #ffffff; --accent-tint: 255 255 255; --accent-sign: #1440ff;
+  --good-lch: 0.4868 0.1265 152.58; --good-hex: #00733a; --bad-lch: 0.5304 0.2074 22.32; --bad-light: #c8102e;
+  --warn: #855000; --warn-soft: #8550001a;
+  --draw-a: #966c00; --draw-b: #1440ff; --draw-c: #c8102e; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff;
+  --head: #1440ff; --head-bg-2: #0d31cf; --head-card: #2a4ff2; --head-card-2: #0d31cf; --head-text: #ffffff; --head-muted: #e6ebff; --head-edge: #b9c6ff; --head-tint: 255 255 255;
+  --head-accent: #ffffff; --head-accent-ink: #000000; --head-sign: #ffffff; --head-good: #c3f7d3; --head-bad: #ffdade; --head-warn: #ffe9a8;
+  --lit: #ffffff; --lit-bg-2: #eef0f6; --lit-card: #ffffff; --lit-card-2: #eef0f6; --lit-text: #000000; --lit-muted: #4a4d5c; --lit-edge: #7a7e8e; --lit-tint: 0 0 0;
+  --lit-accent: #1440ff; --lit-accent-ink: #ffffff; --lit-sign: #1440ff; --lit-good: #00733a; --lit-bad: #c8102e; --lit-warn: #855000;
+  --font-ui: "Archivo", "Archivo Fallback", system-ui, sans-serif;
+  --font-head: "Archivo", "Archivo Fallback", system-ui, sans-serif;
+  --font-read: "Archivo", "Archivo Fallback", system-ui, sans-serif;
+  --lift: 0 2px 4px rgb(24 36 96 / 0.08), 0 10px 24px rgb(24 36 96 / 0.16); --lift-s: 0 1px 2px rgb(24 36 96 / 0.16), 0 3px 8px rgb(24 36 96 / 0.12); --down: 0 1px 2px rgb(24 36 96 / .24);
+  --marker: #000000; --marker-ink: #ffffff; --marker-ok: var(--good); --marker-ok-ink: #ffffff; /* some subjects are red */
+  --strand-ink: #000000;
+}
+
+/* Timetable: white cards on a pale ground, yellow to tap. Header (and Home, exams): deep blue. */
+html[data-look="timetable"] {
+  color-scheme: light; --bar: #2230c9;
+  --bg: #f1f3fb; --bg-2: #dfe4fa; --card: #ffffff; --card-2: #edf0f8; --float: #ffffff; --menu: #ffffff; --edge: #666d92;
+  --text: #0f1445; --muted: #50577f; --tint: 15 20 69; --shade: 10 15 90; --contour: #666d92;
+  --accent-lch: 0.9435 0.1603 103.69; --accent-ink: #0f1445; --accent-tint: 15 20 69; --accent-sign: #2230c9;
+  --good-lch: 0.4927 0.1035 163.11; --good-hex: #0a7350; --bad-lch: 0.5099 0.1848 18.61; --bad-light: #b8203a;
+  --warn: #835000; --warn-soft: #8350001a;
+  --draw-a: #966c00; --draw-b: #2230c9; --draw-c: #b8203a; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff;
+  --head: #2230c9; --head-bg-2: #1824a2; --head-card: #3b49dc; --head-card-2: #1824a2; --head-text: #ffffff; --head-muted: #dadeff; --head-edge: #a9b2ff; --head-tint: 255 255 255;
+  --head-accent: #fff163; --head-accent-ink: #0f1445; --head-sign: #ffffff; --head-good: #a5f3cb; --head-bad: #ffd0d7; --head-warn: #ffdf9a;
+  --lit: #ffffff; --lit-bg-2: #dde2fb; --lit-card: #ffffff; --lit-card-2: #edf0f8; --lit-text: #0f1445; --lit-muted: #50577f; --lit-edge: #666d92; --lit-tint: 15 20 69;
+  --lit-accent: #fff163; --lit-accent-ink: #0f1445; --lit-sign: #2230c9; --lit-good: #0a7350; --lit-bad: #b8203a; --lit-warn: #835000;
+  --font-ui: "Schibsted Grotesk", "Schibsted Grotesk Fallback", "Helvetica Neue", Arial, sans-serif;
+  --font-head: "Schibsted Grotesk", "Schibsted Grotesk Fallback", "Helvetica Neue", Arial, sans-serif;
+  --font-read: "Schibsted Grotesk", "Schibsted Grotesk Fallback", "Helvetica Neue", Arial, sans-serif;
+  --lift: 0 2px 4px rgb(24 36 130 / 0.08), 0 10px 24px rgb(24 36 130 / 0.16); --lift-s: 0 1px 2px rgb(24 36 130 / 0.16), 0 3px 8px rgb(24 36 130 / 0.12); --down: 0 1px 2px rgb(24 36 130 / .24);
+}
+
+/* Lamplight: a dark plum room. Lit: warm paper where the lamp points. */
+html[data-look="lamplight"] {
+  color-scheme: dark; --bar: #3a2434;
+  --bg: #291925; --bg-2: #21141f; --card: #34202f; --card-2: #422a3c; --float: #50354a; --menu: #34202f; --edge: #a585a0;
+  --text: #f6e6e6; --muted: #d6bfcb; --tint: 246 230 230; --shade: 16 6 14; --field: var(--bg-2); --contour: #a585a0;
+  --accent-lch: 0.8437 0.0584 35.63; --accent-ink: #2a1524; --accent-tint: 42 21 36; --accent-sign: #f2bdb2;
+  --good-lch: 0.8288 0.0877 152.89; --good-hex: #9bd8ac; --bad-lch: 0.7889 0.1220 23.84; --bad-light: #ff9a94;
+  --warn: #f3bd6a; --warn-soft: #f3bd6a1a;
+  --draw-a: #f0c04a; --draw-b: #94bcf2; --draw-c: #ff7f86; --draw-a-ink: #2a1524; --draw-b-ink: #14202e;
+  --head: #3a2434; --head-bg-2: #291925; --head-card: #4a3044; --head-card-2: #50354a; --head-text: #f6e6e6; --head-muted: #d6bfcb; --head-edge: #b394a9; --head-tint: 246 230 230;
+  --head-accent: #efbfb2; --head-accent-ink: #2a1524; --head-sign: #f2bdb2; --head-good: #9bd8ac; --head-bad: #ffa39d; --head-warn: #f3bd6a;
+  --lit: #ffede1; --lit-bg-2: #f6dacd; --lit-card: #fff9f2; --lit-card-2: #f3cfc3; --lit-text: #2a1524; --lit-muted: #633d52; --lit-edge: #8a6176; --lit-tint: 42 21 36;
+  --lit-accent: #2f1829; --lit-accent-ink: #ffede1; --lit-sign: #7f2f45; --lit-good: #1c5a3a; --lit-bad: #a01530; --lit-warn: #6e3d00;
+  --font-ui: "Instrument Sans", "Instrument Sans Fallback", system-ui, sans-serif;
+  --font-head: "Newsreader", "Newsreader Fallback", "Iowan Old Style", Georgia, serif;
+  --font-read: "Newsreader", "Newsreader Fallback", "Iowan Old Style", Georgia, serif;
+  --lift: 0 2px 4px rgb(16 6 14 / 0.34), 0 10px 24px rgb(16 6 14 / 0.3); --lift-s: 0 1px 2px rgb(16 6 14 / 0.4), 0 3px 8px rgb(16 6 14 / 0.3); --down: 0 1px 2px rgb(16 6 14 / .24);
+}
+
+/* Trail: map paper, white and yellow signs. Header, sidebar: forest. */
+html[data-look="trail"] {
+  color-scheme: light; --bar: #143d30;
+  --bg: #e6efe9; --bg-2: #cfe0d8; --card: #ffffff; --card-2: #e6efe9; --float: #ffffff; --menu: #143d30; --edge: #5f7f75;
+  --text: #0f2c23; --muted: #46605a; --tint: 15 44 35; --shade: 4 22 16; --contour: #5f7f75;
+  --accent-lch: 0.8809 0.1806 94.02; --accent-ink: #14150f; --accent-tint: 20 21 15; --accent-sign: #1c6a99;
+  --good-lch: 0.4660 0.1191 148.08; --good-hex: #1b6b30; --bad-lch: 0.5030 0.1901 25.74; --bad-light: #b81a22;
+  --warn: #7a4600; --warn-soft: #7a46001a;
+  --draw-a: #8f6700; --draw-b: #1c6a99; --draw-c: #b81a22; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff;
+  --head: #143d30; --head-bg-2: #0f2c23; --head-card: #23594a; --head-card-2: #2b6353; --head-text: #ffffff; --head-muted: #cfe0d8; --head-edge: #8fb3a6; --head-tint: 255 255 255;
+  --head-accent: #ffd400; --head-accent-ink: #14150f; --head-sign: #ffd400; --head-good: #a5e8ba; --head-bad: #ffc4c0; --head-warn: #ffdf9a;
+  --lit: #ffffff; --lit-bg-2: #e6efe9; --lit-card: #ffffff; --lit-card-2: #e6efe9; --lit-text: #0f2c23; --lit-muted: #46605a; --lit-edge: #5f7f75; --lit-tint: 15 44 35;
+  --lit-accent: #ffd400; --lit-accent-ink: #14150f; --lit-sign: #1c6a99; --lit-good: #1b6b30; --lit-bad: #b81a22; --lit-warn: #7a4600;
+  --font-ui: "Overpass", "Overpass Fallback", "Segoe UI", system-ui, sans-serif;
+  --font-head: "Overpass", "Overpass Fallback", "Segoe UI", system-ui, sans-serif;
+  --font-read: "Overpass", "Overpass Fallback", "Segoe UI", system-ui, sans-serif;
+  --lift: 0 2px 4px rgb(20 61 48 / 0.08), 0 10px 24px rgb(20 61 48 / 0.16); --lift-s: 0 1px 2px rgb(20 61 48 / 0.16), 0 3px 8px rgb(20 61 48 / 0.12); --down: 0 1px 2px rgb(20 61 48 / .24);
+}
+
+/* Connection: white cards on grey, black signs, a red header and button. Wrong is violet here, because red is the button. */
+html[data-look="connection"] {
+  color-scheme: light; --bar: #eb0000;
+  --bg: #ececec; --bg-2: #dcdcdc; --card: #ffffff; --card-2: #f6f6f6; --float: #ffffff; --menu: #ffffff; --edge: #767676;
+  --text: #212121; --muted: #595959; --tint: 33 33 33; --shade: 33 33 33; --contour: #767676;
+  --accent-lch: 0.5903 0.2422 29.23; --accent-ink: #ffffff; --accent-tint: 255 255 255; --accent-sign: #212121;
+  --good-lch: 0.4758 0.1357 148.58; --good-hex: #00702c; --bad-lch: 0.4589 0.1931 326.19; --bad-light: #8a1a8f;
+  --warn: #7a4b00; --warn-soft: #fff2cc; --good-soft: #e3f1e8; --bad-soft: #f6e6f6; --strip: linear-gradient(#eb0000, #eb0000);
+  --draw-a: #966c00; --draw-b: #1a65a8; --draw-c: #c60018; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff;
+  --head: #eb0000; --head-bg-2: #c60018; --head-card: #c60018; --head-card-2: #a80014; --head-text: #ffffff; --head-muted: #ffffff; --head-edge: #ffffff; --head-tint: 255 255 255;
+  --marker: #212121; --marker-ink: #ffffff; --marker-ok: var(--good); --marker-ok-ink: #ffffff; /* a marked word: the red would look like a mistake */
+  --head-accent: #ffffff; --head-accent-ink: #212121; --head-sign: #ffffff; --head-good: #ffffff; --head-bad: #ffffff; --head-warn: #ffffff;
+  --lit: #ffffff; --lit-bg-2: #ececec; --lit-card: #ffffff; --lit-card-2: #f6f6f6; --lit-text: #212121; --lit-muted: #595959; --lit-edge: #767676; --lit-tint: 33 33 33;
+  --lit-accent: #eb0000; --lit-accent-ink: #ffffff; --lit-sign: #212121; --lit-good: #00702c; --lit-bad: #8a1a8f; --lit-warn: #7a4b00;
+  --font-ui: "Inter Tight", "Inter Tight Fallback", "Helvetica Neue", Arial, sans-serif;
+  --font-head: "Inter Tight", "Inter Tight Fallback", "Helvetica Neue", Arial, sans-serif;
+  --font-read: "Inter Tight", "Inter Tight Fallback", "Helvetica Neue", Arial, sans-serif;
+  --lift: 0 2px 4px rgb(33 33 33 / 0.08), 0 10px 24px rgb(33 33 33 / 0.16); --lift-s: 0 1px 2px rgb(33 33 33 / 0.16), 0 3px 8px rgb(33 33 33 / 0.12); --down: 0 1px 2px rgb(33 33 33 / .24);
+}
+
+/* Paper in a dark room: there the drawings need the dark ones. */
+html[data-look="lamplight"] .on-lit { --good-hex: #1c5a3a; --draw-a: #8a6000; --draw-b: #2468b8; --draw-c: #b01f3c; --draw-a-ink: #ffffff; --draw-b-ink: #ffffff; --dot-edge: rgb(var(--tint) / .5); }

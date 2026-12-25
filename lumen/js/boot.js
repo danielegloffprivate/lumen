@@ -4,6 +4,18 @@
 // of the app, never the learner's data (IndexedDB) and never the ready-made packs.
 (function () {
   'use strict';
+  // The look chosen in Settings (core/look.js), before anything is painted: its colours, its stylesheet and the colour
+  // behind the phone's clock. Written into the page, so the first paint waits for it. The colours are a copy of LOOKS.
+  var LOOK_BARS = { daylight: '#24568f', prism: '#000000', timetable: '#2230c9', lamplight: '#3a2434', trail: '#143d30', connection: '#eb0000' };
+  var look = 'night';
+  try { look = localStorage.getItem('lumen-look') || look; } catch (e) { /* storage blocked */ }
+  if (!Object.prototype.hasOwnProperty.call(LOOK_BARS, look)) look = 'night';
+  document.documentElement.setAttribute('data-look', look);
+  if (look !== 'night') {
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', LOOK_BARS[look]);
+    document.write('<link rel="stylesheet" href="looks/' + look + '/look.css" data-look-css="' + look + '">');
+  }
+
   var started = false, shown = false, reason = '';
   var FRESH = 'lumen-fresh', WAIT = 8000; // after everything has arrived; a slow download is not a failure
 

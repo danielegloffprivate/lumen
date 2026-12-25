@@ -142,7 +142,7 @@ function scaleEl(t, g) {
   return h(
     'div',
     { class: 'card' },
-    label(g, 'var(--accent)', `Your guess: ${showGuess(t, g)}`),
+    label(g, 'var(--draw-a)', `Your guess: ${showGuess(t, g)}`),
     h(
       'div',
       { class: 'guess-scale', 'aria-hidden': 'true' },
@@ -153,7 +153,7 @@ function scaleEl(t, g) {
         }),
       ),
       bar(t.v, 'var(--draw-b)'),
-      bar(g, 'var(--accent)'),
+      bar(g, 'var(--draw-a)'),
     ),
     label(t.v, 'var(--draw-b)', `Result: ${show(t, t.v)}`),
     h('p', { class: 'guess-text' }, distance(t, g)),

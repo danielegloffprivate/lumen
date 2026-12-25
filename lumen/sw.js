@@ -18,7 +18,8 @@ const CACHE = 'files';
 const PACKS = 'packs'; // ready-made packs (see readymade.js): not versioned, never cleared by an update
 
 // Big parts that not every learner needs. They are stored after the start, in the background or when first used.
-const LATER = /^\.\/(js\/data\/(figures\/|exercises\/.*\.json$|exercises\/maths\/)|js\/games\/maths\/|vendor\/(anthropic|pdfjs|supabase)\/)/;
+// Of the looks these are the fonts and pictures; choosing a look in Settings fetches its own (js/core/look.js).
+const LATER = /^\.\/(js\/data\/(figures\/|exercises\/.*\.json$|exercises\/maths\/)|js\/games\/maths\/|vendor\/(anthropic|pdfjs|supabase)\/|looks\/.*\.(woff2|webp|jpe?g|png|svg|txt)$)/;
 const CODE = /\.(m?js|css|html)$/;
 
 const keyOf = (path) => `${path}?h=${FILES[path]}`;

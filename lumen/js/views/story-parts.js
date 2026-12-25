@@ -1,8 +1,9 @@
 // The building blocks of the story screen (story.js): introduction, text in steps, key words, progress, the pick-then-check question.
 import { icon } from '../core/icons.js';
 import { reveal as scrollTo } from '../core/motion.js';
-import { h, rich, feedback, shuffleOptions, vibrate } from '../core/ui.js';
+import { h, rich, feedback, shuffleOptions, vibrate, keepParts } from '../core/ui.js';
 import { openLayer } from '../core/layers.js';
+import { slot } from '../core/look.js';
 import { tex } from '../math/render.js';
 import { drawingSlot, drawingEl, formulaDrawings } from './drawing.js';
 import { workedExampleCard, symbolCard, exampleList } from './examples.js';
@@ -92,6 +93,38 @@ export function storyProgress(scenes, withRound) {
     },
   };
 }
+
+/**
+ * The head of a story: X, progress, "Intro". set(phase, at, part, text) goes to the bar and to the look.
+ * phase: intro, scene, practice, recall (questions on coming back), pause, round (the last questions), done.
+ */
+export function sceneHead({ lb, lang, subject, scenes, withRound, close, intro }) {
+  const progress = storyProgress(scenes.length, withRound);
+  const data = {
+    phase: 'intro', at: 0, part: 0, text: '', scenes: scenes.length, steps: scenes.length + (withRound ? 1 : 0), heading: '',
+    title: lb.title, lang, subject, parts: { close, progress: progress.el, intro },
+  };
+  const head = keepParts(slot('sceneHead', data, nightScene), data.parts);
+  return {
+    el: head.el,
+    set(phase, at, part, text) {
+      progress.set(at, part, text);
+      Object.assign(data, { phase, at, part: Math.max(0, Math.min(1, part)), text, heading: scenes[at]?.heading || '' });
+      head.update(data);
+    },
+  };
+}
+const nightScene = ({ parts }) => ({ el: h('div', { class: 'topbar story-head' }, parts.close, h('div', { class: 'grow' }, parts.progress), parts.intro), update() {} });
+
+/** "Scene 3 of 14" and its heading, at the top of each scene's text. */
+export function sceneTitle(scenes, at, { lang, subject }) {
+  const sc = scenes[at], parts = {
+    kicker: h('div', { class: 'section-title' }, `Scene ${at + 1} of ${scenes.length}`),
+    heading: sc.heading ? h('h2', { lang }, rich(sc.heading)) : null,
+  };
+  return keepParts(slot('sceneTitle', { at, scenes: scenes.length, before: scenes[at - 1]?.heading || '', lang, subject, parts }, nightTitle), parts).el;
+}
+const nightTitle = ({ parts }) => ({ el: h('div', { class: 'stack scene-title' }, parts.kicker, parts.heading), update() {} });
 
 /* ---------------- the question with options ---------------- */
 /**

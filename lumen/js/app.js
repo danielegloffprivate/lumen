@@ -2,6 +2,7 @@
 // Only the first screen is loaded with the app. Every other screen comes with its own import(), so the first visit is
 // quick; the service worker stores all of them in the background, so they also open offline.
 import './core/text-size.js';
+import { startLook } from './core/look.js';
 import './games/index.js';
 import { route, render, refresh } from './core/router.js';
 import { setupUpdates, isBusy, savesData } from './core/update.js';
@@ -110,7 +111,7 @@ if (/access_token=|type=signup|error_description=/.test(location.hash)) {
 const idle = (fn, timeout = 4000) => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout }) : setTimeout(fn, 300));
 const loaded = new Promise((r) => { if (document.readyState === 'complete') r(); else window.addEventListener('load', r, { once: true }); });
 
-purgeClaudeWritten().catch(() => 0).then(() => {
+Promise.all([purgeClaudeWritten().catch(() => 0), startLook()]).then(() => {
   render();
   window.lumenStarted?.(); // boot.js: no repair screen needed
 }).then(() => loaded).then(() => idle(() => {

@@ -150,7 +150,7 @@ function playSalt(stage, t, ctx) {
   const total = (i) => n[i] * ions[i][1];
   const towers = [0, 1].map((i) => h('div', { role: 'img', class: 'tower' }));
   const sums = [0, 1].map(() => h('b', { class: 'num tower-sum' })), rest = h('div', { class: 'small center tower-rest', 'aria-live': 'polite' });
-  const block = (i) => h('div', { class: 'ion-block', style: { height: `${unit * ions[i][1]}px`, background: i ? 'var(--draw-b)' : 'var(--accent)' } },
+  const block = (i) => h('div', { class: 'ion-block', style: { height: `${unit * ions[i][1]}px`, background: i ? 'var(--draw-b)' : 'var(--draw-a)', color: i ? 'var(--draw-b-ink)' : 'var(--draw-a-ink)' } },
     h('span', { 'aria-hidden': 'true', class: 'ion-signs' }, Array.from({ length: ions[i][1] }, () => h('span', { class: 'ion-sign' }, i ? '−' : '+'))),
     h('span', { class: 'center ion-name', style: { fontSize: unit * ions[i][1] < 20 ? '.78rem' : ions[i][0].length > 7 ? '.85rem' : '1rem' } }, show(label(i))));
   const downs = [], ups = [];

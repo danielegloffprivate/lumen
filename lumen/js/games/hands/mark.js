@@ -16,7 +16,7 @@ export default exercise({
       t.parts.map((p, i) => {
         if (!wordy(p)) return p;
         const [a, b, c] = cut(p);
-        els[i] = piece(i, rich(b), { paddingBlock: '.5em', hyphens: /\S{17}/.test(b) ? 'auto' : 'manual' }, { 'aria-pressed': 'false' }); ink[i] = wipe(els[i], 'var(--accent)');
+        els[i] = piece(i, rich(b), { paddingBlock: '.5em', hyphens: /\S{17}/.test(b) ? 'auto' : 'manual' }, { 'aria-pressed': 'false' }); ink[i] = wipe(els[i], 'var(--marker, var(--accent))');
         return [a, els[i], c];
       }));
     const count = h('p', { class: 'small muted', 'aria-live': 'polite' });
@@ -24,8 +24,8 @@ export default exercise({
     const show = h('button', { class: 'btn ghost', onclick: () => { ctx.slip(); finish(false); } }, 'Show me');
     const row = h('div', { class: 'btn-row' }, show, check);
     const paint = () => { count.textContent = `${all} to find · ${on.size + done.size} marked${done.size ? `, ${done.size} of them right` : ''}`; };
-    const set = (i, yes) => { if (yes) on.add(i); else on.delete(i); els[i].setAttribute('aria-pressed', String(yes)); els[i].style.color = yes ? 'var(--accent-ink)' : ''; ink[i](yes); };
-    const lock = (i) => { on.delete(i); done.add(i); plainPiece(els[i]); els[i].style.color = 'var(--accent-ink)'; ink[i](); els[i].style.textDecoration = 'underline 3px'; els[i].style.textUnderlineOffset = '.2em'; }; // underlined = found, without moving the text
+    const set = (i, yes) => { if (yes) on.add(i); else on.delete(i); els[i].setAttribute('aria-pressed', String(yes)); els[i].style.color = yes ? 'var(--marker-ink, var(--accent-ink))' : ''; ink[i](yes); };
+    const lock = (i) => { on.delete(i); done.add(i); plainPiece(els[i]); els[i].style.color = 'var(--marker-ok-ink, var(--accent-ink))'; wipe(els[i], 'var(--marker-ok, var(--accent))')(); els[i].style.textDecoration = 'underline 3px'; els[i].style.textUnderlineOffset = '.2em'; }; // underlined = found, without moving the text
 
     tappable(text, (i) => { set(i, !on.has(i)); ctx.say(); paint(); });
     function test() {

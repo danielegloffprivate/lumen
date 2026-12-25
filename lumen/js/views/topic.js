@@ -4,6 +4,7 @@ import { getTopic, getBlocks, progressMap, getProgress, getSettings, blockStatus
 import { topicToPack, topicSources } from '../core/schema.js';
 import { go } from '../core/router.js';
 import { openLayer } from '../core/layers.js';
+import { markBlock } from './subject-mark.js';
 import { sourceList, download, slug, gone, blockStep, nextBlock, stepButton, langOf, mistakesLink } from './common.js';
 
 export default async function topicView(root, { id }) {
@@ -41,6 +42,7 @@ export default async function topicView(root, { id }) {
   menu.querySelectorAll('button').forEach((b) => b.addEventListener('click', shut));
   document.addEventListener('pointerdown', outside);
 
+  markBlock(root, topic);
   const top = topbar(topic.title, { back: topic.subjectId ? `#/subject/${topic.subjectId}` : '#/knowledge', right: menu });
   top.querySelector('h1').lang = lang || '';
   root.append(top);

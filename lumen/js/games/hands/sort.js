@@ -93,7 +93,7 @@ export default exercise({
     function open() {
       const wide = t.boxes.length === 3 || longest([...t.boxes, ...t.cards.map((c) => c[0])]) > 13;
       stage.replaceChildren(goal, h('div', { class: 'sort-boxes', style: { gridTemplateColumns: wide ? 'minmax(0, 1fr)' : 'repeat(2, minmax(0, 1fr))' } }, t.boxes.map((b, i) => h('div', { class: 'card fade-in sort-box', 'data-open': i },
-        h('b', { ...text, style: { ...text.style, display: 'block', color: 'var(--accent)', marginBottom: '.3rem' } }, rich(b)),
+        h('b', { ...text, style: { ...text.style, display: 'block', color: 'var(--accent-sign)', marginBottom: '.3rem' } }, rich(b)),
         h('ul', { class: 'sort-items' }, cards.filter((c) => c.box === i).map((c) => h('li', { class: 'sort-item' },
           h('div', text, rich(c.s)), c.tries ? h('div', { class: 'small muted' }, 'Look at this one again') : null)))))));
       ctx.done(true, t.end);

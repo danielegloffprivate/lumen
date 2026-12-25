@@ -1,10 +1,11 @@
-// Settings: learning, sync, backup, app, Claude, deleting. Everything folds away; only the first is open.
+// Settings: learning, look, sync, backup, app, Claude, deleting. Everything folds away; only the first is open.
 import { h, topbar, panel } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { query } from '../core/router.js';
 import { onSyncStatus } from '../sync/service.js';
 import { syncPanel, statusText } from './sync.js';
 import { backupPanel, lastBackupText } from './backup.js';
+import { lookLine, lookPanel } from './settings-look.js';
 import { learningPanel, appPanel, claudePanel, deletePanel } from './settings.js';
 
 async function profileView(root, focus) {
@@ -17,6 +18,7 @@ async function profileView(root, focus) {
   });
   const parts = [
     ['learning', 'Learning', 'Pass mark, text size', learningPanel],
+    ['look', 'Look', lookLine(), lookPanel],
     ['account', 'Sync between devices', line, syncPanel],
     ['backup', 'Backup file', await lastBackupText(), backupPanel],
     ['app', 'App and offline use', 'Storage, version, updates', appPanel],

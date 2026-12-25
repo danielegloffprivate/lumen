@@ -7,7 +7,7 @@ import { GLYPHS } from './music-glyphs.js';
 const NS = 'http://www.w3.org/2000/svg';
 const W = 340;                       // every drawing is 340 units wide; its height follows from what it shows
 const OPTIONS = ['mathematik', 'physik', 'sf-physik-am', 'biologie', 'chemie', 'deutsch', 'ef-pp', 'englisch', 'franzoesisch', 'geographie', 'geschichte', 'musik'];
-const COLORS = { a: 'var(--accent)', b: 'var(--draw-b)', c: 'var(--draw-c)', t: 'var(--text)', m: 'var(--faint)' };
+const COLORS = { a: 'var(--draw-a)', b: 'var(--draw-b)', c: 'var(--draw-c)', t: 'var(--text)', m: 'var(--faint)' };
 const RAD = Math.PI / 180;
 
 // Each subject's file holds one block per line ("rm-…": […],). Only the line a story needs is read and kept;
@@ -270,8 +270,8 @@ export function draw(fig) {
       const names = Array.from({ length: it.n }, (_, i) => [L[(f + i) % 7], 1 + Math.floor((f + i) / 7)]);
       const marks = (it.marks || []).map((m) => (Array.isArray(m) ? m : [m, null])).map(([k, s]) => { const m = String(k).match(/^([a-g])([#b]?)([1-4]?)$/); if (!m) throw new Error(`unknown key "${k}"`); let i = L.indexOf(m[1]) + 7 * ((+m[3] || 1) - 1) - f; const black = !!m[2]; if (m[2] === 'b') i--; if (i < 0 || i >= it.n) throw new Error(`key "${k}" is not on the keyboard`); if (black && 'eb'.includes(names[i][0])) throw new Error(`"${k}" is a white key, name it as one`); return { i, black, s }; });
       const on = (i, black) => marks.some((m) => m.i === i && m.black === black);
-      names.forEach((_, i) => el('rect', { x: x + i * w, y: y - hh, width: w, height: hh, stroke: 'var(--faint)', 'stroke-width': 1.2, fill: on(i, false) ? 'var(--accent)' : 'var(--text)', 'fill-opacity': on(i, false) ? 0.95 : 0.85 }));
-      names.forEach(([k], i) => { if (!'eb'.includes(k) && i < it.n - 1) el('rect', { x: x + (i + 1) * w - w * 0.3, y: y - hh, width: w * 0.6, height: hh * 0.6, stroke: 'var(--card)', 'stroke-width': 1, fill: on(i, true) ? 'var(--accent)' : 'var(--card)' }); });
+      names.forEach((_, i) => el('rect', { x: x + i * w, y: y - hh, width: w, height: hh, stroke: 'var(--faint)', 'stroke-width': 1.2, fill: on(i, false) ? 'var(--draw-a)' : 'var(--text)', 'fill-opacity': on(i, false) ? 0.95 : 0.85 }));
+      names.forEach(([k], i) => { if (!'eb'.includes(k) && i < it.n - 1) el('rect', { x: x + (i + 1) * w - w * 0.3, y: y - hh, width: w * 0.6, height: hh * 0.6, stroke: 'var(--card)', 'stroke-width': 1, fill: on(i, true) ? 'var(--draw-a)' : 'var(--card)' }); });
       marks.forEach((m) => label(x + (m.i + (m.black ? 1 : 0.5)) * w, m.black ? y - hh : y, m.s, { pos: m.black ? 'n' : 's', size: it.size || 12, gap: 4 }));
     },
     staff(it) { // a line of music, see tools/figures/FORMAT.md

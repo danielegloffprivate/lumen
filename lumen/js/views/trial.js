@@ -12,7 +12,8 @@ import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
 import { langOf } from './exam-core.js';
 import { gone } from './common.js';
-import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
+import { examHead, overview, comeBack, toTop } from './exam-parts.js';
+import { mark, subjectData } from './subject-mark.js';
 import { examClock } from './exam-clock.js';
 
 const points = (n) => `${n} ${n === 1 ? 'point' : 'points'}`;
@@ -44,9 +45,11 @@ export default async function trialView(root, { id }) {
   let timer = null, saver = null, clock = null, leaving = null;
 
   const clockSlot = h('div');
-  const line = h('div', { class: 'exam-line' }), alarm = h('div'), stage = h('div');
+  const alarm = h('div'), stage = h('div');
   setTitle(`Trial exam: ${trial.title}`);
-  root.append(examHead('Trial exam', h('span', { lang }, trial.title), back, clockSlot), line, alarm, stage);
+  mark(root, subjectData(subject)?.id);
+  const head = examHead({ kind: 'trial', title: 'Trial exam', sub: h('span', { lang }, trial.title), back, right: clockSlot, subject: subjectData(subject) });
+  root.append(head.el, alarm, stage);
 
   function begin() {
     if (saver) return;
@@ -116,9 +119,9 @@ export default async function trialView(root, { id }) {
     clock.quiet();
     const q = qs[at];
     leaving = watchTask(q);
-    const paintLine = () => line.replaceChildren(pips(states(), at));
+    const paintLine = () => head.line(states(), at);
     paintLine();
-    const next = h('button', { class: 'btn', onclick: () => show(fromOverview ? qs.length : at + 1) });
+    const next = h('button', { class: 'btn exam-next', onclick: () => show(fromOverview ? qs.length : at + 1) });
     const paint = () => { next.textContent = blank(at) ? 'Skip for now' : 'Next'; next.classList.toggle('primary', !blank(at)); paintLine(); };
     const options = q.type === 'mc' && h('div', { class: 'options', role: 'group', 'aria-label': 'Answers', lang }, q.options.map((o, k) => h('button', {
       class: `option ${state.answers[at] === String(k) ? 'picked' : ''}`, 'aria-pressed': String(state.answers[at] === String(k)),
@@ -138,16 +141,16 @@ export default async function trialView(root, { id }) {
       h('div', { class: 'exam-original exam-task', lang }, rich(q.prompt)),
       trial.hasFile && q.page ? h('button', { class: 'btn ghost', onclick: () => openPdf(q.page) }, `Original paper, page ${q.page}`) : null,
       field,
-      h('div', { class: 'btn-row' },
-        at > 0 && !fromOverview ? h('button', { class: 'btn', onclick: () => show(at - 1) }, 'Back') : null,
-        h('button', { class: 'btn', onclick: () => show(qs.length) }, 'Overview'), next)));
+      h('div', { class: 'btn-row exam-nav' },
+        at > 0 && !fromOverview ? h('button', { class: 'btn exam-back', onclick: () => show(at - 1) }, 'Back') : null,
+        h('button', { class: 'btn exam-all', onclick: () => show(qs.length) }, 'Overview'), next)));
     paint();
     toTop(stage);
   }
 
   function showOverview() {
     const now = states();
-    line.replaceChildren(pips(now));
+    head.line(now);
     stage.replaceChildren(overview(qs.map((q, k) => ({ name: q.number, text: q.prompt, lang, state: now[k] })), {
       word: 'task', openNote: 'If you solved it on paper, note the key points here first.', onGo: (k) => show(k, true), onHandIn: handIn,
     }));
@@ -167,7 +170,7 @@ export default async function trialView(root, { id }) {
   async function correct() {
     clock?.stop(); clock = null;
     clockSlot.replaceChildren();
-    line.replaceChildren();
+    head.line();
     alarm.replaceChildren(saver.note);
     const { grades } = state;
     let grading = 0, saving = false;

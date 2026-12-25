@@ -18,4 +18,4 @@ export const gcd = (a, b) => {
   while (b) [a, b] = [b, a % b];
   return a;
 };
-export const C = { a: 'var(--accent)', b: 'var(--draw-b)', c: 'var(--draw-c)', t: 'var(--text)', m: 'var(--faint)', g: 'var(--good)' };
+export const C = { a: 'var(--draw-a)', b: 'var(--draw-b)', c: 'var(--draw-c)', t: 'var(--text)', m: 'var(--faint)', g: 'var(--good)' };

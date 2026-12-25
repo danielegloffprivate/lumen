@@ -9,6 +9,7 @@ import { gamesFor } from '../core/registry.js';
 import { sourceList, langOf, gone, fold, blockStep, nextBlock, stepButton, mistakesLink } from './common.js';
 import { formulaSheet } from './story-parts.js';
 import { exampleList, workedExampleCard, hasWorkedExamples } from './examples.js';
+import { markBlock } from './subject-mark.js';
 import { topicSources, blockSources } from '../core/schema.js';
 
 export default async function blockView(root, { id }) {
@@ -18,6 +19,7 @@ export default async function blockView(root, { id }) {
   const st = blockStatus(p, lb), done = blockDone(p, lb), lang = langOf(lb);
   const scenes = lb.story.scenes.length, pass = Math.round(settings.passMark * 100);
 
+  markBlock(root, lb);
   const top = topbar(lb.title, { back: `#/topic/${lb.topicId}` });
   top.querySelector('h1').lang = lang || '';
   root.append(top);

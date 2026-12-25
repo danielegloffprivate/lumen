@@ -1,0 +1,379 @@
+@import url("fonts/fonts.css");
+/* Timetable: the day is a line with stops. The line stands at the same place on every main screen: under the middle of the
+   button at the top left. It is drawn as the background of the parts it passes, so nothing has to be measured.
+   Yellow marks two things only: "you are here" and "tap here next". Colours: css/looks.css. */
+
+/* ==== 1. The line ==== */
+html[data-look="timetable"] {
+  --t-xl: 1.4rem; --t-2xl: 2rem; --t-3xl: clamp(2.2rem, 13vw, 3.1rem); --w-strong: 600; --w-head: 650;
+  --ax: 22px; --tx: 52px; /* from the left edge of the page: middle of the line, start of the text */
+  --ln: #2230c9; --ln-2: #bcc4ea; --hole: #fff; /* the line, the part still ahead, inside a stop */
+  --go-ink: #0f1445;
+}
+html[data-look="timetable"] :is(.on-head, #app .topbar, .exam-ask, body[data-view="home"] #app) { --ln: #fff; --ln-2: #7f8bf3; --hole: var(--head); }
+html[data-look="timetable"] :is(.on-lit, dialog, #sidebar) { --ln: #2230c9; --ln-2: #bcc4ea; --hole: #fff; }
+
+/* Everything the line passes */
+html[data-look="timetable"] :is(.tt-hello, .tt-next .mega-btn, .home .day-status, .mega-stage .day-status, .scene-title, .story-part, .options > .option, :is(.card.question, .card.task-text),
+  .exam-ask, .tt-exam .exam-line, .tt-days, .tt-goal, .tt-part, .plan-active, .side-head, .side-main, .options), html[data-look="timetable"] #panel-subjects {
+  background-image: linear-gradient(var(--ln), var(--ln)); background-repeat: no-repeat; background-size: 8px 100%; background-position: calc(var(--ax) - 4px) 0;
+}
+/* A stop */
+html[data-look="timetable"] :is(.side-main a, .options > .option, .subject-row, .plan-active, .tt-hello, .scene-title .section-title, .exam-kicker, .tt-before, .tt-days, .tt-goal, :is(.card.question, .card.task-text))::before {
+  content: ""; position: absolute; left: calc(var(--ax) - 10px); width: 20px; height: 20px; border-radius: 50%; background: var(--hole); box-shadow: inset 0 0 0 5px var(--ln);
+}
+/* ... and the one where you are */
+html[data-look="timetable"][data-look] .tt-next::after, html[data-look="timetable"] #sidebar .side-main a.active::before, html[data-look="timetable"][data-look] .scene-title .section-title::before, html[data-look="timetable"][data-look] .exam-kicker::before, html[data-look="timetable"][data-look] .tt-days::before, html[data-look="timetable"][data-look] .plan-active[data-state="open"]:first-child::before {
+  left: calc(var(--ax) - 16px); width: 32px; height: 32px; background: var(--accent); box-shadow: inset 0 0 0 7px var(--ring, var(--ln)), var(--ring-out, 0 0 0 0 #fff);
+}
+html[data-look="timetable"] :is(.scene-title .section-title, .exam-kicker, .tt-days)::before { --ring: var(--head); --ring-out: 0 0 0 4px #fff; }
+
+/* The way through a story or a round, lying */
+html[data-look="timetable"] .tt-way { position: relative; flex: 1; min-width: 0; height: 20px; }
+html[data-look="timetable"] .tt-track { position: absolute; inset: 8px 0; background: var(--ln-2); overflow: hidden; }
+html[data-look="timetable"] .tt-track b { position: absolute; inset: 0; background: var(--ln); transform: scaleX(var(--run)); transform-origin: left; transition: transform .4s var(--out); }
+html[data-look="timetable"] .tt-stops { position: absolute; inset: 0; display: none; justify-content: space-between; align-items: center; }
+html[data-look="timetable"] .tt-stops i { width: 8px; height: 8px; border-radius: 50%; background: var(--ln-2); }
+html[data-look="timetable"] .tt-stops i.on { background: var(--ln); }
+html[data-look="timetable"] :is(.tt-stops i.cur, .tt-here) { width: 18px; height: 18px; margin: 0 -1px; border-radius: 50%; background: var(--accent); box-shadow: inset 0 0 0 4px var(--head), 0 0 0 2px var(--ln); }
+html[data-look="timetable"] .tt-run { position: absolute; inset: 1px 18px 1px 0; transform: translateX(calc(var(--run) * 100%)); transition: transform .4s var(--out); }
+html[data-look="timetable"] .tt-here { position: absolute; left: 0; margin: 0; }
+html[data-look="timetable"] .tt-way.all :is(.tt-run, .tt-stops i.cur) { display: none; }
+@media (min-width: 366px) {
+  html[data-look="timetable"]:not([style*="125%"]) .tt-way.few .tt-stops { display: flex; }
+  html[data-look="timetable"]:not([style*="125%"]) .tt-way.few .tt-run { display: none; }
+  html[data-look="timetable"]:not([style*="125%"]) .tt-way.few .tt-track b { transform: scaleX(var(--at)); }
+}
+
+/* ==== 2. What every screen shares ==== */
+/* A blue head from edge to edge. The line comes in from above and reaches the first button. */
+html[data-look="timetable"] #app .topbar {
+  position: relative; margin: calc(-1 * var(--safe-t) - var(--s3)) calc(-1 * var(--side-r)) var(--s5) calc(-1 * var(--side-l));
+  padding: calc(var(--safe-t) + var(--s3)) var(--side-r) var(--s3) var(--side-l); gap: 8px;
+  box-shadow: 0 0 0 100vmax var(--head); clip-path: inset(0 -100vmax);
+}
+html[data-look="timetable"] #app .topbar::before { content: ""; position: absolute; z-index: -1; left: calc(var(--side-l) + var(--ax) - 4px); top: 0; width: 8px; height: calc(var(--safe-t) + var(--s3) + 4px); background: var(--ln); }
+html[data-look="timetable"] #app .topbar { isolation: isolate; }
+html[data-look="timetable"] #app :is(.tt-home .topbar, .topbar.story-head, .tt-exam:has(.exam-line > :not([hidden])) .topbar, .tt-matura:has(.tt-days:not([hidden])) .topbar, .tt-edit:has(.plan-top:not([hidden])) .topbar)::before { height: 100%; }
+html[data-look="timetable"] #app .topbar.story-head { position: sticky; margin-bottom: 0; padding-block: calc(var(--safe-t) + 10px) 10px; }
+html[data-look="timetable"][data-look] body #app .topbar :is(.iconbtn, .intro-btn, .btn.exam-count) { background: var(--bg-2); color: var(--text); }
+html[data-look="timetable"] #app .topbar h1 { font-size: 1.55rem; font-weight: 650; line-height: 1.15; letter-spacing: -.025em; }
+html[data-look="timetable"] #app .topbar.long h1 { font-size: 1.75rem; padding-top: var(--s1); }
+html[data-look="timetable"] .topbar .calc-top { order: 0; }
+
+html[data-look="timetable"] :is(h1, h2, h3) { letter-spacing: -.02em; }
+html[data-look="timetable"] h1 { line-height: 1.12; }
+html[data-look="timetable"] .narration { line-height: 1.6; }
+html[data-look="timetable"] .section-title, html[data-look="timetable"] .group { color: var(--text); font-size: 1rem; }
+html[data-look="timetable"] :is(.narration, .prose) strong { font-weight: 700; }
+
+/* Buttons are white on the page and grey on white. A quiet one is a flat, solid tone: the line must not shine through. */
+html[data-look="timetable"] #app .btn:not(.primary, .ghost, .hold, .progress) { background-color: var(--card); }
+html[data-look="timetable"] :is(#app :is(.card, .panel, .mega-stage .day-status), dialog) .btn:not(.primary, .ghost, .hold, .progress) { background-color: var(--card-2); }
+html[data-look="timetable"] .btn.ghost { background: #e0e4f4; color: var(--text); }
+html[data-look="timetable"] .btn:disabled { opacity: 1; background: #e4e7f2 !important; color: #5a6187; }
+html[data-look="timetable"] .btn.on, html[data-look="timetable"] .btn[aria-pressed="true"] { background: var(--bg-2); }
+
+/* Tabs: the chosen one is blue and underlined */
+html[data-look="timetable"] .seg { background: var(--bg-2); }
+html[data-look="timetable"] :is(.seg-thumb, .seg:not(.glides) button.on) { background: var(--ln); }
+html[data-look="timetable"] .seg button { color: var(--text); }
+html[data-look="timetable"] .seg button.on { color: #fff; text-decoration: underline 2px; text-underline-offset: 5px; }
+html[data-look="timetable"] .seg.glides button.on { background: var(--ln); transition: background-color 0s .22s; }
+html[data-look="timetable"] #app .topbar .seg.glides button.on { background: none; }
+html[data-look="timetable"] #app .topbar .seg-thumb { background: #fff; }
+
+/* Panels: the arrow stands on the line's axis, the words on the text's */
+html[data-look="timetable"] .panel > summary { gap: 0; min-height: 72px; padding: var(--s3) var(--page) var(--s3) var(--tx); position: relative; }
+html[data-look="timetable"] .panel > summary > .icon:last-child { position: absolute; left: calc(var(--ax) - 13px); top: 50%; width: 26px; height: 26px; margin-top: -13px; padding: 2px; border-radius: 50%; background: var(--card); color: var(--accent-sign); }
+html[data-look="timetable"] .panel > summary h2 { font-size: 1.2rem; }
+html[data-look="timetable"] .page-links { padding: var(--s1) var(--page) var(--s1) 2px; }
+html[data-look="timetable"] .page-links .list-row { gap: 10px; border: 0; }
+html[data-look="timetable"] .page-links .mark { background: none; color: var(--accent-sign); }
+html[data-look="timetable"] .page-links b { font-size: 1.1rem; }
+html[data-look="timetable"] .mark { background: var(--bg-2); font-weight: 650; }
+
+/* The big button wherever it stands: white, with a yellow corner to tap */
+html[data-look="timetable"] :is(.mega-btn, .btn.btn-main) {
+  position: relative; display: flex; flex-flow: row wrap; align-items: baseline; justify-content: flex-start; align-content: center; gap: 0 14px;
+  min-height: 104px; padding: 20px 76px 20px var(--page); background-color: var(--card); color: var(--text); text-align: left; box-shadow: var(--lift);
+}
+html[data-look="timetable"] :is(.mega-btn, .btn.btn-main) > :is(b, .mega-kicker) { flex: 0 0 100%; }
+html[data-look="timetable"] :is(.mega-btn, .btn.btn-main) > b { font-size: 1.35rem; font-weight: 650; line-height: 1.14; letter-spacing: -.025em; text-wrap: wrap; }
+html[data-look="timetable"] .mega-kicker { color: var(--accent-sign); }
+html[data-look="timetable"] :is(.mega-btn, .btn-main) > span { font-size: 1rem; color: var(--text); margin-top: 6px; }
+html[data-look="timetable"] :is(.mega-btn, .btn-main) > span:has(> .s-detail) { display: flex; flex-wrap: wrap; gap: 0 14px; line-height: 1.35; }
+html[data-look="timetable"] .mega-btn > .mega-kicker { margin: 0 0 4px; color: var(--accent-sign); }
+html[data-look="timetable"] :is(.mega-btn, .btn-main)::after {
+  content: ""; position: absolute; right: 0; bottom: 0; width: 60px; height: 60px;
+  background: linear-gradient(var(--go-ink), var(--go-ink)) center / 0 0 no-repeat, var(--accent);
+}
+html[data-look="timetable"] :is(.mega-btn, .btn-main)::before {
+  content: ""; position: absolute; z-index: 1; right: 17px; bottom: 17px; width: 26px; height: 26px; background: var(--go-ink); transform: rotate(-90deg);
+  -webkit-mask: var(--chevron) center / contain no-repeat; mask: var(--chevron) center / contain no-repeat;
+}
+html[data-look="timetable"] .mega-btn.done::after { background: var(--bg-2); }
+
+/* Answers: each is a stop, the chosen one is filled and ticked */
+html[data-look="timetable"] .options > .option { position: relative; min-height: 60px; padding-left: var(--tx); border: 0; background-color: var(--card); font-size: 1.0625rem; }
+html[data-look="timetable"] .options > .option::before { top: 50%; left: calc(var(--ax) - 13px); width: 26px; height: 26px; margin-top: -13px; }
+html[data-look="timetable"] .options > .option:is(.picked, [aria-pressed="true"]) { background-color: #e6e9fc; font-weight: 600; }
+html[data-look="timetable"] .options > .option:is(.picked, [aria-pressed="true"]):not(.right, .wrong)::before { background: var(--tick-w) center / 18px no-repeat var(--ln); }
+html[data-look="timetable"] { --tick-w: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='square'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E"); }
+html[data-look="timetable"] .options > .option.right { --ln: var(--good); }
+html[data-look="timetable"] .options > .option.wrong { --ln: var(--bad); }
+html[data-look="timetable"][data-look] .option.right { background-color: #e2f1ea; box-shadow: inset 0 0 0 2px var(--good), var(--lift-s); }
+html[data-look="timetable"][data-look] .option.wrong { background-color: #f9e6e9; box-shadow: inset 0 0 0 2px var(--bad), var(--lift-s); }
+html[data-look="timetable"] .match .option { border: 2px solid transparent; }
+/* In setup, answers are plain tiles */
+html[data-look="timetable"] .setup .options > .option { padding-left: var(--s4); background-image: none; }
+html[data-look="timetable"] .setup .options { background-image: none; }
+html[data-look="timetable"] .setup :is(.options, .options > .option)::before { display: none; }
+html[data-look="timetable"] .setup .options > .option:is(.picked, [aria-pressed="true"]) { box-shadow: inset 6px 0 0 var(--ln), var(--lift-s); }
+
+html[data-look="timetable"] .feedback { background-color: var(--card); background-image: linear-gradient(var(--say, rgb(var(--tint) / .05)), var(--say, rgb(var(--tint) / .05))); }
+html[data-look="timetable"] .feedback.good { --say: var(--good-soft); }
+html[data-look="timetable"] .feedback.bad { --say: var(--bad-soft); }
+html[data-look="timetable"] .feedback.warn { --say: var(--warn-soft); }
+
+/* ==== 3. Home ==== */
+html[data-look="timetable"] body[data-view="home"], html[data-look="timetable"]:has(body[data-view="home"]) { background: var(--head); }
+html[data-look="timetable"] .home { justify-content: flex-start; }
+html[data-look="timetable"] #app .tt-home .topbar { margin-bottom: 0; clip-path: none; box-shadow: none; }
+html[data-look="timetable"] .tt-hello { position: relative; padding: 14px 0 24px var(--tx); }
+html[data-look="timetable"] .tt-hello::before { display: none; }
+html[data-look="timetable"] .home .greeting { margin: 0; font-size: clamp(1.9rem, 9.6vw, 2.6rem); letter-spacing: -.035em; line-height: 1.08; text-align: left; }
+html[data-look="timetable"] .home .where { margin: 10px 0 0; color: var(--text); text-align: left; }
+html[data-look="timetable"] .tt-next { position: relative; background: none; }
+html[data-look="timetable"] .tt-next .mega-btn { min-height: 184px; align-content: flex-start; padding: 24px var(--page) 18px var(--tx); box-shadow: var(--shb); }
+html[data-look="timetable"] { --shb: 0 3px 5px rgb(8 12 80 / .16), 0 14px 32px rgb(8 12 80 / .3); }
+html[data-look="timetable"] .tt-next .mega-btn > b { font-size: clamp(1.25rem, 7.4vw, 2rem); line-height: 1.07; letter-spacing: -.035em; }
+html[data-look="timetable"] .tt-next .mega-btn > span:last-of-type:not(.mega-kicker) { display: flex; flex-wrap: wrap; gap: 0 14px; width: calc(100% - 56px); min-height: 44px; margin: 16px 0 0; align-content: flex-end; line-height: 1.35; }
+html[data-look="timetable"] .s-sep { display: none; }
+html[data-look="timetable"] .s-subject { flex: 0 0 100%; font-weight: 600; }
+html[data-look="timetable"] .tt-next::after { content: ""; position: absolute; top: 52px; border-radius: 50%; pointer-events: none; }
+html[data-look="timetable"] .home .mini-link, html[data-look="timetable"] .home .add-btn {
+  display: flex; align-items: center; justify-content: flex-start; gap: 0; width: 100%; height: auto; min-height: 54px; margin: 12px 0 0; padding: 8px var(--page) 8px var(--tx);
+  background: var(--bg-2); color: var(--text); font-weight: 600; text-decoration: none; text-align: left; position: relative; box-shadow: 0 2px 4px rgb(8 12 80 / .12), 0 6px 16px rgb(8 12 80 / .18);
+}
+html[data-look="timetable"] .home .add-btn { background: #fff; color: var(--go-ink); }
+html[data-look="timetable"] .home .add-btn .icon { position: absolute; left: calc(var(--ax) - 12px); width: 24px; height: 24px; }
+html[data-look="timetable"] .home .mini-link::before { content: ""; box-sizing: border-box; position: absolute; left: calc(var(--ax) - 11px); width: 22px; height: 22px; border: 2px solid currentColor; border-radius: 50%; background: linear-gradient(currentColor, currentColor) 8px 4px / 2px 7px no-repeat, linear-gradient(currentColor, currentColor) 8px 9px / 5px 2px no-repeat; }
+html[data-look="timetable"] .home :is(.wins, .day-status > .small) { padding-left: var(--tx); text-align: left; color: var(--muted); }
+html[data-look="timetable"] .home .wins { margin-top: 14px; }
+html[data-look="timetable"] .home .day-status > .small { margin: 0; padding-block: 14px 2px; }
+html[data-look="timetable"] .home .day-status a { color: #fff; text-decoration: underline; }
+html[data-look="timetable"] .safety-line { justify-content: flex-start; padding-left: var(--tx); }
+html[data-look="timetable"] .safety-line p { text-align: left; }
+html[data-look="timetable"] .home .safety-line .btn { background: var(--bg-2); color: var(--text); }
+html[data-look="timetable"] .home .look-news { background: var(--bg-2); }
+/* The day, standing: each leg is a stretch of the line with its minutes on the right */
+html[data-look="timetable"] .home .day-status { position: relative; margin: 0; padding-bottom: 8px; }
+html[data-look="timetable"] .home .day-status:empty { min-height: 34px; }
+html[data-look="timetable"] :is(.home, .mega-stage) .day-status::after { content: ""; position: absolute; left: calc(var(--ax) - 15px); bottom: 0; width: 30px; height: 8px; background: var(--ln); }
+html[data-look="timetable"] :is(.home, .mega-stage) .day-status:has(.tt-legs)::after { content: none; }
+html[data-look="timetable"] :is(.home, .mega-stage) .day-status:has(.tt-legs) { background-image: none; }
+html[data-look="timetable"] :is(.home, .mega-stage) .day-status .today-line { padding: 24px 0 10px var(--tx); background: linear-gradient(var(--ln), var(--ln)) calc(var(--ax) - 4px) 0 / 8px 100% no-repeat; }
+html[data-look="timetable"] .today-line { gap: 2px 12px; }
+html[data-look="timetable"] .today-line b { font-size: 1.5rem; font-weight: 650; letter-spacing: -.03em; line-height: 1.15; }
+html[data-look="timetable"] .tt-legs { list-style: none; margin: 0; padding: 0; }
+html[data-look="timetable"] .tt-legs li { position: relative; display: flex; align-items: flex-end; justify-content: space-between; min-height: 44px; padding: 14px 0 0 var(--tx); color: var(--muted); line-height: 24px; }
+html[data-look="timetable"] .tt-legs li.now { color: var(--text); font-weight: 600; }
+html[data-look="timetable"] .tt-legs i { position: absolute; left: calc(var(--ax) - 4px); top: -12px; bottom: 12px; width: 8px; background: var(--ln-2); }
+html[data-look="timetable"] .tt-legs li:first-child i { top: 0; }
+html[data-look="timetable"] .tt-legs i b { position: absolute; inset: 0; background: var(--ln); transform-origin: top; transition: transform .6s var(--out); }
+html[data-look="timetable"] .tt-legs li::after { content: ""; position: absolute; left: calc(var(--ax) - 10px); bottom: 2px; width: 20px; height: 20px; border-radius: 50%; background: var(--hole); box-shadow: inset 0 0 0 5px var(--ln-2); z-index: 1; }
+html[data-look="timetable"] .tt-legs li.now::after { box-shadow: inset 0 0 0 5px var(--ln); }
+html[data-look="timetable"] .tt-legs li.done::after { background: var(--ln); -webkit-mask: none; box-shadow: none; }
+html[data-look="timetable"] .tt-legs li.done::before { content: ""; position: absolute; z-index: 2; left: calc(var(--ax) - 7px); bottom: 5px; width: 14px; height: 14px; background: var(--hole); -webkit-mask: var(--tick) center / contain no-repeat; mask: var(--tick) center / contain no-repeat; }
+/* The end of the line */
+html[data-look="timetable"] .tt-legs li:last-child:not(.done)::after { left: calc(var(--ax) - 15px); bottom: 8px; width: 30px; height: 8px; border-radius: 0; background: var(--ln-2); box-shadow: none; }
+html[data-look="timetable"] .home .tt-legs li { padding-right: var(--page); }
+html[data-look="timetable"] .card .tt-legs { --ax: 10px; --tx: 36px; margin-top: var(--s2); }
+html[data-look="timetable"] .tt-one { height: 8px; margin-top: var(--s2); background: var(--ln-2); overflow: hidden; }
+html[data-look="timetable"] .tt-one b { display: block; height: 100%; background: var(--ln); transform-origin: left; }
+html[data-look="timetable"] :is(.home, .mega-stage) .tt-one { margin: 4px 0 18px var(--tx); }
+
+/* The menu: the main places are stops, the tools have a sign */
+html[data-look="timetable"] #sidebar { width: min(84vw, 320px); padding-left: var(--side-l); padding-top: 0; }
+html[data-look="timetable"] .side-head { min-height: calc(var(--safe-t) + var(--s3) + 44px + 18px); margin: 0; padding: calc(var(--safe-t) + var(--s3)) 0 18px var(--tx); }
+html[data-look="timetable"] .side-head .iconbtn { background: var(--card-2); }
+html[data-look="timetable"] .wordmark { font-size: 1.5rem; font-weight: 700; letter-spacing: -.03em; }
+html[data-look="timetable"] #sidebar .side-main { position: relative; gap: 0; padding-bottom: 30px; }
+html[data-look="timetable"] #sidebar .side-main::after { content: ""; position: absolute; left: calc(var(--ax) - 15px); bottom: 0; width: 30px; height: 8px; background: var(--ln); }
+html[data-look="timetable"] #sidebar .side-main a { position: relative; min-height: 64px; padding: 0 0 0 var(--tx); font-size: 1.5rem; letter-spacing: -.03em; }
+html[data-look="timetable"] #sidebar .side-main a.active { background: none; font-weight: 700; }
+html[data-look="timetable"] #sidebar .side-main .icon { display: none; }
+html[data-look="timetable"] #sidebar .side-quick { margin-top: 22px; padding-top: 0; border: 0; }
+html[data-look="timetable"] #sidebar .side-quick :is(a, button) { min-height: 52px; padding: 0 0 0 calc(var(--ax) - 12px); gap: calc(var(--tx) - var(--ax) - 12px); font-weight: 500; }
+html[data-look="timetable"] #sidebar .side-quick .icon { width: 24px; height: 24px; color: var(--accent-sign); }
+
+/* Between two steps */
+html[data-look="timetable"] .mega-stage { padding-top: var(--s3); }
+html[data-look="timetable"] .mega-stage > h1 { font-size: 2.2rem; letter-spacing: -.035em; }
+html[data-look="timetable"] .mega-stage .day-status { position: relative; padding: 0 var(--page) 14px 0; background-color: var(--card); box-shadow: var(--lift); }
+html[data-look="timetable"] .mega-stage .day-status > .small { padding-left: var(--tx); margin-top: 14px; }
+html[data-look="timetable"] .facts li::before { width: 18px; height: 18px; -webkit-mask: var(--tick) center / contain no-repeat; mask: var(--tick) center / contain no-repeat; }
+
+/* ==== 4. Story and exams: the line leads through text, question and answers ==== */
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"]) .screen { position: relative; isolation: isolate; }
+html[data-look="timetable"][data-look] body :is(.scene-title, .exam-ask) { position: relative; margin: 0 calc(-1 * var(--side-r)) var(--s5) calc(-1 * var(--side-l)) !important; padding: 12px var(--side-r) 24px calc(var(--side-l) + var(--tx)); background-position: calc(var(--side-l) + var(--ax) - 4px) 0; box-shadow: 0 0 0 100vmax var(--head); clip-path: inset(0 -100vmax); }
+html[data-look="timetable"] .stack > * + :is(.scene-title, .exam-ask) { margin-top: var(--s5) !important; }
+html[data-look="timetable"] .story-head + div { padding-top: var(--s5); }
+html[data-look="timetable"] .story-head + div > .stack > .scene-title:first-child { margin-top: calc(-1 * var(--s5)) !important; }
+/* the line between two tiles */
+html[data-look="timetable"] :is(.card.question, .card.task-text) { position: relative; }
+html[data-look="timetable"] .options { position: relative; }
+html[data-look="timetable"] .options::before, html[data-look="timetable"] .story-question .card.question:first-child::after { content: ""; position: absolute; left: calc(var(--ax) - 4px); bottom: 100%; width: 8px; height: var(--s3); background: var(--ln); }
+html[data-look="timetable"] .exam-ask + .options::before, html[data-look="timetable"] .story-question .card.question:first-child::after { height: var(--s5); }
+html[data-look="timetable"] :is(.scene-title, .exam-ask) > * { position: relative; margin: 0 !important; }
+html[data-look="timetable"][data-look] body :is(.scene-title .section-title, .exam-kicker)::before { left: calc(var(--ax) - var(--tx) - 16px); }
+html[data-look="timetable"] :is(.scene-title .section-title, .exam-kicker) { min-height: 34px; padding-top: 6px; color: var(--head-text); font-weight: 500; }
+html[data-look="timetable"] :is(.scene-title .section-title, .exam-kicker)::before { top: 1px; }
+html[data-look="timetable"] .tt-before { padding: 0 0 12px; color: var(--head-muted); font-size: 1rem; line-height: 22px; }
+html[data-look="timetable"][data-look] body .tt-before::before { left: calc(var(--ax) - var(--tx) - 8px); top: 3px; width: 16px; height: 16px; background: var(--ln); box-shadow: none; }
+html[data-look="timetable"] .scene-title h2 { font-size: clamp(1.6rem, 8vw, 2.1rem); font-weight: 650; line-height: 1.08; letter-spacing: -.035em; }
+html[data-look="timetable"] .story-part { padding-left: var(--tx); }
+html[data-look="timetable"] .story-part + .story-part { padding-top: 1em; }
+html[data-look="timetable"] .story-part > :last-child { margin-bottom: 0; }
+html[data-look="timetable"] .stack > .scene-title + .story-part { margin-top: calc(-1 * var(--s5)); padding-top: var(--s5); }
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="play"], [data-view="mega"]) :is(.card.question, .card.task-text) { position: relative; padding-left: var(--tx); font-size: 1.125rem; line-height: 1.45; }
+html[data-look="timetable"] :is(.card.question, .card.task-text)::before { top: calc(var(--page) + 3px); }
+html[data-look="timetable"] #app .tt-exam .topbar { margin-bottom: 0; }
+html[data-look="timetable"][data-look] body .tt-exam .exam-line { margin: 0 calc(-1 * var(--side-r)) var(--s5) calc(-1 * var(--side-l)); padding: 4px var(--side-r) 10px calc(var(--side-l) + max(var(--tx), 0px)); background-color: var(--head); background-position: calc(var(--side-l) + var(--ax) - 4px) 0; --ln: #fff; box-shadow: 0 0 0 100vmax var(--head); clip-path: inset(0 -100vmax); }
+html[data-look="timetable"][data-look] body .tt-exam .exam-line:has(> [hidden]) { padding: 0; margin-bottom: var(--s4); }
+html[data-look="timetable"] .tt-exam:not([data-kind="oral"]):has(+ * + * .exam-ask) .exam-line { margin-bottom: 0; }
+html[data-look="timetable"] .tt-pips { display: flex; align-items: center; justify-content: space-between; height: 22px; background: linear-gradient(#7f8bf3, #7f8bf3) 0 50% / 100% 2px no-repeat; }
+html[data-look="timetable"] .tt-pips i { flex: none; width: 11px; height: 11px; border-radius: 50%; background: var(--head); box-shadow: inset 0 0 0 2px #a9b2ff; }
+html[data-look="timetable"] .tt-pips.many i { width: 6px; height: 6px; }
+html[data-look="timetable"] .tt-pips i.ok { background: #fff; box-shadow: none; }
+html[data-look="timetable"] .tt-pips i.bad { background: linear-gradient(#fff, #fff) 0 / 50% 100% no-repeat var(--head); box-shadow: inset 0 0 0 2px #fff; }
+html[data-look="timetable"] .tt-pips i.cur { width: 18px; height: 18px; background: var(--head-accent); box-shadow: inset 0 0 0 4px var(--head), 0 0 0 2px #fff; }
+html[data-look="timetable"] .tt-pips.many i.cur { width: 12px; height: 12px; box-shadow: 0 0 0 2px var(--head), 0 0 0 3px #fff; }
+html[data-look="timetable"] .exam-ask :is(h2, .as-h2) { font-size: clamp(1.25rem, 6vw, 1.6rem); font-weight: 650; line-height: 1.2; text-wrap: pretty; }
+html[data-look="timetable"] .exam-cell { background: var(--ln); color: #fff; }
+html[data-look="timetable"] .exam-cell:is(.open, .bad) { background: var(--card); color: var(--text); box-shadow: inset 0 0 0 2px var(--ln-2); }
+
+/* ==== 5. Matura: exam dates are the big stops, subjects branch off ==== */
+html[data-look="timetable"] #app :is(.tt-matura, .tt-edit) .topbar { margin-bottom: 0; }
+html[data-look="timetable"] :is(.tt-days, .plan-top) { position: relative; margin: 0 calc(-1 * var(--side-r)) var(--s5) calc(-1 * var(--side-l)); padding: 14px var(--side-r) 28px; box-shadow: 0 0 0 100vmax var(--head); clip-path: inset(0 -100vmax); }
+html[data-look="timetable"][data-look] body .tt-days { padding-left: calc(var(--side-l) + var(--tx)); background-position: calc(var(--side-l) + var(--ax) - 4px) 0; font-size: 1.125rem; font-weight: 500; }
+html[data-look="timetable"][data-look] body .tt-days::before { left: calc(var(--side-l) + var(--ax) - 16px); top: 14px; }
+html[data-look="timetable"] .tt-days b { display: block; margin-left: -.03em; font-size: clamp(3rem, 15.500vw, 4rem); font-weight: 650; line-height: 1; letter-spacing: -.05em; }
+html[data-look="timetable"] :is(.tt-matura:not(:has(.tt-days:not([hidden]))), .tt-edit:not(:has(.plan-top:not([hidden])))) .topbar { margin-bottom: var(--s5) !important; }
+html[data-look="timetable"] #panel-subjects > summary .small { display: none; }
+html[data-look="timetable"] #panel-subjects > .panel-body { padding-inline: 0 var(--page); }
+html[data-look="timetable"] .so-far { padding-left: var(--tx); }
+html[data-look="timetable"] #panel-subjects .group { position: relative; display: flex; flex-wrap: wrap; gap: 0 .35em; margin: 26px 0 8px; padding-left: var(--tx); font-size: 1rem; font-weight: 500; color: var(--muted); }
+html[data-look="timetable"] #panel-subjects .group::before { content: ""; position: absolute; left: calc(var(--ax) - 15px); top: 2px; width: 30px; height: 30px; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 7px var(--ln); }
+html[data-look="timetable"] #panel-subjects .group .small { font-size: inherit; }
+html[data-look="timetable"] .part-date { order: -1; flex: 0 0 100%; color: var(--text); font-size: 1.7rem; font-weight: 650; line-height: 1.25; letter-spacing: -.035em; }
+html[data-look="timetable"] .part-date::before { content: none; }
+html[data-look="timetable"] .subject-row { position: relative; min-height: 50px; padding: 10px 0 10px var(--tx); border: 0; }
+html[data-look="timetable"] .subject-row .mark { display: none; }
+html[data-look="timetable"] .subject-row::before { left: calc(var(--ax) - 8px); top: 50%; width: 16px; height: 16px; margin-top: -8px; box-shadow: inset 0 0 0 4px var(--ln); }
+html[data-look="timetable"] .subject-name { font-size: 1.0625rem; }
+html[data-look="timetable"] .subject-row[data-state="empty"] .grow { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 10px; }
+html[data-look="timetable"] .subject-row[data-state="empty"] :is(.bar, .icon) { display: none; }
+html[data-look="timetable"] .subject-row:is([data-state="new"], [data-state="started"]) { padding-bottom: 24px; }
+html[data-look="timetable"] .subject-row:is([data-state="new"], [data-state="started"])::before { display: none; }
+html[data-look="timetable"] .subject-row .bar.two { position: absolute; left: calc(var(--ax) + 4px); right: 8px; bottom: 10px; height: 6px; margin: 0; overflow: visible; background: var(--ln-2); }
+html[data-look="timetable"] .subject-row .bar.two i { top: -4px; bottom: -4px; }
+html[data-look="timetable"] .subject-row .bar.two::after { content: ""; position: absolute; right: -8px; top: -5px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 4px var(--ln-2); }
+html[data-look="timetable"] .soft { opacity: .5; }
+html[data-look="timetable"][data-look] #panel-subjects { background-color: var(--card); background-size: 8px calc(100% - 6px); }
+html[data-look="timetable"] #panel-subjects .legend { position: relative; margin: 0; padding: 22px 0 6px var(--tx); background: var(--card); display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; }
+html[data-look="timetable"] #panel-subjects .legend::before { content: ""; position: absolute; left: calc(var(--ax) - 15px); top: 0; width: 30px; height: 8px; background: var(--ln); }
+html[data-look="timetable"] #panel-subjects > .panel-body { background: linear-gradient(var(--card), var(--card)) 0 100% / 100% var(--page) no-repeat; box-shadow: 0 1px 0 var(--card); }
+
+/* ==== 6. Edit Mega Story: the day as a line of two stretches ==== */
+html[data-look="timetable"] .plan-top { padding-top: 0; }
+html[data-look="timetable"] :is(.tt-goal, .tt-part) { position: relative; padding-left: var(--tx); }
+html[data-look="timetable"] .tt-goal { padding-top: 6px; padding-bottom: 14px; }
+html[data-look="timetable"] .tt-goal::before { top: 38px; }
+html[data-look="timetable"] .tt-goal .small { font-size: 1rem; color: var(--text); }
+html[data-look="timetable"] .plan-goal { font-weight: 650; line-height: 1.05; letter-spacing: -.045em; }
+html[data-look="timetable"] .tt-part { display: flex; align-items: center; justify-content: space-between; gap: 14px; line-height: 1.3; }
+html[data-look="timetable"] .tt-part b { font-size: 1.35rem; font-weight: 650; letter-spacing: -.02em; }
+html[data-look="timetable"] .tt-part.vary { background-image: repeating-linear-gradient(var(--ln) 0 9px, transparent 9px 15px); }
+html[data-look="timetable"] .tt-part.vary::after { content: ""; position: absolute; left: calc(var(--ax) - 15px); bottom: 0; width: 30px; height: 8px; background: var(--ln); }
+html[data-look="timetable"] .plan-top > .plan-note { margin: 0; padding: 18px 0 0 var(--tx); background: none; color: var(--muted); }
+html[data-look="timetable"] .plan-top .plan-note a { text-decoration: underline; }
+html[data-look="timetable"] #panel-mega-active > .panel-body { padding: 0; }
+html[data-look="timetable"] #panel-mega-active > .panel-body > div > :not(.plan-active) { margin: 0 var(--page) var(--page); }
+html[data-look="timetable"] .plan-active { position: relative; margin: 0; padding: 12px var(--page) 22px var(--tx); }
+html[data-look="timetable"] .plan-active + .plan-active { margin: 0; padding-top: 14px; border: 0; }
+html[data-look="timetable"] .plan-active::before { top: 13px; }
+html[data-look="timetable"] .plan-active[data-state="open"]:first-child::before { top: 8px; }
+html[data-look="timetable"] .plan-active + .plan-active::before { top: 15px; }
+html[data-look="timetable"] .plan-active > .small:first-child { color: var(--accent-sign); font-weight: 600; }
+html[data-look="timetable"] .plan-active .plan-name { font-size: 1.2rem; font-weight: 650; line-height: 1.18; letter-spacing: -.02em; }
+html[data-look="timetable"] .plan-open .plan-name + .small { margin-top: 4px; }
+html[data-look="timetable"] .plan-open[style*="--scene"] .btn-row { margin-top: 0; }
+html[data-look="timetable"] .plan-open[style*="--scene"] .plan-name + .small::after { /* where in the story */
+  content: ""; display: block; height: 16px; margin: 8px 0 14px;
+  background: radial-gradient(circle, var(--accent) 3.500px, var(--ln) 4.200px 7.500px, transparent 8px) calc((var(--scene) - 1) / max(1, var(--scenes) - 1) * 100%) 0 / 16px 16px no-repeat,
+    linear-gradient(var(--ln), var(--ln)) 0 50% / calc((var(--scene) - 1) / max(1, var(--scenes) - 1) * 100%) 4px no-repeat, linear-gradient(var(--ln-2), var(--ln-2)) 0 50% / 100% 4px no-repeat;
+}
+html[data-look="timetable"] #panel-mega-order .plan-subject > summary { margin-left: -13px; gap: 13px; border: 0; }
+html[data-look="timetable"] #panel-mega-order .mark { width: 34px; height: 34px; }
+html[data-look="timetable"] #panel-mega-order .plan-block { position: relative; border: 0; margin-left: calc(-1 * var(--page)); padding-left: var(--tx); background: linear-gradient(var(--ln-2), var(--ln-2)) calc(var(--ax) - 4px) 0 / 8px 100% no-repeat; }
+html[data-look="timetable"] #panel-mega-order .plan-pick { position: static; min-height: 56px; }
+html[data-look="timetable"] #panel-mega-order .plan-pick > .num { position: absolute; left: calc(var(--ax) - 16px); top: 8px; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 3px var(--ln-2); color: var(--text); font-size: 13px; font-weight: 600; }
+html[data-look="timetable"] .plan-block:is([data-state="open"], [data-state="next"]) .plan-pick > .num { box-shadow: inset 0 0 0 3px var(--ln) !important; }
+html[data-look="timetable"] .plan-block[data-state="done"] .plan-pick > .num { background: var(--ln) !important; color: #fff !important; }
+html[data-look="timetable"] .knot { border-radius: 50%; width: 16px; height: 16px; margin-top: .25rem; }
+html[data-look="timetable"] .knot.vary { box-shadow: inset 0 0 0 4px var(--ln-2); }
+html[data-look="timetable"] .path > li:not(:last-child)::before { left: 5px; width: 6px; bottom: -.8rem; background: var(--ln-2); }
+html[data-look="timetable"] .topic-row.here { background: var(--card-2); }
+
+/* ==== 7. Movement: the line moves on by one stop ==== */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-look="timetable"] .scene-title:has(.tt-before) > * { animation: tt-on .45s var(--out) backwards; }
+  @keyframes tt-on { from { transform: translateY(46px); } }
+}
+
+@media (max-width: 480px) { html[data-look="timetable"] .exam-title .small, html[data-look="timetable"] .play-title .small { padding-left: var(--tx); } }
+html[data-look="timetable"] .exam-ask .exam-task { padding: 0; background: none; box-shadow: none; font-size: 1.2rem; }
+html[data-look="timetable"] .btn.btn-main:not(:has(> b)) { min-height: 60px; padding-block: 0; align-items: center; font-size: 1.2rem; }
+html[data-look="timetable"] .card .options::before { display: none; }
+/* Blue on blue without a hairline between */
+html[data-look="timetable"][data-look] body :is(.scene-title:first-child, .exam-line, .exam-ask, .tt-days, .plan-top) { top: -1px; position: relative; }
+
+html[data-look="timetable"] .day-status .today-line, html[data-look="timetable"] .day-status .today-line > * { white-space: normal; text-wrap: balance; }
+
+html[data-look="timetable"] #panel-subjects .legend .swatch { margin: 0; }
+html[data-look="timetable"][data-look] body .exam-ask { top: -2px; }
+
+/* ==== 8. Narrow phones and extra large text: on reading screens the line moves to the edge, and the text has the full width ==== */
+html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app { --ax: calc(9px - var(--side-l)); --tx: 0px; }
+html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(details, dialog, .mega-stage .day-status) { --ax: 22px; --tx: 50px; }
+html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"]) .screen::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: calc(-1 * var(--safe-b) - var(--s6)); left: calc(var(--ax) - 4px); width: 8px; background: var(--ln); }
+html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(.card.question, .card.task-text) { padding-left: var(--page); }
+html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app .options > .option { padding-left: var(--s4); }
+html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(.options, .options > .option, :is(.card.question, .card.task-text), .story-part) { background-image: none; }
+html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(.options, .options > .option)::before, html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(.card.question, .card.task-text)::after, html[data-look="timetable"][style*="125%"] body:is([data-view="play"], [data-view="mega"]) #app :is(.card.question, .card.task-text)::before { display: none; }
+html[data-look="timetable"][style*="125%"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app .options > .option:is(.picked, [aria-pressed="true"]):not(.right, .wrong) { box-shadow: inset 6px 0 0 var(--ln), var(--lift-s); }
+html[data-look="timetable"][style*="125%"][data-look] body :is(.scene-title .section-title, .exam-kicker)::before { left: calc(var(--ax) - 7px); top: calc(50% - 7px); width: 14px; height: 14px; box-shadow: inset 0 0 0 2px var(--head), 0 0 0 2px #fff; }
+html[data-look="timetable"][style*="125%"] body .screen[data-phase="intro"]::before { display: none; }
+html[data-look="timetable"][style*="125%"][data-look] body .tt-before::before { left: calc(var(--ax) - 6px); top: 6px; width: 12px; height: 12px; }
+html[data-look="timetable"][style*="125%"][data-look] body .story-question :is(.card.question, .card.task-text)::before { left: calc(var(--ax) - 8px); width: 16px; height: 16px; box-shadow: inset 0 0 0 4px var(--ln); }
+@media (max-width: 365px) {
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app { --ax: calc(9px - var(--side-l)); --tx: 0px; }
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(details, dialog, .mega-stage .day-status) { --ax: 22px; --tx: 50px; }
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"]) .screen::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: calc(-1 * var(--safe-b) - var(--s6)); left: calc(var(--ax) - 4px); width: 8px; background: var(--ln); }
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(.card.question, .card.task-text) { padding-left: var(--page); }
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app .options > .option { padding-left: var(--s4); }
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(.options, .options > .option, :is(.card.question, .card.task-text), .story-part) { background-image: none; }
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(.options, .options > .option)::before, html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app :is(.card.question, .card.task-text)::after, html[data-look="timetable"] body:is([data-view="play"], [data-view="mega"]) #app :is(.card.question, .card.task-text)::before { display: none; }
+html[data-look="timetable"] body:is([data-view="story"], [data-view="exam"], [data-view="trial"], [data-view="oral"], [data-view="play"], [data-view="mega"]) #app .options > .option:is(.picked, [aria-pressed="true"]):not(.right, .wrong) { box-shadow: inset 6px 0 0 var(--ln), var(--lift-s); }
+html[data-look="timetable"][data-look] body :is(.scene-title .section-title, .exam-kicker)::before { left: calc(var(--ax) - 7px); top: calc(50% - 7px); width: 14px; height: 14px; box-shadow: inset 0 0 0 2px var(--head), 0 0 0 2px #fff; }
+html[data-look="timetable"] body .screen[data-phase="intro"]::before { display: none; }
+html[data-look="timetable"][data-look] body .tt-before::before { left: calc(var(--ax) - 6px); top: 6px; width: 12px; height: 12px; }
+html[data-look="timetable"][data-look] body .story-question :is(.card.question, .card.task-text)::before { left: calc(var(--ax) - 8px); width: 16px; height: 16px; box-shadow: inset 0 0 0 4px var(--ln); }
+}
+/* Home is still being worked out: the button would jump under the finger. */
+html[data-look="timetable"] .home[data-state="loading"] .add-btn { visibility: hidden; }
+
+/* Edit: "Go on" with the block that was started last is the next thing to do. */
+html[data-look="timetable"] #app .plan-active:first-child .plan-open:nth-child(3) .btn:not(.ghost) { background: var(--accent); color: var(--accent-ink); }

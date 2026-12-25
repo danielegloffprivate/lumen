@@ -38,12 +38,20 @@ await step('first visit', async () => {
 });
 
 await step('offline', async () => {
+  await page.evaluate(async () => { await (await import('/js/core/look.js')).setLook('trail'); });
   await page.context().setOffline(true);
   for (const route of ['/', '/matura', '/settings', '/add']) {
     await page.goto(`${site.url}/?offline=${Math.random()}#${route}`);
     await started();
     if (await page.getByText('could not be loaded').count()) throw new Error(`${route} does not open`);
   }
+  // The look chosen before the connection went, and another one, chosen without a connection.
+  const on = () => page.evaluate(() => `${document.documentElement.dataset.look} ${document.querySelector('link[data-look-css]')?.sheet ? 'with' : 'without'} its styles`);
+  if (await on() !== 'trail with its styles') throw new Error(`the chosen look is not there offline: ${await on()}`);
+  await page.evaluate(async () => { await (await import('/js/core/look.js')).setLook('timetable'); });
+  await page.goto(`${site.url}/?offline=${Math.random()}#/`);
+  await started();
+  if (await on() !== 'timetable with its styles') throw new Error(`a look chosen offline is not there: ${await on()}`);
   await page.context().setOffline(false);
 });
 
@@ -67,6 +75,7 @@ await step('update waits for an exam in another tab', async () => {
   await reloads(() => exam.evaluate(() => document.body.classList.remove('immersive')));
   await started();
   if (await version() !== 'lumen-two') throw new Error('did not update when the exam was over');
+  if (await page.evaluate(() => document.documentElement.dataset.look) !== 'timetable') throw new Error('the look is gone after the update');
 });
 await exam.close();
 

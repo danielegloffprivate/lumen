@@ -13,7 +13,8 @@ import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
 import { loadResult } from '../core/results.js';
 import { langOf, blockQuestions, topicQuestions, look, needed } from './exam-core.js';
-import { examHead, pips, overview, comeBack, toTop } from './exam-parts.js';
+import { examHead, overview, comeBack, toTop } from './exam-parts.js';
+import { markBlock, subjectOfBlock } from './subject-mark.js';
 import { examResult } from './exam-result.js';
 
 export default async function examView(root, { kind, id }) {
@@ -24,6 +25,8 @@ export default async function examView(root, { kind, id }) {
   const mega = query().get('mega') === '1'; // started from Mega Story: return there
   const back = isBlock ? `/lb/${id}` : `/topic/${id}`;
   const title = (block || topic).title, lang = langOf(topic), pass = settings.passMark;
+  markBlock(root, block || topic);
+  const subject = subjectOfBlock(id);
   setTitle(`${isBlock ? 'Block exam' : 'Topic exam'}: ${title}`);
   const draw = async () => (isBlock ? blockQuestions(block, lang) : topicQuestions(await getBlocks(id), lang));
 
@@ -38,7 +41,7 @@ export default async function examView(root, { kind, id }) {
   let state = kept ? draft : await fresh();
   const total = () => state.questions.length;
   if (!total() && !old) {
-    root.append(examHead('Exam', title, mega ? '/' : back), h('div', { class: 'card stack' },
+    root.append(examHead({ kind: isBlock ? 'block' : 'topic', title: 'Exam', sub: title, back: mega ? '/' : back, subject }).el, h('div', { class: 'card stack' },
       h('p', null, 'This block has no exam questions yet.'),
       mega ? megaLink() : h('a', { class: 'btn', href: `#${back}` }, 'Back')));
     return;
@@ -46,10 +49,10 @@ export default async function examView(root, { kind, id }) {
 
   let timer = null, saver = null, result = null;
   const count = h('button', { class: 'btn exam-count num', hidden: true, onclick: () => show(total()) });
-  const line = h('div', { class: 'exam-line' });
   const alarm = h('div');
   const stage = h('div');
-  root.append(examHead(isBlock ? 'Block exam' : 'Topic exam', h('span', { lang }, title), mega ? '/' : back, count), line, alarm, stage);
+  const head = examHead({ kind: isBlock ? 'block' : 'topic', title: isBlock ? 'Block exam' : 'Topic exam', sub: h('span', { lang }, title), back: mega ? '/' : back, right: count, subject });
+  root.append(head.el, alarm, stage);
 
   // The expedition's words for this exam, also after a reload.
   const step = mega ? await openStep().catch(() => null) : null;
@@ -105,11 +108,11 @@ export default async function examView(root, { kind, id }) {
     const q = state.questions[at];
     count.textContent = `${at + 1} / ${total()}`;
     count.setAttribute('aria-label', `Question ${at + 1} of ${total()}. Overview of all questions`);
-    const paintLine = () => line.replaceChildren(pips(states(), at));
+    const paintLine = () => head.line(states(), at);
     paintLine();
 
     const onward = () => show(fromOverview ? total() : at + 1);
-    const next = h('button', { class: 'btn', onclick: () => field.leave(onward) });
+    const next = h('button', { class: 'btn exam-next', onclick: () => field.leave(onward) });
     const paint = (text) => {
       const open = look(q, state.answers[at]).open;
       next.textContent = open ? 'Skip for now' : text || 'Next';
@@ -121,12 +124,12 @@ export default async function examView(root, { kind, id }) {
     const field = q.exercise ? typed(q, at, paint, submit) : choices(q, at, paint);
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
       firstLook && mega ? [lead, h('p', { class: 'small muted' }, [`${facts()}.`, paper()].filter(Boolean).join(' '))] : null,
-      h('h1', { class: 'section-title exam-kicker' }, [`Question ${at + 1}`, q.label].filter(Boolean).join(' · ')),
-      q.exercise ? h('div', { class: 'card exam-task exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)) : h('h2', { class: 'exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)),
+      h('div', { class: 'stack exam-ask' }, h('h1', { class: 'section-title exam-kicker' }, [`Question ${at + 1}`, q.label].filter(Boolean).join(' · ')),
+        q.exercise ? h('div', { class: 'card exam-task exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)) : h('h2', { class: 'exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt))),
       field.el,
-      h('div', { class: 'btn-row' },
-        at > 0 && !fromOverview ? h('button', { class: 'btn', onclick: () => show(at - 1) }, 'Back') : null,
-        fromOverview ? h('button', { class: 'btn', onclick: () => show(total()) }, 'Overview') : null, next)));
+      h('div', { class: 'btn-row exam-nav' },
+        at > 0 && !fromOverview ? h('button', { class: 'btn exam-back', onclick: () => show(at - 1) }, 'Back') : null,
+        fromOverview ? h('button', { class: 'btn exam-all', onclick: () => show(total()) }, 'Overview') : null, next)));
     paint();
     toTop(stage);
   }
@@ -179,7 +182,7 @@ export default async function examView(root, { kind, id }) {
   function showOverview() {
     count.hidden = true;
     const now = states();
-    line.replaceChildren(pips(now));
+    head.line(now);
     stage.replaceChildren(overview(state.questions.map((q, k) => ({
       name: String(k + 1), text: q.prompt, lang: q.lang, state: now[k],
       note: look(q, state.answers[k]).notes.filter(Boolean)[0] || '',
@@ -196,7 +199,7 @@ export default async function examView(root, { kind, id }) {
 
   function grade() {
     count.hidden = true;
-    line.replaceChildren();
+    head.line();
     if (!timer) begin();
     result = examResult(stage, { kind, id, block, topic, mega, pass, state, saver, timer, back });
   }

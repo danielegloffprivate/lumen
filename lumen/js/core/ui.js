@@ -3,6 +3,7 @@ import { withMath } from '../math/render.js';
 import { icon } from './icons.js';
 import { holdButton } from './motion.js';
 import { openLayer } from './layers.js';
+import { slot } from './look.js';
 
 // Lumen shows no emojis. Our own labels have none; topics and packs may still carry some in their text.
 const EMOJI = /(?:\p{Emoji_Presentation}|\p{Extended_Pictographic}(?=\uFE0F)|[\u{1F000}-\u{1FAFF}])[\uFE0F\u200D\p{Emoji_Presentation}\p{Emoji_Modifier}]*\s?/gu;
@@ -58,6 +59,17 @@ let named = false;
 export function setTitle(text) { named = true; document.title = text ? `${plain(text)} · Lumen` : 'Lumen'; }
 /** Router only: was the title set since the last reset? titleWasSet(false) resets. */
 export const titleWasSet = (reset) => { if (reset === false) named = false; return named; };
+
+/** A look may draw a head as it likes, but every button and text it was given has to be in it: what is missing goes at its end. */
+export function keepParts(drawn, parts) {
+  if (drawn.el instanceof DocumentFragment) return drawn; // the Night map's own
+  for (const [name, el] of Object.entries(parts)) {
+    if (!el || drawn.el.contains(el)) continue;
+    console.warn(`This look forgot "${name}"`);
+    drawn.el.append(el);
+  }
+  return drawn;
+}
 
 let ids = 0;
 const newId = (what) => `${what}-${++ids}`;
@@ -140,11 +152,13 @@ export function dots(total, done, current = -1) {
  * "Where am I in this round", the same everywhere: segments and "2 of 8" on the right, under the title.
  * i counts from 0. done = finished steps if that is not i (i + 1 once this one is answered). extra = one more element, e.g. a clock.
  */
-export function progressSteps(i, n, { done = i, unit = 'Question', extra = null } = {}) {
+export const progressSteps = (i, n, { done = i, unit = 'Question', extra = null } = {}) =>
+  slot('roundHead', { i, n, done, unit, text: `${Math.min(i + 1, n)} of ${n}`, parts: extra ? { extra } : {} }, nightRound).el;
+function nightRound({ i, n, done, unit, text, parts }) {
   const segments = dots(n, done, done > i ? -1 : i);
   segments.setAttribute('aria-hidden', 'true');
-  return h('div', { class: 'progress-steps' }, segments, extra,
-    h('span', { class: 'num' }, srOnly(`${unit} `), `${Math.min(i + 1, n)} of ${n}`));
+  return h('div', { class: 'progress-steps' }, segments, parts.extra,
+    h('span', { class: 'num' }, srOnly(`${unit} `), text));
 }
 
 /**
@@ -284,7 +298,7 @@ export function scoreRing(score, max, { pass = 0.8 } = {}) {
     Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v));
     return el;
   };
-  svg.append(circle('var(--line)', `${c} ${c}`), circle(pct >= pass ? 'var(--good)' : 'var(--accent)', `${c * pct} ${c}`));
+  svg.append(circle('var(--line)', `${c} ${c}`), circle(pct >= pass ? 'var(--good)' : 'var(--accent-sign)', `${c * pct} ${c}`));
   return h('div', { class: 'score-ring' }, svg, h('b', null, percent(pct)));
 }
 

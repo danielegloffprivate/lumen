@@ -4,6 +4,8 @@ import { h, rich } from '../core/ui.js';
 import { getBlock, getTopic } from '../core/store.js';
 import { getGame } from '../core/registry.js';
 import { blockWork, fmtMin } from '../matura/plan.js';
+import { slot } from '../core/look.js';
+import { subjectKey } from './subject-mark.js';
 import { openStep, STORY_SCENES_PER_EPISODE, MINI_EPISODE } from '../matura/mega.js';
 
 export const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -16,13 +18,14 @@ const KIND = {
 };
 export const isStory = (step) => step.kind === 'story' || step.kind === 'continue';
 
-/** A step from nextStep() in words: { title, detail, min, subject, started }. */
+/** A step from nextStep() in words: { title, detail, min, subject, started }, and for looks { kind, subjectId, scene, scenes }. */
 export function describe(step, prog) {
   const scenes = step.block?.story?.scenes?.length || 0;
   const left = step.left?.scenes ?? scenes;
   const scene = Math.max(1, scenes - left + 1);
   return {
-    title: step.title, subject: step.subject?.name || '', min: step.min,
+    title: step.title, subject: step.subject?.name || '', min: step.min, kind: step.kind, subjectId: subjectKey(step.subject?.optionId),
+    ...(isStory(step) && scenes ? { scene, scenes } : {}),
     detail: isStory(step) && scenes ? `scene ${scene} of ${scenes}` : KIND[step.kind] || step.label || '',
     started: isStory(step) ? scene > 1 : !!prog?.get(step.block?.id)?.storyDone && step.kind === 'exam' && !!prog.get(step.block.id).examAttempts && !prog.get(step.block.id).restartedAt,
   };
@@ -36,7 +39,7 @@ export async function describeOpen(prog, step, subjects) {
   if (step && step.href.split('?')[0] === path) return { ...describe(step, prog), started: true };
   const block = open.blockId ? await getBlock(open.blockId) : null;
   const subject = subjects.find((s) => path === `#/oral/${s.slot}`) || null;
-  if (!block) return { title: subject?.name || 'Your last step', detail: subject ? KIND.oral : '', min: 0, subject: '', started: true };
+  if (!block) return { title: subject?.name || 'Your last step', detail: subject ? KIND.oral : '', min: 0, subject: '', kind: open.kind, subjectId: subjectKey(subject?.optionId), started: true };
   const slot = (await getTopic(block.topicId))?.subjectId;
   const p = prog.get(block.id) || {}, work = blockWork(block, p)?.step;
   const kind = open.kind;
@@ -46,32 +49,43 @@ export async function describeOpen(prog, step, subjects) {
   return { ...describe({ kind, block, title: block.title, min, left: { scenes: left }, subject: subjects.find((s) => s.slot === slot) }), started: true };
 }
 
-/** "Physik · scene 4 of 9 · about 8 min" */
-export const stepLine = (d) => [d.subject, d.detail, d.min ? about(d.min) : ''].filter(Boolean).join(' · ');
+/** "Physik · scene 4 of 9 · about 8 min", each part in its own span, so that a look can place it: s-subject, s-detail, s-min, s-sep. */
+export const stepLine = (d) => [['subject', d.subject], ['detail', d.detail], ['min', d.min ? about(d.min) : '']].filter(([, text]) => text)
+  .flatMap(([part, text], k) => [k ? h('span', { class: 's-sep' }, ' · ') : null, h('span', { class: `s-${part}` }, text)]);
 /** Titles of blocks are German (or in the language they teach). */
 export const lessonTitle = (text) => h('span', { lang: 'de' }, rich(text));
 
 /** Minutes left of the whole day; on a short day ("5 minutes today") still those of the normal one. */
 export const dayLeft = (ep) => ep.fullLeft;
 
+/** What the slots homeTop and dayLine know about the day. Minutes; the texts are the ones to show. */
+export function dayData(ep) {
+  const mini = !!ep.mini, over = ep.left <= 0, legs = ep.legs || [];
+  const now = over ? -1 : (ep.leg?.n || 1) - 1;
+  return {
+    mini, over, total: ep.total, left: Math.max(0, ep.left), share: ep.total ? 1 - Math.max(0, ep.left) / ep.total : 0,
+    text: mini ? (over ? 'Short day done' : `${fmtMin(Math.min(MINI_EPISODE, Math.max(1, ep.left)))} left of your 5 minutes`) : over ? 'Nothing left today' : `${fmtMin(ep.left)} left today`,
+    side: mini ? `${fmtMin(dayLeft(ep))} left in the full day` : !over && ep.leg?.of > 1 ? `Leg ${ep.leg.n} of ${ep.leg.of}` : '',
+    legs: legs.map((l, k) => ({ n: k + 1, goal: l.goal, done: l.done, finished: legDone(l), now: k === now })),
+    legsText: `${legs.filter(legDone).length} of ${plural(legs.length, 'leg')} done`,
+  };
+}
+/** The day as every screen shows it: the line and the legs, or one of them. Drawn new each time. */
+export const dayPart = (ep, { line = true, legs = true } = {}) =>
+  slot('dayLine', { ...dayData(ep), show: { line, legs } }, nightDay).el;
+function nightDay({ show, ...d }) {
+  const el = document.createDocumentFragment();
+  if (show.line) el.append(dayLine(d));
+  if (show.legs && d.legs.length) el.append(legBar(d));
+  return { el, update() {} };
+}
+
 /** The whole day in one line, always the same words: what is left in total and which leg you are in. */
-export function dayLine(ep) {
-  if (ep.mini) {
-    const short = ep.left > 0 ? `${fmtMin(Math.min(MINI_EPISODE, Math.max(1, ep.left)))} left of your 5 minutes` : 'Short day done';
-    return h('p', { class: 'today-line' }, h('b', { class: 'num' }, short), h('span', { class: 'num' }, `${fmtMin(dayLeft(ep))} left in the full day`));
-  }
-  if (ep.left <= 0) return h('p', { class: 'today-line' }, h('b', { class: 'num' }, 'Nothing left today'));
-  const leg = ep.leg?.of > 1 ? `Leg ${ep.leg.n} of ${ep.leg.of}` : '';
-  return h('p', { class: 'today-line' }, h('b', { class: 'num' }, `${fmtMin(ep.left)} left today`), leg ? h('span', { class: 'num' }, leg) : null);
-}
+const dayLine = (d) => h('p', { class: 'today-line' }, h('b', { class: 'num' }, d.text), d.side ? h('span', { class: 'num' }, d.side) : null);
 /** One piece per leg; each fills while you work on it. */
-export function legBar(ep) {
-  if (!ep.legs?.length) return null;
-  const n = ep.legs.filter(legDone).length;
-  return h('div', { class: 'legs', role: 'img', 'aria-label': `${n} of ${plural(ep.legs.length, 'leg')} done` },
-    ep.legs.map((l) => h('i', { style: { flexGrow: Math.max(1, l.goal) } },
-      h('b', { style: { transform: `scaleX(${Math.max(0, Math.min(1, l.done / Math.max(1, l.goal)))})` } }))));
-}
+const legBar = (d) => h('div', { class: 'legs', role: 'img', 'aria-label': d.legsText },
+  d.legs.map((l) => h('i', { style: { flexGrow: Math.max(1, l.goal) } },
+    h('b', { style: { transform: `scaleX(${Math.max(0, Math.min(1, l.done / Math.max(1, l.goal)))})` } }))));
 export const legDone = (l) => l.done >= l.goal - 0.5;
 
 /** What a list of activities adds up to, as short true sentences: ["1 story finished", "14 of 18 answers right"]. */

@@ -1,0 +1,16 @@
+/* Inter Tight, SIL Open Font License 1.1 (licence text: OFL-*.txt in this folder).
+   Source: github.com/google/fonts, folder ofl/. Changed: cut to the characters Lumen uses and to the weights below.
+   Tabular figures: digits only, ":" and "," stay narrow.
+   Signs a font does not have in full (superscripts, subscripts, Greek ...) are left out as a group,
+   so that a formula does not change font halfway; the system font draws them.
+   "... Fallback" is a font of the device, scaled so that lines keep their length while the real font loads.
+   Use: font-family: "Inter Tight", "Inter Tight Fallback", system-ui, sans-serif. */
+
+@font-face { font-family: "Inter Tight"; src: url("inter-tight.woff2") format("woff2"); font-weight: 400 750; font-display: swap;
+  unicode-range: U+20-1B1, U+218-32F, U+391-3D1, U+1D49-1D63, U+2000-20AC, U+2113, U+2190-21B3, U+21D2-21D4, U+2205, U+2211-2212, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+232B, U+25CF, U+2713, U+2717; }
+@font-face { font-family: "Inter Tight Fallback"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"); font-weight: 400 549;
+  size-adjust: 96.2%; ascent-override: 100.7%; descent-override: 25.1%; line-gap-override: 0%;
+  unicode-range: U+20-1B1, U+218-32F, U+391-3D1, U+1D49-1D63, U+2000-20AC, U+2113, U+2190-21B3, U+21D2-21D4, U+2205, U+2211-2212, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+232B, U+25CF, U+2713, U+2717; }
+@font-face { font-family: "Inter Tight Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); font-weight: 550 900;
+  size-adjust: 95.1%; ascent-override: 101.8%; descent-override: 25.4%; line-gap-override: 0%;
+  unicode-range: U+20-1B1, U+218-32F, U+391-3D1, U+1D49-1D63, U+2000-20AC, U+2113, U+2190-21B3, U+21D2-21D4, U+2205, U+2211-2212, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+232B, U+25CF, U+2713, U+2717; }

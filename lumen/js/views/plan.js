@@ -6,7 +6,7 @@ import { dayKey } from '../core/store.js';
 import { loadPlan, examParts, setPlanSettings, fmtMin, DEFAULT_LZ_MIN, MAX_DAY } from '../matura/plan.js';
 import { episodeToday } from '../matura/mega.js';
 import { render } from '../core/router.js';
-import { changeText, dayLeft, dayLine, legBar, plural, setupLink, shortLine } from './mega-parts.js';
+import { changeText, dayLeft, dayPart, plural, setupLink, shortLine } from './mega-parts.js';
 
 const DAY = 864e5;
 // Changing a date leads back here; what is missing at the very start goes on in the Mega Story (setupLink).
@@ -45,7 +45,7 @@ function todayCard(plan, ep, activity) {
   const left = dayLeft(ep);
   return h('div', { class: 'card hero stack fade-in' },
     h('h2', null, left > 0 ? 'Today' : 'Done for today'),
-    h('div', { class: 'day-status' }, dayLine(ep), legBar(ep)),
+    h('div', { class: 'day-status' }, dayPart(ep)),
     h('p', { class: 'plan-say' }, sentence(plan, ep, activity)), shortLine(plan),
     left > 0 ? h('a', { class: 'btn primary block', href: '#/mega?go=1' }, ep.state === 'new' ? 'Start Mega Story' : 'Continue Mega Story') : null);
 }

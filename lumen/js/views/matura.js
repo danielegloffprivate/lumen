@@ -1,6 +1,8 @@
 // Matura: all subjects and how far you are, then plan and setup, statistics, and at the end the story's settings and saves.
-import { h, rich, topbar, panel, fold, mark, empty } from '../core/ui.js';
+import { h, rich, topbar, panel, fold, mark, empty, keepParts } from '../core/ui.js';
 import { icon } from '../core/icons.js';
+import { slot } from '../core/look.js';
+import { subjectKey } from './subject-mark.js';
 import { getTopics, progressMap, getActivity, getTrials } from '../core/store.js';
 import { loadMatura, subjectState } from '../matura/model.js';
 import { performance, ranking, MIN_ANSWERS } from '../matura/performance.js';
@@ -13,9 +15,13 @@ import { daysUntil } from '../data/matura.js';
 const pct = (x) => `${Math.round(x * 100)}%`;
 
 export default async function maturaView(root) {
-  root.append(topbar('Matura', { back: null }));
+  const parts = { bar: topbar('Matura', { back: null }) };
+  const data = { state: 'loading', next: null, dates: [], soFar: '', parts };
+  const head = keepParts(slot('maturaHead', data, ({ parts: p }) => ({ el: p.bar, update() {} })), parts);
+  root.append(head.el);
   const [topics, prog, activity, { config, subjects }] = await Promise.all([getTopics({ includeHidden: true }), progressMap(), getActivity(), loadMatura()]);
   if (!config.configured) {
+    head.update(Object.assign(data, { state: 'setup' }));
     root.append(empty('matura', 'Set up your Matura', 'A few short questions about your subjects and exam dates. Then you can start.',
       h('a', { class: 'btn primary', href: '#/matura/setup' }, 'Set up my Matura')));
     return;
@@ -33,11 +39,12 @@ export default async function maturaView(root) {
   /* ---- Subjects ---- */
   const done = new Map(states.map((st) => [st, soFar(st, prog)]));
   const all = [...done.values()].reduce((s, x) => ({ scenes: s.scenes + x.scenes, stories: s.stories + x.stories, blocks: s.blocks + x.blocks }), { scenes: 0, stories: 0, blocks: 0 });
+  head.update(Object.assign(data, { state: 'ready', next: nextDate(config), dates: [1, 2].map((part) => examDate(config, part)), soFar: all.scenes ? progressText(all) : '' }));
   const list = h('div');
   if (all.scenes) list.append(h('p', { class: 'so-far' }, h('b', null, 'So far: '), progressText(all), '.'));
   for (const part of [1, 2]) {
-    list.append(h('h3', { class: 'group' }, part === 1 ? 'First part ' : 'Second part ', h('span', { class: 'small muted', lang: 'de' }, `(${part}. Teilprüfung)`), partDate(config, part)),
-      h('div', { class: 'rows' }, states.filter((s) => s.subject.part === part).map((st) => subjectRow(st, done.get(st)))));
+    list.append(h('h3', { class: 'group', 'data-part': part }, part === 1 ? 'First part ' : 'Second part ', h('span', { class: 'small muted', lang: 'de' }, `(${part}. Teilprüfung)`), partDate(config, part)),
+      h('div', { class: 'rows', 'data-part': part }, states.filter((s) => s.subject.part === part).map((st) => subjectRow(st, done.get(st)))));
   }
   list.append(h('div', { class: 'row small muted legend' }, h('i', { class: 'swatch soft' }), 'learned in stories', h('i', { class: 'swatch' }), 'exam passed'));
   root.append(panel('subjects', 'Subjects', { summary: nextExam(config) }, list));
@@ -95,7 +102,11 @@ function subjectRow(st, d) {
   const text = !st.blocks.length ? 'No blocks yet' : d.scenes ? progressText(d) : 'Not started yet';
   // A bar over everything the exam asks: parts without blocks stay empty.
   const width = (x) => (x ? `max(4px, ${pct(x * st.coveredPct)})` : '0');
-  return h('a', { class: 'list-row', href: `#/subject/${st.subject.slot}` }, mark({ name: st.subject.name.split(' (')[0] }),
+  return h('a', {
+    class: 'list-row subject-row', href: `#/subject/${st.subject.slot}`, 'data-subject': subjectKey(st.subject.optionId),
+    'data-state': !st.blocks.length ? 'empty' : d.scenes ? 'started' : 'new', // for looks, with the two shares of the bar (0 to 1)
+    style: `--learned:${(d.learned * st.coveredPct).toFixed(4)};--passed:${(d.passed * st.coveredPct).toFixed(4)}`,
+  }, mark({ name: st.subject.name.split(' (')[0] }),
     h('div', { class: 'grow' }, h('b', { class: 'subject-name', lang: 'de' }, st.subject.name),
       h('div', { class: 'small muted' }, text, st.blocks.length && open ? `, ${open} of ${st.total} Lernziele without blocks` : ''),
       h('div', { class: 'bar two', 'aria-hidden': 'true' }, h('i', { class: 'soft', style: { width: width(d.learned) } }), h('i', { style: { width: width(d.passed) } }))),
@@ -103,18 +114,24 @@ function subjectRow(st, d) {
 }
 
 const inDays = (d) => (d === 0 ? 'today' : d === 1 ? 'tomorrow' : `in ${d} days`);
-function nextExam(config) {
-  const next = ['part1', 'part2'].map((k) => ({ days: daysUntil(config.dates?.[k]), assumed: config.assumed?.[k] }))
-    .filter((x) => x.days != null && x.days >= 0).sort((a, b) => a.days - b.days)[0];
-  return next ? `Next exam ${inDays(next.days)}${next.assumed ? ' (assumed date)' : ''}` : 'No exam date ahead';
-}
-function partDate(config, part) {
+/** One of the two parts: { part, iso, days, text, over, assumed }, or null without a date. */
+function examDate(config, part) {
   const key = config.dates?.[`part${part}`] ? `part${part}` : `part${3 - part}`;
   const iso = config.dates?.[key];
   if (!iso) return null;
   const days = daysUntil(iso);
   const text = new Date(`${iso}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-  return h('span', { class: 'part-date' }, days < 0 ? `over since ${text}` : `${text}${config.assumed?.[key] ? ' (assumed)' : ''}`);
+  return { part, iso, days, text, over: days < 0, assumed: !!config.assumed?.[key] };
+}
+/** The next exam, with its line of text, or null when no date is ahead. */
+function nextDate(config) {
+  const next = [1, 2].map((p) => examDate(config, p)).filter((x) => x && !x.over).sort((a, b) => a.days - b.days)[0];
+  return next ? { ...next, line: `Next exam ${inDays(next.days)}${next.assumed ? ' (assumed date)' : ''}` } : null;
+}
+const nextExam = (config) => nextDate(config)?.line || 'No exam date ahead';
+function partDate(config, part) {
+  const d = examDate(config, part);
+  return d && h('span', { class: 'part-date' }, d.over ? `over since ${d.text}` : `${d.text}${d.assumed ? ' (assumed)' : ''}`);
 }
 
 const pageLink = (href, ic, title, text) => h('a', { class: 'list-row', href }, h('span', { class: 'mark', 'aria-hidden': 'true' }, icon(ic, 20)),
