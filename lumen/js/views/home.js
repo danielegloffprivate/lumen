@@ -11,7 +11,7 @@ import { onSyncState } from '../sync/service.js';
 import { loadDraft } from '../core/drafts.js';
 import { savedRound } from './echo.js';
 import { ASK, STEPS, isOpen } from './setup-rules.js';
-import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsText, safetyLine, whereYouWere, changeText, about,
+import { describe, describeOpen, stepLine, lessonTitle, dayLine, legBar, winsText, safetyLine, about,
   setupLink, shortLine } from './mega-parts.js';
 
 export default async function home(root) {
@@ -42,7 +42,7 @@ export default async function home(root) {
     const my = ++seq;
     day = dayKey();
     const ctx = await loadPlan();
-    const { plan, prog, activity, subjects } = ctx;
+    const { plan, prog, subjects } = ctx;
     const stale = () => gone || my !== seq;
     if (stale()) return;
     if (!plan.ready) {
@@ -53,8 +53,8 @@ export default async function home(root) {
     const ep = await episodeToday(plan);
     const cliff = ep.state === 'new' ? (await getMega()).cliff : null; // last night's teaser comes true
     const { episode: next, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer: cliff && cliff.date !== day ? cliff.slot : null });
-    const [open, round, back, won] = await Promise.all([
-      describeOpen(prog, next, subjects), savedRound(), whereYouWere(activity), getWins().then((w) => winsText(w.week)),
+    const [open, round, won] = await Promise.all([
+      describeOpen(prog, next, subjects), savedRound(), getWins().then((w) => winsText(w.week)),
     ]);
     if (stale()) return;
 
@@ -74,11 +74,8 @@ export default async function home(root) {
     else today.replaceChildren(h('p', { class: 'small muted' }, 'Your time for today is worked out when the blocks are here.'));
     small.hidden = done || ep.mini || !d || ep.left <= MINI_EPISODE;
     whole.hidden = !ep.mini;
-    // Never a count of missed days: only what is safe, and where it goes on.
-    fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. ${plan.total.short ? 'That is enough for one day.' : 'Enough to stay on course.'}`]
-      : back?.long ? ['Good to see you again. Everything you finished is saved.', ...(back.title ? [' You were at ', lessonTitle(back.title), '.'] : [])]
-        : ep.fresh ? ['All your blocks are done. A short day keeps them fresh.'] : changeText(plan) ? [changeText(plan)]
-          : back?.title && !open ? ['Last time: ', lessonTitle(back.title)] : []));
+    // Below the greeting only at the end of the day: before that, the room belongs to the map.
+    fill(where, ...(done ? [ep.mini ? 'A short day counts as well.' : `${fmtMin(plan.today.done)} studied. ${plan.total.short ? 'That is enough for one day.' : 'Enough to stay on course.'}`] : []));
     fill(wins, ...(won.length ? [h('b', null, 'This week: '), won.join(', ')] : []));
     map.progress(ep.total ? 1 - Math.max(0, ep.left) / ep.total : 0);
   }
@@ -118,20 +115,20 @@ function greeting() {
   return hr >= 4 && hr < 12 ? 'Good morning' : hr >= 12 && hr < 18 ? 'Good afternoon' : 'Good evening';
 }
 
-// Mira's map: contour lines around the summit. The trail lights up as today's episode fills.
+// Mira's map: contour lines around the summit, which stands in the middle (212 = 22 + 380 / 2). The trail lights up as today's episode fills.
 function expeditionMap() {
-  const rings = Array.from({ length: 9 }, (_, k) => {
+  const rings = Array.from({ length: 14 }, (_, k) => { // the outer ones only show where the map is wider than high
     const r = 16 + k * 21;
     const pts = Array.from({ length: 72 }, (_, i) => {
       const a = (i / 72) * Math.PI * 2;
-      const w = 1 + (k / 9) * (0.16 * Math.sin(2 * a + 0.6 + k * 0.12) + 0.1 * Math.sin(3 * a - 1 + k * 0.2) + 0.05 * Math.sin(5 * a + k * 0.35));
+      const w = 1 + (Math.min(k, 9) / 9) * (0.16 * Math.sin(2 * a + 0.6 + k * 0.12) + 0.1 * Math.sin(3 * a - 1 + k * 0.2) + 0.05 * Math.sin(5 * a + k * 0.35));
       return `${(212 + r * w * 1.12 * Math.cos(a)).toFixed(1)} ${(112 + r * w * Math.sin(a)).toFixed(1)}`;
     });
-    return `<path d="M${pts.join('L')}Z" opacity="${(0.95 - k * 0.085).toFixed(2)}"/>`;
+    return `<path d="M${pts.join('L')}Z" opacity="${Math.max(0.2, 0.95 - k * 0.085).toFixed(2)}"/>`;
   }).join('');
   const trail = 'M28 292C70 286 62 236 104 232S150 262 172 222 128 172 168 160 214 158 212 112';
   const el = h('div', { class: 'map', 'aria-hidden': 'true' });
-  el.innerHTML = `<svg viewBox="0 0 360 310" fill="none"><g class="contours">${rings}</g>
+  el.innerHTML = `<svg viewBox="22 0 380 310" fill="none"><g class="contours">${rings}</g>
     <path class="trail" d="${trail}"/><path class="trail lit" pathLength="1" d="${trail}"/>
     <circle class="summit" cx="212" cy="112" r="5.500"/></svg>`;
   const lit = el.querySelector('.lit');

@@ -115,14 +115,17 @@ self.addEventListener('fetch', (e) => {
   else if (FILES[path]) e.respondWith(serve(req, path));
 });
 
+/** iPhones keep scripts in memory and may take an old one after an update, without asking here. no-cache: always ask. */
+const ask = (res) => { const headers = new Headers(res.headers); headers.set('cache-control', 'no-cache'); return new Response(res.body, { headers }); };
+
 async function serve(req, path) {
   const cache = await caches.open(CACHE);
   const hit = await cache.match(keyOf(path));
-  if (hit) return hit;
+  if (hit) return ask(hit);
   try {
     const res = await download(path);
     cache.put(keyOf(path), res.clone()).catch(() => { /* storage full: still works online */ });
-    return res;
+    return ask(res);
   } catch (err) {
     // A newer version was published in the meantime. Code must not mix, so the page asks again after the update; data may.
     self.registration.update().catch(() => {});
