@@ -7,3 +7,4 @@
 - Things to watch: B5 said "Kuba an Deutschland verkaufen" 1870 (Germany founded 1871 - check once taught). Does a later block explain Aufklärung, Franz. Revolution, Wiener Kongress, Heilige Allianz?
 - Day 1 done, slept; now day 2 (29.12.26).
 - After day: diary, state, then "sleep" and "look".
+- RULE (LEARNER.md last section): knowledge file = only screen content, complete but short, after each block; doubts to issues.md; exam answers only from knowledge file.

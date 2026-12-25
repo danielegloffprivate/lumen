@@ -32,3 +32,18 @@
 - Modus: Indikativ, Konjunktiv, Imperativ. Konj I = Infinitivstamm+e (er gehe, sie habe): indirekte Rede, sagt nichts ueber Wahrheit. Gleich wie Indikativ -> Konj II (sie kaemen, haetten).
 - Konj II vom Praeteritum + Umlaut (floege, saenge): Unwirkliches. Schwache Verben (-te) -> wuerde + Inf. haette geschlafen = K II Plusq; sei gekommen = K I Perfekt.
 - Vorgangspassiv werden+Part, Zustandspassiv sein+Part.
+## Ergänzungen zu 01-1 bis 03-2 (aus denselben Bildschirmen)
+- 01-1: Dispositio-Beispiel: Einstieg mit Bild, drei Argumente, Gegenargument, Schluss mit Forderung/Appell. Ethos-Beispiel: eigene Erfahrung nennen; Pathos: konkrete Szene, die Mitleid weckt; Logos: Statistik -> Schritt für Schritt Forderung. Erst Vertrauen, dann Gründe, dann Gefühl. Umgehen mit Einwand: Grund nennen, der zum Einwand passt. [ʃ] = sch-Laut, [ç] Ich-Laut, [x] Ach-Laut, [ʔ] Knacklaut, [ɐ] = -er. Buch->Bücher wechselt von Ach- zu Ich-Laut. «Fenster» s-t, weil nicht am Wortanfang.
+- 02-1: Reform sollte Schreiben vereinfachen; Rat löste 2004 die Zwischenstaatliche Kommission ab; Schulen D neue Fassung seit Aug. 2006. «Ich komme morgen» klein. Stoff+Fetzen = Stofffetzen. ck/ch bleiben beisammen (Bä-cker). 
+- 05-1: «traf» unter treffen, «war» unter sein, «Häusern» unter Haus. Homonyme: Hinweis in Klammern, z.B. «Bank (Geldinstitut)». Duden starb 1911. «Tag» steht vor «Tagebuch». liegen-lag-gelegen, legen-legte-gelegt, lügen-log-gelogen.
+- 03-1: Fragen: wer/was, wessen, wem, wen/was. «Den Hund beisst der Briefträger»: Fall zeigt Subjekt, nicht der Platz. Kern des Subjekts zählt: «Die Liste mit den Namen liegt». Wegen des Sturms = Adverbial des Grundes. Genitiv kann Attribut (Dach des Hauses) oder Objekt (gedenken der Opfer) sein. mit + Dativ.
+- 03-2: Indikativ = wirklich, Imperativ = Befehl. Konjunktiv II nach wenn: «Wenn ich Zeit hätte, käme ich» = ich habe keine Zeit. Im Aktiv handelt das Subjekt, im Passiv steht das Geschehen im Zentrum. für + Akkusativ, in/mit/nach + Dativ (Beispiele).
+## 03-3 Satzbau
+- Finites Verb = mit Personalendung; infinit = Infinitiv, Partizip. Vorfeld = Platz davor, genau ein Satzglied.
+- Verbzweitstellung (V2): Aussagesatz, Ergänzungsfrage (W-Frage: Fragewort im Vorfeld). Verberststellung (V1): Entscheidungsfrage (ja/nein), Imperativ (meist ohne Subjekt; Höflichkeitsform «Nehmen Sie Platz!»). Verbletztstellung: Nebensatz.
+- Satzklammer: links finites Verb, rechts infinite Teile/abgetrennte Vorsilbe (kommt … an). Dazwischen Mittelfeld: Neues/Wichtiges eher hinten; neutral Nom - Dat - Akk.
+- Nebensatz: Subjunktion (dass, weil, ob, falls, obwohl) = linke Klammer, alle Verben rechts. Nebenordnend: und, aber, oder.
+- Relativsatz = Attributsatz: beschreibt Nomen, Relativpronomen richtet sich nach dem Nomen; Fall nach Verb («die Frau, der ich geholfen habe»). Relativ-/Fragewörter stehen im Vorfeld des Nebensatzes.
+- falls = Konditionalsatz (Bedingung), obwohl = Konzessivsatz (Einräumung), ob = indirekter Fragesatz.
+- 05-1 (Übung): Lemmatisierung = gebeugte Formen auf Grundform zurückführen und die Lemmata ordnen.
+  Lemmastrecke = Folge direkt aufeinanderfolgender Lemmata.

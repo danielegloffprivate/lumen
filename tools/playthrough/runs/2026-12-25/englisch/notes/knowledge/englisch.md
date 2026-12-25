@@ -7,7 +7,7 @@
 - Setting = time + place, can carry mood/deeper meaning, mirror emotions (rain = sadness, melting ice = reconciliation).
 - Irony: dramatic (audience knows more than character -> tension), verbal (say the opposite of what is meant), situational (event is opposite of expected).
 - Self-monitoring: notice confusion, repair (reread, sum up). Determining importance: find key ideas, summarise.
-## Block 2 (01-2?) Narrator and point of view
+## Block 2 Narrator and point of view
 - Author = real person; narrator = voice created in the text. Never say "the author hates..." -> "the narrator dismisses ...".
 - First-person: I/we, takes part, only knows own view -> closeness + suspense. Third limited: he/she, one mind. Omniscient = all-knowing, many minds (19th c. novels: Dickens, Tolstoy, George Eliot).
 - Objective narration = camera, only actions and speech; subjective gives thoughts. Multiple points of view: chapter by chapter (A Song of Ice and Fire).
@@ -19,8 +19,8 @@
 - 3000 families ~95% of spoken English, minimal reading (Laufer 1992); 5000 reading for pleasure; 8000 = 98% (ideal). GSL: Michael West 1953, 2000 words, old (shilling); New GSL 2013, based on a corpus.
 - Knowing a word: spelling (orthography), sound (phonology), meaning, register (formal/neutral/informal), collocation (heavy rain, not strong rain), grammar, morphology. information has no plural; beautiful.
 - Learning: rote learning (many, abstract words), spaced repetition with flashcards, keyword method (concrete words, funny picture).
-- False friends: gift=Geschenk; chef=Koch; become=werden, get=bekommen; actual=real, current=aktuell; bald=without hair; soon=bald.
-- (exercise) bank = Bank/Ufer (bench = Sitzbank); spring = Frühling/Quelle/Feder; shore, vein = Ader, mattress
+- False friends: gift=a present (German Gift = poison); chef=a cook (German Chef = boss); become=werden, get=bekommen; actual=real, current=aktuell; bald=without hair; soon=bald.
+- (exercise) bank: several meanings: river bank, blood bank, bank with an account; NOT the seat in a park (that is a bench) = false friend. spring: a noun and a verb; season after winter, cold water in the mountains, part of a mattress. Partners around a word show which sense is meant. Spaced repetition: today, in three days, in a week; repeat shortly before you forget; works against the curve of forgetting.
 ## Block 4 Author, title, genre, period
 - 4 labels: author, title, genre (novel=prose, play=drama, poem=poetry), period (the date decides).
 - Periods: Old English 449-1066 (Beowulf, verse epic); Middle English -1485; Tudor -1603; Stuart 1603-1714; Romanticism 1798-1837; Victorian 1837-1901; Modernism c.1901-1939; late/post-modernism 1940-2000.
@@ -36,4 +36,12 @@
 - English Renaissance c.1500-1660: Elizabethan (Elizabeth I 1558-1603), Jacobean (James I 1603-1625), Caroline (Charles I from 1625). Shakespeare 1564-1616: Hamlet, Othello, Macbeth, King Lear, The Tempest (Jacobean: Lear, Macbeth, Tempest), Romeo and Juliet mid-1590s; First Folio 1623. Drama + poetry.
 - 1642 theatres closed, 1649 Charles I executed, 1660 Charles II = Restoration. Milton Paradise Lost 1667 (epic poem, Adam and Eve, blind). Bunyan The Pilgrim's Progress 1678.
 - 18th c. = rise of the novel: Defoe Robinson Crusoe 1719; Swift Gulliver's Travels 1726 (satire = attacks faults by ridicule; Lilliput); Richardson Pamela 1740 (novel in letters, servant girl).
-- Age of Sensibility 1745-1798 (feeling over reason): Walpole The Castle of Otranto 1764 -> Gothic fiction.
+- Age of Sensibility 1745-1798 (feeling over reason): Walpole The Castle of Otranto 1764 -> Gothic fiction (ghostly castle).
+- Also named in the summary list only: Renaissance: Marlowe, Spenser; Interregnum 1649-1660 (no king); Caroline 1625-1649; Restoration: Dryden. Jacobus = Latin for James. Shakespeare's career c.1585-1613, so only 'English Renaissance' covers all.
+## Block 6 Topic, main idea, details
+- Topic = short label of a few words; repeated words are a clue ("school uniforms"). Main idea = key point the author makes about the topic ("School uniforms reduce pressure to wear expensive brands"). Topic sentence = the sentence that states it; mostly first, also middle or end ("In short, ..."). Test: which sentence covers all the others?
+- Supporting details explain or prove: facts, reasons, examples, definitions, comparisons, contrasts.
+- Wrong options: true but only one detail (too narrow) / goes far beyond (too broad). Main idea must cover the whole paragraph.
+- Short of time: read first + last sentence of each paragraph. Last sentence jobs: sum up, stress the point, restate topic sentence, lead into next paragraph.
+- Paragraph types: introductory (previews main ideas, scope, writer's attitude), transitional (short, links parts), summarizing (restates, may draw conclusions).
+- (exercise) Small words like 'slightly' carry meaning; 'twice' makes a claim too big. slightly more = a little more. Transitional paragraph = short bridge.

@@ -9,7 +9,7 @@
 - Aldose = C=O at end, Ketose = inside; >=2 OH. Triose/Tetrose/Pentose/Hexose 3-6 C. Glucose Aldohexose, Fructose Ketohexose. Ribose (RNA), Desoxyribose (DNA) pentoses. Formula CnH2nOn, n>=3; no real hydrates.
 - In water ring: OH attacks C=O -> Halbacetal; Pyranose 6-ring, Furanose 5-ring; α (OH down) / β (up) interconvert via open chain = Mutarotation (shaky: Stereozentrum). Linked C1: form fixed.
 - Mono (Glucose, Fructose, Galactose); Di: Maltose G+G, Saccharose G+F, Lactose G+Galactose; Oligo to ~10; Poly. Small ones sweet+soluble.
-- Speicher: Stärke = Amylose (unverzweigt)+Amylopektin (verzweigt) in plants; Glykogen (most branched) liver/muscle animals. Struktur: Cellulose (plant cell wall), Chitin (arthropods, fungi wall).
+- Speicher: Stärke = Amylose (unverzweigt)+Amylopektin (verzweigt) in plants; Glykogen (most branched, animals, e.g. liver). Struktur: Cellulose (plant cell wall), Chitin (arthropods, fungi wall).
 - 17.2 kJ/g. Glykolyse: glucose -> 2 Pyruvat; with O2 Citratzyklus + Atmungskette; without Gärung: yeast Ethanol, muscle Milchsäure/Lactat. Gluconeogenese: liver builds glucose. Plants: Calvin-Zyklus.
 - Glykokalyx = sugar chains outside on membrane proteins/lipids, cell recognition.
 ## B3 Lipide (day 1)
@@ -31,3 +31,9 @@
 - Eukaryoten = Pilze (also Hefe), Pflanzen, Tiere: 10-30 µm (~10x diameter, 1000x volume), Zellkern with double membrane, Organellen = Kompartimentierung (separate tasks), 80S (60S+40S; S not additive), DNA with Histone. Wall: plants Cellulose, fungi Chitin, animals none. Transkription in Kern, Translation outside; bacteria both in Cytoplasma.
 - Both: DNA, Ribosomen, Phospholipid-Doppelschicht with proteins.
 - Endosymbiontentheorie: Urzelle took in bacteria -> Mitochondrien, Chloroplasten (70S-like ribosomes).
+## Additions to B1-B5 from their screens (day 1)
+- B1: Hydroxylgruppe = Alkohole. Endings: Ethanol, Ethanal, Propanon. R–COOH + HO–R′ → R–COO–R′ + H₂O (Ester). Peptid: –COOH + –NH₂ → –CO–NH–. Glucose and Fructose both C₆H₁₂O₆. Tripeptid from 3 AS: 2 H₂O. Carbonylgruppe = the C=O (word only met in exam).
+- B2: Kohlenhydrat = at least one Aldehyd- or Ketogruppe plus at least two OH. Kohlenhydrate = most common class of biomolecules. Glucose is not essential (body makes it). 25 g x 17.2 kJ/g = 430 kJ. Polysaccharide: poorly soluble, hardly sweet, so good for store/building. Too little Lactase: Lactose badly tolerated. Cellulose chains straight, in bundles.
+- B3: Lipide hydrophob, dissolve in unpolar solvents. Natural C=C mostly cis (only named). Fat also insulates and cushions organs; not a catalyst. Phosphatidylcholin = example of Phospholipid. Skin makes Vit D with sunlight. Amphiphile substances hold oil droplets in water: tails in oil, heads in water. Soap: same.
+- B4: proteins usually more than half of a cell's dry mass. Folding needs water, narrow pH range, right warmth. Keratin: many Disulfidbrücken; perm = open and re-tie them. Mutation of such a Cystein: Tertiärstruktur less stable. Transferrin = transport protein (only met in exercise). 250 AS = 750 bases mRNA.
+- B5: Penicillin disturbs building of Murein; cells without wall are spared. Bacterial Geissel = protein thread turning like propeller; sperm tail = bulge of the membrane, bends. S = how fast a particle sinks in the centrifuge (mass and shape). Kernhülle has pores.

@@ -19,3 +19,6 @@
 - D1, 03-1 sc.9: Passivprobe with «Die ganze Nacht wurde gefeiert» - "die" is the same in Nominativ and Akkusativ, so the learner cannot see that it is not the subject. "Den ganzen Tag wurde gefeiert" would show it. Unclear, medium.
 - D1, 03-2 sc.1: nine/ten word classes (Substantiv, Artikel, Adverb, Partikel ...) - Swiss Oberstufe teaches five (Nomen, Verb, Adjektiv, Pronomen, Partikel). Block does not say how the two fit. Small-medium.
 - D2, 03-2: when a story is split by day/legs, the old questions start again: "Weil der Bus nach Bern oft voll ist ... Praeposition?" was asked 4 times in 30 min of one morning, "Pronomen" 5 times. Annoying. Medium.
+- D2, 03-3 sc.7: "Es [Relativpronomen] richtet sich nach dem Nomen" - but the example task needs «den» for «der Saal»; that the case comes from the relative clause is not explained. Incomplete, medium.
+- D2, 03-3 sc.7: the feedback after the gap task («Die Frau, der ich geholfen habe») does explain the case. So the theory text is late, not missing.
+- D2, 03-3 exam Q5: "Er ist ein Attributsatz zum Nomen Laptop" - the noun Laptop is not in the question ("der einen grossen Bildschirm hat"); sentence was cut. Small.

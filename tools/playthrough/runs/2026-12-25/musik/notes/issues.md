@@ -10,3 +10,5 @@
 - Day 1, ORDER: block 3 "Notennamen und Notenwerte" (lines, note names, dots) comes after block 2 "Partitur lesen", which already used clefs (g', f), the dotted note, transposing instruments. Block 3 should be first. Medium.
 - (TOOL) Day 1, block 3 exercise "Play it" (tap a rhythm): every tap through the tool costs several seconds, so tapping in time is impossible. After 6 tries used "Show me and move on". Its score says nothing about me; I knew the pattern (rhy.png). Same for all later "Play it" rhythm tasks.
 - (TOOL/note) Listening tasks ("Welche Tonleiter hörst du?") I solved with "No sound? Watch the keys" (l1-l7.png), by eye, not by ear. So hearing was never really trained in this playthrough. Good fallback of the app, though.
+- Day 1, block 6 exam: Q10 (gap "Schläge 1 und ___ betont"), Q12 (true/false same sentence), Q8 ask the same fact three times in 12 questions. Small.
+- Day 1 end: after the 6th exam "Everything for today is done", but "Continue Mega Story" opens a page that shows a big "Next: Sauber und ausdrucksvoll vortragen" and doesn't say that the day is complete. A keen learner goes on without noticing. Small.

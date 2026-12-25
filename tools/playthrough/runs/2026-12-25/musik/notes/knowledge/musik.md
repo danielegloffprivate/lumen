@@ -35,3 +35,20 @@
 ## Block 6 Einfache vs. zusammengesetzte Taktarten
 - Oben = Zahl der Schläge, unten = Notenwert. Einfach = eine Betonung (2/4, 3/4, 2/2). Zusammengesetzt = mehrere Gruppen (6/8 betont 1+4; 9/8 = 3x3; 5/8 = 2+3; 7/8 = 2+2+3). 3/4 und 6/8 gleich lang (6 Achtel), andere Betonung.
 - C = 4/4, durchgestrichenes C = Alla breve = 2/2. Walzer 3/4, Polka (Böhmen) + Marsch 2/4, Tarantella (Süditalien) + Jig (Irland/England) 6/8.
+
+## Additions to blocks 1-6 (from the same screens)
+- B1: Plateau dauerhaft -> erst dann Methode/Lehrperson prüfen. Vor dem Auftritt: bewusst atmen, Auftritt innerlich durchgehen. Gutes Ziel ist genau: "Takt 12 ohne Fehler im Tempo 80". Aufregung/Leistung = Kurve: schläfrig - wach - zittrig.
+- B2: Taktstriche zeigen, was gleichzeitig klingt. Hörner/Trompeten/Klarinetten in B transponierend, Geige klingt wie geschrieben. mf halblaut, pp sehr leise, m = mezzo (halb). col Basso = Celli spielen dasselbe wie Bässe. Tempowörter: largo breit, adagio langsam, andante gehend, moderato mässig, allegro schnell, vivace lebhaft. Geschweifte Klammer z.B. Oboe + Englischhorn.
+- B3: Im Violinschlüssel: g' 2. Linie, a' 2. Zwischenraum, h' 3. Linie, c'' 3. Zwischenraum, d'' 4. Linie, f'' 5. Linie; darunter f' 1. Zwischenraum, e' 1. Linie. Bass: d 3. Linie, e 3. Zwischenraum, f 4. Linie, g, a 5. Linie. Zwei Schlüssel, weil jeder einen anderen Tonbereich abdeckt (wenig Hilfslinien): Bass bis kleine Oktave, Violin ab eingestrichener. Drei Fähnchen = Zweiunddreissigstel. Zu jedem Notenwert gibt es eine gleich lange Pause.
+- B4: Der Intervallname kommt von den Tonnamen, nicht von der Taste (G-Cis = Quarte; D-Ges = Quarte). Fes = Taste E.
+- B5: Tonleiter bauen: Schritt für Schritt Muster prüfen und Ton anpassen. D-Dur: d e fis g a h cis d. A-Dur: a h cis d e fis gis a. F-Dur: f g a b ... G-Dur: fis. a-Moll harm.: a h c d e f gis a; mel. aufwärts e fis gis a. e-Moll: e fis g a h c d e, harm. mit dis. d-Moll: d e f g a b c d; harm. b+cis; mel. h+cis. Dur klingt hell, Moll dunkel. Melodisch erhöht 6., um die übermässige Sekunde zu vermeiden.
+- B6: Taktzahlen sagen nichts über das Tempo. In einen Takt füllen: alles in den Notenwert der unteren Zahl umrechnen. Zahl der Betonungen = Zahl der Gruppen (6/8: 2, 9/8: 3).
+
+## Block 7 Sauber und ausdrucksvoll vortragen
+- Detonieren = zu tief werden (Fallen: leise, absteigend, Tonwiederholung, zaghaft). Distonieren = zu hoch werden. Kommarückungen = winzige Tonhöhen-Verschiebungen beim reinen Singen von Akkord zu Akkord; nur eine Ursache.
+- Intonation = Tonhöhe fein abstimmen. Selbst verantwortlich: Sänger, Geige (keine Bünde), Bläser. Rein durch genaues Hören und Angleichen. Klavier/Orgel: fest, Stimmer. Gitarre: Bünde fest, Bundreinheit. Gambe/Laute: Bünde beweglich (aus Darm gebunden).
+- Agogik = Tempo gestalten im Vortrag (von agein, führen), z.B. vor Abschnittsende langsamer. Dynamik = Lautstärke. Artikulation = kurz/gebunden.
+- Swing: gerade Achtel triolisch lang-kurz, betont 2 und 4. Marsch betont 1 und 3.
+- Phrase = musikalischer Gedanke, aus Motiven (kleine Tongruppen). Phrasierung = Lautstärke, Rhythmik, Artikulation, Pausen. Phrasierungsbogen = als Einheit gestaltete Phrase; eingeführt von Hugo Riemann; Gegner Heinrich Schenker 1925 "Weg mit dem Phrasierungsbogen". Nötig ab Wiener Klassik: Musik komplexer, metrisch freier. Grenze erkennen: lange Note oder Pause auf schwerer Zählzeit.
+- Barock: Komma (Couperin), Atemzeichen (Schütz) = frühe Gliederungszeichen; gilt auch am Klavier.
+- Zählzeit = Grundschlag innerhalb des Takts (B6).

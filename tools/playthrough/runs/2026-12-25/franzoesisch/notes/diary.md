@@ -1,1 +1,2 @@
 - D1 (part) blocks 10-1, 10-2: exams 100 %, 100 %. Easy; collocations are really useful, list-ranks and Zipf feel odd for a French beginner.
+- D1 (28.12.): 251 min, blocks 10-1, 10-2, 22-1, 11-4, 11-1 complete, all 5 exams 100 %; 11-2 scene 1 started. Good mix of story and exercise; "Put it in line" (timeline of works) and "Upgrade the text" were the best. 4 h in one go is long; the last hour (11-1) felt mechanical because the same questions came again and again. One mistake (elle lui en parle).

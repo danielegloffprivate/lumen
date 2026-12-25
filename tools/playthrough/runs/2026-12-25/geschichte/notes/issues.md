@@ -7,3 +7,5 @@
 - D1 B3 "Kolonien und Mutterland" scene 6: text first tells the shots of 5 March 1770, then the burning of the Gaspée 1772, then asks "Wie heisst dieses Ereignis?" with both "Gaspée-Affäre" and "Boston Massacre" as options. "Dieses" points to the last one; I took Gaspée = marked wrong. Unclear question. Medium.
 - D1 B3 exam Q1 "Die Boston Tea Party fand im Jahr ___ statt." options: Intolerable Acts / Sons of Liberty / 1773 / Townshend Acts: only one is a year. Medium (tests nothing).
 - D1 B4 cloze "Konföderationsartikel": typed "Konfederationsartikel" -> "Very close. Look at your word again." and a second try. Good. (Second tap on Check with the same word then counted as wrong.)
+- D2 B5 exam: Q2 "Der britische Aussenminister ___ schlug eine gemeinsame Erklärung vor" is followed directly by Q3 "Der britische Vorschlag kam von Aussenminister George Canning. True/False": same fact twice, one gives away the other. Small-medium.
+- D2 B6 sc.3: the calculation "28 Millionen, vier Fünftel Bauern" comes back 10 min later with identical numbers: you just type 22.4 from memory, no value. Also in B2/B4 ("640->480 Einwohner", "1783-1776"). Small.

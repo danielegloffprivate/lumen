@@ -26,3 +26,7 @@
 - D3 B5 scene 2: a count of paragraphs (answer 3) shows a full maths keypad (√, π, ×10ˣ, Calculator, "e.g. 2.5 or 3/4"). Odd in a text lesson. Small.
 - D3 B5: "Zielgruppe" accepted for "Leserschaft", "Struktur" for "Textstruktur", "widerlegt" for "entkräftet". Very good.
 - D4 B5 exercise "Upgrade the text": you improve a summary of a text that you never see ("Lehrpersonen an Primarschulen", "vom freien Spiel überzeugen"), so the most precise wording wins, not the true one. In all of B3-B5 there is never a real excerpt of 20-60 lines to work on, though the exam goal is exactly that. Medium.
+- D4 warm-up "What does These mean?": English frame around a German word, "These" reads like the English word. Small, a bit confusing.
+- D4: "What do you still know?" (5) is followed at once by "Questions that come back" (5), says "Something you learned is fading". First question "Lernpsychologie" was right on D1 (3x), D2, D3 and comes again on D4: "These come back later, after a longer break each time" is not true here. Medium.
+- D4 B5 exam: Q3/Q6/Q12 options like "Ein Wort", "An einem Komma", "Gar nicht", "Mit einer Internetsuche", "Fünfundzwanzig": far too easy, passable without the story. Medium (pattern: block exams B1-B5 all 100%).
+- D4 B6 (Grundbegriffe) scene 6: "Welche Zuordnung stimmt?" does not say for whom. After reading about Rousseau, Hobbes AND Locke, "Kind ist leer; Mittel: Auswendiglernen" could be Locke. Meant is Rousseau. Small.

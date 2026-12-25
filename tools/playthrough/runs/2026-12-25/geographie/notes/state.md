@@ -4,3 +4,4 @@ Tool shorthands (display filter + joins only, my own choices): /tmp/claude-0/s/8
  o CHECK t1 t2.. : lay tiles in my order, numbers as first shown.
 Flow per block: story -> last questions -> exercise -> block exam -> (calc blocks: trainer 3 in a row). In calculator blocks continue = tap 3.
 Day 1 done: blocks 1-4 of 82.
+RULE (LEARNER.md last section): knowledge notes only from the screens, complete (definitions, formulas, steps, dates, names, examples), with block number; never add outside facts; doubts -> issues.md. baseline.md counts fully in the exam but must never be changed. Exam answers may use only knowledge + baseline.

@@ -14,3 +14,10 @@ Read exactly these two files first: /home/user/lumen/tools/playthrough/student.m
 - Write knowledge, gaps and issues after each block; diary.md and state.md after each simulated day. Your context will be summarised along the way: these files are your memory, and state.md must be enough to go on.
 
 Finish only when `p status` shows every block of the subject complete, or when going on is impossible. Then report briefly: the `status` output, simulated days, minutes, exams taken and failed, the ten most important gaps and issues (day, block, quoted text), what works well, and anything you skipped or did not do as instructed. If you stopped before the end, say so in the first line, with the reason. The exam comes later, in a follow-up message.
+
+## Rule for the exam, important already now
+In the exam you may use only what stands in your notes/knowledge/<subject>.md or in baseline.md. In knowledge there may only stand what the app taught you on the screen. Nothing you know from elsewhere, not even if you are sure. A separate checker compares every exam answer with your notes and with the log of the screens you really saw. So:
+- After each block write down what a careful learner would keep: definitions, formulas with their conditions, methods step by step, dates, names, examples, in language subjects words and grammar with the rule. With the block's number. In your own words, short but complete.
+- Never add, correct or complete anything from outside knowledge. If the app teaches something wrong or incomplete, note it as the app teaches it, and write the doubt into issues.md.
+- baseline.md counts in the exam too, fully: it is what the learner knew from the 3. Oberstufe. It stays as it was written before the first day; never add to it.
+- If blocks you have already finished are thin in your notes, complete them from what you still have in view of their screens, not from memory of other sources.

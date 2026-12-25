@@ -16,3 +16,5 @@
 - D1: True/False statements in exams mostly "True" (7 of 8 on day 1).
 - D1 11-4 scene 7 (small): question "Quelle est la fonction de « à mon grand-père » ?" refers to the sentence of scene 6, which is no longer on screen.
 - D1 11-1 after 11-4 (small, order): variable/invariable word classes and COD/COI pronouns (11-4) come before the gentler basics (accord of adjective "la veste bleue", morphology) in 11-1; the easier block should come first.
+- D2 11-2 (medium, repetition): "Les quatre modes personnels sont..." asked as recap at 09:01 and again as "Do you still know?" at 09:05 (one scene later), identical. "vertes" and "syntaxe" came 3 times each in 11-1 on D1.
+  4th time same item at 09:21 (scene 6).

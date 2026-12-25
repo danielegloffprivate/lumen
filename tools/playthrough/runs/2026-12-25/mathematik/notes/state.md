@@ -9,4 +9,6 @@ Scripts in /tmp/claude-0/s/814436315727/scratchpad/learners/mathematik (only sho
 Order per block: story → "you choose the step"/other exercise → block exam → trainer 3 in a row = complete.
 Day done when "Done for today" → ./p sleep , then look.
 ## Now
-Day 1 finished. Next: sleep, then day 2 (trainer B01-3 first).
+Day 2 (29.12.26) running: B01-3 done; now B16-1 story (Lineare Funktionen).
+
+## Knowledge rule: only what app taught goes to knowledge (LEARNER.md last section "Rule for the exam"); write complete notes per block.

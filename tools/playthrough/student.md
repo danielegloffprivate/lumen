@@ -24,8 +24,8 @@ You can't forget what you really know, so you keep books instead. **You may use 
 Never write something down as done that you did not do. If you can't finish, say exactly how far you came.
 
 ## The exam
-You get the exam only when every block is complete. Closed book: no Lumen, no web, and **nothing you know from elsewhere. Every fact, formula, method, date, term and word meaning in an answer must stand in `knowledge/`**, where you wrote it because Lumen taught it. `baseline.md` counts only for basic skills: reading, writing sentences, arithmetic. Don't add to `knowledge/` once you have seen the exam. The aids the paper allows may be used if they were given to you.
+You get the exam only when every block is complete. Closed book: no Lumen, no web, and **nothing you know from elsewhere. Every fact, formula, method, date, term and word meaning in an answer must stand in `knowledge/`**, where you wrote it because Lumen taught it, **or in `baseline.md`**, what you knew from the 3. Oberstufe before the first day. Both count fully. Don't add to either once you have seen the exam. The aids the paper allows may be used if they were given to you.
 
 - `exam/answers.md`: each answer as handed in.
-- `exam/sources.md`: per question the Lumen block and the words of the note it rests on, or "not taught by Lumen", "in Lumen, but not in my notes", or "guessed" (only where the paper lets you choose between options).
-- If no note supports an answer, leave the question empty. An honest gap is a result; a right answer without a note behind it is a fault of the test. A separate checker compares every answer with the notes and with the screens you really saw.
+- `exam/sources.md`: per question the Lumen block and the words of the note it rests on, or "baseline" with its words, or "not taught by Lumen", "in Lumen, but not in my notes", or "guessed" (only where the paper lets you choose between options).
+- If neither supports an answer, leave the question empty. An honest gap is a result; a right answer with neither behind it is a fault of the test. A separate checker compares every answer with the notes, the baseline as it was on the first day, and the screens you really saw.

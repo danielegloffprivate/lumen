@@ -4,12 +4,16 @@
 - mots fréquents (faire, grand: tous les contextes) vs mots disponibles (fourchette, ciseaux, addition, billet: seulement quand la situation l'exige).
 - français fondamental: liste des années 1950, Gougenheim, Michea, Rivenc, Sauvageot, pour étrangers. 1er degré <1500 mots, 2e ~1700. Délaissé dans les années 1970.
 - Loi de Zipf (1932): f(n)=K/n. Rang élevé = mot rare.
-- words met: baguettes = Essstäbchen(?), se débrouiller = zurechtkommen, un noyau = Kern, au fil de
+- Pourquoi les mots grammaticaux: dans presque chaque phrase, oral et écrit. Le noyau seul ne suffit pas: pour chaque situation il faut aussi du vocabulaire disponible (médecin: fièvre, ordonnance, douleur).
+- Zipf, calcul: 1er mot 900 fois -> 6e: 900/6=150. Mot n° 4 = 250 -> K=250·4=1000 -> 10e = 100. Rang x10 -> fréquence :10. 
+- Journal en français facile (RFI): 10 min, ~300 mots différents. Leçon: apprendre d'abord les mots les plus fréquents.
 ## 10-2 Fréquence et collocations (day 1)
 - Liste (sous-titres = français parlé): je, de, est, pas... petits mots et pronoms en tête. Rang petit = fréquent. La liste compte des formes ("est" 3, "suis" 40, "être" 50) -> apprendre les formes conjuguées. Presse: "gouvernement" monte.
 - Collocation = association habituelle: courir vite, commettre une erreur, célibataire endurci, prendre une décision, poser une question, faire attention, avoir peur, faire un pas, faire une promenade, faire cours, forte pluie, froid glacial, peur bleue, tomber amoureux, plonger dans le désespoir, lait tourné, vin piqué, beurre rance, faim de loup.
 - base = choisie librement (erreur); collocatif = imposé par l'usage (commettre). Arbitraires, changent selon la langue.
 - calque = traduction mot à mot (faux). expression figée = aucune variation (passer son tour). lexicalisation = bloc (au fur et à mesure; sens pas expliqué).
+- rangs: temps 110, vie 113, chose 90, monde, homme, femme, gens, jour, maison 180, argent 182, nuit; adjectifs bon 81, petit 156, grand 219. rang = place, pas nombre.
+- "entraîner des conséquences" = collocation; "mettre quelqu'un en rage" mais "plonger dans le désespoir". "dar un paso" = faire un pas. Test d'expression figée: remplacer un mot, si rien d'autre ne va -> figée. Apprendre les mots par paires (nom + verbe).
 ## 22-1 Auteur, titre, genre, époque (day 1)
 - 3 genres: roman, poésie (vers, recueil), théâtre (répliques). Première phrase d'un exposé: auteur, titre, genre, époque.
 - XVIe: humanisme Montaigne (Essais); Pléiade Ronsard; Louise Labé 1555.
@@ -21,6 +25,9 @@
 - Parnasse "l'art pour l'art", beauté impersonnelle: Gautier. Symbolisme (suggérer): Mallarmé, Verlaine, Rimbaud. Baudelaire Les Fleurs du mal 1857.
 - XXe: Proust Du côté de chez Swann 1913; surréalisme (rêve, sans raison) Breton, manifeste 1924, Nadja; absurde (monde sans sens) Camus L'Étranger 1942, Ionesco La Cantatrice chauve 1950, Beckett; Beauvoir Le Deuxième Sexe 1949 (essai); nouveau roman (sans intrigue/personnage classiques) Robbe-Grillet La Jalousie 1957, Sarraute, Duras Moderato Cantabile 1958.
 - Mouvements se chevauchent.
+- absurde: né pendant la Seconde Guerre mondiale; image: Sisyphe pousse son rocher, il retombe, sans fin (Camus). Notre vie ressemble à cela.
+- slogans: classicisme "Plaire pour instruire", Lumières "Osons la raison", romantisme "Écoutez mon coeur", réalisme "Montrons la société telle quelle", surréalisme "Écrivons nos rêves", nouveau roman "À bas le héros classique".
+- modèle de présentation: "Robbe-Grillet, La Jalousie, roman, nouveau roman".
 ## 11-4 Nature et fonction, COD, COI, pronoms (day 1)
 - 9 natures: nom, déterminant, adjectif, pronom, verbe (variables) / adverbe, préposition, conjonction, interjection (invariables). Conversion: le rire; Attention!
 - fonction = rôle: sujet (qui fait?), COD (quoi/qui, sans préposition), COI (à/de), prédicat = verbe + compléments.
@@ -37,3 +44,4 @@
 - question: inversion simple (As-tu soif?), complexe avec nom (Le professeur a-t-il corrigé?), est-ce que, intonation; jamais mélanger. Question totale = oui/non.
 - pronoms: devant le verbe; impératif affirmatif derrière: Regarde-la! Courons-y! Disjoints après préposition: moi toi lui elle nous vous eux elles.
 - extraction: C'est moi qui...; dislocation: Ce film, je l'ai vu. passif: La salle a été rangée par les élèves (temps reste, participe s'accorde).
+- 1re exemple d'inversion avec -t-: Marie aime-t-elle le thé? extraction = sortir le sujet avec C'est...qui (objet: C'est...que); dislocation = détacher un mot et le reprendre par un pronom. Passif: objet -> sujet, être + participe, ancien sujet = complément d'agent avec "par".

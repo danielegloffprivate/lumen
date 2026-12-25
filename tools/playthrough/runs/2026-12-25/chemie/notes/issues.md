@@ -5,3 +5,4 @@
 - D1: block exam about chemistry vocabulary "Fill the gap" options are grammatically impossible ("Sie bilden eine ... Gemenge", "dünne ... 10^-10"): the answer can be found by grammar. small.
 ## Playthrough tool
 - Opening the exam overview after each answer costs 1-2 simulated minutes of "reading" every time; on D1 exam 04-1 this added ca. 25 min that a real learner would not need.
+- (own slip) D2, exercise 02-1 'decide', task 2 situation 1: I tapped one time too many and chose an option without wanting to; counted as wrong.

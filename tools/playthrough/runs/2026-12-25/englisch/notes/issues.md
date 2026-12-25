@@ -24,3 +24,6 @@ Block ids: number in order played.
 - D2 B4 "Explain Romanticism in your own words: 2 sentences": the comparison only says "Literary period in England from 1798 to 1837." A date is no explanation, and no scene ever said what Romantic writing is about. Medium. Also no feedback on my English in this free text (self-rating only).
 - GOOD D2: short review round of 5 old questions at the start of the day, with "How sure are you?"; explaining to Pim in own words is the first time I write English.
 - D2 B6 scene 1 BUG again: "the second option is a full statement" - on screen it was the 4th (options shuffled).
+- D2 GOOD: 'One sentence is wrong' exercise (find + correct) trains exact reading; best preparation so far for true/false reading tasks.
+- D2 B7 CONTENT: university linguistics (transition relevance place; Sacks, Schegloff and Jefferson) in a listening block; I wonder what a Matura candidate needs it for. And: listening block, so far with no audio, only written quotes. High if it stays so.
+- D2 B7 scene 3 BUG again: "The second case is a terminal overlap" - on screen it was the third.

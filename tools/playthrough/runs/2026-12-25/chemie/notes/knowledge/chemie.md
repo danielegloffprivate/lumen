@@ -25,3 +25,16 @@
 - Ionisierungsenergie (eV): Elektron ganz entfernen. In Periode steigt (mehr Protonen, gleiche Schale; Li 5,4 - Ne 21,6), Hauptgruppe nach unten sinkt (weiter weg; Na 5,1, K 4,3).
 - 04-2 Rest: ab Element 19: 2 auf Schale 4, dann 10 in Unterschale (Elemente 21-30, zählt nicht zur Aussenschale), dann weiter Schale 4 bis 36. Br 7 aussen, Zn 2, Ga 3. IE-Ordnung: Na < Li < Ne.
 - (04-1 explain) Nuklid = Atomsorte mit bestimmter p- und n-Zahl. Nukleonen = Kernteilchen (p und n).
+## Ergänzungen zu 01-1, 01-2, 04-1, 04-2 (alles vom Bildschirm)
+- 01-1: Lösung = homogenes Gemisch, molekular verteilt, meist flüssig; Konzentration überall gleich (5 g Salz in 100 g Lösung -> 40 g enthalten 2 g). Verbindung: mehrere Elemente in festem Verhältnis, entsteht erst durch Reaktion (Fe+S nur gemischt = Gemisch). Mehr Kupfer im Messing = rötlicher. Whisky, Stadtgas auch homogen.
+- 01-2: Öl 0,92 g/cm3 schwimmt auf Essig 1,01. Eis hat kleinere Dichte als Wasser. Rahm: Fett hat kleinere Dichte als Wasser, steigt auf. Kolloide = winzige Teilchen zwischen homogen und heterogen, nur unter Mikroskop erkennbar. Phasen zählen: jede Lösung 1, jedes Mineral 1, Eis und Wasser getrennt.
+- 04-1: Goldfolie ca. 2000 Atomlagen. Leichte Elektronen können α-Teilchen nicht zurückwerfen. Ein Proton mehr = neues Element. Neutron ca. 1,0087 u. Fehler prüfen: mit neuen Proben unter gleichen Bedingungen wiederholen. 14C zerfällt langsam, nimmt in toten Lebewesen ab -> Alter von Holz/Knochen.
+- 04-2: Ordnungszahlen: He 2, Li 3, C 6, N 7, F 9, Ne 10, Na 11, Mg 12, Al 13, Si 14, P 15, S 16, Cl 17, Ar 18, K 19, Ca 20, Zn 30, Ga 31, Ge 32, As 33, Se 34, Br 35, Kr 36. Elektronenzahl aus Periode/Hauptgruppe: volle innere Schalen + Hauptgruppe (P3, HG2: 2+8+2 = 12 Mg). Elemente derselben Hauptgruppe: gleiche Valenzelektronenzahl.
+- 04-2: Nacheinander Elektronen entreissen: grosser Sprung = innere Schale beginnt (Al 6; 18,8; 28,4; dann 120 eV -> 3 Valenzelektronen). IE: Li 5,4 Be 9,3 B 8,3 C 11,3 N 14,5 O 13,6 F 17,4 Ne 21,6 Na 5,1 eV. He mit 2 voll, Be mit 2 nicht. Schalenmodell-Grenze: ab Element 21 Unterschalen nötig.
+## 02-1 Filtration (scenes 1-7, D2)
+- Suspension = Flüssigkeit mit fein verteiltem unlöslichem Feststoff. Filtration trennt nach Teilchengrösse: Teilchen grösser als Poren bleiben = Filterkuchen, Flüssigkeit läuft durch = Filtrat.
+- Ablauf: ruhen lassen (absetzen), vorsichtig abgiessen = Dekantieren, dann Rest filtrieren (weniger Feststoff im Filter = schneller). Nicht aufschütteln.
+- Vakuumfiltration: Nutsche (Trichter mit gelochtem Boden + Filterpapier), Dichtung, Saugflasche, dicker Schlauch, Pumpe. Unterdruck in Flasche, Luftdruck presst Flüssigkeit durch. Zischen = undicht.
+- Trübes Filtrat: Teilchen kleiner als Poren (oder kolloidal), Riss, falsch gefaltet, zu hoher Druck -> feinere Poren.
+- Gelöste Stoffe (Salz, Zucker, Alkohol) laufen durch: nicht filtrierbar, dafür z. B. Destillation. Klar heisst nicht rein; Bachwasser abkochen (Keime).
+- Auch Gase: Staubsaugerbeutel, Schutzmaske.

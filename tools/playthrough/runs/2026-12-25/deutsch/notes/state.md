@@ -3,3 +3,4 @@ Helpers in /tmp/claude-0/s/814436315727/scratchpad/dt (only shorten output / joi
 Story: 3 options -> tap N / tap 6 / tap 6; 4 options -> tap N / tap 7 / tap 7; text -> type 3 W / tap 4 / tap 4. End: tap 2 / tap 2.
 Day loop: play until "Done for today", then sleep, look.
 Next: day 2 (after sleep), block 03-2 scene 3.
+RULE: knowledge file only from app screens, complete but short (LEARNER.md last section "Rule for the exam"). Exam checker compares with screen log.

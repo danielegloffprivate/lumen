@@ -1,4 +1,5 @@
 # Geschichte - knowledge
+RULE: only what the app showed on screen, nothing from outside. (Numbers B1..: order in which I played the blocks.)
 ## B1 Quellenkritik (40-1)
 - Quelle = alles, woraus man Kenntnis der Vergangenheit gewinnt. Textquellen (Briefe, Akten), Sachquellen (Münzen, Werkzeuge, Bauwerke), Bildquellen (Gemälde, Fotos, Teppich v. Bayeux), abstrakte Quellen (Sprache, Brauch).
 - Quelle sagt zuerst etwas über die Zeit ihrer ENTSTEHUNG (Gemälde 19. Jh. von König 10. Jh. = Vorstellung des Malers).
@@ -26,9 +27,17 @@
 - 19.4.1775 Lexington & Concord (Minutemen) = Kriegsbeginn. 17.6.1775 Bunker Hill = Pyrrhussieg der Briten. Washington Oberbefehlshaber; Olive Branch Petition abgelehnt.
 - Jan 1776 Thomas Paine «Common Sense». 4.7.1776 Unabhängigkeitserklärung (Jefferson): Life, Liberty, pursuit of Happiness; Widerspruch Sklaverei. 26.12.1776 Trenton (Hessen).
 - 17.10.1777 Saratoga (Burgoyne kapituliert) = Wendepunkt -> Bündnis mit Frankreich 6.2.1778. 5.9.1781 Chesapeake (de Grasse), 19.10.1781 Yorktown (Cornwallis; Washington+Rochambeau). 3.9.1783 Frieden von Paris: USA anerkannt, Kanada bleibt britisch.
-- 1.3.1781 Konföderationsartikel: loser Bund, keine Steuern, kein Präsident, kein Oberstes Gericht. 1786/87 Shays' Rebellion zeigt Schwäche -> Verfassungskonvent Philadelphia, Verfassung 17.9.1787: Volkssouveränität (Macht vom Volk), Gewaltenteilung, checks and balances. Federalists (Hamilton, Jay) vs. Jefferson/Madison. Bill of Rights Sept. 1789 (Grundrechte). Washington 1. Präsident 1789.
+- 1.3.1781 Konföderationsartikel: loser Bund, keine Steuern, kein Präsident, kein Oberstes Gericht. 1786/87 Shays' Rebellion zeigt Schwäche -> Verfassungskonvent Philadelphia, Verfassung 17.9.1787: Volkssouveränität (Macht vom Volk), Gewaltenteilung, checks and balances. Federalists (Hamilton, Jay) vs. Jefferson/Madison. Bill of Rights Sept. 1789 (Grundrechte). Washington als 1. Präsident vereidigt 30.4.1789. Zweiter Kontinentalkongress ab Mai 1775; Verfassungskonvent ab 25.5.1787. Bunker Hill: über 1000 Mann britische Verluste (Tote+Verwundete). Georg III. erklärt Kolonien Aug. 1775 für rebellisch. Yorktown: ca. 8500 Briten eingeschlossen, französische Flotte bricht britische Seeherrschaft. Shays: über 800 verschuldete Farmer (Massachusetts).
 ## B5 Monroe-Doktrin (1823)
 - Heilige Allianz = Russland, Österreich, Preussen: Monarchien, bekämpfen liberale Ideen (Verfassung). Frankreich schlägt 1823 liberale Revolution in Spanien nieder -> USA fürchten Rückeroberung Lateinamerikas. Zar beansprucht 1821 Küste bis 51. Breitengrad.
-- Canning (GB) bietet gemeinsame Erklärung; Aussenminister John Quincy Adams: allein handeln (Texas, Kuba offenhalten). Präsident Monroe, Dez. 1823 (Datum s. Merke).
+- Canning (GB) bietet gemeinsame Erklärung; Aussenminister John Quincy Adams: allein handeln (Texas, Kuba offenhalten). Präsident James Monroe verkündet sie am 2. Dezember 1823 vor dem Kongress (Jahresbotschaft). Jefferson und Madison hatten zur Annahme von Cannings Vorschlag geraten.
 - Inhalt: zwei Sphären; Nicht-Kolonisierung (keine NEUEN Kolonien), Nicht-Einmischung der USA in Europa. Bestehende Kolonien bleiben. Motive: Sicherheit, Wirtschaft, Ausdehnung, Republiken. Zunächst defensiv.
 - Später: Non-Transfer (Polk 1848, Grant 1870); Roosevelt-Corollary 1904 = Eingriffsrecht -> US-Vorherrschaft; F.D. Roosevelt 1933 Politik der guten Nachbarschaft. "Amerika den Amerikanern" nicht von Monroe.
+- (Übung B5) Kette: Spanien durch Kriege geschwächt -> Kolonien lösen sich (Kolumbien, Mexiko) -> Heilige Allianz sorgt sich -> USA gegen Rückeroberung. USA konnten die Doktrin 1823 kaum allein durchsetzen; es half, dass GB wegen Handel auch keine Rückeroberung wollte. Später wurden die USA stärker. Gaddis Smith: Doktrin bedeutete je nach Zeit und Person etwas anderes.
+## B6 Ancien Régime (Frankreich vor 1789)
+- Ständegesellschaft: Geburt bestimmt Rechte/Pflichten, Reichtum ändert nichts. 1. Stand Klerus, 2. Adel (beide zahlen KEINE direkten Steuern), 3. Stand alle andern (>95 %, auch reiche Kaufleute, Handwerker).
+- Bauern ca. 4/5 der Bevölkerung (28 Mio): Steuern an König (verhasst: Gabelle = Salzsteuer), Zehnt an Kirche, Anteil an Grundherrn. Grundherr: Gerichtsbarkeit, Jagd-, Taubenrecht.
+- Gottesgnadentum: Macht des Königs von Gott, nur Gott verantwortlich; Widerstand = Sünde. Absolutismus = legibus absolutus, herrscht ohne Mitsprache der Stände. Musterbeispiel Ludwig XIV. (ab 1661 selbst, Versailles, bindet Adel am Hof; Heer 45 000 (1664) -> fast 400 000 (1703)).
+- Finanzkrise 1788: Einnahmen 503, Ausgaben 629 Mio Livres; ca. Hälfte Schuldendienst, Militär 1/4, Hof nur 6 %. Auch Krieg in Amerika kostete. Privilegierte sperrten sich gegen Steuern (auch Notabelnversammlungen 1787/88).
+- Generalstände = Versammlung aller 3 Stände, bestimmten über Steuern mit; zuletzt 1614 (absolute Könige wollten keine Mitsprache). Ludwig XVI. beruft sie ein, Eröffnung 5. Mai 1789 Versailles. Cahiers de doléances = Beschwerdehefte.
+- (Ergänzung B4) Konföderationsartikel = Übergangsverfassung, 1777 beschlossen, ab 1781 in Kraft.
