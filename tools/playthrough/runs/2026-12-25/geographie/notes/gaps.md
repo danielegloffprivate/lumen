@@ -28,3 +28,9 @@
 - D6 b24 sc10: options "Re-Urbanisierung", "Mediatisierung" never explained; "Charta von Athen" only named, not what it is. (a/b) very small.
 - D6 b24 sc6: "Mietskaserne" used without definition (only "eng wohnen"); sc6 "Reichsgründung", "Napoleon III." (c) Geschichte. very small.
 - D6 b25 sc2: option "Quartärer Sektor" before sc10 explains it. (b) very small. sc8 gap "rationalisiert": word stood only in the answer option ("rationalisierbar") just before, never in the story text. (a) small.
+- D7 b26 exam Q7: options "Modell der zentralen Orte" never explained so far (b?), "verfallende" Übergangszone (Q5) not in the story text. (a) very small.
+- D7 b27: "Glauser" unknown author (a); "geographische Lage" named only (a, perhaps b in the next block "Site und Situation"); exam Q11 "Brückenkopf" not explained in the story (a), guessable. all very small.
+- D7 b29 sc1: question "Wie heisst das Umland ...?" -> "Ergänzungsgebiet": word not in the scene text, only by exclusion ("-gebiet"). (a) small, guessable. sc3 the same with "Bedeutungsüberschuss" (text describes it, never names it). small. sc4/sc5 "Versorgungsprinzip", "Verkehrsprinzip" and k=7 also only appear in the answer options first. small, solvable by calculation.
+- D7 b29 exam Q7: wrong options "Alfred Weber", "Johann Heinrich von Thünen" as persons never explained so far (Thünen only in a law's name, b06). (b?) very small.
+- D8 b30 sc3 feedback + exam Q2: "HLS" ("So gibt es das HLS an", "laut HLS") never explained (a). very small. Exam Q4/Q6 wrong option "NOGA" never explained (a/b?). very small.
+- D8 b31 exam Q12: wrong options "Futterbaubetrieb", "Marktfruchtbetrieb" never explained (a/b?); "Brache/Brachland" as option (sc4, exam) without explanation. very small.

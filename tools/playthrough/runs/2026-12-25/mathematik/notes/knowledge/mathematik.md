@@ -209,7 +209,60 @@
 - D=0: doppelte Nullstelle, term = square of a Linearfaktor, parabola only touches the x-axis: x²−4x+4=(x−2)²; x²+10x+c: c=25; x²+kx+36: k=±12.
 - D<0: no real Nullstellen, parabola doesn't meet the x-axis, no Zerlegung in reelle Linearfaktoren: x²+12x+37 (D=−4); x²−4x+7 (D=−12); x²+8x+c for c>16. Sum of two squares x²+9 (D=−36) never splits, (x+3)(x−3) = x²−9. 2x²+18 only to 2(x²+9).
 - (B04-2 area exercise) Backwards by Feld: 4x²−17x+15 = (4x−5)(x−3) (−12x and −5x); 16x²−9 = (4x+3)(4x−3); trainer: 3x²−27x+60 = 3(x−4)(x−5); 3x²+10x+7 = (3x+7)(x+1).
-## B07-1 Lineare Ungleichungen mit einer Unbekannten (only scene 1 of 9 so far)
+## B07-1 Lineare Ungleichungen mit einer Unbekannten
 - Ungleichung: wanted are all numbers that make the statement true = Lösungsmenge, mostly a whole Bereich, drawn on the Zahlenstrahl. Linear = can be brought to ax+b<0 with a≠0 (no x², no x in the Nenner): 3(x+1)<5−x is linear.
 - Subtracting the same on both sides doesn't change the sign: 5x<4x+7 → x<7; 7x>6x−9 → x>−9.
-- Teaser: −3x<12, dividing by −3 and writing x<−4 is wrong (x=0 is a solution of the first, not of the second); reason not yet taught.
+- Teaser: −3x<12, dividing by −3 and writing x<−4 is wrong: x=0 is a solution. Right: x>−4, see next line.
+- Rules: plus/minus the same number or term: sign stays. Times/divided by a positive number: stays (also if the other side is negative: 4x<−10 → x<−5/2). Times/divided by a NEGATIVE number: sign turns (< to >, ≤ to ≥): −2x≥10 → x≤−5. Changing all signs = times −1, turns too: 2<5 but −2>−5 (Zahlengerade mirrored at 0).
+- Several steps: 1−4x≤−11 → −4x≤−12 → x≥3. −x/3>2 | ·(−3) → x<−6. Probe: put in x=0 or a number from the solution.
+- Swapping the sides turns the sign: −3≥x is x≤−3 (point always shows to the smaller number). 2x+9>6x−7 → 16>4x → x<4.
+- Brackets first: 3(x−4)+5>7x+1 → 3x−7>7x+1 → −4x>8 → x<−2. −3(2−x) = −6+3x.
+- Tarifvergleich: A 30+2x, B 12+5x: A cheaper (smaller price) means 30+2x<12+5x → 18<3x → x>6; drawn: where line A lies below line B, right of the Schnittpunkt. Fixed cost counts once.
+- Whole numbers: x>3,5: smallest is 4; x>−2,5: −2; x<8: biggest is 7 (limit not included with <, included with ≤). 3x−2≤16: x≤6 → 1 to 6, six natural numbers.
+- Lösungsmenge written L = {x | …}, drawn on the Zahlenstrahl.
+## B07-2 Quadratische Ungleichungen: Nullstellen und Testpunkte
+- Bring to x²+px+q > 0 (<, ≤, ≥): everything to one side, right 0. x²+2x>5x+4 → x²−3x−4>0. Never just take the root: x²−4<0 is not x<2 (x=−5 fails), a second limit is missing.
+- Solve the equation (Vieta: x²−7x+12: 3, 4; x²+3x−10: 2, −5). Solutions = only possible Grenzen («Grenzsteine»). Two Grenzen → 3 open sections + 2 single points = 5 parts.
+- One Testpunkt per section (left, between, right; not a Grenze itself): true → whole section belongs to L. x²−4x+3≥0: x=2 → −1 false; x=4 → 3 true; so L=(−∞,1]∪[3,∞).
+- Grenzen belong to L with ≤, ≥ (eckige Klammer, full point), not with <, > (runde). x²−4x+3≤0: [1,3]; >0: (−∞,1)∪(3,∞).
+- ℝ∖(1,3) = all numbers except those between 1 and 3 (1 and 3 stay) = (−∞,1]∪[3,∞); ℝ∖[1,3] = (−∞,1)∪(3,∞).
+- Minus before x²: divide by the negative number, all signs change AND the sign turns: −2x²+2x+12>0 → x²−x−6<0 → (−2,3). −x²+6x−5>0 → 1<x<5.
+- Never divide by x (its sign is unknown): x²>3x → x(x−3)>0 → x<0 or x>3. x²≤6x → 0≤x≤6.
+- Recipe: one side 0 → divide by the number before x² (negative: turn) → Nullstellen → one test per section → check Grenzpunkte → put together.
+- x²≤25 → −5≤x≤5; x²>49 → x<−7 or x>7 (always two limits).
+- Product > 0 if both factors have the same sign, < 0 if different: (x+3)(x−2)>0 → x<−3 or x>2. (x+1)(x−4)<0 → −1<x<4, whole numbers 0,1,2,3.
+- Picture: f(x)<0 = graph below the x-axis; upward parabola: negative between the Nullstellen, positive outside. x²−4<0: (−2,2). x²−10<0: whole numbers −3…3 (√10≈3,16) = 7.
+- No Grenzen (D<0): only one section ℝ, one test decides: true → L=ℝ, false → L=∅. x²+4x+6>0 (D=−8): ℝ; <0: ∅. x²−2x+7: D=−24. x²>0 fails at x=0; x²+3>0 always true.
+- Area word problem: sides x and 8−x, area >12: x(8−x)>12 → x²−8x+12<0 → 2<x<6. «mindestens» = ≥, limits belong to L: x(9−x)≥14 → 2≤x≤7. x(14−x)>40 → 4<x<10.
+## B07-3 Bruch- und Betragsungleichungen: Definitionsmenge, Fallunterscheidung
+- Definitionsmenge always first: only the Nenner counts, not the Zähler. 5/(x+4): D=ℝ∖{−4}; (x−7)/(2x−10): not 5; 3/(x²+2x): Nenner x(x+2), not 0 and −2.
+- Before multiplying with a Nenner you must know its Vorzeichen: negative Nenner turns the sign. Trap: 3(x−1)/(x−2)<4 multiplied blindly gives x>5, but x=0 is a solution too. x²+1 is always positive, no cases needed.
+- Fallunterscheidung: Fall Nenner>0 (sign stays), Fall Nenner<0 (sign turns). Cut (schneiden) each result with the condition of its case (both must be true). Whole solution = Vereinigung of all Teillösungen. Example above: x>2: x>5; x<2: x<5 cut with x<2 → x<2. L=(−∞,2)∪(5,∞). (x+5)/(x−1)<2: x<1 or x>7.
+- A case can be empty: 6/(x−2)>3: case x>2 gives x<4 → (2,4); case x<2 gives x>4, doesn't fit → nothing. L=(2,4). 8/(x−1)>2: (1,5).
+- Testpunkte instead of cases (right side 0): Grenzen = Nullstellen of Zähler AND of Nenner; one test per section. (x²−12x+20)/(x−1)<0: Grenzen 1, 2, 10; L=(−∞,1)∪(2,10). (x²−7x+10)/(x−3)>0: Grenzen 2, 3, 5; x=4 gives −2, so (3,5) not in L.
+- At the Nennernullstelle the term has no value but can jump from − to + (1/(x−2): 1,999 → −1000; 2,001 → 1000), so test left and right of it.
+- Short way: Bruch positive if Zähler and Nenner have the same sign, else negative. (x+2)/(x−5)>0: x<−2 or x>5. (x+4)/(x−3)<0: −4<x<3.
+- Betrag: |a|=a for a≥0, else −a. Cases at the Knick (inside = 0). |2x+1|<x+5: x≥−1/2: x<4; x<−1/2: −2x−1<x+5 → x>−2; L=(−2,4). Picture: where the graph of |2x+1| lies below the line x+5. |3x−6|<x+2, case x≥2: x<4. |2x−4|<x+1: 1<x<5.
+- Abstand: |x−6| = Abstand of x to 6; |x+1| = Abstand to −1. |x−6|<2: (4,8). |x−3|<5: −2<x<8. "less than 4 from 7": |x−7|<4.
+- |…|<c always gives both limits: −c<inside<c, do the same in all three parts: |2x−4|<10 → −6<2x<14 → −3<x<7. |x+1|<4: −5<x<3. |2x+6|<8: −7<x<1. |x−2|≤3: −1…5, 7 whole numbers.
+- |…|>c: outside, two parts with "oder": |x−10|>3: x<7 or x>13. |x+2|>5: x<−7 or x>3.
+- Sum of Abstände: |x−1|+|x+1|≥6: between −1 and 1 always 2, outside grows; exactly 6 at ±3, L=(−∞,−3]∪[3,∞). |x−2|+|x+2|=10: ±5 (between always 4).
+- (trainer) (4x+18)/(x+5)<6: x>−5 gives x>−6 → x>−5; x<−5 gives x<−6. So x<−6 or x>−5. |x+4|>5: x<−9 or x>1. "Find the mistake": correct line for 15/x>5 is 0<5x<15 (no negative x solves it).
+## B17-1 Sinus und Kosinus: Einheitskreis und Graphen
+- Einheitskreis (radius 1, centre origin): point P(cos x | sin x); cos = waagrechte, sin = senkrechte coordinate (height). Start x=0 at (1|0): cos 0=1, sin 0=0.
+- Bogenmass: 360° = 2π, 180° = π; 2π/3 = 120°.
+- π/2: (0|1), sin=1 (Maximum), cos=0. π: (−1|0), cos=−1, sin=0. 3π/2: bottom, sin=−1 (Minimum). Wertebereich of both: [−1; 1]; sin x = 1,2 has no solution.
+- Learn by heart: sin π/6=1/2, sin π/4=√2/2, sin π/3=√3/2; cos π/6=√3/2, cos π/4=√2/2, cos π/3=1/2 (30°, 45°, 60°).
+- sin²x+cos²x=1 for every x (sin²x means (sin x)²): sin x=0,5 → cos²x=0,75; cos x=0,8 → sin²x=0,36.
+- Periode 2π: subtract full rounds first: cos 7π = cos π = −1; cos 8π = cos 0 = 1.
+- sin(π/2+4π)=1, cos 11π=−1, sin(25π/6)=sin(4π+π/6)=0,5.
+- Sinus is ungerade: sin(−x)=−sin x, graph punktsymmetrisch zum Ursprung. Kosinus is gerade: cos(−x)=cos x, achsensymmetrisch zur y-Achse. (Turning backwards mirrors at the waagrechte Achse: only the height changes sign.) sin(−π/2)=−1, cos(−π/3)=0,5.
+- Graphs: sin starts at (0|0) and rises, cos starts at (0|1) and falls. cos x = sin(x+π/2): cos graph = sin graph shifted π/2 (Viertelperiode) to the LEFT (plus inside = left).
+- Nullstellen: sin at kπ (k whole), cos at π/2+kπ. Counting: borders count: sin in [0; nπ] has n+1; [0; 3π]: 4; [−2π; 2π]: 5; cos in [0; 4π]: 4.
+- Wave y = a·sin(bx)+d: Mittellinie y=d=(highest+lowest)/2; Amplitude |a| = highest − d; Periode = 2π/b, b = 2π/Periode. Max 5, min 1, Periode π: y=2sin(2x)+3. 4sin(3x)−1: lowest −5. sin(4x): Periode π/2; 3sin(6x): π/3. Max 9, min 3, Periode π/2, rising at 0: 3sin(4x)+6.
+- a positive: at x=0 goes up from the Mittellinie, highest after a Viertelperiode; a negative: goes down first (−4sin x+5).
+- a·cos(bx) = a·sin(bx+π/2): 2cos(5x)=2sin(5x+π/2); 5sin(2x+π/2)=5cos(2x).
+- Ableitung f′ = Steigung at each point: (sin x)′=cos x, (cos x)′=−sin x; a factor stays: 3cos x → −3sin x; 4sin x−3cos x → 4cos x+3sin x. Slope of 5sin x at π: −5. Sine: slope 1 at 0, 0 at π/2 and 3π/2, −1 at π.
+- Compare f and f′: f waagrecht → f′ has a Nullstelle; f rises → f′ positive (above x-axis); f falls → f′ negative (below).
+- Right triangle: sin α = Gegenseite/Hypotenuse = a/c, cos α = anliegende Seite/Hypotenuse = b/c; Hypotenuse = longest side c. 8,15,17 with 8 opposite: cos α=15/17. Pythagoras divided by c² gives sin²α+cos²α=1.
+- Riesenrad (enter at the bottom, radius r): angle = time/Umlaufzeit·360°; height above the Einstieg h = r − r·cos α (calculator on DEG). r=20, 2 of 12 min: 60°, h=10 m. r=10, 120° (cos=−0,5): 15 m. r=15, 4 of 10 min: 144°, 27,1 m. For α>90° cos is negative, h>r, formula stays true.

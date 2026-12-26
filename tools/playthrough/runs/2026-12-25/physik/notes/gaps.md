@@ -22,3 +22,7 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D7 B20 scene 11: Kreisfrequenz omega = 2 pi f: only the formula, not why 2 pi or what turns in a circle. (b) probably later (circular motion), small.
 - D7 B20 scene 15: order of colours between violet and red (blue/orange) needed, not said; guessed from the rainbow. (a) small.
 - D7 B21 (Längs-/Querwelle): nothing blocked. Scene 5: "elektromagnetische Wellen" (summary) and Polarisationsfilter only named, not how the filter works or what swings in light. (b) probably later, small.
+- D7 B22: symmetry of power functions, stretching, derivative rule are (c) Mathematik, but taught here from scratch: no gap. Kinetic energy only as "wächst quadratisch", formula 1/2 m v^2 still not explained: (b) small.
+- D8 B23: nothing expected that was not taught (ln repeated from B5). "zerfallen/radioaktiv" still not explained as physics (what decays, why): (b) small, only calculation.
+- D8 B24: nothing expected that was not taught; scene 1 uses "sum of forces zero" (Newton 1) before the laws are taught, but explains it in one sentence: (b) small.
+- D8 B25: nothing blocked. Scene 1 "konstante resultierende Kraft gibt konstante Beschleunigung" used before Newton's laws, but said on the screen: (b) small. Scene 13 needs (a-b)^2 multiplied out, (c) Mathematik, shown step by step: small.

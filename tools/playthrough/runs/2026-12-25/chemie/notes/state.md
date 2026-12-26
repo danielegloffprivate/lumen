@@ -22,5 +22,7 @@ Daily routine: play until "Everything for today is done"/"Nothing left today", c
 - Exam `./p exam`: true/false plain 3 = True, 4 = False. Then ./h (Continue afterwards may already open the next page: ./p look).
 - New D7: build (put tiles in order): tap tiles one after the other, placed tiles take the first numbers, so earlier tiles move up; then Check. chart: `./q think 5 / tap <bars> / tap <Check>`, then the Next number is on the screen. "Continue" at the end of exercise with a Calculator = 3, never 2. ./h after `exam` may stop at the overview: then `./q tap 3` = Hand in.
 - A trainer (3 in a row) may come after one review round and one exercise; only then the block counts as complete.
+- Exam with a Calculator: use the numbers `questions` shows (4 = True, 5 = False). ./h first goes only to the overview: then ./q tap 3 = Hand in. Explain: after the last one "Continue" is 2 (3 = Play again!). Sort: ./q think 5 / tap <box>.
+- New D8: gauge (slider): `./p type 3 <slider value>` shows the number it stands for, correct it, then tap 5 = my guess; after it a normal question (tap 2-4), then go. Several of my own taps in stories: ./k <nr>, ./a 3 <text>.
 ## Now
-D7 (03.01.27), 12:00, 2 h 50 done. 22 of 76 blocks complete, 0 exams failed. Next: ./p look, then go on with what Lumen proposes. NOT slept yet. echo 0 or 1 > .o according to the Calculator button (set to 1 now).
+D8 (04.01.27) at 10:41, day NOT over (about 3 h left). 25 of 76 blocks complete, 0 exams failed. 31-1 and 12-1 done. The screen shows the introduction page of 12-2 (Abweichungen von der Idealgeometrie), not begun: start with ./bg 3. This shift was only 1 h 40 min long (stopped at the block end). .o is 0 (set 1 when a Calculator button is on the page).

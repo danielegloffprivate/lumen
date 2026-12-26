@@ -227,3 +227,65 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - Light needs no medium, runs through vacuum (Sun to us); sound, rope and earthquake waves need a substance that swings (impact on the Moon: seen, not heard).
 - Earthquake: P-waves (longitudinal) arrive first, then S-waves (transversal); in the same solid medium longitudinal waves are faster. 210 km, 6 and 3.5 km/s: 35 s and 60 s, difference 25 s.
 - (B6 words) Spaltenvektor = vector as a column of its components: x-part on top, y-part below; short also (a_x, a_y).
+## B22 Proportional, linear, Potenz: Graphen lesen
+- Quotiententest: y/x the same for all pairs = proportional (oil 0.8/1 = 2.4/3 = 0.8 t/m3). x = 2, 3, 5 with y = 7, 10.5, 17.5: 3.5 each; equal steps in y are not enough. Real values scatter (0.79, 0.81): näherungsweise (approximately) proportional.
+- Other way round: volume per mass = spezifisches Volumen (5 m3 / 4.5 t = 1.11 m3/t).
+- Graph: straight line through the zero point = Ursprungsgerade; slope Dy/Dx = Proportionalitätsfaktor (mass over volume: density). Slope triangle gives the same everywhere. Through (6|15): 2.5, at x = 10 y = 25. Double x, double y.
+- Circle: circumference/diameter = pi always, circumference proportional to diameter.
+- Floating: smaller density than the liquid floats. 1 g/cm3 = 1 t/m3. Ice 0.92: floats in water, sinks in oil (0.8). Stone 15 g/6 cm3 = 2.5 sinks.
+- Line with a base (Sockel): spring 6 cm without weight, 12 cm with 3: slope (y2-y1)/(x2-x1) = 2 cm per weight; linear, not proportional, only the changes are proportional. Only a line through the origin shows proportionality. Taxi 8 Fr. + 4 Fr./km: slope 4, start 8. (2|11),(6|23): slope 3. Start value: go back with the slope (candle 17 cm at 2 h, 11 cm at 6 h: -1.5 cm/h, start 20 cm).
+- Quadratic: kinetic energy (Bewegungsenergie) against speed = parabola, r = 2: speed x2 -> energy x4, x3 -> x9, x5 -> x25. Back with the root: 8 J at 3 m/s, 200 J = 25x -> 5x speed = 15 m/s.
+- Umgekehrt proportional: product x*y constant, graph = Hyperbel, r = -1; falls, comes near the axis, never through the origin (no dividing by zero). 60 km/h*3 h = 90*2 = 180 km; 45 km/h: 4 h. 6 pumps 10 h, 4 pumps 15 h.
+- Potenzfunktion f(x) = a*x^r: r = 1 line through origin, 2 parabola, -1 hyperbola, 1/n roots (sqrt x = x^(1/2), third root x^(1/3)), 0 horizontal line f = a.
+- One rule: x times k -> y times k^r (a does not matter). r = 5, double: 32x; r = -2, double: 1/4; r = 4, triple: 81x. For big x the smaller positive exponent grows slower.
+- Even exponent: symmetric to the y-axis ((-2)^4 = 16); odd exponent: symmetric to the origin (-2x^5).
+- a stretches in height; minus mirrors at the x-axis (-x^2 opens downwards, vertex stays in the origin); nothing is shifted.
+- Find r from a table: double x, look at the factor of y: 2 -> r 1; 4 -> 2; 8 -> 3; about 1.4 -> 1/2; half -> -1. (1,2,4 / 3,12,48: y = 3x^2.) Triple x, y 9x: r = 2.
+- a: read it at x = 1 (1^r = 1), then test with another pair. (1,2,4 / 8,4,2: y = 8x^-1; 7,28,112: y = 7x^2.)
+- Same shape, all lengths times k: area k^2, volume and mass (same material) k^3. Pizza 20 -> 30 cm: 1.5^2 = 2.25x = 225 %, i.e. 125 % more. Cheese cube 2 cm 8 g -> 3 cm 27 g; statue 20 cm 1.5 kg -> 60 cm 40.5 kg.
+- Steepness of a curve = derivative (Ableitung) f'(x). Parabola open upwards: left of the vertex (Scheitel) slope negative, 0 in the vertex, right positive and steeper.
+- Rule: exponent comes to the front as factor, exponent minus 1: x^2 -> 2x, x^3 -> 3x^2. Factor stays (5x^3+7 -> 15x^2); a number alone falls away (only shifts the curve). f = 2x^2+4: f' = 4x, at -1: -4, at 2: 8; derivative of a parabola is a straight line. 3x^2-1 at -2: -12.
+- Proportional y = m*x (m not 0) is a special case of linear.
+- (B22 trainer/exercise) x times 3 with r = -1: y times 1/3. Doubled x, 8x y = kubisch (cubic), r = 3. 24 g/4 cm3 = 6 g/cm3: sinks in water. Table without x = 1 (2,4,6 / 2,8,18): r = 2, a = y/x^2 = 0.5.
+- (B5 exercise, day 7) 5500 people +6 %/year to 16 500: ln3/ln1.06 = 18.9 years; C-14 85 % left: 5730*ln0.85/ln0.5 = 1340 years; paper 0.1 mm folded to 126 m: 20.3 doublings; ten doublings = about factor 1000.
+## B23 Exponentielle Verläufe: Verdopplung und Halbwertszeit
+- Exponential = the same factor in every equal time step (B_n+1 = B_n*b); linear = the same amount added each step (100, 108, 116). The change is proportional to the size present now, so the growth per step gets bigger.
+- p percent interest: factor 1 + p/100 (3.5 % -> 1.035), n years: to the power n. 100*1.08^9 = 199.90; 250*1.04^10 = 370.06. Falling 20 % per year: factor 0.8.
+- Verdopplungszeit = time until double. Count doublings: 1000 cases, every 3 days, 27 days = 9 doublings: 1000*2^9 = 512 000; 16 times = 2^4 = 4 doublings, 64 times = 6.
+- Halbwertszeit = time until half; does not depend on the starting amount. After n: rest (1/2)^n: 1/2, 1/4, 1/8 = 12.5 %. Per year less and less decays, curve gets flatter, never reaches zero. 8 g, 30 years: between year 30 and 60 2 g decay.
+- Formula B(t) = A*b^(t/T_b): A start value, b factor per time step T_b, exponent t/T_b = how often the factor acts. b > 1 increase, b < 1 decrease (0.9 per h: minus 10 % per h). 60*4^(9/6) = 480.
+- Factor for one year from half-life T: b = 2^(-1/T): T = 10: 0.933 (6.7 % decay per year, not 5 %), T = 5: 0.871.
+- Find the time: divide by N0 first, then ln: t = T*ln(N/N0)/ln b. Cs-137 (30 y), 20 % left: 69.7 y. Village +5 %, 2000 -> 3000: ln1.5/ln1.05 = 8.3 y. 12 000 -> 20 000 at 3 %: 17.3 y.
+- Doubling time from the factor: T = ln2/ln b (5 %: 14.2 y; 10 %: 7.3 y). Half at factor 0.8: ln0.5/ln0.8 = 3.11 y.
+- With e: B(t) = A*e^(lambda t), lambda = Wachstumskonstante, positive for growth, negative for decay; lambda = ln(b)/T_b. T2 = ln2/lambda (0.02 per year: 34.7 y); lambda double -> T2 half.
+- Physics way of writing decay: N(t) = N0*e^(-lambda t), minus already written, so Zerfallskonstante lambda is positive. Derivation: N0/2 = N0 e^(-lambda T) -> 1/2 = e^(-lambda T) -> ln(1/2) = -ln2 = -lambda T -> T1/2 = ln2/lambda (0.1 per h: 6.9 h; 0.25: 2.77 h). N0 cancels.
+- Rule of thumb: small growth p per step: doubling takes about 0.7/p steps (2 %: 35 y, 1 %: 70 y; double in 14 y: 5 %).
+- In the long run exponential growth overtakes every line and every power (1.01^x beats x^10).
+- Reading a graph without start value: 30 at 2 h, 240 at 8 h: 8 times = 3 doublings in 6 h -> 2 h; back to 0 h: 15. Decay 80 -> 20 in 10 min: two half-lives, 5 min each. 40 mg at 3 h, 10 mg at 9 h: half-life 3 h, start 80 mg.
+- (B23 exercise) After n half-lives divide by 2^n, not by 2n: 1920 nuclei, 5 days, after 20 days: 1920/2^4 = 120.
+- (B15/B16 recall, day 8) Area under the time axis counts negative for the distance from the start, positive for the way. Unit of an area = axis units multiplied, unit of the slope = divided. Slope of the tangent = Momentanwert. v falls evenly 12 -> 4 m/s in 4 s: mean 8, way 32 m. Moon: beam balance shows the same, spring force meter less.
+## B24 Gleichförmige Bewegung: konstantes Tempo
+- Gleichförmig geradlinig = v constant in size and direction, acceleration null, dots per second equally spaced (same way added every second: 3,5,7,9 m). Forces: drive and braking forces cancel exactly (sum of forces zero); no total force on a body -> it moves uniformly. If the drive were bigger it would get faster.
+- v = s/t, s = v*t, t = s/v. First change to m and s (km/h : 3.6 = m/s; 126 km/h = 35 m/s; 2 s on the phone = 70 m). 25 m/s for 4 min = 6 km.
+- Rearranging: what is in the denominator, first multiply it up: a = v/t -> a*t = v -> t = v/a.
+- Law with Anfangsweg s0: s = v*t + s0. v = (s - s0)/t, t = (s - s0)/v: first subtract the head start. Start before the zero point: s0 negative (s = 5t - 15 reaches 0 after 3 s).
+- Average speed = total way / total time, not the mean of the speeds: 30 km at 60 and 30 km at 30 km/h: 60/1.5 = 40 km/h (longer time in the slow part counts more). 12 km at 6 and at 4 km/h: 4.8.
+- Thunder: sound 340 m/s, 3 s after the flash = about 1 km.
+- s-t diagram: straight line, slope = v (steeper = faster), crossing with the s-axis = Anfangsweg s0 (says nothing about speed). Falling line: v negative, drives back. v-t diagram: horizontal line.
+- From two points: v = Ds/Dt, then s0 = s1 - v*t1 (4 s 30 m, 9 s 50 m: v = 4, s0 = 14 m).
+- Meeting: write a law for each, minus for the one driving towards zero (s_B = 1000 - 25t), set equal, solve t, put t into one law for the place, test with the other. 15t = 1000 - 25t: 25 s, 375 m. Overtaking: 11t = 90 + 5t: 15 s, 165 m.
+- v-t: way = rectangle area; below the time axis negative for the distance from the start, positive for the way driven (6 s at 5, 4 s at -2: 22 m away, 38 m driven).
+- (B24 exercise) s = s0 + v*t: t = (s - s0)/v; s0 = s - v*t. Undo from outside to inside: plus with minus, times with divide. Meeting head-on: t = distance/(vA + vB) from the set-equal equation (592 m, 9 and 28 m/s: 16 s, at 144 m).
+- (B11 repeated, day 8) GUM steps in order: measure and find the uncertainty; round the uncertainty to at most 2 significant figures; round the value to the same decimal place; give the result with uncertainty.
+## B25 Gleichmässig beschleunigte Bewegung
+- Gleichmässig beschleunigt = a constant: in equal times the speed changes by the same amount (3,5,7,9 m/s; not 0,1,4,9; 5,5,5,5 is gleichförmig). Cause: constant resultant force gives constant acceleration; no resultant force: v stays the same. Free fall = falling without air resistance, a = g = 9.81 m/s^2.
+- Speed: v = a t + v0 (v0 = Anfangsgeschwindigkeit; from rest v = a t, a = v/t). Way: s = 1/2 a t^2 + v0 t + s0 (what you would do without gas + what the acceleration adds + Anfangsweg). 6 m/s, 2 m/s2, 4 s: 16+24 = 40 m.
+- From rest s = 1/2 a t^2: only the time is squared; 2x time = 4x way, 4x time = 16x. a = 2s/t^2 (20 m in 4 s: 2.5). t = sqrt(2s/a) (times 2, divide by a, root; only the positive result): 50 m, a=4: 5 s. Falling 20 m: 2.02 s; 1.5 s falling: 11 m, 3 s: 44 m.
+- a with start speed: subtract v0*t from the way, rest = 1/2 a t^2 (5 m/s, 4 s, 44 m: rest 24, a = 3).
+- Choosing the formula: what is given, wanted, missing? From rest, a missing: s = 1/2 v t (1/2 from the mean speed). t missing: s = v^2/(2a), v = sqrt(2as). Time: t = (v - v0)/a, only the difference counts (0->12 takes as long as 20->32).
+- Without time with start speed: v^2 = v0^2 + 2as. Derivation: solve v = v0 + a t for t = (v-v0)/a, put into s = v0 t + 1/2 a t^2, times 2a, multiply out: 2as = v^2 - v0^2. Add the squares, root at the very end: v0 = 6, 2as = 64: sqrt(100) = 10, NOT 6+8. 5 m/s, 24 m, 3 m/s2: 13 m/s.
+- Braking: a points against the direction of travel, therefore minus: v = v0 - a t, s = v0 t - 1/2 a t^2 (20 m/s, 3 s, 4 m/s2: 42 m). Even braking is also gleichmässig beschleunigt. Standstill v = 0: t = v0/a (30 m/s, 1.5: 20 s). a = Dv/Dt after minus before: 25 -> 10 in 5 s: -3.
+- Bremsweg to standstill = starting backwards: s = v^2/(2a). Reaktionsweg = v * t_R (not braked yet). Anhalteweg = v t_R + v^2/(2a). 54 km/h = 15 m/s, 1 s, 5 m/s2: 15 + 22.5 = 37.5 m; 72 km/h, 8 m/s2: 20+25 = 45 m. Double speed: Reaktionsweg x2, Bremsweg x4 (8+8 -> 16+32 = 48).
+- v-t: slanting line, slope = a, area = way (triangle 1/2*t*v; with start speed rectangle v0 t + triangle 1/2 a t^2). s-t: branch of a parabola, slope = v. Area under a-t = change of v (add the start speed).
+- Derive: s = 2t^2+3t+1 -> v = 4t+3 -> a = 4 (t^2 -> 2t, t -> 1, number falls away).
+- Ball thrown up (g about 10): s = 20t - 5t^2, v = 20 - 10t; at the top v = 0 (after 2 s), afterwards v negative; a is -10 m/s2 all the time, also at the top.

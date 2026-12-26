@@ -9,7 +9,7 @@
 - Day 1: 4 h 15 min in one stretch, "everything for today is done" only then; app suggests breaks but a 15-year-old would hardly sit 4 h. (Exam date is artificially near, so perhaps not a fault.)
 - Day 1, B4/B2: scenes speak of "Du erinnerst dich" / "zu dir" (liver cell role) that do not fit unless you follow the role play closely. Minor.
 - Day 1: questions almost always repeat the sentence just read; a careful reader scores 100% without understanding. Medium (checks recall, not understanding).
-- Day 2, morning review "What do you still know?": one question showed the full source paragraph right above it ("Aminosäuren halten durch Peptidbindungen zusammen ...") so nothing has to be remembered. Minor.
+- Day 2, morning review "What do you still know?": one question showed the full source paragraph right above it ("Aminosäuren halten durch Peptidbindungen zusammen ...") so nothing has to be remembered. Minor. Again day 7: ATP (Ribose/Desoxyribose) and raues ER, the paragraph above contains the answer.
 - Day 2, B6 "Eucyte im Mikroskop" scene 10: text ends with the neighbour picture ("So sieht eine Tierzelle aus") and then the Stroma; question "Was für eine Zelle ist das?" - unclear which cell "das" is. Minor.
 - Day 2, B6 scene 9: the question asks for the name Golgi-Apparat, but the scene itself never names it (only known from the drawing in B5). Minor.
 - Day 2, order: B7 "Chromosomen" uses Allel/heterozygot before B8 "Gen und Allel" explains them. Swap the two. Medium.
@@ -19,7 +19,7 @@
 - Day 3, B13 exam: Q15 (true/false "pH-Optimum von Pepsin liegt bei 1,5 bis 3") gives away the gap of Q4 ("pH 1,5 bis ___"). Also Q4 options are odd ("denaturiert", "aktiven"), the number is the only one that fits. Minor. Also B23 exam (day 6): Q2 "Warum heisst der Thalamus «Tor zum Bewusstsein»?" gives away Q13 "Welche Struktur gilt als «Tor zum Bewusstsein»?".
 - Day 3, B14: story uses "Photosynthese", B11 "Fotosynthese" - two spellings of the same word that has to be typed. Minor.
 - Day 3, B14 exercise task 2: card "Der Salat ist prall und knackig" -> Vakuole; the story says sap presses AGAINST THE WALL, so Zellwand is a fair answer too. Minor.
-- Day 3, "Do you still know?": "Zellen mit einem echten Zellkern heissen ?" 4x in one story, ATP/Enzym "Übergangszustand" 4x, "PCR 95 °C" 3x: identical wording, too much repetition. Minor.
+- Day 3, "Do you still know?": "Zellen mit einem echten Zellkern heissen ?" 4x in one story, ATP/Enzym "Übergangszustand" 4x, "PCR 95 °C" 3x: identical wording, too much repetition. Minor. B25 (day 6): "Nervus opticus" 3x in 22 min; B26: "drei Teile ... Sympathikus" 3x, "Brust- und Lendenmark" 3x in 25 min, same words each time. Same in B28 (day 7): "ökologische Nische" 3x, two owls 3x, "sexuelle Selektion" 3x within 50 min.
 - Day 3: story tap positions: "Close/Intro" button is 2 in a scene, so "tap 2" (continue on map) opens the introduction by accident. Tool/own mistake, no harm.
 - Day 4, B15 ATP scene 5: "exotherm, sie braucht also keine Energie von aussen" / summary "exergon/exotherm" as if the same; B12 said energy released = ΔG<0. The two words are mixed up. Also "32,3 kJ/mol (laut Wikipedia)" as a source in the lesson. Medium (exact terms). Figure text shows "H $_2$ O" (perhaps tool).
 - Day 4, B15: "Ein Molekül aus Base, Zucker und Phosphat nennt man ?" 5x in 20 min. (see repetition, minor)
@@ -31,3 +31,5 @@
 - Day 5, B20 "find the wrong sentence", task 1: the story scene 2 says uniform = same in Phänotyp AND Genotyp, exam/exercise only "im Merkmal gleich". Small.
 - Day 5, formula feedback read by the tool as "$14\cdot 2=28$" (B19) and "$7{,}5\ \mathrm{\mu m}...$" (review B6); no picture taken, not known whether the app shows it raw or as a formula. Check next time with a shot.
 - Day 5, order: after Mendel 1 and 2 the plan jumps to "Nervenzelle" (B22) instead of the 3rd rule; one leg later. Small, confusing (see also B10 jump).
+- Day 6, B24 exam Q3 and Q8 (fill the gap): options do not fit the sentence, so grammar gives the answer away: "Die vordere Wurzel eines Spinalnervs ist ___" with "motorisch / Hirnhäute (Meningen) / Kleinhirn / verlängerte Mark"; "Der mittlere Teil des Hirnstamms heisst ___" with "Hirnstamm" as an option. Same in B23 exam Q5 "Der ___ verbindet ..." with "Weisse Substanz". Minor. Same in B25 exam Q6+Q13 and B26 exam Q2 ("Der Parasympathikus ___ die Pupille": options "enterische / Sympathikus / verengt / trophotrop", only one is a verb) and Q6. Also B27 exam Q6 and Q14 (day 7). Also B28 exam Q7 and Q13 (day 7).
+- Day 6, B25 scene 3 / B24: B24 teaches 7 Halswirbel, B25 teaches 8 pairs of Halsnerven; nobody says why the numbers differ. The learner wonders if one is a mistake. Small.

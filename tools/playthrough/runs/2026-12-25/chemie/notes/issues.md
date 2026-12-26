@@ -34,3 +34,20 @@
 - D7, 11-1 exercise "build" (picture butan11-1): two identical tiles "CH₂ –" and "CH₂–" (one with a stray space); after the right solution it says "Also right: CH₃– | CH₂ – | CH₂– | CH₃", the same formula once more. confusing, small.
 - D7, 11-1 exam Q8 and trainer task 2: "C1H4" instead of CH4; "Alkan"/"Alkohol" used in trainer titles, never explained (harmless). small.
 - D7, 11-1: "Punkte/Strich" question 3x, "16 Elektronen Schwefel" 3x, Bindigkeit/PCl3/Ethanol/NF3 2-3x word for word in one story, and exam Q2 and Q14 are the same question (Propan, 20). small.
+- D7, 11-2: learner never DRAWS a skeletal formula although the goal says "selbst zeichnen"; all about counting H and words. medium.
+- D7, 11-2 exam Q7/Q10 "Fill the gap": options do not fit the sentence ("mit drei parallelen Keil / C"). small (as in earlier blocks).
+- D7, 11-2 scene 8: the question is only "Warum?", far below the text about Methan (paragraph on name prefixes and rings in between): unclear what is asked. small.
+- D7, 11-2 trainer: level 3 task is word for word the level 1 task (0 Einfach, 1 Doppel -> 2 H); level 2 was the same as exam Q3 (9 Striche). "3 in a row" proves little. small/medium.
+- (own slip) D7 13:19, explain 20-1: after the result I tapped 3 = "Play again" instead of 2 = "Continue Mega Story"; closed the new round unanswered.
+- D7, 31-1: overlaps with 11-2 of the same day: Pentan 12 H, Cyclopentan 10 H, Zickzack, -en/-in asked again; within the story "Oktett", "Zickzacklinie", "iso", "7 Bindungen" 2x each. small.
+- D7, 31-1 scene 3: "Das verzweigte Isomer siedet tiefer" without any reason (intermolecular forces not taught yet). small.
+- D7, block order: 11-2 already uses "Hexan, -en, -in, funktionelle Gruppe, cis/trans, Racemat" before 31-1, the introduction to organic chemistry; 31-1 first would be easier. medium.
+- D8, 12-1 scene 6: the angle of NH3 (107,5°) is not in the scene, only on the Remember card at the end (and before that as a wrong option at SiH4). small.
+- D8, 12-1: scene 3 says "Salze erkennst du an Metall plus Nichtmetall", so no EPA model; but the Remember card lists BeCl2 as AB2 linear (Be is a metal, scene 4 also counts its free pairs). Contradiction, not explained. medium.
+- D8, 12-1: "Welche Richtungen ... heissen Domänen" 3x, "Doppelbindung + 2 Einfachbindungen -> 120°" 3x, "MgCl2 scheitert am ersten Schritt" 3x, PCl3 freie Paare 3x, all word for word in 45 minutes. small.
+- D8, 12-2: small block, but NH3+H+ question, COCl2, NF3/NH3, "5 Grad" and "nur von einem Kern" each 3x word for word in 45 minutes (already noted for other blocks). Exam options "Fill the gap" (Q9, Q12) again do not fit grammatically ("Fünf Elektronenpaare ordnen sich Äquatorebene an"). Low.
+- D8, 12-2 scene 2: "Je mehr freie Paare, desto kleiner der Winkel" stands without "bei gleich vielen Paaren"; XeF2 (3 free pairs) has 180°. Low, content.
+- D8, 13-1 scene 2: "über 1,7 Ionenbindung", but 10-2 gave H–F ΔEN 1,78 as a covalent (polar) bond, and MgCl-type limits are not discussed. By the rule HF would be a salt; 13-1 does not say so (only "Richtwert, kein Gesetz" for CO). Medium-low, content.
+- D8, 13-1 scene 7: NH3 is called "flache Pyramide", confusing next to "BF3 flach, NH3 nicht" of 12-2 (same day). Low, wording.
+- D8, 13-1 Remember card names sources "(Studyflix/Wikipedia)" in the learner text. Low.
+- D8, 13-1: same EN with two sets of values (3,5/2,1 and 3,44/2,2) explained in one sentence, good; ΔEN 0,4 itself belongs to both classes (C–H "schwach polar", ok). Low.

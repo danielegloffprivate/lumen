@@ -214,3 +214,55 @@
 - 10-1 (explain D7): bindendes Elektronenpaar gehört zwei Atomen gemeinsam und hält sie zusammen.
 - 07-1 (exercise D7): Massenspektrum: Balken = wirklich vorkommende Isotope. Cl-35 75,8 %, Cl-37 24,2 % -> 35,45 u (kein einziges Cl-Atom hat diese Masse, nur gerechnet). Bor: B-10 20 %, B-11 80 % -> 10,8 u. Mg: 24 u 79 %, 25 u 10 %, 26 u 11 % -> 24,3 u; alle Mg-Atome 12 Protonen.
 - 11-1 (trainer D7): C5H12O: 5·4 + 12 + 6 = 38 Valenzelektronen.
+## 11-2 Skelettformeln lesen und zeichnen (D7)
+- Jede Ecke und jedes Linienende = 1 C-Atom; offene Kette: C-Zahl = Striche + 1 (5 Striche = Hexan, 7 Striche = 8 C). Ring: C-Zahl = Ecken (Cyclohexan = Sechseck).
+- Zickzack, weil die 4 Bindungen am C in die Ecken eines Tetraeders zeigen (nicht 90°, nicht 180°).
+- H direkt an C lässt man weg: H-Zahl = 4 − Zahl der Bindungen (Doppelbindung zählt 2, Dreifach 3). Ende-C 3 H, mittleres C 2 H, C mit 3 Einfachbindungen 1 H. Butan 10 H, Pentan 12 H, Propen 6 H (2+1+3), Cyclopentan 10 H (keine Enden). Hex-1-en: C1 2 H, C2 1 H.
+- Doppelbindung = 2 parallele Striche, Dreifach = 3; Dreifachbindung gerade zeichnen, nicht Zickzack.
+- An der Doppelbindung: Ketten auf derselben Seite = cis, gegenüber = trans; an den Winkeln der Zeichnung ablesbar.
+- Namen: Meth 1, Eth 2, Prop 3, But 4, Pent 5, Hex 6 C. Endung -an nur Einfachbindungen, -en Doppelbindung, -in Dreifachbindung, -ol OH-Gruppe (Alkohol). Zahl = C-Atom, bei dem die Bindung beginnt / an dem OH sitzt: But-1-en (3 Striche, erster doppelt), But-2-in, Hex-1-in, Propan-1-ol. Cyclo- = Ring.
+- Heteroatome (alle ausser C und H: O, N, Cl) immer mit Symbol, auch ihr H (OH). Propan-1-ol: nur OH in Buchstaben. Funktionelle Gruppe = Atomgruppe, die bestimmt, wie der Stoff reagiert (OH).
+- Ausgefüllter Keil: zum Betrachter; gestrichelter Keil: von ihm weg; Wellenlinie: räumliche Lage unbekannt oder Racemat = 1:1-Gemisch zweier spiegelbildlicher Moleküle.
+- Benzolring: Sechseck mit Kreis = Elektronen über den ganzen Ring verteilt; mit 3 Doppelbindungen gezeichnet = Kekulé-Schreibweise. R = beliebiger Rest, X = Halogen, M = Metall (R–X: CH3–Br).
+- Keine Skelettformel: Methan (ein einzelnes C ist kein Gerüst), Wasser (kein C). Isobutan (14 Atome): 3 Striche.
+- (11-2 exercise/exam) H-Zahl: Ende mit Einfachstrich 3, Ende mit Doppelstrich 2, Ende mit Dreifachstrich 1 (Hex-1-in C1), Ecke 2 Einfach 2, Ecke Doppel+Einfach 1, 3 Einfach 1, 4 Einfach oder Dreifach+Einfach 0. Skelettformel braucht mind. 2 verbundene C: nicht für Chlorwasserstoff, Ammoniak, Wasser, Methan. Hexan 14 H; 8 Striche = 9 C, 20 H; 9 Striche = 10 C, 22 H.
+## 31-1 Kohlenstoff, Baumeister der organischen Chemie (D7, exam D8)
+- C: 4 Aussenelektronen, braucht 4 weitere fürs Oktett -> 4 Elektronenpaarbindungen. Methan CH4: Tetraeder, 109,5°. Ethan C2H6: 7 Einfachbindungen (1 C–C + 6 C–H).
+- C–C-Bindung sehr stabil -> lange Ketten und Ringe. Unverzweigte Kette ist im Raum eine Zickzacklinie.
+- Isomere: gleiche Summenformel, andere Struktur, andere Eigenschaften. n-Butan / Isobutan, beide C4H10; das verzweigte siedet tiefer. Butan und Pentan sind keine Isomere (andere Formel). n- = unverzweigt, iso- = verzweigt.
+- Isomerenzahlen: Butan 2, Pentan 3, Hexan (C6H14) 5, Heptan 9, Decan (C10H22) 75, C20H42 366 319 (berechnet; wirklich weniger, weil sich die Atome bei starker Verzweigung in die Quere kommen).
+- Kettenalkane CnH2n+2, Cycloalkane CnH2n (Ringschluss kostet 2 H). Ringspannung: Cyclopropan (Dreierring) und Cyclobutan gespannt, instabil, reaktiv; Cyclohexan praktisch spannungsfrei.
+- Doppelbindung (Alkene, -en, Ethen): 3 Bindungspartner, 120°, in einer Ebene. Dreifachbindung (Alkine, -in, Ethin): 2 Partner, 180°. Gesättigt = nur Einfachbindungen (Alkane), ungesättigt = mit Mehrfachbindung. Um Einfachbindung freie Drehung, um Doppel-/Dreifachbindung keine.
+- Friedrich Wöhler 1828: Ammoniumcyanat (anorganisch) erhitzt -> Harnstoff CO(NH2)2 (organisch): Lehre von der Lebenskraft (vis vitalis: organische Stoffe nur aus Lebewesen) widerlegt.
+- Millionen organische Verbindungen gegen rund 100 000-150 000 anorganische, aus nur 5-6 Elementen: C, H, dazu O, N, S, P. Grund: Ketten, Verzweigungen, Ringe, Mehrfachbindungen, fremde Atome, Isomere.
+- Trotz C anorganisch: CO, CO2, Kohlensäure H2CO3, Carbonate (CaCO3, Na2CO3). Ethanol = Ethan mit O zwischen C und H.
+- 20-1 (explain D7): Wortgleichung = Reaktion in Worten; Produkte = Endstoffe, rechts vom Pfeil.
+- 31-1 (exercise D8): Mit jedem C mehr Arten zu verzweigen, darum so viele Isomere. 120° an C=C, weil nur 3 Partner in einer Ebene: 360:3. Alle Isomere haben gleich viele C- und H-Atome.
+## 12-1 EPA-Modell: von der Lewis-Formel zur Gestalt (D8)
+- Grundregel: Elektronenpaare sind negativ, stossen sich ab, rücken am Zentralatom möglichst weit auseinander. 2 Paare linear 180°, 3 trigonal-planar 120° (360:3), 4 tetraedrisch 109,5°. Freie Paare zählen mit.
+- Domäne = Richtung, in der Elektronen sitzen: freies Paar, Einfach-, Doppel- oder Dreifachbindung zählen je als 1. HCN: C hat 2. CO2: 2. Formaldehyd: C 3.
+- Gilt nur für kovalente Moleküle und Molekül-Ionen (NH4+, CO3^2-), nicht für Salze (Metall + Nichtmetall: MgCl2, MgO, CaF2, KBr = Ionengitter).
+- 5 Schritte: 1 kovalent? 2 Lewis-Formel mit allen Paaren. 3 am Zentralatom Bindungspartner (B) und freie Paare (E) zählen. 4 Molekültyp und Idealgeometrie. 5 weichen die Winkel vom Ideal ab?
+- Freie Paare am Zentralatom = (Valenzelektronen − Elektronen für die Bindungen) : 2. NH3 (5−3):2=1; O oder S mit 2 Einfachbindungen (6−2):2=2; Be (2−2):2=0; PCl3 1. Nicht aus der Summenformel ablesbar; Paare aussen (an F, Cl) zählen nicht.
+- Typen: AB2 linear 180° (CO2, HCN). AB3 trigonal-planar 120° (BF3, BCl3, CO3^2-). AB2E gewinkelt (SO2 rund 119°, Ozon O3), 3 Domänen. AB4 Tetraeder 109,5° (CH4, SiH4, CCl4). AB3E trigonal-pyramidal (NH3, PH3, NF3, SO3^2- Sulfit), 4 Domänen. AB2E2 gewinkelt 104,5° (H2O, auch H2S, SCl2).
+- Pseudostruktur (Elektronenpaargeometrie) zählt freie Paare wie Atome mit (Wasser: tetraedrisch); Realstruktur (Molekülgestalt) zeigt nur die Atome (Wasser: gewinkelt). Freie Paare brauchen mehr Platz als bindende und drücken die Atome näher zusammen.
+- BF3 flach, NF3 Pyramide: Unterschied ist nur das freie Paar am N. Die Gestalt entscheidet mit, ob ein Molekül ein Dipol ist (Siedepunkt, Löslichkeit).
+- (Remember 12-1) NH3 107,5°; BeCl2 linear 180°; SO3 trigonal-planar 120°. Modell nur eingeschränkt für Komplexe.
+## 12-2 Abweichungen von der Idealgeometrie (D8)
+- Platzbedarf: freies Paar > Mehrfachbindung > Einfachbindung. Freies Paar wird nur von einem Kern angezogen (bindendes von zwei), macht sich breit, drückt die Bindungen zusammen: Winkel B–A–B kleiner, B–A–E grösser.
+- CH4 109,5° > NH3 107,5° (1 freies Paar) > H2O 104,5° (2). NH4+: freies Paar wird Bindung -> 109,5°. Typen AB4 > AB3E > AB2E2, alle 4 Paare.
+- Mehrfachbindung zählt als ein Paar, braucht aber mehr Platz: Formaldehyd H–C–H etwa 116° statt 120°; COCl2: Cl–C–Cl < 120°, O–C–Cl > 120°.
+- Partner mit hoher Elektronegativität (F) zieht das bindende Paar zu sich -> Paar schlanker am Zentralatom -> kleinerer Winkel: NF3 < NH3. Atomgrösse des Partners nicht entscheidend.
+- 5 Paare: trigonale Bipyramide, 3 in der Ebene (äquatorial, 120°), 2 oben/unten (axial, 90° zur Ebene): PCl5. Freie Paare gehen immer in die Äquatorebene (mehr Raum): SF4 (1) verzerrt tetraedrisch = bisphenoidal, ClF3 (2) T-förmig, XeF2 (3) linear.
+- 6 Paare: Oktaeder, alle 90°: SF6. 1 freies: quadratisch-pyramidal (ClF5, BrF5). 2 freie (gegenüber): quadratisch-planar (XeF4, AB4E2).
+- Grenzen: nicht für Salze; nur eingeschränkt für Komplexe und Übergangsmetallverbindungen; schwierig bei sperrigen Gruppen und delokalisierten Elektronen (über mehrere Atome verteilt). Zuverlässig bei kleinen Molekülen (SiCl4).
+- (12-2 exercise) Genau ideal, wenn alle Domänen gleich: CH4, BF3, SF6, CO2. Gestaucht: H–C–H in Formaldehyd, NH3, H2O, SO2. Flache Moleküle: ClF3, XeF4, SO2, BF3; räumlich: SF4, NH3, SF6, PCl5, ClF5. PCl5 als Gas passt gut ins Modell.
+## 13-1 Von der polaren Bindung zum Dipolmolekül (D8)
+- Polare Bindung: Elektronenpaar ungleich geteilt, zum Atom mit höherer EN verschoben: dieses δ−, das andere δ+ (nur Teilladungen, keine ganzen). O–H: O δ−; C–Br: Br δ−; C ist nur gegen H δ−.
+- Zug: F > O > Cl und N > Br > C > H. Werte: F 4,0, O 3,5, N 3,0, Cl 3,0, C 2,5, H 2,1, K 0,8 (Tabellen leicht verschieden, z. B. O 3,44).
+- ΔEN = grössere minus kleinere EN. Richtwerte: 0 unpolar; 0,1–0,4 schwach polar; 0,4–1,7 stark polar; über 1,7 Ionenbindung (manche Texte nehmen 0,5 als Grenze). C–H 0,4; C–Cl 0,5; N–H 0,9; C–O 1,0; O–H 1,4; NaCl 2,23; KF 3,2.
+- Dipolmolekül (polar): Gesamtdipolmoment nicht null; Plus- und Minus-Schwerpunkt fallen nicht zusammen. Methode: jeden Bindungsdipol als Pfeil zum elektronegativeren Atom zeichnen, Pfeile zusammenfügen (Vektoren). Nur gleich grosse, symmetrische heben sich auf.
+- Kein Dipol trotz polarer Bindungen: CO2 (linear), BF3 (flaches Dreieck), CCl4, CF4 (Tetraeder). Dipol: H2O (gewinkelt 104,45°), NH3, NF3 (Pyramide), OF2, CHCl3, CHF3 (ein Partner anders), S=C=O (gerade, aber Pfeile ungleich). Nur unpolare Bindungen (Br2) -> kein Dipol, seltene Ausnahme Ozon O3.
+- Dipolmoment p = q · l = Ladung mal Abstand (als Vektor p = q·l·e_l). Ladung mal 3, Abstand halb: mal 1,5.
+- Ausnahme CO: ΔEN etwa 1, trotzdem fast unpolar: 3 Paare zwischen C und O, O gibt eines seiner freien Paare in die Bindung, das schiebt negative Ladung zum C zurück. CO hat 2 freie Paare (10 Valenzelektronen). ΔEN ist Richtwert, kein Gesetz.
+- Ähnliches löst sich in Ähnlichem (similia similibus solvuntur). Unpolar: Öl, Fett, Wachs, Benzin, Alkane. Polar oder ionisch: Wasser, Zucker, Salze. Öl/Wasser: Wassermoleküle ziehen sich stark an, Ölteilchen können das nicht ersetzen -> 2 Schichten. Ethanol löst sich in Wasser wegen polarer OH-Gruppe.

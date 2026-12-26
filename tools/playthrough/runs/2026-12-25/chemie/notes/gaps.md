@@ -22,3 +22,8 @@
 - D7, 10-2 scene 6: "CO2 ist gerade gebaut, Wasser ist gewinkelt" is only stated, no reason how one knows the shape. (b probably) small.
 - D7, 11-1 exercise "build" 1/3: "verkürzte Valenzstrichformel von Butan" - neither Butan nor the shortened notation (CH3–CH2–) was shown before; only "vier C-Atome in einer Kette" and Bindigkeit 4 helped. (b, organic blocks probably) small.
 - correction D7: 10-2 "Wasser gewinkelt" gets a first reason in 11-1 scene 5 (free pairs need more room); why CO2 is straight still open, VSEPR only named. (b) small.
+- D7, 11-2 scene 7: "Racemat", "spiegelbildliche Moleküle", "Rest" named in one sentence without reason; Racemat then asked 3x as a word. (b probably, stereochemistry) small.
+- D7, 11-2 exam Q17: "cis-trans-Isomerie" - the word Isomerie was never explained (only cis/trans); Q11 options "Deuterium", "Phenyl": Phenyl unknown. (b) small, excluded.
+- correction D8: why CO2 is straight and water bent is now fully explained in 12-1 (used since 10-2, D7). (b) order, small.
+- D8, 12-2 scene 7: "Komplex", "Übergangsmetall", "Substituenten" and "delokalisiert" (last one half explained) used, also in exercise and exam Q8, never explained. (b probably, complexes/benzene) small, one sentence was enough to answer.
+- D8, 13-1 scene 4 and Remember card: "addiere sie wie Vektoren", formula p = q·l·e_l with unit vector: vectors never explained. (c) maths (physics). small, arrows and symmetry were enough.

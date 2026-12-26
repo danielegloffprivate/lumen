@@ -58,3 +58,17 @@
 - D7 B10-1 (small, repetition, as in 10-4): every practice question comes back later with exactly the same numbers, some three times (story + return + last questions).
 - D7 B10-1 (praise): one tool shed as thread (key, seesaw, nail iron, wheelbarrow, valve), one idea per scene, forward and backward calculating.
 - D7 B10-1 exercise "write the next line" (medium): 3 of 3 tasks are the identical task (F·a = G·b, solve for b, one line), same letters, the step is even told ("Dividiere beide Seiten durch G"). No learning in tasks 2 and 3; expected other unknowns or numbers. Picture ex-10-1.png.
+- D8 B10-2 (praise): board tasks go step by step (around A -> around B -> check with the sum), experiment (nail, broom) mixed with calculating; good variety.
+- D8 B10-2 (small, repetition, as in 10-3, 10-4, 10-1): "3 kg at 0.2, 1 kg at 1.0" and "2, 3, 5 kg -> 0.54" each asked 3 times with the same numbers, "4 kg, xs=0.2" 3 times.
+- D8 B10-2 guess game (medium, content): task 1 is 35 kg at 2.5 m / 85 kg (result 1,03 m), but the feedback says "Dreimal so schwer heisst dreimal näher an der Drehachse" - 85/35 is 2.4 times, not 3; the sentence belongs to other numbers (30/90 kg).
+- D8 B10-2 guess game (small, repetition, as in 46-1): task 3 = task 2 (Erde-Mond, 384 000 km, 81:1), only the slider scale differs. The Erdradius 6370 km is given but never used or commented (point lies inside the earth).
+- D8 B36-1 (small, repetition, as in 10-1, 10-2): every practice question returns with the same numbers (running times 11,13,14,16,21 four times, "robust" three times, wage 158 and grade 6 three times).
+- D8 B36-1 guess game (small, repetition): tasks 1 and 3 are the same task type and text (Skilift waiting time, other numbers).
+- D8 B36-1 (praise): one sports-day thread, first by sum tricks, then robust median, Streuung, box, histogram also backwards; feedback short and exact.
+- D8 repetition B40-2 "solve for i, step by step" (small, repetition): task 1 and 2 of 3 are identical (K=K0 e^(in)). Praise: good exercise, each step is seen on both sides.
+- D8 B47-1 block exam Q15 (medium, content): "Bestimme den grössten Stammbruch 1/2 mit 1/2 <= 7/11. Gib n an." The text already prints the answer (1/2) where 1/n should stand.
+- D8 B47-1 block exam Q14 (small): the question about 17 animals (Q11), 59/120 (Q16), 2/3 (Q2), 4/13 (Q8) use the same numbers as story/exercise; answers can be recalled instead of calculated.
+- D8 B47-1 (small, repetition, as in 36-1): "ägyptische" asked three times, 6/42 and 4/17 three times each.
+- D8 B47-1 (praise): bakery thread; method, sharing, limits (not shortest), proof that it ends, history; the proof is really given a reason. Exercise "which line comes next" has 3 different fractions and explains the two wrong lines.
+- D8 (praise): exam closed by mistake (own slip) before handing in: "Your exam is waiting, 16 of 16 answered, everything is saved" and it went on at the same place.
+- D9 review "Questions that come back", B07-3 (HIGH, as D6 L45 but now not solvable at all): Q5 "In welche Richtung rutscht das Wrack aus der vorigen Aufgabe?" comes alone; the task really before it (Q4) was another wreck (equal speeds, one twice as heavy, about 27°), no option fits. I took the wreck example from my notes (36,9°), marked wrong: expected 53,1° (24000/18000), numbers nowhere on the screen. Costs the learner a "Not quite". Expected: question carries its own data. Q4 itself is fine.

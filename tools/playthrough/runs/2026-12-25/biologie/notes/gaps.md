@@ -28,3 +28,8 @@
 - Day 5, B20 exam Q14: distractors "F2 spaltet 3 : 1 auf" and "unabhängig voneinander" (rules 2 and 3) come before their blocks. (b) small, only wrong options.
 - Day 5, B21 scene 5: "Konduktor" is asked although the scene text only says "Überträger"; guessable by exclusion. (a) small.
 - Day 5, B22 "Nervenzelle" scenes 4-6: "ZNS" is used everywhere but never written out or explained (what belongs to it: only to be guessed, Rückenmark + Gehirn). (a, maybe b in a later nervous system block) small. "Noradrenalin" appears only in the summary. -> (b) confirmed: B23 scene 1 says ZNS = Gehirn + Rückenmark, the very next block.
+- Day 6, repetition B7 (gut slider): number of human genes (~20 000) and length of DNA (~2 m) are not in my notes of B7; guessed 40 000 and 4 m. The guess does not count. "Meiose" used before its block. (a/b) small.
+- Day 6, B24 exam: Q11 "Liquorpunktion" (story only says needle "für eine Probe"), distractors "Falx cerebri", "Zentralkanal", "Tag-Nacht-Rhythmus" never explained. (a) small, answer still clear.
+- Day 6, B25 scene 1: options "vegetativ" / "efferent" are asked in scene 1, explained in scenes 3-5; scene 4 "enterisches/vegetatives Nervensystem" before scene 5. (b, same block) small, only wrong options. "Nervus olfactorius" (distractor) never explained. (a) small.
+- Day 6, B26 scene 4 + exam: "glatte Muskeln/Muskulatur" never explained (only opposite of Skelettmuskel); exam words "Sekretion", "innerviert", "monosynaptisch", distractor "Glutamat" never explained. (a/b) small, answers still clear.
+- Day 7, B28 scene 7 "Guess first": Kommensalismus asked before explained (announced as a guess; "Nutzniessung (+/0)" had stood as an option in scene 2). Scene 9 distractor "Minimumgesetz" never explained. (a/b) small.

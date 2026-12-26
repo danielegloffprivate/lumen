@@ -1,5 +1,6 @@
 # State
-Day 6 (2.1.27) finished and slept: now day 7 (3.1.27), 09:00. 24 of 82 blocks complete, 24 exams passed, 0 failed. NEXT: `g look`, start the day's Mega Story: block 25 (Die drei Sektoren) exercise, then its block exam. Diary for day 6 is complete.
+Day 8 (4.1.27), 11:21, NOT finished (leg 4 of 8, 2 h 12 min of ~4 h 50 done), Mega Story page open. 31 of 82 blocks complete, 31 exams passed, 0 failed. NEXT: `g look`, `last tap 2 / go` = 5 questions that come back, then block 32 "Selbstversorgend oder marktorientiert". Diary first half of day 8 written; second half + sleep still to do.
+Start each call with: export PATH=/tmp/claude-0/s/814436315727/scratchpad/geotools:$PATH (in FRONT, or `last` is the system command).
 Commands: /tmp/claude-0/s/814436315727/scratchpad/learners/geographie/p with `go`, `pick N`, `answer FIELD VALUE` (they show every screen). Text gaps: field is mostly 3.
 Helpers in /tmp/claude-0/s/814436315727/scratchpad/geotools/ (only join taps / hide repeated lines; numbers can shift, check the screen):
 - g ... = p with less output (use it for everything: g pick 4, g answer 3 wort, g go)
@@ -17,3 +18,7 @@ Last recall question by choice: `Done` has another number than 2 or 3 (5 or 6): 
 Decision exercise ("What do you do?"): `g think 5 / tap N / tap 2`. Explain: rate 5 solid, then `last go`, last one `tap 3`. Card ordering: `last think 5 / tap N / look | tail -25`.
 Day 6: number gap in recall round: `g think 15 / type 2 VALUE / tap 13; last tap 3 / go`. Find-in-text exercise: tap all places, then Check. Clue exercise: tap 2 = next clue, or tap the answer. `g go` prints the last screen twice, `last go` once (but shows only the final screen: a new block's intro can be hidden).
 Card ordering: read the card name too, use `last think 5 / tap N / look | grep -v '^\[1 ' | tail -26` (long lists cut the name off with tail -20).
+Day 7: guess slider worked: `last think 15 / type 3 STEP / look` (shows the value in the unit), then tap 5. Chart exercise: tap bar, tap Check (6), tap Next; choice questions are checked at once. After a restart use `g look`; field/option numbers may start at 2 instead of 3. Never list or open the data folder.
+Day 7 (2nd half): box exercise (cards to boxes): `last tap BOX / look | tail -7 | head -2` shows only the next card; last card with full look. Explain: g type 2 / think 40 / tap 4, rate 3-5, last one then `last tap 3 / look`, `last tap 2 / look`. After story end: `last tap 2 / look`.
+
+Day 8: after a round of returning questions use `last tap 5 / go; g look` (a scene's first text can be hidden by `last`). Exam: `g tap 2 >/dev/null; xread`, then `xans ...; g tap 2; last tap 2 / look`. "What happens next?" exercise: `last think 6 / tap N / look | tail -9`.

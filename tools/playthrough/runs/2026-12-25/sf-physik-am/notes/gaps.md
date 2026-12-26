@@ -35,3 +35,7 @@
 - D7 B10-4 scene 10 (small): "Einheitsvektoren" e_x, e_y, e_z used without definition (length 1). (a) so far / (c) Mathematik.
 - D7 B10-4 (order, small): work W=F s cosφ is explained here (good), but 10-3 (sc. 15) already used "Arbeit = Fläche" before; dot product comes after 07-3 which already used cos components. (b).
 - D7 B10-1 (small): intro says "Statik", "Auflagekräfte", "starrer Körper" without explaining; answerable without. (b) maybe later. sin is used as before without explanation ((c) Mathematik). Otherwise nothing missing: 10-4 before it helps.
+- D8 B10-2 (order, small): this block explains Schwerpunkt, Σ m_i x_i / M that 10-3 sc. 21 (D6) already used, and Schwerpunkt was used in 07-1 (D5) -> type (b): 10-2 before 10-3 sc. 21 and 07-1. "Lot" and "Symmetrieachse" (only on the Remember page) not explained; small. Otherwise no gap.
+- D8 B36-1 scene 5 practice (small): asks for the "Standardabweichung", which is only defined in scene 6 (scene 5 has just the Varianz). (b), one scene too early; answerable by "Streuung".
+- D8 B36-1 scene 6 (small): "Oft teilt man durch n − 1" without saying when or why. (a) so far / (b) maybe a later statistics block.
+- D8 B47-1 exercise "proof" (small): "verschiedene Stammbrüche" is a condition only named in the exercise (feedback "müssen alle verschieden sein"), neither in the story nor on the Remember page. (a). Scene 2 (small): the sign ⌈ ⌉ is explained only by "rundest auf", good enough.

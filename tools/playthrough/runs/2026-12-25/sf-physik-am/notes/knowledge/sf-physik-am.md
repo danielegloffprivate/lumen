@@ -219,3 +219,57 @@
 - Body at rest: Σ M = 0 around ANY point. Clever Bezugspunkt: where the lines of as many unknown forces as possible pass (their arm is 0, they drop out). One moment equation alone does not prove rest: also sum of all forces = 0. Beam on A and B, 1.2 m apart, 90 N at 0.4 m from A -> around A: F_B=30 N.
 - (Remember) symbol M, rarely τ; r from Bezugspunkt to Angriffspunkt; 1 Nm = 1 kg m²/s².
 - (07-1 explain exercise, D7) Abgeschlossenes System = System ohne äussere Einwirkung; condition for the Erhaltungssätze.
+
+## 10-2 Schwerpunkt bestimmen und nutzen (12 scenes, day 8)
+- Schwerpunkt = mean of all positions weighted with the mass. Punktmassen: xs = Σ m_i x_i / Σ m_i (two: (m1x1+m2x2)/(m1+m2)); same for ys, zs. Divide by the TOTAL mass, not by the number of bodies. A mass at the origin adds nothing on top but counts below. 2 kg at 0, 6 kg at 0.8 m -> 0.6 m.
+- Lies nearer to the heavier mass (estimate first). Backwards: 4 kg at 0, m at 1 m, xs=0.2: 0.2(4+m)=m -> m=1 kg. Extra mass exactly at the Schwerpunkt: it stays, whatever the mass.
+- Plane: calculate twice (x, y), each with the whole mass. 3 kg (1|2), 1 kg (5|0), 4 kg (0|3) -> ys=2.25.
+- By experiment: hang body up, Lotlinie through the hanging point = Schwerlinie; at rest the Schwerpunkt is on it (vertically under the nail). Hang up at 2 points -> Schnittpunkt. Every axis through the Schwerpunkt = Schwerachse.
+- Homogen = same density everywhere -> Schwerpunkt = geometric centre, on symmetry axes. It can lie outside the material (Bumerang, Ring, Hufeisen), only with holes/Einbuchtungen. Konvex (every line between two points of the body stays inside) -> never outside.
+- Fingertrick (Besen, Hammer on two fingers pushed together): finger further from the Schwerpunkt carries less -> less Reibung -> slips there; alternates; they meet under the Schwerpunkt (near heavy head).
+- Rod with Längendichte λ(x) (kg per m): M=∫λ(x)dx, xs=(1/M)∫x λ(x)dx. Thin slice has mass λ dx. λ=4x, 0..3 m: M=18 kg, integral 36, xs=2 m. λ=5x, 0..4: M=40 kg.
+- λ=c·x, length a: M=ca²/2, ∫=ca³/3 -> xs=2/3 a from the thin end (c cancels), 1/3 a from the thick end.
+- Auflagekräfte of a beam on A, B: replace homogeneous board by its weight in its middle. Moments around A (F_A has arm 0): F_B·L = sum(weight·distance from A). Around B for F_A (distances from B!). Check: F_A+F_B = whole weight (Kräftegleichgewicht). Support nearer the load carries more; load walks A->B: F_A sinks, F_B rises, sum same. 4 m, 20 kg, box 30 kg at 1 m from A: F_B=70·9.81/4=171.7 N. 5 m, 100 N, 200 N at 1 m -> F_B=90 N. 4 m, 160 N, 120 N at 1 m from A -> F_A=170 N. masses -> times g=9.81.
+- Whole weight may be put in the Schwerpunkt (Massenmittelpunkt) if the Schwerefeld is homogen (near the earth), even if the body is not homogeneous. In an inhomogeneous field the point of attack = Gravizentrum, can differ from the Massenmittelpunkt. A force acting in the Schwerpunkt has no moment around it, doesn't change rotation.
+- (10-2 guess game) Erde:Mond 81:1, 384 000 km apart: Schwerpunkt 384000·1/82 = 4680 km from the earth centre; both circle around this point.
+- (10-2 exam 19/19, trainer 3 of 3) λ=9x, 0..2.1 m: M=19.845 kg, xs=1.4 m. 4 m board 30 kg, load 60 kg at 3 m from A: F_B=588.6 N, F_A=294.3 N. m1 much heavier -> xs almost at x1.
+
+## 36-1 Box-Plot, Histogramm, Mittelwert und Streuung (13 scenes, day 8)
+- Mittelwert = Summe : Anzahl (12,15,9,14 -> 12.5). Tricks with the sum: missing value = wanted mean·n − sum so far (4.5,5,4,5.5, mean 5 -> 6). Value added: 3 values mean 6, plus 10 -> 28:4=7. Value removed: 6 values mean 9 without 4 -> 50:5=10.
+- Median = middle value of the SORTED data (sort first!); odd n: position (n+1):2; even n: mean of the two middle ones (3,5,8,9,11,14 -> 8.5). Median is robust: one Extremwert/Ausreisser hardly changes it, the Mittelwert is pulled strongly (18,20,21,22,60: median 21, mean 28.2) -> median describes the typical value better.
+- Varianz = mean of the squared deviations from the Mittelwert (4,4,10,10: mean 7, 36:4=9). Bigger = more Streuung. Standardabweichung = √Varianz, same unit as the data (√9=3). Often divided by n−1 instead of n -> a bit bigger (√(36:3)=3.46); always say which factor. 2,6,6,10 -> √8=2.83 (1/n). 1,1,9,9 -> 4.
+- Add 10 to all values: Mittelwert +10, Standardabweichung same.
+- Quartile: Q1 = median of the lower half, Q3 = of the upper half; odd n: leave the median out when halving. 2,4,5,7,8,10,13 -> Q1=4, Q3=10. Interquartilsabstand = Q3−Q1. 3,5,6,8,9,11,12,14 -> 5.5, 11.5, distance 6.
+- Box-Plot shows 5 values: Minimum, Q1, Median, Q3, Maximum. Box from Q1 to Q3 = middle 50% of the data (80 values -> about 40 in the box, whatever its length); box length = Interquartilsabstand; long box = middle half scatters much; says nothing about Mittelwert or number of Ausreisser.
+- 1.5 rule: Antennen reach (by convention) to the extreme values or at most 1.5·(Q3−Q1) from the box; limits Q3+1.5·IQA and Q1−1.5·IQA; beyond = Ausreisser, single points. Q1=30,Q3=42 -> lower limit 12. Q1=10,Q3=16 -> 1 and 25. Box 10-20, max 33 -> limit 35, end of the antenna.
+- Medianstrich far left in the box -> rechtsschief (right values stretched, e.g. Löhne); far right -> linksschief. Name = the stretched side.
+- Histogramm: columns touch without gaps (Balkendiagramm has gaps). Height = Dichte = Häufigkeit : Breite; AREA = Häufigkeit. 15-40 min, 20 children -> 0.8. Backwards: count = height·width (0.4·15=6); width = count:height (12:0.3=40); all areas together = total number. Heights comparable directly only with equal class widths.
+- (Remember page) x̄=(1/n)Σx_i; histogram height h_j = n_j/d_j (Häufigkeitsdichte), Fläche ∝ Häufigkeit. Standardabweichung = roughly the typical distance from the Mittelwert (guess game: 4,11,5,7,8 -> 2.45).
+- (36-1 exam 16/16, trainer) Antennen do NOT always reach Min and Max (1.5 rule). 8,9,12,15,16,20,23,32 -> Q1=10.5, Q3=21.5, upper limit 38, 32 no Ausreisser. Histogram 10-30, height 0.6 -> 12.
+- (40-2 repetition, D8, 3 of 3) K=K0 e^(in) -> :K0, ln, :n -> i=ln(K/K0)/n (Grösse im Exponenten -> Logarithmus). K=K0(1+i/2)² -> :K0, √, −1, ·2 -> i=2(√(K/K0)−1).
+
+## 47-1 Greedy-Algorithmus für Stammbruchsummen und Zuteilungen (9 scenes, day 8)
+- Stammbruch = fraction with 1 as numerator (after reducing: 3/12=1/4 yes, 2/9 no). Sums of Stammbrüche = ägyptische Brüche (Egyptians had own signs almost only for Stammbrüche, special signs for 2/3 and 3/4).
+- Greedy ("gierig"): always take the biggest Stammbruch that still fits. For a/b: n = ⌈b/a⌉ (divide b:a, round UP; rounding down -> 1/n too big). Rest a/b − 1/n = (na−b)/(nb), reduce; repeat with the rest until the rest is a Stammbruch.
+- Examples: 2/3=1/2+1/6; 3/4=1/2+1/4; 4/17 starts with 5; 2/7=1/4+1/28; 4/5=1/2+1/4+1/20; 7/9=1/2+1/4+1/36; 5/7: 1/2, then rest 3/14 -> 1/5; 9/20=1/3+1/9+1/180. Probe: common denominator (1/4+1/6=5/12; 1/p+1/q=(q+p)/(pq)).
+- Sharing: 5 breads, 6 people: 5/6=1/2+1/3 -> each a half and a third; 6 halves = 3 breads, 6 thirds = 2 breads (pieces needed : pieces per bread). 5 pizzas, 8 people: 5/8=1/2+1/8 -> halve 4, one into eighths. 7/10=1/2+1/5.
+- Kamel riddle: heirs 1/2, 1/3, 1/9 sum 17/18 -> not 1. 17 animals: borrow one, calculate with 18: 9, 6, 2 =17, the borrowed one goes back. 1/2,1/4,1/5 -> 19/20, 19 animals: calculate with 20: 10,5,4. 11/12=1/2+1/3+1/12.
+- Greedy is not always shortest: 59/120 = 1/3+1/7+1/65+1/10920 (4) but also 1/5+1/6+1/8 (3); 9/20 = 1/4+1/5. Reason: it looks only at the next step, doesn't plan ahead.
+- Always ends: numerator of the rest gets smaller each step. Proof: n smallest fitting number, 1/(n−1) would be too big -> (n−1)a < b -> na−b < a. Natural number, sinks by at least 1. So at most a summands for a/b.
+- History: Leonardo Fibonacci 1202, Liber abaci (method); Sylvester 1880 proved it works for every fraction.
+- (47-1 exercise) The Stammbrüche of the sum must all be DIFFERENT (4/5=1/5+1/5+... not allowed). 4/13=1/4+1/18+1/468 (13/4->4, rest 3/52; 52/3->18, rest 1/468). Subtract fractions over the common denominator.
+- (47-1 exam 16/16) 7/19 − 1/3 = 2/57. 17/30 = 1/2+1/15. 5/11 = 1/3+1/9+1/99. 15 people each a third: 15:3 = 5 breads.
+- (47-1 trainer, D9, complete) 5/9=1/2+1/18; 61/76=1/2+1/4+1/19.
+
+## 48-1 Additionsverfahren und Gauss-Verfahren (14 scenes, day 9)
+- Additionsverfahren (2x2): add two equations so that one variable falls away; its Koeffizienten (numbers in front) must be Gegenzahlen (+y, −y; sum zero). Then put the found value into one equation. x+y=5, x−y=1 -> 2x=6, x=3,y=2. Each equation = a Gerade, solution = the common point.
+- Not Gegenzahlen yet: multiply a WHOLE equation (also right side) by a factor (3x+2y=12, x+y=5: (II)·(−2)). If needed two factors: kgV of the coefficients (3x+2y=16, 5x+3y=26: ·3 and ·(−2) -> −x=−4, x=4,y=2).
+- Subtracting equations is allowed too: every sign of the subtracted one turns ((7x−2y=12)−(4x−5y=3) -> 3x+3y=9).
+- Probe: put the solution into ALL original equations; a wrong pair can fulfil a single one.
+- Column view (Pfeile): coefficients of x form arrow (2;1), of y arrow (1;3), right side = target (4;7): x·(2;1)+y·(1;3)=(4;7). Solution = how often you walk each arrow (x=1,y=2); negative = backwards.
+- Number of solutions: elimination gives a true statement 0=0 -> unendlich viele (one equation is a multiple of the other, right side too); false statement (0=21) -> keine Lösung (x+2y=3, 2x+4y=7); else exactly one. With Platzhalter: 3x+12y=15, x+ay=5 -> (12−3a)y=0: only a=4 infinite, else exactly one (y=0,x=5). 2x−3y=4, −6x+9y=c: infinite only for c=−12.
+- Stufenform (3x3): each equation has one unknown less than the one above, the last only one. Solve from below upwards = Rückwärtseinsetzen (x+2y−z=4, 2y+z=7, 3z=9 -> z=3,y=2,x=3).
+- Gauss-Verfahren (Carl Friedrich Gauss) = Additionsverfahren several times until Stufenform. First remove x from (II) and (III): (II)−2·(I), (III)−(I), term by term, right side too. Example x+y+z=7, 2x+3y+z=11, x+3y+4z=21 -> y−z=−3, 2y+3z=14.
+- Then remove y from (III') with (II') (NOT with (I): x would come back): (III')−2(II') -> 5z=20; z=4, y=1, x=2; Probe. x+y+z=6, x+2y+3z=14, 2x+y−z=1 -> 1,2,3.
+- Allowed (Lösungsmenge stays): swap equations; multiply an equation by k≠0 (times 0 -> 0=0, information lost); add a multiple of one equation to another. Not allowed: change only one side, square.
+- (36-1 explain, D9) Q1: 25 % of the values lie below or on it; Q3: 75 % lie below or on it.

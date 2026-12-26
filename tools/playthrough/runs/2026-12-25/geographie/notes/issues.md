@@ -70,3 +70,30 @@
 - D6 b24 sc2: "Neue Bürger waren vom Zoll befreit" directly beside "Der Stadtherr verlangt Zoll für Weg und Brücke": who pays (foreign traders) is not said. small.
 - D6 b25 sc8 vs sc9: Germany's industry 2014 (24,6 % instead of 20 %) "blieb etwas grösser als erwartet" (sc8 figure) but "viel grösser als erwartet" (sc9). Small contradiction.
 - D6 b25 sc9 practice: "Wo lag er am weitesten daneben, gemessen am vorhergesagten Wert?" good thinking question. Positive b25: a village through three centuries makes the hypothesis easy; sectors overlap with b23 (Dienstleistung), ok as repetition.
+- D7 b26: gap "Gliederung nach der ?" accepts "Funktion" (good) but shows "Hauptnutzung"; the same gap came 3x within 27 min. "keilförmig", "Mittelschicht" 2-3x as well. small.
+- D7 b26 exam gaps solvable by form alone ("in ___ US-Städten": options Burgess / Chicagoer / Übergangszone / 30). small.
+- D7 b25 exam Q3 calls "Der tertiäre Sektor ist nicht rationalisierbar" the false forecast, fits the story; no fault. Positive: b25/b26 exercises (charts, "What do you do?") clear with useful reasons.
+- D7 test note (not Lumen): learner once listed the file names in the data folder by mistake; nothing was opened.
+- D7 b27 sc1: question "Was war laut Glauser meist der Hauptgrund ...": Glauser is never introduced, and the scene text does not say the reason (only guessable from the topic). small.
+- D7 b27 repetition: gaps "topographische", "Seeausfluss" came 3x within about 25 min, always the same sentence. small.
+- D7 b27 "Remember" says cities are typed by "geographischer oder topographischer Lage"; geographische Lage is never explained. small.
+- D7 b27 positive: adviser of the city founder, small section drawings, Swiss examples: very memorable.
+- D7 b05 repetition (guess the number, then the real question) good and quick.
+- D7 b28 sc4: gap "von einem ? zum anderen" accepts "Gewässer" (good) but shows "Flusssystem"; same with "Artillerie" -> "Kanonen". Nice tolerance. Gaps "Themse", "umgeladen", "Bucht", "Zusammenfluss" each came twice within 15 min, unchanged. small.
+- D7 b28 exam: Q9 (True: "Paris und New Orleans ... Flussschlingen und Inseln") gives away Q10 ("Welche Städte ..."); Q6, Q7 and Q13 all ask the same Chicago fact. small.
+- D7 b28 vs b27: b27 says the confluence of two big rivers was avoided (floods from both sides), b28 praises it as a trade site (Pittsburgh, Chongqing); the contradiction is never mentioned. small to medium.
+- D7 b28 positive: Site/Situation with real cities and clue exercise clear; good after b27.
+- D7 b29: key terms (Ergänzungsgebiet, Bedeutungsüberschuss, Versorgungsprinzip) are asked before they are named, the learner can only guess from the word form. small to medium.
+- D7 b29: gap "Zahl der ?" accepts "Telefonverbindungen" for "Telefonanschlüsse" (good). The 6000-customers sum (400 km²) came 3x in 32 min with the same numbers, "zentraler" 3x in 25 min. small.
+- D7 b29 positive: k=3/4/7 derived by counting thirds/halves, everyday examples (baker, furniture store), limits of the model: very clear.
+- D7 b29 exam gaps solvable by form alone again (Q12 "im Jahr ___": options Ergänzungsgebiet / 1933 / 7 / Zentralität; Q11 "Die ___ Reichweite": only "untere" fits). small.
+- D7 b22 explanation "Entwicklungsland": the block says there is no accepted definition, the explain task then shows one as the solution. small.
+- D8 b30 sc3: first question's options/feedback give away 1971 (tertiary overtakes secondary), which is only told in sc5. very small.
+- D8 b30: industry 1850 is calculated 3x as 32,8 % in the scenes, but "Remember" says 32 %. small, confusing.
+- D8 b30: the sum 100-57-10,2 = 32,8 came 3x and the comparison with Fourastié 3x within 45 min, unchanged; "Wertschöpfung" gap 3x. Too much of the same.
+- D8 b30 exam gaps solvable by form alone again (Q6 "Erst um ___": 1990 / Landwirtschaft / 69,1 / NOGA). small.
+- D8 b30 positive: family chronicle over 6 generations makes the years easy to remember; "What happens next?" exercise clear, true causes instead of numbers.
+- D8 b31 sc7: question "Welche Aussage passt zur Quelle?" but the scene shows no source. small, confusing.
+- D8 b31 exam Q3: gap "Mobile Tierhaltung ist ... mit dem ___ verbunden" offers "Mobile Tierhaltung" itself and plural words after "dem": solvable by form alone. small.
+- D8 b30-b31: "Questions that come back" 4x5 questions + 1 recall round between 09:08 and 10:51, twice in the middle of the b31 story (after sc4, sc6); all right, mostly b18-b21. Breaks the story. small.
+- D8 b31 positive: comparing tonnes per hectare, terrace drawing, adviser decisions (Alp, slope, dense country): clear; the fuzzy border intensive/extensive is explained honestly.

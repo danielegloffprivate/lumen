@@ -18,3 +18,6 @@
 - D6 B02-1 scene 3 (and B02-1 scene 14): Parabel/Scheitel were met in B16-2, so the order is fine; "irrational" is used without explanation (scene 11; also B101-2 scene 6: "π ist irrational"). (a) small, readable: root that is no fraction.
 - D6 B02-2 scenes 12/14: Ausklammern and "zwei Zahlen suchen" ((x−4)(x−5)) used to solve equations, although the block "Ausklammern und binomische Formeln rückwärts" is proposed only right after B02-2. (b) small: explained in the scene, factoring out is known from school.
 - D7 B04-2 scene 11: "Funktion 3. Grades" with three Nullstellen used without explaining Grad or how such a function looks. (a/b, to check) small, the scene shows the pattern y=a(x+2)(x−1)(x−3).
+- D8 B97-2 returning question (Histogramm, Körpergrösse), explanation: "Ein stetiges, metrisches Merkmal; Klassenbildung ist erst ab Intervallniveau sinnvoll" – metrisch and Intervallniveau are not in my notes from any block so far. (a, to check) small, only in the explanation.
+- D9 B17-1 scenes 12-14: Ableitung (sin x)′=cos x, (cos x)′=−sin x, Faktorregel, and even 4sin x−3cos x term by term, before any block about derivatives (Summenregel never named). (b, to check) solvable by the pattern, but not understood. Small-medium.
+- D8 B17-1 scene 1: Bogenmass explained in one sentence (360°=2π), before any block about it. (b, to check) small, enough here.
