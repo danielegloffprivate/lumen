@@ -147,24 +147,42 @@ const DO = {
   },
 };
 /* Presses only what needs no decision: "Read on", "Next", "Begin the story" … Every screen on the way is shown. It stops at every
-   question, at every choice, and at everything it doesn't know. */
-const ON = /^(Read on|Next|Next scene|Practise it|Go on|Go on now|Begin the story|Start the story|To the last questions|Go on with scene \d+( of \d+)?|Finish the story)$/;
+   question, at every choice, at the result of a block exam, when the day is complete, and at everything it doesn't know. */
+const ON = /^(Read on|Next|Next scene|Practise it|Go on|Go on now|Begin the story|Start the story|To the last questions|Go on with scene \d+( of \d+)?|Finish the story|See result|Done|Continue|Continue Mega Story|Next exercise)$/;
 const plain = () => page.evaluate((on) => {
   const seen = (e) => e.checkVisibility() && !e.disabled && e.getAttribute('aria-disabled') !== 'true';
   const top = document.querySelector('dialog[open]') || document.querySelector('#app');
   if (!top || document.querySelector('dialog[open]')) return 0;
+  if (/This block is complete/.test(top.innerText) || (location.hash.startsWith('#/exam') && /result=1/.test(location.hash))) return 0;
+  const ways = [...top.querySelectorAll('.btn.primary.btn-main')].filter(seen);
+  if (/^#\/mega/.test(location.hash) && ways.length === 1 && /^(Next|Go on|Questions that come back)/.test(ways[0].innerText.trim())) return +ways[0].dataset.pn || 0;
   const open = [...top.querySelectorAll('.option, [role=radio], [role=slider], input, select, textarea')].filter(seen);
   const next = [...top.querySelectorAll('.btn.primary')].filter(seen).filter((b) => new RegExp(on).test(b.innerText.trim()));
   return !open.length && next.length === 1 ? +next[0].dataset.pn || 0 : 0;
 }, ON.source);
 async function* walk() {
-  for (let i = 0; i < 8; i++) { const n = await plain(); if (!n) return; await DO.tap(String(n)); yield `(pressed ${n})`; }
+  for (let i = 0; i < 12; i++) { const n = await plain(); if (!n) return; await DO.tap(String(n)); yield `(pressed ${n})`; }
 }
 const check = async () => {
   const n = await page.evaluate(() => { const b = [...document.querySelectorAll('#app .btn')].find((x) => x.checkVisibility() && !x.disabled && x.innerText.trim() === 'Check'); return b ? +b.dataset.pn || 0 : 0; });
   if (n) await DO.tap(String(n));
   return n;
 };
+/** After a choice in "Questions that come back" Lumen asks how sure you are. */
+const sure = async (word) => {
+  const n = await page.evaluate((w) => { const b = [...document.querySelectorAll('#app button')].find((x) => x.checkVisibility() && !x.disabled && x.innerText.trim() === w); return b ? +b.dataset.pn || 0 : 0; }, word === 'guess' ? 'Guessing' : 'Sure');
+  if (n) await DO.tap(String(n));
+  return n;
+};
+/** Hands in a block exam: on to "Before you hand in", and in, if nothing is open. */
+const button = (name) => page.evaluate((t) => +[...document.querySelectorAll('dialog[open] button, #app button')].find((x) => x.checkVisibility() && !x.disabled && x.innerText.trim() === t)?.dataset.pn || 0, name);
+async function hand() {
+  const next = await button('Next') || await button('Skip for now');
+  if (!await button('Hand in') && next) { await DO.tap(String(next)); await settle(); await read(); }
+  const n = await button('Hand in');
+  if (!n) throw new Error('No "Hand in" with everything answered here. Look.');
+  await DO.tap(String(n));
+}
 /** Numbers only, no contents: how far the learner is. */
 const status = () => page.evaluate(async () => {
   const [store, { complete }, { db }] = await Promise.all(['core/store.js', 'matura/model.js', 'core/db.js'].map((f) => import(`/js/${f}`)));
@@ -183,7 +201,7 @@ const status = () => page.evaluate(async () => {
 
 /* Only for the output: the learner reads everything once, but not the same furniture on every screen. "look" and screens.txt keep it all.
    Numbers stay as they are, so a hidden button can still be used. */
-const FURNITURE = /^\[\d+ (button|summary|a) "(Close, your place is kept|Close|Intro|Restart block|Read the scene again|Pause here|Calculator|Take a 5-minute break|Only 5 more minutes|Stop here|Skip this round)"|^\[\d+ button ".+" \((minus|divided by|open bracket|close bracket|to the power|square root|pi|times ten to the power|keyboard with letters|Question \d+, answered)\)|^Stopping is fine at any time|^Filled: answered|lines unchanged, "look"|^\(good\)$|^\(pressed \d+\)$/;
+const FURNITURE = /^\[\d+ (button|summary|a) "(Close, your place is kept|Close|Intro|Restart block|Read the scene again|Pause here|Calculator|Take a 5-minute break|Only 5 more minutes|Only 5 minutes today|Stop here|Skip this round|Back|I don’t know|Hint|Skip for now|Overview|Exam level|Check my handwritten work|Show a worked example first|Look at the whole introduction|Speak|Stop|Play again|Back to the block|Show me [^"]*)"|^\[\d+ button ".+" \((minus|divided by|open bracket|close bracket|to the power|square root|pi|times ten to the power|keyboard with letters|Question \d+, answered)\)|^Stopping is fine at any time|^Filled: answered|lines unchanged, "look"|^\(good\)$|^\(pressed \d+\)$/;
 let lastPlace = '';
 function brief(text, last) {
   return text.split('\n').filter((l) => {
@@ -192,7 +210,7 @@ function brief(text, last) {
     if (/^\[\d+ /.test(l) && !/\(right answer\)/.test(l) && (/· off(, chosen)?\]$/.test(l) ? !/chosen\]$/.test(l) : !last)) return false;
     return true;
   }).map((l) => {
-    if (!l.startsWith('== ')) return l;
+    if (!l.startsWith('== ')) return l.replace(/^\[(\d+) (?:button|a|radio|option) /, '[$1 ');
     const [, when, place] = /^== (.*?)  (.*)$/.exec(l) || [, l, ''], same = place === lastPlace; lastPlace = place;
     return same ? `== ${when.split(', ').at(-1)}` : l;
   }).join('\n');
@@ -253,14 +271,19 @@ http.createServer((req, res) => {
             const shown = [];
             log('do', { cmd, args });
             if (cmd === 'pick') await DO.tap(String(args[0]));
-            if (cmd === 'answer') await DO.type(...args.map(String));
-            if (cmd !== 'go') { const chosen = await screen(); const n = await check(); say(n ? await screen() : `(no Check to press)\n${chosen}`); }
+            if (cmd === 'answer') {
+              const parts = args.slice(1).join(' ').split(';;'), all = (await page.evaluate(() => [...document.querySelectorAll('#app input, #app textarea')].filter((x) => x.checkVisibility() && !x.disabled).map((x) => +x.dataset.pn))).filter((n) => n >= +args[0]);
+              if (parts.length > 1 && parts.length > all.length) throw new Error(`Only ${all.length} field(s) here. Nothing was entered.`);
+              if (parts.length === 1) await DO.type(...args.map(String)); else for (const [i, v] of parts.entries()) await DO.type(String(all[i]), v.trim());
+            }
+            if (cmd !== 'go') { const chosen = await screen(); const n = await check() || (cmd === 'pick' && await sure(args[1])); say(n ? await screen() : `(no Check to press)\n${chosen}`); }
             for await (const x of walk()) say(`${x}\n${await screen()}`);
             if (!shown.length) say(await screen({ full: true }));
             out.push(...shown.map((t, i) => brief(t, i === shown.length - 1)));
             continue;
           }
-          if (!DO[cmd]) throw new Error(`Unknown: ${cmd}. Known: ${[...Object.keys(DO), 'go', 'pick', 'answer', 'questions', 'exam', 'status', 'shot', 'stop'].join(', ')}`);
+          if (cmd === 'hand') { log('do', { cmd }); await hand(); const t = await screen({ full: true }); keep(t); out.push(brief(t, true)); continue; }
+          if (!DO[cmd]) throw new Error(`Unknown: ${cmd}. Known: ${[...Object.keys(DO), 'go', 'pick', 'answer', 'questions', 'exam', 'hand', 'status', 'shot', 'stop'].join(', ')}`);
           await DO[cmd](...args.map(String));
           log('do', { cmd, args });
           const text = await screen({ full: ['look', 'open', 'reload', 'sleep'].includes(cmd) });

@@ -1,0 +1,11 @@
+#!/bin/bash
+# one word per learner: <subject> tap 3 / go ...   also: g WORD (search own notes), w FILE (append stdin to a note), state (replace state.md with stdin)
+S=$(basename "$0"); L=/tmp/claude-0/s/814436315727/scratchpad/learners/$S; N=$L/notes
+case "$1" in
+g) shift; grep -n -i -h -- "$*" $N/knowledge/$S.md $N/baseline.md | cut -c1-500 | head -12;;
+r) sed -n "$2p" $N/knowledge/$S.md | head -c 6000;;
+w) f=$2; case $f in knowledge) f=knowledge/$S;; gaps|issues|diary) ;; *) echo "w knowledge|gaps|issues|diary"; exit 1;; esac; [ -s $N/$f.md ] && [ -n "$(tail -c1 $N/$f.md)" ] && echo >> $N/$f.md; cat >> $N/$f.md; echo saved;;
+state) t=$(cat); [ -n "$t" ] && printf '%s\n' "$t" > $N/state.md && echo saved; [ ${#t} -gt 3200 ] && echo "state.md is ${#t} characters; keep it under 3000";;
+i) shift; grep -n -i -h -- "$*" $N/issues.md $N/gaps.md | cut -c1-200 | head;;
+*) $L/p "$@";;
+esac

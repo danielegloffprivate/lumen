@@ -10,11 +10,12 @@ node tools/playthrough/p.mjs look              everything that happens goes thro
 | Action | |
 |---|---|
 | `look` | the whole screen in words; everything usable has a number |
-| `go` | press on through everything that needs no decision ("Read on", "Next" …) up to the next question; shows every screen |
-| `pick 3` | choose option 3, press Check, show the result, then like `go` |
-| `answer 5 3,2` | write into field 5, press Check, show the result, then like `go` |
+| `go` | press on through everything that needs no decision ("Read on", "Next" …) up to the next question; also through result pages and the menu. Stops at the result of a block exam and when the day is complete |
+| `pick 3`, `pick 3 guess` | choose option 3, press Check, show the result, then like `go`. Where Lumen asks how sure you are: "Sure", or "Guessing" with `guess` |
+| `answer 5 3,2`, `answer 5 3,2;;7` | write into field 5 (and the next one), press Check, show the result, then like `go` |
 | `questions` | in a block exam: leaf through it and show every question, enter nothing |
 | `exam 3 5 =2,5 - 4+6` | then: your answers in order. A number taps that option, `=` writes (several fields: `=2;;7`), `-` leaves open, `4+6` taps both. Shows what was entered; handing in is up to you |
+| `hand` | hand in the block exam, if every question is answered |
 | `tap 3`, `tap 120,400` | press number 3, or a point on the screen |
 | `type 5 3,2` | write into field 5 |
 | `choose 4 Meter` | pick from a list |
