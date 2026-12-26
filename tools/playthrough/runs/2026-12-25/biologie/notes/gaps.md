@@ -233,3 +233,23 @@
 - Day 35, 10:40-12:10, B113 story + 9 review rounds: everything asked was taught before or in the scene. "Kapazitätsgrenze" and the list "Licht, Temperatur, Feuchte, Wind" stand only in the "Remember" list at the end of the B113 story, not in the scenes (small).
 - Day 35 12:11 - day 36 09:28, reviews, repeat Generationswechsel, B113 exercise + exam: nothing asked that was not taught before.
 - Day 36, 09:29-10:23, B114 story: scene 9 "Wohin ging der Rest der fossilen Emissionen?" (je gut ein Viertel in Ozeane und Landökosysteme) is asked before it is told; the picture shows only "?". Solvable from scene 5 and by exclusion (b, small). "Carbonatgestein" stands only in the "Remember" list, the scenes say Kalk / Kalkstein (small).
+- Day 36, 10:24-11:14, B114 exercise + exam, 4 review rounds, repeat B50: nothing asked that was not taught before.
+- Day 36, 11:15-12:06, 7 review rounds, repeats B112 + B85: nothing asked that was not taught before. "Broccoli" (two Keimblätter) has to be recognised as Kohl; my notes only have "Kohl" (small).
+- Day 36, 12:07-12:42, 4 review rounds, repeats B86 + B4: nothing asked that was not taught before.
+- Day 37, 09:21, B115 scene 5 "Welche Abfolge ist richtig?" (NH3 -> NO2- -> NO3-): the formulas of Nitrit and Nitrat are not in the scene or before, only in the "Remember" list at the end. Solvable because only one option starts with NH3 (Ammoniak known) (b, small). 10^15 t Stickstoff and "Ausscheidungen" also only in the "Remember" list (small).
+- Day 37, 09:49-11:02, B115 exercise + exam, 3 review rounds, B116 story: nothing asked that was not taught before.
+- Day 37, 11:03-11:55, 7 review rounds, repeats Fünf Reiche + B114: nothing asked that was not taught before.
+- Day 37, 11:56-12:42, 7 review rounds, repeats Ständerpilz + ATP; day 38, 09:00-09:06, B116 exercise: nothing asked that was not taught before.
+- Day 38, 09:07-10:11, 1 review round, B116 exam, B117 story: no question needed something untaught. Small: B117 scene 10 text + end use "Neobiota", never explained there nor before in my notes (guessable from "Invasionen"; a?, small); wrong option "Invasional meltdown" (scene 4) also never explained (a?, small).
+- Day 38, 10:13-11:05, B117 exercise, 5 review rounds, repeats B89 + B115: nothing asked that was not taught before.
+- Day 38, 11:06-12:01, 8 review rounds, repeats B17 + Nervenzelle: only the gut slider "Von etwa 30 ATP pro Glucose: Wie viele stammen höchstens aus der Atmungskette?" (28) asked a number that is not in my notes of B17 (small, an estimate, 26 also counted as right).
+- Day 38, 12:01-12:45, 6 review rounds, repeats B88 + B23: nothing asked that was not taught before.
+- Day 39, 09:00-09:17, B117 exam: nothing asked that was not taught before. Tiny: wrong options "Neobiot" (Q13) and "Hintergrund-Aussterberate" (Q13) not explained as words in my notes (a?, did not hurt).
+- Day 39, 09:25-10:14, B118 story + exercise, 1 review: nothing asked that was not taught before.
+- Day 39, 10:15-11:09, B118 exam, 6 review rounds, repeat Blüte/Befruchtung: nothing asked that was not taught before. Tiny: "Gendrift" is a wrong option in B118 exam Q5 + Q9 and is not in my notes of B118 (did not hurt).
+- Correction, day 39 B118 exam: "Gendrift" WAS taught earlier (4 Evolutionsfaktoren, knowledge line 352). So no gap there.
+- Day 39, 11:09-12:05, 6 review rounds, repeats B116, B24, Uniformitätsregel: nothing asked that was not taught before.
+- Day 39, 12:06-12:40, 5 review rounds, repeat Photosynthese chain: nothing asked that was not taught before.
+- Day 40, B119 scene 5 (09:25): wrong option "Auskreuzung" is not explained until scene 11 (b); scene 10 also uses it before. Did not hurt. "Neobiota" from B117 is now explained in B119 scene 1 (so b).
+- Day 40, 09:58-10:53, B119 exercise + exam, 3 review rounds, repeat B90: nothing asked that was not taught before.
+- Day 40, 10:54-11:44, 8 review rounds, repeats B117 (explain), Spaltungsregel (chart): nothing asked that was not taught before.

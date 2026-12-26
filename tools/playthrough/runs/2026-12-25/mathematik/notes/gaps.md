@@ -232,3 +232,29 @@
 - D47 09:01 B42-1 exam (19/19): nothing expected that was not taught before.
 - D47 09:29–09:53 3 review rounds (15/15) and trainer B42-1 (3/3): nothing expected that was not taught before.
 - D47 09:54–11:20 4 review rounds (20/20) and B53-1 story (31/31, last 5/5): nothing expected that was not taught before. Stammfunktion, Hauptsatz and Mitternachtsformel were known. Did not hurt.
+- D47 11:22–12:14 six repetitions (B46-2, B30-2, B29-1, B29-2, B30-1, B26-2) and explain B74-2: nothing expected that was not taught before. Did not hurt.
+- D47 12:15–13:07 explain B61-2, B63-1, repetitions B77-1, B49-1, B32-2, B01-1, B77-2, trainer B32-1: nothing expected that was not taught before. Did not hurt.
+- D47 13:09–13:18 repetition B01-2 (3/3): nothing expected that was not taught before.
+- D48 09:01–09:51 exercise B53-1 (3/3), 2 review rounds (10/10), B53-1 exam (19/19): nothing expected that was not taught before.
+- D48 09:53–10:57 6 review rounds (30/30), trainer B53-1 (3/3), B84-1 story scenes 1–2 (6 questions + 1 repeat, all right): nothing expected that was not taught before. Punktprobe, kollinear, windschief were known from earlier blocks. Did not hurt.
+- D48 correction: 09:53–10:57 were 7 review rounds (35/35), not 6.
+- D48 10:58–11:49 6 review rounds (30/30), B84-1 story scenes 3–6 (12/12): nothing expected that was not taught before. Did not hurt.
+- D48 11:50–12:42 5 review rounds (24/24), B84-1 story scenes 7–8 and last questions (13/13), guess exercise B34-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D48 12:43–13:09 repetitions explain B42-1 (2/2), guess B16-1 (3/3), which line follows B34-2 (3/3): nothing expected that was not taught before.
+- D49 09:01–09:56 exercise B84-1 (3/3), 3 review rounds (15/15), B84-1 exam (19/19): nothing expected that was not taught before.
+- D49 09:57–10:49 3 review rounds (14/14), guess B75-1 (3/3), explain B53-1 (2/2), which line follows B75-2 (3/3), find the mistake B63-2 (3/3), trainer B16-2 (3/3): nothing expected that was not taught before.
+- D49 10:51–11:39 repetitions trainer B01-3 (4/4), trainer B59-1 (3/3), explain B34-1 (2/2), heights B51-1 (3/3), guess B61-1 (3/3), areas B51-2 (3/3), curve B73-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D49 11:40–12:32 repetitions guess B70-1 (3/3), explain B34-2 (2/2), areas B69-1 (3/3), guess B76-1 (3/3), which line follows B41-1 (3/3), find the mistake B55-1 (3/3), trainer B96-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D49 12:33–12:46 repetitions explain B49-1 (2/2), find the mistake B65-1 (3/3): nothing expected that was not taught before.
+- D49 12:47–12:51 trainer B65-2 (3/3): nothing expected that was not taught before.
+- D50 09:01–09:08 trainer B84-1 (3/3): nothing expected that was not taught before.
+- D50 09:09–09:41 3 review rounds (15/15), story B84-2 scenes 1–2 (8/8): nothing expected that was not taught before (Parameterform of the Ebene from B82-2, Punktprobe from B84-1).
+- D50 09:43–10:38 review (3/3), story B84-2 scenes 3–12 and last questions (39/39): nothing expected that was not taught before. The Koordinatenform of an Ebene in space (only for lines in B73-2) is new but explained in scene 7 itself. Did not hurt.
+- D50 10:39–11:27 repetitions B73-2, B63-2, B82-1, B82-2, B76-2, B41-2 (17/17): nothing expected that was not taught before.
+- D50 11:29–11:33 trainer B83-1 (3/3): nothing expected that was not taught before.
+- D50 11:34–12:23 repetitions B49-2, B83-2, B40-1, B104-1, B106-1, B68-1, B05-3: nothing expected that was not taught before.
+- D51 09:01–09:56 exercise route B84-2 (3/3), 2 review rounds (10/10), exam B84-2 (19/19): nothing expected that was not taught before.
+- D51 09:57–10:48 review and 8 repetitions: the flashcard "Ereignisraum" (B101-1) was the only thing not known: my notes have Potenzmenge and 2ⁿ, but not this word (perhaps taught and not written down). Hurt a little: 1 card of 10 missed.
+- D51 10:49–11:42 repetitions B55-2, B102-1, B97-1, B36-1, B04-2, B07-2, B07-3 (20/20): nothing expected that was not taught before.
+- D51 11:43–12:09 repetitions B102-2, B06-1, B36-2: nothing expected that was not taught before.
+- D52 09:00–09:15 trainer B84-2 (3/3): nothing expected that was not taught before.

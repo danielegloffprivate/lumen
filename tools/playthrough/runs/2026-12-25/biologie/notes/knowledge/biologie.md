@@ -1746,3 +1746,185 @@
 - Eisbohrkerne Antarktis (Luftbläschen): last 800 000 years never over 300 ppm (ppm = Teile pro Million). Before Industrialisierung ca. 280, January 2025 426 ppm: +146, 146 : 280 = 52,1 % (divide by the start value).
 - Weizen = C3-Pflanze (most common plant group). More CO2 düngt only begrenzt: Hitze and Trockenheit slow the Photosynthese; cool + wet Weizen gains more.
 - Against the rise: burn less, bind more: Wälder aufforsten + use nachhaltig, Moore schützen, CCS = catch CO2 and store it underground. Kohle gives more CO2 per Energie than Erdgas; Kohle -> Erdgas = less CO2, but still fossil.
+### B114 exercise (label the drawing 3/3) + exam (14/14), day 36 (01.02.27), 10:25-10:46; block complete
+- Round trip: Luft -> Weizen -> Brot -> du -> Ausatmen -> Luft. Picture: 120 down, 60 up (Atmung der Pflanzen) + 60 up (Zersetzung), so almost ausgeglichen.
+- Long way: Meer (Kalkschalen sink) -> Kalkstein -> back through Vulkane or when Gestein at the surface verwittert.
+### Reviews, day 36, 10:47-11:14 (20/20) + repeat B50 "Vom Wasser an Land" (weak spots 3/3)
+- Cigarettes without Nikotin: less addictive, but the smoke still holds krebserregende Stoffe. Raucherbein: Arterien of the legs verengt, Wade hurts when walking. Emphysem: 35 % of 100 m² lost -> 65 m² left. Autoimmunerkrankung = Typ-1-Diabetes.
+- Schliessfrüchte (Beere, Steinfrucht, Nuss) stay closed; Streufrüchte (Hülse, Kapsel) open. On land Licht and CO2 were plenty, Wasser scarce.
+- Good short answer: Pflanzen wechseln zwischen zwei Generationen (same Art). Gametophyt haploid, makes Gameten; Sporophyt makes Sporen durch Meiose. Farn: big plant = Sporophyt, Blätter = Wedel, below Behälter mit Sporen, belongs to the Gefässpflanzen (Leitgewebe).
+### Reviews, day 36, 11:15-12:06 (35/35) + repeats B112 (explain 2/2), B85 Samenpflanzen (sorting 3/3)
+- Mittelwert = average Populationsgrösse over a longer time, stays constant (Regel 2). Phasenverschiebung = maxima of the Räuber come after the maxima of the Beute.
+- Same or Frucht: Eizelle after Befruchtung, Nährgewebe, Hüllen of the Samenanlage -> Same; Fruchtblätter, wall of the Fruchtknoten, Blütenboden (Apfel) -> Frucht. Hummel + Nektar = Bedecktsamer.
+- Einkeimblättrig: remember Gräser (Mais, Weizen), Lilien, Orchideen, Palmen. Two Keimblätter: Rose, Bohne, Broccoli, Sonnenblume.
+- 90 mg/dl x 50 dl (5 l blood) = 4500 mg = 4,5 g Glukose, about a teaspoon. Glukagon with an empty Leber (no Glykogen) hardly raises the Blutzucker. Beta-Zellen do not notice the rise -> no extra Insulin -> stays high after eating.
+- 1 Ribonukleosidtriphosphat built in = 2 Phosphatgruppen split off (450 -> 900), gives the energy. Chromatin without Proteine (Histone are Proteine) -> DNA is left.
+- Two alleles of a gene: same place (Genlocus) on the two homologe Chromosomen. gg x gg -> all green (80 of 80). Enzyme lowers the Aktivierungsenergie, ΔG stays the same.
+### Reviews, day 36, 12:07-12:34 (20/20) + repeats B86 Bauplan und Leitgewebe (decisions 3/3), B4 Zellbestandteile (chains 3/3)
+- Cap + Poly(A)-Schwanz protect the mRNA from Abbau by Exonukleasen. Unterzuckerung = below about 50 mg/dl (blass, zittert, schwitzt): Traubenzucker, measure again after 15 min; never Insulin.
+- Radial = Wurzel; Phloem opposite Xylem = Spross; with Kambium (offen kollateral) = zweikeimblättrig. Kokosnuss = Frucht, Bedecktsamer. Ginkgo = Nacktsamer in spite of broad leaves. Fichtenzapfen is no Frucht (no Fruchtknoten). Way of water: Wurzel -> Trachee in the Xylem -> Blatt (Photosynthese).
+- Dominant says nothing about how frequent an allele is (extra finger = dominant, but rare). A0 x B0 can have a child with 0 (one 0 from each). Same Genotyp + other Umwelt = other Phänotyp (plant on the Alp smaller, Zwillinge).
+- REM = surface räumlich, TEM = flat Schnitte. From the Thylakoid out: Stroma, then two Hüllmembranen. Verdichten of Chromosomen: Erbinformation stays the same.
+- Giessen: Wurzel takes up water -> Vakuolen (Zellsaft has many gelöste Teilchen) grow -> push on the Zellwand = Turgordruck -> leaves stand up.
+- Export of Insulin: gene copied in the Kern -> mRNA out through a pore -> Ribosomen at the raues ER -> Vesikel -> Golgi -> Vesikel fuses with the Zellmembran.
+- Old Mitochondrium: membrane closes round it -> Lysosom fuses -> Verdauungsenzyme into the bubble -> Bausteine -> used again.
+## B115 Der Stickstoffkreislauf (day 37, 02.02.27, story 10/10, 34/34 + 5/5; exercise + exam still open)
+- Atmosphäre: about 10^15 t Stickstoff, nearly only N2. The two atoms hold by a Dreifachbindung, splitting costs much energy -> N2 reaktionsträge, almost no Lebewesen can use it directly.
+- Order of the Kreislauf: N2 (Luft) -> Fixierung -> Ammonifikation (dead things) -> Nitrifikation -> Assimilation -> Denitrifikation -> N2.
+- 1. Stickstofffixierung: N2 -> nutzbare Verbindungen. Biotisch: Rhizobium (Knöllchenbakterien) in Wurzelknöllchen of Klee (Schmetterlingsblütler): plant gives Zucker, gets Stickstoff, soil gets gedüngt also for the next Kultur. Frankia in roots of Erle, Sanddorn (grow well on a poor Flussufer). Free living: Azotobacter + Cyanobakterien aerob; Clostridium anaerob. Abiotisch: Blitz (very hot, N + O -> Stickoxide, in the Regen, as Nitrat in the soil); Haber-Bosch-Verfahren (N2 + Wasserstoff -> Ammoniak, for Dünger).
+- Klee in erhitzte Erde without Bakterien and Dünger stays small and yellow.
+- 2. Ammonifikation: Destruenten (Pilze + Bakterien) break down tote Biomasse and Ausscheidungen -> Ammoniak (NH3) / Ammonium (NH4+). Germ-free box: N stays in the Proteine of the dead mouse.
+- 3. Nitrifikation = aerob, two steps: Nitrosomonas oxidises Ammoniak -> Nitrit (NO2-); Nitrobacter Nitrit -> Nitrat (NO3-). Both gain energy. Nitrit is giftig for some; new Aquarium: Nitrit rises = Nitrobacter missing.
+- 4. Assimilation (similis = similar): plants take up mostly Nitrat, also Ammonium, build Proteine + Nukleinsäuren. Animals cannot use N2, Nitrat, Ammonium: get N only by eating (Löwe: Proteine of the Beute).
+- 5. Denitrifikation = Nitratatmung, anaerob (wet mud, staunass): Pseudomonas uses Nitrat instead of Sauerstoff, reduces it step by step to N2 (not Ammonium). Drain and loosen the field -> more Nitrifikation, less Denitrifikation.
+- Mensch: Kunstdünger + Gülle. Nitrat hardly sticks to the soil, Regen washes it out -> Grundwasser (worst: much Gülle on a bare Acker + strong rain; plants would take it up).
+- Eutrophierung = Überdüngung of Teiche/Seen: Algen grow -> die -> Bakterien break them down and use up Sauerstoff -> fish die. Above pH about 8,5 more and more Ammonium is there as Ammoniak = giftig for fish (pH 9 worse than pH 7).
+- Magere Wiesen: Stickstoffmangelanzeiger get verdrängt by nährstoffliebende Arten; over 70 % of the gefährdete Gefässpflanzen on the Rote Liste belong to them. Stickoxide from Motoren + Kraftwerke -> Säure in the air -> saurer Regen.
+### Review, day 37, 09:09-09:13 (5/5)
+- Mitochondrien + Plastiden: Doppelmembran, own DNA, own Ribosomen. Smoke harms many organs: Schadstoffe go through Lunge and Blut everywhere.
+### B115 exercise (build a line 3/3) + exam (14/14), day 37, 10:10
+- Tier -> Pflanze: Reh stirbt -> Destruenten bauen Proteine ab -> Ammonium frei -> Pflanzen nehmen es auf -> neue Proteine. Merke: Nitrit kommt vor Nitrat. Whole circle: N2 -> Fixierung -> Ammonium -> Nitrifikation -> Nitrat -> Denitrifikation -> N2.
+### Reviews, day 37, 10:34-10:51 (15/15)
+- Human DNA-Polymerase in the PCR denatures at the first heating -> add new enzyme after each heating; the one from Thermus aquaticus holds. No T-Helferzellen -> whole Abwehr weak (no signals). 1 enzyme 500/s: 4 enzymes in 1 min = 120 000. RNA GCUAAG -> DNA CGATTC.
+## B116 Energiefluss im Ökosystem (day 37, 02.02.27, story 5/5, 20/20 + 5/5; exercise? + exam OPEN)
+- Energy source of every Ökosystem = Sonnenlicht; plants use only about 5 % (1 of 20 parts; rest reflected, passes through or becomes Wärme). 20 000 kJ -> 1000 kJ. They store it by Photosynthese in Kohlenhydraten.
+- Trophiestufen: Produzenten (plants, algae) -> Primärkonsumenten (eat plants: Reh, Hase) -> Sekundärkonsumenten (Fleischfresser that eats Pflanzenfresser: Wolf, Luchs). Destruenten (Regenwürmer, Pilze, Bakterien) decompose tote Biomasse + Kot.
+- 10-Prozent-Regel: only about 10 % reach the next step, about 90 % lost for Stoffwechsel (Nahrungsaufnahme, Verdauung) and Körperwärme. 100 kg Gras -> 10 kg Reh -> 1 kg Wolf (10 % of 10 % = 1 %). Hase eats 30 kg Klee: 3 kg body, 27 kg not.
+- Backwards: per step down times 10. Luchs +2 kg <- 20 kg Reh <- 200 kg plants. Adler +0,5 <- Schlange 5 <- Maus 50 <- Gras 500 kg.
+- Eidechse doesn't keep itself warm -> loses less energy as Körperwärme -> needs less food than an equally heavy Maus.
+- Nahrungspyramide: Energie, Biomasse and Anzahl der Lebewesen get less to the top; so fewer Wölfe than Rehe. Mostly only 3-5 Trophiestufen, for more there is too little energy (nobody lives only on Wölfe + Adler). Eat Mais directly instead of via Rind: feeds about 10 times more people.
+- Dark for months: first Gras, then Rehe, last Wölfe.
+- Energie fliesst in one direction, is lost as Wärme, must always come new from the sun = Energiefluss. Stoffe (Kohlenstoff, Mineralstoffe) are reused = Kreislauf: Destruenten make them available again for plants; they do not make energy, they use some themselves. Closed glass with plants, soil, bacteria: only Licht must come from outside.
+### Reviews (15/15) + repeat B "Fünf Reiche – ein Stammbaum" (spot the mistake 3/3), day 37, 11:03-11:27
+- Viral DNA read again by the cell: DNA TGCA -> RNA ACGU (A->U, no T in RNA). 270 bases = 90 Codons. Eistee 7 g/100 ml, 1 l a day, 30 days = 2,1 kg Zucker. Impfung 6 -> 1 per 10 000, 8 million people: 4000 cases prevented (small for one, large for all).
+- Tiere + Pilze = Opisthokonta: the Pilz is nearest to us; plants branched off earlier. Penicillin binds irreversibel to the Transpeptidase. Krebs in the Darm starts in the Schleimhaut, grows into the Muskelschicht (then further on). Zellkern + Mitochondrien + Golgi = only "Eucyte", not yet plant or animal. Mirror-image substrate: hardly converted. Archaea = Prokaryoten, no Zellkern, yet nearer to us than to Bacteria; Domänen 1990.
+### Reviews (20/20) + repeat B114 (explain 2/2), day 37, 11:27-11:55
+- HIV: the classical test looks for Antikörper, not the Virus; they can take up to 3 months, so a negative test after 2 weeks is not sure: test again after 3 months, protect until then. Retrovirus: retro = rückwärts.
+- Penicillin: Transpeptidase fails -> wall not vernetzt, löchrig -> Wasser flows in -> Zelle platzt. Kernporen blocked: no new mRNA to the Ribosomen (DNA always stays in the Kern).
+- Adenosin = Adenin + Ribose, no P: C10H13N5O4. Adenin + Desoxyribose + Phosphat = DNA-Baustein. Glucoseabbau exotherm drives ATP-Bildung (endotherm). ATP = Bote; long storage e.g. Fett.
+- Katze 38 Chromosomen: 18 Autosomenpaare. Biotop: neither size nor origin counts (Pfütze, Stadtpark, hohler Baum all are).
+- Block's definitions: Diagenese = Umwandlung organischer Ablagerungen in Kohle, Erdöl, Erdgas. Kohlenstoffkreislauf = Umwandlung + Austausch kohlenstoffhaltiger Verbindungen between the 5 Speicher.
+### Reviews (35/35) + repeats Ständerpilz (clues 3/3), ATP (spot the mistake 3/3), day 37, 11:56-12:42
+- Myzel = more than one cell, but no real Gewebe; there all year, unseen in the ground; the Fruchtkörper comes only for making Sporen. Plasmogamie = no Kernteilung: Plasma first, Kern much later. Schnalle = small "Henkel" at the side of a Hyphe where a new Querwand forms; both daughter cells get two different Kerne.
+- AMP: no energiereiche Anhydridbindung left (needs two Phosphate side by side). Simple Diffusion (O2) needs no ATP, runs along the gradient. Work: Muskel = mechanisch, Ionen pumpen = osmotisch, Glucose/Protein bauen = chemisch. 35 kg ATP : 507 g/mol = about 69 mol.
+- O2 can't take the electrons (Gift): electrons pile up -> NADH can't give off its electrons -> no pumping, no gradient -> last the ATP-Synthase stops.
+- Sterile earth = only Biotop; with Bakterien + Samen it becomes an Ökosystem. Geotop + Biotop = Ökotop. Phytozönose + Zoozönose = parts of the Biozönose. Root cell in the dark: breaks down Zucker from the leaves with O2.
+### B116 exercise (gut slider 3/3), day 38 (03.02.27), 09:00-09:06; exam still OPEN
+- 5 % of the light used: most stays unused, yet almost the whole Ökosystem lives from it. 1000 kg Soja -> 100 kg Schwein; people eat the beans directly = more fed, each extra step costs about 90 %. Wolf +3 kg <- 30 kg Reh <- 300 kg Gras.
+### Review (5/5) + B116 exam (14/14), day 38, 09:07-09:26: B116 complete
+- Phosphorylierung = endotherm. Biotop: size doesn't count, must be klar abgrenzbar. Ökosystem kept dark for good: can't go on. Fuchs (Sekundärkonsument) +1 kg <- 100 kg plants.
+## B117 Belastungen, Landschafts- und Klimaveränderung (day 38, 03.02.27, story 10/10, 30/30 + 5/5; exercise? + exam OPEN)
+- Species always died out, but slowly. UN-Bericht: Aussterberate today 100 to 1000 times the natural value (2 species in 1000 years -> 200 to 2000). IPBES (Weltbiodiversitätsrat) 2019: 0,5 to 1 Million species bedroht.
+- Living Planet Report 2016 counts animals (size of Bestände over time), not species: Wirbeltier-Bestände -60 % (almost) in about 40 years, Süssgewässer -81 % (worst). 5000 fish - 81 % = 5000 · 0,19 = 950. A species can still live though its Bestand has shrunk a lot.
+- 4 Haupttreiber (UN-Bericht): Landnutzung, chemische Belastung, Klimawandel, Invasionen (eingeschleppte Arten verdrängen heimische; the block also says Neobiota). Plus Übernutzung (too much Jagd or Fischerei, faster than they can reproduce). Own cause too: Krankheitserreger. They work together.
+- Most important cause worldwide = Lebensraumzerstörung/Landnutzung (verbaute Flächen, gerodete Wälder, geschädigte Böden); about 3/4 of the land clearly changed by humans. So with money for one measure: protect Wälder + Moore from Verbauung und Rodung.
+- Fragmentierung = Zerschneidung of a Lebensraum (road through a forest): isolates Populationen (Verinselung), only small groups in the Restflächen, higher Aussterberisiko. Aussterbeschuld = species die out delayed, often years later, though the Lebensraum looks stable (area hardly changes, Artenzahl keeps falling); like a bill paid later.
+- Against it: Wildtierbrücken + Hecken connect the pieces, animals can move between Teilbestände. Isolated small group: one bad summer/winter can wipe it out, nobody wandert nach (Baummarder), even if there is food.
+- Endemische Arten = live only in one single, often small area; destroyed -> the whole species is lost worldwide.
+- Teufelskreis: rarer -> higher Preis -> fishing pays even more -> rarer (Thunfisch). Broken by a feste Höchstmenge for the catch. Meeresfische: worldwide Ausrottung hardly proven so far, but many Bestände shrunk a lot; Südlicher Blauflossen-Thunfisch akut bedroht.
+- Klimawandel: Science-Studie 2015: without Klimaschutz up to 16 % of all species bedroht, with the Zwei-Grad-Ziel 5,2 % (difference 10,8 %; of 200 000 = 21 600). One of several Haupttreiber, hits plants and animals, Tropen as well as Pole. Walrosse rest on Eisschollen and dive to Muscheln; without ice the way between resting place and food is long.
+- Chytridpilz = Krankheitserreger (Pathogen), part of the worldwide Amphibiensterben (Frösche, Kröten, Molche). USA: another Pilzkrankheit killed many Fledermäuse -> more Schadinsekten -> farmers sprayed more Insektizid. Insektenfresser missing -> more insects.
+### B117 exercise (weak spots 3/3), day 38, 10:22
+- Klimawandel beschleunigt das Aussterben zusätzlich (not the only cause). Text for a Tafel: Ursache (Rodung) -> Wirkung (kleine getrennte Reste, ein Unglück genügt) -> Lösung (Hecken, Vernetzung). Genaue Zahlen überzeugen mehr als grosse Worte.
+### Reviews (15/15) + repeat B89 (weak spots 3/3), day 38, 10:23-10:43
+- 4. Maximum: Hasen Jahre 3, 13, 23 -> 33, Luchse +2 = 35. Mäuse in Enge with enough Futter: Stress, Hormone dämpfen Paarung (dichteabhängig). Pyruvat 3 C - CO2 = Acetaldehyd 2 C, Ethanol also 2 C; Pyruvatdecarboxylase splits off CO2. Bluthochdruck = many genes + Lebensweise, no Mendel-Muster. Gene on Chromosom 15 (Autosom) -> both sexes equally often krank. Diabetes, Augen/Nieren checked = Tertiärprävention.
+- Tausendfüsser: feuchte Orte, no Lipidschicht, Tracheen. Fleischflosser had the simple Lunge already in water (useful in seichtem Wasser).
+### Reviews (15/15) + repeat B115 (explain 2/2), day 38, 10:45-11:05
+- Curve without labels: Räuber = later maximum and lower values. Many Adler, few Mäuse -> Adler nehmen ab, then Mäuse recover. Frost kills 30 % in each forest: 2000 -> 600, 500 -> 150, difference 450; share equal = dichteunabhängig.
+- O2 = Endakzeptor der Elektronen (-> H2O). 30 or 32 ATP depends on the Shuttle for cytosolic NADH (Glycerin-3-phosphat- or Malat-Aspartat-Shuttle). Atmungskette in the inneren Mitochondrienmembran.
+- Stammbaum: gefüllt = krank, Kreis = Frau, Quadrat = Mann, dot = healthy Träger. Every Generation krank + both sexes equal -> autosomal-dominant.
+- Ammonifikation = Freisetzung von Ammoniak/Ammonium aus toter Biomasse + Ausscheidungen by Destruenten. Haber-Bosch = technische Ammoniaksynthese aus Luftstickstoff, mainly for Dünger.
+### Reviews (40/40) + repeats B17 ATP-ADP-Zyklus (gut slider 3/3), Die Nervenzelle (build a line 3/3), day 38, 11:06-12:01
+- Mean value sinks steadily for 30 years -> Regel 2 needs a stable Umwelt, so the Umwelt has probably changed. Gift against Lärchenwickler: Hunger (dichteabhängig) ends the Massenvermehrung anyway, Gift also kills the enemies. 8000 Läuse, 90 % killed = 800, doubling 4 weeks: 800 x 2^4 = 12 800, more than before (Regel 3).
+- X-dominant sick father, healthy mother: all daughters krank, no son. Mother xx (Rot-Grün) + healthy father: all sons betroffen, no daughter (she is Konduktorin). Man with Hämophilie + woman without the Allel: every daughter surely Konduktorin, all sons healthy. Aa x Aa dominant: 75 % krank; rezessiv: 25 % krank, 75 % healthy, for each child anew. Träger CFTR 1 in 25: 2000 people = 80.
+- PKU untreated: Phenylalanin piles up, Tyrosin is missing. Victoria: Konduktorin, son Leopold Bluter; daughters healthy, second X balanced the defect.
+- Trees felled -> less Schatten -> soil dries out = effect of the Biozönose on the Biotop.
+- Leberzellen can come back from G0, Nervenzellen mostly not. Aktin + Myosin blocked in the Mitose -> one cell with two nuclei (no Zytokinese). 
+- ATP: 0,5 kg per minute at hard work x 20 min = 10 kg, possible because each ADP is quickly recharged. Kreatinphosphat about 8 s (6-10 s). Of about 30 ATP per Glucose up to 28 come from the Atmungskette (as the app says), the rest from Substratkettenphosphorylierung; without O2 almost the whole ATP is missing.
+- Signal: Dendriten -> Zellkörper -> Axon -> Synapse -> nächste Zelle. Nerv = Bündel von Axonen in a Hülle of Bindegewebe, outside the ZNS. Am Axonende a Neurotransmitter is released and binds to Rezeptoren of the next cell (electrical -> chemical).
+### Reviews (30/30) + repeats B88 Pflanzen erobern das Land (spot the mistake 3/3), B23 Grosshirn (build a line 3/3), day 38, 12:01-12:45
+- Leitgewebe carries water and Nährstoffe, UV-Schutzpigmente protect from UV, Stützgewebe holds upright: each task has its own part. Trees only after the first Gefässpflanzen (need Leit- + Stützgewebe). Kutikula = Wachs, wasserabweisend, so only little water verdunstet, protects from Mikroorganismen.
+- X-gene, mother has the rezessive Allel on both X, father the dominant: all daughters dominant, all sons rezessiv. Man with Hämophilie + woman without the Allel: son healthy (Y from father, healthy X from mother).
+- PKU: the Diät has little protein, so too few essenzielle Aminosäuren -> Aminosäuremischung makes up for it (it does not replace the Enzym). 18 CAG = normal (16-20), critical only from 36.
+- M-Phase = Mitose + Zytokinese, DNA 4C -> 2C. Gleichmässig rosa = intermediär; kodominant = both parents' traits side by side. AA x Aa -> half AA, half Aa. Aa selfed can give grün (aa), AA never.
+- Answering a question: Hörrinde -> Wernicke -> Broca -> motorische Rinde -> Muskeln of Mund + Kehlkopf. Raise the right hand: linker Gyrus praecentralis -> Bahn kreuzt -> Rückenmark -> Nerv im Arm -> Muskeln.
+- Practising a Tennisaufschlag with help of the Kleinhirn = motorisches Lernen (refines movements, does not produce them). Axon: elektrisch; Synapse: mostly chemisch.
+### B117 exam (14/14), day 39 (04.02.27), 09:00-09:17: B117 complete
+- Moor cut into 5 pieces, 10 years later a Libellenart is gone = Aussterbeschuld after Fragmentierung (delayed, not at once). Rare fish -> higher price -> more fishing pays. Chytridpilz hits Amphibien, not Vögel.
+## B118 Variabilität und Selektion (day 39, 04.02.27, story 31/31, last questions 5/5)
+- Birkenspanner: helle + dunkle Falter, same Art, different Phänotyp (visible trait) because of different Allele. Genpool = all Allele of a population. Big Genpool = many Allele and combinations = hohe Variabilität -> new disease: more likely some survive.
+- Mutation + Rekombination = genetische Variabilität. Mutation = change of the Erbinformation of a cell, zufällig, ungerichtet, spontan or by Mutagene (UV), never because the animal needs it; only source of new Allele. Only mutations in Keimzellen (cells that give Ei-/Samenzellen) are inherited, not one in a wing cell.
+- Rekombination only with sexuelle Fortpflanzung: random distribution of homologe Chromosomen in Meiose + Crossing-over + random Befruchtung. New Allelkombinationen and Phänotypen, NO new Allele. 2 Chromosomenpaare -> 4 different Keimzellen.
+- Erdbeere by Ausläufer = Klone, only Mutation gives differences. Orchard from one tree: one disease can hit all (same weaknesses).
+- Two Allele per trait, one per Keimzelle. Kaninchen: Schwarz B dominant, Braun b. Genotyp = Allele, Phänotyp = colour. Braun = surely bb. Bb x Bb = BB, Bb, Bb, bb: 3 : 1, 50 % Bb, of 24 young 6 brown. Bb x bb = 1 : 1.
+- Intermediär: no Allel wins, red x white -> rosa, colour shows the Genotyp directly. Red x rosa = half red, half rosa.
+- Industriemelanismus = natürliche Selektion: Russ darkens the bark, birds find light Falter more easily, dark ones survive more often, more Nachkommen -> Genpool shifts. Russ makes no Falter dark, dark ones were there before. Selektion is gerichtet, acts on the Phänotyp. In the clean region the light ones win; if the factory fits filters the direction can change.
+- Fitness = Fortpflanzungserfolg (surviving Nachkommen), always relative to the present Umwelt, not strength, not a fixed property. Example: 10 light = 40, 10 dark = 16 -> 4 : 1,6 = 2,5 times. Thick fur, climate gets warmer -> fitness can fall.
+- Selektionsfaktoren: abiotisch (Temperatur, Licht, Wind), biotisch (Nahrung, Konkurrenz, Fressfeinde). Künstliche Selektion = Züchtung: humans choose, with a goal; a cold winter has no goal. Both need Variabilität and change the Genpool.
+- Umwelt long stable -> Angepasstheit (Spezialist); often changing -> Anpassungsfähigkeit (Allesfresser).
+### Review, day 39, 09:19-09:24 (5/5)
+- 0,1 mm = 100 000 nm; : 25 nm = 4000. Schmerz after the Reflex: Rückenmark switches directly to the motorisches Neuron, the message to the brain takes longer.
+### B118 exercise (Punnett 3/3), day 39, 10:07-10:14
+- Katze K kurz, k lang: KK x kk = all Kk, all kurz, but they carry k; Selektion sees only the Phänotyp. Erbse Gg x gg = 1 gelb : 1 grün, chance decides which Keimzellen meet.
+- Birkenspanner D dunkel dominant, d hell: Dd x Dd = 3 dunkel : 1 hell. Two dark Falter can have light young: Rekombination brings hidden Allele together again.
+### B118 exam taken, day 39, 10:15-10:26
+- Large Genpool = high Variabilität. Rinde light again after clean air -> light form becomes more frequent.
+### Reviews (15/15) + repeat Blüte/Befruchtung (label the drawing 3/3), day 39, 10:32-10:52
+- GgRr x GgRr, 16 fields: exactly one gene mischerbig 8 (GGRr, ggRr, GgRR, Ggrr each 2x); at least one r 12 (16 - 4 RR); runzlig 4. Reinerbig + neu kombiniert: GGrr (gelb-runzlig) or ggRR.
+- Startcodon AUG fixes the Leseraster: GC | AUG | GAC | UU; bases before it are not translated.
+- Weiblicher Blütenteil from top: Narbe, Griffel, Fruchtknoten; only the Fruchtknoten becomes the Frucht. Kirsche: süsse Hülle + harte Schale = Fruchtwand, the Samen is quite inside.
+### Reviews (15/15), day 39, 10:53-11:09
+- F2 GgRr x GgRr: of 120 grün-glatte 1/3 = 40 are ggRR. Gelb-runzlig can be GGrr or Ggrr: looks alone do not show a reinerbige Sorte. Intermediär rosa x rosa: half (rot + weiss) reinerbig, 60 of 120.
+- Codon 5'-GAC-3' fits Anticodon 3'-CUG-5' (gegenläufig, no T in RNA). 120 Aminosäuren = 360 Basen (without Stoppcodon).
+- Interneurone verschalten between other Neurone. Vegetatives NS: Sympathikus, Parasympathikus, enterisches NS. Hygrische Faktoren (Luftfeuchte, Niederschlag, Schneedecke) belong to the Klima.
+### Reviews (30/30) + repeats B116 (explain 2/2), B24 (label the drawing 3/3), Uniformitätsregel (Punnett 3/3), day 39, 11:09-12:05
+- Volcanoes out, Verwitterung goes on: CO2 of the air sinks (Verwitterung bindet CO2, Vulkane setzen es frei). 9 Gt C per year, half stays in the air: 45 Gt in 10 years. 280 -> 426 ppm = +146 : 280 = 52,1 % (always divide by the start value).
+- F2: GgRR stands 2x in the 16 fields; gelb-runzlig reinerbig 1/3. Stoppcodon as 81st Codon: protein has 80 Aminosäuren. Splitting the finished protein from the last tRNA with water = Hydrolyse.
+- Paralysed Sphincter pupillae: Pupille stays wide, light blinds. Injury of the Rückenmark at the chest: Parasympathikus still reaches the stomach (Vagus = Hirnnerv from the Hirnstamm). ergotrop = leistungsfördernd (Sympathikus). Somatic way to the Skelettmuskel monosynaptisch, vegetativ disynaptisch. Periphere Axone can partly grow again if the Zellkörper lives.
+- Pantoffeltierchen hits a grain: Wimpern beat shortly the other way round, it swims back, turns a little, tries again. 200 µm long, 2 mm/s = 10 body lengths/s. Wimpern paralysed: no swimming and hardly any food.
+- Salzgehalt = chemischer, Schneelast = mechanischer Faktor.
+- Drawing of the brain, middle cut: Mittelhirn above, Brücke (thick part), verlängertes Mark below, then Rückenmark. Aa x aa = 1 gelb : 1 grün; Wunderblume RR x rr = all rosa.
+### Reviews (25/25) + repeat Photosynthese (chain 3/3), day 39, 12:06-12:40
+- Chain Lichtreaktion: light on Photosystem II -> Chlorophyll gives off an energiereiches Elektron -> Photolyse of Wasser replaces it -> Elektronen to Photosystem I, H+ is pumped (Protonengradient) -> H+ flows back through the ATP-Synthase -> ATP for the Calvin-Zyklus (Stroma).
+- Calvin, counting C: 3 CO2 + 3 C5 (Ribulose-1,5-bisphosphat) = 18 C = 6 C3 -> with ATP + NADPH 6 G3P -> 1 G3P is the gain (3 new C), 5 G3P (15 C) become 3 C5 again.
+- Unkrautmittel blocks the electrons after Photosystem II: Photosystem I gets no Nachschub -> no NADPH -> Protonengradient breaks down -> no ATP -> Calvin-Zyklus stands still, no Zucker.
+- Pantoffeltierchen 200 µm : Chlamydomonas 8 µm = 25x as long. Pfau: long tail = drawback with Räuber, but more Nachkommen by Partnerwahl (sexuelle Selektion).
+- Pantoffeltierchen without Makronukleus: control of Stoffwechsel + Wachstum fails; Mikronuklei only keep the Erbgut.
+## B119 Neue und transgene Arten (day 40, 05.02.27, story 36/36, last questions 5/5; exam still open)
+- Neobiota = species brought into a new area by humans (after 1492). Tiere = Neozoen, Pflanzen = Neophyten, Pilze = Neomyceten. Before 1492 (e.g. plant with the Römer) = Archäobiota, also brought by humans.
+- Guam: the Braune Nachtbaumnatter (from around Neuguinea, over 1500 km of sea) wiped out 10 of 12 native bird species. Inseln are especially anfällig: native species have no Flucht- und Abwehrverhalten against such Räuber.
+- Ways in: unabsichtlich = Transport, Welthandel (most important way): Ballastwasser (empty ship pumps water in to lie stable, lets it out in the Zielhafen with the living things), Container, Fracht. Absichtlich = Nutzpflanzen, Jagdwild, animals for Schädlingsbekämpfung.
+- Prävention (laws, Grenzkontrollen) = cheapest measure: a species once spread can hardly be got rid of.
+- Zehnerregel: about 10 % of the brought-in species etablieren sich, about 10 % of these become invasiv. 100 -> 10 -> 1. 3000 -> 300 -> 30; established but not invasive 300 - 30 = 270.
+- Etabliert = lives there without help over several generations. Invasiv = only when it does big damage. Neue Arten are not automatically harmful.
+- What helps to become invasiv: Generalist (eats much, bears many conditions), many Nachkommen, being different from the natives (uses free Ressourcen), no adapted Fressfeinde.
+- Biber from Kanada in Feuerland: dams put woods under water, Nährstoffe pile up, Eutrophierung; so they harm fish without eating them. One Neobiot changes Lebensräume + Stoffkreisläufe.
+- Invasional meltdown = gebietsfremde species help each other. Weihnachtsinsel: Gelbe Spinnerameise drinks the Honigtau of a brought-in Schildlaus, both get more; fewer Schildläuse -> fewer Ameisen. Also fremder Vogel + fremder Strauch.
+- Biologische Bekämpfung = set out natural Feinde of the invasive species. Risk: they become a problem themselves. Nordamerika: Urophora-Fliegen against an Unkraut, their Larven fed Hirschmäuse that carry the Hantavirus. Cats against rats could also eat native birds.
+- Transgen = plant with Genen from another ART (gene from another Maissorte = not transgen). Bt-Mais: Gift-Gen from the Bakterium Bacillus thuringiensis, plant makes the poison itself against certain Schädlinge. Insektizid use fell by 14 to 75 % depending on the study.
+- Resistenz: single Schädlinge survive the poison and pass it on (Baumwollkapselbohrer against Bt-Gift). Refugium = rows of konventioneller Mais (5-20 % of the area): Schädlinge without Resistenz survive there and mate with the others -> Resistenzbildung slower. Without Refugium resistant ones win faster.
+- Wirbellose: sprayed field < Bt field < untreated field. From spraying to Bt: more; from nothing to Bt: fewer.
+- Superunkräuter (USA): herbizidresistente crops + much Glyphosat, always the same: only resistant weeds survive and multiply = Selektion (the poison selects the Resistenz, does not make it). Amaranthus palmeri: Genamplifikation = the gene for the Enzym that Glyphosat blocks is copied many times -> so much Enzym that not all is blocked (not by Auskreuzung). Help: Fruchtfolge, Hacken, wechselnde Mittel, not more of the same.
+- Auskreuzung = Pollen carries genes to related Wildpflanzen or neighbour fields. British study: 95 459 wild relatives beside gentechnisch veränderter Raps, very few had the Resistenzgen; risk judged low, because Herbizidresistenz gives no Fitnessvorteil in the wild (no Herbizid there). A gene against Trockenheit would spread more. Mais: Abstandsregeln, already 50 m keeps the share under 0,5 %.
+- Many studies found hardly higher risks than with herkömmliche Pflanzen; whether this is gesichert is umstritten. Schweiz: Anbau forbidden by a Moratorium (befristetes Verbot, can be verlängert).
+- Again: UN-Bericht calls "eingeschleppte Arten verdrängen heimische" Invasionen.
+### Review (5/5), day 40, 09:11-09:15
+- Hase eats 30 kg Klee: 27 kg do NOT become body (10-Prozent-Regel). Meadow in the dark: first Gras, then Rehe, last Wölfe. Biene + Blüte = +/+.
+### B119 exercise (decisions 3/3) + exam (15/15), day 40, 09:59-10:27: B119 complete
+- Bt-Mais: hope = less Insektizid (not less Dünger, not Glyphosat). Resistente Raupen = Auslese by the poison, "Evolution auf dem Acker"; they did not get used to it and did not take the gene from the Mais.
+- Fly set out against a weed: first check what else it does in the Ökosystem; after Urophora more Hirschmäuse carried the Hantavirus. 200 brought-in species -> about 2 invasiv.
+- Neobiota unlike the natives: unused Ressourcen, no Fressfeinde.
+### Reviews (15/15) + repeat B90 (weak spots 3/3), day 40, 10:28-10:53
+- Klee in heated earth without bacteria and Dünger stays small + yellow: cannot use the N2 of the air alone. Its Zucker it makes itself.
+- Polymerase puts in a wrong base and exchanges it at once: no Mutation (Mutation = lasting change of the Basenfolge).
+- Virus 0,12 µm = 120 nm; 2 µm : 50 nm = 40 viruses in a row. Kapsid of 20 triangles = ikosaedrisch.
+- Model text: Glykolyse: NAD+ is reduziert to NADH, takes 2 Elektronen + 1 Proton; in the Atmungskette it gives them away, at the end to O2. Yeast without O2: Atmungskette stands still (O2 = Endakzeptor is missing), NADH can't get rid of its electrons, yeast reduziert Acetaldehyd to Ethanol and so regenerates NAD+ for the Glykolyse. In exams name Ausgangsstoff, Produkt and Reaktionsart.
+- NADH mostly for the Abbau of Nährstoffe, NADPH mostly for the Aufbau (Calvin-Zyklus); only difference in structure: one Phosphatgruppe. Help: P = Phosphat, P = Pflanze.
+### Reviews (40/40, one of them not from my notes) + repeats B117 (explain 2/2), Spaltungsregel (chart 3/3), day 40, 10:54-11:44
+- Vermehrung von Viren: time with no finished phage in the cell = Latenzphase (the answer the app shows).
+- Gülle in the Weiher: Algen grow -> Algen die -> Bakterien use up the O2 -> fish die. Only the Abbau of the dead Algen takes the oxygen.
+- Virus sizes: 15 nm (Circoviridae) to 440 nm (Megavirus chilensis). Orchideen without green leaves = plants that are not autotroph.
+- Lipiddoppelschicht, fast to slow: CO2 (small, unpolar) - Glucose (big, polar) - Na+ (charged).
+- Endemische Art: lives only in a limited area, so local destruction can wipe it out. IPBES = Weltbiodiversitätsrat.
+- Rückkreuzung with aa = test: green offspring appear (about 50 %) -> plant is Aa; none among many -> probably AA. AA x Aa -> only dominant look.
+- Mendel F2 Samenfarbe: 6022 yellow : 2001 green = almost 3 : 1; green all aa; of the yellow about 2/3 are Aa (1 AA : 2 Aa). His seven Merkmale: 2,82 (Hülsenfarbe, most rezessive) to 3,15 (Blütenfarbe). Never exactly 3,00 because it is chance which Keimzellen meet; big numbers make it clear.
