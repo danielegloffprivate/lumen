@@ -164,3 +164,25 @@
 - D33 09:53–10:59 repetition B32-1, B49-2, explain B36-1, reviews (10/10), B44-1 exercise and exam (20/20): nothing expected that was not taught before. Did not hurt.
 - D33 11:00–11:52 trainer B44-1 (3/3), reviews (15/15), B45-1 scenes 1–6: nothing expected that was not taught before (Stammfunktion was already met in B49-1; Mittelwertsatz is new and stated in scene 5 itself). Did not hurt.
 - D33 11:53–12:49 B45-1 scenes 7–15 with last questions, review (5/5), repetition B06-1 curve (2/3): nothing expected that was not taught before (scene 11 uses the derivative of sin²x, Kettenregel from B36-2; it is only given, not asked). Did not hurt.
+- D33 12:50–13:42 B45-1 exercise and exam (19/19), reviews (10/10), explain B36-2: nothing expected that was not taught before (∫ from a to b in the exercise feedback was already in B49-1/B49-2). Did not hurt.
+- D33 13:45–14:27 trainer B45-1 (3/3), reviews (10/10), B45-2 scenes 1–6: nothing expected that was not taught before (scene 5 gives (ln x)' = 1/x itself). Did not hurt.
+- D34 09:01–09:35 B45-2 scenes 7–12 with last questions, review (5/5): nothing expected that was not taught before (Änderungsrate is explained in scene 11 itself). Did not hurt.
+- D34 09:36–10:14 repetition slope setting, B45-2 exercise (3/3) and exam (19/19): nothing expected that was not taught before. Did not hurt.
+- D34 10:15–10:27 review (5/5), explain B45-1 (1.5/2): nothing expected that was not taught before. Did not hurt.
+- D34 10:29–12:15 trainer B45-2 (3/3), reviews (15/15 plus one unfinished round), B46-1 whole story: nothing expected that was not taught before (aˣ rule, area F(b)−F(a), sin(ax) are explained in their own scenes). Did not hurt.
+- D34 correction to the line above: reviews were 20/20 (10:48, 11:12, 11:29, 11:56) plus the unfinished round.
+- D34 12:17–13:08 repetition Produkt-/Quotientenregel (3/3), B46-1 exercise (3/3), exam (18/18), review (5/5), trainer (3/3): nothing expected that was not taught before. Did not hurt.
+- D34 13:09–14:23 reviews (15/15), B46-2 whole story: nothing expected that was not taught before. Did not hurt.
+- D35 09:00–09:50 B46-2 exercise (3/3), reviews (20/20), repetition B63-1 (3/3), B65-3 (3/3), explain B46-1 (2/2): nothing expected that was not taught before. Did not hurt.
+- D35 09:50–10:46 reviews (20/20), repetition B63-2 (3/3), B34-3 (2/3), B97-2 (3/3), B02-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D35 10:47–11:36 reviews (20/20), explain B45-2 (2/2), repetition B02-2 (3/3), B101-2 guess (3/3): nothing expected that was not taught before. Did not hurt.
+- D35 11:38–12:29 reviews (20/20), repetition Ausklammern (3/3), B101-1 match (5/5), B59-1 (3/3), explain B104-2 (1.5/2): nothing expected that was not taught before. Did not hurt.
+- D35 12:31–13:21 reviews (20/20), repetition B61-2 (3/3), B55-2 (3/3), B97-1 trainer (3/3), B04-2 (3/3): nothing expected that was not taught before. Did not hurt.
+- D35 13:22–14:13 reviews (20/20), repetition B07-2 trainer (3/3), explain B44-1 (2/2), B07-3 (3/3), B61-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D35 14:14–14:25 reviews (10/10): nothing expected that was not taught before. Did not hurt.
+- D36 09:23–10:18 B46-2 exam (19/19), reviews (25/25), repetition B07-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D36 10:18–11:13 reviews (25/25), repetition B73-1 (3/3), explain B71-3 (1.5/2), B70-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D36 11:14–13:32 trainer B46-2 (3/3), story B51-1 (39/39, last 5/5), reviews (45/45), repetition B69-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D36 13:34–14:17 repetition B17-2 (3/3), explain B71-1 (2/2), B17-1 proof (3/3), reviews (15/15): nothing expected that was not taught before. Did not hurt.
+- D37 09:00–09:06 exercise B51-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D37 09:06–10:00 B51-1 exam (18/18), trainer (3/3), reviews (20/20): nothing expected that was not taught before. Did not hurt.

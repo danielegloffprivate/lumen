@@ -194,3 +194,32 @@
 - D32 25-1 trainer, nine reviews 09:08 to 10:48: no gap.
 - D32 09:14 25-2 scene 1 (very small, a so far or c Physik): "Comptonstreuung" stands only in brackets, never explained; not needed for any answer.
 - D32 09:40 25-2 scene 3 (small, a so far): the sign ≳ ("Δx·sin α ≳ λ") is used without a word on what it means; guessable from ≈ and >. Rest of the 25-2 story: no gap (Standardabweichung, λ = h/p, Wellenfunktion taught before).
+- D32 11:01 to 12:06: 25-2 "both sides", 47-1 trainer, 25-2 block exam, two reviews: no gap.
+- D32 12:08 to 13:09: eight reviews, 24-1 explain, 05-1 curve exercise: no gap.
+- D33 09:49 26-1 scene 5 (small, b?): the feedback says "erste Balmer-Linie" before the word Balmer was explained; not needed for the answer.
+- D33 09:49 26-1 (above): Balmer is taught later (b), scene 8 of the same story.
+- D33 10:11 26-1 scene 7 (small, a so far): the Rydberg-Formel is named and only shown with numbers for 3 → 2 (1,097·10^7 · 5/36); the general formula and the name of the constant are not written. Already scene 4 (09:30) has "Rydberg-Formel" in a wrong option. No question needed it.
+- D33 26-1 otherwise no gap: Drehimpuls, Coulombkraft, Radialkraft, ħ, hc = 1240 eV nm were taught before. Nine reviews: no gap.
+- D33 11:01 26-1 summary (very small, a): "feste Bahnen widersprechen der Unschärferelation" stands only in the Remember list; no scene of the story said it (the Unschärferelation itself is known from 25-2).
+- D33 11:02 to 11:57 (26-1 guess, 05-2 guess, 25-1 explain, 36-1 area, 48-1 proof, four reviews): no gap. The word Elementarladung in 25-1 explain: I also wrote "kleinste freie Ladung, jede Ladung ist ein Vielfaches"; that is not in my notes, the app's text only asks for the Betrag of the Elektron charge.
+- D33 12:06 26-1 block exam Q2 (very small, a so far): "Rydberg-Konstante $R_H$" stands as a wrong option; the 26-1 story showed only the number 1,097·10^7, never this name or R_H (see D33 10:11). Did not hurt, Lyman was clear. Rest of the exam, four reviews and 44-1 guess: no gap.
+- D33 12:53 to 13:12 (two reviews, 22-1 explain): no gap.
+- D34 09:00 to 09:37 (26-1 trainer, 06-1 route, 37-1 trainer, three reviews): no gap.
+- D34 09:38 to 10:29 (02-1 proof, 29-1 mistake, 25-2 explain, 13-1 trainer, three reviews): no gap.
+- D34 10:30 to 11:23 (02-2 order, 15-1 mistake, 14-1 areas, 14-2 trainer, 19-2 explain, four reviews): no gap.
+- D34 11:24 to 12:18 (19-1 mistake, 12-1 guess, 06-2 trainer, 21-1 mistake, five reviews): no gap.
+- D34 12:40 19-3 explain Q1 (small, a): "Lautsprecher": the compare text wants "Elektrodynamischer Wandler ... bewegt eine Membran"; my 19-3 notes only have "used in Lautsprecher", never Wandler or Membran. I wrote Membran, Wechselstrom and Schall from everyday knowledge, so I rated "Partly there".
+- D34 12:46 to 13:14 (27-1 scenes 1 and 2, five reviews from 12:28): no gap. "Nukleon", Massendefekt and E = Δm·c² were already in my notes from the relativity block.
+- D35 09:00 to 10:21 (27-1 scenes 3 to 11 and last questions, five reviews): no gap.
+- D35 10:22 to 11:14 (05-3 guess, 26-1 explain, 03-1 proof, 04-2 mistake, four reviews): no gap.
+- D35 12:07 to 13:01 (01-2 explain, 33-1 direction field, 27-1 rearranging, five reviews): no gap. The word "Rückstelldrehmoment" was not in my 01-2 notes, but the DGL with −mgd·φ was, so it could be explained.
+- D35 13:02 to D36 09:48 (23-1 guess, 27-1 block exam and trainer, four review rounds): no gap.
+- D36 10:05 30-1 scene 2: "Trennung der Variablen" is used as a known method ("Das geht mit Trennung der Variablen") and scene 2 asks which equation can be solved by it. Never taught in any block before (28-1, 29-1 only gave y' = ay -> Ce^(ax)). (a or b, open). Hurt little: the scene itself shows the steps in two lines.
+- D36 10:28 30-1 scene 4 practice 2: "Leite y = c(x)e^(−3x) ab" needs the Produktregel; still never taught as a rule (as noted D4, D5), the scene shows one worked example without explaining it. (a)/(c) Mathematik. Medium: solvable only by copying the pattern; no hint what the rule says.
+- D36 10:39 30-1 scene 5, result text: "Partielle Integration ergibt c(x) = (x−1)e^x + C". Partielle Integration never taught before, just named. (a)/(c) Mathematik. Small here, not asked yet.
+- D36 10:48 to 11:58 (30-1 scenes 7 to 14, last questions, reviews): no further gap. The integral of x·e^x was never asked, so partielle Integration was not needed.
+- D36 12:12 30-1 proof task 2: the line "Mit Produkt- und Kettenregel ableiten" expects the Produktregel, still never taught as a rule (as noted 10:28). (a)/(c) Mathematik. Small: solvable by the pattern from the story.
+- D36 12:18 to 12:54 reviews and 20-1 mistake: no gap.
+- D36 12:55 to D37 09:39: 43-2 explain, 30-1 block exam (19 questions), "What do you still know?", two reviews: no gap, everything was taught.
+- D37 10:56 17-1 scene 7: "Der Strom ist die Änderung der Ladung, I = C·U_C'" is stated in one sentence and used for the derivation. That current is charge per time (I = Q') is not in my notes from any earlier block, and the step Q = C·U_C, so Q' = C·U_C', is not shown (Q = C·U_C itself comes back only in scene 10). (a). Small: the question only needs the finished equation τU_C' + U_C = U0, so it was solvable.
+- D37 09:40 to 11:25: five reviews, one single review question, 30-1 trainer, rest of the 17-1 story: no further gap.

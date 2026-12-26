@@ -49,3 +49,17 @@ Day 17 (13.1.27): 4 h 40 min, 3 exams passed (b55, b56, b57 12/12), stories b55-
 4 h 4 min, "Done for today". Stories b64, b65, b66 finished, exams b64 (15/15) and b65 (12/12) passed, 13 exercises, app counts 149 of 149 right. b66 exam still open. Easy day, nothing really hard; the last 45 minutes were only refreshers of old blocks, all right, long and a bit tiring, wrong options often silly.
 Day 22 (18.1.27): 4 h 5 min (app). Exams b66 12/12, b67 15/15, b68 15/15, all passed; stories b67, b68, b69 finished; 5 exercises, refreshers b34, b56, 7 review rounds. App counts "197 of 197 answers right".
 Felt long but smooth; energy numbers and vote dates pile up. Hard: map with the four KKW (exercise b68, only 2/3), votes 2016/2017/2024 kept apart.
+## Tag 23 (19.1.27)
+4 h 5 min laut App ("140 of 140 answers right"). Blöcke 69, 70, 71 fertig, 3 Prüfungen bestanden (15/15, 12/12, 12/12), Storys 70 und 71, viele Auffrischungen (57, 55, 66, 53, 54, 41, 67, 38, 39, 40).
+Gefühl: ruhig, fast alles sass; am Ende nur noch Wiederholungen, das zog sich nach dem vierten Mal "alter Pfad verblasst". Schwer war wenig; die Daten der Polarnacht musste ich in den Notizen nachlesen.
+Eigener Fehler: bei der letzten Karte von Übung 40 versehentlich Close getippt, Übung begann wieder bei Aufgabe 1 (7 Minuten doppelt).
+- Day 24 (20.1.27): 4 h 5 min. Blocks 72 and 73 complete (2 exams, 15/15 and 12/12), 3 stories (b72, b73, b74), 11 exercises, 163 of 163 right. Last hour only refreshers (9 in a row, 12:25-13:25) while exercise and exam of b74 stay open until tomorrow. Nothing hard; the long row of refreshers felt tiring.
+## Day 25 (21.1.27)
+09:00-13:24, 4 h 10 min studied (app count). Exams b74 (12/12) and b75 (15/15) passed; stories b75 and b76 finished; exercises b74 and b75, several refreshers (b46, b72, b73, b63, b44 ...) and many review questions. App: 174 of 174 right.
+Felt: safe, a bit long in the morning because of the review rounds. b75 and b76 were concrete and easy to follow. Hard: explaining Vollzeitäquivalent, the word was not in my notes; the rest came from the notes.
+- Day 26 (22.1.27), first part 09:14-10:57 (day not finished): 43 review questions all right, exam b76 15/15, story b77 27/27 and last questions 5/5. Many review rounds in a row were tiring, the trade story was easy and clear. Nothing really hard.
+- D26 second part (10:57-12:22, day not finished yet): 85 min. Refreshers b45, b75, b47, b68 all right; exercise b77 3/3, exam b77 15/15 passed; story b78 7/7 with 27/27. Felt smooth; the new word Verelendungswachstum had to be guessed by ruling out, Terms of Trade took the most thinking.
+- Tag 26, Schluss (12:22-12:57): nur Auffrischungen: b74 erklären, b65 schätzen, b01 Jahresamplitude, b03 Text verbessern, b04 Hinweise, b48 sortieren; alles richtig. Ganzer Tag laut App 3 h 41 min, 2 Geschichten, 2 Prüfungen, 12 Übungen, 139/139. Leicht, gegen Ende eintönig; Übung und Prüfung von b78 kamen heute nicht mehr.
+- (Korrektur Tag 26: Jahresamplitude war b02, nicht b01.)
+- Tag 27, erster Teil (09:00-09:23): Übung b78 (3/3), danach 15 Wiederholungsfragen, alle richtig. Prüfung b78 noch offen. Leicht.
+Day 27, second part (09:24-11:28, day not finished): exam b78 passed 12/12 (block complete), 60 review questions in 12 rounds, all right, story b79 28/28 + 5/5 (exercise and exam open). Easy; tiring because the same sums and gaps came back several times. Only the canton question in exam b78 was not in my notes (inferred from Pharma in Basel).

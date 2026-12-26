@@ -86,3 +86,15 @@ Exams passed: B106-1 (19/19), B104-1 (19/19), B104-2 (19/19). Stories B104-1 (53
 Easy day: everything is trees and Pfadregeln. Bayes (backwards) needs the most thought; guessing the rare illness by gut I was 33 % too high.
 Tiring: many identical return questions; the numbers of the Lars game had to be looked for.
 - Day 32 (28.01.27), 5 h 3 min: trainer B104-2, B36-1 complete (exam 18/18), B36-2 complete (exam 20/20, trainer 3/3), explain B104-1 and B106-1, repetition B32-2, 12 review rounds 60/60, B44-1 started (scenes 1–4). Lumen says 214 of 214 right. Kettenregel with Produkt was the hardest; Tangente at the start is easy, because deriving is well practised. A long day with many repeats.
+## Day 33 (29.01.27)
+305 min (5 h 5). Finished B44-1 (tangents) and B45-1 (Stammfunktion), both exams passed (20/20, 19/19), then half the story of B45-2 (6 of 12 scenes). Several reviews, all right; small slips only in two repetition games (tapped too fast).
+Felt easy: integrating rules are the derivative rules backwards. New for me: Newton-Verfahren, Mittelwertsatz, ln|x|. What needs care: signs with negative exponents and with sin/cos.
+Day 34 (30.01.27): 5 h 2 min. B45-2 finished (scenes 7–12, exercise, exam 19/19, trainer), B46-1 complete (story, exercise, exam 18/18, trainer), B46-2 story complete (38/38). 2 exams passed, 0 failed. Repetitions and reviews nearly all right.
+Felt easy, but long and with much repetition; Lumen counts 214 of 214 right. Hard: explaining the Mittelwertsatz in own words (1.5/2). The lineare Substitution was clear, only the minus signs need care.
+- D35 09:50–10:46: 56 min, no new block. Repetition Kosinussatz 3/3, Grundableitungen 2/3 (tapped too fast once), Histogramm 3/3, Lösungsformel 3/3, four reviews 20/20. Easy; a whole hour of only repetition although one exam is waiting, reviews always the same five topics.
+Day 35 (31.01.27), 10:47–11:36: 50 min, no new block, no exam. Four reviews (20/20), explain B45-2 (2/2), repetition B02-2 (3/3), B101-2 (3/3). Easy, nothing hard; a bit monotonous, I am waiting for the B46-2 exam.
+Day 35 (31.01.27): 5 h 3 min, 09:00–14:25. Only repetition and reviews besides the B46-2 exercise (3/3); no new block, no exam. Reviews all right, B34-3 repetition 2/3, explain B104-2 1.5/2.
+Felt safe but long and monotonous: a whole day of old things while the B46-2 exam stayed open. Hard was only the h-Methode.
+- Day 36, 11:14–13:32 (day still open): trainer B46-2 3/3 (block complete), story B51-1 39/39 with last 5/5, reviews 45/45, repetition B69-1 3/3. Felt easy, much of B51-1 was known from B45-2. Hardest: |x−2|+|x+2|=10 and fractions as powers.
+- Correction day 36, 11:14–13:32: reviews were 50/50 (10 rounds of 5), not 45/45 (also in the knowledge heading and gaps line).
+- D36 (end), 13:33–14:17: repetition B17-2 "Hit the curve" (3/3), explain B71-1 (2/2), repetition B17-1 proof (3/3), reviews (15/15). Lumen's day total: 5 h, 178 of 178 right, 1 exam passed, 1 story finished. Felt easy; the same proof three times was dull, the curve tasks were good thinking. 85 of 98 blocks. Tomorrow: workshop B51-1.

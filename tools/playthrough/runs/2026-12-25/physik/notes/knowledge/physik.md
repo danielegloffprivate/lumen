@@ -1597,3 +1597,235 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - Schweredruck acts equally in all directions. ρ = p/(g*h) (6376.5 Pa, 0.5 m: 1300 kg/m3). 0.5 m Quecksilber (13.6 times as dense) = 6.8 m water. 30 MPa: 3058 m deep. Press: m = F2/g (19 620 N: 2000 kg). Pascalsches Prinzip: the pressure is passed on, not the force.
 ### For B80 ("Guess first" 3/3 on D35; exam and trainer still open)
 - Δx = λ*L/d: 650 nm, 0.25 mm, 3 m: 7.8 mm; 450 nm, 0.2 mm, 4 m: 9 mm; 450 nm, 0.1 mm, 4 m: 18 mm. Smaller d: stripes further apart.
+### From rearranging 21-1 and recall (D35 11:57-12:08)
+- Fully immersed body: m g = ρ V g + F, so V = (m g - F)/(ρ g). F = m g - ρ V g, so ρ = (m g - F)/(V g). Take away from outside to inside what stands with the letter: plus with minus, times with divide. A minus before the letter: first add the whole term on both sides (or divide by -Vg).
+- Phase diagram: the line liquid/gas ends at the kritischer Punkt; above it gas and liquid cannot be told apart. Klett-Stoss: total Impuls stays, energy goes to heat. Press 20 times the force: way 20 times smaller, same Arbeit.
+### For B80 (exam 19/19 on D35; trainer still open)
+- 550 nm, d 100 µm, L 2 m: 11 mm; 700 nm same set-up, minimum k = 0: 7 mm. λ = x*d/L: 4 mm, 150 µm, 1 m: 600 nm. (µm = 10^-6 m.) 
+### From recall (D35 12:34-12:51)
+- Only outer forces change the Gesamtimpuls (third skater pushing the pair); friction between their hands or a rope between them are inner forces. No outer forces: system is "abgeschlossen".
+- Manometer shows relative pressure = absolute minus surroundings (8 - 1 = 7 bar). 1 atm = 1013.25 hPa. Total pressure 4 m deep with p0 95 000 Pa: 134 240 Pa. Bucket: lower hole squirts more (Schweredruck also sideways, grows with depth).
+- Press: 8 % lost: times 0.92 (5000: 4600 N). 5 to 400 cm2: 80 times (30 N: 2400 N). 80 to 4000 N: 50 times the area (6: 300 cm2). Water boils at 94 °C: about 1800 m (300 m per degree).
+- ΔT = end minus start: 5 to -15 °C: -20 K (minus = colder). Water 40 °C to steam: warm up (c m ΔT), then vaporise (q_V m); ice at -5 °C to steam: four steps, add up.
+- Coulomb: both charges feel the same force in opposite directions, even 8 and 2 µC. Negative charge: force against the field, F = |q|*E (4 µC, 5000 N/C down: 0.02 N up).
+### For B80 (trainer 3/3 on D36, block complete)
+- λ 6 cm, 10 and 25 cm: 2.5, Minimum. 500 nm, d 100 µm, L 1 m: 3rd max 15 mm. 600 nm, 200 µm, 1 m, min k = 2: 2.5*3 = 7.5 mm.
+### From recall and "Guess first" 17-1 (D35 12:52-13:08)
+- m g h = 1/2 m v^2: mass drops out. h = v^2/(2g): 30 km/h: 3.5 m. v = √(2 g h): 60 m deeper 123.5 km/h, 20 m: 71.3 km/h; only the height difference counts, not mass or steepness (no friction).
+- m = ΔQ/(c ΔT). Water 0.5 kg 60 °C to steam: 83.6 + 1128.5 = 1212.1 kJ. Coulomb 3 and 4 µC, 30 cm: 1.2 N (distance in m). Field of a ball 5 nC at 15 cm: E = k Q/r^2 = 2000 V/m. Coil pulled to double length, same N and I: B half; thicker coil: same B.
+## B81 Alpha, Beta, Gamma: Was fliegt raus, was bleibt übrig? (rm-physik-physik-48-1; story done D36, exam and trainer still open)
+- Mutterkern = the decaying Kern, Tochterkern = what is left. A = protons + neutrons (Massenzahl), Z = protons (Ordnungszahl), N = A - Z (use the NEW numbers). Z alone fixes the element and its place in the Periodensystem. In every decay equation the sums of A (top) and of Z (bottom) are equal on both sides.
+- Alpha: Alphateilchen = Helium-4-Kern (2 p, 2 n, charge +2e). A - 4, Z - 2, N - 2: two places LEFT. Big and doubly charged, so it does not get far: a sheet of paper stops it. Sm-146 (Z 62) -> Nd-142 (60), N 84 -> 82. U-238 (92) -> Th-234 (90, N 144). Ra-226 (88) -> Rn-222 (86), N 136. 144 n, twice Alpha: 140 n.
+- Backwards to the Mutterkern of an Alpha decay: Z + 2, A + 4. Radon Z 86: from 88. Pb-206 (82): from Polonium-210 (84).
+- Beta-minus: in the Kern a Neutron becomes a Proton; an Elektron and an Elektron-Antineutrino fly away (the detector does not show the Antineutrino, but it belongs in the equation). A stays, Z + 1, N - 1: one place RIGHT. C-14 (6) -> N-14 (7). I-131 (53) -> Z 54, N 77.
+- Beta-plus: a Proton becomes a Neutron; a Positron (takes the positive charge along) and an Elektron-Neutrino fly away. A stays, Z - 1, N + 1: one place LEFT. N-13 (7) -> C-13 (6). F-18 (9) -> O-18 (8), N 10.
+- Pairs: Elektron with Antineutrino, Positron with Neutrino.
+- Elektroneneinfang: the Kern catches an electron of its own Hülle, mostly from the innermost Schale (K-Schale). Proton -> Neutron, only an Elektron-Neutrino flies away. A stays, Z - 1, like Beta-plus. An outer electron moves into the gap: charakteristische Röntgenstrahlung. Be-7 (4) -> Li-7; Ar-37 (18) -> Cl-37 (17); K-40 (19) -> Ar-40 (18) (Ca-40 would be Beta-minus).
+- Gamma: an excited (angeregt, marked *) Kern gives off energy as Gammaquant = very energetic Photon. A, Z, N stay, only the energy sinks. Mostly follows directly after Alpha or Beta, because the Tochterkern is often still excited. Co-60 (27) -Beta-minus-> Ni-60* (28) -> two Gammaquanten, in steps -> Ni-60 in the Grundzustand. Cs-137 (55) -Beta-minus-> Ba-137 (56), Gamma changes nothing more.
+- Isomere = long-lived excited states, marked "m" (Ba-137m -> Ba-137): same protons and neutrons, more energy. (Isotope differ in the number of neutrons.)
+- Two branches: Bi-212 (83): Alpha -> Tl-208 (81), Beta-minus -> Po-212 (84). Alpha then Beta or Beta then Alpha: both end at Pb-208 (82), order does not matter. Ac-227 (89): Alpha 87 (Francium), Beta-minus 90 (Thorium). Neighbours: 81 Thallium, 82 Blei, 83 Bismut, 84 Polonium.
+- Zerfallsreihe: the Tochterkern is itself radioactive, goes on until a stable Kern. Method: only Alpha changes A, so number of Alpha = (A start - A end)/4. Then Z after them = Z start - 2*number; what is missing up to the real Z = number of Beta-minus. U-238 -> Pb-206: 8 Alpha. U-235 (92) -> Pb-207 (82): 7 Alpha (Z 78), 4 Beta. Th-232 (90) -> Pb-208 (82): 6 Alpha (78), 4 Beta. Ra-226 (88) -> Pb-214 (82): 3 Alpha, 0 Beta. 2 Alpha + 1 Beta-minus: A - 8, Z - 3. 3 Alpha + 2 Beta-minus: Z - 4.
+### From recall (D36 09:06-10:37)
+- f = -x^2: mirrored at the x-axis, opens downwards, Scheitel stays. Floating: only density counts (12 g, 15 cm3: 0.8 floats). Läufer = the turned part of the motor; Membran in the Lautsprecher.
+- c = Q/(m ΔT): 4775 J, 0.25 kg, 50 K: 382 (Kupfer). Ice c 2.06, about half of water: same heat, about double ΔT. -10 to 40 °C: ΔT 50 K. End temperature = start + ΔT, start = end - ΔT. Water 1.5 kg 10 °C to ice 0 °C: 62.7 + 501 = 563.7 kJ given off. 6771 kJ/2257 = 3 kg steam.
+- Coulomb: distance times 4: a sixteenth. Charge in the middle between two equal ones: force 0, field 0. +2, +1, +4 µC at 0, 0.3, 0.6 m: 0.2 against 0.4 N: 0.2 N left. Arrows: add squares right and up (left, down negative), then Pythagoras. Moving an arrow keeps length and direction.
+- Field of a ball: half distance, 4 times (800: 3200). 3000 right and 4000 up: 5000 N/C. N/C = V/m.
+- Straight Leiter: B ~ 1/r: 3 times the distance, a third (15 µT at 12 cm: 45 at 4 cm). Iron core: B times µ_r (2 mT*300 = 0.6 T) but saturated at about 2 T (all Weiss'sche Bezirke aligned). Elektromagnet = coil with iron core, can be switched.
+### For B81 (exercise "Find the mistake" 3/3 and exam 20/20 on D36; trainer still open)
+- Typical mistake at Alpha: Z - 4. The Alphateilchen has 4 Nukleonen, but only 2 are protons: Z - 2, A - 4. U-238: Z 90, A 234, N 144. Th-232 (90): Z 88, A 228, N 140.
+- From the exam: Th-234 (90) -> Protactinium-234 (91) is Beta-minus. U-238 -> Pb-206: 8 Alpha, 6 Beta-minus (92 - 16 = 76, 6 missing to 82). Alpha then Beta-minus: A - 4, Z - 1. Ni-59 (28) + Elektroneneinfang -> Kobalt-59 + Neutrino. Tc-99m -Gamma-> Tc-99 in the Grundzustand.
+- Bi-212: 64 % Beta-minus (Po-212), 36 % Alpha (Tl-208).
+### From recall (D36 10:56-11:45)
+- Straight Leiter: r = 2*10^-7*I/B: 9 A, 30 µT: 0.06 m = 6 cm. Diamant n = 2.4: light has 1/n = 42 % of the vacuum speed. Water to air 35°: 49.7°. Glass to air 50°: sin b = 1.15 > 1, no refracted ray. Totalreflexion only into the smaller n.
+- Mirror: 64° between the two rays: 32° to the Lot, 58° to the surface. 70° to the surface: 20° to the Lot, 40° between the rays.
+- Kern radius R = 1.21 fm*A^(1/3): A 125: 6.05 fm; A 100: 5.6; A 200: 7.1 (double A is not double R). Ni-62: 62*8.795 = 545.3 MeV to take it apart completely. U-238: 1802/238 = 7.57 MeV per Nukleon, weaker bound than Ni-62.
+- y = a*x^r from a table: x doubled, y 4 times: 2^r = 4, r = 2; x times 3: y 9 times. pV = n R_m T: quantities on different sides are proportional, on the same side inversely proportional (others fixed). p ~ n at fixed V and T.
+### For B81 (trainer 3/3 on D36, block complete)
+- Trainer: Z 32, A 69 Beta-plus: 31, 69. Z 83, A 210 Alpha then Beta-minus: 82, 206. Z 88, A 233 -> Z 86, A 229: (233-229)/4 = 1 Alpha, 88 - 2 = 86, so 0 Beta.
+## B82 Halbwertszeit anwenden (rm-physik-physik-49-1; story open, scenes 1-8 of 14 done on D36)
+- Halbwertszeit T1/2: the time after which half of the Kerne has decayed. Always half of what is still there: curve steep at first, then flatter; not finished after 2. 1 000 000 -> 500 000 -> 250 000.
+- Depends only on the kind of Nuklid (like a fingerprint), not on temperature, pressure, amount. From parts of a second to milliards of years: Kr-81m 13 s, Tc-99m 6 h, I-131 about 8 days, Cs-137 about 30 years, Ra-226 1600 years, U-238 about 4.5 milliard years. Tc-99m is injected in medicine.
+- After n Halbwertszeiten the part (1/2)^n is left, n = t/T1/2. Decayed = 1 - rest: 1/8 left: 7/8 = 87.5 % decayed. 2 400 000 Kerne, n = 3: 300 000 left, 2 100 000 decayed. T 5 h, 25 h: 1/32 left, 96.9 % decayed. Tc-99m after 24 h: 1/16.
+- Two substances: calculate each alone, then compare. A 2 h, B 3 h, after 6 h: 1/8 and 1/4, B has 2 times as many. 1/2 to 1/8 is 4 : 1.
+- Aktivität = decays per second, unit Becquerel: 1 Bq = 1 decay per second, 1 MBq = one million. It halves like the number of Kerne: I-131 800 MBq: 400 after 8 days, 100 after 24 days; 960 MBq after 32 days: 60.
+- Backwards: rest as a power of 1/2. 1/8 = (1/2)^3: 3 Halbwertszeiten; Cs-137: 90 years. Or start/end = power of two: 640 -> 10 Bq: 64 = 2^6, 6 times. 800 -> 25: 32 = 2^5, 5 times. 480 -> 15 Bq with T 5 h: 25 h.
+- From a curve or two values without the start: divide the values, count the halvings, divide the time BETWEEN them by it. 40 mg at 4 h, 10 mg at 12 h: 2 halvings in 8 h, T = 4 h, start (one T back) 80 mg. 60 mg at 3 h, 15 mg at 9 h: T 3 h, start 120 mg. 60 mg at day 3, 7.5 mg at day 15: 2^3 in 12 days, T = 4 days.
+- Zerfallsgesetz N(t) = N0*e^(-lambda t), lambda = Zerfallskonstante = ln 2/T1/2 (ln 2 = 0.693), unit 1/time. Tc-99m 0.1155 per h, I-131 0.0866 per day, Ra-226 4.33*10^-4 per year. Long Halbwertszeit = small lambda.
+- Same curve: N(t) = N0*(1/2)^(t/T1/2), for every time, also not whole n: Tc-99m after 9 h: 0.5^1.5 = 0.354 (35.4 %); after 3 h: 0.5^0.5 = 70.7 % (not 75 %, the curve falls more steeply at the start). T 8 days, 20 days: 0.5^2.5 = 17.7 %.
+### From recall (D36 11:52-13:02)
+- Parabolspiegel: at every place angle in = angle out, only the Lot points differently. Light path is reversible: water 28.9° to air 40°. Glass 1.5 to water 1.33: total from sin a = 1.33/1.5, a = 62.5°.
+- Nucleus A 100 as 1 cm: atom radius about 180 m; as 1 mm: 18 m. Pb-208: N 126, 44 more than protons. Charge of the Kern = Z*e: Z 8: 12.82*10^-19 C.
+- Spannung sigma = F/A: 60 N/1.5 mm2 = 40 N/mm2. epsilon = Dl/l0, sigma = E*epsilon; E only from the material; D and the Dehnung at the same force also depend on the Querschnitt. Hooke only for small Verformungen.
+- p2 = p1 V1 T2/(T1 V2): 2 bar, 5 L, 300 K to 4 L, 360 K: 3 bar. 50 mL at 1.2 bar to 20 mL: 3 bar. Gas needs T in kelvin, p in Pascal, V in m3.
+- Lamp 3 V/0.15 A = 20 Ω, 12 V/0.3 A = 40 Ω: not ohmsch.
+- 1000 kg, 0 to 108 km/h in 6 s: 5 m/s2, 5000 N. Turntable F_r = m omega^2 r: the outer coin slips first; Reibung is the Radialkraft. v = root(a_r r): 12 and 3 m: 6 m/s.
+- Under water carry F = (rho_K - rho_Fl)*V*g: 5 l, 3.5 kg/l: 2.5*5*9.81 = 122.6 N. V = F_A/(rho g): 29.43 N: 3 dm3.
+### B82, scenes 9-14 (D37; story done 45/45, exercise 3/3; exam and trainer still open)
+- Time in the exponent: take ln on both sides, ln(a^x) = x*ln a. Rest 20 % of Tc-99m (6 h): 0.2 = (1/2)^(t/6 h), ln 0.2 = t/6 h * ln(1/2), t = T1/2 * ln(rest)/ln(0.5) = 6*(-1.609)/(-0.693) = 13.9 h. The rest is on top (not swapped); divide the ln, don't subtract them.
+- Same formula: t = T1/2 * ln(N0/N)/ln 2. Tc-99m 30 %: 6*ln 3.33/ln 2 = 6*1.74 = 10.4 h. Cs-137 (30 y) 15 %: 82.1 y; 70 %: 15.44 y. I-131 (8 d) 60 %: 5.9 days.
+- With e: ln(e^x) = x. First N/N0 = e^(-lambda t), then ln: t = -ln(N/N0)/lambda. lambda 0.25 per h, 30 % left: 4.82 h. One third left: t = ln 3/lambda.
+- log2 x = "2 to the power of what?" = ln x/ln 2. log2 5 = 2.32; log2 10 between 3 and 4 (3.32); log2 20 = 4.32.
+- Derivation T1/2 = ln 2/lambda: N0/2 = N0 e^(-lambda T); divide by N0 (cancels, so T does not depend on the amount): 1/2 = e^(-lambda T); ln: ln(1/2) = -lambda T; ln(1/2) = -ln 2; divide by -lambda. Not 1/(2 lambda), not lambda*ln 2. lambda 0.35 per h: 1.98 h.
+- Estimate first: more than 50 % left = less than one Halbwertszeit; 40 % = between 1 and 2; 10 % = between 3 (12.5 %) and 4 (6.25 %).
+- Lagerung, Faustregel: activity stays significant (bedeutsam) for about 10 Halbwertszeiten. Then 1/1024 (2^10) is left, about a thousandth, not zero. Tc-99m 60 h, Cs-137 300 y, Ra-226 16 000 y. 512 MBq after 10: 0.5 MBq = 500 kBq.
+### From recall (D37 09:13-09:36)
+- Parallel wires 20 A, 15 A, 3 cm: F/l = 2*10^-7*I1*I2/r = 2 mN/m (r in m). Windrad = Generator: mechanische Arbeit becomes elektrische Energie (reverse of the Motor).
+- Spring 10 to 25 cm and back to exactly 10 cm: stayed elastic; how far it was stretched says nothing alone. D 150 N/m, 6 cm: 9 N.
+- Stopping F = m*Dv/Dt: 80 kg, 10 m/s, 0.2 s: 4000 N; double time = half the force. 4 times the speed at the bottom: 16 times the height (1.5 to 24 m).
+- Key 1.7 N in air, 1.5 N in water: rho = 1000*1.7/0.2 = 8500 kg/m3. Boat 2.06 m3 in Süsswasser, sea 1030 kg/m3: 2 m3 (same mass 2060 kg).
+### From recall (D37 10:05-11:05)
+- Speed before: v0 = v - F*t/m: 150 kg, 90 N, 5 s, then 10 m/s: 7 m/s. F_r = m*4pi^2*r/T^2: 300 kg, 20 m, 60 s: 65.8 N. Ball clockwise, string breaks at the right: flies straight down (tangent).
+- Kräfte only in an accelerated Bezugssystem = Trägheitskräfte (no other body exerts them, no Gegenkraft). Zentralkraft = always to the same centre, cannot change the Drehimpuls (Flächensatz).
+- Spring: 1/2 D s^2, s double = energy times 4. Cart 0.2 kg to 3 m/s with s 5 cm: D = m v^2/s^2 = 720 N/m. Crash at 54 km/h = fall from h = v^2/(2g) = 11.5 m. Brick 2 kg fell 4 m: 78.48 J.
+- Stone 3000 kg/m3, 24 N in air: three times as dense as water, F_A = 24/3 = 8 N, shows 16 N. Anchor 40 kg, 0.005 m3: 343.35 N. Hollow and solid ball of the same outer size: same Auftrieb.
+- Swimming: m = rho_Fl*V_ein (0.25 m3 at 1040: 260 kg); rho_K = rho_Fl*V_ein/V (95 % in alcohol 800: 760 kg/m3). Ponton 600 kg, 3 m2: 0.6 m3, 20 cm deep. River to sea: Auftriebskraft stays, volume under water gets smaller. Leak: water replaces air, mittlere Dichte rises, ship sinks.
+- T ~ r^(3/2): 4 times r = 8 times T; 25 times = 125. In Kepler 3 r counts from the Earth's centre: 6378 + 600 = 6978 km.
+### For B82 (exam 19/19 on D37; trainer still open)
+- Exam: 8*10^6 Kerne, T 2 min, 8 min: 5*10^5. A 1 h, B 2 h, after 4 h: 1/16 to 1/4 = 1 : 4. T 20 h: lambda = 0.0347 per h. Big lambda = short Halbwertszeit. 640 to 40 MBq I-131: 32 days. Ra-226 1 g: 3.7*10^10 Bq, after 3200 y: 9.25*10^9. I-131 Faustregel: 80 days. 1/32 left with T 25 y: 125 y.
+### For B82 (trainer 3/3 on D37, block complete)
+- Trainer: T 4 h, 16 h: 1/16. T 22 h: lambda = ln 2/22 = 0.0315 per h. T 23 h, 5 % left: t = 23*ln 20/ln 2 = 99.4 h. From the story recall: lambda 0.25 per h, 30 % left: t = -ln 0.3/lambda = 4.82 h.
+### From recall (D37 11:11-12:25)
+- Floss 200 kg + 4 persons of 75 kg: 0.5 m3 in water. Block 90 % under in water has 900 kg/m3: sinks in oil 850 (Bruch would be over 1).
+- Satellite T 6 h: r 16 763 km. r 10 000 km: T 165.9 min. Height 629 km: r 7000 km, one round 2 pi r = 43 982 km. 16 times r = 64 times T (1.5 h to 96 h); 1/16 r: 1/64 T (32 h to 0.5 h). a 0.25 AE: 0.125 years; T 512 years: 64 AE. a three times: T 5.2 times, so the planet is slower on average (way only 3 times).
+- M = 4 pi^2 r^3/(G T^2): half T on the same orbit = 4 times the mass. Star with 4 times the Sun's mass, a 1 AE: T 0.5 years. T^2 = a^3 only round the Sun with years and AE.
+- E = U/d: 90 V, 4.5 mm: 20 kV/m. d = U/E: 600 V, 12 kV/m: 5 cm. 300 V, 6 cm, 5 µC: F = q*U/d = 25 mN. Charge +2e through 400 V: 800 eV. Proton with 1200 eV: went through 1200 V. 4.806*10^-17 J = 300 eV (divide by 1.602*10^-19). Electron from rest, 200 V: v = sqrt(2eU/m) = 8.4*10^6 m/s. eV is a unit of energy.
+- 1500 W, 40 min: 1 kWh; 0.5 kWh = 1.8 MJ. Mixing 2 kg 15 °C + 3 kg 65 °C: 45 °C (weighted by mass). Heat lost into the table: Q_ab = Q_auf of the water no longer holds, total energy with the table does.
+## B83 Abschirmung von Alpha-, Beta- und Gammastrahlung (rm-physik-physik-49-2; story done D37, 32/32 and last questions 5/5; exam, trainer open)
+- Reichweite = distance after which all geladene Teilchen are stopped in a material. Fixed for charged particles; depends on Teilchen, Energie, Material. Layer thicker than the Reichweite: nothing comes through. Gamma has NO feste Reichweite.
+- Alpha = doppelt positive Heliumkerne. Luft: only a few cm; solids: mostly under 0.1 mm. A sheet of Papier is enough. Pure Alphastrahler 30 cm away in air: detector shows no Alpha (the air shields).
+- Geiger's Faustformel, Alpha in Luft: R = 3.1*E0^(3/2), R in mm, E0 in MeV. E^(3/2): "hoch 1.5", or square root first, then hoch 3. 4 MeV: 24.8 mm; 5 MeV: 34.7 mm; 9 MeV: 83.7 mm. 4 times the energy: 4^(3/2) = 8 times as far (R grows more strongly than E).
+- Alpha and the body: from outside harmless (oberste Hautschicht stops it). Eingeatmet/verschluckt very dangerous: in Gewebe only about 0.05 mm, all the energy given off there on the shortest way, hits few cells. So Atemmaske against Alphastaub, no Bleischürze.
+- Gamma goes mostly through the body: used for examinations, measured from outside (a doctor gives a substance, it must send out Gammastrahlung).
+- Beta = schnelle Elektronen (or Positronen), much lighter than Alpha; Luft up to a few metres; Aluminiumblech or Kunststoff stops it.
+- Bremsstrahlung: made when fast electrons are braked in a material, like in the Röntgenröhre; durchdringend. Grows with the Kernladungszahl Z of the absorber. So for Beta light material (small Z): Aluminium, Kunststoff (C Z 6, H Z 1), not Blei (82), Gold (79), Kupfer (29).
+- Gamma = elektromagnetische Welle, goes through paper and thin aluminium almost freely, thick Blei only weakens it. Exponentially weaker, never quite zero. Mostly shielded with Blei.
+- Halbwertsdicke = thickness that halves the Gammastrahlung (Intensität). 2 MeV in Blei: about 1.3 cm. Share = (1/2)^(d/Halbwertsdicke): 2.6 cm 1/4; 3.9 cm 1/8; 1 cm 58.7 %. Halbwertsdicke 4 cm, 20 cm: 1/32 = 3.13 %.
+- Thickness for a power of two: count n, d = n*Halbwertsdicke. 1/16: 4*1.3 = 5.2 cm. 1/128 at 1.1 cm: 7.7 cm. Back: 800 to 100 per s behind 3.6 cm = 3 Halbwertsdicken, so 1.2 cm.
+- Other shares: d = Halbwertsdicke*ln(share)/ln 0.5 (from ln(a^x) = x*ln a). 5 % at 1.3 cm: 5.6 cm (4.3 Halbwertsdicken; check: after 4 6.25 %, after 5 3.1 %). 10 %: 3.3 Halbwertsdicken. 2 % at 1.3: 7.34 cm. 30 % at 5 cm Beton: 8.7 cm (between one and two).
+- Neutronen: schnelle are braked by wasserstoffreiche Stoffe (Wasser, Paraffin, Polyethylen). Langsame (thermische) are caught by Bor or Cadmium; 1 mm Cadmium lowers the flux of thermal ones to about 10^-5. Good against fast ones: Wasser or Polyethylen mit Bor. Cadmium alone does not work: it catches mainly slow ones, so brake first.
+- Abklingbecken in the Kernkraftwerk: used Brennstäbe go on radiating and get warm. The water shields and carries the heat away; it does not speed up the Zerfall.
+- Overview: Papier for Alpha, Aluminium for Beta, Blei for Gamma, Wasser and Bor for Neutronen.
+### From recall and "Find the mistake" 22-1 (D37 12:43-13:10)
+- Orbit: r = R + h always from the centre of the Earth, u = 2 pi r. h = 1800 km, R = 6400 km: u = 2 pi*8200 km. Not r = h.
+- Aphel = furthest (slowest), Perihel = nearest. Geostationär: the Sterntag counts, it is one full turn of the Earth relative to the stars.
+- W = q*U = q*E*s: 5 µC, 4000 V/m, 2.5 cm: 100 V, 0.5 mJ. U = W/q: 6*10^-4 J at 3 µC: 200 V. Toaster 230 V, 4 A, 3 min: W = U I t = 165 600 J (t in s). Blitz 20 C at 9*10^7 V: 1.8*10^9 J = 500 kWh; 5 C, 6*10^8 J: 120 Millionen Volt.
+- 4 kg 10 °C + m kg 70 °C gives 30 °C: 4*20 = m*40, m = 2 kg. 3 kg water steam from 100 °C: 6771 kJ. The energy to evaporate 1 kg (2257 kJ) melts 6.8 kg ice. Copper 1.5 kg, 200 K: 114.6 kJ.
+- Mixing two amounts of water: c is not needed, it cancels. Ice into water: ϑ_M = (m_W c ϑ_W - m_E q_S)/((m_E + m_W) c); with liquid water of 0 °C only the part m_E q_S on top falls away.
+### For B83 ("Guess first" 3/3 and exam 20/20 on D38; trainer still open)
+- Rule of thumb: 7 Halbwertsdicken let about 1 % through, 10 about one thousandth; never quite zero. 0.1 %: 1.2 cm Blei: 12.0 cm; 1.3 cm: 13.0 cm. 10 % at 7 cm Beton: 23.3 cm. Sum: d = Halbwertsdicke*ln(share)/ln 0.5.
+- Exam: 1/16 at 5 cm: 20 cm. 10 cm at 2.5 cm: 0.0625; 10 cm at 5 cm: 0.25; 6.5 cm at 1.3 cm: 1/32; 1/8 needs 3d. Behind 3 mm Aluminium of a mixed source: mostly Gamma.
+### From recall (D38 09:07-09:14)
+- Auftrieb from pressures: F_A = (p2 - p1)*A: 3000 Pa*0.04 m2 = 120 N. Q = W/U: 45 J/9 V = 5 C.
+- Kepler 3: 9 times as far: sqrt(9^3) = 27 times as long (3 years: 81). ISS: r = 6371 + 400 = 6771 km, v = sqrt(GM/r) = 7.67 km/s. r = 8000 km, 7059 m/s: T = 119 min.
+### For B83 (trainer 3/3 on D38, block complete)
+- Trainer: 1 cm at 0.5 cm Halbwertsdicke: 0.25; Alpha 5 MeV: 34.7 mm; 1/32 at 4 cm: 5*4 = 20 cm.
+### From recall (D38 09:39-09:59)
+- Aluminium 0.8 kg, c 0.9 kJ/(kg K), 80 °C gives off 43.2 kJ: 60 K, 20 °C. 3 kg water 20 to 0 °C melts 250.8/334 = 0.75 kg ice. 120 l of 60 °C to 40 °C with 10 °C water: 80 l. 90 l of 15 °C to 35 °C with 65 °C: 60 l. q_S = Q/m = 4200/40 = 105 J/g.
+- 200 g ice in 100 g water 50 °C: 20 900 J < 66 800 J, so ice remains, 0 °C. 300 g of 20 °C melts 75.1 g.
+- 6 V, 0.15 A: 40 Ohm, at 20 V 0.5 A. P = I^2 R: double current, 4 times the power. Three parallel: 1/R = 1/R1 + 1/R2 + 1/R3. Kabel 20 m = 40 m wire (there and back); only 20 m gives half the right R.
+## B84 Wärmekraftmaschine, Volumenarbeit und Wirkungsgrad (rm-physik-physik-28-3; story done 49/49 on D38; exercise, exam, trainer open)
+- Volumenarbeit: a gas expands against a pressure and pushes something away. At constant pressure W = p*ΔV, ΔV = V2 - V1. Volume the same (firm bottle): W = 0. First convert: 1 kPa = 1000 Pa, 1 bar = 100 000 Pa, 1 L = 0.001 m3, 1 cm3 = 10^-6 m3. Shortcut: 1 kPa * 1 L = 1 J.
+- Unit: Pa*m3 = N/m2*m3 = N*m = J. Pressure times AREA gives a force (N); times the way of the piston gives J.
+- Piston: ΔV = A*s. 20 cm2, 10 cm = 200 cm3 = 0.0002 m3, at 250 kPa 50 J. Half the area, double way: same work. 40 cm2, 15 cm, 2 bar: 120 J.
+- Examples: 200 kPa, 2 L: 400 J; 150 kPa, 4 L: 600 J; 250 kPa, 6 L: 1500 J; 2 bar, 3 to 7 L: 800 J. Backwards ΔV = W/p: 900 J at 300 kPa: 3 L.
+- p-V-Diagramm: p up, V to the right. Work = area under the curve; constant p: rectangle p high, ΔV wide. Vertical line: ΔV = 0, no work. Line twice as high, same width: double work.
+- Falling pressure: W = p*ΔV only where p is constant. Cut the area into rectangle + triangle (width*height/2). 400 kPa 1-3 L, then evenly to 200 kPa at 5 L: 800 + 400 + 200 = 1400 J. 300 kPa to 0 over 4 L: 600 J. 500 to 100 kPa over 3 L: 300 + 600 = 900 J. 200 kPa 1-4 L, then to 0 at 6 L: 800 J.
+- Compressing (Schwungrad pushes the piston back): ΔV negative (5 to 2 L: -3 L), work is done ON the gas, the gas gets energy. Kreisprozess = at the end the gas is in the Anfangszustand again; only so a machine runs all the time.
+- Wärmekraftmaschine: heat flows from hot to cold; takes Q_zu from the heisses Reservoir, gives the rest Q_ab to the kaltes Reservoir, branches off work W_N (Nutzarbeit) in between. Car engine too: burning gives the heat, hot gas pushes the piston. W_N = Q_zu - Q_ab; Q_zu = W_N + Q_ab. 5000 - 4000 = 1000 J; 3000 - 2400 = 600 J; 450 + 2050 = 2500 J.
+- Wirkungsgrad η = W_N/Q_zu (Nutzen / Aufwand), always below 1. 1000/5000 = 20 %; 760/2000 = 0.38. 4000 in, 2800 out: 1200/4000 = 0.3 (not 2800/4000, that is the share of the Abwärme). Best values: Kolbendampfmaschine seldom over 20 %, Ottomotor about 38 %, Dieselmotor about 45 %; in daily use clearly lower.
+- Using η: W_N = η*Q_zu; Q_zu = W_N/η. 40 % of 2500: 1000 J, 1500 J waste. 600 J at 0.3: 2000 J. 300 J at 20 %: 1500 J. 35 % of 4000: waste 2600 J. 25 %, 900 J: Q_zu 3600, waste 2700 J. More work is not a better η: 900 of 6000 = 15 %, 400 of 2000 = 20 %.
+- Whole Umlauf in the diagram: W_N = work out - work back = the area enclosed by the closed line. 500 kPa 1 to 4 L (1500 J), pressure falls at fixed volume to 100 kPa, back 300 J: 1200 J; with 6000 J heat η = 20 %. 400 kPa / 150 kPa, 3 L: 750 J. Rectangle 200-600 kPa, 1-3 L: 800 J, of 4000 J: 0.2. 900 out, 300 back, 3000 heat: 20 %.
+- Abwärme cannot be left out: the gas must return to its Anfangszustand, so in every Umlauf heat must go to the cold side; oil or stronger heating does not help. Kessel and surroundings both 300 °C: no heat flow, no work.
+- Upper limit Carnot-Wirkungsgrad: η_C = 1 - T_k/T_h, both in KELVIN (°C + 273). 127 °C / 27 °C: 400 K, 300 K: 25 % (with Celsius wrong 79 %). 500/300 K: 40 %. 367/47 °C: 640/320 K: 0.5. 600/450 K, 2000 J: at most 500 J.
+- Power: 1 kJ per second = 1 kW. 800 kJ/s, 75 % lost: 200 kW. 1200 kJ/s in, 300 kW out: 25 % use, 75 % lost.
+- Announced: in the erster Hauptsatz the work given off by the gas will count negative.
+### From recall (D38 10:04-12:27)
+- The cold cup takes up heat too, so a mixture is a bit colder than calculated. Ice in warm water: check first if the heat is enough to melt all the ice; with ice left always 0 °C. Richmannsche Regel (simple form) not with melting ice; different masses and substances are allowed.
+- 1 g ice 0 °C to water 50 °C: 334 + 209 = 543 J. 167 040 J: 400 g ice to 20 °C (417.6 J/g). Iron 100 g (c 0.45) heats 200 g water 15 to 25 °C: 8360 J/45 = 185.8 K, was 210.8 °C. 100 g ice in 500 g 60 °C: 36.7 °C. c of ice 2.06 < water 4.18 J/(g K).
+- Parallel 24 and 8 Ohm: 6. x and 3x: 3/4*x. 3 Ohm in series with (4 parallel 12) at 18 V: 6 Ohm, 3 A, 9 V at the group, 0.75 A through 12. 6 and 14 Ohm in series at 40 V: 2 A, 56 W. Series 5 and 20 Ohm: 4 times R, 4 times P (10 W, 40 W). Series voltages add up to the source: 24 - 6 - 10.5 = 7.5 V.
+- U to the right, I up: 3 times as steep = a third of R. Lamp: hotter wire, bigger R, so current grows less than the voltage. Strompfeil: outside the battery from plus to minus; battery turned round, arrow turned round. Ohm = Volt per Ampere. Amperemeter directly on the battery: Kurzschluss.
+- Wire: ρ = R*A/l, l = R*A/ρ, A = ρ*l/R. Half R needs double A. Half diameter: 4 times R. 3 times l, 2 times A: 1.5 R. 2.65*10^-8 Ohm m = 0.0265 Ohm mm2/m (Aluminium). Lamp 80 m away: l = 160 m, 5 mm2 Al: 0.85 Ohm. Konstantan 0.5: 20 Ohm at 0.5 mm2: 20 m. Gold 0.02214, Silber 0.01587, Kupfer 0.01721.
+- F = I*l*B: 3 A, 8 cm, 0.5 T: 0.12 N; wider magnet: only l grows. No current: no force. Homopolarmotor: field turned round, turns the other way. Snellius: 60° to 35°: n = 1.51; v2 = v1 sinβ/sinα: 45° to 25°: 1.79*10^8 m/s. λ 4 cm, 10 and 20 cm away: 2.5 λ, minimum. The sources are the Brennpunkte of the Hyperbeln.
+### From recall and "Guess first" 21-2 (D38 12:37-13:05)
+- Force on the wire: multiply the factors (current *4, length /2: *2). 5 A, 6 cm in the field, 0.2 T: 60 mN. 2 A, 0.5 m, 0.6 T, 45°: 0.42 N. Half the maximum force at 30°.
+- Trough on trough = konstruktiv. Two light waves polarised perpendicular to each other: brightness without stripes. Middle line between two sources in step: maximum everywhere. Interferometer 800 nm, one way 1200 nm longer: 1.5 λ, dark. Doppelspalt: Δs = d*x/L (0.25 mm, 6 mm, 2 m: 750 nm); λ = x*d/L (0.2 mm, 7 mm, 2 m: 700 nm).
+- Total reflection limit: β = 90°, sin β = 1. Without the Kernkraft only the simple hydrogen nucleus (one proton) would exist. Spring: 2 kg at D = 300 N/m: 6.54 cm.
+- Floating: part above the water = 1 - rho_K/rho_Fl: ice in the sea 10.7 %, fir 470: 53 %.
+### For B84 (exercise "Area fields" 3/3 on D39; exam and trainer still open)
+- 500 kPa from 2 to 4 L, then evenly to 200 kPa at 7 L: 1000 + 600 + 450 = 2050 J. Rectangle 300/200 kPa, 2 to 4 L: encloses 200 J, field below (400 J) goes back into the gas; 1000 J heat: 20 %. 600/200 kPa, 2 to 3 L: 400 J, 40 %.
+### From "Explain" 49-1 and recall (D39 09:07-09:18)
+- Curie (Ci) = old unit: 1 Ci = 3.7*10^10 Zerfälle per second.
+- 1002 kJ free at freezing: 3 kg water. 0.5 kg water 20 °C all to steam: 167.2 + 1128.5 = 1295.7 kJ. Stronger stove: boils faster, stays at 100 °C.
+### From the derivation 23-1 and recall (D39 09:19-09:39)
+- Kepler 3, order: 1. Gravitation is the Radialkraft m*omega^2*r = GMm/r^2; 2. omega = 2 pi/T; 3. put omega in, divide by m: 4 pi^2 r/T^2 = GM/r^2; 4. times T^2 and r^2: 4 pi^2 r^3 = GM T^2; 5. T^2/r^3 = 4 pi^2/(GM). Mistakes: 2 pi not squared; omega = T/(2 pi); T^3/r^2.
+- 1 T = 1 N/(A m) = 1 V s/m^2; 1 V s = 1 N m/A. I = F/(l B): 30 mN, 20 cm, 50 mT: 3 A. Phase 0°: amplitude 2a (1.5 mm: 3 mm). Colour of a T-shirt = Farbstoffe, not interference. Ra-226 (Z 88) alpha: A 222, Z 86, 136 neutrons.
+### From the returns and recall (D39 09:51-10:45: 23-2, 10-1, 36-1, 11-1, 49-2)
+- Kepler 3 with a ratio: (T2/T1)^2 = (r2/r1)^3, then ROOT (not halve), then times T1. 9 times as far, 9 years: sqrt(729) = 27, 243 years; 16 times, 5 years: 64, 320 years. Orbit length u = 2 pi (R + h).
+- |v| = sqrt(x^2 + y^2), the squares, not x + y: (6;8) 10, (8;15) 17.
+- W = q U in kWh: divide J by 3.6*10^6. Blitz 5 C, 100 Mio. V: 139 kWh; 20 C, 200 Mio. V: 1111 kWh. Household 10 to 15 kWh per day. Handyakku 4250 mAh, 3.8 V: 16.15 Wh, at 0.30 Fr./kWh 0.48 Rp.; a year under 3 Franken.
+- F = D(x - x0): x = F/D + x0; x0 = x - F/D. E = 1/2 D s^2: s = sqrt(2E/D). Undo from outside to inside.
+- Spring energy grows with the square: 4 times x = 16 times W. Only the Verlängerung is proportional to F, not the whole length (12 cm; 5 N: 14; 10 N: 16 cm). D 500 N/m, 4 cm: 0.4 J. Dehnung epsilon = Delta l/l0: 5 mm of 2.5 m = 0.2 %; 0.4 % of 5 m = 20 mm.
+- Half-lives need not be whole: 20 days at 8 days: 0.5^2.5 = 17.7 %.
+- Protons 10 fm apart: only Coulomb-Kraft (Kernkraft about 1 fm). 1 Bq = one Zerfall per second.
+- Abschirmung = Materie between Strahlenquelle and Person that weakens or stops the radiation. Gammastrahlung = energiereiche elektromagnetische Strahlung; durchdringt alle Stoffe.
+### From the returns and recall (D39 10:46-11:40: 35-1, 10-2, 12-1, 11-2)
+- Homogenes Feld: m a = q U/d. Solve: times d first. U = m a d/q; d = q U/(m a); from F = q U/d: q = F d/U.
+- Reibung: F = mu(m1 + m2) g: m2 = F/(mu g) - m1. m a = F - mu m g: mu = (F - m a)/(m g) (minus F, then divide by -m g). 16 kg, mu 0.1: F_N 156.96 N, F_R 15.696 N.
+- Mean force at the Aufprall: 45 kg, 54 km/h, 0.2 s: 3375 N; 55 kg, 72 km/h, 0.1 s: 11 000 N. Car 1200 kg, 0 to 80 km/h in 7 s: 3810 N.
+- Isomere: the "m" (Ba-137m) = long-lived excited state, same protons and neutrons, more energy. U-235 to Pb-207: 28/4 = 7 Alpha-Zerfälle.
+- Force x4 and mass x8: a halves. Braking has a minus: -10 000 N/20 000 kg = -0.5 m/s2; acceleration against the driving direction = slower.
+- 15 turns in 6 s: 2.5 per s, omega 15.7 per s. Side walls of a box: forces cancel, no part in the Auftrieb. Iceberg in the sea (920/1030): 89.3 % under water. Balken pushed fully under: Auftrieb grows (more volume).
+### From the returns and recall (D39 11:41-12:34: 27-1, 48-1, 12-2, 10-3)
+- Delta U: work the gas gives away counts negative: takes in 90 J, does 10 J work: Delta U = 90 - 10 = 80 J. Negative start temperature: the difference gets BIGGER: -10 to 25 °C: 25 + 10 = 35 K; 4 kg Kupfer (0.4 kJ/(kg K)): 56 kJ; 2 kg Aluminium (0.9), -15 to 20 °C: 63 kJ.
+- Zerfallspfeil (->) read "wird zu": left the Kern before the Zerfall, right what is there after it. C-14 (6) -> N-14 (7) + e- + Antineutrino.
+- Hangabtriebskraft m g sin a: 80 kg, 25°: 332 N; 70 kg, 5°: 60 N; 20 kg, 10°: 34 N. At 30° exactly half the weight, after that the part grows more slowly.
+- Components are the Katheten, the Betrag is the Hypotenuse: v = 5, v_x = -3: v_y = 4, angle with the Waagrechte 53°; v_x = -4: v_y = -3 (downwards), 37°. On a grid, ramp 1 down per 3 across, F_G 100 N: F_H 31.62 N.
+- Constant Tempo at the Fallschirm: Luftwiderstand = Gewichtskraft. Schleuder: the wall of the Trommel pushes inwards. Karussell: reactio to the seat's push = my push on the seat outwards; the Zentrifugalkraft has no such partner. Half T, same r: Radialkraft x4.
+- v = sqrt(2 g h): 8 m: 12.53 m/s; 4 times the height = twice the Tempo. Spring shoots up: 1/2 D s^2 = m g h: 400 N/m, 6 cm, 30 g: 0.72 J, 2.45 m. v = sqrt(2E/m): 90 J, 5 kg: 6 m/s.
+- Auftrieb: twice as high box (same Grundfläche), twice the Auftrieb; 5 dm3: 49.05 N; water rises by 25 ml: 0.245 N; Salzwasser factor 1.03. Swimming: 700 kg/m3: 30 % stick out (12 dm3: 3.6). Surfbrett 0.15 m3, 12 kg: carries 138 kg at most. Boat: mittlere Dichte = mass/whole volume with the air (1500/5 = 300). Ship: deeper in Süsswasser than in Salzwasser.
+- Satellite: always in freien Fall. Three times the distance from the Erdmittelpunkt: F/9. Two ships 10^7 kg, 100 m: 0.67 N.
+### From the returns and recall (D39 12:35-13:20: 16-1, 24-1, 24-2, 46-1)
+- From a curve point: m = 2E/v^2 (80 J at 4 m/s: 10 kg); D = 2E/s^2, s in METRES (0.18 J at 6 cm: 100 N/m; 0.72 J: 400 N/m). Twice the Tempo: 4 times the Bewegungsenergie.
+- Gas at the same pressure: V2 = V1*T2/T1 in KELVIN: 8 L, -23 to 27 °C: 8*300/250 = 9.6 L. 8 kg Aluminium, -20 to 30 °C: 50 K, 360 kJ; 4 kg Kupfer, -15 to 25 °C: 64 kJ. 0.5 kg water 15 to 95 °C: 167.2 kJ.
+- Thermometer: Gasthermometer = historically the first; Flüssigkeitsthermometer: liquid expands and rises in a Kapillare; Widerstandsthermometer: Metallwiderstand depends on temperature; Galilei-Thermometer: Glaskugeln in a liquid whose density changes. Gefühlte Temperatur: subjective (Feuchte, Wind, Sonne, Kleidung, Aktivität).
+- "The block says": Gangunterschied = the way one wave travels more than the other; Kohärenz = feste Phasenbeziehung, needed for a stable Interferenzmuster.
+- Satellite: r = GM/v^2, h = r - R: 5000 m/s: 15 944 km - 6371 = 9573 km. Faster = nearer. 200 kg and 800 kg on the same orbit: 4 times the force, same Tempo. Both masses and the distance doubled: same force.
+- M = 4 pi^2 r^3/(G T^2) = mass of the Zentralkörper; same r: M ~ 1/T^2 (a third of T: 9 times M). Foci together = nearly a circle, Sun nearly in the middle. Perihel to Aphel: slower (like the Eisläufer with arms out). Deviation smaller than the Messfehler: model not refuted, but not proved.
+- U = E*d: 25 kV/m, 4 mm: 100 V; 40 V on 2 mm: 140 V on 7 mm. F = q*E: 6 µC, 2.5 kV/m: 15 mN. 230 V = 230 J per Coulomb.
+- Kälte does not flow; Wärme flows from the Sirup into the ice. Cube with 25 % under water: 250 kg/m3.
+### For B84 (exam 19/19 on D40; trainer still open)
+- 50 cm2, 4 cm, 300 kPa: 60 J; 60 cm2, 20 cm, 1000 kPa: 1200 J; 1 bar, 2 to 5 L: 300 J. η 25 %, 500 J work: 2000 J heat; η 45 %, 4000 J: waste 2200 J; η 20 %, 50 kJ: waste 40 kJ. η = 100 % impossible: no heat would go to the cold reservoir.
+### From the returns and recall (D40 09:27-10:17: 15-1, 38-1, 26-1, 39-1)
+- Spannarbeit W = D*x^2/2 (force grows, area of the triangle, so the half): 200 N/m, 0.4 m: 16 J. E_kin = 1/2*m*v^2: 12 kg, 12 m/s: 864 J; 6 m/s: 216 J (half the Tempo, a quarter).
+- Socket 230 V through the body, I = U/R: 5 kOhm: 46 mA; 2 kOhm: 115 mA; 10 kOhm: 23 mA. From about 50 mA lebensgefährlich. Wet skin has a much smaller Widerstand, so Strom in the bathroom is so dangerous.
+- Längenausdehnung per metre and degree: Kupfer 0.017 mm, Aluminium 0.024 mm. 800 m Kupfer, 50 K: 68 cm (40 K: 54.4 cm); 40 m Aluminium, 50 K: 4.8 cm. Over hundreds of metres Dehnfugen are needed.
+- R = rho*l/A: l = R*A/rho (times A, divided by rho). R = rho*l/(pi*r^2): r = sqrt(rho*l/(pi*R)) (times r^2, divided by R, Wurzel). Take off from outside to inside.
+- Curie (Ci) = alte Einheit: 1 Ci = 3.7*10^10 Zerfälle pro Sekunde (Bq: 1 per second). Zerfallskonstante lambda = ln2/T_1/2; (1/2)^(t/T) = e^(-lambda*t), also between whole Halbwertszeiten.
+- Kepler: T 343 Jahre: a = cube root of 343^2 = 49 AE. 1000 times the T: 100 times r. T2^2/T1^2 = 64: T2 = 8*T1 (Wurzel, not half). Navigationssatellit 12 h: r = cube root(GM*T^2/(4 pi^2)) = 26.6 Tausend km.
+- q = F/E: 0.03 N at 15 kV/m: 2 µC. Funke in air at about 3 MV/m: d = U/E, 12 kV: 4 mm. Negative Ladung is pushed against the Feldrichtung.
+- c = Q/(m*dT): 54 kJ, 2 kg, 30 K: 0.9 kJ/(kg*K), Aluminium. Same Ladung, 9 V instead of 1.5 V: 6 times the energy. F and m both doubled: a stays the same. Rampe steeper: Gewichtskraft unchanged, only the components change.
+
+### For B84 (trainer 3/3 on D40, block complete)
+- 300 kPa * 7 L = 2100 J (kPa times litre = joule). η 40 %, 3000 J in: W 1200 J, waste 1800 J. Kolben 30 cm2, 1000 kPa, 5 cm: 150 J.
+
+## B85 Erster Hauptsatz: Energie geht nie verloren (rm-physik-physik-28-1; story done D40, 32/32; exam open)
+- Energieerhaltungssatz: energy is never created or destroyed, only umgewandelt. For Wärmevorgänge it is called erster Hauptsatz: Delta U = Q + W, valid for a geschlossenes, resting system. U = innere Energie = energy stored in the gas.
+- Closed system: only two ways over the border, Wärme Q and Arbeit W. Into the gas positive (heat supplied, work done ON the gas), out negative (heat given off, work done BY the gas). Gives off 80 J heat, 50 J work done on it: Q = -80, W = +50.
+- Feste Flasche: Volumen does not change, gas pushes nothing away, W = 0, so Delta U = Q (450 J in: +450; 250 J given off: -250 J).
+- Kolben: 500 J heat in, gas does 200 J: Delta U = 300 J. 700 and 250: 450. 900 and 350: 550. 400 J heat, U stays the same: W = -400 J (passes all heat on as work).
+- Compress: W = +300, Q = -100: Delta U = +200 J. Perfectly isolated: Q = 0, Delta U = W; compressing raises U, expanding lowers U by exactly the work done (the energy comes from its innere Energie).
+- Work missing: W = Delta U - Q. Q 500, Delta U 380: W = -120 J, minus = the gas does work. Q 800, Delta U 900: W = +100, work done on the gas. Q -200, Delta U +350: W = 550 J. Q 100, Delta U 70: 30 J went into lifting the Kolben (not destroyed, not stored as heat).
+- Perpetuum mobile ("das ewig Bewegliche") erster Art = machine that delivers work for ever without energy supply: impossible, it would make energy from nothing. Good lubrication or cooling does not help; friction destroys no energy, it makes innere Energie. More out than in never works (800 J in, 850 J work: violates it; 800 in, 10 work + 790 heat: allowed). Zweiter Art = turns heat COMPLETELY into work: the balance is right, the first Hauptsatz does not forbid it, but the second does (comes later).
+- Kreisprozess (Dampfmaschine): the Arbeitsmedium (steam) is back in the starting state after each Umlauf, Delta U = 0. Nutzarbeit = Q_zu - |Q_ab|: 1000 - 600 = 400 J; 1500 - 900 = 600 J.
+- Thermischer Wirkungsgrad η = (Q_zu - |Q_ab|)/Q_zu = share of the heat that becomes work: 400/1000 = 40 %; 2500 in, 1750 out: 0.3. Abwärme |Q_ab| = Q_zu - η*Q_zu: η 0.3, 2000 J: 1400 J. Higher η, same Q_zu: less Abwärme (0.4: 60 %; 0.3: 70 %).
+- Leistung = energy per second, 1 kJ/s = 1 kW. 500 kJ per s in, 70 % lost: 150 kW. 900 kJ per s, 60 % lost: 360 kW. η 30 %, 90 kW out: 90/0.3 = 300 kJ heat per second in.
+- U = Zustandsgrösse (depends only on the state now, not on the way there). Q and W = Prozessgrössen (depend on the way). So one cannot say how much Wärme is in a gas. Small change: dU for the state, δQ and δW for amounts that depend on the way. From A to B on two ways: Delta U the same, Q and W not (in the p-V picture the areas under the ways differ). Way 1 Q 500, W -200: Delta U 300; way 2 Q 350: W = -50 J.
+- Wärme can change temperature (metal block), volume (gas under a Kolben) or Aggregatzustand (ice at 0 °C melts, thermometer stays, U still rises). Moving system: its kinetische and potentielle Energie also belong in the balance.
+- Hauptsätze are not mathematically proved; the name is historical. They rest on Erfahrung: no observation or measurement has ever contradicted them.
+### From the returns and recall (D40 10:18-12:15: 46-2, 38-2)
+- Interferenzfarben ("the block says"): colours of thin layers by Interferenz of the light reflected at Ober- and Unterseite. Spaltabstand d = distance of the two Spaltmitten (or sources).
+- Parallel, derivation: I = I1+I2 (Knoten); U/R = U/R1 + U/R2 (same U); divide by U: 1/R = 1/R1 + 1/R2; common Nenner: (R1+R2)/(R1*R2); Kehrwert: R = R1*R2/(R1+R2), smaller than each one. Wrong: 1/R = 1/(R1+R2). In Reihe 10 and 6 Ohm at 16 V: R 16, I 1 A, P = I^2*R: 10 W and 6 W, check U*I = 16 W; the bigger R takes more Leistung. 10 and 40 Ohm at 25 V: 20 V at the 40.
+- Alpha range in air R = 3.1*E^(3/2): 4 times the energy, 8 times as far. Gamma: Halbwertsdicke 4 cm, 20 cm: 3.13 %; to 1/128: 7 Halbwertsdicken; 800 to 100 through 3.6 cm: 1.2 cm. For a picture from outside the body: Gamma.
+- TV-Satellit v = 2 pi r/T = 3.07 km/s (farther out slower). T an eighth: r a quarter (r ~ T^(2/3)). U = m*a*d/q: 3*10^-6 kg, 2 m/s2, 4 cm, 6 nC: 40 V. I = W/(U*t): 13800 J, 230 V, 20 s: 3 A. Powerbank 10 Ah * 3.7 V = 37 Wh. Proton through 2000 V: 2000 eV.
+- Heating curve: the piece at 100 °C is longer (2257 against 334 kJ/kg, nearly 7 times). 1 kg Eis with only 200 kJ: Eis and Wasser at 0 °C. Delta T = (Q - m*L)/(c*m). Ice in water: m_W*c*(T_W - T_m) = m_E*L_s + m_E*c*T_m; L_s forgotten: T_m comes out too high. 1 kg ice needs 334/(4.18*30) = 2.66 kg water of 30 °C.
+- Small signs for multiples: da (Deka), h, k. 1 m2 = 10^6 mm2. 5*3^x = 35: x = ln7/ln3. log of a negative number has no value; ln 1 = 0. Component = end minus start; (4,-4,7): Betrag 9. [m] = Einheit, {m} = Zahlenwert. Sekante = line through two points of a graph = mittlere Änderungsrate.

@@ -1484,3 +1484,273 @@
 - y = Ub²/(4dU_B): 5 cm, 2 cm, 160 V, 2000 V: 2,5 mm; no mass in it, Proton as much as Elektron, other direction. U_B three times: y a third. U ∝ v²: 5 times v needs 25 times U. 250 V: 9,38·10⁶ m/s. v_y = (QE/m)·t. Like a waagrechter Wurf.
 - Spalt: first Minimum: Randstrahlen differ by λ, pairs inside by λ/2. x₁ ∝ λ (480 nm 4,0 mm, 600 nm 5,0 mm). 500 nm, 4 µm, third Minimum 22,0°.
 - Lorentzkraft = Radialkraft (Zentripetalkraft also accepted); no work, only the electric field makes faster. F = qvB to IℓB: q = It, v = ℓ/t. 80 cm² in 0,25 T: 2 mWb.
+### 25-2 "Same on both sides" (3 of 3), block exam (19/19), day 32
+- Solve for Δx when it is in the Nenner: first times Δx, then divide by what stands beside it. sin α = λ/Δx: Δx = λ/sin α. m·v = h/(4πΔx): Δx = h/(4π·m·v) (v = Unschärfe der Geschwindigkeit).
+- Car 1000 kg on 1 mm: Δv about 5·10⁻³⁵ m/s, unnoticeable. 5 kg on 5 mm: 2,11·10⁻³³ m/s. Elektron on 6·10⁻¹⁰ m: 96,5 km/s. Δx 5·10⁻¹⁰ m: Δp 1,05·10⁻²⁵ kg m/s. 50 pm and 5 nm: 0,573°. Δx halved: Δp doubled.
+### 47-1 trainer (3 of 3), reviews day 32, 11:12 and 12:02 (5/5 each)
+- Greedy: 4/19: n = 5; 29/54 = 1/2 + 1/27; 7/9 = 1/2 + 1/4 + 1/36.
+- B = F/(Qv): 4 µC, 500 m/s, 6·10⁻⁴ N: 0,3 T. IℓB = mg: 20 g, 0,1 m, 0,5 T: 3,92 A. B = Φ/A: side 10 cm, 0,006 Wb: 0,6 T.
+- Myon: 207 times the Elektron mass (511 keV): 105,8 MeV. γ for 0,5c = 1,15. Tilgungsanteil of an Annuität grows each year with q = 1 + i. q_65 = d/l = 600/40000 = 0,015.
+### Reviews day 32, 12:08-13:09 (eight times 5/5), 24-1 explain, 05-1 curve exercise
+- Electron 6·10⁶ m/s in 2 mT: r = v/((e/m)B) = 1,71 cm; 5 µC, 400 m/s, 45°, 0,2 T: 2,83·10⁻⁴ N.
+- Angle given to the PLANE of the loop: Normale = 90° − it. 0,4 T, 0,2 m², plane at 30°: cos 60°, 0,04 Wb. Flächenintegral: strips, because B is nearly constant in each. Φ = 0,6·t: constant 0,6 V. Scheitelwert NBAω: 200, 0,2 T, 0,01 m², 50 Hz: 126 V. 1 Wb = 1 T·m² = 1 V·s.
+- γ is never below 1. E_kin = (γ − 1)·E₀: γ = 3, Elektron: 1022 keV; γ from 10 to 20: +5,11 MeV (speed only 0,995c to 0,9987c). Proton 1173 − 938 = 235 MeV.
+- p₆₀ = 0,985, 2000 persons: 30 die in a year. Erlebensfall 50 000, 10 years, 2 %, 84 640/92 000: 37 736 Fr. Todesfallschutz one year longer (5 to 6): exactly one more Summand, v⁶·d_(x+5)/l_x. d₅₃/l₅₀ = a person of 50 today dies at 53 (540/90 000 = 0,006); d₅₃/l₅₃ = q₅₃.
+- 40, 44, 41,80 Fr.: second Rendite −5 % (divide by 44). −50 % needs +100 % to get back. Say the Periode with every Volatilität. x³ − 7 = 0 gives the third root of 7. Newton: 5 − 6/4 = 3,5.
+- Ruhemasse = mass of a body at rest, Photon 0. Strahlungsdruck = pressure of Licht by handing over Impuls when reflected or absorbed.
+- Two waves with the same λ: Δs = 0: Amplituden add (2 + 4 = 6); Δs = λ/2 and equal Amplituden: all cancelled (λ 6 cm: Δs = 3 cm).
+### 25-2 trainer (3 of 3, day 33; block complete)
+- Δx 7·10⁻¹⁰ m: Δp = h/(4πΔx) = 0,753·10⁻²⁵ kg m/s. 7 kg on 2 mm: Δv = h/(4π·m·Δx) = 377·10⁻³⁵ m/s. λ 30 pm, slit 5 nm: sin α = λ/Δx, 0,344°.
+## 26-1 Bohrs Wasserstoffatom und sein Spektrum (day 33, 11 scenes)
+- A glowing gas shows only separate coloured Linien (Prisma), not a Regenbogen. Wasserstoff: rot, türkis, blau, violett. Niels Bohr 1913, two Postulate:
+  1. Electron circles only on allowed Bahnen, there it does not radiate = stationärer Zustand. Allowed: Drehimpuls L = nħ, n = 1, 2, 3 ... (10ħ yes, 1,5ħ no).
+  2. Quantensprung between allowed states: down (outer to inner) gives off one Photon, up absorbs one. ΔE = hf, f = ΔE/h. Double ΔE: ONE Photon with double Frequenz.
+- Bohr-Radius (innermost Bahn) r₁ ≈ 52,9 pm; r_n = n²·r₁ (n = 2: 211,6 pm; n = 4: 16 times; n = 5: 1322,5 pm).
+- Herleitung: Coulombkraft = Radialkraft: k·e²/r² = mv²/r (k = 1/(4πε₀), e Elementarladung), so v = √(k·e²/(m·r)). Bohr for n = 1: m·v·r = ħ, v = ħ/(m·r). Put in: k·e²/r² = ħ²/(m·r³); times r³, divided by k·e²: r = ħ²/(k·m·e²) ≈ 52,9 pm. Mass 200 times: r 200 times smaller.
+- H-α: brightest visible line, rot, about 656 nm, jump 3 → 2 (first Balmer-Linie). Rot = little energy = small jump. 2 → 1 is UV (jumps to n = 1 far too big), 4 → 3 Infrarot.
+- Energieniveaus: E_n = −13,6 eV/n². n = 1 Grundzustand −13,6; E₂ −3,40; E₃ −1,51; E₄ −0,85; E₅ −0,544 eV; n → ∞: 0 eV. Negative because the Elektron is gebunden. Upwards the steps get closer. Backwards: n² = 13,6/|E|.
+### 26-1 scenes 7 to 10 (day 33)
+- Photonenenergie of a jump m → n: ΔE = 13,6 eV·(1/n² − 1/m²), n = Endniveau. 3 → 2: 13,6·5/36 = 1,89 eV (H-α, 656 nm). 4 → 2: H-β, 2,55 eV, türkis, 486 nm. 5 → 2: 2,86 eV.
+- λ = hc/ΔE with hc = 1240 eV nm gives nm. Bigger jump = shorter λ. Rydberg-Formel directly: 1/λ = 1,097·10⁷ m⁻¹·(1/n² − 1/m²); 3 → 2: ·5/36 = 1,524·10⁶ m⁻¹, Kehrwert 656 nm.
+- Serie = all jumps with the same Endniveau: Lyman n = 1 (all UV, e.g. 121,5 and 102,5 nm), Balmer n = 2 (sichtbar and nahes UV), Paschen n = 3 (Infrarot).
+- Free the Elektron (n → ∞, E = 0): needs |E_n|: from n = 1 13,6 eV, n = 2 3,4 eV, n = 3 1,51 eV. Backwards ∞ → n = Seriengrenze: biggest energy, shortest λ of the Serie. Balmer 3,4 eV; Lyman 1240/13,6 = 91 nm.
+- Absorption only if the Photon energy fits a jump exactly: Startenergie + Photonenenergie = allowed level? From n = 1: 10,2 eV → −3,4 → n = 2; 12,09 → −1,51 → n = 3; 12,75 → −0,85 → n = 4 (n² = 13,6/|E|).
+### 26-1 scene 11 (day 33; story complete, 11 scenes)
+- 11 eV on the Grundzustand: passes by, fits no jump (smallest 10,2, next 12,09 eV). From 13,6 eV on the atom is ionisiert (Elektron completely off); 15 eV: Elektron free, the rest (1,4 eV) = Bewegungsenergie.
+- Limit of the model: only atoms and ions with ONE Elektron (H, Heliumion with one Elektron). Not Helium with two, Lithium, Kohlenstoff.
+### Reviews day 33, 09:20-10:50 (nine times 5/5)
+- l₅₀ 90 000, d₅₀ 450, d₅₁ 550: 2 years alive 89 000/90 000 = 0,9889. 6 Kurse give 5 Renditen. Divisor n − 1 gives the bigger Varianz. Jahresvolatilität 24 %: Quartal 24/√4 = 12 %. Renditen 4, 5, 6 and −1, 0, 1: same Volatilität. VIX up: market expects stronger Schwankungen (no direction).
+- Bisektion [−1; 4]: c = 1,5; 4 steps back from 0,5: 8 long. Newton: f > 0 and rising: step to the left. Tangente x² + 1 at 3: 6x − 8; x³ at 1: 3x − 2; x³ + x − 20 from 3: 2,643; third root of 10 from 2: 2,167.
+- J: 3 kg at 0,2 m + 1 kg at 0,4 m = 0,28; Vollkugel 5 kg, 0,2 m: 0,08; Stab at its end ⅓ml²: 2 kg, 1,5 m: 1,5 kg m²; Kugel around a tangent axis 7/5·mr². Double distance: 4 times J. 1200/min: ω 125,7; 900/min: 94,2 s⁻¹. E_rot: J 0,2, ω 30: 90 J; 400 J, J 0,5: ω 40.
+- Photon 5 eV: 248 nm; 300 nm: p 2,21·10⁻²⁷; p 1,5·10⁻²⁷: E = pc = 4,5·10⁻¹⁹ J. Impulse 5 and 8: Gesamtbetrag between 3 and 13.
+- Notes on 26-1: the Rydberg-Formel was shown only with numbers for 3 → 2; the general bracket (1/n² − 1/m²) is my own reading from the ΔE examples. The 1,4 eV is my own subtraction. The nine reviews ran 09:08-10:50.
+- 26-1 summary: ħ = h/(2π); down = Emission, up = Absorption; also a limit: feste Bahnen contradict the Unschärferelation.
+### 05-2 guess (3 of 3), 26-1 guess (3 of 3), reviews day 33, 11:08-11:51 (four times 5/5), 25-1 explain, 36-1 area, 48-1 proof
+- Saite in Grundschwingung: v = λf with λ = 2L. 65 cm, 330 Hz: 429 m/s; 62 cm, 110 Hz: 136 m/s. Tighter string: waves faster, tone higher.
+- H jumps with 1240 eV nm: 3 → 2 656 nm, 6 → 2 410 nm, 5 → 3 1280 nm (infrared). Visible 400 to 750 nm. Every jump has its own colour: so one knows what stars are made of.
+- Newton: no step possible where f'(x) = 0: x³ − 12x + 5: x = −2 and 2.
+- Stab 3 kg, 1 m around its end, 2 Hz: J = 1, ω = 4π, 79 J. Triple Drehzahl: 9 times E_rot (50 → 450 J). Double E_rot: ω times √2. Komet: r_P·v_P = r_A·v_A: 8 AE · 6 km/s / 1,5 AE = 32 km/s.
+- 20 Schwingungen in 16 s: T 0,8 s, f 1,25 Hz. T = 0,4 s: ω = 2π/T = 15,7 s⁻¹ (1/T = 2,5 is the Frequenz). s = 8 sin(ωt − π/6) at t = 0: −4 cm. s'' + ω²s = 0 is a Differentialgleichung: you look for a function.
+- Pendel: sin α ≈ α only in Bogenmass (5° = 0,087). Big Ausschlag: Periode a bit longer, not harmonisch, the clock goes nach. Small ones: like a spring with D = mg/l (0,2 kg, 0,5 m: 3,92 N/m); m cancels in T. Mathematisches Pendel: point mass on a massless Faden, T = 2π√(l/g).
+- Cork on the lake: up and down at its place (Ruhelage); the wave brings energy, no matter. Hand further, same Takt: only the Amplitude changes. Mechanische Welle: Teilchen, Kräfte, Anregung.
+- Elementarladung e = Betrag of the Elektron charge, 1,602·10⁻¹⁹ C (not Euler's e). Materiewelle: the wave de Broglie gave to a moving Materieteilchen.
+- Histogramm with Häufigkeitsdichte: number = Höhe · Breite (area); share = area / sum of the areas.
+- Gauss: II − 2·I, III − 4·I, then III′ − 2·II′ (all terms change, z too), solve from the bottom up. Additionsverfahren: when multiplying a line, the right side too; Probe in the other equation.
+### 26-1 block exam (16/16, day 33; trainer still open), reviews 11:59-12:46 (four times 5/5), 44-1 guess (3 of 3)
+- r₃ = 9·r₁ = 476,1 pm. Jump 4 → 3: 13,6·(1/9 − 1/16) = 0,661 eV. n = 2 absorbs 2,55 eV: to n = 4. Limit of Balmer (∞ → 2): 3,4 eV. 5 eV on the Grundzustand: fits no jump and does not ionise.
+- Kepler: T = √(a³) in years with a in AE: a = 2,5: 3,95 years.
+- Federpendel 0,4 kg, 90 N/m: ω = √(D/m) = 15 s⁻¹, T = 2π/15 = 0,42 s. Fadenpendel: 0,6 m: 1,55 s; backwards l = gT²/(4π²): T 1,5 s: 0,56 m; g = 4π²l/T²: 0,8 m, 10 swings in 18 s: 9,75 m/s². Moon (g 1,62), 1 m: 4,94 s, on Earth about 2 s. Length in Meter.
+- Waves: y = 0,2·cos(5x − 20t): c = ω/k = 4 m/s (ω stands before t, k before x). Two peaks at 0,4 and 1,2 s: T 0,8 s, f 1,25 Hz. λ 3 m, 5 Hz: 45 m in 3 s. 850 Hz in air: 0,4 m. Air into water: f stays (400 Hz), λ = 1480/400 = 3,7 m.
+- Spiralfeder pushed along its direction: Längswelle (direction of the swinging Teilchen counts, parallel to the Laufrichtung).
+- Doppler: deeper tone = distance grows. Car circles around you: always the Originalfrequenz, only the change of the distance counts. In front λ = cT − v_S·T, behind λ = cT + v_S·T.
+- Superpositionsprinzip: 5 mm up and 8 mm down: −3 mm. Minimum Δs = (k + ½)λ: λ 0,60 m, k = 1: 0,90 m (k = 0: 0,30 m).
+- Polynom values: 4x³ − 6x² + 3x − 1 at 3: 62; x³ + 6x² + x + 3 at 6: 441; 4x³ − x² − 6x − 3 at 5: 442. For big x the highest Potenz almost alone decides the value.
+### 22-1 explain (2 of 2), reviews day 33, 12:53-13:12 (twice 5/5)
+- Ruheenergie: energy of a resting body only because of its mass, E0 = mc². Äquivalenz von Masse und Energie: they are gleichwertig, converted with E = mc².
+- Physisches Pendel, same m and d, greater I: longer Periode (I stands in the Zähler).
+- Sound air -> water: about 4 times faster, f stays, λ about 4 times greater. Green light 500 nm: f = c/λ = 6·10¹⁴ Hz.
+- Doppler: horn 500 Hz, 40 m/s, c 340: λ in front (c − v_S)/f = 0,6 m (at rest 0,68). Siren 640 Hz comes with 20 m/s: 640·340/320 = 680 Hz.
+- A quiet line between two speakers is a Hyperbel (speakers = Brennpunkte): Δs is the same all along it.
+- Same amplitude a: A = 2a·cos(Δφ/2): 90°: 1,41a; 120°: a; 180°: 0.
+- Stehende Welle: two equal waves in entgegengesetzter Richtung. Doppelspalt: Δs = d·sin α, middle: Δs = 0, bright.
+### 26-1 trainer (day 34, 3 of 3; block complete)
+- Ionisierung from n = 5: 13,6/25 = 0,544 eV. 5 → 2: 13,6·(1/4 − 1/25) = 2,856 eV. n = 2 absorbs 2,856 eV: −3,4 + 2,856 = −0,544: n = 5.
+### "What do you still know?" day 34, 09:06-09:12 (5/5)
+- Mittelwert 11, 13, 14, 16, 21: 75/5 = 15. Stehende Welle: greatest Auslenkung = Bauch. Same Impuls: same λ = h/p (Proton = Elektron). Horner: x³ − 3x² + x + k has Nullstelle 2: Rest k − 2 = 0, k = 2. Wrack: tan θ = p_y/p_x = 24000/18000: 53,1° (from Impulse, not speeds).
+### 06-1 arrow route, review, 37-1 trainer, day 34, 09:12-09:29 (3 of 3, 5/5, 3 of 3)
+- Reflexion: mirror the ray at the Lot, Einfallswinkel = Reflexionswinkel, both measured to the Lot: ray from 5 across, 4 up: tan α = 5/4, 51°; 1 across, 2 up: 27°; 5 across, 3 up: 59°.
+- Welle-Teilchen-Dualität: neither pure wave nor pure Teilchen, the experiment decides what you see. Motorrad 600 Hz, 40 m/s, c 340: before 680, after 536,8 Hz, falls by 143,2 Hz.
+- Interferenzmuster stays only with a fixed Phasendifferenz (kohärent). Stehende Welle: each place swings with its own fixed Amplitude. Doppelspalt dark: (k + ½)λ, 600 nm, k = 1: 900 nm.
+- r = s_xy/(s_x·s_y): −12/(2·7) = −0,86. (1;8), (2;7), (3;6): on a falling line, r = −1. (1;3), (2;2), (3;3), (4;0): sums of the deviations −4, 5, 6: r = −4/√30 = −0,73 (falls, fairly strong).
+### Review day 34, 09:31-09:37 (5/5)
+- Neutron λ 2,5·10⁻¹⁰ m: p = h/λ = 2,65·10⁻²⁴ kg m/s. Doppler Schall with wind: v_S counts relative to the moving air, not the street (Schall needs a medium).
+- Two torches: no Interferenzmuster, no feste Phasenbeziehung (not kohärent). 2nd to 6th Knoten = 4 distances of λ/2: 1,0 m gives λ = 0,5 m.
+- Doppelspalt d 3,0 µm, 500 nm, bright at 30°: k = d·sin α/λ = 1500/500 = 3.
+### 02-1 proof (3 of 3), review day 34, 09:38-09:55 (5/5)
+- Show x = x̂·sin(ω₀t) solves mẍ = −kx: ẋ = x̂ω₀cos(ω₀t) (innere Ableitung!), ẍ = −x̂ω₀²sin(ω₀t) = −ω₀²x, einsetzen −mω₀²x = −kx, ω₀ = √(k/m). Any Amplitude fits; harder Feder swings faster.
+- Elektron λ 0,50 nm: v = h/(mλ) = 1,45·10⁶ m/s. Licht, ship nears with 0,6c: f_B = f_S·√(1,6/0,4) = 2 f_S.
+- Bauch to the übernächsten Knoten: λ/4 + λ/2 (λ 40 cm: 30 cm). If light were only Teilchen: two bright lines behind the Doppelspalt; many Streifen = Interferenz. Line touching all Elementarwellen = Einhüllende = new front.
+### 29-1 mistake (3 of 3), review day 34, 09:56-10:09
+- Kettenregel: 2sin(−4x) → −8cos(−4x), slope at 0: −8. 3e^(−2x) → −6e^(−2x), at 0: −6. 2e^(−3x) → −6e^(−3x).
+- B 4 times the mass, half the speed: p doubled, λ halved. Doppler explained 1842 (wanted Farben of Doppelsterne: wrong, colour comes from Temperatur); tested 1845 by Buys Ballot, Trompeter on a train (Quelle moves, Hörer stand still).
+- Saite with n Bäuche: n + 1 Knoten (7: 8). Elektronen give Streifen: Wellencharakter. Line senkrecht to the front, shows Laufrichtung = Wellennormale.
+### 25-2 explain (2 of 2), review day 34, 10:09-10:23
+- Unschärferelation (block's words): Ort und Impuls eines Quantenobjekts können nicht gleichzeitig beliebig scharf bestimmt sein. Ortsunschärfe Δx: Bereich, in dem der Ort des Teilchens festgelegt ist (streng: Standardabweichung σ_x).
+- Elektron from rest with U: eU = ½mv², times 2m: p = √(2meU). Radar, car drives away: lower f, twice verschoben (car as receiver, then as moving Quelle).
+- Saite 1 m, fixed ends: a whole number of half waves must fit (0,5 m fits: four halves; 0,8 and 1,5 not). Doppelspalt: Δx = λL/d: 650 nm, 4,0 m, 0,26 mm: 10 mm. Round front: next front is a greater circle.
+### 13-1 trainer (3 of 3, day 34, 10:24-10:29)
+- p = ρv²/3: ρ 0,6 kg/m³, v 1900 m/s: 722 000 Pa. p = N·k_B·T/V: 10²² Teilchen, 300 K, 8 L (8·10⁻³ m³): 5,18 kPa. v = √(3k_BT/m): m 5,5·10⁻²⁶ kg, 520 K: 626 m/s.
+### 02-2 order, 15-1 mistake (3 of 3), 14-1 areas (3 of 3), 14-2 trainer (3 of 3), four reviews (5/5 each), day 34, 10:30-11:15
+- 02-2 phase when the Erregerfrequenz rises: ω ≪ ω₀: φ ≈ 0°; a bit under ω₀: between 0° and 90°; ω = ω₀: 90°; ω ≫ ω₀: φ → 180°.
+- 15-1: ratios of temperatures only in Kelvin: 367/47 °C: η = 1 − 320/640 = 1/2; 127/27 °C: 1/4; 227/27 °C: 2/5 (wrong: 1 − 47/367).
+- 14-1: Volumenarbeit = area under the curve in the p-V-Diagramm, also if p is not constant (kPa·L = J). 1->3 L at 300, then falling to 200 kPa at 6 L: 600 + 600 + 150 = 1350 J.
+- 14-2: all of 9 Teilchen in the left half: P = (1/2)⁹ = 1/512. 150/5 °C: η_C = 145/423 = 0,343. 1000/300 K, 2800 J in: at most W = 0,7·2800 = 1960 J, at least 840 J out.
+- U = h²/(2meλ²): λ to 1/5 needs 25 times U; 2,0·10⁻¹¹ m: 3760 V; 1,0·10⁻¹⁰ m: 150 V. λ = h/√(2meU).
+- Saite 0,50 m, 200 m/s: Grundfrequenz 200 Hz (λ = 2L). 4 Bäuche: 4 times the Grundton (150: 600 Hz). Doppelspalt 600 nm, 2,0 m, 3,0 mm: d = 0,4 mm; d times 3: Δx a third.
+- Wave 4 right, 3 down on a horizontal wall: angle to the Lot tan α = 4/3, 53,1° (3/4 would give the angle to the wall). Hit 2 s ago and 1 s ago: circle radii 2 : 1 (r = c·t).
+- Auswahlsatz 120 of 1600: 7,5 %. 90 are 1,5 %: N = 90/1,5·100 = 6000. Einfach verzinst 1120 after 3, 1320 after 8 years: 40 per year, start 1000. 4000 at 2 %, 5 years Zinseszins: 4416,32. 5000 people + 4 %, 10 years: 5000·1,04¹⁰ = 7401. Skalar = number with unit, no direction.
+### 19-2 explain (2 of 2, day 34, 11:15-11:23)
+- Lorentzkraft: Kraft auf eine bewegte Ladung im Magnetfeld, F_L = Q(v × B) as vectors. Wien-Filter: Geschwindigkeitsfilter, Lorentz- und Coulombkraft heben sich nur für eine Geschwindigkeit auf.
+### 19-1 mistake (3 of 3), 12-1 guess (3 of 3), 06-2 trainer (3 of 3), 21-1 mistake (3 of 3), five reviews (5/5 each), day 34, 11:24-12:18
+- 19-1: E = U/d, d in m: 1 mm = 1/1000 m (not 1/100). 500 V, 4 mm: 125 000 V/m; 600 V, 2 mm: 300 000; 800 V, 8 mm: 100 000.
+- 12-1 Eiskunstläuferin: J·(turns per s) stays the same: 2 per s, J 4 -> 1,2: 6,67 per s; 4,5 -> 1,5: 6; 5 -> 2: 5. Drehimpuls stays, energy even grows, because she pulls her arms in (work).
+- 06-2 one slit: Hauptmaximum B = 2λa/b: 600 nm, 200 µm, 3 m: 18 mm. x₁ = λa/b: 450 nm, 200 µm, 3 m: 6,75 mm. First Minima 19,2 mm apart, 150 µm, 3 m: x₁ = 9,6 mm, λ = x₁b/a = 480 nm.
+- 21-1: under the root stands the square of v/c: 0,8c: 1 − 0,64, γ = 1/0,6; 0,28c: 1 − 0,0784, γ = 1/0,96; 0,6c: 1 − 0,36, γ = 1/0,8.
+- Brechung: sin δ₁/sin δ₂ = L₁/L₂ = c₁/c₂ = n₂/n₁. L₁ = L₂: same speed, no Knick. From air ratio 1,5: n₂ = 1,5. n = 1,6: c_M = 1,88·10⁸ m/s. Air 60° -> Diamant 2,4: 21,2°. λ_M = λ/n: n = 1,4, 450 nm in Kunststoff: 630 nm in air.
+- Zins: different rates per year: multiply the Zinsfaktoren (1,02·1,05). 10 000, 2 years, 6 %: Zinseszins gives 36 more than einfach (interest on the first interest). Einfach 9000, 4 %, 50 days of 360: 50. Barwert of 1000 in 3 years, 5 %: 863,84, so 900 today is worth more. Finding n needs the Logarithmus: n = ln(K_n/K₀)/ln q; finding q needs the Wurzel.
+- Unterjährig: i_rel = i_nom/m: 8 % per Quartal 2 %. 3000, 4 % halbjährlich, 5 years: 3000·1,02¹⁰ = 3656,98. 800, 12 % monatlich, 18 months: 800·1,01¹⁸ = 956,92. 3 years 7 months monthly: 43 Perioden. Einfach monatlich 1000, 6 %, 28 months: 1000·(1 + 28·0,005) = 1140.
+- Vektoren: same speed north and south: same Betrag, different vectors. AB = end minus start: A(4|−3), B(−1|5): x = −5. P(−2|3) + (5; −7) = (3|−4). |(−2; 5)| = √29 = 5,39. (1|2) to (8|26): √(49 + 576) = 25.
+- log₃81 = 4; log₅x = 3: x = 125; 3ⁿ = 100: n = ln100/ln3 = 4,19; log₆90 = ln90/ln6 = 2,51. Paper 0,2 mm, 10 folds 204,8 mm, 11 folds 409,6 mm.
+### 09-1 proof (3 of 3), 19-3 explain (day 34, 12:19-12:45)
+- 09-1 Arbeit an einer Feder, die schon gedehnt ist: F = D·s; W = Integral of D·s ds from s₁ to s₂ (Arbeit = Integral der Kraft über den Weg); Stammfunktion G = ½Ds²; Hauptsatz W = G(s₂) − G(s₁) = ½D(s₂² − s₁²). First square, then subtract. Wrong: D·(s₂ − s₁) (Kraft mal Weg only for constant force), ½D(s₂ − s₁)², ½D·s₂² (that is from the Ruhelage). The area under F = D·s is a Trapez. 200 N/m, 0,1 -> 0,4 m: 15 J; 100, 0,4 -> 0,6: 10 J; 80, 0,3 -> 0,4: 2,8 J.
+- 19-3 Lautsprecher: elektrodynamischer Wandler: Strom im Magnetfeld bewegt eine Membran. Stromdurchflossener Leiter: Draht, in dem sich Ladungen bewegen; im Magnetfeld wirkt auf ihn eine Kraft.
+## 27-1 Massendefekt, Bindungsenergie, Fusion und Spaltung (day 34, scenes 1 and 2 of 11; story goes on)
+- Goal of the block: explain and calculate Massendefekt and Bindungsenergie.
+- Scene 1: 2 Protonen + 2 Neutronen alone: 6,696·10⁻²⁷ kg; finished Heliumkern: 6,647·10⁻²⁷ kg, so lighter (0,049/6,696 = 0,73 % missing). When the nucleus was built, energy became free and took mass with it. This is the Massendefekt; the missing mass is the freed Bindungsenergie: E = Δm·c². To take the nucleus apart you need as much energy as became free when it was built.
+- Scene 2: Massendefekt Δm = the missing mass. Francis William Aston introduced the word 1927. For stable nuclei always positive (as taught: otherwise the nucleus would decay at once). Recipe: add all nucleon masses, then subtract the nucleus mass: Δm = Z·p + N·n − m (Z Protonen of mass p, N Neutronen of mass n, m Kern). Proton 1,673·10⁻²⁷ kg, Neutron 1,675·10⁻²⁷ kg.
+- Examples (in 10⁻²⁷ kg): Helium 2·(1,673 + 1,675) − 6,647 = 0,049. 1p + 1n, Kern 3,344: 0,004. 1p + 2n, Kern 5,008: 0,015.
+### Five reviews (5/5 each), day 34, 12:28-13:14
+- Zins: gemischte Verzinsung K₀(1 + i·t₁/360)(1+i)ⁿ(1 + i·t₂/360): Teilzeiträume einfach, whole years Zinseszins. 10 000, 3 %, täglich (360 days), 1 year: 10 000·(1 + 0,03/360)³⁶⁰ = 10 304,53, just under stetig (10 304,55); m = 4 vierteljährlich; 3 years halbjährlich = 6 Perioden.
+- Drohne climbs 4 m/s at 20°: v = 4/sin 20° = 11,7. "Sinkt mit Tempo 10, waagrecht 6": v_y = −√(100 − 36) = −8. Speer 25 m/s, 40°: v₀x = 25·cos 40° = 19,2. v₀y = 12 at 30°: v₀ = 24. Under the Abwurfgerade: g/2·t²: 4 s: 80 m; three times the time: 9 times the distance.
+- ln 2 + ln 9 = ln 18. 3·2^(x+1) = 48: 2^(x+1) = 2⁴, x = 3. Halbwertszeit 5 days, 160 g, 20 days: 10 g.
+- 200 : 36 Rest 20. Squares in 150 × 84 m: ggT 6. After 170 = 2·65 + 40 comes 65 = 1·40 + 25. a = 7·48 + 36: ggT(a, 48) = ggT(48, 36) = 12.
+- Bahn s₀ 30 m, 15 m/s: at 210 m after 12 s; s₀ 200, 12 m/s backwards, 10 s: 80 m. 17 m at 2 s, 45 m at 6 s: v = 7, s₀ = 3 m.
+- Kreisbewegung: Geschwindigkeit is a Vektor, so a change of direction is a Beschleunigung; not beschleunigt only straight on with constant speed. Platte 45 per min, r 0,08 m: n = 0,75 per s, v = 2πrn = 0,38 m/s.
+- Differentialgleichung: contains a derivative of the wanted function; wanted is the whole function (y' = 3y).
+### 27-1 scenes 3 to 7 (day 35)
+- Scene 3: Bindungsenergie E_B = Δm·c², c = 3,00·10⁸ m/s, mass must be in kg. Helium: 0,049·10⁻²⁷·(3·10⁸)² = 4,41·10⁻¹² J. 2 g = 2·10⁻³ kg gives 1,8·10¹⁴ J. Rearranged: Δm = E/c²; c = √(E/Δm) (first divide, then root). Δm = 4·10⁻³⁰ kg: 3,6·10⁻¹³ J; 1,5·10⁻²⁹ kg: 1,35·10⁻¹² J; 2,7·10⁻¹² J: Δm = 3·10⁻²⁹ kg.
+- Scene 4: 1 eV = 1,602·10⁻¹⁹ J. J to eV: divide by 1,602·10⁻¹⁹; to MeV divide again by 10⁶. Helium 4,41·10⁻¹² J = 2,75·10⁷ eV = 27,5 MeV. 3,204·10⁻¹³ J = 2 MeV.
+- Scene 5: nuclear masses often in u; 1 u = 1,661·10⁻²⁷ kg. Short cut: 1 u·c² = 931,5 MeV, so E_B in MeV = Δm in u · 931,5; backwards divide. 0,01 u: 9,3 MeV; 0,10 u: 93 MeV; 28 MeV: 0,030 u. Massendefekt always much smaller than the nucleus mass.
+- Scene 6: reaction: Massendefekt = total mass before − total mass after. Positive: energy becomes free. Negative (mass after is bigger): energy was put in. Also in chemical reactions, but tiny (Wasserstoffatom about 1,5·10⁻⁸ u). 5,030 u before, 5,011 u after: 0,019·931,5 = 17,7 MeV free.
+- Scene 7: Protonen repel each other electrically; between neighbouring Nukleonen the starke Wechselwirkung acts and is stronger, so the nucleus holds. Stability = Bindungsenergie pro Nukleon E_B/A (compare per nucleon, not the total): bigger = more tightly bound, more stable. 10 Nukleonen, 65 MeV: 6,5 MeV. Helium-4: 27,5/4 = 6,9 MeV (6,875).
+- Scene 7 practice: A 240 Nukleonen, 1800 MeV: 7,5; B 60, 525 MeV: 8,75, so B is more stable although its total is smaller.
+### 27-1 scenes 8 to 10 (day 35)
+- Scene 8, curve E_B/A against A: rises steeply for light nuclei, maximum at about 60 Nukleonen (Eisen, Nickel), then falls slowly (U-235 right). Moving up the curve = more tightly bound = energy becomes free. So Spaltung of heavy nuclei (Uran into two middle ones) and Fusion of light ones free energy. Iron at the maximum: neither gives energy. Fusing two nuclei of about 100 Nukleonen costs energy (new nucleus weaker bound per nucleon).
+- Scene 9: in both ways the products are more tightly bound per nucleon and together lighter; the difference in mass is the free energy. Most tightly bound: Nickel-62, 8,795 MeV per Nukleon; Eisen-56 just behind.
+- Scene 10: one Uranspaltung about 200 MeV (3,2·10⁻¹¹ J), Fusion to Helium-4 about 27 MeV. Per nucleon fusion gives most: 27/4 ≈ 7 MeV; Uran under 1 MeV (200 MeV on over 200 Nukleonen), because the curve is steepest at the far left. Reactor 3,2·10⁹ W: divide by 3,2·10⁻¹¹ J = 10²⁰ Spaltungen per second.
+### Reviews day 35, 09:14-10:12
+- ggT(72, 120, 84): first ggT(72, 120) = 24, then with 84: 12. y = 4e^(−5x): y' = −20e^(−5x).
+- Zug from 6 to 24 m/s with 0,5 m/s²: 36 s; from rest 1,5 m/s², 75 m: t = √(2s/a) = 10 s; 18 m/s, a = −3: Bremsweg 54 m; three times the time from rest: 9 times the way.
+- v₀y = 14, after 2 s: v_y = −5,62 m/s. Sinks with 17, waagrecht 8: v_y = −15. g = 0: the Bahn is a straight line y = x·tan β.
+- Circle: 10 m/s, r 2 m: T = 1,26 s. 0,50 kg, r 0,80 m, T 2,0 s: F = 4π²mr/T² = 3,9 N. Same ω, double r: a doubles. String breaks: ball flies tangential.
+- Record turning clockwise from above: Drehimpuls points down (right hand). x = 1, 4, 7, y = 2, 8, 5: sum of (x−x̄)(y−ȳ) = 9.
+- Lautsprecher: elektrodynamischer Wandler: Strom im Magnetfeld bewegt eine Membran.
+### 27-1 scene 11 and summary (day 35; story complete, 11 scenes; block exam and trainer still open)
+- Sun: fuses Wasserstoff to Helium, loses about 4,2·10⁹ kg per second (4,2 million tons); ten seconds: ten times as much. Leistung from mass loss per second: P = (kg per second)·c². 2·10⁹ kg/s: 1,8·10²⁶ W; 1·10⁹ kg/s: 9·10²⁵ W.
+- Remember box: Δm = Z·m_p + N·m_n − m_K. E_B = Δm·c²: free when the nucleus is built, needed to take it apart. Reactions: ΔE = (m_vor − m_nach)·c². 1 MeV = 10⁶ eV = 1,602·10⁻¹³ J.
+### Reviews day 35, more examples
+- "What do you still know?": Eis in warm Saft: Wärme flows from Saft into the Eis; Kälte never moves. Ideales Gas: two particles that just miss each other fly straight on (forces only in a Stoss). Wrack: tan θ = 24000/18000, 53,1° north of east.
+- Unschärfe: shorter wavelength shows the Ort better, but the photon (Impuls h/λ) disturbs the Impuls of the electron more. 150 pm, Spalt 0,5 nm: 17,5°. Minimum at 30° with 100 pm: Spalt 200 pm.
+### 05-3 guess (3 of 3, day 35, 10:23-10:29)
+- Streifenabstand Δx = λL/d (narrow Spalte: stripes further apart): 633 nm, 5 m, 0,5 mm: 6,3 mm; 405 nm, 3 m, 0,25 mm: 4,9 mm; 650 nm, 2 m, 0,25 mm: 5,2 mm.
+### 26-1 explain (2 of 2), review 5/5, 03-1 proof, day 35, 10:29-10:52
+- Hauptquantenzahl n: whole number 1, 2, 3 ... that numbers the level; fixes E_n and r_n. Spektralserie: all lines whose jumps end on the same lower level (Balmer: n = 2).
+- Unschärfe Schätzung: Δx·Δp ≈ h: slit 2,0·10⁻¹⁰ m: Δp = 3,313·10⁻²⁴ kg m/s. Stone waagrecht 12 m/s from 30 m: t = √(2h/g) = 2,47 s, x = 29,7 m. F = mω²r: 2 kg, 0,5 m, ω 4: 16 N. v from 4 to 10 m/s in 5 s: mean 7 m/s, 35 m (area under the v-t line). y = e^x + 3 does not solve y' = y (y' = e^x, the 3 stays only in y).
+- Doppler proof, source comes with v_S: λ = cT (source at rest); in T the source drives after its wave: λ_B = cT − v_S·T; T out of the bracket and T = 1/f_S: λ_B = (c − v_S)/f_S; f_B = c/λ_B; so f_B = f_S·c/(c − v_S). Wrong lines: f_B = c·λ_B (frequency is a quotient), λ_B = cT + v_S·T and c/(c + v_S) (that is the source driving away, deeper).
+### Two reviews (5/5 each), day 35, 10:52-11:03
+- Same Δx: heavy body has the smaller Δv, you divide by the Masse (Δv ≥ h/(4πmΔx)). Wave strong only in a limited region = Wellenpaket. y = Ce^x = allgemeine Lösung of y' = y; e^(x + ln 3) = 3e^x, C = 3.
+- Second point moved to the first: Sekante becomes Tangente. Sekantensteigung of x² from 2 to 2,5: 4,5 (2x + h).
+- Zentraler Stoss: Schwerpunkte on the Stossnormale. Dents, then roll on with different speeds: unelastisch, but not vollkommen (that = roll on together). Total momentum with signs: 0,5·(−4) + 0,3·5 = −0,5 kg m/s. One car loses 500 kg m/s: the other gains 500.
+### 04-2 mistake (3 of 3), review 5/5, day 35, 11:03-11:14
+- c = λf, so λ = c/f (not c·f): 80 m/s, 4 Hz: 20 m; 20 Hz: 4 m; 40 m/s, 10 Hz: 4 m. High frequency = short wave.
+- One wavelength everywhere, endless wave: Impuls sharp, Ort völlig unscharf. Curve through (0|−3) that goes to the x-axis: y = −3e^(−2x). Differenzenquotient of 3x²: 6x + 3h, for h → 0: 6x. Elastisch: Impuls and kinetische Energie the same before and after. 3 kg with 5 m/s hits 2 kg with 2,5 m/s (same direction), sticks: 20/5 = 4 m/s.
+### 16-1 vector route (3 of 3), 09-2 proof (3 of 3), review 5/5, day 35, 11:15-11:40
+- Gesamtfeld: add the E arrows box by box: (4|0) + (−1|4) = (3|4); (0|−2) + (−4|−1) = (−4|−3). Strength by Pythagoras: 5 boxes of 1000 N/C = 5000 N/C.
+- Work of the field of Q on q from r₁ to r₂ (k = 1/(4πε₀)): W = ∫ k·Qq/r² dr; constants out: kQq·∫1/r² dr; Stammfunktion of 1/r²: G = −1/r; limits: kQq(−1/r₂ + 1/r₁); W = kQq(1/r₁ − 1/r₂). r₂ to infinity: kQq/r₁. Wrong: 1/r₂ − 1/r₁ (the minus of G turns the order), 1/(r₁ − r₂) (you can't merge fractions so), kQq/r₁²·(r₂ − r₁) (force changes on the way, no force times way).
+- Ball h'' = −10, h(0) = 2, h'(0) = 15: h = −5t² + 15t + 2, h(1) = 12 m. x = 2sin(6t): x'' = −72sin(6t) = −36x. Elastisch with u₁ known already: one equation (Impulssatz) is enough for u₂. Sticks: v₁ = (m₁ + m₂)v/m₁ = 8·1,5/2 = 6 m/s. y'' + y = x³ is 2. Ordnung (highest derivative counts, not powers).
+### Review 5/5, 21-2 rearranging (3 of 3), day 35, 11:40-12:00
+- Solve L = L₀√(1 − v²/c²) for v: divide by L₀, square, −1, times (−c²), root: v = c√(1 − L²/L₀²). Solve T = T₀√(1/(1 − v²/c²)) for v, short way: square FIRST: T² = T₀²/(1 − v²/c²); times bracket; divide by T²; −1; times (−c²); root: v = c√(1 − T₀²/T²). Take away from outside to inside what stands at v; the opposite of the square is the root.
+- s = 2t² + 5t: s' = 4t + 5, a = s'' = 4 m/s². Same momentum but 10 J before, 8 J after: not elastisch. Resting mass hit and stuck: lost share = m₂/(m₁ + m₂) (resting mass on top): 3 kg on 2 kg: 40 %. Put the function and its derivative into the DGL and compare: Probe. Puck 2 = total minus Puck 1, per component: (2|−1) − (−1|2) = (3|−3).
+### Reviews (four times 5/5), 01-2 explain (2 of 2), 33-1 direction field (3 of 3), 27-1 rearranging (3 of 3), day 35, 12:07-12:55
+- Elastischer Stoss, u₁ = (m₁ − m₂)v₁/(m₁ + m₂) (target at rest): 4 kg, 5 m/s on 1 kg: 3 m/s; 1 kg, 10 m/s on 4 kg: −6 m/s (minus = bounces back). Ball 0,1 kg, 5 m/s elastisch at the wall: Impuls changes by 1 kg m/s (+0,5 to −0,5), not 0.
+- Two cars, same speed against each other, different mass, stick: they slide in the direction of the heavier one. Only with equal masses the Impulse cancel.
+- Probe: y = Ce^(2x) + b in y' = 2y − 10: b = 5. y = 4cos(6t): y'' = −36y. y = e^(3t) in y'' − 4y' + qy = 0: 9 − 12 + q = 0, q = 3. y'(0) needs only the DGL: y' = −4y, y(0) = 3: −12.
+- Integral of x² from 0 to 2, 4 Streifen, left edge: 0,5·(0 + 0,25 + 1 + 2,25) = 1,75 (rising curve: left sum too small; falling curve: left sum too big). Smallest height in each Streifen = Untersumme.
+- M = r·F: 0,35 m · 120 N = 42 Nm (cm to m first); 80 Nm with 200 N: r = 0,4 m. Wirklinie = the line on which the force lies. F = W/(s·cosφ) = 240/(8·0,5) = 60 N; flatter rope (30° instead of 60°) = more Arbeit. Schwerpunkt: (3·0,2 + 1·1,0)/4 = 0,4 m.
+- Pendel: Abstand d = Aufhängepunkt to Schwerpunkt. Rückstelldrehmoment M = −mgd·sinφ drives the physisches Pendel back.
+- Richtungsfeld: put the point into y' = f(x, y), that is the slope of the Strichlein. y' = −xy/2: (−2|−1): −1; (−1|2): 1; (0|−1): 0; (2|2): −2; (2|−1): 1. A solution touches the Strichlein everywhere.
+- Euler y_(k+1) = y_k + h·f(x_k, y_k), slope always at the left edge; smaller h = nearer to the exact solution. y' = x − y, y(1) = 4, h = 0,5: slopes −3, −1, 0: y = 2,5; 2; 2. y' = −x, y(0) = 3, h = 1: slopes 0, −1, −2: y = 3; 2; 0.
+- E = (m₁ − m₂)c² (m₁ before, m₂ after): m₁ = E/c² + m₂; m₂ = m₁ − E/c² (divide by c², + m₂, − E/c²). E = mc²: c = √(E/m) (divide by m, root).
+### Review 5/5, day 35, 12:55-13:01
+- y = xⁿ solves x·y' = 5y for n = 5. O_n = (3n² + 5n + 2)/(4n²) goes to 3/4 = 0,75. Wrench 0,40 m, but the Wirklinie passes at 0,10 m: M = 0,10·50 = 5 Nm. Work: (6|−2|5)·(4|3|−1) = 24 − 6 − 5 = 13 J. 4 kg at 0 and m at 1 m, Schwerpunkt 0,2 m: 0,2·(4 + m) = m, m = 1 kg.
+### 23-1 guess (3 of 3), review 5/5, day 35, 13:02-13:16
+- λ_max = b/T: Glühlampe 2700 K: 1070 nm (Infrarot, not visible). Hotter = shorter waves: hot stars bluish, cooler ones reddish. P = σ·A·T⁴ with T in K: skin 31 °C (304 K), 1,5 m²: 726 W; 34 °C (307 K), 1,8 m²: 907 W. The room radiates almost all of it back; outside in the cold this part is missing, so you freeze.
+- ∫ from 1 to 2 of x³ = 16/4 − 1/4 = 3,75 (lower limit is not zero here). M = r·F·sinφ = 0,40·150·sin60° = 52,0 Nm. (2|3)·(4|5) = 8 + 15 = 23, one number. Schwerpunkt: (2·0,1 + 3·0,4 + 5·0,8)/10 = 0,54 m (divide by total mass).
+### 27-1 block exam (16/16) and trainer (3 of 3), day 36: block complete
+- E_B in J: 1·10⁻²⁹ kg: 9·10⁻¹³ J; 1 g: 9·10¹³ J. J to eV: divide by 1,602·10⁻¹⁹. u to MeV: 0,084 u: 78 MeV; 0,235 u: 219 MeV; 220,844 u before, 220,608 u after: 0,236 u, 220 MeV. Z = 1, N = 4, m_K 5,03296 u (p 1,00728 u, n 1,00867 u): Δm = 0,00900 u. E_B/A: 332/40 = 8,3; 1108,8/154 = 7,2 MeV; 92/12 = 7,7 beats 28/4 = 7.
+- Sun per minute: 60·4,2·10⁹ = 2,52·10¹¹ kg. Uranspaltung: about 200 MeV; products more tightly bound per nucleon, total mass smaller. Eisen-56 near the maximum: no energy either way. The curve does not rise all the way to Uran.
+### "What do you still know?" and two reviews (5/5 each), day 36, 09:25-09:42
+- Bohr: jump from outer to inner Bahn: Atom gives off a photon, ΔE = hf. L = nħ, only whole n (1,5ħ impossible). E_n = −13,6 eV/n²: n = 5: −0,544 eV (minus = gebunden). r_n = n²·52,9 pm: n = 5: 1322,5 pm.
+- Area under Kraft against Dehnung = Arbeit (∫F ds). Stammfunktion of 4x + 3: 2x² + 3x. Moving right limit: I(b) = F(b) − F(0); f = 2x − 4: I(b) = b² − 4b, I(5) = 5 (6 is the height f(5)).
+- Längenkontraktion: no force, no pressure; Gleichzeitigkeit is relativ. γ = L₀/L: 10 km / 250 m = 40.
+- Half the maximal Drehmoment: sinφ = 0,5, φ = 30° (not 45°). Schere = zweiseitiger Hebel. Force at right angles to the way: W = 0. (1|5|1) ⊥ (2|−1|3), because the Skalarprodukt is 0.
+- New mass exactly at the Schwerpunkt: it stays, for any mass. y_s = (3·2 + 1·0 + 4·3)/8 = 2,25 m (the mass with y = 0 counts below).
+
+## 30-1 Lineare DGL 1. Ordnung lösen: Variation der Konstanten (day 36, scenes 1 to 5)
+- Linear 1. Ordnung: form y' + a(x)·y = b(x). y and y' only in the first power, not multiplied with each other, no y''. a(x), b(x) may depend on x in any way (y' + x³y = eˣ linear). Not linear: y' = y³, y·y' = 1, (y')² + y = 0, y' + √y = x.
+- Bring to the form: y' = 4xy + 7 becomes y' − 4xy = 7, a(x) = −4x (don't forget the minus).
+- b(x) = 0: homogen (y' + x²y = 0); else inhomogen (y' + x²y = 5). Always solve the homogeneous equation first, by Trennung der Variablen: y' = −a(x)·y, y'/y = −a(x), integrate: ln|y| = −A(x) + c, so y_h = C·e^(−A(x)), A = Stammfunktion of a. Only the homogeneous one can be divided by y so that only x stays on the right.
+- a = 2x: A = x², C·e^(−x²). a = 4x: C·e^(−2x²). a = −4x: C·e^(2x²). Stammfunktion of cos x is sin x. If A(0) = 0: C = y(0). y' + 6xy = 0, y(0) = 2: y = 2e^(−3x²).
+- Variation der Konstanten: replace the constant C by a function c(x). Example y' + y = x: y = c(x)·e^(−x), Produktregel y' = c'e^(−x) − c·e^(−x); put in: the terms with c(x) cancel (always, because e^(−A) solves the homogeneous equation), left c'(x)·e^(−x) = x.
+- General: Ansatz y = c(x)·e^(−A(x)), y' = c'e^(−A) − c·a·e^(−A); left c'(x)·y_h = b(x) with y_h = e^(−A), so c'(x) = b(x)·e^(A(x)). c'e^(−x) = 3: c' = 3eˣ; c'e^(−x) = x: c' = x·eˣ.
+### 30-1 scenes 5 to 8 (day 36)
+- c'(x)·e^(−2x) = 5: c' = 5e^(2x). y' + 2xy = 3x with y = c(x)·e^(−x²): c' = 3x·e^(x²) (sign in the exponent changes).
+- y' + y = x: c' = x·eˣ, c = (x − 1)eˣ + C (named "Partielle Integration", not explained), so y = x − 1 + C·e^(−x). Anfangsbedingung picks one curve: y(0) = 2: −1 + C = 2, C = 3; y(0) = 5: C = 6; y(0) = 0: C = 1, y(2) = 1 + e^(−2) = 1,14. All curves approach the line y = x − 1. y = 2x − 2 + Ce^(−x), y(0) = 5: C = 7.
+- Number on the right: y' + 3y = 12, y(0) = 1: c' = 12e^(3x), c = 4e^(3x) + C (divide by 3), y = 4 + C·e^(−3x), C = −3: y = 4 − 3e^(−3x). y' + 4y = 8: 2 + Ce^(−4x). y' + 5y = 20, y(0) = 1: 4 − 3e^(−5x).
+- Don't forget the Integrationskonstante C when integrating c' (otherwise one single solution instead of all). But don't add y_h once more at the end: the homogeneous part is already in C·e^(−3x).
+- Right side k times as big: the whole fixed part k times: y' + y = 5x: 5(x − 1) + Ce^(−x); y' + y = 2x: 2(x − 1) + Ce^(−x) (the −1 doubles too).
+### 30-1 scenes 9 to 12 (day 36)
+- e-function on the right: y' + 2y = 10e^(3x): c'·e^(−2x) = 10e^(3x), times e^(2x): exponents add, c' = 10e^(5x); integrate = divide by the number in the exponent: c = 2e^(5x) + C; times e^(−2x): y = 2e^(3x) + C·e^(−2x). c'e^(−2x) = 6e^(4x): c = e^(6x) + C. y' + y = 6e^(2x): y = 2e^(2x) + Ce^(−x).
+- x in the denominator: a = k/x: A = k·ln x, e^(−k ln x) = x^(−k), so y_h = C·x^(−k). y' + (3/x)y = x: y_h = Cx^(−3), c' = x·x³ = x⁴, c = x⁵/5 + C, y = x²/5 + C·x^(−3); y(1) = 1 would fix C. y' − (2/x)y = x: y_h = C·x². y' + (2/x)y = 1: c' = x², c = x³/3 + C, y = x/3 + C/x². y' + (2/x)y = x: c' = x³. y' + (4/x)y = 0, y(1) = 3: y = 3x^(−4).
+- Interval: recipe needs an interval on which a and b are stetig (no gap) and which contains the start point x₀; the solution holds only there. a = 3/x, y(1) = 1: x > 0. a = 1/(x − 2), y(0) = 1: x < 2.
+### 30-1 scenes 13, 14 and summary (day 36; story complete, 14 scenes; exam open)
+- C with start point not at 0: y = x²/5 + C·x^(−3): y(1) = 1: C = 4/5 (y = x²/5 + (4/5)x^(−3), x > 0); y(1) = 2: C = 9/5; y(2) = 1: 4/5 + C/8 = 1, C = 1,6 (times 8). y = x/3 + C/x², y(1) = 2: C = 5/3.
+- Allgemeine Lösung = one fitting solution + homogeneous part C·e^(−A). If the integral is hard: check a proposal by putting it in. y' = −2xy + (1 + 2x)eˣ: y-term to the left, a = 2x; y = eˣ fits; general y = eˣ + d·e^(−x²). y = x solves y' + 2xy = 1 + 2x²: y = x + Ce^(−x²). y = 3 solves y' + 2xy = 6x, y(0) = 5: y = 3 + 2e^(−x²).
+- Difference of two solutions of the same inhomogeneous equation solves the homogeneous one (y₁ − y₂ = C·e^(−A)).
+- All in one: y = e^(−A(x))·(∫ b(x)·e^(A(x)) dx + C), A' = a. Steps: bring to the form, homogeneous solution, vary the constant, c' = b·e^A, integrate with + C, times e^(−A), Anfangsbedingung gives C. a and b stetig on the interval.
+### Reviews day 36, 09:49-11:44 (eleven rounds, 5/5 each)
+- Bohr: H-α (n = 3 to 2) is rot, small jump = little energy. 5 to 2: 13,6·0,21 = 2,86 eV. Free the electron from n = 3: 1,51 eV. Coulombkraft = Radialkraft.
+- f crosses the x-Achse from above to below: F has a Hochpunkt. ∫ from 1 to b of 1/x² = 1 − 1/b, never above 1 (0,9: b = 10). Rod λ = 5x, 0 to 4 m: M = 40 kg.
+- Moments: 50·0,3 − 20·0,9 = −3 Nm: turns im Uhrzeigersinn. Skalarprodukt negative: angle stumpf. Angle 90° to 20°: Skalarprodukt grows, |Kreuzprodukt| sinks.
+- Median robust. σ of 2, 6, 6, 10: √8 = 2,83. Q₁, Q₃ of 2 4 5 7 8 10 13: 4; 10. Lower Ausreisser limit Q₁ − 1,5·(Q₃ − Q₁): 30, 42: 12. r = −6/√(4·25) = −0,6; r = 20/√(10·50) = 0,894; r says nothing about the steepness.
+- Horner: order by falling exponents, zeros for missing powers (4x⁵ − x² + 6: 3 zeros). Newton 3 − 4/8 = 2,5. 2x³ + 5x² − x + 4 at −3: −2.
+- Reibung: Bewegungsenergie to innere Energie. Impuls carried to the wall gives the Gasdruck.
+### 30-1 proof exercise (3 of 3), five more reviews (5/5 each), 20-1 mistake (3 of 3), day 36, 12:00-12:54 (30-1 block exam still open)
+- Order of the lines: y_h, Ansatz y = c(x)·y_h, put in (only the c' term stays), c', c, y. y' + 4y = 21e^(3x): y_h = Ce^(−4x); c'e^(−4x) = 21e^(3x); times e^(4x): c' = 21e^(7x); c = 3e^(7x) + C (divide by 7, not times); y = 3e^(3x) + Ce^(−4x). y' + 5y = 45e^(4x): c' = 45e^(9x), c = 5e^(9x) + C, y = 5e^(4x) + Ce^(−5x) (C also gets e^(−5x)).
+- General: y = c·e^(−A); y' = c'e^(−A) − c·a·e^(−A) (Produkt- und Kettenregel, two parts); c'e^(−A) = b; c' = b·e^A (sign in the exponent turns).
+- Flux: 1 m² = 10 000 cm²: A = 20/10 000 m², B = 0,1 T: Φ = 0,0002 Wb. 80 cm², 0,9 T: 0,0072 Wb.
+- Never multiply an equation by 0 (gives 0 = 0, information lost). 0 = 0: endless many solutions, every pair that fits the first equation fits the second.
+- Argon m = 6,63·10^(−26) kg, 300 K: v = √(3k_BT/m) = 433 m/s. U of 2 mol Helium, 350 K = 3/2·nRT = 8,7 kJ; U of an ideal gas depends only on T. Rigid container, T doubled: p doubled.
+- Work with falling pressure 300 to 100 kPa, 1 to 4 L: area rectangle 300 + triangle 300 = 600 J. Gas does 350 J, ΔU = +150 J: Q = 500 J.
+- T_kalt = (1 − η_C)·T_heiss: 600 K, 0,7: 180 K. T_heiss = T_kalt/(1 − η_C): 300 K, 0,6: 750 K. 400 K/300 K, 800 J: at most 200 J work. Motor η = 0,3, 90 kJ work: Q_h = 300, Abwärme 210 kJ. Wärmepumpe 9 kWh ground + 3 kWh Strom: ε = 12/3 = 4.
+### Review 5/5, 43-2 explain (2 of 2), day 36, 12:55-13:08
+- Elektromotor 93 %: no contradiction to Carnot, he turns no Wärme into Arbeit (the limit is only for Wärmekraftmaschinen). Wärmepumpe 5/35 °C: ε_C = 308/30 = 10,3. ε_C = 8, Gütegrad 0,5: ε = 4, 10 kW Heizleistung needs 2,5 kW. Light in 2 ms: 600 km.
+- Myonen: almost as fast as light, never faster; the classical calculation does not hold for them.
+- Annualisierung = Periodenvolatilität · Wurzel of the Perioden pro Jahr. Stichprobenvarianz = Summe of squared Abweichungen / (n − 1).
+### 30-1 block exam (19/19, day 37), "What do you still know?" and review (5/5 each), day 37, 09:00-09:39
+- First step: solve the homogeneous equation. c' = b·e^(+A), not e^(−A). The y_h terms fall away because y_h solves the homogeneous equation. b = 0: homogen. a, b stetig on the interval.
+- y' + 4y = −12, y(0) = 1: −3 + 4e^(−4x). y' + 2y = 6: 3 + Ce^(−2x), y(0) = 1: 3 − 2e^(−2x). y' − 6xy = 0, y(0) = −3: −3e^(3x²). y' − y = 0, y(0) = −2: −2eˣ. y' + y = x, y(0) = 5: x − 1 + 6e^(−x).
+- y' + y/x = 1 (x > 0): x/2 + C/x; y' + y/x = 0: C·x^(−1). y' − cos(x)·y = 0: Ce^(sin x). y' = −xy + (1 + x)eˣ: eˣ + d·e^(−x²/2). y' = y² + x is not linear: the method does not work.
+- Massendefekt = Zp + Nn − m (Nukleonen first, then minus Kern, positive). Helium: 0,049/6,696 = 0,73 % is missing. 1 p + 2 n: 5,023 − 5,008 = 0,015·10^(−27) kg. To take a Kern apart you need as much energy as was set free when it formed.
+- Radio signal 5,4·10^11 m: 1800 s = 30 min at least. Eigenlänge: system where the body ruht. Hubarbeit 70 kg, 800 m: 549 kJ. F = QE: 3 µC·2000 V/m = 6 mN. E = F/q: 20 mN/5 µC = 4000 N/C.
+### Review 5/5 and 30-1 trainer (3 of 3, day 37, 09:40-09:54)
+- Relativität der Gleichzeitigkeit: whether two events at different places happen at the same time depends on the Bezugssystem; follows from c being the same for all. Plate 5 m x 3 m, 1/γ = 0,8, flying lengthwise: only the length shrinks, 4·3 = 12 m².
+- h = W/(mg): 450 J, 15 kg: 3,06 m. E = W/(Q·s): 6·10^(−5) J, 2 µC, 5 cm: 600 V/m. Probeladung three times as big: force x3, Feldstärke the same.
+- y' − 2xy = 0, y(0) = 2: 2e^(x²). y' + y = 2x, y(0) = 0: 2x − 2 + 2e^(−x). y' + y/x = x, y(1) = 3, x > 0: y_h = C/x, c' = x², c = x³/3 + C, y = x²/3 + (8/3)·x^(−1).
+### Four reviews (5/5 each), day 37, 09:55-10:32
+- γ at 0,5c: 1,15. Stab 5 m measured as 4 m: v/c = √(1 − 0,64) = 0,6. Lichtuhr one way 4·10^(−9) s: d = cT = 1,2 m. d = 3 m, ship flies 4 m: light path 5 m (Pythagoras), v/c = 4/5, γ = 5/3. Length of a flying body: read both ends gleichzeitig.
+- Reibung: work depends on the Weg, not konservativ. Rucksack up and back to the start: Gewichtskraft did 0 work in total. D = F/s: 24 N / 0,15 m = 160 N/m. Spring 150 N/m from 0,2 to 0,4 m: ½·150·(0,16 − 0,04) = 9 J (square first, then subtract).
+- F = −∇E_pot: the force points where E_pot gets smaller. Satellit: E_pot = −GMm/r; at R −6 GJ, at 3R −2 GJ; at 2R −½mgR. Work to height h = 4R: r = 5R, factor 1 − 1/5 = 0,8 times mgR (count from the centre).
+- E = U/s: 300 V, 1,5 cm: 20 000 V/m. Blitz 2 C at 36 million V: W = QU = 7,2·10^7 J = 20 kWh. Feldlinien end at negative charges. Middle between + (left) and − (right): both fields point right and add. Fields 8 east and 15 north: 17 kN/C. Fluss: only enclosed charge, 9 − 3 = 6 nC: 678 N m²/C. Coulomb 4 µC, 5 µC, 0,6 m: 0,50 N.
+## 17-1 Aufladen eines Kondensators (day 37; story complete, 12 scenes, 41/41; block exam still open)
+- Circuit: Quelle U0, Schalter, Widerstand R and Kondensator C in one loop (in Reihe). At the moment of switching on the Kondensator is empty, U_C = 0, the whole voltage lies at R (9 V source: 9 V at R). The empty Kondensator acts like a Kurzschluss: only R limits the current; without the Vorwiderstand the current would be unlimited. So the current is biggest right at the start.
+- Anfangsstrom I0 = U0/R (does not contain C: double C, same I0, only charging takes longer). 12 V, 10 kΩ: 1,2 mA. 9 V, 4,5 kΩ: 2 mA. 6 V, 2 kΩ: 3 mA.
+- Zeitkonstante τ = R·C; first change to Ohm and Farad (1 kΩ = 10³ Ω, 1 µF = 10^(−6) F). R double: τ double, same for C; R x3 and C /3: τ the same. 10 kΩ, 100 µF: 1 s. 47 kΩ, 20 µF: 0,94 s. R = τ/C: 2 s, 250 µF: 8 kΩ. C = τ/R: 0,2 s, 1 kΩ: 200 µF.
+- Ladespannung U_C(t) = U0(1 − e^(−t/τ)), U_C(0) = 0. First divide t by τ. Rises exponentially, first fast, then slower and slower, asymptotically to U0. After 1τ 63 % (not half), 2τ 86 %, 3τ 95 %; each τ closes 63 % of the gap that is still missing. 12 V after 1τ: 7,59 V. 20 V, τ = 3 s, 6 s: 17,3 V.
+- Why slower: at R only U0 − U_C is left, I = (U0 − U_C)/R sinks. 12 V, U_C 4 V, 2 kΩ: 4 mA. 15 V, 9 V, 3 kΩ: 2 mA. Backwards U_C = U0 − R·I: 10 V, 2 kΩ, 1,5 mA: 7 V.
+- Ladestrom I(t) = I0·e^(−t/τ): falls exponentially to 0, never quite 0. After 1τ 37 %, after 4τ 1,8 %. I0 = 8 mA, τ = 2 s, 3 s: 1,79 mA. 3 mA, 3τ: 0,15 mA. Voltage rises, current sinks; the shares add to 100 %: I at 20 % of I0 means U_C = 80 % of U0.
+- Herleitung: R·I + U_C = U0; I = C·U_C' (change of the charge); so τ·U_C' + U_C = U0. At the start U_C' = U0/τ (steepest). Trennung der Variablen: U_C'/(U0 − U_C) = 1/τ. Integrate over time: −ln(U0 − U_C) = t/τ + K (the minus of ln comes from the minus before U_C; with U0 + U_C it would be +ln(U0 + U_C)). Startwert U_C(0) = 0 fixes K = −ln U0. Then ln(U0 − U_C) = ln U0 − t/τ, e-function: U0 − U_C = U0·e^(−t/τ), so U_C = U0(1 − e^(−t/τ)). If already charged to U1: only K changes, K = −ln(U0 − U1); τ stays.
+- In theory U0 is never quite reached; in practice voll after 5τ (over 99 %). τ = 1 s: 5 s. 40 µF, 50 kΩ: τ = 2 s, 10 s.
+- Ladung Q = C·U_C, Q(t) = C·U0(1 − e^(−t/τ)), at the end Q = C·U0. 50 µF, 6 V: 0,3 mC. 330 µF, 20 V: 6,6 mC.
+- Time for a share p of U0: e^(−t/τ) = 1 − p, t = −τ·ln(1 − p). 80 %: −τ·ln(0,2) = 1,61τ. 90 %: −τ·ln(0,1) = 2,30τ. Half, τ = 4 s: −4·ln 0,5 = 2,77 s (less than one τ).
+- Read τ from the curve: (1) Tangente at t = 0 cuts the line U = U0 exactly at t = τ (3 s: voll after 15 s). (2) take 63 % of the end value, the time there is τ: end 8 V, 63 % = 5 V. End 20 V, 12,6 V after 0,6 s, R = 3 kΩ: τ = 0,6 s, C = 200 µF.

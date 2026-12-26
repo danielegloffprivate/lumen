@@ -1722,3 +1722,248 @@
 ### Review day 33 (12:17), 5/5; repetition B06-1 "Hit the curve" (2/3)
 - Triangle (−1|3),(4|0),(2|6): det 5·3−(−3)·3=24, area 12. sin15°=sin(60°−45°)=(√6−√2)/4≈0,2588. Kosinussatz drawing: h=b·sin γ, piece on the ground x=b·cos γ (b=6, 30°: h=3, x=3√3). Klasse with Mitte 42, Breite 12: [36,48). 2x²+12x=14 → x²+6x=7, add 9.
 - Cubic from Nullstellen + point: a(x−x₁)(x−x₂)(x−x₃), insert the point for a. Zeros −3, 0, 2 through (−2|8): a=1. Berührt at −2 (Klammer twice), schneidet at 2, through (0|−4): 0,5(x+2)²(x−2). Zeros −2, 0, 2, falling at the right end: −x(x+2)(x−2).
+### B45-1 exercise "build F from f" (3/3), exam passed (19/19) (day 33); trainer still open
+- Build F from the graph of f: start at F(0), add the area of each strip (below the x-Achse negative): F(b)−F(a)=∫_a^b f(x)dx. f = 3, −2, 3, 2, 0 at x=0…4 (straight pieces), F(0)=−2: strips 0,5; 0,5; 2,5; 1 → F = −1,5; −1; 1,5; 2,5. f constant 3, −3, −2, −1, F(0)=0: 3; 0; −2; −3. Where f is konstant, F rises or falls gleichmässig.
+- f = Parabel open downwards with Nullstellen −2 and 0: F falls, has a Tiefpunkt at −2, rises, Hochpunkt at 0, falls. F and f do not have the same Nullstellen; f rising does not mean F rising.
+- Exam: F(0)=2, G(0)=−8 → G(x)−F(x)=−10 everywhere. −3x³+x²+2 → −9x²+2x. 4x⁵−7 → 20x⁴. x⁴/4−19 belongs to x³. x²+3 and x² have the same f. Die Menge aller Stammfunktionen = unbestimmtes Integral. F2 is also one ⟺ F2=F1+C (not C·F1, not +Cx).
+### Reviews day 33 (12:58, 13:30), 10/10; explain B36-2 (2/2)
+- Triangle on the x-Achse (0|0),(9|0),(−5|k), area 27: ½·9·k → k=6 (only the height counts). (0|0),(4|2),(k|0), area 7: |k|=7 → k=±7.
+- cos(α−β)=cosα cosβ + sinα sinβ (0,6·0,8+0,8·0,6=0,96); cos(α+β) has minus: cos(60°+30°)=0. a=3, b=5, γ=120°: c²=34+15=49, c=7. cos γ negative → γ stumpf.
+- Histogramm 20 bis unter 50 with 9 persons: height 9/30=0,3. Data where every Zwischenwert is possible: stetig.
+- 3x²+6x=−2 divided by 3: x²+2x=−2/3 (right side too). x²+8x−20=0 → (x+4)²=36 → x=2, −10.
+- Summenregel: gliedweise ableiten, (g+h)'=g'+h'. Äussere Funktion u = applied to the result of the inner function.
+### Trainer B45-1 (3/3) – block B45-1 complete (day 33); reviews day 33 (13:45, 14:13), 10/10
+- Last angle in a triangle: Winkelsumme 180°. Automarken = categories → Säulendiagramm with gaps; Grösse, Zeit, Gewicht stetig → Histogramm. 2x²+20x=22 → x²+10x=11 → (x+5)²=36. Do not forget the root of D. 4x²−12x+9=0: D=0, x=−b/(2a)=1,5. 3x²+2x−8=0: D=100, x=4/3, −2. 4 books: 4!=24 orders. 24x³+36x²=12x²(2x+3).
+- −x⁵+7 → −5x⁴; −4x³+4x²+4 → −12x²+8x.
+- F1=x³+2, F2=x³+c, F1−F2=9 → 2−c=9, c=−7.
+## B45-2 Stammfunktionen bilden und die Konstante bestimmen, "Die Werkstatt der Rückwärts-Regeln" (day 33, scenes 1–6 of 12)
+- Potenzregel backwards: raise the exponent by 1, divide by the NEW exponent: x² → x³/3 + C; x⁴ → x⁵/5; x⁸ → x⁹/9 (dividing by 8 = typical mistake); x = x¹ → x²/2. Always do the Probe: differentiate F, you must get f.
+- Faktorregel: a factor stays: 2x² → (2/3)x³; 4x³ → x⁴; 3x⁵ → x⁶/2; 10x³ → 2,5x⁴.
+- Summenregel: gliedweise. x³+x⁵ → x⁴/4+x⁶/6. A single number gets an x (5=5x⁰ → 5x). 6x²+8x+5 → 2x³+4x²+5x; 4x−x⁶ → 2x²−x⁷/7; 12x³−6x+7 → 3x⁴−3x²+7x. 3x²+4, C=0: F(2)=8+8=16.
+- Fractions: write as a negative power. 1/x⁵=x⁻⁵ → x⁻⁴/(−4) = −1/(4x⁴)+C (the minus comes from the new exponent). 1/x⁴ → −(1/3)x⁻³. 6/x³ → −3/x².
+- Roots: exponent as a fraction. ⁴√x=x^(1/4) → new exponent 5/4, dividing by 5/4 = times 4/5: (4/5)x^(5/4)+C. ⁵√x: new exponent 6/5=1,2.
+- Exception n=−1: the Potenzregel would divide by 0. ∫1/x dx = ln|x|+C (since (ln x)'=1/x for x>0). ∫(4/x+2x)dx = 4ln|x|+x²+C.
+- e^(bx) → (1/b)e^(bx)+C: e^(3x) → (1/3)e^(3x); 7e^(2x) → (7/2)e^(2x); 10e^(5x) → 2e^(5x).
+- sin x → −cos x + C (since (−cos x)'=sin x); cos x → sin x + C. Factors stay: 6sin x+2cos x → −6cos x+2sin x; 4cos x−3sin x → 4sin x+3cos x.
+### B45-2 scenes 7–12, story complete (day 34), 42/42, last 5/5; exercise, exam, trainer still open
+- A point fixes C (it changes nothing about f): 1. general F with +C, 2. insert the point F(x₀)=y₀, 3. solve for C, 4. write F, Probe. All curves F+C have the same derivative, only one goes through the point.
+- f=2x+3 through (1|0): x²+3x+C, 1+3+C=0, C=−4. 2x²−x+C through (2|10): 8−2+C=10, C=4. 2x−6 through (3|1): 9−18+C=1 → x²−6x+10. 9x²+2x through (1|9): 3x³+x²+5. 6x² through (1|7): C=5.
+- With e: e⁰=1, not 0! 6e^(2x), F(0)=1: 3e^(2x)+C, 3+C=1, C=−2. 8e^(4x), F(0)=0: 2e^(4x)−2. 10e^(5x), F(0)=7: C=5.
+- Negative points: use Klammern. 6x²−1 through (−1|2): 2·(−1)³−(−1)+C=−1+C=2, C=3. 4x through (−2|5): 2·4+C=5, C=−3. x³−2x²+C through (−1|0): −1−2+C=0, C=3.
+- Änderungsrate → Menge = integrate: V'(t)=30−t (Liter/min) → V(t)=30t−½t²+C. C = Anfangswert V(0): empty bath C=0, already 20 l: C=20. V(12)=360−72=288 l; rate·time (30·12) would be too much, because the flow gets weaker. V'=40−2t → 40t−t²+C. V'=20−t, empty: V(10)=200−50=150. V'=50−2t, 30 l at start: V(10)=500−100+30=430.
+- Speed is the Änderungsrate of the Weg: s'(t)=6t, s(0)=0 → s=3t², s(5)=75 m (30·5 too much, it only gets faster).
+- Remember page: ∫xⁿdx = 1/(n+1)·x^(n+1)+C, n≠−1; ∫1/x dx = ln|x|+C; ∫a·f(x)dx = a·∫f(x)dx; sums and differences gliedweise; ∫e^(bx)dx = (1/b)e^(bx)+C; ∫sin x dx = −cos x+C; ∫cos x dx = sin x+C.
+### Review "What do you still know?" day 34 (09:11), 5/5
+- Tangent f=x²−3x at 1: f(1)=−2 is the y-value, f'(1)=−1 the slope: y=−1(x−1)−2=−x−1; y=−2(x−1)−1 has them swapped. f=4x−x² at 1: y=2x+1. Waagrechte Tangenten at Hochpunkt, Tiefpunkt, Sattelpunkt (f'=0).
+- b=4, c=7, α=110°: cos negative, so add: a²≈65+19,15, a≈9,17. Two Stammfunktionen of the same function differ only by a Konstante.
+### B45-2 exercise "Which line follows?" (3/3), exam passed (19/19) (day 34); trainer still open
+- Order: all F with +C → insert P → calculate → solve for C → C into F, then Probe F'=f. 3x²+5 through (3|37): 42+C=37, C=−5. 6x²+2 through (1|7): 2x³+2x+3. 6x²−4 through (−2|1): −8+C=1, C=9. Typical slips: not dividing by the new exponent, deriving instead of integrating, wrong sign when solving for C.
+- 5e^(3x), F(0)=0: (5/3)e^(3x)−5/3. 1/x³ → −½x⁻²+C. ³√x → (3/4)x^(4/3)+C. 2/x+3/x² → 2ln|x|−3/x+C. 6x²−4x with F(2)=10: 2x³−2x²+2.
+### Repetition day 34 (09:36): B36-2-type slope setting (3/3)
+- Set f' point by point: f=−x⁴/8+x²−1 → f'=−x³/2+2x (the Konstante only shifts f). −x²/2−x−5/2 → −x−1 (parabola gives a Gerade, 0 at the Scheitel). x³/3−4x → x²−4; where f is waagrecht, f' has a Nullstelle.
+### Review day 34 (10:15), 5/5; explain B45-1 (1.5/2)
+- P_B(A) = P(A|B) = bedingte Wahrscheinlichkeit; the Bedingung B makes the Menge of possible results smaller. In the tree the Ast from B to A carries P_B(A).
+- sin z=0,6: z₁≈0,6435, z₂=π−z₁≈2,50. sin(2x+40°): replace the whole argument by z = Substitution, undo at the end = Rücksubstitution. (−3;2;5)·(4;−1;2)=−12−2+10=−4.
+- Integrieren = finding a Stammfunktion, colloquially «Aufleiten». Mittelwertsatz = theorem of the Differenzialrechnung that shows: f'(x)=0 everywhere → f konstant.
+### Review day 34 (10:29), 4/4 answered; trainer B45-2 (3/3) – block B45-2 complete (day 34)
+- Die at most 5: possible 1–5, even 2 and 4 → 2/5. Ast from R to S carries P_R(S); P(R∩S) belongs to the whole Pfad. sin z=√2/2: 45° and 135°. cos(3x−30°)=1: inside 0° → x=10°. Skalarprodukt needs two vectors with the same number of components.
+- 10x → 5x². 2x−2 through (2|8): C=8. −3x²+6x through (−1|−8): −x³+3x²−12.
+## B46-1 Grundintegrale: Stammfunktionen der elementaren Funktionen, "Der Rückwärts-Detektiv" (day 34, scenes 1–8)
+- F is a Stammfunktion of f if F'(x)=f(x). Probe: always derive F, f must come out.
+- xⁿ → x^(n+1)/(n+1) (n≠−1): exponent +1, divide by the NEW exponent. x⁵ → x⁶/6; x⁹ → x¹⁰/10.
+- 1/x = x⁻¹: Potenzregel fails (division by 0). → ln|x|; a factor stays: 4/x → 4ln|x|; for x>0 no Betragsstriche needed.
+- Disguised powers: 1/x² = x⁻² → −1/x (dividing by a negative number gives the minus). x⁻⁴ → −(1/3)x⁻³. 12/x⁵ → −3/x⁴. √x = x^(1/2) → (2/3)x^(3/2) (divide by 3/2 = times 2/3); 9√x → 6x^(3/2); 6√x → 4x^(3/2).
+- eˣ → eˣ, factor stays (7eˣ → 7eˣ).
+- aˣ → aˣ/ln a, because (aˣ)' = aˣ·ln a; 5ˣ → 5ˣ/ln 5; for eˣ not visible since ln e=1. Do not mix up: x⁶ (x below) → x⁷/7 Potenzregel; 6ˣ (x in the exponent) → 6ˣ/ln 6.
+- sin x → −cos x; cos x → sin x (only sin gets the minus). 2sin x → −2cos x.
+- Mixed: every part its own rule. 2eˣ+3cos x → 2eˣ+3sin x. −5sin x → +5cos x (double minus). cos x−sin x → sin x+cos x. 6cos x−7sin x → 6sin x+7cos x.
+- F known, f wanted: derive. F=x³+2cos x → 3x²−2sin x; F=4eˣ−3cos x → 4eˣ+3sin x; F=x³/3+x² → x²+2x.
+- Summenregel (term by term) and Faktorregel (factors stay): 6x²−4x+3 → 2x³−2x²+3x. 9x²+2x−5 → 3x³+x²−5x. 8x³−3x²+6 → 2x⁴−x³+6x. 12x²−2x+1 with C=0: F=4x³−x²+x, F(2)=30.
+### Reviews day 34 (10:48, 11:12, 11:29), 15/15
+- P_B(A)=P(A∩B)/P(B): 0,27/0,6=0,45; 0,3/0,5=0,6 (0,3/0,8 would be P_A(B)). 12-sided die, B divisible by 3, A >5: 3/4.
+- Multiplikationssatz = first Pfadregel, comes from rearranging P_B(A). 70 % menu, 30 % of them dessert: 21 %. Coin chooses the urn: ½·½+½·¼=3/8.
+- Slope 8 %: α=arctan 0,08≈4,6°. sin z=c with 40°: twin 140°, k=−1: −220°. sin z=−0,6 in [0,10π): 5 periods, 10 solutions.
+- Period of sin(5x+20°)=360°:5=72°; cos(ax) period π/3: a=2π/(π/3)=6. sin(2x+10°)=½ in [0°,180°): 10° and 70°.
+- Right angle at B: BA·BC=0; A(2|0), B(4|3), C(7|y): y=1. (−2;x;1)·(3;4;2)=12: x=4.
+### B46-1 scenes 9–16, story complete (day 34), 53/53, last 5/5
+- Konstante: x² and x²+10 have the same Ableitung 2x (same slope everywhere) → never eindeutig; with F also F+C. On an Intervall these are all Stammfunktionen.
+- Find C with a point: 5sin x, F(0)=2: −5cos x+C, cos 0=1 → C=7. 3x²+2, F(1)=10: x³+2x+C, C=7. 2sin x, F(0)=3: C=5. 4cos x, F(0)=9: sin 0=0 → C=9. 6x²−2, F(2)=5: 2x³−2x, C=−7.
+- Graph: f above the x-Achse → F rises; below → F falls; where f crosses the Achse → F has Hoch- or Tiefpunkt. Whether f itself rises does not matter; Nullstellen of F say nothing (+C shifts). f positive but getting smaller: F rises, slower and slower.
+- Area: if f is not below the x-Achse from a to b: ∫_a^b f(x)dx = F(b)−F(a), upper minus lower limit, C drops out. F(2)=3, F(5)=11 → 8. x²/2 from 0 to 4: 64/6≈10,67. ∫₁³(3x²+2x)dx=36−2=34.
+- ∫₀^b xⁿ dx = b^(n+1)/(n+1). Rectangle b·f(b): under x²/2 a third of it (32 → 10,67), under x³ a quarter (∫₀³x³=81/4=20,25 of 81).
+- 5/x from 2 to 6: 5ln6−5ln2=5ln3≈5,49; only the ratio of the limits counts: ln b−ln a=ln(b/a). ∫₁⁴1/x=ln4≈1,39 (ln1=0). ∫₃¹²2/x=2ln4≈2,77.
+- sin(ax) → −(1/a)cos(ax) (divide by a, don't multiply): 10sin(5x) → −2cos(5x). First Bogen of sin(ax) ends where ax=π: sin(3x) at π/3. RAD on the calculator! 4sin(2x), 0 to π/2: F=−2cos(2x), 2−(−2)=4. sin x, 0 to π: 2. 5sin x: 10. 6sin(3x), first Bogen: 4.
+- Remember page: table above + Faktorregel a·f → a·F, Summenregel f+g → F+G; aˣ needs a>0.
+### Review day 34 (11:56), 5/5
+- P(M)=P(M∩V)/P_M(V)=0,12/0,25=48 %. P_A(B) from P_B(A): Schnitt 0,5·0,8=0,4, then /P(A)=0,64 → 0,625.
+- cos z=c, |c|<1: two solutions per Periode, z₁ and 2π−z₁. Basislösungen 20°, 50°, Periode 90°: up to 180° also 110°, 140° (largest 140°).
+- Angle between (1;2;2) and (2;−1;2): cos φ=4/9, 63,6°.
+### Repetition day 34 (12:17): "find the mistake" Produkt-/Quotientenregel (3/3)
+- 2x/(x+3): the Nenner must be squared: (2(x+3)−2x)/(x+3)² = 6/(x+3)². (2x−1)/(x+3): u'v first, then minus uv' → 7/(x+3)² (wrong order gives −7). x² sin x → 2x sin x + x² cos x, (uv)'=u'v+uv'.
+### B46-1 exercise "build F from f" (3/3) (day 34)
+- f=1−x² (Nullstellen −1, 1): F falls, rises between −1 and 1, falls again; at Nullstellen of f the F has Extrempunkte. Shift F up/down → still a Stammfunktion.
+- f=−2sin x, F(0)=−1: F=2cos x−3 (0: −1, π/2: −3, π: −5, 3π/2: −3, 2π: −1). f=3x²−6, F(0)=−1: F=x³−6x−1 (−2: 3, −1: 4, 1: −6, 2: −5).
+### B46-1 exam passed (18/18) (day 34); trainer still open
+- F=x⁴−cos x belongs to f=4x³+sin x. 6x²+6x+1 → 2x³+3x²+x. x⁻³ → −½x⁻². 10ˣ → 10ˣ/ln 10. cos x is NOT a Stammfunktion of sin x (−cos x is). 3x²: x³, x³+5, x³−π yes, 3x³ no.
+- 5/x+2eˣ → 5ln|x|+2eˣ. −8eˣ−7cos x → −8eˣ−7sin x. 2/x−sin x (x>0) → 2ln x+cos x. 4cos x−2sin x → 4sin x+2cos x. 3√x → 2x^(3/2). 6x²−4x+3 → 2x³−2x²+3x.
+### Review day 34 (12:57), 5/5; trainer B46-1 (3/3) – block B46-1 complete (day 34)
+- P(X)=0,6, P(Y)=0,5, Schnitt 0,2: P_X(Y)=0,2/0,6=1/3, P_Y(X)=0,4. Missing branch: 0,46=0,4·0,7+0,6·x → x=0,3.
+- 3sin(2x)=2 in [0,1]: z≈0,730, x≈0,36 (Zwilling 1,21 outside). |(6;−2;3)|=√49=7. a and c with different signs → D always positive, two solutions (3x²−x−8=0).
+- 12√x → 8x^(3/2). 2eˣ+7cos x → 2eˣ+7sin x. 6/x−8sin x (x>0) → 6ln x+8cos x.
+## B46-2 Lineare Substitution: Stammfunktionen von f(ax+b), "Die Werkstatt der inneren Funktionen" (day 34, story complete 10/10, 38/38, last 5/5; exercise, exam, trainer open)
+- Rule: ∫f(ax+b)dx = (1/a)·F(ax+b)+C, F Stammfunktion of f, a≠0. Steps: 1. outer function → its Stammfunktion, 2. inside ax+b stays unchanged, 3. divide by a (inner Ableitung).
+- Why 1/a: deriving F(ax+b) gives the extra factor a (Kettenregel: (−cos 3x)'=3sin 3x), 1/a cancels it. b has no influence. a=1: no factor, sin(x+9) → −cos(x+9). Probe: derive with the Kettenregel, must give f(ax+b).
+- sin(3x) → −⅓cos(3x). sin(x/2) → −2cos(x/2) (divide by ½ = times 2). F=−(1/7)cos(7x) belongs to f=sin(7x).
+- Potenz: (2x−3)⁸ → ½·(1/9)(2x−3)⁹=(1/18)(2x−3)⁹. (3x+1)⁴ → (1/15)(3x+1)⁵. (4x+3)⁵ → (1/24)(4x+3)⁶. (2x+1)⁶ → (1/14)(2x+1)⁷ (mistake: forgetting the ½).
+- e: e^(3x+7) → ⅓e^(3x+7); e^(2x+4) → ½e^(2x+4); e^(x/3) → 3e^(x/3). e^(3x) itself is wrong as its own Stammfunktion.
+- a negative → factor negative: cos(−x−13) → −sin(−x−13); e^(−4x) → −¼e^(−4x); (7−x)² → −⅓(7−x)³ (sign of x counts, a=−1); sin(5−2x) → +½cos(5−2x) (two minus = plus); (1−2x)³ → −⅛(1−2x)⁴.
+- 1/(ax+b): Potenzregel fails → (1/a)ln|ax+b| (natürlicher Logarithmus). Zähler stays as a factor: 15/(5x+2) → 3ln|5x+2|; 8/(4x−1) → 2ln|4x−1|; 12/(3x+7) → 4ln|3x+7|. Klammer positive: Betragsstriche may be left out.
+- Vorfaktor stays, multiplied by 1/a: −5sin(3x−2) → (5/3)cos(3x−2); 6cos(2x+1) → 3sin(2x+1); ½(10x+1)² → ½·⅓·(1/10)=(1/60)(10x+1)³; ¼(6x−5)² → (1/72)(6x−5)³.
+- C from F(0): 6cos(3x), F(0)=1: F=2sin(3x)+C, sin 0=0 → C=1. 4sin(2x), F(0)=3: F=−2cos(2x)+C, cos 0=1 → −2+C=3, C=5. 10sin(5x), F(0)=1: −2cos(5x)+3. 8cos(2x), F(0)=3: 4sin(2x)+3.
+- ONLY for linear inner functions: only then the inner Ableitung is a fixed number. cos(x³), (x²+1)⁴, sin(√x) don't work; sin(x²)/(2x) is NOT a Stammfunktion of cos(x²). e^(6−5x) works (a=−5).
+- Area of one Bogen (RAD): end where the inside = π, then F(b)−F(a). 5sin(4x): end π/4, F=−(5/4)cos(4x), area 2,5. sin(2x): 1. 6sin(3x): end π/3, 4. ∫₀¹e^(2x)dx=½e²−½≈3,19 (F(0)=½, not 0).
+### Reviews day 34 (13:09, 13:37, 14:01), 15/15
+- P(Schnitt)=row × conditional: 0,6·0,5=0,3. Bayes: 25 % Karten (80 % pass), others 40 %: P(pass)=0,5, without Karten 0,3/0,5=0,6. Spam 20 %, "gratis" 60 % / 5 %: 0,12/0,16=0,75. P_B(Ā)=1−P_B(A).
+- 2sin(2x−60°)−1=0 in [0°,180°): z=30°, 150° → 45°, 105°. a·(b+2c)=a·b+2a·c=4−2=2. (2;k)⊥(3;−1): k=6.
+- 3+2i: komplexe Zahlen. 4x²+4x−3=0: D=64, bigger solution ½. 2x²+8=9x+3 → a=2, b=−9, c=5. 15x³+10x²=5x²(3x+2). 4x²−4x=4x(x−1). x²+9x+20: −4, −5. 7x>6x−9 → x>−9 (subtracting keeps the sign).
+### B46-2 exercise "find the mistake" (3/3) (day 35); exam and trainer still open
+- Mistake shown: multiplying by the innere Ableitung, or forgetting it. Right: bei einer linearen inneren Funktion teilst du (zusätzlich) durch die innere Ableitung. 9e^(6x) → (3/2)e^(6x) (not 54e^(6x)). (4x−4)² → (4x−4)³/12, (4x+5)² → (4x+5)³/12 (not /3).
+### Reviews day 35 (09:07, 09:20, 09:32, 09:44), 20/20
+- Mittelwertsatz: theorem with which one shows: f'=0 everywhere → f konstant. Common point of Kurve and Tangente = Berührpunkt (same height, same slope). f=x⁴−2x³+5 → 4x³−6x². f=2x²−5 at x₀=1: Berührpunkt (1|−3) (4 would be the slope). f=x³−4x at −3: height −15.
+- 6x−5=13: first |+5, then |:6, x=3. 4(x+2)=4x+8. Zusammenfassen on one side only is allowed (value stays the same).
+- 2x+y=7, x−y=2 → (3;1). Same coefficient of x for 6x and 4x: kgV 12. 2 Äpfel and 5 Birnen for 9: 2x+5y=9.
+- Three equations, all with the same coefficient of x: subtract I. x+y+z=6, x+3y+2z=11, x−y+3z=10: 2y+z=5, −2y+2z=4 → z=3. y−z=2, −3y+5z=2 → z=4.
+- f=mx through (4|14): m=3,5, f(10)=35. Kerze −1,5x+18=0 → x=12 h. m=0: waagrecht. |x|: stetig but nicht differenzierbar at 0 (Spitze), W=ℝ₀⁺.
+- Scheitel (−2|3): y=2(x+2)²+3. y=−4(x−6)²+9: highest point (6|9), a negative opens down.
+### Repetition day 35: B63-1 "find the mistake" (3/3), explain B46-1 (2/2), B65-3 "Guess" (3/3)
+- Sinussatz: b = a·sin β/sin α: the sine of the Gegenwinkel of the WANTED side stands in the Zähler. a=6, sin α=0,8, sin β=0,4 → 3; a=11, 0,4, 0,8 → 22.
+- Stammfunktion: F with F'(x)=f(x). Integrationskonstante C: any reelle Zahl one may add to a Stammfunktion.
+- Length in space = Pythagoras in three dimensions: √(30²+60²+10²)=67,8. A(0|−1|0), B(3|5|5): √70=8,4. A(4|6|0), B(−6|2|6): √152=12,3. Luftlinie: longer than the longest part, shorter than all together.
+### Reviews day 35 (09:57, 10:14, 10:20, 10:31), 20/20
+- x/3−2=x/4+1: Hauptnenner 12 → 4x−24=3x+12, x=36 (−2 and 1 are multiplied by 12 too). Never divide both sides by 0. 5x=2x: do not divide by x (x can be 0); |−2x: 3x=0, x=0. 18x=60+13x → 12.
+- (2;1) and (1;−3) to (4|−5): 1-mal and 2-mal; both rows must fit. 3x+2y=16, 4x−3y=10: 3·I+2·II, 17x=68, x=4, y=2. Geraden aufeinander = identisch (true statement without Variablen). x−2y=3, −3x+6y=c: c=−9 gives unendlich viele Lösungen, any other c parallel.
+- Three equations: line 0=k−4: only k=4 is not unlösbar. x+y+z=2 and 2x+2y+2z=6: no solution (0=2). Gauss-Verfahren: first row stays, build the Treppe row by row, then insert from bottom to top. b=c+1 in −4b+7c=8: −4c−4+7c=8.
+- y-Achse −2, 4 right 3 up: 3/4·x−2. 12 % Steigung: tan⁻¹(0,12)=6,8° (not 12°). 30°: tan 30°=0,577, about 58 %. 12x=5x+63 → 9.
+- 4|x+3|−2 at −10: left of the Spitze, slope −4. 3|x−2| left: −3(x−2)=−3x+6. V-Spitze: Knick, no Ableitung (left −a, right a). y=a√(x−u)+v begins at (u|v): 2√(x−4)+1 at (4|1).
+### Repetition day 35: B63-2 (3/3), B34-3 h-Methode (2/3), B97-2 Histogramm (3/3), B02-1 (3/3)
+- Solve a formula: take away from outside to inside what stands at the wanted letter. 90°: a²=c²−b² → b=√(c²−a²), c=√(a²+b²). A=½ab·sin α → ·2, :(b·sin α) → a=2A/(b·sin α).
+- √x with h-Methode: einsetzen → erweitern with N=√(x+h)+√x → 3. binomische Formel in the Zähler: (x+h)−x → h/(h·N) → 1/(√(x+h)+√x) → h→0: 1/(2√x). √(x+h)−√x is not √h.
+- x³: (x+h)³=x³+3x²h+3xh²+h³ → x³ falls out → h ausklammern → kürzen: 3x²+3xh+h² → 3x². 3xh contains h and goes to 0 completely.
+- 2/x: einsetzen → gemeinsamer Nenner (2x−2(x+h))/(x(x+h)) → −2h/(x(x+h)) → h kürzen → −2/(x(x+h)) → −2/x². The function falls, so the Ableitung is negative.
+- Histogramm: height = Häufigkeitsdichte, Anzahl = Fläche = height · width; total N = sum of the areas. A high narrow rectangle can count less than a flat wide one. 0–10 height 5: 50; 10–15 height 1: 5; 15–25 height 2: 20; N=75.
+- Quadratische Ergänzung: divide first by the number at x²; constant to the other side; + square of half the number at x; als Quadrat schreiben; ±√. x²−10x−39=0: (x−5)²=64 → 13, −3. 4(x−3)²+6=70: do not expand, −6, :4, ±4 → 7, −1. 3x²+12x+9=0: :3, (x+2)²=1 → −1, −3.
+### Reviews day 35 (10:47, 11:01, 11:15, 11:30), 20/20; explain B45-2 (2/2)
+- Quadrieren can give Scheinlösungen: afterwards always insert into the Ausgangsgleichung. √(x²)=|x|, not simply x: √((−13)²)=13.
+- 4x+y=5, 8x+3y=13: II−2·I gives y=3, x=½. x+2y+z=8, 3x+7y+5z=29, 2x+5y+6z=25: II−3·I y+2z=5, III−2·I y+4z=9, z=2. Abos 0,4x+20=0,9x+5: x=30, both 32 Franken.
+- Platz 24 by 7: diagonal 25, saves 6 m. Distance A(−3|1), B(2|−11): 13; P(2|−1|5), Q(4|5|−4): √121=11. Sicht from height h: s=√(2Rh+h²), R=6371 km, h in km too: 100 m → 35,7 km.
+- Height = Abstand·tan(angle): 30·tan 40°≈25,17 m. Schatten = height/tan(angle): 12/tan 35°≈17,14 m. Beam 8 up, 6 across: angle at the top (to the Senkrechte) arctan(6/8)=36,87°.
+- Ziel = Start + Bewegung; Start = Ziel − Bewegung: 4−(−5)=9. k(6;−15)=(−4;10): k=−2/3, check both components. k(2;−1)+2(1;3)=(8;3): k=3.
+- 2a→−5b→=0→: a→=2,5b→. Only r=s=0 → linear unabhängig. If in all vectors the first two components are equal, they are equal in every Linearkombination too: (7;c;4) → c=7.
+- Faktorregel: ∫a·f dx = a·∫f dx. Differenzregel: ∫(f−g)dx = ∫f dx − ∫g dx (gliedweise).
+### Repetition day 35: B02-2 "Do this on both sides" (3/3), B101-2 guess (3/3)
+- 3x²−13=14: +13, :3, ±√ → ±3. 3x²+6x−24=0: first :3, +8, +1, (x+1)²=9, ±√, −1 → 2, −4. 4x²=32x: −32x, 4x(x−8)=0, Nullprodukt → 0, 8 (dividing by x would lose x=0).
+- Lotto 6 of 49: 49·48·47·46·45·44/720 ≈ 14 Mio Tipps (720 = 6·5·4·3·2·1 orders); 6 of 45: ≈ 8,15 Mio. Two dice, sum at least 5: 1−6/36=30/36=83,3 %; the 7 is the most frequent sum.
+### Repetition and reviews day 35 (11:38–12:29): Ausklammern (3/3), B101-1 match (5/5), B59-1 "find the mistake" (3/3), explain B104-2 (1,5/2), reviews 20/20
+- 3x²=18x: −18x, 3x(x−6)=0, Nullprodukt → 0, 6. 5x²=25x → 0, 5. 5x²=35x → 0, 7.
+- cos(α+β) needs MINUS: sinα=3/5, cosα=4/5, sinβ=5/13, cosβ=12/13: 48/65−15/65=33/65. sinα=4/5, sinβ=12/13: 15/65−48/65=−33/65. sinα=4/5, sinβ=5/13: 36/65−20/65=16/65.
+- Baumdiagramm = Darstellung eines mehrstufigen Zufallsexperiments mit Ästen und Wahrscheinlichkeiten. Satz der totalen Wahrscheinlichkeit: do not forget the words "für eine Zerlegung B₁,…,Bₙ von Ω".
+- Elementarereignis = Ereignis with exactly one Ergebnis, e.g. {e}. Unmögliches Ereignis = ∅, never happens. {1;2}∪{2;5}={1;2;5}, {1;2}∩{2;5}={2}.
+- Pythagoras: Hypotenuse 25, Kathete 7 → √(625−49)=24. Gleichschenklig 10, 10, Grundseite 12: the height halves the Grundseite, √(100−36)=8. Kosinussatz 5, 8, 60°: c=7.
+- Ladder: 6 m, 5 m high: arcsin(5/6)≈56,44°; 4 m, foot 1,2 m from the wall: arccos 0,3≈72,54°. sinα=0,96 (spitz) → cosα=√(1−0,9216)=0,28 (not 1−0,96). Hypotenuse 8, 45°: 4√2 (30°: 4; 60°: 4√3).
+- Parallelogramm ABCD: AB→=DC→ (not CD→); D=A+BC→: A(2|1), B(7|2), C(9|6) → D(4|5). Two flights: add first, then the length: (7;−2)+(−2;14)=(5;12) → 13. |(8;y)|=17, y>0 → 15.
+- AB→=(2;3), AC→=(6;9)=3·AB→: A, B, C lie on one Gerade (kollineare Punkte; a real question only from three points on). a→+x→=b→: x→=b→−a→.
+### Repetition and reviews day 35 (12:31–13:21): B61-2 (3/3), B55-2 (3/3), B97-1 trainer (3/3), B04-2 (3/3), reviews 20/20
+- sin(3x)=1/2, 0≤x<2π/3: 3x=π/6 or 5π/6 → x=π/18; 5π/18 (divide by 3, not multiply). cos(3x)=1/2: 3x=π/3 or 5π/3 → x=π/9; 5π/9. 4tan x=4, 0≤x<2π: tan x=1 → π/4 and π/4+π=5π/4 (Tangens: second solution x₁+π).
+- A=½ab·sinα for a: ·2, then :(b sinα) → a=2A/(b sinα). a/sinα=b/sinβ for sinβ: ·sinβ, ·sinα, :a → sinβ=b·sinα/a. Undo from outside to inside.
+- Kreisdiagramm: sectors sum 360° (130°, 180° → 50°). Angle → count: 192/360·30=16; angle → percent: 144/360=40 %; count → angle: 7/40·360°=63°.
+- Linearfaktoren: 1. take out the number in front, 2. Vieta for the bracket: x₁·x₂=q, x₁+x₂=−p (opposite of the number before x), 3. fitting Teiler, 4. a(x−x₁)(x−x₂), front factor stays, signs turn. 3x²+15x−18=3(x+6)(x−1); 4x²+16x−48=4(x+6)(x−2); 4x²+16x−20=4(x+5)(x−1). Probe: put in a Nullstelle, one factor becomes 0.
+- Pythagoras 2,5 and 6 → 6,5. sin=GK/HYP only with a right angle, otherwise Sinussatz/Kosinussatz. E(−1|4|2), F(3|−2|−5): EF→=(4;−6;−7). (2;5),(8;15): k=4 and 3 → not kollinear. k·a→=a→ only for k=1.
+- Absolute Häufigkeiten add up to n; more than n → somebody counted twice. Negative values (Verluste) → no Sektor, use Stäbe.
+- Histogramm: Breite=Anzahl/Höhe: 12/0,8=15. Relative Dichte=(18/60)/20=0,015. Relative Dichte·Breite=Anteil: 10·0,025=0,25, of 80 → 20 values.
+- n Ergebnisse → 2ⁿ Ereignisse: 64 → n=6. When one Ergebnis comes up, exactly half of all Ereignisse occur (Tetraeder shows 3: 8 of 16). Several steps one after the other = mehrstufig.
+- Two dice: sum 8 has 5 pairs; sum at most 4: 1+2+3=6 → 6/36=1/6. Urne 6 red, 4 blue, 5 green: P(not red)=9/15=3/5.
+### Repetition and reviews day 35 (13:22–14:13): B07-2 trainer (3/3), explain B44-1 (2/2), B07-3 "find the mistake" (3/3), B61-1 "Which line follows?" (3/3), reviews 20/20
+- x²−81<0 → −9<x<9. x²+6x+8≤0 → −4≤x≤−2. x²+14x≥3x−30: everything to one side, x²+11x+30≥0 → x≤−6 or x≥−5.
+- 18/x>3: multiplying blindly (18>3x) is wrong; right: (18−3x)/x>0, or 0<x<6 (no negative x solves it). 32/x>4 → 0<x<8. |x−1|<2 → −2<x−1<2 → −1<x<3.
+- cos z=√3/2: z₁=30°, z₂=360°−z₁=330°, both +k·360°. sin z=√3/2: 60°, z₂=180°−z₁=120°. cos z=−√2/2: 135°, 225°. Same Kosinus = same x-Koordinate (mirror at the x-axis); same Sinus = same Höhe (mirror at the y-axis). +k·180° only for the Tangens.
+- Tangente = Gerade that touches the graph in one point and has the same Steigung there; Berührpunkt P(x₀|y₀), y₀=f(x₀).
+- Prozentpunkte = difference of two percentages: 14/56=25 %, 12/30=40 % → 15 Prozentpunkte. For groups of different size compare the Anteil: 450/90 000=0,5 %, 200/25 000=0,8 %. Rest: 50−17−13−11=9 → 0,18.
+- Sektor: 72° of 150 people → 72/360·150=30. 60° = 15 people → 6·15=90 in all.
+- Histogramm: Höhe=8/5=1,6. Dichte 0,6 for the age = on average 0,6 people per year of age. The class with the fewest values can be the highest (4/5=0,8; 9/15=0,6; 15/30=0,5). Counts as heights only when all classes are gleich breit.
+- Würfel "gerade oder grösser als 3": {2;4;5;6} → 2/3 (4 and 6 count once). 4 of 9 numbers: 9·8·7·6/(4·3·2·1)=126. Tripel of 2, 2, 6: 3 (three different numbers: 6). Three dice, sum 4: 3/216=1/72.
+- Quadratische Ergänzung: x²−10x needs (−5)²=25 (half of the number before x, squared). Mitternachtsformel: −b is divided by 2a too. No root is left when D is a Quadratzahl (81; not 50, 20). Parabel completely above the x-axis: D<0.
+### Reviews day 35 (14:14, 14:20), 10/10
+- n=H/h: 18/0,24=75. Kreisdiagramm: from about 7 Sektoren on unübersichtlich → small ones to «Sonstige». Same Anzahl, three times the Breite → Höhe a third: 0,9:3=0,3. All probabilities add up to 1.
+- 3(x+2)²−5=22 → (x+2)²=9 → x+2=±3 → −5; 1. (6±4√5)/2=3±2√5: divide both Summanden, the number under the root stays.
+- (4x+1)(4x−1)=16x²−1. 4x²+12x+9=(2x+3)²: test the Mittelterm 2·2x·3. 3x²−48=3(x+4)(x−4).
+- Abo A 45+2x cheaper than B 10+7x: 45+2x<10+7x → 35<5x → x>7.
+### B46-2 exam passed (19/19) (day 36); trainer still open
+- Exam: cos(−x−13): Korrekturfaktor −1. (5−x)⁴ → −(1/5)(5−x)⁵. (1/16)(40x−3,5)³ → (1/2560)(40x−3,5)⁴. (π/2)e^(7x) → (π/14)e^(7x). −8sin(4x+2) → 2cos(4x+2). Check: derive, ⅓e^(3x+7)·3=e^(3x+7).
+### Reviews day 36 (09:40, 09:47, 09:53, 10:06, 10:12), 25/25; repetition B07-1 "find the mistake" (3/3)
+- Totale Wahrscheinlichkeit: P(A)=Σ P(B_i)·P_{B_i}(A), for a Zerlegung B₁…B_n of Ω.
+- x²+kx+64 is a Quadrat for k=16 (2·8). x²−12x+30: 36 would have to stand there. (5x−2)²=25x²−20x+4. x²−16x+64=(x−8)²; x²−16x−64 and x²+64 are not squares.
+- ⁵√x=x^(1/5) → exponent of the Stammfunktion 1/5+1=1,2. F=x⁶−3 is not a Stammfunktion of x⁵ (F'=6x⁵); right: (1/6)x⁶−3. The Konstante never disturbs.
+- x²+kx+16=0: no real solution for D=k²−64<0 → −8<k<8. 2x²−4x+5=0: D=−24, 0 solutions. x²−8x−9=0: (8±√(64+36))/2. −x²+6x−8=0: first times −1 → 2; 4. x²−11=0: ±√11. 4x²−10x=0: 0; 2,5.
+- Scheitel of (x+2)²−5: (−2|−5). 3x²+10x+8=(3x+4)(x+2) (fields 6x and 4x). 6x²+15x=3x(2x+5). 4(x+¾)(x−1)=(4x+3)(x−1): the 4 goes into exactly one bracket, on both Summanden.
+- Find a: Nullstellen −1, 4, through (3|12): 12=a·4·(−1) → a=−3. Nullstellen −1, 2, 4, through (0|4): 4=8a → a=0,5.
+- Linear: 2x+9>6x−7 → x<4. 8≥x means x≤8 (swap sides: sign turns). −4x<20 → x>−5. 2(x+5)−3<5x−8 → x>5. Dividing by a negative number turns the sign: −5x≤−5 → x≥1; −5x<0 → x>0; −4x>24 → x<−6.
+- ℝ∖[1,3]=(−∞,1)∪(3,∞). x²>49 → x<−7 or x>7.
+### Reviews day 36 (10:19, 10:31, 10:37, 10:50, 11:08), 25/25; repetition B73-1 "find the mistake" (3/3), explain B71-3 (1.5/2), B70-1 "Which line follows?" (3/3)
+- 5x²−10x−40=0: divide by 5 first: x²−2x−8=0, D=36 → −2; 4. x²+8x+16=0: D=0, one solution −4 (doppelt; the minus comes from −b).
+- 5x²−45=5(x+3)(x−3). 3x²−24x+48=3(x²−8x+16)=3(x−4)²: only the last form is vollständig faktorisiert.
+- x²+kx+36 is a Quadrat for k=±12 (D=k²−144=0). x²+8x+c has no reelle Linearfaktoren for c>16 (smallest whole number 17; c=16 still gives (x+4)²). y=x²−4x+7: D=−12, does not meet the x-axis.
+- −3(2−x)=−6+3x. Smallest whole number with x>−2,5: −2. 3x−2≤16 → x≤6: numbers 1 to 6.
+- (x+1)(x−4)<0: −1<x<4, whole numbers 0, 1, 2, 3. (x+6)(x−1)>0: x<−6 or x>1. x²−10<0: −3 to 3, 7 whole numbers. Parabel open upwards, Nullstellen −3, 4: f≥0 for x≤−3 or x≥4 (≥: Nullstellen belong to it). x²−2x+7>0: D=−24, no Grenzen, test x=0: 7>0 → L=ℝ.
+- |2x−4|<x+1: case x≥2: x<5; case x<2: x>1 → 1<x<5. |x−3|<5: distance under 5 from 3 → −2<x<8. (x+5)/(x−1)<2, case x<1: sign turns, x<7, together with x<1 → x<1.
+- Periode = 2π/b: 3sin(6x) → π/3 (3 is only the Amplitude). Highest 9, lowest 3, Periode π/2, rising at x=0: d=(9+3)/2=6, a=9−6=3, b=2π:(π/2)=4 → 3sin(4x)+6. 7sin(4x+π/2)=7cos(4x), at x=0: 7.
+- 3e^(2x)=30 → e^(2x)=10 → x=ln10/2≈1,15. 5^x=12 → x=ln12/ln5≈1,54 (divide by the ln of the Basis). log_a(x)=ln x/ln a.
+- Scheitel (−2|−7): (x+2)²−7. f(x)=2x²−x+5 moved 3 to the left: 2(x+3)²−(x+3)+5: +3 at EVERY x, the number 5 stays.
+- Steigung through P(−4|0), Q(0|9): (9−0)/(0−(−4))=9/4 (y on top). AB = Endpunkt minus Anfangspunkt, negative coordinates in brackets: A(1|−6), B(5|6): (4;12). A(3|−2), B(7|7): (4;9).
+- Komponenten a₁, a₂, a₃ = the three numbers of a vector in space; the small number below says which row. Betrag = length = √(a₁²+a₂²+a₃²).
+- Winkel: 1. Skalarprodukt, 2. both lengths, 3. cos φ = Skalarprodukt : (product of the lengths), 4. arccos. Lengths are multiplied, not added; not upside down (cos is always between −1 and 1); Kosinus, not Sinus. Negative Skalarprodukt → stumpf. (4;4;−7),(−2;−6;3): −53/(9·7) → 147,3°. (6;−2;−3),(−1;2;2): −16/(7·3) → 139,6°. (4;0;−3),(−3;6;−2): −6/(5·7) → 99,9°.
+### Trainer B46-2 (3/3) – block B46-2 complete (day 36)
+- e^(8x−4) → (1/8)e^(8x−4). −12sin(4x−5) → 3cos(4x−5) (−12 · (−1) : 4). 15/(5x−3) → 3ln|5x−3|.
+## B51-1 Stammfunktionen bilden, "Die Rückwärts-Werkstatt" (day 36, story complete 11/11, 39/39, last 5/5; exercise, exam, trainer open)
+- F is a Stammfunktion of f if F'(x)=f(x). Probe: differentiate F, f must come out. There are infinitely many, they differ only by a constant (falls away when differentiating): x³, x³+7, x³−2 for 3x²; graph only moved up, same slope at each x. NOT 3x³ (gives 9x²).
+- F given, f wanted: differentiate. F=5x²−3x+8 → f=10x−3. F=x⁴+5x → 4x³+5. F=x³+4, other Stammfunktion G with G(0)=9: G=x³+9, G(2)=17.
+- Potenzregel: ∫xⁿdx=1/(n+1)·xⁿ⁺¹+C, n≠−1 (exponent +1, divide by the NEW exponent); for n<−1 also x≠0. x⁴ → x⁵/5; x⁶ → x⁷/7; x⁹ → x¹⁰/10; x³ → ¼x⁴ (3x² is the Ableitung).
+- Faktorregel: ∫k·f dx = k·∫f dx. Summenregel: term by term. A number gets an x. 6x²−4x+5 → 2x³−2x²+5x; 9x²+4x → 3x³+2x²; 8x³−6x+1 → 2x⁴−3x²+x.
+- Klammer²: multiply out first. (x+3)²=x²+6x+9 → ⅓x³+3x²+9x; (x−5)²=x²−10x+25 → ⅓x³−5x²+25x.
+- Erweiterte Potenzregel (real exponent q≠−1, x>0): √x=x^(1/2) → (2/3)x^(3/2); 6√x → 4x^(3/2); 9√x → 6x^(3/2); x^(1/3) → ¾x^(4/3); x^(1/4) → (4/5)x^(5/4) (dividing by 5/4 = times 4/5).
+- Fractions: 1/xⁿ=x⁻ⁿ (x≠0), Zähler stays as factor. 4/x³=4x⁻³ → −2x⁻²; 8/x² → −8/x; 1/x² → −1/x; 6/x⁴ → −2/x³; 10/x³ → −5/x².
+- n=−1 (1/x, 2/x, 5/x, 1/(7x), 7x⁻¹): Potenzregel fails, n+1=0, division by 0; treated separately. 7/x² works (n=−2). No Potenzfunktion has the Ableitung 1/x.
+- cos x → sin x; sin x → −cos x (because (cos x)'=−sin x); e^x → e^x; e^(ax) → (1/a)e^(ax). Factors stay: 12e^(4x) → 3e^(4x); −7cos x → −7sin x; 10e^(5x) → 2e^(5x); 6sin x → −6cos x; 9e^(3x)−2cos x → 3e^(3x)−2sin x.
+- C from a point: 1. F with +C, 2. insert the point, 3. solve for C. 2x+5, F(1)=2: 1+5+C=2, C=−4 → x²+5x−4. 6x, F(1)=8: C=5. 6x²−4, F(2)=10: 16−8+C, C=2.
+- Negative places in Klammern: 3x²+4, F(−2)=1: −8−8+C=1, C=17. 2x, F(−3)=4: 9+C=4, C=−5. At 0: cos 0=1, e⁰=1: sin x, F(0)=0: −1+C=0, C=1. 4e^(2x), F(0)=5: 2+C=5, C=3 (e⁰=0 is the typical mistake).
+- Änderungsrate → Menge: V'=45−t (l/min) → V=45t−½t²+C, empty: C=0, V(20)=900−200=700 l. V'=12−t, empty: V(4)=48−8=40. V'=30−2t, 50 l at start (C=50): V(10)=300−100+50=250.
+- Area between graph and x-axis from a to b, f not below the axis: ∫ₐᵇf(x)dx=F(b)−F(a) (Satz comes in more detail in the next block). x²/4, 0 to 6: F=x³/12, 216/12=18. x², 0 to 6: 72. x²/3, 0 to 6: x³/9, 24. ∫₀ᵇxⁿdx=bⁿ⁺¹/(n+1). Under x²: a third of the rectangle (72 = 216:3).
+### Reviews day 36 (11:14–13:22), 45/45; repetition B69-1 "find the mistake" (3/3)
+- −x²+6x−5>0: times −1 turns the sign: x²−6x+5<0 → 1<x<5. "Less than 4 away from 7": |x−7|<4. |2x+6|<8: −7<x<1. |x−2|≤3: −1 to 5, 7 whole numbers. |x+2|>5: x<−7 or x>3. |x−2|+|x+2|=10: x=±5 (between −2 and 2 the sum is always 4). |2x−10|=4: 3; 7.
+- 5sin(2x+π/2)=5cos(2x). Slope of sin at 3π/2: cos=0, waagrecht. (4sin x−3cos x)'=4cos x+3sin x. 5sin x at π: slope −5. sin(π/6)+cos(π/3)=1. sin(2x−3) starts at x=1,5.
+- ln5+ln8−ln10=ln4. ln x−ln3=ln5 → 15. log_a through (49|2): a=7. a·bˣ through (0|80), (1|60): b=0,75, at 3: 33,75. log with 0<a<1: streng fallend.
+- V with Spitze (3|1) through (4|5): 4|x−3|+1. x²−6 with factor 0,5 in y: 0,5x²−3 (every term). 2·f: Nullstelle stays, Hochpunkt (1|6)→(1|12). 2x²−5, 4 right, 1 down: 2(x−4)²−6. x³−2x+1, 1 left, 3 down: g(1)=f(2)−3=2.
+- Origin mirror −f(−x): x³−2x²+4 → x³+2x²−4; f(−5)=12 → g(5)=−12. Only even powers and a number → symmetrisch zur y-Achse. |f| has the same Nullstellen; Tiefpunkt −9 becomes 9. √(x+3)−4 mirrored at the y-axis: starts at (3|−4), runs left.
+- 1000°=280°. cos α=5/13 in IV: tan=−12/5. IV. Quadrant (300°): sin negative, cos positive. cos γ=−20/29 in II: sin=21/29. tan=4: cos²=1/17. 1/cos²=26, spitz: tan=5. tan(−45°)=−1. sin240°≈−0,87. cos=√2/2: 45°, 315°. sin40°=sin140°. cos x=sin33°: 57°. −α: (0,8|0,6)→(0,8|−0,6). 3cos180°−2sin90°=−5.
+- Angle (1;2),(4;3): 10/(5√5) → 26,6°. (3;−2)·(1;4)=−5: stumpf. (0,8;0;z) Einheitsvektor: z=0,6. (1,0,0),(0,1,0),(1,1,0) no Basis: third = sum of the first two.
+- Skalarprodukt: each product with its sign: (5;−2;5)·(2;4;4)=10−8+20=22; (4;−4;5)·(5;2;4)=32; (5;−5;3)·(5;3;2)=16.
+### Repetition B17-2 (3/3), explain B71-1 (2/2), B17-1 proof (3/3), reviews day 36 (13:41–14:17), 15/15
+- y=a·bˣ from the graph: a at x=0, then b = value at 1 : a. (0|4), (1|6): 4·1,5ˣ. From (−1|1,2), (1|7,5): divide the y-values: 6,25=b² (two steps), b=2,5, a=3. 0<b<1, a>0: graph approaches the x-axis, never 0.
+- y=log_b(x−u)+v: Asymptote x=u. One step beside it you read v (log_b 1=0), b steps beside it the value is 1 bigger (log_b b=1). Asymptote −1, (0|−2), (3|−1): log₄(x+1)−2.
+- FE = Flächeneinheiten, used when no Masseinheit is given. Antikommutativ: a×b=−(b×a): direction turns, length stays.
+- Proof sin²α+cos²α=1: a²+b²=c² → divide by c²: a²/c²+b²/c²=1 → (a/c)²+(b/c)²=1 → Gegenkathete/Hypotenuse, Ankathete/Hypotenuse. Slips: right side is divided too (1, not c²); no root of single terms of a sum. From sin you get cos up to the sign.
+- cos negative between 90° and 270°. δ stumpf, sin=0,96: cos=−0,28. cos240°=−½. sin(−390°)=−½. (1−sin²)+(1−cos²)=1. (1−cos²α)/(sinα·cosα)=tanα. tan75°=tan255°. tan(90°−α)=1/tanα (0,4 → 2,5). −α: sin changes sign, cos stays.
+- (2;−3;4)·(5;1;−2)=−1. A(2|1), B(5|3), C(3|y), right angle at B: BA·BC=0, y=6. (4;x)·(x;2)=18: x=3.
+- (2;6) in Basis (1;1),(−1;1): (4;2). (8;6) in Basis (2;0),(0;3): (4;2); longer Basisvektoren → smaller coordinates. Independent: r=s=0 must be the ONLY solution of r·b₁+s·b₂=0 (it is a solution for every pair).
+### B51-1 exercise "Hit the curve" (3/3) (day 37); exam and trainer still open
+- F=ax²+bx+C through a point; all Stammfunktionen have the same a and b, only the point fixes C. −x+3, F(0)=−4: −0,5x²+3x−4. −x+1, F(0)=−2: −0,5x²+x−2. 4x−2, F(2)=1: 8−4+C=1, C=−3: 2x²−2x−3. With F(0) given, C is that value.
+### B51-1 exam passed (18/18) (day 37); trainer still open. Review day 37 (09:07), 5/5
+- −5/x² → 5/x; −8x → −4x²; 2√x → (4/3)x^(3/2); x⁻⁵ → −¼x⁻⁴; 7 → 7x; −16x³ → −4x⁴.
+- Ungleichung times x²+1 needs no Fallunterscheidung (always positive). 3sin(2x)−5: biggest value −2 (−5+3; the 2 changes only the Periode). f(−x) of x³−4x²+x: −x³−4x²−x.
+### Trainer B51-1 (3/3) – block B51-1 complete (day 37); reviews day 37 (09:37–09:55), 15/15
+- −4x → −2x²; 9x²−6x+2 → 3x³−3x²+2x; −4/x² → 4/x.
+- sin(90°−α)−cos(180°−α)=cosα−(−cosα)=2cosα. (a+2b)·(2a−b)=2|a|²+3a·b−2|b|² (|a|=2, |b|=3, a·b=1: −7).
+- Coordinates (2;−3) in Basis (3;1),(1;2): 2b₁−3b₂=(3;−4). Coordinates (0;−2) = twice backwards along b₂ (not along the y-axis). (4,1,−2) in (1,0,0),(1,1,0),(1,1,1): from below: z=−2, y=3, x=3.
+- (1;0),(0,6;0,8): both length 1, but Skalarprodukt 0,6≠0: neither ONB nor Orthogonalbasis. In an ONB: coordinate = v·bᵢ: (5;10)·(0,6;0,8)=11; (5;5;−4)·(0,6;0,8;0)=7.
+- Schwerpunkt: average of the 3 corners, zeros count too (0,0,6 → 2). C=3S−A−B; S(1|4), A(−2|3), B(6|5): C(−1|4). B=2M−A: M(2|−3), A(−4|1): B(8|−7).
+- |k·v|=|k|·|v|: 5 → 20: k=±4. |a+b|≤|a|+|b|: Dreiecksungleichung.
+- One of 5 values 30 bigger: Mittelwert +6, Median stays (10 → 40 at the end). Numbers as names for categories (Hund=1 …): Mittelwert has no meaning, only the Modus works.

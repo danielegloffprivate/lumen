@@ -146,3 +146,30 @@
 - D22 b69 sc8: "Gegenvorschlag" and "Referendum" used in the scene without explanation; practice 1 asks for the word Referendum by its definition, which comes only there (b, or c: politics/Staatskunde). Small: it is the only unknown word that fits.
 - D22 b69 sc6 practice 2: that solar power peaks in summer and winter lacks power is only hinted at in the scene (Speicher stauen im Sommer, Strom im Winter), stated in the feedback. Small, common sense.
 - D23 b70 sc8 question 1: "Wie heisst dieses System?" expects "Agroforstsystem" before the word is taught (b, in the feedback). Guessed by excluding: Monokultur known, "Kahlhieb" unknown but sounds wrong. Small.
+- D23 b71 sc5 question 1: "Wie heisst dieser wachsende Bereich?" expects "Parahotellerie"; the scene uses the word but explains it (Ferienwohnungen, Camping) only in the feedback (b). Guessed by excluding. Small.
+- D23 b71 sc6 question 1: "Welche Herausforderung nennt der Bund besonders für den Winter?": the scene does not mention the Bund or its Tourismusstrategie, only "Der Winter wird unsicherer" (b, in the feedback). Common sense, small.
+- D24 b72 sc5 question 1: "Welches Problem zeigt sich hier?" expects "Eine touristische Monostruktur"; the word is explained only in the feedback (b). Guessed by excluding and from Monokultur. Small.
+- D24 b72 sc2 question 1: "Wie nennt man diese Wirkung?" expects "Indirekte Wirkung über die Zulieferer"; direct/indirect only named in the goal, explained in the feedback (b). Easy to guess. Very small.
+- D24 b72 exam, b73 story: no gap; b73 sc7 expects "Kühlwasser" although the scene only says "viel Abwärme" (b, in the feedback); easy to infer. Very small.
+- Correction to D24 b73 sc7: "Kühlwasser" was taught in b68 sc3 (KKW at Aare and Rhein). Not a gap.
+- D24 b73 exam, b74 story sc1-8: sc6 question 1 expects "Strukturwandel": the word stands only in the block title before, the definition comes with the question itself (b). sc8 question 1 "Was muss man vor dem Umnutzen einer alten Kokerei zuerst prüfen?" expects Giftstoffe im Boden: not in the scene, only in the feedback (b). Both easy by excluding. Very small.
+- D24 12:25-13:18, 8 refreshers (b59, b71, b60, b58, Erdbeben, b61, Klimaelemente, b70): no gap, all in my notes.
+- D24 13:18-13:25 and D25 09:00-09:52: refreshers b42, b64, b62, b63, exercise b74, 25 review questions: no gap, all in my notes.
+- D25 10:14 refresher b73 "Explain Exploration": the block's answer is "Weitere Erkundung und Erschliessung"; that Exploration includes the Erschliessung is not in my notes of b73 sc6 (only "Fund genauer untersuchen") (b, in the comparison). Small: rated "Partly there", 1.5 of 2.
+- D25 09:54-10:44: 25 review questions and b74 exam: no gap, all in my notes.
+- D25 11:08-11:55 b75 story: "orthomagmatisch" stands in no scene text, only in the feedback of sc1 and in "Remember" (b); no question asked for it. sc8 asks "Welches ist eher bauwürdig?", the word is defined only in sc9 (b). Both very small, no wrong answer.
+- D25 10:44-11:07: 13 review questions (b50, b51, b52) and refresher b44: no gap, all in my notes.
+- D25 12:08 refresher b72 "Explain Vollzeitäquivalent (VZÄ)": the word VZÄ is not in my notes of b72 (only "Vollzeitstellen") (probably a or only in the block text). Worked out from the word "Vollzeit", rated "Partly there". Small.
+- D25 12:42 b76 sc2 "Was gilt in der roten Zone?" -> "Bauverbot": the scene text never says it, only the feedback after it (b). Easy to infer, very small.
+- D25 11:56-13:23: refresher b46, exercise b75, exam b75, story b76: apart from VZÄ (b72) and "Bauverbot" (b76 sc2) no gap.
+- D26 10:04-10:57 b77 story: sc1 asks "Wie heisst die Politik im rechten Kreis?" before the word Protektionismus was explained; solved because the text names the left circle Freihandel (b). sc3 "Einfuhrkontingent", sc5 "Strukturanpassungsprogramme", sc6 the three NAFTA countries: the scene text never gives the answer, only the feedback does (b); found by ruling out or from the map (three countries in Nordamerika). Small, no wrong answer.
+- D26 b77: "IWF" is never written out in full in the story or in "Remember" (perhaps a). Very small.
+- D26 09:14-10:28: 43 review questions and exam b76: no gap, all in my notes.
+- D26 12:03 b78 sc6 "Wie heisst dieses Phänomen laut Jagdish Bhagwati?" -> "Verelendungswachstum": the scene text never names the word, only the feedback does (b). Found by ruling out (Importsubstitution, Triade; Importsubstitution itself is explained only in sc7). Small, no wrong answer.
+- D26 11:38 b78 sc1: the abbreviation "BIP" (sc3) is not explained in this story; no harm. The gap "aus der ?" (Pharmaindustrie) wants a word the text gives only as "Pharma"; accepted. Very small.
+- D26 10:57-12:21: refreshers b45, b75, b47, b68, exercise b77, exam b77: no gap.
+- D26 12:22-12:57 refreshers b74, b65, b02, b03, b04, b48 and D27 09:00-09:23 exercise b78, 15 review questions: no gap.
+- D27 09:34 b78 exam Q9 "Welcher Kanton lieferte fast ein Drittel der Schweizer Warenexporte?" -> Basel-Stadt: no note of mine names a canton (a, as far as my notes show). Inferred from pharma + Q5 of the same exam ("Pharmakonzern in Basel"). Small, no wrong answer.
+- D27 09:41-11:28: 45 review questions and story b79 (28/28 + 5/5): no gap, everything stood in my notes or in the scene.
+- Correction D27 09:41-11:18: 60 review questions (12 rounds of 5), not 45; no gap in any.
+- D27 11:29-12:06: 14 review questions, exercise b79 (3/3), exam b79 (14/14): no gap; words "tripolar/bipolar" (exam Q1) appear in my notes only as "drei Pole / zwei", easy to work out.

@@ -150,3 +150,32 @@
 - D22 B58 exam Q9/Q11: wrong options name "Mao Zedongs Theorie der drei Welten" and "Nkrumah", never told in the story. Not needed for the answer. (a so far) Small.
 - D23 B59 sc.5: "Rossi-Plan" 1833 is named without telling who Rossi is, what the plan wanted or why it failed; not in B17 or B34 either (a so far). No question needed it. Small.
 - D23 B59 sc.8: "Zweckartikel" is used without explanation; you guess it from the word and the options "Staatsziel" / "Mittel zum Zweck" (a so far). Small.
+- D23 B60 sc.7: "Jelzin organisiert Massendemonstrationen": Jelzin was never introduced (nothing in my notes from B57 either); you do not learn that he is president of Russia until sc.8 hints "Jelzin für Russland". An option already names him in sc.4 ("Schocktherapie unter Jelzin"), explained in sc.9 (b). Small-medium.
+- D23 B60 sc.4: "Sacharows Verbannung" without who he is; only the practice sentence says "Regimekritiker" (b). Option "Uskorenije" is never explained (a so far). Small.
+- D23 B60 sc.11: practice "Reagans Aufrüstung hat die Sowjetunion in die Knie gezwungen": Reagan and his arms build-up not in my notes of B57 or this story (a so far). Answer possible without. Small-medium.
+- D23 B60 sc.9: right option "Die schnelle Privatisierung nützte nur wenigen" is not in the scene, only in its feedback; found by exclusion. Small.
+- D23 B60 "Remember": "überalterte Führung" and "eingefrorene Konflikte" stand there for the first time, neither told in the scenes nor explained (a so far). Small-medium, as the exam may ask it.
+- D23 B60 sc.8/sc.10: Bergkarabach, Transnistrien, Tschetschenien and the war in Jugoslawien are only named, no cause or place (a so far). Small.
+- D24 B60 exam Q6/Q7: wrong options "Antialkoholkampagne von 1985" and "Verfassung von 1993", "Ab 1999 wuchs das BIP wieder" were never taught in the story (a so far). Did not hurt, the right option was known. Small.
+- D24 B61 sc.1: first question asks "Modernisierungstheorie nach Rostow"; the scene never names Rostow or says who he is (a so far). Found by the word Modernisierungstheorie. Small.
+- D24 B61 sc.2: wrong option "Malthusianische Theorie" never taught (a so far, perhaps Geografie/Wirtschaft). Did not hurt. Small.
+- D24 B61 sc.4: Prebisch and Singer only as the name of the thesis, not who or when (a so far). Small.
+- D24 B61 sc.9: OPEC and Gruppe der 77 are wrong options before they are told; only their years come in the feedback, not what they want (a so far). Small.
+- D24 B61 "Remember": "25 Staaten" in Belgrad stands there for the first time, not in scene 9. Small-medium, the exam may ask it.
+- D24: Nehru, Nasser, Tito now get country and role in B61 sc.9 (b for the gap of B58 sc.5); Zhou Enlai still not.
+- D24 B34 clue exercise Q1: clues 1-3 for Dufour (Ingenieur/Landkarten, Genf, Mitgründer Rotes Kreuz) are not in my notes from the story; only clue 4 (1847, Armee der Tagsatzung) solved it (a, or not noted earlier). Clue 3 leads to the wrong option Henry Dunant, also not in my notes. Wrong options Kanton Linth, Jonas Furrer, Salis-Soglio, too. Did not hurt, more clues are free. Small.
+- D25 B61 exam: nothing asked that was not taught. Word "heterogen" (Q8) not explained, but clear from the wrong options. No harm.
+- D25 B62 sc.1-2: nothing asked that was not taught. No gap in the repetitions or in the B31 exercise either.
+- D25 B62 sc.6 main question: the word "integrale Neutralität" does not stand in the scene text ("wieder ganz neutral"); it is explained only in the feedback. I knew it from B43 sc.7. Without that, only by exclusion. Small (taught earlier, not a real gap).
+- D25 B62 sc.3-5 and 6 rounds of repetition: nothing asked that was not taught.
+- D26 B54 timeline exercise: card "Unternehmen Barbarossa beginnt" - the name was never explained in the story (a). Only by exclusion (German attack in 1941, Soviet Union missing); the date appears after placing (22. Juni 1941), but the card never says that it is the attack on the Soviet Union. Small to medium: who confuses it loses the card.
+- D25/D26 B62 sc.7-10, last questions, 3 repetition rounds: nothing else asked that was not taught.
+- D26 09:53-10:47: 6 rounds of repetition (30 questions), "weak spots" B36, tiles B35: nothing asked that was not taught.
+- D26 B38 guess-the-number: total of the reparations (132 billion Goldmark, 1921) and share of territory lost (13 %) stand in my notes nowhere (only population 11 %). Asked as an uncounted guess, then explained; the counted questions were taught. Harmless (a, or missing in my notes).
+- D26 10:57-11:31: 5 rounds of repetition (25 questions), clues B39, catch the error B55: nothing asked that was not taught.
+- Correction to D26 10:57-11:31: it was 4 rounds (20 questions), not 5.
+- D27 09:00-09:18: B62 "decide", "What do you still know?" and one repetition round: nothing asked that was not taught.
+- D27 09:18-10:12: "Explain" B60: the block's line on the GUS names its purpose (economic problems of the successor states). My notes of the B60 scenes have only "loser Bund, kein Bundesstaat", no purpose: never shown or missing in my notes, not known which. Harmless, judged myself "Partly there". Else nothing asked that was not taught (6 repetition rounds, label B57, timeline B37).
+- D27 10:12-11:05: 3 exercises (catch the error B58, sort B56, decide B40) and 5 repetition rounds: only "rund 120 Gebiete unabhängig" (B58, a sentence to be judged right or wrong) stands nowhere in my notes: not taught or missing in my notes, not known which. Harmless, the wrong sentence was obvious. Else nothing asked that was not taught.
+- D28 09:00-09:18: B62 block exam, 12 questions: all taught in the story. Repetition round D27 11:06-11:11: nothing untaught.
+- D28 09:19-09:46: "What do you still know?", 2 repetition rounds, chain B42: nothing asked that was not taught ("Mein Kampf" as the source of the eastern plans is hardly in my notes; general knowledge, harmless).
