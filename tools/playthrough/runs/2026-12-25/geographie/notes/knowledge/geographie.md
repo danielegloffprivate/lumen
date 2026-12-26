@@ -438,3 +438,24 @@
 - Isotherme Temperatur, Isobare Luftdruck, Isohyete Niederschlagsmenge, Isohumide relative Luftfeuchtigkeit, Isonephe Bewölkung, Isohelie Sonnenscheindauer (Helios = Sonnengott), Isotache Windgeschwindigkeit (tachys = schnell).
 - Unterschied zweier Orte = Linienwerte abziehen: 9 - (-3) = 12 °C. Zwischen 12- und 16-°C-Linie: Wert zwischen 12 und 16, genauer weiss man es nicht.
 - Gradient = Änderung eines Werts pro Strecke; dicht = grosser Gradient, weit = klein; steht senkrecht auf den Isolinien (entlang der Linie ändert sich nichts). 1020 -> 1008 hPa auf 300 km = 4 hPa pro 100 km. Höhe des Drucks an der Zahl ablesen, nicht am Abstand.
+- 43 Übung: Klimaelemente misst man an der Wetterstation, Klimafaktoren (Nähe zum Meer, warme Meeresströmung, Höhe, Breite) liest man von der Landkarte ab. Isolinien wie Höhenlinien: dicht = steil. Dichte Isobaren = starker Wind, weite = schwacher. Merkhilfe: therm = Wärme, bar = Druck, hyet = Regen.
+- 31 Wdh. Tag 12: Kulturlandschaft = durch menschliche Nutzung geprägte Landschaft (Heiden, Almen in Mitteleuropa). Fernweidewirtschaft = extensive Weidenutzung über grosse Distanzen und Flächen.
+- 34 Wdh.: 1, 2, 30: Median 2, Mittel 11. 41 von 100 Frauen + 19 von 100 Männern = 60 von 200 = 30 %, nicht 41 %. Quelle verrät auch das Alter der Daten.
+- 07 Wdh.: Die Leitfrage entscheidet, was man untersucht (Tannen im Schwarzwald: Säuregehalt des Bodens, Höhenlage, Temperatur + Regen, Aufforstung; nicht Hotelbetten). Wirkungswörter der Analyse: weil, begrenzt, macht, führt zu.
+
+## 44 Klimadiagramme nach Walter/Lieth
+- Aufbau: links Temperatur (°C) = rote Kurve, rechts Niederschlag (mm) = blaue Säulen, unten Monate. 1 mm = 1 Liter pro m² (60 mm auf 80 m² = 4800 l). Langjährige Mittelwerte, meist 30 Jahre, nie ein einzelnes Jahr.
+- Massstab 1:2, beide Achsen beginnen bei 0: 10 °C = 20 mm, 20 °C = 40 mm, 25 °C = 50 mm, 30 °C = 60 mm. Grund: Faustregel, bei 10 °C Monatsmittel können ca. 20 mm verdunsten, bei 20 °C ca. 40 mm.
+- Humid (feucht) = Niederschlag über der Temperaturkurve: es fällt mehr, als verdunsten kann. Arid (trocken) = Temperaturkurve über dem Niederschlag; manche Diagramme malen das gelb aus.
+- Prüfen ohne Bild: Temperatur verdoppeln, mit mm vergleichen. 17 °C -> Grenze 34 mm. 20 °C/35 mm arid (40 > 35), 24 °C/50 mm humid (48 < 50). Dann aride und humide Monate zählen -> Ort humid, semiarid (halbtrocken) oder arid.
+- Über 100 mm: Skala auf ein Fünftel gestaucht, ein Teilstrich = 100 statt 20 mm, dunkelblau; damit sehr hohe Niederschläge (Tropen, Monsun) Platz haben. 3 Striche über 100 = 400 mm (nicht 160).
+- Temperaturschwankung = wärmster minus kältester Monat: 21 - (-14) = 35 °C. Gross = kontinental (Landesinneres), klein = maritim (am Meer), denn Wasser erwärmt sich und kühlt langsam ab. Moskau/Dublin gleich nördlich, Dublin mit mildem Winter. 16/6 °C = 10 °C -> nahe am Meer.
+- Fast flache Kurve = tropisch, Tageszeitenklima = Unterschied Tag/Nacht grösser als zwischen den Jahreszeiten. Jeden Monat ~26 °C und sehr viel Regen = immerfeuchte Tropen.
+- Muster: Sommer trocken + Winter feucht = Mittelmeerklima = winterfeuchte Subtropen (Juli 27 °C/5 mm, Januar 10 °C/90 mm). Mehrere aride Monate, dann extrem viel Regen = wechselfeuchte Tropen mit Monsun (= Wind, der mit der Jahreszeit dreht und die Regenzeit bringt).
+- Hamburg: 772,7 mm pro Jahr, 129,4 Regentage, Luftfeuchtigkeit 79,8 %; kein arider Monat (18 °C -> mehr als 36 mm).
+- Südhalbkugel: Monate um 6 verschoben, Diagramm beginnt im Juli, Sommer liegt in der Mitte (Kapstadt).
+- Schwächen: nur Temperatur und Niederschlag (Luftfeuchtigkeit, Regentage -> Klimatabelle); Monate verschieden lang (Feb 56 mm/28 Tage = März 62 mm/31 Tage = 2 mm pro Tag).
+- Verwandte: Klimogramm = Temperatur und Niederschlag in einer einzigen Kurve. Thermoisoplethendiagramm = nur Temperatur, aber Jahresgang und Tagesgang zugleich (Juli um 6 Uhr früh).
+- 44 Übung/Prüfung: Kapstadt (Jan 21 °C/15 mm, Juni 13 °C/93 mm): wärmste Monate Januar + Februar -> Südhalbkugel; Winterregen Juni bis August wie Rom, nur um sechs Monate verschoben. Rom: arid Juni, Juli, August (34, 19, 37 mm unter 44, 50, 50) -> Gemüse ohne Bewässerung im Sommer am schwierigsten. Mumbai: Juni bis September über 300 mm (Juli 800), daneben fast regenlose Monate = Monsun. In dieser Übung ist die Skala über 100 mm anders gezeichnet als in der Story (Striche 100, 300, 500, 700): immer die Zahlen an der Achse lesen.
+- 44 Prüfung: gelbe Fläche = aride Zeit. 5 °C/15 mm humid (15 > 10); 18 °C/30 mm arid (30 < 36). Hamburg Mittel des Maximums Jan 3,5, Juli 22,1 °C: Unterschied 18,6 °C.
+- 38/40 Wdh.: Polarnacht wird näher am Pol länger (Kiruna 68° N kürzer als Tromsø 69°, Hammerfest 71° dazwischen, Longyearbyen 78° am längsten).

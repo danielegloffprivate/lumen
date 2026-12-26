@@ -139,3 +139,22 @@
 - D11, 36-1 sc.12: says «Bern ist überall» performs "Seit 2003" and two sentences later "besteht seit den frühen 2000er Jahren": same thing twice, second time vaguer. Tiny.
 - D12, 36-1 clue game: all 3 solved with 1 of 4 clues, the first clue is enough (as in 24-2). Small.
 - D12, 23-2 explain exercise: Determinismus: model answer says "Vererbung, Zeit und Milieu"; "Zeit" is not in my notes from the block (I had Vererbung and Umfeld). Not sure whether the scene said it. Small.
+- D12, 36-2 sc.7: "Sprachen mit mehreren Zentren gibt es viele. Michael Clyne führte den Begriff 1984 in die Germanistik ein": which term? "plurizentrisch" is not named in the scene, only after the answer. Unclear. Small-medium.
+- D12, 36-2 sc.7: Österreich called "Vollzentrum", three "Halbzentren"; nothing says in the scene what Switzerland is. A Swiss learner wonders. Small.
+- D12, 36-2 sc.4: giveaway. Text says "Sonst dominiert am Radio der Dialekt, vor allem bei den Privatsendern", question right below: "Ihr schaltet ein Privatradio ein. Was hört ihr wohl?" Small.
+- D12, 36-2 exam: giveaways. Q8 gap "nennt man ___" (options plurizentrisch / Diglossie / Schweizerdeutsch / Mundartwelle) and Q12 gap "gehören zum ___" (only "Hochalemannischen" has the right ending; "plurizentrisch" cannot stand there). Q1, Q3, Q6 have absurd wrong options ("Ein Verbot des Hochdeutschen in Schulen"). Small-medium.
+- D12, 36-2 exam Q4: the right answer "Dialekt und Standard sind klar getrennte Varietäten" hardly answers the statement "man spricht ein bisschen Hochdeutsch mit Akzent"; found by exclusion. Small.
+- D12, 36-2 swap exercise 1: "Zwischen beiden [gibt es fliessende Zwischenstufen]" is replaced by "wechselt man hin und her"; other option "entscheidet das Los" is a joke. Small.
+- D12, 36-2 repetition: "Es gibt kein Kontinuum" (gap) 3 times, "Welche Situation zeigt Diglossie?" 3 times, "in allen sozialen Schichten" 3 times, word for word within about an hour. Small-medium.
+- D12, whole day: 7 more rounds of "Questions that come back" between the scenes of 36-2 (31 questions, all right, all known). The new story of 9 scenes was cut into 4 parts with old questions between them. Tiring. Medium.
+- D12, correction to the "whole day" note above: from 09:53 to 11:20 it was 10 rounds of "Questions that come back" (46 questions, always two rounds in a row), 6 of them (26 questions) between the parts of the 36-2 story.
+- D13, 36-3 goal: "Du kannst die Wiener Klassik mit Komponisten und Formen beschreiben" covers only half of the block, scenes 8-12 are Wiener Moderne. Small.
+- D13, 36-3 exam: Sonatensatzform (scene 3, two practice questions, 3 repeats, a timeline) is never asked in the exam, although "Formen" is in the goal; Haydn/Esterházy (asked 4 times in the story) only as a wrong option, Freud, Jung-Wien and the founding of the Secession not at all. Small-medium.
+- D13, 36-3 exam: giveaways. Q6 gap "Kunst um der Kunst ___": options Streichquartett / willen / L'art pour l'art / Beethoven. Q2 gap "im Stil des ___": only "Jugendstils" fits the grammar. Q7 "Welches Bauwerk stammt von Adolf Loos?" -> "Das Looshaus". Medium.
+- D13, 36-3 sc.11: giveaway. Text "glatt und ohne Schmuck ... Viele Wiener waren empört", question "Warum regte dieses Haus die Leute wohl auf?" -> "Weil ihm der gewohnte Schmuck fehlte". Small.
+- D13, 36-3 content: more than half is music history (Tonarten, Generalbass, Gattungen); as a German learner I do not see what it has to do with the Deutsch exam, and the literature part (Jung-Wien) is one scene without a single work by Hofmannsthal or Schnitzler. Medium.
+- D13, 36-3 "Remember": Altenberg appears only there, not in any scene. Tiny.
+- D13, 36-3 timelines: the placed cards show their number or year ("1. Exposition", "4. Durchführung", "6. Reprise"), so the free places give the rest away. Tiny.
+- D13, 36-1 explain exercise: model answer for Geistige Landesverteidigung: "Haltung in der Schweiz der 1930er und 1940er Jahre, in deren Dienst die Literatur stand" does not say which attitude (against fascism, Swiss identity); weaker than the scene, bad to compare with. Small-medium.
+- D13, 36-3 repeats inside the story: Esterházy 4 times, "nicht frei", Singspiel, Zauberflöte = 35, Durchführung 3 times each, always the same wording. Small.
+- D13, 09:10-10:42: the 12 scenes were cut into 6 parts with 8 rounds of old questions between (40 questions, all right), twice two rounds in a row. Same as D12. Medium.

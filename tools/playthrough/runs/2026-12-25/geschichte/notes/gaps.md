@@ -48,3 +48,6 @@
 - D10 B35 sc.7: the question "Welche Folge zeigt sich 1894?" comes before Zweiverband was ever named; the scene text jumps from 1890 to 1904. Solvable by elimination (a before the question). Small.
 - D10 B35 closes the "Gleichgewichtspolitik" question of B33 in substance (the word itself does not appear).
 - D10 explain task B31: expects Harmonie = "genossenschaftliche Ordnung, zugleich Wirtschafts- und Liebesgemeinschaft"; my B31 notes only have "Leidenschaften haben ihren Platz". Not sure if the story said it. Small.
+- D10 B36 exercise "Guess" 3 of 3: year of the Pflegeversicherung (1995) never taught before (a); I guessed 1960. Meant as a guess, does not count, the counting question after it was solvable. Not painful.
+- D10 B36 sc.6: "Reallöhne" and "Volkseinkommen" are used without explanation, also in exam Q2 (a so far). Solvable by elimination. Small.
+- D10 B36 sc.5: whether the Social Democrats really gained votes in 1878-1890 is never said, no election figure (a so far), although a practice question calls it the best proof. Small-medium.

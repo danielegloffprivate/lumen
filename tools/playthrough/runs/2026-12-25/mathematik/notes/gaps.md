@@ -41,3 +41,32 @@
 - D14 B98-2 story, scene 9 (Verschiebungssatz): the sign Σ with x_i is used without an explanation; the example and the sentence "In Worten: Mittel der Quadrate minus Quadrat des Mittelwerts" help. In scene 10 the practice "Warum darf man in Σ 2x̄ x_i den Faktor vor die Summe ziehen?" needs Σ. (b, to check: no earlier block in my notes explains it; same sign as in the B98-1 exam options.) Small: I worked it out from the example with numbers.
 - D14 B98-2 story, scene 4: "Grundgesamtheit" and "schätzt" are used without an explanation, and why n−1 is right on average is only claimed. (b, to check: later statistics blocks.) Small, no wrong answer.
 - D14 B98-2 exam: everything asked was taught before. The wrong option "Varianz mit bekanntem μ: s*²" (Q9, Q17) uses a sign the story did not show. Did not hurt.
+- Correction to D14 B98-2 scene 4: "Grundgesamtheit" WAS taught before, in the block "Population, Bestand und relative Häufigkeit" (line 97 of my knowledge). Not a gap. "schätzt" stays unexplained.
+- D14 B102-1 exam Q2 and Q9: the wrong options use "unabhängig" ("Ja, wenn sie unabhängig sind"; "Sie sind unabhängig, da P(A∩Ā)=0"). For events the word is not defined; the story only says "Die Würfe beeinflussen einander nicht" (scene 10) and "unabhängig voneinander" in tasks. (b, to check: later probability block.) Did not hurt. Everything else in story and exam was taught before; ln was known from B17-2.
+- D15 B102-2 story: nothing asked that was not taught before. Closes the D14 B102-1 gap: "unabhängig" for events is defined here in scene 1, one block after the wrong options used it (b).
+- D15 B102-2 square exercise, exam and trainer: nothing expected that was not taught before.
+- D15 B05-1 story (12 scenes): nothing asked that was not taught before. pq-Formel is used from scene 3 without explaining, known from B02-1; ln explained again in scene 12, known from B17-2.
+- D15 B05-1 exercise and exam (20/20): nothing expected that was not taught before.
+- D15/16 B05-2 story (12 scenes, 42/42): nothing asked that was not taught before. "Äquivalenzumformung" is only used in scene 11, not explained again there. Common D of two roots: scene 12 only states D=(−∞;4] without the way, the rule "alle Bedingungen gleichzeitig" stands only on the Remember page and is never practised; to check in the exam.
+- D16 warm-up 09:13 (5/5): nothing new expected.
+- D16 B05-2 exercise, exam (19/19), trainer: nothing expected that was not taught before. Common D of two roots was not asked in the exam (only "obwohl 4 ∈ D" in Q11), so that rule is never practised in this block (a, small).
+- D16 B05-3 story (11 scenes, 40/40): nothing asked that was not taught before. pq-Formel, Mitternachtsformel, Diskriminante known from B02-1.
+- D16 warm-ups 10:16, 10:28, 10:59, 11:17, 11:35 (25/25): nothing new expected.
+- D16 B05-3 exercise, exam (19/19), trainer (3/3), warm-up 12:25 (5/5), explain B05-1: nothing expected that was not taught before. Exam Q3 (1/x+1/(x+2)=3/4) leads to 3x²−2x−8=0; a number in front of x² is only mentioned in scene 8, never practised in this block, but the formula is known from B02-1 (no harm).
+- D16 warm-ups 12:44 (5/5), 12:59 (3/3): nothing new expected.
+- D16 B06-1 story (15 scenes, 51/51 + 5/5): no question needed anything untaught. Small: the word "Leitkoeffizient" and the condition "bei Leitkoeffizient 1 und ganzzahligen Koeffizienten" stand only on the Remember page, never explained in a scene (a for this block, small). What to do if no candidate fits is not said either.
+- D16 B17-2 review "find the mistake" (3/3), B06-1 area exercise (3/3), exam (19/19): nothing expected that was not taught before.
+- D17 B06-1 trainer (3/3): nothing expected that was not taught before.
+- D17 B26-1 scene 5: "Folge", x_n = 1/n with index n and "eine Folge läuft gegen x₀" are used without any introduction; sequences had not come up as a topic so far (b or a, not known yet). Small: the example 1, 1/2, 1/3 shows what is meant, all three questions answered right.
+- D17 B26-1 scenes 1–8 otherwise, three reviews (15/15): nothing expected that was not taught before.
+- D17 B26-1 scenes 9–13 and last questions (all right): nothing expected that was not taught before. "Tangente" stands in the feedback of scene 11 practice one scene before it is introduced (scene 12); did not hurt.
+- D17 B26-1 exercise (3/3) and exam (18/18): nothing needed that was not taught. Very small: exam Q8 says "wenn man weiss, dass ln in 1 stetig ist"; my notes have "stetig" only in passing (no gap/jump), not yet as a topic with limits. Exam Q15 dresses the question in a Kondensator formula V₀e^{−t/(RC)} (c, physics), the answer needs no physics.
+- D17 B26-2 scenes 6–7: "Ableitung" as a rule for ax²+bx+c → 2ax+b (new: the b·x part) is given in one sentence without a reason, then used for a typed answer and for Naht without Knick; a real block on derivatives has not come yet (b). Small, one can copy the rule; all right.
+- D17 B26-2 otherwise (story 44/44, last 5/5, four reviews 20/20, repeat of B17-1 3/3): nothing expected that was not taught before.
+- D17 B26-2 exercise and exam (19/19), B56-1 repeat, trainer B26-2: nothing needed that was not taught.
+- D17 B29-1 story (39/39 + 5/5): nothing expected that was not taught before; factoring by product and sum, sin and Bogenmass were known from earlier blocks. sin x/x → 1 is only measured with numbers, "Diesen Grenzwert merkst du dir", no proof; said openly, did not hurt.
+- D18 B29-1 exercise (3/3) and exam (19/19): nothing needed that was not taught.
+- D18 B29-2 story (40/40 + 5/5): nothing expected that was not taught before. "Leitkoeffizient" (caption scene 4) is used without explanation in the scene; senkrechte Asymptote in the practice of scene 6 is only hinted at one line before, properly in scene 8; known from B on logarithms and the Polstelle. Did not hurt.
+- D18 B29-2 exercise and exam (19/19), trainer B19-1, two reviews (10/10): nothing needed that was not taught. Explain B26-1: the word "Folgenkriterium" is asked by name; it is not in my notes of B26-1, only the idea (alle Folgen gegen x₀). Not sure if the story named it. Did not hurt.
+- D18 B30-2 story (55/55 + 5/5), trainer B29-2, three reviews (15/15): nothing expected that was not taught before. Nothing hurt.
+- D18 B30-2 exercise (3/3), exam (20/20), trainer (3/3), B01-1 repeat: nothing needed that was not taught.

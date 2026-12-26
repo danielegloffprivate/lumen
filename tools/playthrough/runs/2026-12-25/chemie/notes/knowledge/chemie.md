@@ -425,3 +425,13 @@
 - Mit OZ: Mg + Cl2 → MgCl2: Mg 0 → +II (oxidiert), Cl 0 → −I (reduziert). Zn + Cl2 → ZnCl2: Zn 0 → +II. S 0 → −II: reduziert.
 - (exercise) 2 HgO → 2 Hg + O2: Hg nimmt Elektronen auf (Reduktion), Oxid-Ion gibt ab (Oxidation). 2 Fe2O3 + 3 C → 4 Fe + 3 CO2: C ist Reduktionsmittel.
 - 22-1 (explain D12): Selektivität = Eigenschaft eines Katalysators, von mehreren möglichen Reaktionen gezielt eine zu beschleunigen. Aktivierungsenergie = Energieschwelle, die Teilchen überwinden müssen, damit eine Reaktion abläuft.
+## 03-1 Ionengitter, Metallgitter, Atomgitter (D12/D13)
+- Ionengitter (Salz): Kationen und Anionen wechseln ab, starke ungerichtete Anziehung in alle Richtungen durch den ganzen Kristall -> hoher Schmelzpunkt (Kochsalz etwa 800 °C). Hart, aber spröde: Schlag verschiebt eine Schicht um ein Ion, gleich geladene Ionen liegen übereinander, Abstossung, Kristall zerspringt (glatte Kanten).
+- Metallgitter (Kupfer): positive Atomrümpfe im Elektronengas (freie Elektronen), ungerichtet; hält verschobene Schichten in jeder Lage zusammen -> verformbar, guter Leiter.
+- Atomgitter (Diamant): jedes C-Atom mit vier anderen kovalent verbunden, in alle Raumrichtungen; ganzer Kristall wie ein Riesenmolekül. Atombindungen sind gerichtet (zeigen genau zum Nachbaratom). Sehr hart (ritzt Glas), Isolator (keine freien Ladungsträger), nicht biegbar. Hart heisst nicht unzerbrechlich: kann beim Schlag splittern, gerichtete Bindungen geben nicht nach, sie brechen.
+- Leitfähigkeit: Strom braucht bewegliche geladene Teilchen. Salz fest: nein (Ionen fixiert); Schmelze oder Lösung: ja (Ionen beweglich; Kationen zum Minuspol, Anionen zum Pluspol).
+- Leiter 1. Ordnung = Metalle: Elektronen tragen die Ladung, Stoff bleibt unverändert. Leiter 2. Ordnung = Salzschmelzen und Salzlösungen: Ionen tragen die Ladung, reagieren an den Elektroden, Stoff wird zersetzt = Elektrolyse.
+- Erkennen: leitet fest und flüssig = Metall; spröde, hoher Schmelzpunkt, leitet erst als Schmelze = Ionengitter; leitet nie, sehr hart = Atomgitter (Diamant).
+- Legierung, z. B. Bronze = Kupfer + Zinn: Zinnatome (grösser) sitzen als Fremdatome im Kupfergitter, stören die Reihen, Schichten gleiten schlechter -> härter und spröder als reines Metall (Klinge bleibt länger scharf; Gold für einen Ring härter durch Atome eines anderen Metalls). Leicht biegbar: reines Kupfer. Legierung hat weiter ein Elektronengas.
+- Salze sind verschieden gut löslich: NaCl sehr gut, AgCl fast nicht, beide sind Salze.
+- 29-2 (explain D13): Summe aller OZ eines Teilchens = seine Ladung, neutral 0. 15-1 (balance D13): Mg -> Mg2+ + 2 e-; Al -> Al3+ + 3 e-; O2 + 4 e- -> 2 O2-.

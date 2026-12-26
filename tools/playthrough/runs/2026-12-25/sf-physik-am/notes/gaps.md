@@ -72,3 +72,34 @@
 - D13 B09-2 scene 6 (small): "Elementarladung" and the letter e (E = eU) are used without saying that e = 1.602·10^-19 C; only the energy value is given. Practice "zwei Elementarladungen" is solvable from the proton sentence. (a) up to scene 6.
 - D14 B09-2 scene 8 and exam Q3 (small): εr stands in the work formula, only "Luft, εr ≈ 1" is said; what it is or does is not explained in the story, the name "Relative Permittivität" appeared first as a wrong option in the exam (Q4, Q9). Did not hurt. (a) in this block.
 - D14 B09-2: e = 1.602·10^-19 C as a charge is first given in exam Q15, not in the story (see D13). Very small.
+- D14 explain step 21-2 "Längenkontraktion und Myonen" Q2 (medium): "Explain Lorentztransformation in your own words". The word was only ever a wrong option (exam 21-2 Q6, Q10), no scene explained it. Compare gives x' = γ(x − vt), t' = γ(t − vx/c²) without explaining the letters. Answered with a guess. (a) so far.
+- D14 B18-1 scene 1 (small-medium): the block starts at once with ∮H·ds = I, "Feld" H and "Flussdichte" B; what a magnetic field, H and B are and how they differ is not introduced first (only B in the flux example of 10-4). ∮ with the circle is not explained as a sign, only in words "summiere das Feld entlang des Weges". The words were enough for the questions. H and B become clear in scenes 4 and 10. (b)
+- D14 B33-1 scene 8 (small): "Das Verfahren hat nur die Konvergenzordnung 1" is said without explaining the word; the practice right after ("Schrittweite halbieren, was passiert mit dem Fehler?") needs it. Only the solution explains it. Answered by excluding options. (b, same scene)
+- D14 B33-1 scene 7: Euler method starts with no earlier mention, but is explained fully there. No harm.
+- D15 B23-1 scene 1 (medium): "wandert das Strahlungsmaximum zu kürzeren Wellenlängen" stands there at once; what a Wellenlänge is, that light has one, and which colour is long or short (red long, blue short) is not explained before the question. My notes have nothing on waves. The star question was solvable from the colour order alone. That low temperature means long waves appears only in a solution (practice 2). (a) so far.
+- D15 B23-1 scenes 3 and 10 (small): nm and µm are used without saying 10^-9 and 10^-6 m; nm can be read off the worked sum (5,0·10^-7 m = 500 nm), µm only from the solution of the last practice. (b, same block)
+- D15 B23-1 scene 10 (small): "Infrarot" is not explained; only from the numbers (9,4 µm against 0,4 to 0,8 µm visible) one sees it means longer waves than visible light. (b, only indirectly)
+- D15 B23-1 exam Q6 (small): "Wilhelm Wien fand das Verschiebungsgesetz im Jahr 1893." The year is not in my notes from the ten scenes; I guessed True. (a) as far as my notes show.
+- D15 B23-1 exercise "Löse nach T_0 auf" (small): P = σA(T^4 − T_0^4), the exchange with the surroundings, is not in my notes from the story; only "T_0 ist die Temperatur der Umgebung" is said. Solvable by rearranging alone. (a) so far.
+- D15 B31-1: no real gap, everything asked stood in the scene or in 33-1. Tiny: "Runge und Kutta" is a pure name question.
+- D15 B18-1 explain exercise (small): "Explain Durchflutungsgesetz". The name is not in my notes of the ten scenes (only "Durchflutung N·I"); I guessed it from that. The solution says only "Anderer Name für das Ampèresche Gesetz". (a) as far as my notes show.
+- D15 B38-1: no real gap; derivatives (28-2), Mittelwerte and Streudiagramm (37-1) came before. "geschlossene Lösung" stands only in the Remember card, unexplained (tiny).
+- D16 B41-1: no real gap; the scene gives every formula before it is asked. Powers and percentages are enough.
+- D16 B31-1 explain exercise (small): "Explain Differenzengleichung". The word is not in my notes of the scenes (only Differenzenquotient and the recursion y_(k+1)=…); worked out from the parts of the word. (a) as far as my notes show; the solution card then gives the definition.
+- D16 B41-1 exam and exercises: no gap; every question could be answered from the story notes.
+- D16 B41-2 story: no gap; every formula stands in the scene before it is asked, and 41-1 (sum trick) came directly before.
+- D16 B41-2 block exam and trainer: no gap; all from the story notes. B42-1 scenes 1-2: no gap.
+- D17 B42-1 scenes 3-10: no gap; every formula stands before the question.
+- D17 B42-1 block exam and trainer: no gap; all from the story notes. Reviews and explain exercise 41-1: no gap.
+- D17 B42-2 scene 3 practice 1 and 2 (very small, b): "Nettoprämie" is used in both questions, but explained only in scene 7. The numbers and the word Prämie are enough to answer.
+- D17 B42-2 end card "Remember" (small, a as far as the scenes show): A_(x:n) = _nA_x + _nE_x and _kp_x·q_(x+k) appear only on the card; the signs A and E and the product form were not explained in the 7 scenes. Not asked so far.
+- D17 B42-2 guess exercise, block exam and trainer: no gap; all from the story notes. Reviews and guess exercise 37-1: no gap.
+- D17 B43-1 all 8 scenes, last questions and guess exercise: no gap; every formula stands before its question. ln and its rules came in 40-3, Standardabweichung in 36-1. Black-Scholes-Modell and Optionen are only named in scene 6, not explained, not asked (very small).
+- D18 B43-2 scene 9 and its practices (small, b or c: not taught so far in this course): "Glockenkurve" (fat tails, "nach der Glockenkurve praktisch unmöglich") is used without saying what it is; no block so far taught the Normalverteilung. The questions can be answered from the scene text. "Optionen/Optionspreise" (scene 8) are also only named, not explained (very small).
+- D17/18 B43-1 exam and trainer, explain exercise 41-2, reviews: no gap.
+- D18 B43-2 mistake exercise, block exam and trainer, 29-1 trainer, two reviews (10:20-11:13): no gap.
+- D18 B45-1 scene 8 (very small, b): "mehrfache Nullstelle" is used without explanation; 44-1 taught only "doppelte Nullstelle". The question (x², x³, x⁴ on [−1;2]) can be answered by checking the signs at the ends. "Remember" says "quadratisch konvergente Verfahren": not explained in this story nor in my notes so far, not asked yet (very small, a or b).
+- D18 B45-1 rest of the story, explain exercise 42-1, two reviews (11:14-12:20): no gap; Newton-Verfahren came in 44-1, ln in 40-3, log_2 is shown with the calculator way.
+- D18 B45-1 guess exercise, block exam (18/18) and trainer, exercise 13-1, two reviews (12:22-13:16): no gap.
+- D18 B45-2 story, scenes 1-11 (13:17-14:23): no gap that hurt. The "quadratisch konvergente Verfahren" and "mehrfache Nullstelle" noted at 45-1 are explained here in scene 7 (so b, taught one block later). "linear schnell" (scene 7) and "stabiler Zyklus" (scene 10, only in the feedback) are used without explanation; not asked for (very small).
+- D19 B45-2 exercise, block exam (19/19), explain 45-1, exercise 15-1, two reviews (09:00-09:59): no gap.

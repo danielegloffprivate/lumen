@@ -34,3 +34,15 @@
 - D11, 36-1 sc.9 question (author reads 1955, colleagues criticise at once): this custom of the Gruppe 47 is explained only in sc.13 (b). Solvable because the other options do not fit the BRD. Small.
 - D11, 36-1 sc.14 question ("Warum sind gerade diese beiden markiert?"): that Spitteler and Hesse count as Swiss is not said before, only in the feedback (b); I got it by excluding the other two. Small.
 - D12, 36-1 clue game: option "Jung-Wien" and clue name "Aichinger" were never taught in my notes (a or b? open). Exam options Walser, Jandl, Herder, Tzara, Neue Frankfurter Schule likewise. All harmless, right answers clear without them. Small.
+- D12, 36-2 sc.1 question ("Wie nennt man diese Aufteilung ...?"): the term Diglossie is asked before it is explained; definition only in the feedback (b). Solvable because the block title and goal contain the word. "Bilingualismus" is never explained (a). Small.
+- D12, 36-2 sc.3 question (Nationalrat / Kantonsrat): not stated, only a hint (all language regions); feedback teaches it (b). Fair to infer. Small.
+- D12, 36-2 sc.6 question ("Wie nennt man solche typisch schweizerischen Wörter?"): Helvetismen, Teutonismen, Austriazismen all new; Helvetismen only in the feedback, the other two explained in sc.8 (b). Guessed. Small-medium.
+- D12, 36-2 sc.7: the key word "plurizentrisch" comes first in the feedback (b); the scene only says "Den Begriff" without naming it. Small.
+- D12, 36-2 sc.9 question: "Mundartwelle" only in the feedback (b); easy by exclusion. Small.
+- D13, 36-3 sc.3 and exercise: Tonika, Dominante, moduliert, Satz, Menuett, Dur are used without a definition; only the picture "weg von zu Hause ... zurück" helps. (c) music, not German. Solvable by copying words, not really understood. Medium.
+- D13, 36-3 sc.3 question: "Sonatensatzform" is not named before the question; name only among the options and in the feedback (b). By exclusion (Rondo and Fuge are explained in the text). Small.
+- D13, 36-3 sc.6 question: "Oratorium" is an option, never explained (a); also exam distractors Rezitativ, Kontrapunkt, Zwölftonmusik, galanter Stil, «Orfeo ed Euridice», «Figaro» (a, c music). Not needed for the right answer. Small.
+- D13, 36-3 sc.9 question: Psychoanalyse/Freud asked before it is told; the intro line of the story names "Freuds Traumdeutung" and 20-2 had Freud (b). Small.
+- D13, 36-3 sc.10 question: "Jung-Wien" and Hermann Bahr come first in the feedback (b). Guessed by exclusion: Gruppe 47 and Wiener Gruppe known from 36-1. Small.
+- D13, 36-3 sc.12 question: that «Der Kuss» is the golden picture is only in the feedback (b); intro names "Klimts «Kuss»", and Schiele/Kokoschka are excluded in the text. Small.
+- D13, 36-3 timeline 2: "Haydns Quartette op. 33" never named in the story (scene 1 only "1781 ... neue Quartette von Haydn"); year appears after placing (b). Inferred. Small.

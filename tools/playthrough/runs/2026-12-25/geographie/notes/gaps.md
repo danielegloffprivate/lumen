@@ -53,3 +53,7 @@
 - D10/11 b42: "Kare" is listed as a feature of the Trogtal only in "Remember", never explained or shown in a scene. (a) small, look if the exam asks it.
 - D10 b42: "Lauterbrunnental" only by name, no word where the Aareschlucht is; "fluvial" used in feedback without a definition in this block (taught in b08). (taught earlier) very small.
 - D12 b42 exam (15 of 15): nothing asked that was not taught. "Kare" was not asked. "Moränen" (wrong option Q5) and "Hohlkehle" appear without explanation in this block; Moränen never explained so far (a) very small.
+- D12 b43: nothing expected in story, exercises or exam (15 of 15) that was not taught before. "Isobare" is used in sc5 before its definition in sc7, but known from b16. (taught earlier) no harm.
+- D12 b44 sc2 and exam Q13: "Perhumid" is an answer option, never explained in this block. (a) very small, can be ruled out.
+- D12 b44 sc5: "Welches Klima passt?" asks for "Tropisches Klima" and has "kontinental/maritim" in the drawing before these words are explained (sc7). Known from b01/b02. (taught earlier) no harm. "Tageszeitenklima" stands only in the feedback of that question and is then asked as a gap at once: if you had not read the feedback you could not know it. Small.
+- D13 b44 exam (15 of 15): nothing asked that was not taught. "WMO" appears as a wrong option without explanation. Very small.

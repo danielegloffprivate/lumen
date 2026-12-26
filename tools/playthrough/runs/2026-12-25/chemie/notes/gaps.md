@@ -52,3 +52,6 @@
 - D12, 25-2 scene 4 practice 2 (and last questions): "HBr (starke Säure)"; strong/weak acid not explained so far. (not taught up to now, later unknown) Not needed for the answer. small.
 - D12, 29-2 trainer (order cards 2, feedback): "Kohlenstoff wird Schritt für Schritt oxidiert"; the word "oxidiert" is not explained in the story of 29-2, which only speaks of Elektronen abgeben. (not taught up to now, later unknown) Not needed for the answer. small.
 - D12, 29-1: no gap; everything asked in story, exercise and exam was taught before.
+- D13, 03-1 exam Q1, Q8, Q11: the word "amorph" (wrong options) was not explained in this story nor in my notes. (not taught up to now, later unknown) Only wrong options. small.
+- D13, 03-1 exam Q9, Q13: "Molekülgitter" as an option; this lattice type is not explained in 03-1 (only Ionen-, Metall-, Atomgitter). (not taught up to now, later unknown) Answer still clear. small.
+- D13, 03-1 scene 4 practice 2 (three samples A, B, C): options about "Diamant", which the story introduces only in scene 6. (taught later in the same block (b); 07-2 said it conducts badly) small.

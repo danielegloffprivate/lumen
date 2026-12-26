@@ -35,3 +35,5 @@
 - D14 06-1 scene 5 (small, a): "Tu te rappelles la règle sur la longueur": this block had not given a rule on the length of a quotation before. I only had "citation courte et exacte" from 04-1. The answer was still easy to guess.
 - D14 06-1 Remember page (small, a): "syntaxe, sons et rythme, énonciation, modes verbaux" are listed as possible procédés, but the scenes show no example for syntaxe, sons, modes or énonciation, nor how to give their effect.
 - D14 06-1 scene 6 (small, a): registres "tragique" and "comique" are only named; only "polémique" gets an explanation.
+- D15 07-1 scene 1 (small, a): "montre un enjeu" is the test for a good problématique, but "enjeu" is not explained; only the feedback says "une tension". Solved it by elimination of the yes/no questions.
+- D15 07-1 opening picture (small, a): numbers of words per part (50 / 75 / 75 / 75 / 55) appear only in the picture; no scene says how to reach them or how to divide the time (scene 9 only says "Il reste cinq minutes").

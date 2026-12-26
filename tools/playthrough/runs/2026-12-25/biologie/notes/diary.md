@@ -29,3 +29,19 @@ Repetitions 5/5 six times. Felt easy and mostly reading; the zoo tour and Lamarc
 ## Day 9 (05.01.27)
 5 h 01 min, 233 of 234 right. B36, B37, B38, B39 finished, four exams, all 15/15. B40 story (22/23 + 5/5) done, exam still open. Reviews B13, B11, text repair and explain tasks for B34, B35 (all Solid).
 Easy but repetitive; only the word "Alveolen" was unknown. Mol was new from chemistry. Long day, tired at the end by the same questions again.
+
+Day 10 (06.01.27): 5 h 3 min. Blocks B40-B44 finished (5 exams, all full marks), story of B45 begun (scenes 1-2 of 7). 240 of 240 answers right. Nine reviews, all right. It felt easy; the day is long, hardest were the new words of the Meiose (Prophase I, Anaphase II).
+## Day 11 (07.01.27), 5 h 4 min by Lumen's count
+3 exams passed (B45, B46, B47, 15/15 each), stories B45 rest, B46, B47, B48 (31/31); B48 exam waits for tomorrow. Exercises: strand 3/3, spot the mistake 3/3, chain 3/3, B48 decisions 3/3, label drawing B16 3/3, B19 and B15 (build the line) 3/3, explain B44 2/2. Lumen: 238 of 238 right.
+Easy, a lot of repetition; the many "Questions that come back" cut the stories into pieces. Nothing really hard. 5 h on one subject is long.
+## Day 12 (08.01.27), first part, 42 min by the status count
+B48 exam 15/15 (block complete). Review 5/5, explain B46 2/2 (Centromer, Mitose, both Solid), "Questions that come back" 5/5, weak spots B17 3/3. Easy; the morning so far only repeated old things, no new story yet.
+Day 12 (08.01.27), second part: whole day 5 h 4 min, 207 of 207 answers right by the end screen. B49 story + exam 15/15, B50 story 34/34 + exam 15/15 (32 min because I went through the overview, my own slip), exercises B22, B45, B49, B23, B24, B47, B50, B12 (build a line), all 100 %, 9 review rounds 5/5, and B51 "Aufbau: Herz, zwei Kreisläufe, Gefässe" scenes 1-4 of 7.
+Felt easy and calm; the heart story after the DNA was a nice change. Long day, much small repetition. Nothing really hard today.
+Day 13 (09.01.27), first part, 09:00-09:26: B51 story finished (scenes 5-7), 25/25 and last questions 5/5; 1 review round 5/5. Easy, the travel idea helps.
+Day 13, second part (09:26-10:58, day not finished): B51 clue exercise 3/3 and exam 15/15 = B51 complete; repeat exercises B21 (3/3) and B50 explain (2/2); B52 story (30/30, last 5/5), 3 review rounds 15/15. Felt easy; the blood was interesting, but the same questions came back too often. Hardest: the 2/3 chance of a healthy child to carry the Allel.
+- Day 13 (09.01.27), 10:59-12:41: B27 exercise again 3/3, B52 clues 3/3 and exam 15/15 (complete), four review rounds 20/20, story B53 Blutdruck und Lymphsystem 34/34. Many new terms in B53 but the sports-day check-up helps; hardest: the two pressures at the capillary. The review rounds inside the story were tiring.
+Day 13, 12:42-14:11: B48 explain (2/2 solid), B53 spot the mistake 3/3 and exam 15/15 (block complete), story of B54 (7 scenes, 27/27) with 4 review rounds (all 5/5). Clear and easy, the way of the air is logical. A bit boring when the same gap comes a third time. No mistakes.
+- Day 13, end (14:11-14:35): two clue exercises (B25, B54) 3/3 each, B54 exam 14/14 passed. Whole day 5 h 10 min, 4 exams, 4 stories, 244 of 244 right. Clue riddles are fun and short; the exam felt very easy because the wrong options are so far off.
+- Day 14 (10.01.27), so far 09:00-09:49: B55 story complete (8 scenes, 30/30, last questions 5/5), two reviews 5/5 each. Interesting, breathing finally makes sense; the pressure idea needed a second look. Exam of B55 still open.
+Day 14 (until 10:43, day not finished): B55 exercise 3/3 and exam 15/15 -> B55 complete (55 of 133). Explain B54 2/2 (rated Solid), 10 review questions all right, B28 sorting 3/3. Felt easy; the breathing chain now sits. 3 h 23 min left.

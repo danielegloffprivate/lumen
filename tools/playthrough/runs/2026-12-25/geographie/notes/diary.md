@@ -27,3 +27,5 @@ The day stopped in the middle of a story, that was fine, it says where it goes o
 Felt very long: after about one hour I only repeated things I already knew well. The exercises in different forms (labels, formulas, clues, charts) were still nice, the quiz rounds tiring. The exam of block 42 did not come although it was unlocked at 09:42.
 Hard: nothing really; slowest were map area sums and the explain tasks.
 (Correction to day 11: it was 28 rounds of "Questions that come back" + 1 round "What do you still know?", 145 quiz questions, and 25 exercises.)
+
+Day 12 (8.1.27): about 5 h (app: 5 h 2 min), end 14:20. Exam 42 and story + exam 43 (both 100 %), story 44 (36 of 36, exam still open). Old rounds from b16 to b37, 236 of 236 right. Felt safe and a bit too easy: the diagram rules are clear, but the same small sums come back again and again. Only slow points: words like Seafloor-Spreading, looked up in my notes.

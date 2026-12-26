@@ -32,3 +32,6 @@ Day 9 (5.1.27), so far 15 min: exam B30 passed (12 of 12). Day not finished.
 - Day 9 continued (5.1.27, 11:44-13:57, 10 min left, day not ended yet): B32 Reichsverfassung 1871 complete, exam 14 of 14. 9 review rounds (44 of 44), 5 exercises with the one on B32. Felt: clear story as a Reichstag member, but easy and tiring through the many repeats. Hard: nothing really; the clue cards on the mission civilisatrice were unclear.
 - Day 9 end (5.1.27, 14:10): 292 minutes, 3 exams passed today, last B32 with 100 %. B33 begun, scenes 1-2 of 7. All answers right (224 of 224), rather easy; nothing was hard in the last piece, long day.
 - Day 10 (6.1.27), so far 09:00-10:38, 90 minutes, day NOT finished: B33 scenes 3-7, explain exercise (Reichskanzler, Diäten), 3 timelines, 5 review rounds, exam B33 14 of 14. Felt easy; interesting that the SPD won 1912 and still could not govern. Hardest: keeping the years 1888/1890 and the party names apart.
+## Day 10 (6.1.27)
+4 h 43 min, blocks B33-B36, 4 exams, all 100 %, 200 of 200 answers right by the app's count. Repetition B25, B23, explain tasks B31 and B24.
+Clear stories, the alliances were the densest part. B36 (social insurance) short and easy, almost a rest. Hard was nothing today; the same questions word for word got boring. Tired at the end.

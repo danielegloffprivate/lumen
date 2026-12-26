@@ -367,3 +367,18 @@
 - Geräte: Phonograph (Edison) 1877, Langspielplatte 1948, Musikkassette 1963, Walkman 1979, CD 1982, iPod 2001.
 - Zusatz B29 (Übung): Bluestonleiter auf c: c es f fis g b c; es, fis, b = blue notes. C7 = c e g b (Dreiklang + kleine Septime). Blues = eine Wurzel des Jazz.
 - Zusatz B22 (Übung): "Kommt ein Vogel geflogen" ganz = eine Periode; "Ta-ta-ta-taa" (Beethovens 5.) = Motiv; ein Motiv kann schon aus zwei Tönen bestehen.
+
+## Block 38 Wiener Klassik: Haydn, Mozart, Beethoven
+- Lebensdaten: Haydn 1732-1809 (Dienst Esterházy 1761-1790 = 29 Jahre), Mozart 1756-1791 (35 Jahre alt; Haydn überlebt ihn um 18 Jahre), Beethoven 1770-1827.
+- Haydn = Vater des Streichquartetts; op. 33 (1781) = Wendepunkt, Beginn des klassischen Stils. Freund Mozarts, gegenseitiger Einfluss, Mozart widmet ihm 6 Quartette.
+- Beethoven: Hofmusiker in Bonn, Haydn ermuntert ihn 1790 zum Studium in Wien, ab 1792 dort; Lehrer Salieri und Albrechtsberger (NICHT Mozarts Lehrer). Vollendet die Klassik, kündigt die Romantik an (Grenzfigur).
+- Beethoven Daten: 1. Sinfonie 1800; schwerhörig, 1802 Heiligenstädter Testament (verzweifelter Brief); 5. Sinfonie uraufgeführt 1808 (also trotz schlechtem Gehör); 9. und letzte 1824, am Schluss Chor "Ode an die Freude" (e e f g g f e d in C-Dur, fast nur Schritte, darum leicht singbar). Nur 9 Sinfonien, jede ein eigenständiges grosses Werk; Haydn über 100.
+- Mozart: "Die Hochzeit des Figaro" 1786, "Die Zauberflöte" 1791 (Todesjahr).
+- Wegbereiter (Vorklassik): galanter Stil ab ca. 1720 (schöne Melodie führt, schlichte Begleitung); Empfindsamkeit (persönliches Gefühl im Zentrum, Seufzer, starke Gefühlswechsel; Carl Philipp Emanuel Bach, Sohn von J. S. Bach); Mannheimer Schule (Johann Stamitz; dynamische Effekte, das ganze Orchester schwillt mächtig an).
+- Gluck (Christoph Willibald): Opernreform, weg von der starren Opera seria; "Orfeo ed Euridice" 1762 = Beginn, "Alceste" 1767 mit Vorwort: Musik soll dem Drama dienen, nicht dem Glänzen der Sänger.
+- Satzfolge: Sinfonie/Quartett schnell-langsam-Menuett-schnell; Solokonzert schnell-langsam-schnell, ohne Menuett. Divertimento und Serenade = leichte Musik zur Unterhaltung.
+- Sonatensatzform: evtl. langsame Einleitung (VOR der Exposition) - Exposition (Hauptsatz Tonika; Seitensatz = 2. Thema: in Dur in der Dominanttonart, C -> G, B -> F; in Moll in der Paralleltonart, a-Moll -> C-Dur) - Durchführung (Motiv abspalten, Sequenzen, viel Modulation = Tonartwechsel) - Reprise (alles in der Grundtonart) - evtl. Coda.
+- Durchbrochener Stil: Melodie auf mehrere Instrumente verteilt (Geige -> Flöte -> Horn). Motivisch-thematische Arbeit: Motiv wandert durch alle Stimmen und entwickelt sich. Obligates Accompagnement statt Generalbass (um 1800 verschwunden). Traversflöte (quer) verdrängt ab ca. 1730 die Blockflöte.
+- Sonatenform als Modell erst von Adolf Bernhard Marx 1837-1847 beschrieben, Vorbild Beethovens Sinfonien. Frühklassische Werke nicht daran messen: Abweichung ist kein Fehler, Haydn (gest. 1809) kannte das Schema nicht. Englisch für Wiener Klassik: "First Viennese School".
+- Zusatz B38 (Prüfung): Haydn führte in den Streichquartetten op. 33 das Scherzo ein (nur in der Prüfung, Wort nicht erklärt). Seitensatz in der Reprise: Kopfsatz D-Dur -> 2. Thema in D-Dur (vorher A-Dur).
+- Zusatz B3 (Übung): Klavier 88 Tasten = 52 weisse + 36 schwarze, pro Oktavbereich 7 + 5. Ganzer 3/4-Takt = eine punktierte Halbe.

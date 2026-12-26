@@ -455,3 +455,256 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - f = x^2/2 - 2x + 4: f' = x - 2; -x^2 + 2x + 1: -2x + 2 (parabola -> straight line, 0 at the vertex).
 - (B36 exam/trainer) After warming, asked in K: add first, then 273.15 (35 °C + 54 K: 362.15 K; 20 + 52: 345.15 K). 4 K = -269.15 °C, 3 K = -270.15 °C. 27 °C doubled: 327.15 °C; -33 °C doubled: 480.3 K = 207.15 °C. To compare 300 K with 25 °C bring both to the same scale (300 K = 26.85 °C, warmer).
 - (B35 words) Mechanische Energie = ability of a body to do mechanical work because of its position or motion, in joule. Endkraft F_E = spring force at the end of the stretch, F_E = D*s (8 N at 0.2 m).
+## B37 Wie misst man Temperatur? (Thermometer)
+- Flüssigkeitsthermometer: Vorratsgefäss + dünne Kapillare + Skala. Liquid (gefärbter Alkohol, older: Quecksilber) sich ausdehnt when warm and rises. Both expand evenly and stay liquid in frost. Besides the electronic ones the most common type. One line per °C: read to 1 °C, estimate to 0.5 °C. Same liquid volume, thinner Kapillare: column rises higher, finer display.
+- No water in it: freezes at 0 °C, expands unevenly (Anomalie below 4 °C).
+- Bimetallthermometer: strip of two different metals joined; at equal warming they expand differently, the side that expands more gets longer, strip bends (Krümmung) and moves the pointer. Back at the old temperature it is straight again. Two equal metals: no bending, no display.
+- Elektronisches Thermometer (e.g. Fieberthermometer): Heissleiter (NTC) = Halbleiter; warmer -> Widerstand sinks -> at constant voltage more current. Less current = colder. Sensor tiny, can be far from the display (cable or radio).
+- Widerstandsthermometer: metal; its resistance rises with temperature.
+- Galilei-Thermometer: glass cylinder with balls of slightly different weight, each with a temperature label. Density of the liquid changes with temperature, balls rise or sink; warmer: one after the other sinks when its temperature is reached. Read the LOWEST ball that still floats at the top (26, 24, 22 up, 20, 18 down: 22 °C).
+- Gasthermometer: Quecksilbertropfen shuts in some air; gas warmer -> expands, drop moves outwards; colder -> drop moves inwards. The first thermometers of all.
+- Segerkegel: ceramic cones for the Keramik-Brennofen; the tip bends over at a certain high temperature. Several cones narrow it down (1000 and 1100 bent, 1200 not: between 1100 and 1200 °C).
+- Thermofarben: dyes that change colour at certain temperatures (Postkartenthermometer). Glühfarben: the hot metal itself glows; steel dunkelrot -> hellrot -> gelb (hottest).
+- Feeling is subjektiv: metal rail feels colder than wood at the same temperature. Gefühlte Temperatur depends on wind, humidity, sun, clothes; the air keeps the temperature the thermometer shows.
+### From recall
+- Circular motion rearranged: a = w^2 r -> w = √(a/r); a = v^2/r -> r = v^2/a; a = 4 pi^2 r/T^2 -> r = a T^2/(4 pi^2).
+- Pulling a sledge at constant speed: F = mu*m*g, so total mass m = F/(mu g) (29.43 N, mu 0.1: 30 kg; minus sledge 5 = child 25 kg).
+## B38 Temperatur und Wärme unterscheiden
+- Temperatur = Zustandsgrösse: how warm something is at one moment, in °C or K (SI-Einheit). Wärme Q = Prozessgrösse: energy that is transferred because of a temperature difference; in J. Heat exists only during a transfer: not "the coffee contains much heat" but "the coffee is hot and gives off energy as Wärme to the cooler surroundings". Temperature is never transferred. Heat is no invisible substance.
+- Heat flows by itself always from the warmer to the colder system, contact is enough. Same temperature: nothing flows, no matter how heavy (1 kg stone of 40 °C on a 500 kg stone of 15 °C: from the small to the big one).
+- A thermometer shows only the temperature, not heat or energy (for the energy you would also need e.g. the amount of water).
+- Temperature is a measure of the mittlere kinetische Energie of the particles, an average (Durchschnitt): warmer = faster on average; it says nothing about a single particle (some in the 20 °C gas can be faster than some in the 60 °C gas). Particles do not get bigger.
+- Thermische Energie = Summe der Bewegungsenergien aller Teilchen, stored in the body; depends on temperature and mass. Cup and lake at 12 °C: same average, the lake has far more particles, so far more thermal energy. Spark 1000 °C has less than a bathtub of 40 °C. Delta E_therm = Q.
+- Grundgleichung Q = c*m*Delta T. c = spezifische Wärmekapazität: heat that 1 kg of a substance needs for 1 K. Water (liquid, 20 °C) 4.18 kJ/(kg K) = 4180 J/(kg K); air 1.005 kJ/(kg K) = 1005 J/(kg K). Use the difference Delta T, not the end temperature. Same formula for cooling (heat given off).
+- Examples: 3 kg water, 10 K: 125 400 J; 0.25 kg 20 to 80 °C: 62 700 J; 1.5 kg 15 to 55 °C: 250 800 J; 0.4 kg tea 80 to 30 °C: 83 600 J given off; 60 kg air, 10 K: 603 kJ.
+- Rearranged: Delta T = Q/(c m); m = Q/(c Delta T); c = Q/(m Delta T). 41 800 J in 1 kg water: 10 K, in 0.5 kg: 20 K; 83 600 J, 10 K: 2 kg; 62 700 J, 5 K: 3 kg. Delta T is umgekehrt proportional to m: triple mass, a third of the warming (2 kg 12 K -> 6 kg 4 K).
+- Big c = needs much heat until the temperature rises noticeably: a lake is träge. 40 200 J: 1 kg air 40 K, 1 kg water only about 9.6 K. 2 kg air, 60 300 J: 30 K.
+- Leistung P = Q/t, 1 W = 1 J/s; t = Q/P; Q = P*t. First kJ to J (times 1000), min to s (times 60). 62 700 J at 1500 W: about 42 s; 240 kJ at 2000 W: 120 s; 1200 W for 3 min: 216 kJ; 0.5 kg water by 60 K at 1000 W: 125.4 s (without losses).
+- 1 kWh = 1000 W during one hour = 3600 kJ. kJ to kWh: divide by 3600. Cost = kWh times price: 50 kg water, 20 K: 4180 kJ = 1.16 kWh, at 0.30 Fr. about 0.35 Fr.; 7200 kJ = 2 kWh: 0.60 Fr.; 2.5 kWh = 9000 kJ; 2000 W, 3 h = 6 kWh at 0.25: 1.50 Fr.
+- Q = c m Delta T holds only as long as the Aggregatzustand does not change. Umwandlungswärme = heat a substance needs for the change of state, comes in addition; when melting it is called Schmelzwärme. During melting the temperature stays the same (ice-water mixture: 0 °C although heat flows in).
+- Erster Hauptsatz: Delta U = Q + W, U = innere Energie. What goes in is positive, what goes out negative. Air pump gets warm because of work, not heating. W 60 J on the air, gives off 20 J heat: +40 J; W 30, gives off 50: -20 J. Q = Delta U - W (15 - 40 = -25 J: gives off 25 J).
+- Isoliertes System: exchanges nothing with the surroundings: no particles, no work, no heat; Q and W are zero, inner energy stays the same.
+### From recall
+- Unsicherheit gets at most 2 significant digits, the measured value the same last decimal place: (7.385 ± 0.052) g.
+- 8 kg measured to the gram: 8.000 kg (8000 g leaves open which zeros are measured). 45 km to 100 m: 45.0 km. An exact number (count) does not limit the digits: 20.35 g times 5 = 101.8 g.
+- s-t lines crossing: same place at the same time; same slope would be same speed. Drawing the table AND the Normalkraft in the Freikörperbild counts the table twice.
+### For B38 (from "Guess first" and the exam)
+- 1 kg water 20 to 100 °C at 1500 W: Q = 334.4 kJ, about 223 s. Bath 80 kg, 10 to 40 °C: 10 032 kJ = 2.79 kWh, 0.84 Fr. at 0.30; 90 kg, 14 to 36 °C: 0.69 Fr. Hot water is one of the biggest electricity users at home. Boil only as much as needed.
+- Wärme is the exchanged amount that changes the thermal energy (not the same thing). Same Q: half a litre warms twice as much as one litre.
+### From recall
+- Fermi: a job takes twice as long, each tuner does half as many: twice as many tuners are needed. Demand / work per person: 60 000/1200 = 50 people.
+- In E = 1/2 m v^2 the factor 1/2 is exact, only m and v limit the precision. Turns per second of a wheel = v/(pi*d): 5.5 m/s, d 0.70 m: 2.5.
+## B39 Festkörper: Länge und Volumen wachsen mit
+- Why: atoms swing around their Ruhelage. Warmer: they swing more; repulsion rises more steeply when they come close than attraction when they move apart, so the mean distance (mittlerer Abstand) grows. The atoms themselves do NOT get bigger. Cooling: swing less, move closer together on average.
+- Length: Delta l = alpha * l0 * Delta T. alpha = Längenausdehnungskoeffizient, depends on the material, unit K^-1 (metres cancel). Proportional to l0 and Delta T: 3 times as long and 2 times the heating = 6 times (3 mm -> 18 mm). l0 in m gives Delta l in m; times 1000 = mm.
+- alpha in 10^-6 K^-1: Zink about 30, Aluminium 23.1, Kupfer 16.5, Beton 12, Stahl 12, Eisen 11.8, Invar (alloy of iron and nickel, for precision parts) about 1, Quarzglas 0.54. Metals typically 10 to 30. Wood: across the fibre about 10 times more than along it.
+- Examples: Al 8 m, 70 K: 12.9 mm; Al 4 m, 50 K: 4.62 mm; Cu 6 m, 50 K: 4.95 mm; 1000 m Al, 1 K: 2.3 cm. Al and iron 2 m each, 50 K: 2.31 and 1.18 mm, difference 1.13 mm.
+- Comparing rods: the product alpha*l0 counts. A 4 times as long with half the alpha: grows twice as much. Al replaced by Invar: 1/23.
+- Two materials fixed together with different alpha: mechanische Spannungen. Iron and concrete fit (11.8 and 12).
+- Delta T in °C = same number in K, never add 273 to a difference. -10 to 30 °C = 40 K. Concrete 30 m, 40 K: 14.4 mm.
+- alpha in mm/(m*K): times 1000, so 12*10^-6 = 0.012, iron 0.0118. Put in m and K, get mm: 25 m, -15 to 35 °C: 15 mm. 40 m slab, joint 12 mm: 0.48 mm per K, max 25 K.
+- Backwards: Delta T = Delta l/(alpha*l0), first Delta l in m. Cu 5 m, 3.3 mm: 40 K; steel 10 m, 6 mm: 50 K.
+- New length: l1 = l0(1 + alpha*Delta T). Steel 2 m, 30 K: 2.00072 m; 4 m, 50 K: 4.0024 m (0.0024 m is only the growth). Cooling: Delta T negative, minus in the bracket. Both formulas are linear approximations, very good for small temperature changes.
+- Find the material: alpha = (l1/l0 - 1)/Delta T = Delta l/(l0*Delta T). 5 m to 5.004 m at 40 K: 2*10^-5; 2 m, 1.6 mm, 40 K: 20*10^-6. Only the growth counts, not the whole length (5.002 m: half the alpha).
+- Volume: gamma (Raumausdehnungskoeffizient) about 3 alpha, because all three edges grow. Delta V about 3 alpha*V0*Delta T. Exact V1 = V0(1+alpha*Delta T)^3; terms with (alpha Delta T)^2 and ^3 are tiny and dropped. gamma: Al 69.3, Cu 49.5, iron 35.4 (10^-6 K^-1). Al 1000 cm3, 50 K: 3.465 cm3; Cu 2000 cm3, 20 K: 1.98 cm3.
+- Bimetall (brass + steel): heated, the metal with the larger alpha gets longer and lies outside; the strip bends towards the metal with the SMALLER alpha (steel). Cooled: larger alpha shrinks more, lies inside, bends towards it. Al on top, iron below, clamped left, heated: right end goes down. Used in kettle, iron, Leitungsschutzschalter, pointer thermometer.
+- Bolzensprengversuch: hot rod clamped, cools, wants to shrink, may not: the stress breaks the bolt. Hindered expansion or shrinking = big forces. Remedies: Dehnungsfugen between slabs, play (Spiel), Kompensatoren (bows or bellows) in long pipes, fitting materials, bridge fixed at one end and on rollers at the other. Never clamp rigidly on both sides.
+### From recall
+- Weg counts every metre (8 forward, 5 back: 13 m), place is only 3 m from the start. Holding or pushing without movement: no Arbeit, the Weg is zero. Rope up a ramp at constant speed: Reibungsarbeit = total work - Hubarbeit (900 - 620 = 280 J). Frictionless glider: F/a constant, F and a proportional.
+### For B39 (rearranging)
+- l = l0(1+alpha*Delta T) for alpha: divide by l0, minus 1, divide by Delta T: alpha = (l/l0 - 1)/Delta T. l = l0 + l0*alpha*Delta T: minus l0, divide by (l0*Delta T): alpha = (l - l0)/(l0*Delta T). From outside to inside: plus is undone by minus, times by divide.
+- Zinc + steel strip cooled: bends to the zinc side. Al frame in concrete: Al expands about twice as much. Steel tape 70 m, 10 K: 70.0084 m.
+## B40 Flüssigkeiten und Gase: viel stärkere Ausdehnung
+- Liquids have no fixed shape, a length makes no sense, only the volume counts: Delta V = gamma*V0*Delta T. gamma = Raumausdehnungskoeffizient, unit K^-1. Benzin 50 L, 20 K: 1 L more; Ethanol 2 L, 30 K: 0.066 L = 66 mL (times 1000 for mL).
+- In percent: gamma 1.0*10^-3 per K = 0.1 % per K. Benzin 15 K: 1.5 %, 40 L: 0.6 L more; 60 L, 25 K: 1.5 L. Tank 80 L, petrol gets 20 K warmer (2 %): fill in at most about 78 L.
+- Backwards: V1 = V0 + V0*gamma*Delta T, so gamma = (V1 - V0)/(V0*Delta T). On top only the growth, not V1. 10 L to 10.2 L, 20 K: 10^-3; 4 L to 4.03 L, 15 K: 0.5*10^-3 K^-1.
+- Order: Gas > Flüssigkeit > Festkörper. Solids: strong Bindungen hold the particles; liquids: attraction (Anziehungskräfte) still brakes clearly; gases: almost none. The weaker the attraction, the stronger the expansion. Metals alpha about 10^-5, liquids gamma mostly about 10^-3 K^-1, gases above. Unknown 0.9*10^-3 at 20 °C: a liquid.
+- gamma in 10^-3 K^-1: Methanol 1.49, Ethanol 1.10, Benzin 1.0, Glycerin 0.52, Wasser at 20 °C 0.206, Quecksilber 0.18. Glycerin 100 L, 10 K: 0.52 L; Methanol 20 L, 10 K: 298 mL. Comparing: the product gamma*V0 counts (Ethanol 10 L: 11 beats water 50 L: 10.3).
+- Gas at constant pressure: V2 = V1*T2/T1, T in KELVIN (volume lies on a straight line through the absolute zero). °C + 273.15 (or 273). 4 L, 300 to 450 K: 6 L; 3 L, 273 to 300 K: 3.30 L; 5 L, 20 to 60 °C: 5.68 L; 9 L, 87 to 7 °C: 7 L; 2.4 L, -23 to 52 °C: 3.12 L; -13 to 52 °C: factor 1.25.
+- Celsius trap: 10 to 20 °C is not double, only 3.5 % more (293.15/283.15). 100 to 200 °C: factor 1.27. Double volume = double Kelvin: -73 °C (200 K) to 400 K = 127 °C. Triple from 27 °C (300 K): 900 K = 627 °C.
+- Ideal gas at constant pressure: gamma = 1/T, only depends on temperature, not on the kind of gas. 0 °C: 1/273.15 = 3.66*10^-3 K^-1; 50 °C: 3.09*10^-3; 127 °C: 2.5*10^-3. Warmer: smaller gamma; 250 to 500 K: halved.
+- Rigid gas bottle: the gas cannot expand, the pressure rises instead; no gas bottles in the sun.
+- Hot-air balloon: burner heats the air, it expands, part flows out below, the rest has a smaller density than the cold air outside: it rises. Burner off: air cools, gets denser, balloon sinks. Konvektion = currents caused by differences in density (warm air/water rises, cold sinks); drives winds and sea currents. Cooler for a room: high on the wall, cold air sinks.
+- Liquid thermometer: glass expands too, but much less than the liquid. If equally: the column would stay at the same height. Hg 1 cm3 = 1000 mm3, 100 K: 18 mm3; Ethanol 500 mm3, 40 K: 22 mm3.
+- Anomalie des Wassers: between 0 and 4 °C gamma is negative, water shrinks when heated; at 4 °C gamma = 0, density maximal; above 4 °C normal. Volume and density go opposite ways. 1 to 4 °C: volume smaller. Cooling 8 to 1 °C: first smaller (to 4 °C), then bigger again.
+### For B40 (from "Guess first", exam, trainer)
+- Heizöl gamma 0.96*10^-3 K^-1: 60 L, 25 K: 1.44 L. Water 200 L, 30 K: 1.24 L. Ethanol 12 L, 20 K: 264 mL; 18 L, 25 K: 495 mL; 4 L, 30 K: 132 mL. Ideal gas at 20 °C: gamma about 3.41*10^-3 K^-1.
+- Gas, constant pressure: 2 L, 0 to 100 °C: 2.73 L; 4 L, -18 to 60 °C: 5.22 L; 8 L, 4 to 90 °C: 10.48 L; 9 L, 0 to 60 °C: 10.98 L; 10 L, 0 to 30 °C: 11.10 L; 8 L, 300 to 250 K: 6.67 L (cooling: smaller). From 0 to 27 °C only about 10 % more.
+### For B23 (from "Hit the curve")
+- Two points of a decay/growth: how often is it halved/doubled between them? Time between / that number = T. Then go back to t = 0 for N0. 30 mg at 4 h, 15 mg at 8 h: T = 4 h, N0 = 60 mg. 40 at 4 h, 160 at 12 h: doubled twice in 8 h, T2 = 4 h, N0 = 20. From a curve: read N0 at t = 0, then the time where half is left. After three half-lives (1/2)^3 = 1/8 is left.
+### From recall
+- Eine Balkenwaage works by the Hebelgesetz: F1*l1 = F2*l2. The slope of the Tangente gives the Momentanwert; the tangent touches the graph in one point. F_G 49.05 N: 5 kg.
+## B41 Drei Wege der Wärme: Leitung, Strömung, Strahlung
+- Wärme always flows from the warmer to the colder body, no matter which is bigger (warm hand on a huge rock at 10 °C: hand to rock). Temperatur = how fast the particles of a body move.
+- Wärmeleitung: fast particles bump into slow neighbours and pass on the Bewegung (motion), not the substance; all particles stay in their place. The fast ones in the warm part get slower, the ones in the cold part faster. In solids, liquids and gases; within one body or between bodies that touch (berühren). Examples: metal rod in a flame (wax drop nearest the flame, 5 cm, melts first), hot glass in the hand, hot coin on a cold stone.
+- Wärmeströmung = Konvektion: the heated substance itself flows and carries the heat along. Only in liquids and gases (Fluid); not in solids, because their particles sit in fixed places and cannot flow (fliessen). Warm water/air expands, has a smaller density, rises; colder is denser and sinks: a cycle. Examples: pot with rice, soup, warmer under the ceiling of a heated room. Heated only at the top (immersion heater): warm water stays on top, below it stays cold for long, so heat from below.
+- Heizkörper: first Leitung to the air touching it, then Strömung of the warm air through the room.
+- Wärmestrahlung = elektromagnetische Welle, a kind of light, mostly Infrarot, invisible to the eye; some snakes sense it and find warm prey. Needs no medium: the only way that works in Vakuum (no particles: no bumps, nothing that flows). Sun to Earth; a satellite can give off heat only by radiation. Goes straight and can be shielded: sheet of paper under a light bulb, person in front of a campfire. Under a lamp it is not convection: warm air rises, away from the hand.
+- Metals are good Wärmeleiter, wood a bad one: wooden spoon keeps a cool handle, sauna benches of wood (passes heat only slowly to the skin). Water conducts much better than air: a hot spoon cools faster under the cold tap than in air.
+## B42 Wärmewege im Alltag erkennen und bremsen
+- Hot object in cool air: first Leitung (contact) to the air, then the moving air carries it off (Strömung). Kühlrippen enlarge the surface, so more heat goes to the air; laptop: ribs + fan. Dust in the slots: less air flows, chip hotter. Car engine: cooled by water, the water is cooled in the Kühler (large surface) by air.
+- Thermoskanne: Doppelwand brakes Leitung and Strömung (air cannot circulate), hardly Strahlung (goes through an empty gap too); mirrored inside wall reflects Strahlung. Works in both directions (cold tea stays cold); it does not cool actively.
+- Helle, glatte Flächen reflektieren Wärmestrahlung, dunkle, raue swallow it (black canister in the sun warms faster than silver). Fernwärmerohre have a smooth aluminium cover.
+- Luft is a very bad Wärmeleiter: materials with much enclosed, still air insulate (Styropor, Glaswolle, jacket, two thin pullovers, fur, fluffed feathers). They brake Leitung. Glass conducts better than air: Doppelfenster insulates by its air layer, one thick pane is worse. Pressed Glaswolle: less air, worse. Wet jacket: water has pushed out the air, conducts much better.
+- Dichtungen at windows and doors stop moving air: brake Strömung (Zugluft). Tight rooms still need Luftaustausch (air gets damp and used).
+- Body loses heat mostly by Strahlung; in wind also much by Strömung (warm air at the skin blown away). Windjacke stops that. Clothes make no heat.
+- Animals: Gämse fur, Schneehuhn feathers; Wale, Robben thick Fettschicht (brakes Leitung to the water). Humans sweat, dogs hardly: they hecheln.
+## B43 Fest, flüssig, gasförmig – und wann ein Stoff wechselt
+- Teilchenmodell. Fest: ordered, small distance, particles vibrate at fixed places; keeps Form and Volumen. Flüssig: dense, but particles slide past each other; keeps Volumen, Form fits the vessel (water from glass to bowl: only volume stays). Gasförmig: large distances, fast straight flight until they collide; fills every room, komprimierbar (particles far auseinander).
+- Mean kinetic energy of the particles = measure of temperature, in all three states. Gasdruck = Stösse of particles against the wall (not weight). Closed rigid tin heated: pressure rises, bumps more often and stronger.
+- Table method at Normaldruck (1013.25 hPa = mean air pressure at sea level): T below Schmelztemperatur = fest; between Schmelz- and Siedetemperatur = flüssig; above = gasförmig. Wasser 0/100 °C; Brom -7/59 °C (liquid over 59-(-7) = 66 K; from 25 °C still 34 K to boiling); Quecksilber -39/357 °C (at -50 °C fest).
+- Six changes: fest->flüssig Schmelzen; flüssig->fest Erstarren; flüssig->gasförmig Verdampfen (Sieden); gasförmig->flüssig Kondensieren; fest->gasförmig Sublimieren (frozen puddle or laundry dries at -10 °C, Trockeneis = solid CO2); gasförmig->fest Resublimieren (Raureif).
+- During a change the temperature stays constant (constant pressure), though heat goes in: it changes the arrangement of the particles, not their speed. Melting breaks up the solid Verband, boiling separates the particles fully. In the T-t diagram: waagrechtes Stück; solid to gas = two pieces, one per change (wax stands at 55 °C: it melts). Only when all has changed does T rise again.
+- Siedeverzug: very pure, still water (no dust, no bubbles = no start point for Dampfblasen) gets hotter than 100 °C without boiling; a shake makes it verdampfen suddenly. Siedesteinchen prevent it: bubbles can form on them.
+- Dampfdruck = pressure of the vapour that wants out of a liquid; grows with T. Sieden starts when Dampfdruck = Umgebungsdruck. More pressure outside: higher Siedepunkt (Schnellkochtopf about 120 °C; double Normaldruck: over 100 °C). Less: lower (mountain; with a Vakuumpumpe even at room temperature).
+- Mountain rule: 1 °C less per 300 m: T = 100 - h/300 (1500 m 95 °C, 2400 m 92, 4500 m 85). Back: h = (100-T)*300 (96 °C: 1200 m; 94 °C: 1800 m). Potatoes take longer there: boiling water is less hot.
+- Dichteanomalie: nearly all substances shrink on cooling; water is densest at 4 °C, below that it expands again. Lake under ice: 4 °C water at the bottom, colder water and ice above.
+- Verdunsten = flüssig->gasförmig below the Siedepunkt. At the surface the fastest particles leave first (some are fast enough even at 20 °C), slower ones stay, mean energy smaller: liquid cools.
+- Energy: at 20 °C evaporating 1 kg water needs about 2450 kJ; condensing frees exactly the same. E = m*2450 kJ (2 kg 4900; 0.5 kg 1225), m = E/2450 (9800 kJ: 4 kg).
+- Sweat: m = P*t/(2450 kJ/kg), P*t in kJ, t in s (h*3600; W*s = J; /1000 = kJ). 300 W for 2 h: 2160 kJ, 0.88 kg; 600 W for 1 h the same; 350 W for 3.5 h: 4410 kJ, 1.8 kg.
+- Phasendiagramm (p-T): temperature below, pressure at the side; three lines separate fest, flüssig, gasförmig. Tripelpunkt: the lines meet, all three states at once. The line flüssig/gasförmig ends at the kritischer Punkt; above it gas and liquid cannot be told apart. Below the Tripelpunkt pressure no liquid: solid heated sublimates. CO2: air pressure lies below its Tripelpunkt pressure, so Trockeneis never gets liquid there; at higher pressure liquid CO2 exists.
+### From recall
+- For B35: throw twice as fast: 4 times as high, h = v^2/(2g). mgh not for satellites: g is clearly smaller there. For B38/B36: in air of 20 °C single particles are faster or slower, T is only the mean.
+### For B43 (from "Guess first", exam, trainer)
+- 400 W for 3 h: 4320 kJ, 1.76 kg sweat; 500 W for 1 h: 1800 kJ, 0.73 kg. 6125 kJ: 2.5 kg; 1.1 kg: 2695 kJ; 0.2 kg: 490 kJ. Jungfraujoch 3463 m: water boils at 88.5 °C; 98 °C: 600 m.
+- Helium melts at -272 °C, boils at -269 °C: at -270 °C it is liquid.
+### For B27 (from "Guess first")
+- Two perpendicular forces: resultant sqrt(F1^2+F2^2), always between the bigger force and the sum (550 and 450 kN: 711 kN; 100 and 450: 461; 300 and 400: 500).
+### From recall
+- For B19: 20 mA until 36 C: t = Q/I = 1800 s = 30 min. 3 A = 3 C per s = 3/(1.602e-19) = 18.7e18 elementary charges per second. 1 C = 1 A*s. For B18: 16 protons, charge -2e: 18 electrons.
+## B44 Impuls und Impulserhaltung in einer Dimension
+- Impuls p = m*v, vector, points in the direction of motion (same as v). Unit 1 kg*m/s = 1 N*s (1 N = 1 kg*m/s^2). The product counts: 1 kg at 9 m/s has more than 3 kg at 2 m/s. Back: v = p/m, m = p/v.
+- In 1D choose a positive direction (e.g. right); motion against it: v and p negative (2 kg at 3 m/s to the left: -6). Gesamtimpuls = sum of all p with their signs (4 kg*2 + 3 kg*(-5) = -7: to the left). Two equal carts with opposite velocities: same amount, different sign, sum 0.
+- Kraft = change of p per time: F = dp/dt; constant F: Delta p = F*Delta t (30 N for 0.2 s: 6 N*s). Three times the time: three times Delta p. Kick 600 N, 0.02 s, ball 0.4 kg at rest: 12 N*s, v = 30 m/s.
+- Aufprall: F = m*Delta v/Delta t, first km/h : 3.6. 40 kg from 45 km/h (12.5 m/s) in 0.25 s: 2000 N; in 0.5 s only 1000 N (same Delta p over double time: half the force; that is what a giving belt/airbag does). Head 5 kg, 36 km/h, 0.1 s: 500 N.
+- Speed before: F*t = m(v - v0), so v0 = v - F*t/m (12 N, 2 s, 4 kg, v = 9: v0 = 3; with 8 kg: 6). A heavier cart gains less speed.
+- F-t diagram: Fläche under the line = Impulsänderung. Triangle 1/2*width*height, rectangle width*height, add. Force 0 to 20 N in 3 s, back to 0 in 2 s: 30+20 = 50 N*s; 10 kg from rest: v = Delta p/m = 5 m/s. 0 to 30 N in 2 s, then 3 s constant: 30+90 = 120 N*s.
+- Names: v before, u after the collision. Always (without outer forces): m1 v1 + m2 v2 = m1 u1 + m2 u2.
+- Start from rest (spring between carts): total 0: m1 u1 + m2 u2 = 0, u2 = -m1 u1/m2. Momenta equally big and opposite; speeds inverse to the masses: lighter is faster (4 times as heavy: a quarter of the speed). 2 kg at -1.5: 3 kg at +1 m/s.
+- Rückstoss (every shot, cannon, rocket): u_catapult = -m_ball*u_ball/m_catapult (0.05 kg at 20 m/s, 2 kg: -0.5 m/s). Girl 50 kg throws 2 kg at 10 m/s: 0.4 m/s backwards. Jump from a boat to the shore: boat glides away from the shore.
+- Stick together (Klett; vollständig unelastischer Stoss): common speed u = (m1 v1 + m2 v2)/(m1+m2), speed to the left negative. 1 kg at 6 on 2 kg at rest: 2 m/s. Equal masses, one at rest: half the speed. 3 kg at +2 and 1 kg at -4: 0.5. Equal masses, equal speeds head-on: both stand still.
+- Bounce off: different speeds, sum before = sum after. 1 kg at 6 hits 4 kg at rest, returns with -2: u2 = (6-(-2))/4 = 2 m/s. Puck 0.5 kg at 8, back with -4, disc 2 kg: 3 m/s.
+- Unelastischer Stoss: Impuls stays, kinetic energy does not (part becomes Wärme and Verformung). Lost: E = 1/2 m v^2 before (sum of both if both move) minus 1/2 (m1+m2) u^2. Find u first. 4 kg at 5 on 1 kg: u = 4, 50 J - 40 J = 10 J. 3 kg at 4 on 3 kg: 24-12 = 12 J. 1 kg at 4 on 1 kg: 8-4 = 4 J.
+- Why conserved: the two forces in a collision are equally big, opposite and act equally long: one gains what the other loses. Innere Kräfte (between bodies of the system) cancel in pairs, never change the total. Only äussere Kräfte do (a hand, a third skater; not a rope between the two or friction between their hands).
+- Abgeschlossenes System = no outer forces. Impulserhaltungssatz: there the Gesamtimpuls stays constant, whether bodies stick or bounce. Inner forces cannot move the common Schwerpunkt either: spring carts, explosion of a resting body in space: it stays where it was, pieces fly apart around it.
+- km/h allowed in m1 v1 = (m1+m2) u if used everywhere: 3.6 stands on both sides and cancels. 1200 kg at 60 km/h on 800 kg: 36 km/h; 2400 kg at 50 on 1600 kg: 30 km/h.
+### From recall and explain
+- For B17/B18 charge: 3*10^13 electrons too many: Q = -n*e = -4.8 µC (minus!). For B41: "The block says": Konvektion = Wärmetransport durch die Bewegung eines Fluids (Flüssigkeit oder Gas); Wärmeübertragung = Transport von Wärme vom wärmeren zum kälteren Körper.
+### For B44 (from "Find the mistake", exam, trainer)
+- Head-on and stick: the cart to the left gets a minus: 1 kg at 8 right, 3 kg at 2 left: p = 1*8 - 3*2 = 2, v = 2/4 = 0.5 m/s (adding is the typical mistake). 6 kg at 9, 1 kg at -5: 7 m/s.
+- Impuls is a vector, not a scalar. Rifle 4 kg, bullet 0.01 kg at 400 m/s: Rückstoss -1 m/s. 0.2 kg at 5 m/s bounces back with -1 from 0.3 kg at rest: 4 m/s.
+## B45 Druck: Definition, Einheiten, Rechnen mit p = F/A
+- Druck = Kraft pro Fläche: p = F/A. Only the force senkrecht (perpendicular) to the area counts. Druck has no direction: Skalar = a plain number with unit.
+- Same force: double area = half the pressure; a quarter of the area = 4 times. Pfennigabsatz (stiletto) dents the wooden floor, trainers do not; the weight is similar. Snowshoes: bigger Fläche, less pressure. Table legs with 5 times smaller area: 5 times the pressure. Force and area both 1.5 times: pressure stays.
+- SI unit Pascal: 1 Pa = 1 N/m^2 = 1 kg m^-1 s^-2 (put in 1 N = 1 kg m s^-2, divide by m^2). 600 N on 0.03 m2 = 20 000 Pa; 450 N on 0.15 m2 = 3000 Pa.
+- A mass given: first F = m*g (9.81), never put in the mass directly. Aquarium 80 kg on 0.2 m2: 784.8 N, 3924 Pa.
+- Area in m2: safest turn the sides into m first (10 cm x 40 cm = 0.1*0.4 = 0.04 m2). cm2 given: divide by 10 000 (1 m2 = 100*100 cm2), not by 100. 50 cm2 = 0.005; 250 cm2 = 0.025 m2. 60 N on 3 cm2 = 0.0003 m2: 200 000 Pa. 5 x 8 cm, 20 N: 5000 Pa.
+- Units: 1 bar = 100 000 Pa (10^5) = 1000 hPa = 100 kPa. hPa Hektopascal = 100 Pa, kPa Kilopascal = 1000 Pa. 3.5 bar = 350 000 Pa; 980 hPa = 98 000 Pa; 4 bar = 4000 hPa. To compare: all into the same unit (250 kPa = 2.5 bar > 2.4 bar > 2000 hPa > 90 000 Pa).
+- Normal air pressure 1 atm = 101 325 Pa = 101.325 kPa = 1013.25 hPa, a little more than 1 bar. Barometer hangs on the wall and shows air pressure; Manometer is on pump/tyre.
+- Relativer Druck = measured against the surrounding air (manometer; zero = Umgebungsdruck). Absoluter Druck counts from the vacuum (nothing presses). Absolut = relativ + Umgebungsdruck (about 1 bar outside); relativ = absolut - Umgebung. Tyre 2 bar relative: 3 absolute. 4 relative: 5. Bottle 8 absolute: manometer 7. Flat open tyre shows 0 bar: same pressure as outside (about 1 bar absolute), no vacuum.
+- Force: F = p*A, p in Pa, A in m2. 150 kPa on 0.02 m2: 3000 N; 200 kPa on 0.01: 2000 N; 400 kPa on 0.005: 2000 N; 100 kPa on 30 cm2 (0.003 m2): 300 N. Air on a table 1.2 x 0.5 m: 60 000 N (from below the air presses just the same).
+- Area needed: A = F/p, smallest allowed (smaller: pressure rises). 1500 N, max 5000 Pa: 0.3 m2; 2700 N, 6000 Pa: 0.45 m2. Double force at the same pressure: double area. Check by putting back in.
+- First convert kPa and cm2, then calculate. Heel: 60 kg, 588.6 N on 2 cm2 = 0.0002 m2: 2 943 000 Pa, : 100 000 = about 29 bar; on two such heels about 15 bar.
+- Round area: A = pi r^2, p = F/(pi r^2), r = sqrt(F/(pi p)) (times r^2, divide by p, root; result in m). 314 N, 10 000 Pa: r = 0.1 m. Double radius: 4 times the area, a quarter of the pressure. r = 2 cm (0.02 m), 200 N: A about 0.001257 m2, 159 000 Pa = 159 kPa.
+- Rearranging: p = F/A, times A: p*A = F, divide by p: A = F/p.
+### For B45 (from exam, trainer)
+- 1 atm is not exactly 1 bar (1013.25 hPa). Same force, area a third: 3 times the pressure. 50 N on 5 cm2 (0.0005 m2): 100 000 Pa. 240 N on 20 cm x 30 cm (0.06 m2): 4000 Pa. 800 N, max 4000 Pa: 0.2 m2. 60 kPa on 50 cm2: 300 N. Manometer 2.2 bar at 1.0 bar outside: absolute 3.2 bar = 320 000 Pa.
+### From recall
+- Zones of a sound wave: Verdünnung = Unterdruck, Verdichtung = Überdruck; they travel, so Längswelle = Druckwelle. String plucked upwards: particles up and down, wave along the string (Querwelle).
+- Rod 3 times as long, warmed twice as much, same material: 3*2 = 6 times the lengthening. Proportional check: y/x always the same (7/2 = 10.5/3 = 17.5/5); equal steps in y are not enough.
+- Drop of a gas thermometer further in (near the gas): colder. Wellenlänge of 250 Hz in air: 343/250 = 1.37 m.
+
+## B46 Schweredruck in Flüssigkeiten: p = ρ·g·h
+- Schweredruck = pressure that a liquid makes by its own weight (Gewichtskraft of the column of liquid above). p = rho*g*h: rho density in kg/m3, g = 9.81 m/s2, h = depth below the surface in m, NOT the height above the ground (fish 3 m below the surface in a 10 m deep lake: h = 3 m).
+- Herleitung from p = F/A: column with base A, height h: V = A*h, mass m = rho*V = rho*A*h, weight F_G = rho*A*h*g. p = F_G/A = m g/A = rho V g/A = rho A h g/A = rho g h. The area A cancels because V = A*h (A twice as big: column twice as heavy too). Mass of a water column 0.02 m2, 3 m high: 1000*0.06 = 60 kg.
+- Units: kg/m3 * m/s2 = N/m3 (kg m/s2 is one newton); times m = N/m2 = Pa.
+- Water rho about 1000 kg/m3: about 10 kPa more per metre (exactly 9810 Pa), about 100 kPa per 10 m. 1 m: 9810 Pa; 2 m: 19 620; 7 m: 68 670; 40 cm = 0.4 m: 3924; 50 cm: 4905; 30 m: 294 300 Pa = about 2.9 bar. Depth always in metres first.
+- At one depth the Schweredruck acts equally in all directions (from above, from the side); turning your body changes nothing. 6 m: 58 860 Pa from above and also from the side. Bucket with two holes in the side: water squirts stronger from the lower one (more depth).
+- Gesamtdruck with the air on the surface: p(h) = rho g h + p0 (p0 = Luftdruck at the surface). Graph p against h: straight line that starts at p0 and rises evenly. 5 m, p0 = 100 000: 49 050 + 100 000 = 149 050 Pa. 10 m: 198 100 Pa, about double the surface. 4 m, p0 = 95 000: 134 240 Pa.
+- Kolben (piston) pressing on the liquid instead of air: p = F/A + rho g h. 500 N on 0.05 m2, 2 m deep: 10 000 + 19 620 = 29 620 Pa. For F: first subtract rho g h, then times A: (30 000 - 9810)*0.01 = about 202 N.
+- Depth: h = p/(rho g). kPa into Pa first. 49 050 Pa: 5 m; 78 480: 8 m; 30 kPa: 3.06 m; 117.72 kPa: 12 m. If the Gesamtdruck is given, first subtract p0: 250 000 - 100 000 = 150 000 Pa, : 9810 = 15.3 m.
+- Density: rho = p/(g h). 17 658 Pa in 2 m: 900 kg/m3, probably oil. 6376.5 Pa in 0.5 m: 1300 kg/m3.
+- p is proportional to density and to depth: change of both = multiply the factors (3 times depth, 2 times density: 6 times; double depth, half density: the same). Denser liquid presses more at the same depth. Quecksilber 13.6 times as dense as water: 0.5 m of it = 6.8 m of water.
+- Force on a hatch/flap: first p = rho g h, then F = p*A. 4 m, 0.25 m2: 39 240 Pa, 9810 N (weight of a tonne). 5 m, 0.2 m2: 9810 N. Double area at half the depth: same force.
+- Megapascal: 1 MPa = 1 000 000 Pa = 1000 kPa. 2000 m deep: 19.6 MPa. Diving robot stands 30 MPa: 30 000 000/9810 = 3058 m. Deepest point of the sea about 110 MPa.
+- Hydrostatisches Paradoxon: narrow, wide, funnel-shaped vessels filled equally high with the same liquid have the same pressure at the bottom; only depth and density count, not shape or amount of water. Seems contradictory because the wide one holds much more water. Dam: lake twice as long but not deeper: same pressure at the bottom of the dam.
+### For B43 (from explain)
+- Latente Wärme: heat taken in or given off at a Phasenübergang without the temperature changing (today mostly called Umwandlungsenthalpie).
+### For B46 (derivation, from "Show me how it works")
+- Order: 1. m = rho*A*h (mass from density and volume); 2. F_G = m*g (weight of the column); 3. p = F_G/A; 4. put in: p = rho*A*h*g/A; 5. cancel A: p = rho*g*h. rho*g*h*A is the force on the bottom, not the pressure.
+### For B46 (from exam, trainer)
+- 107 910 Pa: 11 m; 100 000 Pa: 10.2 m; 50 kPa: 5.10 m; 176 580 Pa: 18 m. 11 000 m: about 108 MPa. 31 392 Pa in 4 m, 11 772 Pa in 1.5 m: 800 kg/m3. Window 0.5 m2 in 3 m: 14 715 N; hatch 0.5 m2 in 16 m: 78 480 N. 10 m with p0 101 325: 199 425 Pa; 24 m with 100 000: 335 440 Pa. Depth and density both doubled: 4 times.
+- Straight line through the origin and (6|15): y = 2.5x, at x = 10: 25 (B22).
+## B47 Pascalsches Prinzip und hydraulische Presse
+- Druck p = F_senkrecht/A; only the part of the force at right angles to the area counts (pressing obliquely: less pressure). Same force on double area: half the pressure; tiny area (knife blade): huge pressure. 1 Pa = 1 N/m2, very little; 1 bar = 10^5 Pa = 100 000 Pa. 350 000 Pa = 3.5 bar. Air pressure is about 1 bar.
+- Units first: all into N and m2. 1 kN = 1000 N, 1 m2 = 10 000 cm2 (cm2 : 10 000). Pa : 10^5 = bar. 10 kN on 40 cm2 = 10 000/0.004 = 2.5*10^6 Pa = 25 bar. 5 kN on 25 cm2: 20 bar. 600 N on 0.03 m2: 20 000 Pa = 0.2 bar. 500 N on 0.02 m2: 25 000 Pa.
+- F = p*A: 80 bar on 0.001 m2: 8*10^6*0.001 = 8000 N. 120 bar on 30 cm2: 36 kN. A = F/p: 240 N, 60 000 Pa: 0.004 m2 = 40 cm2.
+- Pascalsches Prinzip (Blaise Pascal): pressure on an enclosed liquid spreads unchanged to every place in it; in equilibrium it is the same everywhere. Why: if it were higher somewhere, oil would flow to the lower pressure until the difference is gone. The PRESSURE is transferred, not the force; it is not bigger at a bigger piston (3 bar small = exactly 3 bar large). Oil can hardly be compressed. Bremsleitung: near and far, big and small brake pistons feel the same pressure.
+- Hydraulische Presse (Wagenheber): F1/A1 = F2/A2, so F2 = F1*A2/A1. Factor 40, 50 N: 2000 N. 5 and 400 cm2, 30 N: 2400 N. In the ratio both areas may stay in cm2.
+- Wanted area: cross-multiply F1*A2 = F2*A1; A1 = F1*A2/F2. 60 N, 3000 N, A2 = 200 cm2: 4 cm2; with 30 N: 2 cm2. 80 N to 4000 N (50 times), A1 = 6 cm2: A2 = 300 cm2.
+- Mass lifted: m = F2/g. 200 N, 4 and 300 cm2: 15 000 N, about 1529 kg. 19 620 N: 2000 kg (N and kg are not the same).
+- Car on the piston: F2 = m*g, p = F2/A2, F1 = p*A1. 1200 kg on 0.40 m2: 11 772 N, 29 430 Pa; A1 = 0.004 m2: 117.72 N. 1500 kg on 0.3 m2, A1 = 0.002 m2 (ratio 150): 98.1 N. Double load: pressure AND F1 double.
+- Flächenfaktor: F1 = F2*A1/A2. Also for loads in kg: factor 50, 3 kg holds 150 kg.
+- Diameter counts squared (circle area): diameter 3 times = 9 times area and force; 5 times: 25; 2 cm and 16 cm: 8^2 = 64 times.
+- Kraft sparen, Weg bezahlen: s2 = s1*A1/A2. Factor 100: 100 cm gives 1 cm; factor 40: 80 cm gives 2 cm; 2 and 40 cm2: 60 cm gives 3 cm; 3 and 90 cm2: 45 cm gives 1.5 cm. Without friction the work (force times way) is the same at both pistons. The oil that leaves the small side is a thin layer on the large one.
+- History: Joseph Bramah (Englishman) invented the hydraulic press, patent 1795 (not Pascal). Then water, today mostly oil. Uses: Tiefziehen and Stanzen of sheet metal, testing strength of materials, pressing bales of straw or waste paper. Friction in the cylinders makes the real force a bit smaller than the ideal one: 5000 N minus 8 % = 4600 N.
+### From recall
+- Wave: in one medium v is constant, lambda ~ 1/f; 20 kHz in air: 343/20 000 = about 17 mm. Earthquake 210 km: P (6 km/s) 35 s, S (3.5 km/s) 60 s, difference 25 s.
+- Lengths 2.5 times: area 2.5^2 = 6.25 times. -x^2 is the parabola mirrored at the x-axis, open downwards, vertex stays. Upward parabola left of the vertex: slope negative, 0 at the vertex, right positive. x*y constant (8): inversely proportional. Floats if m/V is below 1 g/cm3 (12 g, 15 cm3), not if just light.
+### For B47 (from rearranging and exam)
+- Rearranging with two fractions, unknown below: first multiply by the unknown, then by the other area, then divide by what is left: F1/A1 = F2/A2 gives A2 = F2*A1/F1, A1 = F1*A2/F2; with a mass on the big piston F1/A1 = m*g/A2 gives A2 = m*g*A1/F1. Work from outside to inside.
+- 800 kg on 0.50 m2: 7848 N, 15 696 Pa; A1 = 0.005 m2: 78.48 N. 180 bar = 18 000 000 Pa. 300 bar on 0.01 m2: 300 000 N. 30 kN on 150 cm2 = 20 bar. 3 and 150 cm2: 30 cm gives 0.6 cm. Diameter of the big piston doubled: F2 four times.
+### From recall
+- Latente Wärme = heat taken in or given off at a phase change without a change of temperature (today mostly called Umwandlungsenthalpie). Verdampfen = liquid to gas. Table legs with 5 times smaller area: 5 times the pressure.
+- Mechanische Energie = ability of a body to do mechanical work because of its position or motion, in J. Invar instead of aluminium rod: 1/23 of the expansion. 60 L petrol (gamma 1.0*10^-3), 25 K warmer: +1.5 L.
+- Ring at rest: F3 = minus (F1 + F2); all arrows in a chain end at the start. a = resultant/m, in the direction of the resultant (5 N, 2 kg: 2.5 m/s2).
+## B48 Spezifische Wärmekapazität
+- Definition: c = heat that warms 1 kg of a substance by 1 K = Wärmekapazität bezogen auf die Masse. Unit J/(kg K), in tables often kJ/(kg K) (times 1000 = J). c says nothing about boiling temperature or "contained heat".
+- Formula: Delta Q = c*m*Delta T. Delta T = Endtemperatur minus Anfangstemperatur; differences have the same number in K and °C, add 273 only to temperatures, never to differences. Watch the sign: -18 to 22 °C: 40 K; 5 to -15 °C: -20 K (minus = gets colder).
+- It is a product: double m double heat, half Delta T half the heat; 3 times the mass and half Delta T: 1.5 times.
+- Cooling: a body gives off as much as it took in when warming; use the Betrag of Delta T.
+- Table c in J/(kg K): Blei 129, Silber 235, Kupfer 382, Aluminium 900, Eis 2060, liquid water 4180 (4.18 kJ, about 4.2); olive oil about 2000. Metals need far less than water. Ice has about half of water, though the same substance.
+- Rearranged: Delta T = Q/(c m); m = Q/(c Delta T); c = Q/(m Delta T), then look in the table which substance it is. End temperature T2 = T1 + Q/(c m) (do not forget T1).
+- Same mass, same heat: smallest c warms most (Kupfer more than Aluminium); c 10 times smaller: Delta T 10 times bigger. A 600 warms 10 K: B 150 warms 40 K. 1 kg ice (-20 °C) and 1 kg water, 10 kJ each: ice about 4.9 K, water 2.4 K.
+- Time: P = energy per second, 1 W = 1 J/s, Q = P*t, t = Q/P (kJ to J first, min to s), if all heat goes into the water. 418 kJ at 2000 W: 209 s; 150 kJ at 1000 W: 150 s; 1500 W for 4 min: 360 kJ.
+- Cost: 1 kWh = 1000 W during 3600 s = 3600 kJ; kJ : 3600 = kWh, times price. 10 kg water, 60 K: 2508 kJ, about 0.70 kWh, 0.21 Fr. at 0.30; 5400 kJ = 1.5 kWh, 0.60 Fr. at 0.40; 9000 kJ = 2.5 kWh; 20 kg, 45 K: 3762 kJ = 1.045 kWh, 0.42 Fr. at 0.40.
+- Examples: 1 kg water 25 K: 104.5 kJ; 2 kg 20 to 70 °C: 418 kJ; 1.2 kg 25 to 75 °C: 250.8 kJ. Al pan 0.5 kg, 200 K: 90 kJ; Al 2 kg 200 to 50 °C: 270 kJ given off. Copper 0.5 kg -10 to 40 °C: 9550 J; copper 3 kg, 11 460 J: 10 K; Al 2 kg, 27 000 J: 15 K; lead 12 900 J, 20 K: 5 kg; water 41 800 J, 5 K: 2 kg. 2 kg water of 15 °C + 83.6 kJ: 25 °C, 4 kg: 20 °C; 3 kg of 20 °C + 250.8 kJ: 40 °C. Spoon 0.4 kg, 4700 J, 50 K: 235, silver; 0.2 kg, 1800 J, 10 K: 900, aluminium; 0.25 kg, 4775 J, 50 K: 382, copper.
+- Melting: ice stays at 0 °C although heat flows in; Delta T = 0, you would divide by zero, so c is not defined (no finite value) and the formula does not hold. It holds only inside one Aggregatzustand. c depends on the substance and its state (a little on temperature), not on the size of the body.
+### For B47 (trainer)
+- 300 N on 0.03 m2: 10 000 Pa. Car 600 kg, 4 and 360 cm2: 65.40 N. 90 kN on 400 cm2: 2 250 000 Pa = 22.5 bar, with A1 = 3 cm2: F1 = 675 N.
+### From recall
+- Concrete 40 m, 0.012 mm/(m K), gap 12 mm: 25 K. Steel 10 m, 6 mm longer: 50 K. a = v/t gives t = v/a.
+### For B46 (from explain)
+- Statisch: the liquid is at rest and does not move. Schweredruck = pressure in a liquid from the weight of the column of liquid above it.
+### For B48 (from "Guess first", exam, trainer)
+- Bath 120 kg, 8 to 38 °C, 0.25 Fr. per kWh: 15 048 kJ = 4.18 kWh, about 1.04 Fr.; 200 kg, 10 to 36 °C at 0.30: 1.81 Fr. Warm water is one of the biggest users of electricity in the household. Kettle 1500 W, 1.5 kg, 15 to 100 °C: 532.95 kJ, 355 s; boil only as much as you need.
+- m: 8360 J, 4 K, water: 0.5 kg; 501 600 J, 20 to 50 °C: 4 kg. c: 13 600 J, 1 kg, 40 K: 340; 26 800 J, 2 kg, 20 K: 670; 2580 J, 0.2 kg, 100 K: 129, lead. Delta T: 384 560 J, 4 kg water: 23 K.
+- Q: 3 kg water 10 to 60 °C: 627 kJ; 2 kg water 25 to 80 °C: 459.8 kJ; Al 1.5 kg 80 to 20 °C: 81 kJ given off; Al 3.5 kg, 20 K: 63 kJ; Al 3 kg, 50 K: 135 kJ. Copper warms about eleven times as much as water (same mass, same heat). m doubled and Delta T halved: Q unchanged.
+### From recall
+- 329 mA = 0.329 A; 0.5 A for 50 s: 25 C; 72 km/h = 20 m/s; 126 km/h for 2 s: 70 m.
+- Hand below a hot lamp: heat comes by Strahlung, warm air rises away from the hand. From rest, a = 2 m/s2, 16 m: t = √(2s/a) = 4 s.
+## B49 Schmelzwärme und Verdampfungswärme
+- While melting (0 °C) or boiling (100 °C) the temperature stays constant although heat flows in: the energy overcomes the attraction between the particles (loosens them from their fixed places), their mean Bewegungsenergie stays the same, so T too. Heating twice as hard: still 0 °C while ice is left, it only melts faster. T rises only when all ice is gone.
+- Spezifische Schmelzwärme q_S = heat to melt 1 kg of a solid at its melting temperature. Q_S = q_S*m, m = Q_S/q_S. Ice: q_S = 334 kJ/kg.
+- Spezifische Verdampfungswärme q_V = heat to turn 1 kg of liquid into gas. Q_V = q_V*m, m = Q_V/q_V. Water at 100 °C: q_V = 2257 kJ/kg.
+- No Delta T in these formulas (temperature does not change), so unit only kJ/kg, no kelvin. Compare for 1 kg water: melt 334, 0 to 100 °C 418, evaporate 2257 kJ (evaporating almost 7 times melting, by far the biggest part).
+- Method for a whole way: split into steps, each its own formula, then add. Warming: c*m*Delta T; change of phase: q*m. Ice has its own c = 2.06 kJ/(kg K), water 4.18. T-against-heat graph: flat while melting, then rising.
+- 1 kg ice -5 °C to steam 100 °C: warm ice 10.3 + melt 334 + warm water 418 + evaporate 2257 = 3019.3 kJ. Start at -15 °C: only the first step changes, +20.6 kJ. Water of 40 °C to steam: warm (60 K) and evaporate, no melting.
+- Looking for the start temperature: T1 = T2 - Q/(c*m). 1 kg water, 125.4 kJ, now 50 °C: before 20 °C; 2 kg, 167.2 kJ, now 65 °C: before 45 °C.
+- Kondensieren: the Verdampfungswärme is set free again; Kondensationswärme = Verdampfungswärme in amount (steam on a cold window). Erstarren happens at the same temperature as melting; Erstarrungswärme = Schmelzwärme in amount, set free (goes into the freezer). Particles give off energy and swing (schwingen) round fixed places again, never quite still.
+- Schweiss verdunstet and takes the Verdampfungswärme from the skin, so the skin cools. At skin temperature about 2450 kJ/kg (a bit more than at boiling). m = P*t/q_V: 300 W for 2 h = 2160 kJ: 0.88 kg; 245 W, 2 h = 1764 kJ: 0.72 kg. Only sweat that evaporates cools: if half drips off, you must sweat double (1.76 kg).
+- Examples: melt 2 kg: 668 kJ; 0.75 kg: 250.5 kJ; 1002 kJ melt 3 kg; 835 kJ: 2.5 kg. Evaporate 0.5 kg: 1128.5 kJ; 1.5 kg: 3385.5 kJ; 6771 kJ: 3 kg. 1 kg ice 0 °C to water 20 °C: 417.6 kJ; 0.5 kg to 40 °C: 250.6 kJ. 2 kg ice -10 °C to water 0 °C: 41.2+668 = 709.2 kJ. 0.5 kg water 60 °C to steam: 83.6+1128.5 = 1212.1 kJ. Freezing 3 kg at 0 °C: 1002 kJ free; 1.5 kg water 10 °C to ice 0 °C: 62.7+501 = 563.7 kJ given off.
+### From recall
+- Ethanol 500 mm3, gamma 1.10*10^-3 per K, 40 K: +22 mm3. Water from 8 to 1 °C: volume first smaller (to 4 °C), then bigger. Sauna benches of wood: bad conductor, gives heat to the skin only slowly.
+- 12 km at 6 km/h and 12 km back at 4 km/h: 24/5 = 4.8 km/h, not 5. Braking 30 m/s with 1.5 m/s2: 20 s. Highest point of a ball: v = 0, a = -10 m/s2. v is the derivative of s: s = 3t^2+2t+5 gives v = 6t+2. 2 m/s, 3 s, 4 m/s2: 6+18 = 24 m.
+- Schwere Masse: hang the body quietly on a Kraftmesser, m_s = F_G/g; every test with a change of motion measures the Trägheit. Bacteria 500, double every 20 min, 2 h: 32 000. lambda 0.035 per year: doubling 19.8 y.
+### For B49 (from rearranging and exam)
+- Q = c m Delta T + m L (L = latent/phase change heat per kg): c = (Q - m L)/(m Delta T); Delta T = (Q - m L)/(m c). Peel off from outside to inside: plus with minus, times with divide; 2 steps.
+- 3 kg ice 0 °C to water 80 °C: 3*(334+334.4) = 2005.2 kJ. 0.2 kg ice -10 °C to steam 100 °C: 0.2*(20.6+334+418+2257) = 605.92 kJ. 1.2 kg evaporate: 2708.4 kJ; 1670 kJ melt 5 kg; condensing 0.1 kg: 225.7 kJ free; 167 kJ melt 0.5 kg.
+### For B28 (from "Guess first")
+- Pushing a crate evenly on a level floor: push = friction = mu m g (120 kg, 0.2: 235 N; 80 kg, 0.4: 314 N). Mercury g = 3.7: 75 kg weighs 278 N; mass is the same everywhere.
+- (Note to the line above: the screen did not name L; from its place it must be what is called q_S or q_V here.)
+### For B49 (from trainer), B48 (from explain), From recall
+- 1.7 kg water at 100 °C evaporate: 3836.9 kJ; 668 kJ melt 2 kg ice; 3 kg water 50 °C to steam: 3*(209+2257) = 7398 kJ.
+- Delta Q = heat taken in or given off, in joule. c = Wärmekapazität pro Masse.
+- Quecksilber melts at -39 °C, boils at 357 °C: at -50 °C solid. Gas is easy to compress: its particles are far apart. Closed rigid can warmed: pressure rises (faster particles hit the wall more often and harder). Horse and cart: Actio and Reactio act on different bodies, so they do not cancel. 45 N on 18 kg: 2.5 m/s2.

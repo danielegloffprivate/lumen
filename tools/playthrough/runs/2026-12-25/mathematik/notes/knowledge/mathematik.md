@@ -456,3 +456,275 @@
 - Kreisdiagramm: 1 % = 3,6°. 403 of 1300 = 31 % → 111,6°; 472 of 800 = 59 % → 212,4°.
 - Median (model answer): mittlerer Wert der sortierten Daten; half of the values lie below and half above. Modus = Modalwert, Median = Zentralwert.
 - Function from zeros: y=a(x−x₁)(x−x₂)…, then put the last point in to get a. Zeros −3, −1, 0 through (−4|6): −12a=6 → a=−0,5. A minus before a mirrors the graph at the x-axis.
+
+## B102-1 Gegenereignis, oder, und, unvereinbar
+- Ā = Ω∖A = everything in Ω not in A. {2,4,6} → {1,3,5}. Wheel 1–8 «mindestens 4»: Ā = {1,2,3}. Opposite of «mindestens 3» = «höchstens 2» (not höchstens 3); «mindestens 4» ↔ «höchstens 3». Together Ω, no common element.
+- P(Ā) = 1 − P(A). No 6: 5/6. 14 of 40 Lose win: Niete 26/40 = 0,65.
+- Vereinigung A∪B = «oder» = mindestens eines (one, the other or both). Schnitt A∩B = «und» = both; never greater than A or B (P(A)=0,3: Schnitt 0,4 impossible).
+- Additionssatz: P(A∪B) = P(A)+P(B)−P(A∩B), because the Schnitt is counted twice. Dice {2,4,6} or {2,3,5}: 1/2+1/2−1/6 = 5/6. Cards 1–12 «gerade oder durch 3»: 6+4−2 = 8 → 2/3. 0,55+0,3−0,15 = 0,7. Primzahl = exactly two Teiler (1 is none).
+- Unvereinbar = disjunkt: A∩B = ∅; only then just add: P(A∪B) = P(A)+P(B). 3 red, 4 blue, 5 green: red or green 8/12. {1,2} and {2,4} are not unvereinbar.
+- Rearranged: P(A∩B) = P(A)+P(B)−P(A∪B): 0,7+0,5−0,9 = 0,3. Result 0 → no overlap. «Weder noch» = 1−P(A∪B). Weder noch 0,15, P(A)=0,5, P(B)=0,6: union 0,85, Schnitt 0,25. If P(A)+P(B) > 1 (0,7 and 0,6) they must overlap.
+- De Morgan: not(A∪B) = Ā∩B̄ («weder A noch B»); not(A∩B) = Ā∪B̄ («nicht beide», at least one doesn't happen). The Überstrich turns ∪ into ∩ and back. P(A∩B)=0,35 → P(Ā∪B̄)=0,65.
+- Vierfeldertafel idea (square, area 1; rows A, Ā; columns B, B̄): P(A∩B̄) = P(A)−P(A∩B); P(Ā∩B) = P(B)−P(A∩B); the 4 fields sum to 1. P(A)=0,5, P(B)=0,6, Schnitt 0,2: fields 0,2; 0,3; 0,4; 0,1; A oder B = three fields = 0,9.
+- «Mindestens ein …»: use the Gegenteil «kein einziges». Independent tries (don't influence each other): multiply. P(mindestens ein Treffer) = 1−(1−p)ⁿ. Three throws, at least one 6: 1−(5/6)³ ≈ 0,421. Coin 4 times: 15/16. p=0,2, 5 tries: 1−0,8⁵ ≈ 0,672. Bracket around the fraction on the calculator.
+- Mindestens zwei gleich = 1 − alle verschieden. 4 people, numbers 1–10: 10/10·9/10·8/10·7/10 = 0,504 → 0,496. 3 people, weekdays: 7/7·6/7·5/7. 5 people, 12 months all different ≈ 0,382. 3 people, 1–8: 1−(8·7·6)/8³ ≈ 0,344.
+- How many tries n: 1−(1−p)ⁿ ≥ wanted → (1−p)ⁿ ≤ 1−wanted → n·ln(1−p) ≤ ln(1−wanted) → divide by ln(1−p), which is negative (number between 0 and 1): sign turns → n ≥ ln(1−wanted)/ln(1−p), always round UP. Six, 90 %: ln0,1/ln(5/6) ≈ 12,63 → 13. p=0,25, 95 %: 10,41 → 11.
+- B102-1 exercise «Reihenfolge»: order for «mindestens ein Treffer» : P(A)=1−P(Ā) → one try without success (5/6) → multiply P(Ā)=(5/6)⁸ → insert → ≈0,767. (5/6)⁸ alone is P(Ā); (1/6)⁸ would be «all 8 hit». Wheel p=1/10, 80 %: ln0,2/ln0,9≈15,28 → 16. Six with 99 %: 25,26 → 26.
+
+## B07-2, B07-3, B68-1, B68-2, B98-2 review (day 14)
+- x²+6≥22 → x²≥16 → x≤−4 oder x≥4 (greater: outside −r and r); x²<36 → −6<x<6 (smaller: between).
+- |x+1|<6 → −7<x<5. |3x−3|<3 → 0<x<2. |2x+5|<x+4 → −3<x<−1 (both cases).
+- Komponente = single entry v₁, v₂, v₃ of a vector. Nullvektor: all Komponenten 0, Betrag 0. Schwerpunkt = Schnittpunkt der Seitenhalbierenden, Gleichgewichtspunkt; ratio 2:1 measured from the corner.
+- n=7, sum of squares 574, x̄=9: Varianz 82−81=1. Quadratsumme 40, n=5: 8 (by n) and 10 (by n−1).
+
+## B102-2 Unabhängige Ereignisse – und der Unterschied zu unvereinbar
+- Unabhängig = whether B happens doesn't change the probability of A (they don't influence each other). Test (Produktregel): P(A∩B) = P(A)·P(B). Equal → unabhängig, not equal → (stochastisch) abhängig.
+- Method: 1) P(A), 2) P(B), 3) P(A∩B) directly from the common results, never by the product (else you compare the product with itself), 4) only then compare.
+- Dice: odd {1,3,5} and <5 {1,2,3,4}: 1/2·2/3 = 1/3 = P({1,3}) → unabhängig. Divisible by 3 and even: 1/3·1/2 = 1/6 = P({6}) → unabhängig. Even and prime: 1/6 ≠ 1/4 → abhängig. {4,5,6} and {2,4,6}: 1/3 ≠ 1/4 → abhängig. Common numbers, or P(A)=P(B), prove nothing.
+- Needed Schnitt for independence: 0,35·0,4 = 0,14; with every other value abhängig.
+- Works also without Laplace (gezinktes Tetraeder): add the single P's. 0,2/0,3/0,2/0,3: {1;2} 0,5, {2;4} 0,6, product 0,3 = P({2}) → unabhängig. 0,1/0,3/0,2/0,4: {2;4} 0,7 · {3;4} 0,6 = 0,42 ≠ 0,4 → abhängig. 0,1/0,4/0,1/0,4: {1;2},{2;3}: 0,4 ≠ 0,25 → abhängig.
+- TRAP unvereinbar ≠ unabhängig. Unvereinbar: cannot happen together, A∩B = ∅, P(A∩B) = 0. If P(A)>0 and P(B)>0 the product is never 0 → unvereinbar events are always abhängig (B happens → A is excluded). {1},{2}: 0 ≠ 1/36. The other way: unabhängig with positive P → Schnitt > 0 → not unvereinbar.
+- Known unabhängig → just multiply for «und», then Additionssatz for «oder»: 0,4 and 0,5: Schnitt 0,2, union 0,4+0,5−0,2 = 0,7. 0,3 and 0,6: 0,18, union 0,72. Percent: 40 % and 25 % → 0,4·0,25 = 0,1 = 10 % (change to decimals first).
+- Missing probability: P(B) = P(A∩B)/P(A) (only if unabhängig). 0,2/0,8 = 0,25; 0,27/0,6 = 0,45. Result > 1 → impossible (0,6/0,3 = 2); the Schnitt is never greater than P(A).
+- Union given, no Schnitt: P(A∩B) = P(A)+P(B)−P(A∪B), then compare with the product. 0,5/0,6/0,8: 0,3 = 0,3 unabhängig. 0,5/0,2/0,6: 0,1 = 0,1 unabhängig. 0,6/0,3/0,8: 0,1 ≠ 0,18 abhängig. 0,3/0,4/0,7: Schnitt 0 → unvereinbar and abhängig.
+- Three events, vollständig unabhängig: product rule for each pair (AB, AC, BC) AND P(A∩B∩C) = P(A)·P(B)·P(C): 4 equations. Pairs alone are not enough: two coins, A first Kopf, B second Kopf, C both the same: each 1/2, each pair 1/4, but all three 1/4 ≠ 1/8. 0,5·0,4·0,3 = 0,06.
+- Stochastisch abhängig = statement about numbers, not about Ursache (ursächlich). Glace and Sonnenbrand: the sun is behind both; Störche and births: e.g. size of the village. A cause must be proved in another way.
+- Square with fields (unabhängig): edges P(A), P(Ā) and P(B), P(B̄); each field = edge · edge; the 4 fields sum to 1. V 0,8, G 0,3: 0,24; 0,56; 0,06; 0,14. «V oder G» = 3 fields = 1−0,14 = 0,86. Weder noch: 0,5 and 0,9 → 0,5·0,1 = 0,05. Genau eines = the two mixed fields: 0,9 and 0,2 → 0,9·0,8+0,1·0,2 = 0,74.
+- If A, B unabhängig, then A and B̄ too: P(A∩B̄) = P(A)−P(A∩B) = P(A)−P(A)·P(B) = P(A)·(1−P(B)) = P(A)·P(B̄). 0,7 and 0,4: 0,7·0,6 = 0,42. Not true for all events, only unabhängige.
+- n independent tries with the same p, works every time: pⁿ (key x^y or ^). 0,97¹⁰ ≈ 0,737; 0,95⁸ ≈ 0,663; 0,6³ = 0,216. More must work → smaller.
+- At least one hit: 1−(1−p)ⁿ, Gegenteil = «jedes Mal daneben». p=1/5, 4 tries: 1−(4/5)⁴ = 369/625 ≈ 0,59; p=1/4, 2 tries: 7/16; p=0,3, 5 tries: 1−0,7⁵ ≈ 0,832. Wrong: 1−pⁿ (= opposite of «every time hit»).
+
+## B102-2 exercises, B67-1, B67-2, B68-1 review (day 15)
+- The product rule can be tested in every experiment, not only Laplace (weighted Tetraeder 0,2/0,3/0,2/0,3: {1;2},{2;4}: Schnitt 0,3 = 0,5·0,6 → unabhängig).
+- Square: «A oder B» quickest = 1 − field where neither happens (0,1 and 0,8: 1−0,18 = 0,82).
+- Coordinates in a basis: v=(9;8), b1=(1;2), b2=(3;1): x+3y=9, 2x+y=8 → x=3, y=2.
+- Normieren (−9;12): length 15 → (−0,6;0,8). Schwerpunkt A(−1|4), B(6|−2), C(4|10) = (3|4).
+- Wheel half red, quarter blue, quarter green: colours not gleich wahrscheinlich → no Laplace-Experiment.
+
+## B05-1 Biquadratische Gleichungen und Substitution
+- Biquadratisch: ax⁴+bx²+c = 0, only x⁴, x² and a constant (constant may be 0: 2x⁴+x²=0 counts), no x³, no x. Order first: 3x⁴ = 7x²−2 → 3x⁴−7x²+2 = 0 is one. Not: x⁴+x³−2, x⁴+x²+x, x⁴+2x−3.
+- Step 1 Substitution (swap): z = x², so x⁴ = (x²)² = z². x⁴−5x²+6=0 → z²−5z+6=0; 2x⁴−7x²=4 → 2z²−7z−4=0 (sign turns when brought over).
+- Step 2: solve the quadratische Gleichung in z: pq-Formel z = −p/2 ± √((p/2)²−q) (needs 1 before z², otherwise divide the whole equation first) or Mitternachtsformel (any a≠0), or two numbers with product c and sum b: z²−20z+64 = (z−4)(z−16). z²−10z+9 = (z−1)(z−9).
+- Step 3 Resubstitution (back to x): solve x² = z, x = ±√z. Without it the task is not finished, z values are not the solutions.
+- Number of real solutions: each positive z gives two (±√z), z=0 gives one (x=0), negative z none (a square is never negative; parabola never below the x-axis). At most four in all. z=0 and z=7 → 3 solutions; z=−9 and −1 → 0.
+- Examples: x⁴−4x²+3: z=3, 1 → ±√3, ±1. x⁴−13x²+36: z=4, 9 → ±2, ±3. x⁴−29x²+100: ±2, ±5. x⁴+x²−2: z=1, −2 → ±1. x⁴+3x²−4: ±1. x⁴−5x²−36: z=9, −4 → ±3.
+- Number before x⁴: 3x⁴−30x²+27 → :3 → x⁴−10x²+9 → L={−3;−1;1;3}. 3x⁴−51x²+48 → z²−17z+16 → ±1, ±4. 4x⁴−5x²+1: z=(5±3)/8 = 1, 1/4 → ±1, ±1/2.
+- Constant missing: ausklammern: x⁴−25x²=0 → z(z−25)=0 → L={−5;0;5}. x⁴=36x² → −6;0;6. Never divide by x²: the solution 0 gets lost.
+- Bracket squared: (x²−10)²=36 → root with ±: x²−10 = 6 or −6 → x²=16 or 4 → ±4, ±2. (x²−5)²=16 → x²=9 or 1. (x²−17)²=64 → x²=25 or 9 → ±5, ±3.
+- Only x⁴: isolate, root twice: 2x⁴−5=157 → x⁴=81 → x²=9 (−9 is no square) → ±3. x⁴=625 → ±5. 3x⁴+2=50 → x⁴=16 → ±2.
+- z-equation has a negative number under the root (Diskriminante negative) → whole equation has no real solution: x⁴+2x²+3: −1±√(−2). z²−4z+9: under the root 4−9=−5. x⁴+3x²+5: left side is at least 5, so none.
+- Any repeated term can be substituted: e^(2x) = (e^x)², t = e^x. e^(2x)−2e^x−3=0 → t²−2t−3=0 → t=3 or −1; e^x is always positive, so −1 falls away; x = ln 3 ≈ 1,099. ln (natürlicher Logarithmus) undoes «e hoch». e^(2x)−9e^x+20=0 → t=4, 5 → x = ln4≈1,386, ln5≈1,609.
+- (day 15 warm-ups) Orthogonalbasis with equal lengths: divide both vectors by the length: (3;4), (−4;3) → by 5. Swapping the order of the basis swaps the coordinates. Histogram class [10,20): lower limit included, upper not. Kreisdiagramm sector: Anteil·360° (9/24 → 135°).
+## B05-1 exercises, exam, trainer, B97-1, B97-2, B07-1 review (day 15)
+- (B05-1) Typical mistake: x²=4 oder x²=36 → not only 2 and 6, but ±2, ±6. Examples: 4x⁴−40x²+36=0 → :4 → z=1, 9 → ±1, ±3. x⁴−34x²+225: z=17±√(289−225)=17±8 = 25, 9 → ±5, ±3. e^(2x)−5e^x−6=0 → t=6 (−1 falls away) → x=ln 6≈1,792. In the pq-Formel something negative under the root = no reelle Lösung.
+- (B67-1) Koordinaten are eindeutig because the Basisvektoren are linear unabhängig; length 1 or right angle is not needed for that.
+- (B97-2) Klassenmitte = (lower+upper)/2; lower limit = Mitte − Breite/2 (Mitte 42, Breite 12 → [36,48)). Data with every Zwischenwert possible = stetig.
+- (B07-1) Mal or geteilt by a negative number turns the sign, plus and minus do not: −½x<0, ·(−2) → x>0. −2(x+4) ≤ 4x−26 → ausmultiplizieren, −4x, +8, :(−6) → x≥3.
+## B05-2 Wurzelgleichungen: isolieren, quadrieren, Probe
+- Wurzelgleichung: die Unbekannte steht mindestens einmal unter einer Wurzel. Radikand = Ausdruck unter der Wurzel. Aus negativen Zahlen gibt es keine reelle Quadratwurzel.
+- Definitionsmenge D: jeder Radikand ≥ 0; bei mehreren Wurzeln müssen alle Bedingungen gleichzeitig gelten. √(x+2): x≥−2. √(x−3): x≥3. √(2x+10): x≥−5. Minus vor x: √(10−2x): 2x≤10, x≤5. √(12−3x): x≤4 (control: x=0 gives √12, works).
+- Ablauf: 0) Definitionsmenge. 1) Wurzel isolieren (allein auf eine Seite), sonst bleibt nachher eine Wurzel übrig. 2) beide Seiten quadrieren; steht rechts eine Summe/Differenz: ganze Klammer mit binomischer Formel, Mittelterm nicht vergessen: (x−1)²=x²−2x+1, (x−6)²=x²−12x+36, (2x−5)²=4x²−20x+25. 3) alles auf eine Seite, quadratische Gleichung lösen (pq-Formel, Mitternachtsformel oder zerlegen: x²−9x+14=(x−7)(x−2); x²−10x+21 → 3, 7). 4) Probe mit JEDEM Kandidaten in der Ausgangsgleichung, nie in der quadrierten (dort passt auch der falsche).
+- Scheinlösung: erfüllt nur die umgeformte (quadrierte) Gleichung, nicht die ursprüngliche. Grund: Quadrieren ist keine Äquivalenzumformung, das Vorzeichen geht verloren: 2≠−2, aber 4=4. Addieren, durch 2 teilen, Seiten vertauschen sind eindeutig rückgängig zu machen, da entsteht keine.
+- Eine Wurzel ist nie negativ: wird die andere Seite beim Kandidaten negativ, fällt er weg. √(x+2)=x−4: 7 und 2, bei 2 rechts −2 → L={7}. √(x+1)=x−5: 3 ist falsch, rechts −2. Im Bild: y=x trifft √(x+2) nur bei 2; bei −1 trifft sie den gespiegelten Ast −√(x+2).
+- Negative Kandidaten sind nicht immer falsch: √(x+6)=−x: 3 und −2 → L={−2}. Auch ein Kandidat in der Definitionsmenge kann falsch sein; das zeigt nur die Probe.
+- Beispiele: √(x+2)=x → x²−x−2=0 → 2, −1 → L={2}. √(2x+3)=x → 3 (−1 falsch). √(x+20)=x → Kandidaten 5, −4. √(3x+10)=x → x²−3x−10=0. √(4x+5)=x → 5. √(x+5)+1=x → √(x+5)=x−1 → x²−3x−4=0 → 4, −1 → L={4}. √(x+9)=x−3 → 0, 7 → L={7}. √(x+4)+2=7 → √=5 → x=21.
+- Minus vor der Wurzel: Wurzel auf die andere Seite, Rest hinüber: x−√(x+3)=3 → √(x+3)=x−3 → x²−7x+6=0 → 6, 1 → L={6}. x−√x=6 → √x=x−6. x−√(x+7)=5 → x²−11x+18=0 → 9, 2 → L={9}.
+- Zahl vor der Wurzel: zuerst Zahl daneben weg, dann durch den Faktor: 2√(3x+1)−3=5 → 2√=8 → √=4 → 3x+1=16 → x=5. 3√(2x−1)+4=19 → √=5 → x=13. 4√x+1=9 → √x=2 → x=4.
+- Beide Kandidaten stimmen, wenn x nur als x² vorkommt: √(x²+16)+1=6 → x²=9 → ±3. √(x²+11)−2=4 → ±5. √(x²+9)=5 → ±4.
+- Zwei Wurzeln: isolieren, quadrieren, übrige Wurzel isolieren, nochmals quadrieren. (2+√x)²=4+4√x+x (es bleibt eine Wurzel). √(x+5)=1+√x → x+5=1+2√x+x → √x=2 → x=4. √(8−2x)=1+√(5−x), D=(−∞;4]: 8−2x=1+2√(5−x)+5−x → 2−x=2√(5−x) → 4−4x+x²=20−4x → x²=16 → Probe: 4 falsch (0 ≠ 2), −4 stimmt (4=1+3) → L={−4}.
+
+### B05-2 exercise, exam, trainer (day 16)
+- Reihenfolge der Schritte: 2√(3x−3)−3=3: +3, :2, quadrieren, +3, :3 → x=4. √(x²+144)+7=20: −7, quadrieren, −144, Wurzel ziehen (±!) → x=±5, beide bestehen die Probe. √(2x+8)+5=7 → −2.
+- √(x+k)=x: x²−x−k=0, nur die positive Lösung: k=30 → 6, 42 → 7, 72 → 9, 12 → 4. √(x+7)+5=x → Kandidaten 2, 9. √(x+17)+3=x → 8. √x=x−2 → L={4}. x−√(x+1)=5 → L={8}. √(x+10)+2=x → Kandidaten −1, 6.
+- L={−1; 2} bei √(x+2)=x: vergessen wurde die Probe.
+
+## B05-3 Bruchgleichungen: Definitionsmenge und Hauptnenner
+- Bruchgleichung: die Unbekannte steht im Nenner mindestens eines Bruchs.
+- Schritt 1, Definitionsmenge: jeden Nenner = 0 setzen, diese Zahlen (Definitionslücken) ausschliessen: 3/(x−2): D=ℝ∖{2}. Der Zähler spielt keine Rolle: (x−5)/(2x+6): D=ℝ∖{−3}, 5 ist erlaubt. 1/x+2/(x+3): 0 und −3. x²−16=0: ±4.
+- Schritt 2: jeden Term auf beiden Seiten mit dem Hauptnenner multiplizieren, in jedem Bruch kürzt sich der eigene Nenner weg. Schritt 3: ausmultiplizieren, zusammenfassen, alles auf eine Seite. Schritt 4: quadratische Gleichung lösen (Zerlegen, pq-Formel, Mitternachtsformel, Nullprodukt). Schritt 5: jede Lösung mit D abgleichen, verbotene Zahl fliegt raus.
+- Nur ein Nenner: Zahl daneben zuerst weg, dann mal Nenner, Nenner bleibt in der Klammer: 12/(x−3)+2=5 → 12=3(x−3) → x=7. 15/(x+2)−1=4 → 15=5(x+2) → 1. 10/(x+1)=2 → 10=2(x+1), nicht 2x+1.
+- Sofort multiplizieren: JEDER Summand bekommt den Nenner: 8/x+1=5 → 8+x=5x → 2. 6/x−4=1 → 6−4x=x.
+- Zerlegen: Produkt = c, Summe = b (Zahl vor x): x−10/x=3 → x²−3x−10=(x−5)(x+2) → 5, −2. x−12/x=4 → 6, −2. x²−2x−15=(x−5)(x+3).
+- Hauptnenner finden: Zahlen: kgV, dazu die Faktoren mit x: x und 2 → 2x; 4x und 6 → 12x (nicht 24x²); x und 4 → 4x. Kein Nenner steckt im anderen → Produkt aller Nenner: x, x+3, 2 → 2x(x+3); x und x−4 → x(x−4); x+1, x−5, 4 → 4(x+1)(x−5). Nie addieren. Steckt einer im anderen: x−3 und x²−9 → x²−9; x−1, x+1, x²−1 → (x−1)(x+1).
+- x+a/x=b → x²−bx+a=0: x+6/x=5 → 2, 3. x+8/x=6 → 2, 4. x+15/x=8 → 3, 5. x+9/x=6 → nur 3 (D=0). 1/x+1/3=5/6 → mal 6x: 6+2x=5x → 2. Im Bild: Stellen, wo x+6/x die Höhe 5 hat; bei 0 kein Funktionswert.
+- Nur Quadrate (kein x-Term): 4/x−x/4=8/x−3x/4, mal 4x: 16−x²=32−3x² → x²=8 → ±2√2. 9/x−x/2=x/2 → ±3. 12/x−x/3=0 → ±6. 10/x+x=3x → x²=5 → ±2,24.
+- Zwei Nenner mit x: 1/x+1/(x+3)=1/2 → 2(x+3)+2x=x(x+3) → x²−x−6=0 → 3, −2. 1/x+1/(x−3)=1/2 → x²−7x+6=0 → 1, 6. Zahl ≠1 vor x²: Mitternachtsformel, Brüche als Lösung sind kein Fehler.
+- Diskriminante b²−4ac negativ → keine reelle Lösung, L={}: x+5/x=2 → 4−20=−16. x+10/x=4 → −24. x+7/x=2 → L={}; x+1/x=2 hat D=0, also eine Lösung.
+- Falle: eine Lösung kann verboten sein. x+4/(x−2)=(x+2)/(x−2) → x²−3x+2=0 → 1, 2; 2 verboten → L={1} (Bild: Gerade x−1 mit Loch bei 2). x²/(x−3)=9/(x−3) → L={−3}. x+6/(x−3)=2x/(x−3) → 2 (3 verboten). (x²−x)/(x−4)=12/(x−4) → −3 (4 verboten).
+- 0 ist nicht immer verboten, nur wenn sie einen Nenner null macht. (x+1)/(x−1)−(x−1)/(x+1)=x²/(x²−1), D=ℝ∖{−1;1}: (x+1)²−(x−1)²=x² → 4x=x² → x(x−4)=0 → L={0;4}. 3x/(x+2)=x → x(x−1)=0 → 0, 1.
+- Satz vom Nullprodukt: ein Produkt ist null, wenn ein Faktor null ist. Fehlt das konstante Glied: x ausklammern. Nie durch x teilen, sonst geht x=0 verloren.
+### B05-3 exercise, exam, trainer (day 16)
+- One fraction = number: mal Nenner, dann teilen: −5/(x−2)=5 → −5=5(x−2) → −1=x−2 → x=1. −18/(x+1)=9 → −2=x+1 → x=−3. (6x−3)/3=5 → 6x−3=15 → x=3. Am Schluss darf man die Seiten vertauschen (1=x ist x=1).
+- x+a/x=b: x+18/x=9 → 3, 6. x+32/x=12 → 4, 8. x+24/x=11 → 3, 8. x+10/x=7 mal x → x²+10=7x.
+- Zwei Brüche: 4/x+4/(x+6)=1 → −4, 6. 2/x+2/(x+3)=1 → −2, 3. 1/x+1/(x+2)=3/4 → 3x²−2x−8=0 → −4/3, 2.
+- Verbotene Lösung: x²/(x+2)=(2x+8)/(x+2) → nur 4 (−2 verboten). x²/(x−5)=(4x+5)/(x−5) → nur −1 (5 verboten). x/(x−1)=2/x → x²−2x+2=0, Diskriminante negativ → {}. 3/x+x/2=5/2 mal 2x → 6+x²=5x.
+## B68-2, B98-1, B02-1, B02-2, B05-1 review (day 16, 12:25)
+- Einheitsvektor zu (8;−15): Betrag 17, erste Komponente 8/17≈0,47. (t;2t) mit Betrag √45: t²+4t²=5t²=45 → t=3; (2t)²=4t².
+- Zwei Modi: 3, 8, 5, 3, 9, 8, 1 → 3 und 8.
+- Quadratisch ergänzen, Zahl vor x² zuerst wegteilen: 2x²+20x=22 → x²+10x=11 → +25 → (x+5)²=36. 3x²−12x−15=0 → (x−2)²=9 → 5, −1.
+- a, b, c erst ablesen, wenn rechts 0 steht: 2x²+8=9x+3 → 2x²−9x+5=0 → a=2, b=−9, c=5.
+- Resubstitution: Rückgängigmachen der Substitution, aus den z-Lösungen werden die x-Lösungen. Biquadratisch: ax⁴+bx²+c=0, ohne x³ und ohne x.
+## B06-1 Gleichungen 3. Grades: Lösung raten, Polynomdivision, Rest quadratisch lösen
+- Eine bequeme Formel wie die Mitternachtsformel gibt es nicht. Ablauf: 1) eine Lösung raten, 2) durch (x − x₁) teilen, 3) Restgleichung 2. Grades lösen (Zerlegen, Wurzel oder Mitternachtsformel), 4) alle Lösungen angeben, die geratene nicht vergessen.
+- Raten: ganzzahlige Lösungen teilen das Absolutglied (Zahl ohne x), positive UND negative Teiler (gilt bei Leitkoeffizient 1 und ganzzahligen Koeffizienten). x³−3x+10: Kandidaten ±1, ±2, ±5, ±10. Einsetzen, kommt 0 heraus → Lösung. x³+4x²−29x+24: 1+4−29+24=0 → x=1. x³+x²−8x−12=0 → 3. x³−4x²+x+6=0 → 3.
+- Ist x₁ Lösung, geht die Division durch den Linearfaktor (x − x₁) ohne Rest auf. Vorzeichen dreht sich: Lösung −1 → (x+1); Faktor (x+6) → Lösung −6.
+- Polynomdivision wie schriftlich dividieren: höchste Potenz teilen, zurückmultiplizieren, subtrahieren, wiederholen. (x³+4x²−29x+24):(x−1): x³:x=x²; x²(x−1)=x³−x², subtrahieren → 5x²−29x; 5x²:x=5x; 5x(x−1)=5x²−5x → −24x+24; −24, Rest 0. Ergebnis x²+5x−24, ein Grad weniger. Achtung minus minus: 3x²−(−2x²)=5x².
+- Weitere: (x³+2x²−5x−6):(x−2)=x²+4x+3. (x³+5x²+2x−8):(x+2)=x²+3x−4.
+- Höchstens drei Lösungen (geratene + höchstens zwei). Beispiele: x³+4x²−29x+24 → 1, 3, −8. x³+x²−10x+8 → 1, 2, −4. x³−4x²−41x−36 → −1, 9, −4 (Rest x²−5x−36). x³+3x²−6x−8 → −1, 2, −4. Geraten 2, Rest x²−6x+9=(x−3)² → nur zwei verschiedene: 2, 3.
+- Rest ungleich 0: die Zahl ist keine Lösung → anderen Kandidaten suchen, nicht mit dem Quotienten weiterrechnen. (Ob −4 passt, wenn 4 nicht passt, weiss man noch nicht.)
+- Produktform: für jede Lösung (x − Lösung): 4, −2, −3 → (x−4)(x+2)(x+3). Division sofort sehen: (x−2)(x+1)(x−7) durch (x−2) = (x+1)(x−7)=x²−6x−7.
+- Fehlt eine Potenz, mit Vorzahl 0 hinschreiben, sonst verrutschen die Spalten: x³−13x+12 = x³+0x²−13x+12; x³+5x²−6 = x³+5x²+0x−6. x³−13x+12=0 → 1, −4, 3 (Rest x²+x−12). x³−7x+6=0 → 1, 2, −3. (x³−3x+2):(x−1): nach x² folgt +x.
+- Fehlt im Rest der Teil mit x: Wurzel ziehen, x²−9=0 → ±3. Geraten 5, Rest x²−16 → 5, 4, −4.
+- Zahl vor x³ bleibt im Ergebnis: 2x³:x=2x². 2x³−3x²−11x+6=0: x=3, Rest 2x²+3x−2 → 1/2, −2. Auch Brüche können Lösungen sein. (3x³−7x²+4x−4):(x−2)=3x²−x+2. 2x³−x²−5x−2=0 → 2, −1, −1/2 (Rest 2x²+3x+1).
+- Fehlende Zahl a: Division durch (x−2) geht genau dann auf, wenn x=2 Lösung ist → einsetzen, =0 setzen, nicht dividieren. (x³+2x+a):(x−2): 8+4+a=0 → −12. (x³+a):(x+1): x=−1 → a=1. (x³−4x+a):(x−3) → −15. (x³+ax−10):(x+2): −8−2a−10=0 → a=−9.
+- Feld: links x und −2, oben Glied für Glied das Ergebnis, jedes Feld = Zeile mal Spalte. (x³−x²−5x+6):(x−2): oben x², darunter −2x²; gebraucht −x², fehlt +x² → oben x, darunter −2x; gebraucht −5x, fehlt −3x → oben −3; (−2)(−3)=6 passt. Ergebnis x²+x−3. Steht −3x² da und gebraucht wird −x²: fehlt +2x².
+- Letztes Feld = Zahl ohne x: Teiler (x+4), letztes Glied −2 → −8. Vorwärts: alle sechs Felder zusammenzählen: (x+2)(x²−3x+4)=x³−x²−2x+8.
+- Kurve 3. Grades aus Nullstellen: y=a(x−x₁)(x−x₂)(x−x₃), ein Punkt liefert a. −3, −1, 2 durch (0|−3): −3=a·3·1·(−2)=−6a → a=0,5. −2, 1, 4 durch (0|−16): 8a=−16 → a=−2.
+- Berührt die Kurve die x-Achse nur: doppelte Nullstelle, Klammer zweimal. Berührung bei 2, Schnitt bei −1: a(x−2)²(x+1). Berührung −1, Schnitt 3: a(x+1)²(x−3).
+- Fehlt das Absolutglied: x ausklammern, x=0 ist eine Lösung. x³−2x²−3x=x(x²−2x−3)=0 → 0, 3, −1. x³+2x²−15x=0 → 0, 3, −5. 2x³=18x → 2x(x²−9)=0 → 0, 3, −3. Nie durch x teilen, sonst fehlt die 0.
+## B98-1, B02-1, B02-2 review (day 16, 12:44 and 12:59)
+- Zwei Modi: Hund 7, Katze 9, Hamster 3, Fisch 9 → Katze und Fisch. Median bei geordneten Stufen: 4 Anfänger, 2 Mittlere, 5 Profis → 11 Personen, 6. Stelle = Mittlere (Modus: Profis).
+- D=0: x=−b/(2a): 4x²−12x+9=0 → 1,5. a und c mit verschiedenen Vorzeichen → D immer positiv, zwei Lösungen (3x²−x−8=0).
+- x²+kx+16=0 ohne reelle Lösung: D=k²−64<0 → −8<k<8. 2x²+7=39 → ±4.
+### B06-1 exercise, exam (day 16), B17-2 review
+- (x³+8x²+14x−8):(x+4)=x²+4x−2. (x+4)(2x²−2x−2)=2x³+6x²−10x−8. x³+x²−22x−40=0 → −4, −2, 5. 2x³−17x²+32x−12=0 → 2, 6, 1/2. (x³−4x²−41x−36):(x+5)=x²−9x+4 Rest −56. (x³+3x+a):(x−3) → a=−36.
+- Fehler bei Logarithmen: ln25−ln5=ln(25/5)=ln5, nicht ln(25−5). 3·5^x=1875: zuerst durch 3 → 5^x=625, x=4 (nicht 15^x). ln x+ln6=ln42 → 6x=42, x=7 (nicht x+6).
+- B06-1 trainer (day 17): x³−11x²+30x=0 → 0, 5, 6. x³+4x²−15x−18=0 mit x₁=3: Rest x²+7x+6 → −1, −6. x³+2x²−29x−30=0: geraten −1, Rest x²+x−30 → 5, −6.
+## B26-1 Grenzwert: Wohin strebt f(x)? (day 17, scenes 1–8 of 13, story not finished)
+- lim_{x→x₀} f(x), gelesen «Limes von f(x) für x gegen x₀»: der Grenzwert = Wert, dem f(x) beliebig nahe kommt, wenn x immer näher an x₀ rückt. Bild: Schritte halbieren auf eine Tür zu; man kommt nie an, das Ziel ist klar.
+- Stetige (glatte) Kurven wie eˣ oder ln: Grenzwert = Funktionswert, also einsetzen. lim_{x→0} eˣ = e⁰ = 1; eˣ+2 → 3; 5eˣ−2 → 3. ln 1 = 0.
+- Es zählt nur die Nähe, nicht die Stelle selbst: f(x₀) kann fehlen oder abweichen. f(x)=1 (x<0), x+1 (x>0): Grenzwert in 0 ist 1, obwohl f(0) fehlt. f(x)=2x+5 für x≠1, f(1)=100: Grenzwert bei 1 ist 7. «Bei x=2 nicht definiert» sagt noch nichts: Grenzwert kann existieren oder fehlen.
+- Einseitig: linksseitig lim_{x→0⁻} (nur von links), rechtsseitig lim_{x→0⁺} (nur von rechts). Grenzwert existiert nur, wenn beide einseitigen Grenzwerte existieren und gleich sind. Verschieden → Sprungstelle, kein Grenzwert.
+- Vorzeichenfunktion sgn(x): −1 für x<0, 1 für x>0; in 0 kein Grenzwert. 3·sgn(x) links → −3. 5·sgn(x)+2: links −3, rechts 7.
+- Stückweise Funktion: jede Seite nur mit ihrer Formel rechnen, dann vergleichen. x (x≤4), x+3 (x>4): links 4, rechts 7 → keiner. x² (x≤3), 2x+1 (x>3): 9 und 7 → keiner. 3x (x<2), x+4 (x>2): beide 6 → Grenzwert 6. Verschiedene Formeln stören nicht, nur verschiedene Ankunftswerte. Nie Mittelwert nehmen.
+- lim_{x→0} |x| = 0 (Abstand zur Null, beide Seiten → 0).
+- Mit Folgen: x_n=1/n kommt von rechts gegen 0, x_n=−1/n von links. Eine einzige Folge beweist nichts; erst wenn ALLE Folgen gegen x₀ denselben Wert liefern, gibt es den Grenzwert. Zwei Folgen mit verschiedenen Werten → kein Grenzwert. f=x+1 (x<0), x+6 (x>0): mit −1/n → 1, mit 1/n → 6.
+- 0/0 beim Einsetzen sagt noch nichts. Vorgehen: Zähler zerlegen, Faktor kürzen, dann einsetzen. Kürzen erlaubt, weil x nur nahe bei x₀ liegt, nie genau dort (Faktor nicht null).
+  - Differenz von Quadraten: (x²−9)/(x−3)=x+3 → bei 3: 6 (nur ein Loch auf Höhe 6). (x²−25)/(x−5) → 10. (x²−49)/(x+7)=x−7 → bei −7: −14.
+  - Drei Glieder: zwei Zahlen mit passendem Produkt und Summe. (x²+3x−10)/(x−2)=x+5 → 7. (x²+x−12)=(x+4)(x−3). (x²−2x−15)/(x−5)=x+3 → 8.
+## Reviews day 17 (09:09, 09:34, 09:54)
+- 5x²−3=2x²+4x → 3x²−4x−3=0, b=−4 (Minus gehört zu b). 5x+3x²−7=2x²+3x → x²+2x−7=0, D=32, x=−1±2√2.
+- Gegenereignis: zusammen alle Zahlen, keine gemeinsam: «mindestens 4» und «höchstens 3». Rad 1–8: Gegenereignis von «mindestens 4» = {1;2;3}.
+- Abweichung = Wert − Mittelwert (4,2 bei 7: −2,8). Abweichungsquadrate von 3, 5, 10: 9+1+16=26.
+- 24x³+36x²=12x²(2x+3); 15x³+10x²=5x²(3x+2). Nullstellen 3 und −8: Summe −5=−p → p=5. 7x>6x−9 → x>−9.
+### B26-1 scenes 9–13 (day 17)
+- f(x)=1/x bei 0: von links → −∞, von rechts → +∞ → kein Grenzwert. Schuld ist nicht die Lücke, sondern dass die Seiten auseinanderlaufen. f(−0,001)=−1000. 1/(x−2) bei 2: links −∞, rechts +∞ (1/x um 2 nach rechts verschoben).
+- Grenzwert im Unendlichen (x → ∞ oder x → −∞): fester Zähler durch x strebt gegen 0: 1/x, 5/x, −8/x, 3/x → 0. Der Rest bleibt: lim_{x→∞}(1/x+4)=4; lim_{x→−∞}(3/x−5)=−5. x als Zeit: was passiert nach sehr langer Zeit? Tee T(t)=20+60/t → 20 °C.
+- Sekante = Gerade durch zwei Punkte des Graphen (bei x und x+h). Steigung = Höhe durch Breite = (f(x+h)−f(x))/h. x²+1 bei 3: h=1 → 7; h=0,1 → 6,1; h=0,01 → 6,01 (immer 6+h). x² zwischen 2 und 2,5: (6,25−4)/0,5=4,5.
+- Tangente: h → 0. Rechnung: f(3+h)=9+6h+h²+1; minus 10 → 6h+h²; durch h → 6+h → 6. Bleibt 10+h, ist die Tangentensteigung 10.
+- Diese Steigung heisst Ableitung f'(3)=6. Schnelle Regel: aus a·x²+c wird 2ax. x²+1 → 2x; 3x²+2 → 6x, f'(1)=6; 4x²−7 → 8x, f'(−2)=−16. Die Konstante c verschiebt den Graphen nur, ändert die Steigung nicht.
+- Remember: lim_{x→x₀} f(x)=y₀; Sprung: beide Seiten existieren, aber verschieden → kein Grenzwert; f muss in x₀ nicht definiert sein.
+## Review day 17 (10:18)
+- 14 von 40 Gewinne: Niete 1−14/40=0,65. 4x²−4x=4x(x−1) (es bleibt 1, nicht 0). Linear ist eine Ungleichung ohne x² und ohne x im Nenner: 3(x+1)<5−x → 4x−2<0.
+### B26-1 exercise, exam (day 17)
+- Reihenfolge bei 0/0: 1) x₀ probeweise einsetzen: Zähler und Nenner null. 2) Zähler faktorisieren. 3) gemeinsamen Faktor kürzen. 4) x₀ einsetzen. (x²+2x−24)/(x−4)=x+6 → bei 4: 10. (x²−7x+12)/(x−4)=x−3 → 1. (x²−6x+8)/(x−4)=x−2 → 2. Graph hat dort ein Loch auf dieser Höhe.
+- 0/0 ist kein Wert (nicht 1, nicht 0), sondern das Zeichen: zuerst umformen. Vorzeichen: zur Nullstelle −6 gehört der Faktor x+6, zur Nullstelle 3 der Faktor x−3.
+### B05-2 review (explain, day 17)
+- Quadrieren: beide Seiten hoch 2, um die Quadratwurzel loszuwerden. Scheinlösung: Kandidat, der die quadrierte Gleichung erfüllt, aber nicht die Ausgangsgleichung.
+### B26-1 trainer (day 17)
+- Trainer 3/3: Stufe 5 | −6 bei 0: links 5, rechts −6. f=4 links, x+4 rechts, Lücke bei 0: Grenzwert 4. lim_{x→∞}(−5+4/x)=−5.
+- Review 17-1: f' von −sin x ist −cos x; von −3cos x+1 ist 3 sin x (0;3;0;−3;0 bei 0,π/2,π,3π/2,2π). Beim Ableiten rückt die Welle um eine Viertelperiode nach links. Wo f waagrecht: f'=0; wo f steigt: f'>0.
+- P(nicht A und B)=P(B)−P(A∩B): 0,7−0,3=0,4. Varianz = s²: 1,5²=2,25. Quadrat eines Binoms: Mittelterm 2·√erstes·√letztes (x²+kx+64 → 16).
+## B26-2 Stetigkeit: Zeichnen ohne Absetzen (day 17, scenes 1–6 of 13)
+- Stetig in x₀: Der Grenzwert existiert UND ist gleich dem Funktionswert f(x₀). Beides nötig. Anschaulich: Graph ohne Absetzen zeichnen.
+- |x| in 0: stetig (Grenzwert 0 = |0|), aber nicht differenzierbar (Steigung links −1, rechts +1). Knick ist erlaubt, Knick ist kein Sprung.
+- f(5)=3, beide Seiten → 4: Grenzwert 4 existiert, aber f in 5 unstetig.
+- Sprungstelle: links und rechts verschiedene Werte. x für x≤1, x+1 für x>1: 1 und 2 → unstetig nur dort. sgn(x) = −1 (negativ), 0 bei 0, 1 (positiv): unstetig nur in 0. Sprunghöhe = rechts − links: x² (x≤2), 3x+1 (x>2): 7−4=3. Mehrere Stücke: jede Naht einzeln prüfen. Voller Punkt gehört dazu, hohler nicht.
+- Hebbare Unstetigkeit: Grenzwert existiert, nur der Punkt sitzt falsch oder fehlt. Beheben: Funktionswert = Grenzwert setzen. (x²−16)/(x−4) bei 4: f(4)=8. x+1 für x≠2, f(2)=5 → f(2)=3 setzen.
+- Naht mit Parameter: Nahtstelle in beide Stücke einsetzen, gleichsetzen, auflösen. 2x (x≤3), x+q: 6=3+q, q=3. 4x−1 (x≤2), x²+q: 7=4+q, q=3. ax+2 (x≤3), x+8: 3a+2=11, a=3.
+- Pol: Nenner null, Zähler nicht null, |h(x)| → ∞: h(x)=(x+5)/(x−3) bei 3 (Zähler 8). Kein endlicher Grenzwert → nicht stetig fortsetzbar, nicht hebbar. Auf dem Definitionsbereich ist ein Bruch überall stetig. Fortsetzbar nur, wenn dort ein endlicher Grenzwert existiert: (x²−4)/(x−2) → 4; aber 1/(x−2), (x+2)/(x−2), (x²+4)/(x−2) haben einen Pol.
+- Naht: 1) Höhe gleich → stetig. 2) auch Steigung gleich → kein Knick. Ableitung f' = Steigung an jeder Stelle: Gerade mx+n → m; ax²+bx+c → 2ax+b (Zahl ohne x fällt weg). x²−3x+5 → 2x−3; x²−2x bei 3: Steigung 4 (3 ist die Höhe); 3x²−5x+2 → 6x−5.
+### B26-2 scenes 7–13 and Remember (day 17)
+- Naht prüfen, Beispiele: bei 1: x²+1 | 2x: Höhe 2=2, Steigung 2=2 → stetig und differenzierbar. Bei 2: x+1 | −3x+9: Höhe 3=3, Steigung 1 und −3 → Knick, keine Ableitung, Graph von f' springt von 1 auf −3. Bei 0: x²+4 | 5x+4: Höhe 4=4, Steigung 0 und 5 → stetig, nicht differenzierbar.
+- Ohne Knick mit m und n: zuerst Steigung gleich (m), dann Höhe gleich (n): x²+3 (x≤1) | mx+n: m=2·1=2; 2·1+n=4 → n=2.
+- Differenzierbar → immer stetig. Umgekehrt NICHT (Knick). Unstetig → nicht differenzierbar. Weiss man nur "stetig", kann die Ableitung existieren oder fehlen.
+- Abkürzung: Bei stetigen Funktionen Grenzwert = einsetzen. Stetig auf ihrem Definitionsbereich: Polynome, Brüche von Polynomen (gebrochen-rational), e^x, ln x, sin x, cos x. lim_{x→3}(x²−2x+5)=8; lim_{x→1} ln x=ln 1=0; lim_{x→2}(x³−4x+1)=1; lim_{x→0}(e^x+cos x)=2; lim_{x→0} x·cos x=0; lim_{x→0}(x²+3)cos x=3. Nicht einsetzen, wenn die Stelle nicht zum Definitionsbereich gehört: cos x/x bei 0 (Nenner 0, Pol).
+- Zwischenwertsatz: f auf [a,b] stetig → f nimmt jeden Wert zwischen f(a) und f(b) (mindestens einmal) an. f(0)=2, f(4)=9: der Wert 5 kommt vor. f(1)=−3, f(5)=4 (Vorzeichenwechsel): mindestens eine Nullstelle, nicht genau eine (auch drei möglich); sagt nichts über Steigen oder den grössten Wert.
+- Satz vom Minimum und Maximum: f auf [a,b] stetig → f hat dort einen kleinsten und einen grössten Wert. Nullstelle nicht nötig (x²+1), Knicke erlaubt.
+- Stifttest reicht nicht immer: x·sin(1/x) schwingt nahe 0 unendlich oft. Exakt: ε-δ-Definition (Epsilon-Delta): kleine Änderung von x bewirkt nur kleine Änderung von f(x); zu jeder Toleranz ε in der Höhe gibt es eine passende Toleranz δ bei x.
+- Remember: unstetig in x₀: kein Grenzwert, oder Grenzwert ≠ f(x₀), oder f(x₀) nicht definiert.
+- Reviews: 36x²+kx+25 Quadrat eines Binoms: k=2·6·5=60. x²−18x+81=(x−9)². 2x²+18 nur bis 2(x²+9). 2x²−x−3=(2x−3)(x+1).
+### B56-1 repeat, proof exercise (day 17)
+- cos 150° exakt, Reihenfolge: 150°=180°−30° → cos 150°=cos(180°−30°) → −cos 30° (2. Quadrant: Kosinus negativ) → −√3/2. −1/2 wäre falsch (1/2 ist sin 30°).
+- Beweis sin²α+cos²α=1 (a gegenüber, b anliegend, c Hypotenuse): a²+b²=c² → durch c² teilen: a²/c²+b²/c²=1 (rechts wird auch geteilt) → (a/c)²+(b/c)²=1 → a/c=sin α, b/c=cos α. Aus einer Summe darf man die Wurzel nicht einzeln ziehen.
+- sin α=21/29, 1. Quadrant: cos²α=1−441/841=400/841, cos α=20/29, tan α=21/20 (Sinus durch Kosinus, nicht umgekehrt). Das Quadrat verrät das Vorzeichen nicht, der Quadrant schon.
+### B26-2 exercise, exam, trainer (day 17) – block complete
+- Graph lesen: Sprung → nicht stetig; Stücke treffen sich ohne Knick (Steigung links = rechts) → differenzierbar; Stücke treffen sich mit Knick → stetig, aber nicht differenzierbar. Links 3, rechts 5 bei x=1 → kein Grenzwert, nicht stetig.
+- f' zu einem Streckenzug: auf jeder Geraden ist f' waagrecht (Steigung überall gleich), bei jedem Knick macht f' einen Sprung und ist nicht definiert.
+- Naht mit q: 3x (x≤2) | x+q: q=4; 5x (x≤−1) | x+q: q=−4; 2x (x≤4) | x+q: q=4. 3x (x≤−3) | x−2: f(−3)=−9, rechts −5. (2x−1)/(x+2): stetig auf D, in −2 nicht stetig fortsetzbar.
+- lim_{x→4}(x²−3x+3)=7; lim_{x→−5}(x−6)=−11; lim_{x→2}(x²+3x−7)=3.
+## B29-1 Grenzwerte an einer Stelle: einsetzen, kürzen, von links und rechts (day 17, story complete)
+- Grenzwert (Limes): welchem Wert f(x) beliebig nahe kommt, wenn x gegen p läuft; immer x≠p. Der Funktionswert f(p) ist egal: 5x−1 für x≠2, f(2)=20 → Grenzwert 9 (dort nicht stetig). Stetig bei p: lim = f(p).
+- Stetig (Polynom): einsetzen. lim_{x→2}(x²+3x)=10; lim_{x→−1}(x²−4x+2)=1+4+2=7.
+- Rechenregeln, wenn beide Grenzwerte existieren: Summe, Differenz, Produkt einzeln. Quotient nur, wenn der Grenzwert des Nenners nicht 0 ist. f→15, g→−3: f/g→−5. f→6, g→−2: f·g−g → −12+2=−10. (3x+4)/(x+3) bei 2: 10/5=2. f→8, g→0: die Regel sagt nichts.
+- 0/0 beim Einsetzen: noch unbestimmt, nicht «kein Grenzwert» und nicht 0. Umformen: faktorisieren, gemeinsamen Faktor kürzen, einsetzen. Kürzen erlaubt, weil x≠p. Dahinter kann jede Zahl stecken. 0/0 nur, wenn Zähler UND Nenner null werden: (x²−9)/(x−3) bei 3; (x−3)/(x+3) gibt einfach 0.
+  - x²−a²=(x−a)(x+a): (x²−1)/(x−1)=x+1 → 2 (Gerade mit Loch); (x²−25)/(x+5)=x−5 → bei −5: −10; (x²−36)/(x+6) bei −6: −12. Faktor im Nenner: (x−4)/(x²−16)=1/(x+4) → 1/8 (oben bleibt 1).
+  - Drei Glieder: zwei Zahlen mit passendem Produkt und Summe; eine Klammer muss (x−p) sein, weil der Zähler bei p null ist. (x²−x−2)/(x−2)=x+1 → 3. (x²+2x−24)/(x−4)=x+6 → 10. (x²+9x+14)/(x+2)=x+7 → bei −2: 5.
+  - Oben und unten faktorisieren: (x²−2x−3)/(x²−9)=(x+1)/(x+3) → bei 3: 2/3. (x²+3x−4)/(x²−1)=(x+4)/(x+1) → bei 1: 5/2. (x²−5x+6)/(x²−4)=(x−3)/(x+2) → bei 2: −1/4. (x²+x−12)/(x²−2x−3)=(x+4)/(x+1) → bei 3: 7/4.
+- Polstelle: nur der Nenner wird null, der Graph schiesst ins Unendliche. (x+1)/(x−4) bei 4. 1/x bei 0: links −∞, rechts +∞.
+- Linksseitig x→p⁻ (nur x<p), rechtsseitig x→p⁺ (nur x>p). Beidseitiger Grenzwert nur, wenn beide einseitigen existieren und gleich sind.
+- Vorzeichen am Pol: Vorzeichen von Zähler und winzigem Nenner auf jeder Seite. (x+2)/(2(x−1)) bei 1: links −∞ (f(0,99)=−149,5), rechts +∞ (f(1,01)=150,5) → kein Grenzwert. 3/(x−2): f(1,99)=−300. −2/(x−3) für x→3⁺: −∞.
+- Nenner nie negativ (x², (x−3)², Betrag): beide Seiten gleich. 1/x² bei 0: beide +∞, «also Grenzwert +∞» (so gelehrt). −4/x²: beide −∞. 1/(x−3)²: f(2,9)=100.
+- Zwei Stücke: jede Seite nur mit ihrer Formel. x/2+1 | −x+9 bei 4: 3 und 5 → kein Grenzwert, nicht stetig, Sprung; mit −x+7 rechts wäre er 3. 2x | x+1 bei 1: 2. x²+1 | 3x−5 bei 2: links 5, rechts 1. x²−1 | 2x+q bei 3: 8=6+q, q=2.
+- lim_{x→0} sin x/x = 1 (merken!), nur im Bogenmass; für kleine Winkel sind sin x und x fast gleich gross. f(0,1)≈0,998. Faktor bleibt: 5 sin x/x → 5.
+### B29-1 exercise, exam (day 18)
+- Fehlerfalle: x²−64 ist (x−8)(x+8), nicht (x−8)². Grenzwert von (x²−64)/(x−8) bei 8 ist 16, nicht 0. Ebenso (x²−36)/(x−6) → 12, (x²−4)/(x−2) → 4.
+- 1/|x| bei 0: beidseitig +∞. (x²+5x−6)/(x+6) = x−1 → bei −6: −7.
+- (B29-1 trainer, day 18, block complete) (4x+1)/(x−1) bei 2: 9. (x²+7x+6)/(x+1)=x+6 → bei −1: 5. (x²−3x+2)/(x²−1)=(x−2)/(x+1) → bei 1: −1/2.
+
+## B29-2 Grenzwerte für x gegen unendlich (day 18)
+- lim_{x→+∞}: wohin läuft f(x), wenn x immer grösser wird; x→−∞: immer weiter nach links. Testen mit einer Wertetabelle mit riesigen Zahlen (x=1000, 1 000 000).
+- x² → +∞ auf beiden Seiten (Quadrat nie negativ). x³ → −∞ für x→−∞ (Minus bleibt).
+- e^x: nach rechts → +∞, sehr schnell (e^10≈22 026, e^15≈3 269 017); nach links → 0, bleibt positiv (e^−1≈0,37; e^−3≈0,05; e^−5≈0,007). Danach normal weiterrechnen: x→−∞: 3e^x+8 → 8; 7−4e^x → 7. x→+∞: 100−2e^x → −∞.
+- Rangliste für grosse x: x im Exponenten > höchste Potenz > x ohne Exponent > x in einer Wurzel (am schwächsten). Der stärkste Term bestimmt den Grenzwert, mit seinem Vorzeichen: e^x−x³ → +∞; x^5−e^x → −∞ (x→+∞). Bei kleinem x kann die Potenz noch vorn liegen (x=4: x³ vor e^x), es zählt weit rechts.
+- Bruch: oben und unten durch die höchste Potenz des Nenners teilen, kleine Brüche → 0. (3x²−x)/(2x²+5) = (3−1/x)/(2+5/x²) → 3/2. (4x²+7x)/(2x²−3) → 2. Gleicher Grad: Verhältnis der Leitkoeffizienten (Zahlen vor der höchsten Potenz); der Graph schmiegt sich an diese Höhe.
+- 7/x → 0 auch für x→−∞ (dort von unten statt von oben): Nenner beliebig gross, Zähler fest. Gleicher Grad: gleicher Grenzwert für +∞ und −∞, Vorzeichen mitnehmen: (−8x+5)/(2x+9) → −4; (−6x+1)/(4x−5) → −1,5. Es zählt die Zahl vor der höchsten Potenz, nicht die erste: (2−5x²)/(10x²+x) → −0,5.
+- Waagrechte Asymptote: strebt f(x) im Unendlichen gegen eine Zahl c, schmiegt sich der Graph an die Linie y=c. x/(x+4)=1/(1+4/x) → y=1. (10x²−1)/(5x²+x): y=2 (nicht x=2). Senkrechte Asymptoten nur bei einzelnen x-Stellen (Nenner null): 7x/(x+2): y=7 und x=−2.
+- Mit x³ genauso: (6x³+x)/(2x³−x²+5) → 3 (auch x→−∞), y=3. (3x³+1)/(4x³−x): y=0,75. 5/x³ → 0 für x→−∞, denn der Betrag des Nenners wächst.
+- Hyperbel f(x)=a/(x−u)+v: senkrechte Asymptote x=u (Nenner null), waagrechte y=v (Bruch verschwindet). 4/(x+2)−1: x=−2, y=−1. 3/(x−4)+1: x=4, y=1.
+- a aus einem Punkt: Punkt in a/(x−u)+v einsetzen. x=1, y=2, (3|5): 5=a/2+2 → a=6. x=2, y=1, (4|5): a=8. x=−1, y=4, (1|1): 1=a/2+4 → a=−6.
+- Versteckte Hyperbel: (2x+7)/(x+1): u=−1 (Nenner null), v=2/1=2 (Zahlen vor x), a mit x=0: 7=a/1+2 → a=5, also 5/(x+1)+2. Kontrolle: 2(x+1)+5=2x+7. (4x+1)/(x−3): u=3, v=4. (3x+10)/(x+2): v=3, f(0)=5=a/2+3 → a=4.
+- Andere Schreibweise: höchste Potenz oben und unten ausklammern und kürzen; jeder Summand wird durch x² geteilt: 6x²+5x = x²(6+5/x); 9x²−7 = x²(9−7/x²). (8x²+3x)/(4x²+1) → 2, y=2. (5x²+2x)/(4x²+8) → 1,25.
+- Höchste Potenz unten grösser: Grenzwert 0 (Nenner gewinnt), grosse Faktoren ändern nichts: (5x+1)/(x²+3) → 0; (50x²+1)/(x³+4) → 0; (4x+9)/(x²+1)+3 → 3.
+- (Remember page B29-2) Merksatz: der stärkste Term entscheidet; bei Brüchen durch die höchste Potenz des Nenners teilen, Terme wie c/x gehen gegen 0; strebt f(x) für x→±∞ gegen eine Zahl → waagrechte Asymptote. Story complete, exercise and exam open.
+### B29-2 exercise, exam (day 18)
+- Schreibweise in vier Zeilen: 1) höchste Potenz oben und unten ausklammern: (9x²−9x)/(4x²+1) = x²(9−9/x) / (x²(4+1/x²)). 2) x² kürzen. 3) Brüche mit x im Nenner → 0: (9+0)/(4+0). 4) ausrechnen: 9/4, Asymptote y=9/4. Ebenso (3x²−2x)/(6x²+9) → 1/2; (3x²−x)/(4x²+5) → 3/4.
+- Falsch: (3−1)/(4+5), also die Zahlen aus 1/x und 5/x² stehen lassen: diese Glieder gehen gegen null. Grenzwert 0 gibt es nur, wenn der Nenner den höheren Grad hat.
+### Reviews day 18 (10:58, 11:11, 11:41, explain B26-1)
+- x²: Faktor 5, 3 links, 9 unten → 5(x+3)²−9. P(−3|−3), g=f(x−5)+1 → (2|−2).
+- x⁴−29x²+100=0: z=4, 25 → x=±2, ±5. x⁴=36x²: z(z−36)=0 → x=0, ±6 (null nicht vergessen).
+- Unabhängigkeit auch bei gezinktem Tetraeder prüfen: P(A)·P(B)=0,5·0,5=0,25, aber P(A∩B)=0,4 → nicht unabhängig.
+- 3/(x²+2x): ausgeschlossen 0 und −2. x²−6x+8≤0 → [2, 4]. Testpunkte: je einer links, zwischen, rechts der Grenzen, nicht die Grenzen selbst. Vor dem Multiplizieren mit dem Nenner dessen Vorzeichen kennen.
+- Folgenkriterium: Grenzwert ist a, wenn für jede Folge x_n → x₀ gilt f(x_n) → a.
+## B30-2 Gebrochenrationale Funktionen: Zählergrad, Nennergrad, Polstellen und Lücken (day 18, story complete)
+- Gebrochenrationale Funktion: f(x)=p(x)/q(x), Bruch aus zwei Polynomen, x muss im Nenner vorkommen. (x²+1)/(x−5) ja; (x²+1)/5 nein; e^x/(x−5) nein (e^x ist kein Polynom).
+- Zählergrad n = höchste Potenz oben, Nennergrad m = höchste unten. Leitkoeffizient a_n (oben), b_m (unten) = Zahl vor der höchsten Potenz, mit Vorzeichen, nicht einfach die erste Zahl. (3x⁴−x²−1)/(x⁶+10x⁴−5): n=4, a_n=3, m=6, b_m=1. 3x²−5x⁶+x⁴: Grad 6, Leitkoeffizient −5.
+- Definitionslücken = Nullstellen des Nenners; Nullstellen des Zählers spielen keine Rolle. IMMER vor dem Kürzen bestimmen. (2x+3)/(x²−4): D=ℝ∖{−2; 2}. Drei Glieder: Produkt und Summe: x²−9x+20=(x−4)(x−5), D=ℝ∖{4; 5}. x²+3x−18=(x+6)(x−3).
+- Methode an jeder Lücke: 1) Zähler dort nicht 0 → sicher Polstelle. 2) Zähler auch 0 (0/0 ist kein Ergebnis, sondern das Zeichen fürs Kürzen) → faktorisieren, kürzen, neu prüfen. 3) Gekürzter Nenner dort noch 0 → Polstelle; sonst hebbare Lücke (Loch, nur ein Punkt fehlt).
+- Polstelle: Werte gehen gegen ±∞, senkrechte Asymptote x=c. 1/(x−2) bei 2: links −∞ (f(1,9)=−10, f(1,99)=−100), rechts +∞ (f(2,1)=10): mit Vorzeichenwechsel. −3/(x+2) bei −2: links +∞, rechts −∞. (x+5)/(x−3): bei 3 Zähler 8, Polstelle.
+- Ohne Vorzeichenwechsel: im gekürzten Nenner bleibt ein Quadrat: 7/x², 2/(x−1)²: beide Seiten +∞. 5/(x−4)²: f(3,9)=500.
+- Loch: Höhe = Stelle in den gekürzten Term einsetzen = Grenzwert dort. (x²−1)/(x−1)=x+1, Loch (1|2), D=ℝ∖{1}: Gerade ohne diesen Punkt. (x²−9)/(x−3): Loch (3|6). (x²−25)/(x+5): x−5, Höhe −10.
+- Differenz von Quadraten: a²−b²=(a+b)(a−b); (x−4)² wäre falsch für x²−16. lim_{x→4}(x²−16)/(x−4)=8; lim_{x→−1}(x²−1)/(x+1)=−2; lim_{x→−2}(x²+6x+8)/(x+2): (x+2)(x+4) → 2; lim_{x→6}(x²−8x+12)/(x−6)=4.
+- Zwei Lücken: 2x/(x(x−2)) → 2/(x−2): Loch (0|−1), Polstelle 2. (x+1)/((x+1)(x−4)): Loch bei −1, Polstelle 4. (x−5)/(x²−7x+10)=1/(x−2): Loch bei 5 auf Höhe 1/3, Polstelle 2. (x+4)/(x²+x−12): Loch bei −4, Höhe −1/7.
+- Höhere Potenzen ausklammern: x³−6x²=x²(x−6); (x³−6x²)/(x(x−6)(3x−1)) = x/(3x−1): Löcher bei 0 und 6, Polstelle nur 1/3. (x²−4x)/(x(x−4)(2x+5)): Polstelle −2,5.
+- Falle: x/x³=1/x²: oben und unten 0, aber Nenner nach dem Kürzen noch 0 → Polstelle, beide Seiten +∞. x⁴/x³=x: Loch (0|0). Doppelter Faktor: (x²−25)/(x²−10x+25)=(x+5)/(x−5), nur ein Faktor kürzbar → Polstelle 5 mit Vorzeichenwechsel. (x²−9)/(x²+6x+9)=(x−3)/(x+3): Polstelle −3 mit Wechsel.
+- Weit draussen: höchste Potenz ausklammern, jeder Summand wird geteilt (4x → 4/x), Brüche mit x im Nenner → 0. (6x²+4x)/(3x²+5) → 2, waagrechte Asymptote y=2. Gleicher Grad: immer Quotient der Leitkoeffizienten: (10x²−3)/(4x²+x) → 2,5.
+- Alle Asymptoten: zuerst faktorisieren und kürzen. (x²+3x)/(x²−6x)=(x+3)/(x−6): x=6, y=1; bei 0 nur Loch, keine Asymptote. (x²−2x)/(x²−4)=x/(x+2): x=−2, y=1.
+- Grad 1 oben und unten, nichts kürzt sich weg: verschobene Hyperbel a/(x−u)+v; u = Nullstelle des Nenners, v = Quotient der Zahlen vor x. (5x−2)/(x+4): x=−4, y=5.
+- a finden: (3x+1)/(x−2): 3(x−2)=3x−6, bis 3x+1 fehlen 7 → 3+7/(x−2), a=7. Oder mit Punkt: f(3)=10=a/1+3. (4x+3)/(x−1): a=7, v=4. (2x−9)/(x−3) = −3/(x−3)+2. a negativ: Äste links oben und rechts unten.
+### B29-2 trainer (day 18) – block complete
+- (6x−6)/(2x−3) → 3; (−x+1)/(5x²+9) → 0; (−12x³−2x)/(2x³+7x²+2) für x→−∞ → −6.
+### Reviews day 18 (11:54, 12:17, 12:37)
+- x⁴=49x²: nicht durch x² teilen, sonst fehlt x=0. z²−4z+9=0: unter der Wurzel (p/2)²−q=−5, keine reelle Lösung.
+- P(A)=0,6, P(B)=0,3, P(A∪B)=0,8: Schnitt 0,1, Produkt 0,18 → abhängig. Störche und Geburten: etwas Drittes kann dahinter stecken (Grösse des Dorfes), Zusammenhang beweist keine Ursache.
+- x²≤6x → 0≤x≤6. x²+3>0 gilt immer, x²>0 nicht bei x=0. Mit x²+1 darf man eine Ungleichung ohne Fallunterscheidung multiplizieren (immer positiv).
+- (x+5)/(x−1)<2, Fall x>1: x>7. 8/(x−1)>2: (1, 5). (x+4)/(x−3)<0: −4<x<3.
+- Einheitskreis: P(cos x|sin x), Sinus = Höhe. 2π/3=120°. cos π − sin(π/2) = −2.
+### B30-2 exercise, exam, trainer (day 18) – block complete
+- Fehler suchen: (x²−81)/(x−9) ist (x−9)(x+9)/(x−9) → 18, nicht (x−9)². (x²−4)/(x−2) → 4. (9x²+9x)/(4x²+6): durch x² geteilt (9+9/x)/(4+6/x²) → 9/4; aus bx wird b/x, nicht b.
+- (x⁴−x³)/(x(x−1)(2x−1)): Polstelle nur bei 0,5. (x²−1)/(x²−2x+1): bei 1 Polstelle. (x²−4)/(x+2): Loch (−2|−4). (x²−49)/(x+7): Loch (−7|−14). (x²−1)/(x+1): Loch (−1|−2).
+- (x+1)/(x²−3x−4): Loch bei −1 auf Höhe −1/5, Polstelle 4. (x+6)/(x²+11x+30): Loch bei −6 auf Höhe −1, Polstelle −5.
+- (x−3)/(x²−9) hat ZWEI Definitionslücken (3 und −3), 1/(x+3) nur −3.
+- (5x−4−x²)/(4x³−1): n=2, a_n=−1, m=3, b_m=4. (4x²−7x⁵+1)/…: n=5, a_n=−7.
+### B01-1 repeat (day 18)
+- 4(x+3)=x+3: Klammer ausmultiplizieren, x wegnehmen, Zahl ohne x nach rechts, durch die Zahl vor x teilen → x=−3. Jede Zeile ist eine Äquivalenzumformung: auf beiden Seiten passiert dasselbe. 3x heisst 3 mal x: teilen, nicht subtrahieren.

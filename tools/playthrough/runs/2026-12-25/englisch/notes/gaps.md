@@ -29,3 +29,8 @@
 - D15 B35: story, exercise and exam (12/12) asked nothing untaught. No gap.
 - D15 B36 story: asked nothing untaught ("agree" in the gap is baseline). No gap.
 - D16 B36: exercise and exam (12/12) asked nothing untaught. No gap.
+- D16 B37: story, exercise and exam (12/12) asked nothing untaught. No gap.
+- D17 B38 story (27/27): only tiny thing: scene 4 practice "they'd left" needs 'd = had, the scene lists only don't, it's, we've; explained in the feedback (b, seconds later). Solved with the past perfect from B14. No other gap.
+- D17 B38: exercise and exam (12/12) asked nothing untaught ("seems to" as a hedge appears only in the exercise, clear from the idea). No gap.
+- D18 B39 story (11 scenes): asked nothing untaught; everything stood in the scene or in earlier blocks. No gap.
+- D18 B39: exercise and exam (12/12) asked nothing untaught. Exam wrong options name Langland, Gower, Malory, Swift, The Faerie Queene, Paradise Lost; not needed to answer. Repetition B23 clue "My author came from the south-west of England" was not in my notes, solved with clue 3. No gap that hurt.

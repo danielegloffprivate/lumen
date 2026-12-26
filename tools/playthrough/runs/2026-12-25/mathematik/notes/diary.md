@@ -27,3 +27,19 @@ Felt easy, Skalarprodukt is clear and useful (0 = senkrecht); the hardest were t
 ## Day 13 (09.01.27), about 5 h
 - Blocks: B68-1 (story, exam 18/18, trainer), B68-2 (story, exam 18/18, trainer), B98-1 (story, exam 19/19, trainer 3 in a row) complete; B98-2 started (scene 1 of 12). Explain B67-1, B67-2, B67-3; order B04-1, B68-1, B101-1; guess B55-2, B98-1. 10 warm-up rounds, all right. 3 exams, 0 failed.
 - Felt easy; the same questions with the same numbers came too often. Hardest was explaining Erzeugendensystem, a word not explained before.
+## Day 14 (10.01.27)
+5 h (300 min), finished the day's plan ("Done for today", 184 of 184 answers right). Blocks: B98-2 (Varianz) complete; B102-1 (Gegenereignis, oder, und): story and exam done, its trainer still open. Exams: B98-2 19/19, B102-1 19/19. Reviews: B97-1, B98-1, B04-2, B07-2, B07-3, B68-1, B68-2, about 10 warm-up rounds.
+Felt easy, nothing wrong all day. Hardest: proof of the Verschiebungssatz, and the number of tries with ln (sign turns, round up). The many identical repeat questions were boring.
+## Day 15 (11.01.27), 5 h 01 min, 212 of 212 right
+Trainer B102-1 3/3; story B102-2 (80 min), square exercise, exam 19/19, trainer 3/3; exercise B07-1 3/3; story B05-1 (75 min), find the mistake 3/3, exam 20/20, trainer 3/3; B05-2 story begun, scenes 1–4 of 12. Warm-ups all right.
+Easy but long day. Only x=0 and a negative z in the substitution need care. B05-2 felt clear: isolate, square, check. The story stopped by itself after scene 4 when the time was used up.
+- Day 16 (12.01.27), 5 h 30 min: B05-2 scenes 5–12, exercise, exam 19/19, trainer; B05-3 whole block, exam 19/19; B06-1 story (75 min), area exercise 3/3, exam 19/19 (about 30 min), trainer left for tomorrow. Reviews: explain B05-1 2/2, eight warm-ups, "find the mistake" B17-2 3/3.
+  235 of 235 right, Lumen calls it 3 exams, 3 stories, 7 exercises. Felt easy; equations with two denominators and long polynomial divisions took longest. Long day, but the end was clear ("Done for today").
+Day 17 (13.01.27): 5 h 0 min, "Done for today" at 14:18. B26-1 finished (exam 18/18), B26-2 complete (story, exam 19/19, trainer 3/3), B29-1 story (39/39, last questions 5/5), exam still open. Trainer B06-1, eight reviews 40/40, repeats B05-2, B17-1, B56-1 all right.
+Exercise B26-2 only 2 of 3: I tapped too fast and answered two places without reading them.
+Felt easy and clear, but limits three blocks in a row: much came twice, and the same numbers in "Do you still know?" got boring. New and nice: sin x/x → 1, factoring above and below.
+- Day 18 (14.01.27), first part 09:00–10:56: B29-1 exercise 3/3, exam 19/19, trainer 3/3 = block complete; B29-2 story 40/40 + 5/5; five short reviews 25/25. Felt smooth, the exercise was three times the same. Hardest: versteckte Hyperbel, finding a. Day not finished.
+Day 18 (cont., 10:57–11:53): trainer B19-1 3/3, B29-2 exercise 2/3 (one step shown through a blind tap of mine), B29-2 exam 19/19, two reviews 10/10, explain B26-1 2/2 (rated myself). Felt easy, the exam is mostly one rule; B29-2 trainer still open.
+Day 18 (14.01.27): 5 h 5 min by Lumen, 213 of 213 right. Blocks B29-1, B29-2, B30-2 complete (47 of 98); 3 exams, all passed.
+From 11:53: B29-2 trainer, long story B30-2 (18 scenes), three reviews 15/15, repeat of linear equations, exercise, exam 20/20, trainer.
+Felt sure; three blocks on limits and fractions in one day overlap a lot, "factorise and cancel" was routine by the end. Hardest: writing down all degrees and the hole's height without a slip.

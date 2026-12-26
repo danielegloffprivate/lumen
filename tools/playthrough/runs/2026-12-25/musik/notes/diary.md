@@ -23,3 +23,9 @@ Felt easy but long: very much repetition, only one new topic. New and good: how 
 
 Day 13 (09.01.27): 2 h 46 min. Exam of block 36 passed (12/12) in the morning, new story block 37 (Renaissance, Wiener Klassik, Moderne, Bedeutung) complete, 44/44; its exam comes tomorrow. 57 recall questions and 9 exercises on old blocks and block 37.
 The recall before lunch felt long and easy, always the same Generalbass and Choral facts. The story was clear; the hard part is the many dates (births, premieres, devices). Tapping rhythms not possible (0 of 3).
+
+## Day 14 (10.01.27)
+2 h 33 min, 103 of 103 right. Exam of block 37 (15/15), recall and 35 questions that come back, story of block 38 (Wiener Klassik, 13 scenes, 43/43), then 8 longer exercises on old blocks (clues, explain, piano, situations, improve the text, circle of fifths).
+Felt easy: about half of the story repeated blocks 34, 35 and 37. New: Empfindsamkeit, Mannheim, Gluck, A. B. Marx, second theme in minor. The order-by-accidentals cards needed the most thinking.
+The last hour was only repetition, tiring; the exam of block 38 waits until tomorrow.
+(Correction day 14: 10 longer exercises, not 8; also number guessing.)

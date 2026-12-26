@@ -1,14 +1,12 @@
 # State
-- Day 16 (12.01.27), 09:28, about 27 min done today, 1 h 45 left. Block 36 (Describe, discuss, argue) just complete (exam 12/12): 36 of 39 complete, 36 exams, 0 failed. Result page still open. Next: `englisch tap 2` ("Continue Mega Story"), then `englisch go`.
-- Notes complete up to block 36. Diary up to day 15: day 16 still to write at "Done for today": so far B36 exercise 3/3, exam 12/12, 10 return questions all right.
-- Headings of Block 30 ("scenes 1-4") and 32 ("scenes 1-6") in knowledge: the lines below cover the whole blocks.
-- If unsure, check with `englisch g WORD` before answering (`r 83,91`: no ranges).
-- Rounds of old questions: `go` sometimes stops on the menu page; then `tap 2`.
+- Day 18 (14.01.27), 11:05, 1 h 57 min studied, "Done for today". ALL 39 of 39 blocks complete, 39 block exams, 0 failed. Notes for B39, gaps, issues and diary of day 18 are written.
+- On screen: "Done for today" with 2 "Finish" and 3 "One more step". Not yet pressed Finish, not yet slept.
+- If a shift goes on anyway: `tap 2`, `sleep`, `go`, `tap 2`; announced for tomorrow: explain "Why They Think the Way They Do: UK and USA" in own words. Only repetition is left.
+- Last line of the shift: "ALL COMPLETE".
+- If unsure, check with `englisch g WORD` before answering (`r 83,91` reads the lines from 83 to 91).
+- In rounds of old questions button 1 is "Back": never `tap 1`. If it happened: `tap 2` on the start page continues at the same question.
 - Explain round: `type 2 "text" / tap 4`, then compare and tap 3/4/5 honestly, `go`.
-- Text repair: tap weak spot, then the better version, new numbers each time (next weak spot is always 2). "One sentence is wrong": tap it, then the right version. Card boxes and timelines: one card per call, `tap N` places it and shows the next; after the last card `go`. Marking words: all taps and Check in one call work.
-- Clue cards: `tap 2` turns the next clue, `pick N` as soon as sure. Situations and chains: `pick N` is enough.
-- Tiles: a placed tile moves to the front of the numbers, tiles before its old place shift up by one, those after it stay. Look before Check.
-- Exam: numbers in `exam` are the screen numbers of the options (3-6; true/false 3/4). After the result: `tap 2`, go alone does not leave the page.
-- "Done for today": write diary, `tap 2`, `sleep`, `go`, `tap 2`.
-- (tool) guess slider: inner value is not the number shown; look before confirming.
-- Already noted often, not again: word-for-word repeats in "Do you still know?" / "Last questions", gap options given away by grammar or capitals, raw asterisks in gap tasks, "the first/last option" after shuffling, two right answers for "backchannel", too many old rounds in a day, silly wrong options.
+- Text repair / "One sentence is wrong": tap it, then `pick` the right version, new numbers each time. Card boxes and timelines: one card per call; after the last card `go`.
+- Clue cards: `tap 2` turns the next clue, `pick N` as soon as sure.
+- Tiles: a placed tile moves to the front of the numbers. Look before Check.
+- Exam: numbers in `exam` are the screen numbers of the options. After the result: `tap 2`.
