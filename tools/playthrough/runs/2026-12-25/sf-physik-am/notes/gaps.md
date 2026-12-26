@@ -103,3 +103,59 @@
 - D18 B45-1 guess exercise, block exam (18/18) and trainer, exercise 13-1, two reviews (12:22-13:16): no gap.
 - D18 B45-2 story, scenes 1-11 (13:17-14:23): no gap that hurt. The "quadratisch konvergente Verfahren" and "mehrfache Nullstelle" noted at 45-1 are explained here in scene 7 (so b, taught one block later). "linear schnell" (scene 7) and "stabiler Zyklus" (scene 10, only in the feedback) are used without explanation; not asked for (very small).
 - D19 B45-2 exercise, block exam (19/19), explain 45-1, exercise 15-1, two reviews (09:00-09:59): no gap.
+- D19 B45-2 trainer, reviews, curve exercise 40-3 (10:00-11:41): no gap.
+- D19 B11-1 scene 1 (small): Winkelbeschleunigung α is used in M = Jα without a definition (change of ω per second) or why its unit is s^-2; ω itself is only recalled in scene 5. Guessable from "wie F = ma", did not hurt. (a) in this story.
+- D19 B11-1 scene 8 (small): "Die Tabellenwerte wie 1/12 ml²" appear without saying which body and axis they belong to; the practice directly after needs it for a Stab turning around its middle. I guessed it from the l. Said clearly only on the Remember card. (b)
+- D19 B11-1 Remember card (small): J = ∫ r_⊥² dm for the continuous body was never in the story; the table factors (2/5, 1/2, 1/12) are given without reason. Not asked so far. (a) in this block.
+- D19 exercise 14-1, explain 43-1, guess 11-1, review 12:20, B11-1 block exam (19/19) (11:58-12:55): no gap.
+- D19 B11-1 trainer, reviews 12:56, 13:20, 13:43: no gap.
+- D19 B11-2 scene 12 (small): the unit "AE" is used in the exercise (r_P = 0,5 AE) without being explained; it stands nowhere in my notes. Only scene 14 says "Erde (a = 1 AE)", still without the word it stands for. Did not hurt, it cancels. (a) so far, scenes 15-16 open.
+- D19 B11-2 scene 14 (small): "grosse Halbachse der Ellipse" is used without saying or drawing what it is; not in my notes. a is always given, so it did not hurt. (a) so far.
+- D20 B11-2 scenes 15-16: "AE" and "grosse Halbachse" are still never explained (a, in this block). Scene 16: 4π²/(GM) is given without derivation; G and M known only from 09-1. Did not hurt.
+- D20 B11-2 block exam Q17: the wrong option "Von der Exzentrizität" uses a word that is not in my notes (the story says only "Form der Bahn"). Did not hurt. (a) so far.
+- D20 reviews 09:16, exercise 14-2, explain 11-1, proof 11-2: no gap.
+- D20 B01-1 "Remember" (small): "im Hooke-Bereich" is used, but the word Hooke is not in my notes and the story never says it (the scenes call it "lineares Kraftgesetz"). Did not hurt. (a) so far.
+- D20 B01-1 story scenes 1-17, reviews 10:15 to 11:59: no other gap. Derivatives (28-2), Bogenmass and F = m·a were known from earlier blocks.
+- D20 40-1 proof exercise, 01-1 next-line exercise, 01-1 block exam (19/19): no gap.
+- D20 review 12:51 (5/5), explain 45-2: no gap.
+- D20 B01-2 story scene 8 (small): the explanation of the first question says "Dann ist d = 0", and the practice explanation shows T = 2π√(I/(mgd)); d and I are only explained in scene 9, the formula in scene 10. (b, one or two scenes later). Did not hurt.
+- D20 B01-2 scene 9 (small): the Trägheitsmoment is called I here, in 11-1 and 11-2 it was J. That both are the same is only said in scene 11. (b) Hurt a little: I had to guess that I is my J.
+- D20 B01-2 scene 12 (small): I = 1/3 ml² for the Stab around its end is given without derivation; I knew it from 11-1 (Steiner). No gap in this order.
+- D20 B01-2 story, all other scenes, last questions, review 13:07, 01-1 trainer: no gap.
+- D21 01-2 mistake exercise, morning review, 35-1 refresher: no gap (only the Wrack question without data, see issues).
+- D21 01-1 explain exercise, 01-2 block exam (19/19): no gap.
+- D21 review 09:50 (5/5): no gap.
+- D21 B04-1 scene 8 (small): k and ω stand in the formula as values, their names and meaning come only in scene 9 (b, one scene later). The scene gives c = ω/k, so it did not hurt. "Sie ist Lösung einer Wellengleichung" is only named, the equation itself is not shown in 04-1 (whether later: not known yet).
+- D21 01-2 trainer, 21-1 exercise, four reviews, all other 04-1 scenes: no gap.
+- D21 04-1 next-line exercise and block exam (20/20): no gap.
+- D21 noon review 12:03 (5/5) and 09-1 exercise: no gap.
+- D21 review 12:17 (5/5): no gap.
+- D21 B04-2 scene 12 (small): "Polarisationsfilter" and "polarisieren" are used without saying what they mean; only the feedback of practice 1 hints it (the filter picks a Schwingrichtung). Whether a later block explains it: not known yet. The question could still be solved from "nur Querwellen lassen sich polarisieren".
+- D21 04-1 trainer, review 12:39, all other 04-2 scenes: no gap (Spule, Kondensator and fields were known from earlier blocks; Schwingkreis is said in the scene).
+- D21/22 11-2 explain, 04-2 rearranging, exam (20/20) and trainer: no gap.
+- D22 B03-1 scene 14 (small): "Spektrallinien" (light of Sirius, "Verschiebung der Spektrallinien") is used without saying what a Spektrallinie is; I find nothing about it in my notes. Whether a later block explains it: not known yet. The question could be solved without it.
+- D22 B03-1 scene 14 (small): the light formula f_B = f_S√((c+v)/(c−v)) is only given ("aus der Relativitätstheorie"), not derived; enough for calculating. All other scenes and the three reviews (except the Wrack question): no gap.
+- D22 03-1 mistake exercise and block exam: no gap, all from the story.
+- D22 review 11:18 and 03-1 trainer: no gap.
+- D22 review 11:30: no gap.
+- D22 B05-1 scene 6 (small): the formula A = √(a₁² + a₂² + 2a₁a₂cos(Δφ)) is only given, no reason (Zeiger or Kosinussatz are not mentioned); also A = 2a·cos(Δφ/2) in scene 7. Enough for calculating. Rest of the 05-1 story and review 11:48: no gap.
+- D22 05-1 guess exercise and block exam (19 of 19): no gap that hurt. Q13 (Antischall in Kopfhörern) stands only as a remark after the guess tasks as far as my notes go; easy anyway.
+- D22 B05-2 scene 1 practice 2 (small, b): "einen Punkt, der kein Knoten ist" uses Knoten, defined only in scene 2. Could be solved without it.
+- D22 B05-2 scenes 1-10 otherwise and explain 04-1: no gap.
+- D23 B05-2 scenes 11-12, last questions, review 09:17, proof exercise and block exam: no gap (except the Wrack question, known, see issues).
+- D23 B05-2 trainer, reviews 10:23, 10:43, 11:09: no gap.
+- D23 B05-3 scene 11 (small, a so far): "du siehst die Komplementärfarbe" is used in the text, the feedback and Remember, but never explained (which colour belongs to which, e.g. what you see when blue is extinguished); no notes on it from earlier blocks. Did not hurt, no question asked for a colour.
+- D23 B05-3 scene 11 (small): how much longer the way of Strahl 2 is and how thick the layer must be is not told; only words, no calculation. Nothing asked for it in the story. Rest of the story: no gap.
+- D23 09-2 "same on both sides", B05-3 proof exercise and block exam, reviews 11:51 and 12:21: no gap.
+- D23 explain 05-1, B05-3 trainer, B06-1 scenes 1-6, reviews 12:35 and 13:09: no gap.
+- D23 B06-1 scene 16 practice (tiny, b): the question says "Grenzwinkel der Totalreflexion", but Totalreflexion was not mentioned up to scene 16. Did not hurt, the formula for the Grenzwinkel was there. Rest of scenes 9-16, review 13:50: no gap.
+- D24 B06-1 scenes 17-18, last questions: no gap.
+- D24 B06-1 mistake exercise, block exam, trainer, 21-2 guess exercise, review 09:23: no gap.
+- D24 B06-2 scene 9 (tiny, a): the Babinetsches Prinzip is only stated, no reason given why a hair gives the same picture as a slit. Did not hurt. Rest of the story and reviews 10:25, 10:41, 11:11: no gap.
+- D24 explain 05-2, B06-2 guess exercise, block exam, trainer, review 12:13: no gap.
+- D24 B02-1 scenes 9-10 (medium, a in this subject so far / c Mathematik): complex numbers are used without explanation: "zwei konjugiert komplexe Lösungen", "λ = ±iω₀, rein imaginär". i was never introduced; "Lösungsformel" (quadratic) is also assumed. The question could be answered from the sentence before (negative under the root), but the meaning stays dark: why does a complex λ mean swinging?
+- D24 B02-1 rest of the story, 33-1 mistake exercise, reviews 12:26, 12:39, 13:00: no gap. Tiny (a): Remember gives E = ½mω₀²x̂², not said in the scenes, but follows from k = mω₀².
+- D25 B02-1 curve exercise, block exam, reviews 09:09 and 09:41, 23-1 exercise: no gap.
+- D25 B02-2 scene 4 (small, b): "fällt im Nenner (ω₀² − ω²)² weg" although no Nenner has been shown yet; the whole amplitude formula comes only in scene 5 (never derived there). Did not hurt, the short formula is given.
+- D25 B02-2 scenes 5, 6, 11, 12 (small, a in this subject so far): A(ω), ω_R, tan φ and the t-growing solution are only given, not derived; a learner can calculate but not say why. No question needed it. Rest of the story, 02-1 trainer, reviews 10:00-11:10: no gap.
+- D25 06-1 explain, B02-2 block exam and trainer, reviews 12:11 and 12:26: no gap.

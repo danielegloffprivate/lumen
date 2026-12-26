@@ -55,3 +55,13 @@
 - D13, 03-1 exam Q1, Q8, Q11: the word "amorph" (wrong options) was not explained in this story nor in my notes. (not taught up to now, later unknown) Only wrong options. small.
 - D13, 03-1 exam Q9, Q13: "Molekülgitter" as an option; this lattice type is not explained in 03-1 (only Ionen-, Metall-, Atomgitter). (not taught up to now, later unknown) Answer still clear. small.
 - D13, 03-1 scene 4 practice 2 (three samples A, B, C): options about "Diamant", which the story introduces only in scene 6. (taught later in the same block (b); 07-2 said it conducts badly) small.
+- D13, 03-2 story: no gap in the questions; everything asked was taught before or in the same scene. Molekülgitter (open since the 03-1 exam) is now taught here, one block later (b).
+- D13, 03-2 exam: no gap; all 14 questions were taught in the story.
+- D13, 32-1 scene 4 practice 2: option "3-Methylbutan" next to "2-Methylbutan": the rule "take the smaller number" (count from the nearer end) is not in the scene, only in the explanation after the answer. Solvable from "am zweiten C-Atom". (b) small. Otherwise no gap in the 32-1 story.
+- D13, 32-1 exercise (balance), exam and trainer: no gap; everything was taught in the story.
+- D14, 32-2 scene 7 question: right option "Elektrophile aromatische Substitution", wrong ones "Elektrophile Addition", "Radikalische Polymerisation". "elektrophil" and "Polymerisation" are not explained in the scene or before in this block; the "Remember" list uses "elektrophil" too, unexplained. (not taught up to now, later unknown) Solvable from the word "Substitution" in the scene. medium-small.
+- D13/D14, 32-2 rest of the story: no gap.
+- D14, 32-1 "Explain it in your own words" (09:39): "Explain Homologe Reihe": the term is not in the notes of the 32-1 story (either never named in the scenes or missed in the notes). Possibly (a); guessed from the name, "Partly there". Medium-small.
+- D14, 33-1 scene 6 and practice 2 ("Propansäure und Ethansäuremethylester ... Was sind sie zueinander?"): Carbonsäure and Ester are only named, no group shown; a learner cannot see from the names that the groups differ except by copying the example in the scene. Not in my notes from earlier blocks (not taught up to now, later unknown). small/medium.
+- D14, 33-1 scene 3: wrong options "Tautomerie", "Funktionsisomerie" and scene 1 "Konformere" are unknown words there (first two explained in scenes 6 and 8, "Konformere" not in this story). (b), small, the right one follows from "Kohlenstoffgerüst".
+- D14, 33-1 scene 9: "Bei Alanin gibt es Bild und Spiegelbild" without picture or explanation of Alanin. small.

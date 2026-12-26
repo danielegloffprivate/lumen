@@ -728,3 +728,420 @@
 - (5x−4−x²)/(4x³−1): n=2, a_n=−1, m=3, b_m=4. (4x²−7x⁵+1)/…: n=5, a_n=−7.
 ### B01-1 repeat (day 18)
 - 4(x+3)=x+3: Klammer ausmultiplizieren, x wegnehmen, Zahl ohne x nach rechts, durch die Zahl vor x teilen → x=−3. Jede Zeile ist eine Äquivalenzumformung: auf beiden Seiten passiert dasselbe. 3x heisst 3 mal x: teilen, nicht subtrahieren.
+
+## B30-1 Asymptoten definieren und bestimmen (day 19, story complete 18/18, exam still open)
+- Asymptote: Linie, der sich der Graph beliebig nahe annähert (Abstand wird beliebig klein). n = Zählergrad, m = Nennergrad (Grad = höchste Hochzahl von x). Vier Arten: senkrecht, waagrecht, schief, Näherungskurve.
+- Gradvergleich:
+  - n < m: y = 0 (x-Achse). 4x/(x²+3) → y=0; (5x²+1)/(x³+2) → y=0.
+  - n = m: y = a_n/b_m, Quotient der Leitkoeffizienten (Zahl vor der HÖCHSTEN Potenz, nicht die erste im Term). (6x²+7x)/(3x²+10x+5) → 2; (5x²−1)/(2x²+x) → 5/2; (9x²+1)/(6x²−5) → 1,5; (8x−3x²)/(x²+4) → −3.
+  - n = m+1: schiefe Asymptote y = mx+t, Polynomdivision. (x³+1)/(x²−4) hat eine; (x³+1)/(x−4) nicht (Unterschied 2).
+  - n > m+1: Näherungskurve, auch Polynomdivision; ihr Grad ist n−m (7 und 3 → Grad 4).
+  - Ein Polynom ohne Nenner (x³+4x) wird beliebig gross, hat keine waagrechte Asymptote.
+- Grenzwert zeigen: 1) oben und unten höchste Potenz ausklammern, JEDEN Summanden teilen (9x : x² = 9/x; 2x³−4x = x³(2−4/x²)). 2) kürzen. 3) Brüche mit x im Nenner → 0. (4x²+6x)/(8x²+3) → 4/8 = 1/2; (7x²−2x)/(2x²+9) → 3,5.
+- Senkrechte Asymptote x=c: erst faktorisieren und VOLLSTÄNDIG kürzen, dann Nullstellen des Nenners suchen. Weggekürzte Stelle = hebbare Definitionslücke (Loch), keine Asymptote. Zähler prüfen, wo der Nenner null ist: ist er auch null, kann sich etwas wegkürzen; ist er nicht null, bleibt die senkrechte Asymptote.
+  - Drei Glieder zerlegen: x²+7x+10: zwei Zahlen mit Produkt 10, Summe 7 → (x+2)(x+5). x²+9x+14=(x+2)(x+7).
+  - (x²+x−2)/(x²−3x+2)=(x+2)/(x−2): Loch bei 1, Asymptote x=2. (x²−4)/(x²−5x+6): Loch 2, x=3. (x²−3x−10)/(x²−25)=(x+2)/(x+5): Loch 5, x=−5. (x+3)/(x²+8x+15): Loch −3, Polstelle −5.
+  - Zwei: (3x²+1)/(x²−16): x=±4 (Zähler dort 49), dazu y=3. (x+1)/(x²−49): x=±7.
+- ALLE Asymptoten = immer beides: Nenner prüfen UND Grade vergleichen. (x+6)/(x−2): x=2, y=1. (4x²+3)/(2x²−10x): Nenner 2x(x−5): x=0, x=5, y=2 (die 0 nicht vergessen).
+- x=c ist keine Funktionsgleichung (zu einem x unendlich viele y); y=7 ist eine Funktion.
+- Hyperbel a/(x−u)+v: 1/x gestreckt mit a, um u nach rechts, um v nach oben. Asymptoten x=u, y=v. 4/(x+3)−5: x=−3, y=−5. 2/(x−4)+1: x=4, y=1.
+  - Formel aus der Karte: u, v von den Linien ablesen, a mit einem Punkt. x=1, y=2, (2|5): a/(2−1)+2=5 → a=3. x=−2, y=3, (0|−1): −1=a/2+3 → a=−8.
+  - a>0: Äste rechts oben und links unten vom Kreuz; a<0: links oben und rechts unten. u und v verschieben nur das Kreuz.
+- Schiefe Asymptote = nur der Polynomteil, der Restbruch geht gegen 0. (x²+x−2)/(x+1)=x−2/(x+1) → y=x. (2x²+3x−1)/(x−1)=2x+5+4/(x−1) → y=2x+5. 3x+2−8/(x−1) → y=3x+2. Abstand zur Geraden = Restbruch.
+- Polynomdivision wie schriftliches Teilen, (4x²−3x+5):(x+2): 4x²:x=4x; 4x·(x+2)=4x²+8x; abziehen: −11x+5. −11x:x=−11; −11(x+2)=−11x−22; abziehen: 5−(−22)=27 Rest. Ergebnis 4x−11+27/(x+2), Asymptote y=4x−11. Nie nach dem ersten Schritt aufhören. Vorsicht Vorzeichen beim Abziehen: (5x²+x−3):(x−1): 5x, es bleibt 6x−3.
+  - (3x²+7x−2)/(x+1): y=3x+4, Rest −6. (2x²−5x+1):(x−3)=2x+1, Rest 4.
+- Näherungskurve: (x⁴−1)/x = x³−1/x → y=x³. (2x⁴+x)/(x²+1)=2x²−2+(x+2)/(x²+1) → y=2x²−2. (x³−2x+6)/x → y=x²−2 (jeden Summanden durch x teilen).
+- e-Funktion: e^x → 0 für x→−∞. a·e^(b(x−c))+d hat waagrechte Asymptote y=d; a, b, c ändern nichts. 3e^x−2: y=−2. −4e^(3(x+2))+7: y=7. 5−2e^(x+1): y=5. a·e^x+d mit y=−4 durch (0|3): d=−4, e⁰=1, a−4=3, a=7.
+### Reviews day 19 (09:12, 09:37, 09:53, 10:14), 20/20
+- √(x+9)=x−3: Kandidaten 0 und 7, Probe: nur 7. √(x+1)=x−5: x=3 falsch, rechts −2, Wurzel nie negativ.
+- sin(bx) mit Periode 4π: b=2π/(4π)=0,5. x²−4x um 1 nach links: x²−2x−3. cos(11π)=−1; sin(25π/6)=0,5. sin hat in [−2π; 2π] 5 Nullstellen.
+- x³+x²−8x−12=0: 3 ist Lösung. (x³+2x²−5x−6):(x−2)=x²+4x+3. 2^x: von Stunde 4 bis 7 mal 2³=8. 4^(−3)=1/64.
+### B30-1 exercise, exam (day 19), explain B30-2, proof repeat B57-1
+- Hyperbel a/(x−u)+v aus dem Bild: zuerst Asymptoten u und v ablesen, dann a mit einem Punkt. x=2, y=−1, (1|−5) → 4/(x−2)−1. u=−1, v=−2, (0|2) → a=4. u=2, v=1, (0|2,5) → a=−3. Warum: bei x=u wird der Nenner null, für grosse x verschwindet der Bruch, übrig bleibt y=v.
+- Exam: (−3x²−14x−14)/(x+3) → y=−3x−5. (x²+5x+6)/(x²−2x−8): Loch −2, x=4. (3x²−x−7)/(x−2) → y=3x+5. (x+8)/(x+3): x=−3, y=1. (4x−1)/(3x−3): y=4/3. −e^(2(x+1))−3: y=−3. (2x²−8)/(x²−9): x=±3, y=2.
+- Beweis 1+tan²α=1/cos²α: sin²α+cos²α=1, alles (auch rechts!) durch cos²α teilen, zweiten Bruch kürzen, ersten als (sin α/cos α)² schreiben = tan²α. Nicht aus jedem Summanden einzeln die Wurzel ziehen.
+- Beweis sin²α+cos²α=1: a²+b²=c², durch c² teilen, als (a/c)²+(b/c)²=1 schreiben. sin α=15/17, 1. Quadrant: cos²=64/289, cos=8/17, tan=15/8.
+### Review day 19 (11:01), 5/5
+- 6/x−4=1 mal x: 6−4x=x (jeder Summand). x−12/x=4: x²−4x−12=0, x=−2; 6. Hauptnenner von 4x und 6: 12x.
+### Reviews day 19 (11:38, 11:49, 12:11), trainer B57-2 and B30-1, B01-2 repeat, explain B29-1
+- 1/x+1/3=5/6 mal 6x: 6+2x=5x, x=2. x+15/x=8: 3; 5. x+9/x=6: nur 3 (Diskriminante 0). (3x³−7x²+4x−4):(x−2)=3x²−x+2. 2x³−x²−5x−2=0: 2; −1; −1/2. 2x³=18x: 0; 3; −3 (nie durch x teilen, sonst fehlt 0). (x³−4x+a):(x−3) ohne Rest: x=3 einsetzen, a=−15.
+- 5^(−x)=(1/5)^x fällt, geht durch (0|1). log₇(x)=2 → 7²=49. a^x ist nie negativ, auch bei negativem x. a^x (a>1) nähert sich für x→−∞ der x-Achse.
+- sin α=1/6 spitz: cos(180°−α)=−√35/6≈−0,986. tan(90°−α)=Kehrwert von tan α (4/9 → 9/4).
+- Bestimmt divergent: f(x) wächst über jede Schranke (Grenzwert +∞) bzw. fällt unter jede Schranke (−∞).
+- Polstelle: Stelle, wo der Nenner null ist, f dort nicht definiert ist und gegen ±∞ strebt.
+- (−x²+1)/(x²−25): x=±5, y=−1. (x²+2x−10)/(x+4): y=x−2. (−9x−6)/(x²+4): y=0.
+- Gleichungssystem mit 2 Unbekannten = Vektorgleichung: die Lösung sagt, wie oft man jeden Spaltenpfeil braucht.
+
+## B32-2 Von der Sekante zur Tangente: mittlere und momentane Änderungsrate (day 19, story complete, exam open)
+- Steigung durch zwei Punkte: m=(y₂−y₁)/(x₂−x₁), bei negativen Zahlen Klammern. (−3|8),(2|−7): −15/5=−3 (fällt). (−1|6),(5|−3): −1,5. Punkt (1|2), m=3: bei x=5 y=2+4·3=14.
+- Sekante: Gerade durch zwei Punkte des Graphen. Differenzenquotient (f(x)−f(x₀))/(x−x₀) = Sekantensteigung = mittlere Änderungsrate im Intervall (Höhengewinn durch waagrechte Strecke).
+- Rezept: beide Funktionswerte ausrechnen, abziehen, durch die Länge des Intervalls teilen (Anfangswert nie vergessen!). 2x³ auf [1;3]: (54−2)/2=26. −x²+10 auf [0;3]: −3 (Sekante fällt, Werte nehmen im Schnitt ab). x²+3x auf [1;4]: 8. x²+1 auf [0;4]: 4. x³−4x auf [−1;3]: (15−3)/4=3. Höhe 500 m bei km 2, 900 m bei km 6: 400/4=100 m pro km (nicht durch 6).
+- Rückwärts: Rate auf [1;5] ist −2, f(1)=10: f(5)=10−8=2.
+- Nur Anfang und Ende zählen, nicht der Verlauf: x² von −3 bis 3 gibt 0. Rate 0 heisst: beide Enden gleich hoch, Sekante waagrecht; nicht konstant, nicht f=0.
+- Rückt der zweite Punkt an P, dreht sich die Sekante und wird zur Tangente: Gerade, die sich anschmiegt und den Graphen dort in nur einem Punkt berührt (Sekante schneidet in zwei). x² bei 1: x=3: 4; 2: 3; 1,5: 2,5; 1,1: 2,1; 1,01: 2,01; von links 0,9: 1,9; 0,99: 1,99 → 2.
+- x→1 «x strebt gegen 1»: beliebig nahe, nie erreicht. Zielwert = Grenzwert (lim). Er ist nicht der Funktionswert: f(1)=1 ist die Höhe, nicht die Steigung. x³ bei 1: 3,31; 3,0301; 2,9701 → 3.
+- x=x₀ direkt einsetzen gibt 0/0, nicht definiert. Darum faktorisieren, kürzen (erlaubt, weil x≠x₀), dann streben lassen: (x²−1)/(x−1)=x+1 → 2. (x²−16)/(x+4) bei −4: −8. (x²−25)/(x−5): 10. Zuerst Zahl ausklammern: (3x²−12)/(x−2)=3(x+2) → 12; (4x²−36)/(x−3)=4(x+3) → 24. 
+- Mittel und Moment sind verschieden: 3x² auf [2;6] im Mittel 24, bei 2 nur 12. 2x² auf [1;5]: 12, bei 1: 4.
+- h-Methode: zweiter Punkt bei x₀+h, (f(x₀+h)−f(x₀))/h, h→0. Binom mit doppeltem Produkt: (2+h)²=4+4h+h². Ausrechnen, durch h kürzen, erst dann h→0 (vorher 0/0). 3x² bei 2: 12+3h → 12. ((4+h)²−16)/h=8+h. x²+5x bei 1: 7+h → 7. x²−2x bei 5: 8+h.
+- Für jede Stelle: ((x+h)²−x²)/h=2x+h, also f'(x)=2x. Faktor bleibt, aus 5x wird 5, Zahl allein fällt weg: 0,5x²+3x−4 → x+3; −3x²+7x−2 → −6x+7. x² hat Steigung 10 bei x=5.
+- Graph von f': −x²+4x → −2x+4, links vom Scheitel positiv, am Scheitel 0, rechts negativ (Gerade). Scheitel bei f'=0: −2x+6=0 → x=3.
+- Mittlere Rate: Intervall, Sekante. Momentane Rate: eine Stelle, Tangente. f'(x₀)=lim_{x→x₀} (f(x)−f(x₀))/(x−x₀), «f Strich von x₀». Kette: Differenzenquotient = Steigung der Sekante, erst sein Grenzwert = Steigung der Tangente. f(3) Höhe, f'(3) Steilheit. «Nach 2 h steigt T mit 3 Grad pro Stunde»: T'(2)=3.
+- Weg s(t): Durchschnittsgeschwindigkeit = mittlere Rate (Weg durch Zeit), Momentangeschwindigkeit (Tacho) = Tangentensteigung v(t)=s'(t). s=k·t² → v=2kt. 0,5t²: in 6 s Schnitt 18/6=3 m/s, Tacho bei 6: 6 m/s (6+0,5h). 3t² nach 5 s: 30 m/s, Schnitt 15. 2t² zwischen 2 und 5: 14 m/s; 20 m/s bei t=5. 4t² nach 3 s: 24.
+- Gerade y=mx+b, b = Höhe auf der y-Achse, mit Punkt: Sekante (1|1),(3|9): m=4, 1=4+b, b=−3, y=4x−3. m=3 durch (2|1): b=−5.
+- Tangente in einem Schritt: t(x)=f(x₀)+f'(x₀)(x−x₀). x² bei 1: y=2x−1. f(2)=5, f'(2)=3: 5+3(x−2). x² bei 4: 16+8(x−4)=8x−16.
+- Wurzel: x−x₀=(√x−√x₀)(√x+√x₀), Differenzenquotient =1/(√x+√x₀) → f'(x₀)=1/(2√x₀). Bei 25: 1/10.
+- Wurzeln schätzen: Tangente bei der nächsten Quadratzahl. √38≈6+2/12≈6,17 (Rechner 6,164). √66≈8+2/16=8,125. √83≈9+2/18≈9,11.
+### B32-2 exercise (h-Methode ordnen), exam (day 19), reviews 13:35
+- h-Methode in fünf Zeilen: 1) Funktion einsetzen: ((5+h)²−(5+h)−20)/h (20 = f(5)). 2) Klammern ausmultiplizieren (25+10h+h²−5−h−20)/h. 3) Zusammenfassen, Zahlen ohne h fallen weg: (9h+h²)/h. 4) h ausklammern und kürzen: 9+h. 5) h gegen 0: f'(5)=9 für x²−x. Ebenso x²+3x bei 4: 11+h → 11; x²+x bei 3: 7+h → 7.
+- Fallen: gemischtes Glied (10h, 8h) vergessen; Funktionswert f(4)=28 ist nicht die Steigung; am Schluss für h 0 einsetzen, nicht 1.
+- Exam-Beispiele: Steigung durch (3|2),(6|−7): −3. 5x² auf [2;4]: 30, bei 2: 20. −x²+4 auf [0;2]: −2, Sekante fällt. x² auf [−2;2]: 0, also f(−2)=f(2), Sekante waagrecht (nicht: f konstant). x³ von 1 bis 2: 7. s=0,2t² in den ersten 10 s: 2 m/s.
+- Reviews: g(x)=−f(−x): Punkt (6|−3) → (−6|3); 4x³−3x²+4 → 4x³+3x²−4. |−3x+6|: Nullstelle 2, g(5)=9.
+- Waagrechte Asymptote (block says): Gerade y=c, wenn f(x) für x→±∞ gegen die Zahl c strebt. Verhalten im Unendlichen: die Grenzwerte von f für x→+∞ und x→−∞.
+### B32-2 trainer, B16-1 trainer, review (day 20, 09:01–09:17) – B32-2 complete
+- −2x² auf [−2;0]: mittlere Rate 4. f'(−4)=16 für −2x². Gerade durch (−4|−5),(1|5): 2x+3. Durch (−5|−4),(2|−4): m=0.
+- Bestimmt divergent: f(x) wächst über jede Schranke (Grenzwert +∞) bzw. fällt unter jede Schranke (−∞).
+- Wurzelgraph ab (2|1) nach links durch (−7|7), y=a√(−(x−2))+1: 6=3a, a=2.
+## B32-1 Ableitbar in einem Punkt und auf einem Intervall (day 20, story complete, 23 scenes)
+- Definition: f ist bei x₀ ableitbar (= differenzierbar), wenn lim_{x→x₀} (f(x)−f(x₀))/(x−x₀) existiert und eine reelle, also ENDLICHE Zahl ist. Dieser Grenzwert heisst Differenzialquotient = Ableitung f'(x₀) = Steigung der Tangente. x=x₀ direkt einsetzen geht nicht (Nenner 0). Grenzwert unendlich → nicht ableitbar.
+- h-Methode ist gleichwertig: x=x₀+h, lim_{h→0} (f(x₀+h)−f(x₀))/h.
+- Lupe: beim Zoomen wird der Graph zu einer geraden Linie, die nicht senkrecht steht → ableitbar; bleibt ein Knick → nicht.
+- Sekante x² durch (2|4),(4|16): 6. Differenzenquotient von x² bei 5 mit h=0,1: 10,1 (=2·5+h, noch Sekante; Ableitung 10).
+- Ableitungen: x² → 2x₀ (Quotient 2x₀+h; bei −3: −6+h; f'(−4)=−8). Faktor bleibt stehen: 3x² → 6x (Quotient 6x+3h), 4x² bei 3: 24 (36 ist die Höhe). 2x² bei 1: Quotient 4+2h. Gerade mx+b → überall m (b fällt weg): −2x+9 → −2.
+- Mehrere Glieder: jedes einzeln ableiten. x²−6x bei 2: Quotient −2+h → −2. x²+4x bei 1: 6. x²−8x bei 3: −2.
+- 1/x (x≠0): 1/(x₀+h)−1/x₀ = −h/(x₀(x₀+h)), durch h: −1/(x₀(x₀+h)) → g'(x₀)=−1/x₀². g'(2)=−1/4, g'(−3)=−1/9. Überall im Definitionsbereich ableitbar. Steigung −1/25 bei x=5 UND x=−5. 5/x → −5/x² (Minus aus dem Zähler 5x−5(x+h)=−5h). 12/x bei 2: −3.
+- x³: (x+h)³=x³+3x²h+3xh²+h³; Quotient 3x²+3xh+h² → 3x². f'(2)=12, f'(−5)=75. Bei 1: 3+3h+h².
+- Einseitige Ableitungen: ableitbar genau dann, wenn linksseitige und rechtsseitige Ableitung existieren und gleich sind (beide 5 → f'=5, nicht addieren, kein Durchschnitt; 4 und 6 → gibt es nicht).
+- |x| bei 0: Quotient rechts x/x=1, links −x/x=−1 → nicht ableitbar, aber stetig (Grenzwert 0=|0|).
+- 2x für x≥0, −5x für x<0: links −5, rechts 2 → nicht ableitbar bei 0.
+- a|x−u|: Knick wo der Betrag null wird, Steigungen −a links, a rechts (a>0). 3|x−2|: −3 und 3 bei 2; 4|x+3|: Knick bei −3.
+- |x²−9|: Betrag klappt den Teil unter der x-Achse hoch. Zwischen −3 und 3: −x²+9, Steigung −2x; aussen 2x. Bei 3: −6 und 6, Knick; ebenso bei −3. |x²−4|: Knicke bei −2 und 2. |x²−16| auf [−5;5]: 2 Stellen.
+- Ableitbar ⇒ stetig. Nicht stetig ⇒ nicht ableitbar. Umkehrung falsch (|x|). sgn(x): −1 links, 1 rechts von 0, Sprung bei 0: weder stetig noch ableitbar. «f'(2)=7» → sicher stetig bei 2; 7 ist nicht die Höhe, sagt nichts über andere Stellen.
+- Nahtstelle bei Stücken: 1) Höhe: Stelle in beide Stücke einsetzen, gleich = stetig; verschieden = Sprung, weder noch. 2) Steigung beider Stücke, gleich = ableitbar, sonst Knick.
+  x+2 | x²−x+3 | −x+7: bei 1 Höhen 3,3 Steigungen 1,1 → ableitbar; bei 2 Höhen 5,5 Steigungen 3,−1 → nur stetig. x² bis 2, dann 4x−4: ableitbar.
+  Parameter: 3x+1 bis 2, dann x²+c: 7=4+c, c=3 (stetig). x² bis 3, dann mx−9: m=6 (Höhen 9 und 9 prüfen).
+- Graph von f': jede Gerade gibt ein waagrechtes Stück auf der Höhe ihrer Steigung; am Knick springt f' und hat dort keinen Wert.
+- √x bei 0 (nur von rechts): Quotient √x/x=1/√x; x=0,01 → 10; 0,0004 → 50; wächst über alle Grenzen → nicht ableitbar.
+- ³√x (auch für negative x, ³√(−8)=−2) bei 0: kein Sprung, kein Knick, aber senkrechte Tangente: Quotient 0,1/0,001=100 → ∞. Nicht ableitbar. Von −0,008: 25 (auch positiv).
+- Verhinderer: Sprung, Knick, senkrechte Tangente.
+- Auf einem Intervall ableitbar = an JEDER Stelle des Intervalls ableitbar; eine Ausnahme genügt zum Nein. x³ auf [−5;5] ja (f'(x)=3x² ist die Ableitungsfunktion), |x| nein. |x−4| ist auf [5;9] ableitbar, auf [0;8] und [3;5] nicht.
+- x²·sin(1/x) mit f(0)=0: Quotient bei 0 ist x·sin(1/x) → 0, weil Sinus zwischen −1 und 1 bleibt und x gegen 0 geht. Also f'(0)=0. Aber f'(x) schwankt nahe 0 zwischen etwa −1 und 1, kein Grenzwert: f' bei 0 nicht stetig.
+- Stetig differenzierbar = f ableitbar UND f' stetig. Der Zittergraph ist überall ableitbar, aber nicht stetig differenzierbar.
+- Reviews day 20: f→6, g→−2: f·g−g → −10. Punkt an der x-Achse gespiegelt bleibt, wenn y=0. Loch bei x=2 sagt noch nichts über den Grenzwert.
+### B32-1 exercise (h-Methode ordnen), exam (day 20)
+- Reihenfolge h-Methode: einsetzen → Klammer ausmultiplizieren (bzw. gemeinsamer Nenner) → x², x³ fällt weg / Zähler zusammenfassen → h ausklammern → h kürzen → erst dann h gegen 0.
+- 6/x: (1/h)(6/(x+h)−6/x) = (1/h)·(6x−6(x+h))/(x(x+h)) = (1/h)·(−6h)/(x(x+h)) = −6/(x(x+h)) → −6/x². Das Minus passt zum Graphen: er fällt auf beiden Seiten von 0.
+- Typische Fehler: h=0 setzen, bevor gekürzt ist (0/0); 2xh bei (x+h)² vergessen; gemischte Glieder bei (x+h)³ vergessen; Brüche im Nenner subtrahieren; Minus vor der Klammer dreht das Vorzeichen von h; 3xh enthält h und geht ganz gegen null.
+### Exercise B67-3, reviews day 20 (11:03–11:34)
+- Rechter Winkel bei B: beide Vektoren müssen bei B beginnen, BA→·BC→=0. A(−1|−1), B(3|−4), C auf y=−8: C(0|−8).
+- Skalarprodukt positiv: spitzer Winkel, null: rechter, negativ: stumpfer.
+- Senkrechter Vektor in der Ebene: Komponenten tauschen und ein Vorzeichen drehen, (2;1) → (−1;2).
+- Asymptoten: senkrecht x=c an einer Polstelle (keine Funktionsgleichung); waagrecht y=c, bei gebrochenrationalen Funktionen wenn Zählergrad höchstens = Nennergrad.
+- g(x)=−2f(x), f(5)=−4 → g(5)=8 (umgeklappt und doppelt so weit von der x-Achse). ax+2 | x+8 bei 3 stetig: 3a+2=11, a=3. Kleinster Wert von cos: −1.
+### B32-1 trainer (day 20) – block complete
+- Sekantensteigung x² zwischen −2 und 0: −2. h-Methode: (−2x²)' bei 1: −4; (1/x)' bei 4: −1/16.
+### Reviews day 20 (12:03–12:55), 20/20
+- 3x für x<2, x+4 für x>2: beide Seiten 6 → Grenzwert 6; verschiedene Formeln stören nicht. −4/x² bei 0: beide Seiten −∞. 1/(x−2) bei 2: links −∞, rechts +∞.
+- |f| der Geraden −3x+12: Spitze des V bei der Nullstelle x=4. |x²+2| = x²+2 (liegt schon über der x-Achse).
+- Rad, Drehwinkel α von unten: h=r−r·cos α. r=20, 90° → 20 m; Runde 10 min, nach 3 min α=108°, h≈26,18 m.
+- (x²+x−12)/(x²−2x−3) für x→3: (x+4)/(x+1) → 7/4.
+- Stetig auf [a,b]: sicher grösster und kleinster Wert; Nullstelle nicht sicher, Knicke erlaubt. Bei Vorzeichenwechsel der Randwerte mindestens eine Nullstelle.
+- a·sin(bx+c)+d: tiefster Punkt d−a, höchster d+a (a positiv): 2sin(x)+5 → 3; 3sin(2x)−5 → −2; b ändert nur die Periode. sin α=20/29, α spitz → cos α=21/29.
+## B49-1 Das Integral als Fläche: Rechtecke, Unter- und Obersumme (day 20, scenes 1–6 of 17)
+- Idee: Fläche unter krummem Rand mit Rechtecken messen, bis die Kurve kaum noch auffällt (viele schmale besser als wenige breite).
+- Konstante Funktion: ∫_a^b c dx = (b−a)·c. ∫_1^5 3 dx=12; ∫_2^7 4 dx=20; ∫_{−2}^6 3 dx=8·3=24. Rückwärts: ∫_1^b 5 dx=30 → b−1=6, b=7.
+- ∫_a^b f(x) dx = bestimmtes Integral = orientierte Fläche zwischen Graph und x-Achse von a bis b. a, b: Grenzen (untere, obere). f(x): Integrand. dx: x ist die Integrationsvariable. ∫ ist ein langes S wie Summe. ∫_2^6 5t dt: Integrand 5t, Variable t.
+- Streifenbreite Δx=(b−a)/n. [2;5], n=6: 0,5. [−1;3], n=5: 0,8. Rückwärts n=(b−a)/Δx: [3;8], Breite 0,25: 20 Streifen.
+- Untersumme U_n: pro Streifen die KLEINSTE Höhe. Steigt f, liegt sie am linken Rand. Zwischen Treppe und Kurve bleibt etwas frei.
+- Methode: 1) Δx, 2) Ränder ab dem linken Rand a zählen (nicht ab 0), 3) in f einsetzen, 4) Höhen addieren, mal Δx.
+- x² auf [0;1]: U_4=1/4·14/16=14/64=0,21875; U_2=1/2·1/4=1/8. 3x+1 auf [2;4], U_4: Ränder 2; 2,5; 3; 3,5, Höhen 7; 8,5; 10; 11,5, Summe 37, U_4=18,5. x² auf [1;3]: U_4=0,5·(1+2,25+4+6,25)=6,75. 2x+1 auf [0;4]: U_4=1+3+5+7=16. x² auf [0;8]: U_4=2·56=112; auf [0;6]: U_3=2·20=40.
+- Obersumme (bisher nur in Lösungen genannt): mit den rechten Höhen, wenn f steigt: 2x+1 auf [0;4]: 24; x² auf [0;6], 3 Streifen: 112.
+### B49-1 scenes 7–17 (day 20) – story complete, exercise and exam still open
+- Obersumme O_n: pro Streifen die GRÖSSTE Höhe. Steigt f: rechter Rand. x² auf [0;1]: O_4=1/4·30/16=30/64, U_4=14/64, Lücke 1/4. Wahre Fläche liegt dazwischen: U < A < O. Obersumme etwas zu viel, Untersumme etwas zu wenig.
+- Verfeinern (schmalere Streifen): Obersumme wird nie grösser, Untersumme nie kleiner. U_4=18, O_4=30: O_8=33 unmöglich.
+- Fällt f, ist es umgekehrt: Untersumme rechter Rand, Obersumme linker Rand. 10−x auf [0;6], n=3: U_3=2·(8+6+4)=36, O_3=48.
+- x auf [0;1]: U_3=1/3, O_3=2/3. x² auf [0;1]: U_3=1/3·(0+1+4)/9=5/27, O_3=1/3·(1+4+9)/9=14/27. x² auf [0;6]: O_3=2·(4+16+36)=112.
+- Orientierter Flächeninhalt: Fläche unter der x-Achse zählt negativ. ∫_1^3 (−4)dx=−8; ∫_{−1}^4 (−3)dx=−15. Stückweise konstant: 5 auf [0;2], −2 auf [2;6]: 10−8=2.
+- Gerade über der Achse: Rechteck (Breite·kleinere Höhe) + Dreieck (1/2·Breite·Höhenunterschied). ∫_1^4 (x+2)dx=9+4,5=13,5; ∫_2^6 (x+1)dx=12+8=20. Dreieckshöhe ist nur der Unterschied (11−7=4, nicht 11).
+- Gerade schneidet die Achse: 1) Nullstelle, 2) zwei Dreiecke, 3) unten minus, oben plus. ∫_0^5 (2x−4)dx=−4+9=5; ∫_0^3 (2x−2)dx=−1+4=3; ∫_0^4 (3x−3)dx=−1,5+13,5=12.
+- Grobschätzung: m kleinster, M grösster Wert auf [a;b]: (b−a)·m ≤ ∫ ≤ (b−a)·M. x² auf [2;4]: zwischen 8 und 32; auf [0;2] obere Grenze 8; auf [3;5] untere Grenze 18. f zwischen 2 und 7 auf [1;4]: 6 bis 21, 24 unmöglich.
+- Dirichlet-Funktion: 1 bei rationalen, 0 bei irrationalen Zahlen (√2). In jedem Streifen liegen beide Sorten, U=0, O=1 auf [0;1], sie kommen sich nie näher → nicht integrierbar. Mit Werten 3 und 1 auf [0;2]: O=6, U=2, Lücke immer 4, auch bei 1000 Streifen.
+- F(x) = bis x angesammelte Fläche: F(b)−F(a)=∫_a^b f(x)dx, also F(b)=F(a)+Fläche. F(0)=1, Höhe 3 von 0 bis 2: F(2)=7. F(3)=10, Höhe 4 bis 5: F(5)=18.
+- Mittlere Höhe (bei jeder Geraden): (Höhe links + Höhe rechts)/2 · Breite, mit Vorzeichen. Von 3 auf −1, Breite 2: 2. Von 2 auf 8, Breite 3: 15. F(0)=4, f fällt von 5 auf 1 bis x=4: F(4)=4+12=16.
+- F'=f: Höhe von f = Steigung von F. F heisst Stammfunktion von f. f über der Achse: F steigt; darunter: F fällt. f schneidet die Achse: F hat Extrempunkt; von oben nach unten Hochpunkt (von unten nach oben also Tiefpunkt).
+- Formel: ∫_0^b x² dx = b³/3 (ein Drittel des Rechtecks b·b²). Allgemein ∫_0^b x^n dx = b^(n+1)/(n+1), untere Grenze 0. Faktor bleibt stehen. ∫_0^3 x² dx=9; ∫_0^6 x²/2 dx=1/2·6³/3=36; ∫_0^2 5x⁴ dx=5·2⁵/5=32.
+### Review day 20 (13:14–13:18), 4/4
+- sin(13π/6)=sin(π/6)=1/2 (2π weg). 0,28 und 0,96 können sin und cos sein (Quadrate geben 1). 90° → (0|1). sin δ=3/5, stumpf: cos=−4/5, tan=−3/4.
+### B49-1 exercise "guess the area", exam (day 20) – exam passed, trainer open
+- Fläche unter Parabel vom Scheitel aus = 1/3 des Rechtecks: x²/4 von 0 bis 3: 1/3·3·9/4=2,25. 2x² auf [0;5], n=5: U_5=2·(0+1+4+9+16)=60; auf [0;10], n=5: U_5=2·2·(0+4+16+36+64)=480 (Untersumme immer zu klein, mehr Streifen → näher).
+- x auf [0;1]: U_2=1/4, O_2=3/4, U_4=3/8, U_6=5/12. [−1;3], n=6: Δx=2/3. ∫_{−3}^3 6 dx=36. x² auf [1;3]: 2 ≤ ∫ ≤ 18. ∫_a^b c dx = c·(b−a), nicht c·(a+b).
+### Repeat B67-1, explain B26-2 (day 20)
+- Koordinaten bezüglich einer Basis = Vorfaktoren, nur ein solches Paar: (−8;0)=3·(−2;1)+1·(−2;−3). a→, b→ kollinear (b→=−2·a→): nur Ziele auf der Geraden erreichbar.
+- Knick: Spitze im Graphen wie bei |x|, macht nicht unstetig, aber nicht differenzierbar. Sprungstelle: Unstetigkeit, bei der beide einseitigen Grenzwerte existieren, aber verschieden sind.
+### B49-1 trainer, review (day 21) – block complete
+- x² auf [0;1]: U_2=1/8; O_6=1/6·(1+4+9+16+25+36)/36=91/216≈0,421. [0;5], n=6: Δx=5/6.
+- Skalarprodukt: (t;−4;3)·(2;5;6)=2t−20+18=0 → t=1. (3;−6)⊥(4;2). (3;−1;1)⊥(1;2;−1). Gegenvektor ist parallel, nicht senkrecht.
+
+## B49-2 Das Integral als Grenzwert von Summen (day 21, story complete, exercise and exam open)
+- Verfeinern: Obersumme sinkt oder bleibt gleich, Untersumme steigt oder bleibt gleich, U ≤ O. Der Unterschied wird kleiner. U_4=3,2, O_4=4,0: möglich ist U_8=3,4, O_8=3,8.
+- Gauss-Summe: 1+2+…+n = n(n+1)/2. 1+…+50=50·51/2=1275.
+- f(x)=x auf [0;1]: Streifen 1/n breit, Höhen 1/n, 2/n, …, n/n. O_n = 1/n²·n(n+1)/2 = (n+1)/(2n) = 1/2+1/(2n). U_n = 1/2−1/(2n). Lücke O_n−U_n = 1/n. O_10=11/20, O_25=0,52. Lücke 0,02 → n=50.
+- Bestimmtes Integral = gemeinsamer Grenzwert von U_n und O_n für n→∞. Haben beide denselben Grenzwert, heisst f integrierbar; ein Grenzwert allein genügt nicht. ∫_0^1 x dx=1/2. 2x: U_n=1−1/n, O_n=1+1/n → 1. U_n→2, O_n→3: nicht integrierbar (nicht die Mitte nehmen).
+- Quadratsumme: 1²+2²+…+n² = n(n+1)(2n+1)/6. Bis 20²: 20·21·41/6=2870.
+- x² auf [0;1]: Höhen (k/n)², 1/n³ ausklammern: O_n = 1/n³·n(n+1)(2n+1)/6 = (n+1)(2n+1)/(6n²). O_2=15/24=5/8, O_5=66/150=0,44, O_10=77/200.
+- Ausmultipliziert: (n+1)(2n+1)=2n²+3n+1, jedes Glied durch 6n²: O_n=1/3+1/(2n)+1/(6n²); U_n=1/3−1/(2n)+1/(6n²). Lücke 1/n, also U_n=O_n−1/n. O_20=0,35875 → U_20=0,30875. n→∞: ∫_0^1 x² dx=1/3. Mit endlich vielen Streifen ist O etwas zu gross, U etwas zu klein.
+- Grenzwert eines Bruchs: jedes Glied einzeln teilen, Terme mit n im Nenner → 0: (5n²−2n+3)/(2n²) → 5/2.
+- Breiteres Feld: Δx=(b−a)/n; [0;2]: 2/n; [0;5]: 5/n. x² auf [0;2]: Ränder 2/n, 4/n, …, 2; O_3=2/3·(4+16+36)/9=112/27, U_3 (linke Ränder)=2/3·20/9=40/27. O_n=8/n³·(1²+…+n²) → 8·1/3=8/3. x² auf [0;3]: O_3=1+4+9=14; O_n=27/n³·(1²+…+n²) → 27/3=9 (27 aus Breite 3/n und Höhen 9k²/n²).
+- Dirichlet (1 rational, 0 irrational) auf [a;b]: jede U=0, jede O=b−a, verschiedene Grenzwerte → nicht integrierbar. [2;7]: O=5, U=0.
+- Abkürzung: Stammfunktion F mit F'=f, dann ∫_a^b f(x)dx=F(b)−F(a) = [F(x)]_a^b, immer obere minus untere Grenze. Der Weg über Summen erklärt, was das Integral IST (Definition), F ist nur der schnellere Rechenweg. f=x: F=1/2·x²; ∫_2^6 x dx=18−2=16.
+- F finden: Exponent um 1 erhöhen, durch den neuen Exponenten teilen; Faktoren bleiben; Zahl 5 → 5x. 6x²+4x → 2x³+2x². ∫_1^2 (6x²+4x)dx=24−4=20. ∫_1^3 3x² dx=27−1=26. ∫_1^3 (3x²+2x)dx=36−2=34. ∫_1^2 (8x³−3)dx: F=2x⁴−3x, 26−(−1)=27 (minus negativ gibt plus).
+- ∫_0^b x^n dx=b^(n+1)/(n+1). ∫_0^2 x³/2 dx=1/2·16/4=2 (ein Viertel des Rechtecks 2·4=8).
+- Integral mit beweglicher Grenze: I(b)=∫_0^b (2x−8)dx=b²−8b: I(1)=−7, I(4)=−16, I(5)=−15, I(6)=−12. I fällt, solange f unter der Achse liegt (Fläche negativ), tiefster Wert bei der Nullstelle von f (4), danach steigt I. Bei 2x−6: Nullstelle 3, kleinster Wert I(3)=−9.
+- Ohne Formel: F(b)=F(a)+Fläche von a bis b; unter einer Geraden Fläche=mittlere Höhe·Breite. F(0)=2, f von −1 auf 5 bis x=3: Fläche 6, F(3)=8. F(2)=5, Höhe −2 bis 6: F(6)=−3. F(1)=4, f von −2 auf 6 bis x=5: F(5)=12.
+### Exercise B67-2, explain B32-2, reviews day 21 (09:11–10:20)
+- (−1;−7) in Basis (−3;−1),(−1;−3): x=−0,5, y=2,5 (Gleichungssystem; Koordinaten müssen nicht ganz sein). (3;2) und (−2;3): senkrecht, gleich lang √13, durch √13 → ONB. Zu (−1;3) senkrecht: (3;1), (12;4).
+- Feste Stelle x₀: bestimmter x-Wert, den man festhält («x null»); der Index 0 unterscheidet ihn vom beweglichen x. x→x₀: x kommt beliebig nahe, ist aber nie gleich x₀.
+- (x²+1)/5 ist nicht gebrochenrational (kein x unten), e^x/(x−5) auch nicht (e^x kein Polynom). Leitkoeffizient von 5x²+3−8x³: −8. 1+tan²α=1/cos²α. (1−cos α)(1+cos α)=sin²α. α im III. Quadranten, sin=−20/29: cos=−21/29. (t;2)⊥(t;−8): t=±4. Länge 1,5: a→·a→=2,25.
+- (Remember page B49-2) Definition: ∫_a^b f(x)dx = lim_{n→∞} U_n = lim_{n→∞} O_n, falls beide Grenzwerte gleich sind.
+### B49-2 exercise, exam (day 21) – exam passed 20/20, trainer (3 exercises in a row) still open
+- F aus den Flächen bauen: Startwert F(0), dann Streifen für Streifen die orientierte Fläche dazu (mittlere Höhe · Breite). f-Höhen 1, −3, 1, −2, −3 bei x=0…4, F(0)=2: Flächen −1; −1; −0,5; −2,5 → F=1; 0; −0,5; −3. f-Höhen −1, −3, 3, 2, 1, F(0)=1 → F=−1; −1; 1,5; 3.
+- F(b)−F(a)=∫_a^b f(x)dx. f über der Achse: F steigt; schneidet f die Achse: F hat Extrempunkt.
+- Hauptsatz (Name kam in der Lösung): I(b)=F(b)−F(0). ∫_0^b (−2x+2)dx=−b²+2b: I(1)=1, I(2)=0, I(3)=−3, I(4)=−8.
+- x² auf [0;1]: U_10=O_10−1/10=77/200−20/200=57/200. O_4=0,46875 > 1/3: noch zu gross. x² auf [0;2], n=2: O_2=5, U_2=1.
+- 1+…+31=496; 1²+…+13²=819; 1²+…+10²=385. x auf [0;1]: O_42=43/84, O_32−U_32=1/32. lim(1/3−1/(2n)+1/(6n²))=1/3.
+### Exercise B16-2, explain B32-1, proof B01-3, reviews day 21 (10:42–11:22), reviews 10/10
+- −|x+2|−1: Steigung 1 links, −1 rechts von −2; 2|x+1|+1: −2 links, 2 rechts von −1; am Knick stetig, nicht ableitbar.
+- Stetig differenzierbar: f differenzierbar und f' stetig.
+- Gauss: x+2y−2z=4, 3x+5y−4z=11, 4x+5y+z=16 → II−3·I: −y+2z=−1; III−4·I: −3y+9z=0; III'−3·II': 3z=3 → (0; 3; 1). Zuerst Treppe nach unten, dann von unten einsetzen. Fehler: beim Abziehen den z-Term oder die rechte Seite vergessen.
+- 30° ↔ (√3/2 | 1/2). tan160°=−tan20°. (x+1)/(x²+3x−18): Lücken −6; 3. (x−6)/(x+1): ℝ∖{−1}.
+### Review and trainer B49-2 (day 21, 11:45–11:55) – block B49-2 complete
+- (x²−36)/(x−6) = Gerade y=x+6 ohne Punkt (6|12). 3x/(x(x+6)): Loch bei 0 auf Höhe 3/6=0,5. (x²−9)/(x²+6x+9)=(x−3)/(x+3): bei −3 Polstelle mit Vorzeichenwechsel (ein Faktor bleibt unten). 0/0 beim Einsetzen = Zeichen: kürzen möglich.
+- sin300°=−sin60°=−√3/2≈−0,87. sin(180°−α)=sinα, cos(−α)=cosα. tan(90°−α)=1/tanα. lim (10x²−3)/(4x²+x)=10/4=2,5 (gleicher Grad: Leitkoeffizienten).
+- 1+…+24=300. x auf [0;1]: O_n=1/2+1/(2n), O_44=45/88.
+## B34-3 Die Grundableitungen: Potenzen, sin, cos, e^x und ln (day 21, story complete 19/19 scenes; exercise, exam, trainer open)
+- f'(x₀) = Steigung der Tangente an den Graphen von f bei x₀ (nicht Höhe, nicht y-Achsenschnitt). Tangente durch (4|1),(6|7): f'(4)=(7−1)/(6−4)=3. f(5)=2, f'(5)=−3: bei x=5 Höhe 2, Graph fällt.
+- Potenzregel: (x^n)' = n·x^(n−1): Exponent nach vorne, Exponent um 1 kleiner; gilt auch für negative und gebrochene Exponenten. Faktoren bleiben stehen, Summen Stück für Stück, Zahl allein fällt weg. 4x³+6x−9 → 12x²+6. x⁹−3x⁴ → 9x⁸−12x³. x^7 → 7x^6.
+- Steigung an einer Stelle: zuerst ableiten, dann einsetzen. x⁵ bei 2: 5·2⁴=80; bei −1: 5. 2x⁴−5x+1: f'(−1)=−8−5=−13.
+- Vor dem Ableiten umschreiben: 1/x^n = x^(−n); √x = x^(1/2); n-te Wurzel aus x = x^(1/n).
+  - (1/x)' = (x^(−1))' = −x^(−2) = −1/x². 1/x² → −2/x³. 1/x⁴ → −4/x⁵ (Exponent wird kleiner: −4 → −5, nicht −3). 1/x⁵ → −5/x⁶. 6/x² → −12/x³, f'(2)=−1,5.
+  - (√x)' = ½·x^(−1/2) = 1/(2√x), für x>0; bei x=0 keine Ableitung. f'(4)=1/4. 8√x → 4/√x. 12√x → 6/√x, f'(9)=2.
+  - 4. Wurzel x → ¼·x^(−3/4). 3. Wurzel x → ⅓·x^(−2/3) (1/3−1=−2/3).
+- h-Methode: Sekantensteigung (f(x+h)−f(x))/h aufschreiben, vereinfachen, h ausklammern und kürzen, erst dann h→0. Zu früh h=0 gibt 0/0.
+  - 3x²: (6xh+3h²)/h = 6x+3h → 6x. 4x²: 8x+4h. 5x²: 10x+5h → 10x.
+  - x³: (x+h)³=x³+3x²h+3xh²+h³; gekürzt 3x²+3xh+h² → 3x² (3xh und h² gehen mit h gegen 0). ((2+h)³−8)/h = 12+6h+h².
+  - 3/x: gemeinsamer Nenner: (3x−3(x+h))/(x(x+h)) = −3h/(x(x+h)); durch h: −3/(x(x+h)) → −3/x². 1/x bei 2: −1/(2(2+h)) → −1/4.
+  - √x: mit der Summe √(x+h)+√x erweitern, (a−b)(a+b)=a²−b²; oben bleibt h; 1/(√(x+h)+√x) → 1/(2√x). lim_{h→0}(√(9+h)−3)/h = 1/6.
+- Wurzeln schätzen mit der Tangente: t(x)=f(x₀)+f'(x₀)·(x−x₀); nahe bei x₀ fast auf der Kurve. x₀ = nahe Quadratzahl. √103: 10+(1/20)·3=10,15 (genau ≈10,149). √50: 7+(1/14)·1≈7,07. √146: 12+(1/24)·2≈12,08.
+- (sin x)' = cos x; (cos x)' = −sin x (Minus nur beim Ableiten des Kosinus). Sinuskurve: Steigung 1, 0, −1, 0. 2cos x−sin x → −2sin x−cos x. 5cos x+2x → −5sin x+2, bei π/2: −3. 3sin x−4x: f'(π)=−3−4=−7. Kosinuskurve bei π/2: Steigung −1 (0 ist die Höhe).
+- Werte: sin0=0, sin(π/2)=1, sinπ=0; cos0=1, cos(π/2)=0, cosπ=−1. Rechner auf Bogenmass (RAD).
+- (e^x)' = e^x (eigene Ableitung). Potenzregel passt nicht, weil x im Exponenten steht; sie braucht x als Basis. e^x+x² → e^x+2x.
+- (ln x)' = 1/x, nur für x>0 (ln x gibt es nur dort). f'(5)=1/5. Steigung 1/7: 1/x=1/7 → x=7. ln x wird nach rechts immer flacher. 3e^x+2ln x: f'(1)=3e+2≈10,15.
+- Zahl k im Exponenten vor der Variablen: (A·e^(kt))' = A·k·e^(kt), Exponent bleibt. 50e^(0,4t) → 20e^(0,4t). Bakterien B=200e^(0,3t): Zuwachs pro Stunde bei t=5: B'(5)=60e^(1,5)≈269. B=500e^(0,2t): B'(4)=100e^(0,8)≈223.
+- f'' = Ableitung von f' (nicht das Quadrat von f'); f''' = Ableitung von f''. sin x: f''=−sin x; e^x: f''=e^x, f''(0)=e⁰=1; ln x: f''=−1/x²; x⁴−3x²: f''=12x²−6; cos x: f''(0)=−1.
+- Weg s(t): s'(t) = momentane Geschwindigkeit, s''(t) = momentane Beschleunigung (Ableitung der Geschwindigkeit nach der Zeit). s=t² (m): s'=2t, s''=2; nach 3 s: 6 m/s, jede Sekunde 2 m/s dazu. Konstantes Tempo: s''=0. s=2t³: s'=6t², s''=12t, s''(3)=36 m/s².
+- Graphen f, f', f'' zuordnen. Regel 1: f waagrecht → f'=0; f steigt → f' über der x-Achse; f fällt → f' darunter. Hochpunkt: f'=0, wechselt von plus nach minus. Nullstellen von f sagen nichts über die Steigung.
+- Regel 2: f''>0 → f linksgekrümmt (Schale); f''<0 → rechtsgekrümmt (Hügel). Krümmungswechsel = Wendepunkt, dort f''=0 und f'' wechselt das Vorzeichen. x³−6x²: f''=6x−12, null bei 2; links rechts-, rechts linksgekrümmt. x³+9x²: 6x+18=0 → x=−3. f''=4−2x: linksgekrümmt links von 2.
+### B34-3 exercise, exam, trainer (day 21) – block B34-3 complete
+- −e^(−x)−2 → f'(x)=e^(−x) (Zahl −1 im Exponenten kommt als Faktor dazu, heisst dort "innere Ableitung"; Konstante ändert keine Steigung): bei −1, 0, 1, 2: 2,7; 1; 0,4; 0,1. 2ln x−2 → 2/x.
+- f=cos x: f'=−sin x beginnt bei 0, geht zuerst nach unten; die Welle rückt beim Ableiten um eine Viertelperiode nach links.
+- 1/x⁶ → −6/x⁷. x⁴ bei 3: 4·27=108. √x bei 49: 1/14, bei 9: 1/6. ln x Steigung 1/6 → x=6.
+### Trainer B98-1, explain B06-1 (day 21)
+- Mittelwert von fünf Zahlen 10, vier sind 17, 20, 1, 8 → 50−46=4.
+- Nullstelle eines Polynoms: Stelle x mit P(x)=0, also Lösung der Gleichung P(x)=0. Kubische Gleichung: x³ ist die höchste Potenz.
+## B34-1 Konstanten-, Faktor- und Summenregel (days 21–22, story complete 10/10; exam, exercise, trainer open)
+- Konstantenregel: y=C → y'=0. Graph einer konstanten Funktion = waagrechte Gerade, steigt nirgends. y=7 → 0; y=√5 → 0 (nur eine Zahl, kein x).
+- Potenzregel (x^n)'=n·x^(n−1): x⁹ → 9x⁸, x⁶ → 6x⁵; x allein → 1.
+- Faktorregel: y=a·f(x) → y'=a·f'(x): eine Zahl als Faktor bleibt stehen (auch negative und Brüche). 5x² → 10x; −8x → −8; (1/3)x⁶ → 2x⁵; −2x⁵ → −10x⁴. (1/4)x⁸ → 2x⁷, f'(−1)=−2 (Hochzahl 7 ungerade).
+- Summenregel: (u+v)'=u'+v', jeden Summanden einzeln ableiten. −5x²+4x⁶ → −10x+24x⁵; 2x⁷+6x → 14x⁶+6. Bei zwei Geraden sieht man es: Steigungen 5 und −2 → Summe steigt mit 3.
+- Differenzregel: (u−v)'=u'−v', das Minus bleibt. 5x−x³ → 5−3x², f'(2)=−7. 7x−2x⁴ → 7−8x³.
+- Zahlen allein fallen weg, bei 4x bleibt die 4: 2x³−7x²+4x−1 → 6x²−14x+4. x⁴−5x²+3x−8 → 4x³−10x+3.
+- Die Ableitung ist linear = Faktor- und Summenregel zusammen: Summen aufteilen, Faktoren nach vorne ziehen. f'(3)=2, g'(3)=5: (4f+g)'(3)=4·2+5=13 (die 4 gehört nur zu f). f'(3)=4, g'(3)=−9: (2f+g)'(3)=−1. f'(2)=9, g=3f+30: g'(2)=27.
+- Konstante dazu (2x²+9 → 4x) schiebt den Graphen nur senkrecht, die Steilheit bleibt, Tangenten parallel: (f+50)'=f', nicht f'+50. x²+9 und x²−100 haben dieselbe Ableitung 2x.
+- Geschwindigkeit: v(t)=s'(t), nach t ableiten. s=2t²: v=4t, v(7)=28 m/s. Weg durch Zeit (98:7=14 m/s) ist nur der Durchschnitt der ganzen Fahrt. s=5t²: v(3)=30. s=1,5t²: v(8)=24. s=3t², v=30: 6t=30 → t=5 s (nicht 3t²=30, das wäre der Weg).
+- Scheitel einer Parabel: dort Steigung null. −x²+6x−1: y'=−2x+6: bei 0: 6, bei 3: 0 (Scheitel), bei 4: −2. x²−8x+3: 2x−8=0 → x=4.
+- Stelle zu gegebener Steigung: 1) ableiten, 2) f'(x)=Steigung setzen, 3) lösen. 10x−x³, Steigung −2, x>0: 10−3x²=−2 → x²=4 → x=2. x³−5x, Steigung 22, x>0: 3x²=27 → x=3. x²−8x Steigung 0: x=4 (bei 0 und 8 ist die Höhe null, nicht die Steigung).
+- Unbekannter Faktor a: a ist eine Zahl, bleibt stehen. ax²+6: f'=2ax, f'(5)=10a=40 → a=4. ax³+1: f'=3ax², f'(1)=15 → a=5. ax²−7x: f'(2)=4a−7=5 → a=3.
+### Review day 22 (09:10–09:16), 5/5
+- lim_{x→−4}(x²−16)/(x+4): kürzen → x−4 → −8. Mittlere Änderungsrate x²+3x von 1 bis 4: (28−4)/3=8. (3;4), (−4;3): beide durch 5 → ONB. Gerade durch (1|2), Steigung 3: bei x=5: 2+4·3=14.
+### B34-1 exercise (find the mistake), exam (day 22) – exam passed 18/18
+- Häufiger Fehler: die Zahl ohne x beim Ableiten stehen lassen. x³+5x+2 → 3x²+5 (nicht 3x²+5+2), f'(2)=17. 4x³−2x−3 → 12x²−2, f'(1)=10. 2x³+2x−3 → 6x²+2, f'(2)=26.
+- (f+3)'=f' (nicht f'+3); (−f)'=−f'.
+### Review (10:21), 5/5, and trainer B34-1 (day 22) – block B34-1 complete
+- −x²+2 → −2x. −5x²+5x+6: f'(−2)=20+5=25. ax³+3 mit f'(2)=−24: 12a=−24 → a=−2.
+- Linie, der sich ein Graph beliebig nahe annähert = Asymptote. Steigung durch (−1|6), (5|−3): −9/6=−1,5. (3,t,2)⊥(4,−1,−5): 12−t−10=0 → t=2.
+### Review day 22 (10:31), 5/5
+- (5x²+1)/(x³+2): Zählergrad kleiner → waagrechte Asymptote y=0. ⊥ zu (7;−2): vertauschen, ein Vorzeichen ändern → (2;7). Mitte: Koordinaten ADDIEREN, durch 2: (2|3),(8|11) → (5|7).
+
+## B34-2 Produktregel und Quotientenregel (day 22, scenes 1–2)
+- Falle: Faktoren einzeln ableiten und multiplizieren ist falsch: x²·x³ → nicht 2x·3x²=6x³, sondern (x⁵)'=5x⁴.
+- Produktregel: (u·v)' = u'v + uv' (erste ableiten, zweite bleibt, PLUS erste bleibt, zweite ableiten). Probe: 2x·x³+x²·3x²=5x⁴. x²·x⁴ → 2x·x⁴+x²·4x³=6x⁵.
+- Mit Werten: u(3)=2,u'(3)=5,v(3)=4,v'(3)=−1: 5·4+2·(−1)=18 (nicht u'v'=−5).
+- Vorgehen: u und v festlegen, u' und v' bilden, einsetzen, ausmultiplizieren. Bild: u·v als Rechteckfläche; wächst u, Streifen rechts, wächst v, Streifen oben → zwei Summanden.
+- (x²+x)·2x → (2x+1)·2x+(x²+x)·2=6x²+4x. (3x+2)(x−4) → 3(x−4)+(3x+2)=6x−10. x²(x+3) → 3x²+6x. (2x+5)(x−1) → 4x+3. (x²−3)·4x → 12x²−12.
+### B34-2 scenes 3–6 (day 22)
+- Ableitung an einer Stelle: Regel aufschreiben, NICHT ausmultiplizieren, gleich einsetzen. (x²+1)(4x−3): f'(2)=4·5+5·4=40. (x²+2)(x−1): f'(1)=3. (x²−1)(3x+2): f'(2)=4·8+3·3=41. (x+4)(x²+x): f'(−1)=0+3·(−1)=−3.
+- Bausteine: (ln x)'=1/x, (e^x)'=e^x. x³·ln x → 3x²ln x+x². x²·ln x → 2x ln x+x. x⁴·ln x → 4x³ln x+x³ (x⁴·1/x=x³).
+- x·e^x → e^x+x·e^x = e^x(1+x) (e^x ausklammern). x²e^x → 2x e^x+x²e^x, f'(1)=3e≈8,15.
+- (e^(kx))'=k·e^(kx): Zahl vor dem x kommt als Faktor. e^(5x) → 5e^(5x); e^(−x/4) → −¼e^(−x/4).
+- Tablette c(t)=6t·e^(−t/4) (mg/l, t in h): höchster Punkt = Kurve waagrecht = c'(t)=0. c'=6e^(−t/4)+6t·(−¼)e^(−t/4)=6e^(−t/4)(1−t/4).
+### B34-2 scenes 7–9 (day 22)
+- Gipfel finden: Produkt ist null, wenn ein Faktor null ist; e^(…) ist nie null → Klammer=0. 1−t/4=0 → t=4; vorher c'>0, nachher c'<0 → Maximum. 5t·e^(−t/2): c'=5e^(−t/2)(1−t/2) → t=2.
+- Höhe des Gipfels: Zeitpunkt in c einsetzen, nicht in c' (c' dort ist 0). c(4)=24e^(−1)≈8,83 mg/l. 10t·e^(−t/5): t=5, c=50e^(−1)≈18,39. 9t·e^(−t/6): t=6, 54e^(−1)≈19,87.
+- Quotientenregel: (u/v)' = (v·u' − u·v')/v². Merkwort NAZ−ZAN: Nenner mal Ableitung Zähler minus Zähler mal Ableitung Nenner, durch Nenner im Quadrat. Gilt nur, wo Nenner ≠ 0.
+- x/(x+1) → ((x+1)−x)/(x+1)²=1/(x+1)², y'(1)=1/4. x/(x+4) → 4/(x+4)², y'(1)=0,16. (x+2)/(x−5) bei x=5 nicht ableitbar (Bruch existiert nicht).
+### Reviews day 22 (10:49, 11:14), 10/10
+- (8x−3x²)/(x²+4): Asymptote −3 (Leitkoeffizient = vor der höchsten Potenz). Mittlere Änderungsrate 0 = nur Anfangs- und Endwert gleich. (9;8) in Basis (1;2),(3;1): r=3, s=2. Abstand (1|4|−2),(3|1|4)=7.
+### B34-2 scenes 10–12 (day 22)
+- Reihenfolge im Zähler zählt: u'v zuerst, dann −uv'. Vertauscht (uv'−u'v) gibt genau das Negative (7−4=3, 4−7=−3). Beim Plus der Produktregel darf man tauschen, beim Minus nicht. u=2,u'=3,v=4,v'=5: (12−10)/16=1/8.
+- Zähler aufräumen: Klammer nach dem Minus setzen, JEDES Vorzeichen darin kehrt sich um: −(x²−4x+1)=−x²+4x−1. (x²+3)/(x+2) → (2x(x+2)−(x²+3))/(x+2)²=(x²+4x−3)/(x+2)², bei 1: 2/9. (x²+1)/(x+3) → Zähler x²+6x−1.
+- Zwei Geraden im Bruch: x-Terme fallen weg, Zähler ist eine Zahl. (3x+4)/(x+2) → 2/(x+2)². x/(x+5) → 5/(x+5)². (5x+1)/(x+2) → 9/(x+2)², y'(1)=1.
+### B34-2 scenes 13–15 (day 22) – story complete 15/15; exam, exercise, trainer open
+- 2x/(x³+3x): Zähler 2(x³+3x)−2x(3x²+3)=−4x³, Nenner (x³+3x)² bleibt; Steigung bei 1: −4/16=−1/4.
+- Reziprokenregel (Kehrwert): (1/v)'=−v'/v² (Spezialfall u=1, u'=0). 1/x → −1/x², y'(2)=−1/4. Andere Zahl oben bleibt Faktor: 6/x → −6/x², bei 3: −2/3; 10/x bei 5: −0,4. 1/(x²+1) → −2x/(x²+1)².
+- Herkunft Quotientenregel: u/v = u·(1/v), Produktregel: u'·1/v + u·(−v'/v²) = (u'v−uv')/v².
+- Welche Regel? Malzeichen zwischen zwei Termen mit x: Produktregel ((x²−5)·√x). x unter dem Bruchstrich: Quotientenregel (x²/(x−3)). 7x⁵+2x³: Summen- und Faktorregel. (x²+1)/7: unten kein x, 1/7 ist nur Faktor → 2x/7.
+- Vorgehen: u, v festlegen; u', v' bestimmen; in Formel einsetzen; vereinfachen.
+### Reviews day 22 (11:39, 12:02), 10/10
+- (x−5)(x+1)/((x−5)(x−8)): bei 5 hebbare Definitionslücke. (x+1)/(x²−49): senkrechte Asymptoten ±7. ((4+h)²−16)/h=8+h. (5;−3) in Basis (3;1),(1;−2): 1 und 2. Koordinaten eindeutig → vergleichen: p=3, p+q=5 → q=2.
+### B34-2 exercise (3/3), exam (19/19), trainer (3/3) (day 22) – block B34-2 complete
+- Gipfel von a·t·e^(−t/k): Höhe durch Einsetzen von t=k: 9t·e^(−t/4): 36/e≈13,2; 4t·e^(−t/5): 20/e≈7,4; 2t·e^(−t/2): 4/e≈1,5 mg/l. Zuerst gewinnt der Faktor t, später die Exponentialfunktion, dazwischen Maximum.
+- (3x−4)(4x−3) → 24x−25. (x²+1)/(x−1) → (x²−2x−1)/(x−1)², bei 2: −1. (3x−1)/(x+6) → 19/(x+6)². (2x+3)/(x+1) → −1/(x+1)². 5x/(x³+x): Zähler −10x³. 2/x bei 4: −1/8; 4/x bei 3: −4/9. (x²−4)(4x−5) bei −2: 52. (x²+3)(x−5) bei −2: 35. x²/(x+4) bei 1: 9/25.
+### Review day 22 (12:53), 5/5
+- Zählergrad = Nennergrad+1 → schiefe Asymptote. s=2t² von 2 bis 5: 14 m/s. Basis vertauscht → Koordinaten vertauscht: (4;−1) → (−1;4). (4;10) in (1;1),(1;3): r=1, s=3.
+### Review day 22 (13:05), 5/5
+- Polynomdivision: (5x²+x−3):(x−1): erst 5x, es bleibt 6x−3. (3x²+7x−2)/(x+1): schiefe Asymptote y=3x+4, Rest −6. (2x²−5x+1):(x−3)=2x+1, Rest 4. Basis des Raums hat genau 3 Vektoren. Schwerpunkt = ⅓ der Summe der Ecken: (12;−9;6) → (4;−3;2).
+## B63-1 Der Sinussatz (day 22, story complete 11/11; exercise, exam, trainer open)
+- Sinussatz, in EVERY triangle (also without right angle, where SOH-CAH-TOA does not help directly): a/sin α = b/sin β = c/sin γ = 2R. Each side stands over the sine of its GEGENWINKEL (the angle opposite). Not a·sin α = b·sin β, not a/α = b/β, not with swapped angles. Names do not matter: p opposite δ, r opposite ε → p/sin δ = r/sin ε. Sides are in the same ratio as the sines of their Gegenwinkel. (a=8, sin α=0,5, sin β=0,75: value 16, b=12.)
+- Proof with the height h on side c: left h = b·sin α, right h = a·sin β; set equal b sin α = a sin β; divide → a/sin α = b/sin β. (b sin α=4, a=8 → sin β=½. b=10, α=40° → h=6,43.)
+- Proof with the Umkreis (circle through all three corners, radius = Umkreisradius R): draw the diameter from a corner to the opposite point; Satz des Thales → right triangle with Hypotenuse 2R. Umfangswinkelsatz: over the same Sehne the angles on the circle are equal, so α comes again there: sin α = a/(2R) → a/sin α = 2R = DIAMETER of the Umkreis. b/sin β=26 → R=13. a=9, α=30° → 2R=18, R=9.
+- Third angle: Winkelsumme 180°. γ=75°, β=2α → 3α=105°, α=35°. α=50°, γ=100° → β=30°, sin β=½. Exact: sin30=½, sin45=√2/2, sin60=√3/2, sin90=1.
+- Side: b = a·sin β/sin α. c=6, γ=25°, β=100°, α=55°: b≈13,98, a≈11,63. a=6, α=45°, β=60° → b=3√6. b=10, β=40°, γ=70° → c=14,62. Buoy: AB=500 m, 62° at A, 71° at B → γ=47° opposite AB; BC opposite 62°: 500·sin62/sin47 ≈ 604 m.
+- Angle: sin β = b·sin α/a, then arcsin (key sin⁻¹, Umkehrfunktion; NOT 1/sin x). Calculator shows only the acute (spitz) angle, but sin(180°−β)=sin β: 40° and 140°. So check β₂ = 180°−β₁ too. b=5, c=3, γ=35°: sin β≈0,956, β₁≈72,93°, β₂≈107,07° (α≈37,93°>0, both exist). a=7, b=4, α=65° → β=31,19°. Stumpf with sin β=0,9: 180−64,16=115,84°.
+- The larger side always lies opposite the larger angle.
+- β₂ possible only if something is left for the third angle: α=40°, β₁=65° → β₂=115°, γ=25°. α=70°, β₁=50° → β₂=130° falls away (70+130>180), not because obtuse is forbidden. Two triangles → ask for one more measurement. (Picture: the short side swings like a pendulum and hits the base line at B₁ and B₂.)
+- Needed: a PAIR (side + its Gegenwinkel) plus one more side or angle.
+- Cases: WSW / SWW (two angles, one side): unique; if the pair is missing get it by the third angle (c=8, α=50°, β=60° → γ=70° is the pair with c). SsW (two sides, angle opposite the LARGER): wanted angle is acute, exactly one triangle (a=9, b=5, α=50°). sSW (angle opposite the SMALLER): check 180°−β₁, often two (a=6, b=8, α=40°: 59° and 121°, two). SWS (two sides and the angle between) and SSS: no pair → Kosinussatz first; both unique (a=5, b=7, γ=60° → Kosinussatz for c). Immediately Sinussatz: b, β, γ.
+- Final check: all angles positive, sum 180°; every side shorter than the sum of the other two (10,3,4 impossible); calculator on DEG.
+- Area: h = b sin α on c → A = ½·b·c·sin α: two sides and the angle BETWEEN. 6, 5, 30° → 7,5. 8 m, 11 m, 40° → 28,28 m². Backwards: A=20, b=10, sin α≈0,8 → 20=4c, c=5. A=30, b=12, c=10 → sin α=0,5, α=30°.
+### B63-1 exercise (day 23)
+- Solve a/sin α = b/sin β for sin α: ·sin α, ·sin β, :b → sin α = a sin β / b (3 steps). A = ½bc sin α for b: ·2, :(c sin α) → b = 2A/(c sin α). Take off from outside to inside what stands with the unknown.
+### Review day 23 (09:07), 5/5
+- (x⁴ ln x)' = 4x³ ln x + x³. s=1,5t² → v(8)=24 m/s. ((2x+3)/(x+1))' = −1/(x+1)². g=3f+30, f'(2)=9 → g'(2)=27.
+### Review and trainer B63-1 (day 23) – block B63-1 complete
+- Trainer 3/3: a=9, α=30°, β=90° → b=18. a=13, b=5, α=85° → β=22,5°. a=9, b=14, α=30° → β=51,1° or 128,9° (both, 30+128,9<180).
+- Review 5/5: bestimmt divergent = f grows over every bound (+∞) or falls under every bound (−∞). Secant of x² through (2,4),(4,16): 12/2=6. ∫ from −2 to 6 of 3 dx = 8·3 = 24. Symmetrie: cos gerade, sin and tan ungerade.
+## B63-2 Der Kosinussatz (day 23, scenes 1–6)
+- For two sides and the angle BETWEEN them (eingeschlossener Winkel) = case SWS; no pair side + Gegenwinkel, so no Sinussatz. Valid in every triangle, also stumpfwinklig. Left the square of the wanted side, right the other two sides and the angle between them (= Gegenwinkel of the wanted side), with MINUS:
+  c² = a²+b²−2ab cos γ; b² = a²+c²−2ac cos β; a² = b²+c²−2bc cos α. Names do not matter: s² = p²+q²−2pq cos δ (δ between p and q).
+- The formula gives first the square: take the root at the end. DEG mode. a=3, c=5, β=75° → b≈5,12 (tunnel, km). a=6, b=9, γ=50° → c≈6,90. a=3, b=8, γ=60° → 73−24=49, c=7. a=7, b=15, γ=60° → 13.
+- Obtuse angle: cos negative, minus times minus = plus, so it is ADDED: b=4, c=7, α=110° → 9,17. a=3, b=5, γ=120° (cos=−0,5) → 34+15=49, c=7.
+- γ=90°: cos=0, last term falls away → Pythagoras is a special case (9, 12 → 15). Correction term 2ab cos γ: a=4, b=5, γ=60° → c² is 20 smaller than a²+b².
+- Proof: side a at the bottom, γ at C, b goes up to A. Height h from A on a. Left right triangle, hypotenuse b: h = b sin γ, floor piece x = b cos γ. Right: piece a−x, hypotenuse c: c² = h²+(a−x)² = b² sin²γ + a² − 2ab cos γ + b² cos²γ. Because sin²γ+cos²γ=1: c² = a²+b²−2ab cos γ. The −2ab cos γ comes from multiplying out (a−x)². (b=6, γ=30° → h=3, x=3√3. a=12, b=10, γ=60° → pieces 5 and 7.)
+### Review day 23 (09:59), 5/5
+- finite limit of Differenzenquotient → ableitbar/differenzierbar. ∫₁^b 5 dx=30 → b=7. |(−7;24)|=25. Mean of 12,7,15,6 = 10. Varianz: spread around the Mittelwert.
+### B63-2 scenes 7–9 (day 23) – story complete 9/9; exercise, exam, trainer open
+- SSS (three sides, no angle): cos β = (a²+c²−b²)/(2ac), cos γ = (a²+b²−c²)/(2ab), cos α by the same pattern (b²+c²−a²)/(2bc). Subtracted is always the square of the Gegenseite. Then arccos (Umkehrfunktion). Largest angle lies opposite the longest side. 5,7,8 → β=60°. 4,5,6 → cos γ=0,125, 82,8°. 7,8,9 → largest: 32/112, 73,4°.
+- Sign: cos positive → spitz, zero → exactly 90°, negative → stumpf (90° to 180°), not a mistake. 7,8,13: −56/112=−0,5 → γ=120°. 2,3,4: −0,25 stumpf. 5,16,19 → 120°. Quick test with the longest side c: a²+b²−c² negative → stumpf (5,6,8: −3); 6,8,10: 90°; 5,6,7 and 7,8,9 have none.
+- The rest: with one angle known there is a pair → second angle with Kosinus- or Sinussatz, third by Winkelsumme 180° (fastest). α=70°, β=48° → γ=62°. a=10, b=7, α=80° → sin β=7 sin80/10, β≈43,6°, γ≈56,4°.
+- If side and angle already form a pair (c and γ) the Sinussatz is more convenient: c=9, γ=65°, β=50° → b=9 sin50/sin65≈7,61.
+### Reviews day 23 (10:21, 10:37), 10/10
+- x² at 5 with h=0,1: Differenzenquotient 10,1 (=2·5+h); at −3: −6+h. 2x² at 1: 4+2h. ∫₁⁴: 1 and 4 are the Grenzen. ∫₂⁶ 5t dt: Integrand 5t, Variable t. √52=2√13. Only the Nullvektor has Betrag 0. Weighted mean: 3 times 4 and 2 times 9 → 6 (not 6,5). Grades 4,5; 5; 4, average 4,75 → 5,5 needed. Streuung: first the Mittelwert.
+### Trainer B63-2, reviews and exercise B98-2 day 23 (11:39–12:32) – block B63-2 complete
+- Trainer 3/3: a=15, b=8, γ=60° → 13. a=11, c=8, β=145° → b=18,14. a=15, b=9, c=21 → cos γ=−0,5, γ=120°.
+- Standardabweichung (by n) = about the typical distance from the Mittelwert. 9,15,17,19,10: mean 14, Quadratsumme 76, 76:5=15,2, root 3,90. 14,12,11,18,15 → √6≈2,45.
+- Reviews 15/15: 1/x has slope −1/25 at x=5 and x=−5. (12/x)'=−12/x², at 2: −3. Obersumme of a falling function: LEFT edge. 3x+1 up to 2, then x²+c: stetig for c=3. x² up to 3, then mx−9: ableitbar for m=6 (heights fit too). ∫₋₁⁴(−3)dx=−15. 5 on [0,2], −2 on [2,6] → 2. (t;2t) length √45 → t=3. Unit vector of (8;−15): first component 8/17. Median also for ordered steps: 4 Anfänger, 2 Mittlere, 5 Profis → 6th of 11 = Mittlere. Modus: most frequent VALUE, several possible.
+## B59-1 Additionstheoreme für Sinus, Kosinus und Tangens (day 23, story)
+- sin(α+β)=sinα cosβ+cosα sinβ. sin is NOT additive: sin30+sin60≈1,37 but sin90=1 (sine never above 1). Counterexample 45°,45°: 1,41 instead of 1. With one angle 0° the wrong equation is true by chance.
+- Picture on the Einheitskreis: height of the point at α+β = sin(α+β), cut in two pieces sinα cosβ and cosα sinβ. The drawing works only for spitze Winkel, the formulas hold for ALL angles (150°, 80° too).
+- sin(α−β)=sinα cosβ−cosα sinβ: replace β by −β, cos(−β)=cosβ (gerade), sin(−β)=−sinβ (ungerade). sin(β−α)=−sin(α−β). (0,8·0,96−0,6·0,28=0,6)
+- Exact values: split into 30°,45°,60° (sin30=cos60=½, sin45=cos45=√2/2, sin60=cos30=√3/2). sin105=sin(60+45)=sin75=sin(45+30)=(√6+√2)/4≈0,966. sin15=sin(60−45)=(√6−√2)/4≈0,2588. Rounded: sin85 from 40+45 ≈0,996.
+- Kosinus turns the sign round: cos(α−β)=cosα cosβ+sinα sinβ; cos(α+β)=cosα cosβ−sinα sinβ. cos105=(√2−√6)/4.
+### B59-1 scenes 5–10 (day 23) – story complete 10/10; exercise, exam, trainer open
+- Kosinus again: Differenz → PLUS, Summe → MINUS. cos15=cos(45−30)=(√6+√2)/4 = sin75 (15° and 75° komplementär). cosα=0,6, sinα=0,8, cosβ=0,8, sinβ=0,6 → cos(α−β)=0,96. Typical mistake: cos(60+30) with plus gives √3/2; right √3/4−√3/4=0=cos90.
+- Angles without degrees (spitz): get the missing sin/cos by sin²+cos²=1, then insert. sinα=3/5, cosβ=5/13 → cosα=4/5, sinβ=12/13: sin(α+β)=63/65, cos(α+β)=(20−36)/65=−16/65. sinα=8/17, sinβ=3/5 → sin(α+β)=77/85, cos(α−β)=84/85.
+- Tangens: tan(α+β)=(tanα+tanβ)/(1−tanα tanβ); tan(α−β)=(tanα−tanβ)/(1+tanα tanβ): below the opposite sign. Derivation: sin(α+β)/cos(α+β), divide top and bottom by cosα cosβ. Not usable if cosα=0 or cosβ=0 (then tanα or tanβ does not exist). Only sin and cos known: first tan=sin/cos.
+  2 and 3 → 5/(1−6)=−1. ½ and ⅓ → 1. 4 and 3, difference → 1/13. ¼ and 3/5 (spitz) → tan=1, so α+β=45°.
+  tan30=√3/3, tan45=1, tan60=√3. tan105=(√3+1)/(1−√3), expand with 1+√3: (4+2√3)/(−2)=−2−√3.
+- Doppelwinkel (set β=α): sin2α=2 sinα cosα. cos2α=cos²α−sin²α=1−2sin²α=2cos²α−1 (by sin²+cos²=1). sinα=3/5, cosα=4/5 → sin2α=24/25, cos2α=7/25. cosα=0,9 → 0,62 (not 2·0,9). Kosinus missing: get it first: sinα=2/3 → cosα=√5/3, sin2α=4√5/9≈0,9938. sinα=5/13 → 120/169.
+- Read backwards: sin2x cosx+cos2x sinx=sin3x. sin6x cos2x−cos6x sin2x=sin4x (sign stays for Sinus). cos9x cos4x+sin9x sin4x=cos5x, cos8x cos3x−sin8x sin3x=cos11x (sign turns for Kosinus). sin50cos20−cos50sin20=sin30=½.
+- Shifts: cos(φ+180°)=−cosφ; sin(φ+90°)=cosφ (insert cos180=−1, sin180=0; cos90=0, sin90=1).
+- Drehstrom: three equal waves shifted by 120° each add up to 0 for every φ (cos120=cos240=−½, sin120=√3/2, sin240=−√3/2: cos(φ+120)=−½cosφ−(√3/2)sinφ, cos(φ+240)=−½cosφ+(√3/2)sinφ). Values 0,8 and −0,1 → third −0,7.
+- From the "Remember" list B59-1: tan2α = 2tanα/(1−tan²α) (set β=α in the Tangens formula).
+### B59-1 proof exercise (3/3), exam passed (20/20) (day 23) – trainer open
+- Tangens derivation in steps: (sinα cosβ+cosα sinβ)/(cosα cosβ−sinα sinβ) → top and bottom divided by cosα cosβ → kürzen: (sinα/cosα+sinβ/cosβ)/(1−(sinα/cosα)(sinβ/cosβ)) → (tanα+tanβ)/(1−tanα tanβ).
+- cos105 in steps: 105=60+45 → cos60cos45−sin60sin45 → ½·√2/2−√3/2·√2/2 → (√2−√6)/4.
+- cos2α: put α for β: cosα cosα−sinα sinα = cos²α−sin²α; cos²α=1−sin²α inserted: 1−2sin²α. Traps: 2cosα (the 2 must not come to the front); cos²α+sin²α would always be 1.
+- Exam: tan75=2+√3, cos75=(√6−√2)/4. tanα=tanβ=2 → −4/3. cos3x cos2x+sin3x sin2x=cos x. sin6x cosx+cos6x sinx=sin7x. sinα=3/5, cosβ=5/13 (spitz): tan(α+β)=−63/16. sinφ+sin(φ+120°)+sin(φ+240°)=0. The Einheitskreis derivation is for 0°–90°, but the theorems hold for all angles.
+### Explain B34-3, repetition B68-1 (day 23)
+- f'(x): read «f Strich von x», Steigung der Tangente at x, and f' is itself a function. Tangente: Gerade that touches the graph at a place and has the same Steigung there.
+- Mitte of A(−4|1), B(4|11): (0|6); A(−4|1), B(2|9): (−1|5); A(−3|4), B(3|12): (0|8). Add and halve, never subtract.
+### Trainer B59-1 (3/3) (day 23) – block B59-1 complete
+- sin(45°+60°)=0,9659. tanα=2, tanβ=5 → tan(α+β)=−7/9. sinα=5/7, cosβ=2/5 (spitz) → cosα=√24/7, sinβ=√21/5 → cos(α+β)=−0,3747.
+## B61-1 Goniometrische Gleichungen, "Die Uhr mit den vielen Runden" (days 23–24, scenes 1–2)
+- Hauptwert = the one value that arcsin, arccos or arctan gives. The calculator shows only this one; all further solutions you must find yourself. Goal: find the Hauptwert with arcsin/arccos/arctan.
+- sin z=0,8 → arcsin0,8≈0,927. sin z=0,6 → 0,64 (calculator on RAD, otherwise it shows 36,87). cos z=0,4 → arccos0,4≈1,159, one solution, there are more.
+- Zwilling beim Sinus: z2=π−z1 (both equally far from π/2, same height). sin z=0,8: z2=π−0,927≈2,214. Exact: sin(π/6)=½, sin(π/4)=√2/2, sin(π/3)=√3/2, twin also π−z1. Between π and 2π the Sinus is negative.
+### B61-1 scenes 3–8 (day 24) – story complete 8/8; exercise, exam and trainer open
+(The block's real title is "Grundgleichungen: sin z = c, cos z = c, tan z = c"; the title "Goniometrische Gleichungen" in my heading above was my own wording.)
+- Sinus twin exact: sin z=½: π/6 and 5π/6. sin z=0,6: 0,6435 and 2,50. sin z=√2/2: 45° and 135° (315° is wrong, Sinus negative there).
+- Zwilling beim Kosinus: z2=2π−z1 (in degrees 360°−z1; the curve is mirrored at π). cos z=½: π/3, 5π/3. cos z=−0,5: 2π/3, 4π/3 (120°, 240°). cos z=0,3: 1,266 and 5,017. cos z=0,8: 0,6435 and 5,64. 135° → 225°. π−z1 is only for the Sinus.
+- Tangens: no twin; period π (180°), one solution per period: z1, then z1+π. tan z=1,423: 54,9°, 234,9°. tan z=2: 1,107 and 4,249. tan z=4: 1,326 and 4,47. 30° → 210°.
+- Steigungswinkel: tanα = Steigung (12 % → tanα=0,12 → 6,8°; 8 % → 4,6°), calculator on DEG, key tan⁻¹. Sonnenwinkel: tanα=Höhe/Schatten (2 m, 5 m → arctan0,4≈21,8°; tree 8 m, shadow 10 m → tanα=8/10). For an acute angle in a triangle the Hauptwert is enough.
+- Without an interval: infinitely many solutions (if solvable). Sinus and Kosinus: z1+2kπ or z2+2kπ (k·360°); Tangens: z1+kπ (k·180°); k∈Z = any whole number, also negative. sin z=0,8: 0,927+2kπ or 2,214+2kπ; k=1 → 7,210. cos, 100°, k=2 → 820°. sin, 40°, twin 140°, k=−1 → −220°. tan z=1: 45°, k=−1 → −135°.
+- Counting: |c|<1 → sin z=c and cos z=c have exactly 2 solutions per period 2π (a negative c changes nothing); Tangens 1 per period π. cos z=0,4 in [0,6π): 3·2=6. cos z=0,7 in [0,8π): 8. sin z=−0,6 in [0,10π): 10. tan z=5 in [0,3π): 3. tan z=−3 in [0,6π): 6.
+- |sin z|≤1, |cos z|≤1: |c|>1 → no solution. tan z=c has a solution for every real c. Largest c for the Sinus: 1 (at z=90°). First divide: 3cos z=−2 → −2/3, solvable; 5sin z=7 (1,4), 2cos z=−3 (−1,5), 4sin z=5 (1,25) → no solution.
+### Review day 24 (09:15), 5/5
+- (∛x)'=⅓x^(−2/3); (e^x+x²)'=e^x+2x; (x⁹−3x⁴)'=9x⁸−12x³. Deviations from the Mittelwert add up to 0: −3; 1,5; −0,5; x → x=2. n=9, Quadratsumme 50: s²=50/8=6,25, s=2,5.
+### B61-1 exercise (3/3), exam passed (18/18), trainer (3/3) (day 24) – block B61-1 complete
+- Exercise "Find the mistake", always the same mistake: only the Hauptwert written, second solution in [0,2π) missing. 2cos x=2·√2/2 → cos x=√2/2 → x=π/4 or 7π/4. 4cos x=4·½ → π/3 or 5π/3. 2tan x=2 → tan x=1 → π/4 or 5π/4 (x1+π).
+- Exam numbers (3 decimals, rad): sin z=0,9: 1,120; 2,022. sin z=0,7: 0,775; 2,366. tan z=3,5: 1,292; 4,434. cos z=−0,4: 1,982; 4,301 (arccos of a negative number is already between π/2 and π, twin 2π−z1). sin z=√3/2: π/3, 2π/3, 7π/3 fit, 4π/3 does not. tan z=1,423: negative solution 54,9°−180°=−125,1°. sin z=0,3 in [0,4π): 4 solutions. cos z=−0,5 all: 2π/3+2kπ or 4π/3+2kπ.
+- Trainer: cos z=0,2: 1,369; 4,914. sin z=0,1: 0,100; 3,041.
+### Review day 24 (10:23), 5/5
+- Constant function: waagrechte Gerade, slope 0. Tangent through (4|1) and (6|7): f'(4)=6/2=3. More strips → difference Obersumme/Untersumme gets smaller. A "at least 4" on 1–8: not A={1,2,3}. Deviation = value − mean: 4,2−7=−2,8.
+### Review day 24 (10:34), 5/5
+- Derivative 0 everywhere: constant like y=√5. f(5)=2, f'(5)=−3: height 2 at x=5, falling. More strips: U rises, O sinks, U≤O (U4=3,2, O4=4,0 → U8=3,4, O8=3,8 possible). Event and Gegenereignis cover everything without overlap: "mindestens 4" / "höchstens 3". 3, 5, 10: mean 6, sum of squares 9+1+16=26.
+### Repetition B68-2 day 24 (10:40, guess then calculate), 3/3
+- Drone 40 m east, 20 m north, 50 m up: √(1600+400+2500)=√4500≈67,1 m; the Luftlinie is longer than the longest part, shorter than all together. A(−4|5|4), B(6|2|0): (10;−3;−4) → √125≈11,2. A(1|2|4), B(−4|−1|−1): (−5;−3;−5) → √59≈7,7.
+## B61-2 trig(ax + b) = c: Substitution, Rücksubstitution, Intervall (day 24, story complete 8/8 + 5/5; exercise and exam still open)
+- Substitution: replace the whole argument ax+b by z. Rücksubstitution: x=(z−b)/a (first subtract b, then divide everything by a). sin(2x+40°)=1 → z=90° → x=25°. cos z=1 at z=0°: cos(3x−30°)=1 → x=10°.
+- Period in x: sin(ax+b), cos(ax+b): 2π/a (360°/a); tan(ax+b): π/a. The shift b changes nothing. sin 3x: 2π/3; cos(5x+2): 2π/5; sin(5x+20°): 72°; tan 5x: π/5. Period π/3 for cos(ax) → a=6.
+- Steps: 1) isolate the function (5cos(3x)=1 → cos(3x)=0,2; 2cos(2x−π)−√2=0 → cos=√2/2). 2) z1 = Hauptwert (arcsin, arccos, arctan or exact value). 3) twin z2 FIRST in z: Sinus 180°−z1 (π−z1), Kosinus 360°−z1 (2π−z1) or also −z1 (one round earlier); Tangens has only one basic solution. 4) back to x for both. 5) add the period in x (+k·2π/a, Tangens +k·π/a). 6) keep only what lies in the interval: same denominator (π=18π/18, π/2=9π/18) or decimals; larger than the right limit falls away.
+- Factor 4, Kosinus: x2=(2π−z1)/4=π/2−z1/4 (divide the 2π too).
+- Exact: sin30°=1/2, sin45°=√2/2, sin60°=√3/2.
+- sin(3x)=0,5 in [0,π]: π/18, 5π/18, 13π/18, 17π/18 (four; period 12π/18).
+- sin(3x+15°)=√2/2: x=10°+k·120° or 40°+k·120°; in 0°–180°: 10°, 40°, 130°, 160°.
+- sin(2x+10°)=1/2 in [0°,180°): 10°; 70°. cos(4x)=1/2 in [0°,90°): 15°; 75°. cos(2x)=1/2 in [0°,360°): 30°, 150°, 210°, 330°. 2sin(2x−60°)−1=0 in [0°,180°): 45°; 105°. Basic 20° and 50°, period 90°, in [0°,180°]: largest 140°.
+- 5cos(3x)=1 in [0,π/2]: x1≈0,4565; x2≈1,6379 >1,5708 falls away. 4cos(2x)=1 in [0,π): 0,66; 2,48. 3sin(2x)=2 in [0,1]: 0,36 (1,21 outside).
+- cos(2x−π)=√2/2: u=π/4 → 5π/8; u=−π/4 → 3π/8; plus kπ. cos(3x−90°)=1/2 with z=−60° → x=10°.
+- cos(2x+1)=0,3: z1≈1,2661, z2≈5,0171 → x≈0,1331; 2,0085. tan(2x−1)=3: z0≈1,2490 → x0≈1,1245. tan(4x+2)=c: x0=(z0−2)/4. sin(3x−1)=0,4: x1≈0,47. tan(3x+2)=5: x0≈−0,209 negative → plus π/3 → 0,84 (smallest positive).
+- Number of solutions in [0,2π) without calculating: z=ax runs through a periods. For 0<|c|<1: sin(ax)=c and cos(ax)=c have 2a solutions (a=1,2,3,…). cos 2x=0,6: 4; cos 5x=0,1: 10; sin 6x=−0,3: 12. tan(4x)=2: z runs 0 to 8π = 8 Tangens periods, 8 solutions (1 each).
+### Reviews day 24 (10:59, 11:20, 11:38), 15/15
+- f=2x⁴−5x+1: f'(−1)=−13. ((2+h)³−8)/h=12+6h+h². f=12√x: f'=6/√x, f'(9)=2. (2cos x−sin x)'=−2sin x−cos x. f=x⁴−3x²: f''=12x²−6.
+- μ known for sure (500 g) → divide by n (8), not n−1. s=1,5 m → variance 2,25 m². 48,50,52: sum of squares 8; 1,3,8: 26, B spreads more; size of the values does not matter.
+- 14 of 40 win: Niete 0,65. Dice: opposite of "mindestens 3" = "höchstens 2". Cards 1–12 "gerade oder durch 3 teilbar": 6+4−2=8 → 2/3. O_3 for x² on [0,3]: 1+4+9=14.
+- B61-2 end page: the periods 2π/a and π/a hold for a>0. In the interval: add OR SUBTRACT the period until the limits are passed. At the end check each solution with a Probe.
+### B61-2 exercise (2/3), exam passed (18/18), trainer (3/3) (day 24) – block B61-2 complete
+- Order of lines: sin z=c with z=ax+b → z1 → z2 (Sinus 180°−z1) → x1=(z1−b)/a → x2 → period 360°/a. Traps: 60°/2+30° (first remove the 30°, then divide all); 360°−z1 is right only for Kosinus; period 3·360° (factor 3 swings faster, the period gets SHORTER).
+- sin(2x−30°)=√3/2: 45°, 75°, plus k·180°. sin(3x−30°)=√3/2: 30°, 50°, plus k·120°. sin(3x−15°)=√2/2: 20°, 50°, plus k·120°.
+- Exam: sin(2x+40°)=1 in [180°,360°): 25°+180°=205°. tan(2x+3)=−1: x0=(−π/4−3)/2≈−1,8927. sin(3x)=0,1 in [0,2π/3): 0,0334; 1,0138. cos(2x)=c: x2=π−z1/2. cos(2x−2)=0,4: 1,5796; 3,5620. sin(4x)=0,3 in [0,2π): 8 solutions. sin(3x)=0,5 in [0,π/2]: only π/18, 5π/18. Period cos(4x+1): π/2; tan(3x+1): π/3; 2cos(2x−π)=√2: π.
+- Trainer: period sin(5x−1): 2π/5. tan(3x+2)=4: x0≈−0,2247. sin(5x)=−0,7 in [0,2π): 10 solutions.
+### Explain B59-1, review day 24 (12:29), 5/5
+- Einheitskreis: with it the Additionstheoreme are derived geometrically for spitze Winkel. tan(α±β) needs cosα≠0 and cosβ≠0.
+- Dirichlet on [2;7]: every O=5. Dice "gerade oder durch 3 teilbar": 1/2+1/3 counts the 6 twice → 2/3. ∫ from 1 to 3 of (3x²+2x)dx=34. P(A)=0,7, P(B)=0,5, P(A∪B)=0,9 → P(A∩B)=0,3. P(B)=0,7, P(A∩B)=0,3 → P(not A and B)=0,4.
+
+## B69-1 Das Skalarprodukt: zwei Formen, ein Wert (day 24, story complete 9/9; exam still open) – see also B67-3
+- Skalarprodukt = a number, not an arrow. Koordinatenform: a·b = a₁b₁+a₂b₂ (Ebene), +a₃b₃ (Raum). Both vectors need the same number of Komponenten (Ebene with Raum does not work, a partner is missing); a 0 as Komponente does no harm. (4;1;6)·(−1;0;3)=14; (−3;2;5)·(4;−1;2)=−4.
+- Orthogonal (senkrecht) exactly when a·b=0; lengths play no role. (1;3)·(−6;2)=0. Missing Komponente: set 0 and solve: (5;k)·(2;−5)=10−5k=0, k=2. Another value required → on the right side: (4;−3)·(x;2)=14: 4x−6=14, x=5. (−2;x;1)·(3;4;2)=12 → x=4.
+- Triangle, right angle at B: both vectors start at B, BA·BC=0. A(1|2),B(4|1),C(5|y): (−3;1)·(1;y−1)=y−4=0, y=4. A(2|0),B(4|3),C(7|y): (−2;−3)·(3;y−3)=3−3y=0, y=1.
+- Trigonometrische Form: a·b=|a||b|cos φ, φ = Zwischenwinkel. Picture: only the part of b in the direction of a counts (Schatten, |b|·cos φ), times the length of a. |a|=5,|b|=3,60°: 7,5. 4 and 2,5, 50°: ≈6,43. Backwards: a·b=14,|a|=4,60° → |b|=7. If one is the Nullvektor, the product is 0.
+- Values: cos0°=1, cos60°=1/2, cos90°=0, cos120°=−1/2, cos180°=−1.
+- Sign: positive = spitz, 0 = 90°, negative = stumpf (Schatten points against a). 6, 7, 120° → −21. Negative does not mean near 180°: |a|=5,|b|=10,a·b=−1: cos=−0,02 → just above 90°.
+- Largest value |a||b| at 0° (same direction), smallest −|a||b| at 180° (entgegengesetzt), not 0. |a|=7,|b|=3: smallest −21. |a|=3,|b|=4,a·b=−12: entgegengesetzt. |a|=5,|b|=4,a·b=20: 0°.
+- Winkel: cos φ=a·b/(|a||b|), then cos⁻¹; φ always between 0° and 180°. Length = root of the sum of the squares. (1;2;3),(−7;8;9): 36/(√14·√194)≈0,691 → 46,3°. (1;0),(1;1): 45°. (1;2;2),(2;−1;2): 4/9 → 63,6°. a·b=−9, lengths 3 and 6: 120°. a·b=−10, lengths 4 and 5: cos=−1/2.
+- a·a=|a|²≥0, so |a|=√(a·a); 0 only for the Nullvektor; a·0→=0 always. (3;4;−2): √29≈5,39. (2;1;−2): 3. (6;−2;3): 7.
+- Rules: a·b=b·a (kommutativ); (ra)·b=r(a·b)=a·(rb); a·(b+c)=a·b+a·c (Distributivgesetz). a·b=5,a·c=2: a·(b−3c)=−1. a·b=3,a·c=4: a·(2b+c)=10. a·b=−2,a·c=5: a·(3b−c)=−11.
+- Two brackets: (a−b)·(a−b)=|a|²−2a·b+|b|²; with plus: +2a·b. (a+b)·(a−b)=|a|²−|b|². Square the lengths! |a|=2,|b|=3,a·b=5: (a−2b)·(3a+b)=3·4−5·5−2·9=−31. |a|=3,|b|=2,a·b=−1: (a−b)·(a−b)=9+2+4=15 (−2·(−1)=+2).
+### Repetition B102-1 (guess then calculate, 3/3), B69-1 exercise (3/3) and exam passed (18/19) (day 24) – trainer still open
+- Birthday months: 6 people, at least two in the same month: 1−(12·11·10·9·8·7)/12⁶ ≈ 77,7 % (6 people already make 15 pairs); 5 people: 61,8 % (10 pairs). At least one six in 9 throws: 1−(5/6)⁹ ≈ 80,6 %. "Mindestens ein" → the Gegenereignis is nearly always the shortest way.
+- Angle, estimate first by the sign (positive spitz, negative stumpf, 0 right angle), then calculate: (−4;−1;−2),(−3;0;5): 2/(√21·√34) → 85,7°. (−1;4;−4),(−1;3;3): 1/(√33·√19) → 87,7°. (−2;1;2),(1;2;5): 10/(3·√30) → 52,5°.
+- Exam: (4;1),(1;−2) → 77,5°; (2;−8;−1),(8;−3;5) → 64,8°; |a|=5,|b|=1,120° → −2,5; a·b=4,a·c=−1: a·(b+2c)=2; (2;k)⊥(3;−1): k=6.
+- Orthogonal with k as the first Komponente: (1;−6) and (k;3): 1·k−18=0, k=18. (−6;6) and (k;2): −6k+12=0, k=2.

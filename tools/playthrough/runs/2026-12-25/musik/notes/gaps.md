@@ -43,3 +43,19 @@
 - Day 15, block 38 exam Q4 (gap): "Haydn führte in seinen Streichquartetten op. 33 das ___ ein": answer "Scherzo". The story never says this and never uses the word (scene 2 only: op. 33 = "Wendepunkt: der Beginn des klassischen Stils"). A word known only as a wrong option in the block 35 exam. Medium: 1 of 12 points, solved only because the other options do not fit the grammar. (a so far)
 - Day 15, block 38 exam Q1: wrong option "Matthias Georg Monn" never mentioned in the story. small, right option clear. (a so far)
 - Day 14, block 38 scene 8: option "Schlussgruppe" not taught (also "Abspaltung" and "Sequenzen" used in the explanation without a definition). small, solved by "Durchführung" from earlier blocks. (a so far)
+- Day 15, block 39 scene 1, question "Wer ist der Komponist?" (Schubert): name never taught before, scene does not name him, not marked "Guess first". Solved by guessing from the block title and because Berlioz was in the intro. small, explained right after. (b)
+- Day 15, block 39 scene 3, question "Wie nennt Berlioz diese wiederkehrende Melodie?": "Idée fixe" never taught, not marked "Guess first"; also "Dies irae" unknown. Solved from the French words. small, explained right after. (b)
+- Day 15, block 39 scene 9 (Mahler, marked "Guess first"): Mahler and Berwald both unknown, a pure guess. small. (b)
+- Day 15, block 39: "Ophikleide", "Fin de Siècle" and "Dies irae" are used without an explanation. small. (a so far)
+- Day 16, block 39 exam: nothing asked that was not taught in the story (the title "Episode aus dem Leben eines Künstlers" in Q12 was new to me, but solvable). no harm.
+- Day 16, block 40 scenes 2, 3 and 7: "Bühnenweihfestspiel", "Teatro San Cassiano in Venedig" and "Hamburger Gänsemarktoper" stand as wrong options but were never explained. The right answer could be found from the text. small. (a so far)
+- Day 16, block 40 scene 1: the options name "Wagners Musikdramen" before Musikdrama is explained (scene 3), not marked "Guess first". small. (b)
+- Day 16, block 40 scene 6: Tristan-Akkord is called "neu und unaufgelöst", but the notes are not shown and there is nothing to hear. I know the name, not the sound. medium. (a so far)
+- Day 16, exercises on blocks 40, 33, 38, 20, 17, 34: nothing needed that was not taught before.
+- Day 17, block 40 exam: nothing asked that was not taught. no harm.
+- Day 17, block 41 scene 3 "Welche Gruppe ist gemeint, und wer leitete sie?": the name "Mächtiges Häuflein" and its leader are not in the text before; no "Guess first" seen. Solved by elimination (five members, not "Sechs"). small. (b, right after the answer)
+- Day 17, block 41 scene 7 "Wer war der Lehrer von Albéniz, Granados und de Falla?": Pedrell never named before; a pure guess, helped because the two other options are the pupils themselves. small. (b, right after the answer)
+- Day 17, block 41 scene 8: "französischer Impressionismus" used without an explanation, and not in my notes from earlier blocks. small. (a so far)
+- Day 17, block 41 sorting exercise, first card "Eine Zarzuela von Granados": the word Zarzuela was never explained; the name Granados is enough to sort. small. (a so far)
+- Day 17, block 41 sorting exercise 1 of 3, card "Eine Oper nach Puschkin von Mussorgski": the story had only Dargomyschski's Puschkin opera, this work of Mussorgski is not in my notes. The name is enough to sort. small. (a so far)
+- Day 18, block 41 exam Q2 and Q10: wrong options use "«Russalka» (Dvořák)" and "«Islamej»: eine virtuose Klavierfantasie aus Russland". Dvořák's Russalka and Islamej are not in my notes on this block. The right options were clear, no harm. (a so far)

@@ -24,3 +24,6 @@ D11 (07.01.27): more than 4 h 25 min, day ended 14:01 with "Everything for today
 Felt easy, much repetition between two scenes. The catalyst story with the car and the enzymes was nice. Hard: what "Gleichgewicht", "oxidiert" and "reduziert" really mean was not explained.
 (D11 exact: 283 minutes by status.)
 D12 (08.01.27): 4 h 58 min. Blocks 25-2, 29-2, 29-1 complete, 3 exams passed, plus trainers (explain 22-2, 22-1; swap 15-2; mark 25-2; chain 15-3; order 29-2; balance 29-1) and 2 scenes of 03-1 (Gitter). 231 of 231 answers right. Felt easy, partly too easy because the exam repeats the story. Nothing really hard; the many review rounds with the same few topics were tiring.
+## Day 13, 09.01.27: 5 h 5 min, 3 exams passed
+03-1 finished (14/14), 03-2 complete (24/24, 14/14), 32-1 Alkane complete (19/19), 32-2 Alkene story scenes 1-4 (14/14). 216 of 216 answers right.
+Easy and a bit repetitive; the Alkane were new and logical. Hardest: counting atoms in the burning equations. The end of the day cut the Alkene story in the middle.

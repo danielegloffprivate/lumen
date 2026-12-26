@@ -708,3 +708,372 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - 1.7 kg water at 100 °C evaporate: 3836.9 kJ; 668 kJ melt 2 kg ice; 3 kg water 50 °C to steam: 3*(209+2257) = 7398 kJ.
 - Delta Q = heat taken in or given off, in joule. c = Wärmekapazität pro Masse.
 - Quecksilber melts at -39 °C, boils at 357 °C: at -50 °C solid. Gas is easy to compress: its particles are far apart. Closed rigid can warmed: pressure rises (faster particles hit the wall more often and harder). Horse and cart: Actio and Reactio act on different bodies, so they do not cancel. 45 N on 18 kg: 2.5 m/s2.
+
+## B50 Coulomb-Kraft formulieren und berechnen
+- Gleichnamige Ladungen (++ or --) stossen sich ab, ungleichnamige (+-) ziehen sich an. A repels B, B repels C: A and C have the same sign, repel. The force lies on the Verbindungslinie of the charges.
+- Coulombsches Gesetz (Charles Augustin de Coulomb, about 1785): F = 1/(4 pi eps0) * q1 q2 / r^2 = k q1 q2 / r^2, in newton. Coulomb-Konstante k = 1/(4 pi eps0) = 8.99*10^9 N m^2/C^2; elektrische Feldkonstante eps0 = 8.854*10^-12 As/(Vm).
+- Conditions: ruhende charges, punktförmig or kugelsymmetrisch verteilt. r = Mittelpunkt to Mittelpunkt, not between surfaces: radii 1 cm each + 8 cm gap: r = 10 cm; r = 30 cm, radii 4 and 6 cm: gap 20 cm.
+- Method: µC -> C (1 µC = 10^-6 C, 1 nC = 10^-9 C), cm -> m, square r. For the Betrag leave out the signs; the sign only tells the direction (minus = attraction).
+- Examples: 1 µC, 1 µC, 0.1 m: 0.899 N (weight of about 100 g chocolate). 2 and 8 µC, 0.2 m: 3.596 N. 3 and 4 µC, 30 cm: 1.2 N. 5 nC and -20 nC, 5 cm: 3.6*10^-4 N = 0.36 mN.
+- Proportions: F ~ q1 q2 and F ~ 1/r^2 (umgekehrt proportional to the square of the distance). Distance x2: 1/4; x3: 1/9; x4: 1/16 (Sechzehntel); half: 4 times. Charge x5: force x5. Several changes: factor m1*m2/n^2 (charges times m1, m2, distance times n). Both charges and r doubled: factor 1, 0.8 N stays. One charge x2, r x3: 2/9, 0.9 -> 0.2 N. In the diagram the curve falls steeply.
+- Distance wanted: times r^2, divide by F, root: r = sqrt(k q1 q2/F). 4 and 1 µC, 0.4 N: k q1 q2 = 0.03596 N m^2, r = 0.30 m; 1.6 N (4 times): half, 0.15 m. 3 and 6 µC, 0.5 N: 57 cm. Do not forget the root.
+- Medium (oil): eps0*eps_r instead of eps0. eps_r belongs to the substance, vacuum 1, air about 1; it stands in the Nenner, so F is divided by eps_r: 0.6 N in air, eps_r = 3: 0.2 N. eps_r = F_Luft/F_Medium: 2.4/0.6 = 4.
+- Actio = Reactio: the formula has the product q1 q2, so both charges feel the same size of force, entgegengesetzt, also when the charges differ. +8 and +2 µC, right one gets 0.4 N to the right: left one 0.4 N to the left.
+- Superposition: several charges: work out each force alone with Coulomb, then add as Vektoren (arrows with direction): same direction add, opposite subtract. 0.6+0.3 right = 0.9 N. 0.70 right, 0.25 and 0.15 left: 0.30 N right.
+- Row: +1 µC (x=0), +2 µC (0.2 m), -3 µC (0.4 m), force on the middle: left repels 0.45 N right, right attracts 1.35 N right: 1.80 N right. With +3 instead: 0.90 N left. +2, +1, +4 µC at 0, 0.3, 0.6 m: 0.2 right against 0.4 left = 0.2 N left. Charge in the middle between two equal charges: total 0.
+- Oblique forces on squared paper (1 Häuschen = 1 mN): move F2 so that its foot sits at the tip of F1 (length and direction stay). Total goes from the first foot to the last tip: add squares, left and down negative. (4|1)+(2|7) = 6 right, 8 up. (3|2)+(-5|-1) = 2 left, 1 up. Length with Pythagoras: sqrt(6^2+8^2) = 10 mN; adding the lengths is wrong. (5|0)+(-2|4): 5 mN. (8|-1)+(4|6) = (12|5): 13 mN.
+### From recall
+- p = m v: 80 kg, 7 m/s: 560 kg m/s; ball 0.4 kg with p = 6: 15 m/s; 4 kg at 2 right and 3 kg at 5 left: 8-15 = -7 (left). lambda 0.25 per h: T1/2 = ln2/lambda = 2.77 h. 50 bacteria at 3 h, 400 at 12 h: 3 doublings in 9 h: 3 h. 1200 U/min: f = 20 Hz, omega = 125.7 1/s. Bromine -7 to 59 °C: liquid over 66 K.
+- Thermoskanne: Doppelwand brakes Leitung and Strömung, hardly Strahlung (goes through empty space), so it is verspiegelt inside. Angriffspunkt = where the force arrow begins.
+### For B50 (from vector route, exam 19/19; trainer still open)
+- Every charge acts for itself; the forces are added as Vektoren, not as Beträge. Tip of the total: (2|0)+(2|-3) = (4|-3); (4|1)+(0|-4) = (4|-3); (1|2)+(3|1) = (4|3): each 5 mN with Pythagoras.
+- Sums: 4 and 2 µC, 30 cm: 0.799 N. 6 and 2 µC, 1.2 N: r = 0.300 m. 2 and 5 µC, 0.9 N: 0.32 m. 2.3 nC and -1.7 nC, 0.8 m: 5.49*10^-8 N. +2, +3, -1 µC at 0, 0.3, 0.6 m, force on the middle: 0.599 right + 0.300 right = 0.899 N right.
+- Factors: r x3: 0.36 -> 0.04 N; eps_r = 2: half; force to a quarter: double r; q1 x3, q2 x2, r x3: 6/9, 9 -> 6 N; q1 x3, q2 x2, r x2: 6/4, 2.4 -> 3.6 N.
+### For B28 (from "Guess first")
+- Gleichmässig rutschen: push = Reibung = mu*m*g: 100 kg, 0.6: 589 N; 120 kg, 0.4: 471 N; 60 kg, 0.3: 177 N.
+### From recall
+- Two equal cars, 2 m/s right and left: same Beträge, Impulse differ in the sign, sum zero. Thermoskanne brakes the heat flow in both directions (iced tea stays cold), it does not cool actively. Siedeverzug: a shake is enough and the water evaporates suddenly.
+- omega: f = 1 Hz gives 6.28 1/s; T = 2 s and 30 U/min both 3.14 1/s. Force arrow = length times Massstab: 4.2 cm at 15 N per cm = 63 N.
+
+## B51 Was ist ein elektrisches Feld?
+- Elektrisches Feld = Raum, in dem eine elektrische Ladung eine Kraft erfährt. Invisible; you notice it only by the Kraft on a charge. Every charge builds up a field around itself (stronger near the ball). The Probeladung is only the Messfühler: take it away and the field of the ball is still there.
+- Feldstärke E = F/q (Kraft on the Probeladung divided by the Probeladung). Unit N/C. At the same point E does not depend on the Probeladung: double charge = double force, quotient the same. 0.06 N, 2*10^-5 C: 3000 N/C. 0.008 N, 2*10^-6 C: 4000. 0.045 N, 3*10^-6 C: 15 000 N/C. 2 µC feels 0.01 N (E = 5000), 6 µC at the same point 0.03 N.
+- Turned round: F = q*E, q = F/E. 8 µC in 2500 N/C: 0.02 N = 20 mN. 5 µC in 4000: 0.02 N. 0.006 N in 2000 N/C: 3 µC. 0.012 N in 4000: 3 µC. 1 mN = 10^-3 N, 1 µC = 10^-6 C, 1 nC = 10^-9 C.
+- 1 N/C = 1 V/m (number stays the same). Why: 1 V = 1 J/C and 1 J = 1 N*1 m; divide by metre: N/C. Electric field of the Earth near the ground, fine weather: about 130 V/m on average; on 2*10^-6 C: 2.6*10^-4 N; 1.3*10^-3 N there: q = 10 µC.
+- Between two metal plates (at a Netzgerät) the field is the same everywhere: E = U/d (Spannung by Plattenabstand, d in METRES). 500 V, 2 cm: 25 000 V/m; on 4 nC: 10^-4 N = 0.1 mN. 200 V, 5 cm: 4000. 300 V, 1.5 cm: 20 000. 1200 V, 4 cm: 30 000 V/m, on 3 nC 9*10^-5 N = 0.09 mN.
+- Direction: E is a Vektor (Betrag and Richtung). Feldrichtung = direction of the force on a POSITIVE Probeladung. q > 0: E and F same direction. q < 0: opposite; Betrag E = F/|q|. Negative charge pulled left: E to the right. Field 5000 N/C down, q = -4 µC: 0.02 N up.
+- Field of a charged ball (from Coulomb F = k Q q/r^2, divide by q): E = k*Q/r^2, k = 8.99*10^9 N m^2/C^2 = 1/(4 pi eps0). Does not contain the Probeladung. r from the Mittelpunkt, in m. 2 nC, 30 cm: about 200 V/m. 5 nC, 15 cm: about 2000 V/m. Distance x2: 1/4; x3: 1/9 (900 -> 100 V/m); half: 4 times (800 -> 3200).
+- Superposition: each charge makes its own field; add as vectors E = E1 + E2 + ... (Parallelogramm), not the Beträge. Same direction: add; opposite: subtract (700 right, 1200 left: 500 N/C left); equal and opposite: 0 (middle between two equal positive charges).
+- Oblique on squared paper: foot of E2 at the tip of E1, add squares, left and down negative: (1|2)+(4|10) = (5|12); (-2|3)+(5|-1) = (3|2). Total = arrow from start to last tip, length with Pythagoras, times Massstab (1 Häuschen = 1000 N/C): 13 squares = 13 000 N/C; (-3|4): 5000; (6|5)+(2|10) = (8|15): 17 000. 3000 right and 4000 up: 5000 N/C.
+### From recall and explain (D19 11:35-12:48)
+- Block's own short words: Druck = senkrechte Kraft pro Fläche. Hydraulische Presse = zwei verbundene, mit Flüssigkeit gefüllte Zylinder mit Kolben verschiedener Fläche; verstärkt eine Kraft.
+- F*t = m(v - v0): 600 N for 0.02 s on 0.4 kg from rest: 30 m/s. Before: v0 = v - F t/m: 12 N, 2 s, 8 kg, v = 9: 6 m/s. Area in the F-t-Diagramm = Impulsänderung: 0 to 30 N in 2 s, then 3 s at 30 N: 30+90 = 120 N s.
+- F_r = 4 pi^2 m r/T^2 (30 kg, 5 m, 10 s: 59 N); T x2: a quarter. 1000 kg, 15 m/s, r 45 m: 5000 N. Clockwise, you are right of the middle: v down, a left.
+- Resultierende between 6 N and 20 N: F1+F2 = 20, F1-F2 = 6: 13 and 7 N. Boiling point about 1 °C less per 300 m: 4500 m: 85 °C.
+- Wet jacket: water has pushed out the enclosed Luft and conducts better. Two thin pullovers: resting air between the layers. Wind blows the warm air at the skin away. Dichtung at doors brakes Strömung; tight rooms still need Luftaustausch (damp, used air).
+### For B50 (from trainer, done)
+- 12 N, r x2: 3 N. 9 N, q2 x3, r x3: 3 N. +1, +1, -6 µC at 0, 30, 60 cm, on the middle: 0.0999*(1+6) = 0.699 N.
+### For B51 (from vector route, exam 18/18, trainer; block complete)
+- Superposition on the grid: (4|-2)+(4|-4) = (8|-6): 10 squares = 10 000 N/C; (3|1)+(1|2) = (4|3): 5000; (-3|0)+(0|-4): 5000.
+- 5 µC in 5000 N/C: 25 mN. 10 µC in 7000: 70 mN. 9 mN in 1000 N/C: 9 µC. 40 mN in 8000: 5 µC. 19 mN on 10 µC: 1900 N/C. -2 µC, 48 mN to the left: 24 000 N/C to the right. 1*10^-6 C in the Earth's field 130 V/m: 1.3*10^-4 N.
+### From recall and explain (D19 13:14-14:03)
+- 10 km = 10 000 m; 20 mm = 20 000 µm; 2 cm^3 = 2*10^-6 m^3.
+- Schlechter Wärmeleiter = Stoff, der Wärme kaum leitet (Luft, Holz). Guter Wärmeleiter = leitet Wärme gut (Metalle, Wasser, as the block says). Fat conducts badly: a whale's thick fat layer brakes the Wärmeleitung from body to water.
+- Cannon: total Impuls stays zero, it gets the same Impuls backwards (Rückstoss). Lamp 3 kg on two vertical cables: 29.43/2 = 14.72 N each.
+## B52 Feldlinien zeichnen und lesen (story done, exam open)
+- Feldlinien = Modell (idea of Michael Faraday) to show an electric field: Richtung and Stärke. No threads in space: only some are drawn, the field is also in the gaps, a charge between two lines feels a force too.
+- Drawing: put a Probeladung at many points, note the direction of the force each time, connect points whose directions fit.
+- Tangente = straight line that just touches the Feldlinie in a point; it gives the direction of the force on a POSITIVE charge there (not the Betrag, not the path). On a negative charge (Elektron) the force is exactly against the line. Elektron beside a positive ball: line away from the ball, force towards it.
+- Lines begin at positive charges (Quelle) and end at negative ones (Senke). Positive Punktladung: radial nach aussen; negative: radial nach innen.
+- Plus and minus side by side: Bögen from plus to minus, only the line exactly in the middle (joining the two centres) is gerade. Positive Probeladung between them (plus left, minus right): both forces to the right, they add up. Two equal positive balls: no line from one to the other, both are Quellen, lines bend away from each other; in the middle the forces cancel.
+- Liniendichte = Feldstärke: the closer the lines, the stronger the field. Away from a Punktladung they spread: field gets schwächer. Lines 2 mm apart at A, 6 mm at B: same charge feels the bigger force at A.
+- Feldlinien never cross (schneiden sich nie): at the crossing there would be two tangents = two directions, but each point has exactly one total force.
+- Elektrostatisches Feld: lines meet the surface of a charged (metal) ball senkrecht, 90 deg. Reason: a slanting field would have a part along the surface and push the charges sideways, they would not come to rest. The Erdfeld too is perpendicular to the ground near it.
+- Homogenes Feld = same strength and direction everywhere: parallel, equally spaced lines. Between two big, close, oppositely charged plates approximately homogen; only at the edge the lines bend outwards. Force on a charge there is the same everywhere, also closer to one plate.
+- Inhomogenes Feld = strength and direction (density of lines) change from place to place, e.g. around a Punktladung (Radialfeld).
+### From recall and derivation (D20 09:05-10:13)
+- Derivation Grenzwinkel (B33), order: F_H = m g sin a; F_R = mu m g cos a (biggest Haftreibung); in the Grenzfall both equal: m g sin a = mu m g cos a; divide by m g: sin a = mu cos a; divide by cos a: tan a = mu. Wrong lines: F_H = m g cos a (that is F_N), tan a = mu m g, sin a = mu.
+- Box 6 kg with parcel 2 kg on it: F_N of the ground = 8*9.81 = 78.48 N. Ski on a slope: F_N perpendicular away from the slope.
+- Press 3 and 90 cm^2, small piston 45 cm down: big one rises 45*3/90 = 1.5 cm. Real press: a bit less force because of Reibung. 350 000 Pa = 3.5 bar. Stamp pressed at a slant: less pressure, only F perpendicular counts.
+- Table legs with 1/5 of the area: pressure x5. Water column 0.02 m^2, 3 m: 60 kg. Mars g = 3.7: 180 kg weigh 666 N. g = F_G/m: 60 N / 2.5 kg = 24 m/s^2.
+
+### For B52 (exam 15/15, block complete)
+- Exam words: Plattenkondensator = the two big charged plates close together; field between them approximately homogen (big plates, small distance). Inhomogen: direction and density change from place to place.
+### From trainer B4, explain B50, recall (D20 10:14-11:40)
+- 69 000 000 = 6.9*10^7. (3*10^7)(2*10^-1) = 6*10^6. 5 µm = 5*10^-6 m = 5*10^-9 km.
+- eps_r: Materialkonstante; in the medium eps0*eps_r replaces eps0; vacuum 1. eps0 = Naturkonstante 8.854*10^-12 As/(Vm).
+- p = F/A: 80 kg on 0.2 m^2: 784.8 N, 3924 Pa (never put in the mass directly). A = F/p: 240/60 000 = 0.004 m^2 = 40 cm^2. 250 cm^2 = 0.025 m^2. h = p/(rho g): 117 720/9810 = 12 m (kPa into Pa first).
+- Press: Flächenfaktor also for loads in kg: area x50: 3 kg holds 150 kg.
+- Sine is never bigger than 1, Hypotenuse in the Nenner. Triangle 5, 12, 13, alpha opposite 5: cos = 12/13 = 0.923. Rope at 40 deg, horizontal part 100 N: F = 100/cos 40 = 130.5 N.
+- Gewichtskraft always points to the ground, also on a slope or while a ball rises. Spring: 250 N/m * 0.06 m = 15 N.
+
+## B53 Gerader Leiter, Spule und Elektromagnet (story done, exam open)
+- Hans Christian Ørsted (Däne) 1820: a current deflects a Kompassnadel. Every electric current produces a Magnetfeld. Before that magnetic fields were known only from magnets.
+- Gerader Leiter: Feldlinien = konzentrische Kreise around the wire, in planes senkrecht to the wire. A compass needle lies along the circle (not towards the wire, not parallel to it). Further out the lines are further apart.
+- Rechte-Faust-Regel: thumb = technische Stromrichtung (plus to minus), bent fingers = Feldrichtung. Electrons flow the other way (minus to plus), do not point the thumb after them. Current up (towards the viewer, dot), seen from above: gegen den Uhrzeigersinn. Current down: im Uhrzeigersinn. Reversing the current reverses the Umlaufsinn.
+- Horizontal wire, current to the north: above the wire field to the east, below to the west, on the east side down. Current to the south: above to the west.
+- B = magnetische Flussdichte: how strong the magnetic field is, unit Tesla (T); 1 µT = 10^-6 T; at wires usually µT.
+- Gerader Leiter: B = mu0 mu_r I/(2 pi r), in air mu_r about 1; mu0 = 4 pi*10^-7 Vs/(Am) (magnetic constant). Short: B = 2*10^-7 * I/r, r in METRES. 5 A, 0.05 m: 20 µT. 10 A, 2 cm: 100 µT. 8 A, 4 cm: 40 µT.
+- B ~ I and B ~ 1/r (umgekehrt proportional, curve is a Hyperbel): distance x2 half, x3 a Drittel (not a ninth, that is 1/r^2 as with Coulomb), x4 a quarter. 100 µT at 2 cm: 25 µT at 8 cm. 15 µT at 12 cm: 45 µT at 4 cm.
+- Two changes: current times a, distance times b: B times a/b. 30 µT, I x4, r x3: 40 µT. 40 µT, I x3, r x2: 60 µT (factor 1.5).
+- Distance wanted: r = 2*10^-7*I/B. 6 A, 24 µT: 5 cm. 9 A, 30 µT: 6 cm.
+- Lange Spule: the fields of the Windungen add up, inside homogen (parallel, equally dense lines). B = mu0 mu_r n I/l, n = Windungszahl, l = length of the coil in m; air mu_r = 1. 500 turns, 0.25 m, 2 A: 5.03 mT; 1000 turns: 10.05 mT. 600 turns, 0.3 m, 1.5 A: 3.77 mT.
+- B of the coil ~ I, ~ n, ~ 1/l (pulled to double length: half). Querschnittsfläche is not in the formula: a thicker coil has the same field inside.
+- Current wanted: I = B l/(mu0 n). 2 mT, 400 turns, 0.2 m: 0.8 A; 800 turns: 0.4 A. 3 mT, 500 turns, 0.25 m: 1.2 A.
+- Eisenkern: iron is ferromagnetisch, its Weiss'sche Bezirke line up, the field gets mu_r times stronger. 5 mT, mu_r 100: 0.5 T. 2 mT, mu_r 300: 0.6 T. Ferromagnetisch: Eisen, Cobalt, Nickel, Ferrite (mu_r much bigger than 1, about 4 to 15 000). Kupfer, Aluminium, Glas practically do not strengthen the field (stays 5 mT).
+- Sättigung: iron is gesättigt at about 2 T (all Weiss'sche Bezirke lined up), then it does not strengthen further. 0.01 T with mu_r 1000 does NOT give 10 T. So MRT uses supraleitende Spulen without iron core.
+- Elektromagnet = Spule + Eisenkern: schaltbar, strength regelbar by the current, two poles like a Stabmagnet; reversing the current swaps N and S. A Dauermagnet cannot be switched off.
+- Uses: Relais (coil pulls a piece of iron, this closes or opens a contact: small current switches a big one), Türöffner, Klingel, Lasthebemagnet on cranes, Magnetschienenbremse, Schrottsortierung.
+### For B53 (from "Guess first", exam 19/19; trainer still open)
+- Erdmagnetfeld: about 50 µT = 0.05 mT. Cable 10 A, 20 cm: 10 µT; 100 A, 2 m: 10 µT: a few metres from a line the Erdfeld is already stronger.
+- Coil 700 turns, 25 cm, 1 A: 3.52 mT; 1000 turns, 45 cm, 2 A: 5.585 mT. Eisenkern makes it again hundert- bis tausendmal stronger: 400 turns, 0.2 m, 1 A, mu_r 200: 0.50 T.
+- 27 A, 30 µT: r = 18 cm; 20 A, 40 µT: 10 cm. 120 µT, I x2, r x3: 80 µT. Current to the east: above the wire the field points south.
+### From recall and "Find the mistake" (D20 12:05-12:56)
+- B29: sin a = G/H gives G = H sin a (never H/sin a): a Kathete is never longer than the Hypotenuse. H 60, sin 0.8: 48. Check with the Grenzfall: sin 0° = 0 (flat ramp, no Hangabtrieb), cos 0° = 1.
+- Sign (4 kg) in the middle of a rope, both halves 25° below horizontal: 2 F sin a = m g, F = 39.24/(2 sin 25°) = 46.4 N.
+- Manometer 0 bar relative (flat open tyre) = same pressure as outside, absolute about 1 bar. F = p A: 400 kPa on 0.005 m2: 2000 N. Flap 0.2 m2, 5 m deep: 49 050 Pa, 9810 N. A longer lake, same depth: same pressure at the dam.
+- Spring 15 cm, D = 120 N/m, 6 N: 5 cm longer = 20 cm. In the F-Delta x diagram the slope is D: steeper = harder.
+- Book 10 N pressed down with 5 N: F_N = 15 N. Normalkraft = Kontaktkraft, gone at once without contact; the Gewichtskraft acts without touching.
+## B54 Reflexionsgesetz: Einfallswinkel = Reflexionswinkel (story done, exam open)
+- Einfallslot (Lot) = helper line perpendicular (senkrecht) to the mirror at the point where the ray hits (Auftreffpunkt). Einfallswinkel alpha and Reflexionswinkel alpha' are BOTH measured to the Lot, never to the surface.
+- Reflexionsgesetz: alpha = alpha'. The reflected ray leaves on the other side of the Lot. Einfallender Strahl, Lot and reflektierter Strahl lie in one plane (Ebene). Perpendicular hit: both angles 0° (not 90°), the ray runs back in itself along the Lot.
+- Most frequent mistake: angle to the surface given. First convert: alpha = 90° - angle to the surface. 50° to surface: 40°; 65°: 25°; 18°: 72°. Reflexionswinkel 55°: 35° to the surface.
+- Angle between the two rays = 2*alpha (35°: 70°). Surface 70°: alpha 20°, between 40° (not 2*70). Backwards: halve, then 90° minus: 80° between: alpha 40°, surface 50°; 64°: alpha 32°, surface 58°. Laser turned from 20° to 35°: alpha' = 35°.
+- Reflexion = part of the light that hits a surface is thrown back. Smooth surfaces (glass, calm water) show mirror images (Spiegelbilder). Rough ones (paper, cloth, concrete) throw light in all directions: no image. Wind on the lake: surface no longer smooth, image gone, but the law still holds at every point.
+- Diffuses Licht / diffuse Beleuchtung = soft light from many directions, hardly dazzles; glass panes are seen better (big light ceiling) than under strong spots, which make disturbing reflexes.
+- Curved mirrors: Hohlspiegel, Wölbspiegel, Parabolspiegel (e.g. in a Scheinwerfer): the same law at each point, only the Lot points in another direction everywhere, so parallel rays leave in different directions.
+- Squares (Häuschen): the part along the mirror stays, the part perpendicular to it turns round. Horizontal mirror: 3 right, 4 down becomes 3 right, 4 up; 5 right 2 down: 5 right 2 up. Vertical mirror (wall): 4 right 1 up becomes 4 left 1 up. Slope stays: 6 right 3 down, then after 10 right it is 5 up.
+- Angle from squares: tan = Gegenkathete/Ankathete. To the Lot (horizontal mirror): tan alpha = waagrecht/senkrecht (opposite the angle lies the horizontal piece). 3 and 4: tan alpha = 0.75, alpha = tan^-1(0.75) = 36.9°. 6 right 2 down: tan = 3. 2 right 5 up: 22°; 5 right 3 down: 59°; 4 and 4: 45°.
+- tan^-1 = arctan = Umkehrtaste (SHIFT or 2nd, then tan). Calculator on Grad/DEG: tan^-1(1) = 0.785 means it is not on DEG. Swapped numbers give the angle to the surface: tan^-1(4/3) = 53°, check 37° + 53° = 90°.
+- Reflected at 40° to the Lot, rises 5 cm: horizontal 5*tan 40° = 4.2 cm.
+- Rückstrahler (bike): smooth outer faces and prisms (Prismen) inside send light back the way it came, also when it comes in at a slant. Two mirror faces at a right angle: after two reflections the light runs back parallel, whatever the angle. A plane mirror sends light back only when hit exactly perpendicularly, otherwise to the other side of the Lot. So a driver sees the bike earlier.
+### For B49 (from explain), B53 (trainer done, block complete), From recall (D20 12:56-13:16)
+- Verdunstungskälte = cooling because evaporating liquid takes the Verdampfungswärme from its surroundings.
+- 17 A, 2 cm: 170 µT. 80 µT, I x3, r x2: 120 µT. Coil 200 turns, 20 cm, 2 A, mu_r 300: 0.754 T (Sättigung ignored).
+- 2700 N, at most 6000 Pa: A = F/p = 0.45 m2. 11 000 m deep in the sea: about 108 MPa. Steeper ramp: F_N = m g cos a gets smaller, Hangabtriebskraft bigger; 15 kg, 25°: 133.4 N. Spring 40 N/m, 12 cm, body at rest: 4.8 N, 0.49 kg.
+### For B54 (from vector route, exam 18/18; trainer still open), D21 09:00-09:51
+- Horizontal mirror, squares: comes from 1 right 5 up: goes to 1 left 5 up, alpha = tan^-1(1/5) = 11°. From 4 right 2 up: 4 left 2 up, 63°. From 2 left 5 up: 2 right 5 up, 22°.
+- Rays perpendicular to each other: alpha = 45°. 110° between the rays: alpha 55°, 35° to the surface. 26° between: 13°, 77° to the surface. 25° to the surface: 130° between; 16°: 148°.
+### From recall, B34 (area exercise), B53 (explain)
+- Stretching a spring further from s1 to s2 (F-s diagram): work = rectangle + triangle on top = 1/2 D s2^2 - 1/2 D s1^2. 400 N/m, 0.3 to 0.4 m: 12 + 2 = 14 J (32 - 18). 500 N/m, 0.2 to 0.4 m: 20 + 10 = 30 J. 200 N/m, 0.2 to 0.4 m: 12 J. The force grows, so every further cm costs more.
+- Ramp made steeper: Gewichtskraft keeps size and direction (straight down), only the split into components changes. 24.525 N: m = F_G/g = 2.5 kg; 7 kg: 68.67 N.
+- q_S has kJ/kg without K because the temperature stays constant in the Phasenwechsel (no delta T to divide by).
+- Sättigung = state in which a Ferromagnet does not strengthen the field further (iron about 2 T). Elektromagnet = coil, mostly with iron core, field made by the current and switched on and off with it.
+## B55 Brechungsgesetz von Snellius (story done, exam open)
+- Brechungsindex n = c0/c = speed of light in vacuum / speed in the material, no unit. Big n = slow light. Vacuum 1, every material n > 1. Air 1.0003 (calculate with 1.00), water 1.33, glass about 1.5, diamond about 2.4. Diamond: 3/1.24 = 2.42 (powers of ten cancel). n = 1.5 is faster than n = 2.0.
+- Light has 1/n of the vacuum speed: glass 1/1.5 = 66.7 %, diamond 1/2.4 = 42 %.
+- Optisch dichter = bigger n; dünner = smaller n. Into the denser medium: zum Lot hin (beta < alpha; air to water). Into the thinner one: vom Lot weg (beta > alpha; glass to air, glass to water). Same n (glass 1.5 in oil 1.5): no bend; only the difference counts.
+- Brechungsgesetz (Willebrord Snellius, 1621): n1 sin a = n2 sin b; a = Einfallswinkel, b = Brechungswinkel, both to the Einfallslot, NOT to the surface (given 35° to the surface: a = 55°). Also sin a/sin b = n2/n1 = c1/c2 (= v1/v2). Incoming ray, Lot, refracted ray lie in one plane.
+- Hits perpendicularly (90° to the surface = 0° to the Lot): sin 0 = 0, goes straight on without bend.
+- Method: sin b = n1/n2 * sin a, then b = sin^-1 (= arcsin; SHIFT or 2nd, then sin), calculator on DEG. sin b = 0.5: 30°. Check: zum Lot or weg fits n?
+- Air to water: 40° -> 28.9°; 50° -> 35.2°. Air to glass 1.5: 30° -> 19.5°; 55° -> 33.1°. Water to air: 20° -> 27.1°; 30° -> 41.7°; 35° -> 49.7°; 28.9° -> 40° (the path is reversible, same equation both ways). Water to glass 50° -> 42.8°. Glass to water 35° -> 40.3°.
+- Unknown material from air: n = sin a/sin b. 50°, 30°: 1.53. 60°, 35°: 1.51 (could be glass).
+- Speeds: smaller angle to the Lot = slower light. v2 = v1*sin b/sin a. Plastic block 50°/30°: 3e8*0.5/0.766 = 1.96e8 m/s. 45° -> 25° from air: 1.79e8 m/s. a = 30°, b = 50°: v2 is bigger, 1.53 v1.
+- Totalreflexion: calculation gives sin b > 1 (impossible), so no refracted ray, all light is reflected. Water to air 60°: 1.33*0.866 = 1.15. Glass to air 50°: 1.15. Only possible into the SMALLER n (glass to water yes; air to glass, water to glass, air to water no).
+- Grenzfall: b = 90°, sin b = 1, ray runs exactly along the surface: sin a = n2/n1. Glass to air 41.8°, water to air 48.8°, glass to water 62.5°. Below it is refracted, above it all is reflected.
+- Atmosphere: denser at the bottom, n slightly bigger there, light is refracted bit by bit, path bends towards the earth. So the Sun is still seen when it is slightly under the horizon; a star near the horizon appears a bit too high. Similar: flicker (Flimmern) above hot roads. Moon has no atmosphere: Sun disappears exactly at the horizon.
+### From trainers B36, B54 (block complete) and recall (D21 09:52-11:33)
+- 514 K = 240.85 °C; 21 °C + 46 K = 340.15 K; 86 °C times 3 (absolute): 804.3 °C. Ray 76° to the mirror surface: 28° between the rays.
+- Horizontal pull, constant speed: F = mu m g. 8 kg, 19.62 N: mu 0.25. Sledge 5 kg + child, 29.43 N, mu 0.1: 30 kg together, child 25 kg. Ramp: max friction = mu m g cos a (3 kg, 15°, 0.5: 14.2 N).
+- 0.75 kg ice melting: 250.5 kJ. 0.5 kg ice 0 °C to water 40 °C: 167 + 83.6 = 250.6 kJ. 835 kJ melt 2.5 kg. Evaporating 1 kg water takes about 6.8 times the energy of melting 1 kg ice (2257/334). Stronger heating of melting ice: melts faster, stays 0 °C. Same heat and mass, c 4 times smaller: Delta T 4 times bigger. 1500 W for 4 min = 360 kJ.
+- Olive oil c about 2, water 4.2 kJ/(kg K): 1 kg oil needs about half the heat for the same warming; c says nothing about boiling or "contained heat". Freikörperbild: never draw the table AND the Normalkraft (counted twice).
+### For B55 (from derivation, exam 19/19; trainer still open), B51, B24, B34 (D21 11:46-12:37)
+- Order of a refraction calculation: Brechungsgesetz, solve for sin b = n1 sin a/n2, put numbers in, Arkussinus. Air to diamond 2.42, 70°: sin b 0.388, b = 22.8°. Air to glass 50°: 0.511, 30.7°. 65°: 0.604, 37.2°.
+- Wrong lines: n1 cos a = n2 cos b (angles are to the Lot, so sine); n2 and n1 swapped (b would get bigger in the denser medium); b = 50°/1.5 = 33.3° (the law holds for the sines, not for the angles). In the denser medium the angle to the Lot is smaller.
+- Exam: water to glass 30°: 26.3°. n 1.6 to 1.9, 15°: 12.6°. n 1.3 to air, 25°: 33.3°. Air to 1.5, 35°: 22.5°. Glass to air 30°: 48.6°. Air 45°/28°: n = 1.51; 30°/19.5°: 1.50. Water: 75.2 % of c0. sin a/sin b = c1/c2: b < a means c2 < c1. Frequent mistake: calculator on RAD instead of DEG.
+- B51 in the block's words: N/C = Einheit der Feldstärke, Newton pro Coulomb, equal to V/m. Probeladung = kleine Ladung q, with which one measures the force and so the field at a point.
+- Work in a tensioned spring: W = 1/2 F s, so F = 2W/s. W = 1/2 m v^2 - 1/2 m v0^2: plus 1/2 m v0^2, times 2, divided by m, root: v = sqrt((2W + m v0^2)/m). Undo from the outside in; opposite of square is the root.
+- Elektronisches Thermometer in order: temperature of the Fühler rises, Widerstand of the Heissleiter sinks, at constant Spannung the current rises, display shows it digitally.
+## B56 Bausteine des Atoms und Aufbau des Kerns (rm-physik-physik-47-1; story done, exam open)
+- Atom = Hülle (electrons, negative) + Kern (protons and neutrons, positive). Atom radius about 10^-10 m, Kernradius about 10^-15 m: Kern : Atom about 1 : 100 000. Kern 1 mm: atom 100 m; 3 mm: 300 m; atom 200 m: Kern 2 mm. An atom is almost only leerer Raum.
+- Nukleonen = protons + neutrons. One is about 1800 times as heavy as an electron; over 99.9 % of the mass is in the Kern. Masses: m_P = 1.673*10^-27 kg, m_N = 1.675*10^-27 kg (Neutron a tiny bit heavier). He nucleus (4 nucleons) = about 7200 electrons.
+- Rutherford: team shot positive Alphateilchen at a thin Goldfolie. Almost all flew straight through (atom almost empty), few strongly deflected, some thrown back (came very near a heavy, positive Kern; electrons are far too light). So mass and positive charge sit in a tiny Kern. End of the older "Rosinenkuchen" picture (electrons in a positive dough). Neutron: James Chadwick, only 1932, hidden so long because it has no charge.
+- Symbol: top left Massenzahl A = all nucleons; bottom left Kernladungszahl Z = protons (chemistry: Ordnungszahl), Z fixes the element. A = Z + N, N = A - Z. Fe 56/26: 30 n; C 12/6: 6; U 235/92: 143; 53 p + 78 n: A 131; 8 p + 10 n: 18. Exception: normal hydrogen H-1 is a single proton, no neutron.
+- Isotope: same Z, different N = same element. Chemically almost the same, because the Hüllen have equally many electrons. Same A or same N alone is not enough. (17p 18n and 17p 20n are Isotope.)
+- Charge: proton +e, neutron 0, electron -e, e = 1.602*10^-19 C. Kern: Q = Z e; Z = Q/e. Neutral atom: electrons = Z. O (Z 8): 12.82*10^-19 C; 17.622*10^-19 C: Z = 11 (Natrium); He nucleus 2e; Fe 26 electrons.
+- Kernmasse about Z m_P + N m_N (do not swap the two masses). He-4: 6.696; tritium (1 p, 2 n): 5.023; Li-7 (3 p, 4 n): 11.72, all *10^-27 kg.
+- Kernradius: R = r0 * A^(1/3), r0 about 1.21 fm, 1 fm = 10^-15 m. A 27: 3.63 fm; 125: 6.05 fm; 100: 5.6 fm; 200: 7.1 fm (double A is not double radius). A 27 times: R 3 times; 64 times: 4 times. Volume grows like the number of nucleons, so the density is about the same in all Kerne. Calculator: cube root key or ^(1/3) with brackets.
+- Model/scale: Massstab = new size / real size, then times the other real size. Kern A 100 to 1 cm: 0.01/(5.6*10^-15) = 1.8*10^12; atom 10^-10 m gets about 180 m. Kern 1 mm: 18 m.
+### For B55 (trainer 3/3, block complete)
+- c/c0 = 1/n: n 1.6: 62.5 %. n = sin a/sin b: 35°, 18.6°: 1.80. Border case b = 90° from the substance into air: sin a = 1/n; n 1.4: 45.6°.
+### For B56 (from "Guess first", exam 19/19; trainer still open), B5 (from "Guess first")
+- Scale with nucleus: Pb-208 to 1 cm, atom radius 0.15 nm: 209 m. O-16 to 2 cm: 984 m. U-238 to 2 cm: 400 m. (Kernradius first with r0 A^(1/3), then new/real * atom radius.) "Eine Murmel mitten in einer riesigen leeren Kugel."
+- There with 80 km/h, back with 40 km/h, same way: average 53.3 km/h = whole way / whole time. The slow part takes more time and counts more; always below the mean value of the speeds.
+- Boat across the river: speeds at right angles add with Pythagoras, then times time: 4 and 3 m/s: 5 m/s, 2 min: 600 m; 8 and 1 m/s: 967 m. Less than the sum of the amounts.
+- C-12 nucleus mass 2.0088*10^-26 kg; Z 26, N 32: 97.098*10^-27 kg. A 64: 4.84 fm. A 8 times: radius 2 : 1.
+### For B56 (trainer 3/3, block complete)
+- Model Kern 16 mm across, 1 : 100 000: atom 1600 m. Z 29, N 33: 103.79*10^-27 kg. Radius ratio R2/R1 = (A2/A1)^(1/3): 64 and 216: 6/4 = 1.5.
+### From recall (D22 09:07)
+- Probeladung = small charge q with which you measure the force and so the field at a point. E 4000 N/C, F 0.012 N: q = F/E = 3 µC. Ramp at constant speed: 900 J work, 620 J Hubarbeit: 280 J Reibungsarbeit (no Beschleunigungsarbeit). Work only if the object moves in the direction of the force (holding, pushing a wall, propping a shelf: none). Child 30 kg, 2.5 m: 735.75 J.
+## B57 Warum es die Kernkraft braucht (rm-physik-physik-47-2; story done, exam open)
+- Puzzle: protons in the Kern are all positive and repel each other electrically (Coulomb-Kraft), only that force would drive them apart. Yet stable Kerne with many protons exist (Fe, Pb). So there must be another attracting force, stronger than the repulsion: the Kernkraft. Strongest argument for it: Kerne with several protons are stable. (Not gravitation; neutrons are not negative.) Without it only the simple Wasserstoffkern (a single proton) could exist.
+- Acts between ALL Nukleonen: p-p, p-n, n-n. ladungsunabhängig, so the Neutron joins in. Electric repulsion only between proton and proton.
+- Origin: every proton and neutron consists of 3 Quarks, held by the starke Wechselwirkung. Almost all of it acts inside; a small rest acts outwards = Kernkraft (Restwirkung), it glues neighbouring Nukleonen. He nucleus (4 Nukleonen): 12 Quarks. Electrons have no Quarks, do not feel the Kernkraft; the electric attraction of the positive Kern holds them.
+- Range: only about one Nukleonendurchmesser, about 1 fm: attraction only from direct neighbours. Coulomb-Kraft: about 100 times weaker, but reaches far: repulsion from all protons in the Kern. Kernkraft = stark, kurzreichweitig, ladungsunabhängig. Neighbouring protons: 20 000 N Kernkraft, about 200 N Coulomb. At 10 fm only the Coulomb repulsion is left. Proton at the edge of a big Kern: pulled by neighbours only, pushed by all protons.
+- Limit: more protons = more total repulsion, attraction does not grow in the same measure (only neighbours). Above Z = 82 (Blei) all Kerne are instabil: the first is Z = 83. Neutronen help: they attract through the Kernkraft but repel nobody. Heavy Kerne need more neutrons than protons (Pb-208: 126 n, 82 p, 44 more). Without neutrons no Kern with several protons holds.
+- Bindungsenergie = energy needed to take a Kern completely apart into Nukleonen; the same energy is set free when the Kern forms from its Nukleonen. Mostly about 8 MeV per Nukleon; most strongly bound: Ni-62 with 8.795 MeV. Total = number of Nukleonen * value per Nukleon: 50*8 = 400 MeV; Ni-62: 545.3 MeV; U-238: 1802/238 = 7.57 MeV per Nukleon (more weakly bound than Ni). 1 MeV = one million Elektronvolt, 1 keV = a thousand.
+### For B57 (exam 15/15 on D22, block complete)
+- 56 Nukleonen, 8.8 MeV each: 56*8.8 = 492.8 MeV in total. Above Z = 82 too big Coulomb repulsion of all protons (Z = 90: none stable).
+### From recall (D22 10:04-11:36)
+- A repels B and B repels C: all same sign, so A and C repel. Only opposite charges attract each other.
+- epsilon_r = force in air / force in the liquid at the same distance (2.4/0.6 = 4), it stands in the denominator. One charge doubled, distance tripled: factor 2/3^2.
+- Field stays when the Probeladung is removed (it only measures). Same point, triple charge: E the same, force triple. F = q E: 8 microC, 2500 N/C: 20 mN. Plates 4 cm, 1200 V, 3 nC: 0.09 mN. Negative charge: field opposite to the force.
+- mu from heat: F_R = W/s, mu = F_R/F_N (360 J, 6 m, 200 N: 0.3). Slope: F_R at most mu*F_G*cos a (0.3*50*0.6 = 9 N). Angle over 90 deg: work negative.
+- F_H on the grid lies along the ramp, the rest is perpendicular, together F_G: (3|-1) + (-3|-9) = (0|-10).
+## B58 Gesetze als Formeln: Proportionalität und Parameter (rm-physik-physik-51-1; story done, exam open)
+- Hooke: F = D*Delta l, Delta l = F/D, D = F/Delta l. D = Federsteifigkeit in N/m = force per metre of Verlängerung, the Proportionalitätsfaktor. F-Delta l graph: straight line through the origin = proportional. ALWAYS cm into m first (typical mistake: 200*2 = 400 N instead of 200*0.02 = 4 N). 6 N, 400 N/m: 1.5 cm; 150 N/m, 6 cm: 9 N.
+- With a mass: first F = m*g, then F/D. 2 kg, 300 N/m: 19.62/300 = 0.0654 m = 6.54 cm. On the Moon g is smaller: less stretch.
+- Only the Verlängerung is proportional, not the whole length: 12 cm without load, 14 cm at 5 N, so 16 cm at 10 N. 4 N 3 cm, so 10 N 7.5 cm (factor 2.5).
+- Energy in a spring: W = (D/2)*x^2, x in m. Quadratic: x doubled, energy 4 times (force only 2 times); 25 times energy: 5 times x; 3 -> 12 cm: 16 times (2 J -> 32 J). 500 N/m, 4 cm: 0.4 J.
+- Ohm: R = U/I, U = R*I, I = U/R (Merkhilfe URI). R constant: I proportional to U. 6 V, 0.3 A: 20 Ohm; 12 V, 0.4 A: 30 Ohm; 47 Ohm, 0.2 A: 9.4 V; 5 V 0.25 A, so 0.6 A needs 12 V.
+- Boyle-Mariotte (temperature and Stoffmenge constant): p*V = const, p1 V1 = p2 V2, p2 = p1 V1/V2. Umgekehrt proportional: p ~ 1/V, factor 3 at V gives 1/3 at p. p-V graph: Hyperbel, falls, never reaches the axes; rectangles p*V are equally big. 2 bar 30 mL -> 12 mL: 5 bar; 1.2 bar 50 -> 20 mL: 3 bar; 3 bar 4 L -> 0.8 bar: 15 L. Test a table: product always the same (2 L 6 bar, 4 L 3 bar).
+- Faktor-Denken: proportional = same factor; umgekehrt proportional = Kehrwert of the factor.
+- Table without formula, y = a*x^r: see what doubling x does to y: factor = 2^r. 2: r = 1 proportional; 4: r = 2 quadratic; 8: r = 3; 16: r = 4; 1/2: r = -1 umgekehrt proportional; 1.41: r = 1/2 root. Tripling x: 3^r. Vorfaktor a = y at x = 1 (1^r = 1). x 1,2,4 / y 3,12,48: y = 3x^2; y 2,16,128: y = 2x^3; halves and y(1) = 6: y = 6/x; 1.41 and y(1) = 5: y = 5*sqrt(x), not sqrt(5x).
+- Allgemeines Gasgesetz: p*V = n*R_m*T (n Stoffmenge, T in kelvin, R_m a fixed number). Hold two quantities fixed: the other two on different sides = proportional, on the same side = umgekehrt proportional. T, n fixed: Boyle-Mariotte. p, n fixed: V ~ T Gay-Lussac. V, n fixed: p ~ T Amontons (closed steel bottle in the sun: pressure rises; 300 K 2 bar -> 450 K 3 bar). p, T fixed: V ~ n. V, T fixed: p ~ n.
+- Mechanische Spannung sigma = F/A (force per Querschnitt). Double A: half sigma. 60 N on 1.5 mm2: 40 N/mm2.
+- Dehnung epsilon = Delta l/l0 (Verlängerung / Ausgangslänge). sigma = E*epsilon. E = Elastizitätsmodul, depends only on the material (thick and thin wire of the same steel: same E, but not same D or same Dehnung at the same force). sigma-epsilon curve starts as a straight line, E = its slope.
+- Put in: F = (E*A/l0)*Delta l, that is Hooke again with D = E*A/l0. The pulling force is not in D. Factor of D = factor of A / factor of l0: 2 times A, 4 times l0: 0.5; half length, 3 times A: 6. Shorter and thicker = stiffer.
+- 1 mm2 = 10^-6 m2 (0.5 mm2 = 5*10^-7 m2), not 10^-3. Steel E = 2*10^11 N/m2: 1 mm2, 2 m: D = 10^5 N/m, 50 N gives 0.5 mm; 0.5 mm2, 4 m, 100 N: D = 25 000 N/m, 4 mm.
+- Resistance of a wire: R = rho*l/A, rho = spezifischer Widerstand of the material. Rearranging from outside to inside: times A, then divide: l = R*A/rho, A = rho*l/R. Undo times with divided, plus with minus, square with root. 2 Ohm, 0.5 mm2, rho 0.02 Ohm mm2/m: 50 m.
+### For B58 (from "Guess first", exam 19/19, trainer 3/3 on D22; block complete)
+- Diver's air bubble (same T): 4 L at 2 bar gives 8 L at 1 bar; always breathe out when coming up, the air in the lungs expands too. Mass on a spring: Delta l = m*g/D: 5 kg, 400 N/m: 12.3 cm; 1 kg: 2.5 cm (g = 9.81).
+- W = D/2 x^2: 3 times the stretch = 9 times the energy. Half A and half l0: D stays the same.
+### From "Find the mistake" (B5 vectors, D22)
+- AB = end minus start, negative coordinates in brackets: y = 2-(-2) = 4. Length: root of the squares, (-4)^2 = +16: (2|-4|4) has length 6.
+
+## B59 Gültigkeitsbedingungen: Wann gilt ein Gesetz? (rm-physik-physik-51-2; story done, exam open)
+- Hooke only in the elastischer Bereich. Elastisch: after letting go the spring has its old length again (however far it was stretched: 10 -> 25 -> 10 cm is elastic). Stays longer = plastisch verformt (even if nothing tore): F = D*Delta l with the old D no longer allowed. F-Delta l graph: straight line up to the Elastizitätsgrenze, then the spring stretches much more; unloading does not lead back to zero. Fails also at Bruch.
+- Hooke is meant for small deformations: roughly under 3-8 %; steel: Elastizitätsgrenze under about 1 % Dehnung. Also at strong Stauchen the line fails: by the formula a rod would become 0 long, in reality that needs infinite Spannung.
+- Dehnung epsilon = Delta l/l0, both in the same unit, times 100 = %. 1 mm on 2 m: 5*10^-4 = 0.05 %; 2 mm on 4 m: 0.05 %; 5 mm on 2.5 m: 0.2 %. Backwards Delta l = epsilon*l0: 0.5 % of 3 m = 15 mm, of 6 m = 30 mm; 0.4 % of 5 m = 20 mm.
+- Ohm: R = U/I is first only a definition (can always be calculated). The content of the law: this value stays CONSTANT. Holds only in narrow limits, e.g. metals at constant temperature. Test: compare U/I at two points: 2 V/0.1 A and 6 V/0.3 A both 20 Ohm = ohmsch.
+- Glühlampe is not ohmsch (nichtlineares Bauteil): U/I grows with U (4 V/0.1 A 40 Ohm, 10 V/0.2 A 50 Ohm; 3 V/0.15 A 20, 12 V/0.3 A 40), I-U curve gets flatter. Reason: hot metal conducts worse, R rises, so less current than Ohm says.
+- Cool metal wire: R constant. 4 V 0.2 A: R 20 Ohm, 7 V gives 0.35 A; 5 V 0.25 A, 8 V gives 0.4 A.
+- Diode: under about 0.6 V almost no current, above it rises steeply; not ohmsch. Kennlinie = line of current against voltage; ohmsch: straight line through the origin; diode: curved. Differentieller Widerstand = Delta U/Delta I (the CHANGES, not U/I): 0.70 V 0.02 A, 0.75 V 0.07 A: 1 Ohm.
+- Boyle-Mariotte p1V1 = p2V2: only at constant temperature (isotherm = same temperature, Greek; the isothermal special case of the gas law), constant Stoffmenge (no leak, else fewer particles) and ideal gas. Fast compression warms the air: not exact; half volume then gives MORE than double pressure.
+- Ideales Gasgesetz: V = n*R_m*T/p, R_m = 8.314 J/(mol K), T in kelvin (°C + 273.15), p in pascal, result in m3 (times 1000 = L). 2 mol, 300 K, 100 000 Pa: 0.0499 m3 = 49.9 L; 3 mol 74.8 L; 4 mol about 100 L. Helium at room temperature and normal pressure is thin enough. T = 27 put in = mistake, must be about 300.
+- All change, same amount of gas: p1V1/T1 = p2V2/T2, p2 = p1V1T2/(T1V2), T in kelvin. 1 bar 6 L 300 K -> 4 L 320 K: 1.6 bar; 2 bar 5 L 300 K -> 4 L 360 K: 3 bar. Fixed container 27 -> 54 °C: not double, about 9 % more (300 -> 327 K).
+- The ideal gas neglects the Anziehung of the particles and their Eigenvolumen. Counts at high pressure and low temperature. van-der-Waals-Gleichung (1873) includes both: more exact, more complicated; for gas in a high pressure bottle. The ideal model fits best at small density and high temperature (particles far apart and fast): hot helium at very small pressure.
+### For B59 (from rearranging, exam 19/19 on D22; trainer still open)
+- Solve p1V1/T1 = p2V2/T2 for T2: times T2, times T1, divide by (p1V1): T2 = p2V2T1/(p1V1). For V2: times T2, divide by p2: V2 = p1V1T2/(T1p2). Take off from outside to inside what stands at the letter: plus by minus, times by divide.
+- 1 mm on 5 m: 0.02 %. 10 mm on 0.5 m: 2 %, too much for steel with Hooke. 0.2 % of 7 m: 14 mm. 4 mol at 273.15 K and 101 325 Pa: 89.7 L. 165 V/3 A: 55 Ohm (45 V/1 A: 45, so not constant).
+- Rückstrahler = part that throws light back in the direction it came from. Spiegelung = Reflexion on smooth surfaces where an image appears.
+### For B59 (trainer 3/3 on D23, block complete)
+- 15 mm on 3 m: 0.5 %. 0.4 % of 7 m: 28 mm. R = U/I at the point itself: 135 V/9 A = 15 Ohm.
+## B60 Newtonsches Grundgesetz: Kraft macht Beschleunigung (rm-physik-physik-13-1; story done, exam open)
+- Grundgesetz der Mechanik = 2. newtonsches Gesetz: a resultant force accelerates the body in the direction of the force. F = m*a (F always the RESULTANT, never one single force, also not the motor's), a = F/m, m = F/a. 10 N, 2 kg: 5 m/s2; 14 N, 7 m/s2: 2 kg; 45 N, 1.5 m/s2: 30 kg; 85 kg, 0.6: 51 N.
+- Same force, double mass: half a. Same mass, double force: double a. Both change: divide the factors (force times 5, mass times 2: 2.5 times; force times 4, mass times 8: half). That is why an empty car starts faster than a full one with the same motor.
+- With resistance: F_res = F_Antrieb - F_Widerstand (4000 - 1000 = 3000 N, 1500 kg: 2 m/s2). Several people: add all forward forces, subtract all against (3*200 - 270 = 330 N, 1100 kg: 0.3).
+- Needed drive: step 1 F_res = m*a, step 2 F_Antrieb = F_res + F_Widerstand (100 kg, 0.5, 30 N: 80 N; boat 400 kg, 0.8, 130 N: 450 N). Mass wanted: m = (Antrieb - Widerstand)/a ((500-140)/1.2 = 300 kg).
+- Forces at an angle: add components, (4,1)+(2,7) = (6,8); Betrag by Pythagoras 10 N; a = 10/4 kg = 2.5. a points along the sum, not along one rope. 5 N right and 12 N up, 2.6 kg: 13 N, a = 5.
+- Braking: only force along the path points backwards, so a points against the motion, body gets slower; sign minus if forward is positive (20 000 kg, 10 000 N: -0.5 m/s2). Driving west with a to the east = getting slower.
+- Constant tempo straight on: a = 0, so F_res = 0. Forces act but cancel: push = resistance (40 N and 40 N); parachutist at constant tempo: Luftwiderstand = Gewichtskraft. No resultant force forward is needed.
+- Tempo to force: km/h : 3.6 -> m/s, a = Delta v/Delta t, F = m*a (1200 kg, 0-90 km/h in 10 s: 3000 N, in 5 s: 6000 N; half the time, double force. 1000 kg, 0-108 km/h in 6 s: 5000 N).
+- Short form F = m*Delta v/Delta t (mean force), also at the Aufprall: 60 kg, 54 km/h = 15 m/s, 0.1 s: 9000 N; 80 kg, 10 m/s, 0.2 s: 4000 N. Twice as long braking: half the force (so foam at the front, belt).
+- Start tempo: from F = m(v-v0)/t: times t, divide by m: F t/m = v - v0, so v0 = v - F t/m (20 m/s, 600 N, 4 s, 200 kg: 8 m/s; 150 kg, 5 s, 90 N, end 10 m/s: 7 m/s).
+- Unit: 1 N = 1 kg*m/s2. More general: Impuls p = m*v (vector), F = Delta p/Delta t (4 kg*m/s in 0.05 s: 80 N). Fits also a rocket that loses mass; then the impulse of the gas thrown out counts too.
+### From recall (D23 09:36-10:09)
+- Between two drawn field lines the field is there too, lines are a model. Compass beside a vertical wire: needle lies along a circle round the wire. Rippled lake: surface not smooth, law holds at every spot, no mirror image.
+### For B60 (Find the mistake 3/3, exam 18/18, trainer 3/3 on D23, block complete)
+- Friction points against the motion: subtract, F_res = F - F_R (120 N, 30 N, 4 kg: 22.5 m/s2). Force x3, mass x2: a x1.5. Constant speed straight on: F_res = 0.
+## B61 Gleichförmige Kreisbewegung: die Radialkraft (rm-physik-physik-13-2; story done, exam open)
+- Same subject as B26. Constant Betrag of v, direction changes all the time: beschleunigt, a points to the Zentrum. Two v arrows are equally long, but Delta v is not zero. After half a round: opposite direction, same Betrag.
+- Umlaufzeit T (s) = one round. Drehzahl n = rounds per second = 1/T, unit s^-1 (T 5 s: n 0.2). 15 rounds in 6 s: n 2.5, omega 15.7. 1800 per minute: /60 = 30 s^-1.
+- Bahngeschwindigkeit v = 2pi r/T = 2pi r n = omega*r (r 6 m, T 8 s: 4.71 m/s; r 2, T 4: exactly pi). Winkelgeschwindigkeit omega = 2pi n = 2pi/T = v/r, unit s^-1 (omega 0.5, r 8: 4 m/s).
+- Two horses on one carousel, inside and outside: same omega (same T); the outer has the greater v.
+- Radialbeschleunigung a_r = v^2/r = omega^2 r, to the centre (6 m/s, 4 m: 9; 8 m/s, 16 m: 4). v = sqrt(a_r*r) (12 m/s2, 3 m: 6 m/s).
+- Radialkraft F_r = m*a_r = m v^2/r = m omega^2 r = m*4pi^2 r/T^2 = m*4pi^2 r n^2. (0.4 kg, 5 m/s, 1.25 m: 8 N; 2 kg, omega 3, 1.5 m: 27 N; 300 kg, 20 m, 60 s: 65.8 N; 0.2 kg, 0.8 m, 0.5 s: 25.3 N; 1 kg, 0.5 m, n 1: 19.7 N.) T form: put v = 2pi r/T into m v^2/r, square, one r cancels.
+- Rearranged: v = sqrt(F_r*r/m) (rope 50 N, 0.5 kg, 1 m: at most 10 m/s); r = m v^2/F_r (1200 kg, 54 km/h = 15 m/s, 6000 N: 45 m). First km/h : 3.6.
+- How it changes: with v fixed, F ~ v^2 and ~ m and ~ 1/r: v x2: F x4; half radius: F x2 (tight bends are tricky); v x3 and r x3: F x3; half the force (wet road): needs double radius. With omega fixed (Drehscheibe) r stands on top: 3 times further out, 3 times the force, so the outer coin slips first. T halved: F x4. n halved: a_r a quarter.
+- Radialkraft = Zentripetalkraft, always to the centre. Not a new kind of force: a real force must do the job. Kettenkarussell: Aufhängung; bucket or ball: rope (can only pull); Achterbahn/Looping: Schiene; Mond, Satellit: Gravitationskraft of the Earth (no motor needed); car and child on a disc: Reibung (1000 kg, 20 m/s, 50 m: 8000 N); laundry in the drum: the wall pushes inwards. Glatteis: too little friction, much wider bend or slides straight on.
+- Letting go (Hammerwerfer): the body flies tangential, not outwards, 90 deg to the radius. Find it: radius from centre to body, turn 90 deg in turning direction. Gegenuhrzeigersinn: right of centre up, at the top to the left. Uhrzeigersinn: right of centre down.
+- Seen from outside (ruhend): only the force to the centre; the body wants to go straight, the seat pushes it inwards. In the mitrotierendes Bezugssystem, only there: Zentrifugalkraft (Fliehkraft), outwards, same size as the Radialkraft. It is a Trägheitskraft (only in accelerated Bezugssysteme, no other body exerts it, so no Gegenkraft). Actio-reactio partner of the seat's push is your push on the seat.
+- Wäscheschleuder: 1200/min, diameter 50 cm: n = 20, r = 0.25 m (halve!), omega = 125.7, a_r = 3948 m/s2, : 9.81 = about 402 times g. 60 cm, n = 10: 1184 m/s2.
+### From recall (D23 10:59-12:22)
+- Current to the south in a horizontal wire: field directly above points west (current north: east). Field of a wire: B = 2*10^-7*I/r (8 A, 4 cm: 40 microtesla); I x3, r x2: B x1.5. Coil: I = B*l/(mu0*n), n = number of turns (500 turns, 25 cm, 3 mT: 1.2 A).
+- Old Celsius scale was upside down (boiling 0, freezing 100): today's 30 °C was 70. Force * path without friction = kinetic energy (12 N, 3 m: 36 J). Throwing twice as fast: 4 times as high. mgh not for satellites: g is much smaller there.
+### For B61 (from "Your next line", exam 19/19, trainer 3/3 on D23, block complete)
+- F = m v^2/r solved for v line by line: times r (F r = m v^2), divide by m (F r/m = v^2), root, only the positive result counts: v = sqrt(F r/m). 4 kg, 2 m, 72 N: 6 m/s; 8 kg, 3 m, 96 N: 6 m/s.
+- omega fixed: r x2 gives F x2. v fixed: r x2 gives F halved. 0.5 kg, n = 2, 1 m: 8 pi^2 = 79 N. 1200 kg, 30 m/s, 150 m: 7200 N. T = 2 s: omega = pi.
+### From "Find the mistake" (B39 Festkörper, D23)
+- Delta T with a negative start temperature: 35-(-15) = 50 K, the difference gets bigger. 80 m steel rail, alpha = 0.012 mm/(m K): 48 mm. With alpha in mm/(m K) and l0 in m the result is in mm at once.
+## B62 Energieerhaltungssatz der Mechanik: darstellen und anwenden (rm-physik-physik-17-1; in work; scenes 1-6 were played by a cut-off shift, these first lines come from the Intro recap)
+- E_pot + E_kin + E_spann = konstant, valid in the abgeschlossenes System without friction. Method: Zustand 1 = Zustand 2. E_pot = m g h (above the Bezugsniveau), E_kin = 1/2 m v^2, E_spann = 1/2 D s^2 (D = F/s in N/m; triangle area).
+- Fall from rest: v = root(2 g h), mass cancels (5 m: 9.9 m/s = 36 km/h). Steighöhe h = v^2/(2g) (10 m/s: 5.1 m). Flower pot 3 kg, 7.5 m: 220.7 J, 12.13 m/s = 44 km/h.
+- Trampolin: Lage -> Bewegung -> Spannung in the cloth -> back; a little becomes heat, so almost the old height. Fadenpendel: E_pot biggest at the Umkehrpunkt, v and E_kin biggest at the lowest point (Ruhelage).
+- Braking car: E_kin falls, brakes get hot; E_kin + Wärme constant, the mechanical law alone does not hold.
+### B62 continued (scenes 7-13, story done D24 10:13, exam open)
+- Full Ansatz: 1/2 m v1^2 + m g h1 + 1/2 D s1^2 = 1/2 m v2^2 + m g h2 + 1/2 D s2^2 (Zustand 1 = Zustand 2; in between you need nothing). Sum stays: 500 J pot + 40 J kin, later 210 J pot: 330 J kin. Fallen only part of the way: E_kin = m g * (height fallen) (2 kg from 6 m, at 2 m: 78.48 J).
+- Abgeschlossen = nobody pushes or pulls from outside: Earth + falling ball without air yes; sledge pulled by a rope, pushed pendulum, pedalled bike no.
+- Start with speed: v2^2 = v1^2 + 2 g h, mass cancels. NOT add the speeds, add the energies (squares). 3 m/s, 5 m: 10.35; 6 m/s, 8 m: 13.89; falls to 10 m/s, thrown with 5: root(125) = 11.2 m/s. Thrown up or down with the same tempo from the same height: same impact speed.
+- Only the height counts, not the path: sledge, 12 m hill: 15.34 m/s. Height ~ v^2: height x4 = v x2; v x4 = height x16 (1.5 -> 24 m). Fountain 8 m: 12.53 m/s. Car 54 km/h = 15 m/s = fall from 11.5 m.
+- Pendulum: Umkehrpunkt v = 0, all Lageenergie; Ruhelage fastest. h = v^2/(2g) (3 m/s: 0.46 m); v = root(2 g h) (0.8 m: 3.96 m/s).
+- Federkanone: E = 1/2 D s^2 (100 N/m, 10 cm: 0.5 J; 20 cm: 2 J). Straight up: h = E_spann/(m g) (0.5 J, 50 g: 1.02 m; 400 N/m, 6 cm, 30 g: 0.72 J, 2.45 m). Double mass: half height, here the mass does NOT cancel. cm to m, g to kg!
+- Which spring: 1/2 D s^2 = 1/2 m v^2, so D = m v^2/s^2 (0.05 kg, 4 m/s, 0.1 m: 80 N/m; double v: 4 times D = 320; 0.2 kg, 3 m/s, 5 cm: 720 N/m).
+- v = root(2E/m) (18 J, 4 kg: 3 m/s; 90 J, 5 kg: 6 m/s). From g h = 1/2 v^2: first times 2, then the root of everything.
+- Braking: all E_kin becomes Wärme (kart 150 kg, 8 m/s: 4800 J); mechanical law not allowed with friction, but total energy stays, never destroyed. Law good for a metal ball falling off a table; not for braking bike, sliding box, parachute. Rubber ball bounces lower: energy became Wärme. Trampolin lowest point: Spannenergie.
+- E_kin depends on the Bezugssystem (child in the kart: zero from the kart, not from the road).
+### From recall (D24 09:26-10:00)
+- F parallel = the part of a force parallel to a chosen direction, e.g. along the schiefe Ebene. Atom = almost only empty Raum, nucleus radius about 100 000 times smaller. Coffee does not "contain" Wärme: it is hot and gives energy as Wärme to the cooler surroundings; temperature is never transferred.
+- Rod: Delta l ~ l0 and ~ Delta T (3 mm, 3 times as long, 2 times the warming: 18 mm). Copper 16.5e-6, 6 m, 50 K: 4.95 mm. Flüssigkeitsthermometer: the liquid sich ausdehnt.
+### For B62 (derivation 3/3, exam 19/19, trainer 3/3 on D24, block complete)
+- Derivation of v = root(2gh): 1) E_oben = mgh (only Lageenergie), 2) E_unten = 1/2 m v^2, 3) set equal, 4) divide by m and times 2: 2gh = v^2, 5) root. v depends only on the height, not on the mass.
+- Wagen with v0 into a Mulde of depth h: 1/2 m v0^2 + mgh = 1/2 m v^2, so v = root(v0^2 + 2gh) (9 m/s, 15 m: 19.4; 4 m/s, 12 m: 15.9). Wrong: v0 + root(2gh) (never take the root of each summand alone; add energies, not speeds).
+- The choice of the Bezugsniveau is free and does not change the calculated speed. 55 kg on a 10 m tower: 5.4 kJ. Fall from 20 m: 19.81 m/s. Pendulum 2 m/s at the bottom: Umkehrpunkt 0.20 m up.
+- 200 N/m, 5 cm, ball 20 g: 1.27 m; 450 N/m, 2 cm, 20 g: 0.09 J, 0.459 m. 360 N/m, 8 cm: 1.152 J.
+### From recall (D24 10:53-10:58)
+- Diamant: n = c0/c = 3/1.24 = 2.42 (powers of ten cancel). n of air exactly 1.0003, calculate with 1. Air to water: zum Lot hin.
+- Atom blown up to 200 m radius: nucleus radius 2 mm.
+- Same extra volume in a thinner Kapillare: longer column, finer display. No Wärme flows once both have the same Temperatur.
+## B63 Das Archimedische Gesetz: Auftrieb bei ganz eingetauchten Körpern (rm-physik-physik-21-1; story done D24 12:28, exam open)
+- Auftriebskraft F_A = the force with which a liquid pushes an immersed (eingetaucht) body upwards. It acts against the Gewichtskraft, so a stone on the Kraftmesser shows less under water. Mass AND Gewichtskraft stay the same (3 kg stone: earth pulls just as strongly); only the force needed to hold it is smaller.
+- Cause: pressure grows with depth, so it is bigger at the bottom (p2) than at the top (p1): F_A = F2 - F1 = (p2 - p1)*A. Side forces cancel each other (same depth left and right). Not caused by the air pressure. 4000 and 6500 Pa, 0.02 m2: 50 N; 7000/10 000 Pa, 0.04 m2: 120 N; 5/8 kPa, 1 dm2: 30 N. 1 kPa = 1000 Pa, 1 dm2 = 0.01 m2.
+- Derivation: F1 = rho_Fl g h1 A down, F2 = rho_Fl g h2 A up; F_A = rho_Fl g (h2 - h1) A; height difference * base = V, so F_A = rho_Fl*g*V. Box twice as high (same base): double F_A.
+- Archimedisches Gesetz (Archimedes von Syrakus, 3rd century BC): F_A = Gewichtskraft of the displaced (verdrängte) liquid = rho_Fl*V*g. rho_Fl = density of the LIQUID, not of the body; V = displaced volume; fully immersed = the body's own volume. Water 1000 kg/m3: 2 dm3: 19.62 N; 0.05 m3: 490.5 N; 5 dm3: 49.05 N. Backwards V = F_A/(rho_Fl g): 29.43 N: 3 dm3.
+- F_A does NOT depend on depth (p1 and p2 rise equally, difference stays; only the pressure on the top side grows), nor on substance or mass of the body (lead ball = glass ball = hollow iron ball of the same outer size).
+- Bigger F_A only with more displaced volume or denser liquid. Salt water denser than fresh: 50 N in fresh, 1030 kg/m3: 50*1.03 = 51.5 N. Holds for gases too (balloon hovers in air); air is about 800 times less dense than water, so its Auftrieb is mostly neglected.
+- Scheinbares Gewicht (what crane/rope/Kraftmesser holds under water) = F_G - F_A. 5 kg, 0.002 m3: 49.05 - 19.62 = 29.43 N; 120 kg, 0.05 m3: 686.7 N; 40 kg, 0.005 m3: 343.35 N.
+- Directly with densities: F = (rho_K - rho_Fl)*V*g. In litres, water 1 kg/l: 5 l, 2.5 kg/l: 7.5 kg*9.81 = 73.6 N; 3.5 kg/l: 122.6 N (forgetting the water: 171.7).
+- Mass from the reading F under water: m = (F + rho_Fl V g)/g, first add F_A, then divide by g. 100 N, 0.01 m3: 20.2 kg (not 10.2); 58.86 N, 0.004 m3: 10 kg.
+- Which substance: F_A = reading in air - reading in water; F_G/F_A = rho_K/rho_Fl (V cancels). 15 and 9 N: 15/6 = 2.5: 2500 kg/m3; 20 and 15 N: 4000; 1.7 and 1.5 N: 8500. Backwards 3000 kg/m3, 24 N in air: F_A = 24/3 = 8, shows 16 N.
+- Messzylinder: rise of the water level = displaced volume (200 to 260 ml: 60 cm3). 1 ml = 1 cm3 = 10^-6 m3, 1 dm3 = 10^-3 m3. 200 cm3: 1.962 N; 120 to 145 ml: 25 cm3, 0.245 N; two equal balls 80 to 128 ml: 24 cm3 each.
+- Fully immersed and let go: rho_K > rho_Fl sinkt (F_G > F_A); equal: schwebt (stays at its depth); smaller: steigt. 1100 kg/m3: sinks in fresh water, rises in salt solution of 1200. The mittlere Dichte of the whole body counts: steel ship floats because of its hollow spaces full of air; buoy with air chambers.
+### From recall (D24 11:05-11:59)
+- Snellius: angles always to the Lot; 35° to the surface = 55° of incidence (into glass 1.5: 33.1°). 90° to the surface: straight on. Air to water 50°: 35.2°; glass to water 35°: 40.3° (vom Lot weg). n = sin a/sin b (60°/35°: 1.51); v2 = v1*sin b/sin a (45°/25°: 1.79*10^8 m/s).
+- Bimetall gets straight again when it is back at the starting temperature. Temperature = mean value: single particles of the colder gas can still be faster than some of the hotter. 1 kg at 40 °C on 500 kg at 15 °C: Wärme flows from the small to the big stone.
+### For B63 (Guess first 3/3, exam 20/20, trainer 3/3 on D24, block complete)
+- Lifting a stone under water: F = V*(rho_K - rho_Fl)*g. 3 l, 2.7 kg/l: 50.0 N; 6 l, 2.5: 88.3 N; 7 l, 2.6: 109.9 N.
+- Auftrieb from pressure: F_A = (p_bottom - p_top)*A: 0.01 m2, 2000/3000 Pa: 10 N; 9 dm2 = 0.09 m2, 1/2 kPa: 90 N. 7 dm3 in water: 68.67 N; 16 dm3: 156.96 N; 0.002 m3 in oil (800): 15.696 N; 60 cm3: 0.5886 N.
+- Scheinbares Gewicht: 14 kg, 10 dm3: 39.24 N; 19 kg, 5 dm3: 137.34 N. Density from readings: 12/8 N: 3000; 18/15 N: 6000; 18/16 N: 9000 kg/m3. U-Boot at constant depth: F_A = F_G. Law found by Archimedes von Syrakus.
+### From derivation in order (B23, D24 12:30)
+- Age from rest: 0.4 = (1/2)^(t/T) -> ln 0.4 = (t/T)*ln(1/2) -> t = T*ln(0.4)/ln(1/2); tritium T = 12.3 years, 40 % left: 16.26 years. Not swapped (ln(1/2)/ln 0.4), not minus. Check: less than half left = older than one half-life.
+- Doubling at +3 % per year: 2A = A*1.03^T, 2 = 1.03^T, T = ln 2/ln 1.03 = 23.4 years, whatever the start value (2A = A(1+1.03T) would be linear).
+- N0/2 = N0*e^(-lambda T) -> 1/2 = e^(-lambda T) -> ln(1/2) = -ln 2 = -lambda T -> T = ln 2/lambda (not 1/(2 lambda)).
+### From recall (D24 12:46-13:19)
+- Limit of total reflection: Brechungswinkel 90° (sin = 1). Sum of the Bewegungsenergien of all particles = thermische Energie (I wrote "innere": wrong). A = Z + N (53 + 78 = 131); 40Ca/42Ca differ only in the number of neutrons. Gasthermometer: drop further in = colder. Glühfarben dunkelrot, hellrot, gelb.
+## B64 Teilweise eingetaucht: Schwimmen und Eintauchtiefe (rm-physik-physik-21-2; story done D25 09:18, exam open)
+- Schwimmen: F_A = F_G, a part sticks out. In F_A = rho_Fl*V*g only the eingetauchte Volumen V_ein counts. So Auftrieb = weight in any liquid: beam 200 N -> 200 N; boat 90 kg -> 882.9 N. Pushed fully under by hand: more volume, bigger Auftrieb, it shoots up when let go.
+- V_ein/V = rho_K/rho_Fl. Derivation: rho_Fl*V_ein*g = rho_K*V*g, divide by g, then by V and rho_Fl. g drops out: same depth on the Moon. Wood 600: 60 % under, 40 % out; 450: 45 %; ice 920 in sea water 1030: 89.3 % under.
+- Block 8 dm3, 750 kg/m3: V_ein = 6 dm3; m = 750*0.008 = 6 kg, F_A = 58.86 N. 10 dm3, 400: 39.24 N (98.1 N only if fully under). 12 dm3, 700: 3.6 dm3 stick out.
+- Density from the fraction: rho_K = rho_Fl*V_ein/V. 35 % in water: 350 kg/m3; candle 95 % in alcohol (800): 760. Other liquid: first rho_K, then new fraction: 350/700 = 50 %; 70 % in water -> 50 % in 1400. Fraction = 1: schwebt fully immersed; would be over 1: sinks (90 % in water = 900, in oil 850 it sinks).
+- Displaced liquid mass = mass of the body: rho_Fl*V_ein = m, V_ein = m/rho_Fl. 3 kg: 3 dm3 water; 50 kg at 1250: 40 dm3; raft 150 kg: 150 dm3; 0.25 m3 salt water (1040): 260 kg.
+- Depth with vertical walls = V_ein/base area: pontoon 600 kg, 3 m2: 0.6/3 = 0.2 m = 20 cm.
+- Load: more load = deeper = more Auftrieb, until fully under (maximum). Max total mass = rho_Fl*V, load = that - own mass. V 0.4 m3, 150 kg: 250 kg; surfboard 0.15 m3, 12 kg: 138 kg. Needed V = total mass/rho_Fl: 200 kg + 4*75 kg: 0.5 m3. Overloaded: cannot displace enough, sinks.
+- Lake to sea (denser): F_A stays gleich (= weight), V_ein smaller, less deep. Sea to river: deeper. Totes Meer: very high in the water. Boat 2.06 m3 in fresh water (2060 kg) -> 2060/1030 = 2 m3 in the sea.
+- Steel (almost 8 times as dense as water): solid block sinks. Ship full of air: mittlere Dichte = total mass/total volume below water; it decides, not the form alone nor the motion. Steel boat 1500 kg, 5 m3: 300 kg/m3. Plasticine bowl floats (same mass, bigger volume with air). Leak: water replaces air, mean density rises, sinks.
+### From recall (D24 13:25)
+- Glass of water and bathtub both at 40 °C: same mean Teilchenenergie, the tub (more mass) has more thermische Energie.
+### For B64 (derivation in order 2/3, exam 19/19 on D25; trainer still open)
+- Derivation order: F_A = F_G; put in both forces rho_F*V_ein*g = rho_K*V*g; divide by g; solve for the ratio of volumes V_ein/V = rho_K/rho_F; put in numbers. Wrong lines: whole V in the Auftrieb (only the immersed part gives Auftrieb); 1 - rho_K/rho_F is the part ABOVE the water; rho_F/rho_K is over 1, impossible. Ice 920 in water 1000: 92 %; wood 750: 75 %; wood 600: 60 %.
+- Exam examples: 10 dm3 at 500: V_ein 5 dm3, F_A 49.05 N; 5 dm3 at 600: 3 dm3, 29.43 N. 25 % under in water: 250 kg/m3. 80 % in water = 800, in a liquid of 800 it schwebt fully immersed. Boat 300 + 200 kg: 0.5 m3. 80 kg at 1200: 0.0667 m3. Raft 0.9 m3, 150 kg: 750 kg load. Weight 50 N: F_A exactly 50 N.
+### From recall and "Explain" (D25 09:20-09:34)
+- Concrete slab 40 m, 0.012 mm/(m K), gap 12 mm: 0.48 mm per K, so at most 25 K warmer. 4 times the height gives sqrt 4 = 2 times the speed (7.7 -> 15.4 m/s).
+- Short definitions: Schweredruck = pressure in a liquid that increases with depth. Auftriebskraft = upward force of the liquid or the gas on an immersed body.
+### For B64 (trainer 3/3 on D25, block complete)
+- Trainer: 700 in water: 70 %. Block 20 dm3 at 400: V_ein 8 dm3, F_A 78.48 N. Raft 0.8 m3, 140 kg: 660 kg load.
+### From recall and rearranging (D25 10:13-11:35)
+- P t = c m (T2-T1): divide by c m, then plus T1: T2 = P t/(c m) + T1. c = Q/(m Delta T): times Delta T, divide by c: Delta T = Q/(m c); m = Q/(c Delta T). Take away from the outside inwards what stands with the wanted letter.
+- Probeladung = small charge q with which one measures the force and so the field at a point. Spiegelung = reflection at smooth surfaces where an image appears. Mechanische Energie = ability of a body to do mechanical work because of its position or motion, in J.
+- Spring 150 N/m, 6 cm: 9 N. 2 kg on 300 N/m: 6.54 cm. Length 12 cm, with 5 N 14 cm, with 10 N 16 cm. Wire 2.5 m, +5 mm: 0.2 %; rope 5 m, max 0.4 %: 20 mm. Steel beam 10 m, +6 mm: 50 K. Benzin 60 l, 25 K, gamma 1.0*10^-3: 1.5 l. gamma = (V1-V0)/(V0*Delta T): 4 -> 4.03 l at 15 K: 0.5*10^-3 1/K.
+- Kernkraft is ladungsunabhängig: works between protons and neutrons in every combination; electric repulsion only proton-proton.
+## B65 Satelliten und Himmelskörper auf Kreisbahnen (rm-physik-physik-22-1; story done D25, exam open)
+- Why a satellite does not come down: nothing holds it up, no engine; it is all the time in freier Fall, but so fast sideways that it always misses the Earth. Without gravitation it would fly straight on.
+- Gravitationsgesetz: F = G*m1*m2/r^2, G = 6.674*10^-11 m3/(kg s2), r = distance of the centres. Goes with 1/r^2: double distance 1/4, triple 1/9 (9000 N at the surface -> 1000 N at 3 times the distance from the centre). Both masses and the distance doubled: F the same. 80 kg and 50 kg at 1 m: 2.67*10^-7 N (a mosquito weighs about 75 times more). Two ships of 10^7 kg at 100 m: 0.67 N.
+- Basic equation: Gravitationskraft = Zentripetalkraft: m v^2/r = G M m/r^2 (or m omega^2 r = G M m/r^2). M = Zentralkörper. The satellite mass m cancels: it changes neither v nor T.
+- Speed: v = sqrt(GM/r). Earth GM = 3.986*10^14 m3/s2 (product also called mu). r in METRES, result m/s.
+- Erste kosmische Geschwindigkeit: circle just above the ground, r = 6371 km: 7.91 km/s. Fluchtgeschwindigkeit sqrt(2GM/r) = sqrt 2 times as much, about 11.2 km/s: only then one leaves the Earth for good. Mars GM 4.28*10^13, 3390 km: 3.55 km/s.
+- Height is not radius: r = R + h (R Earth 6371 km), r starts at the centre of the Earth. h 180 km: r 6551 km, 7.80 km/s (with r = 180 km one gets a wrong 47 km/s). Raumstation 400 km: 7.67 km/s. One round = 2 pi r, also with r: h 500 km: 43 170 km; h 629 km: 43 982 km.
+- Umlaufzeit: v = 2 pi r/T, T = 2 pi r/v, in s, /60 = min. 7000 km, 7546 m/s: 5829 s = 97 min; 8000 km, 7059 m/s: 119 min; 11 070 km, 6000 m/s: 193 min. Directly: T = 2 pi sqrt(r^3/(GM)), same result. Powers of ten with EXP or EE.
+- From speed to height: r = GM/v^2, then h = r - R (do not forget to subtract!). 7.0 km/s: r 8135, h 1764 km. 5000 m/s: r 15 944, h 9573 km.
+- Comparisons: further out = slower but longer round. v ~ 1/sqrt(r), T ~ r^(3/2), v ~ sqrt(M). Radius x4: v 1/2, T x8; x9: v 1/3, T x27; x16: v 1/4; x25: T x125. 9 times the central mass, same radius: 3 times as fast. Faster satellite = nearer to the Earth.
+- Satellite that always stands above the same point (TV): T = 1 Sterntag = 23 h 56 min; r = 42 164 km; minus Äquatorradius 6378 km: h = 35 786 km.
+- r from T: r^3 = GM/omega^2 = GM T^2/(4 pi^2), r = third root of it. T in SECONDS (12 h = 43 200 s: 26 610 km; 6 h = 21 600 s: 16 763 km). T = 12 put in: r much too small. Third root: own key or ^(1/3) with brackets.
+- 3. Keplersches Gesetz: put omega = 2 pi/T in, cancel m, times T^2 and r^2: 4 pi^2 r^3 = GM T^2, so T^2/r^3 = 4 pi^2/(GM). On the right only the central mass: same value for all bodies round the SAME centre (Moon and Earth satellite), not Earth (goes round the Sun) and Moon, nor Moon and a Jupiter moon.
+- Weighing a central body: GM = r^3 omega^2, M = 4 pi^2 r^3/(G T^2). Only r and T of a companion needed, not its mass. Earth from the Moon: r 3.84*10^8 m, T 655 h, omega 2.66*10^-6 1/s: 6.0*10^24 kg. Jupiter from Io: 4.22*10^8 m, 1.769 days (x 86 400 = 152 800 s): 1.90*10^27 kg. r 2.0*10^8, T 4.0*10^5 s: 3.0*10^25 kg. Same orbit, half T: 4 times the mass.
+### From recall and rearranging (D25 11:56-12:15)
+- V1/T1 = V2/T2 for T2: times T2, times T1, divided by V1: T2 = V2 T1/V1. V = V0 + V0 gamma Delta T: first minus V0, then divided by (V0 Delta T).
+- General way: take away from outside to inside what stands next to the unknown: plus with minus, times with divide, square with root.
+- Spring D 500, 4 cm: 0.4 J. Heat conduction in a rod: only the Bewegung is passed on.
+### For B65 (rearranging 3/3, exam 19/19 on D25; trainer still open)
+- m v^2/r = G m M/r^2 for v: times r, divided by m, root. F = G m M/r^2 for M: times r^2, divided by (G m); for m: divided by (G M).
+- M = 4 pi^2 r^3/(G T^2), T days x 86 400: r 9*10^8 m, 18 days: 178.29*10^24 kg; 4*10^8 m, 10 days: 5.1*10^25 kg.
+- T 10 h = 36 000 s: r 23 565 km. h 1100 km: 7.30 km/s. h 950 km: 103.9 min. 180 km: 88 min. Geostationary satellite: 3.07 km/s. Planet of the Earth's size with 4 times the mass: 2 x 7.91 km/s.

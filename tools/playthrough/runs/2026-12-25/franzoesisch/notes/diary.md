@@ -22,3 +22,11 @@
 - 2 h 19 min: story, swap and exam of 14-1 (12/12), reviews of 15-1, 06-2, 11-2; at the end scenes 1-2 of 06-3 (problématique). "103 of 103 answers right".
 - Felt easy, much repetition; the right option is mostly the only sensible one. New and useful: open question instead of closed question.
 - Day 14 (10.01.27): 2 h 23 min studied. Scenes 3-6, build exercise and exam of 06-3 (passed 15/15), then the whole story of 06-1 (8 scenes, 32/32, last questions 5/5; exam still open). Exercises on old blocks: 17-1 decide, 14-1 explain (one solid, one partly), 11-3 build. Everything right, so it felt easy; the same questions came again and again. The most useful thing was the rule "citation + procédé + effet". Nothing was really hard.
+## Day 15 (11.01.27), 2 h 25 min
+06-1 build exercise and exam, 07-1 whole block and exam (12/12), about 7 rounds of old questions, exercises 24-1 mark, 06-3 explain, 01-1 mark, 01-2 spot, 15-2 swap (all right). Felt: easy, long, a lot of repetition; the last three rounds needed almost no thinking, the odd options are too silly.
+Day 16 (12.01.27): 157 min. Blocks: 23-1 whole story and exam (12/12), 25-1 whole story (33 of 33, exam open). Exercises 26-1, 06-1, 02-1, 23-1, all 100%; 8 rounds of old questions at the start. 121 of 121 right.
+Felt long but easy. The critics are clear now. In 25-1 the first four scenes were new and interesting, the figures of style mostly known from 06-2. New: zeugme, manifestes, Médan. Hard words: positivisme, vraisemblance.
+## Day 17 (13.01.27)
+- 2 h 23 min on the app's count. Exam 25-1 passed (12/12), story 28-1 finished, 10 exercises, 80 of 80 right (the app's figure).
+- Last half hour only exercises on old blocks: 07-1 explain, 19-2 build, 12-1 sort, 05-1 build, 06-2 clues, 03-1 sort, all right.
+- Felt easy and a bit long: six exercises in a row, nothing new. The clues were fun (1 to 2 clues enough), building words from pieces needed the most thinking.

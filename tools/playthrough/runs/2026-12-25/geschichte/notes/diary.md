@@ -35,3 +35,6 @@ Day 9 (5.1.27), so far 15 min: exam B30 passed (12 of 12). Day not finished.
 ## Day 10 (6.1.27)
 4 h 43 min, blocks B33-B36, 4 exams, all 100 %, 200 of 200 answers right by the app's count. Repetition B25, B23, explain tasks B31 and B24.
 Clear stories, the alliances were the densest part. B36 (social insurance) short and easy, almost a rest. Hard was nothing today; the same questions word for word got boring. Tired at the end.
+- Day 11 (7.1.27): 4 h 23 min. 2 exams passed (B37 and B38, both 12 of 12), stories B37 and B38 finished, B39 Völkerbund scenes 1-8 of 9, 10 review rounds, 9 exercises, 178 of 178 right.
+- A long day about one topic: war, peace treaties, League of Nations. The order is good, each block uses the one before. Hard to keep: the many places and countries of the five treaties. The questions themselves were easy, often too easy.
+- Ended one scene before the end of the story, a bit annoying.

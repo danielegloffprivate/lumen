@@ -43,3 +43,24 @@ Day 18 (cont., 10:57–11:53): trainer B19-1 3/3, B29-2 exercise 2/3 (one step s
 Day 18 (14.01.27): 5 h 5 min by Lumen, 213 of 213 right. Blocks B29-1, B29-2, B30-2 complete (47 of 98); 3 exams, all passed.
 From 11:53: B29-2 trainer, long story B30-2 (18 scenes), three reviews 15/15, repeat of linear equations, exercise, exam 20/20, trainer.
 Felt sure; three blocks on limits and fractions in one day overlap a lot, "factorise and cancel" was routine by the end. Hardest: writing down all degrees and the hole's height without a slip.
+## Day 19 (15.01.27), 5 h 5 min, up to 14:23
+B30-1 (Asymptoten) complete: story, exercise, exam 19/19, trainer. B32-2 (Sekante zur Tangente): story 59/59, exercise 2 of 3, exam 20/20; trainer still open. About 9 reviews, proofs, three explain tasks.
+Felt good, a long day; the asymptotes were partly known already. New and interesting: h-Methode and tangent equation. Hard: putting "bestimmt divergent" into words; one careless tap in the h-Methode exercise. The exam was easier than the story.
+Day 20 (16.01.27, Sat): 5 h 13 min, 09:01–14:31. Trainer B32-2, repeat B16-1, whole block B32-1 (story 66/66, exam 19/19, trainer), B49-1 story 55/55 + 5/5, exercise 3/3, exam 19/19; eleven reviews 54/54, exercises B67-3 and B67-1 (route), explain B30-1 and B26-2. App counts 223 of 223 right, 2 exams passed.
+Felt easy, tiring only by the length. Same questions with the same numbers come too often, so I answer from memory. Hardest: the straight line that crosses the axis (two triangles with signs) and upper/lower sum of a falling function, both not asked in the exam.
+## Day 21 (17.01.27), 5 h 3 min
+Trainers B49-1, B49-2, B98-1, B34-3 (each 3/3), exercises B67-2, B16-2, B49-2, B34-3, explain B32-2, B32-1, B06-1, proof B01-3, about eight reviews, stories B49-2 and B34-3, first scene of B34-1. Exams B49-2 20/20 and B34-3 20/20. Two blocks complete (53 of 98).
+A long but easy day: the h-Methode and the integral as a limit were clear with the steps shown; tiring were the many repeated questions. The day ended after scene 1 of a new story, which felt a bit abrupt.
+## Day 22 (18.01.27), first part 09:00–09:51
+Story B34-1 finished (34/34 + 5/5), one review 5/5. Short, clear and easy after B34-3; a bit too easy because of the same repeated questions.
+## Day 22 (18.01.27), 09:00–14:16, 300 min counted
+B34-1 story, exercise 3/3, exam 18/18, trainer 3/3 (complete). B34-2 story (95 min), exercise 3/3, exam 19/19, trainer 3/3 (complete). B63-1 Sinussatz story complete (37/37 + 5/5, about 60 min); its exam comes tomorrow. Reviews all right. 0 exams failed.
+Hard: signs in the numerator of the Quotientenregel; the proof over the Umkreis. The Sinussatz itself felt clear and useful, a nice change after the derivative rules, though the same questions with the same numbers came back often.
+Day 23 (19.01.27), up to 14:10, about 4 h 54 min of 5 h (7 min left, last step maybe still to come): B63-1 finished (exam 19/19), B63-2 finished (exam passed), B59-1 story, proof exercise and exam (20/20), Standardabweichung exercise, explain Grundableitungen, Mittelpunkt repetition, 8 reviews.
+Felt good and rather easy; everything right. Hardest: exact values with roots and choosing the right sign for Kosinus. The three Mittelpunkt tasks at the end were three times the same.
+- Day 23, the end (14:10–14:23, 300 min in total): trainer B59-1 3/3, so B59-1 is complete (58 of 98 blocks, 58 exams, 0 failed). Then the first scene of B61-1 (Hauptwert). Easy; a new story for the last minute of the day felt a bit abrupt.
+- Day 24, first part (09:00–09:50): story B61-1 finished (29/29, last questions 5/5), one review 5/5. Clear and rather easy: sin mirrors, cos mirrors, tan only +π. Had to keep apart π−z and 2π−z. No exam yet today.
+- D24 (20.01.27) 09:50–10:46, about 55 min: B61-1 exercise 3/3, exam 18/18, trainer 3/3 = block complete (59 of 98); two reviews 10/10, repetition B68-2 3/3. Felt safe, the exam was mostly like the story; most work were the two solutions with 3 decimals. Nothing was hard. Day not finished.
+- Day 24, 10:48–12:57: story B61-2 with three reviews (15/15), explain B59-1 (2/2), exercise B61-2 (2/3, one careless tap), review (5/5), exam B61-2 passed 18/18, trainer 3/3 → block complete (60 of 98). Calm, the recipe with z sits well; many examples came back unchanged. (Day not over yet.)
+- Day 24, 12:59–13:49: B69-1 story complete (9 scenes, 33/33 and 5/5 last questions), 50 min. Easy, since nearly all of it was known from B67-3; a bit long. Exam of B69-1 still open, 28 min left on day 24.
+- Day 24, rest (13:49–14:39): repetition B102-1 (3/3), B69-1 exercise (3/3), exam passed (18/19). Whole day 5 h 19 min by the app, 3 exams passed, 3 stories. Calculating felt safe; the only mistake was a question about k in which no k stood, that was annoying. The day was long. Tomorrow the trainer of B69-1.

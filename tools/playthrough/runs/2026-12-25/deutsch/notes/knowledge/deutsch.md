@@ -445,3 +445,81 @@
 - 05-1 (Übung): bin, bist, war, gewesen stehen unter dem Lemma «sein». Dudenempfehlung: verbietet nichts, sagt nur, was bei mehreren erlaubten Formen bevorzugt wird (Fantasie/Phantasie); im ganzen Text bei einer Form bleiben.
 - 17-1 (Übung): Vorbereitung: mehrmals lesen, Auffälliges markieren, Sinnabschnitte, Kernaussage, Deutungshypothese. Hypothese in einem Satz ohne Seitenzahl/Jahr. Schluss: Ergebnis bündeln -> Hypothese bestätigt? -> Epoche.
 - 36-1 (Erklärübung): Mundartliteratur = Literatur im Dialekt (Tavel, Matter, Lenz). Farce = derbes Lustspiel, gehört zur Dramatik.
+
+## 12-1 Kontext und Belege korrekt einbauen (Aufsatz über ein Werk)
+- Einleitungssatz: Titel, Autor, Erscheinungsjahr, Textsorte. Danach Inhalt knapp, eigene Worte, Präsens («Faust trifft Margarete»), nur was für die Leitfrage wichtig ist; keine Nacherzählung, keine persönliche Wertung.
+- Hauptteil, Dreischritt pro Argument: These (Behauptung) -> Begründung am Text -> Beleg (Zitat mit Stellenangabe). Danach Erklärung: was zeigt das Zitat? Nicht nur Inhalt wiederholen oder Fundstelle nennen. Zitate stützen, ersetzen die Argumentation nicht. Bsp.: These Margarete ist misstrauisch; Begründung sie fragt nach, obwohl Faust ausweicht; Beleg Vers; Erklärung: seine Antwort genügt ihr nicht.
+- Kontext = alles, was das Werk umgibt: Autor, Epoche, Entstehungszeit, Absicht des Autors, Aufnahme bei der Erstveröffentlichung. Nicht: was mir gefällt. Gehört in die Einleitung, kann in den Hauptteil, wird im Schluss mit dem Ergebnis verknüpft. Immer mit dem Text verbinden, nicht blosse Lebensdaten (gut: Sturm und Drang passt zu Werthers Gefühlen, die er über jede Regel stellt).
+- Goethe 1749-1832: «Werther» 1774 (Sturm und Drang), Italienreise 1786 = Beginn Weimarer Klassik, «Faust I» 1808 (er ist 58, arbeitete seit den 1770er-Jahren daran).
+- Faust-Szene: Margarete fragt «Nun sag, wie hast du's mit der Religion?», Faust weicht aus; «Denn du hast kein Christentum» V. 3468.
+- Direktes Zitat: wörtlich, Anführungszeichen, Stellenangabe (Faust: Verszahl). Indirektes: sinngemäss, eigene Worte, ohne Anführungszeichen, mit Verweis «Vgl.» (vergleiche) + Stelle, meist Konjunktiv I: Vgl. V. 3468: Margarete meint, Faust habe kein Christentum.
+- Auslassung in der Mitte: (…); am Anfang/Ende des Zitats keine Punkte. Eigener Einschub in eckigen Klammern: «Sie [Margarete] fragt noch einmal.» Fehler im Original stehen lassen, dahinter [sic] (lat. «so»): «Er gieng [sic] nach Hause.»
+- Schluss: Leitfrage beantworten, stärkstes Argument hervorheben, abrunden; kein neues Argument, kein neuer Beleg.
+- 01-1 (Übung): Ethos = Glaubwürdigkeit der Person («Ich plane seit zehn Jahren Strassen»), Pathos = Gefühl des Publikums («Stellt euch vor ...»), Logos = Argument selbst (denn, also). Stadien: Beispiele/Gründe sammeln = Inventio; Reihenfolge, Appell am Schluss = Dispositio; Satz teilen, Bild suchen = Elocutio; Memoria kommt vor der Actio; Pause, aufschauen = Actio. Redegattungen: Gericht = Vergangenes (Anklage, Verteidigung), Beratung = Zukunft (zuraten, abraten, Gesetz), Lob/Fest = Person oder Anlass (Hochzeit, Würdigung).
+- 11-1 (Übung 2): einräumen: «Zwar endet der Unterricht später, aber alle starten wacher» (nach «Zwar» im Vorfeld folgt sofort das Verb, nach «aber» neuer Hauptsatz). Prämisse: «Der Einwand setzt voraus, dass alle ein Auto besitzen. Das stimmt nicht.» (Voraussetzung angreifen, nicht die Person). Gewichten: «Trotz der Kosten überwiegt der Nutzen, denn die Halle hält viele Jahrzehnte» (trotz räumt ein, überwiegt gewichtet, denn begründet).
+- 32-1 (Übung): personal umschreiben: Leser weiss nie mehr als die Reflektorfigur («War da draussen jemand?», «Wohl nur eine Katze» statt «Es war in Wahrheit Toms Hund»). Zurückblickendes Ich: «Ich war zwanzig, als ich die Stadt verliess. Heute sehe ich, wie wenig ich verstand» (heutiges Ich erzählt, zwanzigjähriges erlebt).
+- 02-1 (Übung): alt -> neu: Schrittempo -> Schritttempo, numerieren -> nummerieren, Stengel -> Stängel, rauh -> rau; gestern Abend, heute Morgen gross, morgen (= nächster Tag) klein.
+- 36-2 (Erklärübung): Schweizerdeutsch = Sammelbezeichnung für die alemannischen Dialekte der Deutschschweiz. Vollzentrum = Zentrum mit voll ausgebauter eigener Standardvarietät, etwa Österreich.
+- 24-1 (Übung): Verse, in denen jemand berichtet, wie ein Ritter einen Drachen tötet = Epik (es wird erzählt), nicht Lyrik.
+- 04-1 (Übung 2): Duden-Ebene: derb = Fresse, sturzbesoffen (grob, gewöhnlich); salopp = behämmert, Anschiss (missachtet Konventionen, aber noch nicht derb), Visage, Birne, pennen; gehoben = Edelmut, wehklagen, Antlitz, Haupt; bildungssprachlich = adäquat, Koryphäe. Gehoben klingt feierlich, bildungssprachlich gebildet.
+- 13-1 (Übung 2): Nomen auf -ung durch Verb ersetzen: «Nach der Prüfung des Antrags erfolgt die Benachrichtigung der Eltern» -> «Wir prüfen den Antrag und benachrichtigen die Eltern»; Zeitung, Kleidung = Dinge, bleiben. Füllwörter: eigentlich, halt, gewissermassen, irgendwie («nicht» ist keines, ändert den Sinn).
+- 08-1 (Übung): 1200 W. -> Schluss höchstens 120; Hauptteil mindestens 80 %; bei 900 W. Einleitung höchstens 90; zu lange Einleitung: zuerst Argumente streichen (gehören in den Hauptteil), nicht Einführung oder Frage.
+- 03-2 (Übung 2): Präposition: Form unveränderlich, braucht Ergänzung, weist Fall zu (mit dem Hund, ohne den Hund, wegen des Hundes). Konjunktiv I oft in Zeitungsberichten («das behaupte nicht ich»). Plusquamperfekt = Vorvergangenheit, Hilfsverb im Präteritum («Sie hatte gesucht»).
+- 16-1 (Übung): Kernaussage + Gliederung zuerst («Nein. Dafür nenne ich zwei Gründe.»), Grund mit Textstelle («Erstens widerspricht er sich in Kapitel 2»), Einwand aufnehmen («Guter Punkt. Auch dann ...»). Hinweis annehmen («Stimmt, dort kippt die Stimmung»), Impuls mit Text verbinden, Schlusswort = Fazit zur Deutung. Rückfrage: zwei Lesarten anbieten, eingrenzen, nach der Stelle fragen.
+- 36-3 (Erklärübung): Fin de Siècle = Jahrhundertende um 1900, Zeit der Wiener Moderne. Streichquartett = Haydn zugeschriebene, intellektuellste Gattung.
+- 12-1 (Übung + Prüfung 12/12): Auslassung = drei Punkte in Klammern «reagierten schnell (...) auf die Idee» (S. 12). Zitat einbauen in 4 Schritten: hinführen («Das zeigt seine erste Reaktion:»), zitieren («Lass das, mein Kind!» V. 3418), erklären («Mit dem Befehl bricht er das Thema ab»), zur These zurückführen («So bestätigt sich die These»). Einleitung: Titel, Autor, Jahr, genaue Textsorte + Leitfrage: «In Goethes Tragödie "Faust I" von 1808 geht es um einen Gelehrten. Untersucht wird, warum er Margaretes Frage ausweicht.» Aufnahme bei der Erstveröffentlichung: Einleitung oder Hauptteil, im Schluss ans Ergebnis geknüpft.
+- 14-1 (Übung): Schluss: «Fassen wir zusammen:», «Mein Fazit: ...», offene Frage ans Publikum. Überleitung blickt kurz zurück und nennt den nächsten Punkt («Wie läuft diese Ruhephase genau ab?», «Neben dem Lernen leidet auch die Stimmung»). Einleitung: Frage ans Publikum, Thema klar nennen, Vorschau auf den Ablauf.
+- 19-1 (Übung 2): Epos steht in Versen, gehört trotzdem zur Epik, weil erzählt wird. Ein Text kann Merkmale zweier Epochen zeigen.
+- 19-2 (Übung): Exilliteratur: kein gemeinsamer Stil, sondern ein gemeinsames Schicksal. Dadaismus protestiert sogar gegen die Kunst.
+- 29-1 (Erklärübung): Textanalyse = Grundlage der Interpretation. Stoff = verbindet Motive zu einer Handlung, an bestimmte Figuren gebunden.
+
+## 31-1 Stilmittel und Metrum deuten (Geschichte fertig, Prüfung noch offen)
+- Stilmittel weichen vom schlichten Ausdruck ab; das Publikum nimmt dadurch meist unbewusst eine Betonung wahr (Werbung, Reden, Gedichte).
+- Anapher: gleiches Wort/gleiche Wörter am ANFANG aufeinanderfolgender Sätze oder Verse («Wir haben gelernt. Wir haben gelacht. Wir haben gewonnen.»). «Wir hoffen, warten und kämpfen» -> «Wir hoffen. Wir warten. Wir kämpfen.»
+- Epipher: gleiches Wort am ENDE («Ich will Ruhe. Du brauchst Ruhe. Uns fehlt Ruhe.»); lenkt den Blick auf das Wort, auf das alles zuläuft, es klingt nach.
+- Antithese: Gegensätze nebeneinander, der Kontrast verstärkt die Aussage («Wir kamen als Kinder und gehen als Erwachsene», «Wir suchten Stille und fanden Lärm», «Der Weg war bitter, das Ziel ist süss»).
+- Chiasmus: Teile über Kreuz (Striche zwischen gleichen Wörtern ergeben ein X); schärft den Gegensatz. «Die Schule war unser Leben, unser Leben war die Schule.» «Der Einsatz war gross, klein war der Gewinn.» Schiller: «Eng ist die Welt, und das Gehirn ist weit» (Eigenschaft-Ding, Ding-Eigenschaft). «Klein war das Haus, der Garten war gross» = Chiasmus; «... gross war der Garten» = parallel gebaut.
+- Hyperbel: starke Übertreibung, zeigt die Stärke eines Gefühls, misst nichts, ist also keine Lüge und muss nicht gestrichen werden («Mein Rucksack wiegt eine Tonne», «Der ganze Saal ertrank in Tränen»).
+- Ellipse: Wörter weggelassen («Alles klar?», «Je früher, desto besser»); im Alltag häufig.
+- Vier Fächer:
+  1 Satzfiguren (Satzbau): Anapher, Ellipse.
+  2 Klangfiguren (Klang): Alliteration = gleiche Anlaute («Kind und Kegel», «Milch macht müde Männer munter»).
+  3 Tropen (Einzahl Tropus): übliches Wort durch ein anderes ersetzt, z.B. Metapher («Drahtesel» = Velo, «Wüstenschiff» = Kamel).
+  4 Gedankenfiguren (Ebene des Gedankens): Antithese.
+- Benennen ist nur der erste Schritt: Wirkung deuten und mit dem Inhalt verbinden. Gut: «Die Anapher hämmert Leas Forderung ein.» Zu wenig: «ist eine Satzfigur», «fällt schön auf».
+- Rhetorische Frage: erwartet keine Antwort («Wer von uns hätte das gedacht?», «Waren wir nicht alle einmal jung?»); belebt eine Rede, wirkt aber oft unsachlich, darum im wissenschaftlichen Vortrag weniger geeignet (lenkt, statt zu belegen).
+- Metrum: Hebung = betonte Silbe, Senkung = unbetonte. Metrum = Muster daraus; Versfuss = kleinste Einheit des Metrums.
+  Jambus: unbetont-betont (Ge-DICHT, na-TUR), vorwärtsdrängend.
+  Trochäus: betont-unbetont (LE-ben, SON-ne).
+  Anapäst: unbetont-unbetont-betont, vorwärtsdrängend.
+  Daktylus: betont-unbetont-unbetont (WAN-de-rer), wirkt oft feierlich.
+- Metrum bestimmen: laut sprechen, klopfen, betonte Silben merken, Versfuss bestimmen, zählen, wie oft er vorkommt = Zahl der Hebungen. «Es SCHLUG mein HERZ, ge-SCHWIND zu PFER-de!» = vierhebiger Jambus. «Der MOND ist AUF-ge-GAN-gen» = dreihebiger Jambus (am Ende bleibt eine unbetonte Silbe übrig). Vier vollständige Daktylen = 4 mal 3 = 12 Silben.
+- Der Rhythmus soll zum Inhalt passen; diese Verbindung sucht man in jeder Gedichtanalyse.
+- 31-1 ergänzt (Übung, Prüfung bestanden 12/12): Reihenfolge bei unbekanntem Vers: in Silben zerlegen, betonte Silben markieren, wiederkehrendes Muster suchen, Versfuss benennen, Wirkung mit dem Inhalt verbinden (letzter Schritt bringt die Punkte). Chiasmus in Goethes «Faust»: «Die Kunst ist lang, und kurz ist unser Leben.» (X = griech. Buchstabe Chi). Vierhebiger Jambus klingt wie Herzklopfen («Es schlug mein Herz ...»).
+- 15-1 ergänzt (Übung): Kritik nach oben erlaubt, Register entscheidet: Sache statt Person beschreiben («Einige Punkte haben sich wiederholt»), Vorschlag/Wunsch/Bitte statt Befehl oder Forderung.
+## 31-2 Bilder, Klang, Reim und Kadenz (Geschichte fertig, Prüfung noch offen)
+- Metapher: bildhafte Übertragung, setzt direkt gleich, OHNE Vergleichswort («Mein Herz ist ein Vulkan», «Die Nacht ist ein schwarzer Mantel», «Er ist ein Esel»). Leser ergänzt das Gemeinsame (heiss, unter Druck, bricht aus). Vergleich: mit «wie» oder «als» («Mein Herz bebt wie ein Vulkan», «stur wie ein Esel», «sturer als ein Esel»).
+- Personifikation: Unbelebtes bekommt menschliche Eigenschaften/Tätigkeiten («Die Stadt schläft und träumt», «Die Zeit rennt uns davon», «Die Nacht flüstert»). Wirkung: «Die Fenster starrten mich an» = Haus bedrohlich, als würde es mich beobachten.
+- Alliteration: benachbarte Wörter mit gleichem Anlaut («Wilde Wellen wiegen weit», «Zarte Zweige zittern», «knistert, knackt und knallt»). Gleiche Anlaute = Alliteration, gleiche Enden = Reim. Zwei Figuren im selben Vers möglich: «Müde murmelt das Meer» = Alliteration + Personifikation. «Ich sah den Schnee, ich sah das Eis» = Anapher.
+- Mörike «Er ist's»: Frühling lässt sein blaues Band wieder flattern durch die Lüfte; süsse, wohlbekannte Düfte streifen ahnungsvoll das Land (Beispiel Bild + Reim).
+- Reimschema: Verse, die sich reimen, bekommen denselben Buchstaben, erster Reim a, nächster b.
+  Paarreim aabb (Stein-klein-Nacht-Macht).
+  Kreuzreim abab (Nacht-Licht-wacht-Sicht; Garten-Fluss-warten-Kuss; Meer-Hand-schwer-Sand).
+  Umarmender Reim abba (Haus-Wind-Kind-Maus), äusseres Paar umschliesst das innere.
+  Haufenreim aaaa: alle Verse reimen sich.
+  Schweifreim aabccb (Hund-rund-Zeit-Dach-wach-weit): zwei Paare, Vers 3 und 6 reimen sich.
+  Kettenreim (längere Gedichte): Terzine = Strophe mit drei Versen; der mittlere Vers reimt sich mit den äusseren Versen der nächsten Strophe, wie Kettenglieder.
+- Waise: Vers ohne Reimpartner, oft mit x oder w notiert (aaxa: 3. Vers). Haus-Meer-Maus-Wald = zwei Waisen.
+- Kadenz = Ende eines Verses.
+  Männlich: letzte Silbe betont (Tod, vor-BEI); kraftvoll, abschliessend, passt zu endgültigem Schluss.
+  Weiblich: letzte Silbe unbetont (Liebe, Garten, vorüber); weicher.
+  Reich: mehrere unbetonte Silben am Ende (Liebender, vergangene).
+  Regelmässiger Wechsel hart/weich kann ein Hin und Her der Gefühle spiegeln.
+- Notation «8ma 7wb»: Zahl = Silben, m = männlich / w = weiblich, letzter Buchstabe = Reim. 8ma 7wb 8ma 7wb = 30 Silben. «6wa» = 6 Silben, unbetontes Ende, Reim a. «6mb» = 6 Silben, betontes Ende, Reim b. (w bedeutet hier weiblich, nicht Waise.)
+- Grossbuchstabe («Abab cdcA») = Vers kehrt wörtlich wieder, Refrain oder Kehrreim (hier 1. Vers am Schluss).
+- Versmass bestimmen: Vers in Silben zerlegen, betonte markieren, Muster suchen. Jambus steigt (Ver-LUST), Trochäus fällt (RO-se), Anapäst unbetont-unbetont-betont (Pa-ra-DIES, Me-lo-DIE), Daktylus ist sein Spiegelbild (KÖ-ni-gin).
+- Versmass darf im Gedicht wechseln: kein Fehler, oft bedeutsam -> fragen, ob sich dort auch der Inhalt ändert. Gut: «Ab Vers 5 wechselt der Trochäus zum Jambus. Der steigende Takt passt zum Aufbruch, den der Sprecher hier wagt.»
+- «Vers 2: Alliteration.» genügt nicht: zum Befund gehören Wirkung und Bezug zum Inhalt.
+- 03-3 (Übung 2): Subjunktionen obwohl, dass, falls schicken das Verb ans Ende; nach «denn» bleibt es an zweiter Stelle. Im Vorfeld steht genau ein Satzglied (Zeit, Ort oder auch Objekt: «Den Kuchen assen wir»); bei der Entscheidungsfrage bleibt es leer («Fand er welche?»). Satzklammer: haben … gebacken, riefen … an (abgetrennter Verbteil schliesst die Klammer).
+- 12-1 (Erklärübung): Leitfrage = Frage der Aufgabe, auf die der Aufsatz zielt und die der Schluss beantwortet.
+- 31-2 ergänzt (Prüfung bestanden 15/15): Vergleich stellt zwei Dinge nebeneinander, Metapher verschmilzt sie. «7wa 6mb 6mb 7wa» = umarmender Reim, Vers 1 und 4 weiblich. «abbA accA»: der vierte Vers kehrt als Refrain wieder. Terzinenreim: aba bcb cdc. Goethe «Willkommen und Abschied»: Wechsel männlich/weiblich spiegelt Schwanken zwischen Aufbruch und Schmerz. «Sanft singt der Sommer» = Alliteration + Personifikation.

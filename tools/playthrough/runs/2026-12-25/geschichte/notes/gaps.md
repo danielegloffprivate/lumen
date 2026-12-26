@@ -51,3 +51,19 @@
 - D10 B36 exercise "Guess" 3 of 3: year of the Pflegeversicherung (1995) never taught before (a); I guessed 1960. Meant as a guess, does not count, the counting question after it was solvable. Not painful.
 - D10 B36 sc.6: "Reallöhne" and "Volkseinkommen" are used without explanation, also in exam Q2 (a so far). Solvable by elimination. Small.
 - D10 B36 sc.5: whether the Social Democrats really gained votes in 1878-1890 is never said, no election figure (a so far), although a practice question calls it the best proof. Small-medium.
+- D11 B37 sc.3 first question: the word "Blankoscheck" is not in the text, only an option; solvable by elimination (Entente cordiale, Ultimatum known). Explained right after. Small (b).
+- D11 B37 sc.1-6: Italy stands in the Dreibund, but nowhere is said what Italy did in August 1914 (missing in the chain of declarations of war); also not why Princip shot or what Serbia had to do with it. Open so far, no question asked it. Small-medium.
+- D11 B37 sc.7 / Remember: the text says only that Russland leaves the war after the Oktoberrevolution and makes peace in March 1918; the Waffenstillstand of December 1917 stands only under Remember. Small (a so far), no question asked it.
+- D11 B37 sc.7: Oktoberrevolution is named without a word on what it was or who won; why the Republik is proclaimed in Berlin on 9.11.1918 is not said either (what happens to the Kaiser). Open, perhaps later (b). Small-medium, no question needed it.
+- D11 B37 sc.1-10: what Italy did in August 1914 is still not said at the end of the story (the last question 1 has "Italien hilft Serbien" as a wrong option). Small-medium (a so far).
+- D11 mark exercise "Quellen kritisch lesen", task 3 (forged letter of 1350): expects that potatoes, coffee and newspapers did not exist in Basel in 1350; coffee is not in my notes. Solvable by guessing the odd things (3 to find), explained right after. Small (a).
+- D11 timeline exercise B4, task 2: Washington's appointment (June 1775) before the peace petition (5.7.1775) needs exact months; my notes have no dates for either, right only by a guess. Small.
+- Correction to "D11 mark exercise, forged letter of 1350": NOT a gap. Kartoffel, Kaffee and Zeitung as anachronisms were already in my notes from the sources block.
+- D11 B38 exercise "Catch the error", task 3: sentence "Der erste [Minderheitenvertrag] mit konkreten Rechten betraf Polen" was not in the story (a so far). Small: the wrong sentence was obvious anyway.
+- D11 B38: Völkerbund (who belongs, how it works), amount of the Reparationen and "Weimarer Republik" itself are only named, not explained; perhaps later (b). No question needed them. Small.
+- Update D11: Völkerbund (organs, members, how it works), only named in B38, is fully taught in B39 (b, the very next block). The five treaties before it work without it; order fine.
+- D11 B39 sc.8, option "Noch mehr Staaten mit Vetorecht": the word Vetorecht is not in the League story up to there. Not needed for the answer. Small. "Sanktionen" (sc.7) is also used without an explanation, clear only from the context. Small.
+- D12 B39 exam Q2 and Q11: options "Sudetenkrise 1938" and "Korfu-Krise" were never mentioned so far; Sudetenkrise perhaps later (b), Korfu perhaps never (a). Only wrong options, not needed. Small.
+- D12 B40 sc.1: "Kongress entscheidet über Krieg" is presupposed (Lodge's fear); my B10 notes do not have it. The scene says enough to answer. Small.
+- Update D12: Vierzehn Punkte / Wilson's programme, in B38 only the Selbstbestimmungsrecht, is explained briefly in B40 sc.1 (b). The Dawes-Plan and the Ruhr occupation are in B40 sc.4; the amount of the Reparationen still not.
+- D12 B40 sc.6: "Nach dem Börsencrash von 1929 steckt dein Land in der Krise": Börsencrash is presupposed, not explained (what, why); no earlier block has it. Perhaps later (b). Not needed for the answers. Small-medium.

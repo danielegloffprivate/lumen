@@ -679,3 +679,391 @@
 - Heron √10: 19/6 -> 721/228. x³−8 from 1: 10/3. x³+5x−4 from 3: 3−38/32 = 1,8125. x²−20 from 2: 6. x³−a as input: (2x+a/x²)/3.
 - (exercise 15-1, reviews day 19) η = 1−T_1/T_2 -> T_2 = T_1/(1−η). W = (1−T_1/T_2)·Q -> T_1 = (1−W/Q)·T_2; T_2 = T_1/(1−W/Q) = Q·T_1/(Q−W). Way: : Q, +T_1/T_2, −W/Q, ·T_2, then divide by the bracket.
 - (reviews day 19) Rest debt 10 000 at 4 %, paid 2400: interest 400, Tilgung 2000 -> 8000. 4x^5−x²+6 in Horner: three zeros (4, 0, 0, −1, 0, 6). Old Periodentafel too imprecise for pensions: people live longer today.
+### 45-2 trainer (day 19, 3 of 3; block complete)
+- x²−4 from 4: 2,5. x³+2x+1 from 2: 2−13/14 = 15/14 ≈ 1,0714. x³−33 from 1: 1+32/3 = 35/3.
+- (reviews day 19) Least squares: plain sum of the Residuen is no criterion, plus and minus cancel; for a = ȳ − b·x̄ it is 0 for every b. Horner row: order by falling exponents, 0 for missing powers (7−2x+x³ -> 1, 0, −2, 7). Row 1, a, 3 at x_0=2 with p(2)=15: (2+a)·2+3=15, a=4. Curve from two values: b = quotient of neighbours, a = value at x=0 (y(1)=−1,5, y(2)=−0,75: b=0,5, a=−3). 0<b<1, a>0: graph approaches the x-Achse, never 0. Annuität with anfängliche Tilgung: R = S_0·(i+Tilgung): 250 000·(1,5 %+2,5 %) = 10 000.
+## 11-1 Trägheitsmoment und Satz von Steiner (14 scenes, day 19; story finished, block exam open)
+- Turning works like pushing: F = m·a becomes M = J·α. M Drehmoment (Nm) replaces the force, α Winkelbeschleunigung (s^-2) the acceleration, J Trägheitsmoment (kg m²) the mass. J = M/α, α = M/J: same M, double J -> half α. J=0,5, α=6 -> M=3 Nm.
+- J depends on the mass AND on how far it sits from the Drehachse. Skater pulls in the arms: mass nearer to the axis, turns faster.
+- Punktmassen: J = Σ m_i r_i², r_i = senkrechter Abstand to the axis. First square, then add. Leichter (masseloser) Stab counts nothing. 1 kg at 0,2 m: 0,04. Two of 2 kg at 0,5 m: 1. 3 kg at 0,2 m and 1 kg at 0,4 m: 0,12+0,16 = 0,28 kg m².
+- r is squared: distance ·2 -> J·4; ·5 -> ·25; 0,8 -> 0,2 m: divided by 16. Doubling the distance helps more than doubling the mass (·2). Mass ·2 and distance :2 gives 1/2.
+- Kontinuierlicher Körper (only on the Remember card): J = ∫ r_⊥² dm.
+- Table (axis through the Schwerpunkt): Vollkugel 2/5 mr² (0,4); Vollzylinder = volle Scheibe = Schwungrad 1/2 mr² (0,5); dünne Hohlkugel ≈ 2/3 mr² (0,67); dünnwandiger Zylinder = Felge ≈ mr² (1); dünner Stab quer, axis in the middle ≈ 1/12 ml². The more mass far outside, the greater J. Same m, r and M: Vollkugel gets the greatest α, turns fastest; full ball easier to start than hollow one.
+- Take care: Durchmesser -> halve it first (10 kg, d=0,4 m: r=0,2, J=0,2; with the diameter it would be 4 times too much). Scheibe 4 kg, 0,5 m: 0,5. Felge 2 kg, 0,3 m: 0,18. Vollkugel 5 kg, 0,2 m: 0,08.
+- Radius of a Scheibe: r = √(2J/m). J=0,9, 20 kg -> 0,3 m. 16 kg, J=0,5 -> 0,25 m.
+- Rotationsenergie E_rot = ½ J ω² (counterpart of ½mv²). ω = angle per second: Umdrehungen pro Minute : 60, then ·2π. 3000/min = 50/s -> 314 s^-1; 1200/min -> 125,7 s^-1. Drehzahl ·2 -> energy ·4. J=0,4, ω=50 -> 500 J. Scheibe 20 kg, diameter 0,6 m, 3000/min: J=0,9, E ≈ 44 400 J = 44,4 kJ. Same m, r, ω: Felge stores about twice as much as Scheibe.
+- Satz von Steiner: J_A = J_S + m·d². Only for PARALLEL axes, J_S must be for the axis through the Schwerpunkt. d = distance between the two axes (measured from the Schwerpunkt, not from the edge: 10 cm from the edge, 40 cm from S -> d=40 cm). m d² = Steiner-Anteil. Method: J_S from the table, then add m d².
+- Examples: Stab 6 kg, 2 m, d=0,5: 2+1,5 = 3,5. Stab around its end: d=l/2, J_A = 1/12 ml² + 1/4 ml² = 1/3 ml², 4 times the middle (1 kg, 2 m: 4/3; 3 kg, 1,2 m: 0,36+1,08 = 1,44; 2 kg, 1,5 m: 1,5). Walze around its edge: d=r, ½mr²+mr² = 3/2 mr² (3 kg, 0,1 m: 0,045; 4 kg, 0,5 m: 1,5). Vollkugel, axis touches the surface: 7/5 mr². Vollkugel 1 kg, 0,1 m, d=0,5: 0,004+0,25 = 0,254. J_S=0,1, 2 kg, d=1: 2,1.
+- Smallest J of all parallel axes: through the Schwerpunkt (d=0), because m d² is never negative. Moving away J gets always grösser; left or right does not matter (d²).
+- Backwards: d = √((J_A − J_S)/m). J_S=1, J_A=13, 3 kg -> 2 m. J_S=2, J_A=11, 4 kg -> 1,5 m. J_A = J_S -> d=0, axis goes through the Schwerpunkt.
+- From axis to axis (neither through S): always over the Schwerpunkt: J_neu = J_alt + m(d_neu² − d_alt²). Not m·(d_neu − d_alt)². 5, 2 kg, 1 -> 2 m: 11. 15, 3 kg, 2 -> 3 m: back 15−12=3, out 3+27 = 30.
+- Satz der senkrechten Achsen, only thin flat bodies in the xy-Ebene: J_z = J_x + J_y (Pythagoras r²=x²+y²; x² belongs to turning about the y-Achse, y² to the x-Achse). 2 and 3 -> 5. J_z=9, J_x=4 -> J_y=5. Round Scheibe around a Durchmesser: J_x=J_y, half of J_z (6 -> 3).
+### 11-1 guess exercise and block exam (day 19, exam 19/19; trainer 3 in a row still open)
+- Schwungrad = Vollzylinder: J = ½mr², E = ½Jω². 300 kg, diameter 1 m, 9000/min: 16 700 kJ. 50 kg, 1 m, 9000/min: 2780 kJ. 300 kg, 0,4 m, 3000/min: 296 kJ. Double Drehzahl = four times the energy, so Schwungradspeicher turn very fast.
+- Order for the same m and r: Vollkugel < Vollzylinder < dünne Hohlkugel. Vollzylinder 2 kg, 0,2 m, axis at the edge: 0,12. Stab 1 kg, 1,5 m, d=0,3: 0,1875+0,09 = 0,2775. Vollkugel 9 kg, 0,2 m, d=0,9: 0,144+7,29 = 7,434. J_S=0,5, J_A=2,5, 2 kg -> d=1 m.
+- (43-1 explain) Kurs = Preis einer Aktie at one moment, e.g. the Schlusskurs of a day. Absolute Änderung K1 − K0, in Franken.
+- (review day 19) Additionsverfahren: 6x and 9x: kgV 18, so times 3 and times −2, then x falls away. Horner: 2 is a root of x³−3x²+x+k when the last number k−2 = 0, so k=2.
+### 11-1 trainer (day 19, 3 of 3; block complete)
+- Vollzylinder 2 kg, 0,9 m: 0,81. Hantel 1 kg and 5 kg, both at 0,9 m: 4,86. J_S=4, J_A=13, 4 kg -> d=1,5 m.
+## 11-2 Rotationsenergie, Drehimpuls und die Keplergesetze (scenes 1-14 of 16, day 19; rest on day 20)
+- Rotationsenergie E_rot = ½Jω² (J in kg m², ω in s^-1, E in J). J=1, ω=10: 50 J. J=0,45, ω=20: 90 J. J=0,2, ω=30: 90 J. Backwards: ω = √(2E/J) (0,5 and 400 J: 40 s^-1); J = 2E/ω² (90 J, 30: 0,2).
+- ω from turns: full turn = 2π. ω = 2π/T = 2πf (T = Periode, f = turns per second in Hz). Per minute: first divide by 60. 3000/min = 50 Hz -> 314 s^-1; 900/min = 15 Hz -> 94,2; T=0,25 s -> 8π. Diameter: take half as r. 1000 J = 1 kJ.
+- J from the shape: Vollzylinder ½mr², Vollkugel 2/5 mr², dünner Stab around an end 1/3 ml². Method: J, then ω, then E. Vollzylinder 3 kg, 0,2 m, 5 Hz: J=0,06, ω=10π, E=29,6 J. Stab 3 kg, 1 m, around its end, 2 Hz: J=1, ω=4π, E=79 J. Same m and ω, double radius: E 4 times.
+- E_rot ∝ ω²: double ω -> 4 times, triple -> 9 times (50 -> 450 J). Double energy with the same wheel: ω times √2 (1,41).
+- Drehimpuls L = Jω (unit kg m²/s), counterpart of p = mv. Energy from L: E_rot = L²/(2J). L=4, J=2: 4 J. L=6, J=1,5: 12 J. L the same and J three times smaller: E three times bigger.
+- Pirouette: L stays, J1·ω1 = J2·ω2. Turns per second allowed instead of ω (2π cancels). 2/s, J 4 -> 1,6: 5/s. 3/s, J 2 -> 3: 2/s. 1,5/s, J 4,8 -> 1,8: 4/s. Arms in: J sinks, ω rises, E_rot RISES (L²/(2J)); conserved is L, not E_rot.
+- Point mass: L = m(r × v) (vectors). If v is senkrecht to r: L = m r v. On a circle v = ωr, so L = m r² ω. Half mass and double distance, same v: L the same. Satellit 200 kg, 3000 m/s, 4·10^7 m: 2,4·10^13 kg m²/s.
+- L constant on a circle: r² ω stays. r to a third: ω 9 times; r double: ω a quarter; 3 s^-1 at 0,8 m -> 0,4 m: 12 s^-1. Radius wanted: r = √(L/(mω)); L=36, m=2, ω=2: 3; L=50, m=2, ω=1: 5 (do not forget the root).
+- Why L stays: dL/dt = r × F (Drehmoment). Only a Drehmoment changes L. Zentralkraft = force always along the line to the same centre (Gravitation to the Sonne): r and F parallel, no Hebelarm, r × F = 0, so L constant = Drehimpulserhaltung. Force quer to the line P-body: L changes; force to P or away from P: not.
+- 1. Keplergesetz: Planeten run on Ellipsen, the Sonne stands in one Brennpunkt (not the Mittelpunkt, a point beside it). So the distance changes. Perihel = nearest point to the Sonne (Erde: January), Aphel = farthest. Speed changes, L stays.
+- Perihel and Aphel: v senkrecht to r, so r_P v_P = r_A v_A. 1, 30, r_A=3 -> v_A=10. 0,5 AE, 60 km/s, 6 AE -> 5 km/s. Aphel 8 AE, 6 km/s, r_P=1,5 -> 32 km/s. In the Perihel fastest. E_kin goes with v²: 3 times nearer -> 9 times, 4 times nearer -> 16 times.
+- 2. Keplergesetz (Flächensatz): the Verbindungslinie (Fahrstrahl) Sonne-Planet überstreicht gleiche Flächen in gleichen Zeiten. dA/dt = L/(2m) = constant, follows from Drehimpulserhaltung. Area in Δt: L/(2m)·Δt. Same time near the Sonne: longer Bogen, more speed, bigger angle, same area.
+- 3. Keplergesetz: T²/a³ is the same for all Planeten of the Sonne. T = Umlaufzeit, a = grosse Halbachse of the Ellipse (kleine Halbachse does not count). In years and AE (Erde a=1 AE, T=1 year): T² = a³, T = √(a³), a = third root of T². a=4 -> 8 years; 9 -> 27; 2,5 -> 3,95. T=27 -> 9 AE; T=125 -> 25 AE.
+- (reviews day 19) Sparplan: double time, interest positive: Rate smaller than half. Annuitätentilgung: same payment, but more Zins in total; Tilgungsanteil grows with factor q = 1+i. An equation may be multiplied by any number except 0. Horner p'(−1) for 2x³+x²−4x+3 = 0. r with n=4, means 4 and 5, 100, 74, 150: 0,894.
+### 11-2 end: scenes 15-16 and Remember (story finished day 20)
+- 3. Kepler as a ratio: T1² : T2² = a1³ : a2³. Planet 2 k times as far: T2 = T1·√(k³) (root, not half). k=4, T1=5 -> 40 years; k=9, T1=2 -> 54 years; Venus k=0,72 -> 0,61 Erdenjahre.
+- T²/a³ = 4π²/(GM) (approximately): only the mass M of the Zentralkörper counts, not the mass of the Planet/Satellit, not the form of the orbit. Light and heavy Satellit with same a: same T.
+- L = m(r × v), r ⊥ v: L = mrv. dL/dt = r × F = 0 for a Zentralkraft. dA/dt = L/(2m).
+### 11-2 proof exercise and block exam (day 20, exam 19/19; trainer still open)
+- Proof E = L²/(2J): L = Jω -> ω = L/J -> E = ½J·(L/J)² = ½J·L²/J² -> cancel one J: L²/(2J). Not ω = J/L; one J stays below.
+- Exam: J=5, ω=16: 640 J. T=4,5 s: ω=1,396. L=16, J=2: 64 J. 200 J at 20 s^-1: J=1. Vollkugel 5 kg, 0,2 m, 2 Hz: 6,32 J. Vollzylinder 18 kg, 0,4 m, ω=50: 1800 J. Komet 0,5 and 6 AE: E_kin ratio 12² = 144. T=8 years: 4 AE. Half radius, same L: ω 4 times.
+### 14-2 exercise (day 20)
+- W = (1 − T1/T2)Q solved: T2 = T1/(1 − W/Q) = Q·T1/(Q − W); T1 = T2(1 − W/Q). Remove from outside to inside: plus with minus, times with divided.
+### 11-2 trainer (day 20, 3 of 3; block complete)
+- T=3,5 s: ω=1,795. Vollzylinder 16 kg, 0,2 m, ω=30: J=0,32, E=144 J. Stab 2 kg, 2 m about one end, ω=6: J=⅓ml²=2,667, E=48 J.
+## 01-1 Harmonische Schwingung und Federpendel (scenes 1-4 of 17, day 20; story not finished)
+- Mechanische Schwingung needs: Ruhelage, Rückstellkraft (points to the Ruhelage), Trägheit (carries the body beyond the Ruhelage). Auslenkung = Elongation s = distance from the Ruhelage now; Amplitude ŝ = greatest one. In the Ruhelage: Rückstellkraft 0, but the body is moving.
+- Periodendauer T in s; Frequenz f = 1/T in Hz = 1/s; Kreisfrequenz ω = 2πf = 2π/T, T = 2π/ω. n Schwingungen in time t: T = t/n. T=0,25 -> 4 Hz; 20 in 16 s: T=0,8, f=1,25 Hz; T=0,4: ω=15,7 s^-1; ω=8π -> T=0,25 s.
+- Lineares Kraftgesetz F_R = −D·s: force proportional to s, minus = against the Auslenkung, back to the Ruhelage. Exactly then the Schwingung is harmonisch = pure Sinuskurve. Check with values: F/s always the same (2, 4, 6 N at 1, 2, 3 cm). D = F/s in N/m, s in metres: 0,6 N at 3 cm -> 20 N/m.
+- F = m·a, a = s̈ -> m·s̈ = −D·s -> s̈ + (D/m)·s = 0; with ω² = D/m: s̈ + ω²s = 0. Differentialgleichung = equation with derivatives of the function looked for. Solution s(t) = ŝ·sin(ωt − φ) (each derivative gives a factor ω, the second also the minus). e^(−ωt) does not fit: second derivative +ω² times itself, minus missing, and it does not swing. s̈ + 49s = 0 -> ω = 7 (root!).
+### 01-1 continued: scenes 5-8 (day 20)
+- Read a curve: Amplitude = HALF of the distance lowest-highest point (10 cm -> 5 cm); highest to next highest = T; then s(t) = ŝ·sin(2π/T·t). 6 cm apart, 4 Hz: s = 3·sin(8πt).
+- Phasenwinkel φ in sin(ωt − φ): positive φ shifts the curve to the RIGHT by φ/(2π)·T. Starts: φ=0 Ruhelage, then up; π/2 lowest point; π Ruhelage, then down; 3π/2 highest point (pulled up and let go).
+- Start value: s(0) = −ŝ·sinφ. ŝ=5, φ=π/6: −2,5 cm; ŝ=8, π/6: −4 cm. T=2 s, π/6: shift 0,17 s; T=4 s, π/2: 1 s to the right.
+- Derive: x = 3sin(4t) -> v = 12cos(4t) -> a = −48sin(4t). General: v = ẋ (slope), sin -> cos, factor in front of t comes forward; cos -> −sin; a = −ω²x. x = 2sin(3t): a = −18sin(3t). x = 5sin(3t): v = 15cos(3t).
+### 01-1 continued: scenes 9-12 (day 20)
+- Calculator on Bogenmass (RAD): 12cos(0,8) = 8,36; if nearly 12 comes out, it stands on Grad. x = 3sin(4t), t = 0,2 s: v = 8,36 m/s, a = −34,4 m/s².
+- Umkehrpunkt: v = 0, Feder most stretched, |a| greatest, a points to the Ruhelage (body on top: a down). Ruhelage: v greatest, a = 0. a-curve = x-curve mirrored at the time axis. Greatest |a| = ω²·x̂, greatest speed = ω·x̂. x = 2sin(5t): 50 m/s², 10 m/s.
+- Federpendel: ω = √(D/m), T = 2π√(m/D), D = mω² = m(2π/T)². 0,2 kg, 20 N/m: ω=10. 0,1 kg, 10 N/m: ω=10, T=0,63 s. 0,4 kg, 90 N/m: ω=15, T=0,42 s. 0,5 kg, T=1 s: D=19,7 N/m.
+- T ~ √m (4 times m: T double, f half; 16 times: 0,6 -> 2,4 s), f ~ √D (9 times stiffer: f 3 times). Amplitude has no influence on T.
+### 01-1 end: scenes 13-17 and Remember (story finished day 20; block exam still open)
+- Find D: hang a body on the Feder, wait until it rests: D·s0 = m·g, s0 = Dehnung in Ruhe (in metres!). D = mg/s0. 0,3 kg, 5 cm: 58,9 N/m; 0,2 kg, 4 cm: 49,05 N/m (g = 9,81). Same body, half Dehnung = double D.
+- Without the mass: m/D = s0/g -> T = 2π√(s0/g). 5 cm: 0,45 s; 9 cm: 0,60 s. Only s0 known: T possible, D not.
+- Mass from T: divide by 2π, square, times D: m = D·(T/(2π))². D=50, T=0,4: 0,203 kg. Half T -> quarter of the mass.
+- Energie: Umkehrpunkt all Spannenergie ½Dŝ²; Ruhelage all Bewegungsenergie ½mv²; between: ½Ds² + ½mv² = constant without Reibung. Energy ~ ŝ² (3 times ŝ -> 9 times). D=40, 0,1 m: 0,2 J; D=20, 0,05 m: 0,025 J; D=80, 5 cm: 0,1 J. At s = half ŝ: 25 % Spannenergie, 75 % Bewegungsenergie.
+- v_max in the Ruhelage: ½mv² = ½Dŝ² -> v_max = ŝ√(D/m) = ŝ·ω (ŝ in m). D=40, 0,1 kg, 0,1 m: ω=20, 2 m/s. D=50, 0,5 kg, 8 cm: 0,8 m/s. Double Amplitude: v_max double, energy 4 times.
+- Gedämpfte Schwingung: Reibung and Luftwiderstand take energy, the Amplitude gets smaller. Stimmgabel is also a Federschwinger (its Zinken bend and spring back).
+- Remember: harmonisch exactly when F_R = −D·s. Bigger mass: longer Periode; stiffer Feder: shorter; Amplitude: no influence ("im Hooke-Bereich").
+### 40-1 proof exercise (day 20)
+- Zinseszinsformel derived: K1 = K0 + K0·i = K0(1+i) = K0·q (q = 1+i); second year the interest is verzinst too: K2 = K1·q = K0·q²; after n years Kn = K0·q^n. 5000 -> 6050 in 2 years: q² = 1,21, q = 1,1, i = 0,1 = 10 % (subtract the 1!). 12 % growth: 2 = 1,12^T, T = ln2/ln1,12 = 6,1 y; 1 + 1,12T would be linear growth.
+### 01-1 next-line exercise and block exam (day 20, exam 19/19; trainer still open)
+- Solve T = 2π√(m/D) for m: T/(2π) = √(m/D); (T/(2π))² = m/D; m = D·(T/(2π))².
+- Exam examples: 1,7 kg, 17 cm: D = 98,1 N/m, T = 0,827 s. 0,1 kg, 60 N/m: T = 0,257 s. 0,4 kg, 6,4 N/m: ω = 4 1/s. T = 3,8 s: f = 0,263 Hz. 0,2 kg, 20 N/m, ŝ = 5 cm: v_max = 0,5 m/s. D 4 times: f double. m 9 times: T 3 times.
+- (reviews day 20) Two-year survival: (l_x − d_x − d_(x+1))/l_x: (90 000−450−550)/90 000 = 0,9889. Death cover from 5 to 6 years: exactly one more summand v^6·d_(x+5)/l_x. Heron = Newton for x²−a.
+### 01-1 trainer (day 20, 3 of 3; block complete)
+- 1,4 kg, 30 N/m: T = 1,357 s. 0,2 kg, 7 cm: D = 28,03 N/m, T = 0,531 s. 1 kg, 120 N/m, 1 cm: W = 0,006 J, v_max = 0,1095 m/s (cm to m first). (review) 2 mol Helium, 350 K: U = 3/2·nRT = 8,7 kJ.
+## 01-2 Mathematisches und physisches Pendel (scenes 1-6 of 14, day 20)
+- Fadenpendel: Rückstellkraft = −mg·sinα (the part of mg along the path); mg·cosα only tightens the thread. Only for small α (up to about 10°) sinα ≈ α, with α in BOGENMASS (5° ≈ 0,087, sin5° ≈ 0,087). Then the force is about linear -> harmonisch.
+- Big angles: the force grows slower than the Ausschlag, not harmonisch, Periode a bit longer than the formula -> a pendulum clock geht nach (counts too few swings).
+- Derivation: α = s/l (Bogen durch Fadenlänge), F ≈ −(mg/l)·s = Federgesetz with D = mg/l. In T = 2π√(m/D) m cancels: T = 2π√(l/g). Double mass: D doubles too, T the same. 0,2 kg, 0,5 m: D = 3,92 N/m.
+- Mathematisches Pendel = model: Kugel as a point, Faden without mass, l = Fadenlänge (in m!). T = 2π√(l/g) for small Ausschläge. g = 9,81: l 0,25 m: 1,003 s; 0,6 m: 1,55 s; 1 m: 2,006 s.
+- Mass has no influence (heavier = pulled more but also träger). T ~ √l: 9 times l -> 3 times T (1,2 -> 3,6 s); 4 times l -> double T.
+- Solve for l: divide by 2π, square, times g: l = g·(T/(2π))² = gT²/(4π²). T = 1 s: 0,248 m; 1,5 s: 0,56 m; 2 s: 0,994 m. l ~ T²: half T -> a quarter of l.
+### 01-2 continued: scenes 7-13 (day 20)
+- Measure g with a Fadenpendel: g = 4π²l/T². Stop 10 swings and divide by 10 (one swing is too inexact); use the measured value, not 9,81. 1 m, 10 swings 20,1 s: 9,77; 0,8 m, 18 s: 9,75 m/s². Moon g = 1,62: smaller g -> longer T; 1 m: 4,94 s (Earth about 2 s).
+- Physisches Pendel = starrer, ausgedehnter Körper that swings around an axis (mass distributed). Not hung in the Schwerpunkt: there d = 0, no Hebel, no Drehmoment back, does not swing.
+- I (often also J, the same) = Trägheitsmoment around the AUFHÄNGEPUNKT, takes the role of the mass; d = distance Aufhängepunkt to Schwerpunkt (Stab 1 m at its end: d = 0,5 m).
+- Small angles: I·φ̈ = −mgd·φ -> φ̈ + (mgd/I)φ = 0 -> ω = √(mgd/I), T = 2π√(I/(mgd)). Bigger I with the same m, d: longer T.
+- Measure I: I = mgd·(T/(2π))². Double T: 4 times I. 2 kg, 1,2 s, d 0,3 m: 0,215 kg m².
+- Reduzierte Pendellänge l_r = I/(md): length of the Fadenpendel that swings the same; T = 2π√(l_r/g) (first l_r, then T). Stab around its end: I = 1/3 ml², d = l/2 -> l_r = 2/3 l (not half). 1,2 m: 0,8 m, T = 1,79 s; 0,9 m: 0,6 m; Faden 0,5 m = Stab 0,75 m. So the Stab swings faster than a Fadenpendel of the same length.
+### 01-2 end: scene 14 and Remember (story finished day 20; block exam still open)
+- Carry l_r = I/(md) from the Aufhängepunkt along the body: you reach the Schwingungsmittelpunkt. Hung there (upside down) the body has exactly the same T. Reversionspendel = pendulum that can be turned round like this; measures g very exactly.
+- Mathematisches Pendel = Sonderfall of the physisches with point mass: I = ml², d = l -> l_r = l. Use of l_r: compare a body with a Fadenpendel, then T = 2π√(l_r/g).
+- Stab 0,6 m around its end: l_r = 0,4 m, T = 1,27 s. Stab and Faden equally long: T_Stab = √(2/3) ≈ 0,82 times T_Faden. I = 0,06, 0,5 kg, d = 0,2 m: l_r = 0,6 m.
+- Remember: F_R = −mg·sinα, in general not harmonisch; sinα ≈ α (Bogenmass) makes it harmonisch.
+### 01-2 mistake exercise and block exam (day 21, exam 19/19; trainer open)
+- Typical mistake: √(g/l) instead of √(l/g); a longer pendulum swings slower, so l is on top. l = 0,4 m, g = 10: T = 0,4π s; 2,5 m: T = π s.
+- Exam examples: Stab 2,7 m: l_r = 1,8 m, T = 2,691 s. T = 2,5 s: l = 1,553 m. 0,8 m: 1,794 s. 0,4 m, 10 swings 12,6 s: g = 9,947. 0,5 m, 1,42 s: 9,79 m/s². Double l: T times √2.
+- (01-1) T = time between two passages through the same place in the same direction.
+- (reviews day 21) η_C = 0,7 with T_heiss 600 K: T_kalt = 0,3·600 = 180 K. Tangent of x³ at 1: 3x − 2. Newton: x1 = 5 − 6/4 = 3,5. Motor 800 kJ in, 520 kJ waste: η = 280/800 = 0,35. Values 1, 5, 3: mean 3, squares 4+4+0 = 8.
+### 01-2 trainer (day 21, 3 of 3; block complete)
+- 2,6 m: T = 3,235 s. T = 1,5 s: l = g·(T/2π)² = 0,559 m. Stab 0,3 m at its end: l_r = 0,2 m, T = 0,897 s.
+### 21-1 "same on both sides" exercise (day 21)
+- T = T0·√(1/(1 − v²/c²)) for v: quadrieren, times the bracket, : T², −1, times (−c²), Wurzel: v = c·√(1 − T0²/T²). For T0: quadrieren, times the bracket, Wurzel: T0 = T·√(1 − v²/c²).
+- L = L0·√(1 − v²/c²) for v: : L0, quadrieren, −1, times (−c²), Wurzel: v = c·√(1 − L²/L0²). Work from outside to inside; the opposite of a square is the root.
+- (reviews day 21) Volatilität order: Mittelwert, Abweichungen, Quadrate, teilen, Wurzel. Newton: f > 0 and rising tangent: step to the left. Motor η = 0,3, W = 90 kJ: Q_h = 90/0,3 = 300, Q_k = 210 kJ.
+## 04-1 Harmonische Wellen: Grössen und Grundgleichung (scenes 1-6 of 13, day 21)
+- Welle transports Energie, no Materie. The particles only swing around their Ruhelage (red band on the rope; Korken on a lake dances up and down at the same place).
+- Hand moves evenly up and down -> sinusförmige Welle. Amplitude A = biggest Ausschlag from the Nulllage; Periodendauer T = time for one full Schwingung; Frequenz f = Schwingungen per second, f = 1/T (Hz). Wider hand movement in the same Takt: only A changes. T = 0,5 s: 2 Hz. 12 times in 8 s: 1,5 Hz (8/12 = 0,67 s is T).
+- Diagram s against t: A = Nulllinie to Gipfel, T = Gipfel to Gipfel; s = A·sin(2π/T·t). Gipfel to Tal = T/2 (3 s -> T = 6 s). Gipfel at 0,4 and 1,2 s: T = 0,8 s, f = 1,25 Hz.
+- Photo y against x: Gipfel to Gipfel = Wellenlänge λ, period in space; y = A·sin(2π/λ·x). Over time you read T, over place λ.
+- In one T the wave goes on by exactly one λ: v = λ/T = λ·f. 3 m, 2 Hz: 6 m/s. 3 m, 5 Hz: 15 m/s, 45 m in 3 s.
+### 04-1 continued: scenes 7-10 (day 21)
+- Lake: Berge 6 m apart, one every 4 s: v = λ/T = 1,5 m/s (·3,6 = 5,4 km/h). Same λ, half T: double Tempo. 8 m, 5 s: 1,6 m/s.
+- Wellenfunktion y(x,t) = A·cos(kx − ωt): depends on place and time, Lösung einer Wellengleichung (true for every wave). k stands before x, ω before t. Speed c = ω/k (2x − 10t: 5 m/s; 5x − 20t: 4 m/s). Wellental to Wellenberg = 2A.
+- Wellenzahl k = 2π/λ (1/m), Kreisfrequenz ω = 2πf = 2π/T (1/s), T = 2π/ω (ω = 10: 0,63 s). Half T: double ω. λ = 0,8 m: k = 7,85 1/m.
+- Backwards: λ = 2π/k, f = ω/(2π). cos(4πx − 6πt): λ = 0,5 m, f = 3 Hz. cos(3πx − 12πt): λ = 0,67 m. Big k = small λ.
+### 04-1 end: scenes 11-13 and Remember (story finished day 21; block exam still open)
+- Build a Wellenfunktion: k = 2π/λ before x, ω = 2πf before t. A = 0,1 m, λ = 4 m, f = 5 Hz: y = 0,1cos(0,5πx − 10πt); check: ω/k = λf = 20 m/s. A = 0,2, λ = 2, f = 3: y = 0,2cos(πx − 6πt).
+- The Quelle gives the frequency, the Medium the speed. λ = v/f: f doubled, same rope: λ halved. 12 m/s, 4 Hz: 3 m. Ton 850 Hz, 340 m/s: 0,4 m. Ton from air into water (sound more than 4 times as fast): f stays, λ more than 4 times as big.
+- Funk: 1 MHz = 10^6 Hz, speed 3·10^8 m/s; 600 MHz: λ = 0,5 m.
+- Intensität I = energy a wave transports per second and area; I ~ A². 3A: 9I; A/2: I/4; for 16I: 4A.
+- Remember: Welle = Störung, die sich ausbreitet. Harmonische Welle y = A·cos(kx − ωt); Phasengeschwindigkeit c = ω/k = λf. λ = räumliche Periode.
+- (exercise after it, task 1) c = L/T for T (L = Wellenlänge here): first times T.
+- (reviews day 21) Varianz of a sample: 45/(10−1) = 5; divisor n−1 gives the bigger variance. Jahresvolatilität 24 % -> Quartal 24/√4 = 12 %. Bisektion Mitte of [−1; 4] = 1,5; x³ = 10 − x: f = x³ + x − 10 on [1; 3]; √7: f(2,5) = −0,75. Tangent of x² + 1 at 3: 6x − 8. Newton digits: 3 -> 6 -> 12. Carnot 427/77 °C: 0,5; 400/30 °C: 0,55; T_k = 300 K, η_C = 0,6: T_h = 750 K; 400/300 K, 800 J: at most 200 J.
+### 04-1 next-line exercise and block exam (day 21, exam 20/20; trainer still open)
+- c = L/T for T: times T -> c·T = L, divide by c -> T = L/c.
+- Exam: y = 0,03·cos(πx − 4πt): c = 4 m/s, f = 2 Hz, λ = 2 m. A wave carries energy, no matter. Berge 0,6 m apart, 5 per second: 3 m/s. A = 0,02, λ = 0,5, f = 4: y = 0,02cos(4πx − 8πt). f three times as big at the same v: λ a third.
+- (reviews day 21, noon) Renditen 4,5,6 and −1,0,1: same Volatilität, only the spread around the mean counts. 4 Bisektion steps backwards: length ·16. x³ = 20 − x, Newton from 3: 3 − 10/28 = 2,643. 900/300 K: η at most 67 %, 72 % impossible. Wärmepumpe 9 kWh from the ground + 3 kWh Strom: ε = 12/3 = 4 (not 3).
+### 09-1 "set the heights" exercise (day 21)
+- Work in the Feder after each metre = triangle area under F-s: W = ½Ds². D = 1: 0,5 / 2 / 4,5 / 8 J at 1, 2, 3, 4 m; D = 4: 2 / 8 / 18 / 32; D = 2: 1 / 4 / 9 / 16. Double Dehnung: four times the work.
+- (review day 21, 12:17) Cube root of 10 with Newton: x_1 = ⅓(2x_0 + 10/x_0²), from 2: 2,167. Elektromotor 93 %: no conflict with Carnot, it does not turn heat into work (the limit holds only for Wärmekraftmaschinen). Wärmepumpe 5 °C -> 35 °C: ε_C = 308,15/30 = 10,3.
+### 04-1 trainer (day 21, 3 of 3; block complete)
+- v = λf = 1·5 = 5 m/s; v = λ/T = 4/1,5 = 2,667 m/s; λ = 3 m, f = 2 Hz: k = 2π/3 = 2,094 1/m, ω = 4π = 12,57 1/s.
+## 04-2 Mechanische Wellen, Schall und elektromagnetische Wellen (12 scenes, day 21; scenes 1-5)
+- Schall = mechanische Welle: Schwingung passed from Teilchen to Teilchen. Needs 3 things: Teilchen that can swing, Kräfte that couple them, Anregung that brings energy. The Stoff = Medium. In the Vakuum no Schall (no Teilchen), but Licht passes. Wecker under a Glasglocke, air pumped out: always quieter, still visible.
+- Längswelle (longitudinal): Teilchen swing parallel to the Ausbreitung (Schall in air; Spiralfeder pushed in its own direction). Querwelle (transversal): senkrecht to it (Seil). Only the Schwingrichtung decides. In Gasen and Flüssigkeiten Schall is always longitudinal; in the Festkörper längs and quer.
+- Mechanische Querwellen inside a Stoff need Scherkräfte (seitliche Rückstellkräfte; strength = Schubmodul). Gas/Flüssigkeit have none, Teilchen glide past each other: Querwelle runs through Stahl, not through Öl.
+- Erdbeben: P-Wellen = Längswellen, fast, arrive first. S-Wellen = Querwellen, slower, only through Festes. Behind a flüssiger Kern only the P-Welle arrives. Second Stoss = S-Welle.
+- Wasseroberfläche: Teilchen on Kreisbahnen, Längs- and Querwelle in one; a Korken moves about on a circle, not to the shore.
+### 04-2 continued: scenes 6-9 (day 21)
+- λ = v/f, f = v/λ, v = λf. Air v = 340 m/s: 170 Hz: 2 m; 680 Hz: 0,5 m; λ = 0,85 m: 400 Hz. Stahl: 2500 Hz, λ = 2,0 m: 5000 m/s.
+- Change of the Medium: f stays (the Quelle gives the Takt), v and λ change. Always take v of the Medium in which λ is asked. 200 Hz: air 1,7 m, water (1480 m/s) 7,4 m. 0,85 m in air -> f = 400 Hz -> water 1480/400 = 3,7 m. Water -> air: λ smaller.
+- Echo (Ultraschall, Schiff): the way is 2s: 2s = v·t, t = 2s/v, s = v·t/2. 6 cm deep, 1500 m/s: 0,12/1500 = 8·10⁻⁵ s = 80 µs (1 µs = 10⁻⁶ s). Double time: double depth. Meer: 0,50 s, 1480 m/s: 370 m.
+- Blitz/Donner: no way back: s = v·t (do not halve). 4 s: 1360 m; 7 s: 2380 m. Gewitter nearer = Donner follows sooner (the Schall speed stays).
+### 04-2 end: scenes 10-12 and Remember (story finished day 21; block exam still open)
+- Elektromagnetische Wellen (Funk, Licht): schwingende E- and B-Felder. A changing E-Feld makes a changing Magnetfeld, this again an E-Feld: the wave carries itself, no Medium needed, runs through the Vakuum. E and B are both senkrecht to the Ausbreitung and to each other: Querwelle. Signal to the east: fields senkrecht to the east direction.
+- Schwingkreis = circuit of Spule and Kondensator in the Sender: the energy swings between E- and B-Feld; the Antenne radiates it as a wave.
+- λ = c/f, f = c/λ with c = 3,0·10⁸ m/s. 1 MHz = 10⁶ Hz, 1 nm = 10⁻⁹ m. 150 MHz: 2 m; 100 MHz: 3 m; 750 MHz: 0,4 m. Blau 450 nm: 3·10⁸/4,5·10⁻⁷ = 6,7·10¹⁴ Hz (dividing: subtract the Hochzahlen, 8 − (−7) = 15; 0,67·10¹⁵ = 6,7·10¹⁴). Grün 500 nm: 6·10¹⁴ Hz. Rot: bigger λ than blau, smaller f. Light swings million times faster than Funk.
+- With Kreisfrequenz: ω = 2πf = 2πv/λ, so λ = 2πv/ω. v = 340, ω = 1000 1/s: 2,14 m (v/ω alone forgets 2π).
+- Polarisieren (Polarisationsfilter: the filter picks one Schwingrichtung) works only with Querwellen: Licht yes, Schall in Luft no. Light can be polarised, so it is a Querwelle.
+- Remember: mechanische Welle needs swinging Teilchen, Kopplung by Kräfte, Anregung (Energiezufuhr); not in the Vakuum. Längswelle parallel (Schall), Querwelle senkrecht (Seilwelle). EM waves: no Medium, transversal. Medium change: f same, v and λ change.
+- (review day 21, 12:39) Extreme losses more frequent than the Glockenkurve: "fat tails". x² − 4 on [−3; 3]: f(−3) = f(3) = 5, no Vorzeichenwechsel, still Nullstellen ±2. Newton step impossible where f' = 0: x³ − 12x + 5: x = −2 and 2. ε_C = 8, Gütegrad 0,5: ε = 4, 10 kW heat needs 2,5 kW Strom. Interval after n Bisektion steps: (b − a)/2^n.
+### 11-2 explain and 04-2 "same on both sides" exercise (day 21)
+- dA/dt = Zeitableitung: how fast A changes ("d A nach d t"); area grows by 3 m² per second: dA/dt = 3 m²/s. Perihel = sonnennächster Punkt, there fastest.
+- Solve: ω = 2πv/λ -> v = ωλ/(2π), λ = 2πv/ω; v = λ/T -> T = λ/v. Unknown below: first times the unknown, then divide by what stands beside it.
+### 04-2 block exam (day 21, exam 20/20; trainer still open)
+- 500 Hz: air 0,68 m, water 2,96 m, medium with 1000 m/s 2 m. 680 Hz air 0,5 m. 600 nm: 5·10¹⁴ Hz; 700 nm: 4,29·10¹⁴ Hz. A mechanische Welle needs no electric field and no Vakuum. S-Wellen = Querwellen.
+### 04-2 trainer (day 22, 3 of 3; block complete)
+- 85 Hz in air: 4 m. 700 Hz into 5000 m/s: 7,14 m. 450 nm: 6,67·10¹⁴ Hz.
+## 03-1 Der Dopplereffekt: Schall und Licht (scenes 1-6 of 17, day 22)
+- Dopplereffekt: the Quelle always sends f_S; the heard frequency f_B changes when the distance changes. Distance smaller: higher; bigger: lower. Only the change of the distance counts, not the speed alone: car hooting in a circle round me: original frequency. Moment of passing: Verbindungslinie senkrecht to the motion, distance does not change: original frequency. Before the source the waves are gestaucht, behind gedehnt.
+- Derivation, moving Quelle: standing λ = c·T; in T it moves v_S·T: in front λ_B = cT − v_S T = (c − v_S)/f_S, behind λ + v_S T. f_B = c/λ_B = f_S·c/(c − v_S). λ half -> f double. 500 Hz, 40 m/s, c = 340: λ_B = 0,6 m (standing 0,68).
+- Quelle comes nearer: f_B = f_S/(1 − v_S/c). 1000 Hz, 10 m/s: 1030,3; 680, 20: 722,5; 640, 20: 680 Hz.
+- Quelle goes away: f_B = f_S/(1 + v_S/c). 1000, 10: 971,4; 680, 20: 642,2; 700, 10: 680. Fall of the tone when passing = difference: 600 Hz, 40 m/s: 680 − 536,8 = 143,2 Hz.
+- Moving Beobachter, Quelle stands: multiply: f_B = f_S·(1 + v_B/c) towards, (1 − v_B/c) away. 1500, 10: 1544,1 / 1455,9; 510, 8: 522; 850, 4: 860; 680, 17 away: 646.
+### 03-1 continued: scenes 7-10 (day 22)
+- Not the same who moves: 1000 Hz, v/c = 0,1: Quelle comes 1111 Hz, I run 1100 Hz; v/c = 0,5: 2000 and 1500. The moving Quelle gives the higher tone. 800 Hz, 68 m/s: 1000 and 960, difference 40. Reason: Schall needs a Medium (air), all speeds are measured relative to the air; with wind v_S relative to the moving air.
+- Quelle as fast as the Schall: Nenner 0, formula no longer valid; Wellenfronten pile up in front (they are not faster than the plane) -> Überschallknall.
+- Both move: f_B = f_S·(c ± v_B)/(c ∓ v_S). Zähler Beobachter, Nenner Quelle, upper sign for Annäherung (Zähler +, Nenner −). Decide each alone: does this one make the distance smaller? 500 Hz, source 20 towards, cyclist 10 towards: 546,875. 600, source 40 behind me, I flee with 10: 660. 480, both apart (20, 10): 440. Same speed, same direction: fraction 1, original frequency.
+### 03-1 continued: scenes 11-14 (day 22)
+- Backwards. Quelle comes: v_S = c(1 − f_S/f_B) (heard frequency below, because the Quelle moves). 800 -> 850: 20 m/s; 900 -> 1000: 34 m/s; f_B = f_S: stands still. I run towards it: v_B = c(f_B/f_S − 1). 500 -> 510: 6,8 m/s; double frequency: v_B = c; 680 -> 700: 10 m/s = 36 km/h.
+- km/h : 3,6 = m/s, m/s · 3,6 = km/h. 54 km/h = 15 m/s, 90 = 25. Put only m/s into the formula.
+- Licht: no Medium, only the Relativgeschwindigkeit counts. f_B = f_S·√((c + v)/(c − v)), v > 0 when the distance gets smaller. 0,6c nearer: factor √4 = 2.
+- Rotverschiebung = lower frequency = star goes away; Blauverschiebung = higher = comes nearer. All Spektrallinien shift. Huggins 1868: read a Rotverschiebung of Sirius; later measurements: Sirius really comes nearer.
+### 03-1 end: scenes 15-17 and Remember (story finished day 22; block exam still open)
+- Christian Doppler described the effect 1842, wanted to explain the colours of Doppelsterne (wrong: Sternfarben come from the temperature). Test 1845 with Schall: Buys Ballot, trumpeters on a moving train, musicians beside the track judged the Tonhöhe (Quelle moves, listeners stand).
+- Radar measures speed: shifted TWICE: the car receives the wave already shifted, on the way back it is itself a moving Quelle. Car goes away: lower, twice shifted. Parked: no shift.
+- Doppler-Sonographie (medicine): Ultraschall, thrown back by the Blutkörperchen, shows how fast the blood flows. Towards the Schallkopf: higher frequency.
+- Remember: distance smaller = higher, bigger = lower. Schall: speeds relative to the Medium; moving Quelle and moving Beobachter not equal. f_B = f_S(c ± v_B)/(c ∓ v_S). Licht: only the relative speed.
+- Mistake exercise, task 1 (day 22, still open): Quelle comes nearer: Nenner c − v, not c + v. (Here f_0 stands for f_S.)
+- (reviews day 22) 1200 turns/min: ω = 125,7 s⁻¹. Vollkugel 5 kg, 0,2 m: J = 0,08. Weights 3 kg at 0,2 m + 1 kg at 0,4 m: J = 0,28. Distance to the axis divided by 4: J part divided by 16. Light in 2 ms: 600 km. Myonen: 10 km : 600 m = 16,7 mean ways. Lorentzfaktor at 0,5c: 1,15.
+### 03-1 mistake exercise and block exam (day 22, exam 20/20; trainer still open)
+- Mistake exercise 3 of 3: source comes nearer = Nenner c − v (waves pressed together, higher). 300 Hz, 140 m/s: 510; 700, 60: 850; 500, 20: 531,25.
+- Exam values: 1000 Hz, 10 m/s away: 971,4; towards: 1030,3 (c = 340). 1500 Hz, c = 343: I run with 10 towards: 1543,7; car with 30 towards: 1643,8. 600 -> 640: v_S = 21,25. 400 Hz with v/c = 0,42 towards: 690. Radar at rest: shifted twice. Two formulas for Schall because it needs a Medium, Licht does not.
+### 03-1 trainer (day 22, 3 of 3; block complete)
+- 700 Hz, source 15 m/s towards: 732,3. Listener rides away with 11 m/s from 600 Hz: 580,6. 1000 -> 1148,6: v_S = 44 m/s.
+- (review) Radio signal to a planet 5,4·10¹¹ m: 1800 s = 30 min. γ = L_0/L: 10 km measured as 250 m: 40. Double energy, same wheel: ω times √2.
+- (review, day 22, 11:30) r_P v_P = r_A v_A: 8 AE, 6 km/s, 1,5 AE: 32 km/s. Lichtuhr: d = c·T_0 (4·10⁻⁹ s: 1,2 m). Plate 5 m × 3 m with 1/γ = 0,8: only the length in flight direction shrinks: 12 m². a = 2,5 AE: T = √a³ = 3,95 years. Lichtuhr d = 3 m, ship flies 4 m: light way 5 m (Pythagoras), v/c = 4/5, γ = 5/3.
+## 05-1 Überlagerung, Interferenz und Schwebung (scene 1 of 12 read, exercise still open, day 22)
+- Superpositionsprinzip: at the same place add the Auslenkungen, with Vorzeichen (up +, down −). Add Auslenkungen, not Intensitäten. This Überlagerung = Interferenz; with all waves (Schall, Wasser, Licht). An Interferenzmuster proves the Wellennatur.
+- Gleichphasig: Berg meets Berg, Amplituden add: 2 mm + 2 mm = 4 mm.
+### 05-1 continued: scenes 2-6 (day 22)
+- Dauerhafte Auslöschung: same Frequenz, same Amplitude, Versatz half a Periode = half a Wellenlänge = Phasendifferenz 180° (Berg on Tal), sum 0 = Gegenschall. Time shift = T/2: 250 Hz, T = 4 ms, so 2 ms.
+- Draw the sum: at a few places measure both Auslenkungen and add (2 and −0,5 give 1,5). Without Versatz the sum is highest, at half a wavelength smallest, between them every value. Cos in degrees: calculator on DEG, control cos 180° = −1.
+- Gangunterschied Δs = difference of the ways from two sources (same Takt) to place P. Δs = kλ (k = 0, 1, 2 ...): konstruktive Interferenz, Maximum, loud. Same distance: Δs = 0, Maximum. Δs = (k + ½)λ: destruktive Interferenz, Minimum, quiet.
+- Method: divide Δs by λ: whole number = loud, halbzahlig = quiet. λ 0,40 m, 1,40 m: 3,5 quiet; 4,0 and 5,2 m: Δs 1,2 = 3λ loud (3 being odd does not matter). λ = 0,60, k = 1: Minimum at 0,90 m.
+- Places of equal Δs are Hyperbeln, the two speakers are their Brennpunkte: along one quiet line Δs stays the same (1,5λ).
+- Different amplitudes: A = √(a₁² + a₂² + 2a₁a₂cos(Δφ)). 3 and 4: 180° gives 1 (a rest stays), 90° gives 5. 5 and 8 mm, 60°: √129 = 11,4.
+- (review) 5 m Eigenlänge measured 4 m: v/c = √(1 − 0,64) = 0,6.
+### 05-1 end: scenes 7-12 and Remember (story finished day 22; block exam and trainer still open)
+- Both amplitudes equal: A = 2a·cos(Δφ/2). 0°: 2a; 90°: 1,41a; 120°: a; 180°: 0. Two waves of the same Frequenz give again a wave of this Frequenz; only the amplitude depends on the phases.
+- Versatz to phase: Δφ = Δs/λ · 360° (whole λ = 360°). λ 8 cm, Δs 2 cm: 90°; 10 and 5: 180° = silence; 40 and 15: 135°.
+- Backwards: 6 and 8 give 10, because 6² + 8² = 10² the Kosinus is 0: 90° or 270°, Versatz λ/4 or ¾λ. 5 and 12 give 13: 90° (0° would give 17, 180° 7).
+- Kohärent = feste Phasenbeziehung (Phasendifferenz stays the same); only then the Interferenzmuster stands still. Two speakers on the same Verstärker: yes (same signal; loudness and distance play no role). Two foreign sources (speaker + radio, two torches): no, light and dark places change much too fast.
+- Lichtwellen polarised senkrecht to each other can never cancel: no light/dark pattern (Remember: they do not interfere if you only measure the Intensität).
+- Schwebung: two tones of almost the same Frequenz sound like one tone getting louder and quieter. Schnelle Schwingung (f₁ + f₂)/2, Schwebungsfrequenz f_S = |f₁ − f₂| = how often per second it gets loud, time between two loud moments 1/f_S. 440 and 444: 442 Hz, 4 Hz, every 0,25 s. 500 and 506: 503. 330,0 and 330,4: 0,4 Hz, 2,5 s. Reason: different Frequenzen, so the Phasendifferenz shifts all the time (im Takt, then Gegentakt), no lasting Auslöschung.
+- Tuning: Gabel 440, string too low, 5 beats per second: 435 Hz. Smaller difference = slower beating; Schwebung gone = tuned. Beating gets faster (4 to 7) = turning the wrong way.
+- Remember: f_ges = Σ f_i (here f = Auslenkung, added with sign). Δs = kλ: Maximum k-ter Ordnung. Δs = (k + ½)λ: Minimum k-ter Ordnung, k = 0 lies at ½λ.
+### 16-1 mistake exercise, 05-1 guess exercise and block exam (day 22, exam 19/19; trainer still open)
+- 16-1: in the Coulomb-Gesetz the Abstand is squared: k·q₁·q₂ = 0,108 N·m², r = 0,1 m: F = 0,108/0,1² = 10,8 N (not 1,08). Halber Abstand = vierfache Kraft.
+- 05-1: two equal waves: A = 2a·cos(Δφ/2): a = 8 cm, 100°: 16·cos 50° = 10,3 cm; 135°: 6,1 cm; a = 4 cm, 100°: 5,1 cm. 6 and 2 cm at 90°: √40 = 6,32 cm. 5 and 12 at 180°: 7 cm.
+- Destruktive Interferenz is used technically: Antischall in Kopfhörern gegen Lärm. Schwebungen are used for Stimmen von Instrumenten.
+### 05-1 trainer (day 22, 3 of 3; block complete)
+- In phase: amplitudes add (3 + 3 = 6 mm). 90°: 7 and 1 cm: √50 = 7,07 cm. Lärm 11 and Gegenschall 5 at 180°: 6 (difference).
+## 05-2 Stehende Wellen (scenes 1-5 of 12, day 22)
+- Stehende Welle = Überlagerung of two gegenläufige Wellen with the same Frequenz and Amplitude (entgegengesetzte Richtung), e.g. a wave on a string and its Reflexion at the fixed end. The pattern stays in place; every point only swings up and down with its own fixed amplitude. "Stehend" means the pattern, not the string.
+- Knoten = place that never moves; Bauch = biggest Auslenkung. Knoten to next Knoten = λ/2, Bauch to Bauch = λ/2, Bauch to next Knoten = λ/4. λ = 50 cm: 25 cm and 12,5 cm. Bauch to the übernächster Knoten, λ = 40: 10 + 20 = 30 cm.
+- Counting: from the 1st to the 4th Knoten only 3 distances. 2nd to 6th Knoten = 1,0 m: 4 distances of 0,25 m, λ = 0,5 m.
+- String with two fixed ends (length L): at each end a Knoten; n Bäuche: L = n·λ/2, λ = 2L/n; n + 1 Knoten (ends counted). L = 1,2 m, 3 Bäuche: 0,8 m. 1,5 m, 4: 0,75 m. 2,0 m, 6 Knoten = 5 Bäuche: 0,8 m.
+- Randbedingungen: both ends must be Knoten, so only wavelengths fit where a whole number of half waves gives L; only at single Frequenzen a clear pattern appears. L = 1 m: 0,5 m fits (4 halves), 0,8 and 1,5 m do not.
+### 05-2 continued: scenes 6-10 (day 22; story not finished)
+- Eigenfrequenzen: to each fitting wavelength belongs f = v/λ. Also for Schall between two walls, light between two mirrors. Deepest one = Grundschwingung (one Bauch), λ = 2L. Shorter string at the same Tempo: smaller λ, higher tone (guitar). L = 0,50 m, 200 m/s: λ = 1 m, 200 Hz.
+- Tempo on the string v = λf: λ = 1,2 m, 110 Hz: 132 m/s; three Bäuche λ = 0,4 m: 330 Hz = 3 times. n Bäuche: f = n · Grundton (150 Hz, 4 Bäuche: 600 Hz). L = 0,5 m, 100 Hz: 100 m/s.
+- Two speakers facing each other, same Takt: Bauch in the middle; Bäuche at x = k·λ/2, Knoten at x = (k + ½)·λ/2 from the middle (first at λ/4). λ = 0,6: Bäuche 0; 0,3; 0,6, Knoten 0,15; 0,45; 0,75 m. λ = 0,8: first Knoten 0,2 m, at 1,2 m a Bauch (1,2/0,4 = 3 whole). In Gegentakt: Knoten in the middle.
+- Energy: vollständige Reflexion = no Energietransport (both waves carry equally much both ways). Teilweise Reflexion: energy flows to the wall (less comes back than goes there).
+- Schall at a fixed wall: Schnelle = speed of the swinging air particles; at the wall Schnelleknoten and Druckbauch. Druck and Schnelle have their Knoten at different places, so always say Druckbauch or Schnelleknoten. First Druckknoten λ/4 before the wall.
+### 05-2 end: scenes 11-12 and Remember (story finished day 23; block exam still open)
+- Elektromagnetische Welle before a Metallspiegel: charges in the Leiter shift at once, so the elektrische Feld is null at the surface = Knoten (like the Schnelle at a fixed wall); the Magnetfeld has a Bauch there. Mikrowelle λ = 12 cm: next E-Knoten 6 cm before the plate.
+- Seiches = stehende Wellen of whole lakes (Genfersee): wind piles up the water at one shore, then it swings back and forth; no Wellenberge travel.
+- Remember: Knoten–Knoten = Bauch–Bauch = λ/2, Bauch–next Knoten = λ/4, L = n·λ/2, n Bäuche have n + 1 Knoten (7: 8); vollständige Reflexion: no energy transported.
+### 05-2 proof exercise and block exam (day 23, exam 19/19; trainer still open)
+- Frequency of a string, steps: L = n·λ/2 -> λ = 2L/n -> numbers -> f = c/λ (= n · Grundfrequenz). 2 m, 4 Bäuche, 240 m/s: 1 m, 240 Hz (4 × 60). 1,5 m, 2, 510 m/s: 1,5 m, 340 Hz. 0,6 m, 5, 96 m/s: 0,24 m, 400 Hz (5 × 80). Mistakes: L = n·λ, λ = L/n (a Bauch is only half a wavelength), f = c·λ (it is a Quotient).
+- Counting of Knoten from the middle: k = 0 is the first; λ = 80 cm, k = 1: 60 cm; λ = 0,4 m, k = 2: 0,5 m. 1st to 3rd Knoten 56 cm: 2 distances, λ = 56 cm. A stehende Welle often comes from Reflexion of a fortlaufende Welle.
+### 05-2 trainer (day 23, 3 of 3; block complete)
+- λ = 14 cm: Knoten 7 cm apart. L = 30 cm, 2 Bäuche: λ = 30 cm. λ = 76 cm, k = 2: (2 + ½)·38 = 95 cm from the middle.
+## 05-3 Doppelspalt und dünne Schichten (scenes 1-4 of 12, day 23)
+- Two narrow slits give not two lines but many Streifen: the waves of both slits overlap. Gangunterschied under the angle α: Δs = d·sin α (d = distance of the slit middles). Middle α = 0: Δs = 0, bright.
+- Hell: Δs = kλ; dunkel: Δs = (k + ½)λ, k = 0, 1, 2 ... = Ordnung; middle = Hauptmaximum k = 0. Divide Δs by λ: 1400/700 = 2 bright; 1050/700 = 1,5 dark. λ = 600 nm, k = 1 dark: 900 nm. d = 3,0 µm, λ = 500 nm, 30°: 1500/500 = 3rd Ordnung.
+- Needs kohärentes light (Laser, fixed phase relation), a torch gives no stable Streifen. Thomas Young, around 1800, Doppelspaltversuch: Teilchen would give two bright lines; dark places in spite of light from both slits show the Wellennatur. Elektronen give Streifen too: Teilchen have Wellencharakter.
+- Streifenabstand Δx = λL/d (L = Schirmabstand). Why: d·sin α = kλ, tan α = x/L, for small angles sin ≈ tan (2°: both 0,0349), so x ≈ k·λL/d. All in metres: 600 nm, 0,3 mm, 2 m: 4 mm. 500 nm, 0,25 mm, 3 m: 6 mm. 650 nm, 0,26 mm, 4 m: 10 mm. k-th Maximum at k·Δx: Δx 2 mm, k = 3: 6 mm.
+### 05-3 continued: scenes 5-10 (day 23; story not finished)
+- Turned round: λ = Δx·d/L; d = λL/Δx. Δx 5 mm, d 0,3 mm, L 3 m: 500 nm. 4,5 mm, 0,2 mm, 1,5 m: 600 nm. 10 Streifenabstände on 4,0 cm: Δx = 4 mm, d 0,25 mm, L 1,6 m: 625 nm. 600 nm, 2 m, 3 mm: d = 0,4 mm.
+- Dark Streifen: x = (k + ½)·λL/d, λ = x·d/((k + ½)L). 3 mm, k = 1, d 0,3 mm, L 1 m: 600 nm.
+- Δx: longer λ (red instead of green) or bigger L: wider; bigger d: closer (3 times d: a third, 6 -> 2 mm). d and L both doubled: same.
+- Δx = λL/d is only a Näherung for small angles (Schirm far away, Streifen near the middle). Slits extremely close together: exact: sin α = kλ/d, α = arcsin (key sin⁻¹, on Grad; control sin⁻¹(0,5) = 30°), then x = L·tan α. 600 nm, 4 µm, k = 1: 0,15, 8,63°, L = 2 m: 0,303 m. 600 nm, 1,5 µm: 0,4, 23,6°.
+- 2nd Ordnung: start again with k = 2 (the sine doubles, not the angle and not x). sin α > 1: this Maximum does not exist, so only finitely many Ordnungen: k ≤ d/λ (2000/600 = 3,3: highest k = 3).
+- The middle Streifen is brightest, outer ones weaker, because of the single slit: one slit covered: the fine Streifen vanish, the Beugungsmuster des Einzelspalts stays (one broad bright spot with weaker edges). It lies as Hüllkurve over the Streifen. Spaltbreite b decides the width of the Hüllkurve: broader slits = narrower Hüllkurve; narrower slits = broader, more bright Streifen under it. Spaltabstand d decides only the Streifenabstand.
+### 05-3 end: scenes 11-12 and Remember (story finished day 23; block exam and trainer still open)
+- Dünne Schicht (Seifenblase, Ölfilm on a puddle): white light is reflected at the outer and the inner side (upper and lower side); the two Teilstrahlen interfere, the second has the longer way. One Wellenlänge löscht sich aus, you see the Komplementärfarbe of it. No Farbstoffe needed (leaves, ink, coloured glass: Farbstoffe swallow part of the light, always the same colours).
+- Looking at a slant changes the way in the layer: another Wellenlänge is extinguished, another colour. So the Ölfilm changes its colour with the angle, red glass does not.
+- Newton-Ringe: slightly curved Linse on a flat Glasplatte, touching in the middle; between them a Luftschicht, thicker towards the outside. Light reflected at its top and bottom interferes. Equally thick places lie on circles, so rings. White light: coloured rings (each Wellenlänge extinguished at another thickness). Green Laser: green and dark rings.
+- Remember: Δs = d·sin α; Maxima Δs = kλ, Minima (k + ½)λ, k = 0, 1, 2 ... on each side of the middle (Minimum k = 0 at ½λ). tan α = x/L, small angles Δs/d ≈ x/L. Δx = λL/d only for small angles, L much bigger than d. Higher Maxima are weaker; Beugung at the single slit (Spaltbreite b) forms the Hüllkurve.
+### 09-2 "same on both sides", 05-3 proof exercise and block exam (day 23, exam 19/19; trainer still open)
+- W = Q(U₁ − U₂): first : Q, then + U₂: U₁ = W/Q + U₂; U₂ = U₁ − W/Q. ½mv² = QU: · 2, : m, root: v = √(2QU/m). Work from outside to inside; the opposite of the square is the root.
+- Derivation of Δx: (1) Δs = d·sin α; (2) bright at whole Wellenlängen: d·sin α = kλ; (3) small angles: sin α ≈ tan α = x_k/L; (4) put in: d·x_k/L ≈ kλ; (5) x_k ≈ k·λL/d; (6) from k to k+1: Δx ≈ λL/d. Wrong lines: x_k = k·d/(λL), Δx = λd/L (farther away = Streifen farther apart, L on top), d·sin α = λ/2 (there the waves extinguish). Smaller Spaltabstand pulls the pattern apart.
+- Exam types: d 0,1 mm, L 4 m, Δx 24 mm: 600 nm. 600 nm, 17 µm, k = 2: 4,05°. 500 nm, 0,01 mm, k = 2: 5,74°, at L = 2 m 20,1 cm (exact with tan). Δs 1,5 µm, 600 nm: 2,5, dark.
+- Reviews: 2 C at 36 million V = 7,2·10⁷ J = 20 kWh (1 kWh = 3,6·10⁶ J). Fluss counts only the charge inside: +9 and −3 nC: 6 nC/ε₀ = 678 N m²/C. Rucksack up and back to the start: Gewichtskraft does zero work.
+### 05-1 explain exercise and 05-3 trainer (day 23, 3 of 3; block 05-3 complete)
+- Trainer types: Δx = λL/d (500 nm, 0,5 mm, 3 m: 3 mm); λ = Δx·d/L (5,5 mm, 0,4 mm, 4 m: 550 nm); α = arcsin(kλ/d) (700 nm, 19 µm, k = 1: 2,11°).
+- Reviews: g from a Fadenpendel: g = 4π²l/T² (0,8 m, 10 swings in 18 s: T = 1,8 s, g = 9,75). On the Moon (1,62) 1 m: 4,94 s, on earth about 2 s. Stretching a spring from 0,2 to 0,4 m (150 N/m): ½D(x₂² − x₁²) = 9 J; square first, then subtract.
+## 06-1 Huygens: Reflexion und Brechung (scenes 1-6 of 18, day 23; story not finished)
+- Prinzip von Huygens (17th century): every point a wave reaches sends out a small wave itself, the Elementarwelle (circle, radius c·t). The Einhüllende (line touching all Elementarwellen) is the new Wellenfront. Holds for water, Schall, light.
+- Wellennormale: stands at right angles on the front and shows where the wave runs. Front in north-south: runs east or west. A circular front becomes a bigger circle touching all Elementarwellen.
+- Fresnel (about 130 years later) added the Interferenz: Elementarwellen strengthen or extinguish each other. Only this explains dark places behind a gap.
+- Wave hits a wall at a slant: the place hit first has the biggest circle. Radius c·t, double time = double radius. Circles get evenly smaller along the wall, so the common Tangente is a straight line.
+- Lot = the line at right angles to the wall. Same Tempo before and after: the triangles are deckungsgleich, so Reflexionsgesetz α' = α. Angles are measured to the Lot: 35° to the wall itself = 55° to the Lot.
+- On squared paper: the part along the wall stays, the part at right angles to it turns round. Flat wall: (3 right, 2 down) becomes (3 right, 2 up). Upright wall: (3 left, 2 down). Angle to the Lot, flat wall: tan α = right/down: 3/2: 56,3°; 4 right, 3 down: tan α = 4/3, 53,1° (3/4 would give the angle to the wall). Calculator on Grad, tan⁻¹.
+### 06-1 scene 7, text only (question not answered yet), and review 13:09 (day 23)
+- Brechung: in flat water the waves are slower. In time t the front runs L₁ = c₁t in deep water, the Elementarwelle in flat water only L₂ = c₂t, so the Tangente bends; the new front lies flatter to the border. Frequenz is the same in both zones (equally many crests per second); Brechung arises only because the Ausbreitungsgeschwindigkeit is different.
+- Reviews: force F = −∇E_pot points to where E_pot gets smaller. E_pot = −GMm/r: 3 times the distance = one third (−6 GJ becomes −2 GJ); at r = 2R: −½mgR.
+### 06-1 continued: scenes 7-12 (day 23; story not finished)
+- Slower medium: Knick towards the Lot; faster medium (flat to deep water): away from the Lot. Frequenz stays.
+- Huygens drawing: L₁, L₂ share one Hypotenuse |AB'|: sin δ₁ = L₁/|AB'|, sin δ₂ = L₂/|AB'|. L₁ 0,50, Hypotenuse 0,80: δ₁ = sin⁻¹(0,625) = 38,7°. Calculator on Grad (DEG).
+- L₂ from time: t = L₁/c₁, L₂ = c₂t. 0,60 and 0,40 m/s, L₁ = 0,90 m: t = 1,5 s, L₂ = 0,60 m.
+- Brechungsgesetz: sin δ₁/sin δ₂ = L₁/L₂ = c₁/c₂ (Hypotenuse and t cancel). L₁ = L₂: same Tempo, no Knick.
+- sin δ₂ = (c₂/c₁)·sin δ₁. The ratio holds for the Sinus, NOT for the angles. c₁/c₂ = 2, 30°: 14,5°. Ratio 1,5, 50°: 30,7°. 45° to 30°: c₁/c₂ = 0,707/0,5 = 1,41.
+- Light: n₁ sin δ₁ = n₂ sin δ₂. Brechzahl n = c/c_M says how many times slower light is in the material than in Vakuum; Luft n about 1; Eis 1,31; a Glas 1,5. Smaller n = faster light. sin δ_Luft = n_Glas·sin δ_Glas. n = 1,6: c_M = 3,0·10⁸/1,6 = 1,88·10⁸ m/s.
+### 06-1 continued: scenes 13-16 (day 23; story not finished)
+- Same law as for water: c₁ = c/n₁, c₂ = c/n₂, c cancels: sin δ₁/sin δ₂ = c₁/c₂ = n₂/n₁ (crosswise!), so n₁ sin δ₁ = n₂ sin δ₂. From Luft: ratio = n₂.
+- Angle: first sin δ₂ = n₁ sin δ₁/n₂, then sin⁻¹. Luft to Eis (1,31) 50°: 0,585, 35,8°. Luft to Wasser (1,33) 45°: 32,1°. Luft to Diamant (2,4) 60°: 21,2°. n from angles: 60° in Luft, 35° in Glas: n = sin 60°/sin 35° = 1,51.
+- Out of glass/water into Luft: light gets faster, bends away from the Lot. Into the slower medium: towards the Lot. Wasser 40°: sin δ₂ = 1,33·sin 40° = 0,855, 58,7°.
+- Grenzwinkel δ_g: angle of incidence for which δ₂ = 90° (ray runs flat along the border). sin δ_g = n₂/n₁; against Luft sin δ_g = 1/n. Diamant 24,6°, Wasser 48,8°. Smaller n = bigger Grenzwinkel.
+- Review: satellite to height 4R: r = 5R, factor 1 − 1/5 = 0,8 of mgR.
+### 06-1 end: scenes 17-18 and Remember (story finished day 24; exercise, block exam and trainer still open)
+- Totalreflexion: above the Grenzwinkel sin δ₂ would have to be bigger than 1, impossible: all light stays inside. Only when light comes from the material with the bigger Brechzahl. Luft to Wasser: never. Always check first whether the angle is below the Grenzwinkel; then normal Brechung. Glas 1,6, 45°: δ_g = 38,7°, so Totalreflexion.
+- Wavelength: Frequenz stays, light slower, crests closer: λ_M = λ/n, c_M = λ_M·f. 600 nm: n = 1,2 gives 500 nm, n = 1,5 gives 400 nm. Back to Luft: λ = n·λ_M (1,4·450 = 630 nm). λ down to 2/3: Tempo 2/3, Frequenz same. Bigger n = slower light and smaller λ.
+- Remember: every point hit sends an Elementarwelle; Einhüllende = new front; in one medium they run as fast as the original wave. Reflexion: same medium, same radii, α = α'. Brechung: other Tempo, other radii, other direction. sin δ₁/sin δ₂ = c₁/c₂ = n₂/n₁.
+### 06-1 mistake exercise (day 24)
+- Typical mistake: sin β = n₂ sin α/n₁. Right: sin β = n₁ sin α/n₂. Luft to Glas 1,5: 0,45 gives 0,3; 0,6 gives 0,4. In the denser medium the angle gets smaller.
+### 06-1 block exam (19/19) and trainer (3 of 3; block complete, day 24); 21-2 guess exercise
+- Glas 1,5 to Luft at 40°: sin = 0,964 < 1, so still Brechung, 74,6° (Grenzwinkel 41,8°). Radii of the Elementarwellen are proportional to the time passed: therefore the reflected front is straight. L₂ = 0,2 m, Hypotenuse 0,5 m: sin δ₂ = 0,4, 23,6°. Water wave 25 to 20 cm/s, 60°: 43,9°. n = 1,4 against Luft: Grenzwinkel 45,6°.
+- 21-2: 200 m ship at 0,6c: 160 m; 100 m at 0,99c: 14,1 m; 300 m at 0,5c: 259,8 m. Only the length in flight direction shrinks; on board nobody notices.
+## 06-2 Huygens: Beugung am Spalt (scenes 1-4 of 9, day 24; story not finished)
+- Beugung: each point in the opening sends an Elementarwelle, these run sideways too, so a wave gets into the geometrischer Schatten (where straight rays never come). Behind a very narrow slit the spot is broader than the slit, brightest in the middle. Music through a door gap goes round the corner.
+- Fresnel: all Elementarwellen are added with their phases. Straight on (φ = 0) all ways are equal, Gangunterschied zero: bright Hauptmaximum. Beside it dark Streifen.
+- 1st Minimum: way of the two Randstrahlen differs by b sin φ = λ (a WHOLE Wellenlänge). Then each ray of the upper half has a partner in the lower half with λ/2: all pairs extinguish. Rand to Mitte: λ/2 (500 nm: 250 nm).
+- Minima: sin φ_n = nλ/b, b = Spaltbreite, n = 1, 2, 3 ... Hauptmaximum from first Minimum left to first right: Öffnungswinkel 2φ₁. b = 4λ: 0,25, 14,5°, 2φ₁ = 29°. b = 10λ: 5,74°. b = 3λ: 19,47°, 2φ₁ = 38,9°. φ₁ = 20°: b/λ = 1/sin 20° = 2,9.
+### 06-2 continued: scenes 5-8 (day 24; story not finished)
+- 2nd Minimum: Randstrahlen differ by 2λ, slit in four parts, neighbours differ by λ/2, extinguish in pairs; same for every n. Only Minima with nλ/b ≤ 1: b = 3,5λ: three on each side; b = 5,4λ: five on each side, 10 together. 650 nm, 2,6 µm, n = 2: sin = 0,5, 30°. 500 nm, 4 µm, n = 3: 0,375, 22,0°.
+- On the wall (small angles): x_n = nλa/b, a = distance to the wall. Bright Mittelfeld is 2x₁ = 2λa/b wide. 600 nm, 2 m, 0,12 mm: 1,0 cm. 500 nm, 0,25 mm, 3 m, n = 2: 12 mm. 450 nm, 0,30 mm, 2 m: Mittelfeld 6 mm.
+- Turned round: λ = x₁b/a. Measure from Minimum to Minimum and halve (forgotten: λ comes out double). 0,14 mm, 2 m, 1,5 cm apart: x₁ = 7,5 mm, 525 nm. b = λ/sin φ₁: 630 nm, 0,30: 2,1 µm.
+- Pattern depends only on λ/b: narrower slit = wider picture (half b: double x₁); bigger λ = wider, red is bent more than blue. 480 nm 4,0 mm -> 600 nm 5,0 mm. λ and b both doubled: same.
+### 06-2 end: scene 9 and Remember (story finished day 24; exercise, block exam and trainer still open)
+- Window: b = 1000λ gives sin φ₁ = 0,001, Öffnungswinkel about 0,1°: not noticed. Schall has λ from cm to metres, a door is a narrow slit for it: you hear round the corner but do not see round it. Beugung is strong when the opening is not much bigger than λ: door 0,9 m: 3 m tone is bent more than 3 cm (door 30λ wide).
+- Babinetsches Prinzip: a wire/hair and a slit of the same width give the same Beugungsbild (beside the bright middle spot). Thinner hair: Streifen farther apart. b = λa/x₁: 650 nm, 2 m, 1,3 cm: 0,1 mm.
+- Remember: every point of the opening is centre of an Elementarwelle; they also run into the geometrischer Schatten. Randstrahlen: b sin φ. Minimum n: sin φ_n = nλ/b. Small angles: x_n = nλa/b; Hauptmaximum 2λa/b wide. Picture scales with λ/b.
+### 05-2 explain, 06-2 guess exercise and block exam (day 24, exam 19/19)
+- Eigenfrequenz = Frequenz at which a stehende Welle forms between two Reflektoren. Bauch = place of maximale Auslenkung of a stehende Welle.
+- Hauptmaximum 2λa/b: 532 nm, 0,1 mm, 4 m: 42,6 mm. 450 nm, 0,05 mm, 4 m: 72 mm. 650 nm, 0,2 mm, 3 m: 19,5 mm. 650 nm, 500 µm, 1 m: 2,6 mm. Narrower slit = wider spot.
+- 600 nm, b = 7 µm, n = 3: 14,9°. b = 13λ: 4,41°. 550 nm, 250 µm, 2 m: x₁ = 4,4 mm. b = 2,5λ: 2 Minima on each side. Minima 1,62 cm apart, 0,2 mm, 3 m: 540 nm.
+### 06-2 trainer (day 24, 3 of 3; block complete) and review 12:13
+- 500 nm, 200 µm, 3 m: Hauptmaximum 15 mm. 550 nm, 450 µm, 3 m: x₁ = 3,67 mm. First Minima 4,2 mm apart, 300 µm, 1 m: halve (2,1 mm), λ = 630 nm.
+- Review: λ = 3 m, 5 Hz: v = 15 m/s, 45 m in 3 s. y = 0,2 cos(5x − 20t): v = ω/k = 4 m/s (ω stands before t, k before x). Push along a spiral spring = Längswelle (direction of the swinging counts). y' = y − x: (0,2), (1,3), (4,6) lie on the same Isokline (slope 2).
+## 02-1 Freie und gedämpfte Schwingung (scenes 1-4 of 15, day 24; story not finished)
+- Without Reibung a spring would swing for ever; with it it gets quieter and stops. Rückstellkraft F = −kx (proportional to the Auslenkung, always to the Ruhelage, does not depend on the movement). k = Federkonstante in N/m, x in metres: 40 N/m, 5 cm: 2 N.
+- Newton: m·ẍ = −kx, so ẍ + (k/m)x = 0, short ẍ + ω₀²x = 0. Eigenkreisfrequenz ω₀ = √(k/m) in s^-1: stiffer spring faster, heavier mass slower. 18/2: 3; 50 N/m, 0,5 kg: 10; 45, 0,2 kg: 15. k = mω₀²: 3 kg, 4 s^-1: 48 N/m.
+- Lösung x(t) = x̂·sin(ω₀t + φ), x̂ = Amplitude. Check: derive twice: ẍ = −ω₀²x (2 sin(3t): ẍ = −9x). Put into mẍ = −kx: mω₀² = k. The Amplitude cancels: pulled twice as far, ω₀ stays the same.
+### 02-1 continued: scenes 5-8 (day 24; story not finished)
+- T = 2π/ω₀, f = ω₀/(2π): ω₀ = 3: T = 2,09 s; 15: f = 2,39 Hz. ω₀ ∝ 1/√m: 9 times the mass: a third. 4 times stiffer spring: ω₀ doubles.
+- Energie at the greatest Ausschlag all in the spring: E = ½k·x̂², without Reibung constant. 50 N/m, 0,2 m: 1 J; 80 N/m, 15 cm: 0,9 J.
+- In oil: Reibung proportional to the Geschwindigkeit, F_R = −d·ẋ (zero at the Umkehrpunkt). mẍ + dẋ + kx = 0. Abklingkonstante δ = d/(2m) in s^-1 (d in kg/s): 6 and 3 kg: 1; 8 and 2 kg: 2. d = 2mδ: 4 kg, 1,5: 12 kg/s. Normalform (divided by m): ẍ + 2δẋ + ω₀²x = 0.
+- Damped it swings a bit slower: ω_d = √(ω₀² − δ²), always smaller than ω₀ (equal only for δ = 0). 5 and 3: 4; 10 and 6: 8; 13 and 5: 12. From m, d, k: first ω₀, then δ, then ω_d: 2 kg, 12 kg/s, 200 N/m: 10, 3, 9,54.
+- Three cases (Türschliesser): δ < ω₀ Schwingfall (weak, swings beyond the end position x = 0); δ > ω₀ Kriechfall (too strong, creeps slowly); δ = ω₀ aperiodischer Grenzfall: nothing swings and the door is closed fastest.
+### 02-1 end: rest of scene 8, scenes 9-15 and Remember (story finished day 24; block exam still open)
+- Grenzfall: x(t) = e^(−δt)(X₁ + t·X₂). Autositz ω₀ = 6, δ = 2: Schwingfall, swings a few times with smaller Ausschlag; to stop without swinging it needs more Dämpfung.
+- Why three cases: put x = e^(λt) into the Normalform, each derivative gives a factor λ: charakteristisches Polynom λ² + 2δλ + ω₀² = 0 (ẍ + 6ẋ + 8x = 0 -> λ² + 6λ + 8 = 0). λ = −δ ± √(δ² − ω₀²). Under the root: positive = Kriechfall, two different real λ; zero = Grenzfall, one double real λ, ω_d = 0; negative = Schwingfall, two konjugiert komplexe λ (δ 3, ω₀ 5: 9 − 25 < 0). δ = 0: λ = ±iω₀, rein imaginär, never dies away. δ = 5, ω₀ = 4: λ = −5 ± 3 = −2 and −8, Kriechfall.
+- Set the Grenzfall: δ = ω₀ -> d = 2mω₀. 3 kg, 48 N/m: ω₀ = 4, d = 24 kg/s; 0,5 kg, 32 N/m: d = 8. d bigger: door only closes slowly. 4 times stiffer spring with the same Dämpfer: ω₀ doubles, δ < ω₀, door swings over (d would have to be doubled).
+- A door turns: Drehschwingung, same equation with Trägheitsmoment J for m and Winkel φ for x.
+- Schwingfall: x(t) = x₀e^(−δt)·cos(ω_d t + φ₀) = Hüllkurve times Schwingung. Hüllkurve ±x₀e^(−δt): not linear, in equal times always the same Bruchteil is lost; bigger δ falls faster. 10 cm, 0,5, 2 s: 3,68 cm; 15 cm, 0,2, 3 s: 8,23 cm; 16 -> 8 cm in 2 s: after 6 s 2 cm.
+- Read from the curve: x₀ at t = 0; T = from one Gipfel to the next, stays the same; ω_d = 2π/T (1,57 s: 4 s^-1; 1st to 3rd Gipfel 4 s = two Perioden, T = 2 s, 3,14). δ = (1/T)·ln(Gipfel/next Gipfel): 6 and 3 cm, 1,57 s: 0,44; 8 and 5 cm, 2 s: 0,235. Next one 1,5 instead of 3 cm: δ doubles (ln 4 = 2 ln 2).
+- Counting: x̂_n = x̂₀·q^n, q = part that stays (loses 20 %: 0,8; 30 %: 0,7). 50 cm, 4 times 0,8: 20,5 cm; 40 cm, 10 % loss, 5 times: 23,6 cm. Do not subtract 4 times 10 cm.
+- Remember: Gesamtenergie E = ½k·x̂² = ½m·ω₀²·x̂².
+### Reviews day 24, 12:26-13:07 and 33-1 exercise
+- Tone into water: f stays, λ grows like v: 340 -> 1480 m/s, 0,85 m -> 3,7 m. Spule: the Durchmesser does not count in H = NI/L. y' = y − 3x + 2 with y = mx + 1: the x must drop out, m = 3. Isokline of 3x + 2y = 6: y = 3 − 1,5x. Euler: never forget h in y₁ = y₀ + h·y'₀ (y' = 2y, 1, h 0,2: 1,4).
+### 02-1 curve exercise and block exam (19/19), reviews and 23-1 mistake exercise (day 25; 02-1 trainer still open)
+- Damped curve x(t) = x₀e^(−δt)·cos(ω_d t): x₀ = Auslenkung at the start, δ = d/(2m) stands in the exponent (0,5 kg, 0,7 kg/s: 0,7; 1 kg, 1,4: 0,7), ω_d sets the Takt. Bigger δ: klingt schneller ab; it does not start higher, the Takt stays the same. From a drawing: first x₀, then T -> ω_d = 2π/T, then δ from two Gipfel (4 and 2,9 cm, 1,57 s: 0,2; ω_d 4).
+- Exam sums: 0,5 kg, 50 N/m: T = 0,63 s. 2 kg, 8 kg/s, 50 N/m: ω_d = √21. 2 kg, 8, 18: √5 = 2,24. Grenzfall 5 kg, 180 N/m: d = 60 kg/s. Mass times 4: ω₀ half. 200 N/m, 0,1 m: 1 J. 20 cm, δ 0,1, 10 s: 7,36 cm. δ = 0 is the case with λ = ±iω₀.
+- Stehende Welle: Bauch to the next Knoten λ/4, to the one after that λ/4 + λ/2 (λ 40 cm: 30 cm). 2nd to 6th Knoten = four times λ/2 (1 m: λ = 0,5 m). Fits on L when a whole number of λ/2 fits (1 m: 0,5 m yes; 0,8 and 1,5 m no).
+- Stefan-Boltzmann: T 3 times -> P 81 times, 5 times -> 625 times (hoch 4, not mal 4): 10 W -> 810 W; 30 W -> 18750 W.
+### 02-1 trainer (day 25, 3 of 3; block complete)
+- δ = d/(2m): 1 kg, 10 kg/s -> 5 s^-1. Grenzfall d = 2√(mk): 3 kg, 300 N/m -> 60 kg/s. Hüllkurve x₀e^(−δt): 17 cm, 0,1, 7 s -> 8,44 cm.
+## 02-2 Erzwungene Schwingung und Resonanz (scenes 1-4 of 13, day 25; story not finished)
+- Erzwungene Schwingung: a periodic outer force acts all the time: mẍ + dẋ + kx = F₀ sin(ωt) (right side = Antrieb instead of 0). ω stands before t: F = 15 N·sin(4t): T = 2π/4 = 1,57 s, 15 N is only the largest force. Example: unwuchtige Trommel of a washing machine; child on a swing pushed in the right Takt.
+- Full solution = Einschwingvorgang (gedämpfte Eigenschwingung, dies away with e^(−δt); depends on the start) + stationäre Schwingung A·sin(ωt − φ) (constant amplitude, Erregerfrequenz ω of the outer force, does not depend on the start). δ 0,5, 6 s: 4,98 % left.
+- Eigenfrequenz ω₀ = √(k/m), f = ω₀/(2π). 0,2 kg, 80 N/m: 20 s^-1; 0,25 kg, 100 N/m: 20 s^-1 = 3,18 Hz; ω₀ 7: 1,11 Hz. Resonanz: ω near ω₀ -> Ausschlag gets very large.
+- Amplitude at ω = ω₀: A = (F₀/m)/(2δω₀). First F₀/m! 2 N, 1 kg, δ 1, ω₀ 10: 0,1 m; 6 N, 2 kg, 0,5, 4: 0,75 m. Damping keeps A finite: δ three times -> A a third (12 -> 4 cm). Smaller δ: higher, sharper peak.
+### 02-2 continued: scenes 5-6 (day 25; story not finished)
+- Whole formula: A = (F₀/m)/√((ω₀² − ω²)² + (2δω)²). Steps: first part ω₀² − ω², second part 2δω, square both, add, root, then divide. F₀/m 4, ω₀ 5, δ 1, ω 3: 16 and 6, √292 = 17,1, A = 0,234 m (at ω₀: 0,4 m). F₀/m 10, 4, 1,5, 2: 12 and 6: 0,745 m.
+- ω much larger than ω₀: A very small (huge Nenner). ω -> 0: A = F₀/(mω₀²) = F₀/k = Dehnung by a force at rest.
+- Gipfel with damping a bit below ω₀: ω_R = √(ω₀² − 2δ²) (do not forget the 2). ω₀ 5, δ 2: √17 = 4,12; 9 and 4: 7. More damping -> peak moves to lower frequencies.
+### 02-2 continued: scenes 7-10 (day 25; story not finished)
+- Lehrsche Dämpfung D = δ/ω₀; ω_R = ω₀√(1 − 2D²). From D = 1/√2 (0,71) on there is no Gipfel at all (ω₀ 10, δ 8: D 0,8: none).
+- Güte Q = 1/(2D): how many times the Ausschlag at ω₀ is bigger than the Erregerausschlag A_E = F₀/k (Dehnung by the same force at rest). ω₀ 12, δ 2: D 1/6, Q 3; 20 and 1,25: D 0,0625, Q 8. More damping -> smaller Q.
+- Phasenverschiebung φ = how far the machine runs behind the force. ω ≪ ω₀: about 0° (im Takt); below ω₀ 0-90°; exactly ω₀: 90°; above 90-180°; ω ≫ ω₀: nearly 180° (gegenphasig).
+- At ω = ω₀: force and Geschwindigkeit always have the same sign, Energiezufuhr is maximal; x has its maximum a quarter period after F, so at the largest Auslenkung F = 0.
+### 02-2 end: scenes 11-13 and Remember (story finished day 25; exercise and block exam still open)
+- Phase: tan φ = 2δω/(ω₀² − ω²), then tan^-1 (calculator on Grad). Above ω₀ the result is negative: add 180°. ω₀ 5, δ 1, ω 3: 6/16 = 0,375 -> 20,6°; 6, 1, 4: 0,4 -> 21,8°; 4, 1, 8: 16/(16 − 64) = −0,333 -> −18,4° + 180° = 161,6°; tan φ = −0,625 -> 148°; −1 -> 135°.
+- No damping, ω = ω₀: x(t) = F₀/(2mω₀)·t·sin(ω₀t) (as taught). Amplitude F₀t/(2mω₀) grows linearly with time (not quadratically) until something breaks = Resonanzkatastrophe. 6 N, 1 kg, 3 s^-1: 1 m per s, 5 s: 5 m; 4 N, 0,5 kg, 2 s^-1, 3 s: 6 m; 0,5 m after 10 s -> 1,5 m after 30 s.
+- Unwanted: washing machine, bridges, Hochhaus in an Erdbeben (0,25 Hz: dangerous at T = 1/f = 4 s). Wanted: Rüttelplatte (packs the ground), antennas and filters in the radio (set the Eigenfrequenz to the Senderfrequenz, others hardly react). Eigenfrequenz 8 Hz, Schleudern at the end 20 turns/s: wobbles most for a short time at about 8 turns/s; far above, A is small again. Help: more damping.
+- Remember: stationär x(t) = A(ω)·sin(ωt − φ(ω)), Erregerfrequenz. ω_R = √(ω₀² − 2δ²) only with weak damping.
+### Reviews day 25, 10:00-11:10 (four times 5/5)
+- Doppler: hooting car in a circle, you in the middle: original frequency (only a change of distance counts). In front λ_B = (c − v_S)/f (500 Hz, 40 m/s: 0,6 m), behind each wave is v_S·T longer. Coming 640 Hz, 20 m/s: 680 Hz.
+- Gegenton shifted by half a period (250 Hz: 2 ms), 180°. Minima Δs = (k + ½)λ: 0,6 m, k = 1: 0,9 m. String: n Bäuche, n + 1 Knoten; f₁ = v/(2L) (0,5 m, 200 m/s: 200 Hz); 4 Bäuche: 4·f₁. Glow: dunkelrot, gelblich-weiss, bläulich-weiss, never green.
+- Euler: y' = 2y, 3, h 0,1: 3,6; y' = y, 4, h 0,5, two steps: 9. Differenzenquotient (2,5 − 2,0)/0,2 = 2,5. Needs an Anfangswert.
+### 06-1 explain, 02-2 block exam (19/19) and trainer (day 25, 3 of 3; block complete), reviews 12:11 and 12:26
+- Grenzwinkel: only for n₁ > n₂: sin δ_g = n₂/n₁; above it Totalreflexion (name the formula too when explaining).
+- 02-2 exam sums: 9 N, 5 kg, δ 1, ω = ω₀ = 18: 0,050 m. A/A_E = Q = ω₀/(2δ): 17 and 2: 4,25; 10 and 1: 5. ω_R for 14 and 2: √188 = 13,71. m 1, k 100, δ 1, F₀ 2: at ω 10: 0,1 m, at ω 6: 0,031 m with φ = 10,6°. No damping, 1 N, 0,5 kg, ω₀ 2, 4 s: 2 m. Trainer: 2 N, 1 kg, 11, 3, ω 2: 0,0170 m.
+- No Resonanzmaximum for D ≥ 1/√2. Energiezufuhr maximal at ω₀ because force and Geschwindigkeit are in Phase.
+- Doppler: Schall needs a Medium (Luft); all speeds, also v_S, are measured relative to the moving air (wind). So moving source and moving Beobachter are not the same. Passing motorbike 600 Hz, 40 m/s: 680 -> 536,8 Hz, drop 143,2 Hz.
+- Two speakers in the same Takt: Δs = 5,2 − 4,0 = 1,2 m = 3λ (λ 0,40 m): whole number = laut. Wien: T doubled -> λ_max halved; λ_max 10 µm -> 290 K (about room temperature).
+- Euler: y' = x − y, y(0) = 2, h 0,5: y₁ = 1, y₂ = 1 + 0,5·(0,5 − 1) = 0,75. For y' = s − qy: y_(i+1) = (1 − hq)·y_i + hs.
+- Residuum = gemessen minus berechnet; −4: measured value is 4 smaller than the computed one, point below the line.
+## 12-1 Der Drehimpuls als Vektor (day 25; only intro and scene 1 text read, question not answered)
+- Goal: L = r × p with components. Drehstuhl with a fast wheel: tilt the axis up, the chair starts to turn, nobody pushed: Drehimpuls is a Vektor. Rechte Hand: curl the fingers in the Drehrichtung, the thumb points in the direction of L.
+### 12-1 continued: scenes 1-4 (day 25; story not finished)
+- Von oben gesehen Gegenuhrzeigersinn: L up, out of the table; Uhrzeigersinn: L down. L is senkrecht to the Bahnebene (never tangential).
+- L = r × p = m·(r × v), this order; p × r = −L (same Betrag, arrow turned round). L stands senkrecht on r and on p; both in the xy-plane: L along the z-axis.
+- L_x = r_y·p_z − r_z·p_y; L_y = r_z·p_x − r_x·p_z; L_z = r_x·p_y − r_y·p_x. Unit kg m²/s.
+- Examples: m 1, r (2,0,0), v (0,3,0): L (0,0,6). m 2, r (0,4,0), v (1,0,0): L_z = −8. m 3, r (2,1,0), v (1,4,0): 21. r (2,1,0), p (0,0,4): L (4,−8,0). r (0,0,3), p (2,0,0): only L_y = 6. r (3,0,2), p (0,5,1): L_x = −10.
+- L_z < 0: seen from above (+z) the body goes round the origin im Uhrzeigersinn.

@@ -57,3 +57,11 @@
 - D12 b44 sc2 and exam Q13: "Perhumid" is an answer option, never explained in this block. (a) very small, can be ruled out.
 - D12 b44 sc5: "Welches Klima passt?" asks for "Tropisches Klima" and has "kontinental/maritim" in the drawing before these words are explained (sc7). Known from b01/b02. (taught earlier) no harm. "Tageszeitenklima" stands only in the feedback of that question and is then asked as a gap at once: if you had not read the feedback you could not know it. Small.
 - D13 b44 exam (15 of 15): nothing asked that was not taught. "WMO" appears as a wrong option without explanation. Very small.
+- D13 b45 sc3: "Brache" is not in the scene text; it stands only in the feedback of the scene question and is asked as a gap right after. (b, seconds later) small; without reading the feedback you could not know it.
+- D13 b45 sc7: "Wie heisst diese Form der Viehhaltung?" asks for "Transhumanz" before the word was taught. Vollnomadismus and sesshafte Viehzucht are defined in the text, so it works by ruling out. (b, in the feedback) small.
+- D13 b45 exam (12 of 12): nothing asked that was not taught before. The rule "warmest month under 10 °C = no trees" is not in the notes from the story; it came only in the feedback of the chart exercise (Utqiagvik). It was not needed to answer. Very small.
+- D13 b46 sc4: gap asks for "Dauerkulturen" with its definition; the scene text only says such trees are not replanted each year, the word itself stands only in an option of the scene question and in its feedback. (b, seconds later) very small.
+- D13 b46 sc1-3: nothing asked that was not taught just before.
+- D14 b46 sc5-10: "Monokultur" stands only in an option and the feedback of the scene question, asked as a gap seconds later. "Kreuzfahrtpassagiere"/tourism growth: only a hint (more ships) before the question. (b) very small. Nothing else asked that was not taught.
+- D14 b46 exam (16 of 16): nothing asked that was not taught.
+- D14 b47 sc1-11 (37 of 37 and 5 of 5): nothing asked that was not taught just before. "Logarithmisch" is new (baseline: no logarithms), but the scene explains it in words and doublings are enough to calculate; no harm.

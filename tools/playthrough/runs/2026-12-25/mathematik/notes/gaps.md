@@ -70,3 +70,41 @@
 - D18 B29-2 exercise and exam (19/19), trainer B19-1, two reviews (10/10): nothing needed that was not taught. Explain B26-1: the word "Folgenkriterium" is asked by name; it is not in my notes of B26-1, only the idea (alle Folgen gegen x₀). Not sure if the story named it. Did not hurt.
 - D18 B30-2 story (55/55 + 5/5), trainer B29-2, three reviews (15/15): nothing expected that was not taught before. Nothing hurt.
 - D18 B30-2 exercise (3/3), exam (20/20), trainer (3/3), B01-1 repeat: nothing needed that was not taught.
+- D19 B30-1 story (56/56 + 5/5), four reviews (20/20): nothing expected that was not taught before. Polynomdivision with remainder is used in scene 14 (result given) and explained only in scenes 15 and 16; the plain division was known from B06-1. Did not hurt.
+- D19 B30-1 exercise (3/3), exam (19/19), explain B30-2, proof B57-1 (3/3), one review (5/5): nothing needed that was not taught.
+- D19 11:55 explain B29-1 Q1: "Explain bestimmt divergent in your own words". The word is not in my notes of B29-1 (story, exercise, exam, trainer), only the idea (Grenzwert +∞, Polstelle). Not sure if the story named it; if not: (a) so far. I guessed from the word itself, marked "Partly there". Hurt a little (half a point, no exam).
+- D19 B32-2 story (59/59 + 5/5), three reviews (11/11), trainers B57-2 and B30-1, B01-2 repeat (3/3): nothing expected that was not taught before. Did not hurt, but see issues on f'.
+- D19 B32-2 exercise (2/3 at first go, my own slip), exam (20/20), trainer B19-2 (3/3), explain B29-2 (2/2): nothing needed that was not taught. Did not hurt.
+- D20 B32-2 trainer (3/3), B16-1 repeat (3/3), five reviews (25/25), B32-1 story (66/66 + 5/5): nothing expected that was not taught before. Did not hurt. "bestimmt divergent" (gap of D19) was a recall question at 09:06; its answer text now gives the definition.
+- D20 B67-3 exercise (3/3), explain B30-1 (2/2), B32-1 exercise (3/3), review (5/5), B32-1 exam (19/19): nothing expected that was not taught before. Did not hurt.
+- D20 B32-1 trainer (3/3), four reviews (20/20), B49-1 scenes 1–6 (19/19): nothing asked that was not taught before. Only the word "Obersumme" stands in the feedback of scenes 5 and 6 ("Mit den rechten Höhen käme die Obersumme 24 heraus") before scene 6 has explained it: probably (b), taught later in the block. Did not hurt, not needed for an answer.
+- D20 B49-1 scenes 7–17 (36/36 + 5/5), review (4/4): the word "Stammfunktion" stands in the practice question of scene 15 ("F ist eine Stammfunktion von f und F(0) = 4") but is explained only in scene 16 (b). Did not hurt: F was known from scene 14 as summed area. "Obersumme" (gap of scenes 5, 6) is explained in scene 7: (b).
+- D20 B67-1 exercise (3/3), explain B26-2 (2/2), B49-1 exercise (3/3), exam (19/19): nothing expected that was not taught before. Did not hurt.
+- D21 B49-1 trainer (3/3), review B67-3 (5/5): nothing expected that was not taught before. Did not hurt.
+- D21 B67-2 exercise (3/3), explain B32-2 (2/2), B49-2 scenes 1–12 (44/44 + 5/5), three reviews (15/15): nothing expected that was not taught before. Did not hurt.
+- D21 B49-2 exercise task 2: the feedback says "Hauptsatz: I(b) = F(b) − F(0)"; the name "Hauptsatz" is not in my notes from any earlier block. Only in the solution, not needed. Probably (b), taught later. Did not hurt.
+- D21 B16-2 exercise (3/3), explain B32-1 (2/2), B01-3 proof (3/3), two reviews (10/10), B49-2 exam (20/20): nothing expected that was not taught before. Did not hurt.
+- D21 B49-2 trainer (3/3), reviews (8/8), B34-3 story (59/59 + 5/5): no question expected anything that was not taught before. f''' stands only in "Remember" at the end of B34-3, in no scene. Did not hurt.
+- D21 B34-3 exercise task 1: feedback says "innere Ableitung −1", a word not in my notes from any block. Only in the solution; the task itself was solvable with (A·e^(kt))'=A·k·e^(kt). Probably (b), taught later (Kettenregel). Did not hurt.
+- D21 trainer B98-1 (3/3), explain B06-1 (2/2), B34-3 exam (20/20), trainer (3/3): nothing expected that was not taught before. Did not hurt.
+- D21/D22 B34-1 story (34/34 + 5/5), review (5/5): nothing expected that was not taught before. Did not hurt.
+- D22 B34-1 exercise (3/3), exam (18/18): nothing expected that was not taught before. Did not hurt.
+- D22 B34-2 story (50/50 + 5/5), reviews (30/30): no question expected anything that was not taught before. The word "Reziprokenregel" comes in a feedback before it is named in a scene (only in "Remember"). Did not hurt.
+- D22 B34-2 exercise (3/3), exam (19/19), trainer (3/3), review (5/5): nothing expected that was not taught before. Did not hurt.
+- D22 13:05 review (5/5): nothing expected that was not taught before. Did not hurt.
+- D22 B63-1 scene 6 "Ein Winkel aus Seiten": the right option uses "(sSW)", which is explained only in scene 9 "Zwei Seiten und ein Gegenwinkel" (feedback in scenes 6 and 7 uses it too). (b), taught later in the same block. Solvable from the text about the larger side. Hurt little.
+- D22 B63-1 scene 3: Umfangswinkelsatz, Sehne and Umkreis come new inside the proof, in one sentence, without own picture or question; my notes have nothing on them. (b) taught on the spot; the question itself only needed 2R. Hurt little, but I took the theorem on trust.
+- D22 B63-1 rest of the story (37/37 + 5/5), one review question 13:30: nothing expected that was not taught before.
+- D23 B63-1 exercise (3/3), exam (19/19), trainer (3/3), two reviews (10/10): nothing expected that was not taught before. Did not hurt.
+- D23 B63-2 story (34/34 + 5/5), three reviews (15/15): nothing expected that was not taught before. Did not hurt.
+- D23 B63-2 trainer (3/3), B98-2 exercise (3/3), three reviews (15/15), B59-1 story (all right, + 5/5): nothing expected that was not taught before. Did not hurt. (B63-2 exercise and exam were played in a shift that was cut off: no notes on them, only the status "57 exams passed, 0 failed".)
+- D23 B34-3 explain (2/2), B59-1 proof exercise (3/3), exam (20/20), B68-1 repetition (3/3): nothing expected that was not taught before. Did not hurt.
+- D23 B59-1 trainer (3/3), B61-1 scene 1: nothing expected that was not taught before. Did not hurt.
+- D24 B61-1 rest of the story (29/29 + 5/5), one review (5/5): nothing expected that was not taught before. Not taught in the story, watch in exercise and exam: what to do when the calculator gives a negative Hauptwert (sin z=−0,6 or tan z=−3, solutions in [0,2π)); the story only counts such solutions. Has not hurt so far.
+- D24 B61-1 exercise (3/3), exam (18/18), trainer (3/3), one review (5/5): nothing expected that was not taught before. sin z or tan z = negative c with solutions in [0,2π) was not asked here either. Did not hurt.
+- D24 B68-2 repetition (3/3), review 10:34 (5/5): nothing expected that was not taught before. Did not hurt.
+- D24 B61-2 story (all 8 scenes, 29 questions + 5 last), three reviews (15/15): nothing expected that was not taught before. Watch in exercise and exam: how to get solutions when the calculator gives a negative Hauptwert for sin (sin(ax+b)=negative c); the story only counts them (sin 6x=−0,3), and for tan it shows only "plus period". Has not hurt so far.
+- D24 B61-2 correction: the story had 32 questions + 5 last, not 29; all right.
+- D24 B61-2 exercise, exam (18/18), trainer (3/3), explain B59-1, review 12:29 (5/5): nothing expected that was not taught before. sin(ax+b)=negative c was asked only as a count (sin 5x=−0,7); solving it was never asked. Did not hurt.
+- D24 B69-1 story (9 scenes, 33 questions + 5 last, all right): nothing expected that was not taught before (cos⁻¹, length, binomial formulas known). Did not hurt.
+- D24 B102-1 repetition, B69-1 exercise and exam: nothing expected that was not taught before. The only lost point (exam Q17) came from a faulty question, see issues.

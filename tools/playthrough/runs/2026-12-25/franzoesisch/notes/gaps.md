@@ -37,3 +37,14 @@
 - D14 06-1 scene 6 (small, a): registres "tragique" and "comique" are only named; only "polémique" gets an explanation.
 - D15 07-1 scene 1 (small, a): "montre un enjeu" is the test for a good problématique, but "enjeu" is not explained; only the feedback says "une tension". Solved it by elimination of the yes/no questions.
 - D15 07-1 opening picture (small, a): numbers of words per part (50 / 75 / 75 / 75 / 55) appear only in the picture; no scene says how to reach them or how to divide the time (scene 9 only says "Il reste cinq minutes").
+- D16 23-1 Remember page (small, a): "Proust préfère une critique centrée sur le style" is only on this page, no scene says it. Did not hurt so far (exam still open).
+- D16 23-1 scene 8 picture (small, a): "Sainte-Beuve, Causeries, 1851" and "Taine, Introduction, 1863" appear only in the timeline picture; "Causeries" is not explained.
+- D16 23-1 scene 3 (small, b): "moi social" is asked in the practice but the scene text has no explanation of it; it stands only in the guess options and is properly explained in scene 4. Easy to solve.
+- D16 25-1 scene 2 (small, a so far): the right option of the opening question has "positivisme", not explained until scene 4 (half a sentence: "veulent tout expliquer par la science"). Solved by elimination.
+- D16 25-1 scene 1 (small, a): "vraisemblance" appears only in the feedback and is never explained; "bienséance" is explained only in the feedback of practice 2.
+- D16 25-1 Remember page (small, a): "contexte formel" / "contexte historique" as terms stand only there; the scenes say étude interne / externe.
+- D16 25-1 scene 3 (small, a): romantisme and surréalisme are named, but what they want is not said (only "rompt avec le classicisme").
+- D17 28-1 scene 1 practice 1 (small, a): asks for another work by Voltaire; "Zadig" was never taught before and the scene only says "deux titres". Solved by elimination (L'Étranger = Camus was known from an earlier block).
+- D17 28-1 scene 2 practice (very small, b): option "L'époque coloniale à Alger" is only explained in scene 3 (L'Étranger).
+- D17 23-1 explain exercise (small): the short definition of fonction d'auteur says "principe de classement dans un discours"; "discours" in this sense is not explained in my notes.
+- D18 28-1 sort exercise (small, a): "coup d'État de 1851" and "coron" are used without explanation; "député" too. Solved by common sense.

@@ -22,3 +22,9 @@ Day 10 part 2 (06.01.27, 09:27-10:55): 17 return questions all right, exercises 
 Day 12 (08.01.27): about 3 h 10 min (09:00-12:22). Exams 36-1 (12/12) and 36-2 (15/15), both at once. Exercises 22-1, 28-2, 23-2, 29-1, 28-1, 23-1, 36-2, 03-1, all right.
 36-2 (Dialekt, Diglossie) was close to my own life and easy; new were the words Helvetismus / Teutonismus / plurizentrisch and the dialect groups.
 Hard: nothing really. Many return questions I knew already; the last hour felt long.
+- Tag 13 (09.01.27), 09:00-12:05, laut App 2 h 55 min. Block 36-3 fertig (12 Szenen, Prüfung 16 von 16), 12-1 Szenen 1-6 von 7. Übungen 30-1, 36-1, 05-1, 17-1, 36-3 alle 100 %, 138 von 138 richtig. Schwer: Musikbegriffe (Tonika, Dominante). Rest leicht, die vielen alten Fragen am Vormittag ermüdend. 12-1 angenehm kurz, Beispiele aus Faust helfen; fast zu leicht.
+Tag 14 (10.01.27): 09:00-12:10, 2 h 56 min gezählt. 12-1 fertig: letzte Szene, dann Blockprüfung 12 von 12. Sonst nur Altes: 9 Runden alte Fragen (42 von 42) und 15 Übungen, alle 100 % ausser 04-1 Sortieren (66 %). 37 von 46 Blöcken fertig.
+Gefühl: leicht, aber lang; ich wartete fast 3 Stunden auf die Prüfung. Schwer war nur salopp gegen derb.
+(Korrektur Tag 14: es waren 16 Übungen, nicht 15.)
+D15 (11.01.27): 2 h 41 min. Story 31-1 und 31-2, 1 Prüfung (31-1, 12 von 12), 7 Wiederholungsrunden, 4 Übungen (15-1 swap, 31-1 build, 03-3 mark, 12-1 explain). 132 von 132 richtig.
+Leicht, Reim und Versmass machten Spass. Story 31-1 war durch viele alte Fragen zerrissen. Bei den Erklärübungen schätze ich mich selbst ein, das ging gut mit den Notizen.
