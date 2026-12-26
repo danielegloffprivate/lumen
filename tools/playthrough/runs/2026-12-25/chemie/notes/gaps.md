@@ -27,3 +27,8 @@
 - correction D8: why CO2 is straight and water bent is now fully explained in 12-1 (used since 10-2, D7). (b) order, small.
 - D8, 12-2 scene 7: "Komplex", "Übergangsmetall", "Substituenten" and "delokalisiert" (last one half explained) used, also in exercise and exam Q8, never explained. (b probably, complexes/benzene) small, one sentence was enough to answer.
 - D8, 13-1 scene 4 and Remember card: "addiere sie wie Vektoren", formula p = q·l·e_l with unit vector: vectors never explained. (c) maths (physics). small, arrows and symmetry were enough.
+- D9, 14-1 scene 7 practice 1: "van-der-Waals-Kraft zwischen Methanmolekülen" to be ordered, word never explained so far; "zwischenmolekulare Kräfte", "Dipol-Dipol-Kräfte" also only named. (b probably) small, the scene says bridges are stronger than the other forces.
+- D9, 17-1: "Gitterenergie", "exotherm/endotherm" explained here in one sentence each, enough; "Calciumchlorid-Hexahydrat" (Hexahydrat) never explained (a), small. "kJ/mol" again without mol (b), small.
+- D9, 14-2 scene 5 practice 1: "gegenüber von Guanin immer die Base ?" expects Cytosin; the scene only wrote "G–C" and the picture names only Adenin/Thymin. The name comes in the feedback only (b, one step too late; also biology). "C" was accepted, so small.
+- D9, 14-2 scene 7 question: options "α-Helix und β-Faltblatt", "Aminosäuresequenz", but the scene only said Spirale and Faltblatt, no Greek names; guessable. Exam Q4 "Peptidbindungen", "Primärstruktur" never explained (a or c biology). small.
+- D9, 14-2 exam Q2: "Alkanole" never explained (guess from Ethanol/Methanol); "Van-der-Waals" in Q1/Q8 still not explained; "Molmasse" in the Remember card and Q8 too. (b probably) small.

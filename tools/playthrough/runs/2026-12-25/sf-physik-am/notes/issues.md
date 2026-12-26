@@ -72,3 +72,23 @@
 - D8 B47-1 (praise): bakery thread; method, sharing, limits (not shortest), proof that it ends, history; the proof is really given a reason. Exercise "which line comes next" has 3 different fractions and explains the two wrong lines.
 - D8 (praise): exam closed by mistake (own slip) before handing in: "Your exam is waiting, 16 of 16 answered, everything is saved" and it went on at the same place.
 - D9 review "Questions that come back", B07-3 (HIGH, as D6 L45 but now not solvable at all): Q5 "In welche Richtung rutscht das Wrack aus der vorigen Aufgabe?" comes alone; the task really before it (Q4) was another wreck (equal speeds, one twice as heavy, about 27°), no option fits. I took the wreck example from my notes (36,9°), marked wrong: expected 53,1° (24000/18000), numbers nowhere on the screen. Costs the learner a "Not quite". Expected: question carries its own data. Q4 itself is fine.
+- D9 B48-1 (small, repetition, as in 47-1): "3x+2y=19, 5x−2y=5" asked 4 times, "Gegenzahlen" gap 4 times, "4x+3y=25", "7x−2y minus", "(I) 4x+6y=26" 3 times each, always same numbers and answer known by heart.
+- D9 B48-1 (praise): kiosk notes as thread; factor -> kgV -> arrows -> special cases -> staircase -> Gauss, small steps; the mistake exercise has two real typical errors (signs, right side); exam mixes text task, typing and theory well.
+- D9 B44-1 (small, repetition, as in 47-1, 48-1): "4x^5−x²+6, how many zeros" asked 4 times, "1,a,3" and "7−2x+x³" 3 times, "divide by (x+3), Rest 7" 3 times, always the same numbers and text.
+- D9 B44-1 (praise): one table for value, division, Nullstelle, derivative, factorising, then backwards from Nullstellen to the curve; the curve game with 4 sliders fits well and has three different tasks. Example of the title page (671) and of scene 3 use the same polynomial at 5 and 2: nice.
+- D9 B37-1 scene 1 (medium): "Die Punkte steigen von links unten nach rechts oben ..." and "Wie beschreibst du diese Punktwolke?", but there is no diagram on the screen (scatter37.png), the text gives the answer away. A block about reading scatter plots shows real clouds only in scene 8 (clouds37.png), labelled with r. Expected: the picture in scene 1 and a question "which r fits this cloud".
+- D9 B37-1 scene 4 (small): r=1/√(2·2) appears in the example without the general formula Σx*y*/√(Σx*²·Σy*²) being written; the Remember page has only the form with s_xy.
+- D9 B37-1 (small, repetition, as in 44-1): "Punktwolke" gap, car age and "y=−3x+10" asked 3 times each, same text and numbers.
+- D9 B37-1 (praise): Freizeitpark thread, small numbers first, then raw sums, units, then four clear limits of r.
+- D10 review, B07-3 (HIGH, same as D9): the wreck question without data comes back a second time as FIRST question of the round, nothing before it. Only answered (guess, 53,1°) because my notes hold yesterday's feedback; because I said "Guessing" it will come back again.
+- D10 B37-1 exercise "which line follows" (praise): three data sets, three different wrong lines (fraction upside down, root missing, slope taken for r); the order of the partial sums is free.
+- D10 B37-1 block exam (small, praise): "0,5" with "Round to 2 decimals" gives the friendly note "If it comes out even, leave it" and "Leave it like this"; nothing lost. Q16/Q19 answers (6,47) come from the same data set, Q19's answer stands in Q16's text (small hint).
+### tool
+- `exam` stops ("came something else") when a number has fewer decimals than asked, because of that note; write 0,50.
+- D10 review B10-1 (small, good): I typed "Wirkungslinie" (slip of my own; the taught word in the notes is "Wirklinie"), accepted as right.
+- D10 B13-1 (small, repetition, as in 47-1, 48-1): "Gasdruck entsteht, weil ... Impuls übertragen" asked 4 times in the story (scenes 2, 3, 7, last questions), "verdoppelst du die Geschwindigkeit" 4 times, always with the same numbers, answered from memory.
+- D10 B13-1 block exam (small, giveaway): gap questions 6 and 16 have options of quite different kinds ("Innere Energie U", "Gaskonstante R", "Temperatur" for "ein ___ aller Teilchen"), only one fits the grammar.
+- D10 B13-1 scene 3 (small, content): p = 1/3·N/V·m·v² is only stated after "ein Sechstel"; the step 1/6·2 = 1/3 (with 2mv and the time) is not shown.
+- D10 B13-1 (praise): bike tour thread, worked example before every calculation, v ~ √T well trained forwards and backwards.
+### tool
+- `hand` fails ("No Hand in with everything answered") when `questions` ran after `exam` (it leaves the exam on question 2). Then: tap 2 (overview), tap 3 (Hand in).

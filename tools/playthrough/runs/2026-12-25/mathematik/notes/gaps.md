@@ -21,3 +21,8 @@
 - D8 B97-2 returning question (Histogramm, Körpergrösse), explanation: "Ein stetiges, metrisches Merkmal; Klassenbildung ist erst ab Intervallniveau sinnvoll" – metrisch and Intervallniveau are not in my notes from any block so far. (a, to check) small, only in the explanation.
 - D9 B17-1 scenes 12-14: Ableitung (sin x)′=cos x, (cos x)′=−sin x, Faktorregel, and even 4sin x−3cos x term by term, before any block about derivatives (Summenregel never named). (b, to check) solvable by the pattern, but not understood. Small-medium.
 - D8 B17-1 scene 1: Bogenmass explained in one sentence (360°=2π), before any block about it. (b, to check) small, enough here.
+- D9 B17-2 scene 8: (e^x)′=e^x, Ableitung again before any block on derivatives. (b, to check) small, only to remember.
+- D9 B17-2 scene 19: "mindestens ein Erfolg" uses (3/4)^n for n independent trials. The Gegenereignis was taught in B101, multiplying the chances of repeated trials not in my notes. (b, to check) small-medium, scene shows the pattern.
+- D9 B19-1 scene 5: "Hochpunkt (1|6)" used without explanation (Scheitel was explained, Hochpunkt/Tiefpunkt not). (b, to check) small, readable from the word.
+- D10 B56-1 scene 7: "Im II. und III. Quadranten ist der Kosinus negativ" uses Quadranten before they are explained (scene 8). (b, one scene later) small.
+- D10 B56-1 "Remember" page: "k ∈ ℤ" used without explaining the signs ∈ and ℤ; exam Q13 has the option "Ganze Zahlen ℤ". (b, to check) small.

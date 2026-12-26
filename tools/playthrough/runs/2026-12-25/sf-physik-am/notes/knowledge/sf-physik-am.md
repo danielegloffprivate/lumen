@@ -273,3 +273,50 @@
 - Then remove y from (III') with (II') (NOT with (I): x would come back): (III')−2(II') -> 5z=20; z=4, y=1, x=2; Probe. x+y+z=6, x+2y+3z=14, 2x+y−z=1 -> 1,2,3.
 - Allowed (Lösungsmenge stays): swap equations; multiply an equation by k≠0 (times 0 -> 0=0, information lost); add a multiple of one equation to another. Not allowed: change only one side, square.
 - (36-1 explain, D9) Q1: 25 % of the values lie below or on it; Q3: 75 % lie below or on it.
+- (48-1 mistake exercise + exam 16/16) Typical mistakes: signs not turned when subtracting (3y−(−y)=4y), right side forgotten when multiplying. Also works for more than two equations (= Gauss). Text task: 3 adults+2 children 50 CHF, 2+4: 52 -> child 7, adult 12. 2x+4y=6, x+ay=3: infinite for a=2. Words seen only as exam options, not explained: lineares Gleichungssystem, Äquivalenzumformung, Doppelindex a_ij, Linearkombination.
+- (48-1 trainer 3 of 3, complete) Two factors by kgV: 2x−2y=10 (·3), 5x−6y=29 -> x=1,y=−4. Gauss: x+2y−2z=8, 2x+5y+3z=5, −x−3y−3z=−1: (II)−2(I): y+7z=−11; (III)+(I): −y−5z=7; add: 2z=−4 -> z=−2,y=3,x=−2.
+
+## 44-1 Horner-Schema: Werte, Ableitungen, Linearfaktoren (15 scenes, day 9)
+- Table for polynomials. Top row = Koeffizienten, ordered by falling exponents; missing power -> 0 (5x³−7x+9: 5,0,−7,9; x⁴−3x+2: 1,0,0,−3,2). Degree n has n+1 coefficients.
+- Rule: bring first coefficient down unchanged; then always times x0, write product under the next coefficient, add. Last number = p(x0). Example 2,−4,−5,7,11 at 2 -> 2,0,−5,−3,5: p(2)=5. Works with negative x0 (2x³+5x²−x+4 at −3 -> 2,−1,2,−2).
+- Why it works: Ausklammern, (…(a_n x + a_(n−1))x + …)x + a0. Needs n multiplications and n additions; with powers directly 2n−1 multiplications (degree 10: saves 9).
+- Division by (x−x0): numbers before the last = coefficients of the Quotient (degree 1 smaller), last = Rest. 3,4,9 -> 3x+4 Rest 9. For (x−5) use 5, for (x+3) use −3. Not meant for divisors with x².
+- Unknown coefficient: row 1,a,3 at 2, p(2)=15 -> (2+a)·2+3=15 -> a=4. k so that 2 is Nullstelle of x³−3x²+x+k: last number k−2=0 -> k=2.
+- Rechteck: multiply (x+3)(2x²+x+4): rows x and 3, columns 2x², x, 4, each field row times column, add equal powers. Backwards = division: (x³+5x²+7x+2):(x+2): fill top step by step with what is missing -> x²+3x+1. (x²−2x−15):(x+3)=x−5.
+- Rest = p(x0). Rest 0 -> x0 is Nullstelle and p(x)=(x−x0)·q(x); (x−x0) = Linearfaktor.
+- Derivative (doppeltes Horner-Schema): take the result row without the Rest, Horner again at the same x0: last number = p'(x0)=q(x0). 3x⁴−5x²+26x−17 at 2: 3,6,7,40,63; then 3,12,31,102 -> p'(2)=102. p'=0 -> tangent horizontal.
+- Newton-Verfahren (approaches Nullstellen step by step): x_(n+1)=x_n − p(x_n)/p'(x_n). x0=3, p=4, p'=8 -> 2.5. Horner gives both values.
+- Zerlegen: test a number (1), Horner gives quadratic quotient, split it: find two numbers with product = last number and sum = middle number (x²−5x−6=(x−6)(x+1)). x³−3x²−13x+15: 1, 5, −3. x³−7x+6: 1, 2, −3. No constant: take out x first (x³+2x²−8x=x(x+4)(x−2)).
+- From Nullstellen to function: 3. Grades with −1,2,4: a(x+1)(x−2)(x−4) (signs reversed); a from another point ((0|4): 8a=4, a=0.5). Any a≠0 has the same Nullstellen (stretches vertically).
+- Graph only touches the x-axis -> doppelte Nullstelle, bracket squared: touches at 3, cuts at −2: a(x−3)²(x+2).
+- 3. Grades: a>0 comes from lower left, goes to upper right; a<0 from upper left to lower right.
+- (44-1 curve game 3 of 3, exam 19/19) touches at 0, cuts at 3, through (2|−4): a=1, x²(x−3). −3,−1,0 through (1|−4): a=−0.5. (2x³−3x²+4):(x−2)=2x²+x+2 Rest 8. p'(−3) of x³+2x²−2x−9: 13. Result row 2,1,−4,0 at 3 -> p=(x−3)(2x²+x−4).
+- (28-2 mistake exercise, D9) (3sin(−5x))'=−15cos(−5x); ((4x−2)⁴)'=16(4x−2)³; lonely number falls away when deriving.
+
+## 37-1 Streudiagramm und r nach Bravais-Pearson (12 scenes, day 9)
+- Streudiagramm: each pair (x_i; y_i) is a point; all points = Punktwolke. Look at it first: steigend / fallend / strukturlos, eng or verschwommen, points far off (Ausreisser), curved form.
+- Korrelationskoeffizient r (Bravais-Pearson): strength and direction of the LINEAR relation, always −1 to +1. Sign = direction (r>0 rises "je mehr, desto mehr", r<0 falls), |r| = strength. r=1 / −1: all points exactly on a rising / falling line. r is NOT the slope (y=−3x+10 -> r=−1). −0.85: clearly falling, tight; 0.1 nearly no structure; 0.83 strong positive.
+- Deviation x* = x_i − x̄; the sum of deviations is always 0 (check).
+- r = Σx*y* / √(Σx*² · Σy*²). Example x=2,4,6,8, y=9,7,4,2: means 5 and 5.5, Σx*y*=−24, Σx*²=20, Σy*²=29 -> r=−24/√580=−0.997. x=1..4, y=2,1,4,3 -> 3/5=0.6.
+- Verschiebungssatz (only raw sums known): Σx*y* = Σx_i y_i − n·x̄·ȳ; Σx*² = Σx_i² − n·x̄² (same for y). n=4, means 4 and 5, Σxy=100, Σx²=74, Σy²=150 -> 20/√(10·50)=0.894.
+- r = s_xy/(s_x·s_y), s_xy = Kovarianz, s_x, s_y = Standardabweichungen. Backwards s_xy = r·s_x·s_y. Don't round in between.
+- Units: Kovarianz depends on units (m -> cm: ·100), r does not (factor cancels). 1/n or 1/(n−1) gives the same r if used everywhere.
+- Bestimmtheitsmass r²: share of the Streuung explained by the linear relation (r=0.8 -> 64 %; −0.6 -> 36 %).
+- Korrelation ist keine Kausalität: r does not say why; a third quantity can raise both (Einwohnerzahl: Feuerwehrleute and Brände).
+- Limits: 1. only linear ((−1|1),(0|0),(1|1) on y=x²: r=0). 2. one Ausreisser can change r strongly (random cloud + (100|100) -> nearly 1). 3. chance: independent quantities give almost never exactly 0; only a statistischer Test decides. 4. rests on means -> not allowed for ordinale Merkmale (ranks, Zufriedenheit tief/mittel/hoch).
+- (review, D10) wreck question without data (options 53,1/41,6/45,0/36,9): tanθ=p_y/p_x=24000/18000 -> 53,1°; 41,6° comes from speeds instead of momenta.
+- (37-1 exercise D10) typical mistakes: |r|>1 -> fraction upside down; root missing; Σx*y*/Σx*² is the Steigung of the Regressionsgerade, not r.
+- (37-1 exam 19/19) more examples: x=1..5, y=2,4,5,4,5 -> 0.77; (1;5),(2;1),(3;9) -> 0.5; (1;2),(2;1),(3;7),(4;6) -> 9/√130=0.79 (strong rising); s_xy=−3, 2, 5 -> −0.3; Σ −10,16,35 -> −0.42. Unabhängige Grössen, 30 pairs, r=−0.272: can be chance.
+
+## 13-1 Druck, Temperatur und innere Energie im Teilchenmodell (14 scenes, day 10)
+- Kinetisches Gasmodell / ideales Gas: point-like particles, fly straight and unordered, no attraction or repulsion, forces only in collisions, all collisions elastisch.
+- Druck: particles hit the wall and transfer Impuls; perpendicular hit: +mv -> −mv, change 2mv. On average 1/6 of all particles fly towards one given wall of a cube (1200 -> 200; two walls 400).
+- Grundgleichung: p = 1/3·(N/V)·m·v²mean = 1/3·ρ·v²mean. N number, m mass of ONE particle; root of v²mean = Effektivgeschwindigkeit. Double v -> 4 times p. p ~ N/V at the same T (1.5 times the particles: 2 -> 3 bar; third of the volume -> 3 times p, speed the same).
+- Rearranged: v = √(3p/ρ) (9·10^4 Pa, 0.75 -> 600 m/s); ρ = 3p/v² (1.2·10^5, 400 -> 2.25 kg/m³). Same p, 4 times ρ -> half v. ρ=0.16, v=1350 -> 97200 Pa.
+- Temperature: E_kin mean = 3/2·k_B·T, k_B = 1.380649·10^-23 J/K; T absolute, in Kelvin = °C + 273.15. 300 K -> 6.21·10^-21 J; 250 K -> 5.18·10^-21 J. T = 2E/(3k_B). 20 °C -> 40 °C: only +7 % (313/293).
+- p·V = N·k_B·T. Fixed N, V: p ~ T (280 -> 350 K: 100 -> 125 kPa). Litre into m³: 1 L = 0.001 m³. N=3·10^23, 5 L, 290 K -> 240 kPa.
+- v = √(3k_B·T/m): first the fraction, then the root. v ~ √T (double T: 1.41 times; v·k needs T·k²: 250 K, 1.2 -> 360 K), v ~ 1/√m (16 times heavier -> 4 times slower). Helium 300 K 1370 m/s, Stickstoff 20 °C 511 m/s, Argon 300 K 433 m/s.
+- Same T: light and heavy particles have the same mean E_kin, the light ones are faster.
+- Innere Energie ideal gas: U = f/2·N·k_B·T = f/2·n·R·T; n Stoffmenge in mol, R = 8.314 J/(mol K). At fixed amount depends only on T, not on V or p. (slow pumping at the same T: U the same).
+- f = Freiheitsgrade = independent ways to move: einatomig (Helium) 3; zweiatomig (Stickstoff) 5 = 3 flying + 2 rotation, under Normalbedingungen, no vibration. 2 mol He 350 K -> 8.7 kJ; 3 mol N2 300 K -> 18.7 kJ. More f -> more energy per kelvin.
+- (13-1 exam 16/16, trainer) gaps/statements to know: pressing together at the same T does NOT raise U; 300 K -> 1200 K for double v; U N2 : U He at same T and same number = 5:3; ρ=1.2, p=10^5 -> 500 m/s; ρ=0.8, v=1800 -> 864000 Pa; 6 L, 2·10^22, 370 K -> 17.03 kPa; E at 400 K = 8.28·10^-21 J; oxygen 0 °C 461 m/s, 35 °C 490 m/s. Smells spread slowly although particles are fast, because they collide all the time.

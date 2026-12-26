@@ -262,3 +262,14 @@
 - Struktur: Prosa = Erzähler, Erzählperspektive, Erzählzeit/erzählte Zeit, Vor-/Rückblenden; Gedicht = Strophen, Verse, Refrain; Drama = meist kein Erzähler, Entwicklung der Figur im Ausschnitt.
 - Figur: äussere Merkmale (Alter, Beruf, Aussehen), innere (Gedanken, Gefühle, Verhalten). Dann literarische Einordnung: Passen Themen + Stil zu Epoche/Entstehungszeit?
 - Schluss: Ergebnisse bündeln, sagen ob Hypothese bestätigt oder widerlegt (auch das ist gut, zeigt kritisches Prüfen); keine neuen Befunde, Hypothese nicht still ändern.
+## 17-1 Textanalyse mündlich vorbereiten und vortragen (Prüfung: fremder Text, Szenen 1-5)
+- Vorbereitung: Text mehrmals lesen, Auffälliges markieren, Fragen am Rand; etwa 1/3 der Zeit (90 Min. -> 30). Bereiche: Inhalt («Abschied am Meer»), Sprache (Metapher, Adjektive), Struktur («Vier Strophen, die letzte ist kürzer»).
+- Sinnabschnitt = Textteil, in dem es um dasselbe geht. Kernaussage = in 1-2 Sätzen, worum es im ganzen Text geht (nicht Form, Einzelheiten, Meinung).
+- Analyse beschreibt (Was steht da, wie gemacht?) und kommt zuerst, ist Grundlage der Interpretation; Interpretation deutet («Die immer kürzeren Verse zeigen, dass dem Sprecher die Kraft ausgeht»).
+- Deutungshypothese = vorläufige Vermutung aus mehreren auffälligen Stellen, die in dieselbe Richtung zeigen; verbindet Kernaussage + Deutung («Der Zug steht vermutlich für verpasste Chancen»); Analyse prüft sie.
+- Einleitung: Titel, Autor, Textsorte, Epoche, Erscheinungsdatum, wenn möglich Erscheinungsort, Thema in einem Satz. Keine einzelnen Stilmittel.
+- 17-1 (Block heisst «Das Vorgehen der Textanalyse skizzieren», Szenen 6-10): Hauptteil in 4 Bereichen, vom Allgemeinen zum Detail: Inhalt -> Struktur -> Sprache -> literarische Einordnung (am Ende).
+- Struktur je Textsorte: Gedicht = Strophen, Anzahl Verse, Reim, Refrain (Vers = Zeile, Strophe = Block aus Versen); Drama = Akte, Szenen, Regieanweisungen («(geht zum Fenster und schweigt)», niemand spricht sie aus); Prosa = Erzählperspektive (Wer erzählt?), Erzählzeit (wie lange man liest), erzählte Zeit (wie lange die Handlung dauert; Roman über 80 Jahre in 10 Std. gelesen: erzählte Zeit = 80 Jahre).
+- Sprache: Fachbegriff + Zitat mit Versangabe + Wirkung auf die Leser: «Die Wiederholung ‹nie, nie mehr› (V. 7) klingt verzweifelt.»
+- Einordnung: Zeigt der Text Merkmale einer Epoche (Naturbilder, Sehnsucht = Romantik)? Ist die Autorin typisch für ihre Zeit?
+- Schluss: Ergebnisse zusammenfassen, Hypothese bestätigt oder nicht; stimmt sie nicht, offen sagen und korrigieren (kein Misserfolg, zeigt kritisches Arbeiten). Keine neuen Beobachtungen.

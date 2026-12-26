@@ -12,3 +12,5 @@
 - D6 B21 exercise 3: German Chef = "boss" was not said before (only "a chef is a cook"), "chief" as trap; known from school. (a) small. Exam Q12 Spanish "el viernes" not shown before (only French lundi) (a), solved by comparison, small.
 - D7 B23: "Emma" and "Bleak House" used with title and author only; no word on what the books are about (a), small, never asked. I still have not read or met the content of most works I must sort.
 - D8 B23 explain round: "Explain Romanticism": again only date and opening work are taught ("Period ... from 1798 to 1837, opened by Lyrical Ballads"), no ideas; my "feelings, nature, imagination, less reason" was guessed, not from the app. (a) up to block 24. Medium.
+- D9 B28 scene 1: "You remember Forster: a plot needs cause and effect" - before this only his 50,000-word rule for novels was taught (B24), not his idea of plot (b, taught in the same scene). Small.
+- D9 B28 scene 3: "denouement" is an answer option before it is explained in scene 5; "protagonist" fine since B24. (b) small.

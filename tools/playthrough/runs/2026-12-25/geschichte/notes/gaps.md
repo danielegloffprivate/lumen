@@ -28,3 +28,4 @@
 - D6 B24 sc.6: Herero/Nama: why they rose, who ordered the extermination, how many died: not told (a), small-medium for an exam. "Haussmann-Stil" (sc.5) not explained (a) small. Kapstadt only under Remember.
 - D6 B25 sc.7 closes part of the B24 line (Trotha, Vernichtungsbefehl) and the B22 line (why Leopold gave up the Kongo). Still open: why the Herero rose, how many died.
 - D6 B25 exam: "Chicotte" (Q4), "Abir Congo Company" (Q2), "Aufstand von 1857" (Q12) only wrong options, never named in the story. (a) small.
+- D7 B27 exam Q5 "Rechtsform der meisten Verbände: Verein": not in scenes 3-12 nor under Remember (which only says Parteien consist of Vereine). Scenes 1-2 were played in the shift that was cut off and I have no notes of them, so whether it is taught there is open. Guessed right. Small.

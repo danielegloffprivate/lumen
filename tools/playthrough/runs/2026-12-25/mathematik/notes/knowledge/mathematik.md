@@ -266,3 +266,63 @@
 - Compare f and f′: f waagrecht → f′ has a Nullstelle; f rises → f′ positive (above x-axis); f falls → f′ negative (below).
 - Right triangle: sin α = Gegenseite/Hypotenuse = a/c, cos α = anliegende Seite/Hypotenuse = b/c; Hypotenuse = longest side c. 8,15,17 with 8 opposite: cos α=15/17. Pythagoras divided by c² gives sin²α+cos²α=1.
 - Riesenrad (enter at the bottom, radius r): angle = time/Umlaufzeit·360°; height above the Einstieg h = r − r·cos α (calculator on DEG). r=20, 2 of 12 min: 60°, h=10 m. r=10, 120° (cos=−0,5): 15 m. r=15, 4 of 10 min: 144°, 27,1 m. For α>90° cos is negative, h>r, formula stays true.
+## B17-2 Exponential- und Logarithmusfunktionen
+- a^x: variable in the exponent, Basis a fixed, positive, not 1. Definitionsbereich ℝ, Wertebereich ]0;∞[ (always positive, never 0). x-Achse = Asymptote (line the graph comes as near as you like but never reaches). Every graph through (0|1), a⁰=1. a>1 steigt streng, 0<a<1 fällt streng.
+- Find the Basis from a point: through (3|64): a³=64, a=4. 2^x from hour 4 to 7: factor 2³=8.
+- Minus im Exponenten = Kehrwert: a^(−n)=1/aⁿ; 4^(−3)=1/64; (1/3)^(−2)=3²=9. a^(−x)=(1/a)^x: Spiegelbild of a^x at the y-Achse. 5^(−x) falls, through (0|1).
+- log_a(x)=y means a^y=x: with which Hochzahl do I get this number? log₂64=6, log₂(1/4)=−2, log₃(1/9)=−2, log_(1/3)(1/81)=4. log₅(x)=3 → x=5³=125. log_a(a^x)=x, a^(log_a x)=x.
+- log_a is the Umkehrfunktion of a^x: x and y swap, graph mirrored at the line y=x; (3|8) on 2^x → (8|3) on log₂.
+- log_a(x): Definitionsbereich ]0;∞[ (not defined for 0 and negatives), Wertebereich ℝ, only Nullstelle x=1; through (1|0) and (a|1) (read the Basis there). Through (49|2): a²=49, a=7. a>1 steigt streng, x→0⁺: −∞; 0<a<1 fällt streng, x→0⁺: +∞. y-Achse = Asymptote.
+- e≈2,71828; ln = natürlicher Logarithmus (Basis e). ln(e^x)=x, e^(ln 3)=3, e⁰=1. (e^x)′=e^x (slope = value everywhere). a^x=e^(x·ln a).
+- Basiswechsel: log_a(x)=ln x/ln a (ln of the Basis below). log₂10=ln10/ln2≈3,32.
+- Solve with same Basis: first the Potenz alone, then same Basis → same Hochzahl. 3·2^(x−1)=48 → 2^(x−1)=16=2⁴ → x=5. 5·2^(x+1)=80 → x=3. 2·5^x is NOT 10^x.
+- Solve with ln: 4e^(3x)+1=9 → e^(3x)=2 → 3x=ln2 → x=(ln 2)/3 (divide the whole ln, not the number inside). e^(x+2)=5 → x=ln(5)−2. 3e^(2x)=30 → x=(ln10)/2≈1,15.
+- Other Basis: ln(a^x)=x·ln a. 7^x=20 → x=ln20/ln7≈1,54. 5^x=12 → ln12/ln5≈1,54.
+- Log rules: ln a+ln b=ln(a·b); ln a−ln b=ln(a/b); ln(2³)=3·ln2. ln5+ln8−ln10=ln4. Equations: ln x+ln4=ln28 → 4x=28 → x=7; ln x−ln3=ln5 → x=15 (same logs, same insides).
+- Curve y=a·b^x: a = Anfangswert (at x=0), b = quotient of neighbours (value at 1 : value at 0). (0|4),(1|6): y=4·1,5^x. (0|80),(1|60): b=0,75, at 3: 33,75. a negative: curve below the x-axis, b stays positive: (0|−2),(1|−6): a=−2, b=3.
+- Shifted log y=log_b(x−u)+v: only for x>u, senkrechte Asymptote x=u. One to the right of it the log is 0: read v. b to the right it is 1 higher. Asymptote x=1, (2|−3), (5|−2): u=1, v=−3, b=4.
+- Doubling: d=0,2·2ⁿ mm; 10 m=10 000 mm: 2ⁿ=50 000, n=ln50000/ln2≈15,6 → after 16 days. 1 mm=10⁻³ m, 1 km=10⁶ mm.
+- Growth p% per year: factor q=1+p/100 (4 %: 1,04; 2,5 %: 1,025). Doubled: qⁿ=2, n=ln2/ln q (4 %: 17,7 years; 2,5 %: 28,1).
+- Zerfall with Halbwertszeit T: N(t)=N₀·(1/2)^(t/T). 80 mg, T=6 h, 15 h: 14,1 mg. 200 mg, T=8 h, 20 h: 35,4 mg.
+- "Mindestens ein Erfolg" (success p): 1−(1−p)ⁿ ≥ wanted chance. p=1/4, 90 %: (3/4)ⁿ≤0,1 → n≥ln0,1/ln0,75≈8,004 → n=9 (round up). ln(3/4) is negative, so dividing turns the sign.
+## B19-1 Verschieben und strecken: f(x+k), f(x)+k, k·f(x)
+- Outside: f(x)+k = shift in y-Richtung: k>0 up, k<0 down. x²−3: Tiefpunkt (0|−3). Add to the number already there: x²−4x+1, 6 down → x²−4x−5; √(5x)+7, 3 down → √(5x)+4 (under the root nothing changes).
+- Inside: f(x+k) = shift in x-Richtung, the wrong way round: k>0 LEFT, k<0 RIGHT. (x−2)²: 2 right; (x+7)²: Scheitel at x=−7 (where the bracket is null). x³ 4 left: (x+4)³. Typical mistake: x² 3 right is (x−3)², not x²−3.
+- Replace EVERY x by (x+k), numbers without x stay: x²+2x, 1 right: (x−1)²+2(x−1)=x²−1. x²−4x, 1 left: x²−2x−3. 2x²−x+5, 3 left: 2(x+3)²−(x+3)+5. 4x³−7, 2 left: 4(x+2)³−7.
+- Scheitel = lowest or highest point of a parabola; Normalparabel x² has it at (0|0).
+- k·f(x): every y-Wert times k; k>1 Streckung in y-Richtung (steeper), 0<k<1 Stauchung (flatter). Factor hits every Summand: 1,5(x³+2)=1,5x³+3; 0,5(x²−6)=0,5x²−3. Points: x stays, height times k: (6|−2) with 3 → (6|−6). Nullstellen stay (k·0=0). Hochpunkt (1|6), factor 2 → (1|12).
+- Point goes along: inside changes only x, outside only y. P(6|1) on f, g=f(x+4)−2 → (2|−1). P(1|8), f(x−2)+1 → (3|9). Know f(5)=9, g=f(x+2)+3: x+2=5 → g(3)=12.
+- (x−5)²+3: Scheitel (5|3). Scheitel (−2|−7): (x+2)²−7.
+- Factor from Scheitel (u|v) and a point: g=a(x−u)²+v, insert point. (2|−1),(4|11): 12=4a, a=3. (−1|−3),(2|15): 18=9a, a=2. Faster: from Scheitel 1 to the right, height changes by a. a<0 opens down. Betrag y=a|x−u|+v: Spitze (u|v), a = slope of the right Ast; Spitze (3|1) through (4|5): 4|x−3|+1.
+- −f(x): umgeklappt an der x-Achse, only the height changes sign: Scheitel (−3|−4)→(−3|4). −[(x−4)²−3] = −(x−4)²+3.
+- Wave y=a·sin(bx+c)+d: Amplitude |a| = height above Mittellinie y=d; Periode 2π/b (π → b=2; 4π → b=0,5). Highest 7, lowest 1: d=4, Amplitude 3. Starts where bracket null: x=−c/b: sin(2x+1): −1/2; sin(4x+2): 0,5 left (not 2); sin(2x−3): 1,5 right. Start upwards at x=0,25 with b=2: c=−0,5.
+- Together: 3x³+4, 3 left, 5 up → 3(x+3)³+9. 2x²−5, 4 right, 1 down → 2(x−4)²−6. x³−2x+1, 1 left, 3 down: g(1)=f(2)−3=2. Normalparabel factor 4, 1 left, 6 down: 4(x+1)²−6, Scheitel (−1|−6), factor doesn't move it. Factor 3, umgeklappt, 2 right, 5 up: −3(x−2)²+5.
+- Order counts: first 3 up, then factor 2: 2(x²+3)=2x²+6; first stretch, then shift: 2x²+3.
+## B19-2 Spiegeln und Betrag: f(−x), −f(x), −f(−x), |f(x)|
+- −f(x): Spiegelung an der x-Achse. x stays, y changes sign: (2|−3)→(2|3). EVERY Summand changes sign: 3x²−5x → −3x²+5x; −x³+4x−7 → x³−4x+7. Only points with y=0 stay in place.
+- f(−x): Spiegelung an der y-Achse (minus inside at the x). y stays, x changes sign: (2|−3)→(−2|−3). Replace x by −x: even powers swallow the minus, (−x)²=x²; odd keep it, (−x)³=−x³; numbers without x stay. 5x²−2x+7 → 5x²+2x+7; x³−4x²+x → −x³−4x²−x; 2x³+1,5 → −2x³+1,5. g(3)=f(−3).
+- −f(−x): Spiegelung am Ursprung = both, order doesn't matter. Both coordinates change sign: (2|−3)→(−2|3). Two steps: first f(−x), then turn every sign: 4x³+3x²−5 → −4x³+3x²−5 → 4x³−3x²+5; x³−2x²+4 → x³+2x²−4. f(−5)=12 → g(5)=−12.
+- Root √(x−1)+2: Anfang (1|2) where root is null, goes right, rises. f(−x)=√(−x−1)+2: Anfang (−1|2), goes left (minus before x under the root = left). −f(x)=−√(x−1)−2: Anfang (1|−2), right, falling. −f(−x): Anfang (−1|−2), left, falling. Minus before the root = falling. √(x+3)−4 at the y-Achse: starts (3|−4), left: √(−x+3)−4.
+- Bauform y=a√(b(x−u))+v: Anfang (u|v), b=−1 left. Find a by inserting a point: Anfang (3|0), left, through (−1|4): 4=a√4, a=2. (0|0) left through (−9|6): 2√(−x). (2|1) left through (−7|7): 7=3a+1, a=2.
+- g=−3·f(x): umklappen and stretch; y times −3, x stays, factor hits every Summand. |x−4|−1 → −3|x−4|+3, Spitze (4|−1)→(4|3), V opens down, right Ast slope −3. −4(x²−3x+2)=−4x²+12x−8. f(5)=−4 → −2·f(5)=8.
+- f(−x)=f(x) for all x: graph symmetrisch zur y-Achse (x², x⁴+1, x⁴−3x²+1: only even powers and a number; not (x−2)²). Then −f(−x)=−f(x).
+- |f(x)|: only the part below the x-Achse is flipped up, rest stays (f(x)≥0: |f(x)|=f(x)); never below the x-Achse. x²−3x−4: part between −1 and 4 flipped, Tiefpunkt (1,5|−6,25) → Hochpunkt (1,5|6,25). x²−2x−8 at x=1: −9 → 9. x²+2: nothing changes. Nullstellen the same as f; left/right not swapped, not made symmetric to the y-Achse.
+- |line|: V with Spitze at the Nullstelle: |2x−6|: Spitze (3|0), flipped for x<3, |f(1)|=4; |−3x+12|: x=4. |2x−10|=4: 2x−10=4 or −4 → 7 and 3.
+## B56-1 Sinus, Kosinus und Tangens am Einheitskreis
+- Einheitskreis: centre (0|0), radius 1, all points fulfil x²+y²=1. Angle α measured from (1|0) counterclockwise → P(cos α | sin α): x = Kosinus, y = Sinus (height). P(0,28|0,96): cos α=0,28. cos and sin always in [−1; 1].
+- 0°: (1|0); 90°: (0|1), sin 1, cos 0; 180°: (−1|0); 270°: (0|−1), sin −1. 3cos180°−2sin90°=−5.
+- sin²α+cos²α=1 (Pythagoras, arm = Hypotenuse 1). Point right below with x=0,6: y=−0,8. y=0,5 right above: x=√0,75≈0,87.
+- Real wheel (α from the bottom, radius r): h=r−r·cos α; α=t/T·360°. r=30, T=12, t=4: 120°, h=45 m. r=20, T=10, t=3: 108°, h≈26,18 m. Calculator on degrees.
+- Table 30°/45°/60°: sin 1/2, √2/2, √3/2; cos the other way round √3/2, √2/2, 1/2; tan 45°=1, tan 60°=√3≈1,73.
+- tan α = sin α/cos α. Not defined at 90° and 270° (cos=0 in the Nenner).
+- Bogenmass: 180° = π. To degrees: replace π by 180° (2π/5=72°, π/6=30°, π/4=45°). To radians: x°/180°·π (40° = 2π/9 ≈ 0,70).
+- Quadranten counterclockwise: I to 90°, II to 180°, III to 270°, IV to 360°. sin + in I, II (above); cos + in I, IV (right); tan + in I, III (same signs), − in II, IV. sin<0 and tan>0 → III.
+- Backwards: from sin find cos²=1−sin², then choose the sign of the root by the Quadrant. sin=5/13 in I: cos=12/13. sin=8/17 in II: cos=−15/17, tan=−8/15. sin=12/13 in II: cos=−5/13. sin=0,6 in II: tan=−0,75.
+- tan as picture: ray from the centre hits the vertical Tangente x=1 at height tan α. 45°: (1|1). At 90° parallel, no hit. tan can take every real value (tan α=1000 just below 90°).
+- Periode: sin, cos 360° (2π), tan already 180° (π): sin(x+2kπ)=sin x, cos the same, tan(x+kπ)=tan x, k in ℤ. Big angles: subtract 360° as often as possible: 1110°→30°, sin390°=1/2, cos780°=cos60°=1/2, 1000°→280°. For tan subtract 180°: tan585°=tan45°=1, tan240°=√3, tan495°=tan135°=−1; same tan as 20°: 200°.
+- Spiegelplätze: 180°−α same sin, cos opposite (150°: 1/2, −√3/2; 40° and 140° same sin). α+180° is opposite: both signs change (sin210°=−1/2, cos210°=−√3/2, sin240°=−√3/2≈−0,87). 360°−α below: same cos, sin with minus (330°). 17π/6 = 5π/6+2π, 5π/6=150°, sin 1/2.
+- Negative angle = clockwise: cos(−x)=cos x (gerade, f(−x)=f(x)); sin(−x)=−sin x (ungerade, f(−x)=−f(x)); tan ungerade. cos(−420°)=cos420°=cos60°=1/2; sin(−390°)=−1/2.
+- Wave y=a·sin(bx+c)+d: d=Mittellinie=(max+min)/2; a=Amplitude=(max−min)/2 (between −1 and 7: d=3, a=4); a negative: starts downwards. 2sin x+5 lowest 3; 3sin(2x)−5 highest −2 (b does not matter for that).
+- Periode p=2π/b: sin(4x): π/2; b=1/2: 4π; repeats after π: b=2. Bigger b = shorter wave.
+- Start of the wave where bx+c=0: x=−c/b (divide by b!). sin(x−π/3): π/3 to the right; sin(3x+π/2) starts at −π/6; sin(2x−π) is π/2 to the right of sin(2x).
+- cos x = sin(x+π/2) (shifted π/2 left, starts at the top); cos(3x)=sin(3x+π/2).

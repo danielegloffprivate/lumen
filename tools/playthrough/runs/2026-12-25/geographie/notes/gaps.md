@@ -34,3 +34,10 @@
 - D7 b29 exam Q7: wrong options "Alfred Weber", "Johann Heinrich von Thünen" as persons never explained so far (Thünen only in a law's name, b06). (b?) very small.
 - D8 b30 sc3 feedback + exam Q2: "HLS" ("So gibt es das HLS an", "laut HLS") never explained (a). very small. Exam Q4/Q6 wrong option "NOGA" never explained (a/b?). very small.
 - D8 b31 exam Q12: wrong options "Futterbaubetrieb", "Marktfruchtbetrieb" never explained (a/b?); "Brache/Brachland" as option (sc4, exam) without explanation. very small.
+- D8 b33 sc1: question "Wer brachte den Begriff im Jahr 2000 ...": Stoermer (and the year 2000) not in the scene text, only Crutzen 2002; other names (Stoppani, Zalasiewicz) explained only in the feedback. (a) small, solvable by exclusion.
+- D8 b33: "radioaktiver Fallout", "Radionuklide", "IUCN" used without explanation (c: Physik/Chemie, Biologie). small. "Jungsteinzeit" (c) Geschichte. very small.
+- D9 b34 exam Q4: wrong option "logarithmische Achse" never explained (c: Mathematik). very small.
+- D9 b35 sc1: options "Kollisionsgrenze", "Transformgrenze" before they are explained (sc3/sc4). (b) very small. sc3 feedback "Orogenese" only there, then as exam option. (a) very small.
+- D9 b35 exercise 1: "konvergente Grenze" in the text, word only in the Remember list. (b) small.
+- D9 b36 sc3: options "Schildvulkan", "Schichtvulkan", "Caldera", "pyroklastische Ströme" before any is introduced (Schildvulkan only in the feedback, the others sc4, sc6, sc7). (b) small, solvable by "ruhig/effusiv".
+- D9 b36: "Schlot" used from sc3 on and only labelled in the sc4 drawing, not explained. (a) very small. "eisenreich" only in the Remember list. (a) very small.

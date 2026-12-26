@@ -69,3 +69,8 @@
 - D7, 09:05-09:40: four rounds of 5 review questions within 40 min (see D3-D6). Small-medium.
 - D7, 28-2: wrong options are mostly easy (exam 15/15, all right in story and sorting); most of it are single invented sentences, only four short literary quotes, no whole poem or paragraph in which I must find the devices myself. Medium for a Matura text analysis.
 - D7, 28-1 sc.3: "«Das Drama ‹Maria Stuart› erschien 1801.»" while 22-1 taught «Maria Stuart» (1800): two years for one work without a word why. Small.
+- D7, 17-1 "Das Vorgehen der Textanalyse skizzieren" comes directly after 28-1 and repeats nearly the same content (1/3 of the time, Inhalt/Struktur/Sprache, Deutungshypothese, Einleitung, Analyse vs. Interpretation). Sc.1-8 taught little new to someone who just passed 28-1. Medium (boring, too much repetition).
+- D7, 17-1 "Do you still know?": the identical question (90 minutes -> 30; "vier Strophen"; "Sinnabschnitt") comes back 3-8 minutes later with the same wording and numbers, only options shuffled: tests memory of the answer, not the skill. Small-medium.
+- D7, 17-1 sc.4: text runs together: "Das Gedichtwill sagen: ?" (probably labels of the drawing). Small, not checked in a picture.
+- D7, 17-1 sc.7: Reim, Akt, Szene, Regieanweisung are only listed, no practice question for them in the scene. Small.
+- Correction to D7, 17-1 sc.7 above: Regieanweisung IS asked there (scene question). Only Reim, Refrain, Akt, Szene are listed without their own question.

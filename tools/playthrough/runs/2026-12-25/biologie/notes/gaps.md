@@ -33,3 +33,11 @@
 - Day 6, B25 scene 1: options "vegetativ" / "efferent" are asked in scene 1, explained in scenes 3-5; scene 4 "enterisches/vegetatives Nervensystem" before scene 5. (b, same block) small, only wrong options. "Nervus olfactorius" (distractor) never explained. (a) small.
 - Day 6, B26 scene 4 + exam: "glatte Muskeln/Muskulatur" never explained (only opposite of Skelettmuskel); exam words "Sekretion", "innerviert", "monosynaptisch", distractor "Glutamat" never explained. (a/b) small, answers still clear.
 - Day 7, B28 scene 7 "Guess first": Kommensalismus asked before explained (announced as a guess; "Nutzniessung (+/0)" had stood as an option in scene 2). Scene 9 distractor "Minimumgesetz" never explained. (a/b) small.
+- Day 7, B29 exam Q3: distractor "Chemosynthese" never explained. Scene 7 names the "Drei-Domänen-System" but not its third Domäne (only Bakterien + Archaeen). (a/b) small.
+- Day 7, B30 Pantoffeltierchen: "Endocytose"/"Exocytose" (only in feedback and summary), "Keimbahn", "Osmoregulation" (summary only), distractor "Acidosomen" not explained; "Meiose" used before its block (short explanation "werden haploid" is given). (b) small. Scene 4: why water flows towards more dissolved substances (Osmose) is only stated. (b/c) small.
+- Day 7, B30 exam Q10: distractors "Pyrenoid", "Synkaryon" never explained. (b, maybe in the next block) small.
+- Day 7, B31 exercise (timeline) task 1: signal runs from the Augenfleck to the Geisseln, which then beat differently: not in the story, but the order can be worked out. Task 3: Wurmfarn and Moospflänzchen (sizes) not taught before. (b) small, no mistake.
+- Day 7, B31 exam Q11/Q15: distractor "Knospung" not explained in this block. (a/b) small.
+- Day 8, B32 scene 6: "Mesoderm" used one scene before it is introduced; "Keimblätter" (scene 7) never explained (only: layers Ektoderm/Entoderm/Mesoderm). (b/a) small.
+- Day 8, B32 scene 1/3 options: "Bilateralsymmetrie", "Metamorphose" not explained; "offener Kreislauf" (scene 7) not explained. (a/b) small.
+- Day 8, B32 exam: distractors Enterocoelie/Urdarm, Chorda, Neuralrohr, Kiemenspalten, Tracheen, Chitin, Deuterostomia, Radiata, Polychaeta never explained. (a/b) small, all solvable with the story.

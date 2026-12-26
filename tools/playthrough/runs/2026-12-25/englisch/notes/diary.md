@@ -17,3 +17,4 @@ Blocks 22 (fluent speaking, weak/strong forms) and 23 (4-2-2 reading list) compl
 ## Day 8 (04.01.27), about 143 min
 Blocks 24 (500 pages) and 25 (author and age) complete. Exams 12/12 and 12/12; no wrong answers, two explain rounds (Romanticism only "partly"). Useful: tying a biographical fact to a passage, new historicism vs biography. Hard: many names. Timeline exercise for tenses was fun. Still no text to read, no paragraph, no audio.
 End of the day: story of block 26 (characters, themes, motifs; 25/25 and 5/5) and the B15 repetition (3/3, repair a text: good). Block 26 is directly useful for the oral.
+- Day 9 (05.01.27): 134 min, blocks 26 and 27 complete (exams 12/12 both), story of block 28 done, 102 of 102 answers right. Felt easy: summaries and Freytag's pyramid are clear with the short examples. Repeats of the same sentence were a bit boring. Nothing really hard.

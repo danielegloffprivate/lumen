@@ -1,3 +1,4 @@
+(The last shift was cut off by the usage limit: the screen may be a few minutes further than these notes.)
 # State
 Day 7 (03.01.27) finished and slept; now day 8 (04.01.27), 09:00: blocks 1-28 of 43 complete, no exam failed. ./p look first; the page "Mega Story" or the home page is open, ./v tap 2 starts block 29 "Jazz von den Wurzeln bis zum Bebop" (scene 1 of 8).
 Day is complete when Lumen says "Done for today" (page with "Finish"; before that also "Everything for today is done"). A running story may be finished first. Then notes, sleep, stop.

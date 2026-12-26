@@ -51,3 +51,14 @@
 - D8, 13-1 scene 7: NH3 is called "flache Pyramide", confusing next to "BF3 flach, NH3 nicht" of 12-2 (same day). Low, wording.
 - D8, 13-1 Remember card names sources "(Studyflix/Wikipedia)" in the learner text. Low.
 - D8, 13-1: same EN with two sets of values (3,5/2,1 and 3,44/2,2) explained in one sentence, good; ΔEN 0,4 itself belongs to both classes (C–H "schwach polar", ok). Low.
+- D8, 13-1 exam Q4 (also Q6/15/17): "Atom A hat EN = 3,6, Atom B hat EN = 0,9" + "Round to 2 decimals"; the exact answer 2,7 is held up with "The task asks for 2 decimals. If it comes out even, leave it" and counted as "1 answer to look at again"; 2,70 passes without it. Task inputs have 1 decimal, so asking for 2 is odd. Low-medium, confusing.
+- D8, 13-1 exam and trainer: 4 of 19 exam questions and all 3 trainer tasks (levels 1-3) are the same subtraction "Atom A, Atom B"; level 3 is not harder; classifying the bond or finding the dipole is never trained there. Low-medium.
+- (tool heading) D8 13-1: `p exam` stops at a number field where the "2 decimals" question comes up; calling it again from the middle put the answers in the wrong places ("/" in a field). Fixed by single steps before handing in; about 35 min of simulated time (13:04-13:41) went into it.
+- D8/D9, 14-1: "gestrichelte" asked 3x, "Wo liegt die Brücke" 3x, "Hexan ... Kohlenstoff" 3x, "Trimethylamin" 2x word for word in 7 scenes. Low.
+- D9, 14-1 scene 7: HF called "besonders stark", example for strong is HF2^-, but in which class HF itself falls is not said. Low.
+- D9, 17-1: "Teilladung δ+ an den Wasserstoffatomen" 4x, "Hexan" 3x, "Mg2+ Sauerstoff" 3x, "S2-" 3x word for word in one story. Low.
+- D9, 17-1 scene 7: Calciumchlorid-Hexahydrat cools, but nothing says that anhydrous CaCl2 is different (scene 5 praises Ca2+ as setting free very much energy); a learner is left puzzled. Low.
+- D9, review question of 16-1 "Kalk hat die Formel CaCO₃ und enthält das ___-Ion.": one of the four options is the word "null". Reads like a program error; another is "Verhältnisformel eines Salzes". Seen once. small to medium.
+- D9, 14-2 exam gap questions give themselves away: Q3 "Wasser siedet bei ___ °C" with "β-Faltblatt", "100", "3", "Doppelhelix"; Q11 "Bei der ___" with "dicht", "Dichteanomalie" (this word is in no scene). Q9 Kohäsion with "Radioaktivität", "Metallbindungen". small.
+- D9, 14-2: "O–H-Bindungen bleiben ganz / Getrennt werden nur die ?" asked 3x in one story word for word, "weniger Nachbarn" 3x, "CH3SH" 3x, "Pentan" 2x. Block felt easy (28/28, exam 15/15). small.
+- D9, 13-1 explain: "Explain Vektor p" asks a notation, "Explain Ionenbindung" belongs to 15-3; sample answer gives only the ΔEN rule, not the attraction of the ions. small.

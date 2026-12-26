@@ -256,3 +256,15 @@
 - Werke: Monteverdi 5. Madrigalbuch 1605; Purcell "Dido and Aeneas" 1689 London; Bach "Johannespassion" 1724 Leipzig; Händel "Messiah" 1742 Dublin.
 - Tiefster Ton: Kontrabass am tiefsten, dann Fagott, Cello, Bratsche; Geige bis kleines g; barocke Querflöte erst ab d' (eingestrichen).
 - (Zusatz B19: Diminution = verzierende Auflösung einer Melodie in kleinere Notenwerte, typisch in der Renaissance.)
+
+## Block 29 Jazz von den Wurzeln bis zum Bebop
+- Entstehung um 1900 im Süden der USA aus afroamerikanischer + europäischer Musik; vor allem durch afroamerikanische Musiker. Westafrika: Improvisation, Call and Response, Synkopen (= Betonungen gegen den Takt). Europa: Melodik, Harmonik, Instrumente, Märsche, Tänze.
+- Reihenfolge: New Orleans (um 1900/ab ca. 1905) -> Dixieland (ab ca. 1910) -> Chicago (ab ca. 1919, 1920er) -> Swing (ab ca. 1926, Blüte ca. 1935-1945) -> Bebop (ab ca. 1940). Vom Kollektiv zum Solisten, vom Tanz zur Kunstmusik.
+- New Orleans Jazz: kollektive Improvisation (mehrere Bläser zugleich, kaum lange Soli); Trompete trägt die Melodie, Klarinette + Posaune umspielen sie. Louis Armstrong, Kid Ory.
+- Dixieland: weisse Variante, glatter, technisch sauberer. Erste Jazzplatte 26.2.1917, Original Dixieland Jass Band, über 1 Mio. verkauft. Heikel: weisse Band wird bekannt, obwohl vor allem Schwarze den Jazz prägten.
+- Chicago Jazz: nach 1910 ziehen Musiker auf Arbeitssuche nach Norden; junge Amateure/Studenten spielen den Stil nach. Soli wichtiger als Kollektiv, Saxophon tritt vor. Bix Beiderbecke (Kornett).
+- Swing: Big Bands (ca. 15 Leute) mit festen Arrangements (vorher aufgeschriebene Stimmen); Weltwirtschaftskrise: Musiker taten sich zusammen; Tanzmusik für grosse Säle, populärster Jazzstil, Radio; Kritik: Routine, Geschäft.
+- Bebop: Minton's Playhouse, Harlem, frühe 1940er; Parker (Altsax), Dizzy Gillespie (Trompete), Thelonious Monk. Quintett: Trompete, Altsax, Klavier, Kontrabass, Schlagzeug. Rasend schnell, Thema unisono, komplexe Harmonik, lange freie Soli, keine Tanzmusik; Reaktion auf kommerziellen Swing; von Kritik und Publikum anfangs weitgehend abgelehnt; Grundlage des Modern Jazz.
+- Bebop-Technik: Form + Akkorde eines bekannten Stücks bleiben, neue schnelle Melodie darüber. Name wohl von Scat (= Singen mit sinnlosen Silben, "be", "bop"), durch die Presse bekannt.
+- Geboren: Kid Ory (Posaune) 1886, Duke Ellington (Bandleader) 1899, Armstrong (Trompete) 1901, Benny Goodman (Klarinette) 1909, Gillespie 1917, Parker 1920.
+- Daten: 1865 Ende der Sklaverei; 1920 Prohibition (Alkoholverbot, geheime Bars); 1925 Armstrongs Hot Five; 1929 Börsensturz Wall Street; 1938 Goodman in der Carnegie Hall (Saal für klassische Musik = Zeichen der Anerkennung); 1945 Parker "Ko-Ko".

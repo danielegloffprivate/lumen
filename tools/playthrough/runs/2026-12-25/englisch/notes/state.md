@@ -1,3 +1,4 @@
+(The last shift was cut off by the usage limit: the screen may be a few minutes further than these notes.)
 # State
 - Script prefix: `. /tmp/claude-0/s/814436315727/scratchpad/learners/englisch/e; g <action> / <action>` (g = p + shorter display; $P = raw p; $N = notes)
 - Choice: tap answer / tap Check / tap same number again = next. Gap: type 3 word / tap 4 / tap 4. Exams: tap answer / tap 8. Hand in = 2.

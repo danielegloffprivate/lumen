@@ -1,3 +1,4 @@
+(The last shift was cut off by the usage limit: the screen may be a few minutes further than these notes.)
 # state
 Day 7 (03.01.27), 09:52, 48 min done, NOT finished (2 h 43 min left, no sleep yet). 22 of 46 blocks complete, 0 exams failed.
 Done: 01-1 02-1 05-1 03-1 03-2 03-3 08-1 04-1 14-1 15-1 19-2 19-1 20-2 20-1 24-1 24-2 06-1 07-1 09-1 10-1 25-1 22-1. Next: ./c = 5 review questions, then new story "Die wichtigsten Stilmittel als Werkzeugkasten". Day 7 entry in diary.md is only started: finish it at the end of the day.

@@ -266,3 +266,41 @@
 - Dipolmoment p = q · l = Ladung mal Abstand (als Vektor p = q·l·e_l). Ladung mal 3, Abstand halb: mal 1,5.
 - Ausnahme CO: ΔEN etwa 1, trotzdem fast unpolar: 3 Paare zwischen C und O, O gibt eines seiner freien Paare in die Bindung, das schiebt negative Ladung zum C zurück. CO hat 2 freie Paare (10 Valenzelektronen). ΔEN ist Richtwert, kein Gesetz.
 - Ähnliches löst sich in Ähnlichem (similia similibus solvuntur). Unpolar: Öl, Fett, Wachs, Benzin, Alkane. Polar oder ionisch: Wasser, Zucker, Salze. Öl/Wasser: Wassermoleküle ziehen sich stark an, Ölteilchen können das nicht ersetzen -> 2 Schichten. Ethanol löst sich in Wasser wegen polarer OH-Gruppe.
+- (13-1 exercise/exam) In Wasser: Traubenzucker, Kochsalz, Ammoniak. In Waschbenzin (unpolar): Speiseöl, Iod I2, Kerzenwachs, Schmierfett. Partialladung = Teilladung (ungleiches Teilen), nicht Ionenladung (Elektronenübergang). HCl ist ein Dipolmolekül, O2 nicht. H2O: Minus-Schwerpunkt beim O, Plus-Schwerpunkt zwischen den H. ΔEN O–H mit Pauling-Werten 3,44 − 2,20 = 1,24. Polare Bindungen allein reichen nicht: die Gestalt entscheidet.
+## 14-1 Wasserstoffbrücken erkennen (D8/D9)
+- Bedingungen: Donator = Gruppe mit H (δ+) kovalent an N, O oder F; Akzeptor = Atom mit mindestens einem freien Elektronenpaar (meist N, O, F) beim Partner. C–H ist kein Donator. EN O 3,4, H 2,2.
+- Zeichnen: gestrichelte Linie (Atombindung = voller Strich). Donator–H–Akzeptor meist auf einer Geraden, nahe 180°. Beim Erwärmen löst sich zuerst die Brücke, die Moleküle bleiben ganz.
+- Donator und Akzeptor: Wasser, NH3, CH3OH, Ethanol, primäre Amine (N–H, riechen nach Fisch), HF. Keine Brücken: Methan, Hexan, Ethan (H nur an C; mischen sich nicht mit Wasser).
+- Nur Akzeptor: Aceton (Keton, C=O), Dimethylether, tertiäre Amine wie N(CH3)3: mit sich selbst keine Brücken (nur Dipol-Dipol-Kräfte), mit Wasser schon (Wasser = Donator).
+- Dipol-Dipol-Kräfte gibt es zwischen allen polaren Molekülen; Wasserstoffbrücke ist gerichtet und hat Bedingungen.
+- Ethanol mischt sich vollständig mit Wasser wegen O–H. Intermolekular = zwischen Molekülen, intramolekular = innerhalb eines (grossen) Moleküls.
+- Stärke: stark 63–167 kJ/mol (Ion HF2^-), mittel 17–63 (Wasser, Kohlenhydrate), schwach unter 17. Grössere Teilladungen -> stärkere Brücke (HF besonders stark). van-der-Waals < Wasserstoffbrücke (Wasser etwa 23) < Atombindung (O–H etwa 460, 20-mal stärker).
+## 17-1 Vom Ionengitter zur Hydrathülle (D9)
+- Wasser = Dipol: O-Seite δ−, H-Seite δ+. Es lagert sich an Kanten/Oberfläche des Kristalls an: O (δ−) zeigt zum Kation (Na+, Mg2+), H (δ+) zum Anion (Cl-, S2-).
+- Jedes Ion wird einzeln herausgelöst (nie NaCl-Paare, keine Atome). Kostet Gitterenergie. Dann bildet sich die Hydrathülle (Hydratation), dabei wird Hydratationsenergie frei. Zusammengehalten durch Ion-Dipol-Wechselwirkung.
+- Hülle hat mehrere Schichten: erste direkt am Ion, weitere über Wasserstoffbrücken. Sie schirmt ab: Anziehung Kation–Anion in Wasser etwa 1/80 von Luft (240 -> 3). Ladung bleibt. In Hexan/Öl löst sich Salz nicht (keine Teilladungen, keine Abschirmung).
+- Kleineres Ion bei gleicher Ladung -> grössere Hydrathülle (Li+ > K+); höhere Ladung -> stärkere Anziehung (Ca2+, Mg2+ > Na+). Anionen meist grösser -> schwächer hydratisiert.
+- Bilanz = Hydratationsenergie − Gitterenergie (Beträge). Positiv: exotherm, Lösung warm (820−770 = 50 kJ/mol frei). Null: Temperatur gleich. Etwas negativ: endotherm, Wärme aus der Umgebung, Lösung kühlt (690−705 = −15; Kältekompresse; Calciumchlorid-Hexahydrat, Natron). Stark negativ: praktisch unlöslich (AgCl: Gitterenergie 915 gegen NaCl 787; 2900/2300). Rühren hilft nicht.
+- Gut löslich: Hydratationsenergie ≥ Gitterenergie.
+- Energieschema: Pfeil hinauf Kristall -> freie Ionen (Gitterenergie), Pfeil hinunter -> gelöste Ionen (Hydratationsenergie). Endet er tiefer als der Kristall: warm; höher: kalt.
+- Lösungsgleichung: (aq) = Ion von nicht genau bestimmter Zahl Wassermoleküle umhüllt. Index wird Zahl vor dem Ion: AlCl3 -> Al3+(aq) + 3 Cl-(aq); K2S -> 2 K+(aq) + S2-(aq); CaI2 -> Ca2+(aq) + 2 I-(aq). Nie Cl3^-. MgBr2 gibt 3 Ionen. Kontrolle: Ladungssumme null. Eisen(II) = Fe2+.
+- (17-1 exercise) CaCl2 -> Ca2+(aq) + 2 Cl-(aq): drei Ionen, kein Chlorgas; Ladung ändert sich beim Lösen nicht. aq = aqua (Wasser).
+## 14-2 Bedeutung der Wasserstoffbrücken: Wasser, DNA, Proteine (D9)
+- Wasser siedet erst bei 100 °C, weil beim Verdampfen viele Wasserstoffbrücken getrennt werden (kostet viel Energie). O–H-Bindungen bleiben ganz, Dampf ist weiter H2O. Ohne Brücken wäre Wasser bei Raumtemperatur ein Gas. Brücken erhöhen Siede- und Schmelzpunkt im Verhältnis zur Molmasse.
+- Erwärmen: weniger Brücken, kürzere Lebensdauer.
+- H2S siedet schon bei −60 °C: S viel weniger elektronegativ als O, Brücken sehr schwach. CH3OH 65 °C, CH3SH 6 °C (obwohl schwerer). Alkanole sieden höher als Alkane ähnlicher Masse.
+- Kohäsion = Zusammenhalt von Teilchen desselben Stoffs (bei Wasser durch Brücken). Adhäsion = Haften zweier verschiedener Stoffe. Oberflächenmolekül hat weniger Nachbarn (keine oben), zieht stärker an denen darunter/seitlich: Wasser wölbt sich über den Glasrand, runder Tropfen auf Wachs.
+- Mischen mit Wasser: O–H oder N–H nötig. Ethanol, Methanol, Glykol, NH3 ja; Traubenzucker (viele OH) löst sich als ganzes Molekül, keine Ionen. Hexan, Pentan (nur C–H): eigene Schicht.
+- Eis: jedes O hat 4 H um sich: 2 eigene kovalent + 2 fremde über Brücken. Sechsecke mit Loch, viel Platz -> weniger dicht als flüssiges Wasser, schwimmt. Volle Flasche platzt im Tiefkühler: Volumen grösser, Masse gleich.
+- DNA: zwei Stränge, Basenpaare Adenin–Thymin (A–T) 2 Brücken, Guanin–Cytosin (G–C) 3 Brücken. 6 A–T + 4 G–C = 12 + 12 = 24. Viel G–C = mehr Brücken pro Paar.
+- Replikation: Enzym Helikase trennt die Stränge wie einen Reissverschluss, löst nur die Wasserstoffbrücken zwischen den Basen (geht, weil sie schwach genug sind). Jeder Einzelstrang ist Vorlage (A->T, C->G, G->C, T->A: ACGTT -> TGCAA). Ergebnis: zwei gleiche Doppelhelices, je ein alter und ein neuer Strang.
+- Protein: Sekundärstruktur = α-Helix (Spirale) und β-Faltblatt, von Brücken gehalten. Tertiärstruktur = räumliche Form der ganzen Kette. Quartärstruktur = Zusammenschluss mehrerer Ketten (Hämoglobin: vier). Brücken wirken an allen dreien mit. Aminosäuresequenz = Primärstruktur.
+- 13-1 (explain D9): Vektor = Grösse mit Betrag und Richtung, Pfeil über dem Buchstaben; Vektor p = Dipolmoment. Ionenbindung: bei ΔEN über ca. 1,7 gehen Elektronen fast ganz über, es entstehen Ionen.
+## 18-1 Elektronengasmodell und elektrische Leitfähigkeit (D9)
+- Metallatome geben schwach gebundene Valenzelektronen ab; zurück bleiben positive Atomrümpfe (= Kern + innere Elektronen; Na: 11 p, 10 e, Ladung 1+). Sie bilden ein geordnetes Metallgitter. Valenzelektronen sind delokalisiert (an keinen festen Ort gebunden) = Elektronengas.
+- Metallbindung = elektrostatische Anziehung zwischen Atomrümpfen und Elektronengas; ungerichtet (zieht in alle Richtungen gleich). Gilt für reine Metalle und Legierungen (Messing). Unterschied zum Salzgitter: negative Teilchen sind freie Elektronen statt Anionen.
+- Mehr abgegebene Valenzelektronen + höher geladene Rümpfe = stärkere Bindung, härter: Al (3) > Mg (2) > Na (1); Be härter als Li.
+- Strom: Elektronen wandern gerichtet vom Minuspol durch Lampe und Draht zum Pluspol. Metall leitet fest und geschmolzen. Salzkristall leitet nicht (Ionen sitzen fest), Salzschmelze schon (Ionen beweglich). Holz: alle Elektronen fest gebunden.
+- Wärmer: Atomrümpfe schwingen stärker, streuen Elektronen, Leitfähigkeit sinkt. Kälter: Strom bei gleicher Spannung grösser. Kriterium echter metallischer Leiter: Leitfähigkeit sinkt mit steigender Temperatur (z. B. 100 -> 60). Steigt sie: kein echtes Metall. Glanz beweist nichts, auch manche Salze glänzen.
+- Wärmeleitung: freie Elektronen nehmen am heissen Ende Energie auf, geben sie durch Stösse weiter.
+- Grenze: Modell einfach, nur qualitativ (keine genauen Zahlen). Genauer: Bändermodell (erlaubte Energiebereiche der Elektronen = Bänder; beruht auf Orbitaltheorie).

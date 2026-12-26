@@ -97,3 +97,22 @@
 - D8 b31 exam Q3: gap "Mobile Tierhaltung ist ... mit dem ___ verbunden" offers "Mobile Tierhaltung" itself and plural words after "dem": solvable by form alone. small.
 - D8 b30-b31: "Questions that come back" 4x5 questions + 1 recall round between 09:08 and 10:51, twice in the middle of the b31 story (after sc4, sc6); all right, mostly b18-b21. Breaks the story. small.
 - D8 b31 positive: comparing tonnes per hectare, terrace drawing, adviser decisions (Alp, slope, dense country): clear; the fuzzy border intensive/extensive is explained honestly.
+- D8 b32 "Remember": "laut Studyflix zur intensiven Landwirtschaft gehörend": name of a source website stands in the learner's text, means nothing to the learner. small.
+- D8 b32 sc4 vs intro: "Rund 1,2 Milliarden Kleinbauern", "40 % der Weltbevölkerung": no year or source. The 25 % limit is used as a rule in feedback of sc1 but defined only in "Remember" after the story. small.
+- D8 b32: gap "Food Crops" 3x and the sum 120:800 3x within 30 min, word for word the same. small, repetition.
+- D8 b33 positive: conference story, sediment core and sorting the layers make a dry debate easy; clear rule for judging (weigh evidence, name uncertainty, counter-positions).
+- D8 b33: "Eiszeit", "400 ppm", "Artenverschleppung", the 8 cm sum come 3x each within 50 min, always the same wording. small.
+- D8 b33 exam gaps solvable by form alone again (Q1 "über ___ %": Artenverschleppung / 90 / 2000 / Stratigraphie; Q3 "im Jahr ___"); same in b32 Q12 (gap about "Marktorientierte Landwirtschaft" offers itself as option). small.
+- D8 b34: "Everything for today is done" appears after sc9, the day ends after scene 10 of 11: story is cut one scene before its end, exam only next day. small.
+- D9 b34 exam Q4 "Welche Methode nennt die Quelle ...", Q10 "Ein Text fasst ...": no source is shown to the learner (same as b31 sc7). small. Gaps solvable by form again (Q3 "ergo propter ___", Q15 "ungeeignete ___").
+- D9 b34: "absolute" gap 4x and "340 : 8500", "5 : 95" 3x each within about 30 min of learning, word for word the same. small.
+- D9 b34 positive: storks, firefighters, own class survey; exercise "tap what goes too far" trains exactly the skill.
+- D9 b35: the word "konvergent" (one of the three types of the goal) is never introduced in the 8 scenes, only in "Remember"; also "Transformgrenze"/"konservativ"/"Transformstörung" are three names, explained only in feedback. small to middle.
+- D9 b35 exam gaps solvable by form alone again (Q1 "über einem ___": Orogenese / Lithosphäre / Transformstörung / Hotspot). small.
+- D9 b35: gap "divergent" (Ostafrikanischer Graben) 3x and "Tiefseerinne" 3x word for word within 40 min. very small.
+- D9 b35 positive: journey along the boundaries, direction of the plate from earthquake depths and island ages, tempo calculations: clear, real thinking. Good fit after b11-b13.
+- D9 b36: the gap "Andesit" (55 % SiO₂) comes 3x word for word within about 35 min, "Magmakammer" 3x, the question 49/58/72 % 3x with only the options shuffled. small.
+- D9 b36 exam gaps solvable by form alone again (Q4 "Bei einer ___ Eruption": only "effusiven" fits; Q14 "Schlammstrom heisst ___"). Exam options mostly easy to exclude (Q8 "nur im äusseren Erdkern", Q1 "endgültig erloschen"). small.
+- D9 b36 "Label the drawing": one wrong tap told me at once which name does not belong ("Nebenschlot doesn't belong in this drawing at all"), and the result was still 100 %, 3 of 3. (My wrong tap came from shifted numbers.) small.
+- D9 "Explain": the model answer for Bodenversiegelung ("Böden werden bebaut oder abgedichtet; ein Beispiel für die Umgestaltung der Oberfläche") leaves out the effect (water cannot seep in), so little to compare with. small.
+- D9 b36 positive: Island and Fuji side by side, before/after drawing of the caldera, magma -> shape -> danger as one thread: very clear.
