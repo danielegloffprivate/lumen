@@ -14,3 +14,18 @@
 - D8 B23 explain round: "Explain Romanticism": again only date and opening work are taught ("Period ... from 1798 to 1837, opened by Lyrical Ballads"), no ideas; my "feelings, nature, imagination, less reason" was guessed, not from the app. (a) up to block 24. Medium.
 - D9 B28 scene 1: "You remember Forster: a plot needs cause and effect" - before this only his 50,000-word rule for novels was taught (B24), not his idea of plot (b, taught in the same scene). Small.
 - D9 B28 scene 3: "denouement" is an answer option before it is explained in scene 5; "protagonist" fine since B24. (b) small.
+- D10 B28 exam Q11: Cinderella's sisters and the fitting: the example was not in the scenes (only "a failed attempt without consequences belongs here too") (a), solved with the rule and general knowledge of the fairy tale. Small.
+- D10 B29 exercise 1 result: "Evidence, warrant, link: then the paragraph supports your thesis"; "Warrant" is also an option in exam Q12. The word is never explained in this block (a); I only worked out the meaning from "Explain what the example proves". Did not cost a point. Small.
+- D11 B20 repetition exercise 3: stress of "photographic" was not in my notes from the block (only photograph / photographer). Solved because the task said "three different beats". (b, shown in the feedback) small.
+- D11 B30 recap "Remember": "interior monologue", Hardy, and the Enlightenment as something Romanticism reacted to appear only there, not in the six scenes; "interior monologue" is then an exam option (Q4, Q7) without any explanation or difference from stream of consciousness (a). No point lost. Small to medium for an oral exam.
+- D11 B30 exam Q12: "Silas Marner" is an option, the title was never taught (a). Q13: "workhouse" never explained, scene 3 said "cruel institutions for the poor" (a). Both solved by exclusion. Small.
+- D12 B31 scene 3: "chiasmus" is only named as a scheme ("Schemes change the order or repetition of words: anaphora and chiasmus"); no definition and no example anywhere in the block, only the wrong option "Chiasmus, because the order is reversed" (a). No point lost, but I could not find one in a text. Small to medium.
+- D12 B31 exam: "Understatement; it plays the feeling down" and "Oxymoron; it joins opposites" (Q4) are options that no scene taught (a). Solved because hyperbole fitted. Small.
+- D12 B30 explain round: "Explain Interior monologue in your own words" - asked although no scene explains it (a, see D11). The comparison "a modernist technique next to stream of consciousness" still does not say how the two differ. Rated "Partly there". Medium.
+- D12 B32 scene 5: chiasmus is now explained with example and A-B-B-A pattern, so the B31 gap is "taught later" (b), one block later.
+- D13 B32 scene 7: the question asks for "a rhetorical question" before the term was explained in the scene; the explanation comes only in the feedback after the answer (b, seconds later). Solved because the option describes itself. Small.
+- D14 B33: exercise and exam (12/12) asked nothing that the story had not taught. No gap. (The exercise box "narrator" was not in the B33 story, but B1 covers it.)
+- D14 B34: story, exercise and exam (12/12) asked nothing untaught. No gap. (The "Remember" box says "look for the climax", but no B34 scene mentions it; earlier blocks do.)
+- D15 B35: story, exercise and exam (12/12) asked nothing untaught. No gap.
+- D15 B36 story: asked nothing untaught ("agree" in the gap is baseline). No gap.
+- D16 B36: exercise and exam (12/12) asked nothing untaught. No gap.

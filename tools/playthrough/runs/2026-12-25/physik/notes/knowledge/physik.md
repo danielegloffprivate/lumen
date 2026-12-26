@@ -323,3 +323,135 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - Bewegungsgleichung: x with two dots = a = second derivative of place. Put the force into m x'' = F, all on one side. Fall: m x'' + m g = 0. Spring F = -D x (D in N/m, pulls back, grows with the Auslenkung x): m x'' + D x = 0. D 40, x 0.1 m, 0.5 kg: 4 N, a = 8.
 - Principia 1687 by Newton: he only wrote force proportional to change of motion; F = m a comes from Hermann, Euler, d'Alembert.
 - Impuls p = m*v. General 2. Axiom F = dp/dt; with constant mass F = m a. Rocket loses mass: use dp/dt. Aufprall: F = m*Dv/Dt (50 kg, 15 m/s, 0.1 s: 7500 N; three times the time: a third, 2500 N). Ball 0.4 kg, 20 m/s, 0.05 s: 160 N.
+## B29 Sinus, Kosinus und das Zerlegen von Kräften
+- Right-angled triangle: Hypotenuse = longest side, opposite the right angle. The two others are Katheten: Ankathete touches the angle alpha, Gegenkathete lies opposite it. Changing to the other acute angle swaps An- and Gegenkathete; Hypotenuse stays. Ramp: slanting surface = Hypotenuse, back wall = Gegenkathete, ground = Ankathete of the Neigungswinkel.
+- sin a = Gegenkathete/Hypotenuse, cos a = Ankathete/Hypotenuse, tan a = Gegenkathete/Ankathete. Hypotenuse always below, so sin and cos of acute angles lie between 0 and 1 (1.25 = fraction upside down). Sides 5, 12, 13, a opposite 5: cos = 12/13 = 0.923. 3 m wall, 5 m surface: sin 0.6.
+- Turned round: Gegenkathete = Hyp*sin a, Ankathete = Hyp*cos a. Board 3 m, 20 deg: 1.03 m high, 2.82 m ground. Ladder 5 m, 70 deg: 4.70 m high.
+- Angle from the ratio: sin^-1, cos^-1, tan^-1 (SHIFT or 2nd). sin a = 0.6: 36.9 deg. Ramp 4 m long, 0.5 m high: 7.2 deg.
+- Calculator on DEG for degrees. RAD = Bogenmass, full circle 2 pi = about 6.28 instead of 360; pi/4 = 45 deg. sin 30 = -0.988 shows: RAD is on.
+- By heart: sin 0 = 0, sin 30 = 0.5, sin 90 = 1; cos 0 = 1, cos 60 = 0.5, cos 90 = 0. cos a = sin(90 deg - a). sin^2 a + cos^2 a = 1.
+- Kräftezerlegung: replace one force by two partial forces with the same effect (Kräfteparallelogramm backwards); added as vectors they give the original again. Part AT the angle = F cos a, part OPPOSITE the angle = F sin a. Angle to the ground: horizontal = F cos, vertical = F sin. Trap: angle measured to the vertical wall: sin and cos change places (vertical = F cos b, horizontal = F sin b; 50 N, 35 deg to the wall: horizontal 28.7 N).
+- Examples: 60 N at 60 deg: horizontal 30 N; 80 N at 25 deg: 72.5 N. Horizontal part wanted 100 N at 40 deg: F = 100/cos 40 = 130.5 N (you always pull harder than the horizontal part).
+- Check with Pythagoras: F = sqrt(F_par^2 + F_perp^2): 6 and 8 give 10; 15 and 20 give 25 (not 35).
+- Velocity: components = Katheten, magnitude = Hypotenuse. v_y = sqrt(v^2 - v_x^2) (13 and 5: 12); flying down: minus in front, to the left: v_x minus. Angle to the horizontal: tan b = |v_y|/|v_x|, b = tan^-1 (12/5: 67 deg; 4/4: 45 deg; v 10, v_x 6: v_y 8, 53.1 deg).
+- Schiefe Ebene, angle a: weight F_G = m g is split into Hangabtriebskraft F_H = m g sin a (parallel, drives down the ramp) and m g cos a (perpendicular, presses into the ramp). Normalkraft F_N = m g cos a: equally big, points away from the ramp. The parts replace the weight, never count them in addition to it. 20 kg, 30 deg: F_H 98.1 N; 10 kg, 25 deg: 41.5 N and F_N 88.9 N; 200 N, 20 deg: 187.9 N perpendicular.
+- Without friction: m a = m g sin a, mass cancels, a = g sin a (30 deg: 4.91 m/s2).
+- Test sin or cos with the limit case: flat ramp 0 deg: F_H = 0 (sin), F_N = whole weight (cos). Steeper: F_H grows, F_N shrinks. 90 deg: F_H = m g, F_N = 0. Equal at 45 deg. At 30 deg F_H = half the weight; after that the share grows more slowly.
+- Angle from the force: sin a = F_H/F_G, then sin^-1 (5 kg, 15 N: 17.8 deg; 10 kg, 80.36 N: 55.0 deg).
+- On a grid: from the start of the weight arrow a line perpendicular to the ramp, from its tip a parallel to the ramp; they meet at the tip of the perpendicular component. Rest = weight minus that component: (0,-5) = (-2,-4) + (2,-1); lengths by Pythagoras times the scale (1 square 10 N: 44.7 N and 22.4 N).
+- Lamp in the middle of a rope, both halves a below the horizontal: 2 F sin a = m g, F = m g/(2 sin a). 3 kg, 10 deg: 84.7 N (nearly 3 times the weight); 4 kg, 25 deg: 46.4 N; person 75 kg on a slackline, 19 deg: 1130 N. Flatter rope = bigger force; never quite horizontal, since a horizontal rope has no part upwards.
+
+## B30 Gewichtskraft und Federkraft
+- Gewichtskraft F_G = m g, g = 9.81 m/s2 on Earth. Mass in kg and weight force in N are different quantities, g links them. 4 kg: 39.24 N; 2 kg: 19.62 N. Backwards: m = F_G/g (29.43 N: 3 kg), g = F_G/m (2.5 kg, 60 N: 24 m/s2).
+- Other planet: take its g; the mass stays the same, only the weight force changes. Mars g about 3.7 (3.71): 4 kg: 14.8 N, 180 kg: 666 N, 85 kg: 315 N. Venus g = 8.87: 50 kg: 443.5 N.
+- F_G always points vertically down to the ground: lying, hanging, on a slope, rolling, thrown up (that is why the ball gets slower).
+- Hookesches Gesetz: F = D * delta x. Force and change of length are proportional (3 times the force, 3 times the stretch; multiply, do not add: 4 N 5 cm, so 10 N 12.5 cm). D = Federkonstante in N/m: how many newton per metre of change of length.
+- Always convert to metres first. D 50, 8 cm: 4 N; D 250, 6 cm: 15 N; D 0.02, 15 cm: 0.003 N. delta x = F/D (2 N, D 80: 0.025 m = 2.5 cm). D = F/delta x (4 N, 10 cm: 40 N/m; 9 N, 4 cm: 225; 0.003 N, 0.04 m: 0.075).
+- delta x = x - x_0 = new length minus length without load, never the whole length (10 cm to 16 cm: 0.06 m; 20 to 24 cm with D 100: 4 N). New length x = F/D + x_0 (6 N, D 200, x_0 0.10 m: 0.13 m; 6 N, D 120, 15 cm: 20 cm). Without load: x_0 = x - F/D (3 N, D 50, 22 cm: 16 cm). Double force doubles delta x only, not the whole length.
+- Hard spring = big D = small stretch for the same force (D 80 against 20: B stretches 4 times as far). In the diagram F over delta x, D is the slope of the line: steeper = harder.
+- Direction: the spring force always points against the displacement (Auslenkung), back to the Ruhelage (position without stretch or compression): F = -D s. Pressed together upwards: force points down.
+- Spring as a scale: at rest D delta x = m g. delta x = m g/D (0.5 kg, D 50: 9.8 cm; 5.5 kg, D 150: 36 cm; 0.4 kg, D 160: 2.45 cm). Mass: first F = D delta x, then m = F/g (D 40, 12 cm: 4.8 N, 0.49 kg). Three times the stretch = three times the mass.
+- Hooke holds only in the elastic range (spring goes back to its old form after letting go; for stretching and compressing). Pulled too far: it stays longer, no longer linear, the law no longer holds. Table 1 N 2 cm, 2 N 4 cm, 3 N 6 cm, 4 N 11 cm: no longer valid at 4 N (would be 8 cm).
+### For B27 (from the explain round)
+- Nullvektor: vector with length zero. Sum of all F = Nullvektor means: the forces cancel completely (Kräftegleichgewicht), the motion does not change.
+
+## B31 Normalkraft und Reibungskraft
+- Normalkraft F_N: force of the support on the body. Kontaktkraft (without contact it is gone at once; the weight force acts without contact too). Perpendicular to the surface, points AWAY from the support (typical mistake: drawn into the support). On a slope it stands slanted: the surface counts, not the ground of the Earth.
+- Horizontal, at rest: F_N = m g (4 kg: 39.24 N; 10 kg: 98.1 N). Support balances everything that presses down: crate 6 kg + parcel 2 kg: 78.48 N; book 10 N + push 5 N: 15 N. So F_N is not always the weight.
+- Schiefe Ebene: F_N = m g cos a, F_H = m g sin a (parallel, down the slope). F_H is no extra force, only a component of the weight; F_N is an own contact force of the table. 4 kg, 10 deg: F_N 38.64 N, F_H 6.81 N; 15 kg, 25 deg: F_N 133.4 N. Steeper: F_H grows, F_N shrinks (0 only at 90 deg); double angle is not double F_H.
+- Weight from the parts: F_G = sqrt(F_H^2 + F_N^2) (30 and 40: 50 N).
+- Grid: weight (0,-10), ramp falls 1 on 3 to the right: perpendicular component (-3,-9), rest (3,-1) = F_H. Both add up to the weight. Length by Pythagoras times scale: sqrt(90) = 9.49 squares of 10 N = 94.9 N = size of F_N, which points the other way. (-2,-6): 63.2 N.
+- Reibungskraft: F_R = mu * F_N, mu = Reibungszahl (no unit). First F_N, then F_R. F_G 100 N, cos a 0.8, mu 0.5: F_N 80, F_R 40 N. On a slope F_R = mu m g cos a (3 kg, 15 deg, mu 0.5: 14.2 N; 4 kg, 10 deg, mu 0.2: 7.73 N). Friction acts against the (threatening) motion: body wants to slide down: uphill; block sliding UP: downhill, together with F_H.
+- mu belongs to a PAIR of surfaces (rubber on asphalt); mass, angle, g do not change it. Second equal crate on top: F_N and F_R double, mu stays.
+- Measure mu: pull horizontally at constant speed, then pull = F_R, mu = F_R/F_N (2 kg, 7.85 N: 0.4; 8 kg, 19.62 N: 0.25). If it gets faster, the scale shows more than the friction.
+- Two crates: F = mu (m1+m2) g, m2 = F/(mu g) - m1 (58.86 N, mu 0.3, m1 12 kg: 8 kg; sledge 5 kg, 29.43 N, mu 0.1: child 25 kg). Three times the force = three times the total mass.
+- Slanted rope, constant speed: up/down sum zero: F_N + upward pull = weight (weight 60, up 15: F_N 45 N); friction = forward pull. 80 N, 18 forward, 20 up: F_N 60, mu 0.3. Pulling upwards relieves the ground (less friction), pushing slantwise down loads it (more); mu stays.
+- Sliding starts only when F_H > maximal F_R. At rest friction is exactly as big as F_H (F_H 25 N, max 40 N: friction 25 N); mu F_N is only the upper limit. Limit angle: sin a = mu cos a, tan a = mu, mass cancels (mu 0.4: 21.8 deg).
+- Haftreibung: surfaces do not move against each other; Gleitreibung: one slides over the other (sledge on snow, blocked wheels in full braking); Rollreibung: something rolls, much smaller (well pumped tyre deforms less: even smaller; cart instead of dragging). Maximal Haftreibung > Gleitreibung, so starting is harder than keeping on. Haft max 120 N, Gleit 90 N, push 100 N on a resting crate: it stays; once moving 100 N would be enough.
+## B32 Kräfte als Pfeile: zeichnen und benennen (Freikörperbild)
+- A force is fixed by Betrag, Richtung, Angriffspunkt. Arrow starts at the Angriffspunkt (where the rope grips), length = Betrag, unit N, 1 N = 1 kg m/s^2. 1 cm for 20 N: 50 N = 2.5 cm. Same size and direction but other place: differ only in the Angriffspunkt.
+- Freischneiden: separate the body in thought from its surroundings, replace every influence from outside by a force. Result = Freikörperbild: drawing of ONE body with all forces that act on it from outside. Do not draw the floor: its effect would be counted twice (as body and as Normalkraft). A coordinate system is allowed.
+- Normalkraft = Kontaktkraft, always perpendicular to the contact surface, away from it (also on a ramp). Without friction every contact force is perpendicular to the surface: smooth vertical wall pushes a ladder horizontally, away from the wall.
+- Reibungskraft: tangential (along the surface), against the motion; crate slides left: friction right; sliding down the ramp: friction up the ramp; pushed up: friction down the ramp. F_R = mu F_N, horizontal floor F_N = m g. 5 kg, mu 0.2: 49.05 N -> 9.81 N; 8 kg, 0.25: 19.62 N. mu = F_R/F_N (24/60 = 0.4), no unit.
+- Pulled slantwise up at constant speed (= equilibrium): F_N + upward part = F_G (80 N, 20 up: F_N 60 N; 120 N, 35 up: 85 N; the forward part does not count here); friction = forward part exactly.
+- Federkraft F_S = D*s, s = only the lengthening against the unstretched spring, in metres (5 cm = 0.05 m). 200 N/m, 0.05 m: 10 N; s = F_S/D: 20 N, 250 N/m: 8 cm.
+- Seil (also Kette, Riemen): only Zugkräfte, along the rope; cannot push, goes slack. Pendelstab = straight bar with a Gelenk (joint) at both ends, can turn there, so only forces along the bar, but Zug or Druck. Supporting a shelf from below = pushing: only the bar.
+- F_G = m g, straight down; mass (kg) and weight (N) are different quantities, linked only by g. Moon g = 1.62: 2 kg weigh 3.24 N, 5 kg 8.1 N, mass stays. m = F_G/g (58.86 N: 6 kg).
+- Ring at rest: add the known components, turn both signs, Pythagoras, times N per box. (3,2)+(-4,1) = (-1,3) -> F3 = (1,-3), sqrt10 = 3.16 boxes = 31.6 N. Three known: the same, (1,3)+(2,-4)+(-5,0) = (-2,-1) -> (2,1), 22.4 N.
+- Only forces ON the body belong into its Freikörperbild, not those it exerts on others. Crate on floor / floor on crate = Wechselwirkungspaar: equal size, opposite, on two different bodies, always between the same two bodies. Weight and Normalkraft both act on the book: no pair (partner of F_N = force of the book on the table).
+- Recipe: go round the body and ask who acts on it. First the weight, then one force for every contact: rope = Seilkraft, surface = Normalkraft, rough surface also Reibung. Roller on smooth slope with a ledge: weight + 2 contact forces. Lamp on two slanted ropes: 3. Crate on rough ramp with rope: 4. Ball in a smooth V channel: weight + 2 Normalkräfte. Barrel on ramp with rope: weight, Normalkraft, Seilkraft.
+### From the recall questions
+- s(t) of a runner 15 m BEFORE the zero point going in positive direction with 5 m/s: s = 5t - 15 (at zero after 3 s).
+- v from v(t): v = t^2/2 + t + 3 gives a = t + 1. s = -t^2 + 6t gives v = -2t + 6: parabola in s-t gives a straight line in v-t, its slope is a.
+- Pressure = force/area in m^2: 200 N on 4 cm^2 = 0.0004 m^2: 500 000 Pa.
+
+## B33 Kräfte an der schiefen Ebene zerlegen
+- Neigungswinkel a = angle between ramp and horizontal ground. Weight F_G = m g always points vertically down; tilting the ramp (10 to 40 deg) changes neither its size nor direction, only how it is split.
+- Superpositionsprinzip: forces may be added and split; the two components (perpendicular to each other) together have the same effect as F_G.
+- Hangabtriebskraft F_H = m g sin a: parallel to the ramp, downwards. 4 kg, 10 deg: 6.81 N; 6 kg, 15 deg: 15.23 N; 10 kg, 30 deg: 49.05 N.
+- Normalkraft F_N = m g cos a: ramp pushes back perpendicular, away from the ramp; same size as the perpendicular component of F_G, opposite direction. Smaller than on flat ground, because only the part perpendicular to the plane counts; at 0 deg F_N = F_G. 4 kg, 10 deg: 38.64 N; 8 kg, 25 deg: 71.13 N. Angle: cos a = F_N/F_G (40/80: 60 deg).
+- Grid: F_H lies ON the ramp, from its tip go perpendicular to the ramp to the tip of F_G. (0,-5), ramp 1 down on 2: F_H = (2,-1), rest (-2,-4). (0,-10), 1 on 3: (3,-1) and (-3,-9). Size by Pythagoras (root!) times the scale: sqrt5 = 2.24 squares: 22.4 N at 10 N, 224 N at 100 N per square. Ramp at 45 deg: (0,-6) = (3,-3) + (-3,-3), 42.43 N each. Steep ramp 2 down on 1 to the left: (0,-10): perpendicular part (4,-2) = 44.72 N.
+- sin a and cos a given: no angle needed. F_G 50 N, sin 0.6, cos 0.8: F_H 30, F_N 40 N. F_G 50, cos 0.6, mu 0.3: F_N 30, F_R 9 N.
+- Maximal friction F_R = mu F_N = mu m g cos a, parallel to the ramp, against F_H (upwards). 4 kg, 10 deg, mu 0.2: 7.73 N; 5 kg, 20 deg, mu 0.4: 18.44 N. mu doubled (rubber): only the maximal friction doubles, F_N and F_H stay.
+- Verdict: F_H <= F_R (maximal): it stays, and the friction is exactly as big as F_H (F_H 9 N, max 14 N: friction 9 N). F_H > F_R: it slides. 5 kg, 25 deg, mu 0.3: 20.73 > 13.34, slides. 2 kg, 35 deg, mu 0.3: 11.25 - 4.82 = 6.43 N too much.
+- Steeper: sin a grows, so F_H grows; cos a falls, so F_N and the possible friction fall; weight and mu stay. At some angle it slides.
+- Freikörperbild of the resting block: only F_G, F_N, F_R. F_H is a component of F_G, no own force; drawing both counts the weight twice. Rope added: one new force, the Seilkraft.
+- Grenzwinkel: m g sin a = mu m g cos a; divide by m g, then by cos a; sin a / cos a = tan a, so tan a = mu. Mass is gone: heavy and light blocks slide at the same angle. a = tan^-1(mu), calculator on DEG: mu 0.5: 26.6 deg; 0.3: 16.7 deg. Starts to slide at 45 deg: mu = 1.
+- Steeper than the Grenzwinkel a force is left: F = m g sin a - mu m g cos a. For mu: mu = (m g sin a - F)/(m g cos a). mg 100, sin 0.6, cos 0.8, F 20: 0.5; mg 50, F 14: 0.4. Oil: smaller mu, F gets bigger.
+### From recall and explain questions
+- Äquivalenzpfeil <=> : read "genau dann, wenn": the left statement follows from the right one and the other way round. F_res = 0 <=> v = constant (B28).
+- Freikörperbild = sketch of the freigeschnittener body with all forces the surroundings exert on it. Federkraft: force of a stretched or compressed (gestaucht) spring, D*s.
+- Umlaufdauer T is the Kehrwert of f. 500 Mg instead of 500 mg: factor 10^9. 1 m^2 = 10^6 mm^2. Signs of prefixes for multiples are capital except da, h, k.
+- Rearranging I = (Q-Q0)/t: times t, then plus Q0 or divide by I: Q = I t + Q0, t = (Q-Q0)/I; I = n q/t: n = I t/q.
+## B34 Mechanische Arbeit: Hub-, Beschleunigungs- und Reibungsarbeit
+- Arbeit W = F*s for a constant force in the direction of the way; unit joule, 1 J = 1 N*m. Backwards F = W/s, s = W/F. No way, no work (holding a bag, pushing a wall, supporting a shelf: 0, tiredness does not count).
+- Force at an angle a to the way: W = F*s*cos a; only the component along the way works. 50 N, 20 m, 30 deg: 866 J, 60 deg: 500 J. Angle: cos a = W/(F*s) (4000/(500*10) = 0.8: 36.9 deg).
+- Sign: a < 90 deg positive, = 90 deg zero, > 90 deg negative. Perpendicular forces do no work: weight and Normalkraft when rolling horizontally, attraction of the Earth on a satellite in a circle. Reibungskraft: 180 deg, cos = -1, negative, the body gives energy away.
+- Hubarbeit W_H = F_G*h = m*g*h: only the height counts, not the length of the stairs; it then is in the body as potenzielle Energie. 20 kg, 3 m: 588.6 J. m = W/(g h), h = W/(m g) (1962 J, 25 kg: 8 m). 60 kg, 500 m: 294 kJ = 29 % of a bar with 1000 kJ; double height, double work. Percent = m g h / energy of the food. (Muscles turn only about 25 % into work, the body needs about 4 times as much.)
+- Beschleunigungsarbeit W_B = F*s = m*a*s, raises the kinetic energy 1/2 m v^2. Derivation from rest: F = m a, s = v^2/(2a) (from v^2 = 2 a s), a cancels: W = 1/2 m v^2. Only the final speed counts: same car, same speed, double acceleration = same work (double force, half way). 1000 kg, 2 m/s2, 25 m: 50 000 J.
+- Already moving: W_B = 1/2 m v^2 - 1/2 m v0^2; square each speed alone, never (v - v0)^2. 1000 kg 10 -> 20: 150 000 J (three times 0 -> 10). 80 kg 4 -> 7: 1320 J. Final speed: v = root(2W/m + v0^2), v0^2 under the root (W 48, m 2, v0 4: 8 m/s).
+- Reibungsarbeit W_R = F_R*s = mu*F_N*s, becomes heat; horizontal floor F_N = m g. 25 kg, mu 0.4, 4 m: 392.4 J. mu = W/(s*F_N) (360 J, 6 m, 200 N: 0.3).
+- Which kinds of work? Ask: higher (Hub), faster (Beschleunigung), rubbing (Reibung)? Constant tempo on a flat floor: Zugarbeit = Reibungsarbeit, all heat. Ramp with constant tempo: Hub + Reibung (900 - 620 = 280 J friction). Lift, constant tempo, no friction: only Hub.
+- Energie = Zustandsgrösse (how it is now); Arbeit = Prozessgrösse (a process that transfers energy). The suitcase upstairs has energy, not work.
+- Force not constant: work = area under the F-s-Diagramm. Even growth from 0 = triangle: 0 -> 10 N over 2 m: 10 J; falling 40 -> 0 over 6 m: 120 J. Steps = rectangles added: 40*3 + 10*2 = 140 J (never add forces and ways first).
+- Spring: F = D*s, Spannarbeit W = 1/2 D s^2, s in metres, squared (1, 2, 3 m: 1, 4, 9 J at D = 2). D 500, 12 cm: 3.6 J. Stretch further from s1 to s2: W = 1/2 D (s2^2 - s1^2), NOT 1/2 D (s2-s1)^2, because the spring pulls already at the start (rectangle + triangle): D 200, 0.2 -> 0.5: 12 + 9 = 21 J; D 400, 0.1 -> 0.3: 16 J.
+- Electrons per second (B18): number = I/e, 1.25*10^19 at 2 A.
+
+## B35 Bewegungs-, Lage- und Spannenergie
+- All energies in joule, 1 J = 1 N*m. Three kinds: Lageenergie (E_pot), Bewegungsenergie = kinetische Energie (E_kin), Spannenergie (E_Spann).
+- Lageenergie E_pot = m g h = F_G*h, equal to the Hubarbeit done going up. Grows like m and like h (double mass, three times as high: 6 times). 55 kg, 10 m: 5395.5 J; 40 kg, 5 m: 1962 J; 1.5 kg, 4 m: 58.86 J.
+- h is measured from a freely chosen Nullniveau: state it and keep to it; other zero level, other value, both right. Book on a shelf 1.8 m, zero = table 0.8 m: h = 1 m. m g h holds only near the surface of the Earth, because g gets smaller far away (satellite at 20 000 km: not allowed).
+- 50 kg up 300 m: 147 kJ = about 25 % of a bar with 600 kJ.
+- Kinetische Energie E_kin = 1/2 m v^2, v in m/s (km/h : 3.6). Speed is squared: double v = 4 times E (100 km/h against 50), half v = a quarter. 70 kg, 36 km/h: 3500 J; 18 km/h: 875 J; 60 kg, 27 km/h: 1687.5 J.
+- E_kin depends on the Bezugssystem (speed is relative to something): child on the bike / traveller in the train: zero seen from the vehicle, not zero from the ground.
+- Why 1/2 m v^2: W = F s, F = m a, s = v^2/(2a), a cancels. Only m and final speed count, not how fast you accelerated. But same way with double a: double force, double energy, also faster. 12 N over 3 m: 36 J (no mass needed). 25 N, 4 kg, 8 m: 200 J, v = 10 m/s.
+- Without friction/air: E_pot + E_kin = constant. What is missing in E_pot is E_kin (80 J on top, 30 J left: 50 J kinetic).
+- Fall from rest: m g h = 1/2 m v^2, v = root(2 g h), mass cancels. 5 m: 9.9 m/s; 10 m: 14.01; 3 m: 7.67.
+- Throw straight up: h = v^2/(2g), no mass (heavy and light ball equally high); double speed = 4 times as high. 6 m/s: 1.8 m; 12 m/s: 7.34 m.
+- Spannenergie E = 1/2 D s^2 = 1/2 F_E s (F_E = final force), equal to the Spannarbeit. D = F/s in N/m, s in metres. The 1/2: force grows evenly from 0 to D s, so mean force 1/2 D s times s (triangle under the line in the F-s diagram). D 3000, 3 cm: 1.35 J; D 200, 5 cm: 0.25 J; 10 N at 4 cm: D = 250 N/m; bow 120 N, 0.5 m: 30 J.
+- s squared: 2x stretch = 4x, 3x = 9x, 4x = 16x energy; D counts simply. D 3 times, s half: 3/4.
+- Solve: v = root(2E/m) (50 J, 4 kg: 5 m/s; take the root, don't halve); m = 2E/v^2 (54 J, 3 m/s: 12 kg); s = root(2E/D) (2 J, 400: 0.1 m; 4 J, 800: 10 cm; 4 times E = 2 times s); D = 2E/s^2 (0.09 J, 3 cm: 200 N/m).
+- Spring shoots a body: 1/2 D s^2 = 1/2 m v^2, v = s*root(D/m). D 400, 5 cm, 0.04 kg: 5 m/s; D 800, 10 cm, 2 kg: 2 m/s. Double s = double v (energy 4x); 4 times the mass = half v.
+- Stretch further from s1 to s2: 1/2 D s2^2 - 1/2 D s1^2 = rectangle + triangle. D 300, 0.1 -> 0.3: 6 + 6 = 12 J; D 100, 0.2 -> 0.4: 6 J; force 20 -> 40 N over 0.1 m: 2 + 1 = 3 J. The second 10 cm cost three times the first. D = 2: 1, 4, 9 J, so the third metre alone 5 J.
+### From recall
+- tan(beta) = |v_y|/|v_x| (Gegenkathete/Ankathete), angle to the horizontal; angle measured to the vertical: Gegenkathete is |v_x|.
+- (B35 exercise/exam/trainer) v^2 = 36 -> v = 6 (root, not half). Put v squared into the numbers too: 1/2*8*5^2 = 100 J. 1000 kg at 50 km/h: about 96 kJ. Spring D 3000, 10 cm, 1 kg: 5.48 m/s; D 1000, 14 cm, 3 kg: 2.56 m/s.
+- (B17 again) Solve rho = m/(pi r^2 h) for r: times r^2, divide by rho, root: r = root(m/(pi h rho)). For h: times h, divide by rho: h = m/(pi r^2 rho). Work from outside to inside.
+
+## B36 Temperatur, Celsius- und Kelvinskala
+- Temperatur = Mass für die mittlere kinetische Energie (Bewegungsenergie) der Teilchen, T ~ mean E_kin. Warmer = on average more violent motion, cooler = slower (langsamer). Only the mean: at 20 °C single particles are faster or slower, not all equal.
+- Celsius scale, symbol ϑ. Historic Fixpunkte of water at Normdruck: 0 °C Gefrierpunkt, 100 °C Siedepunkt. On a mountain (less air pressure) water boils already at about 90 °C. Anders Celsius 1742: boiling 0, freezing 100; Carl von Linné turned it round 1744 (today's 30 °C was 70 there: 100 - 30).
+- Kelvin scale, 19th century, William Thomson = Lord Kelvin. Absolute Temperatur T in K. A Kelvin step is as big as a Celsius step, only the Nullpunkt is different.
+- T = ϑ + 273.15 K; ϑ = T - 273.15 K (often 273 roughly). 20 °C = 293.15 K, 37 = 310.15, -40 = 233.15 (also add with minus degrees); 77 K (liquid nitrogen) = -196.15 °C, 90.15 K (oxygen boils) = -183 °C, 500 K = 226.85 °C.
+- Difference: same number in K and °C, mostly written in K, never add 273.15 (cancels). Delta T = end - start, cooling negative (20 -> 14: -6 K); -8 -> 17: 25 K. Backwards: after 15 K warming 8 °C: before -7; after cooling by 12 K 5 °C: before 17.
+- Absoluter Nullpunkt 0 K = -273.15 °C, nothing lower, so no negative kelvin values; no limit upwards. Found by extrapolieren (extending a line beyond the measured points): V against temperature of gases at constant pressure, all lines meet there. Never measured directly.
+- Ratios only in kelvin, because the Celsius zero is arbitrary (willkürlich). Multiply: to K, multiply, back. Double of 30 °C = 606.3 K = 333.15 °C; triple of 20 °C = 606.3 °C. 126.85 °C and -73.15 °C: 400/200 = 2 times.
+- Tripelpunkt of water: ice, water, steam together, 273.16 K = 0.01 °C; earlier defined the kelvin. Since 2019 kelvin defined by the Boltzmann-Konstante (links temperature and energy of the particles). Celsius is now defined by the kelvin, so water melts at about 0.0025 °C and boils at about 99.984 °C.
+- Gas at equal pressure: V proportional to absolute T, V2 = V1*T2/T1, always kelvin (Celsius gives nonsense, e.g. negative volume). 6 L, -33 -> 47 °C: 6*320/240 = 8 L; 3 L, 27 -> 127: 4 L; 12 L, 87 -> 27: 10 L; 7 L, 7 -> 147: 10.5 L. 20 -> 40 °C: only factor 313/293 = 1.07.
+- Heat Q = c*m*Delta T (difference, so °C is fine). c = heat for 1 kg per kelvin, from the table: iron 0.45, aluminium 0.9 kJ/(kg K). 2 kg iron -10 -> 30: 40 K, 36 kJ (minus a negative = plus). 4 kg aluminium -15 -> 25: 144 kJ. Backwards Delta T = Q/(c m): 2 kg iron, -10 °C, 45 kJ: 50 K, ends at 40 °C.
+### From recall and explain
+- sin^2 a is short for (sin a)^2. F_parallel = part of a force parallel to ANY chosen direction, e.g. along the ramp.
+- Verschiebung = displacement (goal minus start); Strecke counts every metre. Spring: new length = empty length + F/D (15 cm, 120 N/m, 6 N: 20 cm). s = a t^2: v = 2 a t. Rain 8 mm on 75 m2 = 600 l.
+- f = x^2/2 - 2x + 4: f' = x - 2; -x^2 + 2x + 1: -2x + 2 (parabola -> straight line, 0 at the vertex).
+- (B36 exam/trainer) After warming, asked in K: add first, then 273.15 (35 °C + 54 K: 362.15 K; 20 + 52: 345.15 K). 4 K = -269.15 °C, 3 K = -270.15 °C. 27 °C doubled: 327.15 °C; -33 °C doubled: 480.3 K = 207.15 °C. To compare 300 K with 25 °C bring both to the same scale (300 K = 26.85 °C, warmer).
+- (B35 words) Mechanische Energie = ability of a body to do mechanical work because of its position or motion, in joule. Endkraft F_E = spring force at the end of the stretch, F_E = D*s (8 N at 0.2 m).

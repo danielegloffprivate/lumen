@@ -320,3 +320,142 @@
 - Innere Energie ideal gas: U = f/2·N·k_B·T = f/2·n·R·T; n Stoffmenge in mol, R = 8.314 J/(mol K). At fixed amount depends only on T, not on V or p. (slow pumping at the same T: U the same).
 - f = Freiheitsgrade = independent ways to move: einatomig (Helium) 3; zweiatomig (Stickstoff) 5 = 3 flying + 2 rotation, under Normalbedingungen, no vibration. 2 mol He 350 K -> 8.7 kJ; 3 mol N2 300 K -> 18.7 kJ. More f -> more energy per kelvin.
 - (13-1 exam 16/16, trainer) gaps/statements to know: pressing together at the same T does NOT raise U; 300 K -> 1200 K for double v; U N2 : U He at same T and same number = 5:3; ρ=1.2, p=10^5 -> 500 m/s; ρ=0.8, v=1800 -> 864000 Pa; 6 L, 2·10^22, 370 K -> 17.03 kPa; E at 400 K = 8.28·10^-21 J; oxygen 0 °C 461 m/s, 35 °C 490 m/s. Smells spread slowly although particles are fast, because they collide all the time.
+
+## 14-1 Erster Hauptsatz: Energie geht nie verloren (14 scenes, day 10)
+- Erster Hauptsatz (geschlossenes System): ΔU = Q + W. U innere Energie = the energy inside the material itself; changes only by Wärme Q or Arbeit W across the Systemgrenze. = Energieerhaltung applied to heat and work; founders in the 19th century: Mayer, Joule, Helmholtz (Joule measured how stirring warms water). Holds for every process, also Kreisprozesse.
+- Signs: into the system +, out of it −. Gas takes in heat Q>0, gives off heat Q<0; gas is pressed together W>0, gas pushes the piston out (verrichtet Arbeit) W<0. Example +700 J heat, 250 J work done by the gas: ΔU=700−250=450 J. Pressed with 200 J, gives off 80 J heat: 120 J. More work than heat is possible, then U falls (300−450=−150).
+- Backwards: Q = ΔU − W. Example W=+500, ΔU=+200 -> Q=−300 (gives off heat). Gas does 350 J, U rises 150: Q=150−(−350)=500.
+- Reibung does not destroy energy: Bewegungsenergie -> innere Energie (Bremsscheiben, rubbing hands, stirred water: Q=0 isolated, ΔU=W). Power times time = work: 25 W·120 s = 3000 J.
+- Q=0 (isolated): ΔU=W. Gas expands -> does work out of U -> an ideal gas cools down. U constant although heated: W=−Q, all heat leaves as work.
+- Volumenarbeit at constant p: W = p·(V2−V1) = work the gas GIVES OFF, so in ΔU=Q+W it counts negative. 1 kPa·1 L = 1 J. 200 kPa, 3->8 L: 1000 J. Volume fixed (strong bottle): no work, all heat into U. End volume V2 = W/p + V1 (600 J, 200 kPa, 2 L -> 5 L).
+- p-V-Diagramm: work = area under the line. p falls evenly: rectangle + triangle. 1->4 L, 300->100 kPa: 100·3 + ½·3·200 = 600 J. Same volumes, higher pressure -> more work.
+- Zustandsgrössen depend only on the present state: U, temperature, pressure. Q and W are Prozessgrössen (what crossed the border on the way). A gas "has" no heat and no work. From A to B ΔU is the same on every path: path 1 Q=500, W=−200 -> ΔU=300; path 2 W=−50 -> Q=350.
+- Completely closed off (abgeschlossen, neither heat nor work crosses): total energy constant.
+- Perpetuum mobile erster Art = machine that gives work forever without energy supply. Impossible because of the Energieerhaltung, not because of friction. (A wheel without friction turns on, but if it gives off current it slows down.)
+- Kreisprozess: gas is back at its start, ΔU=0: Q_zu = W_Kr + |Q_ab|. 1200 in, 900 out -> 300 J work.
+- Thermischer Wirkungsgrad η_th = W_Kr/Q_zu = share of the heat that becomes work (no unit). 1600 in, 1040 out: 560/1600=0.35. Compare the share, not the amount: 150/500 better than 200/800. Per second: 1 kJ/s = 1 kW. 400 kJ/s, 65 % lost -> 140 kW. η=0.4, 80 kW: in 80/0.4=200, Abwärme 120 kJ per second.
+- The first law does NOT forbid: heat flowing from cold to warm by itself, 100 J heat -> 100 J work. Only the zweiter Hauptsatz forbids that. It forbids getting out more than in.
+- Rearranging: η=1−T1/T2 -> T2=T1/(1−η); η=(Q_zu−Q_ab)/Q_zu -> Q_ab=Q_zu−η·Q_zu.
+
+## 14-2 Zweiter Hauptsatz: Warum alles eine Richtung hat (12 scenes, day 11)
+- Clausius (1850): Wärme goes never by itself from a colder to a warmer body. "Kälte" never wanders: ice in warm juice -> heat flows from juice into ice. Net flow stops when both have the same Temperatur.
+- Kelvin/Planck: a periodically working machine cannot turn heat completely into work. The other way works: Arbeit -> Wärme completely (friction, braking: Bewegungsenergie -> heat).
+- Third equal version: all processes that run by themselves are irreversibel (Reibung, Mischen, Temperaturausgleich). So a film tells if it runs backwards (smoke gathering in a candle = backwards); this gives time a direction. Not noticeable: pendulum nearly without friction, elastic billiard hit, planet, ball without air resistance.
+- Reversibel (umkehrbar) = only an ideal process without friction and without Temperatursprünge, e.g. the gedachte Carnot-Prozess. Real ones are always a bit irreversible.
+- Perpetuum mobile zweiter Art = machine that turns heat completely into work (ship that only cools sea water). It does not break the 1st law, but the 2nd. Erster Art = energy out of nothing. That is why the 2nd law is needed additionally: the 1st does not forbid it.
+- Carnot-Wirkungsgrad: η_C = 1 − T_kalt/T_heiss, only in KELVIN (T = ϑ + 273,15). No Wärmekraftmaschine between the same temperatures is better. 600/300 K: 0.5; 500/300: 0.4; 750/300: 0.6; 1000/350: 0.65. Hotter source or colder surroundings raise it; for the same 100 K colder helps more (600/200: 0.67, 700/300: 0.57).
+- Celsius trap: 327/27 °C -> 600.15/300.15 K -> 0.500 (with Celsius wrongly 0.92). 100/0 °C -> 0.27. 427/77 °C -> 700/350 K -> 0.5. 300/25 °C -> 48 %. 500/0 °C -> 0.647.
+- Most work: W_max = η_C·Q_zu; least Abwärme = Q_zu − W_max. 750/300 K, 500 J -> 300 J work, 200 J Abwärme. 800/320 K, 2500 J -> 1500 J. 400/200 K, 800 J -> 400 and 400.
+- Rearranged: T_kalt = (1 − η_C)·T_heiss (0.4, 600 K -> 360 K; 0.7 -> 180 K).
+- Checking a promise: compute η_C and compare. 500/300 K with 55 %: impossible (>40 %). 400/300 K, 800 J, 260 J promised: max 200 J, 60 J too much. 900/300 K: up to 67 %, 72 % impossible.
+- The Carnot limit holds only for machines that turn HEAT into work (Benzin-, Dieselmotor, Dampfturbine), not for Wasserkraftwerk (about 90 %), Elektromotor (93 %), Windrad.
+- Entropiesenke = where the Abwärme (and entropy) goes, mostly the Atmosphäre (exhaust, Kühler, Kühlturm).
+- Gas box: probability that all N particles are in the left half = (1/2)^N (N=4: 1/16, 5: 1/32, 7: 1/128, 10: 1/1024; 1/256 -> N=8). For real gas amounts practically zero.
+- Entropie S = measure for how many Anordnungen (arrangements) fit a state; mixed = high entropy. 2nd law: in an abgeschlossenes System entropy cannot decrease; it grows, or stays the same for reversible processes.
+- The entropy of ONE part can fall if it gives off heat and entropy to the surroundings (coffee or pan cools, water freezes): the surroundings' entropy rises at least as much, so the total does not fall.
+- Kühlschrank, Wärmepumpe, Klimaanlage move heat from cold to warm, but not by themselves: Arbeit from outside is supplied. So no breach. A box without drive that cools below room temperature is impossible.
+- (review D11) Wrack question without data (07-3): answer 53,1° (24000/18000).
+
+## 15-1 Motor, Wärmepumpe, Kühlschrank: Effizienz (16 scenes, day 11)
+- Wärmekraftmaschine: takes heat Q_h from the hot source, makes Arbeit W, gives the rest Q_k to the cold surroundings. Q_h = W + Q_k. Wirkungsgrad η = W/Q_h. 500 kJ in, 150 kJ work -> 0.3, Q_k = 350 kJ. 800 in, 520 given off -> W = 280, η = 0.35 (trap: 520/800 is the Abwärme part). η = 0.3 and W = 90 -> Q_h = 90/0.3 = 300, Q_k = 210.
+- Upper limit: η_C = 1 − T_k/T_h in Kelvin (°C + 273.15). Only the two temperatures count, not fuel, size, type or Drehzahl. 800/400 K: 0.5; 900/300: 0.667; 500/100 °C: 0.52; 227/27 °C: 0.4; 400/30 °C: 0.55; 600/40 °C: 0.641.
+- Rearranged: T_k = (1 − η_C)·T_h (0.75 at 800 K -> 200 K at most); T_h = T_k/(1 − η_C) (300 K, 0.6 -> 750 K at least).
+- 100 % is never possible, even without friction: part of the heat must go to the cold reservoir. In reality also Reibung, Wärmeverluste, endliche Wärmeübertragung. Good Dieselmotor: about 45 % at its best Betriebspunkt, under 30 % with Teillast (daily driving, city).
+- Wärmepumpe = works the other way round: with Arbeit it pumps heat from cold to warm. A Kältemittel (evaporates easily) goes round through 4 parts: 1 Verdampfer (takes heat from the surroundings, becomes gas) -> 2 Verdichter (presses the gas, pressure and temperature rise, needs the Strom) -> 3 Verflüssiger (gives heat to the Heizungswasser, becomes liquid) -> 4 Expansionsventil (lowers pressure, Kältemittel cools) -> again.
+- Leistungszahl ε = Q_w/W = Nutzwärme / electrical energy used. Balance Q_w = Q_k + W (Q_k = Umgebungswärme). 2 kWh Strom -> 8 kWh heat: ε = 4, 6 kWh from the surroundings. W = Q_w/ε (16/3.2 = 5 kWh), then Q_k = Q_w − W. Trap: 9 kWh from the ground + 3 kWh Strom -> Q_w = 12, ε = 4 (not 3).
+- Ideal: ε_C = T_w/(T_w − T_k) in Kelvin, the warm temperature on top. 0/50 °C: 323.15/50 = 6.46; 10/35: 12.33; 5/35: 10.3; 5/45: 7.95; 5/55: about 6.6.
+- Gütegrad = real Leistungszahl / Carnot-Leistungszahl, typically 0.45 to 0.55. 0.5·6.46 = 3.2. Compare pumps by it: 4/8 = 0.5, 2.75/5 = 0.55 -> the second is nearer to its ideal.
+- Strombedarf: P = Q̇/ε (Q̇ = Heizleistung in W). 8000 W/7.95 = 1006 W. Double ε -> half the Strom. ε_C 8, Gütegrad 0.5, 10 kW -> ε = 4 -> 2.5 kW. Ideal −5/45 °C, 15 kW: 2360 W; 0/55 °C, 11 kW: 1840 W.
+- Temperaturhub = T_w − T_k (heating minus source). Small Hub -> big Leistungszahl. So Fussbodenheizung (35 °C Vorlauf) is better than Radiatoren (55 °C). Cold winter day: Hub grows, more Strom per kWh; but cold air still contains usable heat.
+- Kühlschrank = Kältemaschine, same Kreisprozess. Useful is Q_k, the heat taken from the inside; Strom = effort; heat to the kitchen = by-product. ε_K = Q_k/W. Heat to the kitchen Q_w = Q_k + W, more than it takes out. 500 J with 100 J: ε_K = 5, 600 J to the kitchen. 900 out, 1200 given -> W = 300, ε_K = 3. 600 J with 200 J -> 800 J; 3. Open fridge door: kitchen gets warmer overall.
+- Ideal Kühlschrank: ε_K,C = T_k/(T_w − T_k), here the COLD temperature on top. 2/27 °C: 11.0; 2/17 °C (cellar): 18.3; −18/22 °C: 6.4.
+- Jahresarbeitszahl JAZ = Heizwärme of the year / Strom of the year; over 3 = energieeffizient. Average: Luft-Wasser 2.8, Sole-Wasser (Erdsonden) 3.5, Wasser-Wasser (Grundwasser) 3.8 best, because groundwater is mild in winter -> small Hub.
+- Strom of a year = heat / JAZ. 100 m² · 90 kWh/m² = 9000 kWh, JAZ 3 -> 3000 kWh. Saving = difference of the two Strom amounts: 8400 kWh with 2.8 or 3.5 -> 3000 − 2400 = 600; 15 000 kWh with 2.5 or 3.75 -> 2000.
+
+## 21-1 Postulate, Lichtgeschwindigkeit und Zeitdilatation (SRT) (13 scenes, day 12)
+- Spezielle Relativitätstheorie (SRT), Einstein 1905. Inertialsystem = Bezugssystem that does not accelerate.
+- Postulat 1 (Relativitätsprinzip): all Inertialsysteme are gleichberechtigt, the same laws of nature hold in each. No Äther, no absolute space.
+- Postulat 2: light in vacuum has the same speed c in every Inertialsystem, whatever the motion of the source or observer (ship 0.5c towards a lamp still measures exactly c). Do not just add speeds.
+- c = 299 792 458 m/s, for sums 3·10^8 m/s. 1 Meter = way of light in vacuum in 1/299 792 458 s. c = oberste Grenzgeschwindigkeit for signals and effects (9 Lichtminuten away: news after 9 min at the earliest). 2 ms -> 600 km; 5.4·10^11 m -> 1800 s = 30 min.
+- Relativität der Gleichzeitigkeit: follows directly from c being the same for all. Lamp in the middle of a cabin: on board light hits both walls at once; from outside the back wall comes towards the light -> hit first. No absolute time.
+- Lorentzfaktor γ = 1/√(1 − v²/c²). v=0: γ=1; long nearly 1, then steep; v -> c: unbounded. 0.5c: 1.15; 0.6c: 1.25; 0.8c: 5/3; 0.95c: 3.2; 0.99c: 7.09. Backwards: v/c = √(1 − 1/γ²): γ=1.5: 0.745; 2: 0.866; 3: 0.94; 6: 0.9860.
+- Lichtuhr: pulse between two mirrors at distance d. At rest T0 = d/c (1.5 m: 5·10^-9 s; 3 m: 10^-8 s). Seen from the Erde the way is schräg and longer, c the same -> tick takes longer: bewegte Uhren gehen langsamer.
+- Derivation (Pythagoras, longest side = light way cT'): (cT')² = (cT0)² + (vT')² -> T'²(1 − v²/c²) = T0² -> T' = T0/√(1 − v²/c²). d=3 m, ship 4 m -> light 5 m, v/c = 4/5, γ = 5/3.
+- Zeitdilatation: T' = γ·T0. T0 = Eigenzeit = time on the clock that moves along (is there at the event). Backwards T0 = T'·√(1 − v²/c²) = T'/γ. 0.6c, 12 s -> 15 s; 0.8c, 30 min -> 50 min; 0.8c, T'=10 ns -> 6 ns.
+- Travel: Lichtjahr = a distance (way of light in one year). t_Erde = distance in Lj / (v/c); t_Schiff = t_Erde/γ. 6 Lj, 0.6c: 10 and 8 years. 12 Lj, 0.8c: 15 and 9. 14 Lj, 0.5c: 28 and 24.25. Proxima Centauri 4.24 Lj, 0.5c: 8.48 and 7.34.
+- Evidence: Hafele and Keating 1971 (Atomuhren in Linienflugzeuge round the Erde, showed other times than those on the ground). Myonen from the Höhenstrahlung (made at about 10 km): without Zeitdilatation only about 600 m on average, yet they reach the ground. Particle living 2 µs (µ = 10^-6), γ=10, nearly c: 20 µs -> 6 km.
+- GPS: satellite clocks corrected for two effects, motion and (up there weaker) Gravitation. Everyday: v tiny against c, γ almost 1 (Apollo 1 : 1.0000000008).
+- The effect is gegenseitig (reziprok) for gleichförmige Bewegung: each sees the clock of the other go slower. γ=1.25, 10 s on A -> A measures 8 s on B's clock.
+- Zwillingsparadoxon: the traveller comes back younger, because she accelerates, turns round and changes her Inertialsystem. Weltlinie = way of a body through space and time (diagram x, ct); the unbeschleunigte Weltlinie has the largest Eigenzeit. 20 years old, 0.6c, 30 years on Erde -> 24 on board -> 44 and 50.
+
+## 21-2 Längenkontraktion und Myonen (SRT) (11 scenes, day 12)
+- Eigenlänge (Ruhelänge) L0 = length in the system where the body rests = the largest length one can measure. Moving relative to you -> you measure less.
+- Längenkontraktion (Lorentz-Kontraktion): L = L0/γ = L0·√(1 − v²/c²). Square the speed! 1/γ: 0.5c 0.866; 0.6c 0.8; 0.8c 0.6; 0.98c about 0.2. 30 cm ruler at 0.8c -> 18 cm; 60 m -> 36 m; 80 m at 0.5c -> 69.3 m.
+- Backwards: γ = L0/L (10 km seen as 250 m -> 40); v/c = √(1 − (L/L0)²): 10 m seen as 7 m -> 0.714; 5 m as 4 m -> 0.6; a tenth -> 0.995.
+- Only the length in Bewegungsrichtung gets shorter, across nothing changes. Tube 10 m long, 2 m wide, 0.6c -> 8 m, still 2 m. Plate 5x3 m, 1/γ=0.8 -> 4·3=12 m². Cube 1 m, 1/γ=0.5 -> 0.5 m³.
+- v -> c: L/L0 = 1/γ goes to 0. Heavy Atomkerne in accelerators are flat Scheiben (Schwerionenkollisionen), not smaller balls, because across stays the same.
+- Measuring something that flies past: catch both ends gleichzeitig in your own system, with synchronisierte Uhren. Back end first, front later -> too long (length plus the way flown in between).
+- Reason: Relativität der Gleichzeitigkeit; no force, no pressure. Classical physics: Gleichzeitigkeit absolute -> everybody measures L = L0.
+- Gegenseitig: the other system measures my ruler shortened by the same factor (both 80 cm). The own body always unshortened.
+- Myonen: made at about 10 km, nearly c, classically only about 600 m on average (10000/600 = 16.7 such ways) yet many arrive at the ground. Earth system: Zeitdilatation (muon clock slower, lives longer). Muon system: Längenkontraktion (atmosphere shorter: γ=20: 500 m, γ=25: 400 m). Both descriptions are gleichwertig.
+- Flight times: T0 on the own clock, T' = γT0 for the Erde. 0.6c: 12 µs -> 15 µs; Erde 10 -> own 8 µs. 0.8c: Erde 30 -> own 18 µs. The own clock always shows the shorter time.
+- Derivation: L0 = v·T' (Erde), L = v·T0 (muon), T' = γT0 -> L0 = γL -> L = L0/γ. Both agree only on v.
+- (21-2 proof 3/3, exam 19/19, day 12) γ comes only once: L = L0/γ (not γ²); γ > 1, so L = γ·L0 would be longer = wrong. T' belongs to the Erde, for the muon only T0 passes. The order L = v·T0 / L0 = v·T' does not matter. 90 m, 0.6c -> 72 m; 180 m, 0.99c -> 25.39 m; 1 m, 0.99c -> 0.14 m; γ=40: 10 km -> 250 m; 18 m seen as 17 m -> 0.3287c. Shortened to 60 %: 0.8c; to half: 0.866c.
+- (14-2 explain, day 12) Entropie = Zustandsgrösse, vividly a measure for Unordnung or the number of possible Teilchenanordnungen. Wärmepumpe = Maschine that brings Wärme from cold to warm with supplied Arbeit.
+- (21-1 trainer, day 12, complete) 0.2c: γ=1.021; 5 Lj at 0.9c: 5.556 and 2.422 years; γ=8: v/c=0.9922.
+- (10-4 guess game, day 12) (−1,5,5),(4,2,−4): −14 -> 109.1°. Triangle (4,0,4),(−1,1,0): cross product (−4,−4,4), half its Betrag = 3.5. (−3,0,4),(−1,−1,2): 26.1°.
+
+## 16-1 Feldstärke, Überlagerung und Gauss'sches Gesetz (14 scenes, from day 13)
+- Feldstärke E = F/q = force per Probeladung, unit N/C = V/m. µC = 10^-6 C, mN = 10^-3 N, nC = 10^-9 C. 3 mN on 1 µC -> 3000 N/C; 20 mN, 5 µC -> 4000. F = qE: bigger Probeladung -> bigger force, same E.
+- Feldlinien begin at positive, end at negative Ladungen. Field of + points radially away, of − radially towards it. Denser lines = stronger field.
+- Superposition: total field = vector sum of the single fields. Beträge add directly only in the same direction; opposite: subtract (5 right, 7 left -> −2); perpendicular: Pythagoras (5,12 -> 13; 8,15 -> 17). Components: (3|1)+(0|3)=(3|4) -> 5 squares.
+- Middle between two equal + charges: E = 0. Middle between + (left) and equal − (right): both to the right, they strengthen each other.
+- Point charge: E ~ Q/r². Feldfreier Punkt between two unequal + charges: Q/x² = 9Q/(d−x)², take the root: d−x = 3x. (Q, 9Q, 8 m -> 2 m; Q, 16Q, 10 m -> 2 m.) It lies nearer to the smaller charge, closeness makes up for the smaller charge.
+- Closed Hülle around charges: Fluss Φ = Q_innen/ε0, ε0 = 8.854·10^-12 (SI), unit N m²/C. Form, size, distance of the Hülle do not matter. Add enclosed charges with sign; outside charges count net nothing (lines go in and out again). +6 and −2 nC -> 452; +9, −3 inside, +5 outside -> 678.
+(16-1, scenes 7-14)
+- Gauss at a sphere: Fluss = E·area. E·4πr² = Q/ε0 -> E = Q/(4πε0 r²) = kQ/r², k = 1/(4πε0) = 8.99·10^9 N m²/C². Hüllfläche fits the symmetry (sphere for a point charge: E equal everywhere on it). ~1/r²: 5x distance -> 1/25. 1 nC: 0.3 m 99.9, 0.6 m 25.0 N/C; 4 nC, 0.2 m: 899.
+- Coulomb-Kraft F = qE = k q Q/r². 2 and 3 µC, 0.3 m: 0.6 N; 4 and 5 µC, 0.6 m: 0.50 N. Both charges and distance doubled: same force.
+- Long wire, λ charge per length (C/m): cylinder around it (radius r, length a), no flux through the Deckel: E·2πra = λa/ε0 -> E = λ/(2πε0 r) ~ 1/r (5x -> 1/5). 2·10^-8, 0.1 m: 3600; 5·10^-8, 0.3 m: 2996 N/C.
+- Very big plate, σ charge per area (C/m²): cylinder through the plate, flux only through two Deckel: 2EA = σA/ε0 -> E = σ/(2ε0), independent of distance (as long as near enough). 4·10^-7 -> 22600; 6·10^-8 -> 3388.
+- Slowest to fastest decrease: plate (constant), wire 1/r, point charge 1/r².
+- Plattenkondensator: homogeneous field inside (lines parallel, equally dense), E = U/d (mm -> m). 100 V, 2 mm: 50000 V/m; 300 V, 5 mm: 60000. Two plates add to E = σ/ε0 inside, outside they cancel (ideal 0). Q = σA = ε0EA; 50000 V/m, 0.01 m² -> 4.43·10^-9 C = 4430 pC. Double area with same U, d: Q double, E same.
+- Separated from the source: Q, σ, E stay whatever the distance, only U = E·d changes (200 V, 2 -> 5 mm: 500 V; half distance half U).
+- Kapazität C = Q/U in Farad (F) = charge per volt. Derivation: E = Q/(ε0A), U = Ed = Qd/(ε0A) -> C = ε0A/d; depends only on the Bauform, not on U. 0.01 m², 2 mm: 44.3 pF. 60 nC at 12 V: 5 nF. Double A, half d: 4 times C.
+- (16-1 exam 16/16, day 13) Q and 4Q, 3 m: E = 0 at 1 m. +5 and −5 nC inside: flux 0. 3r -> E/9 (point charge). Wire 2 cm 900 -> 6 cm 300. Plate: 1 cm and 3 cm the same. 6 nC at 5 cm: 21571 N/C. 6 and 2 kN/C perpendicular: 6.325. Guess game: 4 nC at 50 cm 144; 2 nC at 10 cm 1798; 1 nC at 50 cm 36 V/m.
+- (16-1 Remember) Gauss written as ∮E·dA = Q_innen/ε0; ε0 in C²/(N m²).
+- (21-2 trainer, day 13, complete) 240 m at 0.72c: 166.55 m; 19 m seen as 7 m: 0.9297c.
+- (07-3 guess game, day 13) 1600 kg 60 E + 1200 kg 40 N: 38.3 km/h; 1600/30, 1200/30: 21.4; 1400/60, 2000/30: 30.4.
+- (16-1 trainer, day 13, complete) Plate 1·10^-7 C/m²: 5647 N/C (the 12 cm do not matter). +2, −7 nC inside, 8 nC outside: flux −564.7.
+## 09-1 Arbeit an Feder und im Schwerefeld (14 scenes, day 13)
+- Hubarbeit W_H = mgh (constant force mg, work against the Schwerkraft), g = 9.81. 1 kg, 1 m: 9.81 J; 2 kg, 5 m: 98.1 J; 70 kg, 800 m: 549 kJ. Backwards h = W/(mg): 450 J, 15 kg -> 3.06 m. 60 kg, 500 m = 294 kJ = 14.7 % of a 2000 kJ breakfast.
+- Konservative Kraft: its work does not depend on the Weg, only on start and end point. Only then there is a potentielle Energie. Gewichtskraft is konservativ (stairs = rope; round trip back to the start: 0). Reibung is not: longer way costs more.
+- Potentielle Energie = energy because of the position in a Kraftfeld or of the form (stretched spring). ΔE_pot = W_H = mgh.
+- F-s-Diagramm (F up, s to the right): Arbeit = area under the graph, always, also if curved. Constant force: rectangle F·s. Rises 0 to 8 N over 0.5 m, then 0.5 m constant: 2 + 4 = 6 J.
+- Feder: F = D·s, D = Federkonstante (N/m). 24 N at 0.15 m: 160 N/m. End force times way is wrong (force was smaller before): triangle W_F = ½·F_E·s = ½·D·s² (= ∫F ds). 20 N, 0.4 m: 4 J. 800 N/m, 5 cm: 1 J. cm -> m!
+- k times the Dehnung -> k² times the work (2 J for 5 cm -> 32 J for 20 cm).
+- Backwards: s = √(2W/D) (4 J, 200 N/m: 0.2 m); D = 2W/s² (2 J, 0.1 m: 400 N/m). Same work, further stretched = smaller D.
+- Already stretched s1 -> s2: W = ½D(s2² − s1²); square first, then subtract. Stammfunktion of D·s is ½Ds². 200 N/m, 0.1 -> 0.3: 8 J; 150, 0.2 -> 0.4: 9 J. In the diagram rectangle + triangle. 0-10 cm, then 10-20 cm: 3 times.
+- Nullpunkt (Bezugspunkt) of E_pot is free (floor, start, infinity): value changes, ΔE_pot not. Only Differenzen count. Below the Nullpunkt negative: 4 kg, 5 m below: −196.2 J.
+- General E_pot(r) = −∫F·dr (Linienintegral from the Bezugspunkt); minus = you work against the Feldkraft and this is stored. Backwards F = −∇E_pot; ∇ (Gradient) = direction of the steepest rise. The force points to where E_pot decreases.
+- mgh only if h much smaller than the Erdradius. Far up the Schwerkraft = GMm/r². Nullpunkt at infinity: E_pot = −GMm/r, always negative, smallest at the surface, grows towards 0 going away. r = distance from the Erdmittelpunkt. −6.0 GJ at R -> −2.0 GJ at 3R.
+- From R to r: W = end minus start = GMm(1/R − 1/r). g = GM/R² -> GM = gR², at the surface E_pot = −mgR (at 2R: −½mgR).
+- r = nR: W = mgR(1 − 1/n), R = 6.37·10^6 m. 100 kg to 4R: 4.69·10^9 J (mgh would give 4 times that). To 3R: factor 2/3. Height h = 4R above ground: r = 5R, factor 0.8. 500 kg to 2.5R: 18.7 GJ.
+- (07-1 guess game, day 13) u2 = 2m1v1/(m1+m2): 9 kg 12 m/s on 5 kg: 15.4; 4 kg 8 on 2 kg: 10.7; 8 kg 2 on 3 kg: 2.9. Heavy on light: the light one at most twice as fast.
+- (09-1 exam 19/19, day 13) 16 kg, 12 m: 1883.5 J; 1000 kg to 2R: 3.12·10^10 J; F_E 10 N, 40 cm: 2 J; 400 N/m, 5 -> 15 cm: 4 J; 100 N/m, 5 -> 15 cm: 1 J; 50 N/m, 16 cm: 0.64 J. F-s graph of a spring = Ursprungsgerade. Curve game: D = 2E/s² (0.72 J, 6 cm: 400; 1.6 J, 8 cm: 500).
+
+## 09-2 Arbeit und potentielle Energie im elektrischen Feld (scenes 1-6 of 9, day 13)
+- Plattenkondensator: field between the plates homogen, force F = Q·E the same everywhere. Work W = Q·E·s. µC = 10^-6 C, nC = 10^-9 C, cm -> m first. 2 µC, 5000 V/m, 4 cm: 4·10^-4 J. 3 µC, 2000 V/m: 6 mN. Backwards E = W/(Qs).
+- Spannung in the homogeneous field: U = E·s, so W = Q·U. 3000 V/m, 2 cm: 60 V. 4 µC, 50 V: 2·10^-4 J. E = U/s: 300 V, 1.5 cm: 20 000 V/m. Same U, double distance: E halves.
+- 1 kWh = 1000 W · 3600 s = 3.6·10^6 J. Blitz 2 C, 36 million V: 7.2·10^7 J = 20 kWh.
+- Like the Schwerefeld: mgh <-> QEs (Q as m, E as g). Difference: sign. Positive charges are pulled in Feldrichtung, negative (Elektron) against it. Pushing against the Feldkraft raises E_pot.
+- Work depends only on start and end point (wegunabhängig); closed way: 0.
+- Elektronvolt = unit of ENERGY: 1 eV = 1.602·10^-19 J = what an electron (or proton: one Elementarladung too) gains through 1 V. E = eU. 500 V: 500 eV = 8.01·10^-17 J. Two Elementarladungen, 300 V: 600 eV. 3.204·10^-17 J = 200 eV -> 200 V. Energieerhaltung: the field energy decreases by the same amount.
+(09-2, scenes 7-9 and exam, day 14)
+- Punktladung: field radial. Coulomb-Gesetz F = qQ/(4πε0 r²), 1/(4πε0) = 8.99·10^9 N m²/C². Solved for q: q = 4πε0r²F/Q. 3 times the distance: 1/9 (0.9 N -> 0.1 N). Two times 2 µC at 0.30 m: 0.40 N. Force changes with r: never F·s, integrate F(r) (area under the F-r curve).
+- Stammfunktion of 1/r² is −1/r. Arbeit der Feldkraft from r1 to r2: W = Q1Q2/(4πε0εr)·(1/r1 − 1/r2); air εr ≈ 1 (εr = relative Permittivität). Two times 1 µC, 0.1 -> 0.3 m: 0.0599 J; 2 and 3 µC, 0.2 -> 0.5 m: 0.162 J.
+- Nullpunkt usually at infinity (field is zero there): E_pot = −Q∫(∞ to r) E(r) dr = work to bring the charge from far away. Two point charges: E_pot = Q1Q2/(4πε0 r), with r, NOT r². Half distance: E_pot double, force 4 times. 2 times 2 µC, 0.3 m: 0.12 J; 2 times 3 µC, 0.15 m: 0.54 J.
+- + and −: E_pot negative, you need work to separate them.
+- (exam 19/19) 4000 V/m, 5 cm: 200 V. 5 nC, 2·10^4 V/m, 3 cm: 3·10^-6 J. Electron 2000 V: 3.204·10^-16 J; 4600 V: 7.37·10^-16 J (e = 1.602·10^-19 C). 2 times 5 µC, 20 -> 50 cm: 0.674 J. 2 times 1 µC at 0.1 m: E_pot 0.0899 J. 13 µC, 230 V: 2.99·10^-3 J.
+- Guess game Blitz: kWh = Q·U/(3.6·10^6): 10 C, 500 Mio. V: 1389; 5 C, 100 Mio.: 139; 2 C, 500 Mio.: 278 kWh. A household needs 10 to 15 kWh per day.
+- (16-1 explain) Probeladung: small, so its own field is neglected. Feldlinie: its Tangente shows the direction of the field, the density the Betrag of E.
+- (10-1 step exercise) F1r1 = F2(l − r1) for l: divide by F2, then plus r1: l = F1r1/F2 + r1 (2 steps; expanding first needs 3).

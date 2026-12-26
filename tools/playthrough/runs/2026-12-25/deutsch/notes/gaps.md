@@ -9,3 +9,28 @@
 - D5: "deus ex machina" (open since D4) is taught in 24-2 sc.7 (b, order only). Closed.
 - D5, 06-1 sc.13: "Spielerfehlschluss" only as a wrong option, never explained so far. (a?) Small.
 - D6, 25-1 sc.4: "Biographismus" is asked before it is taught (feedback right after explains it). (b, order only) Small; solvable by exclusion.
+- D7, 17-1 sc.4: "Basissatz" only as a wrong option, not in my notes, never explained so far (a?). D8, 17-1 exam Q3/Q8: "Metrum" in wrong options, not taught in the blocks so far as noted (b? probably a poetry block). Both small, solved by exclusion.
+- D8, 29-1 sc.2: "Leitmotive" as a wrong option before it is taught in sc.7 (b, order only). Small, solved by exclusion.
+- D8, 29-1 sort 1: "Rückblende" on a card, term not explained (my notes only have "Rückblicke"). (a?) Very small, card clear from "Sinnabschnitte".
+- D8, 30-1 sc.5: "Enjambement" stands only in the right option; the scene describes it but does not name it, the feedback after does (b, order only). Not in my notes. Small, by exclusion.
+- D8, 30-1 sc.4: "Konnotation" is asked before it is named (scene only names Denotation; b, order only). "Anglizismus" as a wrong option and in "Remember", never explained (a?). Small.
+- D8, 30-1 sc.2: "Nominalstil" as a wrong option before it is taught in sc.3 (b, order only). Very small.
+- D8, 32-1 sc.2: "Auktoriale / Personale Erzählsituation" is asked right after the terms were only listed as names in sc.1 (Stanzel); what auktorial means comes in the feedback after (b, order only). Solved by exclusion (a voice that knows everything, not "ich"). Small.
+- D9, 32-1 sc.4: "Erzählendes Ich / erlebendes Ich" stand only in the options, explained in the feedback after (b, order only). Small, scene shows two versions of one person.
+- D9, 32-1 exam Q9: "Erlebte Rede" and "Innerer Monolog" in wrong options, not taught in this block nor in my notes (a or b? open). Small, the right option was clear.
+- D9, 32-1 exam Q11: "Neutral" as a wrong option for the narrative situation; never explained in 32-1, which knows only three (see issues). Medium-small: a careful learner could wonder, since the text does say "keine Wertungen".
+- D9, 17-1 explain exercise "Textanalyse": the block's answer says "mit Bewertung der Ergebnisse"; I have no note that Bewertung belongs to the analysis (my notes only have Analyse = beschreiben, Interpretation = deuten). Not in my notes, a or missed by me (open). Small, pressed "Partly there".
+- D9, 16-1: no gaps. Everything asked in story and exam was taught before.
+- D9/D10, 11-1: story and exam without gaps. Only the exercise (chain 3) needs outside knowledge: "Solarzellen brauchen Licht, keine Hitze" (c, Physik / general knowledge). Small, the other options drop out by logic.
+- D10, 13-1 exam Q2: "Code-Switching" as a wrong option, never explained in 13-1 nor in my notes (a or b? open). Harmless, "Verben" is clear.
+- D10, 13-1 summary "Remember": "Modewörter streichen", but no scene says what a Modewort is or gives an example. Not asked in the exam. Small (a or b? open).
+- D10, 23-2 sc.7: "Welche Strömung siehst du hier?" asks for Historismus before it is defined; only the goal line names it, no meaning. Guessable from "historische Stile"; defined in the feedback (b, seconds later). Small.
+- D10, 23-2 sc.9: right option "Positivismus und Milieutheorie": the word Milieutheorie is not explained before the question (already an option in the sc.2 practice). Its idea is known from 19-1; meaning only in feedback and "Remember" (b). Small.
+- D10, 23-2 exam Q13: wrong option names "Zola" as founder of Naturalism; Zola is not in the block nor in my notes (a or b? open). Harmless, Q11 "Turnplätze" likewise. Q1 uses the hard word "diskreditierte" without help. Small.
+- D10, 23-2 "Remember": Verfolgung von «Demagogen» appears only in the summary, never explained. Not asked. Small.
+- D11, 23-1 exam Q4/Q5: wrong options use Pietismus, Existenzialismus nach 1945 and Neue Sachlichkeit; none is in this block nor in my notes (a or b? open). Right answers clear without them. Small.
+- D11, 23-1 "Remember": Idealismus (Klassik) stands only in the summary, not in the 14 scenes; known only from 23-2 the day before. Small.
+- D11, 36-1 sc.8 question ("Zu welcher Gruppe gehörten die beiden?"): Artmann, Rühm and the Wiener Gruppe were never mentioned before; taught only in the feedback (b). Solvable only because the scene is "Ein Café in Wien". Small.
+- D11, 36-1 sc.9 question (author reads 1955, colleagues criticise at once): this custom of the Gruppe 47 is explained only in sc.13 (b). Solvable because the other options do not fit the BRD. Small.
+- D11, 36-1 sc.14 question ("Warum sind gerade diese beiden markiert?"): that Spitteler and Hesse count as Swiss is not said before, only in the feedback (b); I got it by excluding the other two. Small.
+- D12, 36-1 clue game: option "Jung-Wien" and clue name "Aichinger" were never taught in my notes (a or b? open). Exam options Walser, Jandl, Herder, Tzara, Neue Frankfurter Schule likewise. All harmless, right answers clear without them. Small.

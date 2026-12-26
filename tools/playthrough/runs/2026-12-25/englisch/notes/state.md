@@ -1,14 +1,14 @@
-(The last shift was cut off by the usage limit: the screen may be a few minutes further than these notes.)
 # State
-- Script prefix: `. /tmp/claude-0/s/814436315727/scratchpad/learners/englisch/e; g <action> / <action>` (g = p + shorter display; $P = raw p; $N = notes)
-- Choice: tap answer / tap Check / tap same number again = next. Gap: type 3 word / tap 4 / tap 4. Exams: tap answer / tap 8. Hand in = 2.
-- RULE (LEARNER.md last section): knowledge notes only from the screens, complete after each block; baseline.md counts too but never change it.
-- Day 8 (04.01.27) 10:54, NOT slept: 25 of 39 complete, 25 exams, 0 failed. 33 min left today: screen = exam B25 passed; next `u tap 2 / go`, finish the day, update its minutes in the diary, sleep. Card boxes: one card per call; join `/ go` only on the last card (then `u tap 2; u tap 2 / go`).
-- Quick way: `g pick N` (choice), `g answer 3 word` (gap); exam: `g tap answer / tap 8` (4 options), `/ tap 6` (true/false), question 1 one number lower. Explain round: `g type 2 "..." / tap 4`, rate, tap 3. Step end: `g tap 2; g tap 2 / go`. Tiles: placed tiles are numbered first, so the rest move.
-- `intro` = opens next block incl. introduction and examples. Sleep when "Done for today".
-- (tool) guess slider: its inner value is not the number shown (inner 200 = 1000 pages); set by proportion and look before confirming. Not a fault of the app.
-- More helpers in e: `r N [options]` = review round (choose, Sure, Next; default 4 options), `x N [8|6]` = exam answer + next (question 1 of an exam: one number lower). Block opening: tap 2 / tap 3 (introduction) / tap 2 (examples) / tap 4 / tap 2 go. On a normal scene button 2 is the introduction, so don't tap 2 blindly after a scene.
-- New helpers in e: `rl N [options]` = r with less text (also works on the last question of a round, then `g tap 2 / go`), `xl N [8|6]` = exam answer + next (question 1: `xl N 7`), `l ...` = only the last screen (marking several places), `open2` = open a new block with introduction + examples. Never join a tap after `/ go`: go already presses on (cost one slip on day 5).
-- Block exam: `$P questions`, then `$P exam ...`, `g tap 2` (hand in), `g tap 2`. After a single `g tap 2` the new screen is already shown; extra `look`/`go` only repeats it. Do not join a third `g tap 2` after a review round ("Done", "Go on"): it hits the next exercise. Tiles: tap order = all placed ones move to the front. Repair text: tap spot, then tap the better version.
-
-- BEST helpers: `u <actions>` = g without repeated identical screens (`u pick N`, `u answer 3 word`, `u tap 2 / go`); after an exercise: `u tap 2` (See result), `u tap 2` (Continue), then `u tap 2 / go`. Check the notes with grep BEFORE typing an answer.
+- Day 16 (12.01.27), 09:28, about 27 min done today, 1 h 45 left. Block 36 (Describe, discuss, argue) just complete (exam 12/12): 36 of 39 complete, 36 exams, 0 failed. Result page still open. Next: `englisch tap 2` ("Continue Mega Story"), then `englisch go`.
+- Notes complete up to block 36. Diary up to day 15: day 16 still to write at "Done for today": so far B36 exercise 3/3, exam 12/12, 10 return questions all right.
+- Headings of Block 30 ("scenes 1-4") and 32 ("scenes 1-6") in knowledge: the lines below cover the whole blocks.
+- If unsure, check with `englisch g WORD` before answering (`r 83,91`: no ranges).
+- Rounds of old questions: `go` sometimes stops on the menu page; then `tap 2`.
+- Explain round: `type 2 "text" / tap 4`, then compare and tap 3/4/5 honestly, `go`.
+- Text repair: tap weak spot, then the better version, new numbers each time (next weak spot is always 2). "One sentence is wrong": tap it, then the right version. Card boxes and timelines: one card per call, `tap N` places it and shows the next; after the last card `go`. Marking words: all taps and Check in one call work.
+- Clue cards: `tap 2` turns the next clue, `pick N` as soon as sure. Situations and chains: `pick N` is enough.
+- Tiles: a placed tile moves to the front of the numbers, tiles before its old place shift up by one, those after it stay. Look before Check.
+- Exam: numbers in `exam` are the screen numbers of the options (3-6; true/false 3/4). After the result: `tap 2`, go alone does not leave the page.
+- "Done for today": write diary, `tap 2`, `sleep`, `go`, `tap 2`.
+- (tool) guess slider: inner value is not the number shown; look before confirming.
+- Already noted often, not again: word-for-word repeats in "Do you still know?" / "Last questions", gap options given away by grammar or capitals, raw asterisks in gap tasks, "the first/last option" after shuffling, two right answers for "backchannel", too many old rounds in a day, silly wrong options.

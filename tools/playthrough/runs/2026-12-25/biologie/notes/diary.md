@@ -24,3 +24,8 @@ B27 exam 15/15, B28 Biotische Faktoren in der Biozönose 15/15; both passed. No 
 ## Day 7, second part (10:40-12:55), 3 h 39 min in total so far
 B29 Die fünf Reiche 12/12, B30 Das Pantoffeltierchen 14/14; both passed. No wrong answer in stories, reviews (B14-B19) or exercises. The pond story told as "you are the cell" is easy to picture. Easy to mix up: the two kinds of Vakuolen, Makro-/Mikronukleus, Endocytose/Exocytose, Blaualgen (bacteria!). Explain task (Nervus vagus, Parasympathikus): both Solid.
 Day 7 (03.01.27): 4 h 54 min studied, B28-B31 done (exams passed), a short repetition of enzymes (3 of 3), B32 Nesseltiere started (2 of 8 scenes). Lumen says 255 of 255 answers right. A long day, the last part was easy. The jellyfish are fun.
+Day 8 (04.01.27): 5 h studied, 251/251 right, 4 exams passed (B32 15/15, B33 15/15, B34 15/15, B35 14/14). B36 Reptilien/Vögel/Säugetiere: story 28/28, last questions 5/5, decision exercise 3/3; exam tomorrow.
+Repetitions 5/5 six times. Felt easy and mostly reading; the zoo tour and Lamarck/Darwin were nice stories. Nothing was really hard, a bit long.
+## Day 9 (05.01.27)
+5 h 01 min, 233 of 234 right. B36, B37, B38, B39 finished, four exams, all 15/15. B40 story (22/23 + 5/5) done, exam still open. Reviews B13, B11, text repair and explain tasks for B34, B35 (all Solid).
+Easy but repetitive; only the word "Alveolen" was unknown. Mol was new from chemistry. Long day, tired at the end by the same questions again.

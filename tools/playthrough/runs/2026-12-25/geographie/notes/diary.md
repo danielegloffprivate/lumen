@@ -17,3 +17,13 @@ Felt: good flow, day ends exactly on a finished block. New exercise kinds (who a
 **Day 8, second part** 11:21-13:40, 2 h 10 min studied (day so far 4 h 22 min). Blocks 32 Selbstversorgend oder marktorientiert (exam 14/14), 33 Anthropozän (15/15) complete; 2 rounds of returning questions (b19, b20) right. No wrong answer. 33 blocks, 33 exams passed, 0 failed. Leg 8 of 8 not played yet, no sleep yet. Felt: two farms easy after b31; Anthropozän long (14 scenes) with many dates, but the sediment core helps to order them.
 **Day 8, third part** 13:40-14:14, day complete: 4 h 55 min, 274 of 274 right. Block 34 Daten und eigene Schlussfolgerungen kritisch prüfen: scenes 1-10 of 11 played, Lumen stopped the day one scene before the end. Felt: storks and firefighters clear and funny, easy.
 **Day 9 (Di 5.1.27), first part** 09:00-10:44, 1 h 35 min. Blocks 34 Daten kritisch prüfen (exam 15/15), 35 Platten, Grenzen und ihre Folgen (12/12) complete; repetition b01 (3/3), recall round b22 and returning questions (b21-b25) right. No wrong answer. 35 of 82 blocks, 35 exams passed, 0 failed. Felt: plates are fun, builds well on b13; day not finished (leg 3 of 8).
+Day 9 (5.1.27): 5 h 3 min, 8 legs. End of 34, then 35, 36, 37 complete (last exam 37: 100 %), story of 38 done (29 of 29, exam not yet). Lumen says 246 of 246 right. Plates, volcanoes, quakes were new and interesting but a lot; the 38 story was easy because it mostly repeats 09/10; only the noon-height sum was new. Last leg was tiring, the many identical repeats felt long.
+## Day 10 (6.1.27)
+5 h 8 min. Blocks 38, 39, 40, 41 complete (4 exams, all 100 %), block 42 (Eis und Wind) started, scenes 1-4 of 9. 233 of 233 right.
+Felt long but easy; the late review chain (axis, block 38) went well because I can tell the steps freely. Hard: only the many new valley words (Trogschulter, Übertiefung, Detraktion, Regelation).
+The day stopped in the middle of a story, that was fine, it says where it goes on.
+## Day 11 (7.1.27)
+5 h 5 min. Story of block 42 finished at 09:42 (34 of 34), then only repetition until 14:28: 25 exercises and 24 rounds of 5 "Questions that come back". 171 of 171 right. NO exam and no new block today.
+Felt very long: after about one hour I only repeated things I already knew well. The exercises in different forms (labels, formulas, clues, charts) were still nice, the quiz rounds tiring. The exam of block 42 did not come although it was unlocked at 09:42.
+Hard: nothing really; slowest were map area sums and the explain tasks.
+(Correction to day 11: it was 28 rounds of "Questions that come back" + 1 round "What do you still know?", 145 quiz questions, and 25 exercises.)

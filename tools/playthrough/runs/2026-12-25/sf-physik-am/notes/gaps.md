@@ -45,3 +45,30 @@
 - D9 B37-1 scene 6 (small-medium): "Kovarianz s_xy" is used with a number, but never defined as Σx*y*/n; scene 7 hints at 1/n or 1/(n−1). A question "calculate the Kovarianz from data" would not be solvable. (a). Scene 11: "statistischer Test" only named. (b) maybe later.
 - D10 B13-1 scene 5 practice 2 (medium): 20 °C -> 40 °C "steigt um etwa 7 %" needs Kelvin = °C + 273; the conversion is only given in scene 11. (b) Got it only because "verdoppelt" looked like a trap.
 - D10 B13-1 scene 12 (small-medium): "1 mol", 8,314 and "R" used, feedback has U = f/2·N·k_B·T with f; f, n and R are explained only in scene 13. (b) What a mol is (how many particles) is never said: (a)/(c) Chemie.
+- D10 B14-1 scene 5 (small-medium): W = p·(V2−V1) is only stated, no reason (force times way) and nothing on why 1 kPa·1 L = 1 J. (a) so far. All tasks solvable with the rule.
+- D10 B14-1 scene 1 practice 2 (small): 25 W for two minutes -> 3000 J needs work = power · time, not said before in the block; from school (J, W) it works.
+- D10 B14-1 workshop before the exam, task 1 (small): "η = 1 − T1/T2" to be solved for T2; this formula never appeared in the story and nobody says what it is. Pure rearranging, so solvable. (b) maybe later.
+- D11 B14-2 scene 2 (small): "der gedachte Carnot-Prozess" is named as the example of reversible, but never explained what happens in it, only the formula η_C later. (a) in this block, maybe (b).
+- D11 B14-2 scene 4 (small-medium): η_C = 1 − T_kalt/T_heiss is only stated, no reason at all why just these temperatures. All tasks solvable with the rule. (a) so far.
+- D11 B14-2 scene 9 (small): "Entropiesenke" must be typed in practice 1 before Entropie is explained (scene 11). The app announces it. (b)
+- D11 B15-1 scene 8 and 14 (small-medium): ε_C = T_w/(T_w − T_k) and T_k/(T_w − T_k) are only stated ("Ideal gilt"), no reason and no link to η_C. Tasks solvable with the rule. (a) so far.
+- D11 B15-1 scene 10 (small): the symbol Q̇ (Q with a dot) appears without saying that the dot means "per time"; only "Heizleistung durch Leistungszahl" beside it. Solvable. (a) in this block.
+- D11 B15-1 scene 6 (small): "Beim Verflüssigen wird Wärme frei" is only said in the feedback, not why. Not needed for a question. (a) in this block.
+- D12 B21-1 scene 10, practice 2 (small-medium): "lebt in Ruhe 2 µs ... Wie weit kommt es für uns (in km)?" needs µ = 10^-6; the prefix is not explained before the question, only the solution shows 20·10^-6. Not in my notes from earlier blocks. I guessed it from hearsay, got it right. (a) in this block.
+- D12 B21-1 scene 4 (small): the Lorentzfaktor formula falls from the sky; it is derived only in scenes 6 and 7. Solvable with the example. (b)
+- D12 B21-1 scene 13 (small): "Die unbeschleunigte Weltlinie hat die grösste Eigenzeit" is only stated, no reason. Exam Q19 can be answered by the statement. (a) in this block.
+- D12 B21-1 scene 11 (small): that weaker Gravitation changes a clock is only stated (not in which direction, not why). (a) in this block, enough for the exam question.
+- D12 B21-2 scene 6 (small): "Genau aus dieser Relativität der Gleichzeitigkeit folgt die Längenkontraktion" is only stated, no picture or steps show how. Scene 11 then derives it from the Zeitdilatation instead, so two reasons stand side by side unlinked. Questions solvable by the statement. (a) in this block.
+- D12 B21-2 block exam Q6 and Q10 (very small): option "Lorentztransformation" was never explained in 21-1 or 21-2; only a wrong option, did not hurt. (a) so far.
+- D13 B16-1 scene 1 (small-medium): electric charge q in Coulomb (C), "positive/negative Ladung", like charges repel, is never introduced; the scene starts with "Probeladung q = 1 µC" straight away. µ and m prefixes are converted there. Solvable by the example. (a) so far in 16-1.
+- D13 B16-1 scene 5 (small): "Das Feld einer Punktladung Q ist proportional zu Q/r²" only stated, no reason and no constant. (reason maybe follows with Gauss, b)
+- D13 B16-1 scene 6 (medium): "Der Fluss durch sie ist Q/ε0": what the electric Fluss is (field times area) and what ε0 is is not said; only number 8,854·10^-12 "SI". I knew Φ = B·A cosφ from 10-4, but for magnets. Unit N m²/C also unexplained. (b?) Check scenes 7 on.
+- D13 B16-1 scene 11 (small): E = U/d is only stated, not derived from anything (why Spannung divided by distance; link V/m = N/C only stated in scene 1). Solvable. (b?) maybe a later block on Potential.
+- Correction to D13 B16-1 scenes 5 and 6: scene 7 (b) derives Q/r² with Gauss and says Fluss = E times area; ε0 itself stays an unexplained number.
+- D13 B16-1 "Remember" card (small): Gauss law written as closed-line integral ∮E·dA; the sign ∮ and dA as vector were never explained (10-3 only ∫). Story uses only E times area. (a) in this block.
+- D13 B16-1 block exam Q6, Q16 (very small): wrong option "Ringintegral ∮" is a word the story never explains (sign only on the Remember card). Did not hurt. (a) in this block.
+- D13 B09-1 scene 12 (medium): the Gravitationsgesetz GMm/r² is used as if known; G and M are not named, the law was never taught before; E_pot = -GMm/r is only stated. Solvable from the sign. (b?) maybe a later block on Gravitation.
+- D13 B09-1 scene 11 (medium): E_pot = -∫F·dr (integral with vectors) and F = -∇E_pot; ∇ only described as "Richtung des steilsten Anstiegs", no example with numbers, no derivative by position. The question needs only the sign. (a/b?)
+- D13 B09-2 scene 6 (small): "Elementarladung" and the letter e (E = eU) are used without saying that e = 1.602·10^-19 C; only the energy value is given. Practice "zwei Elementarladungen" is solvable from the proton sentence. (a) up to scene 6.
+- D14 B09-2 scene 8 and exam Q3 (small): εr stands in the work formula, only "Luft, εr ≈ 1" is said; what it is or does is not explained in the story, the name "Relative Permittivität" appeared first as a wrong option in the exam (Q4, Q9). Did not hurt. (a) in this block.
+- D14 B09-2: e = 1.602·10^-19 C as a charge is first given in exam Q15, not in the story (see D13). Very small.

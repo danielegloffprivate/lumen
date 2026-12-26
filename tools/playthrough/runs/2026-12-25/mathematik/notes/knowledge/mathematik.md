@@ -326,3 +326,133 @@
 - Periode p=2π/b: sin(4x): π/2; b=1/2: 4π; repeats after π: b=2. Bigger b = shorter wave.
 - Start of the wave where bx+c=0: x=−c/b (divide by b!). sin(x−π/3): π/3 to the right; sin(3x+π/2) starts at −π/6; sin(2x−π) is π/2 to the right of sin(2x).
 - cos x = sin(x+π/2) (shifted π/2 left, starts at the top); cos(3x)=sin(3x+π/2).
+
+## B57-1 Beziehungen beim gleichen Winkel
+- Trigonometrischer Pythagoras: sin²α+cos²α=1, for every angle. Where from: a=c·sin α, b=c·cos α into a²+b²=c², divide by c². sin²α means (sin α)²: first sine, then square. Without squares it is wrong (45°: √2/2+√2/2≈1,41).
+- Given sin²α=0,3: cos²α=0,7 (already a square, do not square again).
+- Check two values: the squares must add up to exactly 1. 0,6/0,8 and 0,28/0,96 fit; 0,6/0,7 do not.
+- From sin to cos: cos²=1−sin², make ONE fraction, then the root. sin=3/5 acute: cos=4/5. 5/13→12/13, 20/29→21/29, 8/17→15/17. Typical mistake: cos α=1−8/17 (root of each part alone) is wrong.
+- tan α=sin α/cos α (cos α≠0); equal Nenner cancels: (8/17)/(15/17)=8/15. sin=1/3: cos=√8/3, tan=1/√8. sin=1/4: tan=1/√15≈0,26.
+- Sign: root is ±, the quadrant decides. sin + in 1., 2.; cos + in 1., 4.; tan + in 1., 3. Stumpf (90°-180°) = 2. quadrant: cos and tan negative.
+  Examples: 2.: cos=−5/13→sin=12/13; sin=0,96→cos=−0,28; sin=3/5→tan=−3/4. 3.: cos=−8/17→sin=−15/17, tan=15/8. 4.: cos=7/25→sin=−24/25; cos=5/13→tan=−12/5. 300°: sin −, cos +.
+- Only tan known: divide sin²+cos²=1 by cos²: 1+tan²α=1/cos²α. So 1/cos²α−tan²α=1 always. tan=2 acute: 1/cos²=5, cos=1/√5. tan=3: cos²=1/10. tan=4: cos²=1/17. 1/cos²=26, acute: tan=5. As a triangle: tan=2 → legs 2 and 1, hypotenuse √5.
+- Simplify: (1) replace tan by sin/cos and cancel: sin α/tan α=cos α, tan α·cos α=sin α. (2) 1−sin²α=cos²α, 1−cos²α=sin²α: (1−sin²α)/cos α=cos α; (1−cos²α)/(sin α·cos α)=tan α. (3) third binomial formula: (1−sin α)(1+sin α)=1−sin²α=cos²α.
+
+## B57-2 Komplement-, Supplement- und Gegenwinkel
+- Komplementwinkel: add up to 90° (the two spitze Winkel in a right triangle, β=90°−α). Gegenkathete of α = Ankathete of β, so sin α=cos β. sin(90°−α)=cos α, cos(90°−α)=sin α, tan(90°−α)=1/tan α (fraction upside down: 4/7→7/4; 0,4→2,5). cos 25°=sin 65°; sin x=cos 74° → x=16°.
+- Values: sin 30°=1/2, 45°=√2/2, 60°=√3/2; cos by the partner angle: cos 30°=√3/2, cos 45°=√2/2, cos 60°=1/2. Point on the Einheitskreis: (cos α|sin α), 30° → (√3/2|1/2).
+- Supplementwinkel: add up to 180°. Mirror at the y-axis: y stays, x changes sign. sin(180°−α)=sin α, cos(180°−α)=−cos α, tan(180°−α)=−tan α. sin 150°=1/2, cos 120°=−1/2, cos 135°=−√2/2≈−0,71, cos 150°=−√3/2. Obtuse angle with the same sine as 35°: 145°.
+- Gegenwinkel −α (turned clockwise): mirror at the x-axis: x stays, y changes sign. cos(−α)=cos α, sin(−α)=−sin α, tan(−α)=−tan α. (0,8|0,6) → (0,8|−0,6). tan(−45°)=−1.
+- 360°−α: same place as −α, same rules: cos same, sin and tan with minus. sin 300°=−√3/2≈−0,87, cos 300°=1/2, sin 315°=−√2/2.
+- 180°+α: point exactly opposite, both coordinates change sign: sin(180°+α)=−sin α, cos(180°+α)=−cos α, tan(180°+α)=tan α. sin 225°=cos 225°=−√2/2, cos 240°=−1/2.
+- Second angle in [0°,360°): same sine (same height) → 180°−α (sin=1/2: 30°, 150°). Same cosine (same x) → 360°−α (cos=1/2: 60°, 300°; 80°, 280°). Same tangent → 180°+α (75°, 255°).
+- Exact value without calculator: (1) write the angle as 180°−, 180°+ or 360°− an acute angle, (2) put it in, (3) sign from the quadrant, (4) known value.
+- Long terms: bring each part back to α first, then add. sin(−α)+sin(180°−α)=0; cos(−α)−cos(180°−α)=2cos α; sin(90°−α)+cos(−α)=2cos α; sin(360°−α)−cos(90°−α)=−2sin α.
+- Only sin known: first cos by sin²+cos²=1. sin α=5/13, acute: cos α=12/13, so cos(180°−α)=−12/13.
+
+## B65-3 review (parallelogram)
+- Corners in order A,B,C,D: AD→=BC→, so D=A+BC→. A=B−AB→ (from the end back to the start). Distance of A and B = length of AB→: components (4|2) → √20.
+
+## B67-3 Das Skalarprodukt: Rechnen und Orthogonalität
+- Skalarprodukt: a→·b→ = a₁b₁+a₂b₂ (space: +a₃b₃): top times top, bottom times bottom, then ADD. Result is a number (Skalar), not a vector. (−3;4)·(5;2)=−7; (2;−3;4)·(5;1;−2)=−1. Order does not matter: a→·b→=b→·a→.
+- orthogonal = senkrecht: exactly when a→·b→=0. (2;8)·(4;−1)=0 → rechter Winkel. 2 or −1 is "nearly", but not senkrecht. Gegenvektor is parallel, not senkrecht.
+- Unknown component: write the Skalarprodukt with t, set it =0, solve. (5;t),(2;−10): 10−10t=0, t=1. (t;2),(t;−8): t²=16, t=4 or −4. If another number is required, put that on the right: (3;−1)·(x;2)=10 → x=4. Unknown in both: collect: (x;5)·(3;x)=8x.
+- Any senkrechter vector in the plane: swap the components and change one sign: (2;7) → (7;−2).
+- Vector times itself: a→·a→=|a→|² (length squared). Norm (Länge) |a→|=√(a→·a→). (3;−4): 25 → length 5; (2;−1;2) → 3. Backwards: a→·a→=81 → length 9; length 1,5 → a→·a→=2,25. Don't mix the two up.
+- Einheitsvektor = vector of length 1; test v→·v→=1. e₁=(1;0;0), e₂=(0;1;0), e₃=(0;0;1): two different ones give 0 (senkrecht), one with itself 1. (0,8;0;z), z>0: 0,64+z²=1, z=0,6 (not 1−0,8).
+- Angle φ: a→·b→=|a→||b→|cos φ, so cos φ = a→·b→/(|a→||b→|). Steps: (1) Skalarprodukt, (2) both lengths, (3) divide, (4) cos⁻¹ with calculator on DEG. (3;4),(5;−12): −33/(5·13)≈−0,508 → 120,5°. (1;2),(4;3): 26,6°. Same in space.
+- Sign: positive = spitzer Winkel, 0 = rechter, negative = stumpfer (more than 90°).
+- Right angle in a triangle at B: both vectors start at B: BA→·BC→=0 (Ziel minus Start). A(1|1),B(3|2),C(2|y): (−2;−1)·(−1;y−2)=4−y=0, y=4. Bracket around y−2!
+- Brackets: multiply out like numbers, each with each, then a→·a→=|a→|², b→·b→=|b→|² (don't forget to square), middle ones together. |a|=3,|b|=2,a·b=4: (a−2b)·(3a+b)=3·9−5·4−2·4=−1. (a+b)·(a+b)=|a|²+2a·b+|b|²: with 3, 4, 2 → 29. In a grid: four fields, factor times factor times a·a, a·b or b·b, then add up. (3a−b)·(3a−b), |a|=4,|b|=2,a·b=−1: 144+3+3+4=154.
+
+## B67-1 Basis und Koordinaten in Ebene und Raum
+- Basis = linear unabhängige Vektoren that erzeugen the whole space (erzeugen = every vector can be built from them). Plane: exactly 2, space: exactly 3; this number = Dimension, the same for all bases of a space. 3 vectors in the plane are always linear abhängig; 2 in space reach only a plane. 3 in space are not enough by themselves: (1,0,0),(0,1,0),(1,1,0): third = sum of the others → no Basis.
+- Plane test: two vectors are a Basis when neither is a Vielfaches of the other (not same or opposite direction). Right angle or equal length NOT needed. (2;1),(−2;−1) reach only a Gerade. (1;5),(3;t): factor 3, t=15 kollinear, otherwise Basis.
+- Koordinaten of v→ in a basis = the Vorfaktoren x, y in x·b₁+y·b₂=v→. Find them: one equation per row, solve the system, Probe. b₁=(2;1), b₂=(1;3), v=(5;5): x=2, y=1. b₁=(1;2), b₂=(3;1), v=(9;8): 3 and 2.
+- Same arrow, other basis → other Koordinaten. Longer basis vectors → smaller Koordinaten: (8;6) in (2;0),(0;3): 4 and 2.
+- Backwards (Koordinaten → vector): insert as Vorfaktoren and add, no system. (2,−1) in (2;1),(1;3): (3;−1). Negative = backwards. (0,−2) = twice backwards along b₂ (not the y-axis).
+- Space, basis (1,0,0),(1,1,0),(1,1,1): solve from the bottom up: (3,5,2): z=2, y+z=5 → y=3, x=3−3−2=−2.
+- Standardbasis: (1,0),(0,1), space (1,0,0),(0,1,0),(0,0,1): Koordinaten = Komponenten.
+- With a fixed basis the Koordinaten are eindeutig (because linear unabhängig), so you may compare: p·b₁+5b₂=3b₁+(p+q)b₂ → p=3, p+q=5, q=2.
+- Proof of independence: r·b₁+s·b₂=0→, show that ONLY r=s=0 works (Nulllösung). That r=s=0 is a solution is true for every pair and proves nothing. (2;1),(1;3): s=−2r, r−6r=−5r=0 → r=0, s=0.
+- Order counts: first Koordinate belongs to the first named vector. Basis b₂,b₁ with (2,5) = 5b₁+2b₂. (4,−1) becomes (−1,4) when swapped.
+
+## B67-2 Orthonormierte Basen und kartesische Koordinatensysteme
+- Orthogonal (senkrecht): Skalarprodukt = 0. Missing t: set the Skalarprodukt = 0 and solve: (3,t,2)·(4,−1,−5)=12−t−10=0 → t=2. (4;t)·(1;2)=0 → t=−2.
+- Second axis in the plane without calculating: swap the components, change ONE sign: (5;−3) → (3;5) or (−3;−5). Length stays the same.
+- Länge (Norm): |v→| = √(v→·v→); (1,2,0): √5. Abstand of P and Q: Ziel minus Start, then length: P(1|2|3), Q(4|8|5): (3,6,2) → √49 = 7.
+- Normieren = divide the vector by its own length; direction stays, length becomes 1 (Einheitsvektor). (8;−6): length 10 → (0,8;−0,6). (−9;12): length 15 → (−0,6;0,8).
+- ONB = Orthonormalbasis: Basisvektoren paarweise senkrecht (ortho) AND all of length 1 (normal). Check both: Skalarprodukt 0, each length 1. The Standardbasis is an ONB.
+- Orthogonalbasis: paarweise senkrecht, length doesn't matter. Every ONB is an Orthogonalbasis, not the other way round. (1;1),(−1;1): only Orthogonalbasis, divide by √2 → ONB. (3;4),(−4;3): divide by 5. (1;0),(0,6;0,8): both length 1 but Skalarprodukt 0,6 → neither.
+- Koordinaten in an ONB: v_i = v→·b_i, one Skalarprodukt per axis, no system. 45° bench b₁=(1/√2)(1;1), b₂=(1/√2)(−1;1), v=(1;2): v₁=3/√2, v₂=1/√2. b₁=(0,6;0,8), b₂=(−0,8;0,6), v=(5;10): v₁=3+8=11.
+- With roots: 15/√5 = 3√5, 10/√10 = √10 (because √5·√5=5). Example b₁=(1/√5)(2;1), b₂=(1/√5)(−1;2), v=(4;7): 3√5 and 2√5.
+- Why it works: multiply v→=v₁b₁+v₂b₂ with b₁: b₁·b₁=1 (length 1), b₂·b₁=0 (senkrecht), only v₁ is left. So for v=4b₁−7b₂: v·b₂=−7.
+- With ONB-Koordinaten lengths and Skalarprodukte are calculated as usual, however the ONB is turned: Koordinaten (5,12) → length 13; (3,−1)·(2,5)=1. v·w = v₁w₁+v₂w₂+v₃w₃ with the Koordinaten holds only in an ONB.
+- Not an ONB (schiefe Achsen, or length not 1): trick is wrong, solve the system. b₁=(1;2), b₂=(3;1), v=(7;4): r+3s=7, 2r+s=4 → r=7−3s, s=2, r=1. Axes (2;0),(0;5), v=(6;10): 3 and 2 (not v·b₁=12).
+- Space: same with three axes; if the third axis is (0,0,1) the z-Komponente stays.
+- Kartesisches System: has an ONB as basis, e₁,e₂,e₃: e_i·e_k=0 for i≠k, e_i·e_i=1; in space as Rechtssystem (Daumen, Zeige-, Mittelfinger of the right hand = e₁, e₂, e₃). e₁,e₂,−e₃ is an ONB but not a Rechtssystem.
+- An ONB always exists (Vektorraum with Skalarprodukt and finite dimension): Gram-Schmidt makes from any basis, step by step, senkrechte Einheitsvektoren (only the name was taught, not the calculation).
+
+## B68-1 Mittelpunkt einer Strecke und Schwerpunkt eines Dreiecks
+- Mittelpunkt: ADD the two values, divide by 2, each coordinate alone (space: z too). M((x_A+x_B)/2 | (y_A+y_B)/2), m→ = ½(a→+b→). B(7|1),C(5|5): (6|3); (1|0|−4),(3|6|2): (2|3|−1). Typical mistake: subtracting instead of adding.
+- Seitenhalbierende: connects the middle of a side with the opposite corner (not necessarily senkrecht to the side). From C it goes to the middle of AB.
+- Schwerpunkt S = Schnittpunkt of the Seitenhalbierenden (two are enough, the third is a check); a cardboard triangle balances there.
+- S: sum of the three x divided by 3, same for y (and z); zeros count too. s→ = ⅓(a→+b→+c→). A(0|0),B(7|1),C(5|5): S(4|2). P(4|2|−5),(3|−1|2),(2|2|0): S(3|1|−1). S in the Ursprung ⇔ a→+b→+c→ = Nullvektor.
+- S divides every Seitenhalbierende 2:1 from the corner: corner–S = ⅔ of the length, S–Seitenmitte = ⅓. Length 9: 6 cm from the corner. S 4 cm from the Seitenmitte: whole 12. Corner A(0|0), Seitenmitte (9|3): S = ⅔·(9|3) = (6|2); in general A + ⅔ of the way: A(1|2), M(7|−1): x = 1+⅔·6 = 5.
+- Backwards: b→ = 2m→ − a→; M(5|2), A(3|6): B(7|−2). c→ = 3s→ − a→ − b→; S(3|2), A(1|1), B(6|0): C(2|5). Do the Probe.
+- Teilverhältnis λ: T on the line AB with AT→ = λ·TB→ (first piece : second piece, not : whole). 6 cm and 4 cm: λ=1,5. x_T = (x₁+λx₂)/(1+λ), same for y; A(1|3),B(7|6), λ=2: T(5|5). A(2|1),B(10|5), λ=3: x=8.
+- λ=1 Mittelpunkt; λ>0 T between A and B; λ<0 T outside; λ=0 T in A; λ=½: T nearer to A.
+- Proof why :3: s→ = a→+⅔AM→, m→ = ½(b→+c→), AM→ = m→−a→ (Spitze minus Fuss). Insert: s→ = a→+⅔(½(b→+c→)−a→) = a→+⅓(b→+c→)−⅔a→ = ⅓(a→+b→+c→). Multiply the a→ in the bracket by ⅔ too. All corners have the same factor ⅓, so it is the same S for all three Seitenhalbierende.
+
+## B67-3 review (explain, day 13)
+- a→ ⊥ b→: "a senkrecht b". ⇔ (genau dann, wenn): the two statements are always both true or both false; a→⊥b→ ⇔ a→·b→=0.
+
+## B68-2 Norm (Betrag) eines Vektors
+- Betrag = Norm = Länge of the vector, |v→|. 2D: √(v₁²+v₂²); 3D: √(v₁²+v₂²+v₃²) (from Pythagoras: components = Katheten, vector = Hypotenuse; in space Pythagoras twice: diagonal of a face, then Raumdiagonale). (3;4)→5, (5;12)→13, (−7;24)→25, (8;15)→17, (−2;3;−6)→7, (−4;8;1)→9. Never just add the components (that is the detour round the corner).
+- Partial root: √20=√(4·5)=2√5, √52=√(4·13)=2√13. Backwards: which whole-number vector has length √29? Two square numbers with sum 29: 4+25 → (2;5).
+- Minus disappears when squared: (−5)²=+25, so √(25+4), not √(−25+4). Betrag never negative; |−v→|=|v→|. Only the Nullvektor has Betrag 0 (a sum of squares is 0 only if every component is 0).
+- Abstand of A and B: AB→ = Ziel minus Start, then the Betrag. A(1|2),B(9|17): (8;15) → 17. C(2|−1|3),D(4|2|−3): (2;3;−6) → 7; careful: 2−(−1)=3.
+- Two flights one after the other: first add the vectors, then the Betrag: (5;−2)+(1;10)=(6;8) → 10. Not add the lengths.
+- |k·v→| = |k|·|v→|. |v→|=6: |−2,5·v→|=15. −3 times: three times as long, opposite direction. |v→|=5, |k·v→|=20 → k=4 or k=−4.
+- Dreiecksungleichung: |a→+b→| ≤ |a→|+|b→| (direct way never longer than the detour). Equal only if both point in the same direction; the exact length depends on the angle. Lengths 6 and 2: at most 8, so 9 impossible.
+- Einheitsvektor of v→: e→_v = v→/|v→|, length 1, signs stay. (3;4)→(0,6;0,8); (5;12)→(5/13;12/13); (1;−2;2): Betrag 3 → ⅓(1;−2;2). Probe: ⅓·3=1.
+- Same direction but length 10: first normieren, then times 10: (3;4)→(0,6;0,8)→(6;8).
+- Unknown component: set the formula equal to the length and square both sides: (2;6;h), length 7: 4+36+h²=49, h²=9, h=3 or −3; "gestiegen" → h=3. (t;6), length 10: t=8 (t>0). (t;−4;4), length 9: t=±7. (t;2t), length √45: 5t²=45, t=3; careful (2t)²=4t².
+
+## B67-1 review (explain, day 13)
+- Erzeugendensystem: vectors from which every vector of the space can be combined. Basis = such vectors that are also linear unabhängig.
+
+## B98-1 Lagemasse: Mittelwert, Median, Modus
+- Mittelwert (x̄) = Summe aller Werte geteilt durch die Anzahl n. 5, 10, 8, 5, 2 → 30:5=6. Repeated values: 3 times 4 and 2 times 9 → (12+18):5=6; NOT the average of 4 and 9 (6,5), because the groups differ in size.
+- Backwards: Mittelwert · Anzahl = Summe. Mean 10 of three numbers, two are 7 and 12 → 30−19=11. Grades 4,5; 5; 4, wanted mean 4,75 → 19−13,5=5,5. New value added: five values with mean 8, then 14 → (40+14):6=9.
+- Median: sort FIRST. n odd: the middle value (15 values → 8th place, 7 on each side). n even: average of the two middle values: 2, 5, 5, 6, 8, 50 → (5+6):2=5,5. Unknown: 3, 5, x, 11 with median 7 → (5+x):2=7 → x=9.
+- Modus: the most frequent value, only read off, not calculated. There can be several: 4, 4, 5, 7, 7 → 4 and 7. The Modus is the value, not its Häufigkeit.
+- Ausreisser = a value far away from the others. It pulls the Mittelwert (every value is fully in the sum), the Median hardly changes (unempfindlich). 5, 5, 6, 8, 50: mean 14,80, median 6 → the median describes the typical value better. 4, 6, 7, 8, 10 with 10 → 40: mean goes up by 30:5=6, median stays 7.
+- A few very large values: Mittelwert > Median (wages, few earn very much → take the median). A few very small values: Median > Mittelwert (1, 8, 9, 10, 12: median 9, mean 8).
+- Which one fits: Modus for everything that can be counted, also categories without order (Lieblingstier: only Modus). Median needs data that can be ordered (nie/selten/oft, S/M/L/XL, gut/mittel/schlecht). Mittelwert needs real numbers. Numbering categories (Hund=1, Katze=2) and averaging has no meaning.
+- Median of ordered categories: 4 Anfänger, 2 Mittlere, 5 Profis = 11 people → 6th place → Mittlere (Modus = Profis).
+
+## B55-2 review (guess exercise, day 13)
+- Tower: height = distance · tan(angle): 20·tan64° ≈ 41 m (at 45° height = distance). Sun: tan α = height : shadow, 1,7:5,6 → 16,9°. 14 % Steigung: tan α = 0,14 → 8°; 20 % is only a bit over 11°.
+
+## B98-2 Streumasse: Varianz und Standardabweichung
+- Streuung = how strongly the values differ from the Mittelwert x̄. ALWAYS calculate x̄ first. Abweichung = Wert − Mittelwert (x_i − x̄): below the mean it is negative (4,2 with mean 7 → −2,8).
+- The sum of all Abweichungen is always 0 (plus and minus cancel), so it says nothing about the Streuung → that is why we square. Missing one: −3; 1,5; −0,5; x → x = 2.
+- Quadratsumme (Summe der Abweichungsquadrate): 3, 5, 10: mean 6, deviations −3, −1, 4 → 9+1+16=26. 10, 9, 13, 15, 16: mean 12,6 → 37,2.
+- Σ (sum sign): Σx_i = all values added; (1/n)Σx_i = x̄.
+- Varianz with n: s̃² = (1/n)·Σ(x_i−x̄)² = mean squared deviation. 37,2:5=7,44. It is "verzerrt" (on average too small as an estimate).
+- Korrigierte Varianz: s² = (1/(n−1))·Σ(x_i−x̄)². 37,2:4=9,3. Larger than s̃². It estimates the Varianz of the Grundgesamtheit without systematic error: on average right = erwartungstreu.
+- Changing between them: go back to the Quadratsumme. s̃²=4, n=5 → 4·5=20, 20:4 → s²=5. s²=9, n=5 → 9·4=36, 36:5 → s̃²=7,2.
+- True mean μ of the Grundgesamtheit known (machine fills exactly μ=500 g, 8 packets): divide by n (8), because μ is not estimated from the data.
+- Varianz is never negative (−4,5 → calculation mistake, also with negative data). All values equal → Varianz 0.
+- Standardabweichung = root of the Varianz: s=√s² (√9,3≈3,05), s̃=√s̃² (√7,44≈2,73). Unit: Varianz in squared unit (cm², €²), Standardabweichung in the unit of the data (cm, €), easier to interpret. Quadratsumme 50, n=9 → 50:8=6,25 → s=2,5 cm. Backwards: s=1,5 m → 2,25 m².
+- Steps for s: 1. x̄, 2. deviations, 3. square and add, 4. divide by n−1, 5. root (do not forget!). 10, 10, 10, 6: x̄=9; 1, 1, 1, −3; 12; 12:3=4; s=2. 17, 13, 17, 10, 13: x̄=14, 36, 36:4=9, s=3.
+- Compare: larger Varianz = values differ more, also with the same mean (7,7,7 → 0; 4,7,10 → s̃²=6). How big the values are does not matter: 48, 50, 52 (Quadratsumme 8) spreads less than 1, 3, 8 (26).
+- Verschiebungssatz (exact, for s̃² with n): s̃² = (1/n)·Σx_i² − x̄² = Mittel der Quadrate minus Quadrat des Mittelwerts. 1, 3, 5, 7: 84:4=21, 21−4²=5. n=10, Σx²=290, x̄=5 → 29−25=4. n=5, sum 40, Σx²=360 → 72−64=8. On a computer with large values and small spread it can be inexact: two almost equal numbers are subtracted, rounding loses digits.
+- Proof: (x_i−x̄)² = x_i²−2x̄x_i+x̄² (binomial formula); split the sum and take out 2x̄ (same in every summand); (1/n)Σx_i = x̄; so −2x̄·x̄+x̄² = −x̄². Left: (1/n)Σx_i²−x̄². Part −2x̄·(1/n)Σx_i with x̄=3 is −18. Wrong: (x_i²−x̄²)², or +x̄² at the end.
+- Ausreisser: strong influence, because its big deviation is also squared (10 times the deviation counts 100 times). 10, 10, 10, 10, 60: mean 20, 400+1600=2000, the 60 gives 80 % of the Quadratsumme.
+
+## B97-1, B98-1, B04-2 review (day 14)
+- Kreisdiagramm: 1 % = 3,6°. 403 of 1300 = 31 % → 111,6°; 472 of 800 = 59 % → 212,4°.
+- Median (model answer): mittlerer Wert der sortierten Daten; half of the values lie below and half above. Modus = Modalwert, Median = Zentralwert.
+- Function from zeros: y=a(x−x₁)(x−x₂)…, then put the last point in to get a. Zeros −3, −1, 0 through (−4|6): −12a=6 → a=−0,5. A minus before a mirrors the graph at the x-axis.

@@ -14,3 +14,13 @@
 - **D8, end** (13:46-14:09): 14-1 scenes 1-6 of 7, all right; day complete (4 h 43, 224 of 224 right). Shift 9:00-14:09.
 - **D9, first part** (05.01.27, 09:00-11:17): 127 min. 14-1 finished (story 24/24, exercise decide 3/3, exam 14/14), 17-1 complete (story 43/43, exercise swap 3/3, exam 15/15), sort 07-2 3/3, four review rounds 20/20. No wrong answers. Hydration and the energy balance are clear with the arrow diagram; easy, many questions repeated word for word.
 - D9 (05.01.27), second part 11:18–12:37: 14-2 done, exam 15/15, 12 reviews all right, 2 explanations, 3 clue tasks. Felt easy and lively (the walk as a water molecule); nothing hard except the name Cytosin.
+## D9, 05.01.27
+4 h 30 min, 31 of 76 blocks. Rest of 14-1, then 17-1, 14-2, 18-1; exams 14-2 15/15, 18-1 14/14, none failed. "215 of 215 answers right" today.
+Felt easy and repetitive (same words asked 3-4 times); nothing really hard. Ended with explaining Pseudostruktur and EPA-Modell to Pim, went well.
+## Day 10 (06.01.27)
+4 h 44 min. Story and exam of 18-2 (14/14), 19-1 (16/16, trainer done) and 21-1 (16/16, trainer still open), plus build, sort, chart, order cards, explain 18-1, label 21-1. App says 198 of 198 right.
+A long day. Mole and energy balance are a lot of arithmetic, but the worked examples make it doable; counting the bonds needs the most care. The same numbers coming back again and again got boring.
+D11 (07.01.27): more than 4 h 25 min, day ended 14:01 with "Everything for today is done". Blocks 21-1 (trainer), 22-2, 25-1, 22-1, all exams passed, 25-1 and 22-1 with 15/15. Several review rounds of 5, all remembered in the last four; also explain round 19-1 (Mol), build round 09-1, chart 08-3, clues 08-1.
+Felt easy, much repetition between two scenes. The catalyst story with the car and the enzymes was nice. Hard: what "Gleichgewicht", "oxidiert" and "reduziert" really mean was not explained.
+(D11 exact: 283 minutes by status.)
+D12 (08.01.27): 4 h 58 min. Blocks 25-2, 29-2, 29-1 complete, 3 exams passed, plus trainers (explain 22-2, 22-1; swap 15-2; mark 25-2; chain 15-3; order 29-2; balance 29-1) and 2 scenes of 03-1 (Gitter). 231 of 231 answers right. Felt easy, partly too easy because the exam repeats the story. Nothing really hard; the many review rounds with the same few topics were tiring.

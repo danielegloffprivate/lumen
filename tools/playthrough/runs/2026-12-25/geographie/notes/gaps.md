@@ -41,3 +41,15 @@
 - D9 b35 exercise 1: "konvergente Grenze" in the text, word only in the Remember list. (b) small.
 - D9 b36 sc3: options "Schildvulkan", "Schichtvulkan", "Caldera", "pyroklastische Ströme" before any is introduced (Schildvulkan only in the feedback, the others sc4, sc6, sc7). (b) small, solvable by "ruhig/effusiv".
 - D9 b36: "Schlot" used from sc3 on and only labelled in the sc4 drawing, not explained. (a) very small. "eisenreich" only in the Remember list. (a) very small.
+- D9 b37 sc1: option "Love-Welle" in the first question, explained only in sc7. (b) very small.
+- D9 b37 Remember list: "Scherfestigkeit" only there, not explained; "Momenten-Magnitude" named in sc4 without saying what differs from Richter. (a) very small.
+- D9 b37 sc4 explains "logarithmisch" in one sentence; that would have helped for the option in b34 exam Q4. (b) very small.
+- D10 b38 exam Q7, Q13: "Perihel / Aphel" as gap option; the words are not in the b38 story, only in b09. (taught earlier) no harm, solvable by form.
+- D10 b39 sc11: "nach Troll und Paffen" without saying who they are (a climate classification?). (a) very small, not asked.
+- D10 b39 sc12 / exam Q1: "Aborigines in Arnhemland: sechs Jahreszeiten" is only in the feedback of sc12, where Arnhemland lies is not said. (a) very small, solvable through "Samen: acht".
+- D10 b40: no question of the story or exam needed anything not taught before. Only "Winterdepression" (sc5) is used without a definition. (a) very small, not asked.
+- D10 b41: wrong options use words never explained in the block: Korrasion (sc1, exam Q8), Deflation/Steinpflaster (sc10), Denudation (sc11), Trogtal (sc5), Trogschulter (sc12). Not in this block; taught later or not is still open. Very small, the right option was findable each time.
+- D10 b41 sc5: "Wie heisst dieses Tal?" asks for "Kerbtal" before the text names it (only listed in the goal on the start page). Guessable from Kerbe = V. (b) very small.
+- D10/11 b42: "Kare" is listed as a feature of the Trogtal only in "Remember", never explained or shown in a scene. (a) small, look if the exam asks it.
+- D10 b42: "Lauterbrunnental" only by name, no word where the Aareschlucht is; "fluvial" used in feedback without a definition in this block (taught in b08). (taught earlier) very small.
+- D12 b42 exam (15 of 15): nothing asked that was not taught. "Kare" was not asked. "Moränen" (wrong option Q5) and "Hohlkehle" appear without explanation in this block; Moränen never explained so far (a) very small.

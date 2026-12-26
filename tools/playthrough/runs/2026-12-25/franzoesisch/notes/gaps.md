@@ -19,3 +19,19 @@
 - D7 16-1 scenes 1, 5, 6 (small, b): Villers-Cotterêts, loi de 2004, 1905 are asked in the scene before being told in a scene (found by elimination / title of the option); lois Ferry were known from 16-3.
 - D7 16-1 exam Q9 (small, a): Marivaux, Genet in options never introduced; not needed for the answer.
 - D8 16-2 exam Q12 (small): "le chercheur Carlos Alvarado-Larroucau" is not in my notes of scenes 1-13; perhaps in scene 14, whose notes I don't have. Found by elimination.
+- D9 17-2 scene 6 (small, b): asks for "meringue" before it is said (only explained in the feedback). Guessed from everyday Swiss life and by elimination.
+- D9 17-2 scenes 8, 9 (small, b): wrong options use "ligne Brünig-Napf-Reuss" (told in scene 10) and "le vote sur l'EEE 1992" (told in scene 11). Not needed for the answer.
+- D10 24-1 scene 3 (small, a): "L'antagoniste s'oppose à lui, comme Javert": Javert is never introduced (no book, no author named in the scene). Not needed for the answer.
+- D10 17-1 explain 2 (small): asks to explain "interculturalisme"; my notes of the story only have "approche interculturelle", without the noun and without "échanges réciproques", which is the core of the block's definition. Perhaps missing in my notes. Rated myself Partly.
+- D12 06-2 scene 9 (small, a): the verse "La Parque t'a tuée, et cendre tu reposes" - "la Parque" is not explained and no poet is named; wrong option "La métaphore filée" is never introduced. Not needed for the answer.
+- D11 06-2 scene 7 (small, b): the word "oxymore" is not in the scene text; it appears first as the right option and is defined only in the feedback. Found by elimination. Same in scene 3 ("personnification") and scene 9 ("euphémisme" as option; the word had appeared in earlier options / feedback without a scene).
+- D11 11-4 sort (small): "Ce film me plaît" COD or COI: plaire à is not in my list of verbs from the block. Right with help of German (gefällt mir).
+- D13 14-1 scene 7 (small, a): the feedback says "Paraphrase et moyens paralinguistiques sont des stratégies de réalisation"; "paralinguistique" is not explained (the scene says only "mimer").
+- D13 14-1 exam Q10 (small, a): the wrong option "Transfert" is never introduced in the block. Not needed for the answer.
+- D13-14 06-3 (small, a): the word "commentaire" itself is not defined in the scenes; what one has to do in this text type must be guessed from the rules on plan and introduction.
+- D14 06-3 scene 3-5 (medium, a): the whole example rests on the beginning of L'Étranger, but the extract is not shown; only "aujourd'hui ou hier", "phrases très courtes", "je ne sais pas" are mentioned. I could not check the notes on the text myself. No question failed because of it.
+- D14 06-3 scene 5 (small, a): "absurdité et singularité du héros": "singularité" is not explained, and it was not in the problématique of scene 3.
+- D14 06-3 scene 6 (small, a): "tu présentes le texte" comes without saying what belongs there (author, title, date?).
+- D14 06-1 scene 5 (small, a): "Tu te rappelles la règle sur la longueur": this block had not given a rule on the length of a quotation before. I only had "citation courte et exacte" from 04-1. The answer was still easy to guess.
+- D14 06-1 Remember page (small, a): "syntaxe, sons et rythme, énonciation, modes verbaux" are listed as possible procédés, but the scenes show no example for syntaxe, sons, modes or énonciation, nor how to give their effect.
+- D14 06-1 scene 6 (small, a): registres "tragique" and "comique" are only named; only "polémique" gets an explanation.

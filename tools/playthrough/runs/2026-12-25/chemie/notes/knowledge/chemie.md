@@ -304,3 +304,124 @@
 - Wärmer: Atomrümpfe schwingen stärker, streuen Elektronen, Leitfähigkeit sinkt. Kälter: Strom bei gleicher Spannung grösser. Kriterium echter metallischer Leiter: Leitfähigkeit sinkt mit steigender Temperatur (z. B. 100 -> 60). Steigt sie: kein echtes Metall. Glanz beweist nichts, auch manche Salze glänzen.
 - Wärmeleitung: freie Elektronen nehmen am heissen Ende Energie auf, geben sie durch Stösse weiter.
 - Grenze: Modell einfach, nur qualitativ (keine genauen Zahlen). Genauer: Bändermodell (erlaubte Energiebereiche der Elektronen = Bänder; beruht auf Orbitaltheorie).
+## 18-2 Duktilität: Warum Metalle sich verformen lassen (D10)
+- Duktil = (plastisch) verformbar durch Hämmern, Schmieden, Walzen, Biegen, Draht ziehen, ohne zu brechen. Eigenschaft: Duktilität. Gegenteil spröde = zerspringt beim Schlag (Kochsalz, Keramik).
+- Metall: beim Schlag gleiten ganze Schichten von Atomrümpfen aneinander vorbei. Das Elektronengas bleibt dazwischen und hält sie zusammen: keine Abstossung, keine Bindung bricht. Geändert ist danach nur die Lage der Schichten, nicht Ladung der Rümpfe oder Zahl der Elektronen. Möglich, weil die Metallbindung ungerichtet ist (Elektronen delokalisiert). Ohne freie Elektronen würden sich die Atomrümpfe abstossen, das Gitter zerfiele.
+- Ionengitter (Kochsalz, Keramik): + (Kationen) und − (Anionen) wechseln sich ab, Nachbarn ziehen sich an, darum hält es. Rutscht eine Schicht um einen Platz, liegen gleich geladene Ionen nebeneinander, stossen sich ab, der Kristall bricht. Keramik fehlt das Elektronengas, Ladungen und Ordnung hat sie.
+- Beide Gitter: elektrostatische Anziehung, positive Teilchen, regelmässige Anordnung. Nur Metall: freie Elektronen, Schichten gleiten. Nur Ionengitter: Anionen.
+- Freie Elektronen erklären Leitfähigkeit UND Duktilität. Werkstoff: verformbar und leitend = Metall; starr und isolierend = Keramik (Isolator, Zündkerze, Tasse).
+- Gitter: kubisch flächenzentriert = kubisch dichteste Packung (ein Atom in der Mitte jeder Würfelfläche): Cu, Ag, Au, Al, besonders duktil (dünne Folie: Aluminium). Kubisch raumzentriert (ein Atom in der Mitte des Würfels): W, Cr, Fe bei Raumtemperatur; Wolfram und Chrom hart und spröde, Eisen schwerer zu hämmern als Gold.
+- 06-1 (build D10): Höchstzahl Elektronen auf Schale n: e_max = 2·n² (2, 8, 18, 32). Kette Fluor: Z = 9 -> 9 Protonen -> 9 Elektronen -> 2/7 -> 7 Valenzelektronen. Aus dem Platz: Periode 3, Hauptgruppe V: 2+8+5 = 15, Phosphor.
+## 19-1 Mol, molare Masse und Konzentration (D10)
+- Stoffmenge n = Anzahl Teilchen, gezählt in Mol (Einheit mol). Mol = eine Anzahl, wie ein Dutzend, keine Masse und kein Volumen. 1 mol = 6,02214076·10^23 Teilchen = Avogadro-Konstante N_A (seit der SI-Reform exakt festgelegt; früher: Zahl der Teilchen in 12 g Kohlenstoff-12).
+- N = Teilchenanzahl, n = Stoffmenge; nicht verwechseln: N = n·N_A (rechnen mit 6,022·10^23). 36 g Wasser = 2 mol = 1,204·10^24 Moleküle; 8 g O2 = 0,25 mol = 1,51·10^23; 4,4 g CO2 = 0,1 mol = 6,022·10^22.
+- Immer sagen, was man zählt: 3 mol H2O = 3 mol O-Atome, 6 mol H-Atome.
+- Molare Masse M = m/n in g/mol = Masse pro Mol = Summe der Atommassen aus dem Periodensystem: H 1, He 4, C 12, O 16, Na 23, Cl 35,5. H2 2, O2 32, H2O 18, CH4 16, CO2 44, Ethanol C2H6O 46, NaCl 58,44 (rund 58,5), NaOH 40. M gehört zum Stoff, nicht zur Portion (doppelte Portion: gleiches M).
+- n = m/M; m = n·M; M = m/n. Bsp: 36 g Wasser : 18 = 2 mol; 2,5 mol CO2 = 110 g; 14,6 g : 0,25 mol = 58,4 g/mol (NaCl). Wasser: 1 mL wiegt fast genau 1 g, 250 mL = 250 g = 13,9 mol.
+- Je 1 mol: gleich viele Teilchen, verschiedene Massen. Gleiche Masse: je kleiner M, desto mehr Teilchen/mol (10 g He 2,5 mol, 10 g Na 0,43 mol).
+- Stoffmengenkonzentration c = n/V, meist mol/L. V = Volumen der fertigen Lösung, in L (mL : 1000, häufigster Fehler). n = c·V; V = n/c.
+- Formel wählen: m und M bekannt -> n = m/M; c und V bekannt -> n = c·V.
+- Lösung planen: 1. n = c·V, 2. m = n·M. 100 mL NaCl 0,5 mol/L: 0,05 mol, 2,922 g. 200 mL 1 mol/L: 11,7 g. 500 mL NaOH 0,2 mol/L: 4 g.
+- Herstellen: Salz abwiegen, in wenig Wasser lösen, Messkolben bis zur Marke auffüllen. Über die Marke: V zu gross, c zu tief. Salz in genau 1 L Wasser lösen ist ungenau (Endvolumen zählt).
+- Aus Masse c: n = m/M, dann c = n/V: 4 g (M 40) in 250 mL: 0,1 mol, 0,4 mol/L.
+- Verdünnen: n bleibt gleich, V grösser, c sinkt (dreifaches V: ein Drittel). 100 mL mit 2 mol/L auf 400 mL: 0,5 mol/L; 50 mL mit 3 auf 600 mL: 0,25. Hälfte weggiessen: c bleibt gleich.
+- Lösungen vergleicht man nur über c, nicht über die Stoffmenge: 1 mol in 4 L (0,25) ist dünner als 0,5 mol in 1 L (0,5).
+- 08-2 (chart D10): H-Atome je Atom der 2. Periode: Li 1, Be 2, B 3, C 4, N 3, O 2, F 1, Ne 0 (Dach; P wie N: PH3). Radien 3. Periode (pm): Na 166, Mg 141, Al 121, Si 111, P 107, S 105, Cl 102; bei K springt der Radius hoch (neue Schale). Erste Ionisierungsenergie (eV): Li 5,4, Na 5,1, K 4,3, Rb 4,2, Cs 3,9: Abstand und Abschirmung überwiegen die Kernladung.
+
+## 21-1 Bindungen spalten, Bindungen bilden: die Energiebilanz (D10)
+- Bindungsenthalpie = Energie, die es braucht, um eine kovalente Bindung zu spalten (meist kJ/mol). Je grösser, desto fester die Bindung. Spalten kostet Energie (endotherm, zählt +), Bilden setzt Energie frei (exotherm, wird abgezogen).
+- Reaktionsenthalpie abschätzen: ΔH_R ≈ Summe E(gespalten) − Summe E(gebildet) = Bindungen der Edukte minus Bindungen der Produkte. ΔH_R < 0 exotherm, > 0 endotherm.
+- Energieschema: Pfeil hinauf von den alten Bindungen zu den einzelnen Atomen (kostet), Pfeil hinunter zu den neuen Bindungen (liefert). Weg hinunter länger: exotherm, Produkte liegen tiefer. Weg hinauf länger: endotherm, Produkte höher. Die Wärme beim Verbrennen kommt vom Bilden der Produktbindungen, nicht vom Spalten.
+- Rezept: Gleichung ausgleichen, Strukturformeln zeichnen, Bindungen zählen, Anzahl mal Tabellenwert, zwei Summen, abziehen, Vorzeichen deuten.
+- Richtig zählen (häufigster Fehler): Koeffizient mal Bindungen pro Molekül. 2 H2O: 4 O–H; 2 NH3: 6 N–H; CH4: 4 C–H; CO2: 2 C=O; 3 C2H6: 18 C–H. Bindungen, die bleiben, zählen nicht mit.
+- Werte (kJ/mol): H–H 436, Cl–Cl 242, F–F 159, Br–Br 193, I–I 151, O=O 498, H–F 567, H–Cl 431, H–Br 366, H–I 298, O–H 463, N–H 391, C–H 413, C–Cl 339, C–Br 285, C–I rund 230, N–F 278, C–C 348, C=C 614, C≡C 839, C=O 745, N–N 163, N=N 418, N≡N 945 (Rekord, darum reagiert Stickstoff träge).
+- Zwischen denselben Atomen: Dreifach- fester als Doppel-, diese fester als Einfachbindung. Kürzere Bindung meist fester (H–Cl 127 pm 431; Cl–Cl 199 pm 242). Grosse Atome: lange, schwache Bindungen. C–Cl 177 pm, C–Br 194, C–I 214 (am leichtesten zu spalten).
+- Beispiele (kJ/mol): H2 + Cl2 -> 2 HCl: 678 − 862 = −184. 2 H2 + O2 -> 2 H2O: 1370 − 1852 = −482. H2 + F2 -> 2 HF: −539. CH4 + Cl2 -> CH3Cl + HCl: 655 − 770 = −115. CH4 + Br2 -> CH3Br + HBr: −45. C2H4 + H2 -> C2H6 (Hydrierung von Ethen: C=C und H–H gespalten, C–C und 2 C–H gebildet): 1050 − 1174 = −124. C2H4 + Cl2 -> C2H4Cl2: −170. N2 + 3 F2 -> 2 NF3: −246. N2 + 3 Cl2 -> 2 NCl3: +471. CH4 + 2 O2: 2648 − 3342 = −694 (im Text rund −800). N2 + 3 H2 -> 2 NH3: −93 (im Text rund −92; wenig, weil N≡N so teuer ist).
+- Rückwärts: Betrag gleich, Vorzeichen umgekehrt. 2 HCl -> H2 + Cl2: +184; Wasserzerlegung +482; 2 HI -> H2 + I2: +9.
+- Umstellen: E(gebildet) = E(gespalten) − ΔH_R. 700 und −150: 850. Unbekannte Bindung: durch die Anzahl neuer Bindungen teilen. H–Br: (629 + 103) : 2 = 366. Cl–F (ΔH −109): 510 : 2 = 255.
+- Tabellenwerte sind Mittelwerte: dieselbe Bindung ist nicht in jedem Molekül gleich stark (die vier C–H in Methan brauchen nacheinander verschieden viel). Ergebnis = Näherung; kleine Abweichung ist normal (−310 gegen −298, −124 gegen −134), das Vorzeichen bleibt klar.
+- 18-1 (explain D10): delokalisiert = nicht an ein bestimmtes Atom gebunden, über das ganze Gitter verteilt. Elektronengas = Gesamtheit der delokalisierten Valenzelektronen.
+
+## 22-2 Reaktionsgeschwindigkeit und Aktivierungsenergie (D11)
+- Reaktionsgeschwindigkeit = Konzentrationsänderung pro Zeit: v = Δc/Δt. Einheit mol/(L·s). Kleine Werte in mmol/(L·s): mal 1000 (0,005 mol/(L·s) = 5 mmol/(L·s)). Im c-t-Diagramm: je steiler, desto schneller.
+- Edukte nehmen ab, Produkte nehmen zu; v gibt man immer positiv an (bei Edukten Betrag der Abnahme). Minuten zuerst in Sekunden (1 min = 60 s). Umgestellt: Δc = v · Δt.
+- Beispiele: 0,80 -> 0,50 mol/L in 20 s: 0,30/20 = 0,015. 0,60 -> 0,36 in 30 s: 0,008. 0,90 -> 0,30 in 120 s: 0,005 = 5 mmol/(L·s). Produkt 0 -> 0,45 in 1,5 min = 90 s: 0,005. Produkt 0 -> 0,24 in 2 min: 0,002. v = 0,003 während 40 s: 0,12 mol/L.
+- Stosstheorie: Teilchen reagieren nur, wenn sie zusammenstossen, mit mindestens der Aktivierungsenergie E_A (Mindestenergie für einen erfolgreichen Stoss); oft muss auch die Ausrichtung stimmen. Sonst prallen sie ab (die meisten).
+- Energiediagramm: Gipfel = Übergangszustand. E_A = Gipfel − Eduktniveau. ΔH = Produktniveau − Eduktniveau. Produkte tiefer: ΔH negativ, exotherm; höher: endotherm. Rückreaktion: E_A(rück) = Gipfel − Produktniveau = E_A − ΔH.
+- Beispiele (kJ/mol): Edukte 50, Gipfel 130, Produkte 20: E_A 80, ΔH −30, rück 110. 20/110/60: E_A 90, ΔH +40, endotherm. 35/120/75: E_A 85. 30/150/90: E_A 120, endotherm. E_A 70 und ΔH −30: rück 100.
+- Tempo: bei gleicher Temperatur und Konzentration entscheidet E_A: je kleiner, desto mehr Stösse haben genug Energie, desto schneller. ΔH sagt nichts über das Tempo, E_A nichts über ΔH. Methan und Luft reagieren trotz negativem ΔH nicht von selbst: E_A zu hoch.
+- Funke: bringt nur die ersten Teilchen über den Berg; ihre frei werdende Energie bringt die Nachbarn darüber usw. Der Berg bleibt gleich hoch. Kerze brennt darum weiter. Bei Gasgeruch: lüften, keinen Schalter berühren.
+- Höhere Konzentration: mehr Teilchen im gleichen Raum, mehr Stösse pro Zeit; der Anteil der Stösse mit genug Energie bleibt gleich, E_A auch.
+- Mit der Zeit wird die Hinreaktion langsamer: Edukte werden verbraucht, weniger Stösse. Darum entsteht in der ersten Minute am meisten Produkt, am Ende bleibt die Konzentration gleich.
+- Feststoffe: grössere Oberfläche (Pulver statt Stück) = mehr Stösse, schneller.
+- Höhere Temperatur: Teilchen schneller, etwas mehr Stösse; Hauptgrund aber: viel grösserer Anteil hat genug Energie. E_A sinkt nicht.
+- Faustregel: bei E_A rund 50 kJ/mol und nahe Raumtemperatur verdoppelt sich das Tempo je 10 K. 20 auf 50 °C: 2·2·2 = 8 (nicht 2·3 = 6). Von 290 K zu viermal so schnell: 310 K.
+- Kelvin = °C + 273 (20 °C = 293 K, 45 °C = 318 K). Ein Schritt von 1 K = ein Schritt von 1 °C.
+- (exercise) Ein Katalysator senkt die Schwelle (E_A): 120 um 80 gesenkt = 40 kJ/mol.
+- 08-3 (chart D11): Neon hat keinen Pauling-Wert, weil es keine Bindungen eingeht. EN Be 1,57, B 2,04. Elektronenaffinität Br 3,36 eV, I 3,06 eV. Natrium, Energie fürs 1. bis 4. Elektron: 5,1 / 47,3 / 71,6 / 98,9 eV: grosser Sprung, weil das 2. auf einer inneren, vollen Schale sitzt; danach weiter steigend, weil das Ion immer positiver wird. Darum Na⁺, kein Na²⁺ in Salzen.
+
+## 25-1 Säure gibt, Base nimmt: die Brønsted-Definition (D11)
+- Brønsted-Säure = Protonendonator: gibt ein Proton H⁺ ab. Brønsted-Base = Protonenakzeptor: nimmt ein Proton auf. Bild: Säure wirft den Ball (H⁺), Base fängt ihn.
+- Proton H⁺ = Wasserstoffatom ohne sein Elektron, beim häufigsten Wasserstoff nur der nackte Kern; klein, begierig auf ein Elektronenpaar.
+- Freie Protonen sind nicht beständig: Säure braucht immer einen Akzeptor, darum treten Säure und Base immer gemeinsam auf (Partner oft Wasser, muss aber nicht).
+- Protonierung = Aufnahme eines Protons (die Base wird protoniert). Deprotonierung = Abgabe (die Säure wird deprotoniert). Beides zusammen = Protolyse = Reaktion mit Protonenübergang.
+- Voraussetzungen: Säure braucht ein abgebbares H-Atom, Base ein freies Elektronenpaar (negativ, zieht das positive Proton an und bildet die Bindung). Als Base möglich: NH3, H2O, OH⁻, Cl⁻. Nicht: NH4⁺ (Paar des N schon besetzt), CH4 (alle vier Paare in Bindungen). H-Atome im Molekül allein machen noch keine Säure.
+- Erkennen: links und rechts vergleichen, wer ein H verliert (Säure) und wer eines bekommt (Base). Auch ein Ion kann Säure sein.
+- Säure + Wasser (Wasser = Base): HA + H2O ⇌ A⁻ + H3O⁺. HCl + H2O → H3O⁺ + Cl⁻; HBr + H2O → H3O⁺ + Br⁻; Essigsäure CH3COOH + H2O ⇌ CH3COO⁻ + H3O⁺; HNO2 (salpetrige Säure) → NO2⁻; HNO3 → NO3⁻; H2SO4 → HSO4⁻; NH4⁺ + H2O ⇌ NH3 + H3O⁺.
+- Base + Wasser (Wasser = Säure): A⁻ + H2O ⇌ HA + OH⁻. NH3 + H2O ⇌ NH4⁺ + OH⁻; Methylamin CH3NH2 + H2O ⇌ CH3NH3⁺ + OH⁻; Acetat CH3COO⁻ + H2O ⇌ CH3COOH + OH⁻; F⁻ + H2O → HF + OH⁻.
+- Kontrolle: ein H⁺ mehr = Ladung um 1 höher, eines weniger = Ladung um 1 tiefer.
+- H3O⁺ = Oxonium-Ion, viel davon macht sauer. OH⁻ = Hydroxid-Ion, viel davon macht basisch. Ammoniaklösung ist basisch, obwohl NH3 keine OH-Gruppe hat.
+- Ohne Wasser: HCl + NH3 ⇌ Cl⁻ + NH4⁺ (Gase bilden in der Luft weissen Rauch), HBr + NH3 → NH4⁺ + Br⁻: Protolyse. Keine Protolyse: 2 H2 + O2, 2 Na + Cl2.
+- Arrhenius (älter, vor 1923): Säuren bilden in Wasser H⁺, Basen OH⁻; nur für wässrige Lösungen. NH3 spaltet selbst kein OH⁻ ab, darum nach Arrhenius keine Base. Brønsted und Lowry 1923, unabhängig voneinander: jeder Protonenübergang zählt, auch ohne Wasser.
+- (exercise) Bei Säure-Base-Reaktionen wechseln Protonen, bei Redoxreaktionen Elektronen. Ammoniak ist ein Gas mit stechendem Geruch.
+
+## 22-1 Katalysator: anderer Weg, tiefere Schwelle (D11)
+- Katalysator = Stoff, der eine Reaktion beschleunigt, indem er die Aktivierungsenergie (Schwelle) senkt; er wird nicht verbraucht, liegt am Ende unverändert vor (2 g Pt vorher = 2 g nachher). Liefert keine Energie, macht Teilchen nicht schneller. Auf dem neuen Weg schaffen bei gleicher Temperatur viel mehr Teilchen die Schwelle.
+- Kleine Menge genügt: jedes Katalysator-Teilchen wirkt immer wieder.
+- Beispiel: H2 + O2 liegen bei Raumtemperatur jahrelang nebeneinander (E_A zu hoch, obwohl viel Energie frei würde); mit Platin sofort Wasser. An der Pt-Oberfläche trennen sich die Moleküle in einzelne Atome.
+- Mechanismus: ohne: A + B → AB (hohe Schwelle). Mit: 1. K + A → KA, 2. KA + B → K + AB, jeder Schritt mit kleinerer Schwelle. KA = Zwischenprodukt (entsteht und wird gleich verbraucht). K wird zurückgewonnen, fehlt in der Gesamtgleichung (K und KA wegstreichen).
+- Erkennen: Katalysator = zuerst verbraucht, dann neu gebildet. Zwischenprodukt = zuerst gebildet, dann verbraucht. Cl + O3 → ClO + O2; ClO + O → Cl + O2: Katalysator Cl (Chlor), Zwischenprodukt ClO.
+- Energiediagramm: Berg tiefer, Start- und Endniveau gleich, also Reaktionsenthalpie gleich. Satz von Hess: umgesetzte Energie hängt nur von Anfang und Ende ab, nicht vom Weg (folgt aus der Energieerhaltung). Edukte 40, Produkte 10: 30 kJ/mol frei, mit und ohne Katalysator (Gipfel 90 / 140).
+- Gleichgewicht: Katalysator beschleunigt Hin- und Rückreaktion gleich stark; Lage bleibt gleich (30 % Produkt bleiben 30 %), nur schneller eingestellt.
+- Homogene Katalyse: Katalysator und Edukte im gleichen Aggregatzustand (Säure gelöst + Edukte gelöst). Heterogene: verschiedene (Pt fest + Abgase; Fetthärtung: H2-Gas + flüssiges Öl an festem Nickel).
+- Autokatalysator (Edelmetall, Pt): CO wird zu CO2 oxidiert, Stickoxide zu N2 reduziert (Sauerstoff entzogen), Kohlenwasserstoffe zu CO2 + H2O. Heraus kommen CO2, N2, Wasserdampf.
+- Deaktivierung: Nebenreaktionen bilden Stoffe, die die Oberfläche blockieren; Wirkung lässt mit den Jahren nach.
+- Selektiv = beschleunigt nur bestimmte Reaktionen, weniger Nebenprodukte. Industrie: Haber-Bosch (Ammoniak): α-Eisen mit Al2O3. Kontaktverfahren (Schwefelsäure): Vanadium(V)-oxid V2O5. Ostwaldverfahren (Salpetersäure): Platin/Rhodium, etwa 800 °C.
+- Enzyme = Biokatalysatoren, meist Proteine, sehr selektiv (fast jede Reaktion ihr eigenes). Hefe gärt mit Enzymen; Waschmittel-Enzyme lösen Eiweissflecken schon bei 30 °C. Tiefere Schwelle = tiefere Temperatur genügt, spart Heizenergie.
+- Katalysezyklus = der Katalysator durchläuft den Kreislauf viele Male. Schema: A + B + Kat → A–Kat + B → AB + Kat.
+- (exercise) Döbereiner-Feuerzeug, um 1823: Wasserstoff strömt in die Luft, fein verteiltes Platin im Gasstrom startet die Reaktion schon bei Raumtemperatur; das Platin verbrennt nicht mit, es bindet nur kurz an die Edukte und wird wieder frei. Im Auto: Platin auf einem Träger, heterogene Katalyse.
+
+## 25-2 Säure-Base-Paare und Ampholyte (D12)
+- Korrespondierendes = konjugiertes Säure-Base-Paar: zwei Teilchen, die sich um genau EIN Proton unterscheiden. Säure = Partner mit dem Proton mehr, Base = mit dem Proton weniger. Bild: Proton = Hut.
+- Säure − H⁺ = korrespondierende Base (Ladung sinkt um 1). Base + H⁺ = korrespondierende Säure (Ladung steigt um 1). HCl/Cl⁻, HCOOH (Ameisensäure)/HCOO⁻, HNO3/NO3⁻, HF/F⁻, NH4⁺/NH3, HCO3⁻/CO3²⁻, H2CO3/HCO3⁻, H3O⁺/H2O, H2O/OH⁻.
+- Zwei Protonen Unterschied = kein Paar: H3PO4/HPO4²⁻ (dazwischen H2PO4⁻), H2S/S²⁻ (dazwischen HS⁻), H3O⁺/OH⁻. Probe: H zählen.
+- Schema jeder Protolyse: Säure 1 + Base 2 ⇌ Base 1 + Säure 2, immer genau zwei Paare; die Partner stehen auf verschiedenen Seiten des Pfeils. HNO3 + H2O ⇌ H3O⁺ + NO3⁻: HNO3/NO3⁻ und H3O⁺/H2O. HF + NH3 ⇌ F⁻ + NH4⁺: HF/F⁻ und NH4⁺/NH3. HSO4⁻ + H2O ⇌ H3O⁺ + SO4²⁻: HSO4⁻ ist hier Säure. CH3COOH + NH3 ⇌ CH3COO⁻ + NH4⁺.
+- Ampholyt = Teilchen, das je nach Partner Säure oder Base ist (ampho- griechisch = beide). Braucht ein Proton zum Abgeben und Platz für eines mehr. Wasser: mit HCl, HBr, HNO3 Base (wird H3O⁺); mit NH3, F⁻ Säure (wird OH⁻).
+- Autoprotolyse des Wassers: H2O + H2O ⇌ H3O⁺ + OH⁻; darum hat auch reines Wasser ein paar Ionen.
+- Mehrprotonige Säuren geben Protonen einzeln, schrittweise ab: H3PO4 → H2PO4⁻ → HPO4²⁻ → PO4³⁻. Die Zwischenstufen (H2PO4⁻, HPO4²⁻) sind Ampholyte; PO4³⁻ kann nur Base sein (kein H mehr). HPO4²⁻ gibt an OH⁻ ab, nimmt von H3O⁺ auf. Arsensäure H3AsO4 gleich: H2AsO4⁻, HAsO4²⁻.
+- Weitere Ampholyte: Hydrogensulfat HSO4⁻ (→ SO4²⁻ oder H2SO4), Hydrogensulfit HSO3⁻ (→ SO3²⁻ oder H2SO3), Hydrogencarbonat HCO3⁻ (→ CO3²⁻ oder H2CO3).
+- Keine Ampholyte: Sulfat, Chlorid, Sulfid (kein H); Acetat CH3COO⁻: seine H hängen an C und werden nicht abgegeben, das saure H sass am O und ist weg; es kann nur aufnehmen. In der Übung auch nicht: H3PO4, CO3²⁻, PO4³⁻, NH4⁺.
+- Puffer: Hydrogencarbonat puffert das Blut: fängt überschüssige Säure oder Base ab, der pH-Wert bleibt fast gleich; geht, weil es Ampholyt ist.
+- 14-2 (Repetition D12): CH3OH siedet bei 65 °C, CH3SH schon bei 6 °C, obwohl schwerer: S viel weniger elektronegativ als O, Brücken über S–H viel schwächer. 17-1: NaCl löst sich nicht in Hexan (fast keine Teilladungen, kann Ionen nicht anziehen und umhüllen). Parfümwolke = Aerosol wie Nebel.
+## 29-2 Was ist eine Oxidationszahl? (D12)
+- Oxidationszahl (OZ) = gedachte Ladung eines Atoms, keine echte. Man tut so, als bestünde alles aus einatomigen Ionen: jedes Bindungselektronenpaar geht ganz an das Atom mit der höheren Elektronegativität (EN). In Wirklichkeit ist das Paar nur verschoben. Gleiche Atome (O2, Cl2): Paar wird geteilt.
+- Berechnen über Elektronen: OZ = Valenzelektronen − zugeteilte Elektronen. O in H2O: 6 − 8 = −2 (−II); N in NH3: 5 − 8 = −3; C in CH4: 4 − 8 = −4; Cl in HCl: 7 − 8 = −1; H: 1 − 0 = +1. EN steigt H < C < O: in H–C–O geht das C–H-Paar an C, das C–O-Paar an O.
+- Schreibweise: Vorzeichen zuerst, dann Zahl, ÜBER dem Symbol: +III über Fe; römisch (üblich) oder arabisch. Ionenladung: rechts oben, Zahl vor dem Zeichen (Fe³⁺, O²⁻). Index: rechts unten (wie viele Atome im Teilchen). Koeffizient: vor der Formel.
+- Regeln: Element = 0 (Na, Mg, H2, O2, Cl2, N2, Diamant). Einatomiges Ion: OZ = Ionenladung (Na⁺ +I, Cl⁻ −I, Al³⁺ +III). Salze in Ionen zerlegen: CaCl2: Ca +II; FeCl3: Fe +III; AlBr3: jedes Br −I (OZ gilt pro Atom).
+- Faustregeln: F in Verbindungen immer −I (höchste EN). H meist +I, in Metallhydriden (NaH, CaH2) −I. O meist −II, in Peroxiden (H2O2, Na2O2: zwei O miteinander verbunden, Paar geteilt) −I.
+- Summenregel: Summe aller OZ = Ladung des Teilchens; neutral = 0. Methode: bekannte einsetzen, x ausrechnen, am Schluss durch die Anzahl gleicher Atome teilen. CO2: x + 2·(−2) = 0, C +IV. SO3: S +VI. NO3⁻: x − 6 = −1, N +V. SO4²⁻: x − 8 = −2, S +VI (nicht +VIII). CuSO4: Cu +II. P2O5: P +V. N2O3: N +III. Cr2O7²⁻: 2x − 14 = −2, Cr +VI. NH4⁺: Summe +1, N −III. NO: N +II.
+- OZ steigt = formal Elektronen abgegeben; sinkt = aufgenommen. Anzahl Schritte = Anzahl Elektronen pro Atom. 2 H2 + O2 → 2 H2O: H 0 → +I (1 e⁻ ab), O 0 → −II (2 auf). 2 Na + Cl2 → 2 NaCl: Na 0 → +I, Cl 0 → −I. Mn +VII → +II: 5 aufgenommen. Fe²⁺ → Fe³⁺: 1 abgegeben.
+- Reihen: Cl: Cl⁻ −I, Cl2 0, HClO (hypochlorige S.) +I, HClO2 (chlorige S.) +III, HClO3 (Chlorsäure) +V, HClO4 (Perchlorsäure) +VII. C: CH4 −IV, C2H6 −III, CH3OH −II, C2H2 −I, Diamant 0, CO +II, CO2 +IV (H drückt die Zahl, O hebt sie; "wird Schritt für Schritt oxidiert"). Mn: Mn 0, Mn²⁺ +II, Mn2O3 +III, MnO2 (Braunstein) +IV, MnO4²⁻ (Manganat) +VI, MnO4⁻ (Permanganat) +VII.
+- 15-3 (Repetition D12): Li⁺ hat 2 Elektronen wie Helium (nicht Oktett). Mg²⁺ und O²⁻ haben je 10 Elektronen wie Neon, MgO 1:1. Na + Cl2: zuerst Cl2 in Atome trennen, dann Elektronenübergang; Gitterenergie treibt die Salzbildung an. 17-1: Wasser schwächt die Anziehung zwischen Ionen auf etwa 1/80. 18-1: Salzkristall leitet nicht, Ionen sitzen fest.
+
+## 29-1 Oxidation, Reduktion, Redoxreaktion (D12)
+- Heute: Oxidation = Elektronenabgabe, Oxidationszahl (OZ) steigt. Reduktion = Elektronenaufnahme, OZ sinkt. (Elektronen sind negativ: wer sie abgibt, wird positiver.) Redoxreaktion = Elektronenübertragung; beide laufen immer gleichzeitig ab, weil abgegebene Elektronen aufgenommen werden müssen. (Säure-Base: Protonen wandern.)
+- Historisch (Lavoisier): Oxidation = Verbindung mit Sauerstoff (S + O2 → SO2; 2 Mg + O2 → 2 MgO, weiss, grelle Flamme), Reduktion = Abgabe von Sauerstoff (2 HgO → 2 Hg + O2; 2 Ag2O → 4 Ag + O2). Später auch: Oxidation = Abgabe von Wasserstoff, Reduktion = Aufnahme von Wasserstoff. Reicht nicht: 2 Al + 3 Br2 → 2 AlBr3 ist auch eine Oxidation von Al, ohne Sauerstoff. Die Elektronen-Definition deckt alle Fälle ab.
+- Reduktionsmittel = Elektronendonator, gibt ab, wird selbst oxidiert. Oxidationsmittel = Elektronenakzeptor, nimmt auf, wird selbst reduziert (häufigste Verwechslung). Name sagt, was der Stoff mit dem Partner macht. Oxidationsmittel braucht keinen Sauerstoff (Br2).
+- Beispiele: 2 Na + Br2 → 2 NaBr: Na Reduktionsmittel, Br2 Oxidationsmittel. Zn + Cu²⁺ → Zn²⁺ + Cu: Cu²⁺ Oxidationsmittel, Kupfer (rot) setzt sich am Zink fest. Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag: hier ist Cu das Reduktionsmittel, der Partner entscheidet. CuO + H2 → Cu + H2O: H2 Reduktionsmittel (nimmt O auf), CuO Oxidationsmittel. PbO + C → Pb + CO: PbO Oxidationsmittel, C Reduktionsmittel.
+- Teilgleichungen: Elektronen rechts = abgegeben = Oxidation (Mg → Mg²⁺ + 2 e⁻; Al → Al³⁺ + 3 e⁻); links = aufgenommen = Reduktion (Br2 + 2 e⁻ → 2 Br⁻; O2 + 4 e⁻ → 2 O²⁻; Fe³⁺ + e⁻ → Fe²⁺). Ladung links = rechts.
+- Übertragene Elektronen = Atome · Elektronen pro Atom: 2 Na + Cl2: 2; 2 Ca + O2: 4; 2 Al + 3 Br2: 6; 4 Al + 3 O2: 12; 6 Cu²⁺: 12.
+- Ausgleichen: Teilgleichungen so oft nehmen, bis abgegebene = aufgenommene Elektronen; dann Atome und Ladung prüfen. Mg + 2 H⁺ → Mg²⁺ + H2; Zn + 2 Ag⁺ → Zn²⁺ + 2 Ag; 2 Al + 6 H⁺ → 2 Al³⁺ + 3 H2.
+- Mit OZ: Mg + Cl2 → MgCl2: Mg 0 → +II (oxidiert), Cl 0 → −I (reduziert). Zn + Cl2 → ZnCl2: Zn 0 → +II. S 0 → −II: reduziert.
+- (exercise) 2 HgO → 2 Hg + O2: Hg nimmt Elektronen auf (Reduktion), Oxid-Ion gibt ab (Oxidation). 2 Fe2O3 + 3 C → 4 Fe + 3 CO2: C ist Reduktionsmittel.
+- 22-1 (explain D12): Selektivität = Eigenschaft eines Katalysators, von mehreren möglichen Reaktionen gezielt eine zu beschleunigen. Aktivierungsenergie = Energieschwelle, die Teilchen überwinden müssen, damit eine Reaktion abläuft.
