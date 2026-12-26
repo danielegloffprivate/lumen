@@ -65,3 +65,50 @@
 - D14 b46 sc5-10: "Monokultur" stands only in an option and the feedback of the scene question, asked as a gap seconds later. "Kreuzfahrtpassagiere"/tourism growth: only a hint (more ships) before the question. (b) very small. Nothing else asked that was not taught.
 - D14 b46 exam (16 of 16): nothing asked that was not taught.
 - D14 b47 sc1-11 (37 of 37 and 5 of 5): nothing asked that was not taught just before. "Logarithmisch" is new (baseline: no logarithms), but the scene explains it in words and doublings are enough to calculate; no harm.
+- D14 b47 exam (15 of 15) and exercises on b38, b39, b40, b45, b47: nothing asked that was not taught.
+- D14 b48 sc1-6 (all right): "pronatalistisch" stands first in an option of sc2, only "antinatalistisch" was explained in sc1; easy to work out as the opposite, feedback explains it at once. (b, seconds later) very small. Nothing else.
+- D15 b48 sc7 + last questions (5 of 5): nothing asked that was not taught. "China, Indien" as antinatalist examples stand only in the "Remember" box at the end, no scene tells what they did; not asked so far.
+- D15 b48 clues 3 of 3: "Der Staat finanzierte mich seit 1951 mit" / "früher als in China" (Indiens Familienprogramm): India's programme never told in a scene before, only "China, Indien" in the Remember box. Solvable by elimination (the other options are pronatalist or later). (b, told in the feedback) small.
+- D15 b48 exam: nothing asked that was not taught.
+- D15 b49 sc4: wrong option "Weil FCKW die Ozonmoleküle ... schützen" names FCKW, explained only in sc5. (b) very small.
+- D15 b49 sc6: "Katalysator" stands in the right option without a word on what it is (baseline: only simple formulas); sense comes from "Das Chlor ist wieder frei" and the feedback "wird Cl nicht verbraucht". (b, seconds later; otherwise chemistry, c) small. Reaction equations with ClO are shown with an animation, readable.
+- D15 b49 sc7: Kelvin ("190 K") not taught before and not explained in the scene; only the drawing says −83 °C and the later question gives 0 °C = 273 K. (c, physics) small. "Salpetersäure" also without explanation, not asked.
+- D15 b49 rest and last questions (38 of 38, 5 of 5): nothing else asked that was not taught.
+- D15 b49 ordering exercise and exam: nothing asked that was not taught (Säntis, ISS heights common sense).
+- D15 b50 sc4 and sc6: the scene question asks what comes only in the feedback: boys per 100 girls in 2009 (120) and the order of the loosening (2016 two, May 2021 three, July 2021 none). Both can be guessed from the logic of the scene. (b, seconds later) small.
+- D15 b50 rest and last questions (24 of 24, 5 of 5): nothing else asked that was not taught.
+- D15 b50 ordering exercise and exam: nothing asked that was not taught (14/14).
+- D15 b51 (Gründe für Migration) whole story and last questions (37/37, 5/5): nothing asked that was not taught. "Schlepper", "Visum", "Versalzung" are used without explanation, understandable from context, very small.
+- D15 b51 spot exercise and exam (3/3, 15/15): nothing asked that was not taught, only Q8's "Katastrophen blieben aus" (see issues). b37 ordering review: "stärkste Hebung vor etwa 25 Mio. Jahren" not in my notes, shown on the card, no harm.
+- D16 b52 sc7: "Welcher Vorschlag wird gegen Brain Drain im Gesundheitswesen genannt?" is asked, but no proposal was named before; it comes only in the feedback. Found by elimination. (b, seconds later) small.
+- D16 b52 sc8: the term "politische/soziale Rücküberweisungen" is asked before it is introduced; deduced from the options. (b, seconds later) small.
+- D16 b52 (Auswirkungen auf Mensch, Herkunftsland und Umwelt) rest and last questions (38/38, 5/5): nothing else asked that was not taught. "BIP" used without explanation here, known from the earlier blocks.
+- D16 b52 chain exercise and exam (3/3, 15/15): nothing asked that was not taught (Polen only as extra in the feedback).
+- D16 four rounds "Questions that come back" and one more after b52 (25 old questions, 10:29-11:15): all right, nothing asked that my notes did not hold.
+- D16 correction to the line above: it was 5 rounds = 25 old questions, two before the b52 exam (10:29-10:40), three after it (11:01-11:15).
+- D16 b53 sc3: "Kapitalstock" stands in the feedback and in the final "Remember" list, never explained in this block; meaning guessed from "Maschinen" (a here, c Wirtschaft?), not asked, small.
+- D16 b53 sc3: the picture with Angebot/Nachfrage lines and "schieben die Angebotslinie nach rechts" is not introduced in the block, only one caption (c Wirtschaft); the question was answerable from the text, small.
+- D16 b53 rest (30/30, last questions 5/5): nothing asked that was not taught just before.
+- D16 b53 exam: "Substituierbarkeit" and "Fiskalische Wirkung" appear only as gap options; Substituierbarkeit is not in my notes of the block (a, no harm). Rest of exercise and exam: nothing untaught.
+- D16 b51 explain: "Protokoll 1967" stands in the model answer, not in my notes (a, small, not asked elsewhere so far).
+- D16 b54 whole story (28/28, last questions 5/5): nothing asked that was not taught just before. "Megastadt" is used without a definition here (not asked, small).
+- D16 b54 exercise and exam: nothing untaught asked; "Rewilding" only appears in the exercise feedback (not asked).
+- D17 b55 sc2: question answer "Zum Suq und zur Hauptmoschee im Zentrum": the Hauptmoschee is not in the scene text before (only Suq), taught in the feedback (b), found by exclusion, small.
+- D17 b55 sc3: "laut Modell": the scene never tells before the question that a new Basar arose in the modern quarters; taught only in feedback (b), guessable, small.
+- D17 b55 sc3: option "Zitadelle" is never explained (a, very small).
+- D17 b55 sc5 practice 2: Luftlinie 3 and 4 blocks needs Pythagoras, not taught in the block (c, Mathe); I got 500 by the idea of a scale drawing. Small to medium.
+- D17 b55 exercise and exam: nothing untaught asked (12/12).
+- D17 b56 sc2: "Welche Phase zeigt die Tabelle?" asks for "Urbanisierung" before any phase is named or defined in this block; meaning only in the feedback (b). I knew only Suburbanisierung (b24); guessed the rest from the words. Small.
+- D17 b56 sc3, sc5: same pattern, "Reurbanisierung" is named only as an option and explained only in the feedback (b); guessable from "wieder". Small.
+- D17 b56 sc1: option "Speckgürtel" never explained (a, very small).
+- D17 review b52 (explain card): "Explain Diaspora in your own words", but my notes of b52 (complete, exam 15/15) contain no word "Diaspora"; either never taught in the scenes or only mentioned in passing (a, unsure). I guessed from the topic, rated "Partly there". Small to medium: free text, no options.
+- D17 b57: nothing asked that was not taught before; "Geburtenüberschuss" and "Slums" used without definition (a or from earlier blocks, very small, understandable).
+- D17 b57 exam: nothing asked that was not taught.
+- D17 b58 sc2: option "Gentrifizierung" never explained so far (a or b, very small; other option known).
+- D17 b58 sc5 practice 1: gap "___mischung" asks for "Nutzungsmischung", which had appeared only in the feedback of the question just before (b); the scene text only says "gemischt genutzt" in an option. Small.
+- D17 b58 sc3: "Pendlerpauschale", "Eigenheimzulage", "Subventionen" used without explanation in the scene; "Subventionen" explained only in the next feedback/question (b). German terms, unknown to a Swiss pupil. Small.
+- D18 b58 sc8: scene says "Du kennst das aus Agenda-21-Prozessen", but Agenda 21 was never explained so far (a or b). Not asked. Very small.
+- D18 repetition 10:00-10:50 (b09, b10, b34, b45, b46, b47, b49, b50, b51): nothing asked that my notes do not cover, except places to sort by January weather (Manaus, Kinshasa, Warschau, Moskau): atlas knowledge from school, not hard.
+- D18 repetition b16 (decide 3, situation 1): midday wind from the Vorland to the mountains: my notes of b16 have no mountain wind, only the sea wind; solvable by thinking (warm air rises, air flows in). (b), very small, did not hurt.
+- D18 repetition 10:51-11:44 (b13, b16, b17, b18, b19, b55, b57): nothing else asked that my notes do not cover.
+- D18 b58 exercise + exam and refreshers 11:45-12:46: nothing asked that my notes do not cover.

@@ -108,3 +108,33 @@
 - D24 B61-2 exercise, exam (18/18), trainer (3/3), explain B59-1, review 12:29 (5/5): nothing expected that was not taught before. sin(ax+b)=negative c was asked only as a count (sin 5x=−0,7); solving it was never asked. Did not hurt.
 - D24 B69-1 story (9 scenes, 33 questions + 5 last, all right): nothing expected that was not taught before (cos⁻¹, length, binomial formulas known). Did not hurt.
 - D24 B102-1 repetition, B69-1 exercise and exam: nothing expected that was not taught before. The only lost point (exam Q17) came from a faulty question, see issues.
+- D25 B69-1 trainer, B70-1 story (7 scenes, 27 questions + 5 last, all right), 3 reviews: nothing expected that was not taught before. Did not hurt.
+- D25 B70-1 exercise (3/3), exam (19/19), review 11:00 (5/5): nothing expected that was not taught before. Did not hurt.
+- D25 explain B61-1, trainer B70-1 (3/3), 4 reviews (20/20), B73-1 story (10 scenes, all right, + 5 last): nothing expected that was not taught before (vectors, tan⁻¹, straight line known). Did not hurt.
+- D25 B102-2 repetition, B73-1 exercise (3/3) and exam (18/18), review 12:58 (5/5): nothing expected that was not taught before. Did not hurt.
+- D25 B73-1 trainer (3/3), 3 reviews (15/15), B73-2 story (6 scenes, 24/24, + 5 last): nothing expected that was not taught before (Skalarprodukt = 0, direction, slope known). Did not hurt.
+- D26 B73-2 exercise (3/3), exam (18/18), 2 reviews (10/10), explain B73-1, repetition B05-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D26 B73-2 trainer (3/3), 4 reviews (20/20), repetition B05-3 (3/3), explain B70-1, B76-1 story (9 scenes, all right, + 5 last): nothing expected that was not taught before (Pythagoras, binomische Formeln, quadratische Ergänzung known). Did not hurt.
+- D26 B55-1 repetition (3/3), B76-1 exercise (3/3), exam (18/18), trainer (3/3), review 12:13 (5/5): nothing expected that was not taught before. Did not hurt.
+- D26 review 12:25 (5/5): nothing expected that was not taught before. Did not hurt.
+- D26 explain B69-1, 2 reviews (10/10), B76-2 story (7 scenes, all right, + 5 last): nothing expected that was not taught before (Normalenvektor, Pythagoras, slope, substitution known; Thaleskreis known from school). Did not hurt.
+- D26 B76-2 exercise (3/3), exam (19/19), review 14:14 (5/5): nothing expected that was not taught before. Did not hurt.
+- D27 B76-2 trainer (3/3), review 09:08 (5/5), repetition B05-2 (3/3): nothing expected that was not taught before. Did not hurt.
+- D27 B82-1 story (7 scenes, 25/25, + 5 last), reviews 09:41 and 09:55 (10/10): nothing expected that was not taught before (Parameterform in 2D known from B73-1). Did not hurt.
+- D27 explain B76-1 (Radius, Allgemeine Form; 2/2): nothing expected that was not taught before. Did not hurt.
+- D27 B82-1 exercise (3/3), exam (19/19), trainer (3/3), reviews 10:51 and 11:03 (10/10): nothing expected that was not taught before. Did not hurt.
+- D27 B82-2 story (10 scenes, all right, + 5 last), reviews 11:29 and 11:49 (10/10): Kreuzprodukt is new for the learner but the formula is given in scene 5 before it is asked; nothing expected that was not taught before. Did not hurt.
+- D27 B82-2 exercise: word "Spannvektor" (also "Stützpunkt") not explained before, type b (explained by the line itself). Did not hurt. Repetition B26-1: nothing.
+- D27 B82-2 exam (19/19), review 12:39 (5/5): nothing expected that was not taught before. Did not hurt.
+- D27 explain B73-2, trainer B82-2, reviews 13:24, 13:34, 13:54, 14:18, B74-1 scenes 1-6: nothing expected that was not taught before. Did not hurt.
+- D28 B74-1 scenes 7-12 (all right, + 5 last), review 09:13 (5/5), repetition B96-1, explain B82-1: nothing expected that was not taught before. Did not hurt.
+- D28 B74-1 exercise, trainer B65-1, B74-1 exam (19/19): nothing expected that was not taught before. Did not hurt.
+- D28 review 10:34 (5/5), trainer B74-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D28 reviews 10:47-12:28 (30/30), repetition B30-2, explain B82-2, B74-2 scenes 1-13 (all right, + 5 last): nothing expected that was not taught before. "windschief" is an answer option in scene 5, explained by the solution there and properly in scene 10 (known from B65-2). Did not hurt.
+- D28 repetition B29-1, explain B76-2, B74-2 exercise and exam (19/19), review 13:24 (5/5): nothing expected that was not taught before. Did not hurt.
+- D28 trainer B74-2 (3/3), reviews 13:36 and 13:58 (10/10), repetition B65-2, B83-1 scenes 1-6 (all right): nothing expected that was not taught before. Did not hurt.
+- D29 B83-1 scenes 7-8, exercise: nothing expected that was not taught before. Exam Q17 "Man beginnt die Zeichnung mit einem 2D-System aus x₂ und x₃": not in my notes as an order, could be reasoned from the drawing (x₂, x₃ on the squares, x₁ diagonal). Did not hurt.
+- D29 review 09:17 (5/5), trainer B83-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D29 B83-2 story (34/34 + 5 last), reviews 10:10, 10:24, 10:47 (15/15): nothing expected that was not taught before. Did not hurt.
+- D29 B83-2 exercise (3/3) and exam (20/20): nothing expected that was not taught before. Did not hurt.
+- D29 reviews 11:34 and 11:47 (10/10), trainer B83-2 (3/3): nothing expected that was not taught before. Did not hurt.

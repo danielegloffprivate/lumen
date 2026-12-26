@@ -55,3 +55,25 @@
 - D15, 31-1 sc.6: «vier Fächer» angekündigt, im Text aber nur zwei genannt; Tropen und Gedankenfiguren stehen zuerst im Feedback der Übung, erklärt erst sc.7 (b). Klein.
 - D15, 31-2 sc.4: «Du kennst die Regel: Verse, die sich reimen, bekommen denselben Buchstaben». Ausdrücklich steht die Regel nicht in meinen Notizen (nur abba beim Sonett und «Kreuzreim (1. mit 3., 2. mit 4. Vers)»); wird im selben Satz erklärt. Klein.
 - D15, 31-2 sc.3: «Kadenz» als falsche Antwort, erklärt erst in sc.7 (b). Sc.6: «Waise, mit x oder w» wird gefragt, das Wort erst im Feedback erklärt (b); erratbar durch «Kind ohne Eltern». Sc.7: «männlich» wird gefragt, im Text stehen nur weiblich und reich (b); lösbar durch Ausschluss. Alles klein.
+- D16, 18-1 sc.3: gefragt «Was gehört in die Einleitung?», der Text sagt nur «Fünf knappe Angaben»; die fünf nennt erst die Antwort. Kein Problem dank 12-1 und 17-1. Klein. Sonst keine neuen Lücken (31-2 Prüfung: alles gelehrt).
+- D16, 24-1 Übung: «Replik» steht auf einer Kachel, vorher nicht in meinen Notizen; Klammer «(Rede einer Figur)» erklärt es gleich. Klein. 18-1 Prüfung: alles gelehrt.
+- D16, 33-1 sc.1: «Entfremdung und Identitätskrise» als Teil der richtigen Antwort, beide Wörter werden bis sc.8 nicht erklärt (a oder b, offen); lösbar durch Ausschluss. Klein bis mittel.
+- D16, 33-1 sc.1 Übung 2: Hypothese «ein Mensch zählt nur, solange er nützt» gefragt, bevor die Handlung (Lohn, Last) in sc.2 kommt (b); lösbar durch Ausschluss. Klein.
+- D17, 33-1 sc.9-10, letzte Fragen und Übung «build»: keine neue Lücke. «Entfremdung und Identitätskrise» (sc.1) wurde bis zum Ende der Geschichte nicht erklärt; ob es anderswo kommt, ist offen.
+- D17, 33-1 Prüfung: alles gelehrt, keine neue Lücke.
+- D17, 21-1: keine echte Lücke; «formale Gestaltung» wird erst in der Antwort benannt, durch Ausschluss lösbar. «mediale Umstände» (sc.6) wird nur mit einem Halbsatz erklärt. Klein.
+- D17, 21-1 Prüfung: alles gelehrt, keine neue Lücke.
+- D18, 26-1 sc.1-2 und Wiederholungsrunde: keine neue Lücke.
+- D18, 26-1 sc.3: falsche Option «ökonomische Idee über Basis und Überbau», Begriffe bis sc.6 nicht erklärt (a oder b, offen); durch Ausschluss gelöst. Klein.
+- D18, 26-1 sc.4: falsche Option «Füllmotiv» ohne Erklärung ausser «rein schmückend» in der Option selbst. Klein.
+- D18, 26-1 sc.3-6 und fünf Wiederholungsrunden: sonst keine Lücke.
+- D18, Korrektur: es waren sieben Wiederholungsrunden, nicht fünf; keine Lücke in allen.
+- D18, 26-1 sc.7: Basis und Überbau (falsche Option in sc.3) werden hier erklärt = b, später gelehrt. Klein.
+- D18, 26-1 sc.10: «Ökonomie und Kohärenz» als Kriterien von Eco nur in der Rückmeldung genannt, «Ökonomie» nicht erklärt (und verwechselbar mit der ökonomischen Basis in sc.7) = a. Klein.
+- D18, 26-1 Prüfung: alles gelehrt, keine neue Lücke.
+- D18, 11:31 Erklärübung 21-1 «Formale Gestaltung»: Musterantwort nennt «Erzählebenen»; der Begriff steht in keiner Notiz (a, soweit gesehen nie erklärt). Klein, nur Selbsteinschätzung.
+- D19, 34-1 sc.4: «Folgen für Gretchen» im Kerker: Gretchen und der Schluss von «Faust I» werden in der Szene nicht erklärt; durch Ausschluss lösbar. Klein (a, soweit gesehen).
+- D19, 27-1 sc.10: «Humanitätsideal der Weimarer Klassik» steht nicht in der Szene, war aber in 23-1/23-2 gelehrt; keine Lücke für mich. «Kein deus ex machina» in der Rückmeldung: gelehrt in 24-x. Szenen 1-12 sonst ohne Lücke.
+- D20, 27-1 Merkkasten: «Geschichtsfatalismus» und «Revolutionsterror» erscheinen erst im Merkkasten, das Wort Geschichtsfatalismus wird nirgends erklärt (nur über das Puppen-Zitat erschliessbar) = a. «Konvent» (sc.13) ebenfalls nicht erklärt = a. Klein.
+- D20, 10:36 35-1 sc.6: Die Optionen «rezeptionsästhetisch» und «werkimmanent-strukturalistisch» stehen da, bevor Leser- und Textorientierung in sc.8 erklärt werden = b. «strukturalistisch» wird in der ganzen Geschichte nicht erklärt = a. Klein, «Autor» in der Szene verrät die Lösung.
+- D21, 35-1 Prüfung: alle 12 Fragen durch die Geschichte gedeckt, keine Lücke.

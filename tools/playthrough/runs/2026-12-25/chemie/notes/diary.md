@@ -27,3 +27,12 @@ D12 (08.01.27): 4 h 58 min. Blocks 25-2, 29-2, 29-1 complete, 3 exams passed, pl
 ## Day 13, 09.01.27: 5 h 5 min, 3 exams passed
 03-1 finished (14/14), 03-2 complete (24/24, 14/14), 32-1 Alkane complete (19/19), 32-2 Alkene story scenes 1-4 (14/14). 216 of 216 answers right.
 Easy and a bit repetitive; the Alkane were new and logical. Hardest: counting atoms in the burning equations. The end of the day cut the Alkene story in the middle.
+## D14, 10.01.27
+5 h, 240 of 240 answers right, 3 exams passed (32-2 19/19, 33-1 15/15, 34-1 14/14), stories 33-1, 34-1, 34-2 read plus the rest of 32-2. End of the day: clues 31-1 3/3 (each from the first clue), explaining 03-2 2/2, marking 34-2 3/3.
+Felt easy, organic chemistry fits together well. Tiring: the same review questions several times within half an hour. Hard: "Homologe Reihe" and "amorph" in the explain exercises, never properly taught.
+## D15, 11.01.27 (so far, until 09:47)
+40 min on the app's clock: 34-2 exam 15/15, 20 review questions all right, 12-2 chain exercise 3/3. Easy start, no new story yet, many reviews of old basics.
+D15 (continued, 09:48-10:46): no new block, only six review rounds (30/30) and five exercises on old blocks (14-1 sort, 17-1 label, 34-1 explain, 13-1 wrong sentence, 14-2 estimate), all 100%. Easy, but always the same five review topics; I would like something new.
+- D15 (10:47-11:46, day not over): no story, no exam. Five review rounds (25/25) and exercises 12-1, 18-2, 01-1, 33-1 (explain), 01-2, all right. Easy, but always the same old topics; I am waiting for something new.
+- D15, 11:46-12:40 (day not finished, about 3 h 26 min): only old blocks: five review rounds (25 of 25; one tapped as "Guessing" by mistake) and exercises 18-1, 02-1, 02-2, 04-2 (all 3 of 3). No new block, no exam. Easy, a bit monotone; labelling the drawings and building the explanations was the nicest part.
+- D15, 12:40-13:35: 4 exercises (32-2 explain, 21-1 order, 04-1 gut feeling, 25-1 build) and 6 review rounds, all right (30 of 30 in the reviews). No new block, no exam. Easy, but by now tiring: I wait for a new story.

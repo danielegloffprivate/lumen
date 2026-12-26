@@ -159,3 +159,15 @@
 - D25 B02-2 scene 4 (small, b): "fällt im Nenner (ω₀² − ω²)² weg" although no Nenner has been shown yet; the whole amplitude formula comes only in scene 5 (never derived there). Did not hurt, the short formula is given.
 - D25 B02-2 scenes 5, 6, 11, 12 (small, a in this subject so far): A(ω), ω_R, tan φ and the t-growing solution are only given, not derived; a learner can calculate but not say why. No question needed it. Rest of the story, 02-1 trainer, reviews 10:00-11:10: no gap.
 - D25 06-1 explain, B02-2 block exam and trainer, reviews 12:11 and 12:26: no gap.
+- D25 B12-1 scene 10 (small, a so far): "Hauptachse" is only named with one example (Symmetrieachse), not explained, and why L and ω are not parallel for a schiefe Achse is only stated. The question could be answered from the text.
+- D25 B12-1 scene 12 (small, a so far): the wheel's horizontal L vanishes when it is tilted up; the scene only looks at the vertical part and does not say why the horizontal part need not stay constant, although scene 9 says L stays constant in Betrag and Richtung. Did not hurt the sums. Rest of 12-1 story and reviews 12:51, 13:13, 13:37: no gap (Kreuzprodukt known from 10-4, Drehimpuls from 11-2).
+- D25 18-1 proof, D26 12-1 mistake exercise and block exam, 02-1 explain, 38-1 guess exercise, review 09:08: no gap.
+- D26 B19-1 scene 7 (small to medium, a so far): "Es gilt tan α = bU/(2dU_B)" comes without any derivation (tan α = v_y/v₀ is not mentioned), and U_B is never introduced there; only scene 8 says "v₀ aus der Spannung U_B". The sums work by plugging in, but you do not understand where it comes from.
+- D26 B19-1, addition to scene 7: the story ended without a derivation of tan α (Remember only repeats the formula); scene 9 names U_B as Beschleunigungsspannung. So (a) inside this block. Rest of 19-1 story, 12-1 trainer, 31-1 mistake exercise and the reviews 09:57 to 11:16: no gap.
+- D26 46-1 mistake exercise, 19-1 exercise, block exam and trainer, review 12:14: no gap (tan α and y formula only plugged in).
+- D26 B19-2 scene 7, Practice 2 (very small, b): the parallel part of v at 60° needs v·cos α, but the splitting v·cos α / v·sin α is only drawn in scene 8. Solvable, because Zerlegung is known from earlier blocks. Rest of the 19-2 story and the reviews 12:34, 12:54, 13:26: no gap.
+- D26 02-2 explain, 19-2 next-line exercise (13:45 to 13:59): no gap.
+- D27 B19-2 block exam: no gap, all 19 taught before.
+- D27 reviews 09:34 and 09:40: no gap.
+- D27 41-1 proof exercise, 42-2 trainer, six reviews 09:48 to 10:42: no gap.
+- D27 41-2 guess, 19-1 explain, 40-2 mistake, 43-2 proof exercise, four reviews 10:50 to 11:30: no gap.

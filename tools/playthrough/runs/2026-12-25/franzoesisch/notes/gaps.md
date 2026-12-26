@@ -48,3 +48,4 @@
 - D17 28-1 scene 2 practice (very small, b): option "L'époque coloniale à Alger" is only explained in scene 3 (L'Étranger).
 - D17 23-1 explain exercise (small): the short definition of fonction d'auteur says "principe de classement dans un discours"; "discours" in this sense is not explained in my notes.
 - D18 28-1 sort exercise (small, a): "coup d'État de 1851" and "coron" are used without explanation; "député" too. Solved by common sense.
+- D19 30-1 scene 1 (small, a): "Tu te rappelles la grille : réagir à l'imprévu est un critère évalué." An assessment grid for the oral was never shown in any block in my notes, nor its other criteria. Not needed for the question, but one wonders what one missed.

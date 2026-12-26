@@ -1067,3 +1067,119 @@
 - L_x = r_y·p_z − r_z·p_y; L_y = r_z·p_x − r_x·p_z; L_z = r_x·p_y − r_y·p_x. Unit kg m²/s.
 - Examples: m 1, r (2,0,0), v (0,3,0): L (0,0,6). m 2, r (0,4,0), v (1,0,0): L_z = −8. m 3, r (2,1,0), v (1,4,0): 21. r (2,1,0), p (0,0,4): L (4,−8,0). r (0,0,3), p (2,0,0): only L_y = 6. r (3,0,2), p (0,5,1): L_x = −10.
 - L_z < 0: seen from above (+z) the body goes round the origin im Uhrzeigersinn.
+### 12-1 continued: scenes 5-8 (day 25; story not finished)
+- r starts at the Bezugspunkt: another point gives another L, so always name the Bezugspunkt.
+- General: L = r·p·sin θ, θ between r and p. Only the distance r·sin θ from O to the straight line of motion counts. Flying straight at O (θ 180°) or along the line through O: L = 0. A car driving straight past you HAS Drehimpuls (its line does not go through you). r 2, p 5, 30°: 5. p 12, r 3, 150°: 18.
+- Kreisbahn: v ⟂ r, so L = m·r·v = m·r²·ω (v = ωr). kg m²/s = N m s. 0,5 kg, 2 m, 4 m/s: 4. 0,2 kg, 1,5 m, ω 4: 1,8. Double v, same r: L double. Same ω, double r: 4 times (same v: only double).
+- Drallsatz: M = dL/dt (counterpart of F = dp/dt). Only an äusseres Drehmoment changes L; innere Kräfte don't change the total L. Constant M: Δt = ΔL/M (12 and 1,5 Nm: 8 s). Same M, same time on two wheels: same L, only different speed of turning.
+### 12-1 continued: scenes 9-12 (day 25; story not finished, scene 13 open)
+- No äusseres Drehmoment: L constant in Betrag AND Richtung. Innere Kräfte (between parts of the system, e.g. Motor in a Satellit) only shift Drehimpuls inside, total stays.
+- Starrer Körper: L = J·ω as parallel arrows only for turning about a Hauptachse (e.g. Symmetrieachse). Schiefe Achse: L and ω in general not parallel, even if it goes through the Schwerpunkt. ω always points along the axis.
+- Pirouette/Drehstuhl: J₁ω₁ = J₂ω₂. Arms in: J smaller, ω bigger; arms (Hanteln) out: J bigger, ω smaller, L the same. Umdrehungen pro s may replace ω (2π cancels). J 5 -> 2, 1,2/s: 3/s. J 4, ω 3, J₂ 1,5: 8 rad/s. J 3,6, 2 rad/s -> 4,5 rad/s: J₂ = 1,6.
+- Rad auf dem Drehstuhl: at first axis horizontal, chair at rest: vertical total L = 0. Tilt axis up: wheel gets L_R = J_R·ω_R, you + chair get −L_R: 0 = J_Rω_R + J_Pω_P, ω_P = −J_Rω_R/J_P (against the wheel's Drehsinn). 0,1·20, J_P 4: −0,5 rad/s. 0,2·30, J_P 5: 1,2 rad/s. Tilt back to horizontal: you stand still again.
+### 12-1 end: scene 13 and Remember (story finished day 25; exercise and exam still open)
+- Planet: Gravitation points to the Sonne, no Drehmoment about the Sonne, so L constant. Constant direction: feste Bahnebene (r and v always ⟂ L). Constant Betrag: dA/dt = L/(2m) constant = 2. Keplergesetz; near the Sonne faster. The distance does NOT stay the same. Komet m 2·10¹², L 8·10²⁷: 2·10¹⁵ m²/s.
+- Remember: L = r × p = m(r × v) for a Massenpunkt; give the Bezugspunkt; L = r p sin θ, Kreisbahn mrv = mr²ω; L = Jω for a Hauptachse; M = dL/dt; no äusseres Drehmoment: L constant in Betrag and Richtung.
+### Reviews day 25, 12:51-13:43 (three times 5/5)
+- Licht, 0,6c coming closer: f_B = f_S·√((c+v)/(c−v)) = 2·f_S. Radar, car driving away: tiefer, zweimal verschoben. Zugversuch 1845 (Buys Ballot): Quelle moved, Hörer still. Two waves, amplitude a, 120°: sum a. Two Taschenlampen: no feste Phasenbeziehung (not kohärent).
+- Euler: x_n = x₀ + n·h (1 + 3·0,2 = 1,6). y' = x + y, y(0) = 1, h 0,1: 1,1 then 1,22 (exact 1,2428). Plain sum of Residuen is no good measure (5, −5, 3, −3 gives 0); Quadratsumme for ŷ = 2x and (1|3), (2|4), (3|3): 1 + 0 + 9 = 10.
+- Grundgesamtheit = everybody you want to say something about, not those you ask. Einfache Zinsen: 1500 € at 4 %, 6 years: 1500 + 6·60 = 1860 €.
+### 18-1 proof exercise (day 25, 3 of 3)
+- Order for B of the lange gerade Draht: ∮B·ds = μ0I (Ampère, circle round the wire) -> B is equally big everywhere on the circle, so ∮B·ds = B·2πr -> set equal: B·2πr = μ0I -> B = μ0I/(2πr). Umfang counts, not the area πr²; 1/r, not 1/r²; r belongs in the Nenner. Double distance: half B.
+### 12-1 mistake exercise (day 26, 3 of 3)
+- Kreuzprodukt a × b: v₁ = a₂b₃ − a₃b₂; v₂ = a₃b₁ − a₁b₃ (the other way round, usual mistake!); v₃ = a₁b₂ − a₂b₁. Always a difference, never plus. (3,2,4)×(5,3,5): v₂ = 20 − 15 = 5.
+### 38-1 guess exercise (day 26, 3 of 3) and 02-1 explain (2 of 2)
+- Bäumchen, x = 1 to 5: x̄ = 3, Σ(x−x̄)² = 10, so b = (−2y₁ − y₂ + y₄ + 2y₅)/10. 25, 26, 33, 37, 39: 3,9 cm per year; 29, 33, 39, 48, 56: 6,9; 30, 44, 53, 62, 76: 11. Quick guess: (last − first)/4. Ausreisser at the edge count most.
+- ω_d = √(ω₀² − δ²) is the Kreisfrequenz in the Schwingfall (δ < ω₀, abnehmende Amplitude).
+### 12-1 block exam (day 26, 19/19; trainer still open)
+- J 2 -> 1, 5 rad/s: 10 rad/s. m 2, r 3, v 10: L = 60. m 2, r 0,5, v 3: L = 3. r 6, p 4, 30°: 12. r (1,2,0), p (3,0,1): L (2,−1,−6). r (−2,4,0), p (−4,1,0): L_z = −2 + 16 = 14.
+### 12-1 trainer (day 26, 3 of 3; block complete)
+- m 4, r 3, v 8: L = 96. J 6 -> 3, 3 rad/s: 6 rad/s. r (−3,−1,0), p (0,0,−2): L = (2, −6, 0).
+- Review: Regression (0|1), (2|5), (4|3): b = 4/8 = 0,5. Zinsfaktor q = 1,0125: i = q − 1 = 1,25 %.
+### Review 10:09-10:14 and 31-1 mistake exercise (day 26)
+- Doppelspalt dunkel: Δs = (k+½)λ; λ 600, k 1: 900 nm. 4000 Fr. at 2 %, 3 years: 4000·1,02³ = 4244,83. Tilgungsplan: 10 000 at 4 %, Annuität 2400: Zins 400, Tilgung 2000, new Restschuld 8000.
+- Euler mistake: h forgotten. y₁ = y₀ + h·y'₀: y' = 3y, y₀ 3, h 0,2: 3 + 0,2·9 = 4,8 (not 12).
+## 19-1 Geladene Teilchen im elektrischen Feld (scenes 1-2 of 9, day 26; story not finished)
+- Goal: speed after a Beschleunigungsspannung. Elektronenkanone: Kathode (−) glows and sets electrons free, nearly at rest; Anode (+). Feldlinien go from + to −.
+- Force on charge Q: F = Q·E; positive: in Feldrichtung, negative (electron): against it. Gewichtskraft of electrons is neglected. E = 5000 V/m, e = 1,60·10⁻¹⁹ C: F = 8·10⁻¹⁶ N.
+- Homogenes Feld: E equal everywhere, so a constant: a = (Q/m)·E; along the field lines straight and evenly faster. Q/m = spezifische Ladung; electron e/m = 1,759·10¹¹ C/kg. E = 2000 V/m: a ≈ 3,5·10¹⁴ m/s². Double mass, same charge: half a. Proton and electron: same size of force, electron accelerated more (small mass).
+### 19-1 continued: scenes 3-4 (day 26; story not finished)
+- Work of the field W = F·d = eEd = eU (E·d = U) becomes Bewegungsenergie: eU = ½mv² -> v = √(2eU/m); mass m = 2QU/v². Same charge and U: proton and electron have equal Bewegungsenergie (mass not in it).
+- v = √(2U·Q/m), from rest. Electron (m = 9,11·10⁻³¹ kg): 100 V: 5,93·10⁶; 250 V: 9,38·10⁶; 400 V: 1,19·10⁷; 1000 V: 1,88·10⁷ m/s. v ~ √U and √(Q/m): 9 times U gives 3 times v; 5 times v needs 25 times U (200 -> 5000 V).
+### 19-1 continued: scenes 5-6 (day 26; story not finished)
+- Ablenkplatten: beam flies across into a Kondensator. E = U/d, d in metres (cm : 100, mm : 1000); plates further apart: E, force, Ablenkung smaller. 300 V, 3 cm: 10 000 V/m; 400 V, 8 mm: 50 000; 200 V, 4 cm: 5000; 150 V, 6 mm: 25 000. U = E·d: 8000·0,025 = 200 V.
+- Quer to the field no force: x = v₀t, time in plates of length b: t = b/v₀ (5 cm, 2·10⁷ m/s: 2,5 ns). Along the field constant force, start v_y = 0: v_y = (QE/m)·t, y = ½(QE/m)t². With t = x/v₀: y = QE/(2mv₀²)·x². Parabel, like the waagrechte Wurf. For a circle the force would have to turn and always be ⟂ v.
+### 19-1 continued: scenes 7-8 (day 26; story not finished)
+- Austrittswinkel: tan α = b·U/(2·d·U_B); b plate length, d Plattenabstand, U Ablenkspannung, U_B Beschleunigungsspannung (gives v₀). α = tan⁻¹(...). Only U/U_B counts: both times the same factor, same angle. After the plates the electron flies straight on at angle α. b 4 cm, U 100, d 2 cm, U_B 1000: 0,1 -> 5,7°; b 5: 0,125; b 6, d 3, U 400, U_B 2000: 0,2 -> 11,3°. Half d and double U_B: unchanged.
+- Verschiebung at the plate end (x = b, E = U/d): y = QU·b²/(2mdv₀²); with v₀ from U_B Q/m cancels: y = U·b²/(4·d·U_B). b, d in cm gives cm. b 4, U 100, d 2, U_B 1000: 0,2 cm = 2 mm; b 5, d 2, U 160, U_B 2000: 2,5 mm. y ~ b² (3 times b: 9 times y); more U bigger, more U_B smaller. Electron and proton: same size, opposite direction.
+### Reviews day 26, 10:29 and 10:57 (5/5 each)
+- Doppelspalt d 3 µm, λ 500 nm, 30°: k = 3. Only particles: two bright lines. Fresnel added Interferenz: dark places behind a slit. Laufrichtung 35° to the wall: Reflexionswinkel 55°. Sparplan nachschüssig: 6000·1,04 + 700 = 6940. Ratentilgung 80 000, 8 years, 5 %: first year 10 000 + 4000 = 14 000. l₇₁ = l₇₀ − d₇₀.
+### 19-1 end: scene 9 and Remember (story finished day 26; exercise, exam open)
+- Less Ablenkung: raise U_B (Beschleunigungsspannung; faster electrons are in the field for a shorter time). More Ablenkung: raise U at the plates; longer plates too. Kürzere Platten, plates further apart, more U_B make it smaller. y ~ 1/U_B: 6 mm, U_B times 3 -> 2 mm.
+- Remember: F = QE, a = (Q/m)E; positive with the field, negative against; from rest v = √(2QU/m); quer: x = v₀t, y = ½(QE/m)t² -> Parabel; E = U/d; tan α = bU/(2dU_B); Gewichtskraft neglected.
+### Review day 26, 11:16 (5/5)
+- Particles at the Doppelspalt: Wellencharakter. 4 right, 3 down to a waagrechte Mauer: angle to the Lot tan α = 4/3, 53,1°. Sparplan 8·900 = 7200, Endwert 7724,67: Zins 524,67. Old Periodentafel too inexact for Rentenverträge: people live longer now.
+### 46-1 mistake exercise and 19-1 "Same on both sides" exercise (day 26, 3 of 3 each)
+- ggT = last remainder that is not zero, not the last quotient: (130, 91): 39, 13, 0 -> 13; (68, 20): 8, 4, 0 -> 4; (532, 238): 56, 14, 0 -> 14.
+- Rearrange from the outside inwards (plus with minus, mal with geteilt, square with root): ½mv² = QU -> m = 2QU/v², v = √(2QU/m); ma = QU/d -> U = mad/Q.
+### 19-1 block exam (day 26, 19/19; trainer open)
+- v from rest: 900 V: 17,8·10⁶ m/s; 1000 V: 1,88·10⁷. Double Q/m: √2 times v. a at 10⁴ V/m: 1,759·10¹⁵ m/s². 270 V, 9 cm: 3000 V/m. v_y = (QE/m)t. Angle b 6, d 4, U 100, U_B 3000: 0,025 -> 1,43°. y with b 2, d 3, U 250, U_B 2500: 0,333 mm.
+### 19-1 trainer (day 26, 3 of 3; block complete) and review 12:14 (5/5)
+- E = 430/0,05 = 8600 V/m; angle b 7, d 2, U 150, U_B 2500: 5,99°; y with b 4, d 2, U 300, U_B 2000: 3 mm.
+- Streifen: 650 nm, 0,26 mm, 4 m: 10 mm. L₁ = L₂: same speed, wave goes on without Knick. Rate at the start of the period: vorschüssig (Endwert times q). Annuität must be bigger than Kredit/years (30 000/6 = 5000). Every element examined: Vollerhebung (e.g. Volkszählung).
+### Review day 26, 12:34 (5/5)
+- d = λL/Δx: 600 nm, 2 m, 3 mm: 0,4 mm. Light in glass n 1,6: 1,88·10⁸ m/s. Rate for 15 000 in 6 years at 2 %: 2377,89. Annuität = S₀(i + Tilgung): 250 000·4 % = 10 000. Test destroys the piece (Streichhölzer): only a Stichprobe.
+## 19-2 Geladene Teilchen im Magnetfeld: Lorentzkraft (scenes 1-4 of 9, day 26; story not finished)
+- Fadenstrahlrohr: Spulen make a homogeneous B; an Elektronenstrahl perpendicular to it goes in a circle, never faster. Lorentzkraft acts on every MOVING charge, always ⊥ v and ⊥ B; on a charge at rest: none.
+- Never along the flight direction -> does no Arbeit, E_kin and |v| constant, only the direction changes. To make an electron faster: only an electric field. With senkrechter Einschuss: constant size, always to the same centre = Radialkraft of a circle.
+- F_L = |Q|·v·B·sin α, α = angle between v and B. ⊥: maximum, F = QvB (electron: evB). Parallel: 0. 1 µC, 100 m/s, 1 T: 10⁻⁴ N. 2 µC, 300, 0,5 T: 3·10⁻⁴ N. Electron 5·10⁶ m/s, 0,02 T: 1,6·10⁻¹⁴ N. B = F/(Qv): 6·10⁻⁴/(4·10⁻⁶·500) = 0,3 T.
+- Drei-Finger-Regel: Daumen = v, Zeigefinger = B, Mittelfinger = force. Positive: RIGHT hand; negative (electron): LEFT hand. Electron and proton: opposite deflection. Radius depends only on |Q|; the sign gives the Umlaufsinn. Proton to the right, B up: force out of the page to you.
+- Symbols: circle with dot = B out of the page to you (arrow tip); cross = into the page (feathers). Dot, positive to the right: force down; to the left: up. Cross, positive to the right: up; electron: down. Negative: reverse the result.
+### Review day 26, 12:54 (5/5)
+- Spaltabstand times 3: Streifenabstand /3. 60° from air into Diamant n 2,4: 21,2°. Saving 12 instead of 6 years for the same goal: rate smaller than half (Zins). Netz survey with 50 000 volunteers is worse than 1000 drawn by lot: Freiwillige verzerren, amount does not replace good Auswahl.
+### 19-2 continued: scenes 5-8 (day 26; story not finished, scene 9 open)
+- Lorentzkraft = Radialkraft: mv²/r = QvB -> QBr = mv -> r = mv/(QB) = v/((e/m)B); v = QBr/m; Q/m = v/(rB) (spezifische Ladung measured from r, v, B). r ~ v, r ~ 1/B (double B: half r).
+- e/m = 1,759·10¹¹ C/kg, m_e = 9,11·10⁻³¹ kg, e = 1,60·10⁻¹⁹ C. 10⁷ m/s, 1 mT: 5,69 cm; 6·10⁶, 2 mT: 1,71 cm; 2·10⁷, 2 mT: 5,7 cm. 3·10⁶, 0,5 T, 0,06 m: Q/m = 1·10⁸ C/kg.
+- Only U given: first v = √(2U·e/m), then r. 100 V: 5,93·10⁶ m/s, at 1 mT 3,37 cm; 200 V: 8,39·10⁶, 4,77 cm. r ~ √U: 9 times U = 3 times r.
+- Umlaufzeit T = 2πr/v = 2πm/(QB): v cancels; faster = bigger circle, same time. Electron at 1 mT: 35,7 ns. Double v: double r, same T.
+- v along the field lines: no force, straight on. Oblique: Schraubenbahn. Part ⊥ to B, v·sin α, gives the circle and its radius (and the force); part parallel, v·cos α, stays constant and pulls the path apart. 8·10⁶ at 60°: parallel 4·10⁶.
+- F = QvB·sin α, α measured from the field. 2 µC, 300, 0,5 T, 30°: 1,5·10⁻⁴ N. 5 µC, 400, 0,2 T, 45°: 2,83·10⁻⁴ N. Half the maximum force: α = 30°.
+### Review day 26, 13:26 (5/5)
+- d and L both doubled: Streifenabstand same. Same payment every month: Annuitätentilgung, price: more Zins in total. Telefonbuch: people without entry have chance 0, no real Zufallsauswahl. Einfache Verzinsung: i = (1/n)(K_n/K_0 − 1); 800 -> 1000 in 5 years: 5 %. Exponential: constant Faktor (4, 6, 9, 13,5: 1,5).
+### 19-2 end: scene 9 and Remember (story finished day 26; exercise, exam, trainer open)
+- Wien-Filter (Geschwindigkeitsfilter): E and B at the same time, ⊥ to each other; QE pulls to one side, QvB to the other. Equal for one speed only: v = E/B -> straight through the Blende. 10⁴ V/m, 10⁻³ T: 10⁷ m/s; 6000 V/m, 0,02 T: 300 000 m/s.
+- Faster than E/B: Lorentzkraft wins (grows with v, the electric one does not), deflected; slower: also deflected (electric force wins). Q and m cancel: filters by speed, not by mass or sign; a proton with the same v as the electron goes straight too (both forces reverse).
+- Remember: F_L = |Q|vB sin α; max for v ⊥ B, 0 for parallel; right hand positive, left hand negative; no Arbeit; r = mv/(QB); oblique: Schraube.
+### 02-2 explain (2 of 2) and 19-2 "write the next line" exercise (3 of 3) (day 26; 19-2 exam and trainer open)
+- Einschwingvorgang = gedämpfte Eigenschwingung at the start, dies away with e^(−δt); Erregerfrequenz ω = Kreisfrequenz of the outer force F₀ sin(ωt).
+- Solve for r: qvB = mv²/r | ·r -> qvBr = mv² | :v -> qBr = mv | :(qB) -> r = mv/(qB).
+### 19-2 block exam (day 27, 19/19; trainer still open)
+- Sums: 400 V, 2 mT: r 3,37 cm; 350 V, 4 mT: 1,577 cm; 16·10⁶ m/s, 3 mT: 3,03 cm. 9 µC, 500, 2 T, 60°: 7,794 mN; 4 µC, 200, 0,4 T, ⊥: 0,320 mN. U four times: r double. Same mass and v, opposite charge: same r, opposite Umlaufsinn. Circle, because the force has constant size and is always ⊥ v.
+### Reviews day 27, 09:34 and 09:40 (5/5 each)
+- Wavelength in a medium: λ_M = λ/n, so in Luft λ = n·λ_M: 1,4·450 = 630 nm (bigger in Luft). d = 2mδ: 4 kg, 1,5: 12 kg/s.
+- Euklid: old Divisor becomes the new Dividend, Rest the new Divisor. ggT(n, 0) = n because every number divides 0. Subtraktionsverfahren is slow for numbers of very different size (1000 and 3: over 300 subtractions, division: one step). 15 and 28 teilerfremd; 17 and 51: ggT 17.
+- Asking your own Volleyballteam about Sport: bad Auswahl, sporty people übervertreten. lg(0,01) = −2.
+- Einfacher Zins backwards: 2400, 30 in 5 months: 6 per month, 72 per year: 3 %. Stetig: i_eff = e^i − 1: 5 % -> 5,13 %, more than 5,1 % once a year.
+### 41-1 proof exercise and 42-2 trainer (day 27, 3 of 3 each)
+- Endwert derivation, order: add all rates E = r + rq + … + rq^(n−1) | times q | subtract the first line (almost all falls away): qE − E = rq^n − r | factor out E and r: E(q−1) = r(q^n−1) | divide by q−1. Works for every geometrische Summe. Wrong lines: E = r·n·q (each rate lies a different time, own power); qE − E = rq^n (the first rate r also stays); q^(n−1) in the numerator (highest power after multiplying is q^n).
+- Gemischt 1 year = C·v: 50 000, 2 %: 49 019,61. Todesfall 2 years, l 86 000, d 150 and 1100, 200 000, 5 %: 2652,53. Gemischt 2 years, l 93 000, d 500 and 1200, 70 000, 1 %: 68 624,41 (death in year 1 with v, year 2 and the 91 300 survivors with v²).
+### Reviews day 27, 09:48-10:42 (six times 5/5)
+- ln(x − 3) only for x > 3 (bracket must be positive). 3e^(2x) = 12 -> e^(2x) = 4 -> x = ln 4/2. (5e^x − 4)' = 5e^x. y(0)=3, y(2)=48: b² = 16, b = 4. Values 5 and 2: b = 0,4.
+- Time: 1000 -> 1500 at 3 %: 1,03^n = 1,5, n = ln 1,5/ln 1,03 = 13,72. Tripling at 6 %: 18,9 years. +60 % in 8 years with Zinseszins is 6,05 % a year, less than 7,5 % (dividing by years only for einfache Verzinsung). 5000 -> 5955,08 in 3 years: 6 %.
+- Einfach and Zinseszins are equal only after 1 period. 2000 at 0,4 % a month einfach, 20 months: 2160. Extra gain ≈ (m−1)/(2m)·i²: 4 %, m = 2: 0,04 Prozentpunkte. 10 % half-yearly: 10,25 % effective. 5 % monthly = 5,12 % effective, beats 5,1 % yearly. Monthly -> daily: only very little more, stetig is the upper limit.
+- ggT(210, 78) = 6. If t divides a and b and a = 5b + r, t also divides r = a − 5b. ggT(1, c) = 1: a third number never makes the ggT bigger.
+- Drawn n = 3 of 900: random but too small, not repräsentativ (needs similar composition AND enough size). Expected number = share · n (45 % of 160 = 72). Only with random samples can the error by chance be calculated.
+- Check a Zerlegung on paper: the two parts must add up to the vector, (2;−4) + (−2;−1) = (0;−5); lengths may not simply be added. 80 m/s at 15°: v_x = 80·cos 15° = 77,3.
+### 41-2 guess, 19-1 explain, 40-2 mistake, 43-2 proof exercise (day 27, all right)
+- Rate R = S₀·q^n·i/(q^n − 1), same each year: 250 000, 4 %, 20 years: 18 395; 350 000, 2 %, 30: 15 627; 300 000, 4 %, 20: 22 075. Control: R lies above the pure Tilgung S₀/n, but below Tilgung plus Zins of the first year.
+- Parabelbahn: Bahn of a particle that flies quer into a homogenes Feld. Austrittswinkel: angle of the Bahn when leaving the Kondensator, tan α = bU/(2dU_B).
+- Monthly interest: count the Laufzeit in months too. 6 % a year: i_rel = 0,06/12 = 0,005; 2 years n = 24, factor 1,005^24; 5 years 1,005^60 (wrong: exponent 2 or 5).
+- Standardabweichung of a Stichprobe, order: mean | deviations | square and add | divide by n − 1 (= Varianz s²) | square root. 17, 13, 17, 17: mean 16, sum 12, s² = 4, s = 2. 12, 9, 6, 12, 6: mean 9, sum 36, s² = 9, s = 3. Wrong: dividing by n (7,2), forgetting the root. s has the same unit as the values.
+- Verschiebungssatz proof: expand the bracket with the binomische Formel | split the sum, common factors in front | (1/n)Σx_i = x̄ | combine −2x̄² + x̄² = −x̄²: s̃² = (1/n)Σx_i² − x̄². First square the values, then take the mean.
+### Reviews day 27, 10:50-11:30 (four times 5/5)
+- 0,9^t = e^(λt): λ = ln 0,9 = −0,1054 (minus = Abnahme). Doubling at 4 %: log 2/log 1,04 = 17,67 years. Konformer Zins per period (1+i_eff)^(1/m) − 1, a little smaller than i_eff/m. Verzerrt: groups systematically too frequent, more people do not help.
+- Δv = after minus before: (3;0) -> (3;4): (0;4). (3;−2) -> (9;6) in 4 s: a_y = 8/4 = 2 m/s². F (5;2): angle to the x-Achse tan⁻¹(2/5) = 21,8°. 10 N and 24 N give 26 N: right angle (Pythagoras); 34 N only in the same direction.
+- v-t area = way: from rest to 10 m/s in 6 s: 30 m. With start speed: rectangle v₀t, triangle ½at². 54 km/h, 1 s Reaktion, brake 7,5 m/s²: 15 + 225/15 = 30 m.
+- 20 m/s straight up: back after 2·20/9,81 = 4,08 s. Scheitel at 18 m: Wurfweite 36 m. v₀ times 1,5: Weite times 2,25 (12 -> 27 m).
+- Circle: v at right angles to the Radius. Same Umlaufzeit: a = ω²r ~ r, half radius = half a; the mass changes only the force. ω = v/r = 7/0,35 = 20 s⁻¹.
+- x² + 1 at x₀ = 3: point (3|10), m = 6. x³ − 12x: slope 0 at x = ±2. B = 300e^(0,2t): B' = 0,2·B (only the number in the exponent counts).

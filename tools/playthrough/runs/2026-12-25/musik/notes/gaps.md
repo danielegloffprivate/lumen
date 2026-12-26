@@ -59,3 +59,7 @@
 - Day 17, block 41 sorting exercise, first card "Eine Zarzuela von Granados": the word Zarzuela was never explained; the name Granados is enough to sort. small. (a so far)
 - Day 17, block 41 sorting exercise 1 of 3, card "Eine Oper nach Puschkin von Mussorgski": the story had only Dargomyschski's Puschkin opera, this work of Mussorgski is not in my notes. The name is enough to sort. small. (a so far)
 - Day 18, block 41 exam Q2 and Q10: wrong options use "«Russalka» (Dvořák)" and "«Islamej»: eine virtuose Klavierfantasie aus Russland". Dvořák's Russalka and Islamej are not in my notes on this block. The right options were clear, no harm. (a so far)
+- Day 18, block 42 scene 7: question "Wie nennt man diese Schreibweise?" expects "Freie Atonalität" before the word was taught; solved by excluding the two others. small. (b, right after the answer)
+- Day 18, block 42 scene 8: the right option "Keine Tonart, aber auch keine Reihe" and its practice option "Die Suite op. 25" use the row and op. 25, both only explained in scene 9. small to medium. (b)
+- Day 18, block 42 end page "Remember" lists "Préludes (1909–12)" by Debussy; no scene mentioned them. small. (a so far)
+- Day 19, block 43 scene 4: wrong option "Generalbass, Ritornell und Terrassendynamik": Terrassendynamik is not in my notes from any block and is not explained here. The right option was clear, no harm. small. (a so far)

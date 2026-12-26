@@ -1145,3 +1145,305 @@
 - Angle, estimate first by the sign (positive spitz, negative stumpf, 0 right angle), then calculate: (−4;−1;−2),(−3;0;5): 2/(√21·√34) → 85,7°. (−1;4;−4),(−1;3;3): 1/(√33·√19) → 87,7°. (−2;1;2),(1;2;5): 10/(3·√30) → 52,5°.
 - Exam: (4;1),(1;−2) → 77,5°; (2;−8;−1),(8;−3;5) → 64,8°; |a|=5,|b|=1,120° → −2,5; a·b=4,a·c=−1: a·(b+2c)=2; (2;k)⊥(3;−1): k=6.
 - Orthogonal with k as the first Komponente: (1;−6) and (k;3): 1·k−18=0, k=18. (−6;6) and (k;2): −6k+12=0, k=2.
+### Trainer B69-1 (3/3) (day 25) – block B69-1 complete
+- Angle in the plane: (−1;1),(1;−2): −3/√10 → 161,57°. In space: (−4;−3;−2),(−6;6;−2): 10/(√29·√76) → 77,70°.
+### Reviews day 25 (09:09, 09:37, 09:55), 15/15
+- s(t)=1,5t² → v(t)=s'(t)=3t, v(8)=24 m/s. Scheitel of x²−8x+3: y'=2x−8=0 → x=4. f=¼x⁸ → 2x⁷, f'(−1)=−2. k=2f+g: k'(3)=2·4+(−9)=−1. −2x⁵ → −10x⁴. 7x−2x⁴ → 7−8x³.
+- (u·v)'(3)=u'v+uv'=5·4+2·(−1)=18 (not u'·v'). x²·x⁴ → 6x⁵ (check: x⁶).
+- Sinussatz: every side over the sine of the opposite angle. a=8, sin α=0,5, sin β=0,75: 16·0,75, b=12.
+- Biquadratisch: only x⁴, x² and a constant; 3x⁴=7x²−2 is (order it first), x⁴+2x−3=0 is not.
+- √(2x+10) defined for x≥−5; √(12−3x) for x≤4.
+## B70-1 Winkel aus Skalarprodukt und Beträgen (day 25, story complete 7/7; exercise, exam, trainer open)
+- Skalarprodukt: multiply components in pairs and add: a₁b₁+a₂b₂(+a₃b₃). Not crosswise. (2;3)·(4;−1)=5; (3;2)·(1;4)=11; (4;−2;1)·(−3;5;6)=−16; (−2;3)·(5;−4)=−22.
+- Betrag = length = root of the sum of the squares, in space the third component goes under the root too; just adding the components is wrong. (2;3): √13; (−2;1;5): √30≈5,48; (8;−1;4): 9.
+- Winkelformel: cos φ = a·b/(|a|·|b|). Top Skalarprodukt, bottom the PRODUCT of the Beträge (not the sum): (0;3;4),(2;−1;2): 5·3=15.
+- Four steps: Skalarprodukt, Beträge, einsetzen, cos⁻¹ (= arccos, always gives an angle between 0° and 180°). φ is between the arrows when both start at the same point.
+- (1;2),(3;1): 5/√50=1/√2 → exactly 45°. (3;2),(1;4): 11/(√13·√17)≈0,740 → 42,3°. (2;5),(3;1): 11/(√29·√10)≈0,646 → 49,8°. a·b=7, lengths 4 and 5: 0,35 → 69,5°.
+- Sign: a·b>0 spitz (<90°), =0 right angle, <0 stumpf (>90°). (1;−2;4),(3;0;−1): −1 → 94,0°. Stumpf for (k;1),(2;−6): 2k−6<0, so k=2 works, k=3 gives 0 = right angle.
+- Minus in front of the cosine: 180° minus the acute angle. cos30°=√3/2 → cos150°=−√3/2. cos40°≈0,766 → −0,766 belongs to 140°.
+- Right angle: Skalarprodukt 0, then φ=90° without calculating Beträge ((3;−9),(6;2): 18−18). In the plane: swap components, change one sign: (1;2),(2;−1).
+- Missing k: set the Skalarprodukt = 0. (k;1;2),(3;4;1): 3k+6=0, k=−2. (2;k),(3;−6): 6−6k=0, k=1. (5;k;−2),(2;−3;−1): 10−3k+2=0, k=4.
+- Rearranged: a·b=|a|·|b|·cos φ. 4, 2, 120° → −4 (60° → +4). 6, 2, 150° → −10,4.
+- Ungleichung von Cauchy-Schwarz: |a·b| ≤ |a|·|b|: the numerator is never greater than the denominator, so the cosine always lies between −1 and 1. cos φ=1,3 shows a calculation mistake. |a|=3,|b|=5: 16 impossible, −15 and 0 possible.
+- Grenzfall: formula only if both vectors are not the Nullvektor (Betrag 0 → 0 in the denominator, and it has no direction). Single zeros do no harm: (0;0;1),(1;0;0) → 90°.
+### B70-1 exercise (3/3), exam passed (19/19) (day 25) – trainer still open
+- Find the mistake: the denominator is the product of the Beträge. (5;12),(3;4): 63/(13·5)=63/65, not 63/(13+5). A cosine of 7/2 cannot be right.
+- Every component with its sign: (6;−1;1)·(1;4;2)=6−4+2=4.
+- Exam examples: (1;1),(−1;0) → 135°. (−1;−4),(−3;4): −13/(√17·5) → 129,1°. (3;4),(4;3): 24/25=0,96. (2;3),(4;−1) → 70,3°. (1;−3;2),(0;2;4) → 83,1°. (−2;1;5),(4;0;−3) → 147,1°. (1;6),(k;4) orthogonal: k=−24.
+### Review day 25 (11:00), 5/5
+- Produktregel: (2x+5)(x−1) → 2(x−1)+(2x+5)·1 = 4x+3. Height on c: h = b·sin α (10·sin 40°≈6,43).
+- √(x+4)+2=7: isolate first, √(x+4)=5, x=21, Probe. Replacing x² by z is called Substitution.
+- Die: "durch 3 teilbar" and "gerade": 1/3·1/2=1/6=P({6}), so independent.
+### Explain B61-1, trainer B70-1 (3/3), reviews day 25 (11:19, 11:32, 12:01, 12:26), 20/20 – block B70-1 complete
+- arcsin = Umkehrfunktion des Sinus, gives the Hauptwert z1 with sin z1=c. Periode = length after which the function repeats: 2π Sinus and Kosinus, π Tangens.
+- Trainer: |(0;2;−4)|=√20≈4,472. (−1;1),(1;4) → 59,04°. (2;4;−2),(0;4;0) → 35,26°.
+- (u/v)'=(u'v−uv')/v²: u=2, u'=3, v=4, v'=5 → 1/8 (wrong order gives −1/8). (5x+1)/(x+2): y'=9/(x+2)², y'(1)=1. (10/x)'=−10/x².
+- x⁴=36x²: factor out, never divide by x² (x=0 would be lost): −6; 0; 6. x⁴−29x²+100=0 → ±2, ±5. √(x+6)=−x: candidates 3, −2; Probe → −2 (negative candidates are not always wrong).
+- Unabhängig? Take P(A∩B) directly from the common results, then compare with P(A)·P(B); works with loaded dice too. {4,5,6},{2,4,6}: 1/3≠1/4, abhängig.
+- α=70°, β2=130° falls away, because the sum is over 180°. Additionsverfahren: coefficients to the kgV: 4 and −12 → first equation times 3.
+## B73-1 Parameterform, Richtungsvektor und Steigung (day 25, story complete 10/10 and last questions; exercise, exam, trainer open)
+- Direction between two points: Ziel minus Start, AB=B−A. A(−3|2), B(1|3): (4;1). A(1|1), B(4|7): (3;6). Backwards: B=A+AB: (−1|4)+(3;−6)=(2|−2).
+- Parameterform: x=a+λ·u. a = Stützvektor (Ortsvektor from the Ursprung to a point of the line), u = Richtungsvektor (along the line), λ = Parameter. Each λ gives exactly one point. Line through A and B: x=a+λ·AB; λ=0 is A, λ=1 is B, negative λ = backwards from A. A(2|−1), B(5|3), λ=2: (8|7).
+- Punktprobe: put the point in, calculate λ from each line. Same λ: on the line. Different λ: not on it. g: (−3;2)+λ(4;1): C(−5|1,5) λ=−1/2; D(5|4) λ=2, both on g. Find points: put in numbers, λ=3 → (9|5).
+- Cut with the y-Achse: set x=0, get λ, then y. (4;−1)+λ(−2;3): λ=2, y=5. P(10|−10) there: λ=−3.
+- Not eindeutig: any point of the line may be Stützpunkt, any multiple of u (not 0 times) may be the direction. u must not be the Nullvektor. (6;−9) ~ (−2;3) (factor −1/3). (5;−2) ~ (t;6): factor −3, t=−15. Same line? 1) directions multiples, 2) Stützpunkt of one lies on the other: (0;1)+λ(2;3) = (4;7)+λ(−4;−6).
+- In space the same form, with a third row for the height.
+- Steigung m=u_y/u_x (u_x≠0). (4;1): 1/4. (2;−6): −3. (−4;6): −1,5. Right and down = negative. Slope → direction: denominator on top, numerator below: −5/4 → (4;−5); 2 → (1;2). m=0,4, (10;y): y=4.
+- Parameterform → function: m=u_y/u_x, then Punktsteigungsform y−y0=m(x−x0). (2;5)+λ(2;8): m=4, y−5=4(x−2), y=4x−3. (3;1)+λ(2;−4): y=−2x+7. (1;1)+λ(1;−3): y=−3x+4.
+- Function → Parameterform: x=0 gives the Stützpunkt (0|n), m gives the direction. y=4x−3: (0;−3)+λ(1;4). y=−½x+3: (0;3)+λ(2;−1).
+- Parallel lines: same slope, same direction, another Stützpunkt. Parallel through (6|1): (6;1)+t(1;4). The name of the parameter (λ, t) does not matter.
+- Slope from two points: m=(yB−yA)/(xB−xA). A(1|2), B(5|5): 3/4. Then put a point into y=mx+q: 2=0,75·1+q, q=1,25 = place on the y-Achse; q is also called n or t. m=2 through (3|1): q=−5.
+- Angle with the x-Achse: tan α=m (Gegenkathete/Ankathete in the Steigungsdreieck), α=tan⁻¹(m), Arkustangens, calculator on DEG. 0,75 → 36,9°; 0,5 → 26,6°; 1,5 → 56,3°. m=1 is 45°, smaller slope = smaller angle. Falling line: use the Betrag: m=−2 → 63,4°, downwards. 30° → m≈0,58. tan α=1,2: 5 to the right, 6 up.
+- u_x=0, e.g. (0;5): parallel to the y-Achse, NO slope m (division by zero), e.g. through (3|−1),(3|6). u_y=0, e.g. (4;0): parallel to the x-Achse, slope 0 (exists).
+
+### B73-1 exercise (3/3), exam passed (18/18) (day 25) – trainer still open
+- To the form y=mx+q in 2 steps: 1) ausmultiplizieren, 2) move the number: y−2=−4(x−1) → y−2=−4x+4 → y=−4x+6. y−6=−2(x+1) → y=−2x+4. y+2=−4(x−1) → y=−4x+2. Then the slope can be read directly.
+- Exam examples: (−4;−2)+λ(2;−6): m=−3, n=−14. (1;2)+λ(2;3): y=1,5x+0,5. P(−7|−11) on (1;−5)+λ(−4;−3): λ=2 in both lines. Parallel to y=−2x+5 through (1|4): (1;4)+t(1;−2). y=3x−2: (0;−2)+t(1;3).
+### Repetition B102-2 (3/3), review day 25 (12:58), 5/5
+- Proof A, B unabhängig → A, B̄ unabhängig, reasons: P(A)=P(A∩B)+P(A∩B̄) (two parts, no overlap, so ADD, not multiply); solve for P(A∩B̄); put in the Unabhängigkeit; P(A) ausklammern; 1−P(B)=P(B̄). Wrong: P(A)−P(B) (only the part of B inside A is subtracted). In the same way for Ā and B, and Ā and B̄.
+- z²−4z+9=0: under the root (p/2)²−q = 4−9 = −5 → no real solution. (x²−5)·√x: Produktregel, both factors contain x.
+### Trainer B73-1 (3/3) (day 25) – block B73-1 complete
+- A(−3|0), B(−1|1): m=1/2. (−2;0)+λ(3;9): m=3, n=0−3·(−2)=6. (3;1)+λ(2;−4): y=−2x+7, n=7.
+
+## B73-2 Normalenform, Normalenvektor und Koordinatenform, "Das Laserschwert im Labor" (day 25, story complete 6/6; exercise, exam, trainer open)
+- Normalenvektor n = vector that stands senkrecht on the line. From the direction (d1;d2): swap the components and change ONE sign: (d2;−d1) (turns the arrow by 90°). (2;3) → (3;−2), check with Skalarprodukt 2·3+3·(−2)=0. (4;1) → (1;−4). Also −n and every other multiple except the zero vector is senkrecht.
+- Missing component: direction (−3;5), n=(10;k): −30+5k=0, k=6 (= 2·(5;3)).
+- Normalenform: n·(x−p)=0. P = Aufpunkt (Stützpunkt). Why 0: if X lies on the line, x−p points along the line, so it is senkrecht to n.
+- Punktprobe: n·(q−p)=0 → Q is on the line; any other value → not. P(3|1), n=(2;1), Q(1|4): (−2;3) → −4+3=−1, not on it.
+- Koordinatenform: ax+by=c with n=(a;b), c=a·x0+b·y0 (put P in). P(2|3), n=(−1;1): −x+y=1. P(3|4), n=(−4;1): c=−8. P(−2|5), n=(3;2): c=4. Punktprobe here: put x and y in and compare both sides. P(4|k) on 3x−2y=16: 12−2k=16, k=−2.
+- From two points A(x1|y1), B(x2|y2): n=(y2−y1; −(x2−x1)), then put A in for c, check with B. A(1|2), B(4|−1): d=(3;−3), n=(−3;−3), −3x−3y=−9; the whole equation may be divided by a number: x+y=3. A(1|3), B(4|5): 2x−3y=−7.
+- Reading ax+by=c: the numbers before x and y are the NORMALENVEKTOR (a;b), not the direction. Direction (b;−a). Slope m=−a/b if b≠0 (mind the minus). 2x+5y=10: n=(2;5), direction (5;−2), m=−2/5. 3x−2y=−1: m=3/2. 5x+2y=8: m=−2,5.
+- To y=mx+q: solve for y, divide EVERY term. 2x+5y=10 → 5y=−2x+10 → y=−(2/5)x+2. −6x+3y=12 → 3y=6x+12 → y=2x+4. 3x−4y=20 → −4y=−3x+20 → y=(3/4)x−5.
+- Parameterform → Koordinatenform: normal from the direction, put the Stützpunkt in. (4;1)+t(1;5): n=(5;−1), 5·4−1·1=19, 5x−y=19. (2;−1)+t(3;4): 4x−3y=11.
+- Koordinatenform → Parameterform: x=0 gives a point, direction (b;−a). 3x+4y=12: (0|3), (0;3)+t(4;−3).
+- Function → Koordinatenform: x and y on one side. y=5x+2 → −5x+y=2, n=(−5;1). y=−3x+4 → 3x+y=4, n=(3;1).
+- Slope from n: first make the direction, then divide. n=(6;−2): direction (−2;−6), m=3. n=(8;4): direction (4;−8), m=−2 (0,5 would be the slope of the normal itself).
+- In space (R³): infinitely many directions are senkrecht to a line, they form a whole Ebene. So no unique Normalenvektor and NO Normalenform for a line in space, only in the plane (R²). Direction (0,0,1): (1,0,0) and (0,1,0) are both senkrecht and not multiples of each other.
+
+### Reviews day 25 (13:32, 13:42, 14:11), 15/15
+- P(A)=0,6, P(B)=0,3, P(A∪B)=0,8: Schnitt = 0,6+0,3−0,8=0,1, product 0,18, not equal → abhängig. Storks and births: a relation in numbers does not prove a cause, a third thing (size of the village) can be behind both.
+- Same coefficient with the same sign → subtract the equations; opposite sign → add. Three equations with 3x, 4x, 6x: kgV 12, multiply 4x by 3. II'−I': 6z−(−2z)=8z. Multiply every term, also the right side.
+- Fraction bar acts like a bracket: (2x+6)/4=x−1 → 2x+6=4x−4 → x=5. x/3−2=5 times 3: x−6=15, x=21. Squaring both sides can change the Lösungsmenge: x=−1 → x²=1 has two solutions.
+### B73-2 exercise (3/3), exam passed (18/18) (day 26) – trainer still open
+- Parameterform → Koordinatenform in 4 lines: 1) n: swap the components, change ONE sign; 2) Normalenform n·(x−p)=0; 3) Skalarprodukt ausrechnen: ax+by−(a·x0+b·y0)=0; 4) move the number to the right side (sign changes). Probe: put the Stützpunkt in. (−5;4)+λ(−1;5): n=(5;1), 5x+y=−21. (1;2)+λ(1;3): n=(3;−1), 3x−y=1. (6;−1)+λ(−2;−3): n=(−3;2), −3x+2y=−20.
+- Typical mistakes: Richtungsvektor put into the Normalenform instead of the Normalenvektor; wrong sign in n (check: Skalarprodukt with the direction must be 0); sign of the number not changed when moving it.
+- Exam examples: (−4;5)+t(4;1): x−4y=−24. y=2x+1: n=(−2;1). 2x+5y=10: (0;2)+t(5;−2). −4x−2y=2: m=−2. P(−4|−5), n=(−2;5): c=−17. A(−1|3), B(0|−1), n=(−4;−1): −4x−y=1, m=−4.
+### Reviews day 26 (09:11, 09:33), 10/10; explain B73-1; repetition B05-1 (3/3)
+- sin z=0,6: Hauptwert 0,64 in Bogenmass (calculator on RAD; on DEG it shows 36,87).
+- sin60°+sin30°≈1,37 but sin90°=1: the sine of a sum is not the sum of the sines.
+- Sinussatz c=6, γ=25°, β=100°: α=55°, a=6·sin55°/sin25°≈11,63.
+- √(x+9)=x−3: x=0 or 7, Probe leaves 7. (x+1)/(x²−16): ±4 excluded, the numerator does not matter.
+- Biquadratisch: z=x², two brackets, read z, back to x²=…, roots with ±. x⁴−29x²+100=0: z=4 or 25, x=±2, ±5. x⁴−25x²+144=0: ±3, ±4. x⁴−34x²+225=0: ±3, ±5. Two positive z give four solutions for x.
+### Trainer B73-2 (3/3) (day 26) – block B73-2 complete
+- P(−2|−2), n=(−1;−5): c=2+10=12. −2x+y=3: m=2. A(−3|5), B(1|0), n=(−5;−4): c=−5, m=−5/4.
+### Reviews day 26 (10:04, 10:22, 10:44, 11:20), 20/20; repetition B05-3 (3/3); explain B70-1
+- sin(α+β)≠sinα+sinβ, counterexample 45° and 45° (1 against 1,41); if one angle is 0° it is true by chance. The Summenformel holds for all angles, also 150° and 80°. sin(β−α)=−sin(α−β).
+- a/sin α = 2R. Kosinussatz: a=6, b=9, γ=50°: c≈6,90 (do not forget the root); b=4, c=7, α=110°: cos negative, so it is added, a≈9,17. Correction part 2ab·cos γ (4, 5, 60°: 20); at 90° it is 0.
+- Bruchgleichung: isolate the fraction, then times denominator (allowed because the value that makes it 0 is excluded), then solve. 54/(x−5)−3=6: x=11. 3+24/x=6: x=8. −2−36/x=2: x=−9. 15/(x+2)−1=4: x=1. If you multiply at once, EVERY term gets the factor: 6/x−4=1 → 6−4x=x. x−12/x=4 → x²−4x−12=0 → −2; 6.
+- (x−5)/(2x+6): D=R\{−3}; numerator 0 is allowed.
+- √(x+1)=x−5: x=3 wrong because the right side is −2, a root is never negative.
+- Integer candidates of a cubic equation: all divisors of the constant term, also negative. x³+x²−8x−12=0: x=3. (x³+2x²−5x−6):(x−2)=x²+4x+3.
+- 120 persons, 20 and 8 Franken, 1920: 20·I−II → 12y=480, 40 children.
+## B76-1 Die Kreisgleichung aufstellen und lesen, "Der Brunnen im Schulpark" (day 26, story complete 9/9; exercise, exam, trainer open)
+- Circle = all points with distance r from the Mittelpunkt M. Mittelpunktsform: (x−x_M)²+(y−y_M)²=r². Reason: Pythagoras, Katheten x−x_M and y−y_M, Hypotenuse r. M(2|−3), r=5: (x−2)²+(y+3)²=25. M(−1|2), r=3: (x+1)²+(y−2)²=9.
+- Right side is r², not r: 36 → r=6; 2,25 → r=1,5.
+- Reading M: turn the sign in the bracket: (x+6)² → x_M=−6; (y+9)² → y_M=−9; only x² → x_M=0. Einheitskreis: circle around the Ursprung with radius 1: x²+y²=1.
+- Allgemeine Form: x²+y²+ax+by+c=0 (multiply out, everything to the left). a=−2x_M, b=−2y_M, c=x_M²+y_M²−r². M(2|−3), r=5: x²+y²−4x+6y−12=0. M(1|−2), r=4: c=−11. M(−3|5): b=−10. M(−2|4), r=3: c=11.
+- Way back: x_M=−a/2, y_M=−b/2, r²=x_M²+y_M²−c; a missing part is 0. x²+y²+4x−10y+13=0: M(−2|5), r²=4+25−13=16, r=4. −6x+2y−6: M(3|−1), r=4. −10x+4y+20: M(5|−2), r=3.
+- r known, c wanted: same equation solved for c. x²+y²−4y+c=0, r=5: M(0|2), 25=4−c, c=−21. x²+y²+8x+c=0, r=2: 4=16−c, c=12.
+- Quadratische Ergänzung (without formula): 1) order, number to the right: x²+6x+y²−4y=12. 2) take the number before x, halve it (3), square it (9): x²+6x+9=(x+3)²; the same for y (−2, 4). 3) add both numbers ALSO on the right: 12+9+4=25. 4) (x+3)²+(y−2)²=25 → M(−3|2), r=5. x²−8x: 16, (x−4)². y²+12y: 36, (y+6)². x²−6x+y²+10y=2: right side 2+9+25=36. x²+y²−2x+10y=10: +1+25=36, r=6.
+- Picture: square with side x plus two strips 3·x; in the corner a small square 3·3=9 is missing, then the big square with side x+3 is full. Strips 5·x: corner 25.
+- M and a point P on the edge: r²=squared distance: put P into the left side. M(2|−1), P(7|11): 25+144=169, (x−2)²+(y+1)²=169, r=13. In the brackets stands M, not P. M(0|2), P(6|10): x²+(y−2)²=100. M(−1|4), P(2|−1): right side 34. M(4|−3) through the Ursprung: (x−4)²+(y+3)²=25.
+- Two ends A, B of a Durchmesser: M = middle (average of the x, average of the y), r = half of AB. A(−1|2), B(7|8): M(3|5), AB=√(8²+6²)=10, r=5, (x−3)²+(y−5)²=25; Probe with A: 16+9=25. A(1|4), B(5|10): M(3|7). A(−2|3), B(6|−3): r=5. Other end: A(−4|1), M(1|3): (−4+x_B)/2=1 → x_B=6, B(6|5).
+- Position of a point: put it into the left side, compare with r² (not with r): smaller = innerhalb, equal = auf dem Kreis, greater = ausserhalb. (x−2)²+(y+3)²=25, P(5|−8): 9+25=34>25, ausserhalb. (x−1)²+(y−5)²=25, P(4|1): 9+16=25, on it. (x+1)²+(y−3)²=4, P(1|2): 5>4, ausserhalb.
+- Missing coordinate of a point on the circle: put in, root with ±, two values. P(5|k), (x−2)²+(y−1)²=25: 9+(k−1)²=25, k−1=±4, k=5 or −3.
+### Repetition B55-1 (3/3), B76-1 exercise (3/3), exam passed (18/18), trainer (3/3) (day 26) – block B76-1 complete
+- Rearranging: a²+b²=c² → a=√(c²−b²). Isosceles triangle with height h on c: s²=h²+¼c² → h=√(s²−¼c²); c=√(4s²−4h²) (first −h², then ·4, then root). Work from the outside inwards; the opposite of the square is the root.
+- Circle: M(0|−5), r=√2: x²+(y+5)²=2. x²+y²−8x+6y=0: M(4|−3), r=5 (c=0). M(−3|4), r=6: x²+y²+6x−8y−11=0. x²+y²−2x+c=0, r=3: c=1−9=−8.
+### Review day 26 (12:13), 5/5
+- sin15°=sin(60°−45°)=(√6−√2)/4≈0,2588. Height on a in the Kosinussatz picture: h=b·sin γ, floor piece x=b·cos γ (b=6, 30°: 3 and 3√3). Hauptnenner of 3/(4x)+x/6: 12x. Three equations: eliminate x from I/II and also with III, then two equations with y and z.
+### Review day 26 (12:25), 5/5
+- cos(α−β) has Plus: 0,6·0,8+0,8·0,6=0,96. a=3, b=5, γ=120°: c²=34+15=49, c=7. 1/x+1/3=5/6, ·6x: 6+2x=5x, x=2. (3x³−7x²+4x−4):(x−2)=3x²−x+2.
+### Explain B69-1 (day 26); reviews day 26 (12:51, 13:22), 10/10
+- Zwischenwinkel φ = angle between two vectors, always 0° to 180°. Skalarprodukt = a link of two vectors whose result is a real number.
+- cos(60°+30°)=√3/4−√3/4=0 (Minus with cosine of a sum). cos γ negative: γ stumpf (90° to 180°).
+- x+15/x=8, ·x: x²−8x+15=0, x=3 or 5. x+9/x=6: only x=3. 2x³−x²−5x−2=0 with solution 2: rest 2x²+3x+1, x=−1/2, −1. (x³−4x+a):(x−3) without rest: put in 3: 27−12+a=0, a=−15.
+- 3x−2y=4, 6x+ky=5: no solution for k=−4 (parallel, 0=3). x+3y=4, 2x+6y=10: 0=−2, no solution. Three equations: a triple must fulfil all three, x+y+z=4 alone is not enough.
+## B76-2 Tangenten an den Kreis, "Die Schleuder" (day 26, story complete 7/7; exercise, exam, trainer open)
+- Tangente touches the circle: exactly one common point, the Berührpunkt B. There it stands senkrecht (orthogonal) to the radius MB. So MB→ is a Normalenvektor of the tangent (vector perpendicular to a line). A stone let go in B flies along the tangent.
+- Direction of the tangent: swap the components of MB→, change one sign: (3;−1) → (1;3), check 3·1+(−1)·3=0. (6;8) → (8;−6), shortened (4;−3), slope −3/4.
+- Circle around the Ursprung x²+y²=r²: tangent in B: x_B·x+y_B·y=r². x²+y²=25, B(3|4): 3x+4y=25, y=−¾x+25/4. Backwards: 5x−12y=169 → B(5|−12) on x²+y²=169; Probe that B is on the circle: 25+144=169. 8x+15y=289, B(8|15): r²=289, r=17.
+- Cut with the y-axis: x=0. x+3y=10: y=10/3. x²+y²=100, B(−6|8): −6x+8y=100, y=12,5.
+- Shifted circle, M(2|1), r=10, B(8|9), MB→=(6;8): 6(x−2)+8(y−1)=100 → 6x+8y=120, y=−¾x+15. (Components of MB in front, M in the brackets, r² on the right.) M(1|1), r=5, B(4|5): 3(x−1)+4(y−1)=25, 3x+4y=32, k=−3/4. M(2|−1), r=5, B(5|3): 3x+4y=c, put B in: 15+12=27.
+- Or by slope: k_MB = y difference / x difference, tangent k=−1/k_MB (Kehrwert, change the sign), then c=y_B−k·x_B. M(2|1), B(8|9): k_MB=4/3, k=−3/4, c=9+6=15. M(−1|2), B(4|4): k_MB=2/5, k=−2,5.
+- How many tangents through a point: ausserhalb two, on the circle exactly one, innerhalb none (every line through it cuts the circle twice). x²+y²=25, Q(3|4): on it, one.
+- Construction from Q outside: Thaleskreis over MQ (Durchmesser MQ; all points from which MQ is seen under a right angle). It cuts the circle in the two Berührpunkte, because the angle MBQ is 90°.
+- Length of the tangent from Q to B (Pythagoras, right angle at B, MQ is the longest side): t²+r²=MQ², t=√(MQ²−r²). x²+y²=25, Q(10|5): √(125−25)=10. x²+y²=9, Q(4|3): √(25−9)=4. M(1|2), r=4, Q(9|3): √(65−16)=7.
+- Radius from a tangent = Abstand of M to it. M(2|1): waagrecht y=5: r=4; senkrecht x=−1: r=3. Slanted ax+by+c=0: r=|a·x_M+b·y_M+c|/√(a²+b²). M(2|1), 3x+4y+10=0: 20/5=4. M(1|−2), 5x+12y−7=0: |5−24−7|/13=2.
+- Polare: put a point Q OUTSIDE the circle (= Pol) into the tangent formula: you get not a tangent but the line through both Berührpunkte. M(2|−3), r=5, Q(5|−8): 3(x−2)−5(y+3)=25 → 3x−5y=46. Q(q|0), circle around the origin: q·x=r², a vertical line; Q(10|0), r=5: x=2,5. x²+y²=16, Q(4|6): 4x+6y=16; at x=1: y=2.
+- Tangents from Q, by calculation: 1) Polare. 2) solve it for x or y, put into the circle equation, solve the quadratic: two Berührpunkte. 3) for each one the tangent (tangent formula with B, or line through B and Q). x²+y²=25, Q(5|10): x=5−2y, 5y²−20y=0, y=0 or 4: B(5|0) and B(−3|4); tangents x=5 and −3x+4y=25. Q(7|1): y=25−7x, 50x²−350x+600=0, x²−7x+12=0: (3|4) and (4|−3).
+- Same x in B and Q: tangent senkrecht, x=number. Same y: waagrecht, y=number: Q(7|1), B(−2|1): y=1. Slope through Q(7|1), B(3|4): 3/(−4)=−0,75.
+- General formula (summary page of B76-2): tangent in B: (x−x_M)(x_B−x_M)+(y−y_M)(y_B−y_M)=r². With Q instead of B: the Polare.
+### B76-2 exercise (3/3), exam passed (19/19) (day 26) – trainer still open
+- Circle from centre and a vertical tangent: r = |x of the tangent − x_M|, because a Tangente has exactly the Abstand r from M. M(4|−3), x=1: r=3, (x−4)²+(y+3)²=9. M(1|2), x=6: r=5. M(−4|1), x=−5: r=1.
+- Exam examples: (x+1)²+(y+1)²=26, B(−6|0): k_MB=−1/5, k=5, c=30. x²+y²=13, B(−2|3): k=2/3, c=13/3. x²+y²=50, B(−5|5): y=x+10. Polare M(−1|3), r=4, Q(−4|0): −3(x+1)−3(y−3)=16 → −3x−3y=10. x²+(y−5)²=25, B(3|1): 3x−4y=5. 4x−3y=25 touches x²+y²=25 in B(4|−3). Q(5|−8), B(2|−8): y=−8.
+### Review day 26 (14:14), 5/5
+- 2x³=18x: bring all to one side, 2x(x²−9)=0: −3; 0; 3. Dividing by x loses the 0. Staircase system: solve from below (3z=9, then y, then x). Taxi: price per km = slope, Grundgebühr = Achsenabschnitt: 3,5x+6. 2·(−3)⁴=162. Pythagoras only with a rechten Winkel.
+### Trainer B76-2 (3/3) (day 27) – block B76-2 complete
+- x²+y²=52, B(−4|−6): −4x−6y=52 → k=−2/3, c=−26/3. (x+3)²+(y+3)²=10, B(0|−2): k=−3, c=−2. Polare M(−3|3), r=3, Q(−6|0): −3(x+3)−3(y−3)=9 → −3x−3y=9 (d = r² plus what the brackets bring to the other side).
+### Review day 27 (09:08), 5/5; repetition B05-2 (find the mistake, 3/3)
+- Angle (1;2;2),(2;−1;2): 4/(3·3), 63,6°. (2;k)⊥(3;−1): k=6. sin z=0,6: z₂=π−0,6435≈2,50. a·b=4, a·c=−1: a·(b+2c)=2. Distance (1|0|2),(3|3|8): √(4+9+36)=7.
+- √(x+21)=x+1: x²+x−20=0 → 4, −5; Probe: only 4. √(x+31)=x+1: only 5. √(4x−20)+6=8: first isolate, √=2, 4x−20=4, x=6; never square a sum term by term.
+## B82-1 Gerade in Parameterform aus zwei Punkten (3D), "Die neue Seilbahn" (day 27, story complete 7/7, 25/25, last questions 5/5; exercise, exam, trainer open)
+- Line = Startpunkt + Pfeil (direction): x=a+λ·u, λ∈ℝ (also negative). a = Stützvektor (Ortsvektor of the Aufpunkt), u = Richtungsvektor (stands at the parameter), λ = Parameter. Each λ gives exactly one point; λ=0 is the Aufpunkt.
+- Line through A and B: a=OA, u=AB=B−A (Spitze minus Fuss). A−B points back from B to A (typical mistake); mind the signs: 0−(−1)=+1. A(−1|1|−3), B(0|3|4): AB=(1;2;7), h: x=(−1;1;−3)+λ(1;2;7). λ=−2: (−3|−3|−17). A(2|0|1), B(5|4|−1): AB=(3;4;−2).
+- Ortsvektor OB: from the Ursprung O to B, same numbers as the point; usually does not point from A to B, so not a direction. B=A+AB: (1|4|−2)+(3;−2;5)=(4|2|3).
+- Punktprobe: put the point in, λ from one row, check in the other rows. On the line only if ONE λ (same sign too) fits all rows; one wrong row is enough for "not on it". P(1|5|11) on h: λ=2, yes. Q(2|7|17): λ=3 gives z=18, no.
+- The form is not unique: every point of the line may be the Aufpunkt. Same Richtungsvektor + Aufpunkt lying on the line (Punktprobe) = same line. Do not swap Stütz- and Richtungsvektor. (2;−1;4)+λ(−3;2;1) = (8;a;2)+λ(−3;2;1): λ=−2, a=−5.
+- Only one coordinate known: λ from that row, put it into the others. h, y=11: λ=5, (4|11|32). (2;0;1)+λ(3;4;−2), z=−5: λ=3, x=11. Boden: z=0: (1;2;6)+λ(2;1;−3): λ=2, y=4.
+- In the Ebene: two rows. A 0 in the direction is allowed: that coordinate stays constant. A(4|1), B(4|6): (4;1)+λ(0;5), x is always 4. A line needs one Richtungsvektor, an Ebene (plane) two, because it is a surface.
+### Reviews day 27 (09:41, 09:55), 10/10
+- sin z=√2/2: 45° and 180°−45°=135° (315° wrong, sine negative there). Steigung 8 %: tan α=0,08, α≈4,6°. cos(3x−30°)=1: inside 0°, x=10°. Skalarprodukt needs equally many components. lim x→0 (5eˣ−2)=3. |x| at the tip: stetig, not differenzierbar. Both sides → 4 but f(5)=3: Grenzwert 4, unstetig.
+### Explain B76-1 (day 27)
+- Radius: Abstand jedes Kreispunkts vom Mittelpunkt. Allgemeine Form: ausmultiplizierte Kreisgleichung x²+y²+ax+by+c=0.
+### B82-1 exercise "find the mistake" (3/3), exam passed (19/19), trainer (3/3) (day 27) – block B82-1 complete
+- AB: Endpunkt minus Anfangspunkt, negative coordinates in Klammern: A(6|−2), B(2|5): x=2−6=−4, y=5−(−2)=7 (typical mistake 5−2=3).
+- Point with given x on line AB: first u=AB, then λ from the x-row. A(4|2|0), B(5|−1|−2), x=6: u=(1;−3;−2), λ=2, P(6|−4|−4). λ=−1 means one arrow backwards: (1;3;3)−(4;−1;−2)=(−3|4|5).
+- Punktprobe with two different λ: R(3|1) on (−3;2)+λ(4;1): x gives 1,5, y gives −1, no. A(2|5), B(2|−1): u=(0;−6).
+### Reviews day 27 (10:51, 11:03), 10/10
+- sin z=c, z1=40°, twin 140°, with k=−1: 140°−360°=−220°. sin z=−0,6 in [0,10π): 5 periods, 2 each, 10 solutions. Period of sin(5x+20°): 360°:5=72° (the shift changes nothing). cos(ax) with period π/3: 2π/a=π/3, a=6.
+- Right angle at B: BA·BC=0; A(2|0), B(4|3), C(7|y): −6−3(y−3)=0, y=1.
+- Limit: the value at the place itself does not count; not defined at 2 says nothing about the limit there. Jump: f=x² for x≤2, 3x+1 for x>2: 7−4=3. Check every seam: values left and right equal = stetig.
+## B82-2 Ebene in Parameterform aus drei Punkten, "Das schräge Grundstück" (day 27, story complete 10/10; exercise, exam, trainer open)
+- Three points fix an Ebene (like a table with 3 legs), if they are not on one line. AB = B − A, "Spitze minus Fuss", each coordinate. A(1|0|3), B(0|2|1), C(2|2|4): AB=(−1;2;−2), AC=(1;2;1). Back: C = A + AC: (2|5|−1)+(−3;1;4) = (−1|6|3).
+- Parameterform: x = p + s·u + t·v, s and t any real numbers. p = Stützvektor (Ortsvektor OA, from the Ursprung to the Aufpunkt), u=AB and v=AC = zwei Richtungsvektoren (Spannvektoren idea: they span the surface). Aufpunkt Q: take QP and QR (both start at Q), not the Ortsvektoren OP, OR. If A is the Ursprung, p is the Nullvektor and is left out. s=t=0 gives the Aufpunkt.
+- Example E: x=(1;0;3)+s(−1;2;−2)+t(1;2;1).
+- Point for given s, t: row by row. (2;0;1)+s(1;3;−1)+t(−2;1;4), s=2, t=−1: z=1−2−4=−5.
+- u and v must not be kollinear (no Vielfache), otherwise they span only a Gerade. Points on one line: AC=k·AB in all rows, also negative or fractional k → no Ebene. A(0|1|2), B(1|3|3), C(4|9|6): k=4. A(2|0|1), B(4|−1|4), C(8|y|10) on a line: AB=(2;−1;3), k=3, y=−3. With (0|0|0),(1|2|3): (2|4|5) gives an Ebene; (3|6|9), (−1|−2|−3), (0,5|1|1,5) do not.
+- Kreuzprodukt (two vectors in space → a third): u×v = (u2v3−u3v2 ; u3v1−u1v3 ; u1v2−u2v1). Not the Nullvektor → they span an Ebene = linear unabhängig. = Nullvektor → kollinear (same or opposite direction), no Ebene. (−1;2;−2)×(1;2;1) = (2+4; −2+1; −2−2) = (6;−1;−4). Third component of (1;2;0)×(3;1;2) = 1·1−2·3 = −5.
+- Kürzen: only Richtungsvektoren, all entries by the same number, NEVER the Stützvektor (it leads to a fixed place). (−20;−20;10):10=(−2;−2;1). (15;10;20):5=(3;2;4). (−18;30;12): ggT 6 → (−3;5;2). An Ebene has many Parameterformen (other Aufpunkt, other directions); often you cannot see without calculating whether two are the same. (10;20;30)+s(10;0;20)+t(0;5;5) = (10;20;30)+s(1;0;2)+t(0;1;1).
+- Punktprobe: 3 equations, 2 unknowns. Two rows give s and t, the third is the Kontrolle. Left the row of the Ebene, right the coordinate of the point. P(2|6|3) in E: 1−s+t=2, 2s+2t=6, 3−2s+t=3 → t−s=1, s+t=3, add: 2t=4, t=2, s=1; z: 3−2+2=3 ok, P is in E. Q(2|6|4): z gives 3, not 4: Widerspruch, not in E.
+- Coordinate missing: P(3|6|z) in (1;0;2)+s(1;1;0)+t(0;2;1): s=2, t=2, z=4.
+- Two rows can say the same (s−t=1 and 3s−3t=3; one is a multiple of the other): not enough, take the third row: s+t=5 → s=3, t=2.
+- Only a piece (parallelogram/rectangle): s,t in [0;1]. Corners: (0,0)=A, (1,0)=B, (0,1)=C, (1,1)=D the 4th corner. Middle: s=t=0,5. s=1,2, t=0,4: in the Ebene but beside the Grundstück. A(15|12|0), B(90|12|0), C(15|72|2): E: (15;12;0)+s(75;0;0)+t(0;60;2); D(90|72|2); s=0,2, t=1: (30|72|2).
+### Reviews day 27 (11:29, 11:49), 10/10
+- cos z=c, |c|<1: two solutions per period, z1 and 2π−z1. sin(2x+10°)=1/2 in [0°,180°): 10°, 70°. |(6;−2;3)|=7. ax+2 (x≤3), x+8 (x>3) stetig: 3a+2=11, a=3. Different formulas do not disturb the Grenzwert, only different arrival values do. Pol: Nenner 0, Zähler not 0, no finite limit.
+- Correction to B82-2: the word "Spannvektoren" above did not stand on the screen; the app says only Richtungsvektoren, they "spannen die Ebene auf".
+### Repetition B26-1 find the mistake (3/3); B82-2 exercise put in order (3/3) (day 27)
+- lim x→6 (x²−36)/(x−6): x²−36=(x−6)(x+6), NOT (x−6)². Kürzen → x+6 → 12. (x²−25)/(x−5), x→5: 10.
+- Order for the Ebene: 1. Stützvektor p=OA, 2. first Spannvektor u=AB, 3. second Spannvektor v=AC, 4. check u×v ≠ 0 (not parallel), 5. put all into the Parameterform. Spannvektoren = the two Richtungsvektoren u, v; Stützpunkt = Aufpunkt. Mistakes: coordinates added instead of subtracted; Ortsvektoren of B and C used instead of AB, AC. A(5|−4|−4), B(3|2|6), C(−3|0|4): AB=(−2;6;10), AC=(−8;4;8). s=1,t=0 → B; s=0,t=1 → C.
+### Review day 27 (12:39), 5/5; B82-2 exam passed (19/19) (day 27) – trainer still open
+- 3 sin(2x)=2 in [0;1]: sin(2x)=2/3, z1=0,730, x1=0,36; twin x2=(π−z1)/2=1,21 is outside. (x²−49)/(x+7), x→−7: x−7 → −14. f→6, g→−2: f·g−g → −12+2=−10. f stetig, f(1)=−3, f(5)=4: at least one Nullstelle (could be three), nothing more is sure. f(x)=12: no Nullstelle.
+- Exam examples: A(4|1|1), B(3|4|4), C(7|−8|−8): AC=−3·AB → no Ebene. Aufpunkt = Ursprung: Stützvektor may be left out. The Richtungsvektoren need not be senkrecht. (−2;−4;3)+2(−3;−3;1)+1(−1;2;3)=(−9;−8;8).
+### Explain B73-2, trainer B82-2 (3/3) (day 27) – block B82-2 complete; reviews day 27 (13:24, 13:34, 13:54, 14:18), 20/20
+- 2sin(2x−60°)=1 in [0°,180°): z=30° → 45°, z=150° → 105°. 1/(x−2) at 2: links −∞, rechts +∞. −4/x²: both sides −∞. stetig on [a,b]: surely a largest and a smallest value (Knicke allowed, no Nullstelle needed).
+- ε-δ idea: tolerance ε in the height is given, you look for the tolerance δ at x (how near x must be). x·sin(1/x) near 0 cannot be drawn, only the exact definition helps.
+- f(x)=mx, no number at the end: proportional (Proportionalität). Steigung (−2|1),(4|−8): −9/6=−1,5. −x⁷ has Wertebereich ℝ (odd exponent, also with a minus). Pythagoras proof: big square side a+b, inner one side c; 5,12,13: 17 and 13. Normalenvektor is never the zero vector.
+- Trainer: E: (2;2;−3)+s(0;3;1)+t(−3;1;0), s=t=−1: (5;−2;−4). A(1|−2|3), B(2|0|5), C(3|2|7): AC=2·AB → on one line, no Ebene. P(4|5|7) in (4;−1;−1)+s(−1;2;3)+t(−1;−1;−1): −s−t=0, 2s−t=6 → s=2, t=−2, check z: 7.
+## B74-1 Lage zweier Geraden in der Form y = mx + t, "Die Karte der Kreuzungen" (day 27, story scenes 1–6 of 12 so far)
+- y=mx+t: m = Steigung (the number before x, wherever it stands: 3−2x has m=−2), t = y-Achsenabschnitt (here t, elsewhere n or q): at x=0, y=t.
+- Same m, different t: echt parallel, no common point (2x+1 and 2x−3). Different m: exactly one Schnittpunkt S. Goal of the block: identisch, parallel or schneidend from m and t.
+- Schnittpunkt: 1. f(x)=g(x) (at S both have the same y). 2. all x on one side, numbers on the other, divide by the number before x. 3. put x in one of the two equations (either one) → y. 4. Probe with the other equation: must give the same y; if not (7 and 8), x is wrong. 5. write S(x|y). 3x+2=2x+5: x=3, y=11, S(3|11). 3x−9=−3x+6: x=2,5, y=−1,5. 2x+5=−x−1: x=−2, y=1.
+- Fractions: multiply the WHOLE equation by the Nenner, also the numbers without a fraction. −(2/5)x+4/5=3x−6, times 5: −2x+4=15x−30, 34=17x, x=2, S(2|0). (1/2)x+1=2x−5: x=4. (2/3)x−1=−x+9, times 3: 2x−3=−3x+27, x=6.
+- Formula: x_S=(t2−t1)/(m1−m2): on top 2 minus 1, below 1 minus 2 (reversed order). Only if m1≠m2, otherwise division by zero. y_S by putting x_S in. 5x−4, 3x+6: 10/2=5, y=21. 3x+1, −x+9: 8/4=2. 6x+2, 2x−10: −12/4=−3.
+### B74-1 scenes 7–12, story complete (day 28), 37/37, last 5/5; review 09:13 5/5
+- Same t, different m: they cross on the y-Achse at (0|t), x_S=0. 4x+2, −x+2: (0|2). 7x−3, −2x−3: y=−3.
+- Gleichsetzen, x falls out: true statement (4=4) → identisch, unendlich viele common points (same m, same t). False statement (2=7) → no Schnittpunkt, echt parallel. 4x+1 and 2a·x+1 identisch: 2a=4, a=2.
+- Parallel to a line through P: take the same m, put P in to find t. Parallel to −2x+5 through (3|1): 1=−6+t, t=7. To 4x−1 through (2|3): t=−5. To −3x+1 through (−2|4): 4=6+t, t=−2.
+- Missing slope: the Schnittpunkt lies on both. t=−3, crosses y=x+1 at x=2: y=3, 3=2m−3, m=3. t=−1, crosses 2x+1 at x=1: S(1|3), m=4.
+- Bring to y=mx+t: take the x-term to the other side, divide EVERY Summand. 4x+2y=10: y=−2x+5. 6x+3y=12: y=−2x+4. Brackets first: y−4=3(x+2) → y=3x+10.
+- Prices are lines: A 3 per trip, B 20 Abo + 1 per trip: 3x=20+x, x=10 the same; after it the Abo is cheaper (12: B 32, A 36). 5x=24+2x: x=8.
+- Review: 3x−4y=20: y=(3/4)x−5. Normal (8;4): direction (4;−8), m=−2. lim x→3 (x²+x−12)/(x²−2x−3)=(x+4)/(x+1)=7/4.
+### Repetition B96-1 (guess, 3/3), explain B82-1 (2/2) (day 28); B74-1 exercise, exam, trainer still open
+- Kreisdiagramm: part : whole · 360° (1 % = 3,6°). 574 of 1400 = 41 % → 147,6°; 432 of 800 = 54 % → 194,4°; 756 of 1200 = 63 % → 226,8°.
+- Verbindungsvektor AB = B − A, the arrow from A to B. Richtungsvektor u gives the direction of the line, e.g. AB.
+### B74-1 exercise guess (3/3), trainer B65-1 (3/3), B74-1 exam passed (19/19) (day 28); trainer B74-1 still open
+- Abo/Jahreskarte: visits until both cost the same = price of the card : price difference per visit (each visit saves the difference). 18 per visit or 200 + 8 per visit: 200/10=20. 190/(12−7)=38. 324/(16−7)=36.
+- 2a − b with a=(4;−5), b=(1;0): (7;−10), Betrag √149=12,207.
+### Review day 28 (10:34), 5/5; trainer B74-1 (3/3) – block B74-1 complete
+- Review: (4;−2;1)·(−3;5;6)=−12−10+6=−16. AB from A(2|−5) to B(−4|3)=(−6;8). lim x→−2 (x²+9x+14)/(x+2)=x+7=5. Huge numbers in a Wertetabelle test a Grenzwert at infinity.
+- Trainer: 3x+6, −4x−1: S(−1|3). (1/2)x+1, −x−2: S(−2|0). Formula x−7, 3x+3: x=10/(−2)=−5, y=−12.
+### Reviews day 28 (10:47, 11:01, 11:20, 11:44, 12:06, 12:22), 30/30; repetition B30-2 (hit the curve, 3/3), explain B82-2 (2/2)
+- Hyperbel from (px+q)/(x−u): u = Nennernullstelle, v = number before x (top : bottom), a from one value, e.g. f(1). (−2x+2)/(x+1): u=−1, v=−2, f(1)=0 → 4/(x+1)−2; Probe −2(x+1)+4 = Zähler. (−3x+3)/(x−2) = −3/(x−2)−3.
+- Gebrochenrational: polynomials above and below, x below (eˣ above: no). Leitkoeffizient = number before the highest power, whatever the order (5x²+3−8x³: −8). Nennergrad of 4x−7x⁵+2: 5. Definitionslücken x²+3x−18=(x+6)(x−3): −6; 3. (x²−36)/(x−6) = line y=x+6 without the point (6|12).
+- (−2;3)·(5;−4)=−22. |(8;−1;4)|=9. Nenner of the Winkelformel = product of the Beträge (5·3=15); it fails with the Nullvektor. Skalarprodukt positive: angle under 90°.
+- ax+by=c: c by putting a point in; P(−2|5), n=(3;2): 4. Slope m=−a/b: 5x+2y=8: −2,5. Line x=a+λu cuts the y-Achse: set x=0: (4;−1)+λ(−2;3): λ=2, y=5.
+- Limits: x³ → −∞ for x→−∞; 7−4eˣ → 7 for x→−∞; 100−2eˣ → −∞ for x→+∞; (5x²+2x)/(4x²+8) → 1,25. Strongest for big x: x in the exponent, weakest: x under a Wurzel.
+- Road: 15 % = 15 m up per 100 m waagrecht, m=0,15=tan α. Identität: m=1, n=0. (−2)⁻³=−1/8.
+- Ebene: Parameter = the two real numbers s and t, each pair gives one point; Spannvektoren u, v span the plane.
+## B74-2 Lage zweier Geraden in Parameterform, "Im Kontrollturm" (day 28, story complete, 13 scenes, all right, last 5/5; exercise, exam, trainer still open)
+- x→ = p→ + s·u→: Stützvektor p (from the Ursprung to a point of the line), Richtungsvektor u (where it runs), Parameter s. s multiplies only u: (4;0)+s(1;3), s=2: (6|6).
+- ALWAYS first: are the Richtungsvektoren kollinear (one a multiple of the other, the SAME k in every row)? (−4;−2)=−2(2;1) yes. (1;3),(2;5): 2 and 5/3, no. (6;−9)=k(−2;3): k=−3.
+- Missing number: k from the complete row first (in the other row k and a are both unknown). (3;a),(6;10): k=2, 2a=10, a=5. (4;a),(−6;9): k=−1,5, a=−6.
+- Kollinear → identisch or echt parallel, decided by the Punktprobe: put a point of g into h. Same t in every row → on it → identisch. Different t → contradiction → echt parallel. g=(1;2)+s(2;1), h=(5;4)+t(4;2): t=−1, −1 → identisch. h=t(−4;−2): t=−1/4, −1 → parallel. (0|1) in (2;5)+t(2;8): −1; −0,5 → not on it. (−4|−13) on (2;−1)+t(3;6): t=−2.
+- Identisch wanted, number missing: the point must lie on g. g=(0;3)+s(1;−2), point (2|q): s=2, q=−1. Parallel to (0;1)+s(1;2): (1;4)+t(2;4); but (3;7)+t(2;4) is identisch (s=3).
+- Not kollinear, in the plane: exactly one Schnittpunkt, no Punktprobe needed. In space: they cut or are windschief (neither parallel nor cutting); windschief never in the plane.
+- Schnittpunkt: 1) Gleichsetzen, one equation per coordinate, parameters with different names s, t. 2) solve the LGS. 3) put s into g (or t into h) → point. 4) Kontrolle with the other one. (1;2)+s(2;1), (3;6)+t(1;−1): 1+2s=3+t, 2+s=6−t, add: s=2, t=2, S(5|4). (1;0)+s(1;2), (4;0)+t(−1;1): s=1, t=2. (2;1)+s(3;1), (5;9)+t(1;−2): s=2, t=3. (−2;3)+s(3;−1), (1;−5)+t(1;2): s=2, S(4|1).
+- LGS by Addition: order (s, t left, numbers right), multiply so that one parameter falls out, add/subtract. 2s−t=3, s+3t=5: first times 3, add: 7s=14, s=2, t=1. Both times something: 2s+5t=1 (·3), 3s+2t=7 (·2): 11t=−11, t=−1, s=3. s+t=5, 3s−2t=5: s=3, t=2. Probe in the other equation.
+- By Einsetzen: s=5−3t into the other: 2(5−3t)−t=3, 10−7t=3, t=1. The factor multiplies the whole bracket: 3(1+2t)+t=3+7t.
+- Same Stützvektor: this point is surely common; identisch only if the directions are kollinear too, otherwise they cut there. (2;3)+s(1;4), (2;3)+t(2;9): factors 2 and 2,25 → cut in (2|3).
+- Linearkombination s·a+t·b=z: row by row an LGS. a=(2;1), b=(−1;3): z=(4;9): t=2s−4, 7s=21, s=3, t=2. z=(1;11): s=2, t=3. a, b not kollinear → every target in the plane, in exactly one way. Kollinear → only multiples of a: (2;1),(−6;−3): (8;4)=4a yes, (4;9) no (factors 2 and 9). (3;−1),(−9;3), target (12;y): factor 4, y=−4.
+### B74-2 exercise "route" (3/3), exam passed (19/19) (day 28) – trainer still open
+- Two kollineare Vektoren only lead back and forth on one line: a target beside it has no Linearkombination. a=(1;1), b=(−3;−3), k=−3: (4;5) not reachable.
+- g=(−1;2)+s(−1;−2), h=(−1;4)+t(−2;−4): kollinear, Stützpunkt of g not on h → parallel. P(6|−3) on (−3;0)+λ(3;−1): λ=3 in every row → on it; λ=−3 gives (−12|3).
+- Exam examples: (−2;3)+s(3;−1), (1;−5)+t(1;2): S(4|1). (0;5)+s(2;−4), (20;1)+t(4;1): s=2, t=−4. (4;3)+s(3;−1), (−5;7)+t(2;−1): s=−1, t=3, S(1|4). (1;2)+s(2;1) and t(−4;−2): echt parallel. (3;−6)=−3·(−1;2). s=−1 in (3;0)+s(2;5): S(1|−5). In the plane the LGS has two equations.
+### Repetition B29-1 (3/3), explain B76-2 (2/2) (day 28)
+- (x²+x−2)/(x−1) for x→1: cancel to x+2, limit 3, the graph has a hole there. (x²−x−6)/(x+2) for x→−2: x−3, limit −5. Left −1, right −3: no limit, f not stetig there.
+- k_MB = (y_B−y_M)/(x_B−x_M), slope of the line through M and B (here the slope is called k, not m). M(0|0), B(3|4): 4/3.
+### Review day 28 (13:24), 5/5
+- cos φ of (3;4),(4;3): 24/25=0,96. Slope 0,4, direction (10;y): y=4. lim x→−∞ (4x−7)/(2x+1)=2 (divide by x). 0/0 when putting in = sign that you can cancel: (x²−9)/(x−3) at 3. √(2x−10): x≥5.
+### Trainer B74-2 (3/3) (day 28) – block B74-2 complete
+- Kollinear (−2;3)=k·(2;−3): k=−1. Punktprobe: (4|4) on (−8;12)+t(6;−4): t=2 in both rows. (−7;9)+s(3;−2), (11;−1)+t(−4;2): 3s+4t=18, s+t=5 → s=2, t=3.
+### Review day 28 (13:36), 5/5; repetition B65-2 find the mistake (3/3)
+- Hole of 3x/(x(x+6)) at 0: cancel to 3/(x+6), height 0,5. |x|=−x for x<0: x is negative, the minus makes it positive. Square of side 3+7 minus 4 triangles (3,7): 100−42=58=3²+7². Triangle 5,12,13: tan β (opposite 12)=12/5. Each number of a Spaltenvektor = Komponente.
+- 4a−5b with a=(3;2), b=(6;−3): v2 = 8+15 = 23, not 8−15 (minus mal minus gibt plus, also when subtracting a negative Komponente).
+### Review day 28 (13:58), 5/5
+- (x²−9)/(x²+6x+9) = (x−3)(x+3)/(x+3)² = (x−3)/(x+3): below one factor (x+3) stays, it changes sign → Polstelle mit Vorzeichenwechsel at −3 (no hole). |x−4|=7: 11 and −3 (distance 7 from 4). 9,40,41 rechtwinklig (81+1600=1681). Leiter 12 m, 50° to the ground: height 12·sin 50°=9,19 m. 3 left, 5 up = (−3;5).
+
+## B83-1 Das räumliche Koordinatensystem und Punkte, "Die Raumkarte" (day 28, story scenes 1–6 of 8; 7–8, exercise, exam, trainer open)
+- Three axes x₁, x₂, x₃, meeting in the Ursprung (0|0|0). Drawing: x₂ waagrecht to the right, x₃ up, x₁ diagonal through the corners of the squares, from bottom left to top right (45° to x₂ on paper). In reality all axes are paarweise senkrecht (90°). Picture: corner of a room: x₁, x₂ = edges of the floor, x₃ = edge between the two walls.
+- Point A(2|3|4): from the origin 2 along x₁ ("nach vorne", in arrow direction), 3 to the right, 4 up. Order of the coordinates always x₁, x₂, x₃, however you walk: 5 right, 2 forward, 3 up = (2|5|3). Third coordinate = height. B 3 higher and 1 further forward than (2|5|1): (3|5|4).
+- Minus = against the arrow: x₁ zurück (hinten), x₂ left, x₃ down. (−1|−4|2) = 1 back, 4 left, 2 up. 4 back, 2 right, 5 down = (−4|2|−5). Exactly reversed way of (5|1|2): (−5|−1|−2).
+- Massstab: often 1 Einheit = 1 cm, not a must. It holds on every axis; on x₁ one diagonal step = one unit. Length in the drawing = coordinate · cm per unit: 3 cm, p₂=4 → 12 cm; 2,5 cm, p₂=6 → 15 cm. Back: 10 cm down with 2 cm per unit → p₃=−5 (sign from the direction).
+- Special places: floor = x₁x₂-Ebene, x₃=0, e.g. (3|2|0) (the name holds the two axes that lie in it). On an axis only that one coordinate is not 0: (5|0|0) on x₁, (0|4|0) on x₂, (0|0|7) on x₃. Straight below (2|3|4) on the floor: (2|3|0) (set the height to 0).
+- Vektor = arrow in space: how far and where to (a shift), entries in the order forward, right, up; has no fixed place, may start at any point. A point is a fixed place. (4;−1;0) = 4 forward, 1 left, no height. Start + arrow = target, coordinate by coordinate: (2|5|1)+(4;−1;0) = (6|4|1); (3|0|2)+(1;2;−2) = (4|2|0). Backwards subtract the arrow: target (6|2|0), arrow (4;−3;−5): x₂ of the start 2+3=5.
+### B83-1 scenes 7–8, story complete (day 29), 29/29, last 5/5
+- Distance of two points in space = length of the Verbindungsvektor: AB = Ende minus Anfang (B − A). |AB| = sqrt(a²+b²+c²) (Pythagoras twice: floor, then height). This length is called Betrag. A(2|1|3), B(4|7|6): AB=(2;6;3), sqrt(4+36+9)=7. Entries 1,4,8 → sqrt(81)=9 (not just add them up).
+- Negative coordinates: put brackets: from −1 to 3 = 3−(−1)=4. A minus in the vector does not matter: (−3)²=9. A(1|0|−2), B(3|−3|4): (2;−3;6) → 7. A(−1|2|0), B(3|−2|7): (4;−4;7) → 9. Drone 20 m east, 30 m north, 60 m up: sqrt(4900)=70 m.
+### B83-1 exercise "route" (3/3), exam (day 29)
+- Walk a vector from A in unit steps along the axes: end B = A + AB. The point straight below/at P on the x₁x₂-Ebene: same x₁, x₂, and x₃=0. P(−1|−3|2) → (−1|−3|0).
+- Vector (1;0;−2) = 1 nach vorne, 2 nach unten. A(1|1|1) + (2;3;4) = (3|4|5). Drawing starts with a 2D system of x₂ and x₃, then x₁ diagonal.
+### Review day 29 (09:17), 5/5; trainer B83-1 (3/3) – block B83-1 complete
+- Same vector = same shift: (0|0)→(3|1) equals (2|5)→(5|6); reversed arrow = wrong direction. AB = Ziel minus Start. Tangente at B(5|3), M(2|−1), r=5: 3(x−2)+4(y+1)=25 → 3x+4y=27 (or put B in). Tangent length from Q: t = sqrt(MQ²−r²): 65−16=49 → 7. Middle of the parallelogram = 0,5(a+c).
+
+## B83-2 Geraden und Ebenen über Spurpunkte zeichnen, "Der Laserstrahl" (day 29, story complete 34/34, last 5/5)
+(Vectors in rows here: (a;b;c).)
+- Spurpunkt einer Geraden = its Schnittpunkt with a Koordinatenebene (floor x₁x₂, walls x₁x₃ and x₂x₃). The index names the plane: S₁₂ lies in the x₁x₂-Ebene. The coordinate MISSING in the index is 0: S₁₂: x₃=0; S₁₃: x₂=0; S₂₃: x₁=0. So (5|0|−2) is S₁₃.
+- Method: 1) set the missing coordinate = 0, 2) solve for t (t may be negative), 3) put t into the line equation for the other two coordinates (t alone is not the point).
+  g: x=(1;2;4)+t(1;1;−2): 4−2t=0, t=2, S₁₂(3|4|0). (2;1;6)+t(1;0;−3): t=2, S₁₂(4|1|0). (4;2;3)+t(2;1;1,5): t=−2. (1;6;−4)+t(3;−1;2): t=2, x₂=4. (3;−2;10)+t(−1;2;−5): t=2, (1|2|0).
+  (−2;−10;9)+t(2;5;−3): S₁₃: −10+5t=0, t=2, (2|0|3); S₂₃: t=1, x₃=6. (4;6;1)+t(1;−2;3): S₁₃: t=3, x₃=10.
+- Not all three must exist: u₃=0 and height not 0 → line parallel to the floor, no S₁₂ (3+0·t=0 unsolvable), e.g. (1;2;3)+t(1;−1;0). u₂=0: S₁₃ can be missing; u₁=0: S₂₃ can be missing. S₁₂ exists only if u₃≠0 (same for the others). Vertical line (4;1;6)+t(0;0;−2): only 1 Spurpunkt, S₁₂(4|1|0).
+- Ebene: infinitely big, you only show its position. Spurpunkte einer Ebene = Schnittpunkte with the ACHSEN: S₁(a|0|0), S₂(0|b|0), S₃(0|0|c). Spurgeraden = Schnittgeraden with the Koordinatenebenen. Drawing: mark the three Spurpunkte on the axes, join them to a triangle; each side lies on a Spurgerade.
+- g₁₂ goes through S₁ and S₂ and lies on the floor (x₃=0); g₁₃ through S₁, S₃ (x₂=0); g₂₃ through S₂, S₃ (x₁=0). Point (2|3|0) on a Spurgerade → g₁₂.
+- Equation of a Spurgerade: Aufpunkt one of the Spurpunkte, direction = Ziel minus Start. S₁(7|0|0), S₃(0|0|8): g₁₃: x=(7;0;0)+t(−7;0;8); every multiple works too, (14;0;−16). S₂(0|6|0)→S₃(0|0|8): (0;−6;8). S₁(5|0|0)→S₂(0|−3|0): (−5;−3;0). S₂(0|4|0), S₃(0|0|6): (0;−4;6) or (0;2;−3), not (0;4;6).
+- Spurpunkte from the Parameterform: on an axis the TWO other coordinates are 0 → 2 equations for t and s, solve, put both in. S₁: x₂=0 and x₃=0. S₂: x₁=0 and x₃=0. S₃: x₁=0 and x₂=0. Only x₂=0 would give the whole x₁x₃-Ebene.
+  E: x=(3;2;−2)+t(−3;2;0)+s(−3;0;4): S₁: 2+2t=0, t=−1; −2+4s=0, s=0,5; x₁=3+3−1,5=4,5 → S₁(4,5|0|0). S₃: t=−1, 3+3−3s=0, s=2, x₃=−2+8=6 → S₃(0|0|6).
+  (4;3;−2)+t(1;−3;0)+s(2;0;1): t=1, s=2, S₁: x₁=9. (2;1;−3)+t(0;2;1)+s(−1;0;1): S₂: s=2, t=1, x₂=3.
+- Plane parallel to a Koordinatenebene: only 1 Spurpunkt and 2 Spurgeraden (not a mistake). All x₁=3: only S₁(3|0|0); S₂, S₃ missing (on those axes x₁=0, never 3). All x₃=2: only S₃(0|0|2). All x₂=4: 2 Spurgeraden (with x₃=0 and x₁=0).
+- System without a unique solution → no unique Spurpunkt on that axis. (0;0;3)+t(1;0;0)+s(0;2;1): S₁ needs 2s=0 and 3+s=0, contradiction → S₁ missing; S₂(0|−6|0), S₃(0|0|3) exist.
+### Reviews day 29 (10:10, 10:24, 10:47), 15/15
+- Circle (x−1)²+(y+9)²=4: y_M=−9. r²=2,25 → r=1,5. In x²+y²+ax+by+c=0: b=−2·y_M, M(−3|5) → b=−10. MB=(3;−1): tangent direction (1;3) (dot product 0). x²+y²=100, B(−6|8): −6x+8y=100, x=0 → y=12,5.
+- lim x→∞ (10x²−3)/(4x²+x)=2,5; same degree = quotient of the leading coefficients; Zählergrad < Nennergrad → y=0. Slope (−1|6),(5|−3)=−1,5. Mean rate x²+3x on [1;4]=(28−4)/3=8. Tripel (5,12,13)·3=(15,36,39).
+
+### B83-2 exercise "route" (3/3), exam passed (20/20) (day 29)
+- g: (−3;−2;0)+t(0;1;−1): S₁₃: −2+t=0, t=2, (−3|0|−2). u₁=0 and x₁=2: a step with u does not change x₁, line parallel to the plane, no S₂₃.
+- (−3;−7;−1)+t(−1;2;1): S₁₂: t=1, (−4|−5|0). (4;1;2)+t(−2;1;1): S₂₃: t=2, (0|3|4). (3;4;−2)+t(1;2;1): S₁₂: t=2, (5|8|0). (−9;−3;1)+t(−3;−1;0): S₂₃: t=−3, (0|0|1). (3;−3;2)+t(−2;3;1): S₁₃: t=1, (1|0|3).
+- S₁(3|0|0)→S₃(0|0|1): (−3;0;1). S₁(7|0|0), S₂(0|6|0): direction (14;−12;0) also right (multiple).
+
+### Reviews day 29 (11:34, 11:47), 10/10; trainer B83-2 (3/3) – block B83-2 complete
+- c in x²+y²+ax+by+c=0: c=x_M²+y_M²−r². M(−2|4), r=3: 4+16−9=11. M(4|−3) through the origin: r²=25, (x−4)²+(y+3)²=25.
+- 8x+15y=289 tangent at B(8|15), centre origin: right side = r² → r=17. M(−1|2), B(4|4): slope MB 2/5 → tangent −5/2=−2,5.
+- (8x−3x²)/(x²+4): y=−3 (coefficient of the highest power, not the first number). (x−5)(x+1)/((x−5)(x−8)): at x=5 hebbare Definitionslücke (factor cancels), Polstelle at 8.
+- Mean rate 0 on [2;6] only says f(2)=f(6) (Sekante horizontal), nothing about what is between. 500 m at km 2, 900 m at km 6: 100 m pro km.
+- View from height h over a lake: right angle at the touching point, Hypotenuse R+h, s=√((R+h)²−R²)=√(2Rh+h²); h=3 km: 6374 km. Rope 20 m, 65° at the ground: distance from the mast 20·cos65°=8,45 m (sin gives the height).
+- Trainer: (−1;−2;−1)+t(0;2;1): t=1, S₁₂(−1|0|0). (−6;5;1)+t(−3;2;2): t=−2, S₂₃(0|1|−3). Plane (−1;1;5)+t(1;−1;0)+s(1;0;5): S₃: x₂: 1−t=0, t=1; x₁: −1+1+s=0, s=0; x₃=5.

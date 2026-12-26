@@ -65,3 +65,9 @@
 - D14, 33-1 scene 6 and practice 2 ("Propansäure und Ethansäuremethylester ... Was sind sie zueinander?"): Carbonsäure and Ester are only named, no group shown; a learner cannot see from the names that the groups differ except by copying the example in the scene. Not in my notes from earlier blocks (not taught up to now, later unknown). small/medium.
 - D14, 33-1 scene 3: wrong options "Tautomerie", "Funktionsisomerie" and scene 1 "Konformere" are unknown words there (first two explained in scenes 6 and 8, "Konformere" not in this story). (b), small, the right one follows from "Kohlenstoffgerüst".
 - D14, 33-1 scene 9: "Bei Alanin gibt es Bild und Spiegelbild" without picture or explanation of Alanin. small.
+- D14: the gap from 33-1 (Carbonsäure, Ester only named, no group shown) is (b): taught in the very next block 34-1, scenes 1-3. 33-1 (Funktionsisomerie) would be easier after 34-1.
+- D14, 34-1 story: no gap, everything asked was in the scenes or in 14-1/32-1/33-1.
+- D14 (12:50), explain exercise 03-1: "Explain amorph in your own words": the word was never taught in the 03-1 story or anywhere up to now (only wrong options in the 03-1 exam); only a guess was possible, rated "Not yet". (b: first told by the comparison "Die Teilchen eines Feststoffs sind unregelmässig angeordnet"). medium.
+- D14, 34-2 story: no gap; everything asked was in the scene text or in 34-1/25-2.
+- D15, 11:46-12:40: no gap; everything in the reviews and exercises was in the notes or in baseline.
+- D15, 12:41-13:35: no gap; everything asked in the reviews and exercises was in the notes or in baseline. (In the explain task on Benzol I wrote "alle C-C gleich lang" and "besonders stabil", which my notes do not contain; not asked for.)

@@ -28,3 +28,17 @@ Gefühl: leicht, aber lang; ich wartete fast 3 Stunden auf die Prüfung. Schwer 
 (Korrektur Tag 14: es waren 16 Übungen, nicht 15.)
 D15 (11.01.27): 2 h 41 min. Story 31-1 und 31-2, 1 Prüfung (31-1, 12 von 12), 7 Wiederholungsrunden, 4 Übungen (15-1 swap, 31-1 build, 03-3 mark, 12-1 explain). 132 von 132 richtig.
 Leicht, Reim und Versmass machten Spass. Story 31-1 war durch viele alte Fragen zerrissen. Bei den Erklärübungen schätze ich mich selbst ein, das ging gut mit den Notizen.
+Tag 16 (12.01.27): 2 h 48 min laut Lumen, 131 von 131 richtig. 2 Prüfungen bestanden (31-2 15/15, 18-1 12/12), Geschichte 18-1 fertig, 33-1 bis Szene 8 von 10. Übungen: Hinweis-Spiel 31-2, Kette 23-2, Markieren 18-1, Bauen 24-1, dazu Runden mit alten Fragen.
+Gefühl: leicht, fast zu leicht, die falschen Antworten fallen oft auf. Nützlich war das Markieren der Wirkung und das Umschreiben ins Drama. Etwas viel auf einmal: vier Werke in 33-1. Schwer war nichts wirklich.
+- Tag 17 (13.01.27), 2 h 28 min: 33-1 Szenen 9-10 mit Prüfung (12/12), Geschichte 21-1 mit Prüfung (12/12), 8 Übungen (u.a. Hinweisspiel 23-1, falscher Satz 20-2, Austauschen 20-1, Wörter markieren 21-1, Zeitachse 36-1, Erklären 18-1 und 31-1), fünf Fünferrunden Wiederholung. 42 von 46 Blöcken fertig.
+- Gefühl: leicht, in 21-1 fast alles schon bekannt, die Prüfung ohne Zögern. Wiederholungen etwas eintönig, die Brecht-Zeitachse war abwechslungsreich.
+- Schwer: beim Erklären des Chiasmus die Wirkung (Gegensatz verstärken) vergessen.
+## Tag 18 (14.01.27), 2 h 29 min
+- Vormittag: 26-1 ganz (10 Szenen, Übung, Prüfung 12/12), 8 Wiederholungsrunden (5+33 Fragen, alle richtig), dazu 06-1 (Hinweisspiel) und 33-1 (erklären). Drei Runden hintereinander zwischen Szene 4 und 5 waren lang.
+- Danach acht Auffrischungen, alle ohne Fehler: 36-2, 24-2, 25-1, 36-3, 10-1, 21-1, 09-1 (und 33-1 vorher). Abwechslungsreiche Formen, aber leicht: falsche Antworten oft offensichtlich absurd. Zeichnung zu 24-2 am besten.
+- Neu und spannend: Lukács, Ecos drei Absichten. Fühlte sich sicher an, 40 Minuten nur Wiederholung am Schluss etwas viel.
+Tag 19 (15.01.27): 2 h 12 min. 34-1 ganz (Geschichte, Übung 3/3, Prüfung 12/12), 27-1 Szenen 1-12 von 14. 37 Wiederholungsfragen in acht Runden, alle richtig; 115 von 115 Antworten richtig.
+Leicht; die Prüfung 34-1 war fast geschenkt. 27-1 ist spannender: Ringparabel und Familienmorde blieben gut hängen. Schwer sind nur die vielen Namen (Tantalus, Pelops, Klytämnestra). Tag endete mitten in der Geschichte.
+D20 (16.01.27): 2 h 1 min, 94 von 94 Fragen richtig. 27-1 fertig (Prüfung 13/13), Geschichte 35-1 ganz (31/31, Schlussfragen 5/5), danach drei kurze Übungen zu 12-1 (falscher Satz), 26-1 (erklären), 07-1 (ordnen), alles richtig. Prüfung 35-1 noch offen.
+Gefühl: leicht, fast nur Bekanntes; Wiederholungen mitten in der Geschichte 35-1 lästig, die drei Übungen am Schluss angenehm kurz. Neu: New Historicism, Russischer Formalismus, Close Reading, Rezeptionsästhetik.
+- Tag 21 (17.01.27, bis 10:37, 90 min): 35-1 Übung 3/3, danach Wiederholungsfragen und viele Übungen zu alten Blöcken (31-2, 22-1, 28-2, 27-1, 28-1, 18-1, 30-1, 17-1, 31-1), alles richtig. Dann Prüfung 35-1: 12/12. Damit 46 von 46 Blöcken fertig, 0 Prüfungen nicht bestanden. Gefühl: erleichtert, die Prüfung war leicht; das Warten darauf war zäh. Schwer war nichts mehr. (Tag noch nicht beendet, 16 min übrig.)

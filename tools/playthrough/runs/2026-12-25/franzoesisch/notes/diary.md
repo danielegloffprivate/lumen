@@ -30,3 +30,7 @@ Felt long but easy. The critics are clear now. In 25-1 the first four scenes wer
 - 2 h 23 min on the app's count. Exam 25-1 passed (12/12), story 28-1 finished, 10 exercises, 80 of 80 right (the app's figure).
 - Last half hour only exercises on old blocks: 07-1 explain, 19-2 build, 12-1 sort, 05-1 build, 06-2 clues, 03-1 sort, all right.
 - Felt easy and a bit long: six exercises in a row, nothing new. The clues were fun (1 to 2 clues enough), building words from pieces needed the most thinking.
+## Day 18 (14.01.27)
+124 min. Exercise and exam 28-1 (12/12), 20 old questions, story 27-1 (33/33, exam still open), then six exercises on old blocks (10-2 frequency, 25-1 explain, 18-1 sort, 04-1 swap, 14-1 sort, 13-1 build), all right. 70 of 70 right.
+Felt easy and a bit long: 40 minutes only repetition at the end while the exam of 27-1 was waiting. The frequency line was the only real guessing (homme/nuit, chose/maison).
+Day 19 (15.01.27): 1 h 57 min. Exam 27-1 12/12, story 30-1 30/30, 9 exercises (06-3, 28-1, 16-3, 16-1, 16-2, 06-1, 12-1 as reviews, then 27-1 and 30-1), 72 of 72 right. Felt secure but a bit monotonous: seven old exercises in a row before the next step of the new block. Dates of the régimes needed the notes; the rest was easy. Only the exam of 30-1 is left for tomorrow.

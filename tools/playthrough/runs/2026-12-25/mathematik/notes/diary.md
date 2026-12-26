@@ -64,3 +64,13 @@ Felt good and rather easy; everything right. Hardest: exact values with roots an
 - Day 24, 10:48–12:57: story B61-2 with three reviews (15/15), explain B59-1 (2/2), exercise B61-2 (2/3, one careless tap), review (5/5), exam B61-2 passed 18/18, trainer 3/3 → block complete (60 of 98). Calm, the recipe with z sits well; many examples came back unchanged. (Day not over yet.)
 - Day 24, 12:59–13:49: B69-1 story complete (9 scenes, 33/33 and 5/5 last questions), 50 min. Easy, since nearly all of it was known from B67-3; a bit long. Exam of B69-1 still open, 28 min left on day 24.
 - Day 24, rest (13:49–14:39): repetition B102-1 (3/3), B69-1 exercise (3/3), exam passed (18/19). Whole day 5 h 19 min by the app, 3 exams passed, 3 stories. Calculating felt safe; the only mistake was a question about k in which no k stood, that was annoying. The day was long. Tomorrow the trainer of B69-1.
+- Day 25 (21.01.27): 315 min. Blocks B69-1, B70-1 and B73-1 completed, story B73-2 done (24/24). Exams B70-1 (19/19) and B73-1 (18/18) passed. 12 reviews of 5 all right; Lumen counted 198 of 198.
+- Easy and calm day, all vectors and lines, each block built on the last. Hard: nothing really; needed care with signs (normal, m=−a/b). More than 5 hours is long, and the repeats with the same numbers got boring.
+## Day 26 (22.01.27), 5 h 2 min
+Blocks: B73-2 finished; B76-1 story, exercise, exam, trainer (complete); B76-2 story, exercise, exam (19/19), trainer still open. 3 exams passed, 0 failed. 11 reviews, repetitions B05-1, B05-3, B55-1, three explain tasks. 179 of 179 right.
+Felt easy; circles build on Pythagoras and vectors I know. Most work: the Tangenten from a point outside (Polare, then quadratic). A long day, many reviews.
+Day 27 (23.01.27), 5 h 2 min: B76-2 trainer, B82-1 complete (exam 19/19), B82-2 complete (exam 19/19, trainer 3/3), B74-1 begun (6 of 12 scenes). 2 exams passed, 187 of 187 answers right.
+Felt easy and safe. The planes in space needed the most care (Punktprobe with s and t); the crossing of two lines afterwards felt like old school stuff. A bit tiring: the same small questions come back with the same numbers.
+## Day 28 (24.01.27)
+302 minutes. B74-1 finished (exam 19/19), B74-2 finished (exam 19/19, trainer 3/3), B83-1 begun (scenes 1-6 of 8). All reviews 5/5, repetitions and trainers 3/3; app says 186 of 186 right. No exam failed.
+Felt easy, the LGS with s and t was the only longer work. The room coordinates at the end were almost too easy after lines and planes in space. The repeated questions got boring.

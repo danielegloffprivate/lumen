@@ -120,3 +120,43 @@
 - Day 18, B71 exercise + exam: nothing missing. B72 story: scene 8 asks "Wie heissen Organismen, die ihren Wirt am Ende ihrer Entwicklung doch töten?" = "Parasitoide", never explained before (only a wrong option in scene 3); solved by elimination (b, feedback + end page). Scene 6 asks for "Allianz (Protokooperation)", the word Protokooperation is not in the text, Allianz is. Scene 4 asks why the Flechte is an Eusymbiose; the text says only "Die Bindung ist besonders eng", that none survives alone comes in the feedback (b). None hurt.
 - Day 19, B37 repeat exercise (clues): first clue "Ich war Mönch und kein Biologieprofessor" for Mendel; that he was a monk is not in my notes of B20-B22, B36, B37 (a or my notes missed it). Did not hurt, the second clue (1866) solved it.
 - Day 19, B72 exam + B73 story: nothing missing, all answers stand in the scenes.
+- Day 19, B73 exercise + exam: nothing missing. B74 story: Practice in scene 9 describes Feuerbrand as "wie verbrannt aussehen", the scene only names Feuerbrand an Apfelbäumen (guessable from the name). "Remember" adds Ammonium NH4+ ("im Wasser entsteht Ammonium"), stands in no scene (a, not asked so far). Malat, Succinat, Glutamin, Glutamat are only names, no idea what they are; did not hurt.
+- Day 19, B74 exam Q14: right answer "Die Pflanze liefert Kohlenhydrate"; in my notes the story says "organische Kohlenstoffverbindungen (Malat, Succinat)", not that these are Kohlenhydrate (a, small). Did not hurt, the other options are clearly wrong. Otherwise nothing missing in exercise and exam.
+- Day 19, B75 story: nothing missing, all answers stand in the scenes. Three reviews (15 questions): all taught before.
+- Day 19, B75 exam: options "Klimaxarten" (Q2), "Klimaxwäldern" (Q10) and "Regressive Sukzession" (Q1) use words that stand nowhere in my notes (a or b, only as wrong options). Did not hurt, the right option is clear. Otherwise nothing missing.
+- Day 20, B76 story: the words Klimax and regressive Sukzession, used as wrong options in the B75 exam, are taught here (b). Scene 10 asks for "Mosaik-Zyklus-Konzept" although scene and earlier scenes never name it, only in the feedback (b, guessable: the other two options were clearly wrong). Otherwise nothing missing. Two reviews (10 questions): all taught before.
+- Day 20, B76 exercise and exam: nothing missing. Two explain tasks on Sukzession, gauge on Nahrung, one review (5): all taught before.
+- Day 20, B77 story: nothing needed that was not in the scenes. Small: wrong options "Sequestrierung" (scene 1) and "Biotransformation" (scene 3) stand nowhere (a, only wrong options, did not hurt). Scene 7 writes Pb2+ and Ca2+ "Ionen" without saying what the 2+ means (c, chemistry; not needed for the answer). Three reviews (15 questions): all taught before.
+- Day 20, B77 exercise and exam: nothing needed that was not taught. Only wrong options: "Methylquecksilber im Muskel von Raubfischen", "DDT im Fettgewebe von Raubvögeln" (exam Q1), "Trophische Verdünnung" (Q5) were not in the B77 notes (a or b, did not hurt). Label drawing + review (5): all taught before.
+- Day 20, B78 story scene 9: "Man trägt den Logarithmus der Konzentration gegen die Trophiestufe auf": Logarithmus is never explained in the story (c, Mathematik). The gap question only wants the word, so it did not cost a point, but why one does it stays unclear; how the TMF follows from the Steigung is not shown either (a). Middle for understanding.
+- Day 20, B78 scene 4: "Methylgruppe" only named, not needed. The words Methylquecksilber, DDT, Trophische Verdünnung from the B77 exam options are taught here (b). Four reviews (20 questions): all taught before.
+- Day 20, B78 exercise and exam, B72 explain, two reviews, B7 chain: nothing needed that was not taught before.
+- Day 21, B79 scene 4: the right answer "Sie stammen von einem aufgenommenen Proteobakterium" uses a word that neither the scene nor an earlier block names (notes only say "bacteria"); explained in the feedback afterwards (b). Found by excluding Cyanobakterien (= Chloroplast) and Kernhülle. Small.
+- Day 21, B79 scene 5: "Wer steht hinter dieser Trennung?" Woese is not named in this story before the question, only in B29 (day 7). Known from my notes, hurt nothing. Scene 7: distractor "Excavata" never explained (a), small. Two reviews (10): all taught before.
+- Day 21, B80 scene 3, 4: "Plasmogamie" and "Dikaryon" are asked for before they are named (b, in the feedback). Can be worked out (Zytoplasma; hint "karyon" = Kern), hurt nothing. Distractors Basidie and Lamelle (scene 1) and Plektenchym (scene 4) come before they are explained in scene 5 and 6 (b), small.
+- Day 21, B80 scene 6: "Was passiert sofort nach der Kernverschmelzung?" Meiose is not said in the scene (b, feedback). Solvable: the scene says "kurz diploid" and Meiose is known. Good thinking question.
+- Day 21, B79 exercise and exam, three reviews (15): all taught before.
+- Day 21, B81 scene 1: "Welche Holzfäule liegt vor?" asks for Weissfäule before it is explained (b, feedback; Braunfäule in scene 2). Guessed from "hell". Scene 7 "Ektomykorrhiza" and scene 8 "Endomykorrhiza" are asked for before they are named (b, feedback); worked out from Ekto-/Endoparasit (B72). Scene 7 distractors "Arbuskuläre Mykorrhiza", "Arbuskeln" are explained only in scene 8 (b). All hurt nothing or little.
+- Day 21, B80 exercise and exam, B10 exercise, three reviews (15): all taught before.
+- Day 21, B81 exercise and exam, B77 explain: all taught before.
+- Day 21, B82 scene 5: "Wie nennt man aktiv abgeschossene Sporen?" Ballistosporen is not said before (b, feedback); distractors Zoosporen and Konidien are not explained in the scene (a for this block). Guessed from "ballistisch". Little hurt.
+- Day 21, B82 end page "Remember": "Hymenium" and "Stacheln" stand only there, no scene names them. If the exam asks for them, only the end page helps. Small.
+- Day 21, reviews (15) and B10 build: all taught before.
+- Day 21, B82 exercise (3) and exam (15): all taught before. "Hymenium" was only a distractor in the exam (Q10, Q11).
+- Day 22, B83 scene 3: distractor "Das Prothallium" is explained only in scene 4 (b), and the right option "Farne haben keine Samen" was not said before (b, feedback). Both solved by excluding. Little hurt.
+- Day 22, B83 scene 6: "Narbe", "Samenanlage", "Fruchtknoten" (distractor) are used without explanation, and I have no notes on the parts of a flower (a until now; maybe a later block on Blüten = b). The question about the Embryosack could still be answered from the text. Little to middle hurt.
+- Day 22, B83 scene 6: says two Spermazellen come and one fuses with the Eizelle, but not what the second one does (a until now). No question on it.
+- Day 22, review (5: Meiose): all taught before.
+- Day 22, B83 exercise (3) and exam (15): all taught before. Moos makes Spermien by Mitose came only in the feedback of the exercise (b), no question on it.
+- Day 22, B84 scene 6, practice 2: "echtes Leitgewebe" is used as a clue, but Leitgewebe is explained only in scene 7 (b). Solved with the clear Abschnitte of the Stängel. Hardly hurt.
+- Day 22, B84 end page "Remember": "Sprossachse" stands there, but no scene used or explained the word (a until now). No question on it.
+- Day 22, reviews (4 rounds, 20): all taught before.
+- Day 22, B84 exercise (3) and exam (15): all answers taught before.
+- Day 22, B84 exam Q2/Q3/Q5/Q11 wrong options use Ginkgo, Rhizom, Zapfen, Karbon, Bedecktsamer/Nacktsamer, not taught in B84 (maybe b). No hurt, only wrong options.
+- Day 22, B83 gap on Narbe/Samenanlage/Fruchtknoten: now (b), B85 scenes 1 and 3 teach Samenanlage open/enclosed and Fruchtknoten with Griffel and Narbe, two blocks later. What Griffel and Narbe do is still not said.
+- Day 22, B85 scene 4 practice 2: needs "netznervig" for Zweikeimblättrige; the text does not say it, only the labels of the picture ("Netz aus Nerven", Bohne). Solved. Hardly hurt.
+- Day 22, reviews (2 rounds, 10): all taught before.
+- Day 22, B85 end page "Remember": "Kurzsprossen" and "Palmfarne" stand there, but no scene explained them (a until now). No question on it yet.
+- Day 22, B85 scenes 5-7 with practice and last questions, reviews (5): all taught before.
+- Day 22, B85 exercise (3) and exam (15): all answers taught before. Only in wrong options and not taught in B85: "Luftwurzeln" (Q8), "Pfahlwurzel" (Q8, clear from Hauptwurzel). No hurt.
+- Day 22, review 12:43 (5): all taught before.

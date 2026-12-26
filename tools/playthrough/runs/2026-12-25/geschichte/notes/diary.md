@@ -38,3 +38,16 @@ Clear stories, the alliances were the densest part. B36 (social insurance) short
 - Day 11 (7.1.27): 4 h 23 min. 2 exams passed (B37 and B38, both 12 of 12), stories B37 and B38 finished, B39 Völkerbund scenes 1-8 of 9, 10 review rounds, 9 exercises, 178 of 178 right.
 - A long day about one topic: war, peace treaties, League of Nations. The order is good, each block uses the one before. Hard to keep: the many places and countries of the five treaties. The questions themselves were easy, often too easy.
 - Ended one scene before the end of the story, a bit annoying.
+- (Part of D12, for the diary at day end) Until 11:42: 12 review rounds, not 11 as state.md says.
+## Day 12 (8.1.27), 4 h 07 min
+- Finished B39 (exam 12/12) and B40 (exam 12/12), story B41 complete (37/37, last questions 5/5), exam B41 open. Exercises B22, B39, B9, B40, B29, B6 3/3, B38 75 % and B37 100 % by own rating. Reviews all remembered.
+- Felt easy, few mistakes; long day, the last hour on economics was the most new and interesting. Hardest: Goldstandard (why interest attracts gold). Repeats word for word were boring.
+## D13 (9.1.27), 9:00-13:22, 4 h 8 min studied
+- Exam B41 15/15, story B42 40/40 and exam B42 12/12, story B43 (Schweiz 1918-1939) 32/32, last questions 5/5; exercises B41, B32, B40, B42, B33, B43 all right, many review rounds. App counts 182 of 182.
+- Easy, long day with much repetition. B43 was pleasant and short (45 min); the timelines helped to order the many dates of 1935-1939. Hard only: differenziell/integral as words, and why the strike happened stays open.
+
+D14 (10.1.27), 4 h 4 min. Exams B43, B44, B45 all 12/12; stories B44, B45 finished, B46 scenes 1-6 of 8; four exercises and many review rounds. 189 of 189 right.
+Felt easy, a bit cut up by the reviews. B45 was the most exciting; the many Russian parties and names in B46 (Tschernow, Asef, Gerschuni, Spiridonowa) were the hardest to keep apart. The day ended in the middle of the B46 story.
+D15 (11.1.27): 4 h 12 min. Blocks: B46 end + exam 15/15, B47 story 33/33 + exam 12/12, B48 story 27/27 (exam still open). 16 exercises, many review rounds, 134 of 134 right.
+Morning only repetition, a bit long. Afternoon better: Lenin's journey, Komintern timelines, then Totalitarismus. Nothing was really hard; B48 is theory (Arendt, six features) without knowing the three regimes yet, so it stays a bit abstract.
+- D16 (12.1.27): 4 h 15 min. B48 exercise + exam 12/12, B49 story, mark, exam 16/16, B50 story 31/31; exercises B38, B39, B47, B10. 178 of 178 right, 2 exams passed. Weimar story clear and exciting; the rest easy, lots of repetition, tired at the end.

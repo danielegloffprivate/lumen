@@ -67,3 +67,47 @@
 - D12 B40 sc.1: "Kongress entscheidet über Krieg" is presupposed (Lodge's fear); my B10 notes do not have it. The scene says enough to answer. Small.
 - Update D12: Vierzehn Punkte / Wilson's programme, in B38 only the Selbstbestimmungsrecht, is explained briefly in B40 sc.1 (b). The Dawes-Plan and the Ruhr occupation are in B40 sc.4; the amount of the Reparationen still not.
 - D12 B40 sc.6: "Nach dem Börsencrash von 1929 steckt dein Land in der Krise": Börsencrash is presupposed, not explained (what, why); no earlier block has it. Perhaps later (b). Not needed for the answers. Small-medium.
+- D12 B41 (whole story): closes part of the Börsencrash line from B40 sc.6 (b, one block later): Aktie, Kurs, Pump, October 1929. Still open: what happened on the days of the crash and why the prices fell just then; sc.4 only says "Nach dem Crash im Oktober 1929". Small, perhaps the next block.
+- D12 exercise B40 "guess the number": "Wie viele Stimmen fehlen" (7; 49 Ja, 35 Nein, March 1920) is not in my B40 notes; only a guess, does not count. Small.
+- D13 B42 sc.9: options use "First New Deal" and "Second New Deal", never explained before the answer; the two are only sorted in the "Remember" box at the end. (b, same block.) Same option says "vom Supreme Court gekippt, wie zuvor die NRA", taught only in sc.11. Solved by elimination. Small-medium.
+- D13 B42 Remember box: new facts that no scene taught: "BIP fast halbiert", "rund 40 % der Banken aufgelöst", "Agrarkrise" as a cause. Closing line "1941 herrscht wieder Vollbeschäftigung" gives no reason why. Small-medium, an exam could ask them.
+- D13 B42 sc.2: closes the day of the crash (24.10.1929, Schwarzer Donnerstag) (b). Still open: why the prices fell just then. Small.
+- D13 B42 exam Q9: wrong option "Die Dust Bowl ab 1930": Dust Bowl never explained up to here (not in my notes). Did not hurt, the right answer (Börsencrash) is clear. (a so far) Small.
+- D13 exercise B32 (chart): the solution text uses "Sperrminorität" without explaining it as a term; it is not in my B32 notes. Meaning clear from the task (14 Nein). Small.
+- D13 B43 sc.1: the Landesstreik is told without its causes (why did 250 000 people strike?) and without the demands; "alle Forderungen erfüllt" stands in an option, and only sc.2 names one demand (Proporz). (a so far) Medium, an exam or a Matura question would ask causes and demands.
+- D13 B43 sc.6: "Du erinnerst dich: 1918 standen Soldaten gegen Streikende" ok; what the Friedensabkommen contains (what both sides promise) is never said. (a so far) Small-medium.
+- D13 B43 sc.8: feedback of the practice names "Pro Helvetia, die Landi und die Anerkennung des Rätoromanischen" before sc.9-10 tell them. (b, same block) Small.
+- D13 B43 sc.8: München/Sudetenland now mentioned in one sentence (closes "Sudetenkrise" partly); who the "Westmächte" are and why they gave in is open. Small.
+- D14 B44 sc.1-4: partly closes the B43 gap on the Landesstreik: demands are told (4 of 9), course too. Causes still missing: only the troops in Zurich are given as trigger; why workers were angry before that (living conditions in the war) is never told. (a so far) Medium.
+- D14 B44 sc.9-10 closes the B43 gap: content of the Friedensabkommen (Friedenspflicht, Schiedsverfahren, Aussperrung) is told. (b)
+- D14 B44 sc.11: question "Was stimmt laut HLS am Abkommen von 1937?": HLS is not explained in the story, and the right option names "ein voller GAV kam erst 1974", a year the scene text does not give (only the option, then Remember). Solvable through "schuldrechtlich". (a so far) Small.
+- D14 B44 Remember: "GAV mit normativem Teil": "normativ" is never explained. (a) Small.
+- D14 B45 sc.1: option "Es gibt im Unterschied zu 1905 keine Duma": the word Duma was not explained before; sc.2 explains it ("Duma, des Parlaments"). (b) Very small, the right answer stands in the text.
+- D14 B45 sc.2: options "Konstituante" and "Diktatur des Proletariats" as wrong answers; Doppelherrschaft itself is not in the scene text before the question, only the picture of two commands. Guessable from the word. (b, Remark after the answer) Small.
+- D14 B45 sc.6 closes "Oktoberrevolution" (from B37): course, date, the word Staatsstreich. (b)
+- D14 B45 sc.5: question "Welche Richtung hatte dieser Putschversuch?" (Rechts / Links): scene text never says what Kornilow wanted or where he stood; only the feedback says "rechtsgerichtet". Solvable by guessing from "nützt den Bolschewiki". (a so far) Small-medium.
+- D14 B45 sc.2 and 6: Februarrevolution, yet the Zar abdicates "Anfang März"; 25. Oktober without a remark: the old Russian calendar is never mentioned. (a so far) Small.
+- D14 B45 Remember: "Enteignung des Grossgrundbesitzes" as part of the Aprilthesen and the name "Konstituierende Versammlung" stand only there; sc.4 does not tell the first. (a) Small, could matter in the exam.
+- D14 B45 exercise: "Am 2. März (jul.)", "Am 25. Oktober (jul.)": the abbreviation "jul." appears for the first time, never explained (b/a); story sc.2/6 had no such mark. Small.
+- D14 B45 exercise "chain" 2: option and feedback "Sturm auf den Winterpalast" (Oktober): the Winterpalast is in none of my story notes. Only a wrong option, so small. (a so far)
+- D14 B46 sc.5: "Nach der Aprilkrise" is used as if known; never explained there or in B45 (only Miljukow's exit in May). Sc.6 then tells the Note, but does not link it to the word. (b partly) Small-medium.
+- D14 B46 sc.1/3: "Diktatur des Proletariats" stands in question 1 and in sc.3 without explanation in this block. Small.
+- D15 B46 Remember: SR-Ziele "demokratische föderative Republik, Achtstundentag" stehen nur dort, in keiner Szene; "föderativ" nicht erklärt. (a) Small.
+- D15 B47 sc.3: solves the gap "jul." of B45 (b): julianischer Kalender = 13 Tage zurück.
+- D15 B47 sc.6: asks on whose side the four powers stood; the scene only says they land and occupy ports. I had to guess (right). Why they intervened is never said (a). Small-medium.
+- D15 B47 sc.7: wrong options "Kominform" and "Zweite (Sozialistische) Internationale" never explained (a/b). Small, only wrong options.
+- D15 B47 sc.10: Pakt Stalin-Hitler 1939 only named, no content or reason (b?). Small. How the civil war ended is also not told so far (b?).
+- D15 B48 sc.1: Mussolini comes in as known ("Ein Gegner Mussolinis"): who he is, that he ruled Italy, since when, and what Faschismus is has not been taught in any block so far (search in my notes: nothing). "Ideologie" is not explained either. (b?) Medium: the block compares three regimes before any of them was told.
+- D15 B48 sc.6 practice 1: asks for the word "Stalinismus"; the scene only says "die Sowjetunion unter Stalin". I built it from "Nationalsozialismus". (a in this block) Small-medium.
+- D15 B48 sc.5: when and where the arbitrary lists existed (Stalin? NS?) is not said. Also what Stalin's terror 1929-1953 was. (b?) Small-medium.
+- D15 B48 sc.7: Kalter Krieg only named; I know it from school roughly. Small.
+- D16 B49 sc.7: question "Welche Gruppe war im Stalinismus vor allem Opfer der Kollektivierung?" uses Kollektivierung, never explained in the scene or in my notes; Kulaken is not explained either (who counts as one). I got it only from "auf dem Land" and by exclusion. (a or b?) Medium.
+- D16 B49 sc.4: KPD and DNVP come in as known, never introduced in my notes (DNVP only gets "nationalistisch"); also no result or date of any election up to 1933. (b?) Medium.
+- D16 B49 sc.6: "Grosser Terror" and "Zentralkomitee" without years or explanation. (b?) Small-medium.
+- D16 B49 whole story: how Mussolini, Hitler and Stalin came to power is still not told (no Marsch auf Rom or similar, no date for Mussolini's rule); three ideologies before the events. (b?) Medium.
+- D16 B49 sc.3 practice 2: options name Turner and Falter one scene before they appear (sc.4). Small, only wrong options.
+- D16 B49 exam Q6: "Warum hält Falter Lipsets These vom «Extremismus der Mitte» für nur teilweise richtig?" Lipset and his thesis are not in my notes from the story (name and term new to me; perhaps I left them out). Solvable only because the right option is the Falter line from sc.4. (a or b?) Small-medium.
+- D16 B50 sc.4 practice 1: asks for the word "Hyperinflation"; the scene only says "Inflation". I wrote Inflation, it was accepted and the word then shown. (b, same scene) Very small.
+- D16 B50 sc.5-8: KPD and DNVP still not introduced (KPD only "am linken Rand", DNVP only as coalition partner); SPD, Zentrum and the parties of the Grosse Koalition not told; why it broke in March 1930 not told. (b?) Small-medium.
+- D16 B50: answers earlier notes: how Hitler became chancellor and the election results are told here, one block AFTER the ideologies (B49).
+- D17 B50 exam Q1, Q10: Locarno, Stresemann, Arbeitslosenversicherung appear only as wrong options, not in my B50 notes. Harmless.

@@ -1077,3 +1077,281 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - m v^2/r = G m M/r^2 for v: times r, divided by m, root. F = G m M/r^2 for M: times r^2, divided by (G m); for m: divided by (G M).
 - M = 4 pi^2 r^3/(G T^2), T days x 86 400: r 9*10^8 m, 18 days: 178.29*10^24 kg; 4*10^8 m, 10 days: 5.1*10^25 kg.
 - T 10 h = 36 000 s: r 23 565 km. h 1100 km: 7.30 km/s. h 950 km: 103.9 min. 180 km: 88 min. Geostationary satellite: 3.07 km/s. Planet of the Earth's size with 4 times the mass: 2 x 7.91 km/s.
+### For B65 (trainer 3/3 on D25, block complete)
+- Radius x25: v ratio 0.2. T = 4 h = 14 400 s: r = third root(GM T^2/(4 pi^2)) = 12 793 km. v 5.5 km/s: r = GM/v^2 = 13 177 km, h = 6806 km.
+### From recall and "Explain" (D25 12:46-13:43)
+- 1 J = 1 Nm = 1 kg*m^2/s^2. E_pot = m g h is the same as the Hubarbeit for lifting the body to height h.
+- Wire 5 V, 0.25 A: 20 Ohm; 0.6 A needs 12 V; 8 V gives 0.4 A (if it stays cool). Gas, same pressure: V2 = V1 T2/T1 in kelvin: 9 L from 87 to 7 °C: 7 L; 100 to 200 °C: factor 1.27, not 2. Wax drops on a rod: the nearest to the flame melts first. 80 000 nm = 0.08 mm (1 nm = 10^-6 mm). Three Quarks make one Nukleon; Kernkraft = rest of the starke Wechselwirkung.
+## B66 Die drei Keplerschen Gesetze (rm-physik-physik-23-1; story scenes 1-6 of 10 done D25, scenes 7-10 and exam open)
+- Goal: say the three laws in own words. Tycho Brahe measured planet positions for decades, error at most about 2 Bogenminuten. Kepler's best circle model for Mars was up to about 8 off: far more than the Messfehler, so the circle is wrong, the orbit has another shape.
+- Rule: deviation much bigger than the Messfehler: throw the model away. Deviation smaller (2 off, measured to 5): data do not contradict it, but it is not proved either.
+- Ellipse = stretched circle with two Brennpunkte F1, F2; the two distances from a point of the orbit to F1 and F2 are together the same for every point. Grosse Halbachse a = half of the longest diameter. Circle = special case: Brennpunkte fall together in the centre, a = radius. Further apart = more stretched. Brennpunkte practically together: orbit nearly a circle, Sun nearly in the middle.
+- 1. Gesetz: the orbit is an ellipse, the Sun stands in ONE Brennpunkt (not in the centre, not on the ellipse).
+- 2. Gesetz (Flächensatz): the Fahrstrahl (line Sun-planet) sweeps equal areas in equal times. Perihel = nearest point to the Sun, planet fastest (area short and wide); Aphel = furthest point, slowest (area long and narrow). Area ~ time, anywhere on the orbit: 12 units in 20 days, 50 days: 30 units. Also true for long comet orbits.
+- Why: the attraction always points exactly to the Sun = Zentralkraft. It cannot change the Drehimpuls (the "Schwung" of going round), but it does make the planet faster or slower. Flächensatz = early form of the Drehimpulserhaltung. Ice skater: arms in = faster (Aphel to Perihel); arms out = slower (Perihel to Aphel).
+- 3. Gesetz: T^2/a^3 is the same for all planets; squares of the Umlaufzeiten behave like the third powers of the grosse Halbachsen, T^2 ~ a^3.
+- Dates: laws 1 and 2 in 1609 in "Astronomia nova"; law 3 in 1619 in "Harmonice mundi".
+- With a in AE and T in years (Earth: 1 AE, 1 year), round the Sun: T^2 = a^3. T = root(a^3): first to the power 3, then the root. a = 4: 8 years; 9: 27; 0.25: 0.125; Jupiter 5.2: 140.6, 11.9 years; 2.9: 24.4, 4.9 years. 4 times a = 8 times T.
+- Backwards a = third root(T^2): first square, then third root. T 125: 25 AE; T 343: 49 AE.
+### B66 continued (scenes 7-10, story done D26 09:34, exam open)
+- Comparing with a factor: T_B/T_A = root(factor^3), then times the known time. 16 times a: T 64 times (T_A 2 years: 128); 25 times: 125; 9 times and T_A 3: 27*3 = 81. T grows faster than a: 3 times a gives root(27) = about 5.2, so T/a is not constant. The outer planet is slower on average (3 times the way in 5.2 times the time).
+- Newton, about 80 years later: the laws follow from the gravitation ~ 1/r^2 (only such a force gives T^2 ~ a^3). T^2/a^3 = C = 4 pi^2/(GM): depends only on the mass M of the Zentralkörper, not on planet or ellipse form. Same C for all bodies round the same centre; Erdsatelliten have another C than planets, so C is no Naturkonstante like G. If m is not much smaller than M, exactly: T^2 = 4 pi^2/(G(M+m)) * a^3.
+- Star with 4 times the Sun's mass, a = 1 AE: C is a quarter, T = 0.5 years.
+- Derivation (circle): Gravitation = Radialkraft: m w^2 r = GMm/r^2 (w = Winkelgeschwindigkeit, angle per time, w = 2 pi/T); divide by m (the PLANET's mass drops out): 4 pi^2 r/T^2 = GM/r^2; times T^2 and r^2: 4 pi^2 r^3 = G M T^2; so T^2/r^3 = 4 pi^2/(GM).
+- Mass of the star from T and r: M = 4 pi^2 r^3/(G T^2).
+- 3. Gesetz as a ratio: T1^2/T2^2 = a1^3/a2^3.
+### From recall, "Explain" and "Find the mistake" (D26 09:11-09:55)
+- Gravitationsparameter mu = GM = r^3 omega^2 (from an orbit); Earth 3.986*10^14 m3/s2. Sterntag (about 23 h 56 min) = Umlaufzeit a geostationary satellite must have.
+- Wärmeleitung = passing on the motion of particles by bumps, within a body or between bodies in contact. Heated fluids mostly expand, density drops, they rise.
+- v from a height: v = root(2 g h), 8 m: 12.53 m/s; 4 times the height = 2 times the speed. Abgeschlossen = nobody pushes or pulls from outside (Earth and falling ball without air). Trampolin lowest point: Spannenergie. Ball bounces lower: Wärme.
+- B66 typical mistakes: (T2/T1)^2 = 9^2 is wrong, it is 9^3 (times squared, radii to the third): 729, root 27, times T1 = 5: 135 years, T1 = 3: 81 years. Undo a square with the root, not by halving: (T2/T1)^2 = 64 gives 8, not 32.
+### For B66 (exam 14/14 on D26; trainer not seen yet)
+- Nothing new; the exam asked: laws, Perihel/Aphel, why the Flächensatz holds, C, T^2 with (M+m), 1609/1619 works, Mars 8 Bogenminuten, a from T (8 years: 4 AE).
+### From recall (D26 10:16-10:50)
+- F = m a: 45 N at 1.5 m/s2: m = 30 kg; 85 kg at 0.6 m/s2: 51 N. Impuls p = m v: 80 kg, 7 m/s: 560 kg m/s. Fan in a laptop: first Leitung to the air, then Konvektion (Strömung). Frictionless track: 500 J + 40 J = 540 J stays, at 210 J Lage: 330 J Bewegung.
+## B67 Das 3. Gesetz auf Kreisbahnen anwenden (rm-physik-physik-23-2; story scenes 1-4 of 9 done D26, scenes 5-9 and exam open)
+- Goal: derive T^2 = 4 pi^2/(GM) * r^3 from F_G = F_Z. TV satellites seem to stand still in the sky; their height follows from the 3. Gesetz.
+- Kraftbilanz: only Gravitation acts, it must supply the Zentripetalkraft: GMm/r^2 = m omega^2 r. r = distance from the Earth's CENTRE to the satellite (not the height h, not the diameter). omega = Winkelgeschwindigkeit, angle per time, 2 pi/T.
+- Satellite mass m stands on both sides, cancels: the orbit does not depend on it. 800 kg is attracted 4 times as strongly as 200 kg, but also needs 4 times the force: same orbit, same speed.
+- Derivation: omega = 2 pi/T in: GM/r^2 = 4 pi^2 r/T^2; times r^2 and T^2: GM T^2 = 4 pi^2 r^3; divide by GM and r^3: T^2/r^3 = 4 pi^2/(GM) = Kepler 3. On a circle a = r. Unit of 4 pi^2/(GM): s^2/m^3.
+- Only unknown on the right is the Zentralmasse M: T and r of a moon give the mass of its planet, M = 4 pi^2 r^3/(G T^2); not the moon's own mass. Same r: M ~ 1/T^2 (2 days against 6 days: planet A has 9 times the mass).
+- Vergleichstrick, same centre: T1^2/T2^2 = r1^3/r2^3, T2 = T1*root(r2^3/r1^3). r 4 times: T 8 times (2 h: 16 h); 9 times: 27 (2 h: 54 h); 16 times: 64 (1.5 h: 96 h); 2 times: about 2.83. The outer satellite has the longer way AND flies slower. Undo a square with the root, not by halving (64 gives 8, not 32).
+- Backwards: r^3 ~ T^2, so r ~ T^(2/3): r2/r1 = third root of (T2/T1)^2. T 125 times: 15 625, r 25 times; T 64: 4096, 16; T 1000: 100. r grows more slowly than T.
+- Inwards: r 1/9: T = root((1/9)^3) = 1/27, and the other way round; r 1/16: T 1/64 (32 h: 0.5 h). Bigger r = longer T.
+### B67 continued (scenes 5-9, story done D26 11:41, exam open)
+- Planets round the Sun: a (grosse Halbachse) instead of r. With T in years and a in AE (Earth 1 and 1) the constant is 1: T^2 = a^3. Not true in metres and seconds. a = 16: T = root(4096) = 64 years; a = 36: 6^3 = 216 years. Backwards a = third root of T^2, easier: third root first, then square: T = 125: 5^2 = 25 AE; T = 512: 8^2 = 64 AE.
+- T = 2 pi * root(r^3/(GM)); r = third root of (GM T^2/(4 pi^2)). Everything in metres and seconds first (hours times 3600, minutes = s/60), because GM_E = 3.986*10^14 m^3/s^2.
+- r = Erdradius + height, height = r - 6378 km. Commonest mistake: putting in the height. 600 km high: r = 6978 km; r = 8000: height 1622 km. Length of orbit 2 pi r: at 800 km height r = 7178 km, about 45 100 km.
+- Values: r = 7000 km: T = 5829 s = 97.1 min; r = 10 000 km: 9952 s = 165.9 min; T = 6 h (21 600 s): r = 16 763 km, height 10 385 km; T = 12 h (43 200 s, Navigation): r = 26 600 km.
+- Geostationär (TV): turns with the Earth, stays over the same point of the equator; T = one full Erddrehung = Sterntag = 86 164 s = 23 h 56 min 4 s (measured by the stars, not exactly 24 h). r = 42 164 km from the centre, height 35 786 km.
+- Calculator: third root as key or "hoch (1/3)" with brackets; powers of ten with EXP or EE.
+- Speed v = 2 pi r/T: r = 7000 km: 7.55 km/s; TV satellite 3.07 km/s. Further out = slower.
+### From recall (D26 11:07-11:32)
+- a = F/m with factors: F 4 times, m 8 times: a half; m 3 times, same F: 6 becomes 2 m/s2. v = 2 pi r/T: r 6 m, T 8 s: 4.71 m/s. omega = 2 pi n: 15 turns in 6 s: n = 2.5 per s, omega 15.7 per s. Impuls with sign: 4*2 + 3*(-5) = -7 kg m/s (to the left).
+- Sauna benches of wood: schlechter Wärmeleiter, gives heat slowly to the skin. Dust in laptop slits: less air flows, chip gets hotter. Thermoskanne: double wall slows Leitung and Strömung, hardly Strahlung (goes through empty space), so it is verspiegelt inside. Gas is easy to compress: particles far auseinander.
+### For B67 (rearranging 3/3, exam 18/18, trainer 3/3 on D26, block complete)
+- Rearranging GMm/r^2 = m omega^2 r: for omega: divide by (m r): GM/r^3 = omega^2, then root: omega = root(GM/r^3) = (1/r)*root(GM/r). For M: times r^2, divide by (G m): M = omega^2 r^3/G.
+- T = Sterntag/8: r is 1/4 of the geostationary radius. r/4: T is 1/8 (4 h: 0.5 h). T 27 times: r 9 times. T = 27 years: 9 AE; 64 years: 16 AE. r = 14 500 km: 289.6 min; r = 12 500 km: 231.8 min. T = 20 h (72 000 s): r = 37 407 km, height 31 029 km.
+### From recall, "Find the mistake" and "Explain" (D26 11:44-12:30)
+- Acceleration = after minus before: a = (v1 - v0)/t; braking gives a negative a (24 to 12 m/s in 2 s: -6 m/s2; in 4 s: -3).
+- Eintauchtiefe = how deep a floating body sinks into the liquid. Zuladung = mass a ship or raft can carry in addition until the Auftrieb is no longer enough.
+- Motorbike 250 kg, 900 N drive, 150 N resistance: F_res 750 N, a = 3 m/s2. Two equal cars with opposite velocities: Impulse differ in sign, sum zero. Thermoskanne slows heat both ways (cold tea stays cold long). Closed stiff can heated: pressure rises, particles hit the wall more often and harder.
+## B68 Spannung und Kraft im homogenen Feld (rm-physik-physik-35-1; story scenes 1-8 of 10, D26, 9-10 and exam open)
+- Homogen: strength and direction the same everywhere. Almost exactly true in the middle of a Plattenkondensator; at the edge the lines bend, not homogen. U = voltage between the plates, E everywhere in between, d = distance.
+- U = E*d (homogenes Feld only), d always measured in Feldrichtung. Same E, double d: double U (U proportional to d). 50 kV/m, 0.1 mm: 5 V. 12 kV/m, 5 mm: 60 V. 25 kV/m, 4 mm: 100 V. 2 mm apart 40 V, so 20 V per mm: 7 mm 140 V. Change kV/m to V/m, mm/cm to m first.
+- E = U/d: 200 V, 4 cm: 5000 V/m; 600 V, 3 cm: 20 000; 90 V, 4.5 mm: 20 kV/m. d = U/E: 600 V, 12 kV/m: 5 cm.
+- F = q*E; E = F/q = Kraft pro Ladung (V/m = N/C); q = F/E. 2 µC in 3000 V/m: 0.006 N; 3 µC in 4 kV/m: 12 mN; 6 µC in 2.5 kV/m: 15 mN; 0.03 N in 15 kV/m: 2 µC; 0.01 N on 5 µC: 2000 N/C.
+- Voltage and distance given: first E = U/d, then F = q*E. 400 V, 2 cm, 2 µC: 20 000 V/m, 40 mN. 300 V, 6 cm, 5 µC: 25 mN. Same U: half d = double E and double F; d x3: F a third.
+- Durchschlag: air conducts from about 3 MV/m = 3*10^6 V/m, a Funke jumps. Grenzspannung U = E*d: 2 mm: 6000 V. 12 kV: limit at d = 4 mm.
+- Arbeit of the field: W = q*U. Reason: in the homogenes Feld F is the same on the whole way, so W = F*s = q*E*s, and E*s = U. 2 µC, 150 V: 3*10^-4 J; 4 µC, 250 V: 1 mJ. U = W/q: 6*10^-4 J on 3 µC: 200 V.
+- E and way given: U = E*s, then W = q*U. 3 µC, 3 cm, 2000 V/m: 60 V, 1.8*10^-4 J. 5 µC, 2.5 cm, 4000 V/m: 0.5 mJ. Work depends only on Start and Ziel, not on the way (zigzag of 6 cm to the same place: same work).
+- Direction: E is a Vektor. Positive charge (Proton) pushed in Feldrichtung, negative (Elektron) against it. Field goes from plus to minus; free electron moves to the positive plate. Field right, particle from rest goes left: negative. Mass does not change the direction.
+- Electron -e, proton +e, e = 1.602*10^-19 C. Force on it e*E: 2000 V/m: 3.2*10^-16 N. Energy W = e*U. 1 Elektronvolt = energy of one Elementarladung through 1 V: 1 eV = 1.602*10^-19 J. 200 V: 200 eV = 3.2*10^-17 J. 50 V: 50 eV. J to eV: divide by 1.602*10^-19 (4.806*10^-17 J = 300 eV, so 300 V). Charge 2e through 400 V: 800 eV.
+### From recall (D26 12:40-13:20)
+- Train 20 000 kg braked with 10 000 N: a = -0.5 m/s2. Acceleration against the driving direction = slower. Constant sinking of a Fallschirmspringer: Luftwiderstand = Gewichtskraft.
+- Drum of a Schleuder: the wall pushing inwards is the Radialkraft. Karussell: Gegenkraft of the seat's push = your push on the seat outwards; the Zentrifugalkraft has no such partner. T halved, same r: F_r 4 times.
+- 600 N for 0.02 s on a 0.4 kg ball at rest: 12 Ns, 30 m/s. v0 = v - F t/m: 12 N, 2 s, 8 kg, v = 9: 6 m/s. Area in the F-t-Diagramm = Impulsänderung.
+- Door gap: Dichtung stops Strömung. Tight rooms still need Luftaustausch. Wet jacket: water replaced the enclosed Luft. Two thin pullovers: extra ruhende Luft between.
+- Frozen washing dries at -10 °C: Eis sublimiert. Quecksilber -39/357 °C: at -50 fest. Brom -7/59 °C: liquid over 66 K.
+### B68 continued (scenes 9-10, story done D27 09:21, exam open)
+- Electron from rest through U: work e*U becomes Bewegungsenergie: e*U = 1/2 m v^2, so v = root(2eU/m). Plate distance drops out (E*d = U). Electron mass 9.11*10^-31 kg. 100 V: 5.9*10^6 m/s; 200 V: 8.4*10^6 m/s. U x4: v x2.
+- Acceleration between plates (constant, without gravity): m*a = q*E = q*U/d, so U = m*a*d/q and a = q*U/(m*d). 2*10^-6 kg, 4 nC, 2 cm, 3 m/s2: 30 V; 3*10^-6 kg, 6 nC, 4 cm, 2 m/s2: 40 V. Double mass: double U.
+- Same field: U proportional to distance: 40 V on 2 mm, 140 V on 7 mm. 25 kV/m, 4 mm: 100 V.
+- B68 card "Remember": F = q*E; E = F/q in N/C = V/m; homogenes Feld: same strength and direction everywhere, Feldlinien parallel and equally dense; U = E*d with d the distance in Feldrichtung; W = q*E*s = q*U, depends only on Start and Ziel.
+- B68 "Guess first" (3/3): 5000 V, 2 cm, 3 nC: 0.75 mN; 4000 V, 1 cm, 10 nC: 4 mN; 3000 V, 2 cm, 3 nC: 0.45 mN. Same U: closer plates = stronger field. nC = 10^-9 C.
+### From recall and exercises (D27 09:23-09:56)
+- Swimming wood on the Moon sinks in just as deep: g is on both sides and drops out. Swimming boat 90 kg: F_A = F_G = 882.9 N. 12 dm3 with 700 kg/m3 in water: 30 % = 3.6 dm3 out.
+- Falling from 4 times the height: 2 times the speed (3 m: 7.7 m/s, 12 m: 15.4 m/s).
+- F-t triangle: area = 1/2 * base * height = Δp; add the parts, v = Δp/m from rest: 60 N peak, 4 s, 5 kg: 120 Ns, 24 m/s. 20 N peak, 5 s, 10 kg: 50 Ns, 5 m/s.
+- Solve for the exponent: first get the power alone, then ln, then divide. 2e^(5x)-4 = 2: x = ln3/5. N = N0*e^(λt): λ = ln(N/N0)/t. 2*5^x - 1 = 13: 5^x = 7, x*ln5 = ln7, x = ln7/ln5 (ln(5^x) = x*ln5: the exponent moves to the front).
+### For B68 (exam 19/19, trainer 3/3 on D27, block complete)
+- 1 kV/m, 1 mm: 1 V. Durchschlag at 1 cm: 30 kV. 7 µC in 14 kV/m: 98 mN. Proton through 1000 V: 1.602*10^-16 J. Electron in 5000 V/m: 8.01*10^-16 N against the Feldrichtung. 300 V, 2 mm: 1.5*10^5 V/m. 440 V, 5 cm: 8800 V/m. 0.02 N on 4 µC: 5000 V/m; 8 mN on 1 µC: 8000 V/m.
+- Work in µJ: 7 µC, 9000 V/m, 5 cm: 3150 µJ. 2 µC, 600 V, 1 cm: 120 mN.
+### From recall (D27 10:26-11:45)
+- Spring D 400 N/m, 6 cm, ball 30 g straight up: 1/2 D s^2 = 0.72 J = m g h, h = 2.45 m. v = root(2E/m): 5 kg, 90 J: 6 m/s.
+- Force 0 to 30 N in 2 s, then 3 s at 30 N: 30 + 90 = 120 Ns. Cannon rolls back: Rückstoss.
+- Auftriebskraft acts against the Gewichtskraft; mass and Gewichtskraft of a stone stay the same under water. Balken pushed quite under: more Auftrieb. Forces on side walls cancel each other. Box twice as high, same base: double Auftrieb (F_A = rho_Fl*g*(h2-h1)*A). Iceberg 920/1030: 89.3 % under water. Surfboard 0.15 m3, 12 kg: carries at most 138 kg.
+- Wind blows away the warm Luft on the skin. Fettschicht of a whale brakes the Wärmeleitung.
+- Verdunsten at 20 °C: 2450 kJ per kg (0.7 kg: 1715 kJ; 3430 kJ: 1.4 kg); Kondensieren sets the same free (0.6 kg: 1470 kJ). While boiling the temperature stays constant. Siedeverzug: water hotter than 100 °C without boiling.
+- Table legs with 1/5 of the area: 5 times the Druck. Water column 0.02 m2, 3 m: 60 kg. 350 000 Pa = 3.5 bar. Schweredruck = pressure of a liquid by its own weight.
+## B69 Spannung = Energie pro Ladung (rm-physik-physik-36-1; story complete 9/9 on D27, exam open)
+- Spannung = Energie (Arbeit) pro Ladung: U = W/Q, 1 V = 1 J/C. 12 V: 12 J per 1 C; 230 V: 230 J per coulomb. (Ladung per second = Stromstärke, Energie per second = Leistung.) Same charge: 9 V instead of 1.5 V = 6 times the energy.
+- W = Q*U; Q = W/U; U = W/Q. 2 C, 12 V: 24 J; 5 C, 12 V: 60 J; 1.5 C, 24 V: 36 J; 36 J at 12 V: 3 C; 45 J at 9 V: 5 C; 18 J with 3 C: 6 V. Double U, same Q: double W.
+- Stromkreis: Q = I*t, so W = U*I*t = P*t (constant Leistung), t in SECONDS for joule. 230 V, 1 A, 10 s: 2300 J; 8 A, 120 s: 220 800 J; 4 A, 3 min: 165 600 J. I = W/(U*t): 2300 J, 5 s: 2 A; 13 800 J, 20 s: 3 A.
+- Work in the field depends only on Anfangs- und Endpunkt, so only on the Spannung between A and B: W = Q*U_AB. Bent way or detour twice as long: same work (0.3 mJ stays 0.3 mJ). Plate distance not needed: 5*10^-6 C, 40 V: 2*10^-4 J.
+- Potential φ: every point has one, like every place has a height. Spannung = difference of two potentials: U_AB = φ_A - φ_B; U_BA = -U_AB. One single point has a Potential but no Spannung, so the Voltmeter always has two cables. A 9 V, B 4 V: U_BA = -5 V. A 3 V, B 11 V: U_AB = -8 V.
+- Work changes energy: W = ΔE. Field pushes the charge: faster, more kinetische Energie. You push it against the Feldkraft: its potentielle Energie rises (like a lifted stone).
+- Elektronenröhre: electron from Kathode (-) to Anode (+), faster on the whole way. The field loses exactly as much energy as the electron gains, Gesamtenergie erhalten. 1 eV = 1.602*10^-19 J is a unit of ENERGIE, not of Spannung = Elementarladung through 1 V. 500 V: 500 eV = 8.01*10^-17 J. Proton also has one Elementarladung: 1200 eV means 1200 V.
+- kWh: W = P*t. 100 W, 12 h: 1.2 kWh; 2000 W, 0.5 h: 1 kWh; 1500 W, 40 min (2/3 h): 1 kWh. 1 Ws = 1 J. 1 kWh = 1000 W*3600 s = 3.6*10^6 J; 0.5 kWh = 1.8 MJ. J to kWh: divide by 3.6*10^6 (7.2*10^6 J = 2 kWh).
+- Akku: mAh is a charge (Strom times Zeit), 1000 mAh = 1 Ah. Ah times V = Wh. 4000 mAh, 3.7 V: 14.8 Wh = 0.0148 kWh, at 0.30 Fr. per kWh about 0.44 Rappen. 5000 mAh, 4 V: 20 Wh; 10 000 mAh, 3.7 V: 37 Wh. 15 Wh 500 times: 7.5 kWh = 2.25 Fr.
+- Blitz: 10 C, 10^8 V: 10^9 J, about 278 kWh. 20 C, 9*10^7 V: 500 kWh. 5 C, 6*10^8 J: 1.2*10^8 V = 120 million volts.
+### For B69 (rearranging 3/3, exam 19/19 on D27; trainer still open)
+- Rearranging: U = W/(I t) for I: times I, divide by U: I = W/(U t). (1/2) m v^2 = q U for m: times 2, divide by v^2: m = 2 q U/v^2. Take away from outside to inside what stands at the wanted letter.
+- Values: 0.2 C gains 1 J: 5 V. 12 V, 2 A, 100 s: Q = 200 C, W = 2400 J. 6 V, 0.5 A, 60 s: 180 J. 4600 J at 230 V: 20 C. 2590 J at 70 V: 37 C. 414 J with 9 C: 46 V. Proton from rest through 2000 V: 2000 eV.
+- Electron accelerated by the field: the Feldenergie falls by the kinetic energy won. Plates 100 V, 2*10^-6 C: 2*10^-4 J (d not needed).
+### From recall, "Explain" and "Guess first" (D27 11:57-12:55)
+- Geostationärer Satellit: over the equator with the Umlaufzeit of one Sterntag, seems to stand still in the sky (not "24 h"). Winkelgeschwindigkeit omega = 2 pi/T.
+- 1 mm rain is exactly 1 litre per m2: 38 mm on 140 m2 = 5320 l. Lichtjahr: about 10^13 km (ten Billionen km); 550 years of light at 300 000 km/s: 5.2*10^15 km.
+- Auftrieb of a crate = (p2 - p1)*A: (10 000 - 7000)*0.04 = 120 N. Ball 5 dm3 = 0.005 m3 under water: 49.05 N. Boiling at 4500 m: 1 °C less per 300 m, about 85 °C.
+- Druck: only the senkrecht part of the force counts, F_perp/A, so pushing schräg gives less. Never put the mass in directly: 80 kg on 0.2 m2: 784.8 N, 3924 Pa. Schweredruck: 7 m water 68 670 Pa, 40 cm 3924 Pa. Kolben 500 N on 0.02 m2: 25 000 Pa.
+### For B69 (trainer 3/3 on D27, block complete)
+- 2 C through 24 V: 48 J. Electron through 2200 V: 2200 eV. 600 W for 9 h: 5.4 kWh.
+## B70 Wärme, Energieerhaltung und Temperaturänderung (rm-physik-physik-27-1; story scenes 1-6 of 12 done D27)
+- Kneading dough warms it without an oven: Arbeit becomes innere Energie. Wärme = energy on the way because of a temperature difference, in Joule (SI; the old Kalorie was replaced in 1948). Flows by itself only from the warmer to the colder body, size does not matter. There is no "Kälte" that flows: ice in syrup: Wärme flows from the syrup into the ice.
+- Only innere Energie U is stored. Wärme and Arbeit are Prozessgrössen (describe transfers). "Der Tee enthält Wärme" is unclean.
+- Q = c*m*Delta T. c is a Stoffeigenschaft, does not depend on the mass, J/(kg K). Differences have the same number in K and °C. c in kJ/(kg K): water 4.18 (about 4.2), Aluminium 0.9, Kupfer 0.382, Blei 0.129.
+- 1 kg water 10 K: 41.8 kJ; 2 kg 20 to 80 °C: 501.6 kJ; 0.5 kg 15 to 95 °C: 167.2 kJ. c = Q/(m Delta T): 54 kJ, 2 kg, 30 K: 0.9 = Aluminium.
+- Delta T = Q/(c m): small c in the denominator = big warming (same mass, same Q). 38.2 kJ: 1 kg copper 100 K, 1 kg water about 9 K. 62.7 kJ in 5 kg water: 3 K. 12.9 kJ in 2 kg lead: 50 K.
+- Kocher: Q = P*t, t = Q/P, kJ to J first. 501 600 J at 2000 W: 251 s; 180 kJ at 1500 W: 120 s; 1 kg water 20 to 100 °C at 2200 W: 152 s (no losses).
+- Start temperature: P t = c m (T2 - T1), so T1 = T2 - P t/(c m). SUBTRACT when it was heated. 83.6 kJ in 2 kg, after 60 °C: before 50 °C. 41.8 kJ in 1 kg, after 45: before 35 (not 55). 125.4 kJ in 3 kg, after 35: before 25.
+- Delta T = end minus start; minus a negative number gives plus: -5 to 15 °C: 20 K (not 10). Ice -12 to -4 °C: 8 K.
+### From recall (D27 13:11-13:39)
+- Auftrieb grows like the density of the liquid: 50 N in fresh water, 51.5 N in salt water 1030. Screw raises the level 120 to 145 ml: 25 cm3, 0.245 N.
+- 250 cm2 = 0.025 m2. 117.72 kPa in water: 12 m. 240 N, 60 000 Pa: 0.004 m2 = 40 cm2. Flap 0.2 m2, 5 m deep: 9810 N. Flat open tyre 0 bar relative = same pressure as outside, absolute about 1 bar. Press: area 50 times, 3 kg holds 150 kg.
+- Cäsium-133 radiates everywhere with the same frequency, a pendulum depends on length and place. Kilogramm is the only base unit with a Vorsatz in its name.
+### B70 continued (scenes 7-12, story done D28 09:43, exam open)
+- Erster Hauptsatz: Delta U = Q + W. Two ways into the store U: Wärme and Arbeit, both count the same. What goes in positive, what goes out negative; work that a gas does on its surroundings counts negative. Gas gets 400 J heat and does 150 J work (W = -150 J): Delta U = +250 J. Compressing with 300 J, gives off 120 J heat: +180 J. Kneading: Arbeit becomes innere Energie by friction (no "Wärmestoff" from the hands). Energy is not created and does not disappear.
+- Mixing: Q_ab = Q_auf in an abgeschlossenes System (no losses to the outside); the masses may differ. If heat goes into the table, the cold water takes up less than the hot one gives off, but with the table the energy is still conserved.
+- Same substance: c cancels. Mischungstemperatur T_m = (m1 T1 + m2 T2)/(m1 + m2), mean weighted with the masses. The simple mean only for equal masses: 1 kg 10 °C + 1 kg 50 °C: 30 °C. 3 kg 20 °C + 1 kg 80 °C: 35 °C. 2 kg 15 °C + 3 kg 65 °C: 45 °C.
+- Where it comes from: Bilanz m1 (T1 - Tm) = m2 (Tm - T2); left = heat the warm water gives off (times c), right = heat the cold water takes up. 200 g 70 °C + 300 g 20 °C: 200(70 - Tm) = 300(Tm - 20); multiply out 14 000 - 200 Tm = 300 Tm - 6000; 20 000 = 500 Tm; Tm = 40 °C.
+- Wanted mass: 4 kg of 10 °C, how much of 70 °C for 30 °C: 4*(30 - 10) = m*(70 - 30), m = 2 kg.
+- Cooling: Delta T = start minus end, Q = heat given off. Alu pot 0.5 kg 100 to 20 °C: 36 kJ. Copper pan 1.5 kg 220 to 20 °C: 114.6 kJ. Alu 0.8 kg, 80 °C, gives off 43.2 kJ: 60 K less, 20 °C.
+- Different substances (Richmannsche Mischungsregel): m1 c1 (T1 - Tm) = m2 c2 (Tm - T2); Tm = (m1 c1 T1 + m2 c2 T2)/(m1 c1 + m2 c2). °C or K both allowed (only differences). Only without Phasenwechsel: when ice melts or water evaporates, the energy for the change is missing in it. Water with its big c decides: Tm stays near the water temperature.
+- 1 kg Alu 80 °C in 2 kg water 15 °C: 197.4/9.26 = 21.3 °C. 1 kg copper 100 °C in 1 kg water 20 °C: 26.7 °C. 2 kg lead 200 °C in 1 kg water 20 °C: 30.5 °C.
+### From recall (D28 09:12-09:17)
+- Ship: in Süsswasser (less dense) it sinks in deeper than in salt water. 1/64 left: 6 half-lives. log2(1/8) = -3. 3. Kepler: T^2 ~ a^3 (squares of the times like the third powers of the semi-axes).
+### For B70 (rearranging 3/3, exam 18/18 on D28; trainer still open)
+- Rearranging: c = Q/(m Delta T) for Delta T: times Delta T, divide by c: Delta T = Q/(m c). P t = c m (T2 - T1) for T2: divide by (c m), then plus T1: T2 = P t/(c m) + T1.
+- Values: 3 kg 24 °C + 3 kg 78 °C: 51 °C. 4 kg Alu 80 to 40 °C: 144 kJ. 125.4 kJ in 1 kg water: 30 K. 2 kg water 20 K: 167.2 kJ. 83.6 kJ in 2 kg water: 10 K. 0.5 kg Alu 100 °C in 1 kg water 20 °C: 128.6/4.63 = 27.8 °C. Gas gets 500 J heat, does 200 J work: Delta U = +300 J.
+- The Mischungsregel follows from Energieerhaltung in the abgeschlossenes System; not valid when ice melts.
+### From rearranging, "Explain" and recall (D28 09:45-10:14)
+- p = p0 + F/A: minus p0, times A: F = (p - p0) A; then divide by the whole bracket: A = F/(p - p0). p = m g/A: A = m g/p.
+- Potentialdifferenz = Spannung as the difference of the potentials of two points. Elektrische Arbeit W = measure of how much electrical energy is turned into other forms of energy, unit Joule or Wattsekunde.
+- min(3, 5) = 3, read "Minimum von": the smallest value in the bracket; a result gets as many digits as the least exact value. Rundestelle = last digit that is still given after rounding.
+- Steel boat 1500 kg, 5 m3 with the air inside: mean density 300 kg/m3, floats. Body denser than the liquid, let go: sinks. Satellite on a circle: always in free fall. Sum of the Bewegungsenergien = thermische Energie.
+### For B70 (trainer 3/3 on D28, block complete)
+- Trainer: 2 kg water by 50 K: 418 kJ. 4 kg 20 °C + 2 kg 56 °C: 32 °C. 1 kg Alu 120 °C in 1 kg water 15 °C: 170.7/5.08 = 33.6 °C.
+- Recall: floats with 25 % under water: density 250 kg/m3. Three times the distance from the centre: force 1/9 (9000 N -> 1000 N). Model deviation smaller than the measuring error: measurements do not disprove it, but it is not proved. F = p A = 400 kPa * 0.005 m2 = 2000 N. Longer lake, same depth: same pressure at the dam.
+
+## B71 Schmelzen, Verdampfen und Energiebilanz (rm-physik-physik-27-2; story done D28 12:24, exam open)
+- Phasenwechsel (melting, boiling): temperature stays constant (ice water 0 °C, boiling water 100 °C), although heat flows in. The energy overcomes the attraction between the particles, loosens them from the Gitter (fixed order); it does not make them faster, their Bewegungsenergie does not rise. Hidden energy = latente Wärme. Hotter stove: evaporates faster, still 100 °C.
+- Melting: Q = m*L_s, L_s = Schmelzwärme, ice about 334 kJ/kg (0 °C). Evaporating: Q = m*L_v, L_v = Verdampfungswärme, water about 2257 kJ/kg (100 °C). (L_s, L_v = same as q_S, q_V in B49.) m = Q/L. c m Delta T is no use there, Delta T = 0. L_v much bigger, because the particles separate completely; in steam they are far apart, volume grows a lot.
+- Backwards the same energy is set free: Gefrieren/Erstarren 334 kJ/kg, Kondensieren (steam becomes liquid) 2257 kJ/kg, without the temperature falling. So steam of 100 °C burns more than water of 100 °C: first the condensing heat, then it cools like boiling water.
+- Values: melt 2 kg 668 kJ; 0.4 kg 133.6 kJ; 1002 kJ free: 3 kg frozen. Evaporate 0.5 kg 1128.5 kJ; 3 kg 6771 kJ. 2257 kJ would melt 6.8 kg ice. 0.2 kg steam condenses: 451.4 kJ. 0.1 kg steam to water of 40 °C: 225.7 + 25.08 = 250.8 kJ.
+- Several steps: warming c m Delta T, changing m L, add all: Q = c_Eis m Delta T1 + m L_s + c_W m Delta T2. c_Eis = 2.06 (half of water), c_W = 4.18 kJ/(kg K). 1 kg ice -10 °C to water 20 °C: 20.6 + 334 + 83.6 = 438.2 kJ. 1 kg -15 to 0 °C water: 30.9 + 334 = 364.9. 2 kg -20 °C to 10 °C: 82.4 + 668 + 83.6 = 834 kJ.
+- Water to steam: 1 kg from 40 °C: 250.8 + 2257 = 2507.8 kJ; from 80 °C only a little less, 2341 kJ. 0.5 kg from 20 °C: 167.2 + 1128.5 = 1295.7 kJ.
+- Heizkurve (T against heat, even heating): rises to 0 °C, flat (melts), rises to 100 °C, flat (evaporates). Flat piece = the substance changes its Aggregatzustand. The one at 100 °C is longer, almost 7 times.
+- Backwards: Q = c m Delta T + m L: first minus m L, then divide by c m: Delta T = (Q - m L)/(c m). 1 kg ice 0 °C gets 417.6 kJ: 83.6 left, 20 K. With only 200 kJ (less than 334): ice and water together at 0 °C.
+- How much ice melts: m_E = Q_ab/L_s, Q_ab = c m Delta T of the water cooling to 0 °C. 2 kg 50 °C: 418 kJ, 1.25 kg. 3 kg 20 °C: 250.8 kJ, 0.75 kg. For 1 kg ice you need 334/125.4 = 2.66 kg water of 30 °C.
+- Ice (0 °C) in a drink: water gives off = melting + warming the Schmelzwasser from 0 °C to Tm: m_W c (T_W - Tm) = m_E L_s + m_E c (Tm - 0). Tm to one side: Tm = (m_W c T_W - m_E L_s)/((m_E + m_W) c).
+- 0.2 kg ice in 1 kg 50 °C: (209 - 66.8)/5.016 = 28.3 °C; melting takes 66.8 kJ, the Schmelzwasser only 23.7: melting cools much more. Without m_E L_s the Mischungsregel gives 41.7 °C: wrong, too HIGH (only valid without Phasenwechsel). 0.1 kg in 0.5 kg 30 °C: 29.3/2.508 = 11.7 °C. 0.1 kg in 0.4 kg 50 °C: 50.2/2.09 = 24.0 °C.
+### From recall and "Guess first" (D28 10:53-12:09)
+- Two ships 10^7 kg, 100 m apart: 0.67 N. Both masses and the distance doubled: force stays. r = 8000 km, v = 7059 m/s: T = 2 pi r/v = 119 min. T = 343 years: a = cube root(343^2) = 49 AE. Both Brennpunkte almost together: nearly a circle, Sun nearly in the middle. Perihel to Aphel: slower (like a skater stretching the arms out).
+- A = F/p = 2700/6000 = 0.45 m2. 11 000 m deep: about 108 MPa. Schweredruck water 145 m: 14.22 bar; 25 m: 2.45 bar; 136 m: 13.34 bar: every 10 m about 1 bar more. 1.2 kg water 25 to 75 °C: 250.8 kJ.
+### From "Explain" B68, rearranging B71, "Guess first" B12 and recall (D28 12:25-12:52)
+- 1 eV = the energy one Elementarladung gains passing through 1 V.
+- Rearranging, take off from outside to inside what stands with the letter: Q = c m (T2 - T1), T1 wanted: divide by c m, plus T1, minus Q/(c m): T1 = T2 - Q/(c m). Q = c m Delta T + m L, c wanted: minus m L, divide by m Delta T: c = (Q - m L)/(m Delta T).
+- Fermi: Zürich 440 000 people, 2 per Haushalt, every 10th has a Klavier, 1 Stimmung a year, 800 per tuner: 22 000/800 = 27.5 tuners. The Grössenordnung counts; assumptions too high and too low often cancel. 120 min phone a day for 50 years: 2/24 of life = 4.2 years. Heart 60 per minute, 75 years: 2365 million beats; a year has about half a million minutes.
+- Three times the mass, half the Delta T: 1.5 times the heat (product). Melt 0.75 kg ice: 250.5 kJ. Speed = abgeleitete Grösse (from Länge and Zeit, m/s). 4.5*10^-7 m = 450 nm.
+### For B71 (exam 18/18 on D28; trainer still open)
+- 1 kg water 0 °C to steam 100 °C: 418 + 2257 = 2675 kJ. 2 kg water 50 °C to steam: 418 + 4514 = 4932 kJ. 2 kg ice -5 °C to water 30 °C: 20.6 + 668 + 250.8 = 939.4 kJ (3 Teilschritte). Evaporate 1.5 kg: 3385.5 kJ. Condense 0.5 kg: 1128.5 kJ. 0.1 kg ice in 1 kg water 40 °C: 133.8/4.598 = 29.1 °C.
+- Q = c m Delta T does NOT describe melting.
+### For B71 (trainer 3/3 on D28, block complete)
+- 4 kg ice -15 °C to water 20 °C: 123.6 + 1336 + 334.4 = 1794 kJ. 0.3 kg ice in 1 kg water 50 °C: 108.8/5.434 = 20.0 °C. 835 kJ melt 2.5 kg ice.
+- Hotplate 1500 W, 4 min: Q = P t = 1500*240 = 360 kJ. Faster satellite = smaller radius, mass plays no role. I = 3 A: I is the quantity, A the unit (C = unit of charge). 0.0005 kg = 500 mg (1 kg = 10^6 mg).
+## B72 Mischen ohne Aggregatzustandsänderung (rm-physik-physik-32-1; story done D29 10:13, exam open)
+- Mischungstemperatur ϑ_M = common end temperature of both parts; always between the two start temperatures. ϑ = temperature (B70 wrote T).
+- Grundgesetz des Wärmeaustausches: Q_ab = Q_zu (no losses). The warmer part cools and gives off heat, the colder one takes up exactly this heat. Each part: Q = c m Δϑ. With c in J/(g K) and m in g: g and K cancel, joule stays. c in J/(g K): water 4.18, Alkohol 2.4, Eisen 0.45, Kupfer 0.38.
+- Bilanz, body 1 is the warmer: c1 m1 (ϑ1 - ϑ_M) = c2 m2 (ϑ_M - ϑ2), both sides positive. Same substance: c cancels, not needed: ϑ_M = (m1 ϑ1 + m2 ϑ2)/(m1 + m2). Equal masses too: simple mean (20 and 60 °C: 40 °C). The bigger mass pulls ϑ_M to itself. In the diagram (m across, ϑ up) area = mass times temperature change; both areas equal.
+- 500 g 16 °C + 400 g 60 °C: 32 000/900 = 35.6 °C. 300 g 15 °C + 200 g 65 °C: 35 °C. 300 g 10 °C + 100 g 70 °C: 25 °C (nearer to 10).
+- Step by step: 100(50 - ϑ_M) = 300(ϑ_M - 10); multiply out 5000 - 100ϑ_M = 300ϑ_M - 3000; sort 8000 = 400ϑ_M; ϑ_M = 20 °C. Three times as much cold water changes only a third as much. 200 g 80 °C + 600 g 20 °C: 35 °C.
+- Heat given off known: ϑ_M = ϑ1 - Q/(c1 m1). 200 g 80 °C gives off 16 720 J: 60 °C; only 100 g: 40 °C (half mass, double cooling). 150 g 90 °C, 12 540 J: 20 K, 70 °C.
+- Different substances: Richmannsche Mischungsregel (physicist Georg Wilhelm Richmann): ϑ_M = (c1 m1 ϑ1 + c2 m2 ϑ2)/(c1 m1 + c2 m2) = mean weighted with c*m. Equal masses: ϑ_M nearer to the substance with the bigger spezifische Wärmekapazität. 100 g water 18 °C + 200 g Alkohol 60 °C: 36 324/898 = 40.4 °C. 300 g Alkohol 50 °C + 200 g water 10 °C: 44 360/1556 = 28.5 °C.
+- Start temperature of a hot metal: Q_zu of the water, Δϑ = Q/(c m) of the metal, then ADD the end temperature (common mistake: giving Δϑ as the answer). 200 g copper in 250 g water 20 to 70 °C: 52 250 J/76 = 687.5 K, + 70 = 757.5 °C. 100 g iron, 200 g water 15 to 25 °C: 185.8 + 25 = 210.8 °C.
+- c of a metal: c = Q/(m Δϑ). 150 g of 100 °C in 200 g water 20 °C, end 25 °C: 4180/(150*75) = 0.37 J/(g K).
+- Wanted mass (1 l water = about 1 kg): m2 = m1 (ϑ1 - ϑ_M)/(ϑ_M - ϑ2). 220 l 65 °C to 45 °C with 14 °C: 220*20/31 = 141.9 l. 120 l 60 °C to 40 °C with 10 °C: 80 l. 90 l 15 °C to 35 °C with 65 °C: 60 l.
+- Conditions of the rule: no Aggregatzustandsänderung, no Wärmeverluste. Not for ice cubes in tea or evaporating. Different masses and different substances are allowed. In practice mostly losses: vessel and surroundings take up heat, thermometer shows a bit less than calculated.
+### From recall (D29 09:09-10:00)
+- Radius for 1000 times the Umlaufzeit: cube root(1000^2) = 100 times. 9 times the distance: T times sqrt(9^3) = 27 (3 years become 81). Four times the satellite mass: four times the force, same speed on the same orbit. ω = Winkelgeschwindigkeit = 2 pi/T.
+- 25 kV/m, 4 mm: U = E d = 100 V. Homogeneous field: U ~ d, 40 V at 2 mm, 140 V at 7 mm. c four times smaller: ΔT four times bigger. 27 000 J in 2 kg Alu: 15 K. 0.5 kg ice 0 °C to water 40 °C: 167 + 83.6 = 250.6 kJ.
+- Particles in ice still schwingen around their fixed places. 0.06352 on 2 digits: 0.064.
+### For B72 (derivation 3/3, exam 19/19, trainer 3/3 on D29, block complete)
+- Order of the derivation: 1. Q_ab = Q_zu: c m1 (ϑ1 - ϑ_M) = c m2 (ϑ_M - ϑ2). 2. divide by c, put in numbers. 3. Ausmultiplizieren. 4. bring everything with ϑ_M to one side, the masses are ADDED. 5. divide by the sum of the masses. Wrong: (ϑ_M - ϑ1) for the warm water (it cools: the difference is ϑ1 - ϑ_M); 39000 = 200ϑ_M instead of 600ϑ_M; simple mean when the masses are not equal.
+- 100 g 84 °C + 100 g 14 °C: 9800 = 200ϑ_M, 49 °C. 400 g 85 °C + 200 g 25 °C: 65 °C. 200 g 62 °C + 300 g 12 °C: 16 000 = 500ϑ_M, 32 °C.
+### From recall (D29 10:52-10:58)
+- Umlaufzeit and Bahnradius of a moon give the mass of its Planet (Zentralkörper): M = 4 pi^2 r^3/(G T^2); the mass of the moon does not show in the orbit.
+- F = q E: 6 µC in 2.5 kV/m: 15 mN. m = Q/(c ΔT): 8360/(4180*4) = 0.5 kg.
+- q_S has kJ/kg without K, because the temperature stays constant during the Phasenwechsel (no ΔT to divide by).
+- A stösst B ab and B stösst C ab: all three gleichnamig, so A stösst C ab.
+## B73 Mischen mit Aggregatzustandsänderung (rm-physik-physik-32-2; story done D29 12:36, exam open)
+- Ice at 0 °C in the sun stays 0 °C until everything is melted (also when only a small piece is left, well stirred); the heat is latente Wärme. Schmelzwärme Q_S = m q_S, spezifische Schmelzwärme ice q_S = 334 J/g. From a measurement: q_S = Q/m (40 g, 4200 J: 105 J/g). Ice cools a drink much more than the same mass of water of 0 °C, because melting swallows energy.
+- Constants in J/g and J/(g K): q_S = 334, c_W = 4.18, c_E (ice) = 2.06 (about half of water), Verdampfungswärme r = 2257 J/g (same as L_v, q_V). With g and J/g the result is in J.
+- Ice 0 °C to water: per gram 334 + 4.18*Δϑ. To 20 °C 417.6 J/g; to 50 °C 543 J/g. Mass = Q/(per gram): 2520 kJ: 6034 g; 167 040 J: 400 g.
+- ALWAYS check first: is the heat the warm water can give off down to 0 °C (m_W c_W ϑ_W) enough to melt all the ice (m_E q_S)? Colder ice: enough also for the warming, m_E c_E Δϑ.
+- Enough: Bilanz m_E q_S + m_E c ϑ_M = m_W c (ϑ_W - ϑ_M). Multiply out, all ϑ_M to one side, divide: ϑ_M = (m_W c ϑ_W - m_E q_S)/((m_E + m_W) c). With liquid water of 0 °C instead of ice only the part m_E q_S on top falls away, the mass m_E below stays. The Schmelzwasser is warmed too, so BOTH masses stand below (80 g ice + 500 g water: 580 g).
+  100 g ice in 500 g 60 °C: 92000/2508 = 36.7 °C. 50 g in 300 g 40 °C: 33460/1463 = 22.9 °C.
+- Ice below 0 °C, stages: 1. warm the ice m_E c_E Δϑ, 2. melt m_E q_S, 3. warm the water with c_W. Warming the ice takes little, melting very much. 200 g -20 °C to water 0 °C: 8240 + 66800 = 75 040 J. 100 g -10 °C to water 0 °C: 35 460 J. 50 g -20 °C to water 30 °C: 2060 + 16700 + 6270 = 25 030 J.
+- In warm water: ϑ_M = (m_W c_W ϑ_W - m_E c_E Δϑ - m_E q_S)/((m_W + m_E) c_W). 50 g -20 °C in 400 g 50 °C: 64840/1881 = 34.5 °C. 100 g -10 °C in 600 g 40 °C: 64860/2926 = 22.2 °C.
+- Not enough (too much ice): ϑ_M = 0 °C, a part of the ice stays solid, never below 0. Calculating as if all melts gives a negative ϑ_M: the assumption was wrong. Melted mass = available heat/334. 500 g ice in 200 g 20 °C: 16 720 J against 167 000 J, about 50 g melt. 200 g ice in 100 g 50 °C: 20 900 < 66 800, 0 °C. Much ice in 300 g 20 °C: 25 080/334 = 75.1 g melt.
+- Steam 100 °C into water: condenses, gives off m_D r, then the Kondenswasser cools from 100 °C to ϑ_M: m_D r + m_D c (100 - ϑ_M) = m_W c (ϑ_M - ϑ_W); ϑ_M = (m_D r + m_D c*100 + m_W c ϑ_W)/((m_D + m_W) c). 10 g in 300 g 20 °C: 51830/1295.8 = 40.0 °C. 5 g in 200 g 10 °C: 21735/856.9 = 25.4 °C. 20 g only condensing: 45 140 J.
+- Cold ice to steam: 4 stages (warm ice, melt, warm water, evaporate). 1 g from -20 °C: 41.2 + 334 + 418 + 2257 = 3050.2 J, evaporating the most. 10 g water 0 °C to steam: 4180 + 22570 = 26 750 J. Evaporating needs 5.40 times the heat of 0 to 100 °C: 4 min to boil, then 21.6 min more.
+- Kalorimeter = well insulated vessel for measuring heat, e.g. to find q_S (ice into warm water, measure ϑ_M). The vessel counts too: Wärmekapazität W in J/K, heat W Δϑ (100 J/K, 20 K: 2000 J). As warm as the water, cooling with it: given off (m_W c_W + W)(ϑ_A - ϑ_M), ϑ_A = Anfangstemperatur. Forget W: heat is missing on the giving side, q_S comes out too SMALL. 200 g water, W = 62 J/K, 30 to 20 °C: (836 + 62)*10 = 8980 J.
+### From recall (D29 11:19-12:03)
+- Two planets, moons with the same radius: M ~ 1/T^2; a third of the time: 9 times the mass. T2^2/T1^2 = 64: take the root, T2 = 8 T1 (not half). Satellite 12 h round the Earth: r = cube root(GM T^2/(4 pi^2)) = 26.6 thousand km.
+- q = F/E: 0.03 N in 15 kV/m: 2 µC. Spark limit air 3 MV/m, 12 kV: d = U/E = 4 mm. E = F/q: 0.045 N on 3 µC: 15 000 N/C. Accelerated against the field direction: negative charge. 5 nC and -20 nC, 5 cm: 0.36 mN, minus = attraction.
+- The field of a charged ball stays when the Probeladung is taken away; the ball makes it. Kilogramm since 2019 by h. The metre needs the second.
+### For B73 (exam 20/20 on D29; trainer still open)
+- Rearranging c: Q = c m T (T here = change of temperature): divide by m, then by T: c = Q/(m T).
+- Quick check: melting swallows as much heat as the same mass of water gives off when it cools by 80 °C; that is why ice cools so well. (One exercise takes 335 J/g instead of 334: always use the value given in the task.)
+- Values: 60 g ice in 450 g 25 °C: 12.6 °C; 60 g in 350 g 20 °C: 5.3 °C; 20 g in 200 g 25 °C: 15.4 °C (all with 335). 30 g in 550 g 45 °C: 38.5 °C. 200 g -20 °C in 1000 g 50 °C: 26.7 °C. 180 g -5 °C in 900 g 65 °C: 40.4 °C. 800 g ice in 350 g 10 °C: 0 °C, only 14 630/334 = 43.8 g melt. 200 kJ, water to 35 °C: 200 000/480.3 = 416 g. 15 kg -20 °C to water 0 °C: 5628 kJ. 1 kg -10 °C to steam 100 °C: 3029.6 kJ.
+### From recall and "Explain" (D29 12:52-13:05)
+- Satellite speed v = 2 pi r/T: r = 7000 km, 5829 s: 7.55 km/s; TV satellite r = 42 164 km, 86 164 s: 3.07 km/s. Further out it flies slower.
+- One charge doubled, distance tripled: force times 2/9 (0.9 N: 0.2 N). E at a point stays the same, three times the Probeladung gives three times the force. k_B belongs to the Kelvin, e to the Ampere, h to the Kilogramm. 40 screws of 750 mg = 30 g = 0.03 kg.
+- Prozessgrösse = Grösse that describes only a process (Vorgang), not a state (Zustand): Wärme and Arbeit. Erster Hauptsatz in words: change of the innere Energie = supplied Wärme + work done on the system.
+### For B73 (trainer 3/3 on D30, block complete)
+- Values: 300 kJ, ice 0 °C to water 15 °C: 300 000/396.7 = 756.2 g. 160 g ice in 800 g 65 °C: 40.85 °C. 500 g ice in 400 g 25 °C: 41 800/334 = 125.1 g melt.
+## B74 Ohmsches Gesetz und Schaltzeichen (rm-physik-physik-38-1; story done D30 10:27, exam open)
+- Ohm's law: U = R*I; R = U/I; I = U/R (voltage divided by resistance, not the other way). 1 Ω = 1 V/1 A (Volt per Ampere). Georg Simon Ohm, book 1827 "Die galvanische Kette, mathematisch bearbeitet". Convert prefixes first: 1 kΩ = 1000 Ω, 1 mA = 0.001 A.
+  6 V/30 Ω = 0.2 A; 4.5 V/1.5 kΩ = 3 mA; 9 V/0.3 A = 30 Ω; 12 V/40 mA = 300 Ω; 470 Ω*20 mA = 9.4 V; 2.2 kΩ*5 mA = 11 V; 150 Ω, at most 60 mA: at most 9 V.
+- Core: R stays constant (ohmscher Widerstand), I ~ U: double U, double I. Predict: first R, then the new I (6 V 0.15 A: 40 Ω; 20 V: 0.5 A), or by ratio (8 V 0.4 A: 2 V 0.1 A).
+- Two resistors one after the other act like their sum: U = (R1 + R2)*I; R2 = U/I - R1 (24 V, 0.3 A, R1 = 50: 80 - 50 = 30 Ω). Replace R2 by a wire: only R1 brakes, more current (12/20 = 0.6 A).
+- R = U/I may be calculated for every part; "ohmsch" only if U/I is the same (konstant) at every voltage. Test with two measurements: 3 V 0.1 A = 30 Ω, 6 V 0.15 A = 40 Ω: not ohmsch. That I rises with U is not enough.
+- Glühlampe: nichtlinear; the wire gets hot, hot metal brakes the current more, R rises with U, so I grows less than U (2 V 0.2 A: 10 Ω; 12 V 0.6 A: 20 Ω). Diode: nichtlinear, lets current through almost only in one direction. The law is an Idealisierung, well fulfilled by metals at constant temperature.
+- Diagram U to the right, I upwards: ohmsch = straight line through zero. Read any clear point: R = U/I (8 V, 0.02 A: 400 Ω). Bigger R = flatter line; double R half as steep; three times as steep = a third of R.
+- Schaltzeichen: Widerstand = Rechteck; Rechteck with slanted arrow = veränderbarer Widerstand (sets the current, e.g. through a motor); Glühlampe = Kreis mit Kreuz; Batterie (galvanisches Element) = two parallel strokes, one long and thin, one short and thick; two equally long strokes = Kondensator; Diode = Dreieck mit Querstrich; circle M = Motor, A = Amperemeter, V = Voltmeter; Verzweigung = thick dot.
+- Strompfeil: the way positive charges would move, outside the battery from Plus to Minus; electrons run the other way. Battery turned round: turn the arrow.
+- Amperemeter: in Reihe (open the circuit), very small Innenwiderstand, the whole current goes through. Directly on both poles: huge current, Kurzschluss, meter broken. Voltmeter: parallel to the part, very big Innenwiderstand, hardly any current through it. Voltmeter in Reihe by mistake: almost no current, lamp stays dark.
+### From recall (D30 09:09-10:11)
+- Fermi: 45 weeks*5*8 h = 1800 h, 1.5 h per service: 1200. Write down and justify every Annahme. Number of hairdressers: the price of a cut does not help.
+- T = 1/8 of the geostationary one: r = (1/8)^(2/3) = 1/4 of the radius. ε_r = force in air/force in the liquid (2.4/0.6 = 4).
+- U = m a d/q: 3e-6 kg, 2 m/s2, 4 cm, 6 nC: 40 V. 230 V = 230 J per coulomb. Same charge, 6 times the voltage: 6 times the energy. 8 µC in 2500 N/C: 20 mN.
+- 0.5 kg water 15 to 95 °C: 167.2 kJ. 2 kg metal, 54 kJ, 30 K: c = 0.9 kJ/(kg K), Aluminium. Only Wärme flows (syrup to ice), never "Kälte".
+### For B74 (curve exercise 2/3, exam 19/19, trainer 3/3 on D30, block complete)
+- 2 V 0.05 A: at 6 V 0.15 A. 2 V 0.10 A (20 Ω) and 4 V 0.16 A (25 Ω): not ohmsch, R rises. 47.5 V/0.5 A = 95 Ω. 2 kΩ at 10 V: 5 mA. 350 Ω*20 mA = 7 V. R = U/I defines R in general; ohmsch means R constant.
+- Recall: ΔT from -12 to -4 °C: -4 - (-12) = 8 K. 24 V*1.5 C = 36 J. q = F/E = 0.012 N/4000 N/C = 3 µC.
+## B75 Reihen- und Parallelschaltung berechnen (rm-physik-physik-38-2; story done D30 12:32, exam open)
+- Reihe (hintereinander, one way, no Knoten): I is the same everywhere; U0 = U1 + U2; Rres = R1 + R2 + ...; I = U/Rres. Rres always bigger than the biggest single one. One more in the row: Rres rises, I sinks. 20 + 30 Ω at 10 V: 0.2 A; 15, 45, 60 Ω at 24 V: 120 Ω, 0.2 A.
+- Backwards: Rres = U/I, take off the known one: 10 V, 0.1 A = 100 Ω, R1 = 40: R2 = 60. 12 V, 0.25 A = 48 Ω, minus 18 = 30 Ω.
+- Teilspannung: first I, then U1 = R1*I. The bigger resistance has the bigger voltage. 20 and 30 Ω, 0.2 A: 4 V and 6 V. 10 and 40 Ω at 25 V: 0.5 A, 20 V at the 40 Ω. Missing one by subtraction: 24 - 6 - 10.5 = 7.5 V.
+- Maschenregel: once round the circle (Masche) the sum of all voltages is zero = the part voltages add up to the voltage of the source.
+- Leistung: P = U*I (watt, heat per second); with U = R*I: P = I^2*R. Double current in the same resistor: 4 times P. In Reihe the bigger resistor takes more power (same I, P ~ R). 5 and 10 Ω at 30 V: 2 A, 20 W and 40 W, check U*I = 60 W. 7 Ω, 2 A: 28 W. 6 and 14 Ω at 40 V: 2 A, 56 W at the 14 Ω. 5 Ω takes 10 W: 20 Ω in the same row takes 40 W.
+- Parallel (nebeneinander): the same U at every Zweig (U0 = U1 = U2); I = I1 + I2; 1/Rres = 1/R1 + 1/R2 + ... Rres smaller than the smallest single one. Every further Zweig = another way: Rres sinks, Gesamtstrom rises. Unscrew one of two parallel lamps: the other shines on just the same; in Reihe it would go out.
+- Two parallel: Rres = R1*R2/(R1 + R2). 4||4 = 2; 6||3 = 2; 20||30 = 12 Ω; x||3x = 3/4 x. n equal ones: R/n (three of 30: 10 Ω; four of 100: 25 Ω).
+- Derivation: Knoten I = I1 + I2, put in U/R each: U/R = U/R1 + U/R2, divide by U: 1/R = 1/R1 + 1/R2. Common denominator: (R1 + R2)/(R1*R2), turn both sides over. With fractions: ALWAYS turn over at the end (1/12 + 1/6 = 3/12 = 1/4: 4 Ω; 1/15 + 1/10 = 1/6: 6 Ω; 1/24 + 1/8 = 1/6: 6 Ω).
+- Knoten = place where wires branch, thick dot. Knotenregel: sum of all currents at a Knoten is zero, in positive, out negative: 7 - 3 - I2 = 0: 4 A; 9 - 2.5 - 4 = 2.5 A. Gesamtstrom: 6 and 3 Ω at 12 V: 2 + 4 = 6 A (check 12/2); 8 and 12 Ω at 24 V: 3 + 2 = 5 A.
+- Mixed: from the inside to the outside: group first, then add the series one, then total I; voltage of the series one R*I; the rest is at the group; each Zweig = that rest/R. 2 Ω + (3||6) at 12 V: 4 Ω, 3 A, 6 V left, 2 A and 1 A. 5 + (20||20) at 30 V: 15 Ω, 2 A. 3 + (4||12) at 18 V: 6 Ω, 3 A, 9 V left, 0.75 A through 12 Ω.
+- Unknown parallel Zweig: U from the known one, U = R1*I1, valid for the other: 10 Ω 0.6 A = 6 V, 0.2 A: 30 Ω. 15 Ω 0.8 A = 12 V, 0.3 A: 40 Ω. 40 Ω 0.5 A = 20 V, 100 Ω: 0.2 A.
+- Amperemeter (Kreis mit A) for the Gesamtstrom: in Reihe in the Zuleitung, before the Knoten; for one lamp: in Reihe in its Zweig. Zuleitung 1.4 A, lamp one 0.5 A: lamp two 0.9 A. Voltmeter parallel to the part you want.
+### From recall (D30 11:09-12:18)
+- Q = W/U = 45 J/9 V = 5 C. Plates 4 cm, 1200 V, 3 nC: E = 30 000 V/m, F = 0.09 mN. q = -2 µC, 0.008 N to the left: E = 4000 N/C to the RIGHT (opposite for q < 0).
+- Field exists also between the drawn lines (lines are a model). Fields as Häuschen: add right/left and up/down separately, left and down negative.
+- Horizontal wire, current to the south: field directly above points west (current north: east).
+- Beam 18° to the mirror surface: Reflexionswinkel 72°; Reflexionswinkel 55°: 35° to the surface. The normal is called Einfallslot (Lot is accepted).
+### For B75 (curve exercise 3/3, exam 19/19, trainer 3/3 on D30, block complete)
+- Unknown series resistor: R = U/I for the whole row, minus R1: 8 V, 0.2 A: 40 Ω, minus 30 = 10 Ω; 6 V, 0.1 A: 60 - 20 = 40 Ω; 5 V, 0.1 A: 50 - 30 = 20 Ω; 9 V, 0.3 A: 30 - 10 = 20 Ω. In the U-I picture the line of the whole row is flatter than that of R1 alone.
+- Teilspannung = I times its own R: 50 and 10 Ω at 6 V: 0.1 A, U1 = 5 V; 40 and 80 Ω at 18 V: 0.15 A, 6 V. 35 + 40 Ω at 21 V: 0.28 A; 15 + 45 Ω at 12 V: 0.2 A.
+- Parallel: 20 and 10 Ω at 24 V: 1.2 + 2.4 = 3.6 A; three of 60 Ω at 12 V: 0.6 A; 24 Ω with 0.5 A = 12 V, 1.5 A in the other: 8 Ω.
+- Mixed: 4 + (6||12) at 24 V: 8 Ω, 3 A, 12 V left at the group, 1 A through 12 Ω. 6 + (12||6) at 30 V: 10 Ω, 3 A.
+### From recall and "find the mistake" (D30 12:34-13:16)
+- Hydraulische Presse: F2 = F1*A2/A1 (same pressure everywhere, bigger area = bigger force): 140 N, 5 -> 20 cm2: 560 N; 40 N: 160 N; 140 N, 4 -> 80 cm2: 2800 N. Mistake shown: A1 and A2 swapped (result smaller than F1).
+- Proton through 2000 V: 2000 eV (one Elementarladung). Straight wire 8 A, 4 cm: B = 2*10^-7*I/r = 4*10^-5 T = 40 µT. Ray runs back on its own way: Einfallswinkel 0°. 27 km/h = 7.5 m/s.
