@@ -182,3 +182,16 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D39 12:35-13:20, returns 16-1, 24-1, 24-2, 46-1 and 4 recall rounds (20/20): nothing untaught. D40 (05.02.27) 09:00-09:26, B84 exam (28-3), 19/19: nothing untaught.
 - D40 (05.02.27) 09:27-10:17, returns 15-1, 38-1, 26-1, 39-1 and 4 recall rounds (20/20): nothing untaught. "Curie (Ci)" (gap of D39) was asked again as a definition at 09:28; I knew it only from the solution shown on D39.
 - D40 (05.02.27) 10:18-12:30, returns 46-2, 38-2, B84 trainer (28-3), B85 story (28-1, 32/32) and 10 recall rounds (50/50): nothing untaught. B85 scene 5 names the second Hauptsatz as "den du später kennenlernst" (announced, not asked; no harm).
+- D40 (05.02.27) 12:32-13:09, returns 32-1, 13-2, B85 "Find the mistake" (28-1) and 3 recall rounds (15/15): nothing untaught.
+- D41 (06.02.27) 09:01, B85 exam (28-1), 18/18: nothing needed was untaught. Three questions (5, 16, 18) name "Entropie" in wrong options; I have no knowledge note that explains it. Those options could be left out without the word, no harm (whether it is taught later: open).
+- D41 (06.02.27) 09:24-10:16, returns 25-1 (trainer), 32-2, 26-2 and 6 recall rounds (30/30): nothing untaught.
+- D41 (06.02.27) 12:00, B86 scene 9 (28-2): "Entropie" (open since the B85 exam, wrong options in Q5, 16, 18) is taught here, so (b), one block later. No harm.
+- D41 10:18-12:36, B85 trainer, B86 story (40/40) and 13 recall rounds (65/65): no question needed anything untaught.
+- D41 12:37-13:06 and D42 (07.02.27) 09:00-09:21: 5 recall rounds, returns 27-2, 28-3 (Explain), 29-1 (Match) and B86 "Guess first" (28-2): nothing untaught.
+- D42 (07.02.27) 09:22-10:13: returns 42-1 and 14-1 (derivations 3/3 each), B86 exam (28-2) 19/19, 2 recall rounds (10/10): nothing untaught. Exam Q18 has "Exergie / Anergie" as a wrong option; no knowledge note explains it (taught later or never: open), no harm.
+- D42 (07.02.27) 10:14-12:25: B86 trainer (28-2) 3/3, B87 story (18-1) 40/40 and 12 recall rounds (60/60): nothing untaught needed. P = dW/dt in B87 scene 4 uses the derivative, taught in B8/B10 before, fine.
+- D42 (07.02.27) 12:26-13:07 and D43 (08.02.27) 09:00-09:13: 7 recall rounds (35/35), return 30-1 (Guess first), B87 "Find the mistake" (18-1): nothing untaught needed.
+- D43 (08.02.27) 09:14-10:06: 5 recall rounds (25/25), returns 28-1 (Explain), 42-2 (rearranging), 19-1 (Find the mistake), 19-2 (Your next line): nothing untaught needed.
+- D43 (08.02.27) 10:06-11:05: 6 recall rounds (30/30), returns 31-1 (rearranging), 01-1 (true/false), 28-2 (Explain), 20-1 (derivation in order): nothing untaught needed.
+- D43 (08.02.27) 11:05-11:59: 6 recall rounds (30/30), returns 01-2 and 04-1 (Find the mistake), 04-2 (Guess first): nothing untaught needed (E = U/d in 04-1 only needs what was taught before).
+- D43 (08.02.27) 11:59-12:57: 5 recall rounds (25/25), return 29-2 (matching), B87 exam (19/19): nothing untaught needed.

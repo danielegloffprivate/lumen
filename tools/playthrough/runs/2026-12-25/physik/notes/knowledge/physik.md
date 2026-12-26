@@ -1829,3 +1829,124 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - TV-Satellit v = 2 pi r/T = 3.07 km/s (farther out slower). T an eighth: r a quarter (r ~ T^(2/3)). U = m*a*d/q: 3*10^-6 kg, 2 m/s2, 4 cm, 6 nC: 40 V. I = W/(U*t): 13800 J, 230 V, 20 s: 3 A. Powerbank 10 Ah * 3.7 V = 37 Wh. Proton through 2000 V: 2000 eV.
 - Heating curve: the piece at 100 °C is longer (2257 against 334 kJ/kg, nearly 7 times). 1 kg Eis with only 200 kJ: Eis and Wasser at 0 °C. Delta T = (Q - m*L)/(c*m). Ice in water: m_W*c*(T_W - T_m) = m_E*L_s + m_E*c*T_m; L_s forgotten: T_m comes out too high. 1 kg ice needs 334/(4.18*30) = 2.66 kg water of 30 °C.
 - Small signs for multiples: da (Deka), h, k. 1 m2 = 10^6 mm2. 5*3^x = 35: x = ln7/ln3. log of a negative number has no value; ln 1 = 0. Component = end minus start; (4,-4,7): Betrag 9. [m] = Einheit, {m} = Zahlenwert. Sekante = line through two points of a graph = mittlere Änderungsrate.
+### From the returns and recall (D40 12:32-13:09: 32-1, 13-2, B85 "Find the mistake" 3/3)
+- First Hauptsatz, find the mistake: gas takes 60 J Wärme and does 40 J Arbeit: Delta U = 60 - 40 = 20 J (work the gas gives off counts negative, that energy leaves the gas); wrong: 60 + 40. 80/10: 70 J; 120/10: 110 J.
+- Mixing water: T = (m1*T1 + m2*T2)/(m1+m2): 60 kg 65 °C + 40 kg 14 °C: 44.6; + 50 kg: 41.8; 20 kg 80 °C + 50 kg 18 °C: 35.7 °C. Nearer to the bigger amount.
+- Inertialsystem, "the block says" (13-2): ruhendes Bezugssystem; here the circular motion is described with the Radialkraft. Bahngeschwindigkeit v = 2 pi r/T.
+- Angle measured to the vertical: Gegenkathete is |v_x|, Ankathete |v_y| (to the horizontal: tan beta = |v_y|/|v_x|). |a+b| = |a|+|b| only if both arrows point in the same direction.
+- 200 times with doubling every 40 min: n = ln200/ln2 = 7.64, 306 min. Iod-131 (8 d) down to 10 %: ln0.1/ln0.5 = 3.32 half-lives, 26.6 days. Sekante of t^2 from 2 to 2.1 s: 0.41/0.1 = 4.1 m/s.
+### For B85 (exam 18/18 on D41; trainer 3 in a row still open)
+- 150 J work done on the gas, 300 J heat given off: Delta U = -150 J. Heat 600, Delta U +450: the gas does 150 J work. W = 400, 150 heat off: +250 J. Heat 700, Delta U +100: W = -600 J. Q = 0 and gas does 120 J: U falls by 120 J. Q_zu 2000, |Q_ab| 1500: η 25 %.
+- After a full Kreisprozess only Wärme and Arbeit are left over (Delta U = 0).
+### From the returns and recall (D41 09:24-10:16: 25-1, 32-2, 26-2)
+- Volumenarbeit W = p*Delta V, Delta V = V2 - V1: 200 kPa, 1 to 4 L, then pressure falls evenly to 0 until 6 L: rectangle 600 + triangle 200 = 800 J. 250 kPa, 6 L: 1500 J. 900 J at 300 kPa: 3 L. 2 bar, 3 to 7 L: 800 J. Piston 40 cm2, 15 cm, 2 bar: 600 cm3, 120 J. Compressed 5 to 2 L: Delta V = -3 L, work is done ON the gas. Pressure times area gives only a force (N); for J one metre more (way of the piston).
+- Work: only if the thing moves in the direction of the force; holding or pushing a wall is none. Angle over 90°: cos negative, work negative.
+- 10 g water 0 °C to steam 100 °C: 4180 + 22570 = 26750 J. Ice 0 °C to water: melting PLUS heating (never minus): 3 kg to 50 °C: 1002 + 630 = 1632 kJ; 1 kg to 30 °C: 334 + 126 = 460 kJ.
+- Q = c*m*Delta T: 49 kg Luft (c 1005), 14 K: 689430 J; 3.5 kg Wasser 29 to 73 °C: 643720 J. Same heat, 3 times the mass: a third of Delta T.
+- Gas at the same pressure V2 = V1*T2/T1, first into Kelvin (+273): 8 L 27 to 177 °C: 12 L; 4 L -23 to 27 °C: 4.8 L; 6 L 7 to 147 °C: 9 L.
+- 8 mm rain on 75 m2: 600 L. (5 s)^-1 = 0.2 s^-1. Light in 8 min: 144 million km. 5 m/s east then 5 m/s west: Delta v = -10 m/s. s = a*t^2: v = 2*a*t. Integral of |v| = Strecke, of v = Verschiebung. |3a| = 3|a|. Significant: 0.00708 has 3, 0.03050 has 4.
+### For B85 (trainer 3/3 on D41, block complete)
+- Fixed volume: W = 0, Delta U = Q (850 J). 1600 J in, 800 J out: W 800 J, η 0.5. Q 650, Delta U +300: W = 300 - 650 = -350 J.
+## B86 Zweiter Hauptsatz: Wärme fliesst nur bergab (rm-physik-physik-28-2; story done D41, 40/40, last questions 5/5; exam open)
+- Clausius: von selbst Wärme flows only from the warmer to the colder Körper. A plan "cold to warm by itself, without work" violates the second Hauptsatz, not the first (the energy would be right). The fridge is no contradiction: heat does not flow von selbst there, it needs Arbeit (Strom) all the time.
+- Kelvin-Planck: a periodically working machine must always give a part of the heat to something Kälteres (Abwärme). Turning ALL heat into work = Perpetuum mobile zweiter Art: balance right (first Hauptsatz fulfilled), forbidden only by the second, even with no friction at all (friction is not the only cause of Abwärme).
+- Carnot-Wirkungsgrad: η_C = 1 - T_k/T_h, always Kelvin. 600/300 K: 0.5; 800/300: 0.625; 750/300: 0.6. 227/27 °C = 500.15/300.15 K: about 0.40 (with °C nonsense 88 %); 127/7 °C = 400/280 K: 0.3 (with °C false 0.94).
+- Backwards: T_k/T_h = 1 - η_C, so T_h = T_k/(1 - η_C): 300 K, η 0.7: 300/0.3 = 1000 K.
+- Better: T_h higher or T_k lower (smaller fraction). From 500/300 K: cold side 100 K colder gives 0.6, hot side 100 K hotter only 0.5: colder brings more.
+- Reversibel = process that could be reversed without traces; only reversible processes reach η_C. Real machines are irreversibel: η < η_C, none is above. Offer 500/400 K with 25 %: impossible, max 20 %.
+- Wasserkraftwerke are not limited by it: motion directly into electricity, no way over heat, clearly higher Wirkungsgrad.
+- Max. work: W_max = η_C*Q_zu; Abwärme at least Q_zu - W_max. 0.4 and 2000 J: 800 J. 0.3 and 1000 J: 300 J, 700 J Abwärme. 0.5 and 3000: 1500 J. 0.35 and 4000 J: 1400 J, Abwärme 2600 J.
+- Temperature from the work (ideal machine): W = (1 - T_k/T_h)*Q, divide by Q, bring the fraction over, times T_h: T_k = T_h*(1 - W/Q). 600 J out of 1500 J, 500 K: 500*0.6 = 300 K. 500 J out of 2000 J, 400 K: 300 K. Typical mistake: taking W/Q (part of the work) instead of the rest 1 - W/Q.
+- Gas box: chance that all N particles are on the left = (1/2)^N. 2: 1/4 (one of four equal cases); 5: 1/32 = 0.031; 10: 1/1024 = 0.000977; 1/256: 8 particles. One more particle halves the chance. 1 m3 air has about 3*10^25 particles: practically zero; not forbidden, but so unlikely that nobody ever sees it.
+- Entropie S, unit J/K: heat flowing reversibly into a body at constant temperature: Delta S = Q/T. 800 J, 200 K: 4 J/K; 1200 J, 300 K: 4 J/K. In the summary written dS = delta Q/T.
+- Heat from hot to cold: hot loses Q/T_h, cold gains Q/T_k (more, because T is smaller), total rises: irreversible. 600 J from 400 to 300 K: -1.5 + 2 = +0.5 J/K. 1000 J from 500 to 250 K: -2 + 4 = +2 J/K. Flowing back would lower the total, so it does not happen von selbst.
+- Geschlossen (no Stoff in or out) and adiabat (no Wärme in or out): entropy never falls, dS >= 0; equal only for reversible processes, rises for irreversible ones. If it is smaller after an hour, heat did go out (the box was not adiabat).
+- All that runs von selbst is irreversible (heat hot to cold, mixing of gases, milk and coffee). Reibung, Drosseln einer Strömung and Stösse produce entropy: Dissipation (energy is scattered). It gives time a direction: forwards is where entropy grows; a film with entmischen runs backwards (entropy would fall, energy is not the sign).
+- Fluktuationen: with very few particles (4) all are left now and then and entropy falls for a short time. Microscopically the law holds only in a limited way, im Grossen always (too many particles, too unlikely).
+### From recall (D41 10:18-12:25)
+- Pressure falls evenly 500 to 100 kPa, 3 L: 300 + 600 = 900 J. Cycle 400 kPa out, 150 kPa back, 3 L: 1200 - 450 = 750 J.
+- s = t^2 - 6t + 10: v = 2t - 6, zero at 3 s (turning point). 8 kg measured to the gram: 8.000 kg (8000 g is unclear). 45 km to 100 m: 45.0 km. 18.75 - 6.2 = 12.6. Exact numbers (5 pieces, factor 1/2) do not limit the Stellen.
+- s-t line through (2 s, 11 m), (5 s, 20 m): v 3 m/s, start 5 m. Evenly backwards: v below the axis horizontal, a on the axis. v 12 to 4 in 4 s: mean 8, 32 m.
+- Wheel 70 cm, 5.5 m/s: circumference 2.20 m, 2.5 turns per s. 3 A = 18.7*10^18 Elementarladungen per s. 20 mA, 36 C: 1800 s = 30 min. Honey 6 L 8.4 kg: 2.5 L 3.5 kg. Homogen = same density everywhere, only then m = rho*V.
+### For B86 (exercise "Guess first" 28-2 3/3 on D42; exam and trainer still open)
+- Dampfturbine, Carnot maximum, °C to K first (+273.15): 540/30 °C: 1 - 303.15/813.15 = 62.7 %; 800/20 °C: 72.7 %; 600/40 °C: 64.1 %. "Even a perfect machine can never turn heat completely into work."
+### From the returns and recall (D41 12:37-13:06, D42 09:06-09:21)
+- Melting + warming: ADD both. Ice 0 °C to water: 2 kg, 20 °C: 668 + 168 = 836 kJ; 6 kg, 40 °C: 2004 + 1008 = 3012 kJ; 5 kg, 20 °C: 1670 + 420 = 2090 kJ (L_s 334 kJ/kg, c 4.2 kJ/(kg K)).
+- "The block says" (B84): Q_zu = Wärme the machine takes per Umlauf from the heisses Reservoir. Q_ab = Wärme it gives per Umlauf to the kaltes Reservoir, here as positive Betrag; with the sign of the first Hauptsatz often written |Q_ab|.
+- B72 terms: Wärmeübertragung = transport of heat from warmer to colder body; Konvektion = transport by the motion of a Fluid; Dichte: warmed Fluide expand, density falls, they rise; Vakuum = space without particles, only Wärmestrahlung possible; Temperatur = measure of how fast the particles move.
+- Wave: 14 cm from trough to crest: amplitude 7 cm. 250 Hz, 343 m/s: 1.37 m. 0.50 m in air (686 Hz) is 2.16 m in water (1484 m/s), f stays. v constant: lambda ~ 1/f.
+- Proportional: y/x always the same (7/2 = 10.5/3 = 17.5/5 = 3.5). Lengths times 2.5: area times 6.25. Parabola open upwards, left of the Scheitel: slope negative.
+- Friction heat 360 J over 6 m, F_N 200 N: F_R 60 N, mu 0.3. Speeds 3, 5, 7, 9: gleichmässig beschleunigt; 5, 5, 5, 5: gleichförmig, a = 0, forces cancel.
+- (Correction: the "B72 terms" just above are B41 terms, Drei Wege der Wärme, 29-1.)
+### For B86 (exam 19/19 on D42; trainer 3 in a row still open)
+- 500/25 °C: 1 - 298.15/773.15 = 0.614. 400/300 K, 4500 J: at most 1125 J. 500/300 K: 40 %. 327/27 °C: 50 %. 550/375 K: 0.318. 600/300 K with 60 % claimed: impossible (max 50 %).
+- Least Abwärme = Q_zu*T_k/T_h (= Q_zu - W_max): 700/200 K, 1500 J: 428.6 J. η_C 0.4, 2000 J: 1200 J. 900 J at 300 K: Delta S = 3 J/K.
+### From the returns and recall (D42 09:22-10:13: derivations 42-1, 14-1)
+- Force on a Leiter, order: F = Q*v*B; t = l/v; I = Q/t = Q*v/l; Q*v = I*l; F = I*l*B (only if perpendicular to the field). Wrong lines: I = Q*t, t = v/l, Q*v = I/l.
+- Unelastischer Stoss, lost motion energy, order: momentum before = (m1+m2)*u; u; E1 = sum of 1/2 m v^2 before; E2 = 1/2 (m1+m2) u^2; E1 - E2 goes into Wärme and Verformung. 4 kg 7 m/s on 3 kg at rest: u 4, 98 - 56 = 42 J. 8 kg 6 m/s on 2 kg 1 m/s: u 5, 145 - 125 = 20 J. 2 kg 12 m/s on 6 kg at rest: u 3, 144 - 36 = 108 J. Mean of the speeds is right only for equal masses; energy is not conserved, only momentum.
+- 20 kHz in air: 343/20000 = 17 mm. Earthquake 210 km, P 6 km/s, S 3.5 km/s: 35 s and 60 s, 25 s apart. Umlaufdauer T (= Umlaufzeit) = 1/f. Constant resulting force: constant acceleration, not zero. 3.5 % interest: factor 1.035 (1.35 would be 35 %).
+### For B86 (trainer 3/3 on D42, block complete)
+- 600/325 K: η_C 0.458. 400/200 K, 4000 J: at most 2000 J. 1400 J from 500 K to 200 K: -2.8 + 7 = +4.2 J/K.
+- Recall: a = v/t to t: first t up (a*t = v), then t = v/a. 250 Fr. at 4 % for 10 years: 250*1.04^10 = 370.06. 18 turns in 45 s: T = 2.5 s, f = 0.4 Hz.
+## B87 Leistung: Wie schnell wird Arbeit verrichtet? (rm-physik-physik-18-1; story done D42, 35/35, last questions 5/5; exam open)
+- Arbeit says how much is done, Leistung how fast. Leistung = Arbeit pro Zeit: P = W/t; general P = ΔE/Δt (converted energy per time). Same work in shorter time = bigger Leistung. In a W-t diagram the Steigung is the Leistung.
+- Only the fraction counts: twice the work in twice the time = same P. Three times the work in six times the time: 3/6 = half the P. More work is not automatically more Leistung.
+- Unit Watt (James Watt): 1 W = 1 J/s = 1 N m/s. 1 kW = 1000 W, 1 MW = 10^6 W. 1200 J in 4 s: 300 W; 2400 J, 6 s: 400 W; 5400 J, 12 s: 450 W.
+- Rearranged: t = W/P (1500 J at 300 W: 5 s), W = P*t (1.2 kW, 25 s: 30 000 J; first kW to W).
+- Lifting: P = m*g*h/t. Stairs: h = number of steps times step height in m (30 * 0.18 = 5.4 m; 60 kg, 20 s: 159 W). 55 kg, 20 steps of 17 cm, 6 s: 3.4 m, 306 W. 10 kg by 1 m in 2 s: 98.1 J, 49.05 W. 400 kg by 15 m at 3924 W: 58 860 J, 15 s.
+- W/t gives only the mittlere Leistung: WHOLE work by WHOLE time, breaks count too (2000 J in 3 s, 2 s still, 6000 J in 5 s: 8000/10 = 800 W; 3000 J in 2 s + 1000 J in 2 s: 1000 W). Momentanleistung = Leistung in one moment = derivative of the work by time, P = dW/dt; may be above or below the mean; equal only if the work runs evenly.
+- Constant force and constant speed: P = F*v (from W = F*s and v = s/t), v in m/s. Same force, three times the speed: three times P. 1500 N, 20 m/s: 30 kW; 30 N, 7 m/s: 210 W. v = P/F (20 kW, 1000 N: 20 m/s); F = P/v (45 kW, 18 km/h = 5 m/s: 9000 N); s = P*t/F (600 W, 10 s, 300 N: 20 m).
+- PS = old unit: 1 PS = about 735.5 W, less than a kW; 1 kW = about 1.36 PS. PS to W: times 735.5 (80 PS: 58 840 W = 59 kW; 60 PS: 44.1 kW). kW to PS: times 1.36 (100 kW: 136 PS; 90 kW: 122 PS, more than 110 PS). Compare only in the same unit.
+- kWh = ENERGY, kW = Leistung. 1 kWh in 1 h: 1 kW; in 30 min: 2 kW; 0.5 kWh in 15 min (0.25 h): 2 kW.
+- E = P*t: kW times hours gives kWh, minutes first : 60. 2 kW, 4 h: 8 kWh; 1 kW, 12 min: 0.2 kWh; 3 kW, 20 min: 1 kWh; 150 W, 4 h a day, 30 days: 0.15*120 = 18 kWh. 1 kWh = 1000 W*3600 s = 3.6*10^6 J; 0.5 kWh = 1 800 000 J.
+- P-t diagram: area under the line = energy. 400 W for 3 s + 100 W for 5 s: 1200 + 500 = 1700 J. 250 W for 4 s + 500 W for 6 s: 4000 J.
+- "Per time" for current: I = Q/t in ampere (Q in C, t in s; minutes times 60). 900 C in 3 min: 5 A; 240 C in 2 min: 2 A; 600 C in 5 min: 2 A.
+### From recall (D42 10:26-12:14)
+- 126 km/h, 2 s: 70 m. 12 km at 6 km/h and back at 4 km/h: 24 km/5 h = 4.8 km/h, not 5. 20 m/s = 72 km/h. s = 1/2 a t^2: t = root(2s/a); 16 m, 2 m/s2: 4 s. s = 3t^2+2t+5: v = 6t+2. v0 2 m/s, a 4, 3 s: 6 + 18 = 24 m. Highest point of a throw: v = 0, a stays -10 m/s2.
+- Every 20 min double, 2 h: 2^6 (500: 32 000). 64 times, every 3 days: 18 days. Doubling time or half-life = ln2/lambda: 0.035 per year: 19.8 years; 0.25 per h: 2.77 h. Rule of thumb T2 = 0.7/p: 14 years: 5 %. 50 at 3 h, 400 at 12 h: 3 doublings in 9 h: 3 h.
+- 1200 U/min: 20 Hz, omega 125.7 1/s. 12 m/s, r 24 m: omega 0.5, T 12.6 s. Clockwise, on the right of the centre: v down, a left. F_r = m v^2/r (1000 kg, 15 m/s, 45 m: 5000 N) = 4 pi^2 m r/T^2: T doubled: a quarter; T halved: a four times. omega: f = 1 Hz gives 6.28, T = 2 s or 30 U/min 3.14.
+- g = F_G/m (60 N, 2.5 kg: 24). Horizontal part 100 N, 40 deg: F = 100/cos 40 = 130.5 N. Spring 250 N/m, 6 cm: 15 N. Lamp 3 kg on two cables: 14.72 N each. Ski on a slope: F_N at right angles away from the slope.
+- Horse and cart: actio and reactio act on different bodies. Table AND Normalkraft in the Freikörperbild: effect of the table counted twice.
+### For B87 (exercise "Find the mistake" 18-1 3/3 on D43; exam and trainer still open)
+- I = Q/t: minutes to seconds is TIMES 60 (a minute has 60 s, the number gets bigger), never : 60. 24 000 C in 20 min (1200 s): 20 A; 3600 C in 2 min: 30 A; 3000 C in 10 min: 5 A.
+### From the returns and recall (D42 12:26-13:07, D43 09:06-09:13: 30-1)
+- Limit case shows the right function: sin 0° = 0 (Hangabtriebskraft), cos 0° = 1 (Normalkraft). F_N = 40 N, F_G = 80 N: cos a = 0.5, a = 60°. 8 kg, 25°: F_N 71.13 N. Max. Reibung on a ramp = mu m g cos a (3 kg, 15°, mu 0.5: 14.2 N).
+- Sign in the middle of a rope, both halves angle a below the horizontal: 2 F sin a = m g; 4 kg, 25°: 46.4 N.
+- Parallel-Komponente = the part of a force parallel to a chosen direction, e.g. along the ramp. 
+- Spring: new length = empty length + F/D (15 cm, 120 N/m, 6 N: 20 cm). F over dx: slope = D, steeper = harder. 150 N/m, 8 cm: 12 N.
+- Even speed on level ground: pull = Reibung. mu = F/(m g): 19.62 N, 8 kg: 0.25. 29.43 N, mu 0.1: 30 kg together, minus sledge 5 kg: child 25 kg. mu = 24/60 = 0.4, no unit.
+- Moon g = 1.62: 5 kg: 8.1 N. Holding a barbell still: no Arbeit, Weg is zero. F = W/s (720 J, 4 m: 180 N). E_pot from the chosen Nullniveau (2 kg, 1 m above it: 19.62 J). Double mass, three times the height: six times E_pot.
+- First Celsius scale upside down (boils at 0, freezes at 100): today 30 °C was 70. In air of 20 °C single particles are faster or slower, T is only the mean.
+- Boiling point: 1 °C lower per 300 m: T = 100 - h/300. Jungfraujoch 88.5 °C, Mount Everest (8849 m) 70.5 °C; pasta takes longer. Sweat: 700 W for 1 h = 2520 kJ, : 2450 kJ/kg = 1.03 kg.
+- Latente Wärme = heat taken in or given off in a Phasenübergang without a change of temperature (today mostly Umwandlungsenthalpie).
+- Impuls with sign: 4 kg*2 m/s + 3 kg*(-5 m/s) = -7 kg m/s (to the left). Kick 600 N for 0.02 s on 0.4 kg: 12 N s, 30 m/s.
+### From the returns and recall (D43 09:14-10:06: 28-1, 42-2, 19-1, 19-2)
+- Short words of the block: Perpetuum mobile erster Art = gedachte Maschine that delivers work without energy supply, impossible after the 1. Hauptsatz. Kreisprozess = after it the Arbeitsmedium is back in the Anfangszustand; only Wärme and Arbeit are left over.
+- Parallel wires F = mu_0 l I1 I2/(2 pi r) rearranged: r = mu_0 l I1 I2/(2 pi F) (times r, then : F); l = 2 pi F r/(mu_0 I1 I2) (times 2 pi r, then : (mu_0 I1 I2)). Peel off from the outside; a whole bracket in one step.
+- Pressure: cm2 to m2 is : 10 000 (100*100), never : 100. 140 N on 80 cm2: 17 500 Pa; 40 N on 100 cm2: 4000 Pa; 40 N on 40 cm2: 10 000 Pa. Depth h = p/(ρ g).
+- Ramp on squared paper: F_H lies on the ramp, the rest stands senkrecht to it, together F_G. F_G (0,-5), ramp 2 right 1 down: F_H (2,-1), rest (-2,-4). F_G (0,-10), 3 right 1 down: F_H (3,-1), rest (-3,-9). 50 N, cos a 0.6, mu 0.3: F_N 30 N, max. Reibung 9 N.
+- Hubarbeit 30 kg, 2.5 m: 735.75 J. Even speed up a ramp: whole work - Hubarbeit = Reibungsarbeit (900 - 620 = 280 J). Force times way without friction = E_kin (12 N, 3 m: 36 J, mass not needed). Throw twice as fast: 4 times as high (h = v^2/(2g)). mgh only near the ground, because g must be constant (not for a satellite at 20 000 km). Spring 10 N, 4 cm: 250 N/m.
+- 37 °C = 310.15 K, -40 °C = 233.15 K. Say it right: "Der Kaffee ist heiss und gibt Energie als Wärme ab", not "enthält viel Wärme"; temperature itself is never transferred. Bimetall: two metals expand differently, the strip bends.
+### From the returns and recall (D43 10:06-11:05: 31-1, 01-1, 28-2, 20-1)
+- Heizen with power P: P t = c m (T2 - T1). T2 = P t/(c m) + T1; T1 = T2 - P t/(c m) (from Q = c m (T2 - T1): T1 = T2 - Q/(c m)). Steps: : (c m), then + T1, then - Q/(c m).
+- Dissipation (the block says) = Umwandlung von Arbeit in innere Energie durch Reibung, Drosselung oder Stoss; erzeugt Entropie. (I had said only "energy is scattered".) Clausius: Wärme kann nicht von selbst von einem kälteren auf einen wärmeren Körper übergehen.
+- Umwandlungswärme = Wärme a substance needs for the change of Aggregatzustand (latente Wärme accepted), comes on top of c m Delta T; at melting Schmelzwärme. Ice and water together: 0 °C.
+- Hydraulische Presse, order of the lines: p1 = p2; F1/A1 = F2/A2; F2 = F1*A2/A1; numbers; result. 150 N, 4 and 160 cm2: 6000 N; 2 and 78: 5850 N; 4 and 72: 2700 N. Force n times as big, way n times as small. Wrong: F1*A1 = F2*A2, A1/A2, F2 = F1 (the Druck is equal, not the Kraft).
+- Mechanische Energie = Fähigkeit of a body to do mechanische Arbeit because of its Lage or Bewegung (J). Gas perfectly isolated that does Arbeit: energy comes from its innere Energie (Q = 0, Delta U = W).
+- γ of liquids mostly about 1e-3 per K, metals far below, gases above. 60 l Benzin, 25 K: 1.5 l. γ = (V1 - V0)/(V0 Delta T): 4 l to 4.03 l, 15 K: 0.5e-3. Gas at equal pressure 9 l, 87 to 7 °C: 7 l. Copper pipe 6 m, 50 K, α 16.5e-6: 4.95 mm. Invar (Eisen + Nickel) about 1e-6, Al 23e-6: 1/23. Holz: across the Faser about ten times more than along it.
+- Laptop: Wärmeleitung to the Luft, then the Lüfter carries it off by Wärmeströmung (Konvektion). Dust in the slits: less Luft flows, chip hotter. E_kin 16 J, 0.5 kg: 8 m/s. Impuls 80 kg, 7 m/s: 560 kg m/s; 0.4 kg needs 15 m/s for 6 kg m/s.
+- Ampere is defined by e, Kelvin by k_B, mol by N_A. Candela = Lichtstärke, Lux = Beleuchtungsstärke. Spannung is no Basisgrösse.
+### From the returns and recall (D43 11:05-11:59: 01-2, 04-1 Find the mistake, 04-2 Guess first)
+- Units: 1 g/cm3 = 1000 kg/m3 (7.9 g/cm3 = 7900 kg/m3; 0.4 m3: m = rho V = 3160 kg). km/h to m/s: divide by 3.6 (108 km/h = 30 m/s, 60 s: 1800 m). 1 m2 = 100*100 = 10 000 cm2 (80 N on 50 cm2 = 0.005 m2: 16 000 Pa). mm to m and mA to A: divide by 1000, not by 100 (plates 8 mm, 400 V: E = U/d = 50 000 V/m; 4 mm, 500 V: 125 000 V/m; 4 V, 50 mA: 80 Ohm). 1 bar = 100 000 Pa: 350 000 Pa = 3.5 bar.
+- Electrons per second = I/e: LED 20 mA / 1.60e-19 C = 1.25e17. Light 300 000 km/s: 1 Lichtjahr about 1e13 km; Sirius 8.6 years: 8.14e13 km. Paper 0.1 mm folded 15 times: 0.1 mm*2^15 = 3.28 m; doubling 10 times is about times 1000.
+- Joint: Delta T = Delta l/(alpha l0), Delta l first in m. Concrete 40 m, 0.012 mm per m and K, joint 12 mm: 0.48 mm per K, 25 K. Steel 10 m, 6 mm: 50 K. gamma = 3 alpha: iron 11.8e-6 gives 35.4e-6 per K. Copper block 2000 cm3, 20 K: 1.98 cm3.
+- Gas at equal pressure 100 to 200 °C: factor 473/373 = 1.27, not 2. Closed rigid can heated: pressure rises (particles faster, hit the wall more often and harder). Quecksilber melts at -39 °C, boils at 357 °C: at -50 °C fest.
+- v0 = v - F t/m (12 N, 2 s, 8 kg, v = 9: 6 m/s). Impulsänderung = Fläche under the F-t line: 0 to 30 N in 2 s, then 3 s at 30 N: 30 + 90 = 120 N s. Two equal carts, opposite directions: Impulse differ in sign, sum zero.
+- Heat goes from the warm hand into the cold rock, the size of the bodies does not matter. Under a hot lamp: Strahlung (warm air rises away). Thermoskanne brakes both directions: cold tea stays cold. Table legs with 1/5 of the area: 5 times the Druck.
+### For B87 (exam 19/19 on D43; trainer 3 in a row still open)
+- 500 kg by 12 m in 20 s: 2943 W. 15 kg by 2 m in 9 s: 32.7 W. 900 W, 27 000 J: 30 s. 250 W, 5000 J: 20 s. 1500 J in 5 s: 300 W. 2 kW for 3 min: 0.1 kWh. 1.5 kW, 2 h: 3 kWh. 2100 N at 33 m/s: 69.3 kW. 50 kW, 2000 N: 25 m/s. 150 PS: about 110 kW. 20 kg by 2 m in 4 s (98.1 W) is more than 40 kg by 2 m in 10 s (78.5 W).
+### From the returns and recall (D43 12:00-12:57: 29-2 matching, recall of Druck, Schweredruck, Presse, Stoffwechsel, Wärme)
+- Druck counts only the force at right angles: p = F(senkrecht)/A; the same force pushed schräg gives less Druck. 450 N on 0.15 m2: 3000 Pa; 500 N on 0.02 m2: 25 000 Pa. Water column 0.02 m2, 3 m: 60 kg. 7 m deep: 68 670 Pa; 40 cm: 3924 Pa.
+- Press 3 and 90 cm2, small piston 45 cm down: the big one rises 45*3/90 = 1.5 cm. F1 = F2*A1/A2. The Flächenfaktor holds for loads in kg too.
+- Oil c about 2, water 4.2 kJ/(kg K): 1 kg oil needs about half the heat for the same Delta T; c says nothing about boiling point or "enthaltene Wärme". 3 times the mass, half the Delta T: 1.5 times the heat. Melting heat loosens the particles from their places, they do not get faster.
+- Kühlrippen: bigger surface, more heat given off. Doppelfenster: Luftschicht lowers Leitung. Helle, glatte Flächen reflect Wärmestrahlung.

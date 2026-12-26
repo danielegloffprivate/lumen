@@ -1967,3 +1967,182 @@
 - Schwerpunkt: average of the 3 corners, zeros count too (0,0,6 → 2). C=3S−A−B; S(1|4), A(−2|3), B(6|5): C(−1|4). B=2M−A: M(2|−3), A(−4|1): B(8|−7).
 - |k·v|=|k|·|v|: 5 → 20: k=±4. |a+b|≤|a|+|b|: Dreiecksungleichung.
 - One of 5 values 30 bigger: Mittelwert +6, Median stays (10 → 40 at the end). Numbers as names for categories (Hund=1 …): Mittelwert has no meaning, only the Modus works.
+## B51-2 Bestimmte Integrale mit dem Hauptsatz berechnen, "Der Tresor mit zwei Schlössern" (story day 37, complete, 52/52, last 5/5; exercise, exam, trainer still open)
+- Hauptsatz der Differenzial- und Integralrechnung (= Fundamentalsatz der Analysis): ∫_a^b f(x)dx = F(b) − F(a), IF f is stetig on [a;b] and F is a Stammfunktion of f. Stetig: graph has no Sprung and no Lücke on [a;b].
+- Steps: 1) Stammfunktion, 2) put in both Grenzen, 3) obere minus untere. Notation [F(x)]_a^b = F(b)−F(a). [x²+3x]_1^2=10−4=6; [x²−5x]_2^6=6−(−6)=12. Result is a number, never a formula with x; it may be negative: F(2)=3, F(7)=−4 → −7.
+- Reminder: power: exponent +1, divide by the new one; factors stay; k → kx. ∫_0^1 x²=1/3, ∫_0^3 x²=9, ∫_0^4 x³=64, ∫_2^3 6x²=54−16=38 (lower limit not 0: subtract F(2)!).
+- C may be left out: (F(b)+C)−(F(a)+C): C hebt sich auf. Any Stammfunktion gives the same value; the difference is the same for every one: F(4)−F(1)=10, G(1)=3 → G(4)=13.
+- Sums: ∫_1^3 (x³−2x)=11,25−(−0,75)=12; ∫_0^2 (6x²−4x+5)=18; ∫_0^2 (4x³−6x+2)=8.
+- Änderungsrate integrated gives the Menge: V'(t)=35−t l/min, empty at the start (V(0)=0, C=0): V(10)=350−50=300 l = ∫_0^10 (35−t)dt. V'=20−2t, minute 2 to 6: [20t−t²]=84−36=48.
+- Negative limit: watch the signs. Even power: −1 and 1 same value ((−1)⁴=1), odd not ((−1)³=−1). ∫_−1^2 (2x³+1)=10−(−1/2)=10,5; ∫_−2^1 (3x²−2x)=0−(−12)=12; ∫_−2^2 5x⁴=32−(−32)=64 (not 0).
+- Root: √x → (2/3)x^(3/2); x^(3/2)=x·√x: 9^(3/2)=27, 3^(3/2)=3√3 (stays). ∫_1^9 √x=18−2/3=52/3; ∫_4^9 3√x=2·27−2·8=38. 1/x²=x⁻² → −1/x: ∫_1^5=4/5, ∫_1^10=9/10; ∫_2^4 8/x²=−2−(−4)=2.
+- Without Stammfunktion, straight line: area = Rechteck (Breite × lower height) + Dreieck (½·Breite·height difference). ∫_1^5 (x+2)=12+8=20; heights 2 and 5, width 6: 12+9=21; ∫_2^6 (x−1)=4+8=12.
+- Orientierte Fläche: parts under the x-axis count negative. ∫_−1^4 2x=−1+16=15; ∫_−2^2 x=0; ∫_0^5 (x−3)=−4,5+2=−2,5.
+- Sinus (calculator RAD): sin(ax) → −(1/a)cos(ax). A Bogen from 0 ends where the inside is π: ax=π, x=π/a. cosπ=−1, cos0=1. 6sin(2x): end π/2, F=−3cos(2x), area 3−(−3)=6. 10sin(5x): end π/5, area 4. sin(4x): end π/4.
+- 1/x: power rule fails, F=ln|x|. ∫_2^10 4/x=4ln10−4ln2=4ln5≈6,44; ∫_3^12 1/x=ln4; ∫_3^6 5/x=5ln2≈3,47. Only the Verhältnis of the limits counts.
+- Unknown limit: calculate with t, then solve; do not forget the lower limit. ∫_0^t 2x=16 (t>0): t²=16, t=4; ∫_0^t 4x=50: 2t²=50, t=5; ∫_1^t 2x=48: t²−1=48, t=7; ∫_0^t 6x²=128: 2t³=128, t=4 (dritte Wurzel).
+- Unknown factor k stays as a number: ∫_0^4 kx=8k=24, k=3; ∫_0^1 kx=k/2=7, k=14; ∫_0^3 kx²=9k=36, k=4.
+- Integralfunktion Φ(x)=∫_a^x f(t)dt: upper limit moves, Φ measures the area up to x. Small step = thin Streifen with height f(x), so for stetiges f: Φ'(x)=f(x). Φ is itself a Stammfunktion; Ableiten and Integrieren are Umkehrungen. Φ=∫_1^x t²dt: Φ'(3)=9.
+- f above the axis: I rises; below: I falls. I(b)=∫_0^b (−2x+4)dx=−b²+4b: 3, 4, 3, 0 for b=1..4. −2x+10: rises until b=5. ∫_0^b (6−2x)=b(6−b): zero again at b=6 (area below = area above).
+- Only counting areas: F(b)=F(a)+∫_a^b f(x)dx. Under a straight line: mittlere Höhe × Breite. F(0)=1, f from 4 (x=0) to −2 (x=3): 1·3=3, F(3)=4. F(2)=6, f from 3 (x=2) to −5 (x=6): −1·4, F(6)=2. Where f cuts the axis, F has an Extrempunkt.
+### Reviews day 37 (10:01–12:13), 60/60
+- T with AT=λ·TB: x_T=(x_A+λ·x_B)/(1+λ): A 2, B 10, λ=3 → 8. λ = first piece : second piece (6:4=1,5), not by the whole.
+- Coordinates in ONB (v·bᵢ); with axes not of length 1 the Skalarprodukt is wrong. Same direction, length 10: (3;4) → normieren, times 10 → (6;8).
+- P(A∩B) can't be bigger than the smaller of both. Exactly one of two unabhängige: 0,9·0,8+0,1·0,2=0,74. At least one hit in 5, p=0,2: 1−0,8⁵=0,672. P(A∩B̄)=P(A)−P(A∩B).
+- (x²−17)²=64: x²=25 or 9: ±5, ±3. 1/x+1/(x−3)=1/2: times 2x(x−3): x²−7x+6=0: 1; 6. s̃²=360:5−8²=8.
+### B51-2 "Remember" page (day 37)
+- Second form of the Hauptsatz: d/dx ∫_a^x f(s)ds = f(x). A bestimmtes Integral is a number, not a function.
+### Repetition B76-1 "Which line follows?" (3/3), reviews (12:32, 12:46), 9 right, the 10th skipped by mistake; B51-2 exercise "find the mistake" (3/3) (day 37)
+- Kreisgleichung lesen: 1) order x and y, number to the right; 2) quadratisch ergänzen, add the same numbers on BOTH sides; 3) write as Quadrate von Klammern (in the bracket: half of the number before x and y); 4) read: sign turns round (x−x_M), right side is r², so take the root. x²+y²+12x+12y+68=0: +36+36 → (x+6)²+(y+6)²=4 → M(−6|−6), r=2. x²+y²−6x+4y−12=0 → (x−3)²+(y+2)²=25 → M(3|−2), r=5. x²+y²−6x−10y+18=0 → M(3|5), r=4.
+- Five people, all in different birth months: 12/12·11/12·10/12·9/12·8/12≈0,382. 8 Lampen, all work, 0,95 each: 0,95⁸≈0,663.
+- x⁴+3x²+5=0 has no solution: left side is at least 5. √(x+5)=1+√x: square → 2√x=4, x=4 (Probe 3=1+2). (2+√x)²=4+4√x+x, a root stays, so square again.
+- x+7/x=2: x²−2x+7=0, D<0, empty L. x+6/(x−3)=2x/(x−3): x=2 (3 is forbidden). e^x=7: natürlicher Logarithmus, x=ln7.
+- Polynomdivision: missing power with 0: x³+5x²+0x−6.
+- Integral mistakes: F(1)=−3 subtracted: ∫_1^3 (2x−4)=−3−(−3)=−3+3=0 (two minus become plus). Obere minus untere: ∫_0^1 (3x²+4)=5−0=5; ∫_1^3 (6x²+2)=60−4=56.
+### B51-2 exam passed (19/19) (day 37); trainer still open
+### Reviews day 37 (13:18–14:01), 30/30; explain B46-2 (2/2); repetition B56-1 Riesenrad "guess" (3/3)
+- Bruchgleichung: times Hauptnenner, solve, then strike forbidden values. (x²−x)/(x−4)=12/(x−4): 4 and −3, 4 forbidden → −3. 3x/(x+2)=x: x(x−1)=0 → 0; 1 (only −2 forbidden, 0 counts). Hauptnenner of 1/(x−3) and x/(x²−9): x²−9 (x−3 is already in it).
+- 3. Grades: guessed 5, rest x²−16=0 → −4; 4; 5. Guessed 2, rest (x−3)²=0 → two different solutions. Rest 6 after :(x−4): 4 is no solution, look for another candidate (whether −4 fits is still open). (x³+ax−10):(x+2) without rest: put in x=−2: −8−2a−10=0, a=−9. x³−4x²+x+6=0: 3 fits (1 gives 4, −2 gives −20).
+- Division im Feld: under x² stands −3x², needed −x² → +2x² missing, next Glied on top 2x.
+- Grenzwerte: (x²−36)/(x+6) at −6 → −12. (x²+2x−24)/(x−4) at 4 → 10. (x−4)/(x²−16) at 4 → 1/8 (after kürzen 1 stays on top). (x²−5x+6)/(x²−4) at 2 → −1/4. You may kürzen (x−3) because x is only near 3, never exactly there. 5sin x/x at 0 → 5 (Bogenmass).
+- (x²−16)/(x−4): set f(4)=8, then stetig. f=x+1, f(2)=5: hebbar, set f(2)=3. Stetig at a place: the Ableitung can exist or be missing (Knick). Sums and products of stetige functions: put in: e⁰+cos 0=2; (x²+3)cos x at 0 → 3.
+- Polstelle: only the Nenner is 0, not the Zähler: (x+1)/(x−4) at 4.
+- Hyperbel a/(x−u)+v: Asymptoten x=u, y=v. 3/(x−4)+1: x=4, y=1. Asymptoten x=−1, y=4 through (1|1): 1=a/2+4, a=−6. x⁵−eˣ → −∞ for x→+∞ (eˣ beats every power).
+- Sekante of x² from 2 to 2,5: (6,25−4)/0,5=4,5 (Tangente at 2: 4).
+- Innere Ableitung = derivative of the inner function; for ax+b it is a. The Kettenregel is the Probe for the lineare Substitution.
+- Riesenrad h=r−r·cos α: r=20, 2 of 6 min: 120°, 30 m. r=50, 1,5 of 6 min: 90°, 50 m. r=20, 3 of 10 min: 108°, 26,2 m. Height changes least at bottom and top, fastest at half height.
+### Review day 37 (14:10), 5/5
+- (x+2)(x²−3x+4)=x³−x²−2x+8. Slope at the place: from 10+h stays 10 for h→0. cos x/x at 0: Nenner 0, Pol, do not just put in (ln x/x at 1 and x·sin x at 0: just put in).
+- (3x+10)/(x+2)=a/(x+2)+v: v=3; with x=0: 5=a/2+3, a=4.
+### Trainer B51-2 (3/3) – block B51-2 complete (day 38)
+- ∫_0^4 6x² = 2·64 = 128. ∫_−2^3 (3x²−4x+3) = 18−(−22) = 40. ∫_0^t 6x = 48: 3t²=48, t=4 (t>0).
+### Reviews day 38 (09:06, 09:21, 09:27, 09:44), 20/20
+- Nur der Nullvektor has Betrag 0. Gegenereignis of "mindestens 3" (dice): "höchstens 2". Smallest cos: −1. tan(90°−α)=1/tan α (2/3 → 3/2).
+- 4x²−7 at −2: slope −16. Stetig at 2: 4x−1 | x²+q: 7=4+q, q=3. 3/(x−2) at 1,99: −300. 9x²−7=x²(9−7/x²). (−6x+1)/(4x−5) → −1,5, for +∞ and −∞.
+- Definitionsbereich always before kürzen: (x²−49)/(x−7): ℝ\{7}. (x²−4x)/(x(x−4)(2x+5)): Polstelle only −2,5. Both null: hole or Polstelle shows only after Kürzen.
+- x=7 is no function (one x, endless y). Sekante x² from 2 to 2,1: 4,1. Nahtstelle: same height = stetig; slopes 2 and 5 = Knick, nicht ableitbar. |x²−4|: Knick at −2 and 2 (where the part under the x-Achse is folded up).
+## B77-1 Punkt und Gerade gegenüber einem Kreis, "Die Leine des Hofhunds" (day 38, scenes 1–6 of 11)
+- Point: put it into the left side, compare with r²: smaller = innerhalb, equal = auf dem Kreis, greater = ausserhalb. x²+y²=25: P(3|4) on it, G(4|4) 32 outside, W(1|2) 5 inside, H(6|1) 37 outside. The sum of squares counts, not each coordinate alone: (−3|−3), r²=16: 18, outside.
+- P(6|k), k>0, on x²+y²=100: k=8. Circle around the Ursprung through (−5|2): r²=29. P(x|2) inside r²=25: x²<21, greatest whole x: 4.
+- Line and circle: put the line into the circle equation → quadratic equation; each solution = x of a common point. y=x+1, r²=25: x²+x−12=0, x=3 and −4 → (3|4), (−4|−3). y=x−1: x=4, −3. y=2x, r²=20: ±2.
+- y always from the line equation (the circle gives two values ±). Then Probe in the circle.
+- Two solutions = Sekante (two Schnittpunkte), one = Tangente (touches), none = Passante. 3x+4y=25, r=5: (x−3)²=0, Tangente in B(3|4), senkrecht to MB. y=x+4, r²=8: (x+2)²=0, Berührpunkt x=−2. x²+10x+25=0 → Tangente.
+- By distance d of M to the line: d<r Sekante, d=r Tangente, d>r Passante. y=7 with r=5: Passante. y=c touches x²+y²=49: c=7. r=5, d=4,9: Sekante (even if close).
+### B77-1 continued, scenes 7–11: story complete (day 38); exercise, exam, trainer open
+- Diskriminante of x²+px+q=0: p²−4q, x=(−p±√(p²−4q))/2. Positive: two solutions (Sekante); 0: one (Tangente); negative: no reelle Lösung (Passante). y=x+9, r²=25: x²+9x+28=0 (divided by 2), 81−112=−31, Passante. x²+4x+7: −12, none. x²−6x+10: −4. x²+8x+q exactly one solution: 64−4q=0, q=16.
+- Shifted circle M(2|3), r=5: (x−2)²+(y−3)²=25; turn the signs, right side r². Horizontal line y=c: d=|c−y_M| (x_M plays no role). y=6: d=3<5, Sekante. Horizontal Tangenten: c=y_M±r (8 and −2). M(4|1), r=2, y=4: d=3, Passante. M(−1|4), r=3: c=1; 7.
+- Schnittpunkte with the shifted circle: y=6: (x−2)²+9=25, (x−2)²=16, x−2=±4, x=6 or −2 (root with both signs!). Slanted y=x+4: put the term in the bracket too: (x−2)²+(x+4−3)²=25 → x²−x−10=0. y=x+5 in (y−2)² → (x+3)². y=5 and (x−3)²+(y−1)²=25: x=0; 6.
+- Slanted line: first ax+by+c=0, then d=|a·x_P+b·y_P+c|/√(a²+b²), measured senkrecht to the line. 3x+4y−25=0 from (0|0): 5=r, Tangente. M(2|3), 3x+4y+2=0: 20/5=4<5, Sekante; it would be a Tangente with r=d=4. P(1|2), 4x−3y+12=0: 2. M(1|−2), 5x−12y+10=0: 39/13=3. M(2|1), r=2, 4x+3y−6=0: d=1, Sekante (do not forget the division by the root).
+- Circle around M through a point: r = distance to the point: M(2|3), P(5|7): 5.
+- Length of the Tangente from P outside to the Berührpunkt B: right angle in B, PM is the longest side: t=√(PM²−r²). P(6|5), r=5: 61−25=36, t=6. P(8|4), r=4: 80−16, t=8. P(7|−6), r=6: 7. M(1|2), r=5, P(14|2): 13²−5², t=12. (Not PM−r, not plus r².)
+- Remember page: Einsetzungsverfahren: solve the line for x or y, put it into the circle, solve the quadratic equation, second coordinate from the line. d<r Sekante, d=r Tangente (senkrecht to the radius), d>r Passante.
+### Reviews day 38 (09:59, 10:05, 10:20, 10:26, 10:43), 25/25
+- (2−5x²)/(10x²+x) → −0,5 (numbers before x², not the first number). x⁴/x³ at 0: Loch (0|0). Hyperbel links oben/rechts unten: a<0. The value the Sekantensteigungen approach = Grenzwert. f of two lines: f' two waagrechte pieces, at the Knick f' jumps.
+- (x²−25)/(x+5): Loch at height −10. (x²−3x−10)/(x²−25): senkrechte Asymptote only −5. (x²−2x)/(x²−4): x=−2, y=1 (2 is a Loch). (x+3)/(x²+8x+15): Loch −3, Pol −5. (5x−2)/(x+4): x=−4, y=5. Schiefe Asymptote: Zählergrad exactly 1 greater. 5/(x−4)² at 3,9: 500.
+- f'=−2x+6: Scheitel x=3. √x at 0: Differenzenquotient 1/√x, at 0,0004: 50 → senkrechte Tangente, not ableitbar. x³ at 1: Sekanten → 3. T'(2)=3: after 2 hours rising 3 degrees per hour. Momentane Änderungsrate belongs to one Stelle.
+- Untersumme x²: [0;6], 3 strips: 2·(0+4+16)=40; [1;3], 4 strips: 0,5·13,5=6,75. ∫_2^6 (x+1)=12+8=20 (rectangle + triangle). ∫_0^4 (3x−3)=−1,5+13,5=12.
+### B77-1 exercise "Find the mistake" (3/3), exam passed (19/19) (day 38); trainer still open
+- y=x+2 in x²+y²=100: the bracket (x+2)² needs the doppelte Produkt: x²+x²+4x+4=100 (not x²+x²+4) → x=6 or −8. y=x+7, r²=169: x²+x²+14x+49=169 → x=5 or −12.
+### Reviews day 38 (11:09, 11:14, 11:43, 11:49), 20/20
+- (x³−2x+6)/x → y=x²−2. s=4t²: v(3)=8·3=24 m/s (path : time is only the average, 12). ∛x between 0 and −0,008: −0,2/−0,008=25 (positive from the left too, grows near 0).
+- Estimate of an integral: (b−a)·m ≤ ∫ ≤ (b−a)·M. ∫_3^5 x²: lower bound 2·9=18. f between 2 and 7 on [1;4]: between 6 and 21, 24 impossible. U_4 of 2x+1 on [0;4]: 1+3+5+7=16 (O=24). ∫_2^6 x dx=18−2=16.
+- U_n → 2 and O_n → 3: not integrierbar (never take the middle). Dirichlet: 1 for rationale numbers.
+- 6/x²: f'=−12/x³, f'(2)=−1,5. 3e^x+2ln x: f'(1)=3e+2≈10,15. (cos x)'=−sin x. x²+9 and x²−100: same derivative.
+- c(t)=5t·e^(−t/2): c'=5e^(−t/2)(1−t/2)=0 → greatest at t=2 (6t·e^(−t/4): t=4). c' before positive, after negative: Maximum. Quotientenregel: Minus in the Zähler, NAZ minus ZAN, do not swap.
+### Trainer B77-1 (3/3) – block B77-1 complete (day 38)
+- Waagrechte Gerade: d = difference of the y-values. M(5|4), r=5, y=1: d=3<5 → 2 points. (x+2)²+(y+4)²=25 with y=−1: (x+2)²=16 → x=2 or −6. x²+y²=26 with y=x−6: x=1 or 5.
+## B77-2 Zwei Kreise: Lage und Schnittpunkte, "Zwei Antennen über dem Tal" (day 38, story complete 8/8; exercise, exam, trainer open)
+- First the distance of the Mittelpunkte: d=√(Δx²+Δy²) (watch the signs: 7−(−1)=8). M1(1|2), M2(7|10): d=10. M1(−2|3), M2(3|−9): d=√(25+144)=13. Then compare d with TWO limits, r1+r2 and |r1−r2|:
+  - d>r1+r2: each circle outside the other, no common point (d=10, r 6 and 3).
+  - d=r1+r2: Berührung von aussen, exactly 1 point (r 4,5 and 2,5: d=7).
+  - |r1−r2|<d<r1+r2: two Schnittpunkte (r 7 and 4, d=10: 3<10<11; r 9 and 4: 5<d<13).
+  - d=|r1−r2|: Berührung von innen, 1 point (r 3 and 11: d=8; 14 belongs to aussen).
+  - d<|r1−r2|: small circle completely inside the big one, no point (r 8 and 2, d=1; M1(2|1), r=7, M2(5|5), r=1: d=5<6).
+  - Same Mittelpunkt (d=0): konzentrisch. Radii equal too: identisch. Two different circles have at most two common points.
+- "d smaller than r1+r2" alone is not enough, check the lower limit too. M1(1|1), r=5, M2(4|5), r=3: d=5, 2<5<8 → two points. M1(−1|4), r=6, M2(7|−2), r=4: d=10 → Berührung von aussen.
+- Berührpunkt (aussen) lies on the Strecke M1M2, r1 away from M1: M1(0|0), r=4, M2(9|0), r=5 → (4|0). The middle is right only for equal radii.
+- Passender Radius r2 for given d and r1: aussen r2=d−r1; innen |r1−r2|=d, keep only positive r2.
+  - d=13, r1=5: aussen 8, innen 18 (new circle encloses the old one). d=15, r1=6: 9 and 21. d=9, r1=2: innen 11 (7 is aussen).
+  - If d<r1, there are two radii for innen: d=4, r1=9 → 5 and 13.
+- Potenzgerade: subtract the two Kreisgleichungen; the Quadrate of x and y fall away, a Gerade is left. It goes through the Schnittpunkte of both circles.
+  - x²+y²=25 and (x−6)²+y²=25: 12x−36=0 → x=3. x²+y²=20 and (x−6)²+y²=8: 12x−36=20−8=12 → x=4 (the right side need not be 0).
+- Formula for M1(x1|y1), M2(x2|y2): 2(x2−x1)x + 2(y2−y1)y = r1² − x1² − y1² − r2² + x2² + y2². Radii SQUARED.
+  - M1(0|0), r=6, M2(5|0), r=4: 10x=36−16+25=45. M1(0|0), r=5, M2(3|1), r=3: 6x+2y=25−9+9+1=26.
+- Schnittpunkte of two circles: 1) subtract → Potenzgerade; 2) solve it for x or y; 3) put it into ONE circle, solve the quadratic equation; 4) second coordinate from the Potenzgerade.
+  - x=3 in x²+y²=25: y²=16 → (3|4), (3|−4). x²+y²=41 with x=4: y=±5.
+  - x²+y²=10 and (x−4)²+(y−2)²=10: 8x+4y=20, y=5−2x, x²+(5−2x)²=10 → 5x²−20x+15=0 → x²−4x+3=0 → x=1, 3 → (1|3), (3|−1).
+  - x²+y²=25 with y=7−x: 2x²−14x+24=0 → x=3, 4.
+  - Only one solution (x=5 in x²+y²=25: y²=0) → the circles touch, in (5|0).
+### Reviews day 38 (11:55, 12:10, 12:27, 12:34, 12:53, 12:59, 13:19), 35/35
+- ∫_1^2 (8x³−3): F=2x⁴−3x, 26−(−1)=27. I(b)=∫_0^b (2x−6)=b²−6b: smallest at the Nullstelle x=3: −9. 1²+…+20²=20·21·41/6=2870.
+- B=500e^(0,2t): B'(4)=100e^0,8≈223. cos x: f''(0)=−1. s=2t³: s''(3)=36 m/s² (Beschleunigung). s=3t²: 30 m/s at t=5. 5x²: Differenzenquotient 10x+5h.
+- x³−5x: slope 22 at x=3. (f+3)'=f'. (x²+1)/(x+3): Zähler x²+6x−1. x²e^x: f'(1)=3e≈8,15. 1/(x²+1): −2x/(x²+1)². (x²+1)/7: only Faktor- und Summenregel, 2x/7. 2x/(x³+3x) at 1: −4/16=−1/4.
+- Sinussatz needs a pair side + Gegenwinkel; two angles given: third by Winkelsumme. a=6, b=8, α=40° (sSW, angle opposite the smaller side): two triangles, β≈59° or 121°. Fläche ½·8·11·sin40°≈28,28; A=30, b=12, c=10: sin α=0,5, α=30°.
+- Kosinussatz: 4, 5, 6: cos γ=0,125, γ≈82,8°. 7, 8, 9: greatest angle opposite 9, cos=32/112, 73,4°. γ=90°: c²=a²+b².
+- sin α=8/17, sin β=3/5 (spitz): sin(α+β)=77/85, cos(α−β)=84/85. tan z=−3 in [0;6π): 6 solutions. cos z=0,8: z2=2π−0,6435≈5,64 (π−z1 only for sin). cos(3x−90°)=½, z=−60°: x=10°. sin(3x−1)=0,4: x=(0,412+1)/3≈0,47.
+### B77-2 exercise "Which line follows?" (3/3), exam passed (19/19) (day 39); trainer still open
+- Order: expand the second bracket → subtract the equations (Quadrate fall away) → solve for x → put into the first Kreisgleichung → root with BOTH signs. When x² goes to the other side its sign changes: y²=225−9², not +. Do not forget the mixed term (−42x) when expanding.
+  - x²+y²=225 and (x−25)²+y²=400: 50x−625=−175, x=9, y=±12. x²+y²=100 and (x−21)²+y²=289: 42x−441=−189, x=6, y=±8.
+  - Mittelpunkte on the x-axis: the Schnittpunkte (9|12), (9|−12) lie symmetrical to the Verbindung of the Mittelpunkte.
+- Exam: M1(0|0), r1=5, M2(4|0), r2=3: 8x=32, x=4, y=±3. x²+y²=25 and (x−7)²+(y−1)²=25: 14x+2y=50 → (3|4), (4|−3); d=√50<10: two Schnittpunkte. M1(5|−3), r=8, M2(11|5), r=2: d=10, 1 point.
+### Reviews day 39 (09:10, 09:16), 10/10
+- |(−5|2)|=√(25+4). (t|2t) with Betrag √45: 5t²=45, t=3. Einheitsvektor of (8|−15): first component 8/17. |(−7|24)|=25. √52=2√13.
+- b=10, β=40°, γ=70°: c=10·sin70°/sin40°≈14,62. 5, 6, 8 is stumpf (25+36−64<0). tan α=4, tan β=3: tan(α−β)=1/13. sin z=c: c at most 1. tan(3x+2)=5: x0≈−0,209 is negative, plus period π/3: 0,84.
+### Review day 39 (09:47), 5/5
+- a=5, b=16, c=19: cos γ=(25+256−361)/160=−0,5, γ=120°. tan α=1/4, tan β=3/5: tan(α+β)=(17/20)/(17/20)=1, 45°. 3cos z=−2 has a solution (−2/3), 5sin z=7 has none. sin(6x)=−0,3 in [0;2π): 6 periods · 2 = 12. |a|=4, |b|=2,5, φ=50°: a·b=10·cos50°≈6,43.
+### Trainer B77-2 (3/3) – block B77-2 complete (day 39)
+- M1(−4|5), r1=7, M2(−10|5), r2=3: d=6, 4<6<10: 2 points. x²+y²=25 and (x−4)²+(y−4)²=25: Potenzgerade 8x+8y=32. x²+y²=13 and (x−4)²+y²=13 (equal radii): x=2 (the middle), y=±3.
+### Reviews day 39 (09:54, 10:01), 10/10
+- a=10, b=7, α=80°: sin β=0,7·sin80°, β≈43,6°, γ≈56,4°. c=9, γ=65°, β=50°: b=9·sin50°/sin65°≈7,61. sin α=0,8, sin β=0,28: sin(α−β)=0,768−0,168=0,6. cos α=0,9: cos2α=2·0,81−1=0,62.
+- cos z=c with z1=135°: z2=225°. tan(4x)=2 in [0;2π): 8 solutions. tan z=4: second solution arctan4+π≈4,47. cos(4x)=½ in [0°;90°): 15°, 75°. a·a=0: a is the Nullvektor. a·b=14, |a|=4, φ=60°: |b|=7.
+## B75-1 Zwischenwinkel zweier Geraden, "Die Kreuzungs-Inspektorin" (day 39); story complete (27/27), exercise, exam, trainer open
+- Two Geraden form four angles: opposite ones are equal, Nebenwinkel add up to 180°. Schnittwinkel = the SMALLER one, 0°<α≤90°. Stumpf measured (125°): 180°−125°=55°. 143° → 37°. Schnittwinkel 48°: the two stumpfe are 132° each.
+- Steigungsformel: tan α = |(m1−m2)/(1+m1·m2)|, valid for m1·m2≠−1. Always the Betrag, else tan α can be negative and no spitzer Winkel comes out. Then α=tan⁻¹(…) (= arctan).
+  - m=3 and −2: |5/(−5)|=1, 45°. m=2 and 0,5: 1,5/2=0,75, α≈36,87°. m=1 and −3: |4/(−2)|=2. y=4x and y=0,5x+3: 3,5/3≈1,167, α≈49,4°.
+  - Calculator on DEG: tan⁻¹(1) must show 45. Shows it 0,785: it is on Bogenmass.
+- Second way, Steigungswinkel: tan β=m for each Gerade, take the difference; if stumpf, 180° minus it. m=3: 71,6°, m=−2: −63,4°, difference 135° → 45°. 80° and −30°: 110° → 70°.
+- Rechtwinklig: m1·m2=−1 (Nenner of the formula is 0: a signal, not a mistake), α=90°. Senkrechte: Kehrwert AND turn the sign: 5 → −1/5; −1/3 → 3; 0,4 → −2,5; 2/3 → −3/2. Only Kehrwert or only minus is not enough (2/3 and 3/2: product 1; 2 and −2: −4).
+- Vektorformel with the Richtungsvektoren: cos α = |a·b|/(|a|·|b|), α=cos⁻¹(…). Also valid im Raum (three coordinates).
+  - (1,2),(3,1): 5/√50, 45°. (4,1),(1,1): 5/(√17·√2)≈0,857, 31,0°. (1,4),(1,0): 1/√17≈0,243, 76°. (3,1),(−2,1): |−5|/√50, 45° (not 135°).
+  - Raum: (1,2,2),(4,0,3): 10/(3·5)=2/3, 48,2°. (1,1,0),(0,1,1): 1/2, 60°. (2,−2,1),(3,0,−4): 2/15, 82,3°. (1,1,1),(−2,0,0): 2/(√3·2), 54,7° (without Betrag 125,3°).
+- Betragsfalle: (2,−1),(1,3): Skalarprodukt −1; without Betrag 98,13°, right is 81,87°=180°−98,13°. Betrag forgotten: Schnittwinkel = 180° minus the stumpfe Winkel (152,4° → 27,6°).
+- Ablauf: read off Steigungen or Richtungsvektoren → put into the formula → tan⁻¹ or cos⁻¹.
+### Reviews day 39 (10:15, 10:33, 10:48, 11:08, 11:15, 11:21), 30/30
+- Triangle a=12, b=10, γ=60°: Höhe from A cuts a into b·cosγ=5 and 7. sin α=5/13 (spitz): sin2α=120/169. sin50cos20−cos50sin20=sin30=½. cos z=c, z=100°, k=2: 820°. cos z=−0,5: 120°, 240°. cos(2x)=½ in [0°;360°): 30°, 150°, 210°, 330°. 4cos(2x)=1 in [0;π): 0,66; 2,48.
+- a·b=−2, a·c=5: a·(3b−c)=−11. |a|=6, |b|=7, 120°: −21. |a|=3, |b|=2, a·b=−1: (a−b)·(a−b)=9+2+4=15. |a|=5, |b|=10, a·b=−1: just over 90°. |a|=7, |b|=3: smallest a·b=−21 (180°). 6, 2, 150°: −10,4. (5,k,−2)⊥(2,−3,−1): k=4. (3,−9)⊥(6,2). No angle with the Nullvektor; single zeros are fine. Cauchy-Schwarz: |a·b|≤|a|·|b|.
+- y=−½x+3: (0|3)+λ(2,−1) (Nenner on top, Zähler below). m=tan30°≈0,58. Slope 2 through (3|1): q=−5. Gerade through (3|−1),(3|6): no slope (ux=0); waagrecht: slope 0.
+- (2|−1)+t(3,4): 4x−3y=11. P(4|k) on 3x−2y=16: k=−2. In space all directions senkrecht to a Gerade form an Ebene, so no unique Normale; (0,0,1): (1,0,0) and (0,1,0).
+- Quadratische Ergänzung as picture: strips 5·x, corner 25. x²+y²−10x+4y+20=0: M(5|−2), r=3. x²+y²+8x+c=0 with r=2: c=12. Durchmesser A(−4|1), M(1|3): B(6|5). Tangente 5x+12y−7=0, M(1|−2): r=26/13=2.
+### B75-1 exercise "Which line follows?" (3/3), exam passed (19/19) (day 39); trainer still open
+- Order: read off m1, m2 → put into the formula → work out Zähler and Nenner → Arkustangens (tan⁻¹). y=5x−5, y=−4x+4: |9/(−19)|, 25,3°. m=−3, −1: |−2/4|, 26,6°. m=4, −2: |6/(−7)|, 40,6°. Mistakes: 1−m1m2 in the Nenner; Zähler and Nenner swapped; only the difference without dividing by 1+m1m2.
+### Reviews day 39 (11:48, 11:58, 12:13, 12:27), 20/20; repetition B73-2 lines (3/3); explain B77-1 (2/2)
+- (2,5),(3,1): 11/(√29·√10)≈0,646, 49,8°. a·b=7, |a|=4, |b|=5: 0,35, 69,5°. cos40°≈0,766, so −0,766 belongs to 180°−40°=140°.
+- u=(4,0): parallel to the x-Achse, slope 0. (5,−2) and (t,6): Faktor −3, t=−15. u=(−4,6): m=−1,5. P(3|4) on (1,2)+λ(1,1): λ=2. In space (0,3,1)+λ(2,−1,4): (2|2|5) (λ=1) is also a valid Aufpunkt; Stütz- and Richtungsvektor may not be swapped.
+- y=2x+1 ⇔ −2x+y=1: n=(−2,1). 2x+5y=10: point (0|2), direction (5,−2). (1,2)+t(2,3): 3x−2y=−1. P(3|4), n=(−4,1): −4x+y=−8. −6x+2y=6 → 2y=6x+6 → y=3x+3; 8x+2y=4 → y=−4x+2; −9x+3y=−18 → y=3x−6.
+- P(1|2), (x+1)²+(y−3)²=4: 5>4, outside (compare with r², not r). y²+12y: +36. x²+y²−2x+10y=10: (x−1)²+(y+5)²=36, r=6.
+- Pol = the point Q outside to which the Polare belongs; Pol in the Tangentenformel gives the Polare through both Berührpunkte. x²+y²=16, Q(4|6): 4x+6y=16, at x=1 y=2. x²+y²=25, Q(7|1): 7x+y=25, y=25−7x, x²−7x+12=0: (3|4), (4|−3). Tangente through Q(7|1), B(3|4): slope −0,75 (Radius 4/3).
+- Radius: Abstand of every Kreispunkt from the Mittelpunkt. Einsetzungsverfahren: solve one equation for a variable, put it into the other.
+### Reviews day 39 (12:59, 13:06), 10/10
+- Q(3|4) lies on x²+y²=25: exactly one Tangente (two only from outside). To find B1, B2: cut the Polare with the Kreis.
+- (1,2,6)+λ(2,1,−3) reaches z=0 at λ=2, y=4. A(−2|3), B(5|3): direction (7,0), y stays 3 for every λ.
+- Punktprobe Ebene: s=2, t=−1 from two rows, third row s+3t=1 gives −1: Widerspruch, point not in the Ebene. A(2|0|1), B(4|−1|4), C(8|y|10) on one Gerade: Faktor 3, y=−3.
+- ½x+1=2x−5: times 2, x=4. Parallel to y=−3x+1 through (−2|4): t=−2.
+- In the plane: directions not kollinear → the Geraden always cut in exactly one point, no Punktprobe needed. s−2t=1, 3s+t=10: s=1+2t in: 3+7t=10 (the 3 multiplies the whole bracket).
+### Trainer B75-1 (3/3) – block B75-1 complete (day 40)
+- y=2x, y=x+5: tan α=1/3. y=5x−2, y=3x−6: 2/16=0,125, 7,1°. (−4,4),(2,5): 12/(√32·√29)≈0,394, 66,8°.
+## B75-2 Abstand Punkt–Gerade und Winkelhalbierende, "Die Vermesserin am Fluss" (day 40); scenes 1–6 of 12
+- ax+by+c=0: (a,b) is a Normalenvektor, length √(a²+b²). Hessesche Normalform: divide the whole equation by √(a²+b²) (normieren), the c too, but c does not go under the root. Left side = Hesse-Term. 3x+4y−6=0: by 5. 5x−12y+26=0: by 13, constant 2. 8x−6y+3=0: by 10.
+- Abstand (measured senkrecht) = Betrag of the Hesse-Term with the point put in: d=|ax+by+c|/√(a²+b²), never negative.
+  - 3x+4y−6=0: Q(1|2): 1; R(6|2): 4. 5x−12y+12=0, P(3|−1): 39/13=3. 8x+6y−8=0, P(2|−3): |−10|/10=1.
+- Sign of the Hesse-Term = the side: positive: side to which the Normaleneinheitsvektor (3/5,4/5) points; negative: other side (no mistake). Same sign = same side. −1 and −3: same side, second is further away. Ursprung: d=|c|/√(a²+b²); 6x−8y+35=0: 3,5.
+- Steigungsform y=mx+d → mx−y+d=0: a=m, b=−1, c=d. y=2x+1: P(4|2): 7/√5; S(0|6): 5/√5=√5≈2,24. y=−x+6, P(3|1): 2/√2≈1,41. y=0,75x−2, P(4|6): 5/1,25=4.
+- Points with fixed Abstand: put y=0 (x-Achse) or x=0 (y-Achse) in, a Betrag has two cases (+ and −), one point on each side. 4x+3y−2=0, d=2 on the x-Achse: |4x−2|=10, x=3 or −2; d=1 on the y-Achse: 7/3 or −1. 3x−4y+6=0, d=3: x=3, −7. 3x+4y+c=0 with Abstand 2 from the Ursprung: c=±10.
+- Lot = shortest way, senkrecht to the Gerade; meets it in the Lotfusspunkt F; its length is the Abstand. Senkrechte slope = Kehrwert with turned sign; step from P until the equation of the Gerade is right. P(4|−1), y=2x+1: slope −½, F(0|1). P(5|5), y=−x+2: slope 1, F(1|1).
+### Reviews day 40 (09:07, 09:25, 09:31, 09:49, 09:55), 25/25
+- A(2|−1), B(5|3), λ=2: y=7. (4,−1)+λ(−2,3): y-Achse at λ=2, y=5; (10|−10): λ=−3. Skalarprodukt positive → spitzer Winkel. Nullvektor: angle formula fails.
+- Tangente in B: Normalenvektor is MB (as vector). Direction of a Gerade is AB=B−A, not the Ortsvektor OB.
+- Two rows that say the same (s+2t=4, 2s+4t=8) do not fix s and t: take the third row. B(1|2|3), A=0: C(2|4|5) gives an Ebene, multiples (also negative, fractions) do not.
+- Rectangle p+su+tv, s,t∈[0;1]: middle s=t=0,5; s=1,2, t=0,4: in the Ebene but beside the field.
+- ⅔x−1=−x+9: x=6. 6x+3y=12: y=−2x+4. Formula xS=(t2−t1)/(m1−m2): 6x+2, 2x−10: −3. Slope missing: t=−1, crosses y=2x+1 at x=1: S(1|3), m=4.
+- Same Stützvektor, directions not kollinear: they cut there. Kollinear + point not on g: echt parallel; point on g: identisch. Not parallel and no Schnittpunkt in space: windschief.
+- Space: x1 vorne/zurück, x2 rechts/links, x3 oben/unten: 4 back, 2 right, 5 down = (−4|2|−5).

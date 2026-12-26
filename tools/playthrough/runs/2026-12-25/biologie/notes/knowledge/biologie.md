@@ -1358,3 +1358,123 @@
 - Geleitzellen dead -> Siebröhren fail (no own Kern). Spargel = zweihäusig: one plant alone gives no Samen. Pollen on the Narbe = Bestäubung; without Pollenschlauch no Befruchtung. Falling water level: danger for Algen = Austrocknen.
 ### Reviews, day 28, 10:48-11:01 (15/15)
 - Skorpion: least protected just after the Häuten (the new Panzer is still soft, hardens only after the body has stretched). Order: Kambrium, Ordovizium, Silur, Devon, Karbon, Perm. Mg + 2 H+ -> Mg2+ + H2: Mg = Reduktionsmittel, is oxidiert. NAD+ takes 2 Elektronen + 1 Proton. Staubblätter fall off after the Befruchtung. At depth: water and Plankton swallow part of the light. Selektion: some Algen already stood dryness better.
+## B97 Vier Erbkrankheiten im Porträt (day 28, story 11/11, 36/36 + 5/5 done; exam unlocked, OPEN; exercise not seen yet)
+- All four are monogen. Know for each: gene, Erbgang, sign, therapy.
+- Mukoviszidose: autosomal-rezessiv. CFTR-Gen on Chromosom 7 = plan for a Chloridkanal in the Zellmembran. Kanal defekt -> too little salt and water gets into the Schleim -> it is zäh and blocks the Atemwege. Baby coughs all the time, hardly gains weight. Schweisstest: too much Chlorid stays in the sweat; from 60 mmol/l it fits Mukoviszidose. A drug that makes the Kanal partly work again -> Schleim more dünnflüssig, the gene itself stays changed.
+- About every 25th person (Deutschland) carries a defekt CFTR-Allel without noticing (2000 people : 25 = 80 Träger). In Europa about 1 of 2000 children is born with it. Two healthy parents Aa x Aa -> 25 % krank, 75 % healthy (AA, Aa); again 25 % for every further child.
+- Phenylketonurie (PKU): autosomal-rezessiv. Enzym Phenylalaninhydroxylase is missing; it would turn Phenylalanin into Tyrosin. So Phenylalanin piles up in the blood and damages the brain, and too little Tyrosin is made. Found in the Neugeborenenscreening (high Phenylalanin value).
+- PKU therapy: eiweissarme Diät (Phenylalanin is in almost every Eiweiss) + Aminosäuremischung without Phenylalanin, which brings the essenzielle Aminosäuren (= those the body can't make itself). The brain then develops normally (prevents schwere geistige Behinderung). For life: the enzyme is always missing, too much Phenylalanin can harm adults too.
+- Chorea Huntington: autosomal-dominant. Huntingtin-Gen on Chromosom 4, the Triplett CAG repeated too often. Sick parent mostly Aa, x aa -> 50 % risk; generations typically not skipped; child tested aa + partner aa -> 0 % for their children. Starts mostly with 30-40 years: first Muskelzuckungen without wanting, later Schluckprobleme and Demenz, because Nervenzellen in the brain die. Drugs ease it, no cure. Often passed on, because many have children before they fall ill.
+- CAG numbers: healthy about 16-20; 36-39 can break out but need not = Penetranz unvollständig; from 40 sure (Penetranz vollständig); from about 60 often already in the youth. Penetranz = in what share of the Träger the disease breaks out.
+- Hämophilie (Bluterkrankheit): X-chromosomal-rezessiv. A = Gerinnungsfaktor VIII missing, B = Faktor IX missing; both genes on the X. Knees bleed again and again. Therapy: inject the missing Faktor into the vein, often the patients do it themselves; replaces only the Protein, the Allel stays and goes to the daughters.
+- Almost only men: women have a second X that evens it out. "Krankheit der Könige": Königin Victoria von England = healthy Konduktorin, son Leopold Bluter, daughters carried the Allel unnoticed into other royal families.
+- Mother Xx x father XY: fields XX, Xx, XY, xY. Each son 50 % krank, each daughter 50 % Konduktorin, never krank (gets the healthy X of the father); of all children 25 % krank; xx impossible. Father xY x mother XX: all daughters Konduktorinnen, all sons healthy.
+### Reviews, day 28, 11:12-12:26 (45/45)
+- Kutikula = Wachs. Elektronenkette pumps H+ -> Protonengradient -> drives the ATP-Synthase. No NADPH in the Stroma -> 3-Phosphoglycerat piles up. 9 CO2 -> 3 G3P gained. 5 Glucose = 90 ATP + 60 NADPH. 10 NADH + 2 FADH2 = 24 Elektronen per Glucose. FAD takes 2 e- + 2 H+, NAD+ 2 e- + 1 H+. Gärung: NADH is oxidiert, Acetaldehyd reduziert to Ethanol.
+- Lungenfisch is closer to the Frosch than to the Hering (Fleischflosser). Ichthyostega lacked eggs with shell and Dottervorrat. Maltose -> 2 Glucose. Bakterien in the Dickdarm break down Cellulose, make gases, Vitamin K and B-Vitamine. Flat Darmzotten -> less Resorption -> loses weight.
+- Same length and Centromer but other Banden = no homologous pair. Mistake in Meiose II in one cell: 2 of 4 Keimzellen normal. Trisomie 21: about 1 of 700. Hole between the Herzkammern: O2-poor and O2-rich blood mix. Lungenvene has more O2 than Lungenarterie.
+### B97 exercise (chains 3/3) + exam, day 28, 12:47-13:23
+- Chain Mukoviszidose (gene to symptom, "Diese Kette verlangt die Matura"): both CFTR-Allele mutiert -> Chloridkanal fällt aus -> too little Chlorid in the Schleim -> Wasser follows the Ionen by Osmose, so the Schleim lacks water, zäh -> stays in the Bronchien, Flimmerhärchen can't move it -> Bakterien vermehren sich (good Nährboden), Infekte.
+- Chain Huntington: 44 CAG, age 25 -> still feels healthy (starts mostly 30-40) -> child has 50 % risk (Aa x aa) -> Muskeln zucken unwillkürlich -> Schluckprobleme, Demenz (more and more brain areas are broken down).
+- Chain PKU without test: normal milk -> Phenylalanin is in the Milcheiweiss (Aminosäure) -> no Umbau to Tyrosin -> piles up in the blood -> brain develops disturbed. Test in the first days + eiweissarme Diät break the chain.
+### Reviews + repeats B71 (timeline 3/3), B95 (explain 2/2), day 28, 12:35-13:12 (15/15)
+- Phytoplankton chain starts with Sonnenlicht; Mensch = Konsument 4. Ordnung, Endkonsument. C-Atom: CO2 -> Eichenblatt -> Maikäfer -> Star -> Sperber -> Bakterien -> CO2 free again. Destruenten step belongs to the net, not to the chain.
+- SRY built into an XX mouse embryo -> Hoden. Genmutation: not visible in the Lichtmikroskop, so not in the Karyogramm. New Nukleotide only at the 3'-end: 5'-ATTG-3' + C = 5'-ATTGC-3'. Matrize 3'-CATTG-5' -> 5'-GTAAC-3'. 3000 Nukleotide in pieces of 150 = 20 Primer. Hämatokrit 44 % of 5 l = 2,2 l. 70-80 ml blood per kg (60 kg: 4,2-4,8 l). Pulsdruck = systolisch - diastolisch (118/76 -> 42). Peaks 0,6 s apart = 100 per minute. Organs parallel: each gets blood directly from the arterial system.
+- rezessiv = Allel that only acts if both Allele carry it (aa). Genotyp = combination of the Allele of a person, e.g. Aa.
+- B97 exam 15/15, block complete.
+## B98 Die Regel und das Kreuzungsschema: 3. Mendel-Regel, dihybrid (day 28, story OPEN: scenes 1-2 of 8 done)
+- Goal: say the 3. Mendel'sche Regel in own words. P: gelb-glatt x grün-runzlig; 2 generations later gelb-runzlige Erbsen appear that never existed before (reason still to come).
+- Dihybrider Erbgang = two Merkmale followed at the same time (colour + form). Grossbuchstabe = dominant (G gelb, R glatt), klein = rezessiv (g grün, r runzlig).
+- P: GGRR (gelb, glatt) x ggrr (grün, runzlig), both reinerbig at both traits (never change over generations). Reinerbig gelb + runzlig = GGrr. Mischerbig = two different Allele, e.g. Gg.
+- Making Keimzellen: each Allelpaar is separated. GGRR gives only GR; ggrr only gr.
+- F1: GR + gr = GgRr, all gelb and glatt = uniform (Mendels 1. Regel), at both genes mischerbig = doppelt heterozygot. Also GGrr x ggRR (Keimzellen Gr and gR) gives F1 all GgRr, gelb and glatt.
+### Reviews + repeat B73 (chains 3/3), day 28, 13:30-14:19 (35/35)
+- Sekundäre Hämostase = Fibrin net; Plasmin inhibited -> Fibrinpfropf stays longer. Folsäure + B12 = Zellteilung, Eisen = Hämoglobin. 98,5 % of O2 bound to Hämoglobin, 1,5 % in the Plasma (of 200 ml: 3 ml). Hochdrucksystem only 15 % of the blood (6 l: 0,9 l).
+- Alveole: 100 m² / 300 Mio = 0,33 mm² each. Einatemluft 21 % O2, Ausatemluft 17 %: 500 ml -> 20 ml taken up. Partialdruck = Druckanteil of one gas in a mixture; gases go from high to low.
+- pH of the stomach 1,5 -> 5: chemische Barriere weaker, more germs survive. Mikrobielle Barriere = harmless Bakterien take Platz and Nahrung from the Erreger. T-Helferzelle docks only if its Rezeptor fits the Epitop.
+- Bartholin-Drüse opens into the Scheidenvorhof and moistens it. Künstliche aktive Immunisierung = Impfstoff with changed Erreger (still Antigen, not ill); natürliche aktive = surviving an infection.
+- Chain C-Atom: CO2 -> Grashalm -> Glucose -> Kuh -> Kuhfladen -> Bakterien -> CO2. Compost: much Futter -> Mikroorganismen multiply -> heap warms up (part of the energy = Wärme) -> sinks (CO2 + Wasserdampf leave) -> dark crumbly Humus earth, improves the soil. No Destruenten: Laub stays -> Nährsalze trapped -> soil runs out -> plants grow worse -> Pflanzenfresser find less.
+## B98 continued: scenes 3-8 (day 29, story COMPLETE 8/8, 27/27; exam open)
+- Keimzelle = haploid: only ONE Allel per gene (never GG or Gg). GgRr makes four Keimzellentypen: GR, Gr, gR, gr, all equally frequent (400 Pollen -> about 100 Gr). GgRR makes only 2: GR, gR.
+- Reason: in the Meiose the Chromosomenpaare are distributed unabhängig and by chance.
+- 3. Mendel'sche Regel (Unabhängigkeitsregel = Neukombinationsregel): die Allele zweier Merkmale werden unabhängig voneinander vererbt.
+- Kombinationsquadrat F1 x F1 (GgRr x GgRr): male Keimzellen on top, female at the left, combination in each field: 4 x 4 = 16 fields, 9 different Genotypen (e.g. GGRr stands there twice). Fields = rows x columns: 4 types x 2 types = 8.
+- Genotyp = Allelkombination (GgRr); Phänotyp = the looks (gelb, glatt). One trait only: 2 x 2 square. Rr x Rr -> RR, Rr, Rr, rr: 3 Genotypen, 2 Phänotypen, 3 glatt : 1 runzlig (200 seeds -> 50 runzlig). The recessive trait vanished in F1 and is back in F2.
+- F2 has new combinations: GGrr (field Gr x Gr, gelb-runzlig) and ggRR (gR x gR, grün-glatt), both reinerbig = new Sorten that do not split any more, good for Zucht. Not a mutation: the Merkmale are neu kombiniert. "New" = what the parents did not have: parents gelb-runzlig x grün-glatt -> new are gelb-glatt and grün-runzlig.
+- Limit: rule NOT valid for genes eng beieinander on the same Chromosom = gekoppelt (Kopplungsgruppe), inherited together. AB on one, ab on the homologous one -> almost only AB and ab. Far apart on the same Chromosom: pieces are often exchanged in the Meiose, so the rule can still hold. Valid for genes on different Chromosomen (Erbse colour + form). Animal example: Hauskatze, Fellänge and weisse Flecken.
+### Reviews, day 29, 09:10-09:15 (5/5)
+- Field feeds more people if they eat the Getreide themselves: Rind uses most energy for Bewegung, Wärme, Stoffwechsel, at most ~10 % become Biomasse. Stoffe kreisen (C atom can return to the Buche), energy becomes Wärme and does not return.
+### B98 exercise (sorting 3/3, day 29; exam still OPEN) + reviews 09:38-09:48 (10/10)
+- One Keimzelle of GgRr: possible = G+R, G+r, g+R, g+r. Impossible = G with g, R with r, twice R, all four Allele. Exactly one Farb-Allel and one Form-Allel.
+- P GGRR x ggrr: in P or F1 already: GGRR, ggrr, GgRr. New in F2: Ggrr, GGrr, ggRr, GgRR, ggRR.
+- Phänotyp from the number of dominant Allele: at least one G and one R = gelb, glatt; G but no R = gelb, runzlig; no G but R = grün, glatt; none = grün, runzlig. One dominant Allel is enough, a recessive trait needs two equal Allele.
+- RNA-Polymerase II makes mRNA; I makes rRNA; III makes tRNA and 5S-rRNA (Pilzgift against II -> no new mRNA). ATP of the Lichtreaktion: ATP-Synthase driven by the H+-Gradient.
+- 90 mg/dl, 5 l = 50 dl blood -> 4500 mg = 4,5 g Glukose. Diffusionszeit grows with the square of the distance: 3 x longer way = 9 x the time.
+- Ozonschicht protects from UV; in the Kambrium still incomplete, so the land was UV-belastet.
+### B98 exam (day 29, 15/15, block complete) + reviews (5/5)
+- Surface of the Erreger totally destroyed in a vaccine -> the body does not learn the Erreger, no fitting Schutz.
+## B99 Das Verhältnis 9 : 3 : 3 : 1 berechnen (day 29, story OPEN: scenes 1-2 of 11 done)
+- Goals: name the 9 F2-Genotypen with their frequency; trick to get e.g. the number of grün-runzlige of 160 Erbsen without the big square (sketch: 3/4 gelb, 1/4 grün; 3/4 glatt, 1/4 runzlig; still to come).
+- F2 square GgRr x GgRr, 16 fields. Reinerbig in both genes (GGRR, GGrr, ggRR, ggrr): 1 field each, together 4 (share 1/16 each). Mischerbig in exactly one gene (GGRr, ggRr, GgRR, Ggrr): 2 fields each, together 8. Mischerbig in both (GgRr): 4 fields. Check: 4·1 + 4·2 + 1·4 = 16.
+- Why twice: GGRr = GR x Gr and Gr x GR (the r comes from father or mother). GgRr arises in four ways, GGRR in one. Ggrr = Gr x gr and gr x Gr.
+- "Mindestens ein": count the opposite and subtract from 16. In at least one gene mischerbig: 16 - 4 = 12. At least one r: 16 - 4 (RR fields) = 12.
+### Reviews, day 29, 10:20-10:36 (15/15)
+- 2 Phosphatgruppen split off per Ribonukleosidtriphosphat (450 -> 900), gives the energy. Karenzzeit 10 days, infected on day 3 after the vaccine -> can fall ill. Vaccinated person at the first real contact: Antikörper rise faster and stronger. Pasteur weakened Erreger in the lab, Jenner used natural Kuhpocken.
+## B99 continued (day 29): scenes 3-6 of 11 done, story still OPEN
+- Phänotypen in the F2 square of GgRr x GgRr: gelb-glatt (min. one G and one R) 9 fields; gelb-runzlig 3 (GGrr 1, Ggrr 2); grün-glatt 3 (ggRR 1, ggRr 2); grün-runzlig 1 (ggrr, needs gr twice) -> 9 : 3 : 3 : 1.
+- Only one trait: add the groups. Glatt 9+3 = 12 of 16, gelb 12 of 16 = 3/4; runzlig 3+1 = 4 of 16.
+- Watch the Bezug (what you divide by): share of ALL peas -> :16; share of the grün-glatte -> :3 (reinerbig ggRR = 1/3, 120 -> 40); share of the gelb-glatte -> :9 (GGRR 1/9, GgRr 4/9).
+- Hochrechnen: expected number = total x fitting fields / 16. 160 peas: gelb-glatt 90, gelb-runzlig 30. 320: GgRr 80, grün-runzlig 20. 480: gelb-glatt 270. Backwards: 25 grün-runzlige x 16 = 400 peas in all.
+### B99 scenes 7-11 (day 29, story COMPLETE 11/11, 34/34 + 5/5; exercise + exam OPEN)
+- New reinerbige Neukombinationen: GGrr + ggRR, 1 field each -> 2/16 (160 -> 20; GGrr alone 320 -> 20). The look is not enough: a gelb-runzlige pea is surely rr, but can be GGrr or Ggrr.
+- 9 : 3 : 3 : 1 = Durchschnittswert. Which Keimzellen meet is Zufall, so real numbers vary a little: 46 : 14 : 16 : 4 (expected 45 : 15 : 15 : 5) or 88 : 32 : 29 : 11 (expected 90 : 30 : 30 : 10) -> the model fits.
+- Gekoppelte Gene: Allele of the parents stay together -> gelb-glatt and grün-runzlig far too often, new combinations almost missing (118 : 2 : 3 : 37).
+- 9 : 3 : 3 : 1 only if BOTH parents are GgRr. GgRr x ggrr: ggrr gives only gr, so the offspring show directly the Keimzellen of the other parent GR, Gr, gR, gr = four Phänotypen equally frequent (240 -> 60 each). GGRr x ggrr -> GgRr (gelb-glatt) and Ggrr (gelb-runzlig), half each.
+- Intermediär: the Mischerbige looks different from both Reinerbige. AA rot x aa weiss -> Aa rosa; rosa x rosa -> 1 rot : 2 rosa : 1 weiss (dominant-rezessiv the same 1 : 2 : 1 is seen as 3 : 1). 120 -> 60 reinerbig. In a dihybrid cross then more than 4 Phänotypen (one intermediär, one dominant: 3 x 2 = 6), but the same Genotypen with the same frequencies.
+- Summary: 16 Felder, 9 Genotypen, 4 Phänotypen. GGRR 1, GGRr 2, GgRR 2, GgRr 4, GGrr 1, Ggrr 2, ggRR 1, ggRr 2, ggrr 1.
+### Reviews, day 29, 10:51-11:56 (35/35)
+- Fertile woman with Kupferspirale and new partner: also Kondom against Infektionen. Keim of few totipotente cells split in two -> two complete Keime. Temperature never rises in a cycle -> no Eisprung, no Gelbkörper. Little FSH -> Follikel do not grow. Little Östrogen -> Schleimhaut stays thin.
+- Plasma for group B: from B or AB. Two Rh-positive parents with an Rh-negative child: both Dd. 15 % Rh-negativ in Switzerland: 600 people -> 510 Rh-positiv. Fewer Zotten -> smaller Austauschfläche -> child grows more slowly.
+### B99 exercise (Kreuzungsschema 3/3) + exam (18/18, day 29, 12:41)
+- Kk x Kk (K kurz dominant, cats) -> 3 kurz : 1 lang (75 % : 25 %). 3/4 : 1/4 combined with a second independent trait gives 9 : 3 : 3 : 1.
+- Intermediär Aa x Aa: 1 rot : 2 rosa : 1 weiss, Genotyp ratio = Phänotyp ratio. Aa rosa x aa weiss: 1 rosa : 1 weiss, no rot (one parent has no A).
+- Exam sums: 64 -> 4 ggrr; 32 -> 8 GgRr; 192 -> 36 gelb-runzlig; 256 -> 144 gelb-glatt. Gelb-runzlig reinerbig = 1/3 of that group.
+### Reviews, day 29, 12:17-12:22 (5/5)
+- Progesteron of the Gelbkörper keeps the Schleimhaut; the embryo's hormone hCG keeps the Gelbkörper active. Mother 0, child B -> father B (BB, B0) or AB. The last Rh-negative Konserve: for the Rh-negative girl (later pregnancy); Rh-positive people tolerate both.
+### Reviews, day 29, 12:42-12:57 (15/15)
+- Furchung of the Frosch is so fast because the Zellzyklus is only S- and M-Phase (no growth phases). Kombinationspille: Östrogen lowers FSH, Gestagen thickens the Schleim; bleeding in the Pillenpause comes from the fall of the hormones, not from an Eisprung.
+- Mother dd x father Dd -> 50 % Rh-negativ. Ringmuskel of the Iris paralysed -> Pupille stays wide -> Blendung in the sun. Augapfel 1 mm too long -> the far sign blurs, the book stays sharp.
+## B100 Genetischer Code und Translation am Ribosom (day 29, story OPEN, scenes 1-4 of 10)
+- Codon = 3 Basen in a row on the mRNA, stands for one Aminosäure; read 5' -> 3'. tRNA = Adapter: below the Anticodon (Gegenstück), above its Aminosäure.
+- Start: small Untereinheit looks for the Startcodon AUG = Methionin; the Met-tRNA with Anticodon UAC binds -> Initiationskomplex. AUG fixes the Leseraster: GC | AUG | GAC | UU; the bases before it are not translated.
+- Then the grosse Untereinheit joins (GTP is split). P-Stelle (Peptidyl) = tRNA with the growing chain (first the Met-tRNA); A-Stelle (Aminoacyl) = next loaded tRNA arrives. Antibiotikum blocks the A-Stelle -> no new tRNA binds, chain stops growing.
+- Anticodon pairs A-U, G-C and gegenläufig: Codon 5'-GGC-3' -> 3'-CCG-5'; 5'-GAC-3' -> 3'-CUG-5'. No T in RNA.
+- Aminoacyl-tRNA-Synthetase hangs the right Aminosäure on each tRNA. The Ribosom does not check it: wrongly loaded -> Codon wrongly translated. Poly-U-Experiment: artificial RNA only of U -> chain only of Phenylalanin, so UUU = Phe. GCU = Alanin.
+- Elongation: Peptidyltransferase makes the Peptidbindung (Met + Phe); the chain goes to the tRNA in the A-Stelle; the Ribosom moves on by 1 Triplett = 3 Basen; the empty tRNA is pushed out of the P-Stelle, now the tRNA with the longer chain is there. 50 Aminosäuren = 49 Peptidbindungen.
+### B99 trainer (3/3, day 29) + reviews 12:58-13:36 (20/20)
+- 96 peas -> new reinerbig (GGrr or ggRR) 2/16 = 12; 192 -> 108 gelb-glatt.
+- Thromboembolien: 2 per 10 000 without, 10 with Pille -> 8 extra; 50 000 women -> 40 extra. Möbius 1877 Austernbank: Biozönose. f = 1/D: +1,25 dpt -> 80 cm.
+## B100 continued (day 29, story OPEN, scenes 5-8 of 10 done)
+- All 4 Codons starting with GG = Glycin. n Aminosäuren = 3n Basen (120 -> 360, without Stoppcodon). tRNA for GGC wrongly loaded with Phe -> Phe is built in: the Ribosom only checks Codon with Anticodon.
+- Termination: Stoppcodons UAA, UAG, UGA. No tRNA fits, there is no "Stopp-Aminosäure"; Release-Faktoren bind in the A-Stelle; the Peptidyltransferase attaches a water molecule = Hydrolyse of the bond between protein and last tRNA (in the P-Stelle) -> protein is free.
+- Mutation to a Stoppcodon in the middle -> protein too short: 81st Codon becomes Stopp -> 80 Aminosäuren.
+- 4 Basen, 3 places: 4^3 = 64 Codons; 61 for the 20 Aminosäuren, 3 Stopp. Two-letter words: 4^2 = 16 < 20, not enough. Only 2 kinds of Basen: 2^4 = 16 too few, 2^5 = 32 -> 5. Words of four: 4^4 = 256.
+- Code table so far: UUU UUC Phe; GAU GAC Asp (Asparaginsäure); GGU GGC GGA GGG Gly; UGU UGC Cys; UGG Trp; AUG Met + Start. AUG UGU GAC UAG -> Met-Cys-Asp-Stopp.
+- Degeneriert = several Codons for the same Aminosäure; they differ mostly in the 3rd Base = Wobble-Position, so a change there often keeps the Aminosäure.
+### Reviews, day 29, 13:46-14:18 (20/20)
+- Destruenten give the Stoffe back in anorganischer Form (Nitrat). Zellen with a real Zellkern = Eucyten. Agent that kills only Pilze in the Waldboden -> trees grow worse (no Mykorrhiza). Mikropille = modern low-dose Kombinationspille. Two plant species, same light and Nährstoffe: they compete for Ressourcen.
+## B100 finished (day 30, story COMPLETE 10/10; scenes 9-10)
+- The Code is universell: nearly all Lebewesen use the same one, so Bakterien make richtiges Insulin from the human Gen. Exception Mitochondrien: UGA = Tryptophan, not Stopp. Mitochondrien-Gen with UGA in a Bakterium -> chain stops too early.
+- Von DNA zu Protein, 2 steps: (1) Transkription of the Matrizenstrang 3'->5': T->A, A->U, C->G, G->C. (2) split in Tripletts, look up. 3'-TAC CTA ACA ACT-5' -> 5'-AUG GAU UGU UGA-3' = Met-Asp-Cys-Stopp. Never look up the DNA directly.
+- 3'-ACC-5' -> UGG (Trp). 3'-TAC ACA CCA ATC-5' -> AUG UGU GGU UAG = Met-Cys-Gly-Stopp. ACA = Thr.
+- Coding part of 90 Basen incl. Start and Stopp: 90/3 = 30 Codons, minus Stopp = 29 Aminosäuren.
+- Leseraster starts at AUG: 5'-GC|AUG|GAC|UU -> Codon after the Start = GAC.
+- Antibiotikum blocks the A-Stelle -> new loaded tRNAs cannot bind.
+### Reviews + repeats B70 Ökosystem (sorting 3/3), B98 (explain 2/2), B74 (clues 3/3), day 30, 09:17-09:53 (reviews 15/15)
+- Who is missing? Destruenten: Laub piles up, the soil runs out of Mineralstoffe. Produzenten: light cannot be used, no new organische Substanz. Konsumenten: Gras is not eaten, Mäuse without enemies. Cyanobakterien = Produzenten (build up), many other Bakterien = Destruenten.
+- Biotop: also shade of rocks, Wassertiefe, O2 in the water, Sand. Biozönose: also Algenbelag, Bakterien.
+- Fliessgleichgewicht lasts only while Stoffe and Energie flow through; no inflow -> it collapses. Resilient = comes back after the disturbance; resistent = hardly changes.
+- Leaf in keimfreie moist soil: hardly changed after a year. Bakterien rotting wood in the dark get energy from its organische Stoffe.
+- Leghämoglobin contains Eisen, related to the red Farbstoff in blood. Nitrogenase contains Molybdän. Bakteroid = changed Rhizobium, cannot divide any more.
+- Laus = permanenter Ektoparasit, Stechmücke = temporär. Sonnentau takes Stickstoff from insects. Maus = Zwischenwirt of the Fuchsbandwurm. 7 Glucose -> 14 Pyruvat.
+- Correction to the heading above: the sorting repeat (Wer fehlt hier, Biotop/Biozönose) belongs to B69 Wie ein Ökosystem funktioniert, not B70; resilient/resistent and Fliessgleichgewicht belong to B70.

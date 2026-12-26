@@ -1754,3 +1754,147 @@
 - Ladung Q = C·U_C, Q(t) = C·U0(1 − e^(−t/τ)), at the end Q = C·U0. 50 µF, 6 V: 0,3 mC. 330 µF, 20 V: 6,6 mC.
 - Time for a share p of U0: e^(−t/τ) = 1 − p, t = −τ·ln(1 − p). 80 %: −τ·ln(0,2) = 1,61τ. 90 %: −τ·ln(0,1) = 2,30τ. Half, τ = 4 s: −4·ln 0,5 = 2,77 s (less than one τ).
 - Read τ from the curve: (1) Tangente at t = 0 cuts the line U = U0 exactly at t = τ (3 s: voll after 15 s). (2) take 63 % of the end value, the time there is τ: end 8 V, 63 % = 5 V. End 20 V, 12,6 V after 0,6 s, R = 3 kΩ: τ = 0,6 s, C = 200 µF.
+### Seven exercises, day 37, 11:27-12:16: 18-1 guess, 27-1 explain, 38-1 curve, 31-1 Euler, 41-1 trainer, 42-2 guess, 41-2 trainer
+- Spule 1000 Windungen, 5 cm, 2 A: B = μ0NI/L = 50,27 mT (Erdfeld only 0,05 mT; Eisenkern makes it hundred to thousand times stronger). Kabel 100 A, 50 cm: 40 µT; 16 A, 20 cm: 16 µT. Double distance, half field.
+- Regressionsgerade: points x = 1 to 5, y = 4,5; 4; 6,5; 7; 8: Schwerpunkt (3|6), b = 10/10 = 1, a = 3, Σr² = 1,5. Residuen are squared so that plus and minus don't cancel; big deviations also count more.
+- Euler: the slope is always taken at the left edge, y_(k+1) = y_k + h·f(x_k, y_k). y' = x, y(0) = 4, h = 1: 4, 5, 7. y' = x + 1, y(0) = −1, h = 0,5: −0,5; 0,25; 1,25. y' = −x, y(0) = 1, h = 1: 1, 0, −2. Smaller h: closer to the exact solution.
+- Sparplan: 8500 at 6 %, then + 1300: 10 310. Rate for 13 000 in 13 years at 2 %: r = E·i/(q^n − 1) = 885,54. Barwert of a Rente 1500, 4 years, 5 %: r(1 − q^(−n))/i = 5318,93.
+- Todesfallversicherung for one year: faire Prämie = Betrag · Todeswahrscheinlichkeit / q. 400 000, 4,2 of 1000, 2 %: 1647 Fr. 350 000, 0,8 of 1000, 1 %: 277 Fr. 300 000, 2,6 of 1000, 2 %: 765 Fr. Small probability times big sum gives a surprisingly small Prämie.
+- Ratentilgung 84 000, 7 years, 6 %, year 7: Tilgung 12 000 + Zins 720 = 12 720. Annuität 75 000, 3 years, 4 %: 27 026,14. Restschuld 390 000, 6 %, 22 years, after 3: 361 386,53.
+### 23-1 explain (1.5 of 2), day 37, 12:17-12:23
+- Emissionsgrad ε: number 0 to 1, share of the Schwarzkörperstrahlung a real body gives off; for a grauer Körper it is the same for ALL Wellenlängen (I forgot this part).
+- Wiensches Verschiebungsgesetz: λ_max = b/T, umgekehrt proportional. This card says "gefunden 1896"; the exam and day 18 said 1893 (1896 = Strahlungsgesetz). Unclear.
+### 42-1 guess (3 of 3), day 37, 12:24-12:32
+- Erlebensfall 50 000 in 10 years, 2 %, 87 000 of 97 600 alive: 36 563 Fr. Cheaper for two reasons: Zins, and not all are still alive.
+- Aged 40 dies before 85: 1 − 49 500/98 300 = 49,6 %; before 65: 1 − 89 500/98 100 = 8,8 %. Bezugsgrösse = only those who reached the first age, not the 100 000 born.
+### 24-1 mistake (3 of 3), day 37, 12:33-12:39
+- E = hc/λ with hc = 1240 eV·nm: E = 1240/λ (λ in nm, E in eV), not λ/1240. 310 nm: 4 eV; 500 nm: 2,48 eV; 620 nm: 2 eV. Short Wellenlänge = high energy.
+### 45-1 guess (3 of 3), day 37, 12:40-12:46
+- Number of Bisektion steps: smallest n with L/2^n ≤ goal. L = 1, 10⁻⁴: 14; L = 7, 10⁻⁶: 23; L = 3, 10⁻⁶: 22. Ten halvings bring about three more decimal places (2^10 ≈ 1000).
+### 17-1 proof (2 of 3 at the first go), day 38, 09:01-09:13
+- Order: Maschenregel τU_C' + U_C = U0; Variablen trennen U_C'/(U0 − U_C) = 1/τ; beide Seiten integrieren −ln(U0 − U_C) = t/τ + K; with U_C(0) = 0: K = −ln U0 (not 0); einsetzen, e-Funktion: U0 − U_C = U0·e^(−t/τ); solve for U_C.
+- Wrong lines: e^(+t/τ) would make the voltage grow without limit; U_C = U0·e^(−t/τ) is the ENTLADEN (discharging), at charging U_C starts at 0.
+### "What do you still know?" (5/5) and review (5/5, one as guess), day 38, 09:14-09:28
+- Ampèresches Gesetz: take a circle round the wire as Integrationsweg (field equally strong there and along the path): H·2πr = I. Spule 300, 0,2 m, 2 A: H = 3000 A/m, B = 3,77 mT.
+- Massendefekt 0,10 u: 93 MeV. Δm = E/c²: 2,7·10⁻¹² J: 3·10⁻²⁹ kg. Two Kerne with 100 Nukleonen each: Fusion costs energy (right of the maximum at about 60 the curve falls, new Kern weaker bound per Nukleon).
+- Lautsprecher = elektrodynamischer Wandler: Strom im Magnetfeld moves a Membran. x = 2 sin(3t): x'' = −9x. F = 15 N·sin(4t): T = 2π/4 = 1,57 s (15 N is only the greatest force).
+### Review 5/5 and 17-1 block exam (18/18), day 38, 09:29-09:59
+- Exam 17-1: after 5τ 0,7 % of the current is left. 2C and R/2: τ the same. 10 V, τ 2 s, 9 s: 9,889 V. 24 V, 9 kΩ, 200 µF, 2 s: 0,878 mA. 13 V, 18 kΩ: 0,722 mA. 100 µF, 12 V: 1,2 mC. Tangente meets U0 at 0,5 s, 5 kΩ: 100 µF. 11 kΩ, 330 µF: 3,63 s.
+- Review: Massendefekt 0,019 u: 17,7 MeV. A at Resonanz (F0/m)/(2δω0) = 0,75 m. Very narrow Spalt: light broader than the Spalt, brightest in the middle. Δt = ΔL/M: 12/1,5 = 8 s.
+### Three reviews (5/5 each), day 38, 10:00-10:19
+- E = ½·k·x̂²: 80 N/m, 15 cm: 0,9 J. Resonanz: a quarter period after its maximum the force is 0, just when the Auslenkung is biggest.
+- Spalt: straight ahead Gangunterschied 0; at the 1st minimum the edge rays differ by λ, edge to middle by λ/2 (500 nm: 250 nm). Mittelfeld 2λa/b: 450 nm, 0,30 mm, 2 m: 6 mm. Minima 1,5 cm apart, b 0,14 mm, 2 m: halve first, λ = x₁b/a = 525 nm.
+- Proton and Elektron in the same field: same force, Elektron accelerates more; after the same voltage from rest both have the same energy eU.
+- Ball 0,5 kg elastic on a wall, 6 m/s senkrecht, 2 parallel: Δp = 2·0,5·6 = 6 kg m/s (only the senkrechte part turns round).
+- Stammfunktion of 1/r² is −1/r. 2 µC and 3 µC from 0,2 to 0,5 m: W = 8,99·10⁹·6·10⁻¹²·(1/0,2 − 1/0,5) = 0,162 J.
+- Ampère: the path may have any shape but must be geschlossen; 5 A up and 5 A down: 0. y' = x² − 3y at (−2, 1): 1. One small line in the Richtungsfeld = Linienelement.
+### 17-1 trainer (3 of 3) and three reviews (5/5, 5/5, 3/3), day 38, 10:21-10:42: block 17-1 complete
+- 65 % of U0: t = −τ·ln 0,35 = 1,05τ. 16 V, τ 4 s, 2 s: 6,30 V.
+- Positive and negative Punktladung: E_pot negative (null at infinity), to separate them you must do Arbeit. Draht 100 A at 0,5 m: 40 µT, a bit less than the Erdfeld (about 50 µT). Long Spule: H = NI/L, thickness does not matter; with iron B = µ0·µr·H (200 A/m, µr 2000: 0,50 T).
+- Isokline: set the right side equal to c and solve for y (3x + 2y = 6: y = 3 − 3x/2); waagrechte Linienelemente: right side = 0. Straight line as solution: put y = mx + q in, the x must drop out (y' = y − 3x + 2, y = mx + 1: m = 3). Euler: new y = y + h·slope; y' = y, h 0,5, two steps: 2,25 (not e).
+## 17-2 Entladen eines Kondensators (day 38; story, 9 scenes, all right; block exam still open)
+- Counterpart of charging: the charged Kondensator (U0) loses charge over R. U_C(t) = U0·e^(−t/τ): falls exponentiell to 0, not linear, first fast, then slower and slower. (U0(1 − e^(−t/τ)) is charging.) In equal times by the same factor: 20 V to 10 V in 1 s, after 2 s 5 V (not 0).
+- τ = R·C as at charging. Bigger R: less current, slower. Third of R or C: third of τ. Faster discharge: smaller R; the start voltage does not change τ. 1 kΩ, 500 µF: 0,5 s. 2 kΩ, 470 µF: 0,94 s. 6 kΩ, 150 µF: 0,9 s.
+- Ladung Q0 = C·U0, Q(t) = Q0·e^(−t/τ); sinks in per cent exactly like the voltage. 470 µF, 10 V: 4,7 mC. U = Q/C: 2 mC on 80 µF: 25 V. 50 µF, 40 V: 2 mC, after τ 0,74 mC.
+- Herleitung: current U_C/R = Q/(RC), so Q' = −(1/τ)·Q; the Minus means Q gets less (Q and τ are positive). Trennung der Variablen: Q'/Q = −1/τ; integrate: ln Q = −t/τ + K; e-function: Q = e^K·e^(−t/τ); at t = 0: e^K = Q0. So Q = Q0·e^(−t/τ). Charge flowing off per second |Q'| = Q/τ: 10 mC, τ 4 s: 2,5 mC/s; at half the charge also half.
+- After 1τ 37 % is left (63 % gone), 2τ 14 %, 4τ 1,8 %; each τ leaves 37 % of the value before. Fallen to U0·e^(−1) means exactly τ has passed. Other times: first t/τ. 10 V, τ 0,94 s, 1 s: 3,45 V. 30 V, τ 2 s, 3 s: 6,7 V. 50 V, 4τ: 0,9 V.
+- Read τ from the curve: U0 at t = 0, take 37 % of it, the time there is τ (8 V: at about 3 V; 30 V: at about 11 V; 19 V would be the 63 % of charging).
+- Time down to U_C: t = τ·ln(U0/U_C). No Dreisatz, because not linear. 12 to 3 V, τ 2 s: 2·ln 4 = 2,77 s. 20 to 2 V, τ 1 s: ln 10 = 2,3 s. 24 to 4 V, τ 5 s: 9,0 s.
+- Find τ: τ = t/ln(Q0/Q) = t/ln(U0/U_C). Key ln, not log. A quarter after 6 s: 6/1,386 = 4,33 s. Half after 4 s: 4/ln 2 = 5,77 s (bigger than 4 s, because after τ only 37 % is left). 50 to 10 V in 3 s: 1,86 s.
+- Entladestrom: opposite direction to the Ladestrom (negative with the Zählpfeil of charging). Biggest at the start: I0 = U0/R; |I(t)| = I0·e^(−t/τ). 10 V, 2 kΩ: 5 mA. 15 V, 3 kΩ, τ 2 s, 4 s: 5·e^(−2) = 0,68 mA. In common with charging: Betrag biggest at the start, falls exponentially.
+- Practically empty after 5τ: under 1 %, e^(−5) = 0,7 %. Can be dangerous even when the device is unplugged, so wait. τ 0,94 s: 4,7 s. 1000 µF, 6 kΩ: 30 s. 300 V after 5τ: 2,0 V.
+### Eight repetition exercises, day 38, 11:29-12:19 (all right, 30-1 explain 1.5 of 2)
+- 43-1 trainer (3/3): mittlere Rendite = sum of the Tagesrenditen : number: (1,5 + 2,5 + 2,5 − 0,5)/4 = 1,5 %; (−2,5 − 2 + 0,5 − 1,5)/4 = −1,375 %. New Kurs = old Kurs·(1 + Rendite): 180 Fr., −8 %: 165,6 Fr.
+- 30-1 explain: Störfunktion = the term b(x) on the right side, which does not depend on y. Unbestimmtes Integral ∫ b(x) dx + C stands for a Stammfunktion of b; C free, because F + C is again a Stammfunktion; ∫ 2x dx = x² + C.
+- 11-1 mistake: J = J_S + m·d², the distance is squared: 9 + 9·4² = 153; 8 + 5·3² = 53; 7 + 9·2² = 43 kg m².
+- 45-2 tangent in four steps: f(x₀), f'(x), m = f'(x₀), put the point in for q. f = −x²/2 + x + 5/2 at 2: y = −x + 9/2. f = x²/2 + 1 at −1: y = −x + 1/2. f = x²/2 + x − 3/2 at 0: y = x − 3/2.
+- 25-1: λ = h/(m·v): times v, divided by λ: v = h/(m·λ).
+- 01-1 mistake: T = 2π√(m/D), the fraction stands under the root; m in kg. 0,4 kg, 10 N/m: 2π/5. 20 kg, 80 N/m: π. 2,5 kg, 40 N/m: π/2.
+- 22-1 guess: E = mc², 1 kWh = 3,6·10⁶ J. Households for one year: 3 g, 4000 kWh each: 18 750; 5 g: 31 250; 1 g, 4500 kWh: 5560. c² is huge: already 1 g corresponds to an Atombombe.
+- 42-2 explain: Ende des Todesjahres = time of payment in the model (death between x+k and x+k+1: after k+1 years). Temporäre Todesfallversicherung = protection only for a fixed Laufzeit of n years.
+### 40-3 slope exercise (3 of 3), day 38, 12:20-12:25
+- The e-Funktion is its own Ableitung; a constant added changes no slope. f = −e^x + 1 and f = −e^x: f' = −e^x; f = e^x − 2: f' = e^x. Values of e^x at −2, −1, 0, 1: 0,1; 0,4; 1; 2,7.
+### 17-2 curve exercise (3 of 3), "What do you still know?" (5/5), block exam, day 39, 09:00-09:31
+- Set the discharge curve: U0 = start value, τ = R·C: 3 kΩ, 1000 µF: 3 s; 20 kΩ, 100 µF: 2 s. Read τ at 37 % of U0 (10 V: 3,7 V). Double R: double τ, discharging takes twice as long.
+- y' = 4x·y + 7 in the form y' + a(x)y = b(x): y' − 4x·y = 7, a(x) = −4x (don't forget the Minus). E_kin = E − E0: 1173 − 938 = 235 MeV. Hohlraumstrahler = box with small hole.
+### Three reviews (5/5 each) and 17-2 trainer (3 of 3; block 17-2 complete), day 39, 09:41-10:03
+- Linear 1st order but inhomogen: y' + x²y = 5 (x² as coefficient is allowed; y² is not linear; right side 0 is homogen; y'' is 2nd order). y' + 6xy = 0, y(0) = 2: A = 3x², y = 2e^(−3x²). y' − 2xy = 0: A = −x², y = C·e^(x²).
+- Spring: |F| = k·|x|, x in m: 40·0,05 = 2 N; it always points to the Ruhelage, whatever the movement. ω0 = √(k/m) = √(45/0,2) = 15 s⁻¹.
+- Permanent periodic force from outside: erzwungene Schwingung (right side F0 sin(ωt)); after the Einschwingvorgang the stationäre Schwingung is left: constant amplitude, independent of the start. e^(−0,5·6) = 4,98 %.
+- Huygens: sin δ1 = L1/Hypotenuse = 0,5/0,8: 38,7°. Grenzwinkel: sin δg = n2/n1 for n1 > n2, above it Totalreflexion. Spalt, 1st Minimum: Randstrahlen differ by λ (640 nm); 3rd Minimum, 500 nm, 4 µm: 22,0°. Behind the slit: geometrischer Schatten, some light still gets there. Right hand: fingers in Drehrichtung, Daumen = Drehimpuls.
+- 17-2 trainer: 390 µF, 10 V: 3,9 mC. 14 V, 9 kΩ, 900 µF (τ 8,1 s), 4 s: 14/9·e^(−4/8,1) = 0,949 mA. 50 to 5 V, τ 10 s: 10·ln 10 = 23,0 s.
+## 32-1 Einfache Situationen mit Differentialgleichungen modellieren (day 39; story, 14 scenes)
+### Scenes 1 to 5
+- Differentialgleichung (DGL) = equation that contains the Ableitung of a searched function; the solution is a function, not a number. Goal: from an assumption about the Änderungsrate write the DGL.
+- Natürliches Wachstum: Wachstumsgeschwindigkeit proportional to the Bestand: P' = a·P. Hasen (100: +50, 150: +75): P' = 0,5·P. "Ein Viertel des Bestands pro Stunde": P' = 0,25·P (not 0,25·t, not P + 0,25).
+- General solution P = C·e^(at); C is a FACTOR (not added); the Anfangswert fixes C: spezielle Lösung. P' = 0,2P, P(0) = 500: P(3) = 500e^0,6 = 911. P' = 0,1P, 200 fish, 10 years: 543,66. P' = 0,2P, 300, 4 years: 668.
+- Zerfall: Q' = −a·Q, a > 0. Halbwertszeit: ½Q0 = Q0·e^(−at), Q0 cancels, ln ½ = −at, ln ½ = −ln 2: t½ = ln 2/a (a often called λ), independent of the start value. a = 0,05: 13,86 days; 0,1: 6,93. a = ln 2/t½: 5 days: 0,139 per day. Three times longer t½: a is a third. 80, 40, 20 kg.
+- Directly with Halbwertszeit T: Q(t) = Q0·(1/2)^(t/T). 120 mg, T = 4 h, 6 h: 120·0,5^1,5 = 42,4 mg. T = 5 h, 15 h: 1/8 (halve three times).
+### Scenes 6 to 8 (day 39)
+- Zeitpunkt: divide by the start value, then ln. 200e^(0,1t) = 600: e^(0,1t) = 3, t = 10·ln 3 = 10,99 years. e^(−0,2t) = 1/4: t = 5·ln 4 = 6,93. e^(0,5t) = 7: t = 2·ln 7. 150e^(0,2t) = 750: 8,05. 60e^(−0,1t) = 6: 10·ln 10 = 23,0 days.
+- Newtons Abkühlungsgesetz: T' = −a·(T − U), U = Umgebungstemperatur (constant). Solution T = C·e^(−at) + U, C = T0 − U (difference, not the start temperature). Kaffee 70 °C, room 20, a = 0,2: 50e^(−0,2t) + 20. Tee 90, room 20, a = 0,1: after 10 min 70/e + 20 = 45,75 °C. 85 and 25: 60e^(−0,1t) + 25. Not the temperature but the distance to the room temperature decays.
+- Initial cooling speed: put in T0: −0,05·(80 − 20) = −3 °C per min, later less.
+- Derivation: D = T − U, U constant, so D' = T' = −a·D: ordinary Zerfall, D = C·e^(−at), C = D(0); then add U again. If the room warms up, D' = T' − U', the step D' = T' fails.
+### Scenes 9 and 10 (day 39)
+- Warming up (Eistee 6 °C, room 26 °C, a = 0,1): same equation with the minus; T − U is negative, so T' becomes positive. C = 6 − 26 = −20: T = 26 − 20e^(−0,1t). Milch 5 °C, room 22: C = −17. e^(−at) goes to 0: T only approaches U, never goes past it.
+- When? t = −(1/a)·ln((T − U)/C): subtract U, divide by C, ln, divide by −a. Eistee 16 °C: 10·ln 2 = 6,93 min; from 16 to 21 °C again 6,93 (distance 10 to 5 halves again). Saft 8 °C, room 24, a = 0,1, 20 °C: 24 − 16e^(−0,1t) = 20: 10·ln 4 = 13,9 min.
+### 15 reviews (5/5 each, 75 questions), day 39, 10:04-12:12
+- y' + y = 2x: y = 2(x − 1) + Ce^(−x) (the whole fixed part doubles). y' + y = 6e^(2x): c' = 6e^(3x), y = 2e^(2x) + Ce^(−x). y' + (4/x)y = 0, y(1) = 3: 3/x⁴. y = 3 solves y' + 2xy = 6x; y(0) = 5: 3 + 2e^(−x²).
+- k = mω0² (3 kg, 4 s⁻¹: 48 N/m). ω_d = √(169 − 25) = 12. Resonance without damping: F0·t/(2mω0) = 4·3/(2·0,5·2) = 6 m, grows linearly. 1st Minimum: x proportional to λ (480 nm: 4 mm; 600 nm: 5 mm).
+- L_z = m(x·v_y − y·v_x) = 3(2·4 − 1·1) = 21. L_z < 0: clockwise seen from +z. L = r·p·sin: 3·12·sin 150° = 18. L = mr²ω: double r at the same ω: 4 times; at the same v only double.
+- Elektron from rest, 250 V: v = √(2U·e/m) = 9,38·10⁶ m/s; U ~ v² (5v: 25U). Ablenkung y = U·b²/(4d·U_B): 2,5 mm; three times U_B: a third.
+- Lorentzkraft: r = v/((e/m)B) = 1,71 cm (6·10⁶ m/s, 2 mT); T = 2π/((e/m)B) = 35,7 ns (1 mT). It is the Radialkraft of the circle, does no work: to make faster only the E-field.
+- q = It and v = ℓ/t give qv = Iℓ. Lift a rod: IℓB = mg: 3,92 A (20 g, 0,1 m, 0,5 T).
+- Φ = BA cos θ, θ to the Flächennormale: plane 30° to the field: θ = 60°. Generator: Û = N·B·A·ω = 126 V. Φ = 0,6t: constant 0,6 V. 1 Wb = 1 V s = 1 T m².
+- E0 Myon = 207·0,511 = 105,8 MeV. E_kin = (γ − 1)E0: γ = 3: 1022 keV. γ at 0,5c = 1,15; γ is never below 1. Wien 1893 Verschiebungsgesetz (derived), 1896 Strahlungsgesetz (card says so again).
+- Euler: y' = x − y, y(0) = 2, h = 0,5: 1; 0,75. Needs an Anfangswert. Differenzenquotient (2,5 − 2)/0,2 = 2,5. Residuum = gemessen − berechnet; the plain sum can be 0 though points are far away, so a bad measure.
+### 32-1 scenes 11 to 14 (day 40; story complete, 14 scenes)
+- Gleichgewicht: nothing changes, set the Ableitung to zero. Newton: T = U. General linear equation f' = a·f + b: Gleichgewicht f = −b/a, solution f = C·e^(ax) − b/a. f' = −3f + 15: 5. f' = −0,5f + 20: 40. f' = −2f + 6, f(0) = 10: 7e^(−2x) + 3.
+- Richtungsfeld: at each point put into the DGL, draw a short line with that slope. y' = 3 − y: at y = 1 slope 2, y = 3 slope 0 (waagrecht = Gleichgewicht), y = 5 slope −2. No x in it: all lines in one row (same y) parallel. Solution curves follow the lines and run to y = 3 from above and below. y' = 8 − 4y: waagrecht at y = 2. y' = y − 3: just above 3 it rises, ever steeper, away from 3.
+- Logistisches Wachstum: limited space and food; Sättigungsgrenze G: P' = a·P·(1 − P/G). P small: factor almost 1, like natürliches Wachstum; near G factor almost 0. a = 0,2, G = 400, P = 100: 15. P = G: P' = 0, stays. P over G: bracket negative, P falls to G from above (a 0,1, G 500, P 600: −12; a 0,5, G 200, P 300: −75). Not linear, because multiplying out gives P² (aP − (a/G)P²). P' = a·P has no limit, grows for ever.
+### "What do you still know?" and review (5/5 each), day 40
+- Black body can shine brightly if hot enough (stars almost are black bodies). F = QvB·sin α: 5·10⁻⁶ C, 400 m/s, 45°, 0,2 T: 2,83·10⁻⁴ N. Half C: half τ. y' + x²y = 5 is linear, inhomogen (x² as coefficient allowed). q = 1,0125: 1,25 %. Energiepakete of light = Photonen. Euler x_3 = x0 + 3h.
+### 32-1 last questions (5/5) and summary, review 5/5, day 40, 09:43-09:57
+- 200 mg, Halbwertszeit 3 h, 7,5 h: 2,5 Halbwertszeiten: 200·(1/2)^2,5 = 35,4 mg. P' = 0,3P, P(0) = 80: 80e^(0,3t).
+- Summary: natürliches Wachstum f = C·e^(ax); Zerfall with −a, a > 0; Newton also for warming; Gleichgewicht: Ableitung = 0; logistisch: not linear. Method: think first about the Änderungsrate.
+- Review: empty Kondensator and R in series at 9 V: 9 V at R at once. A Photon always flies with c, cannot stand still. Euler y' = x + y, y(0) = 1, h = 0,1: 1,1; 1,22 (exact 1,2428). Regression (0|1), (2|5), (4|3): b = 4/8 = 0,5. 4000 Fr., 2 %, 3 years: 4000·1,02³ = 4244,83 Fr.
+### 32-1 proof exercise (3 of 3), four reviews (5/5 each), day 40, 09:58-10:33
+- Halbwertszeit derivation: N(t) = N0·e^(−λt); N0/2 = N0·e^(−λT); divide by N0: 1/2 = e^(−λT); ln on both sides: ln(1/2) = −λT; ln(1/2) = −ln 2; divide by −λ: T = ln 2/λ. Start amount drops out, so T is always equally long. Wrong: λ·ln 2 (you divide by λ); 1/(2λ) (ln 2 is not 1/2).
+- Newton derivation: T' = −a(T − U). Look at the difference D = T − U; derive (U constant): D' = −a·D; so D = C·e^(−at); T(0) = T0 gives C = T0 − U (not T0); add U: T = U + (T0 − U)·e^(−at). Not the temperature decays exponentially but the difference to the surroundings.
+- Reviews: 47 kΩ, 20 µF: τ = 0,94 s. τ = 2 s, 250 µF: R = 8 kΩ. 15 V, 3 kΩ, U_C = 9 V: I = 6/3000 = 2 mA. Current at 20 % of I0: U_C = 80 % of U0 (shares add up to 100 %). 5 eV: 248 nm. λ = 300 nm: p = h/λ = 2,21·10⁻²⁷ kg m/s.
+- Sum of residuals is 0 for every b if a = ȳ − b·x̄, so it picks no single line. Sparplan row (nachschüssig): old Stand·q + Einzahlung, 6000 at 4 % + 700 = 6940; (Stand + Einzahlung)·q is wrong. 8 × 900, Endwert 7724,67: Zins 524,67. l_71 = l_70 − d_70 = 72500 − 1900 = 70600. Old Periodentafel is inexact because people live longer today.
+### 32-1 block exam (16/16, day 40, 10:34-10:56)
+- 500e^(0,2t) > 3000: t = ln 6/0,2 = 8,96 years. f' = −f + 4: 4. 12 kg, after two Halbwertszeiten 3 kg. Cake 100 °C, room 15 °C: 85e^(−at) + 15. a = 0,17: ln 2/0,17 = 4,08 days. Joghurt 4 °C, room 25 °C, a = 0,1, warmer than 15 °C: 25 − 21e^(−0,1t) = 15, t = ln 2,1/0,1 = 7,42 min.
+- Logistic a = 0,01, G = 1000, P = 1200: P' = −2,4, falls. f' = −2f + 8: C·e^(−2x) + 4. "Rate is 0,2 times the Bestand", 700: 700e^(0,2t). 400e^(0,3·10) = 8034,21.
+### 32-1 trainer (3 of 3; block 32-1 complete) and two reviews (5/5 each), day 40, 10:57-11:15
+- Room 20 °C, start 75 °C: C = 55. 60 °C, room 25 °C, a = 0,1: 35e^(−0,1t) + 25. 80 °C, room 15 °C, a = 0,1, until 30 °C: t = ln(65/15)/0,1 = 14,66 min.
+- Kondensator: R·I + U_C = U0, I = C·U_C' gives τ·U_C' + U_C = U0; at U_C = 0: U_C' = U0/τ (steepest at the start). 12,6 V of 20 V = 63 %, so 0,6 s = τ; with 3 kΩ: C = 200 µF.
+- Light presses on a mirror and on a black surface: Photonen give off Impuls both times (no Ruhemasse needed). E = p·c: 1,5·10⁻²⁷ gives 4,5·10⁻¹⁹ J.
+- Rate for Endwert 15 000, 2 %, 6 years: 15000·0,02/(1,02⁶ − 1) = 2377,89. Double time, same goal: Rate less than half (Zins works longer). Annuität must be more than S0/n (30 000 : 6 = 5000). R = S0·(i + anfängliche Tilgung): 250 000·0,04 = 10 000.
+### Five repetition exercises, day 40, 11:16-11:46: 25-2 guess (3 of 3), 17-1 explain (1.5 of 2), 19-2, 19-3, 26-1 rearranging (3 of 3 each)
+- Unschärfe for an electron: Δv = h/(4π·m·Δx): 1 nm: 57,9 km/s; 0,1 nm: 579 km/s; 0,05 nm: 1160 km/s. The narrower the place, the more unsharp the speed; that is why the electron does not fall into the Kern.
+- Vorwiderstand (block's words): Widerstand, der den Einschaltstrom begrenzt, weil der leere Kondensator wie ein Kurzschluss wirkt. RC-Glied: Schaltung aus R und C in Reihe.
+- Rearranging, from outside to inside (plus is undone by minus, times by divided, square by root): a letter in the Nenner: first times this letter. r = mv/(QB): B = mv/(Qr), v = rQB/m. QvB = mv²/r: r = mv/(QB). F = μ0·l·I1·I2/(2πr): r = μ0·l·I1·I2/(2πF). F = mg + IlB: I = (F − mg)/(lB) (first minus mg). hc/λ = E: λ = hc/E. hf = E/n²: n = √(E/(hf)).
+### Three repetition exercises, day 40, 11:47-12:09: 03-1 guess, 40-1 guess (3 of 3 each), 17-2 explain (2 of 2)
+- Ambulanz (c = 340 m/s, km/h first : 3,6): 700 Hz, 120 km/h away: 638 Hz; 400 Hz, 100 km/h towards: 436 Hz; 440 Hz, 140 km/h towards: 497 Hz. When it passes you hear the jump from higher to deeper; the tone of the siren itself does not change.
+- 3000 Fr., 20 years, 3 % with Zinseszins: 5418 Fr. Exponential growth is overestimated at the start and underestimated in the long run. Part of a year: 2000 Fr., 2 %, 7 months: 40·7/12 = 23,33 Fr.; 9000 Fr., 1,5 %, 3 months: 33,75 Fr.
+- Entladen (block's words): Ein geladener Kondensator gibt seine Ladung über einen Widerstand ab. Zählpfeil: festgelegte Bezugsrichtung für den Strom; mit der Laderichtung ist der Entladestrom negativ.
+## 34-1 Resultate einer Modellberechnung interpretieren (day 41; story, 12 scenes)
+### Scenes 1 to 6
+- Read a model T(t) = 20 + 60e^(−0,1t): Anfangswert: put t = 0 (e^0 = 1): 80. Grenzwert for t → ∞: the e-part goes to 0, so 20 (room temperature). It is never exactly reached, because e^(−0,1t) is never null. T(t) = 22 + 58e^(−0,05t): limit 22. Oven 18 + 162e^(−0,02t): start 180 °C.
+- Beschränktes Wachstum: B'(t) = k(S − B(t)). S = Schranke (waagrechte Asymptote). S − B(t) = Sättigungsmanko, the distance to the Schranke. Änderungsrate proportional to it: fastest at the start, then slower and slower. S = 100: at 20 grows 8 per hour, at 60 only 4 (half distance, half rate).
+- Start under S: rises (cold drink gets warm: nach oben beschränkt). Start over S: falls streng monoton to S (hot drink: nach unten beschränkt). B0 = 90, S = 60: falls towards 60. Bigger k: nearer faster. S = 0: normal exponential decrease B0·e^(−kt).
+- Solution: B(t) = S − (S − B0)·e^(−kt). Eistee 5 °C in 25 °C, k = 0,2: 25 − 20e^(−0,2t), after 5 min 17,6 °C. Saft 10 °C: 25 − 15e^(−0,2t). S = 200, B0 = 50, k = 0,3: 200 − 150e^(−0,3t). Test with t = 0 and big t.
+- Anfangsrate: B'(0) = k(S − B0) = slope right at the start. Sign: minus means decrease. Unit: Grösse pro Zeit (cm/h). 0,5(40 − B), B0 = 0: 20. 0,2(30 − B), B0 = 10: 4. Kaffee 85 °C, room 20, k = 0,04: −2,6 °C/min. Find k: 5 = k(80 − 30): 0,1 per week.
+- When is a value reached: isolate the e-part, then ln. 20 + 60e^(−0,1t) = 50: 10·ln 2 = 6,93 min. 100 − 80e^(−0,2t) = 60: 5·ln 2 = 3,47 h. Kuchen 20 + 140e^(−0,05t) = 55: 20·ln 4 = 27,7 min. 90 % of the Schranke for 500(1 − e^(−0,1t)): 10 % missing, 10·ln 10 = 23,0.
+### Scenes 7 to 12 (day 41; story complete, 39 of 39, last questions 5/5; block exam still open)
+- Find k: distance (Sättigungsmanko) halves every 4 min: e^(−4k) = 0,5, k = ln 2/4 = 0,173 per min. From one Messwert: Suppe 80 °C, room 20, after 5 min 50 °C: distance 60 to 30, k = ln 2/5 = 0,139. Tee 90 °C, room 20, after 10 min 55 °C: k = ln 2/10 = 0,069. Thermosbecher: halving in 40 instead of 4 min: k a tenth. Slower cooling = smaller k.
+- In equal intervals the distance to the Schranke shrinks to the same fraction. 60 to 20 in 6 min: after 12 min 6,7. 80 degrees over the room (20 °C), after 5 min 60 over: after 10 min 45 over = 65 °C (do not forget to add the room).
+- Near the Schranke: 100 − 80e^(−0,2t) at t = 30: 99,8, not 100. If the calculator shows exactly 100 (t = 200), the display is rounded, the value is just below.
+- Logistisch: f' = k·f·(G − f), needs many f and much free Platz G − f. Fastest at f = G/2 (Wendepunkt), greatest rate kG²/4. G = 3600: at 1800. Rate at G/4 and 3G/4 is equal (symmetric to the Wendepunkt). G = 500, k = 0,0004: 25 per hour; G = 200, k = 0,001: 10.
+- When: t_W = ln(G/f(0) − 1)/(kG). G = 500, f(0) = 50, k = 0,0004: ln 9/0,2 = 11,0 h. G = 600, f(0) = 100, k = 0,0005: ln 5/0,3 = 5,4 h.
+- Stationäre Lösungen = Gleichgewichte: constant, f' = 0: f = 0 and f = G (0,001f(750 − f): 0 and 750).
+- Reality check: exponential model says 5000 Bakterien, the Schale holds 2000: it fails at Sättigung, take a logistic model. For small f logistic is nearly exponential (G − f ≈ G, f' ≈ kG·f). 40 Kunden doubling monthly, village of 3000: 40·2⁸ = 10 240 is calculated right but impossible.
+- Every result needs unit, Antwortsatz and Realitätscheck.
+### "What do you still know?" and reviews (all right), day 41, 09:09-09:53
+- Emissionsgrad ε: number 0 to 1, what part of the Schwarzkörperstrahlung a real body gives off; grauer Körper: the same for all wavelengths. Quantenobjekt has only an Aufenthaltswahrscheinlichkeit (|ψ|²), a classical particle does not. Elektron λ 0,50 nm: v = h/(mλ) = 1,45·10⁶ m/s. Teilchen B 4 times mass, half speed: λ 100 to 50 pm.

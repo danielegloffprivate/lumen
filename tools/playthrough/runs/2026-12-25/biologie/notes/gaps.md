@@ -196,3 +196,14 @@
 - Day 28, 09:00-10:12, B96 story and reviews: nothing asked that was not taught before. Genotype signs (Aa, xY) and the Kreuzungsschema came from B95. Did not hurt.
 - Day 28, 10:13-10:47, B96 exercise and exam, 10 reviews: nothing asked that was not taught before.
 - Day 28, 10:48-11:01, 15 reviews: nothing asked that was not taught before.
+- Day 28, 11:03-12:33, B97 story and 45 reviews: nothing asked that was not taught before; every question could be answered from the scene or older blocks. Did not hurt.
+- Day 28, 12:35-13:29, B97 exercise and exam, repeats B71 and B95, 15 reviews: nothing asked that was not taught before.
+- Day 28, 13:30-14:19, 35 reviews, repeat B73, B98 scenes 1-2: nothing asked that was not taught before.
+- Day 29, 09:00-09:56, B98 scenes 3-8 and exercise, 15 reviews: nothing asked that was not taught before.
+- Day 29, 10:12, B98 exam: "9 : 3 : 3 : 1" stands in two wrong options (Q13, Q14), the ratio was not taught in B98 (probably comes later, b). Did not hurt.
+- Day 29, 10:19-10:50, 20 reviews, B99 scenes 1-2: nothing asked that was not taught before. The ratio 9 : 3 : 3 : 1 is the topic of B99, so it does come later (b).
+- Day 29, 10:51-12:07, B99 scenes 3-11 and 35 reviews: nothing asked that was not taught before. Only the 6 Phänotypen (scene 11, practice 2: 3 colours x 2 forms) had to be worked out by oneself; that was possible from the scene.
+- Day 29, 12:07-12:57, B99 exercise and exam, 20 reviews: nothing asked that was not taught before.
+- Day 29, 12:57-14:26, B99 trainer, B100 scenes 1-8, 40 reviews: nothing asked that was not taught before.
+- Day 30, 09:01-09:53, B100 scenes 9-10, 15 reviews, 3 repeats (B70, B98, B74): only small: B74 clue task 2 starts with "Ich enthalte Eisen" (Leghämoglobin), the iron is not in my B74 notes (a, or my notes missed it). Solved with clue 2, hardly hurt.
+- Day 30, correction: the repeats were B69 (not B70), B98, B74.

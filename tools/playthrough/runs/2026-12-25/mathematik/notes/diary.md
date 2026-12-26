@@ -98,3 +98,11 @@ Felt safe but long and monotonous: a whole day of old things while the B46-2 exa
 - Day 36, 11:14–13:32 (day still open): trainer B46-2 3/3 (block complete), story B51-1 39/39 with last 5/5, reviews 45/45, repetition B69-1 3/3. Felt easy, much of B51-1 was known from B45-2. Hardest: |x−2|+|x+2|=10 and fractions as powers.
 - Correction day 36, 11:14–13:32: reviews were 50/50 (10 rounds of 5), not 45/45 (also in the knowledge heading and gaps line).
 - D36 (end), 13:33–14:17: repetition B17-2 "Hit the curve" (3/3), explain B71-1 (2/2), repetition B17-1 proof (3/3), reviews (15/15). Lumen's day total: 5 h, 178 of 178 right, 1 exam passed, 1 story finished. Felt easy; the same proof three times was dull, the curve tasks were good thinking. 85 of 98 blocks. Tomorrow: workshop B51-1.
+
+## Day 37 (02.02.27), 4 h 59 min
+B51-1 exercise, exam (18/18) and trainer; B51-2 story, exercise, exam (19/19), its trainer is still open. Repetitions B76-1, B56-1, explain B46-2; about 125 review questions, 1 skipped by mistake, the rest right. 2 exams passed, 0 failed. It felt easy; what tired me was the number of reviews, not the new content.
+Day 38 (03.02.27): 4 h 31 min. Trainer B51-2 and B77-1 (B77-1 complete, 88 of 98 blocks), story, exercise and exam B77-1 (19/19), story B77-2 (32/32, last questions 5/5), 100 review questions. 202 of 202 answers right.
+Felt easy and clear; two circles is mostly comparing d with r1+r2 and |r1−r2|. Hardest: the long formula for the Potenzgerade. Tiring: a review after every second scene, always the same topics, and the same numbers three times in one story.
+## Day 39 (04.02.27), 3 h 59 min
+Blocks: B77-2 complete, B75-1 story, exercise and exam done (trainer open). Exams B77-2 19/19 and B75-1 19/19, both passed. 155 of 155 answers right.
+Calm, nothing hard; very many review rounds between the scenes, which felt long.

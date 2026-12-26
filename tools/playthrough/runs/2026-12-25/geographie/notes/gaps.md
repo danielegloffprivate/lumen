@@ -173,3 +173,15 @@
 - D27 09:41-11:28: 45 review questions and story b79 (28/28 + 5/5): no gap, everything stood in my notes or in the scene.
 - Correction D27 09:41-11:18: 60 review questions (12 rounds of 5), not 45; no gap in any.
 - D27 11:29-12:06: 14 review questions, exercise b79 (3/3), exam b79 (14/14): no gap; words "tripolar/bipolar" (exam Q1) appear in my notes only as "drei Pole / zwei", easy to work out.
+- D27 12:07-12:49 story b80 (34/34 + 5/5): no wrong answer. Abbreviations used without being written out: NAFTA (sc1; b77 taught it, no harm), IFPRI (sc4, asked with a number in the practice; never explained as far as my notes show, a), WFP and FAO (sc8, no full name, a), GATT only as a name in the feedback (a). Very small; the tasks work without them.
+- D28 09:00-09:56: 30 review questions, exercise b80 (3/3), refreshers b69 (3/3), b77 (1.5/2), b66 (3/3): no gap, all in my notes or easy to work out. Half point in b77 "Subvention" was my own: I named only direct payments, not tax relief and cheap credit.
+- D28 09:57-10:47: 30 review questions (6 rounds), refreshers b67 (3/3) and b49 (3/3): no gap, all in my notes, in baseline or easy to work out.
+- D28 10:48-11:24: refresher b50 (3/3), 10 review questions, exam b80 (15/15): no gap.
+- D28 11:25-11:40: 15 review questions (3 rounds, 15/15): no gap.
+- D28 11:41-12:49: refreshers b02 (3/3) and b79 (2/2), 40 review questions (8 rounds, all right), story b81 sc1-2 (7/7): no gap. The first question of b81 sc1 asks what globalisation is before it is defined; easy to answer from baseline and by elimination (very small, b).
+- D29 09:00-10:08: story b81 sc3-10 and last questions, 25 review questions, all right: no real gap. Very small (a): MERCOSUR and "Asienkrise" are only names in b81 (sc5, sc10), never explained there; the tasks work without it.
+- D29 10:09-12:07: exercise b81 (3/3), exam b81 (12/12), 58 review questions (12 rounds), story b82 (32/32, last questions 5/5), all right: no real gap. Very small (a): b82 sc9 names "Sonderziehungsrechte" only as the IWF's own unit, without saying what they are; no task needs it so far.
+- D29 12:08-12:31: refreshers b71, b80, b70, b73 (11/11): no gap.
+- D30 09:00-09:30: exercise b82 (3/3), refresher b72 (3/3), 15 review questions (3 rounds, all right): no gap.
+- D30 09:30-10:24: 7 review rounds (35 questions), refreshers b51 (3/3), b81 (2/2), b52 (3/3), all right: no gap.
+- D30 10:24-11:14: refreshers b08, b05, b06 (3/3 each), 9 review questions, exam b82 (15/15), all right: no gap.

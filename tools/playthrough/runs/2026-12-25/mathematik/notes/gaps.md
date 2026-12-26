@@ -186,3 +186,14 @@
 - D36 13:34–14:17 repetition B17-2 (3/3), explain B71-1 (2/2), B17-1 proof (3/3), reviews (15/15): nothing expected that was not taught before. Did not hurt.
 - D37 09:00–09:06 exercise B51-1 (3/3): nothing expected that was not taught before. Did not hurt.
 - D37 09:06–10:00 B51-1 exam (18/18), trainer (3/3), reviews (20/20): nothing expected that was not taught before. Did not hurt.
+- D37 10:01–12:20 story B51-2 (52/52, last 5/5), reviews (60/60): nothing expected that was not taught before. Did not hurt.
+- D37 12:22–13:16 repetition B76-1 (3/3), reviews (9 right, 1 skipped by mistake), exercise B51-2 (3/3), exam B51-2 (19/19): nothing expected that was not taught before. Did not hurt.
+- D37 13:18–14:08 reviews (30/30), explain B46-2 (2/2), repetition B56-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D37 14:10 – D38 10:59 reviews and warm-up (50/50), trainer B51-2 (3/3), story B77-1 (41/41, last 5/5): nothing expected that was not taught before. Did not hurt.
+- D38 11:01–11:54 exercise B77-1 (3/3), exam B77-1 (19/19), reviews (20/20): nothing expected that was not taught before. Did not hurt.
+- D38 11:55–13:44 trainer B77-1 (3/3), story B77-2 (32/32, last 5/5), reviews (35/35): nothing expected that was not taught before. Did not hurt.
+- D39 09:00–09:46 exercise B77-2 (3/3), reviews (10/10), exam B77-2 (19/19): nothing expected that was not taught before. Did not hurt.
+- D39 09:47–09:53 review (5/5): nothing expected that was not taught before. Did not hurt.
+- D39 09:54–11:46 reviews (40/40), trainer B77-2 (3/3), story B75-1 (27/27, last 5/5): nothing expected that was not taught before. Did not hurt.
+- D39 11:47–12:57 reviews (20/20), repetition B73-2 (3/3), exercise B75-1 (3/3), explain B77-1 (2/2), exam B75-1 (19/19): nothing expected that was not taught before. Did not hurt.
+- D39 12:58–13:12 reviews (10/10): nothing expected that was not taught before. Did not hurt.

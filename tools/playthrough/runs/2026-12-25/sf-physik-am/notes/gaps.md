@@ -223,3 +223,16 @@
 - D36 12:55 to D37 09:39: 43-2 explain, 30-1 block exam (19 questions), "What do you still know?", two reviews: no gap, everything was taught.
 - D37 10:56 17-1 scene 7: "Der Strom ist die Änderung der Ladung, I = C·U_C'" is stated in one sentence and used for the derivation. That current is charge per time (I = Q') is not in my notes from any earlier block, and the step Q = C·U_C, so Q' = C·U_C', is not shown (Q = C·U_C itself comes back only in scene 10). (a). Small: the question only needs the finished equation τU_C' + U_C = U0, so it was solvable.
 - D37 09:40 to 11:25: five reviews, one single review question, 30-1 trainer, rest of the 17-1 story: no further gap.
+- D37 11:27 to 12:16: seven repetition exercises (18-1, 27-1, 38-1, 31-1, 41-1, 42-2, 41-2): no gap.
+- D37 12:17 to D38 09:28: 23-1 explain, 42-1, 24-1, 45-1 exercises, 17-1 proof, "What do you still know?", one review: no new gap. Only the Wrack question (07-3) again without its data (see issues).
+- D38 09:29 to 10:19: four reviews, 17-1 block exam: no gap, everything was taught.
+- D38 10:20 to 11:28: 17-1 trainer, three reviews, 17-2 story (9 scenes, last questions): no gap. ln, e-function and Trennung der Variablen were all taught before; the derivation is written out step by step.
+- D38 11:39 30-1 explain, task 2: "Explain Störfunktion": the word is not in my notes of the 30-1 story (there only "b(x)", "right side", "inhomogen"). Presumably (a) or shown only in passing. Small: guessed "right side b(x)", which was right.
+- D38 11:29 to 12:19: eight repetition exercises (43-1, 30-1, 11-1, 45-2, 25-1, 01-1, 22-1, 42-2): no gap except the word "Störfunktion" above.
+- D38 12:20 to D39 10:03: 40-3 slopes, 17-2 curve, "What do you still know?", 17-2 block exam (18/18), three reviews, 17-2 trainer: no gap, everything was taught. Only the Wrack question (07-3) again without its data (known).
+- D39 10:04 to 12:20: 15 reviews, 32-1 story scenes 1 to 10: no gap, everything was taught.
+- D40 09:33 32-1 scene 13, practice 2: gap word "logistisches (Wachstum)": the scene never says the word before asking for it (only Sättigungsgrenze, formula); it is in the Intro goals and was seen in 31-1 as "logistic". (a for the scene) Small, solved from memory.
+- D40 09:58 to 10:56: 32-1 proof exercise, four reviews, 32-1 block exam (16/16): no gap, everything was taught.
+- D40 10:57 to 11:46: two reviews, 32-1 trainer, five repetition exercises (25-2, 17-1, 19-2, 19-3, 26-1): no gap, everything was taught.
+- D40 11:47 to 12:09: 03-1 and 40-1 guess, 17-2 explain: no gap, everything was taught.
+- D41 09:00 to 10:25: 34-1 story complete (12 scenes, last questions), "What do you still know?", four reviews: no gap, everything was taught. Only the Wrack question (07-3) again without its data (known), solved from my notes.
