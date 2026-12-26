@@ -95,3 +95,5 @@ Day 25, part five (13:30-14:21, 51 min): 4 review rounds (20/20), repeats B65 ch
 - Felt easy, Erbkrankheiten with patients were interesting. Tiring: the many review rounds, mostly gaps on blood, lung and Abwehr I know by now. B93 exam still open.
 - Day 29 (25.01.27), 09:00-14:26, 5 h 5 min in the app: B98 finished (exam 15/15), B99 whole (story 34/34, exercise, exam 18/18, trainer 3/3), B100 begun (scenes 1-8 of 10). 2 exams passed, app says 265 of 265 right.
 - Felt easy; the scenes of B100 with me as the Ribosom are clear. Hardest: gegenläufige Anticodons and the 2-Basen code (2^5). The many reviews and repeated questions were tiring.
+Day 30 (26.01.27), 09:00-13:11, app limit reached ("Everything for today is done"). B100, B101, B102 complete (exams 15/15 each), B103 story done (23/23 + 5/5). No mistakes in the whole of the last hour; 15 reviews earlier.
+Felt easy, the Leseraster was the most interesting part. Ordering the virus steps helped to get lytic and lysogenic clear. Only tiring: the same questions again and again.

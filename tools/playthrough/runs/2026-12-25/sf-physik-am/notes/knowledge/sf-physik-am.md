@@ -1898,3 +1898,100 @@
 - Every result needs unit, Antwortsatz and Realitätscheck.
 ### "What do you still know?" and reviews (all right), day 41, 09:09-09:53
 - Emissionsgrad ε: number 0 to 1, what part of the Schwarzkörperstrahlung a real body gives off; grauer Körper: the same for all wavelengths. Quantenobjekt has only an Aufenthaltswahrscheinlichkeit (|ψ|²), a classical particle does not. Elektron λ 0,50 nm: v = h/(mλ) = 1,45·10⁶ m/s. Teilchen B 4 times mass, half speed: λ 100 to 50 pm.
+### 34-1 guess (3 of 3) and eight repetition exercises (all right), day 41, 10:26-11:18
+- 34-1: new song in a school, B' = k(S − B), S = all people. S 700, B0 35, k 0,3, 7 days: 700 − 665e^(−2,1) = 619. S 300, B0 30: k 0,3, 4 days: 219; k 0,15: 152. Fast at first, then flat: fewer and fewer who don't know it yet.
+- Rearrange from outside to inside; the opposite of the square is the root. L = mr²ω: r = √(L/(mω)). E = ½Jω²: ω = √(2E/J). L = ½nλ: λ = 2L/n. f = nv/(2L): L = nv/(2f).
+- λ = c/f (not c·f): 100 m/s, 2 Hz: 50 m; high Frequenz = short wave.
+- Zufallsauswahl: same Ziehungschance for each element; Vorlieben of the chooser don't distort; often aufwendig und teuer, then Quotenstichprobe. 20 of 2000: Auswahlsatz 1 %.
+- Gleichphasig: amplitudes add (8 + 8 = 16 mm); 180° verschoben: subtract (5 − 3 = 2). Δs/λ = 1: Maximum.
+- E = Δm·931,5 MeV/u: 4 H to He, 0,0276 u: 25,7 MeV; Uranspaltung 0,186 u: 173,3 MeV. A chemical reaction gives only a few eV per molecule, about a million times less.
+- ŷ_i ("y Dach i") = a + b·x_i = computed value of the line at x_i (not an Amplitude like ŝ); y_i is measured. Anfangswert = known function value at the start.
+### Seven repetition exercises, day 41, 11:21-12:14 (06-1 proof 2 of 3 at the first go, all others all right)
+- 46-1 trainer: 81 = 3·25 + 6. 27, 18: ggT 9, kgV 27·18/9 = 54. ggT(180, 54, 78): first ggT(180, 54) = 18, then ggT(18, 78) = 6.
+- 06-1 Brechungsgesetz after Huygens, both waves share the piece s of the Grenzfläche: sin δ₁ = c₁t/s; sin δ₂ = c₂t/s (same time); divide the first by the second (t and s cancel): sin δ₁/sin δ₂ = c₁/c₂; put in c₁ = c/n₁, c₂ = c/n₂: = n₂/n₁; über Kreuz: n₁ sin δ₁ = n₂ sin δ₂. Each angle belongs to the Brechungsindex of its own Stoff. Big n = slow wave = smaller angle to the Lot. Angles are measured to the Lot, so Sinus, not Cosinus. Luft 20° into Diamant (n 2,42): sin β = sin 20°/2,42 = 0,141, β = 8,1°.
+- 02-1: 40 N/m, 300 g: T = 2π√(m/D) = 0,54 s; 4 times the mass = double T; the Auslenkung does not matter. Damped: always loses the same Anteil, not the same Betrag: 60·0,95⁷ = 41,9 cm; 10·0,85⁹ = 2,3 cm.
+- 02-2 words: Erregerfrequenz ω = Kreisfrequenz of the outer force F₀ sin(ωt). Resonanzfrequenz ω_R = √(ω₀² − 2δ²) = greatest Amplitude. Phasenverschiebung φ = delay of the Auslenkung behind the force: 0° (tief), 90° (Resonanz), 180° (hoch). Gütefaktor Q = 1/(2D), Lehrsche Dämpfung D = δ/ω₀. Stationäre Schwingung = what stays after the Einschwingen, with the Erregerfrequenz, does not depend on the start.
+- 40-2 effektiver Jahreszins: i_rel = i/m; factor 1 + i_rel; hoch m (never times m); minus 1. 12 % halbjährlich: 1,06² − 1 = 12,36 %. 6 % monatlich: 1,005¹² − 1 = 6,17 %. 8 % halbjährlich: 8,16 %.
+- 33-1: Polygonzug = Streckenzug of the joined Euler points, a Näherung of the Lösungskurve. Integralkurve = graph of a solution; in each of its points it has the Steigung given by the Richtungsfeld.
+- 19-1 speed of an Elektron starting at rest through U: F = eE; W = eEd; E·d = U, so W = eU; eU = ½mv²; v² = 2eU/m; v = √(2eU/m). The distance of the plates drops out, only U counts. eE = ½mv² is wrong (force against energy).
+### 34-1 block exam (16/16) and trainer (3 of 3; block 34-1 complete), two reviews, day 42, 09:00-09:59
+- B(t) = 54 − 12e^(−0,5t) = 51: e-part 1/4, t = 2·ln 4 = 2,77 h. 40(1 − e^(−0,5t)) at 10 h: 39,7, just below the limit. Unit of T'(0): °C/min. G = 1000, f(0) = 10, k = 0,0005: fastest after ln 99/0,5 = 9,2 days. Manko halves every 7 min: k = 0,099 per min.
+- Drink 56 °C, room 24, after 5 min 40: distance 32 to 16, k = ln 2/5 = 0,139; after 10 min 24 + 8 = 32 °C.
+- Tee and room: with D = T − U is D' = T' only for constant U; if the room warms, D' = T' − U'. "Um ein Viertel des Bestands" per hour: P' = 0,25P. Störfunktion = the term b(x) on the right that does not depend on y.
+- Beugungsminimum of electrons: sin α = λ/Δx: 150 pm, 0,5 nm: 17,5°; for 30° with 100 pm the Spalt is 200 pm. Shorter light sees the place sharper, but pushes the electron harder (Photon h/λ).
+### Review 4/4, day 42, 10:00-10:04
+- Δp ≈ h/Δx: Spalt 2,0·10⁻¹⁰ m: 3,313·10⁻²⁴ kg m/s. Δv ≥ h/(4πmΔx): heavy body, small Δv. Wellenpaket = wave strong only in a limited area: place quite sharp, Impuls not. One single Wellenlänge, endless wave: Impuls sharp (p = h/λ), Ort completely unscharf.
+## 39-1 Vertrauensintervall für die Erfolgswahrscheinlichkeit (day 42; story, 11 scenes)
+Goal: from n and k a 95-%-Vertrauensintervall with the Normalapproximation.
+### Scenes 1 to 4
+- Punktschätzung p̂ = k/n (Treffer / Befragte). 100 of 400: 0,25; 150 of 500: 0,3; 15 of 250: 0,06. It almost never hits the wahre Anteil p exactly: p is fixed, the Stichprobe is random, another Stichprobe gives another p̂. So an interval too.
+- Standardfehler = Streuung of p̂ = √(p̂(1 − p̂)/n). n 2500, p̂ 0,2: 0,008; n 400, p̂ 0,5: 0,025; n 100, p̂ 0,2: 0,04. Same n: biggest at p̂ = 0,5 (0,25 against 0,1·0,9 = 0,09).
+- 95-%-Wald-Intervall (= Normalapproximation): p̂ ± c·√(p̂(1 − p̂)/n), c ≈ 1,96. Between the limits lie 95 % of the Fläche of the bell curve. p̂ 0,2, SF 0,008: [0,18432; 0,21568]. n 900, k 90: SF 0,01, upper 0,1196. n 400, k 80: SF 0,02, lower 0,1608.
+- Faustregel: only if k ≥ 50 AND n − k ≥ 50. n 1000, k 970: no (n − k = 30).
+- Backwards: Mitte = p̂, halbe Breite = Fehlerschranke E. [0,42; 0,48]: p̂ 0,45, E 0,03. [0,6; 0,7]: E 0,05. [0,12; 0,2]: p̂ 0,16. n 1000, [0,32; 0,38]: p̂ 0,35, k = 350.
+### Scenes 5 to 11 (day 42)
+- n under the Wurzel: E shrinks with 1/√n. Half E: 4 times n; a third: 9 times (200 at 0,06: 1800 at 0,02); a fifth: 25 times.
+- Nötiger Umfang n ≥ c²·p̂(1 − p̂)/E², always aufrunden. p̂ 0,5, E 0,05: 384,16, so 385. p̂ 0,2, E 0,05: 245,9, so 246.
+- k < 50 (or n − k < 50): take Clopper-Pearson (from the Rechner). n 400, k 20: Wald [0,0286; 0,0714], CP [0,0308; 0,0762]: not symmetric, reaches further up. n 500, k 30: CP. n 300, k 240 and n 200, k 90: Wald ok.
+- Wald is bad for small numbers: n 100, k 1: 0,01 ± 0,0195, lower limit below 0 (impossible), because it goes the same distance both ways. It also often hits p less often than promised.
+- Wilson: only a Näherung, but more exact than Wald; extra terms with c²/n, for big n almost the same as Wald (n 20 000: about 0,0002). Agresti-Coull: also only a Näherung.
+- Clopper-Pearson = exakt, straight from the Binomialverteilung; keeps the Niveau surely for each p; price: rather wider than needed = konservativ.
+- k = 0: lower limit 0, upper still positive (n 100: about 0,036; n 1000: smaller, still positive). Nobody defekt does not prove p = 0.
+- Meaning of 95 %: the Verfahren catches the true p in about 95 % of many repetitions. p is fixed, the limits are random. NOT "with 95 % p lies in this one interval". 200 intervals: about 10 miss.
+### 39-1 Remember page (day 42; story complete, 37 of 37, last questions 5/5; block exam still open)
+- Correction to scenes 3: the screen only says "95 % der Fläche" lie between the limits; "bell curve" was my own word.
+- Wald: c = Φ⁻¹(1 − α/2), for 95 % c ≈ 1,96 (Φ, α were not explained in the scenes). Normalapproximation with small k or n − k: interval can be too short or have limits under 0 or over 1. Clopper-Pearson guarantees at least the Niveau γ, but konservativ. Bigger n = narrower.
+### Eight repetition exercises, day 42, 10:59-11:53 (all right)
+- 12-1 trainer: L = r·p·sin θ: r 4, p 12, 30°: 24. L_z = r_x·p_y − r_y·p_x: r (−2,5,0), p (4,1,0): −22. r (3,3,0), p (0,0,−3): L = (−9; 9; 0).
+- 09-1 explain: F-s-Diagramm = Kraft over the Weg, area under the graph = Arbeit. Linienintegral = Aufsummieren of F·dr along a way, gives the Arbeit when the force changes.
+- 09-2 explain: Radialfeld = field of a Punktladung, strength falls with 1/r². Elektronvolt = energy an Elementarladung gains through 1 V, 1,602·10⁻¹⁹ J.
+- 06-2 guess: width of the bright middle spot behind a slit = 2·λ·L/b: 650 nm, 0,2 mm, 3 m: 19,5 mm; 450 nm, 0,2 mm, 2 m: 9 mm; 532 nm, 0,1 mm, 3 m: 31,9 mm. Narrower slit = wider spot.
+- 30-1 trainer: y' + 4y = 0, y(0) = 2: 2e^(−4x). y' + 2y = 8, y(0) = −1: 4 − 5e^(−2x). y' + (4/x)y = x, y(1) = −1, x > 0: c' = x⁵, y = x²/6 − (7/6)x^(−4).
+- 28-2 slopes: x(t) = sin(2t): v = 2cos(2t); v = 0 at the Umkehrpunkt, biggest Tempo through the Ruhelage. f = −x³: f'(1) = −3 = limit of the Sekantensteigung for h to 0 (never put in h = 0).
+- 08-2 mistake: a_r = v²/r (don't forget the square): 9 m/s, 4 m: 20,25 m/s²; 4 m/s, 5 m: 3,2 m/s². v = 2πr/T (divided by T, not times): 10 m, 2 s: 10π m/s.
+- 08-3 trainer: 60 N at 60°: F_x 30, F_y 51,96 N. (−3;−3) + (−5;−2) = (−8;−5), Betrag 9,43 N. 40 N horizontal and 50 N at 60°: (65; 43,30), 78,10 N.
+### 39-1 proof exercise (3 of 3), day 43, 09:01-09:10
+- Order: p̂ = k/n; SE = √(p̂(1 − p̂)/n); halbe Breite d = 1,96·SE; abtragen both sides. n 100, k 50: SE 0,05, d 0,098, [0,402; 0,598]. n 500, k 350: 0,7; SE 0,0205; [0,66; 0,74]. n 200, k 50: 0,25; SE 0,0306; [0,19; 0,31].
+- Typical errors: forget the factor 1 − p̂, forget the Wurzel, take only one SE instead of 1,96.
+### 39-1 block exam (16/16, day 43, 09:23-09:45) and two reviews (5/5 each)
+- n 600, k 320: 0,5333. n for E ≤ 0,02 at p̂ 0,5: 2401. n 900 to 3600: half Breite 0,03 to 0,015. n 1800, k 990: [0,5270; 0,5730]. p̂ 0,6, n 1000: SE 0,0155. The 95 % belong to the Verfahren, not to one interval.
+- y' = 8 − 4y: Strichlein waagrecht at y = 2. Saft 8 °C in 24 °C, a 0,1: 20 °C after 10·ln 4 = 13,9 min. Newton: right digits double each step (3, 6, 12).
+### 39-1 trainer (3 of 3; block 39-1 complete) and review 5/5, day 43, 09:46-09:58
+- p̂ 0,3, n 1000: SE 0,0145. n 600, k 300: [0,4600; 0,5400]. p̂ 0,3, E 0,01: 8067,36, so n = 8068 (aufrunden).
+## 49-1 Lineare Optimierung: Ecken suchen und Simplex rechnen (day 43; 16 scenes)
+### Scenes 1 to 4
+- Lineares Programm (LP): Zielfunktion z (e.g. Gewinn) should become as big as possible, under Nebenbedingungen (lineare Ungleichungen). No negative amounts: x ≥ 0, y ≥ 0.
+- From text: "höchstens" = ≤. Sandwich 1 min, Smoothie 2 min, 60 min: x + 2y ≤ 60. Tische 4 h, Stühle 1,5 h, 60 h, at least twice as many Stühle as Tische: 4x + 1,5y ≤ 60 and y ≥ 2x.
+- Ecken = where Randgeraden cross (the axes are Randgeraden too): solve both equations, subtract. x + y = 40, x + 2y = 60: (20|20). x + y = 4, x + 3y = 6: (3|1). On the x-Achse y = 0: 3x + 4y = 48 gives x = 16. x ≤ 5, y ≤ 3: rectangle (0|0), (5|0), (0|3), (5|3).
+- Each Ungleichung = Halbebene; Schnitt of all = zulässiger Bereich, a Vieleck. No point fulfils all: LP unzulässig (x + y ≤ 5, x ≥ 4, y ≥ 3). One more condition: Bereich same or smaller, never bigger.
+- Niveaulinie = straight line of all points with the same Zielwert (2x + 3y = 60). Shift it parallel to bigger values: it touches the Bereich last in an Ecke = maximum. If there is an optimal solution, at least one Ecke is optimal, so checking the Ecken is enough.
+### 49-1 scenes 5 to 8
+- Niveaulinie parallel to a Kante: the whole Kante is optimal (Kante on x + 2y = 60, z = 3x + 6y = 3(x + 2y)).
+- Method: find all Ecken, put them into z, biggest value wins. z = 2x + 3y, Ecken (0|0), (40|0), (0|30), (20|20): 0, 80, 90, 100: max 100 Fr at (20|20). An intersection counts as Ecke only if it fulfils ALL conditions: (0|40) needs 80 min, falls away; x + y ≤ 10, x ≤ 6: (10|0) is no Ecke.
+- z = 3x + 5y, Ecken (0|0), (6|0), (4|4), (0|5): max 32 at (4|4). z = 2x + 3y, Ecken (4|0), (0|2), (3|1): max 9.
+- More products: each needs its own axis, no drawing. Then the Simplex-Verfahren: George Dantzig, published 1947. Leonid Kantorowitsch: lineare Optimierung already 1939, Wirtschaftsnobelpreis 1975.
+- Schlupfvariable makes an Ungleichung an equation, = capacity still free: x + y ≤ 40: s₁ = 40 − x − y, s₁ ≥ 0. s = 0: used up; negative: condition broken by that much. 60 min, 20 Sandwiches, 10 Smoothies: s₂ = 20. 80 h, 10·3 h + 7·5 h: 15 free.
+### 49-1 scenes 9 to 12
+- Simplex: all right sides ≥ 0: start in the Nullpunkt (nothing sold, all free, z = 0), walk along Kanten from Ecke to better Ecke. The Innere is allowed but never better than the best Ecke, so never checked.
+- Step 1 Pivotspalte: variable with positive Koeffizient in z, with several the biggest. z = 4x − 6y + 3w: x. z = 3x₁ + 7x₂ + 5x₃: x₂.
+- Step 2 Pivotzeile (Quotientenregel): divide each right side by the Koeffizient of this variable if positive; smallest Quotient = how far it may grow. Further: a Schlupfvariable gets negative = condition broken. s₁ = 4 − x − y, s₂ = 6 − x − 3y, column y: 4 and 2: 2 wins (y = 4 would give s₂ = −6). s₁ = 24 − 2x − y, s₂ = 30 − 5x − 2y, z = 4x + y: 12 and 6: x to 6. Kiosk: 40 and 30: y to 30.
+### 49-1 scenes 13 to 16 (story complete)
+- Step 3 rewrite: solve the Pivotzeile for the variable, put it into z. Kiosk: s₂ = 60 − x − 2y gives y = 30 − ½x − ½s₂, z = 90 + ½x − (3/2)s₂, now in Ecke (0|30). ½ > 0: x is the new Pivotspalte. s₂ stays 0: y = 30 − ½x, s₁ = 10 − ½x: s₁ is null at x = 20, y at 60; smaller counts: (20|20), z = 100 − s₁ − s₂.
+- Stop when no Koeffizient in z is positive (all ≤ 0): Ecke optimal, the max is the constant. z = 260 − 4s₁ − 3s₂: 260. z = 48 − 2x + 3s₁: go on, let s₁ grow (a Schlupfvariable may be Pivotspalte too). z = 5x + 4y, y = 10 − 2x − s₁: z = 40 − 3x − 4s₁. s₁ = 12 − 3x, y = 18 − 2x: x to 4.
+- Example z = 2x + 3y, x + y ≤ 4, x + 3y ≤ 6: after step one z = 6 + x − s₂.
+- Unbeschränkt: Zielwert can grow without limit; no positive entry in the Pivotspalte brakes the new variable (y = 3 + x − s₁, s₂ = 8 + 4x). Unzulässig = no allowed point at all.
+- Minimise z: maximise −z, Bedingungen stay the same, at the end turn the sign: min z = −max(−z). max(−3x − 8y) = −42: min 42.
+### 49-1 Remember page (story 49 of 49, last questions 5/5; block exam still open)
+- Zulässiger Bereich = konvexes Vieleck (konvex not explained). Optimum, if there is one, in an Ecke. Pivotspalte: positive Koeffizient in z. Pivotzeile: smallest Quotient b̄_i/ā_is with ā_is > 0 (right side divided by the entry in the Pivotspalte). All in the Zielzeile ≤ 0: optimal. Kiosk: 20 Sandwiches, 20 Smoothies, 100 Fr; Grafik and Simplex give the same Ecke.
+### Three repetition exercises, day 43, 11:07-11:26: 05-3 rearranging (3 of 3), 34-1 explain (2 of 2), 04-2 guess (3 of 3)
+- 05-3: x = (k + ½)λl/d: ·d, :(λl), −½ gives k = xd/(λl) − ½; for d: ·d, :x gives d = (k + ½)λl/x. Take off from outside to inside: plus with minus, times with divided.
+- 34-1: Wendepunkt (logistisch): f = G/2, Wachstumsgeschwindigkeit maximal. Wachstumskonstante k: how fast the Bestand gets near to the Schranke.
+- 04-2: Donner 7 s after the Blitz: 340·7 = 2,38 km (3 s are about 1 km; light is there at once). WLAN 2,4 GHz: λ = c/f = 12,5 cm; high Frequenz = short wave; Hindernisse disturb mostly waves shorter than themselves. Ultraschall 5 cm deep, 1540 m/s, there and back: 0,10/1540 = 65 µs.
+- 01-2 guess (3 of 3): Uhrpendel 0,3 m: T = 1,10 s; Foucault-Pendel 67 m: 16,42 s. Mass does not matter; 4 times the length doubles T.
+### 49-1 guess (3 of 3), "What do you still know?" 5/5, review 5/5, block exam (16/16), day 44, 09:00-09:50 (trainer still open)
+- Schreinerei: x Tische, y Stühle: x + y ≤ 48 (Stück), 2x + y ≤ 73 (Bretter), z = 90x + 80y. Subtract: x = 25, y = 23, z = 4090 Fr. (other Ecken 3285 and 3840). 61 Stück, 85 Bretter, 70/60 Fr.: (24|37), 3900. 62, 89, 80/70: (27|35), 4610.
+- Exam: z = 5x + 7y, x + y ≤ 9, x + 2y ≤ 12: (6|3), 51. x ≤ 4, y ≤ 8, z = 3x + 4y: 44. x + y = 5, x + 3y = 7: (4|1).
+- Maschinen A, B, C: x₁ + 2x₂ ≤ 170, x₁ + x₂ ≤ 150, 3x₂ ≤ 180, z = 300x₁ + 500x₂: (130|20), z = 49 000; Maschine C: 180 − 60 = 120 h free. With z = 300x₁ + 300x₂ the whole Kante (130|20) to (150|0) is optimal. Simplex step y_A = 20 + y_B − x₂, x₁ = 150 − y_B − x₂, y_C = 180 − 3x₂: x₂ may grow to 20 (smallest of 20, 150, 60).
+- z = 10 + 3x − s₁, s₂ = 4 + x − s₁, y = 2 + 2x − s₁: nothing brakes x: unbeschränkt. Minimise 2x + 3y = maximise −2x − 3y. Kantorowitsch did not invent the Simplex-Verfahren (Dantzig, 1947).
+- x to grow, y stays 0: 3x + y ≤ 36, 4x + 2y ≤ 32, x + 3y ≤ 6: 12, 8, 6: up to 6.
+- Reviews: Vorwiderstand limits the Einschaltstrom, because the empty Kondensator acts like a Kurzschluss. To take a Heliumkern apart you need as much energy as was set free when it was formed.

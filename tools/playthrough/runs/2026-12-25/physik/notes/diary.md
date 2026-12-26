@@ -110,3 +110,10 @@ D42 (07.02.27) 09:00-13:07, 3 h 55 min: B86 finished (Guess first 3/3, exam 19/1
 Felt smooth but monotonous: almost everything was known. After the B87 story only recall (forces, ramp, springs again) came, the B87 exam had to wait for tomorrow. Nothing was hard; the only real thinking was the sign on two ropes and the sledge with a child.
 D43 (08.02.27): 09:00-13:09, about 3 h 50 min. 24 recall rounds, all right (120/120). B87: Find the mistake 3/3, exam 19/19, trainer still open. Many returns: 28-1, 42-2, 19-1, 19-2, 31-1, 01-1, 01-2, 04-1, 04-2, 28-2 (1.5/2), 20-1 (2/3, own slip), 29-2, 33-1 3/3.
 Easy, but a lot of repetition; the last exercise was three times the very same task. Would have liked to finish B87 instead.
+## D44 (09.02.27)
+09:00-12:45, 3 h 29 min, "Done for today". B87 trainer 3/3 (block complete), 12 recall rounds (60/60), B88 story 45/45, 15 returns. The afternoon part (12:12-12:45): vector route 45-1 3/3, trainers 05-1 and 05-3 3/3 each, Hit the curve 51-1 3/3, Explain 26-2 1/2 (Isobar not known), Guess first 49-1 3/3. No exam.
+Felt easy but endless: B88 exam was unlocked at 11:15 and did not come all day. Only "Isobar" was a hole.
+D45 (10.02.27), 09:00-12:22, 3 h 13 min by the app ("116 of 116 answers right", 1 exam, 9 exercises). B88 complete (exam 19/19, trainer 3/3); no new block begun, B89 still waits.
+The rest was only going back: 19 recall rounds, all right, and old exercises (49-2, 18-1, 48-1, 46-1, 50-2, 13-1, 46-2). Easy but tiring, the same few topics (waves, resistance, force on a wire, refraction, nucleus) again and again.
+Hardest: nothing really; most care for the angle to the Lot and the rearranging with ln.
+(Correction to D45: 20 recall rounds, not 19.)

@@ -2146,3 +2146,121 @@
 - ⅔x−1=−x+9: x=6. 6x+3y=12: y=−2x+4. Formula xS=(t2−t1)/(m1−m2): 6x+2, 2x−10: −3. Slope missing: t=−1, crosses y=2x+1 at x=1: S(1|3), m=4.
 - Same Stützvektor, directions not kollinear: they cut there. Kollinear + point not on g: echt parallel; point on g: identisch. Not parallel and no Schnittpunkt in space: windschief.
 - Space: x1 vorne/zurück, x2 rechts/links, x3 oben/unten: 4 back, 2 right, 5 down = (−4|2|−5).
+### B75-2 continued, scenes 7–12: story complete (40/40, last 5/5) (day 40); exercise, exam, trainer open
+- Lotfusspunkt berechnen: Lot from P in direction of the Normalenvektor (a,b): (px+a·t | py+b·t); put into ax+by+c=0, solve for t, t back in gives F. P(4|−1), 2x−y+1=0: (4+2t|−1−t), 8+4t+1+t+1=0, 5t=−10, t=−2, F(0|1). P(3|1), n=(1,2): (3+t|1+2t). P(1|6), y=½x+½: slope −2, F(3|2).
+- Kontrolle: Abstand = length of PF (Pythagoras). P(4|−1), F(0|1): √(4²+2²)=√20≈4,47 = 10/√5 with Hesse. P(6|5), F(2|1,5): √(4²+3,5²).
+- Winkelhalbierende = all points with the same Abstand from both Geraden. Normieren BOTH, then set the Hesse-Terme equal with ±: (a1x+b1y+c1)/√(a1²+b1²) = ±(a2x+b2y+c2)/√(a2²+b2²). Gives two Geraden, which stand senkrecht on each other (slopes product −1).
+  - P(4|1): 3x+4y−6=10 → 10/5=2; x−2=2 → 2/1=2: same Abstand (compare after normieren).
+  - y=0 and 4x−3y=0: y=±(4x−3y)/5; +: x−2y=0; −: 2x+y=0. Axes: y=x and y=−x. P(k|2), k>0, y=0 and 3x−4y=0, term positive: (3k−8)/5=2, k=6.
+  - Equal Nenner fall away. 3x+4y−6=0 and 4x−3y+2=0 (both 5): +: x−7y+8=0; − (turn ALL signs on the right): 7x+y−4=0. 2x+y−3=x−2y+1: x+3y−4=0. 6x+8y−5=0 and 8x−6y+1=0, +: x−7y+3=0.
+  - Probe: take a point of the Winkelhalbierende, both Abstände must be equal: P(0|4): |16−6|/5=2 and |−12+2|/5=2. Hesse-Terme 2,4 and −2,4: P lies on a Winkelhalbierende (the one with minus).
+- "Remember" page: Hesse form, Abstand formula, y=mx+d → a=m, b=−1, c=d, Ursprung |c|/√(a²+b²), Winkelhalbierende with ± (two, senkrecht).
+### Reviews day 40 (10:11, 10:17, 10:30, 10:46), 20/20
+- AB=B−A (Spitze minus Fuss). u×v not the Nullvektor: linear unabhängig. a×(5a)=Nullvektor. b×a=−(a×b): (2,−7,3) → (−2,7,−3). (1,2,0)×(3,1,2): third 1·1−2·3=−5.
+- 2x+5=−x−1: x=−2, y=1. Probe f(2)=7, g(2)=8: the x is wrong. s(2,1)+t(−1,3)=(1,11): s=2, t=3. (3,−1),(−9,3) kollinear: only multiples, (12|y): y=−4.
+- A(−1|2|0), B(3|−2|7): Abstand √81=9. (0|4|0) lies on the x2-Achse. Vektor = arrow (Verschiebung), Punkt = fixed place. 2,5 cm per unit, 6: 15 cm.
+- Spurpunkte: S1: x2=0 and x3=0. (4,3,−2)+t(1,−3,0)+s(2,0,1): t=1, s=2, x1=9. S2: x1=0 and x3=0. (2,1,−3)+t(0,2,1)+s(−1,0,1): s=2, t=1, x2=3. S1(5|0|0), S2(0|−3|0): (−5,−3,0).
+- Dreieck (2,1,2),(1,0,3): ½√26≈2,55. 7, 4, 50°: ½·7·4·sin50°≈10,7. A(1|1),B(3|4),C(7|y) on one Gerade: det=2(y−1)−18=0, y=10. Koordinatenformel A(2|1),B(6|2),C(3|5): 2(2−5)+6(5−1)+3(1−2)=15 (then halve).
+### Reviews day 40 (11:12, 11:25, 11:36, 11:49), 20/20; repetitions B82-1 (3/3), B74-1 "Your next line" (3/3), B82-2 "Find the mistake" (3/3), B76-2 (3/3); explain B77-2 (2/2) – B75-2 exercise, exam, trainer still open
+- B82-1: λ for a point: P(−3|0|6), g: (3;3;3)+λ(2;1;−1): λ=−3 = 3 times the direction, backwards from the Stützpunkt. Punktprobe: all rows must give the same λ. P(8|−4), (2;1)+λ(−3;2): row 1 gives λ=−2, row 2 would be −3 → P not on g.
+- B74-1 solve for y: −8x+4y=4 → 4y=8x+4 → y=2x+1. 4x+2y=6 → y=−2x+3. −8x+4y=−16 → y=2x−4.
+- B82-2 AB = Endpunkt minus Anfangspunkt, negative coordinates in brackets: A(2|−6), B(1|3): y=3−(−6)=9, x=−1.
+- B76-2 Tangente in B: MB is its Normalenvektor; Richtungsvektor = swap MB, change one sign; c = put B in. M(−1|−1), B(1|3): MB=(2;4), direction (2;−1), 2x+4y=14. M(1|2), B(4|−1): (3;−3), (1;1), 3x−3y=15. M(−2|1), B(−6|0): (−4;−1), (1;−4), −4x−y=24.
+- B77-2 (model answers): Berührung von aussen = exactly one common point at d=r1+r2. Konzentrisch = same Mittelpunkt, M1=M2.
+- Spurpunkte: Spurgerade = Schnittgerade of an Ebene with a Koordinatenebene (floor or wall); with the axes only Spurpunkte. All x2=4: 2 Spurgeraden (with x3=0 and x1=0). u3=0 and height not 0: parallel to the floor, S12 missing. (4,1,6)+t(0,0,−2): only 1 Spurpunkt, S12(4|1|0).
+- Kreuzprodukt: smeared component by the Probe a·(a×b)=0: a=(1,2,−3), (4,k,2): 4+2k−6=0, k=1. Length |a|·|b|·sinφ: 6·3·sin40°≈11,6. (−1,2,5)×(4,t,−20)=0: factor −4, t=−8. b×a: every Vorzeichen turns, length and area stay.
+- Dreieck in space: ½|AB×AC|. A(1|1|1),B(3|1|2),C(1|4|1): (−3,0,6), ½√45≈3,35. A(1|0|1),B(3|1|1),C(1|2|2): (1,−2,4), ½√21≈2,29. A(2|1|0),B(4|1|0),C(2|1|5): 5. Area 12, sides 8 and 6: sinα=0,5, α=30°.
+- Determinante: A(1|5),B(4|1),C(−1|2): det −17, area 8,5. Parallelogramm A(1|2),B(5|3),D(2|6): 15 (not halved). (3,−2),(4,6): 26, one triangle 13. Other order A,C,B: det changes sign, area stays.
+- Pfadregeln "mindestens einmal" = 1 − Gegenteil: hit ¼, 3 throws: 1−(3/4)³=37/64≈0,58. Coin twice, at least one Zahl: 0,25·3=0,75. 3 people, at least two with same Geburtsmonat: 1−(12/12·11/12·10/12)≈0,24. Ursprung (0|0|0).
+### B75-2 exercise "Vector route" (3/3), exam passed (19/19) (day 40); trainer open
+- Read F from the drawing: slope of the Gerade, Lot slope = Kehrwert with turned sign, step from P until the Gerade is hit; d = length of FP (Pythagoras). P(−3|−6), slope −3: F(0|−5), √10. P(−1|−6), slope −3: F(5|−4), √40. P(6|−1), slope −2/3: F(4|−4), √13. FP is a Normalenvektor of the Gerade.
+- Exam: P(0|−3), y=4x−1: 2/√17≈0,49. P(−5|4), −x−2y−5=0: 8/√5≈3,58. P(6|−1), 3x+4y+6=0: 4. 3x+4y+5=0 and 4x−3y+4=0: w1 y=(x−1)/7, w2 y=−7x−9.
+### Reviews day 40 (12:10, 12:15), 10/10
+- Point with x3=0 on a Spurgerade: on g12 (floor). det=−40: Dreieck 20, Parallelogramm 40. Urne 6 green 4 yellow: without putting back, after green: 5/9; with putting back, twice yellow 0,16. Independent: P(A∩B)=0,35·0,6=0,21. 70 % Velo, 40 % Trottinett, 30 % both: none = 100−(70+40−30)=20 %. Different results of one throw: add (0,25+0,2=0,45). 4 green 5 yellow, two without putting back, same colour: 12/72+20/72=4/9. Grenzwert of the Differenzenquotient for h→0 = Differentialquotient.
+### Review day 40 (12:50), 5/5
+- Zug streikt 0,1, then late with 0,8, otherwise 0,1: 0,1·0,8+0,9·0,1=0,17. P(X oder Y)=0,55+0,35−0,15=0,75. One throw, 1 or 3: add (0,1+0,3=0,4); multiply only for steps one after the other. h=x−x0: 4,3−4=0,3 is the Nenner of the Differenzenquotient. f=(x−1)/(x²+1): f'(1)=(1·2−0)/4=0,5.
+### Reviews day 40 (12:57, 13:04), 10/10
+- Urne 6 black 2 white, two without putting back, different colours: 12/56+12/56=3/7. 5 black 4 white, three times white: 24/504=1/21.
+- Gezinkter Tetraeder 0,4/0,1/0,2/0,3: B={1;2;4}, A={4}: 0,3/0,8=0,375. B={1;3}, A={1}: 0,4/0,6=2/3; counting (1/2) only works with Gleichverteilung.
+- "30 % of the alarms are real": P_A(E)=0,3 (the alarms are the whole). P(A)=0,7·0,2+0,3·0,6=0,32.
+- (2+h)³=8+12h+6h²+h³. lim (10h−h²)/h=10. (x·cos(2x))'=cos(2x)−2x·sin(2x). −x⁴+6x²−11x+2 → −4x³+12x−11.
+### Trainer B75-2 (3/3) – block B75-2 complete (day 41)
+- P(6|−5), 3x+4y+5=0: 3/5=0,6. P(0|4), y=3x−3 (3x−y−3=0): |−7|/√10≈2,21. 3x+4y−6=0 and 4x−3y−5=0 (both 5): + y=(x+1)/7; − y=−7x+11.
+### Reviews day 41 (09:07, 09:23, 09:38, 09:44, 09:57, 10:10, 10:23), 35/35
+- S13 means x2=0: (4,6,1)+t(1,−2,3): t=3, x3=10. Circles touch from outside: d=r1+r2. y=mx+t: t = y-Achsenabschnitt; different slopes = exactly one Schnittpunkt.
+- Maschine 1 60 % (5 % defekt), Maschine 2 40 % (10 %): defekt 0,07; from M1: 0,03/0,07≈0,43. First Ast = Pfad : second Ast = 0,21:0,35=0,6. Fair dice, A={5;6}, B even: P_A(B)=½, P_B(A)=⅓. P_K̄(T)=0,1: of the healthy 10 % positive.
+- h-Methode: x³ at −1: 3−3h+h². x² at 5: 10+h. 5/x at 1: −5/(1+h) → −5. (6/x)'(−2)=−1,5.
+- (x+2)(3x−1)²: f'(1)=4+36=40. sin(6x) → 6cos(6x). x·ln x → ln x+1. x³e^(2x): f'(1)=5e²≈36,95. cos(x³) → −3x²sin(x³).
+- Tangente y=2x−9 at x²−4x: 2x−4=2, x=3. x² at 3: y=6x−9 cuts the x-Achse at 1,5.
+- F=2x³+C, F(1)=5: C=3. 2x−5, F(4)=1: C=5, F(2)=−1. (x+1)² and x²+2x differ by 1. 2x−6 through (3|1): x²−6x+10. 6√x → 4x^(3/2). 6/x³ → −3/x². Check two Stammfunktionen: derive both, F'=f. Area under the axis 5: F sinks by 5. Mittelwertsatz f(2)=1, f(6)=13: f'(c)=3 somewhere.
+## B41-1 Fahrplan, Definitionsbereich, Achsen, Symmetrie, Unendlich, "Die Kartografin der Kurven" (day 41); scenes 1–12 of 18
+- Kurvendiskussion = you work through a checklist point by point and map an unknown curve.
+- Definitionsbereich: Nenner never 0: set Nenner = 0, take those x out. (2x+3)/(x²−4): D=ℝ\{−2;2}, graph falls into three pieces. x²−7x=x(x−7): 0 and 7 (don't forget 0). 1/(x²+4): no gap (always ≥4). Wurzel: Radikand ≥0 (0 allowed): √(x−5): x≥5. Logarithmus: Argument >0 (0 forbidden): ln(x+3): x>−3. Polynome and e^x: all of ℝ.
+- y-Achsenabschnitt: put x=0 in. 2x²−16x+12: 12. (x−2)e^x: −2. 3e^x−5: −2 (e⁰=1). Bruch: x=0 top and bottom: (x+6)/(x²−4): −3/2; (x+8)/(x−2): −4.
+- Nullstellen: solve f(x)=0. Mitternachtsformel: 2x²−16x+12: 4±√10; x²−2x−15: 5, −3. Or divide by the number before x² first, then faktorisieren: 3x²−9x+6 → (x−1)(x−2); 2x²−10x+12 → 2 and 3.
+- Bruch: set only the Zähler 0, then check that the Nenner is not 0 there. (x+6)/(x²−4): −6 (Nenner 32). (2x−10)/(x²−9): 5; ±3 are Definitionslücken.
+- Product with e^x: e^x never 0 (always positive), only the other factor: (x+3)e^x: −3; (x²−9)e^x: ±3.
+- Graph → equation: each Nullstelle gives a bracket with turned sign: −2, 1, 3: a(x+2)(x−1)(x−3). a = Streckfaktor from one more point: (0|3): 6a=3, a=½; (0|−12): a=−2. −1,2,4 through (0|16): 8a=16, a=2. Degree 3: a>0 right side goes up, a<0 down.
+- Graph touches the axis and turns back: doppelte Nullstelle, bracket squared (Berührpunkt; einfach = Schnittpunkt). Touch 4, cut −1: a(x−4)²(x+1).
+- Symmetrie: f(−x)=f(x): achsensymmetrisch zur y-Achse (Polynom: only even exponents, a number counts as even, 5=5x⁰): x⁴−x², x⁴−3x²+7. f(−x)=−f(x): punktsymmetrisch zum Ursprung (only odd exponents): 2x³+7x: f(−x)=−2x³−7x=−(2x³+7x). x³−2x too. f(3)=−8 punktsymmetrisch: f(−3)=8 (achsensymmetrisch: −8).
+- Verhalten im Unendlichen = Grenzwerte for x→+∞ and x→−∞. e^x is faster than x: 2x·e^x: right +∞, left 0. 2x·e^(−x): right 0. 3x·e^(−x) left: −∞ (e^(−x) huge, 3x strongly negative). e^(−x)+4: right 4.
+### B41-1 continued, scenes 13–18: story complete (57/57, last 5/5) (day 41); exercise, exam, trainer open
+- Keine Symmetrie: f(−x) is neither f(x) nor −f(x). (x+1)e^x: f(−x)=(−x+1)e^(−x), none. e^x alone neither (left almost 0, right huge). Mixed even and odd exponents: none of the two: x³+x², x⁵+2 (2=2x⁰ is even). x³+ax²−5x punktsymmetrisch: a=0. f(2)=18, f(−2)=14: neither (achsen would need 18, punkt −18).
+- e^x beats every Polynom. (x+5)e^x: right +∞, left 0 (f(−20)=−15e^(−20)≈−0,00000003). (x−9)e^x left: 0. (3−x)e^x right: −∞. x⁵e^x left: 0.
+- Trap: Definitionsbereich first. (x−1)/(x−1): no Nullstelle, 1 is not in D. (x²−4)/(x−2): only −2. A solution of Zähler=0 counts only if it lies in the Definitionsbereich.
+- Hyperbel a/(x−u)+v: x=u missing in D, senkrechte Asymptote x=u; far out the Bruch vanishes, waagrechte Asymptote y=v. Asymptote = Gerade the graph gets nearer and nearer to. 3/(x+5)+1: x=−5. 2/(x+4)−1: x=−4, y=−1. 5/(x−6)+2: x=6, y=2.
+- Read the equation from the picture: u, v from the Asymptoten, a from a point. x=2, y=3, (3|7): a+3=7, a=4. x=−1, y=2, (2|4): a/3=2, a=6. a negative: branches links oben and rechts unten: x=4, y=1: −2/(x−4)+1.
+- "Remember" page: D (Nenner ≠0, Radikand ≥0, ln-Argument >0); Nullstellen f(x)=0, y-Achsenabschnitt f(0); Bruch only Zähler 0 and in D; Symmetrie with f(−x) and with exponents; Unendlich: Grenzwerte for ±∞; e^x never 0. Berge and Täler (Ableitungen) come next.
+### Reviews day 41 (10:38, 10:52, 10:58, 11:10), 20/20
+- 4sin x+C, F(0)=9: C=9. 6x²−2, F(2)=5: C=−7. Bruch (f(x+h)−f(x))/h without Grenzwert = Differenzenquotient (Sekantensteigung). 3x⁵−10x: f'(−1)=5. Tangente 5x−3 at x0=2: f(2)=7, f'(2)=5.
+- x² from 2 to 2,5: Sekante 4,5 (Tangente 4). x² at −6: −12. x²+2x: f(3+h)−f(3)=8h+h². (4x−3)² → 8(4x−3). (2x−5)⁴: f'(3)=8. 2e^(x²) → 4x·e^(x²).
+- Tangenten: x²+3x at 1: 5x−1. x²+5x at −2: x−4. x³−4x at 2: 8x−16.
+- Stammfunktionen: x⁸ → x⁹/9; 3x⁵ → x⁶/2; ax³ for 6x²: a=2; ax⁴ for 10x³: a=2,5; 4x: 2x²−9 (not 2x²+x). F=3x⁴−2x²+8 → f=12x³−4x.
+### Reviews day 41 (11:28, 11:47, 11:54, 12:07), 20/20; repetition B74-2 "Which line follows?" (3/3)
+- h-Methode with (√(x+h)−√x)/h: erweitern with the Summe der Wurzeln, dritte binomische Formel: Zähler (x+h)−x=h.
+- B(t)=250e^(0,4t): B'(3)=100e^(1,2)≈332 per hour. ∫t²dt: t² Integrand, t (behind d) Integrationsvariable.
+- Stammfunktionen: x⁹ → x¹⁰/10; 4sin x+3 → −4cos x+3x; 7/x → 7ln x; sin(x/2) → −2cos(x/2); −½e^x → −½e^x; F=−(1/7)cos(7x) → f=sin(7x). x^(−1): Potenzregel fails (new exponent 0, division by 0).
+- 10e^(5x), F(0)=7: F=2e^(5x)+C, 2+C=7, C=5 (e⁰=1). Two Stammfunktionen differ by a constant: F=x³+4, G(0)=9: G=x³+9, G(2)=17.
+- V'(t)=50−2t, 30 Liter at the start: V=50t−t²+30, V(10)=430; the start value is C. [x²−5x] from 2 to 6: 6−(−6)=12.
+- Satz der totalen Wahrscheinlichkeit: P(A)=Σ P(B_i)·P_{B_i}(A) for a Zerlegung B_1…B_n of Ω. Mittelwertsatz: shows that f'=0 everywhere means f konstant.
+- Schnittpunkt of two lines in Parameterform: gleichsetzen; first row → s; put into the second row; solve for t; t into h (t belongs to h, not to g); check with s in g. (5,10)+s(1,1) and (−2,5)+t(−3,−1): s=−7−3t, t=−1, S(1|6). (4,3)+s(1,2) and (−7,8)+t(−4,1): t=−3, S(5|5). (5,−10)+s(1,−4) and (8,−9)+t(4,−3): s=3+4t, t=−1, S(4|−6).
+### B41-1 exercise "Hit the curve" (3/3), exam passed (19/19) (day 41); trainer open
+- Degree 3 from a description: touches at −1 (double), cuts at 3, through (−2|2,5): a·(−1)²·(−5)=2,5, a=−0,5: −0,5(x+1)²(x−3). Read Nullstellen off the picture: −2, 0, 3: 0,5x(x+2)(x−3); in the brackets the sign is turned.
+- Hyperbel: x=2, y=2, through (3|4): a+2=4: 2/(x−2)+2.
+- Exam: (x−3)/(x²−9): no Nullstelle (3 is not in D). (x+2)/(x²−1): −2. −3x²−12x−9: −3 and −1. (x−9)/(x²−16): f(0)=9/16. (x+5)/(x²−16): D=ℝ\{−4;4}. (2x+3)/(x²−4): Nullstelle −3/2, f(0)=−3/4. (x−2)e^x: no symmetry, left 0, right +∞.
+### Reviews day 41 (12:38, 12:44, 12:49, 13:01, 13:06), 25/25; explain B75-1 (2/2)
+- Stammfunktionen: 6cos x−7sin x → 6sin x+7cos x; (1−2x)³ → −(1/8)(1−2x)⁴ (factor −2, therefore the minus); e^(x/3) → 3e^(x/3) (dividing by 1/3 = times 3); x^(−3) → −½x^(−2); 8x³−6x+1 → 2x⁴−3x²+x. sin(8x+5) → −(1/8)cos(8x+5).
+- Dividing by the innere Ableitung is allowed only when it is a feste Zahl (only for ax+b). Potenzregel works for 7/x² (exponent −2), not for 7/x, 1/(7x) (exponent −1).
+- Hauptsatz: F(2)=3, F(7)=−4: ∫ from 2 to 7 = −7. ∫₂³6x²dx=54−16=38. ∫₋₂²5x⁴dx=32−(−32)=64, not 0. V'(t)=20−2t from 2 to 6: 84−36=48 Liter. First Bogen of sin(3x) ends at π/3.
+- Kreis: P(6|k) on x²+y²=100: k=8. (−3|−3) to x²+y²=16: 18>16, ausserhalb (the sum of the squares counts). Line put into the circle: x²+10x+25=(x+5)²=0 has one solution = Tangente.
+- Zwei Kreise: M1(0|0), r=4 and M2(9|0), r=5 touch at (4|0): from M1 r1 far along M1M2; the middle only if the radii are equal. M1(−2|3), M2(3|−9): d=√(25+144)=13.
+- Richtungsvektor: vector a in x=p+t·a, gives the direction of the Gerade. Scheitelwinkel: two opposite angles at the Schnittpunkt, gleich gross.
+### Trainer B41-1 (3/3) – block B41-1 complete (day 42)
+- (x−4)/(x²−25): not defined at −5, 5. 2x²+8x−24: divide by 2, x²+4x−12: −6, 2. (x−3)/(x²−16): Nullstelle 3.
+### Warm-up day 42, 5/5; repetition B19-1 "Hit the curve" (3/3)
+- Schnittpunkt (−2,3)+s(3,−1) and (1,−5)+t(1,2): s=2, t=3, S(4|1). (4,2)=2·(2,1): kollinear. p in x=p+s·u = Stützvektor.
+- S2(0|4|0), S3(0|0|6): S3−S2=(0,−4,6), a multiple is (0,2,−3); (0,4,6) has a wrong sign.
+- Betrag with Spitze (−2|−3), slope of the right Ast 0,5: 0,5|x+2|−3. Wave with Amplitude 2,5, Periode π, shifted right: 2,5sin(2x−π/4); shift is −c/b: plus in the bracket goes left. f=(x−2)²+1, g=f(x−1)+2: (x−3)²+3.
+### Reviews day 42 (09:17, 09:30, 09:43, 09:54), 20/20
+- Stammfunktion of (x+1)²: multiply out first, x²+2x+1 → ⅓x³+x²+x.
+- Unknown upper limit: ∫₀ᵗ4x dx=2t²=50 → t=5. ∫₁ᵗ2x dx=t²−1=48 → t=7 (do not forget the lower limit).
+- Kreis: x²−6x+10=0: p²−4q=36−40=−4, negative = Passante. M(2|1), r=2, 4x+3y−6=0: d=|8+3−6|/5=1<2 = Sekante (do not forget dividing by 5). Tangente senkrecht to the Radius in the Berührpunkt.
+- Zwei Kreise: M1(−1|4), r=6, M2(7|−2), r=4: d=10=6+4, touch from outside. r 9 and 4: two Schnittpunkte for 5<d<13. (1|1), r=5 and (4|5), r=3: d=5, 2<5<8, two points. Touch from inside: d=|r1−r2|, 11−3=8.
+- Schnittwinkel: 143° → 37°; Schnittwinkel 48° → obtuse ones 132°. Slopes 1 and −3: tan=|4/(−2)|=2. Steigungswinkel 80° and −30°: difference 110°, obtuse, so 70°.
+- Skalarprodukt (4,−2,1)·(−3,5,6)=−16; (−2,3)·(5,−4)=−22. |(8,−1,4)|=9. Vector AB = Ziel minus Start: A(2|−5), B(−4|3): (−6,8). B = Start plus Richtung: (−1|4)+(3,−6)=(2|−2). Normalenvektor: swap the components of the direction, change one sign.
+### Repetitions day 42: B71-2 guess (3/3), B83-1 guess (3/3), B57-1 trainer (3/3), explain B75-2 (2/2)
+- Dreieck = half of |det|: A(−3|−2),B(3|1),C(−4|6): det 51, 25,5. A(−1|0),B(7|4),C(−1|4): 16. A(1|−1),B(7|0),C(4|2): det 15, 7,5.
+- Distance in space (Pythagoras in three dimensions): 40, 30, 40 m: √4100≈64 (longer than the longest part, shorter than all together). (5|−4|4),(2|6|−2): √145≈12. (6|−4|−5),(5|−5|−4): √3≈1,7.
+- sin=4/5 → cos=3/5. sin=3/8 → tan=3/√55≈0,404. tan=7 → cos=1/√50≈0,141.
+- Winkelhalbierende: all points equally far from both Geraden, there are two. Abstand: |ax₀+by₀+c|/√(a²+b²).
+### Reviews day 42 (10:08, 10:23, 10:34, 10:50, 10:55), 25/25
+- Potenzgerade: x²+y²=20 minus (x−6)²+y²=8: 12x−36=12 → x=4 (right side stays 12, not 0).
+- Schnittwinkel with Betrag of the Skalarprodukt: (3,1),(−2,1): 5/(√10·√5)=1/√2, 45° (not 135°). (2,−2,1),(3,0,−4): 2/15, 82,3°. (1,1,1),(−2,0,0): 0,577, 54,7° (without Betrag 125,3°). (1,0),(1,1): 45°. Nenner = product of the lengths, not the sum: (0,3,4),(2,−1,2): 5·3=15. (3,4),(4,3): cos=24/25=0,96.
+- λ in x=a+λu = Parameter: each value gives exactly one point. Same Gerade: point lies on it and direction is a multiple: (0,1)+λ(2,3) = (4,7)+λ(−4,−6). m=0,4: direction (10,4). Ortsvektor of B = vector from O to B, same numbers as the point.
+- Normalenvektor to direction (−3,5): (10,k): −30+5k=0, k=6. P(−2|5), n=(3,2): c=4. n·(q−p)=−1, not 0: Q not on the Gerade. A(1|3), B(4|5): 2x−3y=−7, check with B. 5x+2y=8: m=−a/b=−2,5.
+- Kreis: (x−1)²+(y+9)²=4: y of M is −9. r²=2,25 → r=1,5. x²+y²+ax+by+c=0: b=−2·yM (M(−3|5): −10); c=xM²+yM²−r² (M(−2|4), r=3: 11). Berührpunkt = only common point of Kreis and Tangente; MB=(3,−1) → Tangente direction (1,3).
+- y=3−2x and y=−2x+8: echt parallel (slope stands before x, wherever it is). 5x−4=2x+11: x=5.
+### Repetitions day 42: B57-2 (3/3), B19-2 "Hit the curve" (3/3), B67-3 (3/3)
+- Exact sin: write the angle with an acute one, put in, sign of the Quadrant, known value. sin 240°=sin(180°+60°)=−sin 60°=−√3/2 (3rd Quadrant). sin 315°=sin(360°−45°)=−√2/2; sin 330°=−sin 30°=−1/2 (4th). Sinus = y-Koordinate, Kosinus = x-Koordinate on the Einheitskreis.
+- f=2|x−3|−2, f(−x)=2|x+3|−2 (minus at x: y-Achse, all x change sign). f=0,5(x+1)²+2, 2·f(x)=(x+1)²+4: every y times 2, also of the Scheitel, x stays. Wurzel from (2|1) to the right through (3|−1): −2√(x−2)+1; a minus under the root would mirror it horizontally.
+- Angle between vectors: Skalarprodukt, lengths, Skalarprodukt / product of the lengths, Arkuskosinus. (−3,−6,−2),(−2,−1,−2): 16/21, 40,4°. (−2,3,6),(0,−3,4): 15/35, 64,6°. (−2,1,−2),(−6,3,2): 11/21, 58,4°. cos always between −1 and 1; positive Skalarprodukt = acute.

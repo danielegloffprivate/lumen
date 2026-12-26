@@ -1478,3 +1478,84 @@
 - Leghämoglobin contains Eisen, related to the red Farbstoff in blood. Nitrogenase contains Molybdän. Bakteroid = changed Rhizobium, cannot divide any more.
 - Laus = permanenter Ektoparasit, Stechmücke = temporär. Sonnentau takes Stickstoff from insects. Maus = Zwischenwirt of the Fuchsbandwurm. 7 Glucose -> 14 Pyruvat.
 - Correction to the heading above: the sorting repeat (Wer fehlt hier, Biotop/Biozönose) belongs to B69 Wie ein Ökosystem funktioniert, not B70; resilient/resistent and Fliessgleichgewicht belong to B70.
+### B100 exercise (chains 3/3) + exam (15/15, day 30, block COMPLETE) + repeat B70 (weak spots 3/3), day 30, 10:08-10:42
+- Three phases: Initiation (Start), Elongation (Verlängerung), Termination (Stopp). After the release the complex falls apart. Anticodon 3'-CGA-5' -> Codon GCU (Ala); loaded with Glycin -> Glycin is built in, only the Protein is wrong, DNA + mRNA unchanged. Poly-U: Nirenberg and Matthaei; Anticodon AAA.
+- UGG -> UGA in the Leseraster = Stopp too early, shortened protein. ATT (Matrizenstrang) -> UAA = Stopp. AAA -> UUU Phe, CCG -> GGC Gly. The code is wobble-tolerant in the 3rd Base, not the first.
+- B70: meadow devastated, a year later as before = resilient; Auwald hardly changed = resistent; Störung is the neutral term (not Katastrophe). Wildschweine trample plants: they have neither benefit nor harm. Konkurrenz: both stay smaller. Number of animals in the Gleichgewicht swings around a Mittelwert.
+## B101 Aufbau eines Virus (day 30, story COMPLETE 6/6; exercise + exam OPEN)
+- Size: most 20-300 nm (smallest about 15, Riesenvirus Megavirus chilensis 440 nm); only the Elektronenmikroskop shows them. 1 Mikrometer = 1000 nm (0,12 -> 120 nm). Bacteria a few Mikrometer: 2 Mikrometer : 50 nm = 40 viruses in a row. Coronavirus about 100 nm.
+- Genom = Erbgut: DNA OR RNA, never both; einzel- or doppelsträngig (Pockenviren: doppelsträngige DNA). Kapsid = protein coat round it, made of many equal Kapsomeren. Genom + Kapsid = Nukleokapsid.
+- 3 Kapsid shapes: ikosaedrisch (almost ball, 20 triangles), helikal (spiral staircase, tube), komplex.
+- Viroid = only naked Erbgut, no Kapsid, no Hülle; mostly in plants (Kartoffeln).
+- Behüllt: around the Nukleokapsid a Lipid-Doppelschicht (Lipide + Proteine from the Membranen of the Wirtszelle) with Spikes on it. Order from inside: Nukleokapsid, Lipid-Doppelschicht, Spikes. Soap destroys Lipide -> hits behüllte viruses (no more docking); still infectious after soap -> unbehüllt.
+- Spike-Proteine = docking to fitting structures on the surface of the Wirtszelle (virus attacks lung, not skin: Spikes fit only there). Unbehüllt: the Kapsid itself binds, and protects the Erbgut.
+- Bakteriophage = virus that attacks bacteria. T4 (like a moon lander): Kopf = Kapsid (152 Kapsomere) with DNA; Schwanz = Schwanzrohr with the Schwanzscheide round it, which contracts and pushes the Schwanzrohr into the Bakterium; Grundplatte with Schwanzfibern binds to Rezeptoren of the Bakterium. No Schwanzfibern -> cannot attach, no infection.
+- Not really alive: no Stoffwechsel, no own Vermehrung; no Zytoplasma, Organellen, Ribosomen (so no own proteins). In common with bacteria: only the Erbgut. In a dish with sugar but no cells: not more viruses. Antibiotika attack Zellwand or Ribosomen of bacteria -> no help against Grippe.
+- Remember card of B101: viruses = obligate Zellparasiten (need a cell to multiply).
+### B101 exercise (clues 3/3) + exam (day 30, block COMPLETE)
+- Phagen attack Prokaryoten, never humans; Nukleinsäure einzel- or doppelsträngig. Viroid multiplies only in living cells too. Coronavirus = behüllt. Size range of viruses: 15 to 440 nm. Virushülle: only in some viruses, Seife dissolves the Lipide.
+## B102 Vermehrung von Viren (day 30, story COMPLETE 8/8, 32/32 + 5/5; exercise + exam OPEN)
+- Phage in a Bakterium, lytischer Zyklus: (1) Adsorption (Latin ad = an): Schwanzfibern bind to fitting Rezeptoren; other Rezeptoren or a mutated one -> no hold, no infection, Bakterium survives. (2) Einspritzen: Schwanzscheide contracts, Schwanzrohr goes through the Hülle, only the DNA goes in; empty Kopf + Schwanz (proteins) stay outside (proteins red, DNA green -> inside only green). (3) Phage genes are read; Ribosomen of the BAKTERIUM build Kapside, Schwänze, DNA copies instead of own proteins; Ribosomen blocked -> no new phages. Latenzphase = time with no finished phage in the cell, only parts. (4) Parts are put together, DNA packed in the Köpfe; Lysozym (enzyme from the phage genes) breaks the Zellwand, cell bursts = Lyse, about 200 new phages. No Lysozym gene -> new phages stay shut in.
+- Second round: 200 * 200 = 40 000. Phage T4 always goes the lytic way.
+- Lysogener Zyklus: phage DNA is built into the Bakterienchromosom = Prophage (pro = vor), copied at every division, all daughter cells inherit it, cell lives on, no phage built. 5 divisions: 2^5 = 32 cells with it.
+- Temperente Phagen can do both cycles (example Phage Lambda).
+- Stress (Nährstoffmangel, DNA damage by UV-Licht) wakes the Prophage -> lytischer Zyklus, cell bursts. Culture bursts after UV without added phages -> had Prophagen already. Bakterium well -> Prophage mostly stays still.
+- Viruses of animals and humans, 6 steps: 1 Adsorption (Spikes / virus proteins bind to Rezeptoren). 2 Penetration = getting in: behüllt often by Fusion with the Zellmembran, unbehüllt mostly by Endozytose (Bläschen). 3 Uncoating: Kapsid (and Hülle) broken down, Genom free (phage does not need it, its Hülle stays outside); blocked -> Genom stays shut in, nothing copied. 4 Replikation: Wirtszelle copies the Virusgenom and makes Virusproteine; most DNA viruses in the Zellkern, most RNA viruses in the Zytoplasma; exception Pockenviren: DNA but Zytoplasma. 5 Zusammenbau: Genome + Proteine -> new viruses (Zellkern and/or Zytoplasma). 6 Freisetzung.
+- Freisetzung, two doors: unbehüllt mostly by Lyse (cell bursts). Behüllt by Knospung: pushes the Zellmembran outward, pinches off, takes the piece as Hülle; cell stays whole at first. So a Lipidhülle shows Knospung, and Seife helps against that virus.
+### B102 exercise (timelines 3/3) + exam (15/15, day 30, block COMPLETE)
+- Lambda in order: Phagen-DNA gets in -> built into the chromosome -> Zellteilung copies the Prophage -> Nährstoffe short, stress -> Prophage comes out of the chromosome -> new phages -> cell bursts.
+- Behülltes Virus: Spikes bind -> Hülle fuses with the Zellmembran -> Kapsid falls apart, Genom free -> Genom and Proteine made -> put together -> pinched off with membrane. "Hülle verlieren beim Eintritt, Hülle gewinnen beim Austritt."
+- Lytic: "Der Phage bringt den Bauplan, das Bakterium liefert Material und Arbeit."
+## B103 Wie Genmutationen zustande kommen (day 30, story COMPLETE 6/6, 23/23 + 5/5; exercise (if any) + exam OPEN)
+- Genmutation = lasting (dauerhaft) change of the Basenfolge of one gene. Wrong base put in but swapped at once by the Polymerase (Proofreading) = no Mutation, sequence unchanged at the end.
+- Spontane Mutation = without recognisable outer trigger. Causes: (1) Desaminierung: Cytosin reacts with water (+ H2O, - NH3), loses its Aminogruppe, an O takes its place -> Uracil in the DNA. (2) Copying mistakes of the DNA-Polymerase: many proofread, the Polymerase α of the Eukaryoten cannot, so its mistakes stay more often.
+- Induzierte Mutation = triggered by a Mutagen. Mutagene: UV-Strahlung, ionisierende Strahlung (Röntgenstrahlen), chemicals (Benzpyren in Tabakrauch). Hermann Joseph Muller 1927: X-rays cause Mutationen in flies.
+- UV links two Thymin bases directly next to each other in the SAME strand; next copying reads the place wrongly. Strand at risk = the one with TT (GATTCA). Sonnencreme holds back part of the radiation.
+- Substitution = one base replaced by another (Punktmutation: a single base swapped). Purine A, G (2 rings), Pyrimidine C, T (1 ring). Transition = within the group (A<->G, C<->T); Transversion = group changes (C -> A). Of 12 possible swaps 4 are Transitionen, 8 Transversionen (4 * 2). Example Codon CUU (Leucin) -> AUU (Isoleucin) = Transversion.
+- Deletion = bases lost, Insertion = bases added. Leseraster = the steps of three on the mRNA. Number not divisible by 3 (1, 2, 4, 5) -> Raster shifts from there on = Rastermutation (out-of-frame), all following amino acids wrong. 3, 6, 9 -> Raster stays (in-frame), usually less harm: 6 lost = 2 amino acids missing; 12 added in a protein of 120 -> 124.
+- Method: write the mRNA without the lost base, cut again in threes: AUG GAU UGU CCA minus first G after AUG -> AUG AUU GUC CA.
+- One base lost and further on one added: Raster shifted only between the two places.
+- By size: Genmutation = one gene; Chromosomenmutation = piece of a chromosome with many genes (broken off, or 40 genes built in turned round), number stays; Genommutation = number of chromosomes changed (Trisomie 21; wheat with each chromosome six times). Inheritance and cause do not matter for this division.
+### B103 exercise (sorting 3/3) + exam, day 31 (27.01.27), 09:00-09:23
+- Raster: divide the number of lost/added bases by 3: no remainder -> stays (3, 6, 9); 1, 2, 4, 10 -> shifts. A swap (Austausch) never shifts it.
+- Same number of rings = Transition (C<->T, A<->G); other number of rings = Transversion (T->A, G->T, G->C, C->A).
+- Gen: Basen. Chromosom: grosse Abschnitte (piece broken off or turned round). Genom: Zahl der Chromosomen (45 instead of 46, one chromosome three times).
+- In-frame Deletion less harmful because the Leseraster stays; insertion of 9 = 3 more amino acids.
+## B104 Was Genmutationen bewirken und bedeuten (day 31, story COMPLETE 11/11 + 5/5; exercise (if any) + exam OPEN)
+- Code is redundant: many amino acids have several Codons (Leucin CUU, CUC, CUA, CUG: 3rd base may change).
+- Stumme Mutation = swapped base, but same amino acid, same protein ("schweigt"). GGC -> GGU (both Glycin).
+- Missense-Mutation = Codon for another amino acid; protein same length, one Baustein swapped. Harm depends on how similar the two are: Leucin/Isoleucin almost the same -> often works normally; small wasserabstossend -> large geladen -> Form and Funktion probably disturbed.
+- Nonsense-Mutation = amino acid Codon becomes a Stoppcodon (UAA, UAG, UGA): Translation stops too early, verkürztes Protein. The further front, the shorter, mostly the worse. UAC (Tyrosin) -> UAA, UGG (Tryptophan) -> UGA, CGA -> UGA. Reverse (Stop -> amino acid) = longer protein.
+- Sum: 300 amino acids, Codon 61 becomes Stop -> 60 made, 240 missing = 80 %.
+- Polymorphismus = Genvariante in more than 1 % of the population, mostly harmless. 300 of 20 000 = 1,5 % -> yes.
+- Gendefekt = mutation that harms the organism.
+- Sichelzell-Mutation: changes Hämoglobin (Farbstoff of the red blood cells). mischerbig (1 changed Allel) = healthy and better protected against Malaria; reinerbig (2) = schwere Anämie (Blutarmut). Malaria-Erreger live in the red blood cells. In Malaria regions Selektion favours the mischerbige -> Allel frequent; elsewhere rare.
+- Both parents mischerbig: child 25 % reinerbig krank, 50 % mischerbig. One parent with two normal Allele: 0 % krank, at most mischerbig.
+- Somatische Mutation = in Körperzellen: goes only to the Tochterzellen of that cell, not to children; can make cancer cells, adds to ageing. Example Hauttumor, Leberzelle.
+- Keimbahnmutation = in Ei- or Spermienzelle, can be inherited; the child carries it in all cells. If it arises new, the Träger mostly notices nothing. Example CFTR-Gen (defect = cause of Mukoviszidose): one changed Allel -> each child gets it with 50 %, daughter or son. Same for BRCA1.
+- Krebs: a gene that brakes the Zellteilung is defect -> cell divides too often; mostly several mutations must come together. BRCA1/BRCA2 help to repair DNA damage; defect -> mutations pile up, Risiko (e.g. Brustkrebs) rises, but not surely ill.
+- Laktosetoleranz: adults can digest Milchzucker; advantage in peoples with Milchvieh (more food, more children) -> Allel more frequent. Without milk no advantage -> hardly more frequent.
+- Lenski: breeds E. coli since 1988; 2003 Mutanten that use Citrat as food, multiplied strongly.
+- Mutationen arise by chance, not because needed; they give genetische Variabilität = Motor der Evolution. The natürliche Selektion decides whether a good one spreads. Antibiotikum: a few bacteria were by chance already resistent and survived.
+### Reviews, day 31, 09:09-09:13 (5/5)
+### B104 exercise (decisions 3/3) + exam, day 31 (27.01.27), 10:22-10:42 (block COMPLETE)
+- CUU (Leu) -> AUU (Ile) = Missense, Funktion perhaps kept. UAC -> UAA in the middle = verkürztes Protein. Variant at 5 or 8 % = Polymorphismus (over 1 %).
+- The name depends on what is judged: the new Codon, the place (somatic/Keimbahn) or the frequency.
+- Harm or use depends on Umwelt and number of changed Allele. Citrat use helps most when other food is scarce and Citrat is there; then the share of the Mutante in the population rises.
+- Mutation in Tumorzellen only = somatisch, nicht vererbbar. Strongest effect: Nonsense at the start of the gene.
+## B105 Das Prinzip: ein Gen in Bakterien einbauen (Beispiel Insulin) (day 31, story COMPLETE 7/7; exercise + exam OPEN)
+- Zielgen = the gene you want (human Insulin-Gen). First vervielfältigen with PCR (in the Reagenzglas): each round 1 double strand -> 2; 1, 2, 4, 8 ..., after 10 rounds over 1000 copies.
+- Vektor = Genfähre that brings the gene into a cell. Plasmid (small, ring-shaped, double-stranded DNA of bacteria) or umgebaute Viren. Why Plasmide: bacteria take them up easily, copy them often, small, easy to handle.
+- FOUR STEPS in order: 1 Restriktion, 2 Ligation, 3 Transformation, 4 Selektion.
+- 1 Restriktion = cutting. Restriktionsenzym = molekulare Schere, cuts DNA at certain places. Each enzyme knows another place and leaves its own form of ends -> cut Plasmid AND gene with the SAME enzyme, so the overlapping ends fit. It must cut the Plasmid only outside the Resistenzgen (else the right bacteria die too). Ring with 3 Schnittstellen -> 3 pieces (first cut only opens the ring).
+- 2 Ligation = joining. Fitting ends lagern sich an by themselves (letters pair), but gaps stay open; the Ligase (glue) joins them for good. Without Ligase no lasting hold. Result: rekombinantes Plasmid (= neu kombiniert, with Fremd-DNA); the built-in piece = Insert.
+- 3 Transformation = bringing the Plasmid into a bacterium (E. coli = Escherichia coli, Darmbakterium, lab animal of many labs). Zellmembran made durchlässig for a short time, e.g. by hohe Spannung. Only few take it up: 0,01 % of 2 000 000 = 200.
+- 4 Selektion = choosing: Nährboden with Antibiotikum. The Plasmid carries a Resistenzgen, so only bacteria with Plasmid survive (few Kolonien). Without Antibiotikum: many Kolonien, with and without Plasmid, not to tell apart.
+- Then the bacteria multiply, copy the Plasmid (identical copies) and make Insulin: Transkription (gene -> mRNA), Translation at the Ribosomen (-> protein). Ribosomen blocked -> Insulin-mRNA but no Insulin.
+- Insulin from bacteria = exactly like human Insulin. Before: from Rindern and Schweinen, slightly different, some Diabetiker did not tolerate it.
+- GVO = gentechnisch veränderter Organismus (Erbgut changed on purpose), e.g. bacterium with Insulin-Gen.
+- History: 1977 first human protein in E. coli = hormone Somatostatin; 1982 Insulin first gentechnisch made medicine on the market (USA).
+- Colours: rot = Medizin + Pharmazie, grün = Pflanzen, grau = Umwelt + Abwasser, blau = Lebewesen from the sea.
+- Klonierung = copy a DNA-Abschnitt with a Vektor (mouse gene in bacteria). Klonen = a whole Lebewesen with the same Erbgut (Schaf Dolly; calf from a cow's cell).
+### Reviews, day 31, 11:18-11:34 (15/15)
+- Waldstück without Bakterien and Pilze: Laub is zerkleinert (Asseln, Regenwürmer) but hardly turned into Mineralstoffe. CFTR carriers 1 in 25: 2000 people -> 80. "Jede Generation betroffen?" separates rezessiv from dominant.

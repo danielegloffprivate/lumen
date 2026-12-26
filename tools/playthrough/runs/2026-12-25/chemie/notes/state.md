@@ -1,27 +1,26 @@
 # State
-Day 25, 21.01.27, 11:28, 54 min left today. 69 of 76 blocks complete, 70 stories (39-3 was the last), 69 exams passed, none failed. No story or exam open. Screen: result of the 42-2 chain (repetition, 3/3): `chemie tap 2 / go` = Continue Mega Story (Leg 4 of 5; perhaps more repetitions, then the next new block). D25 so far for the diary (NOT yet written): 38-2 exam 15/15, 39-3 story 36/36, 33 review questions all right, 39-3 swap 3/3, 39-3 exam 16/16, repetitions 29-1, 38-1, 42-1, 42-2 all right; 2 h 21 min done.
+Day 27, 23.01.27, 10:51, about 52 min left today. 71 of 76 blocks complete, 71 exams passed, none failed. 40-1 story complete (19/19 + 5/5), its block exam is unlocked but NOT taken; notes for it are complete in knowledge under "40-1". Screen: "Story complete" with [3 "Continue Mega Story"]. Next: `chemie tap 3 / go`.
+Diary D26 complete; D27 still to write at the end of the day: 09:00-09:39 39-2 sort 3/3, three review rounds 15/15, 39-2 exam 15/15 (easy); 09:40-10:51 eight review rounds 40/40 (about 41 min, felt long) and story 40-1 (about 29 min, clear; the counting of H atoms was the only real thinking); then the rest.
 Tricks:
-- `chemie g WORD` is case sensitive: "ffinit" for "Affinität". Search before a gap-word answer: the exact term counts. `chemie r 363,377` = range (no "-", only one range per call).
-- Mega menu, home after `sleep`, after an exam result: `tap 2 / go` (sometimes 3).
-- A story has parts of 2 to 10 scenes with menu and review rounds between, 30 min to 1 h 45 min: play on to "Story complete". `go` runs straight into the next step, even an exam, and past "Everything for today is done": near 50 min or the end of the day end with `tap`, not `pick`, `answer` or `go`.
-- Story resumed in the middle: `tap 7` = "Read the scene again".
-- Trainer "3 in a row": comes after the exam; at the end `tap 7` "Finish, the trainer is done". Two fields: `answer 4 '12;;36'`.
-- To stop after an answer: `tap` the option (or `type`), `tap` Check, then in a NEW call `tap` Next/Done.
-- `g`, `r`, `i`, `w` cannot be joined with "/": use ";" and a new `chemie`.
-- `exam`: give all questions; screen numbers (first option mostly 3 or 4: see `questions`); fields quoted '=4;;3;;2'.
+- `g` is case sensitive: "ffinit" for "Affinität". Search before a gap-word answer. `chemie r 363,377` = range (one per call).
+- Mega menu, home after `sleep`, after an exam result: `tap 2 / go` (sometimes 3). "Done for today": tap 2 Finish, diary, sleep.
+- A story has parts with menu and review rounds between, 30 to 105 min: play on to "Story complete". `go` runs straight into the next step, even an exam: near 50 min or the end of the day use `tap`, not `pick`, `answer`, `go`.
+- Story resumed in the middle: "Read the scene again" (6 or 7).
+- Trainer "3 in a row": after the exam; at the end `tap 7` "Finish". Two fields: `answer 4 '12;;36'`.
+- Stop after an answer: `tap` option (or `type`), `tap` Check (reviews: 6 Sure, 5 Guessing), NEW call `tap` Next/Done.
+- `g`, `r`, `i`, `w` not joined with "/": use ";" and a new `chemie`.
+- `exam`: numbers as in `questions`; fields quoted '=4;;3;;2'.
 - Powers: '10^(-8)', in exams '=10^(-3)'. lg: python3 -c "import math;print(-math.log10(.04))".
-- Several values in one field: `type 3 '2; 3; 5' / tap 15` (Check), then go.
-- Number fields "+3", "-2" (also -4). Terms: 5+3x.
-- Explain: `type 2 "..." / tap 4`, then NEW call tap 5 solid / 4 partly / 3 not yet, go.
-- Gut feeling: `type 4 N` (range field), N = steps from the left end; start value = middle, so step = middle/start (log scale: N = 160·lg(x/min)/lg(max/min)); `tap 6` "That's my guess"; then `pick`.
-- Balance / stack ions: tap "+" (numbers stay), solved without Check, go.
-- Swap: tap the LAST weak spot first; `tap <version> / tap <spot before>`; go.
-- Mark: tap each item (numbers stay), Check, go; add `| tail -22` for short output.
-- Clues: tap 2 or 3 = next clue, or `pick`. Chain: `think 5 / pick N`, one step per call.
-- Decide: `think 6 / tap N / go`.
+- Several values in one field: `type 3 '2; 3; 5' / tap 15` (Check), go. Number fields "+3", "-2". Terms: 5+3x.
+- Explain: `type 2 "..." / tap 4`, NEW call tap 5 solid / 4 partly / 3 not yet, NEW call tap 3.
+- Gut feeling: `type 4 N` (range), N = steps from the left; step = middle/start (log: N = 160·lg(x/min)/lg(max/min)); `tap 6`; `pick`.
+- Balance / stack ions: tap "+", solved without Check, go.
+- Swap: LAST weak spot first; `tap <version> / tap <spot before>`; go.
+- Mark: tap items (numbers stay), Check, go.
+- Clues: tap 2 = next clue, or `pick`. Chain: `think 5 / pick N`.
+- Decide: `think 6 / tap N / go`. Sort: `think 5 / tap <box>` per card; last `/ go`.
 - Wrong sentence: `tap <sentence>`, then `tap <correction> / go`.
-- Build: placed tiles sit in front; tiles before the tapped one shift +1. Check; go.
-- Sort: `think 5 / tap <box>` per card (numbers stay); last `/ go`.
+- Build: tiles before the tapped one shift +1. Check; go.
 - Label: `chemie shot x`, Read; tap place, tap name; names shrink by 1.
-- Order: `think 4 / tap <gap>`, 3 = top, last = bottom; one card per call.
+- Order: `think 4 / tap <gap>`, 3 = top, last = bottom.
 - Chart: tap point, Check, or tap the option; NEW call: tap "Next".

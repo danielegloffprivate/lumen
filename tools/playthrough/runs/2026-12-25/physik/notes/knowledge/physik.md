@@ -1950,3 +1950,89 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - Press 3 and 90 cm2, small piston 45 cm down: the big one rises 45*3/90 = 1.5 cm. F1 = F2*A1/A2. The Flächenfaktor holds for loads in kg too.
 - Oil c about 2, water 4.2 kJ/(kg K): 1 kg oil needs about half the heat for the same Delta T; c says nothing about boiling point or "enthaltene Wärme". 3 times the mass, half the Delta T: 1.5 times the heat. Melting heat loosens the particles from their places, they do not get faster.
 - Kühlrippen: bigger surface, more heat given off. Doppelfenster: Luftschicht lowers Leitung. Helle, glatte Flächen reflect Wärmestrahlung.
+### For B87 (trainer 3/3 on D44, block complete)
+- 700 N at 10 m/s: 7 kW. 3 kW for 72 min (1.2 h): 3.6 kWh. 40 kW with 2500 N: v = P/F = 16 m/s.
+### From the returns and recall (D43 12:58-13:09: 33-1 Your next line, recall of Druck, Schweredruck, Presse, Wärme)
+- Smallest area: A = F/p, 2700 N at 6000 Pa: 0.45 m2. Lake twice as long, same depth: Druck at the dam stays the same. Real press gives a bit less force: Reibung of both Kolben on the Zylinderwände. 1500 W for 4 min: 360 kJ.
+- Ice at 0 °C heated twice as strongly: still 0 °C, but melts faster. Temperature rises only when all ice is gone.
+- Coulomb solved for r: times r^2, divide by F, root: r = √(k q Q/F).
+## B88 Wirkungsgrad: Wie viel kommt nutzbar heraus? (rm-physik-physik-18-2; story done D44, exam and rest still open)
+- Wirkungsgrad η (Eta) = abgegebene durch zugeführte Energie or Leistung: η = E_ab/E_zu = P_ab/P_zu. No unit (Watt cancels). 0 <= η <= 1, that is 0 to 100 %. Motor 800 W in, 720 W out: 0.9 = 90 %. 500/400 W: 80 %. Mixer 600/420 W: 70 %. Only the ratio counts, not the size: 200 to 150 W (75 %) is better than 1000 to 700 W (70 %).
+- Verlustleistung = P_zu - P_ab, mostly Reibung as Wärme. Nutzen + Verlust = 100 %: η = 0.65 loses 35 %. 1500 W, η = 0.8: 300 W lost. Every real machine has Reibung, never quite 100 %.
+- Backwards: P_zu = P_ab/η (divide!), E_zu = E_ab/η, P_ab = η*P_zu. Check: P_zu must be bigger than P_ab. η 0.75, 300 W out: 400 W in. η 0.6, 450 W: 750 W. η 0.25, 5000 J: 20 000 J. η 0.4 from 2000 J: 800 J.
+- Lifting, three steps: W = m g h; P_ab = W/t; P_zu = P_ab/η. Kran η 0.5, 100 kg, 4 m, 10 s: 3924 J, 392.4 W, 784.8 W. Lift η 0.75, 300 kg, 6 m, 12 s: 17 658 J, 1471.5 W, 1962 W. Winde 1000 W, 50 kg, 8 m, 5 s: 784.8 W, 78.5 %.
+- On household devices (Staubsauger) the maximale Leistungsaufnahme (P_zu) is given; it does not say how much is useful.
+- Lamps: 60 W Glühlampe with 5 %: 3 W light; 40 W: 2 W light, 38 W Wärme. LED with 40 % needs 3/0.4 = 7.5 W for the same light.
+- Ranking: Elektromotor 94 to 99 % (Bestpunkt); Generator, Wasserkraftwerk about 90 %; Diesel about 45 %; Otto (Benzin) about 35 %; Glühlampe 3 to 5 %. Diesel taking 200 kW: 90 useful, 110 lost.
+- Carnot-Wirkungsgrad η_C = 1 - T_n/T_h (T_h hot, T_n cold, Kelvin; here T_n, earlier blocks T_k): Obergrenze for all Wärmekraftmaschinen, even without Reibung, always under 100 %, no unit, not for Elektromotoren. 600/300 K: 50 %. 800/320 K: 60 %. Raised by hotter steam (or colder cold side), not by better oil or more steam.
+- Hot temperature: T_n/T_h = 1 - η_C, so T_h = T_n/(1 - η_C). 300 K, 0.4: 500 K. 300 K, 0.25: 400 K (dividing by 0.25 is the mistake).
+- Kette: MULTIPLY the Wirkungsgrade, never add; each stage gives on only a fraction of what the one before left. The product is less than every single stage. Kraftwerk 40 %, Trafo 99 %, Trafo 95 %, Motor 90 %: about 34 %. 60 and 50 %: 30 %. Solarzelle 20, Laderegler 90, Akku 80 %: 14.4 %. Together 45 %, first 90 %: second 0.45/0.9 = 50 %.
+- Over 100 %: the Energiebilanz is incomplete (a Zufluss forgotten), otherwise Energieerhaltung is violated = Perpetuum mobile erster Art. 500 W in, 550 W out: impossible unless more energy flows in.
+- Wärmepumpe: Leistungszahl (COP) = abgegebene Wärme / aufgenommener Strom, typically 3 to 8, not a Wirkungsgrad. 3 kW heat with 1 kW Strom: 3; the other 2 kW come from Luft, Boden or Wasser (Umgebung), so Energieerhaltung holds. 4.5 and 2 kW: 9 kW. 10 kW with 2.5 kW: 7.5 kW from the Umgebung.
+### From the returns and recall (D44 09:04-11:19: 34-2 true/false, recall)
+- ε_r = F(Luft)/F(Flüssigkeit): 2.4/0.6 = 4. One charge doubled, distance times 3: force times 2/9. 5 nC and -20 nC, 5 cm: 0.36 mN. A repels B, B repels C: A repels C.
+- Parallel wires: F/l = 2e-7*I1*I2/r: 20 A, 15 A, 3 cm: 2 mN/m. B of a wire = 2e-7*I/r: 8 A, 4 cm: 40 µT. Current south: field above the wire points west (north: east).
+- E = F/q: 0.045 N on 3 µC: 15 000 N/C. 1200 V over 4 cm: 30 000 V/m, on 3 nC 0.09 mN. 3e13 extra Elektronen: -4.8 µC.
+- Gas gets 600 J heat, ΔU 450 J: W = -150 J, the gas does work. 1000 J from 500 K to 250 K: -2 + 4 = +2 J/K. Few particles: Fluktuationen, Entropie may sink for a moment.
+- Ice 0.75 kg: 250.5 kJ to melt; 835 kJ melts 2.5 kg; 0.5 kg ice to 40 °C water: 167 + 83.6 = 250.6 kJ. Evaporating needs about 6.8 times the melting heat. 11 000 m deep sea: 108 MPa.
+- Plattenkondensator: field between big near plates about homogen. Feldlinien never cross, hit surfaces at 90° in the electrostatic case.
+### From the returns (D44 11:19-12:11: 51-2 and 26-1 Explain, 31-2 Guess first, 41-1, 34-1 and 47-1 trainers, 45-2 rearranging, 47-2 missing word)
+- Ideales Gas (words of the block): Modellgas ohne Teilchenanziehung und ohne Eigenvolumen der Teilchen. Plastische Verformung: bleibende Verformung, Hooke gilt dann nicht mehr.
+- Raumausdehnungskoeffizient γ (words of the block): relative Volumenänderung pro Kelvin bei konstantem Druck, Einheit K^-1. Wärmeausdehnung: Änderung der Abmessungen eines Körpers durch Temperaturänderung.
+- Water 1 kg from 10 to 100 °C and all to steam: 4.18*90 + 2257 = 2633 kJ; 1.4 kg: 3686 kJ. Evaporating takes about six times the heat of this warming. Sweat: 500 W for 3 h = 5400 kJ, with 2450 kJ/kg: 2.2 kg; Verdunsten cools strongly, so drink much in sport.
+- Coil 600 turns, 10 cm, 2 A: 15.08 mT. Wire 80 µT, I x4, r x2: 160 µT. Coil 200 turns, 40 cm, 2 A, mu_r 200: 0.2513 T (without Sättigung).
+- F = qE: 9 µC in 4000 N/C: 36 mN. q = F/E: 10 mN in 2000 N/C: 5 µC. E = F/|q|: 42 mN on -3 µC: 14 000 N/C.
+- sin α/sin β = v1/v2 gives sin β = v2 sin α/v1. sin α/sin β = n2/n1 gives sin β = n1 sin α/n2. n2 = c/v2 gives v2 = c/n2. Take off from outside to inside what stands at the letter.
+- Kern 15 mm at 1 : 100 000: atom 1500 m. Radius A 27 to A 64: factor (64/27)^(1/3) = 4/3.
+- Starke Wechselwirkung: Grundkraft that binds the Quarks to Nukleonen; the Kernkraft is its Restwirkung. Quark: punktförmiger Baustein, three make a Proton or Neutron. Above Z = 82 (Blei) all Kerne instabil.
+### From the returns (D44 12:12-12:45: 45-1 vector route, 05-1 and 05-3 trainers, 51-1 Hit the curve, 26-2 Explain, 49-1 Guess first)
+- Isobar = bei konstantem Druck. Thermische Kontraktion = Volumenabnahme beim Abkühlen.
+- Mirror, squares: comes from 5 left 1 up: goes to 5 right 1 up, alpha = tan^-1(5/1) = 79° to the Lot.
+- Same times: 1 h at 110 and 1 h at 70 km/h: mean 90 km/h. From (4,5) to (10,13) m in 2 s: v = (3,4) m/s, Betrag 5 m/s.
+- Find the law y = a*x^r: double x, y times 4: r = 2; times 8: r = 3; half: r = -1. a = y at x = 1. (3, 12, 27: y = 3x^2.)
+- Cs-137 (30 y) after 15 y: (1/2)^0.5 = 70.7 %. C-14 85 % left: t = 5730*ln(1/0.85)/ln 2 = 1343 y. After 7 Halbwertszeiten just under 1 % is left.
+### For B88 (exercise "Guess first" 3/3 and exam 19/19 on D45; trainer 3 in a row still open)
+- Der Gesamtwirkungsgrad ist immer kleiner als der schlechteste einzelne. 50, 95, 80 %: 38 %. 55, 95, 40 %: 20.9 %. 40, 92, 40 %: 14.7 %.
+- Motor η 0.8 lifts 200 kg 6 m in 15 s: 784.8 W useful, 981 W in. η 0.85, 680 W out: 800 W in, 120 W lost. 5000 J with η 0.35: 1750 J. Heat pump 4 kW with 1 kW Strom: Leistungszahl 4. Loss 1900 - 1140 = 760 W.
+### From recall (D45 09:06-09:12)
+- Carnot 500 and 300 K: 1 - 300/500 = 40 %. Atom radius 200 m: Kern 2 mm (100 000 times smaller).
+### For B88 (trainer 3/3 on D45, block complete)
+- Trainer: 2300 W in, 2185 W out: 115 W lost. η 0.5, 700 W out: 1400 W in. η 0.95 lifts 450 kg 8 m in 10 s: 35 316 J, 3531.6 W, P_zu = 3717.5 W.
+### From the returns and recall (D45 09:36-10:30: 49-2 trainer, seven rounds)
+- Leistung: 3 times the work in 6 times the time: half the power. 5400 J in 12 s: 450 W. W = P*t: 1.2 kW for 25 s = 30 000 J. P = F*v: 30 N at 7 m/s = 210 W. 1 PS = 735.5 W: 60 PS = 44.1 kW. I = Q/t: 600 C in 5 min (300 s) = 2 A.
+- Mischen, same substance: masses times temperatures, divided by the whole mass. 300 g 15 °C + 200 g 65 °C: 35 °C. 300 g 10 °C + 100 g 70 °C: 25 °C (the bigger mass pulls the temperature towards itself). 200 g 80 °C + 600 g 20 °C: 35 °C. 150 g water 90 °C gives off 12 540 J: 20 K colder, 70 °C.
+- 40 g need 4200 J to melt: q_S = 105 J/g. 10 g steam 100 °C in 300 g water 20 °C: (22 570 + 4180 + 25 080)/(310*4.18) = 40.0 °C (condensing heat, heat of the steam water, heat of the cold water).
+- I = U/R: 1.5 kΩ at 4.5 V: 3 mA; 80 Ω at 24 V: 0.3 A. R = 12 V/0.04 A = 300 Ω (mA into A first). In Reihe 15, 45, 60 Ω at 24 V: 0.2 A. 18 Ω and unknown at 12 V, 0.25 A: 48 - 18 = 30 Ω.
+- Halbwertsdicke 5 cm, 25 cm: 1/32 = 0.03125. 3.5 cm, to 1/32: 17.5 cm. Alpha 4 MeV: 24.8 mm.
+### From the returns and recall (D45 10:31-11:25: 18-1 Explain, 48-1 trainer, seven rounds)
+- Arbeitsgeschwindigkeit = another name for what Leistung measures: how fast work is done. PS: old unit, legally no longer valid, 1 PS ≈ 735.5 W.
+- Same masses of water (20 °C, c 4.18) and alcohol (60 °C, c 2.4): mixture below 40 °C; the bigger c pulls the temperature towards itself.
+- Parallel: 1/R = 1/R1 + 1/R2 + 1/R3 (each branch brings one Kehrwert). x and 3x parallel: 3x/4. 3 Ω in Reihe with (4 || 12) at 18 V: group 3 Ω, whole 6 Ω, 3 A, 9 V at the group, 0.75 A through 12 Ω. 2.2 kΩ, 5 mA: 11 V.
+- R = ρ*l/A; ρ belongs only to the Material (table), not to length or thickness. Copper 0.01721, 50 m, 2.5 mm2: 0.34 Ω. Aluminium 0.0265: 150 m, 2.5 mm2: 1.59 Ω; lamp 80 m away, 5 mm2: there and back = 160 m, 0.85 Ω. l = R*A/ρ: Konstantan 0.5, 0.5 mm2, 20 Ω: 20 m. Length x3, area x2: 8 -> 12 Ω; half length, area x4: 40 -> 5 Ω.
+- F = I*l*B: only the piece in the field counts (5 A, 6 cm, 0.2 T: 60 mN). I x4, l halved: F x2. No current: copper wire stays quiet also at a stronger magnet. Glühbirne uses the Wärmewirkung, not the force on a Leiter. Next to a wire B ~ I/r: I x3, r x2: 40 -> 60 µT.
+- Waves: add with sign (+4 and -7 mm: -3 mm). Tal on Tal = konstruktiv. Equal waves in Gleichtakt together 9 mm: 4.5 mm each. Cancel light 640 nm: smallest Gangunterschied 320 nm. λ 2 cm, 21 and 28 cm: 3.5 λ, Minimum. Two slits with filters perpendicular to each other: bright, but no stripes.
+- Slanted field line on metal is impossible: the field would have a part along the surface and move the charges.
+- Beta-minus: Z 88, A 206 -> 89, 206. Daughter of Alpha 60/168: mother 62/172. 88/230 -> 86/226: 1 Alpha, 0 Beta.
+### From the returns and recall (D45 11:25-12:22: 46-1, 13-1 Guess first; 50-2, 46-2 rearranging; five recall rounds, one of 2 questions)
+- Two equal waves of 8 cm: 150° apart: 16*cos 75° = 4.1 cm; 100°: 10.3 cm; 7 cm each at 120°: 7 cm. 0° strengthens fully, 180° cancels (headphones against noise).
+- Rearranging with an exponent: N = N0*b^(t/T): divide by N0, ln, times T, divide by ln(N/N0): T = t*ln b/ln(N/N0). N = N0*e^(λt): divide by N0, ln, divide by λ: t = ln(N/N0)/λ.
+- Double slit, x = (k + 1/2)*λ*l/d: λ = x*d/((k + 1/2)*l); k = x*d/(λ*l) - 1/2 (times d, divide by λl, then minus 1/2).
+- F = m*Δv/Δt, km/h into m/s first: belt, 55 kg, 36 km/h, 0.2 s: 2750 N (braking twice as long = half the force: belt, airbag, Knautschzone). 1400 kg, 0 to 50 km/h in 5 s: 3890 N. 1500 kg, 0 to 80 km/h in 6 s: 5560 N.
+- Long coil: I = B*l/(µ0*n): 3 mT, 500 turns, 25 cm: 1.2 A. Diamond: n = 3/1.24 = 2.42. Air to water 50°: 35.2°. Laser 35° to the glass surface = 55° to the Lot: 33.1°. 90° to the surface: straight on, no Knick.
+## B89 Leistung an einem Widerstand: P = U·I und seine Geschwister (rm-physik-physik-40-1; story done D46 10:17, exam open)
+- Elektrische Leistung = umgesetzte Energie pro Zeit: P = W/t. Unit Watt: 1 W = 1 V*A = 1 J/s, so 1 Ws = 1 J. Minutes into seconds: 600 J in 5 min = 2 W. Same socket 230 V: Wasserkocher 2000 J each second, LED 10 J.
+- P = U*I holds ALWAYS (Gleichstrom), also for a motor. P = I^2*R and P = U^2/R come from putting in U = R*I (or I = U/R): only at the ohmscher Widerstand; there all three give the same power. An Elektromotor is not ohmsch: use P = U*I.
+- Which one: U and I known: U*I; I and R: I^2*R (only the current is squared); U and R: U^2/R. Picture: P is the area of the rectangle with sides I and U.
+- Examples: 12 V 2 A = 24 W; 24 V 3 A = 72 W; 230 V 6 A = 1380 W; 48 V 250 mA (0.25 A) = 12 W. 0.4 A, 50 Ω: 8 W; 3 A, 5 Ω: 45 W; 1.5 A, 40 Ω: 90 W. 529 Ω at 230 V: 100 W; 8 Ω at 12 V: 18 W; 50 Ω at 20 V: 8 W; 200 Ω at 230 V: 264.5 W.
+- Fixed R: P ~ U^2 and P ~ I^2. n times the voltage (or current) = n^2 times the power. Double: 4 times (10 Ω: 6 V 3.6 W, 12 V 14.4 W); half: a quarter (60 -> 15 W); 9 times the power: only 3 times the voltage.
+- Comparing two resistors: same current: P ~ R (4 Ω 6 W, 10 Ω 15 W; three times R = three times P). Same voltage: P ~ 1/R (20 Ω 30 W, 60 Ω 10 W; five times R = P/5).
+- Backwards: I = P/U, U = P/I, then R = U/I. 230 V 1150 W: 5 A, 46 Ω (check 230^2/46 = 1150). 60 W, 2.5 A: 24 V. 230 V 920 W: 4 A, 57.5 Ω. Directly: R = U^2/P.
+- With the root: I^2 = P/R, I = root(P/R): 90 W, 10 Ω: 3 A; 40 W, 10 Ω: 2 A (4 is only I^2, typical mistake: root forgotten). U = root(P*R): 20 W, 5 Ω: 10 V.
+- Typenschild: the power written there = Nennleistung. The power really taken up can differ clearly. Lamp: means the electrical power taken up. Motor: means the mechanical power given off, so a 500 W motor takes MORE than 500 W (losses on top). Lamp 6 V 12 W: R = 36/12 = 3 Ω in operation, I = 2 A.
+- Other voltage: R stays, P does not. First R = U^2/P from the plate, then the new P. 230 V 1000 W: 52.9 Ω; at 115 V 250 W; at 460 V 4000 W (if it does not burn out). 230 V 1150 W: 46 Ω; at 115 V 287.5 W, a quarter, not half.
+- Cost: W = P*t; 1 kWh = 1000 W during one hour; kWh times price. 150 W, 4 h a day: 0.6 kWh, year 219 kWh, at 0.30 Fr. 65.70 Fr. 2000 W, 3 h: 6 kWh, 1.80 Fr. 60 W, 30 days of 5 h: 9 kWh, 2.70 Fr. 40 W TV: 1 kWh after 25 h (t = W/P = 1000 Wh/40 W).
+### From recall (D46 09:09-09:44)
+- Ra-226 (88) Alpha: 222, Z 86 Radon, N 136 (two fewer). Daughter of U-238 is another element because it has fewer Protonen. Pb-206 (82) after Alpha: mother Polonium-210 (84). U-235 -> Pb-207: 28/4 = 7 Alpha.
+- I = F/(l*B): 30 mN, 20 cm, 50 mT: 3 A. Frame with n turns: n = F/(I*b*B): 0.24 N, 0.5 A, 6 cm, 0.2 T: 40. 1 T = 1 V*s/m2; 1 T*A*m = 1 N.
+- The Halbwertszeit depends only on the Nuklid (its fingerprint). T 8 days, 20 days: 0.5^2.5 = 17.7 % left. T 2 h and 3 h after 6 h: 1/8 and 1/4, twice as many.
+- Red of a T-shirt = Farbstoff, no Interferenz; soap skin, oil film and air gap: two reflected Teilwellen.

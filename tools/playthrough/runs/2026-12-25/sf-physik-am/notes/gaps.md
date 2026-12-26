@@ -236,3 +236,13 @@
 - D40 10:57 to 11:46: two reviews, 32-1 trainer, five repetition exercises (25-2, 17-1, 19-2, 19-3, 26-1): no gap, everything was taught.
 - D40 11:47 to 12:09: 03-1 and 40-1 guess, 17-2 explain: no gap, everything was taught.
 - D41 09:00 to 10:25: 34-1 story complete (12 scenes, last questions), "What do you still know?", four reviews: no gap, everything was taught. Only the Wrack question (07-3) again without its data (known), solved from my notes.
+- D41 10:26 to 11:18: 34-1 guess, eight repetition exercises (11-2, 32-1, 35-1, 04-1, 05-1, 05-2, 27-1, 38-1): no gap, everything was taught.
+- D41 11:20 to 12:15: seven repetition exercises (46-1, 06-1, 02-1, 02-2, 40-2, 33-1, 19-1): no gap, everything was taught.
+- D42 09:00 to 10:04: 34-1 block exam (16/16), "What do you still know?", three reviews, 34-1 trainer: no gap, everything was taught.
+- D42 10:06 to 10:58 39-1 story:
+  - Scenes 3 and Remember page (small): "Normalapproximation", factor 1,96 and "c = Φ⁻¹(1 − α/2)" with Φ, α, γ: Normalverteilung, its area function Φ and Irrtumswahrscheinlichkeit are not explained here and are not in my notes from the 76 blocks before. Not taught so far (a or c, Mathematics; one block is still to come). 1,96 can be used as a given number, no question asked for Φ.
+  - Scenes 6 and 9 (small): "Clopper-Pearson rechnet mit der Binomialverteilung": Binomialverteilung not in my notes, not explained (a or c, Mathematics). The questions could be solved from the text alone.
+- D42 10:59 to 11:53: eight repetition exercises (12-1, 09-1, 06-2, 30-1, 28-2, 08-2, 08-3, 09-2): no gap, everything was taught.
+- D43 09:00 to 09:45: 39-1 proof, two reviews, 39-1 block exam (16/16): no gap. The words Φ, α, Binomialverteilung were not asked.
+- D43 09:46 to 11:05: review, 39-1 trainer, 49-1 story (16 scenes, 49/49): no question needed anything untaught; two equations with two unknowns are solved by subtracting, shown in scene 2. Remember page (small): "konvexes Vieleck" and the symbols b̄_i, ā_is stand there without explanation (never in the scenes; a, last block).
+- D44 09:21 49-1 block exam question 16 (small): "soll x in die Basis. Die Nichtbasisvariable y bleibt 0": Basis and Nichtbasisvariable are not in my notes of the story (a, last block). Solvable from "bleibt 0" and "wie weit darf x wachsen". Everything else was taught.

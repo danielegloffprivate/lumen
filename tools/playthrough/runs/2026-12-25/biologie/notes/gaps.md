@@ -207,3 +207,11 @@
 - Day 29, 12:57-14:26, B99 trainer, B100 scenes 1-8, 40 reviews: nothing asked that was not taught before.
 - Day 30, 09:01-09:53, B100 scenes 9-10, 15 reviews, 3 repeats (B70, B98, B74): only small: B74 clue task 2 starts with "Ich enthalte Eisen" (Leghämoglobin), the iron is not in my B74 notes (a, or my notes missed it). Solved with clue 2, hardly hurt.
 - Day 30, correction: the repeats were B69 (not B70), B98, B74.
+- Day 30, 10:08-11:12, repeat B70, B100 exercise + exam, B101 story: hardly anything asked before it was taught. Small: B101 scene 3 "Woher stammt die Lipidhülle?" - the scene says only "gebaut wie die Membran einer Zelle", the answer (from the Wirtszelle) comes after answering (b); easy to guess, did not hurt.
+- Day 30, B101: the term "obligate Zellparasiten" stands only on the Remember card at the end, not explained in a scene (a so far). Also "Rezeptoren" and "Kapsomere" come only in feedback or in passing. Did not hurt.
+- Day 30, 11:15, B101 exercise: the names Gelbfieber-Virus, HIV, Influenzavirus stand as options in clue task 2, B101 never told how they are built (a). Did not hurt, clue 3 (Kopf, Schwanz) decides.
+- Day 30, 11:33-12:12, B102 story: nothing asked that was not taught in the scene or answerable from it. Small: "Adsorption" (scene 1) must be chosen before the word is told, only the hint "ad = an" (b). Did not hurt.
+- Day 30, 12:12-13:11, B102 exercise + exam, B103 story: nothing asked that was not taught before or in the scene. Small: "Punktmutation" stands only on the Remember card at the end of B103, no scene explains it (a so far). Did not hurt.
+- Day 31, 09:00-10:20, B103 exercise + exam, B104 story: nothing asked that was not taught before or in the scene. Small: "Stumme Mutation" (scene 1) must be chosen before the word is told, "schweigt" helps (b); BRCA question on sons and CFTR 50 % follow from scene 9. Did not hurt.
+- Day 31, 10:22-10:48, B104 exercise + exam: "Onkogene" stands as a wrong option in exam Q1 (BRCA), the word was never taught (a so far). Did not hurt. "Reinerbige/redundant/out-of-frame" all taught.
+- Day 31, 10:49-11:44, B105 story: scene 1 "Guess first" asks for the Restriktionsenzym before the word is told (b, told in the feedback and scene 2); solved by elimination (Ligase known as glue from B50). Everything else taught in the scene or before. Did not hurt.

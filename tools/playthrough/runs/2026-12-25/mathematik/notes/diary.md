@@ -106,3 +106,8 @@ Felt easy and clear; two circles is mostly comparing d with r1+r2 and |r1−r2|.
 ## Day 39 (04.02.27), 3 h 59 min
 Blocks: B77-2 complete, B75-1 story, exercise and exam done (trainer open). Exams B77-2 19/19 and B75-1 19/19, both passed. 155 of 155 answers right.
 Calm, nothing hard; very many review rounds between the scenes, which felt long.
+## Day 40 (05.02.27), 3 h 56 min
+Trainer B75-1 (complete), story + exercise + exam B75-2 (19/19), trainer still open. Repetitions B82-1, B74-1, B82-2, B76-2, explain B77-2, many reviews; app counts 154 of 154 right.
+Calm day. The story was often cut by review rounds, then about an hour of only old things. The exam was easy with the story examples. Closed with two more review rounds (10/10).
+Day 41 (06.02.27), 09:00–13:11, 3 h 57 min. Trainer B75-2 (block complete), story B41-1 57/57, exercise and exam B41-1 (19/19), repetition B74-2, explain B75-1, many reviews. All 181 answers right. 
+The story of B41-1 was cut many times by reviews; after noon almost only reviews of integrals and circles. Easy, a bit monotonous.

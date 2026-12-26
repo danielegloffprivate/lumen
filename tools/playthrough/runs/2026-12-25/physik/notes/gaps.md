@@ -195,3 +195,14 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D43 (08.02.27) 10:06-11:05: 6 recall rounds (30/30), returns 31-1 (rearranging), 01-1 (true/false), 28-2 (Explain), 20-1 (derivation in order): nothing untaught needed.
 - D43 (08.02.27) 11:05-11:59: 6 recall rounds (30/30), returns 01-2 and 04-1 (Find the mistake), 04-2 (Guess first): nothing untaught needed (E = U/d in 04-1 only needs what was taught before).
 - D43 (08.02.27) 11:59-12:57: 5 recall rounds (25/25), return 29-2 (matching), B87 exam (19/19): nothing untaught needed.
+- D43 (08.02.27) 12:58-13:09 and D44 (09.02.27) 09:00-11:19: 11 recall rounds (55/55), returns 33-1 and 34-2, B87 trainer (3/3), B88 story (18-2, 11 scenes, 45/45): nothing untaught needed; every new term of B88 (η, Verlustleistung, Leistungszahl) is explained before it is asked.
+- Correction to the D43/D44 line: 13 recall rounds (65/65), not 11.
+- D44 (09.02.27) 11:19-12:11: 8 returns (51-2, 31-2, 41-1, 34-1, 45-2, 47-1, 26-1, 47-2): nothing untaught needed.
+- D44 (09.02.27) 12:36 return Explain 26-2 (B40), question 2 of 2 "Explain Isobar": the word has no explanation in my knowledge notes (only "constant pressure"; it stood once as a wrong option in the B40 exam). Probably a hole in the notes or a word the story never explained, not proven which. Honest note: I typed the right meaning in the same call as the search, from outside knowledge, so I rated myself "Not yet". Hurt: small.
+- D44 (09.02.27) 12:12-12:45: other returns (45-1, 05-1, 05-3, 51-1, 49-1): nothing untaught needed.
+- D45 (10.02.27) 09:00-09:35: B88 exercise Guess first, 1 recall round (5/5), B88 exam (19/19): nothing untaught needed. "Isobar" came again in the recall; right only because the Explain exercise of D44 had shown it.
+- D45 (10.02.27) 09:36-10:30: B88 trainer, return trainer 49-2, 7 recall rounds (35/35): nothing untaught needed.
+- D45 (10.02.27) 10:43 return Explain 18-1 (B87), question 1 of 2 "Explain Arbeitsgeschwindigkeit": the word is not in my knowledge notes; I could work it out from "Leistung = how fast work is done". Hurt: very small. Not proven whether the story never used it or the notes left it out.
+- D45 (10.02.27) 10:31-11:25: trainer 48-1 and 7 recall rounds (35/35): nothing untaught needed.
+- D45 (10.02.27) 11:25-12:22: returns 46-1, 50-2, 13-1, 46-2 and five recall rounds (22/22): nothing untaught needed.
+- D46 (11.02.27) 09:00-10:17: B89 story (11 scenes, 39/39) and four recall rounds (21/21): nothing untaught needed.
