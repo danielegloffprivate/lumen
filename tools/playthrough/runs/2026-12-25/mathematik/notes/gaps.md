@@ -15,3 +15,6 @@
 - D5 B101-1 "Remember" page: A ∪ Ā = Ω, A ∩ Ā = ∅ and |Ω| used without explaining ∪, ∩, | | (scene says it only in words). (a/b, to check) small, readable from the words of scene 9.
 - D6 B101-2 scenes 9/10: Fakultät and Binomialkoeffizient introduced in two short scenes inside a probability block, before any combinatorics block. (b, to check) small, explained with the Lotto example; practice 9 needs 4! before "!" is named.
 - D6 B101-1 "Explain it" asks for "Potenzmenge 2^Ω"; the story only said 2^n Ereignisse, I had no note of the word. (a) small (same pattern as D3 "Parabel n-ter Ordnung").
+- D6 B02-1 scene 3 (and B02-1 scene 14): Parabel/Scheitel were met in B16-2, so the order is fine; "irrational" is used without explanation (scene 11; also B101-2 scene 6: "π ist irrational"). (a) small, readable: root that is no fraction.
+- D6 B02-2 scenes 12/14: Ausklammern and "zwei Zahlen suchen" ((x−4)(x−5)) used to solve equations, although the block "Ausklammern und binomische Formeln rückwärts" is proposed only right after B02-2. (b) small: explained in the scene, factoring out is known from school.
+- D7 B04-2 scene 11: "Funktion 3. Grades" with three Nullstellen used without explaining Grad or how such a function looks. (a/b, to check) small, the scene shows the pattern y=a(x+2)(x−1)(x−3).

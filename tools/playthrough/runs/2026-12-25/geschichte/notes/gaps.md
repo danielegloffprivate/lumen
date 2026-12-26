@@ -19,3 +19,12 @@
 - D5 B20 tells the Wiener Kongress at last: closes B5/B14/B16 lines. Order wrong (b): it should stand before B16 (Strömungen) and B17 (CH 1815), which use "Ordnung von 1815", Restauration, Bundesvertrag.
 - D5 B20 sc.2: "Legitimität" had to be chosen before it was explained (taught in the feedback). Small. "Krimkrieg" sc.8 only a name so far.
 - D5 B16 "Explain Ultramontane in your own words": the word was only a wrong option before; definition appears after answering. (a until here) small, guessed.
+- D5 B21 sc.7: "Wie deutet Wehler diese Feier?" asked before Wehler was ever named or his view told (text only gives Huber). (a) taught only in the feedback. Guessed from "Offiziere". "Reservatrechte"/"Welfenfonds" (sc.6) only in the option, text says Sonderrechte/geheime Kasse. Small.
+- D5 B21: Revolution 1848/49 in Germany told in two sentences only (why it failed, who offered what crown): check whether a later block does. (b?) small-medium.
+- D5 B22 sc.4: "Splendid Isolation" only a wrong option, never explained (a). "Chauvinismus" (sc.9) used without explanation (a) small.
+- D5 B22 exercise "Guess the number" 3/3: "Warum musste er ihn abgeben?" - the story never told it (Berichte über den Terror, internationaler Druck); (a), guessed from "mit Gewalt". Small.
+- D5/D6 B22 exam Q5 "Kautsky", Q12 "Äthiopien und Liberia": only wrong options, never named in the story. (a) small.
+- D6 B23: Habsburger-Herrschaft in Italien und Aufstände 1820/21, 1831 stehen nur unter Remember, nie in der Story; wer Österreich in Norditalien ist, wird erst in sc.3 gesagt. (a) small.
+- D6 B24 sc.6: Herero/Nama: why they rose, who ordered the extermination, how many died: not told (a), small-medium for an exam. "Haussmann-Stil" (sc.5) not explained (a) small. Kapstadt only under Remember.
+- D6 B25 sc.7 closes part of the B24 line (Trotha, Vernichtungsbefehl) and the B22 line (why Leopold gave up the Kongo). Still open: why the Herero rose, how many died.
+- D6 B25 exam: "Chicotte" (Q4), "Abir Congo Company" (Q2), "Aufstand von 1857" (Q12) only wrong options, never named in the story. (a) small.

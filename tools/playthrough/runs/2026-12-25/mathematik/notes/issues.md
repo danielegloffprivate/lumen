@@ -1,5 +1,5 @@
 # Issues (day, block, what)
-- D1 B01-1 (general): "Do you still know?" and "Last questions" use the exact same exercise again (same numbers: `Löse 7x + 4 = 2x + 29` 3x, `Schritte … heissen ?` 4x within one hour), sometimes only 1-2 scenes later. I remember the number, not the method. Medium: repetition should have new numbers.
+- D1 B01-1 (general): "Do you still know?" and "Last questions" use the exact same exercise again (same numbers: `Löse 7x + 4 = 2x + 29` 3x, `Schritte … heissen ?` 4x within one hour), sometimes only 1-2 scenes later. I remember the number, not the method. Medium: repetition should have new numbers. Again D6 B101-2, B02-1 (`5x² − 3 = 2x² + 4x` b=? 5x, `2x² + 12x = 14` which number 3x within 45 min). [also D6 B02-2; D7 B04-1: `24x³+36x²` 4x in one hour, `15x³+10x²` 4x]
 - D1 B01-1 scene 2: "Show a worked example first" solves exactly the equation of the scene (3x+2=6+x) and shows the result x = 2, which is the answer asked. Small.
 - D1 B01-1 counter says "42 of 43 answers right" although every answer was right (presumably opening the worked example counted as a wrong answer, but nothing says so). Small.
 - D1 general: buttons and story intro English ("Check", "Practise it", the Citadel story), the whole subject German. Mixed languages on one screen. Small/taste (may be a setting of the user).
@@ -20,7 +20,7 @@
 - D3 B55-2 exercise "Find the mistake": all 3 tasks are the same task with the same mistake in line 1 (only H and the number change: 30/0,8, 30/0,6, 80/0,8). No thinking left after the first. Medium: expected different mistakes (cos, tan, arctan).
 - D3 B65-3 "Find the mistake": tasks 2 and 3 same mistake in the same place again (y-line, minus a negative), mistake always the third line. Small.
 - D3 end-of-day screen: "184 of 184 answers right", although I had a wrong line in the proof exercise (66 %, "2 of 3 right") and "Partly there" in an explanation. Small: numbers don't agree.
-- D3 trainer/exams: exercises with whole-number answers (vectors) still show "If you round: at least 3 significant figures" under every field. Small.
+- D3 trainer/exams: exercises with whole-number answers (vectors) still show "If you round: at least 3 significant figures" under every field. Small. Again D6 B101-2, B02-1 ("Wie viele reelle Lösungen", D = whole number).
 - D3 order: block numbers jump 01, 16, 55, 65 (algebra, functions, geometry, vectors) without a word why the topic changes. Small.
 - D4 B65-2 scene 8 practice 2: answers are shuffled, but the explanation counts them in the original order: "Beim ersten Paar ist überall k=3. Beim zweiten gibt die dritte Komponente k=2" – on my screen the right pair stood second and the k=2 pair first. Misleading. Medium.
 - D4 B65-1 "Find the mistake": all 3 tasks the same mistake (minus times minus) in the same third line again (see D3 B55-2/B65-3).
@@ -32,3 +32,17 @@
 - D5 B97-2 scene 4 practice 1 (and "Last questions"): BUG unit again (see D2 candle "cm", D4 "A"): "Wie hoch ist das Rechteck der letzten Klasse?" (a Häufigkeitsdichte, persons per minute) shows the unit "Minuten" behind the field, taken from "Fahrzeiten in Minuten". Medium. Picture data/shots/unitMinuten.png.
 - D5 B97-1 "Find the mistake": 3 times the same task, same mistake (·100 instead of ·360), same line 3 (see D3 B55-2). Also the B01-1/B01-2 ones: B01-1 has 3 different mistakes (good), B01-2 two of three the same.
 - D5 B97-1 exam question 11 "Für welche Daten ist ein Kreisdiagramm ungeeignet?" and others repeat scene examples; "Fill the gap" distractors can't fit grammatically ("geteilt durch die Kreisdiagramm / Entspricht-Zeichen"), see D1.
+- D6 B02-1: 19 scenes (about 55 min) before the exam: derivation, D, complex numbers, factor form, vertex form, pq all in one block. Long; scenes 14-17 (parabola pictures) interrupt the formula topic, and the Mitternachtsformel is hardly ever asked with a full solution with a ≠ 1 in the story (mostly D or Ergänzung). Small-medium.
+- D6 B02-1 scenes 13 (√−16 = 4i): complex numbers come in 1 scene as a side remark, fine but quick. Small.
+- D6 B02-1 exam + trainer: only one of 19 exam questions asks to solve an equation (2x²−4x+2=0), the trainer gave only D and the number of solutions. One can complete the block without ever using the Mitternachtsformel fully (two different solutions, a ≠ 1). Probably meant so: the next block is "Die Lösungsformel anwenden". Small.
+- D6 B02-1 "Put the proof in order": tasks 1 and 3 are the same derivation (only one wrong line differs). Small.
+- D6/7 B02-2: the day ended at "Last questions: 1 of 5" (line "Everything for today is done"). Next day started with the Guess exercise and the exam; the last questions never came back. Home page still said "scene 19 of 19" although all scenes were done. Small.
+- D7 B02-2 "Guess": all 3 tasks the same garden (n m longer than wide, area given), only other numbers; same type as scene 16. Small.
+- D6 B02-2: 19 scenes (about 65 min); scenes 9, 13, 15 and part of 17 repeat B02-1 (x² alone, Ergänzung, factor form). Medium-small, repetition a bit too much.
+- D7 B04-1 exam question 7 (Fill the gap "Ein Minus vor der Klammer wechselt ___ Vorzeichen in der Klammer."): BUG, one option reads "Platzhalter 1" (internal placeholder text visible to the learner); other options "Probe", "Binomische Formeln" can't fit either (see D1). Question 2 likewise: "(x + ?)²" with options 4 / "Produkt" / "Mittelterm" / "Binomische Formeln". Medium: question gives itself away.
+- D7 order: B04-1 (factorising, binomial formulas, 4x²=20x) comes only after B02-1/B02-2, which already use quadratische Ergänzung, ausklammern and factor form. Better before B02-1. Small, known from school.
+- D7 B55-2 "Put the proof in order": all 3 tasks are the same proof (sin²α+cos²α=1), only the wrong lines differ (see D6 B02-1). Small.
+- D7 B04-2: much overlap with B02-2 and B04-1 (0 swallowed when dividing by x, 3x²−48, parabola from Nullstellen + point, D=0 and c=25 again with the same x²+10x+c). x²+9x+20, "3 and −8, p?", (x+9)(x−2), −2x²+8x+10 and 3x²+3x−36 each came back 2-3 times with identical numbers within an hour (see D1). Small-medium.
+- D7 B04-2 exam question 1 (Fill the gap, Nullstelle 4): options "4 / Satz von Vieta / a / Mitternachtsformel", question 13 similar; only one can fit (see D1). Small.
+## Playthrough, learner's own slip
+- D7 B55-2 proof, task 2: I sent the next tap before reading the screen and hit "Show me the reason"; so task 2 counted as not solved at first go (66 %). Not a fault of the app.

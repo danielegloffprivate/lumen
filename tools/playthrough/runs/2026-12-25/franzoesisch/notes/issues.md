@@ -62,3 +62,35 @@
 - D5 05-1 (medium, content): scene 14 says the infinitive ending -er is no derivational suffix but inflection; scene 17 counts -ir of "embellir" as a suffix ("Ici, on compte la terminaison du verbe comme un suffixe"). The learner cannot tell when which rule counts.
 - D5 05-1 (medium, repetition): 18 scenes are long but short each; every gap/choice returns word for word about 2-3 scenes later ("La lettre est écrite par Léa" 3x).
 - D5 05-1 (good): tests to apply (qui est-ce qui?, remove the adjective, does the intermediate form exist?) with new example words in practice.
+- D5 12-1 scene 9 (small, content): explanation by position: "Seule la première suite surprend" but the right option was the third on screen (options are shuffled); confusing.
+- D5 12-1 (medium, repetition): the block repeats large parts of 15-2 (registers, connectors, "Je ne saurais vous le dire", "passer l'arme à gauche"), day 3; and "n'ai", "malgré", "autres", "somme" gaps 2-3x word for word.
+- D5 12-1 scene 8 (small): "acheterais" without accent accepted as Right with no remark on the missing è; the learner may never notice (the solution shows è).
+- D5 12-1 (small): "Practice 2 of 2 / Do you still know" - si + conditionnel is a grammar rule in a register block, only 2 exercises; useful, would deserve more.
+- D6 12-1 exam (medium, distractors): fill-the-gap Q3 and Q6 again with options of the wrong kind ("Inversion", "Registre familier", "Connecteur logique", "ne"): no knowledge needed.
+- D6 04-1 (small, plan): the leg ended after scene 6 of 7, so the story was cut for one last 3-minute scene.
+- D6 04-1 (medium, repetition): "lecture active" 3x, "Comment le voleur" 3x, "deuxième lecture" 3x word for word within 30 min.
+- D6 04-1 (medium): teaches how to read a long text (800 words) but never shows one; only single sentences, so the three readings are never practised.
+## Good (D6)
+- 12-1 "decide": three little situations with a reaction to every choice; registers are used, not only named.
+- D6 04-1 exam (small, repetition): Q6 (true/false) prints "Une citation se met entre guillemets avec le numéro de ligne", Q8 asks exactly the same sentence as a gap: the exam gives its own answer. Gap options again of the wrong kind ("point", "propres").
+- D6 13-1 scene 1 (small, content): explanation calls "à mon avis" a "verbe d'opinion"; it contains no verb.
+- D6 13-1 scene 2 (small, content): the Socrates circles come without a word on what they have to do with "parce que"; the syllogism is only explained in scene 7.
+- D6 13-1 (medium, repetition): every practice returns word for word ("À mon avis, la cantine" 3x, "Tout retard coûte cher" 2x, "Interdire ce livre", "moteur sans huile" 2x within minutes); argumentation connectors, thèse/argument/exemple and concession overlap with 01-2, 15-2, 12-1.
+- D6 13-1 (medium): goal is to formulate one's own thesis and arguments, but the 10 scenes only let you choose or fill one word; no own sentence.
+- D6 11-2 clues (small): the clues 1/3 and 3/3 can only be decided with the 4th clue (irai/aurai, serait/aurait fit until the verb is named), yet Lumen says "Next time, try with fewer: that is more impressive".
+- D6 13-1 chain 2/3 (small, partly own handling): after the last link of task 1 the app goes to task 2 by itself after some time; my late tap on "Next" hit option 2 of the new question and counted as wrong (task counted "not at the first go").
+- D6 13-1 (good): "chain" (syllogism; ethos-logos-pathos-concession for Sunday library; answering "Le vélo est dangereux") builds one whole argumentation; best exercise of the block.
+- D6 13-1 exam (small, distractors): gaps Q2 and Q10 offer "parce que", "Certes" where a noun is needed; "prémisses" and "interjections", "connotés" stand in options without explanation.
+- D6 day summary (small): "154 of 154 answers right" although one task of 13-1 "chain" was marked "Not quite" (66 %); same as D3.
+- D6 16-3 scene 3 (small, content): the scene says "s'opposer à un pouvoir injuste / vivre protégé", the question wants the official words (sûreté, résistance à l'oppression) that were not shown before; solvable by paraphrase.
+- D6 16-3 (good): time bars of the authors' lives with the reign; history connected to literature. History before / after 18-1 and 22-1 would have helped earlier (authors were a pure list on day 1 and 3).
+- D7 16-3 (medium, repetition): "Ancien Régime" 4x, "Conseil constitutionnel" 3x, "pouvoir doit venir du peuple" 3x, "texte de 1750" 3x word for word within the story.
+- D7 plan (small): the story of 16-3 (scenes 5-12) is interrupted four times by review rounds, 3x "Questions that come back" on 19-1/19-2/02-1; the historical line is torn. 02-1/19-1/19-2 questions are identical to the story (4th time).
+- D7 02-1 review (small, ambiguous): "Il ne contient pas encore l'___ de l'auteur": opinion, avis, idée, intention all fit; opinion accepted.
+- D7 16-3 exam (small, distractors): gaps Q7 ("Soleil", "Ve République" after "le Ier ___") and Q14 are given away by grammar; Q10 option "Elle a une valeur constitutionnelle depuis 1971" is the scene's sentence. Good: Q4, Q11, Q12 ask for links between history and literature.
+- D7 04-1 explain (small): "Mot-clé" asked for explanation, but the story only said to circle "mots-clés", its definition ("porte une idée directrice") first appears in the solution; self-graded.
+- D7 16-3 chain (small): wrong options are absurd (de Gaulle in 1792, Louis XIV dies on 14 July), so the chain can be solved without knowing the order.
+- D7 16-1 (medium, repetition): "loi Toubon" gap 3x, "courriel" 3x, "Académie française" 3x, order B-A-C 3x word for word within 45 min; the last 5 questions are all taken from the scenes seen before (4 of 5 from scenes 1-3, none on laïcité).
+- D7 16-1 exam (small, distractors): gap Q7 "9 décembre ___" has one single number among the options (1905 / exception / laïque / Francophonie); gap Q11 only one adjective ("laïque"). No knowledge needed.
+- D7 16-1 scene 15/16 (small, content): two scenes of literary dates at the end of a block about language, State and laïcité; the titles are only names, nothing on what the works say; also partly the same as 16-3 and 22-1.
+- D7 16-1 (good): laïcité from 1598 to 2004 as one line with cases (croix, curé de Lyon / Strasbourg); "Put it in line" (timeline, picture d7-timeline-16-1.png) is the best way so far to learn dates: thinking by order, date shown after each card.

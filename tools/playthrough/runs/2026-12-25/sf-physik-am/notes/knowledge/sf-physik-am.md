@@ -145,7 +145,7 @@
 - Kugelstossapparat: n balls hit -> n fly off, same speed; 1 ball with 2v would fit momentum but has double energy.
 (07-1 exercise) derivation order: Impulssatz sorted by masses -> Energiesatz sorted -> 3. binomische Formel -> divide -> v1+u1=u2+v2 -> v1−v2=u2−u1. v1²−u1² is not (v1−u1)². E of body 2 after: first u2, then ½m2u2² (2 kg 6 m/s on 1 kg -> 8 m/s, 32 J). Frontal 3 kg 1 m/s, 1 kg −7 -> −3, 5.
 
-## 07-2 Vollkommen unelastischer zentraler Stoss (scenes 1-10 of 11, rest day 6)
+## 07-2 Vollkommen unelastischer zentraler Stoss 
 - Unelastisch (= plastisch): part of kinetic energy -> innere Energie (Verformung, Wärme). Vollkommen unelastisch: bodies stick, same speed after; most kinetic energy possible converted. Dents but different speeds after: unelastisch, not vollkommen.
 - Gesamtimpuls stays in EVERY collision (forces between the cars equal and opposite; outer forces neglected for the short moment). What one loses the other gains.
 - v^N = (m1v1+m2v2)/(m1+m2) (also written u). 1000 kg 20 m/s on resting 1500 kg -> 8 m/s. Backwards: v1=((m1+m2)u − m2v2)/m1.
@@ -153,3 +153,69 @@
 - Equal masses, one at rest: v^N=½v1, exactly half of the kinetic energy converted (share does not depend on speed; double speed -> 4x joules).
 - Second at rest: share ΔE/E = m2/(m1+m2) (resting mass on top). 3 kg on 2 kg: 40 %. Light on very heavy: nearly all converted; heavy on light: little. Arrow 0.05 kg 60 m/s in 2.95 kg -> 1 m/s.
 - Frontal: signs! 3 kg·4 + 1 kg·(−6)=6 -> 1.5 m/s. Both stand still if total momentum 0 (5·2=2·v -> 5 m/s). Mistake: forgetting the minus -> v^N too big. In ΔE v1−v2 also with sign: driving towards each other -> speeds add (2 kg 5, 3 kg −5: v^N=−1, ΔE=½·(6/5)·10²=60 J).
+- (sc. 10-11) Same example with both speeds taken positive gives +5 instead of −1: too big. Negative v^N = pair slides left (not a calculation mistake). 1 kg 4 right, 3 kg 4 left: ΔE=½·¾·8²=24 J.
+- Totalstillstand: equal masses, equal opposite speeds -> total momentum 0 -> v^N=0, ΔE=m v1² = the whole kinetic energy (2×1000 kg, 10 m/s -> 100 kJ). Different masses, same speed: slide in the direction of the heavier one.
+- Equal masses, partner at rest: ΔE=¼ m v1². Resting partner: v1=(m1+m2)v^N/m1 (2 kg on 6 kg, 1.5 after -> 6 m/s).
+- Difference: elastic keeps momentum AND kinetic energy; unelastic only momentum. Bullet 0.01 kg 400 m/s in 1.99 kg -> 2 m/s. Exam 19/19.
+
+## 07-3 Impuls als Vektor: schiefe Stösse in der Ebene
+- p⃗=m v⃗, same direction as v. px=m vx, py=m vy; |p|=√(px²+py²) (minus disappears when squaring). 0.5 kg, (5,−12) -> 6.5 kg m/s. From size and angle α to x-axis: px=|p|cosα, py=|p|sinα (8 at 40° -> py 5.14).
+- Gesamtimpuls = vector sum: put arrows end to end; perpendicular -> Pythagoras (6 E + 8 N = 10, not 14). Sizes may only be added if same direction. Sizes 5 and 8: total between 3 and 13.
+- Schiefer Stoss: Stosslinie = perpendicular to touching surface; momenta not parallel to it -> bodies fly off obliquely. Impulssatz holds for EACH component separately (x and y equation). Puck in x-direction on resting puck: y sum before 0 -> after p2y=−p1y; so one cannot fly obliquely while the other goes exactly in x.
+- Method: x: m1v1=m1u1x+m2u2x; y: 0=m1u1y+m2u2y. (2 kg 6 m/s on 4 kg, u1=(2,3) -> u2=(2,−1.5).) Heavier body -> smaller speed. Both moving: total vector first, minus puck 1 = puck 2, then divide each component by m2.
+- Crossing (vollkommen unelastisch): v⃗^N=(m1v⃗1+m2v⃗2)/(m1+m2) = Schwerpunktsgeschwindigkeit. px=m1v1, py=m2v2, size √, divide by total mass. 1500 kg 16 E + 1000 kg 18 N -> 30000 -> 12 m/s; components 9.6, 7.2. km/h may be used directly if all in km/h. Equal masses 40/30 km/h -> 25 km/h (halve components).
+- Direction: tanθ=py/px (from East towards North), θ=tan⁻¹, calculator DEG. Take MOMENTA, not speeds (1000 kg 10 E, 2000 kg 8 N: tan=1.6 -> 58.0°). Nearer to the side with more momentum.
+- Kinetic energy is a scalar: no components, no energy law for x and y; v²=vx²+vy². (2 kg, (2,3) -> 13 J.) Converted energy = E before (sum) − E after (½ M v^N²): 2×1000 kg 15/20 -> 312.5−156.25=156.25 kJ. 2×2 kg, 3 E/4 N -> 12.5 J.
+- Billiard: elastic, equal masses, one at rest, hit obliquely -> fly apart at a right angle; v1²=u1²+u2² (10, 6 -> 8; 13, 5 -> 12). One 35° left -> other 55° right.
+- Bande (fixed wall), elastic, no friction: component perpendicular to wall reverses, parallel stays. |Δp|=2 m v⊥ (0.3 kg, 4 perp., 6 parallel -> 2.4). Smooth oblique collision: component perpendicular to the Stosslinie stays; along it calculate like the central straight collision.
+(29-1, explain exercise D6) x ∈ I, read "x Element I": x is an element of the set I, here lies in the interval I. 2 ∈ {1,2,3}. Anfangswertproblem = DGL + given values like y(x0)=y0 that fix the constants.
+
+## 10-3 Das Integral: Fläche und Summe (scenes 1-14, day 6)
+- ∫_a^b f(x)dx = Fläche zwischen Graph und x-Achse von a bis b = Grenzwert der Streifensummen f(x)·Δx für Δx→0 (dann dx statt Δx). Narrower strips -> more exact.
+- Rising curve: height at left edge -> sum too small, right edge -> too big; falling curve the other way round. Example x from 0 to 2, 4 strips: left 1.5, right 2.5, true 2. x² the same, left: 1.75.
+- Obersumme O_n (too big), Untersumme U_n (smallest height, too small); integral lies between. f=x on 0..1: O_n=(1/n²)(1+...+n), 1+...+n=n(n+1)/2 -> O_n=1/2+1/(2n) -> 1/2 (n=50: 0.51). x²: 1²+...+n²=n(n+1)(2n+1)/6, O_n=(2n²+3n+1)/(6n²)=1/3+1/(2n)+1/(6n²) -> 1/3. Parts with n below go to 0: (3n²+5n+2)/(4n²) -> 0.75.
+- Stammfunktion F: F'=f. ∫_a^b f dx = F(b)−F(a). Rule x^n -> x^(n+1)/(n+1); factors stay, sums piece by piece, number 5 -> 5x. 6x²+5 -> 2x³+5x. ∫0..3 x²=9; ∫1..2 x³=3.75. Lower limit does not always give 0. Put brackets with minus: −20−(−14)=−6. ∫1..3(3x²−2)=22.
+- Infinitely many Stammfunktionen, differ by constant C; C cancels in the definite integral. With given value: 2x+6, F(0)=4 -> x²+6x+4.
+- Integral is orientiert: area below axis counts negative (∫−1..1 x dx=0; ∫0..3(2x−4)=−3). Sichtbare Fläche: split at the Nullstelle, count every piece positive (x from −2 to 2: 4; 2x−6 from 0 to 4: 9+1=10, integral −8).
+- Straight line: rectangle + triangle (∫1..3(2x+1)=6+4=10).
+- Moving upper limit: I(b)=∫_0^b f = F(b)−F(0), a new function (2x−4: b²−4b). f below axis -> F falls, above -> F rises; f is the slope of F. Where f crosses the axis F has an Extrempunkt: from above to below Hochpunkt, from below to above Tiefpunkt.
+- F(b)=F(a)+orientierte Fläche; one start value needed (F(1)=3, +6, −2 -> F(6)=7).
+(scenes 15-21)
+- Area in force-extension diagram = Arbeit, W=∫F ds. Feder F=D s: W=½ D s² (400 N/m, 0.05 m -> 0.5 J). Already stretched: W=(D/2)(s2²−s1²), square first, then subtract (500 N/m, 0.04->0.10: 2.1 J). Second 0.1 m needs 3x the work of the first.
+- Weg = ∫v dt; ∫a dt = Änderung der Geschwindigkeit (not way). Free fall v=g t -> (g/2)T² (2 s: 19.6 m). v=2t, 4 s -> 16 m; v=3t², 2 s -> 8 m; a=6t, 3 s -> 27 m/s. Not end speed·time.
+- 1/x²=x^(−2) -> −1/x. ∫1..4 = 3/4; ∫2..5 6/x² = 1.8; ∫1..b = 1−1/b (never above 1; 0.9 -> b=10).
+- e^(ax) -> (1/a)e^(ax); e^0=1 at the lower limit! ∫0..1 e^(4x)=(e⁴−1)/4; ∫0..2 e^(0.5x)=2e−2=3.44.
+- Exception 1/x: ∫1/x dx = ln|x|+C (power rule would divide by 0). ln 1=0, key ln not log. ∫2..6 3/x = 3 ln 3 = 3.30.
+- Points -> rod: Σm_i x_i -> ∫x dm, dm=λ dx, λ=Längendichte (kg/m), constant λ in front. Schwerpunkt x_s = ∫x dm / M. λ=2, 3 m: 9/6=1.5 m; homogeneous rod: the middle (1..5 m -> 3 m). λ=5, 0..4 m: ∫x dm=40 kg·m.
+- (Remember) Hauptsatz = ∫_a^b f dx = F(b)−F(a). x^n rule for n ≠ −1.
+(mistake exercise + exam 20/20, day 7) Always upper minus lower limit F(b)−F(a). −25−(−16)=−25+16=−9. Visible area of x³ on [−2;2]: 4+4=8. x² on 0..2, 2 strips, right edge: 5, exact 8/3. Rod 0..L: x_s=L/2. cm -> m first in W=½Ds² (400 N/m, 15 cm: 4.5 J).
+
+## 10-4 Skalarprodukt und Kreuzprodukt (17 scenes, day 7)
+- Skalarprodukt a·b = a b cosφ = ax bx + ay by + az bz (same components multiplied, then ADDED) = a number (Skalar), order irrelevant. (1,2,3)·(4,−5,6)=12; (2,3)·(4,5)=23.
+- Arbeit W=F·s=F s cosφ: only the part of F along the way counts. 50 N, 60°, 6 m -> 150 J. F=W/(s cosφ). Flatter rope (smaller angle) -> more work. In components: (3,4,0)·(2,−1,5)=2 J.
+- Sign: spitz +, 90° -> 0 (senkrecht, no work), stumpf −. Same direction greatest, opposite: cos180=−1. Negative work = force brakes (Reibung). Weight on level way: 0; lifting (1,2,0) with weight (0,−150,0): −300 J.
+- Magnetischer Fluss Φ=B·A=B A cosφ in Wb (Weber); A = Flächenvektor, arrow perpendicular to the area. B in T. 0.2 T, 0.5 m², 0° -> 0.1 Wb; 60° -> 0.05 Wb.
+- Betrag in space a=√(ax²+ay²+az²); (2,3,6) -> 7.
+- Angle: cosφ=a·b/(a b), then cos^-1 (calculator DEG). Negative value -> stumpfer Winkel (cos^-1(−0.5)=120°). (2,1,2),(0,3,4): 11/15 -> 42.8°. By heart: cos30=√3/2, cos45=1/√2, cos60=1/2, sin30=1/2.
+- Find component for senkrecht: a·b=0, solve ((t,3,0),(1,2,5): t=−6); other target value the same way. In the plane, perpendicular: swap components, change ONE sign: (3,5) -> (−5,3).
+- Kreuzprodukt a×b = a vector, senkrecht to a and b, direction Rechte-Hand-Regel: curl fingers from a to b, thumb = a×b. ex×ey=ez, ey×ez=ex (order x,y,z goes in a circle). Antikommutativ: b×a=−a×b. (ex, ey, ez = Einheitsvektoren on the three axes.)
+- |a×b|=a b sinφ = Fläche of the Parallelogramm; triangle = half (½·8·5·sin30=10 m²). 90° -> 20°: Skalarprodukt grows, |Kreuzprodukt| sinks.
+- Kreuzprodukt 0 = parallel (or anti-parallel), Skalarprodukt 0 = senkrecht; both 0 -> at least one is the Nullvektor.
+- Components: x: ay bz − az by; y: az bx − ax bz; z: ax by − ay bx. (1,2,3)×(4,5,6)=(−3,6,−3). (1,2,0)×(3,0,4)=(8,−4,−6). Typical mistake: order in y swapped.
+- Drehmoment M=r×F in Nm, r from Drehpunkt to Angriffspunkt; Betrag M=r F sinφ; along the Drehachse (r on x, F in y -> M on z). 0.25 m, 80 N, 30° -> 10 Nm. Greatest: grip far outside, pull quer (90°). Pull along the wrench (parallel, also F=−3r) -> 0. Plane: Mz=rx Fy − ry Fx ((0.3,0,0),(10,40,0): 12 Nm). (2,0,1)×(0,3,0)=(−3,0,6).
+(10-4 vector route, exam 20/20, trainer, day 7) b on a line y=3 with (−3,2)·b=−3: −3x+6=−3 -> x=3. ex×ez=(0,−1,0)=−ey. (−1,4,3)×(−2,1,−1)=(−7,−7,7). (1,1,0),(1,0,0): 45°. a=10, b=9, 60° -> 45.
+
+## 10-1 Drehmoment und Hebelgesetz (10 scenes, day 7)
+- Drehmoment M = r·F (perpendicular force) in Newtonmeter (Nm; never write Joule for it) = Drehwirkung. 0.5 m, 40 N -> 20 Nm. F=M/r, r=M/F. cm -> m first.
+- Oblique: M = r F sinφ (φ between arm and force); only F sinφ (perpendicular to the arm) turns, F cosφ only pulls at the screw. 90° = maximum; half the maximum at 30° (not 45°). 0.4 m, 150 N, 60° -> 52.0 Nm.
+- Wirklinie = the straight line on which the force lies. Wirksamer Hebelarm = senkrechter Abstand of the Wirklinie from the Drehpunkt = r sinφ (not the tool's length). Wirklinie through the Drehpunkt (φ=0° or 180°) -> arm 0 -> M=0. (50 N, line passes 0.10 m beside -> 5 Nm.)
+- As vector M=r×F, perpendicular to both, along the Drehachse; its direction gives the Drehsinn.
+- Hebelgesetz (Archimedes): Kraft·Kraftarm = Last·Lastarm, F1 r1 = F2 r2 (balance, perpendicular forces). Longer arm -> smaller force (3x arm, 1/3 force). Bigger force needs the shorter arm. Nageleisen 3000 N, 0.06 m, 1.2 m -> 150 N.
+- Seesaw: m1 r1 = m2 r2 (g cancels); lighter child sits further out. Both moving in by the same distance breaks the balance (30·1.5 > 40·1.0).
+- Rod length: l = F1 r1/F2 + r1 (90 N at 0.4 m, 30 N -> 1.2+0.4 = 1.6 m; do not forget to add r1).
+- Zweiseitiger Hebel: force and load on different sides of the Drehpunkt (Wippe, Schere). Einseitiger: same side (Nussknacker, Schubkarre: wheel = Drehpunkt; both arms measured from the axle; 500 N, 0.4, 1.6 -> 125 N). Law the same.
+- Several forces: signs, gegen den Uhrzeigersinn +, im Uhrzeigersinn −; Gleichgewicht: Σ M_i = 0. (50·0.3 − 20·0.9 = −3 Nm -> turns clockwise.) (30·0.4+20·0.8=28 Nm; 40 N -> 0.7 m.)
+- Kräftepaar = two equal, opposite forces on parallel Wirklinien: sum 0, does not shift, only turns; M = F·r, F only ONE force, r distance between the lines; same for every Bezugspunkt. Steering wheel 40 cm diameter, 12 Nm -> 30 N per hand.
+- Body at rest: Σ M = 0 around ANY point. Clever Bezugspunkt: where the lines of as many unknown forces as possible pass (their arm is 0, they drop out). One moment equation alone does not prove rest: also sum of all forces = 0. Beam on A and B, 1.2 m apart, 90 N at 0.4 m from A -> around A: F_B=30 N.
+- (Remember) symbol M, rarely τ; r from Bezugspunkt to Angriffspunkt; 1 Nm = 1 kg m²/s².
+- (07-1 explain exercise, D7) Abgeschlossenes System = System ohne äussere Einwirkung; condition for the Erhaltungssätze.

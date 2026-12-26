@@ -1,16 +1,15 @@
 # State
-How I work: cwd = learners/biologie. ./l = p with filter (hides repeats), ./s = p with filter for reading exam questions. 
-Story: MC `./l tap X / tap 6 / tap 6` (scene, 3 options) or `tap X / tap 7 / tap 7` (practice, 4 options); word `./l type 3 WORD / tap 4 / tap 4`; number `./l type 3 N / tap 14 / tap 4`. On mega page `tap 2` continues.
-Exam: read forward: `./s tap 7 / tap 8 / tap 8 ...` (skip; true/false has skip at 6, chain stops there, go on with tap 6), then answer backwards from the last: `tap X / tap 7` (true/false: back = 5), then `tap 2` overview, `tap 2` hand in. Read p look before going on.
-Tiles exercise: tapped tile goes to top; tiles that were before it move +1, those after keep their number.
-133 blocks, ~7 legs/day. Notes after each block; diary+state after each day; day over -> `p sleep`.
-RULE: knowledge file = only what screens taught, complete but short; it is all I may use in the exam (LEARNER.md "Rule for the exam"). Doubts about app content -> issues.md.
-./c = filter for card sorting (hides boxes, check their order first).
-Better exam way: answer forward, `./s tap ANSWER / tap 8` (4 options), true/false `tap ANSWER / tap 6` (question 1: tap 5); at the end `./p tap 2` = hand in. Use `./l pick N` / `./l answer 3 WORD` in stories.
-Punnett exercise ("genes"): marked cell, press allele/child button; button order of children changes per task.
-Clue exercise: `tap 2` = next clue; answer only when sure.
-Exam, best way (day 3): enter exam, `./skim` = shows all questions (stops at the last); decide; `./p think 90`; `./back a15 a14 ... a1` = my answers from the LAST question to the first; check the printout; `./p tap 2` overview, `./p tap 2` hand in. (./x N = answer one question and go on.)
-Explain task: `./l type 2 "text" / tap 4`, then `tap 5` Solid / `tap 3`. Mega page: `./l tap 2 / go`.
-Reviews (mega page, no story): MC = `./l tap N / tap 7 / go` (4 options; Sure = 7; with 3 options Sure = 6); word = `./l answer 2 WORD`; at the end `tap 6|5|3` Done, `./l tap 2 / go`. After a story is finished never chain two `./l tap 2 / go` without reading. Stories: `./l pick N`, `./l answer 3 WORD`.
+How I work: cwd = learners/biologie. ./l = p with filter (hides repeats), ./c = filter for card sorting (one card per call; it hides the card name if it was seen before, then `./p look | head -9`).
+Stories: `./l pick N` (N = tap number), `./l answer 3 WORD|NUMBER`. After "All scenes done" 5 "Last questions" follow. On mega page `./l tap 2` (often `./l tap 2 / go`); after a story is finished never chain two without reading.
+Reviews (mega page, no story): MC = `./l tap N / tap 7 / go` (3 options: Sure = 6); word/number = `./l answer 2 X`; at the end `tap 6|5|3` Done, then `./l tap 2 / go`.
+Block exam: `./p questions | grep -v 'button "Close"\|unchanged\|"Back"\|^$\|"Skip for now"\|Overview'`; then `./p exam a1 a2 ... / think 60 / tap 8` (numbers = tap numbers, check printout); `./p tap 2` = hand in.
+Slider ("What does your gut say?"): `tap 2` less, `tap 4` more, `tap 5` = my guess; then an MC question.
+Timeline: tap the "Put it between" button; tiles never blocked. Spot the mistake: tap wrong sentence, then the right version.
+Explain task: `./l type 2 "text" / tap 4`, then honest: 5 Solid, 4 Partly, 3 Not yet; then `tap 3`.
+Punnett exercise ("genes"): marked cell, press allele/child button; button order of children changes per task. Clue exercise: `tap 2` = next clue; answer only when sure. "You decide"/chain: read, tap.
+~7 legs/day. Notes after each block; diary at end of day; state at end of shift; day over -> `p sleep`.
+Big slider: `key PageDown`/`PageUp` = big steps, `key ArrowLeft` or tap 2/4 = small steps (work out the number first). Read the comparison before rating an explanation.
+Label the drawing: `./p shot x` + Read the picture; tap place, then name; numbers shift down after each one.
+RULE: knowledge file = only what screens taught, complete but short; it is all I may use in the exam. Doubts about app content -> issues.md.
 ## Where
-Day 4 done (sleep after it -> 1.1. morning). B1-B18 complete = 18 of 133. Next: day 5, `p look`, continue B19 Die Mitose Schritt für Schritt (scene 4 of 8, question "Welche Phase spielt gerade?").
+Day 5 (01.01.27), 14:00, leg 7 of 7, 4 h 35 min done, "1 min left today" but the day is NOT yet declared complete. B1-B22 complete = 22 of 133. Next: `./p look` (mega page), `./l tap 2 / go` = B23 "Grosshirn und Zwischenhirn" scene 1 of 7; when Lumen says the day is complete: diary line for day 5 end, `./p sleep`, then day 6. Diary has day 5 up to B22.

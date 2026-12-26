@@ -1,7 +1,7 @@
 # Issues
 - D1 B1 "Quellen": frame story English ("The path ends at a door of dark wood..."), lesson German; mixed languages on one screen. Small. (Interface is English, maybe by setting.)
 - D1 B1: scene text mentions "Vinland-Karte" without saying what Vinland is or whether the map turned out false ("Ihre Echtheit liess sich lange nicht leicht klären") - small, unsatisfying.
-- D1 B1: the repeated questions are word for word the same (same cloze sentence up to 3x in 40 min, e.g. "Münzen, Werkzeuge und Bauwerke gehören zu den ?"): you remember the sentence, not the idea. Medium.
+- D1 B1: the repeated questions are word for word the same (same cloze sentence up to 3x in 40 min, e.g. "Münzen, Werkzeuge und Bauwerke gehören zu den ?"): you remember the sentence, not the idea. Medium. Also B21: "Paulskirche" cloze 3x, Hambach-order question 3x, "Deutscher Bund" 3x in 40 min.
 - D1 B1: right multiple-choice answers often recognisable without knowledge, wrong options absurd ("Das Königreich war im Winter grösser"). Medium.
 - D1 B1 exam Q7 "Den Begriff «Vetorecht der Quellen» prägte Reinhart ___." options: Koselleck / Sekundärliteratur / Vetorecht der Quellen / Überrest: only one is a name, answer gives itself away. Q12 "ist ein ___" options "Äussere Quellenkritik", "Deutung" don't fit the article. Fill-the-gap distractors are other key terms, not sensible ones. Medium.
 - D1 B3 "Kolonien und Mutterland" scene 6: text first tells the shots of 5 March 1770, then the burning of the Gaspée 1772, then asks "Wie heisst dieses Ereignis?" with both "Gaspée-Affäre" and "Boston Massacre" as options. "Dieses" points to the last one; I took Gaspée = marked wrong. Unclear question. Medium.
@@ -9,7 +9,7 @@
 - D1 B4 cloze "Konföderationsartikel": typed "Konfederationsartikel" -> "Very close. Look at your word again." and a second try. Good. (Second tap on Check with the same word then counted as wrong.)
 - D2 B5 exam: Q2 "Der britische Aussenminister ___ schlug eine gemeinsame Erklärung vor" is followed directly by Q3 "Der britische Vorschlag kam von Aussenminister George Canning. True/False": same fact twice, one gives away the other. Small-medium.
 - D2 B6 sc.3: the calculation "28 Millionen, vier Fünftel Bauern" comes back 10 min later with identical numbers: you just type 22.4 from memory, no value. Also in B2/B4 ("640->480 Einwohner", "1783-1776"). Small.
-- D2 B8 exam Q2: "Nach Art. 3 liegt die Souveränität bei der ___." options Frau / Putsch / Willens / Nation: nonsense distractors again (seen in every exam so far).
+- D2 B8 exam Q2: "Nach Art. 3 liegt die Souveränität bei der ___." options Frau / Putsch / Willens / Nation: nonsense distractors again (seen in every exam so far). Also B21 Q13 (Revolution von ___: "Versailles"/"Novemberverträge") and Q15.   Also B22 Q1 (year gap: only one option is a year). Also B25 Q4, B26 Q7.
 - D2 B9 exercise "Guess the number": wording "Your guess is 1 Stunden too high." mixes English and wrong German plural. Small.
 - D2 B9 exercise: "Wie viele Menschen lebten in der Schockstadt Manchester ungefähr?" gives no year; not taught either. Small.
 - D2 B10: after Industrialisierung the path returns to Philadelphia 1787 (US-Verfassung), content partly repeated from B4 ("Konföderationsartikel", checks and balances) - no time line order: USA 1607-89 -> 1823 -> France 1789 -> industry -> USA 1787. Confusing order. Medium.
@@ -36,6 +36,18 @@
 - D4 B19 sc.8 task asks for "Grundschulunterricht" for the gap "Der ? ist ... ein Recht und eine Pflicht": a learner may well write "Schulbesuch" (word of the scene question above); not tried. Small.
 - D5 (own mistake, not Lumen): in the return round 'Kolonien' one wrong tap (London verspricht, nie mehr Zölle zu erheben) came from joining two taps without reading; does not count as a learner error.
 - D5 B20: the cloze "Gleichgewicht der Mächte" 3x word for word in 25 min (sc.1, end of sc.2, end of sc.6), "Metternich Forderung" 3x, "Dynastien" 3x; same pattern as D4 B16/B18 (word-for-word repeats). Small.
-- D5 B20 exam Q4: gap "Die Wiener Schlussakte umfasste ___ Artikel" options: Heilige Allianz / Karlsbader / 121 / Wiener Schlussakte: only one is a number, no knowledge needed (same as D1 B3, D2 B8 gap options); Q11 has "Juni" as option. B19 exam Q3/Q8 likewise. Small-medium.
+- D5 B20 exam Q4: gap "Die Wiener Schlussakte umfasste ___ Artikel" options: Heilige Allianz / Karlsbader / 121 / Wiener Schlussakte: only one is a number, no knowledge needed (same as D1 B3, D2 B8 gap options); Q11 has "Juni" as option. B19 exam Q3/Q8 likewise. Small-medium. Also B26 Q11 ("___ Tagen": 100, 100 000, two word options).
 - D5 B20 exam Q2/Q3: options "Rheinschifffahrtskommission", "Rangordnung der Diplomaten" never taught, only wrong options. Small.
 - D5 B20 exercise "improve the text": right version "Diese setzten sich später durch, etwa 1848" - scene 9 only says the Märzrevolution broke out in 1848, not that it succeeded; doubt about "setzten sich durch". Small.
+- D5 (own mistake, not Lumen) "Explain Tagsatzung": I tapped "Solid" together with "show", before reading the block's line. Really only "Partly there": the changing places (Zürich, Bern, Luzern) were not in my notes.
+- D6 B23 exam: Q8 "Warum spricht die Quelle von einer schmalen Basis" - no source is shown in the question (story sc.7 had no quoted source either). Fill-gap options again of the wrong kind ("oben", "Giovine" for a town; Q9), so Q7/Q9 solvable without knowledge. Low.
+- D6 B23: "Mazzini gründete ... hiess Giuseppe ?" 3x, "Zuordnung Mazzini/Gioberti" 3x, word for word in 48 min. Low.
+- D6 B24 sc.4: "das Bürgerrecht hat nur eine kleine gebildete Elite, vor allem in den Vier Kommunen" and next paragraph "Nur dort haben auch Menschen ausserhalb der Elite das Bürgerrecht" - reads like a contradiction at first. Low.
+- D6 B24 closing text: "Jede Macht regierte ... oder mit Terror": sc.6 names the Vernichtungsbefehl against the Herero in one sentence, then asks only about the 2 % investments; no order-giver, no number of dead, no word "Völkermord". Heavy topic handled too thinly. Medium.
+- D6 B24: "Singapur, Gibraltar ... Dieser Kolonietyp" 3x, "Lugard ... ? Herrschaft" 3x word for word in 50 min. Low.
+- D6 B24 exam Q14 compares Algeria with "einer typischen nordamerikanischen Siedlungskolonie": the B24 story never describes that type for North America; Q10/Q12 gap options of the wrong kind (town, policy for a person), solvable without knowledge. Low.
+- D6 B25 sc.5: "Casement nennt dir zwei Männer" - Casement was never introduced before; who he is (what office, what report) is never said, only "1904 Bericht von Roger Casement" on a timeline in sc.6. Small.
+- D6 B25: "Sepoys", "Geiseln", "europäischen Offizieren", "Menschenrechte", "Rassismus" each 2-3x word for word in 30 min. Small, same pattern as B18/B20/B23/B24.
+- D6/7 B26: initiative deadline "18 Monaten" appears only inside a wrong option (sc.2), never stated as a fact although sc.2 hints "in viel kürzerer Zeit" (see B18 sc.9). Small-medium, exam fact.
+- D6/7 B26: "repräsentative Demokratie" cloze 5x and "Nationalrätin stimmt anders" 4x word for word within an hour of play. Most of the block repeats B18/B19 (Referendum, Volks-/Ständemehr, 200/46, Bundesrat). Medium: little new.
+- D6 the path jumps from B25 (Kongo) to B26 (Swiss democracy) without any link; the civics blocks B18, B19, B26 stand apart from each other. Small.

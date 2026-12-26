@@ -160,3 +160,57 @@
 - Sulfat SO4^2-, Nitrat NO3^-, Phosphat PO4^3-. (Carbonat kommt noch.)
 - Endung -it = ein O weniger als -at, gleiche Ladung: Sulfit SO3^2-, Nitrit NO2^-, Chlorat ClO3^- / Chlorit ClO2^-. -id = ohne Sauerstoff (Cl- Chlorid, Li3N Lithiumnitrid).
 - Salze: KNO3 Kaliumnitrat (Dünger), LiNO3, Na3PO4 (3·+1 und 3-: Summe null; Gruppe wird nicht zerlegt).
+- (scenes 3-9, D6) Carbonat CO3^2-: ein C, drei O (Kalk CaCO3; Soda = Natriumcarbonat Na2CO3). FePO4: Fe3+.
+- Hydrogen-Ionen: ein H+ mehr = eine negative Ladung weniger: HCO3^- Hydrogencarbonat, HSO4^- Hydrogensulfat, HPO4^2- Hydrogenphosphat, H2PO4^- (zwei H+).
+- Klammer nur, wenn ein Molekül-Ion mehrmals vorkommt: Ca(NO3)2, Mg3(PO4)2, Ca3(PO4)2, Al2(SO4)3, Al(NO3)3; NaNO3 ohne. Ion nie verändern (nicht CaN2O6, nicht P2O8), nur Anzahl ganzer Ionen. Zahl hinter der Klammer gilt für alles darin: Cr2(SO4)3 = 12 O.
+- Ammonium NH4^+ = positives Molekül-Ion, (NH4)2CO3. Ammoniak NH3 = neutrales Molekül. Phosphid = P3-.
+- Rückwärts: Ladung Anionen zusammen : Zahl der Metall-Ionen: Cu3(PO4)2 -> 6:3 = Cu2+; Cr(NO3)3 -> Cr3+. K2X -> X2-.
+- (exercise D6) N und C tragen 3 O (Nitrat, Carbonat), S und P 4 O (Sulfat, Phosphat). Alltag: Höllenstein AgNO3, Kalisalpeter KNO3, Schneckenkorn FePO4, Trinatriumphosphat Na3PO4, Gips CaSO4·2H2O, Bittersalz MgSO4·7H2O, Kalk CaCO3.
+- 02-1 (label exercise D6): Durchmesser: Wasserteilchen < 0,001 µm, Filterporen etwa 10 µm, feiner Sand > 100 µm. Pumpe zieht Luft aus der Saugflasche, Luftdruck drückt Flüssigkeit durch.
+## 20-1 Reaktionsgleichungen aufstellen und ausgleichen (scenes 1-8, D6)
+- Wortgleichung zuerst. Links vom Pfeil Ausgangsstoffe = Edukte, rechts Produkte. Methan (Erdgas) + Sauerstoff -> Kohlenstoffdioxid + Wasser; Magnesium + Sauerstoff -> Magnesiumoxid. Verbrennen = Reaktion mit Sauerstoff.
+- Atome werden nur neu verteilt: links und rechts gleich viele von jeder Sorte.
+- Koeffizient = Zahl vor der Formel (wie viele Teilchen; 1 wird nicht geschrieben). Index = kleine Zahl in der Formel, gehört fest zum Stoff. Atomzahl = Koeffizient · Index; Index hinter Klammer gilt für ganze Klammer: 2 Al(OH)3 = 6 O; 4 (NH4)2SO4 = 32 H.
+- Zweiatomige Elemente: H2, N2, O2, F2, Cl2, Br2, I2. (Na nicht: Na + F2.)
+- Zustände: (s) fest, (l) flüssig, (g) gasförmig, (aq) in Wasser gelöst. HCl(g) -> HCl(aq): Gas löst sich. Doppelpfeil = Gleichgewichtsreaktion, läuft in beide Richtungen.
+- Ausgleichen nur mit Koeffizienten, nie Index ändern (H2O2 ist nicht Wasser). Atomsorte für Atomsorte: 2H2 + O2 -> 2H2O; 2Na + Cl2 -> 2NaCl; 2Ca + O2 -> 2CaO; H2 + Cl2 -> 2HCl; 2C + O2 -> 2CO; 2Mg + O2 -> 2MgO; N2 + 3H2 -> 2NH3 (Ammoniak); 3Fe + 2O2 -> Fe3O4.
+- kgV-Trick, wenn die Zahlen nicht passen (2 und 5 -> 10): 4P + 5O2 -> 2P2O5; 2Cr + 3Cl2 -> 2CrCl3; 4Al + 3O2 -> 2Al2O3.
+- (20-1, scenes 9-12) Verbrennungen: Reihenfolge C, dann H, zuletzt O (O2 steht links allein). C3H8 (Propan) + 5O2 -> 3CO2 + 4H2O; CH4 + 2O2 -> CO2 + 2H2O; 2C2H6 + 7O2 -> 4CO2 + 6H2O.
+- Hochofen: Fe2O3 + 3CO -> 2Fe + 3CO2 (jedes CO nimmt ein O auf). Schienen schweissen: Fe2O3 + 2Al -> Al2O3 + 2Fe. 2Al + 3ZnO -> Al2O3 + 3Zn. Säuren: Zn + 2HCl -> ZnCl2 + H2; 2Al + 6HCl -> 2AlCl3 + 3H2 (Zahl vor HCl immer gerade, da H2 paarweise).
+- Endkontrolle: jedes Element beidseits zählen (über alle Stoffe zusammen). Endform = kleinste ganze Zahlen; nur alle Koeffizienten gemeinsam kürzen (2N2+6H2->4NH3 halbieren).
+- Gleichung = Rezept: gewünschte Zahl Produkt : Koeffizient des Produkts = wie oft sie abläuft, dann mal Koeffizient des Edukts: 10 NH3 -> 5-mal -> 15 H2; 24 H2O -> 12 O2.
+- (20-1 exam/trainer/exercise) 2Li + Br2 -> 2LiBr; 4Cu + O2 -> 2Cu2O; 4NH3 + 6NO -> 5N2 + 6H2O; 2H3PO4 + 3Na2CO3 -> 2Na3PO4 + 3H2O + 3CO2; S + O2 -> SO2; 2K + Cl2 -> 2KCl. Rösten: 3FeS + 5O2 -> Fe3O4 + 3SO2. Zurückrechnen: 2 Fe3O4 -> 6 FeS, 10 O2, 6 SO2. Edukte stehen im Satz nicht immer vorn, in der Gleichung immer links.
+- 15-1 (explain D6): einatomiges Ion = aus einem einzigen Atom (Al3+, S2-); Anion = negativ, hat Elektronen aufgenommen.
+## 10-1 Warum Nichtmetallatome Elektronenpaare teilen (D6)
+- Elektronenpaarbindung = kovalente Bindung: zwei Atome teilen sich Aussenelektronen als gemeinsames Paar (mindestens eins); jedes Atom gibt 1 Elektron ins Paar; das Paar zählt für beide ganz. Kein Atom gibt sein Elektron ganz ab (sonst Ionen).
+- Edelgasregel (Lewis und Kossel 1916): Atome besonders stabil mit so vielen Elektronen wie ein Edelgas. Oktettregel: viele Hauptgruppenatome streben 8 Aussenelektronen (4 Paare) an, zuverlässig bei C, N, O. H braucht nur 2 (Helium) -> nur eine Bindung, H2, kein H3.
+- Cl2, I2: jedes Atom behält 6 ungeteilte Elektronen, zählt mit dem Paar 8 (Cl wie Argon; C, N, O, F wie Neon). HCl, HBr: Einfachbindung, zusammen 1+7 = 8 Aussenelektronen.
+- Zahl geteilter Paare = 8 minus Hauptgruppennummer: C 4, N 3, O und S 2, Halogene 1.
+- Ausnahmen von der Oktettregel: B in BF3 nur 6 Aussenelektronen, S in SF6 12.
+- Drei Bindungsarten: Nichtmetall+Nichtmetall kovalent (NH3); Metall+Nichtmetall Ionenbindung (NaCl, CaO, MgO, KBr); Metall allein Metallbindung (Cu, Fe, Na): jedes Atom gibt Aussenelektronen in eine gemeinsame Wolke.
+- Elektronenpaarbindung ist gerichtet -> bestimmt die räumliche Form des Moleküls. CH4: C mit 4 Einfachbindungen = 8 Elektronen.
+- H2, N2, O2, Halogene als Paare, P4 als Viererpaket, C einzeln: H2+F2->2HF; H2+Br2->2HBr; N2+3F2->2NF3; P4+6H2->4PH3.
+## 10-2 Elektronenformeln: Einfach-, Doppel-, Dreifachbindung (D6 scene 1)
+- Valenzstrichformel: ein Strich = ein Elektronenpaar = 2 Elektronen. Zwischen den Atomen: bindendes Paar (gehört beiden); am Rand: freies Paar (gehört nur einem Atom).
+- O2: 2 gemeinsame Paare = Doppelbindung, dazu je 2 freie Paare pro O (mit nur einem Paar käme O auf 7).
+- Oktett prüfen: bindende + freie Paare um ein Atom, je 2 Elektronen, zusammen 8.
+- (10-2, scenes 2-8, D7) Einfachbindung 1 Paar (Cl2, CH4), Doppelbindung 2 (O2, CO2: O=C=O), Dreifachbindung 3 (N2: N≡N, je 1 freies Paar pro N). HCN: H–C≡N, freies Paar am N.
+- Freie Paare je Atom: Halogene 3, O (und S) 2, N (und P) 1, C und H 0; fürs Molekül zusammenzählen: Cl2 6, CH3OH 2, N2 2. H2O: 2 bindende + 2 freie; NH3, PH3: 3 bindende + 1 freies.
+- Elektronegativität = wie stark ein Atom die Bindungselektronen anzieht. Gleich -> unpolare Bindung (Cl2, O2); verschieden -> polar: stärker ziehendes Atom Teilladung δ−, das andere δ+ (H δ+ – Cl δ−; O–H; N–H). Keine ganzen Ladungen. Sehr grosser Unterschied -> Ionenbindung (Na, Cl).
+- Dipol = Molekül mit positiver und negativer Seite. Form entscheidet: CO2, CS2 gerade -> Dipole heben sich auf, kein Dipol (Bindungen bleiben polar). H2O, H2S gewinkelt -> Dipol.
+- Bindungsenergie = Energie zum Trennen einer Bindung. Mehr Paare = fester und kürzer: C–C 350 kJ/mol, 154 pm; C=C 614, 134 pm; C≡C 839, 120 pm (stärker, aber nicht doppelt so stark).
+- Grössere Atome: länger, meist schwächer: H–H 74 pm; N≡N 110 pm, 945 kJ/mol (darum reagiert N2 ungern); Cl–Cl 199 pm, 243; Br–Br 228 pm; I–I 267 pm, 151.
+- (10-2 exercise) Freie Paare: CH4 0, NH3 1, H2O 2, HCl 3, CO2 4, Cl2 6, CCl4 12. ΔEN (Differenz) von unpolar bis ionisch: Cl–Cl 0; C–Cl 0,61; H–Cl 0,96; H–O 1,24; H–F 1,78; K–F 3,16. EN-Werte: K 0,82, H 2,20, C 2,55, Cl 3,16, O 3,44, F 3,98.
+## 11-1 Lewis-Formel und Oktettregel (D7)
+- Beide Formeln zeigen nur Valenzelektronen, nie Kern und innere Elektronen. Reine Lewis-Formel (Elektronenformel): alles Punkte (freies Paar = 2 Punkte). Valenzstrichformel: jedes Paar = 1 Strich.
+- Valenzelektronen eines Moleküls = Summe (Hauptgruppennummer mal Anzahl Atome): H2O 8, CO2 16, CH4 8, CH4O (Methanol) 14, NF3 26, C2H6O (Ethanol) 20, C3H8 (Propan) 20, CH3COOH (Essigsäure) 24. Durch 2 = Zahl der Paare (bindend + frei): Methanol 7, CH4 4, F2 7, NF3 13.
+- Freie Paare = alle Paare minus bindende: H2O 4-2 = 2; NF3 13-3 = 10 (je 3 an F, 1 am N).
+- Oktettregel: Atome binden, bis sie 8 Aussenelektronen haben (Edelgaskonfiguration); bindende Elektronen zählen für beide. Bindigkeit = Zahl der Bindungen = 8 - Valenzelektronen (P, N 3; O 2; C 4; Halogene 1; H Ausnahme: 1, mit 2 Elektronen zufrieden wie Helium). Edelgase binden nicht.
+- Vorgehen: Atome notieren, Valenzelektronen zählen, Bindigkeit bestimmen, Atom mit HÖCHSTER Bindigkeit in die Mitte (O in H2O, P in PCl3, N in NH3), übrige rundherum, Bindungen und freie Paare verteilen, am Schluss Oktett prüfen (nur 6 am C -> es fehlt ein Paar).
+- Reichen Einfachbindungen nicht: Doppelbindung. CO2: 2 C=O = 4 bindende + 4 freie Paare (je 2 am O, keines am C). O–C–O einfach wäre falsch: C nur 4 Aussenelektronen. Formaldehyd H2CO: 2 C–H + 1 C=O = 4 bindende Paare.
+- Valenzstrichformel sagt die räumliche Form nicht zuverlässig, nur wer mit wem verbunden ist; für die Form VSEPR-Modell (Abstossung der Elektronenpaare, auch der freien). Wasser gewinkelt: freie Paare am O brauchen mehr Platz als bindende und drücken die H zusammen (ohne sie Winkel grösser).
+- Grenzen: Oktetterweiterung (hypervalent) nur ab 3. Periode (S, P): Sulfat-Ion klassisch 2 Doppel- + 2 Einfachbindungen = 6 Paare = 12 Elektronen am S; SF6, SF4, PCl5 möglich, NCl5 nicht (2. Schale höchstens 8). O2 hat 2 ungepaarte Elektronen = Diradikal, wird von Magneten angezogen; O=O zeigt das nicht.
+- (exercise) Butan verkürzt: CH3–CH2–CH2–CH3; jedes C 4 Bindungen: aussen 3 H + 1 C, innen 2 H + 2 C. NH3: N hat 5, es fehlen 3, bindet 3 H, 1 freies Paar bleibt.
+- 10-1 (explain D7): bindendes Elektronenpaar gehört zwei Atomen gemeinsam und hält sie zusammen.
+- 07-1 (exercise D7): Massenspektrum: Balken = wirklich vorkommende Isotope. Cl-35 75,8 %, Cl-37 24,2 % -> 35,45 u (kein einziges Cl-Atom hat diese Masse, nur gerechnet). Bor: B-10 20 %, B-11 80 % -> 10,8 u. Mg: 24 u 79 %, 25 u 10 %, 26 u 11 % -> 24,3 u; alle Mg-Atome 12 Protonen.
+- 11-1 (trainer D7): C5H12O: 5·4 + 12 + 6 = 38 Valenzelektronen.

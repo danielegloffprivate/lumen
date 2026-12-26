@@ -112,6 +112,7 @@
 - Not a Kreisdiagramm: losses/negative values, temperatures, several answers allowed (sum 140 %). Two Kreisdiagramme are hard to compare; bars are easier to compare.
 - Stabdiagramm: one thin vertical bar per Ausprägung, length proportional to the Häufigkeit (h_i or f_i). Allowed already for nominal data.
 - nominal = categories without order (hobby, Haarfarbe, Kanton); ordinal = natural order (Noten, Kleidergrösse S M L) → bars in that order; quantitativ = values are real numbers (Anzahl Geschwister) → axis massstäblich, gaps stay (1,3,8: 4 cm between 1 and 3 → 10 cm between 3 and 8). For pure categories distances mean nothing (draw equal).
+- Sign ≙ «entspricht»: two things belong together but are not the same: 1 % ≙ 3,6°.
 ## B97-2 Histogramm
 - For stetige data (every Zwischenwert possible: Alter, Gewicht, Zeit, Körpergrösse), first divided into Klassen. Categories (Sportarten, Marken) → Säulendiagramm with gaps. In the Histogramm the rectangles touch, no gaps.
 - Klasse [a,b) = «a bis unter b»: [ belongs, ) does not; value 20 → [20,30). I choose limits and widths myself.
@@ -149,3 +150,66 @@
 - Fakultät n! = n·(n−1)·…·1 = number of orders of n different things (4 books: 24). Binomialkoeffizient (n tief k) = n!/(k!(n−k)!), calculator nCr. (6 tief 2) = 6·5/(2·1) = 15; (9 tief 4) = 126. One Tipp wins: P = 1/(n tief k).
 - De Méré, three dice: 6·6·6 = 216 ordered Tripel, only these are equally likely. Zusammensetzung with 3 different numbers = 6 Tripel, two equal (2,2,6) = 3 Tripel. Sum 11: 27/216 = 1/8; sum 12: 25/216; sum 4: 3/216.
 - Unequal fields (no Laplace): P(A) = sum of the P of the results in A ({1;2}: 0,2+0,3 = 0,5). All together = 1 → missing one = 1 − rest. Gezinkter Würfel P(6)=0,25: others 0,75:5 = 0,15 each; P(gerade) = 0,55.
+## B02-1 Lösungsformel (Mitternachtsformel): Herleitung und Diskriminante
+- Quadratische Gleichung ax²+bx+c = 0, a ≠ 0. First bring everything left and sum up, 0 on the right; only then read a (at x²), b (at x), c (alone), sign belongs to the number. 5x²−3 = 2x²+4x → 3x²−4x−3 = 0, b = −4. 6−x²+4x: a=−1, b=4, c=6.
+- Mitternachtsformel: x₁,₂ = (−b ± √(b²−4ac)) / (2a); 2a stands under the whole Zähler, −b too.
+- Herleitung: c right: ax²+bx = −c → divide all by a (allowed, a≠0): x²+(b/a)x = −c/a → quadratische Ergänzung: add (b/2a)² on both sides (half of the number before x, squared) → (x+b/2a)² = (b²−4ac)/(4a²) → root with ± (y²=k, k>0 has two solutions √k and −√k) → subtract b/2a.
+- Ergänzung with numbers: x²+6x: half 3, 3² = 9 (picture: square x², two rectangles 3x, missing corner 3²); x²−10x: 25 → (x−5)². 2x²+12x=14 → x²+6x=7 → add 9.
+- Solving with Ergänzung: x²+6x+9 = 25 → (x+3)² = 25 → x+3 = 5 or −5 → 2, −8. x²+8x−20=0 → (x+4)²=36 → 2, −10. Number before x²: divide by it first (every Glied, right side too): 2x²+20x=22 → (x+5)²=36.
+- Square already alone (no simple x-term, e.g. 5x²−7=13): isolate and take root: x²=4, x=±2; 3(x+2)²−5=22 → (x+2)²=9 → 1, −5.
+- Diskriminante D = b²−4ac, compute first. D>0 two real solutions, D=0 exactly one (doppelte Lösung) x = −b/(2a) (4x²−12x+9: 1,5), D<0 no real one. a and c different signs → D always > 0. In the picture: parabola y=ax²+bx+c hits the x-axis twice / touches / never (Nullstellen = solutions).
+- Solutions lie symmetrically: ±√D/(2a) around the middle −b/(2a) = Mittelwert of the two (−3 and 9: middle 3 = −b/2 → b=−6).
+- D a Quadratzahl → no root stays; otherwise irrational (D=5).
+- Parameter: exactly one solution → set D=0 and solve: x²+10x+c: 100−4c=0, c=25; two solutions c<25. 2x²−8x+c: c=8.
+- Komplexe Zahlen: i² = −1, √−16 = 4i, numbers like 3+2i. D<0 → two complex solutions: x²+2x+5: D=−16, x=−1±2i; x²−4x+13: 2±3i.
+- Factor form y = a(x−x₁)(x−x₂): Nullstellen x₁, x₂, sign turns: 3(x−2)(x+5) → 2, −5.
+- Scheitelform y=a(x−u)²+v, Scheitel (u|v), (x+2)²−5 → (−2|−5). a: from the Scheitel go 1 right, the change up/down = a; a<0 opens downwards (mirrored at x-axis). Scheitel (3|−2), through (4|1) → a=3.
+- Second Herleitung without fractions: multiply ax²+bx=−c with 4a, add b²: (2ax+b)² = b²−4ac, then root, −b, :2a. (6x+5)²=49 → 1/3, −2.
+- pq-Formel only for the normierte Form (1 before x²) x²+px+q=0: x = −p/2 ± √((p/2)²−q). Otherwise divide first: 3x²−6x−45 → x²−2x−15 → 1±4 = 5, −3.
+- The two complex solutions for D<0 are called konjugiert (from the Remember page).
+## B02-2 Die Lösungsformel anwenden
+- Recipe: 1. everything to the left, sum up, 0 on the right (only then read a, b, c); 2. compute D = b²−4ac; 3. insert into x = (−b ± √D)/(2a); 4. Probe. 5x+3x²−7 = 2x²+3x → x²+2x−7=0. 2x²+8 = 9x+3 → a=2, b=−9, c=5.
+- Examples: x²+2x−35: D=144, 5 and −7. 2x²+3x−5: D=49, 1 and −5/2 (Nenner 2a = 4). 3x²+2x−8: 4/3, −2. 4x²+4x−3: 1/2, −3/2.
+- Sign trap (most frequent mistake): put negative numbers in brackets. b=−12 → −b=+12, b²=+144. 4x²−12x−40: D=144+640=784, √=28, x=5, −2. Don't forget the root of D.
+- You may divide the equation by a number first (4x²−12x−40 → x²−3x−10): D, 2a, −b change, solutions stay.
+- Probe: put the solution into the Ausgangsgleichung, both sides equal. Satz von Vieta for x²+px+q=0: x₁+x₂ = −p, x₁·x₂ = q. x²−4x−21, one solution 7 → other −3.
+- Exact roots: take out square factors: √32=4√2, √72=6√2, √28=2√7. When cancelling divide every Summand: (−2±4√2)/2 = −1±2√2; (6±4√5)/2 = 3±2√5. x²−x−1=0 → (1±√5)/2.
+- c missing: 0 is always a solution; ausklammern: 3x²=12x → 3x(x−4)=0 → 0, 4 (Produkt null, wenn ein Faktor null ist). Never divide by x, solution 0 gets lost. 4x²−10x: 0; 2,5.
+- b missing: isolate x²: 3x²−5=70 → x²=25 → ±5; x²−7=0 → ±√7.
+- a negative: multiply all with −1 (every sign changes): −x²+2x+3 → x²−2x−3 → 3, −1.
+- D=0: one (doppelte) solution: x²−6x+9 → 3; x²+8x+16 → −4.
+- Find two numbers (x² alone, 0 on the right): product = c, sum = b: x²−9x+20: −4, −5 → (x−4)(x−5)=0 → 4, 5. x²+2x−15 = (x+5)(x−3).
+- Quadratisch ergänzen: 2x²+8x−10=0 → x²+4x=5 → +4 → (x+2)²=9 → 1, −5.
+- Word problem: bed 4 m longer than wide, 96 m²: x(x+4)=96 → x²+4x−96=0 → 8 or −12; width never negative → 8 m (length 12). Read whether width or length is asked.
+- Parabola from Nullstellen + point: y=a(x−x₁)(x−x₂), insert the point, solve for a: zeros −1, 5, through (1|−4): −4=a·2·(−4) → a=0,5. a → −a: all y change sign, mirrored at x-axis ((1|−16) → (1|16)), x stays.
+- Parameter k: x²+kx+9: D=k²−36. No real solution: −6<k<6; one: k=±6; two: k<−6 or k>6.
+## B04-1 Ausklammern und binomische Formeln rückwärts
+- Faktorisieren = turn a Summe into a Produkt. Ausklammern: ggT of the numbers, and the letter with the lowest Hochzahl; only what is in every Summand: 13a³+7a² = a²(13a+7); 18x²+12x = 6x(3x+2); 15x³+10x² = 5x²(3x+2). Probe: ausmultiplizieren.
+- If nothing is left of a Summand, a 1 stays: 6a²+6 = 6(a²+1). Minus before a bracket turns all signs: −(5−x) = −5+x.
+- Ausmultiplizieren as Feld (table: row times column): (x+3)(2x−5): 2x², −5x, 6x, −15 → 2x²+x−15. (3x−4)² = 9x²−24x+16; (3x−y)² = 9x²−6xy+y². Backwards: field ÷ left edge = top edge.
+- 1./2. binomische Formel backwards: two squares with Plus and Mittelterm exactly 2ab; check it! x²+8x+16 = (x+4)²; x²−14x+49 = (x−7)² (sign of Mittelterm = sign in the bracket). x²+6x+16 is no square; x²+kx+64: k=16; x²−12x+?: 36 (half, squared).
+- 3.: a²−b² = (a+b)(a−b): x²−25 = (x+5)(x−5); middle fields cancel. Plus between (x²+25) doesn't work. 53²−47² = 100·6 = 600.
+- Vorzahl: take its root too: 4x²−49 = (2x+7)(2x−7); 9x²−12x+4 = (3x−2)²; 36x²+kx+25: k=60.
+- Order: first ausklammern, then binomische Formel, until nothing can be split (vollständig): 3x²−48 = 3(x+4)(x−4); 2x²+12x+18 = 2(x+3)². Quick control: put x=1 in both forms, same number.
+- Use: product is null only if one factor is null: x²−36=0 → ±6. 4x²=20x → 4x(x−5)=0 → 0; 5 (never divide by x). Brüche: (x²−36)/(x−6) = x+6 for x≠6; only Faktoren may be gekürzt, never single Summanden.
+- (x+4)²−(x−1)²: keep the second in brackets, then turn all signs: → 10x+15. (x+5)²−(x−2)² = 14x+21.
+## B04-2 Zerlegung in Linearfaktoren über die Nullstellen
+- Satz von Vieta for x²+px+q (Normalform, a=1): product of Nullstellen = q, sum = −p; try Teilerpaare of q until the sum fits. x²+4x+3: −1, −3 → (x+1)(x+3). x²−3x−10: 5, −2. x²+9x+20: −4, −5. Nullstellen 3 and −8 → sum −5 → p=5.
+- Linearfaktor = (x − x₁), sign turns: Nullstelle −2 → (x+2); 7 → (x−7). (x+9)(x−2) → −9, 2.
+- Linearfaktorform: a(x−x₁)(x−x₂), a = number before x², must stay in front: 4x²−12x−40 = 4(x+2)(x−5). First ausklammern, then Vieta in the bracket. 3x²+3x−36 → 3, −4. Minus in front: −x²+7x−10 = −(x−2)(x−5); −2x²+8x+10 = −2(x−5)(x+1). a makes the parabola steeper, Nullstellen stay.
+- If a can't be taken out: Mitternachtsformel: 2x²+5x−3: D=49 → 1/2, −3 → 2(x−1/2)(x+3) = (2x−1)(x+3): the factor goes into exactly ONE bracket (both Summanden there). 3x²−5x−2: 2, −1/3. x²−3x+1: (3±√5)/2, also real Nullstellen.
+- Build a term: brackets from Nullstellen, ausmultiplizieren, at the end times a: −6, 2, a=½ → ½x²+2x−6; −1, 5, a=3 → 3x²−12x−15.
+- Bruch kürzen: factor the Zähler, equal factors cancel: (x²+6x+8)/(x+4) = x+2 for x≠−4; (x²−x−12)/(x−4) = x+3 for x≠4.
+- Vieta for an equation: first 0 on the right: x²+8x+10=−5 → x²+8x+15=0 → −3, −5. x²+3x−20=8 → 4, −7.
+- No constant: 4x²=−12x → 4x(x+3)=0 → 0, −3; dividing by x swallows the 0.
+- Squares: 3x²−48 = 3(x+4)(x−4); 9x²+12x+4 = (3x+2)²; 4x²+12x+9 = (2x+3)².
+- Number before x², by Feld: try Teiler until the two x-fields give the middle: 2x²+5x−12 = (2x−3)(x+4) (8x−3x); 2x²+7x+3 = (2x+1)(x+3); 3x²+10x+8 = (3x+4)(x+2).
+- Parabola: Nullstellen −3, 1 through (2|10): y=a(x+3)(x−1), 10=5a, a=2. −1, 4 through (3|12): a=−3. a<0: mirrored, opens down.
+- Function 3. Grades: three Nullstellen = three brackets: y=a(x+2)(x−1)(x−3), through (0|3): 3=6a, a=0,5. Nullstelle 0 gives factor x: a·x(x+5)(x−2).
+- D=0: doppelte Nullstelle, term = square of a Linearfaktor, parabola only touches the x-axis: x²−4x+4=(x−2)²; x²+10x+c: c=25; x²+kx+36: k=±12.
+- D<0: no real Nullstellen, parabola doesn't meet the x-axis, no Zerlegung in reelle Linearfaktoren: x²+12x+37 (D=−4); x²−4x+7 (D=−12); x²+8x+c for c>16. Sum of two squares x²+9 (D=−36) never splits, (x+3)(x−3) = x²−9. 2x²+18 only to 2(x²+9).
+- (B04-2 area exercise) Backwards by Feld: 4x²−17x+15 = (4x−5)(x−3) (−12x and −5x); 16x²−9 = (4x+3)(4x−3); trainer: 3x²−27x+60 = 3(x−4)(x−5); 3x²+10x+7 = (3x+7)(x+1).
+## B07-1 Lineare Ungleichungen mit einer Unbekannten (only scene 1 of 9 so far)
+- Ungleichung: wanted are all numbers that make the statement true = Lösungsmenge, mostly a whole Bereich, drawn on the Zahlenstrahl. Linear = can be brought to ax+b<0 with a≠0 (no x², no x in the Nenner): 3(x+1)<5−x is linear.
+- Subtracting the same on both sides doesn't change the sign: 5x<4x+7 → x<7; 7x>6x−9 → x>−9.
+- Teaser: −3x<12, dividing by −3 and writing x<−4 is wrong (x=0 is a solution of the first, not of the second); reason not yet taught.

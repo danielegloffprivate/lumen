@@ -143,3 +143,87 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - Backwards from way to speed: mean = s/t, lies in the middle between start and end speed: start 10, 78 m in 6 s: mean 13, end 16, a = 1.
 - Area under the a-t graph = change of velocity Dv = a*Dt (not the way), below the axis negative; start speed counts too (5 + 2*4 - 3*3 = 4 m/s). a = 0: v stays.
 - Curved s-t: tangent (touches in one point) slope = instantaneous speed: tangent through (3 s, 9 m), (5 s, 21 m): 6 m/s. Secant (two points) = mean speed in the interval, not the speed at an end point. Curved v-t: count the little boxes under the curve; exactly with an integral.
+## B16 Träge und schwere Masse
+- Träge Masse m_t = F/a: how strongly a body resists a change of its motion (glider without friction: F and a are proportional, F/a constant; 1 N: 2 m/s2 -> 3 N: 6 m/s2). Same force, smaller a = bigger inertial mass (half the a = double m). Predict: a = F/m, F = m*a (12 N, 1.5 m/s2: 8 kg; 0.8 N/0.4 = 2 kg, for 1.5 m/s2 needs 3 N).
+- Schwere Masse m_s = F_G/g: how strongly gravity pulls at a body; no motion needed, hang it still on a Kraftmesser (19.62 N / 9.81 = 2 kg). Every experiment with a change of motion measures the inertia.
+- Experiments show m_s = m_t = m (Äquivalenz): inertial mass can be found with the scale; twice as heavy = twice as inert. Unit kg, SI base unit.
+- Ortsfaktor g = newtons on each kilogram: Earth 9.81 N/kg, Moon 1.62, Mars 3.71, Venus 8.87. Gewichtskraft F_G = m*g, in N (Moon: 10 kg 16.2 N, Earth 98.1 N; 40.5 N on the Moon = 25 kg = 245.3 N on Earth). Moon pulls about 1/6.
+- Mass = property of ONE body, same everywhere, independent of place and speed in classical mechanics (Erhaltungsgrösse). Gewichtskraft = interaction (Wechselwirkung) between two bodies, depends on the place.
+- Mass in kg: Waage. Gewichtskraft in N: Kraftmesser. Balkenwaage works with the Hebelgesetz F1*l1 = F2*l2 (force times arm length), compares masses; equal arms: equal masses; g cancels, so it shows the same on the Moon, the Kraftmesser less. Unequal arms 10 cm/25 cm: 5 kg left needs 2 kg right (longer arm needs less).
+- B12 words: Schranke = result with the smallest/largest plausible values of all parts; exakte Rechnung = detailed, with given or measured data, precise result.
+- (review B10) (5 s)^-1 = 0.2 s^-1: the power acts on number and unit. Light 300 000 km/s: 144 million km in 8 min.
+## B17 Mit der Dichte rechnen
+- Dichte rho (Greek letter) = m/V, mass per volume. m = rho*V, V = m/rho (check: more mass needs more room, m on top). Iron cube 10 cm: V = (0.1 m)^3 = 0.001 m3, 7.874 kg; edge doubled = volume and mass 2^3 = 8 times. 540 g/200 cm3 = 2.7 g/cm3. Oil 0.8 g/cm3, 600 g: 750 cm3. Volume of a ring = water it displaces (verdrängt).
+- 1 g/cm3 = 1000 kg/m3 (1 m3 = 1 000 000 cm3; a million g = 1000 kg). SI unit kg/m3. Back: divide by 1000. Make units fit first (wood 0.7 g/cm3 = 700 kg/m3, 0.3 m3: 210 kg).
+- Property of the substance (Stoffeigenschaft): does not depend on size or shape; half a piece has the same density.
+- Values kg/m3: air 1.29, lithium 534, water 1000, concrete 2400, aluminium 2700, iron 7874, silver 10 500, mercury 13 595, wood 200-1200. Same volume: masses in the ratio of the densities (mercury/iron 1.73).
+- Homogen = same density everywhere; only then m = rho*V with one value. Otherwise add up small pieces: m = ∫ rho dV. Stone with holes: rho_rock*V is too big.
+- m over V diagram for one substance: straight line through zero, slope = density ((40 cm3, 100 g): 2.5).
+- Density smaller than water: floats (schwimmt); bigger: sinks; equal: hovers (schwebt). Density decides, not mass.
+- Air in a room: length*width*height*1.29 (5x4x2.5 m = 50 m3: 64.5 kg). Pool 80 m3 water = 80 t.
+- Heating: most substances expand, mass stays, density falls in the same ratio (3x volume: 1/3). Exception water, Dichteanomalie: between 0 and 4 °C it gets denser when heated (volume smaller). Density depends on temperature and pressure, strongly for gases (easy to compress; to 1/4 volume: 4x density); air on a mountain is thinner because the pressure is lower.
+- (review B6) Diagonal distance in space sqrt(x2+y2+z2) (80, 40, 10 m: 90 m); longer than the longest part, shorter than the sum.
+- (review B7) Cancelling by Dt is allowed because every term on top contains Dt and Dt is not zero yet. (review B8) speed computer: mean value over a very short time, almost the instantaneous value.
+- (B14 words) Bewegungsdiagramm = graph of place, velocity or acceleration as a function of time; v0 = velocity at t = 0.
+## B18 Elektrische Ladung und Stromrichtung
+- Two kinds of charge Q: positive, negative. Like charges repel, unlike attract. Repelling: both charged, same sign. A attracts B, B repels C, C positive: A negative.
+- Proton +e, electron -e. Elementarladung e = 1.602*10^-19 C = smallest free charge. Unit coulomb C; 1 C = about 6.24*10^18 elementary charges. Free particles only carry whole multiples of e.
+- Charge of a particle Q = (n_p - n_e)*e (8 p, 10 e: -2e; 16 p with -2e: 18 electrons). Neutral = equally many + and -.
+- Rubbing (Reibung): only electrons change place, from one body to the other. Takes electrons = negative (balloon, plastic rod), gives = positive (hair, wool cloth); then they attract.
+- Ladungserhaltung: in a closed system the total charge stays the same, no new charge arises (balloon -4000e, pullover +4000e; +500e takes 800 electrons: -300e).
+- n electrons too many: Q = -n*e (too few: +n*e); 3*10^13: -4.8 µC. Backwards n = Q/e (2.403*10^-18 C: 15).
+- Metal: positive Metall-Ionen (fixed, only vibrate, the frame) + free electrons (Elektronengas). Without voltage the electrons move without order: no current. With voltage also in one common direction: electric current = moving charge.
+- Stromstärke I = DQ/Dt, ampere: 1 A = 1 C per second. Slope of the Q-t line (1 to 7 C in 3 s: 2 A; -2 to 10 C in 4 s: 3 A). Q horizontal: no current; Q falls: I negative = charge flows away (9 to 1 C in 4 s: -2 A). DQ = I*Dt (6 C, -1.5 A, 3 s: 1.5 C).
+- Electrons per second N = I*t/e, first mA to A (80 mA = 0.08 A: 5*10^17; 160 mA: 10^18; 2*10^18 per s = 320 mA).
+- Technische Stromrichtung = direction of positive charge: outside the source from plus to minus. Fixed before electrons were known, and kept. Electrons flow the opposite way: leave the battery at the minus pole, minus to plus.
+- Charge is the basis of electricity: current, Coulomb force, magnetic fields build on it.
+- (B18 workshop) From a Q-t graph draw the I-t graph: for each phase I = slope DQ/Dt (3 to 11 C in 2 s: 4 A; flat: 0; 4 to 2 C in 2 s: -1 A).
+- (review B8) s = t^2-6t+10: v = 2t-6, zero at t = 3 s, there the motion turns round. (s = t^2+2t at t=1: 4 m/s.) (review B9) Braking: a and v have different signs; both minus = faster backwards. Turning round from 5 m/s east to 5 m/s west: Dv = -10 m/s.
+- (review B3) Hair 14 cm per year = 4.4 nm/s. An atom is about 0.1 nm big. 1 mm rain = 1 litre per m2.
+- (B13 words) Messunsicherheit = possible range of error of a measured value, e.g. +-1 mm. Fehlerfortpflanzung = the uncertainties of the input values are passed on through the calculation into the result.
+## B19 Stromstärke: Ladung pro Zeit
+- I = charge per time through the cross-section (Leiterquerschnitt) of a conductor. Constant current: I = Q/t, Q = I*t, t = Q/I. Unit ampere (André-Marie Ampère), SI base unit; 1 A = 1 C/s; coulomb is derived: 1 C = 1 A*s. 6 C in 3 s: 2 A; 45 C in 30 s: 1.5 A; 24 C at 0.4 A: 60 s. Phone charging about 2 A, lightning over 100 000 A.
+- Changing current: instantaneous value I(t) = dQ/dt = derivative (Q = 3t^2: I = 6t, at 2 s 12 A). Q/t only for constant current.
+- Convert first: 1 A = 1000 mA, 1 min = 60 s, 1 h = 3600 s, 1000 ms = 1 s. 40 mA for 3 min: 0.04*180 = 7.2 C. 36 C at 20 mA: 1800 s = 30 min.
+- Amperemeter (Strommesser): in series (in Reihe) with the device, the whole current must pass through it. Start with the largest range (Messbereich), then smaller step by step, else overload. More than 25 mA through the body counts as life-threatening.
+- I-t diagram: area under the graph = charge that flowed, also when I changes. 3 A for 4 s (12 C) then falling evenly to 0 in 2 s (triangle 2*3/2 = 3 C): 15 C.
+- Q-t diagram: slope = current, I = DQ/Dt (3 to 11 C in 4 s: 2 A); the change counts, not the end value. Horizontal I = 0, falling I negative (12 to 3 C in 6 s: -1.5 A).
+- Back: DQ = I*Dt, add phase by phase, don't forget the start value (5 C; 2 A 4 s; -3 A 2 s: 7 C). Time: t = (Q - Q0)/I (2 to 14 C with 3 A: 4 s; 10 to 4 C with -2 A: 3 s).
+- Ampere since 2019 fixed by the exact elementary charge e = 1.602176634*10^-19 A s (charge of an electron without sign): fixes how many elementary charges per second are 1 A, 1/e = 6.2*10^18. Before (1948-2019) by the force between two parallel conductors: 2*10^-7 N per metre at 1 m distance.
+- Number of electrons N = Q/e = I*t/e: 1 mA 6.2*10^15 per s, 10 mA 6.2*10^16; 1 µA = a millionth of an ampere; 250 mA for 4 s: 6.25*10^18. Half the current, twice the time: same number. Back Q = N*e (5*10^18 per s: 0.8 A).
+- No branching: current the same everywhere, before and after the lamp; the lamp uses up no charge. Branch (Knoten): I = I1 + I2; what flows in flows out (1.5 A, one branch 0.4 A: other 1.1 A).
+- (B19) 1 A = 1 000 000 µA. Arrows in the circuit plan: technical direction, plus to minus = direction positive charge would move; electrons in the cable opposite (electrons left: current arrow right).
+- (B19 trainer) 20 mA for 9 s: Q = 0.18 C, N = 1.12*10^18 = 1123.47 Billiarden (Billiarde = 10^15).
+## B20 Die vier Kenngrössen einer Welle
+- Schwingungsdauer T = time for one full oscillation (s). Frequenz f = oscillations per second, hertz (Hz). f = 1/T, T = 1/f (T 2 s: 0.5 Hz; 4 ms: 250 Hz; 15 oscillations in 6 s: T 0.4 s, f 2.5 Hz).
+- Elongation y = momentary displacement (Auslenkung) of an oscillating particle. Amplitude y_max (A) = biggest displacement, from the middle line to the crest, not trough to crest (14 cm trough to crest: 7 cm).
+- Wellenlänge lambda = smallest distance of two points in the same state of oscillation (same displacement and same direction of motion), crest to crest, m. Ausbreitungsgeschwindigkeit v (Phasengeschwindigkeit) = speed with which a state of oscillation travels, m/s.
+- y-x diagram = photo, snapshot of all particles: crest distance = lambda. y-t diagram = one particle at a fixed place over time: crest distance = T.
+- Curve in y-t: s(t) = A*sin(2 pi t/T) (between -5 and 5 cm, crests 2 s apart: A 5 cm, T 2 s). Sinus = angle function, makes the crest-trough form.
+- v = lambda*f = lambda/T: in one T the wave moves on by one lambda. Holds for every wave (water, sound, rope). 4 m, 0.5 Hz: 2 m/s; 0.8 m, 15 Hz: 12 m/s; same lambda, double T: half as fast.
+- Light in a medium: lambda' = lambda0/n (lambda0 = wavelength in vacuum, n = Brechzahl of the medium, no unit), f stays the same; 600 nm/1.5 = 400 nm; light is slower there, crests closer together.
+- Wellengleichung (harmonic wave): y = y_max*sin[2 pi (t/T - x/lambda)] = displacement at place x at time t.
+- Kammerton a has 440 Hz, in air wavelength just under 78 cm.
+- m/s to km/h: times 3.6 (3600 s per h, 1000 m per km), back divide (36 km/h = 10 m/s). Crests 12 m apart, one every 5 s: 2.4 m/s = 8.6 km/h.
+- Amplitude is not in v = lambda*f: higher waves are not faster.
+- lambda = v/f, f = v/lambda. Sound in air 343 m/s: 440 Hz 0.78 m; 250 Hz 1.37 m; 20 kHz 17 mm. In the same medium v is constant: lambda and f inversely proportional (3x f: 1/3 lambda); higher tone = shorter wave.
+- Kreisfrequenz omega = 2 pi f = 2 pi v/lambda, lambda = 2 pi v/omega (100 Hz: 628 s^-1; 1000 s^-1 at 343 m/s: 2.16 m).
+- kHz 10^3, MHz 10^6, GHz 10^9 Hz. Radio runs at the speed of light 3*10^8 m/s: 100 MHz 3 m; 2.4 GHz 12.5 cm; lowest frequency = longest wave.
+- Change of medium: f stays (the source sets the beat), lambda changes like v. f = v1/lambda1, then lambda2 = v2/f. Sound in water about 1484 m/s: 0.50 m in air (686 Hz) becomes 2.16 m.
+- Light: c = lambda*f, c0 = 3*10^8 m/s in vacuum. 500 nm (green) 6*10^14 Hz; 1000 nm (infrared) 3*10^14; 400 nm (violet) 7.5*10^14.
+- Visible light: violet (about 380 nm) to red (about 780 nm); all colours equally fast in vacuum: shorter wavelength = higher frequency (blue shorter and higher f than orange).
+- Brechzahl n = how many times slower light is in the medium: f stays, v and lambda both divided by n. Water n 1.33: 500 nm becomes 376 nm; glass n 1.5: 2*10^8 m/s. Back into air: lambda bigger again, f same.
+- (B18 words) gleichnamig = both + or both - (repel); ungleichnamig = one +, one - (attract). The sign ≈ = value is rounded, not exact.
+- (B20 exam/exercise) lambda ~ 1/f in one medium. T = lambda/v (solve: times T, then divide by v). 600 nm light: 5*10^14 Hz; 16 Hz in water 92.75 m.
+- (B20 trainer) f = 340 m/s : 1 m = 340 Hz; air 350 m/s, 0.5 m -> 700 Hz; water 1420 m/s: 2.03 m.
+- (B8 exercise, day 7) s(t) = 2t^2+t+1: Ds/Dt at t = 2 gets 13, ... 9.2, limit 9 m/s; v(t) = derivative of s = 4t+1. s = t^2+t+1: v = 2t+1, at 2 s 5 m/s. Secant = mean, tangent = momentary velocity.
+## B21 Längswelle oder Querwelle?
+- Compare two directions: where the particles swing and where the wave runs. Transversalwelle = Querwelle (also Schubwelle, Scherwelle): swinging senkrecht (at right angles) to the direction of propagation (Ausbreitungsrichtung). Longitudinalwelle = Längswelle (Druckwelle): swinging parallel to it, to and fro.
+- Transversal: rope, plucked guitar string (string up and down, wave along it), La-Ola in the stadium, people crouching one after another, light and other electromagnetic waves, S-waves. Longitudinal: sound, push through a row of people shoulder to shoulder, P-waves.
+- Sound: membrane pushes air to and fro; Verdichtungen (overpressure, Überdruck) and Verdünnungen (underpressure, Unterdruck) travel. In gases and liquids sound is only longitudinal (whale song going north: water particles swing north-south).
+- In every wave the particles swing around their rest position (Ruhelage) and stay; only the disturbance (Störung) and with it the energy travels, no matter (Stoff). Cork stays about where it was.
+- Surface waves on water = mixed form (Mischform) of both: up and down and also a bit to and fro.
+- Polarisation: only transversal waves can be polarised (light: the swinging can lie in any direction at right angles to propagation; a longitudinal wave has only one possible direction). Linear polarisiert = one fixed direction; zirkular = direction turns evenly. Polarisationsfilter for light.
+- Light needs no medium, runs through vacuum (Sun to us); sound, rope and earthquake waves need a substance that swings (impact on the Moon: seen, not heard).
+- Earthquake: P-waves (longitudinal) arrive first, then S-waves (transversal); in the same solid medium longitudinal waves are faster. 210 km, 6 and 3.5 km/s: 35 s and 60 s, difference 25 s.
+- (B6 words) Spaltenvektor = vector as a column of its components: x-part on top, y-part below; short also (a_x, a_y).

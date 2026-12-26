@@ -197,4 +197,62 @@
 - Weimarer Republik (1920er): Gebrauchsmusik wird Schlagwort; Kritik: Konzertleben zu weit weg von den Menschen. Paul Hindemith: Kinderoper "Wir bauen eine Stadt" 1930, für Kinder und Laien.
 - Angewandte Musik = für Theater, Film, Radio (Kurt Weill, "Dreigroschenoper" 1928). Theodor W. Adorno (Philosoph) zog absolute Musik vor, misstraute Gemeinschaft/Laienmusik. Ab 1933 nutzte das NS-Regime Musik für eigene Zwecke, unterdrückte Hindemith und Weill.
 - 20. Jh.: Mischformen (Kammersinfonie: kleine Besetzung + Aufbau der Sinfonie; Werke mit Tanz und Theater). John Cage lehnte Begriffe Gattung und Werk ab.
+- B23 Übung/Prüfung: Nettl 1922 = erstmals in der Musikwissenschaft. Auch Wiegenlied und Filmmusik = Gebrauchsmusik. Fragen zuordnen: Taktzahl, Wiederkehr = Form; Anlass, Besetzung = Gattung/Funktion; Presse, Wirkung heute = Rezeption.
 - Rezeption (lat. recipere, aufnehmen) = deutende Aufnahme eines Kunstwerks durch Betrachter, Leser, Hörer; ändert sich mit der Zeit. Kontextfragen: Wozu entstanden? Wo aufgeführt? Wie aufgenommen?
+
+## Block 24 Vom Rezitativ bis zur Symphonie
+- Rezitativ = Sprechgesang, schnell, fast gesprochen, treibt Handlung voran. Secco ("trocken") = nur Generalbass (Cembalo + Cello); Accompagnato = ganzes Orchester, dramatischer. Librettist schreibt den Text (Libretto), Komponist vertont ihn.
+- Arie = Handlung steht still, Gefühl wird ausgebreitet, Orchester; folgt oft direkt auf ein Rezitativ. Cavatine = liedhafte, weniger kunstvolle Arie. Air = noch schlichter, Spielart des Liedes.
+- Kantate = mehrsätziges Vokalwerk, Solisten, oft Chor, Ensemble, ohne Bühne (keine Kulissen/Kostüme); entstand frühes 17. Jh. neben Oper und Oratorium; Bach schrieb sehr viele; für den Gottesdienst = Kirchenkantate. Passion = Leidensgeschichte Jesu. Passion und Oratorium haben im Barock Rezitativ und Arie aus der Oper übernommen.
+- Concerto = Solist + Orchester, meist 3 Sätze schnell-langsam-schnell (Klavierkonzert). Sonate = ein oder zwei Instrumente, ohne Orchester, oft 3 oder 4 Sätze (Cellosonate). Symphonie = grosses Orchester, kein Solist, meist 4 Sätze, 1. Satz Sonatensatzform (Exposition, Durchführung, Reprise).
+- Oper = Musiktheater mit Rollen, Bühnenbild, Kostümen.
+- Antonín Dvořák: 9. Symphonie "Aus der Neuen Welt", in Amerika geschrieben. Sonate = Gattung, Sonatensatzform = Bauplan eines einzelnen Satzes (auch in Symphonie, Streichquartett).
+- Orchesteraufstellung (üblich, vereinfacht): Dirigent vorne Mitte; gleich vor ihm Streicher (Violinen links, Bratschen, Celli/Bässe); dahinter Holzbläser, dann Blech und Schlagzeug zuhinterst (Pauken).
+
+## Block 25 Takt, Tonart und Tonartwechsel bestimmen
+- Taktangabe: obere Zahl = Schläge pro Takt, untere = Notenwert eines Schlags. C = 4/4, durchgestrichen = alla breve 2/2. 4/4 = zwei Zweiergruppen: schwer-leicht-halbschwer(3.)-leicht. 6/8 = zusammengesetzt, zwei Dreiergruppen (Schlag 1 und 4). 3/4 und 2/4 nebeneinander am Anfang = Takte wechseln ab (moderne Stücke). Achtelbalken zeigen die Gruppen.
+- Vorzeichen: fis cis gis ...; b es as ... Quintschritte abwärts F1 B2 Es3 As4 Des5 Ges6, aufwärts G1 D2 A3 E4 H5 Fis6.
+- Kirchentonarten (nur Stammtöne), Finalis = Schlusston: d dorisch, e phrygisch, f lydisch, g mixolydisch, a äolisch (= Moll), c ionisch (= Dur), h lokrisch (einziger mit verminderter Quinte über dem Schlusston, instabil, selten). Älter als Dur/Moll. Drei Merkmale: Finalis, Repercussa (Ton, um den die Melodie kreist), Ambitus (Tonumfang tiefster-höchster Ton). Endet auf d ohne Vorzeichen = dorisch, nicht d-Moll (das hätte ein b).
+- Modulation = vorbereiteter Tonartwechsel, durch Kadenz in der neuen Tonart bestätigt (fremder Ton = neuer Leitton: gis -> a-Moll, cis -> d-Moll). Immer den Schluss prüfen. Bei längeren Wechseln oft neue Vorzeichen nach Doppelstrich. Ausweichung = kurzer Abstecher ohne Kadenz, Tonart bleibt. Rückung = Sprung ohne Vorbereitung, oft Ganz- oder Halbton höher (Popsong, letzter Refrain).
+- Diatonische Modulation: gemeinsamer Akkord = Drehpunkt, wird umgedeutet (alt Dominante -> neu Tonika; C->G-Dur: c-e-g oder e-g-h). D-Dur und A-Dur haben vier Akkorde gemeinsam (D, A, h-Moll, fis-Moll). Enharmonische Modulation: Ton umgedeutet (gis = as), löst sich anders auf, oft verminderter Septakkord. Sequenz = Motiv wandert Stufe für Stufe weiter, bis die neue Tonart erreicht ist.
+- B25 Übung/Prüfung: Mit jedem Be sinkt, mit jedem Kreuz steigt der Grundton um eine Quinte. Länge eines Takts in Achteln vergleichen: 3/8=3, 2/4=4, 5/8=5, 3/4=6, 7/8=7, 4/4=8, 5/4=10. D-Dur -> A-Dur: Dominantakkord A wird neue Tonika = diatonische Modulation. Quintfallsequenz (Quintschritte abwärts): Be kommen in der Folge b, es, as.
+
+## Block 26 Einstimmig, polyphon, homophon: Satzweisen der Musik
+- Einstimmig (monophon) = nur eine Linie, egal wie viele Leute sie singen; z.B. Gregorianischer Choral (lateinisch, unbegleitet, kein fester Takt).
+- Polyphon = mehrere selbständige, gleichberechtigte Stimmen, eigene Melodie + eigener Rhythmus, keine nur Begleitung. Kontrapunkt = Kunst, selbständige Stimmen nach Regeln zu verbinden. Zeichen: eine Stimme hält aus, andere läuft weiter.
+- Imitation = Stimme ahmt Motiv einer anderen nach; streng = jeder Ton genau, frei = leicht verändert. Kanon = notengetreu, nur zeitversetzt, strengste Imitation ("Bruder Jakob"; alle zusammen = einstimmig, versetzt = polyphon). Fuge = Thema wandert durch alle Stimmen, nicht immer notengetreu.
+- Homophon = Stimmen laufen gemeinsam. Akkordsatz = alle Stimmen (fast) gleicher Rhythmus, Silben gleichzeitig (Chorblock), Text gut verständlich. Melodiesatz = Melodie (meist oberste Stimme) + Akkordbegleitung (Rock/Pop, Lagerfeuer). Polyphon würde es, wenn die Gitarre eine eigene gleichwertige Melodie spielt.
+- Geschichte: zweite Stimme zum Choral = Beginn der Mehrstimmigkeit. Um 1600 Oper in Italien: eine Stimme führt, andere stützen mit Akkorden, damit man den Text versteht.
+- Hörfrage: gemeinsam (homophon) oder unabhängig (polyphon)?
+- (Zusatz B18: Artikulation = Formen der Laute mit Zunge, Lippen, Zähnen, Gaumen, Kiefer. Zusatz B21: Liedform besteht aus Sätzen oder Perioden. Zusatz B23: angewandte Musik = Gegenstück zur "reinen Musik".)
+- B26 Übung: Motette (keine Hauptstimme), Orgelfuge, Kanon = polyphon. Vierstimmiger Choral im Gottesdienst = Akkordsatz (homophon). Geige singt, Klavier zerlegt Akkorde = Melodiesatz. Nicht Leute zählen, sondern selbständige Linien. Gregorianischer Choral: kein festes Metrum.
+- (Zusatz B7: Akzent im Marsch auf starken, im Jazz oft auf schwachen Zeiten; Pausen im Solo machen Phrasen. Spannung vor dem Höhepunkt: Tempo leicht dehnen + lauter. Chor sinkt: leise, absteigende Linie zuerst proben, wach im Piano singen.)
+
+## Block 27 Vokalpolyphonie (Renaissance, etwa 15./16. Jh.)
+- Renaissance-Musik: ca. 15. und 16. Jh.; um 1600 beginnt in Italien der Barock. Franko-flämische Polyphonie (Gebiet heutiges Belgien) prägte rund 200 Jahre; erster grosser Vertreter Guillaume Dufay.
+- Messzyklus = alle festen Teile der Messe gehören musikalisch zusammen = wichtigste Gattung. Madrigal = wichtigste weltliche Form (z.B. italienisches Liebesgedicht, mehrstimmig). Motette = mehrstimmiges, meist geistliches Gesangsstück. Tenorlied = Deutschland, Hauptmelodie im Tenor (zweittiefste Stimme).
+- Neuer Klang: volle Terzen und Sexten statt offener Quinten/Quarten; vierstimmiger Satz (Sopran, Alt, Tenor, Bass) wird Standard.
+- Durchimitation (um 1500 in Motetten): jede Textzeile beginnt mit neuem Motiv, das durch alle Stimmen wandert; macht Text hörbar. Einsätze = Motive x Stimmen (5x4=20).
+- Cantus firmus = fremde bekannte Melodie als Gerüst, in langen Tönen, meist im Tenor; kirchlich oder weltliches Lied; andere Stimmen bewegen sich frei darum.
+- Johannes Ockeghem: "Missa cuiusvis toni" (in mehreren Kirchentonarten singbar), "Missa prolationum" (lauter Kanons). Josquin Desprez: Musik eng mit Inhalt/Gefühl des Textes verbunden. Jan P. Sweelinck (Amsterdam, gest. 1621) = letzter grosser Meister.
+- Palestrina-Stil: Stimmen am liebsten schrittweise; grosser Sprung -> kleinere Schritte in Gegenrichtung; keine Sequenzen; vierstimmig = Ideal; Dissonanz immer vorbereitet und aufgelöst: Durchgang (schrittweise zwischen zwei passenden Tönen), Vorhalt (Ton aus vorigem Akkord bleibt liegen, reibt sich, löst sich Schritt abwärts auf), Nebennote (nur genannt).
+- Konzil von Trient: diskutierte, ob Mehrstimmigkeit das Textverständnis stört; Verbot drohte nie ernsthaft. "Missa Papae Marcelli" (um 1562); "Retter der Kirchenmusik" = Legende, Titel von Agazzari 1609. Palestrina: über 100 Messen, viele Motetten.
+- Johann Joseph Fux, Gradus ad Parnassum (1725, Wien): Kontrapunkt-Lehrbuch nach Palestrina als Gespräch Lehrer-Schüler; Haydn, Mozart, Beethoven lernten damit. Nach 1600: stile antico = alter Stil, in Kirchenmusik weiter gepflegt.
+- (Zusatz B25: Kirchentonart = Modus, bestimmt durch Finalis, Repercussa, Ambitus und typische Melodieformeln.)
+- (Zusatz B14: ins Graduale (Messe) gehören Alleluia, Introitus (Einzug), Offertorium (Gabenbereitung); ins Antiphonale: Antiphonen für Vesper (Abendgebet), Laudes (Morgenlob). Ohne Orgel. Vier Linien zeigen, wie gross ein Tonschritt ist.)
+
+## Block 28 Barock: Von Monteverdi bis Bach (ca. 1600-1750)
+- "barock" zuerst Schimpfwort: schief, überladen, wie eine unregelmässige Perle. Beginn mit Oper + Monodie = Solostimme mit einfacher Begleitung (Akkorde + Bass), Text verständlich, zeigt Gefühl einer Person.
+- Monteverdi: "L'Orfeo" (erste Oper von ihm, Mantua 1607, Hof der Gonzaga); Marienvesper 1610; ab 1613 Kapellmeister am Markusdom Venedig bis Tod 1643; "L'incoronazione di Poppea" 1642 (Oper über Nero).
+- Prima pratica = alter regelhafter Stil Palestrinas, Dissonanzen streng geregelt. Seconda pratica = Textausdruck über den Regeln (Vorwort 5. Madrigalbuch); harte unvorbereitete Dissonanz erlaubt, wenn der Text es verlangt ("Schmerz"). Kritiker: Artusi.
+- Generalbass (Basso continuo) läuft in fast jedem Stück -> "Generalbasszeitalter".
+- Phasen: Frühbarock ab 1600 (Monteverdi, Heinrich Schütz bringt neuen Stil nach Deutschland/Dresden); Hochbarock ab ca. 1640 (Lully Frankreich, Hof des Sonnenkönigs, viel Tanz; Purcell England; Corelli Italien); Spätbarock ab ca. 1690.
+- Concerto grosso (spätes 17. Jh., Corelli): Concertino (kleine Solistengruppe) wechselt mit Tutti (ganzes Orchester). Eine einzelne Violine gegen Orchester = Solokonzert.
+- Aus Kirchentonarten bleiben Dur und Moll; T, D, S ordnen die Harmonik. Affektdarstellung = bestimmte Figuren stehen für bestimmte Gefühle, Publikum versteht sie wie Vokabeln; in Halbtönen absteigender Bass = Trauer/Klage.
+- Spätbarock ab ca. 1690: Händel, Telemann, Vivaldi, Bach; Komponisten mischen Stile der Länder. Ende der Epoche = Bachs Tod 1750.
+- Ritornellform (Vivaldi, Konzerte): Orchester spielt Ritornell (eine Art Refrain), dazwischen glänzt der Solist.
+- Bach: geb. 1685 Eisenach, mit 18 Organist in Arnstadt, 1705 zu Fuss nach Lübeck zu Buxtehude, ab 1708 Weimar (Hof), ab 1717 Hofkapellmeister Köthen, ab 1723 Thomaskantor Leipzig, gest. 1750. Schrieb Vivaldi-Konzerte um, studierte Buxtehude; französische Hofmusik aus Celle.
+- Geburtsjahre: Monteverdi 1567, Schütz 1585, Lully 1632, Corelli 1653, Purcell 1659, Vivaldi 1678, Bach + Händel 1685.
+- Werke: Monteverdi 5. Madrigalbuch 1605; Purcell "Dido and Aeneas" 1689 London; Bach "Johannespassion" 1724 Leipzig; Händel "Messiah" 1742 Dublin.
+- Tiefster Ton: Kontrabass am tiefsten, dann Fagott, Cello, Bratsche; Geige bis kleines g; barocke Querflöte erst ab d' (eingestrichen).
+- (Zusatz B19: Diminution = verzierende Auflösung einer Melodie in kleinere Notenwerte, typisch in der Renaissance.)

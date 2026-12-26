@@ -24,3 +24,14 @@
 - D5 order (medium): B07-1 (elastischer Stoss) is the first mechanics-of-forces block: momentum conservation (Impulserhaltung) and kinetic energy ½mv² are simply used, never explained or derived; "abgeschlossenes System" not defined. (b) maybe later / (c) Physik GF. Small for the tasks (formulas given), but the reason is missing.
 - D5 B07-2 scene 2: momentum conservation is now given a reason (forces equal and opposite), one block AFTER 07-1 used it -> type (b), small. "Innere Energie", "äussere Kräfte" without definition. Small.
 - D5 B07-2 scenes 5, 8: formula ΔE=½·m1m2/(m1+m2)·(v1−v2)² and share m2/(m1+m2) are only stated (one numeric check), no derivation. (a). Small.
+- D6 B07-3 scene 11 (small): right angle after the billiard collision and v1²=u1²+u2² only stated ("Impuls- und Energiesatz zusammen ergeben"), no derivation. (a). 
+- D6 B07-3 scene 2 (small): px=|p|cosα is used without saying what sin/cos are, as in 08-3; tan is used as "Verhältnis der Komponenten", tan⁻¹ with calculator recipe is enough. (c) Mathematik.
+- D6 B29-1 explain exercise "Element x ∈ I": the symbol was not in my notes as something explained in the story; I could only half guess it ("Partly there"). (a) or shown only in passing / (c) Mathematik. Small, the exercise itself then explains it.
+- D6 B10-3 (order, good block): Stammfunktion, F(b)−F(a), integration of x^n, e^(ax), 1/x are explained here, but 28-1 (D4) used them already -> that gap is type (b): 10-3 should come before 28-1.
+- D6 B10-3 scene 16 (small): the notation [F(x)]_a^b with limits is used without saying that it means F(b)−F(a). (a). Clear from the numbers.
+- D6 B10-3 scene 20 (small): ln|x| with absolute value bars, no reason why ln is the Stammfunktion of 1/x; only stated. (a)/(c) Mathematik.
+- D6 B10-3 scene 21 (small-medium): Schwerpunkt and Σm_i x_i ("bildest du die Summe") are used as known, dividing by M is not explained. (b) maybe a later Schwerpunkt block.
+- D7 B10-4 scene 6 (small): magnetischer Fluss with units T and Wb and "B" appears as pure formula, no word on what the magnetic field strength is. (b) probably later. Calculating is possible.
+- D7 B10-4 scene 10 (small): "Einheitsvektoren" e_x, e_y, e_z used without definition (length 1). (a) so far / (c) Mathematik.
+- D7 B10-4 (order, small): work W=F s cosφ is explained here (good), but 10-3 (sc. 15) already used "Arbeit = Fläche" before; dot product comes after 07-3 which already used cos components. (b).
+- D7 B10-1 (small): intro says "Statik", "Auflagekräfte", "starrer Körper" without explaining; answerable without. (b) maybe later. sin is used as before without explanation ((c) Mathematik). Otherwise nothing missing: 10-4 before it helps.

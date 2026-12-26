@@ -13,3 +13,12 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D4 B12 scene 12 + exam Q9: "Relativitätstheorie / relativistische Effekte" used as example, only told "important near the speed of light". (b) small, options give it away.
 - D4 B13 scene 5: E = 1/2 m v^2 appears without explanation (only the 1/2 as exact number). (b) small.
 - D5 B14, B15: nothing expected that was not taught. Only B15 scene 15 "Genau wird es mit einem Integral": method not taught, only named, (c) Mathematik, not asked. Small.
+- D5 B16: nothing expected that was not taught; closes the gap of F = m*a from B10 (F/a = träge Masse).
+- D6 B17 scene 6: m = ∫ρ dV as integral, explained in one sentence as adding up small pieces, not asked. (c) Mathematik, small.
+- D6 B17 scene 9: "Luftdruck/Druck" used without explanation (pressure only known in words from school). (b) small.
+- D6 B18 (electric charge): nothing expected that was not taught; explains e, ampere and electrons, used since B1-B3 (closes that gap, order wrong there (b)). "Ion" is used without explaining what an ion is (a) small. "Spannung" is used without explanation, only known from school (b) small.
+- D6 B19 scene 11: force between two parallel conductors named without explanation why (magnetic field). (b) probably later, small.
+- D7 B20 scenes 4, 8: sine curve s(t) = A sin(2 pi t/T) and Wellengleichung with sin; sine only called "Winkelfunktion", never taught, no value calculated. (c) Mathematik, small as long as only A and T are read off.
+- D7 B20 scene 11: Kreisfrequenz omega = 2 pi f: only the formula, not why 2 pi or what turns in a circle. (b) probably later (circular motion), small.
+- D7 B20 scene 15: order of colours between violet and red (blue/orange) needed, not said; guessed from the rainbow. (a) small.
+- D7 B21 (Längs-/Querwelle): nothing blocked. Scene 5: "elektromagnetische Wellen" (summary) and Polarisationsfilter only named, not how the filter works or what swings in light. (b) probably later, small.

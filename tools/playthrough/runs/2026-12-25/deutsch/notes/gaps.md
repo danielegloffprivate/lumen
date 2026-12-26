@@ -8,3 +8,4 @@
 - D5, 07-1 sc.2 practice 1: "linear"/"dialektisch" in all options before they are taught (b, next scenes). Guessed from the word linear = one line. Small-medium.
 - D5: "deus ex machina" (open since D4) is taught in 24-2 sc.7 (b, order only). Closed.
 - D5, 06-1 sc.13: "Spielerfehlschluss" only as a wrong option, never explained so far. (a?) Small.
+- D6, 25-1 sc.4: "Biographismus" is asked before it is taught (feedback right after explains it). (b, order only) Small; solvable by exclusion.

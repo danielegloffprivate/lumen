@@ -16,7 +16,7 @@
 - Day 2, B9 exam Q15: alleles written "R" and "w", although the block taught that the recessive one gets the SAME letter in small (R/r). Minor.
 - Day 2, order: after Genetics B7-B9 the plan jumps to Ecology (B10 "Biotop und Biozönose"), no link to what came before. Minor (perhaps meant as interleaving).
 - Day 3, exam overview: each "Next" after answering an open question from the overview goes back to the overview (same as B2 note); via overview one exam took 24 simulated min. My way of working, not normal.
-- Day 3, B13 exam: Q15 (true/false "pH-Optimum von Pepsin liegt bei 1,5 bis 3") gives away the gap of Q4 ("pH 1,5 bis ___"). Also Q4 options are odd ("denaturiert", "aktiven"), the number is the only one that fits. Minor.
+- Day 3, B13 exam: Q15 (true/false "pH-Optimum von Pepsin liegt bei 1,5 bis 3") gives away the gap of Q4 ("pH 1,5 bis ___"). Also Q4 options are odd ("denaturiert", "aktiven"), the number is the only one that fits. Minor. Also B23 exam (day 6): Q2 "Warum heisst der Thalamus «Tor zum Bewusstsein»?" gives away Q13 "Welche Struktur gilt als «Tor zum Bewusstsein»?".
 - Day 3, B14: story uses "Photosynthese", B11 "Fotosynthese" - two spellings of the same word that has to be typed. Minor.
 - Day 3, B14 exercise task 2: card "Der Salat ist prall und knackig" -> Vakuole; the story says sap presses AGAINST THE WALL, so Zellwand is a fair answer too. Minor.
 - Day 3, "Do you still know?": "Zellen mit einem echten Zellkern heissen ?" 4x in one story, ATP/Enzym "Übergangszustand" 4x, "PCR 95 °C" 3x: identical wording, too much repetition. Minor.
@@ -26,3 +26,8 @@
 - Day 4, B17 scene 4: text says "Die ATP-Synthase arbeitet wie eine Turbine", drawing hides the enzyme behind "?" and then asks "Welches Enzym bildet dabei ATP?" - gives itself away. Minor.
 - Day 4, B17 scenes 1-2: "Phosphorylierung ist endotherm" (see B15 exotherm/exergon). Medium with B15.
 - Day 4, B18 exam Q7: "laut Tabelle" - no table shown in the exam, the numbers must be remembered from scene 6. Minor.
+
+- Day 5, B20 exam Q11 (fill the gap): "Bei der Wunderblume ist die F1 aus rot x weiss ___." options "rosa" AND "heterozygot (mischerbig)" are both true; expected "rosa" (counted right). Unfair question, medium.
+- Day 5, B20 "find the wrong sentence", task 1: the story scene 2 says uniform = same in Phänotyp AND Genotyp, exam/exercise only "im Merkmal gleich". Small.
+- Day 5, formula feedback read by the tool as "$14\cdot 2=28$" (B19) and "$7{,}5\ \mathrm{\mu m}...$" (review B6); no picture taken, not known whether the app shows it raw or as a formula. Check next time with a shot.
+- Day 5, order: after Mendel 1 and 2 the plan jumps to "Nervenzelle" (B22) instead of the 3rd rule; one leg later. Small, confusing (see also B10 jump).

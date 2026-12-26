@@ -26,3 +26,11 @@
 - D5, 15-1 / 15-2 exams "Fill the gap": again options that do not fit the sentence ("Ladung z und Hauptgruppennummer n_HG", "kgV" for "ist null"). small.
 - D5: "Everything for today is done" came in the middle of scene work (16-1 after scene 2), fine; day 4 h 21 min. No fault.
 - (own slip, tool heading) D6 09:11: in "What do you still know?" (question 1 of 5) I tapped "Skip this round" by a wrong number; the round of 5 older questions was skipped, the "Undo" toast was gone about 1 min later. NOT a fault of Lumen: the 5 questions were not answered.
+- (own slip) D6, explain 'Einatomiges Ion': I tapped 'Solid' in the same call as the text, before reading the comparison; read afterwards, it did match.
+- D6, 16-1 and 20-1: again the same practice questions word for word 2-3x in one story ("Produkte" 4x, "Index" 3x, "Wie viele H in 4(NH4)2SO4" 3x, Chlorit 3x); nothing wrong, all right, tiring. small. [also 10-1 D6 ("Elektronenpaarbindung oder ? Bindung" 3x in 25 min) and 10-2 D6-D7 (Strich steht für ein ?: 4x, free pairs of O2: 4x)]
+- D6, 20-1 trainer: reaches "3 in a row" with one task per level; third task (FeS rösten, backwards) was the only one that made me think. After 16/16 in the exam the trainer felt like a formality. small.
+- (tool / own slip) D6, exam 20-1: I separated several fields with one semicolon instead of two, `exam` stopped at Q2 and showed the overview; entered the rest by hand. Nothing was handed in before. Clock ran about 40 min too long because of it (11:59 to 12:39).
+- D7, 11-1 Remember card: "Strich = bindendes Elektronenpaar, zählt für beide Atome" - but scene 1 teaches that a free pair is ALSO one Strich. Incomplete, can mislead. small/medium.
+- D7, 11-1 exercise "build" (picture butan11-1): two identical tiles "CH₂ –" and "CH₂–" (one with a stray space); after the right solution it says "Also right: CH₃– | CH₂ – | CH₂– | CH₃", the same formula once more. confusing, small.
+- D7, 11-1 exam Q8 and trainer task 2: "C1H4" instead of CH4; "Alkan"/"Alkohol" used in trainer titles, never explained (harmless). small.
+- D7, 11-1: "Punkte/Strich" question 3x, "16 Elektronen Schwefel" 3x, Bindigkeit/PCl3/Ethanol/NF3 2-3x word for word in one story, and exam Q2 and Q14 are the same question (Propan, 20). small.

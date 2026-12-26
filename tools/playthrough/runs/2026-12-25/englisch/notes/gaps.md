@@ -9,3 +9,6 @@
 - D4 B14: title "clause forms", but reported speech, relative clauses, participle clauses not taught up to now (check later blocks). Not yet asked. Mixed conditionals only as a wrong option.
 - D5 B18 scene 2: letters of PEEL not explained before the question about them (b: in the explanation right after). Small, solved by elimination.
 - D5 B20: words incite, bough, cough, dough, plough: meaning or sound not taught except "incite = stir up"; "secondary stress" shown but not practised. Small.
+- D6 B21 exercise 3: German Chef = "boss" was not said before (only "a chef is a cook"), "chief" as trap; known from school. (a) small. Exam Q12 Spanish "el viernes" not shown before (only French lundi) (a), solved by comparison, small.
+- D7 B23: "Emma" and "Bleak House" used with title and author only; no word on what the books are about (a), small, never asked. I still have not read or met the content of most works I must sort.
+- D8 B23 explain round: "Explain Romanticism": again only date and opening work are taught ("Period ... from 1798 to 1837, opened by Lyrical Ballads"), no ideas; my "feelings, nature, imagination, less reason" was guessed, not from the app. (a) up to block 24. Medium.

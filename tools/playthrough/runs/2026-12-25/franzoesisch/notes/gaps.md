@@ -11,3 +11,10 @@
 - D4 19-2 scene 1 (small, b): Hugo's verse needs the rule that the mute e drops before a vowel; at that point only "counts before a consonant" and "not at the end" were said, the rule comes in scene 3.
 - D5 05-1 scenes 2, 8 (small, b): "épithète", "complément circonstanciel", "attribut" as options before / without being introduced; "complément circonstanciel" not explained in any scene of the story.
 - D5 05-1 exercise 1/3 (small, a): relative with "dont" never taught so far, found by elimination.
+- D5 12-1 scene 8 (small, a): "j'achèterais": change e -> è in acheter never taught.
+- D5 12-1 scene 4 (small, a): "Daigneriez-vous", "agréer" used before / without explanation; found by context.
+- D5 22-1 clues (small, a): "Un tribunal a jugé mon roman" (Flaubert) never taught before; needed all 4 clues.
+- D6 13-1 scene 9 (small, b): option "pathos" and the title use it before it is defined (scene 10; "persuader = émotions" helps).
+- D7 16-3 scenes 5, 8 (small, b): end of the Ier Empire (1815) and Jules Ferry's name are asked right after giving only 1814 for the Restauration / "lois Ferry"; Louis-Philippe not introduced in scene 6. Found by elimination.
+- D7 16-1 scenes 1, 5, 6 (small, b): Villers-Cotterêts, loi de 2004, 1905 are asked in the scene before being told in a scene (found by elimination / title of the option); lois Ferry were known from 16-3.
+- D7 16-1 exam Q9 (small, a): Marivaux, Genet in options never introduced; not needed for the answer.

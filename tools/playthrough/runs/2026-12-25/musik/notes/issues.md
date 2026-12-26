@@ -38,7 +38,7 @@
 - Day 4, block 21: six big forms (rondo, variation, Barform, suite, fugue, sonata form) in one story with one scene each; "Welche Form hörst du?" with no sound (as blocks 9, 11, 14). No real piece named as an example. Medium.
 - Day 4, ORDER: Generalbass/Barock (17) -> pop singing (18) -> improvisation in jazz (19) -> chord functions (20) -> forms (21): jumps every time; "Barock", "Klassik" still not placed on a time line. Same as day 3. Medium.
 - Day 4, "Questions that come back": ten rounds of 3-5 questions within 90 minutes (09:14-10:40), all from blocks 1-6, four times two rounds directly after each other. Good memory, but it breaks the story of block 18 apart (three interruptions in 7 scenes). Small.
-- Day 4, word-for-word repetition again in blocks 18-21 ("Artikulation" asked as gap three times in 50 min, "Lick", "Kadenz", "Free Jazz" twice). 227 of 227 right. Same as block 1. Medium.
+- Day 4, word-for-word repetition again in blocks 18-21 and 25 ("Artikulation" asked as gap three times in 50 min, "Lick", "Kadenz", "Free Jazz" twice). 227 of 227 right. Same as block 1. Medium.
 - Day 4, gap questions in the exams of blocks 17-20 solved by grammar/form again ("Der Akkord auf der ___ Stufe": Hauptfunktionen / Dominantseptakkord / Dominante / I.). Same as block 1. Medium.
 - Day 4, "Who or what is it?" (block 19) all three solved with 1 clue; "More clues cost nothing" contradiction again. Small.
 - Day 4, positive: this time "Done for today" came as a clear page with "Finish", at the end of a step, not in the middle of a story.
@@ -46,3 +46,19 @@
 - Day 5, "Questions that come back" cut into the middle of the story of block 22 three times (after scenes 2, 4, 6): 30 repeated questions inside the story, 10 more just before it (09:21-10:17), many already asked several times. The thread of the story is lost.
 - Day 5, block 22 exam Q12 (gap "Hugo ___", options Periode/Variation/Thema/Riemann) and Q3: solved by form alone, as in blocks 17-20. Q4 "Form A–A–B–A, wobei A ein Stollen ist" while the block also teaches A-A-B-A as jazz chorus; clear only through the word Stollen. small.
 - (TOOL) Day 5, listening task of block 4 (two notes back and forth): lit keys showed the answer (e-f), so solved by eye, not by ear.
+- Day 5, block 23 exam Q9 and Q13 (gaps, "recipere, auf Deutsch «___»": aufnehmen / Gebrauchsmusik / Form / Menuett) solvable by form alone, same as blocks 17-22. Medium.
+- Day 5, block 23 exam Q11 "Wer verwendete den Begriff 1922 erstmals in der Musikwissenschaft?": the story only says "Paul Nettl nannte 1922 so Tanzmusik" (in an explanation), not that he was the first. Answerable. Small.
+- Day 5, block 23: the exercise counts film music as "Gebrauchsmusik", the story calls music for film "angewandte Musik"; how the two terms relate is not said. Small.
+- Day 5, block 24 scene 6: "Everything for today is done" pops up inside the story, two questions later the story is cut off at scene 6 of 8 ("Tomorrow it goes on where you stopped"), although only 2 scenes were left. Small/medium.
+- Day 6, block 3 exercise (sort by length): I tapped the wrong place for "Ganze" by mistake ("Not there"), the task says "Look at this one again", but the result page still says "100% Brilliant! 3 of 3 right". Small, result looks better than it was.
+- Day 6, block 24 exam Q9 and Q10 (gaps: Secco / Librettist / Solisten / Sonatensatzform) solvable by form alone, same as blocks 17-23. Medium.
+- Day 6, block 24: the goal names "Rezitativ, Arie und Air", but Air gets one half sentence ("noch schlichter, eine Spielart des Liedes") and is never asked. Small/medium.
+- Day 6, block 24 is about recognising forms by ear ("Was hörst du gerade?"), but no music is played, only described. Same as blocks 9, 11, 14. Medium.
+- Day 6, "Questions that come back": the same five blocks (12/13-17) in rounds at 09:28, 09:37 and 09:45, three rounds in 20 minutes. Same as day 4/5. Medium.
+- Day 6, ORDER: block 26 "Einstimmig, polyphon, homophon" (basic words, easy) comes after block 21 (Fuge) and block 22 (polyphon/homophon used to date epochs). A learner would want it before them, near block 14/15. Medium.
+- Day 6, block 26 scene 5: "Auf einer Tafel liest du, wann man anfing, so etwas aufzuschreiben. Um 1600 entsteht in Italien die Oper": the first sentence promises when homophonic writing was first written down, the next tells about opera. Unclear. Small.
+- Day 7, block 27: story asks Messzyklus 3x and Tenorlied/Motette/20 Einsätze 2x with identical words (same repetition as in earlier blocks). Exam is easy, one gap question again solved by form (Q8 options "vierstimmige"), Q9 distractors Paumann/Binchois never mentioned. Again a block about sound (Durchimitation, Vorhalt) without any music to hear. small/medium.
+- Day 7, block 28 scene 8/9/11: many birth years, work years and lowest notes of instruments in one go, each asked only once (reading task, answer stands in the text), so they won't stick; the orchestra-range scene 11 has nothing to do with the Baroque story line. small/medium.
+- Day 7, block 28: "Monodie" gap and "Warum passt die Monodie" each asked 3x word for word within 30 min. small.
+- Day 7, block 28 exam: gap questions Q1/Q6 (options of quite different kinds, e.g. the only person name for "Kritiker ___") and Q10 (absurd distractors) solvable without knowledge. small.
+- Day 7, positive: Baroque story links Generalbass (block 17), Kirchentonarten and Funktionen well; drawing labels (timeline, Concerto grosso) helped. The three Baroque phases were clear.

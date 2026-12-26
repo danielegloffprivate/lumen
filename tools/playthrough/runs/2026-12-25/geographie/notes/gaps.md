@@ -18,3 +18,13 @@
 - D5 b18 exam Q5: "mäandrierende Polarfront": word never explained (story says "Schlingen"). (a) very small. sc6-9: "subpolare Tiefdruckrinne" only as wrong option. very small.
 - D5 b18 sc5: "relative Feuchte" used without a definition first (only what makes it sink). (b?) small.
 - D5 b19 sc3: options "Glocke", "Pyramide", "Urne" before the forms are explained (sc4); shape names had to be guessed from the text. (b) small.
+- D5 b20 sc7: question "Was ist das?" with "Ausflugsverkehr" before the word is explained (b, guessable from the text). very small.
+- D5 b20 sc6: "Anteil des Durchgangsverkehrs am Anliegerverkehr" (ratio) asked in exam Q11, meaning only in half a sentence. (a) very small.
+- D5 b21 sc1: "BIP" used and asked about from the first sentence; the full word "Bruttoinlandsprodukt" stands only in the Remember list after the story (BNE is spelled out in sc4). (b) small.
+- D5 b21 exercise 1 (Situation 3): "Kaffee im Land rösten und verpacken" as strategy never told in the story (a), guessable. small.
+- D6 b23 sc6: "Kalter Krieg", "Ostblock", "OECD" used without any explanation. (c) Geschichte. small.
+- D6 b23 sc7: question "Wie nennt man solche Länder?" -> "Schwellenländer": word not in the scene text, only by exclusion. (a) small, guessable. "Währungsfonds" not explained. very small.
+- D6 b23 exam Q6/Q13: wrong options "Least Developed Country (LDC)", "IWF" never explained. (b?) very small.
+- D6 b24 sc10: options "Re-Urbanisierung", "Mediatisierung" never explained; "Charta von Athen" only named, not what it is. (a/b) very small.
+- D6 b24 sc6: "Mietskaserne" used without definition (only "eng wohnen"); sc6 "Reichsgründung", "Napoleon III." (c) Geschichte. very small.
+- D6 b25 sc2: option "Quartärer Sektor" before sc10 explains it. (b) very small. sc8 gap "rationalisiert": word stood only in the answer option ("rationalisierbar") just before, never in the story text. (a) small.

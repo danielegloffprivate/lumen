@@ -1,5 +1,5 @@
 # State
-Day 5 (1.1.27) in the MIDDLE, 11:48, 2 h 34 min done, leg 5 of 7. 19 of 82 blocks complete, 19 exams passed, 0 failed. NEXT: `g look`, `g tap 2` (recall round of 5), then a repetition of b03 Statistiken, then block 20. Play on until the day is complete, then `p sleep`.
+Day 6 (2.1.27) finished and slept: now day 7 (3.1.27), 09:00. 24 of 82 blocks complete, 24 exams passed, 0 failed. NEXT: `g look`, start the day's Mega Story: block 25 (Die drei Sektoren) exercise, then its block exam. Diary for day 6 is complete.
 Commands: /tmp/claude-0/s/814436315727/scratchpad/learners/geographie/p with `go`, `pick N`, `answer FIELD VALUE` (they show every screen). Text gaps: field is mostly 3.
 Helpers in /tmp/claude-0/s/814436315727/scratchpad/geotools/ (only join taps / hide repeated lines; numbers can shift, check the screen):
 - g ... = p with less output (use it for everything: g pick 4, g answer 3 wort, g go)
@@ -14,3 +14,6 @@ RULES (LEARNER.md): a shift = about 2 simulated hours, stop after a block exam, 
 
 Chains that worked on day 4: after xans: `g tap 2; g tap 2; g look` (hand in, continue). After an exercise result: `g tap 2; g tap 2 >/dev/null; xread` opens the exam and reads it. Recall round: gap `g answer 2 WORT`, choice `r N`; last one: `g tap 3; g go`. Repair-text exercise: tap weak spot, then version, one by one. Card ordering: tap the slot number.
 Last recall question by choice: `Done` has another number than 2 or 3 (5 or 6): read it first. Climate-chart task: month buttons, `Check`, `Next question`; hide months with grep -v '°C, '. Repair text: taking the last weak spot first keeps the numbers of the others.
+Decision exercise ("What do you do?"): `g think 5 / tap N / tap 2`. Explain: rate 5 solid, then `last go`, last one `tap 3`. Card ordering: `last think 5 / tap N / look | tail -25`.
+Day 6: number gap in recall round: `g think 15 / type 2 VALUE / tap 13; last tap 3 / go`. Find-in-text exercise: tap all places, then Check. Clue exercise: tap 2 = next clue, or tap the answer. `g go` prints the last screen twice, `last go` once (but shows only the final screen: a new block's intro can be hidden).
+Card ordering: read the card name too, use `last think 5 / tap N / look | grep -v '^\[1 ' | tail -26` (long lists cut the name off with tail -20).

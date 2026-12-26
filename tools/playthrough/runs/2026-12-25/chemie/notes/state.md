@@ -14,5 +14,13 @@ Daily routine: play until "Everything for today is done"/"Nothing left today", c
 - Exam reading with ./n: number for Skip = 8+o (first 7+o), true/false 6+o; it stops at true/false, look and go on.
 - New D5: ./bg <nr of "Look at the whole introduction"> = read introduction, begin, first scene; ./vl <option> [n=4], ./vwl <word>, ./vnl <number> = last question of a review round (goes on to the next step). ./r codes: two number fields 2+3. In exams number field Skip = 15+o, with two fields 16+o; pressing 8+o there only types ^ (r overwrites it).
 - Sort/decide/clue exercises: ./q think 5 / tap <nr>.
+- New D6: sort exercises: `./q think 5 / tap <box>` card by card (first card of a task may be cut off by ./q: `./p look`). label: tap place, tap name, numbers shrink by 1 after each. swap: tap spot, tap version. Review round question: ./v <option> [n options], ./vw word, ./vn number; last one ./vl, ./vwl, ./vnl; round starts with `./q tap 2` (never tap "Skip this round"). ./k and ./a in stories; `./p look` first if numbers are unclear.
+- EXAM, simplest: `./p questions`, then `./p exam 6 5 '=7;;14;;14' ...` ALL in one go (several fields: TWO semicolons), then ./h (hands in, continues). If exam breaks off: from the overview `./x <answers of the open questions>` (4t true/false, 6+4 two fields).
+- Trainer with several fields: ./q think 20 / type 4 a / type 15 b / (type 16 c) / tap 17 (two fields) or 18 (three); then tap 5 next, after the third tap 7 finish.
+- After notes, do not tap 2 on the end-of-story page when a Calculator is there (opens calculator); Continue is 3 then.
+- balance exercise: `./p tap <nr of +>`; numbers stay as long as the task is open. timeline (put card in order): `./p think 5 / tap <place> / look | tail -26`, one card at a time (places renumber). spot (wrong sentence): ./q tap sentence, tap correct version, tap 3 next (o=1).
+- Exam `./p exam`: true/false plain 3 = True, 4 = False. Then ./h (Continue afterwards may already open the next page: ./p look).
+- New D7: build (put tiles in order): tap tiles one after the other, placed tiles take the first numbers, so earlier tiles move up; then Check. chart: `./q think 5 / tap <bars> / tap <Check>`, then the Next number is on the screen. "Continue" at the end of exercise with a Calculator = 3, never 2. ./h after `exam` may stop at the overview: then `./q tap 3` = Hand in.
+- A trainer (3 in a row) may come after one review round and one exercise; only then the block counts as complete.
 ## Now
-D5 done (01.01.27), 17 of 76 blocks complete, 0 exams failed, slept (now 02.01.27 09:00). Next: D6: ./p look, take what Lumen proposes (16-1 goes on at scene 3 of 9: Phosphat).
+D7 (03.01.27), 12:00, 2 h 50 done. 22 of 76 blocks complete, 0 exams failed. Next: ./p look, then go on with what Lumen proposes. NOT slept yet. echo 0 or 1 > .o according to the Calculator button (set to 1 now).

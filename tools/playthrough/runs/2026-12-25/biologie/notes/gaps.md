@@ -23,3 +23,8 @@
 - Day 4, B18 Zellzyklus scene 4: "Spindelfasern", "Anaphase", "Apoptose" (asked in the option, explained only in the feedback), "Zentriolen", "Replikation" used before Mitose/Replikation blocks. (b) small-medium.
 - Day 4, B18 exercise "You decide": Metaphase, Äquatorialebene, "Schwesterchromatiden" vs "homologe Paare" needed before the Mitose block. (b) small, partly guessed (B7 had chromosomes).
 - Day 4, B19 Mitose scene 2: "Lamine" (asked in a practice question) and "Mikrotubuli" never explained. (a) small, answer readable from the text.
+
+- Day 5, repetition B2 sorting: "Galactose" -> Aldose or Ketose? My notes had it only as "same formula as Glucose, one OH different" (B12), so I concluded Aldose. (a) small.
+- Day 5, B20 exam Q14: distractors "F2 spaltet 3 : 1 auf" and "unabhängig voneinander" (rules 2 and 3) come before their blocks. (b) small, only wrong options.
+- Day 5, B21 scene 5: "Konduktor" is asked although the scene text only says "Überträger"; guessable by exclusion. (a) small.
+- Day 5, B22 "Nervenzelle" scenes 4-6: "ZNS" is used everywhere but never written out or explained (what belongs to it: only to be guessed, Rückenmark + Gehirn). (a, maybe b in a later nervous system block) small. "Noradrenalin" appears only in the summary. -> (b) confirmed: B23 scene 1 says ZNS = Gehirn + Rückenmark, the very next block.

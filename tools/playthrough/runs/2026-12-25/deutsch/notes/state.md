@@ -1,6 +1,8 @@
 # state
-Day 5 (01.01.27) finished, slept. 18 of 46 blocks complete, 0 exams failed.
-Done: 01-1 02-1 05-1 03-1 03-2 03-3 08-1 04-1 14-1 15-1 19-2 19-1 20-2 20-1 24-1 24-2 06-1 07-1. In work: 09-1 Die richtige Aufsatzart, story at scene 5 of 11 (day 6 goes on there).
+Day 7 (03.01.27), 09:52, 48 min done, NOT finished (2 h 43 min left, no sleep yet). 22 of 46 blocks complete, 0 exams failed.
+Done: 01-1 02-1 05-1 03-1 03-2 03-3 08-1 04-1 14-1 15-1 19-2 19-1 20-2 20-1 24-1 24-2 06-1 07-1 09-1 10-1 25-1 22-1. Next: ./c = 5 review questions, then new story "Die wichtigsten Stilmittel als Werkzeugkasten". Day 7 entry in diary.md is only started: finish it at the end of the day.
+- Timeline exercise: f tap N (spot between two cards; numbers grow by one after each card). Find the wrong sentence: f tap <sentence>, then f tap <version>, ./n. Mark words: f tap a / tap b / tap <Check>.
+- Swap exercise: f tap <spot>, then f tap <version>. Clue game: f tap 2 turns over clues. "Decide": k N works. c only on the Mega Story page (in a story it opens the intro).
 RULE: knowledge only from the app's screens, complete but short; the exam checker compares with the screen log.
 Use plain ./p or my own helpers in this folder (they only join taps / hide repeated lines):
 - f <actions>: p without the buttons that are always there. f pick 3 / f answer 3 Wort / f go / f tap 2

@@ -1,10 +1,15 @@
 # state
-How to play: ./q (own output filter with typing shorthand, see comments in file) in the subject folder. Story choice: q c OPTION CHECKNR; word: q t WORD; number: q n NUM; exam: q e OPT NEXTNR (4 options->9, true/false->7, first question one less), q x NUM; last exam question q h OPT NEXT; trainer q d NUM, last one q z NUM. Mega menu: tap 2 goes on.
-Day 1 done, 3/78 complete. Next: ./q sleep, look, tap the "Next".
-Day 2 done, 6/78 complete. More shorthand: q r (review choice X LASTOPTION), rn NUM, rt WORD, ex TEXT (explain, then tap 5 / tap 3), g SLIDER RESULT (guess game; check nr 17, or 20 with trig), x2/x3 several fields. Calculator: python3 -c only for arithmetic.
-Day 3 done, 8/78 complete. 08-2 begun: next is scene 7 of 14. Next: ./q sleep, look, tap the "Continue/Next".
-Best way now: ./q think 15 / answer 4 VALUE (numbers and words), ./q pick N; both go on to the next question. Story menu: ./q tap 2. Exam: q e OPT 9 SECONDS, q x NUM, q x2 A B (no "/" after it), last q h OPT 9. Trainer: q x2 A B, then q tap 5. Mistake exercise: tap line, look for "corrected line" field and "Check line" number (7/17). Explain: q ex TEXT, tap 5/4, tap 3.
-Day 4 done, 10/78 complete. 28-1 story done, next: its exercise and block exam. Next: ./q sleep, look, tap the "Continue/Next".
-Hints: after "5 of 5 remembered" ONE tap 2 leads straight into the next step (a second tap opens the calculator; close it with ./q key Escape). Exam with formula field: ./q think 10 / type 4 "FORMULA" / tap 14. Exam numbers: first question NEXT is 8, then 9 (true/false 7), last question: tap OPT / tap 9, then tap 3 to hand in. Trainer: ./q d NUM; last one finishes with tap 7. Proof exercise: ONE tap per call, the kind of question changes. Guess game: slider first, look how the value maps.
-Day 5 done, 13/78 complete. 07-2 begun: next is scene 10 of 11 (the vergessene Minus; its question was seen, not answered). Next: ./q sleep already done, look, tap the "Continue/Next".
-Hints: pick/answer go on by themselves; review choice: q r X LASTOPTION. Last exam question: tap OPT / tap 9 (true/false 7) / tap 3 (hand in), then tap 3 / tap 2. Explain: q ex TEXT, then separately tap 5 / tap 3 (last one: tap 5 / tap 3 / tap 2 / tap 2). Curve game: type 4 K0 / type 7 p / tap 10. Proof: add "| cut -c1-110".
+Day 7 (03.01.27) is NOT over: 17/78 complete, 0 exams failed; stopped at 11:53 after about 2 h 44 min of the day, leg 5 of 7. 10-4 (Skalarprodukt und Kreuzprodukt) complete. Next: ./q look, then ./q tap 2. After about 4 h 20-30 min Lumen says "Done for today": write diary, ./q sleep, ./q look, ./q tap 2.
+Diary of day 7 is begun (first 2 h 44 min); complete it at the end of the day.
+
+How to play: ./q (own output filter with typing shorthand) in the subject folder; it hides buttons, ./q look shows the screen (also without the hidden ones).
+- Story and trainer: ./q think 15 / answer 4 VALUE (numbers, words), ./q think 5 / pick N; both go on to the next question. Trainer: add "/ tap 5" for the next one; two fields: ./q x2 A B; three: ./q x3 A B C; at the end tap 7, tap 3.
+- Mega menu: ./q tap 2 goes on. Story end: tap 3, then tap 2.
+- Review ("Questions that come back"): number: ./q think 10 / answer 2 VALUE; choice: ./q tap X / think 4 / tap SURE / go (SURE = 7 with 4 options, 6 with 3). At the end tap 3 / tap 2, then tap 2 only if the menu shows.
+- Explain: ./q ex "TEXT", then tap 5 (solid) or 4 (partly) / tap 3; at the end / tap 2.
+- Mistake exercise: tap the line, type N "4*5-4*7" / tap N+8 / tap N (N = 8 with 5 lines, 7 with 4).
+- Vector route (grid): arrows 3 left, 4 right, 5 up, 6 down, check 8; then type 3 / type 4 / tap 6; Next 3. Take a shot to see the arrows.
+- Proof exercise: ONE tap per call, the kind of question changes. Guess game: type 3 POS / tap 4 / type 3 RESULT / tap 17 / tap 3; slider 0-160 is logarithmic, middle 80. Curve game: type 4 K0 / type 7 p / tap 10.
+- Block exam: ./q questions, then ./q think 240 / exam ... (two fields "=3,62;;13,52"), then ./q look: tap "Next" (number 9 if the last question is a choice, 16 if it is a number field - do not tap 9 there, it types ^), tap 3 (hand in), tap 3 (continue).
+- If the calculator opens (a tap too many): ./q key Escape.
+- Calculator for sums only: python3 -c.

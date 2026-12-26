@@ -189,8 +189,76 @@
 - 20-1 Figurenkonstellation: Beziehungen der Figuren zueinander, z.B. Helfer gegen Antagonist (Übung).
 - 02-1 Komma: bei «Ohne zu frühstücken, rannte sie los» steht es am Ende der Gruppe; bei «um» davor. Schritttempo.
 - 07-1 Übung: Aufgabe «Erläutere, was dafür spricht» = linear. Roter Faden retten: gleiche Aspekte zusammenrücken und überleiten.
-## 09-1 Die richtige Aufsatzart für jedes Thema (Szenen 1-4 von 11, Rest Tag 6)
+## 09-1 Die richtige Aufsatzart für jedes Thema 
 - Immer zuerst Aufgabe lesen (zweimal) und Aufsatzart bestimmen, dann Aufbau + Stil.
 - Informieren: Inhaltsangabe (Wesentliches eines Textes knapp zusammenfassen), Beschreibung (wie etwas aussieht oder abläuft, z.B. Veloschlauch wechseln), Bericht (einmaliges Geschehen knapp, objektiv, ohne Meinung).
 - Literatur: Interpretation (deutet Bedeutung + Wirkung eines Textes, z.B. Gedicht); Charakterisierung (beschreibt eine Figur): von aussen nach innen: Aussehen + Lebensumstände, Verhalten, Gefühle + Beziehungen; jede Aussage mit Textstelle belegen, nichts erfinden, auch nicht mit «vermutlich».
 - Argumentieren: Erörterung oder Essay. Linear: nur eine Position, Gegenseite weglassen, schwächstes -> stärkstes Argument («Begründen Sie, warum ...»). Dialektisch: Pro + Contra mit gleich vielen Argumenten, sonst unfair.
+- 09-1 (Sz. 5-11): Frei = kein Text als Grundlage, Argumente selbst entwickeln. Textgebunden = Text liegt vor (Artikel, Interview): seine Argumente herausarbeiten, bewerten, Stellung nehmen.
+- Essay: wie Erörterung, aber freier; eigene Meinung im Zentrum; Ironie, Bilder, Stilmittel erlaubt (auch spöttisches Bild für die Gegenseite). Begründungen und Beispiele gehören in jede argumentierende Form.
+- Signalwörter: «Wägen Sie ab», «Diskutieren Sie Chancen und Risiken» = dialektisch, am Ende klare begründete Stellungnahme; «Begründen Sie, warum» = linear; «Prüfen Sie die Argumente im beiliegenden ...» = textgebunden.
+- Einleitung: Interesse wecken mit provokanter Frage, Zitat oder Sprichwort, dann Thema + Fragestellung; keine Argumente, auch nicht zusammengefasst. (1200 W.: Schluss höchstens 120.)
+- Dialektisch: Gegenseite zuerst, eigene Seite an zweiter Stelle. Linear: steigt wie eine Treppe (schwächstes, mittleres, stärkstes).
+- Argument: Behauptung (Standpunkt) - Begründung - Beispiel. Schluss: Fazit («Alles in allem überwiegen ...»), kein neues Argument, keine offene Frage.
+- 09-1 (Übung): Interpretation deutet den ganzen Text, Charakterisierung fragt «Wer ist das?» (Aussehen, Innenleben, Verhalten, Beziehungen).
+- 04-1 (Übung): sachliche Meldung: «zurückgetreten», «betrunken» (sturzbesoffen = derb), «scharf kritisiert», «Medieninteresse». Trauerrede gehoben: «gütiger Mensch», «von uns gegangen», «Edelmut», «unvergessen». Mail: höfliche Bitte mit Sie + Konjunktiv («Könnten Sie mir bitte ...»).
+## 10-1 Ein beweiskräftiges Argument bauen
+- Argument = Behauptung + Begründung + Beispiel/Beleg. Behauptung: Standpunkt klar, kurz, sachlich; kein «ich finde», keine vagen (irgendwie, manchmal) oder wertenden Wörter; eine Frage ist keine Behauptung.
+- Ohne Begründung bleibt das «Warum?» offen, auch wenn gleich ein Beispiel folgt.
+- 3 Prüfsteine der Begründung: relevant (hat mit der Behauptung zu tun), logisch (Behauptung ergibt sich daraus), allgemein gültig (nicht nur für eine Person).
+- Kausale Wörter (Grund): weil, da, denn, zumal. Gegensatz: obwohl, trotzdem.
+- Beleg macht anschaulich + überprüfbar: Statistik, Studie, Expertenzitat, Vergleich, Fakten. Studie mit vielen Personen > Einzelerlebnis. Werbung beweist nichts (will verkaufen); «Das weiss doch jeder» auch nicht. Unpassendes Beispiel weglassen, es schwächt.
+- Gegenargument: nicht verschweigen, fair wiedergeben, sachlich antworten (Lösung nennen). Angriff auf die Person = unsachlich. Eigene Argumente steigern: schwächer -> stärkstes.
+- Stärker machen: Folgerung (Konsequenz, «daher», «deshalb»: «Schulen sollten daher ...») + Rückbezug (bestätigt am Ende die These: «... ist also insgesamt der richtige Weg»).
+- 10-1 Merke: auch Erfahrungen zählen als Belege.
+- 08-1 (Übung): bei 90 Min. Prüfung etwa 10 Min. Ideen sammeln + gliedern, Zeit für den Schluss reservieren (notfalls 2 Sätze Zusammenfassung + Fazit). Gute Überleitung schaut zurück und nach vorne. Kein «In diesem Aufsatz schreibe ich über ...».
+- 10-1 (Übung): Expertenzitat mit Quelle direkt nach der Behauptung («So sagt die Schlafforscherin: ...»), Person muss das Fach kennen. Scheingrund: «Es ist nämlich besser» wiederholt nur die Behauptung. nach «weil» Verb am Ende, nach «denn» nicht.
+## 25-1 Werke im Licht der Autorenbiografie
+- Biografische Methode: zieht Leben + Umfeld des Autors heran, um ein Werk besser zu verstehen; seit der Renaissance. Hilfe, kein Beweis: Figur nicht mit Autor gleichsetzen.
+- Beispiel: 1772 verliebt sich Goethe in Charlotte Buff, verlobt mit Johann Christian Kestner. 1774 «Die Leiden des jungen Werther»: Werther liebt Lotte, verlobt mit Albert. Trotzdem ist Werther nicht Goethe; Erfahrung «könnte mitgeprägt haben».
+- Selbstzeugnis = Text, in dem jemand über sich selbst schreibt (Brief, Tagebuch, Autobiografie): zentrale Quelle. Daneben amtliche Dokumente, Aussagen von Freunden/Bruder (von aussen, kein Selbstzeugnis).
+- Kafka «Brief an den Vater» (1919, über 100 Seiten, nie abgeschickt; Auslöser vermutlich: Vater reagierte abschätzig auf Verlobung; lebenslanges Schuldgefühl). Gilt als seine umfassendste Auseinandersetzung mit dem eigenen Leben.
+- Quellenkritik: echt? zuverlässig? wer schreibt an wen, mit welcher Absicht? Zeigt nur die Sicht des Schreibers (Dichter lobt sein Buch beim Geldgeber: mit Vorsicht lesen).
+- Biographismus (abwertend): sucht zu jeder Figur ein reales Vorbild; viele Goethe-Forscher im 19. Jh.; um 1900 von der Literaturwissenschaft abgelehnt.
+- Fazit: Leben erhellt das Werk, ersetzt keine Analyse; Deutung am Text belegen; vorsichtig: «vielleicht», «vermutlich».
+- 25-1 Merke: Wort «Biographismus» seit dem späten 19. Jh. verwendet. Selbstzeugnisse können übertreiben oder ein Bild gestalten. Auch historische Dokumente sind Quellen.
+- 03-2 (Übung): «Er hat einen Bart», «wird Vater»: haben/werden stehen allein, sind hier keine Hilfsverben. Konjunktiv II: käme, wäre, ginge; «sie komme» ist es nicht. Unflektierbar: heute (Adverb), weil (Konjunktion), unter (Präposition).
+## 22-1 Ein Werk im Gesamtwerk verorten (Beispiel: erfundene Autorin Brunner, Nachlass)
+- Erstlingswerk = frühestes bekanntes Werk; meist eindeutig; sagt nichts über Qualität/Erfolg; ein älterer Fund nimmt ihm den Titel.
+- Schaffensphase/-periode = abgegrenzter Abschnitt im Lebenswerk (Lebenswerk = Œuvre).
+- Gliederung: zeitlich (Jahre), räumlich (Ort: «Pariser Arbeiten»), thematisch (Merkmal/Motiv: Picassos «blaue Periode», Farbe). Ein Text kann in mehrere Ordner zugleich gehören.
+- Phasen legen meist Biographen/Wissenschaftler im Rückblick fest = Deutungen, analytische Konstrukte, darum verschieden (2 oder 4 Phasen). Datum = Tatsache, Phase = Deutung. Üblich: frühes, mittleres, spätes Werk; Grenzen nicht genau festgelegt. Begriff «Schaffensphase» ohne nachweisbaren Erfinder.
+- Spätwerk: oft «gereift», «abgeklärt», aber oft sperrig (Beethoven «Grosse Fuge»). Phasen ordnen, werten nicht: kein Fortschritt/Abstieg.
+- Werkcharakteristik: mehr als Inhaltsangabe: Titel, Gattung, Handlung, Themen, Erzählweise, Strömung (= literarische Richtung), Reaktion der Zeitgenossen, Entstehung + Leben der Autorin, Vergleich mit früheren Texten.
+- «Früh/spät» auch bei Gattungen: Frühwerk des Schauerromans = Anfangszeit der Gattung, egal wie alt der Autor; also sagen, was man meint.
+- 22-1 Goethe: Sturm und Drang «Götz von Berlichingen» (1773), «Werther» (1774); Klassik «Iphigenie» (1787); dann «Faust I» (1808), «Die Wahlverwandtschaften» (1809), «West-östlicher Divan» (1819), «Faust II» (1832, Todesjahr). Faust: Arbeit über Jahrzehnte, 24 Jahre zwischen den Teilen, passt in keine einzelne Phase.
+- 22-1 Schiller: früh «Die Räuber» (aufgef. 1782), «Kabale und Liebe» (1784), «Don Karlos» (1787); über 10 Jahre Dramen-Pause (Geschichte, Philosophie); klassisch: Trilogie «Wallenstein» (1798/99), «Maria Stuart» (1800), «Die Jungfrau von Orleans» (1801), «Die Braut von Messina» (1803), «Wilhelm Tell» (1804, letztes vollendetes Stück).
+- 22-1 Kafka: «Das Urteil» (1913), «Die Verwandlung» (1915), «In der Strafkolonie» (1919), «Ein Hungerkünstler» (1922), gest. 1924; Freund Max Brod gibt danach heraus: «Der Prozess» (1925), «Das Schloss» (1926). Erscheinungsjahr kann täuschen.
+- 22-1 Dürrenmatt (Schweizer): «Es steht geschrieben» (Drama 1947), «Romulus der Grosse» (1949), «Der Besuch der alten Dame» (1956), «Die Physiker» (1962), «Der Meteor» (1966), Kriminalroman «Justiz» (1985).
+- 22-1 Merke: Leitfragen zum Einordnen auch: Autorintention.
+- 19-1 (Übung): Gryphius «Es ist alles eitel»: umarmender Reim (Erden ... ein/sein ... Herden). Goethe «Mailied»: «Wie herrlich leuchtet / Mir die Natur! / Wie glänzt die Sonne! / Wie lacht die Flur!» = Anapher, jubelndes Gefühl, S+D. Jakob van Hoddis «Weltende»: Reihungsstil, alles gleichzeitig (Expressionismus).
+- 22-1 (Übung): Kafka schrieb «Der Prozess» und «Das Schloss» viel früher, als sie erschienen: Erscheinen und Entstehen sind zweierlei.
+- 20-1 (Übung): W-Fragen (Wer spricht mit wem? Wo? Mit welcher Absicht?) erschliessen ein Gespräch im Drama.
+## 28-2 Die wichtigsten Stilmittel als Werkzeugkasten
+- Stilmittel = sprachliche Gestaltungsmittel; in Gedichten, Dramen, Erzählungen, auch Reden, Sachtexten, Werbung.
+- Vergleich: zwei ähnliche Bilder mit «wie»/«als» («schlau wie ein Fuchs»); eine gemeinsame Eigenschaft zählt.
+- Metapher: bildhafte Übertragung ohne Vergleichswort; regt Vorstellungskraft an. Mörike: «Frühling lässt sein blaues Band / Wieder flattern durch die Lüfte» (= klarer Himmel); «Schreibtisch ist ein Schlachtfeld» (Chaos); «Mauer des Schweigens».
+- Personifikation: Dinge, Tiere, Begriffe bekommen menschliche Eigenschaften («Die Sonne lacht», «Die Angst klopft an»); veranschaulicht, lädt zur Identifikation ein. «Der Hund bellt» ist keine.
+- Wiederholung = Oberbegriff (gleiche Wörter irgendwo). Anapher = dasselbe Wort am Anfang von Sätzen, Versen, Satzteilen («Das Wasser rauscht', das Wasser schwoll»); Rhythmus, Struktur, Verstärkung.
+- Antithese: Gegensätze direkt nebeneinander; Kontrast betont beide Seiten. Gryphius: «Was dieser heute baut, reisst jener morgen ein.»
+- Hyperbel: starke Übertreibung, macht Gefühle deutlich (Wut, Erschöpfung), weckt Aufmerksamkeit, manchmal komisch. Schiller: «Ich fühle eine Armee in meiner Faust» (fühlt sich übermächtig); «sterbensmüde».
+- Rhetorische Frage: Scheinfrage, Antwort steht fest; lenkt Publikum, stärkt eigenes Argument («Habe ich dir das nicht gesagt?»).
+- Alliteration: benachbarte Wörter mit gleichem Anfangslaut («Geiz ist geil», «Frisch, fromm, fröhlich, frei»); rhythmisch, betont, einprägsam, Werbung. «Eile mit Weile» = Reim.
+- Analyse: benennen, zitieren, Wirkung im Kontext erklären (Wirkung hängt immer vom Kontext ab: «Ich sterbe!» beim Zahnarzt komisch, im Schacht bedrohlich).
+- 28-2 Merke: Wiederholung = Repetitio. Weitere Bsp.: «Die Nadel im Heuhaufen suchen» (Metapher), «Harte Schale, weicher Kern» (Antithese), «todmüde», «Bärenhunger» (Hyperbel).
+- 28-2 Testfragen: Steht «wie»/«als» da? -> Vergleich. Handelt ein Ding wie ein Mensch? -> Personifikation. Sonst wohl Metapher. Stilmittel heben sich von der Alltagssprache ab, stecken aber oft im Alltag («tausendmal gesagt» = Hyperbel). «Milch macht müde Männer munter» = Alliteration.
+## 28-1 Einen literarischen Text kritisch lesen und analysieren
+- Textanalyse untersucht immer drei Dinge: Inhalt, Struktur, Sprache (bei Gedicht, Drama, Prosa, auch Sachtext). Analyse = wie ist der Text gemacht; Interpretation = was will der Autor/Text aussagen.
+- Kritisches Lesen: mehrmals lesen, markieren, Randnotizen, Fragen, Sinnabschnitte bilden, Kernaussage. Vorbereitung etwa 1/3 der Zeit (180 Min. -> 60).
+- Deutungshypothese: Vermutung mit Kernaussage + Lesart («Die Erzählung zeigt vermutlich, wie Angst Menschen gehorsam macht»); die Analyse prüft sie. Jahr oder Stilmittelzahl ist keine Hypothese.
+- Einleitung: Titel, Autor, Textsorte, Erscheinungsjahr/Epoche, Thema, untersuchter Teil. Keine Stilmittel.
+- Hauptteil: vom Allgemeinen zum Speziellen (Inhalt im Überblick -> Einzelheiten der Sprache); jede Behauptung mit Zitat (Zeile) belegen; Deutung gleich mitverknüpfen, nicht erst am Ende: «Der Befehlston (Z. 8) zeigt ihre Macht.» Kein «Mir hat der Text gefallen».
+- Sprachliches Mittel: Beobachtung + Beleg (Zitat) + Wirkung: «Ausrufe wie «Raus!» (Z. 3) lassen die Mutter bedrohlich wirken.» Aufzählen reicht nicht.
+- Struktur: Prosa = Erzähler, Erzählperspektive, Erzählzeit/erzählte Zeit, Vor-/Rückblenden; Gedicht = Strophen, Verse, Refrain; Drama = meist kein Erzähler, Entwicklung der Figur im Ausschnitt.
+- Figur: äussere Merkmale (Alter, Beruf, Aussehen), innere (Gedanken, Gefühle, Verhalten). Dann literarische Einordnung: Passen Themen + Stil zu Epoche/Entstehungszeit?
+- Schluss: Ergebnisse bündeln, sagen ob Hypothese bestätigt oder widerlegt (auch das ist gut, zeigt kritisches Prüfen); keine neuen Befunde, Hypothese nicht still ändern.

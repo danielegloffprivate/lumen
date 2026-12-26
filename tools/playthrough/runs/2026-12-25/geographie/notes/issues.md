@@ -52,3 +52,21 @@
 - D5 b19 exam Q5: gap "Todesfälle pro ___ Einwohner": options 1000 / Demographischer Übergang / 35 / Sterberate: only one fits, given away. Q8 options "Urnen". Same kind as b02, b08, b12.
 - D5 tool or app: after "3 of 3 right" the calculator opened by tapping an unseen top button number (my slip, `tap 2` is the calculator there); no fault.
 - D5 recall rounds: 5 rounds of 5 before 11:30, nearly all b05-b09, all right; feels too much, one round per hour would do. small-moderate.
+- D5 b20 sc2/sc3: gap "Pendlersaldo 2300/3100" and gap "Zersiedelung" came 3x each within 25 min, identical wording and numbers (plus a last-questions round of 5 more repeats). Too much. Other numbers would test more. medium/small.
+- D5 b20 sc3 gap "Die Siedlungen fressen sich ins Land, das heisst ?" copies the sentence of the scene text just above. very small.
+- D5 b20 exam gaps again solved by form alone ("___-Faktoren": options "Pull-Faktor", "dauerhafte", "Push"; "soziale ___"). small (same as b08, b19).
+- D5 b20 positive: people at the station, "you are the councillor" decisions exercise: very good, realistic; card ordering for b04 good too.
+- D5 b21: formulas in text again as raw "$780 - 420 = 360$" (same as b16; perhaps only in the text output, not checked by picture). Käserei 360, BIP 6000, Brot 400, Kupfer 5: each asked 2x with the same numbers. small.
+- D5 b21 "last question" options for the exercise and scenes often absurd ("Mehr Waffen kaufen", "Damit die Steuern sinken"): no thinking needed. small (see b18).
+- D5 positive b21: clear small sums, the frontier-worker example makes BIP/BNE easy; end of day message clear.
+- D6 b22 sc1: the average sum (9000 + 99x60 = 149,4) came 3x in 28 min with the same numbers (same as b16/b19/b20). small. Data in sc5 are from 2001 ("Lebenserwartung 64 Jahre"): old for a learner in 2027, no newer figure. small.
+- D6 b22 positive: report in 8 stops, vicious circle drawing and causes ("Kinder = Altersvorsorge") clear.
+- D6 b23 sc7: figure "Je nach Quelle 10 bis 30 Länder; Weltbank und Währungsfonds je 10" for emerging countries: no year given. small. sc4 population figures start in 2003 (0,9 Mrd. Afrika): old, given as if today. small.
+- D6 b23 sc8 repeats HDI from b21 (2 blocks earlier) almost completely; ok as repetition.
+- D6 b23: story sc7 uses Singapur as example of a Schwellenland, the exercise calls it "ein Industrieland fast ohne Landwirtschaft": not explained which is right today. small.
+- D6 b23 exam gaps solvable by form alone again ("wurden viele Industriestaaten zu ___": only one plural that fits). small. Exam b22/b23 almost only repeat story sentences.
+- D6 b23 positive: "Who or what is it?" with clues is good; recall rounds today only b10-b13, all right (rather many: 5 rounds before 11:10).
+- D6 b24: most scene questions have only 3 options with two absurd ones ("Weil Fabriken Arbeitskräfte anzogen" for the year 800), answerable without learning. "5 · 2000 = 10 000", "35 : 3,5", "Bischof" came 3x each in 40 min with the same numbers/words. minor. Positive: walk through the epochs is clear, order well anchored ("nach aussen jünger").
+- D6 b24 sc2: "Neue Bürger waren vom Zoll befreit" directly beside "Der Stadtherr verlangt Zoll für Weg und Brücke": who pays (foreign traders) is not said. small.
+- D6 b25 sc8 vs sc9: Germany's industry 2014 (24,6 % instead of 20 %) "blieb etwas grösser als erwartet" (sc8 figure) but "viel grösser als erwartet" (sc9). Small contradiction.
+- D6 b25 sc9 practice: "Wo lag er am weitesten daneben, gemessen am vorhergesagten Wert?" good thinking question. Positive b25: a village through three centuries makes the hypothesis easy; sectors overlap with b23 (Dienstleistung), ok as repetition.

@@ -1,5 +1,5 @@
 # State
-D5 (01.01.27) half played, about 12:13, about 1 h 15 left today. B1-B15 complete (15 of 90, no exam failed). Next: home/Mega Story page, press "Continue"/"Next" (new block B16 "Träge und schwere Masse", scene 1 of 6), go on; when the day is complete: sleep.
+D7 (03.01.27), 10:45, 1 h 38 min played (leg 3 of 7). B1-B19 complete (19 of 90); B20 "Die vier Kenngrössen einer Welle" story + exam passed, only its trainer is open. No exam failed. Next: Mega Story page, tap 2 ("Questions that come back"), then go on as Lumen proposes (trainer B20 comes by itself).
 ## How to play (tool)
 - $D = this learner folder. $D/q = my display filter around $D/p (only hides fixed controls such as Close/Intro/Restart/Back/Skip/keypad; answers nothing). Use $D/p look when something is missing.
 - Numbers: blocks without calculator button: options from 3, with calculator button: options from 4. Choice: tap X / tap Check(last option+1) / tap same number again = next. Missing word: type 4 W / tap 5 / tap 5 (3/4/4 without calc). Number: type 4 N / tap 15 / tap 5. Pop open calculator accidentally: "Close calculator".
@@ -20,3 +20,9 @@ Knowledge notes may hold ONLY what the app showed on screen, own words, short bu
 - D5, shortest way: ./q pick N and ./q answer FIELD VALUE show the next question by themselves. Step done page: tap 2 = next step. Recall round choice question: q pick N / tap (last+2 = Sure) / tap (last+1). Block exam: use ./p (not q) for "questions" and "exam ..."; then tap Next (last number), tap Hand in. Extra questions can appear after Check in slider exercises: look before tapping on.
 - Guess slider: `type 3 N` sets it directly, N 0 to 160, N = 160*log(value/min)/log(max/min); the screen shows the value; then tap 4, type 3 result / tap 17 / tap 3. Close calculator first (tap "Close calculator").
 - Find the mistake: tap line / look (the numbers vary) / type 6 value / tap "Check line" / tap 6. Hit the curve: shot, then type 3 slope / type 6 start / tap 9.
+
+- D6: guess slider with 0 to max: linear, `type 3 N` N = half the value or as shown. Rearranging exercise: type 3 "d*V=m" / tap 13. Exam: if "exam ..." stops at a rounding question, tap "Leave it like this" (16), go on by hand; at the end "Hand in anyway". Explain round: type 2 text / tap 4, then tap 5 / tap 3. Trainer: q answer 4 N, tap 5 = next; at the end tap 7, tap 3.
+
+- D6: explain round: at the end "Continue Mega Story" is tap 2 there (3 = Play again). "Draw the derivative" (Q-t graph): shot shows the graph; tap 3/4/5 picks the phase, type 7 N sets the slope, tap 10 checks, tap 3 next. Exam: after "exam ..." ./p tap 16 (or last number) opens the overview, tap 3 hands in.
+
+- D7: block exam all in one: `./p questions`, `./p exam ...` (first = 1st question; text answers =N), then `./p tap 16` (last question number type; true/false last: 7) opens the overview, `./q tap 3` hands in. Recall round: text answer `./q type 2 W / tap 3 / tap 3 / look`, number `type 2 N / tap 13 / tap 3 / look`, choice `pick N / tap (last+2) / tap (last+1) / look`; at the end tap 3 (Done), tap 2 (Go on) = already in the next scene, do not tap 2 again (opens the calculator). Rearranging by buttons: tap 5 (times) or 6 (divide), then the letter, then Apply.

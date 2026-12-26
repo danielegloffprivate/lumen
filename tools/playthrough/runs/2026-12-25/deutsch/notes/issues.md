@@ -4,7 +4,7 @@
 - D1, general: every practice question comes back word for word 2-3 times in the same story (scene practice, "Do you still know?" 2 scenes later, "Last questions"). Learner recognises the sentence instead of thinking. Medium.
 - D1, general: app frame, story text (Mira, Pim, Library) and feedback "Right!" are English, lessons German. Mix is odd in subject German (probably app language setting). Small.
 - D1, 01-1: Home/Mega card says "scene 1 of 12 - about 3 min", the story really took 39 min. Medium (planning).
-- D1, 01-1 exam: gap questions have distractors from another category (Theodor ___: "Ethos / Siebs / Ach-Laut / plurizentrisch"), solvable without knowledge. Q8 (Siebs) gives away Q12 (Siebs 1898); Q2 and Q7 ask the same (CH melody). Medium.
+- D1, 01-1 exam: gap questions have distractors from another category (Theodor ___: "Ethos / Siebs / Ach-Laut / plurizentrisch"), solvable without knowledge. Q8 (Siebs) gives away Q12 (Siebs 1898); Q2 and Q7 ask the same (CH melody). Medium. Also D6: 09-1 exam Q6 ("5 bis ___ Prozent": Schluss / Aufsatz / Dialektische Erörterung / 10) and Q10; 10-1 exam Q5, Q11 ("Ich ___").
 - D1, "You decide" exercise: the wrong choices are silly ("Eine blöde Frage", "Laut werden und auf den Tisch schlagen"), so always obvious. Medium.
 - D1, 02-1: comma rule covers only um/ohne/statt...; what about "Ich hoffe(,) dich zu sehen" (plain zu-Infinitiv)? Not said. Small. [Outside knowledge of the tester, not the learner: official rules of 2024 make the comma compulsory for all extended infinitive groups; block mentions only 1996/2004/2006.]
 - D1, 02-1: only 3 comma cases; Nebensatz, Aufzaehlung, Apposition not taught here (essay needs them). Medium.
@@ -43,7 +43,7 @@
 - D4, 20-2: the story talks all the time about an autumn poem ("Das Gedicht zeigt Vergänglichkeit"), but the poem is never shown; an immanent interpretation is never done on a real text. Big for the Matura if nothing follows (watch).
 - D4, 20-2 sc.6-8: right answers are always the longest/most sensible; 37/37. Small.
 - D4, 20-1 exam Q8: distractor "Freytag-Schema" never named before on any screen. Small.
-- D4, 24-1 sc.7 practice 2: feedback "Das dritte Beispiel ist Epik", on my screen the Epik sentence ("Ein Erzähler berichtet vom Tod ...") was the first option. Third case of feedback counting shuffled options (see 14-1 sc.6, 20-2 sc.6). Medium.
+- D4, 24-1 sc.7 practice 2: feedback "Das dritte Beispiel ist Epik", on my screen the Epik sentence ("Ein Erzähler berichtet vom Tod ...") was the first option. Third case of feedback counting shuffled options (see 14-1 sc.6, 20-2 sc.6). Medium. [Again D7, 28-1 last question 2: "Nur die erste Notiz nennt Mittel, Zitat und Wirkung", on my screen it was the second option.]
 - D4, 20-1 exam uses "Freytag-Schema" as distractor, taught only in 24-2, two blocks later (see the line on 20-1 above). Small.
 - D4, 24-2 sc.3: question "Wie heisst der Auslöser ...?" is asked before "erregendes Moment" was ever named; solvable only by excluding "retardierend"; "deus ex machina" also unknown there. Small-medium.
 - D4, 24-2 sc.2+4: number questions "In welchem Akt" again with the maths keypad (see D1, 03-1). Small.
@@ -55,7 +55,17 @@
 - D5, 06-1 sc.13 practice 2: feedback "Die zweite Antwort begeht denselben Fehler umgekehrt", on my screen that answer («von Kindern stammen die besten Rezepte») was the third. Fourth case of the shuffle bug (14-1, 20-2, 24-1). Medium.
 - D5, my own slip (not Lumen): 20-2 explain exercise 2 of 2, I typed the explanation of "Werkimmanent" before reading the question ("Benutzung (Eco)") and therefore pressed "Not yet". Its result/early return says nothing about Lumen.
 - D5, 06-1 exam: distractors "Bejahung des Nachsatzes" and "Syllogismus" are never explained in the block (seen only as wrong options). Small.
-- D5, 07-1: again no own writing. The block on the Erörterung (the core of the Matura essay) lets the learner write no argument and no introduction, only choice/gap/"decide". See D2 08-1. Big, watch 09-1 and later.
+- D5, 07-1: again no own writing. The block on the Erörterung (the core of the Matura essay) lets the learner write no argument and no introduction, only choice/gap/"decide". See D2 08-1. Big, watch 09-1 and later. D6: same in 09-1 and 10-1: nothing written by the learner except two-sentence explanations of terms; no whole argument of my own, nobody checks one. 10-1 lets me only order tiles.
 - D5, 07-1 sc.4: four steps (inventio, dispositio, elocutio, Niederschrift) without a word on the five stages of 01-1 (inventio ... memoria, actio). Learner may mix them up. Small.
 - D5, 07-1 sc.7 vs 08-1: 08-1 says "erst Pro, dann Contra", 07-1 says Gegenposition first (depends on own view). The app does not point out the difference. Small-medium.
 - D5, plan: day ends again in the middle of a story (09-1 scene 4 of 11), see D4. Small.
+- D6, 10-1 build 2/3: feedback "Also right: Schulen brauchen Wasserspender, weil die Konzentration genügend Trinken fördert" - turned round, the meaning is wrong (concentration promotes drinking); should not be offered as right. Small-medium.
+- D6, 07-1 / 08-1 / 09-1 / 10-1 overlap a lot: Behauptung-Begründung-Beispiel, 5-10/80-90/10 %, no new argument at the end, own side second, linear/dialectic come again in each as new scenes. Good for repetition, but 09-1 and 10-1 brought few new points (Essay, three tests of a reason, Folgerung/Rückbezug). Small-medium.
+- D6, 09-1 clue game: "Solved with all the clues. Next time, try with fewer: that is more impressive", although the task says "More clues cost nothing". Contradictory. Small.
+- D6, 04-1 "swap" exercise and 10-1/09-1 choices: wrong options are caricatures (abgekratzt, Hochachtungsvollst), right one is obvious. Small.
+- D6, 25-1: sc.4 says rejection "um 1900"; Remember says the word is used "seit dem späten 19. Jahrhundert"; no conflict but the learner sees two dates for one term. Story questions = exam questions almost word for word again (12/12). Small.
+- D6, 22-1 sc.8-10: about 25 titles with years in three scenes, only a handful asked again (14 years, Tell, Brod, order of Dürrenmatt); "Autorintention" stands only in Remember, never explained. Small-medium.
+- D7, 22-1 exam: Q6 (gap "Eine Werkcharakteristik ist mehr als eine ___") and Q12 (true/false "Eine Werkcharakteristik ist mehr als eine Inhaltsangabe") are the same sentence; Q12 gives away Q6. The many titles and years of sc.8-10 are not asked at all in the exam. Small.
+- D7, 09:05-09:40: four rounds of 5 review questions within 40 min (see D3-D6). Small-medium.
+- D7, 28-2: wrong options are mostly easy (exam 15/15, all right in story and sorting); most of it are single invented sentences, only four short literary quotes, no whole poem or paragraph in which I must find the devices myself. Medium for a Matura text analysis.
+- D7, 28-1 sc.3: "«Das Drama ‹Maria Stuart› erschien 1801.»" while 22-1 taught «Maria Stuart» (1800): two years for one work without a word why. Small.
