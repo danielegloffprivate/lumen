@@ -1183,3 +1183,304 @@
 - 20 m/s straight up: back after 2·20/9,81 = 4,08 s. Scheitel at 18 m: Wurfweite 36 m. v₀ times 1,5: Weite times 2,25 (12 -> 27 m).
 - Circle: v at right angles to the Radius. Same Umlaufzeit: a = ω²r ~ r, half radius = half a; the mass changes only the force. ω = v/r = 7/0,35 = 20 s⁻¹.
 - x² + 1 at x₀ = 3: point (3|10), m = 6. x³ − 12x: slope 0 at x = ±2. B = 300e^(0,2t): B' = 0,2·B (only the number in the exponent counts).
+### 42-1 trainer, 28-2 Tangente exercise, 08-2 "Same on both sides", 12-1 explain (day 27, all right)
+- Sterbewahrscheinlichkeit over n years: (l_x − l_(x+n))/l_x: (95000 − 93400)/95000 = 0,01684. Erlebensfall Einmaleinlage C·v^n·l_(x+n)/l_x: 30000, 2 years, 3 %, 84800/87000: 27562,80. 45000, 1 year, 5 %, 97950/99000: 42402,60.
+- Tangente: m = f'(x₀), b = f(x₀) − m·x₀. −x³−x²+2x+3 at 0: y = 2x+3. x²−3x at 2: y = x−4. x²+3x−3 at 1: y = 5x−4.
+- Solve for a letter: undo from outside to inside, times <-> divided, square <-> root. F = 4π²mr/T²: times T², divided by F, root: T = 2π√(mr/F). a = v²/r: r = v²/a, v = √(ar).
+- Bezugspunkt: point from which r is measured; the value of L depends on it. Rechte-Hand-Regel: fingers of the right hand curled in the Drehrichtung, thumb points in the direction of L or ω.
+### Reviews day 27, 12:19-13:02 (four times 5/5)
+- Part of the weight at right angles to the ramp: Normalkraft F_G cos α; parallel: Hangabtriebskraft F_G sin α. 25 N to the right + 30 N at 45°: F_x = 25 + 21,2 = 46,2 N.
+- 54 -> 90 km/h in 5 s: a = 2 m/s² (first divide by 3,6). From 3 m/s, 44 m in 4 s: 44 = 12 + 8a, a = 4. Fall from rest, axis up: v_y = −gt = −19,62 after 2 s. A feather falls slower because of the air (Luftwiderstand), not the mass.
+- Wurf on flat ground: angles that add to 90° give the same Weite (35° and 55°), the steeper one is longer in the air. 18 m/s, 25 m: sin 2β = gR/v₀² = 0,757, β = 24,6° (halve!). Least speed for 40 m: √(gR) = 19,8 m/s (45°).
+- Circle: 1500 kg, 20 m/s, r 60: F = mv²/r = 10 000 N. φ = 2πt/T: T 8 s, 5 s: 3,93. y = r·sin φ: r 3, T 12, 2 s: 2,60 m (calculator on Bogenmass). T = 2π/ω: ω 4: 1,57 s.
+- x = 3 sin(4t): ẋ = 12 cos(4t). x = 0,3 cos(5t): biggest speed 1,5 m/s. ẍ = −49x: ω = 7, the Amplitude does not matter. Order of a DGL = highest Ableitung, powers don't count. m·r̈ = F with only the Startort: one constant open (Startgeschwindigkeit missing).
+### Reviews day 27, 13:11-14:03 (four times 5/5)
+- Fall from rest, 60 m: t = √(2s/g) = 3,50 s, v = g·t = 34,3 m/s. Drum 50 cm Durchmesser, 1200 U/min: r = 0,25 m, f = 20 Hz, a = (2πf)²·r = 3948 m/s² = 402 g.
+- Wall on half way: compare the Scheitelhöhe v₀²sin²β/(2g) (flat 3,3 m, steep 17,1 m) with the wall: 5 m only the steep Wurf, 3 m both. Wall elsewhere: put its distance as x into the Bahngleichung.
+- (2x⁴ − 3x² + x)'' = 24x² − 6. y'' = 10, y(0) = −3, y'(0) = 2: y = 5x² + 2x − 3.
+- y' = 3·∛(y²), y(0) = 0 has two solutions: y = 0 and y = x³ (Picard-Lindelöf conditions not met; else exactly one). C₁e^t + C₂e^(3t) with y(0) = 6, y'(0) = 10: C₂ = 2, C₁ = 4. C₁cos 2t + C₂ sin 2t: y(0) = C₁, y'(0) = 2C₂. y = Ce^x, y(1) = 6: C = 6/e = 2,21 (C is the Startwert only at x = 0). One place where both sides agree is not a solution (must hold for all x).
+- Elastic: momentum equation and energy equation sorted by bodies, divided: v₁ + u₁ = u₂ + v₂ (quick check). 5 + 1 = u₂ + 2: u₂ = 4. 3 kg with 4 m/s on 1 kg at rest: u₁ = 2, u₂ = 6; u₁ = u₂ = 3 keeps the momentum but not the energy.
+- Unelastic: light on very heavy at rest: almost all kinetic energy is converted. v^N = −2: pair slides left. 1 kg +4 m/s, 3 kg −4 m/s: ΔE = ½·(m₁m₂/(m₁+m₂))·(v₁−v₂)² = ½·¾·8² = 24 J.
+- Plane: p_x before = p_x after (2,0 − 1,2 = 0,8). Puck on puck at rest: y-Impulse add to 0, so one oblique and the other exactly in x is impossible. Wreck: tan θ = p_y/p_x = 16000/10000, θ = 58,0° (momenta, not speeds).
+### 08-3 arrows, 08-4 curve, 45-1 trainer, 43-1 mistake, 28-1 graph exercise (day 27, all 3 of 3)
+- Δv = v₂ − v₁ from the point: (−2;−3) − (3;−2) = (−5;−1); in 2 s: a = (−2,5; −0,5), direction of the change, not of travel. Ramp: F_H + part at right angles = F_G, F_H = F_G sin α. Resultierende = diagonal of the Kräfteparallelogramm: (4;−1) + (0;4) = (4;3), times 10 N: 50 N.
+- s = s₀ + vt through (2 s; 8 m), (4 s; 6 m): v = −1 m/s, s₀ = 10 m. From rest 36 m in 6 s: a = 2 m/s². v₀ = 15, 27 m in 2 s: mean 13,5, after 2 s 12 m/s, a = −1,5 m/s².
+- Bisektion step: c = middle, f(c); if f(c) has the sign of f(left), c becomes the new left border, else left stays. x² − 18 [4;5]: 4,5; 2,25; 4. x³ − 116 [4;5]: −24,875; 4,5. x² − 29 [5;6]: 5,5; 1,25; 5.
+- Rendite: always divide by the old value K₀: 80 -> 64: −0,2 (not −0,25).
+- Stammfunktion with start value: 2x − 1, F(0) = 2: x² − x + 2. −2x − 2, F(0) = −2: −x² − 2x − 2. Richtungsfeld y' = y: slope = the y of the point; all Strichlein in a row are parallel.
+### Reviews day 27, 14:12-14:48 (three times 5/5), 06-2 explain (2 of 2), 10-3 graph exercise (3 of 3)
+- Cooling: D = T − U obeys D' = −aD; the difference decays, T goes to U, not to 0. Soup 75° in 20°: T = 20 + 55e^(−0,2t).
+- Test by putting in: e^(kt) in y'' + 2y' − 8y = 0: k² + 2k − 8 = 0, k = 2, −4. y = t·e^t: y' = (1+t)e^t, y'' = (2+t)e^t; solves y'' − 2y' + y = 0, but y'' − y' leaves e^t. y = x³ in xy' − 2y leaves x³: no solution.
+- Elastic: 5 on rest, back with −1: u₂ = 4 (masses not needed). Towards each other with 4 and 2: they part with 6 m/s. 2 balls 0,1 kg with 3 m/s: 0,9 J. Equal masses, one at rest, oblique elastic: v₁² = u₁² + u₂² (13 and 5: 12, not 13 − 5).
+- Unelastic: ΔE = ½·(m₁m₂/(m₁+m₂))·(v₁−v₂)²: 3 kg 4 m/s on 1 kg: 6 J; 1000 kg 15 m/s on 4000 kg: 90 kJ; two 1000 kg with 10 m/s frontal, stop: 100 kJ.
+- Plane: v² = v_x² + v_y² (2;3), 2 kg: 13 J (not (2+3)²). Two 2 kg, 3 east and 4 north, stick: p = 10, v^N 2,5, 25 J before, 12,5 after, 12,5 converted.
+- Spaltbreite b = width of the opening, decides with λ the Beugungsbild. Gangunterschied = Wegdifferenz of two waves to the Beobachtungsort; Randstrahlen b·sin φ.
+- Feder: area under F over s is the work, triangle W = ½Ds² (D 1: 0,5; 2; 4,5; 8 J), double stretch = four times the work. ∫₀ᵇ(2x − 4)dx = b² − 4b: −3, −4, −3, 0. F(b) − F(a) = ∫ₐᵇ f dx; f above the axis: F rises; f crosses the axis: F has an Extrempunkt. Straight line without Stammfunktion: rectangle + triangle, ∫₀²(3x + 1)dx = 2 + 6 = 8.
+### 19-2 trainer (day 28, 3 of 3; block complete)
+- 5 µC, 900 m/s, 0,9 T, ⊥: 4,05 mN. 12·10⁶ m/s, 4 mT: r 1,706 cm. 100 V, 2 mT: v = √(2U·e/m) = 5,93·10⁶ m/s, r 1,686 cm.
+### Review day 28, 09:07 (5/5) and 11-1 "both sides" exercise (3 of 3)
+- s-t line from (0; 50 m) to (10 s; 20 m): v = −3 m/s (falling line: body goes back). Derivative of the way = the speedometer in that moment (80 km/h), 100 km in 2 h = 50 km/h is only the mean. Mean of Tagesrenditen 2, −1, 0, 3: 1 % (the 0 counts too).
+- Todesfall 2 years: C/l·(d₁/1,03 + d₂/1,03²), l 80 000, d 800 and 880, 50 000 Fr.: 485,44 + 518,43 = 1004 Fr. Drehimpuls of a record turning im Uhrzeigersinn seen from above: straight down (right hand, thumb).
+- J = ½mr²: times 2, divided by r²: m = 2J/r². J = I + md² (I = around the Schwerpunkt): minus I, divided by d²: m = (J − I)/d². Undo from outside to inside: plus with minus, times with divided.
+### Reviews day 28, 09:20-10:05 (four times 5/5)
+- y = 3 sin(4t): y'(0) = 12. y' = 4x is solved by 2x² − 7: added constant vanishes, a factor changes the slope. Elastic: equal masses swap (4 and −7: u₁ = −7); ball 1 stands still after hitting a resting ball: masses equal, because u₁ = (m₁ − m₂)v₁/(m₁ + m₂) = 0.
+- Unelastisch, inelastisch, plastisch mean the same. Equal masses, one at rest, sticking: half of E_kin converted (80 J: 40 J stay). Billiard oblique: 35° left, the other 90 − 35 = 55° right. x-direction alone: 3·5 = 3·3 + 2u₂ₓ, u₂ₓ = 3 m/s.
+- Feder from s₁ to s₂: D/2·(s₂² − s₁²), 500 N/m, 0,04 to 0,10 m: 2,1 J (not D/2·0,06²). v = 3t²: 8 m in 2 s. a = 6t from rest: area = change of v, 27 m/s after 3 s. ∫₂⁵ 6/x² dx = [−6/x] = 1,8.
+- Φ = B·A·cos φ, φ between B and the Flächenvektor (⊥ to the area): 0,2 T, 0,5 m², 60°: 0,05 Wb. Senkrecht: set Skalarprodukt = 0: (t,3,0)·(1,2,5) = t + 6, t = −6. In the plane: swap components, turn one sign: (3,5) to (−5,3).
+- Wippe m₂ = m₁r₁/r₂: 25·1,8/1,5 = 30 kg. Rod λ = c·x, 2,4 m: Schwerpunkt 1,6 m from the thin end, 0,8 m from the thick one. Board 5 m, 100 N, load 200 N 1 m from A: around A F_B·5 = 100·2,5 + 200·1, F_B = 90 N. Kräftepaar only turns.
+- Q₁ 10, Q₃ 16: limits 1 and 25, outliers 0 and 27. Six values with mean 9, the 4 removed: (54 − 4)/5 = 10.
+### 07-2 guess (3 of 3), 10-4 mistake (3 of 3), 05-3 explain (2 of 2), 45-2 Tangente (3 of 3), day 28
+- Sticking on a resting body: converted share of E_kin = m₂/(m₁ + m₂) (700 g on 900 g: 56,3 %; 600 g on 1400 g: 70 %); the heavier the resting target, the more. 800 kg with 90 km/h on 1600 kg: 30 km/h.
+- Kreuzprodukt: every component is a difference; second one runs the other way: v₂ = a₃b₁ − a₁b₃. Skalarprodukt: take each component with its sign: 3·5 + (−1)·5 + 2·2 = 14.
+- Spaltabstand d = distance of the two Spaltmitten. Komplementärfarbe = colour that is left when one Wellenlänge is extinguished from white light.
+- Tangente at x₀: m = f'(x₀), b = f(x₀) − m·x₀. x³ + x² − x + 3 at 0: −x + 3. −x³ − x + 3 at 1: P(1|1), m −4, y = −4x + 5.
+### Reviews day 28, 10:22-10:59 (four times 5/5)
+- ∫₀² e^(0,5x) dx = [2e^(0,5x)] = 2e − 2 = 3,44 (divide by 0,5 = times 2; e⁰ = 1). ∫₂⁶ 3/x dx = 3 ln 3 = 3,30 (key ln, not log). ∫₀ᵇ x dx = b²/2 = 8: b = 4.
+- Triangle area = half of |a×b| = ½·a·b·sin φ: 8 m, 5 m, 30°: 10 m². Kreuzprodukt null (real arrows) = parallel, so the Skalarprodukt is surely not null, but can be negative (arrows against each other). Work with sign: (−120,0)·(5,2) = −600 J, brakes. M = r·F·sin φ: 0,25·80·0,5 = 10 Nm.
+- Kräftepaar: M = F·r, r = distance between the Wirklinien: wheel 40 cm, 12 Nm: 30 N per hand. Board 4 m, 160 N, load 120 N 1 m from A: around B F_A·4 = 160·2 + 120·3, F_A = 170 N. Light beam 1,2 m, 90 N 0,4 m from A: F_B = 30 N. Walking from A to B: F_A sinks, F_B rises, sum stays.
+- Bezugspunkt on an unknown force: its Hebelarm is null, it drops out. Wippe 30 kg/2 m and 40 kg/1,5 m, both 0,5 m inwards: 45 against 40, left sinks. Pappfigur: hang up at least at 2 points, Schwerlinien cross in the Schwerpunkt. Inhomogeneous field: point of attack = Gravizentrum.
+- Box 10 to 20: limit 20 + 1,5·10 = 35, 33 is still the end of the Antenne. All values + 10: mean + 10, Standardabweichung same. Säule = Häufigkeit/Breite: 20 in 15 to 40: 0,8.
+- Greedy 9/20 = 1/3 + 1/9 + 1/180 (20/9 up to 3, Rest 7/60; 60/7 up to 9, Rest 1/180): 3 Stammbrüche.
+### 08-1 proof exercise, 07-3 trainer, 07-1 trainer, 01-1 both sides (day 28, 3 of 3 each)
+- Wurfweite from the ground: y = 0: v₀t·sin β − g/2·t² = 0; divide by t: t = 2v₀ sin β/g; put into x(t) = v₀t·cos β: W = v₀²·2 sin β cos β/g = v₀² sin 2β/g. Greatest at 45°. v₀ sin β/g is only the time to the highest point. sin β cos β is not sin²β.
+- Elastic, frictionless against a wall: only the senkrecht part turns: |Δp| = 2·m·v_senkrecht (0,4 kg, 3 m/s: 2,4 kg m/s; the parallel 2 m/s doesn't count). Billiard equal masses: v₁² = u₁² + u₂²: 13 and 12: u₂ = 5 m/s.
+- Kreuzung sticking: 1000 kg 16 m/s east, 1600 kg 24 m/s north: vₓ = 6,15, v_y = 14,77, v = 16,0 m/s, θ = arctan(v_y/vₓ) = 67,4°.
+- Frontal elastic 1 kg +1 m/s, 5 kg −5 m/s: u₁ = −9, u₂ = −3 m/s. Equal masses 3 kg, 12 m/s on resting: body 2 gets everything, 216 J.
+- ω = √(D/m): square, times m: D = ω²m; then divided by ω²: m = D/ω².
+## 19-3 Kraft auf einen stromdurchflossenen Leiter (all 7 scenes, day 28; story finished, exam open)
+- Leiterschaukel: a Stab with current in the Magnetfeld swings to the side: in it charges move, on each acts the Lorentzkraft; together = Leiterkraft. Used in Elektromotor (forces turn a Drahtspule) and Lautsprecher.
+- Derivation: in time t the charge q = I·t flows and goes the Stablänge: v = ℓ/t; q·v = I·ℓ (t cancels). F = qvB -> F = I·ℓ·B (Leiter ⊥ B). 4 A, 2 s: q = 8 C (0,3 m: v = 0,15, qv = 1,2 = Iℓ).
+- Vector: F = I(ℓ×B); F = I·ℓ·B·sin α, α = angle between Leiter and field. ⊥: maximum; parallel: 0. Only the part across the field counts: ℓ·sin α. Force ⊥ to Leiter and to B.
+- Change round: B = F/(Iℓ), I = F/(ℓB), ℓ = F/(IB). ℓ in m! 2 A, 0,1 m, 0,5 T: 0,1 N. 5 A, 0,2 m, 0,3 T: 0,3 N, at 30°: 0,15 N. 6 A, 25 cm, 0,4 T: 0,6 N. 8 A, 0,5 m, 0,25 T, 40°: 0,64 N. 0,08 N, 2 A, 10 cm: B = 0,4 T.
+- Kraftmesser, force downwards: it shows also the weight: F = mg + IℓB -> ℓ = (F − mg)/(IB) (first subtract mg). Floating: IℓB = mg -> I = mg/(ℓB): 20 g, 0,1 m, 0,5 T: 3,92 A.
+- Turned by 10° out of the ⊥ position: α = 80°, sin 80° = 0,985: only about 1,5 % less (not sin 10°).
+- Direction: RIGHT hand: Daumen = Strom, Zeigefinger = B, Mittelfinger = force. Dot = B out of the page, cross = into the page. Current right, B to me: force down. Current reversed (umpolen): force reversed. Current AND field reversed: force the same.
+- Two parallel long wires: each lies in the field of the other: F = μ₀/(2π) · ℓ·I₁·I₂/r, μ₀/(2π) = 2·10⁻⁷ N/A², r = distance in m. Both wires feel the SAME force, also with 2 A and 10 A. One current ·3: F·3; both ·3: F·9; r·3: F/3.
+- Examples: 3 A, 4 A, 1 m, r 0,1 m: 2,4·10⁻⁵ N = 0,024 mN. 10 A each, 2 m, 5 cm: 0,8 mN. 20 A, 15 A, 3 m, 4 cm: 4,5 mN.
+- Currents gleichsinnig: Anziehung; gegensinnig: Abstossung. Loose Drahtspirale with current: neighbouring Windungen gleichsinnig, it contracts.
+- Old definition of the Ampere (1948): two long parallel wires, 1 m apart, 1 A each: 2·10⁻⁷ N per metre. Since 2019: by the fixed value of the Elementarladung e (1,602·10⁻¹⁹ C). 1 A = 1 C per second = 6,24·10¹⁸ Elementarladungen per second.
+### 03-1 explain (2 of 2), 01-2 proof exercise (3 of 3) (day 28)
+- Δ before a quantity = Differenz, Änderung: Δf = heard minus sent frequency.
+- Fadenpendel: F = −mg sin α; small angle sin α ≈ α = s/l; F ≈ −(mg/l)·s; compare with F = −D·s: D = mg/l; into T = 2π√(m/D) = 2π√(l/g). Mass cancels. Not cos (at rest the force must be null), not D = mgl, not g/l (long pendulum is slow).
+### Reviews day 28, 11:06-12:50 (eight times 5/5)
+- |(2,3,6)| = 7. Load 2400 N at 5 cm, I press 200 N: arm 0,6 m. Rod 90 N and 30 N, pivot 0,4 m from the 90: length 1,6 m. Hammer: force acts in the Massenmittelpunkt, because the field is homogeneous (the body needn't be).
+- Histogramm: Breite = Häufigkeit/Höhe: 12/0,3 = 40; sum of areas = number of values.
+- Greedy: takes the greatest Stammbruch, looks only at the next step, so can be longer than needed (9/20 = 1/4 + 1/5). Zähler of the Rest gets smaller each step, so it stops. 6/7: Rest Zähler 12 − 7 = 5. Fibonacci 1202 Liber abaci, proof Sylvester 1880. 5 pizzas for 8: 1/2 + 1/8, halve 4.
+- Gauss: Stufenform finished when the last line has only z. Allowed: add a multiple of one equation to another; not squaring, not one side only. Columns: x(3;1) + y(2;5) = (7;11) is 3x+2y = 7, x+5y = 11.
+- Horner: n multiplications instead of 2n − 1 (degree 10 saves 9). x³ − 7x + 6: 1, 2, −3. Touch = double bracket. −2(x−1)²(x+4): touches at 1, comes from left above.
+- r² = share of the Streuung explained (−0,6: 36 %). One Ausreisser can push r almost to 1. r ≈ 0: no LINEAR connection only. Correlation is not Kausalität. x from m to cm: s_xy times 100. Deviations add to 0. Whether a small r is real: statistischer Test.
+- E_kin = 3/2·k_B·T: T·4: E·4, v·2. Same T: same mean energy, light ones faster, v ~ 1/√m. 8,28·10⁻²¹ J: 400 K. 20 to 40 °C: only +7 % (Kelvin). U of an ideal gas (fixed amount) depends only on T. p = N·k_B·T/V: 3·10²³, 290 K, 5 l: 240 kPa. V₂ = W/p + V₁: 400 J, 100 kPa, 3 l: 7 l (J/kPa = l). Out of the system = negative (Q and W).
+(The reviews day 28, 11:06-12:50, were nine rounds, not eight.)
+### 10-1 mistake exercise (3 of 3) and review day 28, 13:10 (5/5)
+- F1·r1 = F2·r2: F2 = F1·r1/r2 (not r2/r1). 90 N, 0,9 m, 0,5 m: 162 N. Longer arm needs less force.
+- 2x−3y=4, −6x+9y=c: unendlich viele Lösungen only for c = −12 (first times −3). Division by (x+3): Horner with −3. r for x 1..4, y 2,1,4,3: 0,6. U = f/2·nRT, Helium f = 3: half n, double T: U the same. Pump and cooled: W>0, Q<0.
+### 04-2 explain (2 of 2) and review day 28, 13:25 (5/5)
+- EM-Welle: schwingende E- und B-Felder, kein Medium. Querwelle: Schwingung senkrecht zur Ausbreitung.
+- 520 J in as work, 310 J heat out: ΔU = 210 J. Fully possible: Bewegungsenergie -> Wärme (braking), not Wärme -> Arbeit. Gütegrad compares pumps: 4/8 = 0,5; 2,75/5 = 0,55 is nearer to its ideal. Meal 30 min at 0,8c: 50 min. Längenkontraktion is gegenseitig: both see 80 cm.
+### 19-3 guess (3 of 3), review day 28, 13:38 (5/5), 19-3 block exam (day 28, 18/18; trainer open)
+- Force per metre: 20 A, 80 A, 5 cm: 6,4 mN; 20 A, 50 A, 1 cm: 20 mN. 30 cm, 0,5 T, 24 A: 3,6 N. In the house you notice nothing; at Kurzschluss with thousands of Ampere Schienen bend. A single Leiterschleife is weak, a Motor has hundreds of Windungen.
+- F = IℓB sin α = "makroskopische Lorentzkraft" (qv = Iℓ sums up many charges). r·2: F/2. Both I·2: F·4.
+- Frictionless wheel would turn on, but if it gives Strom it loses energy and slows down. Atmosphäre = Entropiesenke. Temperaturhub = heating minus source. Eigenzeit: the clock that is there at the process. Ball 10 cm, 1/γ = 0,2: 2 cm in flight direction, across still 10 cm.
+### 19-3 trainer (day 29, 3 of 3; block complete)
+- 30 cm, 4 A, 0,9 T: 1,08 N. 25 cm, 7 A, 0,3 T, 70°: 0,493 N. Parallel wires 6 A, 17 A, 1 m, 17 cm: 1,2·10⁻⁴ N = 0,12 mN.
+### Review day 29, 09:07 (5/5)
+- Newton: number of right digits doubles per step: 3 -> 6 -> 12. Schiefer Wurf: a = g straight down all the time. 2 kg 6 m/s right, 4 kg 4,5 m/s left, stick: (12−18)/6 = −1 m/s (left).
+### Review day 29, 09:20 (5/5)
+- 150 J work in, 230 J heat out: ΔU = −80 J. 4 particles all left: (1/2)⁴ = 1/16. Colder outside: Hub grows, more Strom per kWh heat (cold air still has usable heat). 12 Lj at 0,8c, γ = 5/3: 15 y earth, 9 y on board. 1/γ = 0,1: v = √0,99 = 0,995c.
+## 20-1 Magnetischer Fluss und Induktion (15 scenes, day 29)
+- Magnetischer Fluss Φ (Phi) = how much Magnetfeld goes through a Fläche. A number with unit = Skalar (the Flussdichte B is the vector). Loop ⊥ to the field: Φ = B·A. 0,5 T, 0,04 m²: 0,02 Wb.
+- Unit Weber: 1 Wb = 1 T·m² = 1 V·s. A in m²: 1 cm² = 10⁻⁴ m² (divide by 10 000, not 100). 20×10 cm, 0,5 T: 0,01 Wb. 80 cm², 0,25 T: 2 mWb. Back: B = Φ/A: side 10 cm, 0,006 Wb: 0,6 T.
+- Tilted: Φ = B·A·cos θ, θ = angle between B and the Flächennormale (arrow ⊥ on the area), NOT the plane. θ = 0°: maximum (area ⊥ to field lines). 60°: half. Plane parallel to the field lines (θ = 90°): Φ = 0. 0,5 T, 0,3 m², 60°: 0,075 Wb.
+- Angle given between PLANE and field lines: θ = 90° − angle. Plane 30° to B, 0,2 m², 0,4 T: θ = 60°, Φ = 0,04 Wb.
+- Field not equal everywhere: cut the area in narrow strips (B nearly constant in each), add up: Flächenintegral Φ = ∫_A B⃗·dA⃗.
+- Strips: dA = b·dx, Φ = ∫ B(x)·b dx. B = 3x, b = 0,2 m, 0..0,4 m: 3·0,2·½·0,4² = 0,048 Wb. Check: B grows linearly from 0: mean = half of the biggest B times area: ½·1,2·0,08. Φ goes with x²: half the length = a quarter of the flux.
+### Review day 29, 09:35 (5/5)
+- η = (1600−1040)/1600 = 0,35. 1/256 = (1/2)⁸: 8 particles. Fridge: heat into the kitchen is only by-product, use = heat out of the inside, cost = Strom. Lichtjahr = Strecke. Cube 1 m, 1/γ = 0,5: 0,5 m³ (one edge only).
+- B = 2x, b = 0,5 m, 0..0,6 m: 0,18 Wb. Linear from 0 to 0,8 T on 0,4×0,1 m: mean 0,4 T · 0,04 m² = 0,016 Wb.
+- Induktionsgesetz (Michael Faraday 1831): only when the flux CHANGES a Spannung is induced: U_ind = −N·dΦ/dt; even change: |U| = N·ΔΦ/Δt. N = Windungen, each gives the same. Strong constant field, coil at rest: nothing. N 50, 0,004 Wb in 0,2 s: 1 V. N 100, 0,002 Wb in 0,1 s: 2 V.
+- No induced voltage: coil moved straight inside a homogeneous field (flux stays the same). Voltage: magnet pulled out, coil tilted, Elektromagnet next to it switched off.
+- Two ways: field changes: ΔΦ = A·ΔB (0,02 m², 0,3 T: 0,006 Wb). Turn from ⊥ to parallel: ΔΦ = BA, mean |U| = N·BA/Δt: N 10, 0,02 m², 0,5 T, 0,1 s: 1 V.
+### Reviews day 29, 09:51 and 09:57 (5/5 each)
+- η 0,4, 80 kW: 200 kJ in, 120 kJ Abwärme per s. Carnot 750/300 K: 0,6. Expansionsventil lowers pressure. Fridge 900 J out, 1200 J to the kitchen: W 300, ε_K = 3. 2 µs, γ 10: 20 µs, 6 km. 30 µs at 0,8c: clock shows 18 µs. Field arrows (3;1)+(0;3) = (3;4): 5 boxes = 5000 N/C.
+- N 250, 0,01 m², ΔB 0,4 T in 0,5 s: 2 V.
+- Measure a magnet: coil ⊥ in the field, pull it out completely in time t: U = N·B·A/t -> B = U·t/(N·A), t = N·B·A/U. N 200, 0,005 m², 0,1 s, 3 V: 0,3 T.
+- N 400, 0,002 m², 0,2 s, 1,6 V: B = 0,4 T. Pull out twice as fast: mean voltage doubles.
+- Rod (length L) pushed with v over two rails, ⊥ to B: area grows by L·v per second, U = B·L·v. 0,2 T, 0,3 m, 5 m/s: 0,3 V. Rod stands still in the field: no voltage.
+### Reviews day 29, 10:13 and 10:19 (5/5 each)
+- Hot pan cools: its Entropie falls, that of the air rises at least as much. Order Verdampfer, Verdichter, Verflüssiger, Expansionsventil. Car: v tiny against c, γ ≈ 1. 80 m at 0,5c: 69,3 m. η_C 600/300: T_kalt −100 K helps more (0,67) than T_heiss +100 K (0,57). Ideal fridge ε = T_k/(T_h−T_k): −18/22 °C: 255/40 = 6,4. γ = 3: 0,94c. Earth and Myon agree on v. Fields falling slowest to fastest: Platte (constant), Draht 1/r (4 m: 1/4), Punktladung 1/r² (1/16).
+- v = U/(BL): 0,6 V, 0,8 T, 0,25 m: 3 m/s. As function: x = v·t, A = L·v·t, Φ(t) = B·L·v·t, Φ'(t) = B·L·v (the fixed number before t). Φ(t) = 0,6t: constant 0,6 V.
+- Train axle in the Erdfeld: km/h : 3,6 = m/s, 1 µT = 10⁻⁶ T. 1,5 m, 144 km/h = 40 m/s, 50 µT: 3 mV; 72 km/h: 1,5 mV (U ~ v).
+### Review day 29, 10:33 (5/5)
+- Q at 0, 16Q at 10 m: field null at 2 m (near the smaller). Null point in the attic, 4 kg 5 m below: E_pot = −196,2 J. Elektron at rest runs against the field direction. Spule 1000, 0,5 m, 3 mT: 1,19 A. Euler step (1;4) -> (1,2;3,4): slope −3.
+- 0,4 m, 18 km/h, 0,5 T: 1 V.
+- Closed box with a magnet inside: flux through the whole closed surface is always null: ∮B⃗·dA⃗ = 0, because Magnetfeldlinien are closed (no beginning, no end; each one that goes out comes in again), however strong the magnet.
+- Whole flux is null: 0,03 Wb out through the lid = 0,03 Wb in through the rest.
+- Generator: coil turns with ω: Φ(t) = B·A·cos(ωt), U(t) = N·B·A·ω·sin(ωt). Scheitelwert (peak) = N·B·A·ω. Sign changes every half turn: Wechselspannung. N 20, 0,5 T, 0,01 m², 100 s⁻¹: 10 V. N 50, 0,1 T, 0,02 m², 300 s⁻¹: 30 V.
+### Review day 29, 10:49 (5/5)
+- 240 V, 4 mm: 60 000 V/m. F-s: triangle 2 J + rectangle 4 J = 6 J. Repulsion 0,9 N, r·3: 0,1 N. relative Permeabilität μ_r: B bigger, H the same. Exact y = x+1+eˣ at 1: 4,718, Euler 4,25: error 0,47.
+- Why sine: Φ'(t) = −B·A·ω·sin(ωt) (Kettenregel, ω = derivative of ωt), U = −N·Φ' : minus times minus = plus. U is biggest when Φ goes through null (changes fastest); U = 0 when Φ is maximal.
+- ω = 2πf (f = turns per second). Û = N·B·A·ω ~ ω: 3 times faster, 3 times the voltage; N·2 and ω/2: same. N 100, 50 cm² = 0,005 m², 0,3 T, 10 turns/s: ω = 62,8, Û = 9,4 V.
+### Review day 29, 11:03 (5/5)
+- Plates twice as big, U and d same: Q·2, E same (E = U/d; Q = ε₀EA; E = σ/ε₀ between, 0 outside). −GMm/r of a satellite going away grows towards 0. 2×2 µC, 0,3 m: 0,40 N. Ringspule 400, r 8 cm, 0,6 A: H = NI/(2πr) = 477 A/m. Euler: half the step, about half the error (Konvergenzordnung 1).
+- Û, N 200, 0,2 T, 0,01 m², 50 Hz: ω = 314 s⁻¹, 126 V.
+- Remember (20-1): Φ = B·A·cos θ (homogeneous field, θ between B and Flächennormale); in general Φ = ∫_A B⃗·dA⃗; closed surface: 0; 1 Wb = 1 T·m² = 1 V·s; only changing flux induces: U_ind = −N·dΦ/dt; turning coil = Wechselspannung (Generator). (Story finished day 29; exercise, block exam and trainer still open.)
+### 20-1 "Same on both sides" exercise (3 of 3), review day 29, 11:32 (5/5), 20-1 block exam 16/16 (day 29)
+- U = nBA/t solved for B: · t, then : (nA): B = Ut/(nA). I = Blv/R solved for R: · R, then : I: R = Blv/I. Take off from outside to inside what stands with the unknown: plus with minus, times with divided.
+- Capacitor 200 V, cut off from the source, plates 2 -> 5 mm: Q and E = 100 000 V/m stay, U = Ed = 500 V. Feder 5 cm: 2 J, 20 cm: 4² = 16 times, 32 J. Charge once round a closed path in the field: work null. Coil bent to a ring: length L becomes the Umfang 2πr. Isoklinen of y' = x²+y²: circles around the origin, radius √c.
+- Exam: N 500, 4 cm², 0,8 T to 0 in 0,02 s: 8 V. Loop 0,05 m², 0,2 T, turned to parallel in 0,1 s: 0,1 V. B = B₀·x/a on a square of side a: Φ = B₀a²/2.
+### Reviews day 29, 11:52, 11:59, 12:05 (5/5 each), 20-1 trainer (3 of 3; block complete)
+- Gesamtfluss of a charge: form and size of the closed surface don't matter, only the enclosed charge. 500 kg up to r = 2,5R: W = mgR(1 − 1/2,5) = 18,7 GJ. Spring: s = √(2W/D): 4 J, 200 N/m: 0,2 m; 10 to 20 cm needs 3 times the work of 0 to 10 cm.
+- Two charges 3 µC, 0,15 m: E_pot = 0,54 J (r, not r²). Charge 2e through 300 V: 600 eV. Elektron 3,204·10⁻¹⁷ J = 200 eV: 200 V.
+- H = NI/(2πr) only if the ring is narrow against r. Draht: r = I/(2πH): 62,8 A, 100 A/m: 10 cm. N·I = Durchflutung.
+- y' = y − 2x: solution y = 2x + 2 (put in: 2 = 2). y = 2x + n in y' = y − 2x + 6: n = −4. y' < 0: all Lösungskurven fall.
+- T = ⁴√(P/(σA)): 3544 W, 1 m²: 500 K. Grey body: P = ε · P(black): 0,6 · 459 = 275 W.
+- Trainer: 0,3 m², 0,5 T: 0,15 Wb. N 500, 0,01 m², 0,5 T in 0,2 s: 12,5 V. N 90, 0,03 m², 60 Hz, 0,1 T: Û = N·B·A·2πf = 101,8 V.
+### Reviews day 29, 12:17-13:39 (seven times 5/5)
+- F-s-Diagramm: Arbeit = Fläche under the graph. Work of the electric field on a detour: the same as on the straight way (5 mJ stays 5 mJ). Long coil, N and L doubled, same I: H stays (H = NI/L).
+- y = x + n in y' = y − x + 3: 1 = n + 3, n = −2.
+- Wien + Stefan-Boltzmann: 483 nm -> 6000 K -> σT⁴ = 73,5 MW/m². Star A 16 times the radiation per m² = twice as hot = λmax half (900 -> 450 nm). λmax 4 times shorter = 4 times hotter (4000 -> 16 000 K). Oven 483 K: 6 µm (Infrarot; also a human, 310 K: 9,4 µm). Grey 0,5 and twice as hot as a black one: 0,5·16 = 8 times.
+- Euler: slope is treated as konstant during a step. y' = p − q·y gives y_(k+1) = (1 − hq)·y_k + h·p: y' = 6 − 2y, 1, h 0,1: 0,8y + 0,6: 1,4; 1,72. y' = 5 − 3y, h 0,2: a = 0,4, b = 1. y' = y², y0 1, h 0,1: 1,1; 1,221. f' = 0,4(1 − f/200)f, 50, h 1: 65. Ordnung 1: h a quarter -> error a quarter (0,12 -> 0,03).
+- Regressionsgerade: every line through (x̄, ȳ) has Residuensumme 0, also worse ones; the Summe der Quadrate decides. b = Σ(..)(..)/Σ(x−x̄)² = −30/10 = −3, a = ȳ − b·x̄ = 35, at x = 7: 14. S(a) = 4a² − 20a + 30 minimal: S' = 0, a = 2,5. partielle Ableitung = derive after one variable, hold the other; both null = Normalgleichungen. Residuum 3 times as big counts 9 times. Don't use the model far outside the data (40-year-old 317 cm).
+- Sparplan: E_nach = E_vor/q (8320/1,04 = 8000). 1200 nachschüssig, 10 y, 2 %: 13 139,67. First of 6 nachschüssige Raten grows with q⁵. Barwert = E/qⁿ: 12 000, 5 y, 3 %: 10 351,31. 10·1000 to take out at 3 %: about 8530, less than 10 000. 1+3+9+27+81 = (3⁵−1)/2 = 121.
+- Tilgung: sum trick: qE − E, nearly all terms cancel. Debt without payment: S0·qⁿ (10 000, 5 %, 4 y: 12 155,06) = Summe der verzinsten Raten. All Tilgungen together = the Kredit. 40 000, 5 %, Annuität 6000: Zins 2000, Tilgung 4000, Rest 36 000. Ratentilgung: all interest = i·S0·(n+1)/2: 90 000, 4 %, 9 y: 18 000.
+- Erlebensfallversicherung: pays only if the person lives at the end; dies before: nothing. Paid once at the start = Einmaleinlage.
+## 22-1 Ruheenergie, Gesamtenergie und relativistische kinetische Energie (scenes 1-10 of 12, day 29; story not finished)
+- Ruheenergie E0 = mc²: a resting body has energy because it has mass. Proportional to the mass. Elektron 511 keV = 0,511 MeV; Proton 938 MeV; Myon about 207 times the electron: 105,8 MeV.
+- Positron = Gegenteilchen of the Elektron: same mass, positive charge. Both meet: zerstrahlen, the whole Ruheenergie becomes Gammaquanten (very energetic light): 2·511 = 1022 keV.
+- Lorentzfaktor γ = 1/√(1 − v²/c²), never under 1 (v = 0: 1). 0,5c: 1,15; 0,6c: 1,25; 0,8c: 5/3. Don't forget the square of v/c.
+- E_kin = (γ − 1)·E0. Gesamtenergie E = E0 + E_kin = γmc². E_kin = E − E0. 0,8c: E_kin 340,7 keV, E 852 keV; 0,6c: 127,75 keV; γ = 3: 1022 keV; Proton E = 1173 MeV: E_kin 235 MeV.
+- Classical ½mv² only for v ≪ c (there (γ−1)mc² goes over into it); at high speed it is too small. 0,6c: 92 keV against 127,75. Factor relativistic/classical = (γ − 1)/(½(v/c)²): 0,8c: 2,1; 0,5c: 1,24.
+- Beschleunigungsspannung U from rest: E_kin = eU (511 kV gives 511 keV). Way: E_kin -> γ = 1 + E_kin/E0 -> v/c = √(1 − 1/γ²). 255,5 kV: γ 1,5, 0,745c; 511 kV: γ 2, 0,866c; 1022 kV: γ 3. γ 1,25: 0,6c.
+- v -> c: γ and E_kin go to infinity, so a body with mass never reaches c. Near c more energy gives nearly only more γ, hardly more speed (γ 10 -> 20: 5,11 MeV more, 0,995c -> 0,9987c). Classical curve would pass c.
+- Energie-Impuls: E² = m²c⁴ + p²c² = (mc²)² + (pc)². The squares are added, not the energies. mc² 3, pc 4 MeV: E = 5 MeV. pc = √(E² − (mc²)²): E 1,022, mc² 0,511: 0,885 MeV. p = 0: E = mc². m = 0 (Photon): E = pc, only for particles without mass.
+- Derivation: E = γmc², relativistic Impuls p = γmv. Square both, subtract, factor out γ²m²c⁴: E² − p²c² = γ²m²c⁴(1 − v²/c²); bracket = 1/γ², cancels: = m²c⁴. So E² − p²c² is always the same, whatever the speed.
+- Mass into energy: E = mc², mass in kg (1 g = 10⁻³, 1 mg = 10⁻⁶, 1 µg = 10⁻⁹ kg), c² = 9·10¹⁶ m²/s². 1 kWh = 3,6·10⁶ J. 2 mg: 1,8·10¹¹ J = 50 000 kWh = 10 households for a year (5000 kWh each). 4 mg: 100 000 kWh. Hiroshima 0,7 g: 6,3·10¹³ J. Back: m = E/c²: 1,8·10¹⁴ J = 2 g.
+- Nukleonen = Protonen + Neutronen. Massendefekt: nucleus is lighter than its nucleons alone (C-12 about 0,8 %); the missing mass became free energy when it was built, ΔE = Δm·c². To take it apart you must put this energy in. Kernspaltung U-235: about 0,1 % of the mass is converted: 5 g: Δm 5·10⁻⁶ kg, 4,5·10¹¹ J; 20 g: 1,8·10¹² J.
+### 22-1 scenes 11 and 12 (day 30; story complete, 12 scenes)
+- Sonne: Fusion verschmilzt Kerne; loses about 4 Millionen Tonnen mass per second, radiated as energy. New nucleus lighter than the starting nuclei, ΔE = Δm·c². Leistung = energy per second: put mass loss per second into E = mc²: 10⁹ kg/s -> 9·10²⁵ W.
+- E = mc² holds for every energy, also chemical: CO2 is a little lighter than coal + oxygen before; an emptied battery is a little lighter. Relative change only about 10⁻¹⁰, too small to weigh, so in chemistry Massenerhaltung holds practically. 1 µg = 10⁻⁹ kg = 9·10⁷ J. 4,5·10⁸ J -> 5 µg.
+### Review day 30, 09:20 (07-3, 5/5), 22-1 proof exercise (3 of 3) and block exam (19/19)
+- 07-3: Impuls components: p_x = p·cos α, p_y = p·sin α (8 at 40°: p_y 5,14). Two cars stuck together: east component of speed = m1·v1/(m1+m2) (800·15/2000 = 6 m/s). Same speed, eastern car twice as heavy: tanθ = ½, 27°, nearer to east. Perpendicular momenta: Pythagoras (5 and 12: 13, not 17).
+- 22-1 proof, usual mistakes: E = mc² + pc is wrong (no root of each summand); p²c² changes sign when brought over; the bracket (1 − v²/c²) = 1/γ² must not be forgotten.
+- 22-1 numbers: U = 300 kV: γ 1,587, v/c 0,7765. E_kin = E0: γ = 2. 0,6c: relativistic/classical 1,39. 0,1c: E_kin 2,574 keV. Sonne 4·10⁹ kg/s: 3,6·10²⁶ W. 1 g U-235 (0,1 %): 9·10¹⁰ J. 1 kg coal: CO2 0,36 µg lighter: 3,2·10⁷ J. 19 mg: 1,71·10¹² J.
+### Reviews day 30, 10:01-10:19 (three times 5/5), 22-1 trainer (3 of 3; block complete)
+- Euler always takes the Steigung at the START of the step (from x = 1 to 1,5: at x = 1), the value at the end is not known yet.
+- Annuitätenkredit: if Tilgung rises by 300 € in a year, the Zins part falls by 300 €.
+- Erlebensfallversicherung: C·v^n·npx; 8000 after 1 year, p 0,95, 4 %: 7307,69. The younger person pays the higher Einmaleinlage (survives more likely). Gemischt: Todesfallteil + Erlebensfallteil: 1200 + 40000·0,9·0,95 = 35400.
+- Missing Rendite: mean·n − sum of the others (mean 0,5 of 4 days; 1, −2, 0,5: missing 2,5).
+- Variance proof: −2r̄ may go in front of the sum because it is the same in every Summand; middle −2r̄² + r̄² = −r̄².
+- Bisektion x³−5: f(1,5) < 0, f(1,75) = 0,36 > 0: next Intervall [1,5; 1,75].
+- 22-1 trainer: 0,2c: γ 1,0206. Electron 0,3c: E_kin 24,67 keV. U = 1950 kV: γ = 1 + 1950/511 = 4,816, v/c 0,9782.
+### Reviews day 30, 10:27-10:52 (three times 5/5)
+- 3p70 = product of the yearly p (0,98·0,97·0,96 = 0,9126); die within 2 years = 1 − 0,98·0,97. Einmaleinlage Erlebensfall = reiner Barwert · Überlebenswahrscheinlichkeit (9000·0,9 = 8100). Gemischte Versicherung at 0 % Zins costs exactly C. Too high Sterbewahrscheinlichkeiten in a Todesfallversicherung: premium a bit higher, Reserve.
+- Abweichungen from the mean must sum to 0. 2, 6, 4: s (n−1) = 2 %. 8 times longer Startintervall: 3 more Bisektion steps (2³).
+
+## 24-1 Energie und Impuls eines Photons (11 scenes, day 30)
+- Goal: energy of a Photon from f or λ. Licht comes in single Energiepakete = Photonen. They always fly with c, a resting Photon does not exist (also not with little energy), Ruhemasse 0. A red Photon has only about 2 eV, still light can push an object.
+- Max Planck, around 1900: introduced the constant h (Wirkungsquantum) for the Strahlungsgesetz of hot bodies; NOT the Lichtquanten. Albert Einstein 1905: light itself consists of energy packets, explains the Photoeffekt (light knocks electrons out of metal).
+- h = 6,62607015·10⁻³⁴ Js (Joulesekunde, exact since 2019), calculate with 6,63·10⁻³⁴ Js. h·f: Js · 1/s = J, an energy.
+- (scene 3) E = h·f: energy proportional to Frequenz, straight line through the origin with slope h. 4,0·10¹⁴ Hz: 2,652·10⁻¹⁹ J; 6,0·10¹⁴ Hz (green): 3,978·10⁻¹⁹ J; 8,0·10¹⁴: 5,3·10⁻¹⁹ J. Blue has about double the Frequenz of red, so a blue Photon has about double the energy.
+- (4) c = λ·f, so E = h·c/λ: longer Wellenlänge = less energy. A quarter of λ: 4 times E. 500 nm: 3,978·10⁻¹⁹ J; 300 nm (UV): 6,63·10⁻¹⁹ J.
+- (5) in eV: hc = 1,240·10⁻⁶ eV·m = 1240 eV·nm: E = 1240/λ (nm). 500 nm: 2,48 eV; 620 nm (red): 2,00 eV; 1,240 µm: 1 eV. Joule to eV: divide by 1,60·10⁻¹⁹ (8,0·10⁻¹⁹ J = 5 eV). Backwards λ = hc/E: 3,1 eV: 400 nm; 5 eV: 248 nm.
+- (6) Impuls of a Photon p = h/λ = h·f/c (proportional to f). 600 nm: 1,105·10⁻²⁷ kg m/s; 442 nm: 1,5·10⁻²⁷; 300 nm: 2,21·10⁻²⁷. Half λ = double p; 700 against 280 nm: 2,5 times.
+### Reviews day 30, 11:03-11:14 (twice 5/5)
+- Periodensterbetafel: age-dependent mortality of people living in the same short period, all ages at once. One year Todesfallschutz: C·q_x·v: 200000·0,004/1,02 = 784,31; without Zins q_x = premium/C (500/50000 = 0,01).
+- Varianz 4 and 36 %²: Standardabweichung 2 and 6 %, 3 times (not 9). Bisektion: length 5 to under 0,01: 2ⁿ > 500, n = 9. Length 10 after 5 steps: 10/32 = 0,3125. Newton: each step put the newest value in everywhere: x₂ = 17/12 − f(17/12)/f'(17/12).
+- 24-1 (7) Strahlungsdruck (Lichtdruck): Photonen carry Impuls and hand it over when reflected AND when absorbed (mirror and black surface). Needs no Ruhemasse. First measured by Lebedew 1901. 10¹⁸ Photonen with 1,2·10⁻²⁷ kg m/s absorbed: 1,2·10⁻⁹ kg m/s.
+- (8) p = E/c, E = p·c, λ = h/p = hc/E. 3,0·10⁻¹⁹ J: p 1,0·10⁻²⁷, λ 663 nm. 6,0·10⁻¹⁹ J: p 2,0·10⁻²⁷. p 1,5·10⁻²⁷: E 4,5·10⁻¹⁹ J. p 2,21·10⁻²⁷: λ 300 nm.
+### Reviews day 30, 11:27-12:02 (four times 5/5)
+- Death between 42 and 43 seen from 40: d_42/l_40 (300/97000). Verschiebungssatz: mean of squares − square of the mean (1, 3, 5, 7: 21 − 16 = 5). Newton for eˣ = 5x: f = eˣ − 5x, f' = eˣ − 5. Start on the Nullstelle: stays there. Values jump to and fro (0,5; 2; 0,5; 2): take another start, e.g. from Bisektion. Heron √20 from 4: 4,5.
+- Volle Scheibe 10 kg, diameter 0,4 m: J = ½·10·0,2² = 0,2 (use the radius!). Radius r = √(2J/m): 0,5 and 16 kg: 0,25 m. Axis at the edge of a Vollzylinder: J = ½mr² + mr² (4 kg, 0,5 m: 1,5). r = √(L/(mω)): 50, 2, 1: 5. Perihel 4 times nearer: E_kin 16 times. Tänzerin 1,5/s, J 4,8 to 1,8: 4/s.
+- Phasenwinkel sin(ωt − φ): φ = 0 Ruhelage up, π/2 lowest, π Ruhelage down, 3π/2 highest; shift to the right by φ/2π·T. Calculator on RAD. Stab 1 m hung at its end: d = 0,5 m. Pendulum thread 9 times: T 3 times (1,2 to 3,6 s).
+- 24-1 (9) Why p = h/λ: E = hf and E = pc are both the energy of the same Photon, so pc = hf, p = hf/c; from c = λf follows f/c = 1/λ.
+- (10) Counting Photonen: Leistung P = energy per second, so N = P·t/(h·f) = P·t·λ/(h·c). 1 mW = 10⁻³ J per second. 2 mW, 600 nm, 1 s: one Photon 3,315·10⁻¹⁹ J, N = 6,0·10¹⁵. 5 mW, 4,0·10⁻¹⁹ J each: 1,25·10¹⁶. Same power: red sends more than blue (less energy each); 800 nm twice as many as 400 nm.
+- (11) Äquivalente Masse: m = E/c² = h/(c·λ). Ruhemasse is 0, the äquivalente Masse belongs to the energy. 600 nm: 3,68·10⁻³⁶ kg (an electron is about 250 000 times heavier). 4,5·10⁻¹⁹ J: 5·10⁻³⁶ kg. Shortest λ (violet 400 nm) = greatest energy, Impuls and äquivalente Masse.
+- Story end "Remember": E = hf; E = hc/λ; p = E/c = hf/c = h/λ; always c in Vakuum; Ruhemasse 0; E (eV) = 1,240·10⁻⁶ eV·m/λ, 1 eV at 1,240 µm. Numbers mostly h 6,63·10⁻³⁴, c 3,00·10⁸.
+### Review day 30, 12:12 (5/5)
+- Newton x³ − 3x from 2: 2 − 2/9 = 1,778, goes to √3. Axis parallel away from the Schwerpunkt: J always grösser (md²). 2nd Keplergesetz: same times, same Flächen, dA/dt = L/(2m). Feder: D = m·ω² (0,5 kg, T = 1 s: 19,7 N/m). Pendel: mass plays no role, 4 times the length: T doubled.
+### 11-2 guess (3 of 3), four reviews day 30, 12:38-13:15 (5/5 each), 20-1 explain (2 of 2), 10-2 trainer (3 of 3), 24-1 "both sides" (3 of 3)
+- Kepler 3 in AE and years: T² = a³. Saturn 9,54 AE: 29,5 years. Komet T = 125 years: a = 25 AE. Further out the way is longer AND the speed smaller, so T grows faster than the distance.
+- L = Jω constant: 1/s, J 4,5 to 1,2: 3,75/s. Arms in: E_rot = L²/(2J) grows, she pulls the arms inwards. Vollzylinder 300 kg, diameter 0,6 m, 9000/min: J = 13,5, E ≈ 6000 kJ; double Drehzahl = 4 times the energy. J 0,4, ω 50: 500 J. L = mrv: 200 kg, 4·10⁷ m, 3000 m/s: 2,4·10¹³.
+- Kepler 2: same time = same Fläche; near the Sun bow, angle and speed are bigger.
+- Steiner: J depends only on the distance d² (left or right the same). J_S 2, m 4, J_A 11: d = √(9/4) = 1,5 m. From axis to axis always over the Schwerpunkt: 3 kg, J 15 at 2 m: J_S = 3, at 3 m: 30.
+- Heron √12 from 3: 3,5, then 3,4643.
+- Feder: T ~ √m (16 times m: 0,6 to 2,4 s), Amplitude no influence. D = mg/s₀: 0,2 kg, 4 cm: 49,05 N/m. Amplitude = half of the distance lowest to highest point.
+- Stab hung at its end against a Faden of the same length: T is √(2/3) ≈ 0,82 times. Faden 0,5 m = Stab 0,75 m. Half T: length · ¼. Reversionspendel: turned round, hung in the Schwingungsmittelpunkt, same T, measures g.
+- Welle: from peak to peak over time = T, over place = λ. 8 m, every 5 s: v = λ/T = 1,6 m/s. A 0,2, λ 2, f 3: y = 0,2cos(πx − 6πt).
+- Weber: 1 Wb = 1 T·m² = 1 V·s. Flächennormale: vector ⊥ to the area; its angle to B gives the flux.
+- Schwerpunkt: two equal masses: the middle. Stab with λ(x) = c·x: M = c·l²/2, x_s = 2/3·l (c 5, 0,3 m: 0,225 kg, 0,2 m). Brett 5 m, 20 kg, 50 kg at 3 m from A: F_B = g(20·2,5 + 50·3)/5 = 392,4 N, F_A = 294,3 N.
+- Photon formulas rearranged: E = hc/λ: times λ, then : E gives λ = hc/E; times λ, then : c gives h = Eλ/c. E = mc²: : m, then Wurzel: c = √(E/m).
+### 24-1 block exam (19/19), reviews day 31, 09:29-09:49 (three times 5/5), 24-1 trainer (3 of 3; block complete)
+- Photon values: 560 nm: 3,55·10⁻¹⁹ J; 530 nm: p 1,251·10⁻²⁷; 4,0·10⁻¹⁹ J: λ 497 nm, p 1,33·10⁻²⁷; 500 nm: m 4,42·10⁻³⁶ kg; 310 nm: 4,00 eV; 910 nm: 1,363 eV; 3 times f: 3 times p. 570 nm: m 3,877·10⁻³⁶. False: E = p/c, p = h·λ.
+- Wrack: tanθ = p_y/p_x = 24000/18000, 53,1° (41,6° comes from using speeds instead of Impulse). |p| = m·√(v_x² + v_y²): 0,5 kg, 5 and −12: 6,5.
+- One-year gemischte Versicherung: paid for sure after one year, so C/(1+i): 30000/1,05 = 28571,43.
+- Distance ÷ 4: contribution to J ÷ 16. M = Jα: 0,5·6 = 3 Nm. Feder from the stretch: T = 2π√(s₀/g), 9 cm: 0,60 s, no mass needed. l_r = I/(md): 0,06/(0,5·0,2) = 0,6 m.
+- Source comes, 900 heard as 1000 Hz: v_S = c(1 − f_S/f_B) = 34 m/s. I move: v_B = c(f_B/f_S − 1); double frequency: v_B = c. Same distance to both speakers: Δs = 0, Maximum. Stehende Welle, vollständige Reflexion: no energy.
+### Review day 31, 09:56 (5/5)
+- Wave y = 0,2cos(...): valley to peak 0,4 m. Two shocks of one Beben: second = S-Welle, slower Querwelle. I run 4 m/s to a bell 850 Hz: 860 Hz (multiply). Amplitudes 5 and 12 give 13: Phasendifferenz 90° (0°: 17, 180°: 7); also 270°, Versatz λ/4 or 3/4 λ. Wall swallows a part of the sound: energy flows to the wall.
+## 25-1 Welle-Teilchen-Dualität und Materiewellen (12 scenes, day 31)
+- De Broglie 1924 (Dissertation): turned Einstein's p = h/λ (Photon) round: every Teilchen has a Wellenlänge λ = h/p = h/(mv), and a frequency ν = E/h. h = 6,626·10⁻³⁴ Js.
+- Welle-Teilchen-Dualität: Quantenobjekte (Licht, Elektronen) show Wellen- or Teilcheneigenschaften depending on the Experiment; neither pure waves nor pure particles.
+- λ depends only on the Impuls. Bigger p, smaller λ. Same p = same λ, Masse and Ladung don't matter (Proton with the same λ is much slower). Same v: Proton (about 1800 times heavier) has the smaller λ. Also uncharged Neutronen, Atome, Moleküle show Interferenz. 4 times m, half v: p doubled, λ halved.
+- Examples: Elektron m = 9,109·10⁻³¹ kg, v = 1,0·10⁶ m/s: p = 9,109·10⁻²⁵, λ = 7,27·10⁻¹⁰ m; double v: half λ = 0,364 nm. λ = 5,0·10⁻¹⁰ m: p = 1,33·10⁻²⁴; Neutron 2,5·10⁻¹⁰: 2,65·10⁻²⁴ kg m/s.
+- Speed: v = h/(mλ) (times v, then : λ). λ 1,0 nm: 7,27·10⁵ m/s; 0,50 nm: 1,45·10⁶. Same λ: the lighter one must be faster.
+- From the Spannung U: eU = ½mv², times 2m: 2meU = (mv)² = p², Wurzel: p = √(2meU), λ = h/√(2meU). e = 1,602·10⁻¹⁹ C. λ ~ 1/√U: 4 times U halves λ, 9 times: a third, 25 times: a fifth. 2000 V: 27,4 pm; 10 000 V: 12,3 pm; 400 V: 61,3 pm.
+### 25-1 scenes 7 to 12 (day 31; story complete, 12 scenes)
+- Voltage for a wanted λ: U = h²/(2meλ²). 2,0·10⁻¹¹ m: 3760 V. λ to a fifth: 25 times U. Back: λ² = h²/(2meU), then Wurzel of the whole right side.
+- Nachweise 1927: Davisson and Germer (Nickelkristall: Elektronen come back strongly only under certain angles), G. P. Thomson (thin Metallfolie: scharfe Ringe on the Schirm). Rings = Beugung = Elektronen behave like Wellen (not deflection by charge, not a glowing foil). Beugung is only clear when the Gitter is about as fine as λ: atoms in a Kristall about 10⁻¹⁰ m apart, fits Elektronen; light 500 nm is 5000 times too big for 0,1 nm.
+- Claus Jönsson 1959, Tübingen: Doppelspalt with Elektronen, stripes like light. Every Elektron lands as one single point, nobody knows where the next lands; only many points make the stripes (after three: three points, no pattern).
+- Max Born: the wave is described by a Wellenfunktion; its Betragsquadrat gives the Aufenthaltswahrscheinlichkeit (how likely the particle is found at a place). Null = no Elektron there = dark stripe. Klassisches Teilchen: always a fixed Ort and Impuls; Quantenobjekt before the Messung: only a Aufenthaltswahrscheinlichkeit.
+- Elektronenmikroskop: a microscope cannot separate things much smaller than its λ. Light some hundred nm, fast Elektronen some pm: better Auflösung. Higher Beschleunigungsspannung = shorter λ = finer. 5 pm against 500 nm: 100 000 times shorter.
+- Dispersionsrelation = relation between Kreisfrequenz ω = 2πν and Wellenzahl k = 2π/λ. ħ = h/(2π): E = ħω, p = ħk. Slow Teilchen with mass: E = p²/(2m), so ω = ħk²/(2m), quadratisch (k times 3: ω times 9). Licht (massless Photon): E = pc, ω = ck, linear (k times 4: 4; Materiewelle 16).
+- Everyday things: λ much smaller than every Hindernis, so no visible wave behaviour, but every body with Impuls has a λ. Tennisball 60 g, 50 m/s: p = 3, 2,2·10⁻³⁴ m; 100 g, 20 m/s: 3,313·10⁻³⁴; person 70 kg, 1,5 m/s: 6,3·10⁻³⁶ m. Velofahrer in a gate: λ much smaller than the gate.
+- Remember: λ = h/p; ν = E/h; λ = h/√(2meU) only nichtrelativistisch; big mass or big speed -> big Impuls -> tiny λ.
+### Reviews day 31, 10:03-11:41 (eight times 5/5)
+- Wave from ω: λ = 2πv/ω (340 m/s, 1000 s⁻¹: 2,14 m); 0,8 m: k = 7,85 1/m. y = 0,03cos(πx − 4πt): 4 m/s. Steel 2500 Hz, 2,0 m: 5000 m/s.
+- I drive to a horn 680 Hz, hear 700: 10 m/s = 36 km/h. Away with 17 m/s: 680·0,95 = 646 Hz. Star comes nearer: Blauverschiebung.
+- 5 and 8 mm, 60°: √129 = 11,4 mm. λ 40, Δs 15 cm: 135°. Schwebung gets faster while tuning: wrong direction.
+- Saite 2,0 m, 6 Knoten with the ends = 5 Bäuche: λ = 2L/n = 0,8 m. Bauch to next Knoten λ/4 (15 cm: 60 cm). Two speakers in Takt: middle Bauch, first Knoten λ/4 away. Seiche = stehende Welle in a lake (Genfersee), wind piles up the water, the lake swings to and fro.
+- Doppelspalt exact: sin α = kλ/d, x = L·tan α, when the Spalte are very near; the sine doubles for k = 2, not the angle. 600 nm, 1,5 µm: 23,6°; d = 2,0 µm: highest k = 3 (kλ/d ≤ 1).
+- Brechung: water 1,33 Grenzwinkel 48,8°; glass 1,6: 38,7°, so 45° is Totalreflexion. c₁/c₂ = 1,5, 50°: 30,7°; 45° to 30°: 1,41.
+- Spalt: middle field 2λa/b (450 nm, 0,30 mm, 2 m: 6 mm). First Minima 1,5 cm apart, b 0,14 mm, a 2 m: halve, 525 nm. 630 nm, sin 0,30: b 2,1 µm. First Minimum: edge to middle ray λ/2.
+- x = 2sin(3t): ẍ = −9x. No Resonanzgipfel from D = δ/ω₀ ≥ 1/√2 (8/10: none). ω₀ does not depend on the Amplitude.
+### Reviews day 31, 12:00 and 12:20 (5/5 each), 04-1 "both sides" (3 of 3), 25-1 guess (3 of 3)
+- Light into a Stoff: Frequenz stays, λ to 2/3 means Tempo to 2/3. Elementarwelle in the flat water: t = 0,90/0,60 = 1,5 s, radius 0,40·1,5 = 0,60 m.
+- Very narrow Spalt: light wider than the Spalt, brightest in the middle.
+- E = ½k·x̂²: 80 N/m, 15 cm: 0,9 J. ω₀ = √(k/m) = √(100/0,25) = 20, f = 20/(2π) = 3,18 Hz.
+- δ = 5, ω₀ = 4: λ = −5 ± √(25 − 16) = −2; −8, two real solutions = Kriechfall. ω much bigger than ω₀: φ nearly 180° (gegenphasig), much lower: nearly 0°.
+- Drehimpuls depends on the Bezugspunkt (always say which). M = ΔL/Δt: 12 / 1,5 = 8 s.
+- Proton and Elektron through the same 400 V: same Bewegungsenergie eU, mass does not matter.
+- ω = 2πv/λ: times λ, then : ω gives λ = 2πv/ω; or : (2π) gives v = ωλ/(2π).
+- Elektron 1 Million m/s: λ = 0,728 nm; 2 Millionen: 0,364 nm (atom about 0,2 nm). Only faster ones get shorter than an atom.
+### 25-1 block exam (19/19, day 31)
+- Values: ball 250 g, 30 m/s: 0,883·10⁻³⁴ m. Elektron 7·10⁵ m/s: 1,04 nm. 1900 V: 28,1 pm. λ = 1,0·10⁻¹⁰ m needs about 150 V. λ = 4·10⁻¹⁰ m: p = 1,66·10⁻²⁴. 100 V: 123 pm, 400 V: 61 pm. U doubled: λ only divided by √2, not halved.
+- Correction to the guess exercise above: "Only faster ones get shorter than an atom" was my own remark. Taught on the screen: schnelle Elektronen have shorter waves than an atom, so Elektronenmikroskope see single atoms (my doubt is in issues).
+### Reviews day 31, 12:56 and 13:03 (5/5 each)
+- f = ω₀/(2π): 15 s⁻¹ gives 2,39 Hz. F = 15·sin(4t): T = 2π/4 = 1,57 s (15 N is only the biggest force).
+- Aperiodischer Grenzfall: d = 2mω₀ (0,5 kg, 32 N/m: ω₀ = 8, d = 8 kg/s). Spring 4 times stiffer, same damper: ω₀ doubles, δ < ω₀, Schwingfall; the damper would have to be twice as strong.
+- Resonanz ω = ω₀: φ = 90°, at the biggest Auslenkung the force is 0. A = (F₀/m)/(2δω₀): 6 N, 2 kg, 0,5, 4: 0,75 m.
+- Innere Kräfte (motor in a satellite) do not change the Gesamtdrehimpuls. L_x = r_y·p_z − r_z·p_y: r = (3,0,2), p = (0,5,1): −10.
+- tan α = bU/(2dU_B): d halved and U_B doubled: stays the same. Proton and Elektron in the same field: same force QE, Elektron faster a = QE/m.
+### 25-1 trainer (day 32, 3 of 3)
+- U = h²/(2·m·e·λ²): λ = 6·10⁻¹¹ m needs 418 V. Elektron 9·10⁵ m/s: 0,808 nm. 1900 V: 28,1 pm.
+## 25-2 Die Heisenberg'sche Unschärferelation (day 32, 9 scenes)
+- Licht-Mikroskop (Heisenberg 1927, Gedankenexperiment): light hits the Elektron like a push (Comptonstreuung), its Impuls changes. The more exact the Ort, the shorter the wave of the light (Photonenimpuls h/λ bigger), the stronger the push. Unschärferelation: Ort und Impuls sind nie gleichzeitig beliebig scharf.
+- Enger Spalt Δx: first Beugungsminimum sin α ≈ λ/Δx, α from the middle; calculator sin⁻¹ on DEG, same units. 100 pm and 2 nm: 2,87°; 1 nm: 5,74°; 150 pm and 0,5 nm: 17,5°. 30° with 100 pm: Δx = λ/sin α = 200 pm. Narrower Spalt = wider Fächer.
+- From Δx·sin α ≳ λ, p·sin α ≤ Δp, λ = h/p follows Heisenbergs Abschätzung Δx·Δp ≈ h (only Grössenordnung). So it comes from the Wellencharakter. Δp ≈ h/Δx: 1 nm: 6,626·10⁻²⁵; 2·10⁻¹⁰ m: 3,313·10⁻²⁴ kg m/s. Wider Spalt: Δp smaller, Fächer narrower.
+- Strenge Form (Earle Kennard, 1927): Δx·Δp ≥ ħ/2, ħ = h/(2π) reduziertes Wirkungsquantum; also σ_x·σ_p ≥ ħ/2 (σ = Standardabweichung). ħ/2 = h/(4π), about 13 times (12,6) smaller than h.
+- Eingesperrtes Elektron: Δp ≥ h/(4πΔx), Δv = Δp/m. Δx 4·10⁻¹⁰: 1,32·10⁻²⁵; 2·10⁻¹⁰: 2,64·10⁻²⁵; 1·10⁻¹⁰ (atom): 5,27·10⁻²⁵, Δv 579 km/s. Δx to 1/5: Δv 5 times (60 to 300 km/s).
+- Atom: a Bahn needs Ort and Impuls sharp at every moment, forbidden: so no Kreisbahn but Elektronenwolke (where the Elektron probably is). Test: Δx·Δp compared with h; 1 Å = 10⁻¹⁰ m. 2 Å and 1·10⁻²⁴: 0,3 h; 3 Å and 4·10⁻²⁴: 1,8 h.
+### 25-2 scenes 7 to 9 (day 32; story complete, 9 scenes)
+- Holds for all bodies, but h is tiny: Δv ≥ h/(4π·m·Δx). Big mass, small Unschärfe (you divide by the Masse). Turned round: m = h/(4π·Δv·Δx). Ball 0,1 kg on 1 mm: 5,3·10⁻³¹ m/s; Staubkorn 1·10⁻⁹ kg on 1·10⁻⁶ m: 5,3·10⁻²⁰ m/s: nobody can measure that. Same Δx: Δv biggest for the Elektron.
+- Three statements: (1) no Zustand has beliebig scharfen Ort und Impuls at once; (2) both cannot be measured gleichzeitig beliebig genau; (3) measuring one disturbs the other. A better or ideal Gerät does not help: it is a property of the Quantenobjekt itself, not just Messungenauigkeit. One Grösse ALONE may be as sharp as you like, then the other is very unscharf.
+- Wellenpaket = wave that is strong only in a limited region (instead of the little ball). Narrow packet: Ort fairly sharp, needs many Wellenlängen mixed = many Impulse (p = h/λ) = big Δp. Wider packet: Impuls can be sharper. One single Wellenlänge, endless wave: Impuls sharp, Ort völlig unscharf.
+- Gaussförmige Wellenfunktion (Glockenform) reaches exactly the smallest product ħ/2 (= in Kennards formula).
+- Heisenberg 1927 also a similar relation for Energie and Zeit: a Zustand that lives only shortly has no quite sharp Energie.
+### Reviews day 32, 09:08-10:48 (nine times 5/5)
+- Störton 250 Hz: T = 4 ms, Gegenton shifted by half a period, 2 ms. s̈ + 49s = 0: ω = 7. k = m·ω₀² (3 kg, 4: 48 N/m). ω_d = √(ω₀² − δ²): 13 and 5: 12. ω₀ = √(45/0,2) = 15.
+- Rückstellkraft always to the Ruhelage, whatever the motion; 40 N/m, 5 cm: 2 N.
+- tan φ = 2δω/(ω₀² − ω²): 6, 1, 4: 21,8°. Resonanz without damping: amplitude grows linearly, F₀/(2mω₀)·t (4 N, 0,5 kg, 2: 2 m per s; 0,5 m after 10 s: 1,5 m after 30 s).
+- L = J·ω with parallel arrows only for a Hauptachse. L = r·p·sin: 3 m, 12, 150°: 18. L = mr²ω: 0,2 kg, 1,5 m, 4: 1,8; double r, same ω: 4 times. L_z < 0: Uhrzeigersinn seen from +z.
+- y = Ub²/(4dU_B): 5 cm, 2 cm, 160 V, 2000 V: 2,5 mm; no mass in it, Proton as much as Elektron, other direction. U_B three times: y a third. U ∝ v²: 5 times v needs 25 times U. 250 V: 9,38·10⁶ m/s. v_y = (QE/m)·t. Like a waagrechter Wurf.
+- Spalt: first Minimum: Randstrahlen differ by λ, pairs inside by λ/2. x₁ ∝ λ (480 nm 4,0 mm, 600 nm 5,0 mm). 500 nm, 4 µm, third Minimum 22,0°.
+- Lorentzkraft = Radialkraft (Zentripetalkraft also accepted); no work, only the electric field makes faster. F = qvB to IℓB: q = It, v = ℓ/t. 80 cm² in 0,25 T: 2 mWb.

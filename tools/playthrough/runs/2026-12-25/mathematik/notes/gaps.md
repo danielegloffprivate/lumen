@@ -138,3 +138,29 @@
 - D29 B83-2 story (34/34 + 5 last), reviews 10:10, 10:24, 10:47 (15/15): nothing expected that was not taught before. Did not hurt.
 - D29 B83-2 exercise (3/3) and exam (20/20): nothing expected that was not taught before. Did not hurt.
 - D29 reviews 11:34 and 11:47 (10/10), trainer B83-2 (3/3): nothing expected that was not taught before. Did not hurt.
+- D29 B71-3 story (21/21 + 5 last), review 12:15 (5/5): nothing expected that was not taught before. Did not hurt.
+- (Correction: D29 B71-3 story 27/27, not 21/21.)
+- D29 B71-3 exercise (3/3), exam (19/19), trainer (3/3), review 13:22 (5/5): nothing expected that was not taught before. Did not hurt.
+- D29 review 13:32 (5/5): nothing expected that was not taught before. Did not hurt.
+- D29/30 B71-1 story (28/28 + 5 last), review 13:49 (5/5): nothing expected that was not taught before. Did not hurt.
+- D30 review 09:18 (5/5), B71-1 exercise (3/3), exam (19/19), trainer (3/3): nothing expected that was not taught before. Did not hurt.
+- D30 B71-2 story (28/28 + 5 last), reviews 10:23, 10:41, 11:00 (15/15): nothing expected that was not taught before. Did not hurt.
+- D30 repetition B29-2 (3/3), B71-2 exercise (2/3, own slip), exam (18/18), trainer (3/3), review 11:58 (5/5): nothing expected that was not taught before. Did not hurt.
+- D30 review 12:09 (5/5): nothing expected that was not taught before. Did not hurt.
+- D30 B106-1 story (51/51 + 5 last), reviews 12:36, 12:52, 13:14, 13:32 (20/20): nothing expected that was not taught before. Did not hurt.
+- D30 13:54–14:24 explain B83-1 (2/2), repetition B30-1 (3/3), B106-1 exercise (3/3), review (5/5): nothing expected that was not taught before. Did not hurt.
+- D31 B106-1 exam (19/19): nothing expected that was not taught before. Did not hurt.
+- D31 trainer B106-1 (3/3), reviews 09:30–10:54 (30/30), B104-1 story (53/53 + 5 last): nothing expected that was not taught before. Did not hurt.
+- D31 11:21–12:14 B104-1 exercise (3/3), exam (19/19), reviews 11:49, 12:02 (10/10), trainer B26-2 (3/3), explain B83-2 (2/2): nothing expected that was not taught before. Did not hurt.
+- D31 12:26 B104-2 story scene 2 "Zweimal die Eins" (c. half a minute lost, small-middle): needs P(blau 1)=0,1 and P(gelb 1)=0,3, which the scene does not give; they only stand in the "Intro" dialog (button 3). Not a missing topic, only missing data (see issues).
+- D31 12:16–13:55 trainer B104-1 (3/3), rest of B104-2 story (50/50 + 5 last), reviews (20/20): nothing expected that was not taught before. Did not hurt.
+- D31 13:55–14:41 repetition B49-1 (3/3), B104-2 exercise (3/3), review (5/5), exam (19/19), D32 trainer B104-2 (3/3): no topic expected that was not taught before. Exam Q11 and Q18 need numbers of the Lars game that stand only in another question (see issues). Did not hurt.
+- D32 09:06–10:35 review rounds (20/20) and B36-1 story (all scenes, 5 last questions): nothing expected that was not taught before (binomische Formeln from baseline; h-Methode, Wurzel, 1/x already in B32-1/B32-2). Did not hurt.
+- D32 10:37–11:33 explain B104-1, B36-1 exercise (3/3), exam (18/18), trainer (3/3), reviews (10/10): nothing expected that was not taught before. Did not hurt.
+- D32 11:34–12:53 B36-2 story (11/11 + 5 last) and reviews (15/15): nothing expected that was not taught before. Did not hurt.
+- D32 12:55–13:46 repetition B32-2, B36-2 exercise (3/3) and exam (20/20), review (5/5), explain B106-1 (2/2): nothing expected that was not taught before. Did not hurt.
+- D32 13:47–14:20 reviews (10/10), trainer B36-2 (3/3), B44-1 scenes 1–4: nothing expected that was not taught before. Did not hurt.
+- D33 09:00–09:52 B44-1 scenes 5–15 with last questions, review (5/5): nothing expected that was not taught before (Wurzel derivative and root estimate already in B32-2; Hochpunkt/Sattelpunkt are only named). Did not hurt.
+- D33 09:53–10:59 repetition B32-1, B49-2, explain B36-1, reviews (10/10), B44-1 exercise and exam (20/20): nothing expected that was not taught before. Did not hurt.
+- D33 11:00–11:52 trainer B44-1 (3/3), reviews (15/15), B45-1 scenes 1–6: nothing expected that was not taught before (Stammfunktion was already met in B49-1; Mittelwertsatz is new and stated in scene 5 itself). Did not hurt.
+- D33 11:53–12:49 B45-1 scenes 7–15 with last questions, review (5/5), repetition B06-1 curve (2/3): nothing expected that was not taught before (scene 11 uses the derivative of sin²x, Kettenregel from B36-2; it is only given, not asked). Did not hurt.

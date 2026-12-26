@@ -112,3 +112,37 @@
 - D18 repetition b16 (decide 3, situation 1): midday wind from the Vorland to the mountains: my notes of b16 have no mountain wind, only the sea wind; solvable by thinking (warm air rises, air flows in). (b), very small, did not hurt.
 - D18 repetition 10:51-11:44 (b13, b16, b17, b18, b19, b55, b57): nothing else asked that my notes do not cover.
 - D18 b58 exercise + exam and refreshers 11:45-12:46: nothing asked that my notes do not cover.
+- D18 b59 story sc1-9: nothing asked that was not taught just before.
+- D19 b60 sc3 practice 2: asks the term "Auszonung" as a typed word; the scene never introduced it (only "eingezont" in the question before). I guessed it as the opposite of "eingezont", right, but "Rückzonung" would have been as natural. (a) in the scene, taught only by the answer. Small.
+- D19 repetition 09:19-10:31 and b59 exam: nothing asked that my notes do not cover.
+- D19 b60 sc4: the option "Zweitwohnungsanteil von höchstens 20 %" uses a rule not explained until sc8 (b), and sc8 does not say the 20 %. Not needed to answer. Very small.
+- D19 b60 exercise + exam, refresher b48, b61 story sc1-8 (10:50-11:57): nothing asked that was not taught before.
+- D19 b61 exercise + exam: only distractor words "Umzonung" and "Fruchtfolgeflächen" (exam Q6) never seen before (a); not needed. Refresher b49: nothing missing.
+- D19 b62 sc3 (12:36): asks which vote helped the road and names "NEAT" and "Alpeninitiative" without saying what they are. NEAT follows in sc5/8/10 (b); what the Alpeninitiative demands is never said in this block, nothing in my notes (a so far, watch the next blocks). Solvable by picking the weight limit. Small.
+- D19 b62: sc6 asks "begleitet / unbegleitet", only explained in sc7 (b); options carry the explanation. Very small.
+- D20 b62 exercise + exam (09:00-09:33): nothing asked that was not taught before. "Alpeninitiative" was not needed in exercise or exam.
+- D20 repetition 09:07-09:55 (5 cards "What do you still know?", 15 cards, refresher b27): nothing missing.
+- D20 b63 sc2 (10:19): the Alpeninitiative (gap in b62 sc3) is explained here (b instead of a). Closed.
+- D20 b63 sc4 (10:40): option "Alpentransitbörse am Gotthard" named before it is explained in sc5 (b); only a wrong option, no harm. Otherwise nothing asked in the b63 story or in 45 review cards (09:57-11:15) that was not taught before.
+- D20 b63 exercise (12:21-12:28), refreshers b28, b61, b22, 25 review cards (11:31-12:21): nothing asked that was not taught before.
+- D20 b63 exam (12:36-12:52) and 5 review cards before it: nothing asked that was not taught before.
+- D20 20 review cards and refresher b29 (12:52-13:21): nothing asked that was not taught before.
+- D21 b64 story (09:01-10:03), 23 review cards: nothing asked that was not taught before. "STEP" (Ausbauprogramm) stands only in the "Remember" list after the story, never explained in the 7 scenes (a so far; watch exercise/exam). "Kostendach" is first named in the right option of the sc5 question, explained only in the feedback; no harm.
+- Correction to the D21 b64 line: it was 18 review cards (5+5+5+3), not 23.
+- Cancel the correction above: 23 review cards is right (5+5+5+5+3).
+- D21 b64 exercise (10:05-10:09), b64 exam (10:10-10:28), refresher b30 (10:29-10:37): nothing asked that was not taught before. STEP was not asked in exercise or exam, so it stays only a word in "Remember" (a, no harm).
+- D21 b65 story (10:38-11:19): nothing asked that was not taught before.
+- D21 refresher b51, b65 exercise and exam (11:21-11:49): nothing asked that was not taught before. "Ackerfläche 397'000 ha" and "BIP 0,6 %" appear first in wrong exam options (no harm).
+- D21 b62 refresher "Explain" (11:50-11:57): nothing asked that was not taught before.
+- D21 b66 (Energieberater) sc3: opens with "Welches Problem nennst du ihm?" (biogas maize) before anything about drawbacks of biomass; explained in the feedback (b). Little harm, other options easy to rule out.
+- D21 b66 sc4: "Welche Anlage eignet sich, um Strom für Stunden bis Tage zu speichern?" -> "Pumpspeicherkraftwerk": word not in the text before (only "Stausee"), and how it works (pump water up, let it down) is never explained in the story (a so far; watch exercise/exam). "Laufwasserkraftwerk" never explained either (a). Guessable from "-speicher-". Small-medium.
+- D21 b66 exercise task 2: "Für den Winter hofft man auf Wasserstoff" must be marked as storage problem; the story only spoke of Power-to-Gas = "Gas" (word Wasserstoff not in my notes) (a so far, watch exam). Small: "Winter" gives it away.
+- D21 b33 refresher (gauge) task 3: "Um wie viele Prozent nahmen die Brutvögel der europäischen Agrarlandschaft 1980–2009 ab?" (50 %): not in my notes for b33; either never taught or I did not note it. No harm, estimate costs nothing.
+- D22 b68 sc4 practice 1: unit "TWh" used in a calculation without any explanation (not in my notes either) (a so far). No harm: 6 % of 60 works without knowing the unit.
+- D22 b68 sc5 practice 1: "Plug-in-Hybride" asked for, word not in the scene (only "Autos mit Stecker"), explained only in the feedback, and not what a hybrid is (b). Small: a subtraction solves it.
+- D22 b68 Remember: "zusammen 2973 MW netto (Stand März 2026)" and "als erstes Schweizer KKW" stand only in the summary, not in the scenes; MW not explained there. Watch exercise/exam whether it is asked.
+- D22 b68 exercise 2: map with 4 numbers to label Leibstadt, Gösgen, Beznau, Mühleberg: positions not in my notes (only "an der Aare oder am Rhein"); drawing has no river names. Two wrong tries, cost 1 of 3 (a, or not noted by me). Medium.
+- D22 b68 exam Q3: "Wie liegt die Schweiz beim fossilen Anteil international?" (tiefer als die meisten Industrieländer, höher als Skandinavien): not in my notes for b68; guessed right by excluding (a, or not noted). Small.
+- D22 b69 sc8: "Gegenvorschlag" and "Referendum" used in the scene without explanation; practice 1 asks for the word Referendum by its definition, which comes only there (b, or c: politics/Staatskunde). Small: it is the only unknown word that fits.
+- D22 b69 sc6 practice 2: that solar power peaks in summer and winter lacks power is only hinted at in the scene (Speicher stauen im Sommer, Strom im Winter), stated in the feedback. Small, common sense.
+- D23 b70 sc8 question 1: "Wie heisst dieses System?" expects "Agroforstsystem" before the word is taught (b, in the feedback). Guessed by excluding: Monokultur known, "Kahlhieb" unknown but sounds wrong. Small.

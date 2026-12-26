@@ -171,3 +171,26 @@
 - D27 reviews 09:34 and 09:40: no gap.
 - D27 41-1 proof exercise, 42-2 trainer, six reviews 09:48 to 10:42: no gap.
 - D27 41-2 guess, 19-1 explain, 40-2 mistake, 43-2 proof exercise, four reviews 10:50 to 11:30: no gap.
+- D27 42-1 trainer, 28-2 curve, 08-2 same on both sides, 12-1 explain, four reviews 12:19 to 13:02: no gap.
+- D27 08-3 arrow, 08-4 curve, 45-1 trainer, 43-1 mistake, 28-1 graph exercise, four reviews 13:11 to 14:03: no gap.
+- D27 06-2 explain, 10-3 graph exercise, three reviews 14:12 to 14:48: no gap.
+- D28 19-2 trainer, review 09:07, 11-1 both-sides exercise: no gap.
+- D28 07-2 guess, 10-4 mistake, 05-3 explain, 45-2 Tangente exercise, four reviews 09:20 to 10:05: no gap.
+- D28 08-1 proof exercise, 07-3 and 07-1 trainer, 01-1 both sides, four reviews 10:22 to 10:59: no gap.
+- D28 03-1 explain, 01-2 proof exercise, B19-3 whole story, eight reviews 11:06 to 13:00: no gap (Kreuzprodukt ℓ×B and Drei-Finger-Regel taught before).
+- D28 10-1 mistake, 04-2 explain, 19-3 guess and block exam, three reviews 13:10 to 13:43: no gap.
+- D29 19-3 trainer, B20-1 whole story, nine reviews 09:06 to 11:09: no gap (Integral, Kettenregel, cos taught before).
+- Correction D29: there were ten reviews 09:07 to 11:09, not nine.
+- D29 20-1 "both sides" exercise, block exam and trainer, four reviews 11:26 to 12:11: no gap.
+- D29 B22-1 scenes 1 to 10, seven reviews 12:17 to 13:39: no gap (Lorentzfaktor, eV, Impuls taught before; p = γmv only stated in scene 8, not explained, no question needed it).
+- D30 22-1 scenes 11 and 12, last questions, proof exercise, block exam, review 09:20: no gap (Wrack question lacks its data, see issues).
+- D30 22-1 trainer, three reviews 10:01 to 10:19: no gap.
+- D30 24-1 whole story (11 scenes), ten reviews 10:27 to 12:17: no gap (c = λf, eV, nm, Leistung, E = mc² taught before).
+- D30 11-2 guess, 20-1 explain, 10-2 trainer, 24-1 "both sides", four reviews 12:38 to 13:15: no gap.
+- D31 24-1 block exam and trainer, three reviews 09:29 to 09:49: no gap that hurt. Very small: "Reduziertes Wirkungsquantum ħ" stands as a wrong option in exam Q1 and Q9, the word is not in my notes from 24-1 (only a wrong option).
+- D31 25-1 whole story (12 scenes), eight reviews 10:03 to 11:41: no gap (eU, Photon, ω, k, Beugung taught before). The small one from this morning (ħ as a wrong option in the 24-1 exam) is taught later (b): 25-1 scene 11.
+- D31 04-1 "both sides", 25-1 guess, 25-1 block exam, reviews 12:00 and 12:20: no gap.
+- D31 reviews 12:56 and 13:03: no gap.
+- D32 25-1 trainer, nine reviews 09:08 to 10:48: no gap.
+- D32 09:14 25-2 scene 1 (very small, a so far or c Physik): "Comptonstreuung" stands only in brackets, never explained; not needed for any answer.
+- D32 09:40 25-2 scene 3 (small, a so far): the sign ≳ ("Δx·sin α ≳ λ") is used without a word on what it means; guessable from ≈ and >. Rest of the 25-2 story: no gap (Standardabweichung, λ = h/p, Wellenfunktion taught before).

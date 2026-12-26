@@ -1447,3 +1447,278 @@
 - Mean rate 0 on [2;6] only says f(2)=f(6) (Sekante horizontal), nothing about what is between. 500 m at km 2, 900 m at km 6: 100 m pro km.
 - View from height h over a lake: right angle at the touching point, Hypotenuse R+h, s=√((R+h)²−R²)=√(2Rh+h²); h=3 km: 6374 km. Rope 20 m, 65° at the ground: distance from the mast 20·cos65°=8,45 m (sin gives the height).
 - Trainer: (−1;−2;−1)+t(0;2;1): t=1, S₁₂(−1|0|0). (−6;5;1)+t(−3;2;2): t=−2, S₂₃(0|1|−3). Plane (−1;1;5)+t(1;−1;0)+s(1;0;5): S₃: x₂: 1−t=0, t=1; x₁: −1+1+s=0, s=0; x₃=5.
+
+## B71-3 Das Kreuzprodukt (Vektorprodukt) berechnen, "Licht im 3D-Spiel" (day 29) – story complete (8/8 scenes, 21/21, last 5/5); exercise and exam still open
+- Result of a×b is a VECTOR (not a number), perpendicular (senkrecht) to a and to b.
+- Merkschema: write a and b as columns side by side, repeat the first two rows underneath (5 rows: 1,2,3,1,2). First component from rows 2 and 3, second one row lower (3 and 1), third again one lower (rows 4 and 5 = 1 and 2). Each time: top left · bottom right − bottom left · top right. The own row never appears in the own component (second component: only first and third row).
+- Formula: a×b = (a₂b₃−a₃b₂ ; a₃b₁−a₁b₃ ; a₁b₂−a₂b₁). Most mistakes in the second component: a₃b₁ comes FIRST; swapped = wrong sign.
+- Flat on the floor (third component 0 in both): only the third component is not 0. (3,1,0)×(−1,1,0)=(0,0,4), arrow up; (1,2,0)×(3,1,0)=(0,0,−5), arrow down. (2,3,0),(4,−1,0): −14.
+- Examples: (4,2,−5)×(0,4,6)=(32,−24,16). (2,1,1)×(1,0,3)=(3,−5,−1). (3,1,2)×(2,4,−1)=(−9,7,10). (5,0,−2),(1,3,4): second = −2·1−5·4=−22.
+- Probe: Skalarprodukt of the result with a AND with b must be 0; if one is not 0, the result is wrong. (32,−24,16)·(4,2,−5)=128−48−80=0. Multiples stay perpendicular: (4,−3,2) too. Missing number: a=(1,2,−3), result (4,k,2): 4+2k−6=0, k=1. Perpendicular to (1,2,0) and (0,1,1): (2,−1,1) or the multiple (−4,2,−2).
+- Length: |a×b| = |a|·|b|·sin φ = area of the Parallelogramm from a and b (base |a|, height |b|·sin φ). sin 0°=0, 30°=0,5, 90°=1, 180°=0 → longest at the right angle (rectangle, area |a|·|b|). 2·√2·sin45°=2; 4·5·sin30°=10; 6·3·sin40°≈11,6.
+- Dreieck: A = ½|a×b|. (1,2,0)×(0,1,2)=(4,−2,1), length √21≈4,58, triangle ≈2,29. a×b=(0,6,8): length 10, triangle 5.
+- Three corners: AB and AC from the same corner (Ziel minus Start), cross product, length, half. A(1|1|1), B(3|1|2), C(1|4|1): (2,0,1)×(0,3,0)=(−3,0,6), ½√45≈3,35.
+- Kollinear (multiples) → a×b = Nullvektor, no Parallelogramm, area 0; also a×a and a×(5a). (1,−2,3)×(−2,4,−6)=0, factor −2. Missing t through the factor: (1,4,2),(3,12,t): t=6. (−1,2,5),(4,t,−20): factor −4, t=−8.
+- Swapping: b×a = −(a×b): opposite direction, same length, still perpendicular. a×b=(2,−7,3) → b×a=(−2,7,−3).
+- Rechte Hand: Daumen = a, Zeigefinger = b, abgespreizter Mittelfinger = a×b. Left hand gives the opposite direction.
+### Review day 29 (12:15), 5/5
+- Diameter A(−2|3), B(6|−3): AB=√(64+36)=10, r=5. Thaleskreis = circle over a segment as diameter, from it the segment is seen at a right angle; finds the Berührpunkte. (x+1)/(x²−49): vertical asymptotes ±7 (Zähler there 8 and −6, not 0). Tangente touches, Sekante cuts in two points. c=17, a=8: Ankathete √(289−64)=15, cos α=15/17≈0,88.
+- (Correction: B71-3 story was 27/27 right, not 21/21.)
+### B71-3 exercise "find the mistake" (3/3), exam passed (19/19), trainer (3/3) (day 29) – block B71-3 complete
+- Every component is a difference: over the cross, then subtract (never plus). Second component runs the other way: a₃b₁−a₁b₃. (2,5,4)×(2,1,1): second = 4·2−2·1.
+- (0,1,2)×(3,0,1)=(1,6,−3). (1,4,−3)×(−2,3,4)=(25,2,11). (−4,−3,1)×(2,−1,3)=(−8,14,10). (2,0,4)×(4,1,−1)=(−4,18,2). (2,−1,3)×(1,4,−2)=(−10,7,9). Perpendicular to (1,0,0) and (0,1,0): (0,0,5). |a|=8, |b|=7, 30°: 28.
+### Review day 29 (13:22), 5/5
+- P(5|k) on (x−2)²+(y−1)²=25: (k−1)²=16, k=5 or −3. lim x→−4 (x²−16)/(x+4)=−8. Hypotenuse 14, α=60°: Ankathete 7. Upright line P(3|7) = Punkt; (3; 7) = Vektor. Zählergrad = Nennergrad+1: schiefe Asymptote.
+### Review day 29 (13:32), 5/5
+- Einheitskreis x²+y²=1. (5x²+x−3):(x−1): first 5x, 6x−3 remains. (x−1) may be cancelled for x→1, because x never equals 1; 0/0 is not defined. Degrees: calculator in DEG mode. Ortsvektor (0;−6): P(0|−6) on the y-axis, 6 below the origin.
+## B71-1 Parallelogramm und Dreieck im Raum mit dem Kreuzprodukt, "Das Segel der Werft" (day 29, scenes 1–6)
+- Parallelogramm spanned by a and b: A_P = |a×b|. Components: a₂b₃−a₃b₂, a₃b₁−a₁b₃, a₁b₂−a₂b₁. (1,0,0)×(0,2,0)=(0,0,2), area 2. (2,1,0),(1,3,0): (0,0,5), 5. (3,1,0),(1,4,0): 11. (1,0,2)×(0,3,1)=(−6,−1,3).
+- Dreieck = exactly half (the diagonal splits it): A_D = ½|a×b|. Backwards: triangle 7,5 → Parallelogramm 15. (4,1,0),(2,3,0): 10, half 5. Halving is easily forgotten; the length alone is the Parallelogramm.
+- In space: (2,4,7)×(3,8,1)=(−52,19,4), length √3081≈55,51. Cross (6,−2,3): length 7, triangle 3,5. (2,1,2)×(1,0,3)=(3,−4,−1), ½√26≈2,55.
+- Three corners: 1. AB=B−A and AC=C−A from the same corner; 2. cross product; 3. length; 4. half. A(1|1|1), B(2|3|4), C(4|3|2): AB=(1,2,3), AC=(3,2,1), AC×AB=(4,−8,4), √96=4√6, area 2√6≈4,90 FE. A(2|1|0), B(4|1|0), C(2|1|5): 5. A(1|0|1), B(3|1|1), C(1|2|2): (1,−2,4), ½√21≈2,29.
+- a×b is a vector, not a number (its length is the area); perpendicular to a and to b; exists only in 3D, not in the plane. b×a=−(a×b): all signs turn, length and area stay. (0,3,−4) → (0,−3,4), length 5.
+- |a×b| = |a|·|b|·sin θ. Kreuzprodukt with Sinus, Skalarprodukt with Kosinus. 6, 5, 30°: 15.
+- Parallel vectors: cross product Nullvektor, area 0, the points lie on one line = kollinear. A(2|−1|3), B(1|1|2), C(0|3|1): AB=(−1,2,−1), AC=2·AB. A(0|1|2), B(1|3|2), C(3|7|2): AC=3·AB, area 0. Test by factor: (1,3,5) ∥ (3,9,t): t=15; (2,−1,4) ∥ (−6,3,t): factor −3, t=−12.
+### Review day 29 (13:49), 5/5
+- (3x²+7x−2)/(x+1): schiefe Asymptote y=3x+4 (rest −6). ((4+h)²−16)/h = 8+h. c=10, α=40°: b=10·cos40°≈7,66. A(4|−2), B(1|3): AB=(−3,5). Parabel n-ter Ordnung = graph of xⁿ, n natural.
+### B71-1 scene 7, story complete (day 30), 28/28, last 5/5
+- Two sides and the angle between them known (no coordinates): A_D = ½·|b|·|c|·sin α, because the height is h=|b|·sin α (Gegenkathete of α), base |c|. sin 30°=0,5, sin 90°=1 (right angle: half the product of the two sides). 4, 5, 30°: 5. 7, 4, 50°: 14·0,766≈10,7.
+- Backwards: area 12, sides 8 and 6: 12=24·sin α, sin α=0,5, α=30° (acute).
+- Remember: three steps: Kreuzprodukt, Betrag, times ½ (only for the triangle). Both edges from the same corner.
+### Review day 30 (09:18), 5/5
+- (k₁+k₂)a = k₁a+k₂a, k₁(k₂a) = (k₁k₂)a, only factor 1 leaves a vector unchanged (except Nullvektor). 2(3a)−a = 5a. (12;y),(8;−6) kollinear: 12:8=1,5, y=−9. Vector + Gegenvektor = Nullvektor. Arrows with same length and direction are the same vector; other length or direction = another vector. (2;−5)+(x;3)=(7;−2): x=5.
+### B71-1 exercise guess (3/3), exam passed (19/19), trainer (3/3) (day 30) – block B71-1 complete
+- Triangles from two vectors: (3,3,3),(0,1,−3): (−12,9,3), ½√234≈7,6. (5,−2,1),(3,4,1): (−6,−2,26), ≈13,4. (5,−1,4),(−1,1,1): (−5,−9,4), ≈5,5.
+- Three points: A(0|−1|1), B(3|−3|−3), C(4|2|3): (8,−22,17), ½√837≈14,47. A(1|0|2), B(4|1|2), C(2|3|5): (3,−9,8), ½√154. A(3|4|1), B(3|2|0), C(2|3|−1): (3,1,−2), ½√14≈1,87.
+- Angle: 2, 9, 30°: 4,5. 8, 3, 90°: 12.
+- Seitenvektor = Ziel minus Start. (1,2,3) ∥ (2,4,t): t=6. (4,−8,4) turned round: (−4,8,−4).
+## B71-2 Dreieck und Parallelogramm in der Ebene mit der Determinante, "Der Gartenplan" (day 30), story complete 28/28, last 5/5
+- In the plane there is no Kreuzprodukt; use the Determinante, written det. Rows of the determinant = two Seitenvektoren from the same corner: AB=B−A=(u₁,u₂), AC=C−A=(v₁,v₂).
+- det = u₁v₂ − u₂v₁ (über Kreuz multiplizieren, subtrahieren). Mistake: Spalte mal Spalte (3·4−2·5 for rows (3,2),(4,5)); right: 3·5−2·4=7. (5,2),(3,4): 14.
+- Dreieck: A_D = ½·|det|. Parallelogramm: A_P = |det|, NOT halved. Parallelogramm ABCD: sides from A, AB and AD; if A=(0|0), these are just the coordinates of B and D. A diagonal cuts it into two triangles, each half: (3,−2),(4,6): det=18+8=26, one triangle 13.
+- Steps: 1. AB and AC, 2. det, 3. Betrag, 4. halve (only triangle). A(1|1), B(5|2), C(2|4): (4,1),(1,3), det 11, 5,5. A(2|1), B(6|4), C(1|5): (4,3),(−1,4), 19, 9,5. Parallelogramm A(1|2), B(5|3), D(2|6): (4,1),(1,4): 15.
+- Negative det is no mistake: the sign only shows the Drehsinn. Minus: corners A, B, C im Uhrzeigersinn (negativer Drehsinn); plus: Gegenuhrzeigersinn. Area = Betrag. (12,−5),(−4,−3): −36−20=−56, area 28. A(1|5), B(4|1), C(−1|2): −17, 8,5. Order A,C,B instead of A,B,C: sign of det turns, area stays (−14 → 14, area 7).
+- det=0: vectors parallel, no area, the three points lie on one line = kollinear. A(0|1), B(2|2), C(6|4): 2·3−1·6=0. Find a missing coordinate: set det=0: A(1|1), B(3|4), C(7|y): 2(y−1)−18=0, y=10. A(0|2), B(3|3), C(9|6): det=3 ≠ 0, not on a line (narrow triangle).
+- Koordinatenformel (check, same area): A_D = ½·|x_A(y_B−y_C) + x_B(y_C−y_A) + x_C(y_A−y_B)|. Each x times the difference of the two other y. A(1|1), B(5|2), C(2|4): −2+15−2=11, 5,5. A(2|1), B(6|2), C(3|5): −6+24−3=15 (before halving). A(−1|3), B(4|0), C(2|6): 6+12+6=24, area 12.
+- Area given, coordinate wanted: write det with k, ½·|det|=area, solve. A(0|0), B(8|0), C(3|k), k>0, area 20: det=8k, 4k=20, k=5. Base on the x-axis: x of C plays no role, only the height counts: B(9|0), C(−5|k), 27: k=6. B(10|0), 15: k=3. Without a condition the Betrag gives two values: A(0|0), B(4|2), C(k|0), area 7: det=−2k, |k|=7, k=7 or −7.
+### Reviews day 30 (10:23, 10:41, 11:00), 15/15
+- y=mx+t: t = y-Achsenabschnitt. Vector from O to B = Ortsvektor of B. AB = Spitze minus Fuss; B = A+AB: (1|4|−2)+(3,−2,5)=(4|2|3). (2x²−5x+1):(x−3)=2x+1, rest 4. s=2t², from 2 to 5: 14 m/s. y=3−2x and y=−2x+8 echt parallel; different slopes = exactly one common point. Secant of x² through (2|4),(4|16): 6. ∫₋₂⁶ 3 dx = 8·3 = 24.
+- bestimmt divergent: f(x) grows over every Schranke (Grenzwert +∞) or falls under every Schranke (−∞). Gebrochenrationale Funktion: term is a fraction of two Polynome, x in the Nenner. λ = Parameter, p in x=p+su+tv = Stützvektor.
+### Repetition B29-2 find the mistake (3/3); B71-2 exercise "put in order" (2/3), exam passed (18/18), trainer (3/3) (day 30) – block B71-2 complete
+- Limit x→∞ of a fraction: divide EVERY summand by the highest power: bx becomes b/x, not b. Then fractions with x in the Nenner → 0. (7x²+5x)/(5x²+4) → 7/5 (not (7+5)/(5+4)); (9x²+6x)/(5x²+8) → 9/5; (5x²+4x)/(2x²+1) → 5/2.
+- Triangle in the plane, order of lines: vector AB, vector AC, determinant u₁v₂−u₂v₁, half Betrag. A(−2|0), B(4|−4), C(5|5): (6,−4),(7,5), 30+28=58, area 29. A(−4|0), B(1|−2), C(1|1): (5,−2),(5,1), 5+10=15, 7,5. A(4|3), B(0|2), C(3|5): (−4,−1),(−1,2), −8−1=−9, 4,5.
+- Usual slips: adding coordinates instead of Spitze minus Fuss; plus instead of minus between the products; forgetting the half (that is the Parallelogramm). The sign shows only the Umlaufsinn (Drehsinn), the area is positive: det=−40 → triangle 20; det=−18 → 9.
+- The Determinante replaces the Kreuzprodukt in the plane, because the Kreuzprodukt exists only in space.
+- Trainer: O(0|0), B(5|2), C(−1|7): 37, 18,5. Parallelogramm A(−3|−5), B(7|7), D(5|4): (10,12),(8,9), 90−96=−6, area 6. A(0|0), B(6|0), C(2|k), k>0, area 15: 3k=15, k=5.
+### Review day 30 (11:58), 5/5
+- 5x−4=2x+11 → x=5. Point on a Gerade: λ=−2 put in: 2+(−2)(−3)=8. Plane, z for s=2, t=−1: 1−2−4=−5. Finite limit of the Differenzenquotient at a place → ableitbar (differenzierbar) there. ∫₁^b 5 dx=30 → b=7.
+### Review day 30 (12:09), 5/5
+- −x+7=5x−2 → 9=6x, x=1,5. λ from a point: one line, 2−3λ=−7 → λ=3, check in the other two lines. Punktprobe in a plane: left the line of E, right the coordinate of the point: 1−s+t=4; three equations, two unknowns: two give s and t, the third is the check. x² at 5, h=0,1: 10,1 = 2·5+h is still a Sekantensteigung, not the Ableitung 10. ∫₁⁴: 1 untere, 4 obere Grenze.
+## B106-1 Den Baum zeichnen und mit Pfadregeln rechnen, "Der Baum im Spielzimmer" (day 30), story complete 51/51, last 5/5
+- Baumdiagramm = picture of a mehrstufiges Zufallsexperiment. Each step = Stufe (Verzweigungsebene), each single line = Ast (its Wahrscheinlichkeit is written on it), whole way from start to end = Pfad = one Ergebnis (2 Stufen: pair (Kopf; Zahl); 3 Stufen: 3-Tupel; k Stufen: k-Tupel).
+- Drawing: first count the Stufen, then the results per Stufe; at every end the next Äste. Number of Pfade = multiply: 2 coin throws 2·2 = 4; wheel with 3 colours 3 times 3·3·3 = 27 (not 9).
+- 1. Pfadregel = Produktregel: along ONE Pfad multiply (UND). KK = 0,5·0,5 = 0,25; ZZZ = 0,125; wheel red 0,7, blue 0,3: R–B–R = 0,7·0,3·0,7 = 0,147.
+- 2. Pfadregel = Summenregel: P(Ereignis) = sum of all Pfade that fit (ODER). Exactly one Kopf in 2 throws: 0,25+0,25 = 0,5; exactly one red in 2 spins: 0,21+0,21 = 0,42; at least one Zahl: 3 Pfade, 0,75.
+- Verzweigungsregel: all Äste from the same point add up to 1 (check at every point!). 3/8 and 4/8 = mistake (7/8). Missing Ast = 1 − rest: 1−0,35−0,2 = 0,45. All Pfade of a complete tree together also give 1.
+- Urne OHNE Zurücklegen: Nenner sinks by 1 at every Zug; Zähler sinks only for the colour that was drawn. The Äste depend on the Zug before. 2 blue, 8 red: red 8/10, then red 7/9, blue 2/9; after blue: blue 1/9. 6 green 4 yellow, first green: green 5/9. 4 red 3 blue, first blue: red 4/6, blue 2/6.
+- MIT Zurücklegen: Äste stay the same in each Stufe. 3 yellow of 5: 3/5·3/5 = 9/25; 4 of 10 twice: 0,16.
+- Long Pfad: one Ast per Zug, count anew, multiply all. 2 blue 8 red (scene: only red left after two blue, Ast 1): blue, blue, red = 2/10·1/9·1 = 1/45. 4 yellow 3 green, three yellow: 4/7·3/6·2/5 = 4/35. 5 black 4 white, three white: 4/9·3/8·2/7 = 1/21. 5 red 3 blue, r r b: 5/8·4/7·3/6 (blue not drawn yet, so still 3).
+- Exactly one of a colour in 2 Züge: 2 Pfade. 4 yellow 3 green, exactly one green: 12/42+12/42 = 4/7; 3 red 2 blue: 3/10+3/10 = 3/5; 2 green 4 red: 8/30+8/30 = 8/15.
+- In 3 Züge: it can stand at place 1, 2 or 3 = 3 Pfade, same Zähler and Nenner in other order: work out one Pfad, times 3. 4 yellow 3 green: 3·6/35 = 18/35; 5 red 3 blue, exactly one blue: 3·5/28 = 15/28.
+- «mindestens ein Treffer» = 1 − P(kein Treffer) (only one Pfad doesn't fit): 1 − (1−p)ⁿ. p=1/3, 4 throws: 1−(2/3)⁴ = 65/81 ≈ 0,80; p=1/5, 3: 1−(4/5)³; p=1/4, 3: 1−27/64 = 37/64 ≈ 0,58. Mistake: 1−pⁿ or n·p.
+- «mindestens zwei haben dieselbe» = 1 − alle verschieden. 4 children, numbers 1–8: 8/8·7/8·6/8·5/8 ≈ 0,410, so 0,590. 2 children: 1/8. Birth months: Nenner 12; 3 people: 1−12/12·11/12·10/12 ≈ 0,24.
+- Totale Wahrscheinlichkeit: first Stufe chooses the case (coin → urn, weather), add ALL ways to the goal. Urn 1: 3 of 5 red, urn 2: 1 of 4: ½·3/5+½·1/4 = 3/10+1/8 = 17/40. 2/5 and 3/4: 0,575. Rain 0,4 (many guests 0,2), no rain 0,6 (0,7): 0,08+0,42 = 0,50. Train strike 0,1 (late 0,8), else late 0,1: 0,08+0,09 = 0,17.
+- «beide gleich» = r r + b b; «verschieden» = the rest (or r b + b r). 5 red 2 blue: 20/42+2/42 = 11/21, verschieden 10/21. Only 1 blue ball: b b has 0. 6 black 2 white, verschieden: 12/56+12/56 = 3/7.
+- Tischtennis auf zwei Gewinnsätze (first to 2 sets wins), Pfade of different length: A wins with (A;A), (A;B;A), (B;A;A); B with (B;B), (B;A;B), (A;B;B). Next Ast depends on the set BEFORE. A: first set 0,40 (B 0,60); after A's set A 0,44 (B 0,56); after B's set A 0,46 (B 0,54). (A;B;B) = 0,40·0,56·0,54 = 0,12096.
+- Mia 0,6 first, after own set 0,7, after Jan's 0,4: (M;M) 0,42 + (M;J;M) 0,6·0,3·0,4 = 0,072 + (J;M;M) 0,4·0,4·0,7 = 0,112 → 0,604.
+- Already 1:0: only the Teilbaum from there, the first Ast is no longer multiplied. Mia leads: 0,7+0,3·0,4 = 0,82. At 0:1 Axel needs two sets: 0,46·0,44.
+### Reviews day 30 (12:36, 12:52, 13:14, 13:32), 20/20
+- Punktprobe: λ the same in ALL lines, also the sign; one wrong line is enough. Plane (1,0,2)+s(1,1,0)+t(0,2,1), P(3|6|z): s=2, t=2, z=4. Points on one line: AC = 3·AB. In a plane check a Widerspruch = not in the plane.
+- x² at −3 with h: −6+h. 2x² at 1: 4+2h. Ableitung of a Gerade = its slope m, everywhere. x²−8x: f'(3) = −2. Obersumme O₃ of x² on [0,6]: 2·(4+16+36) = 112; falling function: Obersumme takes the left Rand. ∫₋₁⁴(−3)dx = −15. ∫5t dt: Integrand 5t, Variable t.
+- A(2|5), B(2|−1): direction (0,−6). Distance (−1|3),(7|−3): 10. K(−5|3) to the origin: (5,−3). 2a+3b, 3a−2b: component by component.
+### Repetition B30-1 lines (3/3), explain B83-1 (2/2), B106-1 exercise guess (3/3), review (14:24, 5/5) (day 30)
+- (x²−x−12)/(x²−9) = (x+3)(x−4)/((x+3)(x−3)) = (x−4)/(x−3): x=3, y=1. (x²−4)/(x²−3x−10) = (x−2)/(x−5): x=5, y=1 (x=2 is only a Nullstelle of f). Always cancel first, else you take a Loch for an Asymptote. (x²−6x)/(7x²+9) → 1/7.
+- 3 dark 6 light, both the same colour: 6/72+30/72 = 50 %. 5 people, birth months, at least two the same: 1−12·11·10·9·8/12⁵ ≈ 61,8 % (5 people = 10 pairs). Rain 0,7 (late 0,8), else late 0,5: 0,56+0,15 = 71 %; the total lies between the two values, nearer to the more frequent case.
+- 1/x has slope −1/25 at x=5 AND x=−5. Value 5 on [0,2], −2 on [2,6]: integral 10−8 = 2. z=4a−b: −3z = −12a+3b. Grundgesamtheit = the objects themselves (all Velos of the town), not their age and not their owners.
+### B106-1 exam passed (19/19) (day 31); trainer "3 in a row right" still open
+- 2 blue 8 red without Zurücklegen: r r 28/45; exactly one blue in 2 Züge 16/45; r r r 7/15; exactly one blue in 3 Züge 7/15. 6 red 8 blue, r r: 15/91. 4 red 8 blue, exactly one red: 16/33. With Zurücklegen 2 red 6 blue, r r: 1/16.
+- Axel/Bernd: (B;B) = 0,6·0,54 = 0,324; (A;B;A) = 0,4·0,56·0,46 = 0,10304. Axel already 1:0: 0,44+0,56·0,46 = 0,6976. Axel wins the match: 0,4·0,6976 + 0,6·0,46·0,44 = 0,40048. Pfade of a tree need not have the same length.
+### Review day 31 (09:30), 5/5; trainer B106-1 (3/3) – block B106-1 complete
+- Edge between the two walls = x₃-Achse. Gleichsetzen leaves 6=6: identical, unendlich viele common points. x² up to 3, then mx−9: slopes equal m=6, heights then fit too.
+- 2 red 7 blue with Zurücklegen r r 4/81; 9 red 5 blue without: r r 36/91; 7 red 2 blue, r r r: 5/12.
+### Reviews day 31 (09:41, 09:55, 10:11, 10:36, 10:54), 25/25
+- 4x+1 and 2ax+1 identical: a=2. 5x=24+2x: x=8. (4;a) and (−6;9) kollinear: k=−1,5, a=−6. Height at 10 cm down, 2 cm per unit: p₃=−5. 3x+1 up to 2, then x²+c, stetig: c=3. 12/x: g'(2)=−3. √5 is a constant, Ableitung 0.
+- f(5)=2, f'(5)=−3: height 2, falling. Tangente through (4|1),(6|7): f'(4)=3. More Streifen: U may not sink, O not rise, U≤O. 1+…+50 = 50·51/2 = 1275. x⁹−3x⁴ → 9x⁸−12x³.
+- (0;3)+s(1;−2) and (2;q)+t(−2;4) identical: s=2, q=−1. Probe of a Linearkombination: ALL lines must fit. Population: sachlich, räumlich, zeitlich abgegrenzt (was, wo, wann).
+## B104-1 Bedingte Wahrscheinlichkeit: Definition und Berechnung (day 31), story complete 53/53, last 5/5
+- Bedingte (= konditionale) Wahrscheinlichkeit P_B(A) or P(A|B): Wahrscheinlichkeit of A when B has already happened. The small letter below (or behind the line) = the Bedingung. B makes the set of possible results smaller: B is das neue Ganze, everything outside fällt weg. First find the new whole, then divide.
+- Definition: P_B(A) = P(A∩B)/P(B), only for P(B) > 0 (never divide by 0). Schnitt on top, Bedingung below. 0,3/0,4 = 0,75. P(A∩B)=0,27, P(A)=0,9, P(B)=0,6: 0,45 (P(A) is not needed).
+- Gleichverteilung (Laplace) ONLY: count, P_B(A) = |A∩B|/|B|. Die, «4, 5 oder 6», even: 2/3. «höchstens 5», even: 2/5. 12 sides, B durch 3 teilbar {3,6,9,12}, A > 5: 3/4. All results must be gleich wahrscheinlich.
+- Gezinkt (unfair): do not count, add the probabilities. P(1..4)=0,1;0,2;0,3;0,4: B={2;3}, A={3}: 0,3/0,5=0,6; B={3;4}, A={4}: 4/7. P=0,4;0,1;0,2;0,3: B={1;2;4}, A={4}: 0,3/0,8=0,375; B={1;3}, A={1}: 0,4/0,6=2/3 (not 1/2).
+- P_B(A) and P_A(B) are mostly different. A={6}, B=even: P_B(A)=1/3, P_A(B)=1. A={5;6}, B=even: P_A(B)=1/2, P_B(A)=1/3. Empty Schnitt → 0.
+- Find the Bedingung: P(B) = P(A∩B)/P_B(A): 0,1/0,2=0,5; 12 % girls and Volleyball, 25 % of the girls play: 0,12/0,25 = 48 % girls.
+- Vierfeldertafel: the row or column of the Bedingung is the new whole: cell A∩B divided by the row sum (A given) or column sum (B given); the total is not needed. Row A 40, cell 10: P_A(B)=0,25. Fields A,B 18; A,B̄ 12; Ā,B 42; ĀB̄ 48: P_B(A)=18/60=0,3. 50 smokers, 80 cough, 20 both: share of the smokers who cough 20/50; share of smokers among the coughing 20/80. «der Raucher», «von den …» shows the Bedingung.
+- Same Bedingung: P_B(A)+P_B(Ā)=1 (starts in the cold 0,87 → not 0,13). With different Bedingungen (B and B̄) NOT. From P_B(A)=0,7 only P_B(Ā)=0,3 follows, nothing about P(Ā), P_A(B), P_B̄(A).
+- Unabhängig: P_B(A)=P(A), the Bedingung changes nothing. «höchstens 4», even: still 1/2. Check: P(A)·P(B)=P(A∩B) (Produktregel; only then may you multiply directly): 0,35·0,6=0,21. P(A)=0,3, P_B(A)=0,5: abhängig.
+- Square with area 1 (rows X, X̄; columns Y, Ȳ): P(X)=0,6, P(Y)=0,5, Schnitt 0,2 → X∩Ȳ=0,4, X̄∩Y=0,3, rest 0,1. 0,7/0,4/0,3: X̄∩Y = 0,1. Oder = three fields: P(X∪Y)=P(X)+P(Y)−P(X∩Y) (Schnitt is in both, so take it off once): 0,6+0,5−0,2=0,9; 0,55+0,35−0,15=0,75. Neither: 1 − oder (70 %, 40 %, both 30 %: 20 %). P_Y(X)=0,2/0,5=0,4; P_X(Y)=0,2/0,6=1/3.
+- Field = row times Bedingte: P(M∩K)=P(M)·P_M(K). Lea tired 0,3, coffee when tired 0,9, else 0,2: fields 0,27; 0,03; 0,7·0,2=0,14; 0,7·0,8=0,56; sum 1.
+- Totale Wahrscheinlichkeit = add all ways: P(K)=0,27+0,14=0,41. Rain 0,25 (bus 0,8), else 0,4: 0,2+0,3=0,5.
+- Backwards = Satz von Bayes: P_T(K) = P(K)·P_K(T)/P(T) = günstiger Weg / all ways to T. Steps: 1. translate the numbers (P(K), P_K(T), P_K̄(T)), 2. P(K̄)=1−P(K), 3. both products, 4. add = P(T), 5. divide. Coffee → tired: 0,27/0,41≈0,66. Machine 1 60 % (5 % defekt), machine 2 40 % (10 %): defekt 0,07, from machine 1: 0,03/0,07≈0,43.
+- Test: ill 5 %, positive if ill 80 %, positive if healthy 10 %: 0,04 and 0,095, P(T)=0,135, P_T(K)≈0,30. Ill 2 %, 90 %, 5 %: 0,018/0,067≈0,27. Denominator = ALL positives, ill and healthy. Rare illness: many more healthy people, so most positive tests come from them (false alarms), even if the test finds 99 % of the ill. P_K̄(T)=0,1 = 10 % of the healthy are positive (not of all, not of the positives).
+### B104-1 exercise "find the mistake" (3/3), exam passed (19/19) (day 31)
+- Typical mistake: P(A|B) divided by P(A). Behind the line stands the Bedingung, divide by ITS probability: 100 people, A 30, B 50, both 5: 0,05/0,5 = 1/10. A 60, B 40, both 10: 0,1/0,4 = 1/4. A 50, B 25, both 20: 0,2/0,25 = 4/5.
+### Trainer B104-1 not seen yet; reviews day 31 (11:49, 12:02), 10/10; trainer B26-2 again (3/3); explain B83-2 (2/2)
+- O_n of x on [0;1] = 1/2 + 1/(2n) (O_25 = 0,52); gap O_n − U_n = 1/n (0,02 → n=50). (2+h)³ = 8+12h+6h²+h³, so ((2+h)³−8)/h = 12+6h+h².
+- Parallelogramm: vector to the crossing of the Diagonalen m=0,5(a+c) → c=2m−a: m=(5;3), a=(4;1): c=(6;5).
+- Kollineare Richtungen and Punktprobe with different t → parallel (point not on the line). Abgrenzung sachlich (who/what), räumlich (where), zeitlich (when). Hochzeiten of a year = Bewegungsmasse.
+- Stetig at the join: 5x up to 3, then x+q: q=12.
+### Trainer B104-1 (3/3) – block B104-1 complete (day 31)
+- Backwards to the Bedingung: P(B) = P(A∩B)/P_B(A): 0,32/0,4 = 0,8. Die, B = at least 4, A = gerade: P_B(A) = 2/3.
+
+## B104-2 Multiplikationssatz und totale Wahrscheinlichkeit, "Lars und die drei Tetraeder" (day 31, story complete, exam open)
+- Zweistufig: the second Stufe often depends on the first. Ast from B to A carries P_B(A) = P of A unter der Bedingung B (B has already happened). Rain R, then Stau S: Ast R→S is P_R(S); P(R∩S) belongs to the whole Pfad.
+- Multiplikationssatz = erste Pfadregel: P(A∩B) = P(B)·P_B(A), for P(B)>0 (from the definition of the bedingte Wahrscheinlichkeit, both sides times P(B)). 70 % Menü, of them 30 % Dessert: 21 % of all.
+- Lars's gezinkte Tetraeder: blau P(1..4) = 0,1; 0,2; 0,3; 0,4. gelb 0,3; 0,4; 0,1; 0,2. First throw blau; ungerade → then gelb, gerade → blau again. First 1 and then (gelb) 1: 0,1·0,3 = 0,03. P(B)=P(ungerade)=0,1+0,3=0,4.
+- Possibilities of ONE throw: add (1 or 3, never both). Steps one after the other: multiply.
+- Satz der totalen Wahrscheinlichkeit = zweite Pfadregel: P(A) = P(B)·P_B(A) + P(B̄)·P_B̄(A), with P(B̄)=1−P(B). Multiply each Pfad to A, then add. Use it for "A, no matter which first case" (bus late in any weather). A = second throw 1 or 2: 0,4·0,7+0,6·0,3 = 0,28+0,18 = 0,46. 0,7/0,2/0,6: 0,14+0,18 = 0,32. Rain 0,3, late 0,4, else 0,1: 0,19. Mistakes: mean of the two Äste; P(B) for the second Pfad too; 1−0,9 instead of the given P_B̄(A).
+- More cases: P(A) = Σ P(B_i)·P_Bi(A), i=1..n, if B_1..B_n are a Zerlegung of Ω: no overlap, together everything (sum of P = 1). B and B̄ always are one. Die: {1;2} and {3;4;5;6} yes; {1;2;3} and {5;6} no (4 missing); 2 in both: no. P(B3)=1−0,45−0,35=0,2.
+- 3 Säckchen 0,5/0,3/0,2 with win 0,1/0,2/0,5: 0,05+0,06+0,1 = 0,21; no win 1−0,21 = 0,79. Machines 50/30/20 %, defekt 2/5/10 %: 0,01+0,015+0,02 = 4,5 %.
+- Ohne Zurücklegen: on the second Ast numerator and denominator both sink. 4 rot, 3 blau: rot-rot 4/7·3/6 = 2/7. 2 rot of 5: 2/5·1/4. 5 rot 3 blau, both blau: 3/8·2/7 = 3/28. Gleiche Farbe = two Pfade: 4/7·3/6 + 3/7·2/6 = 18/42 = 3/7; 4 grün 5 gelb: 12/72+20/72 = 4/9. Verschiedene Farben = rot-blau AND blau-rot.
+- Coin chooses the Urne: first Äste 1/2 each. Rot 1/4 and 2/3: 1/8+1/3 = 11/24. Rot 1/2 and 1/4: 3/8.
+- Backwards: P_A(B) = P(A∩B)/P(A) = Pfad over B / sum of all Pfade to A = Satz von Bayes. Not the same as P_B(A): 0,28/0,46 = 14/23 ≈ 0,609 (forwards 0,7). P(B)=0,5, P_B(A)=0,8, P(A)=0,64: 0,4/0,64 = 0,625. 0,3/0,6/0,1: 0,18/0,25 = 0,72. 0,6/0,2/0,7: 0,12/0,40 = 0,3. Cards 25 % (pass 80 %), others 40 %; passed → without cards 0,3/0,5 = 0,6.
+- Words: "nur 30 % der Alarme sind echt" = P_A(E)=0,3 (the whole = the Alarme = Bedingung). P_E(A) = how often the Alarm goes when it is a real Einbruch.
+- Baum mit Lücken: Pfad = first Ast · second Ast, so missing Ast = Pfad : other Ast (0,24:0,6 = 0,4; 0,15:0,3 = 0,5; 0,21:0,35 = 0,6). P(A) known: solve the equation: 0,4 = 0,5·0,6+0,5x → x = 0,2; 0,46 = 0,4·0,7+0,6x → x = 0,3.
+- Rauchmelder: Brand 1 %, piept then 95 %, without Brand 3 %: 0,0095 + 0,99·0,03 = 0,0297 → P(A)=0,0392; P_A(B) ≈ 0,242. Brände are selten, so most Alarme come from the many nights without Brand. More Brände, same Melder: P_A(B) gets bigger. Same with illness and test: 2 % ill, healthy positive 5 %: path healthy and positive 0,98·0,05 = 0,049. Spam 20 %, "gratis" 60 % / 5 %: 0,12/0,16 = 0,75.
+### Reviews day 31 (12:33, 12:49, 13:12, 13:26), 20/20
+- (12√x)' at 9 = 2. (∛x)' = 1/3·x^(−2/3). (2cos x − sin x)' = −2sin x − cos x. (e^x+x²)' = e^x+2x. O_3 of x² on [0;3] = 14. (−6;−3) = −3·(2;1): kollinear, entgegengesetzt.
+- 35 % of 240 = 84. Compare Gemeinden only with relative Häufigkeiten (Grösse der Population needed). P=0,02: possible but unlikely; P=0: unmöglich.
+### Repetition B49-1 area (3/3); B104-2 exercise guess (3/3), exam passed (19/19), trainer (3/3) – block B104-2 complete (day 32)
+- Integral as area with sign (under the x-axis negative): ∫ from −3 to 4 of (2x−2): Dreiecke −16 and 9, sum −7. ∫ from 2 to 5 of (2x+4): Rechteck 24 + Dreieck 9 = 33; with F(b)−F(a) the same. Obersumme O_3 of x²+3 on [0;3]: 4+7+12 = 23; the Integral is a bit smaller, narrower Streifen come closer.
+- Rare illness 0,5 %, test finds 95 %, 8 % of the healthy positive: P(ill if positive) = 0,00475/0,08435 ≈ 5,6 %: many positive tests come from the many healthy people.
+- Rain 60 %, bus late 55 % / else 25 %: 0,33+0,10 = 43 %. The total always lies between the two values, nearer to that of the more frequent case.
+- 3 dark, 5 light Pralinen, two without Zurücklegen, same colour: 6/56+20/56 = 46,4 %. With about equal numbers of both kinds, same colours are a bit rarer than different ones.
+- Exam types: missing Ast (0,42−0,3)/0,4 = 0,3; blau, B={2;3}, Pfad 0,3: second Ast 0,3/0,5 = 0,6; blau 2 then blau 4: 0,2·0,4 = 0,08; P(Ā) = 1−0,46 = 0,54; P_A(B) = 0,56/0,66 ≈ 0,848; trainer 0,35/0,56 = 0,625.
+### Review day 31 (14:11), 5/5
+- x⁴−3x²: f'' = 12x²−6. n = 80, relative Häufigkeit 0,15: 12 times. Two coin throws in order: Ω={KK;KZ;ZK;ZZ}. Glücksrad 1/2, 1/4, 1/4: no Laplace (not equally likely). Zug 8 of 40 = 0,2.
+
+### Reviews day 32 (09:06, 09:35, 09:57, 10:19), 20/20
+- Point (3|−1|2): 3 along x₁, 1 left, 2 up. Spurpunkt = where a Gerade meets a Koordinatenebene; the index leaves out the coordinate that is 0: (5|0|−2) is S₁₃. (4;6;1)+t(1;−2;3): S₁₃ with 6−2t=0, t=3, x₃=10. (3;−2;10)+t(−1;2;−5) meets the floor x₃=0 at t=2: (1|2|0). Negative t is allowed. S₂(0|4|0), S₃(0|0|6): Richtung (0;−4;6) ∥ (0;2;−3).
+- Kreuzprodukt: 1st comp. a₂b₃−a₃b₂, 2nd a₃b₁−a₁b₃ (only rows 1 and 3), 3rd a₁b₂−a₂b₁. (3;1;0)×(1;4;0): Parallelogramm 11. Dreieck = half the Betrag: (4;1;0),(2;3;0) → 5. (1;0;2)×(0;3;1) = (−6;−1;3). (3;1;2)×(2;4;−1) = (−9;7;10).
+- (x⁹)'=9x⁸; (−2x⁵)'=−10x⁴; ¼x⁸ at −1: 2x⁷ = −2. Produktregel u'v+uv': 5·4+2·(−1)=18; x²·x⁴ → 6x⁵ (not u'·v'); (2x+5)(x−1) → 4x+3.
+
+## B36-1 Ableiten mit der Definition: die h-Methode, "Die Rampe im Skatepark" (day 32, story complete, exam open)
+- Differenzenquotient (f(x+h)−f(x))/h = Steigung of the Sekante (the board from x to x+h), still without Grenzwert. Differentialquotient = Ableitung f'(x) = lim h→0 of it = Steigung of the Tangente. Example: height 4 to 10, h=2 → 3 (don't forget to divide by h). x² from 2 to 2,5: 2,25/0,5 = 4,5 (Tangente at 2: 4).
+- Two ways of writing: h = x−x₀, x = x₀+h, same Grenzwert. x₀=4, x=4,3: Nenner h=0,3.
+- Method: 1. write (f(x+h)−f(x))/h. 2. expand (binomische Formel), subtract; everything without h drops out. 3. factor out h and cancel. 4. only then h→0. h=0 too early gives 0/0 (dividing by zero not allowed), the most frequent mistake. If an h is still there at the end (8x+4h), the Grenzwert was forgotten: that is still the Sekantensteigung.
+- x²: (2xh+h²)/h = 2x+h → 2x. At 3: 6+h → 6. At 5: 10+h. At −6: −12+h → −12. lim (10h−h²)/h = 10.
+- Gerade mx+q: Steigung m everywhere (5x−2 → 5; 3x+7 → 3; 8−2x → −2). Constant c: 0/h = 0, Ableitung 0 (not "undefined": only zero in the Nenner would be).
+- Sums: treat each part on its own, then add (with minus: subtract). x²+3x at 2: 4h+h²+3h → 7+h → 7. x²+2x: f(3+h)−f(3)=8h+h². x²+7x at 1: 9. x²−4x at 3: 2+h → 2. x²−6x at 4: 2+h. Factor in front stays: 5x² at −1: 5(−2+h) → −10. 3x²−5x at 2: 7+3h → 7.
+- General: 3x²+4x+1: h(6x+3h+4)/h → 6x+4, the 1 drops out. 4x²: 8x+4h → 8x. 2x²−6x+9: 4x+2h−6 before the Grenzwert → 4x−6. The rules are faster; h-Methode when the task says "mit der Definition".
+- Hoch drei: (x+h)³ = x³+3x²h+3xh²+h³ (numbers 1,3,3,1; don't forget the Mischglieder). (1+h)³−1 = 3h+3h²+h³. (2+h)³ = 8+12h+6h²+h³. x³: 3x²+3xh+h² → 3x². At 5: 75+15h+h² → 75. At −1: 3−3h+h² → 3. 2x³ at 2: 2(12+6h+h²) → 24.
+- Bruch 4/x: (1/h)·(4/(x+h)−4/x); common Nenner x(x+h): (4x−4(x+h))/(x(x+h)) = −4h/(x(x+h)); cancel h: −4/(x(x+h)) → f'(x) = −4/x² (falls everywhere). 7/(x+h)−7/x = −7h/(x(x+h)). 6/x at −2: −1,5. 5/x at 1: −5/(1+h) → −5.
+- Wurzel √x: extend top and bottom with the sum N=√(x+h)+√x; third binomische Formel (a−b)(a+b)=a²−b² gives (x+h)−x = h on top; cancel: 1/(√(x+h)+√x) → f'(x)=1/(2√x) for x>0. At 25: 1/10, at 16: 1/8.
+- Geschwindigkeit: average = way/time = (s(t+h)−s(t))/h, momentan v(t)=s'(t) (h→0). s=3t² at 2: 12+3h; between 2 and 3 (h=1): 15 m/s; at the moment 2: 12 m/s. s=kt² → v=2kt; the average from the start (s(2)/2=6) is only half as big, because he starts from standing. 6t² at 5: 60. 2t²+3t at 2: 11+2h → 11. 2t² at 4: 16, average of the first 4 s 8, difference 8.
+- Remember box B36-1: x₀ form f'(x₀) = lim x→x₀ (f(x)−f(x₀))/(x−x₀); h form f'(x₀) = lim h→0 (f(x₀+h)−f(x₀))/h, h = x−x₀.
+### Explain B104-1 (2/2); B36-1 exercise "find the mistake" (3/3), exam passed (18/18) (day 32)
+- Vierfeldertafel: table with the four combinations of A, Ā and B, B̄, with sums.
+- Typical mistake h-Methode: (2+h)² written as 4+h² (Mischglied forgotten, gives f'=0). Right: (a+h)²=a²+2ah+h². (6+h)²=36+12h+h² → 12. 4(5+h)² = 100+40h+4h² → 40.
+### Reviews day 32 (11:17, 11:27), 10/10; trainer B36-1 (3/3) – block B36-1 complete (day 32)
+- Dreieck = half the Parallelogramm: triangle 7,5 → 15. a×b=(6;−2;3): Betrag 7, triangle 3,5.
+- 2nd component a₃b₁−a₁b₃: (5;0;−2)×(1;3;4) → −22 (swapped gives wrongly +22). Senkrecht to two vectors: every multiple of the Kreuzprodukt, check both Skalarprodukte = 0: (1;2;0),(0;1;1) → (2;−1;1) or (−4;2;−2).
+- Spurpunkte: E: (0;0;3)+t(1;0;0)+s(0;2;1): S₁ missing (2s=0 and 3+s=0 contradict), S₂(0|−6|0), S₃(0|0|3).
+- (2f+g)' = 2f'+g': 2·4−9=−1. s=1,5t² → v=3t, at 8: 24 m/s. (x²−3)·4x → 12x²−12. u=2,u'=3,v=4,v'=5: (u/v)'=(12−10)/16=1/8.
+- Sinussatz: every side over the sine of the angle opposite it: p/sin δ = r/sin ε.
+- Trainer h-Methode: 7x+4 → 7; −2x²−x at 0: −1; x³ at 2: 12.
+## B36-2 Ableitungsregeln und Kettenregel, "Der Ableitungs-Escape-Room" (day 32, story complete 11/11 + 5 last; exercise, exam, trainer open)
+- Potenzregel (xⁿ)' = n·xⁿ⁻¹; Faktor bleibt; Summe Glied für Glied; Konstante fällt weg. 4x³−2x²+7 → 12x²−4x. 2x⁵+3x → 10x⁴+3. −x⁴+6x²−11x+2 → −4x³+12x−11. 3x⁵−10x: f'(−1)=15−10=5.
+- Kettenregel: äussere Ableitung mal innere Ableitung; in die äussere Ableitung setzt man die innere Funktion wieder ein. Innere Funktion v = was zuerst ausgerechnet wird (sin(4x²): innen 4x², aussen sin). Two steps one after the other, each changes the slope by its factor → multiply.
+- (2x+1)³: v=2x+1, v'=2, u=v³, u'=3v² → 6(2x+1)². (4x−3)² → 8(4x−3). (2x−5)⁴ → 8(2x−5)³, at 3: 8. (3x−4)⁵ → 15(3x−4)⁴.
+- Most frequent mistake: forgetting the innere Ableitung. sin(4x²) → 8x·cos(4x²), not cos(4x²). (cos v)' = −sin v (times v'): cos(5x) → −5sin(5x); cos(x³) → −3x²sin(x³) (the inside stays x³). sin(6x) → 6cos(6x). −4sin(2x)+3 → −8cos(2x), at 0: −8 (cos 0=1). Calculator on Bogenmass (RAD).
+- e-Funktion: (e^v)' = v'·e^v. e^(5x⁴) → 20x³e^(5x⁴). 5e^(−2x) → −10e^(−2x), at 0: −10 (e⁰=1). e^(3x) → 3e^(3x). 2e^(x²) → 4x·e^(x²).
+- "Wie viele kommen gerade pro Stunde dazu?" = Ableitung. B=400e^(0,3t): B'=120e^(0,3t), B'(2)=120e^0,6≈219 pro Stunde. B=250e^(0,4t): B'=100e^(0,4t), B'(3)=100e^1,2≈332.
+- Logarithmus: (ln v)' = v'/v (unten das ganze Innere, oben seine Ableitung). ln(x²+6) → 2x/(x²+6). ln(9x−1) → 9/(9x−1). ln(x²+1): f'(3)=6/10=0,6.
+- Wurzel: (√v)' = v'/(2√v), kürzen immer am Schluss. √(x²+7) → x/√(x²+7). √(6x+1) → 3/√(6x+1). √(x²+9): f'(4)=4/5=0,8.
+- Quotientenregel (g/h)' = (g'h − gh')/h², NAZ minus ZAN. x/(x+1) → 1/(x+1)². x/(x+2) → 2/(x+2)². 4x/(x+3) → 12/(x+3)². (x−1)/(x²+1): Zähler 1·(x²+1)−(x−1)·2x, f'(1)=2/4=0,5.
+- Produkt mit Kette: first Produktregel (g·h)'=g'h+gh', then Kettenregel in the factor that needs it. (x²+1)sin(3x) → 2x sin(3x)+(x²+1)·3cos(3x). x·cos(2x) → cos(2x)−2x sin(2x). (x+2)(3x−1)² → (3x−1)²+(x+2)·2(3x−1)·3, at 1: 4+36=40.
+- With e and ln: x³ln x → 3x²ln x+x² (x³·1/x=x²). x ln x → ln x+1. x²e^(4x) → e^(4x)(2x+4x²) (ausklammern). x·e^(5x) → e^(5x)(1+5x). x³e^(2x): f'(1)=5e²≈36,95.
+- Zwiebel (several layers): schälen von aussen nach innen, each layer gives exactly one factor, multiply all. ((2x+1)²+3)⁵ → 5(…)⁴·2(2x+1)·2 = 20(2x+1)((2x+1)²+3)⁴. ((5x+2)³−1)²: innermost 5x+2 (calculated first, derived last, factor 5). (x²+4)⁵ → 10x(x²+4)⁴. (x³+1)⁴ → 12x²(x³+1)³. ((x+1)²+1)³: f'(0)=3·4·2=24.
+- Höchster Wert von c(t)=8t·e^(−t/2): c'(t)=0. c'=8e^(−t/2)+8t·(−½)e^(−t/2)=8e^(−t/2)(1−t/2). e^(…) nie null → Klammer 0 → t=2; before it rises, after it falls. Height from c, not c': c(2)=16e^(−1)≈5,89 mg/l. 2t·e^(−t/4) → 2e^(−t/4)(1−t/4). 3t·e^(−t/7): highest at t=7. 6t·e^(−t/3): t=3, 18/e≈6,62. c'=5e^(−t/4)(1−t/4) at t=6: Klammer −0,5 → c'<0 → fällt (max at 4).
+### Reviews day 32 (11:56, 12:12, 12:38), 15/15
+- |a×b| = |a||b|sin φ: 6·5·sin30°=15. Parallel: (2;−1;4),(−6;3;t): factor −3 → t=−12. Triangle (0|1|2),(1|3|2),(3|7|2): AC=3·AB, kollinear, area 0. (1;4;−3)×(−2;3;4)=(25;2;11).
+- Rechte Hand: Daumen a, Zeigefinger b, Mittelfinger a×b (linke Hand = Gegenrichtung).
+- Scheitel x²−8x+3: 2x−8=0 → x=4. 10/x at 5: −0,4. (5x+1)/(x+2) at 1: 1. 7x−2x⁴ → 7−8x³. (x²−5)·√x → Produktregel.
+- Sinussatz: a=8, sin α=0,5, sin β=0,75 → b=12. Höhe auf c = b·sin α: 10·sin40°≈6,43. a=9, α=30°: 2R=18, R=9.
+- Tetraeder twice: Augensumme 6 has 3 Ergebnisse (2;4),(3;3),(4;2); mindestens eine 4: 7/16.
+- Remember box B36-2: Kettenregel f(x)=u(v(x)) → f'(x)=u'(v(x))·v'(x). Faktorregel (a·g)'=a·g'. (g±h)'=g'±h'. Quotientenregel only where h(x)≠0. Produkt mit Verkettung: zuerst Produktregel, then in each part the Kettenregel.
+### Repetition B32-2 guess (3/3); B36-2 exercise "find the mistake" (3/3), exam passed (20/20); review 5/5; explain B106-1 (2/2) (day 32); trainer B36-2 still open
+- s(t)=1,5t² at t=5: 15 m/s; 3t² at 7: 42 m/s. Gleichmässige Beschleunigung aus dem Stand: final speed = double the average.
+- √198 with the Tangente in (196|14): 14+2/28≈14,071 (tangent lies almost on the curve near the Berührpunkt).
+- Mistakes: (5x+2)/(2x+5): order u'v − uv' because of the minus → 21/(2x+5)² (not −21). x² sin x → 2x sin x + x² cos x (not 2x·cos x). (2x−1)² → 4(2x−1), f'(−1)=−12 (innere Ableitung!).
+- Exam: √(5x+3) → 5/(2√(5x+3)). (x²+1)³ → 6x(x²+1)². x²ln x → 2x ln x + x. ln(5x+2) → 5/(5x+2). ((3x−1)²+5)⁴ → 24(3x−1)((3x−1)²+5)³. e^(5x⁴) → 20x³e^(5x⁴). √(4x+1) → 2/√(4x+1). (−3x+8)⁶ → −18(−3x+8)⁵. √(x²−3) → x/√(x²−3). In u'(v(x)) the innere Funktion is put back in.
+- Review: Sinussatz a=7, b=4, α=65° → sin β=4 sin65°/7≈0,518, β≈31,19°. 3 Münzwürfe: 2·2·2=8 Elementarereignisse. Tetraeder twice: Summe 5 most likely (4 Paare). Kreisdiagramm 12 % → 12·3,6°=43,2°. Klasse [10,20): 10 counts, 20 not.
+- 2. Pfadregel: P(Ereignis) = Summe aller zugehörigen Pfade. Verzweigungsregel: Äste vom selben Punkt together 1.
+### Review day 32 (13:47), 5/5; trainer B36-2 (3/3) – block B36-2 complete (day 32); review (14:06), 5/5
+- Sinussatz: α=70°, β1=50°: β2=130° fällt weg, denn 70°+130°>180° (stumpfe Winkel sind sonst erlaubt). Ergebnismenge Ω als Ereignis = das sichere Ereignis. 9 von 24 → 135° im Kreisdiagramm. «50 bis unter 75» = [50,75). 5x²−3=2x²+4x → 3x²−4x−3=0, b=−4.
+- Tetraeder twice: «Augensumme höchstens 8» ist sicher. Mehrfachnennungen (zusammen 140 %) → kein Kreisdiagramm, Stabdiagramm geht. Klassenmitte 12 bis unter 20: 16. 6−x²+4x=0: a=−1, b=4, c=6. x²+3x−18=0 → −6; 3.
+- Trainer: (−x−4)⁴ → −4(−x−4)³. sin(x²) → 2x cos(x²). x²e^(4x) → 2x e^(4x)+4x² e^(4x).
+## B44-1 Tangentengleichung in vier Schritten, "Die Skater-Rampe" (scenes 1–4, day 32)
+- Tangente = line that touches the curve at a point (like a board lying on it, or riding straight on when you hold the handlebar straight). Berührpunkt P(x0|f(x0)): there curve and Tangente have the same Höhe AND the same Steigung. m = f'(x0).
+- Method: (1) Höhe y0=f(x0) → P. If the point is given, skip this. (2) derive f'(x). (3) m=f'(x0). (4) put P and m into y=mx+b, find b, write t(x)=mx+b.
+- Do not mix: f(x0) = Höhe, f'(x0) = Steigung. From t(x)=5x−3 at x0=2: f(2)=t(2)=7, f'(2)=5.
+- Examples: x² at 3: P(3|9), m=6, 9=18+b → y=6x−9 (meets the y-axis at −9). x²+1 at 2: P(2|5), m=4 → 4x−3. x²+3x at 1: P(1|4), m=5 → 5x−1. m=2 through (3|10): b=4.
+- x³−4x at −3: Höhe −15. 2x²−5 at 1: P(1|−3), slope 4. x⁴−2x³+5 → 4x³−6x². 3x²−8x at 1: m=−2, Höhe −5.
+### B44-1 scenes 5–15, story complete (day 33), 49/49, last 5/5 (exercise, exam, trainer still open)
+- Negative numbers always in Klammern: b = y0 − m·x0. P(−1|1), m=−5: b=1−(−5)(−1)=−4 → y=−5x−4. (−2|1), m=−3: b=−5. x²+5x at −2: P(−2|−6), m=1 → x−4.
+- Higher powers the same: x³+2x at 1: 5x−2. x³+x at 2: m=13 (10 is only the Höhe). x³−4x at 2: f=0, m=8, b=−16.
+- Punkt-Steigungs-Form (fast way): y = f'(x0)(x−x0)+f(x0), then simplify. Before the Klammer always the slope, at the end always the Höhe. (x−x0) = horizontal distance from the Berührstelle; per step of 1 the height changes by m. Same line as with y=mx+b (b is often called q).
+- x³−6x²+9x+1 at 2: f=3, f'=−3 → −3(x−2)+3=−3x+9; meets y-axis at 9 (x=0), x-axis at 3 (y=0). y=2(x−5)+7 at x=6: 9. f(4)=1, f'(4)=−2 → −2x+9.
+- Negative x0: x−(−2)=x+2. y−4=3(x+2) → y=3x+10. x0=−3, Höhe 1, m=2 → 2x+7. Read off y=4(x+3)−5: x0=−3, f(−3)=−5, f'(−3)=4.
+- Backwards (line given, where does it touch?): f'(x) = slope of the line, solve, check the point in the line. 8x−16 at x²: 2x=8, x=4, (4|16). 6x+c at x²+2x: x=2. 2x−9 at x²−4x: x=3 (check −3=−3).
+- Tangente meets the x-axis: put y=0. x² at 3: 6x−9=0 → x=1,5.
+- Estimate roots: f=√x, f'(x)=1/(2√x), x0 = nearest Quadratzahl: t(x)=√x0+(x−x0)/(2√x0). √52: 7+3/14≈7,214 (exact ≈7,211). √27: 5+2/10=5,2. √102: 10,1. √15: 4−1/8=3,875 (left of 16 → subtract).
+- Newton-Verfahren, when f(x)=0 cannot be solved: use the Tangente instead of the curve. Start with an estimate x_n; where the Tangente t(x)=f(x_n)+f'(x_n)(x−x_n) meets the x-axis is the better estimate: x_(n+1) = x_n − f(x_n)/f'(x_n). (From 0=f(x_n)+f'(x_n)(x_(n+1)−x_n).) Does not work if f'(x_n)=0: Tangente flat, never meets the axis, dividing by null.
+- x_n=5, f=6, f'=3 → 3. x²−3: start 2 → 1,75 (√3≈1,732); start 1 → 1−(−2)/2=2. x²−7, start 3: 3−2/6≈2,67 (√7≈2,65).
+- Waagrechte Tangente: f'(x0)=0, equation y=y0 (only the height; x=x0 would be vertical). At Hochpunkt, Tiefpunkt and Sattelpunkt. x²−4x+7: x=2, y=3. x²−10x+30: x=5, y=5. x³−27x: 3x²=27, x=−3 and 3.
+- Typical mistake: taking f(x0) as the slope. It is always f'(x0).
+### Review "What do you still know?" day 33 (09:10), 5/5
+- 5 red, 3 blue, three draws ohne Zurücklegen, exactly one blue: 3·(3·5·4)/(8·7·6)=15/28. Münze chooses urn (2/5 or 3/4 red): 0,2+0,375=0,575. Glücksrad 3 colours, 3 times: 27 Pfade. a/sin α = 2R. c=6, γ=25°, β=100°: α=55°, a=6 sin55°/sin25°≈11,63.
+### B44-1 exercise (3/3), exam passed (20/20) (day 33); trainer still open
+- Exercise "set m and q so that the line touches": x²/2+x−5/2 in P(−2|−2,5): f'=x+1, m=−1, y=−x−4,5. −x²/2−x+1/2 at 0: m=−1, y=−x+0,5. x²/2+x−1/2 in P(1|1): y=2x−1.
+- Exam types: −x²+4x at 3: P(3|3), m=−2, y=−2x+9, meets x-axis at 4,5. ½x² at 4: 4x−8. x³ at 1: 3x−2. x⁴ at 1: 4x−3. 2x²−x at −1: −5x−2. −2x² at 1: −4x+2. y=4x−4 touches x² at (2|4). −2x²−5x−3 at 3: m=−17, −17x+15. x²+2x−3: waagrechte Tangente y=−4. x³−5x²+3x+5 at 2: m=−5, −5x+9. P(−1|−6), m=−2: −2x−8.
+- Mistake to spot: x²−3x at 1 written as −2(x−1)−1: slope and Höhe swapped; right: −1(x−1)−2 = −x−1.
+### Repetition day 33: B32-1 (3/3), explain B36-1 (2/2), B49-2 lines (2/3), reviews (10:07, 10:29) 10/10
+- 0,5|x²−1|+1: Betrag folds a piece of the parabola up, Knick at −1 and 1, no derivative there; slopes −2 at −2, 0 at 0, 2 at 2. 0,5|x+2|−2: Knick at −2 (left −0,5, right 0,5), stetig but not ableitbar.
+- Stetig = draw without lifting the pen; differenzierbar = also without Knick. Differenzierbar → always stetig, not the other way round.
+- ∫₀¹ x² dx with Obersummen: O_n = 1/n³·(1²+…+n²) = 1/n³·n(n+1)(2n+1)/6 = (2n²+3n+1)/(6n²) = 1/3+1/(2n)+1/(6n²) → 1/3. ∫₀¹ x dx: O_n = 1/n²·(1+…+n) = 1/n²·n(n+1)/2 = (n+1)/(2n) = 1/2+1/(2n) → 1/2 (triangle, base 1, height 1). Wrong: replacing the Klammer by n² (they are n different numbers).
+- sin90°=1 but sin60°+sin30°≈1,37 and sin45°+sin45°≈1,41: sin(α+β) is not sinα+sinβ; with an angle 0° it fits by chance. arcsin0,6≈0,64 (RAD; 36,87 in DEG). arccos gives only one solution (Hauptwert), there are more. Triangle (2|1),(8|1),(2|5): det 24, area 12.
+### Trainer B44-1 (3/3) – block B44-1 complete (day 33); reviews day 33 (11:01, 11:21, 11:45), 15/15
+- Trainer: P(2|6), m=−3: −3x+12. 3x²+24x+51: waagrechte Tangente at x=−4, y=3. x³−6x²−x+5 at 2: m=−13, −13x+13.
+- Paths: Rot 0,7: R–B–R = 0,7·0,3·0,7=0,147. Urn 2 green, 4 red, two draws ohne Zurücklegen, exactly one green: 8/30+8/30=8/15. "First to two Sätze" (0,6; after own win 0,7; after the other's win 0,4): MM 0,42 + MJM 0,072 + JMM 0,112 = 0,604.
+- Triangle (2|1),(6|4),(1|5): det 19, area 9,5. det of (3,2),(4,5)=3·5−2·4=7 (über Kreuz). (0|2),(3|3),(9|6): det 3, not on one line.
+- Height of the point at α+β on the Einheitskreis = Sinus. Summenformel holds for all angles (only the drawing needs spitze). sin(β−α)=−sin(α−β).
+- Kosinussatz: a=6,b=9,γ=50°: c≈6,90. b=4,c=7,α=110°: cos negative, so it is added, a≈9,17. Korrekturteil 2ab·cos γ: 4, 5, 60° → 20; at 90° it is 0.
+- Merkmal with real numbers as values = quantitativ (distances mean something). 20,5 % → 0,205·360°=73,8°.
+## B45-1 Was ist eine Stammfunktion?, "Die Spur zurück" (day 33, scenes 1–6 of 15)
+- Goal: go back from Geschwindigkeit to Weg = undo the Ableiten. Definition: F is a Stammfunktion of f if F'(x)=f(x). Test: always derive the big F and compare with f, never derive f.
+- Examples: x⁴/4+5 for x³ (yes). x⁶−3 is NOT one of x⁵ (F'=6x⁵, six times too much; right 1/6·x⁶−3). x³ is not one of x² (3x²); 1/3·x³ is.
+- Ableiten: exponent to the front as factor, exponent −1; factors stay, single numbers fall away, sums part by part. 2x³+5x²−4 → 6x²+10x. F=3x⁴−2x²+8 → f=12x³−4x. A term like +20x does not fall away (gives 20); 2x²+x is no Stammfunktion of 4x, 2x²−9 is.
+- Constant never disturbs: 1/3·x³+1 and 1/3·x³−2 both have x². So there are unendlich viele Stammfunktionen: 1/3·x³+C for every C ∈ ℝ. Picture: same steepness at every x, only the height differs.
+- Find a factor: F=a·x³ for 6x²: 3a=6, a=2.
+- Satz: two Stammfunktionen F1, F2 of the same f differ only by a constant: (F2−F1)'=f−f=0, and a function with derivative 0 on a whole Intervall is konstant. x+4 and x for f=1: difference 4. (x⁴/4+5)−(x⁴/4−3)=8. x³+2 minus x³+c = 9 → c=−7.
+- Why konstant: Mittelwertsatz: between a and b there is a place c with f(b)−f(a)=f'(c)·(b−a) (slope there = mittlere Steigung (f(b)−f(a))/(b−a)). If f' is 0 everywhere, the right side is 0, so f(b)=f(a) for all places.
+- Mittelwertsatz with numbers: f(1)=4, f(5)=4 → f'(c)=0 at at least one place (f need not be konstant!). f(2)=1, f(6)=13 → f'(c)=12/4=3 somewhere between.
+- Difference known at one place = known everywhere: F(2)=1, G(2)=4 → G(x)=F(x)+3. F(1)=6, G(1)=4 → G(9)−F(9)=−2. F(0)=−3, G(0)=5, F(10)=20 → G(10)=28.
+### B45-1 scenes 7–15, story complete (day 33), 49/49, last 5/5
+- Notation: ∫f(x)dx = F(x)+C = unbestimmtes Integral = Menge ALLER Stammfunktionen. f(x) = Integrand (between ∫ and dx), x (after the d) = Integrationsvariable, C = Integrationskonstante. ∫x²dx=1/3·x³+C; ∫5t³dt=5/4·t⁴+C (Integrand 5t³, variable t).
+- Find F (rückwärts ableiten): exponent +1, then divide by the NEW exponent. Factors stay, sums part by part, a number gets an x. 5x³−2 → 5/4·x⁴−2x. 8x³+5 → 2x⁴+5x. 10x⁴−6x → 2x⁵−3x². Forgot to divide? Probe shows it: (5x⁴)'=20x³, four times too much.
+- Sinus/Kosinus: (sin x)'=cos x, (cos x)'=−sin x. So Stammfunktion of cos x is sin x, of sin x is −cos x. 3sin x+10x → −3cos x+5x². 6cos x−sin x → 6sin x+cos x. 4sin x+3 → −4cos x+3x.
+- Fix C with one point: 1. family F(x)+C, 2. insert the point, 3. solve for C. f=4x−1, F(2)=3: 2x²−x+C, 6+C=3, C=−3. f=2x, F(3)=5: C=−4. f=6x², F(1)=5: C=3. f=2x−5, F(4)=1: x²−5x+C, C=5, F(2)=−1. If all terms have an x: C=F(0).
+- Falle: sin x·cos x has the Stammfunktionen ½sin²x and −½cos²x. Both right, but not equal: they differ by the constant ½ (½sin²x=−½cos²x+½). Leaving out C gives wrong conclusions. (x+1)² and x²+2x: difference 1. Two different looking answers: derive both, each must give f (values at 0 or Nullstellen say nothing).
+- From the graph: height of f = slope of F. Area under f between two places = Änderung of F; below the x-Achse it counts negative (F falls). Area 5 below: F sinks by 5 (the value of F is not known from that).
+- Rectangles: F(0)=1, height 2 from 0 to 3, −1 from 3 to 5: F(3)=7, F(5)=5. F(0)=2, height −3 from 0 to 4: −10. F(0)=4, height 5 on 0–2, −2 on 2–6: F(6)=4+10−8=6.
+- Slanted f: Dreieck ½·g·h, Trapez = mittlere Höhe · Breite. Height 1 to 3, width 2: 4. Height 2 to 6, width 3: 12. f=x−2, F(0)=3: F(2)=1, F(4)=3. f=x+1, F(0)=2: F(4)=2+12=14.
+- Which picture shows F: only the sign of f counts. f above the axis: F steigt (also if f itself falls); below: F fällt. f crosses the axis: F has an Extrempunkt: + to − Hochpunkt, − to + Tiefpunkt. x²−4: Hochpunkt −2, Tiefpunkt 2. x²−9: Hochpunkt −3, Tiefpunkt 3. Nullstellen of F say nothing (+C shifts up/down).
+- Remember page: F Stammfunktion of f ⟺ F'(x)=f(x) for all x in the common Definitionsbereich. A function is konstant exactly when its derivative is 0 everywhere (Beweis: Mittelwertsatz).
+### Review day 33 (12:17), 5/5; repetition B06-1 "Hit the curve" (2/3)
+- Triangle (−1|3),(4|0),(2|6): det 5·3−(−3)·3=24, area 12. sin15°=sin(60°−45°)=(√6−√2)/4≈0,2588. Kosinussatz drawing: h=b·sin γ, piece on the ground x=b·cos γ (b=6, 30°: h=3, x=3√3). Klasse with Mitte 42, Breite 12: [36,48). 2x²+12x=14 → x²+6x=7, add 9.
+- Cubic from Nullstellen + point: a(x−x₁)(x−x₂)(x−x₃), insert the point for a. Zeros −3, 0, 2 through (−2|8): a=1. Berührt at −2 (Klammer twice), schneidet at 2, through (0|−4): 0,5(x+2)²(x−2). Zeros −2, 0, 2, falling at the right end: −x(x+2)(x−2).

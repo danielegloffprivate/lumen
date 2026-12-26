@@ -1355,3 +1355,245 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 ### From recall and "find the mistake" (D30 12:34-13:16)
 - Hydraulische Presse: F2 = F1*A2/A1 (same pressure everywhere, bigger area = bigger force): 140 N, 5 -> 20 cm2: 560 N; 40 N: 160 N; 140 N, 4 -> 80 cm2: 2800 N. Mistake shown: A1 and A2 swapped (result smaller than F1).
 - Proton through 2000 V: 2000 eV (one Elementarladung). Straight wire 8 A, 4 cm: B = 2*10^-7*I/r = 4*10^-5 T = 40 µT. Ray runs back on its own way: Einfallswinkel 0°. 27 km/h = 7.5 m/s.
+## B76 Widerstand aus Material und Geometrie berechnen (rm-physik-physik-39-1; story done D31 10:18, exam open)
+- R = ρ*l/A. ρ (rho) = spezifischer Widerstand, belongs only to the Material, not to length or thickness. l = length in m, A = Querschnittsfläche in mm2, ρ in Ω*mm2/m: then R comes out directly in Ω. (In the rearranging exercise ρ is written k.)
+- Table at 20 °C (Ω*mm2/m): Silber 0.01587, Kupfer 0.01721, Gold 0.02214, Aluminium 0.0265, Wolfram 0.0528, Eisen 0.10 to 0.15, Konstantan 0.5. Glas at least 10^16. Eisen has about 6 to 9 times the R of Kupfer at the same shape (so cables are of Kupfer).
+- Small ρ = good conductor. Kehrwert of ρ = elektrische Leitfähigkeit. Isolatoren (Glas): giant ρ, hardly conduct. Halbleiter (Germanium) lie between.
+- R ~ l: double length, double R. R ~ 1/A: double A, half R. Both doubled: R the same. Length times 3, A times 2: 8 Ω -> 12 Ω. Half length, A times 4: 40 -> 5 Ω.
+- Round wire: r = d/2 first, A = π r^2. Radius is squared: d times 2 = A times 4, R a quarter; d times 3: R a ninth; half d: R times 4 (2 -> 8 Ω).
+- Cable: current goes there and back, so wire length = 2 times the cable length (20 m cable = 40 m wire). Forgetting it gives half the true R.
+- Examples: Kupfer 100 m, 1.5 mm2: 1.15 Ω; 50 m, 2.5 mm2: 0.34; d 2 mm, 60 m: 0.33; d 3 mm, 100 m: A 7.07, 0.24; cable 20 m, d 1.5 mm: A 1.77, 0.39. Konstantan 12 m, 0.25 mm2: 24 Ω. Aluminium 200 m, 4 mm2: 1.325; 150 m, 2.5 mm2: 1.59; lamp 80 m away, 5 mm2: l = 160 m, 0.85 Ω.
+- Rearranging: both sides times A: R*A = ρ*l. Then l = R*A/ρ (divide by ρ), A = ρ*l/R (divide by R), ρ = R*A/l (divide by l). Allowed R halved: A doubled.
+  Konstantan 0.1 mm2, 30 Ω: 6 m; 0.5 mm2, 20 Ω: 20 m. 100 m, at most 0.5 Ω: Aluminium 5.3 mm2, Kupfer 3.4 mm2 (conducts better, thinner is enough). Kupfer 50 m, at most 0.2 Ω: 4.3 mm2.
+- Unknown metal: calculate ρ, compare with the table: 100 m, 1 mm2, 1.587 Ω: 0.01587 Silber; 50 m, 0.5 mm2, 2.65 Ω: 0.0265 Aluminium; 20 m, 2 mm2, 0.1721 Ω: Kupfer.
+- SI: 1 Ω*mm2/m = 10^-6 Ω*m, because 1 mm2 = 10^-6 m2. Kupfer 1.721*10^-8 Ω*m. Backwards divide by 10^-6: 2.65*10^-8 Ω*m = 0.0265. All in SI (A in m2): just put in: 1.5*10^-7*20/(4*10^-6) = 0.75 Ω.
+- Temperature: ρ(T) = ρ(T0)*(1 + α(T - T0)), T0 = 20 °C; same shape: R changes in the same ratio: R = R20*(1 + α*ΔT). α = Temperaturkoeffizient, Kupfer 3.9*10^-3 1/K. Only the difference to 20 °C counts.
+  10 Ω at 70 °C: 11.95; 20 Ω at 120 °C: 27.8. Backwards: 59.75/50 = 1.195, α*ΔT = 0.195, ΔT = 50 K, so 70 °C.
+- Why: in a warm metal the atoms vibrate more strongly and hinder the electrons, ρ rises. Kaltleiter: α positive, R rises when heated (metals), conducts better cold. Heissleiter: α negative, R falls (1000 Ω at 20 °C, 300 Ω at 60 °C); heated at fixed voltage the current rises. Konstantan: α almost zero (0.05*10^-3 1/K), R stays nearly the same: exact Messwiderstände.
+### From recall (D31 09:10-10:02)
+- Geostationärer Satellit: over the equator, Umlaufzeit = one Sterntag, seems to stand still. 60 000 services/1200 = 50 people. Fermi question = data missing, must be estimated (pizzas in Zürich).
+- "Tee enthält Wärme" is wrong: Wärme = Prozessgrösse; stored is innere Energie. ΔU = Q + W. 0.5 kg Al, 100 to 20 °C: 36 kJ. Stove higher while boiling: more steam, still 100 °C.
+- 40 µT, current times 3, distance times 2: 60 µT. Air coil 500 turns, 25 cm, 3 mT: I = B*l/(µ0*n) = 1.2 A. n = c0/c = Brechungsindex. Rippled lake: surface not smooth, light goes in many directions, no mirror image (law still holds at every spot).
+### For B76 (rearranging 3/3, exam 19/19, trainer 3/3 on D31, block complete)
+- Konstantan 0.2 mm2, 10 Ω: 4 m; 0.3 mm2, 34 Ω: 20.4 m; 1 mm2, 7 Ω: 14 m; 10 m, 1 mm2: 5 Ω. Aluminium 400 m, at most 2 Ω: 5.3 mm2; 1000 m, 2.5 mm2: 10.6 Ω. Kupfer d 1 mm, 50 m: 1.10 Ω; l 0.05 m, r 2 mm: 6.85*10^-5 Ω; 1 m, 1 mm2: 0.01721 Ω. 10 m, 1 mm2, 0.528 Ω: Wolfram.
+- 9 m, 2 mm2, 3.6 Ω: ρ = 0.8; 6 m, 2 mm2, 2.4 Ω: 0.8. Kupfer at 70 °C: ρ = 0.0206. Kupferspule 1 Ω at 20 °C: 1.078 Ω at 40 °C.
+### From recall (D31 10:59-11:04)
+- 0.4 kg Eis schmelzen: Q = m*L_s = 133.6 kJ. Diamant: n = c0/c = 3/1.24 = 2.42 (powers of ten cancel). Reflexionsgesetz, most common mistake: angle measured to the surface instead of to the Lot.
+### From recall (D31 11:10-11:15)
+- Freezing: 1002 kJ set free, L_s 334: m = Q/L_s = 3 kg. Luft -> Wasser: zum Lot hin (n: Luft 1.0003, Glas about 1.5; into the bigger n to the Lot, into the smaller n away from it). Atom 200 m: Kern 2 mm. 200 N on 4 cm2 (= 0.0004 m2): 500 000 Pa. 6 km / 400 m = 15 rounds.
+## B77 Die Kraft auf den Leiter: Betrag und Richtung (rm-physik-physik-42-1; story done, exam open)
+- Leiterschaukel in a Hufeisenmagnet: current on, it swings out. On each moving electron acts a Lorentzkraft; the force on the wire = sum of the Lorentzkräfte on the moving Ladungsträger. No current: no force, even with a stronger magnet (the magnet does not attract Kupfer).
+- Perpendicular to the field (maximum): F = I*l*B. B = magnetische Flussdichte (strength of the field, tesla T); l = ONLY the piece of the wire in the field. Broader magnet, same field strength: only l grows. 2 A, 5 cm, 0.4 T: 0.04 N; 5 A, 10 cm, 0.3 T: 0.15 N; 3 A, 8 cm, 0.5 T: 0.12 N; cable 1 m, only 6 cm in the field, 5 A, 0.2 T: 60 mN.
+- F proportional to I, l and B; several changes: multiply the factors (I times 3, l times 2: 6 times; I times 4, l half: 2 times).
+- Single charge, perpendicular to the field: Lorentzkraft F = Q*v*B; double v: double F. 0.004 C, 50 m/s, 0.3 T: 60 mN.
+- Derivation: t = l/v; I = Q/t = Q*v/l, so Q*v = I*l; put into F = Q*v*B: F = I*l*B. 0.1 m, 2 A: Q*v = 0.2 C*m/s; 20 cm, Qv = 0.6: I = 3 A.
+- Oblique: F = I*l*B*sin(α), α = angle between Leiter and Feldlinien; only the part across the field counts (l*sin α). 90°: maximum (sin = 1); 30°: half; 45°: about 71 %; 0° (parallel to the field lines): F = 0 although a current flows. 4 A, 0.5 m, 0.2 T, 30°: 0.2 N; 6 A, 25 cm, 0.4 T, 30°: 0.3 N; 2 A, 50 cm, 0.6 T, 45°: 0.42 N; 5 A, 0.2 m, 0.5 T, 30°: 0.25 N.
+- Backwards: B = F/(I*l) (this is also the definition of B, measure F with a Kraftmesser); I = F/(l*B); l = F/(I*B). First convert cm, mT, mN into m, T, N. 0.012 N, 3 A, 0.08 m: 0.05 T; 0.06 N, 2 A, 0.1 m: 0.3 T; 0.09 N, 3 A, 15 cm: 0.2 T; 0.02 N, 0.1 m, 0.05 T: 4 A; 30 mN, 20 cm, 50 mT: 3 A.
+- Unit: 1 T = 1 N/(A*m) = 1 V*s/m2 (because 1 V*s = 1 N*m/A). T*A*m = N.
+- A straight wire has a field itself: B = µ0*I/(2*pi*r), so r = µ0*I/(2*pi*B), µ0 = 4*pi*10^-7 (µ0/(2 pi) = 2*10^-7). 3 A, 30 µT: r = 0.02 m; 6 A, same B: 0.04 m (r proportional to I).
+- Leiterrahmen: wire wound n times round a rectangle, lower side of width b perpendicular in the field: F = n*I*b*B (forces add up); B = F/(I*n*b); n = F/(I*b*B). 20 turns, 0.5 A, 4 cm, 0.1 T: 0.04 N (60 turns: 0.12 N); 100 turns, 0.3 A, 5 cm, 0.2 T: 0.3 N; 0.24 N, 0.5 A, 6 cm, 0.2 T: 40 turns.
+- Direction, Drei-Finger-Regel (UVW): thumb = Ursache (movement), Zeigefinger = Vermittlung (field, N to S), Mittelfinger = Wirkung (force). LEFT hand: electrons (minus to plus). RIGHT hand: positive charges and technische Stromrichtung (plus to minus). Both give the same force direction.
+- Reverse current OR field: force reverses. Reverse both: force as before.
+- Drawing: circle with Kreuz = feathers of an arrow, field into the sheet (away from me); circle with Punkt = arrow tip, field out of the sheet (towards me).
+- Field INTO the sheet: force = current direction turned 90° gegen den Uhrzeigersinn (current right: up; up: left; left: down). Field OUT: 90° im Uhrzeigersinn (current right: down).
+- On Häuschenpapier, field into the sheet: swap both numbers, the new right-number gets a minus. Current 3 right 1 up: force 1 left 3 up; 2 right 3 up: 3 left 2 up.
+### From recall (D31 11:24-12:46)
+- Heizkurve: the flat piece at 100 °C is longer (2257 against 334 kJ/kg, nearly 7 times). 0.5 kg water 20 °C, evaporate all: 167.2 + 1128.5 = 1295.7 kJ. 1 kg ice gets 200 kJ (< 334): ice and water at 0 °C. Water of 30 °C to melt 1 kg ice: 334/125.4 = 2.66 kg. ΔT = (Q - m*L)/(c*m).
+- Snellius n1 sin α = n2 sin β (1621), angles to the Lot: air to water 50°: 35.2°; 35° to the glass surface = 55° to the Lot: 33.1°; glass 1.5 to water 35°: 40.3° (away from the Lot); perpendicular: no bend.
+- Kork 0.2 g/cm3 = 200 kg/m3, 0.05 m3: 10 kg. Mg instead of mg: factor 10^9. 60 sheets of 1.5 mm: 0.09 m. 1.5 dm3 = 1500 cm3.
+### For B77 (Vector route 3/3 on D32; exam and trainer still open)
+- The force is always perpendicular to the wire AND to the field; field exactly along I: force zero. Drawn: into the sheet, I 2 right 1 up: F 1 left 2 up. Out of the sheet: swap both numbers, the new up-number gets a minus: I 2 right 3 up: F 3 right 2 down; I 2 right 1 down: F 1 left 2 down.
+- Turned wire: half of the biggest force at 30° to the field lines (sin = 0.5).
+### From recall and returns (D32 09:06-09:45)
+- Forgetting the Schmelzwärme of the ice in a drink: calculated Mischungstemperatur too hoch (melting takes much heat from the water). Balance: m_W c (T_W - T_m) = m_E L_s + m_E c (T_m - 0); the second part because the Schmelzwasser warms up too.
+- 0.5 kg Aluminium 100 to 20 °C: 36 kJ. Ice 0 °C to warm water: ADD both: 2 kg to 30 °C: 668 + 252 = 920 kJ; 6 kg to 40 °C: 3012 kJ; 4 kg to 30 °C: 1840 kJ (c = 4.2).
+- Coulomb: 3 and 5 µC, 10 cm: 13.5 N; 4 and 2 µC, 40 cm: 0.449 N; 2 and 1 µC, 5 cm: 7.19 N.
+- Strom mal Zeit = Ladung (derived). Mm to mm: 10^9. 10^-7 m = 100 nm. 480*10^-6 = 4.8*10^-4. ln(e^5) - ln(e^2) = 3. 200 l = 0.2 m3. 9 V/30 mA = 300 Ω. 7^x = 200: x = ln 200/ln 7 = 2.72. Naturkonstante: everywhere the same, does not wear out.
+- Well insulated rooms: air several times a day. Plattenkondensator = two charged plates, between them approximately a homogenes Feld. Feldliniendichte = how close the lines lie.
+### From recall, "Explain" B76, curves and rearranging (D32 09:46-10:41)
+- n in Mol = Stoffmenge. Candela = unit of the Lichtstärke (the source), Lux = Beleuchtungsstärke (on the table). Units named after persons have a capital letter (K, A). Exactly fixed: e = 1.602176634*10^-19 C; 3.00*10^8 m/s is only rounded, g depends on the place.
+- Areas: factor squared: 30 cm2 = 0.003 m2. Rain: area times height in m: 20 m2, 5 mm: 100 l; 8000 m2, 5 mm: 40 000 l. 0.05 µF = 50 nF; 0.4 µF = 4*10^-7 F.
+- 3000 Zerfälle per minute = 50 Bq (Bq only for Zerfälle, Schwingungen in Hz). Same Gray from different Strahlung: Sievert can differ.
+- E = U/d: 120 V, 4 mm: 30 000 V/m. 400 mA for 2 s: 0.8 C = 5*10^18 electrons (N = Q/e).
+- (10^-3)^2 = 10^-6. 0.05*10^7 = 5*10^5 (Vorzahl bigger, exponent smaller). 9*10^-2/(3*10^-7) = 3*10^5. 5 km = 50*10^5 mm.
+- 4^x = 60: x = ln 60/ln 4 = 2.95 (ln 60 - ln 4 is wrong, that is ln(60/4)). 5e^(2x) - 3 = 42: e^(2x) = 9, x = ln 9/2 = 1.10. 2e^(3x+1) = 40: x = (ln 20 - 1)/3 = 0.67. Growth B = A*e^(k*t): Verdopplungszeit t = ln 2/k, double k: half the time. 6 % per year: 1.06^x = 2, x = ln 2/ln 1.06 = 11.9 years.
+- Curves: v0 or s0 = value at t = 0, slope = a (v-t) or v (s-t). s-t line falls = moves backwards. From rest: double time, 4 times the way. s-t parabola starting at 20 m, after 2 s 8 m more: 1/2*a*4 = 8, a = 4 m/s2. Train v0 = 20 m/s, 88 m in 4 s: mean speed 22, so end speed 24, a = 1 m/s2 (way = area under the line).
+- B = µ0*n*I/l for n: times l, then divide by (µ0*I): n = B*l/(µ0*I).
+- α (Temperaturkoeffizient) = by what part ρ changes per kelvin.
+### From recall, "Guess first" and "Explain" B75 (D32 10:42-11:43; B77 exam still open)
+- Constant instead of Urkilogramm: does not change, valid everywhere (a cylinder can change or get lost). 77.15 K = -196 °C. 15 cm per year = 1.5*10^8 nm/3.15*10^7 s = 4.8 nm/s. 0.06 nF = 6*10^-5 µF (6*10^-11 F = 6*10^(x-6) F). log_a x = ln x/ln a: a^y = x, ln on both sides, Potenzregel ln(a^y) = y*ln a, then divide.
+- E = k*Q/r^2: 1 nC, 10 cm: 899 V/m; 8 nC, 50 cm: 288 V/m. Plates 4 cm, 8000 V, 10 nC: E = 200 000 V/m, F = q*E = 2 mN. Plates closer at the same voltage: stronger field.
+- Snellius air to: Plexiglas (1.49) 80°: 41.4°; Fensterglas (1.5) 45°: 28.1°; Diamant (2.42) 40°: 15.4°. Denser: towards the Lot; that is why a lake looks shallower than it is.
+- Vectors: missing second command = goal minus first: (6,4) - (2,7) = (4,-3). |3a| = 3*|a| (√5: 3√5 = √45). |(-8,15)| = 17. Position = start + t*v, per component: y = 1 + 3*4 = 13. From (2,3) to (12,-1) with (2.5,-1): 4 s (both components must give the same time).
+- s = 3t^2 - 5t + 4: v = 6t - 5. s = t^2/2 - 3t + 8: v = t - 3 (constant = only start place). s = t^2 + 5t: a = 2 always. s parabola: v straight line, its slope is a. Secant slopes 7.5; 7.05; 7.005 go to 7.
+- a = second derivative of the place. Faster and faster: a and v same sign (rolling backwards faster: a negative). Real start: a first above the mean, later below; only at constant a are mean and momentary value equal. Slope in v-t = a.
+- 60 km at 30 and 60 km at 60 km/h: 120/3 = 40 km/h, not 45 (total way/total time).
+- Same dimension: made of the same Basisgrössen, but not the same kind (Drehmoment, Energie: M L^2 T^-2), so not sure one may add them. v^2 = 2*a*s fits by dimension. Different dimensions: formula surely false. In exp, log, sin only dimensionslose Grössen.
+- Masche = closed way round in a circuit; Maschenregel: sum of all voltages in a Masche is zero.
+- Rope round the equator lifted by h everywhere: longer by 2*pi*h, the Earth's radius cancels (3 m: 18.8 m; a football the same). Wheel turns per minute = way per minute/(pi*d): 70 cm, 30 km/h: 500 m/2.2 m = 227; 20 km/h: 152.
+### From recall, derivation B12-ish (05-4), "find the mistake" 47-1/37-1 and "Explain" 47-2 (D32 11:52-12:47; B77 exam still open)
+- Momentary speed from s = c*t^2, step by step: (1) write [s(t0+Δt) - s(t0)]/Δt, (2) put in the law: [c(t0+Δt)^2 - c*t0^2]/Δt, (3) multiply out with the mixed term: c*t0^2 + 2c*t0*Δt + c(Δt)^2 - c*t0^2, (4) take together, cancel Δt: 2c*t0 + c*Δt, (5) Δt towards 0: v = 2c*t0. t^2 at 2: 4 m/s; 2t^2 at 6: 24+2Δt, 24 m/s; 4t^2 at 6: 48 m/s. Mistakes: forgetting the mixed term; s(t0+Δt) - s(t0) is NOT s(Δt).
+- Best second point for a secant: the smallest Δt (4.001 s for t = 4 s); Δt = 0 itself is not possible. v = t^2+t at 2: 5.1; 5.01; 5.001 go to 5 m/s2.
+- Vectors: 5 m/s east + 5 m/s west = zero vector, stays in place (Pythagoras only for perpendicular arrows). Angle with the Waagrechte: leave out the minus: (-4,3): tan^-1(3/4) = 36.9°. v = 10, vx = 8: first vy = √(100-64) = 6, then tan^-1(6/8) = 36.9°. Stages 6 and 11 km: least distance 11 - 6 = 5 km. Boat (3,5) + current (1,-2) = (4,3): 5 m/s. Child 2 m/s = 7.2 km/h against a 90 km/h train: 82.8 km/h.
+- Average speed = mean of the two speeds only if both parts take equally long (not equally far).
+- v = t^2-6t+15: a = 2t-6, a(1) = -4 m/s2. v = t^2-6t+10 at 3 s: a = 0 but v = 1 m/s: a = 0 does not mean standing still.
+- exp(t/T) allowed (pure number), exp(t) and log(x*t) not. Part of a part: multiply: 0.6*0.25 = 15 %. 400 g with 5 m/s2: 0.4*5 = 2 N. 5 m in 2 s from rest: 45 m in 6 s (3^2 = 9 times). v from 6 to 14 m/s in 5 s: 30 + 20 = 50 m.
+- Only measured values limit the accuracy; counts and fixed constants are exact.
+- Neutrons N = A - Z (A counts protons and neutrons together): C-14: 8; Na-23: 12.
+- Time in seconds for P = W/t and I = Q/t: 6000 J in 2 min: 50 W; 15000 J in 10 min: 25 W; 3750 C in 5 min = 300 s: 12.5 A (min to s: number gets bigger, times 60).
+- Reichweite = distance over which a force noticeably works (Kernkraft about 1 fm). Coulomb-Kraft: electric force; between protons repelling, large Reichweite.
+### From recall and returns: Explain 32-1, trainers 37-2 and 45-1, "find the mistake" 09-2, quiz 44-1, "Guess first" 09-1 (D32 12:48-13:43; B77 exam still open)
+- Particle charge in e = protons minus electrons (19 p, 18 e: +1). Number of extra electrons n = |Q|/e: 6.248*10^-18 C: 39.
+- Mirror: angle to the surface 85° = 5° to the Lot, so 10° between the two rays. Backwards: 126° between the rays: half = 63° to the Lot, 27° to the surface.
+- g/cm3 to kg/m3: TIMES 1000 (mistake: dividing). 8.9 g/cm3, 0.7 m3: 8900*0.7 = 6230 kg; 7.9 g/cm3, 0.2 m3: 1580 kg. V = m/ρ (mistake: ρ/m): 500 kg, 2500 kg/m3: 0.2 m3.
+- Längswelle: Schall (air, water), P-Welle, push through a chain of people. Querwelle: string (Saite), rope shaken sideways, La-Ola, light. The Störung/energy travels on, the particles only swing about their Ruhelage.
+- Weight elsewhere: mass stays, F = m*g changes. Moon 1.62: 50 kg 81 N, 75 kg 122 N; Mars 3.71: 60 kg 223 N.
+- Bracket: 8.215(4) mm = ± 0.004 mm. 9.8 + 0.45 = 10.3 (sum: Nachkommastellen, not significant digits). 6 rods of 2.35 m: 14.1 m (the 6 is exact). Circle d = 24 cm: 75 cm.
+- Upper bound of a fraction: top big, bottom small (many pianos, few pianos per tuner). Estimate is not enough for the dose of a strong medicine.
+- s-t curve falling and getting steeper: v negative, car gets faster (backwards). Parallel v-t lines: same acceleration. Same a: difference of v stays the same.
+- Way = areas in v-t: to 12 m/s in 6 s, 20 s constant, 4 s braking: 36 + 240 + 24 = 300 m. From rest: s = 1/2*a*t^2, only the time is squared: a = 4, 5 s: 50 m.
+### For B77 (exam 19/19 on D33; trainer still open)
+- 5 A, 20 cm, 50 mT, 30°: 25 mN. 6 A, 10 cm, 310 mT: 186 mN. 180 mN on 5 A, 30 cm: B = 120 mT. Frame 50 turns, 0.4 A, 3 cm, 0.2 T: 0.12 N; 40 turns, 2 A, 2 cm, 120 mT: 192 mN. I and B doubled, l halved: F doubles.
+### From recall and trainer 51-2 (D33 09:32-09:55)
+- Kernkraft between neighbouring protons about 20 000 N, Coulomb-Kraft about 100 times weaker: 200 N.
+- Differenzenquotient of s = 2t^2 at 5: (50 + 20Δt + 2Δt^2 - 50)/Δt = 20 + 2Δt. Dividing by Δt is allowed because without the 50 every term on top contains Δt, and as long as Δt is not zero.
+- In Reihe 10 and 40 Ω at 25 V: 0.5 A, 20 V at the 40 Ω (bigger resistor, bigger voltage).
+- Horizontal line: in s-t standing still, in v-t constant speed: look at the axis first. Pull strong first, then weaker: v-t steep first, then flatter.
+- Ring that stands off by h all round a tank: longer by 2*pi*h, the tank radius drops out (20 cm: 1.26 m).
+- 0 to 54 km/h in 5 s: 15/5 = 3 m/s2. Start 8 m/s, 55 m in 5 s: mean 11, end 11 + 3 = 14 m/s.
+- Dehnung: 6 mm on 2 m: 0.3 %; at most 0.3 % of 1 m: 3 mm. Resistance from each pair of values: 440 V, 8 A: 55 Ω (at 200 V, 4 A: 50 Ω).
+### For B77 (trainer 3/3 on D33, block complete)
+- 8 A, 50 cm, 130 mT: 520 mN. 4 A, 30 cm, 450 mT, 15°: 540*sin 15° = 139.76 mN. Frame 40 turns, 4 A, 8 cm, 180 mT: 2304 mN. (I in A times l in m times B in mT gives mN directly.)
+### From recall, "Explain" B73 and Vector route B28-ish (13-1) (D33 09:56-10:45)
+- Mischungsmethode = find a Grösse such as q_S from the Energiebilanz of a mixing experiment.
+- Measured to the mm: the Umfang pi*d is not more exact than the measurement. 4167.3 taxis from an estimate: say "rund 4000". 25.1 cm + 3.27 cm = 28.4 cm.
+- Way driven = sum of all areas in v-t without sign: 5 s at 4 m/s, 3 s at -3 m/s: 29 m driven, 11 m from the start.
+- Balance with unequal arms: 5 kg at 10 cm, at 25 cm 2 kg. m_s = m_t: twice as heavy = twice as träge; scale 4 kg, 10 N: 2.5 m/s2.
+- m-V diagram: slope = density (100 g/40 cm3 = 2.5). Swims in water if density under 1 g/cm3 (900 g, 1000 cm3). Gas pressed to a quarter of the volume: density 4 times (1.2 to 4.8 kg/m3). Room 4 m x 3 m, 38.7 kg air at 1.29: 30 m3, 2.5 m high.
+- Without voltage the free electrons move ungeordnet, in no common direction: no Strom. 13 protons, 10 electrons: +3e.
+- I = change of Q per time: 3 to 11 C in 4 s: 2 A; -2 to 10 C in 4 s: 3 A. t = (Q - Q0)/I: 10 to 4 C at -2 A: 3 s. 6 C, -1.5 A, 3 s: 1.5 C left. 150 mA, 5 min: 45 C. Area under I-t = Ladung, also when I changes.
+- v = lambda/T: same lambda, double T: half as fast. Same air, three times f: a third of lambda (1.2 to 0.4 m). 12 m, 5 s: 2.4 m/s = 8.6 km/h.
+- F = m*a with vectors: F is the SUM of all forces; a points in its direction. Add the parts across and up, length by Pythagoras, divide by m: (4|-2) + (4|-4) = (8|-6), 10 N, 2 kg: 5 m/s2.
+## B78 Anwendungen: Motor, Lautsprecher und parallele Leiter (rm-physik-physik-42-2; story done D33, exam and trainer still open)
+- Same force everywhere: a magnetic field presses on a wire with current. On each moving charge acts the Lorentzkraft; all together = force on the Leiter. So the Lorentzkraft also explains the Gleichstrommotor.
+- Elektromotor: current through Leiter in the Magnetfeld, forces turn the Läufer (the turning part). Loop in cross-section: current goes in on one side, out on the other, so the forces are opposite and turn the loop. Motor: elektrische Energie -> mechanische Arbeit.
+- Generator = Umkehrung of the motor: also a Läufer in a Magnetfeld, but turned from outside (water, wind; Windrad): mechanische Arbeit -> elektrische Energie.
+- Elektrodynamische Wandler: Lautsprecher, dynamisches Mikrofon, Drehspulmesswerk (old pointer instrument: the force moves the Zeiger).
+- Lautsprecher: Drahtspule in the field of a magnet, fixed to a thin Membran. Force pushes Spule and Membran back and forth, the Membran moves the air = sound. Current changes direction -> force changes direction -> back and forth; the magnet stays the same (not switched, not heat).
+- NOT this force: Tauchsieder, Glühbirne (Wärmewirkung of the current); Akku, Kondensator, Solarzelle (store or deliver energy); Wienfilter (Geschwindigkeitsfilter: deflects single Ionen that fly freely through an electric and a magnetic field), no elektrodynamischer Wandler.
+- Homopolarmotor: current through a conducting Scheibe, Magnetfeld senkrecht to the current: the Scheibe turns. Needs both current AND field. Force stands senkrecht on current and field. Reverse only the field: turns the other way.
+- Experiments: Stromwaage (measure the force), Leiterschaukel (show it).
+- Goal: list at least 5 uses: Motor, Lautsprecher, dynamisches Mikrofon, Drehspulmesswerk, Homopolarmotor (also: parallel cables).
+- Parallele Leiter: same current direction -> Anziehung; opposite -> Abstossung (with charges it is the other way round). Both forces are always equally big.
+- Force per metre: F/l = (mu_0/(2*pi)) * I1*I2/r, with mu_0/(2*pi) = 2*10^-7 N/A2; r = distance in m, currents in A, result N/m. Whole force: times the length l.
+- Examples: 10 A, 10 A, 0.05 m: 4*10^-4 N/m. 5 A, 5 A, 0.1 m: 50 uN/m. 20 A, 15 A, 3 cm: 2 mN/m. 20 A, 5 A, 2 cm, 3 m long: 3 mN. 30 A, 10 A, 4 cm, 5 m long: 7.5 mN.
+- Factors: F/l proportional to I1 and to I2, inverse to r. One current x2: x2; both x2: x4; double r: half; half r: double. Several changes: multiply the factors. Both currents x3 and r x3: 3*3/3 = 3. 80 uN/m, one current x3, r x2: 120 uN/m.
+- Find a current: I2 = (F/l)*r/(2*10^-7*I1). 60 uN/m, 0.1 m, 6 A: 5 A; with I1 = 12 A: 2.5 A.
+- Find the distance: r = 2*10^-7*I1*I2/(F/l). 10 A, 8 A, 4*10^-4 N/m: 0.04 m; half the force: 0.08 m. 5 A, 12 A, 2*10^-4 N/m: 6 cm.
+- Old Ampere (1948 to 2019): two infinitely long Leiter, 1 m apart, 1 A each, attract with 2*10^-7 N per metre (10 m: 2 uN). Since 2019 defined by the Elementarladung.
+### From recall (D33 10:46-12:11)
+- N per second = I/e: 48 mA: 3*10^17; 10 mA: 6.2*10^16; 1 mA: 6.2*10^15. Backwards I = N*e: 2*10^18 per s: 320 mA.
+- Medium changes: f stays. 1484 m/s, 3.71 m: 400 Hz, also in air. Violet 400 nm: 7.5*10^14 Hz. Visible light: violet about 380 nm to red about 780 nm; blue has shorter lambda than orange, so higher f; all colours equally fast in vacuum.
+- Current rises 0 to 4 A in 5 s, then 3 s at 4 A: triangle 10 + rectangle 12 = 22 C. Charge 12 to 3 C in 6 s: -1.5 A.
+- Density: cut-off piece has the same density (Eigenschaft des Stoffes). 1 g/cm3 = 1000 kg/m3 because 1 m3 = 1 000 000 cm3 and a million g = 1000 kg.
+- Power functions f = a*x^r: r = 1 line, 2 Parabel, -1 Hyperbel, 1/n the n-th root, 0 horizontal line.
+- t = T*ln(N/N0)/ln b. 60*4^(t/6 h) at 9 h: 4^1.5 = 8, so 480. Candle 17 cm at 2 h, 11 cm at 6 h: -1.5 cm/h, start 20 cm.
+- v^2 = v0^2 + 2as: get t = (v-v0)/a from the first formula, put it into s = v0*t + a*t^2/2, times 2a. From rest: v = sqrt(2as).
+- Meeting: s_A = 2t, s_B = 60 - 4t (minus: runs towards zero): 10 s. Thunder 3 s: about 1 km.
+- Wheel 70 cm Durchmesser, 5.5 m/s: v/(pi*d) = 2.5 Hz = 150 U/min.
+### From recall, "Guess first" 50-1 and 42-2, "Explain" B71, rearranging 51-1 (D33 12:23-13:18)
+- Latentwärmespeicher = store that uses a Phasenwechsel to keep much energy with only a small rise of temperature.
+- Pizza 26 -> 44 cm: 186 % more; 22 -> 28 cm: 62 % more. Chocolate cube 6 cm 60 g -> 15 cm: 2.5^3 = 15.6 times, 938 g. Double Kante = 8 times the volume.
+- Bewegungsenergie grows with v^2: 5 times as fast = 25 times. 8 J at 3 m/s: 200 J (25 times) at 15 m/s.
+- Parallel cables per metre: 30 A, 30 A, 1 cm: 18 mN. 80 A, 40 A, 2 cm: 32 mN. 50 A, 60 A, 5 cm: 12 mN. Not noticed at home; at Kurzschluss with thousands of A rails bend.
+- F = E A Delta l/l0: l0 = E A Delta l/F; A = F l0/(E Delta l). First times l0, then divide by all that stands with the letter in one step.
+- Halbwertszeit: 1/2 = e^(-lambda T), ln(1/2) = -ln 2, the minus signs cancel: T = ln 2/lambda. Factor per year with T = 5 years: 2^(-1/5) = 0.871. 40 mg at 3 h, 10 mg at 9 h: T = 3 h, start 80 mg. 12 000 with +3 % a year to 20 000: ln(1.667)/ln(1.03) = 17.3 years.
+- Uniform: 30 m at 4 s, 50 m at 9 s: 4 m/s, s0 = 14 m. 6 s at 5 m/s then 4 s at -2 m/s: 22 m from the start, driven 38 m. s0 = 60, 7 m/s, to 200 m: 20 s. Number before t = Steigung = speed.
+- v = sqrt(v0^2 + 2as), add the squares first, root last: 5 m/s, 3 m/s2, 24 m: 13 m/s; v0 = 6, 2as = 64: 10 m/s (not 6 + 8). Brake 25 to 10 m/s in 5 s: -3 m/s2. Anhalteweg 72 km/h, 1 s, 8 m/s2: 20 + 25 = 45 m.
+- Inverse: product stays (6 pumps 10 h, 4 pumps 15 h). Points on a Hyperbel: x*y equal, (2|12), (3|8), (6|4).
+- Turning disc: all points same T and same Winkelgeschwindigkeit, outside faster. Zentripetalkraft points to the centre; without it straight on, tangential. Place in Mitteleuropa: circle radius 4300 km in 24 h: 1126 km/h; at the Äquator the circle is bigger, so faster. Sekundenzeiger 1.5 cm: 1.57 mm/s.
+### For B78 (exam 18/18 on D33; trainer still open)
+- More exam values: 5 cm, 4 A, 2 A: 32 uN/m. 4 cm, 30 uN/m, 2 A: other current 3 A. 2 m, 10 A, 8 A: 8 uN/m. 2 cm, 1 A, 9 A, 4 m long: 360 uN. r half and both currents double: 8 times. Current there and back side by side (Hin- und Rückleiter): Abstossung.
+### For B78 (trainer 3/3 on D34, block complete)
+- Parallel Leiter: 5 m, 7 A, 5 A: 1.4 uN/m. 2 cm, 15 A, 14 A: 2100 uN/m. 6 cm, 400 uN/m, 12 A: other current 10 A.
+## B79 Das Prinzip: Wellen addieren sich (rm-physik-physik-46-1; story done D34, exam and trainer still open)
+- Interferenz = waves overlap (überlagern sich) and the Amplitude changes. Superpositionsprinzip: at every point the Auslenkungen are added MIT VORZEICHEN (crest +, trough -), not the Beträge, not the Intensitäten, not the Wellenlängen. +4 mm and -7 mm: -3 mm.
+- Konstruktive Interferenz: Berg trifft Berg, also Tal trifft Tal (Gleichtakt, gleichphasig): Amplituden add. 3+3 = 6 mm; 2.5+2.5 = 5 mm. Equal amplitudes: doubled. Together 9 mm: each 4.5 mm.
+- Destruktive Interferenz: Berg trifft Tal. Equal amplitudes: vollständige Auslöschung (the water hardly moves). Unequal waves never cancel completely: |a1 - a2| is left (3 and 4: 1 mm; 2 and 5: 3 mm; 5 mm and unknown stronger, rest 2: 7 mm).
+- Gangunterschied Δs = difference of the two ways from the sources to the point (Umweg). Sources swing im Takt. 14 cm and 26 cm: Δs = 12 cm. Method: subtract the ways, divide by λ, look: whole number or half.
+- Maximum (Verstärkung): Δs = k*λ, k = 0, 1, 2 ...; k = Ordnung of the maximum = number of whole wavelengths in Δs. Δs 6 cm, λ 2 cm: 3, crest on crest. λ 5 cm, k 2: 10 cm. Δs 12, λ 6: k = 2.
+- Minimum (Auslöschung): Δs = (k+0.5)*λ, odd multiple of λ/2 (0.5λ, 1.5λ, 2.5λ). Δs 10, λ 4: 2.5, destruktiv. λ 500 nm, k 2: 1250 nm. k 3, λ 1.2 cm: 4.2 cm (3.5 wavelengths, not 2.5). Smallest Δs for Auslöschung = λ/2 (k = 0): 640 nm: 320 nm. Δs = 0 or 2λ: konstruktiv.
+- Phasenunterschied Δφ = how far two waves are shifted against each other: Δφ = 360°*Δs/λ. Whole λ = 360° (crest on crest again, like 0°), λ/2 = 180° (crest on trough), quarter = 90°. λ 8, Δs 2: 90°; λ 12, Δs 5: 150°. The further from 0 to λ/2, the smaller the sum.
+- Two equal amplitudes a: A = 2a*|cos(Δφ/2)|. First halve the angle, then cos, calculator on DEG. 3 mm, 60°: 5.2 mm; 2 cm, 90°: 2.8 cm; 4 mm, 90°: 5.66 mm. At 120° the sum is exactly a (cos 60° = 0.5).
+- Unequal amplitudes: between |a1 - a2| (180°) and a1 + a2 (0°); 4 and 7 mm: 3 to 11 mm. Any angle: A = √(a1² + a2² + 2*a1*a2*cos Δφ). At 90° cos = 0, only √(a1² + a2²): 3 and 4: 5 mm; 5 and 12: 13 mm.
+- Kohärente Wellen = feste Phasenbeziehung (and the same Frequenz). Only then a stable pattern. If the phase jumps or f differs (5 Hz and 6 Hz), Maxima and Minima wander all the time, the pattern blurs. Two Taschenlampen: phases jump independently, not kohärent, no stripes.
+- Interferenzmuster: Maxima and Minima in turn = places of big and small Intensität.
+- Light: two waves polarised senkrecht to each other do not interfere (swings lie across each other, cannot cancel): Intensität shows no pattern. Two Spalte with one senkrecht and one waagrecht filter: bright, but no light and dark stripes.
+### From recall (D34 09:08-10:31)
+- Ring 38.6 g, 2 cm3: 19.3 g/cm3. 10 g water 0 °C to steam 100 °C: 4180 + 22 570 = 26 750 J. Schwere Masse: hang it quietly on a Kraftmesser, m = F_G/g; all tests with change of motion measure Trägheit.
+- f = a*x^4, x times 3: 81 times. 48 g, T 30 years, 120 years: 3 g. Meeting 12 and 18 m/s, 600 m: 20 s. Anhalteweg 8 + 8 m at 30 km/h: 16 + 32 = 48 m at 60. a = 9.81 at r 2 m: T = √(4pi² r/a) = 2.84 s.
+- F = m*a + Reibung: 40 kg, 1.5 m/s2, 70 N: 130 N. 250 kg, 900 - 150 N: 3 m/s2. Rope 90 N holds 10 kg (98.1 N): a points down. Inner force (push on the dashboard) does not move the whole system. Actio/reactio: Ast on Apfel, Apfel on Ast.
+- v 5, v_x 4 downwards: v_y = -3 m/s. v 10, v_x 6: 53.1° to the Waagrechte. pi/4 = 45°. Tangens = Gegenkathete/Ankathete. Rope for 500 N: about 51 kg. 25 N and 7 N perpendicular parts: Pythagoras.
+- Spring: only the change of length counts (10 to 16 cm: 0.06 m). 4 N 5 cm: 10 N 12.5 cm. 80 N/m, 2 N: 2.5 cm.
+- Slope: F_G = √(F_H² + F_N²) (30, 40: 50 N). 12 kg, 18°: F_H 36.4 N. Suitcase 80 N, pull 18 N forward and 20 N up, same tempo: μ = 18/60 = 0.3. Pulling obliquely up: F_N smaller, less friction; pushing down: more. Second box on top: F_N and F_R double, μ stays.
+- Correction: "25 N and 7 N" above was only read on the screen (first question of the round 10:46), not yet answered or confirmed.
+### For B79 (curve exercise "Hit the curve" 3/3 on D34, exam and trainer still open)
+- Sum of a fixed blue and a movable red wave (red: amplitude A2, shifted by Δs). λ 4, amplitudes 4 and 2 cm, sum 2 cm: Δs = λ/2 = 2 cm (|4 - 2|). λ 6, 3 and 2 cm, Δs 0.5: sum starts at -1. λ 6, 4 and 4 cm, Δs 2 cm (120°): sum has amplitude 4 again, crest halfway between the two crests. Trick: at x = 0 blue is 0, so the sum there shows red alone.
+### From recall and exercises (D34 10:46-11:38)
+- 25 N from two perpendicular forces, one 7 N: other = √(625 - 49) = 24 N (confirmed). Two equal forces: resultant biggest at 0°; at 180° they cancel. Equal opposite forces on two different Wirkungslinien turn the body.
+- Spring 40 N/m, 0.5 kg, 0.1 m out: F 4 N, a = 8 m/s2. Spring 50 N/m, 3 N, 22 cm long: unloaded 16 cm. 1, 2, 3 N: 2, 4, 6 cm but 4 N: 11 cm: Hooke no longer valid at 4 N. Bow 0.5 m, end force 120 N: E = 1/2 F s = 30 J.
+- Ramp without friction: a = g*sin α (30°: 4.91 m/s2, mass cancels). Steeper (20° to 40°): F_H bigger, F_N smaller, but sin is not doubled. At rest: friction = F_H (25 N), not the maximum (40 N). μ doubled: only the maximal friction doubles. μ 0.4: slides from 21.8°.
+- Ladder 5 m, 70° to the ground: height 5*sin 70° = 4.70 m. Work 4000 J with 500 N over 10 m: cos α = 0.8, 36.9°.
+- F_res = 0 for a moving body: keeps its velocity. 2nd axiom in general F = dp/dt, p = m*v Impuls. Principia 1687; F = m*a written later by Hermann, Euler, d'Alembert.
+- Haftreibung holds the cupboard, Gleitreibung is smaller. Chains and ropes only pull.
+- Kreisbewegung: F = 4pi² m r/T² solved for T: times T², divide by F, root: T = 2pi √(m r/F). F = m ω² r: ω = √(F/(m r)).
+- Mistakes to avoid: from rest s = 1/2 a t² (4 m/s2, 4 s: 32 m, not 64); a = (v1 - v0)/t, braking negative (36 to 8 m/s in 4 s: -7); in 1/2 a t² only t is squared (v0 5, a 4, 10 s: 50 + 200 = 250 m).
+### For B79 (exam 19/19 on D34; trainer still open)
+- Interferenz is not only for light (statement "nur bei Licht" is false). Intensitäten are not simply added. Different frequencies: the Phasenbeziehung changes all the time, so no vollständige Auslöschung.
+- Δs 7.5 cm, λ 3 cm: 2.5, destruktiv. Δs 36, λ 8: 4.5, destruktiv. Minimum k = 1: 1.5λ (600 nm: 900 nm; 450 nm: 675 nm). 6 and 8 mm: at 90° 10 mm, at 180° 2 mm. Two of 4 mm at 120°: 4 mm.
+### From recall and "find the mistake" 08-1 (D34 11:39-12:34)
+- Kreisbewegung, mistakes to avoid: a_r = v²/r, square the number too (4 m/s, 10 m: 1.6 m/s2; 12 m/s, 5 m: 28.8); double speed, four times a_r. v = 2pi r/T, divided by T, not times (40 m, 4 s: 20pi m/s).
+- Speed after work: v = √(2W/m + v0²) (2 kg, 4 m/s, 48 J: 8 m/s). Reibungsarbeit = μ m g s on flat ground (25 kg, 0.4, 4 m: 392.4 J). Ski lift, constant speed with friction: Hubarbeit + Reibungsarbeit, no Beschleunigungsarbeit.
+- Falling: lost Lageenergie = Bewegungsenergie (80 to 30 J: 50 J). Throw up: h = v²/(2g) (12 m/s: 7.34 m). Spring: s = √(2E/D) (800 N/m, 4 J: 10 cm); extension times 4, energy times 16.
+- Absolute temperature times 3: go to K, multiply, go back (20 °C: 606.3 °C). 126.85 °C and -73.15 °C: 400 K and 200 K, ratio 2.
+- Block at rest stays if F_H <= maximal friction (10 and 12 N yes, 8 and 7 N no); real friction = F_H. 2 kg, 35°, μ 0.3: F_H 11.25 N, F_R 4.82 N, slides. Steeper: F_H grows, possible friction sinks, μ and weight stay.
+- Third force for rest = minus the sum of the others: (5, 1) and (1, 7): (-6, -8), length 10 boxes.
+### For B79 (trainer 3/3 on D35, block complete)
+- Δs 27 cm, λ 6 cm: 4.5, destruktiv. λ 600 nm, k = 0: Minimum at 300 nm. 1 and 5 mm at 180°: 4 mm.
+## B80 Interferenz in Beispielen (rm-physik-physik-46-2; story done D35, exam and trainer still open)
+- Two Kreiswellen (two drops im Takt in the pool): rule Δs/λ whole number = Maximum (strong motion), ends in ,5 = Minimum (water almost quiet). 10 and 14 cm, λ 2: 2, Maximum (5th and 7th Berg meet). 12 and 15 cm, λ 2: 1.5, Minimum. 21 and 28 cm, λ 2: 3.5, Minimum. 10 and 20 cm, λ 4: 2.5, quiet.
+- Seen from above: a fan of quiet and moving lines. The lines of equal interference are Hyperbeln (hyperbolische Interferenz), the two sources are their Brennpunkte. On a Hyperbel the DIFFERENCE of the distances to both Brennpunkte is the same everywhere, so also Δs. On the Mittellinie between the sources both ways are equal, Δs = 0: strong motion everywhere.
+- Doppelspalt (Young 1802: shows that light is a wave): behind each Spalt a Kreiswelle, both kohärent. Needs kohärentes light with ONE wavelength (monochromatisch): Laser gives both; Glühlampe mixes many wavelengths and is not kohärent. On the Schirm bright and dark stripes in turn, middle bright (Δs = 0, null). Dark stripes prove the wave: light comes from both Spalte, yet they cancel (Berg on Tal).
+- Letters: d = Spaltabstand (middle to middle), NOT to be mixed up with b = Spaltbreite (width of one Spalt); L = distance to the Schirm; x = distance from the middle on the Schirm; α = angle to the middle.
+- Δs = d*sin α, so sin α = Δs/d; tan α = x/L. Small angles: sin and tan almost equal, so Δs ≈ d*x/L.
+- Maximum: x = k*λ*L/d. Minimum: x = (k+0.5)*λ*L/d; k = 0, 1, 2 ... Everything in metres: 1 nm = 10^-9 m, 1 mm = 10^-3 m.
+  600 nm, d 0.3 mm, L 2 m: 1st max 4 mm, 2nd 8 mm, 1st dark 2 mm, min k = 1 6 mm. 500 nm, 0.2 mm, 2 m, min k = 2: 2.5*5 = 12.5 mm. 1st max at 7 mm: first dark 3.5 mm (half way). d 0.25 mm, L 2 m, x 6 mm: Δs = 750 nm.
+- Bright neighbours always equally far apart: Δx = λ*L/d. 500 nm, 0.25 mm, 3 m: 6 mm; 650 nm, 0.26 mm, 2 m: 5 mm. From the 1st to the 4th Maximum are THREE gaps (3*6 = 18 mm).
+- What moves the stripes: d in the Nenner: double d, half the gap. L and λ in the Zähler: double L, double gap. Blue light has a smaller λ than red, its stripes are closer together.
+- Unknown wavelength: from the 1st Maximum λ = x*d/L (5 mm, 0.2 mm, 2 m: 500 nm; 7 mm: 700 nm). From a dark stripe λ = x*d/((k+0.5)*L): k 1, 9 mm, 0.2 mm, 2 m: 600 nm; k 0, 3 mm: 600 nm; k 1, 6 mm, d 0.25 mm: 500 nm (1.5 in the Nenner, not 1).
+- Interferometer: splits a light beam in two, sends them two ways, joins them again. One light way λ/2 longer: bright turns to dark; λ longer: bright again; 800 nm and 1200 nm longer: 1.5, dark. So it measures lengths very exactly, finer than any ruler.
+- Electrons through a Doppelspalt also make stripes: they have Welleneigenschaften. Waves that belong to particles = Materiewellen.
+- Dünne Schichten (Seifenblase, Ölfilm on water): light is reflektiert at the outer and inner (upper and lower) side, the two Teilwellen interfere, some colours cancel. White light = mixture of all colours; one missing: you see the mixture of the rest = Komplementärfarbe. Called Interferenzfarben, no Farbstoff needed (a red T-shirt has Farbstoff, no interference).
+- Newtonsche Ringe: lens on a flat glass plate, coloured rings in white light; the thin layer is the Luft between lens and plate.
+- Antischall (Noise-Cancelling-Kopfhörer): Gegenschall, Berg on Tal = destruktive Interferenz, shifted by 180° (λ/2). Amplitudes 8 and 6: 2 is left; quite silent only with equal amplitudes.
+### From recall and exercises (D34 12:35-13:06, D35 09:04-10:54)
+- No exchange of particles, work or heat = ISOLIERT (I wrote "abgeschlossen": wrong). Q and W null, inner energy stays.
+- Force sinking evenly from 40 N to 0 over 6 m: triangle, 120 J. Two pushes: add F*s of each (40*3 + 10*2 = 140 J). Spring: v = s*√(D/m) (800 N/m, 0.1 m, 2 kg: 2 m/s); four times the mass, half the speed. D x3, s half: 3/4 of the energy.
+- Gas at constant pressure: V2 = V1*T2/T1 in K: 5 L, -23 to 77 °C: 7 L; 12 L, 87 to 27 °C: 10 L; 20 to 40 °C: only 7 % more. 
+- Wechselwirkungspaar of the Normalkraft on the book: force of the book on the table (not the weight). Block at rest on a ramp: Gewichtskraft, Normalkraft, Reibung, nothing more. Starts to slide at tan α = μ (0.3: 16.7°).
+- Third force for rest: (2, -3) and (-6, 1): (4, 2). Impuls also: F = Δp/Δt.
+- Exponential: 140 mg, T 6 h, after 7 h 62.4 mg; doubling every 30 min, 5 h: 1024; 6 % a year, four times: ln 4/ln 1.06 = 23.8 years.
+- α*l0 decides the growth: four times as long, half α: double. Beton 0.012 mm per m and K, 25 m, 50 K: 15 mm. Al and Fe rods 2 m, 50 K: 2.31 and 1.18 mm. Bimetall heated: bigger α outside (Al on top: bends down); cooled: bigger α inside. Bridge on rolls: can expand without Spannungen.
+- γ of an ideal gas = 1/T (127 °C: 2.5*10^-3 1/K). 20 L Methanol, 10 K: 298 mL. Product γ*V0 counts: 10 L Ethanol grows more than 50 L water. Glass growing like the liquid: the column would stay.
+- 1 kWh = 3600 kJ (2.5: 9000). 62 700 J, 5 K: 3 kg water. 60 kg air, 10 K: 603 kJ. Same heat, three times the mass: a third of ΔT. Satellite: only Wärmestrahlung (Infrarot). 4 °C water lies at the bottom of the lake.
+- Total pressure 250 000 Pa: subtract air 100 000, h = 15.3 m. Air on 0.6 m2: 60 000 N. Wagon 20 t, 3 m/s couples to 10 t: 2 m/s.
+### From recall and exercises (D35 11:06-11:56)
+- v-t diagram: way = area of the rectangle s = v*t. Area under the axis counts negative: +8 m and -20 m gives Δs = -12 m from the start, but 28 m were driven.
+- Curve: amplitude = highest point, T (or λ) = length of one full wave on the axis; f = 1/T (6 s: 0.167 Hz). λ = v/f (10 m/s, 2 Hz: 5 m); same v, double f: λ is halved. Amplitude has nothing to do with λ.
+- Homopolarmotor (words of the block): Motor, a conducting Scheibe turns when current flows through it and a senkrechtes Magnetfeld acts. Drehspulmesswerk: Messinstrument, a Spule with current in the Magnetfeld deflects the Zeiger.
+- Mountain, open pot: boiling water is less hot, potatoes take longer. Level part of a heating curve = Zustandswechsel (wax at 55 °C melts). 350 W for 3.5 h all by sweat (2450 kJ/kg): 1.8 kg.
+- Sticking together: common u = total momentum / total mass (5 kg +3, 2 kg -4: 1 m/s); part of the Bewegungsenergie goes into heat and Verformung, Impuls stays. Puck 0.5 kg, 8 m/s, back with -4 m/s, disc 2 kg: 3 m/s.
+- Pressure: same force, double area, half pressure. 20 N on 5 cm x 8 cm: 5000 Pa. Round foot r 2 cm, 200 N: 159 kPa. 980 hPa = 98 000 Pa. 5 kN on 25 cm2: 20 bar. 120 bar on 30 cm2: 36 kN.
+- Schweredruck acts equally in all directions. ρ = p/(g*h) (6376.5 Pa, 0.5 m: 1300 kg/m3). 0.5 m Quecksilber (13.6 times as dense) = 6.8 m water. 30 MPa: 3058 m deep. Press: m = F2/g (19 620 N: 2000 kg). Pascalsches Prinzip: the pressure is passed on, not the force.
+### For B80 ("Guess first" 3/3 on D35; exam and trainer still open)
+- Δx = λ*L/d: 650 nm, 0.25 mm, 3 m: 7.8 mm; 450 nm, 0.2 mm, 4 m: 9 mm; 450 nm, 0.1 mm, 4 m: 18 mm. Smaller d: stripes further apart.

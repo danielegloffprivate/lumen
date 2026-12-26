@@ -1,24 +1,24 @@
 # state
-Day 27 (23.01.27), 11:40, about 2 h 17 min left today. 62/78 complete, 63 block exams passed, 0 failed. 19-2: story, exercise and exam (19/19) done, only the trainer (3 in a row) open.
-Screen: result of the proof exercise 43-2 (3 of 3), button 3 "Continue Mega Story" not pressed yet. Next: go (leg 4 of 8 ends, a review will come). The 19-2 trainer must still come.
-Diary day 26 written. Day 27 NOT yet, so far: 19-2 exam 19/19, twelve reviews 5/5, 41-1 proof 3/3, 42-2 trainer 3/3, 41-2 guess 3/3, 19-1 explain 2/2, 40-2 mistake 3/3, 43-2 proof 3/3; about 2 h 35 min, easy, no wrong answers, very repetitive, no new block yet.
+Day 32 (28.01.27), 11:00, day NOT finished (1 h 58 min left, leg 3 of 6). 68/78 complete, 68 block exams passed, 0 failed.
+25-1 complete. 25-2 Heisenberg'sche Unschärferelation: story complete and noted; block exam unlocked, not taken yet.
+Screen: "Story complete" of 25-2, "Continue Mega Story" (tap 3) not pressed yet.
+Next: tap 3, go. Diary of day 32 not written yet; so far 09:00 to 11:00: 25-1 trainer 3/3, story 25-2 (34 of 34), nine reviews 5/5 (one guess: Wrack), easy to follow, felt cut up.
 
 Tricks (numbers from `look`):
-- g/i in a call with other commands: separate with ";". r takes one line number per call safely.
-- NEVER queue taps blind: proof and curve exercise suddenly ask an extra question ("Which step"), numbers shift. NEVER tap 1 there (Close).
-- Sums: python3 first, answer in a NEW call. Brackets in quotes: answer 4 "15cos(3t)". Several fields: "-3;;-2". Two values in one field: "-2;-8". Also "8,01*10^-17", "-20e^(-5x)".
-- Curve exercise: type 4 X0 / type 7 0.7 / type 10 OMEGA, tap 13, look. Dashed curve: shot and Read.
+- g/i with other commands: separate with ";". r: one line or range per call.
+- NEVER queue taps blind: proof and curve exercise ask extra questions, numbers shift. NEVER tap 1 there (Close).
+- Proof: one tap per line, end go.
+- Reviews: answer 2 VALUE / pick N; "What do you still know?": tap 2, go first.
+- Sums first, answer in a NEW call. Brackets in quotes: answer 4 "15cos(3t)", "sqrt(2meU)". Fields "-3;;-2". Two values in one field "-2;-8". Also "8,01*10^-17", "-20e^(-5x)".
+- Curve exercise: sliders type 4 / 7 (/ 10), Check tap 10 (13 with 3 sliders), Next tap 9. Dashed curve: shot, Read. Tangente: type 4 M / type 7 B / tap 10, tap 9.
 - "Done for today": diary, tap 2, sleep, tap 2, go.
-- Text field: answer 2 VALUE (review), answer 4 VALUE (story, trainer).
-- After a wrong answer: type 4 VALUE, tap 16, tap 5.
-- Explain: type 2 "TEXT" / tap 4, then tap 5 (solid) or 4 (partly), tap 3; end: go.
-- Guess game: type 3 POS / tap 4, then type 3 VALUE / tap 17 (20 with sin/cos buttons), tap 3. Slider must be moved. Linear if the start is the middle (POS = 2·start·value/max; start is the number shown first); else POS = 160*ln(x/min)/ln(max/min).
-- Block exam: options 4 to 7, all asked decimals (=0,050), always all 19 answers, then hand. If it stops: tap "Leave it like this", repeat the exam line. After a mistake: tap 5 shows it.
-- After the exam result: tap 3, go. Trainer end: tap 7 or 3, go.
-- Mistake exercise: tap the line, type the field (5 to 10) VALUE, tap Check line (13 to 18), tap Next (5 to 10); end: tap 3, go.
-- Heights: tap 4 to 7 = place, type 9 VALUE (4.5), tap 12, tap 3.
-- Arrow route: type 3 X / type 4 Y / tap 6, tap 3. Grid: 3 left, 4 right, 5 up, 6 down, check 8.
+- Text field: answer 4 VALUE (story, trainer). No rounding hint: 3 digits. After a wrong answer: type 4 VALUE, tap 16, tap 5.
+- Explain: type 2 "TEXT" / tap 4, tap 5 (solid) or 4 (partly), tap 3; end go.
+- Guess game: type 3 POS / tap 4, type 3 VALUE / tap 17 (20 with sin/cos), tap 3. Linear if start is the middle; else POS = 160*ln(x/min)/ln(max/min).
+- Block exam: options 4 to 7, all answers in one line, then hand; result: tap 3, go. Trainer end: tap 7, go.
+- Mistake exercise: tap the line, type 6 VALUE (field 5 to 10), Check line (tap 13 to 18), Next (tap 5 to 10); end: tap Next, go.
+- Heights/slopes: tap 4 to 7 = place, type 9 VALUE (4.5), tap 12, tap 3. No formula: shot, Read.
+- Arrow route: shot, Read; 3 left, 4 right, 5 up, 6 down, check 8; number, tap 3.
 - Area fields: shot, Read, answer 3 "24;;60;;6", then answer 3 TOTAL, go.
-- Next line: type 3 "F*a/G=b" / tap 13 or 14, one per call; end tap 3.
-- "Same on both sides": operation (3 +, 4 −, 5 times, 6 divided), term, Apply in one call, look.
+- "Same on both sides": operation (3 +, 4 −, 5 times, 6 divided), term, Apply, look.
 - Wrack question (07-3): 53,1°, mark as guess.

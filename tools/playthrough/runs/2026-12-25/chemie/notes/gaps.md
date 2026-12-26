@@ -71,3 +71,23 @@
 - D14, 34-2 story: no gap; everything asked was in the scene text or in 34-1/25-2.
 - D15, 11:46-12:40: no gap; everything in the reviews and exercises was in the notes or in baseline.
 - D15, 12:41-13:35: no gap; everything asked in the reviews and exercises was in the notes or in baseline. (In the explain task on Benzol I wrote "alle C-C gleich lang" and "besonders stabil", which my notes do not contain; not asked for.)
+- D15, 14:10-14:58: no gap; everything asked in the reviews and exercises was in the notes or in baseline.
+- D16, 23-1 story: no gap; everything asked was in the scene texts or in 34-1/22-2. (Veresterung and ⇌ known from 34-1; Zn + HCl equation was given.)
+- D16, 23-1 exercise and exam, reviews 09:58-10:40: no gap; everything asked was in the notes or in baseline.
+- D16, 23-2 story and reviews 10:50-11:32: no gap; everything asked was in the scene texts, in the notes or in baseline (Destillation).
+- D16, 11:43-12:36, exercises and reviews: no gap; everything asked was in the notes or in baseline.
+- D16, 12:37-14:26 (23-2 exam, 24-1 story, 9 review rounds): no gap; everything asked was in the scene texts, in the notes or in baseline.
+- D17 09:01-09:31, 24-1 exercise, review, exam: no gap; everything asked was in the notes.
+- D17 09:32-10:51, 24-2 story and nine review rounds: no gap; everything asked was in the scene texts, in the notes or in baseline.
+- D17 10:53-11:50, 24-2 exercise and exam, 29-2, 23-1 explain, four review rounds: no gap; everything asked was in the notes.
+- D17 13:34, 26-3 scene 9: lg (Zehnerlogarithmus) is new for a 15-year-old; the scene gives it in one sentence ("Der Zehnerlogarithmus ist die Hochzahl", powers of ten only). (c, Mathe: logarithms.) It hurt little, only whole exponents were asked so far.
+- D17 13:53-13:57, 26-3 scenes 11-12: 10^-3,14 and 10^1,5 (powers with a decimal exponent) come without explanation, "Der Taschenrechner hilft". (c, Mathe.) Medium: can be typed, but why 10^0,86 = 7,2 stays unclear; which calculator key is not said.
+- D17 11:52-14:12, 15 review rounds and 29-1 swap: no gap.
+- D18 09:03, 26-3 exercise sort: "H₂O (als Lösungsmittel)" -> "steht nicht im Term". My story notes only show it implicitly in the acetic acid formula; the reason ("Lösungsmittel Wasser in der Konstante") came in the feedback. (b) small.
+- D18 09:07-10:03, 26-3 exam, 32-1 exercise, five review rounds: no gap; everything asked was in the notes or followed from them.
+- D18 11:00, 26-1 scene 5: pKB appears on the label without a definition (no K_B, no word on what it measures, no reason why the sum is 14). The calculation works from the example. In scene 6 the feedback says "F⁻ ist also eine schwache Base" without having said that a large pKB means weak. Whether it comes later: see next entries. Medium.
+- D18 11:44, 26-1: K_B, pKB and "small pKB = strong base" are taught only in scene 12, pKS in scenes 7-8, K_W = 10^-14 (reason for the 14) in scene 9; needed from scene 5 on. So (b), within the same story; hurt little, 38/38 right.
+- D18 11:40, 26-1 scene 11: "misst man im Gleichgewicht den pH und erhält daraus c(H₃O⁺)": how pH gives c(H₃O⁺) is not said, my notes have no pH formula yet. (b, probably; not asked in this story.) Small.
+- D18 11:53-12:42, exercises 08-2, 23-2, 03-1, 26-1 and five review rounds: no gap; everything asked was in the notes or followed from them.
+- D18 12:43-14:03, 03-2 and 08-3 repetitions, 26-1 exam and trainer, 26-2 story: no gap; everything asked was taught before or just above in the scene.
+- D19 10:33, 27-1 scene 8 "Krumme Konzentrationen": "Dann hilft die lg-Taste" is all it says about lg of numbers that are not powers of ten; what a logarithm like 1,52 means (Hochzahl with decimals) is not explained. (c, Mathe: logarithms.) Hurt little, the first question only asked for the range.

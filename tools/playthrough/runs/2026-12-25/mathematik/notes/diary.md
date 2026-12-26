@@ -74,3 +74,15 @@ Felt easy and safe. The planes in space needed the most care (Punktprobe with s 
 ## Day 28 (24.01.27)
 302 minutes. B74-1 finished (exam 19/19), B74-2 finished (exam 19/19, trainer 3/3), B83-1 begun (scenes 1-6 of 8). All reviews 5/5, repetitions and trainers 3/3; app says 186 of 186 right. No exam failed.
 Felt easy, the LGS with s and t was the only longer work. The room coordinates at the end were almost too easy after lines and planes in space. The repeated questions got boring.
+## Day 29 (25.01.27), 5 h
+- B83-1 finished (exam 100 %, trainer only copying numbers), B83-2 whole block (story 34/34, exercise 3/3, exam 20/20, trainer 3/3; easy but repetitive), B71-3 whole block (story 27/27, exercise 3/3, exam 19/19, trainer 3/3; clear, pleasant), B71-1 begun (story scenes 1-6 of 7).
+- 3 exams passed, 0 failed; ten reviews 50/50; 216 of 216 answers right.
+- Felt safe, nothing hard. B71-1 is mostly the cross product of B71-3 again, new is the way "three corners, two edges, cross product, length, half".
+## Day 30 (26.01.27), first part until 10:09 (day not finished)
+- 63 min so far: B71-1 finished (last scene, exercise 3/3, exam 19/19, trainer 3/3), review 5/5. 74 of 98 blocks. Felt safe; the only work is careful signs in the cross product.
+- Day 30 (26.01.27), 14:24 done for today, 5 h 2 min. 10:10–11:17 B71-2 story, three reviews (15/15), easy, numbers repeated. 11:18–12:15 repetition B29-2 (3/3), B71-2 exercise (2/3), exam 18/18, trainer 3/3, two reviews (10/10). 12:16–13:52 B106-1 story (51/51), four reviews (20/20): long but clear, hardest: match with paths of different length. 13:53–14:24 explain B83-1 (2/2), repetition B30-1 lines (3/3), B106-1 guess (3/3), review (5/5): calm end, easy.
+## Day 31 (27.01.27), 09:00–14:41, 5 h 23 min by Lumen's count
+Exams passed: B106-1 (19/19), B104-1 (19/19), B104-2 (19/19). Stories B104-1 (53/53) and B104-2 (50/50), exercises, trainers B106-1, B26-2, B104-1, repetition B49-1 area (3/3), explain B83-2; 235 of 235 right.
+Easy day: everything is trees and Pfadregeln. Bayes (backwards) needs the most thought; guessing the rare illness by gut I was 33 % too high.
+Tiring: many identical return questions; the numbers of the Lars game had to be looked for.
+- Day 32 (28.01.27), 5 h 3 min: trainer B104-2, B36-1 complete (exam 18/18), B36-2 complete (exam 20/20, trainer 3/3), explain B104-1 and B106-1, repetition B32-2, 12 review rounds 60/60, B44-1 started (scenes 1–4). Lumen says 214 of 214 right. Kettenregel with Produkt was the hardest; Tangente at the start is easy, because deriving is well practised. A long day with many repeats.

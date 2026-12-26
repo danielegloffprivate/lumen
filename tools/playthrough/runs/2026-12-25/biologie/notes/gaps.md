@@ -160,3 +160,24 @@
 - Day 22, B85 scenes 5-7 with practice and last questions, reviews (5): all taught before.
 - Day 22, B85 exercise (3) and exam (15): all answers taught before. Only in wrong options and not taught in B85: "Luftwurzeln" (Q8), "Pfahlwurzel" (Q8, clear from Hauptwurzel). No hurt.
 - Day 22, review 12:43 (5): all taught before.
+- Day 22, B86 scene 4 main question: "Offen kollateral" / "Geschlossen kollateral" / "Radial" as options; the word "kollateral" was not explained yet (explained in the answer and in scene 6) (b). Solved from "nicht abgeschlossen" and because radial was known. Hardly hurt.
+- Day 22, B86 rest of the story, last questions, reviews (10): all taught before.
+- Day 22, B86 exercise (3): all taught before.
+- Day 22, B86 exam (14): all taught before.
+- Day 22, B87 scenes 1-4 (14 questions): all taught before or in the scene.
+- Day 22-23, B87 story (all 11 scenes + last questions), reviews (20): all taught before or in the scene. Scene 8 main question "Steinfrucht (Schliessfrucht) / Hülse (Streufrucht) / Kapsel" (b): the types are explained only in scene 9; solvable from "bleibt geschlossen" and "harter Kern". Hardly hurt. "Früchtestand" stands in the title of scene 9, not explained as a term (a); no question on it.
+- Day 23, repeat exercises (B17, B83, B49, B47, B50, B52) and reviews (20) 09:57-10:48: all taught before, except: B17 label drawing 2 uses "Holm" and "Sprosse"; the words are not in my notes (a, or my notes missed them). Solved from the picture of a ladder. Hardly hurt.
+- Day 23, repeat exercises (B48, B84, B53, B54) and reviews (20) 10:50-11:40: all taught before. "linker Vorhof" as part of the Niederdrucksystem stands only in the feedback, not in my B53 notes; not asked, did not hurt.
+- (Correction: 25 review questions on day 23, 10:50-11:35, not 20.)
+- Day 23, repeat exercises (B55, B5, B1, B85, B2) and reviews (25) 11:42-12:35: all solved. Two words are not in my notes (a, or my notes missed them): "Stempel" (B85 explain exercise, card "Unterer Teil des Stempels") and "Wellenlänge" of the electrons (review of B6, gap text). The second was answered from a vague memory, light has a Wellenlänge (B68). Hardly hurt.
+- Day 23, repeat exercises (B6, B56, B3, B4) and reviews (25) 12:37-13:27: all taught before, except: B4 repeat uses the table of the genetic code; how to read it is not in my notes (a, or my notes missed it), but the screen explains rows and columns and asks step by step. Did not hurt.
+- Day 23, repeat exercises (B86, B51, B57, B10) and reviews (25) 13:31-14:23: all taught before, no gap.
+- Day 23 end and day 24, 09:00-09:41 (B13, B87 exercise, sex organs, B79 repeats, 25 reviews): all could be solved with what was taught before, no gap that hurt.
+- Day 24, 09:42-10:33 (repeats B59, Gen und Allel, B87 exam, 25 reviews): all taught before, no gap.
+- Day 24, 10:34-11:45 (B60 repeat, B88 story, 30 reviews): all taught before or in the scene, no gap.
+- Day 24, 11:46-12:35 (repeats Genotyp und Phänotyp, B80, Zelle im Vergleich; 25 reviews): all taught before, no gap.
+- Day 24, 12:36-13:26 (B88 exercise and exam, 20 reviews, enzyme chain repeat): all taught before, no gap.
+- Day 24, 13:27-14:25 (B89 scenes 1-6, 35 reviews): only one gap: review true/false "Die Giraffe war bei Lamarck nur eines von vielen Beispielen", same question as in the B35 exam, not found in my notes (a or my notes missed the feedback). Guessed right, did not hurt. Now noted.
+- Day 25, 09:00-09:55 (B89 scenes 7-8, exercise, exam, 15 reviews): all taught before or in the scene, no gap.
+- Day 25, 09:56-10:55 (B90 story, 25 reviews): B90 scene 5 uses Lichtreaktion, Photolyse and Calvin-Zyklus, scene 3 Citratzyklus and Acetyl-CoA, before I had these processes in detail (only named or used briefly in B2/B15). The scenes say enough for every question, so it did not hurt; if and where they are taught fully I do not know yet.
+- Day 25, 10:56-12:01 (B90 exercise and exam, B61 chain, B88 explain, 25 reviews): B90 exercise task 2 has the cards "NADH an Komplex I" and "NADP⁺ nach Photosystem I"; neither Photosystem I nor the number Komplex I stands in my notes (only "the last Komplex of the Atmungskette", B17). Whether taught later (b) is not known yet. Did not hurt: solvable from NADH = full, NADP⁺ = empty.

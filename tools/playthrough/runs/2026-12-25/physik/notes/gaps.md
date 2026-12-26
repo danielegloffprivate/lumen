@@ -129,3 +129,36 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D30 09:01-09:08 B73 trainer (3/3), 09:17-10:27 B74 story (41/41, last questions 5/5), three recall rounds (15/15): nothing hurt. Tiny: B74 scene 8 asks for the lamp symbol "Kreis mit Kreuz" without having shown it (only "Kreis", no letter inside); found by exclusion, told in the answer (b, at once).
 - D30 10:28-11:08 B74 curve, exam (19/19), trainer (3/3), 11:15-12:32 B75 story (44/44, last questions 5/5), five recall rounds (25/25): nothing hurt, all taught before. Tiny: B75 scene 6 writes "4 Ω ∥ 4 Ω" without saying that ∥ means parallel; clear from the heading.
 - D30 12:34-13:20 "Find the mistake" B45 (3/3), B75 curve (3/3), exam (19/19), one recall round (5/5), trainer (3/3): nothing asked that was not taught before.
+- D31 09:00-10:18 B76 story (43/43, last questions 5/5), three recall rounds (15/15): nothing asked that was not taught before. Tiny: scene 1 uses ρ of Kupfer (0,01721) without saying where it comes from; the table comes only in scene 10, scenes 5 and 8 already speak of "die Tabelle" (b). Did not hurt, values are given in every task.
+- D31 10:20-11:09 B76 rearranging (3/3), exam (19/19), trainer (3/3), one recall round (5/5): nothing asked that was not taught before.
+- D31 11:10-11:16 one recall round (5/5): nothing asked that was not taught before.
+- D31 11:17 B77 scene 1 (first sentences): "Auf jedes wirkt eine Lorentzkraft." The word Lorentzkraft stands nowhere in the notes of B1-B76 and is not explained in the intro or in scene 1; the first question ("Woher kommt die Kraft auf den Leiter?") has the right option "Summe der Lorentzkräfte". Can be found by exclusion. Whether it is taught later is open (a or b: next shift, look). Hurts medium: the whole explanation rests on it.
+- D31 11:39 B77 scene 5 (answer to the open note on scene 1): the word Lorentzkraft gets its formula F = Q*v*B only here (b); it is presented as known ("Die Lehrerin beginnt bei der Lorentzkraft"), what it is and why it exists is not explained. Scene 1 and its first practice (fill in the word) use it before. Hurt little: scene 1 text names the word.
+- D31 11:31 B77 scene 3 (small): "Die Kraft ist also F = I*l*B": the formula appears with "also", nothing before leads to it; the proportionality comes in scene 4, the derivation in scenes 5-6 (b). Did not hurt, one just puts in the numbers.
+- D31 11:17-13:02 B77 rest of the story and four recall rounds (5/5 each): nothing else asked that was not taught before.
+- D32 09:46-10:41 recall, Explain B76, curves, rearranging: nothing asked that was not taught before.
+- D32 10:42-11:43 recall, Guess first B-E-Feld, Snellius, Exakt rechnen, Explain B75: nothing asked that was not taught before.
+- D32 11:52-12:47 derivation 05-4, "find the mistake" 47-1 and 37-1, Explain 47-2, five recall rounds (25/25): nothing asked that was not taught before.
+- D32 12:48-13:43 Explain B72, trainers 37-2 and 45-1, "find the mistake" 09-2, quiz 44-1, "Guess first" 09-1, four recall rounds (20/20): nothing asked that was not taught before.
+- D33 09:00-09:55 B77 exam, three recall rounds (15/15), trainer 51-2: nothing asked that was not taught before.
+- D33 09:56-10:45 four recall rounds (20/20), Explain 32-2, trainer 42-1, Vector route 13-1: nothing asked that was not taught before.
+- Correction to D33 09:56-10:45: five recall rounds (25/25), not four.
+- D33 10:46-12:21 B78 story, seven recall rounds (35/35):
+  - B78 "Remember" page (small, a so far): "mu_0/(2 pi)" and "Stromwaage" stand there for the first time; the 9 scenes only used 2*10^-7 and never named mu_0 or showed a Stromwaage. No question asked it yet.
+  - B78 scene 3 (small): "Wienfilter" and "Ionen ... elektrisches und magnetisches Feld" come with one sentence; my notes have no Wienfilter before. Answerable from the scene.
+  - 11:29 recall "Blaues und oranges Licht" (very small): the text gives only violet and red with nm; that blue lies nearer to violet is not in my notes. Everyday knowledge of the rainbow helps.
+- Correction to D33 11:29 "Blaues und oranges Licht": no gap today, it stands in my notes (line 214) since B20.
+- D33 12:41 "Explain" B71 (27-2), question 2 of 2: "Explain Latentwärmespeicher": the word stands nowhere in my notes (only latente Wärme, B45/B71). Kind (a) so far, unless I did not note it at the story. Hurt little: guessed from "latente Wärme" + "Speicher", rated Solid. The rest of D33 12:23-13:18 asked nothing untaught.
+- D34 09:00-10:46 B78 trainer, B79 story (46-1), seven recall rounds:
+  - B79 scene 5 of 10 "Ungleiche Partner" (b, taught one scene later; small): text and all three questions use "180° Phasenunterschied" and the solution "Grösste bei 0°", but "Phasenunterschied" and "eine ganze Wellenlänge sind 360°" are explained only in scene 6. Guessed right, because the text says something is "left over" (|4-3|) and the drawing says "Berg trifft Tal".
+  - B79 scene 1 (very small, b): option "Die Intensitäten beider Wellen" and its answer text use Intensität, no meaning in my notes; scene 10 gives only "Orte mit grosser und kleiner Intensität".
+  - B79 scenes 2 and 3 (very small, a): "Gleichtakt" and "Erreger" are used without a definition; clear from the picture (dippers in the pool).
+  - Recall: nothing untaught.
+- D34 10:46-11:38 four recall rounds, rearranging 13-2, Explain 42-1, mistake 07-2: nothing untaught.
+  - B79 (46-1) "Hit the curve", all 3 tasks (very small, a as far as I noted): the formula line reads y = 3 sin(kx) + 2 sin(k(x - 0,5)); this k is not explained anywhere in my notes (they have y_max*sin[2π(t/T - x/λ)]), and in the same block k means the Ordnung of the maximum. Not needed to solve, the graph is enough.
+- D34 11:39-12:34 B79 exam (19 questions), "find the mistake" 08-1, four recall rounds: nothing untaught.
+- D34 12:35-13:06 and D35 09:00-11:05 recall, "Guess first" 50-2, "Explain" 13-1, B79 trainer: nothing untaught.
+  - B80 (46-2) scene 2 (small, b): "Hyperbeln" with "Brennpunkte" are used as answer before they are explained; my notes know Hyperbel only as the graph of x*y = constant and Brennpunkte only for the Ellipse. The explanation (difference of distances is constant) comes only in the feedback of practice 1.
+  - B80 scene 12 (small, b): question asks for "Die Komplementärfarbe"; the scene says only "die Mischung der übrigen". The word is not in my notes before; solved by elimination, explained in the feedback.
+  - B80 "Remember" box at the end (small, b): "monochromatisches Licht" and "Spaltbreite b (Breite eines Spalts)" appear there for the first time, in no scene.
+- D35 11:06-11:56 area fields 07-1, "Explain" 42-2, curve 43-1, "Guess first" 46-2, four recall rounds: nothing untaught.

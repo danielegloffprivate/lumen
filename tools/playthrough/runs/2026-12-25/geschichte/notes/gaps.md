@@ -111,3 +111,42 @@
 - D16 B50 sc.5-8: KPD and DNVP still not introduced (KPD only "am linken Rand", DNVP only as coalition partner); SPD, Zentrum and the parties of the Grosse Koalition not told; why it broke in March 1930 not told. (b?) Small-medium.
 - D16 B50: answers earlier notes: how Hitler became chancellor and the election results are told here, one block AFTER the ideologies (B49).
 - D17 B50 exam Q1, Q10: Locarno, Stresemann, Arbeitslosenversicherung appear only as wrong options, not in my B50 notes. Harmless.
+- D17 B51 sc.5, sc.7: SA and SS appear without any explanation ("Draussen steht die SA. Im Saal stehen SA- und SS-Männer"); my notes of earlier blocks have nothing on them either. No question asks what they are. (b?) Small-medium.
+- D17 B51 sc.9: the feedback says "nach Röhm-Putsch und Hindenburgs Tod", but the Röhm-Putsch (1934) is told in no scene of the block. (b?) Medium: a main step of 1933/34 is missing.
+- D17 B51 sc.3: who set the Reichstag on fire, and how the NSDAP used it against the KPD, is not told. (b?) Small.
+- D17 B51 exam Q7: wrong options "Gesetz zur Wiederherstellung des Berufsbeamtentums (1933)" and "Gesetz über den Neuaufbau des Reichs (1934)" are not in my B51 notes; Q2 Hitler-Jugend likewise. Harmless, only wrong options.
+- D17 B52: answers earlier notes: rise of Mussolini and Stalin, Kollektivierung/Kulaken, Grosser Terror are told here, but B47-B51 already used Kulaken, Stalinismus and Holodomor (b). Small.
+- D17 B52 sc.10: why Stalin wanted the collectivisation (aim, use of the grain) is not told, only what happened. (b?) Small-medium.
+- D17 B52 sc.12: "NKWD" stands there without explanation; that it is the Geheimpolizei only follows from the question's right answer. (a) Small.
+- D17 B52 sc.7: "Zentralkomitee", "Parteiapparat" not explained in this story; Politbüro in sc.9 likewise. No question asks. Small.
+- D17 B52 Remember list: "Fasci 1919" stands in no scene (scenes only say Squadren). Small.
+- D18 B53 sc.5-6: Chamberlain is never introduced (office, country); it only follows from "London" and the end page. (a) Small.
+- D18 B53 sc.6: Hitler cancels "den Nichtangriffspakt mit Polen", but that this pact existed (when, why) was not told in this story. (a?) Small-medium.
+- D18 B53 sc.7: why Stalin wanted the pact is told only as "den Osten Polens"; other motives not told. Small.
+- D18 B53 sc.4: "Stresa-Front" is a wrong option, never taught. Blomberg and Fritsch appear only in the feedback, without their offices. (a) Small.
+- Answers earlier notes: München 1938 and Pakt 1939 are explained in B53 (b).
+- D19 B54 sc.9: "Wann endete der Krieg in Asien offiziell?" 2 September stands nowhere in the scene text (only heading "August/September 1945"); solved by excluding the two known dates; date and USS Missouri come only in the feedback. (a) Small.
+- D19 B54 sc.3: question asks for the aim behind the attack; the aims of Italy (Mittelmeer) and Japan (Ostasien, Rohstoffe) stand only in the feedback, although the story goal is "Kriegsziele Deutschlands, Italiens und Japans nennen". No scene shows Italy's aim. (a) Medium.
+- D19 B54 Remember: "Blitzkrieg" stands in no scene; how France was beaten so fast (and Denmark, Norway, Benelux) is not told either. (a) Medium.
+- D19 B54 sc.6-7: "die Achse" and "die Alliierten" are used without explanation (who belongs, since when). My notes have no "Achse" pact. (a) Medium.
+- D19 B54 sc.6: why Japan attacked Pearl Harbor and why Hitler declared war on the USA is not told. (a) Medium.
+- D19 B54 sc.5 practice 2: "Hitlers Plan" of a quick victory is asked but never told before (no "Barbarossa" either); guessable. (a) Small.
+- D19 B54 sc.9: why the USA used the atomic bombs is not told; Holocaust only named. Maybe later (b?). Small-medium.
+- D19 B54 exam Q7/Q9/Q12: "Achse", "Achsenmächte" and "Alliierte" are used in the exam too, still never explained. (a) Small in the exam, guessable.
+- D19 B55 sc.1 practice 2: compares Jalta with Potsdam before Potsdam is taught (sc.2) (b). Solvable from the text of sc.1. Small.
+- D19 B55 sc.2/5: "Vier Zonen": which power has which zone, how Berlin itself is divided, and why France gets a zone although not invited, is not told. No question needed it. Perhaps later (b?). Small-medium.
+- D19 B55 sc.4: "In Jalta schien man sich einig. Nun legt jede Seite die Beschlüsse anders aus": which decisions about Poland and what the quarrel was is not told. (a?) Small-medium.
+- D20 B56 Remember list: "Sechs Hauptorgane" with Wirtschafts- und Sozialrat, Treuhandrat, Sekretariat: no scene names these three or says what they do (a). Not asked in the story; exam still open. Small-medium.
+- D20 B56 sc.10 question "Wann dürfen Blauhelme Waffen einsetzen?": "nur zur Selbstverteidigung" is not in the scene, only in the feedback. Guessable (the other options are absurd). (a) Small.
+- D20 B56 sc.5: "Uniting for Peace" and "Notstandssitzung" are not in the scene text, only in question and options; the hint "Organ ohne Veto soll beraten" is enough. Small.
+- D21 B57 sc.6 question "Was folgte unmittelbar auf diese Krise?" (right: "Krisendialog und Rüstungskontrolle, etwa der heisse Draht"): neither the scene nor an earlier one says what followed; "heisser Draht" is explained only in sc.7 (b). Guessable by exclusion (wall was the year before; "beide Seiten erschrecken"). Small-medium.
+- D21 B57 sc.1 and sc.4: NATO is only named ("entstehen die NATO"; "tritt der NATO bei"): not said that it is a western defence alliance, who belongs to it, what the members promise, nor what the letters mean. Same for the Warschauer Pakt ("ein eigenes Bündnis", no members). (a so far, perhaps b in B58+). Medium.
+- D21 B57 sc.1: why a new currency leads to the blockade, and what Moscow wanted with it, is not told. (a so far) Small-medium.
+- D21 B57 sc.5: Suez-Krise in Egypt 1956 only named (a so far). sc.9: Vietnam only named as proxy war (still not explained, see B28); which reforms in Prague 1968 is not told. sc.10: "KSZE" appears only in feedback, options and Remember list, letters never spelled out. sc.12: "Mittelstreckenraketen" not explained. No question needed them. Small each.
+- D22 B57 exercise: update to the D21 entry on the Berlin blockade: what Moscow wanted is now told in the exercise feedback ("Die Sowjetunion will die Westmächte aus Berlin drängen"), so (b), one day after the story. Why the new currency triggered it is still not told (a so far). Small.
+- D22 B58 sc.5: "Im Saal sitzen Nehru, Zhou Enlai und Nasser": nobody says who they are or which country (map only labels Indien, China, Ägypten). The question about the Schlusscommuniqué asks something the scene did not tell (only its feedback does). (a so far) Small-medium.
+- D22 B58 sc.1/sc.5: Pakistan is among the five hosts of Bandung, but the story never says how it came about beside India in 1947. No question needed it. (a so far) Small.
+- D22 B58 sc.10: "Algerien ist frei" is told in sc.10, the war only in its feedback and in sc.11: told one scene later (b). Small.
+- D22 B58 exam Q9/Q11: wrong options name "Mao Zedongs Theorie der drei Welten" and "Nkrumah", never told in the story. Not needed for the answer. (a so far) Small.
+- D23 B59 sc.5: "Rossi-Plan" 1833 is named without telling who Rossi is, what the plan wanted or why it failed; not in B17 or B34 either (a so far). No question needed it. Small.
+- D23 B59 sc.8: "Zweckartikel" is used without explanation; you guess it from the word and the options "Staatsziel" / "Mittel zum Zweck" (a so far). Small.
