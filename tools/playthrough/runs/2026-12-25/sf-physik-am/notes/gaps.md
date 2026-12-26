@@ -246,3 +246,6 @@
 - D43 09:00 to 09:45: 39-1 proof, two reviews, 39-1 block exam (16/16): no gap. The words Φ, α, Binomialverteilung were not asked.
 - D43 09:46 to 11:05: review, 39-1 trainer, 49-1 story (16 scenes, 49/49): no question needed anything untaught; two equations with two unknowns are solved by subtracting, shown in scene 2. Remember page (small): "konvexes Vieleck" and the symbols b̄_i, ā_is stand there without explanation (never in the scenes; a, last block).
 - D44 09:21 49-1 block exam question 16 (small): "soll x in die Basis. Die Nichtbasisvariable y bleibt 0": Basis and Nichtbasisvariable are not in my notes of the story (a, last block). Solvable from "bleibt 0" and "wie weit darf x wachsen". Everything else was taught.
+- D44 09:51 to 10:43: one review and six repetition exercises (08-4, 39-1, 28-1, 10-3, 07-2, 10-4): no gap, everything was taught.
+- D44 10:44 to 11:17: 08-1, 15-1, 07-3, 07-1 repetition: no gap, everything was taught.
+- D45 09:01 to 09:15: 49-1 trainer and review: only "soll x in die Basis. Die Nichtbasisvariable y bleibt 0" in the level 2 task (small, a, last block; same words as in the block exam D44): solvable from "bleibt 0". Otherwise no gap.

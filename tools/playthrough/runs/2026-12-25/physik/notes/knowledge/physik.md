@@ -2036,3 +2036,87 @@ a*10^n, 1<=a<10. Multiply: front numbers times, exponents plus; divide: exponent
 - I = F/(l*B): 30 mN, 20 cm, 50 mT: 3 A. Frame with n turns: n = F/(I*b*B): 0.24 N, 0.5 A, 6 cm, 0.2 T: 40. 1 T = 1 V*s/m2; 1 T*A*m = 1 N.
 - The Halbwertszeit depends only on the Nuklid (its fingerprint). T 8 days, 20 days: 0.5^2.5 = 17.7 % left. T 2 h and 3 h after 6 h: 1/8 and 1/4, twice as many.
 - Red of a T-shirt = Farbstoff, no Interferenz; soap skin, oil film and air gap: two reflected Teilwellen.
+### From the returns (D46 10:19-11:08: 43-1 Guess first, 18-2 and 47-1 Explain, 21-1 and 04-3 Find the mistake, 17-1 Your next line, 05-2 vector route, 02-1 trainer)
+- lambda = c/f: microwave 2.45 GHz: 12.2 cm. High frequency = short wave; obstacles disturb mainly waves that are shorter than the obstacle. In one Periode the wave runs exactly one Wellenlänge: 6 m, 2 s: 10.8 km/h; 12 m, 2.8 s: 15.4 km/h.
+- Leistungszahl (COP) = Kennzahl of a Wärmepumpe, typically 3 to 8, it also uses Umgebungswärme. Zugeführte Leistung P_zu = power a device takes up, e.g. the electrical power of a motor.
+- Auftrieb: density of the LIQUID, not of the body (typical wrong line): body 2000 kg/m3, 0.07 m3 in water, g 10: 700 N (not 1400); 0.03 m3: 300 N; body 600 kg/m3, 0.06 m3: 600 N.
+- m g h = 1/2 m v^2: divide by m, times 2, root (only the positive one): v = sqrt(2 g h).
+- Mean a = Δv/Δt by components; Δv = v2 - v1, tip minus tip. v1 (0,4), v2 (2,-1), 2 s: Δv (2,-5), a (1,-2.5) m/s2. v1 (3,0), v2 (-4,3): Δv (-7,3), a (-3.5,1.5). v1 (2,3), v2 (-2,2): Δv (-4,-1), a (-2,-0.5). a points in the direction of the change, not of travel.
+- 5 e^(6x) = 40: e^(6x) = 8, 6x = ln 8, x = ln(8)/6: divide the whole ln, not the number inside. ln 20 - ln 4 = ln 5 (not ln 16); ln 5 + ln 8 = ln 40 (not ln 13).
+- 144 km/h = 40 m/s; 3 km2 = 3 000 000 m2; 385 m in 55 s: 7 m/s = 25.2 km/h.
+- Nukleon = Sammelname for Proton and Neutron. Proton = Kernbaustein with charge +e and mass 1.673*10^-27 kg.
+### From the returns (D46 11:09-12:00: 02-2 and 45-2 Explain, 03-1 and 21-2 trainer, 22-1 derivation, 28-3 and 23-1 Guess first)
+- Führende Nullen = zeros before the first non-zero digit, never signifikant. Rundestelle = last digit still given after rounding.
+- Fermi: 44 weeks*4 days*9 h, 1 h each = 1584 tunings a year. Bounds: 3.2 million households, every 40th to every 20th, 400 a year per tuner: 200 to 400 tuners. 8 million people, 2 per household, every 10th, 1000 a year: 400 tuners.
+- Satellite speed, order: m v^2/r = G M m/r^2; divide by m (satellite): v^2/r = GM/r^2; times r: v^2 = GM/r; root. Wrong lines: satellite mass left under the root; GM/r without root; v^2 = GM/r^3 (times r takes one r away below). Nearer = faster.
+- Petrol engine 450 kJ/s in, 80 % lost: 90 kW. Carnot: 100/20 °C: 1 - 293/373 = 21.4 %; 600/40 °C: 1 - 313/873 = 64.1 %. Even a perfect machine cannot turn all heat into work.
+- Floating: boat 550 kg in 1100 kg/m3: 500 dm3 displaced. Block 50 dm3 at 200 kg/m3: 10 dm3 under, F_A 98.1 N. Raft 0.8 m3, 60 kg: 740 kg load.
+- Totalreflexion = complete reflection at the boundary when no refracted ray is possible any more. Brechungswinkel = angle between refracted ray and Einfallslot.
+- Kepler 3 with the Earth: T in years = (distance in Earth distances)^1.5: Saturn 9.54: 29.5 years; Neptun 30.1: 165 years. Further out: longer way and slower.
+### For B89 (exercise "Guess first" 40-1 3/3 and exam 19/19 on D47; trainer 3 in a row still open)
+- Heizgerät at another voltage, same R: P2 = U2^2/(U1^2/P1): 230 V 2000 W at 120 V: 544.4 W; 230 V 500 W at 120 V: 136.1 W. Half the voltage means also half the current, together a quarter of the power.
+- Cost of a year: 8 W, 5 h a day: 8*5*365 = 14.6 kWh, at 0.25 Fr. 3.65 Fr. Time counts just as much as power: small devices running all the time cost a lot.
+- Exam: 230 V 2300 W: I 10 A, R 23 Ω. 9 Ω at 6 V: 4 W. 7 V 4 A: 28 W. Lamp 12 V 24 W: 6 Ω. 6 V 3 W: 12 Ω. 0.2 A, 150 Ω: 6 W. 80 W, 20 Ω: 2 A. 4 Ω, 12 V: 36 W. Three times the voltage: 9 times the power.
+### From the returns and recall (D46 12:00-12:09: 23-2 derivation; D47 09:07-09:18)
+- Kepler 3, order again: m w^2 r = GMm/r^2; w = 2 pi/T; put in and divide by m; times T^2 and r^2; T^2/r^3 = 4 pi^2/(GM). One turn is the angle 2 pi in the time T; 2 pi gets squared too.
+- Compare motors by the ratio, not by watts: 150/200 = 75 % beats 700/1000 = 70 %. Loss = 100 % - η (65 %: 35 %). Wärmepumpe 10 kW heat, 2.5 kW electricity: 7.5 kW from the surroundings.
+### From the returns and recall (D47 09:43-10:39: 3 recall rounds, 28-1 Guess first, 34-2 Explain, 36-1 trainer, 35-1 Find the mistake, 28-2 rearranging, 27-1 derivation)
+- Petrol engine: 500 kJ/s in, 60 % lost: 200 kW; 800, 75 % lost: 200 kW; 450, 65 % lost: 157.5, rounded 158 kW. Most of the fuel's heat only warms the surroundings.
+- Words of the block: Feldlinie = Modelllinie, deren Tangente die Kraftrichtung auf eine positive Ladung zeigt. Plattenkondensator = zwei geladene Platten, dazwischen näherungsweise ein homogenes Feld.
+- W = QU: 15 C, 8 V: 120 J. 18 V, 1 A, 40 s: Q 40 C, W 720 J. 200 W, 10 h: 2 kWh.
+- mm to m: divide by 1000 (not 100). 8 mm, 500 V: 62 500 V/m; 4 mm, 400 V and 8 mm, 800 V: 100 000 V/m.
+- Rearranging η = 1 - T1/T2: minus 1, times (-T2): T1 = T2(1 - η); then divide by (1 - η): T2 = T1/(1 - η). W = (1 - T1/T2)Q: divide by Q first, then the same: T1 = T2(1 - W/Q).
+- Mixing water, order: c m1(ϑ1 - ϑM) = c m2(ϑM - ϑ2); divide by c, put in numbers; multiply out; all ϑM on one side (the masses are ADDED); divide. 100 g 56 °C + 300 g 16 °C: 26 °C. 400 g 79 °C + 100 g 9 °C: 65 °C. 200 g 71 °C + 300 g 21 °C: 41 °C. Nearer to the bigger amount. Wrong lines: simple mean (only equal masses); ϑM - ϑ1 for the warm water (it cools: ϑ1 - ϑM); subtracting the masses.
+### From the returns (D47 10:40-11:32: 06-1, 06-2, 37-2 Draw the derivative, 14-1 and 24-1 Explain, 03-2 trainer, 05-4 Guess first, 37-1 area fields, 09-2 curve)
+- Slope chain: slope of s-t = v, slope of v-t = a, slope of Q-t = I. s-t parabola getting flatter: v-t falling straight line, a constant (braking to a stop). v constant: a = 0, not Stillstand. Q stays the same: no current; Q falls: I negative (2 C to 0 in 2 s: -1 A).
+- Backwards with areas: area under a-t = change of v, Dv = a*Dt. From rest, 2 s each with a = 3, -3, -1: v = 6, 0, -2 m/s. Area under I-t = Ladung, 1 A*s = 1 C: 6 A for 5 s, then to 0 in 2 s: 30 + 6 = 36 C; 10 A for 4 s, then to 0 in 1 s: 40 + 5 = 45 C.
+- Words: v1, v2 before the Stoss, u1, u2 after; u without index = common speed after a vollständig unelastischer Stoss. Abgeschlossenes System = no outer forces that change the Gesamtimpuls. T ~ mean Ekin: read "proportional zu", double the mean Bewegungsenergie = double T. Temperaturdifferenz: same number in K and °C, mostly given in K.
+- s = a*t^2 from rest: v = 2 a t: 2.5 t^2 at 5 s: 25 m/s; 3 t^2 at 6 s: 36; 4 t^2 at 4 s: 32. At the end twice as fast as the average.
+- Rounding of products: 2.7 cm x 15.9 cm = 43 cm2; U with r = 98.4 cm: 618 cm.
+- Density = slope of the m-V line: 28 g/4 cm3 = 7 g/cm3. Only a density smaller than water (1 g/cm3) floats.
+### For B89 (trainer 3/3 on D48, block complete)
+- 30 Ω, 1 A: I^2*R = 30 W. 18 Ω at 12 V: 144/18 = 8 W. Lamp 24 V, 48 W: R = U^2/P = 12 Ω in operation, I = P/U = 2 A.
+## B90 Leistung in Reihen- und Parallelschaltung (rm-physik-physik-40-2; story D48)
+- Reihe: only one way, so the Stromstärke I is the same everywhere; the voltages add up, the bigger resistor gets the bigger voltage. Steps: R_ges = R1 + R2, then I = U/R_ges, then for each P = I^2*R or P_n = U_n*I_n (voltage over exactly this part times current through exactly this part; never the total voltage).
+- 100 Ω + 200 Ω at 12 V: 0.04 A, 4 V and 8 V, 0.16 W and 0.32 W. 10 + 30 Ω at 20 V: 0.5 A, the 30 Ω 7.5 W. 12 V, 0.5 A, 3 V over one: 1.5 W (not 6).
+- Gesamtleistung = sum of the single powers, ALWAYS (series or parallel). Check: U_ges*I or U_ges^2/R_ges. 24 V, 0.5 A = 12 W, two take 3 and 4 W: the third 5 W.
+- Current from the total power (series): I = root(P_ges/(R1 + R2)). 40 W, 10 Ω: 2 A; 80 W, 5 + 15 Ω: 2 A. Do not forget the root.
+- Who takes most: Reihe: same I, P = I^2*R, P ~ R: the BIGGEST resistor (10 Ω 4 W -> 25 Ω 10 W). Parallel: same U, P = U^2/R, P ~ 1/R: the SMALLEST resistor (5 Ω 40 W: U^2 = P*R = 200, 8 Ω 25 W). 20 and 80 Ω: in series the 80, parallel the 20.
+- Parallel: each branch has the full voltage. I = U/R in each branch, the smaller resistor carries more current, total current = sum. 6 and 12 Ω at 12 V: 24 W + 12 W = 36 W. 15 and 45 Ω at 30 V: the 45 Ω 20 W. 10 and 20 Ω at 20 V: 2 + 1 = 3 A.
+- R_ges parallel = R1*R2/(R1 + R2) (product over sum), always smaller than the smallest single one. Or 1/R_ges = 1/R1 + 1/R2, common denominator, and turn it over at the end (20 and 5 Ω: 5/20 = 1/4, so 4 Ω). 6 and 12: 4 Ω, 144/4 = 36 W. 12 and 4: 3 Ω. 30 and 60 at 40 V: 20 Ω, 80 W.
+- Two equal R at the same U: parallel 2U^2/R, series U^2/(2R): parallel is 4 times series. 2 x 10 Ω at 20 V: 20 W and 80 W. Parallel 40 W -> series 10 W; series 15 W -> parallel 60 W. 2 x 20 Ω in series at 40 V: 40 W (parallel 160 W).
+- Lichterkette: equal lamps in series share the voltage equally. 20 lamps at 230 V: 11.5 V each, at 0.2 A 2.3 W each, together 46 W. 25 lamps, 0.25 A: 9.2 V, 2.3 W. One burns out: the only way is broken, no current, all go out.
+- At home all devices are parallel: each has the full Netzspannung, each can be switched off alone; the toaster does not change the lamp.
+### From the returns and recall (D47 11:33-11:51, D48 09:05-09:41)
+- Welle = swinging particles make their neighbours swing too, the Störung spreads. Schwingungsrichtung = direction in which the single particles move; Ausbreitungsrichtung = direction of the whole wave. P-Welle longitudinal, always first; S-Welle transversal (Scherwelle).
+- Glider 0.75 N, 1.5 m/s2: at 3 N 6 m/s2. 15 kg on the Moon (g 1.62): 24.3 N.
+- A = pi*r^2 needs the radius = half the Durchmesser: 0.4 mm: 0.04 pi mm2; 1.2 mm: 0.36 pi; 1 mm: 0.25 pi.
+- Motor η 0.8 lifts 200 kg by 6 m in 15 s: 784.8 W out, 981 W in. 1500 W at 0.8: 300 W lost. 600 in, 420 out: 70 %.
+- Volumenarbeit W = p*ΔV, ΔV = V2 - V1; Pa*m3 = J, Pa*m2 = N (a force). 250 kPa, 6 L: 1500 J. 2 bar, 3 to 7 L: 800 J. 40 cm2 piston, 2 bar, 15 cm: 0.0006 m3, 120 J. 300 kPa, 900 J: 3 L. Work = area under the p-V line: falling 500 to 100 kPa over 3 L: 300 + 600 = 900 J; 200 kPa 1 to 4 L, then to 0 at 6 L: 800 J. Compressing 5 to 2 L: ΔV = -3 L, work is done ON the gas. Umlauf: out 400 kPa, back 150 kPa, 3 L: 1200 - 450 = 750 J Nutzarbeit.
+- B90, card "Remember": Reihe: R_ges = R1 + R2 + ..., U_ges = U1 + U2 + ...; Parallel: 1/R_ges = 1/R1 + 1/R2 + ..., I_ges = I1 + I2 + ...; both: P_ges = P1 + P2 + ... = U_ges*I_ges.
+### From the returns (D48 10:18-11:09: 38-2, 24-2, 32-1, 13-2, 50-1, 32-2, 07-2)
+- Parallel, Ersatzwiderstand: 12 and 24 Ω: 8 Ω; 60 and 30 Ω: 20 Ω; 90 and 45 Ω: 30 Ω. Always smaller than the smallest single one.
+- Heissleiter (NTC) = Halbleiterwiderstand whose Widerstand sinks when the temperature rises. Gefühlte Temperatur = subjektives Wärmeempfinden (Feuchte, Wind, Sonne, Kleidung, Aktivität).
+- Mixing, rearranged: c1 m1 (T1 - T) = Q: T1 = Q/(c1 m1) + T. m1(T1 - T) = m2(T - T2): T1 = m2(T - T2)/m1 + T; T2 = m1(T - T1)/m2 + T (divide by m2, minus T, times -1). Work from the outside to the inside: plus is undone with minus, times with divided by.
+- Ice of 0 °C melts completely in warm water, derivation: Q_ab = m_W c (θ_W - θ_M); Q_zu = m_E q_S + m_E c θ_M (melt AND warm the Schmelzwasser from 0 °C); set equal and multiply out; all θ_M on one side: (m_E + m_W) c θ_M = m_W c θ_W - m_E q_S; so θ_M = (m_W c θ_W - m_E q_S)/((m_E + m_W) c). Mistakes: forgetting m_E q_S (mixture too warm), forgetting to warm the Schmelzwasser, + instead of - in front of m_E q_S.
+- Circle: v = 2pi r/T (20 m, 2 s: 20pi m/s). a_r = v^2/r, square v: 7 m/s, 2 m: 24.5 m/s2; 11 m/s, 4 m: 30.25 m/s2.
+- Line through (0|5) and (3|2): Steigung -1. Fixed distance (inverse): 20 km/h 6 h, 40 km/h 3 h. y = a x^-2, x times 4: y times 1/16.
+- Way = area under the v-t graph: rectangle v0*t plus triangle 1/2 a t^2. 2 m/s, 3 m/s2, 6 s: 12 + 54 = 66 m. 8 m/s, 1 m/s2, 2 s: 16 + 2 = 18 m. Bike up to 8 m/s in 4 s, 3 s steady, stops in 3 s: 16 + 24 + 12 = 52 m.
+### From the returns (D48 11:10-11:27: 08-1 Explain, 27-2 derivation)
+- Bahngeschwindigkeit v = Geschwindigkeit entlang der Kreisbahn, v = 2pi r/T = omega*r, points tangential (always say the direction too). Umlaufdauer T = time for one full turn, unit s.
+- Mischtemperatur ice (0 °C) in warm water, letters T and L_s: T_m = (m_W c T_W - m_E L_s)/((m_E + m_W) c). When m_E L_s is brought to the other side its sign changes. Das Schmelzen costs much heat without the temperature rising.
+### For B90 (exercise "Guess first" 40-2 3/3 and exam 19/19 on D49; trainer 3 in a row still open)
+- Reihe, power of the first: 20 + 20 Ω at 12 V: 0.3 A, 1.8 W. 40 + 80 Ω at 12 V: 0.1 A, the 40 Ω 0.4 W. 40 + 20 Ω at 230 V: 3.83 A, the 40 Ω 587.78 W. 2 + 20 Ω at 66 V: 3 A, 18 W and 180 W.
+- 4 and 8 Ω at 24 V: parallel 144 + 72 = 216 W, series 2 A, 48 W, the 8 Ω 32 W. 3 and 4 Ω parallel at 18 V: 108 + 81 = 189 W.
+- R1 = 2 R2: in Reihe P1:P2 = 2:1, parallel 1:2. 16 lamps in series at 230 V, 0.1 A: 14.375 V, 1.4375 W each.
+### From recall (D49 09:08-09:19)
+- Heizgerät 230 V/1150 W: R = 46 Ω stays; at 115 V a quarter, 287.5 W (not half). U = P/I: 60 W, 2.5 A: 24 V. 600 J in 5 min: 2 W (minutes into seconds). 230 V, 6 A: 1380 W. 48 V, 250 mA = 0.25 A: 12 W. 40 W at 10 Ω: P/R = 4 is I^2, I = 2 A.
+- Ein Watt = ein Joule pro Sekunde, so 1 Wattsekunde = 1 J. System without exchange of particles, work, heat: isoliert, Q and W null.
+### For B90 (trainer 3/3 on D49, block complete)
+- Reihe, I given: P1 = I^2*R1 (1 A, 13 Ω: 13 W; the 9 Ω does not matter). Parallel 2 and 6 Ω at 6 V: 18 + 6 = 24 W. Two 3 Ω at 24 V: Reihe 576/6 = 96 W, parallel 2*192 = 384 W (4 times as much).
+### From the returns (D49 09:46-10:18: 18-1 Area fields, 42-1 Guess first, 40-1 Explain, 07-1 Hit the curve, 42-2 trainer)
+- P-t diagram: area = energy, W = P*t. 400 W for 1 s + 300 W for 3 s: 1300 J. 100 W 4 s + 500 W 3 s: 1900 J. 600 W 4 s + 200 W 3 s: 3000 J.
+- F = I*l*B, perpendicular: 30 A, 35 cm, 0.8 T: 8.4 N; 10 A, 50 cm, 0.2 T: 1 N; 6 A, 15 cm, 0.8 T: 0.72 N. A single loop is weak, so a motor has hundreds of Windungen.
+- Nennleistung = power written on the device; can differ clearly from the real power. P = I^2 R: power at a resistor when current and resistance are known.
+- s(t) = s0 + v*t from two points: 13 m at 2 s, 16 m at 4 s: v = 3/2 = 1.5 m/s, back to t = 0: s0 = 10 m. Falling line = v negative = moving back (25 m to 15 m in 10 s: -1 m/s).
+- Parallele Leiter: 3 A, 2 A, 4 m: 0.3 µN/m. 18 A, 3 A, 6 cm, 2 m long: 360 µN. 560 µN/m, 1 cm, 14 A: I2 = 2 A.

@@ -207,3 +207,28 @@
 - D42 09:00–09:16 trainer B41-1 (3/3), warm-up (5/5), repetition B19-1 (3/3): nothing expected that was not taught before. Did not hurt.
 - D42 09:16–10:07 reviews (20/20), repetitions B71-2 (3/3), B83-1 (3/3), B57-1 trainer (3/3), explain B75-2 (2/2): nothing expected that was not taught before. Did not hurt.
 - D42 10:07–10:59 reviews (25/25), repetitions B57-2 (3/3), B19-2 (3/3), B67-3 (3/3): nothing expected that was not taught before. Did not hurt.
+- D42 11:01–11:53 trainer B83-2 (3/3), reviews (20/20), repetitions B67-1 (3/3), B67-2 trainer (3/3), explain B51-1 (2/2): nothing expected that was not taught before. Did not hurt.
+- D42 11:55–12:45 reviews (20/20), repetitions B98-1 (3/3), B104-1 (3/3), B106-1 (3/3), B98-2 (3/3): nothing expected that was not taught before. Did not hurt.
+- D42 12:57 explain B51-2, 2 of 2: "Explain Formel von Newton-Leibniz in your own words": the name does not stand in my notes of B51-2 (Hauptsatz and Fundamentalsatz do); guessed that it is F(b)−F(a). Probably (a) or only a short glossary word I did not note. Small, cost half a point.
+- D43 09:14 "What do you still know?" 1 of 5: "What does Formel von Newton-Leibniz mean?" – only right because the explain exercise on D42 had shown the text. Did not hurt this time.
+- D43 09:00–11:58 story B41-2 (56/56, last 5/5), reviews (60/60): nothing expected that was not taught before (Produktregel, e^(kt), Krümmung from B34-3, Kettenregel for the box known). Did not hurt.
+- D43 11:58–12:51 repetitions B36-1, B41-1 explain, B49-2, B06-1 and 4 review rounds (20/20): nothing expected that was not taught before. Did not hurt.
+- D43 12:52–13:11 reviews (10/10), repetition B36-2 (3/3): nothing expected that was not taught before. Did not hurt.
+- D44 09:00–09:42 exercise B41-2, warm-up, reviews (15/15), repetitions B68-2, B71-2: nothing expected that was not taught before. Did not hurt.
+- D44 09:43–10:32 exam B41-2 (19/19), reviews (20/20): nothing expected that was not taught before. Did not hurt.
+- D44 10:33–11:23 repetitions B45-1, B102-1, 5 review rounds (25/25), trainer B41-2 (3/3): nothing expected that was not taught before. Did not hurt.
+- D44 11:23–13:10 story B40-1 scenes 1–12 (all right), 10 review rounds (50/50): nothing expected that was not taught before (Ableitung, second Ableitung, x³−12x from B41-2). The Schachtel in B41-2 (day 43) was already an Extremwertaufgabe before this block (b); did not hurt.
+(Correction D44: 11 review rounds, 55/55, not 10 rounds.)
+- D45 09:01–09:56 story B40-1 scenes 13–18, warm-up and reviews: nothing expected that was not taught before (Produktregel and e^(kt) are repeated in scene 18). Did not hurt.
+- D45 09:57–10:49 B40-1 scene 19, last questions, guess exercise, review (5/5), exam (19/19): nothing expected that was not taught before. Exam Q18 (Radius of the Halbkreise) was not asked in the story in my notes, but is just y/2. Did not hurt.
+- D45 10:50–11:43 6 review rounds (30/30), trainer B40-1 (3/3), repetition B46-1 (3/3): nothing expected that was not taught before. Did not hurt.
+- D45 11:44–12:34 6 review rounds (30/30), explain B41-2 (2/2), guess B34-3 (3/3): no question failed for something untaught. The explain exercise names "Linksgekrümmt (konvex)"; the word "konvex" is not in my notes (perhaps on a screen, but not noted). Did not hurt, "linksgekrümmt" was known. Honest: in "Streng monoton steigend" I wrote a<b → f(a)<f(b), which is not in my notes either; the f' part is.
+- D45 12:35–12:59 3 review rounds (15/15), guess B45-2 (3/3): nothing expected that was not taught before. Did not hurt.
+- D45 13:00–13:11 2 review rounds (10/10): nothing expected that was not taught before.
+- D46 09:00–11:26 B42-1 story (43/43, last 5/5) and 14 review rounds (70/70): nothing expected that was not taught before. Produktregel, e^(kt), Grenzwerte and Definitionslücken were known. Did not hurt.
+- D46 11:27–12:19 4 review rounds (18/18), find the mistake B104-2, explain B40-1, proof B44-1, guess B102-2: nothing expected that was not taught before. In the explanation "Relatives Extremum" I forgot f'=0 and the sign of f'' (own gap, was taught).
+- D46 12:20–13:09 repetitions B71-3, B05-1, B05-3, B74-1, B71-1, B05-2 and exercise B42-1: nothing expected that was not taught before. Did not hurt.
+- D46 13:11 repetition B26-1 (3/3): nothing expected that was not taught before.
+- D47 09:01 B42-1 exam (19/19): nothing expected that was not taught before.
+- D47 09:29–09:53 3 review rounds (15/15) and trainer B42-1 (3/3): nothing expected that was not taught before.
+- D47 09:54–11:20 4 review rounds (20/20) and B53-1 story (31/31, last 5/5): nothing expected that was not taught before. Stammfunktion, Hauptsatz and Mitternachtsformel were known. Did not hurt.

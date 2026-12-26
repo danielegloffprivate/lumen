@@ -2264,3 +2264,281 @@
 - Exact sin: write the angle with an acute one, put in, sign of the Quadrant, known value. sin 240°=sin(180°+60°)=−sin 60°=−√3/2 (3rd Quadrant). sin 315°=sin(360°−45°)=−√2/2; sin 330°=−sin 30°=−1/2 (4th). Sinus = y-Koordinate, Kosinus = x-Koordinate on the Einheitskreis.
 - f=2|x−3|−2, f(−x)=2|x+3|−2 (minus at x: y-Achse, all x change sign). f=0,5(x+1)²+2, 2·f(x)=(x+1)²+4: every y times 2, also of the Scheitel, x stays. Wurzel from (2|1) to the right through (3|−1): −2√(x−2)+1; a minus under the root would mirror it horizontally.
 - Angle between vectors: Skalarprodukt, lengths, Skalarprodukt / product of the lengths, Arkuskosinus. (−3,−6,−2),(−2,−1,−2): 16/21, 40,4°. (−2,3,6),(0,−3,4): 15/35, 64,6°. (−2,1,−2),(−6,3,2): 11/21, 58,4°. cos always between −1 and 1; positive Skalarprodukt = acute.
+### Trainer B83-2 (3/3) – block B83-2 complete (day 42); reviews day 42 (11:07, 11:23, 11:29, 11:43), 20/20
+- Trainer examples: S12 of (−4,1,3)+t(−1,−2,3): 3+3t=0, t=−1, S12(−3|3|0). S23 of (−9,−1,7)+t(3,0,−1): x1=0, t=3, S23(0|−1|4). S3 of (−5,−4,−4)+t(−5,−4,0)+s(−5,0,−4): x1=0 and x2=0: t=−1, s=0, x3=−4.
+- 3x−4y=20 → y=0,75x−5 (divide by −4). Normalenvektor (8,4): direction (4,−8), m=−2 (0,5 would be the slope of n).
+- Kreis: M(4|−3) through O: r²=16+9=25, (x−4)²+(y+3)²=25. Ends of a Durchmesser A(−2|3), B(6|−3): AB=10, r=5. P(5|k) on (x−2)²+(y−1)²=25: (k−1)²=16, k=−3 or 5. Einheitskreis x²+y²=1.
+- Tangente: x²+y²=100 in B(−6|8): −6x+8y=100, y-Achse at 12,5. 8x+15y=289: r²=289, r=17. M(−1|2), B(4|4): slope of MB 2/5 → Tangente −2,5. M(2|−1), B(5|3): 3x+4y=27 (put B in).
+- −x+7=5x−2: x=1,5. 6=6 left after Gleichsetzen: identisch, unendlich many common points. 4x+1 and 2a·x+1 identisch: a=2.
+- B=A+AB: (1|4|−2)+(3,−2,5)=(4|2|3). λ from one coordinate, check with the others: 2−3λ=−7, λ=3.
+### Repetitions day 42: B67-1 "Which line follows?" (3/3), explain B51-1 (2/2), trainer B67-2 (3/3)
+- Linearkombination v=r·a+s·b: first row solved for r, second row written down, r put in, s, back into the first row; Probe in the second. r(1,−3)+s(2,2)=(−2,−10): r=−2−2s, s=−2, r=2. r(1,2)+s(−4,−4)=(−21,−22): s=5, r=−1. r and s = Koordinaten of v in the basis a, b.
+- linear unabhängig: r·a+s·b=0 has only r=s=0: (1,−3),(2,2): r=−2s, 6s+2s=8s=0. A term changes its sign when it goes to the other side.
+- Integrationskonstante C: any reelle Zahl; Stammfunktionen of the same function differ only by C. ∫(f±g)dx=∫f dx±∫g dx.
+- ONB: (−2,3)·(2,−1)=−7, not senkrecht. v=(6,2) in the 45°-ONB: 8/√2≈5,657 and −4/√2≈−2,828. (2,1),(−1,2) divided by √5, v=(−1,−1): −3/√5≈−1,342 and −1/√5≈−0,447.
+- Correction to the heading above "Trainer B83-2 … complete (day 42)": this was only a repetition of the trainer; block B83-2 was already complete on day 29.
+### Reviews day 42 (11:55, 12:07, 12:20, 12:33), 20/20; repetitions B98-1 guess, B104-1 area, B106-1 and B98-2 "Find the mistake" (all 3/3)
+- Punktprobe: every line must give exactly the same λ, with the same sign (2, 2, −2: not on the line). Richtungsvektor from A(2|5), B(2|−1): B−A=(0,−6). Ebene: put s and t into each line; to test a point: row of the plane = coordinate of the point, two equations give s and t, the third is the control.
+- Identische Geraden: directions kollinear and the Stützpunkt of one lies on the other: (0,3)+s(1,−2) and (2,q)+t(−2,4): s=2, q=−1. (4,a) and (−6,9) kollinear: k=−1,5, a=−6.
+- Tangentenlänge from Q: √(MQ²−r²): M(1|2), r=4, Q(9|3): √(65−16)=7.
+- The x1-Achse is only drawn at 45°; in the space all axes are senkrecht to each other. Corner of a room: x3 = edge between the two walls.
+- Kreuzprodukt, second Komponente a3b1−a1b3 (only lines 1 and 3). (3,1,0)×(1,4,0)=(0,0,11): Parallelogramm 11. (1,0,2)×(0,3,1)=(−6,−1,3).
+- One Ausreisser pulls the Mittelwert up, the Median stays almost where it is: 35, 30, 40, 20, 40, 400: Mittelwert 94,17.
+- P(A∪B)=P(A)+P(B)−P(A∩B), because the field A∩B is counted twice: 0,5+0,6−0,3=0,8. Bus and rain: fields 0,36; 0,04; 0,18; 0,42; P_B(R)=0,36/(0,36+0,18)=2/3.
+- Ohne Zurücklegen: one ball less at the second draw, on top and below: 4 red of 7: 4/7·3/6=2/7. Mindestens ein Treffer = 1 − P(jedes Mal daneben): p=1/5, 2 tries: 1−(4/5)²=9/25; p=1/6, 3 tries: 1−(5/6)³=91/216 (not 1−(1/6)³).
+- Standardabweichung (division by n): Mittelwert, squared Abweichungen, sum DIVIDED BY n = Varianz, then the root. 12, 18, 18, 20: x̄=17, 36/4=9, s̃=3. 18, 8, 8, 18: 100/4=25, s̃=5. Usual slips: root forgotten, division forgotten.
+### Review day 42 (12:46), 5/5; explain B51-2 (1,5/2)
+- Formel von Newton-Leibniz = other name for the Rechenformel of the Hauptsatz: ∫_a^b f(x)dx=[F(x)]_a^b=F(b)−F(a). Fundamentalsatz der Analysis = other name for the Hauptsatz; it connects Differenzial- and Integralrechnung.
+- Punktprobe Ebene: a Widerspruch (third line does not fit) = point not in the plane. Two lines, kollineare directions, Punktprobe t=2 and t=−1: Widerspruch, so parallel.
+- Raum: x1 = nach vorne, x2 = nach rechts, x3 = nach oben, whatever order you walk: 5 right, 2 front, 3 up = (2|5|3).
+- Dreieck = half the Betrag of the Kreuzprodukt: (4,1,0)×(2,3,0)=(0,0,10): 5. Third Komponente a1b2−a2b1: (2,3,0)×(4,−1,0): −14 (arrow points down).
+### Review day 42 (13:01), 5/5; repetition B68-1 "Vector route" (2/3)
+- Three points on a line: AB=(1,2,3), AC=(3,6,9)=3·AB: collinear, no Ebene. Higher changes x3, nach vorne changes x1. Parallelogramm = 2·Dreieck (7,5 → 15). First Komponente a2b3−a3b2: (3,1,2)×(2,4,−1)=(−9,7,10).
+- Spurpunkt = where a Gerade meets a Koordinatenebene.
+- Mittelpunkt = Durchschnitt of the coordinates: (0|3),(4|−1): (2|1). B from A and M: b=2m−a, the same way again from M: A(−3|3), M(0|0): B(3|−3). Schwerpunkt s=⅓(a+b+c): (3|4),(3|2),(−3|0): (1|2). Seitenhalbierende 21 long: |AS|=⅔·21=14 (2:1).
+## B41-2 Extrempunkte, Monotonie, Krümmung, Wendepunkte und der Graph, "Expedition durch das e-Tal" (day 43); scenes 1–6 of 17
+- First the Ableitungen. Product with e^x: Produktregel, then factor out e^x: f=(x−2)e^x: f'=1·e^x+(x−2)e^x=(x−1)e^x, f''=x·e^x. (x+2)e^x → (x+3)e^x. (2x+6)e^x → (2x+8)e^x, null at −4 (e^x never 0).
+- Extremstellen: 1) f'(x)=0, 2) put the Stelle into f'': f''<0 Hochpunkt (Gipfel), f''>0 Tiefpunkt (Tal). (x−2)e^x at 1: f''(1)=e≈2,72>0: Tiefpunkt. x³−27x: x=±3, f''=6x: Hochpunkt at −3 (−18). −x²+10x at 5: f''=−2: Hochpunkt.
+- f'(x)=0 is only the notwendige Bedingung (sure is only: slope null). Sattelpunkt: flat, f'=0, but f' does not change its sign, the curve goes on rising (or falling): x³ at 0.
+- f''(x_E)=0 too: test undecided. Then look at the Vorzeichenwechsel of f': minus → plus Tiefpunkt, plus → minus Hochpunkt, no change Sattelpunkt. x⁴: f''(0)=0, f'=4x³ from − to +: Tiefpunkt.
+- Degree 4 can have three Extrempunkte: x⁴−18x²: f'=4x(x²−9): 0, 3, −3; f''=12x²−36: f''(0)=−36 Hochpunkt, f''(±3)=72 two Tiefpunkte. x⁴−8x²: 0, ±2.
+- Height of the point: put x into f, NOT into f'; negative numbers always in brackets: x²+4x−3: x=−2, 4−8−3=−7. (x−2)e^x: T(1|−e). x²+6x−1: x=−3, −10. x³−12x: Hochpunkt at −2, y=16.
+### Reviews day 43 (09:13, 09:21, 09:35, 09:53, 09:59), 25/25
+- Fläche with k: A(0|0), B(4|2), C(k|0): det=−2k, |k|=7: ±7. ONB 45°, v=(3,5): v2=2/√2≈1,41. x²−4x+1 six down: x²−4x−5.
+- Hesse: divide by √(a²+b²): 8x−6y+3: 10; 5x−12y+26: by 13, also the last number (2). Distance P(3|−1) to 5x−12y+12: 39/13=3; P(2|−3) to 8x+6y−8: |−10|/10=1.
+- Raum: 2 cm per unit, 10 cm down: x3=−5. Start = Ziel − Pfeil: 2−(−3)=5. (3|−1|2): 3 along x1, 1 left, 2 up. x3=0: x1x2-Ebene.
+- Kreuzprodukt: a×b=(6,−2,3): Betrag 7, Dreieck 3,5. |a|=6, |b|=5, 30°: 30·sin30°=15 (Sinus!). Second Komponente a3b1−a1b3: (5,0,−2)×(1,3,4): −22; (1,4,−3)×(−2,3,4)=(25,2,11). Senkrecht to both: a Vielfaches of the Kreuzprodukt also works, test with two Skalarprodukte. Parallel: (2,−1,4), (−6,3,t): factor −3, t=−12. Kollineare points: area 0. Rechte Hand: Daumen a, Zeigefinger b, Mittelfinger a×b.
+- Spurpunkt with the Boden: third row = 0, solve t, put in: (4,2,3)+t(2,1,1,5): t=−2. (1,6,−4)+t(3,−1,2): t=2, x2=4. (3,−2,10)+t(−1,2,−5): (1|2|0). (5|0|−2) is S13 (index = the two Koordinaten that are not forced to null).
+### B41-2 continued, scenes 7–12 (day 43)
+- Monotonie: between the Extremstellen test one value in f': f'<0 streng monoton fallend, f'>0 streng monoton steigend. (x−2)e^x: falls on (−∞;1), rises on (1;+∞). f'=(x−1)(x−5): falls on (1;5) (f'(3)=−4). x²−12x+5 rises from 6 on. Between Hochpunkt (left) and Tiefpunkt the curve falls. f' nowhere null and no gap: everywhere streng monoton.
+- Krümmung: f''>0 linksgekrümmt (Tal, Schale), f''<0 rechtsgekrümmt (Gipfel, Hügel). f''(3)=−5 says nothing about falling (that is f') and is not yet a Hochpunkt (f'=0 needed).
+- Wendepunkt: 1) f''(x)=0 (notwendig), 2) f'''(x_W)≠0: sure, 3) x_W into f. f'''>0: Rechts-Links-Wendestelle (from right- to left-curved), f'''<0: Links-Rechts. (x−2)e^x: f''=x·e^x, x=0, f'''(0)=1, W(0|−2).
+- Wendetangente: m=f'(x_W), y=m(x−x_W)+y_W. (x−2)e^x: m=−1, y=−x−2. W(1|4), f'(1)=−2: y=−2x+6. x³−3x²+4: f''=6x−6, W(1|2), m=−3, y=−3x+5. x³−3x²: W(1|−2), y=−3x+1. x³−6x²: Wendestelle 2.
+- Degree 3: divide f'=0 by the factor first. 2x³−9x²+12x+1: f'=6(x−1)(x−2), f''=12x−18: H at 1 (H(1|6)), Tief at 2. x³−9x²+24x: f'=3(x−2)(x−4), Hochpunkt (2|20).
+- (x+a)e^x: every Ableitung makes the number in the bracket 1 bigger. (x+4)e^x: Nullstelle −4, Tiefpunkt at −5, Wendestelle −6. (x−5)e^x: Tief at 4. (x+1)e^x: −2. (x−7)e^x: Tief 6, Wende 5.
+### Reviews day 43 (10:19, 10:25, 10:42, 11:00, 11:06), 25/25
+- y=−x+6 → x+y−6=0, P(3|1): 2/√2≈1,41. Winkelhalbierende: normieren first (only then the terms are Abstände), then gleichsetzen with ±: always two. Axes: y=±x. 6x+8y−5 = 8x−6y+1 → x−7y+3=0.
+- E=(0,0,3)+t(1,0,0)+s(0,2,1): no S1 (2s=0 and 3+s=0 contradict).
+- Baum: single line = Ast, several = Pfad; 3 colours, 3 turns: 27 paths. Ast from B to A: P_B(A), A under the Bedingung B. Multiplikationssatz (first Pfadregel): P(A∩B)=P(B)·P_B(A): 0,7·0,3=21 %. P_B(A)=P(A∩B)/P(B): 0,27/0,6=0,45. Würfel ≤5, even: 2/5.
+- Ohne Zurücklegen: 2 green 4 red, exactly one green: 8/15. 5 red 3 blue, three draws, exactly one blue: 3·5/28=15/28 (three places).
+- det rows (u1,u2),(v1,v2): u1v2−u2v1 (über Kreuz): (5,2),(3,4): 14. Dreieck = ½|det|: A(2|1),B(6|4),C(1|5): 9,5. det=0 = points on one line.
+### B41-2 continued, scenes 13–17 (day 43)
+- Konzentration c(t)=a·t·e^(−t/k): Produktregel, (e^(kt))'=k·e^(kt): c'=a·e^(−t/k)(1−t/k), highest at t=k. 3t·e^(−t/2): t=2, c(2)=6e⁻¹≈2,21 mg/l. 7t·e^(−t/9): t=9. 10t·e^(−t/4): c(4)=40/e≈14,72.
+- Schachtel without lid from a square Karton (side s): cut squares x at the corners: Boden s−2x, V=x(s−2x)². s=24: V'=(24−2x)²−4x(24−2x)=(24−2x)(24−6x)=0: x=12 leaves no Boden, so x=4, V=4·16²=1024 cm³. Best height always s/6: 48 → 8 cm; 36 → 6 cm, V=6·24²=3456.
+- Drawing the graph: put in Nullstellen, y-Achsenabschnitt, Extrempunkte, Wendepunkte, Krümmung, behaviour far out. (x−2)e^x: N(2|0), T(1|−e), W(0|−2), left → 0 (x-Achse), right without limit. Wertebereich = all heights that occur: [−e; +∞[.
+- Control with f': f waagrecht → f' Nullstelle; f rises → f' above the axis, f falls → f' below. At the Gipfel f' is null, not biggest. f'': below the axis where f is a Hügel, above where Schale; at the Wendepunkt null. f' below the axis from 1 to 4: f falls there.
+### Reviews day 43 (11:23, 11:38), 10/10
+- Totale Wahrscheinlichkeit with coin and two Urnen: ½·2/5+½·3/4=0,575; ½·½+½·¼=3/8. P(M)=P(M∩V)/P_M(V)=0,12/0,25=48 %. Turn the condition round: Schnitt P(B)·P_B(A)=0,5·0,8=0,4, divide by P(A)=0,64: 0,625.
+- Best of three (first to two): add all paths: 0,6·0,7+0,6·0,3·0,4+0,4·0,4·0,7=0,604.
+- Dreieck A(0|0), B(9|0), C(−5|k): only the height counts: 9k/2=27, k=6. Berührpunkt: same Höhe and same Steigung; x³−4x at −3: −15.
+### B41-2 "Remember" page: story complete (56/56, last 5/5) (day 43); exercise, exam, trainer open
+- Extremstelle: notwendig f'(x_E)=0; hinreichend in addition f''(x_E)<0 (Hoch) or >0 (Tief); f''(x_E)=0: Vorzeichenwechsel of f'. Wendepunkt: notwendig f''(x_W)=0, together with f'''(x_W)≠0 hinreichend. Wendetangente y=f'(x_W)·(x−x_W)+f(x_W).
+- f has a Hochpunkt: graph of f' cuts the x-Achse from above to below (Tiefpunkt: f' from minus to plus). f'<0 says f falls, not that f is negative.
+### Repetitions day 43: B36-1 h-Methode (3/3), explain B41-1 (2/2), B49-2 guess (3/3), B06-1 "Which line follows?" (3/3); reviews (12:07, 12:19, 12:31, 12:37), 20/20
+- h-Methode with the field table: x² at −7: (−7+h)²=49−14h+h²; minus 49, divide by h: −14+h → f'(−7)=−14. x³: (4+h)³=(4+h)(16+8h+h²)=64+48h+12h²+h³ → f'(4)=48. (5+h)³=125+75h+15h²+h³ → f'(5)=75. Subtract the number, divide by h, then h→0.
+- Achsensymmetrie to the y-Achse: f(−x)=f(x) for all x. Wertebereich W = Menge aller y-Werte, die die Funktion annimmt.
+- Untersumme x²: [0;6], 3 strips: 40; [0;4], 4 strips: 0+1+4+9=14. x²/2 from 0 to 2: a third of the rectangle 2·2: 1,33.
+- Gleichung 3. Grades: 1) put in a Teiler of the last number, 2) Polynomdivision by (x − Lösung), 3) split the quadratic factor, 4) each factor null. x³+3x²−6x−8=0: 2 fits, (x−2)(x²+5x+4) → 2; −1; −4. x³−7x²+14x−8=0: (x−1)(x²−6x+8) → 1; 2; 4. Mistakes: solution 2 gives factor x−2 (not x+2); going on only with x²+5x+4=0 loses the guessed solution. At most three solutions.
+- Polynomdivision x³+6x²+9x+4 by x+1 (P(−1)=0): x²(x+1)=x³+x², subtract: 5x²+9x+4; 5x(x+1)=5x²+5x, subtract: 4x+4=4(x+1); so (x+1)(x²+5x+4). The minus before the Klammer turns both signs. A guessed Nullstelle → no Rest.
+- Schnitt = Zeile mal Bedingte: 0,6·0,5=0,3. Missing Ast: 0,46=0,4·0,7+0,6x → x=0,3. Bus: 0,25·0,8+0,75·0,4=0,5; backwards "without cards, given passed": 0,3/0,5=0,6. Spam: 0,12/(0,12+0,04)=0,75. P_B(Ā)=1−P_B(A).
+- Berührpunkt height = f(x₀): 2x²−5 at 1: (1|−3) (4 is the slope). Stammfunktion of x⁵: x⁶/6 + C. ⁵√x=x^(1/5) → exponent 1,2. x⁴−2x³+5 → 4x³−6x².
+- 2x²+7=39 → x=±4. x²+2x−7=0: D=32, x=−1±2√2. x²−11x+24: 3 and 8. x²+px+q with 3 and −8: sum −5=−p, p=5. 36x²+kx+25: k=60. −(3x−2y+5)=−3x+2y−5.
+- Linear inequality: no x², no x in the Nenner after simplifying. Two Grenzsteine cut the line in 3 open Intervalle + 2 single Stellen = 5 Teile.
+### Reviews day 43 (12:53, 13:06), 10/10; repetition B36-2 slope setting (3/3)
+- (x²−49)/(x−7) can be kürzen: Zähler (x+7)(x−7); single Summanden never. Nullstellen −6, 4: (x+6)(x−4). x²+x−12=(x+4)(x−3). x²+3x−20=8: first right side null: x²+3x−28=0 → 4; −7.
+- x−6≥−2: x≥4. x+9>4: x>−5 (subtracting never turns the sign). x²−8x+12<0: test 4: −4<0 true, so (2;6) is L. Excluded: (x−7)/(2x−10): 5; 3/(x²+2x): 0 and −2.
+- f=x³/6−x²+3x/2+1: f'=x²/2−2x+3/2 (at −1: 4; 0: 1,5; 1: 0; 2: −0,5; 3: 0). x⁴/8−x²: f'=x³/2−2x. cos(2x)−1: f'=−2sin(2x). Each Summand on its own, a Konstante disappears (it only shifts f).
+- Einheitskreis: P(cos x|sin x): height = Sinus.
+### Exercise B41-2 "Finde die Punkte auf der Kurve" (2/3) (day 44); exam, trainer open
+- x⁴/4−3x²/2−2: f''=3x²−3=0 → Wendepunkte at ±1, height −3,25; f gerade → the points lie symmetrisch.
+- −x³−6x²−9x−4: f'=−3(x+1)(x+3): T(−3|−4), H(−1|0), W(−2|−2). Between the two Extrempunkte the Krümmung changes once, at the Wendepunkt: linksgekrümmt (f''>0) on ]−∞;−2[ (the side of the Tiefpunkt).
+- x³/9... type curve (right-curved left of 0, left-curved right of 0): f'' is a rising line through 0. Where f is waagrecht, f'=0 (not f'').
+- (Correction to the line "x³/9 …" above: the formula was not on the screen, only the graph.)
+### Warm-up and reviews day 44 (09:09, 09:24, 09:37), 15/15; repetitions B68-2 find the mistake (3/3), explain B71-2 (2/2)
+- (x³+2x²−5x−6):(x−2)=x²+4x+3. x²−18x+81: D=0, double Nullstelle 9. 2x³−x²−5x−2=0 with 2: quotient 2x²+3x+1 → 2; −1/2; −1. 2x²−x−3=2(x−3/2)(x+1)=(2x−3)(x+1). 3x²=15x: 0 and 5 (dividing by x swallows the null). 2x²+18=2(x²+9), no further reell.
+- f(2)=18, f(−2)=14: neither Symmetrie (would need 18 or −18). (x+3)/(x²−7x): 0 and 7 missing. 1/(x²+4): no gap, Nenner at least 4.
+- −6x>18: x<−3. Two Grenzen → Testpunkte: one left, one between, one right. x²−6x+8≤0: [2;4] with the Grenzen (≤). Before multiplying with a Nenner know its Vorzeichen. (x+5)/(x−1)<2, case x>1: x>7. 20+4x<8x: A cheaper for x>5.
+- Betrag: under the root the squares: (5;12) → 13, (8;−4;1): 64+16+1 → 9 (square of a negative is positive), (8;15) → 17.
+- Dreieck in the plane: ½·|u₁v₂−u₂v₁|; Koordinatenformel ½·|x_A(y_B−y_C)+x_B(y_C−y_A)+x_C(y_A−y_B)|.
+### B41-2 exam passed (19/19) (day 44); trainer (3 exercises in a row) open
+- Hinreichend for a Wendepunkt: f'''(x_W)≠0. f'''=1>0: Rechts-Links. f''(x_E)=0 does not exclude an Extrempunkt (x⁴). y-Wert of a point: put into f.
+- x³/3+x²/2−6x+5: f'=x²+x−6, falls on (−3;2), H(−3|18,5), T(2|−7/3). 2x³+6x²−48x+4: Extremstellen −4; 2. x³/6−x²+5x/2−4/3: W(2|1), m=1/2, Wendetangente y=x/2.
+- (x−5)e^x: Tiefpunkt at 4; (x+1)e^x: Wendestelle −3; (x−2)e^x: linksgekrümmt on (0;+∞), Wertebereich [−e;+∞[.
+### Reviews day 44 (09:43, 10:17, 10:22, 10:27), 20/20
+- √(x−5): x≥5 (5 belongs to it, √0=0). ln(x+3): x>−3 (argument strictly >0). (2x−10)/(x²−9): Nullstelle 5, Lücken ±3. Curve only touches the x-Achse: Nullstelle heisst doppelt (Berührpunkt), einfache = Schnittpunkt.
+- 6(4x−19)+95>−31+18x−2: x>−7/3. Usually the Lösungsmenge is a whole Bereich. x²≤6x: 0≤x≤6. x²+3>0 for all x, x²>0 fails at 0. The Lösungen of the zugehörige Gleichung are the possible Grenzen.
+- (x²−7x+10)/(x−3) at 4: −2, so (3;5) is not in L for >0. (x+4)/(x−3)<0: −4<x<3. 8/(x−1)>2: (1;5), the case x<1 gives nothing.
+- 2π/3=120°. cos π−sin(π/2)=−2. cos x=0,8 → sin²x=0,36. sin x=1,2: no solution (at most 1).
+- a^x through (3|125): a=5 (third root). 2^x, 7 h against 4 h: 2³=8 times. Highest/lowest point of a Parabel: Scheitel. −f(x): every Summand changes its sign: −x³+4x−7 → x³−4x+7.
+### Repetition day 44: B45-1 proof (3/3)
+- Beweis F2=F1+C: D=F2−F1 → D ableiten: D'=F2'−F1' → =f−f=0 → D=C (Ableitung null on the whole Intervall = konstant) → F2=F1+C. Wrong: D=0 (Konstante need not be null), D'=C (D' is exactly 0), F2=C·F1 (C is Summand, not Faktor).
+### Reviews day 44 (10:43, 10:49, 10:54), 15/15
+- x³−2x: only odd exponents → punktsymmetrisch zum Ursprung, not achsensymmetrisch. Asymptote = line the graph comes beliebig nahe and never reaches (a^x: x-Achse).
+- cos(11π)=−1 (full rounds away: 10π, π left); sin(25π/6)=sin(π/6)=0,5. sin has 5 Nullstellen in [−2π;2π] (edges and 0 count). Point P(0,28|0,96): cos=0,28, sin=0,96. Height 0,5 right above: x=√(1−0,25)≈0,87.
+- 4^(−3)=1/64 (Kehrwert, positive). 5^(−x)=(1/5)^x falls, through (0|1).
+- Scheitel of (x+7)²: x=−7. x³ 4 left: (x+4)³. x²−4x 1 left: every x becomes (x+1): x²−2x−3.
+- Mirror x-Achse: points with y=0 stay, (5|0). Mirror y-Achse: g(3)=f(−3). −f(−x): both coordinates change sign: √(x−5)+1 starts (5|1) → (−5|−1).
+### Trainer B41-2 (3/3) - block B41-2 complete (day 44)
+- (x−2)e^x: Nullstelle 2 (e^x is never 0). (x−6)e^x: f''=(x−4)e^x, Wendestelle 4. 2x³−9x²+12x+1: f'=6(x−1)(x−2), Hochpunkt (1|6).
+### Reviews day 44 (11:06, 11:11), 10/10
+- log₇(x)=2 → 7²=49. a^x never negative: a^(−x)=1/a^x. Period of sin(bx): b=2π/Periode; 4π → 0,5 (long period, small b).
+- y=a√(−(x−2))+1 through (−7|7): 6=3a, a=2. 0,5·f: only y times 0,5: (1|4) → (1|2). −2·f(x) with f(5)=−4: 8.
+- Rad, angle from unten: h=r−r·cos α. r=20, 90°: 20 m (Nabe). 3 of 10 min: α=108°, h≈26,18 m.
+- sin²α+cos²α=1 = trigonometrischer Pythagoras (a²+b²=c² divided by c²). sin²=0,3 → cos²=0,7.
+### Repetition day 44: B102-1 find the mistake (3/3)
+- P(A∪B)=P(A)+P(B)−P(A∩B); the Schnittmenge would be counted twice, take it off once. 0,6+0,2−0,1=0,7; 0,6+0,3−0,1=0,8; 0,4+0,4−0,1=0,7.
+
+## B40-1 (story id "40-1") Extremwertaufgaben: optimieren mit der Ableitung, "Die Platzwartin von Mathematica" (day 44); scenes 1–12 of 19
+- 5 steps: 1) Hauptbedingung = the Grösse that shall be maximal/minimal (A=l·b). 2) Nebenbedingung = equation from the text that links the variables (fixed fence length); you need one fewer than the Hauptbedingung has variables (3 variables: 2). 3) solve the Nebenbedingung for one variable, put it into the Hauptbedingung: Zielfunktion with only one variable. 4) first Ableitung = 0, check the kind with the second. 5) compare with the Ränder of the Definitionsbereich. Zielfunktion already given in the text: steps 1–3 fall away, derive directly.
+- Weide, 4 sides, 50 m: 2l+2b=50, l=25−b, A(b)=−b²+25b, A'=−2b+25=0: b=12,5, A''=−2<0 Maximum; area 156,25 m². Fixed Umfang: the Quadrat always wins (80 m: side 20, 400 m²). Umfang 70: A=35b−b². Two positive numbers, Summe 14: P=x(14−x), x=7, Produkt at most 49.
+- Weide at river/wall, only 3 sides, 60 m, b = away from the river: l+2b=60 (l once, b twice), A=60b−2b², A'=60−4b=0: b=15, l=30, A=450 m², A''=−4. The long side is always twice the Breite. 48 m: A=48b−2b². 20 m: b=5. 84 m: b=21, l=42, 882 m².
+- Gewinn G(p)=−2p²+20p−12: G'=−4p+20=0: p=5 is only the price; biggest Gewinn G(5)=38 Franken. Read what is asked: Stelle or Wert.
+- Kritische Stellen = Nullstellen of the first Ableitung, only candidates (Tangente waagrecht). Second Ableitung there: negative Maximum, positive Minimum. x³−12x: x=±2, f''=6x: Minimum at 2, Maximum at −2.
+- Plakat (rectangle) under the Bogen f(x), corners at −x and x on the x-Achse: Breite 2x (not x!), Höhe f(x): A(x)=2x·f(x). f=−x²+12: A=−2x³+24x, A'=−6x²+24=0: x=2, A''(2)=−24 Maximum, area 32. −x²+20: A=−2x³+40x. −x²+27: x=3.
+- Definitionsbereich throws out impossible values (negative lengths); its limits are the Ränder. Plakat: x>0 and Höhe>0: 0<x<√12; −x²+25: 0<x<5. x=−2 does not count: lengths are not negative (there A''=−12x is positive: a Minimum).
+- Bogen with Vorfaktor, same way: −2x²+6: A=−4x³+12x, x=1, area 2·4=8. −5x²+15: A=−10x³+30x. −3x²+9: A=−6x³+18x, x=1, area 12.
+### Reviews day 44 (11:23–13:10), 50/50
+- |−3x+12|: Spitze of the V at the Nullstelle x=4. |x²+2| = same graph (nothing below the x-Achse). f(x−2)+1: 2 right, 1 up. 2sin(x)+5: lowest 5−2=3.
+- Ray at 60° meets the Tangente x=1 at height tan60°=√3≈1,73. sin=20/29 spitz: cos=21/29; 3. Quadrant: both negative. sin=3/5 stumpf: tan=−3/4. (1−cosα)(1+cosα)=sin²α; 1+tan²α=1/cos²α.
+- 13π/6 → π/6: 1/2. sin300°=−sin60°≈−0,87. tan160°=−tan20°. sin(180°−α)+cos(−α)=sinα+cosα. Rechtwinkliges Dreieck: cosβ=sinα.
+- Senkrecht in 2D: swap Komponenten, change one sign: (7,−2) ⊥ (2,7). (t,2)⊥(t,−8): t=±4. a·a=|a|².
+- Basis: neither is a Vielfaches of the other; two opposite directions reach only one Gerade; Raum: 3 vectors. Koordinaten are eindeutig because of linear unabhängig (not length 1, not senkrecht): compare factors. (9,8) in (1,2),(3,1): (3,2). Order of the Basis swapped: Koordinaten swap too.
+- Coordinate in an ONB = Skalarprodukt with the Basisvektor: v=(2,4), b1=1/√10·(3,1): 10/√10=√10. Normieren: divide by the length: (−9,12):15 = (−0,6; 0,8).
+- Mitte: add, then :2 (not subtract). Mittelwert of groups: weight with the number: (3·4+2·9):5=6. Varianz: Mittelwert is the first step.
+(Correction: reviews day 44 11:23–13:10 were 11 rounds, 55/55.)
+### B40-1 continued, scenes 13–16 (day 45)
+- Popcorn-Schachtel: quadratischer Karton Seite a, at each Ecke cut a Quadrat with Seite x, fold up. Höhe x, Boden a−2x (missing on both sides). V(x)=x(a−2x)², 0<x<a/2. 40 cm, x=8: Boden 24.
+- a=30: V=4x³−120x²+900x, V'=12x²−240x+900=0, :12: x²−20x+75=(x−5)(x−15)=0. x=15 falls away (no Boden left). x=5: V''=24x−240, V''(5)=−120<0 Maximum, V(5)=5·20²=2000 cm³. a=24: x=4, not 12.
+- Always V'(x)=(a−2x)(a−6x): beste Höhe x=a/6. a=18: 3; a=42: 7; a=12: x=2, V=2·8²=128 cm³.
+- Stadion, Laufbahn 400 m: 2 Geraden x + 2 Halbkreise with Durchmesser y (together one Kreis, Umfang πy). Nebenbedingung 2x+πy=400, x=200−πy/2. Feld (rectangle) A(y)=y(200−πy/2), A'(y)=200−πy=0: y=200/π, x=100 m. 300 m: πy=150, x=75. Given y=60: x=200−30π≈105,8.
+- Nebenbedingung links the variables; Hauptbedingung names the Grösse that shall become extremal.
+### B40-1 continued, scenes 17–18 (day 45)
+- Ränder: absolute Extremum can lie at the Rand: compare the inner Maximum with the Randwerte (innen 7, Rand 9: absolut 9). Relatives Maximum = biggest only in its Umgebung; absolutes Maximum = biggest value in the whole Definitionsbereich, Ränder included.
+- Stadion: 0≤y≤400/π (right end: x=0), area 0 at both Ränder, inside 20000/π≈6366 m²: inner Maximum is also the absolute.
+- x³−3x on [0;3]: f'=3x²−3=0: x=1, f(1)=−2 Minimum; f(0)=0, f(3)=18: absolutes Maximum 18 at the Rand.
+- Tablette: Konzentration c(t)=10t·e^(−t/5) (mg/l, t in h). Zielfunktion is given, so derive directly. (e^(kt))'=k·e^(kt). Produktregel u=10t, v=e^(−t/5), v'=−(1/5)e^(−t/5): c'=10e^(−t/5)−2t·e^(−t/5)=10e^(−t/5)(1−t/5). Same way 4t·e^(−t/2): c'=4e^(−t/2)(1−t/2). (e^(−t/10))'=−(1/10)e^(−t/10).
+### Reviews day 45 (09:11, 09:29, 09:45, 09:51)
+- x³+x²−8x−12=0: test Teiler of 12: 27+9−24−12=0, x=3. 2x³=18x: 2x(x²−9)=0: −3; 0; 3 (dividing by x loses the 0). Candidates of x³−3x+10: ±1, ±2, ±5, ±10.
+- Niete with 14 of 40 Gewinne: 26/40=0,65. Dice «gerade oder durch 3»: 1/2+1/3 counts the 6 twice: 2/3. Cards 1–12, same event: (6+4−2)/12=2/3. Wheel 1–8, A «mindestens 4»: Gegenereignis {1;2;3}.
+- r(1,1)+s(1,3)=(4,10): r+s=4, r+3s=10: s=3, r=1. Schwerpunkt: mean of the 3 corners, each coordinate; or A+⅔ of the way to M.
+- Schnitt 4,75 from 4 marks: sum 19, minus 13,5 = 5,5. Five values mean 8, plus 14: 54:6=9. Modus = most frequent value, only read off.
+- Abweichung = Wert minus Mittelwert (4,2−7=−2,8); all together 0 (−3; 1,5; −0,5; x: x=2). 3, 5, 10: sum of squares 26.
+- Biquadratisch: only x⁴, x², Konstante, e.g. 3x⁴=7x²−2; not with x or x³.
+### B40-1 scene 19 and "Remember" page: story complete (57/57, last 5/5) (day 45)
+- Tablette c(t)=10t·e^(−t/5), c'=10e^(−t/5)(1−t/5): e^(…) is never null, so 1−t/5=0, t=5; before it rises, after it falls: Maximum. c(5)=50e^(−1)≈18,39 mg/l (calculator: 50·e^(−1), key e^x). Same way 12t·e^(−t/4): t=4, 48e^(−1)≈17,66. c'=4e^(−t/8)(1−t/8): t=8.
+- Five steps: 1) Hauptbedingung: Grösse that shall become extremal, as Formel with all variables. 2) Nebenbedingung(en): one fewer than the Hauptbedingung has variables. 3) Nebenbedingung auflösen, einsetzen: Zielfunktion with one variable plus Definitionsbereich. 4) Ableiten, f'=0, f'' <0 Maximum, >0 Minimum. 5) Check Randwerte and compare with the relative Extremum. Zielfunktion already given: steps 1 and 2 fall away.
+- Summe 14: Produkt x(14−x), x=7: 49. Rechteck under −3x²+9: A=18x−6x³, x=1, A=12. Weide at the river, 84 m: A=84b−2b², b=21, l=42, 882 m². Gewinn G(p)=−2p²+20p−12: p=5 is only the Preis, Gewinn G(5)=38.
+### Guess exercise B40-1 (3/3) and exam B40-1 passed (19/19) (day 45)
+- 6t·e^(−t/4): t=4, 24e^(−1)≈8,8 mg/l (first the factor t wins, later the Exponentialfunktion). Weide at the river, 116 m: b=29, l=58, 1682 m² (half of the fence goes into the long side). Schachtel from 54 cm: x=9, V=9·36²=11 664 cm³; best Schachtel is flat: Höhe = a quarter of the Breite.
+- Exam: Umfang 36: 9×9, 81 cm². 20 m all 4 sides: b=5, A=25. A=−2x³+10x: A'=−6x²+10=0, x=√(5/3) Maximum; x=−√(5/3) Minimum (A''=−12x positive). Laufbahn 300 m: x=75, y=150/π≈47,7. 400 m: Radius of the Halbkreise 100/π, Feld 20000/π m².
+### Review day 45 (10:17), 5/5
+- Schwerpunkt = ⅓(a+b+c): sum (12;−9;6) gives (4;−3;2). 3, 8, 5, 3, 9, 8, 1 has two Modi: 3; 8. P(A∩B)=P(A)+P(B)−P(A∪B)=0,7+0,5−0,9=0,3.
+- Varianz: the true Mittelwert μ of the Grundgesamtheit is known: divide by n (8 Packungen: 8), it need not be estimated from the data. x² replaced by z = Substitution, gives a quadratische Gleichung.
+### Reviews day 45 (10:51, 10:56, 11:03), 15/15; trainer B40-1 (3/3) - block B40-1 complete
+- Modi = number of values with the greatest Häufigkeit (Hund 7, Katze 9, Hamster 3, Fisch 9: 2 Modi). Median also of ordered Stufen: 4 Anfänger, 2 Mittlere, 5 Profis = 11, 6th place: Mittlere.
+- P(Ā∩B)=P(B)−P(A∩B)=0,7−0,3=0,4. Quadratsumme 50, n=9: s²=50/8=6,25, s=2,5 (don't forget the root). s=1,5 → Varianz 2,25. The size of the values plays no role for the Streuung.
+- 2x⁴−7x²=4 → 2z²−7z−4=0. x⁴−29x²+100=0: ±2, ±5. x⁴=36x²: 0, ±6. √(2x+10): x≥−5; √(12−3x): x≤4. √(x+4)+2=7: isolate, x=21. (x+1)/(x²−16): ±4 excluded, Zähler plays no role.
+- Test unabhängig: take P(A∩B) directly from the common results, not from the product (that would compare it with itself).
+- Rechteck under −x²+48: A=2x(48−x²), x=4, A=256. Under −3x²+144: x=4, A=768. A=−2x³+96x: x=4, A''=−12x=−48.
+### Reviews day 45 (11:17, 11:22, 11:29), 15/15; repetition B46-1 "Which line follows?" (3/3)
+- x⁴=49x²: don't divide by x² (x=0 would be lost), factor out: −7; 0; 7. z²−4z+9=0: under the root (p/2)²−q=4−9=−5, no reelle Lösung.
+- √(3x)−2=x: isolate √(3x)=x+2, only then quadrieren. √(3x+10)=x → x²−3x−10=0. √(x+6)=−x, candidates 3 and −2: −2 is right (√4=2); negative candidates are not always wrong.
+- P(A)=0,35, P(B)=0,4 unabhängig needs P(A∩B)=0,14. {4,5,6} and {2,4,6}: 1/3 ≠ 1/4 abhängig. Gezinkt can be tested too: P({2})=0,4 ≠ 0,5·0,5.
+- Definitionsmenge (x−5)/(2x+6): R∖{−3} (Zähler null is allowed). 15/(x+2)−1=4: x=1. Multiply every Summand: 6/x−4=1 → 6−4x=x.
+- (x³+3x²−4x−12):(x−2): after x² stands 3x²−(−2x²)=5x². (3x³−7x²+4x−4):(x−2)=3x²−x+2. (x³−4x+a):(x−3) without Rest: put in 3: 27−12+a=0, a=−15.
+- Grenzwert = value f(x) comes as near as you like to when x moves to a place; lim x→x₀ f(x); behaviour near, not at the place.
+- Stammfunktion through P: 1) F(x)+C, 2) put P in, 3) work out, 4) solve for C, 5) put C in; Probe F'=f and P. 9x²+1 through (1|1): 3x³+x−3. 3x²+5 through (−2|−10): x³+5x+8. 6x²−5 through (3|37): 2x³−5x−2. Traps: 6x+C is derived; 6x³ forgot to divide by the new Exponent; wrong sign when moving the number.
+### Reviews day 45 (11:44, 11:50, 11:56, 12:09, 12:16, 12:21), 30/30; explain B41-2 (2/2); guess exercise B34-3 (3/3)
+- √(x+9)=x−3: candidates 0 and 7, Probe at 0: 3=−3 wrong, so x=7. √(x+1)=x−5: x=3 is false, right side −2, a Wurzel is never negative (squared 4=4 is right).
+- x−12/x=4: −2; 6. x+15/x=8: 3; 5. x+9/x=6: only 3. 1/x+1/3=5/6: times 6x, x=2. Kleinster Hauptnenner of 3/(4x) and x/6: kgV(4;6)=12, so 12x.
+- Grenzwert: the value at the place itself does not count (2x+5 with f(1)=100: limit 7). Not defined at 2 says nothing yet about the Grenzwert. Different Formeln left/right do not matter, only different arrival values (3x | x+4 at 2: 6). x²≤3 | 2x+1: rechtsseitig 7, links 9: Sprung. 5e^x−2 at 0: 3. (x²−49)/(x+7) at −7: −14.
+- Stetig needs Grenzwert = f(x₀): limit 4 from both sides but f(5)=3: unstetig. ax+2 | x+8 at 3: 3a+2=11, a=3. Zero of the Nenner only, values go to infinity: Pol (Polstelle).
+- f→6, g→−2: f·g−g → −12+2=−10. x³ → −∞ for x→−∞ (minus stays). 7−4e^x → 7 for x→−∞. 0/0 at 3: (x²−9)/(x−3).
+- Gebrochenrational: Polynom above and below, x in the Nenner; e^x is no Polynom.
+- Streng monoton steigend: f'(x)>0 on an Intervall. Linksgekrümmt (konvex): f''(x)>0.
+- B(t)=250e^(0,4t): B'(t)=100e^(0,4t), B'(5)=738,9 per h; exponential growth: change is always the same share of the Bestand. √181 with Tangente in (169|13): 13+12/26=13,462; √18 with (16|4): 4+2/8=4,25. The Tangente is near the curve only close to the Berührpunkt.
+### Reviews day 45 (12:35, 12:41, 12:47), 15/15; guess exercise B45-2 (3/3)
+- 1/(x−2) near 2: links −∞, rechts +∞. −4/x² at 0: both sides −∞. 100−2e^x → −∞ for x→+∞.
+- x²−1 | 2x+q at 3: 8=6+q, q=2. (x²+9x+14)/(x+2) at −2: (x+2)(x+7), limit 5. (5x²+2x)/(4x²+8) → 1,25.
+- Leitkoeffizient of 5x²+3−8x³: −8 (order does not matter). Nennergrad of (x⁶−1)/(4x−7x⁵+2): 5. Definitionslücken of (x+1)/(x²+3x−18): −6; 3.
+- Rangliste for big x: strongest x in the Exponent, weakest x under a Wurzel. ε-δ: ε = Toleranz in the height, look for δ = how near x must be.
+- x-Achse is waagrechte Asymptote only if Zählergrad < Nennergrad.
+- Integrating an Änderungsrate gives the Menge: V'(t)=45−2t, empty at the start: V=45t−t², V(6)=234 l. V'=50−3t: V(14)=700−1,5·196=406. V'=25−2t: V(8)=136.
+### Reviews day 45 (13:00, 13:05), 10/10
+- Stetig in x₀: lim x→x₀ f(x)=f(x₀). (x²+x−12)/(x²−2x−3) at 3: (x+4)/(x+1)=7/4. (50x²+1)/(x³+4) → 0, factor 50 does not matter. (4x−7)/(2x+1) → 2, also for x→−∞.
+- (x²−36)/(x−6): Gerade y=x+6 without the point (6|12). Definitionsbereich (x−6)/(x+1): R∖{−1}.
+- Waagrechte Asymptote (9x²+1)/(6x²−5): 1,5; (8x−3x²)/(x²+4): −3 (Leitkoeffizient = before the highest Potenz).
+- Steigung through (−1|6),(5|−3): −9/6=−1,5. Bestimmt divergent: f(x) grows over every Schranke (+∞) or falls under every one (−∞).
+## B42-1 (story id "42-1") Wertebereich bestimmen: mit Extrempunkten und Grenzwerten
+- Wertebereich W (= Wertemenge) = set of all y-Werte the function can take. Picture: Bergkette, from the deepest valley to the highest peak; smaller peaks do not matter. Zielmenge (mostly ℝ, in f: D→ℝ) contains W and may hold values that are never reached (x²: −4).
+- Constant f=3: W={3}. Straight line with Steigung ≠0: W=ℝ.
+- Klammer nach innen [: value belongs to it; nach aussen ]: not. At ±∞ always open.
+- Scheitelform a(x−d)²+e, Scheitel (d|e): a>0 → W=[e;+∞[; a<0 → W=]−∞;e]. (x−1)²−4: [−4;+∞[. −(x−3)²+7: ]−∞;7]. −2(x+1)²+9: biggest value 9.
+- ℝ₀⁺ = positive numbers with 0; ℝ⁺ without 0. x²: W=ℝ₀⁺ (value 0 at x=0 is reached).
+- From the introduction: a·sin(x)+d, a>0: W=[d−a; d+a] (2sin x: [−2;2]; sin x+3: [2;4]). e^x: W=ℝ⁺; ln x: W=ℝ (Definitions- and Wertebereich swapped).
+- No Scheitelform: 1) f'(x)=0 gives candidates, 2) f'' >0 Tiefpunkt (lower Grenze), <0 Hochpunkt (upper Grenze), 3) put x into f, brackets for negatives!, 4) write W. 2x²−16x+12: x=4, f=−20, W=[−20;+∞[. x²+6x+1: x=−3, −8. −2x²+8x−3: x=2, W=]−∞;5]. x²−6x+2: −7. x²+8x+3: −13. −3x²+12x−4: max 8.
+- f'=0 and f''=0 but f'''≠0: Sattelpunkt, neither peak nor valley.
+- Odd Grad: one side → +∞, the other → −∞, always W=ℝ; Hoch-/Tiefpunkt only local. ⅓x³+½x²−6x+5: H(−3|18,5), T(2|−7/3), still W=ℝ. Even Grad: both sides run the same way, W not ℝ.
+### B42-1 continued, scenes 7–12 and "Remember" page: story complete (43/43, last 5/5) (day 46)
+- On an Intervall [a;b]: 1) f'=0, keep only places INSIDE the Intervall, 2) values there, 3) Randwerte f(a), f(b), 4) smallest and biggest = Grenzen of W. The chain ⅓x³+½x²−6x+5 on [−4;3]: f(−4)=47/3≈15,67, f(3)=0,5, W=[−7/3; 37/2]. x³−3x on [−2;2]: W=[−2;2]. x² on [−1;3]: W=[0;9]. x³−12x on [−3;5]: min −16 (x=2), max 65 (Rand 5). x²−4x on [3;6]: Scheitel x=2 is outside, only Ränder: −3 and 12.
+- Sinus: limits ±1, first times the Streckfaktor, then add the Verschiebung. 5sin x+2: [−3;7]. 4sin x+1: [−3;5]. 6sin x−2: max 4. Tangens: W=ℝ.
+- Fourth power never negative: (x−1)⁴+6: [6;+∞[. −(x+3)⁴+1: ]−∞;1].
+- Gebrochenrational: 1) Definitionslücken (Nenner=0), they cut the graph into parts (2 Lücken = 3 parts), 2) every part alone: Extrempunkte and Grenzwerte at its edges, 3) put together. 1/x²: near 0 → +∞, far out → 0, W=ℝ⁺. 1/x²+3: ]3;+∞[ (3 not reached).
+- Gehege at the river, 100 m Zaun, x twice: A=x(100−2x), 0≤x≤50, A'=100−4x=0, x=25, A=1250 m², Ränder 0, W=[0;1250]. 40 m: x=10, 200 m². 72 m: x=18, 648 m². 60x−2x² on 0..30: W=[0;450].
+- Tablette c(t)=4t·e^(−t/3): u'v+uv', (e^(kt))'=k·e^(kt): c'=4e^(−t/3)(1−t/3), e^… never null, t=3 (c' from + to −: Hochpunkt), c(3)=12/e≈4,41 mg/l, W=[0;12/e] for t≥0. 2t·e^(−t/5): t=5, 10/e≈3,68. 15t·e^(−t/2): t=2, 30/e≈11,04. 5t·e^(−t/4): t=4, W=[0;20/e]. (4 is the time, not the value.)
+- 2x·e^x: f'=2e^x(1+x), Tiefpunkt x=−1, −2/e≈−0,74; x→−∞: 0 (lies above the Tiefpunkt, changes nothing), x→+∞: +∞; W=[−2/e;+∞[. 3x·e^x: min −3/e≈−1,10. e^x: W=ℝ⁺ (0 only approached). e^x−5: ]−5;+∞[.
+- Remember page: one single x-value put in gives only one point of W. Grenzwerte for x→±∞ show whether the graph runs to ±∞ or comes near a value. y-value: put x_E into f.
+### Reviews day 46 (09:13–11:09), 70/70
+- (2+h)³−8 over h: 12+6h+h². (4+h)²−16 over h: 8+h. 2x² at 1: 4+2h. x² at −3: −6+h. x² at 5, h=0,1: 10,1 (=2x₀+h). At the Grenzwert you may cancel x−1 because x only comes near 1, never equals 1.
+- (2x+6)e^x: f'=(2x+8)e^x, x=−4. x³−12x: H(−2|16). x³−27x: H at −3. −x²+10x at 5: f''=−2, Hochpunkt. Rechts-Links-Wendestelle: f'''>0.
+- 3x/(x(x+6)): Loch at 0, height 1/2. (x+1)/(x²−49): senkrechte Asymptoten ±7. (x²−9)/(x²+6x+9) at −3: Polstelle with Vorzeichenwechsel (one factor (x+3) stays below). (3x²+7x−2)/(x+1): schiefe Asymptote 3x+4. (2x²−5x+1):(x−3)=2x+1, Rest 4. (5x²+x−3):(x−1): 5x, then 6x−3 stays.
+- Mittlere Änderungsrate: x²+3x from 1 to 4: 8. s=2t² from 2 to 5: 14 m/s. Rate 0 only says both ends are equally high. Line through (1|2), slope 3: at 5 it is 14.
+- 1/x has slope −1/25 at ±5. 12/x: g'(2)=−3. 12√x: f'(9)=2. ³√x: ⅓x^(−2/3). 2cos x−sin x: −2sin x−cos x. ¼x⁸: f'(−1)=−2. (uv)' with u=2,u'=5,v=4,v'=−1: 18. k=2f+g: k'=2f'+g'.
+- Seam: 3x+1 | x²+c at 2: c=3 (heights equal). x² | mx−9 at 3: m=6 (slopes equal, heights fit too).
+- Integral: constant 3 from −2 to 6: 24; −3 from −1 to 4: −15; 5 from 1 to b =30: b=7; 5 on [0,2], −2 on [2,6]: 2. Obersumme x² [0,6], 3 Streifen: 112; [0,3]: 14. Falling function: Obersumme at the linken Rand. f=x on [0,1]: O_n=1/2+1/(2n), O_25=0,52; O_n−U_n=1/n, 0,02 → n=50. More Streifen: U does not sink, O does not rise. 1+…+50=1275.
+- Karton 30×30: V=x(30−2x)². Newton-Leibniz = other name for the Rechenformel of the Hauptsatz.
+### Reviews day 46 (11:27–12:02), 18/18; repetitions B104-2 find the mistake (3/3), explain B40-1 (1,5/2), B44-1 proof (3/3), B102-2 guess (3/3)
+- Dirichlet on [2;7]: O=5 (biggest value 1 in every Streifen times 7−2), U stays 0. ∫ from 1 to 3 of (3x²+2x)dx = [x³+x²] = 34.
+- s=1,5t²: v=3t, v(8)=24 m/s. x²·x⁴: 2x·x⁴+x²·4x³=6x⁵ (not 2x·4x³). 7x−2x⁴ → 7−8x³. (2x+5)(x−1) → 4x+3. (x²−3)·4x → 12x²−12. Scheitel of x²−8x+3: y'=0, x=4. 10/x: y'(5)=−0,4. (x²−5)·√x: Produktregel, both factors contain x.
+- Quotient u=2,u'=3,v=4,v'=5: (12−10)/16=1/8; order swapped gives −1/8. (5x+1)/(x+2): y'=9/(x+2)², y'(1)=1.
+- Sinussatz: each side over the sine of the angle opposite it. a=8, sinα=0,5, sinβ=0,75: b=16·0,75=12. Höhe on c = b·sinα: 10·sin40°≈6,43. Umkreis: 2R=a/sinα: 9/sin30°=18, R=9 (18 is the Durchmesser). a=7, b=4, α=65°: β≈31,19°. Second solution 180°−β falls away if α+β₂>180° (70°+130°); stumpfe Winkel are otherwise allowed.
+- Two red ohne Zurücklegen: 5 of 11: 5/11·4/10=2/11. 4 of 8: 4/8·3/7=3/14. 6 of 12: 6/12·5/11=5/22. Mistake: same fraction twice.
+- Definitionsbereich in an Extremwertaufgabe = values of the variable that are possible in the Sachzusammenhang (e.g. no negative Längen). Relatives Extremum = Hoch- or Tiefpunkt im Inneren, found with f'(x)=0 and the Vorzeichen of f''(x).
+- Newton-Verfahren, derivation in order: t(x)=f(x_n)+f'(x_n)(x−x_n); at x_(n+1) the Tangente meets the x-axis: 0=f(x_n)+f'(x_n)(x_(n+1)−x_n); −f(x_n)=f'(x_n)(x_(n+1)−x_n); divide by f'(x_n): −f(x_n)/f'(x_n)=x_(n+1)−x_n; add x_n: x_(n+1)=x_n−f(x_n)/f'(x_n). You divide by the slope, and the minus stays, otherwise you run away from the Nullstelle.
+- Tangente at x₀=−1 to x²−2x−1: y₀=2, f'=2x−2, m=−4, 2=−4·(−1)+b, b=−2, y=−4x−2 (not b=6: m·x₀ is subtracted).
+- Mindestens eine Sechs in 2 throws: 1−(5/6)²=11/36≈30,6 % ("mindestens ein" → Gegenereignis nearly always shortest). Lichterkette in Reihe, all must hold: 0,98^35≈49,3 %; 0,95^20≈35,8 %. Many nearly sure things one after the other are together not sure any more.
+### Repetitions day 46 (12:20–13:09): B71-3 guess (3/3), B05-1 next line (3/3), B42-1 exercise (3/3), B05-3 find the mistake (3/3), B74-1 explain (2/2), B71-1 find the mistake (3/3), B05-2 proof (3/3)
+- Dreieck = half the length of the Kreuzprodukt: (5,3,3)×(−4,5,−2)=(−21,−2,37): 21,3 FE. (3,−2,3)×(0,4,−3)=(−6,9,12): 8,1. (4,−4,−2)×(4,1,1)=(−2,−12,20): 11,7.
+- 2nd component runs the other way round: a₃b₁−a₁b₃. (2,2,5),(5,1,3): 5·5−2·3. Every component is a difference (über Kreuz multiplizieren, abziehen), never plus.
+- Biquadratisch: x⁴−25x²+144=0, u=x²: u²−25u+144=(u−9)(u−16)=0, u=9 or 16, x=±3, ±4.
+- Wertebereich, order: first the Extrempunkt, then compare with the Ränder. x²−2x+3 on [−1;4]: TP(1|2), f(−1)=6, f(4)=11, W=[2;11]. x²−4x+6: TP(2|2), W=[2;+∞[. −x²+2: HP(0|2), W=]−∞;2].
+- Bruchgleichung: the Nenner stays as a whole in a bracket: 30/(x+3)=3 → 30=3x+9, x=7. −24/(x−3)=3 → −24=3x−9, x=−5. Every Summand gets the x: 66/x−6=5 → 66−6x=5x, x=6.
+- Echt parallel: gleiche Steigung, verschiedener Achsenabschnitt, kein gemeinsamer Punkt. Schnittpunkt S: der einzige gemeinsame Punkt zweier sich schneidender Geraden.
+- Wurzelgleichung in order: isolate the root, square both sides, open the bracket (binomische Formel, middle term!), all on one side, solve, Probe. √(x+10)+2=x: x+10=(x−2)²=x²−4x+4, x²−5x−6=0, 6 or −1, only 6 (−1 Scheinlösung). √(x+17)+3=x: x²−7x−8=0, 8 or −1, only 8.
+### Repetition day 46 (13:11): B26-1 Grenzwert with slider (3/3)
+- f=−x²−x−1 at −1: slope of the Sekante → 1 = f'(−1), f'=−2x−1; never put h=0 in, look where it goes. (x²+x−6)/(x+3) at −3: kürzen = x−2 for x≠−3 → −5, Grenzwert exists although there is a Loch. Jump at −2: left → −1, right → 1: no Grenzwert, f there not stetig.
+### B42-1 exam passed (19/19) (day 47)
+- Exam values: −3x²+24x−42: x=4, max 6. x³−12x−1 on [−4;4]: W=[−17;15] (Extrema and Ränder give the same values). 5sin x+4: [−1;9]. (x−3)³+1: W=ℝ (odd Grad). 3sin x−1: [−4;2].
+### Reviews day 47 (09:29, 09:36, 09:42), 15/15; trainer B42-1 (3/3) - block B42-1 complete
+- A''=−12x: at x=2 → −24, Maximum; negative x → Minimum. Sum 14: biggest product 7·7=49. Umfang 70, Breite b: l=35−b, A(b)=35b−b². 80 m Zaun: Quadrat 20·20=400 m².
+- (x−2)e^x: f''=x·e^x, linksgekrümmt for x>0. Wendepunkt notwendig: f''(x_W)=0. Differentialquotient = Grenzwert of the Differenzenquotient; Nenner h=x−x₀ (4,3−4=0,3).
+- c=6, γ=25°, β=100°: α=55°, a=6·sin55°/sin25°≈11,63. a/sin α=2R.
+- sin60°+sin30°≈1,37, not sin90°=1. Counterexample 45°+45° (1,41 against 1); with an angle 0° the wrong formula is true by accident. arcsin 0,6≈0,64 (RAD; DEG shows 36,87).
+- Trainer: 4(x−1)²−5: Scheitelwert −5. 2x²−4x+2: x=1, value 0. x³−3x+5 on [−2;2]: values 3, 7, 3, 7, W=[3;7].
+## B53-1 (story id "53-1") Fläche zwischen zwei Funktionsgraphen, "Die Zeltplane" (day 47, story complete 31/31, last 5/5; exam still open)
+- Formel: Fläche zwischen f und g von x₁ bis x₂: A = |∫_{x₁}^{x₂} (f(x)−g(x)) dx|. Betrag: Fläche positiv, egal wer oben liegt.
+- Steps: (1) Schnittstellen: f(x)=g(x), alles auf eine Seite, lösen (Mitternachtsformel, Faktorisieren, or no Zahl: x ausklammern) = Integrationsgrenzen. (2) Differenz f(x)−g(x), the subtracted function in Klammern: 5x−(x²−3x)=8x−x²; 2x+1−(x²−4x)=−x²+6x+1. Never add the functions. (3) Differenz integrieren, obere − untere Grenze, Betrag.
+- Who is oben? Testwert between two Schnittstellen (easiest the Mitte). Between them the same function stays on top; they can change only at a Schnittstelle. Oben minus unten gives a positive Integral. Negative Integral of f−g = f liegt unten, take the Betrag. g−f instead of f−g only changes the sign.
+- The x-Achse plays no role: also when the area lies partly or all below it, only the Differenz counts; Nullstellen of the single functions are not needed.
+- More than two Schnittstellen: never integrate across a Schnittstelle; split at each one from the smallest to the biggest, Betrag of each Teilintegral, then add. 3 Schnittstellen → 2 Teilintegrale, 4 → 3. One integral over everything lets the parts cancel (x³−x from −1 to 1 gives 0, but the area is 1/4+1/4=1/2).
+- Fester Rahmen (interval given, e.g. [0;3]): find Schnittstellen inside, split there, add Beträge. Two Geraden: Dreiecke are enough (½·Grundseite·Abstand am Rand).
+- Gleichung not solvable by hand: Rechner gives a Näherung (x₁≈0,739). Same method, the area is then also only a Näherung; round only at the Schluss. Teilintegrale −0,384 and 0,623: 1,007≈1,01 (rounded too early 1,00).
+- Examples: 0,5x+2 and −x²+x+5: x²−0,5x−3=0, −1,5 and 2; F=x³/3−x²/4−3x, F(2)=−13/3, F(−1,5)=45/16, difference −343/48, A=343/48≈7,15 FE. x²+x and 3x+8: −2; 4. x and x²: ∫_0^1(x−x²)dx = [x²/2−x³/3] (=1/6). 3x and x²: 0, 3 → 9/2. 2x²+1 and 4x+1: 2x(x−2)=0 → 0, 2, area 8/3. 6x−x² and x: 0, 5 → 125/6≈20,83. x² and 2x+3: −1, 3 → 32/3 (careful with signs at −1: 1−3+1/3=−5/3; 9−(−5/3)). x² and 4x−3: 1, 3 → 4/3. x² and 5x−4: 1, 4. x²+2 and x+4: ∫_{−1}^{2}(x²−x−2)dx.
+- Two Bögen: −x²+1 and x²−1: ±1 → ∫(2−2x²)=8/3. −x²+9 and x²−9: ±3 → 72. x²−9 and −5: ±2 → ∫(4−x²)=32/3≈10,67.
+- x²+4 and 3x+2: f−g=x²−3x+2, F=x³/3−3/2·x²+2x. x²−x−6 from −2 to 3: F(3)=−13,5, F(−2)=22/3 → −20,83.
+- x³ and 9x: −3, 0, 3 → 2·20,25=40,5. Schnittstellen −2, 1, 3 with integrals 5 and −3 → area 8. Integral −8 between neighbours: g liegt oben, area 8.
+- Rahmen: x² and 2x on [0;3]: split at 2, 4/3+4/3=8/3. x² and x on [0;3]: 1/6+14/3=29/6≈4,83. x and 3 from 1 to 4: 2+0,5=2,5 (one integral gives −1,5). x and 2 from 0 to 6: 2+8=10.
+### Reviews day 47 (09:54, 10:00, 10:06, 10:27), 20/20
+- Gewinn G=−2p²+20p−12: p=5, G=38 (5 is only the price). Rectangle under −x²+25: 0<x<5; under −3x²+9: A=2x·f(x)=−6x³+18x, x=1, area 12.
+- sin(β−α)=−sin(α−β). sin15°=(√6−√2)/4≈0,2588. Summenformeln hold for all angles. cos(60°+30°): minus between the parts, 0.
+- Kosinussatz: a=6, b=9, γ=50°: c≈6,90. b=4, c=7, α=110°: a≈9,17. a=3, b=5, γ=120°: c=7. Negative cos: angle stumpf. Proof: h=b·sinγ, x=b·cosγ. Case SWS.

@@ -135,3 +135,29 @@
 - D27 10:41, 40-1 scene 5: "Galactose" is asked for as a product of lactose but never introduced (what sugar it is, how it differs from Glucose). Solvable from the text just above. Low (a).
 - D27 10:21, 40-1 scene 4: the name "Saccharose" appears first in the question; the scene says only "Haushaltszucker" and Glucose + Fructose. "Lactose" is also named there before scene 5 explains it as Milchzucker (b). Low.
 - D27 10:42, 40-1 scene 5: "bleibt bestehen, denn sie ist ein Acetal": why an acetal withstands Lauge but not acid is not explained, and my notes only have how an acetal forms. Low (a), not asked in the story.
+- D27 10:53-11:43: 3 reviews, 40-1 balance and exam, 36-2 clues, 39-1 explain: no gap.
+- D28 09:41 and 09:45, 40-2 scenes 3 and 4: "Chitin" (scene 3) and "Heteroglykan aus zwei Zuckersorten" (scene 4 practice 2) stand as wrong options without ever having been introduced; not needed for the answer (a unless scenes 5-6 bring them). Low.
+- Correction to D28 09:41/09:45: "Chitin" and "Heteroglykan" are taught in 40-2 scene 5, so (b), taught later in the same story. Low.
+- D28 10:19, 40-2 "Remember": general formula [Cx(H2O)y]n with x = 5 or 6, y = x − 1 appears only there; scene 6 shows only the glucose case, and no example with x = 5 is given (a). Low, not asked so far.
+- D28 09:05-10:19: the rest of 40-2 and 7 review rounds (35 questions): no gap.
+- D28 10:39, 40-2 wrong-sentence exercise 3 of 3: "Polysaccharide sind Biopolymere" and "Kürzere Ketten nennt man Oligosaccharide" stand there as true sentences; neither word is in my notes (a, or missed in my notes; "Oligosaccharid" is also a wrong option in exam Q3). Low: the wrong sentence was clear without them.
+- D28 10:20-11:08: 3 review rounds and the 40-2 exam: no other gap.
+- D28 11:54, 01-2 wrong sentence 2 of 3: "Salzwasser liegt als einzige Mischphase vor" is a true sentence there; "Mischphase" is not in my notes (a, or missed in my notes). Low: the wrong sentence was clear anyway.
+- D28 11:13-11:58: 40-2 trainer, 34-2, 39-2, 37-1, 23-1, 01-1 repetitions: no gap.
+- D29 10:23, 41-1 "Remember": "proteinogene Aminosäuren" is used without ever being explained in the 8 scenes (a). Low, not asked so far.
+- D29 09:23, 41-1 scene 4: (R)/(S) "ordnet die vier Partner nach der Ordnungszahl", but how one gets R or S from it is not shown (a, so far). Low: only Cystein = (R) is asked.
+- D29 09:00-10:23: the rest of 41-1 and 9 review rounds (45 questions): no gap.
+- D29 10:24-11:15: 41-1 exercise and exam (18/18), 2 review rounds, repetitions 38-2, 40-1, 38-1: no gap.
+- D29 11:16-11:43: repetitions 37-2, 24-2, 23-2, 26-1: no gap.
+- D30 09:01-09:04, 41-1 trainer: no gap.
+- D30 10:09, 41-2 scene 7: "endergon" is only glossed with "braucht Energie"; difference to endotherm (known from 24-2) not said (a, so far). Low, not needed for the answer.
+- D30 09:40-10:04, 41-2 scenes 4 and 6: "Mesomerie" is used in scene 6 without a definition; Grenzformeln appear for the first time in the course (nothing in my notes before). Explained well enough by the drawing and the text. Low (b).
+- D30 09:05-10:19: rest of the 41-2 story and 6 review rounds: no gap.
+- D30 10:28-10:50, 41-2 exam: "sterisch" (Q1, in the right option), "Nukleophil" and "exergon" (Q19, wrong options) are not in my notes, so probably never explained (a, so far). Low: the right options could be found without them ("behindern sich"; "–OH schlecht abgeht").
+- D30 10:20-11:12: rest (41-2 exercise, repetitions 24-1, 40-2, 39-3): no gap.
+- D31 10:40, 43-1 scene 10: "Dioxine, Furane, Aromaten wie Benzo(a)pyren, Phosgen" are only named, no formula or explanation (until practice 2: all need Cl). That "Benzo(a)pyren" does not contain Cl is not said. Low (a), names are enough for the questions.
+- D31 09:01-11:00: trainer 41-2, 43-1 story scenes 1-11 and all reviews: no other gap. (Kalk as a base that neutralises HCl: stated in the scene, formula not given; fine.)
+- D31 11:02-D32 09:40: repetitions 26-2, 41-1, 04-2, 43-1 exercise, 2 review rounds, 43-1 exam: no gap in a question. Only a term: review 41-1 (D32 09:10) explains "Cystein ist wegen der CIP-Regeln (R)"; "CIP" is not in my notes, the rule itself (order by Ordnungszahl) is. Very low (a, so far).
+- D32 09:41-10:32, reviews (8 rounds, 40 questions) and repetitions 39-1, 26-3: no gap.
+- D32 10:33-11:27, reviews (7 rounds, 35 questions) and repetitions 41-2, 28-1, 04-1: no gap.
+- D32 11:28-11:38 and D33 09:00-09:41: trainers 07-1 and 43-1, repetitions 39-2 and 38-2, 5 review rounds: no gap.

@@ -206,3 +206,15 @@ kinds: (a) never taught before in this subject, (b) taught later here = order wr
 - D45 (10.02.27) 10:31-11:25: trainer 48-1 and 7 recall rounds (35/35): nothing untaught needed.
 - D45 (10.02.27) 11:25-12:22: returns 46-1, 50-2, 13-1, 46-2 and five recall rounds (22/22): nothing untaught needed.
 - D46 (11.02.27) 09:00-10:17: B89 story (11 scenes, 39/39) and four recall rounds (21/21): nothing untaught needed.
+- Correction D46: it was five recall rounds (5+5+5+5+1 = 21 questions), not four.
+- D46 (11.02.27) 10:18-11:08: returns 43-1, 18-2, 21-1, 17-1, 05-2, 04-3, 02-1, 47-1: nothing untaught needed.
+- D46 (11.02.27) 11:09-12:00: returns 02-2, 03-1, 22-1, 28-3, 21-2, 45-2, 23-1: nothing untaught needed.
+- D46 (11.02.27) 12:02-12:09 (derivation 23-2) and D47 (12.02.27) 09:00-09:42 (B89 Guess first 3/3, recall 5/5 and 5/5, exam 19/19): nothing untaught needed.
+- D47 (12.02.27) 09:43-10:39: recall rounds (5/5, 5/5, 1/1), returns 28-1, 34-2, 36-1, 35-1, 28-2, 27-1: nothing untaught needed.
+- D47 (12.02.27) 10:40-11:32: returns 06-1, 14-1, 06-2, 03-2, 05-4, 37-1, 37-2, 24-1, 09-2: nothing untaught needed.
+- Note on D47 11:15, 37-1: the tester cut off the output of task 3 (answer 40, 5, sum 45), so the result page was not read; "3/3" in the state is assumed, not seen.
+- D47 (12.02.27) 11:33-11:51 and D48 (13.02.27) 09:00-10:17 (B89 trainer 3/3, recall 5/5, returns 5/5, 5/5, 3/3, whole B90 story 32/32 and last questions 5/5): nothing untaught needed.
+- D48 (13.02.27) 10:18-11:09, returns 38-2, 24-2, 32-1, 13-2, 50-1, 32-2, 07-2: nothing untaught needed.
+- D48 (13.02.27) 11:10-11:27, returns Explain 08-1 and derivation 27-2: nothing untaught needed.
+- D49 (14.02.27) 09:00-09:44 (B90 Guess first 3/3, recall 5/5 and 4/4, B90 exam 19/19): nothing untaught needed.
+- D49 (14.02.27) 09:46-10:25 (returns 18-1, 42-1, 40-1, 07-1, 42-2; B90 trainer 3/3): nothing untaught needed.

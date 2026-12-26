@@ -1995,3 +1995,20 @@ Goal: from n and k a 95-%-Vertrauensintervall with the Normalapproximation.
 - z = 10 + 3x − s₁, s₂ = 4 + x − s₁, y = 2 + 2x − s₁: nothing brakes x: unbeschränkt. Minimise 2x + 3y = maximise −2x − 3y. Kantorowitsch did not invent the Simplex-Verfahren (Dantzig, 1947).
 - x to grow, y stays 0: 3x + y ≤ 36, 4x + 2y ≤ 32, x + 3y ≤ 6: 12, 8, 6: up to 6.
 - Reviews: Vorwiderstand limits the Einschaltstrom, because the empty Kondensator acts like a Kurzschluss. To take a Heliumkern apart you need as much energy as was set free when it was formed.
+### Two rounds of repetition, day 44, 09:51-10:43 (all right: review 5/5, 08-4, 39-1, 28-1, 10-3, 07-2, 10-4)
+- Review: beschränkt S 200, B₀ 50, k 0,3: B(t) = 200 − 150e^(−0,3t). Logistisch: Zuwachs at G/4 and 3G/4 is equal (same product, curve symmetric to the Wendepunkt). Massendefekt = Zp + Nn − m; helium 0,049/6,696 = 0,73 %; 1 Proton + 2 Neutronen: 5,023 − 5,008 = 0,015 (10⁻²⁷ kg).
+- 08-4 graphs: area under the v-t-Graph = change of the Ort (Δs = v·Δt), under the time axis it goes back: v = 0, −2, 4 for 2 s each: s = 0, −4, 4. a = slope in v-t; constant v: a = 0 (not "stands still"). Ball s = 10t − 5t²: v = 10 − 10t; at the top v = 0, but a is not zero.
+- 39-1 explain: Standardfehler = typical deviation of p̂ from the true p, √(p̂(1 − p̂)/n) (SE = "standard error"), p̂ 0,5, n 100: 0,05. Vertrauensintervall [p_u; p_o]: computed from the Stichprobe, should cover the true p with the chosen Niveau.
+- 28-1 trainer: y' = y, y(0) = 5: y(1) = 5e. y'' = −2, y(0) = −5, y'(0) = −1: y = −x² − x − 5.
+- 10-3 proof: O_n for x²: factor out 1/n³, Summenformel n(n+1)(2n+1)/6, shorten, split 1/3 + 1/(2n) + 1/(6n²), n to infinity: 1/3. For x: (n+1)/(2n) = 1/2 + 1/(2n), to 1/2. The Untersummen go to the same value, so the Integral exists. ∫ from −2 to −1 of (6x² − 8x): F = 2x³ − 4x², −6 − (−32) = 26; C falls away.
+- 07-2: m₁v₁ − m₂v₂ = (m₁+m₂)u (head-on): v₁ = ((m₁+m₂)u + m₂v₂)/m₁; v₂ = (m₁v₁ − (m₁+m₂)u)/m₂ (divide by −m₂, signs turn).
+- 10-4 trainer: (3,−2,5)·(−3,−1,−2) = −17. r (2,−1,0), F (10,4,0): M_z = 2·4 − (−1)·10 = 18 Nm. (−1,0,−1) × (2,−4,−2) = (−4, −4, 4).
+### Four repetition exercises, day 44, 10:44-11:17 (all right: 08-1 guess, 15-1 explain, 07-3 vector route, 07-1 proof)
+- 08-1: W = v₀²·sin 2β/g: 16 m/s 50° 25,7 m; 14 m/s 20° 12,8 m; 10 m/s 60° 8,8 m. Farthest at 45°; 30° and 60° land equally far.
+- 15-1: Jahresarbeitszahl JAZ = over one year measured ratio of heat given off to Strom used. Leistungszahl (COP) = Nutzwärme / electrical energy used.
+- 07-3: carts that stick: p = m₁v₁ + m₂v₂ per component, divided by the whole mass = common velocity. 2 kg (0,3) and 2 kg (−2,2): p (−4,10), v (−1; 2,5). 2 kg (−1,−2) and 2 kg (3,2): p (4,0), v (1,0). Schiefer Stoss: p₂' = p₁ + p₂ − p₁': (3,3) + (0,−2) − (4,−1) = (−1,2); with 2 kg: (−0,5; 1).
+- 07-1 proof: v₁ − u₁ = u₂ − v₂ holds only for equal masses; v₁ − v₂ = u₁ − u₂ is wrong, the direction turns round. With v₁ − v₂ = u₂ − u₁ and the Impulssatz you find u₁, u₂ without a quadratic equation.
+### 49-1 trainer (3 of 3; block 49-1 complete) and "What do you still know?" 5/5, day 45, 09:01-09:15
+- Corner of x + y = 12 and x + 3y = 18: subtract: 2y = 6, (9|3). Quotientenregel: x grows, y stays 0: x + y ≤ 7, 4x + 2y ≤ 36, 3x + 3y ≤ 18: 7, 9, 6: at most 6.
+- Maximise 3x + 5y with x + y ≤ 3, x + 2y ≤ 4: optimum (2|1), z = 11 (other corners: (3|0) 9, (0|2) 10).
+- 39-1: 0 defekt of 100: the true part may be small but greater than 0 (exact upper limit about 0,036). Standardfehler greatest at p̂ = 0,5. n 400, k 80: SE 0,02, lower limit 0,2 − 1,96·0,02 = 0,1608. n 100, p̂ 0,2: SE 0,04. Wald-Intervall from k = 50 (and n − k ≥ 50).

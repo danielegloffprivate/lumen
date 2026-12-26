@@ -97,3 +97,13 @@ Day 25, part five (13:30-14:21, 51 min): 4 review rounds (20/20), repeats B65 ch
 - Felt easy; the scenes of B100 with me as the Ribosom are clear. Hardest: gegenläufige Anticodons and the 2-Basen code (2^5). The many reviews and repeated questions were tiring.
 Day 30 (26.01.27), 09:00-13:11, app limit reached ("Everything for today is done"). B100, B101, B102 complete (exams 15/15 each), B103 story done (23/23 + 5/5). No mistakes in the whole of the last hour; 15 reviews earlier.
 Felt easy, the Leseraster was the most interesting part. Ordering the virus steps helped to get lytic and lysogenic clear. Only tiring: the same questions again and again.
+## Day 31 (27.01.27), 09:00-12:44, 3 h 33 min studied
+B103 exercise + exam 14/14, B104 complete (story 36/36, exam 15/15), B105 story 27/27 + 5/5; exercise and exam of B105 still open. Repeats: B75 sorting 3/3, B101 explain 2/2, last hour 40 reviews, all right. App says 162 of 162 right, 2 exams passed.
+Felt easy, gene technology was the interesting part. The last hour was only repetition and a bit long; explaining in own words took the most effort.
+Day 32 (28.01.27), 09:00-12:44, 3 h 30 min counted: B105 exercise + exam 15/15, B106 story 30/30, exercise 3/3, exam 15/15, B93 exercise 3/3 + exam 15/15, repeat B76 2/3, B107 story 28/28 + 5/5, many review rounds, all right (last one 5/5). Easy day; the cycle as days on a control screen was good. Many review rounds in a row were tiring.
+- Day 33 (29.01.27), leg 5 to 12:44: B107 exercise 3/3 + exam 15/15; B108 story 32/32, charts 3/3, exam 14/14 (block complete); B109 story 26/26 (exercise + exam open). Repeats B105, B72, B78, B106, B77, B102 (explain 2/2) all right; about 14 review rounds, one own slip (tapped "Guessing"). Felt easy, a bit long with the many reviews; nothing really hard.
+## Day 34 (30.01.27), 09:00-12:44, 3 h 30 min
+B109 exercise 3/3, exam 14/14; repeats B81 3/3, B82 3/3, B108 explain 2/2; B110 story 36/36 + 5/5, exercise 3/3, exam 14/14; B111 story 30/30 + 5/5; reviews 13 rounds, 65/65. App: 169 of 169 right.
+Easy and close to daily life; the 9 review rounds between the B111 scenes and 3 more at the end were tiring. Nothing really hard.
+- Day 35 (31.01.27), 09:10-12:45, 3 h 31 min: B111 exercise 3/3 + exam 15/15, B112 story + exercise + exam 14/14, B113 story 30/30 + 5/5 (exercise, exam open), repeats mitosis 3/3, B109 explain 1,5/2, Generationswechsel (chains 3/3), 15 review rounds. App says 165 of 165 right.
+  Felt: the story of B112/B113 was fine and fits together; the end of the day was only plant reviews, easy, a bit long. Needed my notes for allorhiz, Tüpfel, zweihäusig.
