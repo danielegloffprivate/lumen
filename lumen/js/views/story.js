@@ -22,7 +22,7 @@ import { newStep } from '../matura/recut.js';
 import { figureEl } from './figure.js';
 import { drawingSlot, drawingEl } from './drawing.js';
 import { workedExampleCard } from './examples.js';
-import { restartAfterAsking, langOf, sourceLine, focusOn, gone, megaLink, megaDay, leftToday, wayOn, stepButton } from './common.js';
+import { restartAfterAsking, langOf, lessonFoot, focusOn, gone, megaLink, megaDay, leftToday, wayOn, stepButton } from './common.js';
 import { markBlock, subjectOfBlock } from './subject-mark.js';
 import { partsOf, markTerms, sceneHead, sceneTitle, pickCard, introScreen, introSheet } from './story-parts.js';
 import { recaller, packList, unpackList } from './story-recall.js';
@@ -86,7 +86,7 @@ export default async function storyView(root, { id }) {
     await logScene().catch(() => {});
     finished = true;
   } }) }, 'Restart block');
-  root.append(head.el, stage, sourceLine(lb) || '', restartBtn);
+  root.append(head.el, stage, lessonFoot(lb, stage), restartBtn);
 
   function show(body, focus) {
     stage.replaceChildren(body);

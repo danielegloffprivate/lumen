@@ -8,6 +8,7 @@ import { signOutSync, setSyncConfig } from '../sync/service.js';
 import { syncIdle } from '../sync/engine.js';
 import { getTextSize, setTextSize, TEXT_SIZES } from '../core/text-size.js';
 import { testKey } from '../ai/claude.js';
+import { listFlags, flagText, deleteFlags } from '../core/flags.js';
 import { getUsage } from '../core/usage.js';
 import { render } from '../core/router.js';
 import { currentVersion } from '../core/update.js';
@@ -21,7 +22,22 @@ export async function learningPanel(root) {
   const { passMark } = await getSettings();
   root.append(h('div', { class: 'stack' },
     choices('Pass mark of block exams', PASS_MARKS.map((v) => [v, `${Math.round(v * 100)}%`]), passMark, async (v) => { await setSettings({ passMark: v }); toast(`Block exams: ${Math.round(v * 100)}% to pass`, 'good'); }),
-    choices('Text size', TEXT_SIZES, getTextSize(), setTextSize)));
+    choices('Text size', TEXT_SIZES, getTextSize(), setTextSize),
+    await notesOnMistakes()));
+}
+
+// What you marked with "Something is wrong here": to copy, and to delete once it is dealt with.
+async function notesOnMistakes() {
+  const flags = await listFlags(), msg = messageLine();
+  if (!flags.length) return h('p', { class: 'small muted' }, 'Lessons with a mistake: tap “Something is wrong here” below the lesson, and it is listed here.');
+  return h('div', { class: 'stack' }, h('b', null, `Marked as wrong: ${flags.length}`),
+    h('button', { class: 'btn block', onclick: act(async () => {
+      await navigator.clipboard.writeText(flagText(flags));
+      msg.say('Copied. Paste it where you want it checked.', 'good');
+    }, (t) => msg.say(t && 'The notes could not be copied.')) }, 'Copy the notes'),
+    h('button', { class: 'btn ghost block', onclick: act(async () => {
+      if (await confirmDialog(`Delete ${flags.length === 1 ? 'this note' : `these ${flags.length} notes`}?`, { ok: 'Delete' })) { await deleteFlags(flags); render(); }
+    }) }, 'Delete the notes'), msg);
 }
 
 /* ---------- app and offline use ---------- */

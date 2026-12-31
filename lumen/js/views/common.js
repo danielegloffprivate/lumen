@@ -9,6 +9,7 @@ import { restartBlock } from '../matura/again.js';
 import { getRhythm } from '../matura/rhythm.js';
 import { dayLeft } from './mega-parts.js';
 import { mistakesToSee } from '../core/results.js';
+import { flagPlace } from '../core/flags.js';
 
 const ICONS = { pdf: 'file', url: 'link', text: 'text', import: 'file' };
 
@@ -68,6 +69,18 @@ export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').r
 export function sourceLine(lb) {
   const pages = (lb?.sources || []).map((r) => r.location).filter((l) => /^Seiten? \d/.test(l || ''));
   return pages.length ? h('p', { class: 'small muted source-line', lang: 'de' }, pages.join(' · ')) : null;
+}
+
+/** Below a lesson, its exercises and its exam: where it comes from, and a way to say that something is wrong. */
+export function lessonFoot(lb, stage) {
+  const from = sourceLine(lb);
+  return h('div', { class: 'lesson-foot' }, from,
+    from && h('p', { class: 'small muted source-line' }, 'Tasks and answers: written by Claude, checked against the book'), h('button', { class: 'btn ghost small', onclick: async () => {
+    try {
+      const undo = await flagPlace(lb, stage.innerText);
+      toast('Noted. You find all notes in Settings, under Learning.', '', { label: 'Undo', onclick: undo });
+    } catch { toast('The note could not be saved.', 'bad'); }
+  } }, 'Something is wrong here'));
 }
 
 /** The language of a block's lesson text, for `lang`. The screen around it stays English. */
