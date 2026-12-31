@@ -43,8 +43,8 @@ export const onReady = (fn) => { listeners.add(fn); return () => listeners.delet
 export const readyState = (slot) => state.get(slot) || null;
 const emit = () => listeners.forEach((fn) => { try { fn(); } catch { /* ignore */ } });
 
-// Learning order + frame story for the ready-made packs of one option (js/data/course/<option>.json, shipped with
-// the app, made like the course map Claude writes with an API key): per Lernziel { level, after, minutes, intro, outro }.
+// Learning order for the ready-made packs of one option (js/data/course/<option>.json, shipped with
+// the app, made like the course map Claude writes with an API key): per Lernziel { level, after, minutes }.
 const courseFiles = new Map();
 export function courseFile(option) {
   if (!courseFiles.has(option)) {
@@ -59,8 +59,8 @@ export function courseFile(option) {
 
 /**
  * Course map entries for the ready-made blocks on this device, per subject slot — in the same shape as the course
- * maps in course.js ({ opening, blocks: { blockId: { level, after, intro, outro } } }), so the learning order and
- * the Mega Story frame story work without an API key. Prerequisites between Lernziele become: first block after
+ * maps in course.js ({ blocks: { blockId: { level, after } } }), so the learning order
+ * works without an API key. Prerequisites between Lernziele become: first block after
  * the last block of each prerequisite; inside a pack each block after the one before.
  */
 export async function readyCourses() {
@@ -72,7 +72,7 @@ export async function readyCourses() {
     const e = c?.lz?.[t.found.lz];
     if (!e) continue;
     const slot = t.subjectId;
-    const course = out[slot] ||= { opening: c.opening || '', blocks: {} };
+    const course = out[slot] ||= { blocks: {} };
     const ids = (t.groups || []).flatMap((g) => g.blockIds || []);
     const lastOf = (lzId) => {
       const pt = byId.get(rmTopicId(t.found.option, lzId));
@@ -82,8 +82,6 @@ export async function readyCourses() {
       course.blocks[id] = {
         level: Math.min(5, Math.max(1, +e.level || 3)),
         after: i ? [ids[i - 1]] : (e.after || []).map(lastOf).filter(Boolean),
-        intro: i ? '' : String(e.intro || ''),
-        outro: i === ids.length - 1 ? String(e.outro || '') : '',
       };
     });
   }

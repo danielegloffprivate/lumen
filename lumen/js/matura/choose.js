@@ -139,12 +139,10 @@ function gameOf({ block, p }, seed) {
 function repeatStep(kind, entry, n) {
   const game = gameOf(entry, n);
   if (!game) return null;
-  const days = Math.round(entry.stale);
   return {
     kind, x: entry.x, block: entry.block, title: entry.block.title,
     label: kind === 'fresh' ? `Keep it fresh: ${game.name}` : `Repetition: ${game.name}`,
     href: `#/play/${entry.block.id}/${game.id}?mega=1`, min: game.minutes || 2,
-    extra: days > 0 && days < 9999 ? `${days} day${days === 1 ? '' : 's'} since you last practised it.` : '',
   };
 }
 const firstOf = (entries, make) => { for (const e of entries) { const s = make(e); if (s) return s; } return null; };

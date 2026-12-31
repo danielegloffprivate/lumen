@@ -4,11 +4,11 @@
 //   opened without go=1              → the step you left halfway if there is one (the one Home shows), else:
 //   back from a finished step        → what you did, the leg, the total left today, and one button that goes on
 //   at the end of a leg              → a finish with an offered break; at the end of the day a finish that doesn't push on
-import { h, topbar, rich, toast } from '../core/ui.js';
+import { h, topbar, toast } from '../core/ui.js';
 import { getAiSources, setAiMaster, dayKey } from '../core/store.js';
 import { subjectBlocks } from '../matura/model.js';
 import {
-  nextStep, startStep, beginEpisode, episodeToday, regionOf, getMega, patchEpisode, saveCliff, cliffhanger, questionsNow, timeToRepeat, pendingChronicle, markTold,
+  nextStep, startStep, beginEpisode, episodeToday, getMega, patchEpisode, saveNext, questionsNow, timeToRepeat,
   openStep, shrinkEpisode, growEpisode, MINI_EPISODE,
 } from '../matura/mega.js';
 import { chartStale, getCourses, courseStale } from '../matura/course.js';
@@ -17,7 +17,6 @@ import { readyFor, ensureAllReady, onReady, readyProgress } from '../matura/read
 import { warmupItems } from '../core/memory.js';
 import { query } from '../core/router.js';
 import { echoRound, savedRound } from './echo.js';
-import { whoIs } from './common.js';
 import { describe, describeOpen, stepLine, lessonTitle, dayPart, legDone, facts, factList, safetyLine, focusHeading, plural, setupLink } from './mega-parts.js';
 
 /** Works this screen out again and goes straight to the next step; the history doesn't grow. */
@@ -38,9 +37,8 @@ export default async function megaView(root) {
   const tidy = []; // timers and listeners of this screen
   const alive = () => root.isConnected;
   // Replaces this screen in the history, so "back" leads home and not into a loop.
-  const open = (href, lead) => {
+  const open = (href) => {
     if (!alive()) return;
-    session.set('lumen-lead', lead || '');
     location.replace(href);
   };
   // moment: which of these screens it is, for looks: step, leg-end, break, done, empty, offline, loading or rest.
@@ -54,7 +52,7 @@ export default async function megaView(root) {
   const round = await savedRound();
   if (straight && !wantsMini && !round) {
     const left = await openStep();
-    if (left) { open(left.href, left.lead); return undefined; }
+    if (left) { open(left.href); return undefined; }
   }
 
   let rounds = 0; // of questions, one after the other
@@ -70,7 +68,7 @@ export default async function megaView(root) {
     else await shrinkEpisode();
     ep = await episodeToday(plan);
     const left = round ? null : await openStep();
-    if (left) { open(left.href, left.lead); return undefined; }
+    if (left) { open(left.href); return undefined; }
   }
   if (straight) session.set('lumen-break', null); // coming from Home: the break is over
   if (+session.get('lumen-break') > Date.now()) pause(+session.get('lumen-break'));
@@ -105,12 +103,9 @@ export default async function megaView(root) {
     if (!alive()) return undefined;
     if (!step) return nothingReady();
     if (ep.state === 'new') await beginEpisode(ep, plan);
-    // A block you just mastered: its last lines come first, then the way into the next one.
-    const told = await pendingChronicle(ctx.prog, blocks);
-    if (told) await markTold(told.id);
     await startStep(step);
     await patchEpisode({ shownAt: Date.now() }); // "what you just did" counts from here
-    return open(step.href, [told?.text, step.intro].filter(Boolean).join(' '));
+    return open(step.href);
   }
 
   /* ---- Between two steps ---- */
@@ -123,7 +118,7 @@ export default async function megaView(root) {
     const halfway = left && await describeOpen(ctx.prog, step, plan.subjects.map((s) => s.subject));
     if (!alive()) return undefined;
     if (!left && !step && !questions) return nothingReady();
-    const next = halfway ? bigButton('Go on', halfway, () => open(left.href, left.lead)) : questions ? h('button', { class: 'btn primary block btn-main', onclick: () => startQuestions(questions) },
+    const next = halfway ? bigButton('Go on', halfway, () => open(left.href)) : questions ? h('button', { class: 'btn primary block btn-main', onclick: () => startQuestions(questions) },
       h('b', null, questions.title), h('span', null, `${plural(questions.items.length, 'question')} · about ${fmtMin(Math.ceil(questions.items.length / 2))}`))
       : stepButton(step, legEnd || !since().length ? 'Go on' : 'Next');
     const pauseBtn = h('button', { class: `btn block ${legEnd ? '' : 'ghost'}`, onclick: () => pause() }, `Take a ${BREAK_MIN}-minute break`);
@@ -174,11 +169,9 @@ export default async function megaView(root) {
     const lastTime = items.length > 0;
     if (!lastTime) items = await questionsNow(plan, ep.mini ? Math.min(2, ask) : ask);
     if (!items.length) return null;
-    const topic = plan.subjects.find((s) => s.st.topics.some((t) => t.id === items[0].lb.topicId));
     return {
       items, title: lastTime ? 'What do you still know?' : 'Questions that come back',
-      intro: lastTime ? 'A minute by the fire. What do you still remember from last time?'
-        : `A voice calls from the ${topic ? regionOf(topic.subject) : 'valley'}. Something you learned is fading. Catch it.`,
+      intro: lastTime ? 'What do you still remember from last time?' : 'You learned this a while ago. Do you still know it?',
     };
   }
   async function startQuestions({ items, title, intro }) {
@@ -207,7 +200,7 @@ export default async function megaView(root) {
   // A round brought back by "Undo" lies in front of a step that was already opened.
   async function resumeOrAdvance() {
     const left = await openStep();
-    return left ? open(left.href, left.lead) : advance();
+    return left ? open(left.href) : advance();
   }
 
   /* ---- A break ---- */
@@ -245,9 +238,7 @@ export default async function megaView(root) {
   /* ---- The end of the day ---- */
   async function dayDone() {
     const step = await findStep();
-    const cliff = step ? await saveCliff(cliffhanger({ ...step, n: ep.n })) : null;
-    const told = await pendingChronicle(ctx.prog, blocks);
-    if (told) await markTold(told.id);
+    if (step) await saveNext({ ...step, n: ep.n });
     const safety = await safetyLine().catch(() => null);
     if (!alive()) return;
     const today = ctx.activity.filter((a) => a.day === dayKey());
@@ -258,8 +249,7 @@ export default async function megaView(root) {
         : `${fmtMin(min)} studied. ${ep.fresh ? 'All your blocks are done, and this keeps them fresh.' : 'That is enough to stay on course.'}`),
       factList(facts(today)),
       dayPart(ep, ep.mini ? { legs: false } : { line: false }),
-      told ? [h('p', { class: 'narration' }, rich(told.text)), whoIs(told.text)] : null,
-      cliff ? [h('p', { class: 'narration lead' }, rich(cliff.text)), whoIs(cliff.text)] : null,
+      step ? h('p', { class: 'muted' }, 'Next time: ', lessonTitle(step.title), ` (${step.subject.name})`) : null,
       h('a', { class: 'btn primary block btn-main', href: '#/' }, 'Finish'),
       ep.mini ? h('button', { class: 'btn ghost block', onclick: wholeDay }, 'Do the whole day after all')
         : step ? h('button', { class: 'btn ghost block', onclick: () => advance(step) }, 'One more step') : null,
@@ -347,11 +337,11 @@ export default async function megaView(root) {
   }
 }
 
-// Quietly chart subjects whose learning order / story isn't known yet (one Claude call each).
+// Quietly chart subjects whose learning order isn't known yet (one Claude call each).
 async function chart(plan) {
   try {
     const courses = await getCourses();
-    const entries = plan.subjects.map((s) => ({ subject: s.subject, region: regionOf(s.subject), topics: s.st.topics, blocks: s.st.blocks }));
+    const entries = plan.subjects.map((s) => ({ subject: s.subject, topics: s.st.topics, blocks: s.st.blocks }));
     if (entries.some((e) => courseStale(courses[e.subject.slot], e.blocks))) await chartStale(entries, courses);
   } catch (e) { console.warn('Course map:', e); }
 }

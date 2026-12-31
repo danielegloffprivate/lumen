@@ -193,10 +193,9 @@ const goalsOf = (lb) => (lb.intro?.goals?.length ? lb.intro.goals : lb.keyPoints
 const hookOf = (lb) => lb.intro?.hook || lb.overview[0] || '';
 
 /** One screen: what it is about, one picture, start. Everything else is one tap away ("Look at the whole introduction"). */
-export function introScreen(lb, { lead, lang, startLabel, onStart, onMore }) {
+export function introScreen(lb, { lang, startLabel, onStart, onMore }) {
   const goal = goalsOf(lb)[0];
   return h('div', { class: 'fade-in stack intro-screen' },
-    lead,
     h('h1', { lang }, lb.story.title || lb.title),
     hookOf(lb) ? h('p', { class: 'narration', lang }, rich(hookOf(lb))) : null,
     goal ? h('p', { class: 'intro-goal', lang }, h('b', { lang: 'en' }, lb.intro?.goals?.length ? 'Goal: ' : 'In short: '), rich(goal)) : null,

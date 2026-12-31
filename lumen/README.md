@@ -14,7 +14,7 @@ js/
   core/             db (IndexedDB), store (topics, progress, settings), schema (format of a block), registry (plugins), router, layers
                     (what the phone's "back" closes), ui, memory (questions that come back), drafts (half-finished work), backup, update, errors,
                     look (the looks: switching, parts a look may draw)
-  matura/           model (what is covered and mastered), plan (minutes per day), mega + choose + saga (Mega Story), rhythm (your changes to it),
+  matura/           model (what is covered and mastered), plan (minutes per day), mega + choose (Mega Story), rhythm (your changes to it),
                     readymade + recut (ready-made lessons), course (order of learning), estimate, performance, journeys, repair, autosource, ai
   games/            minigames; maths/ and hands/ hold the bigger exercises; frame.js is the round they share
   math/             reading and checking typed answers (expr, ask, units, slips), exercise templates, formulas
@@ -45,7 +45,6 @@ Everything is stored on the device: topics, blocks, files and progress in Indexe
 - `matura/plan.js` turns the time until the exams into minutes per day, with a reserve. Minutes come from what is in a block (`estimate.js`) and from your own speed.
 - `matura/mega.js` runs the day's episode; `choose.js` picks the next step: which subject needs it most, one story after the other, then the block exam, now and then a review, "Teach it back" or an oral question. How often is set in "Edit Mega Story" (`rhythm.js`).
 - Inside a subject, blocks come easiest first but never before the ones they build on (`course.js`; maps in `data/course/`).
-- The story around it (Mira, Pim and the map) is in `saga.js` and the course maps. It never teaches facts.
 - Every answered question comes back: wrong → on the next study day, guessed → soon, right and sure → after 3, 7, 14, 30, 60 days (`core/memory.js`).
 - A block is complete when its exam is passed and, if it has calculations, when its exercises are secure (3 right in a row). A Lernziel is **covered** when a block teaches it and **mastered** when every block covering it is complete. The mock exam of a subject opens when all its Lernziele are mastered.
 

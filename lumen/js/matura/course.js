@@ -1,14 +1,10 @@
-// The course map of a subject: in which ORDER to learn its blocks, and the frame story that ties them together.
+// The course map of a subject: in which ORDER to learn its blocks.
 //
 // Order: easier blocks first, but never before the blocks they build on (prerequisites) — e.g. in maths,
 // derivatives before integrals. Claude reads all blocks of a subject once (titles, key points, difficulty)
 // and returns a level 1–5 and the direct prerequisites of each block; stored in kv `course:<slot>` (synced).
 // Without that map (no API key yet) the order falls back to each block's own difficulty rating and
 // the order inside its topic (material usually builds up chapter by chapter).
-//
-// Frame story: Mega Story is ONE expedition with a fixed cast (THE_SAGA). Claude writes, per block, a short
-// lead-in from the expedition into the block's own story and an outro after it is complete. The frame
-// story never teaches facts — all learning content comes from your material, inside the blocks.
 import { db } from '../core/db.js';
 import { generateJSON } from '../ai/claude.js';
 import { getSettings } from '../core/store.js';
@@ -16,18 +12,9 @@ import { notice } from '../core/ui.js';
 import { SLOTS } from '../data/matura.js';
 import { readyCourses } from './readymade.js';
 
-export const THE_SAGA = `THE MATURA EXPEDITION (frame story of the learner's daily episodes)
-- "You" (the learner) cross twelve regions towards the Summit, where the Great Examination waits on exam day.
-- Mira, an old cartographer and your guide: calm, few words, draws everything into her map. Where you know nothing yet, the map is blank; every lesson inks in a piece of it.
-- Pim, Mira's apprentice and your companion: cheerful, clumsy, curious — asks the questions you are afraid to ask, and cheers when you get something right.
-- Each region has a Keeper who grants the region's seal once you have mastered it. Twelve seals open the path to the Summit.
-- Tone: warm, a little mysterious, short sentences, never cheesy. Second person ("you").`;
-
-const str = { type: 'string' };
 const obj = (properties) => ({ type: 'object', properties, required: Object.keys(properties), additionalProperties: false });
 const COURSE_SCHEMA = obj({
-  opening: str,
-  blocks: { type: 'array', items: obj({ k: { type: 'integer' }, level: { type: 'integer' }, after: { type: 'array', items: { type: 'integer' } }, intro: str, outro: str }) },
+  blocks: { type: 'array', items: obj({ k: { type: 'integer' }, level: { type: 'integer' }, after: { type: 'array', items: { type: 'integer' } } }) },
 });
 
 const key = (slot) => `course:${slot}`;
@@ -38,7 +25,7 @@ export async function getCourses(slots = SLOTS.map((s) => s.id)) {
   slots.forEach((slot, i) => {
     // Ready-made packs bring their own course map (shipped with the app); a map Claude made for your blocks wins.
     const mine = own[i], c = ready[slot];
-    if (mine || c) out[slot] = { ...(mine || {}), opening: mine?.opening || c?.opening || '', blocks: { ...(c?.blocks || {}), ...(mine?.blocks || {}) } };
+    if (mine || c) out[slot] = { ...(mine || {}), blocks: { ...(c?.blocks || {}), ...(mine?.blocks || {}) } };
   });
   return out;
 }
@@ -129,25 +116,19 @@ const digest = (blocks, topics) => {
   ].filter(Boolean).join('\n')).join('\n');
 };
 
-/** Ask Claude for the subject's course map and frame story; saves it. Needs an API key. */
-export async function buildCourse({ subject, region, topics, blocks, signal }) {
+/** Ask Claude for the subject's course map; saves it. Needs an API key. */
+export async function buildCourse({ subject, topics, blocks, signal }) {
   if (!blocks.length) return null;
-  const old = await getCourse(subject.slot);
   const { data } = await generateJSON({
-    system: `You are a curriculum designer for the Swiss Matura and the narrator of a learner's daily study adventure.
-${THE_SAGA}`,
-    content: [{ type: 'text', text: `Subject: ${subject.name}. In the expedition this subject is the region "${region}".
+    system: `You are a curriculum designer for the Swiss Matura.`,
+    content: [{ type: 'text', text: `Subject: ${subject.name}.
 These are ALL learning blocks the learner has for this subject (made from the learner's own material), numbered in brackets:
 ${digest(blocks, topics)}
 
-1) LEARNING ORDER. For every block return:
+For every block return:
 - k: its number.
 - level: difficulty 1 (easiest, an entry point) to 5 (hardest) relative to the other blocks of this subject.
-- after: the numbers of the blocks it DIRECTLY builds on — knowledge that must be learned first to understand it (e.g. in maths: derivative rules before curve sketching, equations before applications). Only real dependencies, no cycles. Inside one topic the material's own order usually already builds up: respect it where a block needs the one before. Leave it empty for entry points.
-2) FRAME STORY (in English). Keep the cast and tone above. These lines only connect the journey — they must NOT teach, state or hint at any subject facts (the learning happens inside each block's own story).
-- intro: 1–2 sentences (max 40 words) that lead from the expedition (Mira, Pim, the map, the ${region}) into this block's own story, so it feels like the next chapter of one journey. Order the narrative along the learning order.
-- outro: 1 sentence (max 25 words) after the block is mastered: a piece of the map is inked in, Pim or Mira reacts, a hint of what lies ahead in the ${region}.
-- opening: 2–3 sentences (max 60 words): the expedition arrives in the ${region} for the first time and meets its Keeper.` }],
+- after: the numbers of the blocks it DIRECTLY builds on — knowledge that must be learned first to understand it (e.g. in maths: derivative rules before curve sketching, equations before applications). Only real dependencies, no cycles. Inside one topic the material's own order usually already builds up: respect it where a block needs the one before. Leave it empty for entry points.` }],
     schema: COURSE_SCHEMA,
     effort: 'medium',
     task: 'small', label: 'course map',
@@ -161,11 +142,9 @@ ${digest(blocks, topics)}
     map[b.id] = {
       level: Math.min(5, Math.max(1, parseInt(x.level, 10) || 3)),
       after: [...new Set((x.after || []).map((k) => blocks[k]?.id).filter((id) => id && id !== b.id))],
-      intro: String(x.intro || '').trim(),
-      outro: String(x.outro || '').trim(),
     };
   }
-  const course = { at: Date.now(), opening: String(data.opening || old?.opening || '').trim(), blocks: map };
+  const course = { at: Date.now(), blocks: map };
   await db.put('kv', { key: key(subject.slot), value: course });
   return course;
 }
@@ -173,7 +152,7 @@ ${digest(blocks, topics)}
 let charting = null;
 /**
  * Chart every subject whose map is missing or out of date (one Claude call per subject), quietly in the
- * background. entries = [{ subject, region, topics, blocks }]. Resolves to the number of subjects updated.
+ * background. entries = [{ subject, topics, blocks }]. Resolves to the number of subjects updated.
  */
 export function chartStale(entries, courses) {
   if (charting) return charting;

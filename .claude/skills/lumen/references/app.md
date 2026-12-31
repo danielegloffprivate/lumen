@@ -70,6 +70,7 @@ Passing checks do not prove that a lesson is right. That is the accuracy agents'
 - Sharp corners. Tiles have a soft shadow, no outline, and react smoothly when pressed. No emojis.
 - Sidebar, not a bottom bar.
 - Drawings belong especially in the introductions of blocks.
+- No frame story around the lessons (no Mira, Pim or regions): the user had it removed. Steps open directly.
 - App texts in English. Lessons in German with Swiss spelling (`ss`, «...»), language subjects in their own language.
 
 ## Working rules

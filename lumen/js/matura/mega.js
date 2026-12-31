@@ -13,21 +13,15 @@
 //  • when everything is done, short days keep it fresh.
 // Between the steps come single questions that are due (core/memory.js). "5 minutes today" shrinks the day.
 //
-// ONE story: the whole campaign is one expedition with a fixed cast (Mira the cartographer, Pim her apprentice, the
-// Keepers of the regions, see THE_SAGA in course.js and saga.js). Inside a subject, blocks come in learning order. The
-// course map adds a lead-in per block, an opening for each region and an outro when a block is mastered (the "chronicle").
+// Inside a subject, blocks come in learning order (course.js).
 import { db } from '../core/db.js';
 import { dayKey, addDays, getActivity, DAY_STARTS } from '../core/store.js';
 import { computePlan, maturaOnly, replayStep, finalBlocks } from './plan.js';
-import { complete } from './model.js';
-import { getCourses } from './course.js';
 import { getRhythm } from './rhythm.js';
 import { chooseStep, learnStep, finishedBlocks, reviewGap, roomToAsk } from './choose.js';
 import { dueEchoes } from '../core/memory.js';
-import { regionOf, stepIntro } from './saga.js';
 import './repair.js';
 
-export { regionOf, cliffhanger } from './saga.js';
 export { STORY_SCENES_PER_EPISODE, roomToRepeat, roomToAsk, timeToRepeat } from './choose.js';
 export const DEFER_DAYS = 2;   // "Skip for now": the block comes back after this
 export const EXTRA = 1;        // (the plan's daily goal already includes its reserve, see plan.js)
@@ -38,7 +32,7 @@ const LEG_MIN = 38;            // a leg of the day: about 30 to 45 minutes
 
 // State (kv `mega`): { episode: count of daily episodes, legs: count of steps, history: recent subjects,
 //          current: { date, n, goal, startDone, steps, bonus, mini, miniAt, echoAt },
-//          cliff: { date, n, text, slot, of } — the teaser shown at the end of an episode, recalled at the next start }
+//          cliff: { date, n, slot, of } — what the end of an episode announced, so the next one starts with that subject }
 const blankMega = () => ({ episode: 0, legs: 0, history: [], current: null, cliff: null });
 export async function getMega() {
   return { ...blankMega(), ...((await db.get('kv', 'mega'))?.value || {}) };
@@ -137,14 +131,14 @@ export async function patchEpisode(patch) {
   await updateMega((m) => (isToday(m) ? { ...m, current: { ...m.current, ...patch } } : null));
 }
 
-/** Remember tonight's cliffhanger. The same next step keeps its teaser; when something else comes next, it is replaced. */
-export async function saveCliff(cliff) {
-  const m = await updateMega((x) => {
+/** Remember what comes next, so tomorrow starts with that subject. The same next step is saved only once a day. */
+export async function saveNext({ subject, kind, block, n }) {
+  const of = `${kind}|${block?.id || ''}`;
+  await updateMega((x) => {
     const c = x.cliff;
-    if (c?.date === dayKey() && c.n === cliff.n && c.of === cliff.of) return null;
-    return { ...x, cliff: { ...cliff, date: dayKey() } };
+    if (c?.date === dayKey() && c.n === n && c.of === of) return null;
+    return { ...x, cliff: { slot: subject.slot, n, of, date: dayKey() } };
   });
-  return m.cliff;
 }
 
 /** The questions to ask between two steps, at most `limit`: mistakes always, anything else as long as there is room for it. */
@@ -161,7 +155,7 @@ export async function startStep(step) {
     const last = { review: 'lastReview', explain: 'lastExplain', oral: 'lastOral' }[step.kind];
     return {
       ...m, legs: n,
-      open: { date: dayKey(), at: Date.now(), kind: step.kind, href: step.href, blockId: id, lead: step.intro },
+      open: { date: dayKey(), at: Date.now(), kind: step.kind, href: step.href, blockId: id },
       history: [...m.history, step.subject.slot].slice(-12),
       blocks: id ? [...(m.blocks || []).filter((x) => x !== id), id].slice(-12) : m.blocks || [],
       current: isToday(m) ? { ...m.current, steps: (m.current.steps || 0) + 1 } : m.current,
@@ -175,7 +169,7 @@ export async function startStep(step) {
 export async function goOnWith(plan, x, next) {
   const step = learnStep({}, { ...x, next }), ep = await episodeToday(plan);
   if (ep.state === 'new') await beginEpisode(ep, plan);
-  await startStep({ ...step, subject: x.subject, intro: '' });
+  await startStep({ ...step, subject: x.subject });
   await patchEpisode({ shownAt: Date.now() });
   return step.href;
 }
@@ -232,21 +226,6 @@ export async function setReplay(blockId, step) {
 }
 export const getReplay = async (blockId) => replayStep(await getMega(), blockId);
 
-/** Chronicle: the outro of a recently played block that is now mastered and hasn't been told yet. */
-export async function pendingChronicle(prog, blocksById) {
-  const m = await getMega();
-  const told = new Set(m.told || []);
-  const courses = await getCourses();
-  for (const id of [...(m.blocks || [])].reverse()) {
-    const b = blocksById.get(id);
-    if (!b || told.has(id) || !complete(prog.get(id), b)) continue;
-    const beat = Object.values(courses).map((c) => c?.blocks?.[id]).find(Boolean);
-    if (beat?.outro) return { id, text: beat.outro, block: b };
-  }
-  return null;
-}
-export const markTold = (id) => updateMega((m) => ({ ...m, told: [...(m.told || []), id].slice(-200) }));
-
 /** When the next finished block comes back (a study day), or null. */
 export function nextReview(c) {
   const days = finishedBlocks(c).map((e) => Math.ceil(reviewGap(c.mega, e.block.id) - e.stale));
@@ -263,9 +242,7 @@ export function nextReview(c) {
 export async function nextStep(ctx, { skip = [], plan: given, mini = false, prefer = null, mega: state = null, now = Date.now() } = {}) {
   const plan = given || await computePlan(ctx);
   if (!plan.ready) return { plan, episode: null, reason: 'plan' };
-  const [mega, courses, rhythm] = await Promise.all([
-    state || getMega(), ctx.courses || getCourses(), plan.rhythm || getRhythm(),
-  ]);
+  const [mega, rhythm] = await Promise.all([state || getMega(), plan.rhythm || getRhythm()]);
   const c = {
     plan, prog: ctx.prog, mega, rhythm, now, mini, prefer,
     allowed: (x) => !skip.includes(x.subject.slot),
@@ -276,14 +253,11 @@ export async function nextStep(ctx, { skip = [], plan: given, mini = false, pref
     const reason = plan.subjects.some((x) => x.blocksLeft) ? 'rest' : plan.subjects.some((x) => x.comingMinutes) ? 'loading' : 'empty';
     return { plan, episode: null, reason };
   }
-  const { subject } = step.x, region = regionOf(subject), course = courses[subject.slot];
   return {
     plan,
     episode: {
-      n, kind: step.kind, subject, region, title: step.title, label: step.label, href: step.href, min: step.min,
+      n, kind: step.kind, subject: step.x.subject, title: step.title, label: step.label, href: step.href, min: step.min,
       block: step.block || null, left: step.left || null, nextScene: step.nextScene || '',
-      intro: stepIntro(step, region, n, course, ctx.prog),
-      lead: step.block ? course?.blocks?.[step.block.id]?.intro || '' : '',
       ...(step.kind === 'fresh' ? { nextReview: nextReview(c) } : {}),
     },
   };

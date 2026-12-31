@@ -120,11 +120,10 @@ p { margin: 0 0 .8em; }
 .narration p { margin-bottom: 1em; }
 .prose p { line-height: 1.7; }
 .prose strong { font-weight: var(--w-strong); }
-.lead { margin: 0 0 var(--s4); font-size: var(--t-m); font-style: italic; line-height: 1.6; }
 /* No single leftover word on the last line; opening quote marks hang in the margin */
-h1, h2, h3, .center, .lead, .panel > summary .small { text-wrap: balance; }
+h1, h2, h3, .center, .panel > summary .small { text-wrap: balance; }
 p, li, .option { text-wrap: pretty; }
-.narration, .prose, .lead, h1, h2 { hanging-punctuation: first; }
+.narration, .prose, h1, h2 { hanging-punctuation: first; }
 @supports not (hanging-punctuation: first) { .hang { text-indent: -.42em; } }
 /* Numbers keep their width, so columns and countdowns stand still */
 .num, .rank, .stat b, .chip, .seg, .small b, .score-ring b, .mega-btn, .topbar, .mark { font-variant-numeric: tabular-nums; }
@@ -149,9 +148,6 @@ p.num, .plan-option .num { white-space: normal; } /* a whole sentence with numbe
 .spread > :not(.chip, .num, .btn, .iconbtn) { min-width: 0; }
 .stack > * + * { margin-top: var(--s3); }
 .stack > * + :is(.section-title, .scene-title, .exam-ask) { margin-top: var(--s5); }
-.stack > .lead, .stack > .lead-box { margin-block: var(--s4); }
-.lead-box > .lead { margin: 0; }
-.lead-box > .who-is { margin: var(--s2) 0 0; }
 .stack > .figure, .stack > .narration + .figure { margin-block: var(--s4); }
 .grow { flex: 1; min-width: 0; }
 .full { width: 100%; }

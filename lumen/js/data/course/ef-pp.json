@@ -1,13 +1,10 @@
 {
  "option": "ef-pp",
- "opening": "Behind a curtain of ivy, a low door. You step into the Hidden Workshop: benches, half-built things, a lamp still warm. Its Keeper looks up from her work and smiles. \"Everyone who comes here builds something. Show me what you can make.\"",
  "lz": {
   "ef-pp-07": {
    "level": 1,
    "after": [],
    "minutes": 51,
-   "intro": "The Keeper hands you a ring of four keys, each for a different room. Mira unrolls a blank sheet. \"Start by looking,\" she says. \"Just looking.\"",
-   "outro": "Four small rooms appear on Mira's map. Pim tries every key twice, just to be sure.",
    "prep": [
     2
    ]
@@ -19,8 +16,6 @@
     "ef-pp-06"
    ],
    "minutes": 93,
-   "intro": "Deeper in, four workbenches stand apart, each with its own tools. Pim whispers, \"Why don't they share?\" Mira only nods toward the first bench.",
-   "outro": "Mira inks four benches in four colours. Pim grins: \"Now I see why they never share.\" Somewhere, a clock starts ticking.",
    "prep": [
     3
    ]
@@ -29,8 +24,6 @@
    "level": 2,
    "after": [],
    "minutes": 104,
-   "intro": "A corridor of old portraits leads off the main hall. Four faces watch you pass. Mira slows down. \"Old makers,\" she says. \"Listen to them.\"",
-   "outro": "The corridor gets its own line on the map. Pim bows to the last portrait, a little too deeply.",
    "prep": [
     3
    ]
@@ -38,18 +31,14 @@
   "ef-pp-01": {
    "level": 2,
    "after": [],
-   "minutes": 66,
-   "intro": "On the Keeper's desk lies one open book, the one you chose. A single page is marked. \"Take it apart,\" the Keeper says, \"piece by piece.\"",
-   "outro": "The page lies in neat pieces on the bench. Mira sketches the desk onto the map. Pim wonders what the pieces are for."
+   "minutes": 66
   },
   "ef-pp-02": {
    "level": 2,
    "after": [
     "ef-pp-01"
    ],
-   "minutes": 25,
-   "intro": "The pieces are spread out. Now the Keeper asks what they want. Pim scratches his head. Mira taps the page twice and waits.",
-   "outro": "A small arrow appears on the map, pointing from the desk toward a door. Pim cheers. The door is still closed."
+   "minutes": 25
   },
   "ef-pp-03": {
    "level": 3,
@@ -57,18 +46,14 @@
     "ef-pp-02",
     "ef-pp-06"
    ],
-   "minutes": 68,
-   "intro": "The closed door opens onto a vast library. Your page is only one leaf here. Mira lifts her lantern. \"Now find where it belongs.\"",
-   "outro": "Shelf by shelf, the library is inked in. Pim slides your page back into place. It fits."
+   "minutes": 68
   },
   "ef-pp-04": {
    "level": 4,
    "after": [
     "ef-pp-03"
    ],
-   "minutes": 37,
-   "intro": "The Keeper sets your book on the bench and steps back. \"You know it now. What do you think of it?\" Pim holds his breath. Mira says nothing.",
-   "outro": "Mira writes a small note beside the desk, in your words this time. Pim reads it twice and smiles."
+   "minutes": 37
   },
   "ef-pp-05": {
    "level": 4,
@@ -77,9 +62,7 @@
     "ef-pp-03",
     "ef-pp-07"
    ],
-   "minutes": 58,
-   "intro": "At the back of the Workshop, a second bench mirrors yours, built by other hands. The Keeper nods toward it. \"Every work has an answer. Find this one.\"",
-   "outro": "The last corner of the Workshop is inked in. The Keeper presses her seal into your palm. Beyond the ivy, the path climbs on."
+   "minutes": 58
   }
  }
 }

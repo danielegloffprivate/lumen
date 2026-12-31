@@ -13,7 +13,7 @@ import { stepDone } from '../matura/mega.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
 import { loadDraft } from '../core/drafts.js';
-import { takeLead, megaLink, dayLine } from './common.js';
+import { megaLink, dayLine } from './common.js';
 import { langOf } from './exam-core.js';
 import { mark, subjectData } from './subject-mark.js';
 import { examHead, toTop } from './exam-parts.js';
@@ -43,11 +43,10 @@ export default async function oralView(root, { slot }) {
   const { subjects } = await loadMatura();
   const subject = subjects.find((s) => s.slot === slot);
   const mega = query().get('mega') === '1', back = mega ? '/' : `/subject/${slot}?tab=trial`;
-  const lead = mega ? takeLead() : null;
   const alarm = h('div'), stage = h('div');
   if (!subject) return missing(root, 'This subject does not exist', 'It is not one of your 12 Matura subjects. You find them all under “Matura” in the menu.');
   mark(root, subjectData(subject)?.id);
-  root.append(examHead({ kind: 'oral', title: 'Oral exam practice', sub: subject.name, back, subject: subjectData(subject) }).el, lead || '', alarm, stage);
+  root.append(examHead({ kind: 'oral', title: 'Oral exam practice', sub: subject.name, back, subject: subjectData(subject) }).el, alarm, stage);
 
   const [prog, settings] = await Promise.all([progressMap(), getSettings()]);
   const st = await subjectState(subject, prog);

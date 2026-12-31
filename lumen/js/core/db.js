@@ -31,7 +31,7 @@ export const KV_KINDS = {
   megaPlan: { sync: true, backup: true },       // "Edit Mega Story" (matura/rhythm.js)
   'coverage:': { sync: true, backup: true },    // which Lernziele your material covers
   'lzEstimates:': { sync: true, backup: true },
-  'course:': { sync: true, backup: true },      // learning order and lead-ins (matura/course.js)
+  'course:': { sync: true, backup: true },      // learning order (matura/course.js)
   journey: { sync: true, backup: true },        // the journey you are playing
   'save:': { sync: true, backup: true },        // the other journeys
   mega: { sync: true, backup: true, journey: true },   // the state of the Mega Story (matura/mega.js)

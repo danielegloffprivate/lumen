@@ -65,7 +65,7 @@ export default async function home(root) {
       return;
     }
     const ep = await episodeToday(plan);
-    const cliff = ep.state === 'new' ? (await getMega()).cliff : null; // last night's teaser comes true
+    const cliff = ep.state === 'new' ? (await getMega()).cliff : null; // what last night announced comes first
     const { episode: next, reason } = await nextStep(ctx, { plan, mini: ep.mini, prefer: cliff && cliff.date !== day ? cliff.slot : null });
     const [open, round, won] = await Promise.all([
       describeOpen(prog, next, subjects), savedRound(), getWins().then((w) => winsText(w.week)),
@@ -131,7 +131,7 @@ export default async function home(root) {
 
 /** Night map's Home: the map takes the room above, everything else stands below it. */
 function nightHome(data) {
-  const map = expeditionMap(), el = document.createDocumentFragment();
+  const map = summitMap(), el = document.createDocumentFragment();
   const { menu, ...rest } = data.parts;
   el.append(h('div', { class: 'topbar' }, menu), map.el, h('div', { class: 'home-main' }, Object.values(rest)));
   const update = ({ day }) => { if (day) map.progress(day.share); };
@@ -144,8 +144,8 @@ function greeting() {
   return hr >= 4 && hr < 12 ? 'Good morning' : hr >= 12 && hr < 18 ? 'Good afternoon' : 'Good evening';
 }
 
-// Mira's map: contour lines around the summit, which stands in the middle (212 = 22 + 380 / 2). The trail lights up as today's episode fills.
-function expeditionMap() {
+// The map: contour lines around the summit, which stands in the middle (212 = 22 + 380 / 2). The trail lights up as today's episode fills.
+function summitMap() {
   const rings = Array.from({ length: 14 }, (_, k) => { // the outer ones only show where the map is wider than high
     const r = 16 + k * 21;
     const pts = Array.from({ length: 72 }, (_, i) => {

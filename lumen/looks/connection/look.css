@@ -106,7 +106,7 @@ html[data-look="connection"] #sidebar .side-quick :is(a, button) { min-height: 5
 /* ==== Between the steps ==== */
 html[data-look="connection"] .mega-stage { padding-top: 0; }
 html[data-look="connection"] .mega-stage > h1:first-child { margin: calc(-1 * var(--s4)) calc(-1 * var(--side-r)) 0 calc(-1 * var(--side-l)); padding: var(--s3) var(--s5) var(--s5); }
-html[data-look="connection"] .mega-stage > :is(.facts, p, .lead, .lead-box, .cn-day) { padding-inline: var(--s3); }
+html[data-look="connection"] .mega-stage > :is(.facts, p, .cn-day) { padding-inline: var(--s3); }
 html[data-look="connection"] .facts li::before { border-radius: 50%; }
 html[data-look="connection"] .mega-stage .day-status { box-shadow: var(--lift); }
 

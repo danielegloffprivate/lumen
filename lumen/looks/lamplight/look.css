@@ -153,9 +153,8 @@ html[data-look="lamplight"] .stack:has(> :is(.question, .task-text)) { padding: 
 html[data-look="lamplight"] .stack:has(> :is(.question, .task-text)).lp-lit { background: var(--paper); box-shadow: var(--lit-lift); }
 html[data-look="lamplight"] .stack > :is(.question, .task-text) { padding: 0; background: none; box-shadow: none; font: 500 1.4rem/1.3 var(--font-head); }
 html[data-look="lamplight"] .stack:has(> :is(.question, .task-text)):not(.lp-lit) :is(.option, .slot, .pill, .math-key) { background: var(--card-2); }
-html[data-look="lamplight"] .intro-screen > .narration:not(.lead) { padding: var(--page); background: var(--card); box-shadow: var(--lift); }
+html[data-look="lamplight"] .intro-screen > .narration { padding: var(--page); background: var(--card); box-shadow: var(--lift); }
 html[data-look="lamplight"] .intro-screen > .narration.lp-lit { background: var(--paper); box-shadow: var(--lit-lift); }
-html[data-look="lamplight"] .lead { font: italic 400 1.1rem/1.5 var(--font-read); }
 
 /* ==== Exam, games ==== */
 html[data-look="lamplight"] .lp-exam .topbar { margin-bottom: var(--s3); }

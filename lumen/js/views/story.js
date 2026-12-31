@@ -22,7 +22,7 @@ import { newStep } from '../matura/recut.js';
 import { figureEl } from './figure.js';
 import { drawingSlot, drawingEl } from './drawing.js';
 import { workedExampleCard } from './examples.js';
-import { restartAfterAsking, takeLead, langOf, focusOn, gone, megaLink, megaDay, leftToday, wayOn, stepButton } from './common.js';
+import { restartAfterAsking, langOf, focusOn, gone, megaLink, megaDay, leftToday, wayOn, stepButton } from './common.js';
 import { markBlock, subjectOfBlock } from './subject-mark.js';
 import { partsOf, markTerms, sceneHead, sceneTitle, pickCard, introScreen, introSheet } from './story-parts.js';
 import { recaller, packList, unpackList } from './story-recall.js';
@@ -44,7 +44,7 @@ export default async function storyView(root, { id }) {
   /* ---- where you are: the draft ----
      { i, replay, intro: seen, shown: parts of the text, wrong: [options tried], solved, tasks: { list, k },
        over: its last answer is given, right, max: this scene's score, sum: { right, max } of the story, log: this scene's entry in the study log,
-       told: the expedition's words you have read, path: the way through the block it belongs to (matura/again.js),
+       path: the way through the block it belongs to (matura/again.js),
        round: { kind: 'opening' | 'end', list, k, score, max, again: [keys] } } */
   const draftKey = `story:${id}`;
   const freshScene = () => ({ shown: 1, wrong: [], solved: false, over: false, tasks: null, right: 0, max: 0, log: null });
@@ -87,15 +87,12 @@ export default async function storyView(root, { id }) {
     finished = true;
   } }) }, 'Restart block');
   root.append(head.el, stage, restartBtn);
-  let lead = mega ? takeLead() : null; // the expedition's words, above the first thing you do
-  if (lead && d.told === lead.dataset.text && (d.intro || i)) lead = null; // read already, before you left
 
   function show(body, focus) {
     stage.replaceChildren(body);
     window.scrollTo({ top: 0 });
     focusOn(focus || body.querySelector('h1, h2, .section-title'));
   }
-  const takeOnce = () => { const l = lead; lead = null; if (l) d.told = l.dataset.text; return l; };
 
   // How much of the current scene is done: its text parts, the question, the tasks.
   function setProgress() {
@@ -146,7 +143,7 @@ export default async function storyView(root, { id }) {
     introBtn.hidden = restartBtn.hidden = true;
     mark('intro', i, 0, 'Introduction');
     show(introScreen(lb, {
-      lead: takeOnce(), lang, startLabel: i || d.solved || d.shown > 1 ? `Go on with scene ${i + 1} of ${scenes.length}` : 'Begin the story',
+      lang, startLabel: i || d.solved || d.shown > 1 ? `Go on with scene ${i + 1} of ${scenes.length}` : 'Begin the story',
       onMore: () => openIntro(root, 'Back'),
       onStart: async () => {
         if (!d.intro && !d.log) {
@@ -163,7 +160,7 @@ export default async function storyView(root, { id }) {
   /** Into the current scene, exactly where you were. */
   function enter() {
     if (d.solved) return practise();
-    const back = d.shown > 1 && !lead; // left in the middle of the text
+    const back = d.shown > 1; // left in the middle of the text
     showScene();
     // It opens at the top and glides down to the part you were reading, so you see where it is.
     if (back) requestAnimationFrame(() => scrollTo([...stage.querySelectorAll('.story-part')].at(-1), 'start'));
@@ -175,7 +172,6 @@ export default async function storyView(root, { id }) {
     introBtn.hidden = false;
     const sc = scenes[i], parts = partsOf(markTerms(sc.narration, lb.terms, sc.challenge));
     const body = h('div', { class: 'fade-in stack' },
-      takeOnce(),
       sceneTitle(scenes, i, { lang, subject }),
       sc.figure >= 0 && lb.figures?.[sc.figure] ? figureEl(lb.figures[sc.figure]) : null);
     const part = (k) => h('div', { class: 'narration story-part', lang }, parts[k].map((t) => h('p', null, rich(t))));
@@ -283,7 +279,7 @@ export default async function storyView(root, { id }) {
     };
     const card = x.task.type === 'choice' ? pickCard(x.task, { kicker, lang, nextLabel, onNext, onAnswer })
       : taskCard(x.task, { kicker, lang, nextLabel, onNext, onAnswer });
-    const box = h('div', { class: 'stack' }, takeOnce(), intro, card, text);
+    const box = h('div', { class: 'stack' }, intro, card, text);
     show(box, box.querySelector('.card'));
   }
 

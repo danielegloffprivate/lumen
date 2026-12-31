@@ -6,7 +6,7 @@ import { h, rich, toast, setTitle, percent } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, getProgress, logActivity } from '../core/store.js';
 import { query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
-import { takeLead, leadEl, megaLink, gone, mistakesLink } from './common.js';
+import { megaLink, gone, mistakesLink } from './common.js';
 import { mathInput } from '../math/input.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
@@ -54,10 +54,8 @@ export default async function examView(root, { kind, id }) {
   const head = examHead({ kind: isBlock ? 'block' : 'topic', title: isBlock ? 'Block exam' : 'Topic exam', sub: h('span', { lang }, title), back: mega ? '/' : back, right: count, subject });
   root.append(head.el, alarm, stage);
 
-  // The expedition's words for this exam, also after a reload.
   const step = mega ? await openStep().catch(() => null) : null;
   const here = isBlock && step?.blockId === id;
-  const lead = mega ? takeLead() || (here && step.lead ? leadEl(step.lead) : null) : null;
 
   const mistakes = kept || old ? null : await mistakesLink(kind, id).catch(() => null);
 
@@ -74,7 +72,6 @@ export default async function examView(root, { kind, id }) {
 
   function intro() {
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
-      lead,
       h('h1', null, 'Ready?'),
       h('p', { class: 'muted' }, `${facts()}. Take your time.`),
       // Also after a reload of the result: the last try was not lost.
@@ -123,7 +120,7 @@ export default async function examView(root, { kind, id }) {
     const submit = () => { if (!look(q, state.answers[at]).open) next.click(); };
     const field = q.exercise ? typed(q, at, paint, submit) : choices(q, at, paint);
     stage.replaceChildren(h('div', { class: 'stack fade-in' },
-      firstLook && mega ? [lead, h('p', { class: 'small muted' }, [`${facts()}.`, paper()].filter(Boolean).join(' '))] : null,
+      firstLook && mega ? h('p', { class: 'small muted' }, [`${facts()}.`, paper()].filter(Boolean).join(' ')) : null,
       h('div', { class: 'stack exam-ask' }, h('h1', { class: 'section-title exam-kicker' }, [`Question ${at + 1}`, q.label].filter(Boolean).join(' · ')),
         q.exercise ? h('div', { class: 'card exam-task exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt)) : h('h2', { class: 'exam-focus', lang: q.lang, tabindex: '-1' }, rich(q.prompt))),
       field.el,

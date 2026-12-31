@@ -8,7 +8,7 @@ import { goBack, query } from '../core/router.js';
 import { activeTimer } from '../core/active-time.js';
 import { markBlock } from './subject-mark.js';
 import { stepDone } from '../matura/mega.js';
-import { langOf, takeLead, focusOn, gone, megaLink, megaDay, dayLine, wayOn, stepButton, skipButton } from './common.js';
+import { langOf, focusOn, gone, megaLink, megaDay, dayLine, wayOn, stepButton, skipButton } from './common.js';
 
 export default async function playView(root, { id, game }) {
   const lb = await getBlock(id);
@@ -22,7 +22,6 @@ export default async function playView(root, { id, game }) {
     h('button', { class: 'iconbtn', 'aria-label': 'Close', onclick: leave }, icon('close', 20)),
     h('div', { class: 'grow play-title' }, h('h1', null, g.name), h('div', { class: 'small muted', lang: langOf(lb) }, lb.title))));
   const stage = h('div', { class: 'fade-in' });
-  if (mega) root.append(takeLead() || '');
   root.append(stage);
 
   let cleanup = null;
