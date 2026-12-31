@@ -151,14 +151,14 @@
   "geographie-21": {
    "level": 2,
    "after": [],
-   "minutes": 69
+   "minutes": 74
   },
   "geographie-22": {
    "level": 2,
    "after": [
     "geographie-21"
    ],
-   "minutes": 93
+   "minutes": 43
   },
   "geographie-23": {
    "level": 3,
@@ -166,7 +166,7 @@
     "geographie-16",
     "geographie-21"
    ],
-   "minutes": 72,
+   "minutes": 78,
    "prep": [
     2
    ]
@@ -176,31 +176,31 @@
    "after": [
     "geographie-21"
    ],
-   "minutes": 29
+   "minutes": 37
   },
   "geographie-25": {
    "level": 3,
    "after": [
     "geographie-23"
    ],
-   "minutes": 82
+   "minutes": 104
   },
   "geographie-26": {
    "level": 3,
    "after": [],
-   "minutes": 37
+   "minutes": 65
   },
   "geographie-27": {
    "level": 3,
    "after": [
     "geographie-26"
    ],
-   "minutes": 33
+   "minutes": 42
   },
   "geographie-28": {
    "level": 3,
    "after": [],
-   "minutes": 113,
+   "minutes": 63,
    "prep": [
     3
    ]
