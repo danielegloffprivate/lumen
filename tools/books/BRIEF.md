@@ -19,5 +19,7 @@ One pack per Lernziel: `lumen/js/data/found/<option>/<lernziel>.json`. Model to 
    title, name of the section). `topic.sources[].url` links to the first of these pages.
 8. German with Swiss spelling (`ss`, «…»). Short sentences.
 9. No personal details, no login data, no page pictures in the repository.
+10. Found in checks before: a symbol used but never defined, a question with two defensible answers, a hint that contains the answer,
+    a right answer that is clearly the longest (allowed in at most a third of the choice questions: count them), numbers in a drawing that differ from the text, key points that echo the book.
 
 Check: `python3 tools/found/check_pack.py <file>`.
