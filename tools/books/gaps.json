@@ -1,11 +1,6 @@
 {
   "geografie": {
     "pages_found_no_block_yet": {
-      "36": "Industrie und Umwelt: 108-109, 162-163, 265, 384",
-      "38": "Schweizer Aussenhandel: 373, 376, 390",
-      "21-23": "Soziale Durchmischung 321, Segregation 323; Stadtskizze 328/337",
-      "37": "Zweitwohnungsinitiative 388",
-      "20": "Aktuelle Fälle: EU-Grenze, Ceuta, Ungarn, Dublin 452-453",
       "19": "Grenzgänger 452"
     },
     "not_in_the_book": {
@@ -17,7 +12,27 @@
       "25": "Kriminalität (nur Angst davor, 342)",
       "28": "NEAT, Bahn 2000; LSVA nur erwähnt (46)",
       "18": "Staatliche Bevölkerungspolitik (nur ein Hinweis 296)",
-      "19": "Durchgangs- und Freizeitverkehr; soziale Mobilität nur ein Satz (415-416)"
+      "19": "Durchgangs- und Freizeitverkehr; soziale Mobilität nur ein Satz (415-416)",
+      "38": "Gesamte Ein- und Ausfuhr der Schweiz, wichtigste Handelspartner"
+    }
+  },
+  "psychologie": {
+    "not_in_the_book": {
+      "07": "Entwicklungspsychologie als Kapitel, Piaget"
+    }
+  },
+  "deutsch": {
+    "not_in_the_book": {
+      "31": "Metrik (Versmass, Reim, Kadenz)",
+      "16": "Mündliche Prüfung (nur allgemeine Gesprächsführung)",
+      "02": "Rechtschreibung nur knapp (103-104), Komma 166",
+      "05": "Umgang mit den Duden-Bänden",
+      "12": "Historische Bezüge nur knapp"
+    }
+  },
+  "geschichte": {
+    "not_in_the_book": {
+      "35": "Revolutionen 1848 und Drohung der Mächte: aus Weltgeschichte ergänzen"
     }
   }
 }

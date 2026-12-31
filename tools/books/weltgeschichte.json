@@ -1,0 +1,12 @@
+{
+  "step": "Geschichte: blocks from the book",
+  "option": "geschichte",
+  "book": { "title": "Weltgeschichte", "edition": "Orell Füssli, 23. Auflage 2022", "page_url": "https://reader.ofv.ch/book/104625", "contents_pages": "7-20", "printed_page_equals_reader_page": true },
+  "parts": {
+    "h1": { "lernziele": ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"], "chapters": "4, 5, 6, 8.4, 17 and following on industry" },
+    "h2": { "lernziele": ["11", "12", "13", "14", "15", "16", "17"], "chapters": "7, 8, 9, 10.1, 10.2 and the chapters on imperialism" },
+    "h3": { "lernziele": ["18", "19", "20", "21", "22", "23", "24"], "chapters": "7.7, 9.3, 10.3, 10.4, 11, 12" },
+    "h4": { "lernziele": ["25", "26", "27", "28", "29", "30", "31", "32", "33"], "chapters": "9.6, 12.4, 13, 14, 15, 16.5 and the chapters on decolonisation" }
+  },
+  "notes": { "35": "1848 revolutions and the powers' threat to intervene (6.4, 6.5) are missing in the pack made from Der Staat: h1 reports the pages", "40": "Methods: no chapter found in the contents yet; h1 checks page 21 and reports" }
+}
