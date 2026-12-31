@@ -244,7 +244,7 @@
    "after": [
     "geographie-32"
    ],
-   "minutes": 135,
+   "minutes": 61,
    "prep": [
     3
    ]
@@ -255,7 +255,7 @@
     "geographie-14",
     "geographie-32"
    ],
-   "minutes": 36
+   "minutes": 50
   },
   "geographie-36": {
    "level": 4,
@@ -263,14 +263,14 @@
     "geographie-22",
     "geographie-31"
    ],
-   "minutes": 41
+   "minutes": 91
   },
   "geographie-37": {
    "level": 3,
    "after": [
     "geographie-31"
    ],
-   "minutes": 69
+   "minutes": 48
   },
   "geographie-38": {
    "level": 4,
@@ -278,14 +278,14 @@
     "geographie-17",
     "geographie-31"
    ],
-   "minutes": 40
+   "minutes": 95
   },
   "geographie-39": {
    "level": 4,
    "after": [
     "geographie-38"
    ],
-   "minutes": 94
+   "minutes": 110
   }
  }
 }
