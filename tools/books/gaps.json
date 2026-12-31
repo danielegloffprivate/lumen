@@ -1,6 +1,19 @@
 {
   "geografie": {
-    "pages_found_no_block_yet": { "36": "Industrie und Umwelt: 108-109, 162-163, 265, 384", "38": "Schweizer Aussenhandel: 373, 376, 390" },
-    "not_in_the_book": { "14": "Leben und Arbeiten in Polar-, Steppen- und gemässigter Zone", "35": "Monokulturen beim Namen", "39": "ASEAN; EU und NAFTA nur als Freihandelszonen (399)" }
+    "pages_found_no_block_yet": {
+      "36": "Industrie und Umwelt: 108-109, 162-163, 265, 384",
+      "38": "Schweizer Aussenhandel: 373, 376, 390",
+      "21-23": "Soziale Durchmischung 321, Segregation 323; Stadtskizze 328/337",
+      "37": "Zweitwohnungsinitiative 388"
+    },
+    "not_in_the_book": {
+      "14": "Leben und Arbeiten in Polar-, Steppen- und gemässigter Zone",
+      "35": "Monokulturen beim Namen",
+      "39": "ASEAN; EU und NAFTA nur als Freihandelszonen (399)",
+      "21": "Stadtmodelle (Ringe, Sektoren, mehrere Kerne)",
+      "24": "Orientalische Stadt, Modell der nordamerikanischen Stadt",
+      "25": "Kriminalität (nur Angst davor, 342)",
+      "28": "NEAT, Bahn 2000; LSVA nur erwähnt (46)"
+    }
   }
 }
