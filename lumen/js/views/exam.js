@@ -6,7 +6,7 @@ import { h, rich, toast, setTitle, percent } from '../core/ui.js';
 import { getBlock, getBlocks, getTopic, getSettings, getProgress, logActivity } from '../core/store.js';
 import { query } from '../core/router.js';
 import { openStep } from '../matura/mega.js';
-import { megaLink, gone, mistakesLink } from './common.js';
+import { megaLink, sourceLine, gone, mistakesLink } from './common.js';
 import { mathInput } from '../math/input.js';
 import { activeTimer } from '../core/active-time.js';
 import { autosave } from '../core/autosave.js';
@@ -52,7 +52,7 @@ export default async function examView(root, { kind, id }) {
   const alarm = h('div');
   const stage = h('div');
   const head = examHead({ kind: isBlock ? 'block' : 'topic', title: isBlock ? 'Block exam' : 'Topic exam', sub: h('span', { lang }, title), back: mega ? '/' : back, right: count, subject });
-  root.append(head.el, alarm, stage);
+  root.append(head.el, alarm, stage, (isBlock && sourceLine(block)) || '');
 
   const step = mega ? await openStep().catch(() => null) : null;
   const here = isBlock && step?.blockId === id;

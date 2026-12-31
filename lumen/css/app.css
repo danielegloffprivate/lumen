@@ -118,6 +118,8 @@ p { margin: 0 0 .8em; }
 .wordmark { font-family: var(--font-head); }
 .narration { font-size: var(--t-l); line-height: 1.7; }
 .narration p { margin-bottom: 1em; }
+.theory { font-size: var(--t-m); }
+.source-line { margin: var(--s4) 0; }
 .prose p { line-height: 1.7; }
 .prose strong { font-weight: var(--w-strong); }
 /* No single leftover word on the last line; opening quote marks hang in the margin */

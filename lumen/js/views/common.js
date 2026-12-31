@@ -64,6 +64,12 @@ export function download(filename, data) {
 
 export const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50) || 'topic';
 
+/** Where a block comes from: "Seite 64, Geografie – Rotation". Only for blocks made from a book; null for the others. */
+export function sourceLine(lb) {
+  const pages = (lb?.sources || []).map((r) => r.location).filter((l) => /^Seiten? \d/.test(l || ''));
+  return pages.length ? h('p', { class: 'small muted source-line', lang: 'de' }, pages.join(' · ')) : null;
+}
+
 /** The language of a block's lesson text, for `lang`. The screen around it stays English. */
 export function langOf(lb) {
   const option = /^rm-([a-z]+)/.exec(lb?.id || '')?.[1];

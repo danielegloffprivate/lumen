@@ -7,7 +7,7 @@ import { slot } from '../core/look.js';
 import { tex } from '../math/render.js';
 import { drawingSlot, drawingEl, formulaDrawings } from './drawing.js';
 import { workedExampleCard, symbolCard, exampleList } from './examples.js';
-import { fold } from './common.js';
+import { fold, sourceLine } from './common.js';
 
 /* ---------------- text ---------------- */
 const words = (t) => String(t).split(/\s+/).filter(Boolean).length;
@@ -198,6 +198,7 @@ export function introScreen(lb, { lang, startLabel, onStart, onMore }) {
   return h('div', { class: 'fade-in stack intro-screen' },
     h('h1', { lang }, lb.story.title || lb.title),
     hookOf(lb) ? h('p', { class: 'narration', lang }, rich(hookOf(lb))) : null,
+    sourceLine(lb) ? h('div', { class: 'narration theory', lang }, lb.overview.map((t) => h('p', null, rich(t)))) : null,
     goal ? h('p', { class: 'intro-goal', lang }, h('b', { lang: 'en' }, lb.intro?.goals?.length ? 'Goal: ' : 'In short: '), rich(goal)) : null,
     h('div', { class: 'intro-picture' }, drawingSlot(lb.id, (figs) => {
       const d = figs.find((x) => x.scene === 'intro') || figs.find((x) => x.scene === 0);
