@@ -9,7 +9,7 @@
   "deutsch-02": {
    "level": 1,
    "after": [],
-   "minutes": 25
+   "minutes": 51
   },
   "deutsch-03": {
    "level": 2,
@@ -26,7 +26,7 @@
    "after": [
     "deutsch-02"
    ],
-   "minutes": 23
+   "minutes": 33
   },
   "deutsch-06": {
    "level": 3,
@@ -42,14 +42,14 @@
     "deutsch-02",
     "deutsch-03"
    ],
-   "minutes": 28
+   "minutes": 48
   },
   "deutsch-07": {
    "level": 3,
    "after": [
     "deutsch-08"
    ],
-   "minutes": 33
+   "minutes": 72
   },
   "deutsch-09": {
    "level": 3,
