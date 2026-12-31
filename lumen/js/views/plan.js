@@ -109,7 +109,7 @@ function subjectRow(s) {
   return h('a', { class: 'list-row plan-row', href: `#/subject/${s.subject.slot}` }, h('div', { class: 'grow' },
     h('div', { class: 'row spread' }, h('b', { lang: 'de' }, s.subject.name),
       h('span', { class: 'small muted num' }, s.over ? '' : s.playMinutes ? `about ${fmtMin(Math.max(1, perDay))} a day`
-        : s.readyLz ? 'can be switched on' : s.gapLz ? 'needs material' : 'done')),
+        : s.readyLz ? 'can be switched on' : s.gapLz ? 'no blocks yet' : 'done')),
     h('div', { class: 'small muted' }, [
       s.blocks.length ? `${done} of ${plural(s.blocks.length, 'block')} done` : '',
       s.gapLz ? `${s.gapLz} ${s.gapLz === 1 ? 'Lernziel' : 'Lernziele'} without a block` : '',

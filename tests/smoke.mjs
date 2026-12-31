@@ -5,7 +5,7 @@ import { checkScreen, finish, openPage, pressOn, problem, problems } from './bro
 import { serve } from './server.mjs';
 
 const folder = process.argv[2] || new URL('../lumen', import.meta.url).pathname;
-const site = await serve(folder);
+const site = await serve(folder, 0, { all: true });
 const page = await openPage();
 const open = async (path, options) => { await page.goto(`${site.url}/#${path}`); await checkScreen(page, `#${path}`, options); };
 

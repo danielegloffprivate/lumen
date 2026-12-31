@@ -24,6 +24,9 @@ import { mark, subjectKey } from './subject-mark.js';
 import { OFFICIAL } from '../data/matura.js';
 import { go, query, render } from '../core/router.js';
 
+// Lessons that Claude makes from web sources, for Lernziele without a pack. Off: only the learner's own books and
+// material count. true brings back the switches, the prompt to copy and the API route. Topics made earlier stay.
+const WEB_LESSONS = false;
 const TABS = [['material', 'Topics'], ['lernziele', 'Lernziele'], ['trial', 'Probeprüfung']];
 const STATUS = {
   covered: { icon: 'check', cls: 'is-good', label: 'Covered: you have blocks for it' },
@@ -94,7 +97,7 @@ async function topicsTab(body, ctx) {
         } }, 'Use the ready-made blocks'),
         h('a', { class: 'btn block', href: addHref }, 'Add my own material'),
       ] : [
-        h('p', null, 'There are no ready-made blocks for this subject. Add a chapter, a script or an article, and Lumen makes blocks from it that follow the official Lernziele.'),
+        h('p', null, 'There are no blocks from your books for this subject yet. You can add a chapter, a script or an article yourself, and Lumen makes blocks from it that follow the official Lernziele.'),
         h('a', { class: 'btn primary block', href: addHref }, 'Add my own material'),
       ],
       h('a', { class: 'btn ghost block', href: `#/subject/${subject.slot}?tab=lernziele` }, `See the ${st.total} Lernziele`)));
@@ -163,7 +166,7 @@ async function topicsTab(body, ctx) {
 const openAreas = new Map(); // subject → the groups you opened or closed, while the app is open
 async function lernzieleTab(body, ctx) {
   const { subject, st, aiCfg, ready, settings, lang } = ctx;
-  body.append(blocksCard(ctx));
+  body.append(blocksCard(ctx) || '');
   // Ready-made packs for the Lernziele that are switched on (missing ones are added, outdated ones updated).
   const want = wantedLernziele(subject, st, aiCfg).filter((x) => ready.has(x.id));
   if (want.length) {
@@ -283,7 +286,8 @@ function blocksCard(ctx) {
   // Claude only makes blocks for Lernziele without a ready-made pack that your own material doesn't cover yet.
   const foundBlocks = new Set([...found.values()].flat().flatMap((t) => (t.groups || []).flatMap((g) => g.blockIds || [])));
   const ownCovered = (x) => x.status === 'covered' && (x.manual || x.covering.some((id) => !foundBlocks.has(id)));
-  const rest = st.items.filter((x) => !ready.has(x.id) && !ownCovered(x) && !found.has(x.id));
+  if (!WEB_LESSONS && !ready.size && !found.size) return null;
+  const rest = st.items.filter((x) => WEB_LESSONS && !ready.has(x.id) && !ownCovered(x) && !found.has(x.id));
   const name = ready.size ? 'Ready-made blocks' : 'Blocks made by Claude';
   const sw = switchEl(allOn, `${name} for the whole subject`, async (on, el) => {
     if (on && rest.length && via === 'api' && !(await confirmCost(ctx, rest.length))) { el.checked = false; return; }
@@ -301,14 +305,15 @@ function blocksCard(ctx) {
     h('div', { class: 'row lz-top' }, h('div', { class: 'grow' }, h('h2', null, name),
       h('p', { class: 'small muted' }, ready.size
         ? `For ${ready.size >= st.total ? `all ${st.total}` : `${ready.size} of ${st.total}`} Lernziele. Free, and they work offline.`
-        : 'Claude looks for good sources on the web and makes blocks from them. Switch it on here or for single Lernziele below.')), sw),
+        : !WEB_LESSONS ? 'You made these earlier. Switch them off here, or single ones below.' : 'Claude looks for good sources on the web and makes blocks from them. Switch it on here or for single Lernziele below.')), sw),
     ready.size && rest.length ? h('p', { class: 'small muted' }, `For the other ${rest.length} Claude can make blocks ${how}. `, h('a', { href: '#/settings?open=claude' }, 'Change')) : null,
-    !ready.size ? h('p', { class: 'small muted' }, `This runs ${how}. `, h('a', { href: '#/settings?open=claude' }, 'Change')) : null,
+    WEB_LESSONS && !ready.size ? h('p', { class: 'small muted' }, `This runs ${how}. `, h('a', { href: '#/settings?open=claude' }, 'Change')) : null,
     hidden ? h('p', { class: 'small muted' }, `${plural(hidden, 'topic is', 'topics are')} hidden because the switch is off.`) : null);
 }
 
 function lzSwitch(ctx, lz) {
   const { subject, aiCfg, found, ready, via } = ctx;
+  if (!WEB_LESSONS && !ready.has(lz.id) && !found.has(lz.id)) return null; // nothing to switch
   const on = aiOn(aiCfg, subject.slot, lz.id);
   return switchEl(on, `${ready.has(lz.id) ? 'Ready-made blocks' : 'Blocks made by Claude'}: ${lz.text}`, async (now, el) => {
     const needs = via === 'api' && now && !ready.has(lz.id) && !found.has(lz.id) && !jobOf(subject.slot, lz.id);
@@ -342,7 +347,7 @@ function lzWorkLine(ctx, lz) {
     } else if (wanted(ctx, lz) && ready.has(lz.id)) {
       const rs = readyState(subject.slot);
       line.append(h('span', { class: 'muted' }, rs?.offline ? 'Offline. Added as soon as you are connected.' : `Adding the blocks…${rs ? ` (${rs.done} of ${rs.total})` : ''}`));
-    } else if (via === 'chat' && wanted(ctx, lz)) {
+    } else if (WEB_LESSONS && via === 'chat' && wanted(ctx, lz)) {
       line.append(chatControls(subject, lz));
     }
   };

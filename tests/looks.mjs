@@ -4,7 +4,7 @@
 import { checkScreen, finish, openPage, pressOn, problem } from './browser.mjs';
 import { serve } from './server.mjs';
 
-const site = await serve(new URL('../lumen', import.meta.url).pathname);
+const site = await serve(new URL('../lumen', import.meta.url).pathname, 0, { all: true });
 const block = 'rm-physik-physik-01-1', next = 'rm-physik-physik-02-1', typed = 'rm-physik-physik-07-1';
 const SCREENS = ['/', `/story/${block}`, '/matura', '/matura/mega', `/exam/lb/${block}`, `/exam/lb/${typed}`, '/settings?open=look', `/play/${next}/cloze`, `/lb/${block}`, '/add', '/mega'];
 

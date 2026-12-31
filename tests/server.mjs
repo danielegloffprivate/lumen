@@ -9,8 +9,16 @@ const TYPES = {
   png: 'image/png', woff2: 'font/woff2', webmanifest: 'application/manifest+json',
 };
 
-/** change(folder) serves another folder from now on (a new release); log collects the requested paths. */
-export function serve(folder, port = 0) {
+const INDEX = 'js/data/found-index.json';
+/** The list of ready-made packs with the ones that are turned off among the others: the tests need their maths and exercises. */
+export function allPacks(text) {
+  const { off = {}, packs, ...rest } = JSON.parse(text);
+  for (const [option, list] of Object.entries(off)) packs[option] = { ...packs[option], ...list };
+  return JSON.stringify({ ...rest, packs });
+}
+
+/** all: also the ready-made packs that are turned off. change(folder) serves another folder from now on (a new release); log collects the requested paths. */
+export function serve(folder, port = 0, { all = false } = {}) {
   let root = path.resolve(folder);
   const log = [];
   const server = http.createServer((req, res) => {
@@ -19,7 +27,7 @@ export function serve(folder, port = 0) {
     log.push(name);
     fs.readFile(file.startsWith(root + path.sep) ? file : '', (e, data) => {
       res.writeHead(e ? 404 : 200, { 'content-type': TYPES[name.split('.').pop()] || 'application/octet-stream', 'cache-control': 'max-age=600' });
-      res.end(e ? 'Not found' : data);
+      res.end(e ? 'Not found' : all && name === `/${INDEX}` ? allPacks(data) : data);
     });
   });
   return new Promise((resolve) => {

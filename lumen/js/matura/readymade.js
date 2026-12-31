@@ -9,6 +9,8 @@
 //   progress carries over.
 // • One queue (run): a few packs at a time are fetched together and saved in one go. The first pack of every subject
 //   comes first, in learning order, so the first story can open while the rest loads in the background.
+// • Only packs written from the learner's books are on. The older ones stand under "off" in the index: they are not
+//   offered any more, and dropTurnedOff() takes them off the device.
 // • The pack files aren't part of the offline download: offline, imports wait and retry when you're online.
 import { db, isReadyMade } from '../core/db.js';
 import { packToTopic } from '../core/schema.js';
@@ -306,6 +308,23 @@ export async function migrateReadyMade(subjects) {
   return old.length;
 }
 
+/** Packs that are no longer offered leave the device. What you did in them stays (it belongs to your journey).
+    The goal of the day was made for more blocks and may only change slowly, so it is worked out anew. */
+async function dropTurnedOff() {
+  const index = await readyIndex();
+  if (!Object.keys(index).length) return; // the list could not be read: say nothing about what is off
+  const gone = (await db.all('topics')).filter((t) => isReadyMade(t.id) && t.found?.via === 'bundled' && !(t.found.lz in (index[t.found.option] || {})));
+  if (!gone.length) return;
+  const rows = await Promise.all(gone.map((t) => db.byIndex('blocks', 'topicId', t.id)));
+  await db.atomic(['topics', 'blocks', 'kv'], (t) => {
+    t.del('kv', 'dayGoal');
+    rows.flat().forEach((b) => { t.del('blocks', b.id); });
+    gone.forEach((x) => { t.del('topics', x.id); });
+  });
+  invalidateSnapshot();
+  emit(); // the home screen may still offer one of them
+}
+
 /**
  * All subjects: migrate old copies, then bring in / update every pack that is switched on. First the first pack of each
  * subject, then subject by subject. Calling it again while it loads adds what is new (a subject just switched on).
@@ -317,6 +336,7 @@ export async function ensureAllReady() {
     const { config, subjects } = await loadMatura();
     if (!config.configured) return res;
     await migrateReadyMade(subjects);
+    await dropTurnedOff();
     const cfg = await getAiSources();
     const queued = new Set(waiting.map((j) => j.tid));
     const lists = await Promise.all(subjects.filter((s) => cfg[s.slot]).map(async (subject) => {

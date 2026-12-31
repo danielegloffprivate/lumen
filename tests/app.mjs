@@ -2,13 +2,19 @@
 import fs from 'node:fs/promises';
 import './browser-stub.mjs';
 import { installIndexedDB } from './fake-indexeddb.mjs';
+import { allPacks } from './server.mjs';
 
 const APP = new URL('../lumen/', import.meta.url);
 installIndexedDB();
+// The older packs count as switched on here (allPacks), unless a test asks for the list as it is: packs.asShipped = true.
+export const packs = { asShipped: false };
 globalThis.fetch = async (url) => {
   const path = String(url).replace(/^https?:\/\/localhost\//, '').split('?')[0];
   if (/^\w+:/.test(path)) throw new TypeError('Tests have no internet');
-  try { return new Response(await fs.readFile(new URL(path, APP))); } catch { return new Response('', { status: 404 }); }
+  try {
+    const data = await fs.readFile(new URL(path, APP));
+    return new Response(path.endsWith('found-index.json') && !packs.asShipped ? allPacks(data) : data);
+  } catch { return new Response('', { status: 404 }); }
 };
 
 /** Loads a module of the app: await app('core/store.js') */

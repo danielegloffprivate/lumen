@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { app, readJson } from './app.mjs';
+import { allPacks } from './server.mjs';
 
 await app('games/index.js');
 const { listGames, handsOnFor } = await app('core/registry.js');
@@ -15,7 +16,7 @@ test('every game is registered, with its own name and minutes', () => {
 });
 
 test('each block gets the same games as the code would say', async () => {
-  const { packs } = await readJson('js/data/found-index.json'), wrong = [];
+  const { packs } = JSON.parse(allPacks(JSON.stringify(await readJson('js/data/found-index.json')))), wrong = [];
   let blocks = 0;
   for (const [option, list] of Object.entries(packs)) {
     for (const lz of Object.keys(list)) {

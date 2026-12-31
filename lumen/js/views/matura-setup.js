@@ -118,8 +118,8 @@ function choiceStep(ctx) {
     h('h3', null, title), h('p', { class: 'small muted' }, text), h('div', { class: 'options' }, list.map(tile))) : null);
   root.append(...[
     group('With ready-made blocks', 'The lessons are in Lumen already. You can start today.', ready),
-    group(ready.length ? 'Without ready-made blocks' : 'No ready-made blocks yet',
-      'Lumen has no lessons for these. You add your own material (a book, a script), and the blocks are made from it.', own),
+    group(ready.length ? 'Without blocks so far' : 'No blocks yet',
+      'There are no lessons from your books for these yet. You can also add your own material, and the blocks are made from it.', own),
   ].filter(Boolean));
   if (first && step === STEPS[0]) root.append(haveProgress());
   if (first && draft.choices[step] && !hardClash(step, draft.choices)) root.append(nextButton(ctx));
@@ -273,7 +273,7 @@ async function overview(ctx) {
     const opt = optionOf(id, draft.choices[id]);
     const was = saved.choices[id];
     const c = clash(id, draft.choices[id], draft.choices);
-    let note = opt && !packs[opt.id] ? 'No ready-made blocks: needs your own material.' : '';
+    let note = opt && !packs[opt.id] ? 'No blocks from your books yet.' : '';
     if (c && !c.hard) note = `${c.text}.`;
     if (opt && opt.id !== was) {
       const n = (await ownTopics(id)).length;

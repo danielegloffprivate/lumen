@@ -20,7 +20,7 @@ Everything the app ships that isn't written by hand in `lumen/js` comes from her
 | `python3 tools/found/practice.py` | the two extra tasks of each scene |
 | `node tools/found/hard.mjs` | exam-level calculations |
 | `python3 tools/found/estimate_course.py` | minutes per Lernziel; run it before `build_index.py` |
-| `python3 tools/found/build_index.py` | writes the index of the lessons; devices load changed ones again |
+| `python3 tools/found/build_index.py` | writes the index of the lessons; devices load changed ones again. Only lessons from the books are on, the older ones are listed as off |
 | **Drawings** | format in [figures/FORMAT.md](figures/FORMAT.md) |
 | `node tools/figures/check.js <file> <folder>` | draws every illustration as a picture |
 | `python3 tools/figures/geo.py` | map outlines as drawing items (needs downloaded map data) |

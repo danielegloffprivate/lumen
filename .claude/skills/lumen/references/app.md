@@ -61,7 +61,7 @@ Passing checks do not prove that a lesson is right. That is the accuracy agents'
 ## Accuracy sources
 
 - Exam goals: `lumen/js/data/lernziele/`.
-- Rules for lessons and their sources: `tools/found/AGENT_BRIEF.md`. Lessons are built only from real, named sources, in our own words.
+- Rules for lessons and their sources: `tools/found/AGENT_BRIEF.md`. Lessons are built only from real, named sources, in our own words. Only lessons from the learner's books are on (rules: `tools/books/BRIEF.md`): every block names its page. The older ones from web sources stand under `off` in `found-index.json` and are not shown; the tests still use them. What the books lack is in `tools/books/gaps.json`.
 - Exercise formats: `tools/exercises/FORMAT.md`. Drawings: `tools/figures/FORMAT.md`.
 
 ## Look and language
