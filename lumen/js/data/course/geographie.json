@@ -208,28 +208,28 @@
   "geographie-29": {
    "level": 3,
    "after": [],
-   "minutes": 76
+   "minutes": 61
   },
   "geographie-30": {
    "level": 3,
    "after": [
     "geographie-29"
    ],
-   "minutes": 71
+   "minutes": 61
   },
   "geographie-31": {
    "level": 2,
    "after": [
     "geographie-17"
    ],
-   "minutes": 67
+   "minutes": 53
   },
   "geographie-32": {
    "level": 2,
    "after": [
     "geographie-31"
    ],
-   "minutes": 54
+   "minutes": 43
   },
   "geographie-33": {
    "level": 3,
@@ -237,7 +237,7 @@
     "geographie-31",
     "geographie-32"
    ],
-   "minutes": 35
+   "minutes": 72
   },
   "geographie-34": {
    "level": 4,
