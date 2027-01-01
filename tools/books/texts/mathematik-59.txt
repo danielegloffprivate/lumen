@@ -159,7 +159,7 @@ FIG 1.2 0 :: Die Höhe von $P$ ist $\sin(\alpha+\beta)$. Sie besteht aus zwei St
 FIG 1.3 1
 
 == Doppelte Winkel und der Tangens
-FROM 2 @ Abschnitt «Additionstheoreme», CC BY-NC-SA 3.0
+FROM 2 @ Grund-Wissen – Trigonometrische Funktionen, «Additionstheoreme», CC BY-NC-SA 3.0
 HOOK Setz beide Winkel gleich, und du bekommst neue Formeln geschenkt.
 GOAL Du rechnest mit doppelten Winkeln und mit dem Tangens einer Summe.
 T Ist $\beta=\alpha$, wird aus $\alpha+\beta$ der doppelte Winkel $2\alpha$. Aus den Additionstheoremen entstehen die **Doppelwinkelformeln**: $\sin 2\alpha=2\sin\alpha\cos\alpha$ und $\cos 2\alpha=\cos^2\alpha-\sin^2\alpha$.

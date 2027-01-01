@@ -151,6 +151,8 @@ def read(path):
     for i, b in enumerate(blocks, 1):
         w = f'block {i}'
         if not b['sources']: errors.append(f'{w}: FROM is missing')
+        if not any(re.match(r'Seiten? \d|(Serlo|Grund-Wissen|Wikibooks) – .+, CC BY', r['location']) for r in b['sources']):
+            errors.append(f'{w}: no source like «Seite 64, Title – Section» or «Serlo – Title, CC BY-SA 4.0»')
         if not b['overview']: errors.append(f'{w}: no theory (T)')
         if not 1 <= len(b['story']['scenes']) <= 3: errors.append(f'{w}: 1 to 3 scenes')
         if len(b['exam']) < 4: errors.append(f'{w}: at least 4 exam questions (X)')

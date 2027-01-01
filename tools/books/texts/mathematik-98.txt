@@ -75,7 +75,7 @@ FIG 1.3 0
 TPL 1:t1 1:t5 1:h1
 
 == Median und Modus
-FROM 5 @ Abschnitt «Mittelwerte», CC BY-NC-SA 3.0
+FROM 5 @ Grund-Wissen – Beschreibende Statistik, «Mittelwerte», CC BY-NC-SA 3.0
 HOOK Ein Millionär zieht ins Dorf, und der Durchschnittslohn explodiert. Der Median bleibt fast, wo er war.
 GOAL Du bestimmst Median und Modus und entscheidest, welches Lagemass zu den Daten passt.
 T Der **Median** ist der Wert in der Mitte der geordneten Liste. Bei einer ungeraden Anzahl ist das genau ein Wert. Bei einer geraden Anzahl stehen zwei Werte in der Mitte. Dann nimmst du ihren Mittelwert.
@@ -250,7 +250,7 @@ FIG 2.1 0 :: Die Werte aus dem Beispiel oben. Jeder senkrechte Strich ist eine A
 TPL 2:t2 2:t3 2:h1 2:h2 2:h3
 
 == Stichproben: durch $n-1$ teilen
-FROM 5 @ Abschnitt «Standardabweichung», CC BY-NC-SA 3.0
+FROM 5 @ Grund-Wissen – Beschreibende Statistik, «Standardabweichung», CC BY-NC-SA 3.0
 HOOK Dein Taschenrechner kennt zwei Standardabweichungen. Hier steht, wann du welche brauchst.
 GOAL Du unterscheidest die Division durch $n$ und durch $n-1$ und wählst die richtige.
 T Kennst du **alle** Werte der Population, teilst du die Summe der quadrierten Abweichungen durch $n$.
