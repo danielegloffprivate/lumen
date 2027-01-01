@@ -5,10 +5,11 @@ SRC Wikipedia – Barockmusik | https://de.wikipedia.org/wiki/Barockmusik
 SRC Wikipedia – Wiener Klassik | https://de.wikipedia.org/wiki/Wiener_Klassik
 SRC Wikipedia – Musik der Romantik | https://de.wikipedia.org/wiki/Musik_der_Romantik
 SRC Wikipedia – Antonio Vivaldi | https://de.wikipedia.org/wiki/Antonio_Vivaldi
+SRC Wikipedia – Jazz | https://de.wikipedia.org/wiki/Jazz
 LIC CC BY-SA 4.0
 
 == Die Epochen im Überblick
-FROM 1 2 3 4
+FROM 1 2 3 4 6
 HOOK Sechs Schubladen genügen, um fast jedes Stück der Kunstmusik zeitlich abzulegen.
 GOAL Du nennst die Epochen in der richtigen Reihenfolge mit je einem Kennzeichen.
 T Eine **Epoche** ist ein Zeitraum mit ähnlichen Ideen und Klängen. Die Grenzen sind ungefähr, denn niemand stellte an Neujahr den Stil um. **Mittelalter** (bis etwa 1400): einstimmiger Choral, später erste Mehrstimmigkeit. **Renaissance** (15. und 16. Jahrhundert): ausgewogener mehrstimmiger Gesang.
@@ -84,6 +85,7 @@ FIG 1.0 0
 
 == Komponist, Werk und Bedeutung
 FROM 2 5
+BEYOND die fünf Schritte zum Einordnen und was musikhistorische Bedeutung heisst
 HOOK Warum spielt man ein Stück noch nach 300 Jahren? Mit der Antwort zeigst du seine Bedeutung.
 GOAL Du ordnest dein Stück in fünf Schritten ein und begründest seine Bedeutung.
 T Gehe in **fünf Schritten** vor. 1. Leben: Wo und wann lebte die Person, wovon lebte sie? 2. Werk: Wann und für wen entstand das Stück? 3. Stil: Welche zwei oder drei Merkmale der Zeit zeigt es? 4. Vergleich: Was ist ähnlich, was anders als üblich? 5. Bedeutung: Was hat es bewirkt?

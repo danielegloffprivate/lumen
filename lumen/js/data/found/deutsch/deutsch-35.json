@@ -25,6 +25,16 @@
     "kind": "url",
     "name": "Wikipedia – Innerer Monolog",
     "url": "https://de.wikipedia.org/wiki/Innerer_Monolog"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Argument",
+    "url": "https://de.wikipedia.org/wiki/Argument"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Er%C3%B6rterung"
    }
   ]
  },
@@ -264,7 +274,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Einteilung in sechs Arten von Fragen und die Signalwörter"
     },
     {
      "title": "Eine Antwort bauen",
@@ -279,6 +290,14 @@
       {
        "source": 1,
        "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Argument, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -500,7 +519,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der Bezug auf die Frage, der Zusammenhang zum Werk und der Umgang mit Unsicherheit"
     }
    ]
   }

@@ -5,10 +5,12 @@ SRC Wikipedia – Lienhard und Gertrud | https://de.wikipedia.org/wiki/Lienhard_
 SRC Wikipedia – Behaviorismus | https://de.wikipedia.org/wiki/Behaviorismus
 SRC Wikipedia – Didactica magna | https://de.wikipedia.org/wiki/Didactica_magna
 SRC Wikipedia – Hermeneutik | https://de.wikipedia.org/wiki/Hermeneutik
+SRC Wikipedia – Jean-Jacques Rousseau | https://de.wikipedia.org/wiki/Jean-Jacques_Rousseau
 LIC CC BY-SA 4.0
 
 == Hauptgedanken in eigenen Worten: der «Émile»
-FROM 5 1
+FROM 1
+BEYOND Thema und Hauptgedanke, der Satz aus Wer, Tunwort und Aussage
 HOOK «Es geht um Kinder» ist kein Hauptgedanke. Was fehlt?
 GOAL Du sagst den Hauptgedanken eines Ausschnitts in einem Satz und trennst ihn von Beispielen.
 T Das **Thema** sagt, worüber ein Ausschnitt spricht. Der **Hauptgedanke** sagt, was er darüber behauptet. Thema: Unterricht mit etwa 13 Jahren. Hauptgedanke bei Rousseau: Wichtiger als Wissen ist die Freude am Lernen und der Weg zum Wissen.
@@ -82,7 +84,8 @@ X Was gehört nicht in einen Satz über den Hauptgedanken?
 ! Beispiele stützen den Gedanken nur. Autor und Tunwort machen den Satz vollständig.
 
 == Die Absicht belegen: Warum schreibt jemand so?
-FROM 5 2 1 3 4
+FROM 5 2 1 3 4 6
+BEYOND die Spuren, an denen man eine Absicht erkennt
 HOOK Pestalozzi hätte ein Fachbuch schreiben können. Er schrieb einen Dorfroman. Warum?
 GOAL Du benennst die Absicht eines Textes und belegst sie mit Textsorte, Sprache und Adressat.
 T Der Hauptgedanke sagt, **was** der Autor behauptet. Die **Absicht** sagt, was er damit bei den Lesenden **bewirken** will: informieren, überzeugen, kritisieren, zum Handeln auffordern.

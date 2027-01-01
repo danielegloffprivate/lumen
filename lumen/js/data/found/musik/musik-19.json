@@ -30,6 +30,11 @@
     "kind": "url",
     "name": "Wikipedia – Antonio Vivaldi",
     "url": "https://de.wikipedia.org/wiki/Antonio_Vivaldi"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Jazz",
+    "url": "https://de.wikipedia.org/wiki/Jazz"
    }
   ]
  },
@@ -58,6 +63,10 @@
       {
        "source": 4,
        "location": "Wikipedia – Musik der Romantik, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Jazz, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -534,7 +543,8 @@
       ],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die fünf Schritte zum Einordnen und was musikhistorische Bedeutung heisst"
     }
    ]
   }

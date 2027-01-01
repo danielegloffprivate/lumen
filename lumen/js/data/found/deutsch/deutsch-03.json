@@ -40,6 +40,16 @@
     "kind": "url",
     "name": "Wikipedia – Nebensatz",
     "url": "https://de.wikipedia.org/wiki/Nebensatz"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Präposition",
+    "url": "https://de.wikipedia.org/wiki/Pr%C3%A4position"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Plusquamperfekt",
+    "url": "https://de.wikipedia.org/wiki/Plusquamperfekt"
    }
   ]
  },
@@ -290,6 +300,10 @@
       {
        "source": 3,
        "location": "Wikipedia – Deutsche Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Präposition, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -770,6 +784,10 @@
       {
        "source": 3,
        "location": "Wikipedia – Deutsche Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Plusquamperfekt, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -983,7 +1001,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Präteritum beim Schreiben, Perfekt beim Erzählen, Präsens für Buchinhalte"
     },
     {
      "title": "Konjunktiv und indirekte Rede",
@@ -1489,7 +1508,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Namen kausal, final und konsekutiv und der Zweck mit «damit»"
     }
    ]
   }

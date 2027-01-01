@@ -25,6 +25,11 @@
     "kind": "url",
     "name": "Wikipedia – Reim",
     "url": "https://de.wikipedia.org/wiki/Reim"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Der Panther",
+    "url": "https://de.wikipedia.org/wiki/Der_Panther"
    }
   ]
  },
@@ -465,7 +470,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der unzuverlässige Erzähler, wertende Wörter und die Gegenprobe"
     },
     {
      "title": "Ein Beispiel ganz durchgeführt: «Der Panther»",
@@ -480,6 +486,10 @@
       {
        "source": 2,
        "location": "Wikipedia – Gedichtinterpretation, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Der Panther, CC BY-SA 4.0"
       }
      ],
      "overview": [

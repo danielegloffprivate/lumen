@@ -25,6 +25,11 @@
     "kind": "url",
     "name": "Wikipedia – Gedichtinterpretation",
     "url": "https://de.wikipedia.org/wiki/Gedichtinterpretation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Faust. Eine Tragödie",
+    "url": "https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die"
    }
   ]
  },
@@ -254,7 +259,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Abschnitte bilden, Weglassprobe und Kernsatz"
     },
     {
      "title": "Thema, Motiv und Leitmotiv",
@@ -273,6 +279,10 @@
       {
        "source": 3,
        "location": "Wikipedia – Stoff (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Faust. Eine Tragödie, CC BY-SA 4.0"
       }
      ],
      "overview": [

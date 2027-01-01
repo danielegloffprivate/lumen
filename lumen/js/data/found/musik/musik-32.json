@@ -35,6 +35,46 @@
     "kind": "url",
     "name": "Wikipedia – Jazz",
     "url": "https://de.wikipedia.org/wiki/Jazz"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Igor Strawinsky",
+    "url": "https://de.wikipedia.org/wiki/Igor_Strawinsky"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Arnold Schönberg",
+    "url": "https://de.wikipedia.org/wiki/Arnold_Sch%C3%B6nberg"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Antonio Vivaldi",
+    "url": "https://de.wikipedia.org/wiki/Antonio_Vivaldi"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Johann Sebastian Bach",
+    "url": "https://de.wikipedia.org/wiki/Johann_Sebastian_Bach"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Joseph Haydn",
+    "url": "https://de.wikipedia.org/wiki/Joseph_Haydn"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Ludwig van Beethoven",
+    "url": "https://de.wikipedia.org/wiki/Ludwig_van_Beethoven"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Robert Schumann",
+    "url": "https://de.wikipedia.org/wiki/Robert_Schumann"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Richard Wagner",
+    "url": "https://de.wikipedia.org/wiki/Richard_Wagner"
    }
   ]
  },
@@ -279,7 +319,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "das Hörprotokoll mit sechs Punkten"
     },
     {
      "title": "Epochen am Klang erkennen",
@@ -310,6 +351,14 @@
       {
        "source": 6,
        "location": "Wikipedia – Jazz, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Igor Strawinsky, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Arnold Schönberg, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -573,6 +622,30 @@
       {
        "source": 5,
        "location": "Wikipedia – Impressionismus (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 9,
+       "location": "Wikipedia – Antonio Vivaldi, CC BY-SA 4.0"
+      },
+      {
+       "source": 10,
+       "location": "Wikipedia – Johann Sebastian Bach, CC BY-SA 4.0"
+      },
+      {
+       "source": 11,
+       "location": "Wikipedia – Joseph Haydn, CC BY-SA 4.0"
+      },
+      {
+       "source": 12,
+       "location": "Wikipedia – Ludwig van Beethoven, CC BY-SA 4.0"
+      },
+      {
+       "source": 13,
+       "location": "Wikipedia – Robert Schumann, CC BY-SA 4.0"
+      },
+      {
+       "source": 14,
+       "location": "Wikipedia – Richard Wagner, CC BY-SA 4.0"
       }
      ],
      "overview": [

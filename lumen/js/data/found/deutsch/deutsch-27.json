@@ -30,6 +30,21 @@
     "kind": "url",
     "name": "Wikipedia – Episches Theater",
     "url": "https://de.wikipedia.org/wiki/Episches_Theater"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Prometheus (Hymne)",
+    "url": "https://de.wikipedia.org/wiki/Prometheus_(Hymne)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Iphigenie auf Tauris",
+    "url": "https://de.wikipedia.org/wiki/Iphigenie_auf_Tauris"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Wilhelm Tell (Schiller)",
+    "url": "https://de.wikipedia.org/wiki/Wilhelm_Tell_(Schiller)"
    }
   ]
  },
@@ -50,6 +65,14 @@
       {
        "source": 2,
        "location": "Wikipedia – Motiv (Literatur), CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Prometheus (Hymne), CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Iphigenie auf Tauris, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -260,7 +283,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der Mythos vom Feuerraub und die Bibelanspielungen auf den verlorenen Sohn und Judas"
     },
     {
      "title": "Geschichte und Politik im Werk",
@@ -279,6 +303,10 @@
       {
        "source": 5,
        "location": "Wikipedia – Episches Theater, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Wilhelm Tell (Schiller), CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -482,7 +510,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Handlungs- und Entstehungszeit; die Erklärung von liberal, sozialistisch, konservativ"
     }
    ]
   }

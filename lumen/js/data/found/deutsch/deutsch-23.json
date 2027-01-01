@@ -80,6 +80,26 @@
     "kind": "url",
     "name": "Wikipedia – Gruppe 47",
     "url": "https://de.wikipedia.org/wiki/Gruppe_47"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Aus dem Leben eines Taugenichts",
+    "url": "https://de.wikipedia.org/wiki/Aus_dem_Leben_eines_Taugenichts"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Bunte Steine",
+    "url": "https://de.wikipedia.org/wiki/Bunte_Steine"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Realismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Realismus_(Literatur)"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Der Vorleser",
+    "url": "https://de.wikipedia.org/wiki/Der_Vorleser"
    }
   ]
  },
@@ -1215,6 +1235,10 @@
       {
        "source": 1,
        "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 16,
+       "location": "Wikipedia – Aus dem Leben eines Taugenichts, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -1438,6 +1462,10 @@
       {
        "source": 1,
        "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 17,
+       "location": "Wikipedia – Bunte Steine, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -1652,6 +1680,10 @@
       {
        "source": 1,
        "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 18,
+       "location": "Wikipedia – Realismus (Literatur), CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -2720,7 +2752,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Zahl von rund 1500 geflohenen Autorinnen und Autoren"
     },
     {
      "title": "Nach 1945: Trümmer und Neuanfang",
@@ -2954,6 +2987,10 @@
       {
        "source": 1,
        "location": "Wikipedia – Deutschsprachige Literatur, CC BY-SA 4.0"
+      },
+      {
+       "source": 19,
+       "location": "Wikipedia – Der Vorleser, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -3158,7 +3195,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "«Das Parfum» als Beispiel der Postmoderne"
     }
    ]
   }

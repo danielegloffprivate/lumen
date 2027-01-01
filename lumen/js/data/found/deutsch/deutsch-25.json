@@ -25,6 +25,11 @@
     "kind": "url",
     "name": "Wikipedia – Exilliteratur",
     "url": "https://de.wikipedia.org/wiki/Exilliteratur"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Barockliteratur",
+    "url": "https://de.wikipedia.org/wiki/Barockliteratur"
    }
   ]
  },
@@ -258,7 +263,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Schreibregel: über den Erzähler schreiben, nicht über den Autor"
     },
     {
      "title": "Das Leben als Schlüssel, aber nicht als Lösung",
@@ -273,6 +279,10 @@
       {
        "source": 4,
        "location": "Wikipedia – Exilliteratur, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Barockliteratur, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -482,7 +492,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der biografische Kurzschluss und das Vorgehen vom Text zum Leben"
     }
    ]
   }

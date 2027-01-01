@@ -6,10 +6,19 @@ SRC Wikipedia – Musik der Romantik | https://de.wikipedia.org/wiki/Musik_der_R
 SRC Wikipedia – Musik der Renaissance | https://de.wikipedia.org/wiki/Musik_der_Renaissance
 SRC Wikipedia – Impressionismus (Musik) | https://de.wikipedia.org/wiki/Impressionismus_(Musik)
 SRC Wikipedia – Jazz | https://de.wikipedia.org/wiki/Jazz
+SRC Wikipedia – Igor Strawinsky | https://de.wikipedia.org/wiki/Igor_Strawinsky
+SRC Wikipedia – Arnold Schönberg | https://de.wikipedia.org/wiki/Arnold_Sch%C3%B6nberg
+SRC Wikipedia – Antonio Vivaldi | https://de.wikipedia.org/wiki/Antonio_Vivaldi
+SRC Wikipedia – Johann Sebastian Bach | https://de.wikipedia.org/wiki/Johann_Sebastian_Bach
+SRC Wikipedia – Joseph Haydn | https://de.wikipedia.org/wiki/Joseph_Haydn
+SRC Wikipedia – Ludwig van Beethoven | https://de.wikipedia.org/wiki/Ludwig_van_Beethoven
+SRC Wikipedia – Robert Schumann | https://de.wikipedia.org/wiki/Robert_Schumann
+SRC Wikipedia – Richard Wagner | https://de.wikipedia.org/wiki/Richard_Wagner
 LIC CC BY-SA 4.0
 
 == Das Hörprotokoll
 FROM 1 2 3
+BEYOND das Hörprotokoll mit sechs Punkten
 HOOK Das Stück läuft eine Minute. Wer jetzt weiss, worauf er achtet, hat danach sechs Argumente in der Hand.
 GOAL Du beschreibst ein Hörbeispiel in sechs Punkten, bevor du es einordnest.
 T Zuerst **beschreiben**, dann **einordnen**. Wer sofort rät («Das ist Mozart!»), hört nur noch, was dazu passt.
@@ -84,7 +93,7 @@ X Wie übst du das Erkennen von Epochen am besten?
 ! Hören, festhalten, prüfen: So lernt das Ohr.
 
 == Epochen am Klang erkennen
-FROM 4 1 2 3 5 6
+FROM 4 1 2 3 5 6 7 8
 HOOK Cembalo, vier Takte, Riesenorchester, Nebel, Saxophon: fünf Spuren, fünf Zeiten.
 GOAL Du ordnest Merkmale den Epochen zu und begründest deine Wahl mit drei Argumenten.
 T **Mittelalter**: eine Stimme, Latein, kein Takt. **Renaissance**: unbegleiteter Chor, Stimmen setzen nacheinander ein. **Barock**: Cembalo oder Orgel, durchlaufender Bass, gleichmässiger Puls, ein Gefühl pro Satz, Solo und Tutti.
@@ -168,7 +177,7 @@ FIG 1.2 0
 FIG 1.3 1
 
 == Komponisten unterscheiden
-FROM 1 2 3 5
+FROM 1 2 3 5 9 10 11 12 13 14
 HOOK Zwei Stücke, dieselbe Zeit. Jetzt entscheidet die Handschrift.
 GOAL Du nennst zu wichtigen Komponisten ein hörbares Erkennungszeichen und begründest vorsichtig.
 T Steht die Epoche fest, bleiben wenige Namen. Suche dann nach der **Handschrift**. **Vivaldi**: Solovioline, treibende Streicher, wiederkehrendes Ritornell. **Bach**: dichtes Geflecht selbständiger Stimmen, Orgel, Choral. **Händel**: grosse, festliche Chöre auf Englisch.

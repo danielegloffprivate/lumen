@@ -3,6 +3,7 @@ SUM Abschnitte mit Buchstaben benennen und zweiteilige und dreiteilige Formen er
 SRC Wikipedia – Liedform | https://de.wikipedia.org/wiki/Liedform
 SRC Wikipedia – Suite (Musik) | https://de.wikipedia.org/wiki/Suite_(Musik)
 SRC Wikipedia – Arie | https://de.wikipedia.org/wiki/Arie
+SRC Wikipedia – Dominante | https://de.wikipedia.org/wiki/Dominante
 LIC CC BY-SA 4.0
 
 == Form mit Buchstaben beschreiben: AB und ABA
@@ -81,7 +82,8 @@ X Welcher Satz beschreibt AB am besten?
 FIG 1.0 intro
 
 == Was die Teile zusammenhält: Halbschluss und Ganzschluss
-FROM 1 2
+FROM 1 2 4
+BEYOND der Halbschluss, Vordersatz und Nachsatz, «Hänschen klein»
 HOOK Warum wirkt Teil A allein unfertig? Die Antwort steht im letzten Akkord.
 GOAL Du beschreibst eine zweiteilige Form mit ihrem Weg zur Dominante und zurück zur Tonika.
 T In der zweiteiligen Liedform endet der erste Teil oft auf der **Dominante**. Das klingt offen und heisst **Halbschluss**. Der zweite Teil führt zurück zur **Tonika**. Das klingt fertig und heisst **Ganzschluss**.

@@ -7,6 +7,8 @@ SRC Wikipedia – Satzglied | https://de.wikipedia.org/wiki/Satzglied
 SRC Wikipedia – Konjunktiv im Deutschen | https://de.wikipedia.org/wiki/Konjunktiv_im_Deutschen
 SRC Wikipedia – Indirekte Rede | https://de.wikipedia.org/wiki/Indirekte_Rede
 SRC Wikipedia – Nebensatz | https://de.wikipedia.org/wiki/Nebensatz
+SRC Wikipedia – Präposition | https://de.wikipedia.org/wiki/Pr%C3%A4position
+SRC Wikipedia – Plusquamperfekt | https://de.wikipedia.org/wiki/Plusquamperfekt
 LIC CC BY-SA 4.0
 
 == Wortarten erkennen
@@ -83,7 +85,7 @@ X Was geschieht im Wechsel von «du liest» zu «wir lasen»?
 ! «Lesen» ist ein Verb. Person, Zahl und Zeit ändern sich.
 
 == Die vier Fälle
-FROM 2 3
+FROM 2 3 8
 HOOK «Wegen dem Regen» oder «wegen des Regens»? Der Fall eines Nomens folgt klaren Regeln.
 GOAL Du kannst den Fall eines Nomens bestimmen und nach Verben und Präpositionen den richtigen Fall setzen.
 T **Die Fragen.** Nominativ: wer oder was? Genitiv: wessen? Dativ: wem? Akkusativ: wen oder was? In «Die Frau gibt ihrem Bruder den Hut ihres Mannes» kommen alle vier vor.
@@ -237,7 +239,8 @@ X In welchem Satz steht ein Adverbial am Anfang?
 ! «Dort» antwortet auf «wo?». «Mir» ist ein Objekt.
 
 == Die Zeitformen des Verbs
-FROM 3
+FROM 3 9
+BEYOND Präteritum beim Schreiben, Perfekt beim Erzählen, Präsens für Buchinhalte
 HOOK Wer eine Geschichte nacherzählt und mitten im Satz die Zeit wechselt, verwirrt alle.
 GOAL Du kannst die sechs Zeitformen bilden, unterscheiden und Vorzeitigkeit richtig ausdrücken.
 T **Sechs Formen.** Präsens: ich gehe. Präteritum: ich ging. Perfekt: ich bin gegangen. Plusquamperfekt: ich war gegangen. Futur I: ich werde gehen. Futur II: ich werde gegangen sein.
@@ -396,6 +399,7 @@ X In welchem Satz braucht es den Ersatz durch den Konjunktiv II?
 
 == Hauptsatz, Nebensatz und der Platz des Verbs
 FROM 7 3
+BEYOND die Namen kausal, final und konsekutiv und der Zweck mit «damit»
 HOOK Im Deutschen verrät der Platz des Verbs, welche Art Satz du vor dir hast.
 GOAL Du kannst Haupt- und Nebensatz am Verb erkennen und Nebensätze richtig einleiten.
 T **Der Platz des Verbs.** Im Aussagesatz steht das gebeugte Verb an **zweiter** Stelle: «Heute **regnet** es.» Im eingeleiteten Nebensatz steht es am **Ende**: «…, weil es heute **regnet**.»

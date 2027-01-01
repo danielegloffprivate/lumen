@@ -75,7 +75,7 @@ X Welche zwei Schweizer Autoren gehören zum Realismus?
 ! Haller und Bodmer lebten im 18., Frisch und Dürrenmatt im 20. Jahrhundert.
 
 == Schweiz seit 1945: Kritik, Mundart, vier Sprachen
-FROM 1
+FROM 1 2
 HOOK Ein kleines Land, vier Landessprachen und dazu noch Dutzende Dialekte. Das ist Stoff genug.
 GOAL Du kennst wichtige Autoren seit 1945, die Mundartliteratur und die vier Literaturen der Schweiz.
 T **Kein Bruch 1945.** Die Schweiz war nicht zerstört. Ihre Autoren fragen darum anders: nach Selbstzufriedenheit, Mitschuld und Enge. **Max Frisch** und **Friedrich Dürrenmatt** werden weltweit gespielt und gelesen.
@@ -147,6 +147,7 @@ X Was ist «Bern ist überall»?
 
 == Deutschland, Österreich und weitere Regionen
 FROM 2
+BEYOND Leipzig und Berlin als Zentren, Max Brod, Gustav Klimt, die Herkunft Celans
 HOOK Deutsch wird in vielen Ländern geschrieben. Jeder Ort klingt anders.
 GOAL Du kennst Zentren des Geisteslebens in Deutschland und Österreich und deutschsprachige Literatur aus weiteren Regionen.
 T **Viele Zentren statt einer Hauptstadt.** Deutschland bestand lange aus vielen kleinen Staaten. Darum blühte die Kultur an vielen Orten: Leipzig (Gottsched), **Weimar** (Goethe, Schiller), Jena (Frühromantik), später **Berlin** mit Theater, Presse und Kabarett.

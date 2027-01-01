@@ -5,10 +5,14 @@ SRC Wikipedia – Motiv (Literatur) | https://de.wikipedia.org/wiki/Motiv_(Liter
 SRC Wikipedia – Deutschsprachige Literatur | https://de.wikipedia.org/wiki/Deutschsprachige_Literatur
 SRC Wikipedia – Vormärz | https://de.wikipedia.org/wiki/Vorm%C3%A4rz
 SRC Wikipedia – Episches Theater | https://de.wikipedia.org/wiki/Episches_Theater
+SRC Wikipedia – Prometheus (Hymne) | https://de.wikipedia.org/wiki/Prometheus_(Hymne)
+SRC Wikipedia – Iphigenie auf Tauris | https://de.wikipedia.org/wiki/Iphigenie_auf_Tauris
+SRC Wikipedia – Wilhelm Tell (Schiller) | https://de.wikipedia.org/wiki/Wilhelm_Tell_(Schiller)
 LIC CC BY-SA 4.0
 
 == Alte Stoffe aus Mythos und Bibel
-FROM 1 2
+FROM 1 2 6 7
+BEYOND der Mythos vom Feuerraub und die Bibelanspielungen auf den verlorenen Sohn und Judas
 HOOK Viele neue Geschichten sind sehr alte Geschichten in neuen Kleidern.
 GOAL Du kannst bekannte Stoffe aus Mythologie und Bibel erkennen und sagen, was ein Werk daran verändert.
 T **Was ein Stoff ist.** Ein **Stoff** ist eine schon bekannte Geschichte mit festen Figuren und einem festen Verlauf: Faust, Antigone, Ödipus. Autoren greifen ihn auf und erzählen ihn neu.
@@ -79,7 +83,8 @@ X Warum verwenden Autoren bekannte Stoffe?
 ! Wer die alte Fassung kennt, bemerkt jede Abweichung.
 
 == Geschichte und Politik im Werk
-FROM 3 4 5
+FROM 3 4 5 8
+BEYOND Handlungs- und Entstehungszeit; die Erklärung von liberal, sozialistisch, konservativ
 HOOK Ein Werk kann vom Mittelalter erzählen und die eigene Gegenwart meinen.
 GOAL Du kannst wichtige historische Ereignisse mit Werken verbinden und politische Haltungen benennen.
 T **Wichtige Daten.** 1618–1648 Dreissigjähriger Krieg. 1789 Französische Revolution. 1815 Wiener Kongress. 1848 Revolutionen. 1914–1918 Erster Weltkrieg. 1933–1945 Herrschaft der Nationalsozialisten. 1961–1989 Berliner Mauer.

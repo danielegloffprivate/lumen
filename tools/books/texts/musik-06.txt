@@ -5,6 +5,7 @@ SRC Wikipedia – Notenschlüssel | https://de.wikipedia.org/wiki/Notenschlüsse
 SRC Wikipedia – Vorzeichen (Musik) | https://de.wikipedia.org/wiki/Vorzeichen_(Musik)
 SRC Wikipedia – Takt (Musik) | https://de.wikipedia.org/wiki/Takt_(Musik)
 SRC Wikipedia – Partitur | https://de.wikipedia.org/wiki/Partitur
+SRC Wikipedia – Klavier | https://de.wikipedia.org/wiki/Klavier
 LIC CC BY-SA 4.0
 
 == Linien, Notennamen und Schlüssel
@@ -91,7 +92,8 @@ FIG {"scene":0,"cap":"Die Töne auf den Linien und in den Zwischenräumen im Vio
 FIG 2.2 1 :: Oben eine Hilfslinie tiefer, unten eine Hilfslinie höher: Beide Systeme treffen sich beim selben Ton, dem c′. :: Ton: ? => Ton: c′; daneben ein Fragezeichen => daneben steht gleicher Ton c′
 
 == Halbtöne und Vorzeichen
-FROM 3
+FROM 3 1
+BEYOND das Auflösungszeichen, die Endungen -es und -s und das deutsche B
 HOOK Zwischen F und G liegt auf dem Klavier noch eine schwarze Taste. Auch sie braucht einen Namen.
 GOAL Du erklärst Halbton und Ganzton und liest Kreuz, b und Auflösungszeichen.
 T Der kleinste Schritt auf dem Klavier führt von einer Taste zur allernächsten, egal ob weiss oder schwarz. Er heisst **Halbton**. Zwei Halbtöne sind ein **Ganzton**.
@@ -167,6 +169,7 @@ FIG {"scene": 1, "cap": "Das Kreuz wirkt weiter, auch wenn es vor dem nächsten 
 
 == Notenwerte und Takt
 FROM 1 4
+BEYOND die Reihe der Notenwerte und die punktierten Noten
 HOOK Die Höhe einer Note siehst du am Platz, die Länge an der Form.
 GOAL Du liest Notenwerte, punktierte Noten und eine Taktangabe.
 T Die Form einer Note zeigt, wie lange sie dauert. Jede Stufe ist halb so lang wie die vorige: **Ganze, Halbe, Viertel, Achtel, Sechzehntel**. Eine Ganze dauert also so lang wie vier Viertel.
@@ -241,7 +244,8 @@ FIG 2.4 0 :: Bei der Viertel mit Punkt kommt eine Achtel dazu, bei der Halben ei
 FIG {"scene": 1, "cap": "Oben steht, wie viele Schläge in den Takt passen. Unten steht, welche Note einen Schlag dauert: 4 = Viertel, 8 = Achtel.", "alt": "Zwei Notenzeilen: 4/4 mit vier nummerierten Viertelnoten und 3/8 mit drei nummerierten Achtelnoten.", "view": [0, 10, 0, 5.6], "items": [{"k": "staff", "at": [0.3, 4], "w": 7, "notes": [{"p": "b4", "d": 4, "s": "1"}, {"p": "b4", "d": 4, "s": "2"}, {"p": "b4", "d": 4, "s": "3"}, {"p": "b4", "d": 4, "s": "4"}, "|]"], "time": "4/4", "sy": 20}, {"k": "text", "at": [7.6, 4.5], "s": ["4 Schläge,", "je ein Viertel"], "pos": "e", "size": 12}, {"k": "staff", "at": [0.3, 1.2], "w": 7, "notes": [{"p": "b4", "d": 8, "s": "1", "up": true}, {"p": "b4", "d": 8, "s": "2", "up": true}, {"p": "b4", "d": 8, "s": "3", "up": true}, "|]"], "time": "3/8", "sy": 20}, {"k": "text", "at": [7.6, 1.7], "s": ["3 Schläge,", "je ein Achtel"], "pos": "e", "size": 12}]}
 
 == Die Partitur: alle Stimmen auf einen Blick
-FROM 5
+FROM 5 1 6
+BEYOND Allegro, Adagio und das Crescendo
 HOOK Zwanzig Instrumente spielen, und trotzdem findest du dich auf der Seite zurecht.
 GOAL Du liest eine einfache Partitur: wer spielt, was gleichzeitig klingt, wie laut und wie schnell.
 T Eine **Partitur** zeigt alle Stimmen eines Stücks untereinander. Die Taktstriche laufen senkrecht durch. Was genau untereinander steht, klingt **gleichzeitig**. Waagrecht liest du den Verlauf einer Stimme.
@@ -323,6 +327,7 @@ FIG 1.1 1 :: Oben die Lautstärke, die du hörst, unten die Zeichen, die in den 
 
 == Hören und Noten verbinden
 FROM 1 5
+BEYOND die Reihenfolge der Fragen beim Hören mit Noten
 HOOK Du hörst etwas und sollst die passende Stelle finden. Mit fünf Fragen klappt es.
 GOAL Du ordnest beschriebene Höreindrücke den passenden Zeichen in den Noten zu.
 T An der Prüfung hörst du ein Beispiel und siehst vielleicht die Noten dazu. Du musst nicht jede Note mitlesen. Suche zuerst **Orientierungspunkte**: einen Wechsel der Lautstärke, eine Pause, den Einsatz eines neuen Instruments.

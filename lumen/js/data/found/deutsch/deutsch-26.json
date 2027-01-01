@@ -30,6 +30,11 @@
     "kind": "url",
     "name": "Wikipedia – Episches Theater",
     "url": "https://de.wikipedia.org/wiki/Episches_Theater"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Expressionismus (Literatur)",
+    "url": "https://de.wikipedia.org/wiki/Expressionismus_(Literatur)"
    }
   ]
  },
@@ -479,8 +484,8 @@
        "location": "Wikipedia – Episches Theater, CC BY-SA 4.0"
       },
       {
-       "source": 1,
-       "location": "Wikipedia – Beantwortung der Frage: Was ist Aufklärung?, CC BY-SA 4.0"
+       "source": 6,
+       "location": "Wikipedia – Expressionismus (Literatur), CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -701,7 +706,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die vier Arten von Werten und die Wege, auf denen ein Werk Ideen zeigt"
     }
    ]
   }

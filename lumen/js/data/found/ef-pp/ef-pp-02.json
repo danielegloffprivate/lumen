@@ -30,6 +30,11 @@
     "kind": "url",
     "name": "Wikipedia – Hermeneutik",
     "url": "https://de.wikipedia.org/wiki/Hermeneutik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Jean-Jacques Rousseau",
+    "url": "https://de.wikipedia.org/wiki/Jean-Jacques_Rousseau"
    }
   ]
  },
@@ -43,10 +48,6 @@
       "ef-pp-02"
      ],
      "sources": [
-      {
-       "source": 5,
-       "location": "Wikipedia – Hermeneutik, CC BY-SA 4.0"
-      },
       {
        "source": 1,
        "location": "Wikipedia – Émile oder Über die Erziehung, CC BY-SA 4.0"
@@ -265,7 +266,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Thema und Hauptgedanke, der Satz aus Wer, Tunwort und Aussage"
     },
     {
      "title": "Die Absicht belegen: Warum schreibt jemand so?",
@@ -292,6 +294,10 @@
       {
        "source": 4,
        "location": "Wikipedia – Didactica magna, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Jean-Jacques Rousseau, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -513,7 +519,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Spuren, an denen man eine Absicht erkennt"
     }
    ]
   }

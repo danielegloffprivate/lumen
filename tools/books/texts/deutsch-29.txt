@@ -4,10 +4,12 @@ SRC Wikipedia – Motiv (Literatur) | https://de.wikipedia.org/wiki/Motiv_(Liter
 SRC Wikipedia – Leitmotiv | https://de.wikipedia.org/wiki/Leitmotiv
 SRC Wikipedia – Stoff (Literatur) | https://de.wikipedia.org/wiki/Stoff_(Literatur)
 SRC Wikipedia – Gedichtinterpretation | https://de.wikipedia.org/wiki/Gedichtinterpretation
+SRC Wikipedia – Faust. Eine Tragödie | https://de.wikipedia.org/wiki/Faust._Eine_Trag%C3%B6die
 LIC CC BY-SA 4.0
 
 == Den Kern eines Textes finden
 FROM 4 1
+BEYOND Abschnitte bilden, Weglassprobe und Kernsatz
 HOOK Kannst du einen Text in einem einzigen Satz zusammenfassen? Dann hast du ihn verstanden.
 GOAL Du kannst Wichtiges von Nebensächlichem trennen und den Kern eines Textes formulieren.
 T **Abschnitte bilden.** Teile den Ausschnitt dort, wo etwas wechselt: Ort, Zeit, Figur, Stimmung oder Gedanke. Gib jedem Abschnitt eine Überschrift aus wenigen Wörtern.
@@ -77,7 +79,7 @@ X Wozu gibst du Abschnitten Überschriften?
 ! Eine kurze Überschrift gelingt nur, wenn du den Abschnitt verstanden hast.
 
 == Thema, Motiv und Leitmotiv
-FROM 1 2 3
+FROM 1 2 3 5
 HOOK Ein verschlossenes Fenster auf Seite 3, auf Seite 50 und auf der letzten Seite. Zufall? Kaum.
 GOAL Du kannst Thema und Motiv unterscheiden und ein Leitmotiv erkennen und deuten.
 T **Thema.** Das Thema ist die **abstrakte** Grundidee: Schuld, Freiheit, Liebe, Macht. Man kann es nicht sehen oder anfassen.

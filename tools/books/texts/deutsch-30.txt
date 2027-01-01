@@ -5,10 +5,13 @@ SRC Wikipedia – Syntax | https://de.wikipedia.org/wiki/Syntax
 SRC Wikipedia – Deutsche Grammatik | https://de.wikipedia.org/wiki/Deutsche_Grammatik
 SRC Wikipedia – Kurzgeschichte | https://de.wikipedia.org/wiki/Kurzgeschichte
 SRC Wikipedia – Gedichtinterpretation | https://de.wikipedia.org/wiki/Gedichtinterpretation
+SRC Wikipedia – Liste rhetorischer Stilmittel | https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel
+SRC Wikipedia – Satzart | https://de.wikipedia.org/wiki/Satzart
 LIC CC BY-SA 4.0
 
 == Die Wortwahl untersuchen
-FROM 1 5 4
+FROM 1 5 4 6
+BEYOND Wortfeld und Sprachebene, die Erklärung von Denotation und Konnotation
 HOOK Gehen, schleichen, stapfen: drei Wörter, drei verschiedene Menschen.
 GOAL Du kannst den Wortschatz eines Textes beschreiben und zeigen, was er bewirkt.
 T **Welche Wortarten fallen auf?** Viele **Verben** machen einen Text lebendig und schnell. Viele **Adjektive** malen aus und verlangsamen. Viele **Nomen** können sachlich oder starr wirken.
@@ -78,7 +81,8 @@ X Welche Wörter bilden ein Wortfeld?
 ! Alle vier gehören zur Seefahrt.
 
 == Satzbau und Zeitform deuten
-FROM 2 3 4
+FROM 2 3 4 7
+BEYOND die Wirkung von Satzbau, Satzarten, Zeitformen und Pronomen
 HOOK Kurze Sätze hetzen. Lange Sätze, die sich drehen und winden und kein Ende finden, tun etwas anderes.
 GOAL Du kannst Satzbau, Zeitform und Satzart beschreiben und ihre Wirkung nennen.
 T **Satzbau.** Eine Reihe von Hauptsätzen wirkt einfach, schnell oder hart. Ein langes **Satzgefüge** mit Nebensätzen zeigt Zusammenhänge, es kann überlegt oder quälend wirken. Unvollständige Sätze klingen atemlos oder mündlich.

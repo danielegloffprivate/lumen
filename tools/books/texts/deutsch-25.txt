@@ -4,10 +4,12 @@ SRC Wikipedia – Gedichtinterpretation | https://de.wikipedia.org/wiki/Gedichti
 SRC Wikipedia – Erzählperspektive | https://de.wikipedia.org/wiki/Erz%C3%A4hlperspektive
 SRC Wikipedia – Lyrik | https://de.wikipedia.org/wiki/Lyrik
 SRC Wikipedia – Exilliteratur | https://de.wikipedia.org/wiki/Exilliteratur
+SRC Wikipedia – Barockliteratur | https://de.wikipedia.org/wiki/Barockliteratur
 LIC CC BY-SA 4.0
 
 == Wer spricht? Autor, Erzähler, lyrisches Ich
 FROM 2 3
+BEYOND die Schreibregel: über den Erzähler schreiben, nicht über den Autor
 HOOK Schreibt jemand «Ich habe ihn getötet», ruft niemand die Polizei. Warum eigentlich nicht?
 GOAL Du kannst Autor, Erzähler, Figur und lyrisches Ich sauber trennen.
 T **Der Autor** ist ein wirklicher Mensch mit Namen und Geburtsdatum. **Der Erzähler** ist eine erfundene Stimme. Der Autor hat sie geschaffen, damit sie die Geschichte erzählt. Das gilt auch, wenn sie «ich» sagt.
@@ -78,7 +80,8 @@ X Ein Gedicht beginnt mit «Ich war ein Baum». Wer spricht?
 ! Der Dichter war sicher kein Baum. Die Stimme ist erfunden.
 
 == Das Leben als Schlüssel, aber nicht als Lösung
-FROM 1 4
+FROM 1 4 5
+BEYOND der biografische Kurzschluss und das Vorgehen vom Text zum Leben
 HOOK Wer den Krieg erlebt hat, schreibt anders darüber. Trotzdem ist ein Roman kein Tagebuch.
 GOAL Du kannst Angaben zur Biografie so einsetzen, dass sie die Deutung stützen.
 T **Was die Biografie leistet.** Sie erklärt, woher Themen und Erfahrungen kommen: Kriegsjahre, Flucht, Beruf, Krankheit, Glaube. Anna Seghers war selbst auf der Flucht, als sie über Flüchtlinge schrieb. Andreas Gryphius erlebte den Dreissigjährigen Krieg.

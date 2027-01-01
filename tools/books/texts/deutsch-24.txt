@@ -15,10 +15,14 @@ SRC Wikipedia – Regeldrama | https://de.wikipedia.org/wiki/Regeldrama
 SRC Wikipedia – Episches Theater | https://de.wikipedia.org/wiki/Episches_Theater
 SRC Wikipedia – Reim | https://de.wikipedia.org/wiki/Reim
 SRC Wikipedia – Verslehre | https://de.wikipedia.org/wiki/Verslehre
+SRC Wikipedia – Woyzeck | https://de.wikipedia.org/wiki/Woyzeck
+SRC Wikipedia – Alexandriner | https://de.wikipedia.org/wiki/Alexandriner
+SRC Wikipedia – Iphigenie auf Tauris | https://de.wikipedia.org/wiki/Iphigenie_auf_Tauris
 LIC CC BY-SA 4.0
 
 == Epik, Dramatik, Lyrik
 FROM 1 2 3 4
+BEYOND die Regieanweisungen
 HOOK Wer spricht zu dir: ein Erzähler, Figuren auf einer Bühne oder ein Ich? Die Antwort verrät die Gattung.
 GOAL Du kannst die drei grossen Gattungen an sicheren Merkmalen unterscheiden.
 T **Epik.** Ein **Erzähler** vermittelt das Geschehen. Er steht zwischen dir und den Figuren. Zur Epik gehören Roman, Novelle, Kurzgeschichte, Märchen, Fabel und früher das Epos in Versen.
@@ -235,7 +239,7 @@ X Was ist typisch für die Komödie?
 ! Das Lachen entsteht über menschliche Fehler.
 
 == Der Bau des klassischen Dramas
-FROM 12 3
+FROM 12 3 16
 HOOK Fünf Akte, eine Kurve: aufwärts bis zum Höhepunkt, dann unaufhaltsam dem Ende zu.
 GOAL Du kannst die fünf Akte benennen und geschlossene und offene Form unterscheiden.
 T **Fünf Akte.** 1 **Exposition**: Ort, Figuren, Ausgangslage. 2 **Steigende Handlung**: Ein erregendes Moment bringt den Konflikt ins Rollen. 3 **Höhepunkt** mit **Peripetie**, dem Umschlag. 4 **Fallende Handlung** mit **Retardation**: Das Ende wird hinausgezögert, Hoffnung blitzt auf. 5 **Katastrophe** oder Lösung.
@@ -456,7 +460,8 @@ X Welche Wirkung kann ein Enjambement haben?
 ! Die Pause am Versende wird überspielt, die Bewegung geht weiter.
 
 == Metrum: der Takt im Gedicht
-FROM 15 4
+FROM 15 4 17 18
+BEYOND Hebung und Senkung, die Erklärung von Trochäus, Daktylus und Anapäst
 HOOK Klatsche mit, und du hörst es: da-DUM, da-DUM. Gedichte haben einen Puls.
 GOAL Du kannst die vier häufigsten Versfüsse hören, benennen und ihre Wirkung beschreiben.
 T **Hebung und Senkung.** Betonte Silben heissen **Hebungen**, unbetonte **Senkungen**. Das regelmässige Muster heisst **Metrum** oder Versmass. Der kleinste Baustein ist der **Versfuss**.

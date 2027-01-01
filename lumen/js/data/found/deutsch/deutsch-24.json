@@ -80,6 +80,21 @@
     "kind": "url",
     "name": "Wikipedia – Verslehre",
     "url": "https://de.wikipedia.org/wiki/Verslehre"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Woyzeck",
+    "url": "https://de.wikipedia.org/wiki/Woyzeck"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Alexandriner",
+    "url": "https://de.wikipedia.org/wiki/Alexandriner"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Iphigenie auf Tauris",
+    "url": "https://de.wikipedia.org/wiki/Iphigenie_auf_Tauris"
    }
   ]
  },
@@ -326,7 +341,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Regieanweisungen"
     },
     {
      "title": "Roman, Erzählung, Novelle, Kurzgeschichte",
@@ -799,6 +815,10 @@
       {
        "source": 3,
        "location": "Wikipedia – Drama, CC BY-SA 4.0"
+      },
+      {
+       "source": 16,
+       "location": "Wikipedia – Woyzeck, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -1499,6 +1519,14 @@
       {
        "source": 4,
        "location": "Wikipedia – Lyrik, CC BY-SA 4.0"
+      },
+      {
+       "source": 17,
+       "location": "Wikipedia – Alexandriner, CC BY-SA 4.0"
+      },
+      {
+       "source": 18,
+       "location": "Wikipedia – Iphigenie auf Tauris, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -1736,7 +1764,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Hebung und Senkung, die Erklärung von Trochäus, Daktylus und Anapäst"
     }
    ]
   }

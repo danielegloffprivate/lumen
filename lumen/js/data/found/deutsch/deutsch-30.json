@@ -30,6 +30,16 @@
     "kind": "url",
     "name": "Wikipedia – Gedichtinterpretation",
     "url": "https://de.wikipedia.org/wiki/Gedichtinterpretation"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste rhetorischer Stilmittel",
+    "url": "https://de.wikipedia.org/wiki/Liste_rhetorischer_Stilmittel"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Satzart",
+    "url": "https://de.wikipedia.org/wiki/Satzart"
    }
   ]
  },
@@ -54,6 +64,10 @@
       {
        "source": 4,
        "location": "Wikipedia – Kurzgeschichte, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Liste rhetorischer Stilmittel, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -257,7 +271,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "Wortfeld und Sprachebene, die Erklärung von Denotation und Konnotation"
     },
     {
      "title": "Satzbau und Zeitform deuten",
@@ -276,6 +291,10 @@
       {
        "source": 4,
        "location": "Wikipedia – Kurzgeschichte, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Satzart, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -501,7 +520,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "die Wirkung von Satzbau, Satzarten, Zeitformen und Pronomen"
     }
    ]
   }

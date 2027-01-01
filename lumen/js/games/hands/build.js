@@ -5,8 +5,8 @@ import { calm } from '../../core/motion.js';
 
 const ordersOf = (t) => [t.tiles.map((_, i) => i), ...(t.alt || [])].map((o) => o.map((i) => t.tiles[i]));
 const list = (t) => [...t.tiles, ...(t.extra || [])].reduce((n, s) => n + s.replace(/[$\\{}]/g, '').length, 0) / (t.tiles.length + (t.extra?.length || 0)) > 26;
-/** The finished sentence: tiles joined with spaces, none before a comma or full stop. */
-const joined = (o) => o.reduce((s, x) => s + (s && !/^[.,;:!?…)]/.test(x) ? ' ' : '') + x, '');
+/** The finished sentence: tiles joined with spaces, none before a comma or full stop, at a French apostrophe (qu' + il) or a hyphen (part + -il). */
+const joined = (o) => o.reduce((s, x) => s + (s && !/^([.,;:!?…)]|-\p{L})/u.test(x) && !/\p{L}[-'’]$/u.test(s) ? ' ' : '') + x, '');
 /** Does it read as one sentence or formula? If not (stations of a path, layers …), the finished tiles stay separate. */
 const flows = (t, option) => ['deutsch', 'englisch', 'franzoesisch'].includes(option) || /[.!?…»”"]$/.test(t.tiles.at(-1).trim()) || t.tiles.some((x) => /^\$?\s*([=+→⇌<>≈]|\\(to|rightarrow|longrightarrow|rightleftharpoons|approx)\b)\s*\$?$/.test(x));
 const SHELL = { minHeight: '44px', maxWidth: '100%', padding: '.5rem .8rem', border: 0, background: 'var(--float)', boxShadow: 'var(--lift-s)', cursor: 'pointer', overflowWrap: 'anywhere', hyphens: 'auto', lineHeight: 1.35, fontSize: 'var(--t-m)' };

@@ -20,6 +20,11 @@
     "kind": "url",
     "name": "Wikipedia – Arie",
     "url": "https://de.wikipedia.org/wiki/Arie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Dominante",
+    "url": "https://de.wikipedia.org/wiki/Dominante"
    }
   ]
  },
@@ -266,6 +271,10 @@
       {
        "source": 2,
        "location": "Wikipedia – Suite (Musik), CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Dominante, CC BY-SA 4.0"
       }
      ],
      "overview": [
@@ -481,7 +490,8 @@
       "workedExamples": [],
       "templates": [],
       "hard": []
-     }
+     },
+     "beyond": "der Halbschluss, Vordersatz und Nachsatz, «Hänschen klein»"
     }
    ]
   }

@@ -5,7 +5,8 @@ SRC Wikipedia – Hermeneutik | https://de.wikipedia.org/wiki/Hermeneutik
 LIC CC BY-SA 4.0
 
 == Von der Beobachtung zur Deutung
-FROM 1 2
+FROM 1
+BEYOND die Arbeitsschritte vom ersten Lesen bis zur Belegstelle
 HOOK Vor dir liegt eine Buchseite, und die Uhr läuft. Ein fester Ablauf nimmt dir die Nervosität.
 GOAL Du kannst einen Textausschnitt in sinnvollen Schritten bearbeiten und Analyse von Interpretation unterscheiden.
 T **Zwei Arbeiten.** Die **Analyse** untersucht, was im Text steht und wie er gemacht ist. Die **Interpretation** sagt, was das bedeutet. Zuerst beobachtest du, dann deutest du.
@@ -82,6 +83,7 @@ X Wozu dient der erste Eindruck?
 
 == Das Vorgehen in wenigen Sätzen ankündigen
 FROM 1
+BEYOND Aufbau und Länge der Skizze in der mündlichen Prüfung
 HOOK Zwei klare Sätze am Anfang, und alle im Raum wissen, wohin du willst.
 GOAL Du kannst zu Beginn der Prüfung sagen, wie du den Ausschnitt untersuchst und warum.
 T **Wozu die Skizze?** Zu Beginn der mündlichen Prüfung erklärst du kurz dein Vorgehen. So kann man dir folgen, und du selbst hast einen Plan. Die Skizze ist eine Ankündigung, noch keine Deutung.
