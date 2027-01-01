@@ -1,0 +1,234 @@
+# Bedingte Wahrscheinlichkeit | 🔍
+SUM Wahrscheinlichkeiten berechnen, wenn du schon etwas weisst: mit der Definition, der Vierfeldertafel und der Formel für P(A).
+SRC Serlo – Bedingte Wahrscheinlichkeit | https://de.serlo.org/mathe/1973/bedingte-wahrscheinlichkeit
+SRC Serlo – Vierfeldertafel | https://de.serlo.org/mathe/1875/vierfeldertafel
+LIC CC BY-SA 4.0
+
+== Ein neues Ganzes
+FROM 1
+HOOK Ein Hinweis genügt, und alle Wahrscheinlichkeiten ändern sich. Du rechnest nur noch mit dem, was übrig bleibt.
+GOAL Du erklärst $P_B(A)$ und berechnest es durch Abzählen und mit der Definition.
+T Jemand würfelt verdeckt und sagt: «Die Zahl ist grösser als $3$.» Jetzt sind nur noch $4$, $5$ und $6$ möglich. Die Wahrscheinlichkeit für eine $6$ ist nicht mehr $\frac16$, sondern $\frac13$.
+T Das ist eine **bedingte Wahrscheinlichkeit**: die Wahrscheinlichkeit von $A$, wenn du schon weisst, dass $B$ eingetreten ist. Du schreibst $P_B(A)$ oder $P(A\mid B)$ und sagst «$P$ von $A$ unter der Bedingung $B$».
+T Die Bedingung $B$ wird zum **neuen Ganzen**. Gefragt ist, welcher Anteil von $B$ auch zu $A$ gehört. Darum teilst du $P(A\cap B)$ durch $P(B)$.
+T Achte auf die Reihenfolge: $P_B(A)$ und $P_A(B)$ haben denselben Zähler, aber einen anderen Nenner. Sie sind meistens **verschieden**.
+K $B$ ist das neue Ganze.
+K $P_B(A)=\frac{P(A\cap B)}{P(B)}$.
+K $P_B(A)$ und $P_A(B)$ nicht verwechseln.
+E Zwei Richtungen :: Fast alle Lehrpersonen sind erwachsen. Aber nur wenige Erwachsene sind Lehrpersonen.
+D bedingte Wahrscheinlichkeit :: Wahrscheinlichkeit von $A$, wenn bekannt ist, dass $B$ eingetreten ist
+D Bedingung :: das Ereignis, von dem du schon weisst, dass es eingetreten ist
+D $P_B(A)$ :: Wahrscheinlichkeit von $A$ unter der Bedingung $B$; auch $P(A\mid B)$ geschrieben
+M Definition :: P_B(A)=\frac{P(A\cap B)}{P(B)} :: $P(B)$ muss grösser als null sein. Im Nenner steht immer die Bedingung.
+M Durch Abzählen :: P_B(A)=\frac{|A\cap B|}{|B|} :: Nur wenn alle Ergebnisse gleich wahrscheinlich sind.
+M Gegenwahrscheinlichkeit :: P_B(\overline A)=1-P_B(A) :: Die Bedingung bleibt auf beiden Seiten dieselbe.
+B Mit Prozenten :: $30\,\%$ einer Schule lernen Italienisch. $12\,\%$ lernen Italienisch und Spanisch. Eine Person lernt Italienisch. Wie wahrscheinlich lernt sie auch Spanisch? :: $0{,}4$
+B> Die Bedingung $B$ ist Italienisch. :: P(B)=0{,}30
+B> Beides zusammen. :: P(A\cap B)=0{,}12
+B> Durch die Bedingung teilen. :: P_B(A)=\frac{0{,}12}{0{,}30}=0{,}4
+S Abzählen
+N Auf zehn Karten stehen die Zahlen $1$ bis $10$. Du weisst: Die gezogene Zahl ist gerade. Dann ist $B=\{2;4;6;8;10\}$.
+N Wie wahrscheinlich ist sie grösser als $6$? In $B$ passen $8$ und $10$, also $P_B(A)=\frac25$. Die $7$ und die $9$ zählen **nicht**, denn sie liegen nicht in $B$.
+Q# Ein fairer Würfel zeigt eine ungerade Zahl. Wie wahrscheinlich ist es die $5$? :: 1/3 ! Möglich sind noch $1$, $3$ und $5$.
+P# Karten $1$ bis $10$. Du weisst: Die Zahl ist höchstens $4$. Wie wahrscheinlich ist sie gerade? :: 1/2 ! In $\{1;2;3;4\}$ sind $2$ und $4$ gerade.
+P Zwei faire Münzen. Du weisst: Mindestens einmal Kopf. Wie wahrscheinlich ist zweimal Kopf?
++ $\frac13$
+- $\frac12$
+- $\frac14$
+! Möglich bleiben KK, KZ und ZK. Eines davon passt.
+S Mit der Definition
+N Gegeben sind $P(B)=0{,}8$ und $P(A\cap B)=0{,}2$. Dann ist $P_B(A)=\frac{0{,}2}{0{,}8}=0{,}25$.
+N Die Gegenwahrscheinlichkeit ist $P_B(\overline A)=1-0{,}25=$ **$0{,}75$**. Ist $A$ unabhängig von $B$, ändert der Hinweis nichts: $P_B(A)=P(A)$.
+Q# $P(A\cap B)=0{,}18$ und $P(B)=0{,}6$. Wie gross ist $P_B(A)$? :: 0.3 ! $0{,}18:0{,}6=0{,}3$.
+P# $P(A\cap B)=0{,}1$; $P(A)=0{,}4$; $P(B)=0{,}5$. Wie gross ist $P_A(B)$? :: 0.25 ! Die Bedingung ist $A$: $0{,}1:0{,}4$.
+P# $P_B(A)=0{,}35$. Wie gross ist $P_B(\overline A)$? :: 0.65 ! $1-0{,}35=0{,}65$.
+S Die Bedingung im Text finden
+N «Wie viele **der Brillenträger** sind über $60$?» Die Bedingung ist Brillenträger. «Wie viele **der über $60$-Jährigen** tragen eine Brille?» Jetzt ist die Bedingung das Alter.
+N Wörter wie «von denen», «unter den», «falls» oder «wenn bekannt ist» zeigen die Bedingung.
+Q «Unter den Kranken sind $70\,\%$ älter als $50$.» $K$: krank, $F$: älter als $50$. Was ist gegeben?
++ $P_K(F)=0{,}7$
+- $P_F(K)=0{,}7$
+- $P(K\cap F)=0{,}7$
+! Das Ganze sind die Kranken, also steht $K$ unten.
+P «$5\,\%$ aller Personen sind krank und älter als $50$.» Was ist gegeben?
++ $P(K\cap F)=0{,}05$
+- $P_K(F)=0{,}05$
+- $P_F(K)=0{,}05$
+! Das Ganze sind alle Personen. Beides trifft zu.
+W $P_B(A)$ kann grösser sein als $P(A)$. :: Weisst du «gerade», steigt beim Würfel die Wahrscheinlichkeit für $6$ von $\frac16$ auf $\frac13$.
+W $P_B(A)$ ist nie kleiner als $P(A\cap B)$. :: Du teilst durch $P(B)$, und das ist höchstens $1$.
+F $P_B(A)$ und $P_A(B)$ sind immer gleich. :: Die Nenner $P(B)$ und $P(A)$ sind meistens verschieden.
+F $P_B(A)$ ist dasselbe wie $P(A\cap B)$. :: $P(A\cap B)$ bezieht sich auf alle, $P_B(A)$ nur auf $B$.
+C Bei $P_B(A)$ steht im Nenner die Wahrscheinlichkeit der ___. :: Bedingung :: Das ist das Ereignis, von dem du schon weisst.
+Z $P(A\cap B)=0{,}3$; $P(A)=0{,}6$; $P(B)=0{,}5$. Wie gross ist $P_B(A)$?
++ $0{,}6$
+- $0{,}5$
+- $0{,}15$
+! $0{,}3:0{,}5=0{,}6$. Mit $P(A)$ im Nenner wäre es $P_A(B)=0{,}5$.
+X Ein Würfel zeigt mindestens $3$. Wie wahrscheinlich ist es eine gerade Zahl?
++ $\frac12$
+- $\frac13$
+- $\frac23$
+! Möglich sind $3$, $4$, $5$, $6$. Davon sind $4$ und $6$ gerade.
+X $P_B(A)=0{,}2$ und $P(A\cap B)=0{,}08$. Wie gross ist $P(B)$?
++ $0{,}4$
+- $0{,}016$
+- $0{,}28$
+! $P(B)=\frac{0{,}08}{0{,}2}$.
+X Zwei Würfel: Die Summe ist $10$. Wie wahrscheinlich zeigen beide eine $5$?
++ $\frac13$
+- $\frac{1}{36}$
+- $\frac12$
+! Möglich sind $(4;6)$, $(5;5)$ und $(6;4)$.
+X $A$ und $B$ sind unvereinbar, $P(B)=0{,}4$. Wie gross ist $P_B(A)$?
++ $0$
+- $0{,}4$
+- $1$
+! $P(A\cap B)=0$.
+FIG 1.0 intro
+FIG 1.4 1
+TPL 1:t1 1:t3 1:t4 1:t5 1:h3
+
+== Die Vierfeldertafel
+FROM 2 1
+HOOK Zwei Merkmale, vier Felder, eine Tabelle. Jede bedingte Wahrscheinlichkeit liest du daraus ab.
+GOAL Du füllst eine Vierfeldertafel aus und liest bedingte Wahrscheinlichkeiten daraus ab.
+T Eine **Vierfeldertafel** ordnet zwei Ereignisse $A$ und $B$. Die Zeilen sind $A$ und $\overline A$, die Spalten sind $B$ und $\overline B$. In den vier inneren Feldern steht, wie oft oder mit welcher Wahrscheinlichkeit beides zutrifft.
+T Am Rand stehen die **Summen**. In jeder Zeile und jeder Spalte geben die zwei inneren Felder zusammen den Rand. Unten rechts steht das Ganze: alle Fälle oder $1$.
+T Für eine bedingte Wahrscheinlichkeit brauchst du nur **eine Zeile oder eine Spalte**. $P_A(B)$: Feld $A\cap B$ geteilt durch die Summe der Zeile $A$. $P_B(A)$: dasselbe Feld geteilt durch die Summe der Spalte $B$.
+K Innen: und. Rand: Summen.
+K Drei passende Angaben und das Ganze genügen oft für die ganze Tafel.
+K Bedingung = Zeile oder Spalte, durch deren Summe du teilst.
+E Zeile $A$ :: Im Feld $A\cap B$ steht $10$, die Summe der Zeile $A$ ist $40$: $P_A(B)=\frac{10}{40}=0{,}25$
+D Vierfeldertafel :: Tabelle für zwei Ereignisse und ihre Gegenereignisse mit vier inneren Feldern
+D inneres Feld :: Feld für zwei Ereignisse zusammen, zum Beispiel $A\cap\overline B$
+D Randfeld :: Summe einer Zeile oder Spalte
+M Zeile $A$ :: P(A\cap B)+P(A\cap\overline B)=P(A) :: Wer zu $A$ gehört, gehört entweder zu $B$ oder nicht.
+M Aus Anzahlen :: P_A(B)=\frac{|A\cap B|}{|A|} :: Feld geteilt durch Zeilensumme.
+B Eine Tafel füllen :: Von $200$ Personen sind $120$ geimpft. $30$ Personen sind krank, davon sind $6$ geimpft. Wie gross ist die Wahrscheinlichkeit, als ungeimpfte Person krank zu sein? :: $30\,\%$
+B> Ungeimpfte Personen (Rand). :: 200-120=80
+B> Kranke ohne Impfung (inneres Feld). :: 30-6=24
+B> Bedingung: nicht geimpft. :: \frac{24}{80}=0{,}3=30\,\%
+S Die Tafel füllen
+N Von $50$ Personen haben $20$ ein Velo, $35$ ein Abo und $12$ beides. Velo ohne Abo: $20-12=8$. Abo ohne Velo: $35-12=23$.
+N Kein Velo haben $50-20=30$ Personen. Davon haben $23$ ein Abo, also haben **$7$** weder Velo noch Abo. Kontrolle: $12+8+23+7=50$.
+Q# Von $80$ Personen gehören $30$ zu $A$ und $50$ zu $B$, $18$ zu beiden. Wie viele gehören zu $A$, aber nicht zu $B$? :: 12 ! $30-18=12$.
+P# Von $80$ Personen gehören $30$ zu $A$ und $50$ zu $B$, $18$ zu beiden. Wie viele gehören weder zu $A$ noch zu $B$? :: 18 ! Nicht $A$: $50$. Davon in $B$: $50-18=32$. Rest: $18$.
+P# $P(A)=0{,}7$ und $P(A\cap B)=0{,}45$. Wie gross ist $P(A\cap\overline B)$? :: 0.25 ! $0{,}7-0{,}45=0{,}25$.
+S Bedingte Wahrscheinlichkeit ablesen
+N Im Beispiel mit Velo und Abo: Eine Person hat ein Velo. Dann zählt nur die Velo-Zeile mit der Summe $20$. $P_{\text{Velo}}(\text{Abo})=\frac{12}{20}=0{,}6$.
+N Andersherum zählt die Abo-Spalte mit der Summe $35$: $P_{\text{Abo}}(\text{Velo})=\frac{12}{35}\approx 0{,}34$. **Gleicher Zähler, anderer Nenner.**
+Q In einer Tafel steht im Feld $A\cap B$ die Zahl $15$, die Zeile $A$ hat die Summe $60$, die Spalte $B$ die Summe $25$. Wie gross ist $P_B(A)$?
++ $\frac{15}{25}$
+- $\frac{15}{60}$
+- $\frac{25}{60}$
+! Bedingung ist $B$, also teilst du durch die Summe der Spalte $B$.
+P# Im Feld $\overline A\cap B$ steht $9$, die Zeile $\overline A$ hat die Summe $36$. Wie gross ist $P_{\overline A}(B)$? :: 1/4 ! $9:36=\frac14$.
+W Die vier inneren Felder geben zusammen das Ganze. :: Jeder Fall gehört in genau eines der vier Felder.
+W Du kannst die Tafel mit Anzahlen oder mit Wahrscheinlichkeiten füllen. :: Teilst du alle Anzahlen durch das Ganze, bekommst du die Wahrscheinlichkeiten.
+F Im Feld $A\cap B$ steht $P_B(A)$. :: Dort steht $P(A\cap B)$. Erst durch das Teilen wird es eine bedingte Wahrscheinlichkeit.
+F Für $P_A(B)$ teilst du durch das Ganze unten rechts. :: Du teilst durch die Summe der Zeile $A$.
+C Am Rand einer Vierfeldertafel stehen die ___ der Zeilen und Spalten. :: Summen | Summe :: Ergebnis einer Addition.
+O Bringe die Schritte in Ordnung: eine Vierfeldertafel nutzen :: Ereignisse $A$ und $B$ festlegen :: gegebene Zahlen eintragen :: fehlende Felder mit den Summen berechnen :: Zeile oder Spalte der Bedingung suchen :: Feld durch diese Summe teilen
+Z $P(A)=0{,}5$; $P(B)=0{,}3$; $P(A\cap B)=0{,}2$. Wie gross ist $P(\overline A\cap\overline B)$?
++ $0{,}4$
+- $0{,}2$
+- $0{,}35$
+! $\overline A\cap B$: $0{,}1$. Zeile $\overline A$: $0{,}5-0{,}1=0{,}4$.
+X Von $100$ Teilen sind $40$ aus Werk A. $10$ Teile sind defekt, davon $6$ aus Werk A. Ein Teil ist aus Werk A. Wie wahrscheinlich ist es defekt?
++ $0{,}15$
+- $0{,}60$
+- $0{,}06$
+! Bedingung ist Werk A: $\frac{6}{40}$.
+X Von $100$ Teilen sind $40$ aus Werk A. $10$ Teile sind defekt, davon $6$ aus Werk A. Ein Teil ist defekt. Wie wahrscheinlich ist es aus Werk A?
++ $0{,}60$
+- $0{,}15$
+- $0{,}40$
+! Bedingung ist defekt: $\frac{6}{10}$.
+X Eine Spalte $B$ hat die Felder $0{,}12$ und $0{,}28$. Wie gross ist $P(B)$?
++ $0{,}40$
+- $0{,}16$
+- $0{,}60$
+! Der Rand ist die Summe der beiden Felder.
+X Wie erkennst du mit der Tafel, dass $A$ und $B$ unabhängig sind?
++ $P(A\cap B)$ ist das Produkt der Ränder $P(A)$ und $P(B)$
+- Im Feld $A\cap B$ steht eine Null, die anderen Felder sind voll
+- Alle vier inneren Felder müssen dafür gleich gross sein
+! Gleich grosse Felder sind nur ein Sonderfall. Eine Null heisst unvereinbar.
+FIG 1.3 1 :: Unter der Bedingung $A$ zählt nur noch die blaue Zeile. Ihre Summe ist das neue Ganze, also $P_A(B)=\frac{10}{40}$.
+TPL 1:t2 1:h4
+
+== Vorwärts und rückwärts rechnen
+FROM 1
+HOOK Der Test ist positiv. Bist du krank? Die Antwort ist oft überraschend klein.
+GOAL Du berechnest $P(A\cap B)$, $P(A)$ und die umgekehrte bedingte Wahrscheinlichkeit $P_A(B)$.
+T Stellst du die Definition um, bekommst du den **Multiplikationssatz**: $P(A\cap B)=P(B)\cdot P_B(A)$. In Worten: Zuerst muss $B$ eintreten, und davon nimmst du den Anteil mit $A$.
+T $A$ kann auf zwei Wegen eintreten: zusammen mit $B$ oder zusammen mit $\overline B$. Beide Wege addierst du. Das Ergebnis $P(A)$ heisst **totale Wahrscheinlichkeit**.
+T Oft ist $P_B(A)$ bekannt und $P_A(B)$ gesucht. Dann gehst du **rückwärts**: erst $P(A\cap B)$, dann $P(A)$, dann teilen. Diese Umkehrung heisst Satz von **Bayes**.
+K Beides zusammen: $P(B)\cdot P_B(A)$.
+K $P(A)$: beide Wege addieren.
+K Rückwärts: gesuchter Weg durch alle Wege zu $A$.
+E Beides zusammen :: $P(B)=0{,}4$ und $P_B(A)=0{,}7$: $P(A\cap B)=0{,}4\cdot 0{,}7=0{,}28$
+D Multiplikationssatz :: Formel für $P(A\cap B)$ als Wahrscheinlichkeit der Bedingung mal bedingte Wahrscheinlichkeit
+D totale Wahrscheinlichkeit :: $P(A)$ als Summe über alle Fälle, in denen $A$ eintreten kann
+D Satz von Bayes :: Regel, um aus $P_B(A)$ die umgekehrte Wahrscheinlichkeit $P_A(B)$ zu berechnen
+M Multiplikationssatz :: P(A\cap B)=P(B)\cdot P_B(A) :: Gilt immer. Bei unabhängigen Ereignissen ist $P_B(A)=P(A)$.
+M Totale Wahrscheinlichkeit :: P(A)=P(B)\cdot P_B(A)+P(\overline B)\cdot P_{\overline B}(A) :: Zwei Wege: über $B$ und über $\overline B$.
+M Satz von Bayes :: P_A(B)=\frac{P(B)\cdot P_B(A)}{P(A)} :: $P(A)$ berechnest du mit der totalen Wahrscheinlichkeit.
+B Ein Krankheitstest :: $1\,\%$ der Personen sind krank. Der Test ist bei $90\,\%$ der Kranken positiv, aber auch bei $5\,\%$ der Gesunden. Eine Person testet positiv. Wie wahrscheinlich ist sie krank? :: rund $15\,\%$
+B> Krank und positiv. :: 0{,}01\cdot 0{,}9=0{,}009
+B> Gesund und positiv. :: 0{,}99\cdot 0{,}05=0{,}0495
+B> Alle Positiven. :: 0{,}009+0{,}0495=0{,}0585
+B> Anteil der Kranken daran. :: \frac{0{,}009}{0{,}0585}\approx 0{,}154
+S Beide Wege addieren
+N $P(B)=0{,}4$; $P_B(A)=0{,}7$; $P_{\overline B}(A)=0{,}3$. Über $B$: $0{,}4\cdot 0{,}7=0{,}28$. Über $\overline B$: $0{,}6\cdot 0{,}3=0{,}18$.
+N Zusammen ist $P(A)=0{,}28+0{,}18=$ **$0{,}46$**. Die $0{,}7$ und die $0{,}3$ darfst du nicht direkt addieren. Sie haben verschiedene Bedingungen.
+Q# $P(B)=0{,}2$ und $P_B(A)=0{,}6$. Wie gross ist $P(A\cap B)$? :: 0.12 ! $0{,}2\cdot 0{,}6=0{,}12$.
+P# $P(B)=0{,}2$; $P_B(A)=0{,}6$; $P_{\overline B}(A)=0{,}1$. Wie gross ist $P(A)$? :: 0.2 ! $0{,}12+0{,}8\cdot 0{,}1=0{,}2$.
+S Rückwärts
+N Mit den Zahlen von oben: $P(A)=0{,}46$, und davon kommen $0{,}28$ über $B$. Also $P_A(B)=\frac{0{,}28}{0{,}46}\approx 0{,}61$.
+N Vorwärts war $P_B(A)=0{,}7$. Beide Zahlen beantworten **verschiedene Fragen**.
+Q# $P(A\cap B)=0{,}12$ und $P(A)=0{,}2$. Wie gross ist $P_A(B)$? :: 0.6 ! $0{,}12:0{,}2=0{,}6$.
+P# Maschine 1 macht $60\,\%$ der Teile mit $2\,\%$ Ausschuss, Maschine 2 macht $40\,\%$ mit $3\,\%$ Ausschuss. Ein Teil ist Ausschuss. Wie wahrscheinlich kommt es von Maschine 1? :: 1/2 ! $0{,}6\cdot 0{,}02=0{,}012$ und $0{,}4\cdot 0{,}03=0{,}012$: beide Wege sind gleich wahrscheinlich.
+S Warum der Test täuscht
+N Stell dir $10\,000$ Personen vor, $1\,\%$ sind krank: $100$ Kranke und $9900$ Gesunde. Positiv sind $90$ Kranke und $5\,\%$ von $9900$, also $495$ Gesunde.
+N Unter den $585$ Positiven sind nur $90$ krank. Weil die Krankheit **selten** ist, sind die vielen Gesunden trotz kleinem Fehler in der Überzahl.
+Q Ein Test ist bei $90\,\%$ der Kranken und bei $5\,\%$ der Gesunden positiv. Zuerst testest du eine Gruppe mit $1\,\%$ Kranken, dann eine mit $50\,\%$ Kranken. Was passiert mit $P_{\text{positiv}}(\text{krank})$?
++ Sie wird viel grösser
+- Sie bleibt gleich
+- Sie wird kleiner
+! Jetzt gibt es viel weniger Gesunde, die falsch positiv sein können: $\frac{0{,}45}{0{,}475}\approx 0{,}95$.
+P# Von $1000$ Personen sind $20$ krank. Alle Kranken testen positiv, dazu $80$ Gesunde. Wie wahrscheinlich ist eine positiv getestete Person krank? :: 1/5 ! $\frac{20}{20+80}=\frac15$.
+W $P(A)$ liegt immer zwischen $P_B(A)$ und $P_{\overline B}(A)$ oder ist gleich einem der beiden. :: $P(A)$ ist ein gewichteter Mittelwert der beiden.
+W Du kennst nur $P(B)$, $P_B(A)$ und $P_{\overline B}(A)$. Für $P_A(B)$ brauchst du dann auch den Weg über $\overline B$. :: Im Nenner stehen alle Wege zu $A$.
+F $P(A)=P_B(A)+P_{\overline B}(A)$ :: Jede bedingte Wahrscheinlichkeit muss zuerst mit ihrer Bedingung multipliziert werden.
+F Ist ein Test bei $90\,\%$ der Kranken positiv, sind $90\,\%$ der Positiven krank. :: Das verwechselt $P_{\text{krank}}(\text{positiv})$ mit $P_{\text{positiv}}(\text{krank})$.
+C Der Satz, mit dem du eine bedingte Wahrscheinlichkeit umkehrst, heisst Satz von ___. :: Bayes :: Ein englischer Name mit B.
+Z $P(B)=0{,}5$; $P_B(A)=0{,}8$; $P_{\overline B}(A)=0{,}2$. Wie gross ist $P_A(B)$?
++ $0{,}8$
+- $0{,}5$
+- $0{,}4$
+! $0{,}4:(0{,}4+0{,}1)=0{,}8$.
+X An $30\,\%$ der Tage regnet es. Bei Regen ist der Bus mit $0{,}5$ zu spät, sonst mit $0{,}1$. Wie gross ist $P(\text{zu spät})$?
++ $0{,}22$
+- $0{,}6$
+- $0{,}3$
+! $0{,}3\cdot 0{,}5+0{,}7\cdot 0{,}1=0{,}15+0{,}07$.
+X An $30\,\%$ der Tage regnet es. Bei Regen ist der Bus mit $0{,}5$ zu spät, sonst mit $0{,}1$. Heute ist er zu spät. Wie wahrscheinlich regnet es?
++ $\frac{15}{22}$
+- $\frac{1}{2}$
+- $\frac{3}{10}$
+! $0{,}15$ von insgesamt $0{,}22$.
+X $P(B)=0{,}25$ und $P(A\cap B)=0{,}2$. Wie gross ist $P_B(A)$?
++ $0{,}8$
+- $0{,}05$
+- $0{,}45$
+! $0{,}2:0{,}25=0{,}8$.
+X Was brauchst du, um $P(A)$ zu berechnen, wenn $P_B(A)$ und $P_{\overline B}(A)$ bekannt sind?
++ $P(B)$
+- $P_A(B)$
+- nichts weiter
+! Mit $P(B)$ kennst du auch $P(\overline B)=1-P(B)$ und damit beide Gewichte.
+FIG 2.1 0 :: Zwei Pfade enden bei $A$, einer über $B$ und einer über $\overline B$. Die Zahlen der zweiten Stufe hängen davon ab, was auf der ersten Stufe eingetreten ist.
+FIG 2.2 1 :: Du weisst: $A$ ist eingetreten. Nur die getönten Felder zählen noch. Gesucht ist, welchen Anteil das gelbe Feld daran hat.
+TPL 2:t6 2:t7 2:t8 1:h1 2:h1 2:h2 2:h3 2:h4

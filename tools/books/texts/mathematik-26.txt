@@ -1,0 +1,174 @@
+# Grenzwert und Stetigkeit anschaulich | 🎯
+SUM Verstehen, was es heisst, dass f(x) gegen einen Wert strebt, und wann ein Graph an einer Stelle stetig ist.
+SRC Serlo – Grenzwertbetrachtung | https://de.serlo.org/mathe/1599/grenzwertbetrachtung
+SRC Serlo – Stetigkeit | https://de.serlo.org/mathe/1597/stetigkeit
+LIC CC BY-SA 4.0
+
+== Was ist ein Grenzwert?
+FROM 1
+HOOK Nicht wo du ankommst zählt, sondern worauf du zuläufst.
+GOAL Du erklärst mit Tabelle und Graph, was ein Grenzwert ist, auch von links und von rechts.
+T Der **Grenzwert** beschreibt, welchem Wert sich $f(x)$ nähert, wenn $x$ einer Stelle $x_0$ immer näher kommt. Man schreibt $\lim_{x \to x_0} f(x)$ und liest: «Limes von $f(x)$ für $x$ gegen $x_0$».
+T Der Funktionswert bei $x_0$ selbst spielt dabei keine Rolle. Er darf sogar fehlen. Nur die Werte **in der Nähe** zählen.
+T Du kannst dich von zwei Seiten nähern. Von links ($x<x_0$) entsteht der **linksseitige** Grenzwert $\lim_{x \to x_0^-} f(x)$, von rechts der **rechtsseitige** $\lim_{x \to x_0^+} f(x)$. Sind beide gleich, existiert der Grenzwert. Sind sie verschieden, existiert er nicht.
+T Auch $x \to \infty$ ist möglich: Was geschieht mit $f(x)$, wenn $x$ immer grösser wird?
+K Der Grenzwert fragt nach den Nachbarn, nicht nach dem Punkt selbst.
+K Links gleich rechts: Der Grenzwert existiert.
+K Für $x \to \infty$ nähert sich $\frac{1}{x}$ der $0$.
+E Zahlen einsetzen :: $f(x)=\frac{x^2}{x^3-1}$: $f(10)\approx 0{,}1$, $f(100)\approx 0{,}01$, $f(1000)\approx 0{,}001$. Vermutung: $\lim_{x \to \infty} f(x)=0$.
+D Grenzwert :: Wert, dem sich $f(x)$ beliebig nähert, wenn $x$ gegen eine Stelle oder gegen unendlich geht
+D linksseitiger Grenzwert :: Wert, dem sich $f(x)$ nähert, wenn $x$ von kleineren Zahlen her kommt
+D rechtsseitiger Grenzwert :: Wert, dem sich $f(x)$ nähert, wenn $x$ von grösseren Zahlen her kommt
+D Definitionslücke :: Stelle, an der die Funktion nicht definiert ist
+M Wann der Grenzwert existiert :: \lim_{x\to x_0^-}f(x)=\lim_{x\to x_0^+}f(x)=L \;\Rightarrow\; \lim_{x\to x_0}f(x)=L :: Beide Seiten müssen auf dieselbe Zahl $L$ führen.
+S Immer näher heran
+N $f(x)=\frac{x^2-1}{x-1}$ ist bei $x=1$ nicht definiert. Die Nachbarn: $f(0{,}9)=1{,}9$, $f(0{,}99)=1{,}99$, $f(1{,}01)=2{,}01$, $f(1{,}1)=2{,}1$.
+N Von beiden Seiten nähern sich die Werte der $2$. Also ist $\lim_{x \to 1} f(x)=2$, obwohl $f(1)$ **fehlt**.
+Q Bei einer Funktion gilt $f(2{,}9)=5{,}8$, $f(2{,}99)=5{,}98$, $f(3{,}01)=6{,}02$, $f(3{,}1)=6{,}2$. Welchen Grenzwert vermutest du für $x \to 3$?
++ $6$
+- $3$
+- $5{,}8$
+! Von unten und von oben kommen die Werte der $6$ näher.
+P Die Werte von $f$ nähern sich für $x \to 3$ von beiden Seiten der $6$. Nun erfährst du: $f(3)=10$. Was gilt für den Grenzwert?
++ Er bleibt $6$
+- Er ist jetzt $10$
+- Er existiert nicht mehr
+! Der Wert an der Stelle selbst zählt nicht.
+S Von links und von rechts
+N Die Funktion $f(x)=-1$ für $x<0$ und $f(x)=1$ für $x>0$ macht bei $0$ einen **Sprung**. Links ist der Grenzwert $-1$, rechts $1$. Darum existiert $\lim_{x \to 0} f(x)$ nicht.
+N Bei $\frac{1}{x}$ werden die Werte rechts von $0$ beliebig gross: $\frac{1}{0{,}01}=100$. Links werden sie beliebig stark negativ. Man schreibt $\lim_{x \to 0^+}\frac{1}{x}=\infty$ und $\lim_{x \to 0^-}\frac{1}{x}=-\infty$. Unendlich ist **keine Zahl**, sondern beschreibt das Verhalten.
+Q# $f(x)=x$ für $x \leq 2$ und $f(x)=x+3$ für $x>2$. Wie gross ist der rechtsseitige Grenzwert bei $2$? :: 5 ! Rechts gilt $x+3$, also nähert man sich $2+3$.
+P# $f(x)=x$ für $x \leq 2$ und $f(x)=x+3$ für $x>2$. Wie gross ist der linksseitige Grenzwert bei $2$? :: 2 ! Links gilt $f(x)=x$.
+P Bei $2$ ist der linksseitige Grenzwert von $f$ gleich $2$, der rechtsseitige gleich $5$, und $f(2)=2$. Was folgt für $\lim_{x \to 2} f(x)$?
++ Er existiert nicht
+- Er ist $2$, weil $f(2)=2$ ist
+- Er ist $3{,}5$, die Mitte
+! Die beiden Seiten führen auf verschiedene Werte.
+S Weit hinaus
+N Für $x=10, 100, 1000$ ist $\frac{1}{x}=0{,}1$, $0{,}01$, $0{,}001$. Der Bruch wird beliebig klein: $\lim_{x \to \infty}\frac{1}{x}=0$.
+N Darum nähert sich $5+\frac{2}{x}$ der Zahl $5$. Der Graph läuft immer näher an der **waagrechten** Geraden auf der Höhe $5$.
+Q# Bestimme $\lim_{x \to \infty}\left(4-\frac{3}{x}\right)$. :: 4 ! $\frac{3}{x}$ geht gegen $0$.
+P Was macht $x^2$ für $x \to \infty$?
++ Es wächst über jede Grenze
+- Es nähert sich einer festen Zahl
+- Es nähert sich der $0$
+! Man schreibt $\lim_{x \to \infty}x^2=\infty$.
+W Ein Grenzwert kann an einer Definitionslücke existieren. :: Die Funktion muss bei $x_0$ nicht definiert sein.
+W Sind links- und rechtsseitiger Grenzwert verschieden, existiert der Grenzwert nicht. :: Dann gibt es keinen gemeinsamen Zielwert.
+F Der Grenzwert bei $x_0$ ist immer gleich $f(x_0)$. :: $f(x_0)$ kann anders sein oder fehlen.
+F $\lim_{x \to \infty}\frac{1}{x}=0$ heisst, dass $\frac{1}{x}$ irgendwann null wird. :: Der Bruch kommt der $0$ beliebig nahe, erreicht sie aber nie.
+C Nähert sich $x$ der Stelle von kleineren Zahlen her, heisst der Grenzwert ___. :: linksseitig | linksseitiger | linksseitiger Grenzwert :: Kleinere Zahlen liegen auf dieser Seite der Zahlengeraden.
+Z Wie liest man $\lim_{x \to 4} f(x)$?
++ Grenzwert von $f(x)$ für $x$ gegen $4$
+- Funktionswert von $f$ an der Stelle $4$
+- grösster Wert von $f(x)$ bis $x=4$
+! $x$ nähert sich der $4$, ohne sie erreichen zu müssen.
+Z Welchem Wert nähert sich $2+\frac{1}{x}$ für $x \to \infty$?
++ $2$
+- $3$
+- $0$
+! $\frac{1}{x}$ geht gegen $0$.
+X $f(x)=3$ für $x<1$ und $f(x)=3x$ für $x>1$. Was ist $\lim_{x \to 1} f(x)$?
++ $3$
+- Er existiert nicht, weil $f(1)$ fehlt
+- $1$
+! Links $3$, rechts $3\cdot 1=3$. Beide Seiten stimmen überein.
+X Was gilt für $\frac{1}{x}$, wenn $x$ von links gegen $0$ geht?
++ Die Werte gehen gegen $-\infty$
+- Die Werte gehen gegen $\infty$
+- Die Werte gehen gegen $0$
+! Zum Beispiel $\frac{1}{-0{,}001}=-1000$.
+X Der Graph hat bei $x=2$ ein Loch auf der Höhe $7$ und einen einzelnen Punkt $(2 \mid 1)$. Wie gross ist $\lim_{x \to 2} f(x)$?
++ $7$
+- $1$
+- $4$
+! Die Nachbarpunkte laufen auf die Höhe $7$ zu.
+X Welche Aussage beschreibt einen Grenzwert richtig?
++ $f(x)$ kommt dem Wert beliebig nahe
+- $f(x)$ erreicht den Wert an genau einer Stelle
+- $f(x)$ ist nie grösser als der Wert
+! Ob der Wert erreicht oder überschritten wird, spielt keine Rolle.
+FIG 1.4 0
+FIG 1.2 1 :: Von links kommst du auf einer anderen Höhe an als von rechts. Hier existiert der Grenzwert nicht. Der einzelne Punkt bei $0$ ändert daran nichts.
+FIG 1.6 2
+TPL 1:t1 1:t2 1:t3 1:t4 1:h2
+
+== Stetigkeit: zeichnen ohne Absetzen
+FROM 2
+HOOK Kannst du den Graphen in einem Zug zeichnen?
+GOAL Du erklärst Stetigkeit anschaulich und prüfst sie an einer Stelle.
+T Anschaulich heisst eine Funktion **stetig**, wenn ihr Graph keine Sprünge macht. Auf einem Intervall ohne Lücken kannst du ihn in einem Zug zeichnen, ohne den Stift abzusetzen.
+T Genauer: $f$ ist **stetig an der Stelle $x_0$**, wenn drei Zahlen gleich sind: der linksseitige Grenzwert, der rechtsseitige Grenzwert und der Funktionswert $f(x_0)$.
+T Stimmt eine davon nicht überein, ist $f$ dort unstetig. Das kann ein **Sprung** sein oder ein einzelner verschobener Punkt.
+T Geprüft werden nur Stellen im Definitionsbereich. $\frac{1}{x}$ ist bei $0$ gar nicht definiert. Darum ist diese Funktion an jeder Stelle ihres Definitionsbereichs stetig, obwohl der Graph zwei Äste hat.
+K Stetig an $x_0$: links $=$ rechts $=f(x_0)$.
+K Kleine Änderung von $x$, kleine Änderung von $f(x)$.
+K Polynome, $\sin$, $\cos$, $e^x$, $\ln$, Wurzel und Betrag sind stetig, wo sie definiert sind.
+E Unstetig durch einen Punkt :: $f(x)=x$ für $x \neq 1$ und $f(1)=5$: Der Grenzwert bei $1$ ist $1$, aber $f(1)=5$.
+D stetig an einer Stelle :: links- und rechtsseitiger Grenzwert sind gleich dem Funktionswert
+D Unstetigkeitsstelle :: Stelle im Definitionsbereich, an der die Funktion nicht stetig ist
+D Sprungstelle :: Unstetigkeitsstelle, an der links- und rechtsseitiger Grenzwert verschieden sind
+M Stetigkeit an der Stelle $x_0$ :: \lim_{x\to x_0^-}f(x)=\lim_{x\to x_0^+}f(x)=f(x_0) :: Alle drei Werte müssen vorhanden und gleich sein.
+B Zahl so wählen, dass es passt :: $f(x)=2x+1$ für $x \leq 3$ und $f(x)=x+q$ für $x>3$. Für welches $q$ ist $f$ bei $3$ stetig? :: $q=4$
+B> Linksseitiger Grenzwert und Funktionswert. :: 2\cdot 3+1=7
+B> Rechtsseitiger Grenzwert. :: 3+q
+B> Gleichsetzen. :: 3+q=7
+B> Auflösen. :: q=4
+S Sprung oder kein Sprung?
+N $f(x)=x$ für $x \leq 1$ und $f(x)=x+1$ für $x>1$. Links und im Punkt ist der Wert $1$, rechts beginnt es bei $2$. Der Graph **springt**.
+N Ein Alltagsbeispiel: Das Porto eines Briefs springt bei bestimmten Gewichten. Die Temperatur im Freien dagegen ändert sich **ohne Sprung**.
+Q $f(x)=x^2$ für $x \leq 2$ und $f(x)=2x$ für $x>2$. Ist $f$ bei $2$ stetig?
++ Ja, beide Seiten führen auf $4$
+- Nein, denn es gibt zwei Formeln
+- Nein, rechts ergibt sich $2$
+! $2^2=4$, $2\cdot 2=4$ und $f(2)=4$.
+P# $f(x)=3x$ für $x \leq 2$ und $f(x)=x+q$ für $x>2$. Für welches $q$ ist $f$ stetig? :: 4 ! $6=2+q$.
+P Der Graph hat bei $x=5$ einen hohlen Punkt auf Höhe $2$ und einen vollen auf Höhe $6$. Was ist $f(5)$?
++ $6$
+- $2$
+- nicht definiert
+! Der volle Punkt gehört dazu, der hohle nicht.
+S Der einzelne Punkt
+N $f(x)=0$ für $x \neq 0$ und $f(0)=1$. Links und rechts ist der Grenzwert $0$. Der Funktionswert ist aber $1$. Also ist $f$ bei $0$ **unstetig**.
+N Zum Nachdenken: Stetig heisst auch, dass $f(x)$ beliebig nahe bei $f(x_0)$ bleibt, wenn $x$ nur **nahe genug** bei $x_0$ liegt. Das ist die Idee hinter der strengen Definition mit $\varepsilon$ und $\delta$.
+Q Bei $x_0=4$ sind beide einseitigen Grenzwerte $3$, und $f(4)=3$. Was gilt?
++ $f$ ist bei $4$ stetig
+- $f$ hat bei $4$ einen Sprung
+- $f$ ist bei $4$ nicht definiert
+! Alle drei Werte stimmen überein.
+P# $f(x)=x+2$ für $x \neq 1$ und $f(1)=w$. Für welches $w$ ist $f$ stetig? :: 3 ! Der Grenzwert bei $1$ ist $1+2$.
+W $f(x)=|x|$ ist bei $0$ stetig. :: Der Graph hat dort eine Spitze, aber keinen Sprung.
+W An einer Sprungstelle existiert der Grenzwert nicht. :: Links und rechts sind verschieden.
+F Jede Funktion mit zwei Formeln ist unstetig. :: Passen die Stücke am Übergang zusammen, ist sie stetig.
+F Existiert der Grenzwert bei $x_0$, ist $f$ dort sicher stetig. :: Auch der Funktionswert muss damit übereinstimmen.
+C Sind links- und rechtsseitiger Grenzwert an einer Stelle verschieden, macht der Graph dort einen ___. :: Sprung :: Du müsstest den Stift absetzen.
+O Ordne die Prüfung auf Stetigkeit bei $x_0$ :: linksseitigen Grenzwert bestimmen :: rechtsseitigen Grenzwert bestimmen :: mit dem Funktionswert $f(x_0)$ vergleichen
+Z Welche Grösse ändert sich sprunghaft?
++ die Anzahl Personen in einem Raum
+- die Höhe einer wachsenden Pflanze
+- die Temperatur eines abkühlenden Tees
+! Eine Person mehr oder weniger ist immer ein ganzer Schritt.
+X Wann ist $f$ an der Stelle $x_0$ stetig?
++ wenn beide einseitigen Grenzwerte gleich $f(x_0)$ sind
+- wenn $f(x_0)$ definiert ist
+- wenn beide einseitigen Grenzwerte gleich sind
+! Die beiden anderen Bedingungen genügen für sich allein nicht.
+X $f(x)=x^2+1$ für $x \leq 1$ und $f(x)=ax$ für $x>1$. Für welches $a$ ist $f$ stetig?
++ $a=2$
+- $a=1$
+- $a=0$
+! Links $1+1=2$, rechts $a\cdot 1$.
+X Welche Funktion ist bei $x=0$ unstetig?
++ $f(x)=1$ für $x \geq 0$, $f(x)=0$ für $x<0$
+- $f(x)=x$ für $x \geq 0$, $f(x)=0$ für $x<0$
+- $f(x)=x^2$ für $x \geq 0$, $f(x)=-x$ für $x<0$
+! Nur hier sind die Seiten verschieden: links $0$, rechts $1$.
+X $f(x)=2x$ für $x \neq 3$ und $f(3)=5$. Was gilt bei $x=3$?
++ Grenzwert $6$, unstetig
+- Grenzwert $5$, stetig
+- Kein Grenzwert, unstetig
+! Die Nachbarn laufen auf $6$ zu, der Punkt liegt aber auf $5$.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1 :: Rund um $0$ liegen alle Werte auf der $x$-Achse, nur der Punkt bei $0$ selbst sitzt auf Höhe $1$. Im Bild heisst die Funktion $g$.
+TPL 2:t5 2:t6 2:t7 2:t8 2:h1 2:h3

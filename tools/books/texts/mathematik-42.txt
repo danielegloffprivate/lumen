@@ -1,0 +1,182 @@
+# Den Wertebereich bestimmen | 📏
+SUM Alle möglichen Funktionswerte finden: am Graphen, am Term, mit Extremstellen und mit dem Verhalten am Rand.
+SRC Serlo – Wertemenge | https://de.serlo.org/mathe/1655/wertemenge
+LIC CC BY-SA 4.0
+
+== Welche Werte kommen vor?
+FROM 1
+HOOK Der Definitionsbereich fragt: Was darf hinein? Der Wertebereich fragt: Was kommt heraus?
+GOAL Du bestimmst den Wertebereich von Parabeln, verschobenen und gestreckten Grundfunktionen.
+T Der **Wertebereich** $W$ (auch Wertemenge oder Bildmenge) enthält genau die Zahlen, die als Funktionswert wirklich vorkommen. Am Graphen liest du ihn auf der **$y$-Achse** ab: alle Höhen, die der Graph erreicht.
+T Merke dir die Grundfunktionen: $x^2$ und $|x|$ und $\sqrt{x}$ haben $W=[0;\infty[$. $x^3$, $\ln(x)$ und jede schräge Gerade haben $W=\mathbb{R}$. $e^x$ hat $W=]0;\infty[$. $\sin(x)$ und $\cos(x)$ haben $W=[-1;1]$.
+T Eine Parabel in der **Scheitelform** $a(x-d)^2+e$ hat den Scheitelpunkt $(d \mid e)$. Ist $a>0$, ist $e$ der kleinste Wert: $W=[e;\infty[$. Ist $a<0$, ist $e$ der grösste: $W=]-\infty;e]$.
+K Wertebereich: auf der $y$-Achse ablesen.
+K Verschieben nach links oder rechts ändert $W$ nicht.
+K Strecken und senkrechtes Verschieben rechnest du bei den Grenzen mit.
+E Verschobene Parabel :: $x^2+1$ hat $W=[1;\infty[$. $-3(x-3)^2+4$ hat $W=]-\infty;4]$.
+D Wertebereich :: Menge aller Funktionswerte, die wirklich angenommen werden
+D Definitionsbereich :: Menge aller Zahlen, die man einsetzen darf
+D Zielmenge :: Menge, in der alle Funktionswerte liegen; sie darf grösser sein als der Wertebereich
+D Scheitelpunkt :: tiefster oder höchster Punkt einer Parabel
+M Parabel, nach oben offen :: W=[e;\infty[ :: Für $f(x)=a(x-d)^2+e$ mit $a>0$.
+M Sinuswelle :: W=[d-a;\,d+a] :: Für $f(x)=a\sin(x)+d$ mit $a>0$.
+B Scheitelform herstellen :: Bestimme $W$ von $f(x)=x^2-6x+11$. :: $W=[2;\infty[$
+B> Quadratisch ergänzen: Hälfte von $6$ ist $3$. :: x^2-6x+9+2
+B> Als Quadrat schreiben. :: (x-3)^2+2
+B> Scheitelpunkt ablesen. :: S(3\mid 2)
+B> Der Faktor vor dem Quadrat ist positiv, also nach oben offen. :: W=[2;\infty[
+S Parabeln
+N $f(x)=(x-1)^2-4$ hat den tiefsten Punkt $(1 \mid -4)$. Alle Höhen **ab $-4$** kommen vor: $W=[-4;\infty[$.
+N Die Zahl $d$ verschiebt nur nach links oder rechts. Für $W$ zählen das Vorzeichen von $a$ und **die Zahl $e$**.
+Q Welchen Wertebereich hat $f(x)=-2(x+5)^2+3$?
++ $]-\infty;3]$
+- $[3;\infty[$
+- $]-\infty;-5]$
+! $a=-2$ ist negativ: Der Scheitelpunkt $(-5 \mid 3)$ ist der höchste Punkt.
+P# Der Wertebereich von $f(x)=x^2+4x$ ist $[m;\infty[$. Wie gross ist $m$? :: -4 ! $x^2+4x=(x+2)^2-4$.
+P Gehört $5$ zum Wertebereich von $f(x)=7-x^2$?
++ Ja, denn $7-x^2=5$ ist lösbar
+- Nein, denn $5$ ist nicht der Scheitelwert
+- Nein, denn $5$ ist kleiner als $7$
+! $x^2=2$ hat die Lösungen $\pm\sqrt{2}$.
+S Andere Grundfunktionen
+N Bei $4\sin(x)+1$ wird $[-1;1]$ zuerst auf $[-4;4]$ **gestreckt** und dann um $1$ nach oben **verschoben**: $W=[-3;5]$.
+N Bei $e^x-2$ rutscht die untere Grenze von $0$ auf $-2$. Sie wird nie erreicht, darum zeigt die Klammer **nach aussen**: $W=]-2;\infty[$.
+Q Welchen Wertebereich hat $f(x)=\sqrt{x}+6$?
++ $[6;\infty[$
+- $]6;\infty[$
+- $[0;\infty[$
+! $\sqrt{0}+6=6$ wird erreicht.
+P# Wie gross ist der grösste Wert von $3\cos(x)-8$? :: -5 ! $3\cdot 1-8$.
+P Welche Funktion hat den Wertebereich $\mathbb{R}$?
++ $f(x)=\ln(x)$
+- $f(x)=e^x$
+- $f(x)=x^4$
+! Der Logarithmus nimmt jeden Wert an, auch negative.
+W $x^2$ und $(x-9)^2$ haben denselben Wertebereich. :: Verschieben nach rechts ändert die Höhen nicht.
+W Der Wertebereich einer konstanten Funktion besteht aus einer einzigen Zahl. :: $f(x)=5$ hat $W=\{5\}$.
+F Der Wertebereich von $\sin(x)$ ist $[0;1]$. :: Der Sinus wird auch negativ: $[-1;1]$.
+F $|x|-3$ hat den Wertebereich $[0;\infty[$. :: Die Spitze liegt auf der Höhe $-3$: $[-3;\infty[$.
+C Den Wertebereich liest man auf der ___-Achse ab. :: y :: Gesucht sind Höhen.
+Z Welchen Wertebereich hat $f(x)=x^2-10$?
++ $[-10;\infty[$
+- $[10;\infty[$
+- $\mathbb{R}$
+! Kleinster Wert bei $x=0$.
+Z Welche Zahl gehört nicht zum Wertebereich von $e^x$?
++ $0$
+- $0{,}001$
+- $1$
+! $e^x$ kommt der $0$ nahe, erreicht sie aber nicht.
+X Bestimme $W$ von $f(x)=5-2\sin(x)$.
++ $[3;7]$
+- $[-2;5]$
+- $[4;6]$
+! $2\sin(x)$ liegt zwischen $-2$ und $2$.
+X Bestimme $W$ von $f(x)=x^2-8x+20$.
++ $[4;\infty[$
+- $[20;\infty[$
+- $[-4;\infty[$
+! $(x-4)^2+4$.
+X Welche Funktion hat $W=]-\infty;0]$?
++ $f(x)=-|x|$
+- $f(x)=-e^x$
+- $f(x)=-x^3$
+! $-e^x$ erreicht die $0$ nicht, $-x^3$ nimmt alle Werte an.
+X Was ändert sich am Wertebereich von $f$, wenn man $f(x)+4$ bildet?
++ Alle Werte werden um $4$ grösser
+- Nichts, es ändert sich nur $D$
+- Alle Werte werden mit $4$ multipliziert
+! Der Graph rückt um $4$ nach oben.
+FIG 1.1 0
+FIG 1.6 intro
+FIG 1.7 1
+TPL 1:t1 1:t3 1:t6 1:h2
+
+== Mit Extremstellen und Rändern
+FROM 1
+HOOK Gipfel, Täler und das, was am Rand geschieht: Mehr brauchst du nicht.
+GOAL Du bestimmst den Wertebereich mit der Ableitung, den Randwerten und Grenzwerten.
+T Kennst du den Graphen nicht, suchst du die Stellen, an denen die grössten und kleinsten Werte liegen können. Im Innern sind das bei ableitbaren Funktionen die Stellen mit $f'(x)=0$. Dort ist die Tangente waagrecht.
+T Dazu kommen die **Ränder** des Definitionsbereichs. Gehört der Rand dazu, berechnest du den Funktionswert. Sonst bestimmst du den Grenzwert, auch für $x \to \pm\infty$.
+T Auf einem Intervall ohne Lücke nimmt eine stetige Funktion alle Werte zwischen zwei Funktionswerten an. Darum genügen der **kleinste** und der **grösste** Wert.
+T Hat der Graph eine Lücke oder eine waagrechte Asymptote, kann ein Wert fehlen. Dann hilft die Frage: Für welche $y$ ist $f(x)=y$ lösbar?
+K Kandidaten: $f'(x)=0$, Ränder, Grenzwerte.
+K Immer Funktionswerte vergleichen, nicht Stellen.
+K Nicht erreichter Grenzwert: Klammer zeigt nach aussen.
+E Mit Grenzwert :: $\frac{1}{x^2+1}$ hat den grössten Wert $1$ bei $x=0$ und geht aussen gegen $0$: $W=]0;1]$.
+D Extremstelle :: Stelle $x$, an der ein Hoch- oder Tiefpunkt liegt
+D Extremwert :: Funktionswert an einer Extremstelle
+D Randwert :: Funktionswert am Ende des Definitionsbereichs
+B Auf einem Intervall :: Bestimme $W$ von $f(x)=x^3-3x$ auf $[-2;3]$. :: $W=[-2;18]$
+B> Ableiten und null setzen. :: f'(x)=3x^2-3=0
+B> Stellen berechnen. :: x=-1,\ x=1
+B> Funktionswerte dort. :: f(-1)=2,\ f(1)=-2
+B> Randwerte. :: f(-2)=-2,\ f(3)=18
+B> Kleinsten und grössten Wert wählen. :: W=[-2;18]
+S Ableitung und Randwerte
+N Ein Hochpunkt im Innern ist nicht immer der höchste Punkt. Im Beispiel $x^3-3x$ auf $[-2;3]$ ist der Hochpunkt auf Höhe $2$, am rechten **Rand** ist der Wert aber $18$.
+N Auf ganz $\mathbb{R}$ hat $x^3-3x$ den Wertebereich $\mathbb{R}$, denn die Werte gehen gegen $-\infty$ und $+\infty$.
+Q $f$ ist auf $[0;4]$ stetig, hat dort nur den Tiefpunkt $(1 \mid -2)$ und $f(0)=1$, $f(4)=6$. Was ist $W$?
++ $[-2;6]$
+- $[1;6]$
+- $[0;4]$
+! Kleinster Wert $-2$, grösster Wert $6$.
+P# $f(x)=x^2-2x$ auf $[0;5]$: Wie gross ist der grösste Wert? :: 15 ! $f(0)=0$, $f(1)=-1$, $f(5)=25-10=15$.
+P# $f(x)=x^2-2x$ auf $[0;5]$: Wie gross ist der kleinste Wert? :: -1 ! $f'(x)=2x-2=0$ bei $x=1$, und $f(1)=-1$.
+S Grenzwerte am Rand
+N $f(x)=2x\cdot e^x$ hat die Ableitung $2e^x(1+x)$. Sie ist null bei $x=-1$. Dort ist $f(-1)=-\frac{2}{e}\approx -0{,}74$ der **Tiefpunkt**.
+N Links geht $f(x)$ gegen $0$, rechts gegen $\infty$. Also $W=[-\frac{2}{e};\infty[$.
+Q $f$ ist auf $\mathbb{R}$ stetig, hat als einzigen Extrempunkt den Hochpunkt $(2 \mid 9)$ und geht auf beiden Seiten gegen $1$. Was ist $W$?
++ $]1;9]$
+- $[1;9]$
+- $]-\infty;9]$
+! Der Graph steigt links von $1$ her bis $9$ und fällt dann wieder Richtung $1$. Die $1$ wird nicht erreicht.
+P Welchen Wertebereich hat $f(x)=\frac{4}{x^2+2}$?
++ $]0;2]$
+- $[0;2]$
+- $]0;4]$
+! Grösster Wert $\frac{4}{2}=2$ bei $x=0$, aussen Grenzwert $0$.
+S Ein Wert fehlt
+N $f(x)=\frac{1}{x}+3$: Setze $y=\frac{1}{x}+3$, also $x=\frac{1}{y-3}$. Das klappt für jedes $y$ **ausser $3$**. Also $W=\mathbb{R}\setminus\{3\}$.
+N $3$ ist hier die Höhe der waagrechten Asymptote. Verlass dich aber nicht darauf: Manche Graphen **schneiden** ihre Asymptote, und dann gehört die Höhe dazu.
+Q Welche Zahl fehlt im Wertebereich von $f(x)=\frac{2x+1}{x}$?
++ $2$
+- $0$
+- $1$
+! $f(x)=2+\frac{1}{x}$, und $\frac{1}{x}$ ist nie $0$.
+P# $f(x)=\frac{5}{x-1}-4$ nimmt jeden Wert an ausser einem. Welchen? :: -4 ! $\frac{5}{x-1}$ ist nie $0$.
+W Auf einem Intervall mit Rändern muss man die Randwerte prüfen. :: Dort können der grösste und der kleinste Wert liegen.
+W $f(x)=x^3+x$ hat den Wertebereich $\mathbb{R}$. :: Die Funktion ist stetig und geht gegen $-\infty$ und $+\infty$.
+F Der höchste Hochpunkt gibt immer den grössten Wert. :: Am Rand oder im Unendlichen können grössere Werte vorkommen.
+F Die Extremstelle $x=7$ ist die obere Grenze des Wertebereichs. :: Gefragt ist der Funktionswert $f(7)$, nicht die Stelle.
+C An einer Extremstelle im Innern ist die erste Ableitung ___. :: 0 | null :: Die Tangente ist waagrecht.
+O Ordne die Schritte auf einem Intervall $[a;b]$ :: $f'(x)=0$ lösen :: Funktionswerte an diesen Stellen berechnen :: $f(a)$ und $f(b)$ berechnen :: kleinsten und grössten Wert als Intervall schreiben
+Z Was vergleichst du, um $W$ auf $[a;b]$ zu finden?
++ Funktionswerte an den Kandidaten
+- Ableitungen an den Rändern
+- Abstände der Extremstellen
+! $W$ besteht aus Funktionswerten.
+X Bestimme $W$ von $f(x)=x^2+1$ auf $[-1;3]$.
++ $[1;10]$
+- $[2;10]$
+- $[1;\infty[$
+! $f(0)=1$, $f(-1)=2$ und $f(3)=10$.
+X Bestimme $W$ von $f(x)=x^4-2x^2$ auf $\mathbb{R}$.
++ $[-1;\infty[$
+- $[0;\infty[$
+- $\mathbb{R}$
+! $f'(x)=4x^3-4x=0$ bei $0$ und $\pm 1$. $f(\pm 1)=-1$ ist der kleinste Wert.
+X Bestimme $W$ von $f(x)=12x-x^3$ auf $[0;3]$.
++ $[0;16]$
+- $[0;9]$
+- $[9;16]$
+! $f'(x)=12-3x^2=0$ bei $x=2$: $f(2)=16$. Ränder: $f(0)=0$, $f(3)=9$.
+X Welchen Wertebereich hat $f(x)=e^{-x^2}$?
++ $]0;1]$
+- $]0;\infty[$
+- $[-1;1]$
+! Grösster Wert $e^0=1$ bei $x=0$, aussen Grenzwert $0$.
+FIG 1.2 0 :: Ein anderes Beispiel, auf $[-4;3]$: Nur dieses Stück zählt. Höchster und tiefster Punkt legen $W$ auf der $y$-Achse fest.
+FIG 1.3 1
+TPL 1:t2 1:t4 1:t5 1:h1 1:h3 1:h4

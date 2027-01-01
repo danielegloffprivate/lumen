@@ -1,0 +1,238 @@
+# Der Ergebnisbaum | 🌳
+SUM Mehrstufige Zufallsexperimente als Ergebnisbaum zeichnen und mit Produktregel und Summenregel berechnen.
+SRC Serlo – Baumdiagramm und Pfadregeln | https://de.serlo.org/mathe/1721/baumdiagramm-und-pfadregeln
+SRC Serlo – Pfadregeln | https://de.serlo.org/mathe/189811/pfadregeln
+SRC Serlo – Mehrstufige Zufallsexperimente | https://de.serlo.org/mathe/156048/mehrstufige-zufallsexperimente
+LIC CC BY-SA 4.0
+
+== Den Baum zeichnen und lesen
+FROM 1 2 3
+HOOK Entlang eines Weges: mal. Verschiedene Wege: plus. Mehr Regeln brauchst du nicht.
+GOAL Du zeichnest einen Ergebnisbaum und berechnest Wahrscheinlichkeiten mit den Pfadregeln.
+T Passieren mehrere Zufallsversuche nacheinander, heisst das **mehrstufiges Zufallsexperiment**. Jeder Versuch ist eine **Stufe**. Zweimal eine Münze werfen hat zwei Stufen.
+T Der **Ergebnisbaum** zeigt alle Abläufe. Von jedem Punkt geht für jeden möglichen Ausgang ein **Ast** weg. An den Ast schreibst du seine Wahrscheinlichkeit. Ein Weg vom Start bis ans Ende heisst **Pfad** und steht für ein Ergebnis.
+T **Produktregel**: Die Wahrscheinlichkeit eines Pfades ist das Produkt der Zahlen an seinen Ästen. **Summenregel**: Gehören mehrere Pfade zum Ereignis, addierst du ihre Wahrscheinlichkeiten.
+K Entlang eines Pfades: multiplizieren.
+K Mehrere passende Pfade: addieren.
+K Die Äste an einem Punkt geben zusammen $1$.
+E Zweimal Münze :: $P(\text{zuerst Kopf, dann Zahl})=\frac12\cdot\frac12=\frac14$
+D Ergebnisbaum :: Bild mit Punkten und Ästen, das alle Abläufe eines mehrstufigen Zufallsexperiments zeigt; auch Baumdiagramm
+D Stufe :: einer der Versuche, die nacheinander ablaufen
+D Ast :: Linie von einem Punkt zum nächsten, beschriftet mit einer Wahrscheinlichkeit
+D Pfad :: ein ganzer Weg vom Start bis zu einem Ende des Baums; er steht für ein Ergebnis
+M Produktregel :: P(\text{Pfad})=p_1\cdot p_2\cdot\ldots\cdot p_k :: Alle Zahlen an den Ästen des Pfades multiplizieren.
+M Summenregel :: P(E)=P(\text{Pfad }1)+P(\text{Pfad }2)+\ldots :: Alle Pfade addieren, die zum Ereignis $E$ gehören.
+M Äste an einem Punkt :: p_1+p_2+\ldots+p_m=1 :: Gute Kontrolle beim Zeichnen.
+B Glücksrad zweimal drehen :: Ein Rad zeigt Rot mit $0{,}3$ und Blau mit $0{,}7$. Du drehst zweimal. Wie wahrscheinlich ist genau einmal Rot? :: $0{,}42$
+B> Passende Pfade suchen. :: RB\text{ und }BR
+B> Jeden Pfad multiplizieren. :: 0{,}3\cdot 0{,}7=0{,}21,\quad 0{,}7\cdot 0{,}3=0{,}21
+B> Die Pfade addieren. :: 0{,}21+0{,}21=0{,}42
+S Den Baum aufstellen
+N Frag zuerst: Wie viele Stufen gibt es, und welche Ausgänge hat jede Stufe? Bei zwei Würfen mit «Sechs» oder «keine Sechs» hat jeder Punkt **zwei Äste** mit $\frac16$ und $\frac56$.
+N Die Äste müssen alles abdecken und dürfen sich nicht überschneiden. Du brauchst nicht sechs Äste, wenn dich nur die Sechs interessiert. Der Baum hat dann $2\cdot 2=4$ Pfade.
+Q An einem Punkt gehen drei Äste weg. Zwei haben $0{,}2$ und $0{,}5$. Was steht am dritten?
++ $0{,}3$
+- $0{,}7$
+- $0{,}1$
+! $1-0{,}2-0{,}5=0{,}3$.
+P# Ein Rad mit $3$ Farben wird zweimal gedreht. Wie viele Pfade hat der Baum? :: 9 ! $3\cdot 3=9$.
+P Du würfelst und achtest nur auf gerade und ungerade. Welche Äste brauchst du pro Stufe?
++ zwei Äste mit je $\frac12$
+- sechs Äste mit je $\frac12$
+- zwei Äste mit je $\frac16$
+! Je drei von sechs Zahlen sind gerade und ungerade.
+S Entlang des Pfades
+N Zwei Würfe mit dem Würfel. Zweimal Sechs: $\frac16\cdot\frac16=\frac{1}{36}$. Keine Sechs: $\frac56\cdot\frac56=\frac{25}{36}$.
+N Du multiplizierst, weil du einen **Anteil von einem Anteil** nimmst: In einem Sechstel der Fälle kommt zuerst eine Sechs, und davon wieder in einem Sechstel.
+Q# Ein Rad zeigt Gewinn mit $0{,}2$. Du drehst zweimal. Wie wahrscheinlich gewinnst du beide Male? :: 0.04 ! $0{,}2\cdot 0{,}2=0{,}04$.
+P# Ein Rad zeigt Gewinn mit $0{,}2$. Du drehst zweimal. Wie wahrscheinlich ist zuerst Gewinn, dann kein Gewinn? :: 0.16 ! $0{,}2\cdot 0{,}8=0{,}16$.
+S Pfade addieren
+N Genau eine Sechs in zwei Würfen: Es passen «Sechs, keine» und «keine, Sechs». Jeder Pfad hat $\frac{5}{36}$, zusammen sind das $\frac{10}{36}=\frac{5}{18}$.
+N Zur Kontrolle: **Alle Pfade zusammen geben $1$**, hier $\frac{1}{36}+\frac{10}{36}+\frac{25}{36}$.
+Q# Ein Rad zeigt Gewinn mit $0{,}4$. Du drehst zweimal. Wie wahrscheinlich gewinnst du genau einmal? :: 0.48 ! $2\cdot 0{,}4\cdot 0{,}6=0{,}48$.
+P Zwei faire Münzen. Wie wahrscheinlich zeigen beide dasselbe?
++ $\frac12$
+- $\frac14$
+- $\frac13$
+! KK und ZZ haben je $\frac14$. Beide Pfade passen.
+W Alle Pfade eines Baums haben zusammen die Wahrscheinlichkeit $1$. :: Einer der Abläufe tritt sicher ein.
+W Ein längerer Pfad ist nie wahrscheinlicher als sein Anfang. :: Du multiplizierst mit Zahlen, die höchstens $1$ sind.
+F Entlang eines Pfades addierst du die Wahrscheinlichkeiten. :: Entlang eines Pfades multiplizierst du.
+F Alle Äste im ganzen Baum geben zusammen $1$. :: Das gilt nur für die Äste, die vom selben Punkt weggehen.
+C Entlang eines Pfades musst du die Wahrscheinlichkeiten ___. :: multiplizieren | malrechnen :: Das sagt die Produktregel.
+O Bringe die Schritte in Ordnung :: Stufen und Ausgänge festlegen :: Baum zeichnen und Äste beschriften :: passende Pfade markieren :: jeden markierten Pfad multiplizieren :: die Ergebnisse addieren
+Z Ein Rad zeigt A mit $0{,}6$ und B mit $0{,}4$. Wie wahrscheinlich ist bei zwei Drehungen zweimal B?
++ $0{,}16$
+- $0{,}8$
+- $0{,}24$
+! $0{,}4\cdot 0{,}4=0{,}16$.
+X Zuerst wirfst du eine faire Münze, dann einen fairen Würfel. Wie wahrscheinlich ist Kopf und danach eine Zahl über $4$?
++ $\frac16$
+- $\frac56$
+- $\frac14$
+! $\frac12\cdot\frac26=\frac16$.
+X Wann addierst du im Baum?
++ Wenn mehrere Pfade zum Ereignis gehören
+- Wenn ein Pfad mehrere Stufen hat
+- Wenn die Äste verschiedene Zahlen haben
+! Das ist die Summenregel.
+X Ein Rad zeigt $1$, $2$ oder $3$ mit $0{,}5$; $0{,}3$; $0{,}2$. Zwei Drehungen. Wie wahrscheinlich ist die Summe $3$?
++ $0{,}30$
+- $0{,}15$
+- $0{,}20$
+! $(1;2)$ und $(2;1)$ haben je $0{,}15$.
+X Zwei Räder werden gedreht. Rad 1 gewinnt mit $0{,}5$, Rad 2 mit $0{,}2$. Wie wahrscheinlich gewinnt genau eines?
++ $0{,}5$
+- $0{,}7$
+- $0{,}1$
+! $0{,}5\cdot 0{,}8+0{,}5\cdot 0{,}2=0{,}4+0{,}1$.
+FIG 1.5 0
+FIG 1.3 1
+FIG 1.1 2 :: Zwei Münzwürfe, gesucht ist genau einmal Kopf. Beide gelben Pfade passen, darum zählst du sie zusammen.
+TPL 1:t1
+
+== Ziehen ohne Zurücklegen
+FROM 1 3
+HOOK Was weg ist, kann nicht noch einmal gezogen werden. Darum ändern sich die Zahlen am Baum.
+GOAL Du beschriftest den Baum beim Ziehen ohne Zurücklegen richtig und rechnest damit.
+T Ziehst du eine Kugel und legst sie zurück, ist beim nächsten Zug alles wie vorher. Die Äste haben auf jeder Stufe dieselben Zahlen. Das heisst **mit Zurücklegen**.
+T Legst du sie nicht zurück, liegt eine Kugel weniger in der Urne. Der **Nenner** wird um $1$ kleiner. Auch der **Zähler** der gezogenen Farbe wird um $1$ kleiner. Das heisst **ohne Zurücklegen**.
+T Die Zahlen auf der zweiten Stufe hängen also vom ersten Zug ab. Es sind **bedingte Wahrscheinlichkeiten**. Die Pfadregeln bleiben gleich.
+T Zwei Kugeln auf einmal ziehen ist dasselbe wie zweimal nacheinander ohne Zurücklegen.
+K Ohne Zurücklegen: Nenner immer eins kleiner.
+K Zähler nur bei der gezogenen Sorte eins kleiner.
+K Gleichzeitig ziehen = ohne Zurücklegen.
+E Lose :: $20$ Lose, $5$ Treffer, zwei ziehen: $P(\text{zwei Treffer})=\frac{5}{20}\cdot\frac{4}{19}=\frac{1}{19}$
+D mit Zurücklegen :: Das Gezogene kommt wieder zurück; die Wahrscheinlichkeiten bleiben gleich.
+D ohne Zurücklegen :: Das Gezogene bleibt draussen; die Wahrscheinlichkeiten ändern sich nach jedem Zug.
+D Urne :: Gefäss mit Kugeln, aus dem blind gezogen wird
+M Zweimal dieselbe Sorte :: P=\frac{r}{n}\cdot\frac{r-1}{n-1} :: $r$ Kugeln dieser Sorte unter $n$ Kugeln, ohne Zurücklegen.
+M Genau eine von zweien :: P=2\cdot\frac{r}{n}\cdot\frac{s}{n-1} :: $r$ rote und $s$ blaue Kugeln, $n=r+s$. Beide Reihenfolgen sind gleich wahrscheinlich.
+B Zwei Kugeln :: In einer Urne sind $8$ rote und $2$ blaue Kugeln. Du ziehst zwei ohne Zurücklegen. Wie wahrscheinlich sind sie verschiedenfarbig? :: $\frac{16}{45}$
+B> Zuerst rot, dann blau. :: \frac{8}{10}\cdot\frac29=\frac{16}{90}
+B> Zuerst blau, dann rot. :: \frac{2}{10}\cdot\frac89=\frac{16}{90}
+B> Beide Pfade addieren. :: \frac{32}{90}=\frac{16}{45}
+S Die zweite Stufe beschriften
+N $5$ schwarze und $3$ weisse Socken. Ist die erste schwarz, bleiben $4$ schwarze und $3$ weisse: Die Äste sind $\frac47$ und $\frac37$.
+N Ist die erste weiss, bleiben $5$ schwarze und $2$ weisse: $\frac57$ und $\frac27$. **Jedes Paar gibt zusammen $1$.**
+Q In einer Urne sind $4$ rote und $6$ grüne Kugeln. Die erste gezogene ist grün und bleibt draussen. Wie wahrscheinlich ist die zweite rot?
++ $\frac49$
+- $\frac39$
+- $\frac{4}{10}$
+! Es sind noch alle $4$ roten da, aber nur noch $9$ Kugeln.
+P# In einer Urne sind $4$ rote und $6$ grüne Kugeln. Die erste gezogene ist rot und bleibt draussen. Wie wahrscheinlich ist die zweite auch rot? :: 1/3 ! $\frac39=\frac13$.
+S Mit dem Baum rechnen
+N Zwei Socken von oben, gleiche Farbe: schwarz-schwarz $\frac58\cdot\frac47=\frac{20}{56}$, weiss-weiss $\frac38\cdot\frac27=\frac{6}{56}$. Zusammen $\frac{26}{56}=\frac{13}{28}$.
+N **Kürze erst am Ende**. Mit demselben Nenner lassen sich die Pfade leicht addieren.
+Q# In einer Urne sind $3$ rote und $3$ blaue Kugeln. Du ziehst zwei ohne Zurücklegen. Wie wahrscheinlich sind beide rot? :: 1/5 ! $\frac36\cdot\frac25=\frac15$.
+P# In einer Urne sind $3$ rote und $3$ blaue Kugeln. Du ziehst zwei ohne Zurücklegen. Wie wahrscheinlich sind die zwei Kugeln verschiedenfarbig? :: 3/5 ! $2\cdot\frac36\cdot\frac35=\frac35$.
+P# In einer Urne sind $3$ rote und $3$ blaue Kugeln. Du ziehst zwei **mit** Zurücklegen. Wie wahrscheinlich sind beide rot? :: 1/4 ! $\frac12\cdot\frac12=\frac14$.
+W Beim Ziehen ohne Zurücklegen hängt die zweite Stufe von der ersten ab. :: Es fehlt die Kugel, die schon gezogen wurde.
+W Mit Zurücklegen sind die beiden Züge unabhängig. :: Die Urne ist vor jedem Zug gleich gefüllt.
+F Ohne Zurücklegen wird auf der zweiten Stufe jeder Zähler um $1$ kleiner. :: Nur der Zähler der gezogenen Farbe.
+F Zwei Kugeln gleichzeitig ziehen ist dasselbe wie mit Zurücklegen. :: Dieselbe Kugel kann nicht zweimal dabei sein, also ohne Zurücklegen.
+C Liegt beim zweiten Zug eine Kugel weniger in der Urne, wurde ___ Zurücklegen gezogen. :: ohne :: Die erste Kugel bleibt draussen.
+Z $10$ Lose, davon $4$ Gewinne. Du ziehst zwei. Wie wahrscheinlich sind beides Gewinne?
++ $\frac{4}{10}\cdot\frac39$
+- $\frac{4}{10}\cdot\frac{4}{10}$
+- $\frac{4}{10}\cdot\frac49$
+! Nach dem ersten Gewinn bleiben $3$ Gewinne in $9$ Losen.
+X $6$ Batterien, $2$ sind leer. Du nimmst zwei. Wie wahrscheinlich sind beide voll?
++ $\frac25$
+- $\frac49$
+- $\frac23$
+! $\frac46\cdot\frac35=\frac{12}{30}$.
+X $6$ Batterien, $2$ sind leer. Du nimmst zwei. Wie wahrscheinlich ist genau eine leer?
++ $\frac{8}{15}$
+- $\frac{4}{15}$
+- $\frac49$
+! $2\cdot\frac26\cdot\frac45=\frac{16}{30}$. Ein einzelner Pfad gibt nur $\frac{4}{15}$.
+X In einer Urne ist $1$ rote und sind $5$ blaue Kugeln. Wie wahrscheinlich ziehst du ohne Zurücklegen zweimal rot?
++ $0$
+- $\frac{1}{36}$
+- $\frac{1}{30}$
+! Nach dem ersten Zug ist keine rote Kugel mehr da.
+X Woran erkennst du im Baum, dass ohne Zurücklegen gezogen wurde?
++ Die Nenner werden von Stufe zu Stufe kleiner
+- Die Äste an einem Punkt geben weniger als $1$
+- Es gibt auf jeder Stufe einen Ast weniger
+! Die Anzahl Kugeln nimmt ab. Die Summe an jedem Punkt bleibt $1$.
+FIG 1.2 0 :: Hier sind $8$ rote und $2$ blaue Kugeln in der Urne. Welche Farbe im zweiten Zug fehlt, hängt vom ersten Zug ab. Findest du die Zahl beim Fragezeichen?
+TPL 1:t2 1:t3 1:t4
+
+== Lange Bäume geschickt nutzen
+FROM 1 2
+HOOK Mindestens eine Sechs in drei Würfen: sieben Pfade rechnen oder nur einen? Du hast die Wahl.
+GOAL Du rechnest mit drei Stufen, nutzt das Gegenereignis und zeichnest Bäume, die früh enden.
+T Bei drei Stufen mit je zwei Ausgängen hat der Baum $2^3=8$ Pfade. Du musst sie nicht alle zeichnen. Überleg zuerst, **welche Pfade passen**. Das ist ein verkürzter Baum.
+T Bei **«mindestens eins»** hilft das Gegenereignis «keins». Dazu gehört nur ein einziger Pfad. Also: $1$ minus Wahrscheinlichkeit von «keins».
+T Manche Experimente hören früher auf, zum Beispiel sobald du gewinnst. Dann **endet** der Pfad dort. Die Pfade sind verschieden lang, aber alle zusammen geben immer noch $1$.
+K Genau eins von drei: drei Pfade, einer pro Platz.
+K Mindestens eins: $1$ minus keins.
+K Ist das Spiel zu Ende, endet auch der Pfad.
+E Mindestens eine Sechs :: Drei Würfe: $1-\left(\frac56\right)^3=1-\frac{125}{216}=\frac{91}{216}\approx 0{,}42$
+D verkürzter Baum :: Ergebnisbaum, in dem nur die Pfade gezeichnet sind, die du brauchst
+D mindestens eins :: eins oder mehr; das Gegenteil ist «keins»
+D höchstens eins :: keins oder genau eins
+M Mindestens eins :: P(\text{mindestens eins})=1-P(\text{keins}) :: Spart bei vielen Stufen am meisten Arbeit.
+M Keins in $n$ gleichen Versuchen :: P(\text{keins})=(1-p)^n :: $p$ ist die Wahrscheinlichkeit für einen Treffer. Die Versuche sind unabhängig.
+B Drei Kugeln ziehen :: In einer Urne sind $6$ rote und $4$ blaue Kugeln. Du ziehst drei ohne Zurücklegen. Wie wahrscheinlich ist genau eine blaue? :: $\frac12$
+B> Ein passender Pfad: blau, rot, rot. :: \frac{4}{10}\cdot\frac69\cdot\frac58=\frac{120}{720}=\frac16
+B> Die blaue Kugel kann auch an zweiter oder dritter Stelle kommen. :: \frac{6\cdot 4\cdot 5}{720}=\frac16,\quad\frac{6\cdot 5\cdot 4}{720}=\frac16
+B> Alle drei Pfade addieren. :: 3\cdot\frac16=\frac12
+S Drei Stufen
+N Du triffst beim Werfen mit $0{,}5$ und wirfst dreimal. Dreimal Treffer: $0{,}5^3=0{,}125$.
+N Genau ein Treffer: TNN, NTN und NNT. Jeder Pfad hat $0{,}125$, zusammen sind das **$0{,}375$**. T heisst Treffer, N heisst nicht getroffen.
+Q# Ein Rad zeigt Gewinn mit $0{,}1$. Du drehst dreimal. Wie wahrscheinlich gewinnst du nie? :: 0.729 ! $0{,}9^3=0{,}729$.
+P# In einer Urne sind $4$ rote und $2$ blaue Kugeln. Du ziehst drei ohne Zurücklegen. Wie wahrscheinlich sind alle rot? :: 1/5 ! $\frac46\cdot\frac35\cdot\frac24=\frac{24}{120}$.
+P Wie viele Pfade gehören bei vier Münzwürfen zu «genau einmal Kopf»?
++ $4$
+- $1$
+- $8$
+! Kopf kann an erster, zweiter, dritter oder vierter Stelle stehen.
+S Mindestens eins
+N Ein Gerät fällt pro Tag mit $0{,}2$ aus, jeder Tag ist unabhängig. Mindestens ein Ausfall in zwei Tagen: $1-0{,}8^2=$ **$0{,}36$**.
+N Falsch wäre $0{,}2+0{,}2=0{,}4$. So zählst du die Fälle mit zwei Ausfällen doppelt.
+Q# Eine faire Münze wird dreimal geworfen. Wie wahrscheinlich ist mindestens einmal Kopf? :: 7/8 ! $1-\left(\frac12\right)^3=\frac78$.
+P# Du triffst mit $0{,}6$ und wirfst zweimal. Wie wahrscheinlich triffst du mindestens einmal? :: 0.84 ! $1-0{,}4^2=0{,}84$.
+S Pfade, die früh enden
+N Du würfelst, bis eine Sechs kommt, aber höchstens dreimal. Nach einer Sechs ist Schluss. Die Pfade sind: $6$; nicht–$6$; nicht–nicht–$6$; nicht–nicht–nicht.
+N Genau zwei Würfe brauchst du mit $\frac56\cdot\frac16=\frac{5}{36}$. Nach der ersten Sechs zeichnest du **keinen Ast mehr**.
+Q Du würfelst bis zur ersten Sechs. Wie wahrscheinlich kommt sie genau beim dritten Wurf?
++ $\frac56\cdot\frac56\cdot\frac16$
+- $\frac16\cdot\frac16\cdot\frac16$
+- $3\cdot\frac16$
+! Zweimal keine Sechs, dann eine Sechs. Nur dieser eine Pfad passt.
+P# Zwei Teams spielen, bis eines zwei Sätze gewonnen hat. Team A gewinnt jeden Satz mit $0{,}6$. Wie wahrscheinlich ist nach zwei Sätzen Schluss? :: 0.52 ! AA: $0{,}36$. BB: $0{,}16$. Zusammen $0{,}52$.
+W Das Gegenereignis von «mindestens ein Treffer» ist «kein Treffer». :: Entweder gibt es gar keinen oder wenigstens einen.
+W Auch in einem Baum mit verschieden langen Pfaden geben alle Pfade zusammen $1$. :: Jeder Ablauf endet an genau einem Ende.
+F «Höchstens ein Treffer» ist dasselbe wie «genau ein Treffer». :: «Kein Treffer» gehört auch dazu.
+F Bei Gewinnchance $0{,}5$ gewinnst du in zwei Versuchen sicher mindestens einmal. :: $1-0{,}5^2=0{,}75$.
+C «Mindestens einmal» berechnest du mit dem ___. :: Gegenereignis :: Rechne zuerst «keinmal».
+Z Ein Los gewinnt mit $0{,}3$. Du hast drei unabhängige Lose. Wie berechnest du «mindestens ein Gewinn»?
++ $1-0{,}7^3$
+- $1-0{,}3^3$
+- $3\cdot 0{,}3$
+! «Kein Gewinn» hat die Wahrscheinlichkeit $0{,}7^3$.
+X Ein Rad zeigt Gewinn mit $0{,}2$. Drei Drehungen. Wie wahrscheinlich ist genau ein Gewinn?
++ $0{,}384$
+- $0{,}128$
+- $0{,}488$
+! $3\cdot 0{,}2\cdot 0{,}8^2=0{,}384$. Ein Pfad allein gibt $0{,}128$.
+X Ein Rad zeigt Gewinn mit $0{,}2$. Du drehst, bis du gewinnst, höchstens zweimal. Wie wahrscheinlich gewinnst du?
++ $0{,}36$
+- $0{,}40$
+- $0{,}04$
+! $0{,}2+0{,}8\cdot 0{,}2=0{,}36$.
+X Team A gewinnt jeden Satz mit $0{,}5$. Gespielt wird auf zwei Gewinnsätze. Wie wahrscheinlich gibt es drei Sätze?
++ $0{,}5$
+- $0{,}25$
+- $0{,}75$
+! Nach zwei Sätzen steht es unentschieden bei AB oder BA: $0{,}25+0{,}25$.
+X In einer Urne sind $5$ rote und $3$ blaue Kugeln. Du ziehst zwei ohne Zurücklegen. Wie wahrscheinlich ist mindestens eine blaue?
++ $\frac{9}{14}$
+- $\frac{5}{14}$
+- $\frac{3}{4}$
+! Keine blaue: $\frac58\cdot\frac47=\frac{5}{14}$. Das Gegenteil ist $\frac{9}{14}$.
+FIG 1.0 2
+TPL 1:t5 1:t6 1:h1 1:h2 1:h4

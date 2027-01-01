@@ -306,7 +306,7 @@ B> Wendepunkt, denn $f''$ wechselt bei $0$ das Vorzeichen. :: f(0)=-2
 S Vom Ergebnis zum Graphen
 N Für $f(x)=(x-2)\,e^x$ zeichnest du die Nullstelle $(2 \mid 0)$, den Tiefpunkt $(1 \mid -2{,}72)$ und den Wendepunkt $(0 \mid -2)$ ein. Links ist die $x$-Achse **Asymptote**.
 N Von links kommt der Graph knapp unter der $x$-Achse, fällt bis zum Tiefpunkt und steigt dann steil durch die Nullstelle.
-Q Warum verläuft dieser Graph links unterhalb der $x$-Achse?
+Q Warum verläuft der Graph von $f(x)=(x-2)\,e^x$ links unterhalb der $x$-Achse?
 + Für $x<2$ ist $(x-2)\,e^x$ negativ
 - Für $x<2$ ist $e^x$ negativ
 - Weil die Asymptote $y=-2$ ist
@@ -325,7 +325,7 @@ S Ein Bruch von Anfang bis Ende
 N $f(x)=\frac{4x}{x^2+1}$ ist ungerade, hat die Nullstelle $0$ und die Asymptote $y=0$. Die Quotientenregel gibt $f'(x)=\frac{4(x^2+1)-4x\cdot 2x}{(x^2+1)^2}=\frac{4-4x^2}{(x^2+1)^2}$.
 N Ein Bruch ist null, wenn der **Zähler** null ist: $4-4x^2=0$, also $x=\pm 1$. Mit Testwerten: Tiefpunkt $(-1 \mid -2)$ und Hochpunkt $(1 \mid 2)$.
 N Die zweite Ableitung ist $f''(x)=\frac{8x(x^2-3)}{(x^2+1)^3}$. Wendestellen sind $0$ und $\pm\sqrt{3}$.
-Q Wie verläuft dieser Graph rechts vom Hochpunkt $(1 \mid 2)$?
+Q $f(x)=\frac{4x}{x^2+1}$ hat den Hochpunkt $(1 \mid 2)$. Wie verläuft der Graph rechts davon?
 + Er fällt und nähert sich der $x$-Achse
 - Er fällt und schneidet die $x$-Achse
 - Er steigt gegen unendlich

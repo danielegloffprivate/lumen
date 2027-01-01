@@ -1,0 +1,228 @@
+# Die Additionstheoreme | ➕
+SUM Sinus, Kosinus und Tangens einer Summe oder Differenz von Winkeln berechnen, die Formeln am Bild herleiten und auf doppelte Winkel anwenden.
+SRC Serlo – Sinus, Kosinus und Tangens | https://de.serlo.org/mathe/1565/sinus-kosinus-und-tangens
+SRC Grund-Wissen – Trigonometrische Funktionen | https://www.grund-wissen.de/mathematik/analysis/elementare-funktionen/trigonometrische-funktionen.html
+LIC CC BY-SA 4.0
+
+== Sinus und Kosinus einer Summe
+FROM 1
+HOOK $\sin 30^\circ+\sin 60^\circ$ ist grösser als $1$. Also kann es nicht $\sin 90^\circ$ sein. Was gilt dann?
+GOAL Du berechnest Sinus und Kosinus von Summen und Differenzen mit den Additionstheoremen.
+T Den Sinus darfst du **nicht** auf eine Summe verteilen: $\sin(\alpha+\beta)$ ist im Allgemeinen nicht $\sin\alpha+\sin\beta$. Die richtigen Regeln heissen **Additionstheoreme**. Ein Theorem ist ein bewiesener Lehrsatz.
+T Beim Sinus mischen sich die Funktionen: $\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$. Das Zeichen in der Mitte ist **dasselbe** wie in der Klammer.
+T Beim Kosinus bleiben sie unter sich: $\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta$. Das Zeichen in der Mitte ist das **andere** als in der Klammer.
+K Sinus: gemischte Produkte, gleiches Zeichen.
+K Kosinus: Kosinus mal Kosinus und Sinus mal Sinus, umgekehrtes Zeichen.
+K Die Formeln gelten für alle Winkel.
+E Probe :: $\sin(30^\circ+60^\circ)=\frac12\cdot\frac12+\frac{\sqrt3}{2}\cdot\frac{\sqrt3}{2}=\frac14+\frac34=1$
+D Additionstheoreme :: Formeln für Winkelfunktionen einer Summe oder Differenz von Winkeln
+D Theorem :: bewiesener Lehrsatz
+D Argument :: das, worauf die Funktion angewendet wird, zum Beispiel $\alpha+\beta$ in $\sin(\alpha+\beta)$
+M Sinus der Summe und der Differenz :: \sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta :: Oben gehört zu oben, unten zu unten.
+M Kosinus der Summe und der Differenz :: \cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta :: Aus plus wird minus und umgekehrt.
+B Ein neuer exakter Wert :: Berechne $\sin 75^\circ$ exakt. :: $\frac{\sqrt6+\sqrt2}{4}$
+B> In bekannte Winkel zerlegen. :: 75^\circ=45^\circ+30^\circ
+B> Additionstheorem für den Sinus. :: \sin 45^\circ\cos 30^\circ+\cos 45^\circ\sin 30^\circ
+B> Werte einsetzen und zusammenfassen. :: \frac{\sqrt2}{2}\cdot\frac{\sqrt3}{2}+\frac{\sqrt2}{2}\cdot\frac12=\frac{\sqrt6+\sqrt2}{4}
+S Die Formel einsetzen
+N $\cos 75^\circ=\cos(45^\circ+30^\circ)=\cos 45^\circ\cos 30^\circ-\sin 45^\circ\sin 30^\circ=\frac{\sqrt6-\sqrt2}{4}$.
+N Das sind rund $0{,}26$. Das **Minus** passt: $75^\circ$ ist grösser als $45^\circ$, also ist der Kosinus kleiner.
+Q Wie lautet $\sin(60^\circ-45^\circ)$ nach dem Additionstheorem?
++ $\sin 60^\circ\cos 45^\circ-\cos 60^\circ\sin 45^\circ$
+- $\cos 60^\circ\cos 45^\circ+\sin 60^\circ\sin 45^\circ$
+- $\sin 60^\circ\cos 45^\circ+\cos 60^\circ\sin 45^\circ$
+! Beim Sinus gemischte Produkte und dasselbe Zeichen wie in der Klammer.
+P# Berechne exakt: $\cos 15^\circ$. :: (sqrt(6)+sqrt(2))/4 ! $\cos(45^\circ-30^\circ)=\cos 45^\circ\cos 30^\circ+\sin 45^\circ\sin 30^\circ$.
+P# $\alpha$ und $\beta$ sind spitz, $\sin\alpha=\frac35$, $\cos\alpha=\frac45$, $\sin\beta=\frac{5}{13}$, $\cos\beta=\frac{12}{13}$. Wie gross ist $\sin(\alpha+\beta)$? :: 56/65 ! $\frac{36}{65}+\frac{20}{65}$.
+S Rückwärts lesen
+N Steht $\sin 50^\circ\cos 20^\circ-\cos 50^\circ\sin 20^\circ$ da, erkennst du die **rechte Seite** der Formel. Es ist $\sin(50^\circ-20^\circ)=\sin 30^\circ=\frac12$.
+N So lassen sich zwei Produkte zu einer einzigen Winkelfunktion zusammenfassen.
+Q# Berechne $\cos 70^\circ\cos 10^\circ+\sin 70^\circ\sin 10^\circ$. :: 1/2 ! Das ist $\cos(70^\circ-10^\circ)=\cos 60^\circ$.
+P Vereinfache $\cos 2x\cos x-\sin 2x\sin x$.
++ $\cos 3x$
+- $\cos x$
+- $\sin 3x$
+! Minus in der Mitte bedeutet beim Kosinus plus in der Klammer: $2x+x$.
+W $\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta$ :: Beim Kosinus wechselt das Zeichen.
+W Mit $\beta=90^\circ$ gibt das Additionstheorem $\sin(\alpha+90^\circ)=\cos\alpha$. :: $\sin\alpha\cdot 0+\cos\alpha\cdot 1=\cos\alpha$.
+F $\cos(\alpha+\beta)=\cos\alpha+\cos\beta$ :: Mit $\alpha=\beta=0^\circ$ stünde links $1$ und rechts $2$.
+F $\sin(\alpha-\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$ :: Das ist die Formel für die Summe. Hier steht ein Minus.
+C In der Formel für $\cos(\alpha+\beta)$ steht zwischen den Produkten ein ___. :: Minus :: Vergleiche mit dem Zeichen in der Klammer. Es ist nicht dasselbe.
+Z Welcher Ausdruck ist gleich $\sin(x+30^\circ)$?
++ $\frac{\sqrt3}{2}\sin x+\frac12\cos x$
+- $\frac12\sin x+\frac{\sqrt3}{2}\cos x$
+- $\sin x+\frac12$
+! $\sin x\cos 30^\circ+\cos x\sin 30^\circ$.
+X Berechne $\sin 80^\circ\cos 35^\circ-\cos 80^\circ\sin 35^\circ$.
++ $\frac{\sqrt2}{2}$
+- $\frac12$
+- $\sin 115^\circ$
+! Das ist $\sin(80^\circ-35^\circ)=\sin 45^\circ$.
+X Welche Zerlegung hilft, um $\cos 105^\circ$ exakt zu berechnen?
++ $60^\circ+45^\circ$
+- $100^\circ+5^\circ$
+- $70^\circ+35^\circ$
+! Nur von $60^\circ$ und $45^\circ$ kennst du die exakten Werte.
+X $\alpha$ und $\beta$ sind spitz, $\cos\alpha=\frac35$ und $\cos\beta=\frac{5}{13}$. Wie gross ist $\cos(\alpha+\beta)$?
++ $-\frac{33}{65}$
+- $\frac{63}{65}$
+- $\frac{64}{65}$
+! $\sin\alpha=\frac45$, $\sin\beta=\frac{12}{13}$: $\frac{15}{65}-\frac{48}{65}$.
+X Warum ist $\sin(\alpha+\beta)=\sin\alpha+\sin\beta$ falsch?
++ Für $\alpha=\beta=90^\circ$ stünde da $0=2$
+- Der Sinus einer Summe ist immer null
+- Die Formel gilt nur für stumpfe Winkel
+! Ein einziges Gegenbeispiel widerlegt eine Formel, die für alle Winkel gelten soll.
+FIG 1.0 intro
+TPL 1:t1 1:t2 1:t3 1:t6 1:h1
+
+== Woher die Formeln kommen
+FROM 1
+HOOK Zwei gedrehte Dreiecke übereinander, und die Formeln stehen im Bild.
+GOAL Du leitest die Additionstheoreme am Einheitskreis her und gewinnst daraus die Formeln für die Differenz.
+T Drehst du am Einheitskreis zuerst um $\alpha$ und dann um $\beta$, landest du im Punkt $P$ zum Winkel $\alpha+\beta$. Seine Höhe ist $\sin(\alpha+\beta)$, seine Breite $\cos(\alpha+\beta)$.
+T Fäll von $P$ das **Lot** auf den Schenkel von $\alpha$. Der Fusspunkt heisst $F$. Im Dreieck $OFP$ ist die Hypotenuse $1$. Also ist $OF=\cos\beta$ und $FP=\sin\beta$.
+T Jetzt zerlegst du beide Strecken in waagrechte und senkrechte Teile. $F$ liegt auf der Höhe $\cos\beta\sin\alpha$. Von $F$ nach $P$ kommen $\sin\beta\cos\alpha$ dazu. Zusammen ist das $\sin(\alpha+\beta)$.
+T Für die Differenz setzt du $-\beta$ statt $\beta$ ein. Der Kosinus bleibt dabei gleich, der Sinus wechselt das Vorzeichen.
+K Höhe von $P$: zwei Teile werden addiert.
+K Breite von $P$: Der zweite Teil führt zurück, darum das Minus.
+K Differenz: $\beta$ durch $-\beta$ ersetzen.
+E Breite :: $F$ liegt $\cos\beta\cos\alpha$ rechts. Von dort geht es $\sin\beta\sin\alpha$ nach links zu $P$.
+D Lot :: Strecke, die senkrecht auf einer Geraden steht
+D Schenkel :: einer der beiden Strahlen, die einen Winkel bilden
+D Fusspunkt :: der Punkt, in dem das Lot die Gerade trifft
+M Höhe von $P$ :: \sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta :: Höhe von $F$ plus senkrechter Teil von $FP$.
+M Breite von $P$ :: \cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta :: Breite von $F$ minus waagrechter Teil von $FP$.
+B Von der Summe zur Differenz :: Leite $\sin(\alpha-\beta)$ aus der Formel für die Summe her. :: $\sin\alpha\cos\beta-\cos\alpha\sin\beta$
+B> Die Differenz als Summe schreiben. :: \sin(\alpha-\beta)=\sin(\alpha+(-\beta))
+B> In die Formel für die Summe einsetzen. :: \sin\alpha\cos(-\beta)+\cos\alpha\sin(-\beta)
+B> Gegenwinkel: Kosinus bleibt, Sinus wechselt das Vorzeichen. :: \sin\alpha\cos\beta-\cos\alpha\sin\beta
+S Die Höhe zerlegen
+N Das Dreieck $OFP$ hat bei $F$ einen rechten Winkel, bei $O$ den Winkel $\beta$ und die Hypotenuse $1$. Darum ist $OF=\cos\beta$ und $FP=\sin\beta$.
+N $OF$ steigt unter dem Winkel $\alpha$. Die Höhe von $F$ ist also Hypotenuse mal Sinus: **$\cos\beta\cdot\sin\alpha$**.
+N $FP$ steht senkrecht auf dem Schenkel und ist darum um $\alpha$ gegen die Senkrechte geneigt. Der senkrechte Teil ist $\sin\beta\cdot\cos\alpha$. Das Bild zeigt spitze Winkel, die Formeln gelten aber für alle Winkel.
+Q $P$ liegt auf dem Einheitskreis beim Winkel $\alpha+\beta$. Das Lot von $P$ auf den Schenkel von $\alpha$ trifft ihn in $F$. Wie lang ist die Strecke $OF$ ($O$ Ursprung, $\alpha$ und $\beta$ spitz)?
++ $\cos\beta$
+- $\sin\beta$
+- $\cos\alpha$
+! Im Dreieck $OFP$ ist $OF$ die Ankathete von $\beta$, und die Hypotenuse ist $1$.
+P $P$ liegt auf dem Einheitskreis beim Winkel $\alpha+\beta$. Das Lot von $P$ auf den Schenkel von $\alpha$ trifft ihn in $F$. Was bedeutet der Summand $\cos\alpha\sin\beta$ in der Höhe von $P$?
++ den Höhenunterschied zwischen $F$ und $P$
+- die Höhe des Punktes $F$
+- die Breite des Punktes $F$
+! Es ist der senkrechte Teil der Strecke $FP$ mit der Länge $\sin\beta$.
+S Die Breite und die Differenz
+N $F$ liegt $\cos\alpha\cos\beta$ rechts vom Ursprung. Von $F$ nach $P$ gehst du um $\sin\alpha\sin\beta$ **zurück nach links**. Darum steht beim Kosinus ein Minus.
+N Setzt du $-\beta$ ein, wird aus $\sin\beta$ der Wert $-\sin\beta$. Zwei Minus geben Plus: $\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta$.
+Q $P$ liegt auf dem Einheitskreis beim Winkel $\alpha+\beta$. Das Lot von $P$ auf den Schenkel von $\alpha$ trifft ihn in $F$. Warum steht in der Formel für $\cos(\alpha+\beta)$ ein Minus?
++ Der Weg von $F$ nach $P$ führt nach links
+- Der Weg von $F$ nach $P$ führt nach unten
+- Der Kosinus von $\beta$ ist negativ
+! Die Breite von $P$ ist kleiner als die Breite von $F$.
+P Setze $\beta=\alpha$ in die Formel für $\cos(\alpha-\beta)$ ein. Was erhältst du?
++ $1=\cos^2\alpha+\sin^2\alpha$
+- $0=\cos^2\alpha-\sin^2\alpha$
+- $1=2\cos\alpha\sin\alpha$
+! Links steht $\cos 0^\circ=1$. Rechts entsteht der trigonometrische Pythagoras.
+W $\cos(-\beta)=\cos\beta$ :: Der Gegenwinkel hat dieselbe Breite.
+W Ist $F$ der Fusspunkt des Lots von $P$ auf den Schenkel von $\alpha$ (Scheitel $O$), steht $FP$ senkrecht auf $OF$. :: $FP$ ist das Lot auf den Schenkel von $\alpha$.
+F $P$ liegt auf dem Einheitskreis beim Winkel $\alpha+\beta$, $F$ ist der Fusspunkt des Lots von $P$ auf den Schenkel von $\alpha$. Dann ist die Höhe von $F$ schon $\sin(\alpha+\beta)$. :: Es fehlt noch der senkrechte Teil von $FP$.
+F $\sin(-\beta)=\sin\beta$ :: Der Gegenwinkel liegt gleich weit unten, also $-\sin\beta$.
+C Die Strecke von einem Punkt senkrecht auf eine Gerade heisst ___. :: Lot :: Ein kurzes Wort mit drei Buchstaben.
+O Bringe die Herleitung für $\sin(\alpha+\beta)$ am Einheitskreis in Ordnung ($O$ Ursprung, $F$ Fusspunkt des Lots) :: $P$ zum Winkel $\alpha+\beta$ einzeichnen :: das Lot von $P$ auf den Schenkel von $\alpha$ fällen :: $OF=\cos\beta$ und $FP=\sin\beta$ ablesen :: die senkrechten Teile beider Strecken bestimmen :: beide Teile addieren
+Z Wie kommst du von der Formel für $\alpha+\beta$ zur Formel für $\alpha-\beta$?
++ $\beta$ durch $-\beta$ ersetzen
+- $\alpha$ und $\beta$ vertauschen
+- beide Seiten mit $-1$ multiplizieren
+! Der Kosinus von $-\beta$ bleibt gleich, der Sinus wechselt das Vorzeichen.
+X $P$ liegt auf dem Einheitskreis beim Winkel $\alpha+\beta$. Das Lot von $P$ auf den Schenkel von $\alpha$ trifft ihn in $F$. Wie lang ist $FP$?
++ $\sin\beta$
+- $\sin\alpha$
+- $\sin(\alpha+\beta)$
+! $FP$ ist die Gegenkathete von $\beta$ bei Hypotenuse $1$.
+X $P$ liegt auf dem Einheitskreis beim Winkel $\alpha+\beta$. Das Lot von $P$ auf den Schenkel von $\alpha$ trifft ihn in $F$. Welcher Ausdruck ist die Höhe von $F$ über der $x$-Achse?
++ $\sin\alpha\cos\beta$
+- $\cos\alpha\sin\beta$
+- $\cos\alpha\cos\beta$
+! $OF=\cos\beta$ ist die Hypotenuse, der Winkel zur Waagrechten ist $\alpha$.
+X Was wird aus $\cos\alpha\cos(-\beta)-\sin\alpha\sin(-\beta)$?
++ $\cos\alpha\cos\beta+\sin\alpha\sin\beta$
+- $\cos\alpha\cos\beta-\sin\alpha\sin\beta$
+- $-\cos\alpha\cos\beta+\sin\alpha\sin\beta$
+! $\cos(-\beta)=\cos\beta$ und $\sin(-\beta)=-\sin\beta$.
+X Die Herleitung für $\sin(\alpha+\beta)$ benutzt den Ursprung $O$ und den Punkt $P$ beim Winkel $\alpha+\beta$. Warum ist die Strecke $OP$ gleich $1$?
++ $P$ liegt auf dem Einheitskreis
+- $P$ liegt auf dem Schenkel von $\alpha$
+- $\alpha+\beta$ ist kleiner als $90^\circ$
+! Der Radius des Einheitskreises ist $1$.
+FIG 1.2 0 :: Die Höhe von $P$ ist $\sin(\alpha+\beta)$. Sie besteht aus zwei Stücken: unten bis zur Ecke $F$ auf dem Schenkel, darüber der Rest bis $P$.
+FIG 1.3 1
+
+== Doppelte Winkel und der Tangens
+FROM 2 @ Abschnitt «Additionstheoreme», CC BY-NC-SA 3.0
+HOOK Setz beide Winkel gleich, und du bekommst neue Formeln geschenkt.
+GOAL Du rechnest mit doppelten Winkeln und mit dem Tangens einer Summe.
+T Ist $\beta=\alpha$, wird aus $\alpha+\beta$ der doppelte Winkel $2\alpha$. Aus den Additionstheoremen entstehen die **Doppelwinkelformeln**: $\sin 2\alpha=2\sin\alpha\cos\alpha$ und $\cos 2\alpha=\cos^2\alpha-\sin^2\alpha$.
+T Mit $\sin^2\alpha+\cos^2\alpha=1$ kannst du $\cos 2\alpha$ auch nur mit dem Kosinus oder nur mit dem Sinus schreiben: $2\cos^2\alpha-1$ oder $1-2\sin^2\alpha$.
+T Für den Tangens teilst du $\sin(\alpha+\beta)$ durch $\cos(\alpha+\beta)$. Kürzt du mit $\cos\alpha\cos\beta$, entsteht $\tan(\alpha+\beta)=\frac{\tan\alpha+\tan\beta}{1-\tan\alpha\tan\beta}$. Die Formel gilt nur, wenn alle Tangenswerte existieren und der Nenner **nicht null** ist.
+K $\sin 2\alpha=2\sin\alpha\cos\alpha$, nicht $2\sin\alpha$.
+K $\cos 2\alpha$ gibt es in drei Schreibweisen.
+K Tangens: oben das Zeichen der Klammer, unten das andere.
+E Doppelwinkel :: $\sin\alpha=\frac35$, $\cos\alpha=\frac45$: $\sin 2\alpha=2\cdot\frac35\cdot\frac45=\frac{24}{25}$
+D Doppelwinkelformel :: Additionstheorem mit zwei gleichen Winkeln
+D $\cos^2\alpha$ :: kurze Schreibweise für $(\cos\alpha)^2$
+D Nenner :: die Zahl unter dem Bruchstrich; sie darf nie null sein
+M Sinus des doppelten Winkels :: \sin 2\alpha=2\sin\alpha\cos\alpha :: Aus $\sin(\alpha+\alpha)$.
+M Kosinus des doppelten Winkels :: \cos 2\alpha=\cos^2\alpha-\sin^2\alpha=2\cos^2\alpha-1=1-2\sin^2\alpha :: Wähle die Form, die zu den bekannten Werten passt.
+M Tangens der Summe und der Differenz :: \tan(\alpha\pm\beta)=\frac{\tan\alpha\pm\tan\beta}{1\mp\tan\alpha\tan\beta} :: Oben gehört zu oben, unten zu unten.
+B Eine Gleichung mit doppeltem Winkel :: Löse $\sin 2x=\cos x$ für $0^\circ\le x<360^\circ$. :: $30^\circ$, $90^\circ$, $150^\circ$, $270^\circ$
+B> Doppelwinkelformel einsetzen. :: 2\sin x\cos x=\cos x
+B> Alles auf eine Seite bringen und ausklammern, nicht durch $\cos x$ teilen. :: \cos x\,(2\sin x-1)=0
+B> Erster Faktor null. :: \cos x=0:\ x=90^\circ,\ 270^\circ
+B> Zweiter Faktor null. :: \sin x=\frac12:\ x=30^\circ,\ 150^\circ
+S Der doppelte Winkel
+N $\sin(\alpha+\alpha)=\sin\alpha\cos\alpha+\cos\alpha\sin\alpha$. Das sind zwei gleiche Produkte, also **$2\sin\alpha\cos\alpha$**.
+N Kennst du nur $\cos\alpha=\frac13$, nimmst du $\cos 2\alpha=2\cos^2\alpha-1=\frac29-1=-\frac79$.
+Q# $\sin\alpha=\frac14$. Wie gross ist $\cos 2\alpha$? :: 7/8 ! $1-2\cdot\frac{1}{16}=\frac78$.
+P# $\alpha$ ist spitz und $\sin\alpha=\frac{5}{13}$. Wie gross ist $\sin 2\alpha$? :: 120/169 ! $\cos\alpha=\frac{12}{13}$, also $2\cdot\frac{5}{13}\cdot\frac{12}{13}$.
+P Vereinfache $\cos^2 15^\circ-\sin^2 15^\circ$.
++ $\frac{\sqrt3}{2}$
+- $1$
+- $\frac12$
+! Das ist $\cos 30^\circ$.
+S Der Tangens einer Summe
+N $\tan\alpha=2$ und $\tan\beta=3$: $\tan(\alpha+\beta)=\frac{2+3}{1-2\cdot 3}=\frac{5}{-5}=-1$.
+N Bei zwei spitzen Winkeln heisst das: $\alpha+\beta=135^\circ$. Ein **negativer Nenner** ist also kein Fehler.
+Q# $\tan\alpha=\frac12$ und $\tan\beta=\frac13$. Wie gross ist $\tan(\alpha+\beta)$? :: 1 ! $\frac{5/6}{1-1/6}=\frac{5/6}{5/6}=1$.
+P# $\tan\alpha=4$ und $\tan\beta=1$. Wie gross ist $\tan(\alpha-\beta)$? :: 3/5 ! $\frac{4-1}{1+4\cdot 1}=\frac35$.
+W $\sin x\cos x=\frac12\sin 2x$ :: Die Doppelwinkelformel, durch $2$ geteilt.
+W Ist $\tan\alpha\tan\beta=1$, gibt es $\tan(\alpha+\beta)$ nicht. :: Der Nenner $1-\tan\alpha\tan\beta$ wird null.
+F $\sin 2\alpha=2\sin\alpha$ :: Mit $\alpha=90^\circ$ stünde links $0$ und rechts $2$.
+F $\cos 2\alpha=2\cos^2\alpha+1$ :: Richtig ist $2\cos^2\alpha-1$. Sonst wäre der Wert grösser als $1$.
+C $2\sin 20^\circ\cos 20^\circ$ ist gleich dem Sinus von ___ Grad. :: 40 :: Lies die Doppelwinkelformel von rechts nach links.
+Z Welche Form von $\cos 2\alpha$ braucht nur $\sin\alpha$?
++ $1-2\sin^2\alpha$
+- $2\sin^2\alpha-1$
+- $2\sin\alpha\cos\alpha$
+! $\cos^2\alpha$ wird durch $1-\sin^2\alpha$ ersetzt.
+X $\cos\alpha=\frac{2}{3}$. Wie gross ist $\cos 2\alpha$?
++ $-\frac19$
+- $\frac43$
+- $\frac19$
+! $2\cdot\frac49-1=-\frac19$.
+X Wie lautet $\tan 2\alpha$?
++ $\frac{2\tan\alpha}{1-\tan^2\alpha}$
+- $2\tan\alpha$
+- $\frac{2\tan\alpha}{1+\tan^2\alpha}$
+! $\beta=\alpha$ in die Formel für die Summe einsetzen.
+X Was ist $(\sin\alpha+\cos\alpha)^2$?
++ $1+\sin 2\alpha$
+- $1$
+- $1+2\sin\alpha$
+! $\sin^2\alpha+2\sin\alpha\cos\alpha+\cos^2\alpha$.
+X Warum darfst du $2\sin x\cos x=\cos x$ nicht einfach durch $\cos x$ teilen?
++ Dabei gehen die Lösungen mit $\cos x=0$ verloren
+- Dabei kommen falsche Lösungen dazu
+- Die Doppelwinkelformel gilt dann nicht mehr
+! Durch null darfst du nicht teilen. Darum bringst du alles auf eine Seite und klammerst aus.
+TPL 1:t4 1:t5 1:h2 1:h3

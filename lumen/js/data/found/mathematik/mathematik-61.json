@@ -1,1 +1,1626 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Goniometrische Gleichungen trig(ax + b) = c lösen","emoji":"📐","summary":"Grundgleichungen sin z = c, cos z = c, tan z = c mit Hauptwert, Symmetrie und Periode lösen; dann trig(ax + b) = c mit Substitution, Rücksubstitution und Intervall.","sources":[{"kind":"url","name":"Goniometrische Gleichungen mit einer Winkelfunktion (Lernhelfer Schülerlexikon)","url":"https://www.lernhelfer.de/schuelerlexikon/mathematik-abitur/artikel/goniometrische-gleichungen-mit-einer-winkelfunktion"},{"kind":"url","name":"Trigonometrische Gleichungen lösen: Erklärung (StudySmarter)","url":"https://www.studysmarter.de/schule/mathe/algebra/trigonometrische-gleichungen-loesen/"},{"kind":"url","name":"Liste mathematischer Symbole – Wikipedia","url":"https://de.wikipedia.org/wiki/Liste_mathematischer_Symbole"}]},"groups":[{"title":"Goniometrische Gleichungen","blocks":[{"title":"Grundgleichungen: sin z = c, cos z = c, tan z = c","emoji":"🎯","lernziele":["mathematik-61"],"sources":[{"source":1,"location":"Beispiele tan x = 1,423 und cos x = -0,5; Hinweis Hauptwert"},{"source":2,"location":"Periode, Lösungsweg Sinus/Kosinus, Beispiele sin(x) = 0,8 und sin(x) = √3/2"},{"source":3,"location":"Logik › Junktoren (∨ Disjunktion)"}],"overview":["Sinus, Kosinus und Tangens sind **periodisch**. Darum hat eine Gleichung wie $\\sin z = 0{,}8$ unendlich viele Lösungen.","Der Taschenrechner liefert mit $\\arcsin$, $\\arccos$ oder $\\arctan$ nur **eine** Lösung: den **Hauptwert**. Die übrigen findest du über Symmetrie und Periode.","Beim Sinus ist die zweite Lösung $\\pi - z_1$, beim Kosinus $2\\pi - z_1$. Danach addierst du Vielfache der Periode: $2\\pi$ bei Sinus und Kosinus, $\\pi$ beim Tangens."],"intro":{"hook":"Dein Taschenrechner verschweigt dir fast alle Lösungen. Er nennt nur eine einzige.","why":"Jede Gleichung vom Typ $\\text{trig}(ax+b)=c$ wird am Schluss auf diese Grundgleichungen zurückgeführt.","goals":["Du bestimmst den Hauptwert mit $\\arcsin$, $\\arccos$ oder $\\arctan$.","Du findest die zweite Lösung in einer Periode über die Symmetrie.","Du schreibst die vollständige Lösungsmenge mit $k \\in \\mathbb{Z}$ auf."]},"keyPoints":["Hauptwert: der eine Wert, den $\\arcsin$, $\\arccos$ oder $\\arctan$ liefert.","Sinus: zweite Lösung $z_2 = \\pi - z_1$.","Kosinus: zweite Lösung $z_2 = 2\\pi - z_1$.","Tangens: Periode $\\pi$ ($180^\\circ$); eine Lösung plus $k\\pi$ genügt.","Sinus und Kosinus haben die Periode $2\\pi$ ($360^\\circ$).","Weil $|\\sin z| \\le 1$, hat $\\sin z = c$ für $|c| > 1$ keine Lösung.","Ohne Intervall schreibt man die Lösungsmenge mit $k \\in \\mathbb{Z}$."],"examples":[{"concept":"Sinus mit Taschenrechner","example":"$\\sin z = 0{,}8$: $z_1 \\approx 0{,}927$, $z_2 = \\pi - 0{,}927 \\approx 2{,}214$. Lösungen: $0{,}927 + 2k\\pi$ und $2{,}214 + 2k\\pi$."},{"concept":"Sinus ohne Taschenrechner","example":"$\\sin z = \\frac{\\sqrt{3}}{2}$: $z_1 = \\frac{\\pi}{3}$, $z_2 = \\frac{2\\pi}{3}$."},{"concept":"Kosinus","example":"$\\cos z = -0{,}5$: $z_1 = \\frac{2\\pi}{3}$ ($120^\\circ$), $z_2 = \\frac{4\\pi}{3}$ ($240^\\circ$)."},{"concept":"Tangens","example":"$\\tan z = 1{,}423$: Hauptwert $\\approx 54{,}9^\\circ$. Weitere Lösungen: $234{,}9^\\circ$, $-125{,}1^\\circ$, $414{,}9^\\circ$."},{"concept":"Keine Lösung","example":"$\\sin z = 1{,}37$ ist unlösbar: Der Sinus wird nie grösser als $1$."}],"story":{"title":"Die Uhr mit den vielen Runden","setting":"Du reparierst im Uhrenturm eine Uhr, deren Zeiger sich unendlich oft drehen. Jede Stellung kehrt nach einer vollen Runde zurück.","ending":"Die Uhr läuft. Eine Lösung ist nie allein: Sie hat einen Zwilling und unendlich viele Wiederholungen.","scenes":[{"heading":"Der Rechner schweigt","narration":["Der Turmwärter tippt $\\arcsin(0{,}8)$ und liest $0{,}927$. Er hält das für die einzige Lösung von $\\sin z = 0{,}8$.","Du erklärst: Das ist nur der Hauptwert.","**Hauptwert** heisst der eine Wert, den $\\arcsin$, $\\arccos$ oder $\\arctan$ liefert. Alle weiteren Lösungen musst du selbst suchen."],"challenge":{"prompt":"Was liefert der Taschenrechner bei $\\arcsin(0{,}8)$?","options":["Alle Lösungen","Nur den Hauptwert","Nur negative Lösungen"],"answer":1,"explain":"Nur den Hauptwert. Die anderen Lösungen findest du selbst.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"Welchen Hauptwert hat $\\sin z=0{,}6$ im Bogenmass (auf 2 Dezimalen)?","kind":"number","exprs":["asin(0.6)"],"vars":[],"explain":"$\\arcsin0{,}6\\approx0{,}64$. Der Rechner muss auf RAD stehen, sonst zeigt er $36{,}87$."},{"type":"choice","prompt":"Du löst $\\cos z=0{,}4$. Der Rechner zeigt $\\arccos0{,}4\\approx1{,}159$. Was stimmt?","options":["Das ist die Anzahl der Lösungen","Das ist der Kosinus von 0,4","Das ist die einzige Lösung","Das ist eine Lösung, es gibt noch weitere"],"answer":3,"explain":"Der Rechner liefert nur einen Winkel, den Hauptwert. Die übrigen Lösungen suchst du selbst."}]},{"heading":"Der Zwilling beim Sinus","narration":["Beim Sinus liegt die zweite Lösung gespiegelt: $z_2 = \\pi - z_1$.","Für $\\sin z = 0{,}8$: $z_2 = \\pi - 0{,}927 \\approx 2{,}214$.","Manche Werte kennst du exakt: $\\sin\\frac{\\pi}{6}=\\frac12$, $\\sin\\frac{\\pi}{4}=\\frac{\\sqrt2}{2}$, $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt3}{2}$. Auch dort liegt der Zwilling bei $\\pi-z_1$. In der unteren Hälfte des Kreises, zwischen $\\pi$ und $2\\pi$, ist der Sinus dagegen negativ."],"challenge":{"prompt":"$\\sin z = 0{,}5$ hat $z_1 = \\frac{\\pi}{6}$. Wie gross ist $z_2$ in $[0, 2\\pi)$?","options":[],"answer":-1,"explain":"$\\pi - \\frac{\\pi}{6} = \\frac{5\\pi}{6}$.","exercise":{"kind":"number","exprs":["5*pi/6"],"vars":[]}},"practice":[{"type":"number","prompt":"Es gilt $\\sin z=0{,}6$ mit $z_1\\approx0{,}6435$. Wie gross ist die zweite Lösung in $[0,2\\pi)$ (auf 2 Dezimalen)?","kind":"number","exprs":["pi-asin(0.6)"],"vars":[],"explain":"$z_2=\\pi-0{,}6435\\approx2{,}50$."},{"type":"number","prompt":"Welche Lösung hat $\\sin z=\\frac{\\sqrt2}2$ ausser $45^\\circ$ noch in $[0^\\circ,360^\\circ)$ (in Grad)?","kind":"number","exprs":["135"],"vars":[],"explain":"$180^\\circ-45^\\circ=135^\\circ$. $315^\\circ$ ist falsch, dort ist der Sinus negativ."}]},{"heading":"Der Zwilling beim Kosinus","narration":["Beim Kosinus gilt: $z_2 = 2\\pi - z_1$.","Für $\\cos z = -0{,}5$: $z_1 = \\frac{2\\pi}{3}$, $z_2 = \\frac{4\\pi}{3}$.","In Grad steht $\\pi$ für $180^\\circ$. Dann ist $z_1=120^\\circ$ und $z_2=360^\\circ-120^\\circ=240^\\circ$.","Der Rechner hilft bei krummen Werten: $\\cos z=0{,}3$ gibt $z_1=\\arccos(0{,}3)\\approx1{,}266$ und $z_2=2\\pi-1{,}266\\approx5{,}017$."],"challenge":{"prompt":"$\\cos z = 0{,}5$ hat $z_1 = \\frac{\\pi}{3}$. Wie gross ist $z_2$ in $[0, 2\\pi)$?","options":[],"answer":-1,"explain":"$2\\pi - \\frac{\\pi}{3} = \\frac{5\\pi}{3}$.","exercise":{"kind":"number","exprs":["5*pi/3"],"vars":[]}},"practice":[{"type":"number","prompt":"Es gilt $\\cos z=0{,}8$ mit $z_1\\approx0{,}6435$. Wie gross ist die zweite Lösung in $[0,2\\pi)$ (auf 2 Dezimalen)?","kind":"number","exprs":["2*pi-acos(0.8)"],"vars":[],"explain":"$z_2=2\\pi-0{,}6435\\approx5{,}64$. Mit $\\pi-z_1$ rechnest du nur beim Sinus."},{"type":"number","prompt":"Eine Lösung von $\\cos z=c$ ist $135^\\circ$. Wie gross ist die andere in $[0^\\circ,360^\\circ)$ (in Grad)?","kind":"number","exprs":["225"],"vars":[],"explain":"$360^\\circ-135^\\circ=225^\\circ$."}]},{"heading":"Der schnelle Tangens","narration":["Der Tangens **wiederholt sich** schon nach $\\pi$, also $180^\\circ$.","Eine Zwillingslösung wie bei Sinus und Kosinus gibt es hier nicht. Der Tangens hat pro Periode $\\pi$ **nur eine Lösung**.","Bei $\\tan z = 1{,}423$: Hauptwert $\\approx 54{,}9^\\circ$, nächste Lösung $234{,}9^\\circ$.","Im Bogenmass: $\\tan z=2$ hat $z_1=\\arctan2\\approx1{,}107$. Dann $z_2=z_1+\\pi\\approx4{,}249$. Noch eine Periode mehr wäre schon über $2\\pi$."],"challenge":{"prompt":"Eine Lösung von $\\tan z = c$ ist $30^\\circ$. Welches ist die nächstgrössere?","options":["$390^\\circ$","$210^\\circ$","$120^\\circ$"],"answer":1,"explain":"Periode $180^\\circ$: $30^\\circ + 180^\\circ = 210^\\circ$.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"Es gilt $\\tan z=4$. Wie gross ist die zweite Lösung in $[0,2\\pi)$ (im Bogenmass, auf 2 Dezimalen)?","kind":"number","exprs":["atan(4)+pi"],"vars":[],"explain":"$\\arctan4\\approx1{,}326$, plus eine Periode $\\pi$: $\\approx4{,}47$."}]},{"heading":"Steigung und Sonnenstand","narration":["Mit dem Tangens findest du auch **Steigungswinkel**. Eine Strasse mit $12\\,\\%$ steigt auf $100$ m waagrecht um $12$ m: $\\tan\\alpha=0{,}12$. Taste $\\tan^{-1}$, Rechner auf Grad (DEG): $\\alpha\\approx6{,}8^\\circ$.","Oder die Sonne am Turm: Ein Stab ist $2$ m hoch, sein Schatten $5$ m lang. $\\tan\\alpha=\\frac{\\text{Höhe}}{\\text{Schatten}}=\\frac25$, also $\\alpha=\\arctan0{,}4\\approx21{,}8^\\circ$. Beim spitzen Winkel im Dreieck **genügt der Hauptwert**."],"challenge":{"prompt":"Ein Baum ist $8$ m hoch, sein Schatten ist $10$ m lang. Welche Gleichung liefert den Sonnenwinkel $\\alpha$?","options":["$\\tan\\alpha=\\frac{10}{8}$","$\\sin\\alpha=\\frac{8}{10}$","$\\tan\\alpha=\\frac{8}{10}$"],"answer":2,"explain":"Höhe und Schatten sind die beiden Katheten. Der Tangens ist Höhe durch Schatten, also $\\frac{8}{10}$."},"practice":[{"type":"number","prompt":"Eine Strasse hat $8\\,\\%$ Steigung. Wie gross ist der Steigungswinkel (in Grad, auf eine Dezimale)?","kind":"number","exprs":["atan(0.08)*180/pi"],"vars":[],"explain":"$\\tan\\alpha=0{,}08$, also $\\alpha=\\arctan0{,}08\\approx4{,}6^\\circ$."}]},{"heading":"Unendlich viele Runden","narration":["Jede Lösung kehrt **nach einer Periode** zurück, beim Sinus nach $2\\pi$.","Also: $z = 0{,}927 + 2k\\pi$ oder $z = 2{,}214 + 2k\\pi$, $k \\in \\mathbb{Z}$.","Auch der Kosinus hat die Periode $2\\pi$, also $360^\\circ$. Beim Tangens schreibst du $+k\\pi$.","$k\\in\\mathbb{Z}$ heisst: $k$ ist eine **beliebige ganze Zahl**, auch eine negative. Beispiel: $\\tan z=1$ hat $45^\\circ$. Mit $k=-1$ folgt $45^\\circ-180^\\circ=-135^\\circ$.","Ist kein Intervall gegeben, hat eine lösbare Gleichung darum **unendlich viele Lösungen**."],"challenge":{"prompt":"$\\sin z = 0{,}8$, $z_1 \\approx 0{,}927$. Welche Lösung erhältst du mit $k = 1$ (3 Dezimalen)?","options":[],"answer":-1,"explain":"$0{,}927 + 2\\pi \\approx 7{,}210$.","exercise":{"kind":"number","exprs":["asin(0.8)+2*pi"],"vars":[]}},"practice":[{"type":"number","prompt":"Eine Lösung von $\\cos z=c$ ist $100^\\circ$. Welche Lösung erhältst du daraus mit $k=2$ (in Grad)?","kind":"number","exprs":["820"],"vars":[],"explain":"$100^\\circ+2\\cdot360^\\circ=820^\\circ$."},{"type":"number","prompt":"Eine Lösung von $\\sin z=c$ ist $40^\\circ$. Zu ihrem Zwilling nimmst du $k=-1$. Welche Lösung erhältst du (in Grad)?","kind":"number","exprs":["-220"],"vars":[],"explain":"Der Zwilling ist $180^\\circ-40^\\circ=140^\\circ$. Eine Periode zurück: $140^\\circ-360^\\circ=-220^\\circ$."}]},{"heading":"Zählen statt rechnen","narration":["Der Turmwärter will nur wissen, wie oft eine Stellung vorkommt. Dafür brauchst du keinen Rechner.","Ist $|c|<1$, haben $\\sin z=c$ und $\\cos z=c$ pro Periode $2\\pi$ **genau zwei Lösungen**. Der Tangens hat pro Periode $\\pi$ **genau eine**.","Beispiel: $\\cos z=0{,}4$ in $[0,6\\pi)$. Das sind drei Perioden, also $3\\cdot2=6$ Lösungen. $\\tan z=5$ hat in $[0,3\\pi)$ drei Lösungen, denn dort liegen drei Perioden der Länge $\\pi$."],"challenge":{"prompt":"Wie viele Lösungen hat $\\cos z=0{,}7$ in $[0,8\\pi)$?","options":["$4$","$16$","$8$"],"answer":2,"explain":"$8\\pi$ sind vier Perioden von $2\\pi$. Pro Periode gibt es zwei Lösungen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"Wie viele Lösungen hat $\\sin z=-0{,}6$ in $[0,10\\pi)$?","kind":"number","exprs":["10"],"vars":[],"explain":"$10\\pi$ sind fünf Perioden von $2\\pi$, jede hat zwei Lösungen. Das negative Vorzeichen ändert die Anzahl nicht."},{"type":"number","prompt":"Wie viele Lösungen hat $\\tan z=-3$ in $[0,6\\pi)$?","kind":"number","exprs":["6"],"vars":[],"explain":"Der Tangens hat die Periode $\\pi$ und darin genau eine Lösung: $6\\cdot1=6$."}]},{"heading":"Die unmögliche Stellung","narration":["Ein Lehrling will $\\sin z = 1{,}37$ lösen.","Du zeigst ihm: Der Sinus liegt immer zwischen $-1$ und $1$.","Für den Kosinus gilt dasselbe: $|\\cos z|\\le1$. Liegt $c$ ausserhalb, verwirfst du die Gleichung, sie hat keine Lösung."],"challenge":{"prompt":"Welche Gleichung hat für jede reelle Zahl $c$ eine Lösung?","options":["$\\cos z = c$","$\\tan z = c$","$\\sin z = c$"],"answer":1,"explain":"Der Tangens nimmt jeden reellen Wert an. Sinus und Kosinus nur Werte in $[-1, 1]$.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"Was ist die grösste Zahl $c$, für die $\\sin z=c$ noch eine Lösung hat?","kind":"number","exprs":["1"],"vars":[],"explain":"Der Sinus liegt immer zwischen $-1$ und $1$. Bei $z=90^\\circ$ erreicht er genau $1$."},{"type":"choice","prompt":"Welche Gleichung hat eine Lösung?","options":["$4\\sin z=5$","$3\\cos z=-2$","$2\\cos z=-3$","$5\\sin z=7$"],"answer":1,"explain":"$\\cos z=-\\frac23$ liegt zwischen $-1$ und $1$. Bei den anderen kommt $-1{,}5$, $1{,}25$ oder $1{,}4$ heraus."}]}]},"terms":[{"term":"Oder $\\lor$","definition":"Logisches «oder»: Die eine Aussage gilt oder die andere (oder beide). Beispiel: $z = 1 \\lor z = 2$ heisst: $z$ ist 1 oder 2."},{"term":"Goniometrische Gleichung","definition":"Gleichung, in der die Unbekannte im Argument einer Winkelfunktion steht."},{"term":"Hauptwert","definition":"Die eine Lösung, die der Taschenrechner mit $\\arcsin$, $\\arccos$ oder $\\arctan$ liefert."},{"term":"Periode","definition":"Länge, nach der sich die Funktion wiederholt: $2\\pi$ bei Sinus und Kosinus, $\\pi$ beim Tangens."},{"term":"$\\arcsin$","definition":"Umkehrfunktion des Sinus; liefert den Hauptwert $z_1$ mit $\\sin z_1 = c$."},{"term":"$\\arccos$","definition":"Umkehrfunktion des Kosinus; liefert den Hauptwert $z_1$ mit $\\cos z_1 = c$."},{"term":"$\\arctan$","definition":"Umkehrfunktion des Tangens; liefert den Hauptwert $z_1$ mit $\\tan z_1 = c$."},{"term":"$k \\in \\mathbb{Z}$","definition":"$k$ ist eine ganze Zahl; so beschreibt man alle Wiederholungen einer Lösung."},{"term":"Bogenmass","definition":"Winkel in Vielfachen von $\\pi$; $180^\\circ$ entsprechen $\\pi$."}],"facts":[{"statement":"Der Taschenrechner liefert bei $\\arcsin$ alle Lösungen.","isTrue":false,"explain":"Er liefert nur den Hauptwert."},{"statement":"Beim Sinus ist die zweite Lösung $z_2 = \\pi - z_1$.","isTrue":true,"explain":"Das folgt aus der Symmetrie des Sinus."},{"statement":"Beim Kosinus ist die zweite Lösung $z_2 = \\pi - z_1$.","isTrue":false,"explain":"Beim Kosinus gilt $z_2 = 2\\pi - z_1$."},{"statement":"Der Tangens hat die Periode $\\pi$.","isTrue":true,"explain":"$\\tan z = \\tan(z + k\\cdot 180^\\circ)$."},{"statement":"Der Kosinus hat die Periode $\\pi$.","isTrue":false,"explain":"Sinus und Kosinus haben die Periode $2\\pi$."},{"statement":"$\\sin z = 1{,}2$ hat keine Lösung.","isTrue":true,"explain":"Der Sinus liegt zwischen $-1$ und $1$."},{"statement":"$\\cos z = -0{,}5$ hat in $[0, 2\\pi)$ die Lösungen $\\frac{2\\pi}{3}$ und $\\frac{4\\pi}{3}$.","isTrue":true,"explain":"$\\arccos(-0{,}5) = \\frac{2\\pi}{3}$, $2\\pi - \\frac{2\\pi}{3} = \\frac{4\\pi}{3}$."},{"statement":"$\\sin z = \\frac{\\sqrt3}{2}$ hat in $[0,2\\pi)$ die Lösungen $\\frac{\\pi}{3}$ und $\\frac{5\\pi}{3}$.","isTrue":false,"explain":"Richtig sind $\\frac{\\pi}{3}$ und $\\frac{2\\pi}{3}$."},{"statement":"Ohne Intervall hat eine lösbare goniometrische Gleichung unendlich viele Lösungen.","isTrue":true,"explain":"Wegen der Periodizität wiederholt sich jede Lösung."},{"statement":"Beim Tangens gibt es pro Periode zwei verschiedene Lösungen.","isTrue":false,"explain":"Beim Tangens genügt der Hauptwert plus $k\\pi$."}],"quiz":[{"question":"Was ist der Hauptwert?","options":["Die grösste Lösung im Intervall $[0, 2\\pi)$","Der Wert von $\\arcsin$, $\\arccos$ bzw. $\\arctan$","Die Summe aller Lösungen innerhalb einer Periode","Die Periode der zugehörigen Winkelfunktion"],"answer":1,"explain":"Der Rechner gibt nur diesen einen Wert aus."},{"question":"Wie findest du beim Sinus die zweite Lösung?","options":["$2\\pi - z_1$","$-z_1$","$\\pi - z_1$","$z_1 + \\pi$"],"answer":2,"explain":"Sinus: $z_2 = \\pi - z_1$."},{"question":"Wie findest du beim Kosinus die zweite Lösung in $[0,2\\pi)$?","options":["$2\\pi - z_1$","$\\pi - z_1$","$z_1 + \\pi$","$\\frac{\\pi}{2} - z_1$"],"answer":0,"explain":"Kosinus: $z_2 = 2\\pi - z_1$."},{"question":"Welche Periode addierst du beim Tangens?","options":["$2\\pi$","$4\\pi$","$\\frac{\\pi}{2}$","$\\pi$"],"answer":3,"explain":"Der Tangens hat die Periode $\\pi$."},{"question":"Lösungen von $\\cos z = -0{,}5$ in $[0^\\circ, 360^\\circ)$?","options":["$60^\\circ$, $300^\\circ$","$120^\\circ$, $240^\\circ$","$60^\\circ$, $120^\\circ$","$150^\\circ$, $210^\\circ$"],"answer":1,"explain":"$\\arccos(-0{,}5) = 120^\\circ$, $360^\\circ - 120^\\circ = 240^\\circ$."},{"question":"Welche Gleichung hat keine Lösung?","options":["$\\tan z = 7$","$\\sin z = -1$","$\\cos z = 1{,}5$","$\\sin z = 0$"],"answer":2,"explain":"$|\\cos z| \\le 1$."},{"question":"$\\tan z = 1{,}423$ hat den Hauptwert $54{,}9^\\circ$. Was ist auch eine Lösung?","options":["$125{,}1^\\circ$","$144{,}9^\\circ$","$234{,}9^\\circ$","$305{,}1^\\circ$"],"answer":2,"explain":"$54{,}9^\\circ + 180^\\circ = 234{,}9^\\circ$."}],"cloze":[{"sentence":"Der Taschenrechner liefert nur den ___.","answer":"Hauptwert","hint":"Ein einziger Wert"},{"sentence":"Beim Sinus gilt $z_2 = \\pi - $ ___.","answer":"z1","hint":"Der Hauptwert"},{"sentence":"Beim Kosinus gilt für die zweite Lösung: $2\\pi$ minus ___.","answer":"Hauptwert","hint":"$z_1$"},{"sentence":"Der Tangens hat die Periode ___.","answer":"π","hint":"$180^\\circ$"},{"sentence":"Sinus und Kosinus haben die Periode ___.","answer":"2π","hint":"$360^\\circ$"},{"sentence":"Die Lösungsmenge schreibt man mit $k$ aus den ganzen ___.","answer":"Zahlen","hint":"$\\mathbb{Z}$"}],"sequences":[{"prompt":"Ordne die Schritte für $\\sin z = c$.","items":["Prüfen, ob $|c| \\le 1$","Hauptwert $z_1 = \\arcsin c$","Zweite Lösung $z_2 = \\pi - z_1$","Periode $2k\\pi$ addieren"]}],"exam":[{"question":"Alle Lösungen von $\\sin z = 0{,}8$ (gerundet)?","options":["$z = 0{,}927 + k\\pi$","$z = 0{,}927 + 2k\\pi$ oder $z = 2{,}214 + 2k\\pi$","$z = \\pm 0{,}927 + 2k\\pi$","$z = 0{,}927 + 2k\\pi$ oder $z = 5{,}356 + 2k\\pi$"],"answer":1,"explain":"$z_2 = \\pi - 0{,}927 \\approx 2{,}214$, Periode $2\\pi$."},{"question":"Alle Lösungen von $\\cos z = -0{,}5$?","options":["$z = \\frac{2\\pi}{3} + k\\pi$","$z = \\frac{2\\pi}{3} + 2k\\pi$ oder $z = \\frac{4\\pi}{3} + 2k\\pi$","$z = \\frac{\\pi}{3} + 2k\\pi$ oder $z = \\frac{2\\pi}{3} + 2k\\pi$","$z = \\frac{4\\pi}{3} + k\\pi$"],"answer":1,"explain":"$z_1 = \\frac{2\\pi}{3}$, $z_2 = \\frac{4\\pi}{3}$."},{"question":"Wie viele Lösungen hat $\\sin z = 0{,}3$ in $[0, 4\\pi)$?","options":["1","2","4","unendlich viele"],"answer":2,"explain":"Zwei pro Periode, zwei Perioden."},{"question":"Wie viele Lösungen hat $\\tan z = 2$ in $[0, 2\\pi)$?","options":["1","2","3","4"],"answer":1,"explain":"Periode $\\pi$: eine Lösung pro Periode, zwei Perioden."},{"question":"Welche Zahl löst $\\sin z = \\frac{\\sqrt3}{2}$ nicht?","options":["$\\frac{\\pi}{3}$","$\\frac{2\\pi}{3}$","$\\frac{7\\pi}{3}$","$\\frac{4\\pi}{3}$"],"answer":3,"explain":"$\\sin\\frac{4\\pi}{3} = -\\frac{\\sqrt3}{2}$."},{"question":"$\\tan z = 1{,}423$, Hauptwert $\\approx 54{,}9^\\circ$. Welche negative Lösung stimmt?","options":["$-54{,}9^\\circ$","$-125{,}1^\\circ$","$-35{,}1^\\circ$","$-144{,}9^\\circ$"],"answer":1,"explain":"$54{,}9^\\circ - 180^\\circ = -125{,}1^\\circ$."},{"question":"Was gilt für $\\cos z = c$ mit $|c| < 1$?","options":["Genau eine Lösung","Pro Periode zwei Lösungen","Keine Lösung","Lösungen im Abstand $\\pi$"],"answer":1,"explain":"$z_1$ und $2\\pi - z_1$ pro Periode."},{"question":"Warum wird $\\sin z = 1{,}3667$ verworfen?","options":["Weil $1{,}3667$ irrational ist","Weil $|\\sin z| \\le 1$","Weil der Sinus negativ ist","Weil die Periode $\\pi$ ist"],"answer":1,"explain":"Der Sinus wird nie grösser als $1$."}],"math":{"formulas":[{"name":"Sinus-Gleichung","latex":"\\sin z = c:\\; z = \\arcsin c + 2k\\pi \\;\\lor\\; z = \\pi - \\arcsin c + 2k\\pi","explain":"Für $|c| \\le 1$: Hauptwert und gespiegelte Lösung, plus Periode."},{"name":"Kosinus-Gleichung","latex":"\\cos z = c:\\; z = \\arccos c + 2k\\pi \\;\\lor\\; z = 2\\pi - \\arccos c + 2k\\pi","explain":"Für $|c| \\le 1$: Hauptwert und $2\\pi$ minus Hauptwert."},{"name":"Tangens-Gleichung","latex":"\\tan z = c:\\; z = \\arctan c + k\\pi","explain":"Für jedes $c$: Hauptwert plus Vielfache von $\\pi$."}],"workedExamples":[{"title":"Sinus ohne Taschenrechner","problem":"Löse $\\sin z = \\frac{\\sqrt3}{2}$.","result":"$z = \\frac{\\pi}{3} + 2k\\pi$ oder $z = \\frac{2\\pi}{3} + 2k\\pi$, $k \\in \\mathbb{Z}$","steps":[{"explain":"Hauptwert aus den bekannten Werten.","work":"z_1 = \\arcsin\\tfrac{\\sqrt3}{2} = \\tfrac{\\pi}{3}","check":{"prompt":"Wie gross ist $z_1$?","kind":"number","exprs":["pi/3"],"vars":[]}},{"explain":"Zweite Lösung mit der Sinus-Symmetrie.","work":"z_2 = \\pi - \\tfrac{\\pi}{3} = \\tfrac{2\\pi}{3}","check":{"prompt":"Wie gross ist $z_2$?","kind":"number","exprs":["2*pi/3"],"vars":[]}},{"explain":"Periode $2\\pi$ addieren.","work":"z = \\tfrac{\\pi}{3} + 2k\\pi \\;\\lor\\; z = \\tfrac{2\\pi}{3} + 2k\\pi","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}]},{"title":"Sinus mit Taschenrechner","problem":"Löse $\\sin z = 0{,}8$ (3 Dezimalen).","result":"$z \\approx 0{,}927 + 2k\\pi$ oder $z \\approx 2{,}214 + 2k\\pi$","steps":[{"explain":"Hauptwert mit $\\arcsin$.","work":"z_1 = \\arcsin 0{,}8 \\approx 0{,}927","check":{"prompt":"$z_1$ auf 3 Dezimalen?","kind":"number","exprs":["asin(0.8)"],"vars":[]}},{"explain":"Zweite Lösung: $\\pi - z_1$.","work":"z_2 = \\pi - 0{,}927 \\approx 2{,}214","check":{"prompt":"$z_2$ auf 3 Dezimalen?","kind":"number","exprs":["pi-asin(0.8)"],"vars":[]}},{"explain":"Periode addieren; mit $k = 1$ z. B. $7{,}210$ und $8{,}497$.","work":"z \\approx 0{,}927 + 2k\\pi \\;\\lor\\; z \\approx 2{,}214 + 2k\\pi","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}]},{"title":"Kosinus","problem":"Löse $\\cos z = -0{,}5$.","result":"$z = \\frac{2\\pi}{3} + 2k\\pi$ oder $z = \\frac{4\\pi}{3} + 2k\\pi$","steps":[{"explain":"Hauptwert mit $\\arccos$.","work":"z_1 = \\arccos(-0{,}5) = \\tfrac{2\\pi}{3}\\;(120^\\circ)","check":{"prompt":"$z_1$ im Bogenmass?","kind":"number","exprs":["2*pi/3"],"vars":[]}},{"explain":"Zweite Lösung mit der Kosinus-Symmetrie.","work":"z_2 = 2\\pi - \\tfrac{2\\pi}{3} = \\tfrac{4\\pi}{3}\\;(240^\\circ)","check":{"prompt":"Wie gross ist $z_2$?","kind":"number","exprs":["4*pi/3"],"vars":[]}},{"explain":"Periode $2\\pi$ addieren.","work":"z = \\tfrac{2\\pi}{3} + 2k\\pi \\;\\lor\\; z = \\tfrac{4\\pi}{3} + 2k\\pi","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}]},{"title":"Tangens in Grad","problem":"Löse $\\tan z = 1{,}423$ (in Grad, 1 Dezimale).","result":"$z \\approx 54{,}9^\\circ + k\\cdot 180^\\circ$","steps":[{"explain":"Hauptwert mit $\\arctan$.","work":"z_1 = \\arctan 1{,}423 \\approx 54{,}9^\\circ","check":{"prompt":"Hauptwert in Grad?","kind":"number","exprs":["54.9"],"vars":[]}},{"explain":"Periode $180^\\circ$; eine Lösungsfamilie genügt.","work":"z \\approx 54{,}9^\\circ + k\\cdot 180^\\circ","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}},{"explain":"Beispiele mit $k = 1$ und $k = -1$.","work":"234{,}9^\\circ,\\; -125{,}1^\\circ","check":{"prompt":"Lösung mit $k = 1$ in Grad?","kind":"number","exprs":["234.9"],"vars":[]}}]}],"templates":[{"id":"t1","title":"Sinus-Grundgleichung","skill":"sin z = c in [0, 2π)","difficulty":1,"text":"Löse $\\sin z = {c}$ für $z \\in [0, 2\\pi)$ (3 Dezimalen).","params":[{"name":"c","min":0.1,"max":0.9,"step":0.1,"exclude":[]}],"derived":[],"constraints":[],"answers":[{"label":"z","kind":"set","exprs":["asin(c)","pi-asin(c)"],"vars":[],"display":""}],"hint":"Bestimme zuerst den Hauptwert $z_1 = \\arcsin({c})$.","steps":["Hauptwert: $z_1 = \\arcsin({c}) \\approx {=round(asin(c),3)}$.","Zweite Lösung: $z_2 = \\pi - z_1 \\approx {=round(pi-asin(c),3)}$.","Beide liegen in $[0, 2\\pi)$."]},{"id":"t2","title":"Kosinus-Grundgleichung","skill":"cos z = c in [0, 2π)","difficulty":1,"text":"Löse $\\cos z = {c}$ für $z \\in [0, 2\\pi)$ (3 Dezimalen).","params":[{"name":"c","min":-0.9,"max":0.9,"step":0.1,"exclude":[0]}],"derived":[],"constraints":[],"answers":[{"label":"z","kind":"set","exprs":["acos(c)","2*pi-acos(c)"],"vars":[],"display":""}],"hint":"Bestimme zuerst den Hauptwert $z_1 = \\arccos({c})$.","steps":["Hauptwert: $z_1 = \\arccos({c}) \\approx {=round(acos(c),3)}$.","Zweite Lösung: $z_2 = 2\\pi - z_1 \\approx {=round(2*pi-acos(c),3)}$.","Beide liegen in $[0, 2\\pi)$."]},{"id":"t3","title":"Tangens-Grundgleichung","skill":"tan z = c in [0, 2π)","difficulty":1,"text":"Löse $\\tan z = {c}$ für $z \\in [0, 2\\pi)$ (3 Dezimalen).","params":[{"name":"c","min":0.5,"max":5,"step":0.5,"exclude":[]}],"derived":[],"constraints":[],"answers":[{"label":"z","kind":"set","exprs":["atan(c)","atan(c)+pi"],"vars":[],"display":""}],"hint":"Hauptwert mit $\\arctan$, dann die Periode $\\pi$ addieren.","steps":["Hauptwert: $z_1 = \\arctan({c}) \\approx {=round(atan(c),3)}$.","Periode $\\pi$: $z_2 = z_1 + \\pi \\approx {=round(atan(c)+pi,3)}$.","$z_1 + 2\\pi$ liegt nicht mehr in $[0, 2\\pi)$."]}],"hard":[{"id":"h1","title":"Quadratische Gleichung mit Sinus und Kosinus","skill":"Pythagoras, Substitution und Sinus-Grundgleichung","difficulty":3,"text":"Gegeben ist die Gleichung $ {m}\\cos^2 z = {B:c}\\sin z {K:+}$ mit $z \\in [0^\\circ, 360^\\circ)$. a) Welchen Wert muss $\\sin z$ haben? b) Bestimme alle Lösungen $z$ in Grad auf 2 Dezimalen.","params":[{"name":"m","min":3,"max":9,"step":1,"exclude":[]},{"name":"p","min":-8,"max":8,"step":1,"exclude":[0]},{"name":"q","min":-4,"max":4,"step":1,"exclude":[-1,0,1]}],"derived":[{"name":"B","expr":"-(m*q+p)"},{"name":"K","expr":"m+p*q"},{"name":"C","expr":"p*q"},{"name":"s","expr":"p/m"},{"name":"h","expr":"asin(s)*180/pi"},{"name":"z1","expr":"h-360*floor(h/360)"},{"name":"z2","expr":"180-h"}],"constraints":["abs(p)<m","gcd(abs(p),m)==1","B!=0","K!=0"],"answers":[{"label":"a) sin z","kind":"number","exprs":["s"],"vars":[],"display":""},{"label":"b) z in Grad","kind":"set","exprs":["z1","z2"],"vars":[],"display":""}],"hint":"Ersetze $\\cos^2 z$ durch $1-\\sin^2 z$. Dann kommt nur noch $\\sin z$ vor.","steps":["Es gilt $\\cos^2 z = 1-\\sin^2 z$. Damit enthält die Gleichung nur noch den Sinus: $ {m} - {m}\\sin^2 z = {B:c}\\sin z {K:+}$.","Setze $u=\\sin z$ und bringe alles auf eine Seite: $ {m}u^2 {B:c+}u {C:+} = 0$.","Die Lösungsformel gibt $u_1 = {s:frac}$ und $u_2 = {q}$.","$\\sin z$ liegt immer zwischen $-1$ und $1$. Darum fällt $u_2 = {q}$ weg und es bleibt $\\sin z = {s:frac}$.","Hauptwert: $\\arcsin({s:frac}) \\approx {h:.2}^\\circ$. Im Intervall ist das $z_1 \\approx {z1:.2}^\\circ$ (bei einem negativen Hauptwert $360^\\circ$ addieren).","Zweite Lösung des Sinus: $z_2 = 180^\\circ - ({h:.2}^\\circ) \\approx {z2:.2}^\\circ$."]},{"id":"h2","title":"Riesenrad: Höhe und Drehwinkel","skill":"Kosinus-Grundgleichung im Sachzusammenhang","difficulty":3,"text":"Die Achse eines Riesenrads liegt $ {M}$ m über dem Boden, der Radius beträgt $ {R}$ m. Eine Gondel startet ganz unten. Nach dem Drehwinkel $z$ ist sie auf der Höhe $h = {M} - {R}\\cos z$ (in m). Das Rad dreht gleichmässig und braucht $ {D}$ s für eine Umdrehung. a) Bei welchem Drehwinkel (in Grad) ist die Gondel zum ersten Mal $ {H}$ m hoch? b) Bei welchem Drehwinkel derselben Umdrehung ist sie zum zweiten Mal so hoch? c) Wie viele Sekunden pro Umdrehung ist sie höher als $ {H}$ m? Runde auf 2 Dezimalen. Rechne mit ungerundeten Zwischenwerten.","params":[{"name":"R","min":15,"max":60,"step":5,"exclude":[]},{"name":"k","min":2,"max":6,"step":1,"exclude":[]},{"name":"D","min":240,"max":900,"step":60,"exclude":[]},{"name":"H","min":20,"max":110,"step":5,"exclude":[]}],"derived":[{"name":"M","expr":"R+k"},{"name":"c","expr":"(M-H)/R"},{"name":"z1","expr":"acos(c)*180/pi"},{"name":"z2","expr":"360-z1"},{"name":"w","expr":"z2-z1"},{"name":"s","expr":"D*w/360"}],"constraints":["abs(c)<0.92","c!=0"],"answers":[{"label":"a) z in Grad","kind":"number","exprs":["z1"],"vars":[],"display":""},{"label":"b) z in Grad","kind":"number","exprs":["z2"],"vars":[],"display":""},{"label":"c) Zeit in s","kind":"number","exprs":["s"],"vars":[],"display":""}],"hint":"Setze die verlangte Höhe für $h$ ein und löse nach $\\cos z$ auf.","steps":["Gleichung aufstellen: $ {M} - {R}\\cos z = {H}$.","Nach dem Kosinus auflösen: $\\cos z = \\frac{ {M} - {H}}{ {R}} \\approx {=round(c,4)}$.","Der Hauptwert ist der erste Winkel: $z_1 = \\arccos({=round(c,4)}) \\approx {z1:.2}^\\circ$.","Zweite Lösung beim Kosinus: $z_2 = 360^\\circ - z_1 \\approx {z2:.2}^\\circ$.","Ganz oben ist die Gondel bei $180^\\circ$. Sie ist also zwischen $z_1$ und $z_2$ höher als $ {H}$ m. Das sind $z_2 - z_1 \\approx {w:.2}^\\circ$.","Das Rad dreht gleichmässig, also ist die Zeit proportional zum Winkel: $\\frac{ {w:.2}}{360}\\cdot {D} \\approx {s:.2}$ s."]},{"id":"h3","title":"Zwei Abwurfwinkel, eine Wurfweite","skill":"Sinus-Grundgleichung mit beiden Lösungen deuten","difficulty":3,"text":"Ein Ball wird mit $v = {v}$ m/s vom Boden aus schräg nach oben geworfen. Ohne Luftwiderstand gilt für die Wurfweite $W = \\frac{v^2\\cdot\\sin(2\\alpha)}{g}$ mit $g = 9{,}81$ m/s² und dem Abwurfwinkel $0^\\circ < \\alpha < 90^\\circ$. a) Wie gross ist die grösstmögliche Wurfweite in m? b) Bei welchen Abwurfwinkeln (in Grad) fliegt der Ball genau $ {W}$ m weit? Runde auf 2 Dezimalen.","params":[{"name":"v","min":14,"max":34,"step":1,"exclude":[]},{"name":"W","min":15,"max":100,"step":5,"exclude":[]}],"derived":[{"name":"X","expr":"v^2/9.81"},{"name":"c","expr":"W/X"},{"name":"z1","expr":"asin(c)*180/pi"},{"name":"z2","expr":"180-z1"},{"name":"a1","expr":"z1/2"},{"name":"a2","expr":"z2/2"}],"constraints":["c>0.35","c<0.96"],"answers":[{"label":"a) grösste Weite in m","kind":"number","exprs":["X"],"vars":[],"display":""},{"label":"b) Winkel in Grad","kind":"set","exprs":["a1","a2"],"vars":[],"display":""}],"hint":"Setze $z = 2\\alpha$. Überlege, welchen Wert $\\sin z$ höchstens haben kann und in welchem Bereich $z$ liegt.","steps":["Der Sinus ist höchstens 1. Die grösste Weite ist darum $W_{max} = \\frac{ {v}^2}{9{,}81} \\approx {X:.2}$ m.","Für die Weite $ {W}$ m gilt $\\sin(2\\alpha) = \\frac{ {W}\\cdot 9{,}81}{ {v}^2} \\approx {=round(c,4)}$.","Setze $z = 2\\alpha$. Wegen $0^\\circ < \\alpha < 90^\\circ$ liegt $z$ zwischen $0^\\circ$ und $180^\\circ$. Dort hat $\\sin z = c$ mit $0 < c < 1$ zwei Lösungen.","Hauptwert: $z_1 = \\arcsin({=round(c,4)}) \\approx {z1:.2}^\\circ$. Zweite Lösung: $z_2 = 180^\\circ - z_1 \\approx {z2:.2}^\\circ$.","Halbieren, weil $\\alpha = \\frac z2$: $\\alpha_1 \\approx {a1:.2}^\\circ$ (flacher Wurf) und $\\alpha_2 \\approx {a2:.2}^\\circ$ (steiler Wurf).","Kontrolle: Die beiden Winkel ergeben zusammen $90^\\circ$."]},{"id":"h4","title":"Verlorene Lösungen finden","skill":"Fehler beim Dividieren erkennen, Sinus- und Tangens-Grundgleichung","difficulty":3,"text":"Lea löst die Gleichung $ {a:c}\\sin^2 z = {b:c}\\sin z\\cos z$ für $z \\in [0, 2\\pi)$. Sie dividiert zuerst beide Seiten durch $\\sin z$ und verliert dabei Lösungen. a) Welche Lösungen verliert sie? b) Welche Lösungen findet sie noch, wenn sie danach richtig rechnet? Gib alle Werte im Bogenmass an, entweder exakt oder auf 3 Dezimalen.","params":[{"name":"a","min":1,"max":9,"step":1,"exclude":[]},{"name":"b","min":-9,"max":9,"step":1,"exclude":[0]}],"derived":[{"name":"t","expr":"b/a"},{"name":"h","expr":"atan(t)"},{"name":"z1","expr":"h-pi*floor(h/pi)"},{"name":"z2","expr":"z1+pi"}],"constraints":["gcd(a,abs(b))==1","a!=abs(b)"],"answers":[{"label":"a) verlorene z","kind":"set","exprs":["0","pi"],"vars":[],"display":""},{"label":"b) übrige z","kind":"set","exprs":["z1","z2"],"vars":[],"display":""}],"hint":"Dividiere nicht, sondern bringe alles auf eine Seite und klammere $\\sin z$ aus.","steps":["Durch $\\sin z$ darf man nur dividieren, wenn $\\sin z \\ne 0$ ist. Richtig ist: alles auf eine Seite und ausklammern.","$\\sin z\\cdot({a:c}\\sin z {=-b:c+}\\cos z) = 0$. Ein Produkt ist null, wenn ein Faktor null ist.","Erster Faktor: $\\sin z = 0$ gibt $z = 0$ und $z = \\pi$. Genau diese Lösungen verliert Lea.","Zweiter Faktor: $ {a:c}\\sin z = {b:c}\\cos z$. Hier darf man durch $\\cos z$ dividieren, denn bei $\\cos z = 0$ wäre $\\sin z = \\pm 1$ und die Gleichung falsch.","Das gibt $\\tan z = {t:frac}$ mit dem Hauptwert $\\arctan({t:frac}) \\approx {=round(h,3)}$.","Der Tangens hat die Periode $\\pi$. In $[0, 2\\pi)$ liegen also $z_1 \\approx {=round(z1,3)}$ und $z_2 = z_1 + \\pi \\approx {=round(z2,3)}$."]}]}},{"title":"trig(ax + b) = c: Substitution, Rücksubstitution, Intervall","emoji":"🔁","lernziele":["mathematik-61"],"sources":[{"source":1,"location":"Beispiel sin(2x + 40°) = 1 (Substitution)"},{"source":2,"location":"Beispiele sin(3x) = 0,5; 5·cos(3x) = 1; 2·cos(2x − π) − √2 = 0; Intervalle"}],"overview":["Steht im Argument ein Term wie $2x + 40^\\circ$, **substituierst** du: $z = ax + b$. Dann löst du die Grundgleichung für $z$.","Danach **substituierst du zurück**: $ax + b = z$, also $x = \\frac{z - b}{a}$.","Die Periode in $x$ wird kürzer: Bei $\\sin(3x)$ ist sie $\\frac{2\\pi}{3}$. In der Lösung steht darum $k \\cdot \\frac{2\\pi}{3}$.","Ist ein **Intervall** gegeben, wählst du alle $k$, für die die Lösung im Intervall liegt."],"intro":{"hook":"$\\sin(3x) = 0{,}5$ hat zwischen $0$ und $\\pi$ nicht zwei, sondern vier Lösungen.","why":"Genau dieser Typ kommt an der Matura: lösen, Periode anpassen, Lösungen im Intervall auflisten.","goals":["Du substituierst $z = ax + b$ und löst zurück nach $x$ auf.","Du bestimmst die Periode in $x$.","Du listest alle Lösungen in einem Intervall auf."]},"keyPoints":["Schritt 1: nach $\\text{trig}(\\ldots) = c$ umformen.","Schritt 2: Substitution $z = ax + b$.","Schritt 3: Grundgleichung für $z$ lösen (Hauptwert und zweite Lösung).","Schritt 4: Rücksubstitution $x = \\frac{z - b}{a}$.","Periode in $x$: $\\frac{2\\pi}{a}$ bei Sinus und Kosinus, $\\frac{\\pi}{a}$ beim Tangens ($a > 0$).","Im Intervall: Periode addieren oder abziehen, bis die Grenzen überschritten sind.","Zum Schluss jede Lösung mit einer Probe prüfen."],"examples":[{"concept":"Substitution in Grad","example":"$\\sin(2x + 40^\\circ) = 1$: $z = 2x + 40^\\circ = 90^\\circ$, also $x = 25^\\circ$."},{"concept":"Gestauchte Periode","example":"$\\sin(3x)$ wiederholt sich nach $\\frac{2\\pi}{3}$."},{"concept":"Vier Lösungen im Intervall","example":"$\\sin(3x) = 0{,}5$ in $[0, \\pi]$: $\\frac{\\pi}{18}, \\frac{5\\pi}{18}, \\frac{13\\pi}{18}, \\frac{17\\pi}{18}$."},{"concept":"Lösung fällt weg","example":"$5\\cos(3x) = 1$ in $[0, \\frac{\\pi}{2}]$: nur $x \\approx 0{,}4565$; $1{,}6379$ ist zu gross."},{"concept":"Mit Verschiebung $b$","example":"$2\\cos(2x - \\pi) - \\sqrt2 = 0$: $x = \\frac{3\\pi}{8} + k\\pi$ oder $x = \\frac{5\\pi}{8} + k\\pi$."}],"story":{"title":"Das Riesenrad im Zeitraffer","setting":"Du steuerst ein Riesenrad, das sich viel schneller dreht als normal. Die Höhe deiner Gondel folgt einer Sinuskurve.","ending":"Du hast jeden Moment gefunden, in dem die Gondel die richtige Höhe hat: substituieren, lösen, zurückrechnen, Intervall prüfen.","scenes":[{"heading":"Der Platzhalter","narration":["Die Steuerung zeigt $\\sin(2x + 40^\\circ) = 1$.","Du setzt $z = 2x + 40^\\circ$. Jetzt steht da $\\sin z = 1$, also $z = 90^\\circ$.","Das nennt man **Substitution**: Du ersetzt das ganze Argument $ax+b$ durch $z$. Gesucht ist aber $x$. Darum musst du am Schluss zurückrechnen: $x=\\frac{z-b}{a}$. Dieser Schritt heisst **Rücksubstitution**."],"challenge":{"prompt":"Löse $2x + 40^\\circ = 90^\\circ$ nach $x$ (in Grad).","options":[],"answer":-1,"explain":"$2x = 50^\\circ$, $x = 25^\\circ$.","exercise":{"kind":"number","exprs":["25"],"vars":[]}},"practice":[{"type":"gap","prompt":"Du ersetzt in $\\sin(2x+40^\\circ)$ das ganze Argument $2x+40^\\circ$ durch $z$. Dieser Schritt heisst ___.","answers":["Substitution","die Substitution","Substituieren"],"hint":"Ein Fremdwort für «Ersetzung», mit S am Anfang.","explain":"Am Schluss machst du sie mit der Rücksubstitution wieder rückgängig."},{"type":"number","prompt":"Der Kosinus wird $1$, wenn innen $0^\\circ$ steht. Welches $x$ folgt daraus für $\\cos(3x-30^\\circ)=1$ (in Grad)?","kind":"number","exprs":["10"],"vars":[],"explain":"$3x-30^\\circ=0^\\circ$, also $3x=30^\\circ$ und $x=10^\\circ$."}]},{"heading":"Doppelt so schnell","narration":["$z$ wiederholt sich nach $360^\\circ$. Weil $z = 2x + 40^\\circ$, wiederholt sich $x$ schon nach $180^\\circ$.","Also: $x = 25^\\circ + k \\cdot 180^\\circ$.","Allgemein teilst du die Periode durch den Faktor $a$ vor $x$: Bei $\\sin(ax+b)$ und $\\cos(ax+b)$ ist sie $\\frac{2\\pi}{a}$. Die Verschiebung $b$ ändert daran nichts. Beispiel: $\\cos(5x+2)$ hat die Periode $\\frac{2\\pi}{5}$."],"challenge":{"prompt":"Welche Periode in $x$ hat $\\sin(3x)$ (Bogenmass)?","options":[],"answer":-1,"explain":"$2\\pi$ geteilt durch $3$.","exercise":{"kind":"number","exprs":["2*pi/3"],"vars":[]}},"practice":[{"type":"number","prompt":"Welche Periode in $x$ hat $\\sin(5x+20^\\circ)$ (in Grad)?","kind":"number","exprs":["72"],"vars":[],"explain":"$360^\\circ:5=72^\\circ$. Die Verschiebung $20^\\circ$ ändert daran nichts."},{"type":"number","prompt":"$\\cos(ax)$ hat die Periode $\\frac\\pi3$ und $a>0$. Wie gross ist $a$?","kind":"number","exprs":["6"],"vars":[],"explain":"$\\frac{2\\pi}a=\\frac\\pi3$, also $a=6$."}]},{"heading":"Die zwei Zwillinge","narration":["Nun gilt $\\sin(3x) = 0{,}5$. Mit $u = 3x$: $u_1 = \\frac{\\pi}{6}$, $u_2 = \\frac{5\\pi}{6}$.","Zurück: $x_1 = \\frac{\\pi}{18}$.","Dazu brauchst du exakte Werte: $\\sin30^\\circ=\\frac12$, $\\sin45^\\circ=\\frac{\\sqrt2}{2}$, $\\sin60^\\circ=\\frac{\\sqrt3}{2}$. Beim Sinus ist der **Zwilling** $180^\\circ-z_1$, beim Kosinus $360^\\circ-z_1$.","Mit Verschiebung in Grad: $\\sin(3x+15^\\circ)=\\frac{\\sqrt2}{2}$. $z_1=45^\\circ$ gibt $3x=30^\\circ$, also $x_1=10^\\circ$. $z_2=135^\\circ$ gibt $3x=120^\\circ$, also $x_2=40^\\circ$.","Die **Periode** ist $360^\\circ:3=120^\\circ$. Alle Lösungen: $x=10^\\circ+k\\cdot120^\\circ$ oder $x=40^\\circ+k\\cdot120^\\circ$. Zwischen $0^\\circ$ und $180^\\circ$ liegen also $10^\\circ$, $40^\\circ$, $130^\\circ$ und $160^\\circ$."],"challenge":{"prompt":"Wie gross ist $x_2 = \\frac{u_2}{3}$?","options":[],"answer":-1,"explain":"$\\frac{5\\pi}{6} : 3 = \\frac{5\\pi}{18}$.","exercise":{"kind":"number","exprs":["5*pi/18"],"vars":[]}},"practice":[{"type":"number","prompt":"$\\sin(2x+10^\\circ)=\\frac12$. Gib die zwei Lösungen in $[0^\\circ,180^\\circ)$ an (in Grad, getrennt mit ;).","kind":"set","exprs":["10","70"],"vars":[],"explain":"$z=30^\\circ$ gibt $x=10^\\circ$, $z=150^\\circ$ gibt $x=70^\\circ$."},{"type":"number","prompt":"$\\cos(4x)=\\frac12$. Gib die zwei Lösungen in $[0^\\circ,90^\\circ)$ an (in Grad, getrennt mit ;).","kind":"set","exprs":["15","75"],"vars":[],"explain":"$z_1=60^\\circ$ und $z_2=360^\\circ-60^\\circ=300^\\circ$. Durch $4$: $15^\\circ$ und $75^\\circ$."}]},{"heading":"Runde um Runde","narration":["Gesucht sind alle Lösungen in $[0, \\pi]$. Du addierst $\\frac{2\\pi}{3} = \\frac{12\\pi}{18}$.","$\\frac{\\pi}{18} + \\frac{12\\pi}{18} = \\frac{13\\pi}{18}$ liegt noch drin.","Vergleiche mit gleichem Nenner: $\\pi=\\frac{18\\pi}{18}$ und $\\frac{\\pi}{2}=\\frac{9\\pi}{18}$. Was grösser ist als die rechte Grenze, fällt weg. So siehst du auch bei einem kürzeren Intervall sofort, was übrig bleibt."],"challenge":{"prompt":"Welche Lösung entsteht aus $\\frac{5\\pi}{18}$ plus Periode?","options":[],"answer":-1,"explain":"$\\frac{17\\pi}{18} \\le \\pi$.","exercise":{"kind":"number","exprs":["17*pi/18"],"vars":[]}},"practice":[{"type":"number","prompt":"Eine Gleichung hat die Basislösungen $20^\\circ$ und $50^\\circ$ und in $x$ die Periode $90^\\circ$. Wie gross ist die grösste Lösung in $[0^\\circ,180^\\circ]$ (in Grad)?","kind":"number","exprs":["140"],"vars":[],"explain":"$20^\\circ, 110^\\circ$ und $50^\\circ, 140^\\circ$ liegen drin. $200^\\circ$ ist zu gross."},{"type":"number","prompt":"Gib alle vier Lösungen von $\\cos(2x)=\\frac12$ in $[0^\\circ,360^\\circ)$ an (in Grad, getrennt mit ;).","kind":"set","exprs":["30","150","210","330"],"vars":[],"explain":"$2x=60^\\circ$ oder $300^\\circ$, also $30^\\circ$ und $150^\\circ$. Plus Periode $180^\\circ$: $210^\\circ$ und $330^\\circ$."}]},{"heading":"Eine Gondel zu viel","narration":["Neu: $5\\cos(3x) = 1$ in $[0, \\frac{\\pi}{2}]$. Erst teilen: $\\cos(3x) = 0{,}2$.","$x_1 = \\frac{\\arccos 0{,}2}{3} \\approx 0{,}4565$, $x_2 = \\frac{2\\pi - \\arccos 0{,}2}{3} \\approx 1{,}6379$.","Achte auf die Reihenfolge: zuerst $z_2=2\\pi-z_1$ bilden, dann alles durch den Faktor teilen. Beim Faktor $4$ wäre das $\\frac{2\\pi-z_1}{4}=\\frac{\\pi}{2}-\\frac{z_1}{4}$. Ob ein Wert im Intervall liegt, prüfst du mit Dezimalzahlen."],"challenge":{"prompt":"Welche Lösungen liegen in $[0, \\frac{\\pi}{2}]$ ($\\frac{\\pi}{2} \\approx 1{,}5708$)?","options":["Beide","Nur $0{,}4565$","Nur $1{,}6379$"],"answer":1,"explain":"$1{,}6379 > 1{,}5708$.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"Löse $4\\cos(2x)=1$ in $[0,\\pi)$ (im Bogenmass, auf 2 Dezimalen, getrennt mit ;).","kind":"set","exprs":["acos(0.25)/2","(2*pi-acos(0.25))/2"],"vars":[],"explain":"$\\cos(2x)=0{,}25$, $z_1\\approx1{,}318$. $x_1\\approx0{,}66$ und $x_2=\\frac{2\\pi-1{,}318}2\\approx2{,}48$."},{"type":"number","prompt":"$3\\sin(2x)=2$ hat in $[0,1]$ genau eine Lösung. Wie gross ist sie (im Bogenmass, auf 2 Dezimalen)?","kind":"number","exprs":["asin(2/3)/2"],"vars":[],"explain":"$\\sin(2x)=\\frac23$, $z_1\\approx0{,}730$, $x_1\\approx0{,}36$. Der Zwilling $x_2\\approx1{,}21$ liegt ausserhalb."}]},{"heading":"Verschoben und gestaucht","narration":["Zuletzt: $2\\cos(2x - \\pi) - \\sqrt2 = 0$, also $\\cos(2x - \\pi) = \\frac{\\sqrt2}{2}$.","Mit $u = 2x - \\pi$: $u_1 = \\frac{\\pi}{4}$, also $x_1 = \\frac{5\\pi}{8}$.","Statt $2\\pi-\\frac{\\pi}{4}$ darfst du auch $-\\frac{\\pi}{4}$ nehmen, das ist nur eine Runde früher. Zu jeder Basislösung kommt am Schluss die Periode in $x$ dazu, hier $k\\cdot\\frac{2\\pi}{2}=k\\pi$."],"challenge":{"prompt":"Aus $u_2 = -\\frac{\\pi}{4}$: Wie gross ist $x_2$?","options":[],"answer":-1,"explain":"$2x = \\frac{3\\pi}{4}$, $x = \\frac{3\\pi}{8}$.","exercise":{"kind":"number","exprs":["3*pi/8"],"vars":[]}},"practice":[{"type":"number","prompt":"Löse $2\\sin(2x-60^\\circ)-1=0$ in $[0^\\circ,180^\\circ)$ (in Grad, getrennt mit ;).","kind":"set","exprs":["45","105"],"vars":[],"explain":"$\\sin z=\\frac12$: $z=30^\\circ$ gibt $x=45^\\circ$, $z=150^\\circ$ gibt $x=105^\\circ$."},{"type":"number","prompt":"$\\cos(3x-90^\\circ)=\\frac12$. Du nimmst $z=-60^\\circ$. Wie gross ist $x$ (in Grad)?","kind":"number","exprs":["10"],"vars":[],"explain":"$3x=-60^\\circ+90^\\circ=30^\\circ$, also $x=10^\\circ$."}]},{"heading":"Die krumme Steuerung","narration":["Eine zweite Steuerung zeigt $\\cos(2x+1)=0{,}3$. Du gehst gleich vor, nur mit Dezimalzahlen im Bogenmass.","$z_1=\\arccos0{,}3\\approx1{,}2661$ und $z_2=2\\pi-z_1\\approx5{,}0171$. Zurück: $x_1=\\frac{1{,}2661-1}{2}\\approx0{,}1331$ und $x_2=\\frac{5{,}0171-1}{2}\\approx2{,}0085$.","Beim Tangens genügt eine Basislösung. $\\tan(2x-1)=3$: $z_0=\\arctan3\\approx1{,}2490$, also $x_0=\\frac{1{,}2490+1}{2}\\approx1{,}1245$.","Der Tangens hat nur die Periode $\\pi$. In $x$ ist sie bei $\\tan(ax+b)$ also $\\frac{\\pi}{a}$. Bei $\\tan(5x)$ wäre das $\\frac{\\pi}{5}$."],"challenge":{"prompt":"Aus $\\tan(4x+2)=c$ hast du $z_0$ bestimmt. Wie lautet $x_0$?","options":["$\\frac{z_0-2}{4}$","$\\frac{z_0}{4}-2$","$\\frac{z_0+2}{4}$"],"answer":0,"explain":"$4x+2=z_0$: zuerst $2$ abziehen, dann alles durch $4$ teilen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"$\\sin(3x-1)=0{,}4$. Berechne aus dem Hauptwert die Lösung $x_1$ (im Bogenmass, auf 2 Dezimalen).","kind":"number","exprs":["(asin(0.4)+1)/3"],"vars":[],"explain":"$z_1=\\arcsin0{,}4\\approx0{,}412$. $x_1=\\frac{0{,}412+1}3\\approx0{,}47$."},{"type":"number","prompt":"$\\tan(3x+2)=5$. Wie gross ist die kleinste positive Lösung (im Bogenmass, auf 2 Dezimalen)?","kind":"number","exprs":["(atan(5)-2+pi)/3"],"vars":[],"explain":"$x_0=\\frac{1{,}373-2}3\\approx-0{,}209$ ist negativ. Plus Periode $\\frac\\pi3$: $\\approx0{,}84$."}]},{"heading":"Wie oft pro Fahrt?","narration":["Die Chefin fragt: Wie oft gilt $\\cos(2x)=0{,}6$ für $x$ in $[0,2\\pi)$? Du musst nichts ausrechnen.","Läuft $x$ von $0$ bis $2\\pi$, dann läuft $z=2x$ von $0$ bis $4\\pi$. Das sind zwei volle Perioden.","Für $0<|c|<1$ gibt es pro Periode zwei Lösungen. Also sind es $2\\cdot2=4$. Allgemein hat dann $\\sin(ax)=c$ oder $\\cos(ax)=c$ für $a=1,2,3,\\dots$ in $[0,2\\pi)$ genau $2a$ Lösungen."],"challenge":{"prompt":"Wie viele Lösungen hat $\\cos(5x)=0{,}1$ in $[0,2\\pi)$?","options":["$5$","$10$","$2$"],"answer":1,"explain":"$z=5x$ durchläuft fünf Perioden mit je zwei Lösungen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"number","prompt":"Wie viele Lösungen hat $\\sin(6x)=-0{,}3$ in $[0,2\\pi)$?","kind":"number","exprs":["12"],"vars":[],"explain":"$z=6x$ durchläuft sechs Perioden mit je zwei Lösungen."},{"type":"number","prompt":"Wie viele Lösungen hat $\\tan(4x)=2$ in $[0,2\\pi)$?","kind":"number","exprs":["8"],"vars":[],"explain":"$z=4x$ läuft von $0$ bis $8\\pi$. Das sind acht Tangens-Perioden mit je einer Lösung."}]}]},"terms":[{"term":"Substitution","definition":"Ersetzen eines Terms wie $ax + b$ durch eine neue Variable $z$."},{"term":"Rücksubstitution","definition":"Die Lösungen für $z$ in $ax + b = z$ einsetzen und nach $x$ auflösen."},{"term":"Periode in $x$","definition":"Bei $\\sin(ax+b)$, $\\cos(ax+b)$: $\\frac{2\\pi}{a}$; bei $\\tan(ax+b)$: $\\frac{\\pi}{a}$ ($a>0$)."},{"term":"Lösungsintervall","definition":"Vorgegebener Bereich, in dem alle Lösungen aufgelistet werden."},{"term":"Lösungsmenge","definition":"Menge aller Lösungen; ohne Intervall mit $k \\in \\mathbb{Z}$ geschrieben."},{"term":"Probe","definition":"Einsetzen der Lösung in die Ausgangsgleichung zur Kontrolle."}],"facts":[{"statement":"Bei $\\sin(3x) = c$ ist die Periode in $x$ gleich $\\frac{2\\pi}{3}$.","isTrue":true,"explain":"$2\\pi$ geteilt durch $3$."},{"statement":"Bei $\\sin(3x) = c$ ist die Periode in $x$ gleich $6\\pi$.","isTrue":false,"explain":"Man teilt durch 3, man multipliziert nicht."},{"statement":"$\\sin(2x + 40^\\circ) = 1$ hat die Lösung $x = 25^\\circ$.","isTrue":true,"explain":"$2 \\cdot 25^\\circ + 40^\\circ = 90^\\circ$."},{"statement":"Nach der Substitution muss man nicht zurückrechnen.","isTrue":false,"explain":"Gesucht ist $x$, nicht $z$."},{"statement":"$\\sin(3x) = 0{,}5$ hat in $[0, \\pi]$ genau vier Lösungen.","isTrue":true,"explain":"$\\frac{\\pi}{18}, \\frac{5\\pi}{18}, \\frac{13\\pi}{18}, \\frac{17\\pi}{18}$."},{"statement":"$5\\cos(3x) = 1$ hat in $[0, \\frac{\\pi}{2}]$ zwei Lösungen.","isTrue":false,"explain":"Nur $0{,}4565$; $1{,}6379 > \\frac{\\pi}{2}$."},{"statement":"Bei $2\\cos(2x - \\pi) = \\sqrt2$ ist die Periode in $x$ gleich $\\pi$.","isTrue":true,"explain":"$\\frac{2\\pi}{2} = \\pi$."},{"statement":"Bei $5\\cos(3x) = 1$ teilt man vor der Substitution durch 5.","isTrue":true,"explain":"So entsteht $\\cos(3x) = 0{,}2$."},{"statement":"Bei $\\tan(2x) = c$ ist die Periode in $x$ gleich $\\pi$.","isTrue":false,"explain":"$\\frac{\\pi}{2}$."}],"quiz":[{"question":"Welche Substitution passt zu $\\sin(2x + 40^\\circ) = 1$?","options":["$z = \\sin x$","$z = 2x + 40^\\circ$","$z = 2x$","$z = 40^\\circ$"],"answer":1,"explain":"Man ersetzt das ganze Argument."},{"question":"Periode in $x$ von $\\cos(4x + 1)$?","options":["$8\\pi$","$\\frac{\\pi}{4}$","$\\frac{\\pi}{2}$","$2\\pi$"],"answer":2,"explain":"$\\frac{2\\pi}{4} = \\frac{\\pi}{2}$."},{"question":"Aus $3x = \\frac{\\pi}{6}$ folgt …","options":["$x = \\frac{\\pi}{2}$","$x = \\frac{\\pi}{18}$","$x = \\frac{\\pi}{3}$","$x = \\frac{3\\pi}{6}$"],"answer":1,"explain":"$\\frac{\\pi}{6} : 3 = \\frac{\\pi}{18}$."},{"question":"Was machst du bei $5\\cos(3x) = 1$ zuerst?","options":["Substituieren","Durch 5 teilen","Quadrieren","Periode addieren"],"answer":1,"explain":"Erst $\\cos(3x) = 0{,}2$ herstellen."},{"question":"Alle Lösungen von $\\sin(2x + 40^\\circ) = 1$?","options":["$x = 25^\\circ + k\\cdot 360^\\circ$","$x = 25^\\circ + k \\cdot 180^\\circ$","$x = 45^\\circ + k\\cdot 180^\\circ$","$x = 25^\\circ + k\\cdot 90^\\circ$"],"answer":1,"explain":"$z = 90^\\circ + k\\cdot 360^\\circ$, durch 2 geteilt."},{"question":"Welche Zahl löst $2\\cos(2x - \\pi) - \\sqrt2 = 0$?","options":["$\\frac{\\pi}{8}$","$\\frac{3\\pi}{8}$","$\\frac{\\pi}{4}$","$\\frac{\\pi}{2}$"],"answer":1,"explain":"$2\\cdot\\frac{3\\pi}{8} - \\pi = -\\frac{\\pi}{4}$, $\\cos(-\\frac{\\pi}{4}) = \\frac{\\sqrt2}{2}$."},{"question":"Wie prüfst du, ob $1{,}6379$ in $[0, \\frac{\\pi}{2}]$ liegt?","options":["Mit $\\frac{\\pi}{2} \\approx 1{,}5708$ vergleichen","Mit der Periode $2\\pi$ multiplizieren und vergleichen","Den Sinus des Werts berechnen und prüfen","Mit $\\pi \\approx 3{,}1416$ als Grenze vergleichen"],"answer":0,"explain":"Grenzen als Dezimalzahl vergleichen."}],"cloze":[{"sentence":"Bei $\\sin(ax+b)=c$ setzt man $z$ gleich ___.","answer":"ax+b","hint":"Das ganze Argument"},{"sentence":"Die Periode in $x$ von $\\sin(ax+b)$ ist $2\\pi$ geteilt durch ___.","answer":"a","hint":"Der Faktor vor $x$"},{"sentence":"Nach dem Lösen für $z$ folgt die ___.","answer":"Rücksubstitution","hint":"Zurück zu $x$"},{"sentence":"$\\sin(3x) = 0{,}5$ hat in $[0,\\pi]$ genau ___ Lösungen.","answer":"4","hint":"Zwei pro Periode $\\frac{2\\pi}{3}$"},{"sentence":"Aus $2x + 40^\\circ = 90^\\circ$ folgt $x$ = ___ Grad.","answer":"25","hint":"$50^\\circ : 2$"},{"sentence":"Bei $\\tan(ax+b)$ ist die Periode in $x$ gleich $\\pi$ geteilt durch ___.","answer":"a","hint":"Tangens-Periode $\\pi$"}],"sequences":[{"prompt":"Ordne die Schritte für $\\text{trig}(ax+b) = c$.","items":["Nach $\\text{trig}(ax+b) = c$ umformen","$z = ax + b$ substituieren","Grundgleichung für $z$ lösen","Zurück: $x = \\frac{z-b}{a}$","Periode addieren und Intervall prüfen"]}],"exam":[{"question":"Lösungsmenge von $\\sin(3x) = 0{,}5$ in $[0, \\pi]$?","options":["$\\{\\frac{\\pi}{18}, \\frac{5\\pi}{18}, \\frac{7\\pi}{18}, \\frac{11\\pi}{18}\\}$","$\\{\\frac{\\pi}{18}, \\frac{5\\pi}{18}, \\frac{13\\pi}{18}, \\frac{17\\pi}{18}\\}$","$\\{\\frac{\\pi}{6}, \\frac{5\\pi}{6}, \\frac{13\\pi}{6}, \\frac{17\\pi}{6}\\}$","$\\{\\frac{\\pi}{18}, \\frac{13\\pi}{18}, \\frac{25\\pi}{18}\\}$"],"answer":1,"explain":"Zwei Basislösungen, je plus $\\frac{2\\pi}{3}$."},{"question":"Lösungsmenge von $\\sin(3x) = 0{,}5$ in $[0, \\frac{\\pi}{2}]$?","options":["$\\{\\frac{\\pi}{18}\\}$","$\\{\\frac{\\pi}{18}, \\frac{5\\pi}{18}, \\frac{13\\pi}{18}\\}$","$\\{\\frac{\\pi}{18}, \\frac{5\\pi}{18}\\}$","$\\{\\frac{5\\pi}{18}\\}$"],"answer":2,"explain":"$\\frac{13\\pi}{18} > \\frac{9\\pi}{18} = \\frac{\\pi}{2}$."},{"question":"Alle Lösungen von $2\\cos(2x - \\pi) - \\sqrt2 = 0$?","options":["$x = \\frac{\\pi}{8} + k\\pi$ oder $x = \\frac{7\\pi}{8} + k\\pi$","$x = \\frac{3\\pi}{8} + k\\pi$ oder $x = \\frac{5\\pi}{8} + k\\pi$","$x = \\frac{3\\pi}{8} + 2k\\pi$ oder $x = \\frac{5\\pi}{8} + 2k\\pi$","$x = \\frac{3\\pi}{4} + k\\pi$ oder $x = \\frac{5\\pi}{4} + k\\pi$"],"answer":1,"explain":"$u = \\pm\\frac{\\pi}{4}$, $x = \\frac{u + \\pi}{2}$, Periode $\\pi$."},{"question":"$5\\cos(3x) = 1$ in $[0, \\frac{\\pi}{2}]$ (gerundet)?","options":["$\\{0{,}4565; 1{,}6379\\}$","$\\{1{,}3694\\}$","$\\{0{,}4565\\}$","$\\{0{,}2\\}$"],"answer":2,"explain":"$\\frac{\\arccos 0{,}2}{3} \\approx 0{,}4565$; $1{,}6379$ ist zu gross."},{"question":"Wie viele Lösungen hat $\\sin(4x) = 0{,}3$ in $[0, 2\\pi)$?","options":["2","4","8","16"],"answer":2,"explain":"$z = 4x$ läuft über $[0, 8\\pi)$: vier Perioden mit je zwei Lösungen."},{"question":"Periode in $x$ der Lösungen von $\\tan(3x + 1) = 2$?","options":["$\\pi$","$\\frac{\\pi}{3}$","$\\frac{2\\pi}{3}$","$3\\pi$"],"answer":1,"explain":"$\\pi$ geteilt durch 3."},{"question":"Welche Lösung von $\\sin(2x + 40^\\circ) = 1$ liegt in $[180^\\circ, 360^\\circ)$?","options":["$205^\\circ$","$215^\\circ$","$250^\\circ$","$295^\\circ$"],"answer":0,"explain":"$25^\\circ + 180^\\circ = 205^\\circ$."},{"question":"$\\cos(2x) = c$, $z_1 = \\arccos c$, $x_1 = \\frac{z_1}{2}$. Zweite Basislösung?","options":["$\\pi - \\frac{z_1}{2}$","$\\frac{\\pi - z_1}{2}$","$2\\pi - z_1$","$\\frac{z_1}{2} + \\pi$"],"answer":0,"explain":"$\\frac{2\\pi - z_1}{2} = \\pi - \\frac{z_1}{2}$."}],"math":{"formulas":[{"name":"Substitution","latex":"z = ax + b \\;\\Rightarrow\\; x = \\frac{z - b}{a}","explain":"Immer, wenn das Argument linear in $x$ ist."},{"name":"Periode in x (Sinus, Kosinus)","latex":"p = \\frac{2\\pi}{a}","explain":"Abstand der Lösungen einer Familie bei $\\sin(ax+b)$, $\\cos(ax+b)$, $a > 0$."},{"name":"Periode in x (Tangens)","latex":"p = \\frac{\\pi}{a}","explain":"Abstand der Lösungen bei $\\tan(ax+b)$, $a > 0$."}],"workedExamples":[{"title":"Substitution in Grad","problem":"Löse $\\sin(2x + 40^\\circ) = 1$.","result":"$x = 25^\\circ + k \\cdot 180^\\circ$, $k \\in \\mathbb{Z}$","steps":[{"explain":"Substituieren.","work":"z = 2x + 40^\\circ,\\quad \\sin z = 1","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}},{"explain":"Grundgleichung lösen; beide Lösungen fallen zusammen, da $180^\\circ - 90^\\circ = 90^\\circ$.","work":"z = 90^\\circ + k\\cdot 360^\\circ","check":{"prompt":"$z$ in Grad mit $k = 0$?","kind":"number","exprs":["90"],"vars":[]}},{"explain":"Zurück nach $x$ auflösen.","work":"2x = 50^\\circ + k\\cdot 360^\\circ \\Rightarrow x = 25^\\circ + k\\cdot 180^\\circ","check":{"prompt":"$x$ mit $k = 0$ in Grad?","kind":"number","exprs":["25"],"vars":[]}}]},{"title":"Vier Lösungen im Intervall","problem":"Löse $\\sin(3x) = 0{,}5$ für $x \\in [0, \\pi]$.","result":"$x \\in \\{\\frac{\\pi}{18}, \\frac{5\\pi}{18}, \\frac{13\\pi}{18}, \\frac{17\\pi}{18}\\}$","steps":[{"explain":"Substitution $u = 3x$, Grundgleichung lösen.","work":"u_1 = \\tfrac{\\pi}{6},\\quad u_2 = \\pi - \\tfrac{\\pi}{6} = \\tfrac{5\\pi}{6}","check":{"prompt":"Wie gross ist $u_2$?","kind":"number","exprs":["5*pi/6"],"vars":[]}},{"explain":"Durch 3 teilen.","work":"x_1 = \\tfrac{\\pi}{18},\\quad x_2 = \\tfrac{5\\pi}{18}","check":{"prompt":"Gib $x_1$ und $x_2$ an.","kind":"set","exprs":["pi/18","5*pi/18"],"vars":[]}},{"explain":"Periode $\\frac{2\\pi}{3} = \\frac{12\\pi}{18}$ addieren.","work":"\\tfrac{13\\pi}{18},\\; \\tfrac{17\\pi}{18}","check":{"prompt":"Gib die zwei neuen Lösungen an.","kind":"set","exprs":["13*pi/18","17*pi/18"],"vars":[]}},{"explain":"Nochmals addieren gibt $\\frac{25\\pi}{18} > \\pi$: fertig.","work":"L = \\{\\tfrac{\\pi}{18}, \\tfrac{5\\pi}{18}, \\tfrac{13\\pi}{18}, \\tfrac{17\\pi}{18}\\}","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}]},{"title":"Eine Lösung fällt weg","problem":"Löse $5\\cos(3x) = 1$ für $x \\in [0, \\frac{\\pi}{2}]$ (4 Dezimalen).","result":"$x \\approx 0{,}4565$","steps":[{"explain":"Durch 5 teilen.","work":"\\cos(3x) = 0{,}2","check":{"prompt":"Welcher Wert steht rechts?","kind":"number","exprs":["0.2"],"vars":[]}},{"explain":"Hauptwert, dann durch 3 teilen.","work":"x_1 = \\tfrac{\\arccos 0{,}2}{3} \\approx \\tfrac{1{,}3694}{3} \\approx 0{,}4565","check":{"prompt":"$x_1$ auf 4 Dezimalen?","kind":"number","exprs":["acos(0.2)/3"],"vars":[]}},{"explain":"Zweite Basislösung mit $2\\pi - z_1$.","work":"x_2 = \\tfrac{2\\pi - 1{,}3694}{3} \\approx 1{,}6379","check":{"prompt":"$x_2$ auf 4 Dezimalen?","kind":"number","exprs":["(2*pi-acos(0.2))/3"],"vars":[]}},{"explain":"Vergleich mit $\\frac{\\pi}{2} \\approx 1{,}5708$: $x_2$ zu gross; $x_2 - \\frac{2\\pi}{3}$ negativ; $x_1 + \\frac{2\\pi}{3}$ zu gross.","work":"L = \\{0{,}4565\\}","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}]},{"title":"Mit Verschiebung","problem":"Löse $2\\cos(2x - \\pi) - \\sqrt2 = 0$.","result":"$x = \\frac{3\\pi}{8} + k\\pi$ oder $x = \\frac{5\\pi}{8} + k\\pi$","steps":[{"explain":"Nach dem Kosinus auflösen.","work":"\\cos(2x - \\pi) = \\tfrac{\\sqrt2}{2}","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}},{"explain":"Substitution $u = 2x - \\pi$; Hauptwert und $-u_1$ (gleichwertig zu $2\\pi - u_1$).","work":"u = \\tfrac{\\pi}{4} + 2k\\pi \\;\\lor\\; u = -\\tfrac{\\pi}{4} + 2k\\pi","check":{"prompt":"Hauptwert $u_1$?","kind":"number","exprs":["pi/4"],"vars":[]}},{"explain":"Zurück: $x = \\frac{u + \\pi}{2}$; Periode $\\pi$.","work":"x = \\tfrac{5\\pi}{8} + k\\pi \\;\\lor\\; x = \\tfrac{3\\pi}{8} + k\\pi","check":{"prompt":"Gib die zwei Basislösungen an.","kind":"set","exprs":["5*pi/8","3*pi/8"],"vars":[]}},{"explain":"Probe mit $x = \\frac{3\\pi}{8}$.","work":"2\\cos(-\\tfrac{\\pi}{4}) - \\sqrt2 = \\sqrt2 - \\sqrt2 = 0","check":{"prompt":"","kind":"none","exprs":[],"vars":[]}}]}],"templates":[{"id":"t4","title":"Periode in x","skill":"Periode von sin(ax+b) bestimmen","difficulty":1,"text":"Welche Periode in $x$ haben die Lösungen von $\\sin({a}x {b:+}) = 0.5$? (Bogenmass)","params":[{"name":"a","min":2,"max":6,"step":1,"exclude":[]},{"name":"b","min":-3,"max":3,"step":1,"exclude":[0]}],"derived":[],"constraints":[],"answers":[{"label":"p","kind":"number","exprs":["2*pi/a"],"vars":[],"display":"\\frac{2\\pi}{{a}}"}],"hint":"Die Sinus-Periode $2\\pi$ durch den Faktor vor $x$ teilen.","steps":["Der Sinus hat die Periode $2\\pi$.","$z = {a}x {b:+}$ wächst um $2\\pi$, wenn $x$ um $\\frac{2\\pi}{{a}}$ wächst.","$p = \\frac{2\\pi}{{a}} \\approx {=round(2*pi/a,4)}$."]},{"id":"t5","title":"sin(ax) = c im Grundbereich","skill":"Substitution und Rücksubstitution","difficulty":2,"text":"Löse $\\sin({a}x) = {c}$ für $x \\in [0, \\frac{2\\pi}{{a}})$ (4 Dezimalen).","params":[{"name":"a","min":2,"max":5,"step":1,"exclude":[]},{"name":"c","min":0.1,"max":0.9,"step":0.1,"exclude":[]}],"derived":[],"constraints":[],"answers":[{"label":"x","kind":"set","exprs":["asin(c)/a","(pi-asin(c))/a"],"vars":[],"display":""}],"hint":"Setze $z = {a}x$ und löse $\\sin z = {c}$.","steps":["Substitution: $z = {a}x$, $\\sin z = {c}$.","$z_1 = \\arcsin({c}) \\approx {=round(asin(c),4)}$, $z_2 = \\pi - z_1 \\approx {=round(pi-asin(c),4)}$.","Rücksubstitution: $x_1 = \\frac{z_1}{{a}} \\approx {=round(asin(c)/a,4)}$, $x_2 = \\frac{z_2}{{a}} \\approx {=round((pi-asin(c))/a,4)}$."]},{"id":"t6","title":"cos(ax+b) = c: Basislösungen","skill":"Rücksubstitution mit Verschiebung","difficulty":2,"text":"Löse $\\cos({a}x {b:+}) = {c}$. Gib die zwei Basislösungen an, die aus $z_1 = \\arccos({c})$ und $z_2 = 2\\pi - z_1$ entstehen (4 Dezimalen).","params":[{"name":"a","min":2,"max":4,"step":1,"exclude":[]},{"name":"b","min":-3,"max":3,"step":1,"exclude":[0]},{"name":"c","min":-0.9,"max":0.9,"step":0.1,"exclude":[0]}],"derived":[],"constraints":[],"answers":[{"label":"x","kind":"set","exprs":["(acos(c)-b)/a","(2*pi-acos(c)-b)/a"],"vars":[],"display":""}],"hint":"Setze $z = {a}x {b:+}$; danach $x = \\frac{z - ({b})}{{a}}$.","steps":["$z = {a}x {b:+}$, $\\cos z = {c}$.","$z_1 = \\arccos({c}) \\approx {=round(acos(c),4)}$, $z_2 = 2\\pi - z_1 \\approx {=round(2*pi-acos(c),4)}$.","$x_1 = \\frac{z_1 - ({b})}{{a}} \\approx {=round((acos(c)-b)/a,4)}$, $x_2 = \\frac{z_2 - ({b})}{{a}} \\approx {=round((2*pi-acos(c)-b)/a,4)}$.","Alle Lösungen: plus $k\\frac{2\\pi}{{a}}$, $k \\in \\mathbb{Z}$."]},{"id":"t7","title":"tan(ax+b) = c","skill":"Tangens mit Substitution","difficulty":2,"text":"Löse $\\tan({a}x {b:+}) = {c}$. Gib die Basislösung aus dem Hauptwert $\\arctan({c})$ an (4 Dezimalen).","params":[{"name":"a","min":2,"max":5,"step":1,"exclude":[]},{"name":"b","min":-3,"max":3,"step":1,"exclude":[0]},{"name":"c","min":-4,"max":4,"step":1,"exclude":[0]}],"derived":[],"constraints":[],"answers":[{"label":"x_0","kind":"number","exprs":["(atan(c)-b)/a"],"vars":[],"display":""}],"hint":"Setze $z = {a}x {b:+}$, Hauptwert mit $\\arctan$.","steps":["$z = {a}x {b:+}$, $\\tan z = {c}$.","$z_0 = \\arctan({c}) \\approx {=round(atan(c),4)}$.","$x_0 = \\frac{z_0 - ({b})}{{a}} \\approx {=round((atan(c)-b)/a,4)}$.","Alle Lösungen: $x = x_0 + k\\frac{\\pi}{{a}}$."]},{"id":"t8","title":"Anzahl Lösungen im Intervall","skill":"Lösungen im Intervall zählen","difficulty":3,"text":"Wie viele Lösungen hat $\\sin({a}x) = {c}$ im Intervall $[0, 2\\pi)$?","params":[{"name":"a","min":2,"max":6,"step":1,"exclude":[]},{"name":"c","min":-0.9,"max":0.9,"step":0.1,"exclude":[0]}],"derived":[],"constraints":[],"answers":[{"label":"Anzahl","kind":"number","exprs":["2*a"],"vars":[],"display":""}],"hint":"Wie viele volle Perioden durchläuft $z = {a}x$ für $x \\in [0, 2\\pi)$?","steps":["$z = {a}x$ läuft über $[0, {=2*a}\\pi)$.","Das sind ${a}$ volle Perioden von je $2\\pi$.","Weil $0 < |{c}| < 1$: genau zwei Lösungen pro Periode.","Anzahl: $2 \\cdot {a} = {=2*a}$."]}],"hard":[{"id":"h1","title":"Schiff und Gezeiten","skill":"Kosinusgleichung mit linearem Argument im Sachzusammenhang","difficulty":3,"text":"In einem Hafen beträgt die Wassertiefe $d(t) = {M} + {A}\\cos\\left(\\frac{\\pi}{6}(t - {u})\\right)$ (in m, $t$ in Stunden nach Mitternacht, Argument im Bogenmass). Ein Schiff braucht mindestens $ {D}$ m Wassertiefe. Um $t = {u}$ ist Hochwasser. a) Zu welcher Zeit $t$ nach diesem Hochwasser sinkt die Tiefe zum ersten Mal auf $ {D}$ m? b) Zu welcher Zeit $t$ ist sie danach zum ersten Mal wieder $ {D}$ m? c) Wie viele Stunden pro Periode ist das Wasser tief genug? Runde auf 2 Dezimalen. Rechne mit ungerundeten Zwischenwerten.","params":[{"name":"M","min":5,"max":9,"step":0.5,"exclude":[]},{"name":"A","min":1.5,"max":3.5,"step":0.5,"exclude":[]},{"name":"u","min":1,"max":5,"step":1,"exclude":[]},{"name":"D","min":3,"max":11,"step":0.5,"exclude":[]}],"derived":[{"name":"c","expr":"(D-M)/A"},{"name":"z1","expr":"acos(c)"},{"name":"z2","expr":"2*pi-z1"},{"name":"g","expr":"6*z1/pi"},{"name":"g2","expr":"6*z2/pi"},{"name":"t1","expr":"u+g"},{"name":"t2","expr":"u+g2"},{"name":"L","expr":"2*g"}],"constraints":["abs(c)<0.9","c!=0"],"answers":[{"label":"a) t in h","kind":"number","exprs":["t1"],"vars":[],"display":""},{"label":"b) t in h","kind":"number","exprs":["t2"],"vars":[],"display":""},{"label":"c) Dauer in h","kind":"number","exprs":["L"],"vars":[],"display":""}],"hint":"Setze $d(t) = {D}$ und löse nach dem Kosinus auf. Substituiere dann $z = \\frac{\\pi}{6}(t - {u})$.","steps":["$ {M} + {A}\\cos z = {D}$ mit $z = \\frac{\\pi}{6}(t - {u})$. Also $\\cos z = \\frac{ {D} - {M}}{ {A}} \\approx {=round(c,4)}$.","Beim Hochwasser ist $z = 0$. Die ersten zwei Lösungen danach sind $z_1 = \\arccos({=round(c,4)}) \\approx {=round(z1,4)}$ und $z_2 = 2\\pi - z_1 \\approx {=round(z2,4)}$.","Rücksubstitution: $t = {u} + \\frac{6}{\\pi}z$.","$t_1 \\approx {u} + {g:.2} = {t1:.2}$. Dann ist das Wasser auf $ {D}$ m gesunken.","$t_2 \\approx {u} + {g2:.2} = {t2:.2}$. Dann ist es wieder auf $ {D}$ m gestiegen.","Die Periode ist $2\\pi : \\frac{\\pi}{6} = 12$ Stunden. Zu wenig tief ist es zwischen $t_1$ und $t_2$, also ist es $12 - (t_2 - t_1) \\approx {L:.2}$ Stunden lang tief genug."]},{"id":"h2","title":"Alle vier Lösungen exakt","skill":"Sinusgleichung mit linearem Argument, alle Lösungen im Intervall","difficulty":3,"text":"Bestimme alle Lösungen von $ {A}\\sin\\left(2x + \\frac{\\pi}{ {q}}\\right) {d:+} = {F}$ im Intervall $[0, 2\\pi)$. Gib sie exakt als Vielfache von $\\pi$ an.","params":[{"name":"m","min":1,"max":5,"step":1,"exclude":[]},{"name":"s","min":-1,"max":1,"step":2,"exclude":[]},{"name":"q","min":3,"max":12,"step":1,"exclude":[6,7,9,11]},{"name":"d","min":-9,"max":9,"step":1,"exclude":[0]}],"derived":[{"name":"A","expr":"2*m"},{"name":"F","expr":"d+s*m"},{"name":"G","expr":"s*m"},{"name":"u1","expr":"1-5*s/6"},{"name":"u2","expr":"1-s/6"},{"name":"r1","expr":"(u1-1/q)/2"},{"name":"r2","expr":"(u2-1/q)/2"},{"name":"x1","expr":"r1-floor(r1)"},{"name":"x2","expr":"r2-floor(r2)"},{"name":"x3","expr":"x1+1"},{"name":"x4","expr":"x2+1"}],"constraints":[],"answers":[{"label":"x","kind":"set","exprs":["x1*pi","x2*pi","x3*pi","x4*pi"],"vars":[],"display":""}],"hint":"Forme zuerst nach dem Sinus um. Substituiere dann $z = 2x + \\frac{\\pi}{ {q}}$.","steps":["Nach dem Sinus auflösen: $ {A}\\sin z = {G}$, also $\\sin z = {=s/2:frac}$ mit $z = 2x + \\frac{\\pi}{ {q}}$.","Die Lösungen in $[0, 2\\pi)$ sind $z_1 = {u1:frac}\\pi$ und $z_2 = {u2:frac}\\pi$.","Rücksubstitution: $x = \\frac12\\left(z - \\frac{\\pi}{ {q}}\\right)$.","Das gibt $ {r1:frac}\\pi$ und $ {r2:frac}\\pi$. Ist ein Wert negativ, addiere eine Periode.","Die Periode in $x$ ist $\\frac{2\\pi}{2} = \\pi$. In $[0, 2\\pi)$ hat darum jede der beiden Familien zwei Lösungen.","Erste Familie: $x = {x1:frac}\\pi$ und $x = {x3:frac}\\pi$.","Zweite Familie: $x = {x2:frac}\\pi$ und $x = {x4:frac}\\pi$. Zusammen sind es vier Lösungen."]},{"id":"h3","title":"Gleichung aus zwei Lösungen bestimmen","skill":"rückwärts rechnen: Symmetrie und Periode der Sinusgleichung","difficulty":3,"text":"Die Gleichung $\\sin(ax) = c$ mit $a > 0$ und $0 < c < 1$ hat als kleinste positive Lösungen $x_1 = {f1:frac}\\pi$ und $x_2 = {f2:frac}\\pi$. a) Bestimme $a$. b) Bestimme $c$ auf 2 Dezimalen. c) Bestimme die nächstgrössere Lösung $x_3$ (exakt oder auf 2 Dezimalen).","params":[{"name":"k","min":3,"max":9,"step":1,"exclude":[]},{"name":"n","min":5,"max":12,"step":1,"exclude":[]},{"name":"p","min":1,"max":5,"step":1,"exclude":[]}],"derived":[{"name":"f1","expr":"p/(n*k)"},{"name":"f2","expr":"(n-p)/(n*k)"},{"name":"f3","expr":"f1+2/k"},{"name":"su","expr":"1/k"},{"name":"w","expr":"p/n"},{"name":"c","expr":"sin(pi*p/n)"}],"constraints":["2*p<n","gcd(p,n)==1"],"answers":[{"label":"a) a","kind":"number","exprs":["k"],"vars":[],"display":""},{"label":"b) c","kind":"number","exprs":["c"],"vars":[],"display":""},{"label":"c) x_3","kind":"number","exprs":["f3*pi"],"vars":[],"display":""}],"hint":"Schreibe $z = ax$. Welche Beziehung haben die ersten zwei Lösungen $z_1$ und $z_2$ von $\\sin z = c$?","steps":["Mit $z = ax$ gilt für die zwei kleinsten Lösungen $z_2 = \\pi - z_1$, also $z_1 + z_2 = \\pi$.","Darum ist $a(x_1 + x_2) = \\pi$.","$x_1 + x_2 = {f1:frac}\\pi + {f2:frac}\\pi = {su:frac}\\pi$. Also ist $a = {k}$.","Jetzt $x_1$ einsetzen: $c = \\sin({k}\\cdot {f1:frac}\\pi) = \\sin({w:frac}\\pi) \\approx {c:.2}$.","Die Periode in $x$ ist $\\frac{2\\pi}{a} = {=2/k:frac}\\pi$.","Die nächste Lösung ist $x_1$ plus eine Periode: $x_3 = {f1:frac}\\pi + {=2/k:frac}\\pi = {f3:frac}\\pi \\approx {=round(f3*pi,2)}$."]},{"id":"h4","title":"Quadratische Tangensgleichung","skill":"zwei Substitutionen, Periode und Anzahl Lösungen","difficulty":3,"text":"Gegeben ist die Gleichung $\\tan^2({k}x + {r}) {B:c+}\\tan({k}x + {r}) {C:+} = 0$ (Bogenmass). a) Bestimme alle Lösungen im Intervall $\\left[0, \\frac{\\pi}{ {k}}\\right)$ auf 4 Dezimalen. b) Wie viele Lösungen hat die Gleichung im Intervall $[0, 2\\pi)$? c) Bestimme die grösste Lösung in $[0, 2\\pi)$ auf 4 Dezimalen.","params":[{"name":"k","min":2,"max":5,"step":1,"exclude":[]},{"name":"r","min":1,"max":3,"step":1,"exclude":[]},{"name":"p","min":1,"max":6,"step":1,"exclude":[]},{"name":"q","min":-5,"max":6,"step":1,"exclude":[0]}],"derived":[{"name":"B","expr":"-(p+q)"},{"name":"C","expr":"p*q"},{"name":"h1","expr":"atan(p)"},{"name":"h2","expr":"atan(q)"},{"name":"y1","expr":"(h1-r)/k"},{"name":"y2","expr":"(h2-r)/k"},{"name":"P","expr":"pi/k"},{"name":"x1","expr":"y1-P*floor(y1/P)"},{"name":"x2","expr":"y2-P*floor(y2/P)"},{"name":"N","expr":"4*k"},{"name":"X","expr":"max(x1,x2)"},{"name":"G","expr":"X+(2*k-1)*P"}],"constraints":["p!=q","B!=0","min(x1,x2)>0.01","X<P-0.01"],"answers":[{"label":"a) x","kind":"set","exprs":["x1","x2"],"vars":[],"display":""},{"label":"b) Anzahl","kind":"number","exprs":["N"],"vars":[],"display":""},{"label":"c) grösstes x","kind":"number","exprs":["G"],"vars":[],"display":""}],"hint":"Setze $u = \\tan({k}x + {r})$ und löse zuerst die quadratische Gleichung in $u$.","steps":["Mit $u = \\tan({k}x + {r})$ wird daraus $u^2 {B:c+}u {C:+} = 0$. Die Lösungen sind $u_1 = {p}$ und $u_2 = {q}$. Der Tangens kann jeden Wert annehmen, also zählen beide.","Hauptwerte für $z = {k}x + {r}$: $\\arctan({p}) \\approx {=round(h1,4)}$ und $\\arctan({q}) \\approx {=round(h2,4)}$.","Rücksubstitution $x = \\frac{z - {r}}{ {k}}$ gibt $ {=round(y1,4)}$ und $ {=round(y2,4)}$.","Die Periode in $x$ ist $\\frac{\\pi}{ {k}} \\approx {=round(P,4)}$. Addiere sie, bis die Werte in $\\left[0, \\frac{\\pi}{ {k}}\\right)$ liegen: $x \\approx {=round(x1,4)}$ und $x \\approx {=round(x2,4)}$.","In $[0, 2\\pi)$ passen $2\\pi : \\frac{\\pi}{ {k}} = {=2*k}$ Perioden. Jede enthält 2 Lösungen, zusammen sind es $ {N}$.","Die grösste Lösung liegt in der letzten Periode. Addiere $ {=2*k-1}$ Perioden zum grösseren Wert: $ {=round(X,4)} + {=2*k-1}\\cdot\\frac{\\pi}{ {k}} \\approx {=round(G,4)}$."]}]}}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Einfache goniometrische Gleichungen",
+  "emoji": "🎯",
+  "summary": "Gleichungen wie $\\sin(ax+b)=c$ lösen: Grundlösungen am Einheitskreis finden, die Klammer ersetzen und alle Lösungen in einem Intervall angeben.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Serlo – Trigonometrische Umkehrfunktionen",
+    "url": "https://de.serlo.org/mathe/1869/trigonometrische-umkehrfunktionen"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Trigonometrie am Einheitskreis",
+    "url": "https://de.serlo.org/mathe/1961/trigonometrie-am-einheitskreis"
+   },
+   {
+    "kind": "url",
+    "name": "Serlo – Periode (einer Funktion)",
+    "url": "https://de.serlo.org/mathe/2113/periode-einer-funktion"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Einfache goniometrische Gleichungen",
+   "blocks": [
+    {
+     "title": "Grundgleichungen in einer Umdrehung",
+     "lernziele": [
+      "mathematik-61"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Serlo – Trigonometrische Umkehrfunktionen, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Serlo – Trigonometrie am Einheitskreis, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Eine Gleichung, in der die Unbekannte in einer Winkelfunktion steckt, heisst **goniometrische Gleichung**. Die einfachste Form ist $\\sin z=c$, $\\cos z=c$ oder $\\tan z=c$.",
+      "Die **Arkusfunktionen** $\\arcsin$, $\\arccos$ und $\\arctan$ machen aus einem Wert wieder einen Winkel. Auf dem Taschenrechner heissen sie $\\sin^{-1}$, $\\cos^{-1}$ und $\\tan^{-1}$. Sie geben immer nur **einen** Winkel an.",
+      "Den zweiten findest du am Einheitskreis. Gleicher Sinus heisst gleiche Höhe: Der zweite Winkel ist $180^\\circ-z_1$. Gleicher Kosinus heisst gleiche Breite: Der zweite Winkel ist $360^\\circ-z_1$. Gleicher Tangens heisst gleiche Gerade: Der zweite Winkel ist $z_1+180^\\circ$.",
+      "Sinus und Kosinus liegen zwischen $-1$ und $1$. Ist $c$ grösser als $1$ oder kleiner als $-1$, hat $\\sin z=c$ und $\\cos z=c$ **keine Lösung**."
+     ],
+     "intro": {
+      "hook": "Der Taschenrechner nennt dir nur einen Winkel. Meistens gibt es noch einen zweiten.",
+      "why": "",
+      "goals": [
+       "Du findest alle Lösungen von $\\sin z=c$, $\\cos z=c$ und $\\tan z=c$ in einer Umdrehung."
+      ]
+     },
+     "keyPoints": [
+      "Sinus: $z_1$ und $180^\\circ-z_1$.",
+      "Kosinus: $z_1$ und $360^\\circ-z_1$.",
+      "Tangens: $z_1$ und $z_1+180^\\circ$.",
+      "Ist ein Winkel negativ, addierst du $360^\\circ$."
+     ],
+     "examples": [
+      {
+       "concept": "Keine Lösung",
+       "example": "$\\sin z=1{,}4$ ist unlösbar, denn kein Punkt des Einheitskreises liegt so hoch."
+      }
+     ],
+     "story": {
+      "title": "Grundgleichungen in einer Umdrehung",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Sinus: gleiche Höhe",
+        "narration": [
+         "Bei $\\sin z=\\frac12$ sagt der Rechner $30^\\circ$. Der Punkt mit derselben Höhe auf der linken Seite gehört zu $180^\\circ-30^\\circ=150^\\circ$.",
+         "Beide Winkel sind **Lösungen**. Nur wenn die Höhe genau $1$ oder $-1$ ist, gibt es in einer Umdrehung eine einzige Lösung."
+        ],
+        "challenge": {
+         "prompt": "Löse $\\sin z=\\frac{\\sqrt2}{2}$ für $0^\\circ\\le z<360^\\circ$. Gib beide Lösungen in Grad an.",
+         "options": [],
+         "answer": -1,
+         "explain": "$180^\\circ-45^\\circ=135^\\circ$.",
+         "exercise": {
+          "kind": "set",
+          "exprs": [
+           "45",
+           "135"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Wie viele Lösungen hat $\\sin z=1$ für $0^\\circ\\le z<360^\\circ$?",
+          "options": [
+           "zwei",
+           "genau eine",
+           "keine"
+          ],
+          "answer": 1,
+          "explain": "Nur bei $90^\\circ$ ist die Höhe $1$."
+         },
+         {
+          "type": "number",
+          "prompt": "Löse $\\sin z=-\\frac12$ für $0^\\circ\\le z<360^\\circ$. Gib beide Lösungen in Grad an.",
+          "kind": "set",
+          "exprs": [
+           "210",
+           "330"
+          ],
+          "vars": [],
+          "explain": "$-30^\\circ+360^\\circ=330^\\circ$ und $180^\\circ+30^\\circ=210^\\circ$."
+         }
+        ]
+       },
+       {
+        "heading": "Kosinus: gleiche Breite",
+        "narration": [
+         "Bei $\\cos z=\\frac12$ sagt der Rechner $60^\\circ$. Senkrecht darunter liegt der Punkt zu $360^\\circ-60^\\circ=300^\\circ$.",
+         "Bei negativen Werten geht es genauso: $\\arccos\\left(-\\frac12\\right)=120^\\circ$, die zweite Lösung ist **$240^\\circ$**."
+        ],
+        "challenge": {
+         "prompt": "$z_1=70^\\circ$ ist eine Lösung von $\\cos z=c$. Welcher Winkel ist die zweite?",
+         "options": [
+          "$110^\\circ$",
+          "$290^\\circ$",
+          "$250^\\circ$"
+         ],
+         "answer": 1,
+         "explain": "$360^\\circ-70^\\circ=290^\\circ$. Das $180^\\circ-z_1$ gehört zum Sinus."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Löse $\\cos z=0$ für $0^\\circ\\le z<360^\\circ$. Gib beide Lösungen in Grad an.",
+          "kind": "set",
+          "exprs": [
+           "90",
+           "270"
+          ],
+          "vars": [],
+          "explain": "Die Breite ist ganz oben und ganz unten null."
+         }
+        ]
+       },
+       {
+        "heading": "Tangens und Bogenmass",
+        "narration": [
+         "Der Tangens ist die Steigung der Geraden durch $P$. Eine **halbe Drehung** weiter liegt $P$ auf derselben Geraden. Also hat $\\tan z=1$ die Lösungen $45^\\circ$ und $225^\\circ$.",
+         "Verlangt die Aufgabe $z$ zwischen $0$ und $2\\pi$, rechnest du im Bogenmass (Taschenrechner auf RAD). Aus $180^\\circ$ wird $\\pi$, aus $360^\\circ$ wird $2\\pi$. Kurz schreibt man $z\\in[0,2\\pi)$: Die $0$ gehört dazu, $2\\pi$ nicht."
+        ],
+        "challenge": {
+         "prompt": "Löse $\\tan z=\\sqrt3$ für $0^\\circ\\le z<360^\\circ$. Gib beide Lösungen in Grad an.",
+         "options": [],
+         "answer": -1,
+         "explain": "$60^\\circ$ und $60^\\circ+180^\\circ$.",
+         "exercise": {
+          "kind": "set",
+          "exprs": [
+           "60",
+           "240"
+          ],
+          "vars": []
+         }
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Eine Lösung von $\\sin z=c$ ist $z_1=\\frac{\\pi}{5}$. Wie heisst die zweite zwischen $0$ und $2\\pi$?",
+          "options": [
+           "$\\frac{9\\pi}{5}$",
+           "$\\frac{4\\pi}{5}$",
+           "$\\frac{6\\pi}{5}$"
+          ],
+          "answer": 1,
+          "explain": "$\\pi-\\frac{\\pi}{5}=\\frac{4\\pi}{5}$."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "goniometrische Gleichung",
+       "definition": "Gleichung, in der die Unbekannte im Argument einer Winkelfunktion steht"
+      },
+      {
+       "term": "Arkussinus",
+       "definition": "Umkehrung des Sinus; gibt einen Winkel zwischen $-90^\\circ$ und $90^\\circ$"
+      },
+      {
+       "term": "Arkuskosinus",
+       "definition": "Umkehrung des Kosinus; gibt einen Winkel zwischen $0^\\circ$ und $180^\\circ$"
+      },
+      {
+       "term": "Arkustangens",
+       "definition": "Umkehrung des Tangens; gibt einen Winkel zwischen $-90^\\circ$ und $90^\\circ$, die Grenzen nicht dabei"
+      },
+      {
+       "term": "Argument",
+       "definition": "das, was in der Klammer einer Funktion steht"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$\\tan z=100$ hat Lösungen.",
+       "isTrue": true,
+       "explain": "Der Tangens nimmt jeden Wert an."
+      },
+      {
+       "statement": "$\\cos z=-1$ hat in einer Umdrehung genau eine Lösung.",
+       "isTrue": true,
+       "explain": "Nur der Punkt $(-1 \\mid 0)$ passt, also $z=180^\\circ$."
+      },
+      {
+       "statement": "$\\arcsin(0{,}5)$ liefert beide Lösungen $30^\\circ$ und $150^\\circ$.",
+       "isTrue": false,
+       "explain": "Der Arkussinus gibt nur $30^\\circ$. Die zweite Lösung findest du selbst."
+      },
+      {
+       "statement": "$\\cos z=2$ hat die Lösungen $z$ und $360^\\circ-z$.",
+       "isTrue": false,
+       "explain": "Der Kosinus ist nie grösser als $1$, es gibt keine Lösung."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Winkel lösen $\\sin z=\\frac{\\sqrt3}{2}$ in einer Umdrehung?",
+       "options": [
+        "$60^\\circ$ und $120^\\circ$",
+        "$60^\\circ$ und $300^\\circ$",
+        "$60^\\circ$ und $240^\\circ$"
+       ],
+       "answer": 0,
+       "explain": "Gleiche Höhe: $180^\\circ-60^\\circ=120^\\circ$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ist $z_1$ eine Lösung von $\\cos z=c$, dann ist auch ___ minus $z_1$ eine Lösung.",
+       "answer": "360° | 360 | 2π",
+       "hint": "Der zweite Punkt liegt senkrecht unter dem ersten, gemessen ab einer ganzen Umdrehung."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welche Winkel lösen $\\cos z=-\\frac{\\sqrt2}{2}$ für $0^\\circ\\le z<360^\\circ$?",
+       "options": [
+        "$135^\\circ$ und $225^\\circ$",
+        "$45^\\circ$ und $315^\\circ$",
+        "$135^\\circ$ und $315^\\circ$"
+       ],
+       "answer": 0,
+       "explain": "$\\arccos\\left(-\\frac{\\sqrt2}{2}\\right)=135^\\circ$, dazu $360^\\circ-135^\\circ$."
+      },
+      {
+       "question": "Der Rechner gibt für $\\tan z=c$ den Wert $-20^\\circ$. Welche Lösungen liegen zwischen $0^\\circ$ und $360^\\circ$?",
+       "options": [
+        "$160^\\circ$ und $340^\\circ$",
+        "$200^\\circ$ und $340^\\circ$",
+        "$20^\\circ$ und $200^\\circ$"
+       ],
+       "answer": 0,
+       "explain": "$-20^\\circ+180^\\circ=160^\\circ$ und $160^\\circ+180^\\circ=340^\\circ$."
+      },
+      {
+       "question": "Welche Gleichung hat keine Lösung?",
+       "options": [
+        "$\\tan z=-5$",
+        "$\\sin z=-1{,}1$",
+        "$\\cos z=-0{,}9$"
+       ],
+       "answer": 1,
+       "explain": "Der Sinus ist nie kleiner als $-1$."
+      },
+      {
+       "question": "Eine Lösung von $\\sin z=c$ ist $z=\\frac{\\pi}{9}$. Welche zweite gibt es zwischen $0$ und $2\\pi$?",
+       "options": [
+        "$\\frac{17\\pi}{9}$",
+        "$\\frac{8\\pi}{9}$",
+        "$\\frac{10\\pi}{9}$"
+       ],
+       "answer": 1,
+       "explain": "$\\pi-\\frac{\\pi}{9}=\\frac{8\\pi}{9}$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Lösungen beim Sinus",
+        "latex": "z_1=\\arcsin c,\\quad z_2=180^\\circ-z_1",
+        "explain": "Für $-1\\le c\\le 1$. Im Bogenmass steht $\\pi$ statt $180^\\circ$."
+       },
+       {
+        "name": "Lösungen beim Kosinus",
+        "latex": "z_1=\\arccos c,\\quad z_2=360^\\circ-z_1",
+        "explain": "Für $-1\\le c\\le 1$. Im Bogenmass steht $2\\pi$ statt $360^\\circ$."
+       },
+       {
+        "name": "Lösungen beim Tangens",
+        "latex": "z_1=\\arctan c,\\quad z_2=z_1+180^\\circ",
+        "explain": "Für jede Zahl $c$. Im Bogenmass steht $\\pi$ statt $180^\\circ$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Negativer Sinuswert",
+        "problem": "Löse $\\sin z=-0{,}3$ für $0^\\circ\\le z<360^\\circ$.",
+        "result": "$z\\approx 342{,}54^\\circ$ und $z\\approx 197{,}46^\\circ$",
+        "steps": [
+         {
+          "explain": "Taschenrechner: Der Winkel ist negativ.",
+          "work": "\\arcsin(-0{,}3)\\approx -17{,}46^\\circ"
+         },
+         {
+          "explain": "Eine Umdrehung addieren.",
+          "work": "z_1\\approx -17{,}46^\\circ+360^\\circ=342{,}54^\\circ"
+         },
+         {
+          "explain": "Der zweite Winkel mit derselben Höhe.",
+          "work": "z_2\\approx 180^\\circ-(-17{,}46^\\circ)=197{,}46^\\circ"
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Sinus-Grundgleichung",
+        "skill": "sin z = c in [0, 2π)",
+        "difficulty": 1,
+        "text": "Löse $\\sin z = {c}$ für $z \\in [0, 2\\pi)$ (3 Dezimalen).",
+        "params": [
+         {
+          "name": "c",
+          "min": 0.1,
+          "max": 0.9,
+          "step": 0.1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "z",
+          "kind": "set",
+          "exprs": [
+           "asin(c)",
+           "pi-asin(c)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Bestimme zuerst den Hauptwert $z_1 = \\arcsin({c})$.",
+        "steps": [
+         "Hauptwert: $z_1 = \\arcsin({c}) \\approx {=round(asin(c),3)}$.",
+         "Zweite Lösung: $z_2 = \\pi - z_1 \\approx {=round(pi-asin(c),3)}$.",
+         "Beide liegen in $[0, 2\\pi)$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Kosinus-Grundgleichung",
+        "skill": "cos z = c in [0, 2π)",
+        "difficulty": 1,
+        "text": "Löse $\\cos z = {c}$ für $z \\in [0, 2\\pi)$ (3 Dezimalen).",
+        "params": [
+         {
+          "name": "c",
+          "min": -0.9,
+          "max": 0.9,
+          "step": 0.1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "z",
+          "kind": "set",
+          "exprs": [
+           "acos(c)",
+           "2*pi-acos(c)"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Bestimme zuerst den Hauptwert $z_1 = \\arccos({c})$.",
+        "steps": [
+         "Hauptwert: $z_1 = \\arccos({c}) \\approx {=round(acos(c),3)}$.",
+         "Zweite Lösung: $z_2 = 2\\pi - z_1 \\approx {=round(2*pi-acos(c),3)}$.",
+         "Beide liegen in $[0, 2\\pi)$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "Tangens-Grundgleichung",
+        "skill": "tan z = c in [0, 2π)",
+        "difficulty": 1,
+        "text": "Löse $\\tan z = {c}$ für $z \\in [0, 2\\pi)$ (3 Dezimalen).",
+        "params": [
+         {
+          "name": "c",
+          "min": 0.5,
+          "max": 5,
+          "step": 0.5,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "z",
+          "kind": "set",
+          "exprs": [
+           "atan(c)",
+           "atan(c)+pi"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Hauptwert mit $\\arctan$, dann die Periode $\\pi$ addieren.",
+        "steps": [
+         "Hauptwert: $z_1 = \\arctan({c}) \\approx {=round(atan(c),3)}$.",
+         "Periode $\\pi$: $z_2 = z_1 + \\pi \\approx {=round(atan(c)+pi,3)}$.",
+         "$z_1 + 2\\pi$ liegt nicht mehr in $[0, 2\\pi)$."
+        ]
+       }
+      ],
+      "hard": [
+       {
+        "id": "h1",
+        "title": "Riesenrad: Höhe und Drehwinkel",
+        "skill": "Kosinus-Grundgleichung im Sachzusammenhang",
+        "difficulty": 3,
+        "text": "Die Achse eines Riesenrads liegt $ {M}$ m über dem Boden, der Radius beträgt $ {R}$ m. Eine Gondel startet ganz unten. Nach dem Drehwinkel $z$ ist sie auf der Höhe $h = {M} - {R}\\cos z$ (in m). Das Rad dreht gleichmässig und braucht $ {D}$ s für eine Umdrehung. a) Bei welchem Drehwinkel (in Grad) ist die Gondel zum ersten Mal $ {H}$ m hoch? b) Bei welchem Drehwinkel derselben Umdrehung ist sie zum zweiten Mal so hoch? c) Wie viele Sekunden pro Umdrehung ist sie höher als $ {H}$ m? Runde auf 2 Dezimalen. Rechne mit ungerundeten Zwischenwerten.",
+        "params": [
+         {
+          "name": "R",
+          "min": 15,
+          "max": 60,
+          "step": 5,
+          "exclude": []
+         },
+         {
+          "name": "k",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "D",
+          "min": 240,
+          "max": 900,
+          "step": 60,
+          "exclude": []
+         },
+         {
+          "name": "H",
+          "min": 20,
+          "max": 110,
+          "step": 5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "M",
+          "expr": "R+k"
+         },
+         {
+          "name": "c",
+          "expr": "(M-H)/R"
+         },
+         {
+          "name": "z1",
+          "expr": "acos(c)*180/pi"
+         },
+         {
+          "name": "z2",
+          "expr": "360-z1"
+         },
+         {
+          "name": "w",
+          "expr": "z2-z1"
+         },
+         {
+          "name": "s",
+          "expr": "D*w/360"
+         }
+        ],
+        "constraints": [
+         "abs(c)<0.92",
+         "c!=0"
+        ],
+        "answers": [
+         {
+          "label": "a) z in Grad",
+          "kind": "number",
+          "exprs": [
+           "z1"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "b) z in Grad",
+          "kind": "number",
+          "exprs": [
+           "z2"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "c) Zeit in s",
+          "kind": "number",
+          "exprs": [
+           "s"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze die verlangte Höhe für $h$ ein und löse nach $\\cos z$ auf.",
+        "steps": [
+         "Gleichung aufstellen: $ {M} - {R}\\cos z = {H}$.",
+         "Nach dem Kosinus auflösen: $\\cos z = \\frac{ {M} - {H}}{ {R}} \\approx {=round(c,4)}$.",
+         "Der Hauptwert ist der erste Winkel: $z_1 = \\arccos({=round(c,4)}) \\approx {z1:.2}^\\circ$.",
+         "Zweite Lösung beim Kosinus: $z_2 = 360^\\circ - z_1 \\approx {z2:.2}^\\circ$.",
+         "Ganz oben ist die Gondel bei $180^\\circ$. Sie ist also zwischen $z_1$ und $z_2$ höher als $ {H}$ m. Das sind $z_2 - z_1 \\approx {w:.2}^\\circ$.",
+         "Das Rad dreht gleichmässig, also ist die Zeit proportional zum Winkel: $\\frac{ {w:.2}}{360}\\cdot {D} \\approx {s:.2}$ s."
+        ]
+       },
+       {
+        "id": "h2",
+        "title": "Zwei Abwurfwinkel, eine Wurfweite",
+        "skill": "Sinus-Grundgleichung mit beiden Lösungen deuten",
+        "difficulty": 3,
+        "text": "Ein Ball wird mit $v = {v}$ m/s vom Boden aus schräg nach oben geworfen. Ohne Luftwiderstand gilt für die Wurfweite $W = \\frac{v^2\\cdot\\sin(2\\alpha)}{g}$ mit $g = 9{,}81$ m/s² und dem Abwurfwinkel $0^\\circ < \\alpha < 90^\\circ$. a) Wie gross ist die grösstmögliche Wurfweite in m? b) Bei welchen Abwurfwinkeln (in Grad) fliegt der Ball genau $ {W}$ m weit? Runde auf 2 Dezimalen.",
+        "params": [
+         {
+          "name": "v",
+          "min": 14,
+          "max": 34,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "W",
+          "min": 15,
+          "max": 100,
+          "step": 5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "X",
+          "expr": "v^2/9.81"
+         },
+         {
+          "name": "c",
+          "expr": "W/X"
+         },
+         {
+          "name": "z1",
+          "expr": "asin(c)*180/pi"
+         },
+         {
+          "name": "z2",
+          "expr": "180-z1"
+         },
+         {
+          "name": "a1",
+          "expr": "z1/2"
+         },
+         {
+          "name": "a2",
+          "expr": "z2/2"
+         }
+        ],
+        "constraints": [
+         "c>0.35",
+         "c<0.96"
+        ],
+        "answers": [
+         {
+          "label": "a) grösste Weite in m",
+          "kind": "number",
+          "exprs": [
+           "X"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "b) Winkel in Grad",
+          "kind": "set",
+          "exprs": [
+           "a1",
+           "a2"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze $z = 2\\alpha$. Überlege, welchen Wert $\\sin z$ höchstens haben kann und in welchem Bereich $z$ liegt.",
+        "steps": [
+         "Der Sinus ist höchstens 1. Die grösste Weite ist darum $W_{max} = \\frac{ {v}^2}{9{,}81} \\approx {X:.2}$ m.",
+         "Für die Weite $ {W}$ m gilt $\\sin(2\\alpha) = \\frac{ {W}\\cdot 9{,}81}{ {v}^2} \\approx {=round(c,4)}$.",
+         "Setze $z = 2\\alpha$. Wegen $0^\\circ < \\alpha < 90^\\circ$ liegt $z$ zwischen $0^\\circ$ und $180^\\circ$. Dort hat $\\sin z = c$ mit $0 < c < 1$ zwei Lösungen.",
+         "Hauptwert: $z_1 = \\arcsin({=round(c,4)}) \\approx {z1:.2}^\\circ$. Zweite Lösung: $z_2 = 180^\\circ - z_1 \\approx {z2:.2}^\\circ$.",
+         "Halbieren, weil $\\alpha = \\frac z2$: $\\alpha_1 \\approx {a1:.2}^\\circ$ (flacher Wurf) und $\\alpha_2 \\approx {a2:.2}^\\circ$ (steiler Wurf).",
+         "Kontrolle: Die beiden Winkel ergeben zusammen $90^\\circ$."
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "title": "Alle Lösungen von trig(ax + b) = c",
+     "lernziele": [
+      "mathematik-61"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Serlo – Trigonometrische Umkehrfunktionen, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Serlo – Periode (einer Funktion), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Sinus und Kosinus wiederholen sich alle $360^\\circ$, der Tangens alle $180^\\circ$. Ohne Einschränkung gibt es darum **unendlich viele Lösungen**. Du schreibst sie mit einem Buchstaben $k$, der für jede ganze Zahl steht: $z=30^\\circ+k\\cdot 360^\\circ$.",
+      "Steht in der Klammer $ax+b$, ersetzt du die ganze Klammer durch $z$. Das heisst **Substitution**. Dann löst du die Grundgleichung mit $z$.",
+      "Zum Schluss setzt du wieder $z=ax+b$ und löst nach $x$ auf. Beim Teilen durch $a$ wird auch $k\\cdot 360^\\circ$ geteilt. Darum rücken die Lösungen näher zusammen."
+     ],
+     "intro": {
+      "hook": "Steht in der Klammer mehr als ein $x$, gibst du der Klammer einfach einen kurzen Namen.",
+      "why": "",
+      "goals": [
+       "Du löst Gleichungen der Form $\\sin(ax+b)=c$, $\\cos(ax+b)=c$ und $\\tan(ax+b)=c$ mit einer Substitution."
+      ]
+     },
+     "keyPoints": [
+      "Klammer durch $z$ ersetzen, lösen, zurücksetzen, nach $x$ auflösen.",
+      "$k\\cdot 360^\\circ$ schon bei $z$ dazuschreiben, nicht erst bei $x$.",
+      "Abstand der Lösungen: $\\frac{360^\\circ}{a}$ bei Sinus und Kosinus, $\\frac{180^\\circ}{a}$ beim Tangens."
+     ],
+     "examples": [
+      {
+       "concept": "Tangens",
+       "example": "$\\tan(3x)=1$: $3x=45^\\circ+k\\cdot 180^\\circ$, also $x=15^\\circ+k\\cdot 60^\\circ$"
+      }
+     ],
+     "story": {
+      "title": "Alle Lösungen von trig(ax + b) = c",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Unendlich viele Lösungen",
+        "narration": [
+         "$\\cos z=\\frac12$ hat in einer Umdrehung die Lösungen $60^\\circ$ und $300^\\circ$. Jede weitere Umdrehung bringt dieselben Punkte wieder.",
+         "Alle Lösungen: $z=60^\\circ+k\\cdot 360^\\circ$ oder $z=300^\\circ+k\\cdot 360^\\circ$. Für **$k=1$** sind das $420^\\circ$ und $660^\\circ$."
+        ],
+        "challenge": {
+         "prompt": "Wie lauten alle Lösungen von $\\tan z=1$?",
+         "options": [
+          "$z=45^\\circ+k\\cdot 360^\\circ$",
+          "$z=45^\\circ+k\\cdot 90^\\circ$",
+          "$z=45^\\circ+k\\cdot 180^\\circ$"
+         ],
+         "answer": 2,
+         "explain": "Der Tangens hat die Periode $180^\\circ$."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Setze $k=2$ in $z=150^\\circ+k\\cdot 360^\\circ$ ein. Wie viele Grad sind das?",
+          "kind": "number",
+          "exprs": [
+           "870"
+          ],
+          "vars": [],
+          "explain": "$150+720=870$."
+         }
+        ]
+       },
+       {
+        "heading": "Die Klammer ersetzen",
+        "narration": [
+         "$\\cos(3x)=\\frac12$: Mit $z=3x$ gilt $3x=60^\\circ+k\\cdot 360^\\circ$ oder $3x=300^\\circ+k\\cdot 360^\\circ$.",
+         "Jetzt teilst du **alles durch $3$**: $x=20^\\circ+k\\cdot 120^\\circ$ oder $x=100^\\circ+k\\cdot 120^\\circ$."
+        ],
+        "challenge": {
+         "prompt": "Welche Periode in $x$ haben die Lösungen von $\\sin(5x)=0{,}4$?",
+         "options": [
+          "$360^\\circ$",
+          "$72^\\circ$",
+          "$1800^\\circ$"
+         ],
+         "answer": 1,
+         "explain": "$360^\\circ:5=72^\\circ$."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Aus $4x-20^\\circ=60^\\circ+k\\cdot 360^\\circ$ folgt:",
+          "options": [
+           "$x=20^\\circ+k\\cdot 360^\\circ$",
+           "$x=20^\\circ+k\\cdot 90^\\circ$",
+           "$x=10^\\circ+k\\cdot 90^\\circ$"
+          ],
+          "answer": 1,
+          "explain": "$4x=80^\\circ+k\\cdot 360^\\circ$, dann alles durch $4$."
+         },
+         {
+          "type": "number",
+          "prompt": "Löse $\\tan(2x+10^\\circ)=1$. Gib die Lösung zwischen $0^\\circ$ und $90^\\circ$ in Grad an.",
+          "kind": "number",
+          "exprs": [
+           "17.5"
+          ],
+          "vars": [],
+          "explain": "$2x+10^\\circ=45^\\circ$, also $2x=35^\\circ$."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Substitution",
+       "definition": "einen Ausdruck durch einen neuen Buchstaben ersetzen"
+      },
+      {
+       "term": "Rücksubstitution",
+       "definition": "den Buchstaben wieder durch den ursprünglichen Ausdruck ersetzen"
+      },
+      {
+       "term": "ganze Zahl $k$",
+       "definition": "$\\ldots,-2,-1,0,1,2,\\ldots$; zählt die zusätzlichen Umdrehungen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$\\sin(4x)=0{,}2$ hat Lösungen im Abstand $90^\\circ$.",
+       "isTrue": true,
+       "explain": "Die Periode ist $360^\\circ:4$."
+      },
+      {
+       "statement": "Die Substitution ändert die Lösungen für $x$ nicht.",
+       "isTrue": true,
+       "explain": "Du gibst der Klammer nur einen anderen Namen und setzt am Schluss zurück."
+      },
+      {
+       "statement": "Aus $2x=30^\\circ+k\\cdot 360^\\circ$ folgt $x=15^\\circ+k\\cdot 360^\\circ$.",
+       "isTrue": false,
+       "explain": "Auch $360^\\circ$ wird halbiert: $x=15^\\circ+k\\cdot 180^\\circ$."
+      },
+      {
+       "statement": "$\\sin(3x)=0{,}6$ bedeutet $\\sin x=0{,}2$.",
+       "isTrue": false,
+       "explain": "Der Faktor $3$ steht im Argument und lässt sich nicht herausziehen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Substitution passt zu $\\cos(6x-15^\\circ)=0{,}8$?",
+       "options": [
+        "$z=6x$",
+        "$z=6x-15^\\circ$",
+        "$z=\\cos(6x)$"
+       ],
+       "answer": 1,
+       "explain": "Die ganze Klammer wird ersetzt."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Periode von $\\tan(ax+b)$ ist $180^\\circ$ geteilt durch ___.",
+       "answer": "a",
+       "hint": "Welche Zahl macht die Kurve enger?"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Bringe die Schritte in Ordnung",
+       "items": [
+        "die Klammer durch $z$ ersetzen",
+        "alle Lösungen für $z$ mit $k$ aufschreiben",
+        "für $z$ wieder $ax+b$ einsetzen",
+        "$b$ subtrahieren",
+        "alles durch $a$ teilen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Löse $\\cos(2x)=-1$.",
+       "options": [
+        "$x=90^\\circ+k\\cdot 360^\\circ$",
+        "$x=90^\\circ+k\\cdot 180^\\circ$",
+        "$x=180^\\circ+k\\cdot 180^\\circ$"
+       ],
+       "answer": 1,
+       "explain": "$2x=180^\\circ+k\\cdot 360^\\circ$."
+      },
+      {
+       "question": "Löse $\\tan(x-25^\\circ)=\\sqrt3$.",
+       "options": [
+        "$x=35^\\circ+k\\cdot 180^\\circ$",
+        "$x=85^\\circ+k\\cdot 360^\\circ$",
+        "$x=85^\\circ+k\\cdot 180^\\circ$"
+       ],
+       "answer": 2,
+       "explain": "$x-25^\\circ=60^\\circ+k\\cdot 180^\\circ$, also $25^\\circ$ addieren."
+      },
+      {
+       "question": "Welche Lösungen hat $\\sin(3x)=1$?",
+       "options": [
+        "$x=90^\\circ+k\\cdot 120^\\circ$",
+        "$x=30^\\circ+k\\cdot 120^\\circ$",
+        "$x=30^\\circ+k\\cdot 360^\\circ$"
+       ],
+       "answer": 1,
+       "explain": "$3x=90^\\circ+k\\cdot 360^\\circ$, alles durch $3$."
+      },
+      {
+       "question": "Welche Periode hat $\\cos\\left(\\frac{x}{2}\\right)$?",
+       "options": [
+        "$180^\\circ$",
+        "$720^\\circ$",
+        "$360^\\circ$"
+       ],
+       "answer": 1,
+       "explain": "$a=\\frac12$, und $360^\\circ:\\frac12=720^\\circ$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Periode in $x$",
+        "latex": "p=\\frac{360^\\circ}{a}=\\frac{2\\pi}{a}",
+        "explain": "Für $\\sin(ax+b)$ und $\\cos(ax+b)$ mit $a>0$."
+       },
+       {
+        "name": "Periode beim Tangens",
+        "latex": "p=\\frac{180^\\circ}{a}=\\frac{\\pi}{a}",
+        "explain": "Für $\\tan(ax+b)$ mit $a>0$."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Eine ganze Rechnung",
+        "problem": "Löse $\\sin(2x+40^\\circ)=\\frac12$.",
+        "result": "$x=-5^\\circ+k\\cdot 180^\\circ$ oder $x=55^\\circ+k\\cdot 180^\\circ$",
+        "steps": [
+         {
+          "explain": "Klammer ersetzen.",
+          "work": "z=2x+40^\\circ,\\quad \\sin z=\\frac12"
+         },
+         {
+          "explain": "Alle Lösungen für $z$.",
+          "work": "z=30^\\circ+k\\cdot 360^\\circ\\ \\text{oder}\\ z=150^\\circ+k\\cdot 360^\\circ"
+         },
+         {
+          "explain": "Zurücksetzen und $40^\\circ$ subtrahieren.",
+          "work": "2x=-10^\\circ+k\\cdot 360^\\circ\\ \\text{oder}\\ 2x=110^\\circ+k\\cdot 360^\\circ"
+         },
+         {
+          "explain": "Alles durch $2$ teilen, auch $360^\\circ$.",
+          "work": "x=-5^\\circ+k\\cdot 180^\\circ\\ \\text{oder}\\ x=55^\\circ+k\\cdot 180^\\circ"
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "Periode in x",
+        "skill": "Periode von sin(ax+b) bestimmen",
+        "difficulty": 1,
+        "text": "Welche Periode in $x$ haben die Lösungen von $\\sin({a}x {b:+}) = 0.5$? (Bogenmass)",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "p",
+          "kind": "number",
+          "exprs": [
+           "2*pi/a"
+          ],
+          "vars": [],
+          "display": "\\frac{2\\pi}{{a}}"
+         }
+        ],
+        "hint": "Die Sinus-Periode $2\\pi$ durch den Faktor vor $x$ teilen.",
+        "steps": [
+         "Der Sinus hat die Periode $2\\pi$.",
+         "$z = {a}x {b:+}$ wächst um $2\\pi$, wenn $x$ um $\\frac{2\\pi}{{a}}$ wächst.",
+         "$p = \\frac{2\\pi}{{a}} \\approx {=round(2*pi/a,4)}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "cos(ax+b) = c: Basislösungen",
+        "skill": "Rücksubstitution mit Verschiebung",
+        "difficulty": 2,
+        "text": "Löse $\\cos({a}x {b:+}) = {c}$. Gib die zwei Basislösungen an, die aus $z_1 = \\arccos({c})$ und $z_2 = 2\\pi - z_1$ entstehen (4 Dezimalen).",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 4,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -0.9,
+          "max": 0.9,
+          "step": 0.1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "set",
+          "exprs": [
+           "(acos(c)-b)/a",
+           "(2*pi-acos(c)-b)/a"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze $z = {a}x {b:+}$; danach $x = \\frac{z - ({b})}{{a}}$.",
+        "steps": [
+         "$z = {a}x {b:+}$, $\\cos z = {c}$.",
+         "$z_1 = \\arccos({c}) \\approx {=round(acos(c),4)}$, $z_2 = 2\\pi - z_1 \\approx {=round(2*pi-acos(c),4)}$.",
+         "$x_1 = \\frac{z_1 - ({b})}{{a}} \\approx {=round((acos(c)-b)/a,4)}$, $x_2 = \\frac{z_2 - ({b})}{{a}} \\approx {=round((2*pi-acos(c)-b)/a,4)}$.",
+         "Alle Lösungen: plus $k\\frac{2\\pi}{{a}}$, $k \\in \\mathbb{Z}$."
+        ]
+       },
+       {
+        "id": "t3",
+        "title": "tan(ax+b) = c",
+        "skill": "Tangens mit Substitution",
+        "difficulty": 2,
+        "text": "Löse $\\tan({a}x {b:+}) = {c}$. Gib die Basislösung aus dem Hauptwert $\\arctan({c})$ an (4 Dezimalen).",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "b",
+          "min": -3,
+          "max": 3,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         },
+         {
+          "name": "c",
+          "min": -4,
+          "max": 4,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x_0",
+          "kind": "number",
+          "exprs": [
+           "(atan(c)-b)/a"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze $z = {a}x {b:+}$, Hauptwert mit $\\arctan$.",
+        "steps": [
+         "$z = {a}x {b:+}$, $\\tan z = {c}$.",
+         "$z_0 = \\arctan({c}) \\approx {=round(atan(c),4)}$.",
+         "$x_0 = \\frac{z_0 - ({b})}{{a}} \\approx {=round((atan(c)-b)/a,4)}$.",
+         "Alle Lösungen: $x = x_0 + k\\frac{\\pi}{{a}}$."
+        ]
+       }
+      ],
+      "hard": []
+     }
+    },
+    {
+     "title": "Lösungen in einem Intervall",
+     "lernziele": [
+      "mathematik-61"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Serlo – Trigonometrische Umkehrfunktionen, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Serlo – Periode (einer Funktion), CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Ein **Intervall** ist ein Stück des Zahlenstrahls. $[0^\\circ;360^\\circ[$ bedeutet: $0^\\circ$ gehört dazu, $360^\\circ$ nicht mehr.",
+      "Schreib zuerst die allgemeinen Lösungen mit $k$ auf. Setz dann der Reihe nach $k=0,1,2,\\ldots$ ein, bei negativen Startwerten auch andere. Hör auf, sobald du das Intervall verlässt.",
+      "Zur Kontrolle kannst du zählen. $\\sin(ax)$ macht in einer Umdrehung $a$ ganze Wellen. Jede Welle trifft den Wert $c$ zweimal, wenn $c$ zwischen $-1$ und $1$ liegt. Das gibt **$2a$ Lösungen**."
+     ],
+     "intro": {
+      "hook": "In der Prüfung steht meistens: Gib alle Lösungen zwischen $0^\\circ$ und $360^\\circ$ an. Wie viele sind das?",
+      "why": "",
+      "goals": [
+       "Du gibst alle Lösungen in einem vorgegebenen Intervall an und vergisst keine."
+      ]
+     },
+     "keyPoints": [
+      "Erst allgemein lösen, dann $k$ einsetzen.",
+      "$\\sin(ax)=c$ hat für $-1<c<1$ in einer Umdrehung $2a$ Lösungen ($a$ natürliche Zahl).",
+      "Liegt ein Startwert ausserhalb, addierst du die Periode in $x$."
+     ],
+     "examples": [
+      {
+       "concept": "Startwert negativ",
+       "example": "$x=-5^\\circ+k\\cdot 180^\\circ$ gibt zwischen $0^\\circ$ und $360^\\circ$ die Werte $175^\\circ$ und $355^\\circ$."
+      }
+     ],
+     "story": {
+      "title": "Lösungen in einem Intervall",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Werte für $k$ einsetzen",
+        "narration": [
+         "$\\cos(2x)=\\frac12$ hat die Lösungen $x=30^\\circ+k\\cdot 180^\\circ$ und $x=150^\\circ+k\\cdot 180^\\circ$.",
+         "Im Intervall $[0^\\circ;360^\\circ[$ passen $k=0$ und $k=1$: $30^\\circ$, $150^\\circ$, $210^\\circ$ und $330^\\circ$. Das sind **vier** Lösungen, wie erwartet: $2\\cdot 2=4$."
+        ],
+        "challenge": {
+         "prompt": "Wie viele Lösungen hat $\\sin(5x)=0{,}3$ für $0^\\circ\\le x<360^\\circ$?",
+         "options": [
+          "$5$",
+          "$2$",
+          "$10$"
+         ],
+         "answer": 2,
+         "explain": "Fünf Wellen, jede trifft den Wert zweimal."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Löse $\\tan(2x)=1$ für $0^\\circ\\le x<180^\\circ$. Gib beide Lösungen in Grad an.",
+          "kind": "set",
+          "exprs": [
+           "22.5",
+           "112.5"
+          ],
+          "vars": [],
+          "explain": "$2x=45^\\circ+k\\cdot 180^\\circ$, also $x=22{,}5^\\circ+k\\cdot 90^\\circ$."
+         },
+         {
+          "type": "number",
+          "prompt": "Löse $\\sin(2x)=1$ für $0^\\circ\\le x<360^\\circ$. Gib beide Lösungen in Grad an.",
+          "kind": "set",
+          "exprs": [
+           "45",
+           "225"
+          ],
+          "vars": [],
+          "explain": "$2x=90^\\circ+k\\cdot 360^\\circ$, also $x=45^\\circ+k\\cdot 180^\\circ$."
+         }
+        ]
+       },
+       {
+        "heading": "Wenn der Startwert nicht im Intervall liegt",
+        "narration": [
+         "$\\cos(x+50^\\circ)=\\frac{\\sqrt3}{2}$ gibt $x+50^\\circ=30^\\circ+k\\cdot 360^\\circ$ oder $x+50^\\circ=330^\\circ+k\\cdot 360^\\circ$.",
+         "Also $x=-20^\\circ+k\\cdot 360^\\circ$ oder $x=280^\\circ+k\\cdot 360^\\circ$. Der erste Startwert ist negativ. Mit $k=1$ wird daraus **$340^\\circ$**."
+        ],
+        "challenge": {
+         "prompt": "Welche Lösungen liegen zwischen $0^\\circ$ und $360^\\circ$, wenn $x=-30^\\circ+k\\cdot 120^\\circ$ ist?",
+         "options": [
+          "$30^\\circ$, $150^\\circ$, $270^\\circ$",
+          "$90^\\circ$, $210^\\circ$",
+          "$90^\\circ$, $210^\\circ$, $330^\\circ$"
+         ],
+         "answer": 2,
+         "explain": "$k=1,2,3$ einsetzen. $k=4$ gibt $450^\\circ$."
+        },
+        "practice": [
+         {
+          "type": "number",
+          "prompt": "Löse $\\sin(x+20^\\circ)=\\frac12$ für $0^\\circ\\le x<360^\\circ$. Gib beide Lösungen in Grad an.",
+          "kind": "set",
+          "exprs": [
+           "10",
+           "130"
+          ],
+          "vars": [],
+          "explain": "$30^\\circ-20^\\circ$ und $150^\\circ-20^\\circ$."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Intervall",
+       "definition": "alle Zahlen zwischen zwei Grenzen"
+      },
+      {
+       "term": "$[a;b[$",
+       "definition": "Intervall, zu dem $a$ gehört, $b$ aber nicht; auch $[a,b)$ geschrieben"
+      },
+      {
+       "term": "Startwert",
+       "definition": "die Lösung für $k=0$"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "$\\cos(3x)=0{,}5$ hat zwischen $0^\\circ$ und $360^\\circ$ sechs Lösungen.",
+       "isTrue": true,
+       "explain": "Drei Wellen mit je zwei Treffern."
+      },
+      {
+       "statement": "$360^\\circ$ gehört nicht zum Intervall $[0^\\circ;360^\\circ[$.",
+       "isTrue": true,
+       "explain": "Die nach aussen offene Klammer schliesst die Grenze aus."
+      },
+      {
+       "statement": "Mit $k=0$ hast du immer schon alle Lösungen.",
+       "isTrue": false,
+       "explain": "Ist die Periode in $x$ kleiner als das Intervall, kommen weitere dazu."
+      },
+      {
+       "statement": "$\\sin(2x)=3$ hat zwischen $0^\\circ$ und $360^\\circ$ vier Lösungen.",
+       "isTrue": false,
+       "explain": "Der Sinus ist nie grösser als $1$, es gibt keine."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Zahl gehört zur Lösungsmenge von $x=40^\\circ+k\\cdot 90^\\circ$?",
+       "options": [
+        "$180^\\circ$",
+        "$220^\\circ$",
+        "$90^\\circ$"
+       ],
+       "answer": 1,
+       "explain": "$40^\\circ+2\\cdot 90^\\circ=220^\\circ$."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "$\\sin(4x)=0{,}1$ hat in einer Umdrehung ___ Lösungen.",
+       "answer": "8 | acht",
+       "hint": "Vier Wellen, jede trifft den Wert zweimal."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Löse $\\cos(2x)=0$ für $0^\\circ\\le x<180^\\circ$.",
+       "options": [
+        "$45^\\circ$ und $135^\\circ$",
+        "$45^\\circ$ und $90^\\circ$",
+        "$90^\\circ$ und $270^\\circ$"
+       ],
+       "answer": 0,
+       "explain": "$2x=90^\\circ$ oder $2x=270^\\circ$."
+      },
+      {
+       "question": "Wie viele Lösungen hat $\\tan(3x)=2$ für $0^\\circ\\le x<360^\\circ$?",
+       "options": [
+        "$3$",
+        "$6$",
+        "$12$"
+       ],
+       "answer": 1,
+       "explain": "Die Periode in $x$ ist $60^\\circ$, und $360:60=6$."
+      },
+      {
+       "question": "Löse $\\sin(x-30^\\circ)=-\\frac12$ für $0^\\circ\\le x<360^\\circ$.",
+       "options": [
+        "$180^\\circ$ und $300^\\circ$",
+        "$0^\\circ$ und $240^\\circ$",
+        "$60^\\circ$ und $180^\\circ$"
+       ],
+       "answer": 1,
+       "explain": "$x-30^\\circ=-30^\\circ$ oder $x-30^\\circ=210^\\circ$."
+      },
+      {
+       "question": "Die Lösungen sind $x=70^\\circ+k\\cdot 180^\\circ$. Welche liegt zwischen $360^\\circ$ und $540^\\circ$?",
+       "options": [
+        "$250^\\circ$",
+        "$430^\\circ$",
+        "$520^\\circ$"
+       ],
+       "answer": 1,
+       "explain": "$70^\\circ+2\\cdot 180^\\circ=430^\\circ$."
+      }
+     ],
+     "math": {
+      "formulas": [
+       {
+        "name": "Anzahl Lösungen",
+        "latex": "2a",
+        "explain": "Für $\\sin(ax+b)=c$ oder $\\cos(ax+b)=c$ mit $-1<c<1$ in einer Umdrehung, $a$ eine natürliche Zahl."
+       }
+      ],
+      "workedExamples": [
+       {
+        "title": "Alle Lösungen angeben",
+        "problem": "Löse $\\sin(3x)=\\frac12$ für $0^\\circ\\le x<180^\\circ$.",
+        "result": "$10^\\circ$, $50^\\circ$, $130^\\circ$, $170^\\circ$",
+        "steps": [
+         {
+          "explain": "Allgemein für die Klammer.",
+          "work": "3x=30^\\circ+k\\cdot 360^\\circ\\ \\text{oder}\\ 3x=150^\\circ+k\\cdot 360^\\circ"
+         },
+         {
+          "explain": "Durch $3$ teilen.",
+          "work": "x=10^\\circ+k\\cdot 120^\\circ\\ \\text{oder}\\ x=50^\\circ+k\\cdot 120^\\circ"
+         },
+         {
+          "explain": "$k=0$ und $k=1$ einsetzen.",
+          "work": "10^\\circ,\\ 130^\\circ,\\ 50^\\circ,\\ 170^\\circ"
+         },
+         {
+          "explain": "$k=2$ ist schon zu gross.",
+          "work": "10^\\circ+240^\\circ=250^\\circ>180^\\circ"
+         }
+        ]
+       }
+      ],
+      "templates": [
+       {
+        "id": "t1",
+        "title": "sin(ax) = c im Grundbereich",
+        "skill": "Substitution und Rücksubstitution",
+        "difficulty": 2,
+        "text": "Löse $\\sin({a}x) = {c}$ für $x \\in [0, \\frac{2\\pi}{{a}})$ (4 Dezimalen).",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "c",
+          "min": 0.1,
+          "max": 0.9,
+          "step": 0.1,
+          "exclude": []
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "set",
+          "exprs": [
+           "asin(c)/a",
+           "(pi-asin(c))/a"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze $z = {a}x$ und löse $\\sin z = {c}$.",
+        "steps": [
+         "Substitution: $z = {a}x$, $\\sin z = {c}$.",
+         "$z_1 = \\arcsin({c}) \\approx {=round(asin(c),4)}$, $z_2 = \\pi - z_1 \\approx {=round(pi-asin(c),4)}$.",
+         "Rücksubstitution: $x_1 = \\frac{z_1}{{a}} \\approx {=round(asin(c)/a,4)}$, $x_2 = \\frac{z_2}{{a}} \\approx {=round((pi-asin(c))/a,4)}$."
+        ]
+       },
+       {
+        "id": "t2",
+        "title": "Anzahl Lösungen im Intervall",
+        "skill": "Lösungen im Intervall zählen",
+        "difficulty": 3,
+        "text": "Wie viele Lösungen hat $\\sin({a}x) = {c}$ im Intervall $[0, 2\\pi)$?",
+        "params": [
+         {
+          "name": "a",
+          "min": 2,
+          "max": 6,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "c",
+          "min": -0.9,
+          "max": 0.9,
+          "step": 0.1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "Anzahl",
+          "kind": "number",
+          "exprs": [
+           "2*a"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Wie viele volle Perioden durchläuft $z = {a}x$ für $x \\in [0, 2\\pi)$?",
+        "steps": [
+         "$z = {a}x$ läuft über $[0, {=2*a}\\pi)$.",
+         "Das sind ${a}$ volle Perioden von je $2\\pi$.",
+         "Weil $0 < |{c}| < 1$: genau zwei Lösungen pro Periode.",
+         "Anzahl: $2 \\cdot {a} = {=2*a}$."
+        ]
+       }
+      ],
+      "hard": [
+       {
+        "id": "h1",
+        "title": "Schiff und Gezeiten",
+        "skill": "Kosinusgleichung mit linearem Argument im Sachzusammenhang",
+        "difficulty": 3,
+        "text": "In einem Hafen beträgt die Wassertiefe $d(t) = {M} + {A}\\cos\\left(\\frac{\\pi}{6}(t - {u})\\right)$ (in m, $t$ in Stunden nach Mitternacht, Argument im Bogenmass). Ein Schiff braucht mindestens $ {D}$ m Wassertiefe. Um $t = {u}$ ist Hochwasser. a) Zu welcher Zeit $t$ nach diesem Hochwasser sinkt die Tiefe zum ersten Mal auf $ {D}$ m? b) Zu welcher Zeit $t$ ist sie danach zum ersten Mal wieder $ {D}$ m? c) Wie viele Stunden pro Periode ist das Wasser tief genug? Runde auf 2 Dezimalen. Rechne mit ungerundeten Zwischenwerten.",
+        "params": [
+         {
+          "name": "M",
+          "min": 5,
+          "max": 9,
+          "step": 0.5,
+          "exclude": []
+         },
+         {
+          "name": "A",
+          "min": 1.5,
+          "max": 3.5,
+          "step": 0.5,
+          "exclude": []
+         },
+         {
+          "name": "u",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "D",
+          "min": 3,
+          "max": 11,
+          "step": 0.5,
+          "exclude": []
+         }
+        ],
+        "derived": [
+         {
+          "name": "c",
+          "expr": "(D-M)/A"
+         },
+         {
+          "name": "z1",
+          "expr": "acos(c)"
+         },
+         {
+          "name": "z2",
+          "expr": "2*pi-z1"
+         },
+         {
+          "name": "g",
+          "expr": "6*z1/pi"
+         },
+         {
+          "name": "g2",
+          "expr": "6*z2/pi"
+         },
+         {
+          "name": "t1",
+          "expr": "u+g"
+         },
+         {
+          "name": "t2",
+          "expr": "u+g2"
+         },
+         {
+          "name": "L",
+          "expr": "2*g"
+         }
+        ],
+        "constraints": [
+         "abs(c)<0.9",
+         "c!=0"
+        ],
+        "answers": [
+         {
+          "label": "a) t in h",
+          "kind": "number",
+          "exprs": [
+           "t1"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "b) t in h",
+          "kind": "number",
+          "exprs": [
+           "t2"
+          ],
+          "vars": [],
+          "display": ""
+         },
+         {
+          "label": "c) Dauer in h",
+          "kind": "number",
+          "exprs": [
+           "L"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Setze $d(t) = {D}$ und löse nach dem Kosinus auf. Substituiere dann $z = \\frac{\\pi}{6}(t - {u})$.",
+        "steps": [
+         "$ {M} + {A}\\cos z = {D}$ mit $z = \\frac{\\pi}{6}(t - {u})$. Also $\\cos z = \\frac{ {D} - {M}}{ {A}} \\approx {=round(c,4)}$.",
+         "Beim Hochwasser ist $z = 0$. Die ersten zwei Lösungen danach sind $z_1 = \\arccos({=round(c,4)}) \\approx {=round(z1,4)}$ und $z_2 = 2\\pi - z_1 \\approx {=round(z2,4)}$.",
+         "Rücksubstitution: $t = {u} + \\frac{6}{\\pi}z$.",
+         "$t_1 \\approx {u} + {g:.2} = {t1:.2}$. Dann ist das Wasser auf $ {D}$ m gesunken.",
+         "$t_2 \\approx {u} + {g2:.2} = {t2:.2}$. Dann ist es wieder auf $ {D}$ m gestiegen.",
+         "Die Periode ist $2\\pi : \\frac{\\pi}{6} = 12$ Stunden. Zu wenig tief ist es zwischen $t_1$ und $t_2$, also ist es $12 - (t_2 - t_1) \\approx {L:.2}$ Stunden lang tief genug."
+        ]
+       },
+       {
+        "id": "h2",
+        "title": "Alle vier Lösungen exakt",
+        "skill": "Sinusgleichung mit linearem Argument, alle Lösungen im Intervall",
+        "difficulty": 3,
+        "text": "Bestimme alle Lösungen von $ {A}\\sin\\left(2x + \\frac{\\pi}{ {q}}\\right) {d:+} = {F}$ im Intervall $[0, 2\\pi)$. Gib sie exakt als Vielfache von $\\pi$ an.",
+        "params": [
+         {
+          "name": "m",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "exclude": []
+         },
+         {
+          "name": "s",
+          "min": -1,
+          "max": 1,
+          "step": 2,
+          "exclude": []
+         },
+         {
+          "name": "q",
+          "min": 3,
+          "max": 12,
+          "step": 1,
+          "exclude": [
+           6,
+           7,
+           9,
+           11
+          ]
+         },
+         {
+          "name": "d",
+          "min": -9,
+          "max": 9,
+          "step": 1,
+          "exclude": [
+           0
+          ]
+         }
+        ],
+        "derived": [
+         {
+          "name": "A",
+          "expr": "2*m"
+         },
+         {
+          "name": "F",
+          "expr": "d+s*m"
+         },
+         {
+          "name": "G",
+          "expr": "s*m"
+         },
+         {
+          "name": "u1",
+          "expr": "1-5*s/6"
+         },
+         {
+          "name": "u2",
+          "expr": "1-s/6"
+         },
+         {
+          "name": "r1",
+          "expr": "(u1-1/q)/2"
+         },
+         {
+          "name": "r2",
+          "expr": "(u2-1/q)/2"
+         },
+         {
+          "name": "x1",
+          "expr": "r1-floor(r1)"
+         },
+         {
+          "name": "x2",
+          "expr": "r2-floor(r2)"
+         },
+         {
+          "name": "x3",
+          "expr": "x1+1"
+         },
+         {
+          "name": "x4",
+          "expr": "x2+1"
+         }
+        ],
+        "constraints": [],
+        "answers": [
+         {
+          "label": "x",
+          "kind": "set",
+          "exprs": [
+           "x1*pi",
+           "x2*pi",
+           "x3*pi",
+           "x4*pi"
+          ],
+          "vars": [],
+          "display": ""
+         }
+        ],
+        "hint": "Forme zuerst nach dem Sinus um. Substituiere dann $z = 2x + \\frac{\\pi}{ {q}}$.",
+        "steps": [
+         "Nach dem Sinus auflösen: $ {A}\\sin z = {G}$, also $\\sin z = {=s/2:frac}$ mit $z = 2x + \\frac{\\pi}{ {q}}$.",
+         "Die Lösungen in $[0, 2\\pi)$ sind $z_1 = {u1:frac}\\pi$ und $z_2 = {u2:frac}\\pi$.",
+         "Rücksubstitution: $x = \\frac12\\left(z - \\frac{\\pi}{ {q}}\\right)$.",
+         "Das gibt $ {r1:frac}\\pi$ und $ {r2:frac}\\pi$. Ist ein Wert negativ, addiere eine Periode.",
+         "Die Periode in $x$ ist $\\frac{2\\pi}{2} = \\pi$. In $[0, 2\\pi)$ hat darum jede der beiden Familien zwei Lösungen.",
+         "Erste Familie: $x = {x1:frac}\\pi$ und $x = {x3:frac}\\pi$.",
+         "Zweite Familie: $x = {x2:frac}\\pi$ und $x = {x4:frac}\\pi$. Zusammen sind es vier Lösungen."
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

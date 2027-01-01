@@ -1,0 +1,247 @@
+# Einfache goniometrische Gleichungen | 🎯
+SUM Gleichungen wie $\sin(ax+b)=c$ lösen: Grundlösungen am Einheitskreis finden, die Klammer ersetzen und alle Lösungen in einem Intervall angeben.
+SRC Serlo – Trigonometrische Umkehrfunktionen | https://de.serlo.org/mathe/1869/trigonometrische-umkehrfunktionen
+SRC Serlo – Trigonometrie am Einheitskreis | https://de.serlo.org/mathe/1961/trigonometrie-am-einheitskreis
+SRC Serlo – Periode (einer Funktion) | https://de.serlo.org/mathe/2113/periode-einer-funktion
+LIC CC BY-SA 4.0
+
+== Grundgleichungen in einer Umdrehung
+FROM 1 2
+HOOK Der Taschenrechner nennt dir nur einen Winkel. Meistens gibt es noch einen zweiten.
+GOAL Du findest alle Lösungen von $\sin z=c$, $\cos z=c$ und $\tan z=c$ in einer Umdrehung.
+T Eine Gleichung, in der die Unbekannte in einer Winkelfunktion steckt, heisst **goniometrische Gleichung**. Die einfachste Form ist $\sin z=c$, $\cos z=c$ oder $\tan z=c$.
+T Die **Arkusfunktionen** $\arcsin$, $\arccos$ und $\arctan$ machen aus einem Wert wieder einen Winkel. Auf dem Taschenrechner heissen sie $\sin^{-1}$, $\cos^{-1}$ und $\tan^{-1}$. Sie geben immer nur **einen** Winkel an.
+T Den zweiten findest du am Einheitskreis. Gleicher Sinus heisst gleiche Höhe: Der zweite Winkel ist $180^\circ-z_1$. Gleicher Kosinus heisst gleiche Breite: Der zweite Winkel ist $360^\circ-z_1$. Gleicher Tangens heisst gleiche Gerade: Der zweite Winkel ist $z_1+180^\circ$.
+T Sinus und Kosinus liegen zwischen $-1$ und $1$. Ist $c$ grösser als $1$ oder kleiner als $-1$, hat $\sin z=c$ und $\cos z=c$ **keine Lösung**.
+K Sinus: $z_1$ und $180^\circ-z_1$.
+K Kosinus: $z_1$ und $360^\circ-z_1$.
+K Tangens: $z_1$ und $z_1+180^\circ$.
+K Ist ein Winkel negativ, addierst du $360^\circ$.
+E Keine Lösung :: $\sin z=1{,}4$ ist unlösbar, denn kein Punkt des Einheitskreises liegt so hoch.
+D goniometrische Gleichung :: Gleichung, in der die Unbekannte im Argument einer Winkelfunktion steht
+D Arkussinus :: Umkehrung des Sinus; gibt einen Winkel zwischen $-90^\circ$ und $90^\circ$
+D Arkuskosinus :: Umkehrung des Kosinus; gibt einen Winkel zwischen $0^\circ$ und $180^\circ$
+D Arkustangens :: Umkehrung des Tangens; gibt einen Winkel zwischen $-90^\circ$ und $90^\circ$, die Grenzen nicht dabei
+D Argument :: das, was in der Klammer einer Funktion steht
+M Lösungen beim Sinus :: z_1=\arcsin c,\quad z_2=180^\circ-z_1 :: Für $-1\le c\le 1$. Im Bogenmass steht $\pi$ statt $180^\circ$.
+M Lösungen beim Kosinus :: z_1=\arccos c,\quad z_2=360^\circ-z_1 :: Für $-1\le c\le 1$. Im Bogenmass steht $2\pi$ statt $360^\circ$.
+M Lösungen beim Tangens :: z_1=\arctan c,\quad z_2=z_1+180^\circ :: Für jede Zahl $c$. Im Bogenmass steht $\pi$ statt $180^\circ$.
+B Negativer Sinuswert :: Löse $\sin z=-0{,}3$ für $0^\circ\le z<360^\circ$. :: $z\approx 342{,}54^\circ$ und $z\approx 197{,}46^\circ$
+B> Taschenrechner: Der Winkel ist negativ. :: \arcsin(-0{,}3)\approx -17{,}46^\circ
+B> Eine Umdrehung addieren. :: z_1\approx -17{,}46^\circ+360^\circ=342{,}54^\circ
+B> Der zweite Winkel mit derselben Höhe. :: z_2\approx 180^\circ-(-17{,}46^\circ)=197{,}46^\circ
+S Sinus: gleiche Höhe
+N Bei $\sin z=\frac12$ sagt der Rechner $30^\circ$. Der Punkt mit derselben Höhe auf der linken Seite gehört zu $180^\circ-30^\circ=150^\circ$.
+N Beide Winkel sind **Lösungen**. Nur wenn die Höhe genau $1$ oder $-1$ ist, gibt es in einer Umdrehung eine einzige Lösung.
+Q# Löse $\sin z=\frac{\sqrt2}{2}$ für $0^\circ\le z<360^\circ$. Gib beide Lösungen in Grad an. :: 45;135 ! $180^\circ-45^\circ=135^\circ$.
+P Wie viele Lösungen hat $\sin z=1$ für $0^\circ\le z<360^\circ$?
++ genau eine
+- zwei
+- keine
+! Nur bei $90^\circ$ ist die Höhe $1$.
+P# Löse $\sin z=-\frac12$ für $0^\circ\le z<360^\circ$. Gib beide Lösungen in Grad an. :: 210;330 ! $-30^\circ+360^\circ=330^\circ$ und $180^\circ+30^\circ=210^\circ$.
+S Kosinus: gleiche Breite
+N Bei $\cos z=\frac12$ sagt der Rechner $60^\circ$. Senkrecht darunter liegt der Punkt zu $360^\circ-60^\circ=300^\circ$.
+N Bei negativen Werten geht es genauso: $\arccos\left(-\frac12\right)=120^\circ$, die zweite Lösung ist **$240^\circ$**.
+Q $z_1=70^\circ$ ist eine Lösung von $\cos z=c$. Welcher Winkel ist die zweite?
++ $290^\circ$
+- $110^\circ$
+- $250^\circ$
+! $360^\circ-70^\circ=290^\circ$. Das $180^\circ-z_1$ gehört zum Sinus.
+P# Löse $\cos z=0$ für $0^\circ\le z<360^\circ$. Gib beide Lösungen in Grad an. :: 90;270 ! Die Breite ist ganz oben und ganz unten null.
+S Tangens und Bogenmass
+N Der Tangens ist die Steigung der Geraden durch $P$. Eine **halbe Drehung** weiter liegt $P$ auf derselben Geraden. Also hat $\tan z=1$ die Lösungen $45^\circ$ und $225^\circ$.
+N Verlangt die Aufgabe $z$ zwischen $0$ und $2\pi$, rechnest du im Bogenmass (Taschenrechner auf RAD). Aus $180^\circ$ wird $\pi$, aus $360^\circ$ wird $2\pi$. Kurz schreibt man $z\in[0,2\pi)$: Die $0$ gehört dazu, $2\pi$ nicht.
+Q# Löse $\tan z=\sqrt3$ für $0^\circ\le z<360^\circ$. Gib beide Lösungen in Grad an. :: 60;240 ! $60^\circ$ und $60^\circ+180^\circ$.
+P Eine Lösung von $\sin z=c$ ist $z_1=\frac{\pi}{5}$. Wie heisst die zweite zwischen $0$ und $2\pi$?
++ $\frac{4\pi}{5}$
+- $\frac{9\pi}{5}$
+- $\frac{6\pi}{5}$
+! $\pi-\frac{\pi}{5}=\frac{4\pi}{5}$.
+W $\tan z=100$ hat Lösungen. :: Der Tangens nimmt jeden Wert an.
+W $\cos z=-1$ hat in einer Umdrehung genau eine Lösung. :: Nur der Punkt $(-1 \mid 0)$ passt, also $z=180^\circ$.
+F $\arcsin(0{,}5)$ liefert beide Lösungen $30^\circ$ und $150^\circ$. :: Der Arkussinus gibt nur $30^\circ$. Die zweite Lösung findest du selbst.
+F $\cos z=2$ hat die Lösungen $z$ und $360^\circ-z$. :: Der Kosinus ist nie grösser als $1$, es gibt keine Lösung.
+C Ist $z_1$ eine Lösung von $\cos z=c$, dann ist auch ___ minus $z_1$ eine Lösung. :: 360° | 360 | 2π :: Der zweite Punkt liegt senkrecht unter dem ersten, gemessen ab einer ganzen Umdrehung.
+Z Welche Winkel lösen $\sin z=\frac{\sqrt3}{2}$ in einer Umdrehung?
++ $60^\circ$ und $120^\circ$
+- $60^\circ$ und $300^\circ$
+- $60^\circ$ und $240^\circ$
+! Gleiche Höhe: $180^\circ-60^\circ=120^\circ$.
+X Welche Winkel lösen $\cos z=-\frac{\sqrt2}{2}$ für $0^\circ\le z<360^\circ$?
++ $135^\circ$ und $225^\circ$
+- $45^\circ$ und $315^\circ$
+- $135^\circ$ und $315^\circ$
+! $\arccos\left(-\frac{\sqrt2}{2}\right)=135^\circ$, dazu $360^\circ-135^\circ$.
+X Der Rechner gibt für $\tan z=c$ den Wert $-20^\circ$. Welche Lösungen liegen zwischen $0^\circ$ und $360^\circ$?
++ $160^\circ$ und $340^\circ$
+- $200^\circ$ und $340^\circ$
+- $20^\circ$ und $200^\circ$
+! $-20^\circ+180^\circ=160^\circ$ und $160^\circ+180^\circ=340^\circ$.
+X Welche Gleichung hat keine Lösung?
++ $\sin z=-1{,}1$
+- $\tan z=-5$
+- $\cos z=-0{,}9$
+! Der Sinus ist nie kleiner als $-1$.
+X Eine Lösung von $\sin z=c$ ist $z=\frac{\pi}{9}$. Welche zweite gibt es zwischen $0$ und $2\pi$?
++ $\frac{8\pi}{9}$
+- $\frac{17\pi}{9}$
+- $\frac{10\pi}{9}$
+! $\pi-\frac{\pi}{9}=\frac{8\pi}{9}$.
+FIG 1.0 intro :: Der Rechner nennt nur die gelbe Stellung. Auf derselben Höhe steht der Zeiger noch einmal.
+FIG 1.1 0 :: Die Höhe $0{,}8$ wird zweimal erreicht. Beide Lösungen liegen gleich weit von $90^\circ$ entfernt, im Bogenmass ist das $\frac{\pi}{2}$.
+FIG 1.5 1 :: Bei gleicher Breite $c$ gibt es zwei Punkte: einen oben und einen gleich weit unten. Die zweite Lösung ist $2\pi-\arccos c$, in Grad $360^\circ-\arccos c$.
+FIG 1.6 2
+TPL 1:t1 1:t2 1:t3 1:h2 1:h3
+
+== Alle Lösungen von trig(ax + b) = c
+FROM 1 3
+HOOK Steht in der Klammer mehr als ein $x$, gibst du der Klammer einfach einen kurzen Namen.
+GOAL Du löst Gleichungen der Form $\sin(ax+b)=c$, $\cos(ax+b)=c$ und $\tan(ax+b)=c$ mit einer Substitution.
+T Sinus und Kosinus wiederholen sich alle $360^\circ$, der Tangens alle $180^\circ$. Ohne Einschränkung gibt es darum **unendlich viele Lösungen**. Du schreibst sie mit einem Buchstaben $k$, der für jede ganze Zahl steht: $z=30^\circ+k\cdot 360^\circ$.
+T Steht in der Klammer $ax+b$, ersetzt du die ganze Klammer durch $z$. Das heisst **Substitution**. Dann löst du die Grundgleichung mit $z$.
+T Zum Schluss setzt du wieder $z=ax+b$ und löst nach $x$ auf. Beim Teilen durch $a$ wird auch $k\cdot 360^\circ$ geteilt. Darum rücken die Lösungen näher zusammen.
+K Klammer durch $z$ ersetzen, lösen, zurücksetzen, nach $x$ auflösen.
+K $k\cdot 360^\circ$ schon bei $z$ dazuschreiben, nicht erst bei $x$.
+K Abstand der Lösungen: $\frac{360^\circ}{a}$ bei Sinus und Kosinus, $\frac{180^\circ}{a}$ beim Tangens.
+E Tangens :: $\tan(3x)=1$: $3x=45^\circ+k\cdot 180^\circ$, also $x=15^\circ+k\cdot 60^\circ$
+D Substitution :: einen Ausdruck durch einen neuen Buchstaben ersetzen
+D Rücksubstitution :: den Buchstaben wieder durch den ursprünglichen Ausdruck ersetzen
+D ganze Zahl $k$ :: $\ldots,-2,-1,0,1,2,\ldots$; zählt die zusätzlichen Umdrehungen
+M Periode in $x$ :: p=\frac{360^\circ}{a}=\frac{2\pi}{a} :: Für $\sin(ax+b)$ und $\cos(ax+b)$ mit $a>0$.
+M Periode beim Tangens :: p=\frac{180^\circ}{a}=\frac{\pi}{a} :: Für $\tan(ax+b)$ mit $a>0$.
+B Eine ganze Rechnung :: Löse $\sin(2x+40^\circ)=\frac12$. :: $x=-5^\circ+k\cdot 180^\circ$ oder $x=55^\circ+k\cdot 180^\circ$
+B> Klammer ersetzen. :: z=2x+40^\circ,\quad \sin z=\frac12
+B> Alle Lösungen für $z$. :: z=30^\circ+k\cdot 360^\circ\ \text{oder}\ z=150^\circ+k\cdot 360^\circ
+B> Zurücksetzen und $40^\circ$ subtrahieren. :: 2x=-10^\circ+k\cdot 360^\circ\ \text{oder}\ 2x=110^\circ+k\cdot 360^\circ
+B> Alles durch $2$ teilen, auch $360^\circ$. :: x=-5^\circ+k\cdot 180^\circ\ \text{oder}\ x=55^\circ+k\cdot 180^\circ
+S Unendlich viele Lösungen
+N $\cos z=\frac12$ hat in einer Umdrehung die Lösungen $60^\circ$ und $300^\circ$. Jede weitere Umdrehung bringt dieselben Punkte wieder.
+N Alle Lösungen: $z=60^\circ+k\cdot 360^\circ$ oder $z=300^\circ+k\cdot 360^\circ$. Für **$k=1$** sind das $420^\circ$ und $660^\circ$.
+Q Wie lauten alle Lösungen von $\tan z=1$?
++ $z=45^\circ+k\cdot 180^\circ$
+- $z=45^\circ+k\cdot 360^\circ$
+- $z=45^\circ+k\cdot 90^\circ$
+! Der Tangens hat die Periode $180^\circ$.
+P# Setze $k=2$ in $z=150^\circ+k\cdot 360^\circ$ ein. Wie viele Grad sind das? :: 870 ! $150+720=870$.
+S Die Klammer ersetzen
+N $\cos(3x)=\frac12$: Mit $z=3x$ gilt $3x=60^\circ+k\cdot 360^\circ$ oder $3x=300^\circ+k\cdot 360^\circ$.
+N Jetzt teilst du **alles durch $3$**: $x=20^\circ+k\cdot 120^\circ$ oder $x=100^\circ+k\cdot 120^\circ$.
+Q Welche Periode in $x$ haben die Lösungen von $\sin(5x)=0{,}4$?
++ $72^\circ$
+- $360^\circ$
+- $1800^\circ$
+! $360^\circ:5=72^\circ$.
+P Aus $4x-20^\circ=60^\circ+k\cdot 360^\circ$ folgt:
++ $x=20^\circ+k\cdot 90^\circ$
+- $x=20^\circ+k\cdot 360^\circ$
+- $x=10^\circ+k\cdot 90^\circ$
+! $4x=80^\circ+k\cdot 360^\circ$, dann alles durch $4$.
+P# Löse $\tan(2x+10^\circ)=1$. Gib die Lösung zwischen $0^\circ$ und $90^\circ$ in Grad an. :: 17.5 ! $2x+10^\circ=45^\circ$, also $2x=35^\circ$.
+W $\sin(4x)=0{,}2$ hat Lösungen im Abstand $90^\circ$. :: Die Periode ist $360^\circ:4$.
+W Die Substitution ändert die Lösungen für $x$ nicht. :: Du gibst der Klammer nur einen anderen Namen und setzt am Schluss zurück.
+F Aus $2x=30^\circ+k\cdot 360^\circ$ folgt $x=15^\circ+k\cdot 360^\circ$. :: Auch $360^\circ$ wird halbiert: $x=15^\circ+k\cdot 180^\circ$.
+F $\sin(3x)=0{,}6$ bedeutet $\sin x=0{,}2$. :: Der Faktor $3$ steht im Argument und lässt sich nicht herausziehen.
+C Die Periode von $\tan(ax+b)$ ist $180^\circ$ geteilt durch ___. :: a :: Welche Zahl macht die Kurve enger?
+O Bringe die Schritte in Ordnung :: die Klammer durch $z$ ersetzen :: alle Lösungen für $z$ mit $k$ aufschreiben :: für $z$ wieder $ax+b$ einsetzen :: $b$ subtrahieren :: alles durch $a$ teilen
+Z Welche Substitution passt zu $\cos(6x-15^\circ)=0{,}8$?
++ $z=6x-15^\circ$
+- $z=6x$
+- $z=\cos(6x)$
+! Die ganze Klammer wird ersetzt.
+X Löse $\cos(2x)=-1$.
++ $x=90^\circ+k\cdot 180^\circ$
+- $x=90^\circ+k\cdot 360^\circ$
+- $x=180^\circ+k\cdot 180^\circ$
+! $2x=180^\circ+k\cdot 360^\circ$.
+X Löse $\tan(x-25^\circ)=\sqrt3$.
++ $x=85^\circ+k\cdot 180^\circ$
+- $x=35^\circ+k\cdot 180^\circ$
+- $x=85^\circ+k\cdot 360^\circ$
+! $x-25^\circ=60^\circ+k\cdot 180^\circ$, also $25^\circ$ addieren.
+X Welche Lösungen hat $\sin(3x)=1$?
++ $x=30^\circ+k\cdot 120^\circ$
+- $x=90^\circ+k\cdot 120^\circ$
+- $x=30^\circ+k\cdot 360^\circ$
+! $3x=90^\circ+k\cdot 360^\circ$, alles durch $3$.
+X Welche Periode hat $\cos\left(\frac{x}{2}\right)$?
++ $720^\circ$
+- $180^\circ$
+- $360^\circ$
+! $a=\frac12$, und $360^\circ:\frac12=720^\circ$.
+FIG 1.3 0
+FIG 2.1 1
+FIG 2.3 intro
+TPL 2:t4 2:t6 2:t7
+
+== Lösungen in einem Intervall
+FROM 1 3
+HOOK In der Prüfung steht meistens: Gib alle Lösungen zwischen $0^\circ$ und $360^\circ$ an. Wie viele sind das?
+GOAL Du gibst alle Lösungen in einem vorgegebenen Intervall an und vergisst keine.
+T Ein **Intervall** ist ein Stück des Zahlenstrahls. $[0^\circ;360^\circ[$ bedeutet: $0^\circ$ gehört dazu, $360^\circ$ nicht mehr.
+T Schreib zuerst die allgemeinen Lösungen mit $k$ auf. Setz dann der Reihe nach $k=0,1,2,\ldots$ ein, bei negativen Startwerten auch andere. Hör auf, sobald du das Intervall verlässt.
+T Zur Kontrolle kannst du zählen. $\sin(ax)$ macht in einer Umdrehung $a$ ganze Wellen. Jede Welle trifft den Wert $c$ zweimal, wenn $c$ zwischen $-1$ und $1$ liegt. Das gibt **$2a$ Lösungen**.
+K Erst allgemein lösen, dann $k$ einsetzen.
+K $\sin(ax)=c$ hat für $-1<c<1$ in einer Umdrehung $2a$ Lösungen ($a$ natürliche Zahl).
+K Liegt ein Startwert ausserhalb, addierst du die Periode in $x$.
+E Startwert negativ :: $x=-5^\circ+k\cdot 180^\circ$ gibt zwischen $0^\circ$ und $360^\circ$ die Werte $175^\circ$ und $355^\circ$.
+D Intervall :: alle Zahlen zwischen zwei Grenzen
+D $[a;b[$ :: Intervall, zu dem $a$ gehört, $b$ aber nicht; auch $[a,b)$ geschrieben
+D Startwert :: die Lösung für $k=0$
+M Anzahl Lösungen :: 2a :: Für $\sin(ax+b)=c$ oder $\cos(ax+b)=c$ mit $-1<c<1$ in einer Umdrehung, $a$ eine natürliche Zahl.
+B Alle Lösungen angeben :: Löse $\sin(3x)=\frac12$ für $0^\circ\le x<180^\circ$. :: $10^\circ$, $50^\circ$, $130^\circ$, $170^\circ$
+B> Allgemein für die Klammer. :: 3x=30^\circ+k\cdot 360^\circ\ \text{oder}\ 3x=150^\circ+k\cdot 360^\circ
+B> Durch $3$ teilen. :: x=10^\circ+k\cdot 120^\circ\ \text{oder}\ x=50^\circ+k\cdot 120^\circ
+B> $k=0$ und $k=1$ einsetzen. :: 10^\circ,\ 130^\circ,\ 50^\circ,\ 170^\circ
+B> $k=2$ ist schon zu gross. :: 10^\circ+240^\circ=250^\circ>180^\circ
+S Werte für $k$ einsetzen
+N $\cos(2x)=\frac12$ hat die Lösungen $x=30^\circ+k\cdot 180^\circ$ und $x=150^\circ+k\cdot 180^\circ$.
+N Im Intervall $[0^\circ;360^\circ[$ passen $k=0$ und $k=1$: $30^\circ$, $150^\circ$, $210^\circ$ und $330^\circ$. Das sind **vier** Lösungen, wie erwartet: $2\cdot 2=4$.
+Q Wie viele Lösungen hat $\sin(5x)=0{,}3$ für $0^\circ\le x<360^\circ$?
++ $10$
+- $5$
+- $2$
+! Fünf Wellen, jede trifft den Wert zweimal.
+P# Löse $\tan(2x)=1$ für $0^\circ\le x<180^\circ$. Gib beide Lösungen in Grad an. :: 22.5;112.5 ! $2x=45^\circ+k\cdot 180^\circ$, also $x=22{,}5^\circ+k\cdot 90^\circ$.
+P# Löse $\sin(2x)=1$ für $0^\circ\le x<360^\circ$. Gib beide Lösungen in Grad an. :: 45;225 ! $2x=90^\circ+k\cdot 360^\circ$, also $x=45^\circ+k\cdot 180^\circ$.
+S Wenn der Startwert nicht im Intervall liegt
+N $\cos(x+50^\circ)=\frac{\sqrt3}{2}$ gibt $x+50^\circ=30^\circ+k\cdot 360^\circ$ oder $x+50^\circ=330^\circ+k\cdot 360^\circ$.
+N Also $x=-20^\circ+k\cdot 360^\circ$ oder $x=280^\circ+k\cdot 360^\circ$. Der erste Startwert ist negativ. Mit $k=1$ wird daraus **$340^\circ$**.
+Q Welche Lösungen liegen zwischen $0^\circ$ und $360^\circ$, wenn $x=-30^\circ+k\cdot 120^\circ$ ist?
++ $90^\circ$, $210^\circ$, $330^\circ$
+- $30^\circ$, $150^\circ$, $270^\circ$
+- $90^\circ$, $210^\circ$
+! $k=1,2,3$ einsetzen. $k=4$ gibt $450^\circ$.
+P# Löse $\sin(x+20^\circ)=\frac12$ für $0^\circ\le x<360^\circ$. Gib beide Lösungen in Grad an. :: 10;130 ! $30^\circ-20^\circ$ und $150^\circ-20^\circ$.
+W $\cos(3x)=0{,}5$ hat zwischen $0^\circ$ und $360^\circ$ sechs Lösungen. :: Drei Wellen mit je zwei Treffern.
+W $360^\circ$ gehört nicht zum Intervall $[0^\circ;360^\circ[$. :: Die nach aussen offene Klammer schliesst die Grenze aus.
+F Mit $k=0$ hast du immer schon alle Lösungen. :: Ist die Periode in $x$ kleiner als das Intervall, kommen weitere dazu.
+F $\sin(2x)=3$ hat zwischen $0^\circ$ und $360^\circ$ vier Lösungen. :: Der Sinus ist nie grösser als $1$, es gibt keine.
+C $\sin(4x)=0{,}1$ hat in einer Umdrehung ___ Lösungen. :: 8 | acht :: Vier Wellen, jede trifft den Wert zweimal.
+Z Welche Zahl gehört zur Lösungsmenge von $x=40^\circ+k\cdot 90^\circ$?
++ $220^\circ$
+- $180^\circ$
+- $90^\circ$
+! $40^\circ+2\cdot 90^\circ=220^\circ$.
+X Löse $\cos(2x)=0$ für $0^\circ\le x<180^\circ$.
++ $45^\circ$ und $135^\circ$
+- $45^\circ$ und $90^\circ$
+- $90^\circ$ und $270^\circ$
+! $2x=90^\circ$ oder $2x=270^\circ$.
+X Wie viele Lösungen hat $\tan(3x)=2$ für $0^\circ\le x<360^\circ$?
++ $6$
+- $3$
+- $12$
+! Die Periode in $x$ ist $60^\circ$, und $360:60=6$.
+X Löse $\sin(x-30^\circ)=-\frac12$ für $0^\circ\le x<360^\circ$.
++ $0^\circ$ und $240^\circ$
+- $180^\circ$ und $300^\circ$
+- $60^\circ$ und $180^\circ$
+! $x-30^\circ=-30^\circ$ oder $x-30^\circ=210^\circ$.
+X Die Lösungen sind $x=70^\circ+k\cdot 180^\circ$. Welche liegt zwischen $360^\circ$ und $540^\circ$?
++ $430^\circ$
+- $250^\circ$
+- $520^\circ$
+! $70^\circ+2\cdot 180^\circ=430^\circ$.
+FIG 2.0 intro :: Oben eine langsame Welle, unten eine viermal so schnelle über derselben Strecke. Die schnelle trifft die Höhe $c$ viermal so oft.
+TPL 2:t5 2:t8 2:h1 2:h2

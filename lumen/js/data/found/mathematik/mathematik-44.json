@@ -78,7 +78,7 @@
         "practice": [
          {
           "type": "number",
-          "prompt": "Wie heisst diese Tangente an $f(x)=x^2+3x$ bei $x_0=1$? Gib die rechte Seite von $y=\\dots$ an.",
+          "prompt": "Wie heisst die Tangente an $f(x)=x^2+3x$ bei $x_0=1$? Gib die rechte Seite von $y=\\dots$ an.",
           "kind": "expression",
           "exprs": [
            "5*x-1"
@@ -741,7 +741,7 @@
         "practice": [
          {
           "type": "number",
-          "prompt": "Wie heisst diese Tangente an $f(x)=x^2-4x$ bei $x=3$? Gib die rechte Seite von $y=\\dots$ an.",
+          "prompt": "Wie heisst die Tangente an $f(x)=x^2-4x$ bei $x=3$? Gib die rechte Seite von $y=\\dots$ an.",
           "kind": "expression",
           "exprs": [
            "2*x-9"

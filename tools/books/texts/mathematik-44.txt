@@ -28,7 +28,7 @@ S Punkt und Steigung
 N Gesucht ist die Tangente an $f(x)=x^3$ bei $x_0=2$. Der **Punkt** kommt aus $f$: $f(2)=8$, also $P(2 \mid 8)$. Die **Steigung** kommt aus $f'$: $f'(x)=3x^2$, also $m=12$.
 N Einsetzen in $y=12x+b$: $8=24+b$, also $b=-16$. Die Tangente heisst $y=12x-16$.
 Q# Welche Steigung hat die Tangente an $f(x)=x^2+3x$ bei $x_0=1$? :: 5 ! $f'(x)=2x+3$, also $f'(1)=5$.
-P# Wie heisst diese Tangente an $f(x)=x^2+3x$ bei $x_0=1$? Gib die rechte Seite von $y=\dots$ an. :: 5*x-1 ! $f(1)=4$, also $4=5+b$ und $b=-1$.
+P# Wie heisst die Tangente an $f(x)=x^2+3x$ bei $x_0=1$? Gib die rechte Seite von $y=\dots$ an. :: 5*x-1 ! $f(1)=4$, also $4=5+b$ und $b=-1$.
 P Jemand setzt für die Steigung $f(1)=4$ ein. Was ist falsch?
 + $f(1)$ ist die Höhe, nicht die Steigung
 - $f(1)$ ist der Achsenabschnitt
@@ -109,7 +109,7 @@ S Die Steigung ist gegeben
 N Gesucht ist die Tangente an $f(x)=x^2$ mit Steigung $-1$. Aus $2x=-1$ folgt $x=-\frac{1}{2}$. Die Höhe ist $f\left(-\frac{1}{2}\right)=\frac{1}{4}$.
 N Einsetzen: $y=-\left(x+\frac{1}{2}\right)+\frac{1}{4}=-x-\frac{1}{4}$. Hat $f'(x)=m$ **mehrere Lösungen**, gibt es mehrere Tangenten.
 Q# An welcher Stelle hat $f(x)=x^2-4x$ eine Tangente parallel zu $y=2x+7$? :: 3 ! $2x-4=2$ gibt $x=3$. Die $7$ spielt keine Rolle.
-P# Wie heisst diese Tangente an $f(x)=x^2-4x$ bei $x=3$? Gib die rechte Seite von $y=\dots$ an. :: 2*x-9 ! $f(3)=-3$, also $y=2(x-3)-3$.
+P# Wie heisst die Tangente an $f(x)=x^2-4x$ bei $x=3$? Gib die rechte Seite von $y=\dots$ an. :: 2*x-9 ! $f(3)=-3$, also $y=2(x-3)-3$.
 P Wie viele Tangenten mit Steigung $12$ hat $f(x)=x^3$?
 + zwei
 - eine

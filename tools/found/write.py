@@ -23,7 +23,8 @@ One text per Lernziel, named like it (mathematik-02.txt). LaTeX as it is, no dou
     B title :: problem :: result         then  B> what you do :: LaTeX of the line       (worked example)
     TPL t1 h2 …                          (number tasks taken over from the lesson that is there now: old block:id, e.g. 1:t1)
     FIG 1.2 intro :: caption             (drawing of the lesson that is there now: block.number, then intro or a scene from 0;
-                                          without a caption it keeps its own). They go to <text>.figs.json for tools/books/merge.py
+                                          without a caption it keeps its own; a third part changes words inside the
+                                          drawing: FIG 1.2 0 :: caption :: Schatz => Lösung; Baum => Punkt). They go to <text>.figs.json for tools/books/merge.py
     TPL {json}                           (a new one, schema in lumen/js/core/schema.js)
 """
 import hashlib, json, pathlib, re, subprocess, sys
@@ -121,11 +122,17 @@ def read(path):
         elif tag == 'B': n, q, r = split(s, 3)[:3]; worked = {'title': n, 'problem': q, 'result': r, 'steps': []}; b['math']['workedExamples'].append(worked)
         elif tag == 'B>' and worked: e, w = split(s, 2)[:2]; worked['steps'].append({'explain': e, 'work': w.strip('$')})
         elif tag == 'FIG':
-            at, cap = (split(s) + [''])[:2]
+            at, cap, swap = (split(s) + ['', ''])[:3]
             ref, _, where = at.partition(' ')
             n, _, i = ref.partition('.')
             try: fig = drawn[int(n)][int(i)]
             except (ValueError, KeyError, IndexError): errors.append(f'line {no}: no drawing {ref}'); continue
+            text = json.dumps(fig, ensure_ascii=False)
+            for pair in filter(None, swap.split(';')):
+                was, _, now = (json.dumps(x.strip(), ensure_ascii=False)[1:-1] for x in pair.partition('=>'))
+                if was not in text: errors.append(f'line {no}: «{was}» is not in the drawing')
+                text = text.replace(was, now)
+            fig = json.loads(text)
             figs.setdefault(f"rm-{lz.rsplit('-', 1)[0]}-{lz}-{len(blocks)}", []).append({**fig, 'scene': where if where == 'intro' else int(where), **({'cap': cap} if cap else {})})
         elif tag == 'TPL':
             if s.startswith('{'):

@@ -101,12 +101,12 @@ S Schnittstellen und Reihenfolge
 N Für $f(x)=x^2$ und $g(x)=4$ gibt $x^2=4$ die Grenzen $-2$ und $2$. Der **Testwert** $0$ zeigt: $g(0)=4$ liegt über $f(0)=0$.
 N Also ist $A=\int_{-2}^2(4-x^2)\,dx=2\cdot\left(8-\frac{8}{3}\right)=\frac{32}{3}$.
 Q# An welchen Stellen schneiden sich $f(x)=x^2$ und $g(x)=3x+4$? :: -1;4 ! $x^2-3x-4=(x+1)(x-4)=0$.
-P Welcher Graph liegt zwischen diesen Schnittstellen $-1$ und $4$ oben?
+P $x^2$ und $3x+4$ schneiden sich bei $-1$ und $4$. Welcher Graph liegt dazwischen oben?
 + die Gerade $3x+4$
 - die Parabel $x^2$
 - abwechselnd beide
 ! Testwert $0$: Die Gerade hat die Höhe $4$, die Parabel $0$.
-P Mit welchem Ausdruck berechnest du diese Fläche?
+P Mit welchem Ausdruck berechnest du die Fläche zwischen $x^2$ und $3x+4$, von Schnittstelle zu Schnittstelle?
 + $\int_{-1}^4(3x+4-x^2)\,dx$
 - $\int_{-1}^4(x^2+3x+4)\,dx$
 - $\int_0^4(3x+4-x^2)\,dx$
@@ -194,7 +194,7 @@ Q Fläche zwischen $x^2$ und $x$ von $0$ bis $2$: Wo teilst du auf?
 - bei $0{,}5$
 - gar nicht
 ! $x^2=x$ gibt $0$ und $1$. Nur $1$ liegt im Innern.
-P# Wie gross ist diese Fläche zwischen $x^2$ und $x$ von $0$ bis $2$? :: 1 ! Von $0$ bis $1$: $\frac{1}{6}$. Von $1$ bis $2$: $\left(\frac{8}{3}-2\right)-\left(\frac{1}{3}-\frac{1}{2}\right)=\frac{5}{6}$.
+P# Wie gross ist die gesamte Fläche zwischen $x^2$ und $x$ von $0$ bis $2$? :: 1 ! Von $0$ bis $1$: $\frac{1}{6}$. Von $1$ bis $2$: $\left(\frac{8}{3}-2\right)-\left(\frac{1}{3}-\frac{1}{2}\right)=\frac{5}{6}$.
 P Fläche zwischen $x^2+1$ und $x$ von $0$ bis $2$: Wie viele Integrale brauchst du?
 + eines, die Graphen schneiden sich nie
 - zwei, denn bei $1$ wird aufgeteilt

@@ -1,0 +1,237 @@
+# Winkelfunktionen am Einheitskreis | 🎡
+SUM Sinus, Kosinus und Tangens am Einheitskreis für beliebige Winkel definieren, Vorzeichen und Werte ablesen und die Perioden erklären.
+SRC Serlo – Trigonometrie am Einheitskreis | https://de.serlo.org/mathe/1961/trigonometrie-am-einheitskreis
+SRC Serlo – Einheitskreis | https://de.serlo.org/mathe/55637/einheitskreis
+SRC Serlo – Periode (einer Funktion) | https://de.serlo.org/mathe/2113/periode-einer-funktion
+SRC Serlo – Bogenmass | https://de.serlo.org/mathe/1963/bogenmass
+LIC CC BY-SA 4.0
+
+== Sinus und Kosinus als Koordinaten
+FROM 1 2
+HOOK Im rechtwinkligen Dreieck endet alles bei $90^\circ$. Auf einem Kreis darfst du weiterdrehen.
+GOAL Du liest Sinus und Kosinus eines beliebigen Winkels als Koordinaten auf dem Einheitskreis ab.
+T Der **Einheitskreis** ist der Kreis mit Radius $1$ um den Ursprung $(0 \mid 0)$ des Koordinatensystems. Auf ihm liegen zum Beispiel $(1 \mid 0)$ und $(0 \mid 1)$.
+T Trag einen Winkel $\alpha$ an der positiven $x$-Achse an und dreh **gegen den Uhrzeigersinn**. So kommst du zu einem Punkt $P$ auf dem Kreis. Seine Koordinaten sind Kosinus und Sinus von $\alpha$: $P(\cos\alpha \mid \sin\alpha)$.
+T Für spitze Winkel passt das zum rechtwinkligen Dreieck: Die Hypotenuse ist der Radius $1$. Also ist die Ankathete gleich $\cos\alpha$ und die Gegenkathete gleich $\sin\alpha$. Neu ist: Die Definition gilt für **jeden** Winkel, auch über $90^\circ$.
+K $P(\cos\alpha \mid \sin\alpha)$: zuerst waagrecht, dann senkrecht.
+K Gedreht wird gegen den Uhrzeigersinn, Start ist $(1 \mid 0)$.
+K Sinus und Kosinus liegen immer zwischen $-1$ und $1$.
+E Ablesen :: Zu $180^\circ$ gehört $P(-1 \mid 0)$. Also $\cos 180^\circ=-1$ und $\sin 180^\circ=0$.
+D Einheitskreis :: Kreis mit Radius $1$ um den Ursprung
+D Kosinus am Einheitskreis :: $x$-Koordinate des Punktes zum Winkel $\alpha$
+D Sinus am Einheitskreis :: $y$-Koordinate des Punktes zum Winkel $\alpha$
+D Quadrant :: eines der vier Felder zwischen den Achsen; gezählt wird gegen den Uhrzeigersinn, Start oben rechts
+M Punkt zum Winkel :: P(\cos\alpha \mid \sin\alpha) :: Der Kreis hat den Radius $1$.
+M Gleichung des Einheitskreises :: x^2+y^2=1 :: Jeder Punkt auf dem Kreis hat den Abstand $1$ vom Ursprung.
+S Vom Winkel zum Punkt
+N Bei $0^\circ$ bist du im Punkt $(1 \mid 0)$. Nach $90^\circ$ stehst du ganz oben in $(0 \mid 1)$. Also ist $\cos 90^\circ=0$ und **$\sin 90^\circ=1$**.
+N Nach $180^\circ$ bist du links in $(-1 \mid 0)$, nach $270^\circ$ unten in $(0 \mid -1)$. Nach $360^\circ$ bist du wieder am Start.
+Q Welcher Punkt gehört zum Winkel $270^\circ$?
++ $(0 \mid -1)$
+- $(-1 \mid 0)$
+- $(0 \mid 1)$
+! Eine Dreivierteldrehung gegen den Uhrzeigersinn endet unten.
+P# Wie gross ist $\sin 270^\circ$? :: -1 ! Der Punkt ist $(0 \mid -1)$, der Sinus ist die zweite Koordinate.
+P# Wie gross ist $\cos 270^\circ$? :: 0 ! Der Punkt ist $(0 \mid -1)$, der Kosinus ist die erste Koordinate.
+S Die Vorzeichen
+N Im 1. Quadranten sind beide Koordinaten positiv. Im 2. Quadranten (oben links) ist der Kosinus **negativ**, der Sinus positiv.
+N Im 3. Quadranten (unten links) sind beide negativ. Im 4. Quadranten (unten rechts) ist nur der Sinus negativ.
+Q Welche Vorzeichen haben Sinus und Kosinus bei $200^\circ$?
++ beide negativ
+- Sinus positiv, Kosinus negativ
+- Sinus negativ, Kosinus positiv
+! $200^\circ$ liegt zwischen $180^\circ$ und $270^\circ$, also unten links.
+P In welchem Quadranten ist $\cos\alpha>0$ und $\sin\alpha<0$?
++ im 4. Quadranten
+- im 2. Quadranten
+- im 3. Quadranten
+! Der Punkt liegt rechts und unten.
+S Werte durch Spiegeln finden
+N Die Werte für $30^\circ$, $45^\circ$ und $60^\circ$ kennst du vom Dreieck: Zu $30^\circ$ gehört $\left(\frac{\sqrt3}{2} \mid \frac12\right)$. Spiegelst du an der $y$-Achse, kommst du zu $150^\circ$.
+N Die Höhe bleibt, die Breite dreht das Vorzeichen. Also $\sin 150^\circ=\frac12$ und $\cos 150^\circ=-\frac{\sqrt3}{2}$.
+N Such immer den **Winkel zur $x$-Achse**. Bei $240^\circ$ ist er $240^\circ-180^\circ=60^\circ$. Den Betrag liest du bei $60^\circ$ ab, das Vorzeichen gibt der Quadrant.
+Q# Berechne exakt: $\sin 240^\circ$. :: -sqrt(3)/2 ! Betrag wie $\sin 60^\circ$, unten links ist der Sinus negativ.
+P# Berechne exakt: $\cos 135^\circ$. :: -sqrt(2)/2 ! Der Winkel zur $x$-Achse ist $45^\circ$, links ist der Kosinus negativ.
+P# Berechne exakt: $\cos 300^\circ$. :: 1/2 ! Der Winkel zur $x$-Achse ist $60^\circ$, rechts ist der Kosinus positiv.
+W $\sin 120^\circ=\sin 60^\circ$ :: Die beiden Punkte liegen gleich hoch, nur links und rechts der $y$-Achse.
+W $\cos\alpha$ ist die $x$-Koordinate des Punktes auf dem Einheitskreis. :: Der Kosinus misst den waagrechten Weg.
+F $\cos 100^\circ$ ist positiv. :: $100^\circ$ liegt im 2. Quadranten, dort ist die $x$-Koordinate negativ.
+F Der Winkel wird vom höchsten Punkt $(0 \mid 1)$ aus gemessen. :: Gemessen wird ab der positiven $x$-Achse, also ab $(1 \mid 0)$.
+C Der Radius des Einheitskreises ist ___. :: 1 :: Der Name sagt es: eine Einheit.
+Z Wie gross ist $\cos 180^\circ$?
++ $-1$
+- $0$
+- $1$
+! Der Punkt ist $(-1 \mid 0)$.
+X In welchen Quadranten ist $\sin\alpha$ negativ?
++ im 3. und 4.
+- im 2. und 3.
+- im 2. und 4.
+! Der Sinus ist die Höhe. Unterhalb der $x$-Achse ist sie negativ.
+X Wie gross ist $\sin 330^\circ$?
++ $-\frac12$
+- $\frac12$
+- $-\frac{\sqrt3}{2}$
+! Der Winkel zur $x$-Achse ist $30^\circ$, der Punkt liegt unten rechts.
+X Warum ist $\sin\alpha$ nie grösser als $1$?
++ Der Kreis hat den Radius $1$
+- Der Winkel ist nie grösser als $360^\circ$
+- Der Kosinus ist nie negativ
+! Kein Punkt des Kreises liegt höher als $1$.
+X Zu welchem Winkel gehört der Punkt $\left(-\frac{\sqrt2}{2} \mid -\frac{\sqrt2}{2}\right)$?
++ $225^\circ$
+- $135^\circ$
+- $315^\circ$
+! Beide Koordinaten sind negativ, also unten links: $180^\circ+45^\circ$.
+FIG 1.1 intro :: Zu jedem Winkel $\alpha$ gehört genau ein Punkt $P$ auf dem Kreis mit Radius $1$. Seine Koordinaten sind $\cos\alpha$ und $\sin\alpha$.
+FIG 1.4 0
+
+== Der Tangens am Einheitskreis
+FROM 1
+HOOK Warum meldet der Taschenrechner bei $\tan 90^\circ$ einen Fehler? Das Bild zeigt es sofort.
+GOAL Du definierst den Tangens am Einheitskreis und erklärst, wo er nicht existiert.
+T Für jeden Winkel mit $\cos\alpha \neq 0$ ist $\tan\alpha=\frac{\sin\alpha}{\cos\alpha}$. Das ist **Höhe durch Breite**, also die Steigung der Geraden durch den Ursprung und $P$.
+T Du kannst den Tangens auch als Strecke sehen. Zeichne bei $x=1$ eine senkrechte Gerade. Sie berührt den Kreis und heisst **Tangente**. Verlängere die Gerade durch den Ursprung und $P$, bis sie die Tangente trifft. Der Schnittpunkt ist $(1 \mid \tan\alpha)$.
+T Bei $90^\circ$ und $270^\circ$ ist $\cos\alpha=0$. Die Gerade steht senkrecht und trifft die Tangente nie. Dort gibt es **keinen Tangens**.
+K $\tan\alpha=\frac{\sin\alpha}{\cos\alpha}$ ist die Steigung der Geraden durch $O$ und $P$.
+K Bei $90^\circ$ und $270^\circ$ ist der Tangens nicht definiert.
+K Der Tangens kann jeden Wert annehmen, auch weit über $1$.
+E Steigung :: $\tan 135^\circ=\frac{\sqrt2/2}{-\sqrt2/2}=-1$: Die Gerade fällt.
+D Tangens am Einheitskreis :: $y$-Koordinate geteilt durch $x$-Koordinate des Punktes zum Winkel $\alpha$
+D Tangente :: Gerade, die den Kreis in genau einem Punkt berührt
+D nicht definiert :: es gibt keinen Wert, zum Beispiel weil durch null geteilt würde
+M Tangens :: \tan\alpha=\frac{\sin\alpha}{\cos\alpha} \quad (\cos\alpha\neq 0) :: Höhe durch Breite des Punktes auf dem Einheitskreis.
+S Ablesen an der Tangente
+N Bei $45^\circ$ sind Höhe und Breite gleich gross. Der Quotient ist $1$, und die Gerade trifft die Tangente in $(1 \mid 1)$.
+N Bei $60^\circ$ liegt der Schnittpunkt schon auf der Höhe $\sqrt3\approx 1{,}73$. Je näher $\alpha$ an $90^\circ$ kommt, desto **höher** liegt er.
+Q Warum gibt es $\tan 90^\circ$ nicht?
++ Weil $\cos 90^\circ=0$ im Nenner steht
+- Weil $\sin 90^\circ=0$ im Zähler steht
+- Weil der Wert grösser als $1$ wäre
+! Durch null kannst du nicht teilen. Die Gerade läuft parallel zur Tangente.
+P# Wie gross ist $\tan 180^\circ$? :: 0 ! $\frac{0}{-1}=0$. Die Gerade liegt waagrecht.
+P# Es gilt $\sin\alpha=-0{,}6$ und $\cos\alpha=0{,}8$. Wie gross ist $\tan\alpha$? :: -3/4 ! $-0{,}6:0{,}8=-0{,}75$.
+S Das Vorzeichen des Tangens
+N Haben Sinus und Kosinus **dasselbe Vorzeichen**, ist der Tangens positiv. Das ist im 1. und im 3. Quadranten so.
+N Bei $225^\circ$ sind beide gleich $-\frac{\sqrt2}{2}$. Also ist $\tan 225^\circ=1$, genau wie bei $45^\circ$.
+Q In welchen Quadranten ist der Tangens negativ?
++ im 2. und 4.
+- im 3. und 4.
+- im 2. und 3.
+! Dort haben Höhe und Breite verschiedene Vorzeichen.
+P# Berechne exakt: $\tan 120^\circ$. :: -sqrt(3) ! $\frac{\sqrt3}{2}:\left(-\frac12\right)=-\sqrt3$.
+P# Berechne exakt: $\tan 315^\circ$. :: -1 ! Winkel zur $x$-Achse $45^\circ$, im 4. Quadranten negativ.
+W $\tan 89^\circ$ ist grösser als $1$. :: Die Gerade ist fast senkrecht, ihre Steigung ist rund $57$.
+W Bei $0^\circ$ ist der Tangens null. :: Die Höhe ist $0$, also $\frac{0}{1}=0$.
+F Der Tangens liegt immer zwischen $-1$ und $1$. :: Das gilt nur für Sinus und Kosinus.
+F Im 3. Quadranten ist der Tangens negativ. :: Minus durch minus gibt plus.
+C Der Tangens ist die ___ der Geraden durch den Ursprung und $P$. :: Steigung :: Höhenunterschied geteilt durch waagrechten Weg.
+Z Für welchen Winkel existiert der Tangens nicht?
++ $270^\circ$
+- $180^\circ$
+- $360^\circ$
+! Dort ist $\cos\alpha=0$.
+X Wie gross ist $\tan 210^\circ$?
++ $\frac{\sqrt3}{3}$
+- $-\frac{\sqrt3}{3}$
+- $\sqrt3$
+! $\left(-\frac12\right):\left(-\frac{\sqrt3}{2}\right)=\frac{1}{\sqrt3}=\frac{\sqrt3}{3}$.
+X $P\left(-\frac{5}{13} \mid \frac{12}{13}\right)$ liegt auf dem Einheitskreis. Wie gross ist $\tan\alpha$?
++ $-\frac{12}{5}$
+- $-\frac{5}{12}$
+- $\frac{12}{5}$
+! Höhe durch Breite: $\frac{12}{13}:\left(-\frac{5}{13}\right)$.
+X Wo liest du $\tan\alpha$ an der Zeichnung ab?
++ auf der Geraden $x=1$
+- auf der $x$-Achse
+- auf dem Kreis selbst
+! Der Schnittpunkt mit der Tangente bei $x=1$ hat die Höhe $\tan\alpha$.
+X $\tan\alpha>0$ und $\sin\alpha<0$. In welchem Quadranten liegt $\alpha$?
++ im 3.
+- im 2.
+- im 4.
+! Der Kosinus muss auch negativ sein.
+FIG 1.5 intro
+FIG 1.2 0 :: Die Geraden unter $20^\circ$, $45^\circ$ und $60^\circ$ treffen die Tangente bei $x=1$. Je steiler die Gerade, desto höher der Treffpunkt.
+
+== Die Periode
+FROM 3 1 4
+HOOK Nach einer ganzen Drehung ist alles wieder wie vorher. Genau das ist eine Periode.
+GOAL Du liest am Einheitskreis ab, dass sich Sinus und Kosinus alle $360^\circ$ und der Tangens alle $180^\circ$ wiederholen.
+T Eine ganze Umdrehung sind $360^\circ$. Danach stehst du wieder im selben Punkt. Darum haben $\alpha$ und $\alpha+360^\circ$ **denselben Sinus und denselben Kosinus**. Das gilt auch für zwei, drei oder mehr Umdrehungen und für Drehungen rückwärts.
+T Wiederholen sich die Werte einer Funktion in gleichen Abständen, heisst sie **periodisch**. Der kürzeste solche Abstand ist die **Periode**. Bei Sinus und Kosinus ist sie $360^\circ$.
+T Beim Tangens genügt eine halbe Umdrehung. Dann liegt $P$ genau gegenüber, aber auf derselben Geraden. Die Steigung ist gleich, also hat der Tangens die Periode $180^\circ$.
+T Winkel misst man auch im **Bogenmass**: Das ist die Länge des Bogens auf dem Einheitskreis. Eine ganze Umdrehung entspricht dem Umfang $2\pi$. Im Bogenmass sind die Perioden also $2\pi$ und $\pi$.
+K $\sin$ und $\cos$: Periode $360^\circ$ oder $2\pi$.
+K $\tan$: Periode $180^\circ$ oder $\pi$.
+K Negative Winkel drehen im Uhrzeigersinn.
+E Umdrehung abziehen :: $\cos 420^\circ=\cos(420^\circ-360^\circ)=\cos 60^\circ=\frac12$
+D periodisch :: eine Funktion, deren Werte sich in gleichen Abständen wiederholen
+D Periode :: kürzester Abstand, nach dem sich alle Werte einer Funktion wiederholen
+D Bogenmass :: Winkelmass: Länge des Bogens auf dem Einheitskreis; $180^\circ$ entspricht $\pi$
+D negativer Winkel :: Drehung im Uhrzeigersinn
+M Periode von Sinus und Kosinus :: \sin(\alpha+k\cdot 360^\circ)=\sin\alpha,\quad \cos(\alpha+k\cdot 360^\circ)=\cos\alpha :: $k$ ist eine ganze Zahl, auch eine negative.
+M Periode des Tangens :: \tan(\alpha+k\cdot 180^\circ)=\tan\alpha :: $k$ ist eine ganze Zahl.
+M Grad in Bogenmass :: b=\frac{\alpha}{180^\circ}\cdot\pi :: $\alpha$ in Grad, $b$ im Bogenmass.
+B Ein grosser Winkel :: Berechne $\sin 1290^\circ$ exakt. :: $-\frac12$
+B> Ganze Umdrehungen abziehen. :: 1290^\circ-3\cdot 360^\circ=210^\circ
+B> Quadrant und Winkel zur $x$-Achse bestimmen. :: 210^\circ-180^\circ=30^\circ
+B> Unten links ist der Sinus negativ. :: \sin 210^\circ=-\sin 30^\circ=-\frac12
+S Ganze Umdrehungen
+N $780^\circ$ sind zwei Umdrehungen und $60^\circ$, denn $780=2\cdot 360+60$. Also $\sin 780^\circ=\sin 60^\circ=\frac{\sqrt3}{2}$.
+N Bei negativen Winkeln **addierst** du $360^\circ$: $-90^\circ$ und $270^\circ$ führen zum selben Punkt. Also ist $\sin(-90^\circ)=-1$.
+Q Welcher Winkel zwischen $0^\circ$ und $360^\circ$ gehört zum selben Punkt wie $800^\circ$?
++ $80^\circ$
+- $440^\circ$
+- $260^\circ$
+! $800-2\cdot 360=80$.
+P# Berechne exakt: $\cos 405^\circ$. :: sqrt(2)/2 ! $405^\circ-360^\circ=45^\circ$.
+P# Berechne exakt: $\sin(-30^\circ)$. :: -1/2 ! $-30^\circ+360^\circ=330^\circ$, unten rechts ist der Sinus negativ.
+S Der Tangens wiederholt sich schneller
+N Nach $180^\circ$ wechseln beide Koordinaten ihr Vorzeichen. Im Quotienten **heben sich die zwei Minus auf**: $\frac{-\sin\alpha}{-\cos\alpha}=\tan\alpha$.
+N Also $\tan 240^\circ=\tan 60^\circ=\sqrt3$. Beim Sinus geht das nicht: $\sin 240^\circ=-\sin 60^\circ$.
+Q Warum ist $180^\circ$ keine Periode des Sinus?
++ Die Höhe wechselt nach einer halben Drehung das Vorzeichen
+- Der Sinus ist bei $180^\circ$ nicht definiert
+- Der Sinus hat gar keine Periode
+! Zum Beispiel ist $\sin 90^\circ=1$, aber $\sin 270^\circ=-1$.
+P# Berechne: $\tan 405^\circ$. :: 1 ! $405^\circ-2\cdot 180^\circ=45^\circ$ und $\tan 45^\circ=1$.
+S Im Bogenmass
+N $180^\circ$ entspricht **$\pi$**. Daraus folgt alles andere: $90^\circ$ ist $\frac{\pi}{2}$, $60^\circ$ ist $\frac{\pi}{3}$, $45^\circ$ ist $\frac{\pi}{4}$, $30^\circ$ ist $\frac{\pi}{6}$.
+N $\sin\frac{13\pi}{6}$: Zieh $2\pi=\frac{12\pi}{6}$ ab. Es bleibt $\sin\frac{\pi}{6}=\frac12$.
+Q# Wie gross ist $150^\circ$ im Bogenmass? (Schreibe pi für $\pi$.) :: 5*pi/6 ! $\frac{150}{180}\cdot\pi=\frac56\pi$.
+P# Wie viele Grad sind $\frac{3\pi}{4}$? :: 135 ! $\frac34\cdot 180=135$.
+P# Berechne exakt: $\cos\frac{7\pi}{3}$. :: 1/2 ! $\frac{7\pi}{3}-2\pi=\frac{\pi}{3}$, und $\cos 60^\circ=\frac12$.
+W $\cos(-60^\circ)=\cos 300^\circ$ :: $-60^\circ+360^\circ=300^\circ$, es ist derselbe Punkt.
+W Die Periode des Tangens ist halb so gross wie die des Sinus. :: $180^\circ$ gegen $360^\circ$.
+F $720^\circ$ ist die Periode des Sinus. :: Die Werte wiederholen sich zwar auch nach $720^\circ$. Periode heisst aber nur der kürzeste Abstand.
+F $\sin\alpha$ und $\sin(\alpha+\pi)$ sind immer gleich. :: $\pi$ ist nur eine halbe Umdrehung, das Vorzeichen wechselt.
+C Im Bogenmass ist die Periode des Kosinus ___. :: 2π | 2pi :: So gross ist der Umfang des Einheitskreises.
+Z Wie gross ist $\sin 450^\circ$?
++ $1$
+- $0$
+- $-1$
+! $450^\circ-360^\circ=90^\circ$.
+X Welche Winkel haben alle denselben Kosinus wie $20^\circ$?
++ $380^\circ$ und $-340^\circ$
+- $200^\circ$ und $380^\circ$
+- $160^\circ$ und $-340^\circ$
+! Beide unterscheiden sich um $360^\circ$ von $20^\circ$.
+X Warum hat der Tangens die Periode $180^\circ$?
++ Nach einer halben Drehung ist die Steigung dieselbe
+- Nach einer halben Drehung ist der Punkt derselbe
+- Er ist bei $180^\circ$ nicht definiert
+! Der Punkt liegt gegenüber, aber auf derselben Geraden durch den Ursprung.
+X Wie gross ist $\cos 840^\circ$?
++ $-\frac12$
+- $\frac12$
+- $-\frac{\sqrt3}{2}$
+! $840-720=120$, und $\cos 120^\circ=-\frac12$.
+X Wie viel ist $\frac{7\pi}{6}$ in Grad?
++ $210^\circ$
+- $420^\circ$
+- $150^\circ$
+! $\frac76\cdot 180=210$.
+FIG 1.0 intro
+FIG 1.3 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:t6 1:h2

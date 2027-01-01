@@ -1,0 +1,254 @@
+# Sinus, Kosinus, Exponential- und Logarithmusfunktion | 🌊
+SUM Die Graphen und Eigenschaften von sin(x), cos(x), $e^x$, $a^x$, ln(x) und $\log_a(x)$ beschreiben und erkennen.
+SRC Serlo – Sinusfunktion und Kosinusfunktion | https://de.serlo.org/mathe/1909/sinusfunktion-und-kosinusfunktion
+SRC Serlo – Exponentialfunktion | https://de.serlo.org/mathe/2143/exponentialfunktion
+SRC Serlo – e-Funktion | https://de.serlo.org/mathe/1601/e-funktion
+SRC Serlo – Logarithmusfunktion | https://de.serlo.org/mathe/49133/logarithmusfunktion
+SRC Serlo – ln-Funktion | https://de.serlo.org/mathe/1617/ln-funktion
+SRC Serlo – Rechnen mit Logarithmus | https://de.serlo.org/mathe/1551/rechnen-mit-logarithmus
+LIC CC BY-SA 4.0
+
+== Sinus und Kosinus
+FROM 1
+HOOK Ein Punkt läuft im Kreis. Seine Höhe zeichnet eine Welle.
+GOAL Du beschreibst $\sin(x)$ und $\cos(x)$ und unterscheidest ihre Graphen.
+T Der **Einheitskreis** hat den Radius $1$ und den Mittelpunkt im Ursprung. Ein Punkt startet bei $(1 \mid 0)$ und läuft gegen den Uhrzeigersinn. Nach der Bogenlänge $x$ hat er die Koordinaten $(\cos(x) \mid \sin(x))$.
+T Die Bogenlänge ist das **Bogenmass** des Winkels. Eine ganze Runde ist $2\pi$, also $360°$. Eine halbe Runde ist $\pi$, eine Viertelrunde $\frac{\pi}{2}$.
+T Nach jeder Runde wiederholt sich alles: Beide Funktionen haben die **Periode** $2\pi$. Ihre Werte liegen immer zwischen $-1$ und $1$. Definiert sind sie für alle reellen Zahlen.
+T Die beiden Wellen sehen gleich aus, sind aber verschoben. Der Sinus startet bei $0$ und steigt, der Kosinus startet beim höchsten Wert $1$.
+K $\sin(0)=0$ und $\cos(0)=1$.
+K Nullstellen Sinus: $0$, $\pm\pi$, $\pm 2\pi$, … Nullstellen Kosinus: $\pm\frac{\pi}{2}$, $\pm\frac{3\pi}{2}$, …
+K $\sin(-x)=-\sin(x)$ und $\cos(-x)=\cos(x)$.
+E Umrechnen :: $90°=\frac{\pi}{2}$, $180°=\pi$, $30°=\frac{\pi}{6}$
+D Einheitskreis :: Kreis mit Radius $1$ um den Ursprung
+D Bogenmass :: Länge des Bogens auf dem Einheitskreis, der zum Winkel gehört
+D Periode :: kleinste Länge, nach der sich ein Graph genau wiederholt
+D Wertebereich :: Menge aller Werte, die eine Funktion annimmt
+M Periode :: \sin(x+2\pi)=\sin(x),\quad \cos(x+2\pi)=\cos(x) :: Nach einer ganzen Runde ist der Punkt wieder am gleichen Ort.
+M Pythagoras im Einheitskreis :: \sin^2(x)+\cos^2(x)=1 :: $\sin^2(x)$ bedeutet $(\sin(x))^2$.
+M Verschiebung :: \sin\left(x+\frac{\pi}{2}\right)=\cos(x) :: Die Sinuswelle um $\frac{\pi}{2}$ nach links geschoben ist die Kosinuswelle.
+S Werte am Einheitskreis ablesen
+N Nach einer Viertelrunde steht der Punkt ganz oben bei $(0 \mid 1)$. Also $\cos\left(\frac{\pi}{2}\right)=0$ und $\sin\left(\frac{\pi}{2}\right)=1$. Der **Kosinus** ist die erste, der **Sinus** die zweite Koordinate.
+N Waagrechte und senkrechte Strecke bilden mit dem Radius $1$ ein rechtwinkliges Dreieck. Darum gilt $\sin^2(x)+\cos^2(x)=1$.
+N Suchst du umgekehrt den Winkel, hilft die Taste $\cos^{-1}$ des Taschenrechners: $\cos(x)=-0{,}8$ gibt $x\approx 143{,}13°$. Sie liefert immer den Winkel zwischen $0°$ und $180°$.
+Q# Der Punkt ist eine halbe Runde gelaufen. Wie gross ist $\cos(\pi)$? :: -1 ! Er steht bei $(-1 \mid 0)$.
+P# Wie gross ist $\sin\left(\frac{3\pi}{2}\right)$? :: -1 ! Nach drei Viertelrunden steht der Punkt ganz unten bei $(0 \mid -1)$.
+P# Für einen Winkel gilt $\sin(x)=\frac{3}{5}$. Wie gross ist $\cos^2(x)$? :: 16/25 ! $1-\frac{9}{25}$.
+S Die beiden Wellen
+N Der **Sinusgraph** geht durch den Ursprung und ist punktsymmetrisch dazu. Seine höchsten Stellen sind $\frac{\pi}{2}$, $\frac{5\pi}{2}$ und so weiter.
+N Der **Kosinusgraph** hat bei $x=0$ einen Gipfel und ist spiegelgleich zur $y$-Achse. Seine tiefsten Stellen sind $\pi$, $3\pi$ und so weiter.
+Q Ein Graph ist eine Welle zwischen $-1$ und $1$ und geht durch $(0 \mid 1)$. Welche Funktion ist es?
++ $\cos(x)$
+- $\sin(x)$
+- $-\cos(x)$
+! $\cos(0)=1$. Der Sinus hätte dort den Wert $0$.
+P Welche Zahl ist eine Nullstelle von $\cos(x)$?
++ $\frac{3\pi}{2}$
+- $\pi$
+- $2\pi$
+! Dort steht der Punkt ganz unten, seine erste Koordinate ist $0$.
+P Es gilt $\sin(0{,}4)\approx 0{,}39$. Wie gross ist $\sin(-0{,}4)$ ungefähr?
++ $-0{,}39$
+- $0{,}39$
+- $0{,}61$
+! Der Sinus ist punktsymmetrisch: $\sin(-x)=-\sin(x)$.
+W $\cos(x)$ und $\cos(x+2\pi)$ sind immer gleich. :: $2\pi$ ist die Periode.
+W Der Sinus hat unendlich viele Nullstellen. :: Jedes ganze Vielfache von $\pi$ ist eine.
+F Die Gleichung $\sin(x)=2$ hat eine Lösung. :: Der grösste Wert ist $1$.
+F $\cos(-x)=-\cos(x)$ :: Der Kosinus ist spiegelgleich zur $y$-Achse: $\cos(-x)=\cos(x)$.
+C $180°$ sind im Bogenmass ___. :: pi | π :: Eine halbe Runde auf dem Einheitskreis.
+Z Welche Periode hat $\sin(x)$?
++ $2\pi$
+- $\pi$
+- $1$
+! Nach einer ganzen Runde beginnt alles von vorn.
+Z Welchen Wertebereich hat $\cos(x)$?
++ $[-1;1]$
+- $[0;1]$
+- $[0;2\pi]$
+! Der Punkt bleibt auf dem Kreis mit Radius $1$.
+X Wo hat $\sin(x)$ zwischen $0$ und $2\pi$ den kleinsten Wert?
++ bei $\frac{3\pi}{2}$
+- bei $\pi$
+- bei $2\pi$
+! Dort ist $\sin(x)=-1$.
+X Wie entsteht der Kosinusgraph aus dem Sinusgraphen?
++ um $\frac{\pi}{2}$ nach links schieben
+- um $\frac{\pi}{2}$ nach rechts schieben
+- um $\pi$ nach links schieben
+! Der Gipfel bei $\frac{\pi}{2}$ wandert zu $0$.
+X Wie viel Grad sind $\frac{\pi}{3}$?
++ $60°$
+- $30°$
+- $120°$
+! $180°:3=60°$.
+X Was gilt für jedes $x$?
++ $\sin^2(x)+\cos^2(x)=1$
+- $\sin(x)+\cos(x)=1$
+- $\sin^2(x)-\cos^2(x)=1$
+! Das ist der Satz des Pythagoras im Einheitskreis.
+FIG 1.1 0 :: In jeder Stellung sind $\cos(x)$ und $\sin(x)$ die beiden Strecken zum Punkt $P$. Ganz oben bleibt nur die senkrechte übrig.
+FIG 1.2 1
+FIG 1.7 intro
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1
+
+== Exponentialfunktionen $a^x$ und $e^x$
+FROM 2 3
+HOOK Jeder Schritt multipliziert. So wird aus wenig schnell sehr viel.
+GOAL Du erkennst den Graphen von $a^x$ und $e^x$ und beschreibst ihn.
+T Bei einer **Exponentialfunktion** $f(x)=a^x$ steht $x$ im Exponenten. Die **Basis** $a$ ist eine feste positive Zahl und nicht $1$.
+T Ein Schritt um $1$ nach rechts multipliziert den Wert mit $a$. Für $a>1$ wächst die Funktion immer schneller. Für $0<a<1$ fällt sie und nähert sich der $0$.
+T Alle diese Graphen gehen durch $(0 \mid 1)$, denn $a^0=1$. Sie liegen immer über der $x$-Achse und haben keine Nullstelle. Die $x$-Achse ist eine **Asymptote**: Der Graph kommt ihr auf einer Seite beliebig nahe.
+T Die wichtigste Basis ist die **Eulersche Zahl** $e \approx 2{,}718$. Die Funktion $e^x$ heisst natürliche Exponentialfunktion oder e-Funktion.
+K Definitionsbereich $\mathbb{R}$, Wertebereich alle positiven Zahlen.
+K $a^{-x}=\left(\frac{1}{a}\right)^x$: gespiegelt an der $y$-Achse.
+K $x^2$ ist eine Potenzfunktion, $2^x$ eine Exponentialfunktion.
+E Werte von $2^x$ :: $2^{-2}=\frac{1}{4}$, $2^{-1}=\frac{1}{2}$, $2^0=1$, $2^1=2$, $2^2=4$
+D Exponentialfunktion :: Funktion $b\cdot a^x$ mit der Variablen im Exponenten
+D Basis :: die Zahl $a$ in $a^x$, die mit sich selbst multipliziert wird
+D Eulersche Zahl :: $e \approx 2{,}718$, Basis der natürlichen Exponentialfunktion
+D Asymptote :: Linie, der ein Graph beliebig nahe kommt
+M Rechenregel :: a^{x+y}=a^x\cdot a^y :: Schritte im Exponenten werden zu Faktoren.
+S Wachsen und fallen
+N $3^x$ steigt: $1$, $3$, $9$, $27$ für $x=0,1,2,3$. Jeder Schritt bringt den **Faktor** $3$.
+N $\left(\frac{1}{2}\right)^x$ fällt: $1$, $\frac{1}{2}$, $\frac{1}{4}$, $\frac{1}{8}$. Es ist das Spiegelbild von $2^x$ an der $y$-Achse.
+Q# Berechne $f(-2)$ für $f(x)=5^x$. :: 1/25 ! $5^{-2}=\frac{1}{5^2}$.
+P Welcher Graph fällt von links nach rechts?
++ der von $0{,}8^x$
+- der von $1{,}2^x$
+- der von $e^x$
+! Die Basis $0{,}8$ liegt zwischen $0$ und $1$.
+P# Der Graph von $a^x$ geht durch $(2 \mid 49)$. Wie gross ist $a$? :: 7 ! $a^2=49$ und $a>0$.
+S Der Graph von $e^x$
+N $e$ liegt zwischen $2$ und $3$. Für $x>0$ verläuft $e^x$ darum **zwischen** $2^x$ und $3^x$. Es gilt $e^0=1$ und $e^1\approx 2{,}718$.
+N Nach links nähert sich $e^x$ der $x$-Achse, ohne sie zu erreichen. Mit Faktor $b$ geht der Graph von $b\cdot e^x$ durch $(0 \mid b)$.
+Q Welche Eigenschaft hat $f(x)=e^x$?
++ Alle Werte sind positiv
+- Bei $x=0$ liegt eine Nullstelle
+- Für negative $x$ ist sie nicht definiert
+! $e$ hoch eine beliebige Zahl ist immer grösser als $0$.
+P Wo schneidet $f(x)=4\cdot e^x$ die $y$-Achse?
++ bei $4$
+- bei $1$
+- bei $4e$
+! $4\cdot e^0=4\cdot 1$.
+P Welche Funktion ist eine Exponentialfunktion?
++ $f(x)=0{,}5^x$
+- $f(x)=x^5$
+- $f(x)=5x$
+! Die Variable muss im Exponenten stehen.
+W $2^x$ und $\left(\frac{1}{2}\right)^x$ haben bei $x=0$ denselben Wert. :: Beide geben $1$.
+W $3^{x+1}$ ist dreimal so gross wie $3^x$. :: $3^{x+1}=3^x\cdot 3$.
+F $2^{-3}$ ist negativ. :: $2^{-3}=\frac{1}{8}$.
+F Für $x \to -\infty$ wird $e^x$ beliebig gross. :: Dort nähert sich $e^x$ der $0$.
+C Jeder Graph $a^x$ schneidet die $y$-Achse auf der Höhe ___. :: 1 :: Rechne $a^0$ aus.
+Z Welche Gerade ist Asymptote von $e^x$?
++ die $x$-Achse
+- die $y$-Achse
+- die Gerade $y=x$
+! Für stark negative $x$ liegen die Werte nahe bei $0$.
+X Welchen Wertebereich hat $f(x)=7^x$?
++ alle positiven Zahlen
+- alle reellen Zahlen
+- alle Zahlen ab $1$
+! Für negative $x$ liegen die Werte zwischen $0$ und $1$.
+X Welcher Graph geht durch $(0 \mid 1)$ und $(1 \mid 0{,}3)$?
++ $0{,}3^x$
+- $3^x$
+- $0{,}3x$
+! $0{,}3^0=1$ und $0{,}3^1=0{,}3$.
+X Wie entsteht der Graph von $e^{-x}$ aus dem von $e^x$?
++ durch Spiegeln an der $y$-Achse
+- durch Spiegeln an der $x$-Achse
+- durch Schieben nach unten
+! Links und rechts werden vertauscht, die Höhen bleiben.
+X Welcher Unterschied besteht zwischen $x^3$ und $3^x$?
++ Nur $x^3$ hat eine Nullstelle
+- Nur $3^x$ ist für alle $x$ definiert
+- Nur $x^3$ steigt für $x>0$
+! $0^3=0$, aber $3^x$ ist immer positiv.
+FIG 2.1 0
+FIG 2.3 intro
+TPL 2:t6 2:t8
+
+== Logarithmusfunktionen $\log_a(x)$ und $\ln(x)$
+FROM 4 5 6
+HOOK Der Logarithmus fragt: Hoch wie viel?
+GOAL Du bestimmst einfache Logarithmen und erkennst die Graphen von $\log_a(x)$ und $\ln(x)$.
+T $\log_a(x)$ ist die Zahl, mit der man $a$ potenzieren muss, um $x$ zu erhalten. So ist $\log_2(8)=3$, weil $2^3=8$ ist.
+T Der Logarithmus macht die Exponentialfunktion rückgängig. Er ist ihre **Umkehrfunktion**. Sein Graph ist das Spiegelbild von $a^x$ an der Geraden $y=x$.
+T Weil $a^x$ immer positiv ist, kannst du nur **positive** Zahlen einsetzen: $D=]0;\infty[$. Der Graph geht durch $(1 \mid 0)$ und hat die $y$-Achse als senkrechte Asymptote.
+T Mit der Basis $e$ heisst er **natürlicher Logarithmus**: $\ln(x)=\log_e(x)$.
+K $\log_a(1)=0$ und $\log_a(a)=1$.
+K $\ln(e^x)=x$, und für $x>0$ gilt $e^{\ln(x)}=x$.
+K Für $a>1$ steigt der Graph, aber immer langsamer. Für $0<a<1$ fällt er.
+E Rückwärts fragen :: $\log_3(81)=4$, denn $3^4=81$; $\log_2\left(\frac{1}{4}\right)=-2$, denn $2^{-2}=\frac{1}{4}$.
+D Logarithmus :: Exponent, mit dem die Basis potenziert die gegebene Zahl ergibt
+D Umkehrfunktion :: Funktion, die eine andere Funktion rückgängig macht
+D natürlicher Logarithmus :: Logarithmus zur Basis $e$, geschrieben $\ln$
+M Logarithmus :: y=\log_a(x) \;\Leftrightarrow\; a^y=x :: Für $a>0$, $a \neq 1$ und $x>0$.
+M Basiswechsel :: \log_a(x)=\frac{\ln(x)}{\ln(a)} :: So berechnet der Taschenrechner jeden Logarithmus mit der Taste ln.
+M Rechenregeln :: \log_a(x\cdot y)=\log_a(x)+\log_a(y),\quad \log_a(x^r)=r\cdot\log_a(x) :: Aus Mal wird Plus, aus Hoch wird Mal.
+S Hoch wie viel?
+N Für $\log_5(125)$ fragst du: **$5$ hoch was** ergibt $125$? $5^3=125$, also ist es $3$.
+N Umgekehrt: $\log_4(x)=2$ heisst $4^2=x$, also $x=16$. Für krumme Zahlen hilft der Basiswechsel: $\log_2(100)=\frac{\ln(100)}{\ln(2)}\approx 6{,}64$.
+Q# Wie gross ist $\log_{10}(1000)$? :: 3 ! $10^3=1000$.
+P# Löse $\log_3(x)=-2$. :: 1/9 ! $x=3^{-2}$.
+P# Berechne $\ln(e^5)+\ln(1)$. :: 5 ! $\ln(e^5)=5$ und $\ln(1)=0$.
+S Der Graph
+N Aus dem Punkt $(3 \mid 8)$ auf $2^x$ wird $(8 \mid 3)$ auf $\log_2(x)$. **$x$ und $y$ tauschen** die Rollen.
+N $\ln(x)$ ist für $0<x<1$ negativ, bei $1$ null und danach positiv. Nahe bei $0$ fällt der Graph steil nach unten. Nach rechts wächst er langsam, aber ohne Grenze.
+Q Welcher Punkt liegt auf jedem Graphen $\log_a(x)$?
++ $(1 \mid 0)$
+- $(0 \mid 1)$
+- $(1 \mid 1)$
+! $a^0=1$, also $\log_a(1)=0$.
+P Welchen Definitionsbereich hat $\ln(x-4)$?
++ $]4;\infty[$
+- $[4;\infty[$
+- $]-4;\infty[$
+! $x-4$ muss positiv sein, null ist nicht erlaubt.
+P Ein Graph steigt von links unten immer langsamer und hat die Nullstelle $1$. Was passt?
++ $\ln(x)$
+- $e^x$
+- $\sqrt{x}$
+! $e^x$ hat keine Nullstelle, $\sqrt{x}$ hat sie bei $0$.
+W $\ln(0{,}5)$ ist negativ. :: $0{,}5$ liegt zwischen $0$ und $1$.
+W Der Wertebereich von $\log_2(x)$ ist $\mathbb{R}$. :: Jeder Exponent ist möglich, auch negative.
+F $\ln(0)=1$ :: $\ln(0)$ ist nicht definiert. Umgekehrt gilt $\ln(1)=0$.
+F $\log_2(6)=3$, weil $2\cdot 3=6$ ist. :: Gefragt ist $2$ hoch was: $2^3=8$, nicht $6$.
+C $\ln(x)$ ist der Logarithmus zur Basis ___. :: e :: Die Eulersche Zahl.
+Z Wie gross ist $\log_7(7)$?
++ $1$
+- $0$
+- $7$
+! $7^1=7$.
+Z An welcher Geraden spiegelst du $a^x$, um $\log_a(x)$ zu erhalten?
++ an $y=x$
+- an der $x$-Achse
+- an der $y$-Achse
+! $x$ und $y$ werden vertauscht.
+X Wie gross ist $\log_2\left(\frac{1}{8}\right)$?
++ $-3$
+- $3$
+- $\frac{1}{3}$
+! $2^{-3}=\frac{1}{8}$.
+X Was ist $e^{\ln(6)}$?
++ $6$
+- $e^6$
+- $\ln(6)$
+! Die beiden Funktionen heben sich auf.
+X Welche Asymptote hat $\ln(x)$?
++ die $y$-Achse
+- die $x$-Achse
+- die Gerade $x=1$
+! Für $x$ nahe bei $0$ fällt der Graph ohne Grenze.
+X Löse $5^x=12$.
++ $x=\frac{\ln(12)}{\ln(5)}$
+- $x=\ln\left(\frac{12}{5}\right)$
+- $x=\frac{\ln(5)}{\ln(12)}$
+! $x=\log_5(12)$, dann Basiswechsel.
+FIG 2.0 intro
+FIG 2.6 0
+FIG 2.2 1
+TPL 2:t5 2:t7 2:t9 2:h4 2:h1 2:h3

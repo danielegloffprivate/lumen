@@ -1,0 +1,257 @@
+# Graphen verschieben, strecken und spiegeln | 🪞
+SUM Erkennen und zeichnen, wie f(x)+k, f(x+k), k·f(x), −f(x), f(−x), −f(−x) und |f(x)| aus dem Graphen von f entstehen.
+SRC Serlo – Funktionsgraphen verschieben | https://de.serlo.org/mathe/1861/funktionsgraphen-verschieben
+SRC Serlo – Funktionsgraphen spiegeln | https://de.serlo.org/mathe/2207/funktionsgraphen-spiegeln
+SRC Serlo – Funktionsgraphen stauchen und strecken | https://de.serlo.org/mathe/1859/funktionsgraphen-stauchen-und-strecken
+LIC CC BY-SA 4.0
+
+== Verschieben: $f(x)+k$ und $f(x+k)$
+FROM 1
+HOOK Plus $3$ kann «nach oben» oder «nach links» heissen. Es kommt auf den Ort an.
+GOAL Du verschiebst Graphen nach oben, unten, links und rechts und liest Verschiebungen am Term ab.
+T Steht die Zahl **ausserhalb** von $f$, ändert sie die Höhe: $f(x)+k$ verschiebt den Graphen um $k$ nach oben, wenn $k$ positiv ist, und nach unten, wenn $k$ negativ ist.
+T Steht die Zahl **in der Klammer** beim $x$, verschiebt sie waagrecht, und zwar umgekehrt zum Vorzeichen: $f(x+3)$ liegt $3$ weiter **links**, $f(x-3)$ liegt $3$ weiter **rechts**.
+T Warum umgekehrt? $f(x-3)$ hat an der Stelle $x=3$ den Wert $f(0)$. Was vorher bei $0$ war, ist jetzt bei $3$.
+K Ausserhalb: hoch und runter, wie man es erwartet.
+K Innen: links und rechts, umgekehrt zum Vorzeichen.
+K Form und Grösse des Graphen bleiben gleich.
+E Parabel verschieben :: $(x-4)^2+1$ ist die Normalparabel, $4$ nach rechts und $1$ nach oben.
+D Normalparabel :: Graph von $f(x)=x^2$
+D Verschiebung :: Jeder Punkt des Graphen wandert gleich weit in die gleiche Richtung
+D Scheitelpunkt :: tiefster oder höchster Punkt einer Parabel
+M Senkrecht verschieben :: g(x)=f(x)+k :: Um $k$ nach oben, bei negativem $k$ nach unten.
+M Waagrecht verschieben :: g(x)=f(x+k) :: Um $k$ nach links, bei negativem $k$ nach rechts.
+S Nach oben und unten
+N $g(x)=x^2+2$: Jede Höhe wird um $2$ grösser. Aus dem Punkt $(1 \mid 1)$ wird $(1 \mid 3)$. Die **Stelle $x$ bleibt**.
+N $\sqrt{x}-5$ liegt überall $5$ tiefer als $\sqrt{x}$.
+Q $(2 \mid 7)$ liegt auf dem Graphen von $f$. Welcher Punkt liegt auf $f(x)-3$?
++ $(2 \mid 4)$
+- $(-1 \mid 7)$
+- $(5 \mid 7)$
+! Nur die Höhe ändert sich: $7-3=4$.
+P Wie liegt der Graph von $e^x+6$ verglichen mit $e^x$?
++ $6$ höher
+- $6$ weiter links
+- $6$ weiter rechts
+! Die $6$ steht ausserhalb des Exponenten.
+S Nach links und rechts
+N $g(x)=(x-2)^2$ hat den tiefsten Punkt dort, wo $x-2=0$ ist, also bei $x=2$. Die Parabel ist um $2$ nach **rechts** gerückt.
+N Aus dem Punkt $(p \mid q)$ auf $f$ wird $(p-k \mid q)$ auf $f(x+k)$.
+Q Wie entsteht $|x+5|$ aus $|x|$?
++ um $5$ nach links schieben
+- um $5$ nach rechts schieben
+- um $5$ nach oben schieben
+! Die Spitze liegt dort, wo $x+5=0$ ist: bei $-5$.
+P# Der Graph von $f$ hat bei $x=3$ eine Nullstelle. Wo hat $f(x-4)$ eine Nullstelle? :: 7 ! Alles rückt um $4$ nach rechts.
+P Die Normalparabel wird um $1$ nach links und $3$ nach unten geschoben. Wie heisst der neue Term?
++ $(x+1)^2-3$
+- $(x-1)^2-3$
+- $(x+3)^2-1$
+! Links heisst Plus in der Klammer, unten heisst Minus dahinter.
+W $\ln(x-2)$ ist der Graph von $\ln(x)$, um $2$ nach rechts verschoben. :: Die Nullstelle wandert von $1$ zu $3$.
+W $f(x)+4$ und $f(x)$ haben überall denselben senkrechten Abstand. :: Er ist immer $4$.
+F $f(x+1)$ liegt $1$ weiter rechts als $f(x)$. :: Es liegt $1$ weiter links.
+F $x^2+9$ und $(x+9)^2$ haben denselben Graphen. :: Der erste ist nach oben, der zweite nach links verschoben.
+C Der Graph von $f(x)-8$ liegt $8$ Einheiten weiter ___. :: unten | tiefer | nach unten :: Die Zahl steht ausserhalb der Klammer.
+Z Welcher Term verschiebt den Graphen von $f$ um $2$ nach rechts?
++ $f(x-2)$
+- $f(x+2)$
+- $f(x)+2$
+! Innen und umgekehrt zum Vorzeichen.
+X Wo liegt der Scheitelpunkt von $(x+3)^2-5$?
++ $(-3 \mid -5)$
+- $(3 \mid -5)$
+- $(-5 \mid -3)$
+! $3$ nach links und $5$ nach unten.
+X $(4 \mid 1)$ liegt auf $f$. Welcher Punkt liegt auf $f(x+6)+2$?
++ $(-2 \mid 3)$
+- $(10 \mid 3)$
+- $(-2 \mid -1)$
+! $4-6=-2$ und $1+2=3$.
+X Der Graph von $\sqrt{x}$ beginnt neu bei $(-1 \mid 4)$. Wie heisst der Term?
++ $\sqrt{x+1}+4$
+- $\sqrt{x-1}+4$
+- $\sqrt{x+4}-1$
+! $x+1=0$ bei $x=-1$, und dort ist die Höhe $4$.
+X Was ist $f(x-1)$ für $f(x)=x^2+x$?
++ $x^2-x$
+- $x^2+x-1$
+- $x^2-x+2$
+! $(x-1)^2+(x-1)=x^2-2x+1+x-1$.
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3
+
+== Strecken: $k\cdot f(x)$
+FROM 3 1
+HOOK Zieh den Graphen nach oben und unten wie ein Gummiband. Die Nullstellen bleiben liegen.
+GOAL Du streckst und stauchst Graphen senkrecht und verbindest das mit Verschiebungen.
+T Bei $k\cdot f(x)$ wird jede Höhe mit $k$ multipliziert. Die Stelle $x$ bleibt gleich. Man sagt: Der Graph wird **in $y$-Richtung** mit dem Faktor $k$ gestreckt.
+T Für $k>1$ wird der Graph höher und steiler. Für $0<k<1$ wird er flacher, das nennt man auch **Stauchen**. Punkte auf der $x$-Achse bleiben liegen, denn $k\cdot 0=0$.
+T Ist $k$ negativ, kommt eine Spiegelung an der $x$-Achse dazu. $-2\cdot f(x)$ ist also doppelt so hoch und umgeklappt.
+T Bei mehreren Schritten zählt die **Reihenfolge**: Im Term $k\cdot f(x)+d$ wird zuerst gestreckt, dann verschoben.
+K Nullstellen bleiben beim Strecken gleich.
+K $k\cdot(f(x)+d)=k\cdot f(x)+k\cdot d$: Zuerst schieben gibt ein anderes Ergebnis.
+E Punkt strecken :: Aus $(2 \mid 3)$ auf $f$ wird $(2 \mid 12)$ auf $4\cdot f(x)$.
+D strecken :: alle Höhen mit einem Faktor multiplizieren, dessen Betrag grösser als $1$ ist
+D stauchen :: alle Höhen mit einem Faktor multiplizieren, dessen Betrag kleiner als $1$ ist
+D Streckfaktor :: die Zahl $k$ in $k\cdot f(x)$
+M Strecken in $y$-Richtung :: g(x)=k\cdot f(x) :: Aus $(p \mid q)$ wird $(p \mid k\cdot q)$.
+B Schritt für Schritt zeichnen :: Wie entsteht $g(x)=2(x-3)^2-4$ aus $x^2$? :: Scheitelpunkt $(3 \mid -4)$, doppelt so steil
+B> Um $3$ nach rechts schieben. :: (x-3)^2
+B> Mit dem Faktor $2$ strecken. :: 2(x-3)^2
+B> Um $4$ nach unten schieben. :: 2(x-3)^2-4
+B> Mit einem Punkt prüfen. :: g(4)=2\cdot 1-4=-2
+S Höhen multiplizieren
+N $f(x)=x^2-1$ hat die Nullstellen $-1$ und $1$ und den tiefsten Punkt $(0 \mid -1)$. $3\cdot f(x)$ hat **dieselben Nullstellen** und den tiefsten Punkt $(0 \mid -3)$.
+N $\frac{1}{2}\cdot\sin(x)$ schwingt nur noch zwischen $-\frac{1}{2}$ und $\frac{1}{2}$. Die Nullstellen bleiben.
+Q $(5 \mid -2)$ liegt auf $f$. Welcher Punkt liegt auf $3\cdot f(x)$?
++ $(5 \mid -6)$
+- $(15 \mid -2)$
+- $(5 \mid 1)$
+! Die Höhe wird mit $3$ multipliziert.
+P Welcher Graph ist flacher als die Normalparabel?
++ der von $\frac{1}{4}x^2$
+- der von $4x^2$
+- der von $x^2+4$
+! Ein Faktor zwischen $0$ und $1$ staucht.
+P# Der grösste Wert von $\sin(x)$ ist $1$. Wie gross ist der grösste Wert von $5\sin(x)+2$? :: 7 ! $5\cdot 1+2$.
+S Die Reihenfolge
+N Die Normalparabel zuerst strecken mit $3$, dann $1$ nach oben: $3x^2+1$. Umgekehrt: $3(x^2+1)=3x^2+3$. Das sind **verschiedene** Graphen.
+N Kennst du den Scheitelpunkt $(u \mid v)$ einer Parabel und einen weiteren Punkt, findest du $k$ durch Einsetzen in $k(x-u)^2+v$.
+Q Die Normalparabel wird um $2$ nach oben geschoben und dann mit $4$ gestreckt. Was entsteht?
++ $4x^2+8$
+- $4x^2+2$
+- $(4x)^2+2$
+! $4\cdot(x^2+2)$.
+P# Eine Parabel $k(x-1)^2+2$ geht durch $(3 \mid 14)$. Wie gross ist $k$? :: 3 ! $14=k\cdot 4+2$.
+W $k\cdot f(x)$ und $f(x)$ haben für $k \neq 0$ dieselben Nullstellen. :: $k\cdot f(x)=0$ gilt genau dann, wenn $f(x)=0$ ist.
+W $0{,}5\cdot f(x)$ halbiert jede Höhe. :: Der Graph wird gestaucht.
+F $2\cdot f(x)$ verschiebt den Graphen um $2$ nach oben. :: Das wäre $f(x)+2$. Hier wird gestreckt.
+F Beim Strecken mit $3$ wird aus $(2 \mid 5)$ der Punkt $(6 \mid 15)$. :: Nur die Höhe ändert sich: $(2 \mid 15)$.
+C Beim Strecken in $y$-Richtung bleiben die Punkte auf der ___-Achse liegen. :: x :: Ihre Höhe ist null.
+O Ordne: So entsteht $4(x+1)^2-3$ aus $x^2$ :: um $1$ nach links schieben :: mit dem Faktor $4$ strecken :: um $3$ nach unten schieben
+Z Was macht der Faktor $\frac{1}{3}$ in $\frac{1}{3}f(x)$?
++ Er staucht den Graphen
+- Er schiebt ihn nach unten
+- Er schiebt ihn nach rechts
+! Alle Höhen werden auf ein Drittel verkleinert.
+X Welcher Term gehört zu einer Parabel mit Scheitelpunkt $(-2 \mid 1)$ und Streckfaktor $5$?
++ $5(x+2)^2+1$
+- $5(x-2)^2+1$
+- $5(x+2)^2+5$
+! $x+2=0$ bei $x=-2$, und dort ist die Höhe $1$.
+X Zwischen welchen Werten schwingt $3\sin(x)-1$?
++ zwischen $-4$ und $2$
+- zwischen $-3$ und $3$
+- zwischen $-1$ und $3$
+! $3\cdot(-1)-1=-4$ und $3\cdot 1-1=2$.
+X $(0 \mid 1)$ liegt auf $e^x$. Welcher Punkt liegt auf $6e^x-2$?
++ $(0 \mid 4)$
+- $(0 \mid -1)$
+- $(-2 \mid 6)$
+! $6\cdot 1-2=4$.
+X Wie entsteht $-3x^2$ aus $x^2$?
++ mit $3$ strecken und an der $x$-Achse spiegeln
+- mit $3$ strecken und an der $y$-Achse spiegeln
+- um $3$ nach unten schieben
+! Das Minus vor dem Term klappt die Höhen um.
+FIG 1.0 intro
+FIG 1.3 0
+TPL 1:t4 1:t5 1:h1 1:h2 1:h4
+
+== Spiegeln und Betrag: $-f(x)$, $f(-x)$, $-f(-x)$, $|f(x)|$
+FROM 2
+HOOK Ein Minus, zwei Orte, drei Spiegelbilder.
+GOAL Du erkennst und zeichnest gespiegelte Graphen und den Graphen von $|f(x)|$.
+T Ein Minus **vor** $f$ kehrt alle Höhen um: $-f(x)$ ist der Graph, gespiegelt an der **$x$-Achse**. Ein Minus **beim $x$** vertauscht links und rechts: $f(-x)$ ist gespiegelt an der **$y$-Achse**.
+T Beide Minus zusammen, $-f(-x)$, spiegeln an beiden Achsen. Das ist dasselbe wie eine halbe Drehung um den Ursprung: eine **Punktspiegelung**.
+T $|f(x)|$ macht negative Höhen positiv. Alles über der $x$-Achse bleibt, alles darunter wird nach oben **geklappt**.
+K $-f(x)$: aus $(p \mid q)$ wird $(p \mid -q)$.
+K $f(-x)$: aus $(p \mid q)$ wird $(-p \mid q)$.
+K $-f(-x)$: aus $(p \mid q)$ wird $(-p \mid -q)$.
+K $|f(x)|$ liegt nie unter der $x$-Achse.
+E Drei Spiegelbilder von $e^x$ :: $-e^x$ liegt unter der $x$-Achse, $e^{-x}$ fällt, $-e^{-x}$ liegt unten und steigt.
+D Achsenspiegelung :: Jeder Punkt wechselt auf die andere Seite einer Achse, gleich weit entfernt
+D Punktspiegelung am Ursprung :: halbe Drehung um $(0 \mid 0)$; beide Koordinaten wechseln das Vorzeichen
+D Betrag einer Funktion :: $|f(x)|$; negative Funktionswerte werden positiv gemacht
+B Term von $f(-x)$ und $-f(-x)$ :: Gegeben ist $f(x)=x^3-2x^2+5$. Bestimme beide Terme. :: $f(-x)=-x^3-2x^2+5$ und $-f(-x)=x^3+2x^2-5$
+B> Jedes $x$ durch $(-x)$ ersetzen. :: f(-x)=(-x)^3-2(-x)^2+5
+B> Ungerade Potenz: Minus bleibt. Gerade Potenz: Minus fällt weg. :: f(-x)=-x^3-2x^2+5
+B> Alles mit $-1$ multiplizieren. :: -f(-x)=x^3+2x^2-5
+S An den Achsen spiegeln
+N $f(x)=x^2+x$ geht durch $(2 \mid 6)$. Auf $f(-x)=x^2-x$ liegt $(-2 \mid 6)$: gleiche Höhe, **andere Seite**.
+N Auf $-f(x)=-x^2-x$ liegt $(2 \mid -6)$: gleiche Stelle, umgekehrte Höhe. Das Minus gilt für **jeden Summanden**.
+Q $(3 \mid -4)$ liegt auf $f$. Welcher Punkt liegt auf $f(-x)$?
++ $(-3 \mid -4)$
+- $(3 \mid 4)$
+- $(-3 \mid 4)$
+! Nur die erste Koordinate wechselt das Vorzeichen.
+P Was ist $-f(x)$ für $f(x)=x^2-7x+2$?
++ $-x^2+7x-2$
+- $-x^2-7x+2$
+- $x^2+7x+2$
+! Alle drei Vorzeichen wechseln. $x^2+7x+2$ ist $f(-x)$.
+P Wie entsteht $\sqrt{-x}$ aus $\sqrt{x}$?
++ durch Spiegeln an der $y$-Achse
+- durch Spiegeln an der $x$-Achse
+- gar nicht, es gibt keinen Graphen
+! $\sqrt{-x}$ ist für $x \leq 0$ definiert, zum Beispiel $\sqrt{-(-9)}=3$.
+S Am Ursprung spiegeln
+N Aus $(2 \mid -3)$ auf $f$ wird $(-2 \mid 3)$ auf $-f(-x)$. Die beiden Punkte liegen sich am **Ursprung** genau gegenüber.
+N Ist $-f(-x)=f(x)$ wie bei $x^3$ oder $\sin(x)$, sieht man keine Änderung. Solche Graphen sind punktsymmetrisch. Ist $f(-x)=f(x)$ wie bei $x^2$ oder $\cos(x)$, ist der Graph achsensymmetrisch zur $y$-Achse.
+Q Was ist $-f(-x)$ für $f(x)=x^2+4x$?
++ $-x^2+4x$
+- $-x^2-4x$
+- $x^2-4x$
+! $f(-x)=x^2-4x$, dann alle Vorzeichen drehen.
+P Welcher Graph ändert sich beim Spiegeln an der $y$-Achse nicht?
++ der von $\cos(x)$
+- der von $\sin(x)$
+- der von $e^x$
+! $\cos(-x)=\cos(x)$.
+S Den Betrag zeichnen
+N $f(x)=x-3$ ist für $x<3$ negativ. Bei $|x-3|$ wird dieser Teil nach oben geklappt. An der **Nullstelle** entsteht eine Spitze.
+N Bei $|x^2-4|$ wird das Stück zwischen $-2$ und $2$ hochgeklappt. Aus dem Tiefpunkt $(0 \mid -4)$ wird $(0 \mid 4)$.
+Q Welcher Teil des Graphen ändert sich beim Übergang von $f(x)$ zu $|f(x)|$?
++ der Teil unter der $x$-Achse
+- der Teil links der $y$-Achse
+- der Teil über der $x$-Achse
+! Nur negative Höhen wechseln das Vorzeichen.
+P# $f(x)=2x-9$. Wie gross ist $|f(1)|$? :: 7 ! $f(1)=-7$.
+W $f(x)$ und $-f(x)$ haben dieselben Nullstellen. :: $-0=0$.
+W $|f(x)|$ und $f(x)$ sind gleich, wo $f(x) \geq 0$ ist. :: Dort ändert der Betrag nichts.
+F $f(-x)$ liegt immer unter der $x$-Achse. :: $f(-x)$ vertauscht links und rechts, die Höhen bleiben.
+F $|\sin(x)|$ hat negative Werte. :: Ein Betrag ist nie negativ.
+F Für $f(x)=x^3+1$ ist $f(-x)=-x^3-1$. :: Die $1$ bleibt: $f(-x)=-x^3+1$.
+C Bei $-f(x)$ spiegelt man an der ___-Achse. :: x :: Die Höhen wechseln das Vorzeichen, die Stellen bleiben.
+Z Wie entsteht $e^{-x}$ aus $e^x$?
++ Spiegeln an der $y$-Achse
+- Spiegeln an der $x$-Achse
+- Spiegeln am Ursprung
+! Das Minus steht beim $x$.
+X $(-1 \mid 5)$ liegt auf $f$. Welcher Punkt liegt auf $-f(-x)$?
++ $(1 \mid -5)$
+- $(-1 \mid -5)$
+- $(1 \mid 5)$
+! Beide Koordinaten wechseln das Vorzeichen.
+X Ein Graph liegt ganz über oder auf der $x$-Achse und hat Spitzen bei $-1$ und $1$. Welcher Term passt?
++ $|x^2-1|$
+- $x^2-1$
+- $|x|-1$
+! $x^2-1$ ist zwischen $-1$ und $1$ negativ. Dieses Stück wird hochgeklappt.
+X Was ist $f(-x)$ für $f(x)=x^3+x^2$?
++ $-x^3+x^2$
+- $-x^3-x^2$
+- $x^3-x^2$
+! Nur die ungerade Potenz wechselt das Vorzeichen.
+X Der Graph von $\ln(x)$ wird an der $x$-Achse gespiegelt. Was entsteht?
++ $-\ln(x)$
+- $\ln(-x)$
+- $|\ln(x)|$
+! Die Höhen wechseln das Vorzeichen, der Definitionsbereich bleibt.
+FIG 2.0 intro :: Die Kurve bleibt immer dieselbe, nur ihre Lage zu den Achsen ändert sich.
+FIG 2.1 0
+FIG 2.2 1
+FIG 2.3 2
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h1 2:h3

@@ -1,0 +1,240 @@
+# Sinussatz und Kosinussatz | 🔺
+SUM Den Sinussatz und den Kosinussatz herleiten, den passenden auswählen und damit Seiten und Winkel in beliebigen Dreiecken berechnen.
+SRC Serlo – Sinussatz und Kosinussatz im allgemeinen Dreieck | https://de.serlo.org/mathe/2057/sinussatz-und-kosinussatz-im-allgemeinen-dreieck
+LIC CC BY-SA 4.0
+
+== Der Sinussatz
+FROM 1
+HOOK Ohne rechten Winkel keine Hypotenuse. Trotzdem gibt es eine einfache Regel für jedes Dreieck.
+GOAL Du erklärst den Sinussatz und berechnest damit eine Seite aus einer Seite und zwei Winkeln.
+T In jedem Dreieck liegt die Seite $a$ dem Winkel $\alpha$ gegenüber, $b$ liegt gegenüber von $\beta$ und $c$ gegenüber von $\gamma$. Solche Paare heissen hier **Seite und Gegenwinkel**.
+T Der **Sinussatz** sagt: Teilst du eine Seite durch den Sinus ihres Gegenwinkels, kommt bei allen drei Paaren dieselbe Zahl heraus: $\frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{c}{\sin\gamma}$.
+T Der Beweis braucht nur eine Höhe. Sie teilt das Dreieck in zwei rechtwinklige. Beide enthalten dieselbe Höhe $h$. Im einen ist $h=b\cdot\sin\alpha$, im anderen $h=a\cdot\sin\beta$. Also ist $b\cdot\sin\alpha=a\cdot\sin\beta$.
+T Der Satz hilft, wenn du **ein vollständiges Paar** kennst und dazu noch einen Winkel oder eine Seite.
+K Seite und Gegenwinkel gehören zusammen.
+K Du brauchst ein vollständiges Paar.
+K Den dritten Winkel findest du mit der Winkelsumme $180^\circ$.
+E Rechter Winkel :: Ist $\gamma=90^\circ$, steht da $\frac{a}{\sin\alpha}=c$. Das ist die bekannte Definition $\sin\alpha=\frac{a}{c}$.
+D Sinussatz :: In jedem Dreieck ist Seite durch Sinus des Gegenwinkels dreimal gleich gross.
+D Gegenwinkel einer Seite :: der Winkel, der der Seite gegenüberliegt
+D Höhe im Dreieck :: Strecke von einer Ecke senkrecht auf die gegenüberliegende Seite
+D allgemeines Dreieck :: Dreieck ohne Bedingung an die Winkel; ein rechter Winkel ist nicht nötig
+M Sinussatz :: \frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{c}{\sin\gamma} :: Gilt in jedem Dreieck.
+M Seite berechnen :: b=\frac{a\cdot\sin\beta}{\sin\alpha} :: Aus dem Paar $a$, $\alpha$ und dem Winkel $\beta$.
+B Eine Seite berechnen :: Gegeben sind $a=8$, $\alpha=40^\circ$ und $\beta=65^\circ$. Berechne $b$. :: $b\approx 11{,}28$
+B> Das vollständige Paar und die gesuchte Seite aufschreiben. :: \frac{b}{\sin 65^\circ}=\frac{8}{\sin 40^\circ}
+B> Mit $\sin 65^\circ$ multiplizieren. :: b=\frac{8\cdot\sin 65^\circ}{\sin 40^\circ}
+B> Ausrechnen. :: b\approx 11{,}28
+S Woher der Satz kommt
+N Zeichne von $C$ aus die Höhe $h$ auf die Seite $c$. Im linken Teildreieck ist $b$ die Hypotenuse und $h$ liegt gegenüber von $\alpha$. Also $\sin\alpha=\frac{h}{b}$.
+N Im rechten Teildreieck ist $a$ die Hypotenuse, also $\sin\beta=\frac{h}{a}$. Beide Male steht **dieselbe Höhe** da: $b\cdot\sin\alpha=a\cdot\sin\beta$.
+N Teilst du durch $\sin\alpha\cdot\sin\beta$, bleibt $\frac{b}{\sin\beta}=\frac{a}{\sin\alpha}$. Mit einer anderen Höhe bekommst du das dritte Paar. Ist ein Winkel stumpf, liegt eine Höhe ausserhalb des Dreiecks. Der Satz gilt auch dann.
+Q Warum darfst du $b\cdot\sin\alpha$ und $a\cdot\sin\beta$ gleichsetzen?
++ Beide beschreiben dieselbe Höhe
+- Beide beschreiben dieselbe Seite
+- Die Winkel $\alpha$ und $\beta$ sind gleich gross
+! Die Höhe gehört zu beiden Teildreiecken.
+P# $b=10$ und $\alpha=30^\circ$. Wie lang ist die Höhe von $C$ auf $c$? :: 5 ! $h=b\cdot\sin\alpha=10\cdot\frac12$.
+S Eine Seite berechnen
+N Gegeben: $a=6$, $\alpha=30^\circ$, $\beta=45^\circ$. Das vollständige Paar ist $a$ und $\alpha$. Also $b=\frac{6\cdot\sin 45^\circ}{\sin 30^\circ}=6\cdot\frac{\sqrt2}{2}\cdot 2=6\sqrt2$.
+N Kennst du zwei Winkel, kennst du auch den dritten: $\gamma=180^\circ-30^\circ-45^\circ=$ **$105^\circ$**. Damit berechnest du $c$ auf dieselbe Art.
+Q Gegeben sind $a=5$, $\alpha=50^\circ$ und $\gamma=70^\circ$. Wie berechnest du $c$?
++ $c=\frac{5\cdot\sin 70^\circ}{\sin 50^\circ}$
+- $c=\frac{5\cdot\sin 50^\circ}{\sin 70^\circ}$
+- $c=\frac{5\cdot\sin 60^\circ}{\sin 50^\circ}$
+! $c$ gehört zu $\gamma=70^\circ$. Der Winkel des bekannten Paars steht im Nenner.
+P# $a=4$, $\alpha=30^\circ$, $\beta=90^\circ$. Wie lang ist $b$? :: 8 ! $b=\frac{4\cdot 1}{0{,}5}=8$.
+P# $\alpha=62^\circ$ und $\beta=71^\circ$. Wie gross ist $\gamma$ in Grad? :: 47 ! $180-62-71=47$.
+W Der Sinussatz gilt auch in Dreiecken mit einem stumpfen Winkel. :: Er gilt in jedem Dreieck.
+W Der längsten Seite liegt der grösste Winkel gegenüber. :: Längere Seiten haben grössere Gegenwinkel.
+F $\frac{a}{\sin\beta}=\frac{b}{\sin\alpha}$ gilt in jedem Dreieck. :: Zur Seite $a$ gehört ihr eigener Gegenwinkel $\alpha$.
+F Aus drei Seiten allein kannst du mit dem Sinussatz einen Winkel berechnen. :: Es fehlt ein vollständiges Paar.
+C Beim Sinussatz teilst du jede Seite durch den Sinus ihres ___. :: Gegenwinkels :: Der Winkel, der nicht an der Seite anliegt.
+Z Welche Angaben genügen für den Sinussatz?
++ $a$, $\alpha$ und $\beta$
+- $a$, $b$ und $c$
+- $a$, $b$ und $\gamma$
+! Nur hier gibt es ein vollständiges Paar: $a$ und $\alpha$.
+X In einem Dreieck ist $a=10$, $\alpha=30^\circ$ und $\beta=60^\circ$. Wie lang ist $b$?
++ $10\sqrt3$
+- $20$
+- $5\sqrt3$
+! $\frac{10}{0{,}5}\cdot\frac{\sqrt3}{2}=10\sqrt3$.
+X $\frac{a}{\sin\alpha}=12$. Wie lang ist $c$, wenn $\gamma=150^\circ$ ist?
++ $6$
+- $12$
+- $24$
+! $c=12\cdot\sin 150^\circ=12\cdot\frac12$.
+X Was ist der erste Schritt im Beweis des Sinussatzes?
++ das Dreieck durch eine Höhe zerlegen
+- den Kosinus des dritten Winkels berechnen
+- alle drei Seiten quadrieren
+! So entstehen zwei rechtwinklige Dreiecke mit gemeinsamer Höhe.
+X Gegeben sind $c$, $\alpha$ und $\beta$. Was berechnest du zuerst?
++ $\gamma$
+- $a$
+- die Höhe auf $c$
+! Zu $c$ fehlt noch der Gegenwinkel. Er folgt aus der Winkelsumme.
+FIG 1.0 intro
+FIG 1.3 1 :: Jede Seite gehört zum Winkel gegenüber (gleiche Farbe). Seite geteilt durch Sinus ergibt dreimal dieselbe Zahl. Sie ist der Durchmesser $2R$ des Kreises durch alle drei Ecken.
+TPL 1:s1 1:s2 1:s3 1:h1
+
+== Winkel mit dem Sinussatz: manchmal zwei Lösungen
+FROM 1
+HOOK Zwei Seiten, ein Winkel, und trotzdem zwei verschiedene Dreiecke. Das passiert nur beim Sinussatz.
+GOAL Du berechnest Winkel mit dem Sinussatz und prüfst, ob eine zweite Lösung möglich ist.
+T Kennst du zwei Seiten und den Gegenwinkel von einer der beiden, löst du den Sinussatz nach dem Sinus des gesuchten Winkels auf: $\sin\beta=\frac{b\cdot\sin\alpha}{a}$.
+T Ein Sinuswert zwischen $0$ und $1$ gehört im Dreieck zu **zwei Winkeln**: zu $\beta_1$ vom Taschenrechner und zu $\beta_2=180^\circ-\beta_1$. Beide haben denselben Sinus.
+T Ob beide möglich sind, zeigt die Winkelsumme. Ist $\alpha+\beta_2$ kleiner als $180^\circ$, gibt es zwei Dreiecke. Sonst fällt $\beta_2$ weg.
+T Ist der berechnete Sinuswert grösser als $1$, gibt es **kein** solches Dreieck.
+K Nach $\sin^{-1}$ immer auch $180^\circ-\beta_1$ prüfen.
+K Die Winkelsumme entscheidet, ob die zweite Lösung passt.
+E Nur eine Lösung :: $\alpha=100^\circ$ und $\beta_1=35^\circ$: $\beta_2=145^\circ$ geht nicht, denn $100^\circ+145^\circ>180^\circ$.
+D zweite Lösung :: der Winkel $180^\circ-\beta_1$ mit demselben Sinus
+D Winkelsumme :: in jedem Dreieck $\alpha+\beta+\gamma=180^\circ$
+D Umkehrfunktion des Sinus :: $\sin^{-1}$; gibt zu einem Sinuswert den Winkel zwischen $-90^\circ$ und $90^\circ$
+M Winkel aus dem Sinussatz :: \sin\beta=\frac{b\cdot\sin\alpha}{a} :: Danach $\beta_1=\sin^{-1}(\ldots)$ und $\beta_2=180^\circ-\beta_1$ prüfen.
+B Zwei Dreiecke :: Gegeben sind $a=6$, $b=8$ und $\alpha=40^\circ$. Berechne $\beta$. :: $\beta\approx 59{,}0^\circ$ oder $\beta\approx 121{,}0^\circ$
+B> Sinussatz nach $\sin\beta$ auflösen. :: \sin\beta=\frac{8\cdot\sin 40^\circ}{6}\approx 0{,}857
+B> Erste Lösung mit dem Taschenrechner. :: \beta_1\approx 59{,}0^\circ
+B> Zweite Lösung. :: \beta_2\approx 180^\circ-59{,}0^\circ=121{,}0^\circ
+B> Winkelsumme prüfen: Beide passen. :: 40^\circ+121{,}0^\circ=161{,}0^\circ<180^\circ
+S Den Sinus des Winkels berechnen
+N Gegeben: $a=10$, $b=5$, $\alpha=90^\circ$. Dann ist $\sin\beta=\frac{5\cdot 1}{10}=\frac12$ und $\beta_1=30^\circ$.
+N Die zweite Möglichkeit wäre $150^\circ$. Zusammen mit $90^\circ$ wären das schon $240^\circ$. Diese Lösung **fällt weg**.
+Q $\alpha=70^\circ$ und der Rechner gibt $\beta_1=50^\circ$. Ist $\beta_2=130^\circ$ möglich?
++ Nein, die Winkelsumme wäre zu gross
+- Ja, denn $\sin 130^\circ=\sin 50^\circ$
+- Ja, denn $130^\circ$ ist kleiner als $180^\circ$
+! $70^\circ+130^\circ=200^\circ$.
+P# $a=7$, $b=7$, $\alpha=64^\circ$. Wie gross ist $\beta$ in Grad? :: 64 ! Gleich lange Seiten, also $\sin\beta=\sin 64^\circ$. $116^\circ$ geht nicht, denn $64+116=180$.
+S Zwei, eine oder keine Lösung
+N Stell dir $a$ als Stab vor, der an der Ecke $C$ drehbar hängt. Ist er zu kurz, erreicht er die Grundlinie **nicht**. Ist er etwas länger, trifft er sie an zwei Stellen.
+N Ist $a$ mindestens so lang wie $b$, gibt es nur noch eine Stelle. Dann ist $\beta$ höchstens so gross wie $\alpha$.
+Q $\alpha=30^\circ$, $a=3$, $b=8$. Was ergibt die Rechnung?
++ Kein solches Dreieck
+- Genau ein Dreieck
+- Zwei Dreiecke
+! $\sin\beta=\frac{8\cdot 0{,}5}{3}=\frac43>1$.
+P# $\alpha=30^\circ$ und $\sin\beta=\frac{\sqrt2}{2}$. Gib beide möglichen Winkel $\beta$ in Grad an. :: 45;135 ! $30^\circ+135^\circ=165^\circ<180^\circ$, also passen beide.
+W $\sin 115^\circ=\sin 65^\circ$ :: Die Winkel geben zusammen $180^\circ$.
+W Ist $\alpha$ stumpf, gibt es höchstens eine Lösung für $\beta$. :: Ein Dreieck kann nicht zwei stumpfe Winkel haben.
+F Die zweite Lösung ist immer möglich. :: Nur wenn die Winkelsumme unter $180^\circ$ bleibt.
+F $\sin\beta=1{,}2$ gibt einen stumpfen Winkel. :: Ein Sinus über $1$ kommt nicht vor, es gibt kein Dreieck.
+C Ist $\beta_1$ eine Lösung, prüfst du auch ___ minus $\beta_1$. :: 180° | 180 :: Welche Winkel haben denselben Sinus?
+Z Der Rechner gibt $\beta_1=38^\circ$, gegeben ist $\alpha=25^\circ$. Welche Winkel sind für $\beta$ möglich?
++ $38^\circ$ und $142^\circ$
+- nur $38^\circ$
+- $38^\circ$ und $52^\circ$
+! $25^\circ+142^\circ=167^\circ<180^\circ$.
+X $a=4$, $b=4\sqrt3$, $\alpha=30^\circ$. Wie gross kann $\beta$ sein?
++ $60^\circ$ oder $120^\circ$
+- nur $60^\circ$
+- $30^\circ$ oder $150^\circ$
+! $\sin\beta=\sqrt3\cdot\frac12$. Beide passen zu $\alpha=30^\circ$.
+X $\alpha=120^\circ$, $a=\sqrt3$, $b=1$. Wie gross ist $\beta$?
++ $30^\circ$
+- $30^\circ$ oder $150^\circ$
+- $60^\circ$
+! $\sin\beta=\frac{1}{\sqrt3}\cdot\frac{\sqrt3}{2}=\frac12$. $150^\circ$ passt nicht zu $120^\circ$.
+X Warum liefert der Taschenrechner nicht beide Winkel?
++ $\sin^{-1}$ gibt nur Winkel bis $90^\circ$ aus
+- Der zweite Winkel hat einen anderen Sinus
+- Im Dreieck gibt es keine stumpfen Winkel
+! Den stumpfen Winkel musst du selbst bilden.
+X Wann gibt es kein Dreieck zu $a$, $b$ und $\alpha$?
++ Wenn $\frac{b\cdot\sin\alpha}{a}$ grösser als $1$ ist
+- Wenn $a$ länger als $b$ ist
+- Wenn $\alpha$ kleiner als $90^\circ$ ist
+! Dann ist die Seite $a$ zu kurz.
+FIG 1.2 1 :: Hier mit anderen Buchstaben: bekannt sind $b=5$, $c=3$ und $\gamma=35^\circ$. Die Seite $c$ kann sich um $A$ drehen. Sie trifft die Grundlinie an zwei Stellen: bei $B_1$ und bei $B_2$.
+TPL 1:s4 1:s5 1:h2
+
+== Der Kosinussatz
+FROM 1
+HOOK Pythagoras gilt nur beim rechten Winkel. Mit einem Korrekturglied gilt er überall.
+GOAL Du erklärst den Kosinussatz und berechnest damit Seiten und Winkel.
+T Der **Kosinussatz** lautet $c^2=a^2+b^2-2ab\cos\gamma$. Dabei ist $\gamma$ der Winkel **zwischen** den Seiten $a$ und $b$, und $c$ liegt ihm gegenüber.
+T Du kannst ihn als Pythagoras mit Korrektur lesen. Bei $\gamma=90^\circ$ ist $\cos\gamma=0$, und es bleibt $c^2=a^2+b^2$. Ist $\gamma$ spitz, ist $c$ kürzer. Ist $\gamma$ stumpf, ist der Kosinus negativ und $c$ wird länger.
+T Der Satz hilft in zwei Fällen: wenn du zwei Seiten und den **eingeschlossenen Winkel** kennst oder wenn du **alle drei Seiten** kennst. Genau dort hilft der Sinussatz am Anfang nicht.
+K Die gesuchte Seite liegt dem bekannten Winkel gegenüber.
+K Zwei Seiten und der Winkel dazwischen, oder drei Seiten: Kosinussatz.
+K Vollständiges Paar aus Seite und Gegenwinkel: Sinussatz.
+E Seite :: $a=5$, $b=7$, $\gamma=60^\circ$: $c^2=25+49-70\cdot\frac12=39$, also $c=\sqrt{39}\approx 6{,}24$
+D Kosinussatz :: $c^2=a^2+b^2-2ab\cos\gamma$; verbindet drei Seiten und einen Winkel
+D eingeschlossener Winkel :: Winkel zwischen zwei bekannten Seiten
+D Spezialfall :: ein besonderer Fall eines allgemeineren Satzes
+M Kosinussatz :: c^2=a^2+b^2-2ab\cos\gamma :: Gilt in jedem Dreieck; $\gamma$ liegt zwischen $a$ und $b$.
+M Für die anderen Seiten :: a^2=b^2+c^2-2bc\cos\alpha,\quad b^2=a^2+c^2-2ac\cos\beta :: Derselbe Satz mit vertauschten Buchstaben.
+M Winkel aus drei Seiten :: \cos\gamma=\frac{a^2+b^2-c^2}{2ab} :: Der umgestellte Kosinussatz.
+B Einen Winkel aus drei Seiten berechnen :: Ein Dreieck hat die Seiten $a=3$, $b=5$ und $c=7$. Berechne $\gamma$. :: $\gamma=120^\circ$
+B> Kosinussatz nach $\cos\gamma$ auflösen. :: \cos\gamma=\frac{a^2+b^2-c^2}{2ab}
+B> Einsetzen. :: \cos\gamma=\frac{9+25-49}{2\cdot 3\cdot 5}=-\frac12
+B> Der Kosinus ist negativ, also ist der Winkel stumpf. :: \gamma=\cos^{-1}\left(-\frac12\right)=120^\circ
+S Woher der Satz kommt
+N Zeichne von $A$ aus die Höhe auf die Seite $a$. Sie ist $b\sin\gamma$ lang und teilt $a$ in die Stücke $b\cos\gamma$ und $a-b\cos\gamma$.
+N Im Dreieck mit der Hypotenuse $c$ sagt Pythagoras: $c^2=(b\sin\gamma)^2+(a-b\cos\gamma)^2$.
+N Ausmultipliziert: $c^2=b^2\sin^2\gamma+a^2-2ab\cos\gamma+b^2\cos^2\gamma$. Weil **$\sin^2\gamma+\cos^2\gamma=1$** ist, bleibt $c^2=a^2+b^2-2ab\cos\gamma$.
+Q Was wird aus $b^2\sin^2\gamma+b^2\cos^2\gamma$?
++ $b^2$
+- $2b^2$
+- $1$
+! $b^2$ ausklammern: $b^2(\sin^2\gamma+\cos^2\gamma)=b^2\cdot 1$.
+P Was wird aus dem Kosinussatz, wenn $\gamma=90^\circ$ ist?
++ der Satz des Pythagoras
+- der Sinussatz
+- $c=a+b$
+! $\cos 90^\circ=0$, das Korrekturglied fällt weg.
+S Seite und Winkel berechnen
+N Zwei Seiten und der Winkel dazwischen: $a=3$, $b=8$, $\gamma=60^\circ$. Also $c^2=9+64-48\cdot\frac12=49$ und $c=7$.
+N Drei Seiten: $a=5$, $b=7$, $c=8$. Gesucht ist $\beta$, gegenüber von $b$. Also $\cos\beta=\frac{25+64-49}{2\cdot 5\cdot 8}=\frac12$ und **$\beta=60^\circ$**. Das Quadrat der gegenüberliegenden Seite wird abgezogen.
+Q# $a=5$, $b=3$, $\gamma=120^\circ$. Wie lang ist $c$? :: 7 ! $25+9-30\cdot\left(-\frac12\right)=49$.
+P# $a=7$, $b=8$, $c=13$. Wie gross ist $\cos\gamma$? :: -1/2 ! $\frac{49+64-169}{112}=-\frac{56}{112}$.
+P# $b=4$, $c=4$, $\alpha=60^\circ$. Wie lang ist $a$? :: 4 ! $16+16-32\cdot\frac12=16$. Das Dreieck ist gleichseitig.
+S Welcher Satz passt?
+N Such zuerst ein **vollständiges Paar** aus Seite und Gegenwinkel. Gibt es eines, nimmst du den Sinussatz. Gibt es keines, nimmst du den Kosinussatz.
+N Nach dem ersten Schritt hast du meistens ein Paar. Dann kannst du mit dem Sinussatz weiterrechnen.
+Q Gegeben sind $b$, $c$ und $\alpha$. Womit beginnst du?
++ mit dem Kosinussatz
+- mit dem Sinussatz
+- mit der Winkelsumme
+! $\alpha$ liegt zwischen $b$ und $c$. Ein vollständiges Paar fehlt.
+P Gegeben sind $c$, $\gamma$ und $\alpha$. Gesucht ist $a$. Womit rechnest du?
++ mit dem Sinussatz
+- mit dem Kosinussatz
+- mit dem Satz des Pythagoras
+! $c$ und $\gamma$ bilden ein vollständiges Paar.
+W Ist $\gamma$ stumpf, ist $c^2$ grösser als $a^2+b^2$. :: Der Kosinus ist negativ, das Korrekturglied wird addiert.
+W Mit dem Kosinussatz ist ein Winkel eindeutig bestimmt. :: Zwischen $0^\circ$ und $180^\circ$ gehört zu jedem Kosinuswert genau ein Winkel.
+F Im Kosinussatz für $c^2$ kommt der Winkel $\alpha$ vor. :: Es ist $\gamma$, der Winkel gegenüber von $c$.
+F $25+49-70\cdot\cos 60^\circ=4\cdot\cos 60^\circ$ :: Zuerst multiplizieren: $70\cdot\frac12=35$, dann $74-35=39$.
+C Ist $\gamma=90^\circ$, wird der Kosinussatz zum Satz des ___. :: Pythagoras :: Er gilt nur im rechtwinkligen Dreieck.
+Z In einem Dreieck sind alle drei Seiten bekannt. Wie findest du einen Winkel?
++ mit dem Kosinussatz
+- mit dem Sinussatz
+- mit der Winkelsumme
+! Ohne einen bekannten Winkel fehlt das Paar für den Sinussatz.
+X $a=2$, $b=3$, $\gamma=60^\circ$. Wie lang ist $c$?
++ $\sqrt7$
+- $\sqrt{13}$
+- $\sqrt{19}$
+! $4+9-12\cdot\frac12=7$.
+X Ein Dreieck hat die Seiten $a=4$, $b=5$ und $c=8$. Was gilt für $\gamma$?
++ $\gamma$ ist stumpf
+- $\gamma$ ist spitz
+- $\gamma$ ist ein rechter Winkel
+! $16+25-64$ ist negativ, also auch $\cos\gamma$.
+X Wie heisst der Kosinussatz für die Seite $b$?
++ $b^2=a^2+c^2-2ac\cos\beta$
+- $b^2=a^2+c^2-2ab\cos\beta$
+- $b^2=a^2+c^2+2ac\cos\beta$
+! Im Korrekturglied stehen die beiden anderen Seiten und ihr eingeschlossener Winkel.
+X Gegeben sind $a=9$, $b=7$ und $\alpha=80^\circ$. Womit berechnest du $\beta$ am schnellsten?
++ mit dem Sinussatz
+- mit dem Kosinussatz
+- mit der Winkelsumme
+! $a$ und $\alpha$ sind ein vollständiges Paar.
+FIG 2.3 0
+FIG 2.2 1
+FIG 2.0 intro
+TPL 2:k1 2:k2 2:k3 2:k4 2:k5 2:h1 2:h2

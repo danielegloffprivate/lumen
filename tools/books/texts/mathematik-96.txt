@@ -1,0 +1,224 @@
+# Population, Bestand und relative Häufigkeit | 👥
+SUM Festlegen, wer gezählt wird, Bestände angeben und mit relativen Häufigkeiten Gruppen verschiedener Grösse vergleichen.
+SRC Serlo – Relative Häufigkeit | https://de.serlo.org/mathe/1503/relative-haeufigkeit
+SRC Serlo – Absolute Häufigkeit | https://de.serlo.org/mathe/1667/absolute-haeufigkeit
+SRC Grund-Wissen – Beschreibende Statistik | https://www.grund-wissen.de/mathematik/statistik/index.html
+LIC CC BY-SA 4.0
+
+== Wer wird gezählt?
+FROM 3 @ Abschnitt «Merkmale, Merkmalsträger und Grundgesamtheit», CC BY-NC-SA 3.0
+HOOK Bevor du zählst, musst du wissen, wer überhaupt dazugehört.
+GOAL Du bestimmst in einer einfachen Situation Population, Merkmal und Bestand.
+T Die **Population** ist die Menge aller Personen oder Dinge, die du untersuchst. Sie heisst auch **Grundgesamtheit**. Sie muss klar abgegrenzt sein, damit man bei jedem Ding sagen kann, ob es dazugehört. Zum Beispiel: alle Velos im Veloständer am Bahnhof.
+T Was du an jedem Mitglied beobachtest, heisst **Merkmal**, zum Beispiel die Farbe. Die möglichen Antworten sind die **Merkmalswerte**: rot, blau, schwarz und so weiter.
+T Der **Bestand** ist eine Anzahl: So viele Mitglieder hat die Population oder eine Gruppe daraus. Stehen $240$ Velos im Ständer, ist der Bestand der Population $n=240$. Sind $90$ davon schwarz, hat die Gruppe der schwarzen Velos den Bestand $90$.
+T Oft ist es zu aufwendig, alle zu befragen. Dann untersuchst du nur einen Teil, eine **Stichprobe**, und schliesst daraus auf die ganze Population.
+K Population: Wer oder was wird untersucht? Genau abgrenzen.
+K Merkmal: Was wird beobachtet?
+K Bestand: Wie viele Mitglieder hat die Population oder die Gruppe?
+E Eine Schule :: Population: alle Lernenden einer Schule. Merkmal: Verkehrsmittel. Bestand: $620$ Personen
+D Population :: Menge aller Personen oder Dinge, die untersucht werden; auch Grundgesamtheit
+D Merkmal :: Eigenschaft, die bei jedem Mitglied der Population beobachtet wird
+D Merkmalswert :: mögliche Antwort bei einem Merkmal, zum Beispiel blau bei der Augenfarbe
+D Bestand :: Anzahl der Mitglieder einer Population oder einer Gruppe daraus
+D Stichprobe :: ausgewählter Teil der Population, der wirklich untersucht wird
+D Vollerhebung :: Untersuchung, bei der alle Mitglieder der Population erfasst werden
+M Bestand der Population :: n=|G| :: $G$ ist die Population. Die Striche bedeuten: Anzahl der Mitglieder.
+S Population und Merkmal
+N Ein Tierarzt notiert bei allen $85$ Kühen eines Hofs das Gewicht. Die Population sind **die Kühe dieses Hofs**. Das Merkmal ist das Gewicht.
+N Manche Merkmale sind Zahlen mit Einheit, wie das Gewicht. Sie heissen **quantitativ**. Andere sind Namen, wie die Farbe. Sie heissen **qualitativ**.
+Q Alle $50$ Zimmer eines Hotels werden nach ihrer Fläche untersucht. Was ist das Merkmal?
++ die Fläche
+- die Zimmer
+- die Zahl $50$
+! Beobachtet wird bei jedem Zimmer die Fläche. Die Zimmer sind die Population.
+P Welches Merkmal ist quantitativ?
++ die Dauer des Arbeitswegs
+- die Augenfarbe
+- der Familienname
+! Eine Dauer ist eine Zahl mit Einheit.
+P Ein Betrieb hat $900$ Angestellte. $60$ davon werden befragt. Wie heisst die Gruppe der $60$ Personen?
++ Stichprobe
+- Population
+- Merkmal
+! Die Population sind alle $900$ Angestellten.
+S Der Bestand
+N Ein Bestand ist immer eine **Anzahl von Mitgliedern**. Eine Bibliothek hat $12\,400$ Bücher. Das ist der Bestand der ganzen Population.
+N Auch eine Gruppe daraus hat einen Bestand: Sind $3100$ der Bücher Romane, ist $3100$ der Bestand der Romane.
+N Die Seitenzahl eines Buchs ist **kein Bestand**. Sie ist ein Merkmalswert dieses einen Buchs und zählt keine Mitglieder.
+Q Untersucht werden alle Autos auf einem Parkplatz. Was ist ein Bestand?
++ die Anzahl der roten Autos
+- die Farbe der Autos
+- das Alter des ältesten Autos
+! Ein Bestand sagt, wie viele Mitglieder eine Gruppe hat. Farbe und Alter sind Merkmale.
+P# Ein Tierheim hat $85$ Tiere: $34$ Hunde, $29$ Katzen, der Rest sind Kaninchen. Wie gross ist der Bestand der Kaninchen? :: 22 ! $85-34-29=22$.
+W Die Mitglieder einer Population müssen keine Menschen sein. :: Auch Zimmer, Schrauben oder Messungen können eine Population bilden.
+W Bei einer Vollerhebung werden alle Mitglieder der Population untersucht. :: Sonst ist es eine Stichprobe.
+F Die Augenfarbe ist eine Population. :: Sie ist ein Merkmal. Die Population sind die untersuchten Personen.
+F Die Stichprobe ist grösser als die Population. :: Sie ist ein Teil davon.
+C Was bei jedem Mitglied beobachtet wird, heisst ___. :: Merkmal :: Zum Beispiel Alter, Farbe oder Gewicht.
+Z Eine Stadt fragt $500$ ihrer $30\,000$ Haushalte nach der Zahl der Haustiere. Was ist die Population?
++ alle $30\,000$ Haushalte
+- die $500$ befragten Haushalte
+- die Haustiere der Stadt
+! Die $500$ sind die Stichprobe.
+X Welche Angabe beschreibt eine Population am genauesten?
++ alle Hunde, die in der Stadt Chur gemeldet sind
+- alle Hunde, die man oft in Chur sieht
+- viele Hunde in Chur
+! Nur hier ist bei jedem Hund klar, ob er dazugehört.
+X Ein Werk prüft $200$ von $10\,000$ Lampen auf ihre Brenndauer. Wie gross ist die Stichprobe?
++ $200$
+- $10\,000$
+- $9800$
+! Untersucht werden $200$ Lampen.
+X Untersucht werden alle Patienten eines Spitals. Welche Zahl ist ein Bestand?
++ $48$ Patienten sind älter als $80$ Jahre
+- Der älteste Patient ist $97$ Jahre alt
+- Die Patienten sind im Schnitt $61$ Jahre alt
+! $48$ ist die Anzahl der Mitglieder einer Gruppe. Die anderen Zahlen sind Altersangaben.
+X Was sind blau, grün und braun beim Merkmal Augenfarbe?
++ Merkmalswerte
+- Bestände
+- Stichproben
+! Es sind die möglichen Antworten.
+
+== Absolute und relative Häufigkeit
+FROM 1 2
+HOOK $8$ Linkshänder: Sind das viele? Das kannst du erst sagen, wenn du weisst, von wie vielen.
+GOAL Du berechnest relative Häufigkeiten als Bruch, Dezimalzahl und Prozent.
+T Die **absolute Häufigkeit** $H$ ist eine Anzahl: So oft kommt ein Merkmalswert vor. Das ist der Bestand dieser Gruppe.
+T Die **relative Häufigkeit** $h$ ist ein Anteil: absolute Häufigkeit geteilt durch die Gesamtzahl $n$. Sie liegt immer zwischen $0$ und $1$. Mal $100$ gerechnet bekommst du Prozent.
+T Jedes Mitglied hat genau einen Merkmalswert. Darum geben alle absoluten Häufigkeiten zusammen $n$, und alle relativen Häufigkeiten zusammen geben $1$, also $100\,\%$.
+K Absolut: wie oft. Relativ: welcher Anteil.
+K $h=\frac{H}{n}$, immer zwischen $0$ und $1$.
+K Alle relativen Häufigkeiten zusammen geben $1$.
+E Würfel :: $20$ Würfe, fünfmal eine Drei: $H=5$ und $h=\frac{5}{20}=0{,}25=25\,\%$
+D absolute Häufigkeit :: Anzahl, wie oft ein Merkmalswert vorkommt
+D relative Häufigkeit :: absolute Häufigkeit geteilt durch die Gesamtzahl
+D Anteil :: Teil eines Ganzen, als Bruch, Dezimalzahl oder in Prozent
+M Relative Häufigkeit :: h=\frac{H}{n} :: $H$ ist die absolute Häufigkeit, $n$ die Gesamtzahl.
+M Summe :: h_1+h_2+\ldots+h_k=1 :: Gilt, wenn jedes Mitglied genau einen der $k$ Merkmalswerte hat.
+B Eine Häufigkeitstabelle :: In einer Klasse mit $25$ Personen kommen $10$ zu Fuss, $9$ mit dem Velo und der Rest mit dem Bus. Bestimme alle relativen Häufigkeiten. :: $0{,}40$; $0{,}36$; $0{,}24$
+B> Zuerst die fehlende Anzahl. :: 25-10-9=6
+B> Jede Anzahl durch $25$ teilen. :: \frac{10}{25}=0{,}40,\ \frac{9}{25}=0{,}36,\ \frac{6}{25}=0{,}24
+B> Kontrolle: Die Summe ist $1$. :: 0{,}40+0{,}36+0{,}24=1
+S Vom Zählen zum Anteil
+N In einer Gruppe von $40$ Personen tragen $14$ eine Brille. Also ist $H=14$, $n=40$ und $h=\frac{14}{40}=0{,}35$.
+N In Prozent: $0{,}35\cdot 100\,\%=$ **$35\,\%$**.
+Q# Von $50$ Äpfeln sind $6$ faul. Wie gross ist die relative Häufigkeit der faulen Äpfel? :: 6/50 ! $6:50=0{,}12$, also $12\,\%$.
+P# Von $80$ Personen antworten $20$ mit Ja. Wie viel Prozent sind das? :: 25 ! $\frac{20}{80}=\frac14$.
+P Eine relative Häufigkeit soll $1{,}3$ sein. Was weisst du sofort?
++ Es wurde falsch gerechnet
+- $130$ Personen wurden befragt
+- Der Wert kommt sehr oft vor
+! Ein Teil kann nicht grösser sein als das Ganze.
+S Alles zusammen gibt eins
+N Drei Antworten sind möglich. A hat die relative Häufigkeit $0{,}5$, B hat $0{,}3$. Dann bleibt für C: $1-0{,}5-0{,}3=$ **$0{,}2$**.
+N Dasselbe geht mit Prozenten: Was noch bis $100\,\%$ fehlt, gehört zum letzten Merkmalswert.
+Q# $45\,\%$ kommen mit dem Zug, $30\,\%$ mit dem Auto, alle übrigen mit dem Velo. Wie viel Prozent sind das? :: 25 ! $100-45-30=25$.
+P# Von $60$ Personen wählen $24$ Tee, $27$ Kaffee und alle übrigen Wasser. Wie gross ist die relative Häufigkeit von Wasser? :: 9/60 ! $60-24-27=9$ und $\frac{9}{60}=0{,}15$.
+W Die absolute Häufigkeit ist nie grösser als $n$. :: Ein Wert kann nicht öfter vorkommen, als Mitglieder da sind.
+W Eine relative Häufigkeit von $0$ bedeutet: Der Wert kommt nicht vor. :: $\frac{0}{n}=0$.
+F $0{,}07$ sind $70\,\%$. :: $0{,}07=7\,\%$.
+F Die relative Häufigkeit berechnest du mit $n$ geteilt durch $H$. :: Es ist umgekehrt: $\frac{H}{n}$.
+C Alle relativen Häufigkeiten zusammen geben ___. :: 1 | 100% | 100 % :: So gross ist das Ganze.
+Z $18$ von $72$ Teilen sind defekt. Wie gross ist die relative Häufigkeit?
++ $25\,\%$
+- $18\,\%$
+- $4\,\%$
+! $\frac{18}{72}=\frac14$.
+X Was ist eine absolute Häufigkeit?
++ $17$ Personen
+- $17\,\%$
+- $0{,}17$
+! Sie ist eine Anzahl.
+X Von $200$ Lernenden sind $35\,\%$ im Sportverein, $50\,\%$ in keinem Verein, der Rest in einem anderen Verein. Wie gross ist die relative Häufigkeit des Rests?
++ $0{,}15$
+- $0{,}30$
+- $0{,}85$
+! $1-0{,}35-0{,}50=0{,}15$.
+X In einer Klasse haben $9$ von $24$ Personen ein Haustier. Wie gross ist der Anteil?
++ $37{,}5\,\%$
+- $9\,\%$
+- $60\,\%$
+! $\frac{9}{24}=\frac38=0{,}375$.
+X Warum kann eine relative Häufigkeit nicht negativ sein?
++ Anzahlen sind nie negativ
+- Man rundet negative Werte auf null
+- Sie ist immer grösser als $0{,}5$
+! Zähler und Nenner sind Anzahlen, also ist der Bruch mindestens null.
+FIG 1.0 intro
+FIG 1.4 0 :: Der ganze Streifen sind alle $n$ Beobachtungen. Die relative Häufigkeit sagt, welcher Bruchteil davon gelb ist. :: H_n(a)=>H;H n von a=>H
+FIG 1.5 1 :: Jede Beobachtung gehört zu genau einem Merkmalswert. Zusammen füllen ihre Häufigkeiten $H_1$, $H_2$ und $H_3$ den Streifen ohne Lücke. :: H_n(a_1)=>H_1;H_n(a_2)=>H_2;H_n(a_3)=>H_3
+TPL 1:t1 1:t2 1:t4
+
+== Mit Anteilen rechnen und vergleichen
+FROM 1 2
+HOOK Mehr Treffer heisst nicht bessere Quote. Erst der Anteil macht Gruppen vergleichbar.
+GOAL Du vergleichst verschieden grosse Gruppen und rechnest aus Anteilen Anzahlen aus.
+T Sind zwei Gruppen verschieden gross, darfst du die Anzahlen nicht direkt vergleichen. Vergleich die **relativen Häufigkeiten**. Sie beziehen sich beide auf ein Ganzes von $100\,\%$.
+T Umgekehrt findest du aus einem Anteil die Anzahl: $H=h\cdot n$. So rechnest du auch von einer Stichprobe auf die Population **hoch**. Das Ergebnis ist dann eine Schätzung.
+T Legst du zwei Gruppen zusammen, addierst du zuerst die Anzahlen und dann die Gesamtzahlen. Der Mittelwert der beiden Prozentzahlen stimmt nur, wenn die Gruppen gleich gross sind.
+K Gruppen vergleichen: Anteile, nicht Anzahlen.
+K Anzahl: $H=h\cdot n$.
+K Gruppen zusammenlegen: Anzahlen addieren, dann neu teilen.
+E Vom Anteil zur Anzahl :: $12\,\%$ von $150$ Befragten sind $0{,}12\cdot 150=18$ Personen.
+D Prozentpunkt :: Einheit für den Unterschied zweier Prozentzahlen: von $20\,\%$ auf $25\,\%$ sind es $5$ Prozentpunkte
+D Hochrechnung :: Schätzung für die Population mit dem Anteil aus der Stichprobe
+D Gesamtzahl :: Anzahl aller Mitglieder oder Beobachtungen, geschrieben $n$
+M Anzahl aus dem Anteil :: H=h\cdot n :: $h$ als Dezimalzahl einsetzen, nicht in Prozent.
+M Gesamtzahl aus Anteil und Anzahl :: n=\frac{H}{h} :: Umgestellte Formel.
+B Zwei Gruppen zusammen :: Gruppe A: $10$ von $20$ bestehen. Gruppe B: $24$ von $80$ bestehen. Welcher Anteil besteht insgesamt? :: $34\,\%$
+B> Anzahlen addieren. :: 10+24=34
+B> Gesamtzahlen addieren. :: 20+80=100
+B> Teilen. Der Mittelwert von $50\,\%$ und $30\,\%$ wäre $40\,\%$ und damit falsch. :: \frac{34}{100}=34\,\%
+S Gruppen vergleichen
+N In Klasse A machen $6$ von $20$ Personen Musik, in Klasse B $8$ von $32$. Die Anzahl ist in B grösser.
+N Der Anteil ist aber in A grösser: $\frac{6}{20}=30\,\%$ gegen $\frac{8}{32}=25\,\%$. Der Unterschied ist **$5$ Prozentpunkte**.
+Q Maschine 1 macht $12$ Fehler bei $400$ Teilen, Maschine 2 macht $9$ Fehler bei $150$ Teilen. Welche arbeitet genauer?
++ Maschine 1, sie hat den kleineren Fehleranteil
+- Maschine 2, sie macht weniger Fehler
+- Beide arbeiten gleich genau
+! $\frac{12}{400}=3\,\%$ und $\frac{9}{150}=6\,\%$.
+P# Ein Anteil steigt von $32\,\%$ auf $39\,\%$. Um wie viele Prozentpunkte steigt er? :: 7 ! $39-32=7$.
+S Anzahl und Gesamtzahl finden
+N $45\,\%$ von $60$ Personen: $0{,}45\cdot 60=27$ Personen.
+N Sind $18$ Personen genau $30\,\%$, ist die Gesamtzahl $\frac{18}{0{,}3}=$ **$60$**. Die Probe stimmt: $0{,}3\cdot 60=18$.
+Q# In einer Stichprobe mit $n=250$ hat ein Wert die relative Häufigkeit $0{,}08$. Wie oft kommt er vor? :: 20 ! $0{,}08\cdot 250=20$.
+P# $21$ Personen sind $35\,\%$ einer Gruppe. Wie viele Personen hat die Gruppe? :: 60 ! $\frac{21}{0{,}35}=60$.
+P# In einer Stichprobe haben $15\,\%$ eine Katze. Wie viele der $4000$ Haushalte einer Gemeinde sind das hochgerechnet? :: 600 ! $0{,}15\cdot 4000=600$.
+W Gleiche Anzahlen können verschiedene Anteile sein. :: $8$ von $16$ sind $50\,\%$, $8$ von $40$ sind $20\,\%$.
+W Eine Hochrechnung ist eine Schätzung. :: Die Stichprobe kann zufällig etwas anders sein als die Population.
+F $20\,\%$ der einen und $40\,\%$ der anderen Gruppe geben zusammen immer $30\,\%$. :: Das stimmt nur bei gleich grossen Gruppen.
+F Die Gruppe mit mehr Treffern hat immer den grösseren Anteil. :: Es kommt auch auf die Gesamtzahl an.
+C Den Unterschied zwischen $20\,\%$ und $23\,\%$ gibst du als drei ___ an. :: Prozentpunkte :: Nicht einfach Prozent.
+Z Womit vergleichst du zwei verschieden grosse Gruppen?
++ mit den relativen Häufigkeiten
+- mit den absoluten Häufigkeiten
+- mit den Gesamtzahlen
+! Anteile beziehen sich immer auf $100\,\%$.
+X Von $90$ Befragten sagen $40\,\%$ Ja. Wie viele sind das?
++ $36$
+- $40$
+- $54$
+! $0{,}4\cdot 90=36$.
+X $12$ Personen sind $8\,\%$ aller Gäste. Wie viele Gäste sind es?
++ $150$
+- $96$
+- $200$
+! $\frac{12}{0{,}08}=150$.
+X In Team A treffen $15$ von $25$ Würfen, in Team B $18$ von $36$. Was stimmt?
++ A hat die bessere Quote
+- B hat die bessere Quote
+- Beide haben dieselbe Quote
+! $\frac{15}{25}=60\,\%$ und $\frac{18}{36}=50\,\%$.
+X In einer Gruppe von $30$ sind $20\,\%$ krank, in einer von $70$ sind es $10\,\%$. Welcher Anteil ist insgesamt krank?
++ $13\,\%$
+- $15\,\%$
+- $30\,\%$
+! $6+7=13$ von $100$.
+FIG 1.3 0
+TPL 1:t3 1:t5 1:h1 1:h2
+TPL {"id": "h3", "title": "E-Bikes im Veloverleih", "skill": "Anteile in einem veränderten Bestand berechnen", "difficulty": 3, "text": "Ein Veloverleih hat einen Bestand von ${bo}$ Velos, davon ${po}\\,\\%$ E-Bikes. Dann kommen ${zu}$ Velos dazu, davon ${pz}\\,\\%$ E-Bikes. Ausserdem werden ${ab}$ Velos verkauft, darunter ${ae}$ E-Bikes. a) Wie viele Velos hat der Verleih jetzt? b) Wie viel Prozent davon sind E-Bikes (auf 2 Dezimalen)? c) Der Verleih will danach nur noch E-Bikes dazukaufen und nichts verkaufen. Wie viele E-Bikes muss er kaufen, damit ihr Anteil genau ${q}\\,\\%$ beträgt?", "params": [{"name": "bo", "min": 80, "max": 240, "step": 20}, {"name": "po", "min": 10, "max": 35, "step": 5}, {"name": "zu", "min": 20, "max": 60, "step": 10}, {"name": "pz", "min": 40, "max": 80, "step": 10}, {"name": "ab", "min": 10, "max": 40, "step": 2}, {"name": "ae", "min": 2, "max": 9, "step": 1}, {"name": "q", "min": 50, "max": 60, "step": 10}], "derived": [{"name": "eo", "expr": "bo*po/100"}, {"name": "ez", "expr": "zu*pz/100"}, {"name": "b", "expr": "bo+zu-ab"}, {"name": "ee", "expr": "eo+ez-ae"}, {"name": "x", "expr": "(q*b-100*ee)/(100-q)"}], "constraints": ["ae < ab/2", "ae < eo", "zu != ab", "isint(x)", "x >= 5", "x <= 120"], "answers": [{"label": "a) Anzahl Velos", "kind": "number", "exprs": ["b"], "vars": [], "display": ""}, {"label": "b) Anteil E-Bikes in %", "kind": "number", "exprs": ["100*ee/b"], "vars": [], "display": ""}, {"label": "c) Anzahl E-Bikes", "kind": "number", "exprs": ["x"], "vars": [], "display": ""}], "hint": "Führe zwei Rechnungen nebeneinander: eine für alle Velos und eine nur für die E-Bikes. Bei c) wachsen beide Zahlen.", "steps": ["a) Neuer Bestand = alter Bestand + neue Velos - verkaufte Velos: ${bo} + {zu} - {ab} = {b}$ Velos.", "E-Bikes am Anfang: $\\frac{ {po}}{100} \\cdot {bo} = {eo}$. E-Bikes bei den neuen Velos: $\\frac{ {pz}}{100} \\cdot {zu} = {ez}$.", "E-Bikes jetzt: ${eo} + {ez} - {ae} = {ee}$.", "b) $\\frac{ {ee}}{ {b}} \\cdot 100\\,\\% \\approx {=100*ee/b:.2}\\,\\%$.", "c) Kauft er $x$ E-Bikes, so steigt die Zahl der E-Bikes auf ${ee} + x$ und der ganze Bestand auf ${b} + x$. Bedingung: $\\frac{ {ee} + x}{ {b} + x} = {=q/100}$.", "Mit dem Nenner multiplizieren: ${ee} + x = {=q/100} \\cdot {b} + {=q/100}x$, also ${=1-q/100}x = {=q*b/100-ee}$.", "Daraus folgt $x = {x}$ E-Bikes."]}
+TPL 1:h4

@@ -1,0 +1,308 @@
+# Lage und Streuung | ⚖️
+SUM Mittelwert, Median und Modus beschreiben die Mitte von Daten, Varianz und Standardabweichung ihre Streuung: definieren, berechnen und deuten.
+SRC Serlo – Durchschnitt berechnen | https://de.serlo.org/mathe/1887/durchschnitt-berechnen
+SRC Serlo – Median | https://de.serlo.org/mathe/2105/median
+SRC Serlo – Varianz | https://de.serlo.org/mathe/1593/varianz
+SRC Serlo – Standardabweichung | https://de.serlo.org/mathe/1635/standardabweichung
+SRC Grund-Wissen – Beschreibende Statistik | https://www.grund-wissen.de/mathematik/statistik/index.html
+LIC CC BY-SA 4.0
+
+== Der Mittelwert
+FROM 1
+HOOK Alles in einen Topf und gerecht verteilt: Das ist der Mittelwert.
+GOAL Du berechnest den Mittelwert von Zahlen und von Häufigkeitstabellen und deutest ihn.
+T Der **Mittelwert** heisst auch Durchschnitt oder arithmetisches Mittel. Du addierst alle Werte und teilst durch ihre Anzahl. Geschrieben wird er $\bar x$, gesprochen «x quer».
+T Du kannst ihn dir als **gerechte Verteilung** vorstellen: So viel hätte jeder, wenn alle gleich viel hätten. Oder als Gleichgewicht: An dieser Stelle kannst du ein Brett mit gleichen Gewichten abstützen.
+T Kommt ein Wert mehrmals vor, musst du ihn auch mehrmals zählen. In einer Tabelle multiplizierst du jeden Wert mit seiner Häufigkeit, addierst und teilst durch die **Gesamtzahl**.
+K Summe der Werte geteilt durch Anzahl der Werte.
+K In Tabellen: Wert mal Häufigkeit, dann durch $n$.
+K Der Mittelwert muss selbst nicht vorkommen.
+E Negative Werte :: Temperaturen $-4$, $1$, $6$: $\bar x=\frac{-4+1+6}{3}=1$
+D Mittelwert :: Summe aller Werte geteilt durch ihre Anzahl; auch Durchschnitt
+D Datenreihe :: Liste aller beobachteten Werte
+D Lagemass :: Zahl, die angibt, wo die Mitte der Daten liegt
+M Mittelwert :: \bar x=\frac{x_1+x_2+\ldots+x_n}{n} :: $n$ ist die Anzahl der Werte.
+M Mittelwert aus einer Tabelle :: \bar x=\frac{H_1\cdot x_1+H_2\cdot x_2+\ldots+H_k\cdot x_k}{n} :: $H_1$ ist die Häufigkeit des Werts $x_1$ und so weiter.
+B Aus einer Notentabelle :: Note $3$ kommt $2$-mal vor, Note $4$ $5$-mal, Note $5$ $3$-mal. Berechne den Mittelwert. :: $4{,}1$
+B> Gesamtzahl bestimmen. :: n=2+5+3=10
+B> Wert mal Häufigkeit, dann addieren. :: 3\cdot 2+4\cdot 5+5\cdot 3=41
+B> Durch die Gesamtzahl teilen. :: \bar x=\frac{41}{10}=4{,}1
+S Addieren und teilen
+N Für $4$, $7$, $7$ und $10$ ist $\bar x=\frac{4+7+7+10}{4}=\frac{28}{4}=7$.
+N Umgekehrt ist Mittelwert mal Anzahl die **Summe**. Haben fünf Zahlen den Mittelwert $6$, ist ihre Summe $30$.
+Q# Berechne den Mittelwert von $3$, $8$, $9$ und $12$. :: 8 ! $32:4=8$.
+P# Vier Zahlen haben den Mittelwert $5$. Drei davon sind $2$, $4$ und $6$. Wie heisst die vierte? :: 8 ! Die Summe ist $20$, und $20-12=8$.
+S Mit Häufigkeiten
+N $6$ Familien haben ein Kind, $4$ haben drei Kinder. Falsch wäre $\frac{1+3}{2}=2$. Richtig ist $\frac{6\cdot 1+4\cdot 3}{10}=\frac{18}{10}=1{,}8$.
+N Werte mit grosser Häufigkeit ziehen den Mittelwert **zu sich hin**.
+Q $8$ Personen geben $10$ Franken, $2$ Personen geben $50$ Franken. Wie gross ist der Mittelwert?
++ $18$ Franken
+- $30$ Franken
+- $6$ Franken
+! $\frac{8\cdot 10+2\cdot 50}{10}=\frac{180}{10}$.
+P# Der Wert $0$ kommt $5$-mal vor, der Wert $4$ kommt $15$-mal vor. Wie gross ist der Mittelwert? :: 3 ! $\frac{0+60}{20}=3$.
+W Der Mittelwert liegt nie über dem grössten Wert. :: Gleichmässig verteilt kann keiner mehr haben als der Grösste.
+W Aus Mittelwert und Anzahl kannst du die Summe berechnen. :: Summe $=\bar x\cdot n$.
+F Der Mittelwert ist immer einer der Werte. :: Bei $1$ und $2$ ist er $1{,}5$.
+F Ein Wert $0$ ändert den Mittelwert nicht. :: Die Anzahl wird grösser. Aus $4$, $4$ wird mit einer $0$ der Mittelwert $\frac83$.
+C Mittelwert mal Anzahl gibt die ___ aller Werte. :: Summe :: Dreh die Definition um.
+Z Wie gross ist der Mittelwert von $-6$, $0$ und $12$?
++ $2$
+- $6$
+- $3$
+! $\frac{6}{3}=2$.
+X Vier Prüfungen haben den Mittelwert $4{,}5$. In der fünften gibt es eine $5{,}5$. Wie gross ist der neue Mittelwert?
++ $4{,}7$
+- $5{,}0$
+- $4{,}6$
+! $\frac{4\cdot 4{,}5+5{,}5}{5}=\frac{23{,}5}{5}$.
+X Alle Werte einer Datenreihe werden um $3$ grösser. Was passiert mit dem Mittelwert?
++ Er wird um $3$ grösser
+- Er bleibt gleich
+- Er wird dreimal so gross
+! Die Summe wächst um $3n$, geteilt durch $n$ sind das $3$.
+X $3$ Körbe mit $20$ Äpfeln und $1$ Korb mit $40$ Äpfeln: Wie viele Äpfel hat ein Korb im Mittel?
++ $25$
+- $30$
+- $15$
+! $\frac{3\cdot 20+40}{4}=25$.
+X Zehn Personen haben im Mittel $2$ Geschwister. Was stimmt sicher?
++ Zusammen haben sie $20$ Geschwister
+- Mindestens eine Person hat genau $2$ Geschwister
+- Fünf Personen haben mehr als $2$ Geschwister
+! Nur die Summe ist bekannt: $10\cdot 2=20$.
+FIG 1.3 0
+TPL 1:t1 1:t5 1:h1
+
+== Median und Modus
+FROM 5 @ Abschnitt «Mittelwerte», CC BY-NC-SA 3.0
+HOOK Ein Millionär zieht ins Dorf, und der Durchschnittslohn explodiert. Der Median bleibt fast, wo er war.
+GOAL Du bestimmst Median und Modus und entscheidest, welches Lagemass zu den Daten passt.
+T Der **Median** ist der Wert in der Mitte der geordneten Liste. Bei einer ungeraden Anzahl ist das genau ein Wert. Bei einer geraden Anzahl stehen zwei Werte in der Mitte. Dann nimmst du ihren Mittelwert.
+T Der **Modus** ist der häufigste Wert. Er heisst auch Modalwert. Ihn gibt es auch bei Merkmalen ohne Zahlen, zum Beispiel bei Farben. Kommen mehrere Werte gleich oft am häufigsten vor, gibt es mehrere Modi.
+T Ein **Ausreisser** ist ein ungewöhnlich grosser oder kleiner Wert. Er verschiebt den Mittelwert stark, den Median kaum und den Modus gar nicht. Darum beschreibt der Median Löhne oder Mietpreise oft besser.
+K Median: zuerst ordnen, dann die Mitte suchen.
+K Modus: der häufigste Wert.
+K Ausreisser verschieben vor allem den Mittelwert.
+E Ausreisser :: $5$, $5$, $6$, $8$, $50$: Mittelwert $14{,}8$, Median $6$, Modus $5$
+D Median :: Wert in der Mitte der geordneten Datenreihe; Zeichen $\tilde x$
+D Modus :: Wert mit der grössten Häufigkeit
+D Ausreisser :: Wert, der viel grösser oder kleiner ist als die übrigen
+D geordnete Datenreihe :: alle Werte der Grösse nach aufgeschrieben, auch mehrfache
+M Platz des Medians, $n$ ungerade :: \frac{n+1}{2} :: Platznummer in der geordneten Liste, nicht der Wert selbst.
+M Median, $n$ gerade :: \frac{x_{n/2}+x_{n/2+1}}{2} :: Mittelwert der Werte auf den Plätzen $\frac n2$ und $\frac n2+1$ der geordneten Liste.
+S Den Median finden
+N Aus $9$, $2$, $7$, $4$, $7$ wird geordnet $2$, $4$, $7$, $7$, $9$. Bei fünf Werten ist der dritte in der Mitte: Der Median ist **$7$**.
+N Bei $2$, $4$, $6$, $10$ stehen $4$ und $6$ in der Mitte. Der Median ist $\frac{4+6}{2}=5$.
+Q# Bestimme den Median von $12$, $3$, $8$, $5$, $20$. :: 8 ! Geordnet: $3$, $5$, $8$, $12$, $20$.
+P# Bestimme den Median von $1$, $9$, $4$, $6$. :: 5 ! Geordnet: $1$, $4$, $6$, $9$. Mittelwert von $4$ und $6$.
+P Wie viele Werte liegen bei $n=31$ vor dem Platz des Medians?
++ $15$
+- $16$
+- $31$
+! Der Median steht auf Platz $16$.
+S Der Modus
+N In $3$, $5$, $5$, $6$, $8$ kommt die $5$ zweimal vor, alle anderen einmal. Der Modus ist **$5$**.
+N In einer Tabelle suchst du die grösste Häufigkeit. Der Modus ist der Merkmalswert dazu, nicht die Häufigkeit.
+Q Schuhgrösse $38$ kommt $7$-mal vor, $39$ kommt $12$-mal vor, $40$ kommt $9$-mal vor. Was ist der Modus?
++ $39$
+- $12$
+- $40$
+! Gefragt ist die Schuhgrösse, nicht ihre Häufigkeit.
+P Welches Lagemass gibt es auch beim Merkmal Lieblingsfarbe?
++ den Modus
+- den Median
+- den Mittelwert
+! Farben kannst du zählen, aber nicht ordnen oder addieren.
+S Welches Mass passt?
+N Fünf Löhne in Franken: $4800$, $5000$, $5200$, $5400$ und $19\,600$. Der Mittelwert ist $8000$. So viel verdient niemand.
+N Der Median $5200$ beschreibt den **typischen** Lohn besser. Ohne Ausreisser liegen Mittelwert und Median oft nahe beieinander.
+Q In einer Datenreihe wird der grösste Wert verzehnfacht. Was passiert mit dem Median von sieben verschiedenen positiven Werten?
++ Er bleibt gleich
+- Er verzehnfacht sich
+- Er rückt zum grössten Wert
+! Die Reihenfolge und damit der mittlere Platz ändern sich nicht.
+P Der Mittelwert der Mieten ist viel grösser als der Median. Was vermutest du?
++ Einige Mieten sind sehr hoch
+- Einige Mieten sind sehr tief
+- Alle Mieten sind gleich
+! Wenige grosse Werte ziehen den Mittelwert nach oben.
+W Mindestens die Hälfte der Werte ist höchstens so gross wie der Median. :: Er steht in der Mitte der geordneten Liste.
+W Eine Datenreihe kann mehrere Modi haben. :: Zum Beispiel $2$, $2$, $5$, $5$, $9$: Die $2$ und die $5$ sind gleich häufig.
+F Den Median findest du in der ungeordneten Liste in der Mitte. :: Zuerst musst du ordnen.
+F Der Modus ist die grösste Zahl der Liste. :: Er ist die häufigste.
+C Der häufigste Wert heisst ___. :: Modus | Modalwert :: Ein Wort mit M, aber weder Median noch Mittelwert.
+O Bringe die Schritte in Ordnung: Median bei gerader Anzahl :: die Werte der Grösse nach ordnen :: die Werte zählen :: die zwei Werte in der Mitte suchen :: ihren Mittelwert berechnen
+Z Bestimme den Median von $7$, $1$, $7$, $3$, $2$.
++ $3$
+- $7$
+- $4$
+! Geordnet: $1$, $2$, $3$, $7$, $7$. Die $7$ ist der Modus, $4$ der Mittelwert.
+X Welches Mass ändert sich bei einem Ausreisser am stärksten?
++ der Mittelwert
+- der Median
+- der Modus
+! Der Ausreisser geht mit seinem ganzen Wert in die Summe ein.
+X Der Median von $2$, $5$, $x$, $12$ (schon geordnet) ist $7$. Wie gross ist $x$?
++ $9$
+- $7$
+- $8$
+! $\frac{5+x}{2}=7$, also $x=9$.
+X $4$-mal die Note $4$, $3$-mal die Note $5$, $2$-mal die Note $6$. Was ist der Median?
++ $5$
+- $4$
+- $4{,}5$
+! Neun Noten, die fünfte in der Reihe ist eine $5$.
+X Die Datenreihe $1$, $2$, $3$, $4$, $5$ bekommt statt der $5$ den Wert $50$. Was stimmt?
++ Der Median bleibt $3$
+- Der Mittelwert bleibt $3$
+- Der Median wird $12$
+! Nur der Mittelwert steigt, nämlich auf $12$.
+FIG 1.0 intro :: Der Mittelwert ist die Stelle, an der das Brett im Gleichgewicht ist. Ein einziges Gewicht weit aussen zieht sie von den vier anderen weg. :: 50 €=>50 Fr.;vier Kollegen=>vier Personen;in Euro=>in Franken
+FIG 1.2 0
+TPL 1:t2 1:t3 1:t4 1:h2 1:h3 1:h4
+
+== Varianz und Standardabweichung
+FROM 3 4
+HOOK Zwei Klassen mit demselben Notenschnitt können völlig verschieden sein.
+GOAL Du berechnest Varianz und Standardabweichung von Daten und deutest sie als Mass für die Streuung.
+T Der Mittelwert sagt nichts darüber, wie weit die Werte auseinanderliegen. Dafür gibt es **Streumasse**. Du startest mit den Abweichungen vom Mittelwert: $x_i-\bar x$.
+T Addierst du alle Abweichungen, kommt immer null heraus. Plus und Minus heben sich auf. Darum **quadrierst** du sie zuerst. Der Mittelwert dieser Quadrate ist die **Varianz**.
+T Die Varianz hat eine quadrierte Einheit, zum Beispiel $\mathrm{cm^2}$. Ziehst du die Wurzel, bekommst du die **Standardabweichung**. Sie hat wieder dieselbe Einheit wie die Daten.
+T Eine kleine Standardabweichung heisst: Die Werte liegen nahe beim Mittelwert. Eine grosse heisst: Sie streuen weit.
+K Varianz: Mittelwert der quadrierten Abweichungen.
+K Standardabweichung: Wurzel aus der Varianz.
+K Beide sind nie negativ. Null sind sie nur, wenn alle Werte gleich sind.
+E Drei Werte :: $2$, $4$, $6$: Mittelwert $4$, Quadrate $4$, $0$, $4$, Varianz $\frac83\approx 2{,}67$, Standardabweichung $\approx 1{,}63$
+D Streuung :: wie weit die Werte um den Mittelwert verteilt sind
+D Abweichung :: Wert minus Mittelwert; kann negativ sein
+D Varianz :: Mittelwert der quadrierten Abweichungen vom Mittelwert
+D Standardabweichung :: Wurzel aus der Varianz, in der Einheit der Daten
+M Varianz :: \sigma^2=\frac{(x_1-\bar x)^2+(x_2-\bar x)^2+\ldots+(x_n-\bar x)^2}{n} :: Mittelwert der quadrierten Abweichungen. Manche schreiben $\tilde s^2$ statt $\sigma^2$.
+M Standardabweichung :: \sigma=\sqrt{\sigma^2} :: Das Zeichen $\sigma$ ist der griechische Buchstabe Sigma.
+M Verschiebungssatz :: \sigma^2=\frac{x_1^2+x_2^2+\ldots+x_n^2}{n}-\bar x^2 :: Mittelwert der Quadrate minus Quadrat des Mittelwerts.
+B Fünf Messwerte :: Berechne Varianz und Standardabweichung von $10$, $9$, $13$, $15$, $16$. :: $\sigma^2=7{,}44$, $\sigma\approx 2{,}73$
+B> Mittelwert. :: \bar x=\frac{63}{5}=12{,}6
+B> Abweichungen. :: -2{,}6;\ -3{,}6;\ 0{,}4;\ 2{,}4;\ 3{,}4
+B> Quadrieren und addieren. :: 6{,}76+12{,}96+0{,}16+5{,}76+11{,}56=37{,}2
+B> Durch $5$ teilen, dann Wurzel ziehen. :: \sigma^2=7{,}44,\quad \sigma\approx 2{,}73
+S Schritt für Schritt
+N Für $1$, $3$, $3$, $5$ ist $\bar x=3$. Die Abweichungen sind $-2$, $0$, $0$, $2$. Ihre Quadrate sind $4$, $0$, $0$, $4$.
+N Die Varianz ist $\frac{8}{4}=2$, die Standardabweichung **$\sqrt2\approx 1{,}41$**.
+Q# Berechne die Varianz von $4$ und $10$ (Division durch $n$). :: 9 ! $\bar x=7$, Abweichungen $-3$ und $3$: $\frac{9+9}{2}=9$.
+P# Die Varianz ist $49$. Wie gross ist die Standardabweichung? :: 7 ! $\sqrt{49}=7$.
+P Du addierst die Abweichungen vom Mittelwert, ohne sie zu quadrieren. Was kommt heraus?
++ Die Summe ist immer null
+- Die Summe ist die Standardabweichung
+- Die Summe ist der Mittelwert
+! Abweichungen nach oben und nach unten heben sich auf.
+S Streuung deuten
+N Zwei Busse brauchen im Mittel $20$ Minuten. Bus A hat die Standardabweichung $1$ Minute, Bus B hat $6$ Minuten.
+N Bus A ist **zuverlässiger**. Bei Bus B musst du mit grossen Abweichungen rechnen, obwohl der Mittelwert gleich ist.
+Q Maschine A füllt mit $\sigma=0{,}5$ g, Maschine B mit $\sigma=3$ g. Beide haben denselben Mittelwert. Was heisst das?
++ A füllt gleichmässiger ab
+- A füllt weniger ab
+- B füllt genauer ab
+! Eine kleine Standardabweichung bedeutet wenig Streuung.
+P Alle Werte sind gleich $6$. Wie gross ist die Standardabweichung?
++ $0$
+- $6$
+- $\sqrt6$
+! Jede Abweichung ist null.
+S Der schnellere Weg
+N Manchmal kennst du nur die Summe der Werte, kurz $\sum x_i$, und die Summe ihrer Quadrate, kurz $\sum x_i^2$. Dann hilft der **Verschiebungssatz**: Mittelwert der Quadrate minus Quadrat des Mittelwerts.
+N Für $1$, $3$, $3$, $5$: Die Quadrate $1$, $9$, $9$, $25$ haben den Mittelwert $11$. Und $11-3^2=2$. Das ist dieselbe Varianz wie vorhin.
+Q# Der Mittelwert der Quadrate ist $30$, der Mittelwert der Werte ist $5$. Wie gross ist die Varianz? :: 5 ! $30-25=5$.
+P# Die Summe der Quadrate von $10$ Werten ist $250$, ihr Mittelwert ist $4$. Wie gross ist die Varianz? :: 9 ! $\frac{250}{10}-16=9$.
+W Die Standardabweichung hat dieselbe Einheit wie die Daten. :: Das Quadrat der Einheit verschwindet beim Wurzelziehen.
+W Addierst du zu allen Werten $5$, bleibt die Varianz gleich. :: Auch der Mittelwert steigt um $5$, die Abweichungen ändern sich nicht.
+F Die Varianz kann negativ sein. :: Sie ist ein Mittelwert von Quadraten.
+F Gleicher Mittelwert bedeutet gleiche Streuung. :: $4$, $4$, $4$ und $2$, $4$, $6$ haben denselben Mittelwert, aber verschiedene Streuung.
+C Die Standardabweichung ist die ___ aus der Varianz. :: Wurzel | Quadratwurzel :: Die Umkehrung des Quadrierens.
+O Bringe die Schritte in Ordnung :: Mittelwert berechnen :: Abweichungen vom Mittelwert bestimmen :: Abweichungen quadrieren :: Mittelwert der Quadrate berechnen :: Wurzel ziehen
+Z Die Längen sind in cm gemessen. Welche Einheit hat die Varianz?
++ $\mathrm{cm^2}$
+- $\mathrm{cm}$
+- keine Einheit
+! Die Abweichungen in cm werden quadriert.
+X Berechne die Varianz von $2$, $2$, $8$, $8$ (Division durch $n$).
++ $9$
+- $3$
+- $36$
+! $\bar x=5$, alle Quadrate sind $9$.
+X Welche Datenreihe streut am meisten?
++ $1$, $5$, $9$
+- $4$, $5$, $6$
+- $10$, $11$, $12$
+! Hier sind die Abweichungen $-4$, $0$ und $4$.
+X Alle Werte werden verdoppelt. Was passiert mit der Standardabweichung?
++ Sie verdoppelt sich
+- Sie bleibt gleich
+- Sie vervierfacht sich
+! Jede Abweichung verdoppelt sich. Die Varianz wird viermal so gross.
+X Zwei Klassen haben den Notenschnitt $4{,}5$. Klasse A hat $\sigma=0{,}3$, Klasse B hat $\sigma=1{,}1$. Was passt?
++ In B gibt es mehr sehr gute und sehr schlechte Noten
+- In A gibt es mehr sehr gute und weniger schlechte Noten
+- In B fehlen mehr Noten
+! Der Mittelwert ist gleich, nur die Streuung ist in B grösser.
+FIG 2.0 intro
+FIG 2.1 0 :: Die Werte aus dem Beispiel oben. Jeder senkrechte Strich ist eine Abweichung vom Mittelwert $12{,}6$: rot nach unten, blau nach oben.
+TPL 2:t2 2:t3 2:h1 2:h2 2:h3
+
+== Stichproben: durch $n-1$ teilen
+FROM 5 @ Abschnitt «Standardabweichung», CC BY-NC-SA 3.0
+HOOK Dein Taschenrechner kennt zwei Standardabweichungen. Hier steht, wann du welche brauchst.
+GOAL Du unterscheidest die Division durch $n$ und durch $n-1$ und wählst die richtige.
+T Kennst du **alle** Werte der Population, teilst du die Summe der quadrierten Abweichungen durch $n$.
+T Hast du nur eine **Stichprobe** und willst die Streuung der ganzen Population schätzen, teilst du durch $n-1$. Das Ergebnis heisst **korrigierte Varianz** $s^2$, ihre Wurzel ist $s$.
+T Der Grund: Die Stichprobe liegt näher an ihrem eigenen Mittelwert als am unbekannten Mittelwert der Population. Mit $n$ würdest du die Streuung eher **zu klein** schätzen. Die Division durch $n-1$ gleicht das aus.
+K Alle Daten: durch $n$.
+K Stichprobe, um auf alle zu schliessen: durch $n-1$.
+K Je grösser $n$, desto kleiner ist der Unterschied.
+E Vergleich :: Summe der Quadrate $24$ bei $n=4$: durch $4$ gibt $6$, durch $3$ gibt $8$.
+D korrigierte Varianz :: Summe der quadrierten Abweichungen geteilt durch $n-1$, geschrieben $s^2$
+D Schätzung :: ein aus der Stichprobe berechneter Wert für die unbekannte Zahl der Population
+D Summe der Abweichungsquadrate :: $(x_1-\bar x)^2+\ldots+(x_n-\bar x)^2$
+M Korrigierte Varianz :: s^2=\frac{(x_1-\bar x)^2+\ldots+(x_n-\bar x)^2}{n-1} :: Schätzt die Varianz der Population aus einer Stichprobe mit $n\ge 2$.
+M Standardabweichung der Stichprobe :: s=\sqrt{s^2} :: Auf vielen Taschenrechnern $s_x$ oder $\sigma_{n-1}$.
+S Zwei Ergebnisse vergleichen
+N Die Werte $5$, $8$, $11$ haben den Mittelwert $8$ und die Abweichungen $-3$, $0$, $3$. Die Summe der Quadrate ist $18$.
+N Durch $n=3$ ergibt sich $6$. Durch $n-1=2$ ergibt sich **$s^2=9$** und $s=3$.
+Q# Die Summe der Abweichungsquadrate ist $40$ bei $n=11$. Wie gross ist die korrigierte Varianz? :: 4 ! $40:10=4$.
+P# Berechne die korrigierte Varianz $s^2$ von $2$, $4$, $6$. :: 4 ! Summe der Quadrate $8$, geteilt durch $2$.
+P Aus $50$ Lampen schliesst eine Firma auf die Streuung aller Lampen. Womit teilt sie?
++ durch $49$
+- durch $50$
+- durch $51$
+! Es ist eine Stichprobe, also $n-1$.
+W Die korrigierte Varianz ist nie kleiner als die Varianz mit $n$. :: Derselbe Zähler wird durch eine kleinere Zahl geteilt.
+W Bei $n=1000$ macht es kaum einen Unterschied, ob du durch $1000$ oder $999$ teilst. :: Die beiden Nenner sind fast gleich.
+F Bei einer Stichprobe teilst du durch $n+1$. :: Richtig ist $n-1$.
+F Mit einem einzigen Messwert kannst du $s$ berechnen. :: $n-1$ wäre null, und durch null kannst du nicht teilen.
+C Bei einer Stichprobe teilst du die Summe der Quadrate durch $n$ minus ___. :: 1 :: Der Nenner wird ein wenig kleiner.
+Z Von allen $22$ Personen einer Klasse kennst du die Noten. Dich interessiert nur diese Klasse. Womit teilst du?
++ durch $22$
+- durch $21$
+- durch $23$
+! Die Klasse ist die ganze Population.
+X Die Varianz mit Division durch $n$ ist $12$ bei $n=4$. Wie gross ist $s^2$?
++ $16$
+- $9$
+- $15$
+! Die Summe der Quadrate ist $48$, und $48:3=16$.
+X Warum teilt man bei einer Stichprobe durch $n-1$?
++ Mit $n$ würde die Streuung eher zu klein geschätzt
+- Ein Messwert ist immer ein Ausreisser
+- Der Mittelwert zählt als eigener Messwert
+! Die Stichprobe liegt näher an ihrem eigenen Mittelwert als an dem der Population.
+X Berechne $s$ für die Stichprobe $7$, $10$, $13$.
++ $3$
+- $\sqrt6$
+- $9$
+! Summe der Quadrate $18$, $s^2=18:2=9$.
+X Bei welcher Anzahl ist der Unterschied zwischen den beiden Formeln am grössten?
++ $n=3$
+- $n=30$
+- $n=300$
+! Die Nenner $2$ und $3$ unterscheiden sich im Verhältnis am stärksten.
+TPL 2:t1 2:t4 2:h4

@@ -1,0 +1,257 @@
+# Grundfunktionen erkennen: Gerade, Potenz, Wurzel, Betrag | 📈
+SUM Konstante, identische, lineare und affine Funktionen sowie Potenz-, Quadratwurzel- und Betragsfunktion mit Definitionsbereich, Eigenschaften und Graph.
+SRC Serlo – Lineare Funktion | https://de.serlo.org/mathe/2005/lineare-funktion
+SRC Serlo – Allgemeine Potenzfunktion | https://de.serlo.org/mathe/1687/allgemeine-potenzfunktion
+SRC Serlo – Wurzelfunktion | https://de.serlo.org/mathe/1757/wurzelfunktion
+SRC Serlo – Betrag | https://de.serlo.org/mathe/1643/betrag
+SRC Serlo – Definitionsbereich bestimmen | https://de.serlo.org/mathe/1839/definitionsbereich-bestimmen
+LIC CC BY-SA 4.0
+
+== Geraden: konstant, identisch, linear, affin
+FROM 1 2
+HOOK Zwei Zahlen genügen, um eine ganze Gerade festzulegen.
+GOAL Du liest Steigung und Achsenabschnitt ab und bestimmst die Gleichung einer Geraden.
+T Eine **Funktion** ordnet jeder erlaubten Zahl $x$ genau einen Wert $f(x)$ zu. Die erlaubten Zahlen bilden den **Definitionsbereich** $D$. Der Graph besteht aus allen Punkten $(x \mid f(x))$.
+T Der Graph von $f(x)=mx+n$ ist eine Gerade. $m$ ist die **Steigung**: so viel geht es nach oben, wenn du $1$ nach rechts gehst. $n$ ist der **$y$-Achsenabschnitt**: die Höhe bei $x=0$.
+T Die Namen: $f(x)=mx+n$ heisst **affin**. Ist $n=0$, also $f(x)=mx$, heisst sie linear. Oft nennt man auch die affine Funktion einfach «linear». Ist $m=0$, also $f(x)=n$, ist sie **konstant**. $f(x)=x$ ist die **identische Funktion**.
+T Alle diese Funktionen sind für jede reelle Zahl definiert: $D=\mathbb{R}$.
+K $m>0$: Die Gerade steigt. $m<0$: Sie fällt. $m=0$: Sie ist waagrecht.
+K Nullstelle: $mx+n=0$ lösen.
+K Steigung aus zwei Punkten: Höhenunterschied durch waagrechten Abstand.
+E Ablesen :: $f(x)=-2x+5$ fällt, hat die Steigung $-2$ und schneidet die $y$-Achse bei $5$.
+D Definitionsbereich :: alle Zahlen, die man in die Funktion einsetzen darf
+D Steigung :: Höhenänderung pro Schritt um $1$ nach rechts
+D $y$-Achsenabschnitt :: Funktionswert an der Stelle $x=0$
+D identische Funktion :: $f(x)=x$; jeder Zahl wird sie selbst zugeordnet
+D konstante Funktion :: Funktion, die überall denselben Wert hat
+M Affine Funktion :: f(x)=mx+n :: $m$ ist die Steigung, $n$ der $y$-Achsenabschnitt.
+M Steigung aus zwei Punkten :: m=\frac{y_2-y_1}{x_2-x_1} :: Für die Punkte $(x_1 \mid y_1)$ und $(x_2 \mid y_2)$ mit $x_1 \neq x_2$.
+B Gerade durch zwei Punkte :: Bestimme die Gerade durch $P(1 \mid 7)$ und $Q(4 \mid 1)$. :: $f(x)=-2x+9$
+B> Steigung berechnen. :: m=\frac{1-7}{4-1}=\frac{-6}{3}=-2
+B> $P$ in $f(x)=-2x+n$ einsetzen. :: 7=-2\cdot 1+n
+B> Nach $n$ auflösen. :: n=9
+B> Mit $Q$ kontrollieren. :: -2\cdot 4+9=1
+S Steigung und Achsenabschnitt
+N Bei $f(x)=3x-2$ beginnst du auf der $y$-Achse bei $-2$. Dann gehst du $1$ nach rechts und $3$ nach oben. Durch beide Punkte geht die **Gerade**.
+N Bei $f(x)=4$ ist $m=0$. Der Graph ist waagrecht auf der Höhe $4$. Bei $f(x)=x$ hat jeder Punkt gleiche Koordinaten: $(2 \mid 2)$, $(-3 \mid -3)$.
+Q Welcher Graph gehört zu $f(x)=-x+3$?
++ fallende Gerade durch $(0 \mid 3)$
+- steigende Gerade durch $(0 \mid 3)$
+- fallende Gerade durch $(0 \mid -3)$
+! $m=-1$ ist negativ, und $n=3$.
+P# Berechne $f(-2)$ für $f(x)=5x+4$. :: -6 ! $5\cdot(-2)+4=-6$.
+P Welche Funktion hat die Steigung $0$?
++ $f(x)=6$
+- $f(x)=x$
+- $f(x)=6x$
+! Sie ist konstant, der Graph ist waagrecht.
+S Steigung und Nullstelle berechnen
+N Die Gerade durch $(2 \mid 4)$ und $(4 \mid 10)$ geht $2$ nach rechts und $6$ nach oben. Also $m=\frac{6}{2}=3$.
+N Die **Nullstelle** ist die Stelle, an der die Gerade die $x$-Achse trifft. Bei $2x-6=0$ ist das $x=3$.
+Q# Welche Steigung hat die Gerade durch $(1 \mid 2)$ und $(3 \mid 12)$? :: 5 ! $\frac{12-2}{3-1}=\frac{10}{2}$.
+P# Berechne die Nullstelle von $f(x)=-4x+10$. :: 5/2 ! $4x=10$.
+P Jemand rechnet die Steigung durch $(0 \mid 1)$ und $(4 \mid 3)$ als $\frac{4}{2}=2$. Was ist falsch?
++ Der Bruch steht auf dem Kopf
+- Das Vorzeichen stimmt nicht
+- Der Achsenabschnitt fehlt im Bruch
+! Oben steht der Höhenunterschied: $\frac{2}{4}=\frac{1}{2}$.
+W Der Graph von $f(x)=x$ geht durch den Ursprung. :: $f(0)=0$.
+W Parallele Geraden haben dieselbe Steigung. :: Sie unterscheiden sich nur im Achsenabschnitt.
+F $f(x)=7$ hat eine Nullstelle bei $7$. :: Der Wert ist immer $7$, nie $0$.
+F Bei $f(x)=3-2x$ ist die Steigung $3$. :: Vor dem $x$ steht $-2$. Der Achsenabschnitt ist $3$.
+C Der Graph einer konstanten Funktion ist eine ___ Gerade. :: waagrechte | horizontale :: Die Höhe ändert sich nie.
+O Ordne: Gerade durch zwei Punkte bestimmen :: Steigung aus den Punkten berechnen :: einen Punkt in $y=mx+n$ einsetzen :: nach $n$ auflösen :: mit dem anderen Punkt kontrollieren
+Z Wie heisst die identische Funktion?
++ $f(x)=x$
+- $f(x)=1$
+- $f(x)=0$
+! Sie gibt jede Zahl unverändert zurück.
+X Welche Gerade hat die Steigung $2$ und geht durch $(3 \mid 1)$?
++ $f(x)=2x-5$
+- $f(x)=2x+1$
+- $f(x)=2x+5$
+! $1=2\cdot 3+n$ gibt $n=-5$.
+X Welche Funktion ist affin, aber nicht konstant und nicht von der Form $mx$?
++ $f(x)=4x+1$
+- $f(x)=4x$
+- $f(x)=4$
+! Hier sind $m$ und $n$ beide nicht null.
+X Eine Gerade geht durch $(-1 \mid 4)$ und $(2 \mid -2)$. Wie gross ist ihre Steigung?
++ $-2$
+- $2$
+- $-\frac{1}{2}$
+! $\frac{-2-4}{2-(-1)}=\frac{-6}{3}$.
+X Wo schneidet $f(x)=\frac{1}{2}x+3$ die $x$-Achse?
++ bei $x=-6$
+- bei $x=3$
+- bei $x=-\frac{3}{2}$
+! $\frac{1}{2}x=-3$, also $x=-6$.
+FIG 1.1 0 :: $n$ ist die Höhe auf der $y$-Achse, $m$ das, was pro Schritt um $1$ nach rechts dazukommt.
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1 1:h2
+
+== Potenzfunktionen
+FROM 2 5
+HOOK Der Exponent allein verrät die Form des Graphen.
+GOAL Du erkennst Graph und Definitionsbereich von $f(x)=x^n$ am Exponenten.
+T Bei einer **Potenzfunktion** steht $x$ in der Basis und der Exponent ist eine feste Zahl, zum Beispiel $x^2$, $x^3$ oder $x^{-1}$. Davor kann ein Faktor $a$ stehen: $f(x)=a\cdot x^n$.
+T **Positiver gerader** Exponent: Der Graph ist ein U und liegt spiegelgleich zur $y$-Achse. **Positiver ungerader** Exponent: Er kommt von links unten und geht nach rechts oben. Bei ungeraden ab $3$ ist er am Ursprung flach. Drehst du ihn um den Ursprung um $180°$, kommt er auf sich selbst.
+T **Negativer** Exponent heisst Kehrwert: $x^{-n}=\frac{1}{x^n}$. Der Nenner darf nicht $0$ sein, also $D=\mathbb{R}\setminus\{0\}$. Der Graph heisst **Hyperbel** und hat zwei Äste.
+K Gerader Exponent: $f(-x)=f(x)$. Ungerader: $f(-x)=-f(x)$.
+K Natürlicher Exponent: $D=\mathbb{R}$. Negativer ganzer Exponent: $D=\mathbb{R}\setminus\{0\}$.
+K Alle Graphen von $x^n$ gehen durch $(1 \mid 1)$.
+E Kehrwert :: $2^{-3}=\frac{1}{2^3}=\frac{1}{8}$
+D Potenzfunktion :: Funktion $f(x)=a\cdot x^n$ mit fester Zahl $n$ im Exponenten
+D Hyperbel :: Graph einer Potenzfunktion mit negativem ganzem Exponenten, mit zwei Ästen
+D achsensymmetrisch :: spiegelgleich, hier zur $y$-Achse
+D punktsymmetrisch :: bleibt bei einer halben Drehung um einen Punkt gleich, hier um den Ursprung
+M Negativer Exponent :: x^{-n}=\frac{1}{x^n} :: Gilt für $x \neq 0$.
+S Gerade und ungerade Exponenten
+N $x^2$ und $x^4$ sind nie negativ, denn das Minus fällt weg: $(-2)^4=16$. Ihr tiefster Punkt ist $(0 \mid 0)$.
+N $x^3$ behält das Vorzeichen: $(-2)^3=-8$. Der Graph liegt links **unter** und rechts **über** der $x$-Achse.
+Q Welcher Graph ist ein U mit dem tiefsten Punkt im Ursprung?
++ $f(x)=x^4$
+- $f(x)=x^3$
+- $f(x)=x^{-2}$
+! Der Exponent ist gerade und positiv.
+P# Berechne $f(-3)$ für $f(x)=x^3$. :: -27 ! $(-3)\cdot(-3)\cdot(-3)=-27$.
+P Welche Funktion ist punktsymmetrisch zum Ursprung?
++ $f(x)=x^5$
+- $f(x)=x^6$
+- $f(x)=x^2$
+! Bei ungeradem Exponenten gilt $f(-x)=-f(x)$.
+S Negative Exponenten
+N $f(x)=x^{-1}=\frac{1}{x}$ hat bei $x=0$ eine **Lücke**. Rechts davon ist der Graph oben, links davon unten.
+N $f(x)=x^{-2}=\frac{1}{x^2}$ ist immer positiv. Beide Äste liegen oben. Für grosse $x$ schmiegen sich die Graphen an die $x$-Achse.
+Q Welchen Definitionsbereich hat $f(x)=5x^{-3}$?
++ $\mathbb{R}\setminus\{0\}$
+- $\mathbb{R}$
+- nur die positiven Zahlen
+! $\frac{5}{x^3}$: Nur der Nenner $0$ ist verboten.
+P# Berechne $f(4)$ für $f(x)=x^{-2}$. :: 1/16 ! $\frac{1}{4^2}$.
+P Der Graph hat zwei Äste, einen rechts oben und einen links unten. Welche Funktion passt?
++ $f(x)=\frac{1}{x}$
+- $f(x)=\frac{1}{x^2}$
+- $f(x)=x^3$
+! Ungerader negativer Exponent. $x^3$ hat keine Lücke.
+W $x^6$ ist für keine reelle Zahl negativ. :: Der Exponent ist gerade.
+W Für $0<x<1$ ist $x^3$ kleiner als $x^2$. :: Man multipliziert noch einmal mit einer Zahl unter $1$.
+F $x^{-2}$ ist für alle $x \neq 0$ negativ. :: Das Minus im Exponenten heisst Kehrwert. $\frac{1}{x^2}$ ist positiv.
+F $f(x)=2^x$ ist eine Potenzfunktion. :: Dort steht $x$ im Exponenten, nicht in der Basis.
+C $x^{-5}$ ist dasselbe wie $1$ geteilt durch ___. :: x^5 :: Negativer Exponent heisst Kehrwert.
+Z Welcher Punkt liegt auf jedem Graphen $f(x)=x^n$?
++ $(1 \mid 1)$
+- $(0 \mid 1)$
+- $(-1 \mid 1)$
+! $1^n=1$ für jedes $n$.
+Z Welcher Graph ist achsensymmetrisch zur $y$-Achse?
++ der von $x^{-2}$
+- der von $x^{-1}$
+- der von $x$
+! $\frac{1}{(-x)^2}=\frac{1}{x^2}$.
+X Wie gross ist $\left(-\frac{1}{2}\right)^{-1}$?
++ $-2$
+- $\frac{1}{2}$
+- $2$
+! Der Kehrwert von $-\frac{1}{2}$ ist $-2$.
+X Welche Funktion passt: $D=\mathbb{R}$, $f(-1)=-1$, immer steigend?
++ $f(x)=x^3$
+- $f(x)=x^2$
+- $f(x)=x^{-1}$
+! $x^2$ gibt bei $-1$ den Wert $1$, und $x^{-1}$ hat bei $0$ eine Lücke.
+X $f(x)=a\cdot x^2$ geht durch $(2 \mid 12)$. Wie gross ist $a$?
++ $3$
+- $6$
+- $48$
+! $12=4a$.
+X Was geschieht mit $\frac{1}{x^2}$, wenn $x$ von rechts nahe an $0$ kommt?
++ Die Werte werden beliebig gross
+- Die Werte nähern sich der $0$
+- Die Werte nähern sich der $1$
+! Zum Beispiel $x=0{,}1$: $\frac{1}{0{,}01}=100$.
+FIG 2.0 intro :: Vier Exponenten, vier Formen: Der Exponent allein bestimmt, wie der Graph aussieht. Den Ast von $x^{\frac{1}{2}}=\sqrt{x}$ lernst du im nächsten Block kennen.
+FIG 2.1 1
+TPL 2:t5 2:h2 2:h3
+
+== Quadratwurzel und Betrag
+FROM 3 4 5
+HOOK Ein halbes liegendes U und ein V: zwei Graphen, die man sofort erkennt.
+GOAL Du beschreibst $\sqrt{x}$ und $|x|$ und bestimmst den Definitionsbereich bei Wurzeln.
+T $\sqrt{x}$ ist die **nicht negative** Zahl, die quadriert $x$ ergibt. Aus negativen Zahlen gibt es keine reelle Wurzel. Darum ist $D=[0;\infty[$.
+T Der Graph der **Quadratwurzelfunktion** beginnt bei $(0 \mid 0)$ und steigt immer langsamer, aber ohne Ende. Es ist auch eine Potenzfunktion: $\sqrt{x}=x^{\frac{1}{2}}$.
+T Die **Betragsfunktion** $f(x)=|x|$ gibt den Abstand zur Null. Für $x \geq 0$ ist $|x|=x$, für $x<0$ ist $|x|=-x$. Der Graph ist ein V mit der Spitze bei $(0 \mid 0)$, und $D=\mathbb{R}$.
+K Unter der Wurzel muss der Term $\geq 0$ sein.
+K $\sqrt{x}$ und $|x|$ sind nie negativ.
+K $|x-a|$ hat die Spitze bei $x=a$.
+E Definitionsbereich :: $\sqrt{x-5}$ verlangt $x-5 \geq 0$, also $D=[5;\infty[$.
+D Quadratwurzelfunktion :: $f(x)=\sqrt{x}$, definiert für $x \geq 0$
+D Betragsfunktion :: $f(x)=|x|$; gibt den Abstand von $x$ zur Null an
+D streng monoton steigend :: Wird $x$ grösser, wird auch $f(x)$ grösser
+M Betrag :: |x|=\begin{cases}x & \text{für } x\geq 0\\-x & \text{für } x<0\end{cases} :: Für negative $x$ ist $-x$ eine positive Zahl.
+B Definitionsbereich einer Wurzel :: Bestimme $D$ von $f(x)=\sqrt{8-2x}$. :: $D=]-\infty;4]$
+B> Der Term unter der Wurzel darf nicht negativ sein. :: 8-2x\geq 0
+B> $2x$ addieren. :: 8\geq 2x
+B> Durch $2$ teilen. :: x\leq 4
+S Die Quadratwurzel
+N $\sqrt{49}=7$, denn $7^2=49$. Auch $(-7)^2=49$, aber die Wurzel ist immer die **nicht negative** Zahl.
+N $\sqrt{x-1}$ beginnt erst bei $x=1$. Der Ast sieht gleich aus wie der von $\sqrt{x}$, nur nach rechts verschoben.
+Q# Welches ist die kleinste Zahl, für die $\sqrt{x+6}$ definiert ist? :: -6 ! $x+6 \geq 0$.
+P Welcher Graph passt zu $f(x)=\sqrt{x}$?
++ ein Ast, der im Ursprung beginnt
+- ein U mit Tiefpunkt im Ursprung
+- zwei Äste mit einer Lücke bei $0$
+! Links von $0$ gibt es keine Werte.
+P# Berechne $f(20)$ für $f(x)=\sqrt{2x-4}$. :: 6 ! $\sqrt{36}=6$.
+S Der Betrag
+N $|x|$ klappt den linken Teil der Geraden $y=x$ nach oben. So entsteht das **V**. Links hat es die Steigung $-1$, rechts $1$.
+N $|x-1|=4$ fragt: Welche Zahlen sind $4$ von $1$ entfernt? Es sind $-3$ und $5$, denn das V erreicht die Höhe $4$ zweimal.
+Q# Löse $|x-2|=6$. Gib beide Lösungen an. :: 8;-4 ! $x-2=6$ oder $x-2=-6$.
+P Was ist $|x|$ für $x=-9$?
++ $9$
+- $-9$
+- $0$
+! $-(-9)=9$.
+P Wo hat $f(x)=|x+3|$ die Spitze?
++ bei $x=-3$
+- bei $x=3$
+- bei $x=0$
+! Dort ist $x+3=0$.
+W $\sqrt{x}$ ist streng monoton steigend. :: Eine grössere Fläche gehört zu einem Quadrat mit längerer Seite.
+W $|x|$ ist achsensymmetrisch zur $y$-Achse. :: $|-x|=|x|$.
+F $\sqrt{25}=\pm 5$ :: $\sqrt{25}=5$. Erst die Gleichung $x^2=25$ hat zwei Lösungen.
+F $|x|=-4$ hat die Lösungen $4$ und $-4$. :: Ein Betrag ist nie negativ, es gibt keine Lösung.
+C Der tiefste Funktionswert von $|x|$ ist ___. :: 0 :: Schau auf die Spitze des V.
+Z Welchen Definitionsbereich hat $\sqrt{x-9}$?
++ $[9;\infty[$
+- $[-9;\infty[$
+- $[3;\infty[$
+! $x-9 \geq 0$.
+Z Welche Funktion hat $D=\mathbb{R}$?
++ $f(x)=|x|$
+- $f(x)=\sqrt{x}$
+- $f(x)=\frac{1}{x}$
+! Jede Zahl hat einen Abstand zur Null.
+X Welchen Definitionsbereich hat $f(x)=\sqrt{3-x}$?
++ $]-\infty;3]$
+- $[3;\infty[$
+- $[-3;\infty[$
+! $3-x \geq 0$ bedeutet $x \leq 3$.
+X Ein Graph ist ein V mit der Spitze bei $(4 \mid 0)$. Welche Funktion passt?
++ $f(x)=|x-4|$
+- $f(x)=|x+4|$
+- $f(x)=|x|-4$
+! $x-4=0$ bei $x=4$, und die Höhe ist dort $0$.
+X Wie viele Lösungen hat $|x+2|=0$?
++ eine
+- zwei
+- keine
+! Nur $x=-2$ hat den Abstand $0$ zu $-2$.
+X Was gilt für $\sqrt{x}$, wenn $x$ immer grösser wird?
++ Die Werte wachsen ohne Grenze
+- Die Werte nähern sich einer festen Zahl
+- Die Werte fallen ab einer Stelle
+! Jeder Wert $h$ wird bei $x=h^2$ erreicht.
+FIG 2.2 0
+FIG 2.6 intro
+FIG 2.3 1
+TPL 2:t6 2:t7 2:t8 2:h1

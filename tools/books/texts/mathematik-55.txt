@@ -1,0 +1,258 @@
+# Das rechtwinklige Dreieck | 📐
+SUM Im rechtwinkligen Dreieck fehlende Seiten mit Pythagoras und fehlende Seiten oder Winkel mit Sinus, Kosinus und Tangens berechnen.
+SRC Serlo – Satz des Pythagoras | https://de.serlo.org/mathe/1515/satz-des-pythagoras
+SRC Serlo – Hypotenuse | https://de.serlo.org/mathe/1541/hypotenuse
+SRC Serlo – Sinus, Kosinus und Tangens | https://de.serlo.org/mathe/1565/sinus-kosinus-und-tangens
+SRC Serlo – Kathete | https://de.serlo.org/mathe/1543/kathete
+SRC Serlo – Trigonometrische Umkehrfunktionen | https://de.serlo.org/mathe/1869/trigonometrische-umkehrfunktionen
+LIC CC BY-SA 4.0
+
+== Der Satz des Pythagoras
+FROM 1 2
+HOOK Zwei Seiten kennen, die dritte berechnen: Das geht ohne einen einzigen Winkel.
+GOAL Du berechnest mit $a^2+b^2=c^2$ die fehlende Seite eines rechtwinkligen Dreiecks.
+T Ein Dreieck mit einem Winkel von $90^\circ$ heisst **rechtwinklig**. Die Seite gegenüber dem rechten Winkel heisst **Hypotenuse**. Sie ist immer die längste Seite. Die beiden anderen Seiten heissen **Katheten**.
+T Der **Satz des Pythagoras** sagt: Die Quadrate der beiden Katheten sind zusammen so gross wie das Quadrat der Hypotenuse. Sind $a$ und $b$ die Katheten und ist $c$ die Hypotenuse, gilt $a^2+b^2=c^2$.
+T Der Satz gilt **nur im rechtwinkligen Dreieck**. Such darum immer zuerst den rechten Winkel. Die Hypotenuse muss nicht $c$ heissen. Entscheidend ist ihre Lage.
+K Die Hypotenuse liegt gegenüber dem rechten Winkel.
+K Kathete² + Kathete² = Hypotenuse², nur im rechtwinkligen Dreieck.
+K Hypotenuse gesucht: addieren. Kathete gesucht: subtrahieren.
+E Hypotenuse :: Katheten $5$ und $12$: $c^2=25+144=169$, also $c=13$
+E Kathete :: Hypotenuse $10$, Kathete $6$: $a^2=100-36=64$, also $a=8$
+D Hypotenuse :: längste Seite im rechtwinkligen Dreieck, gegenüber dem rechten Winkel
+D Kathete :: eine der beiden Seiten, die den rechten Winkel einschliessen
+D rechtwinkliges Dreieck :: Dreieck mit einem Winkel von $90^\circ$
+M Satz des Pythagoras :: a^2+b^2=c^2 :: $a$ und $b$ sind die Katheten, $c$ ist die Hypotenuse.
+M Kathete berechnen :: a=\sqrt{c^2-b^2} :: Der umgestellte Satz, wenn die Hypotenuse $c$ bekannt ist.
+M Abstand zweier Punkte :: d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2} :: Die Unterschiede nach rechts und nach oben sind die Katheten.
+B Eine Leiter an der Wand :: Eine $6$ m lange Leiter steht unten $2$ m von der Wand weg. Wie hoch reicht sie? :: rund $5{,}66$ m
+B> Wand und Boden bilden den rechten Winkel. Die Leiter liegt gegenüber, sie ist die Hypotenuse. :: c=6,\ b=2
+B> Gesucht ist eine Kathete, also subtrahieren. :: a^2=6^2-2^2=36-4=32
+B> Wurzel ziehen. Eine Länge ist nie negativ. :: a=\sqrt{32}\approx 5{,}66
+S Die dritte Seite finden
+N Ein Dreieck hat die Katheten $3$ und $4$. Dann ist $c^2=9+16=25$ und $c=\sqrt{25}=5$. Die Lösung $-5$ fällt weg, weil eine Länge nicht negativ ist.
+N Suchst du eine **Kathete**, stellst du um: $a^2=c^2-b^2$. Vom Quadrat der längsten Seite ziehst du ab.
+Q# Die Katheten sind $8$ und $15$. Wie lang ist die Hypotenuse? :: 17 ! $64+225=289$ und $\sqrt{289}=17$.
+P# Die Hypotenuse ist $13$, eine Kathete $12$. Wie lang ist die andere Kathete? :: 5 ! $169-144=25$ und $\sqrt{25}=5$.
+P In einem Dreieck liegt der rechte Winkel gegenüber der Seite $a$. Welche Gleichung stimmt?
++ $b^2+c^2=a^2$
+- $a^2+b^2=c^2$
+- $a^2+c^2=b^2$
+! Gegenüber dem rechten Winkel liegt die Hypotenuse. Hier ist das $a$.
+S Abstand zweier Punkte
+N Von $P(1 \mid 2)$ nach $Q(5 \mid 5)$ gehst du $4$ nach rechts und $3$ nach oben. Diese beiden Wege stehen **senkrecht** aufeinander.
+N Die direkte Strecke ist also die Hypotenuse: $d=\sqrt{4^2+3^2}=5$.
+Q# Wie weit ist $A(2 \mid 1)$ von $B(8 \mid 9)$ entfernt? :: 10 ! Unterschiede $6$ und $8$: $\sqrt{36+64}=10$.
+P# Ein Rechteck ist $7$ cm lang und $4$ cm breit. Wie lang ist die Diagonale in cm? Gib die Wurzel exakt an. :: sqrt(65) ! $49+16=65$.
+S Warum der Satz stimmt
+N Setz vier gleiche rechtwinklige Dreiecke in ein Quadrat mit der Seite $a+b$. In der Mitte bleibt ein Quadrat mit der Fläche $c^2$ frei.
+N Jedes Dreieck hat die Fläche $\frac{ab}{2}$, alle vier zusammen $2ab$. Also ist $(a+b)^2=2ab+c^2$.
+N Ausmultipliziert steht links $a^2+2ab+b^2$. Zieh auf beiden Seiten $2ab$ ab. Es bleibt **$a^2+b^2=c^2$**.
+Q Was wird im Beweis auf zwei Arten ausgedrückt?
++ die Fläche des grossen Quadrats
+- die Länge der Hypotenuse
+- der Umfang der vier Dreiecke
+! Einmal als $(a+b)^2$, einmal als Summe der Teile.
+P Warum fällt $2ab$ am Schluss weg?
++ Es steht auf beiden Seiten
+- Es ist gleich null
+- Es ist gleich $c^2$
+! Was auf beiden Seiten gleich vorkommt, kannst du abziehen.
+W Die Hypotenuse ist länger als jede der beiden Katheten. :: Ihr Quadrat ist die Summe der beiden anderen Quadrate.
+W Ein Dreieck ohne rechten Winkel hat keine Hypotenuse. :: Die Begriffe Hypotenuse und Kathete gibt es nur im rechtwinkligen Dreieck.
+F Die Hypotenuse heisst immer $c$. :: Sie liegt gegenüber dem rechten Winkel, egal wie sie heisst.
+F $\sqrt{3^2+4^2}=3+4$ :: $\sqrt{25}=5$, nicht $7$. Die Wurzel aus einer Summe darfst du nicht aufteilen.
+C Die Seite gegenüber dem rechten Winkel heisst ___. :: Hypotenuse :: Es ist die längste Seite.
+O Bringe die Schritte in Ordnung: eine Kathete berechnen :: den rechten Winkel suchen :: die Hypotenuse bestimmen :: das Quadrat der bekannten Kathete vom Quadrat der Hypotenuse abziehen :: die Wurzel ziehen
+Z Die Hypotenuse ist $9$, eine Kathete $5$. Wie lang ist die andere?
++ $\sqrt{56}$
+- $\sqrt{106}$
+- $4$
+! $81-25=56$.
+X Ein Dreieck hat die Katheten $2$ und $6$. Wie lang ist die Hypotenuse?
++ $2\sqrt{10}$
+- $8$
+- $4\sqrt{2}$
+! $4+36=40$ und $\sqrt{40}=2\sqrt{10}$.
+X Wann gilt $a^2+b^2=c^2$ mit $c$ als längster Seite?
++ Wenn das Dreieck einen rechten Winkel hat
+- In jedem beliebigen Dreieck
+- Nur wenn $a$ und $b$ gleich lang sind
+! Ohne rechten Winkel gilt der Satz nicht.
+X Wie weit ist $P(-1 \mid 3)$ von $Q(4 \mid -9)$ entfernt?
++ $13$
+- $17$
+- $\sqrt{45}$
+! Unterschiede $5$ und $-12$: $\sqrt{25+144}=13$.
+X Ein Quadrat hat die Diagonale $10$ cm. Wie lang ist seine Seite?
++ $\sqrt{50}$ cm
+- $5$ cm
+- $\sqrt{200}$ cm
+! $s^2+s^2=100$, also $s^2=50$.
+FIG 1.4 intro
+FIG 1.5 1 :: Der Unterschied nach rechts und der Unterschied nach oben sind die Katheten. Der Abstand $d$ ist die Hypotenuse. :: x_1-x_0=>x_2-x_1;y_1-y_0=>y_2-y_1
+FIG 1.0 2
+TPL 1:t1 1:t2 1:t3 1:t4 1:h2 1:h3
+
+== Sinus, Kosinus und Tangens
+FROM 3 4
+HOOK Ein spitzer Winkel legt fest, in welchem Verhältnis die Seiten zueinander stehen.
+GOAL Du erklärst Sinus, Kosinus und Tangens als Seitenverhältnisse und kennst die Werte für $30^\circ$, $45^\circ$ und $60^\circ$.
+T Wähle im rechtwinkligen Dreieck einen spitzen Winkel $\alpha$. Die Kathete, die an $\alpha$ anliegt, heisst **Ankathete**. Die Kathete gegenüber von $\alpha$ heisst **Gegenkathete**.
+T Dreiecke mit denselben Winkeln haben dieselbe Form. Darum hängt das Verhältnis zweier Seiten nur vom Winkel ab, nicht von der Grösse des Dreiecks. Drei dieser Verhältnisse haben Namen: **Sinus**, **Kosinus** und **Tangens**.
+T Der Sinus teilt die Gegenkathete durch die Hypotenuse. Der Kosinus teilt die Ankathete durch die Hypotenuse. Der Tangens teilt die Gegenkathete durch die Ankathete.
+K Ankathete und Gegenkathete hängen davon ab, welchen Winkel du betrachtest.
+K Sinus und Kosinus eines spitzen Winkels liegen zwischen $0$ und $1$.
+K $\tan\alpha=\frac{\sin\alpha}{\cos\alpha}$
+E Ablesen :: Gegenkathete $3$, Ankathete $4$, Hypotenuse $5$: $\sin\alpha=\frac35$, $\cos\alpha=\frac45$, $\tan\alpha=\frac34$
+D Ankathete :: Kathete, die an dem betrachteten Winkel anliegt
+D Gegenkathete :: Kathete, die dem betrachteten Winkel gegenüberliegt
+D spitzer Winkel :: Winkel, der grösser als $0^\circ$ und kleiner als $90^\circ$ ist
+D Sinus :: Gegenkathete geteilt durch Hypotenuse
+D Kosinus :: Ankathete geteilt durch Hypotenuse
+D Tangens :: Gegenkathete geteilt durch Ankathete
+M Sinus :: \sin\alpha=\frac{\text{Gegenkathete}}{\text{Hypotenuse}} :: Immer vom Winkel $\alpha$ aus gesehen.
+M Kosinus :: \cos\alpha=\frac{\text{Ankathete}}{\text{Hypotenuse}} :: Immer vom Winkel $\alpha$ aus gesehen.
+M Tangens :: \tan\alpha=\frac{\text{Gegenkathete}}{\text{Ankathete}}=\frac{\sin\alpha}{\cos\alpha} :: Die Hypotenuse kommt nicht vor.
+S Seiten vom Winkel aus benennen
+N Ein Dreieck hat die Seiten $a=5$, $b=12$ und $c=13$. Die Hypotenuse ist $c$, und $a$ liegt gegenüber von $\alpha$.
+N Von $\alpha$ aus ist $a$ die Gegenkathete. Also $\sin\alpha=\frac{5}{13}$, $\cos\alpha=\frac{12}{13}$ und $\tan\alpha=\frac{5}{12}$.
+N Vom Winkel $\beta$ aus **tauschen die Katheten ihre Rolle**: $b$ liegt gegenüber. Also ist $\sin\beta=\frac{12}{13}$.
+Q Ein Dreieck hat die Katheten $a=8$ und $b=6$ und die Hypotenuse $c=10$. $a$ liegt gegenüber von $\alpha$. Wie gross ist $\cos\alpha$?
++ $\frac{6}{10}$
+- $\frac{8}{10}$
+- $\frac{8}{6}$
+! Die Ankathete von $\alpha$ ist $b=6$.
+P# Ein rechtwinkliges Dreieck hat die Katheten $a=8$ und $b=6$. Der Winkel $\beta$ liegt gegenüber von $b$. Wie gross ist $\tan\beta$? :: 6/8 ! Gegenüber von $\beta$ liegt $b=6$, an $\beta$ liegt $a=8$.
+P Alle Seiten eines Dreiecks werden verdoppelt. Was passiert mit $\sin\alpha$?
++ Der Wert bleibt gleich
+- Der Wert verdoppelt sich
+- Der Wert halbiert sich
+! Zähler und Nenner verdoppeln sich beide. Der Winkel ändert sich nicht.
+S Aus einem Wert die anderen finden
+N Kennst du $\sin\alpha=\frac{3}{5}$, darfst du ein Dreieck mit Gegenkathete $3$ und Hypotenuse $5$ zeichnen. Pythagoras liefert die Ankathete: $\sqrt{25-9}=4$.
+N Jetzt liest du ab: $\cos\alpha=\frac45$ und $\tan\alpha=\frac34$. Der Tangens ist auch **Sinus durch Kosinus**: $\frac35:\frac45=\frac34$.
+Q# $\alpha$ ist spitz und $\sin\alpha=\frac{8}{17}$. Wie gross ist $\cos\alpha$? :: 15/17 ! $\sqrt{289-64}=\sqrt{225}=15$.
+P# $\sin\alpha=0{,}6$ und $\cos\alpha=0{,}8$. Wie gross ist $\tan\alpha$? :: 3/4 ! $0{,}6:0{,}8=0{,}75$.
+S Besondere Winkel
+N Ein halbes Quadrat mit Katheten $1$ und $1$ hat die Hypotenuse $\sqrt2$. Also ist $\sin 45^\circ=\cos 45^\circ=\frac{1}{\sqrt2}=\frac{\sqrt2}{2}$ und $\tan 45^\circ=1$.
+N Ein halbes gleichseitiges Dreieck mit der Seite $2$ hat die Katheten $1$ und $\sqrt3$. Gegenüber von $30^\circ$ liegt die $1$. Also **$\sin 30^\circ=\frac12$** und $\cos 30^\circ=\frac{\sqrt3}{2}$.
+N Für $60^\circ$ tauschen die Katheten: $\sin 60^\circ=\frac{\sqrt3}{2}$ und $\cos 60^\circ=\frac12$.
+Q Wie gross ist $\tan 60^\circ$?
++ $\sqrt3$
+- $\frac{\sqrt3}{3}$
+- $\frac{\sqrt3}{2}$
+! Gegenüber von $60^\circ$ liegt $\sqrt3$, anliegend ist $1$.
+P# Die Hypotenuse ist $8$ und $\alpha=30^\circ$. Wie lang ist die Gegenkathete? :: 4 ! $\sin 30^\circ=\frac12$, also ist sie halb so lang wie die Hypotenuse.
+P# Berechne exakt: $\tan 30^\circ$. :: 1/sqrt(3) ! Gegenkathete $1$, Ankathete $\sqrt3$. Das ist auch $\frac{\sqrt3}{3}$.
+W $\tan\alpha$ kann grösser als $1$ sein. :: Die Gegenkathete kann länger sein als die Ankathete, zum Beispiel bei $60^\circ$.
+W $\sin 30^\circ=\cos 60^\circ$ :: Beide sind $\frac12$.
+F Im rechtwinkligen Dreieck kann $\sin\alpha=1{,}2$ sein. :: Die Hypotenuse ist die längste Seite, der Bruch ist also kleiner als $1$.
+F Der Sinus ist Ankathete durch Hypotenuse. :: Das ist der Kosinus. Der Sinus nimmt die Gegenkathete.
+C Gegenkathete geteilt durch Ankathete heisst ___. :: Tangens :: Die Hypotenuse kommt darin nicht vor.
+Z Wie gross ist $\cos 45^\circ$?
++ $\frac{\sqrt2}{2}$
+- $\frac12$
+- $\frac{\sqrt3}{2}$
+! Im halben Quadrat ist die Ankathete $1$ und die Hypotenuse $\sqrt2$.
+X Ein rechtwinkliges Dreieck hat die Hypotenuse $c=25$ und die Kathete $a=7$ gegenüber von $\alpha$. Wie gross ist $\tan\alpha$?
++ $\frac{7}{24}$
+- $\frac{7}{25}$
+- $\frac{24}{7}$
+! $b=\sqrt{625-49}=24$, also $\tan\alpha=\frac{7}{24}$.
+X Warum hängt $\sin\alpha$ nicht von der Grösse des Dreiecks ab?
++ Dreiecke mit gleichen Winkeln haben gleiche Seitenverhältnisse
+- Die Hypotenuse ist in jedem Dreieck gleich lang
+- Die Gegenkathete ändert sich beim Vergrössern nicht
+! Alle Seiten wachsen mit demselben Faktor, er kürzt sich weg.
+X Welcher Ausdruck ist gleich $\tan\alpha$?
++ $\frac{\sin\alpha}{\cos\alpha}$
+- $\frac{\cos\alpha}{\sin\alpha}$
+- $\sin\alpha\cdot\cos\alpha$
+! $\frac{a}{c}:\frac{b}{c}=\frac{a}{b}$.
+X Die Hypotenuse ist $6$ und $\alpha=60^\circ$. Wie lang ist die Ankathete?
++ $3$
+- $3\sqrt3$
+- $12$
+! $\cos 60^\circ=\frac12$ und $6\cdot\frac12=3$.
+FIG 2.3 intro
+FIG 2.5 0
+FIG 2.4 1
+TPL 2:t6
+
+== Seiten und Winkel berechnen
+FROM 3 5
+HOOK Ein Winkel und eine Seite genügen, und das ganze rechtwinklige Dreieck ist bekannt.
+GOAL Du berechnest mit Sinus, Kosinus und Tangens fehlende Seiten und mit ihren Umkehrungen fehlende Winkel.
+T Kennst du im rechtwinkligen Dreieck **eine Seite und einen spitzen Winkel**, kannst du alle anderen Seiten berechnen. Wähle die Formel, in der die bekannte und die gesuchte Seite vorkommen. Dann löst du sie auf.
+T Kennst du **zwei Seiten**, kannst du den Winkel berechnen. Du bildest den Bruch und fragst: Zu welchem Winkel gehört dieser Wert? Das beantworten die Umkehrungen $\sin^{-1}$, $\cos^{-1}$ und $\tan^{-1}$ auf dem Taschenrechner.
+T Der zweite spitze Winkel ist immer $90^\circ$ minus der erste. Denn alle drei Winkel geben zusammen $180^\circ$.
+K Zuerst entscheiden: Welche Seite ist bekannt, welche ist gesucht?
+K Seite gesucht: $\sin$, $\cos$ oder $\tan$. Winkel gesucht: $\sin^{-1}$, $\cos^{-1}$ oder $\tan^{-1}$.
+K Der Taschenrechner muss auf Grad (DEG) stehen, wenn du in Grad rechnest.
+E Seite im Zähler :: $\sin 35^\circ=\frac{a}{9}$, also $a=9\cdot\sin 35^\circ\approx 5{,}16$
+E Seite im Nenner :: $\sin 35^\circ=\frac{4}{c}$, also $c=\frac{4}{\sin 35^\circ}\approx 6{,}97$
+D Arkussinus :: Umkehrung des Sinus; gibt zu einem Verhältnis den Winkel, geschrieben $\arcsin$ oder $\sin^{-1}$
+D Arkustangens :: Umkehrung des Tangens, geschrieben $\arctan$ oder $\tan^{-1}$
+D Steigungswinkel :: Winkel zwischen der Waagrechten und einer schrägen Strecke
+M Katheten aus der Hypotenuse :: a=c\cdot\sin\alpha,\quad b=c\cdot\cos\alpha :: $a$ ist die Gegenkathete, $b$ die Ankathete von $\alpha$.
+M Winkel aus den Katheten :: \alpha=\tan^{-1}\left(\frac{a}{b}\right) :: Gegenkathete durch Ankathete.
+B Wie hoch ist der Baum? :: Der Schatten eines Baums ist $12$ m lang. Die Sonne steht $40^\circ$ hoch. Wie hoch ist der Baum? :: rund $10{,}07$ m
+B> Der Schatten liegt am Winkel an, der Baum liegt gegenüber. Beide kommen im Tangens vor. :: \tan 40^\circ=\frac{h}{12}
+B> Mit $12$ multiplizieren. :: h=12\cdot\tan 40^\circ
+B> Ausrechnen und erst jetzt runden. :: h\approx 10{,}07
+S Eine Seite berechnen
+N Die Hypotenuse ist $c=4$ und $\alpha=30^\circ$. Gesucht ist die Gegenkathete $a$. Passend ist der Sinus: $\sin 30^\circ=\frac{a}{4}$, also $a=4\cdot\frac12=2$.
+N Steht die gesuchte Seite **im Nenner**, wird geteilt: Aus $\cos 60^\circ=\frac{5}{c}$ folgt $c=\frac{5}{\cos 60^\circ}=10$.
+Q Bekannt sind $\alpha$ und die Ankathete $b$. Gesucht ist die Gegenkathete $a$. Was rechnest du?
++ $a=b\cdot\tan\alpha$
+- $a=b\cdot\sin\alpha$
+- $a=\frac{b}{\tan\alpha}$
+! $\tan\alpha=\frac{a}{b}$. Multipliziere mit $b$.
+P# Die Hypotenuse ist $14$ und $\alpha=60^\circ$. Wie lang ist die Ankathete? :: 7 ! $14\cdot\cos 60^\circ=14\cdot\frac12$.
+P# Die Gegenkathete ist $6$ und $\alpha=30^\circ$. Wie lang ist die Hypotenuse? :: 12 ! $c=\frac{6}{\sin 30^\circ}=\frac{6}{0{,}5}$.
+S Einen Winkel berechnen
+N Eine Treppe steigt auf $4$ m Länge am Boden um $3$ m. Dann ist $\tan\alpha=\frac34=0{,}75$.
+N Die Taste **$\tan^{-1}$** macht aus dem Verhältnis den Winkel: $\alpha=\tan^{-1}(0{,}75)\approx 36{,}87^\circ$. Das $-1$ bedeutet hier Umkehrung, nicht Kehrwert.
+Q Gegenkathete $5$, Hypotenuse $10$. Wie gross ist $\alpha$?
++ $30^\circ$
+- $60^\circ$
+- $45^\circ$
+! $\sin\alpha=\frac12$, und $\sin 30^\circ=\frac12$.
+P# Beide Katheten sind $9$ cm lang. Wie gross ist $\alpha$ in Grad? :: 45 ! $\tan\alpha=1$.
+P# Ein spitzer Winkel im rechtwinkligen Dreieck ist $28^\circ$. Wie gross ist der andere spitze Winkel in Grad? :: 62 ! $90-28=62$.
+W Aus der Hypotenuse und $\alpha$ lassen sich beide Katheten berechnen. :: $a=c\cdot\sin\alpha$ und $b=c\cdot\cos\alpha$.
+W $\sin^{-1}(0{,}5)=30^\circ$ :: Denn $\sin 30^\circ=0{,}5$.
+F $\tan^{-1}(2)$ bedeutet $\frac{1}{\tan 2}$. :: Gemeint ist der Winkel, dessen Tangens $2$ ist.
+F Aus $\sin\alpha=\frac{a}{c}$ folgt $c=a\cdot\sin\alpha$. :: $c$ steht im Nenner, also $c=\frac{a}{\sin\alpha}$.
+C Sind beide Katheten bekannt, berechnest du den Winkel mit der Umkehrung des ___. :: Tangens :: Welches Verhältnis braucht keine Hypotenuse?
+O Bringe die Schritte in Ordnung: eine Seite aus Winkel und Seite berechnen :: bekannte und gesuchte Seite vom Winkel aus benennen :: Sinus, Kosinus oder Tangens wählen :: nach der gesuchten Seite auflösen :: ausrechnen und am Schluss runden
+Z Die Hypotenuse $c$ und $\alpha$ sind bekannt. Wie findest du die Ankathete?
++ $c\cdot\cos\alpha$
+- $c\cdot\sin\alpha$
+- $\frac{c}{\cos\alpha}$
+! $\cos\alpha=\frac{b}{c}$, also $b=c\cdot\cos\alpha$.
+X Eine Strasse steigt auf $100$ m waagrechter Strecke um $12$ m. Welche Rechnung gibt den Steigungswinkel?
++ $\tan^{-1}(0{,}12)$
+- $\sin^{-1}(0{,}12)$
+- $\tan(0{,}12)$
+! Gegeben sind Gegenkathete und Ankathete.
+X Ein Seil ist an einem Mast in $20$ m Höhe befestigt und bildet mit dem Boden $60^\circ$. Wie lang ist es?
++ $\frac{20}{\sin 60^\circ}$ m
+- $20\cdot\sin 60^\circ$ m
+- $\frac{20}{\cos 60^\circ}$ m
+! Der Mast liegt gegenüber, das Seil ist die Hypotenuse.
+X Die Ankathete ist $7$ und $\alpha=45^\circ$. Wie lang ist die Gegenkathete?
++ $7$
+- $7\sqrt2$
+- $\frac{7\sqrt2}{2}$
+! $\tan 45^\circ=1$, beide Katheten sind gleich lang.
+X Hypotenuse $2$, Ankathete $\sqrt3$. Wie gross ist $\alpha$?
++ $30^\circ$
+- $45^\circ$
+- $60^\circ$
+! $\cos\alpha=\frac{\sqrt3}{2}$ gehört zu $30^\circ$.
+FIG 2.0 intro
+FIG 2.1 0
+FIG 2.2 1 :: $7$ m hoch auf $4$ m am Boden: Bekannt sind Gegenkathete und Ankathete, gesucht ist $\alpha$.
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h2 2:h4

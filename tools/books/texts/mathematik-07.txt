@@ -1,0 +1,340 @@
+# Ungleichungen lösen | 🚦
+SUM Lineare, quadratische, Bruch- und Betragsungleichungen mit einer Unbekannten lösen und die Lösungsmenge als Intervall schreiben.
+SRC Serlo – Ungleichungen lösen | https://de.serlo.org/mathe/1995/ungleichungen-loesen
+SRC Serlo – Betrag | https://de.serlo.org/mathe/1643/betrag
+LIC CC BY-SA 4.0
+
+== Lineare Ungleichungen
+FROM 1
+HOOK Fast alles geht wie bei Gleichungen. Nur ein Schritt dreht das Zeichen um.
+GOAL Du löst lineare Ungleichungen und schreibst die Lösung als Intervall.
+T Eine **Ungleichung** vergleicht zwei Terme mit $<$, $>$, $\leq$ oder $\geq$. Lösen heisst: alle Zahlen finden, für die sie wahr ist. Das sind meist unendlich viele.
+T Du formst um wie bei einer Gleichung. Addieren, Subtrahieren und Multiplizieren oder Teilen mit einer **positiven** Zahl ändern das Zeichen nicht.
+T Multiplizierst oder teilst du mit einer **negativen** Zahl, dreht sich das Zeichen um. Aus $2<4$ wird mit $-1$ nämlich $-2>-4$.
+T Die Lösungsmenge schreibst du als **Intervall**: $x \leq 4$ ist $]-\infty;4]$. Zeigt die eckige Klammer zur Zahl hin, gehört die Zahl dazu. Zeigt sie weg, gehört sie nicht dazu.
+K Mal oder geteilt durch negativ: Zeichen drehen.
+K $\leq$ und $\geq$: Die Grenze gehört dazu.
+K Bei $\infty$ zeigt die Klammer immer nach aussen.
+E Zeichen drehen :: $-3x<12 \;\;|:(-3)$ gibt $x>-4$.
+D Ungleichung :: Vergleich von zwei Termen mit $<$, $>$, $\leq$ oder $\geq$
+D Intervall :: alle Zahlen zwischen zwei Grenzen; auch ohne Ende, dann mit $\infty$
+D Lösungsmenge :: alle Zahlen, die die Ungleichung wahr machen
+B Mit Drehen :: Löse $3x-7 \leq 5x+1$. :: $L=[-4;\infty[$
+B> $5x$ subtrahieren. :: -2x-7\leq 1
+B> $7$ addieren. :: -2x\leq 8
+B> Durch $-2$ teilen, Zeichen drehen. :: x\geq -4
+B> Als Intervall schreiben. :: L=[-4;\infty[
+S Umformen wie bei Gleichungen
+N Aus $2x-1 \leq 7$ wird $2x \leq 8$ und dann $x \leq 4$. Geteilt wurde durch $2$, also **bleibt das Zeichen**.
+N Mache eine Stichprobe: $3$ ist kleiner als $4$, und $2\cdot 3-1=5 \leq 7$ stimmt.
+Q Was ist die Lösung von $5x+2>17$?
++ $x>3$
+- $x<3$
+- $x>\frac{19}{5}$
+! $5x>15$, geteilt durch $5$.
+P# $4x-9<7$ hat die Lösung $x<g$. Wie gross ist $g$? :: 4 ! $4x<16$.
+P Welches Intervall gehört zu $x<6$?
++ $]-\infty;6[$
+- $]-\infty;6]$
+- $]6;\infty[$
+! $6$ gehört nicht dazu, also zeigt die Klammer weg.
+S Durch eine negative Zahl teilen
+N Mal $-1$ spiegelt die Zahlen an der Null. Was links lag, liegt nachher rechts. Darum **dreht sich das Zeichen**.
+N Du kannst das Drehen vermeiden. Bei $3x>5x+1$ bringst du $3x$ nach rechts: $0>2x+1$, also $-1>2x$ und $x<-\frac{1}{2}$.
+Q Was ist die Lösung von $-4x \geq 20$?
++ $x \leq -5$
+- $x \geq -5$
+- $x \leq 5$
+! Teilen durch $-4$ dreht $\geq$ zu $\leq$.
+P# $6-x>2x$ hat die Lösung $x<g$. Wie gross ist $g$? :: 2 ! $6>3x$, also $x<2$.
+P Jemand löst $-x+3<5$ und schreibt $x<-2$. Was ist falsch?
++ Das Zeichen müsste gedreht sein
+- Die Grenze müsste $2$ sein
+- Die Grenze müsste $-8$ sein
+! $-x<2$, also $x>-2$.
+W $x=4$ erfüllt $x \leq 4$. :: Das Zeichen heisst «kleiner oder gleich».
+W Beim Addieren einer negativen Zahl bleibt das Zeichen gleich. :: Gedreht wird nur beim Multiplizieren und Teilen.
+F $-2x>6$ hat die Lösung $x>-3$. :: Das Zeichen dreht: $x<-3$.
+F Eine lineare Ungleichung hat immer genau eine Lösung. :: Meist sind es unendlich viele.
+C Teilt man durch eine ___ Zahl, dreht sich das Ungleichheitszeichen. :: negative :: Zum Beispiel durch $-1$.
+Z Löse $2(x-3)<4x$.
++ $x>-3$
+- $x<-3$
+- $x>3$
+! $2x-6<4x$, also $-6<2x$.
+Z Welche Zahl gehört zu $[2;5[$?
++ $2$
+- $5$
+- $6$
+! Bei $2$ zeigt die Klammer zur Zahl, bei $5$ weg.
+X Löse $7-3x \leq 1$.
++ $x \geq 2$
+- $x \leq 2$
+- $x \geq -2$
+! $-3x \leq -6$, geteilt durch $-3$.
+X Löse $8x+7 \leq 10x-13$.
++ $[10;\infty[$
+- $]-\infty;10]$
+- $[-10;\infty[$
+! $20 \leq 2x$, also $x \geq 10$.
+X Löse $\frac{x}{-2}>3$.
++ $x<-6$
+- $x>-6$
+- $x<-\frac{3}{2}$
+! Mal $-2$ dreht das Zeichen.
+X Wie viele natürliche Zahlen ab $1$ erfüllen $3x-1<14$?
++ $4$
+- $5$
+- $6$
+! $x<5$, also $1$, $2$, $3$ und $4$.
+FIG 1.0 intro
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:t5 1:t6 1:t7 1:h1 1:h2
+
+== Quadratische Ungleichungen
+FROM 1
+HOOK Die Nullstellen teilen die Zahlengerade in Stücke. In jedem Stück bleibt das Vorzeichen gleich.
+GOAL Du löst quadratische Ungleichungen mit Nullstellen und Vorzeichen.
+T Bei $x^2-x-6>0$ kannst du nicht einfach nach $x$ auflösen. Du fragst stattdessen: Wo ist der Term **positiv**?
+T Zuerst bringst du alles auf eine Seite, sodass rechts $0$ steht. Dann suchst du die Nullstellen. Nur dort kann der Term sein Vorzeichen wechseln.
+T In jedem Abschnitt dazwischen genügt eine **Testzahl**. Oder du schreibst für jeden Faktor die Vorzeichen in eine Tabelle: Plus mal Minus gibt Minus, zwei gleiche Zeichen geben Plus.
+K Rechts muss $0$ stehen.
+K Nullstellen bestimmen, dann jeden Abschnitt prüfen.
+K Bei $\leq$ und $\geq$ gehören die Nullstellen dazu.
+E Mit Testzahl :: $x^2-4<0$: Nullstellen $-2$ und $2$. Für $x=0$ gilt $-4<0$. Also $L=]-2;2[$.
+D Testzahl :: eine beliebige Zahl aus einem Abschnitt, mit der man das Vorzeichen prüft
+D Vorzeichentabelle :: Tabelle mit den Vorzeichen aller Faktoren in jedem Abschnitt
+D Vereinigung :: $A \cup B$, alle Zahlen, die in $A$ oder in $B$ liegen
+B Mit Vorzeichen :: Löse $x^2-x-6>0$. :: $L=]-\infty;-2[\;\cup\;]3;\infty[$
+B> Faktorisieren. :: (x-3)(x+2)>0
+B> Nullstellen ablesen. :: x=-2,\ x=3
+B> Links von $-2$: beide Faktoren negativ. :: (-)\cdot(-)=+
+B> Zwischen $-2$ und $3$. :: (-)\cdot(+)=-
+B> Rechts von $3$: beide positiv. :: (+)\cdot(+)=+
+B> Die Abschnitte mit Plus wählen. :: x<-2 \text{ oder } x>3
+S Nullstellen und Testzahlen
+N Bei $x^2-4x+3 \geq 0$ sind die Nullstellen $1$ und $3$. Testzahlen: $0$ gibt $3$, $2$ gibt $-1$, $4$ gibt $3$.
+N Positiv ist der Term also aussen. Wegen $\geq$ gehören $1$ und $3$ dazu: $x \leq 1$ **oder** $x \geq 3$.
+Q Wo ist $(x-1)(x-5)<0$?
++ zwischen $1$ und $5$
+- links von $1$ und rechts von $5$
+- nur links von $1$
+! Testzahl $3$: $2\cdot(-2)=-4<0$.
+P# $x^2 \leq 49$ hat die Lösung $a \leq x \leq b$. Gib $a$ und $b$ an. :: -7;7 ! $x^2-49 \leq 0$ gilt zwischen den Nullstellen.
+P Jemand löst $x^2>9$ und schreibt $x>3$. Was fehlt?
++ $x<-3$
+- $x>-3$
+- $x=3$
+! Auch $(-4)^2=16$ ist grösser als $9$.
+S Vorzeichentabelle und Sonderfälle
+N In $(x+3)(x-2)$ ist der erste Faktor ab $-3$ positiv, der zweite ab $2$. Zwischen $-3$ und $2$ sind die **Zeichen verschieden**, das Produkt ist negativ.
+N Ohne Nullstelle wechselt das Vorzeichen nie. $x^2+1$ ist immer positiv. Also gilt $x^2+1>0$ für alle $x$ und $x^2+1<0$ für kein $x$.
+N Steht vor $x^2$ ein Minus, multiplizierst du zuerst mit $-1$ und **drehst das Zeichen**.
+Q Was wird aus $-x^2+2x+8>0$ nach dem Multiplizieren mit $-1$?
++ $x^2-2x-8<0$
+- $x^2-2x-8>0$
+- $x^2+2x+8<0$
+! Alle Vorzeichen wechseln, und das Ungleichheitszeichen dreht.
+P# $-x^2+2x+8>0$ hat die Lösung $a<x<b$. Gib $a$ und $b$ an. :: -2;4 ! $x^2-2x-8=(x-4)(x+2)$, negativ dazwischen.
+P Welche Lösungsmenge hat $x^2+5<0$?
++ keine Zahl
+- alle reellen Zahlen
+- alle Zahlen zwischen $-5$ und $5$
+! $x^2+5$ ist mindestens $5$.
+W Das Produkt von zwei negativen Zahlen ist positiv. :: Darum ist $(x-3)(x+2)$ auch links von $-2$ positiv.
+W $(x-4)^2 \geq 0$ gilt für alle $x$. :: Ein Quadrat ist nie negativ.
+F $x^2<16$ hat die Lösung $x<4$. :: Es gilt $-4<x<4$. Für $x=-5$ ist $25$ nicht kleiner als $16$.
+F In $x(x-2)>6$ darf man $x>6$ oder $x-2>6$ schliessen. :: Zuerst muss rechts $0$ stehen.
+C Das Vorzeichen eines quadratischen Terms kann nur an seinen ___ wechseln. :: Nullstellen :: Dort hat der Term den Wert null.
+O Ordne die Schritte :: alles auf eine Seite bringen :: Nullstellen bestimmen :: Vorzeichen in jedem Abschnitt prüfen :: passende Abschnitte als Lösungsmenge schreiben
+Z Löse $x^2-5x+4<0$.
++ $1<x<4$
+- $x<1$ oder $x>4$
+- $-4<x<-1$
+! Nullstellen $1$ und $4$. Testzahl $2$: $4-10+4=-2$.
+X Löse $x^2+x-12 \geq 0$.
++ $x \leq -4$ oder $x \geq 3$
+- $-4 \leq x \leq 3$
+- $x \leq -3$ oder $x \geq 4$
+! $(x+4)(x-3)$ ist aussen positiv.
+X Löse $x^2<6x$.
++ $0<x<6$
+- $x<6$
+- $x<0$ oder $x>6$
+! $x(x-6)<0$ gilt zwischen $0$ und $6$.
+X Für welche $x$ gilt $x^2+2x+1>0$?
++ für alle $x$ ausser $-1$
+- für alle $x$
+- nur für $x>-1$
+! $(x+1)^2$ ist positiv, ausser bei $x=-1$, wo es null ist.
+X Wie viele ganze Zahlen erfüllen $x^2-9<0$?
++ $5$
+- $6$
+- $7$
+! $-3<x<3$: $-2$, $-1$, $0$, $1$ und $2$.
+FIG 2.1 0 :: Die Lösung von $x^2-4x+3 \geq 0$: Volle Punkte heissen, dass $1$ und $3$ dazugehören.
+FIG 2.2 1
+FIG 2.3 intro
+TPL 2:q1 2:q2 2:q3 2:q4 2:q5 2:q6 2:h1
+
+== Bruchungleichungen
+FROM 1
+HOOK Mit dem Nenner multiplizieren ist gefährlich: Er könnte negativ sein.
+GOAL Du löst Ungleichungen mit $x$ im Nenner mit einer Vorzeichentabelle.
+T Bei einer **Bruchungleichung** weisst du nicht, ob der Nenner positiv oder negativ ist. Beim Multiplizieren wüsstest du also nicht, ob das Zeichen dreht.
+T Der sichere Weg: Bringe alles auf eine Seite und schreibe es als **einen Bruch**, mit $0$ auf der anderen Seite. Zähler und Nenner zerlegst du in Faktoren.
+T Nullstellen von Zähler und Nenner teilen die Zahlengerade. In jedem Abschnitt bestimmst du das Vorzeichen des Bruchs. Für Brüche gelten die gleichen Regeln wie für Produkte.
+K Nicht mit einem Term multiplizieren, dessen Vorzeichen du nicht kennst.
+K Nullstellen des Nenners gehören nie zur Lösung.
+K Nullstellen des Zählers gehören bei $\leq$ und $\geq$ dazu.
+E Vorzeichen :: $\frac{x-1}{x+2}>0$: gleiche Zeichen für $x<-2$ oder $x>1$.
+D Bruchungleichung :: Ungleichung mit der Variablen in einem Nenner
+D kritische Stelle :: Nullstelle von Zähler oder Nenner, an der das Vorzeichen wechseln kann
+D Hauptnenner :: kleinster gemeinsamer Nenner aller Brüche
+B Alles auf einen Bruch :: Löse $\frac{2x+1}{x-3}<1$. :: $L=]-4;3[$
+B> $1$ subtrahieren. :: \frac{2x+1}{x-3}-1<0
+B> Auf einen Bruch bringen. :: \frac{2x+1-(x-3)}{x-3}=\frac{x+4}{x-3}<0
+B> Kritische Stellen. :: x=-4,\ x=3
+B> Vorzeichen links, dazwischen, rechts. :: +,\ -,\ +
+B> Abschnitt mit Minus wählen. :: -4<x<3
+S Das Vorzeichen eines Bruchs
+N $\frac{x-4}{x+1}$ hat die kritischen Stellen $4$ und $-1$. Testzahlen: $-2$ gibt $\frac{-6}{-1}=6$, $0$ gibt $-4$, $5$ gibt $\frac{1}{6}$.
+N Der Bruch ist also negativ für $-1<x<4$. Bei $\leq 0$ kommt $x=4$ dazu, **nie** aber $x=-1$.
+Q Wo ist $\frac{x+5}{x-2}>0$?
++ für $x<-5$ oder $x>2$
+- für $-5<x<2$
+- nur für $x>2$
+! Links von $-5$ sind Zähler und Nenner negativ, rechts von $2$ beide positiv.
+P Welche Lösungsmenge hat $\frac{x-6}{x} \leq 0$?
++ $]0;6]$
+- $[0;6]$
+- $]0;6[$
+! $6$ macht den Zähler null und gehört dazu. $0$ macht den Nenner null.
+S Warum nicht einfach multiplizieren?
+N Bei $\frac{1}{x}<2$ gäbe das Multiplizieren mit $x$ die Antwort $1<2x$, also $x>\frac{1}{2}$. Aber $x=-1$ stimmt auch: $-1<2$.
+N Richtig: $\frac{1}{x}-2=\frac{1-2x}{x}<0$. Die Lösung ist $x<0$ **oder** $x>\frac{1}{2}$.
+Q Was ist der erste Schritt bei $\frac{3x}{x+1} \geq 2$?
++ auf beiden Seiten $2$ subtrahieren
+- mit $x+1$ multiplizieren
+- durch $3$ teilen
+! Ziel ist ein einziger Bruch, der mit $0$ verglichen wird.
+P Bei $\frac{3x}{x+1} \geq 2$ subtrahierst du auf beiden Seiten $2$. Was steht dann als ein Bruch da?
++ $\frac{x-2}{x+1} \geq 0$
+- $\frac{x+2}{x+1} \geq 0$
+- $\frac{3x-2}{x+1} \geq 0$
+! $3x-2(x+1)=x-2$.
+P# $\frac{3x}{x+1} \geq 2$ hat die Lösung $x<a$ oder $x \geq b$. Gib $a$ und $b$ an. :: -1;2 ! Gleiche Zeichen links von $-1$ und ab $2$.
+W Ein Bruch ist positiv, wenn Zähler und Nenner das gleiche Vorzeichen haben. :: Auch Minus geteilt durch Minus gibt Plus.
+W $\frac{x-1}{x^2+1}>0$ gilt genau für $x>1$. :: Der Nenner ist immer positiv. Es zählt nur der Zähler.
+F $\frac{1}{x}<1$ gilt nur für $x>1$. :: Es gilt auch für alle negativen $x$.
+F Bei $\frac{x+3}{x-1} \leq 0$ gehört $x=1$ zur Lösung. :: Dort ist der Nenner null.
+C Die Nullstellen des ___ gehören nie zur Lösung. :: Nenners :: Durch null kann man nicht teilen.
+O Ordne die Schritte :: alles auf eine Seite bringen :: zu einem Bruch zusammenfassen :: Nullstellen von Zähler und Nenner bestimmen :: Vorzeichen in jedem Abschnitt prüfen :: Nullstellen des Nenners ausschliessen
+Z Löse $\frac{x}{x-7}<0$.
++ $0<x<7$
+- $x<0$ oder $x>7$
+- $x<7$
+! Nur zwischen $0$ und $7$ haben Zähler und Nenner verschiedene Zeichen.
+X Löse $\frac{5}{x-2}>0$.
++ $x>2$
+- $x<2$
+- $x>-2$
+! Der Zähler ist positiv, also muss auch der Nenner positiv sein.
+X Löse $\frac{x+2}{x-4} \leq 0$.
++ $[-2;4[$
+- $[-2;4]$
+- $]-2;4[$
+! $-2$ gehört dazu, $4$ macht den Nenner null.
+X Löse $\frac{x}{x-1}>2$.
++ $1<x<2$
+- $x<2$
+- $x<1$ oder $x>2$
+! $\frac{x-2(x-1)}{x-1}=\frac{2-x}{x-1}>0$. Testzahl $1{,}5$ gibt $1$.
+X Warum darf man $\frac{2}{x-3}<1$ nicht ohne Weiteres mit $x-3$ multiplizieren?
++ $x-3$ kann negativ sein
+- $x-3$ ist immer negativ
+- Ungleichungen darf man nie multiplizieren
+! Bei negativem $x-3$ müsste das Zeichen drehen.
+TPL 3:b4 3:b5 3:h1
+
+== Betragsungleichungen
+FROM 2 1
+HOOK Der Betrag ist ein Abstand. Damit wird aus der Ungleichung ein Bild auf der Zahlengeraden.
+GOAL Du löst Ungleichungen wie $|x-6|<2$ und $|x+1|>3$.
+T Der **Betrag** $|x|$ ist der Abstand der Zahl $x$ von der Null. Er ist nie negativ: $|4|=4$ und $|-4|=4$.
+T $|x-6|$ ist der Abstand zwischen $x$ und $6$. Darum heisst $|x-6|<2$: $x$ liegt **näher** als $2$ bei der $6$, also zwischen $4$ und $8$.
+T Allgemein gilt für $c>0$: $|T|<c$ bedeutet $-c<T<c$. Und $|T|>c$ bedeutet $T<-c$ **oder** $T>c$.
+K Kleiner: ein Stück in der Mitte.
+K Grösser: zwei Stücke aussen.
+K $|x+1|$ ist der Abstand zu $-1$.
+E Ohne Rechnung :: $|x-10| \leq 3$: höchstens $3$ von $10$ entfernt, also $7 \leq x \leq 13$.
+D Betrag :: Abstand einer Zahl von der Null
+D Betragsungleichung :: Ungleichung, in der die Variable zwischen Betragsstrichen steht
+D Fallunterscheidung :: getrennt rechnen, je nachdem, ob der Term im Betrag negativ ist oder nicht
+M Betrag kleiner als $c$ :: |T|<c \;\Leftrightarrow\; -c<T<c :: Für $c>0$. Beide Bedingungen gelten zugleich.
+M Betrag grösser als $c$ :: |T|>c \;\Leftrightarrow\; T<-c \text{ oder } T>c :: Für $c>0$. Eine der beiden Bedingungen genügt.
+B Betrag mit Faktor :: Löse $|2x-3|<5$. :: $L=]-1;4[$
+B> Als Doppelungleichung schreiben. :: -5<2x-3<5
+B> Überall $3$ addieren. :: -2<2x<8
+B> Überall durch $2$ teilen. :: -1<x<4
+S Abstände auf der Zahlengeraden
+N $|x-6|<2$ hat die Mitte $6$ und den Abstand $2$. Die Grenzen sind $6-2=4$ und $6+2=8$.
+N $|x+1|>3$ schreibst du als $|x-(-1)|>3$. Die **Mitte** ist $-1$. Gesucht sind Zahlen links von $-4$ oder rechts von $2$.
+Q Was ist die Lösung von $|x-5|<4$?
++ $1<x<9$
+- $-9<x<-1$
+- $x<1$ oder $x>9$
+! Mitte $5$, Abstand $4$.
+P# $|x+2| \leq 6$ hat die Lösung $a \leq x \leq b$. Gib $a$ und $b$ an. :: -8;4 ! $-6 \leq x+2 \leq 6$, dann überall $2$ abziehen.
+P Was ist die Lösung von $|x|>7$?
++ $x<-7$ oder $x>7$
+- $-7<x<7$
+- $x>7$
+! Gesucht ist ein Abstand zur Null von mehr als $7$.
+S Wenn rechts auch $x$ steht
+N Bei $|2x+1|<x+5$ gilt dieselbe Regel: $-(x+5)<2x+1<x+5$. Du löst **beide Teile** getrennt.
+N Rechts: $2x+1<x+5$ gibt $x<4$. Links: $-x-5<2x+1$ gibt $-6<3x$, also $x>-2$. Beides zusammen: $-2<x<4$.
+Q Welche zwei Ungleichungen stecken in $|3x-1|<x+7$?
++ $3x-1<x+7$ und $3x-1>-x-7$
+- $3x-1<x+7$ und $3x-1>-x+7$
+- $3x-1<x+7$ oder $3x-1<-x-7$
+! Das Minus gilt für die ganze rechte Seite.
+P# $|3x-1|<x+7$ hat die Lösung $a<x<b$. Gib $a$ und $b$ an. :: -3/2;4 ! $2x<8$ und $4x>-6$.
+P Welche Lösungsmenge hat $|x-3|<-2$?
++ keine Zahl
+- $1<x<5$
+- alle reellen Zahlen
+! Ein Betrag ist nie negativ.
+W $|x+4|$ ist der Abstand zwischen $x$ und $-4$. :: $x+4=x-(-4)$.
+W $|x|>-1$ gilt für alle $x$. :: Ein Betrag ist immer mindestens $0$.
+F $|x|<3$ bedeutet $x<3$. :: Auch $x>-3$ muss gelten.
+F $|x-2|>5$ bedeutet $-3<x<7$. :: Gesucht sind die Zahlen ausserhalb: $x<-3$ oder $x>7$.
+C $|x-8|<1$ gilt für alle Zahlen zwischen $7$ und ___. :: 9 :: Mitte plus Abstand.
+Z Löse $|x+3| \geq 2$.
++ $x \leq -5$ oder $x \geq -1$
+- $-5 \leq x \leq -1$
+- $x \leq 1$ oder $x \geq 5$
+! Mitte $-3$, Abstand mindestens $2$.
+X Löse $|4x|<12$.
++ $-3<x<3$
+- $x<3$
+- $x<-3$ oder $x>3$
+! $-12<4x<12$, geteilt durch $4$.
+X Löse $|2x+1|>7$.
++ $x<-4$ oder $x>3$
+- $-4<x<3$
+- $x<-3$ oder $x>4$
+! $2x+1<-7$ gibt $x<-4$, und $2x+1>7$ gibt $x>3$.
+X Welche Ungleichung beschreibt alle Zahlen zwischen $2$ und $10$?
++ $|x-6|<4$
+- $|x-4|<6$
+- $|x-2|<10$
+! Die Mitte ist $6$, der Abstand zu den Grenzen $4$.
+X Ein Brett soll $50$ cm lang sein, mit höchstens $0{,}5$ cm Abweichung. Was passt für die Länge $x$ in cm?
++ $|x-50| \leq 0{,}5$
+- $|x-0{,}5| \leq 50$
+- $|x-50| \geq 0{,}5$
+! Die Abweichung ist der Abstand zwischen $x$ und $50$.
+FIG 3.3 0
+FIG 3.2 1
+TPL 3:b1 3:b2 3:b3 3:b6 3:h2 3:h4

@@ -1,0 +1,246 @@
+# Ereignisse verknüpfen | 🔗
+SUM Die Ereignisse nicht A, A oder B, A und B bilden und berechnen und unvereinbare von unabhängigen Ereignissen unterscheiden.
+SRC Serlo – Gegenereignis | https://de.serlo.org/mathe/1691/gegenereignis
+SRC Serlo – Verknüpfungen von Mengen | https://de.serlo.org/mathe/2085/verknuepfungen-von-mengen
+SRC Serlo – Unabhängigkeit von Ereignissen | https://de.serlo.org/mathe/1977/unabhaengigkeit-von-ereignissen
+SRC Serlo – Wahrscheinlichkeit | https://de.serlo.org/mathe/1753/wahrscheinlichkeit
+SRC Serlo – Venn-Diagramm | https://de.serlo.org/mathe/2075/venn-diagramm
+LIC CC BY-SA 4.0
+
+== Nicht, oder, und
+FROM 1 2 5
+HOOK Drei kleine Wörter entscheiden, welche Ergebnisse zählen: nicht, oder, und.
+GOAL Du bildest aus Ereignissen $A$ und $B$ die Ereignisse nicht $A$, $A$ oder $B$ sowie $A$ und $B$.
+T Ereignisse sind Mengen von Ergebnissen. Darum kannst du sie wie Mengen verknüpfen. Das **Gegenereignis** $\overline A$ («nicht $A$») enthält alle Ergebnisse, die nicht in $A$ liegen.
+T **«$A$ oder $B$»** schreibst du $A\cup B$. Dazu gehören alle Ergebnisse, die in $A$ oder in $B$ oder in beiden liegen. Das Oder schliesst «beides» also ein.
+T **«$A$ und $B$»** schreibst du $A\cap B$. Dazu gehören nur die Ergebnisse, die in beiden Ereignissen liegen.
+T Haben $A$ und $B$ kein gemeinsames Ergebnis, heissen sie **unvereinbar** oder **disjunkt**. Sie können nie zusammen eintreten.
+K $\overline A$: alles ausser $A$.
+K $A\cup B$: mindestens eines tritt ein.
+K $A\cap B$: beide treten ein.
+K Unvereinbar: $A\cap B=\{\}$.
+E Würfel :: $A=\{2;4;6\}$, $B=\{4;5;6\}$: $A\cup B=\{2;4;5;6\}$, $A\cap B=\{4;6\}$, $\overline A=\{1;3;5\}$
+D Gegenereignis $\overline A$ :: alle Ergebnisse, die nicht zu $A$ gehören; gesprochen «nicht $A$»
+D $A\cup B$ :: $A$ oder $B$: mindestens eines der beiden Ereignisse tritt ein
+D $A\cap B$ :: $A$ und $B$: beide Ereignisse treten ein
+D unvereinbar :: ohne gemeinsames Ergebnis; die Ereignisse können nicht zusammen eintreten; auch disjunkt
+D Venn-Diagramm :: Bild mit Kreisen für Mengen in einem Rechteck für $\Omega$
+M Alles zusammen :: A\cup\overline A=\Omega,\quad A\cap\overline A=\{\} :: Jedes Ergebnis gehört zu genau einem der beiden.
+M Unvereinbar :: A\cap B=\{\} :: $\{\}$ ist die leere Menge.
+S Das Gegenereignis
+N Beim Würfel ist $A=$ «höchstens $4$» $=\{1;2;3;4\}$. Dann ist $\overline A=\{5;6\}$, also «grösser als $4$».
+N Vorsicht bei Wörtern: Das Gegenteil von «mindestens eine Sechs» ist **«keine Sechs»**. Das Gegenteil von «alle sind rot» ist «mindestens eine ist nicht rot».
+Q Was ist das Gegenereignis von «Die Zahl ist mindestens $3$» beim Würfel?
++ $\{1;2\}$
+- $\{1;2;3\}$
+- $\{4;5;6\}$
+! Mindestens $3$ ist $\{3;4;5;6\}$. Übrig bleiben $1$ und $2$.
+P Eine Münze wird dreimal geworfen. Was ist das Gegenteil von «dreimal Kopf»?
++ mindestens einmal Zahl
+- dreimal Zahl
+- genau einmal Zahl
+! Schon eine einzige Zahl genügt, damit es nicht dreimal Kopf ist.
+S Oder und Und
+N Ein Glücksrad hat die Zahlen $1$ bis $10$. $A=$ «durch $3$ teilbar» $=\{3;6;9\}$ und $B=$ «gerade» $=\{2;4;6;8;10\}$.
+N $A\cap B=\{6\}$: Nur die $6$ ist beides. $A\cup B=\{2;3;4;6;8;9;10\}$: Die $6$ kommt **nur einmal** vor.
+Q Beim Würfel ist $A=\{1;2;3\}$ und $B=\{3;4\}$. Was ist $A\cup B$?
++ $\{1;2;3;4\}$
+- $\{3\}$
+- $\{1;2;4\}$
+! Alles, was in mindestens einer Menge liegt, auch die $3$.
+P# $A=\{1;2;5;6;7\}$ und $B=\{2;3;6;8\}$. Wie viele Ergebnisse hat $A\cap B$? :: 2 ! Gemeinsam sind $2$ und $6$.
+P# $A=\{1;2;5;6;7\}$ und $B=\{2;3;6;8\}$. Wie viele Ergebnisse hat $A\cup B$? :: 7 ! $5+4-2=7$: die gemeinsamen nur einmal zählen.
+S Unvereinbar
+N Beim einmaligen Würfeln sind «gerade» und «die Zahl ist $5$» **unvereinbar**. Keine Zahl ist beides.
+N Im Venn-Diagramm überlappen die Kreise dann nicht. $A$ und $\overline A$ sind immer unvereinbar. Umgekehrt sind zwei unvereinbare Ereignisse nicht immer Gegenereignisse.
+Q Welche zwei Ereignisse sind beim einmaligen Würfeln unvereinbar?
++ «kleiner als $3$» und «grösser als $4$»
+- «ungerade» und «grösser als $4$»
+- «gerade» und «durch $3$ teilbar»
+! $\{1;2\}$ und $\{5;6\}$ haben nichts gemeinsam. Die anderen haben $5$ beziehungsweise $6$ gemeinsam.
+P Sind $\{1;2\}$ und $\{5;6\}$ beim Würfel Gegenereignisse?
++ Nein, denn $3$ und $4$ fehlen
+- Ja, denn sie haben nichts gemeinsam
+- Ja, denn beide haben zwei Ergebnisse
+! Ein Ereignis und sein Gegenereignis geben zusammen ganz $\Omega$.
+W Tritt $A\cap B$ ein, dann tritt auch $A\cup B$ ein. :: Wenn beide eintreten, tritt auch mindestens eines ein.
+W $A$ und $\overline A$ sind unvereinbar. :: Kein Ergebnis liegt in beiden.
+F «$A$ oder $B$» bedeutet: genau eines von beiden. :: In der Mathematik ist «beides» eingeschlossen.
+F Das Gegenereignis von «alle» ist «keine». :: Es ist «nicht alle», also mindestens eine fehlt.
+C Ereignisse ohne gemeinsames Ergebnis heissen ___. :: unvereinbar | disjunkt :: Sie können nie zusammen eintreten.
+Z $A=\{2;4\}$ und $B=\{4;6\}$. Was ist $A\cap B$?
++ $\{4\}$
+- $\{2;4;6\}$
+- $\{2;6\}$
+! Nur die $4$ liegt in beiden.
+X Wie heisst das Gegenteil von «mindestens zwei Treffer»?
++ höchstens ein Treffer
+- höchstens zwei Treffer
+- genau zwei Treffer
+! Weniger als zwei, also null oder einer.
+X Ein Kreis $A$ und ein Kreis $B$ überlappen im Venn-Diagramm. Was ist das gemeinsame Stück?
++ $A\cap B$
+- $A\cup B$
+- $\overline A$
+! Dort liegen die Ergebnisse, die zu beiden gehören.
+X Was bedeutet $\overline{A\cup B}$?
++ weder $A$ noch $B$ tritt ein
+- $A$ und $B$ treten beide ein
+- genau eines der beiden tritt ein
+! Es ist das Gegenteil von «mindestens eines tritt ein».
+X $\Omega=\{1;2;\ldots;8\}$ und $A=\{1;4;7\}$. Wie viele Ergebnisse hat $\overline A$?
++ $5$
+- $3$
+- $8$
+! $8-3=5$.
+FIG 1.0 intro
+FIG 1.1 1 :: Beispiel mit $A=\{2;4;6\}$ und $B=\{2;3;5\}$: Oder bedeutet alles, was in mindestens einem Kreis liegt. Die $2$ liegt in beiden, zählt aber nur einmal.
+FIG 1.2 2 :: Unvereinbar: Die beiden Mengen $X=\{4\}$ und $Y=\{1;3\}$ haben kein gemeinsames Element. Die Kreise berühren sich nicht.
+
+== Wahrscheinlichkeiten addieren
+FROM 1 4
+HOOK Wer einfach addiert, zählt manches doppelt. Ein Abzug bringt es in Ordnung.
+GOAL Du berechnest $P(\overline A)$ und $P(A\cup B)$.
+T Weil $A$ und $\overline A$ zusammen alles abdecken, geben ihre Wahrscheinlichkeiten zusammen $1$. Also ist $P(\overline A)=1-P(A)$. Das heisst **Gegenwahrscheinlichkeit** und spart oft viel Rechnen.
+T Für $A$ oder $B$ addierst du. Liegen Ergebnisse in beiden Ereignissen, hast du sie doppelt gezählt. Darum ziehst du den gemeinsamen Teil **einmal ab**: $P(A\cup B)=P(A)+P(B)-P(A\cap B)$.
+T Sind $A$ und $B$ unvereinbar, gibt es keinen gemeinsamen Teil. Dann darfst du einfach addieren.
+K $P(\overline A)=1-P(A)$.
+K Oder: addieren, gemeinsamen Teil einmal abziehen.
+K Unvereinbar: nur addieren.
+E Gegenwahrscheinlichkeit :: $P(\text{Regen})=0{,}3$, also $P(\text{kein Regen})=0{,}7$
+D Gegenwahrscheinlichkeit :: Wahrscheinlichkeit des Gegenereignisses, $1-P(A)$
+D Additionssatz :: Formel für die Wahrscheinlichkeit von $A$ oder $B$
+D gemeinsamer Teil :: die Ergebnisse, die zu $A$ und zu $B$ gehören, also $A\cap B$
+M Gegenwahrscheinlichkeit :: P(\overline A)=1-P(A) :: Gilt immer.
+M Additionssatz :: P(A\cup B)=P(A)+P(B)-P(A\cap B) :: Gilt immer.
+M Unvereinbare Ereignisse :: P(A\cup B)=P(A)+P(B) :: Gilt nur, wenn $A\cap B=\{\}$ ist.
+B Eine Umfrage :: $50\,\%$ haben ein Velo, $40\,\%$ ein ÖV-Abo, $25\,\%$ haben beides. Wie viele haben weder das eine noch das andere? :: $35\,\%$
+B> Mindestens eines, mit dem Additionssatz. :: 0{,}50+0{,}40-0{,}25=0{,}65
+B> Weder noch ist das Gegenteil davon. :: 1-0{,}65=0{,}35
+S Das Gegenteil berechnen
+N Zwei Würfel: Wie wahrscheinlich ist «Summe nicht $10$»? Für $10$ passen $(4;6)$, $(5;5)$ und $(6;4)$, also $P=\frac{3}{36}=\frac{1}{12}$.
+N Das Gegenteil hat die Wahrscheinlichkeit $1-\frac{1}{12}=$ **$\frac{11}{12}$**. Du musst nicht $33$ Paare zählen.
+Q# $P(A)=0{,}38$. Wie gross ist $P(\overline A)$? :: 0.62 ! $1-0{,}38=0{,}62$.
+P# Mit Wahrscheinlichkeit $\frac{5}{8}$ gewinnst du nicht. Wie gross ist die Gewinnwahrscheinlichkeit? :: 3/8 ! $1-\frac58=\frac38$.
+S Oder berechnen
+N Würfel: $A=$ «gerade» mit $P(A)=\frac36$, $B=$ «grösser als $3$» mit $P(B)=\frac36$. Gemeinsam sind $4$ und $6$: $P(A\cap B)=\frac26$.
+N Also $P(A\cup B)=\frac36+\frac36-\frac26=\frac46$. Die Kontrolle stimmt: $\{2;4;5;6\}$ hat **vier** Ergebnisse.
+Q# $P(A)=0{,}6$; $P(B)=0{,}3$; $P(A\cap B)=0{,}1$. Wie gross ist $P(A\cup B)$? :: 0.8 ! $0{,}6+0{,}3-0{,}1=0{,}8$.
+P# $P(A)=0{,}5$; $P(B)=0{,}45$; $P(A\cup B)=0{,}7$. Wie gross ist $P(A\cap B)$? :: 0.25 ! $0{,}95-0{,}7=0{,}25$.
+P $P(A)=0{,}7$ und $P(B)=0{,}6$. Können $A$ und $B$ unvereinbar sein?
++ Nein, die Summe wäre grösser als $1$
+- Ja, wenn das Experiment fair ist
+- Ja, jede zwei Ereignisse können unvereinbar sein
+! Unvereinbar hiesse $P(A\cup B)=1{,}3$. Das ist unmöglich.
+W Sind $A$ und $B$ unvereinbar, ist $P(A\cap B)=0$. :: Sie können nie zusammen eintreten.
+W $P(A\cup B)$ ist nie kleiner als $P(A)$. :: Zu $A$ kommt höchstens noch etwas dazu.
+F $P(A\cup B)=P(A)+P(B)$ gilt immer. :: Nur bei unvereinbaren Ereignissen.
+F $P(\overline A)=-P(A)$ :: Wahrscheinlichkeiten sind nie negativ. Es ist $1-P(A)$.
+C Beim Additionssatz ziehst du den gemeinsamen Teil ab, weil er sonst ___ gezählt wird. :: doppelt | zweimal :: Er steckt in $P(A)$ und auch in $P(B)$.
+Z $A$ und $B$ sind unvereinbar, $P(A)=0{,}2$ und $P(B)=0{,}5$. Wie gross ist $P(A\cup B)$?
++ $0{,}7$
+- $0{,}1$
+- $0{,}6$
+! Kein gemeinsamer Teil, also einfach addieren.
+X $P(A)=40\,\%$, $P(B)=35\,\%$, $P(A\cap B)=15\,\%$. Mit welcher Wahrscheinlichkeit tritt keines von beiden ein?
++ $40\,\%$
+- $25\,\%$
+- $60\,\%$
+! $P(A\cup B)=60\,\%$, das Gegenteil davon ist $40\,\%$.
+X $P(A)=0{,}5$; $P(B)=0{,}4$; $P(A\cap B)=0{,}2$. Wie wahrscheinlich tritt genau eines ein?
++ $0{,}5$
+- $0{,}7$
+- $0{,}9$
+! Nur $A$: $0{,}3$. Nur $B$: $0{,}2$. Zusammen $0{,}5$.
+X Aus $10$ Karten mit den Zahlen $1$ bis $10$ wird eine gezogen. Wie gross ist $P(\text{gerade oder durch }5\text{ teilbar})$?
++ $\frac{6}{10}$
+- $\frac{7}{10}$
+- $\frac{1}{10}$
+! $\{2;4;6;8;10\}$ und $\{5;10\}$: Die $10$ zählt nur einmal.
+X Wann gilt $P(A\cup B)=1$ sicher?
++ Wenn $B$ das Gegenereignis von $A$ ist
+- Wenn $A$ und $B$ unvereinbar sind
+- Wenn $P(A)=P(B)$ ist
+! $A\cup\overline A$ ist ganz $\Omega$.
+FIG 1.3 0
+FIG 1.4 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2
+
+== Unabhängige Ereignisse
+FROM 3 4
+HOOK Unabhängig und unvereinbar werden ständig verwechselt. Dabei schliessen sie sich fast aus.
+GOAL Du prüfst, ob zwei Ereignisse unabhängig sind, und unterscheidest das von unvereinbar.
+T Zwei Ereignisse heissen **unabhängig**, wenn das Eintreten des einen die Wahrscheinlichkeit des anderen nicht ändert. Beispiel: erst würfeln, dann eine Münze werfen. Die Münze weiss nichts vom Würfel.
+T Gerechnet wird mit dem **Produkt**: $A$ und $B$ sind genau dann unabhängig, wenn $P(A\cap B)=P(A)\cdot P(B)$ ist. Stimmt die Gleichung nicht, sind sie **abhängig**.
+T **Unvereinbar** ist etwas anderes: $A$ und $B$ können nicht zusammen eintreten, also $P(A\cap B)=0$. Weisst du dann, dass $A$ eingetreten ist, ist $B$ unmöglich geworden. Das ist eine starke Abhängigkeit.
+T Haben beide Ereignisse eine positive Wahrscheinlichkeit, können sie darum **nicht beides zugleich** sein.
+K Unabhängig: $P(A\cap B)=P(A)\cdot P(B)$.
+K Unvereinbar: $P(A\cap B)=0$.
+K Abhängig heisst nicht, dass eines die Ursache des anderen ist.
+E Zweimal würfeln :: $P(\text{zwei Sechser})=\frac16\cdot\frac16=\frac{1}{36}$
+D unabhängig :: Das Eintreten des einen Ereignisses ändert die Wahrscheinlichkeit des anderen nicht.
+D abhängig :: nicht unabhängig; das Eintreten des einen ändert die Wahrscheinlichkeit des anderen
+D Ursache :: etwas, das etwas anderes bewirkt; das ist mehr als eine Abhängigkeit in den Zahlen
+M Unabhängige Ereignisse :: P(A\cap B)=P(A)\cdot P(B) :: Die Gleichung ist zugleich der Test für die Unabhängigkeit.
+M Oder bei unabhängigen Ereignissen :: P(A\cup B)=P(A)+P(B)-P(A)\cdot P(B) :: Additionssatz mit dem Produkt als gemeinsamem Teil.
+B Unabhängig oder nicht? :: Ein fairer Würfel wird einmal geworfen. $A$: gerade Zahl. $B$: durch $3$ teilbar. Prüfe die Unabhängigkeit. :: $A$ und $B$ sind unabhängig.
+B> Einzelne Wahrscheinlichkeiten. :: P(A)=\frac36=\frac12,\quad P(B)=\frac26=\frac13
+B> Gemeinsamer Teil. :: A\cap B=\{6\},\quad P(A\cap B)=\frac16
+B> Mit dem Produkt vergleichen. :: \frac12\cdot\frac13=\frac16
+S Der Test mit dem Produkt
+N Würfel: $A$ ist «gerade», $B$ ist «mindestens $2$». $P(A)=\frac12$, $P(B)=\frac56$, das Produkt ist $\frac{5}{12}$.
+N $A\cap B=\{2;4;6\}$ hat die Wahrscheinlichkeit $\frac12$. Das ist **nicht** $\frac{5}{12}$, also sind $A$ und $B$ abhängig.
+Q $P(A)=0{,}4$; $P(B)=0{,}5$; $P(A\cap B)=0{,}2$. Was stimmt?
++ $A$ und $B$ sind unabhängig
+- $A$ und $B$ sind abhängig
+- $A$ und $B$ sind unvereinbar
+! $0{,}4\cdot 0{,}5=0{,}2$.
+P# $A$ und $B$ sind unabhängig, $P(A)=0{,}3$ und $P(B)=0{,}6$. Wie gross ist $P(A\cap B)$? :: 0.18 ! $0{,}3\cdot 0{,}6=0{,}18$.
+P# Ein Würfel und eine Münze, beide fair. Wie wahrscheinlich ist «Sechs und Kopf»? :: 1/12 ! $\frac16\cdot\frac12=\frac{1}{12}$.
+S Unabhängig oder unvereinbar
+N Beim einmaligen Würfeln sind «$1$» und «$2$» **unvereinbar**: Beides zugleich geht nicht. Sie sind abhängig, denn $0\neq\frac16\cdot\frac16$.
+N Bei zwei Würfen sind «zuerst $1$» und «danach $2$» **unabhängig**. Beides zugleich geht: $P=\frac{1}{36}$.
+Q $A$ und $B$ sind unvereinbar und haben beide eine positive Wahrscheinlichkeit. Sind sie unabhängig?
++ Nein, denn $P(A\cap B)=0$, aber das Produkt ist grösser als $0$
+- Ja, denn sie haben nichts miteinander zu tun
+- Ja, denn $P(A\cap B)$ ist das Produkt der beiden Wahrscheinlichkeiten
+! Tritt $A$ ein, ist $B$ unmöglich. Das ist Abhängigkeit.
+P# $A$ und $B$ sind unabhängig, $P(A)=0{,}5$ und $P(B)=0{,}4$. Wie gross ist $P(A\cup B)$? :: 0.7 ! $0{,}5+0{,}4-0{,}2=0{,}7$.
+P Eis wird häufiger verkauft, wenn mehr Leute baden. Was folgt daraus?
++ Die Zahlen hängen zusammen, aber Eis ist nicht die Ursache
+- Eis ist die Ursache für das Baden
+- Die beiden Ereignisse sind unabhängig
+! Hinter beidem steckt das warme Wetter.
+W Zwei Würfe mit demselben Würfel sind unabhängig. :: Der Würfel hat kein Gedächtnis.
+W Sind $A$ und $B$ unabhängig, kann trotzdem beides eintreten. :: Die Wahrscheinlichkeit dafür ist $P(A)\cdot P(B)$.
+F Unabhängig bedeutet dasselbe wie unvereinbar. :: Unvereinbar heisst: nie zusammen. Unabhängig heisst: kein Einfluss.
+F $P(A\cap B)=P(A)\cdot P(B)$ gilt für alle Ereignisse. :: Nur für unabhängige.
+C Bei unabhängigen Ereignissen ist $P(A\cap B)$ das ___ der beiden Wahrscheinlichkeiten. :: Produkt :: Ergebnis einer Multiplikation.
+Z Woran erkennst du unvereinbare Ereignisse?
++ $P(A\cap B)=0$
+- $P(A\cap B)=P(A)\cdot P(B)$
+- $P(A\cup B)=0$
+! Die zweite Gleichung ist der Test für unabhängige Ereignisse.
+X $P(A)=0{,}2$; $P(B)=0{,}5$; $P(A\cup B)=0{,}6$. Was stimmt?
++ $A$ und $B$ sind unabhängig
+- $A$ und $B$ sind unvereinbar
+- $A$ und $B$ sind weder das eine noch das andere
+! $P(A\cap B)=0{,}7-0{,}6=0{,}1$ und $0{,}2\cdot 0{,}5=0{,}1$.
+X Zwei Alarmanlagen arbeiten unabhängig und versagen je mit $0{,}1$. Wie wahrscheinlich versagen beide?
++ $0{,}01$
+- $0{,}2$
+- $0{,}1$
+! $0{,}1\cdot 0{,}1=0{,}01$.
+X Würfel: $A=\{1;2;3\}$ und $B=\{3;4\}$. Sind $A$ und $B$ unabhängig?
++ Ja, denn $\frac16=\frac12\cdot\frac13$
+- Nein, denn sie haben die $3$ gemeinsam
+- Nein, denn $\frac12+\frac13$ ist nicht $1$
+! Der Test ist das Produkt, nicht ein gemeinsames Ergebnis.
+X $A$ und $B$ sind unabhängig, $P(A)=0{,}25$ und $P(A\cap B)=0{,}2$. Wie gross ist $P(B)$?
++ $0{,}8$
+- $0{,}05$
+- $0{,}45$
+! $0{,}2:0{,}25=0{,}8$.
+FIG 2.3 0
+FIG 2.0 intro
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h1 2:h2 2:h3

@@ -1,0 +1,241 @@
+# Verteilungen darstellen | 📊
+SUM Eine Verteilung als Stabdiagramm, Kreisdiagramm oder Histogramm darstellen und solche Diagramme richtig lesen.
+SRC Serlo – Kreisdiagramm | https://de.serlo.org/mathe/178914/kreisdiagramm
+SRC Serlo – Wie erstellt man ein Histogramm? | https://de.serlo.org/mathe/242841/wie-erstellt-man-ein-histogramm
+SRC Serlo – Wie wertet man ein Diagramm aus? | https://de.serlo.org/mathe/27334/wie-wertet-man-ein-diagramm-aus
+LIC CC BY-SA 4.0
+
+== Das Stabdiagramm
+FROM 3
+HOOK Eine Tabelle musst du lesen. Ein Diagramm siehst du. Genau darum kann es auch täuschen.
+GOAL Du zeichnest ein Stabdiagramm und erkennst, wann eine Achse täuscht.
+T Eine **Verteilung** sagt, wie oft jeder Merkmalswert vorkommt. Im **Stabdiagramm** bekommt jeder Wert einen Stab. Die Höhe des Stabs ist die Häufigkeit, absolut oder relativ.
+T Auf der waagrechten Achse stehen die Merkmalswerte, auf der senkrechten die Häufigkeiten. Sind die Stäbe breit gezeichnet, sagt man auch **Säulendiagramm**. Die Breite hat keine Bedeutung.
+T Stäbe eignen sich gut für einzelne Werte, zum Beispiel Farben, Noten oder Anzahl Geschwister. Du kannst die **Mengen direkt vergleichen**.
+T Schau immer auf die senkrechte Achse. Beginnt sie nicht bei null, sehen kleine Unterschiede riesig aus.
+K Höhe des Stabs = Häufigkeit.
+K Die Stäbe haben Lücken, denn die Werte sind einzeln.
+K Achse prüfen: Beginnt sie bei null?
+E Vier Stäbe :: $9$-mal Fussball, $6$-mal Reiten, $4$-mal Tanzen, $1$-mal Handball: Stäbe mit den Höhen $9$, $6$, $4$ und $1$
+D Verteilung :: Angabe, wie oft jeder Merkmalswert vorkommt
+D Stabdiagramm :: Diagramm mit einem Stab pro Merkmalswert; die Höhe ist die Häufigkeit
+D Säulendiagramm :: Stabdiagramm mit breit gezeichneten Stäben
+D Legende :: Erklärung der Farben oder Zeichen in einem Diagramm
+D Achse :: Linie mit einer Skala, an der du Werte abliest
+M Höhe bei relativen Häufigkeiten :: h=\frac{H}{n} :: Dann sind alle Höhen zusammen $1$.
+S Zeichnen
+N Bei $20$ Familien zählst du die Kinder: $5$ Familien haben keines, $6$ haben eines, $7$ haben zwei, $2$ haben drei. Waagrecht stehen $0$, $1$, $2$, $3$.
+N Die Stäbe sind $5$, $6$, $7$ und $2$ hoch. Mit relativen Häufigkeiten sind es $0{,}25$; $0{,}30$; $0{,}35$; $0{,}10$. Die **Form** des Diagramms bleibt dieselbe.
+Q Was steht auf der senkrechten Achse eines Stabdiagramms?
++ die Häufigkeit
+- der Merkmalswert
+- der Winkel
+! Die Merkmalswerte stehen waagrecht.
+P# Die Stäbe eines Stabdiagramms mit absoluten Häufigkeiten sind $8$, $11$, $4$ und $7$ hoch. Wie viele Beobachtungen sind es? :: 30 ! $8+11+4+7=30$.
+P# Ein Stab zeigt bei relativen Häufigkeiten die Höhe $0{,}15$. Insgesamt gibt es $40$ Beobachtungen. Wie viele gehören zu diesem Stab? :: 6 ! $0{,}15\cdot 40=6$.
+S Diagramme prüfen
+N Zwei Stäbe stehen für $102$ und $104$. Beginnt die Achse bei $100$, ist der zweite Stab **doppelt so hoch** wie der erste. In Wahrheit ist er nur rund $2\,\%$ grösser.
+N Lies darum zuerst Titel, Achsen und Legende. Erst dann vergleichst du die Höhen.
+Q Bei einem Stabdiagramm beginnt die senkrechte Achse bei $50$. Zwei Stäbe stehen für $60$ und $80$. Was siehst du?
++ Der zweite Stab ist dreimal so hoch
+- Der zweite Stab ist doppelt so hoch
+- Beide Stäbe sind gleich hoch
+! Sichtbar sind $10$ und $30$. Der echte Wert ist aber nur ein Drittel grösser.
+P Wofür eignet sich ein Stabdiagramm am besten?
++ für die Lieblingsfächer einer Klasse
+- für genaue Körpergrössen von $500$ Personen
+- für den Temperaturverlauf eines Tages
+! Lieblingsfächer sind einzelne Werte. Genaue Messwerte kommen meist nur einmal vor, und für Verläufe nimmt man eine Linie.
+W Ein Stabdiagramm mit relativen Häufigkeiten hat dieselbe Form wie das mit absoluten. :: Alle Höhen werden durch dieselbe Zahl $n$ geteilt.
+W Die Breite eines Stabs hat keine Bedeutung. :: Nur die Höhe zeigt die Häufigkeit.
+F Der höchste Stab gehört immer zum grössten Merkmalswert. :: Er gehört zum häufigsten Merkmalswert.
+F Ein Diagramm kann nicht täuschen, wenn alle Zahlen stimmen. :: Eine abgeschnittene Achse übertreibt Unterschiede, obwohl die Zahlen stimmen.
+C Die ___ eines Stabs zeigt die Häufigkeit. :: Höhe | Länge :: Das liest du an der senkrechten Achse ab.
+Z Die relativen Häufigkeiten von vier Stäben sind $0{,}4$; $0{,}3$; $0{,}2$ und $x$. Wie gross ist $x$?
++ $0{,}1$
+- $0{,}9$
+- $0{,}3$
+! Alle zusammen geben $1$.
+X Was ändert sich, wenn die senkrechte Achse erst bei $90$ statt bei $0$ beginnt?
++ Unterschiede wirken grösser
+- Unterschiede wirken kleiner
+- Die Häufigkeiten ändern sich
+! Gezeigt wird nur der obere Teil der Stäbe.
+X Ein Stab mit der absoluten Häufigkeit $12$ gehört zu $n=48$. Wie hoch ist er bei relativen Häufigkeiten?
++ $0{,}25$
+- $0{,}12$
+- $4$
+! $\frac{12}{48}=\frac14$.
+X Was liest du zuerst, wenn du ein Diagramm auswertest?
++ Titel, Achsen und Legende
+- den höchsten Stab
+- den letzten Wert rechts
+! Sonst weisst du nicht, was die Höhen bedeuten.
+X Warum stehen die Stäbe beim Merkmal Lieblingsfarbe mit Lücken nebeneinander?
++ Die Merkmalswerte sind einzeln, dazwischen liegt nichts
+- Die Lücken zeigen fehlende Antworten
+- Die Lücken zeigen den Unterschied der Häufigkeiten
+! Zwischen rot und blau gibt es keinen Wert.
+FIG 1.3 0
+
+== Das Kreisdiagramm
+FROM 1 3
+HOOK Aus Prozenten werden Kuchenstücke. Du musst nur wissen, wie gross der ganze Kuchen ist: $360^\circ$.
+GOAL Du berechnest die Winkel eines Kreisdiagramms und liest Anteile daraus ab.
+T Im **Kreisdiagramm** steht der ganze Kreis für die Gesamtzahl. Jeder Merkmalswert bekommt ein Stück, einen **Sektor**. Je grösser der Anteil, desto grösser der Sektor.
+T Der ganze Kreis hat $360^\circ$. Der Winkel eines Sektors ist also Anteil mal $360^\circ$. Kennst du nur die Anzahl, rechnest du $\frac{\text{Anzahl}}{\text{Gesamtzahl}}\cdot 360^\circ$.
+T Ein Kreisdiagramm zeigt **Anteile** auf einen Blick. Bei vielen kleinen Sektoren wird es unübersichtlich. Genaue Werte kannst du schlecht ablesen.
+K Winkel = Anteil mal $360^\circ$.
+K $1\,\%$ entspricht $3{,}6^\circ$.
+K Alle Winkel zusammen geben $360^\circ$.
+E Ein Viertel :: $25\,\%$ bekommen $0{,}25\cdot 360^\circ=90^\circ$.
+D Kreisdiagramm :: Diagramm, in dem jeder Anteil ein Stück des Kreises ist
+D Sektor :: Stück eines Kreises zwischen zwei Radien, wie ein Kuchenstück
+D Sektorwinkel :: Winkel des Sektors in der Mitte des Kreises
+M Sektorwinkel :: \alpha=\frac{H}{n}\cdot 360^\circ :: $H$ ist die Anzahl, $n$ die Gesamtzahl.
+M Vom Winkel zum Anteil :: h=\frac{\alpha}{360^\circ} :: Mal $100$ gibt Prozent.
+B Alle Winkel berechnen :: $40$ Personen wählen ein Getränk: $18$ Wasser, $12$ Tee, $10$ Saft. Berechne die Sektorwinkel. :: $162^\circ$, $108^\circ$, $90^\circ$
+B> Winkel für eine Person. :: 360^\circ:40=9^\circ
+B> Mit den Anzahlen multiplizieren. :: 18\cdot 9^\circ=162^\circ,\ 12\cdot 9^\circ=108^\circ,\ 10\cdot 9^\circ=90^\circ
+B> Kontrolle. :: 162^\circ+108^\circ+90^\circ=360^\circ
+S Vom Anteil zum Winkel
+N $30\,\%$ bekommen $0{,}3\cdot 360^\circ=108^\circ$. Zeichne einen Radius und trag den Winkel mit dem Geodreieck ab. Beim nächsten Sektor startest du an der neuen Linie.
+N Zur Kontrolle addierst du alle Winkel. Es müssen **genau $360^\circ$** sein, kleine Rundungsfehler ausgenommen.
+Q# Ein Anteil ist $15\,\%$. Wie gross ist der Sektorwinkel in Grad? :: 54 ! $0{,}15\cdot 360=54$.
+P# $7$ von $30$ Personen wählen Blau. Wie gross ist der Sektorwinkel in Grad? :: 84 ! $360:30=12$ und $7\cdot 12=84$.
+P# Ein Kreisdiagramm hat drei Sektoren. Zwei haben $150^\circ$ und $95^\circ$. Wie gross ist der dritte in Grad? :: 115 ! $360-150-95=115$.
+S Vom Winkel zum Anteil
+N Ein Sektor hat $72^\circ$. Der Anteil ist $\frac{72}{360}=0{,}2=20\,\%$.
+N Ist die Gesamtzahl $65$, sind das $0{,}2\cdot 65=$ **$13$ Personen**. Ohne Gesamtzahl kennst du nur den Anteil.
+Q Ein Sektor hat $126^\circ$. Welcher Anteil ist das?
++ $35\,\%$
+- $12{,}6\,\%$
+- $45\,\%$
+! $\frac{126}{360}=0{,}35$.
+P# Bei einer Umfrage mit $120$ Personen hat ein Sektor $60^\circ$. Wie viele Personen sind das? :: 20 ! $\frac{60}{360}=\frac16$ und $120:6=20$.
+P Zwei Kreisdiagramme haben beide einen Sektor von $90^\circ$ für Ja. Was weisst du sicher?
++ Der Anteil Ja ist gleich gross
+- Gleich viele Personen sagten Ja
+- Gleich viele Personen wurden befragt
+! Der Winkel zeigt den Anteil. Die Gesamtzahlen können verschieden sein.
+W Ein Halbkreis steht für $50\,\%$. :: $\frac{180}{360}=0{,}5$.
+W Negative Werte kannst du nicht als Kreisdiagramm zeigen. :: Ein Sektor kann keinen negativen Winkel haben.
+F $20\,\%$ bekommen einen Winkel von $20^\circ$. :: $0{,}2\cdot 360^\circ=72^\circ$.
+F Ein Kreisdiagramm ist bei $30$ Kategorien besonders übersichtlich. :: Viele dünne Sektoren kann man kaum unterscheiden.
+C Alle Sektorwinkel zusammen geben ___ Grad. :: 360 :: Eine ganze Umdrehung.
+O Bringe die Schritte in Ordnung: ein Kreisdiagramm erstellen :: die Gesamtzahl berechnen :: alle Sektorwinkel berechnen :: den Kreis und einen ersten Radius zeichnen :: die Winkel der Reihe nach abtragen :: die Sektoren beschriften
+Z $9$ von $24$ Kindern haben ein Haustier. Wie gross ist der Sektorwinkel?
++ $135^\circ$
+- $9^\circ$
+- $225^\circ$
+! $\frac{9}{24}\cdot 360^\circ=135^\circ$.
+X Welcher Winkel gehört zu $5\,\%$?
++ $18^\circ$
+- $5^\circ$
+- $72^\circ$
+! $0{,}05\cdot 360^\circ=18^\circ$.
+X Ein Sektor mit $40^\circ$ steht für $8$ Personen. Wie viele wurden befragt?
++ $72$
+- $45$
+- $320$
+! $360^\circ:40^\circ=9$ und $9\cdot 8=72$.
+X Wofür eignet sich ein Kreisdiagramm besonders?
++ für Anteile an einem Ganzen
+- für einen Verlauf über viele Jahre
+- für Werte mit verschiedenen Vorzeichen
+! Der ganze Kreis steht für $100\,\%$.
+X Die Winkel dreier Sektoren wurden mit $120^\circ$, $140^\circ$ und $110^\circ$ berechnet. Was stimmt?
++ Mindestens ein Winkel ist falsch
+- Ein vierter Sektor mit $10^\circ$ fehlt
+- Alle Winkel sind richtig
+! Die Summe ist $370^\circ$ und damit zu gross.
+FIG 1.1 0
+FIG 1.5 1 :: Derselbe Anteil $h$, zweimal gezeichnet: Wie viel vom Balken gelb ist, so viel vom ganzen Kreis bekommt der Sektor. :: f_i=>h;f i=>h;\alpha_i=>\alpha;Alpha i=>Alpha
+FIG 1.0 intro
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h4
+
+== Das Histogramm
+FROM 2
+HOOK Bei Messwerten zählt die Fläche, nicht die Höhe. Das ist der Unterschied zum Stabdiagramm.
+GOAL Du teilst Messwerte in Klassen ein und zeichnest ein Histogramm mit der Häufigkeitsdichte.
+T Misst du Grössen, Zeiten oder Gewichte, kommt fast jeder Wert nur einmal vor. Dann fasst du die Werte zu **Klassen** zusammen, zum Beispiel alle Zeiten von $10$ bis unter $20$ Minuten. Du schreibst dafür $[10;20[$ oder $[10,20)$. Die $10$ gehört dazu, die $20$ gehört in die nächste Klasse.
+T Im **Histogramm** steht über jeder Klasse ein Rechteck. Die Rechtecke berühren sich, denn die Klassen schliessen direkt aneinander an.
+T Entscheidend ist die **Fläche** des Rechtecks: Sie ist die Häufigkeit. Die Höhe ist darum Häufigkeit geteilt durch Klassenbreite. Diese Höhe heisst **Häufigkeitsdichte**.
+T Sind alle Klassen gleich breit, darfst du als Höhe auch direkt die Häufigkeit nehmen. Die Form des Diagramms ist dann dieselbe. Bei verschieden breiten Klassen wäre das falsch.
+K Fläche = Häufigkeit.
+K Höhe = Häufigkeit geteilt durch Klassenbreite.
+K Jeder Wert gehört zu genau einer Klasse.
+E Dichte :: Klasse $[20;30[$ mit $15$ Werten: Breite $10$, Höhe $\frac{15}{10}=1{,}5$
+D Klasse :: Bereich, in dem mehrere Messwerte zusammengefasst werden
+D Klassenbreite :: obere Grenze minus untere Grenze der Klasse
+D Histogramm :: Diagramm aus Rechtecken über Klassen; die Fläche zeigt die Häufigkeit
+D Häufigkeitsdichte :: Häufigkeit geteilt durch Klassenbreite, die Höhe des Rechtecks
+D Klassenmitte :: Mittelwert der beiden Klassengrenzen
+M Häufigkeitsdichte :: d=\frac{H}{b} :: $H$ ist die Anzahl in der Klasse, $b$ die Klassenbreite.
+M Relative Häufigkeitsdichte :: d=\frac{h}{b} :: Mit der relativen Häufigkeit $h$. Dann ist die ganze Fläche $1$.
+B Ungleich breite Klassen :: Wartezeiten in Minuten: $[0;5[$ mit $10$ Personen, $[5;10[$ mit $20$, $[10;30[$ mit $20$. Berechne die Höhen. :: $2$; $4$; $1$
+B> Klassenbreiten bestimmen. :: 5,\ 5,\ 20
+B> Anzahl durch Breite teilen. :: \frac{10}{5}=2,\ \frac{20}{5}=4,\ \frac{20}{20}=1
+B> Kontrolle über die Flächen. :: 5\cdot 2+5\cdot 4+20\cdot 1=50
+S Klassen bilden
+N Gemessen wurden $12$, $15$, $17$, $20$, $24$ und $29$ Minuten. In die Klasse $[10;20[$ gehören $12$, $15$ und $17$. Die $20$ gehört zu **$[20;30[$**.
+N Klassen dürfen sich nicht überschneiden, und es darf keine Lücke geben. Auch die erste und die letzte Klasse haben eine feste Grenze.
+Q In welche Klasse gehört der Wert $50$?
++ $[50;60[$
+- $[40;50[$
+- in beide Klassen
+! Die untere Grenze gehört dazu, die obere nicht.
+P# Wie breit ist die Klasse $[35;50[$? :: 15 ! $50-35=15$.
+P# Werte: $3$, $8$, $10$, $12$, $14$, $19$, $20$. Wie viele gehören in die Klasse $[10;20[$? :: 4 ! Es sind $10$, $12$, $14$ und $19$.
+S Die Höhe berechnen
+N In zwei Klassen liegen je $12$ Werte. Die erste ist $4$ breit, die zweite $8$. Die Höhen sind $3$ und $1{,}5$.
+N Gleich viele Werte heisst **gleich grosse Fläche**: $4\cdot 3=12$ und $8\cdot 1{,}5=12$. Das breitere Rechteck ist niedriger.
+Q# In der Klasse $[60;80[$ liegen $30$ Werte. Wie hoch ist das Rechteck im Histogramm mit der Häufigkeitsdichte? :: 1.5 ! $30:20=1{,}5$.
+P# Ein Rechteck ist $15$ breit und $0{,}8$ hoch. Wie viele Werte liegen in der Klasse? :: 12 ! $15\cdot 0{,}8=12$.
+P# Von $50$ Werten liegen $10$ in einer Klasse der Breite $4$. Wie gross ist die relative Häufigkeitsdichte? :: 0.05 ! Die relative Häufigkeit ist $0{,}2$, und $0{,}2:4=0{,}05$.
+S Stabdiagramm oder Histogramm?
+N Einzelne Werte wie Farben oder Noten: **Stabdiagramm** mit Lücken. Messwerte in Klassen: **Histogramm** ohne Lücken.
+N Ein Histogramm zeigt, wo sich die Werte häufen, ob sie weit streuen und ob die Verteilung symmetrisch ist.
+Q Welches Diagramm passt zu den Laufzeiten von $300$ Personen bei einem Stadtlauf?
++ Histogramm
+- Stabdiagramm mit einem Stab pro Zeit
+- Kreisdiagramm mit einem Sektor pro Person
+! Laufzeiten sind Messwerte. Du fasst sie in Klassen zusammen.
+P Zwei Rechtecke eines Histogramms mit Häufigkeitsdichte sind gleich hoch, das zweite ist doppelt so breit. Was bedeutet das?
++ In der zweiten Klasse sind doppelt so viele Werte
+- In beiden Klassen sind gleich viele Werte
+- In der zweiten Klasse sind halb so viele Werte
+! Die Fläche ist doppelt so gross.
+W Mit relativen Häufigkeitsdichten ist die ganze Fläche $1$. :: Die Flächen sind die relativen Häufigkeiten, und die geben zusammen $1$.
+W Bei gleich breiten Klassen zeigt auch die Höhe allein die Häufigkeiten richtig. :: Alle Rechtecke haben dann dieselbe Breite.
+F Im Histogramm stehen zwischen den Rechtecken immer Lücken. :: Benachbarte Klassen schliessen direkt aneinander an.
+F Das höchste Rechteck enthält immer am meisten Werte. :: Ein niedriges, aber breites Rechteck kann mehr Werte enthalten.
+C Im Histogramm zeigt die ___ des Rechtecks die Häufigkeit. :: Fläche :: Breite mal Höhe.
+Z In der Klasse $[0;25[$ liegen $10$ Werte. Wie hoch ist das Rechteck mit der Häufigkeitsdichte?
++ $0{,}4$
+- $10$
+- $2{,}5$
+! $10:25=0{,}4$.
+X Ein Histogramm mit Häufigkeitsdichte hat zwei Klassen: Breite $5$ und Höhe $2$, Breite $20$ und Höhe $1$. Wie viele Werte sind es?
++ $30$
+- $3$
+- $25$
+! $5\cdot 2+20\cdot 1=30$.
+X Warum nimmst du bei ungleich breiten Klassen nicht die Anzahl als Höhe?
++ Breite Klassen würden viel zu gross wirken
+- Die Rechtecke würden sich überschneiden
+- Die Anzahl wäre dann keine ganze Zahl
+! Das Auge vergleicht Flächen. Die Fläche muss zur Häufigkeit passen.
+X Zwei Klassen $[0;10[$ mit $8$ und $[10;20[$ mit $4$ Werten werden zu $[0;20[$ zusammengelegt. Wie hoch ist das neue Rechteck mit Häufigkeitsdichte?
++ $0{,}6$
+- $1{,}2$
+- $12$
+! $12$ Werte auf der Breite $20$.
+X Welche Einteilung ist brauchbar?
++ $[0;10[$, $[10;20[$, $[20;40[$
+- $[0;10]$, $[10;20]$, $[20;30]$
+- $[0;10[$, $[15;20[$, $[20;30[$
+! Jeder Wert braucht genau eine Klasse. Bei der zweiten Einteilung gehören $10$ und $20$ zu zwei Klassen, bei der dritten fehlen Werte zwischen $10$ und $15$.
+FIG 2.0 intro
+FIG 2.3 1 :: Zwei Klassen mit je $12$ Werten: Das rechte Rechteck ist doppelt so breit und darum halb so hoch. :: b_i=>b;n_i=>H
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h1 2:h3

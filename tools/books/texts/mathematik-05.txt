@@ -1,0 +1,261 @@
+# Gleichungen, die auf quadratische führen | 🔄
+SUM Biquadratische Gleichungen, Wurzelgleichungen und Bruchgleichungen auf eine quadratische Gleichung zurückführen und die Lösungen prüfen.
+SRC Serlo – Substitution | https://de.serlo.org/mathe/1857/substitution
+SRC Serlo – Satz vom Nullprodukt | https://de.serlo.org/mathe/55437/satz-vom-nullprodukt
+SRC Serlo – Äquivalenzumformungen | https://de.serlo.org/mathe/1847/aequivalenzumformungen
+SRC Serlo – Maximale Definitionsmenge einer Bruchgleichung | https://de.serlo.org/mathe/47770/maximale-definitionsmenge-einer-bruchgleichung
+LIC CC BY-SA 4.0
+
+== Ersetzen: aus $x^4$ wird $z^2$
+FROM 1 2
+HOOK Ein neuer Buchstabe macht aus einer Gleichung 4. Grades eine quadratische.
+GOAL Du löst Gleichungen wie $x^4-5x^2+4=0$ mit einer Substitution.
+T Eine Gleichung der Form $ax^4+bx^2+c=0$ heisst **biquadratisch**. Sie enthält nur $x^4$, $x^2$ und eine Zahl.
+T Weil $x^4=(x^2)^2$ ist, kannst du $x^2$ durch einen neuen Buchstaben ersetzen: $z=x^2$. Dann steht da $az^2+bz+c=0$, und das ist quadratisch. Dieses Ersetzen heisst **Substitution**.
+T Gesucht ist aber $x$, nicht $z$. Darum gehst du am Schluss zurück: Für jedes gefundene $z$ löst du $x^2=z$. Das ist die **Rücksubstitution**.
+K $z>0$ gibt zwei Lösungen: $x=\sqrt{z}$ und $x=-\sqrt{z}$.
+K $z=0$ gibt nur $x=0$. $z<0$ gibt keine reelle Lösung.
+K Die Rücksubstitution nie vergessen.
+E Rücksubstitution :: $z=9$ oder $z=2$ wird zu $x=\pm 3$ oder $x=\pm\sqrt{2}$.
+D Substitution :: einen Term durch einen neuen Buchstaben ersetzen
+D Rücksubstitution :: für den neuen Buchstaben wieder den alten Term einsetzen und nach $x$ auflösen
+D biquadratische Gleichung :: Gleichung der Form $ax^4+bx^2+c=0$ mit $a \neq 0$
+D Satz vom Nullprodukt :: Ein Produkt ist genau dann null, wenn mindestens ein Faktor null ist.
+B Vier Lösungen :: Löse $x^4-5x^2+4=0$. :: $x=\pm 1$, $x=\pm 2$
+B> Ersetzen. :: z=x^2
+B> Die quadratische Gleichung schreiben. :: z^2-5z+4=0
+B> Mit der Formel oder mit Vieta lösen. :: z_1=1,\ z_2=4
+B> Zurück zu $x$: erstes $z$. :: x^2=1 \Rightarrow x=\pm 1
+B> Zweites $z$. :: x^2=4 \Rightarrow x=\pm 2
+S Ersetzen und zurückgehen
+N Bei $x^4-4x^2+3=0$ gibt $z=x^2$ die Gleichung $z^2-4z+3=0$. Ihre Lösungen sind $z=1$ und $z=3$.
+N Jetzt zurück: $x^2=1$ gibt $x=\pm 1$, und $x^2=3$ gibt $x=\pm\sqrt{3}$. Es sind **vier Lösungen**.
+Q Welche Gleichung entsteht aus $2x^4+5x^2-3=0$ mit $z=x^2$?
++ $2z^2+5z-3=0$
+- $2z^4+5z^2-3=0$
+- $2z+5z-3=0$
+! $x^4=z^2$ und $x^2=z$.
+P# Löse $z^2-10z+9=0$. Gib beide $z$ an. :: 1;9 ! Summe $10$, Produkt $9$.
+P# Löse nun $x^4-10x^2+9=0$. Gib alle Lösungen an. :: 1;-1;3;-3 ! $x^2=1$ oder $x^2=9$.
+S Wenn ein $z$ negativ ist
+N Bei $x^4-x^2-12=0$ sind $z=4$ und $z=-3$ Lösungen in $z$. $x^2=-3$ hat **keine reelle Lösung**, denn ein Quadrat ist nie negativ. Es bleiben $x=\pm 2$.
+N Fehlt die Zahl am Schluss, geht es schneller mit Ausklammern: $x^4-9x^2=x^2(x^2-9)=0$. Nach dem **Satz vom Nullprodukt** ist $x=0$ oder $x=\pm 3$.
+Q Für $z=x^2$ findest du $z_1=-1$ und $z_2=25$. Welche reellen $x$ sind Lösungen?
++ $5$ und $-5$
+- $1$, $-1$, $5$ und $-5$
+- $-1$ und $25$
+! $x^2=-1$ ist unmöglich. $x^2=25$ gibt $\pm 5$.
+P# Löse $x^4-16x^2=0$. Gib alle Lösungen an. :: 0;4;-4 ! $x^2(x^2-16)=0$.
+P Wie viele reelle Lösungen hat $x^4+5x^2+4=0$?
++ keine
+- zwei
+- vier
+! $z=-1$ und $z=-4$ sind beide negativ.
+S Dasselbe mit $e^x$
+N Die Idee klappt immer, wenn ein Term und sein Quadrat vorkommen. In $e^{2x}-6e^x+5=0$ ist $e^{2x}=(e^x)^2$. Mit $z=e^x$ wird daraus $z^2-6z+5=0$, also $z=1$ oder $z=5$.
+N Zurück geht es mit dem **natürlichen Logarithmus** $\ln$: Aus $e^x=z$ folgt $x=\ln(z)$. Also $x=\ln(1)=0$ oder $x=\ln(5)$.
+N $e^x$ ist immer positiv. Ein $z$, das null oder negativ ist, gibt deshalb keine Lösung.
+Q Was setzt du in $e^{2x}+3e^x-4=0$ für $z$?
++ $e^x$
+- $e^{2x}$
+- $2x$
+! Dann ist $e^{2x}=z^2$, und die Gleichung heisst $z^2+3z-4=0$.
+P# Bei $e^{2x}+3e^x-4=0$ gibt $z=e^x$ die Werte $z=1$ und $z=-4$. Welches $x$ ist die Lösung? :: 0 ! $e^x=1$ gibt $x=\ln(1)=0$. $e^x=-4$ ist unmöglich.
+W $x^6-7x^3+6=0$ wird mit $z=x^3$ quadratisch. :: $x^6=(x^3)^2=z^2$.
+W Eine biquadratische Gleichung kann genau zwei reelle Lösungen haben. :: Zum Beispiel, wenn ein $z$ positiv und das andere negativ ist.
+F Aus $z=16$ folgt bei $z=x^2$ nur $x=4$. :: Auch $(-4)^2=16$.
+F Die Lösungen in $z$ sind schon die gesuchten Lösungen. :: Es fehlt die Rücksubstitution.
+C Mit $z=x^2$ wird aus $x^4$ der Term ___. :: z^2 :: $x^4$ ist das Quadrat von $x^2$.
+O Ordne die Schritte :: $z=x^2$ einführen :: die Gleichung in $z$ schreiben :: die quadratische Gleichung lösen :: für jedes $z$ die Gleichung $x^2=z$ lösen
+Z Welche Gleichung ist biquadratisch?
++ $x^4-7x^2+1=0$
+- $x^4-7x+1=0$
+- $x^4-7x^3+x^2=0$
+! Es dürfen nur $x^4$, $x^2$ und eine Zahl vorkommen.
+X Löse $x^4-13x^2+36=0$.
++ $x=\pm 2$, $x=\pm 3$
+- $x=4$, $x=9$
+- $x=2$, $x=3$
+! $z=4$ oder $z=9$, und jedes gibt zwei $x$.
+X Löse $x^4+3x^2-4=0$ in den reellen Zahlen.
++ $x=\pm 1$
+- $x=\pm 1$, $x=\pm 2$
+- $x=1$, $x=-4$
+! $z=1$ oder $z=-4$. Nur $x^2=1$ ist möglich.
+X Löse $x^4-2x^2+1=0$.
++ $x=\pm 1$
+- $x=1$
+- $x=\pm 2$
+! $(z-1)^2=0$ gibt $z=1$, also $x^2=1$.
+X Warum gibt $x^2=-5$ keine reelle Lösung?
++ Quadrate reeller Zahlen sind nie negativ
+- $5$ ist keine Quadratzahl
+- Die Wurzel wäre immer null
+! Positiv mal positiv und negativ mal negativ sind beide positiv.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 2 :: $e^x$ ist immer positiv: Auf der Höhe $3$ gibt es genau eine Stelle, auf der Höhe $-1$ keine. Im Bild steht $t$ statt $z$.
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:t6 1:h1 1:h2
+
+== Wurzelgleichungen
+FROM 3
+HOOK Quadrieren macht die Wurzel weg. Dabei kann aber eine falsche Lösung dazukommen.
+GOAL Du löst Gleichungen mit einer Quadratwurzel und entlarvst Scheinlösungen.
+T In einer **Wurzelgleichung** steht $x$ unter einer Wurzel, zum Beispiel $\sqrt{x+2}=x$. Du willst beide Seiten quadrieren, denn $(\sqrt{T})^2=T$.
+T Zuerst bringst du die Wurzel allein auf eine Seite. Das nennt man **isolieren**. Nach dem Quadrieren bleibt meist eine quadratische Gleichung.
+T Quadrieren ist **keine** Äquivalenzumformung. Aus der falschen Aussage $-1=1$ wird die wahre Aussage $1=1$. So können Zahlen auftauchen, die nur die quadrierte Gleichung lösen. Darum ist die **Probe** hier Pflicht.
+K Isolieren, quadrieren, lösen, Probe.
+K Rechts steht eine Summe? Dann die binomische Formel brauchen: $(x-3)^2=x^2-6x+9$.
+K $\sqrt{\phantom{x}}$ ist nie negativ.
+E Scheinlösung :: $\sqrt{x}=-3$ quadriert gibt $x=9$. Aber $\sqrt{9}=3 \neq -3$. Es gibt keine Lösung.
+D Wurzelgleichung :: Gleichung, in der die Variable unter einer Wurzel steht
+D isolieren :: einen Term allein auf eine Seite bringen
+D Scheinlösung :: Zahl, die nach dem Quadrieren dazukommt, aber die ursprüngliche Gleichung nicht erfüllt
+B Mit Isolieren :: Löse $\sqrt{x+1}+5=x$. :: $x=8$
+B> Wurzel isolieren. :: \sqrt{x+1}=x-5
+B> Beide Seiten quadrieren. :: x+1=x^2-10x+25
+B> Alles auf eine Seite. :: x^2-11x+24=0
+B> Kandidaten bestimmen. :: x=3 \text{ oder } x=8
+B> Probe für $3$: falsch. :: \sqrt{4}+5=7 \neq 3
+B> Probe für $8$: richtig. :: \sqrt{9}+5=8
+S Quadrieren und prüfen
+N Aus $\sqrt{x+2}=x$ wird $x+2=x^2$, also $x^2-x-2=0$. Die **Kandidaten** sind $2$ und $-1$.
+N Probe: $\sqrt{2+2}=2$ stimmt. $\sqrt{-1+2}=1$, aber rechts steht $-1$. Also ist nur $x=2$ eine Lösung.
+Q# Löse $\sqrt{x+5}=4$. :: 11 ! $x+5=16$. Probe: $\sqrt{16}=4$.
+P# Welche zwei Kandidaten liefert $\sqrt{x+6}=x$ nach dem Quadrieren? :: 3;-2 ! $x^2-x-6=0$.
+P Welcher Kandidat ist wirklich eine Lösung von $\sqrt{x+6}=x$?
++ nur $3$
+- nur $-2$
+- beide
+! $\sqrt{9}=3$ stimmt, aber $\sqrt{4}=2 \neq -2$.
+S Zuerst isolieren
+N Quadrierst du $\sqrt{x}+3=x$ sofort, entsteht $x+6\sqrt{x}+9$. Die Wurzel ist noch da. Darum zuerst **isolieren**: $\sqrt{x}=x-3$.
+N Rechts brauchst du die binomische Formel: $x=x^2-6x+9$, also $x^2-7x+9=0$.
+Q Was ist der erste Schritt bei $\sqrt{2x-1}-4=x$?
++ $4$ addieren
+- beide Seiten quadrieren
+- $4$ quadrieren
+! Zuerst steht die Wurzel allein: $\sqrt{2x-1}=x+4$.
+P Was ergibt $(x-4)^2$ beim Quadrieren der rechten Seite?
++ $x^2-8x+16$
+- $x^2-16$
+- $x^2+16$
+! Zweite binomische Formel mit dem Mittelglied $-2\cdot x\cdot 4$.
+P# Löse $\sqrt{x-1}+3=x$. :: 5 ! $x-1=x^2-6x+9$, also $x^2-7x+10=0$ mit $2$ und $5$. Die Probe stimmt nur für $5$.
+W Die Gleichung $\sqrt{x+1}=-2$ hat keine Lösung. :: Eine Quadratwurzel ist nie negativ.
+W Die Probe macht man in der ursprünglichen Gleichung. :: Die quadrierte Gleichung erfüllen auch die Scheinlösungen.
+F $\sqrt{x}=x-2$ wird quadriert zu $x=x^2-4$. :: Richtig ist $x=x^2-4x+4$.
+F Scheinlösungen entstehen nur durch Rechenfehler. :: Sie entstehen auch bei richtiger Rechnung, weil Quadrieren das Vorzeichen verwischt.
+C Das Quadrat von $\sqrt{x+7}$ ist ___. :: x+7 :: Wurzelziehen und Quadrieren heben sich auf.
+O Ordne die Schritte bei einer Wurzelgleichung :: Wurzel isolieren :: beide Seiten quadrieren :: quadratische Gleichung lösen :: Probe für jeden Kandidaten
+Z Löse $\sqrt{3x+1}=5$.
++ $x=8$
+- $x=\frac{4}{3}$
+- $x=26$
+! $3x+1=25$, also $3x=24$.
+X Löse $\sqrt{x+12}=x$.
++ $x=4$
+- $x=4$ und $x=-3$
+- $x=-3$
+! $x^2-x-12=0$ hat $4$ und $-3$. $\sqrt{9}=3 \neq -3$.
+X Löse $\sqrt{2x+3}=x$.
++ $x=3$
+- $x=-1$
+- $x=3$ und $x=-1$
+! $x^2-2x-3=0$. Für $-1$ steht links $1$, rechts $-1$.
+X Warum ist bei Wurzelgleichungen die Probe nötig?
++ Quadrieren kann Lösungen hinzufügen
+- Quadrieren kann Lösungen entfernen
+- Die Lösungsformel gilt nur ungefähr
+! Aus $L=R$ folgt $L^2=R^2$, aber nicht umgekehrt.
+X Wie viele Lösungen hat $\sqrt{x}+4=1$?
++ keine
+- eine, nämlich $9$
+- zwei
+! $\sqrt{x}=-3$ ist unmöglich.
+FIG 2.0 intro
+FIG 2.1 0
+TPL 2:w1 2:w2 2:w3 2:h1
+
+== Bruchgleichungen
+FROM 4
+HOOK Bevor du einen Bruch wegmultiplizierst, musst du wissen, welche Zahlen verboten sind.
+GOAL Du löst Gleichungen mit $x$ im Nenner und beachtest die Definitionsmenge.
+T In einer **Bruchgleichung** steht $x$ in mindestens einem Nenner. Ein Nenner darf nie $0$ sein. Zahlen, die einen Nenner null machen, gehören nicht zur **Definitionsmenge** $D$.
+T Du schreibst $D=\mathbb{R}\setminus\{\dots\}$. $\mathbb{R}$ sind alle reellen Zahlen, der schräge Strich heisst «ohne». In der Klammer stehen die verbotenen Zahlen.
+T Dann multiplizierst du beide Seiten mit dem **Hauptnenner**. Die Brüche verschwinden, und oft bleibt eine quadratische Gleichung. Am Schluss streichst du alle Lösungen, die nicht in $D$ liegen.
+K Zuerst die Definitionsmenge, dann rechnen.
+K Jeden Summanden mit dem Hauptnenner multiplizieren, auch die ohne Bruch.
+K Am Schluss vergleichen: Liegt die Zahl in $D$?
+E Definitionsmenge :: $\frac{3}{x-5}=\frac{x}{x+1}$ hat $D=\mathbb{R}\setminus\{-1;5\}$.
+D Bruchgleichung :: Gleichung mit der Variablen in einem Nenner
+D Definitionsmenge :: alle Zahlen, die man für die Variable einsetzen darf
+D Hauptnenner :: kleinster gemeinsamer Nenner aller Brüche
+B Zwei Brüche :: Löse $\frac{2}{x}+\frac{3}{x+1}=2$. :: $x=2$, $x=-\frac{1}{2}$
+B> Definitionsmenge bestimmen. :: D=\mathbb{R}\setminus\{-1;0\}
+B> Mit dem Hauptnenner $x(x+1)$ multiplizieren. :: 2(x+1)+3x=2x(x+1)
+B> Ausmultiplizieren und ordnen. :: 2x^2-3x-2=0
+B> Mit der Formel lösen. :: x=\frac{3\pm 5}{4}
+B> Beide Zahlen liegen in $D$. :: x_1=2,\ x_2=-\frac{1}{2}
+S Verbotene Zahlen und Hauptnenner
+N Setze jeden Nenner gleich null. Bei $\frac{1}{x^2-4}$ gibt $x^2=4$ **zwei** verbotene Zahlen: $2$ und $-2$.
+N Die Gleichung $x+\frac{6}{x}=5$ hat $D=\mathbb{R}\setminus\{0\}$. Mal $x$: $x^2+6=5x$, also $x^2-5x+6=0$ mit $x=2$ und $x=3$.
+Q Welche Zahlen sind bei $\frac{5}{x-3}+\frac{1}{2x}=4$ verboten?
++ $3$ und $0$
+- $-3$ und $0$
+- $3$ und $2$
+! $x-3=0$ gibt $3$, und $2x=0$ gibt $0$.
+P# Löse $x-\frac{8}{x}=2$. Gib beide Lösungen an. :: 4;-2 ! $x^2-2x-8=0$. Beide Zahlen sind erlaubt.
+P Was ist falsch an: «$\frac{3}{x}+2=x$, mal $x$, gibt $3+2=x^2$»?
++ Aus $2$ müsste $2x$ werden
+- Aus $3$ müsste $3x$ werden
+- Rechts müsste $x$ stehen
+! Jeder Summand wird mit $x$ multipliziert.
+S Wenn eine Lösung wegfällt
+N In $\frac{x^2}{x-2}=\frac{3x-2}{x-2}$ ist $2$ verboten. Mal $(x-2)$: $x^2=3x-2$, also $x^2-3x+2=0$ mit $x=1$ und $x=2$.
+N $x=2$ liegt **nicht in der Definitionsmenge**. Die einzige Lösung ist $x=1$.
+Q $D=\mathbb{R}\setminus\{4\}$, und die Rechnung gibt $x=4$ und $x=-1$. Was ist die Lösung?
++ nur $-1$
+- nur $4$
+- beide Zahlen
+! Für $x=4$ stünde eine Null im Nenner.
+P# Löse $\frac{x^2}{x-3}=\frac{9}{x-3}$. :: -3 ! $x^2=9$ gibt $3$ und $-3$, aber $3$ ist verboten.
+P Wie lautet der Hauptnenner von $\frac{1}{x}$, $\frac{2}{x-1}$ und $3$?
++ $x(x-1)$
+- $x-1$
+- $2x-1$
+! Jeder Nenner muss als Faktor vorkommen.
+W $\frac{x}{x^2+1}=2$ hat keine verbotenen Zahlen. :: $x^2+1$ ist immer mindestens $1$.
+W Der Zähler darf null sein. :: Nur der Nenner nicht.
+F Bei $\frac{4}{x+7}=1$ ist $x=7$ verboten. :: Verboten ist $-7$.
+F Jede Lösung der Gleichung ohne Brüche löst auch die Bruchgleichung. :: Sie muss auch in der Definitionsmenge liegen.
+C Ein Nenner darf nie ___ sein. :: 0 | null :: Durch diese Zahl kann man nicht teilen.
+O Ordne die Schritte bei einer Bruchgleichung :: Definitionsmenge bestimmen :: mit dem Hauptnenner multiplizieren :: die Gleichung ohne Brüche lösen :: verbotene Zahlen streichen
+Z Was bedeutet $D=\mathbb{R}\setminus\{5\}$?
++ alle reellen Zahlen ohne $5$
+- nur die Zahl $5$
+- alle Zahlen kleiner als $5$
+! Der schräge Strich heisst «ohne».
+X Löse $\frac{12}{x}=x+1$.
++ $x=3$ und $x=-4$
+- $x=-3$ und $x=4$
+- $x=3$
+! $12=x^2+x$, also $x^2+x-12=0$. Beide Zahlen sind erlaubt.
+X Löse $\frac{x^2}{x+1}=\frac{1}{x+1}$.
++ $x=1$
+- $x=1$ und $x=-1$
+- $x=-1$
+! $x^2=1$, aber $-1$ macht den Nenner null.
+X Welche Definitionsmenge hat $\frac{2}{x^2-9}=x$?
++ $\mathbb{R}\setminus\{-3;3\}$
+- $\mathbb{R}\setminus\{3\}$
+- $\mathbb{R}\setminus\{9\}$
+! $x^2=9$ hat zwei Lösungen.
+X Was entsteht aus $\frac{1}{x}+\frac{1}{x-2}=1$ nach dem Multiplizieren mit $x(x-2)$?
++ $x-2+x=x^2-2x$
+- $x-2+x=1$
+- $1+1=x^2-2x$
+! Auch die $1$ rechts wird mit $x(x-2)$ multipliziert.
+FIG 3.1 0
+FIG 3.2 1 :: Ein ähnliches Beispiel: Auch $x+\frac{4}{x-2}=\frac{x+2}{x-2}$ führt auf $x^2-3x+2=0$. Linke minus rechte Seite ist die Gerade $x-1$ mit einem Loch bei $x=2$. Null wird sie nur bei $x=1$.
+TPL 3:b1 3:b2 3:b3 3:h1 3:h2

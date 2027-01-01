@@ -1,0 +1,247 @@
+# Zufall und Wahrscheinlichkeit | 🎲
+SUM Zufallsexperiment, Ergebnis und Ereignis unterscheiden und die Wahrscheinlichkeit eines Ereignisses berechnen oder schätzen.
+SRC Serlo – Zufallsexperiment | https://de.serlo.org/mathe/60088/zufallsexperiment
+SRC Serlo – Wahrscheinlichkeit | https://de.serlo.org/mathe/1753/wahrscheinlichkeit
+SRC Serlo – Laplace-Experiment | https://de.serlo.org/mathe/1755/laplace-experiment
+SRC Serlo – Relative Häufigkeit | https://de.serlo.org/mathe/1503/relative-haeufigkeit
+LIC CC BY-SA 4.0
+
+== Zufallsexperiment, Ergebnis, Ereignis
+FROM 1
+HOOK Ergebnis und Ereignis klingen fast gleich. In der Prüfung ist der Unterschied ein sicherer Punkt.
+GOAL Du erklärst Zufallsexperiment, Ergebnis, Ergebnisraum und Ereignis an Beispielen.
+T Ein **Zufallsexperiment** hat drei Eigenschaften: Der Ausgang ist vorher nicht bekannt. Es gibt mindestens zwei mögliche Ausgänge. Du kannst es unter gleichen Bedingungen wiederholen. Ein Würfelwurf ist ein Zufallsexperiment.
+T Ein einzelner möglicher Ausgang heisst **Ergebnis**. Alle Ergebnisse zusammen bilden den **Ergebnisraum** $\Omega$, gesprochen «Omega». Beim Würfel ist $\Omega=\{1;2;3;4;5;6\}$.
+T Ein **Ereignis** ist eine Menge von Ergebnissen, also ein Teil von $\Omega$. «Die Zahl ist ungerade» ist das Ereignis $A=\{1;3;5\}$. Ein Ereignis **tritt ein**, wenn eines seiner Ergebnisse herauskommt.
+K Ergebnis: ein einzelner Ausgang.
+K Ereignis: eine Menge von Ergebnissen.
+K $\Omega$ enthält alle Ergebnisse.
+E Münze und Würfel :: Du wirfst beides. Ein Ergebnis ist $(\text{Kopf};4)$. Insgesamt gibt es $2\cdot 6=12$ Ergebnisse.
+D Zufallsexperiment :: wiederholbarer Versuch mit mindestens zwei möglichen Ausgängen, dessen Ausgang vorher nicht bekannt ist
+D Ergebnis :: ein einzelner möglicher Ausgang eines Zufallsexperiments
+D Ergebnisraum $\Omega$ :: Menge aller möglichen Ergebnisse
+D Ereignis :: Menge von Ergebnissen, also eine Teilmenge von $\Omega$
+D sicheres Ereignis :: Ereignis, das immer eintritt; es enthält alle Ergebnisse
+D unmögliches Ereignis :: Ereignis, das nie eintritt; es enthält kein Ergebnis und heisst $\{\}$ oder $\emptyset$
+M Ergebnisraum beim Würfel :: \Omega=\{1;2;3;4;5;6\} :: Die geschweiften Klammern bedeuten: Menge.
+M Anzahl der Ereignisse :: 2^n :: Bei $n$ Ergebnissen. Jedes Ergebnis gehört zum Ereignis oder nicht, das sind $n$-mal zwei Möglichkeiten.
+S Ist es ein Zufallsexperiment?
+N Eine Münze werfen: Der Ausgang ist offen, es gibt Kopf und Zahl, und du kannst beliebig oft werfen. Das ist ein Zufallsexperiment.
+N Ein Fussballspiel tippen: Der Ausgang ist offen. Aber dasselbe Spiel lässt sich nie **unter gleichen Bedingungen** wiederholen. Nach unserer Definition ist das kein Zufallsexperiment.
+Q Was ist ein Zufallsexperiment?
++ ein Glücksrad drehen
+- die Seiten eines Buchs zählen
+- den Siedepunkt von Wasser auf Meereshöhe messen
+! Nur beim Glücksrad ist der Ausgang offen und zufällig.
+P Ein Würfel hat auf allen Seiten eine $6$. Warum ist der Wurf kein Zufallsexperiment?
++ Es gibt nur ein mögliches Ergebnis
+- Er lässt sich nicht wiederholen
+- Die $6$ kommt auf normalen Würfeln auch vor
+! Es braucht mindestens zwei mögliche Ergebnisse.
+S Ergebnis oder Ereignis?
+N Du würfelst eine $5$. Das **Ergebnis** ist $5$. Eingetreten sind damit viele Ereignisse: «ungerade», «grösser als $4$», «keine $6$».
+N Auch $\{5\}$ ist ein Ereignis. Es enthält ein einziges Ergebnis und heisst **Elementarereignis**.
+Q Du wirfst einen Würfel. Was ist das Ereignis «Die Zahl ist durch $3$ teilbar»?
++ $\{3;6\}$
+- $\{3\}$
+- $\{1;2;3\}$
+! $3$ und $6$ lassen sich ohne Rest durch $3$ teilen.
+P Das Ereignis ist $A=\{2;4;6\}$. Gewürfelt wird eine $4$. Was stimmt?
++ $A$ ist eingetreten
+- $A$ ist nur zu einem Drittel eingetreten
+- $A$ ist nicht eingetreten, denn $2$ und $6$ fehlen
+! Ein einziges passendes Ergebnis genügt.
+P# Ein Glücksrad hat die Felder $1$ bis $9$. Wie viele Ergebnisse gehören zum Ereignis «mindestens $7$»? :: 3 ! $\{7;8;9\}$.
+S Mehrere Würfe
+N Wirfst du zweimal, notierst du Paare. $(2;5)$ heisst: zuerst $2$, dann $5$. Das ist ein anderes Ergebnis als $(5;2)$.
+N Für den ersten Wurf gibt es $6$ Möglichkeiten, zu jeder gibt es $6$ für den zweiten. Also hat $\Omega$ **$36$ Ergebnisse**.
+Q# Du wirfst eine Münze dreimal und notierst die Reihenfolge. Wie viele Ergebnisse gibt es? :: 8 ! $2\cdot 2\cdot 2=8$.
+P# Ein Zufallsexperiment hat $4$ Ergebnisse. Wie viele Ereignisse gibt es, das sichere und das unmögliche mitgezählt? :: 16 ! $2^4=16$.
+P Welche Ergebnisse gehören bei zwei Würfen zum Ereignis «Summe $3$»?
++ $(1;2)$ und $(2;1)$
+- nur $(1;2)$
+- nur $(3;0)$
+! Die Reihenfolge zählt, also sind es zwei Ergebnisse.
+W Das sichere Ereignis ist $\Omega$ selbst. :: Irgendein Ergebnis kommt immer heraus.
+W Mehrere Ereignisse können gleichzeitig eintreten. :: Bei einer $6$ treten «gerade» und «grösser als $4$» ein.
+F Ein Ereignis enthält immer mehrere Ergebnisse. :: Es kann auch nur eines oder gar keines enthalten.
+F $\Omega$ enthält nur die Ergebnisse, die herausgekommen sind. :: $\Omega$ enthält alle möglichen Ergebnisse.
+C Die Menge aller möglichen Ergebnisse heisst ___. :: Ergebnisraum | Ergebnismenge :: Man schreibt dafür $\Omega$.
+Z Du ziehst eine Karte aus acht Karten mit den Zahlen $1$ bis $8$. Was ist ein Ergebnis?
++ $7$
+- $\{1;3;5;7\}$
+- die Zahl ist gerade
+! Ein Ergebnis ist ein einzelner Ausgang. Die beiden anderen sind Ereignisse.
+X Was ist der Unterschied zwischen Ergebnis und Ereignis?
++ Ein Ereignis ist eine Menge von Ergebnissen
+- Ein Ergebnis ist eine Menge von Ereignissen
+- Es gibt keinen, beide Wörter bedeuten dasselbe
+! Das Ergebnis ist der einzelne Ausgang.
+X Ein Tetraeder mit den Zahlen $1$ bis $4$ wird zweimal geworfen. Wie viele Ergebnisse hat $\Omega$?
++ $16$
+- $8$
+- $24$
+! $4\cdot 4=16$.
+X Welches Ereignis ist beim einmaligen Würfeln unmöglich?
++ Die Zahl ist grösser als $6$
+- Die Zahl ist genau $6$
+- Die Zahl ist kleiner als $7$
+! Kein Ergebnis passt. «Kleiner als $7$» ist sogar sicher.
+X Was gehört nicht zur Definition eines Zufallsexperiments?
++ Alle Ausgänge sind gleich wahrscheinlich
+- Es gibt mindestens zwei Ausgänge
+- Es lässt sich wiederholen
+! Auch ein gezinkter Würfel gehört zu einem Zufallsexperiment.
+FIG 1.0 intro
+FIG 1.1 1 :: Das Ereignis $A$ («ungerade») ist der gelbe Teil von $\Omega$. Fällt eine Zahl aus diesem Teil, tritt $A$ ein.
+FIG 1.5 2
+TPL 1:t1 1:t2 1:h1
+
+== Wahrscheinlichkeit durch Abzählen
+FROM 2 3
+HOOK Sind alle Ergebnisse gleich wahrscheinlich, genügt es zu zählen: Was passt? Was ist möglich?
+GOAL Du erklärst $P(A)$ und berechnest Wahrscheinlichkeiten in Laplace-Experimenten.
+T Die **Wahrscheinlichkeit** $P(A)$ ist eine Zahl zwischen $0$ und $1$. Sie sagt, wie sicher das Ereignis $A$ eintritt. $0$ bedeutet unmöglich, $1$ bedeutet sicher.
+T Sind alle Ergebnisse gleich wahrscheinlich, heisst der Versuch **Laplace-Experiment**. Ein fairer Würfel, eine faire Münze und gut gemischte Karten gehören dazu.
+T Dann gilt: $P(A)$ ist die Anzahl der passenden Ergebnisse geteilt durch die Anzahl aller Ergebnisse. Die passenden heissen auch **günstige** Ergebnisse, selbst wenn $A$ etwas Unangenehmes ist.
+K $0\le P(A)\le 1$.
+K Laplace: günstige durch mögliche Ergebnisse.
+K Zuerst prüfen: Sind wirklich alle Ergebnisse gleich wahrscheinlich?
+E Gerade Zahl :: $A=\{2;4;6\}$, also $P(A)=\frac36=\frac12$
+D Wahrscheinlichkeit :: Zahl zwischen $0$ und $1$, die angibt, wie sicher ein Ereignis eintritt
+D Laplace-Experiment :: Zufallsexperiment, bei dem alle Ergebnisse gleich wahrscheinlich sind
+D günstiges Ergebnis :: Ergebnis, das zum betrachteten Ereignis gehört
+D fair :: nicht gezinkt; jede Seite oder jedes Feld ist gleich wahrscheinlich
+M Laplace-Formel :: P(A)=\frac{|A|}{|\Omega|} :: $|A|$ ist die Anzahl der günstigen, $|\Omega|$ die Anzahl aller Ergebnisse.
+M Ein einzelnes Ergebnis :: P(\{\omega\})=\frac{1}{|\Omega|} :: Nur im Laplace-Experiment. $\omega$ steht für irgendein Ergebnis.
+B Augensumme :: Zwei faire Würfel werden geworfen. Wie wahrscheinlich ist die Summe $5$? :: $\frac19$
+B> Alle Ergebnisse zählen. :: |\Omega|=6\cdot 6=36
+B> Günstige Paare aufschreiben. :: (1;4),\ (2;3),\ (3;2),\ (4;1)
+B> Teilen und kürzen. :: P=\frac{4}{36}=\frac19
+S Günstige durch mögliche
+N In einer Urne liegen $3$ rote und $5$ blaue Kugeln, die sich gleich anfühlen. Jede **Kugel** ist gleich wahrscheinlich. Also $P(\text{rot})=\frac38$.
+N Nicht $\frac12$: Zwar gibt es zwei Farben, aber sie sind verschieden oft vertreten.
+Q# Ein fairer Würfel wird geworfen. Wie wahrscheinlich ist eine Zahl kleiner als $3$? :: 1/3 ! $\{1;2\}$, also $\frac26$.
+P# In einer Schachtel liegen $4$ gute und $16$ defekte Lampen. Du greifst blind eine heraus. Wie wahrscheinlich ist sie gut? :: 1/5 ! $\frac{4}{20}=\frac15$.
+P Warum ist die Wahrscheinlichkeit für rot bei $2$ roten und $7$ grünen Kugeln nicht $\frac27$?
++ Im Nenner stehen alle $9$ Kugeln
+- Im Zähler stehen die grünen Kugeln
+- Die Wahrscheinlichkeit muss $\frac12$ sein
+! $P(\text{rot})=\frac{2}{2+7}=\frac29$.
+S Vorsicht bei Summen
+N Bei zwei Würfeln gibt es die Summen $2$ bis $12$. Diese elf Summen sind **nicht gleich wahrscheinlich**. Für $2$ passt nur $(1;1)$, für $7$ passen sechs Paare.
+N Zähl darum immer die $36$ Paare, nicht die Summen: $P(\text{Summe }7)=\frac{6}{36}=\frac16$.
+Q# Zwei faire Würfel: Wie wahrscheinlich ist die Summe $4$? :: 1/12 ! $(1;3)$, $(2;2)$, $(3;1)$: $\frac{3}{36}$.
+P Zwei faire Münzen werden geworfen. Wie wahrscheinlich ist genau einmal Kopf?
++ $\frac12$
+- $\frac13$
+- $\frac14$
+! Vier gleich wahrscheinliche Ergebnisse: KK, KZ, ZK, ZZ. Zwei davon passen.
+W $P(A)=1{,}2$ ist sicher falsch gerechnet. :: Wahrscheinlichkeiten liegen zwischen $0$ und $1$.
+W Bei einem fairen Würfel sind $1$ und $6$ gleich wahrscheinlich. :: Beide haben die Wahrscheinlichkeit $\frac16$.
+F Die Laplace-Formel gilt für jedes Zufallsexperiment. :: Alle Ergebnisse müssen gleich wahrscheinlich sein.
+F Nach fünf Würfen ohne $6$ ist die $6$ beim nächsten Wurf wahrscheinlicher. :: Der Würfel hat kein Gedächtnis. Es bleibt bei $\frac16$.
+C Ein Versuch, bei dem alle Ergebnisse gleich wahrscheinlich sind, heisst ___-Experiment. :: Laplace :: Der Name eines französischen Mathematikers.
+Z Ein faires Glücksrad hat $12$ gleiche Felder, $3$ gewinnen. Wie gross ist $P(\text{Gewinn})$?
++ $\frac14$
+- $\frac13$
+- $3$
+! $\frac{3}{12}=\frac14$.
+X Zwei faire Würfel: Welche Summe ist am wahrscheinlichsten?
++ $7$
+- $6$
+- $12$
+! Für $7$ gibt es sechs Paare, für $6$ nur fünf.
+X In einer Urne liegen $6$ rote, $3$ blaue und $11$ grüne Kugeln. Wie gross ist $P(\text{nicht grün})$?
++ $\frac{9}{20}$
+- $\frac{11}{20}$
+- $\frac{9}{11}$
+! $6+3=9$ günstige von $20$.
+X Was bedeutet $P(A)=0$?
++ $A$ kann nicht eintreten
+- $A$ tritt sicher ein
+- $A$ und sein Gegenteil sind gleich wahrscheinlich
+! Gemeint ist ein Ereignis ohne günstiges Ergebnis.
+X Wann darfst du günstige durch mögliche Ergebnisse teilen?
++ Wenn alle Ergebnisse gleich wahrscheinlich sind
+- Wenn es höchstens sechs Ergebnisse gibt
+- Wenn der Versuch zum ersten Mal läuft
+! Das ist die Bedingung für ein Laplace-Experiment.
+FIG 2.3 0
+FIG 2.0 1
+FIG 2.4 intro
+TPL 2:t4 2:t5 2:t6 2:t7 2:h3
+
+== Ungleiche Wahrscheinlichkeiten
+FROM 2 4
+HOOK Eine Reisszwecke landet auf dem Kopf oder auf der Seite. Zählen hilft hier nicht. Was dann?
+GOAL Du rechnest mit ungleich wahrscheinlichen Ergebnissen und schätzt Wahrscheinlichkeiten mit relativen Häufigkeiten.
+T Viele Versuche sind keine Laplace-Experimente, zum Beispiel ein gezinkter Würfel. Dann hat jedes Ergebnis seine **eigene** Wahrscheinlichkeit. Alle zusammen geben immer $1$.
+T Die Wahrscheinlichkeit eines Ereignisses ist die **Summe** der Wahrscheinlichkeiten seiner Ergebnisse.
+T Oft kennst du die Wahrscheinlichkeit gar nicht. Dann wiederholst du den Versuch sehr oft und nimmst die relative Häufigkeit als **Schätzwert**. Die Erfahrung zeigt: Bei vielen Wiederholungen pendelt sie sich ein. Das heisst **empirisches Gesetz der grossen Zahlen**.
+K Alle Ergebnisse zusammen: Wahrscheinlichkeit $1$.
+K $P(A)$ = Summe der Wahrscheinlichkeiten in $A$.
+K Viele Versuche: Die relative Häufigkeit schätzt $P(A)$.
+E Glücksrad :: $P(\{1\})=0{,}2$; $P(\{2\})=0{,}3$; $P(\{3\})=0{,}5$: $P(\{1;3\})=0{,}2+0{,}5=0{,}7$
+D gezinkt :: so verändert, dass nicht alle Seiten gleich wahrscheinlich sind
+D empirisch :: auf Erfahrung oder Beobachtung beruhend
+D Gesetz der grossen Zahlen :: Bei sehr vielen Wiederholungen liegt die relative Häufigkeit meist nahe bei der Wahrscheinlichkeit.
+D Schätzwert :: Zahl, die einen unbekannten Wert ungefähr angibt
+M Alle Ergebnisse zusammen :: P(\Omega)=1 :: Irgendein Ergebnis kommt immer heraus.
+M Ereignis mit mehreren Ergebnissen :: P(\{a;b;c\})=P(\{a\})+P(\{b\})+P(\{c\}) :: Gilt auch, wenn die Ergebnisse ungleich wahrscheinlich sind.
+B Ein gezinkter Würfel :: Die $6$ ist dreimal so wahrscheinlich wie jede andere Zahl. Wie gross ist $P(\{6\})$? :: $\frac38$
+B> Die Wahrscheinlichkeit der $1$ heisst $p$. Dann hat die $6$ die Wahrscheinlichkeit $3p$. :: 5p+3p=1
+B> Nach $p$ auflösen. :: p=\frac18
+B> Mal drei. :: P(\{6\})=3p=\frac38
+S Addieren statt zählen
+N Ein Versuch hat die Ergebnisse $a$, $b$, $c$ und $d$ mit den Wahrscheinlichkeiten $0{,}1$; $0{,}4$; $0{,}2$ und $0{,}3$. Kontrolle: Die Summe ist $1$.
+N Für $A=\{a;c\}$ ist $P(A)=0{,}1+0{,}2=0{,}3$. **Zwei von vier** wäre $0{,}5$ und damit falsch.
+Q# $P(\{1\})=0{,}25$ und $P(\{2\})=0{,}35$. Sonst gibt es nur noch das Ergebnis $3$. Wie gross ist $P(\{3\})$? :: 0.4 ! $1-0{,}25-0{,}35=0{,}4$.
+P# Ein Versuch hat nur die Ergebnisse $1$, $2$ und $3$. Es ist $P(\{1\})=0{,}3$ und $P(\{2\})=0{,}35$. Wie gross ist $P(\{1;3\})$? :: 0.65 ! $P(\{3\})=1-0{,}3-0{,}35=0{,}35$, also $0{,}3+0{,}35=0{,}65$.
+S Schätzen mit vielen Versuchen
+N Eine Reisszwecke wird $1000$-mal geworfen und landet $620$-mal auf dem Kopf. Die relative Häufigkeit ist $0{,}62$. Also schätzt du: **$P(\text{Kopf})\approx 0{,}62$**.
+N Bei nur $5$ Würfen wäre das unsicher. Ein einziger Wurf mehr oder weniger verändert den Anteil schon um $20$ Prozentpunkte.
+Q Welche Versuchsreihe gibt die beste Schätzung?
++ $5000$ Würfe
+- $50$ Würfe
+- $5$ Würfe
+! Je mehr Versuche, desto weniger schwankt die relative Häufigkeit.
+P# Von $400$ Würfen mit einem Kronkorken lagen $148$ mit der Öffnung nach oben. Schätze die Wahrscheinlichkeit dafür. :: 148/400 ! $148:400=0{,}37$.
+P Ein Würfel zeigt in $6000$ Würfen $1900$-mal die $6$. Was vermutest du?
++ Der Würfel ist gezinkt
+- Der Würfel ist fair
+- Die nächsten Würfe zeigen seltener eine $6$
+! Erwartet wären rund $1000$. Die relative Häufigkeit $0{,}32$ liegt weit von $\frac16$ weg.
+W Auch bei einem fairen Würfel sind in $60$ Würfen selten genau zehn Sechser. :: Die relative Häufigkeit schwankt zufällig um $\frac16$.
+W Bei einem gezinkten Würfel ist die Summe aller Wahrscheinlichkeiten auch $1$. :: Das gilt für jedes Zufallsexperiment.
+F Zwei mögliche Ergebnisse haben immer je die Wahrscheinlichkeit $\frac12$. :: Eine Reisszwecke landet nicht gleich oft auf dem Kopf und auf der Seite.
+F Die relative Häufigkeit ist immer genau gleich der Wahrscheinlichkeit. :: Sie ist ein Schätzwert und schwankt.
+C Die Wahrscheinlichkeiten aller Ergebnisse geben zusammen ___. :: 1 | 100% | 100 % :: Irgendetwas passiert sicher.
+Z $P(\{a\})=0{,}5$; $P(\{b\})=0{,}2$; $P(\{c\})=0{,}3$. Wie gross ist $P(\{b;c\})$?
++ $0{,}5$
+- $0{,}06$
+- $\frac23$
+! $0{,}2+0{,}3$. Zwei von drei zu rechnen wäre falsch.
+X Bei einem gezinkten Würfel ist $P(\{6\})=0{,}5$. Die übrigen Zahlen sind gleich wahrscheinlich. Wie gross ist $P(\{1\})$?
++ $0{,}1$
+- $\frac16$
+- $0{,}5$
+! Für fünf Zahlen bleibt $0{,}5$, also je $0{,}1$.
+X Was sagt das Gesetz der grossen Zahlen?
++ Die relative Häufigkeit nähert sich bei vielen Versuchen einem festen Wert
+- Nach vielen Misserfolgen muss bald ein Erfolg kommen
+- Jedes Ergebnis kommt bei vielen Versuchen gleich oft vor
+! Für den nächsten einzelnen Versuch sagt es nichts.
+X In $250$ Versuchen tritt $A$ genau $90$-mal ein. Wie lautet der Schätzwert für $P(A)$?
++ $0{,}36$
+- $0{,}90$
+- $0{,}64$
+! $90:250=0{,}36$.
+X Ein Versuch hat drei Ergebnisse. Welche Wahrscheinlichkeiten sind möglich?
++ $0{,}6$; $0{,}3$; $0{,}1$
+- $0{,}5$; $0{,}4$; $0{,}2$
+- $0{,}7$; $0{,}5$; $-0{,}2$
+! Die Summe muss $1$ sein, und kein Wert darf negativ sein.
+FIG 2.2 0
+FIG 2.5 intro
+TPL 2:t8 2:h1 2:h4

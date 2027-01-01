@@ -4,7 +4,7 @@
   "mathematik-01": {
    "level": 1,
    "after": [],
-   "minutes": 155
+   "minutes": 93
   },
   "mathematik-02": {
    "level": 2,
@@ -18,14 +18,14 @@
    "after": [
     "mathematik-02"
    ],
-   "minutes": 122
+   "minutes": 100
   },
   "mathematik-05": {
    "level": 3,
    "after": [
     "mathematik-02"
    ],
-   "minutes": 202
+   "minutes": 114
   },
   "mathematik-06": {
    "level": 3,
@@ -33,28 +33,28 @@
     "mathematik-02",
     "mathematik-04"
    ],
-   "minutes": 74
+   "minutes": 77
   },
   "mathematik-07": {
    "level": 2,
    "after": [
     "mathematik-01"
    ],
-   "minutes": 173
+   "minutes": 128
   },
   "mathematik-16": {
    "level": 1,
    "after": [
     "mathematik-01"
    ],
-   "minutes": 107
+   "minutes": 80
   },
   "mathematik-17": {
    "level": 2,
    "after": [
     "mathematik-16"
    ],
-   "minutes": 139
+   "minutes": 97
   },
   "mathematik-19": {
    "level": 2,
@@ -62,40 +62,40 @@
     "mathematik-16",
     "mathematik-17"
    ],
-   "minutes": 117
+   "minutes": 97
   },
   "mathematik-55": {
    "level": 1,
    "after": [],
-   "minutes": 98
+   "minutes": 82
   },
   "mathematik-56": {
    "level": 2,
    "after": [
     "mathematik-55"
    ],
-   "minutes": 73
+   "minutes": 57
   },
   "mathematik-57": {
    "level": 2,
    "after": [
     "mathematik-56"
    ],
-   "minutes": 105
+   "minutes": 95
   },
   "mathematik-59": {
    "level": 3,
    "after": [
     "mathematik-57"
    ],
-   "minutes": 66
+   "minutes": 86
   },
   "mathematik-61": {
    "level": 3,
    "after": [
     "mathematik-57"
    ],
-   "minutes": 118
+   "minutes": 113
   },
   "mathematik-63": {
    "level": 3,
@@ -103,52 +103,52 @@
     "mathematik-55",
     "mathematik-56"
    ],
-   "minutes": 127
+   "minutes": 114
   },
   "mathematik-96": {
    "level": 1,
    "after": [],
-   "minutes": 44
+   "minutes": 61
   },
   "mathematik-97": {
    "level": 1,
    "after": [
     "mathematik-96"
    ],
-   "minutes": 86
+   "minutes": 63
   },
   "mathematik-98": {
    "level": 2,
    "after": [
     "mathematik-97"
    ],
-   "minutes": 113
+   "minutes": 129
   },
   "mathematik-101": {
    "level": 1,
    "after": [],
-   "minutes": 94
+   "minutes": 80
   },
   "mathematik-102": {
    "level": 2,
    "after": [
     "mathematik-101"
    ],
-   "minutes": 126
+   "minutes": 75
   },
   "mathematik-106": {
    "level": 3,
    "after": [
     "mathematik-102"
    ],
-   "minutes": 78
+   "minutes": 116
   },
   "mathematik-104": {
    "level": 3,
    "after": [
     "mathematik-106"
    ],
-   "minutes": 150
+   "minutes": 116
   },
   "mathematik-65": {
    "level": 1,
@@ -273,7 +273,7 @@
    "after": [
     "mathematik-16"
    ],
-   "minutes": 143
+   "minutes": 78
   },
   "mathematik-29": {
    "level": 3,
@@ -281,14 +281,14 @@
     "mathematik-26",
     "mathematik-04"
    ],
-   "minutes": 135
+   "minutes": 86
   },
   "mathematik-30": {
    "level": 3,
    "after": [
     "mathematik-29"
    ],
-   "minutes": 162,
+   "minutes": 111,
    "prep": [
     2
    ]
@@ -355,7 +355,7 @@
     "mathematik-41",
     "mathematik-30"
    ],
-   "minutes": 90
+   "minutes": 97
   },
   "mathematik-45": {
    "level": 3,

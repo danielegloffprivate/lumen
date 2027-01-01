@@ -1,0 +1,279 @@
+# Polynome zweiten Grades faktorisieren | 🧩
+SUM Quadratische Terme als Produkt schreiben: ausklammern, binomische Formeln rückwärts, Satz von Vieta und Nullstellen.
+SRC Serlo – Faktorisieren | https://de.serlo.org/mathe/1605/faktorisieren
+SRC Serlo – Ausklammern | https://de.serlo.org/mathe/51468/ausklammern
+SRC Serlo – Binomische Formeln | https://de.serlo.org/mathe/1499/binomische-formeln
+SRC Serlo – Satz von Vieta | https://de.serlo.org/mathe/1607/satz-von-vieta
+SRC Serlo – Nullstellenform | https://de.serlo.org/mathe/99497/nullstellenform
+LIC CC BY-SA 4.0
+
+== Ausklammern und binomische Formeln rückwärts
+FROM 1 2 3
+HOOK Aus einer Summe wird ein Produkt. Das hilft beim Kürzen und beim Lösen von Gleichungen.
+GOAL Du faktorisierst quadratische Terme durch Ausklammern und mit den binomischen Formeln.
+T Ein **Polynom zweiten Grades** ist ein Term $ax^2+bx+c$ mit $a \neq 0$. **Faktorisieren** heisst: die Summe als Produkt schreiben.
+T Der erste Schritt ist immer **Ausklammern**. Du suchst den grössten Faktor, der in jedem Summanden steckt, schreibst ihn vor eine Klammer und teilst jeden Summanden durch ihn.
+T Danach prüfst du, ob eine **binomische Formel** passt. Bei drei Summanden kommen die erste und die zweite in Frage, bei zwei Summanden mit einem Minus dazwischen die dritte.
+T Zur Kontrolle multiplizierst du aus. Es muss wieder der Anfangsterm herauskommen.
+K Zuerst ausklammern, dann eine binomische Formel suchen.
+K Drei Summanden: zwei Quadrate finden und das Mittelglied $2ab$ prüfen.
+K $a^2+b^2$ mit Plus passt zu keiner binomischen Formel.
+E Beides nacheinander :: $3x^2-12=3(x^2-4)=3(x+2)(x-2)$
+D Faktorisieren :: eine Summe oder Differenz in ein Produkt verwandeln
+D Ausklammern :: einen gemeinsamen Faktor aller Summanden vor eine Klammer schreiben
+D Mittelglied :: das Glied $2ab$ in den ersten beiden binomischen Formeln
+M Erste binomische Formel :: a^2+2ab+b^2=(a+b)^2 :: Rückwärts gelesen macht sie aus drei Summanden ein Quadrat.
+M Zweite binomische Formel :: a^2-2ab+b^2=(a-b)^2 :: Nur das Mittelglied hat ein Minus.
+M Dritte binomische Formel :: a^2-b^2=(a+b)(a-b) :: Für die Differenz von zwei Quadraten.
+B Vollständig faktorisieren :: Faktorisiere $2x^2-20x+50$. :: $2(x-5)^2$
+B> Grössten gemeinsamen Faktor ausklammern. :: 2(x^2-10x+25)
+B> Zwei Quadrate erkennen. :: x^2 \text{ und } 25=5^2
+B> Mittelglied prüfen. :: 2\cdot x\cdot 5=10x
+B> Minus vor dem Mittelglied: zweite binomische Formel. :: 2(x-5)^2
+S Ausklammern
+N In $6x^2+15x$ sind beide Zahlen durch $3$ teilbar, und $x$ kommt in beiden Summanden vor. Der **grösste gemeinsame Faktor** ist $3x$.
+N Teilen: $6x^2:3x=2x$ und $15x:3x=5$. Also $6x^2+15x=3x(2x+5)$.
+Q Wie heisst $8x^2-4x$ so weit wie möglich ausgeklammert?
++ $4x(2x-1)$
+- $4x(2x-4)$
+- $4x(2x-0)$
+! $4x:4x=1$, nicht $0$. In der Klammer bleibt also eine $1$.
+P# Welche Zahl steht hinter dem Plus in $10x^2+35x=5x(2x+\dots)$? :: 7 ! $35x:5x=7$.
+P Was ist $-3x^2+12x$ faktorisiert?
++ $-3x(x-4)$
+- $-3x(x+4)$
+- $3x(x-4)$
+! $12x:(-3x)=-4$. Ausmultipliziert: $-3x^2+12x$.
+S Drei Summanden
+N In $x^2+14x+49$ sind $x^2$ und $49=7^2$ **Quadrate**. Das Mittelglied muss $2\cdot x\cdot 7=14x$ sein. Es passt: $(x+7)^2$.
+N Bei $9x^2-12x+4$ sind die Quadrate $(3x)^2$ und $2^2$. Mittelglied: $2\cdot 3x\cdot 2=12x$. Also $(3x-2)^2$.
+N Bei $x^2+5x+9$ müsste das Mittelglied $6x$ sein. Hier passt keine binomische Formel.
+Q Was ist $x^2-16x+64$ faktorisiert?
++ $(x-8)^2$
+- $(x+8)^2$
+- $(x+8)(x-8)$
+! Mittelglied $2\cdot x\cdot 8=16x$, mit Minus davor.
+P# Welche positive Zahl fehlt vor dem $x$, damit $25x^2+\dots x+1$ ein Quadrat $(5x+1)^2$ ist? :: 10 ! $2\cdot 5x\cdot 1=10x$.
+S Zwei Summanden
+N $x^2-81$ ist eine **Differenz von zwei Quadraten**: $x^2-9^2=(x+9)(x-9)$. Ebenso $4x^2-25=(2x+5)(2x-5)$.
+N $x^2+81$ lässt sich nicht so zerlegen. Ein Quadrat plus $81$ wird nie null.
+Q Was ist $16x^2-9$ faktorisiert?
++ $(4x+3)(4x-3)$
+- $(4x-3)^2$
+- $(16x+9)(x-1)$
+! $16x^2=(4x)^2$ und $9=3^2$. Die Mittelglieder $12x$ und $-12x$ heben sich auf.
+P Was ist $5x^2-45$ vollständig faktorisiert?
++ $5(x+3)(x-3)$
+- $5(x^2-9)$
+- $5(x-3)^2$
+! Nach dem Ausklammern steht $x^2-9$ da, und das ist noch zerlegbar.
+W $x^2-1=(x+1)(x-1)$ :: $1=1^2$, also passt die dritte binomische Formel.
+W Vor dem Suchen nach einer binomischen Formel klammert man gemeinsame Faktoren aus. :: So werden Quadrate oft erst sichtbar.
+F $x^2+4=(x+2)^2$ :: $(x+2)^2=x^2+4x+4$. Das Mittelglied fehlt.
+F $x^2+10x+16=(x+4)^2$ :: Das Mittelglied müsste $8x$ sein.
+F $7x^2+7x=7x(x+0)$ :: $7x:7x=1$, also $7x(x+1)$.
+C $x^2-36=(x+6)\cdot(x-$ ___ $)$ :: 6 :: Welche Zahl gibt quadriert $36$?
+O Ordne die Schritte beim Faktorisieren :: gemeinsamen Faktor ausklammern :: Summanden in der Klammer zählen :: passende binomische Formel suchen :: durch Ausmultiplizieren kontrollieren
+Z Was ist $x^2+2x+1$?
++ $(x+1)^2$
+- $(x+2)^2$
+- $(x+1)(x-1)$
+! Quadrate $x^2$ und $1^2$, Mittelglied $2x$.
+Z Welcher Faktor wird aus $12x^2+18x$ ausgeklammert?
++ $6x$
+- $6x^2$
+- $2x$
+! $6$ teilt $12$ und $18$. $x^2$ steckt nicht in $18x$. $2x$ wäre möglich, ist aber nicht der grösste.
+X Faktorisiere $49-x^2$.
++ $(7+x)(7-x)$
+- $(x+7)(x-7)$
+- $(7-x)^2$
+! Dritte Formel mit $a=7$ und $b=x$. $(x+7)(x-7)$ gäbe $x^2-49$.
+X Faktorisiere $3x^2+18x+27$ vollständig.
++ $3(x+3)^2$
+- $3(x+9)^2$
+- $(3x+3)^2$
+! $3(x^2+6x+9)$, und $6x=2\cdot x\cdot 3$.
+X Welcher Term ist ein vollständiges Quadrat?
++ $4x^2+12x+9$
+- $4x^2+6x+9$
+- $4x^2+12x-9$
+! $(2x+3)^2$ hat das Mittelglied $2\cdot 2x\cdot 3=12x$.
+X Welcher Term lässt sich mit der dritten binomischen Formel zerlegen?
++ $x^2-100$
+- $x^2+100$
+- $x^2-20x+100$
+! Die dritte Formel braucht zwei Quadrate mit einem Minus dazwischen.
+FIG 1.0 0
+FIG 1.3 1
+FIG 1.5 2
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h2
+
+== Der Satz von Vieta
+FROM 4
+HOOK Zwei Zahlen suchen: Die Summe ist bekannt, das Produkt auch.
+GOAL Du zerlegst $x^2+px+q$ mit dem Satz von Vieta in zwei Klammern.
+T Multiplizierst du $(x+u)(x+v)$ aus, erhältst du $x^2+(u+v)x+uv$. Vor dem $x$ steht also die **Summe**, am Schluss das **Produkt** der beiden Zahlen.
+T Zum Faktorisieren liest du das rückwärts: Suche zwei Zahlen $u$ und $v$ mit $u+v=p$ und $u\cdot v=q$.
+T Für die Nullstellen $x_1$ und $x_2$ drehen sich die Vorzeichen: $x_1=-u$ und $x_2=-v$. So lautet der **Satz von Vieta**: $x_1+x_2=-p$ und $x_1\cdot x_2=q$.
+K Beginne beim Produkt: Es gibt nur wenige Teilerpaare.
+K $q$ positiv: gleiche Vorzeichen. $q$ negativ: verschiedene Vorzeichen.
+K Vor $x^2$ muss eine $1$ stehen.
+E Zerlegen :: $x^2+7x+10$: $2+5=7$ und $2\cdot 5=10$, also $(x+2)(x+5)$.
+D Normalform :: Form $x^2+px+q$, bei der vor $x^2$ eine $1$ steht
+D Nullstelle :: Zahl, für die ein Term oder eine Funktion den Wert $0$ hat
+D Linearfaktor :: Faktor der Form $(x-x_1)$, in dem $x$ nur in der ersten Potenz vorkommt
+M Satz von Vieta :: x_1+x_2=-p,\quad x_1\cdot x_2=q :: Gilt für die Lösungen von $x^2+px+q=0$.
+B Mit negativem $q$ :: Zerlege $x^2-3x-10$. :: $(x+2)(x-5)$
+B> Gesucht: Summe $-3$, Produkt $-10$. :: u+v=-3,\ u\cdot v=-10
+B> Teilerpaare von $-10$ und ihre Summen prüfen. :: 1-10=-9,\ -1+10=9,\ 2-5=-3
+B> Passendes Paar wählen. :: u=2,\ v=-5
+B> Klammern schreiben und ausmultiplizieren. :: (x+2)(x-5)=x^2-3x-10
+S Zwei Zahlen suchen
+N Für $x^2+9x+20$ suchst du zwei Zahlen mit Produkt $20$ und Summe $9$. Die Paare $1$ und $20$, $2$ und $10$, $4$ und $5$ haben die Summen $21$, $12$ und $9$. Also $(x+4)(x+5)$.
+N Ist $q$ positiv und $p$ negativ, sind **beide Zahlen negativ**: $x^2-9x+20=(x-4)(x-5)$.
+Q Wie zerfällt $x^2+8x+12$?
++ $(x+2)(x+6)$
+- $(x+3)(x+4)$
+- $(x-2)(x-6)$
+! $2\cdot 6=12$ und $2+6=8$.
+P# Zwei Zahlen haben die Summe $-7$ und das Produkt $12$. Gib beide an. :: -3;-4 ! $(-3)+(-4)=-7$ und $(-3)\cdot(-4)=12$.
+P Wie zerfällt $x^2+2x-15$?
++ $(x+5)(x-3)$
+- $(x-5)(x+3)$
+- $(x+15)(x-1)$
+! Summe $5-3=2$, Produkt $-15$.
+S Nullstellen ablesen
+N Ein Produkt ist null, wenn **mindestens ein Faktor** null ist. $(x+5)(x-3)=0$ gilt also für $x=-5$ oder $x=3$.
+N Das Vorzeichen in der Klammer ist umgekehrt zur Nullstelle. Zu den Nullstellen $2$ und $-7$ gehört $(x-2)(x+7)$.
+Q# Welche Nullstellen hat $x^2-x-6$? :: 3;-2 ! $x^2-x-6=(x-3)(x+2)$.
+P Ein Term $x^2+px+q$ hat die Nullstellen $4$ und $-1$. Wie heisst er?
++ $x^2-3x-4$
+- $x^2+3x-4$
+- $x^2-3x+4$
+! $(x-4)(x+1)=x^2-3x-4$.
+P# $x^2+px+18$ hat die Nullstellen $3$ und $6$. Wie gross ist $p$? :: -9 ! $x_1+x_2=9=-p$.
+W Bei $x^2+px-8$ haben die beiden Zahlen verschiedene Vorzeichen. :: Nur dann ist ihr Produkt negativ.
+W $(x-6)(x+1)=x^2-5x-6$ :: Summe $-6+1=-5$, Produkt $-6$.
+F $(x+3)(x+8)$ hat die Nullstellen $3$ und $8$. :: Die Nullstellen sind $-3$ und $-8$.
+F $x^2+5x+4=(x+2)(x+2)$ :: Das gäbe $4x$ in der Mitte. Richtig ist $(x+1)(x+4)$.
+C Nach Vieta ist das Produkt der beiden Lösungen von $x^2+px+q=0$ gleich ___. :: q :: Es ist die Zahl ohne $x$.
+Z Zerlege $x^2-11x+30$.
++ $(x-5)(x-6)$
+- $(x+5)(x+6)$
+- $(x-3)(x-10)$
+! $-5-6=-11$ und $(-5)(-6)=30$.
+Z Wie gross ist die Summe der Lösungen von $x^2-4x-21=0$?
++ $4$
+- $-4$
+- $-21$
+! $x_1+x_2=-p=4$. Die Lösungen sind $7$ und $-3$.
+X Zerlege $x^2-2x-24$.
++ $(x-6)(x+4)$
+- $(x+6)(x-4)$
+- $(x-8)(x+3)$
+! $-6+4=-2$ und $-6\cdot 4=-24$.
+X Welche Zahlen $u$ und $v$ brauchst du für $x^2+x-20=(x+u)(x+v)$?
++ $5$ und $-4$
+- $-5$ und $4$
+- $10$ und $-2$
+! Summe $1$, Produkt $-20$.
+X Eine Lösung von $x^2+px+14=0$ ist $2$. Wie gross ist die andere?
++ $7$
+- $12$
+- $-7$
+! $2\cdot x_2=14$.
+X Warum beginnt man beim Produkt $q$ und nicht bei der Summe $p$?
++ Es gibt nur wenige ganze Teilerpaare
+- Das Produkt ist immer positiv
+- Die Summe ist immer negativ
+! Zu einer Summe gibt es unendlich viele Paare von ganzen Zahlen, zu einem Produkt ungleich $0$ nur einige.
+FIG 2.4 1
+TPL 2:t6
+
+== Jeden quadratischen Term über die Nullstellen zerlegen
+FROM 5 4
+HOOK Wenn Raten nicht klappt, rechnest du die Nullstellen aus. Dann steht das Produkt schon da.
+GOAL Du zerlegst $ax^2+bx+c$ mit den Nullstellen und erkennst, wann das nicht geht.
+T Hat $ax^2+bx+c$ die Nullstellen $x_1$ und $x_2$, so ist der Term gleich $a(x-x_1)(x-x_2)$. Diese Schreibweise heisst **Nullstellenform** oder Linearfaktorform.
+T Die Nullstellen findest du mit der Lösungsformel $x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$. Die Diskriminante $D=b^2-4ac$ sagt dir vorher, was dich erwartet.
+T $D>0$: zwei verschiedene Linearfaktoren. $D=0$: zweimal derselbe, also $a(x-x_1)^2$. $D<0$: Es gibt keine reellen Nullstellen, und der Term lässt sich **nicht** in reelle Linearfaktoren zerlegen.
+K Der Faktor $a$ gehört vor die Klammern.
+K In der Klammer steht $x$ minus Nullstelle.
+K $D<0$: nicht zerlegbar.
+E Drei Fälle :: $2x^2-2x-4=2(x-2)(x+1)$, $x^2-6x+9=(x-3)^2$, $x^2+x+1$ bleibt so.
+D Nullstellenform :: $a(x-x_1)(x-x_2)$ mit den Nullstellen $x_1$ und $x_2$
+D doppelte Nullstelle :: Nullstelle, deren Linearfaktor zweimal vorkommt, zum Beispiel $3$ bei $(x-3)^2$
+D Diskriminante :: $D=b^2-4ac$; ihr Vorzeichen zeigt die Anzahl der reellen Nullstellen
+M Nullstellenform :: ax^2+bx+c=a(x-x_1)(x-x_2) :: $x_1$ und $x_2$ sind die Nullstellen des Terms.
+B Mit der Lösungsformel :: Zerlege $3x^2+5x-2$. :: $(3x-1)(x+2)$
+B> Diskriminante berechnen. :: D=25+24=49
+B> Nullstellen berechnen. :: x_{1,2}=\frac{-5\pm 7}{6},\quad x_1=\frac{1}{3},\ x_2=-2
+B> In die Nullstellenform einsetzen, mit $a=3$. :: 3\left(x-\frac{1}{3}\right)(x+2)
+B> Die $3$ in die erste Klammer multiplizieren. :: (3x-1)(x+2)
+S Der Faktor vor den Klammern
+N $4x^2-12x-40$ hat überall den Faktor $4$: $4(x^2-3x-10)$. Mit Vieta folgt $4(x-5)(x+2)$.
+N Die Nullstellen allein legen den Term nicht fest. $(x-5)(x+2)$ und $4(x-5)(x+2)$ haben dieselben Nullstellen. Deshalb darf **$a$ nicht fehlen**.
+Q Ein Term hat $a=2$ und die Nullstellen $-1$ und $6$. Wie heisst er?
++ $2(x+1)(x-6)$
+- $2(x-1)(x+6)$
+- $(x+1)(x-6)$
+! Aus $x-(-1)$ wird $x+1$. Der Faktor $2$ steht davor.
+P Zerlege $-x^2+4x+5$.
++ $-(x-5)(x+1)$
+- $(x-5)(x+1)$
+- $-(x+5)(x-1)$
+! $-(x^2-4x-5)$, und $-5+1=-4$, $-5\cdot 1=-5$.
+P# Welche Nullstellen hat $2x^2+x-3$? Gib beide an. :: 1;-3/2 ! $D=1+24=25$, also $x=\frac{-1\pm 5}{4}$.
+S Zerlegbar oder nicht?
+N Prüfe zuerst $D$. Bei $x^2+2x+5$ ist $D=4-20=-16$. Es gibt **keine Zerlegung** mit reellen Zahlen.
+N Bei $x^2-4x+1$ ist $D=12$. Die Nullstellen sind $2\pm\sqrt{3}$, also $(x-2-\sqrt{3})(x-2+\sqrt{3})$. Auch das ist eine richtige Zerlegung.
+Q Welcher Term lässt sich nicht in reelle Linearfaktoren zerlegen?
++ $2x^2+3x+4$
+- $2x^2+3x-4$
+- $x^2-8x+16$
+! $D=9-32=-23$. Die anderen haben $D=41$ und $D=0$.
+P# Berechne die Diskriminante von $x^2+6x+4$. :: 20 ! $36-16=20$. Der Term hat zwei Nullstellen.
+S Anwenden: Gleichungen und Brüche
+N Mit einem gemeinsamen Faktor $x$ löst du auch Gleichungen wie $2x^3-18x=0$: $2x(x+3)(x-3)=0$ gibt $x=0$, $x=-3$ und $x=3$.
+N Brüche kürzt du nur mit **Faktoren**, nie mit Summanden: $\frac{x^2-4}{x^2+4x+4}=\frac{(x+2)(x-2)}{(x+2)^2}=\frac{x-2}{x+2}$. Für $x=-2$ ist der Bruch nicht definiert, denn der Nenner ist dort $0$.
+Q Kürze $\frac{x^2-9}{x-3}$ für $x \neq 3$.
++ $x+3$
+- $x-3$
+- $x$
+! $x^2-9=(x+3)(x-3)$.
+P# Löse $x^3-16x=0$. Gib alle Lösungen an. :: 0;4;-4 ! $x(x+4)(x-4)=0$.
+W $5(x-2)(x+3)$ hat die Nullstellen $2$ und $-3$. :: Der Faktor $5$ wird nie null.
+W Ist $D=0$, kommt derselbe Linearfaktor zweimal vor. :: Der Term ist dann $a(x-x_1)^2$.
+F Jeder quadratische Term lässt sich in zwei reelle Klammern zerlegen. :: Bei $D<0$ geht es nicht.
+F $3x^2-3x-6=(x-2)(x+1)$ :: Der Faktor $3$ fehlt: $3(x-2)(x+1)$.
+C Hat ein Term die Nullstelle $-4$, so ist $x+$ ___ ein Linearfaktor. :: 4 :: Setze $x=-4$ ein. Der Faktor muss null werden.
+O Ordne das Zerlegen mit der Lösungsformel :: Diskriminante berechnen :: Nullstellen ausrechnen :: $a$ vor die Klammern schreiben :: durch Ausmultiplizieren kontrollieren
+Z Zerlege $2x^2-8x+6$.
++ $2(x-1)(x-3)$
+- $2(x+1)(x+3)$
+- $(x-1)(x-3)$
+! $2(x^2-4x+3)$, und $-1-3=-4$, $(-1)(-3)=3$.
+X Zerlege $6x^2+x-1$.
++ $(3x-1)(2x+1)$
+- $(3x+1)(2x-1)$
+- $(6x-1)(x+1)$
+! Ausmultipliziert: $6x^2+3x-2x-1=6x^2+x-1$.
+X Ein Term hat $a=-2$ und die doppelte Nullstelle $3$. Wie heisst er?
++ $-2(x-3)^2$
+- $-2(x+3)^2$
+- $(x-3)^2-2$
+! Zweimal derselbe Linearfaktor $(x-3)$ und der Faktor $-2$.
+X Für welches $c$ ist $x^2-10x+c$ gleich $(x-d)^2$ für eine Zahl $d$?
++ $25$
+- $100$
+- $-25$
+! $D=100-4c=0$, also $c=25$ und $d=5$.
+X Kürze $\frac{x^2+5x+6}{x+2}$ für $x \neq -2$.
++ $x+3$
+- $x+6$
+- $x^2+6$
+! Der Zähler ist $(x+2)(x+3)$.
+FIG 2.3 intro
+FIG 2.5 1
+TPL 2:t7 2:t8 2:t9 1:h1 1:h3 2:h2 2:h4

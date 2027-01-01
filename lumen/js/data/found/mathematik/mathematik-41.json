@@ -1977,13 +1977,13 @@
          "Von links kommt der Graph knapp unter der $x$-Achse, fällt bis zum Tiefpunkt und steigt dann steil durch die Nullstelle."
         ],
         "challenge": {
-         "prompt": "Warum verläuft dieser Graph links unterhalb der $x$-Achse?",
+         "prompt": "Warum verläuft der Graph von $f(x)=(x-2)\\,e^x$ links unterhalb der $x$-Achse?",
          "options": [
+          "Für $x<2$ ist $(x-2)\\,e^x$ negativ",
           "Für $x<2$ ist $e^x$ negativ",
-          "Weil die Asymptote $y=-2$ ist",
-          "Für $x<2$ ist $(x-2)\\,e^x$ negativ"
+          "Weil die Asymptote $y=-2$ ist"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "$e^x$ ist immer positiv, $x-2$ ist links von $2$ negativ."
         },
         "practice": [
@@ -2019,13 +2019,13 @@
          "Die zweite Ableitung ist $f''(x)=\\frac{8x(x^2-3)}{(x^2+1)^3}$. Wendestellen sind $0$ und $\\pm\\sqrt{3}$."
         ],
         "challenge": {
-         "prompt": "Wie verläuft dieser Graph rechts vom Hochpunkt $(1 \\mid 2)$?",
+         "prompt": "$f(x)=\\frac{4x}{x^2+1}$ hat den Hochpunkt $(1 \\mid 2)$. Wie verläuft der Graph rechts davon?",
          "options": [
-          "Er fällt und nähert sich der $x$-Achse",
           "Er fällt und schneidet die $x$-Achse",
+          "Er fällt und nähert sich der $x$-Achse",
           "Er steigt gegen unendlich"
          ],
-         "answer": 0,
+         "answer": 1,
          "explain": "Einzige Nullstelle ist $0$, und für $x \\to \\infty$ geht $f(x)$ gegen $0$."
         },
         "practice": [

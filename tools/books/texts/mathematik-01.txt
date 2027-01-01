@@ -1,0 +1,358 @@
+# Lineare Gleichungen und Gleichungssysteme | ⚖️
+SUM Lineare Gleichungen umformen und Systeme mit zwei oder drei Variablen mit dem Additions-, Einsetzungs- und Gleichsetzungsverfahren lösen.
+SRC Serlo – Äquivalenzumformungen | https://de.serlo.org/mathe/1847/aequivalenzumformungen
+SRC Serlo – Additionsverfahren | https://de.serlo.org/mathe/1661/additionsverfahren
+SRC Serlo – Einsetzungsverfahren | https://de.serlo.org/mathe/1735/einsetzungsverfahren
+SRC Serlo – Gleichsetzungsverfahren | https://de.serlo.org/mathe/1737/gleichsetzungsverfahren
+SRC Serlo – Lösbarkeit von linearen Gleichungssystemen | https://de.serlo.org/mathe/48767/loesbarkeit-von-linearen-gleichungssystemen
+SRC Serlo – Gleichungssystem mit drei Unbekannten und Additionsverfahren | https://de.serlo.org/mathe/115964/gleichungssystem-mit-drei-unbekannten-und-additionsverfahren
+SRC Serlo – Lineares Gleichungssystem | https://de.serlo.org/mathe/1749/lineares-gleichungssystem
+LIC CC BY-SA 4.0
+
+== Lineare Gleichungen lösen
+FROM 1
+HOOK Eine Gleichung ist wie eine Waage: Was du links tust, tust du auch rechts.
+GOAL Du löst lineare Gleichungen mit einer Variablen, auch mit Klammern und Brüchen.
+T Eine **Gleichung 1. Grades** oder lineare Gleichung enthält die Variable nur als $x$, nicht als $x^2$ oder $\frac{1}{x}$. Gesucht ist die Zahl, für die beide Seiten gleich gross sind.
+T Du formst um, bis $x$ allein steht. Erlaubt ist auf beiden Seiten: denselben Term addieren oder subtrahieren, mit derselben Zahl multiplizieren oder durch sie dividieren. Diese Zahl darf nicht $0$ sein.
+T Solche Schritte heissen **Äquivalenzumformungen**. Sie ändern die Lösung nicht. Den Schritt notierst du rechts neben einem senkrechten Strich, zum Beispiel $|-2$.
+T Am Schluss setzt du die Lösung in die erste Gleichung ein. Diese **Probe** zeigt dir jeden Rechenfehler.
+K Auf beiden Seiten immer dasselbe tun.
+K Nie mit $0$ multiplizieren und nie durch $0$ teilen.
+K Reihenfolge: Brüche und Klammern weg, zusammenfassen, $x$ auf eine Seite, teilen.
+E Umformen :: $5x-4=11 \;\;|+4$, dann $5x=15\;\;|:5$, also $x=3$.
+D Variable :: Buchstabe, der für eine gesuchte Zahl steht
+D lineare Gleichung :: Gleichung, in der die Variable nur in der ersten Potenz vorkommt
+D Äquivalenzumformung :: Umformung, bei der die Lösungsmenge gleich bleibt
+D Lösungsmenge :: Menge aller Zahlen, die eine Gleichung erfüllen
+B Mit Klammern :: Löse $3(x-2)=x+8$. :: $x=7$
+B> Klammer ausmultiplizieren. :: 3x-6=x+8
+B> Auf beiden Seiten $x$ subtrahieren. :: 2x-6=8
+B> Auf beiden Seiten $6$ addieren. :: 2x=14
+B> Durch $2$ teilen. :: x=7
+B> Probe in der ersten Gleichung. :: 3(7-2)=15=7+8
+S Die Waage im Gleichgewicht
+N Nimm $3x+2=6+x$. Ziehe auf beiden Seiten $2$ ab: $3x=4+x$. Ziehe auf beiden Seiten $x$ ab: $2x=4$.
+N Jetzt teilst du **beide Seiten** durch $2$ und erhältst $x=2$. Probe: $3\cdot 2+2=8$ und $6+2=8$.
+Q# Löse $4x+3=19$. :: 4 ! $4x=16$, also $x=4$.
+P# Löse $7x-5=2x+10$. :: 3 ! $5x=15$, also $x=3$.
+P Was tust du bei $-3x=12$, damit $x$ allein steht?
++ Beide Seiten durch $-3$ teilen
+- Auf beiden Seiten $3$ addieren
+- Beide Seiten durch $3$ teilen
+! Zwischen $-3$ und $x$ steht ein Malzeichen. Geteilt wird durch die ganze Zahl $-3$: $x=-4$.
+S Klammern und Brüche
+N Steht vor der Klammer eine Zahl, multiplizierst du **jeden Summanden**: $-2(x-3)=-2x+6$.
+N Bei Brüchen multiplizierst du beide Seiten mit dem **Hauptnenner**. Aus $\frac{x}{2}+\frac{x}{3}=5$ wird mit $6$: $3x+2x=30$, also $x=6$.
+N Ein Zähler mit Summe bekommt eine Klammer: $6\cdot\frac{x-1}{3}=2(x-1)$.
+Q Was wird aus $5-2(x-4)$ ohne Klammer?
++ $13-2x$
+- $-3-2x$
+- $3x-12$
+! $-2\cdot(-4)=+8$. Also $5-2x+8=13-2x$.
+P# Löse $2(x+1)=5(x-2)$. :: 4 ! $2x+2=5x-10$, also $12=3x$.
+P# Löse $\frac{x}{4}-\frac{x-1}{2}=1$. :: -2 ! Mal $4$: $x-2(x-1)=4$, also $-x+2=4$ und $x=-2$.
+S Keine oder unendlich viele Lösungen
+N Bei $2x+3=2x+5$ fällt $x$ weg. Es bleibt $3=5$. Das ist immer falsch, also gibt es **keine Lösung**.
+N Bei $2(x+1)=2x+2$ bleibt $2=2$. Das ist immer wahr, also ist **jede Zahl** eine Lösung.
+N Das hilft auch bei einem Parameter, einem Buchstaben für eine feste Zahl: $mx+1=4x$ wird zu $(m-4)x=-1$. Für $m=4$ steht links $0$, und es gibt keine Lösung.
+Q Wie viele Lösungen hat $3(x-1)=3x-3$?
++ unendlich viele
+- genau eine
+- keine
+! Ausmultipliziert steht auf beiden Seiten dasselbe.
+P# Für welche Zahl $m$ hat $mx+2=6x$ keine Lösung? :: 6 ! $(m-6)x=-2$. Für $m=6$ steht $0=-2$ da.
+W Die Probe macht man in der ursprünglichen Gleichung. :: So findest du auch Fehler beim Umformen.
+W $x=0$ kann eine Lösung sein. :: Zum Beispiel bei $5x=0$.
+F Bleibt $0=7$ übrig, ist $x=7$. :: Die Aussage ist falsch, es gibt keine Lösung.
+F $\frac{x}{5}=10$ hat die Lösung $x=2$. :: Man multipliziert mit $5$: $x=50$.
+C Durch die Zahl ___ darfst du nie teilen. :: 0 :: Multiplizieren mit ihr ist als Umformung auch verboten.
+O Ordne die Schritte für $\frac{x-1}{2}=x+3$ :: beide Seiten mit $2$ multiplizieren :: die Klammer $2(x+3)$ ausmultiplizieren :: $x$ auf eine Seite und Zahlen auf die andere bringen :: durch die Zahl vor $x$ teilen
+Z Welche Zahl löst $6-x=2x$?
++ $2$
+- $6$
+- $-6$
+! $6=3x$, also $x=2$.
+Z Welche Umformung ist nicht erlaubt?
++ beide Seiten mit $0$ multiplizieren
+- auf beiden Seiten $5x$ subtrahieren
+- beide Seiten durch $-1$ teilen
+! Mal $0$ gibt immer $0=0$. Die Information über $x$ ist dann weg.
+X Löse $4(x+2)-3=2x-1$.
++ $x=-3$
+- $x=3$
+- $x=-1$
+! $4x+5=2x-1$, also $2x=-6$.
+X Löse $\frac{x+1}{2}=\frac{x}{3}+1$.
++ $x=3$
+- $x=-1$
+- $x=\frac{3}{5}$
+! Mal $6$: $3x+3=2x+6$, also $x=3$.
+X Wie viele Lösungen hat $5x-2=5(x-1)$?
++ keine
+- genau eine
+- unendlich viele
+! Es bleibt $-2=-5$, eine falsche Aussage.
+X Aus $8-3x=2$ wird im ersten Schritt richtig:
++ $-3x=-6$
+- $5x=2$
+- $3x=-6$
+! Auf beiden Seiten $8$ subtrahieren. Das Minus vor $3x$ bleibt.
+FIG 1.1 0
+TPL 1:t1 1:t2 1:t3 1:t4 1:h1 1:h2
+
+== Zwei Variablen: das Additionsverfahren
+FROM 2 7
+HOOK Zwei Gleichungen richtig addiert, und eine Unbekannte ist weg.
+GOAL Du löst ein lineares Gleichungssystem mit zwei Variablen durch Addieren.
+T Ein **lineares Gleichungssystem** besteht aus mehreren linearen Gleichungen mit gemeinsamen Variablen. Eine Lösung muss **alle** Gleichungen gleichzeitig erfüllen. Bei zwei Variablen ist sie ein Zahlenpaar $(x;y)$.
+T Beim **Additionsverfahren** sorgst du dafür, dass vor einer Variablen entgegengesetzte Zahlen stehen, zum Beispiel $+6$ und $-6$. Dann addierst du die Gleichungen, und diese Variable fällt weg.
+T Passen die Zahlen nicht, multiplizierst du zuerst eine oder beide Gleichungen. Die zweite Variable bekommst du durch Einsetzen.
+K Vor dem Addieren: gleiche Variablen untereinander.
+K Beim Multiplizieren kommt jeder Summand dran, auch die Zahl rechts.
+K Sind die Zahlen gleich statt entgegengesetzt, wird subtrahiert.
+E Direkt addieren :: $x+y=7$ und $x-y=1$ geben addiert $2x=8$, also $x=4$ und $y=3$.
+D Gleichungssystem :: mehrere Gleichungen, die gleichzeitig gelten sollen
+D eliminieren :: eine Variable aus den Gleichungen zum Verschwinden bringen
+D Additionsverfahren :: Verfahren, bei dem man Gleichungen oder ihre Vielfachen addiert, damit eine Variable wegfällt
+D Zahlenpaar :: zwei Zahlen in fester Reihenfolge, zum Beispiel $(4;3)$ für $x=4$ und $y=3$
+B Mit Multiplizieren :: Löse (I) $2x+3y=4$ und (II) $5x-6y=37$. :: $x=5$, $y=-2$
+B> (I) mit $2$ multiplizieren, damit $+6y$ entsteht. :: 4x+6y=8
+B> Zu (II) addieren. $y$ fällt weg. :: 9x=45
+B> Durch $9$ teilen. :: x=5
+B> In (I) einsetzen. :: 10+3y=4
+B> Nach $y$ auflösen. :: y=-2
+S Addieren und einsetzen
+N In (I) $3x+2y=16$ und (II) $x-2y=0$ stehen $+2y$ und $-2y$. Die Summe ist $4x=16$, also $x=4$.
+N Jetzt setzt du $x=4$ in eine der beiden Gleichungen **ein**: $4-2y=0$, also $y=2$.
+Q Was ergibt die Summe von $5x-3y=7$ und $2x+3y=14$?
++ $7x=21$
+- $7x-6y=21$
+- $3x=-7$
+! $-3y$ und $+3y$ heben sich auf.
+P# (I) $x+y=10$, (II) $x-y=4$. Wie gross ist $x$? :: 7 ! $2x=14$, also $x=7$.
+P# (I) $x+y=10$, (II) $x-y=4$. Wie gross ist $y$? :: 3 ! $7+y=10$.
+S Zuerst multiplizieren
+N Bei (I) $2x+5y=1$ und (II) $3x+2y=7$ passt nichts. Für $x$ wählst du das **kleinste gemeinsame Vielfache** von $2$ und $3$, also $6$.
+N (I) mal $3$ gibt $6x+15y=3$. (II) mal $-2$ gibt $-6x-4y=-14$. Die Summe ist $11y=-11$, also $y=-1$.
+N Einsetzen in (I): $2x-5=1$, also $x=3$.
+Q Womit multiplizierst du (I) $x-2y=3$, damit beim Addieren zu (II) $4x+y=12$ die Variable $x$ wegfällt?
++ mit $-4$
+- mit $4$
+- mit $2$
+! Dann steht $-4x$ über $4x$.
+P# Löse (I) $x-2y=3$, (II) $4x+y=12$. Wie gross ist $x$? :: 3 ! $-4x+8y=-12$ plus (II) gibt $9y=0$. Also $y=0$ und $x=3$.
+P Jemand multipliziert $2x-y=5$ mit $3$ und schreibt $6x-3y=5$. Was ist falsch?
++ Rechts müsste $15$ stehen
+- Es müsste $6x-y=5$ heissen
+- Es müsste $6x+3y=5$ heissen
+! Die ganze Gleichung wird multipliziert, auch die rechte Seite.
+S Vom Text zum System
+N Drei Hefte und ein Stift kosten $11$ Franken, ein Heft und ein Stift $5$ Franken. **Benenne zuerst** die Unbekannten: $h$ für ein Heft, $s$ für einen Stift, beide in Franken.
+N Jeder Satz gibt eine Gleichung: $3h+s=11$ und $h+s=5$. Subtrahiert: $2h=6$, also $h=3$ und $s=2$.
+Q Zwei Zahlen $x$ und $y$ haben die Summe $20$. Die erste ist um $6$ grösser als die zweite. Welches System passt?
++ $x+y=20$ und $x-y=6$
+- $x+y=20$ und $y-x=6$
+- $x+y=6$ und $x-y=20$
+! Die erste minus die zweite Zahl ergibt den Unterschied $6$.
+P# Zwei Zahlen haben die Summe $20$. Die erste ist um $6$ grösser als die zweite. Wie gross ist die erste Zahl? :: 13 ! $2x=26$, also $x=13$ und $y=7$.
+W Eine Lösung muss beide Gleichungen erfüllen. :: Passt das Zahlenpaar nur in eine, ist es keine Lösung des Systems.
+W Welche Variable du zuerst eliminierst, ändert die Lösung nicht. :: Es ändert nur, wie lang der Rechenweg ist.
+F Für das System $x+y=5$, $x-y=1$ ist $(2;3)$ die Lösung. :: $2-3=-1$. Richtig ist $(3;2)$.
+F $3x+2y=5$ und $x+2y=1$ addiert man, damit $y$ wegfällt. :: Addiert gibt es $4y$. Hier wird subtrahiert.
+C Beim Addieren fällt $y$ weg, wenn vor $y$ zum Beispiel $4$ und ___ stehen. :: -4 :: Die Summe der beiden Zahlen muss null sein.
+O Ordne das Additionsverfahren :: Gleichungen passend multiplizieren :: Gleichungen addieren :: die übrige Variable ausrechnen :: in eine Gleichung einsetzen
+Z Welches Paar $(x;y)$ löst $x+2y=8$ und $3x-2y=0$?
++ $(2;3)$
+- $(3;2)$
+- $(4;2)$
+! $4x=8$, also $x=2$. Dann $2+2y=8$ und $y=3$.
+Z Wie eliminierst du $y$ aus $2x+3y=1$ und $x+y=2$?
++ zweite Gleichung mal $-3$, dann addieren
+- zweite Gleichung mal $3$, dann addieren
+- zweite Gleichung mal $-2$, dann addieren
+! Es müssen $3y$ und $-3y$ entstehen.
+X Löse $3x+y=9$ und $x-y=-1$.
++ $(2;3)$
+- $(3;2)$
+- $(2;-3)$
+! $4x=8$, also $x=2$ und $y=3$.
+X Löse $2x+3y=7$ und $3x-2y=4$.
++ $(2;1)$
+- $(1;2)$
+- $(2;-1)$
+! (I) mal $2$ und (II) mal $3$: $4x+6y=14$ und $9x-6y=12$, also $13x=26$.
+X Was heisst «eine Variable eliminieren»?
++ sie zum Verschwinden bringen
+- sie auf beiden Seiten verdoppeln
+- ihren Wert durch Probieren finden
+! Danach bleibt eine Gleichung mit weniger Variablen.
+X Vier Äpfel und zwei Birnen kosten $6$ Franken, ein Apfel und eine Birne $2$ Franken. Was kostet ein Apfel?
++ $1$ Franken
+- $2$ Franken
+- $0{,}50$ Franken
+! $4a+2b=6$ und $2a+2b=4$. Subtrahiert: $2a=2$.
+FIG 2.0 intro
+TPL 2:t1 2:t2 2:t3 2:t4 2:h1 2:h4
+
+== Einsetzen, gleichsetzen und die Anzahl Lösungen
+FROM 3 4 5
+HOOK Zwei Geraden schneiden sich, laufen nebeneinander her oder liegen aufeinander.
+GOAL Du löst ein System durch Einsetzen oder Gleichsetzen und sagst, wie viele Lösungen es hat.
+T Ist eine Gleichung schon nach einer Variablen aufgelöst, passt das **Einsetzungsverfahren**: Du ersetzt diese Variable in der anderen Gleichung durch den Term.
+T Sind beide Gleichungen nach derselben Variablen aufgelöst, passt das **Gleichsetzungsverfahren**: Du setzt die beiden Terme gleich.
+T Jede Gleichung mit $x$ und $y$ ist im Koordinatensystem eine Gerade. Die Lösung ist der Punkt, der auf beiden Geraden liegt. Darum gibt es genau **drei Fälle**: eine Lösung, keine Lösung oder unendlich viele.
+K Den eingesetzten Term immer in Klammern schreiben.
+K Falsche Aussage wie $0=2$: keine Lösung, parallele Geraden.
+K Wahre Aussage wie $0=0$: unendlich viele Lösungen, dieselbe Gerade.
+E Gleichsetzen :: $y=2x+1$ und $y=-x+7$: $2x+1=-x+7$, also $x=2$ und $y=5$.
+D Einsetzungsverfahren :: Verfahren, bei dem man eine Variable durch einen gleich grossen Term ersetzt
+D Gleichsetzungsverfahren :: Verfahren, bei dem man zwei Terme für dieselbe Variable gleichsetzt
+D Schnittpunkt :: Punkt, der auf beiden Geraden liegt
+B Einsetzen :: Löse (I) $y=3x-5$ und (II) $2x+3y=7$. :: $x=2$, $y=1$
+B> $y$ in (II) durch den Term aus (I) ersetzen, mit Klammer. :: 2x+3(3x-5)=7
+B> Klammer ausmultiplizieren und zusammenfassen. :: 11x-15=7
+B> Nach $x$ auflösen. :: x=2
+B> In (I) einsetzen. :: y=3\cdot 2-5=1
+S Zwei neue Wege
+N **Einsetzen** lohnt sich, wenn eine Variable allein steht oder den Faktor $1$ hat. Aus $x+4y=9$ wird rasch $x=9-4y$.
+N **Gleichsetzen** lohnt sich bei zwei Gleichungen der Form $y=\dots$
+Q Du setzt $y=x-4$ in $5x-2y=17$ ein. Was steht dann da?
++ $5x-2(x-4)=17$
+- $5x-2x-4=17$
+- $5(x-4)-2y=17$
+! Ohne Klammer würde nur $x$ mit $-2$ multipliziert.
+P# Löse $y=x-4$ und $5x-2y=17$. Wie gross ist $x$? :: 3 ! $5x-2x+8=17$, also $3x=9$.
+P# $y=4x-3$ und $y=x+6$. Wie gross ist $x$? :: 3 ! $4x-3=x+6$, also $3x=9$. Dazu gehört $y=9$.
+S Drei Fälle
+N $y=-x-4$ und $y=-x+2$ haben die gleiche Steigung, aber verschiedene Achsenabschnitte. Die Geraden sind **parallel**. Gleichsetzen gibt $-4=2$: keine Lösung.
+N $x-y=3$ und $2x-2y=6$ sind dieselbe Gerade. Die zweite Gleichung ist das Doppelte der ersten. Es gibt **unendlich viele** Lösungen.
+N Bei $x+2y=5$ und $3x+py=q$ muss für diese Sonderfälle $p=6$ sein, denn die Zahlen vor $x$ und $y$ müssen dasselbe Vielfache sein. Ist zudem $q=15$, sind es unendlich viele Lösungen, sonst keine.
+Q Du addierst zwei Gleichungen und erhältst $0=5$. Was bedeutet das?
++ Es gibt keine Lösung
+- Es gibt unendlich viele Lösungen
+- Die Lösung ist $x=0$ und $y=5$
+! $0=5$ ist für jedes Zahlenpaar falsch.
+P Wie viele Lösungen haben $2x-y=1$ und $6x-3y=3$?
++ unendlich viele
+- genau eine
+- keine
+! Die zweite Gleichung ist das Dreifache der ersten.
+P# Für welches $p$ hat $x+3y=2$, $4x+py=1$ keine Lösung? :: 12 ! Die erste Gleichung mal $4$ ist $4x+12y=8$. Bei $p=12$ widerspricht das der zweiten.
+W Alle drei Verfahren liefern dieselbe Lösung. :: Sie formen das System nur verschieden um.
+W Zwei Geraden mit verschiedener Steigung haben genau einen Schnittpunkt. :: Also hat das System genau eine Lösung.
+F Ein lineares System kann genau zwei Lösungen haben. :: Es gibt nur keine, eine oder unendlich viele.
+F $0=0$ bedeutet, dass $x=0$ und $y=0$ die einzige Lösung ist. :: Es bedeutet, dass beide Gleichungen dieselbe Gerade beschreiben.
+C Haben zwei Geraden keinen gemeinsamen Punkt, sind sie ___. :: parallel :: Sie haben die gleiche Steigung.
+Z Welches Verfahren passt am besten zu $y=5x-1$ und $y=2x+8$?
++ Gleichsetzungsverfahren
+- Additionsverfahren nach Multiplizieren
+- Probieren mit ganzen Zahlen
+! Beide Gleichungen sind schon nach $y$ aufgelöst.
+Z Löse $x=2y$ und $x+y=12$.
++ $x=8$, $y=4$
+- $x=4$, $y=8$
+- $x=6$, $y=6$
+! $2y+y=12$, also $y=4$ und $x=8$.
+X Löse $y=2x-7$ und $3x+y=8$.
++ $(3;-1)$
+- $(-1;3)$
+- $(3;1)$
+! $3x+2x-7=8$, also $x=3$ und $y=-1$.
+X Wo schneiden sich $y=x+1$ und $y=-2x+10$?
++ in $(3 \mid 4)$
+- in $(4 \mid 3)$
+- in $(9 \mid 10)$
+! $x+1=-2x+10$ gibt $x=3$, dann $y=4$.
+X Welches System hat keine Lösung?
++ $x+y=1$ und $2x+2y=5$
+- $x+y=1$ und $2x+2y=2$
+- $x+y=1$ und $x-y=5$
+! Das Doppelte der ersten Gleichung ist $2x+2y=2$. Das widerspricht der $5$.
+X Was sieht man im Koordinatensystem, wenn es unendlich viele Lösungen gibt?
++ zwei Geraden, die aufeinander liegen
+- zwei Geraden, die sich schneiden
+- zwei parallele Geraden mit Abstand
+! Dann ist jeder Punkt der Geraden eine Lösung.
+FIG 2.1 0 :: Jede Gleichung ist eine Gerade. Die Lösung liegt dort, wo beide Gleichungen stimmen: im Schnittpunkt. :: Schatz => Lösung
+FIG 2.2 1 :: Gleiche Steigung, verschiedene Höhe: Die Geraden treffen sich nie, also gibt es keine Lösung.
+TPL 2:h2 2:h3
+
+== Drei Gleichungen, drei Variablen
+FROM 6 5
+HOOK Aus drei mach zwei, aus zwei mach eins. Dann geht es rückwärts.
+GOAL Du löst ein lineares Gleichungssystem mit drei Variablen Schritt für Schritt.
+T Der Plan hat drei Teile. Zuerst eliminierst du aus zwei verschiedenen Paaren von Gleichungen **dieselbe Variable**. So entstehen zwei Gleichungen mit zwei Variablen.
+T Dieses kleinere System löst du wie gewohnt. Danach setzt du die beiden gefundenen Zahlen in eine der ersten Gleichungen ein und erhältst die dritte.
+T Auch hier gibt es drei Fälle: genau eine Lösung, keine ($0=4$) oder unendlich viele ($0=0$).
+K Alle drei Gleichungen müssen mindestens einmal vorkommen.
+K Neue Gleichungen benennen, zum Beispiel mit A und B.
+K Probe in allen drei Gleichungen.
+E Stufenform :: $x+y+z=6$, $y+z=5$, $z=3$: Von unten nach oben folgt $y=2$ und $x=1$.
+D Stufenform :: System, in dem jede Zeile eine Variable weniger hat als die Zeile darüber
+D Rückwärtseinsetzen :: von der letzten Zeile aus nacheinander alle Variablen bestimmen
+D Zahlentripel :: drei Zahlen in fester Reihenfolge, zum Beispiel $(1;2;3)$ für $x$, $y$ und $z$
+B Volles System :: Löse (I) $x+y+z=6$, (II) $2x-y+z=3$, (III) $x+2y-z=2$. :: $(1;2;3)$
+B> $z$ eliminieren: (I) plus (III), Ergebnis A. :: 2x+3y=8
+B> $z$ noch einmal eliminieren: (II) plus (III), Ergebnis B. :: 3x+y=5
+B> $y$ eliminieren: B mal $3$ minus A. :: 7x=7
+B> Also $x=1$. In B einsetzen. :: y=5-3=2
+B> Beides in (I) einsetzen. :: z=6-1-2=3
+S Rückwärts einsetzen
+N Steht das System in **Stufenform**, beginnst du unten. Bei $2x+y-z=4$, $3y+z=7$, $2z=8$ ist $z=4$.
+N Dann $3y+4=7$, also $y=1$. Zuletzt $2x+1-4=4$, also $x=\frac{7}{2}$.
+Q# $x-y+2z=3$, $y+z=4$, $3z=9$. Wie gross ist $y$? :: 1 ! $z=3$, also $y=4-3=1$.
+P# $x-y+2z=3$, $y+z=4$, $3z=9$. Wie gross ist $x$? :: -2 ! $x-1+6=3$, also $x=-2$.
+S Selbst eine Stufe bauen
+N Nimm (I) $x+y+z=4$, (II) $x-y+z=2$, (III) $x+y-2z=-5$. (I) minus (II) gibt $2y=2$, also $y=1$.
+N (I) minus (III) gibt $3z=9$, also $z=3$. Dann folgt aus (I): $x=0$.
+N Beim Subtrahieren wechselt **jedes Vorzeichen** der unteren Zeile: $z-(-2z)=3z$.
+Q Du hast $x$ aus (I) und (II) eliminiert. Was ist der nächste Schritt?
++ $x$ aus (I) und (III) eliminieren
+- $y$ aus (I) und (III) eliminieren
+- $x$ noch einmal aus (I) und (II) eliminieren
+! Nur so entstehen zwei Gleichungen mit denselben zwei Variablen.
+P Was ergibt (I) $2x+y-z=5$ minus (II) $2x-3y+4z=1$?
++ $4y-5z=4$
+- $-2y+3z=4$
+- $4y+3z=4$
+! $y-(-3y)=4y$ und $-z-4z=-5z$.
+P# (I) $x+y=5$, (II) $y+z=7$, (III) $x+z=6$. Wie gross ist $x$? :: 2 ! (I) minus (II): $x-z=-2$. Mit (III) addiert: $2x=4$.
+W Zwei Gleichungen reichen im Allgemeinen nicht, um drei Variablen eindeutig zu bestimmen. :: Man braucht mindestens so viele Gleichungen wie Variablen.
+W Bleibt am Schluss $0\cdot z=4$ stehen, gibt es keine Lösung. :: Links ist es immer $0$, nie $4$.
+F Eliminierst du aus einem Paar $x$ und aus dem anderen $y$, bleiben nur zwei Variablen übrig. :: In den neuen Gleichungen kommen zusammen weiterhin alle drei vor.
+F Drei Gleichungen mit drei Variablen haben immer genau eine Lösung. :: Auch keine oder unendlich viele sind möglich.
+C In der Stufenform beginnt man mit der ___ Zeile. :: untersten | letzten :: Dort steht nur noch eine Variable.
+O Ordne den Plan für drei Variablen :: dieselbe Variable aus zwei Paaren eliminieren :: das System mit zwei Variablen lösen :: in eine der ersten Gleichungen einsetzen :: Probe in allen drei Gleichungen
+Z $x+y+z=9$, $y=2$, $z=3$. Wie gross ist $x$?
++ $4$
+- $14$
+- $5$
+! $x=9-2-3=4$.
+Z Aus den neuen Gleichungen $y+z=5$ und $y-z=1$ folgt:
++ $y=3$, $z=2$
+- $y=2$, $z=3$
+- $y=6$, $z=-1$
+! Addiert: $2y=6$.
+X Löse $x+y+z=2$, $x-y=1$, $x+y=5$.
++ $(3;2;-3)$
+- $(2;3;-3)$
+- $(3;2;3)$
+! $2x=6$, also $x=3$ und $y=2$. Dann $z=2-5=-3$.
+X Was ergibt (I) $x+2y-z=3$ mal $-2$, addiert zu (II) $2x+y+z=4$?
++ $-3y+3z=-2$
+- $-3y-z=-2$
+- $5y-z=10$
+! $-2x-4y+2z=-6$ plus (II).
+X Die letzte Zeile eines Systems lautet $(p-3)\cdot z=5$. Für welches $p$ gibt es keine Lösung?
++ $p=3$
+- $p=-3$
+- $p=8$
+! Dann steht $0\cdot z=5$ da.
+X Die letzte Zeile lautet $0\cdot z=0$, die anderen Zeilen widersprechen sich nicht. Was gilt?
++ Es gibt unendlich viele Lösungen
+- Es gibt keine Lösung
+- Die einzige Lösung hat $z=0$
+! $z$ darf jede Zahl sein. $x$ und $y$ richten sich danach.
+FIG 3.1 intro :: Der Plan: Hinunter verschwindet in jeder Runde eine Variable. Hinauf setzt du die gefundenen Zahlen ein. Im Bild heissen die Variablen $a$, $b$ und $c$.
+TPL 3:t1 3:t2 3:t3 3:t4 3:h1 3:h2 3:h3

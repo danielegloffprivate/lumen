@@ -348,24 +348,24 @@
         "practice": [
          {
           "type": "choice",
-          "prompt": "Welcher Graph liegt zwischen diesen Schnittstellen $-1$ und $4$ oben?",
+          "prompt": "$x^2$ und $3x+4$ schneiden sich bei $-1$ und $4$. Welcher Graph liegt dazwischen oben?",
           "options": [
-           "die Gerade $3x+4$",
            "die Parabel $x^2$",
-           "abwechselnd beide"
+           "abwechselnd beide",
+           "die Gerade $3x+4$"
           ],
-          "answer": 0,
+          "answer": 2,
           "explain": "Testwert $0$: Die Gerade hat die Höhe $4$, die Parabel $0$."
          },
          {
           "type": "choice",
-          "prompt": "Mit welchem Ausdruck berechnest du diese Fläche?",
+          "prompt": "Mit welchem Ausdruck berechnest du die Fläche zwischen $x^2$ und $3x+4$, von Schnittstelle zu Schnittstelle?",
           "options": [
-           "$\\int_{-1}^4(3x+4-x^2)\\,dx$",
            "$\\int_{-1}^4(x^2+3x+4)\\,dx$",
+           "$\\int_{-1}^4(3x+4-x^2)\\,dx$",
            "$\\int_0^4(3x+4-x^2)\\,dx$"
           ],
-          "answer": 0,
+          "answer": 1,
           "explain": "Oben minus unten, zwischen den beiden Schnittstellen."
          }
         ]
@@ -973,7 +973,7 @@
         "practice": [
          {
           "type": "number",
-          "prompt": "Wie gross ist diese Fläche zwischen $x^2$ und $x$ von $0$ bis $2$?",
+          "prompt": "Wie gross ist die gesamte Fläche zwischen $x^2$ und $x$ von $0$ bis $2$?",
           "kind": "number",
           "exprs": [
            "1"

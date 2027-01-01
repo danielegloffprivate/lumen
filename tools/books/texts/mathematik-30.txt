@@ -1,0 +1,244 @@
+# Asymptoten bestimmen | 🧲
+SUM Senkrechte, waagrechte und schiefe Asymptoten erklären, von hebbaren Lücken unterscheiden und berechnen.
+SRC Serlo – Asymptote | https://de.serlo.org/mathe/1833/asymptote
+SRC Serlo – Berechnung der Asymptote bei gebrochen-rationalen Funktionen | https://de.serlo.org/mathe/1615/berechnung-der-asymptote-bei-gebrochen-rationalen-funktionen
+SRC Serlo – Polstelle | https://de.serlo.org/mathe/1523/polstelle
+SRC Serlo – Hebbare Definitionslücke | https://de.serlo.org/mathe/1529/hebbare-definitionsluecke
+LIC CC BY-SA 4.0
+
+== Senkrechte Asymptoten und Lücken
+FROM 1 3 4
+HOOK Nenner null: Entweder schiesst der Graph davon, oder es fehlt nur ein Punkt.
+GOAL Du findest senkrechte Asymptoten und unterscheidest Polstelle und hebbare Lücke.
+T Eine **Asymptote** ist eine Linie, der sich ein Graph beliebig nähert. Der Abstand wird beliebig klein, wenn man dem Graphen weit genug nach aussen folgt.
+T Eine **gebrochenrationale Funktion** ist ein Bruch aus zwei Polynomen. Wo der Nenner null ist, hat sie eine Definitionslücke. Dort gibt es zwei Möglichkeiten.
+T **Polstelle**: Die Werte gehen gegen $+\infty$ oder $-\infty$. Dort steht eine senkrechte Asymptote $x=x_0$. **Hebbare Lücke**: Der Faktor $(x-x_0)$ lässt sich ganz aus dem Nenner wegkürzen. Dann fehlt nur ein einzelner Punkt, ein Loch.
+T Der Weg: Zähler und Nenner faktorisieren, kürzen, dann schauen, wo der **gekürzte** Nenner null ist.
+K Zuerst kürzen, dann Nullstellen des Nenners suchen.
+K Nenner nach dem Kürzen null: senkrechte Asymptote.
+K Ganz weggekürzt: Loch.
+E Beides in einer Funktion :: $\frac{2x}{x(x-2)}$ hat bei $0$ ein Loch und bei $2$ eine senkrechte Asymptote.
+D Asymptote :: Linie, der sich der Graph einer Funktion beliebig nähert
+D gebrochenrationale Funktion :: Funktion, die ein Bruch aus zwei Polynomen ist
+D Polstelle :: Definitionslücke, in deren Nähe die Funktionswerte gegen $\pm\infty$ gehen
+D hebbare Lücke :: Definitionslücke, die nach dem Kürzen keine Nullstelle des Nenners mehr ist
+B Loch und Pol finden :: Untersuche $f(x)=\frac{x^2-x-2}{x^2-4}$. :: Loch $(2 \mid \frac{3}{4})$, senkrechte Asymptote $x=-2$
+B> Faktorisieren. :: \frac{(x-2)(x+1)}{(x-2)(x+2)}
+B> Lücken ablesen. :: x=2,\ x=-2
+B> Kürzen. :: \frac{x+1}{x+2}
+B> Gekürzter Nenner null: Polstelle. :: x=-2
+B> Höhe des Lochs: $2$ in den gekürzten Bruch einsetzen. :: y=\frac{3}{4}
+S Pol oder Loch?
+N $f(x)=\frac{2x}{x^2-2x}=\frac{2x}{x(x-2)}$ ist bei $0$ und $2$ nicht definiert. Gekürzt: $\frac{2}{x-2}$.
+N Bei $0$ ist der gekürzte Nenner $-2$, nicht null. Dort ist ein **Loch** auf der Höhe $\frac{2}{-2}=-1$. Bei $2$ ist er null: **Polstelle**.
+Q Wo hat $\frac{x-3}{(x-3)(x+5)}$ eine senkrechte Asymptote?
++ nur bei $x=-5$
+- nur bei $x=3$
+- bei $x=3$ und $x=-5$
+! $(x-3)$ kürzt sich weg, dort ist ein Loch.
+P# $f(x)=\frac{x^2-36}{x-6}$ hat bei $x=6$ ein Loch. Auf welcher Höhe? :: 12 ! Gekürzt $x+6$, und $6+6=12$.
+P# Welche Stelle ist eine Polstelle von $\frac{x+1}{x+9}$? :: -9 ! Dort ist der Nenner null und der Zähler $-8$.
+S Mit oder ohne Vorzeichenwechsel
+N Bei $\frac{1}{x-2}$ geht der Graph links gegen $-\infty$ und rechts gegen $+\infty$. Das ist ein Pol **mit Vorzeichenwechsel**.
+N Bei $\frac{1}{(x-2)^2}$ gehen beide Seiten gegen $+\infty$: Pol **ohne Vorzeichenwechsel**. Entscheidend ist, ob der Faktor nach dem Kürzen ungerade oder gerade oft vorkommt.
+Q Welche Funktion hat bei $x=1$ einen Pol ohne Vorzeichenwechsel?
++ $\frac{3}{(x-1)^2}$
+- $\frac{3}{x-1}$
+- $\frac{3}{(x-1)^3}$
+! Der Exponent ist gerade, also ist der Nenner auf beiden Seiten positiv.
+P Was geschieht bei $\frac{x}{x-4}$ knapp links von $4$?
++ Die Werte gehen gegen $-\infty$
+- Die Werte gehen gegen $+\infty$
+- Die Werte gehen gegen $1$
+! Zähler etwa $4$, Nenner klein und negativ.
+W Eine Funktion kann mehrere senkrechte Asymptoten haben. :: $\frac{1}{(x-1)(x+1)}$ hat zwei, $\tan(x)$ sogar unendlich viele.
+W Senkrechte Asymptoten haben eine Gleichung der Form $x=x_0$. :: Alle Punkte der Geraden haben dieselbe erste Koordinate.
+F Jede Nullstelle des Nenners gibt eine senkrechte Asymptote. :: Kürzt sich der Faktor weg, ist es ein Loch.
+F $\frac{1}{x^2+1}$ hat eine senkrechte Asymptote. :: $x^2+1$ ist nie null.
+C Lässt sich der Faktor ganz aus dem Nenner kürzen, heisst die Lücke ___. :: hebbar | hebbare Lücke :: Man könnte sie mit einem einzigen Punkt schliessen.
+O Ordne die Schritte :: Zähler und Nenner faktorisieren :: gemeinsame Faktoren kürzen :: Nullstellen des gekürzten Nenners bestimmen :: Gleichungen $x=x_0$ angeben
+Z Welche senkrechte Asymptote hat $\frac{5}{2x-8}$?
++ $x=4$
+- $x=8$
+- $y=4$
+! $2x-8=0$ gibt $x=4$.
+X Welche senkrechten Asymptoten hat $\frac{x+4}{x^2-9}$?
++ $x=3$ und $x=-3$
+- $x=3$
+- $x=-4$
+! Der Zähler ist bei $3$ und $-3$ nicht null.
+X Was hat $\frac{x^2-x}{x-1}$ bei $x=1$?
++ ein Loch auf der Höhe $1$
+- ein Loch auf der Höhe $0$
+- eine senkrechte Asymptote
+! $\frac{x(x-1)}{x-1}=x$, bei $1$ also $1$.
+X Was hat $\frac{x-2}{(x-2)^2}$ bei $x=2$?
++ eine senkrechte Asymptote
+- ein Loch
+- eine Nullstelle
+! Gekürzt bleibt $\frac{1}{x-2}$. Der Nenner ist bei $2$ noch null.
+X Beide Äste gehen bei $x=-3$ gegen $+\infty$. Welcher Term passt?
++ $\frac{1}{(x+3)^2}$
+- $\frac{1}{x+3}$
+- $\frac{1}{(x-3)^2}$
+! Gerader Exponent und Nullstelle des Nenners bei $-3$.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.1 1 :: Der Graph von $\frac{1}{x-2}$: Links von $2$ geht es nach $-\infty$, rechts nach $+\infty$. Die gestrichelte Linie wird nie erreicht.
+TPL 2:tl2 2:tl3 2:tl4 2:h2
+
+== Waagrechte Asymptoten
+FROM 1 2
+HOOK Tee kühlt auf Zimmertemperatur ab. Der Graph schmiegt sich an eine waagrechte Linie.
+GOAL Du bestimmst waagrechte Asymptoten mit dem Grenzwert für $x \to \pm\infty$.
+T Ist $\lim_{x \to \infty}f(x)=c$ oder $\lim_{x \to -\infty}f(x)=c$ mit einer Zahl $c$, dann ist $y=c$ eine **waagrechte Asymptote**.
+T Bei Brüchen aus Polynomen vergleichst du die Grade. Zählergrad kleiner als Nennergrad: $y=0$. Grade gleich: $y$ ist der Leitkoeffizient oben geteilt durch den unten. Zählergrad grösser: Es gibt **keine** waagrechte Asymptote.
+T Eine Funktion kann höchstens zwei waagrechte Asymptoten haben, eine links und eine rechts. Der Graph darf seine waagrechte Asymptote auch schneiden. Es zählt nur, was weit aussen geschieht.
+K Waagrechte Asymptote: Gleichung $y=c$.
+K $a\cdot e^{bx}+d$ hat die Asymptote $y=d$ (für $a \neq 0$ und $b \neq 0$).
+E Drei Grade :: $\frac{x}{x^2+1}$: $y=0$. $\frac{6x+1}{3x-2}$: $y=2$. $\frac{x^2}{x+1}$: keine.
+D waagrechte Asymptote :: Gerade $y=c$, der sich der Graph für $x \to \infty$ oder $x \to -\infty$ nähert
+D Zählergrad :: höchster Exponent im Zähler
+D Leitkoeffizient :: Zahl vor der höchsten Potenz
+M Gleicher Grad :: y=\frac{a_n}{b_n} :: $a_n$ und $b_n$ sind die Leitkoeffizienten von Zähler und Nenner.
+S Grade vergleichen
+N $\frac{5x^2-1}{2x^2+x}$: Beide Grade sind $2$. Die Asymptote ist $y=\frac{5}{2}$. Das ist genau der **Grenzwert** für $x \to \pm\infty$.
+N $\frac{3}{x+4}$: Zählergrad $0$, Nennergrad $1$. Der Nenner wächst, die Asymptote ist die **$x$-Achse**, also $y=0$.
+Q Welche waagrechte Asymptote hat $\frac{8x-3}{2x+5}$?
++ $y=4$
+- $x=4$
+- $y=-\frac{3}{5}$
+! Leitkoeffizienten $8$ und $2$. Waagrecht heisst $y=\dots$
+P Welche Funktion hat keine waagrechte Asymptote?
++ $\frac{x^2+1}{x-3}$
+- $\frac{x+1}{x^2-3}$
+- $\frac{x+1}{x-3}$
+! Der Zählergrad $2$ ist grösser als der Nennergrad $1$.
+P# $y=c$ ist die waagrechte Asymptote von $\frac{1-6x}{4x+9}$. Wie gross ist $c$? :: -3/2 ! $\frac{-6}{4}$.
+S Asymptoten bei e-Funktionen
+N $2e^{-x}+5$: Für $x \to \infty$ geht $e^{-x}$ gegen $0$. Die Asymptote ist $y=5$. Für $x \to -\infty$ wächst die Funktion **ohne Grenze**, dort gibt es keine.
+N $T(t)=60e^{-0{,}1t}+20$ beschreibt zum Beispiel Tee in Grad Celsius. Auf lange Sicht nähert er sich $20$ Grad, der **Zimmertemperatur**.
+Q Welche waagrechte Asymptote hat $3e^x-7$?
++ $y=-7$ für $x \to -\infty$
+- $y=-7$ für $x \to \infty$
+- $y=-4$ für $x \to -\infty$
+! $e^x$ geht nach links gegen $0$.
+P Der Graph einer Funktion schneidet die Gerade $y=2$ und nähert sich ihr danach immer mehr. Ist $y=2$ eine Asymptote?
++ Ja, es zählt das Verhalten weit aussen
+- Nein, eine Asymptote wird nie geschnitten
+- Nein, sie müsste durch $0$ gehen
+! Eine waagrechte Asymptote darf geschnitten werden.
+W $\frac{x}{x^2+1}$ schneidet die Asymptote $y=0$ bei $x=0$. :: Dort ist der Funktionswert $0$. Weit aussen nähert sich der Graph trotzdem der Achse.
+W Die Gerade $y=3$ ist waagrecht. :: Alle Punkte haben die Höhe $3$.
+F Bei gleichem Grad ist die Asymptote immer $y=1$. :: Nur wenn die Leitkoeffizienten gleich sind.
+F Ist der Zählergrad kleiner, gibt es keine waagrechte Asymptote. :: Dann ist es $y=0$.
+C Ist der Nennergrad grösser als der Zählergrad, ist die Asymptote $y=$ ___. :: 0 :: Der Bruch wird weit aussen beliebig klein.
+Z Welche waagrechte Asymptote hat $\frac{x+6}{x-2}$?
++ $y=1$
+- $y=-3$
+- $x=2$
+! Beide Leitkoeffizienten sind $1$.
+X Welche Asymptoten hat $\frac{4x}{x+1}$?
++ $x=-1$ und $y=4$
+- $x=1$ und $y=4$
+- $x=4$ und $y=-1$
+! Nenner null bei $-1$, Leitkoeffizienten $4$ und $1$.
+X Welche waagrechte Asymptote hat $\frac{7x+2}{x^2+5}$?
++ $y=0$
+- $y=7$
+- keine
+! Der Nennergrad ist grösser.
+X Welcher Zahl nähert sich $50-30e^{-0{,}2t}$ für $t \to \infty$?
++ $50$
+- $20$
+- $30$
+! $e^{-0{,}2t}$ geht gegen $0$.
+X Wie viele waagrechte Asymptoten kann eine Funktion höchstens haben?
++ zwei
+- eine
+- beliebig viele
+! Eine für $x \to \infty$ und eine für $x \to -\infty$.
+FIG 1.0 intro
+FIG 1.1 0 :: Zählergrad und Nennergrad sind gleich: Der Graph nähert sich der Höhe $\frac{6}{3}=2$.
+TPL 1:t1 1:t2 1:t5 1:t6 1:t7 1:h4
+
+== Schiefe Asymptoten
+FROM 2 1
+HOOK Der Rest der Polynomdivision ist genau der Abstand zur Asymptote.
+GOAL Du bestimmst schiefe Asymptoten mit der Polynomdivision.
+T Ist der Zählergrad genau um **$1$ grösser** als der Nennergrad, nähert sich der Graph einer schrägen Geraden $y=mx+n$ mit $m \neq 0$. Sie heisst **schiefe Asymptote**.
+T Du findest sie mit der Polynomdivision. Das Ergebnis ist eine Gerade plus ein Restbruch. Im Restbruch hat der Nenner den höheren Grad. Darum geht er für $x \to \pm\infty$ gegen $0$, und übrig bleibt die Gerade.
+T Der Restbruch ist der senkrechte Abstand zwischen Graph und Gerade. Ist er positiv, liegt der Graph darüber, ist er negativ, darunter.
+T Ist der Zählergrad um mehr als $1$ grösser, nähert sich der Graph keiner Geraden, sondern einer **Kurve**, zum Beispiel einer Parabel.
+K Zählergrad $=$ Nennergrad $+1$: schiefe Asymptote.
+K Dividieren, Restbruch weglassen, Gerade ablesen.
+E Ablesen :: $\frac{x^2+3x+1}{x}=x+3+\frac{1}{x}$, also $y=x+3$
+D schiefe Asymptote :: schräge Gerade $y=mx+n$ mit $m \neq 0$, der sich der Graph weit aussen nähert
+D Restbruch :: Bruch, der nach der Division übrig bleibt; sein Zählergrad ist kleiner als der Nennergrad
+D Polynomdivision :: schriftliche Division von zwei Polynomen
+M Zerlegung :: f(x)=mx+n+\frac{r(x)}{q(x)} :: $q$ ist der Nenner, $r$ der Rest der Division mit kleinerem Grad als $q$.
+B Mit Polynomdivision :: Bestimme die schiefe Asymptote von $f(x)=\frac{2x^2+x-4}{x-1}$. :: $y=2x+3$
+B> $2x^2:x=2x$. Mal $(x-1)$, abziehen. :: (2x^2+x)-(2x^2-2x)=3x
+B> $-4$ herunterholen, $3x:x=3$, abziehen. :: (3x-4)-(3x-3)=-1
+B> Als Summe schreiben. :: f(x)=2x+3-\frac{1}{x-1}
+B> Der Restbruch geht gegen null. :: y=2x+3
+S Dividieren und ablesen
+N $\frac{x^2+x+2}{x+1}$: Es ist $x^2+x=x(x+1)$. Also $f(x)=x+\frac{2}{x+1}$. Die **schiefe Asymptote** ist $y=x$.
+N Bei $x=-1$ steht zusätzlich eine senkrechte Asymptote, denn der Zähler ist dort $2$ und nicht null.
+Q Welche schiefe Asymptote hat $f(x)=3x-2+\frac{5}{x+4}$?
++ $y=3x-2$
+- $y=3x+3$
+- $y=5$
+! $\frac{5}{x+4}$ geht gegen $0$.
+P Welche Funktion hat eine schiefe Asymptote?
++ $\frac{x^3-1}{x^2+2}$
+- $\frac{x^2-1}{x^2+2}$
+- $\frac{x^3-1}{x+2}$
+! Der Zählergrad ist genau um $1$ grösser. Bei der dritten ist er um $2$ grösser.
+P# Die schiefe Asymptote von $\frac{x^2-4x+7}{x-3}$ ist $y=x+n$. Wie gross ist $n$? :: -1 ! $(x-3)(x-1)=x^2-4x+3$, Rest $4$. Also $y=x-1$.
+S Darüber oder darunter?
+N Bei $f(x)=x+\frac{2}{x+1}$ ist der Restbruch für $x>-1$ positiv. Dort liegt der Graph **über** der Geraden. Für $x<-1$ ist er negativ, und der Graph liegt **darunter**.
+Q Wo liegt der Graph von $2x+1-\frac{3}{x^2}$ verglichen mit der Geraden $y=2x+1$?
++ immer darunter
+- immer darüber
+- rechts darüber, links darunter
+! $-\frac{3}{x^2}$ ist für alle $x \neq 0$ negativ.
+P Wie gross ist der senkrechte Abstand zwischen $f(x)=x-5+\frac{12}{x}$ und der Asymptote bei $x=6$?
++ $2$
+- $12$
+- $3$
+! Der Restbruch ist $\frac{12}{6}$.
+W Der Restbruch geht für $x \to \pm\infty$ gegen $0$. :: Sein Nennergrad ist grösser.
+W $\frac{x^2+1}{x}$ hat eine senkrechte und eine schiefe Asymptote. :: $x=0$ und $y=x$.
+F Jeder Bruch aus Polynomen hat eine schiefe Asymptote. :: Nur wenn der Zählergrad genau um $1$ grösser ist.
+F Eine gebrochenrationale Funktion kann für $x \to \infty$ zugleich eine waagrechte und eine schiefe Asymptote haben. :: Die Grade erlauben nur einen der beiden Fälle.
+C Die schiefe Asymptote findet man mit der ___. :: Polynomdivision | Division :: Zähler durch Nenner.
+O Ordne die Schritte :: Zählergrad und Nennergrad vergleichen :: Zähler durch Nenner dividieren :: Restbruch weglassen :: Gerade $y=mx+n$ angeben
+Z Welche schiefe Asymptote hat $\frac{4x^2+x-1}{x}$?
++ $y=4x+1$
+- $y=4x-1$
+- $y=4x$
+! $4x+1-\frac{1}{x}$.
+X Bestimme die schiefe Asymptote von $\frac{x^2+5x+2}{x+2}$.
++ $y=x+3$
+- $y=x+5$
+- $y=x+1$
+! $(x+2)(x+3)=x^2+5x+6$, Rest $-4$.
+X Alle Asymptoten von $x+1+\frac{1}{x-2}$ sind:
++ $y=x+1$ und $x=2$
+- $y=x+1$ und $y=0$
+- $y=x$ und $x=-2$
+! Restbruch gegen null gibt die schiefe, Nenner null die senkrechte.
+X Welcher Kurve nähert sich $\frac{x^3+1}{x}$ für grosse $x$?
++ $y=x^2$
+- $y=x$
+- $y=x^3$
+! $x^2+\frac{1}{x}$. Der Zählergrad ist um $2$ grösser.
+X Der Graph hat die Asymptoten $x=1$ und $y=2x$. Welcher Term passt?
++ $2x+\frac{3}{x-1}$
+- $2x+\frac{3}{x+1}$
+- $\frac{2x}{x-1}$
+! Der Restbruch muss bei $x=1$ den Nenner null haben. $\frac{2x}{x-1}$ hat die waagrechte Asymptote $y=2$.
+FIG 1.3 1 :: Ein Beispiel mit Minus: Bei $x-\frac{2}{x+1}$ ist der Restbruch für $x>-1$ negativ, und der Graph liegt dort unter der Geraden $y=x$. Für $x<-1$ liegt er darüber.
+FIG 1.6 intro :: Der Restbruch (rot) ist der Abstand zur Geraden. Er schrumpft nach aussen, also läuft der Graph immer enger an der Geraden entlang. Im Bild heisst der Achsenabschnitt $t$ statt $n$.
+TPL 1:t4 1:h1 1:h2 1:h3

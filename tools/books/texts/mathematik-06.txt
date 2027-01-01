@@ -1,0 +1,178 @@
+# Gleichungen dritten Grades mit Polynomdivision | ➗
+SUM Ein Polynom durch einen Linearfaktor teilen und damit Gleichungen dritten Grades auf quadratische zurückführen.
+SRC Serlo – Polynomdivision | https://de.serlo.org/mathe/1533/polynomdivision
+SRC Serlo – Linearfaktorzerlegung durchführen | https://de.serlo.org/mathe/2189/linearfaktorzerlegung-durchfuehren
+SRC Serlo – Nullstellen berechnen | https://de.serlo.org/mathe/1531/nullstellen-berechnen
+LIC CC BY-SA 4.0
+
+== Polynome dividieren
+FROM 1
+HOOK Schriftlich dividieren kennst du mit Zahlen. Mit $x$ geht es nach demselben Muster.
+GOAL Du teilst ein Polynom durch einen Term wie $x-2$.
+T Ein **Polynom** ist eine Summe aus Potenzen von $x$ mit Zahlen davor, zum Beispiel $x^3-4x^2+x+6$. Der höchste Exponent heisst **Grad**.
+T Bei der **Polynomdivision** wiederholst du drei Schritte: **D**ividieren, **M**ultiplizieren, **S**ubtrahieren. Du teilst das höchste Glied durch $x$, multiplizierst das Ergebnis mit dem ganzen Divisor und ziehst das ab.
+T Nach jeder Runde wird der Grad kleiner. Bleibt am Schluss $0$ übrig, geht die Division auf. Sonst bleibt ein **Rest**.
+T Vorher ordnest du das Polynom nach fallenden Exponenten. Fehlt eine Potenz, schreibst du sie mit dem Faktor $0$ hin.
+K Immer D, M, S, bis der Grad des Rests kleiner ist als der des Divisors.
+K Beim Subtrahieren drehen alle Vorzeichen in der Klammer.
+K Kontrolle: Ergebnis mal Divisor gibt wieder das Polynom.
+E Lücke füllen :: $x^3-7x+6$ schreibst du als $x^3+0x^2-7x+6$.
+D Polynom :: Summe von Gliedern wie $3x^2$, $-x$ oder $5$, mit natürlichen Zahlen als Exponenten
+D Grad :: höchster Exponent von $x$ in einem Polynom
+D Divisor :: Zahl oder Term, durch den man teilt
+D Rest :: was nach der letzten Subtraktion übrig bleibt
+B Division ohne Rest :: Berechne $(x^3-4x^2+x+6):(x-2)$. :: $x^2-2x-3$
+B> $x^3:x=x^2$. Mal $(x-2)$, dann abziehen. :: (x^3-4x^2)-(x^3-2x^2)=-2x^2
+B> Nächstes Glied herunterholen. :: -2x^2+x
+B> $-2x^2:x=-2x$. Mal $(x-2)$, dann abziehen. :: (-2x^2+x)-(-2x^2+4x)=-3x
+B> $6$ herunterholen, $-3x:x=-3$, abziehen. :: (-3x+6)-(-3x+6)=0
+B> Ergebnis ablesen. :: x^2-2x-3
+S Die erste Runde
+N Du rechnest $(x^3+5x^2+7x+2):(x+2)$. **Dividieren**: $x^3:x=x^2$. **Multiplizieren**: $x^2(x+2)=x^3+2x^2$.
+N **Subtrahieren**: $(x^3+5x^2)-(x^3+2x^2)=3x^2$. Dann holst du $7x$ herunter und beginnst wieder mit $3x^2+7x$.
+Q Bei $(x^3+5x^2+7x+2):(x+2)$ hast du schon $x^2$ und machst mit $3x^2+7x$ weiter. Was ist das nächste Glied im Ergebnis?
++ $3x$
+- $3x^2$
+- $7x$
+! $3x^2:x=3x$.
+P Die nächste Subtraktion ist $(3x^2+7x)-(3x^2+6x)$. Was bleibt?
++ $x$
+- $13x$
+- $-x$
+! $7x-6x=x$.
+P# Berechne das ganze Ergebnis von $(x^3+5x^2+7x+2):(x+2)$. :: x^2+3x+1 ! Nach $x+2$ bleibt noch $(x+2):(x+2)=1$.
+S Vorzeichen und Lücken
+N Beim Abziehen steht eine Klammer: $(-2x^2+x)-(-2x^2+4x)$. Aus $-(+4x)$ wird $-4x$. Hier passieren die meisten Fehler.
+N Fehlt ein Glied, setzt du eine **Null** ein. So bleiben gleiche Potenzen untereinander: $x^3-8=x^3+0x^2+0x-8$.
+Q Was ist $(4x^2-5x)-(4x^2-8x)$?
++ $3x$
+- $-13x$
+- $-3x$
+! $-5x-(-8x)=-5x+8x$.
+P# Berechne $(x^3-8):(x-2)$. :: x^2+2x+4 ! Mit $0x^2$ und $0x$ rechnen. Kontrolle: $(x-2)(x^2+2x+4)=x^3-8$.
+P# Welcher Rest bleibt bei $(x^2+3x+5):(x+1)$? :: 3 ! $x^2+3x+5=(x+1)(x+2)+3$.
+W Der Rest hat immer einen kleineren Grad als der Divisor. :: Sonst könnte man noch einmal dividieren.
+W Teilt man ein Polynom dritten Grades durch $x-1$, hat das Ergebnis den Grad $2$. :: $x^3:x=x^2$.
+F $(x^2+x)-(x^2-3x)=-2x$ :: $x+3x=4x$.
+F $x^3+2x-1$ kann man ohne Ergänzen sicher untereinander schreiben. :: Es fehlt $0x^2$.
+C Die drei Schritte heissen dividieren, multiplizieren und ___. :: subtrahieren :: So entsteht der neue Rest.
+O Ordne eine Runde der Polynomdivision :: höchstes Glied durch $x$ teilen :: das Ergebnis mit dem Divisor multiplizieren :: das Produkt abziehen :: das nächste Glied herunterholen
+Z Was ist das erste Glied von $(2x^3-x^2+4):(x+3)$?
++ $2x^2$
+- $2x^3$
+- $x^2$
+! $2x^3:x=2x^2$.
+Z Was ist $(x^2-5x+6):(x-2)$?
++ $x-3$
+- $x+3$
+- $x-4$
+! $(x-2)(x-3)=x^2-5x+6$.
+X Berechne $(x^3+2x^2-5x-6):(x+1)$.
++ $x^2+x-6$
+- $x^2+3x-6$
+- $x^2+x+6$
+! Kontrolle: $(x+1)(x^2+x-6)=x^3+2x^2-5x-6$.
+X Wie schreibst du $2x+x^3-4$ für die Division auf?
++ $x^3+0x^2+2x-4$
+- $2x+x^3+0x^2-4$
+- $x^3+2x-4+0x^2$
+! Nach fallenden Exponenten ordnen und die Lücke mit $0x^2$ füllen.
+X Du dividierst und hast den Rest $0$. Was heisst das?
++ Der Divisor ist ein Faktor des Polynoms
+- Das Polynom hat keine Nullstellen
+- Das Ergebnis der Division ist $0$
+! Polynom $=$ Divisor mal Ergebnis, ohne Zusatz.
+X Womit kontrollierst du $(x^3-1):(x-1)=x^2+x+1$?
++ $(x-1)(x^2+x+1)$ ausrechnen
+- $x^2+x+1$ gleich null setzen
+- $x^3-1$ durch $x^2$ teilen
+! Die Multiplikation macht die Division rückgängig.
+TPL 1:t1
+
+== Gleichungen dritten Grades lösen
+FROM 2 3
+HOOK Eine Lösung errätst du. Den Rest erledigt die Formel, die du schon kennst.
+GOAL Du löst eine Gleichung dritten Grades mit Raten, Polynomdivision und Lösungsformel.
+T Für $ax^3+bx^2+cx+d=0$ brauchst du einen **ersten Treffer**. Setze kleine ganze Zahlen ein: $1$, $-1$, $2$, $-2$, $3$, $-3$. Sind alle Koeffizienten ganz, muss eine ganze Lösung ein Teiler von $d$ sein.
+T Ist $x_1$ eine Lösung, so ist $(x-x_1)$ ein Faktor des Polynoms. Die Division durch $(x-x_1)$ geht auf und lässt ein Polynom **zweiten Grades** übrig.
+T Dieses setzt du null und löst es mit der Lösungsformel oder mit Vieta. Zusammen gibt es eine, zwei oder drei reelle Lösungen.
+K Lösung $2$: durch $(x-2)$ teilen. Lösung $-2$: durch $(x+2)$ teilen.
+K Fehlt die Zahl ohne $x$, klammerst du zuerst $x$ aus.
+K Die erratene Lösung gehört am Schluss auch zur Antwort.
+E Ausklammern :: $x^3-x^2-6x=x(x^2-x-6)=0$ gibt $x=0$, $x=3$ und $x=-2$.
+D Gleichung dritten Grades :: Gleichung, in der $x^3$ die höchste Potenz ist
+D Abspalten :: eine Nullstelle $x_1$ als Faktor $(x-x_1)$ vom Polynom wegteilen
+D Restgleichung :: quadratische Gleichung, die nach der Division übrig bleibt
+M Abspalten :: P(x)=(x-x_1)\cdot Q(x) :: $x_1$ ist eine Nullstelle von $P$. $Q$ hat einen Grad weniger.
+B Ganz durchgerechnet :: Löse $x^3-2x^2-5x+6=0$. :: $x=1$, $x=3$, $x=-2$
+B> Raten: $1$ einsetzen. :: 1-2-5+6=0
+B> Durch $(x-1)$ teilen. :: (x^3-2x^2-5x+6):(x-1)=x^2-x-6
+B> Restgleichung lösen. :: x^2-x-6=0 \Rightarrow x=3 \text{ oder } x=-2
+B> Alle Lösungen nennen. :: x_1=1,\ x_2=3,\ x_3=-2
+S Die erste Lösung finden
+N Bei $x^3+4x^2-29x+24=0$ probierst du Teiler von $24$. Für $x=1$: $1+4-29+24=0$. **Treffer**.
+N Die Division durch $(x-1)$ gibt $x^2+5x-24$. Diese Restgleichung hat die Lösungen $3$ und $-8$.
+Q Welche Zahl löst $x^3-3x^2-x+3=0$?
++ $-1$
+- $2$
+- $-3$
+! $-1-3+1+3=0$. Für $2$ gibt es $-3$, für $-3$ gibt es $-48$.
+P Durch welchen Term teilst du, wenn $-4$ eine Lösung ist?
++ $x+4$
+- $x-4$
+- $x$
+! Der Faktor muss für $x=-4$ null werden.
+P Welche Zahl kommt als ganze Lösung von $x^3+2x^2-9x-10=0$ nicht in Frage?
++ $3$
+- $2$
+- $-5$
+! $3$ teilt $10$ nicht. Nur Teiler von $10$ sind möglich.
+S Den Rest lösen
+N Nach der Division steht $(x-x_1)\cdot Q(x)=0$. Ein Produkt ist null, wenn ein **Faktor null** ist. Also löst du noch $Q(x)=0$.
+N Die Diskriminante von $Q$ entscheidet: Hat $Q(x)=0$ keine reelle Lösung, bleibt nur $x_1$. Beispiel: $(x-2)(x^2+1)=0$ hat nur $x=2$.
+Q# Löse $(x-4)(x^2-5x+6)=0$. Gib alle Lösungen an. :: 4;2;3 ! $x^2-5x+6=(x-2)(x-3)$.
+P# $x=2$ löst $x^3-7x+6=0$. Teile durch $(x-2)$. Was kommt heraus? :: x^2+2x-3 ! Mit $0x^2$ rechnen: $(x-2)(x^2+2x-3)=x^3-7x+6$.
+P# Gib nun alle Lösungen von $x^3-7x+6=0$ an. :: 2;1;-3 ! $x^2+2x-3=(x-1)(x+3)$.
+S Wenn keine Zahl am Schluss steht
+N Bei $x^3+2x^2-8x=0$ hat jeder Summand ein $x$. **Ausklammern** gibt $x(x^2+2x-8)=0$. Also $x=0$, $x=2$ oder $x=-4$.
+N Teile nie durch $x$. Sonst geht die Lösung $x=0$ verloren.
+Q# Löse $x^3-25x=0$. Gib alle Lösungen an. :: 0;5;-5 ! $x(x^2-25)=0$.
+P Jemand teilt $x^3=4x$ durch $x$ und erhält $x=\pm 2$. Was fehlt?
++ die Lösung $0$
+- die Lösung $4$
+- die Lösung $-4$
+! $0^3=4\cdot 0$ stimmt auch.
+W Eine Gleichung dritten Grades hat höchstens drei reelle Lösungen. :: Nach dem Abspalten bleibt eine quadratische Gleichung mit höchstens zwei.
+W Geht die Division durch $(x-3)$ auf, ist $3$ eine Lösung. :: Dann ist $(x-3)$ ein Faktor des Polynoms.
+F Ist $5$ eine Lösung, teilt man durch $(x+5)$. :: Man teilt durch $(x-5)$.
+F Nach dem Lösen der Restgleichung hat man alle Lösungen und kann die erratene weglassen. :: Die erratene Lösung gehört dazu.
+C Nach dem Abspalten einer Lösung bleibt ein Polynom vom Grad ___. :: 2 | zwei :: Der Grad sinkt um eins.
+O Ordne das Lösungsverfahren :: eine Lösung durch Probieren finden :: durch den passenden Linearfaktor teilen :: die Restgleichung lösen :: alle Lösungen zusammenstellen
+Z Was ist der erste Schritt bei $x^3-9x^2+14x=0$?
++ $x$ ausklammern
+- durch $(x-1)$ teilen
+- die Lösungsformel brauchen
+! Danach bleibt $x^2-9x+14=0$.
+X Löse $x^3-6x^2+11x-6=0$.
++ $1$, $2$ und $3$
+- $-1$, $-2$ und $-3$
+- $1$, $-2$ und $3$
+! $1-6+11-6=0$. Die Division gibt $x^2-5x+6$.
+X Wie viele reelle Lösungen hat $(x+1)(x^2+x+2)=0$?
++ eine
+- zwei
+- drei
+! $x^2+x+2$ hat $D=1-8=-7$.
+X Löse $x^3+x^2-12x=0$.
++ $0$, $3$ und $-4$
+- $3$ und $-4$
+- $0$, $-3$ und $4$
+! $x(x^2+x-12)=x(x-3)(x+4)$.
+X $x=-1$ löst $x^3+4x^2+5x+2=0$. Welche anderen Lösungen gibt es?
++ nur noch $-2$
+- $1$ und $2$
+- nur noch $2$
+! Die Division durch $(x+1)$ gibt $x^2+3x+2=(x+1)(x+2)$.
+FIG 1.0 intro
+FIG 1.1 0
+TPL 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4
