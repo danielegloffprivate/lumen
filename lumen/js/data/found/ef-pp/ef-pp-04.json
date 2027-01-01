@@ -1,1 +1,790 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Wahlwerk persönlich beurteilen","emoji":"📚","summary":"Wie du dein Urteil über ein Wahlwerk klar aufbaust und mit Kriterien und Belegen begründest.","sources":[{"kind":"url","name":"Rezension schreiben — So überzeugt sie! · Studyflix","url":"https://studyflix.de/deutsch/rezension-schreiben-2807"},{"kind":"url","name":"Rezension – Wikipedia","url":"https://de.wikipedia.org/wiki/Rezension"}]},"groups":[{"title":"Persönliche Beurteilung eines Werks","blocks":[{"title":"Dein Urteil zum Wahlwerk begründen","emoji":"⚖️","lernziele":["ef-pp-04"],"sources":[{"source":1,"location":"Aufbau, Kriterien, häufige Fehler, Bewertung vs. Rezension"},{"source":2,"location":"Definition, Funktionen, wertend vs. Referat"}],"overview":["Eine persönliche Beurteilung ist wie eine **Rezension**. Du stellst das Werk kurz vor. Dann sagst du, wie du es findest. Und vor allem: warum.","Der Unterschied zur Inhaltsangabe ist klar. Ein Referat oder Abstract fasst nur zusammen. Eine Rezension ist **wertend**. Sie enthält ein Urteil.","Der Aufbau hat drei Teile. Die **Einleitung** nennt die wichtigsten Angaben zum Werk. Der **Hauptteil** fasst kurz zusammen und begründet deine Meinung. Der **Schluss** zieht ein Fazit und gibt eine Empfehlung.","Ein Urteil wird erst durch **Kriterien** überzeugend. Beispiele sind Thema, Sprache und Stil, Figuren oder Spannung. Belege deine Meinung mit Beispielen oder kurzen Zitaten.","Verschiedene Leser können zum selben Werk ganz verschiedene Urteile fällen. Das ist normal. Wichtig ist, dass dein Urteil **nachvollziehbar** ist."],"intro":{"hook":"«War gut.» Zwei Wörter, null Punkte. Warum? Weil niemand weiss, was du meinst.","why":"In der Matura sollst du nicht nur wissen, was im Wahlwerk steht. Du sollst sagen, was du davon hältst. Und das überzeugend begründen.","goals":["Du kannst eine Beurteilung in Einleitung, Hauptteil und Schluss gliedern.","Du kannst dein Urteil mit Kriterien und Belegen begründen.","Du erkennst typische Fehler, z. B. Urteile ohne Begründung."]},"keyPoints":["Eine Rezension informiert über das Werk und begründet die eigene Meinung nachvollziehbar.","Eine blosse Bewertung nennt nur ein kurzes Urteil – das reicht nicht.","Einleitung: Titel, Autor, Erscheinungsjahr, Verlag, Genre, Hauptthema – knapp gehalten.","Hauptteil: kurze Zusammenfassung, dann das Urteil mit Begründung.","Schluss: Gesamteindruck, Empfehlung und für wen das Werk passt.","Jede Meinung braucht eine Begründung, etwa mit Beispielen oder kurzen Zitaten."],"examples":[{"concept":"Unbegründetes vs. begründetes Urteil","example":"«Das Buch ist langweilig.» ist ein Urteil ohne Grund. Besser: «Mich hat das Thema gepackt, weil es zum Nachdenken über mein eigenes Verhalten anregt.»"},{"concept":"Kriterium Sprache und Stil","example":"Du fragst dich: Waren die Sätze verständlich oder kompliziert? Ein kurzes Zitat zeigt dem Leser den Stil direkt."},{"concept":"Schluss mit Empfehlung","example":"Studyflix empfiehlt Kafkas «Die Verwandlung» Lesern, die sich für psychologische Themen interessieren und mit offenen Fragen umgehen können."},{"concept":"Rezension vs. Referat","example":"Ein Referat sagt nur, worum es geht. Eine Rezension sagt zusätzlich, wie gut das Werk ist – und warum."}],"story":{"title":"Das leere Feld «Beurteilung»","setting":"Du sitzt über deinem Wahlwerk. Morgen ist die PP-Prüfung. Die letzte Frage lautet: «Beurteilen Sie das Werk persönlich und begründen Sie.»","ending":"Dein Text hat jetzt Einleitung, Hauptteil und Schluss. Jede Meinung hat einen Grund. Du bist bereit.","scenes":[{"heading":"Der erste Satz","narration":["Du willst sofort loslegen: «Mir hat das Buch gefallen.»","Was du schreibst, ist im Grund eine **Rezension**: Sie informiert über ein Werk und begründet ein Urteil. Ein **Referat** fasst nur zusammen, eine Rezension ist wertend. Eine blosse Bewertung wie «vier Sterne» nennt nur ein kurzes Urteil ohne Gründe.","Sie hat drei Teile. Die Einleitung bleibt knapp und stellt das Werk vor. Dein ganzes Urteil kommt erst später.","Doch der Leser weiss noch nicht einmal, um welches Werk es geht."],"challenge":{"prompt":"Was gehört an den Anfang deiner Beurteilung?","options":["Dein Gesamturteil mit Note und Empfehlung","Titel, Autor und Hauptthema des Werks","Eine ausführliche Zusammenfassung aller Kapitel"],"answer":1,"explain":"Die Einleitung gibt Orientierung: Titel, Autor, Erscheinungsjahr, Genre und Hauptthema – knapp."},"practice":[{"type":"gap","prompt":"Ein Text fasst ein Buch nur zusammen und wertet nicht. Er ist keine Rezension, sondern ein ___.","answers":["Referat"],"hint":"Man hält so etwas oft in der Schule.","explain":"Eine Rezension informiert auch, aber sie begründet zusätzlich ein Urteil."},{"type":"choice","prompt":"«Vier von fünf Sternen!» Warum ist das noch keine Rezension?","options":["Es ist zu positiv für eine Rezension.","Es enthält ein Urteil, das ist verboten.","Es nennt ein Urteil, aber keine Gründe."],"answer":2,"explain":"Rezensionen dürfen und sollen werten. Sie müssen das Urteil aber begründen."}]},{"heading":"Die Falle Inhaltsangabe","narration":["Du schreibst eine ganze Seite über den Inhalt.","Am Ende steht ein einziger Satz: «Insgesamt gut.»"],"challenge":{"prompt":"Was ist hier das Problem?","options":["Die Zusammenfassung ist noch zu kurz geraten","Es fehlen die vollständigen Literaturangaben am Ende","Fast nur Inhalt, kaum begründete Bewertung"],"answer":2,"explain":"Ein häufiger Fehler: nur Inhalt, kaum Urteil. Die Zusammenfassung soll kurz sein, das Urteil steht im Zentrum."},"practice":[{"type":"gap","prompt":"Die Inhaltsangabe einer Rezension bleibt kurz. Im Zentrum steht dein begründetes ___.","answers":["Urteil","Werturteil"],"hint":"Auch ein Gericht fällt eines.","explain":"Ein häufiger Fehler ist viel Inhalt und nur ein Satz Bewertung."},{"type":"choice","prompt":"Dein Entwurf hat 30 Zeilen Inhalt und eine Zeile Urteil. Wie überarbeitest du ihn?","options":["Inhalt stark kürzen, Urteil mit Gründen ausbauen","Inhalt noch genauer machen, Urteil streichen","Inhalt lassen und am Schluss «sehr gut» schreiben"],"answer":0,"explain":"Die Zusammenfassung gibt nur Orientierung. Das begründete Urteil braucht den Platz."}]},{"heading":"Warum eigentlich?","narration":["Du notierst: «Teile waren langweilig.»","Deine Lehrerin schreibt daneben: «Warum?»","Ein **Kriterium** ist ein Gesichtspunkt, nach dem du urteilst: Thema, Sprache und Stil, Figuren oder Spannung. Der Preis oder die Seitenzahl sagen nichts über die Qualität des Textes.","Dazu gehört ein **Beleg**: ein Beispiel oder ein kurzes Zitat. Ein Zitat kann zeigen, wie ein Autor schreibt. Kriterium und Beleg zusammen sind deine **Begründung**. So wird aus Bauchgefühl ein Urteil, das andere nachvollziehen können. Ohne sie ist keine Meinung etwas wert."],"challenge":{"prompt":"Wie verbesserst du den Satz?","options":["Du ergänzt Kriterium und Beispiel aus dem Werk","Du verstärkst ihn zu «wirklich sehr langweilig»","Du streichst den Satz, weil Kritik unhöflich ist"],"answer":0,"explain":"Eine Meinung braucht einen Grund. Kriterium plus Beispiel macht dein Urteil nachvollziehbar."},"practice":[{"type":"gap","prompt":"Ein Kriterium allein genügt nicht. Ein Beispiel oder ein kurzes Zitat aus dem Buch dient dazu als ___.","answers":["Beleg","Textbeleg","Beweis","Nachweis"],"hint":"Man verlangt ihn auch beim Einkaufen.","explain":"Kriterium und Beleg bilden zusammen die Begründung."},{"type":"choice","prompt":"«Die Figuren wirken lebendig, etwa wenn Anna im dritten Kapitel lügt und rot wird.» Was ist hier das Kriterium?","options":["Die Stelle im dritten Kapitel","Die Gestaltung der Figuren","Die Lüge von Anna"],"answer":1,"explain":"Beurteilt werden die Figuren. Die Stelle mit Anna ist der Beleg dafür."}]},{"heading":"Kritik, aber fair","narration":["Ein Kapitel hat dich richtig genervt.","Nach diesem Muster geht es: Kriterium nennen, Wirkung sagen, Stelle zeigen. Zum Beispiel: «Die vielen Fachwörter bremsen beim Lesen, etwa im zweiten Kapitel.» Das ist deutliche Kritik, aber ohne Angriff auf eine Person.","Du willst schreiben: «Der Autor ist offensichtlich unfähig.»"],"challenge":{"prompt":"Was ist besser?","options":["Den Satz so lassen, weil er ehrlich gemeint ist","Die Kritik am Werk festmachen, z. B. an der Sprache","Ganz auf Kritik verzichten und nur Positives nennen"],"answer":1,"explain":"Beleidigende Aussagen über Beteiligte sind ein typischer Fehler. Kritisiere das Werk mit Gründen."},"practice":[{"type":"gap","prompt":"Faire Kritik greift nie Beteiligte an. Sie richtet sich nicht gegen den Autor, sondern gegen das ___.","answers":["Werk","Buch","Geschriebene"],"hint":"Das, was er geschaffen hat","explain":"Beleidigungen sind ein typischer Fehler. Gründe am Text überzeugen."},{"type":"choice","prompt":"Du willst kritisieren, dass ein Buch langweilig ist. Welcher Satz ist fair und begründet?","options":["Die Autorin hat offenbar selbst beim Schreiben geschlafen.","Das Buch ist langweilig, das merkt jeder nach einer Seite.","Die Spannung fehlt, denn das Ende steht schon im ersten Kapitel fest."],"answer":2,"explain":"Der Satz nennt Kriterium, Wirkung und Stelle. Die anderen greifen an oder behaupten nur."}]},{"heading":"Zwei Meinungen, ein Buch","narration":["In der Pause liest deine Freundin deinen Text. Sie fand dasselbe Werk grossartig. «Dann hat eine von uns unrecht», sagst du. «Nein», sagt sie.","Zum selben Werk gibt es oft gegensätzliche Urteile. Sie reichen vom vollen Lob bis zum **Verriss**, einem völlig negativen Urteil. Beide können gut sein. Es zählt nicht, ob du lobst, sondern ob du dein Urteil begründest.","Genau darum liest man Rezensionen. Jedes Jahr erscheinen unzählige Bücher, und Rezensionen geben Orientierung bei der Auswahl. Das Lesen des Werks selbst ersetzen sie nicht."],"challenge":{"prompt":"Dein Urteil fällt ganz anders aus als das deiner Freundin. Was tust du?","options":["Du passt dein Urteil an ihres an","Du streichst dein Urteil ganz","Du prüfst, ob deine Gründe tragen"],"answer":2,"explain":"Verschiedene Urteile sind normal. Entscheidend ist, dass jedes nachvollziehbar begründet ist.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Jedes Jahr erscheinen unzählige Bücher. Rezensionen geben den Lesenden Orientierung bei der ___.","answers":["Auswahl","Wahl","Buchauswahl","Bücherwahl"],"hint":"Was soll ich lesen?","explain":"Rezensionen helfen beim Entscheiden. Das eigene Lesen ersetzen sie nicht."},{"type":"choice","prompt":"Eine Rezension verreisst ein Buch mit drei belegten Kriterien. Eine andere schreibt nur: «Einfach wunderbar!» Welche ist besser?","options":["Das Lob, denn eine Rezension soll freundlich sein.","Der Verriss, denn sein Urteil ist nachvollziehbar.","Beide sind gleich gut, denn Geschmack ist frei."],"answer":1,"explain":"Es zählt nicht, ob gelobt wird, sondern ob das Urteil begründet ist."}]},{"heading":"Der Schluss","narration":["Du bist fast fertig.","Es fehlt nur noch der letzte Absatz.","Der **Schluss** fasst deinen Gesamteindruck zusammen und gibt eine Empfehlung. Neue Inhalte oder die Verlagsangabe gehören nicht hierher."],"challenge":{"prompt":"Was macht die Empfehlung im Schluss konkret und hilfreich?","options":["Eine erneute kurze Zusammenfassung des Inhalts","Die Angabe, für wen das Werk geeignet ist","Die Angabe von Seitenzahl, Verlag und Preis"],"answer":1,"explain":"Eine hilfreiche Empfehlung nennt die Zielgruppe: Wem empfiehlst du das Werk, und warum?"},"practice":[{"type":"gap","prompt":"«Ich empfehle das Buch Jugendlichen ab 14, die gern Krimis lesen.» Dieser Satz nennt die ___.","answers":["Zielgruppe","Leserschaft","Adressaten","Lesergruppe"],"hint":"Für wen ist es?","explain":"So wird deine Empfehlung im Schluss konkret und hilfreich."},{"type":"choice","prompt":"In deinem Schluss stehen vier Sätze. Welchen streichst du?","options":["«Neu fällt mir noch der schwache Dialog in Kapitel 5 auf.»","«Insgesamt überzeugt das Buch trotz einiger Längen.»","«Ich empfehle es allen, die sich für Schule interessieren.»","«Vor allem die Figuren machen es lesenswert.»"],"answer":0,"explain":"Neue Inhalte gehören in den Hauptteil. Der Schluss fasst zusammen und empfiehlt."}]}]},"terms":[{"term":"Rezension","definition":"Wertender Text, der ein Werk vorstellt und begründet beurteilt."},{"term":"Bewertung","definition":"Nur ein kurzes Urteil ohne ausführliche Information und Begründung."},{"term":"Referat / Abstract","definition":"Fasst den Inhalt zusammen, ohne ihn zu bewerten."},{"term":"Kriterium","definition":"Gesichtspunkt, nach dem du urteilst, z. B. Thema, Sprache und Stil, Figuren, Spannung."},{"term":"Beleg","definition":"Beispiel oder kurzes Zitat aus dem Werk, das dein Urteil stützt."},{"term":"Verriss","definition":"Völlig negatives Urteil über ein Werk."},{"term":"Empfehlung","definition":"Aussage im Schluss, ob und für wen sich das Werk lohnt."}],"facts":[{"statement":"Eine Rezension ist im Unterschied zu einem Referat wertend.","isTrue":true,"explain":"Ein Referat oder Abstract fasst nur zusammen, eine Rezension urteilt."},{"statement":"Eine gute Beurteilung besteht vor allem aus einer langen Inhaltsangabe.","isTrue":false,"explain":"Das ist ein häufiger Fehler. Die Zusammenfassung soll kurz sein."},{"statement":"Im Schluss steht der Gesamteindruck mit einer Empfehlung.","isTrue":true,"explain":"Der Schluss sagt auch, für wen das Werk passt."},{"statement":"Ein Urteil wie «war langweilig» genügt, wenn es ehrlich ist.","isTrue":false,"explain":"Urteile ohne Begründung gelten als typischer Fehler."},{"statement":"Verschiedene Rezensenten können zum selben Werk gegensätzliche Urteile fällen.","isTrue":true,"explain":"Die Urteile reichen von vollem Lob bis zum Verriss."},{"statement":"Persönliche Angriffe auf den Autor machen eine Kritik besonders überzeugend.","isTrue":false,"explain":"Beleidigende Aussagen über Beteiligte sind ein typischer Fehler."},{"statement":"Kurze Zitate können den Stil eines Werks zeigen und das Urteil belegen.","isTrue":true,"explain":"Studyflix empfiehlt, kurze Zitate einzubauen."},{"statement":"Die Einleitung sollte möglichst lang sein und schon das ganze Urteil enthalten.","isTrue":false,"explain":"Die Einleitung bleibt knapp und gibt Orientierung zum Werk."}],"quiz":[{"question":"Was unterscheidet eine Rezension von einer blossen Bewertung?","options":["Sie ist kürzer und nennt nur eine Note","Sie informiert und begründet das Urteil","Sie verzichtet bewusst auf ein eigenes Urteil","Sie besteht hauptsächlich aus Zitaten des Werks"],"answer":1,"explain":"Eine Bewertung nennt nur ein kurzes Urteil. Die Rezension informiert und begründet."},{"question":"Welche Angabe gehört typischerweise in die Einleitung?","options":["Deine Empfehlung","Der spannendste Moment","Titel und Autor des Werks","Ein Vergleich mit anderen Werken"],"answer":2,"explain":"Die Einleitung nennt Titel, Autor, Erscheinungsjahr, Genre und Hauptthema."},{"question":"Was ist kein Kriterium für ein begründetes Urteil über ein Buch?","options":["Sprache und Stil","Thema","Figuren","Preis des Buches"],"answer":3,"explain":"Genannt werden Spannung, Figuren, Sprache und Stil sowie Thema."},{"question":"Welcher Satz ist am besten begründet?","options":["«Das Thema regt zum Nachdenken an, weil es mich betrifft.»","«Super Buch, ich kann es wirklich allen nur empfehlen!»","«Mir hat es nicht gefallen, es war einfach nicht mein Ding.»","«Das Buch hat über 300 Seiten und ein auffällig farbiges Cover.»"],"answer":0,"explain":"Nur dieser Satz nennt ein Kriterium und einen Grund."},{"question":"Was gehört in den Schluss?","options":["Die Angabe des Verlags","Gesamteindruck und Empfehlung","Eine ausführliche Figurenbeschreibung","Eine erste Inhaltsübersicht"],"answer":1,"explain":"Der Schluss fasst zusammen und sagt, für wen das Werk passt."},{"question":"Welche Funktion haben Rezensionen?","options":["Sie ersetzen das Lesen des besprochenen Werks ganz","Sie dürfen ausschliesslich positiv urteilen","Sie geben Orientierung bei vielen Neuerscheinungen","Sie erscheinen immer anonym und ohne Autorennamen"],"answer":2,"explain":"Rezensionen bieten Orientierung und Einordnung."}],"cloze":[{"sentence":"Im Unterschied zum Referat ist eine Rezension ___.","answer":"wertend","hint":"Sie enthält ein Urteil."},{"sentence":"Der ___ fasst den Gesamteindruck zusammen und gibt eine Empfehlung.","answer":"Schluss","hint":"Letzter Teil"},{"sentence":"Jede Meinung braucht eine ___.","answer":"Begründung","hint":"Das «Warum»"},{"sentence":"Ein Gesichtspunkt wie Sprache und Stil heisst ___.","answer":"Kriterium","hint":"Massstab fürs Urteilen"},{"sentence":"Ein völlig negatives Urteil nennt man ___.","answer":"Verriss","hint":"Gegenteil von vollem Lob"}],"sequences":[{"prompt":"Bringe die Schritte einer persönlichen Beurteilung in die richtige Reihenfolge.","items":["Angaben zum Werk nennen","Inhalt kurz zusammenfassen","Meinung mit Kriterien und Belegen begründen","Gesamteindruck und Empfehlung formulieren"]}],"exam":[{"question":"Ein Schüler schreibt eine Seite Inhalt und schliesst mit «Gutes Buch.» Wie lautet die treffendste Rückmeldung?","options":["Die Einleitung mit Titel und Autor fehlt","Zu wenig Inhalt, er sollte mehr zusammenfassen","Zu viel Inhalt, Urteil unbegründet","Alles korrekt, ein kurzes Urteil genügt"],"answer":2,"explain":"Zwei typische Fehler: zu viel Inhaltsangabe und ein Urteil ohne Begründung."},{"question":"Du findest das Wahlwerk schwer verständlich. Welche Formulierung ist prüfungstauglich?","options":["«Der Autor kann offensichtlich nicht verständlich schreiben.»","«Verschachtelte Sätze erschweren das Verständnis, etwa in …»","«Das Buch ist schlecht und für Schüler ungeeignet.»","«Ich habe es nicht ganz gelesen, weil es so schwer ist.»"],"answer":1,"explain":"Kriterium (Sprache) plus konkreter Beleg, ohne persönlichen Angriff."},{"question":"Zwei Mitschülerinnen beurteilen dasselbe Werk gegensätzlich. Was folgt daraus?","options":["Beide können gut sein, wenn sie begründet sind","Eine von beiden muss das Werk falsch verstanden haben","Persönliche Urteile sind in der Matura nicht erlaubt","Nur das positive Urteil wird gut bewertet"],"answer":0,"explain":"Urteile über dasselbe Werk können von Lob bis Verriss reichen. Entscheidend ist die Begründung."},{"question":"Was zeigt am besten, dass dein Urteil kein reines Bauchgefühl ist?","options":["Möglichst viele starke, wertende Adjektive im Text","Ein langer, ausführlicher Schluss mit Empfehlung","Viele Ausrufezeichen und klare Formulierungen","Feste Kriterien mit Beispielen aus dem Werk"],"answer":3,"explain":"Kriterien und Belege machen ein subjektives Urteil nachvollziehbar."},{"question":"Welcher Schluss erfüllt die Anforderungen am besten?","options":["«Ende. Mehr gibt es zu diesem Buch nicht zu sagen.»","«Das Buch hat 300 Seiten und erschien in einem bekannten Verlag.»","«Überzeugend – ich empfehle es allen, die Psychologie interessiert.»","«Im nächsten Kapitel geht es dann um die Entwicklung im Jugendalter …»"],"answer":2,"explain":"Gesamteindruck plus Empfehlung mit Zielgruppe."},{"question":"Welche Aufgabe erfüllt eine Rezension NICHT?","options":["Das Werk knapp vorstellen und einordnen","Das Werk mit Gründen beurteilen","Lesern Orientierung bei der Auswahl geben","Das Lesen des Werks vollständig ersetzen"],"answer":3,"explain":"Eine Rezension informiert und bewertet, die Zusammenfassung bleibt kurz."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Ein Werk persönlich beurteilen",
+  "emoji": "⚖️",
+  "summary": "Ein eigenes Urteil bauen, das auf Massstab und Beleg steht, und dabei Anspruch und heutiges Wissen, Person und Werk auseinanderhalten.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Werturteil",
+    "url": "https://de.wikipedia.org/wiki/Werturteil"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Argument",
+    "url": "https://de.wikipedia.org/wiki/Argument"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Psychoanalyse",
+    "url": "https://de.wikipedia.org/wiki/Psychoanalyse"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Sigmund Freud",
+    "url": "https://de.wikipedia.org/wiki/Sigmund_Freud"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Jean-Jacques Rousseau",
+    "url": "https://de.wikipedia.org/wiki/Jean-Jacques_Rousseau"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Émile oder Über die Erziehung",
+    "url": "https://de.wikipedia.org/wiki/Émile_oder_Über_die_Erziehung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Maria Montessori",
+    "url": "https://de.wikipedia.org/wiki/Maria_Montessori"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Montessoripädagogik",
+    "url": "https://de.wikipedia.org/wiki/Montessoripädagogik"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Ein Werk persönlich beurteilen",
+   "blocks": [
+    {
+     "title": "Vom Eindruck zum begründeten Urteil",
+     "lernziele": [
+      "ef-pp-04"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Werturteil, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Argument, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Eine **Sachaussage** kann man prüfen: «Der ‹Émile› erschien 1762.» Ein **Werturteil** drückt Zustimmung oder Ablehnung aus: «Der ‹Émile› ist überzeugend.» Beides gehört in eine Beurteilung, aber du musst es trennen.",
+      "Ein Werturteil wird erst stark, wenn andere es nachvollziehen können. Dafür brauchst du einen **Massstab** (Kriterium): Woran misst du? Zum Beispiel: Ist der Text **verständlich**? Ist er **in sich stimmig**? Ist er **belegt**? Ist er **gerecht** gegenüber allen? Ist er **heute brauchbar**?",
+      "Der Bauplan hat fünf Schritte: **Behauptung, Massstab, Beleg, Einwand, Fazit**. Der Einwand zeigt, dass du fair denkst. Das Fazit sagt, warum du trotzdem bei deinem Urteil bleibst oder es einschränkst.",
+      "Urteile **wohlwollend**: Verstehe den Text zuerst in seiner stärksten Form. Wer eine schwache Karikatur widerlegt, hat nichts gezeigt."
+     ],
+     "intro": {
+      "hook": "«Mir hat es gefallen» stimmt immer. Genau darum überzeugt es niemanden.",
+      "why": "",
+      "goals": [
+       "Du baust ein persönliches Urteil aus Behauptung, Massstab, Beleg, Einwand und Fazit."
+      ]
+     },
+     "keyPoints": [
+      "Sachaussage: prüfbar. Werturteil: begründbar.",
+      "Behauptung, Massstab, Beleg, Einwand, Fazit.",
+      "Erst stark verstehen, dann kritisieren."
+     ],
+     "examples": [
+      {
+       "concept": "Ein ganzes Urteil",
+       "example": "«Ich finde Montessoris Idee der vorbereiteten Umgebung überzeugend. Mein Massstab ist die Brauchbarkeit. Kinder erreichen das Material selbst und werden unabhängig. Man kann einwenden, dass es in grossen Klassen an Platz fehlt. Trotzdem lässt sich viel davon übernehmen, etwa niedrige Regale.»"
+      }
+     ],
+     "story": {
+      "title": "Vom Eindruck zum begründeten Urteil",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Sachaussage oder Werturteil?",
+        "narration": [
+         "«Comenius forderte Schule für Mädchen und Buben» ist eine **Sachaussage**. Man kann nachlesen, ob es stimmt. «Das war mutig» ist ein **Werturteil**. Es braucht einen Grund, zum Beispiel: «weil Bildung für Mädchen damals nicht selbstverständlich war»."
+        ],
+        "challenge": {
+         "prompt": "Welcher Satz ist ein Werturteil?",
+         "options": [
+          "Rousseau kritisiert im «Émile» das Auswendiglernen",
+          "Rousseaus Kritik am Auswendiglernen ist berechtigt",
+          "Rousseau wurde wegen seines Buches mit Haft bedroht"
+         ],
+         "answer": 1,
+         "explain": "«Berechtigt» bewertet. Die zwei anderen Sätze lassen sich nachprüfen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welcher Satz ist eine Sachaussage?",
+          "options": [
+           "Pestalozzi schrieb einen Roman über ein Dorf",
+           "Pestalozzis Dorfroman ist viel zu lang",
+           "Pestalozzi war ein bewundernswerter Mensch"
+          ],
+          "answer": 0,
+          "explain": "«Zu lang» und «bewundernswert» hängen vom Massstab ab."
+         },
+         {
+          "type": "gap",
+          "prompt": "Ein Massstab, an dem man etwas misst, heisst mit einem Fremdwort ___.",
+          "answers": [
+           "Kriterium",
+           "Kriterien",
+           "ein Kriterium"
+          ],
+          "hint": "Das Wort ist mit «Kritik» verwandt.",
+          "explain": "Ohne Massstab bleibt ein Urteil Geschmack."
+         }
+        ]
+       },
+       {
+        "heading": "Der Bauplan in fünf Schritten",
+        "narration": [
+         "Eine Lücke erkennst du mit Fragen: Woran misst du das? **(Massstab)** Wo zeigt sich das im Text? **(Beleg)** Was spricht dagegen? **(Einwand)**",
+         "Persönlich heisst: Du sagst **ich** und stehst dazu. Es heisst nicht, dass du aus deinem Leben erzählen musst."
+        ],
+        "challenge": {
+         "prompt": "«Ich halte den Text für ungerecht, denn er spricht nur von Buben, die Bildung verdienen.» (erfunden) Woran misst dieses Urteil?",
+         "options": [
+          "An der Verständlichkeit",
+          "An der Gerechtigkeit",
+          "An der Länge"
+         ],
+         "answer": 1,
+         "explain": "Das Wort «ungerecht» verrät den Massstab. Der Beleg ist, dass Mädchen fehlen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Ich finde das Buch überholt, weil es mir nicht gefallen hat.» (erfunden) Was ist das Problem?",
+          "options": [
+           "Der Grund wiederholt nur den eigenen Geschmack",
+           "Der Satz enthält das Wort «ich» und ist persönlich",
+           "Der Satz nennt zu viele Kriterien auf einmal"
+          ],
+          "answer": 0,
+          "explain": "«Ich» ist erlaubt. Es fehlt ein Grund, den andere prüfen können."
+         },
+         {
+          "type": "choice",
+          "prompt": "Welcher Satz ist ein fairer Einwand gegen das eigene Urteil?",
+          "options": [
+           "«Wer das anders sieht, hat das ganze Buch nicht verstanden.»",
+           "«Dagegen spricht nichts, denn mein Urteil ist vollständig.»",
+           "«Dagegen spricht, dass der Autor die heutige Schule nicht kannte.»"
+          ],
+          "answer": 2,
+          "explain": "Ein Einwand nennt einen Grund der Gegenseite. Die anderen Sätze weichen aus."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Sachaussage",
+       "definition": "Aussage, die man prüfen kann; sie ist wahr oder falsch"
+      },
+      {
+       "term": "Werturteil",
+       "definition": "Stellungnahme, die etwas gut oder schlecht findet"
+      },
+      {
+       "term": "Kriterium",
+       "definition": "Massstab, an dem man etwas misst"
+      },
+      {
+       "term": "Einwand",
+       "definition": "Gegenargument, das gegen die eigene Meinung spricht"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein Werturteil kann gut oder schlecht begründet sein.",
+       "isTrue": true,
+       "explain": "Mit Massstab und Beleg wird es nachvollziehbar."
+      },
+      {
+       "statement": "Auch ein Lob braucht einen Beleg.",
+       "isTrue": true,
+       "explain": "Sonst ist es nur ein Eindruck."
+      },
+      {
+       "statement": "Eine persönliche Beurteilung darf keine Einwände nennen.",
+       "isTrue": false,
+       "explain": "Gerade der Umgang mit Einwänden macht sie stark."
+      },
+      {
+       "statement": "«Der ‹Émile› erschien 1762» ist ein Werturteil.",
+       "isTrue": false,
+       "explain": "Das ist eine prüfbare Sachaussage."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was macht aus einem Eindruck ein begründetes Urteil?",
+       "options": [
+        "Ein Massstab und ein Beleg aus dem Text",
+        "Ein lauter und sehr sicherer Tonfall",
+        "Die Meinung eines berühmten Menschen"
+       ],
+       "answer": 0,
+       "explain": "Massstab und Beleg kann jeder prüfen. Tonfall und Ruhm begründen nichts."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Gegenargument zur eigenen Meinung heisst ___.",
+       "answer": "Einwand",
+       "hint": "Jemand sagt: «Dagegen spricht …»"
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte eines begründeten Urteils",
+       "items": [
+        "Behauptung",
+        "Massstab",
+        "Beleg aus dem Text",
+        "Einwand",
+        "Fazit"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "«Ich finde Comenius modern. Mein Massstab ist die Chancengleichheit.» Welcher Satz liefert den Beleg?",
+       "options": [
+        "«Er war einer der bekanntesten Männer seiner Zeit.»",
+        "«Ich habe beim Lesen oft an meine eigene Schule gedacht.»",
+        "«Er verlangt Unterricht für beide Geschlechter und alle Stände.»"
+       ],
+       "answer": 2,
+       "explain": "Nur dieser Satz zeigt etwas aus dem Werk, das zum Massstab passt."
+      },
+      {
+       "question": "Was heisst es, einen Text wohlwollend zu lesen?",
+       "options": [
+        "Ihn zuerst in seiner stärksten Form verstehen",
+        "Ihm am Schluss in allen Punkten recht geben",
+        "Seine Schwächen höflich verschweigen"
+       ],
+       "answer": 0,
+       "explain": "Kritik bleibt erlaubt. Sie soll aber den Text treffen und nicht ein Zerrbild."
+      },
+      {
+       "question": "Welcher Massstab steckt im Satz «Der Autor verlangt Freiheit, lässt das Kind aber heimlich lenken»?",
+       "options": [
+        "Innere Stimmigkeit",
+        "Verständlichkeit",
+        "Heutige Brauchbarkeit"
+       ],
+       "answer": 0,
+       "explain": "Geprüft wird, ob die Gedanken des Autors zusammenpassen."
+      },
+      {
+       "question": "In welchem Schritt schränkst du dein Urteil ein oder hältst daran fest?",
+       "options": [
+        "Im Beleg",
+        "Im Massstab",
+        "Im Fazit"
+       ],
+       "answer": 2,
+       "explain": "Nach dem Einwand entscheidest du, was von der Behauptung bleibt."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [
+       {
+        "title": "Ein Urteil in fünf Schritten",
+        "problem": "Beurteile Rousseaus Idee, dass Kinder aus natürlichen Folgen lernen.",
+        "result": "Ich stimme mit einer Einschränkung zu: nur dort, wo keine Gefahr besteht.",
+        "steps": [
+         {
+          "explain": "Behauptung: Was denke ich?",
+          "work": "\\text{Die Idee überzeugt mich zum Teil.}"
+         },
+         {
+          "explain": "Massstab: Woran messe ich?",
+          "work": "\\text{Lernt das Kind etwas über die Sache?}"
+         },
+         {
+          "explain": "Beleg: Wo steht das?",
+          "work": "\\text{Nach dem Scheibenwurf friert das Kind.}"
+         },
+         {
+          "explain": "Einwand: Was spricht dagegen?",
+          "work": "\\text{Frieren kann krank machen.}"
+         },
+         {
+          "explain": "Fazit: Was bleibt?",
+          "work": "\\text{Gut, solange die Folge harmlos ist.}"
+         }
+        ]
+       }
+      ],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Anspruch damals, Wissen heute: das Beispiel Freud",
+     "lernziele": [
+      "ef-pp-04"
+     ],
+     "sources": [
+      {
+       "source": 3,
+       "location": "Wikipedia – Psychoanalyse, CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Sigmund Freud, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Beim Beurteilen eines Klassikers brauchst du drei Töpfe. **Topf 1:** Was behauptet der Denker? **Topf 2:** Was stützt die heutige Forschung? **Topf 3:** Was ist umstritten oder widerlegt? Sag immer, aus welchem Topf du sprichst.",
+      "**Freud behauptet:** Unbewusste Triebe und Kindheitserlebnisse bestimmen uns stark. **Anerkannt** ist vieles zu den **Abwehrmechanismen**: Dass Menschen Unangenehmes vom Bewusstsein fernhalten, gehört zu den am besten erforschten und weitgehend akzeptierten Teilen. Auch kürzere Therapien, die auf Freud zurückgehen, sind in vielen Studien **wirksam**.",
+      "**Umstritten** ist anderes: der Todestrieb, der «Penisneid», die Formung des Charakters durch frühe Triebphasen. **Karl Popper** warf der Psychoanalyse vor, sie lasse sich nicht **widerlegen**: Für jedes Gegenbeispiel finde sie eine Erklärung. Adolf Grünbaum sah es anders: Einige Aussagen seien prüfbar und durch Befunde widerlegt.",
+      "Ein faires Urteil fragt deshalb nicht «Hatte Freud recht?», sondern «**Womit** hatte er recht, womit nicht, und was hat er angestossen?»"
+     ],
+     "intro": {
+      "hook": "Freud liegt auf der Anklagebank. Ankläger und Verteidiger haben beide gute Gründe.",
+      "why": "",
+      "goals": [
+       "Du unterscheidest, was ein Denker behauptet, was heute als gesichert gilt und was umstritten ist."
+      ]
+     },
+     "keyPoints": [
+      "Drei Töpfe: behauptet, gestützt, umstritten.",
+      "Freud: Abwehr weitgehend anerkannt, Triebphasen und Todestrieb umstritten.",
+      "Nicht ganz oder gar nicht, sondern Punkt für Punkt urteilen."
+     ],
+     "examples": [
+      {
+       "concept": "Drei Töpfe in einem Satz",
+       "example": "«Freud nahm einen Todestrieb an. Schon zu seinen Lebzeiten wurde das bezweifelt. Seine Beschreibung der Abwehr wird dagegen bis heute genutzt.»"
+      }
+     ],
+     "story": {
+      "title": "Anspruch damals, Wissen heute: das Beispiel Freud",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Behauptet, gestützt, umstritten",
+        "narration": [
+         "Achte auf die **Sprache**. «Der Charakter entsteht in den ersten Jahren» klingt wie eine Tatsache. «**Nach Freud** entsteht der Charakter in den ersten Jahren» zeigt, dass es seine These ist.",
+         "Mit Wörtern wie «nach Freud», «er nimmt an», «heute gilt» hältst du die drei **Töpfe** sauber auseinander."
+        ],
+        "challenge": {
+         "prompt": "Welcher Satz trennt Behauptung und heutiges Wissen sauber?",
+         "options": [
+          "«Der Mensch hat einen Todestrieb, das hat Freud entdeckt.»",
+          "«Freud nahm einen Todestrieb an, doch das ist bis heute umstritten.»",
+          "«Freud hat sich in allem geirrt, das weiss man heute.»"
+         ],
+         "answer": 1,
+         "explain": "Der richtige Satz nennt die Annahme und ihren heutigen Stand. Ein Gesamturteil «alles falsch» stimmt nicht."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welcher Teil von Freuds Lehre ist heute weitgehend anerkannt?",
+          "options": [
+           "Dass alle Menschen von einem Todestrieb gelenkt werden",
+           "Dass Menschen Unangenehmes unbewusst abwehren",
+           "Dass frühe Triebphasen den Charakter festlegen"
+          ],
+          "answer": 1,
+          "explain": "Die Abwehrmechanismen gehören zu den am besten erforschten Teilen. Die anderen sind umstritten."
+         },
+         {
+          "type": "gap",
+          "prompt": "Mit den Worten «___ Freud» machst du klar, dass du seine These wiedergibst.",
+          "answers": [
+           "nach",
+           "Nach",
+           "laut",
+           "Laut"
+          ],
+          "hint": "Vier oder weniger Buchstaben genügen.",
+          "explain": "So trennst du seine Behauptung von gesichertem Wissen."
+         }
+        ]
+       },
+       {
+        "heading": "Poppers Einwand verstehen",
+        "narration": [
+         "Übungsfall (erfunden): Ein Therapeut sagt: «Sie hassen Ihren Bruder.» Der Patient sagt Ja: These bestätigt. Der Patient sagt Nein: «Das ist Ihre **Abwehr**», also auch bestätigt.",
+         "Wenn **jede** Antwort die These stützt, kann man sie nicht prüfen. Genau das nennt Popper unwissenschaftlich. Die Gegenseite sagt: Manche Aussagen Freuds kann man sehr wohl testen."
+        ],
+        "challenge": {
+         "prompt": "Ein Therapeut wertet ein Ja und ein Nein des Patienten beide als Beweis für seine Deutung. Welches Problem zeigt das?",
+         "options": [
+          "Die Deutung ist zu einfach formuliert",
+          "Die Deutung stammt nicht von Freud",
+          "Die Deutung lässt sich nicht widerlegen"
+         ],
+         "answer": 2,
+         "explain": "Eine prüfbare Aussage muss scheitern können. Hier passt jedes Ergebnis."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Aussage lässt sich widerlegen?",
+          "options": [
+           "«Kinder mit mehr Schlaf lösen mehr Aufgaben.»",
+           "«Der Wunsch war da, auch wenn ihn niemand bemerkt.»",
+           "«Jeder verrät sich, und sei es durch sein Schweigen.»"
+          ],
+          "answer": 0,
+          "explain": "Schlaf und Aufgaben kann man zählen. Bei den anderen Sätzen zählt jedes Ergebnis als Bestätigung."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "widerlegbar",
+       "definition": "so formuliert, dass eine Beobachtung zeigen könnte, dass die Aussage falsch ist; Fachwort: falsifizierbar"
+      },
+      {
+       "term": "umstritten",
+       "definition": "Fachleute sind sich nicht einig"
+      },
+      {
+       "term": "Abwehrmechanismus",
+       "definition": "unbewusster Vorgang, der Unangenehmes vom Bewusstsein fernhält"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Ein Klassiker kann in einem Punkt überholt und in einem anderen noch nützlich sein.",
+       "isTrue": true,
+       "explain": "Darum urteilst du Punkt für Punkt."
+      },
+      {
+       "statement": "Schon zu Freuds Lebzeiten gab es Zweifel am Todestrieb.",
+       "isTrue": true,
+       "explain": "Auch unter Psychoanalytikern."
+      },
+      {
+       "statement": "Alles, was Freud schrieb, gilt heute als widerlegt.",
+       "isTrue": false,
+       "explain": "Die Lehre von den Abwehrmechanismen ist weitgehend akzeptiert."
+      },
+      {
+       "statement": "Wenn eine Theorie jedes Ergebnis erklären kann, ist sie besonders gut geprüft.",
+       "isTrue": false,
+       "explain": "Dann lässt sie sich gar nicht prüfen. Das war Poppers Einwand."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist die fairste Frage an einen Klassiker?",
+       "options": [
+        "War er ein guter oder ein schlechter Mensch?",
+        "Ist sein Buch älter als hundert Jahre?",
+        "Womit hat er recht und womit nicht?"
+       ],
+       "answer": 2,
+       "explain": "Sie zwingt dich, Punkt für Punkt zu urteilen."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Sind sich Fachleute über eine Frage nicht einig, ist sie ___.",
+       "answer": "umstritten",
+       "hint": "Im Wort steckt «Streit»."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was warf Karl Popper der Psychoanalyse vor?",
+       "options": [
+        "Sie arbeite nur mit Tieren",
+        "Sie beachte die Träume zu wenig",
+        "Sie lasse sich nicht widerlegen"
+       ],
+       "answer": 2,
+       "explain": "Sie könne jedes Gegenbeispiel umdeuten. Mit Tieren arbeiteten vor allem die Behavioristen."
+      },
+      {
+       "question": "«Sicher ist: Der Charakter wird in den ersten Lebensjahren durch Triebe festgelegt.» Was ist an diesem Satz über Freud falsch?",
+       "options": [
+        "Eine anerkannte Tatsache steht als These da",
+        "Eine umstrittene These steht als Tatsache da",
+        "Freud hat sich dazu nie geäussert"
+       ],
+       "answer": 1,
+       "explain": "«Sicher» passt nicht. Richtig wäre: «Nach Freud wird der Charakter …»"
+      },
+      {
+       "question": "Welches Urteil über Freud ist am besten begründet?",
+       "options": [
+        "«Seine Lehre von der Abwehr hilft bis heute, der Todestrieb ist dagegen umstritten.»",
+        "«Seine Lehre ist weltberühmt, deshalb muss sie in den wichtigsten Punkten wahr sein.»",
+        "«Seine Lehre ist über hundert Jahre alt, deshalb ist sie in allen Punkten überholt.»"
+       ],
+       "answer": 0,
+       "explain": "Ruhm und Alter sagen nichts über die Richtigkeit. Gefragt ist ein Urteil nach Punkten."
+      },
+      {
+       "question": "Worin widerspricht Grünbaum dem Einwand von Popper?",
+       "options": [
+        "Er hält alle Aussagen Freuds für bewiesen",
+        "Er hält manche Aussagen Freuds für prüfbar",
+        "Er hält Experimente für überflüssig"
+       ],
+       "answer": 1,
+       "explain": "Er meint aber, dass einige geprüfte Aussagen widerlegt seien. Auch er ist also ein Kritiker."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Widersprüche fair beurteilen: Rousseau und Montessori",
+     "lernziele": [
+      "ef-pp-04"
+     ],
+     "sources": [
+      {
+       "source": 5,
+       "location": "Wikipedia – Jean-Jacques Rousseau, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Émile oder Über die Erziehung, CC BY-SA 4.0"
+      },
+      {
+       "source": 7,
+       "location": "Wikipedia – Maria Montessori, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Montessoripädagogik, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Drei Fragen halten ein Urteil fair. **Person oder Werk?** Ein schlechter Vater kann einen richtigen Gedanken haben. Das Leben kann die **Glaubwürdigkeit** schwächen, aber es widerlegt den Gedanken nicht.",
+      "**Im Werk selbst?** Wichtiger sind Widersprüche im Text. Bei **Rousseau** heisst es: Das Kind soll frei sein, und zugleich wird sein Wille heimlich gelenkt. Der freie Mensch ist ausserdem nur ein Mann: Sophie wird dazu erzogen, ihm zu gefallen.",
+      "**Damals oder heute?** Verstehen heisst fragen, was damals üblich war. Urteilen heisst, trotzdem einen Massstab anzulegen. **Montessori** suchte die Nähe zu Mussolini und schrieb in einer frühen Schrift von höher- und minderwertigen Menschen. Solches Denken war um 1900 verbreitet. Es wird dadurch nicht richtig.",
+      "Auch **Fachleute** streiten. Sabine Seichter sieht Montessoris ganze Pädagogik von dieser frühen Schrift her. Heiner Barz nennt das einseitig. Harald Ludwig sagt, das Werk sei kein widerspruchsfreies System. Sag in der Prüfung, **wer** was meint, und dann, was **du** daraus schliesst."
+     ],
+     "intro": {
+      "hook": "Er schrieb das berühmteste Buch über Erziehung und gab seine eigenen Kinder weg. Ist das Buch darum falsch?",
+      "why": "",
+      "goals": [
+       "Du trennst Person und Werk, damals und heute, und kommst trotzdem zu einem klaren Urteil."
+      ]
+     },
+     "keyPoints": [
+      "Person und Werk trennen, aber beides nennen.",
+      "Widersprüche im Text wiegen schwerer als Fehler im Leben.",
+      "Erklären, was üblich war, heisst nicht entschuldigen."
+     ],
+     "examples": [
+      {
+       "concept": "Faires Urteil",
+       "example": "«Rousseaus Leben macht ihn als Ratgeber unglaubwürdig. Sein Gedanke, dass Kindheit einen eigenen Wert hat, bleibt aber richtig. Schwerer wiegt für mich, dass dieser Gedanke bei Mädchen nicht gelten soll.»"
+      }
+     ],
+     "story": {
+      "title": "Widersprüche fair beurteilen: Rousseau und Montessori",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Person und Werk",
+        "narration": [
+         "Rousseau gab seine **fünf Kinder** ins Findelhaus. Das war damals nicht unüblich. Schon Zeitgenossen wie Voltaire warfen es ihm trotzdem vor.",
+         "Folgt daraus, dass man ein Kind nicht als Kind betrachten soll? Nein. Der Satz muss **für sich** geprüft werden. Anders liegt es, wenn ein Widerspruch **im Buch** steht."
+        ],
+        "challenge": {
+         "prompt": "«Rousseau gab seine Kinder weg, also ist alles im ‹Émile› falsch.» Was ist der Fehler?",
+         "options": [
+          "Die Angabe über Rousseaus Kinder ist frei erfunden",
+          "Vom Leben wird auf die Wahrheit des Werks geschlossen",
+          "Über Personen darf man in der Prüfung nicht sprechen"
+         ],
+         "answer": 1,
+         "explain": "Die Angabe stimmt, und man darf sie nennen. Sie widerlegt aber keinen Gedanken."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welcher Punkt betrifft Rousseaus Werk und nicht sein Leben?",
+          "options": [
+           "Sophie soll vor allem lernen, Émile zu gefallen",
+           "Seine Mutter starb kurz nach seiner Geburt",
+           "Er musste 1762 aus Frankreich fliehen"
+          ],
+          "answer": 0,
+          "explain": "Die Erziehung von Sophie steht im fünften Buch des «Émile»."
+         }
+        ]
+       },
+       {
+        "heading": "Damals und heute",
+        "narration": [
+         "Zwei Fehler liegen nahe. Der erste: «Das war halt so.» Damit **entschuldigt** man alles. Der zweite: «Nach heutigem Recht wäre das verboten, also lese ich nicht weiter.» Damit **versteht** man nichts.",
+         "Besser sind beide Schritte nacheinander: erst **erklären**, dann **bewerten**. Ein Vergleich in derselben Zeit hilft: Comenius forderte schon hundert Jahre vor Rousseau Bildung für Mädchen."
+        ],
+        "challenge": {
+         "prompt": "Wie beurteilst du eine abwertende Stelle in einem alten Text am besten?",
+         "options": [
+          "Wegen ihres Alters ganz ohne Bewertung stehen lassen",
+          "Zuerst aus der Zeit erklären, dann an einem Massstab messen",
+          "Das Buch ohne weitere Prüfung als wertlos bezeichnen"
+         ],
+         "answer": 1,
+         "explain": "Erklären und Bewerten sind zwei Schritte. Keiner ersetzt den anderen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Warum ist der Hinweis auf Comenius beim Urteil über Rousseaus Mädchenbild hilfreich?",
+          "options": [
+           "Er zeigt, dass Rousseau den «Émile» abgeschrieben hat",
+           "Er zeigt, dass es damals noch keine Mädchenschulen gab",
+           "Er zeigt, dass man schon früher anders denken konnte"
+          ],
+          "answer": 2,
+          "explain": "Die Ausrede «Damals dachten alle so» stimmt dann nicht ganz."
+         },
+         {
+          "type": "gap",
+          "prompt": "Wer erklärt, warum jemand so dachte, hat es damit noch nicht ___.",
+          "answers": [
+           "entschuldigt",
+           "gerechtfertigt",
+           "gutgeheissen"
+          ],
+          "hint": "Im Wort steckt «Schuld».",
+          "explain": "Auf die Erklärung folgt die Bewertung."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Glaubwürdigkeit",
+       "definition": "wie sehr man einer Person vertraut, auch weil ihr Handeln zu ihren Worten passt"
+      },
+      {
+       "term": "Widerspruch",
+       "definition": "zwei Aussagen, die nicht zusammen wahr sein können"
+      },
+      {
+       "term": "zeitbedingt",
+       "definition": "aus den Ansichten einer bestimmten Zeit erklärbar"
+      },
+      {
+       "term": "differenziert",
+       "definition": "so beurteilt, dass verschiedene Seiten einzeln geprüft werden"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Das Leben eines Autors kann seine Glaubwürdigkeit schwächen, ohne seine Gedanken zu widerlegen.",
+       "isTrue": true,
+       "explain": "Gedanken muss man an Gründen prüfen."
+      },
+      {
+       "statement": "Fachleute sind sich über Montessoris frühe Schriften nicht einig.",
+       "isTrue": true,
+       "explain": "Seichter hält sie für grundlegend, Barz nennt diese Sicht einseitig."
+      },
+      {
+       "statement": "Was zu seiner Zeit üblich war, darf man heute nicht kritisieren.",
+       "isTrue": false,
+       "explain": "Man soll es erklären und darf es dann bewerten."
+      },
+      {
+       "statement": "Montessoris Werk gilt als völlig widerspruchsfrei.",
+       "isTrue": false,
+       "explain": "Auch Harald Ludwig, der ihre Werke herausgibt, verneint das."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was wiegt für die Beurteilung eines Werks am schwersten?",
+       "options": [
+        "Ein Schreibfehler im Titel",
+        "Ein Streit des Autors mit Nachbarn",
+        "Ein Widerspruch im Gedankengang"
+       ],
+       "answer": 2,
+       "explain": "Er betrifft die Sache selbst, also das, was das Werk behauptet."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ein Urteil, das die Seiten einzeln prüft, nennt man ___.",
+       "answer": "differenziert",
+       "hint": "Im Wort steckt «Differenz», also Unterschied."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Welcher Satz urteilt differenziert über Montessori?",
+       "options": [
+        "«Ihre Schulen sind weltweit beliebt, also ist jede Kritik an ihr übertrieben.»",
+        "«Ihre Idee der Freiarbeit überzeugt mich, ihre Nähe zu Mussolini kritisiere ich.»",
+        "«Ihre Nähe zu Mussolini beweist, dass Kinder mit ihrem Material nichts lernen.»"
+       ],
+       "answer": 1,
+       "explain": "Zwei Punkte werden einzeln beurteilt. Beliebtheit und politische Nähe beweisen nichts über das Lernen."
+      },
+      {
+       "question": "Bei Rousseau soll das Kind frei sein, und zugleich soll es heimlich so gelenkt werden, dass es will, was der Erzieher will. Gegen welchen Massstab verstösst das?",
+       "options": [
+        "Innere Stimmigkeit",
+        "Verständlichkeit",
+        "Kürze"
+       ],
+       "answer": 0,
+       "explain": "Freiheit und verdeckte Lenkung passen nicht ohne Weiteres zusammen."
+      },
+      {
+       "question": "Ein Autor lebte nicht so, wie er es anderen riet. Was folgt daraus am ehesten?",
+       "options": [
+        "Seine Ratschläge sind alle falsch",
+        "Seine Glaubwürdigkeit kann darunter leiden",
+        "Seine Bücher sollte niemand lesen"
+       ],
+       "answer": 1,
+       "explain": "Ob ein Ratschlag gut ist, zeigt sich an Gründen und nicht am Leben des Autors."
+      },
+      {
+       "question": "Wie gibst du einen Streit unter Fachleuten richtig wieder?",
+       "options": [
+        "Nur die Seite nennen, die mit der eigenen Meinung übereinstimmt",
+        "Beide Seiten mit Namen nennen, dann das eigene Urteil begründen",
+        "Keine Seite nennen, weil man den Streit nicht entscheiden kann"
+       ],
+       "answer": 1,
+       "explain": "So sieht man, was andere sagen und was du selbst denkst."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

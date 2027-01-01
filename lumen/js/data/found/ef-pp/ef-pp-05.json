@@ -1,1 +1,772 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Kontrastierende Positionen zum Wahlwerk","emoji":"⚖️","summary":"Wie du einer Position aus deinem Wahlwerk eine Gegenposition gegenüberstellst – am Beispiel Behaviorismus und Humanistische Psychologie.","sources":[{"kind":"url","name":"Behaviorismus – Wikipedia","url":"https://de.wikipedia.org/wiki/Behaviorismus"},{"kind":"url","name":"Humanistische Psychologie – Wikipedia","url":"https://de.wikipedia.org/wiki/Humanistische_Psychologie"}]},"groups":[{"title":"Gegenpositionen darstellen","blocks":[{"title":"Behaviorismus vs. Humanistische Psychologie","emoji":"⚖️","lernziele":["ef-pp-05"],"sources":[{"source":1,"location":"Begründung; Ausblendung des Innenlebens; Geschichtlicher Hintergrund"},{"source":2,"location":"Entstehung; Konzepte; Kritik"}],"overview":["Dein Wahlwerk vertritt eine Position. Eine **Gegenposition** erklärt denselben Menschen ganz anders. Ein starkes Paar: Behaviorismus und Humanistische Psychologie.","Der **Behaviorismus** untersucht nur beobachtbares Verhalten. Introspektion lehnt er ab. **Watson** begründete ihn 1913. **Skinner** radikalisierte ihn vor allem in den 1950er Jahren.","Für Behavioristen formt vor allem die **Umwelt** das Verhalten. Bei der operanten Konditionierung formen die **Konsequenzen** das Verhalten. Innere Erklärungen wie «Er isst, weil er hungrig ist» zählen nicht als echte Erklärung.","Die **Humanistische Psychologie** sieht den Menschen als Ganzes. Er lebt bewusst, entscheidet selbst und trägt **Verantwortung**. Er strebt nach Sinn und **Selbstverwirklichung**. Maslow und Sutich gründeten Anfang der 1960er Jahre die AHP.","So stellst du kontrastierend dar: Vergleiche **Menschenbild**, Methode und Erklärung von Störungen. Nenne dann die Kritik an beiden Seiten."],"intro":{"hook":"Ein Kind räumt plötzlich sein Zimmer auf. Hat es eine Belohnung bekommen – oder will es selbst wachsen? Zwei Schulen, zwei völlig andere Antworten.","why":"An der Matura sollst du zu deinem Wahlwerk eine kontrastierende Position darstellen. Dafür brauchst du ein klares Gegenpaar und Vergleichskriterien.","goals":["Du kannst Behaviorismus und Humanistische Psychologie in Kernaussagen darstellen.","Du kannst beide Positionen nach Menschenbild, Methode und Erklärung vergleichen.","Du kannst Kritik an beiden Positionen nennen."]},"keyPoints":["Behaviorismus: nur beobachtbares Verhalten zählt, keine Introspektion.","Watson begründete den Behaviorismus 1913; Skinner prägte den radikalen Behaviorismus.","Operante Konditionierung: Konsequenzen formen das Verhalten («selection by consequences»).","Humanistische Psychologie: Der Mensch ist mehr als die Summe seiner Teile, entscheidet und trägt Verantwortung.","Rogers: klientenzentrierte Therapie mit einem förderlichen Klima; Störungen entstehen, wenn Selbstentfaltung blockiert wird.","Kritik: Behaviorismus wurde ab den 1960er/70er Jahren vom Kognitivismus abgelöst; der Humanistischen Psychologie wird Distanz zur Empirie vorgeworfen."],"examples":[{"concept":"Operante Konditionierung","example":"Ein Schüler bekommt für jede erledigte Hausaufgabe einen Punkt. Er macht nun öfter Hausaufgaben. Die Konsequenz hat das Verhalten geformt."},{"concept":"Klassische Konditionierung","example":"Wie bei Pawlow: Ein Reiz löst eine passive Reaktion aus, nachdem er mit einem anderen Reiz gekoppelt wurde."},{"concept":"Selbstverwirklichung","example":"Eine Jugendliche malt, obwohl niemand sie lobt. Sie folgt einem inneren Ziel. Das passt zum humanistischen Bild vom sinnsuchenden Menschen."},{"concept":"Black Box","example":"Ein Behaviorist misst nur Reiz und Reaktion – wie bei einem Automaten, dessen Inneres man nicht öffnet. Skinner selbst lehnte die Metapher ab."}],"story":{"title":"Die Debatte im Lehrerzimmer","setting":"Du bist Praktikantin an einer Schule. Zwei Lehrpersonen streiten über einen Schüler, Luca, der den Unterricht stört.","ending":"Du hast beide Positionen sauber dargestellt und gegeneinander abgewogen. Genau das verlangt die Matura.","scenes":[{"heading":"Der Plan mit den Punkten","narration":["Herr Keller sagt: «Luca bekommt Punkte, wenn er ruhig ist. Stört er, verliert er sie.» Er schaut nur auf das, was er sehen kann."],"challenge":{"prompt":"Welche Position vertritt Herr Keller?","options":["Humanistische Psychologie","Behaviorismus","Psychoanalyse"],"answer":1,"explain":"Er setzt auf Konsequenzen und beobachtbares Verhalten – typisch behavioristisch.","guess":true},"practice":[{"type":"gap","prompt":"Ein Behaviorist fragt nicht nach dem Inneren. Er untersucht, was er von aussen beobachten kann: das ___.","answers":["Verhalten"],"hint":"Was jemand tut","explain":"Darum zählt für Herrn Keller nur, ob Luca ruhig ist, nicht wie er sich fühlt."},{"type":"choice","prompt":"Welche Notiz über einen Schüler passt zum Behaviorismus?","options":["Er fühlt sich vermutlich nicht verstanden.","Er steht pro Lektion dreimal auf.","Er sucht noch nach seinem eigenen Weg."],"answer":1,"explain":"Aufstehen lässt sich beobachten und zählen. Gefühle und Sinnsuche sieht man nicht direkt."}]},{"heading":"Watson: nur das Verhalten","narration":["In der Bibliothek liest du nach. **John B. Watson** begründete den **Behaviorismus** 1913 mit einem Aufsatz. Untersucht wird nur, was man objektiv beobachten kann: das Verhalten. Die **Introspektion**, die Beobachtung des eigenen Inneren, lehnte er als Methode ab."],"challenge":{"prompt":"Eine Forscherin arbeitet streng nach Watson. Was schreibt sie auf?","options":["Wie oft ein Kind im Unterricht aufsteht","Woran ein Kind im Unterricht denkt","Was ein Kind über seine Gefühle berichtet"],"answer":0,"explain":"Watson lässt nur gelten, was man objektiv beobachten kann. Das Aufstehen kann jeder sehen und zählen, Gedanken und Gefühle nicht."},"practice":[]},{"heading":"Skinner: Konsequenzen formen","narration":["**B. F. Skinner** machte die Schule vor allem in den 1950er Jahren bekannt und dachte sie radikaler. Bei der **operanten Konditionierung** formen die Konsequenzen das Verhalten: Was belohnt wird, kommt öfter vor.","Einen Unterschied zu Watson merkst du dir. Watson schloss innere Prozesse aus der Forschung aus. Skinner nicht: Er untersuchte Gedanken und Gefühle als **verdecktes Verhalten**, das denselben Gesetzen folgt."],"challenge":{"prompt":"«Eine Schülerin meldet sich öfter, seit sie dafür gelobt wird.» Was formt hier das Verhalten?","options":["Ein verborgener Trieb","Die Folge des Verhaltens","Der Wunsch nach Sinn"],"answer":1,"explain":"Das Lob ist die Konsequenz. Sie macht das Melden häufiger: operante Konditionierung.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Skinner schloss Gedanken und Gefühle nicht aus. Er nannte sie ___ Verhalten.","answers":["verdecktes","verdeckt","verdecktes"],"hint":"Man sieht es nicht, wie unter einer Decke.","explain":"Für Skinner folgen Gedanken denselben Gesetzen wie sichtbares Verhalten. Watson liess sie weg."}]},{"heading":"Schritt für Schritt aus der Angst","narration":["Aus dem Behaviorismus kommen auch Therapien. Bei der **systematischen Desensibilisierung** nähert sich jemand mit einer Phobie Schritt für Schritt dem Gefürchteten und bleibt dabei entspannt. Sie gehört zur **Verhaltenstherapie**."],"challenge":{"prompt":"Ein Mann mit Höhenangst wird sofort auf den höchsten Turm geschickt und gerät in Panik. Warum ist das keine systematische Desensibilisierung?","options":["Weil er danach keine Belohnung bekommt","Weil niemand mit ihm über seine Kindheit spricht","Weil kleine Schritte und die Entspannung fehlen"],"answer":2,"explain":"Bei dieser Methode nähert man sich dem Gefürchteten schrittweise und bleibt dabei entspannt. Beides fehlt hier."},"practice":[{"type":"choice","prompt":"Eine Frau mit Spinnenangst schaut entspannt erst Bilder an, dann eine Spinne im Glas, dann eine auf dem Tisch. Was ist das?","options":["Klientenzentrierte Psychotherapie","Introspektion","Systematische Desensibilisierung"],"answer":2,"explain":"Sie nähert sich Schritt für Schritt dem Gefürchteten und bleibt entspannt. Das gehört zur Verhaltenstherapie."}]},{"heading":"Das Gespräch","narration":["Frau Meier will lieber mit Luca reden. Sie will verstehen, wie er sich fühlt. Sie glaubt, dass er selbst wachsen kann, wenn das Klima stimmt.","Die Methode dazu heisst **klientenzentrierte Psychotherapie** und stammt von **Carl Rogers**. Der Mensch, der Hilfe sucht, steht im Zentrum. Die Fachperson hört verstehend zu und gibt keine Belohnungen.","Rogers nannte seine Methode zuerst **nichtdirektiv**, also nicht lenkend. Der Therapeut gibt keine Ratschläge und stellt keine Aufgaben. Der Klient findet die Richtung selbst."],"challenge":{"prompt":"Welcher Ansatz passt zu Frau Meier?","options":["Klientenzentrierter Ansatz nach Rogers","Klassische Konditionierung nach Pawlow","Methodologischer Behaviorismus nach Watson"],"answer":0,"explain":"Rogers betont ein förderliches Klima und die Möglichkeiten des Individuums, sich selbst zu begreifen."},"practice":[{"type":"gap","prompt":"Bei Rogers gibt der Therapeut keine Ratschläge und lenkt nicht. Rogers nannte seine Methode darum zuerst ___.","answers":["nichtdirektiv","nicht direktiv","nicht-direktiv","non-direktiv","nondirektiv"],"hint":"«Nicht lenkend» als Fremdwort","explain":"Der Klient findet die Richtung selbst. Später hiess die Methode klientenzentriert."},{"type":"choice","prompt":"Ein Klient fragt: «Soll ich kündigen?» Welche Antwort passt zu Carl Rogers?","options":["«Sie schwanken. Was ist Ihnen dabei wichtig?»","«Ja, kündigen Sie, das rate ich Ihnen.»","«Für jeden Arbeitstag gibt es einen Punkt.»"],"answer":0,"explain":"Die Fachperson hört verstehend zu und lenkt nicht. Ratschläge und Belohnungen passen nicht dazu."}]},{"heading":"Mehr als die Summe seiner Teile","narration":["Frau Meier gibt dir ein Blatt mit den Annahmen der **Humanistischen Psychologie**. Der Mensch ist mehr als die Summe seiner Teile. Er lebt bewusst und mit anderen, entscheidet selbst und trägt Verantwortung. Er hat Ziele und sucht Sinn."],"challenge":{"prompt":"Luca verlässt mitten in der Stunde das Zimmer. Welche Deutung passt zu diesen Annahmen?","options":["Ein Reiz im Zimmer hat ihn hinausgetrieben","Er hat sich entschieden und will damit etwas erreichen","Er ist für sein Handeln nicht verantwortlich"],"answer":1,"explain":"Nach dem Blatt entscheidet der Mensch selbst, hat Ziele und trägt Verantwortung."},"practice":[{"type":"choice","prompt":"Welcher Satz passt zum Menschenbild der Humanistischen Psychologie?","options":["Der Mensch reagiert auf Reize aus der Umwelt.","Der Mensch entscheidet selbst und sucht Sinn.","Der Mensch ist genau die Summe seiner Teile."],"answer":1,"explain":"Humanistisch gesehen ist er mehr als die Summe seiner Teile. Reiz und Reaktion passen zum Behaviorismus."}]},{"heading":"Maslow und die Entfaltung","narration":["Gefördert werden soll die gesunde, sich selbst **verwirklichende** Persönlichkeit: ein Mensch, der seine Möglichkeiten entfaltet. **Abraham Maslow** und Anthony Sutich gründeten dafür Anfang der 1960er Jahre die **AHP**, die amerikanische Vereinigung für Humanistische Psychologie."],"challenge":{"prompt":"Welche Person verwirklicht sich im Sinn der Humanistischen Psychologie selbst?","options":["Sie malt, weil sie darin ihre Möglichkeiten entfaltet","Sie malt, weil sie für jedes Bild Geld bekommt","Sie malt, weil ihre Eltern es von ihr erwarten"],"answer":0,"explain":"Selbstverwirklichung heisst, die eigenen Möglichkeiten zu entfalten. Geld und Erwartungen kommen von aussen."},"practice":[{"type":"gap","prompt":"Anfang der 1960er Jahre gründete Anthony Sutich die Vereinigung AHP zusammen mit Abraham ___.","answers":["Maslow"],"hint":"Nachname mit M","explain":"Beide wollten eine Psychologie, die gesunde, sich entfaltende Menschen ins Zentrum stellt."}]},{"heading":"Was in den Punkten fehlt","narration":["«Und die Punkte von Herrn Keller?», fragst du. «Die machen aus Luca eine **Reaktion auf Reize**», sagt sie. «Was er selbst will, welche Ziele er hat, kommt darin nicht vor.»"],"challenge":{"prompt":"Welche Frage würde Frau Meier Luca am ehesten stellen?","options":["«Was ist dir selbst wichtig?»","«Wie viele Punkte fehlen dir?»","«Welcher Reiz ging voraus?»"],"answer":0,"explain":"Humanistisch gedacht zählt der ganze Mensch mit seinen eigenen Zielen.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[]},{"heading":"Warum stört er?","narration":["Herr Keller sagt: «Er stört, weil er unruhig ist – das erklärt gar nichts.» Frau Meier antwortet: «Vielleicht ist seine Entfaltung blockiert.»","Herr Keller vergleicht: «Sie isst, weil sie Appetit hat.» Woran merkt man den Appetit? Daran, dass sie isst. Für Behavioristen ist das eine **Scheinerklärung**. Der innere Zustand beschreibt nur noch einmal, was man schon sieht.","Frau Meier denkt an Rogers: Störungen entstehen, wenn Umwelteinflüsse die Selbstentfaltung blockieren. Mit falschen Belohnungen erklärt sie nichts."],"challenge":{"prompt":"Warum lehnt Herr Keller die Erklärung «weil er unruhig ist» ab?","options":["Weil sie für Eltern und Schüler zu kompliziert ist","Weil Unruhe angeboren und nicht veränderbar ist","Weil sie dieselbe Tatsache nur doppelt beschreibt"],"answer":2,"explain":"Behavioristen halten solche inneren Erklärungen für keine echten Erklärungen."},"practice":[{"type":"gap","prompt":"«Er schläft, weil er müde ist.» Woran merkt man die Müdigkeit? Daran, dass er schläft. Behavioristen nennen das eine ___.","answers":["Scheinerklärung","Schein-Erklärung","Pseudoerklärung"],"hint":"Es sieht nur aus wie eine Erklärung.","explain":"Der innere Zustand beschreibt nur noch einmal, was man schon sieht."},{"type":"choice","prompt":"Ein Mädchen zieht sich seit Monaten zurück. Wie würde Rogers das am ehesten erklären?","options":["Ihr Rückzug wurde früher belohnt.","Ihr Verhalten braucht keine Erklärung.","Ihr Umfeld blockiert ihre Selbstentfaltung."],"answer":2,"explain":"Für Rogers entstehen Störungen, wenn die Umwelt die Entfaltung hemmt. Belohnung wäre die behavioristische Erklärung."}]},{"heading":"Die Kritik","narration":["Ein dritter Kollege meint: «Frau Meiers Ansatz ist nett, aber wo sind die Studien?»","Er legt nach: «Rogers führt fast jede Störung auf dieselbe Ursache zurück, die gehemmte Selbstentfaltung. Und er behandelt sie fast immer gleich. Je nach Störung wird kaum unterschieden.»","Oft hört man auch: Das Menschenbild sei zu **optimistisch**, denn Menschen können auch zerstörerisch sein. Und Begriffe wie Selbstverwirklichung lassen sich schwer messen."],"challenge":{"prompt":"Welche Kritik an der Humanistischen Psychologie greift er auf?","options":["Sie stütze sich zu stark auf Tierversuche im Labor","Sie sei zu weit von empirischer Forschung entfernt","Sie erkläre alles Verhalten durch Reiz und Reaktion"],"answer":1,"explain":"Der Kollege vermisst Studien. Auch Reinhard Tausch, der Rogers im deutschen Sprachraum bekannt machte, warnte: Der Begriff werde mit Wissenschaftsfeindlichkeit verbunden."},"practice":[{"type":"gap","prompt":"Menschen können auch zerstörerisch sein. Darum gilt das Menschenbild der Humanistischen Psychologie manchen als zu ___.","answers":["optimistisch","positiv","idealistisch"],"hint":"Jemand sieht das Glas immer halb voll.","explain":"Die Kritik lautet: Sie traut dem Menschen fast nur Gutes zu."},{"type":"choice","prompt":"«Miss einmal, wie stark sich jemand selbst verwirklicht hat!» Welche Kritik steckt in diesem Satz?","options":["Humanistische Begriffe lassen sich schwer messen.","Humanistische Therapien arbeiten mit zu vielen Belohnungen.","Humanistische Psychologie schaut nur auf das Verhalten."],"answer":0,"explain":"Begriffe wie Selbstverwirklichung sind schwer in Zahlen zu fassen. Darum fehlen klare Studien."}]},{"heading":"Harlows Affenkinder","narration":["«Fair bleiben», sagt der Kollege. «Auch der Behaviorismus steht in der Kritik.» **Harry Harlow** zeigte an Affenkindern, dass sie Nähe suchen und nicht einfach den, der sie füttert. Lernen durch Futter passt also nicht auf alle höheren Lebewesen."],"challenge":{"prompt":"Ein Affenkind hat zwei Ersatzmütter: eine weiche ohne Milch und eine aus Draht mit Milch. Wo sucht es nach Harlow vor allem Nähe?","options":["Bei der aus Draht, weil sie es füttert","Bei beiden gleich, weil beide etwas nützen","Bei der weichen, auch ohne Futter"],"answer":2,"explain":"Affenkinder hängen nicht einfach an dem, der sie füttert. Sie suchen Nähe."},"practice":[{"type":"choice","prompt":"Harlows Affenkinder suchten Nähe und nicht einfach den, der sie fütterte. Was spricht das gegen den Behaviorismus?","options":["Tiere lernen grundsätzlich nichts durch Folgen ihres Verhaltens.","Bindung lässt sich nicht allein durch Futter als Belohnung erklären.","Affen verarbeiten Informationen genau wie ein Computer."],"answer":1,"explain":"Wäre Futter alles, müssten sie am Fütternden hängen. Lernen durch Folgen gibt es trotzdem."}]},{"heading":"Chomsky und die Kognitive Wende","narration":["1957 erklärte Skinner in «Verbal Behavior» auch die Sprache als gelerntes Verhalten. Der Linguist **Noam Chomsky** verriss das Buch. Seine Kritik gilt als wichtiger Auslöser für die Zweifel am Behaviorismus.","Ab den 1960er und 1970er Jahren löste der **Kognitivismus** den Behaviorismus ab. Er fragt, wie Menschen denken und Informationen verarbeiten. Man nennt das die **Kognitive Wende**."],"challenge":{"prompt":"Welche Forschungsfrage ist typisch für die Zeit nach der Kognitiven Wende?","options":["Welche Belohnung macht ein Verhalten häufiger?","Wie speichert ein Kind neue Wörter im Kopf?","Welcher Reiz löst welche Reaktion aus?"],"answer":1,"explain":"Der Kognitivismus fragt, wie Menschen denken und Informationen verarbeiten. Belohnung und Reiz sind Fragen des Behaviorismus."},"practice":[]},{"heading":"Der verschlossene Kasten","narration":["Der Behaviorismus behandelt den Kopf wie eine **Black Box**, einen verschlossenen Kasten: Was darin geschieht, lässt er weg. Der Mensch wirkt dann wie ein Automat, der auf Reize reagiert."],"challenge":{"prompt":"Was warf man dem Behaviorismus vor?","options":["Er stütze sich zu sehr auf Träume","Er verzichte auf Laborversuche","Er greife beim Denken zu kurz"],"answer":2,"explain":"Sprache, Denken und Bindung lassen sich mit Reiz und Belohnung allein schlecht erklären.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Der Behaviorismus lässt weg, was im Kopf geschieht. Er behandelt ihn wie eine ___.","answers":["Black Box","Blackbox","schwarze Kiste","schwarze Box","schwarzer Kasten"],"hint":"Englisch, zwei Wörter: ein verschlossener Kasten","explain":"Der Kognitivismus fragte später genau danach, was im Kopf passiert."}]},{"heading":"Dein Fazit","narration":["Die Schulleitung fragt dich nach einem Vergleich in einem Satz.","Du ordnest nach Kriterien: Menschenbild, Methode, Erklärung von Störungen, Kritik. Als Gegenposition zur Humanistischen Psychologie taugt nur eine Schule, die wirklich anders denkt. Positive und Transpersonale Psychologie und Gestalttherapie stehen ihr dagegen nahe."],"challenge":{"prompt":"Welcher Satz stellt die Positionen am treffendsten gegenüber?","options":["Beide sehen den Menschen vor allem als Produkt seiner Umwelt und Erziehung.","Behaviorismus betont Umwelt, Humanistische Psychologie Selbstbestimmung.","Beide lehnen Therapie ab und setzen allein auf Laborforschung mit Tieren."],"answer":1,"explain":"Das ist der zentrale Kontrast im Menschenbild."},"practice":[{"type":"gap","prompt":"Kurzer Vergleich: Die Humanistische Psychologie betont die Selbstbestimmung, der Behaviorismus den Einfluss der ___.","answers":["Umwelt","Umgebung","Aussenwelt"],"hint":"Alles, was von aussen auf uns wirkt","explain":"Das ist der zentrale Unterschied im Menschenbild der beiden Schulen."},{"type":"choice","prompt":"Du suchst eine echte Gegenposition zur Humanistischen Psychologie. Welche Wahl wäre ein Fehler?","options":["Skinners Lehre","Watsons Lehre","Gestalttherapie"],"answer":2,"explain":"Die Gestalttherapie steht der Humanistischen Psychologie nahe. Watson und Skinner denken wirklich anders."}]}]},"terms":[{"term":"Behaviorismus","definition":"Ansatz, der Verhalten mit naturwissenschaftlichen Methoden erklärt – ohne Introspektion."},{"term":"Introspektion","definition":"Selbstbeobachtung des eigenen Innenlebens; vom Behaviorismus als Methode abgelehnt."},{"term":"Operante Konditionierung","definition":"Lernen, bei dem spontan gezeigtes Verhalten durch seine Konsequenzen geformt wird."},{"term":"Radikaler Behaviorismus","definition":"Skinners Richtung: Gedanken und Gefühle gelten als «verdecktes Verhalten» und werden untersucht."},{"term":"Humanistische Psychologie","definition":"Richtung, die die Entfaltung gesunder, sich selbst verwirklichender und schöpferischer Persönlichkeiten fördern will."},{"term":"Klientenzentrierte Psychotherapie","definition":"Nichtdirektive Gesprächstherapie nach Carl Rogers, die auf ein förderliches Klima setzt."},{"term":"Kognitive Wende","definition":"Ablösung des Behaviorismus durch den Kognitivismus ab den 1960er/70er Jahren."}],"facts":[{"statement":"Watson begründete den Behaviorismus 1913 mit einem Aufsatz.","isTrue":true,"explain":"«Psychology as the Behaviorist Views It» erschien 1913."},{"statement":"Behavioristen nutzten die Introspektion als Hauptmethode.","isTrue":false,"explain":"Sie lehnten die Introspektion ab."},{"statement":"Bei der operanten Konditionierung formen Konsequenzen das Verhalten.","isTrue":true,"explain":"Das Prinzip heisst «selection by consequences»."},{"statement":"Skinner schloss Gedanken und Gefühle vollständig aus der Forschung aus.","isTrue":false,"explain":"Er untersuchte sie als «verdecktes Verhalten». Ausgeschlossen hat sie der methodologische Behaviorismus."},{"statement":"Maslow und Sutich gründeten Anfang der 1960er Jahre die AHP.","isTrue":true,"explain":"Die American Association for Humanistic Psychology wurde Vorreiterin der Bewegung."},{"statement":"Die Humanistische Psychologie sieht den Menschen als Summe seiner Teile.","isTrue":false,"explain":"Sie betont, dass der Mensch mehr ist als die Summe seiner Teile."},{"statement":"Chomskys Verriss von Skinners «Verbal Behavior» gilt als wichtiger Auslöser des Zweifels am Behaviorismus.","isTrue":true,"explain":"Das nennt die Quelle ausdrücklich."},{"statement":"Die Humanistische Psychologie erklärt Störungen durch falsche Belohnungen.","isTrue":false,"explain":"Sie sieht Störungen, wenn Umwelteinflüsse die Selbstentfaltung blockieren."}],"quiz":[{"question":"Wer popularisierte und radikalisierte den Behaviorismus vor allem in den 1950er Jahren?","options":["Watson","Pawlow","Skinner","Rogers"],"answer":2,"explain":"B. F. Skinner; sein Hauptwerk «Science and Human Behavior» erschien 1953."},{"question":"Was untersucht der Behaviorismus?","options":["Objektiv beobachtbares Verhalten","Träume und unbewusste Konflikte","Spirituelles Streben des Menschen","Persönliche Sinnfragen und Ziele"],"answer":0,"explain":"Er stützt sich auf beobachtbare Vorgänge."},{"question":"Welche Annahme gehört zur Humanistischen Psychologie?","options":["Der Mensch ist eine Black Box, deren Inneres unwichtig ist.","Verhalten ist nur eine Reaktion auf äussere Reize.","Innere Erklärungen sind wissenschaftlich wertlos.","Menschen entscheiden selbst und tragen Verantwortung."],"answer":3,"explain":"Das ist eine der fünf Grundannahmen."},{"question":"Welche Therapieform stammt von Carl Rogers?","options":["Systematische Desensibilisierung","Klientenzentrierte Psychotherapie","Programmiertes Lernen","Skinner-Box-Training"],"answer":1,"explain":"Auch personzentrierte oder Gesprächspsychotherapie genannt."},{"question":"Wodurch wurde der Behaviorismus ab den 1960er/70er Jahren abgelöst?","options":["Durch den Kognitivismus","Durch die Psychoanalyse","Durch die Ethologie","Durch die Gestalttherapie"],"answer":0,"explain":"Stichwort: Kognitive Wende."},{"question":"Welche Anwendung stammt aus dem Behaviorismus?","options":["Klientenzentrierte Gesprächstherapie","Humanistisches Psychodrama","Systematische Desensibilisierung bei Phobien","Gestalttherapie"],"answer":2,"explain":"Sie gehört zur Verhaltenstherapie."}],"cloze":[{"sentence":"Der Behaviorismus wurde 1913 von ___ begründet.","answer":"Watson","hint":"John B. …"},{"sentence":"Behavioristen lehnten die ___ als Forschungsmethode ab.","answer":"Introspektion","hint":"Selbstbeobachtung"},{"sentence":"Bei der operanten Konditionierung formen die ___ das Verhalten.","answer":"Konsequenzen","hint":"Was nach dem Verhalten folgt"},{"sentence":"Die Humanistische Psychologie fördert gesunde, sich selbst ___ Persönlichkeiten.","answer":"verwirklichende","hint":"Selbst…"},{"sentence":"Carl Rogers entwickelte die ___ Psychotherapie.","answer":"klientenzentrierte","hint":"Der Klient steht im Zentrum"}],"sequences":[{"prompt":"Ordne die Ereignisse zeitlich.","items":["Watson begründet den Behaviorismus (1913)","Skinner veröffentlicht «Science and Human Behavior» (1953)","Gründung der AHP (Anfang der 1960er Jahre)","Kognitivismus hat den Behaviorismus weitgehend abgelöst (1970er Jahre)"]}],"exam":[{"question":"Dein Wahlwerk vertritt ein humanistisches Menschenbild. Welche Gegenposition kontrastiert am stärksten?","options":["Positive Psychologie","Behaviorismus","Transpersonale Psychologie","Gestalttherapie"],"answer":1,"explain":"Die anderen stehen der Humanistischen Psychologie nahe; der Behaviorismus erklärt Verhalten über Umwelt und Konsequenzen."},{"question":"Eine Lehrerin sagt: «Lob für jede richtige Antwort – so lernen die Kinder.» Wie würde eine humanistische Kritik lauten?","options":["Lob ist ein zu schwacher Verstärker, es braucht stärkere Reize.","Man müsste falsche Antworten stattdessen konsequent bestrafen.","Es reduziert das Kind auf Reaktionen und übergeht seine Ziele.","Lob wirkt nachweislich nur bei Tieren, nicht bei Kindern."],"answer":2,"explain":"Die Humanistische Psychologie betont den ganzen Menschen, Ziele und Verantwortung."},{"question":"Ein Schüler sagt: «Ich lerne, weil ich motiviert bin.» Wie bewertet ein Behaviorist das?","options":["Als Scheinerklärung: Sie beschreibt dasselbe doppelt","Als beste Erklärung, weil sie die inneren Gründe nennt","Als Beleg für das Streben nach Selbstverwirklichung","Als Beleg für erfolgreiche klassische Konditionierung"],"answer":0,"explain":"Wie beim Beispiel «Er isst, weil er hungrig ist»."},{"question":"Welcher Vergleich ist fachlich korrekt?","options":["Watson und Skinner schlossen beide innere Prozesse vollständig aus.","Skinner untersuchte Gedanken als verdecktes Verhalten, Watson schloss innere Prozesse aus.","Watson betrachtete den Menschen als Ganzes, Skinner zerlegte ihn in Reize.","Beide waren Gründer der AHP."],"answer":1,"explain":"Watson: methodologischer, «molekularer» Behaviorismus; Skinner: radikaler, «molarer»."},{"question":"Du sollst eine Kritik an der klientenzentrierten Therapie nennen. Welche ist quellengestützt?","options":["Sie arbeite nur mit Belohnung und Strafe statt mit Gesprächen.","Sie sei ursprünglich an Tieren im Labor entwickelt worden.","Sie ignoriere die subjektive Erlebniswelt des Klienten.","Sie unterscheide Ursache und Behandlung je nach Störung kaum."],"answer":3,"explain":"Störungen wurden pauschal auf eine gehemmte Selbstaktualisierungstendenz zurückgeführt."},{"question":"Welches Argument stützt die Kritik, der Behaviorismus greife zu kurz?","options":["Harlow zeigte, dass Futterdressuren nicht auf alle höheren Lebewesen passen.","Pawlow bewies, dass Reflexe grundsätzlich nicht durch Lernen veränderbar sind.","Skinner lehnte jede Form von Laborforschung mit Tieren grundsätzlich ab.","Watson verteidigte die Introspektion als wichtigste Methode der Psychologie."],"answer":0,"explain":"Dazu kamen Chomskys Kritik und die Kognitive Wende."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Eine Gegenposition darstellen",
+  "emoji": "🔀",
+  "summary": "Zwei Positionen Punkt für Punkt gegenüberstellen: Rousseau und Comenius, Freud und Skinner, Rogers und Skinner.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Émile oder Über die Erziehung",
+    "url": "https://de.wikipedia.org/wiki/Émile_oder_Über_die_Erziehung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Johann Amos Comenius",
+    "url": "https://de.wikipedia.org/wiki/Johann_Amos_Comenius"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Didactica magna",
+    "url": "https://de.wikipedia.org/wiki/Didactica_magna"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Psychoanalyse",
+    "url": "https://de.wikipedia.org/wiki/Psychoanalyse"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Behaviorismus",
+    "url": "https://de.wikipedia.org/wiki/Behaviorismus"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Instrumentelle und operante Konditionierung",
+    "url": "https://de.wikipedia.org/wiki/Instrumentelle_und_operante_Konditionierung"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Carl Rogers",
+    "url": "https://de.wikipedia.org/wiki/Carl_Rogers"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Humanistische Psychologie",
+    "url": "https://de.wikipedia.org/wiki/Humanistische_Psychologie"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Eine Gegenposition darstellen",
+   "blocks": [
+    {
+     "title": "Das Muster: Rousseau gegen Comenius",
+     "lernziele": [
+      "ef-pp-05"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Émile oder Über die Erziehung, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Johann Amos Comenius, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Didactica magna, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "In der Prüfung sollst du zu deinem Wahlwerk eine **kontrastierende Position** darstellen. Eine gute Gegenposition antwortet auf **dieselbe Frage** anders. Zu Rousseaus Frage «Wie soll ein Kind aufwachsen?» passt Comenius besser als eine Theorie über Träume.",
+      "Vier **Vergleichspunkte** passen fast immer: **Menschenbild** (Wie ist der Mensch?), **Ursache oder Motor** (Was treibt Entwicklung und Lernen an?), **Methode** (Wie geht man vor?), **Ziel** (Wohin soll es führen?).",
+      "Am Beispiel: **Comenius** sieht die Kindheit als Vorbereitung und plant Unterricht von Anfang an, nach Alter geordnet, für alle, mit Gott als Ziel. **Rousseau** sieht in der Kindheit einen eigenen Wert und schiebt den Unterricht auf. Er erzieht einen Einzelnen, und das Ziel ist der freie Mensch und Bürger.",
+      "Nenne auch das **Gemeinsame**. Beide wollen Anschauung statt leerer Wörter, und beide lehnen Zwang ab. Ein Kontrast wirkt glaubwürdiger, wenn du nicht übertreibst."
+     ],
+     "intro": {
+      "hook": "Ein Gegensatz ohne gemeinsamen Punkt ist wie ein Match auf zwei verschiedenen Plätzen.",
+      "why": "",
+      "goals": [
+       "Du findest eine passende Gegenposition und stellst sie mit vier Vergleichspunkten dar."
+      ]
+     },
+     "keyPoints": [
+      "Gleiche Frage, andere Antwort.",
+      "Menschenbild, Motor, Methode, Ziel.",
+      "Zuerst das Gemeinsame, dann der Gegensatz, dann dein Schluss."
+     ],
+     "examples": [
+      {
+       "concept": "Ein Vergleichspunkt ausgeführt",
+       "example": "«Methode: Comenius lehrt nach einem Plan vom Leichten zum Schweren. Rousseau lässt das Kind dagegen zuerst nur Erfahrungen machen.»"
+      }
+     ],
+     "story": {
+      "title": "Das Muster: Rousseau gegen Comenius",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Eine passende Gegenposition wählen",
+        "narration": [
+         "Frag dich: Welche **Frage** stellt mein Wahlwerk? Wer hat darauf **anders** geantwortet? Ein paar Paare zum Merken: Rousseau und Comenius, Freud und Skinner, Rogers und Skinner, Rousseau und Pestalozzi beim Menschenbild.",
+         "Pestalozzi schätzt Rousseau und widerspricht ihm trotzdem: Ohne Erziehung verwildert der Mensch. Eine Gegenposition muss also kein **Feind** sein."
+        ],
+        "challenge": {
+         "prompt": "Dein Wahlwerk behauptet, Verhalten werde allein durch Belohnung und Strafe geformt. Welche Gegenposition passt am besten?",
+         "options": [
+          "Watson, der nur beobachtbares Verhalten gelten lässt",
+          "Rogers, der auf den inneren Drang zum Wachsen setzt",
+          "Comenius, der die Schule in vier Altersstufen teilt"
+         ],
+         "answer": 1,
+         "explain": "Rogers beantwortet dieselbe Frage anders. Watson steht auf derselben Seite, Comenius spricht über Schulstufen."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Woran erkennst du eine gute Gegenposition?",
+          "options": [
+           "Sie stammt aus einem anderen Land",
+           "Sie wurde später aufgeschrieben",
+           "Sie beantwortet dieselbe Frage anders"
+          ],
+          "answer": 2,
+          "explain": "Ort und Zeit machen noch keinen Gegensatz."
+         },
+         {
+          "type": "choice",
+          "prompt": "«Pestalozzi bewunderte Rousseau, also taugt er nicht als Gegenposition.» Was stimmt daran nicht?",
+          "options": [
+           "Pestalozzi hat den «Émile» in Wirklichkeit nie gekannt",
+           "Gegenpositionen müssen immer aus derselben Epoche kommen",
+           "Man kann jemanden schätzen und ihm in einem Punkt widersprechen"
+          ],
+          "answer": 2,
+          "explain": "Beim Menschenbild gehen die beiden auseinander. Das genügt für einen Kontrast."
+         }
+        ]
+       },
+       {
+        "heading": "Mit dem Muster sprechen",
+        "narration": [
+         "Satzmuster: «**Beide** wollen, dass Kinder an der Sache lernen. **Beim Zeitpunkt** des Unterrichts gehen sie auseinander: Comenius beginnt in der Mutterschule, Rousseau wartet bis etwa zwölf. **Der Grund** liegt im Bild der Kindheit.»",
+         "Der letzte Satz ist der wertvollste. Er zeigt, **warum** sich die Positionen unterscheiden."
+        ],
+        "challenge": {
+         "prompt": "Worauf lässt sich der Gegensatz von Comenius und Rousseau beim Unterricht zurückführen?",
+         "options": [
+          "Auf ihre Meinung über Strafen",
+          "Auf ihre Vorliebe für Bilder",
+          "Auf ihr verschiedenes Bild der Kindheit"
+         ],
+         "answer": 2,
+         "explain": "Für Comenius ist Kindheit Vorbereitung, für Rousseau zählt sie für sich. Zwang lehnen beide ab."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Die gemeinsame Hinsicht, unter der man zwei Positionen vergleicht, heisst ___.",
+          "answers": [
+           "Vergleichspunkt",
+           "Vergleichspunkte",
+           "Kriterium"
+          ],
+          "hint": "Methode und Ziel sind zwei Beispiele dafür.",
+          "explain": "Ohne ihn stehen zwei Beschreibungen nur nebeneinander."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "kontrastierende Position",
+       "definition": "Ansicht, die dieselbe Frage anders beantwortet"
+      },
+      {
+       "term": "Vergleichspunkt",
+       "definition": "gemeinsame Hinsicht, unter der man zwei Positionen vergleicht"
+      },
+      {
+       "term": "Menschenbild",
+       "definition": "Vorstellung davon, wie der Mensch im Grunde ist"
+      },
+      {
+       "term": "Kontrast",
+       "definition": "deutlicher Gegensatz zwischen zwei Dingen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Zu einem guten Kontrast gehört auch, was beide Positionen verbindet.",
+       "isTrue": true,
+       "explain": "Das Gemeinsame macht den Unterschied erst deutlich."
+      },
+      {
+       "statement": "Comenius und Rousseau lehnen beide Zwang ab.",
+       "isTrue": true,
+       "explain": "Sie gehen beim Plan und beim Zeitpunkt des Unterrichts auseinander."
+      },
+      {
+       "statement": "Eine Gegenposition muss in allen Punkten das Gegenteil sagen.",
+       "isTrue": false,
+       "explain": "Es genügt, wenn sie eine wichtige Frage anders beantwortet."
+      },
+      {
+       "statement": "Comenius will Kinder möglichst lange ohne Unterricht lassen.",
+       "isTrue": false,
+       "explain": "Das ist Rousseaus Gedanke. Comenius plant Lernen von Anfang an."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche vier Vergleichspunkte passen fast immer?",
+       "options": [
+        "Menschenbild, Motor, Methode, Ziel",
+        "Geburtsort, Beruf, Werke, Todesjahr",
+        "Titel, Verlag, Auflage, Umfang"
+       ],
+       "answer": 0,
+       "explain": "Lebensdaten und Buchdaten sagen nichts über die Position."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Die Vorstellung davon, wie der Mensch im Grunde ist, heisst ___.",
+       "answer": "Menschenbild",
+       "hint": "Zwei Teile: ein Lebewesen und etwas zum Anschauen."
+      }
+     ],
+     "sequences": [
+      {
+       "prompt": "Ordne die Schritte, um eine Gegenposition darzustellen",
+       "items": [
+        "die Frage des Wahlwerks bestimmen",
+        "eine Position mit anderer Antwort wählen",
+        "Punkt für Punkt vergleichen",
+        "den Grund des Unterschieds nennen"
+       ]
+      }
+     ],
+     "exam": [
+      {
+       "question": "Welcher Satz vergleicht zwei Positionen im selben Punkt?",
+       "options": [
+        "Comenius war Bischof, Rousseau schrieb auch eine Oper",
+        "Comenius lebte im Exil, Rousseau bewunderte die Natur",
+        "Comenius will den Unterricht planen, Rousseau will ihn aufschieben"
+       ],
+       "answer": 2,
+       "explain": "Beide Male geht es darum, wie man mit Unterricht umgeht."
+      },
+      {
+       "question": "Worin sind sich Comenius und Rousseau einig?",
+       "options": [
+        "Kindheit ist vor allem Vorbereitung auf später",
+        "Mädchen sollen dieselbe Bildung wie Buben erhalten",
+        "Lernen soll an der Sache und ohne Zwang geschehen"
+       ],
+       "answer": 2,
+       "explain": "Beim Wert der Kindheit und bei der Bildung der Mädchen gehen sie auseinander."
+      },
+      {
+       "question": "Was fehlt diesem Vergleich? «Beim Zeitpunkt des Unterrichts gehen sie auseinander: Comenius beginnt früh, Rousseau spät.»",
+       "options": [
+        "Der Vergleichspunkt",
+        "Die zweite Position",
+        "Der Grund für den Unterschied"
+       ],
+       "answer": 2,
+       "explain": "Verglichen wird der Zeitpunkt, und beide Seiten sind genannt. Offen bleibt, warum."
+      },
+      {
+       "question": "Zu welcher Frage passt Pestalozzi als Gegenposition zu Rousseau?",
+       "options": [
+        "Soll Lernen von der eigenen Anschauung ausgehen?",
+        "Soll sich Erziehung nach der Natur des Kindes richten?",
+        "Was wird aus dem Menschen, wenn er sich selbst überlassen ist?"
+       ],
+       "answer": 2,
+       "explain": "Die zwei anderen Fragen bejahen beide."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Freud gegen Skinner: innen oder aussen?",
+     "lernziele": [
+      "ef-pp-05"
+     ],
+     "sources": [
+      {
+       "source": 4,
+       "location": "Wikipedia – Psychoanalyse, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Behaviorismus, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Instrumentelle und operante Konditionierung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Freud:** Der Motor sind **Triebe** und verborgene Konflikte. Das Verhalten ist nur die Oberfläche. Was ihm zugrunde liegt, ist meist **unbewusst** und stammt oft aus der Kindheit. Wer heilen will, muss es **bewusst machen**: «Wo Es war, soll Ich werden.»",
+      "**Burrhus F. Skinner** (1904–1990): Der Motor sind die **Folgen**. Ein Verhalten, auf das Angenehmes folgt, wird häufiger. Wer ändern will, ändert die **Umwelt**. Erklärungen mit unsichtbaren Kräften lehnt Skinner ab. Gedanken und Gefühle gibt es für ihn durchaus. Sie sind aber selbst ein Verhalten und keine Ursache.",
+      "Auch die **Methode** ist gegensätzlich. Freud hört zu, deutet Träume und Einfälle **einzelner** Menschen. Skinner misst im **Labor**, wie oft ein Verhalten auftritt, vor allem bei Tieren.",
+      "Beide haben etwas gemeinsam: Der Mensch ist weniger **frei**, als er glaubt. Gelenkt wird er bei Freud vor allem von innen, bei Skinner von aussen."
+     ],
+     "intro": {
+      "hook": "Ein Kind schreit jeden Abend beim Zubettgehen. Freud sucht im Kind, Skinner im Zimmer.",
+      "why": "",
+      "goals": [
+       "Du stellst Psychoanalyse und Behaviorismus als Gegensatz dar und kennst die Kritik an beiden."
+      ]
+     },
+     "keyPoints": [
+      "Freud: unbewusste Triebe, deuten, bewusst machen.",
+      "Skinner: Folgen des Verhaltens, messen, Umwelt ändern.",
+      "Gemeinsam: Zweifel am freien Willen."
+     ],
+     "examples": [
+      {
+       "concept": "Das schreiende Kind",
+       "example": "Freud fragt: Welche Angst steckt dahinter? Skinner fragt: Was geschieht, wenn es schreit? Kommt dann jemand, wird das Schreien verstärkt."
+      }
+     ],
+     "story": {
+      "title": "Freud gegen Skinner: innen oder aussen?",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Ein Fall, zwei Erklärungen",
+        "narration": [
+         "Ein Schüler stört jede Stunde. **Freud** würde fragen, welcher Konflikt sich darin zeigt, vielleicht mit dem Vater. Der Lehrer wäre dann nur **Stellvertreter**.",
+         "**Skinner** würde notieren: Auf jedes Stören folgt Lachen in der Klasse. Dieses Lachen **verstärkt** das Stören. Sein Vorschlag: dafür sorgen, dass die Aufmerksamkeit auf Mitarbeit folgt."
+        ],
+        "challenge": {
+         "prompt": "Ein Schüler stört, und jedes Mal lacht die Klasse. Welche Erklärung passt zu Skinner?",
+         "options": [
+          "Das Stören zeigt einen Konflikt mit dem Vater",
+          "Das Stören entsteht aus mangelndem Selbstwert",
+          "Das Lachen verstärkt das Stören"
+         ],
+         "answer": 2,
+         "explain": "Skinner sucht die Ursache in der Folge, die von aussen kommt."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Hinter seiner Angst vor Pferden steckt eine Angst, die er sich nicht eingesteht.» (erfunden) Wer erklärt so?",
+          "options": [
+           "Skinner",
+           "Freud",
+           "Watson"
+          ],
+          "answer": 1,
+          "explain": "Eine verborgene Angst hinter der sichtbaren: So denkt die Psychoanalyse."
+         },
+         {
+          "type": "choice",
+          "prompt": "Was würde Skinner an der Erklärung «Er isst, weil er hungrig ist» kritisieren?",
+          "options": [
+           "Sie sagt dasselbe zweimal und nennt keine Ursache",
+           "Sie vergisst die Kindheit und die verdrängten Wünsche",
+           "Sie beachtet die Gefühle des Menschen zu wenig"
+          ],
+          "answer": 0,
+          "explain": "Für ihn beschreiben beide Hälften dieselbe Tatsache. Er sucht Ursachen in der Umwelt."
+         },
+         {
+          "type": "gap",
+          "prompt": "Folgen, die ein Verhalten häufiger machen, heissen ___.",
+          "answers": [
+           "Verstärkung",
+           "Verstärker",
+           "Verstärkungen"
+          ],
+          "hint": "Auch an einer Musikanlage gibt es so etwas.",
+          "explain": "Lob, Futter oder Aufmerksamkeit können so wirken."
+         }
+        ]
+       },
+       {
+        "heading": "Kritik an beiden",
+        "narration": [
+         "Behavioristen warfen der Psychoanalyse vor, sie rede über Dinge, die niemand **prüfen** kann. Umgekehrt heisst es gegen Skinner, er blende das **Innenleben** aus und könne **Neugier** ohne Belohnung nicht erklären.",
+         "Dazu kommt ein ethischer Einwand: Wer Menschen nur über Belohnung lenkt, ist nahe an der **Dressur**. Nützlich bleibt beides: Gespräche helfen zu verstehen, Verhaltenstherapie hilft zum Beispiel gegen bestimmte Ängste."
+        ],
+        "challenge": {
+         "prompt": "Ein Kind forscht stundenlang mit einer Lupe, ohne dass jemand es lobt. Warum ist das für Skinners Lehre schwierig?",
+         "options": [
+          "Das Verhalten lässt sich nicht beobachten",
+          "Kinder kommen in seiner Lehre nicht vor",
+          "Eine Verstärkung von aussen ist nicht zu sehen"
+         ],
+         "answer": 2,
+         "explain": "Lernen aus Neugier gilt als Schwachpunkt der Lehre. Beobachten lässt sich das Kind gut."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welcher Einwand richtet sich gegen Freud und nicht gegen Skinner?",
+          "options": [
+           "Er überträgt Versuche mit Tieren auf den Menschen",
+           "Er kümmert sich nicht um das Innenleben",
+           "Seine Deutungen lassen sich kaum überprüfen"
+          ],
+          "answer": 2,
+          "explain": "Die zwei anderen Einwände treffen den Behaviorismus."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Verstärkung",
+       "definition": "Ein Verhalten wird durch seine Folge häufiger; die Folge selbst heisst auch Verstärker"
+      },
+      {
+       "term": "Deutung",
+       "definition": "Erklärung des Analytikers, welcher verborgene Sinn hinter etwas steckt"
+      },
+      {
+       "term": "Umwelt",
+       "definition": "alles, was von aussen auf einen Menschen wirkt"
+      },
+      {
+       "term": "Löschung",
+       "definition": "Verhalten wird seltener, weil keine Verstärkung mehr folgt"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Freud und Skinner zweifeln beide daran, dass der Mensch ganz frei entscheidet.",
+       "isTrue": true,
+       "explain": "Bei Freud lenkt das Unbewusste, bei Skinner die Umwelt."
+      },
+      {
+       "statement": "Skinner wollte Verhalten ändern, indem er die Folgen verändert.",
+       "isTrue": true,
+       "explain": "Die Folgen entscheiden, ob es häufiger wird."
+      },
+      {
+       "statement": "Freud untersuchte vor allem Tauben und Ratten im Labor.",
+       "isTrue": false,
+       "explain": "Das tat Skinner. Freud arbeitete mit Gesprächen, Träumen und Einfällen."
+      },
+      {
+       "statement": "Skinner behauptete, Gedanken und Gefühle gebe es nicht.",
+       "isTrue": false,
+       "explain": "Er zählte sie zum Verhalten. Als Erklärung für Verhalten liess er sie nicht gelten."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Wo sucht Skinner die Ursache eines Verhaltens?",
+       "options": [
+        "In den Folgen, die es bisher hatte",
+        "In Träumen und Einfällen",
+        "In vergessenen Erlebnissen"
+       ],
+       "answer": 0,
+       "explain": "Folgen formen das Verhalten. Träume und vergessene Erlebnisse sind Freuds Gebiet."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Freud wollte Unbewusstes ___ machen.",
+       "answer": "bewusst",
+       "hint": "Was verborgen wirkt, soll man erkennen können."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "In welchem Vergleichspunkt unterscheiden sich Freud und Skinner hier? «Der eine deutet Träume, der andere zählt Reaktionen.»",
+       "options": [
+        "Ziel",
+        "Menschenbild",
+        "Methode"
+       ],
+       "answer": 2,
+       "explain": "Es geht darum, wie sie vorgehen."
+      },
+      {
+       "question": "Was haben Freud und Skinner gemeinsam?",
+       "options": [
+        "Der Mensch ist im Grunde gut",
+        "Der Mensch handelt immer vernünftig",
+        "Der Mensch ist weniger frei, als er meint"
+       ],
+       "answer": 2,
+       "explain": "Den guten Menschen betont Rogers. An die Vernunft als alleinige Lenkerin glaubt keiner der beiden."
+      },
+      {
+       "question": "Ein Mädchen bekommt nach jedem Wutanfall Süsses. Was sagt Skinner voraus?",
+       "options": [
+        "Die Wutanfälle verschwinden von selbst",
+        "Die Wutanfälle werden häufiger",
+        "Die Wutanfälle kehren im Traum wieder"
+       ],
+       "answer": 1,
+       "explain": "Das Süsse folgt auf die Wut und verstärkt sie."
+      },
+      {
+       "question": "Welcher Satz stellt den Gegensatz am besten dar?",
+       "options": [
+        "Freud war ein Arzt aus Wien, Skinner ein Forscher aus den USA",
+        "Freud sucht den Grund im Unbewussten, Skinner in den Folgen von aussen",
+        "Freud hatte recht und Skinner unrecht, weil Freud berühmter ist"
+       ],
+       "answer": 1,
+       "explain": "Beide Hälften beantworten dieselbe Frage: Woher kommt das Verhalten?"
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Rogers gegen Skinner: wachsen lassen oder formen?",
+     "lernziele": [
+      "ef-pp-05"
+     ],
+     "sources": [
+      {
+       "source": 7,
+       "location": "Wikipedia – Carl Rogers, CC BY-SA 4.0"
+      },
+      {
+       "source": 5,
+       "location": "Wikipedia – Behaviorismus, CC BY-SA 4.0"
+      },
+      {
+       "source": 8,
+       "location": "Wikipedia – Humanistische Psychologie, CC BY-SA 4.0"
+      },
+      {
+       "source": 6,
+       "location": "Wikipedia – Instrumentelle und operante Konditionierung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Carl Rogers** (1902–1987): Der Mensch ist im Grunde **gut**. In ihm steckt ein Drang, zu wachsen und selbständig zu werden, die **Aktualisierungstendenz**. Sein Bild dafür: Kartoffeln im Keller treiben aus, sobald ein wenig Licht einfällt.",
+      "Damit ein Kind wachsen kann, braucht es eine **Beziehung**: Wertschätzung ohne Bedingungen, Echtheit und Einfühlung. Es muss auch Wut und Trauer zeigen dürfen. So entsteht ein gutes **Selbstkonzept**.",
+      "**Skinner** sieht es anders. Was ein Mensch tut, hängt von seiner **Umwelt** und seiner Lerngeschichte ab. Wer ein Verhalten wünscht, plant die **Folgen**. Gute Erziehung ist eine gut eingerichtete Umwelt.",
+      "Der Streitpunkt ist **Lob unter Bedingungen**. Für Skinner ist «Wenn du aufräumst, bekommst du …» ein Werkzeug. Aus Rogers' Sicht wird es gefährlich, wenn das Kind daraus schliesst: «Ich bin nur liebenswert, wenn ich gehorche.»"
+     ],
+     "intro": {
+      "hook": "Ein Kind räumt auf. Hat der Kleber auf dem Plan gewirkt, oder wollte es selbst?",
+      "why": "",
+      "goals": [
+       "Du stellst humanistische und behavioristische Position gegenüber und wendest das Muster selbst an."
+      ]
+     },
+     "keyPoints": [
+      "Rogers: von innen wachsen, Beziehung ohne Bedingungen.",
+      "Skinner: von aussen formen, geplante Folgen.",
+      "Streitpunkt: Lob und Zuwendung unter Bedingungen."
+     ],
+     "examples": [
+      {
+       "concept": "Hausaufgaben",
+       "example": "Skinner: Nach jeder fertigen Aufgabe folgt ein Punkt. Rogers: Ich frage, was dir daran schwerfällt, und traue dir zu, einen Weg zu finden."
+      }
+     ],
+     "story": {
+      "title": "Rogers gegen Skinner: wachsen lassen oder formen?",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Zwei Arten zu helfen",
+        "narration": [
+         "Ein Kind hat Angst, vor der Klasse zu sprechen. **Skinner** geht in kleinen Schritten vor und verstärkt jede Annäherung: zuerst vor einem Kind, dann vor drei, dann vor allen. Dieses schrittweise Formen heisst **Shaping**.",
+         "**Rogers** hört zu, nimmt die Angst ernst und gibt **keine Ratschläge**. Er vertraut darauf, dass das Kind in einer sicheren Beziehung selbst einen Schritt findet."
+        ],
+        "challenge": {
+         "prompt": "Ein Kind hat Angst vor dem Vortragen. Welche Hilfe passt zu Rogers?",
+         "options": [
+          "Für jeden kurzen Auftritt einen Punkt geben",
+          "Nach einem verdrängten Erlebnis suchen",
+          "Zuhören, die Angst annehmen und Zeit lassen"
+         ],
+         "answer": 2,
+         "explain": "Punkte passen zu Skinner, die Suche nach Verdrängtem zu Freud."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Ein Lehrer lobt zuerst leises Sprechen, dann lautes, dann ganze Sätze. Wie heisst dieses Vorgehen?",
+          "options": [
+           "Shaping",
+           "Übertragung",
+           "Aktualisierung"
+          ],
+          "answer": 0,
+          "explain": "Jede Annäherung an das Ziel wird verstärkt, bis das ganze Verhalten da ist."
+         },
+         {
+          "type": "gap",
+          "prompt": "Der angeborene Drang, sich zu entfalten, heisst bei Rogers ___tendenz.",
+          "answers": [
+           "Aktualisierungs",
+           "Selbstaktualisierungs"
+          ],
+          "hint": "Im Wort steckt «aktuell», also wirklich, gegenwärtig.",
+          "explain": "Gemeint ist: Was in einem steckt, wird Wirklichkeit."
+         }
+        ]
+       },
+       {
+        "heading": "Das Muster anwenden",
+        "narration": [
+         "**Menschenbild:** Rogers hält den Menschen für gut und fähig zu wählen, für Skinner formt ihn die Umwelt. **Motor:** innerer Drang oder Folgen. **Methode:** Beziehung oder Verstärkung. **Ziel:** Entfaltung oder erwünschtes Verhalten.",
+         "Auch hier gibt es **Gemeinsames**: Beide setzen auf gute Bedingungen. Keiner hält Strafpredigten für den besten Weg. Und beide werden **kritisiert**: Der humanistischen Psychologie wirft man vor, sie habe zu wenig auf Forschung mit Messungen geachtet, dem Behaviorismus die Nähe zur Dressur."
+        ],
+        "challenge": {
+         "prompt": "Worin liegt der Gegensatz von Rogers und Skinner beim Motor der Entwicklung?",
+         "options": [
+          "Verdrängte Wünsche gegen klare Gedanken",
+          "Innerer Drang gegen Folgen von aussen",
+          "Gottes Ordnung gegen die Natur des Kindes"
+         ],
+         "answer": 1,
+         "explain": "Verdrängte Wünsche gehören zu Freud, Gottes Ordnung zu Comenius."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "«Ich habe dich gern, auch wenn die Note schlecht ist.» (erfunden) Welcher Begriff passt?",
+          "options": [
+           "positive Verstärkung",
+           "bedingungslose Wertschätzung",
+           "natürliche Folge"
+          ],
+          "answer": 1,
+          "explain": "Die Zuwendung hängt nicht von der Leistung ab. Eine Verstärkung würde auf eine Leistung folgen."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Aktualisierungstendenz",
+       "definition": "nach Rogers: angeborener Drang, sich zu entfalten und zu wachsen"
+      },
+      {
+       "term": "bedingungslose Wertschätzung",
+       "definition": "Zuwendung, die nicht davon abhängt, ob jemand etwas leistet"
+      },
+      {
+       "term": "Selbstkonzept",
+       "definition": "das Bild, das ein Mensch von sich selbst hat"
+      },
+      {
+       "term": "operantes Verhalten",
+       "definition": "Verhalten, das auf die Umwelt einwirkt und durch seine Folgen geformt wird"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Nach Rogers sollen Kinder auch Wut und Trauer zeigen dürfen.",
+       "isTrue": true,
+       "explain": "Werden solche Gefühle unterdrückt, leidet das Selbstkonzept."
+      },
+      {
+       "statement": "Für Skinner ist Verhalten nicht nur eine Reaktion auf Reize.",
+       "isTrue": true,
+       "explain": "Es wirkt auf die Umwelt und wird durch die Folgen geformt."
+      },
+      {
+       "statement": "Rogers gab seinen Klienten möglichst viele Ratschläge.",
+       "isTrue": false,
+       "explain": "Sein Vorgehen heisst gerade «nicht-direktiv»: Der Klient findet den Weg selbst."
+      },
+      {
+       "statement": "Rogers nahm an, dass der Mensch von Natur aus böse ist.",
+       "isTrue": false,
+       "explain": "Er sah im Menschen von Grund auf das Gute."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was lässt sich mit Rogers gegen einen Belohnungsplan einwenden?",
+       "options": [
+        "Die Belohnungen sind nicht genau genug gezählt",
+        "Zuwendung könnte an Leistung gebunden erscheinen",
+        "Die Belohnungen kommen zu spät nach der Tat"
+       ],
+       "answer": 1,
+       "explain": "Genaues Zählen und schnelle Folgen sind Anliegen von Skinner."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Das Bild, das ein Mensch von sich selbst hat, heisst ___.",
+       "answer": "Selbstkonzept",
+       "hint": "Der zweite Teil bedeutet «Entwurf»."
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "«Jedes Kind trägt die Kraft zum Wachsen in sich. Man muss ihm nur Licht geben.» (erfunden) Welche Gegenposition passt zu diesem Text?",
+       "options": [
+        "Skinner: Die Folgen formen das Verhalten",
+        "Rogers: Der Mensch strebt nach Entfaltung",
+        "Montessori: Das Kind baut sich selbst auf"
+       ],
+       "answer": 0,
+       "explain": "Rogers und Montessori würden dem Text zustimmen. Gesucht ist, wer die Frage anders beantwortet."
+      },
+      {
+       "question": "Welche Aussage nennt etwas Gemeinsames von Rogers und Skinner?",
+       "options": [
+        "Beide gehen von angeborenem Wachstumsdrang aus",
+        "Beide halten die Umgebung des Kindes für wichtig",
+        "Beide wollen Verhalten mit Punkten belohnen"
+       ],
+       "answer": 1,
+       "explain": "Die Umgebung ist bei Rogers die Beziehung, bei Skinner die Folgen. Die anderen Aussagen gelten nur für je einen."
+      },
+      {
+       "question": "Welche Kritik trifft die humanistische Psychologie?",
+       "options": [
+        "Sie behandle Menschen wie Tiere im Versuch",
+        "Sie habe messende Forschung zu wenig beachtet",
+        "Sie führe alles auf die Triebe zurück"
+       ],
+       "answer": 1,
+       "explain": "Der Vergleich mit Tieren trifft den Behaviorismus, der Vorwurf mit den Trieben die Psychoanalyse. Rogers selbst hat Gespräche aufgezeichnet und erforscht."
+      },
+      {
+       "question": "Ein Mitschüler sagt: «Rogers ist nett und Skinner ist kalt.» Wie machst du daraus einen guten Kontrast?",
+       "options": [
+        "Ich ergänze, in welchem Jahr beide geboren wurden",
+        "Ich erkläre nur, warum mir Rogers besser gefällt",
+        "Ich nenne einen Vergleichspunkt und was beide dazu sagen"
+       ],
+       "answer": 2,
+       "explain": "«Nett» und «kalt» sind Eindrücke. Ein Vergleichspunkt macht daraus eine Aussage zur Sache."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}
