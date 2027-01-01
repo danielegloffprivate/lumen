@@ -206,7 +206,7 @@ def show(lz):
     figs = drawings(lz)
     for n, b in enumerate(blocks_of(old_pack(lz)), 1):
         print(f'== {n} {b["title"]}')
-        for t in [*b['math']['templates'], *b['math'].get('hard', [])]:
+        for t in [*b.get('math', {}).get('templates', []), *b.get('math', {}).get('hard', [])]:
             ps = ', '.join(f"{p['name']} {p['min']}…{p['max']}" for p in t['params'])
             print(f"{n}:{t['id']} {t['title']}: {t['text']}  [{ps}]  → " + '; '.join(f"{a['label']} = {','.join(a['exprs'])}" for a in t['answers']))
         for i, f in enumerate(figs.get(n, [])): print(f'   drawing {n}.{i} (scene {f["scene"]}): {f.get("cap")} | shows: {f.get("alt")}')

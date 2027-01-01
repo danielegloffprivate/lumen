@@ -1,0 +1,243 @@
+# Lebensversicherungen berechnen | 🛡️
+SUM Eine Sterbetafel lesen und daraus die Prämien für Erlebensfall-, Todesfall- und gemischte Versicherungen berechnen.
+SRC Wikipedia – Sterbetafel | https://de.wikipedia.org/wiki/Sterbetafel
+SRC Wikipedia – Lebensversicherungsmathematik | https://de.wikipedia.org/wiki/Lebensversicherungsmathematik
+LIC CC BY-SA 4.0
+
+== Die Sterbetafel
+FROM 1
+HOOK Niemand weiss, wie lange du lebst. Für sehr viele Menschen zusammen lässt es sich erstaunlich gut schätzen.
+GOAL Du liest eine Sterbetafel und berechnest Überlebens- und Sterbewahrscheinlichkeiten.
+T Eine **Sterbetafel** beginnt mit einer grossen gedachten Gruppe von Neugeborenen, oft $100\,000$. Für jedes Alter $x$ steht darin, wie viele davon dieses Alter erreichen: $l_x$. Die Zahlen schätzt man aus der Statistik der Todesfälle.
+T Wer das Alter $x$ erreicht, aber nicht $x+1$, ist dazwischen gestorben. Diese Anzahl ist $d_x=l_x-l_{x+1}$.
+T Aus Anzahlen werden Wahrscheinlichkeiten, wenn du durch die Anzahl am Anfang teilst. Die **Sterbewahrscheinlichkeit** für ein Jahr ist $q_x=\frac{d_x}{l_x}$, die **Überlebenswahrscheinlichkeit** ist $p_x=\frac{l_{x+1}}{l_x}=1-q_x$.
+T Für mehrere Jahre schreibt man die Anzahl Jahre links unten hin: ${}_kp_x=\frac{l_{x+k}}{l_x}$. Gelesen: Die Wahrscheinlichkeit, dass eine heute $x$-jährige Person in $k$ Jahren noch lebt. Alle Tafelwerte in diesem Lernziel sind **Beispielzahlen**.
+K $l_x$: Lebende im Alter $x$. $d_x$: Gestorbene bis zum nächsten Geburtstag.
+K Immer durch die Lebenden von heute teilen.
+K Überleben plus Sterben gibt $1$.
+E Beispielzahlen :: $l_{60}=10\,000$ und $l_{61}=9900$: $d_{60}=100$, $q_{60}=0{,}01$, $p_{60}=0{,}99$.
+D Sterbetafel :: Tabelle, die für jedes Alter zeigt, wie viele Personen einer Gruppe es erreichen
+D $l_x$ :: Anzahl Personen der Tafel, die das Alter $x$ erreichen
+D $d_x$ :: Anzahl Personen, die im Alter $x$ sterben, also vor dem Alter $x+1$
+D Sterbewahrscheinlichkeit $q_x$ :: Wahrscheinlichkeit, im Alter $x$ innerhalb eines Jahres zu sterben
+M Gestorbene :: d_x=l_x-l_{x+1} :: Unterschied zweier Zeilen der Tafel.
+M Sterbewahrscheinlichkeit :: q_x=\frac{d_x}{l_x},\qquad p_x=1-q_x :: Für ein Jahr.
+M Überleben über $k$ Jahre :: {}_kp_x=\frac{l_{x+k}}{l_x},\qquad {}_kq_x=1-{}_kp_x :: Der Index links zählt die Jahre.
+B Mit der Tafel rechnen :: Beispieltafel: $l_{60}=10\,000$, $l_{61}=9900$, $l_{62}=9790$, $l_{63}=9670$. Bestimme ${}_3p_{60}$ und die Wahrscheinlichkeit, mit $62$ zu sterben (für eine heute $60$-jährige Person). :: $0{,}967$ und $0{,}012$
+B> Drei Jahre überleben. :: {}_3p_{60}=\frac{9670}{10\,000}=0{,}967
+B> Gestorbene im Alter $62$. :: d_{62}=9790-9670=120
+B> Durch die heute Lebenden teilen. :: \frac{d_{62}}{l_{60}}=\frac{120}{10\,000}=0{,}012
+S Ein Jahr
+N Beispielzahlen: $l_{70}=8000$ und $l_{71}=7840$. Im Alter $70$ sterben $d_{70}=160$ Personen. Also $q_{70}=\frac{160}{8000}=$ **$2\,\%$**, und $98\,\%$ überleben das Jahr.
+N Geteilt wird durch $l_{70}$, nicht durch die Zahl der Neugeborenen. Es geht ja um Menschen, die schon $70$ sind.
+Q# Beispieltafel: $l_{50}=9500$, $l_{51}=9462$. Wie gross ist $d_{50}$? :: 38 ! $9500-9462=38$.
+P# Beispieltafel: $l_{65}=9000$, $d_{65}=135$. Wie gross ist $q_{65}$ als Dezimalzahl? :: 0.015 ! $\frac{135}{9000}=0{,}015$.
+P Was bedeutet $p_{40}=0{,}999$?
++ $99{,}9\,\%$ der $40$-Jährigen werden $41$
+- $99{,}9\,\%$ der Neugeborenen werden $40$
+- Ein $40$-Jähriger lebt noch $0{,}999$ Jahre
+! $p_x$ ist die Wahrscheinlichkeit, das nächste Altersjahr zu erreichen.
+S Mehrere Jahre
+N Eine heute $60$-jährige Person wird mit Wahrscheinlichkeit $\frac{l_{65}}{l_{60}}$ auch $65$. Mit den Beispielzahlen $10\,000$ und $9400$ sind das **$94\,\%$**.
+N Du kannst auch die einjährigen Wahrscheinlichkeiten multiplizieren: ${}_2p_x=p_x\cdot p_{x+1}$. Das $l_{x+1}$ kürzt sich weg.
+Q# Beispieltafel: $l_{70}=8000$, $l_{75}=7000$. Wie gross ist ${}_5p_{70}$ als Dezimalzahl? :: 0.875 ! $\frac{7000}{8000}=0{,}875$.
+P# $p_{80}=0{,}95$ und $p_{81}=0{,}9$. Wie gross ist ${}_2p_{80}$? :: 0.855 ! $0{,}95\cdot 0{,}9=0{,}855$.
+P Welcher Bruch gibt die Wahrscheinlichkeit, dass eine $50$-jährige Person im Alter $52$ stirbt?
++ $\frac{d_{52}}{l_{50}}$
+- $\frac{d_{52}}{l_{52}}$
+- $\frac{d_{50}}{l_{52}}$
+! Geteilt wird durch die heute Lebenden. $\frac{d_{52}}{l_{52}}$ gälte für jemanden, der schon $52$ ist.
+W Die Zahlen $l_x$ können mit dem Alter nicht grösser werden. :: Wer gestorben ist, kommt nicht zurück.
+W ${}_kp_x+{}_kq_x=1$. :: Entweder lebt man nach $k$ Jahren noch oder nicht.
+F $q_x$ berechnet man, indem man $d_x$ durch $100\,000$ teilt. :: Man teilt durch $l_x$.
+F Eine Sterbetafel sagt voraus, wann eine bestimmte Person stirbt. :: Sie gibt nur Wahrscheinlichkeiten für grosse Gruppen.
+C Die Tabelle mit den Werten $l_x$ und $d_x$ heisst ___. :: Sterbetafel :: Sie wird von Statistikämtern erstellt.
+Z Was bedeutet $l_{45}$?
++ Anzahl Personen, die das Alter $45$ erreichen
+- Anzahl Personen, die mit $45$ sterben
+- Anzahl Jahre, die man mit $45$ noch lebt
+! Die Anzahl Gestorbener ist $d_{45}$.
+X Beispieltafel: $l_{30}=9800$, $l_{31}=9790$, $l_{32}=9778$. Wie gross ist $d_{31}$?
++ $12$
+- $10$
+- $22$
+! $9790-9778=12$.
+X $q_x=0{,}02$. Wie viele von $5000$ Personen dieses Alters leben nach einem Jahr im Mittel noch?
++ $4900$
+- $100$
+- $4998$
+! $5000\cdot 0{,}98=4900$.
+X Wie liest man ${}_{10}p_{55}$?
++ Ein $55$-Jähriger lebt in $10$ Jahren noch
+- Ein $10$-Jähriger wird $55$
+- Ein $55$-Jähriger stirbt in $10$ Jahren
+! Links unten stehen die Jahre, rechts unten das heutige Alter.
+X $q_x=0{,}1$ und $q_{x+1}=0{,}2$. Wie gross ist ${}_2p_x$?
++ $0{,}72$
+- $0{,}7$
+- $0{,}02$
+! $0{,}9\cdot 0{,}8=0{,}72$.
+FIG 1.0 intro :: Beispielkurve mit gerundeten Zahlen: Von $100$ Neugeborenen leben mit $50$ Jahren noch $92$, mit $60$ noch $84$. Danach fällt die Kurve steil.
+FIG 1.2 0
+FIG 1.3 1
+TPL {"id": "tx", "title": "Überlebens- und Sterbewahrscheinlichkeit", "skill": "$_kp_x$ und $_kq_x$ aus $l_x$", "difficulty": 1, "text": "Laut Sterbetafel erreichen $ {lx} $ Personen das Alter $x$ und $ {lk} $ Personen das Alter $x+{k}$. Berechne $_{ {k} }p_x$ (auf 5 Dezimalen).", "params": [{"name": "lx", "min": 90000, "max": 99000, "step": 1000}, {"name": "D", "min": 200, "max": 3000, "step": 100}, {"name": "k", "min": 1, "max": 5, "step": 1}], "derived": [{"name": "lk", "expr": "lx-D"}], "constraints": [], "answers": [{"label": "p", "kind": "number", "exprs": ["lk/lx"], "vars": [], "display": ""}], "hint": "Teile $l_{x+k}$ durch $l_x$.", "steps": ["$_{ {k} }p_x = \\frac{l_{x+ {k} }}{l_x} = \\frac{ {lk} }{ {lx} } \\approx {=round(lk/lx, 5)}$", "Gegenwahrscheinlichkeit: $_{ {k} }q_x = 1 - {=round(lk/lx, 5)} \\approx {=round(D/lx, 5)}$"]}
+TPL {"id": "tx", "title": "Sterbewahrscheinlichkeit q", "skill": "$_kq_x$ aus $l_x$", "difficulty": 1, "text": "Von $ {lx} $ Personen im Alter $x$ leben nach $ {k} $ Jahren noch $ {lk} $. Wie gross ist $_{ {k} }q_x$ (auf 5 Dezimalen)?", "params": [{"name": "lx", "min": 80000, "max": 98000, "step": 1000}, {"name": "D", "min": 500, "max": 6000, "step": 100}, {"name": "k", "min": 1, "max": 5, "step": 1}], "derived": [{"name": "lk", "expr": "lx-D"}], "constraints": [], "answers": [{"label": "q", "kind": "number", "exprs": ["D/lx"], "vars": [], "display": ""}], "hint": "Zähle zuerst die Gestorbenen: $l_x - l_{x+k}$.", "steps": ["Gestorbene: $ {lx} - {lk} = {D} $", "$_{ {k} }q_x = \\frac{ {D} }{ {lx} } \\approx {=round(D/lx, 5)}$"]}
+TPL 1:h2
+
+== Die Erlebensfallversicherung
+FROM 2 1
+HOOK Geld gibt es nur, wenn du dann noch lebst. Darum kostet es heute weniger als auf dem Sparkonto.
+GOAL Du berechnest die Einmaleinlage für eine Erlebensfallversicherung mit dem Äquivalenzprinzip.
+T Bei der **Erlebensfallversicherung** erhält eine Person das Kapital $C$, wenn sie in $n$ Jahren noch lebt. Stirbt sie vorher, wird nichts ausbezahlt.
+T Was ist ein fairer Preis? Das **Äquivalenzprinzip** sagt: Die Prämie ist so gross wie der Erwartungswert der heutigen Werte aller Leistungen. Zahlt man alles auf einmal am Anfang, heisst die Prämie **Einmaleinlage**.
+T Zwei Faktoren machen aus $C$ den heutigen Preis. Der **Abzinsungsfaktor** $v=\frac{1}{1+i}$, einmal für jedes Jahr, denn das Geld trägt bis dahin Zins. Und die Wahrscheinlichkeit ${}_np_x$, dass überhaupt bezahlt wird.
+T So berechnet ist es die **Nettoprämie**. Eine echte Versicherung verlangt mehr: Zuschläge für Kosten und für die Sicherheit, falls es anders kommt als gedacht.
+K Kapital mal Abzinsung mal Überlebenswahrscheinlichkeit.
+K Zahlung in $n$ Jahren: Faktor $v^n$.
+K Netto: ohne Kosten und Sicherheitszuschlag.
+E Ein Jahr :: $C=10\,000$ Fr., $i=2\,\%$, $p_x=0{,}99$: $\frac{10\,000\cdot 0{,}99}{1{,}02}\approx 9705{,}88$ Fr.
+D Erlebensfallversicherung :: Versicherung, die nur zahlt, wenn die Person am Ende der Laufzeit lebt
+D Einmaleinlage :: Prämie, die auf einmal bei Vertragsbeginn bezahlt wird
+D Äquivalenzprinzip :: Erwarteter heutiger Wert der Leistungen = erwarteter heutiger Wert der Prämien
+D Nettoprämie :: Prämie nach dem Äquivalenzprinzip, ohne Zuschläge
+M Abzinsungsfaktor :: v=\frac{1}{1+i} :: $i$ Zinssatz pro Jahr als Dezimalzahl.
+M Einmaleinlage Erlebensfall :: E=C\cdot v^n\cdot {}_np_x=C\cdot v^n\cdot\frac{l_{x+n}}{l_x} :: $C$ Kapital, $n$ Laufzeit in Jahren.
+B Drei Jahre :: Beispieltafel: $l_{60}=10\,000$, $l_{63}=9670$. Eine $60$-jährige Person soll in $3$ Jahren $10\,000$ Fr. erhalten, falls sie dann lebt. $i=2\,\%$. Wie gross ist die Einmaleinlage? :: Etwa $9112{,}26$ Fr.
+B> Überlebenswahrscheinlichkeit. :: {}_3p_{60}=0{,}967
+B> Abzinsungsfaktor für drei Jahre. :: v^3=\frac{1}{1{,}02^3}\approx 0{,}94232
+B> Alles multiplizieren. :: 10\,000\cdot 0{,}94232\cdot 0{,}967\approx 9112{,}26
+S Warum zwei Faktoren?
+N Nur Sparen: Für $10\,000$ Fr. in $3$ Jahren brauchst du bei $2\,\%$ heute $9423{,}22$ Fr. Mit der Versicherung sind es nur **$9112{,}26$ Fr.**, weil nicht alle das Geld bekommen.
+N Stell dir die ganze Gruppe vor: $10\,000$ Personen zahlen ein, $9670$ werden ausbezahlt. Die Einlagen der Verstorbenen kommen den Überlebenden zugute.
+Q Was passiert mit der Einmaleinlage, wenn die Überlebenswahrscheinlichkeit kleiner ist?
++ Sie wird kleiner
+- Sie wird grösser
+- Sie bleibt gleich
+! Es wird seltener ausbezahlt, also ist die Leistung im Mittel weniger wert.
+P# Der Zinssatz ist $25\,\%$ (Übungszahl). Wie gross ist der Abzinsungsfaktor $v$? :: 0.8 ! $\frac{1}{1{,}25}=0{,}8$.
+P Wofür steht das $v^5$ in $E=C\cdot v^5\cdot{}_5p_x$?
++ für das Abzinsen über fünf Jahre
+- für die Überlebenden nach fünf Jahren
+- für fünf gleiche Prämien
+! Die Überlebenden stecken in ${}_5p_x$.
+S Rechnen
+N Ohne Zins ($i=0$) bleibt nur die Wahrscheinlichkeit: Bei $C=50\,000$ Fr. und ${}_4p_x=0{,}96$ sind es $48\,000$ Fr. Mit Zins wird es **weniger**.
+N Du kannst auch rückwärts rechnen: $C=\frac{E}{v^n\cdot{}_np_x}$. So viel Kapital gibt es für eine bestimmte Einlage.
+Q# $C=20\,000$ Fr. in einem Jahr, $p_x=0{,}98$, $i=0$. Wie gross ist die Einmaleinlage in Fr.? :: 19600 ! $20\,000\cdot 0{,}98$.
+P# Beispieltafel: $l_x=9000$, $l_{x+2}=8820$. $C=30\,000$ Fr., $i=3\,\%$. Wie gross ist die Einmaleinlage in Fr.? Runde auf 2 Dezimalen. :: 30000*(8820/9000)/1.03^2 ! $30\,000\cdot\frac{0{,}98}{1{,}0609}\approx 27\,712{,}32$.
+P# Für $4900$ Fr. Einmaleinlage ist ${}_np_x=0{,}98$ und $v^n=0{,}8$ gegeben. Welches Kapital in Fr. gibt es im Erlebensfall? :: 6250 ! $\frac{4900}{0{,}98\cdot 0{,}8}=\frac{4900}{0{,}784}=6250$.
+W Ein höherer Zinssatz macht die Einmaleinlage kleiner. :: Es wird stärker abgezinst.
+W Eine echte Prämie ist höher als die Nettoprämie. :: Kosten und Sicherheitszuschlag kommen dazu.
+F Stirbt die Person vor Ablauf, erhält ihre Familie das Kapital $C$. :: Bei der reinen Erlebensfallversicherung wird dann nichts bezahlt.
+F Die Erlebensfallversicherung kostet gleich viel wie ein Sparkonto mit demselben Ziel. :: Sie ist günstiger, weil nur Überlebende Geld erhalten.
+C Die Prämie, die auf einmal am Anfang bezahlt wird, heisst ___. :: Einmaleinlage | Einmalprämie :: Eine einzige Zahlung statt vieler.
+O Ordne die Schritte zur Einmaleinlage :: $l_x$ und $l_{x+n}$ aus der Tafel lesen :: Überlebenswahrscheinlichkeit berechnen :: Abzinsungsfaktor $v^n$ berechnen :: mit dem Kapital multiplizieren
+Z Was verlangt das Äquivalenzprinzip?
++ Prämie = erwarteter heutiger Wert der Leistung
+- Prämie = versicherte Summe
+- Prämie = Summe der Leistungen aller Kunden
+! Prämien und Leistungen sollen sich im Mittel die Waage halten.
+X $C=10\,000$ Fr., $v^n=0{,}9$, ${}_np_x=0{,}95$. Wie gross ist die Einmaleinlage?
++ $8550$ Fr.
+- $9000$ Fr.
+- $9500$ Fr.
+! $10\,000\cdot 0{,}9\cdot 0{,}95$.
+X Zwei Personen gleichen Vertrags: A ist $30$, B ist $80$. Für wen ist die Erlebensfallversicherung über $10$ Jahre günstiger?
++ für B, die Auszahlung ist weniger wahrscheinlich
+- für A, die Auszahlung ist wahrscheinlicher
+- für beide gleich, das Kapital ist dasselbe
+! Je seltener bezahlt wird, desto kleiner ist die Einlage.
+X Welche Formel gilt für eine Auszahlung in $4$ Jahren an eine heute $x$-jährige Person?
++ $C\cdot v^4\cdot\frac{l_{x+4}}{l_x}$
+- $C\cdot v^4\cdot\frac{l_x}{l_{x+4}}$
+- $C\cdot v\cdot\frac{l_{x+4}}{l_x}$
+! Überlebende durch Anfangszahl, und vier Jahre abzinsen.
+X Ohne Zins kostet eine Erlebensfallversicherung über $10\,000$ Fr. genau $9300$ Fr. Was folgt?
++ $93\,\%$ erleben die Auszahlung
+- $93\,\%$ sterben vorher
+- Der Zinssatz ist $7\,\%$
+! $E=C\cdot{}_np_x$ für $i=0$.
+TPL {"id": "tx", "title": "Erlebensfall 1 Jahr", "skill": "Erlebensfall-Einmaleinlage, $n = 1$", "difficulty": 1, "text": "Eine $x$-jährige Person erhält $ {C} $ Fr., falls sie in 1 Jahr noch lebt. Es gilt $l_x = {lx}$, $l_{x+1} = {l1}$, Zinssatz $ {i} \\% $. Berechne die Einmaleinlage in Fr. (auf Rappen).", "params": [{"name": "lx", "min": 85000, "max": 99000, "step": 1000}, {"name": "D", "min": 100, "max": 2000, "step": 50}, {"name": "C", "min": 5000, "max": 50000, "step": 5000}, {"name": "i", "min": 1, "max": 5, "step": 1}], "derived": [{"name": "l1", "expr": "lx-D"}], "constraints": [], "answers": [{"label": "Einmaleinlage", "kind": "number", "exprs": ["C*l1/lx/(1+i/100)"], "vars": [], "display": ""}], "hint": "Einmaleinlage $= C \\cdot v \\cdot p_x$.", "steps": ["$p_x = \\frac{ {l1} }{ {lx} } \\approx {=round(l1/lx, 6)}$", "$v = \\frac{1}{1+{i}/100} \\approx {=round(1/(1+i/100), 6)}$", "Einmaleinlage $= {C} \\cdot p_x \\cdot v \\approx {=round(C*l1/lx/(1+i/100), 2)}$ Fr."]}
+TPL {"id": "tx", "title": "Erlebensfall bis 5 Jahre", "skill": "Erlebensfall-Einmaleinlage, $n \\le 5$", "difficulty": 2, "text": "Eine $x$-jährige Person erhält $ {C} $ Fr., falls sie in $ {n} $ Jahren noch lebt. $l_x = {lx}$, $l_{x+ {n} } = {ln}$, Zinssatz $ {i} \\% $. Berechne die Einmaleinlage in Fr. (auf Rappen).", "params": [{"name": "lx", "min": 85000, "max": 99000, "step": 1000}, {"name": "D", "min": 500, "max": 5000, "step": 100}, {"name": "n", "min": 2, "max": 5, "step": 1}, {"name": "C", "min": 10000, "max": 100000, "step": 10000}, {"name": "i", "min": 1, "max": 5, "step": 1}], "derived": [{"name": "ln", "expr": "lx-D"}], "constraints": [], "answers": [{"label": "Einmaleinlage", "kind": "number", "exprs": ["C*ln/lx/(1+i/100)^n"], "vars": [], "display": ""}], "hint": "Einmaleinlage $= C \\cdot v^n \\cdot {}_np_x$.", "steps": ["$_{ {n} }p_x = \\frac{ {ln} }{ {lx} } \\approx {=round(ln/lx, 6)}$", "$v^{ {n} } = \\frac{1}{(1+{i}/100)^{ {n} }} \\approx {=round(1/(1+i/100)^n, 6)}$", "Einmaleinlage $= {C} \\cdot {}_{ {n} }p_x \\cdot v^{ {n} } \\approx {=round(C*ln/lx/(1+i/100)^n, 2)}$ Fr."]}
+TPL ~1:h1 1:h3 1:h4
+
+== Todesfallversicherung und gemischte Versicherung
+FROM 2 1
+HOOK Stirbt ein Elternteil, soll die Familie versorgt sein. Viele zahlen wenig, damit wenige viel bekommen.
+GOAL Du berechnest Einmaleinlagen für Todesfall- und gemischte Versicherungen.
+T Die **Todesfallversicherung** zahlt die Summe $C$, wenn die Person **während der Laufzeit** stirbt. Wir nehmen wie üblich an, dass am Ende des Todesjahrs bezahlt wird.
+T Für jedes Jahr der Laufzeit gibt es einen eigenen Summanden. Die Wahrscheinlichkeit, dass eine heute $x$-jährige Person im ersten Jahr stirbt, ist $\frac{d_x}{l_x}$, im zweiten Jahr $\frac{d_{x+1}}{l_x}$ und so weiter. Der erste Fall wird einmal abgezinst, der zweite zweimal.
+T Die **gemischte Versicherung** zahlt immer: bei Tod während der Laufzeit am Ende des Todesjahrs, sonst am Ende der Laufzeit. Sie ist die Summe aus Todesfall- und Erlebensfallversicherung mit gleicher Summe und Laufzeit. Darum ist sie viel teurer als der reine Todesfallschutz.
+T Bei einem Jahr Laufzeit ist die gemischte Versicherung einfach: Nach einem Jahr wird in jedem Fall bezahlt. Die Einlage ist $C\cdot v$, die Sterbewahrscheinlichkeit spielt keine Rolle.
+K Todesfall: für jedes Jahr Gestorbene durch $l_x$, mal $v$ hoch Anzahl Jahre.
+K Gemischt = Todesfall + Erlebensfall.
+K Zahlung immer am Ende des Todesjahrs.
+E Ein Jahr :: $C=100\,000$ Fr., $q_x=0{,}002$, $i=0$: Die Einmaleinlage ist $200$ Fr. Von $500$ Versicherten stirbt im Mittel einer.
+D Todesfallversicherung :: Versicherung, die nur zahlt, wenn die Person während der Laufzeit stirbt
+D gemischte Versicherung :: Versicherung, die bei Tod während der Laufzeit oder spätestens am Ende der Laufzeit zahlt
+D Versicherungssumme $C$ :: Betrag, der im Versicherungsfall ausbezahlt wird
+M Todesfall über $n$ Jahre :: E_{\text{Tod}}=\frac{C}{l_x}\left(v\,d_x+v^2\,d_{x+1}+\ldots+v^n\,d_{x+n-1}\right) :: Ein Summand pro Jahr.
+M Gemischte Versicherung :: E_{\text{gem}}=E_{\text{Tod}}+C\cdot v^n\cdot\frac{l_{x+n}}{l_x} :: Dazu kommt der Erlebensfall.
+B Drei Jahre Schutz :: Beispieltafel: $l_{60}=10\,000$, $d_{60}=100$, $d_{61}=110$, $d_{62}=120$, also $l_{63}=9670$. $C=100\,000$ Fr., $i=2\,\%$. Berechne die Einmaleinlagen für Todesfall und gemischt. :: Todesfall etwa $3168{,}46$ Fr., gemischt etwa $94\,291{,}03$ Fr.
+B> Die drei Jahre einzeln abzinsen. :: \frac{100}{1{,}02}+\frac{110}{1{,}02^2}+\frac{120}{1{,}02^3}\approx 98{,}04+105{,}73+113{,}08=316{,}85
+B> Mal Summe, durch $l_{60}$. :: E_{\text{Tod}}=\frac{100\,000}{10\,000}\cdot 316{,}846\approx 3168{,}46
+B> Erlebensfall dazu. :: 100\,000\cdot\frac{0{,}967}{1{,}02^3}\approx 91\,122{,}57
+B> Zusammenzählen (mit ungerundeten Zwischenwerten). :: E_{\text{gem}}\approx 94\,291{,}03
+S Todesfall: Jahr für Jahr
+N Beispielzahlen: $l_x=10\,000$, $d_x=20$, $d_{x+1}=25$, $C=100\,000$ Fr., ohne Zins. Erwartete Leistung: $100\,000\cdot\frac{20+25}{10\,000}=$ **$450$ Fr.** Mit Zins wird es etwas weniger.
+N Auch im zweiten Jahr teilst du durch $l_x$ und nicht durch $l_{x+1}$. Denn versichert wird heute.
+Q# $l_x=10\,000$, $d_x=50$ (Beispielzahlen), Laufzeit ein Jahr, $C=80\,000$ Fr., $i=0$. Wie gross ist die Einmaleinlage in Fr.? :: 400 ! $80\,000\cdot 0{,}005$.
+P# $l_x=10\,000$, $d_x=100$, $d_{x+1}=121$ (Beispielzahlen), $C=100\,000$ Fr., $i=10\,\%$, Laufzeit $2$ Jahre. Wie gross ist die Einmaleinlage des Todesfallschutzes in Fr.? Runde auf 2 Dezimalen. :: 10*(100/1.1+121/1.21) ! $10\cdot(90{,}909+100)\approx 1909{,}09$.
+P Die Person stirbt im dritten Jahr. Mit welchem Faktor wird die Leistung abgezinst?
++ $v^3$
+- $v^2$
+- $v$
+! Bezahlt wird am Ende des dritten Jahres, also nach drei Jahren.
+S Gemischt: in jedem Fall eine Zahlung
+N Laufzeit ein Jahr, $C=51\,000$ Fr., $i=2\,\%$: Egal ob die Person lebt oder stirbt, in einem Jahr werden $51\,000$ Fr. bezahlt. Die Einlage ist $\frac{51\,000}{1{,}02}=$ **$50\,000$ Fr.**
+N Bei mehreren Jahren hängt nur der Zeitpunkt vom Leben ab. Die Einlage liegt darum nahe bei $C\cdot v^n$, immer etwas darüber.
+Q# Die Einmaleinlage für den Todesfall ist $1900$ Fr., für den Erlebensfall $89\,000$ Fr. (gleiche Summe und Laufzeit). Wie gross ist sie für die gemischte Versicherung in Fr.? :: 90900 ! Beide zusammenzählen.
+P Warum kostet die gemischte Versicherung viel mehr als reiner Todesfallschutz?
++ Es wird in jedem Fall ausbezahlt
+- Gemischt Versicherte sterben früher
+- Es gibt keinen Zins auf die Einlage
+! Beim reinen Todesfallschutz gehen die meisten Verträge ohne Zahlung zu Ende.
+P# Gemischte Versicherung, Laufzeit ein Jahr, $C=10\,300$ Fr., $i=3\,\%$, $q_x=0{,}004$. Wie gross ist die Einmaleinlage in Fr.? :: 10000 ! $\frac{10\,300}{1{,}03}$. Die Sterbewahrscheinlichkeit braucht es nicht.
+W Die Einlage für den Todesfallschutz steigt mit dem Alter. :: Die Sterbewahrscheinlichkeit nimmt im Erwachsenenalter zu.
+W Erlebt die Person das Ende der Laufzeit, zahlt die reine Todesfallversicherung nichts. :: Sie zahlt nur bei Tod während der Laufzeit.
+F Für das zweite Jahr teilt man durch $l_{x+1}$. :: Geteilt wird durch $l_x$, die heute Versicherten.
+F Die gemischte Versicherung zahlt zweimal, bei Tod und am Ende der Laufzeit. :: Sie zahlt genau einmal.
+C Eine Versicherung, die bei Tod oder spätestens am Ende der Laufzeit zahlt, heisst ___ Versicherung. :: gemischte :: Sie verbindet zwei Arten.
+Z Wann zahlt eine reine Todesfallversicherung?
++ bei Tod während der Laufzeit
+- am Ende der Laufzeit, falls die Person lebt
+- bei Tod zu irgendeiner Zeit, auch nach der Laufzeit
+! Nach Ablauf der Laufzeit ist der Schutz zu Ende.
+X $q_x=0{,}01$, $C=50\,000$ Fr., $v=0{,}98$, Laufzeit ein Jahr. Wie gross ist die Todesfall-Einlage?
++ $490$ Fr.
+- $500$ Fr.
+- $49\,000$ Fr.
+! $50\,000\cdot 0{,}01\cdot 0{,}98$.
+X Welcher Summand steht beim Todesfallschutz für das zweite Jahr?
++ $C\cdot v^2\cdot\frac{d_{x+1}}{l_x}$
+- $C\cdot v^2\cdot\frac{d_{x+2}}{l_x}$
+- $C\cdot v\cdot\frac{d_{x+1}}{l_{x+1}}$
+! Im zweiten Jahr ist die Person $x+1$ Jahre alt.
+X Ohne Zins kostet eine gemischte Versicherung über $30\,000$ Fr. genau wie viel?
++ $30\,000$ Fr.
+- etwas weniger als $30\,000$ Fr.
+- deutlich mehr als $30\,000$ Fr.
+! Die Summe wird sicher einmal bezahlt, und ohne Zins spielt der Zeitpunkt keine Rolle.
+X Eine Versicherung hat $2000$ gleiche Verträge mit $q_x=0{,}003$. Mit wie vielen Todesfällen pro Jahr rechnet sie?
++ $6$
+- $60$
+- $3$
+! $2000\cdot 0{,}003=6$.
+FIG 2.0 intro :: Beispielzahlen: Rund $220$ Versicherte zahlen je etwa $450$ Fr. ein. Im Mittel stirbt in $2$ Jahren einer von ihnen (gelb). Seine Familie erhält $100\,000$ Fr.
+FIG 2.1 0
+FIG 2.2 1
+TPL {"id": "tx", "title": "Todesfall 1 Jahr", "skill": "Todesfall-Einmaleinlage, $n = 1$", "difficulty": 1, "text": "Von $ {lx} $ Personen im Alter $x$ sterben $ {d0} $ vor dem Alter $x+1$. Todesfallsumme $ {C} $ Fr., Laufzeit 1 Jahr, Zinssatz $ {i} \\% $. Berechne die Einmaleinlage in Fr. (auf Rappen).", "params": [{"name": "lx", "min": 85000, "max": 99000, "step": 1000}, {"name": "d0", "min": 100, "max": 1500, "step": 50}, {"name": "C", "min": 50000, "max": 300000, "step": 50000}, {"name": "i", "min": 1, "max": 5, "step": 1}], "derived": [], "constraints": [], "answers": [{"label": "Einmaleinlage", "kind": "number", "exprs": ["C*d0/lx/(1+i/100)"], "vars": [], "display": ""}], "hint": "Einmaleinlage $= C \\cdot q_x \\cdot v$.", "steps": ["$q_x = \\frac{ {d0} }{ {lx} } \\approx {=round(d0/lx, 6)}$", "$v = \\frac{1}{1+{i}/100}$", "Einmaleinlage $= {C} \\cdot q_x \\cdot v \\approx {=round(C*d0/lx/(1+i/100), 2)}$ Fr."]}
+TPL {"id": "tx", "title": "Gemischt 1 Jahr", "skill": "Gemischte Versicherung, $n = 1$", "difficulty": 1, "text": "Gemischte Versicherung über $ {C} $ Fr., Laufzeit 1 Jahr, Zinssatz $ {i} \\% $, $q_x = {q}$. Berechne die Einmaleinlage in Fr. (auf Rappen).", "params": [{"name": "C", "min": 10000, "max": 100000, "step": 10000}, {"name": "i", "min": 1, "max": 5, "step": 1}, {"name": "qm", "min": 1, "max": 20, "step": 1}], "derived": [{"name": "q", "expr": "qm/1000"}], "constraints": [], "answers": [{"label": "Einmaleinlage", "kind": "number", "exprs": ["C/(1+i/100)"], "vars": [], "display": ""}], "hint": "In beiden Fällen wird nach 1 Jahr bezahlt.", "steps": ["Todesfallteil: $C \\cdot q_x \\cdot v$; Erlebensfallteil: $C \\cdot p_x \\cdot v$.", "Summe: $C \\cdot v \\cdot (q_x + p_x) = C \\cdot v$, weil $q_x + p_x = 1$.", "Einmaleinlage $= \\frac{ {C} }{1+{i}/100} \\approx {=round(C/(1+i/100), 2)}$ Fr."]}
+TPL {"id": "tx", "title": "Todesfall 2 Jahre", "skill": "Todesfall-Einmaleinlage, $n = 2$", "difficulty": 2, "text": "Sterbetafel: $l_x = {lx}$, $d_x = {d0}$, $d_{x+1} = {d1}$. Todesfallsumme $ {C} $ Fr., Laufzeit 2 Jahre, Zinssatz $ {i} \\% $. Berechne die Einmaleinlage in Fr. (auf Rappen).", "params": [{"name": "lx", "min": 85000, "max": 99000, "step": 1000}, {"name": "d0", "min": 100, "max": 1000, "step": 50}, {"name": "d1", "min": 100, "max": 1200, "step": 50}, {"name": "C", "min": 50000, "max": 200000, "step": 50000}, {"name": "i", "min": 1, "max": 5, "step": 1}], "derived": [], "constraints": [], "answers": [{"label": "Einmaleinlage", "kind": "number", "exprs": ["C*(d0/(1+i/100)+d1/(1+i/100)^2)/lx"], "vars": [], "display": ""}], "hint": "Jedes Todesjahr einzeln: Jahr 1 mit $v$, Jahr 2 mit $v^2$.", "steps": ["Jahr 1: $ {C} \\cdot \\frac{ {d0} }{ {lx} } \\cdot v \\approx {=round(C*d0/lx/(1+i/100), 2)}$", "Jahr 2: $ {C} \\cdot \\frac{ {d1} }{ {lx} } \\cdot v^2 \\approx {=round(C*d1/lx/(1+i/100)^2, 2)}$", "Summe $\\approx {=round(C*(d0/(1+i/100)+d1/(1+i/100)^2)/lx, 2)}$ Fr."]}
+TPL {"id": "tx", "title": "Gemischt 2 Jahre", "skill": "Gemischte Versicherung, $n = 2$", "difficulty": 3, "text": "Sterbetafel: $l_x = {lx}$, $d_x = {d0}$, $d_{x+1} = {d1}$. Gemischte Versicherung über $ {C} $ Fr., Laufzeit 2 Jahre, Zinssatz $ {i} \\% $. Berechne die Einmaleinlage in Fr. (auf Rappen).", "params": [{"name": "lx", "min": 85000, "max": 99000, "step": 1000}, {"name": "d0", "min": 100, "max": 1000, "step": 50}, {"name": "d1", "min": 100, "max": 1200, "step": 50}, {"name": "C", "min": 10000, "max": 100000, "step": 10000}, {"name": "i", "min": 1, "max": 5, "step": 1}], "derived": [{"name": "l2", "expr": "lx-d0-d1"}], "constraints": [], "answers": [{"label": "Einmaleinlage", "kind": "number", "exprs": ["C*(d0/(1+i/100)+(d1+l2)/(1+i/100)^2)/lx"], "vars": [], "display": ""}], "hint": "Todesfallteil (2 Jahre) plus Erlebensfallteil mit $l_{x+2} = l_x - d_x - d_{x+1}$.", "steps": ["$l_{x+2} = {lx} - {d0} - {d1} = {l2}$", "Todesfallteil: $ {C} \\left(\\frac{ {d0} }{1+{i}/100} + \\frac{ {d1} }{(1+{i}/100)^2}\\right) / {lx} \\approx {=round(C*(d0/(1+i/100)+d1/(1+i/100)^2)/lx, 2)}$", "Erlebensfallteil: $ {C} \\cdot \\frac{ {l2} }{ {lx} } \\cdot \\frac{1}{(1+{i}/100)^2} \\approx {=round(C*l2/lx/(1+i/100)^2, 2)}$", "Einmaleinlage $\\approx {=round(C*(d0/(1+i/100)+(d1+l2)/(1+i/100)^2)/lx, 2)}$ Fr."]}
+TPL 2:h1 2:h2 2:h3 2:h4

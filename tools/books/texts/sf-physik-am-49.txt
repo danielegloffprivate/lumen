@@ -1,0 +1,262 @@
+# Lineare Optimierung | 🏭
+SUM Aufgaben mit begrenzten Vorräten modellieren, graphisch lösen und mit dem Simplex-Verfahren rechnen.
+SRC Wikipedia – Lineare Optimierung | https://de.wikipedia.org/wiki/Lineare_Optimierung
+SRC Wikipedia – Simplex-Verfahren | https://de.wikipedia.org/wiki/Simplex-Verfahren
+LIC CC BY-SA 4.0
+
+== Vom Text zu Ungleichungen
+FROM 1
+HOOK Holz für $40$ Einheiten, Zeit für $30$ Stunden: Was baust du, damit am meisten verdient wird?
+GOAL Du übersetzt eine Planungsaufgabe in Zielfunktion und Nebenbedingungen.
+T Bei einer Planungsaufgabe gibt es Dinge, die du **frei wählst**, zum Beispiel wie viele Tische $x$ und wie viele Regale $y$ du baust. Das sind die **Variablen**. Schreib immer zuerst auf, wofür sie stehen.
+T Die **Zielfunktion** sagt, was möglichst gross oder klein werden soll: $z=30x+20y$ für den Gewinn in Franken. «Linear» heisst: Die Variablen kommen nur mit Zahlen multipliziert vor, ohne Quadrate und ohne Produkte.
+T Die **Nebenbedingungen** sind Ungleichungen. Sie sagen, was die Vorräte zulassen. Braucht ein Tisch $2$ und ein Regal $1$ Einheit Holz und sind $40$ da, heisst das $2x+y\le 40$. Dazu kommt fast immer $x\ge 0$ und $y\ge 0$, denn negative Mengen gibt es nicht.
+T Alle Punkte $(x \mid y)$, die **alle** Bedingungen erfüllen, bilden den **zulässigen Bereich**. Jeder Punkt darin ist ein machbarer Plan. Gesucht ist der beste.
+K Variablen festlegen, mit Einheit.
+K Zielfunktion: Was soll maximal oder minimal werden?
+K Eine Ungleichung pro Vorrat, dazu $x,y\ge 0$.
+E Höchstens, mindestens :: «Höchstens $12$ Stunden»: $\le 12$. «Mindestens $5$ kg»: $\ge 5$.
+D Zielfunktion :: lineare Funktion, die möglichst gross oder möglichst klein werden soll
+D Nebenbedingung :: lineare Gleichung oder Ungleichung, die jeder Plan erfüllen muss
+D zulässiger Bereich :: Menge aller Punkte, die alle Nebenbedingungen erfüllen
+D Nichtnegativität :: Bedingung $x\ge 0$, $y\ge 0$
+M Lineares Optimierungsproblem :: \begin{aligned}\text{maximiere}\quad z&=c_1x+c_2y\\ \text{unter}\quad a_{1}x+b_{1}y&\le d_1\\ a_{2}x+b_{2}y&\le d_2\\ x,\,y&\ge 0\end{aligned} :: Es dürfen auch mehr Bedingungen oder Variablen sein.
+B Eine Werkstatt :: Ein Tisch braucht $2$ Einheiten Holz und $1$ h, ein Regal $1$ Einheit Holz und $1$ h. Vorhanden sind $40$ Einheiten und $30$ h. Gewinn: $30$ Fr. pro Tisch, $20$ Fr. pro Regal. Stelle das Modell auf. :: Maximiere $z=30x+20y$ unter $2x+y\le 40$, $x+y\le 30$, $x,y\ge 0$
+B> Variablen festlegen. :: x=\text{Anzahl Tische},\quad y=\text{Anzahl Regale}
+B> Zielfunktion. :: z=30x+20y\ \to\ \max
+B> Holz. :: 2x+y\le 40
+B> Zeit. :: x+y\le 30
+B> Nichtnegativität. :: x\ge 0,\quad y\ge 0
+S Worte übersetzen
+N Zu einem Vorrat gehört die Frage: Wie viel davon braucht **ein Stück** jeder Sorte? Braucht ein Kuchen $3$ Eier und eine Torte $5$, und sind $60$ Eier da, heisst die Bedingung $3x+5y\le 60$.
+N Vorsicht bei Vergleichen: «Mindestens doppelt so viele Kuchen wie Torten» heisst $x\ge 2y$.
+Q Ein Kleid braucht $3$ m, eine Jacke $2$ m Stoff. Es sind $30$ m da. Welche Bedingung passt ($x$ Kleider, $y$ Jacken)?
++ $3x+2y\le 30$
+- $3x+2y\ge 30$
+- $2x+3y\le 30$
+! Verbraucht werden darf höchstens, was da ist.
+P Wie heisst die Zielfunktion, wenn ein Kleid $80$ Fr. und eine Jacke $50$ Fr. Gewinn bringt ($x$ Kleider, $y$ Jacken)?
++ $z=80x+50y$
+- $z=130(x+y)$
+- $z=80x\cdot 50y$
+! Gewinn pro Stück mal Anzahl, dann zusammenzählen.
+P «Es müssen mindestens $4$ Jacken sein» ($y$ Jacken). Welche Ungleichung ist das?
++ $y\ge 4$
+- $y\le 4$
+- $y>4$
+! Genau $4$ sind auch erlaubt.
+S Ist der Plan machbar?
+N Prüfe einen Plan, indem du ihn in **jede** Bedingung einsetzt. Für $2x+y\le 40$ und $x+y\le 30$: Der Plan $(15 \mid 10)$ gibt $40\le 40$ und $25\le 30$. Er ist zulässig, und das Holz ist genau aufgebraucht.
+N Der Plan $(18 \mid 6)$ braucht $42$ Einheiten Holz. Er ist **nicht zulässig**, auch wenn die Zeit reicht.
+Q Welcher Plan erfüllt $x+2y\le 10$ und $x\le 6$ mit $x,y\ge 0$?
++ $(4 \mid 3)$
+- $(6 \mid 3)$
+- $(7 \mid 1)$
+! $4+6=10$ und $4\le 6$. Die anderen verletzen je eine Bedingung.
+P# Wie gross ist $z=30x+20y$ für den Plan $(15 \mid 10)$? :: 650 ! $450+200$.
+P# Es gilt $2x+y\le 40$. Wie viele Einheiten bleiben beim Plan $(12 \mid 10)$ übrig? :: 6 ! $40-34=6$.
+W Auch die Punkte auf dem Rand gehören zum zulässigen Bereich. :: Bei $\le$ und $\ge$ ist Gleichheit erlaubt.
+W Bei Anzahlen von Produkten gilt $x\ge 0$ und $y\ge 0$. :: Man kann nicht weniger als nichts herstellen.
+F $x\cdot y\le 20$ ist eine lineare Bedingung. :: Ein Produkt zweier Variablen ist nicht linear.
+F Ein Plan ist zulässig, wenn er mindestens eine Bedingung erfüllt. :: Er muss alle erfüllen.
+C Die Funktion, die möglichst gross oder klein werden soll, heisst ___. :: Zielfunktion :: Sie beschreibt das Ziel der Planung.
+O Ordne das Aufstellen eines Modells :: Variablen mit Einheit festlegen :: Zielfunktion aufschreiben :: für jeden Vorrat eine Ungleichung aufstellen :: Nichtnegativität ergänzen
+Z Was beschreiben die Nebenbedingungen?
++ welche Pläne überhaupt möglich sind
+- welcher Plan am meisten bringt
+- wie viel jeder Plan kostet
+! Der beste Plan wird erst danach mit der Zielfunktion gesucht.
+X «Zusammen höchstens $50$ Stück» ($x$ und $y$ Stück). Welche Bedingung ist das?
++ $x+y\le 50$
+- $x+y\ge 50$
+- $x\cdot y\le 50$
+! «Zusammen» heisst addieren, «höchstens» heisst $\le$.
+X Mischfutter soll mindestens $20$ Einheiten Eiweiss haben. Sorte A hat $4$, Sorte B $5$ pro kg. Was gilt ($x$ kg A, $y$ kg B)?
++ $4x+5y\ge 20$
+- $4x+5y\le 20$
+- $9(x+y)\ge 20$
+! Mindestens bedeutet $\ge$.
+X Welcher Punkt liegt im zulässigen Bereich von $x+y\le 8$, $y\le 5$, $x,y\ge 0$?
++ $(2 \mid 5)$
+- $(2 \mid 7)$
+- $(4 \mid 5)$
+! $2+5=7\le 8$ und $5\le 5$.
+X Welche Funktion ist linear?
++ $z=7x-2y$
+- $z=7x^2+2y$
+- $z=7xy$
+! Nur Vielfache der Variablen, zusammengezählt.
+
+== Graphisch lösen
+FROM 1
+HOOK Der beste Plan liegt nicht irgendwo in der Mitte. Er sitzt in einer Ecke.
+GOAL Du zeichnest den zulässigen Bereich und findest die optimale Ecke.
+T Jede Ungleichung schneidet die Ebene in zwei Hälften. Zeichne zuerst die **Randgerade**, also die Bedingung mit «$=$». Welche Seite erlaubt ist, prüfst du mit einem Testpunkt, am einfachsten $(0 \mid 0)$. Der zulässige Bereich ist das Gebiet, das auf allen erlaubten Seiten liegt: ein **Vieleck**.
+T Alle Punkte mit dem gleichen Zielwert $k$ liegen auf einer Geraden $c_1x+c_2y=k$. Für grösseres $k$ verschiebt sie sich **parallel**. Schiebst du sie nach aussen, berührt sie den Bereich zuletzt in einer Ecke, oder entlang einer ganzen Kante.
+T Daraus folgt: Gibt es ein Optimum und hat der Bereich Ecken, dann ist immer auch eine **Ecke optimal**. Du musst also nur die Ecken ausrechnen und ihre Zielwerte vergleichen.
+T Eine Ecke ist der Schnittpunkt zweier Randgeraden. Du findest sie mit einem Gleichungssystem.
+K Randgeraden zeichnen, Seite mit $(0 \mid 0)$ testen.
+K Ecken berechnen, Zielwerte vergleichen.
+K Die Zielgerade verschiebt sich parallel.
+E Kleine Aufgabe :: $z=2x+3y$, $x+y\le 4$, $x+3y\le 6$: Ecken $(0 \mid 0)$, $(4 \mid 0)$, $(3 \mid 1)$, $(0 \mid 2)$ mit $z=0,8,9,6$. Maximum $9$ bei $(3 \mid 1)$.
+D Randgerade :: Gerade, auf der eine Nebenbedingung mit Gleichheit erfüllt ist
+D Ecke :: Schnittpunkt zweier Randgeraden, der alle Bedingungen erfüllt
+D Zielgerade :: Gerade aller Punkte mit demselben Wert der Zielfunktion
+D optimal :: bestmöglich unter allen zulässigen Punkten
+M Zielgerade :: c_1x+c_2y=k :: Ihre Steigung $-\frac{c_1}{c_2}$ bleibt für alle $k$ gleich.
+B Die Werkstatt optimieren :: Maximiere $z=30x+20y$ unter $2x+y\le 40$, $x+y\le 30$, $x,y\ge 0$. :: $10$ Tische und $20$ Regale, Gewinn $700$ Fr.
+B> Achsenecken bestimmen. :: (0 \mid 0),\quad (20 \mid 0),\quad (0 \mid 30)
+B> Schnittpunkt der Randgeraden: voneinander abziehen. :: 2x+y=40,\ x+y=30\ \Rightarrow\ x=10,\ y=20
+B> Zielwerte vergleichen. :: 0,\quad 600,\quad 600,\quad 700
+B> Grösster Wert. :: z_{\max}=700\ \text{bei}\ (10 \mid 20)
+S Den Bereich zeichnen
+N $x+3y\le 6$: Die Randgerade geht durch $(6 \mid 0)$ und $(0 \mid 2)$. Testpunkt $(0 \mid 0)$: $0\le 6$ stimmt. Erlaubt ist also die Seite **mit dem Ursprung**.
+N Nicht jeder Schnittpunkt ist eine Ecke. Bei $x+y\le 4$ und $x+3y\le 6$ verletzt $(6 \mid 0)$ die erste Bedingung und gehört nicht dazu.
+Q# In welchem Punkt schneidet die Randgerade von $2x+5y\le 20$ die $x$-Achse? Gib die $x$-Koordinate an. :: 10 ! $y=0$ gibt $2x=20$.
+P# Die Randgeraden $x+y=7$ und $x+2y=10$ schneiden sich in einer Ecke. Wie gross ist $y$ dort? :: 3 ! Abziehen: $y=3$, dann $x=4$.
+P Der Testpunkt $(0 \mid 0)$ erfüllt $3x+y\ge 6$ nicht. Was folgt?
++ Erlaubt ist die Seite ohne den Ursprung
+- Erlaubt ist die Seite mit dem Ursprung
+- Der zulässige Bereich ist leer
+! $0\ge 6$ ist falsch, also liegt die erlaubte Seite gegenüber.
+S Die beste Ecke finden
+N Maximiere $z=5x+4y$ mit den Ecken $(0 \mid 0)$, $(4 \mid 0)$, $(3 \mid 2)$, $(0 \mid 5)$: Die Werte sind $0$, $20$, $23$, $20$. Die beste Ecke ist **$(3 \mid 2)$**.
+N Beim Minimieren nimmst du den kleinsten Wert. Hat eine Kante überall denselben besten Wert, sind alle ihre Punkte optimal.
+Q# Ecken: $(0 \mid 0)$, $(6 \mid 0)$, $(4 \mid 3)$, $(0 \mid 5)$. Wie gross ist das Maximum von $z=2x+3y$? :: 17 ! Werte $0$, $12$, $17$, $15$.
+P# Minimiere $z=3x+2y$ über den Bereich mit $x+y\ge 4$, $x\ge 1$, $y\ge 1$. Wie gross ist das Minimum? :: 9 ! Ecken $(1 \mid 3)$ mit $9$ und $(3 \mid 1)$ mit $11$.
+P Zwei benachbarte Ecken haben denselben grössten Zielwert. Was gilt?
++ Jeder Punkt der Kante dazwischen ist optimal
+- Die Aufgabe hat keine Lösung
+- Nur der Mittelpunkt der Kante ist optimal
+! Die Zielgerade liegt dann parallel zu dieser Kante.
+W Um das Maximum zu finden, genügt es beim Vieleck, die Ecken zu prüfen. :: Mindestens eine Ecke ist immer optimal.
+W Zielgeraden für verschiedene $k$ sind parallel. :: Die Steigung hängt nur von $c_1$ und $c_2$ ab.
+F Das Maximum liegt oft in der Mitte des Bereichs. :: Von innen kann man die Zielgerade immer noch weiter schieben.
+F Jeder Schnittpunkt zweier Randgeraden ist eine Ecke des Bereichs. :: Er muss auch alle anderen Bedingungen erfüllen.
+C Alle Punkte, auf denen eine Bedingung mit Gleichheit gilt, bilden die ___. :: Randgerade | Grenzgerade :: Sie begrenzt den zulässigen Bereich.
+Z Wo liegt eine optimale Lösung, wenn der Bereich ein Vieleck ist?
++ in mindestens einer Ecke
+- immer im Schwerpunkt
+- immer auf der $x$-Achse
+! Beim Verschieben verlässt die Zielgerade das Vieleck zuletzt in einer Ecke oder Kante.
+X Maximiere $z=4x+y$ unter $x\le 3$, $y\le 5$, $x,y\ge 0$. Wie gross ist $z$ im Maximum?
++ $17$
+- $12$
+- $23$
+! Ecke $(3 \mid 5)$: $12+5$.
+X Ecken $(0 \mid 4)$, $(2 \mid 3)$, $(5 \mid 0)$. Welche maximiert $z=x+2y$?
++ sowohl $(0 \mid 4)$ als auch $(2 \mid 3)$
+- nur die Ecke $(5 \mid 0)$
+- nur die Ecke $(2 \mid 3)$
+! Die Werte sind $8$, $8$ und $5$.
+X Welche Randgerade gehört zu $x+4y\le 8$?
++ durch $(8 \mid 0)$ und $(0 \mid 2)$
+- durch $(2 \mid 0)$ und $(0 \mid 8)$
+- durch $(1 \mid 0)$ und $(0 \mid 4)$
+! Setz einmal $y=0$ und einmal $x=0$.
+X Was passiert mit der Zielgeraden $2x+3y=k$, wenn $k$ wächst?
++ Sie verschiebt sich parallel
+- Sie wird steiler
+- Sie dreht sich um den Ursprung
+! Nur der Achsenabschnitt ändert sich.
+FIG 1.0 intro
+FIG 1.4 0
+FIG 1.1 1
+TPL 1:t1
+TPL {"id": "tx", "title": "Schnittpunkt zweier Randgeraden", "skill": "Ecke als Schnittpunkt berechnen", "difficulty": 1, "text": "Berechne die Ecke, in der sich die Randgeraden $x + y = {s}$ und $x + {k}y = {t}$ schneiden.", "params": [{"name": "x0", "min": 1, "max": 9, "step": 1, "exclude": []}, {"name": "y0", "min": 1, "max": 6, "step": 1, "exclude": []}, {"name": "k", "min": 2, "max": 4, "step": 1, "exclude": []}], "derived": [{"name": "s", "expr": "x0+y0"}, {"name": "t", "expr": "x0+k*y0"}], "constraints": [], "answers": [{"label": "x", "kind": "number", "exprs": ["x0"], "vars": [], "display": "{x0}"}, {"label": "y", "kind": "number", "exprs": ["y0"], "vars": [], "display": "{y0}"}], "hint": "Subtrahiere die erste Gleichung von der zweiten. Dann fällt $x$ weg.", "steps": ["Zweite minus erste Gleichung: ${=k-1:c}y = {t} - {s} = {=t-s}$.", "Also $y = {=t-s} : {=k-1} = {y0}$.", "Einsetzen in $x + y = {s}$: $x = {s} - {y0} = {x0}$.", "Probe: ${x0} + {k}\\cdot {y0} = {t}$. Die Ecke ist $({x0}|{y0})$."]}
+TPL {"id": "tx", "title": "Graphisch: optimale Ecke", "skill": "Graphische Lösung mit zwei Nebenbedingungen", "difficulty": 2, "text": "Maximiere $z = {c1:c}x + {c2}y$ unter $x + y \\le {s}$, $x + {k}y \\le {t}$, $x, y \\ge 0$. Bestimme die optimale Ecke und den maximalen Wert von $z$.", "params": [{"name": "x0", "min": 1, "max": 10, "step": 1, "exclude": []}, {"name": "y0", "min": 1, "max": 6, "step": 1, "exclude": []}, {"name": "k", "min": 2, "max": 3, "step": 1, "exclude": []}, {"name": "c1", "min": 1, "max": 6, "step": 1, "exclude": []}, {"name": "c2", "min": 2, "max": 9, "step": 1, "exclude": []}], "derived": [{"name": "s", "expr": "x0+y0"}, {"name": "t", "expr": "x0+k*y0"}, {"name": "tk", "expr": "t/k"}, {"name": "zm", "expr": "c1*x0+c2*y0"}], "constraints": ["c1 < c2", "c2 < k*c1", "isint(x0/k)"], "answers": [{"label": "x", "kind": "number", "exprs": ["x0"], "vars": [], "display": "{x0}"}, {"label": "y", "kind": "number", "exprs": ["y0"], "vars": [], "display": "{y0}"}, {"label": "z", "kind": "number", "exprs": ["zm"], "vars": [], "display": "{zm}"}], "hint": "Bestimme alle Ecken: Nullpunkt, zwei Achsenpunkte und den Schnittpunkt der Randgeraden.", "steps": ["Achsenecken: $({s}|0)$ aus der ersten Bedingung und $(0|{tk})$ aus der zweiten. Dazu kommt $(0|0)$.", "Schnittpunkt: Zweite minus erste Gleichung ergibt ${=k-1:c}y = {=t-s}$, also $y = {y0}$ und $x = {s} - {y0} = {x0}$.", "Einsetzen: $z(0|0) = 0$, $z({s}|0) = {=c1*s}$, $z(0|{tk}) = {=c2*tk}$.", "$z({x0}|{y0}) = {c1}\\cdot {x0} + {c2}\\cdot {y0} = {zm}$.", "Das Maximum ist ${zm}$ in der Ecke $({x0}|{y0})$."]}
+TPL 1:h1 1:h2 1:h3
+
+== Das Simplex-Verfahren
+FROM 2
+HOOK Bei hundert Variablen kann niemand mehr zeichnen. Der Simplex wandert trotzdem zielsicher von Ecke zu Ecke.
+GOAL Du löst kleine Maximierungsaufgaben mit dem Simplex-Verfahren.
+T Aus jeder Ungleichung machst du eine Gleichung. Dazu führst du eine **Schlupfvariable** ein: den Rest des Vorrats. Aus $x+y\le 4$ wird $s_1=4-x-y$ mit $s_1\ge 0$.
+T Du startest in der Ecke $(0 \mid 0)$: $x$ und $y$ sind null, die Schlupfvariablen gleich den Vorräten. Die Variablen, die null sind, heissen **Nichtbasisvariablen**. Die anderen heissen **Basisvariablen** und stehen links.
+T Ein Schritt geht so. Nimm in $z$ eine Variable mit **positivem** Koeffizienten, oft die mit dem grössten. Sie soll wachsen, die andere Nichtbasisvariable bleibt null. Wie weit? Bis die erste Basisvariable null wird. Diesen **Engpass** findest du mit dem kleinsten Quotienten «Vorrat durch Verbrauch».
+T Dann tauschen die beiden ihre Rollen: Löse die Engpass-Gleichung nach der neuen Variablen auf und setz sie überall ein. So bist du in der Nachbarecke. Hat $z$ **keinen positiven Koeffizienten** mehr, bist du fertig.
+K Ungleichung plus Schlupf gibt Gleichung.
+K Kleinster Quotient (nur bei positivem Verbrauch) bestimmt den Engpass.
+K Fertig, wenn alle Koeffizienten in $z$ null oder negativ sind.
+E Start :: $z=2x+3y$, $s_1=4-x-y$, $s_2=6-x-3y$. Am Anfang ist $x=y=0$, $s_1=4$, $s_2=6$, $z=0$.
+D Schlupfvariable :: nicht gebrauchter Rest eines Vorrats, nie negativ
+D Basisvariable :: Variable, die links steht und durch die anderen ausgedrückt ist
+D Nichtbasisvariable :: Variable, die in der aktuellen Ecke den Wert $0$ hat
+D Engpass :: Bedingung, die das Wachsen einer Variablen als Erste stoppt
+M Schlupfvariable einführen :: a_ix+b_iy\le d_i\ \Rightarrow\ s_i=d_i-a_ix-b_iy\ge 0 :: Eine für jede Nebenbedingung.
+M Quotientenregel :: \max x=\min_{a_i>0}\frac{d_i}{a_i} :: So weit darf $x$ wachsen, wenn $y=0$ bleibt.
+B Bis zum Optimum :: Maximiere $z=2x+3y$ unter $x+y\le 4$, $x+3y\le 6$, $x,y\ge 0$. :: $x=3$, $y=1$, $z=9$
+B> Schlupfvariablen. :: s_1=4-x-y,\quad s_2=6-x-3y
+B> Grösster Koeffizient in $z$ bei $y$. Quotienten $\frac41$ und $\frac63$: Engpass ist $s_2$. :: y=2-\tfrac13x-\tfrac13s_2
+B> Einsetzen. :: s_1=2-\tfrac23x+\tfrac13s_2,\quad z=6+x-s_2
+B> $x$ hat noch einen positiven Koeffizienten. Quotienten $2:\frac13=6$ und $2:\frac23=3$: Engpass ist $s_1$. :: x=3-\tfrac32s_1+\tfrac12s_2
+B> Einsetzen. Kein positiver Koeffizient mehr: fertig. :: y=1+\tfrac12s_1-\tfrac12s_2,\quad z=9-\tfrac32s_1-\tfrac12s_2
+S Schlupf und Start
+N Für $2x+y\le 8$ ist $s_1=8-2x-y$. Beim Plan $(3 \mid 1)$ ist $s_1=1$: Ein Teil ist **übrig**. Ist ein Schlupf null, ist der Vorrat ganz verbraucht, und du bist auf dem Rand.
+N Mit zwei Variablen und zwei Bedingungen sind in jeder Ecke zwei der vier Grössen $x,y,s_1,s_2$ null.
+Q# $s=20-3x-2y$. Wie gross ist der Schlupf beim Plan $(4 \mid 3)$? :: 2 ! $20-12-6=2$.
+P Was bedeutet eine negative Schlupfvariable?
++ Der Plan braucht mehr, als da ist
+- Es bleibt etwas vom Vorrat übrig
+- Der Vorrat ist genau aufgebraucht
+! Der Punkt ist dann nicht zulässig.
+P Welche Variable lässt man in $z=4x+7y$ beim ersten Schritt üblicherweise wachsen?
++ $y$, sie hat den grösseren Koeffizienten
+- $x$, sie steht an erster Stelle
+- die Schlupfvariable mit dem kleinsten Wert
+! Pro Einheit von $y$ steigt $z$ am stärksten.
+S Der Engpass
+N $x$ soll wachsen, $y=0$. Bedingungen: $2x+y\le 8$ und $x+y\le 5$. Die Quotienten sind $\frac82=4$ und $\frac51=5$. Der kleinere zählt: **$x=4$**, Engpass ist die erste Bedingung.
+N Ginge $x$ bis $5$, bräuchte es $10$ Einheiten vom ersten Vorrat. Es sind nur $8$ da.
+Q# $x$ soll wachsen, $y=0$. Bedingungen: $3x+y\le 18$, $x+2y\le 10$, $2x+y\le 14$. Wie gross darf $x$ höchstens werden? :: 6 ! Quotienten $6$, $10$, $7$.
+P# Maximiere $z=5x+4y$ unter $2x+y\le 8$, $x+y\le 5$. Wie gross ist $z$ nach dem ersten Schritt (grösster Koeffizient zuerst)? :: 20 ! $x$ wächst bis $4$, $y=0$.
+P Warum nimmt man den kleinsten Quotienten?
++ Sonst wird eine Basisvariable negativ
+- Sonst wird $z$ kleiner statt grösser
+- Sonst gibt es zu viele Schritte
+! Die erste Grenze, die erreicht wird, stoppt das Wachsen.
+S Weitergehen oder fertig?
+N Nach dem ersten Schritt bei $z=5x+4y$ mit $2x+y\le 8$ und $x+y\le 5$ steht da $z=20+1{,}5y-2{,}5s_1$. Vor $y$ steht noch ein Plus, also geht es weiter. $y$ wächst bis $2$, und $z$ wird **$23$** bei $(3 \mid 2)$.
+N Steht nur noch Minus vor allen Variablen, würde jedes Wachsen $z$ verkleinern. Die Konstante ist dann das Maximum.
+Q In $z=45-2s_1-3s_2$ sind $s_1$ und $s_2$ die Nichtbasisvariablen. Was gilt?
++ Das Maximum ist $45$
+- Es geht mit $s_1$ weiter
+- Das Maximum ist $40$
+! Jede positive Schlupfvariable würde $z$ nur verkleinern.
+P# $z=12+4x-s_1$, und $x$ darf noch bis $3$ wachsen. Wie gross ist $z$ nach diesem Schritt? :: 24 ! $12+4\cdot 3$ mit $s_1=0$.
+W Jede Ecke, in die das Verfahren kommt, hat einen mindestens so grossen Zielwert wie die vorige. :: Man lässt nur Variablen mit positivem Koeffizienten wachsen.
+W Im Optimum kann eine Schlupfvariable positiv sein. :: Dann bleibt von diesem Vorrat etwas übrig.
+F Das Simplex-Verfahren prüft immer alle Ecken. :: Es geht nur zu besseren Nachbarecken und hält im Optimum an.
+F Der grösste Quotient bestimmt den Engpass. :: Der kleinste. Diese Grenze wird zuerst erreicht.
+C Der nicht gebrauchte Rest eines Vorrats steckt in der ___. :: Schlupfvariablen | Schlupfvariable :: «Schlupf» heisst hier Spielraum.
+O Ordne einen Simplex-Schritt :: Variable mit positivem Koeffizienten in $z$ wählen :: kleinsten Quotienten suchen :: Engpass-Gleichung nach der gewählten Variablen auflösen :: überall einsetzen :: Koeffizienten in $z$ prüfen
+Z Wann ist beim Maximieren das Optimum erreicht?
++ wenn in $z$ kein Koeffizient mehr positiv ist
+- wenn alle Schlupfvariablen null sind
+- wenn $x$ und $y$ gleich gross sind
+! Dann kann kein Wachsen $z$ mehr verbessern.
+X Welche Gleichung gehört zu $5x+2y\le 30$?
++ $s=30-5x-2y$
+- $s=5x+2y-30$
+- $s=30+5x+2y$
+! Der Schlupf ist Vorrat minus Verbrauch.
+X $y$ soll wachsen, $x=0$: $x+4y\le 20$ und $x+y\le 7$. Wie weit?
++ bis $5$
+- bis $7$
+- bis $20$
+! Quotienten $5$ und $7$, der kleinere zählt.
+X In welcher Ecke startet das Verfahren bei lauter Bedingungen mit $\le$ und positiven Vorräten?
++ im Ursprung
+- in der besten Ecke
+- in der Ecke mit dem kleinsten Schlupf
+! $x=y=0$ ist dann sicher zulässig.
+X Beim Maximieren ist nach einem Schritt $z=18-x+2s_1$. Was tust du?
++ $s_1$ wachsen lassen
+- $x$ wachsen lassen
+- aufhören, $18$ ist das Maximum
+! Nur $s_1$ hat einen positiven Koeffizienten.
+FIG 1.3 0
+FIG 1.2 1
+TPL 1:t3
+TPL {"id": "tx", "title": "Erster Simplex-Schritt", "skill": "Simplex: Pivotspalte, Pivotzeile, neuer Zielwert", "difficulty": 2, "text": "Maximiere $z = {c1}x + {c2:c}y$ unter ${a1:c}x + y \\le {b1}$, ${a2:c}x + y \\le {b2}$, $x, y \\ge 0$. Nimm als Pivotspalte die Variable mit dem grössten Koeffizienten in $z$ und führe den ersten Simplex-Schritt aus. Welche Werte haben danach $x$ und $z$?", "params": [{"name": "a1", "min": 1, "max": 3, "step": 1, "exclude": []}, {"name": "a2", "min": 1, "max": 3, "step": 1, "exclude": []}, {"name": "r1", "min": 2, "max": 10, "step": 1, "exclude": []}, {"name": "r2", "min": 2, "max": 10, "step": 1, "exclude": []}, {"name": "c1", "min": 2, "max": 9, "step": 1, "exclude": []}, {"name": "c2", "min": 1, "max": 8, "step": 1, "exclude": []}], "derived": [{"name": "b1", "expr": "a1*r1"}, {"name": "b2", "expr": "a2*r2"}, {"name": "m", "expr": "min(r1,r2)"}, {"name": "zm", "expr": "c1*m"}], "constraints": ["r1 != r2", "c1 > c2"], "answers": [{"label": "x", "kind": "number", "exprs": ["m"], "vars": [], "display": "{m}"}, {"label": "z", "kind": "number", "exprs": ["zm"], "vars": [], "display": "{zm}"}], "hint": "Wie weit die neue Variable wachsen darf, sagt der kleinste Quotient.", "steps": ["Schlupfvariablen: $s_1 = {b1} - {a1:c}x - y$ und $s_2 = {b2} - {a2:c}x - y$. Start in $(0|0)$ mit $z = 0$.", "Pivotspalte ist $x$, denn ${c1} > {c2}$.", "Quotienten: ${b1} : {a1} = {r1}$ und ${b2} : {a2} = {r2}$. Der kleinste ist ${m}$.", "Also wird $x = {m}$. $y$ bleibt $0$.", "Neuer Zielwert: $z = {c1}\\cdot {m} = {zm}$."]}
+TPL 1:t6 1:h4

@@ -77,6 +77,7 @@ X Was ändert ein Beschleunigungsanteil längs der Bahn?
 - die Richtung der Bewegung
 - weder Tempo noch Richtung
 ! Der Anteil quer zur Bahn ändert die Richtung.
+FIG {"scene": 0, "cap": "Die Drohne mit $x=3t$ und $y=t^2$ zur Zeit $t=1$. Der Ortsvektor $\\vec r$ führt vom Ursprung zur Drohne. Die Geschwindigkeit $\\vec v$ liegt tangential an der Bahn und hat die Komponenten $v_x$ und $v_y$.", "alt": "Gekrümmte Bahn im x-y-System. Vom Ursprung zeigt der Ortsvektor zum Punkt (3, 1). Dort beginnt der Geschwindigkeitsvektor tangential zur Bahn, zerlegt in 3 waagrecht und 2 senkrecht.", "view": [-0.4, 8, -0.5, 4.9], "axes": {"x": "$x$", "y": "$y$", "xs": 1, "ys": 1, "equal": true}, "items": [{"k": "fn", "f": "x^2/9", "from": 0, "to": 6.6, "c": "m", "w": 2.5}, {"k": "arrow", "from": [0, 0], "to": [3, 1], "c": "b", "w": 3.5}, {"k": "arrow", "from": [3, 1], "to": [6, 3], "c": "a", "w": 3.5}, {"k": "arrow", "from": [3, 1], "to": [6, 1], "c": "c", "w": 2.5}, {"k": "arrow", "from": [6, 1], "to": [6, 3], "c": "c", "w": 2.5}, {"k": "dot", "at": [3, 1], "c": "t", "r": 5}, {"k": "text", "at": [1.45, 0.62], "s": "$\\vec r$", "pos": "n"}, {"k": "text", "at": [4.3, 2.1], "s": "$\\vec v$", "pos": "n"}, {"k": "text", "at": [4.5, 0.95], "s": "$v_x=3$", "pos": "s"}, {"k": "text", "at": [6.08, 1.9], "s": "$v_y=2$", "pos": "e"}, {"k": "text", "at": [5.75, 3.9], "s": "Bahn", "pos": "w", "c": "m"}]}
 TPL 3:t1 3:t4 4:t3 4:t5 4:h1 4:h2 4:h3 4:h4
 
 == Der schiefe Wurf

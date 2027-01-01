@@ -1,0 +1,178 @@
+# Die Regressionsgerade | 📉
+SUM Die Gerade mit der kleinsten Quadratsumme berechnen, ihre Formeln begründen und für Vorhersagen nutzen.
+SRC Wikipedia – Lineare Einfachregression | https://de.wikipedia.org/wiki/Lineare_Einfachregression
+SRC Wikipedia – Korrelationskoeffizient nach Bravais-Pearson | https://de.wikipedia.org/wiki/Korrelationskoeffizient_nach_Bravais-Pearson
+LIC CC BY-SA 4.0
+
+== Residuen und die beste Gerade
+FROM 1
+HOOK Messpunkte liegen fast nie genau auf einer Geraden. Welche Gerade passt am besten?
+GOAL Du berechnest Residuen und die Regressionsgerade und machst damit eine Vorhersage.
+T Für Messpunkte $(x_i \mid y_i)$ suchst du eine Gerade $\hat y=a+b\,x$. Das Dach bedeutet: **berechneter** Wert, nicht gemessener. $b$ ist die Steigung, $a$ der Achsenabschnitt.
+T Das **Residuum** ist die Differenz «gemessen minus berechnet»: $r_i=y_i-\hat y_i$. Es ist positiv, wenn der Punkt über der Geraden liegt.
+T Positive und negative Residuen würden sich beim Zusammenzählen aufheben. Darum quadriert man sie. Die beste Gerade ist die mit der **kleinsten Summe der quadrierten Residuen**. Das ist die Methode der kleinsten Quadrate, und die Gerade heisst **Regressionsgerade**.
+T Die Formeln dafür: Die Steigung ist die Summe der Produkte der Abweichungen, geteilt durch die Quadratsumme der $x$-Werte. Der Achsenabschnitt folgt daraus, dass die Gerade durch den **Schwerpunkt** $(\bar x \mid \bar y)$ geht.
+K Residuum: gemessen minus berechnet.
+K Zuerst $\bar x,\bar y$, dann $b$, dann $a=\bar y-b\,\bar x$.
+K Die Summe der Residuen ist bei der Regressionsgeraden null.
+E Residuum :: Gerade $\hat y=1+2x$, Messpunkt $(3 \mid 8)$: berechnet $7$, Residuum $8-7=1$.
+D Residuum :: gemessener minus berechneter $y$-Wert
+D Regressionsgerade :: Gerade mit der kleinsten Summe der quadrierten Residuen
+D Schwerpunkt :: Punkt $(\bar x \mid \bar y)$ aus den beiden Mittelwerten
+D Achsenabschnitt $a$ :: Wert der Geraden bei $x=0$
+M Steigung :: b=\frac{\sum (x_i-\bar x)(y_i-\bar y)}{\sum (x_i-\bar x)^2} :: Oben die gleiche Summe wie beim Korrelationskoeffizienten.
+M Achsenabschnitt :: a=\bar y-b\,\bar x :: Die Gerade geht durch den Schwerpunkt.
+B Vier Punkte :: Bestimme die Regressionsgerade für $(1 \mid 2)$, $(2 \mid 4)$, $(3 \mid 5)$, $(4 \mid 9)$ und sage $y$ für $x=5$ voraus. :: $\hat y=-0{,}5+2{,}2x$, Vorhersage $10{,}5$
+B> Mittelwerte. :: \bar x=2{,}5,\quad \bar y=5
+B> Summe der Produkte. :: (-1{,}5)(-3)+(-0{,}5)(-1)+0{,}5\cdot 0+1{,}5\cdot 4=11
+B> Quadratsumme der $x$-Werte. :: 2{,}25+0{,}25+0{,}25+2{,}25=5
+B> Steigung und Achsenabschnitt. :: b=\frac{11}{5}=2{,}2,\quad a=5-2{,}2\cdot 2{,}5=-0{,}5
+B> Vorhersage. :: \hat y(5)=-0{,}5+2{,}2\cdot 5=10{,}5
+S Gemessen minus berechnet
+N Gerade $\hat y=3+0{,}5x$, Punkt $(4 \mid 4)$: berechnet sind $5$, gemessen $4$. Das Residuum ist **$-1$**, der Punkt liegt unter der Geraden.
+N Gemessen wird immer senkrecht nach oben oder unten, nicht rechtwinklig zur Geraden.
+Q# Gerade $\hat y=2+3x$, Messpunkt $(4 \mid 11)$. Wie gross ist das Residuum? :: -3 ! Berechnet $14$, also $11-14=-3$.
+P# Eine Gerade hat die Residuen $1$, $-2$ und $1$. Wie gross ist die Summe der quadrierten Residuen? :: 6 ! $1+4+1=6$.
+P Warum addiert man die Residuen nicht einfach ohne Quadrat?
++ Plus und Minus würden sich aufheben
+- Die Summe wäre zu gross zum Rechnen
+- Residuen sind immer negativ
+! Auch eine schlechte Gerade durch den Schwerpunkt hätte dann die Summe null.
+S Die Gerade berechnen
+N Punkte $(1 \mid 1)$, $(2 \mid 3)$, $(3 \mid 2)$: Schwerpunkt $(2 \mid 2)$. Summe der Produkte $1+0+0=1$, Quadratsumme $2$. Also $b=0{,}5$ und $a=2-0{,}5\cdot 2=1$.
+N Die Regressionsgerade ist **$\hat y=1+0{,}5x$**.
+Q# Bestimme die Steigung der Regressionsgeraden für $(0 \mid 1)$, $(1 \mid 3)$, $(2 \mid 8)$. :: 3.5 ! Schwerpunkt $(1 \mid 4)$, Produkte $3+0+4=7$, Quadratsumme $2$.
+P# Eine Regressionsgerade hat $b=3$ und den Schwerpunkt $(4 \mid 10)$. Wie gross ist $a$? :: -2 ! $10-3\cdot 4=-2$.
+P Durch welchen Punkt geht die Regressionsgerade immer?
++ durch $(\bar x \mid \bar y)$
+- durch den ersten Messpunkt
+- durch $(0 \mid 0)$
+! Das folgt aus $a=\bar y-b\,\bar x$.
+S Vorhersagen und deuten
+N Die Länge einer Feder in cm folgt $\hat y=12+1{,}5x$ mit der Kraft $x$ in N. Die Steigung sagt: **$1{,}5$ cm mehr pro N**. Der Achsenabschnitt $12$ cm ist die Länge ohne Kraft.
+N Verlässlich sind Vorhersagen nur im gemessenen Bereich. Bei sehr grosser Kraft reisst die Feder.
+Q# Ein Taxi folgt der Regressionsgeraden $\hat y=6+3{,}8x$ (Preis in Fr., $x$ in km). Welchen Preis in Fr. sagt sie für $5$ km voraus? :: 25 ! $6+3{,}8\cdot 5=25$.
+P Die Gerade $\hat y=180-2{,}5x$ beschreibt den Ertrag ($y$) in Abhängigkeit vom Alter ($x$) einer Maschine in Jahren. Was bedeutet $-2{,}5$?
++ Pro Jahr sinkt der Ertrag um etwa $2{,}5$
+- Nach $2{,}5$ Jahren ist der Ertrag null
+- Der Ertrag beträgt am Anfang $2{,}5$
+! Die Steigung ist die Änderung von $y$ pro Einheit von $x$.
+W Ein negatives Residuum heisst: Der Punkt liegt unter der Geraden. :: Gemessen ist weniger als berechnet.
+W $b$ und der Korrelationskoeffizient haben immer dasselbe Vorzeichen. :: Im Zähler steht bei beiden die gleiche Summe.
+F Die Regressionsgerade geht immer durch mindestens zwei Messpunkte. :: Sie kann an allen Punkten vorbeigehen.
+F Der Abstand wird rechtwinklig zur Geraden gemessen. :: Man misst senkrecht, also in $y$-Richtung.
+C Gemessener minus berechneter Wert heisst ___. :: Residuum :: Das Wort kommt vom lateinischen «übrig bleiben».
+O Ordne die Schritte zur Regressionsgeraden :: Mittelwerte $\bar x$ und $\bar y$ berechnen :: Abweichungen von den Mittelwerten bilden :: Steigung $b$ berechnen :: Achsenabschnitt $a=\bar y-b\,\bar x$ berechnen
+Z Was ist bei der Regressionsgeraden möglichst klein?
++ die Summe der quadrierten Residuen
+- die Summe der Residuen
+- das grösste Residuum
+! Die Summe ohne Quadrate ist einfach null.
+X Summe der Produkte $24$, Quadratsumme der $x$-Werte $8$, Schwerpunkt $(5 \mid 7)$. Welche Gerade ist das?
++ $\hat y=-8+3x$
+- $\hat y=22+3x$
+- $\hat y=7+3x$
+! $b=3$ und $a=7-15=-8$.
+X Welches Residuum hat der Punkt $(2 \mid 9)$ bei $\hat y=1+3x$?
++ $2$
+- $-2$
+- $7$
+! $9-7=2$.
+X Die Regressionsgerade für Alter (Jahre) und Grösse (cm) von Kindern von $4$ bis $12$ Jahren wird für $40$-Jährige benutzt. Was ist das Problem?
++ $40$ liegt weit ausserhalb der Daten
+- Die Steigung ist dann negativ
+- Man braucht dazu den Median
+! Menschen wachsen nicht immer weiter. Das Modell gilt nur im gemessenen Bereich.
+X Alle $y$-Werte werden um $5$ erhöht. Wie ändert sich die Regressionsgerade?
++ Nur $a$ steigt um $5$
+- Nur $b$ steigt um $5$
+- $a$ und $b$ steigen um $5$
+! Die Abweichungen bleiben gleich, der Schwerpunkt rückt nach oben.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5
+TPL {"id": "tx", "title": "Gerade aus Kennzahlen und Prognose", "skill": "Regressionsgerade und Prognose", "difficulty": 3, "text": "Für Messdaten gilt $\\bar x = {mx}$, $\\bar y = {my}$, $\\sum (x_i-\\bar x)(y_i-\\bar y) = {sxy}$ und $\\sum (x_i-\\bar x)^2 = {sxx}$. Bestimme $b$ und $a$ der Regressionsgeraden und prognostiziere $\\hat y$ für $x = {x0}$.", "params": [{"name": "b", "min": -3, "max": 3, "step": 0.5, "exclude": [0]}, {"name": "sxx", "min": 4, "max": 20, "step": 2, "exclude": []}, {"name": "mx", "min": 2, "max": 10, "step": 1, "exclude": []}, {"name": "my", "min": 5, "max": 30, "step": 1, "exclude": []}, {"name": "x0", "min": 1, "max": 15, "step": 1, "exclude": []}], "derived": [{"name": "sxy", "expr": "b*sxx"}, {"name": "a", "expr": "my-b*mx"}, {"name": "yh", "expr": "a+b*x0"}], "constraints": ["x0 != mx"], "answers": [{"label": "b", "kind": "number", "exprs": ["b"], "vars": [], "display": "{b}"}, {"label": "a", "kind": "number", "exprs": ["a"], "vars": [], "display": "{a}"}, {"label": "\\hat y", "kind": "number", "exprs": ["yh"], "vars": [], "display": "{yh}"}], "hint": "Die Steigung ist der Quotient der beiden Summen.", "steps": ["Steigung: $b = \\frac{{sxy}}{{sxx}} = {b}$", "Achsenabschnitt: $a = \\bar y - b\\,\\bar x = {my} - ({b}) \\cdot {mx} = {a}$", "Gerade: $\\hat y = {a} {b:c+}x$", "Prognose: $\\hat y({x0}) = {a} + ({b}) \\cdot {x0} = {yh}$"]}
+TPL 1:t7 1:h1 1:h2
+
+== Warum die Formeln stimmen
+FROM 1 2
+HOOK Die beste Gerade findest du wie jedes Minimum: ableiten und null setzen.
+GOAL Du begründest die Formeln für $a$ und $b$ und kennst die Schwächen der Methode.
+T Gesucht ist das Minimum von $Q(a,b)=\sum (y_i-a-b\,x_i)^2$. Das $\sum$ heisst: über alle Messpunkte zusammenzählen. Denk dir zuerst $b$ fest und leite nach $a$ ab: $-2\sum(y_i-a-b\,x_i)=0$. Die **Summe der Residuen ist also null**.
+T Teilst du durch $n$, steht da $\bar y-a-b\,\bar x=0$, also $a=\bar y-b\,\bar x$. Darum geht die beste Gerade durch den Schwerpunkt.
+T Setzt du dieses $a$ ein, bleibt nur noch $b$ übrig: $Q(b)=\sum\bigl((y_i-\bar y)-b\,(x_i-\bar x)\bigr)^2$. Ausmultipliziert ist das eine **nach oben geöffnete Parabel** in $b$: $Q(b)=SQ_y-2b\,SP+b^2\,SQ_x$. Dabei sind $SQ_x$ und $SQ_y$ die Quadratsummen und $SP$ die Summe der Produkte.
+T Die Ableitung $-2\,SP+2b\,SQ_x$ ist null für $b=\frac{SP}{SQ_x}$. Weil $SQ_x>0$ ist, ist es wirklich ein Minimum.
+K Ableitung nach $a$ null: Gerade geht durch den Schwerpunkt.
+K Ableitung nach $b$ null: $b=\frac{SP}{SQ_x}$.
+K Quadrate machen die Gerade empfindlich auf Ausreisser.
+E Kleinste Quadratsumme :: Mit $SQ_x=5$, $SP=11$, $SQ_y=26$ ist $b=2{,}2$ und $Q=26-\frac{121}{5}=1{,}8$.
+D $SQ_x$ :: Summe der quadrierten Abweichungen $(x_i-\bar x)^2$
+D $SP$ :: Summe der Produkte $(x_i-\bar x)(y_i-\bar y)$
+D Methode der kleinsten Quadrate :: Verfahren, das $a$ und $b$ so wählt, dass die Summe der quadrierten Residuen minimal ist
+M Zu minimierende Summe :: Q(a,b)=\sum (y_i-a-b\,x_i)^2 :: Eine Funktion von $a$ und $b$, die Messwerte sind feste Zahlen.
+M Steigung und Korrelation :: b=\frac{SP}{SQ_x}=r\cdot\frac{s_y}{s_x} :: $r$ Korrelationskoeffizient, $s_x$ und $s_y$ Standardabweichungen.
+M Kleinste Summe :: Q_{\min}=SQ_y-\frac{SP^2}{SQ_x}=SQ_y\,(1-r^2) :: Je näher $r^2$ bei $1$, desto kleiner die Residuen.
+B Gerade durch den Ursprung :: Nach dem ohmschen Gesetz passt $\hat y=R\,x$. Leite die beste Steigung $R$ her und berechne sie für $(1 \mid 2)$, $(2 \mid 5)$, $(3 \mid 7)$. :: $R=\frac{\sum x_iy_i}{\sum x_i^2}=\frac{33}{14}\approx 2{,}36$
+B> Summe der Quadrate aufschreiben. :: Q(R)=\sum (y_i-R\,x_i)^2
+B> Nach $R$ ableiten und null setzen. :: -2\sum x_i\,(y_i-R\,x_i)=0
+B> Nach $R$ auflösen. :: R=\frac{\sum x_iy_i}{\sum x_i^2}
+B> Zahlen einsetzen. :: R=\frac{2+10+21}{1+4+9}=\frac{33}{14}\approx 2{,}36
+S Das Minimum in zwei Schritten
+N Beispiel mit $SQ_x=2$, $SP=1$, $SQ_y=2$: $Q(b)=2-2b+2b^2$. Die Ableitung $-2+4b$ ist null bei $b=0{,}5$. Das ist auch $\frac{SP}{SQ_x}$.
+N Die zweite Ableitung ist $4>0$, also liegt dort ein **Minimum**.
+Q# Nach dem Einsetzen von $a$ bleibt $Q(b)=50-24b+4b^2$. Für welches $b$ ist $Q$ am kleinsten? :: 3 ! $-24+8b=0$.
+P Was folgt daraus, dass die Ableitung von $Q$ nach $a$ null ist?
++ Die Residuen haben die Summe null
+- Alle Residuen sind null
+- Die Steigung ist null
+! $-2\sum r_i=0$.
+P Warum ist $b=\frac{SP}{SQ_x}$ ein Minimum und kein Maximum?
++ Vor $b^2$ steht die positive Zahl $SQ_x$
+- Vor $b$ steht immer ein Minus
+- Alle Messwerte sind positiv
+! Die Parabel $Q(b)$ ist nach oben geöffnet.
+S Steigung, Korrelation und Ausreisser
+N Mit $r=0{,}8$, $s_x=2$ und $s_y=5$ ist $b=0{,}8\cdot\frac52=$ **$2$**. $r$ allein sagt also nicht, wie steil die Gerade ist.
+N Ein Punkt weit weg von den anderen hat ein grosses Residuum. Quadriert zählt es riesig. Die Gerade kippt zu ihm hin. Zeichne darum immer zuerst das Streudiagramm.
+Q# $r=-0{,}6$, $s_x=3$, $s_y=10$. Wie gross ist die Steigung $b$? :: -2 ! $-0{,}6\cdot\frac{10}{3}=-2$.
+P# $SQ_x=4$, $SP=6$, $SQ_y=12$. Wie gross ist die kleinste Summe der quadrierten Residuen? :: 3 ! $12-\frac{36}{4}=3$.
+P Ein Residuum wird dreimal so gross. Wie ändert sich sein Beitrag zu $Q$?
++ Er wird neunmal so gross
+- Er wird dreimal so gross
+- Er wird sechsmal so gross
+! $(3r)^2=9r^2$.
+W $Q$ ist eine Funktion von $a$ und $b$. :: Die Messwerte sind bekannt, die Gerade wird gesucht.
+W Liegen alle Punkte auf einer schrägen Geraden, ist $Q_{\min}=0$. :: Dann ist $r^2=1$.
+F Ein einzelner Ausreisser spielt für die Gerade keine Rolle. :: Sein Abstand wird quadriert und zählt stark.
+F $b$ und $r$ sind dieselbe Zahl. :: $b=r\cdot\frac{s_y}{s_x}$, und $b$ hat eine Einheit.
+C Das Verfahren heisst Methode der kleinsten ___. :: Quadrate :: Jedes Residuum wird mit sich selbst multipliziert.
+Z Wie findet man $a$ und $b$ der Regressionsgeraden?
++ Ableitungen von $Q$ null setzen
+- Zwei Messpunkte verbinden
+- Den grössten Abstand halbieren
+! $Q$ ist die Summe der quadrierten Residuen und soll minimal werden.
+X Wie lautet die beste Ursprungsgerade $\hat y=R\,x$ für $(1 \mid 3)$ und $(2 \mid 4)$?
++ $\hat y=2{,}2x$
+- $\hat y=2{,}5x$
+- $\hat y=x$
+! $\frac{1\cdot 3+2\cdot 4}{1+4}=\frac{11}{5}$.
+X $SQ_y=40$ und $r=0{,}5$. Wie gross ist $Q_{\min}$?
++ $30$
+- $20$
+- $10$
+! $40\cdot(1-0{,}25)=30$.
+X Warum wählt man ausgerechnet $a=\bar y-b\,\bar x$?
++ Damit ist die Ableitung nach $a$ null
+- Damit ist das grösste Residuum null
+- Damit geht die Gerade durch den Ursprung
+! Aus $\sum(y_i-a-b\,x_i)=0$ folgt genau diese Formel.
+X In einem Streudiagramm liegen die Punkte auf einem deutlichen Bogen. Was gilt für die Regressionsgerade?
++ Man kann sie berechnen, sie passt aber schlecht
+- Man kann sie aus diesen Punkten nicht berechnen
+- Sie geht durch alle Punkte des Bogens
+! Die Formel rechnet immer. Ob eine Gerade sinnvoll ist, zeigt das Bild.
+FIG 1.5 intro :: An jede Lücke kommt ein Quadrat. $Q(a,b)$ ist die ganze gelbe Fläche. Gesucht ist die Gerade, bei der sie am kleinsten ist.
+FIG 1.6 0
+FIG 1.3 1
+TPL 1:h3 1:h4

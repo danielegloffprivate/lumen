@@ -1,0 +1,158 @@
+# Population und Zufallsauswahl | 🎲
+SUM Population, Stichprobe und Auswahl nach Zufallsprinzip definieren und begründen, warum der Zufall die bessere Auswahl trifft.
+SRC Wikipedia – Zufallsstichprobe | https://de.wikipedia.org/wiki/Zufallsstichprobe
+SRC Wikipedia – Grundgesamtheit | https://de.wikipedia.org/wiki/Grundgesamtheit
+LIC CC BY-SA 4.0
+
+== Was «zufällig ausgewählt» bedeutet
+FROM 1 2
+HOOK «Ich habe einfach ein paar Leute gefragt» ist keine Zufallsauswahl. Der Zufall braucht Regeln.
+GOAL Du definierst Population und Zufallsauswahl und beschreibst, wie man zufällig auswählt.
+T Die **Population** (Grundgesamtheit) ist die Menge aller, über die du etwas wissen willst. Sie muss klar abgegrenzt sein: wer, wo, wann. Die **Stichprobe** ist der Teil, den du wirklich untersuchst.
+T Eine Auswahl nach dem **Zufallsprinzip** erfüllt zwei Bedingungen: Die Mitglieder werden durch ein Zufallsverfahren gezogen, und jedes Mitglied der Population hat eine bekannte Chance grösser als null, gezogen zu werden. Im einfachsten Fall ist die Chance für alle **gleich gross**.
+T So geht es praktisch: Liste der ganzen Population erstellen, alle nummerieren, Nummern durch das Los oder einen Zufallsgenerator ziehen. Wer gezogen ist, wird auch untersucht.
+T Der **Auswahlsatz** sagt, welcher Anteil der Population in die Stichprobe kommt: $\frac nN$. Dabei ist $N$ die Grösse der Population und $n$ die Grösse der Stichprobe.
+K Population: alle. Stichprobe: die Untersuchten.
+K Zufallsauswahl: bekannte Chance für jedes Mitglied, das Los entscheidet.
+K Auswahlsatz $=\frac nN$
+E Ziehen mit Liste :: Ein Betrieb mit $800$ Angestellten zieht per Computer $40$ Nummern. Der Auswahlsatz ist $\frac{40}{800}=5\,\%$.
+D Population :: Menge aller Personen oder Dinge, über die eine Aussage gemacht werden soll
+D Zufallsauswahl :: Auswahl durch ein Zufallsverfahren, bei dem jedes Mitglied eine bekannte Chance grösser als null hat
+D Auswahlsatz :: Grösse der Stichprobe geteilt durch Grösse der Population
+D Ziehen ohne Zurücklegen :: Wer gezogen ist, kann nicht nochmals gezogen werden.
+M Auswahlsatz :: a=\frac{n}{N} :: $n$ Stichprobe, $N$ Population, oft in Prozent.
+S Population genau festlegen
+N «Die Schülerinnen und Schüler» ist zu ungenau. Besser: «alle Personen, die am $1$. März an dieser Schule eingeschrieben sind». Dann weisst du bei jedem Menschen, ob er **dazugehört**.
+N Stichprobe und Population müssen zusammenpassen. Wer nach einer Wahl vor dem Wahllokal fragt, erreicht nur Menschen, die gewählt haben, nicht alle Wahlberechtigten.
+Q Ein Spital will wissen, wie zufrieden seine Patienten von 2025 waren, und befragt $200$ davon. Was ist die Population?
++ alle Patienten des Spitals von 2025
+- die $200$ befragten Patienten
+- alle Einwohner des Landes
+! Die Population ist die Gruppe, über die man etwas aussagen will.
+P# Eine Gemeinde hat $5000$ Einwohner, befragt werden $250$. Wie gross ist der Auswahlsatz in Prozent? :: 5 ! $\frac{250}{5000}=0{,}05=5\,\%$.
+P# Der Auswahlsatz ist $8\,\%$, die Population hat $1500$ Mitglieder. Wie gross ist die Stichprobe? :: 120 ! $0{,}08\cdot 1500=120$.
+S Zufällig ziehen
+N Zufällig ist: alle Namen in eine Urne, mischen, blind ziehen. Zufällig ist **nicht**: die Ersten in der Schlange nehmen, Freunde fragen, im Internet zum Mitmachen aufrufen.
+N Bei einer freiwilligen Umfrage entscheidet nicht das Los, sondern jede Person selbst. Die Chance, dabei zu sein, ist dann unbekannt.
+Q Welche Auswahl ist eine Zufallsauswahl?
++ Aus der Adressliste werden Nummern ausgelost
+- Es werden die ersten $50$ Kunden am Morgen befragt
+- Es werden alle befragt, die sich freiwillig melden
+! Nur beim Los hat jedes Mitglied eine bekannte Chance.
+P Im Supermarkt zeigt beim Ausgang ein Computer zufällig Rot oder Grün. Bei Rot wird die Tasche kontrolliert. Was gilt?
++ Alle haben die gleiche Chance auf Kontrolle
+- Wer verdächtig aussieht, wird kontrolliert
+- Am Abend wird öfter kontrolliert
+! Die Lampe kennt die Person nicht. Genau das macht die Auswahl zufällig.
+G Aus $30$ Personen werden $6$ ausgelost, alle mit gleicher Chance. Die Chance einer bestimmten Person ist ___ Prozent. :: 20 :: Günstige durch mögliche Plätze. ! $\frac{6}{30}=0{,}2=20\,\%$.
+W Auch Gegenstände können eine Population bilden. :: Zum Beispiel alle Schrauben einer Tagesproduktion.
+W Bei einer Zufallsauswahl kennt man die Chance jedes Mitglieds, gezogen zu werden. :: Das gehört zur Definition.
+F Eine Umfrage auf einer Internetseite, bei der alle klicken dürfen, ist eine Zufallsauswahl. :: Die Leute wählen sich selbst aus.
+F «Zufällig» heisst, dass man nicht überlegt, wen man fragt. :: Es braucht ein Zufallsverfahren wie das Los.
+C Die Menge aller, über die man etwas wissen will, heisst Grundgesamtheit oder ___. :: Population :: Das Wort wird auch für Tierbestände gebraucht.
+O Ordne die Schritte einer Zufallsauswahl :: Population festlegen :: Liste aller Mitglieder erstellen und nummerieren :: Nummern auslosen :: die Gezogenen untersuchen
+Z Was macht eine Auswahl zu einer Zufallsauswahl?
++ Ein Zufallsverfahren mit bekannten Chancen entscheidet
+- Die untersuchende Person wählt möglichst bunt gemischt
+- Die Stichprobe ist mindestens halb so gross wie die Population
+! Die Grösse allein sagt nichts über die Art der Auswahl.
+X Eine Fabrik prüft täglich $60$ von $4000$ Glühlampen. Wie gross ist der Auswahlsatz?
++ $1{,}5\,\%$
+- $15\,\%$
+- $6{,}7\,\%$
+! $\frac{60}{4000}=0{,}015$.
+X Welche Population ist am genauesten festgelegt?
++ alle am 1. Januar 2026 in Bern gemeldeten Personen
+- die Leute in Bern
+- viele Bernerinnen und Berner
+! Zeit und Ort sind angegeben, und man kann jede Person zuordnen.
+X Aus $N=2400$ Mitgliedern sollen $2{,}5\,\%$ gezogen werden. Wie viele sind das?
++ $60$
+- $600$
+- $96$
+! $0{,}025\cdot 2400=60$.
+X Warum ist «jede zehnte Person, die in der Kantine sitzt» keine Zufallsauswahl aller Angestellten?
++ Wer nie in der Kantine isst, hat keine Chance
+- Zehn ist eine zu kleine Zahl für eine Umfrage
+- Man darf Angestellte nicht beim Essen befragen
+! Jedes Mitglied der Population muss eine Chance grösser als null haben.
+FIG 1.2 0
+TPL ~1:t1 ~1:t2 ~1:t3 1:h1
+
+== Warum der Zufall besser wählt
+FROM 1 2
+HOOK 1936 antworteten über zwei Millionen Menschen auf eine Umfrage. Die Vorhersage war trotzdem falsch.
+GOAL Du erklärst die Vorteile einer Zufallsauswahl und erkennst verzerrte Stichproben.
+T Eine Stichprobe soll ein verkleinertes Abbild der Population sein. Wählst du selbst aus, bevorzugst du ohne Absicht bestimmte Leute: die, die gerade da sind, die freundlich wirken oder die Zeit haben. Die Stichprobe ist dann **verzerrt**.
+T Das Los kennt keine Vorlieben. Jede Eigenschaft kommt in der Stichprobe **im Mittel** so oft vor wie in der Population, auch Eigenschaften, an die du gar nicht gedacht hast.
+T Zweiter Vorteil: Der Fehler lässt sich **berechnen**. Weil man die Chancen kennt, kann man mit Wahrscheinlichkeitsrechnung sagen, wie weit das Ergebnis vom wahren Wert weg sein dürfte. Je grösser die Stichprobe, desto kleiner ist dieser Zufallsfehler.
+T Eine Verzerrung wird durch mehr Befragte dagegen **nicht kleiner**. Eine kleine Zufallsstichprobe ist darum besser als eine riesige verzerrte.
+K Zufall vermeidet Bevorzugung, auch unbewusste.
+K Nur bei Zufallsauswahl ist der Fehler berechenbar.
+K Grösse heilt keine Verzerrung.
+E Literary Digest 1936 :: Eine Zeitschrift sagte nach über zwei Millionen Antworten einen Sieg von Landon voraus. Gewonnen hat Roosevelt, und zwar hoch.
+D verzerrte Stichprobe :: Stichprobe, in der Teile der Population regelmässig zu oft oder zu selten vorkommen
+D Zufallsfehler :: Abweichung, die nur durch das Los entsteht und mit wachsender Stichprobe kleiner wird
+D repräsentativ :: Die Stichprobe gibt die Verhältnisse der Population gut wieder.
+M Hochrechnung :: \text{Anteil in der Population}\approx\text{Anteil in der Stichprobe} :: Berechtigt nur, wenn die Stichprobe nicht verzerrt ist.
+S Verzerrung erkennen
+N Frage dich immer: **Wer hatte keine Chance, dabei zu sein?** 1936 stammten die Adressen vor allem aus Telefonbüchern und Autoregistern. Ärmere Leute fehlten, und gerade sie wählten häufig Roosevelt.
+N Auch das Antworten kann verzerren: Schreiben nur Verärgerte zurück, sieht es aus, als wären fast alle verärgert.
+Q Eine Umfrage zur Zufriedenheit mit dem Bus wird nur im Bus gemacht. Wer fehlt?
++ wer den Bus aus Ärger nicht mehr nimmt
+- wer jeden Tag mit dem Bus fährt
+- wer nur manchmal Bus fährt
+! Gerade die Unzufriedensten haben keine Chance, gefragt zu werden.
+P Eine Online-Umfrage hat $100\,000$ freiwillige Antworten, eine Zufallsauswahl nur $1000$. Welche ist für die ganze Bevölkerung verlässlicher?
++ die Zufallsauswahl
+- die Online-Umfrage
+- beide gleich
+! Die Selbstauswahl bleibt auch bei vielen Antworten eine Verzerrung.
+P Eine Stichprobe ist verzerrt. Was hilft?
++ neu zufällig auswählen
+- doppelt so viele auf dieselbe Art befragen
+- die Ergebnisse genauer runden
+! Mehr vom Gleichen wiederholt denselben Fehler.
+S Die Vorteile nutzen
+N Fischzählen: $100$ Fische werden markiert und ausgesetzt. Später zieht man zufällig $80$ Fische, $8$ sind markiert, also $10\,\%$. Ist die Stichprobe zufällig, sind auch im ganzen See etwa $10\,\%$ markiert. $100$ sind $10\,\%$ von **$1000$** Fischen.
+N Weitere Gründe für eine Stichprobe überhaupt: Sie ist billiger und schneller als eine Vollerhebung. Und manche Prüfungen zerstören das Produkt, zum Beispiel ein Airbag-Test.
+Q# Im See sind $120$ Fische markiert. In einer Zufallsstichprobe von $60$ Fischen sind $6$ markiert. Wie viele Fische leben schätzungsweise im See? :: 1200 ! $10\,\%$ sind markiert, also $120:0{,}1=1200$.
+P Warum muss die Stichprobe beim Fischzählen zufällig sein?
++ sonst stimmt der Anteil markierter Fische nicht
+- sonst verlieren die Fische ihre Markierung
+- sonst sind es zu wenige Fische
+! Fängt man nur dort, wo die markierten ausgesetzt wurden, findet man zu viele davon.
+P# Von $400$ zufällig gewählten Personen fahren $100$ mit dem Velo zur Arbeit. Wie viele sind es schätzungsweise unter $20\,000$ Berufstätigen? :: 5000 ! $\frac{100}{400}=25\,\%$ und $0{,}25\cdot 20\,000=5000$.
+W Eine Zufallsstichprobe kann trotzdem zufällig daneben liegen. :: Der Zufallsfehler ist nie ganz null, aber man kann ihn abschätzen.
+W Bei einer Zufallsauswahl wird der Zufallsfehler kleiner, wenn die Stichprobe wächst. :: Zufällige Abweichungen gleichen sich aus.
+F Eine verzerrte Stichprobe wird gut, wenn sie nur gross genug ist. :: Der Fehler steckt in der Art der Auswahl.
+F Mit einer Zufallsstichprobe kennt man den Anteil in der Population exakt. :: Es bleibt eine Schätzung.
+C Kommen manche Gruppen regelmässig zu oft vor, ist die Stichprobe ___. :: verzerrt :: Wie ein schlechtes Spiegelbild.
+Z Welcher Vorteil gilt nur für Zufallsstichproben?
++ Die Grösse des Fehlers lässt sich berechnen
+- Man braucht weniger Papier für die Fragebogen
+- Das Ergebnis stimmt immer genau
+! Für die Rechnung braucht man bekannte Ziehungschancen.
+X Warum lag die grosse Umfrage von 1936 daneben?
++ Die Befragten waren kein Abbild der Wählerschaft
+- Es wurden zu wenige Menschen befragt
+- Die Antworten wurden falsch addiert
+! Die Adressen kamen aus Listen, in denen Ärmere kaum vorkamen.
+X Eine Lehrerin lost aus allen Klassen Personen für eine Umfrage aus. Was ist der Hauptvorteil gegenüber «ich frage, wer gerade da ist»?
++ Keine Gruppe wird bevorzugt
+- Die Umfrage geht schneller
+- Es braucht keine Namensliste
+! Das Los kennt keine Vorlieben. Eine Liste braucht es aber gerade dafür.
+X Was passiert mit dem Zufallsfehler, wenn die Zufallsstichprobe grösser wird?
++ Er wird kleiner
+- Er bleibt gleich
+- Er wird null
+! Ganz verschwindet er erst, wenn die ganze Population erfasst ist.
+X Warum prüft man bei Streichhölzern nur eine Stichprobe?
++ Geprüfte Hölzer sind verbraucht
+- Eine Vollerhebung wäre ungenauer
+- Hölzer sind alle genau gleich
+! Nach einer Vollerhebung gäbe es nichts mehr zu verkaufen.
+FIG 1.0 intro :: Umfrage von 1936 (oben) und Wahlergebnis (unten). Über $2$ Millionen Antworten und doch daneben: Die Adressen stammten vor allem aus Telefonbüchern und Autoregistern.
+FIG 1.1 0 :: Dieselbe Schule, je $12$ Befragte (gelb): Links kommen alle aus der Mensa, rechts verteilt sie das Los über die ganze Schule.
+TPL 1:h2 1:h3 1:h4

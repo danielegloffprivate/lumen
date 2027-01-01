@@ -1,0 +1,173 @@
+# Vertrauensintervall für einen Anteil | 🎯
+SUM Aus einer Stichprobe ein Intervall für die Erfolgswahrscheinlichkeit p berechnen, richtig deuten und die nötige Stichprobe planen.
+SRC Wikipedia – Konfidenzintervall für die Erfolgswahrscheinlichkeit der Binomialverteilung | https://de.wikipedia.org/wiki/Konfidenzintervall_f%C3%BCr_die_Erfolgswahrscheinlichkeit_der_Binomialverteilung
+SRC Wikipedia – Konfidenzintervall | https://de.wikipedia.org/wiki/Konfidenzintervall
+LIC CC BY-SA 4.0
+
+== Schätzen mit Angabe der Unsicherheit
+FROM 1 2
+HOOK $20$ von $400$ Befragten sagen Ja. Sind es im ganzen Land auch genau $5\,\%$? Wohl kaum genau.
+GOAL Du berechnest ein $95$-%-Vertrauensintervall für $p$ und erklärst, was es bedeutet.
+T Du wiederholst einen Versuch $n$-mal unabhängig, jedes Mal mit derselben unbekannten Erfolgswahrscheinlichkeit $p$. Die Anzahl Erfolge ist $k$. Die beste einzelne Schätzung ist der Anteil in der Stichprobe: $\hat p=\frac kn$.
+T Eine andere Stichprobe gäbe einen etwas anderen Anteil. Wie stark $\hat p$ schwankt, sagt der **Standardfehler** $\sqrt{\frac{\hat p\,(1-\hat p)}{n}}$. Er stammt von der Standardabweichung der Binomialverteilung $\sqrt{np(1-p)}$, geteilt durch $n$.
+T Für grosses $n$ ist die Verteilung von $\hat p$ fast eine Glockenkurve. Bei ihr liegen $95\,\%$ der Werte höchstens $1{,}96$ Standardabweichungen von der Mitte entfernt. Darum nimmst du $\hat p\pm 1{,}96$ Standardfehler. Das ist das **Wald-Intervall**, ein Vertrauensintervall (Konfidenzintervall).
+T Die $95\,\%$ beschreiben das **Verfahren**: Nähme man sehr viele Stichproben und rechnete jedes Mal ein Intervall aus, würden etwa $95\,\%$ dieser Intervalle das wahre $p$ enthalten.
+K Mitte: $\hat p=\frac kn$.
+K Fehlerschranke: $E=c\cdot$ Standardfehler, mit $c=1{,}96$ für $95\,\%$.
+K Faustregel: $k$ und $n-k$ mindestens $50$.
+E Intervall :: $[0{,}25;\,0{,}35]$ hat die Mitte $\hat p=0{,}30$ und die Fehlerschranke $0{,}05$.
+D Vertrauensintervall :: aus einer Stichprobe berechneter Bereich für einen unbekannten Wert, mit einem festgelegten Vertrauensniveau
+D Vertrauensniveau :: Anteil der Intervalle, die bei sehr vielen Wiederholungen den wahren Wert enthalten
+D Standardfehler :: geschätzte Standardabweichung von $\hat p$ zwischen verschiedenen Stichproben
+D Fehlerschranke $E$ :: halbe Breite des Intervalls
+M Wald-Intervall :: \hat p\pm c\cdot\sqrt{\frac{\hat p\,(1-\hat p)}{n}} :: $c=1{,}96$ für $95\,\%$, $c\approx 2{,}58$ für $99\,\%$.
+M Standardfehler :: SE=\sqrt{\frac{\hat p\,(1-\hat p)}{n}} :: Er wird kleiner, wenn $n$ wächst.
+B Eine Umfrage auswerten :: Von $500$ zufällig gewählten Personen sagen $150$ Ja. Bestimme das $95$-%-Wald-Intervall für $p$. :: $[0{,}260;\,0{,}340]$
+B> Anteil berechnen. :: \hat p=\frac{150}{500}=0{,}30
+B> Standardfehler. :: SE=\sqrt{\frac{0{,}30\cdot 0{,}70}{500}}\approx 0{,}0205
+B> Fehlerschranke. :: E=1{,}96\cdot 0{,}0205\approx 0{,}0402
+B> Grenzen. :: 0{,}30-0{,}040=0{,}260,\quad 0{,}30+0{,}040=0{,}340
+S Das Intervall berechnen
+N $400$ Würfe einer Reisszwecke, $80$-mal Spitze nach oben: $\hat p=0{,}2$. Standardfehler $\sqrt{\frac{0{,}2\cdot 0{,}8}{400}}=0{,}02$. Das Intervall reicht von $0{,}2-0{,}0392$ bis $0{,}2+0{,}0392$, also von **$0{,}161$ bis $0{,}239$**.
+N Die Faustregel ist erfüllt: $80$ Erfolge und $320$ Misserfolge sind beide mindestens $50$.
+Q# Von $100$ Versuchen gelingen $50$. Wie gross ist der Standardfehler von $\hat p$? :: 0.05 ! $\sqrt{\frac{0{,}5\cdot 0{,}5}{100}}=0{,}05$.
+P# $\hat p=0{,}4$, Standardfehler $0{,}02$, $c=1{,}96$. Wie gross ist die obere Grenze des Wald-Intervalls? Runde auf 3 Dezimalen. :: 0.4+1.96*0.02 ! $0{,}4+0{,}0392=0{,}4392\approx 0{,}439$.
+P# Ein Wald-Intervall lautet $[0{,}42;\,0{,}50]$. Wie gross ist $\hat p$? :: 0.46 ! Die Mitte: $\frac{0{,}42+0{,}50}{2}$.
+S Was $95\,\%$ heisst
+N $100$ Teams befragen je eine eigene Zufallsstichprobe und rechnen je ein Intervall aus. Im Mittel enthalten **etwa $95$** dieser Intervalle den wahren Wert, etwa $5$ verfehlen ihn. Welche das sind, weiss niemand.
+N $p$ selbst ist eine feste Zahl. Zufällig ist das Intervall, denn es hängt von der Stichprobe ab.
+Q Was bedeutet «$95$-%-Vertrauensintervall»?
++ Das Verfahren trifft in etwa $95\,\%$ der Fälle
+- $95\,\%$ der Befragten liegen im Intervall
+- $p$ beträgt $95\,\%$ der Intervallmitte
+! Das Vertrauensniveau ist die Trefferquote des Verfahrens.
+P Das Intervall für den Ja-Anteil ist $[0{,}49;\,0{,}55]$. Ist die Mehrheit gesichert?
++ nein, $0{,}49$ liegt auch im Intervall
+- ja, die Mitte liegt über $0{,}5$
+- ja, das Intervall ist schmal
+! Auch ein Anteil unter der Hälfte ist mit den Daten verträglich.
+P Man wählt $99\,\%$ statt $95\,\%$ Vertrauen bei gleichen Daten. Was passiert?
++ Das Intervall wird breiter
+- Das Intervall wird schmaler
+- Das Intervall bleibt gleich
+! $c$ steigt von $1{,}96$ auf etwa $2{,}58$.
+W Die Mitte des Wald-Intervalls ist $\hat p$. :: Man geht nach beiden Seiten gleich weit.
+W Zwei Stichproben aus derselben Population geben meistens verschiedene Intervalle. :: $k$ schwankt von Stichprobe zu Stichprobe.
+F Der wahre Wert $p$ liegt sicher im $95$-%-Intervall. :: Etwa jedes zwanzigste Intervall verfehlt ihn.
+F Das Intervall gleicht auch eine verzerrte Stichprobe aus. :: Es erfasst nur den Zufallsfehler.
+C Die halbe Breite des Vertrauensintervalls heisst ___. :: Fehlerschranke | Fehlergrenze :: So weit geht man von $\hat p$ nach beiden Seiten.
+O Ordne die Schritte zum Wald-Intervall :: $\hat p=\frac kn$ berechnen :: Standardfehler berechnen :: mit $c$ multiplizieren :: Fehlerschranke abziehen und addieren
+Z Was schätzt das Vertrauensintervall?
++ die unbekannte Wahrscheinlichkeit $p$
+- den Anteil in der Stichprobe
+- die Anzahl der Befragten
+! Den Anteil in der Stichprobe kennt man ja genau.
+X $n=900$ und $\hat p=0{,}9$. Wie gross ist der Standardfehler?
++ $0{,}01$
+- $0{,}1$
+- $0{,}0001$
+! $\sqrt{\frac{0{,}9\cdot 0{,}1}{900}}=\sqrt{0{,}0001}$.
+X $\hat p=0{,}35$ und $E=0{,}04$. Welches Intervall ergibt das?
++ $[0{,}31;\,0{,}39]$
+- $[0{,}33;\,0{,}37]$
+- $[0{,}35;\,0{,}39]$
+! Auf beiden Seiten wird die ganze Fehlerschranke abgetragen.
+X Ein Würfel zeigt in $600$ Würfen $130$-mal die Sechs. Das $95$-%-Intervall ist etwa $[0{,}184;\,0{,}250]$. Was vermutest du?
++ Der Würfel ist wohl nicht fair
+- Der Würfel ist sicher fair
+- Es waren zu wenige Würfe für ein Intervall
+! $\frac16\approx 0{,}167$ liegt ausserhalb des Intervalls.
+X Welche Aussage ist richtig?
++ $p$ ist fest, das Intervall hängt vom Zufall ab
+- Das Intervall ist fest, $p$ ändert sich zufällig
+- $p$ und das Intervall sind beide fest
+! Jede neue Stichprobe gibt ein neues Intervall für dasselbe $p$.
+FIG 1.0 intro
+FIG 1.4 0
+FIG 1.5 1 :: Die Mitte der Glockenkurve enthält den Anteil $\gamma$ der Fläche, zum Beispiel $95\,\%$. Links und rechts bleibt je die Hälfte vom Rest, hier je $2{,}5\,\%$.
+TPL ~1:t1 1:t2 1:t3 1:t4 1:h1 1:h2
+
+== Mit dem Rechner: planen und genauer rechnen
+FROM 1
+HOOK Drei Erfolge in zwanzig Versuchen: Das einfache Intervall reicht ins Negative. Der Rechner kann es besser.
+GOAL Du planst den Stichprobenumfang und bestimmst Intervalle auch bei kleinen Anzahlen mit dem Rechner.
+T Die Fehlerschranke ist $E=c\sqrt{\frac{\hat p(1-\hat p)}{n}}$. Löst du nach $n$ auf, weisst du schon **vor** der Umfrage, wie viele Leute du brauchst. Wegen der Wurzel braucht die halbe Fehlerschranke viermal so viele.
+T Kennst du $\hat p$ noch nicht, nimmst du $0{,}5$. Dort ist $\hat p(1-\hat p)$ am grössten, du bist also auf der sicheren Seite.
+T Bei wenigen Erfolgen passt die Glockenkurve schlecht. Das **Clopper-Pearson-Intervall** rechnet direkt mit der Binomialverteilung. Die obere Grenze $p_o$ ist das $p$, bei dem «$k$ oder weniger Erfolge» nur noch die Wahrscheinlichkeit $2{,}5\,\%$ hat. Die untere Grenze $p_u$ ist das $p$, bei dem «$k$ oder mehr» nur noch $2{,}5\,\%$ hat.
+T Diese Gleichungen löst der **Rechner** numerisch: Du lässt $p$ laufen und suchst die passende Stelle mit der kumulierten Binomialverteilung. Viele Rechner haben auch einen Befehl für das Intervall. Eine gute Formel für alle Fälle ist das **Wilson-Intervall**.
+K $n$ immer aufrunden.
+K Halbe Fehlerschranke: viermal so viele Befragte.
+K Wenige Erfolge oder Misserfolge: Wilson oder Clopper-Pearson.
+E $20$ von $400$ :: Wald: $[0{,}0286;\,0{,}0714]$. Clopper-Pearson: $[0{,}0308;\,0{,}0762]$. Nur $20$ Erfolge, darum unterscheiden sich die beiden.
+D Stichprobenumfang :: Anzahl $n$ der Versuche oder Befragten
+D Clopper-Pearson-Intervall :: Vertrauensintervall, das direkt mit der Binomialverteilung berechnet wird
+D Wilson-Intervall :: Vertrauensintervall, das auch bei kleinen $n$ und bei Anteilen nahe $0$ oder $1$ gut funktioniert
+M Nötiger Stichprobenumfang :: n\ge\frac{c^2\,\hat p\,(1-\hat p)}{E^2} :: Auf die nächste ganze Zahl aufrunden.
+M Clopper-Pearson für $95\,\%$ :: P(X\le k;\,p_o)=0{,}025,\quad P(X\ge k;\,p_u)=0{,}025 :: $X$ ist binomialverteilt mit $n$ Versuchen.
+M Wilson-Intervall :: \frac{1}{1+\frac{c^2}{n}}\left(\hat p+\frac{c^2}{2n}\pm c\sqrt{\frac{\hat p(1-\hat p)}{n}+\frac{c^2}{4n^2}}\right) :: $c=1{,}96$ für $95\,\%$.
+B Eine Umfrage planen :: Der Ja-Anteil soll auf $\pm 3$ Prozentpunkte genau bekannt sein ($95\,\%$). Über $p$ weiss man nichts. Wie viele Personen braucht es? :: Mindestens $1068$ Personen.
+B> Ungünstigsten Fall annehmen. :: \hat p=0{,}5
+B> Einsetzen. :: n\ge\frac{1{,}96^2\cdot 0{,}5\cdot 0{,}5}{0{,}03^2}=\frac{0{,}9604}{0{,}0009}
+B> Ausrechnen und aufrunden. :: n\ge 1067{,}1\ \Rightarrow\ n=1068
+S Wie viele Befragte braucht es?
+N Eine Umfrage mit $400$ Personen hat $E=5$ Prozentpunkte. Für $2{,}5$ Prozentpunkte braucht es **$1600$** Personen, für einen Prozentpunkt $25\cdot 400=10\,000$.
+N Genauigkeit ist also teuer. Darum haben viele Umfragen um die $1000$ Befragte.
+Q# Die Fehlerschranke soll bei gleichem $\hat p$ auf ein Drittel sinken. Mit welchem Faktor muss $n$ multipliziert werden? :: 9 ! $n$ ist proportional zu $\frac{1}{E^2}$, also $3^2$.
+P# Für eine Umfrage erwartet man $\hat p=0{,}2$ und will die Fehlerschranke $E=0{,}05$ bei $c=1{,}96$. Wie viele Personen braucht es mindestens (ganze Zahl)? :: 246 ! $\frac{3{,}8416\cdot 0{,}16}{0{,}0025}=245{,}86$, aufgerundet $246$.
+P Warum nimmt man $\hat p=0{,}5$, wenn man noch nichts weiss?
++ Dann ist das berechnete $n$ am grössten
+- Dann ist das Intervall immer genau
+- Die meisten Umfragen enden bei $50\,\%$
+! $\hat p(1-\hat p)$ hat bei $0{,}5$ sein Maximum. Mit diesem $n$ reicht es in jedem Fall.
+S Wenn die einfache Formel versagt
+N $2$ von $20$ Geräten fallen aus: $\hat p=0{,}1$. Wald gibt $0{,}1\pm 0{,}131$, also eine **negative** untere Grenze. Das ist Unsinn, denn $p$ ist nie negativ. Wilson gibt etwa $[0{,}028;\,0{,}301]$.
+N Kein Ausfall bei $20$ Versuchen: Wald gäbe die Breite null. Clopper-Pearson löst $(1-p)^{20}=0{,}025$ und findet $p_o\approx 0{,}168$.
+Q In welchem Fall darfst du die einfache Wald-Formel mit gutem Gewissen nehmen?
++ $n=800$, $k=300$
+- $n=800$, $k=12$
+- $n=40$, $k=20$
+! $k$ und $n-k$ sollen beide mindestens $50$ sein.
+P Bei $0$ Ausfällen in $50$ Versuchen gibt Wald $[0;\,0]$. Was ist daran falsch?
++ Es täuscht völlige Sicherheit vor
+- Die Mitte müsste $0{,}5$ sein
+- $50$ Versuche sind nicht erlaubt
+! Auch mit $p=0{,}02$ wäre «kein Ausfall» gut möglich.
+P Wie findest du die obere Clopper-Pearson-Grenze mit dem Rechner?
++ $p$ suchen, für das $P(X\le k)=0{,}025$ ist
+- $p$ suchen, für das $P(X=k)=0{,}95$ ist
+- $\hat p$ und $0{,}025$ zusammenzählen
+! Die kumulierte Binomialverteilung wird numerisch nach $p$ aufgelöst.
+W Das Clopper-Pearson-Intervall liegt nicht unbedingt symmetrisch um $\hat p$. :: Die Binomialverteilung ist für $p\ne 0{,}5$ schief.
+W Für die halbe Fehlerschranke braucht man viermal so viele Befragte. :: $E$ ist proportional zu $\frac{1}{\sqrt n}$.
+F Beim nötigen Stichprobenumfang rundet man nach den üblichen Regeln. :: Man rundet immer auf, sonst ist $E$ zu gross.
+F Ein Wald-Intervall liegt immer zwischen $0$ und $1$. :: Bei kleinen Anzahlen kann es darüber hinausragen.
+C Das Intervall von Clopper und Pearson rechnet direkt mit der ___. :: Binomialverteilung :: Sie zählt Erfolge in $n$ unabhängigen Versuchen.
+Z Wie hängt die Fehlerschranke von $n$ ab?
++ proportional zu $\frac{1}{\sqrt n}$
+- proportional zu $\frac1n$
+- proportional zu $n$
+! $n$ steht unter der Wurzel im Nenner.
+X Eine Umfrage mit $500$ Personen hat $E=4$ Prozentpunkte. Wie viele braucht es für $E=2$ Prozentpunkte (gleiches $\hat p$)?
++ $2000$
+- $1000$
+- $250$
+! Halbe Schranke, vierfaches $n$.
+X Die Rechnung ergibt $n\ge 384{,}16$. Wie viele Personen befragst du mindestens?
++ $385$
+- $384$
+- $380$
+! Mit $384$ wäre die Fehlerschranke ganz knapp zu gross.
+X Welches Intervall passt für $1$ Erfolg in $30$ Versuchen am schlechtesten?
++ das Wald-Intervall
+- das Wilson-Intervall
+- das Clopper-Pearson-Intervall
+! Die Normalapproximation ist bei so wenigen Erfolgen unbrauchbar.
+X Bei $n=10$ gibt es keinen Erfolg. Welche Gleichung liefert die obere Grenze nach Clopper-Pearson?
++ $(1-p)^{10}=0{,}025$
+- $p^{10}=0{,}025$
+- $1-p^{10}=0{,}95$
+! $P(X\le 0)$ ist die Wahrscheinlichkeit für zehn Misserfolge.
+FIG 1.3 0
+FIG 1.2 1
+TPL {"id": "tx", "title": "Fehlerschranke verkleinern", "skill": "Einfluss von $n$ auf die Intervallbreite", "difficulty": 2, "text": "Die Fehlerschranke eines Wald-Intervalls soll bei gleichem $\\hat p$ nur noch $\\frac{1}{ {m} }$ so gross sein. Mit welchem Faktor muss $n$ multipliziert werden?", "params": [{"name": "m", "min": 2, "max": 5, "step": 1, "exclude": []}], "derived": [], "constraints": [], "answers": [{"label": "Faktor", "kind": "number", "exprs": ["m^2"], "vars": [], "display": "{=m^2}"}], "hint": "Die Fehlerschranke ist proportional zu $\\frac{1}{\\sqrt n}$.", "steps": ["$E \\sim \\frac{1}{\\sqrt n}$", "Damit $E$ durch ${m}$ geteilt wird, muss $\\sqrt n$ mit ${m}$ multipliziert werden.", "Also $n$ mal ${m}^2 = {=m^2}$."]}
+TPL ~1:t6 1:h3 1:h4

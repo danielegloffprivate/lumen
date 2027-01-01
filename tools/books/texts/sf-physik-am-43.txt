@@ -1,0 +1,169 @@
+# Rendite, Varianz und Volatilität | 📊
+SUM Aus Kursen Renditen berechnen und die Schwankung mit Varianz, Standardabweichung und Volatilität messen.
+SRC Wikipedia – Rendite | https://de.wikipedia.org/wiki/Rendite
+SRC Wikipedia – Volatilität | https://de.wikipedia.org/wiki/Volatilit%C3%A4t
+SRC Wikipedia – Empirische Varianz | https://de.wikipedia.org/wiki/Empirische_Varianz
+LIC CC BY-SA 4.0
+
+== Renditen und ihr Mittelwert
+FROM 1 2
+HOOK $10$ Fr. Gewinn: viel oder wenig? Das hängt davon ab, wie teuer die Aktie gestern war.
+GOAL Du berechnest Tagesrenditen und mittlere Renditen und rechnest mit mehreren Tagen richtig.
+T Der **Kurs** ist der Preis einer Aktie. Um Aktien zu vergleichen, misst man die Änderung im Verhältnis zum alten Kurs. Das ist die **Rendite**: $r=\frac{K_1-K_0}{K_0}$. Von einem Handelstag zum nächsten heisst sie Tagesrendite. Alle Kurse hier sind **Beispielzahlen**.
+T Der neue Kurs ist $K_1=K_0\,(1+r)$. Eine Rendite von $-5\,\%$ heisst also: mal $0{,}95$.
+T Mehrere Tage **multiplizierst** du: $K_0(1+r_1)(1+r_2)$. Deshalb heben sich $+10\,\%$ und $-10\,\%$ nicht auf: $1{,}1\cdot 0{,}9=0{,}99$. Jede Rendite bezieht sich auf den Kurs vom Vortag.
+T Die **mittlere Rendite** $\bar r$ ist der gewöhnliche Mittelwert der Tagesrenditen. Oft nimmt man auch die **logarithmische** Änderung $\ln\frac{K_1}{K_0}$. Ihr Vorteil: Über mehrere Tage darfst du sie addieren. Für kleine Änderungen ist sie fast gleich gross wie die Rendite.
+K Änderung durch **alten** Kurs.
+K Mehrere Tage: Faktoren multiplizieren.
+K Logarithmische Änderungen: addieren.
+E Tagesrendite :: Der Kurs steigt von $80$ auf $82$ Fr.: $\frac{2}{80}=0{,}025=2{,}5\,\%$.
+D Kurs :: Preis, zu dem ein Wertpapier gehandelt wird
+D Tagesrendite :: Kursänderung eines Tages geteilt durch den Kurs des Vortags
+D mittlere Rendite :: Mittelwert der einzelnen Renditen
+D logarithmische Änderung :: natürlicher Logarithmus von neuem durch alten Kurs
+M Rendite :: r=\frac{K_1-K_0}{K_0}=\frac{K_1}{K_0}-1 :: $K_0$ alter Kurs, $K_1$ neuer Kurs.
+M Mittlere Rendite :: \bar r=\frac{r_1+r_2+\ldots+r_n}{n} :: Mittelwert von $n$ Renditen.
+M Logarithmische Änderung :: \ln\frac{K_1}{K_0}=\ln K_1-\ln K_0 :: Über mehrere Tage addierbar.
+B Drei Schlusskurse :: Beispielkurse: Montag $50$ Fr., Dienstag $51$ Fr., Mittwoch $49{,}47$ Fr. Berechne beide Tagesrenditen und den Mittelwert. :: $2\,\%$, $-3\,\%$, Mittelwert $-0{,}5\,\%$
+B> Dienstag bezogen auf Montag. :: \frac{51-50}{50}=0{,}02
+B> Mittwoch bezogen auf Dienstag. :: \frac{49{,}47-51}{51}=-0{,}03
+B> Mittelwert. :: \frac{2\,\%+(-3\,\%)}{2}=-0{,}5\,\%
+S Immer vom alten Kurs aus
+N Der Kurs fällt von $200$ auf $190$ Fr.: $\frac{-10}{200}=$ **$-5\,\%$**. Steigt er danach wieder auf $200$ Fr., ist die Rendite $\frac{10}{190}\approx 5{,}26\,\%$.
+N Nach einem Verlust braucht es also prozentual **mehr**, um wieder gleich hoch zu stehen.
+Q# Ein Beispielkurs steigt von $40$ auf $43$ Fr. Wie gross ist die Rendite in Prozent? :: 7.5 ! $\frac{3}{40}=0{,}075$.
+P# Ein Beispielkurs steht bei $120$ Fr. Die Tagesrendite ist $-5\,\%$. Wie hoch ist der neue Kurs in Fr.? :: 114 ! $120\cdot 0{,}95=114$.
+P# Ein Kurs fällt um $20\,\%$. Welche Rendite in Prozent braucht es danach, um wieder den alten Kurs zu erreichen? :: 25 ! $\frac{1}{0{,}8}=1{,}25$.
+S Mehrere Tage
+N Renditen $2\,\%$, $-1\,\%$, $5\,\%$: Der Mittelwert ist $2\,\%$. Der Kurs hat sich aber mit $1{,}02\cdot 0{,}99\cdot 1{,}05\approx 1{,}0603$ multipliziert, also um **$6{,}03\,\%$** verändert.
+N Mit Logarithmen: $\ln\frac{K_2}{K_0}=\ln\frac{K_1}{K_0}+\ln\frac{K_2}{K_1}$. So wird aus dem Multiplizieren ein Addieren.
+Q# Tagesrenditen in Prozent: $3$; $-2$; $1$; $4$. Wie gross ist die mittlere Rendite in Prozent? :: 1.5 ! $\frac{6}{4}=1{,}5$.
+P Ein Kurs steigt um $50\,\%$ und fällt dann um $50\,\%$. Wo steht er?
++ bei $75\,\%$ des Anfangskurses
+- genau beim Anfangskurs
+- bei $125\,\%$ des Anfangskurses
+! $1{,}5\cdot 0{,}5=0{,}75$.
+P Die logarithmischen Änderungen an zwei Tagen sind $0{,}02$ und $0{,}03$. Wie gross ist sie über beide Tage?
++ $0{,}05$
+- $0{,}0006$
+- $0{,}025$
+! Logarithmische Änderungen darf man addieren.
+W Zwei Aktien mit je $10$ Fr. Kursgewinn können ganz verschiedene Renditen haben. :: Es kommt auf den alten Kurs an.
+W Für kleine Änderungen ist $\ln\frac{K_1}{K_0}$ fast gleich der Rendite. :: Zum Beispiel $\ln 1{,}01\approx 0{,}00995$.
+F Die Rendite berechnet man mit dem neuen Kurs im Nenner. :: Im Nenner steht der alte Kurs.
+F $+5\,\%$ und $-5\,\%$ heben sich genau auf. :: $1{,}05\cdot 0{,}95=0{,}9975$.
+C Kursänderung geteilt durch den alten Kurs heisst ___. :: Rendite | Tagesrendite :: Man gibt sie meistens in Prozent an.
+Z Worauf bezieht sich die Tagesrendite vom Mittwoch?
++ auf den Kurs vom Dienstag
+- auf den Kurs vom Montag
+- auf den Mittelwert der Woche
+! Man vergleicht immer mit dem Vortag.
+X Ein Beispielkurs geht von $250$ auf $240$ Fr. Wie gross ist die Rendite?
++ $-4\,\%$
+- $-10\,\%$
+- $-4{,}17\,\%$
+! $\frac{-10}{250}$. Mit $240$ im Nenner gäbe es den falschen Wert.
+X Renditen von $10\,\%$ und $20\,\%$ nacheinander. Um wie viel ist der Kurs gestiegen?
++ $32\,\%$
+- $30\,\%$
+- $15\,\%$
+! $1{,}1\cdot 1{,}2=1{,}32$.
+X Die mittlere Rendite von drei Tagen soll $1\,\%$ sein. Zwei Tage brachten $2\,\%$ und $-3\,\%$. Welche Rendite braucht der dritte Tag?
++ $4\,\%$
+- $2\,\%$
+- $1\,\%$
+! Die Summe muss $3\,\%$ sein: $3-2+3=4$.
+X Welche Rendite gehört zum Faktor $0{,}93$?
++ $-7\,\%$
+- $93\,\%$
+- $-93\,\%$
+! $0{,}93-1=-0{,}07$.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.1 1 :: Beispielkurse an drei Tagen: Jede Rendite bezieht sich auf den Kurs des Vortags (gestrichelt), nicht auf den Startkurs. Die Achse beginnt nicht bei $0$.
+TPL 1:t1 1:t2 1:t3 1:h1 1:h2 1:h3 1:h4
+
+== Varianz und Volatilität
+FROM 2 3
+HOOK Zwei Aktien bringen im Mittel gleich viel. Bei der einen schläfst du ruhig, bei der anderen nicht.
+GOAL Du berechnest Varianz und Standardabweichung von Renditen und rechnest die Volatilität aufs Jahr um.
+T Der Mittelwert sagt nichts darüber, wie stark die Renditen schwanken. Dafür nimmst du die **Varianz**: Abweichungen vom Mittelwert quadrieren, zusammenzählen und teilen. Die Wurzel daraus ist die **Standardabweichung**. Sie hat wieder die Einheit Prozent.
+T Womit teilen? Wie im Grundkurs: durch $n$, wenn du genau diese $n$ Daten beschreibst ($\sigma^2$). Durch **$n-1$**, wenn die Daten eine Stichprobe sind ($s^2$). Renditen sind eine Stichprobe aus dem Verhalten der Aktie, darum steht bei der Volatilität $n-1$.
+T Die **Volatilität** ist die Standardabweichung der Renditen für einen bestimmten Zeitraum. Sie ist ein Mass für die Schwankung und damit für das Risiko, und zwar in beide Richtungen: nach oben und nach unten.
+T Um aufs Jahr umzurechnen, nimmst du an, dass die Renditen der einzelnen Tage unabhängig sind. Dann addieren sich die **Varianzen**: Nach $T$ Tagen ist die Varianz $T$-mal so gross, die Standardabweichung also $\sqrt T$-mal. Ein Jahr hat rund $252$ Handelstage.
+K Abweichung, Quadrat, Summe, durch $n-1$, Wurzel.
+K Aufs Jahr: Tageswert mal $\sqrt{252}$, Monatswert mal $\sqrt{12}$.
+K Hohe Volatilität heisst grosse Schwankung, nicht Verlust.
+E Umrechnen :: Tagesvolatilität $1\,\%$: aufs Jahr $1\,\%\cdot\sqrt{252}\approx 15{,}9\,\%$.
+D Varianz $s^2$ :: Summe der quadrierten Abweichungen vom Mittelwert, geteilt durch $n-1$ (Stichprobe)
+D Standardabweichung $s$ :: Wurzel aus der Varianz
+D Volatilität :: Standardabweichung der Renditen, meistens auf ein Jahr umgerechnet
+D annualisieren :: auf ein Jahr umrechnen
+M Varianz der Stichprobe :: s^2=\frac{(r_1-\bar r)^2+(r_2-\bar r)^2+\ldots+(r_n-\bar r)^2}{n-1} :: Mit Teiler $n$ erhältst du $\sigma^2$ für genau diese Daten.
+M Jahresvolatilität :: \sigma_{\text{Jahr}}=s_{\text{Tag}}\cdot\sqrt{252}=s_{\text{Monat}}\cdot\sqrt{12} :: Annahme: unabhängige Renditen.
+B Vier Monatsrenditen :: Beispielzahlen in Prozent: $3$; $-1$; $2$; $0$. Berechne Standardabweichung (Teiler $n-1$) und Jahresvolatilität. :: $s\approx 1{,}83\,\%$, aufs Jahr etwa $6{,}32\,\%$
+B> Mittelwert. :: \bar r=\frac{3-1+2+0}{4}=1
+B> Abweichungen und Quadrate. :: 2,\,-2,\,1,\,-1\ \Rightarrow\ 4+4+1+1=10
+B> Varianz mit $n-1=3$. :: s^2=\frac{10}{3}\approx 3{,}33
+B> Wurzel. :: s\approx 1{,}83
+B> Mal $\sqrt{12}$. :: 1{,}826\cdot 3{,}464\approx 6{,}32
+S Varianz und Standardabweichung
+N Renditen $1$; $2$; $6$ (in Prozent): $\bar r=3$, Quadrate $4+1+9=14$. Mit Teiler $n-1=2$ ist $s^2=7$ und $s\approx$ **$2{,}65\,\%$**.
+N Mit Teiler $n=3$ wäre $\sigma^2=\frac{14}{3}\approx 4{,}67$. Schreib immer dazu, welchen Teiler du nimmst.
+Q# Renditen in Prozent: $-2$; $1$; $4$. Wie gross ist die Varianz mit Teiler $n-1$? :: 9 ! $\bar r=1$, Quadrate $9+0+9=18$, geteilt durch $2$.
+P# Renditen in Prozent: $0$; $2$; $4$; $6$. Wie gross ist die Varianz mit Teiler $n$? :: 5 ! $\bar r=3$, Quadrate $9+1+1+9=20$, geteilt durch $4$.
+P Was ist die Einheit der Standardabweichung von Renditen in Prozent?
++ Prozent
+- Prozent im Quadrat
+- keine, sie ist eine reine Anzahl
+! Durch die Wurzel kommt man zur Einheit der Daten zurück. Die Varianz hat die Einheit im Quadrat.
+S Volatilität aufs Jahr
+N Nach $4$ Monaten ist die Schwankung nicht $4$-mal so gross wie nach einem, sondern nur **$2$-mal**, denn $\sqrt4=2$. Gewinne und Verluste gleichen sich zum Teil aus.
+N Rückwärts teilst du: Jahresvolatilität $20\,\%$ gibt pro Tag $\frac{20\,\%}{\sqrt{252}}\approx 1{,}26\,\%$.
+Q# Die Monatsvolatilität ist $5\,\%$. Wie gross ist die Jahresvolatilität in Prozent (mit $\sqrt{12}$)? Runde auf 2 Dezimalen. :: 5*sqrt(12) ! $5\cdot 3{,}4641\approx 17{,}32$.
+P# Die Tagesvolatilität ist $1{,}2\,\%$. Wie gross ist die Volatilität über $25$ Handelstage in Prozent? :: 6 ! $1{,}2\cdot\sqrt{25}=6$.
+P Warum steht $\sqrt{252}$ und nicht $252$?
++ Bei unabhängigen Tagen addieren sich die Varianzen
+- Ein Jahr hat nur $\sqrt{252}$ Handelstage
+- Die Renditen sind in Prozent angegeben
+! Die Standardabweichung ist die Wurzel aus der Varianz.
+W Zwei Aktien können dieselbe mittlere Rendite und verschiedene Volatilität haben. :: Mittelwert und Streuung sind zwei verschiedene Dinge.
+W Mit Teiler $n-1$ ist die Varianz grösser als mit Teiler $n$ (wenn sie nicht null ist). :: Man teilt dieselbe Summe durch eine kleinere Zahl.
+F Hohe Volatilität bedeutet, dass der Kurs fällt. :: Sie misst Schwankungen in beide Richtungen.
+F Die Jahresvolatilität ist $12$-mal die Monatsvolatilität. :: Sie ist $\sqrt{12}$-mal so gross.
+C Die Standardabweichung der Renditen heisst in der Finanzwelt ___. :: Volatilität :: Das Wort bedeutet ungefähr «Flatterhaftigkeit».
+O Ordne die Schritte zur Jahresvolatilität aus Monatsrenditen :: Mittelwert berechnen :: Abweichungen quadrieren und addieren :: durch $n-1$ teilen :: Wurzel ziehen :: mit $\sqrt{12}$ multiplizieren
+Z Was misst die Volatilität?
++ wie stark die Renditen schwanken
+- wie hoch die mittlere Rendite ist
+- wie oft die Aktie gehandelt wird
+! Sie ist eine Standardabweichung.
+X Vier Renditen haben die Quadratsumme $48$ (Abweichungen vom Mittelwert). Wie gross ist $s$ mit Teiler $n-1$?
++ $4$
+- $16$
+- $3{,}46$
+! $\sqrt{\frac{48}{3}}=4$. Mit Teiler $4$ wäre es $3{,}46$.
+X Die Jahresvolatilität ist $24\,\%$. Wie gross ist sie für ein Vierteljahr?
++ $12\,\%$
+- $6\,\%$
+- $48\,\%$
+! Ein Viertel der Zeit: durch $\sqrt4=2$.
+X Alle Monatsrenditen eines Kontos sind genau $0{,}1\,\%$. Wie gross ist die Volatilität?
++ $0$
+- $0{,}1\,\%$
+- $1{,}2\,\%$
+! Ohne Schwankung sind alle Abweichungen null.
+X Welche Annahme steckt in der Umrechnung mit $\sqrt{252}$?
++ Die Tagesrenditen sind unabhängig
+- Die Tagesrenditen sind alle gleich
+- Die mittlere Rendite ist positiv
+! Nur dann darf man die Varianzen einfach addieren.
+FIG 2.0 intro :: Beispielzahlen: Beide Aktien bringen im Mittel $1\,\%$ pro Monat. Der Unterschied liegt darin, wie weit die Punkte von dieser Linie weg sind.
+FIG 2.2 0 :: Jeder Punkt ist eine Rendite. An jedem Abstand zum Mittelwert hängt ein Quadrat. Für $s^2$ zählst du die Flächen zusammen und teilst durch $n-1$.
+FIG 2.3 1
+TPL 2:t4
+TPL {"id": "tx", "title": "Volatilität von vier Renditen", "skill": "Standardabweichung mit n−1", "difficulty": 3, "text": "Monatsrenditen (in %): ${r1},\\ {r2},\\ {r3},\\ {r4}$. Berechne die Stichproben-Standardabweichung (auf 2 Dezimalen).", "params": [{"name": "m", "min": -1, "max": 2, "step": 1}, {"name": "a", "min": -3, "max": 3, "step": 1, "exclude": [0]}, {"name": "b", "min": -3, "max": 3, "step": 1, "exclude": [0]}, {"name": "c", "min": -3, "max": 3, "step": 1}], "derived": [{"name": "d", "expr": "-(a+b+c)"}, {"name": "r1", "expr": "m+a"}, {"name": "r2", "expr": "m+b"}, {"name": "r3", "expr": "m+c"}, {"name": "r4", "expr": "m+d"}, {"name": "S", "expr": "a^2+b^2+c^2+d^2"}, {"name": "V", "expr": "S/3"}, {"name": "s", "expr": "round(sqrt(S/3),2)"}], "constraints": ["abs(a+b+c) <= 4"], "answers": [{"label": "s in %", "kind": "number", "exprs": ["round(sqrt((a^2+b^2+c^2+(a+b+c)^2)/3),2)"], "vars": [], "display": "{s}"}], "hint": "Mittelwert, Abweichungen, Quadrate, durch $n-1 = 3$, Wurzel.", "steps": ["$\\bar r = \\frac{{r1} + ({r2}) + ({r3}) + ({r4})}{4} = {m}$", "Abweichungen: ${a},\\ {b},\\ {c},\\ {d}$", "Quadratsumme: ${S}$", "$s^2 = \\frac{{S}}{3} \\approx {=round(V,4)}$", "$s = \\sqrt{s^2} \\approx {s}\\,\\%$"]}
+TPL {"id": "tx", "title": "Tagesvolatilität annualisieren", "skill": "Annualisierung mit √252", "difficulty": 1, "text": "Die Tagesvolatilität einer Aktie beträgt ${s}\\,\\%$. Berechne die annualisierte Volatilität mit $\\sqrt{252}$ (auf 1 Dezimale).", "params": [{"name": "s", "min": 0.5, "max": 3, "step": 0.1}], "derived": [{"name": "f", "expr": "round(sqrt(252),3)"}, {"name": "J", "expr": "round(s*sqrt(252),1)"}], "constraints": [], "answers": [{"label": "Jahresvolatilität in %", "kind": "number", "exprs": ["round(s*sqrt(252),1)"], "vars": [], "display": "{J}"}], "hint": "Mit der Wurzel der Handelstage multiplizieren.", "steps": ["$\\sqrt{252} \\approx {f}$", "${s} \\cdot {f} \\approx {J}\\,\\%$"]}
+TPL {"id": "tx", "title": "Monatsvolatilität annualisieren", "skill": "Annualisierung mit √12", "difficulty": 1, "text": "Die Monatsvolatilität eines Fonds beträgt ${s}\\,\\%$. Berechne die Jahresvolatilität (auf 1 Dezimale).", "params": [{"name": "s", "min": 1, "max": 8, "step": 0.1}], "derived": [{"name": "f", "expr": "round(sqrt(12),3)"}, {"name": "J", "expr": "round(s*sqrt(12),1)"}], "constraints": [], "answers": [{"label": "Jahresvolatilität in %", "kind": "number", "exprs": ["round(s*sqrt(12),1)"], "vars": [], "display": "{J}"}], "hint": "12 Monate pro Jahr: Faktor $\\sqrt{12}$.", "steps": ["$\\sqrt{12} \\approx {f}$", "${s} \\cdot {f} \\approx {J}\\,\\%$"]}
+TPL {"id": "tx", "title": "Von der Jahres- zur Tagesvolatilität", "skill": "Annualisierung rückwärts", "difficulty": 3, "text": "Eine Aktie hat eine Jahresvolatilität von ${J}\\,\\%$. Wie gross ist die Tagesvolatilität (mit $\\sqrt{252}$, auf 2 Dezimalen)?", "params": [{"name": "J", "min": 10, "max": 45, "step": 1}], "derived": [{"name": "f", "expr": "round(sqrt(252),3)"}, {"name": "t", "expr": "round(J/sqrt(252),2)"}], "constraints": [], "answers": [{"label": "Tagesvolatilität in %", "kind": "number", "exprs": ["round(J/sqrt(252),2)"], "vars": [], "display": "{t}"}], "hint": "Umkehrung: durch $\\sqrt{252}$ teilen.", "steps": ["$\\sigma_{\\text{Jahr}} = \\sigma_{\\text{Tag}} \\cdot \\sqrt{252}$, also $\\sigma_{\\text{Tag}} = \\sigma_{\\text{Jahr}} / \\sqrt{252}$", "${J} / {f} \\approx {t}\\,\\%$"]}
+TPL 2:t9 2:h1 2:h2 2:h3 2:h4

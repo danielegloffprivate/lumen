@@ -1,0 +1,158 @@
+# Differentialgleichung, Lösung und Anfangsbedingung | 🧭
+SUM Was eine Differentialgleichung sagt, was eine Lösung ist und wie eine Anfangsbedingung aus vielen Lösungen eine auswählt.
+SRC Wikipedia – Gewöhnliche Differentialgleichung | https://de.wikipedia.org/wiki/Gew%C3%B6hnliche_Differentialgleichung
+LIC CC BY-SA 4.0
+
+== Gesucht ist eine Funktion
+FROM 1
+HOOK Bisher war die Lösung einer Gleichung eine Zahl. Jetzt ist sie eine ganze Funktion.
+GOAL Du erklärst, was eine Differentialgleichung ist und was eine Lösung davon ist.
+T Eine **Differentialgleichung** (kurz DGL) ist eine Gleichung, in der eine unbekannte Funktion und mindestens eine ihrer Ableitungen vorkommen. Beispiel: $y'=2y$. In Worten: Die Steigung ist an jeder Stelle doppelt so gross wie der Funktionswert.
+T Eine **Lösung** ist eine Funktion, die die Gleichung auf einem ganzen Intervall erfüllt, also für jedes $x$ darin. Eine einzelne Stelle genügt nicht.
+T Eine DGL hat meistens unendlich viele Lösungen. Zu $y'=2x$ gehören alle Stammfunktionen von $2x$, also $y=x^2+C$. Die Form mit der freien Konstante $C$ heisst **allgemeine Lösung**.
+T Die **Ordnung** ist die höchste Ableitung, die vorkommt. $y'=2y$ hat Ordnung $1$, $y''=-9y$ hat Ordnung $2$.
+K Gesucht ist eine Funktion, nicht eine Zahl.
+K Eine Lösung passt für jedes $x$ im Intervall.
+K Die allgemeine Lösung enthält eine freie Konstante $C$.
+E Physik :: Beschleunigung ist die Ableitung der Geschwindigkeit. $v'(t)=9{,}81$ ist deshalb eine DGL für $v(t)$.
+D Differentialgleichung :: Gleichung mit einer unbekannten Funktion und mindestens einer ihrer Ableitungen
+D Lösung einer DGL :: Funktion, die die Gleichung für jedes $x$ eines Intervalls erfüllt
+D allgemeine Lösung :: Form mit freier Konstante, die alle Lösungen zusammenfasst
+D Ordnung :: höchste Ableitung, die in der DGL vorkommt
+M DGL erster Ordnung :: y'=f(x,y) :: Aus $x$ und $y$ folgt die Steigung $y'$.
+M Nur $x$ auf der rechten Seite :: y'=f(x)\ \Rightarrow\ y=F(x)+C :: $F$ ist eine Stammfunktion von $f$.
+S Die Gleichung in Worte fassen
+N $y'$ ist die Steigung, $y$ ist die Höhe. $y'=-3y$ heisst: Die Steigung ist das $-3$-Fache der Höhe. Wo $y$ positiv ist, fällt der Graph.
+N Es dürfen auch beide Grössen vorkommen: Bei $y'=x+y$ hängt die Steigung vom Ort **und** von der Höhe ab.
+Q Was sagt die DGL $y'=5$?
++ Die Steigung ist überall $5$
+- Der Funktionswert ist überall $5$
+- Die Steigung ist bei $x=5$ null
+! $y'$ steht für die Steigung. Sie hängt hier weder von $x$ noch von $y$ ab.
+P# Eine Lösung von $y'=x+y$ geht durch den Punkt $(2 \mid 3)$. Welche Steigung hat sie dort? :: 5 ! $y'=2+3=5$.
+P Welche Ordnung hat die DGL $y''+4y'=x^3$?
++ Ordnung $2$
+- Ordnung $3$
+- Ordnung $1$
+! Es zählt die höchste Ableitung $y''$, nicht die höchste Potenz.
+S Viele Lösungen, eine Form
+N Steht rechts nur $x$, genügt Integrieren. $y'=6x^2$ gibt $y=2x^3+C$. Jedes $C$ liefert eine andere Kurve, alle sind **senkrecht verschoben**.
+N Bei $y'=y$ hilft das nicht, denn rechts steht die gesuchte Funktion selbst. Du kennst aber eine Funktion, die ihre eigene Ableitung ist: $e^x$. Auch $C\,e^x$ erfüllt $y'=y$.
+Q Welche Funktion ist eine Lösung von $y'=y$?
++ $y=7e^x$
+- $y=e^x+7$
+- $y=e^{7x}$
+! $(7e^x)'=7e^x$. Dagegen ist $(e^x+7)'=e^x\neq e^x+7$ und $(e^{7x})'=7e^{7x}$.
+P Wie lautet die allgemeine Lösung von $y'=\cos x$?
++ $y=\sin x+C$
+- $y=-\sin x+C$
+- $y=C\sin x$
+! Die Ableitung von $\sin x$ ist $\cos x$, und eine Konstante fällt beim Ableiten weg.
+G Eine Stammfunktion von $4x$ ist ___ mal $x^2$. :: 2 | zwei :: Was muss vor $x^2$ stehen, damit beim Ableiten $4x$ entsteht? ! $(2x^2)'=4x$. Die allgemeine Lösung von $y'=4x$ ist also $y=2x^2+C$.
+W $y=x^2+10$ ist eine Lösung von $y'=2x$. :: Die Ableitung ist $2x$, für jedes $x$.
+W Die konstante Funktion $y=0$ ist eine Lösung von $y'=2y$. :: Links steht $0$ und rechts $2\cdot 0=0$.
+F Eine Lösung muss die DGL nur an einer Stelle erfüllen. :: Sie muss für jedes $x$ im Intervall stimmen.
+F Die Lösung einer DGL ist immer eine Zahl. :: Gesucht ist eine Funktion.
+F Alle Lösungen von $y'=y$ sind senkrecht verschobene Kopien von $e^x$. :: Sie heissen $C\,e^x$. Das $C$ streckt die Kurve, statt sie zu verschieben.
+C Eine Gleichung für eine Funktion, in der auch eine Ableitung vorkommt, heisst ___. :: Differentialgleichung | DGL :: Das Wort steckt im Begriff Differentialrechnung.
+Z Was ist die Ordnung einer DGL?
++ die höchste vorkommende Ableitung
+- die höchste vorkommende Potenz von $x$
+- die Anzahl der Lösungen
+! $y''$ bedeutet Ordnung $2$, auch wenn $x^5$ vorkommt.
+X Welche Gleichung ist eine Differentialgleichung?
++ $y'-3y=x$
+- $y^2-3y=x$
+- $y=3x^2+x$
+! Nur dort kommt eine Ableitung der gesuchten Funktion vor.
+X Was bedeutet $y'=-2y$ für einen Punkt mit $y=4$?
++ Die Kurve fällt dort mit Steigung $-8$
+- Die Kurve steigt dort mit Steigung $8$
+- Die Kurve hat dort Steigung $-2$
+! Einsetzen: $y'=-2\cdot 4=-8$.
+X Welche Form hat die allgemeine Lösung von $y'=3x^2$?
++ $y=x^3+C$
+- $y=6x+C$
+- $y=C\,x^3$
+! $x^3$ ist eine Stammfunktion von $3x^2$. Ableiten statt integrieren gäbe $6x$.
+X Warum gibt es zu $y'=2x$ unendlich viele Lösungen?
++ Eine Konstante fällt beim Ableiten weg
+- Man darf für $x$ jede Zahl einsetzen
+- Die Gleichung ist zweiten Grades
+! $x^2+1$, $x^2-5$ und $x^2+100$ haben alle die Ableitung $2x$.
+FIG 1.1 1 :: Vier Lösungen von $y'=y$ mit $C=2$, $1$, $\frac12$ und $-1$. Die kurzen Strichlein zeigen an jedem Ort die Steigung, die die Gleichung verlangt.
+
+== Die Anfangsbedingung wählt eine Lösung aus
+FROM 1
+HOOK Die DGL sagt, wie sich etwas ändert. Wo es beginnt, musst du dazu wissen.
+GOAL Du bestimmst mit einer Anfangsbedingung die Konstante und damit die eine passende Lösung.
+T Eine **Anfangsbedingung** gibt den Wert der Funktion an einer Stelle vor, zum Beispiel $y(0)=3$. Ihr Graph muss dann durch den Punkt $(0 \mid 3)$ gehen.
+T DGL und Anfangsbedingung zusammen heissen **Anfangswertproblem** (kurz AWP). Du löst es in zwei Schritten: allgemeine Lösung suchen, dann den Punkt einsetzen und $C$ ausrechnen. Das Ergebnis heisst **spezielle Lösung**.
+T Eine DGL zweiter Ordnung hat zwei freie Konstanten. Darum braucht sie zwei Angaben, zum Beispiel den Startwert $y(0)$ und die Startsteigung $y'(0)$. In der Physik sind das Ort und Geschwindigkeit am Anfang.
+K DGL: Regel für die Änderung. Anfangsbedingung: der Startpunkt.
+K So viele Bedingungen, wie die Ordnung angibt.
+K $y(2)=5$ heisst: Für $x=2$ ist $y=5$.
+E Zwei Startpunkte :: $y'=y$ mit $y(0)=3$ gibt $y=3e^x$. Mit $y(0)=-2$ gibt dieselbe DGL $y=-2e^x$.
+D Anfangsbedingung :: vorgegebener Wert der gesuchten Funktion an einer bestimmten Stelle
+D Anfangswertproblem :: Differentialgleichung zusammen mit ihrer Anfangsbedingung
+D spezielle Lösung :: einzelne Lösung mit festem Wert für die Konstante
+M Anfangswertproblem :: y'=f(x,y),\quad y(x_0)=y_0 :: Der Graph muss durch den Punkt $(x_0 \mid y_0)$ gehen.
+B Konstante bestimmen :: Löse $y'=6x$ mit $y(2)=5$. :: $y=3x^2-7$
+B> Allgemeine Lösung durch Integrieren. :: y=3x^2+C
+B> $x=2$ und $y=5$ einsetzen. :: 5=3\cdot 2^2+C
+B> Nach $C$ auflösen. :: C=5-12=-7
+B> Lösung aufschreiben. :: y=3x^2-7
+S Einen Punkt einsetzen
+N Die allgemeine Lösung von $y'=y$ ist $y=C\,e^x$. Aus $y(0)=4$ folgt $4=C\cdot e^0=C$. Die **spezielle Lösung** ist $y=4e^x$.
+N Liegt der Punkt nicht bei $0$, rechnest du gleich. $y'=4$ gibt $y=4x+C$. Mit $y(3)=10$ ist $10=12+C$, also $C=-2$.
+Q# Löse $y'=2x$ mit $y(3)=4$. Wie gross ist $C$ in $y=x^2+C$? :: -5 ! $4=9+C$, also $C=-5$.
+P# Löse $y'=3x^2$ mit $y(1)=6$. Gib $y$ als Ausdruck in $x$ an. :: x^3+5 ! $y=x^3+C$ und $6=1+C$.
+P Welche Lösung von $y'=y$ geht durch $(0 \mid -2)$?
++ $y=-2e^x$
+- $y=e^x-2$
+- $y=e^{-2x}$
+! $y=Ce^x$ mit $C=-2$. $e^x-2$ geht zwar durch $(0\mid -1)$, ist aber gar keine Lösung.
+S Zweite Ordnung: zwei Bedingungen
+N Ein Auto bremst: $s''=-4$ mit $s(0)=0$ und $s'(0)=20$. Einmal integrieren: $s'=-4t+C_1$, und $s'(0)=20$ gibt **$C_1=20$**.
+N Nochmals integrieren: $s=-2t^2+20t+C_2$, und $s(0)=0$ gibt **$C_2=0$**. Das Auto steht, wenn $s'=0$ ist, also nach $5$ Sekunden.
+Q# $y''=6$, $y(0)=1$ und $y'(0)=2$. Wie gross ist $y(1)$? :: 6 ! $y'=6x+2$ und $y=3x^2+2x+1$, also $y(1)=3+2+1=6$.
+P Wie viele Bedingungen braucht es, um bei einer DGL 2. Ordnung eine einzige Lösung festzulegen?
++ zwei
+- eine
+- drei
+! Zweimal Integrieren bringt zwei Konstanten.
+P# Ein Auto fährt $30\ \mathrm{m/s}$ und bremst mit $s''=-5$ (in $\mathrm{m/s^2}$), $s(0)=0$. Wie viele Meter braucht es bis zum Stillstand? :: 90 ! $s'=30-5t=0$ bei $t=6$. $s(6)=30\cdot 6-2{,}5\cdot 36=90$.
+W Dieselbe DGL kann mit verschiedenen Startwerten verschiedene Lösungen haben. :: Jeder Startwert gibt ein anderes $C$.
+W $y(0)=7$ bedeutet, dass der Graph durch $(0 \mid 7)$ geht. :: Zuerst steht die Stelle, dann der Wert.
+F Eine Anfangsbedingung muss immer bei $x=0$ liegen. :: Auch $y(3)=10$ ist möglich.
+F Bei $y=C\,e^{2x}$ mit $y(0)=5$ ist $C=5e^2$. :: $e^{2\cdot 0}=1$, also $C=5$.
+C Differentialgleichung und Anfangsbedingung zusammen heissen ___. :: Anfangswertproblem | AWP :: Gesucht ist die Lösung, die an einer gegebenen Stelle startet.
+O Ordne die Schritte beim Lösen eines Anfangswertproblems :: allgemeine Lösung mit $C$ bestimmen :: den gegebenen Punkt einsetzen :: nach $C$ auflösen :: spezielle Lösung aufschreiben
+Z Was legt die Anfangsbedingung $y(1)=4$ fest?
++ einen Punkt der Lösungskurve
+- die Steigung bei $x=1$
+- die Ordnung der Gleichung
+! Für die Steigung bräuchte es eine Angabe zu $y'(1)$.
+X Löse $y'=2$ mit $y(1)=5$.
++ $y=2x+3$
+- $y=2x+5$
+- $y=5x+2$
+! $5=2\cdot 1+C$ gibt $C=3$.
+X $y=C\,e^{-x}$ ist die allgemeine Lösung einer DGL. Welches $C$ gehört zu $y(0)=8$?
++ $C=8$
+- $C=-8$
+- $C=8e$
+! $e^{-0}=1$.
+X Welche Angaben passen zu $s''=-9{,}81$, damit genau eine Bewegung festliegt?
++ Starthöhe und Startgeschwindigkeit
+- nur die Starthöhe
+- nur die Masse des Körpers
+! Zweite Ordnung verlangt zwei Bedingungen.
+X Löse $y'=4x$ mit $y(0)=-1$. Wie gross ist $y(2)$?
++ $7$
+- $8$
+- $15$
+! $y=2x^2-1$, also $y(2)=8-1=7$.
+FIG 1.0 intro
+FIG 1.2 0 :: Der Startwert $y(0)=1$ ist ein Punkt. Von allen Kurven $C\,e^x$ geht nur eine hindurch: $y=e^x$.
+TPL 1:t1 1:t2 1:t3 1:t5 1:t4 1:h1 1:h2 1:h3 1:h4

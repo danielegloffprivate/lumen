@@ -1,0 +1,179 @@
+# Das Horner-Schema | 🪜
+SUM Polynome mit dem Horner-Schema auswerten, durch Linearfaktoren teilen, faktorisieren und die Ableitung berechnen.
+SRC Wikipedia – Horner-Schema | https://de.wikipedia.org/wiki/Horner-Schema
+LIC CC BY-SA 4.0
+
+== Werte berechnen und Linearfaktoren abspalten
+FROM 1
+HOOK $2x^4-4x^3-5x^2+7x+11$ bei $x=5$: Mit einem Trick brauchst du nur viermal «mal $5$» und viermal «plus».
+GOAL Du berechnest Polynomwerte mit dem Horner-Schema und zerlegst Polynome in Faktoren.
+T Ein Polynom lässt sich durch Ausklammern umschreiben: $2x^3+3x^2-4x+5=\bigl((2x+3)x-4\bigr)x+5$. So kommt **keine einzige Potenz** mehr vor. Du rechnest von innen nach aussen: mal $x$, dann die nächste Zahl dazu.
+T Das **Horner-Schema** schreibt das als Tabelle. In die erste Zeile kommen alle Koeffizienten. Den ersten ziehst du nach unten. Dann immer: Ergebnis mal $x_0$ unter die nächste Zahl schreiben, addieren. Die letzte Zahl ist $p(x_0)$.
+T Fehlt eine Potenz, schreibst du dort eine **$0$**. Sonst verrutscht alles.
+T Die Ergebniszeile kann noch mehr: Ihre Zahlen ohne die letzte sind die Koeffizienten des Quotienten bei der Division durch $(x-x_0)$. Die letzte Zahl ist der Rest. Ist der Rest $0$, ist $x_0$ eine **Nullstelle** und $(x-x_0)$ ein Faktor von $p$.
+K Immer: mal $x_0$, dann die nächste Zahl dazu.
+K Fehlende Potenz: Koeffizient $0$.
+K Rest $0$: $p(x)=(x-x_0)\cdot q(x)$.
+E Schnell gerechnet :: $p(x)=2x^3+3x^2-4x+5$ bei $x=2$: $2\to 2\cdot 2+3=7\to 7\cdot 2-4=10\to 10\cdot 2+5=25$. Also $p(2)=25$.
+D Horner-Schema :: Rechenschema, das ein Polynom nur mit Multiplizieren und Addieren auswertet
+D Koeffizienten :: Zahlen vor den Potenzen von $x$, auch die Zahl ohne $x$
+D Linearfaktor :: Faktor der Form $(x-x_0)$
+D Quotientenpolynom $q(x)$ :: Ergebnis der Division durch den Linearfaktor, mit einem Grad weniger
+M Horner-Schritt :: b_{\text{neu}}=b_{\text{alt}}\cdot x_0+a_{\text{nächster}} :: $a$ sind die Koeffizienten von $p$, $b$ die Zahlen der Ergebniszeile.
+M Division mit Rest :: p(x)=(x-x_0)\cdot q(x)+p(x_0) :: Für $p(x_0)=0$ geht die Division auf.
+B Faktorisieren :: $p(x)=x^3-2x^2-5x+6$ hat die Nullstelle $1$. Zerlege $p$ ganz in Linearfaktoren. :: $p(x)=(x-1)(x-3)(x+2)$
+B> Horner mit $x_0=1$: Koeffizienten $1,-2,-5,6$. :: 1\ \to\ 1-2=-1\ \to\ -1-5=-6\ \to\ -6+6=0
+B> Rest $0$, Quotient ablesen. :: q(x)=x^2-x-6
+B> Quadratische Gleichung lösen. :: x^2-x-6=0\ \Rightarrow\ x=3\ \text{oder}\ x=-2
+B> Alles zusammensetzen. :: p(x)=(x-1)(x-3)(x+2)
+S Einen Wert berechnen
+N $p(x)=x^3-4x+1$ bei $x_0=3$. Es fehlt $x^2$, also Koeffizienten $1,\mathbf 0,-4,1$. Ergebniszeile: $1$, $3$, $5$, **$16$**. Also $p(3)=16$.
+N Kontrolle direkt: $27-12+1=16$.
+Q# Berechne mit dem Horner-Schema $p(2)$ für $p(x)=3x^3-5x^2+x+4$. :: 10 ! Ergebniszeile $3$, $1$, $3$, $10$.
+P# Berechne mit dem Horner-Schema $p(-1)$ für $p(x)=2x^3+x^2-3x+6$. :: 8 ! Ergebniszeile $2$, $-1$, $-2$, $8$.
+P Welche Zahlen gehören für $x^4-3x^2+7$ in die erste Zeile?
++ $1,\ 0,\ -3,\ 0,\ 7$
+- $1,\ -3,\ 7$
+- $4,\ 2,\ 0$
+! Für $x^3$ und $x$ steht je eine $0$.
+S Dividieren
+N $(x^2+5x-14):(x-2)$: Ergebniszeile mit $x_0=2$ ist $1,7,0$. Also Quotient **$x+7$**, Rest $0$.
+N Achte auf das Vorzeichen: Bei $(x+3)$ ist $x_0=-3$, denn $x+3=x-(-3)$.
+Q Welches $x_0$ setzt du für die Division durch $(x+4)$ ein?
++ $-4$
+- $4$
+- $\frac14$
+! $x+4=0$ für $x=-4$.
+P# Welcher Rest bleibt bei $(x^3-2x+5):(x-2)$? :: 9 ! Ergebniszeile $1$, $2$, $2$, $9$.
+P Die Ergebniszeile für $x_0=3$ ist $2,\ 1,\ -4,\ 0$. Was ist der Quotient?
++ $2x^2+x-4$
+- $2x^3+x^2-4x$
+- $2x+1$
+! Ein Grad weniger als das Ausgangspolynom, der Rest ist $0$.
+S In Faktoren zerlegen
+N Ist eine Nullstelle bekannt, spaltest du sie mit Horner ab und suchst die Nullstellen des **Quotienten**. Beim Grad $2$ hilft die Lösungsformel.
+N Die erste Nullstelle findest du oft durch Probieren: Sind alle Koeffizienten ganz und steht vorn $1$, teilt jede ganzzahlige Nullstelle die Zahl ohne $x$.
+Q $p(2)=0$. Was folgt daraus?
++ $(x-2)$ ist ein Faktor von $p$
+- $(x+2)$ ist ein Faktor von $p$
+- $p$ hat den Grad $2$
+! Der Rest bei der Division durch $(x-2)$ ist $p(2)=0$.
+P# $p(x)=x^3-7x+6$ hat die Nullstellen $1$ und $2$. Wie gross ist die dritte? :: -3 ! Durch $(x-1)$: $x^2+x-6=(x-2)(x+3)$.
+P Wie lautet $x^3-3x^2-4x+12$ in Faktoren, wenn $3$ eine Nullstelle ist?
++ $(x-3)(x-2)(x+2)$
+- $(x-3)(x-2)^2$
+- $(x+3)(x-2)(x+2)$
+! Horner mit $3$: $1$, $0$, $-4$, $0$, also Quotient $x^2-4$.
+W Die letzte Zahl der Ergebniszeile ist $p(x_0)$. :: Sie ist auch der Rest der Division durch $(x-x_0)$.
+W Mit dem Horner-Schema braucht man für Grad $4$ nur vier Multiplikationen. :: Pro Schritt eine.
+F Fehlende Potenzen darf man im Schema weglassen. :: Dort steht eine $0$, sonst stimmen die Stellen nicht.
+F Ist $p(5)=3$, dann ist $(x-5)$ ein Faktor von $p$. :: Der Rest ist $3$, die Division geht nicht auf.
+C Ein Faktor der Form $(x-x_0)$ heisst ___. :: Linearfaktor :: $x$ kommt darin nur in der ersten Potenz vor.
+O Ordne einen Durchlauf im Horner-Schema :: Koeffizienten mit Nullen für fehlende Potenzen aufschreiben :: ersten Koeffizienten nach unten ziehen :: Ergebnis mit $x_0$ multiplizieren und zur nächsten Zahl addieren :: letzte Zahl als $p(x_0)$ ablesen
+Z Was macht man im Horner-Schema in jedem Schritt?
++ mit $x_0$ multiplizieren, dann addieren
+- addieren, dann mit $x_0$ multiplizieren
+- mit $x_0$ potenzieren, dann addieren
+! Genau diese Reihenfolge entsteht durch das Ausklammern.
+X Was ist $p(3)$ für $p(x)=x^3-2x^2-4$?
++ $5$
+- $-1$
+- $23$
+! Mit der Null für $x$: $1$, $1$, $3$, $5$.
+X $(x^2-x-12):(x-4)$ ergibt
++ $x+3$
+- $x-3$
+- $x+4$
+! Ergebniszeile $1$, $3$, $0$.
+X Welche Zahl ist sicher eine Nullstelle, wenn die Ergebniszeile für $x_0=-2$ mit $0$ endet?
++ $-2$
+- $2$
+- $0$
+! Die letzte Zahl ist $p(-2)$.
+X Welchen Wert hat $(x-1)(x+1)(x-5)$ bei $x=5$?
++ $0$
+- $24$
+- $5$
+! Der Faktor $(x-5)$ wird null.
+FIG 1.0 intro
+FIG 1.1 0
+TPL {"id": "tx", "title": "Funktionswert mit Horner", "skill": "p(x0) berechnen", "difficulty": 1, "text": "Berechne mit dem Horner-Schema $p({s})$ für $p(x) = {a:c}x^3 {b:c+}x^2 {c:c+}x {d:+}$.", "params": [{"name": "a", "min": 1, "max": 3, "step": 1}, {"name": "b", "min": -5, "max": 5, "step": 1, "exclude": [0]}, {"name": "c", "min": -6, "max": 6, "step": 1, "exclude": [0]}, {"name": "d", "min": -9, "max": 9, "step": 1, "exclude": [0]}, {"name": "s", "min": -3, "max": 3, "step": 1, "exclude": [0, 1]}], "derived": [{"name": "q1", "expr": "a*s+b"}, {"name": "q0", "expr": "q1*s+c"}, {"name": "r", "expr": "q0*s+d"}], "constraints": [], "answers": [{"label": "p", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}"}], "hint": "Koeffizienten $a, b, c, d$ eintragen und den ersten herunterholen.", "steps": ["Koeffizientenzeile: ${a},\\ {b},\\ {c},\\ {d}$; $x_0 = {s}$.", "Herunterholen: ${a}$.", "${b} + {a} \\cdot ({s}) = {q1}$", "${c} {q1:+} \\cdot ({s}) = {q0}$", "${d} {q0:+} \\cdot ({s}) = {r}$, also $p({s}) = {r}$."]}
+TPL 1:t2
+TPL {"id": "tx", "title": "Division mit Rest (fehlender Term)", "skill": "Division durch (x - x0)", "difficulty": 2, "text": "Berechne $({a:c}x^3 {c:c+}x {d:+}) : (x {m:+})$. Gib den Rest an.", "params": [{"name": "a", "min": 1, "max": 5, "step": 1}, {"name": "c", "min": -9, "max": 9, "step": 1, "exclude": [0]}, {"name": "d", "min": -9, "max": 9, "step": 1, "exclude": [0]}, {"name": "s", "min": -3, "max": 3, "step": 1, "exclude": [0]}], "derived": [{"name": "m", "expr": "-s"}, {"name": "q1", "expr": "a*s"}, {"name": "q0", "expr": "q1*s+c"}, {"name": "r", "expr": "q0*s+d"}], "constraints": ["r != 0", "q0 != 0"], "answers": [{"label": "Rest", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}"}], "hint": "Der $x^2$-Term fehlt: trage eine $0$ ein. $x_0 = {s}$.", "steps": ["Koeffizientenzeile: ${a},\\ 0,\\ {c},\\ {d}$; $x_0 = {s}$.", "Herunterholen: ${a}$. Dann $0 + {a} \\cdot ({s}) = {q1}$.", "${c} {q1:+} \\cdot ({s}) = {q0}$", "${d} {q0:+} \\cdot ({s}) = {r}$", "Ergebnis: ${a:c}x^2 {q1:c+}x {q0:+}$ Rest ${r}$."]}
+TPL 1:t5
+TPL {"id": "tx", "title": "Ist das eine Nullstelle?", "skill": "p(x0) berechnen", "difficulty": 2, "text": "Berechne $p({s})$ für $p(x) = x^4 {c:c+}x^2 {d:c+}x {e:+}$. Ist ${s}$ eine Nullstelle?", "params": [{"name": "c", "min": -6, "max": 6, "step": 1, "exclude": [0]}, {"name": "d", "min": -6, "max": 6, "step": 1, "exclude": [0]}, {"name": "e", "min": -9, "max": 9, "step": 1, "exclude": [0]}, {"name": "s", "min": -2, "max": 2, "step": 1, "exclude": [0]}], "derived": [{"name": "q2", "expr": "s"}, {"name": "q1", "expr": "q2*s+c"}, {"name": "q0", "expr": "q1*s+d"}, {"name": "r", "expr": "q0*s+e"}], "constraints": [], "answers": [{"label": "p", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}"}], "hint": "Der $x^3$-Term fehlt: Koeffizientenzeile $1,\\ 0,\\ {c},\\ {d},\\ {e}$.", "steps": ["Koeffizientenzeile: $1,\\ 0,\\ {c},\\ {d},\\ {e}$; $x_0 = {s}$.", "$1$; $0 + 1 \\cdot ({s}) = {q2}$", "${c} {q2:+} \\cdot ({s}) = {q1}$", "${d} {q1:+} \\cdot ({s}) = {q0}$", "${e} {q0:+} \\cdot ({s}) = {r}$. Also $p({s}) = {r}$; nur bei $0$ ist ${s}$ eine Nullstelle."]}
+TPL 1:h1
+
+== Die Ableitung mit dem doppelten Schema
+FROM 1
+HOOK Die Ergebniszeile wegzuwerfen wäre schade. Ein zweiter Durchlauf verrät die Steigung.
+GOAL Du berechnest $p'(x_0)$ mit dem doppelten Horner-Schema und bestimmst Tangenten.
+T Aus dem ersten Durchlauf weisst du: $p(x)=(x-x_0)\,q(x)+p(x_0)$. Leite das mit der Produktregel ab: $p'(x)=q(x)+(x-x_0)\,q'(x)$.
+T Setz $x=x_0$ ein. Der zweite Teil fällt weg, und es bleibt $p'(x_0)=q(x_0)$. Die **Ableitung ist also der Wert des Quotienten** an derselben Stelle.
+T Und $q$ steht schon da: Es ist die Ergebniszeile ohne die letzte Zahl. Lass also das Horner-Schema mit dieser Zeile und demselben $x_0$ nochmals laufen. Das heisst **doppeltes Horner-Schema**.
+T Mit Wert und Steigung hast du die **Tangente** in $x_0$: $t(x)=p(x_0)+p'(x_0)\,(x-x_0)$.
+K Erster Durchlauf: $p(x_0)$. Zweiter Durchlauf: $p'(x_0)$.
+K Im zweiten Durchlauf fehlt die letzte Zahl.
+K Beide Male dasselbe $x_0$.
+E Beispiel :: $p(x)=x^3-4x+1$, $x_0=3$: erste Zeile $1,3,5,16$, zweite $1,6,23$. Also $p(3)=16$ und $p'(3)=23$.
+D doppeltes Horner-Schema :: zweimal hintereinander ausgeführtes Schema mit demselben $x_0$; liefert Wert und Ableitung
+D Tangente :: Gerade durch den Punkt des Graphen mit der Steigung $p'(x_0)$
+D doppelte Nullstelle :: Nullstelle, an der auch die Ableitung null ist; der Graph berührt dort die $x$-Achse
+M Ableitung als Wert des Quotienten :: p'(x_0)=q(x_0) :: $q$ ist der Quotient von $p(x):(x-x_0)$.
+M Tangente :: t(x)=p(x_0)+p'(x_0)\,(x-x_0) :: Achsenabschnitt: $p(x_0)-p'(x_0)\,x_0$.
+B Wert, Steigung und Tangente :: Bestimme die Tangente an $p(x)=x^3-3x^2+2x+5$ bei $x_0=2$. :: $t(x)=2x+1$
+B> Erster Durchlauf mit $1,-3,2,5$. :: 1,\ -1,\ 0,\ 5\ \Rightarrow\ p(2)=5
+B> Zweiter Durchlauf mit $1,-1,0$. :: 1,\ 1,\ 2\ \Rightarrow\ p'(2)=2
+B> Tangente aufstellen. :: t(x)=5+2\,(x-2)=2x+1
+S Der zweite Durchlauf
+N $p(x)=2x^3-x^2+4$ bei $x_0=1$: Koeffizienten $2,-1,0,4$. Erster Durchlauf $2,1,1,5$. Zweiter Durchlauf mit $2,1,1$: $2,3,4$. Also **$p'(1)=4$**.
+N Kontrolle mit der Ableitungsregel: $p'(x)=6x^2-2x$ und $p'(1)=4$.
+Q# Der erste Durchlauf für $x_0=2$ hat die Ergebniszeile $1,\ 3,\ 5,\ 7$. Wie gross ist $p'(2)$? :: 15 ! Zweiter Durchlauf mit $1,3,5$: $1$, $5$, $15$.
+P# Berechne mit dem doppelten Horner-Schema $p'(1)$ für $p(x)=x^3+2x^2-5x+3$. :: 2 ! Erste Zeile $1,3,-2,1$, zweite $1,4,2$.
+P Welche Zahl lässt man beim zweiten Durchlauf weg?
++ die letzte Zahl der ersten Ergebniszeile
+- die erste Zahl der ersten Ergebniszeile
+- keine, man nimmt die ganze Ergebniszeile
+! Die letzte Zahl ist der Rest $p(x_0)$ und gehört nicht zum Quotienten.
+S Tangente und Berührpunkt
+N Ist $p(x_0)=5$ und $p'(x_0)=-3$ bei $x_0=2$, lautet die Tangente $5-3(x-2)=$ **$-3x+11$**.
+N Enden beide Durchläufe mit $0$, ist $x_0$ mindestens eine doppelte Nullstelle. Der Graph berührt dort die $x$-Achse, und $(x-x_0)^2$ ist ein Faktor von $p$.
+Q $p(1)=4$ und $p'(1)=3$. Welche Tangente gehört dazu?
++ $t(x)=3x+1$
+- $t(x)=3x+4$
+- $t(x)=4x+3$
+! $4+3(x-1)=3x+1$.
+P# $p(x)=x^3-3x+2$ berührt die $x$-Achse bei $x_0=1$. Wie gross ist $p'(1)$? :: 0 ! Erste Zeile $1,1,-2,0$, zweite $1,2,0$.
+P# Die Tangente in $x_0=2$ hat die Steigung $5$, und $p(2)=3$. Wie gross ist der Achsenabschnitt der Tangente? :: -7 ! $3-5\cdot 2=-7$.
+W Das doppelte Horner-Schema liefert $p(x_0)$ und $p'(x_0)$. :: Erster und zweiter Durchlauf.
+W Für $x\ne x_0$ gilt $q(x)=\frac{p(x)-p(x_0)}{x-x_0}$. :: Das ist die Sekantensteigung. Für $x\to x_0$ wird daraus die Ableitung.
+F Im zweiten Durchlauf nimmt man $2x_0$ statt $x_0$. :: Die Stelle bleibt dieselbe.
+F Das Quotientenpolynom $q$ ist die Ableitungsfunktion von $p$. :: Nur an der Stelle $x_0$ haben beide denselben Wert.
+C Die Gerade, die den Graphen in einem Punkt berührt und dort dieselbe Steigung hat, heisst ___. :: Tangente :: Ihre Steigung ist die Ableitung.
+Z Warum gilt $p'(x_0)=q(x_0)$?
++ Der Summand mit $(x-x_0)$ wird bei $x_0$ null
+- Der Rest $p(x_0)$ ist immer null
+- $q$ hat denselben Grad wie $p$
+! $p'(x)=q(x)+(x-x_0)\,q'(x)$.
+X Erster Durchlauf bei $x_0=-1$: $2,\ -5,\ 4,\ 1$. Wie gross ist $p'(-1)$?
++ $11$
+- $1$
+- $-3$
+! Zweiter Durchlauf mit $2,-5,4$: $2$, $-7$, $11$.
+X Beide Durchläufe enden mit $0$. Was heisst das für den Graphen?
++ Er berührt die $x$-Achse in $x_0$
+- Er schneidet die $y$-Achse in $x_0$
+- Er ist überall waagrecht
+! Wert null und Steigung null.
+X $p(x)=x^2-6x+10$, $x_0=3$. Welche Tangente ergibt sich?
++ $t(x)=1$
+- $t(x)=x-2$
+- $t(x)=3x+1$
+! $p(3)=1$ und $p'(3)=0$, also eine waagrechte Gerade.
+X Wie viele Zahlen hat die Startzeile des zweiten Durchlaufs bei einem Polynom vom Grad $4$?
++ $4$
+- $5$
+- $3$
+! Der Quotient hat Grad $3$, also vier Koeffizienten.
+FIG 1.2 0
+TPL 1:t4 1:h2 1:h3 1:h4

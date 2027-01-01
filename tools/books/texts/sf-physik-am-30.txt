@@ -1,0 +1,254 @@
+# Lineare Differentialgleichungen erster Ordnung lösen | 🧮
+SUM Homogene und inhomogene lineare Differentialgleichungen erster Ordnung mit konstanten und veränderlichen Koeffizienten in einem Intervall lösen.
+SRC Wikipedia – Variation der Konstanten | https://de.wikipedia.org/wiki/Variation_der_Konstanten
+SRC Wikipedia – Lineare gewöhnliche Differentialgleichung | https://de.wikipedia.org/wiki/Lineare_gew%C3%B6hnliche_Differentialgleichung
+SRC Wikipedia – Trennung der Veränderlichen | https://de.wikipedia.org/wiki/Trennung_der_Ver%C3%A4nderlichen
+LIC CC BY-SA 4.0
+
+== Homogen: $y'+a(x)\,y=0$
+FROM 2 3 1
+HOOK Für diesen Typ gibt es eine fertige Lösung. Du brauchst dazu nur eine Stammfunktion.
+GOAL Du löst homogene lineare Differentialgleichungen erster Ordnung, auch mit veränderlichem Koeffizienten.
+T Eine DGL erster Ordnung heisst **linear**, wenn sie sich als $y'+a(x)\,y=b(x)$ schreiben lässt. $y$ und $y'$ kommen nur in der ersten Potenz vor und werden nicht miteinander multipliziert. Steht rechts $0$, heisst sie **homogen**.
+T Die Lösung ist $y=C\,e^{-A(x)}$. Dabei ist $A$ eine Stammfunktion des **Koeffizienten** $a(x)$.
+T Die Probe zeigt, warum: Nach der Kettenregel ist $y'=-a(x)\cdot C\,e^{-A(x)}=-a(x)\,y$. Also ist $y'+a(x)\,y=0$.
+T So findet man die Formel (für $y>0$): Aus $y'=-a(x)\,y$ wird $\frac{y'}{y}=-a(x)$. Links steht die Ableitung von $\ln y$. Integrieren gibt $\ln y=-A(x)+K$, also $y=e^{K}\cdot e^{-A(x)}$. Mit $C=e^K$ steht die Formel da. Für $y<0$ geht es gleich, dann ist $C$ negativ.
+K Homogen: rechts steht $0$.
+K Lösung $C\,e^{-A(x)}$ mit $A'(x)=a(x)$.
+K Das Minus im Exponenten gilt für die Form $y'+a(x)\,y=0$.
+E Konstanter Koeffizient :: $y'+3y=0$: $A(x)=3x$, also $y=C\,e^{-3x}$.
+E Veränderlicher Koeffizient :: $y'+2x\,y=0$: $A(x)=x^2$, also $y=C\,e^{-x^2}$.
+D lineare DGL erster Ordnung :: DGL, die sich auf die Form $y'+a(x)\,y=b(x)$ bringen lässt
+D homogen :: Die rechte Seite $b(x)$ ist null.
+D Koeffizient $a(x)$ :: Faktor vor $y$; er darf eine Zahl sein oder von $x$ abhängen
+M Lösung der homogenen DGL :: y'+a(x)\,y=0\ \Rightarrow\ y=C\,e^{-A(x)} :: $A$ ist irgendeine Stammfunktion von $a$.
+B Mit Anfangswert :: Löse $y'-4x\,y=0$ mit $y(0)=3$. :: $y=3e^{2x^2}$
+B> Koeffizient mit Vorzeichen ablesen. :: a(x)=-4x
+B> Stammfunktion bilden. :: A(x)=-2x^2
+B> In die Formel einsetzen. :: y=C\,e^{2x^2}
+B> Anfangswert einsetzen. :: 3=C\cdot e^0=C
+S Erst ordnen, dann ablesen
+N Steht da $y'=5y$, bringst du zuerst alles nach links: $y'-5y=0$. Also ist $a=-5$, $A(x)=-5x$ und $y=C\,e^{5x}$.
+N Steht vor $y'$ eine Zahl, **teilst du zuerst**: $2y'+6y=0$ wird zu $y'+3y=0$.
+Q Was ist die allgemeine Lösung von $y'+7y=0$?
++ $y=C\,e^{-7x}$
+- $y=C\,e^{7x}$
+- $y=e^{-7x}+C$
+! $A(x)=7x$. Die Konstante ist ein Faktor, kein Summand.
+P# Löse $y'-2y=0$ mit $y(0)=5$. Wie gross ist $y(1)$? Runde auf 2 Dezimalen. :: 5*e^2 ! $y=5e^{2x}$, also $y(1)=5e^2\approx 36{,}95$.
+P Welche DGL ist linear?
++ $y'+x^2y=\sin x$
+- $y'+x\,y^2=0$
+- $y\cdot y'=x$
+! $x$ darf in beliebiger Form vorkommen, $y$ und $y'$ nur in der ersten Potenz.
+S Wenn der Koeffizient von $x$ abhängt
+N $y'+6x^2y=0$: Eine Stammfunktion von $6x^2$ ist $2x^3$. Also **$y=C\,e^{-2x^3}$**.
+N $A$ braucht keine eigene Konstante. Sie würde nur $C$ verändern.
+Q Was ist die allgemeine Lösung von $y'-3x^2y=0$?
++ $y=C\,e^{x^3}$
+- $y=C\,e^{-x^3}$
+- $y=C\,e^{6x}$
+! $a(x)=-3x^2$, $A(x)=-x^3$, und $-A(x)=x^3$.
+P# Löse $y'+8x\,y=0$ mit $y(0)=-2$. Gib $y$ als Ausdruck in $x$ an. :: -2*exp(-4*x^2) ! $A(x)=4x^2$ und $C=-2$.
+P Die Lösung von $y'+x\,y=0$ mit $y(0)=6$: Was gilt für sehr grosses $x$?
++ $y$ nähert sich $0$
+- $y$ nähert sich $6$
+- $y$ wächst unbegrenzt
+! $y=6e^{-x^2/2}$, und der Exponent wird immer stärker negativ.
+W Die Funktion $y=0$ löst jede homogene lineare DGL. :: Das ist der Fall $C=0$.
+W $y'=x\,y$ ist homogen. :: Umgeformt: $y'-x\,y=0$.
+F $y'+3y=6$ ist homogen. :: Rechts steht $6$, nicht $0$.
+F Die Lösung von $y'-5y=0$ ist $C\,e^{-5x}$. :: $a=-5$, also steht im Exponenten $+5x$.
+C Eine lineare DGL mit rechter Seite null heisst ___. :: homogen :: Das Gegenteil beginnt mit «in».
+Z Was ist $A(x)$ in der Lösung $C\,e^{-A(x)}$?
++ eine Stammfunktion von $a(x)$
+- die Ableitung von $a(x)$
+- der Anfangswert
+! $A'(x)=a(x)$.
+X Löse $y'+4y=0$ mit $y(0)=9$.
++ $y=9e^{-4x}$
+- $y=9e^{4x}$
+- $y=e^{-4x}+8$
+! $A(x)=4x$ und $C=9$.
+X Bringe $3y'-12x\,y=0$ auf die Form $y'+a(x)\,y=0$. Was ist $a(x)$?
++ $-4x$
+- $4x$
+- $-12x$
+! Durch $3$ teilen: $y'-4x\,y=0$.
+X Was ist die allgemeine Lösung von $y'+\cos(x)\,y=0$?
++ $y=C\,e^{-\sin x}$
+- $y=C\,e^{\sin x}$
+- $y=C\,e^{-\cos x}$
+! Eine Stammfunktion von $\cos x$ ist $\sin x$.
+X Warum ist $y'+y^2=0$ nicht linear?
++ $y$ kommt im Quadrat vor
+- Rechts steht eine Null
+- Der Faktor vor $y'$ ist $1$
+! In einer linearen DGL stehen $y$ und $y'$ nur in der ersten Potenz.
+FIG 1.3 1
+TPL {"id": "tx", "title": "Homogen, konstanter Koeffizient", "skill": "Homogene Gleichung lösen", "difficulty": 1, "text": "Löse $y' {k:c+}y = 0$ mit $y(0) = {y0}$.", "params": [{"name": "k", "min": -4, "max": 4, "step": 1, "exclude": [0]}, {"name": "y0", "min": -5, "max": 5, "step": 1, "exclude": [0]}], "derived": [{"name": "mk", "expr": "-k"}], "constraints": [], "answers": [{"label": "y(x)", "kind": "expression", "exprs": ["y0*exp(-k*x)"], "vars": ["x"], "display": "{y0}\\,e^{{mk:c}x}"}], "hint": "$a(x) = {k}$, also $A(x) = {k:c}x$ und $y_h = C e^{-A(x)}$.", "steps": ["$a(x) = {k}$, $A(x) = {k:c}x$.", "$y = C\\,e^{{mk:c}x}$.", "$y(0) = C = {y0}$.", "$y = {y0}\\,e^{{mk:c}x}$."]}
+TPL {"id": "tx", "title": "Homogen, Koeffizient a(x) = kx", "skill": "Homogene Gleichung mit nicht konstantem Koeffizienten", "difficulty": 1, "text": "Löse $y' {k:c+}x\\,y = 0$ mit $y(0) = {y0}$.", "params": [{"name": "h", "min": -3, "max": 3, "step": 1, "exclude": [0]}, {"name": "y0", "min": -5, "max": 5, "step": 1, "exclude": [0]}], "derived": [{"name": "k", "expr": "2*h"}, {"name": "mh", "expr": "-h"}], "constraints": [], "answers": [{"label": "y(x)", "kind": "expression", "exprs": ["y0*exp(-h*x^2)"], "vars": ["x"], "display": "{y0}\\,e^{{mh:c}x^2}"}], "hint": "Stammfunktion von $a(x) = {k:c}x$ bilden.", "steps": ["$a(x) = {k:c}x$, $A(x) = {h:c}x^2$.", "$y = C\\,e^{-A(x)} = C\\,e^{{mh:c}x^2}$.", "$y(0) = C = {y0}$.", "$y = {y0}\\,e^{{mh:c}x^2}$."]}
+
+== Inhomogen: die Konstante wird zur Funktion
+FROM 1 2
+HOOK Ein kleiner Trick genügt: Lass die Konstante $C$ nicht mehr konstant sein.
+GOAL Du löst $y'+a(x)\,y=b(x)$ mit der Variation der Konstanten.
+T Ist die rechte Seite $b(x)$ nicht null, heisst die DGL **inhomogen**. $b(x)$ nennt man Störfunktion. Zuerst löst du die homogene Gleichung: $y_h=C\,e^{-A(x)}$.
+T Dann ersetzt du $C$ durch eine Funktion $C(x)$. Das heisst **Variation der Konstanten**. Setzt du $y=C(x)\,e^{-A(x)}$ ein, fällt alles mit $C(x)$ weg. Übrig bleibt $C'(x)\,e^{-A(x)}=b(x)$.
+T Also ist $C'(x)=b(x)\,e^{A(x)}$. Einmal integrieren gibt $C(x)$, mit einer neuen Konstanten $K$. Damit hast du die allgemeine Lösung.
+T Ihr Aufbau ist immer gleich: eine **partikuläre Lösung** $y_p$ (irgendeine Lösung der ganzen Gleichung) plus die allgemeine homogene Lösung. Findest du $y_p$ schneller mit einem Ansatz, darfst du das.
+K Erst homogen lösen, dann $C$ durch $C(x)$ ersetzen.
+K $C'(x)=b(x)\,e^{A(x)}$
+K Allgemeine Lösung: $y=y_p+y_h$
+E Mit Ansatz :: $y'+2y=6$: Die Konstante $y_p=3$ passt. Also $y=3+C\,e^{-2x}$.
+D inhomogen :: Die rechte Seite $b(x)$ ist nicht null.
+D Störfunktion :: die Funktion $b(x)$ auf der rechten Seite
+D Variation der Konstanten :: Verfahren, bei dem $C$ durch eine gesuchte Funktion $C(x)$ ersetzt wird
+D partikuläre Lösung :: eine einzelne Lösung $y_p$ der inhomogenen Gleichung
+M Variation der Konstanten :: C'(x)=b(x)\,e^{A(x)},\quad y=C(x)\,e^{-A(x)} :: $A$ ist eine Stammfunktion von $a$.
+M Aufbau der Lösung :: y=y_p+C\,e^{-A(x)} :: Partikuläre Lösung plus homogene Lösung.
+B Variation Schritt für Schritt :: Löse $y'+2x\,y=4x$ mit $y(0)=5$. :: $y=2+3e^{-x^2}$
+B> Homogene Lösung mit $A(x)=x^2$. :: y_h=C\,e^{-x^2}
+B> $C'(x)$ aufschreiben. :: C'(x)=4x\,e^{x^2}
+B> Integrieren. :: C(x)=2e^{x^2}+K
+B> Mit $e^{-x^2}$ multiplizieren. :: y=2+K\,e^{-x^2}
+B> Anfangswert einsetzen. :: 5=2+K\ \Rightarrow\ K=3
+S Warum so viel wegfällt
+N $y=C(x)\,e^{-A(x)}$ hat nach der Produktregel die Ableitung $y'=C'(x)\,e^{-A(x)}-a(x)\,C(x)\,e^{-A(x)}$.
+N Das letzte Stück ist genau $-a(x)\,y$. In $y'+a(x)\,y$ **hebt es sich auf**, und es bleibt $C'(x)\,e^{-A(x)}=b(x)$.
+Q Bei $y'+3y=e^{-3x}$ ist $A(x)=3x$. Was ist $C'(x)$?
++ $1$
+- $e^{-6x}$
+- $e^{-3x}$
+! $C'(x)=e^{-3x}\cdot e^{3x}=1$.
+P# Löse $y'+3y=e^{-3x}$ mit $y(0)=2$. Gib $y$ als Ausdruck in $x$ an. :: (x+2)*exp(-3*x) ! $C'(x)=1$, also $C(x)=x+K$, und $K=2$.
+P Was ist die allgemeine Lösung von $y'+y=8$?
++ $y=8+C\,e^{-x}$
+- $y=8\,C\,e^{-x}$
+- $y=8x+C\,e^{-x}$
+! $C'(x)=8e^{x}$ gibt $C(x)=8e^x+K$. Oder direkt: $y_p=8$ erfüllt die Gleichung.
+S Die partikuläre Lösung erraten
+N Ist $a$ eine Zahl und $b(x)$ einfach, geht ein Ansatz schneller. Bei $y'+y=3x$ nimmst du $y_p=mx+n$. Einsetzen: $m+mx+n=3x$, also $m=3$ und $n=-3$.
+N Die allgemeine Lösung ist **$y=3x-3+C\,e^{-x}$**. Erst jetzt setzt du den Anfangswert ein, nie schon in $y_h$.
+Q# Löse $y'+y=3x$ mit $y(0)=1$. Wie gross ist $C$ in $y=3x-3+C\,e^{-x}$? :: 4 ! $1=-3+C$.
+P# Welche Konstante $y_p$ löst $y'+5y=20$? :: 4 ! Für eine Konstante ist $y'=0$, also $5y_p=20$.
+P Wo setzt man bei einer inhomogenen linearen DGL den Anfangswert ein?
++ in die allgemeine Lösung $y_p+y_h$
+- in die homogene Lösung $y_h$
+- in die partikuläre Lösung $y_p$
+! Erst die ganze Lösung muss durch den gegebenen Punkt gehen.
+W Die Differenz zweier Lösungen von $y'+a(x)\,y=b(x)$ löst die homogene Gleichung. :: Beim Subtrahieren fällt $b(x)$ weg.
+W Jede Lösung von $y'+2y=6$ nähert sich für grosses $x$ dem Wert $3$. :: $y=3+C\,e^{-2x}$, und $e^{-2x}$ geht gegen null.
+F Die Konstante bestimmst du schon in der homogenen Lösung. :: Zuerst kommt $y_p$ dazu, dann erst der Anfangswert.
+F Bei der Variation gilt $C'(x)=b(x)\,e^{-A(x)}$. :: Beim Auflösen wechselt das Vorzeichen im Exponenten: $e^{A(x)}$.
+C Eine einzelne Lösung der inhomogenen Gleichung heisst ___ Lösung. :: partikuläre | spezielle :: Zeichen $y_p$.
+O Ordne die Schritte der Variation der Konstanten :: homogene Gleichung lösen :: $C$ durch $C(x)$ ersetzen :: $C'(x)=b(x)\,e^{A(x)}$ integrieren :: $C(x)$ in den Ansatz einsetzen :: Anfangswert einsetzen
+Z Wie ist jede Lösung einer inhomogenen linearen DGL aufgebaut?
++ partikuläre plus homogene Lösung
+- partikuläre mal homogene Lösung
+- nur aus der homogenen Lösung
+! Die homogene Lösung bringt die freie Konstante mit.
+X Was ist die allgemeine Lösung von $y'-2y=10$?
++ $y=-5+C\,e^{2x}$
+- $y=5+C\,e^{2x}$
+- $y=-5+C\,e^{-2x}$
+! Konstante: $-2y_p=10$. Homogen: $y'=2y$.
+X Bei $y'+2x\,y=6x\,e^{-x^2}$ ist $C'(x)$ gleich
++ $6x$
+- $6x\,e^{-2x^2}$
+- $6$
+! $C'(x)=6x\,e^{-x^2}\cdot e^{x^2}$.
+X Löse $y'+4y=12$ mit $y(0)=1$.
++ $y=3-2e^{-4x}$
+- $y=3+e^{-4x}$
+- $y=3+2e^{-4x}$
+! $y=3+C\,e^{-4x}$ und $1=3+C$.
+X Was bedeutet «Variation der Konstanten»?
++ $C$ wird durch eine Funktion $C(x)$ ersetzt
+- für $C$ setzt man mehrere Zahlen ein
+- der Koeffizient $a(x)$ wird konstant gemacht
+! Aus der Zahl wird eine gesuchte Funktion.
+FIG 1.0 intro
+FIG 1.1 1 :: Die Lösungen von $y'+y=x$ sind $y=x-1+C\,e^{-x}$. Der Anfangswert $y(0)=5$ gibt $C=6$. Alle Kurven nähern sich der Geraden $y=x-1$.
+TPL {"id": "tx", "title": "Inhomogen mit konstanter Störfunktion", "skill": "Variation der Konstanten, Anfangswertproblem", "difficulty": 2, "text": "Löse $y' {k:c+}y = {b}$ mit $y(0) = {y0}$.", "params": [{"name": "k", "min": 1, "max": 4, "step": 1}, {"name": "q", "min": -4, "max": 4, "step": 1, "exclude": [0]}, {"name": "y0", "min": -5, "max": 5, "step": 1}], "derived": [{"name": "b", "expr": "k*q"}, {"name": "C", "expr": "y0-q"}], "constraints": ["y0 != q"], "answers": [{"label": "y(x)", "kind": "expression", "exprs": ["q+(y0-q)*exp(-k*x)"], "vars": ["x"], "display": "{q} + ({C})\\,e^{-{k:c}x}"}], "hint": "Homogene Lösung: $y_h = C e^{-{k:c}x}$. Dann $y = c(x)e^{-{k:c}x}$ ansetzen.", "steps": ["$y_h = C\\,e^{-{k:c}x}$.", "Ansatz $y = c(x)e^{-{k:c}x}$ einsetzen: $c'(x)e^{-{k:c}x} = {b}$, also $c'(x) = {b:c}\\,e^{{k:c}x}$.", "$c(x) = {q:c}\\,e^{{k:c}x} + C$.", "$y = {q} + C\\,e^{-{k:c}x}$.", "$y(0) = {q} + C = {y0}$, also $C = {C}$.", "$y = {q} + ({C})\\,e^{-{k:c}x}$."]}
+TPL {"id": "tx", "title": "Inhomogen: y' + y = mx", "skill": "Variation der Konstanten mit partieller Integration", "difficulty": 2, "text": "Löse $y' + y = {m:c}x$ mit $y(0) = {y0}$.", "params": [{"name": "m", "min": -4, "max": 4, "step": 1, "exclude": [0]}, {"name": "y0", "min": -5, "max": 5, "step": 1}], "derived": [{"name": "C", "expr": "y0+m"}], "constraints": ["y0 + m != 0"], "answers": [{"label": "y(x)", "kind": "expression", "exprs": ["m*(x-1)+(y0+m)*exp(-x)"], "vars": ["x"], "display": "{m:c}(x-1) + ({C})\\,e^{-x}"}], "hint": "$y_h = C e^{-x}$; nach dem Einsetzen ist $c'(x) = {m:c}x\\,e^{x}$.", "steps": ["$y_h = C\\,e^{-x}$.", "Ansatz $y = c(x)e^{-x}$: $c'(x)e^{-x} = {m:c}x$, also $c'(x) = {m:c}x\\,e^{x}$.", "Partiell integrieren: $c(x) = {m:c}(x-1)e^{x} + C$.", "$y = {m:c}(x-1) + C\\,e^{-x}$.", "$y(0) = -({m}) + C = {y0}$, also $C = {C}$.", "$y = {m:c}(x-1) + ({C})\\,e^{-x}$."]}
+TPL 1:h2 1:h3
+
+== Koeffizienten mit $\frac1x$ und das Intervall
+FROM 1 2
+HOOK Bei $x=0$ explodiert $\frac1x$. Eine Lösung bleibt darum immer auf einer Seite davon.
+GOAL Du löst lineare DGL mit Koeffizienten wie $\frac{n}{x}$ und gibst das Intervall an, auf dem die Lösung gilt.
+T Die Lösungsformel gilt auf jedem Intervall, auf dem $a(x)$ und $b(x)$ **stetig** sind. Ist ein Anfangswert gegeben, gibt es dort genau eine Lösung.
+T Der Koeffizient $\frac{n}{x}$ ist bei $x=0$ nicht definiert. Darum rechnest du entweder auf $x>0$ oder auf $x<0$. Die Anfangsstelle entscheidet: $y(1)=2$ gehört zu $x>0$.
+T Für $x>0$ ist $A(x)=n\ln x$. Weil $e^{n\ln x}=x^n$ ist, werden aus den Exponentialfunktionen einfache Potenzen: $y_h=C\,x^{-n}$ und $C'(x)=b(x)\cdot x^n$.
+K $e^{n\ln x}=x^n$ für $x>0$
+K Homogene Lösung von $y'+\frac{n}{x}y=0$: $C\,x^{-n}$
+K Das Intervall muss die Anfangsstelle enthalten und darf keine Lücke von $a(x)$ oder $b(x)$ enthalten.
+E Anderer Nenner :: $y'+\frac{1}{x-2}\,y=0$ mit $y(5)=1$ löst man auf $x>2$.
+D Intervall der Lösung :: zusammenhängender Bereich, auf dem $a(x)$ und $b(x)$ stetig sind und der die Anfangsstelle enthält
+D stetig :: ohne Sprung und ohne Lücke
+D natürlicher Logarithmus :: $\ln x$ ist für $x>0$ eine Stammfunktion von $\frac1x$
+M Koeffizient $\frac{n}{x}$ :: y'+\frac{n}{x}\,y=b(x)\ \Rightarrow\ y=x^{-n}\left(\int b(x)\,x^n\,dx\right) :: Gilt für $x>0$. Im Integral steckt die Konstante $K$.
+B Auf $x>0$ lösen :: Löse $y'+\frac{2}{x}\,y=5x^2$ mit $y(1)=4$ auf $x>0$. :: $y=x^3+\frac{3}{x^2}$
+B> Stammfunktion des Koeffizienten. :: A(x)=2\ln x,\quad e^{A(x)}=x^2
+B> $C'(x)$ aufschreiben. :: C'(x)=5x^2\cdot x^2=5x^4
+B> Integrieren. :: C(x)=x^5+K
+B> Durch $x^2$ teilen. :: y=x^3+\frac{K}{x^2}
+B> Anfangswert einsetzen. :: 4=1+K\ \Rightarrow\ K=3
+S Aus Logarithmen werden Potenzen
+N $y'+\frac{3}{x}\,y=0$ auf $x>0$: $A(x)=3\ln x$, also $y=C\,e^{-3\ln x}=\frac{C}{x^3}$.
+N Steht ein Minus da, steigt die Potenz: $y'-\frac{3}{x}\,y=0$ hat die Lösung **$y=C\,x^3$**.
+Q Was ist für $x>0$ die allgemeine Lösung von $y'+\frac{1}{x}\,y=0$?
++ $y=\frac{C}{x}$
+- $y=C\,x$
+- $y=C\,e^{-x}$
+! $e^{-\ln x}=\frac1x$.
+P# Löse $y'-\frac{2}{x}\,y=0$ mit $y(1)=3$ für $x>0$. Wie gross ist $y(4)$? :: 48 ! $y=3x^2$ und $3\cdot 16=48$.
+P Was ist $e^{4\ln x}$ für $x>0$?
++ $x^4$
+- $4x$
+- $e^4\cdot x$
+! $4\ln x=\ln(x^4)$.
+S Mit Störfunktion
+N $y'+\frac1x\,y=4x^2$: Hier ist $e^{A(x)}=x$, also $C'(x)=4x^3$ und $C(x)=x^4+K$. Teilen durch $x$ gibt **$y=x^3+\frac{K}{x}$**.
+N Probe: $y'=3x^2-\frac{K}{x^2}$ und $\frac{y}{x}=x^2+\frac{K}{x^2}$. Zusammen $4x^2$.
+Q# Löse $y'+\frac1x\,y=4x^2$ mit $y(1)=6$ für $x>0$. Wie gross ist $K$ in $y=x^3+\frac{K}{x}$? :: 5 ! $6=1+K$.
+P# Löse $y'+\frac1x\,y=2$ mit $y(1)=1$ für $x>0$. Gib $y$ als Ausdruck in $x$ an. :: x ! $C'(x)=2x$, $C(x)=x^2+K$, $y=x+\frac{K}{x}$ und $K=0$.
+P Auf welchem Intervall löst man $y'+\frac{1}{x-3}\,y=x$ mit $y(0)=1$?
++ auf $x<3$
+- auf $x>3$
+- auf ganz $\mathbb{R}$
+! Die Lücke ist bei $3$, und die Anfangsstelle $0$ liegt links davon.
+W Für $y'+2y=x$ gilt die Lösung auf ganz $\mathbb{R}$. :: Koeffizient und rechte Seite sind überall stetig.
+W $y=\frac{C}{x^2}$ löst $y'+\frac2x\,y=0$ für $x>0$. :: $y'=-\frac{2C}{x^3}$ und $\frac2x\cdot\frac{C}{x^2}=\frac{2C}{x^3}$.
+F Eine Lösungskurve von $y'+\frac1x\,y=0$ mit $y(1)=2$ läuft über $x=0$ hinweg weiter. :: $y=\frac2x$ ist dort nicht definiert, und das Intervall endet bei $0$.
+F $e^{-2\ln x}=-x^2$ :: Es ist $x^{-2}=\frac{1}{x^2}$.
+C Das Intervall muss die ___ enthalten, zum Beispiel $x=1$ bei $y(1)=3$. :: Anfangsstelle | Startstelle :: Dort kennst du den Wert von $y$.
+Z Warum rechnet man bei $y'+\frac1x\,y=x$ nur auf $x>0$ oder auf $x<0$?
++ $\frac1x$ hat bei $0$ eine Lücke
+- $y$ kann nie negativ werden
+- die rechte Seite ist bei $0$ unendlich
+! Auf dem Intervall müssen $a(x)$ und $b(x)$ stetig sein.
+X Was ist für $x>0$ die allgemeine Lösung von $y'-\frac5x\,y=0$?
++ $y=C\,x^5$
+- $y=\frac{C}{x^5}$
+- $y=C\,e^{5x}$
+! $A(x)=-5\ln x$, also $e^{-A(x)}=x^5$.
+X Bei $y'+\frac3x\,y=x$ (für $x>0$) ist $C'(x)$ gleich
++ $x^4$
+- $x^{-2}$
+- $3x^2$
+! $b(x)\cdot x^3=x\cdot x^3$.
+X Löse $y'+\frac1x\,y=3x$ mit $y(1)=1$ für $x>0$.
++ $y=x^2$
+- $y=x^2+\frac1x$
+- $y=3x-2$
+! $C(x)=x^3+K$, $y=x^2+\frac Kx$, und $1=1+K$ gibt $K=0$.
+X Auf welchem Intervall liegt die Lösung zu $y'+\frac{1}{x}\,y=1$ mit $y(-2)=4$?
++ $x<0$
+- $x>0$
+- $x>-2$
+! Die Anfangsstelle $-2$ liegt links von der Lücke bei $0$.
+FIG 1.2 1 :: Lösungen von $y'+\frac3x\,y=x$ für $x>0$: $y=\frac{x^2}{5}+\frac{C}{x^3}$. Durch den Punkt $(1 \mid 2)$ geht nur die Kurve mit $C=\frac95$. Der Punkt $(1 \mid 1)$ braucht ein anderes $C$.
+TPL {"id": "tx", "title": "Koeffizient n/x auf x > 0", "skill": "Nicht konstanter Koeffizient, Intervall, Anfangswertproblem", "difficulty": 3, "text": "Löse $y' + \\frac{{n}}{\\,x}\\,y = x$ mit $y(1) = {y0}$ auf dem Intervall $x > 0$.", "params": [{"name": "n", "min": 1, "max": 4, "step": 1}, {"name": "y0", "min": -3, "max": 4, "step": 1}], "derived": [{"name": "p", "expr": "n+2"}, {"name": "p1", "expr": "n+1"}, {"name": "Cn", "expr": "y0*(n+2)-1"}], "constraints": ["y0*(n+2) - 1 != 0"], "answers": [{"label": "y(x)", "kind": "expression", "exprs": ["x^2/(n+2)+(y0-1/(n+2))*x^(-n)"], "vars": ["x"], "display": "\\frac{x^2}{{p}} + \\frac{{Cn}}{{p}}\\,x^{-{n}}"}], "hint": "$A(x) = {n:c}\\ln x$, also $y_h = C\\,x^{-{n}}$.", "steps": ["$\\frac{{n}}{\\,x}$ ist für $x > 0$ stetig; $x_0 = 1$ liegt im Intervall.", "$y_h = C\\,e^{-{n:c}\\ln x} = C\\,x^{-{n}}$.", "Ansatz $y = c(x)x^{-{n}}$: $c'(x)x^{-{n}} = x$, also $c'(x) = x^{{p1}}$.", "$c(x) = \\frac{x^{{p}}}{{p}} + C$.", "$y = \\frac{x^2}{{p}} + C\\,x^{-{n}}$.", "$y(1) = \\frac{1}{{p}} + C = {y0}$, also $C = \\frac{{Cn}}{{p}}$.", "$y = \\frac{x^2}{{p}} + \\frac{{Cn}}{{p}}\\,x^{-{n}}$."]}
+TPL 1:h1 1:h4

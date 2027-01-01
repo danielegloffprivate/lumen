@@ -1,0 +1,248 @@
+# Zinsen rechnen | 💰
+SUM Einfache Zinsen, Zinseszins, unterjährige Zinsen und stetige Verzinsung berechnen und miteinander vergleichen.
+SRC Wikipedia – Zinsrechnung | https://de.wikipedia.org/wiki/Zinsrechnung
+SRC Wikipedia – Zinseszins | https://de.wikipedia.org/wiki/Zinseszins
+LIC CC BY-SA 4.0
+
+== Einfache Zinsen
+FROM 1
+HOOK Wer Geld ausleiht, bekommt dafür eine Art Miete: den Zins.
+GOAL Du berechnest einfache Zinsen für Jahre, Monate und Tage.
+T Das **Kapital** $K_0$ ist der Geldbetrag am Anfang. Der **Zinssatz** $p\,\%$ sagt, wie viel Zins es pro Jahr gibt. Zum Rechnen nimmst du die Dezimalzahl $i=\frac{p}{100}$, zum Beispiel $3\,\%=0{,}03$.
+T Bei der **einfachen Verzinsung** wird immer nur das Anfangskapital verzinst. Der Zins ist darum jedes Jahr gleich gross: $K_0\cdot i$. Das Kapital wächst linear: $K_n=K_0\,(1+n\cdot i)$.
+T Dauert die Anlage weniger als ein Jahr, nimmst du den passenden Teil des Jahres. Bei der **30/360-Methode** hat jeder Monat $30$ Zinstage und das Jahr $360$. Für $t$ Tage ist der Zins $K_0\cdot i\cdot\frac{t}{360}$, für $m$ Monate $K_0\cdot i\cdot\frac{m}{12}$.
+T Es gibt auch Methoden mit $365$ oder mit den echten Kalendertagen. In diesem Lernziel rechnen wir mit $360$ Tagen.
+K $3\,\%$ heisst $i=0{,}03$.
+K Zins = Kapital mal Zinssatz mal Zeit in Jahren.
+K Einfach verzinst: Gerade, kein Zins auf Zins.
+E Drei Jahre :: $4000$ Fr. zu $2\,\%$ einfach: pro Jahr $80$ Fr., nach $3$ Jahren $4240$ Fr.
+D Kapital :: Geldbetrag, der verzinst wird
+D Zinssatz :: Zins pro Jahr, als Prozentzahl des Kapitals
+D einfache Verzinsung :: Nur das Anfangskapital trägt Zins.
+D Zinstage :: Tage, für die Zins gezahlt wird; ein Monat zählt $30$, ein Jahr $360$
+M Endkapital :: K_n=K_0\,(1+n\cdot i) :: $n$ Jahre, $i$ Zinssatz als Dezimalzahl.
+M Tageszins :: Z=K_0\cdot i\cdot\frac{t}{360} :: $t$ Zinstage.
+M Monatszins :: Z=K_0\cdot i\cdot\frac{m}{12} :: $m$ Monate.
+B Zins für einige Monate und Tage :: $6000$ Fr. liegen $2$ Monate und $20$ Tage zu $3\,\%$. Wie gross ist der Zins? :: $40$ Fr.
+B> Zinstage zählen. :: 2\cdot 30+20=80
+B> Jahreszins. :: 6000\cdot 0{,}03=180
+B> Anteil des Jahres. :: 180\cdot\frac{80}{360}=40
+S Zins für ganze Jahre
+N $2500$ Fr. zu $4\,\%$: Jahreszins $100$ Fr. Nach $6$ Jahren einfacher Verzinsung sind es $2500+600=$ **$3100$ Fr.**
+N Zahlst du nichts ein und hebst nichts ab, wächst das Kapital in gleichen Schritten.
+Q# $3000$ Fr. werden $5$ Jahre zu $2\,\%$ einfach verzinst. Wie gross ist das Endkapital in Fr.? :: 3300 ! $3000\cdot(1+5\cdot 0{,}02)=3300$.
+P# $800$ Fr. bringen in einem Jahr $20$ Fr. Zins. Wie gross ist der Zinssatz in Prozent? :: 2.5 ! $\frac{20}{800}=0{,}025$.
+P# Nach wie vielen Jahren verdoppelt sich ein Kapital bei $5\,\%$ einfacher Verzinsung? :: 20 ! $n\cdot 0{,}05=1$.
+S Zins für Monate und Tage
+N $9000$ Fr. zu $2\,\%$ geben im Jahr $180$ Fr. Für $5$ Monate sind es $180\cdot\frac{5}{12}=$ **$75$ Fr.**, für $40$ Tage $180\cdot\frac{40}{360}=20$ Fr.
+N Zähle Tage mit $30$ pro Monat: Vom $10$. März bis zum $25$. Mai sind es $2\cdot 30+15=75$ Zinstage.
+Q# $7200$ Fr. liegen $50$ Tage zu $3\,\%$ (Jahr mit $360$ Tagen). Wie gross ist der Zins in Fr.? :: 30 ! $7200\cdot 0{,}03\cdot\frac{50}{360}=30$.
+P# $4800$ Fr. liegen $7$ Monate zu $2\,\%$. Wie gross ist der Zins in Fr.? :: 56 ! $96\cdot\frac{7}{12}=56$.
+P Wie viele Zinstage sind es vom $5$. Juni bis zum $20$. September ($30$ Tage pro Monat)?
++ $105$
+- $107$
+- $100$
+! Drei Monate sind $90$ Tage, dazu $15$ Tage.
+W Bei einfacher Verzinsung ist der Zins jedes Jahr gleich gross. :: Verzinst wird immer nur $K_0$.
+W Der Februar zählt bei der 30/360-Methode $30$ Zinstage. :: Jeder Monat zählt $30$.
+F $4\,\%$ bedeutet $i=0{,}4$. :: $4\,\%=\frac{4}{100}=0{,}04$.
+F Der Zins für einen Monat ist der Jahreszins durch $30$. :: Er ist der Jahreszins durch $12$.
+C Der Betrag, der verzinst wird, heisst ___. :: Kapital | Anfangskapital :: Er steht in der Formel als $K_0$.
+Z Was wird bei einfacher Verzinsung verzinst?
++ nur das Anfangskapital
+- das Anfangskapital und der bisherige Zins
+- nur der Zins des letzten Jahres
+! Zins auf Zins gibt es erst beim Zinseszins.
+X $1500$ Fr. zu $4\,\%$ einfach, $3$ Jahre. Wie viel Zins gibt es insgesamt?
++ $180$ Fr.
+- $60$ Fr.
+- $1680$ Fr.
+! $1500\cdot 0{,}04\cdot 3=180$.
+X $12\,000$ Fr. liegen $3$ Monate zu $1\,\%$. Wie gross ist der Zins?
++ $30$ Fr.
+- $120$ Fr.
+- $360$ Fr.
+! $120\cdot\frac{3}{12}=30$.
+X $K_0=5000$ Fr. wächst bei einfacher Verzinsung in $4$ Jahren auf $5600$ Fr. Wie gross ist der Zinssatz?
++ $3\,\%$
+- $12\,\%$
+- $15\,\%$
+! $600$ Fr. in $4$ Jahren sind $150$ Fr. pro Jahr, also $\frac{150}{5000}$.
+X Für welche Zeit gibt es $\frac14$ des Jahreszinses?
++ $90$ Tage
+- $25$ Tage
+- $120$ Tage
+! $\frac{90}{360}=\frac14$.
+FIG 1.3 0
+TPL {"id": "tx", "title": "Einfache Verzinsung", "skill": "Endkapital einfach", "difficulty": 1, "text": "{K} Fr. werden {n} Jahre zu {p} % einfach verzinst. Berechne das Endkapital in Fr.", "params": [{"name": "K", "min": 1000, "max": 9000, "step": 1000}, {"name": "n", "min": 2, "max": 8, "step": 1}, {"name": "p", "min": 1, "max": 6, "step": 0.5}], "derived": [{"name": "Kn", "expr": "K*(1+n*p/100)"}], "constraints": [], "answers": [{"label": "K_n", "kind": "number", "exprs": ["K*(1+n*p/100)"], "vars": [], "display": "{Kn} Fr."}], "hint": "$K_n = K_0(1 + n\\,i)$ mit $i = p/100$.", "steps": ["$i = {p}/100$", "$K_n = {K} \\cdot (1 + {n} \\cdot {p}/100)$", "$K_n = {Kn}$ Fr."]}
+TPL {"id": "tx", "title": "Tageszins", "skill": "Zins für Tage (360-Tage-Jahr)", "difficulty": 1, "text": "{K} Fr. liegen {t} Tage zu {p} % (einfache Verzinsung, 30/360-Methode). Wie hoch ist der Zins in Fr. (auf Rappen)?", "params": [{"name": "K", "min": 1000, "max": 9000, "step": 1000}, {"name": "t", "min": 30, "max": 330, "step": 30}, {"name": "p", "min": 1, "max": 6, "step": 0.5}], "derived": [{"name": "Z", "expr": "K*p/100*t/360"}], "constraints": [], "answers": [{"label": "Z", "kind": "number", "exprs": ["K*p/100*t/360"], "vars": [], "display": "{Z} Fr."}], "hint": "$Z = K_0 \\cdot i \\cdot \\frac{t\\,}{360}$", "steps": ["$i = {p}/100$", "$Z = {K} \\cdot {p}/100 \\cdot \\frac{{t}}{360}$", "$Z = {Z}$ Fr."]}
+TPL {"id": "tx", "title": "Monatszins", "skill": "Zins für Monate", "difficulty": 1, "text": "{K} Fr. liegen {k} Monate zu {p} % (einfache Verzinsung). Wie hoch ist der Zins in Fr.?", "params": [{"name": "K", "min": 1200, "max": 12000, "step": 1200}, {"name": "k", "min": 1, "max": 11, "step": 1}, {"name": "p", "min": 1, "max": 6, "step": 1}], "derived": [{"name": "Z", "expr": "K*p/100*k/12"}], "constraints": [], "answers": [{"label": "Z", "kind": "number", "exprs": ["K*p/100*k/12"], "vars": [], "display": "{Z} Fr."}], "hint": "$Z = K_0 \\cdot i \\cdot \\frac{m}{12}$", "steps": ["Jahreszins: ${K} \\cdot {p}/100$", "Davon $\\frac{{k}}{12}$ nehmen.", "$Z = {Z}$ Fr."]}
+TPL 1:h3
+
+== Zinseszins
+FROM 2 1
+HOOK Lässt du den Zins auf dem Konto, arbeitet er mit. Nach vielen Jahren ist das mehr, als man denkt.
+GOAL Du berechnest Endkapital, Barwert, Zinssatz und Laufzeit bei Zinseszins.
+T Beim **Zinseszins** wird der Zins zum Kapital geschlagen und im nächsten Jahr mitverzinst. Jedes Jahr wird das ganze Kapital mit dem **Zinsfaktor** $q=1+i$ multipliziert. Bei $3\,\%$ ist $q=1{,}03$.
+T Nach $n$ Jahren ist das $n$-mal geschehen: $K_n=K_0\cdot q^n$. Das Kapital wächst exponentiell, und der Zins wird von Jahr zu Jahr grösser.
+T Aus dieser einen Formel holst du alles andere. Den **Barwert** $K_0=\frac{K_n}{q^n}$: So viel ist ein späterer Betrag heute wert. Das heisst **abzinsen**. Den Zinssatz mit der $n$-ten Wurzel. Die Laufzeit mit dem Logarithmus.
+T Wechselt der Zinssatz, multiplizierst du die Faktoren der einzelnen Abschnitte.
+K Pro Jahr einmal mal $q$.
+K Später zu heute: durch $q^n$ teilen.
+K Gesuchte Laufzeit steht im Exponenten: logarithmieren.
+E Vergleich :: $4000$ Fr. zu $2\,\%$, $3$ Jahre: einfach $4240$ Fr., mit Zinseszins $4000\cdot 1{,}02^3=4244{,}83$ Fr.
+D Zinseszins :: Zins auf früher gutgeschriebene Zinsen
+D Zinsfaktor $q$ :: $1+i$; damit wird das Kapital pro Jahr multipliziert
+D Barwert :: heutiger Wert einer Zahlung in der Zukunft
+D abzinsen :: einen späteren Betrag auf heute zurückrechnen
+M Endkapital :: K_n=K_0\cdot q^n,\quad q=1+i :: $n$ Jahre mit Zinseszins.
+M Barwert :: K_0=\frac{K_n}{q^n} :: Abzinsen um $n$ Jahre.
+M Zinssatz und Laufzeit :: i=\sqrt[n]{\frac{K_n}{K_0}}-1,\qquad n=\frac{\ln\frac{K_n}{K_0}}{\ln q} :: Beides folgt aus $K_n=K_0\,q^n$.
+B Zinssatz gesucht :: $5000$ Fr. sind in $4$ Jahren auf $5627{,}54$ Fr. gewachsen. Wie gross ist der Zinssatz? :: $3\,\%$
+B> Wachstumsfaktor über alle Jahre. :: q^4=\frac{5627{,}54}{5000}\approx 1{,}12551
+B> Vierte Wurzel. :: q=\sqrt[4]{1{,}12551}\approx 1{,}03
+B> Zinssatz ablesen. :: i=q-1=0{,}03=3\,\%
+S Vorwärts und rückwärts
+N $2000$ Fr. zu $5\,\%$: nach einem Jahr $2100$, nach zwei Jahren $2205$ Fr. Der zweite Zins ist $5$ Fr. höher, das ist der **Zins auf den Zins**.
+N Rückwärts: In $2$ Jahren erhältst du $2205$ Fr. Heute ist das bei $5\,\%$ genau $\frac{2205}{1{,}05^2}=2000$ Fr. wert.
+Q# $1000$ Fr. werden $2$ Jahre zu $10\,\%$ mit Zinseszins angelegt. Wie gross ist das Endkapital in Fr.? :: 1210 ! $1000\cdot 1{,}1^2$.
+P# Wie viel sind $5000$ Fr., die du in $10$ Jahren erhältst, heute bei $2\,\%$ wert (in Fr.)? Runde auf 2 Dezimalen. :: 5000/1.02^10 ! $\frac{5000}{1{,}02^{10}}\approx 4101{,}74$.
+P Ein Kapital liegt $2$ Jahre zu $3\,\%$ und dann $4$ Jahre zu $1\,\%$. Womit wird es multipliziert?
++ $1{,}03^2\cdot 1{,}01^4$
+- $1{,}03^2+1{,}01^4$
+- $1{,}04^6$
+! Jedes Jahr ist eine Multiplikation mit dem Faktor dieses Jahres.
+S Zinssatz und Laufzeit finden
+N Wann ist ein Kapital bei $4\,\%$ doppelt so gross? $1{,}04^n=2$ gibt $n=\frac{\ln 2}{\ln 1{,}04}\approx$ **$17{,}67$ Jahre**. Wie gross das Kapital ist, spielt keine Rolle.
+N Bei einer Gutschrift einmal im Jahr heisst das: Nach $18$ vollen Jahren ist das Doppelte erstmals überschritten.
+Q# Nach wie vielen Jahren verdoppelt sich ein Kapital bei $2\,\%$ Zinseszins? Runde auf 2 Dezimalen. :: ln(2)/ln(1.02) ! $\frac{\ln 2}{\ln 1{,}02}\approx 35{,}00$.
+P# Ein Kapital wächst mit Zinseszins in $2$ Jahren auf das $1{,}21$-Fache. Wie gross ist der Zinssatz in Prozent? :: 10 ! $\sqrt{1{,}21}=1{,}1$.
+P Wie kommst du bei $1{,}03^n=1{,}5$ an $n$?
++ $n=\frac{\ln 1{,}5}{\ln 1{,}03}$
+- $n=\frac{1{,}5}{1{,}03}$
+- $n=\sqrt[3]{1{,}5}$
+! Logarithmieren holt den Exponenten herunter.
+W Mit Zinseszins wächst das Kapital exponentiell. :: $K_0\,q^n$ hat $n$ im Exponenten.
+W Der Barwert ist bei positivem Zins kleiner als der spätere Betrag. :: Man teilt durch $q^n>1$.
+F $6\,\%$ Zinseszins in $5$ Jahren geben genau $30\,\%$. :: $1{,}06^5\approx 1{,}338$, also fast $34\,\%$.
+F Doppeltes Startkapital verdoppelt sich in der halben Zeit. :: Die Verdopplungszeit hängt nicht vom Startkapital ab.
+C Der heutige Wert einer späteren Zahlung heisst ___. :: Barwert :: So viel müsste man heute bar hinlegen.
+Z Wie gross ist der Zinsfaktor $q$ bei $2{,}5\,\%$?
++ $1{,}025$
+- $0{,}025$
+- $1{,}25$
+! $q=1+\frac{2{,}5}{100}$.
+X $2000$ Fr. zu $10\,\%$ mit Zinseszins. Wie viel sind es nach $3$ Jahren?
++ $2662$ Fr.
+- $2600$ Fr.
+- $2420$ Fr.
+! $2000\cdot 1{,}331$. Mit einfachen Zinsen wären es $2600$ Fr.
+X Ein Wert steigt im ersten Jahr um $10\,\%$ und fällt im zweiten um $10\,\%$. Was gilt?
++ Er ist $1\,\%$ kleiner als am Anfang
+- Er ist gleich gross wie am Anfang
+- Er ist $1\,\%$ grösser als am Anfang
+! $1{,}1\cdot 0{,}9=0{,}99$.
+X In einem Jahr erhältst du $1040$ Fr. Wie viel ist das heute bei $4\,\%$ wert?
++ $1000$ Fr.
+- $998{,}40$ Fr.
+- $1081{,}60$ Fr.
+! $\frac{1040}{1{,}04}$. Man teilt, man zieht nicht $4\,\%$ ab.
+X $8000$ Fr. werden in $2$ Jahren zu $8820$ Fr. Wie gross ist der Zinssatz?
++ $5\,\%$
+- $5{,}125\,\%$
+- $10{,}25\,\%$
+! $\sqrt{\frac{8820}{8000}}=\sqrt{1{,}1025}=1{,}05$.
+FIG 1.0 intro
+FIG 1.4 0
+FIG 1.2 1
+TPL {"id": "tx", "title": "Zinseszins", "skill": "Endkapital mit Zinseszins", "difficulty": 2, "text": "{K} Fr. werden {n} Jahre zu {p} % mit Zinseszins angelegt. Berechne das Endkapital in Fr. (auf 2 Dezimalen).", "params": [{"name": "K", "min": 1000, "max": 9000, "step": 1000}, {"name": "n", "min": 2, "max": 15, "step": 1}, {"name": "p", "min": 1, "max": 6, "step": 0.5}], "derived": [{"name": "Kn", "expr": "round(K*(1+p/100)^n, 2)"}], "constraints": [], "answers": [{"label": "K_n", "kind": "number", "exprs": ["K*(1+p/100)^n"], "vars": [], "display": "{Kn} Fr."}], "hint": "$K_n = K_0 \\cdot q^n$ mit $q = 1 + p/100$.", "steps": ["$q = 1 + {p}/100$", "$K_n = {K} \\cdot q^{{n}}$", "$K_n \\approx {Kn}$ Fr."]}
+TPL {"id": "tx", "title": "Barwert", "skill": "Heutigen Wert berechnen", "difficulty": 2, "text": "In {n} Jahren erhältst du {K} Fr. Wie viel ist das heute wert bei {p} % Zinseszins? (in Fr., auf 2 Dezimalen)", "params": [{"name": "K", "min": 1000, "max": 9000, "step": 1000}, {"name": "n", "min": 2, "max": 10, "step": 1}, {"name": "p", "min": 1, "max": 6, "step": 0.5}], "derived": [{"name": "B", "expr": "round(K/(1+p/100)^n, 2)"}], "constraints": [], "answers": [{"label": "K_0", "kind": "number", "exprs": ["K/(1+p/100)^n"], "vars": [], "display": "{B} Fr."}], "hint": "$K_0 = \\frac{K_n}{q^n}$", "steps": ["$q = 1 + {p}/100$", "$K_0 = \\frac{{K}}{q^{{n}}}$", "$K_0 \\approx {B}$ Fr."]}
+TPL {"id": "tx", "title": "Zinssatz bestimmen", "skill": "Zinssatz aus Anfangs- und Endkapital", "difficulty": 3, "text": "{K} Fr. wachsen mit Zinseszins in {n} Jahren auf {Kn} Fr. Wie gross ist der Zinssatz in % (auf 1 Dezimale)?", "params": [{"name": "K", "min": 1000, "max": 9000, "step": 1000}, {"name": "n", "min": 2, "max": 10, "step": 1}, {"name": "p", "min": 1, "max": 6, "step": 0.5}], "derived": [{"name": "Kn", "expr": "round(K*(1+p/100)^n, 2)"}], "constraints": [], "answers": [{"label": "p", "kind": "number", "exprs": ["p"], "vars": [], "display": "{p} %"}], "hint": "$q = \\sqrt[n]{K_n/K_0}$", "steps": ["$\\frac{K_n}{K_0} = \\frac{{Kn}}{{K}}$", "$q = \\left(\\frac{{Kn}}{{K}}\\right)^{1/{n}}$", "$p = (q - 1) \\cdot 100 \\approx {p}$ %"]}
+TPL {"id": "tx", "title": "Laufzeit bestimmen", "skill": "Laufzeit mit Logarithmus", "difficulty": 3, "text": "Nach wie vielen Jahren wächst ein Kapital bei {p} % Zinseszins auf das {f}-Fache? (auf 2 Dezimalen)", "params": [{"name": "p", "min": 1, "max": 8, "step": 0.5}, {"name": "f", "min": 1.5, "max": 3, "step": 0.5}], "derived": [{"name": "n", "expr": "round(ln(f)/ln(1+p/100), 2)"}], "constraints": [], "answers": [{"label": "n", "kind": "number", "exprs": ["ln(f)/ln(1+p/100)"], "vars": [], "display": "{n} Jahre"}], "hint": "Ansatz $q^n = {f}$, dann logarithmieren.", "steps": ["$(1 + {p}/100)^n = {f}$", "$n = \\frac{\\ln {f}}{\\ln(1 + {p}/100)}$", "$n \\approx {n}$ Jahre"]}
+TPL 1:h1 1:h2 1:h4
+
+== Unterjährige und stetige Verzinsung
+FROM 1 2
+HOOK Zins jeden Monat, jeden Tag, jede Sekunde: Wächst das Geld dann unbegrenzt schnell? Nein.
+GOAL Du rechnest mit mehreren Zinsterminen pro Jahr, mit dem Effektivzins und mit stetiger Verzinsung.
+T Manchmal wird der Zins mehrmals pro Jahr gutgeschrieben, $m$-mal. Der angegebene Jahreszins heisst dann **nominal**. Pro Termin gibt es $\frac im$, und in $n$ Jahren gibt es $m\cdot n$ Termine: $K_n=K_0\left(1+\frac im\right)^{m n}$.
+T Weil der Zins unterwegs schon mitverzinst wird, kommt pro Jahr etwas mehr heraus als der nominale Zins. Der **effektive Jahreszins** $i_{\text{eff}}=\left(1+\frac im\right)^m-1$ sagt, wie viel es wirklich ist. Nur effektive Zinssätze darfst du direkt vergleichen.
+T Lässt du $m$ immer grösser werden, strebt $\left(1+\frac im\right)^{m}$ gegen $e^{i}$. Das ist die **stetige Verzinsung**: $K(t)=K_0\,e^{it}$. Sie passt zur DGL $K'=i\,K$: Das Kapital wächst in jedem Augenblick proportional zu sich selbst.
+K Pro Termin $\frac im$, dafür $m\cdot n$ Termine.
+K Vergleichen: effektiver Jahreszins.
+K Unendlich viele Termine: $e^{it}$.
+E Kreditkarte :: $1\,\%$ pro Monat klingt nach $12\,\%$ pro Jahr. Effektiv sind es $1{,}01^{12}-1\approx 12{,}68\,\%$.
+D nominaler Jahreszins :: angegebener Jahreszins, der auf die Zinstermine aufgeteilt wird
+D effektiver Jahreszins :: Zinssatz, der bei einer einzigen Gutschrift pro Jahr dasselbe Ergebnis gäbe
+D stetige Verzinsung :: Grenzfall mit unendlich vielen Zinsterminen
+M Unterjährig mit Zinseszins :: K_n=K_0\left(1+\frac im\right)^{m\,n} :: $m$ Termine pro Jahr, $n$ Jahre.
+M Effektiver Jahreszins :: i_{\text{eff}}=\left(1+\frac im\right)^m-1 :: Bei stetiger Verzinsung: $i_{\text{eff}}=e^i-1$.
+M Stetige Verzinsung :: K(t)=K_0\,e^{i\,t} :: $t$ in Jahren, auch Bruchteile sind erlaubt.
+M Passender Zins pro Termin :: i_{\text{Termin}}=\sqrt[m]{1+i_{\text{eff}}}-1 :: Umkehrung, wenn der effektive Zins gegeben ist.
+B Zwei Angebote :: Bank A: $4\,\%$ nominal, vier Termine pro Jahr. Bank B: $4{,}05\,\%$, ein Termin. Welche ist besser? :: Bank A mit effektiv $4{,}06\,\%$.
+B> Zins pro Quartal. :: \frac{0{,}04}{4}=0{,}01
+B> Ein Jahr sind vier Termine. :: 1{,}01^4=1{,}04060
+B> Effektiver Jahreszins. :: i_{\text{eff}}\approx 4{,}06\,\%>4{,}05\,\%
+S Mehrere Termine pro Jahr
+N $10\,000$ Fr. zu $6\,\%$ nominal. Ein Termin: $10\,600$ Fr. Zwei Termine: $10\,000\cdot 1{,}03^2=10\,609$ Fr. Zwölf Termine: $10\,000\cdot 1{,}005^{12}=$ **$10\,616{,}78$ Fr.** Täglich, also $360$ Termine: $10\,000\left(1+\frac{0{,}06}{360}\right)^{360}\approx 10\,618{,}31$ Fr.
+N Mehr Termine bringen mehr Zins, aber der Zuwachs wird immer kleiner.
+Q# $1000$ Fr. zu $4\,\%$ nominal mit zwei Terminen pro Jahr. Wie viel sind es nach einem Jahr in Fr.? Runde auf 2 Dezimalen. :: 1000*1.02^2 ! $1000\cdot 1{,}02^2=1040{,}40$.
+P# Ein Konto hat $3{,}6\,\%$ nominalen Jahreszins und wird täglich verzinst (Jahr mit $360$ Tagen). Wie viel Prozent Zins gibt es pro Tag? :: 0.01 ! $\frac{3{,}6}{360}=0{,}01$.
+P Wie oft wird in $5$ Jahren bei Quartalsverzinsung Zins gutgeschrieben?
++ $20$-mal
+- $5$-mal
+- $60$-mal
+! $4\cdot 5=20$.
+P# Ein Konto zahlt $2\,\%$ Zins pro Halbjahr. Wie gross ist der effektive Jahreszins in Prozent? :: 4.04 ! $1{,}02^2-1=0{,}0404$.
+S Stetig verzinsen
+N Stetig heisst: Der Zins wird in jedem Moment gutgeschrieben, man sagt auch **momentan**. $1000$ Fr. zu $5\,\%$ stetig: Nach $10$ Jahren sind es $1000\,e^{0{,}5}\approx$ **$1648{,}72$ Fr.** Mit einem Termin pro Jahr wären es $1628{,}89$ Fr.
+N Gegeben sind zwei Kontostände? Teile sie: $\frac{K(t_2)}{K(t_1)}=e^{i(t_2-t_1)}$, dann logarithmieren.
+Q# $2000$ Fr. werden $4$ Jahre stetig zu $3\,\%$ verzinst. Wie gross ist das Endkapital in Fr.? Runde auf 2 Dezimalen. :: 2000*exp(0.12) ! $2000\,e^{0{,}12}\approx 2254{,}99$.
+P Welcher Zusammenhang führt zur stetigen Verzinsung?
++ $\left(1+\frac im\right)^m\to e^i$ für $m\to\infty$
+- $\left(1+\frac im\right)^m\to\infty$ für $m\to\infty$
+- $\left(1+\frac im\right)^m\to 1$ für $m\to\infty$
+! Der Wert bleibt beschränkt, auch bei unendlich vielen Terminen.
+P# Ein Kapital wächst stetig. Nach wie vielen Jahren ist es bei $4\,\%$ doppelt so gross? Runde auf 2 Dezimalen. :: ln(2)/0.04 ! $\frac{\ln 2}{0{,}04}\approx 17{,}33$.
+W Bei einem Termin pro Jahr sind nominaler und effektiver Zins gleich. :: Dann wird unterwegs nichts mitverzinst.
+W Die stetige Verzinsung bringt beim gleichen nominalen Zins am meisten. :: Sie ist der Grenzfall für immer mehr Termine.
+F $1{,}5\,\%$ pro Monat sind effektiv genau $18\,\%$ pro Jahr. :: $1{,}015^{12}-1\approx 19{,}56\,\%$.
+F Mit genügend vielen Zinsterminen wird das Kapital beliebig gross. :: Es nähert sich $K_0\,e^{i}$ nach einem Jahr.
+C Der Zinssatz, der bei einer Gutschrift pro Jahr dasselbe ergäbe, heisst ___ Jahreszins. :: effektiver | effektive :: Das Gegenstück zum nominalen Zins.
+Z Wie rechnet man mit $6\,\%$ nominal bei monatlicher Verzinsung?
++ $0{,}5\,\%$ pro Monat, $12$-mal im Jahr
+- $6\,\%$ pro Monat, $12$-mal im Jahr
+- $0{,}5\,\%$ pro Jahr, ein einziges Mal
+! Der Jahreszins wird auf die Monate verteilt.
+X $5000$ Fr. zu $8\,\%$ nominal, vier Termine pro Jahr, $2$ Jahre. Welcher Term stimmt?
++ $5000\cdot 1{,}02^{8}$
+- $5000\cdot 1{,}08^{8}$
+- $5000\cdot 1{,}02^{2}$
+! Pro Quartal $2\,\%$, insgesamt $8$ Quartale.
+X Welches Konto bringt am meisten?
++ $3\,\%$ nominal, monatlich verzinst
+- $3\,\%$ nominal, halbjährlich verzinst
+- $3\,\%$ nominal, jährlich verzinst
+! Mehr Termine geben mehr Zins auf Zins.
+X Effektiv sollen $6{,}09\,\%$ pro Jahr herauskommen, bei zwei Terminen. Wie gross ist der Zins pro Halbjahr?
++ $3\,\%$
+- $3{,}045\,\%$
+- $6\,\%$
+! $\sqrt{1{,}0609}=1{,}03$.
+X Welche Differentialgleichung beschreibt stetige Verzinsung mit $2\,\%$?
++ $K'=0{,}02\,K$
+- $K'=0{,}02$
+- $K'=1{,}02\,K$
+! Ihre Lösung ist $K_0\,e^{0{,}02t}$.
+FIG 2.2 intro
+FIG 2.3 0
+FIG 3.3 1 :: Ein Franken zu $100\,\%$ für ein Jahr: Mit mehr Zinsterminen rückt der Endwert an $e\approx 2{,}718$ heran, ohne die Linie zu erreichen. :: Endwert in € => Endwert in Fr.; $2$ € => $2$ Fr.
+TPL {"id": "tx", "title": "Unterjährige Zinseszinsen", "skill": "Endkapital bei m Perioden", "difficulty": 2, "text": "{K} Fr. werden {n} Jahre zu {p} % nominal mit Zinseszins verzinst, {m}-mal pro Jahr. Endkapital in Fr. (auf 2 Dezimalen)?", "params": [{"name": "K", "min": 1000, "max": 9000, "step": 1000}, {"name": "n", "min": 1, "max": 8, "step": 1}, {"name": "p", "min": 1, "max": 8, "step": 1}, {"name": "m", "min": 2, "max": 12, "step": 1, "exclude": [3, 5, 6, 7, 8, 9, 10, 11]}], "derived": [{"name": "Kn", "expr": "round(K*(1+p/100/m)^(n*m), 2)"}], "constraints": [], "answers": [{"label": "K_n", "kind": "number", "exprs": ["K*(1+p/100/m)^(n*m)"], "vars": [], "display": "{Kn} Fr."}], "hint": "$K_n = K_0 (1 + i/m)^{n m}$", "steps": ["Zins pro Termin: $i_m = {p}/100/{m}$", "Perioden: ${n} \\cdot {m}$", "$K_n = {K} \\cdot (1 + i_m)^{{n} \\cdot {m}} \\approx {Kn}$ Fr."]}
+TPL {"id": "tx", "title": "Effektiver Jahreszins", "skill": "i_eff aus i_nom und m", "difficulty": 2, "text": "Nominal {p} %, {m} Zinstermine pro Jahr. Wie gross ist der effektive Jahreszins in % (auf 3 Dezimalen)?", "params": [{"name": "p", "min": 1, "max": 10, "step": 1}, {"name": "m", "min": 2, "max": 12, "step": 1, "exclude": [3, 5, 6, 7, 8, 9, 10, 11]}], "derived": [{"name": "E", "expr": "round(100*((1+p/(100*m))^m-1), 3)"}], "constraints": [], "answers": [{"label": "Effektivzins in %", "kind": "number", "exprs": ["100*((1+p/(100*m))^m-1)"], "vars": [], "display": "{E} %"}], "hint": "$i_{\\text{eff}} = (1 + i/m)^m - 1$", "steps": ["Zins pro Termin: $i_m = {p}/100/{m}$", "$i_{\\text{eff}} = (1 + i_m)^{{m}} - 1$", "$i_{\\text{eff}} \\approx {E}$ %"]}
+TPL {"id": "tx", "title": "Stetige Verzinsung", "skill": "K_0 e^{in}", "difficulty": 1, "text": "{K} Fr. werden {n} Jahre stetig zu {p} % verzinst. Endkapital in Fr. (auf 2 Dezimalen)?", "params": [{"name": "K", "min": 1000, "max": 9000, "step": 1000}, {"name": "n", "min": 1, "max": 10, "step": 1}, {"name": "p", "min": 1, "max": 8, "step": 0.5}], "derived": [{"name": "Kn", "expr": "round(K*exp(p/100*n), 2)"}], "constraints": [], "answers": [{"label": "K_n", "kind": "number", "exprs": ["K*exp(p/100*n)"], "vars": [], "display": "{Kn} Fr."}], "hint": "$K_n = K_0 e^{i n}$", "steps": ["$i \\cdot n = {p}/100 \\cdot {n}$", "$K_n = {K} \\cdot e^{i n}$", "$K_n \\approx {Kn}$ Fr."]}
+TPL {"id": "tx", "title": "Passender Zins pro Termin", "skill": "Periodenzins aus i_eff", "difficulty": 3, "text": "Der effektive Jahreszins soll {p} % sein. Welcher Zins pro Termin ist bei {m} Zinsterminen pro Jahr nötig (in %, auf 4 Dezimalen)?", "params": [{"name": "p", "min": 1, "max": 10, "step": 1}, {"name": "m", "min": 2, "max": 12, "step": 1, "exclude": [3, 5, 6, 7, 8, 9, 10, 11]}], "derived": [{"name": "r", "expr": "round(100*((1+p/100)^(1/m)-1), 4)"}], "constraints": [], "answers": [{"label": "Zins pro Termin in %", "kind": "number", "exprs": ["100*((1+p/100)^(1/m)-1)"], "vars": [], "display": "{r} %"}], "hint": "$i_{\\text{Termin}} = (1 + i_{\\text{eff}})^{1/m} - 1$", "steps": ["$1 + i_{\\text{eff}} = 1 + {p}/100$", "$i_{\\text{Termin}} = (1 + {p}/100)^{1/{m}} - 1$", "$i_{\\text{Termin}} \\approx {r}$ %"]}
+TPL {"id": "tx", "title": "Effektivzins stetig", "skill": "Effektiver Jahreszins bei stetiger Verzinsung", "difficulty": 3, "text": "Ein Kapital wird stetig zu {p} % verzinst. Welcher jährliche Zins (Zinseszins) bringt dasselbe? (in %, auf 3 Dezimalen)", "params": [{"name": "p", "min": 1, "max": 10, "step": 1}], "derived": [{"name": "E", "expr": "round(100*(exp(p/100)-1), 3)"}], "constraints": [], "answers": [{"label": "Effektivzins in %", "kind": "number", "exprs": ["100*(exp(p/100)-1)"], "vars": [], "display": "{E} %"}], "hint": "Nach 1 Jahr: $e^{i} = 1 + i_{\\text{eff}}$.", "steps": ["$K_1 = K_0 e^{{p}/100}$", "$1 + i_{\\text{eff}} = e^{{p}/100}$", "$i_{\\text{eff}} \\approx {E}$ %"]}
+TPL {"id": "hx", "title": "Schulden auf der Kreditkarte", "skill": "Monatszins, Effektivzins und Laufzeit verbinden", "difficulty": 3, "text": "Eine Kreditkarte verlangt {z} % Zins pro Monat. Der Zins wird jeden Monat zur Schuld gezählt und mitverzinst. Du hast {K} Fr. Schulden und zahlst nichts zurück. a) Wie hoch ist der effektive Jahreszins (in %, auf 2 Dezimalen)? b) Wie hoch ist die Schuld nach {y} Jahren und {k} Monaten (in Fr., auf 2 Dezimalen)? c) Nach wie vielen Monaten hat sich die Schuld verdoppelt (auf 2 Dezimalen)? d) Welcher Monatszins ergäbe einen effektiven Jahreszins von genau {g} % (in %, auf 4 Dezimalen)?", "params": [{"name": "z", "min": 0.7, "max": 1.5, "step": 0.05}, {"name": "K", "min": 500, "max": 5000, "step": 100}, {"name": "y", "min": 2, "max": 4, "step": 1}, {"name": "k", "min": 1, "max": 11, "step": 1}, {"name": "g", "min": 8, "max": 14, "step": 1}], "derived": [{"name": "q", "expr": "1+z/100"}, {"name": "e1", "expr": "100*(q^12-1)"}, {"name": "N", "expr": "12*y+k"}, {"name": "S", "expr": "K*q^N"}, {"name": "t", "expr": "ln(2)/ln(q)"}, {"name": "c", "expr": "100*((1+g/100)^(1/12)-1)"}], "constraints": ["abs(e1-g)>0.5"], "answers": [{"label": "a) Effektivzins in %", "kind": "number", "exprs": ["e1"], "vars": [], "display": ""}, {"label": "b) Schuld in Fr.", "kind": "number", "exprs": ["S"], "vars": [], "display": ""}, {"label": "c) Zeit in Monaten", "kind": "number", "exprs": ["t"], "vars": [], "display": ""}, {"label": "d) Monatszins in %", "kind": "number", "exprs": ["c"], "vars": [], "display": ""}], "hint": "Rechne in Monaten. Der Faktor pro Monat ist $q = {q}$.", "steps": ["Faktor pro Monat: $q = 1 + \\frac{ {z}}{100} = {q}$.", "In einem Jahr sind das 12 Faktoren: ${q}^{12} \\approx {=q^12:.6}$. Der effektive Jahreszins ist rund {e1:.2} %, also mehr als $12 \\cdot {z}\\,\\% = {=12*z}\\,\\%$.", "Laufzeit in Monaten: ${y} \\cdot 12 + {k} = {N}$. Schuld: ${K} \\cdot {q}^{ {N}} \\approx {S:.2}$ Fr.", "Verdoppelung: ${q}^t = 2$, also $t = \\frac{\\ln 2}{\\ln {q}} \\approx {t:.2}$ Monate. Der Betrag der Schuld spielt keine Rolle.", "Für d) braucht es den passenden Zins pro Monat: $(1 + i)^{12} = {=1+g/100}$.", "Also $i = {=1+g/100}^{1/12} - 1 \\approx {=c/100:.6}$, das sind rund {c:.4} % pro Monat."]}
+TPL 2:h2
+TPL {"id": "hx", "title": "Wie oft wird verzinst?", "skill": "Anzahl Zinstermine aus dem Effektivzins bestimmen", "difficulty": 3, "text": "Ein Sparkonto wirbt mit {p} % Zins pro Jahr nominal. Im Kleingedruckten steht ein effektiver Jahreszins von {w} % (auf 3 Dezimalen gerundet). Die Zinsen werden mitverzinst. a) Wie viele Zinstermine pro Jahr hat das Konto? Möglich sind 1, 2, 3, 4, 6 oder 12. b) Du zahlst {K} Fr. ein. Wie viel ist auf dem Konto nach {y} Jahren und einer weiteren Zinsperiode (in Fr., auf 2 Dezimalen)? c) Die Bank will den effektiven Jahreszins auf genau {g} % erhöhen und die Zinstermine behalten. Welchen Zinssatz pro Jahr nominal braucht es (in %, auf 3 Dezimalen)?", "params": [{"name": "p", "min": 3, "max": 8, "step": 0.5}, {"name": "m", "min": 2, "max": 12, "step": 1, "exclude": [5, 7, 8, 9, 10, 11]}, {"name": "K", "min": 1000, "max": 12000, "step": 500}, {"name": "y", "min": 2, "max": 6, "step": 1}, {"name": "g", "min": 5, "max": 10, "step": 1}], "derived": [{"name": "i", "expr": "p/100"}, {"name": "f", "expr": "(1+i/m)^m"}, {"name": "w", "expr": "round(100*(f-1),3)"}, {"name": "S", "expr": "K*(1+i/m)^(m*y+1)"}, {"name": "h", "expr": "(1+g/100)^(1/m)"}, {"name": "s", "expr": "100*m*(h-1)"}, {"name": "f1", "expr": "100*((1+i/2)^2-1)"}, {"name": "f2", "expr": "100*((1+i/12)^12-1)"}, {"name": "r", "expr": "p/m"}], "constraints": ["g>w+0.2", "g<w+2.5"], "answers": [{"label": "a) Zinstermine", "kind": "number", "exprs": ["m"], "vars": [], "display": ""}, {"label": "b) Kapital in Fr.", "kind": "number", "exprs": ["S"], "vars": [], "display": ""}, {"label": "c) nominaler Zinssatz in %", "kind": "number", "exprs": ["s"], "vars": [], "display": ""}], "hint": "Setze die möglichen Anzahlen in die Formel für den effektiven Jahreszins ein und vergleiche.", "steps": ["Es gilt $i_{eff} = (1 + {i} : m)^m - 1$. Je mehr Zinstermine, desto grösser der Effektivzins: bei 2 Terminen {f1:.3} %, bei 12 Terminen {f2:.3} %.", "Probieren mit den möglichen Werten: Bei {m} Terminen ist $(1 + \\frac{ {i}}{ {m}})^{ {m}} - 1 \\approx {=f-1:.5}$, also {w} %. Das passt.", "Zinsfaktor pro Periode: $1 + \\frac{ {i}}{ {m}} \\approx {=1+i/m:.6}$. Anzahl Perioden: ${y} \\cdot {m} + 1 = {=y*m+1}$.", "Kapital: ${K} \\cdot (1 + \\frac{ {i}}{ {m}})^{ {=y*m+1}} \\approx {S:.2}$ Fr.", "Für c) braucht es zuerst den passenden Zins pro Periode: ${=1+g/100}^{1/{m}} - 1 \\approx {=h-1:.6}$.", "Der nominale Zinssatz ist {m}-mal so gross: rund {s:.3} %."]}
+TPL ~2:h4

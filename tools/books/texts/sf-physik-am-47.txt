@@ -1,0 +1,161 @@
+# Der Greedy-Algorithmus | 🥖
+SUM Brüche mit dem Verfahren von Fibonacci und Sylvester in Stammbrüche zerlegen, damit gerecht teilen und die Grenzen von gierigen Algorithmen erkennen.
+SRC Wikipedia – Stammbruch | https://de.wikipedia.org/wiki/Stammbruch
+SRC Wikipedia – Greedy-Algorithmus | https://de.wikipedia.org/wiki/Greedy-Algorithmus
+LIC CC BY-SA 4.0
+
+== Brüche in Stammbrüche zerlegen
+FROM 1
+HOOK Im alten Ägypten schrieb man Brüche fast nur als Summe von Brüchen mit Zähler $1$.
+GOAL Du zerlegst einen Bruch mit dem Greedy-Algorithmus in verschiedene Stammbrüche.
+T Ein **Stammbruch** hat den Zähler $1$, zum Beispiel $\frac12$ oder $\frac17$. Jeder Bruch zwischen $0$ und $1$ lässt sich als Summe von lauter **verschiedenen** Stammbrüchen schreiben: $\frac23=\frac12+\frac16$.
+T Der Weg dahin ist «gierig» (englisch greedy): Nimm immer den **grössten Stammbruch, der noch Platz hat**, zieh ihn ab und mach mit dem Rest gleich weiter. Fibonacci beschrieb das Verfahren $1202$, Sylvester untersuchte es $1880$.
+T Den Nenner findest du mit dem Kehrwert: Teile $\frac ba$ und runde **auf**. Bei $\frac37$ ist $\frac73\approx 2{,}33$, aufgerundet $3$. Also passt $\frac13$, aber $\frac12$ wäre zu gross.
+T Hört das immer auf? Ja. Der Rest ist $\frac ab-\frac1n=\frac{a\,n-b}{b\,n}$. Weil $\frac{1}{n-1}$ zu gross war, ist $a\,n-b<a$. Der **Zähler wird also bei jedem Schritt kleiner**, bis er $1$ ist.
+K Kehrwert ausrechnen, aufrunden: Das ist der Nenner.
+K Abziehen, kürzen, weiter mit dem Rest.
+K Fertig, wenn der Rest selbst ein Stammbruch ist.
+E Zwei Schritte :: $\frac25$: $2{,}5$ aufgerundet $3$. $\frac25-\frac13=\frac1{15}$. Also $\frac25=\frac13+\frac1{15}$.
+D Stammbruch :: Bruch mit Zähler $1$ und natürlichem Nenner
+D Greedy-Algorithmus :: Verfahren, das in jedem Schritt das nimmt, was gerade am besten aussieht
+D Kehrwert :: Bruch mit vertauschtem Zähler und Nenner
+M Nenner des grössten passenden Stammbruchs :: n=\left\lceil\frac ba\right\rceil :: Die Klammer $\lceil\ \rceil$ heisst: auf die nächste ganze Zahl aufrunden.
+M Rest :: \frac ab-\frac1n=\frac{a\,n-b}{b\,n} :: Danach kürzen, wenn es geht.
+B Drei Stammbrüche :: Zerlege $\frac45$ mit dem Greedy-Algorithmus. :: $\frac45=\frac12+\frac14+\frac1{20}$
+B> Kehrwert $1{,}25$, aufgerundet $2$. :: \frac45-\frac12=\frac{3}{10}
+B> Kehrwert $3{,}33$, aufgerundet $4$. :: \frac{3}{10}-\frac14=\frac{1}{20}
+B> Der Rest ist ein Stammbruch: fertig. :: \frac45=\frac12+\frac14+\frac1{20}
+S Der grösste Stammbruch, der passt
+N $\frac{5}{12}$: Der Kehrwert ist $\frac{12}{5}=2{,}4$, aufgerundet **$3$**. Probe: $\frac13=\frac{4}{12}$ passt, $\frac12=\frac{6}{12}$ nicht.
+N Ist der Kehrwert schon ganz, ist der Bruch selbst ein Stammbruch: $\frac{3}{12}=\frac14$.
+Q# Welchen Nenner hat der grösste Stammbruch, der in $\frac{3}{10}$ Platz hat? :: 4 ! $\frac{10}{3}\approx 3{,}33$, aufgerundet $4$.
+P# Welchen Nenner hat der grösste Stammbruch, der in $\frac{7}{9}$ Platz hat? :: 2 ! $\frac97\approx 1{,}29$, aufgerundet $2$.
+P Warum rundet man auf und nicht ab?
++ Abgerundet wäre der Stammbruch zu gross
+- Abgerundet wäre der Nenner nicht ganz
+- Aufgerundet wird der Stammbruch am grössten
+! Kleinerer Nenner heisst grösserer Bruch.
+S Bis der Rest aufgeht
+N $\frac37-\frac13=\frac{9-7}{21}=\frac{2}{21}$. Der Kehrwert ist $10{,}5$, also $\frac{1}{11}$. Der neue Rest ist $\frac{2}{21}-\frac1{11}=\frac{1}{231}$. Fertig: $\frac37=\frac13+\frac1{11}+$ **$\frac1{231}$**.
+N Die Zähler der Reste sind $3$, $2$, $1$. Die Nenner können dabei sehr gross werden.
+Q# Welcher Rest bleibt, wenn du von $\frac57$ den grössten passenden Stammbruch abziehst? :: 3/14 ! $\frac75=1{,}4$, aufgerundet $2$: $\frac57-\frac12=\frac{10-7}{14}$.
+P Wie lautet die Greedy-Zerlegung von $\frac38$?
++ $\frac13+\frac1{24}$
+- $\frac14+\frac18$
+- $\frac12-\frac18$
+! Der grösste passende Stammbruch ist $\frac13$. $\frac14+\frac18$ stimmt zwar als Summe, ist aber nicht das Ergebnis von Greedy.
+P# Greedy zerlegt $\frac{7}{12}$ in $\frac12+\frac1m$. Wie gross ist $m$? :: 12 ! $\frac{7}{12}-\frac{6}{12}=\frac{1}{12}$.
+W Alle Stammbrüche der Greedy-Zerlegung sind verschieden. :: Nach jedem Schritt ist der Rest kleiner als der gerade abgezogene Stammbruch.
+W Der Zähler des Rests wird in jedem Schritt kleiner. :: Darum endet das Verfahren.
+F Für $\frac{5}{11}$ beginnt Greedy mit $\frac12$. :: $\frac12>\frac{5}{11}$. Es beginnt mit $\frac13$.
+F Jeder Bruch hat nur eine einzige Zerlegung in Stammbrüche. :: $\frac38$ ist $\frac13+\frac1{24}$ und auch $\frac14+\frac18$.
+C Ein Bruch mit Zähler $1$ heisst ___. :: Stammbruch :: Zum Beispiel $\frac15$.
+O Ordne die Schritte der Zerlegung :: Kehrwert des Bruchs berechnen :: auf die nächste ganze Zahl aufrunden :: Stammbruch mit diesem Nenner abziehen :: mit dem Rest von vorn beginnen
+Z Was tut der Greedy-Algorithmus in jedem Schritt?
++ den grössten passenden Stammbruch abziehen
+- den kleinsten passenden Stammbruch abziehen
+- den Bruch in zwei gleiche Teile zerlegen
+! Gierig heisst: gleich das Grösste nehmen.
+X Welche Zerlegung findet Greedy für $\frac56$?
++ $\frac12+\frac13$
+- $\frac13+\frac14+\frac14$
+- $\frac12+\frac16+\frac16$
+! $\frac56-\frac12=\frac13$, und das ist schon ein Stammbruch.
+X Mit welchem Stammbruch beginnt Greedy bei $\frac{4}{17}$?
++ $\frac15$
+- $\frac14$
+- $\frac1{17}$
+! $\frac{17}{4}=4{,}25$, aufgerundet $5$.
+X Wie viele Schritte braucht Greedy höchstens für einen Bruch mit Zähler $4$?
++ $4$
+- $2$
+- beliebig viele
+! Der Zähler sinkt jedes Mal um mindestens $1$.
+X Was bleibt von $\frac{3}{5}$ nach dem ersten Schritt?
++ $\frac1{10}$
+- $\frac{2}{3}$
+- $\frac{4}{15}$
+! $\frac53\approx 1{,}67$, aufgerundet $2$: $\frac35-\frac12=\frac{1}{10}$.
+FIG 1.4 intro
+FIG 1.1 1
+TPL {"id": "tx", "title": "Grösster passender Stammbruch", "skill": "Greedy-Nenner bestimmen", "difficulty": 1, "text": "Bestimme den grössten Stammbruch $\\frac{1}{n\\,}$ mit $\\frac{1}{n\\,} \\le \\frac{ {a} }{ {b} }$. Gib $n$ an.", "params": [{"name": "a", "min": 2, "max": 9, "step": 1, "exclude": []}, {"name": "b", "min": 3, "max": 40, "step": 1, "exclude": []}], "derived": [{"name": "n", "expr": "ceil(b/a)"}], "constraints": ["a < b", "gcd(a, b) == 1"], "answers": [{"label": "n", "kind": "number", "exprs": ["n"], "vars": [], "display": "{n}"}], "hint": "Teile den Nenner durch den Zähler und runde auf.", "steps": ["Rechne $\\frac{ {b} }{ {a} } \\approx {=round(b/a, 2)}$ (auf 2 Dezimalen gerundet).", "Runde auf: $n = \\lceil \\frac{ {b} }{ {a} } \\rceil = {n}$.", "Also ist $\\frac{1}{ {n} }$ der grösste passende Stammbruch."]}
+TPL 1:t2 1:t3 1:t4 1:t6 1:h1 1:h4
+
+== Gerecht zuteilen und wo Greedy scheitert
+FROM 1 2
+HOOK Fünf Brote für sechs Personen. Mit Stammbrüchen bekommen alle dieselben Stücke, und es gibt wenig Krümel.
+GOAL Du löst Zuteilungsaufgaben mit Stammbrüchen und erkennst, wann ein gieriges Verfahren nicht das Beste findet.
+T Teilst du $5$ Brote auf $6$ Personen auf, bekommt jede $\frac56$. Statt jedes Brot in Sechstel zu schneiden, zerlegst du den Anteil: $\frac56=\frac12+\frac13$. Jede Person erhält **eine Hälfte und ein Drittel**. Für $6$ Hälften brauchst du $3$ Brote, für $6$ Drittel $2$ Brote.
+T Ob es aufgeht, prüfst du so: Für jeden Stammbruch $\frac1n$ brauchst du so viele Stücke, wie Personen da sind. Ist die Personenzahl durch $n$ teilbar, gibt das lauter ganz aufgeschnittene Brote.
+T Gierige Verfahren sind schnell und einfach, denn sie schauen nie zurück. Genau das ist ihre Schwäche: Die beste Wahl **im Moment** führt nicht immer zur besten Lösung **am Ende**.
+T Bei Stammbrüchen findet Greedy immer eine richtige Zerlegung, aber nicht immer die kürzeste. Und bei anderen Zuteilungen, etwa beim Packen eines Rucksacks, kann das Ergebnis deutlich schlechter sein als das beste.
+K Anteil pro Person = Anzahl Dinge durch Anzahl Personen.
+K Anteil in Stammbrüche zerlegen: Das sind die Stücke.
+K Greedy gibt immer eine Lösung, aber nicht immer die beste.
+E Nicht die kürzeste :: $\frac{59}{120}$: Greedy gibt $\frac13+\frac17+\frac1{65}+\frac1{10920}$. Kürzer ist $\frac15+\frac16+\frac18$.
+D Zuteilungsproblem :: Aufgabe, etwas nach einer Regel auf mehrere zu verteilen
+D optimal :: so gut wie möglich; keine andere Lösung ist besser
+D lokal beste Wahl :: Wahl, die im Moment am besten ist, ohne an später zu denken
+M Anteil pro Person :: \frac{\text{Anzahl Dinge}}{\text{Anzahl Personen}} :: Diesen Bruch zerlegst du in Stammbrüche.
+B Brote verteilen :: $3$ Brote sollen gerecht auf $5$ Personen verteilt werden. Welche Stücke bekommt jede Person nach Greedy? :: Eine Hälfte und ein Zehntel
+B> Anteil pro Person. :: \frac35
+B> Grösster passender Stammbruch: Kehrwert $1{,}67$, aufgerundet $2$. :: \frac35-\frac12=\frac1{10}
+B> Stücke zählen: $5$ Hälften und $5$ Zehntel. :: 5\cdot\frac12+5\cdot\frac1{10}=2{,}5+0{,}5=3
+S Brote und Personen
+N $3$ Brote für $4$ Personen: $\frac34=\frac12+\frac14$. $4$ Hälften sind $2$ Brote, $4$ Viertel sind $1$ Brot. Alle bekommen **dieselben zwei Stücke**.
+N Würdest du jedes Brot in Viertel schneiden, gäbe es $12$ Stücke. So sind es nur $8$.
+Q $2$ Brote für $3$ Personen: Welche Stücke bekommt jede Person nach Greedy?
++ $\frac12$ und $\frac16$
+- $\frac13$ und $\frac16$
+- $\frac12$ und $\frac13$
+! $\frac23-\frac12=\frac16$.
+P# $7$ Brote werden auf $12$ Personen verteilt. Greedy gibt jeder Person $\frac12+\frac1{12}$. Wie viele Brote werden halbiert? :: 6 ! $12$ Hälften sind $6$ Brote. Das siebte wird in Zwölftel geschnitten.
+P# Ein Erbe geht zu $\frac12$, $\frac13$ und $\frac19$ an drei Personen. Welcher Anteil bleibt übrig? :: 1/18 ! $\frac12+\frac13+\frac19=\frac{9+6+2}{18}=\frac{17}{18}$.
+S Wo Gier schadet
+N Münzen zu $1$, $3$ und $4$, gesucht ist der Betrag $6$ mit möglichst wenigen Münzen. Greedy nimmt $4+1+1$, das sind drei. Besser ist $3+3$: **zwei Münzen**.
+N Mit den Schweizer Münzen klappt Greedy dagegen immer. Ob Gier gut geht, hängt also von der Aufgabe ab.
+Q Ein Rucksack trägt $10$ kg. Dinge: $6$ kg mit Wert $30$ und zweimal $5$ kg mit Wert $24$. Greedy nimmt immer das wertvollste. Was passiert?
++ Greedy erreicht $30$, möglich wären $48$
+- Greedy erreicht $48$, das ist das Beste
+- Greedy erreicht $54$, das ist das Beste
+! Nach dem $6$-kg-Ding hat kein $5$-kg-Ding mehr Platz.
+P# Münzen zu $1$, $10$ und $25$. Wie viele Münzen braucht Greedy für den Betrag $30$? :: 6 ! $25$ und fünfmal $1$. Besser wären drei Zehner.
+P Was ist typisch für einen Greedy-Algorithmus?
++ Eine getroffene Wahl wird nie rückgängig gemacht
+- Alle Möglichkeiten werden durchprobiert
+- Jeder Schritt wird mehrmals verbessert
+! Darum ist er schnell, aber nicht immer optimal.
+W Greedy liefert bei Stammbrüchen immer eine richtige Summe. :: Das Verfahren endet immer, und es wird genau gerechnet.
+W Eine andere Zerlegung kann weniger Stammbrüche haben als die von Greedy. :: Zum Beispiel bei $\frac{59}{120}$.
+F Die beste Wahl in jedem Schritt führt immer zum besten Gesamtergebnis. :: Beim Rucksack zum Beispiel nicht.
+F Bei $5$ Broten für $6$ Personen bekommt jede Person $\frac65$ Brot. :: Brote durch Personen: $\frac56$.
+C Das englische Wort für «gierig», nach dem diese Verfahren heissen, ist ___. :: greedy | Greedy :: Es steht im Namen des Algorithmus.
+Z Warum ist die Zerlegung in Stammbrüche beim Teilen praktisch?
++ Alle bekommen gleiche, eher grosse Stücke
+- Man muss die Brote gar nicht schneiden
+- Jede Person bekommt mehr als vorher
+! Der Anteil bleibt gleich, nur die Stücke sind grösser.
+X $4$ Pizzas für $5$ Personen. Welche Stücke gibt Greedy jeder Person?
++ $\frac12$, $\frac14$ und $\frac1{20}$
+- $\frac12$, $\frac15$ und $\frac1{10}$
+- $\frac15$, $\frac15$ und $\frac25$
+! $\frac45-\frac12=\frac3{10}$, dann $\frac3{10}-\frac14=\frac1{20}$.
+X Münzen zu $1$, $5$ und $8$. Betrag $10$. Was ist richtig?
++ Greedy braucht $3$ Münzen, möglich sind $2$
+- Greedy braucht $2$ Münzen, weniger geht nicht
+- Greedy braucht $10$ Münzen, möglich sind $3$
+! Greedy: $8+1+1$. Besser: $5+5$.
+X Wie viele Stücke entstehen, wenn $6$ Personen je eine Hälfte und ein Drittel bekommen?
++ $12$
+- $5$
+- $30$
+! Jede Person erhält zwei Stücke.
+X Wann ist ein Greedy-Verfahren eine gute Wahl?
++ wenn es schnell gehen soll und «gut genug» reicht
+- wenn sicher die beste Lösung gefunden werden muss
+- wenn man frühere Entscheide oft ändern will
+! Nur bei manchen Aufgaben ist das Ergebnis garantiert optimal.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.3 1 :: Das Erbe von $18$ Tieren mit den Anteilen $\frac12$, $\frac13$ und $\frac19$: Zusammen sind das nur $17$ Tiere. Eines bleibt übrig.
+TPL 1:t5 1:h2 1:h3

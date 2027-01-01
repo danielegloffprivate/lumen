@@ -1,0 +1,172 @@
+# Modellergebnisse deuten | 🧐
+SUM Anfangswert, Grenzwert, Änderungsrate und Wendepunkt einer Modellrechnung in Worten deuten und die Grenzen des Modells nennen.
+SRC Wikipedia – Beschränktes Wachstum | https://de.wikipedia.org/wiki/Beschr%C3%A4nktes_Wachstum
+SRC Wikipedia – Logistische Funktion | https://de.wikipedia.org/wiki/Logistische_Funktion
+LIC CC BY-SA 4.0
+
+== Anfang, Ziel und Tempo
+FROM 1
+HOOK $B(t)=40-30\,e^{-0{,}5t}$. Aus dieser einen Zeile liest du eine ganze Geschichte ab.
+GOAL Du deutest Anfangswert, Grenzwert und Änderungsrate einer Modellfunktion im Sachzusammenhang.
+T Eine Rechnung ist erst fertig, wenn du das Ergebnis in Worte übersetzt: **Was, wann, wie viel, mit welcher Einheit?** Bei $B(t)=S-(S-B_0)\,e^{-kt}$ hat jeder Buchstabe eine Bedeutung.
+T $B(0)=B_0$ ist der **Anfangswert**. Für $t\to\infty$ geht $e^{-kt}$ gegen null, übrig bleibt der **Grenzwert** $S$. So viel wird auf lange Sicht erreicht. $S-B(t)$ ist das, was noch fehlt.
+T Die Ableitung $B'(t)$ ist das **Tempo** in «Einheit pro Zeit». Am Anfang ist sie $B'(0)=k\,(S-B_0)$ und danach wird sie immer kleiner. Positiv heisst Zunahme, negativ heisst Abnahme.
+T $k$ sagt, wie schnell die Lücke schrumpft. Nach der Zeit $\frac{\ln 2}{k}$ ist sie nur noch halb so gross.
+K $t=0$ einsetzen: Anfangswert. $t\to\infty$: Grenzwert.
+K $B'$ hat die Einheit «$B$ pro Zeit».
+K Der Grenzwert wird im Modell nie ganz erreicht.
+E Deutung :: $T(t)=20+60\,e^{-0{,}1t}$: Das Getränk startet bei $80\,°C$, kühlt ab und nähert sich $20\,°C$, der Raumtemperatur.
+D Anfangswert :: Wert der Modellfunktion zur Zeit $t=0$
+D Grenzwert :: Wert, dem sich die Funktion für sehr grosse $t$ nähert
+D Sättigungsmanko :: Abstand $S-B(t)$, der bis zur Schranke noch fehlt
+M Beschränktes Wachstum :: B(t)=S-(S-B_0)\,e^{-kt} :: $S$ Grenzwert, $B_0$ Anfangswert, $k$ Tempo.
+M Änderungsrate :: B'(t)=k\,\bigl(S-B(t)\bigr) :: Je kleiner die Lücke, desto langsamer.
+B Eine Modellfunktion deuten :: $B(t)=40-30\,e^{-0{,}5t}$ beschreibt die Wassermenge in einem Becken in Litern, $t$ in Minuten. Deute Anfang, Ende und Anfangstempo. :: Start $10$ Liter, Ziel $40$ Liter, anfangs $15$ Liter pro Minute.
+B> $t=0$ einsetzen. :: B(0)=40-30=10
+B> Grenzwert für grosses $t$. :: \lim_{t\to\infty}B(t)=40
+B> Ableiten. :: B'(t)=15\,e^{-0{,}5t}
+B> Tempo am Anfang. :: B'(0)=15
+S Aus der Funktion ablesen
+N Bei $T(t)=20+60\,e^{-0{,}1t}$ steht vorn der Grenzwert $20$. Die Zahl vor $e$ ist der Abstand am Anfang, also $T(0)=$ **$80$**.
+N Steht ein Minus vor dem $e$-Term, steigt die Kurve. Steht ein Plus davor, fällt sie (wenn der Exponent negativ ist).
+Q Ein Modell sagt $F(t)=900-700\,e^{-0{,}2t}$ Fische nach $t$ Jahren. Was bedeutet die Zahl $900$?
++ So viele Fische sind es auf lange Sicht
+- So viele Fische sind es am Anfang
+- So viele Fische kommen pro Jahr dazu
+! $700\,e^{-0{,}2t}$ geht gegen null. Am Anfang sind es $200$.
+P# $F(t)=900-700\,e^{-0{,}2t}$ gibt die Anzahl Fische nach $t$ Jahren an. Mit welcher Rate wächst der Bestand bei $t=0$ (in Fischen pro Jahr)? :: 140 ! $F'(t)=140\,e^{-0{,}2t}$.
+P $T'(3)=-2{,}5$ bei einer Temperatur in $°C$ und $t$ in Minuten. Was heisst das?
++ Nach $3$ min sinkt sie um $2{,}5$ Grad pro min
+- Nach $3$ min beträgt sie $-2{,}5\,°C$
+- In $3$ min ist sie um $2{,}5$ Grad gesunken
+! $T'$ ist eine momentane Rate, kein Wert und keine Differenz.
+S Zeiten und Messwerte einordnen
+N Ein Tee folgt $T(t)=20+60\,e^{-kt}$ und hat nach $7$ Minuten $50\,°C$. Dann ist $30=60\,e^{-7k}$, also $k=\frac{\ln 2}{7}\approx 0{,}099$ pro Minute. Die Lücke **halbiert sich alle $7$ Minuten**.
+N Kommt eine negative Zeit heraus, liegt der Zeitpunkt **vor** dem Start der Messung. Kommt keine Lösung heraus, wird der Wert nie erreicht, zum Beispiel $15\,°C$ in einem Raum mit $20\,°C$.
+Q# Ein Tee startet bei $80\,°C$ im Raum mit $20\,°C$. Nach $7$ min hat er $50\,°C$. Wie viele Grad hat er nach $14$ min? :: 35 ! Die Lücke $60$ halbiert sich zweimal: $60\to 30\to 15$. Also $20+15$.
+P Die Rechnung «Wann war der Kaffee $85\,°C$ heiss?» gibt $t=-4$ (in Minuten ab der ersten Messung). Was heisst das?
++ vier Minuten vor der ersten Messung
+- vier Minuten nach der ersten Messung
+- die Rechnung ist sicher falsch
+! Das Modell gilt auch rückwärts, solange der Kaffee schon dastand.
+P Nach dem Modell $B(t)=50-20\,e^{-t}$ fragt jemand, wann $B=60$ ist. Was ist die Antwort?
++ nie, denn $B$ bleibt unter $50$
+- bei $t=\ln 2$
+- erst nach sehr langer Zeit
+! $-20\,e^{-t}=10$ hat keine Lösung, weil $e^{-t}$ positiv ist.
+W Der Grenzwert hängt beim beschränkten Wachstum nicht vom Anfangswert ab. :: $B(t)$ geht immer gegen $S$.
+W $B'(0)$ ist die Steigung der Kurve am Start. :: Ableitung heisst Steigung.
+F In $B(t)=100-80\,e^{-t}$ ist der Anfangswert $80$. :: $B(0)=100-80=20$.
+F Die Schranke $S$ wird im Modell nach endlicher Zeit genau erreicht. :: $e^{-kt}$ wird nie null.
+C Der Wert, dem sich eine Modellfunktion für sehr grosse Zeiten nähert, heisst ___. :: Grenzwert | Schranke | Sättigungswert :: Zeichen: $\lim_{t\to\infty}$.
+Z Welche Einheit hat $B'(t)$, wenn $B$ in Litern und $t$ in Stunden gemessen wird?
++ Liter pro Stunde
+- Liter mal Stunde
+- Stunden pro Liter
+! Eine Rate ist Menge durch Zeit.
+X $T(t)=18+57\,e^{-0{,}08t}$. Wie gross ist die Anfangstemperatur?
++ $75\,°C$
+- $57\,°C$
+- $18\,°C$
+! $18+57=75$.
+X $M(t)=40-40\,e^{-0{,}3t}$ ist die Menge eines Medikaments in mg. Was ist richtig?
++ Am Anfang ist nichts im Körper
+- Am Anfang sind $40$ mg im Körper
+- Auf lange Sicht ist nichts im Körper
+! $M(0)=0$, und der Grenzwert ist $40$ mg.
+X Die Lücke zur Raumtemperatur halbiert sich alle $5$ Minuten und ist am Anfang $48$ Grad. Wie gross ist sie nach $20$ Minuten?
++ $3$ Grad
+- $12$ Grad
+- $6$ Grad
+! Viermal halbieren: $24$, $12$, $6$, $3$.
+X Zwei Becken folgen $B'=k\,(S-B)$ mit gleichem $S$ und gleichem $B_0$, aber Becken 1 hat das grössere $k$. Was folgt?
++ Becken 1 nähert sich $S$ schneller
+- Becken 1 erreicht einen höheren Endwert
+- Becken 1 startet höher
+! $k$ bestimmt nur das Tempo.
+FIG 1.0 intro
+FIG 1.2 0 :: Ein Bestand mit $S=40$ startet bei $0$. Die Anfangsrate ist die Steigung ganz am Anfang: Bliebe das Tempo gleich, kämen pro Zeiteinheit $20$ dazu.
+FIG 1.1 1 :: Der Tee kühlt immer langsamer ab. Seine Kurve schmiegt sich an die Raumtemperatur von $20\,°C$ an.
+TPL 1:t1 1:t2 1:t3 1:t4 1:t7 ~1:h1 1:h3 ~1:h4
+
+== Der Wendepunkt und die Grenzen des Modells
+FROM 2 1
+HOOK Ein Modell kann genau rechnen und trotzdem Unsinn vorhersagen. Du musst merken, wann.
+GOAL Du deutest den Wendepunkt beim logistischen Wachstum und prüfst, ob ein Ergebnis sinnvoll ist.
+T Die Lösung von $f'=k\,f\,(G-f)$ ist $f(t)=\frac{G}{1+\left(\frac{G}{f(0)}-1\right)e^{-kGt}}$. Mit der Probe lässt sie sich bestätigen. Für grosses $t$ geht $f(t)$ gegen $G$.
+T Am **Wendepunkt** wechselt die S-Kurve ihre Krümmung. Dort ist $f=\frac G2$, und die Wachstumsrate ist am grössten: $f'=\frac{k\,G^2}{4}$. Vorher wird das Wachstum immer schneller, nachher immer langsamer.
+T Der Zeitpunkt folgt aus $f(t)=\frac G2$. Dann muss der Nenner $2$ sein, und es ist $t_W=\frac{1}{kG}\ln\left(\frac{G}{f(0)}-1\right)$.
+T Zum Deuten gehört die **Kritik**: Passen Vorzeichen und Grössenordnung? Gelten die Annahmen noch? Eine Vorhersage weit über die gemessenen Daten hinaus ist unsicher.
+K Wendepunkt: halbe Kapazität, grösstes Tempo.
+K Runde so, wie es zur Sache passt: Es gibt keine halben Fische.
+K Ein Modell gilt nur, solange seine Annahmen gelten.
+E Deutung :: «$t_W=4{,}4$ Tage» heisst: Nach etwa $4{,}4$ Tagen verbreitet sich das Gerücht am schnellsten, danach flaut es ab.
+D Wendepunkt :: Stelle, an der die Krümmung wechselt; hier die Stelle mit der grössten Wachstumsrate
+D Gültigkeitsbereich :: Zeitraum oder Wertebereich, in dem die Annahmen des Modells zutreffen
+D Extrapolation :: Vorhersage ausserhalb des Bereichs, aus dem die Daten stammen
+M Logistische Funktion :: f(t)=\frac{G}{1+\left(\frac{G}{f(0)}-1\right)e^{-kGt}} :: Grenzwert $G$, Anfangswert $f(0)$.
+M Wendepunkt :: t_W=\frac{1}{kG}\,\ln\left(\frac{G}{f(0)}-1\right),\quad f(t_W)=\frac G2 :: Nur für $0<f(0)<\frac G2$ liegt er in der Zukunft.
+B Ein Gerücht :: In einer Schule mit $1000$ Personen wissen $100$ Bescheid. $f'=0{,}0005\,f\,(1000-f)$, $t$ in Tagen. Wann geht es am schnellsten, und wie schnell? :: Nach etwa $4{,}39$ Tagen, mit $125$ Personen pro Tag.
+B> $kG$ ausrechnen. :: kG=0{,}0005\cdot 1000=0{,}5
+B> Klammer ausrechnen. :: \frac{1000}{100}-1=9
+B> Zeitpunkt. :: t_W=\frac{\ln 9}{0{,}5}\approx 4{,}39
+B> Grösste Rate. :: \frac{k\,G^2}{4}=\frac{0{,}0005\cdot 1000^2}{4}=125
+S Den Wendepunkt deuten
+N Im Beispiel mit $G=1000$ wissen nach $4{,}39$ Tagen $500$ Personen Bescheid. In diesem Moment erfahren es $125$ Personen pro Tag neu. Das ist das **grösste Tempo**.
+N Die Rate $125$ gilt nur in diesem Moment. Am nächsten Tag kommen etwas weniger Leute dazu.
+Q Eine Epidemie folgt dem logistischen Modell. Was passiert am Wendepunkt?
++ Die Zahl der neuen Fälle pro Tag ist am grössten
+- Die Zahl aller Fälle nimmt von da an ab
+- Alle Menschen sind angesteckt
+! Die Gesamtzahl wächst weiter, aber immer langsamer.
+P# $f'=0{,}001\,f\,(200-f)$. Wie gross ist die grösste Wachstumsrate? :: 10 ! $\frac{0{,}001\cdot 200^2}{4}=10$.
+P# $G=600$, $f(0)=60$, $kG=0{,}4$ pro Tag. Nach wie vielen Tagen ist das Wachstum am grössten? Runde auf 2 Dezimalen. :: ln(9)/0.4 ! $\frac{600}{60}-1=9$ und $\frac{\ln 9}{0{,}4}\approx 5{,}49$.
+S Ist das Ergebnis sinnvoll?
+N Ein Bakterienmodell $N(t)=100\,e^{0{,}7t}$ ($t$ in Stunden) sagt für $t=100$ rund $2{,}5\cdot 10^{32}$ Bakterien voraus. Eine solche Menge wäre viele Milliarden Tonnen schwer. Die Annahme «genug Nahrung» **gilt längst nicht mehr**.
+N Prüfe auch die Einheit und das Runden: «$37{,}6$ Rehe» deutest du als «etwa $38$ Rehe».
+Q Ein Modell wurde mit Daten aus $10$ Tagen bestimmt. Welche Vorhersage ist am unsichersten?
++ die für Tag $200$
+- die für Tag $5$
+- die für Tag $11$
+! Weit ausserhalb der Daten können die Annahmen nicht mehr stimmen.
+P Ein Abkühlungsmodell rechnet mit konstant $20\,°C$ im Raum. Nachts sinkt die Raumtemperatur auf $12\,°C$. Was folgt?
++ Eine Modellannahme ist verletzt
+- Die DGL wurde falsch gelöst
+- Der Anfangswert war falsch
+! Das Modell rechnet richtig, aber mit einer Annahme, die nicht mehr gilt.
+P Das Modell liefert für $t=8$ eine Fischzahl von $-40$. Was ist richtig?
++ Das Modell gilt dort nicht mehr
+- Es fehlen $40$ Fische im See
+- Man rechnet mit $+40$ weiter
+! Ein Bestand kann nicht negativ sein.
+W Beim logistischen Wachstum nähert sich der Bestand von unten der Kapazität, wenn er kleiner startet. :: $G-f$ bleibt positiv.
+W Startet der Bestand über $\frac G2$, aber unter $G$, wird das Wachstum von Anfang an langsamer. :: Der Wendepunkt liegt dann in der Vergangenheit.
+F Am Wendepunkt ist die Wachstumsrate null. :: Dort ist sie am grössten.
+F Stimmt ein Modell mit alten Daten überein, stimmt jede Vorhersage. :: Die Annahmen können später verletzt sein.
+C Eine Vorhersage ausserhalb des gemessenen Bereichs heisst ___. :: Extrapolation :: «Extra» bedeutet ausserhalb.
+Z Bei welchem Bestand liegt der Wendepunkt der logistischen Kurve?
++ bei $\frac G2$
+- bei $G$
+- bei $f(0)$
+! Dort hat $f\,(G-f)$ den grössten Wert.
+X $f(t)=\frac{500}{1+4\,e^{-0{,}3t}}$. Wie gross ist der Anfangswert?
++ $100$
+- $125$
+- $500$
+! $\frac{500}{1+4}=100$.
+X $f(t)=\frac{500}{1+4\,e^{-0{,}3t}}$. Welchem Wert nähert sich $f$ auf lange Sicht?
++ $500$
+- $100$
+- $250$
+! $e^{-0{,}3t}$ geht gegen null, der Nenner gegen $1$.
+X Ein Modell sagt «$N(6)=812{,}4$ Käfer». Wie deutest du das am besten?
++ Nach $6$ Zeiteinheiten sind es etwa $810$ Käfer
+- Es sind genau $812{,}4$ Käfer
+- Pro Zeiteinheit kommen $812$ Käfer dazu
+! Ein Modellwert ist eine Schätzung, kein gezählter Wert.
+X Warum versagt exponentielles Wachstum als Modell auf lange Sicht?
++ Nahrung und Platz sind begrenzt
+- Die Exponentialfunktion hat eine Schranke
+- Die Ableitung wird irgendwann negativ
+! Die Annahme «Rate proportional zum Bestand» gilt dann nicht mehr.
+TPL 1:t5 1:t6 ~1:h2

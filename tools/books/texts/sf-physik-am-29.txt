@@ -1,0 +1,154 @@
+# Lösungen einer Differentialgleichung bestätigen | 🔎
+SUM Mit der Probe zeigen, dass eine Funktion eine Differentialgleichung löst, und Zahlen so bestimmen, dass es passt.
+SRC Wikipedia – Gewöhnliche Differentialgleichung | https://de.wikipedia.org/wiki/Gew%C3%B6hnliche_Differentialgleichung
+SRC Wikipedia – Lineare gewöhnliche Differentialgleichung | https://de.wikipedia.org/wiki/Lineare_gew%C3%B6hnliche_Differentialgleichung
+LIC CC BY-SA 4.0
+
+== Die Probe: ableiten, einsetzen, vergleichen
+FROM 1 2
+HOOK Eine Lösung zu finden kann schwer sein. Zu prüfen, ob eine stimmt, ist reines Handwerk.
+GOAL Du bestätigst oder widerlegst mit der Probe, dass eine Funktion eine DGL löst.
+T Ist die Funktion schon gegeben, brauchst du kein Lösungsverfahren. Du machst die **Probe**: Ableitungen bilden, in die DGL einsetzen, beide Seiten vergleichen.
+T Die Funktion ist eine Lösung, wenn links und rechts **für jedes $x$** dasselbe steht. Stimmt es nur an einzelnen Stellen, ist sie keine Lösung.
+T Praktisch ist der **Rest** $R(x)=$ linke Seite minus rechte Seite. Die Funktion löst die DGL genau dann, wenn $R(x)=0$ für alle $x$ ist. Gehört eine Anfangsbedingung dazu, prüfst du sie zusätzlich.
+K Ableiten, einsetzen, vereinfachen, vergleichen.
+K Eine einzige Stelle mit $R \neq 0$ widerlegt die Lösung.
+K Eine Stelle mit $R=0$ beweist noch nichts.
+E Keine Lösung :: $y=x^2$ in $y'=y$: links $2x$, rechts $x^2$. Gleich ist das nur für $x=0$ und $x=2$.
+D Probe :: Einsetzen der Funktion und ihrer Ableitungen in die Differentialgleichung
+D Rest :: linke Seite minus rechte Seite nach dem Einsetzen
+D identisch null :: null für jedes $x$, nicht nur an einzelnen Stellen
+M Rest bei $y'=f(x,y)$ :: R(x)=y'(x)-f\bigl(x,y(x)\bigr) :: $R(x)=0$ für alle $x$ heisst: $y$ ist eine Lösung.
+B Probe mit Produktregel :: Zeige: $y=x\,e^{2x}$ löst $y'-2y=e^{2x}$. :: Beide Seiten sind $e^{2x}$, also ist $y$ eine Lösung.
+B> Ableiten mit Produkt- und Kettenregel. :: y'=e^{2x}+2x\,e^{2x}
+B> In die linke Seite einsetzen. :: y'-2y=e^{2x}+2x\,e^{2x}-2x\,e^{2x}
+B> Vereinfachen. :: y'-2y=e^{2x}
+B> Mit der rechten Seite vergleichen. :: e^{2x}=e^{2x}\ \checkmark
+S Erste Ordnung prüfen
+N Löst $y=x^3$ die Gleichung $x\,y'=3y$? Ableiten: $y'=3x^2$. Links: $x\cdot 3x^2=3x^3$. Rechts: $3x^3$. Beide Seiten sind **für jedes $x$ gleich**, also ja.
+N Löst $y=x^3+1$ dieselbe Gleichung? Links wieder $3x^3$, rechts aber $3x^3+3$. Der Rest ist $-3$, also nein.
+Q Welche Funktion löst $y'=2y-2x$?
++ $y=x+\frac12$
+- $y=x-\frac12$
+- $y=x$
+! $y'=1$ und $2\left(x+\frac12\right)-2x=1$. Bei $y=x$ steht rechts $0$.
+P# Setze $y=x^2$ in $y'=y$ ein. Wie gross ist der Rest $R=y'-y$ bei $x=1$? :: 1 ! $R=2\cdot 1-1^2=1$. Weil er nicht null ist, ist $y=x^2$ keine Lösung.
+P Was zeigt $R(2)=0$ bei einer Funktion, wenn man $R$ sonst nicht kennt?
++ noch nichts Sicheres
+- dass sie eine Lösung ist
+- dass sie keine Lösung ist
+! Der Rest muss für alle $x$ null sein. Eine Stelle kann Zufall sein.
+S Zweite Ordnung prüfen
+N Löst $y=\sin(3x)$ die Gleichung $y''=-9y$? Mit der Kettenregel ist $y'=3\cos(3x)$ und $y''=-9\sin(3x)$. Das ist $-9y$: **ja**.
+N Solche Gleichungen beschreiben Schwingungen. Auch $y=\cos(3x)$ und $y=5\sin(3x)$ lösen sie.
+Q Welche Funktion löst $y''=-4y$?
++ $y=\cos(2x)$
+- $y=\cos(4x)$
+- $y=e^{2x}$
+! $y''=-4\cos(2x)$. Bei $\cos(4x)$ entsteht der Faktor $-16$, bei $e^{2x}$ der Faktor $+4$.
+P# Für $y=e^{-x}$ ist $y''+k\,y'=0$. Wie gross ist $k$? :: 1 ! $y'=-e^{-x}$ und $y''=e^{-x}$. $e^{-x}-k\,e^{-x}=0$ gibt $k=1$.
+W $y=e^{5x}$ löst $y'=5y$. :: Die Kettenregel bringt genau den Faktor $5$.
+W Zur Probe gehört auch die Anfangsbedingung, wenn eine gegeben ist. :: $y=2e^x$ löst $y'=y$, aber nicht zusammen mit $y(0)=3$.
+F Stimmt die Probe für $x=0$, ist die Funktion eine Lösung. :: Sie muss für alle $x$ stimmen.
+F $y=x^2$ löst $x\,y'=y$. :: Links steht $2x^2$, rechts $x^2$.
+F Ohne Lösungsverfahren kannst du nicht prüfen, ob eine Funktion eine DGL löst. :: Ableiten und einsetzen genügt.
+C Linke Seite minus rechte Seite nach dem Einsetzen heisst ___. :: Rest :: Er muss überall null sein.
+O Ordne die Schritte der Probe :: Ableitungen bilden :: in beide Seiten einsetzen :: vereinfachen :: für alle $x$ vergleichen
+Z Wann ist eine Funktion eine Lösung?
++ wenn beide Seiten für jedes $x$ gleich sind
+- wenn beide Seiten bei $x=0$ gleich sind
+- wenn sie differenzierbar ist
+! Gleichheit an einer einzelnen Stelle kann Zufall sein.
+X Löst $y=3x$ die Gleichung $x\,y'=y$?
++ Ja, beide Seiten sind $3x$
+- Nein, links steht $3$
+- Nur für $x=3$
+! $y'=3$, also $x\,y'=3x=y$.
+X Wie gross ist der Rest $y'-3y$ für $y=e^{3x}+1$?
++ $-3$
+- $0$
+- $1$
+! $3e^{3x}-3e^{3x}-3=-3$.
+X Welche Funktion löst $y'=-2x\,y$?
++ $y=e^{-x^2}$
+- $y=e^{-2x}$
+- $y=-x^2$
+! Die Kettenregel gibt $\left(e^{-x^2}\right)'=-2x\,e^{-x^2}$.
+X Löst $y=\ln x$ (für $x>0$) die Gleichung $x\,y'=1$?
++ Ja, denn $x\cdot\frac1x=1$
+- Nein, links steht $\ln x$
+- Nein, links steht $\frac1x$
+! $(\ln x)'=\frac1x$.
+FIG 1.0 intro
+FIG 1.2 1 :: $y=2\sin(3x)$ und ihre zweite Ableitung: $y''$ ist in jedem Punkt entgegengesetzt zu $y$ und $9$-mal so gross. Darum gilt überall $y''=-9y$.
+TPL 1:t4 1:h4
+
+== Zahlen so wählen, dass die Probe aufgeht
+FROM 1 2
+HOOK Oft kennst du die Form der Lösung, nur eine Zahl fehlt. Die Probe liefert sie dir.
+GOAL Du bestimmst mit einem Ansatz die fehlenden Zahlen in einer Lösung.
+T Ein **Ansatz** ist eine Funktion mit noch unbekannten Zahlen, zum Beispiel $y=e^{kx}$. Du setzt sie in die DGL ein. Damit beide Seiten für alle $x$ gleich sind, müssen die Zahlen passen.
+T Beim Ansatz $y=e^{kx}$ ist $y'=k\,e^{kx}$ und $y''=k^2e^{kx}$. Der Faktor $e^{kx}$ ist nie null. Du darfst ihn kürzen, und übrig bleibt eine gewöhnliche Gleichung für $k$.
+T Bei Polynomen gilt: Zwei Polynome sind nur dann für alle $x$ gleich, wenn die Koeffizienten jeder Potenz übereinstimmen. Diesen Schritt nennt man **Koeffizientenvergleich**.
+K Ansatz einsetzen, kürzen, Gleichung für die Zahl lösen.
+K Bei Polynomen die Zahlen vor $x^2$, $x$ und $1$ einzeln vergleichen.
+E Exponentialansatz :: $y''-5y'+6y=0$ mit $y=e^{kx}$ gibt $k^2-5k+6=0$, also $k=2$ oder $k=3$.
+D Ansatz :: Funktion mit noch unbekannten Zahlen, die man in die DGL einsetzt
+D Koeffizientenvergleich :: Gleichsetzen der Zahlen vor gleichen Potenzen von $x$
+D Exponentialansatz :: Ansatz der Form $y=e^{kx}$ mit unbekanntem $k$
+M Exponentialansatz :: y=e^{kx},\quad y'=k\,e^{kx},\quad y''=k^2e^{kx} :: Danach $e^{kx}$ kürzen.
+B Koeffizientenvergleich :: Für welche $a$ und $b$ löst $y=ax+b$ die Gleichung $y'+2y=6x+7$? :: $y=3x+2$
+B> Ableiten. :: y'=a
+B> Einsetzen. :: a+2(ax+b)=2ax+(a+2b)
+B> Zahlen vor $x$ vergleichen. :: 2a=6\ \Rightarrow\ a=3
+B> Zahlen ohne $x$ vergleichen. :: a+2b=7\ \Rightarrow\ b=2
+S Der Exponent
+N Für welches $k$ löst $y=e^{kx}$ die Gleichung $y'=-4y$? Einsetzen: $k\,e^{kx}=-4e^{kx}$. Kürzen gibt **$k=-4$**.
+N Bei zweiter Ordnung entsteht eine quadratische Gleichung. Jede Lösung $k$ liefert eine Funktion $e^{kx}$.
+Q# Für welches $k$ löst $y=e^{kx}$ die Gleichung $3y'-12y=0$? :: 4 ! $3k-12=0$.
+P# Für welche $k$ löst $y=e^{kx}$ die Gleichung $y''-y'-2y=0$? Gib beide an. :: 2;-1 ! $k^2-k-2=(k-2)(k+1)=0$.
+P Warum darf man eine Gleichung durch $e^{kx}$ teilen?
++ Es ist nie null
+- Es ist immer grösser als $1$
+- Es ist immer eine ganze Zahl
+! Für jede reelle Zahl ist die Exponentialfunktion positiv.
+S Die Koeffizienten
+N $y=ax+b$ soll $y'-y=-2x$ lösen. Einsetzen: $a-ax-b=-2x$. Vor $x$: $-a=-2$, also $a=2$. Ohne $x$: $a-b=0$, also **$b=2$**.
+Q# $y=ax+b$ löst $y'+y=4x$. Wie gross ist $b$? :: -4 ! $a+ax+b=4x$: $a=4$ und $a+b=0$.
+P# Für welche Zahl $c$ löst $y=c\,x^2$ die Gleichung $y''=10$? :: 5 ! $y''=2c=10$.
+P Was folgt aus $2ax+b=6x$ für alle $x$?
++ $a=3$ und $b=0$
+- $a=6$ und $b=0$
+- $a=3$ und $b=6$
+! Vor $x$: $2a=6$. Ohne $x$: $b=0$.
+W $y=e^{-3x}$ löst $y'+3y=0$. :: $-3e^{-3x}+3e^{-3x}=0$.
+W Bei $y''=ky$ mit dem Ansatz $e^{2x}$ muss $k=4$ sein. :: Zweimal ableiten bringt den Faktor $2^2$.
+F $y=\sin(5x)$ löst $y''=-5y$. :: Zweimal ableiten gibt den Faktor $-25$.
+F Zwei Polynome sind gleich, wenn sie an einer Stelle denselben Wert haben. :: Alle Koeffizienten müssen übereinstimmen.
+C Gleiche Zahlen vor gleichen Potenzen verlangt der ___. :: Koeffizientenvergleich :: Zusammengesetzt aus dem Wort für «Zahl vor einer Potenz» und «Vergleich».
+Z Was entsteht aus $y''+y'-6y=0$ mit dem Ansatz $y=e^{kx}$?
++ $k^2+k-6=0$
+- $2k+k-6=0$
+- $k^2+k-6=e^{kx}$
+! $e^{kx}$ wird auf beiden Seiten gekürzt.
+X Für welches $k$ löst $y=e^{kx}$ die Gleichung $y'=7y$?
++ $k=7$
+- $k=-7$
+- $k=\frac17$
+! $k\,e^{kx}=7e^{kx}$.
+X Für welches $n$ löst $y=x^n$ (für $x>0$) die Gleichung $x\,y'=5y$?
++ $n=5$
+- $n=6$
+- $n=4$
+! $x\cdot n\,x^{n-1}=n\,x^n$.
+X $y=A\sin(4t)$ löst $y''=-c\,y$. Wie gross ist $c$?
++ $16$
+- $4$
+- $16A$
+! $y''=-16A\sin(4t)=-16y$. Die Amplitude $A$ fällt weg.
+X $y=ax+b$ löst $y'+y=x$. Was ist richtig?
++ $a=1$ und $b=-1$
+- $a=1$ und $b=0$
+- $a=1$ und $b=1$
+! $a+ax+b=x$: $a=1$ und $a+b=0$.
+TPL 1:t1 1:t3 1:t5 1:t6 1:t2 1:t7 1:h1 1:h2 1:h3

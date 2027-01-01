@@ -102,9 +102,8 @@ test('every exercise of the ready-made packs accepts its own solution, however i
 });
 
 test('two values with their own names count only in their order', async () => {
-  const { packToTopic } = await app('core/schema.js'), { specFrom } = await app('math/ask.js'), { checkAnswer } = await app('math/expr.js');
-  const { blocks } = packToTopic(await readJson('js/data/found/sf-physik-am/sf-physik-am-29.json'));
-  const spec = specFrom(blocks[0].story.scenes[8].practice[1]);
+  const { specFrom } = await app('math/ask.js'), { checkAnswer } = await app('math/expr.js');
+  const spec = specFrom({ type: 'number', prompt: 'Gib zuerst $C_1$ und dann $C_2$ an, getrennt mit ;.', kind: 'set', exprs: ['5', '4'], vars: [], ordered: true });
   assert.deepEqual([checkAnswer('5; 4', spec).ok, checkAnswer('4; 5', spec).ok], [true, false]);
 });
 

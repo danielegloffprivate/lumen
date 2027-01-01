@@ -1,0 +1,172 @@
+# Das Euler-Verfahren | 👣
+SUM Eine Lösung Schritt für Schritt annähern, das Vorgehen begründen und den Fehler einschätzen.
+SRC Wikipedia – Explizites Euler-Verfahren | https://de.wikipedia.org/wiki/Explizites_Euler-Verfahren
+LIC CC BY-SA 4.0
+
+== Schritt für Schritt rechnen
+FROM 1
+HOOK Viele Differentialgleichungen lassen sich nicht von Hand lösen. Annähern kannst du die Lösung trotzdem, mit Plus und Mal.
+GOAL Du berechnest mit dem Euler-Verfahren Näherungswerte für die Lösung eines Anfangswertproblems.
+T Gegeben ist $y'=f(x,y)$ mit dem Startpunkt $y(x_0)=y_0$. Die DGL sagt dir im Startpunkt die Steigung. Du gehst mit dieser Steigung ein kleines Stück **geradeaus**.
+T Die Breite eines Schritts heisst **Schrittweite** $h$. Auf der Breite $h$ ändert sich die Höhe um $h\cdot f(x_0,y_0)$. Der neue Punkt ist also $x_1=x_0+h$ und $y_1=y_0+h\cdot f(x_0,y_0)$.
+T Im neuen Punkt berechnest du die Steigung neu und gehst den nächsten Schritt. So entsteht eine Folge von Punkten. Die Werte $y_1,y_2,\ldots$ sind **Näherungen** für die exakten Werte $y(x_1),y(x_2),\ldots$
+K Neuer Wert = alter Wert + Schrittweite mal Steigung.
+K Die Steigung wird immer im aktuellen Punkt berechnet.
+K Anzahl Schritte = Länge des Intervalls durch $h$.
+E Ein Schritt :: $y'=x+y$, $y(0)=2$, $h=0{,}1$: Steigung $0+2=2$, also $y_1=2+0{,}1\cdot 2=2{,}2$.
+D Euler-Verfahren :: Näherungsverfahren, das die Lösung durch kurze gerade Schritte mit der Steigung aus der DGL ersetzt
+D Schrittweite $h$ :: Abstand zwischen zwei aufeinanderfolgenden $x$-Werten
+D Näherungswert $y_k$ :: berechneter Wert nach $k$ Schritten, ungefähr gleich $y(x_k)$
+M Nächste Stelle :: x_{k+1}=x_k+h :: Die Stellen liegen im gleichen Abstand.
+M Euler-Schritt :: y_{k+1}=y_k+h\cdot f(x_k,y_k) :: $f(x_k,y_k)$ ist die Steigung im aktuellen Punkt.
+B Zwei Schritte :: Nähere $y(1)$ an für $y'=x-y$, $y(0)=2$ mit $h=0{,}5$. :: $y(1)\approx 0{,}75$
+B> Steigung im Startpunkt $(0 \mid 2)$. :: f(0,2)=0-2=-2
+B> Erster Schritt. :: y_1=2+0{,}5\cdot(-2)=1
+B> Steigung im Punkt $(0{,}5 \mid 1)$. :: f(0{,}5,\,1)=0{,}5-1=-0{,}5
+B> Zweiter Schritt. :: y_2=1+0{,}5\cdot(-0{,}5)=0{,}75
+S Der erste Schritt
+N $y'=y$ mit $y(0)=1$ und $h=0{,}5$. Im Startpunkt ist die Steigung $1$. Also $y_1=1+0{,}5\cdot 1=$ **$1{,}5$**.
+N Die exakte Lösung $e^x$ hat dort den Wert $e^{0{,}5}\approx 1{,}65$. Der Euler-Wert liegt etwas darunter.
+Q# $y'=3y$ mit $y(0)=2$ und $h=0{,}1$. Wie gross ist $y_1$? :: 2.6 ! Steigung $6$, also $2+0{,}1\cdot 6=2{,}6$.
+P# $y'=x+2$ mit $y(1)=4$ und $h=0{,}5$. Wie gross ist $y_1$? :: 5.5 ! Steigung $1+2=3$, also $4+0{,}5\cdot 3=5{,}5$.
+P $y'=-4y$, $y(0)=1$, $h=0{,}1$. Was ist $y_1$?
++ $0{,}6$
+- $1{,}4$
+- $-4$
+! $1+0{,}1\cdot(-4)=0{,}6$.
+S Weiter mit dem neuen Punkt
+N Zweiter Schritt bei $y'=y$: Jetzt zählt die Steigung in $(0{,}5 \mid 1{,}5)$, also $1{,}5$. Damit $y_2=1{,}5+0{,}5\cdot 1{,}5=$ **$2{,}25$**.
+N Für mehrere Schritte hilft eine Tabelle mit den Spalten $x_k$, $y_k$, Steigung und $h\cdot$ Steigung.
+Q# $y'=2y$, $y(0)=1$, $h=0{,}5$. Wie gross ist $y_2$? :: 4 ! $y_1=1+0{,}5\cdot 2=2$ und $y_2=2+0{,}5\cdot 4=4$.
+P# $y'=x\cdot y$, $y(1)=2$, $h=0{,}5$. Wie gross ist $y_2$? :: 5.25 ! $y_1=2+0{,}5\cdot 2=3$, dann Steigung $1{,}5\cdot 3=4{,}5$ und $y_2=3+2{,}25=5{,}25$.
+P Wie viele Schritte braucht es mit $h=0{,}2$ von $x=0$ bis $x=3$?
++ $15$
+- $6$
+- $60$
+! $3:0{,}2=15$.
+W Hängt $f$ nur von $x$ ab, geht das Verfahren genau gleich. :: Dann setzt du nur $x_k$ ein.
+W Nach $4$ Schritten mit $h=0{,}25$ ab $x_0=0$ bist du bei $x=1$. :: $4\cdot 0{,}25=1$.
+F Alle Schritte verwenden die Steigung im Startpunkt. :: In jedem neuen Punkt wird sie neu berechnet.
+F $y_2$ ist der exakte Wert $y(x_2)$. :: Es ist eine Näherung.
+C Der Abstand zwischen $x_k$ und $x_{k+1}$ heisst ___. :: Schrittweite | h :: So breit ist jeder Schritt auf der $x$-Achse.
+O Ordne die Schritte eines Euler-Schritts :: $x_k$ und $y_k$ in $f$ einsetzen :: die Steigung mit $h$ multiplizieren :: das Ergebnis zu $y_k$ addieren :: $x$ um $h$ erhöhen
+Z Was berechnet $h\cdot f(x_k,y_k)$?
++ die Änderung der Höhe in einem Schritt
+- die neue Höhe selbst
+- die Steigung im neuen Punkt
+! Breite mal Steigung ergibt den Höhenunterschied.
+X $y'=y-x$, $y(0)=3$, $h=1$. Wie gross ist $y_1$?
++ $6$
+- $5$
+- $4$
+! Steigung $3-0=3$, also $3+1\cdot 3=6$.
+X $y'=10-y$, $y(0)=0$, $h=0{,}5$. Wie gross ist $y_2$?
++ $7{,}5$
+- $10$
+- $5$
+! $y_1=0+0{,}5\cdot 10=5$ und $y_2=5+0{,}5\cdot 5=7{,}5$.
+X Welche Formel beschreibt den Euler-Schritt?
++ $y_{k+1}=y_k+h\cdot f(x_k,y_k)$
+- $y_{k+1}=y_k\cdot h+f(x_k,y_k)$
+- $y_{k+1}=h\cdot f(x_k,y_k)$
+! Zum alten Wert kommt Breite mal Steigung dazu.
+X Mit $h=0{,}1$ startest du bei $x_0=2$. Bei welchem $x$ bist du nach $5$ Schritten?
++ $2{,}5$
+- $7$
+- $2{,}05$
+! $2+5\cdot 0{,}1=2{,}5$.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1
+TPL {"id": "tx", "title": "Ein Euler-Schritt bei $y' = ky$", "skill": "Einen Euler-Schritt rechnen", "difficulty": 1, "text": "Gegeben ist $y' = {k:c}y$ mit $y(0) = {y0}$. Berechne mit dem Euler-Verfahren und $h = {h}$ den Wert $y_1$.", "params": [{"name": "k", "min": 1, "max": 4, "step": 1, "exclude": []}, {"name": "y0", "min": 1, "max": 6, "step": 1, "exclude": []}, {"name": "hh", "min": 1, "max": 5, "step": 1, "exclude": []}], "derived": [{"name": "h", "expr": "hh/10"}, {"name": "s0", "expr": "k*y0"}, {"name": "y1", "expr": "y0+h*s0"}], "constraints": [], "answers": [{"label": "y_1", "kind": "number", "exprs": ["y1"], "vars": [], "display": "{y1}"}], "hint": "Berechne zuerst die Steigung im Startpunkt: $f(0, {y0}) = {k} \\cdot {y0}$.", "steps": ["Steigung: $f(0, {y0}) = {s0}$.", "Euler-Schritt: $y_1 = {y0} + {h} \\cdot {s0} = {y1}$."]}
+TPL {"id": "tx", "title": "Ein Schritt bei $y' = ax + b$", "skill": "Einen Euler-Schritt rechnen", "difficulty": 1, "text": "Gegeben ist $y' = {a:c}x + {b}$ mit $y({x0}) = {y0}$. Berechne mit dem Euler-Verfahren ($h = {h}$) den Wert $y_1$.", "params": [{"name": "a", "min": 1, "max": 5, "step": 1, "exclude": []}, {"name": "b", "min": 1, "max": 5, "step": 1, "exclude": []}, {"name": "x0", "min": 0, "max": 3, "step": 1, "exclude": []}, {"name": "y0", "min": 0, "max": 6, "step": 1, "exclude": []}, {"name": "hh", "min": 1, "max": 5, "step": 1, "exclude": []}], "derived": [{"name": "h", "expr": "hh/10"}, {"name": "s0", "expr": "a*x0+b"}, {"name": "y1", "expr": "y0+h*s0"}], "constraints": [], "answers": [{"label": "y_1", "kind": "number", "exprs": ["y1"], "vars": [], "display": "{y1}"}], "hint": "Setze den Startpunkt in $f(x, y) = {a:c}x + {b}$ ein.", "steps": ["Steigung: $f({x0}, {y0}) = {a} \\cdot {x0} + {b} = {s0}$.", "$y_1 = {y0} + {h} \\cdot {s0} = {y1}$."]}
+TPL {"id": "tx", "title": "Zwei Schritte bei $y' = ky$", "skill": "Mehrere Euler-Schritte rechnen", "difficulty": 2, "text": "Gegeben ist $y' = {k:c}y$ mit $y(0) = {y0}$. Bestimme mit dem Euler-Verfahren ($h = {h}$) eine Näherung für $y({=2*h})$.", "params": [{"name": "k", "min": 1, "max": 3, "step": 1, "exclude": []}, {"name": "y0", "min": 1, "max": 5, "step": 1, "exclude": []}, {"name": "hh", "min": 1, "max": 5, "step": 1, "exclude": []}], "derived": [{"name": "h", "expr": "hh/10"}, {"name": "y1", "expr": "y0+h*k*y0"}, {"name": "s1", "expr": "k*y1"}, {"name": "y2", "expr": "y1+h*s1"}], "constraints": [], "answers": [{"label": "y_2", "kind": "number", "exprs": ["y2"], "vars": [], "display": "{y2}"}], "hint": "Rechne zuerst $y_1 = y_0 + h \\cdot f(x_0, y_0)$.", "steps": ["Erster Schritt: $y_1 = {y0} + {h} \\cdot {k} \\cdot {y0} = {y1}$.", "Steigung im neuen Punkt: $f = {k} \\cdot {y1} = {s1}$.", "Zweiter Schritt: $y_2 = {y1} + {h} \\cdot {s1} = {y2}$."]}
+TPL {"id": "tx", "title": "Lineare DGL $y' = s - qy$", "skill": "Differenzengleichung einer linearen DGL", "difficulty": 2, "text": "Gegeben ist $y' = {s} - {q:c}y$ mit $y(0) = {y0}$. Berechne mit dem Euler-Verfahren ($h = {h}$) die Werte $y_1$ und $y_2$. Gib $y_2$ an.", "params": [{"name": "s", "min": 1, "max": 6, "step": 1, "exclude": []}, {"name": "q", "min": 1, "max": 3, "step": 1, "exclude": []}, {"name": "y0", "min": 0, "max": 4, "step": 1, "exclude": []}, {"name": "hh", "min": 1, "max": 3, "step": 1, "exclude": []}], "derived": [{"name": "h", "expr": "hh/10"}, {"name": "a", "expr": "1-h*q"}, {"name": "b", "expr": "h*s"}, {"name": "y1", "expr": "a*y0+b"}, {"name": "y2", "expr": "a*y1+b"}], "constraints": [], "answers": [{"label": "y_2", "kind": "number", "exprs": ["y2"], "vars": [], "display": "{y2}"}], "hint": "Mache zwei Schritte nacheinander: $y_{k+1} = y_k + h \\cdot f(x_k, y_k)$. Die Steigung hängt hier nur von $y_k$ ab.", "steps": ["Ein Schritt, zusammengefasst: $y_{k+1} = y_k + {h}({s} - {q:c}y_k) = {a}\\,y_k + {b}$.", "$y_1 = {a} \\cdot {y0} + {b} = {y1}$.", "$y_2 = {a} \\cdot {y1} + {b} = {y2}$."]}
+TPL 1:t4 1:h3
+
+== Warum es funktioniert und wie genau es ist
+FROM 1
+HOOK Kleinere Schritte, kleinerer Fehler. Aber auch mehr Arbeit.
+GOAL Du begründest das Euler-Verfahren und schätzt den Einfluss der Schrittweite ein.
+T Die **Begründung** liegt in der Definition der Ableitung: Für kleines $h$ ist $\frac{y(x+h)-y(x)}{h}\approx y'(x)$. Löst du nach $y(x+h)$ auf, steht da $y(x+h)\approx y(x)+h\cdot y'(x)$. Mit $y'=f(x,y)$ ist das der Euler-Schritt.
+T Geometrisch ersetzt du die Kurve auf einem kurzen Stück durch ihre **Tangente**. Man kann es auch mit dem Integral sehen: $y(x+h)=y(x)+\int_x^{x+h}y'\,dt$, und die Fläche wird durch ein Rechteck mit der Höhe am linken Rand ersetzt.
+T In jedem Schritt entsteht ein kleiner Fehler, weil sich die Steigung unterwegs ändert. Die Fehler sammeln sich. Der Gesamtfehler ist für kleine $h$ ungefähr **proportional zu $h$**: halbe Schrittweite, etwa halber Fehler, doppelt so viele Schritte.
+T Zu grosse Schritte können ganz falsche Werte geben, zum Beispiel ein Hin- und Herspringen, das es in der exakten Lösung nicht gibt.
+K Euler ersetzt den Differentialquotienten durch einen Differenzenquotienten.
+K Kleineres $h$: genauer, aber mehr Rechenarbeit.
+K Fehler $\approx$ Konstante mal $h$
+E Messbar :: $y'=y$, $y(0)=1$, gesucht $y(1)=e\approx 2{,}718$. Mit $h=0{,}1$ kommt $2{,}594$ heraus, mit $h=0{,}01$ schon $2{,}705$.
+D Differenzenquotient :: $\frac{y(x+h)-y(x)}{h}$, die mittlere Steigung auf der Breite $h$
+D Fehler :: Unterschied zwischen dem exakten Wert und dem Näherungswert
+D Tangentenschritt :: ein Stück auf der Tangente statt auf der Kurve gehen
+M Kern der Begründung :: y'(x)\approx\frac{y(x+h)-y(x)}{h} :: Umgestellt: $y(x+h)\approx y(x)+h\cdot y'(x)$.
+B Fehler vergleichen :: $y'=y$, $y(0)=1$. Nähere $y(1)=e$ mit $h=0{,}5$ und $h=0{,}25$ an. :: Die Fehler sind etwa $0{,}47$ und $0{,}28$.
+B> Bei $y'=y$ ist jeder Schritt eine Multiplikation. :: y_{k+1}=y_k+h\,y_k=(1+h)\,y_k
+B> Zwei Schritte mit $h=0{,}5$. :: y_2=1{,}5^2=2{,}25
+B> Vier Schritte mit $h=0{,}25$. :: y_4=1{,}25^4\approx 2{,}441
+B> Fehler gegen $e\approx 2{,}718$. :: 2{,}718-2{,}25\approx 0{,}47,\quad 2{,}718-2{,}441\approx 0{,}28
+S Von der Ableitung zur Formel
+N Die Ableitung ist der Grenzwert des Differenzenquotienten. Lässt du den Grenzwert weg und nimmst ein **kleines, festes $h$**, wird aus dem Gleichheitszeichen ein Ungefähr.
+N Auflösen nach $y(x+h)$ gibt die Euler-Formel. Mehr steckt nicht dahinter.
+Q Welche Näherung begründet das Euler-Verfahren?
++ $y(x+h)\approx y(x)+h\,y'(x)$
+- $y(x+h)\approx y(x)+y'(x)$
+- $y(x+h)\approx h\,y'(x)$
+! Aus $\frac{y(x+h)-y(x)}{h}\approx y'(x)$ durch Auflösen.
+P Für welche Lösungen ist das Euler-Verfahren sogar exakt?
++ wenn die Lösung eine Gerade ist
+- wenn die Lösung eine Parabel ist
+- wenn die Lösung $e^x$ ist
+! Dann ändert sich die Steigung unterwegs nicht.
+P Die exakte Lösung ist linksgekrümmt (ihre Steigung nimmt zu). Wo liegt der erste Euler-Wert?
++ unter der Kurve
+- auf der Kurve
+- über der Kurve
+! Die Tangente liegt bei einer Linkskrümmung unter dem Graphen.
+S Die Schrittweite wählen
+N Mit $h=0{,}1$ ist der Fehler im Beispiel $y'=y$ etwa $0{,}12$, mit $h=0{,}01$ etwa $0{,}013$. Ein **Zehntel der Schrittweite** gibt rund einen Zehntel des Fehlers.
+N Zu gross darf $h$ nicht sein. Bei $y'=-5y$ mit $y(0)=1$ und $h=0{,}5$ ist $y_1=1-2{,}5=-1{,}5$ und $y_2=2{,}25$. Die Werte springen und wachsen, obwohl die exakte Lösung $e^{-5x}$ positiv ist und gegen $0$ fällt.
+Q Ein Euler-Wert hat mit $h=0{,}02$ den Fehler $0{,}06$. Welchen Fehler erwartest du etwa mit $h=0{,}01$?
++ $0{,}03$
+- $0{,}015$
+- $0{,}06$
+! Der Fehler ist für kleine $h$ ungefähr proportional zu $h$.
+P# $y'=-5y$ mit $y(0)=1$ und $h=0{,}1$. Wie gross ist $y_2$? :: 0.25 ! Jeder Schritt multipliziert mit $1-0{,}5=0{,}5$, also $0{,}5^2=0{,}25$.
+P Was spricht beim Euler-Verfahren gegen eine winzige Schrittweite?
++ sehr viele Rechenschritte
+- der Fehler wird grösser als mit $h=1$
+- die Formel gilt dann nicht mehr
+! Halbe Schrittweite heisst doppelt so viele Schritte.
+W Nach dem ersten Schritt startet der nächste in einem Punkt, der meist nicht mehr auf der exakten Kurve liegt. :: Darum sammeln sich die Fehler.
+W Bei $y'=5$ trifft das Euler-Verfahren die Lösung genau. :: Die Lösung ist eine Gerade.
+F Halbiert man $h$, wird der Fehler etwa viermal kleiner. :: Beim Euler-Verfahren wird er etwa halb so gross.
+F Das Euler-Verfahren liefert eine Formel für $y(x)$. :: Es liefert einzelne Zahlenwerte.
+C Beim Euler-Schritt wird die Kurve durch ihre ___ ersetzt. :: Tangente :: Gerade, die die Kurve in einem Punkt berührt.
+Z Wie ändert sich beim Euler-Verfahren der Aufwand, wenn $h$ halbiert wird?
++ doppelt so viele Schritte
+- halb so viele Schritte
+- gleich viele Schritte
+! Das gleiche Intervall wird in doppelt so viele Stücke geteilt.
+X Warum ist ein Euler-Wert meistens nicht exakt?
++ Die Steigung ändert sich innerhalb des Schritts
+- Die DGL wird falsch abgelesen
+- Der Anfangswert wird nur geschätzt
+! Das Verfahren rechnet im ganzen Schritt mit der Steigung am linken Rand.
+X $y'=y$, $y(0)=1$, $h=0{,}1$. Wie gross ist $y_3$?
++ $1{,}331$
+- $1{,}3$
+- $1{,}03$
+! $1{,}1^3=1{,}331$.
+X Was passiert bei $y'=-4y$, $y(0)=1$ mit $h=1$?
++ $y_1=-3$, obwohl $y$ immer positiv ist
+- $y_1=e^{-4}$, also genau richtig
+- $y_1=0$, und danach bleibt es null
+! $1+1\cdot(-4)=-3$. Die Schrittweite ist zu gross.
+X Welche Aussage über $\int_x^{x+h}y'\,dt\approx h\cdot y'(x)$ stimmt?
++ Die Fläche wird durch ein Rechteck ersetzt
+- Die Fläche wird exakt berechnet
+- Die Fläche wird durch ein Trapez ersetzt
+! Breite $h$ mal Höhe am linken Rand.
+FIG 1.5 0
+FIG 1.2 1
+TPL 1:h1 1:h2 1:h4

@@ -1,0 +1,171 @@
+# Nullstellen numerisch finden | 🔎
+SUM Nullstellen mit dem Halbierungsverfahren einschliessen und mit dem Newton-Verfahren schnell und genau berechnen.
+SRC Wikipedia – Bisektion | https://de.wikipedia.org/wiki/Bisektion
+SRC Wikipedia – Newtonverfahren | https://de.wikipedia.org/wiki/Newtonverfahren
+LIC CC BY-SA 4.0
+
+== Bisektion: Halbieren, bis es genau genug ist
+FROM 1
+HOOK «Ich denke an eine Zahl zwischen $1$ und $1000$.» Mit der Frage «grösser oder kleiner?» brauchst du höchstens zehn Versuche.
+GOAL Du führst die Bisektion aus und berechnest, wie viele Schritte du brauchst.
+T Viele Gleichungen kannst du nicht nach $x$ auflösen, zum Beispiel $x^3-x-1=0$. Dann suchst du die Nullstelle **numerisch**: als Zahl mit so vielen Stellen, wie du brauchst.
+T Hat eine stetige Funktion bei $a$ und $b$ **verschiedene Vorzeichen**, muss ihr Graph dazwischen die $x$-Achse kreuzen. Im Intervall $[a;b]$ liegt also mindestens eine Nullstelle. (Stetig heisst: Der Graph hat keine Sprünge.)
+T **Bisektion** heisst Zweiteilung. Nimm die Mitte $c=\frac{a+b}{2}$ und berechne $f(c)$. Hat $f(c)$ dasselbe Vorzeichen wie $f(a)$, wird $c$ das neue $a$. Sonst wird $c$ das neue $b$. So bleibt der Vorzeichenwechsel im Intervall.
+T Jeder Schritt halbiert die Länge. Nach $n$ Schritten ist sie $\frac{b-a}{2^n}$. Du weisst also im Voraus, wie viele Schritte du brauchst.
+K Start: $f(a)$ und $f(b)$ mit verschiedenen Vorzeichen.
+K Immer die Hälfte mit dem Vorzeichenwechsel behalten.
+K Zehn Schritte machen das Intervall rund $1000$-mal kürzer.
+E Länge :: Von $[1;2]$ bleiben nach $10$ Schritten $\frac{1}{1024}\approx 0{,}001$.
+D Bisektion :: Verfahren, das ein Intervall mit Vorzeichenwechsel immer wieder halbiert
+D Vorzeichenwechsel :: $f(a)$ und $f(b)$ haben verschiedene Vorzeichen, also $f(a)\cdot f(b)<0$
+D numerisch :: mit Zahlen angenähert statt mit einer Formel gelöst
+M Mitte :: c=\frac{a+b}{2} :: Mittelwert der beiden Grenzen.
+M Intervalllänge nach $n$ Schritten :: L_n=\frac{b-a}{2^n} :: Für $L_n<\varepsilon$ braucht es $n>\log_2\frac{b-a}{\varepsilon}$.
+B Drei Schritte :: Führe für $f(x)=x^3-x-1$ auf $[1;2]$ drei Bisektionsschritte aus. :: Die Nullstelle liegt in $[1{,}25;\,1{,}375]$.
+B> Vorzeichen prüfen. :: f(1)=-1,\quad f(2)=5
+B> Mitte $1{,}5$: positiv, also neue rechte Grenze. :: f(1{,}5)=0{,}875\ \Rightarrow\ [1;\,1{,}5]
+B> Mitte $1{,}25$: negativ, also neue linke Grenze. :: f(1{,}25)\approx -0{,}297\ \Rightarrow\ [1{,}25;\,1{,}5]
+B> Mitte $1{,}375$: positiv, also neue rechte Grenze. :: f(1{,}375)\approx 0{,}225\ \Rightarrow\ [1{,}25;\,1{,}375]
+S Ein Schritt
+N $f(x)=x^2-2$ auf $[1;2]$: $f(1)=-1$ und $f(2)=2$. Die Mitte ist $1{,}5$ mit $f(1{,}5)=0{,}25>0$. Der Vorzeichenwechsel liegt links, es geht mit **$[1;\,1{,}5]$** weiter.
+N Auf den genauen Wert von $f(c)$ kommt es nicht an, nur auf das Vorzeichen.
+Q $f(2)=-3$, $f(4)=5$ und $f(3)=-1$. In welchem Intervall geht es weiter?
++ $[3;4]$
+- $[2;3]$
+- $[2;4]$
+! $f(3)$ und $f(4)$ haben verschiedene Vorzeichen.
+P# $f(x)=x^2-7$ auf $[2;3]$. Wie gross ist $f$ in der Mitte des Intervalls? :: -0.75 ! $2{,}5^2-7=-0{,}75$.
+P Warum darf man $f(x)=\frac1x$ nicht auf $[-1;1]$ mit Bisektion behandeln?
++ Die Funktion ist dort nicht stetig
+- Die Vorzeichen an den Grenzen sind gleich
+- Das Intervall ist zu lang
+! Bei $0$ springt der Graph von unten nach oben, ohne die Achse zu kreuzen.
+S Wie viele Schritte?
+N Startlänge $2$, gewünscht kürzer als $0{,}01$: $\frac{2}{2^n}<0{,}01$ heisst $2^n>200$. Weil $2^7=128$ und $2^8=256$ ist, braucht es **$8$ Schritte**.
+N Ein zehnmal genaueres Ergebnis kostet nur etwa $3$ bis $4$ Schritte mehr.
+Q# Ein Intervall hat die Länge $4$. Wie lang ist es nach $5$ Bisektionsschritten? :: 1/8 ! $\frac{4}{32}=0{,}125$.
+P# Startlänge $1$. Wie viele Schritte braucht es mindestens, damit das Intervall kürzer als $0{,}02$ ist? :: 6 ! $2^5=32$ und $2^6=64>50$.
+P Nach $n$ Schritten nimmst du die Mitte des Intervalls als Näherung. Wie gross ist der Fehler höchstens?
++ die halbe Intervalllänge
+- die ganze Intervalllänge
+- die doppelte Intervalllänge
+! Von der Mitte bis zu jeder Grenze ist es die halbe Länge.
+W Die Bisektion findet bei einer stetigen Funktion mit Vorzeichenwechsel immer eine Nullstelle. :: Der Vorzeichenwechsel bleibt in jedem Schritt im Intervall.
+W Die Schrittzahl kann man vor dem Start berechnen. :: Sie hängt nur von Startlänge und Genauigkeit ab.
+F Bei gleichen Vorzeichen an beiden Grenzen gibt es sicher keine Nullstelle. :: Es können zum Beispiel zwei dazwischen liegen.
+F Jeder Schritt macht das Intervall zehnmal kürzer. :: Er halbiert es nur.
+C Ein anderes Wort für das Halbierungsverfahren ist ___. :: Bisektion | Intervallhalbierung | Intervallhalbierungsverfahren :: «Bi» heisst zwei.
+O Ordne einen Schritt der Bisektion :: Mitte $c$ berechnen :: Vorzeichen von $f(c)$ bestimmen :: Hälfte mit dem Vorzeichenwechsel behalten :: prüfen, ob das Intervall kurz genug ist
+Z Was braucht man für den Start der Bisektion?
++ zwei Stellen mit verschiedenen Vorzeichen
+- die Ableitung der Funktion
+- eine bekannte Nullstelle
+! Die Ableitung braucht erst das Newton-Verfahren.
+X $f(x)=x^3-10$. Welches Startintervall eignet sich?
++ $[2;3]$
+- $[3;4]$
+- $[0;2]$
+! $f(2)=-2$ und $f(3)=17$.
+X Ein Intervall der Länge $8$ wird viermal halbiert. Wie lang ist es dann?
++ $0{,}5$
+- $2$
+- $1$
+! $\frac{8}{16}$.
+X $f(x)=x^2-5$ auf $[2;3]$. Welches Intervall folgt nach einem Schritt?
++ $[2;\,2{,}5]$
+- $[2{,}5;\,3]$
+- $[2{,}25;\,2{,}5]$
+! $f(2{,}5)=1{,}25>0$ und $f(2)=-1<0$.
+X Was ist ein Nachteil der Bisektion?
++ Sie ist eher langsam
+- Sie ist unsicher
+- Sie braucht Ableitungen
+! Pro Schritt gewinnt man nur den Faktor $2$.
+FIG 1.0 intro
+FIG 1.2 0
+FIG 1.3 1
+TPL 1:b1 1:b2 1:b3 1:b4 1:h1 1:h2 1:h3 1:h4
+
+== Newton: der Tangente entlang
+FROM 2
+HOOK Statt zu halbieren, rutschst du die Tangente hinunter. Oft stimmen nach vier Schritten schon zehn Stellen.
+GOAL Du leitest die Newton-Formel her, wendest sie an und weisst, wann sie versagt.
+T Starte mit einem Wert $x_0$ in der Nähe der Nullstelle. Dort ersetzt du die Kurve durch ihre **Tangente** und nimmst deren Schnittpunkt mit der $x$-Achse als neuen Wert $x_1$.
+T Die Tangente ist $t(x)=f(x_0)+f'(x_0)\,(x-x_0)$. Aus $t(x_1)=0$ folgt $x_1=x_0-\frac{f(x_0)}{f'(x_0)}$. Das wiederholst du. So ein Verfahren heisst **Iteration**.
+T In der Nähe einer einfachen Nullstelle verdoppelt sich die Anzahl richtiger Stellen ungefähr mit jedem Schritt. Darum ist Newton viel schneller als die Bisektion.
+T Der Preis: Du brauchst die Ableitung und einen guten **Startwert**. Ist $f'(x_n)=0$, gibt es keinen Schnittpunkt mit der Achse. Bei schlechtem Start kann die Folge im Kreis laufen oder zu einer anderen Nullstelle wandern.
+K Neuer Wert = alter Wert minus Funktionswert durch Ableitung.
+K Aufhören, wenn sich die gewünschten Stellen nicht mehr ändern.
+K Waagrechte Tangente: Verfahren bricht ab.
+E Wurzel aus $2$ :: $f(x)=x^2-2$, $x_0=1{,}5$: $x_1=1{,}5-\frac{0{,}25}{3}\approx 1{,}41667$, $x_2\approx 1{,}414216$. Genau ist $1{,}414214$.
+D Newton-Verfahren :: Iteration, die mit Tangenten zu einer Nullstelle führt
+D Iteration :: Wiederholung desselben Rechenschritts mit dem jeweils neuen Wert
+D Startwert :: erster Schätzwert $x_0$
+M Newton-Formel :: x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)} :: $f'(x_n)$ darf nicht null sein.
+M Wurzeln berechnen (Heron) :: x_{n+1}=\frac12\left(x_n+\frac{a}{x_n}\right) :: Newton für $f(x)=x^2-a$.
+B Zwei Newton-Schritte :: Löse $x^3-2x-5=0$ näherungsweise ab $x_0=2$. :: $x\approx 2{,}0946$
+B> Ableiten. :: f'(x)=3x^2-2
+B> Erster Schritt. :: x_1=2-\frac{f(2)}{f'(2)}=2-\frac{-1}{10}=2{,}1
+B> Zweiter Schritt. :: x_2=2{,}1-\frac{0{,}061}{11{,}23}\approx 2{,}0946
+B> Ein weiterer Schritt ändert erst die fünfte Dezimale. :: x_3\approx 2{,}09455
+S Ein Schritt von Hand
+N $f(x)=x^2-10$, $x_0=3$: $f(3)=-1$, $f'(3)=6$. Also $x_1=3+\frac16\approx$ **$3{,}167$**. Der genaue Wert ist $\sqrt{10}\approx 3{,}162$.
+N Minus mal Minus: Ist $f$ negativ und $f'$ positiv, wird der neue Wert grösser.
+Q# $f(x)=x^2-5$, $x_0=2$. Wie gross ist $x_1$ nach Newton? :: 2.25 ! $2-\frac{-1}{4}=2{,}25$.
+P# $f(x)=x^3-9$, $x_0=2$. Wie gross ist $x_1$ nach Newton? Runde auf 4 Dezimalen. :: 2+1/12 ! $2-\frac{-1}{12}\approx 2{,}0833$.
+P Wie lautet die Newton-Formel für $f(x)=x^3-7$?
++ $x_{n+1}=x_n-\frac{x_n^3-7}{3x_n^2}$
+- $x_{n+1}=x_n-\frac{3x_n^2}{x_n^3-7}$
+- $x_{n+1}=x_n+\frac{x_n^3-7}{3x_n^2}$
+! Funktion durch Ableitung, mit Minus davor.
+S Wenn Newton scheitert
+N $f(x)=x^3-2x+2$ mit $x_0=0$: $x_1=0-\frac{2}{-2}=1$, $x_2=1-\frac{1}{1}=0$. Die Folge springt **ewig zwischen $0$ und $1$**. Die einzige reelle Nullstelle liegt bei etwa $-1{,}77$.
+N Gute Praxis: Zuerst mit einer Skizze oder ein paar Bisektionsschritten in die Nähe gehen, dann mit Newton genau rechnen.
+Q Bei welchem Startwert versagt Newton für $f(x)=x^2-4x+1$ sofort?
++ $x_0=2$
+- $x_0=0$
+- $x_0=4$
+! $f'(x)=2x-4$ ist bei $2$ null. Die Tangente ist waagrecht.
+P Die Werte sind $1{,}7$; $1{,}7321$; $1{,}73205$; $1{,}73205$. Was tust du?
++ aufhören, die Stellen ändern sich nicht mehr
+- weiterrechnen, bis $f(x_n)$ genau null ist
+- mit einem neuen Startwert beginnen
+! Auf fünf Dezimalen ist das Ergebnis stabil.
+P# $f(x_n)=6$ und $f'(x_n)=-3$ bei $x_n=1$. Wie gross ist $x_{n+1}$? :: 3 ! $1-\frac{6}{-3}=3$.
+W Liegt $x_n$ genau auf der Nullstelle, ist $x_{n+1}=x_n$. :: $f(x_n)=0$, also wird nichts abgezogen.
+W Newton braucht die Ableitung, die Bisektion nicht. :: Ohne Ableitung gibt es keine Tangente.
+F Das Newton-Verfahren führt von jedem Startwert zur Nullstelle. :: Es kann im Kreis laufen oder an einer waagrechten Tangente scheitern.
+F Man teilt beim Newton-Schritt die Ableitung durch den Funktionswert. :: Umgekehrt: Funktionswert durch Ableitung.
+C Die Wiederholung desselben Rechenschritts mit dem neuen Wert heisst ___. :: Iteration :: Das Wort kommt vom lateinischen «iterum», nochmals.
+Z Was ist $x_{n+1}$ geometrisch?
++ die Nullstelle der Tangente in $x_n$
+- der Scheitelpunkt der Kurve
+- die Mitte zwischen $x_n$ und der Nullstelle
+! Man folgt der Tangente bis zur $x$-Achse.
+X $f(x)=x^2-20$, $x_0=4$. Wie gross ist $x_1$?
++ $4{,}5$
+- $3{,}5$
+- $5$
+! $4-\frac{-4}{8}=4{,}5$.
+X Welche Formel berechnet $\sqrt{11}$?
++ $x_{n+1}=\frac12\left(x_n+\frac{11}{x_n}\right)$
+- $x_{n+1}=\frac12\left(x_n+11\right)$
+- $x_{n+1}=x_n+\frac{11}{x_n}$
+! Das ist Newton für $f(x)=x^2-11$.
+X Was spricht für Bisektion statt Newton?
++ Sie findet die Nullstelle garantiert
+- Sie braucht weniger Schritte
+- Sie braucht kein Startintervall
+! Mit Vorzeichenwechsel und stetiger Funktion kann sie nicht scheitern.
+X Warum wählt man $x_0$ möglichst nahe bei der Nullstelle?
++ Dort beschreibt die Tangente die Kurve gut
+- Dort ist die Ableitung immer null
+- Dort ist der Funktionswert am grössten
+! Weit weg kann die Tangente in eine falsche Richtung führen.
+FIG 2.0 intro
+FIG 2.3 0
+FIG 2.2 1
+TPL {"id": "tx", "title": "Heron-Schritt", "skill": "Einen Newton-Schritt für $x^2 - a$ ausführen", "difficulty": 1, "text": "Berechne mit dem Newton-Verfahren für $f(x) = x^2 - {a}$ und dem Startwert $x_0 = {x0}$ die Näherung $x_1$ (exakt oder auf 4 Dezimalen).", "params": [{"name": "x0", "min": 2, "max": 6, "step": 1}, {"name": "a", "min": 2, "max": 40, "step": 1}], "derived": [{"name": "fx", "expr": "x0^2-a"}, {"name": "d", "expr": "2*x0"}, {"name": "q", "expr": "a/x0"}, {"name": "x1", "expr": "(x0+q)/2"}], "constraints": ["a != x0^2", "isint(q)"], "answers": [{"label": "x_1", "kind": "number", "exprs": ["x1"], "vars": [], "display": "{x1}"}], "hint": "$f'(x) = 2x$; dann $x_1 = x_0 - \\frac{f(x_0)}{f'(x_0)}$.", "steps": ["$f({x0}) = {x0}^2 - {a} = {fx}$, $f'({x0}) = {d}$.", "$x_1 = {x0} - \\frac{{fx}}{{d}}$.", "Kontrolle mit Heron: $x_1 = \\frac{1}{2}\\left({x0} + \\frac{{a}}{{x0}}\\right) = \\frac{1}{2}({x0} + {q}) = {x1}$."]}
+TPL ~2:n2 2:n3 2:n4
+TPL {"id": "tx", "title": "Kubikwurzel: ein Schritt", "skill": "Newton-Schritt für $x^3 - a$", "difficulty": 3, "text": "Berechne mit Newton für $f(x) = x^3 - {a}$ ab $x_0 = {x0}$ die Näherung $x_1$ (exakt oder auf 4 Dezimalen).", "params": [{"name": "x0", "min": 1, "max": 4, "step": 1}, {"name": "a", "min": 2, "max": 70, "step": 1}], "derived": [{"name": "fx", "expr": "x0^3-a"}, {"name": "d", "expr": "3*x0^2"}, {"name": "x1", "expr": "(2*x0+a/x0^2)/3"}, {"name": "x1r", "expr": "round(x1,4)"}], "constraints": ["a != x0^3", "isint(a/x0^2)"], "answers": [{"label": "x_1", "kind": "number", "exprs": ["x1"], "vars": [], "display": "{x1r}"}], "hint": "$x_1 = \\frac{1}{3}\\left(2x_0 + \\frac{a}{x_0^2}\\right)$.", "steps": ["$f({x0}) = {fx}$, $f'({x0}) = {d}$.", "$x_1 = {x0} - \\frac{{fx}}{{d}}$.", "Kontrolle: $\\frac{1}{3}\\left(2 \\cdot {x0} + \\frac{{a}}{{x0}^2}\\right) \\approx {x1r}$."]}
+TPL 2:h1 2:h2 2:h3 2:h4

@@ -1,0 +1,243 @@
+# Quartile, Box-Plot und Histogramm | 📦
+SUM Median und Quartile bestimmen, Box-Plots zeichnen und lesen, aus Histogrammen Mittelwert und Standardabweichung schätzen und die Kennzahlen vergleichen.
+SRC Wikipedia – Box-Plot | https://de.wikipedia.org/wiki/Box-Plot
+SRC Wikipedia – Empirisches Quantil | https://de.wikipedia.org/wiki/Empirisches_Quantil
+SRC Wikipedia – Histogramm | https://de.wikipedia.org/wiki/Histogramm
+SRC Wikipedia – Empirische Varianz | https://de.wikipedia.org/wiki/Empirische_Varianz
+LIC CC BY-SA 4.0
+
+== Median und Quartile
+FROM 2 1
+HOOK Der Median halbiert die Daten. Die Quartile vierteln sie.
+GOAL Du bestimmst Median, Quartile und Interquartilsabstand und erklärst, was sie bedeuten.
+T Der **Median** liegt in der Mitte der sortierten Daten. Die **Quartile** teilen jede Hälfte nochmals: Unter dem unteren Quartil $Q_1$ liegt etwa das tiefste Viertel der Werte, über dem oberen Quartil $Q_3$ etwa das höchste Viertel.
+T In dieser App gilt: $Q_1$ ist der Median der **unteren Hälfte**, $Q_3$ der Median der **oberen Hälfte**. Ist die Anzahl ungerade, gehört der mittlere Wert zu keiner der beiden Hälften.
+T Es gibt mehrere Definitionen. Taschenrechner und Programme können bei kleinen Datensätzen leicht andere Quartile zeigen. Sag deshalb immer, wie du gerechnet hast.
+T Der **Interquartilsabstand** $IQR=Q_3-Q_1$ sagt, wie breit die mittlere Hälfte der Daten ist. Er ist ein Mass für die Streuung, das sich von einzelnen Extremwerten nicht beeindrucken lässt.
+K Zuerst sortieren, immer.
+K $Q_1$ und $Q_3$: Mediane der beiden Hälften.
+K Zwischen $Q_1$ und $Q_3$ liegt etwa die Hälfte der Werte.
+E Ungerade Anzahl :: $2,4,5,7,8,11,15$: Median $7$, untere Hälfte $2,4,5$ mit $Q_1=4$, obere Hälfte $8,11,15$ mit $Q_3=11$.
+D Median :: mittlerer Wert der sortierten Daten; bei gerader Anzahl der Mittelwert der beiden mittleren Werte
+D unteres Quartil $Q_1$ :: Median der unteren Hälfte der sortierten Daten
+D oberes Quartil $Q_3$ :: Median der oberen Hälfte der sortierten Daten
+D Interquartilsabstand :: $Q_3-Q_1$, die Breite der mittleren Hälfte
+M Interquartilsabstand :: IQR=Q_3-Q_1 :: Gleiche Einheit wie die Daten.
+B Acht Werte :: Bestimme $Q_1$, Median, $Q_3$ und $IQR$ von $9,3,16,5,11,8,6,14$. :: $Q_1=5{,}5$, Median $8{,}5$, $Q_3=12{,}5$, $IQR=7$
+B> Sortieren. :: 3,\ 5,\ 6,\ 8,\ 9,\ 11,\ 14,\ 16
+B> Median zwischen dem 4. und 5. Wert. :: \frac{8+9}{2}=8{,}5
+B> Untere Hälfte $3,5,6,8$. :: Q_1=\frac{5+6}{2}=5{,}5
+B> Obere Hälfte $9,11,14,16$. :: Q_3=\frac{11+14}{2}=12{,}5
+B> Differenz bilden. :: IQR=12{,}5-5{,}5=7
+S Die Daten vierteln
+N Bei $6$ Werten hat jede Hälfte $3$ Werte. In $1,2,4,5,7,8$ ist $Q_1=2$ und $Q_3=7$. Der Median ist $4{,}5$.
+N Bei $7$ Werten lässt du den mittleren weg. Auch dann hat jede Hälfte **$3$ Werte**.
+Q# Bestimme $Q_1$ von $4,7,9,10,13,15$ (Median der unteren Hälfte). :: 7 ! Untere Hälfte $4,7,9$.
+P# Bestimme $Q_3$ von $1,3,4,6,8,10,12,20$ (Median der oberen Hälfte). :: 11 ! Obere Hälfte $8,10,12,20$: $\frac{10+12}{2}=11$.
+P# Bestimme den Interquartilsabstand von $2,3,5,6,9,10,12$ (mittlerer Wert gehört zu keiner Hälfte). :: 7 ! $Q_1=3$, $Q_3=10$.
+S Was die Quartile sagen
+N Die Wartezeiten in einer Praxis haben $Q_1=8$ min, Median $14$ min und $Q_3=25$ min. Also wartet etwa ein Viertel höchstens $8$ Minuten, und etwa **ein Viertel** wartet $25$ Minuten oder länger.
+N Der Abstand vom Median zu $Q_3$ ist grösser als der zu $Q_1$. Nach oben streuen die Zeiten also stärker.
+Q Was bedeutet $Q_3=25$ min?
++ Etwa $75\,\%$ warten höchstens $25$ min
+- Etwa $25\,\%$ warten höchstens $25$ min
+- Im Mittel wartet man $25$ min
+! Über $Q_3$ liegt etwa das oberste Viertel.
+P Der grösste von acht verschiedenen Werten wird verdoppelt. Was passiert mit dem $IQR$?
++ Er bleibt gleich
+- Er verdoppelt sich
+- Er wird etwas kleiner
+! $Q_3$ ist der Mittelwert des 6. und 7. Werts. Der grösste Wert kommt darin nicht vor.
+W Zwischen $Q_1$ und $Q_3$ liegt etwa die Hälfte der Daten. :: Je ein Viertel auf beiden Seiten des Medians.
+W Verschiedene Rechner können für dieselben Daten andere Quartile zeigen. :: Es gibt mehrere Definitionen.
+F $Q_1$ ist ein Viertel des grössten Werts. :: Es geht um die Anzahl der Werte, nicht um ihre Grösse.
+F Bei $7$ Werten zählt der Median zu beiden Hälften. :: In dieser App gehört er zu keiner.
+C Die Differenz $Q_3-Q_1$ heisst ___. :: Interquartilsabstand | IQR | Quartilsabstand :: «Inter» heisst zwischen.
+Z Welcher Anteil der Daten liegt etwa oberhalb von $Q_1$?
++ drei Viertel
+- ein Viertel
+- die Hälfte
+! Unter $Q_1$ liegt etwa ein Viertel.
+X Was ist $Q_1$ von $2,5,6,8,9,12,15,21$ (Median der unteren Hälfte)?
++ $5{,}5$
+- $5$
+- $6$
+! Untere Hälfte $2,5,6,8$: $\frac{5+6}{2}$.
+X Eine Firma gibt an: $Q_1=5200$ Fr., Median $6100$ Fr., $Q_3=7900$ Fr. Was stimmt?
++ Etwa die Hälfte verdient zwischen $5200$ und $7900$ Fr.
+- Etwa die Hälfte verdient mehr als $7900$ Fr.
+- Der Mittelwert der Löhne ist $6100$ Fr.
+! Zwischen den Quartilen liegt die mittlere Hälfte. Der Median ist nicht der Mittelwert.
+X Welchen Interquartilsabstand haben $10,12,13,17,20,24$ (Hälften mit je drei Werten)?
++ $8$
+- $14$
+- $7$
+! $Q_1=12$, $Q_3=20$.
+X Warum beschreibt der $IQR$ die Streuung robuster als der Abstand von kleinstem und grösstem Wert?
++ Einzelne Extremwerte ändern ihn kaum
+- Er ist immer kleiner als $1$
+- Er berücksichtigt jeden Wert genau
+! Die äusseren Viertel fliessen nicht mit ihrer Grösse ein.
+FIG 1.5 0 :: Sechs sortierte Werte: Der Median liegt in der Mitte zwischen dem dritten und dem vierten Wert.
+TPL 1:t2 1:t3 1:t4
+
+== Der Box-Plot
+FROM 1
+HOOK Fünf Zahlen genügen, um eine ganze Datenmenge zu zeichnen.
+GOAL Du zeichnest und liest einen Box-Plot und erkennst Ausreisser.
+T Der **Box-Plot** zeigt fünf Zahlen: kleinster Wert, $Q_1$, Median, $Q_3$, grösster Wert. Die Box reicht von $Q_1$ bis $Q_3$, der Strich darin ist der Median. Die Linien nach aussen heissen **Antennen**.
+T In der einfachen Form reichen die Antennen bis zum kleinsten und grössten Wert. In der **modifizierten** Form gehen sie nur bis zum letzten Wert, der höchstens $1{,}5\cdot IQR$ von der Box entfernt ist. Werte weiter draussen zeichnet man als einzelne Punkte: Sie gelten als **Ausreisser**.
+T Ein Ausreisser ist nicht automatisch ein Fehler. Er ist ein Hinweis, genauer hinzusehen: Tippfehler, Messfehler oder ein echter Sonderfall?
+T Box-Plots eignen sich gut zum Vergleichen mehrerer Gruppen. Liegt der Median nicht in der Mitte der Box, ist die Verteilung schief.
+K Box = mittlere Hälfte, Strich = Median.
+K Ausreisser: unter $Q_1-1{,}5\cdot IQR$ oder über $Q_3+1{,}5\cdot IQR$.
+K Lange Box oder lange Antenne: grosse Streuung, nicht viele Werte.
+E Grenze :: $Q_1=20$, $Q_3=50$: $IQR=30$, obere Grenze $50+45=95$.
+D Box-Plot :: Diagramm aus Box und Antennen mit fünf Kennwerten
+D Antenne :: Linie von der Box nach aussen, bis zum äussersten Wert, der kein Ausreisser ist
+D Ausreisser :: Wert, der mehr als $1{,}5$ Interquartilsabstände ausserhalb der Box liegt
+M Obere Grenze :: Q_3+1{,}5\cdot IQR :: Werte darüber gelten als Ausreisser.
+M Untere Grenze :: Q_1-1{,}5\cdot IQR :: Werte darunter gelten als Ausreisser.
+B Modifizierter Box-Plot :: Zeichne den Box-Plot von $4,6,7,8,9,10,12,25$. :: Box von $6{,}5$ bis $11$, Median $8{,}5$, Antennen bis $4$ und $12$, Ausreisser $25$
+B> Median und Quartile. :: Q_1=6{,}5,\quad \text{Median}=8{,}5,\quad Q_3=11
+B> Interquartilsabstand. :: IQR=4{,}5
+B> Grenzen. :: 6{,}5-6{,}75=-0{,}25,\quad 11+6{,}75=17{,}75
+B> Mit den Daten vergleichen. :: 25>17{,}75\ \Rightarrow\ \text{Ausreisser}
+B> Obere Antenne bis zum grössten Wert innerhalb der Grenze. :: 12
+S Lesen und zeichnen
+N Zu $1,2,4,5,7,8$ gehört eine Box von $2$ bis $7$ mit dem Strich bei $4{,}5$. Die Antennen reichen bis $1$ und $8$.
+N Ein Stück des Box-Plots enthält immer etwa **ein Viertel** der Daten. Ist es lang, liegen die Werte dort weit auseinander.
+Q Im Box-Plot ist die rechte Antenne viel länger als die linke. Was heisst das?
++ Die grössten Werte sind weit gestreut
+- Es gibt mehr grosse als kleine Werte
+- Der Median ist falsch eingezeichnet
+! In beiden Antennen liegt etwa gleich viel, nämlich je ein Viertel der Daten.
+P# Eine Box reicht von $12$ bis $20$. Wie gross ist der Interquartilsabstand? :: 8 ! $20-12=8$.
+P Was kannst du aus einem Box-Plot nicht ablesen?
++ die Anzahl der Werte
+- den Median
+- das untere Quartil
+! Ob es $20$ oder $2000$ Werte sind, sieht man nicht.
+S Ausreisser finden
+N Bei einer Box von $20$ bis $50$ gehst du von $50$ aus $1{,}5\cdot 30=45$ weiter. Werte **über $95$** gelten als Ausreisser.
+N Die Antenne endet beim grössten Messwert, der noch innerhalb liegt, nicht bei der Grenze selbst.
+Q# $Q_1=10$ und $Q_3=18$. Ab welcher Grenze gilt ein Wert nach oben als Ausreisser ($1{,}5$-Regel)? :: 30 ! $18+1{,}5\cdot 8=30$.
+P# $Q_1=40$ und $Q_3=52$. Wie gross ist die untere Ausreissergrenze ($1{,}5$-Regel)? :: 22 ! $40-1{,}5\cdot 12=22$.
+P Ein Wert liegt über der oberen Grenze. Was tust du?
++ prüfen, woher er kommt
+- ihn sofort löschen
+- die Box bis zu ihm verlängern
+! Er kann ein Fehler sein, aber auch ein echter Sonderfall.
+W Der Strich in der Box muss nicht in der Mitte liegen. :: Liegt er daneben, ist die Verteilung schief.
+W Im modifizierten Box-Plot endet die Antenne immer bei einem Messwert. :: Es ist der äusserste Wert innerhalb der Grenze.
+F Die längere Hälfte der Box enthält mehr Werte. :: In beiden Teilen liegt etwa ein Viertel der Daten.
+F Der Strich in der Box zeigt den Mittelwert. :: Er zeigt den Median.
+C Die Linien links und rechts der Box heissen ___. :: Antennen | Whisker :: Wie bei einem Käfer oder einem Radio.
+Z Welche fünf Zahlen zeigt ein einfacher Box-Plot?
++ kleinster Wert, $Q_1$, Median, $Q_3$, grösster Wert
+- kleinster Wert, Mittelwert, Median, Modus, grösster Wert
+- $Q_1$, $Q_3$, Mittelwert, Varianz, Standardabweichung
+! Mittelwert und Standardabweichung gehören nicht dazu.
+X $Q_1=6$, $Q_3=10$. Welcher Wert ist nach der $1{,}5$-Regel ein Ausreisser?
++ $17$
+- $15$
+- $1$
+! Grenzen: $6-6=0$ und $10+6=16$.
+X Klasse A hat eine Box von $4$ bis $5$, Klasse B von $3{,}5$ bis $5{,}5$. Was folgt?
++ In B streut die mittlere Hälfte stärker
+- In B sind mehr Personen
+- In A ist der Mittelwert höher
+! Die Länge der Box ist der Interquartilsabstand.
+X Der Median liegt in der waagrechten Box weit links. Wie ist die Verteilung?
++ rechtsschief, sie zieht sich nach rechts
+- linksschief, sie zieht sich nach links
+- symmetrisch um den Median
+! Rechts vom Median liegen die Werte weiter auseinander.
+X Bis wohin reicht die obere Antenne bei $Q_3=30$, $IQR=10$ und den grössten Werten $38$, $44$, $51$ (modifizierte Form)?
++ bis $44$
+- bis $45$
+- bis $51$
+! Die Grenze ist $45$. Der grösste Wert darunter ist $44$, und $51$ ist ein Ausreisser.
+FIG 1.2 0
+FIG 1.3 1
+TPL 1:t6 1:h4
+
+== Histogramm, Mittelwert und Standardabweichung zusammen
+FROM 3 4
+HOOK Manchmal kennst du nur das Bild, nicht die einzelnen Daten. Mittelwert und Streuung kannst du trotzdem schätzen.
+GOAL Du schätzt aus einem Histogramm Mittelwert und Standardabweichung und wählst passende Kennzahlen.
+T Im **Histogramm** ist die Fläche einer Säule die Häufigkeit. Aus Breite $b$ und Höhe $d$ (Häufigkeitsdichte) bekommst du die Anzahl zurück: $H=b\cdot d$.
+T Die einzelnen Werte einer Klasse kennst du nicht mehr. Für eine Schätzung tust du so, als lägen alle in der **Klassenmitte** $m$. Dann ist $\bar x\approx\frac{H_1m_1+H_2m_2+\ldots}{n}$. Die Varianz schätzt du genauso mit den Abweichungen der Klassenmitten.
+T Die **Standardabweichung** misst, wie weit die Werte im Mittel vom Mittelwert weg sind. Hier rechnen wir wie im Grundkurs: $\sigma$ mit $\frac1n$ für die vorliegenden Daten. Nur wenn aus einer Stichprobe auf die Population geschlossen wird, steht $\frac{1}{n-1}$, und man schreibt $s$.
+T Mittelwert und Standardabweichung passen zu ungefähr symmetrischen Daten ohne Ausreisser. Bei schiefen Daten beschreiben **Median und Quartile** die Lage besser, denn ein einzelner Extremwert verschiebt sie kaum.
+K Anzahl = Breite mal Höhe der Säule.
+K Schätzen mit Klassenmitten.
+K Schief oder mit Ausreissern: Median und $IQR$. Symmetrisch: $\bar x$ und $\sigma$.
+E Ein Ausreisser :: Würfe von $18,20,21,22,60$ m: Mittelwert $28{,}2$ m, Median $21$ m. Vier von fünf Würfen liegen unter dem Mittelwert.
+D Klassenmitte :: Mittelwert der beiden Klassengrenzen
+D Häufigkeitsdichte :: Häufigkeit geteilt durch Klassenbreite, die Höhe der Säule
+D Standardabweichung $\sigma$ :: Wurzel aus der mittleren quadrierten Abweichung vom Mittelwert
+M Mittelwert aus Klassen :: \bar x\approx\frac{H_1m_1+H_2m_2+\ldots+H_km_k}{n} :: $m_j$ Klassenmitte, $H_j$ Anzahl in der Klasse.
+M Standardabweichung aus Klassen :: \sigma\approx\sqrt{\frac{H_1(m_1-\bar x)^2+\ldots+H_k(m_k-\bar x)^2}{n}} :: Faktor $\frac1n$, wie im Grundkurs.
+B Schätzen aus Klassen :: $20$ Fahrzeiten: $[0;10[$ min $4$-mal, $[10;20[$ min $10$-mal, $[20;40[$ min $6$-mal. Schätze $\bar x$ und $\sigma$. :: $\bar x\approx 17{,}5$ min, $\sigma\approx 9{,}01$ min
+B> Klassenmitten. :: 5,\quad 15,\quad 30
+B> Mittelwert. :: \bar x\approx\frac{4\cdot 5+10\cdot 15+6\cdot 30}{20}=\frac{350}{20}=17{,}5
+B> Quadrierte Abweichungen mal Anzahl. :: 4\cdot 156{,}25+10\cdot 6{,}25+6\cdot 156{,}25=1625
+B> Durch $n$ teilen und Wurzel ziehen. :: \sigma\approx\sqrt{\frac{1625}{20}}=\sqrt{81{,}25}\approx 9{,}01
+S Anzahlen zurückrechnen
+N Eine Säule reicht von $20$ bis $40$ min und hat die Höhe $0{,}3$ pro min. Sie steht für $20\cdot 0{,}3=$ **$6$ Werte**.
+N Eine breite, niedrige Säule kann also mehr Werte enthalten als eine schmale hohe.
+Q# Die Säule über $[50;80[$ hat die Häufigkeitsdichte $0{,}4$. Wie viele Werte liegen in dieser Klasse? :: 12 ! $30\cdot 0{,}4=12$.
+P# In $[0;10[$ liegen $6$ Werte, in $[10;30[$ liegen $4$ Werte. Schätze den Mittelwert mit den Klassenmitten. :: 11 ! $\frac{6\cdot 5+4\cdot 20}{10}=\frac{110}{10}=11$.
+P Säule A: Breite $5$, Höhe $4$. Säule B: Breite $20$, Höhe $2$. Welche Klasse enthält mehr Werte?
++ B mit $40$ Werten
+- A, weil sie höher ist
+- beide gleich viele
+! A hat $5\cdot 4=20$, B hat $20\cdot 2=40$ Werte.
+S Die passende Kennzahl wählen
+N Bei Löhnen ziehen wenige sehr hohe Werte den Mittelwert nach oben. Der Median sagt dort besser, was «in der Mitte» verdient wird.
+N Bei Körpergrössen einer Klasse sind die Daten fast symmetrisch. Mittelwert und Median liegen dann **nahe beieinander**, und $\sigma$ beschreibt die Streuung gut.
+Q# Bestimme die Standardabweichung (Faktor $\frac1n$) von $6,8,9,13$. Runde auf 2 Dezimalen. :: sqrt(6.5) ! $\bar x=9$, Quadrate $9,1,0,16$, Summe $26$, geteilt durch $4$: $\sqrt{6{,}5}\approx 2{,}55$.
+P Der Mittelwert ist viel grösser als der Median. Was vermutest du?
++ einige sehr grosse Werte
+- einige sehr kleine Werte
+- lauter gleiche Werte
+! Grosse Ausreisser ziehen den Mittelwert hoch, den Median kaum.
+P Alle Werte werden um $10$ erhöht. Was passiert mit $\bar x$ und $\sigma$?
++ $\bar x$ steigt um $10$, $\sigma$ bleibt gleich
+- beide steigen um $10$
+- $\bar x$ bleibt gleich, $\sigma$ steigt um $10$
+! Die Abstände zum Mittelwert ändern sich nicht.
+W Ein Mittelwert aus Klassenmitten ist nur eine Schätzung. :: Die genauen Werte in den Klassen sind nicht bekannt.
+W Im Box-Plot steht der Median, in $\sigma$ steckt der Mittelwert. :: Die Abweichungen werden von $\bar x$ aus gemessen.
+F In einem Histogramm hat die höchste Säule immer die meisten Werte. :: Es zählt die Fläche, also Breite mal Höhe.
+F Ein einzelner Ausreisser verändert die Standardabweichung kaum. :: Sein Abstand wird quadriert und wirkt sehr stark.
+C Zum Schätzen nimmt man an, dass alle Werte einer Klasse in der ___ liegen. :: Klassenmitte | Mitte :: Der Mittelwert der beiden Klassengrenzen.
+Z Was ist im Histogramm die Häufigkeit?
++ die Fläche der Säule
+- die Höhe der Säule
+- die Breite der Säule
+! Höhe ist Häufigkeit geteilt durch Breite.
+X Welche Klassenmitte hat $[25;40[$?
++ $32{,}5$
+- $15$
+- $25$
+! $\frac{25+40}{2}=32{,}5$.
+X Die Hauspreise einer Gemeinde enthalten zwei Villen zu je $20$ Millionen. Welche Kennzahl beschreibt den typischen Preis am besten?
++ der Median
+- der Mittelwert
+- die Standardabweichung
+! Die Villen ziehen den Mittelwert nach oben. Die Standardabweichung misst die Streuung, nicht die Lage.
+X In $[0;4[$ liegen $5$ Werte, in $[4;10[$ liegen $15$ Werte. Wie gross ist der geschätzte Mittelwert?
++ $5{,}75$
+- $4{,}5$
+- $7$
+! $\frac{5\cdot 2+15\cdot 7}{20}=\frac{115}{20}=5{,}75$.
+X Zwei Datensätze haben denselben Mittelwert $50$, aber $\sigma=2$ und $\sigma=15$. Was folgt?
++ Im zweiten liegen die Werte weiter auseinander
+- Der zweite enthält mehr Werte
+- Im zweiten ist der Median grösser
+! $\sigma$ misst nur die Streuung um den Mittelwert.
+FIG 1.7 0 :: Im Histogramm zählt die Fläche: Breite $b_j$ mal Höhe $d_j$ ergibt die Anzahl $H_j$. Breite Klassen werden darum niedriger gezeichnet. :: $d_2$ => $b_2$; $d_1$ => $b_1$; $h_2$ => $d_2$; $n_1$ => $H_1$; $n_2$ => $H_2$; mit Breite d, Höhe h und Fläche n => mit Breite b, Höhe d und Fläche H
+FIG 1.1 1 :: Die Würfe $18$, $20$, $21$, $22$ und $60$ m: Der eine weite Wurf zieht den Mittelwert von der Gruppe weg nach rechts. Der Median bleibt mittendrin.
+TPL 1:t1 1:t7 1:h1 1:h2 1:h3

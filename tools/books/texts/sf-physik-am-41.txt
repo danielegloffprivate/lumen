@@ -1,0 +1,162 @@
+# Sparpläne und Tilgungspläne | 🏦
+SUM Regelmässige Einzahlungen aufzinsen, Kapitalisierungspläne aufstellen und Kredite mit Raten- oder Annuitätentilgung planen.
+SRC Wikipedia – Rentenrechnung | https://de.wikipedia.org/wiki/Rentenrechnung
+SRC Wikipedia – Annuitätendarlehen | https://de.wikipedia.org/wiki/Annuit%C3%A4tendarlehen
+SRC Wikipedia – Tilgung (Geldverkehr) | https://de.wikipedia.org/wiki/Tilgung_(Geldverkehr)
+LIC CC BY-SA 4.0
+
+== Der Kapitalisierungsplan
+FROM 1
+HOOK Jedes Jahr der gleiche Betrag aufs Konto. Wie viel ist es am Schluss, und wie viel davon ist Zins?
+GOAL Du erstellst einen Kapitalisierungsplan und berechnest Endwert, Sparrate und Barwert.
+T Zahlst du jedes Jahr denselben Betrag $r$ ein, wächst das Guthaben aus zwei Gründen: durch die **Rate** und durch den Zins. Ein **Kapitalisierungsplan** zeigt das Jahr für Jahr: alter Stand, Zins, Einzahlung, neuer Stand.
+T Bei **nachschüssiger** Zahlung zahlst du am Ende jedes Jahres. Die erste Rate trägt dann $n-1$ Jahre Zins, die letzte keinen. Zusammen: $E=r\,(q^{n-1}+\ldots+q+1)$ mit $q=1+i$.
+T Diese Summe lässt sich abkürzen. Rechne $q\cdot E-E$: Fast alles hebt sich weg, es bleibt $r\,(q^n-1)$. Also ist $E=r\cdot\frac{q^n-1}{q-1}$.
+T Bei **vorschüssiger** Zahlung, also am Jahresanfang, trägt jede Rate ein Jahr länger Zins. Der Endwert ist $q$-mal so gross. Zinst du den Endwert um $n$ Jahre ab, erhältst du den **Barwert**: So viel Kapital braucht man heute, um $n$ Raten auszuzahlen.
+K Neuer Stand = alter Stand mal $q$ plus Rate (nachschüssig).
+K Nachschüssig: Zahlung am Jahresende. Vorschüssig: am Jahresanfang.
+K Der Barwert ist der Endwert durch $q^n$.
+E Drei Raten :: $1000$ Fr. je am Jahresende zu $5\,\%$: $1000$, dann $2050$, dann $3152{,}50$ Fr. Der Zins macht $152{,}50$ Fr. aus.
+D Kapitalisierungsplan :: Tabelle, die für jedes Jahr Zins, Einzahlung und Guthaben zeigt
+D nachschüssig :: Zahlung am Ende der Periode
+D vorschüssig :: Zahlung am Anfang der Periode
+D Endwert :: Guthaben nach der letzten Periode mit allen Zinsen
+M Endwert nachschüssig :: E=r\cdot\frac{q^n-1}{q-1} :: $r$ Rate, $n$ Anzahl Raten, $q=1+i$.
+M Endwert vorschüssig :: E_{\text{vor}}=r\cdot q\cdot\frac{q^n-1}{q-1} :: Jede Rate trägt ein Jahr mehr Zins.
+M Barwert nachschüssig :: B=\frac{E}{q^n}=r\cdot\frac{q^n-1}{q^n\,(q-1)} :: Heute nötiges Kapital für $n$ Auszahlungen.
+B Kapitalisierungsplan :: Du zahlst $3$ Jahre lang am Jahresende $2000$ Fr. ein, Zins $4\,\%$. Stelle den Plan auf und prüfe mit der Formel. :: $6243{,}20$ Fr., davon $243{,}20$ Fr. Zins
+B> Jahr 1: kein Guthaben, nur die Einzahlung. :: 0+0+2000=2000
+B> Jahr 2: Zins vom alten Stand, dann die Rate. :: 2000+80+2000=4080
+B> Jahr 3: wieder Zins und Rate. :: 4080+163{,}20+2000=6243{,}20
+B> Probe mit der Formel. :: 2000\cdot\frac{1{,}04^3-1}{0{,}04}=2000\cdot 3{,}1216=6243{,}20
+S Zeile für Zeile
+N Kontostand $5000$ Fr., Zins $2\,\%$, Einzahlung $1000$ Fr. am Jahresende: Zins $100$ Fr., neuer Stand $5000+100+1000=$ **$6100$ Fr.**
+N Zahlst du schon am Jahresanfang ein, trägt auch die neue Rate Zins: $(5000+1000)\cdot 1{,}02=6120$ Fr.
+Q# Kontostand $8000$ Fr., Zins $3\,\%$, am Jahresende werden $1500$ Fr. eingezahlt. Wie gross ist der neue Stand in Fr.? :: 9740 ! $8000+240+1500=9740$.
+P# Du zahlst zweimal am Jahresende $500$ Fr. ein, Zins $10\,\%$. Wie viel ist direkt nach der zweiten Einzahlung auf dem Konto (in Fr.)? :: 1050 ! $500\cdot 1{,}1+500=1050$.
+P Wie viele Jahre Zins trägt die erste von $6$ nachschüssigen Jahresraten bis zum Ende von Jahr $6$?
++ $5$
+- $6$
+- $1$
+! Sie wird am Ende des ersten Jahres eingezahlt.
+S Mit den Formeln
+N Du willst in $5$ Jahren $10\,000$ Fr. haben, Zins $2\,\%$, Zahlung am Jahresende. Umstellen nach $r$: $r=10\,000\cdot\frac{0{,}02}{1{,}02^5-1}\approx$ **$1921{,}58$ Fr.** pro Jahr.
+N Ohne Zins wären es $2000$ Fr. pro Jahr. Die Kontrolle stimmt also: Mit Zins braucht es etwas weniger.
+Q# Du zahlst $10$ Jahre lang am Jahresende $1000$ Fr. ein, Zins $3\,\%$. Wie gross ist der Endwert in Fr.? Runde auf 2 Dezimalen. :: 1000*(1.03^10-1)/0.03 ! $1000\cdot\frac{1{,}03^{10}-1}{0{,}03}\approx 11\,463{,}88$.
+P# Welches Kapital in Fr. braucht man heute, um $2$ Jahre lang am Jahresende je $1210$ Fr. auszahlen zu können, bei $10\,\%$ Zins? :: 2100 ! $\frac{1210}{1{,}1}+\frac{1210}{1{,}1^2}=1100+1000$.
+P Der nachschüssige Endwert ist $5000$ Fr., $q=1{,}02$. Wie gross ist der vorschüssige Endwert bei gleicher Rate und Laufzeit?
++ $5100$ Fr.
+- $4901{,}96$ Fr.
+- $5000$ Fr.
+! Jede Rate trägt ein Jahr länger Zins: $5000\cdot 1{,}02$.
+W Bei nachschüssiger Zahlung trägt die letzte Rate keinen Zins. :: Sie kommt genau am Ende dazu.
+W Der Barwert einer Rente ist bei positivem Zins kleiner als die Summe aller Raten. :: Spätere Raten werden abgezinst.
+F Vorschüssig und nachschüssig geben denselben Endwert. :: Vorschüssig ist er $q$-mal so gross.
+F Der Zins ist in jedem Jahr eines Sparplans gleich gross. :: Das Guthaben wächst, also wächst auch der Zins.
+C Zahlungen am Ende jeder Periode heissen ___. :: nachschüssig :: Das Gegenteil ist vorschüssig.
+Z Woraus besteht der neue Kontostand bei nachschüssiger Einzahlung?
++ alter Stand, Zins darauf und neue Rate
+- alter Stand und neue Rate, beide verzinst
+- nur alter Stand und neue Rate
+! Die neue Rate kommt erst am Jahresende und trägt im ersten Jahr keinen Zins.
+X Du zahlst dreimal am Jahresende $100$ Fr. ein, Zins $10\,\%$. Wie gross ist der Endwert?
++ $331$ Fr.
+- $330$ Fr.
+- $364{,}10$ Fr.
+! $121+110+100=331$.
+X Welche Formel gibt die nötige Sparrate für das Ziel $E$ (nachschüssig)?
++ $r=E\cdot\frac{q-1}{q^n-1}$
+- $r=E\cdot\frac{q^n-1}{q-1}$
+- $r=\frac{E}{n\,q}$
+! Die Endwertformel wird nach $r$ aufgelöst.
+X Ein Fonds mit $20\,000$ Fr. bringt $3\,\%$ Zins und zahlt jedes Jahresende $600$ Fr. aus. Was passiert?
++ Der Stand bleibt gleich
+- Der Fonds wird langsam leer
+- Der Fonds wächst langsam
+! Der Zins ist genau $0{,}03\cdot 20\,000=600$ Fr.
+X Bei einem Sparplan mit $20$ Raten zu $1000$ Fr. ist der Endwert $26\,870$ Fr. Wie viel davon ist Zins?
++ $6870$ Fr.
+- $26\,870$ Fr.
+- $20\,000$ Fr.
+! Eingezahlt wurden $20\,000$ Fr.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h3 1:h4
+
+== Der Tilgungsplan
+FROM 2 3 1
+HOOK Von jeder Kreditrate geht ein Teil als Zins weg. Nur der Rest macht die Schuld kleiner.
+GOAL Du erstellst Tilgungspläne für Ratentilgung und Annuitätentilgung und vergleichst sie.
+T Wer einen Kredit $S_0$ hat, zahlt jedes Jahr zwei Dinge: **Zins** auf die Restschuld und **Tilgung**, also Rückzahlung. Beides zusammen ist die Jahreszahlung, die **Annuität**. Nur die Tilgung verkleinert die Schuld.
+T Bei der **Ratentilgung** ist die Tilgung jedes Jahr gleich: $T=\frac{S_0}{n}$. Weil die Restschuld sinkt, sinkt auch der Zins. Die Jahreszahlung wird von Jahr zu Jahr kleiner.
+T Bei der **Annuitätentilgung** ist die ganze Jahreszahlung $R$ gleich. Am Anfang ist viel davon Zins. Mit jedem Jahr wird der Zinsanteil kleiner und die Tilgung grösser, und zwar jedes Jahr um den Faktor $q$.
+T $R$ findest du mit der Rentenrechnung: Der Kredit ist der Barwert aller Raten. $S_0=R\cdot\frac{q^n-1}{q^n(q-1)}$ wird nach $R$ aufgelöst.
+K Zins = Restschuld am Jahresanfang mal $i$.
+K Tilgung = Zahlung minus Zins.
+K Neue Restschuld = alte Restschuld minus Tilgung.
+E Erste Zeile :: $12\,000$ Fr. zu $5\,\%$, Annuität $4406{,}50$ Fr.: Zins $600$ Fr., Tilgung $3806{,}50$ Fr., Restschuld $8193{,}50$ Fr.
+D Restschuld :: Teil des Kredits, der noch nicht zurückgezahlt ist
+D Tilgung :: Teil der Zahlung, der die Schuld verkleinert
+D Annuität :: jährliche Zahlung aus Zins und Tilgung
+D Ratentilgung :: Jedes Jahr wird gleich viel getilgt, die Zahlung sinkt.
+D Annuitätentilgung :: Jedes Jahr wird gleich viel bezahlt, die Tilgung steigt.
+M Ratentilgung :: T=\frac{S_0}{n},\qquad Z_t=\bigl(S_0-(t-1)\,T\bigr)\cdot i :: $Z_t$ ist der Zins im Jahr $t$.
+M Annuität :: R=S_0\cdot\frac{q^n\,(q-1)}{q^n-1} :: $q=1+i$, $n$ Jahre.
+M Restschuld nach $t$ Jahren :: S_t=S_0\cdot\frac{q^n-q^t}{q^n-1} :: Nur bei Annuitätentilgung. Für $t=n$ ist sie null.
+B Tilgungsplan mit Annuität :: $12\,000$ Fr. zu $5\,\%$ sollen in $3$ gleichen Jahreszahlungen getilgt werden. :: $R=4406{,}50$ Fr., Zins insgesamt rund $1219{,}50$ Fr.
+B> Annuität. :: R=12\,000\cdot\frac{1{,}05^3\cdot 0{,}05}{1{,}05^3-1}\approx 4406{,}50
+B> Jahr 1: Zins 600,00, Tilgung 3806,50. :: S_1=12\,000-3806{,}50=8193{,}50
+B> Jahr 2: Zins 409,68, Tilgung 3996,82. :: S_2=8193{,}50-3996{,}82=4196{,}68
+B> Jahr 3: Zins 209,83, Tilgung 4196,67. Bis auf einen Rundungsrappen ist alles getilgt. :: S_3\approx 0
+S Ratentilgung
+N $12\,000$ Fr. zu $5\,\%$ in $3$ Jahren mit Ratentilgung: Die Tilgung ist jedes Jahr $4000$ Fr. Zins: $600$, $400$, $200$ Fr. Zahlungen: **$4600$, $4400$, $4200$ Fr.**
+N Der Zins zusammen ist $1200$ Fr. Das ist etwas weniger als mit Annuitäten, weil die Schuld am Anfang schneller sinkt.
+Q# Ein Kredit von $20\,000$ Fr. wird in $5$ Jahren mit Ratentilgung zurückgezahlt, Zins $3\,\%$. Wie gross ist die Zahlung im ersten Jahr in Fr.? :: 4600 ! Tilgung $4000$, Zins $600$.
+P# $20\,000$ Fr., $5$ Jahre Ratentilgung, Zins $3\,\%$. Wie gross ist der Zins im dritten Jahr in Fr.? :: 360 ! Restschuld nach zwei Jahren $12\,000$, mal $0{,}03$.
+P Warum sinkt bei der Ratentilgung die Jahreszahlung?
++ Der Zins auf die Restschuld wird kleiner
+- Die Tilgung wird jedes Jahr kleiner
+- Der Zinssatz wird jedes Jahr kleiner
+! Die Tilgung bleibt gleich, und auch der Zinssatz bleibt.
+S Annuitätentilgung
+N Die Tilgung wächst jedes Jahr mit dem Faktor $q$, im Beispiel mit $12\,000$ Fr. zu $5\,\%$ also: $3806{,}50\cdot 1{,}05\approx 3996{,}83$. Der gesparte Zins fliesst in die Tilgung.
+N Eine Faustregel: Zahlst du genau den Zins, sinkt die Schuld **nie**. Die Annuität muss grösser sein als $S_0\cdot i$.
+Q# Kredit $50\,000$ Fr., Zins $2\,\%$, Annuität $6000$ Fr. Wie gross ist die Tilgung im ersten Jahr in Fr.? :: 5000 ! Zins $1000$, also $6000-1000$.
+P# Kredit $30\,000$ Fr., Zins $4\,\%$, Tilgung in $10$ Jahren. Wie gross ist die Annuität in Fr.? Runde auf 2 Dezimalen. :: 30000*1.04^10*0.04/(1.04^10-1) ! $30\,000\cdot\frac{1{,}04^{10}\cdot 0{,}04}{1{,}04^{10}-1}\approx 3698{,}73$.
+P# Bei einer Annuitätentilgung zu $5\,\%$ ist die Tilgung im ersten Jahr $2000$ Fr. Wie gross ist sie im zweiten Jahr in Fr.? :: 2100 ! Sie wächst mit dem Faktor $1{,}05$.
+W Bei der Annuitätentilgung nimmt der Zinsanteil von Jahr zu Jahr ab. :: Die Restschuld wird kleiner.
+W Nur die Tilgung verkleinert die Schuld. :: Der Zins ist der Preis für das Ausleihen.
+F Bei der Annuitätentilgung ist jedes Jahr die Tilgung gleich gross. :: Gleich gross ist die Zahlung. Die Tilgung steigt.
+F Bei gleicher Laufzeit zahlt man mit Annuitäten insgesamt weniger Zins als mit Raten. :: Umgekehrt: Bei Raten sinkt die Schuld am Anfang schneller.
+C Der Teil des Kredits, der noch offen ist, heisst ___. :: Restschuld :: Sie steht am Ende jeder Zeile im Plan.
+O Ordne die Rechnungen für eine Zeile im Annuitätenplan :: Restschuld des Vorjahres übernehmen :: Zins darauf berechnen :: Tilgung als Annuität minus Zins berechnen :: Tilgung von der Restschuld abziehen
+Z Was bleibt bei der Annuitätentilgung jedes Jahr gleich?
++ die Zahlung aus Zins und Tilgung
+- die Tilgung allein
+- der Zins allein
+! Innerhalb der Zahlung verschiebt sich das Gewicht vom Zins zur Tilgung.
+X Restschuld $9000$ Fr., Zins $4\,\%$, Annuität $2000$ Fr. Wie gross ist die neue Restschuld?
++ $7360$ Fr.
+- $7000$ Fr.
+- $7640$ Fr.
+! Zins $360$, Tilgung $1640$.
+X Ein Kredit von $40\,000$ Fr. zu $3\,\%$ wird mit jährlich $1200$ Fr. bedient. Was passiert?
++ Die Schuld bleibt immer $40\,000$ Fr.
+- Nach etwa $33$ Jahren ist er getilgt
+- Die Schuld wächst jedes Jahr
+! Der Zins ist genau $1200$ Fr. Für die Tilgung bleibt nichts.
+X Bei welcher Tilgungsart ist die Belastung am Anfang am grössten (gleicher Kredit, gleiche Laufzeit)?
++ bei der Ratentilgung
+- bei der Annuitätentilgung
+- bei beiden gleich
+! Zur vollen Tilgungsrate kommt am Anfang der höchste Zins.
+X $10\,000$ Fr. zu $10\,\%$ sollen mit zwei gleichen Jahreszahlungen getilgt werden. Wie gross ist eine?
++ etwa $5761{,}90$ Fr.
+- genau $5500$ Fr.
+- genau $6000$ Fr.
+! $10\,000\cdot\frac{1{,}21\cdot 0{,}1}{0{,}21}\approx 5761{,}90$.
+FIG 2.0 intro
+FIG 2.2 0
+FIG 2.1 1 :: Kredit von $100\,000$ zu $3\,\%$ in $5$ Jahren, Zahlungen in Tausend: Tilgung (blau) und Zins (gelb). Links Ratentilgung, rechts Annuitätentilgung. :: Tausend Euro => Tausend Franken
+TPL 2:t1 2:t2 2:t3 2:t4 2:t5 2:h1 2:h2 2:h3 2:h4

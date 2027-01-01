@@ -132,7 +132,9 @@
   },
   "musik-18": {
    "level": 2,
-   "after": [],
+   "after": [
+    "musik-06"
+   ],
    "minutes": 55
   },
   "musik-19": {
@@ -154,7 +156,9 @@
   },
   "musik-21": {
    "level": 2,
-   "after": [],
+   "after": [
+    "musik-06"
+   ],
    "minutes": 47
   },
   "musik-22": {
@@ -217,12 +221,16 @@
   },
   "musik-29": {
    "level": 3,
-   "after": [],
+   "after": [
+    "musik-06"
+   ],
    "minutes": 36
   },
   "musik-30": {
    "level": 2,
-   "after": [],
+   "after": [
+    "musik-06"
+   ],
    "minutes": 27
   },
   "musik-31": {

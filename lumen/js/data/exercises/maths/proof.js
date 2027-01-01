@@ -1039,7 +1039,7 @@ put('m07-2', () => {
     )
   );
 });
-put('m17-3 s40-3', () =>
+put('m17-3', () =>
   T(
     'Führe den Logarithmus zur Basis $a$ auf $\\ln$ zurück.',
     r`y=\log_a(x)`,
@@ -1063,7 +1063,7 @@ put('m17-3 s40-3', () =>
     { env: { y: r`\ln(x)/\ln(a)` } },
   ),
 );
-put('m17-3 s40-3', () => {
+put('m17-3', () => {
   const a = R.int(2, 6),
     c = R.int(2, 9),
     k = R.int(2, 5),
@@ -1187,7 +1187,7 @@ put('m30-2', () => {
     { fn: { f: r`\frac{${num2}}{${den}}` } },
   );
 });
-put('m36-1 s28-2', () => {
+put('m36-1', () => {
   const a = R.int(1, 6);
   const k = a === 1 ? '' : a;
   return T(
@@ -1395,7 +1395,7 @@ put('m34-4', () => {
     { fn: { f: r`\frac{${a}x}{x^2+${c}}`, u: `${a}x`, v: `x^2+${c}` } },
   );
 });
-put('m36-2 s28-2', () => {
+put('m36-2', () => {
   const a = R.int(2, 6),
     c = R.int(-7, 7, 0),
     n = R.int(3, 6);
@@ -1705,7 +1705,7 @@ put('m42-2', () => {
 });
 
 /* ================= integrals ================= */
-put('m45-2 s28-1', () => {
+put('m45-2 s28-2', () => {
   const a = R.int(1, 4),
     c = R.int(-5, 5, 0),
     p = R.int(-2, 3, 0),
@@ -1795,7 +1795,7 @@ put('m46-2', () => {
     },
   );
 });
-put('m51-1 s10-3', () => {
+put('m51-1', () => {
   const a = R.int(1, 3),
     c = R.int(-4, 5, 0),
     lo = R.int(-2, 1),
@@ -1870,7 +1870,7 @@ put('m49-2', () => {
     { fn: { f }, env: { [`U_${n}`]: `${w}(${xs.map((x) => `f(${x})`).join('+')})`, [r`\Delta x`]: B / n } },
   );
 });
-put('m49-3 s10-3', () =>
+put('m49-3', () =>
   T(
     'Berechne $\\int_0^1 x^2\\,dx$ als Grenzwert der Obersummen.',
     r`O_n=\frac{1}{n}\left(\frac{1^2}{n^2}+\frac{2^2}{n^2}+\dots+\frac{n^2}{n^2}\right)`,
@@ -1895,7 +1895,7 @@ put('m49-3 s10-3', () =>
     { startC: ['n=5'], env: { n: 5, O_n: r`\frac{1}{5}(0.04+0.16+0.36+0.64+1)` } },
   ),
 );
-put('m49-3 s10-3', () =>
+put('m49-3', () =>
   T(
     'Berechne $\\int_0^1 x\\,dx$ als Grenzwert der Obersummen.',
     r`O_n=\frac{1}{n}\left(\frac{1}{n}+\frac{2}{n}+\dots+\frac{n}{n}\right)`,
@@ -3484,7 +3484,7 @@ put('m106-2', () => {
     { env: { P_1: z / N, P_2: z / N, 'P(E)': (2 * z) / N } },
   );
 });
-put('p07-3 s08-4', () =>
+put('p07-3 s08-1', () =>
   T(
     'Leite für konstante Beschleunigung eine Formel ohne die Zeit her.',
     [r`v=v_0+a\,t`, r`s=v_0t+\frac{1}{2}at^2`],
@@ -3505,7 +3505,7 @@ put('p07-3 s08-4', () =>
     { env: { v: 'v_0+at', s: r`v_0t+\frac{1}{2}at^2` } },
   ),
 );
-put('p13-2 s08-2', () =>
+put('p13-2 s08-3', () =>
   T(
     'Leite eine Formel für die Radialkraft her, in der nur $m$, $r$ und $T$ vorkommen.',
     '',
@@ -4081,7 +4081,7 @@ put('p49-1', () => {
     { env: { [r`T_{1/2}`]: T0, t: `${T0}\\ln(${p / 100})/\\ln(0.5)` }, fn: { N: ['t', r`N_0\cdot(\frac{1}{2})^{t/T_{1/2}}`] } },
   );
 });
-put('p50-3 s40-1', () => {
+put('p50-3 s40-2', () => {
   const p = R.pick([2, 3, 4, 5, 6, 8, 10, 12]),
     q = 1 + p / 100,
     t = rd(Math.log(2) / Math.log(q), 1);
@@ -4340,7 +4340,7 @@ put('s05-3', () =>
     },
   ),
 );
-put('s08-1', () =>
+put('s08-2', () =>
   T(
     'Leite die Wurfweite $W$ beim schiefen Wurf vom Boden aus her.',
     [r`x(t)=v_0t\cos\beta`, r`y(t)=v_0t\sin\beta-\frac{g}{2}t^2`],
@@ -4440,7 +4440,7 @@ put('s11-1', () =>
     { env: { J_S: r`\frac{1}{12}ml^2`, d: 'l/2', J_A: 'ml^2/3' } },
   ),
 );
-put('s11-2', () =>
+put('s12-2', () =>
   T(
     'Drücke die Rotationsenergie durch Drehimpuls $L$ und Trägheitsmoment $J$ aus.',
     r`E=\frac{1}{2}J\omega^2`,
@@ -4460,7 +4460,7 @@ put('s11-2', () =>
     { env: { L: r`J\omega`, E: r`\frac{1}{2}J\omega^2` } },
   ),
 );
-put('s16-1', () =>
+put('s16-2', () =>
   T(
     'Leite das Feld einer Punktladung $Q$ aus dem Gaussschen Gesetz her. Nimm eine Kugel mit Radius $r$ um die Ladung.',
     '',
@@ -4483,7 +4483,7 @@ put('s16-1', () =>
     { env: { E: r`\frac{Q}{4\pi\varepsilon_0r^2}`, [r`\Phi`]: r`Q/\varepsilon_0` } },
   ),
 );
-put('s16-1', () =>
+put('s17-1', () =>
   T(
     'Leite die Kapazität eines Plattenkondensators her (Fläche $A$, Abstand $d$).',
     '',
@@ -4507,7 +4507,7 @@ put('s16-1', () =>
     { env: { E: r`\frac{Q}{\varepsilon_0A}`, U: 'Ed', C: 'Q/U' } },
   ),
 );
-put('s17-1', () =>
+put('s32-2', () =>
   T(
     'Leite die Spannung am Kondensator beim Aufladen her. Es ist $\\tau=RC$, und am Anfang ist $U_C(0)=0$.',
     '',
@@ -4529,7 +4529,7 @@ put('s17-1', () =>
     { env: { K: r`-\ln(U_0)`, U_0: 5.5, t: 1.1, [r`\tau`]: 1.7 }, fn: { U_C: ['t', r`U_0(1-e^{-t/\tau})`] } },
   ),
 );
-put('s17-2', () =>
+put('s30-1', () =>
   T(
     'Leite die Ladung beim Entladen eines Kondensators her. Es ist $\\tau=RC$.',
     r`Q'(t)=-\frac{1}{\tau}\cdot Q(t)`,
@@ -4592,7 +4592,7 @@ put('s19-2', () =>
     { env: { r: r`\frac{mv}{QB}`, T: r`2\pi r/v` } },
   ),
 );
-put('s20-1', () =>
+put('s20-2', () =>
   T(
     'Ein Stab der Länge $L$ wird mit $v$ auf Schienen senkrecht durch ein Magnetfeld $B$ gezogen. Leite den Betrag der induzierten Spannung her.',
     '',
@@ -4615,7 +4615,7 @@ put('s20-1', () =>
     { env: { t: 1.7, U: 'BLv' }, fn: { x: ['t', 'vt'], A: ['t', 'Lvt'], [r`\Phi`]: ['t', 'BLvt'] } },
   ),
 );
-put('s20-1', () =>
+put('s20-2', () =>
   T(
     'Eine Spule mit $N$ Windungen dreht sich mit $\\omega$ in einem Magnetfeld. Leite die induzierte Spannung her.',
     '',
@@ -4698,7 +4698,7 @@ put('s21-2', () =>
     { env: { [r`\gamma`]: 1.8, T_0: 2.2, "T'": 3.96, v: 2.9, L_0: '2.9\\cdot 3.96', L: '2.9\\cdot 2.2' } },
   ),
 );
-put('s22-1', () =>
+put('s22-2', () =>
   T(
     'Leite den Zusammenhang zwischen Energie $E$ und Impuls $p$ her.',
     [r`E=\gamma mc^2`, r`p=\gamma mv`],
@@ -4721,7 +4721,7 @@ put('s22-1', () =>
     { env: { c: 3, v: 1.8, [r`\gamma`]: 1.25, E: r`\gamma mc^2`, p: r`\gamma mv` } },
   ),
 );
-put('s24-1', () =>
+put('s24-2', () =>
   T(
     'Leite den Impuls eines Photons aus seiner Wellenlänge her.',
     '',
@@ -4791,7 +4791,7 @@ put('s26-1', () =>
 );
 
 /* ================= differential equations ================= */
-put('s28-1 s29-1', () => {
+put('s29-1', () => {
   const k = R.int(-4, 5, 0, 1, -1),
     y0 = R.int(-6, 7, 0, 1, -1);
   return T(
@@ -4844,7 +4844,7 @@ put('s29-1', () => {
     { env: { C: 1.3, x: 0.41 }, fn: { y: `C\\,e^{${a}x}${plus(q)}` } },
   );
 });
-put('s30-1', () =>
+put('s30-2', () =>
   T(
     'Leite die Variation der Konstanten her. $A(x)$ ist eine Stammfunktion von $a(x)$.',
     "y'+a(x)\\,y=b(x)",
@@ -4870,7 +4870,7 @@ put('s30-1', () =>
     },
   ),
 );
-put('s30-1', () => {
+put('s30-2', () => {
   const a = R.int(2, 5),
     k = R.int(1, 4),
     B = R.int(1, 5) * (a + k),
@@ -4902,7 +4902,7 @@ put('s30-1', () => {
     )
   );
 });
-put('s32-1 s28-1', () =>
+put('s32-2', () =>
   T(
     'Heisser Tee kühlt ab: Leite seine Temperatur $T(t)$ her. $U$ ist die Temperatur der Umgebung.',
     "T'(t)=-a\\,(T(t)-U)",
@@ -5018,7 +5018,7 @@ put('s38-1', () => {
     )
   );
 });
-put('s37-1', () => {
+put('s37-2', () => {
   const { x, y } = DATA(),
     mx = 3,
     my = y.reduce((a, c) => a + c, 0) / 5,
@@ -5091,7 +5091,7 @@ put('s39-1', () => {
     { env: { [P]: p, S: se, E: 1, d: 1.96 * se, p_u: p - 1.96 * se, p_o: p + 1.96 * se } },
   );
 });
-put('s40-1', () =>
+put('s40-2', () =>
   T(
     'Leite die Zinseszinsformel her. $K_0$ ist das Startkapital, $i$ der Zinssatz pro Jahr.',
     '',
@@ -5115,7 +5115,7 @@ put('s40-1', () =>
     { env: { i: 0.3, q: '1+i', n: 5, K_1: 'K_0q', K_2: 'K_0q^2', K_n: 'K_0q^5' } },
   ),
 );
-put('s40-1', () => {
+put('s40-2', () => {
   const K0 = R.int(1, 9) * 1000,
     q = R.pick([1.02, 1.03, 1.04, 1.05, 1.1]),
     n = R.int(2, 3),
@@ -5139,7 +5139,7 @@ put('s40-1', () => {
     { env: { K_n: K, K_0: K0, n, q, i: q - 1 } },
   );
 });
-put('s40-2', () => {
+put('s40-3', () => {
   const [m, w] = R.pick([
       [2, 'halbjährlich'],
       [4, 'vierteljährlich'],
@@ -5174,7 +5174,7 @@ put('s40-2', () => {
     )
   );
 });
-put('s41-1 s41-2', () =>
+put('s41-1', () =>
   T(
     'Am Ende jedes Jahres wird die Rate $r$ eingezahlt. Leite den Endwert $E$ nach $n$ Jahren her.',
     '',

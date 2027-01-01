@@ -1,0 +1,96 @@
+# Der euklidische Algorithmus | ✂️
+SUM Den grössten gemeinsamen Teiler durch wiederholte Division mit Rest finden, begründen und für kgV und mehrere Zahlen nutzen.
+SRC Wikipedia – Euklidischer Algorithmus | https://de.wikipedia.org/wiki/Euklidischer_Algorithmus
+LIC CC BY-SA 4.0
+
+== ggT durch Division mit Rest
+FROM 1
+HOOK $544$ und $391$: Welche grösste Zahl teilt beide? Ohne Primzahlen, in fünf Zeilen.
+GOAL Du bestimmst den ggT mit dem euklidischen Algorithmus und erklärst, warum er stimmt.
+T Der **grösste gemeinsame Teiler** (ggT) zweier Zahlen ist die grösste Zahl, die beide ohne Rest teilt. Ein **Algorithmus** ist eine eindeutige Schritt-für-Schritt-Anleitung, die nach endlich vielen Schritten fertig ist.
+T So geht es: Teile die grössere Zahl durch die kleinere und notiere den Rest. Dann teile die kleinere Zahl durch den Rest. Mach so weiter, bis der Rest $0$ ist. Der **letzte Rest, der nicht null war**, ist der ggT. Geht es schon beim ersten Mal auf, ist es die kleinere Zahl.
+T Warum stimmt das? Aus $a=q\cdot b+r$ folgt $r=a-q\cdot b$. Jede Zahl, die $a$ und $b$ teilt, teilt also auch $r$. Und jede, die $b$ und $r$ teilt, teilt auch $a$. Die gemeinsamen Teiler ändern sich nicht: $\operatorname{ggT}(a,b)=\operatorname{ggT}(b,r)$.
+T Die Reste werden in jedem Schritt kleiner und sind nie negativ. Darum muss irgendwann $0$ kommen: Der Algorithmus hört **immer** auf.
+K Teilen mit Rest, dann weiterrücken: aus $(a,b)$ wird $(b,r)$.
+K Letzter Rest ungleich null = ggT.
+K $\operatorname{kgV}(a,b)=\frac{a\cdot b}{\operatorname{ggT}(a,b)}$
+E Der Anfang :: $48=1\cdot 30+18$; $30=1\cdot 18+12$; $18=1\cdot 12+6$; $12=2\cdot 6+0$. Also $\operatorname{ggT}(48,30)=6$.
+D ggT :: grösste natürliche Zahl, die alle gegebenen Zahlen ohne Rest teilt
+D kgV :: kleinste natürliche Zahl, die ein Vielfaches aller gegebenen Zahlen ist
+D Rest :: was beim Teilen übrig bleibt, immer kleiner als der Teiler
+D teilerfremd :: Der ggT ist $1$.
+D Algorithmus :: eindeutige Anleitung mit endlich vielen Schritten
+M Division mit Rest :: a=q\cdot b+r,\quad 0\le r<b :: $q$ sagt, wie oft $b$ ganz in $a$ passt.
+M Der entscheidende Schritt :: \operatorname{ggT}(a,b)=\operatorname{ggT}(b,r) :: Die gemeinsamen Teiler bleiben gleich.
+M Kleinstes gemeinsames Vielfaches :: \operatorname{kgV}(a,b)=\frac{a\cdot b}{\operatorname{ggT}(a,b)} :: Zuerst den ggT bestimmen.
+B Der ggT von $544$ und $391$ :: Bestimme $\operatorname{ggT}(544,391)$ mit dem euklidischen Algorithmus. :: $17$
+B> Grössere durch kleinere Zahl. :: 544=1\cdot 391+153
+B> $391$ durch den Rest. :: 391=2\cdot 153+85
+B> Weiterrücken. :: 153=1\cdot 85+68
+B> Nochmals. :: 85=1\cdot 68+17
+B> Der Rest ist null, $17$ war der letzte davor. :: 68=4\cdot 17+0
+S Ein Schritt nach dem anderen
+N $\operatorname{ggT}(105,45)$: $105=2\cdot 45+15$, dann $45=3\cdot 15+0$. Der ggT ist **$15$**.
+N Im Bild: Aus einem Rechteck von $105$ mal $45$ cm schneidest du die grösstmöglichen Quadrate ab. Zwei mit Seite $45$, dann drei mit Seite $15$. Mit Quadraten der Seite $15$ lässt sich alles lückenlos auslegen.
+Q# Welcher Rest bleibt bei der Division von $200$ durch $36$? :: 20 ! $200=5\cdot 36+20$.
+P# Bestimme $\operatorname{ggT}(84,36)$ mit dem euklidischen Algorithmus. :: 12 ! $84=2\cdot 36+12$, $36=3\cdot 12$.
+P Nach $119=1\cdot 84+35$ kommt welche Zeile?
++ $84=2\cdot 35+14$
+- $119=3\cdot 35+14$
+- $35=0\cdot 84+35$
+! Die kleinere Zahl wird durch den Rest geteilt.
+S Warum es funktioniert
+N Die $6$ teilt $48$ und $30$. Dann teilt sie auch die Differenz $48-30=18$. Ein gemeinsamer Teiler «überlebt» also **jeden Schritt**.
+N Am Ende steht da zum Beispiel $12=2\cdot 6+0$. Der ggT von $12$ und $6$ ist klar $6$, und er ist derselbe wie ganz am Anfang.
+Q Warum bricht der Algorithmus immer ab?
++ Die Reste werden immer kleiner
+- Die Zahlen sind immer gerade
+- Der Quotient wird immer kleiner
+! Eine fallende Folge natürlicher Zahlen erreicht irgendwann $0$.
+P $7$ teilt $a$ und $b$. Was gilt für $r=a-3b$?
++ $7$ teilt auch $r$
+- $7$ teilt $r$ nie
+- $r$ ist immer gleich $7$
+! Beide Summanden sind Vielfache von $7$.
+P# Bestimme $\operatorname{ggT}(55,34)$. :: 1 ! Die Reste sind $21,13,8,5,3,2,1$, dann $0$. Die Zahlen sind teilerfremd.
+S kgV und mehrere Zahlen
+N $\operatorname{ggT}(24,36)=12$, also $\operatorname{kgV}(24,36)=\frac{24\cdot 36}{12}=$ **$72$**. Zwei Lampen, die alle $24$ s und alle $36$ s blinken, blinken alle $72$ s gemeinsam.
+N Bei drei Zahlen gehst du schrittweise vor: $\operatorname{ggT}(a,b,c)=\operatorname{ggT}\bigl(\operatorname{ggT}(a,b),c\bigr)$. Beim kgV geht es genauso.
+Q# $\operatorname{ggT}(60,84)=12$. Wie gross ist $\operatorname{kgV}(60,84)$? :: 420 ! $\frac{60\cdot 84}{12}=5\cdot 84$.
+P# Bestimme $\operatorname{ggT}(90,126,48)$. :: 6 ! $\operatorname{ggT}(90,126)=18$ und $\operatorname{ggT}(18,48)=6$.
+P# Ein Boden von $420$ cm mal $300$ cm soll lückenlos mit möglichst grossen quadratischen Platten belegt werden. Welche Seitenlänge in cm haben sie? :: 60 ! $420=1\cdot 300+120$, $300=2\cdot 120+60$, $120=2\cdot 60$.
+W Der Rest ist immer kleiner als der Teiler. :: Sonst würde der Teiler noch einmal hineinpassen.
+W Für den euklidischen Algorithmus braucht man keine Primfaktorzerlegung. :: Nur Divisionen mit Rest. Das ist bei grossen Zahlen ein grosser Vorteil.
+F Der ggT ist der letzte Quotient. :: Er ist der letzte Rest ungleich null.
+F Sind zwei Zahlen teilerfremd, ist ihr ggT $0$. :: Er ist $1$, denn $1$ teilt jede Zahl.
+C Zwei Zahlen mit dem ggT $1$ heissen ___. :: teilerfremd | relativ prim :: Sie haben ausser $1$ keinen gemeinsamen Teiler.
+O Ordne den euklidischen Algorithmus :: grössere Zahl durch kleinere teilen und Rest notieren :: kleinere Zahl durch den Rest teilen :: wiederholen, bis der Rest null ist :: letzten Rest ungleich null ablesen
+Z Was ist der ggT am Ende des Algorithmus?
++ der letzte Rest, der nicht null ist
+- der erste Rest, der nicht null ist
+- die Summe aller Reste
+! Der Rest danach ist $0$.
+X Was ist $\operatorname{ggT}(98,56)$?
++ $14$
+- $7$
+- $28$
+! $98=1\cdot 56+42$, $56=1\cdot 42+14$, $42=3\cdot 14$.
+X $a=4b+9$ mit $b>9$. Welcher ggT ist gleich gross wie $\operatorname{ggT}(a,b)$?
++ $\operatorname{ggT}(b,9)$
+- $\operatorname{ggT}(a,4)$
+- $\operatorname{ggT}(4,9)$
+! Man rückt von $(a,b)$ zu $(b,r)$ weiter.
+X $\operatorname{ggT}(a,b)=5$ und $a\cdot b=300$. Wie gross ist $\operatorname{kgV}(a,b)$?
++ $60$
+- $1500$
+- $295$
+! $\frac{300}{5}$.
+X Bus A fährt alle $18$ Minuten, Bus B alle $24$ Minuten. Beide fahren jetzt ab. Wann wieder gemeinsam?
++ nach $72$ Minuten
+- nach $42$ Minuten
+- nach $6$ Minuten
+! Gesucht ist das kgV: $\frac{18\cdot 24}{6}$. Die $6$ ist der ggT.
+FIG 1.0 intro
+FIG 1.1 0
+FIG 1.3 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:t6 1:h1 1:h2 1:h3 1:h4

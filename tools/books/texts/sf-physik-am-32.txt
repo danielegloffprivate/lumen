@@ -1,0 +1,244 @@
+# Modelle mit Differentialgleichungen | 🌡️
+SUM Aus einer Beschreibung in Worten eine Differentialgleichung machen, sie begründen und lösen: Wachstum, Zerfall, Annäherung und begrenztes Wachstum.
+SRC Wikipedia – Exponentieller Prozess | https://de.wikipedia.org/wiki/Exponentieller_Prozess
+SRC Wikipedia – Beschränktes Wachstum | https://de.wikipedia.org/wiki/Beschr%C3%A4nktes_Wachstum
+SRC Wikipedia – Logistische Funktion | https://de.wikipedia.org/wiki/Logistische_Funktion
+SRC Wikipedia – Gewöhnliche Differentialgleichung | https://de.wikipedia.org/wiki/Gew%C3%B6hnliche_Differentialgleichung
+LIC CC BY-SA 4.0
+
+== Je mehr da ist, desto schneller ändert es sich
+FROM 1 4
+HOOK Ein Satz wie «Je mehr Bakterien, desto mehr kommen dazu» ist schon fast eine Differentialgleichung.
+GOAL Du stellst für Wachstum und Zerfall eine DGL auf, begründest sie und löst sie.
+T Ein **Modell** beschreibt einen Vorgang mit Mathematik. Du gehst so vor: Grösse und Einheit festlegen, in Worten sagen, wovon die **Änderungsrate** abhängt, daraus die DGL schreiben, Anfangswert dazunehmen, lösen.
+T Jedes Bakterium teilt sich unabhängig von den anderen. Doppelt so viele Bakterien bringen pro Stunde also doppelt so viele neue. Die Änderungsrate ist **proportional zum Bestand**: $N'(t)=k\cdot N(t)$.
+T Beim radioaktiven Zerfall zerfällt pro Zeit immer derselbe Bruchteil der Kerne. Der Bestand nimmt ab, darum steht ein Minus: $N'(t)=-k\cdot N(t)$ mit $k>0$.
+T Die Lösungen kennst du: $N(t)=N_0\,e^{kt}$ und $N(t)=N_0\,e^{-kt}$. Die Zeit bis zur Hälfte heisst **Halbwertszeit** und ist $\frac{\ln 2}{k}$. Sie hängt nicht vom Anfangswert ab.
+K Zuerst die Änderungsrate in Worten beschreiben, dann als Gleichung.
+K Proportional zum Bestand: $N'=k\,N$.
+K Zunahme: Plus. Abnahme: Minus.
+E Kapital :: Ein Konto wächst bei ständiger Verzinsung mit $3\,\%$ pro Jahr: $K'=0{,}03\,K$.
+D Modell :: vereinfachte mathematische Beschreibung eines wirklichen Vorgangs
+D Änderungsrate :: Ableitung nach der Zeit: wie viel pro Zeiteinheit dazukommt oder wegfällt
+D proportional :: Verdoppelt sich die eine Grösse, verdoppelt sich auch die andere.
+D Halbwertszeit :: Zeit, in der sich der Bestand halbiert
+M Wachstum und Zerfall :: N'=\pm k\,N\ \Rightarrow\ N(t)=N_0\,e^{\pm kt} :: $N_0$ ist der Bestand zur Zeit $0$, $k>0$.
+M Halbwertszeit :: t_{1/2}=\frac{\ln 2}{k} :: Gleich gross ist die Verdopplungszeit beim Wachstum $N'=k\,N$.
+B Vom Text zur Lösung :: Eine Kultur hat $500$ Bakterien und wächst pro Stunde mit einer Rate von $0{,}2$-mal dem Bestand. Wie viele sind es nach $5$ Stunden? :: Etwa $1359$ Bakterien.
+B> Grössen festlegen: $N(t)$ Anzahl, $t$ in Stunden. :: N'(t)=0{,}2\cdot N(t)
+B> Anfangswert notieren. :: N(0)=500
+B> Lösung aufschreiben. :: N(t)=500\,e^{0{,}2t}
+B> $t=5$ einsetzen. :: N(5)=500\,e\approx 1359
+S Worte in eine Gleichung übersetzen
+N «Die Menge nimmt pro Tag um $5\,\%$ der vorhandenen Menge ab» (momentane Rate): $m'(t)=-0{,}05\cdot m(t)$.
+N «Es kommen pro Tag immer $30$ Liter dazu» ist etwas anderes. Hier ist die Rate **konstant**: $V'(t)=30$, also lineares Wachstum.
+Q «Die Abnahme pro Stunde ist ein Zehntel des Bestands.» Welche DGL passt?
++ $B'=-0{,}1\,B$
+- $B'=-0{,}1$
+- $B'=-10\,B$
+! Die Rate hängt vom Bestand ab, und sie ist negativ.
+P Was spricht dafür, dass beim Zerfall $N'$ proportional zu $N$ ist?
++ Jeder Kern zerfällt mit gleicher Wahrscheinlichkeit
+- Alle Kerne zerfallen zur gleichen Zeit
+- Es zerfallen immer gleich viele Kerne pro Sekunde
+! Doppelt so viele Kerne geben darum doppelt so viele Zerfälle pro Sekunde.
+P# Eine Population wächst nach $P'=0{,}08\,P$. Wie gross ist die Änderungsrate bei $P=250$ (in Tieren pro Jahr)? :: 20 ! $0{,}08\cdot 250=20$.
+S Mit der Lösung rechnen
+N Bei $m'=-0{,}05\,m$ ($t$ in Tagen) ist die Halbwertszeit $\frac{\ln 2}{0{,}05}\approx$ **$13{,}86$ Tage**. Nach $27{,}73$ Tagen ist noch ein Viertel da.
+N Kennst du $k$ nicht, bestimmst du es aus einer Messung. Verdoppelt sich etwas in $6$ Stunden, ist $2=e^{6k}$, also $k=\frac{\ln 2}{6}\approx 0{,}116$.
+Q# Ein Stoff zerfällt nach $m'=-0{,}1\,m$ ($t$ in Jahren). Wie gross ist die Halbwertszeit in Jahren? Runde auf 2 Dezimalen. :: ln(2)/0.1 ! $\frac{0{,}6931}{0{,}1}\approx 6{,}93$.
+P# Es sind $80$ g eines Stoffs da, die Halbwertszeit ist $5$ Tage. Wie viele Gramm sind es nach $15$ Tagen? :: 10 ! Drei Halbwertszeiten: $80\to 40\to 20\to 10$.
+P Ein Bestand verdoppelt sich in $3$ Stunden. Wie gross ist $k$ in $N'=k\,N$?
++ $\frac{\ln 2}{3}$
+- $\frac{2}{3}$
+- $\frac{3}{\ln 2}$
+! $e^{3k}=2$, also $3k=\ln 2$.
+W Bei $N'=k\,N$ mit $k>0$ wächst der Bestand immer schneller. :: Mit $N$ wird auch die Rate grösser.
+W Die Halbwertszeit ist bei $100$ g gleich gross wie bei $1$ g. :: $\frac{\ln 2}{k}$ enthält den Anfangswert nicht.
+F Nach zwei Halbwertszeiten ist nichts mehr da. :: Es ist noch ein Viertel da.
+F $V'=30$ beschreibt exponentielles Wachstum. :: Die Rate ist konstant, das gibt eine Gerade.
+C Die Ableitung eines Bestands nach der Zeit heisst ___. :: Änderungsrate | Wachstumsrate | Wachstumsgeschwindigkeit :: Sie sagt, wie viel pro Zeiteinheit dazukommt.
+O Ordne die Schritte beim Modellieren :: Grösse und Einheiten festlegen :: Änderungsrate in Worten beschreiben :: DGL und Anfangswert aufschreiben :: DGL lösen :: Ergebnis an der Wirklichkeit prüfen
+Z Was bedeutet $N'=-0{,}3\,N$ (mit $t$ in Stunden)?
++ Die Abnahmerate ist das $0{,}3$-Fache des Bestands
+- Pro Stunde verschwinden immer genau $0{,}3$ Stück davon
+- Nach $0{,}3$ Stunden ist nichts mehr da
+! Die Rate ist proportional zum aktuellen Bestand.
+X Welche DGL beschreibt «Die Zunahme pro Jahr ist proportional zur Einwohnerzahl $E$»?
++ $E'=k\,E$
+- $E'=k\,t$
+- $E'=k$
+! Rechts steht die Grösse, zu der die Rate proportional ist.
+X $N'=-0{,}2\,N$ und $N(0)=60$. Was ist $N(t)$?
++ $60\,e^{-0{,}2t}$
+- $60-0{,}2t$
+- $60\,e^{0{,}2t}$
+! Der Koeffizient $-0{,}2$ steht im Exponenten.
+X Nach $10$ Tagen ist noch ein Viertel eines Stoffs da. Wie gross ist die Halbwertszeit?
++ $5$ Tage
+- $2{,}5$ Tage
+- $20$ Tage
+! Ein Viertel heisst zwei Halbwertszeiten.
+X Warum passt $N'=k\,N$ für Bakterien nur eine gewisse Zeit?
++ Nahrung und Platz werden knapp
+- Die Teilung hängt nicht vom Bestand ab
+- Die Ableitung existiert später nicht mehr
+! Das Modell enthält keine Grenze. Die Wirklichkeit schon.
+FIG 1.4 0
+FIG 1.1 1
+TPL 1:t1 1:t2 1:t3 1:h4
+
+== Annäherung an einen festen Wert
+FROM 2 1
+HOOK Heisser Kaffee kühlt zuerst schnell ab, dann immer langsamer. Kälter als der Raum wird er nie.
+GOAL Du modellierst Vorgänge, die sich einem festen Wert nähern, mit einer linearen DGL.
+T Kaffee gibt umso mehr Wärme ab, je grösser der **Unterschied** zur Umgebung ist. Die Annahme ist also: Die Änderungsrate ist proportional zum Temperaturunterschied. Mit der Raumtemperatur $U$ wird daraus $T'(t)=-a\,(T(t)-U)$ mit $a>0$. Das ist **Newtons Abkühlungsgesetz**.
+T Das Minus stimmt in beiden Fällen: Ist $T>U$, wird $T'$ negativ, das Getränk kühlt ab. Ist $T<U$, wird $T'$ positiv, es wird wärmer.
+T Die Gleichung ist linear: $T'+a\,T=a\,U$. Ihre Lösung ist $T(t)=U+C\,e^{-at}$ mit $C=T(0)-U$. Nicht die Temperatur selbst klingt ab, sondern der Abstand zu $U$.
+T Der Wert, bei dem sich nichts mehr ändert, heisst **Gleichgewicht**. Du findest ihn mit $T'=0$. Dieselbe Form haben eine Infusion mit Abbau, das Laden eines Kondensators oder $B'=k\,(S-B)$ mit einer Schranke $S$.
+K Rate proportional zum Abstand vom festen Wert.
+K Gleichgewicht: rechte Seite gleich null setzen.
+K Lösung = fester Wert + Abstand am Anfang mal $e^{-at}$.
+E Infusion :: $12$ mg pro Stunde fliessen zu, $0{,}3$-mal die Menge wird pro Stunde abgebaut: $M'=12-0{,}3M$. Gleichgewicht bei $M=40$ mg.
+D Abkühlungsgesetz :: Die Temperatur ändert sich proportional zum Unterschied zur Umgebung.
+D Gleichgewichtslösung :: konstante Lösung; dort ist die Ableitung null
+D Schranke $S$ :: fester Wert, dem sich der Bestand nähert
+M Abkühlungsgesetz :: T'=-a\,(T-U)\ \Rightarrow\ T(t)=U+(T_0-U)\,e^{-at} :: $U$ Umgebung, $T_0$ Temperatur am Anfang.
+M Beschränktes Wachstum :: B'=k\,(S-B)\ \Rightarrow\ B(t)=S-(S-B_0)\,e^{-kt} :: Dieselbe Gleichung mit anderen Buchstaben.
+B Wann ist der Kaffee trinkbar? :: Kaffee mit $70\,°C$ steht bei $20\,°C$, $a=0{,}1$ pro Minute. Wann hat er $45\,°C$? :: Nach etwa $6{,}93$ Minuten.
+B> DGL und Anfangswert. :: T'=-0{,}1\,(T-20),\quad T(0)=70
+B> Lösung aufschreiben. :: T(t)=20+50\,e^{-0{,}1t}
+B> Gleichung für $45\,°C$. :: 45=20+50\,e^{-0{,}1t}\ \Rightarrow\ e^{-0{,}1t}=0{,}5
+B> Logarithmieren. :: t=\frac{\ln 2}{0{,}1}\approx 6{,}93
+S Die Gleichung aufstellen und prüfen
+N Kaffee $80\,°C$, Raum $20\,°C$, $a=0{,}1$: Am Anfang ist $T'=-0{,}1\cdot 60=-6$ Grad pro Minute. Bei $50\,°C$ sind es nur noch **$-3$** Grad pro Minute.
+N Prüfe ein Modell mit einem Sonderfall: Ist $T=U$, muss $T'=0$ sein. Das stimmt hier.
+Q Saft mit $6\,°C$ steht im Raum mit $24\,°C$. Welche DGL passt (mit $a>0$)?
++ $T'=-a\,(T-24)$
+- $T'=-a\,(T-6)$
+- $T'=-a\,T$
+! Der feste Wert ist die Raumtemperatur. Für $T=6$ wird $T'$ positiv.
+P# $T'=-0{,}05\,(T-18)$. Wie gross ist $T'$ bei $T=58\,°C$ (in Grad pro Minute, mit Vorzeichen)? :: -2 ! $-0{,}05\cdot 40=-2$.
+P# Zu einem Medikament gehört $M'=8-0{,}4\,M$ ($M$ in mg). Bei welcher Menge in mg bleibt $M$ konstant? :: 20 ! $8-0{,}4M=0$.
+S Mit der Lösung rechnen
+N Ein Kaffee startet bei $70\,°C$ im Raum mit $20\,°C$. Der Abstand ist $C=50$. Mit $a=0{,}1$ hat er nach $10$ Minuten $20+50\,e^{-1}\approx$ **$38{,}4\,°C$**.
+N Auf lange Sicht geht $e^{-at}$ gegen null. Übrig bleibt die Raumtemperatur.
+Q# Ein Tee mit $90\,°C$ steht bei $20\,°C$ mit $a=0{,}2$ pro Minute. Wie warm ist er nach $5$ Minuten in $°C$? Runde auf 2 Dezimalen. :: 20+70*exp(-1) ! $20+70\,e^{-1}\approx 45{,}75$.
+P Ein Getränk folgt $T(t)=22-16\,e^{-0{,}1t}$. Was bedeutet das?
++ Es wird von $6\,°C$ gegen $22\,°C$ wärmer
+- Es kühlt von $22\,°C$ gegen $6\,°C$ ab
+- Es startet bei $22\,°C$ und bleibt gleich
+! $T(0)=22-16=6$, und der Grenzwert ist $22$.
+P# Was ist $C$ in $T=U+C\,e^{-at}$ für $T_0=65$ und $U=21$? :: 44 ! $C=T_0-U=44$.
+W Im Gleichgewicht ist die Ableitung null. :: Der Wert bleibt dort konstant.
+W Ein kaltes Getränk im warmen Raum gehorcht derselben DGL wie heisser Kaffee. :: Nur das Vorzeichen von $T-U$ ist anders.
+F Nach der doppelten Zeit ist der Kaffee doppelt so stark abgekühlt. :: Die Abkühlung wird immer langsamer.
+F Bei $M'=10-0{,}5\,M$ liegt das Gleichgewicht bei $M=10$. :: $0{,}5M=10$ gibt $M=20$.
+C Der Wert, bei dem sich nichts mehr ändert, heisst ___. :: Gleichgewicht | Gleichgewichtslösung | Gleichgewichtswert :: Zu- und Abnahme halten sich die Waage.
+Z Wie findest du die Gleichgewichtslösung einer DGL $y'=f(y)$?
++ $f(y)=0$ lösen
+- $f(0)$ ausrechnen
+- $y=0$ einsetzen
+! Im Gleichgewicht ist $y'=0$.
+X Wozu ist beim Abkühlen die Änderungsrate proportional?
++ zum Unterschied $T-U$
+- zur Temperatur $T$
+- zur Raumtemperatur $U$
+! Ohne Unterschied gibt es keine Abkühlung.
+X Welche Lösung gehört zu $T'=-0{,}3\,(T-15)$ mit $T(0)=75$?
++ $T=15+60\,e^{-0{,}3t}$
+- $T=15+75\,e^{-0{,}3t}$
+- $T=75-15\,e^{-0{,}3t}$
+! Der Abstand am Anfang ist $75-15=60$.
+X In ein Becken fliessen $20$ Liter pro Minute, abfliessen tut pro Minute ein Zehntel des Inhalts. Welche DGL passt?
++ $V'=20-0{,}1\,V$
+- $V'=20\,V-0{,}1$
+- $V'=20-0{,}1$
+! Zufluss konstant, Abfluss proportional zum Inhalt.
+X Welchem Wert nähert sich $B(t)$ bei $B'=0{,}5\,(40-B)$?
++ $40$
+- $20$
+- $80$
+! Gleichgewicht: $40-B=0$.
+FIG 1.0 intro
+FIG 1.2 1
+TPL 1:t4 1:t5 1:t6 1:t7 1:h1 1:h2
+
+== Begrenztes Wachstum und die Wahl des Modells
+FROM 3 2 1
+HOOK Rehe vermehren sich, bis der Platz knapp wird. Wie schreibt man das auf?
+GOAL Du begründest die logistische DGL und wählst zu einer Situation das passende Modell.
+T Zwei Dinge bestimmen, wie schnell eine Population im begrenzten Raum wächst: wie viele Tiere schon da sind und wie viel Platz noch frei ist. Mit der **Kapazität** $G$ ist der freie Platz $G-f$.
+T Ist die Rate proportional zu beidem, entsteht die **logistische DGL**: $f'(t)=k\cdot f(t)\cdot(G-f(t))$. Man schreibt sie auch als $f'=a\,f\left(1-\frac{f}{G}\right)$ mit $a=k\,G$.
+T Solange $f$ klein ist, ist $1-\frac fG\approx 1$. Der Bestand wächst dann fast exponentiell mit $f'\approx a\,f$. Nahe bei $G$ ist fast kein Platz mehr, und das Wachstum hört auf. Die Kurve ist S-förmig.
+T Am schnellsten wächst der Bestand bei $f=\frac G2$. Denn $f\,(G-f)$ ist eine nach unten geöffnete Parabel mit den Nullstellen $0$ und $G$, und ihr Scheitel liegt in der Mitte.
+K Logistisch: Rate proportional zu Bestand mal freiem Platz.
+K Gleichgewichte: $f=0$ und $f=G$.
+K Grösste Wachstumsrate bei $f=\frac G2$.
+E Zahlen :: $G=500$, $a=0{,}4$ pro Jahr, $100$ Tiere: Rate $0{,}4\cdot 100\cdot\left(1-\frac{100}{500}\right)=32$ Tiere pro Jahr.
+D Kapazität $G$ :: grösster Bestand, für den der Lebensraum auf Dauer reicht
+D logistisches Wachstum :: Wachstum, dessen Rate proportional zum Bestand und zum freien Platz ist
+D Modellannahme :: vereinfachende Aussage, auf der die Gleichung beruht
+M Logistische DGL :: f'=k\,f\,(G-f)=a\,f\left(1-\frac{f}{G}\right) :: Mit $a=k\,G$.
+M Grösste Rate :: f'_{\max}=k\cdot\frac{G^2}{4}=\frac{a\,G}{4} :: Sie tritt beim Bestand $\frac G2$ auf.
+S Die logistische Gleichung verstehen
+N $f'=0{,}001\,f\,(400-f)$. Bei $f=100$: $0{,}001\cdot 100\cdot 300=30$. Bei $f=200$: $0{,}001\cdot 200\cdot 200=$ **$40$**. Bei $f=390$: nur noch $3{,}9$.
+N Die Rate ist also in der Mitte am grössten und an beiden Enden klein.
+Q# $f'=0{,}002\,f\,(300-f)$. Wie gross ist $f'$ bei $f=100$? :: 40 ! $0{,}002\cdot 100\cdot 200=40$.
+P# Bei welchem Bestand wächst eine Population mit $f'=0{,}002\,f\,(300-f)$ am schnellsten? :: 150 ! Bei der halben Kapazität.
+P Was passiert, wenn zu Beginn mehr Tiere da sind als die Kapazität $G$?
++ Der Bestand nimmt gegen $G$ ab
+- Der Bestand wächst immer weiter
+- Der Bestand bleibt konstant
+! Dann ist $G-f$ negativ, also auch $f'$.
+S Welches Modell passt?
+N Frage dich: Wovon hängt die Rate ab? **Von nichts**: $B'=c$ (linear). **Vom Bestand**: $B'=k\,B$ (exponentiell). **Vom Abstand zu einer Schranke**: $B'=k\,(S-B)$ (beschränkt). **Von beidem**: logistisch.
+N Zur Begründung gehört auch, was du weglässt. Beim logistischen Modell sind zum Beispiel Jahreszeiten, Feinde und Zuwanderung nicht enthalten.
+Q Ein Gerücht verbreitet sich, wenn Wissende auf Unwissende treffen. Welches Modell passt?
++ logistisch: $f'=k\,f\,(G-f)$
+- exponentiell: $f'=k\,f$
+- linear: $f'=k$
+! Die Zahl der Treffen hängt von den Wissenden und von den Unwissenden ab.
+P Ein Kondensator wird über einen Widerstand geladen. Je näher die Spannung bei $12$ V ist, desto langsamer steigt sie. Welche DGL passt?
++ $U'=k\,(12-U)$
+- $U'=12\,k\,U$
+- $U'=k\,(U-12)$
+! Mit $k>0$ muss die Spannung steigen, solange $U<12$ ist.
+P Ein Tank wird mit $15$ Litern pro Minute gefüllt. Welche DGL passt?
++ $V'=15$
+- $V'=15\,V$
+- $V'=15\,t$
+! Die Rate ist konstant.
+W Für kleine Bestände wächst das logistische Modell fast exponentiell. :: Der Faktor $1-\frac fG$ ist dann fast $1$.
+W $f=G$ ist eine Gleichgewichtslösung. :: Der Faktor $G-f$ wird null.
+F Am schnellsten wächst der Bestand kurz vor der Kapazität. :: Dort ist kaum noch Platz. Am schnellsten geht es bei $\frac G2$.
+F Ein Modell ist nur brauchbar, wenn es alle Einflüsse enthält. :: Es lässt Unwichtiges bewusst weg.
+C Die S-förmige Wachstumskurve gehört zum ___ Wachstum. :: logistischen :: Die DGL enthält Bestand mal freien Platz.
+Z Was beschreibt der Faktor $G-f$ in der logistischen DGL?
++ den noch freien Platz
+- den aktuellen Bestand
+- die Geburtenrate
+! $G$ ist die Kapazität, $f$ der Bestand.
+X $f'=0{,}3\,f\left(1-\frac{f}{800}\right)$. Wie gross ist die grösste Wachstumsrate?
++ $60$
+- $240$
+- $120$
+! Bei $f=400$: $0{,}3\cdot 400\cdot 0{,}5=60$.
+X Welche Gleichgewichte hat $f'=0{,}01\,f\,(50-f)$?
++ $0$ und $50$
+- nur $25$
+- nur $50$
+! Ein Produkt ist null, wenn einer der Faktoren null ist.
+X Ein Fischbestand im See wächst zuerst immer schneller, dann langsamer und bleibt bei etwa $2000$. Welches Modell passt?
++ das logistische
+- das exponentielle
+- das lineare
+! S-Form mit oberer Grenze.
+X Was ist $a$, wenn $f'=0{,}0005\,f\,(600-f)$ als $a\,f\left(1-\frac{f}{600}\right)$ geschrieben wird?
++ $0{,}3$
+- $0{,}0005$
+- $3$
+! $a=k\,G=0{,}0005\cdot 600$.
+FIG 1.6 0
+FIG 1.3 1
+TPL 1:h3

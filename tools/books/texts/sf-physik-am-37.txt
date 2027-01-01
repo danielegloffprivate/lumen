@@ -1,0 +1,171 @@
+# Streudiagramm und Korrelation | 🌌
+SUM Gepaarte Daten im Streudiagramm deuten, den Korrelationskoeffizienten berechnen und richtig interpretieren.
+SRC Wikipedia – Streudiagramm | https://de.wikipedia.org/wiki/Streudiagramm
+SRC Wikipedia – Korrelationskoeffizient nach Bravais-Pearson | https://de.wikipedia.org/wiki/Korrelationskoeffizient_nach_Bravais-Pearson
+LIC CC BY-SA 4.0
+
+== Das Streudiagramm lesen
+FROM 1 2
+HOOK Zwei Zahlen pro Monat, ein Punkt pro Monat. Plötzlich siehst du ein Muster.
+GOAL Du zeichnest ein Streudiagramm und beschreibst den Zusammenhang, den es zeigt.
+T Daten heissen **gepaart**, wenn zu jedem Objekt zwei Werte gehören, zum Beispiel Grösse und Gewicht derselben Person. Jedes Paar $(x_i \mid y_i)$ wird ein Punkt. Alle Punkte zusammen bilden das **Streudiagramm** mit seiner Punktwolke.
+T Beim Lesen fragst du dreierlei. **Richtung**: Steigt die Wolke von links nach rechts (positiver Zusammenhang) oder fällt sie (negativer)? **Form**: Liegen die Punkte entlang einer Geraden oder einer Kurve? **Stärke**: Liegen sie eng beieinander oder weit verstreut?
+T Achte auch auf **Ausreisser**, also Punkte weit weg von der Wolke, und auf getrennte Gruppen.
+T Ein Zusammenhang im Bild heisst nicht, dass das eine das andere **verursacht**. Glaceverkauf und Sonnenbrände steigen gemeinsam, weil beide von der Sonne abhängen.
+K Ein Paar = ein Punkt.
+K Richtung, Form, Stärke, Ausreisser.
+K Zusammenhang ist noch keine Ursache.
+E Negativer Zusammenhang :: Je höher ein Ort liegt, desto tiefer ist seine mittlere Temperatur. Die Punktwolke fällt.
+D gepaarte Daten :: je zwei Messwerte, die zum gleichen Objekt gehören
+D Streudiagramm :: Darstellung der Wertepaare als Punkte im Koordinatensystem
+D positiver Zusammenhang :: Zu grösseren $x$ gehören tendenziell grössere $y$.
+D negativer Zusammenhang :: Zu grösseren $x$ gehören tendenziell kleinere $y$.
+S Punkte statt Zahlenlisten
+N Ein Lift im Skigebiet zählt pro Tag Schneehöhe und Gäste: $(40 \mid 300)$, $(60 \mid 520)$, $(90 \mid 700)$. Jeder Tag ist **ein Punkt**: nach rechts die Schneehöhe, nach oben die Gäste.
+N Die Punkte steigen nach rechts. An Tagen mit mehr Schnee kamen tendenziell mehr Gäste.
+Q Zu $20$ Personen kennst du Alter und Puls. Wie viele Punkte hat das Streudiagramm?
++ $20$
+- $40$
+- $10$
+! Jede Person liefert ein Paar, also einen Punkt.
+P Die Punktwolke fällt von links oben nach rechts unten. Was heisst das?
++ grössere $x$ gehen eher mit kleineren $y$ einher
+- grössere $x$ gehen eher mit grösseren $y$ einher
+- zwischen $x$ und $y$ gibt es keinen Zusammenhang
+! Fallend bedeutet negativer Zusammenhang.
+P Welche Daten sind gepaart?
++ Alter und Preis von $30$ Gebrauchtwagen
+- Alter von $30$ Autos und Gewicht von $25$ Kindern
+- Gewicht von $30$ Kindern
+! Beide Werte müssen zum gleichen Objekt gehören.
+S Vorsicht beim Deuten
+N Kinder mit grösseren Schuhen lesen besser. Grosse Füsse helfen aber nicht beim Lesen. Ein dritter Grund, das **Alter**, lässt beides wachsen.
+N Eine Wolke kann auch einen klaren Zusammenhang zeigen, der keine Gerade ist, zum Beispiel einen Bogen.
+Q In Städten mit mehr Störchen werden mehr Kinder geboren. Was ist die vernünftigste Erklärung?
++ Ein dritter Grund beeinflusst beides
+- Störche bringen die Kinder
+- Kinder locken Störche an
+! Zum Beispiel sind ländliche, grosse Gebiete reich an beidem.
+P Alle Punkte liegen auf einem U-förmigen Bogen. Was gilt?
++ Es gibt einen Zusammenhang, aber keinen linearen
+- Es gibt keinen Zusammenhang
+- Es gibt einen starken linearen Zusammenhang
+! Aus $x$ lässt sich $y$ gut vorhersagen, aber nicht mit einer Geraden.
+W Ein Streudiagramm zeigt auch einzelne Ausreisser. :: Sie liegen sichtbar neben der Wolke.
+W Ein klarer Zusammenhang im Streudiagramm beweist keine Ursache. :: Ein dritter Grund kann beides beeinflussen.
+F Ohne steigende oder fallende Gerade gibt es sicher keinen Zusammenhang. :: Der Zusammenhang kann gekrümmt sein.
+F Im Streudiagramm werden die Punkte immer verbunden. :: Man lässt sie einzeln stehen.
+C Die Gesamtheit der Punkte im Streudiagramm nennt man auch Punkt___. :: wolke | Wolke | Punktwolke :: Am Himmel gibt es sie auch.
+O Ordne das Vorgehen beim Deuten eines Streudiagramms :: Achsen und Einheiten ablesen :: Richtung, Form und Stärke beschreiben :: Ausreisser suchen :: überlegen, ob es einen dritten Grund gibt
+Z Wonach fragt man beim Lesen eines Streudiagramms zuerst?
++ nach Richtung, Form und Stärke
+- nach Median und Quartilen
+- nach der Fläche unter den Punkten
+! Diese drei Merkmale beschreiben die Punktwolke.
+X Welche zwei Grössen dürften einen negativen Zusammenhang zeigen?
++ Alter und Preis eines Gebrauchtwagens
+- Grösse und Gewicht von Personen
+- Fläche und Miete von Wohnungen
+! Ältere Autos sind meistens billiger.
+X Ein Punkt liegt weit weg von allen anderen. Wie heisst er?
++ Ausreisser
+- Median
+- Schwerpunkt
+! Er kann ein Messfehler oder ein Sonderfall sein.
+X Die Punkte liegen gleichmässig verstreut ohne Muster. Was folgt?
++ kein erkennbarer Zusammenhang
+- ein negativer Zusammenhang
+- ein starker Zusammenhang
+! Aus $x$ lässt sich dann nichts über $y$ sagen.
+X Feuerwehreinsätze mit mehr Leuten haben grössere Schäden. Warum?
++ Grosse Brände verursachen beides
+- Mehr Leute richten mehr Schaden an
+- Grosse Schäden sind reiner Zufall
+! Die Grösse des Brandes ist der gemeinsame Grund.
+FIG 1.0 intro
+
+== Den Korrelationskoeffizienten berechnen
+FROM 2
+HOOK Eine einzige Zahl zwischen $-1$ und $1$ sagt, wie gut die Punkte zu einer Geraden passen.
+GOAL Du berechnest $r$ nach Bravais-Pearson und deutest Vorzeichen und Betrag.
+T Zeichne in die Wolke die Linien bei $\bar x$ und $\bar y$. Ein Punkt rechts oben hat zwei positive Abweichungen, einer links unten zwei negative. In beiden Fällen ist das **Produkt** $(x_i-\bar x)(y_i-\bar y)$ positiv. In den anderen zwei Ecken ist es negativ.
+T Überwiegen die positiven Produkte, steigt die Wolke. Damit die Zahl nicht von den Einheiten abhängt, teilst du noch durch die Streuungen. Das Ergebnis ist der **Korrelationskoeffizient** $r$.
+T $r$ liegt immer zwischen $-1$ und $1$. Das Vorzeichen zeigt die Richtung. Bei $r=1$ oder $r=-1$ liegen alle Punkte genau auf einer steigenden oder fallenden Geraden. Bei $r\approx 0$ gibt es keinen **linearen** Zusammenhang.
+T $r^2$ heisst **Bestimmtheitsmass**. Es gibt an, welcher Anteil der Streuung von $y$ durch den linearen Zusammenhang erklärt wird.
+K Summe der Produkte durch die Wurzel aus beiden Quadratsummen.
+K $-1\le r\le 1$, ohne Einheit.
+K $r\approx 0$ heisst nur: kein linearer Zusammenhang.
+E Deuten :: $r=-0{,}9$: starker fallender Zusammenhang. $r^2=0{,}81$: $81\,\%$ der Streuung von $y$ sind linear erklärt.
+D Korrelationskoeffizient $r$ :: Zahl zwischen $-1$ und $1$ für Richtung und Stärke des linearen Zusammenhangs
+D Kovarianz $s_{xy}$ :: Summe der Produkte der Abweichungen, geteilt durch $n-1$
+D Bestimmtheitsmass $r^2$ :: durch den linearen Zusammenhang erklärter Anteil der Streuung von $y$
+M Korrelationskoeffizient :: r=\frac{\sum (x_i-\bar x)(y_i-\bar y)}{\sqrt{\sum (x_i-\bar x)^2\cdot\sum (y_i-\bar y)^2}} :: $\sum$ heisst: über alle Punkte zusammenzählen.
+M Mit Kennzahlen :: r=\frac{s_{xy}}{s_x\,s_y} :: Ob überall $\frac{1}{n-1}$ oder überall $\frac1n$ steht, spielt keine Rolle: Der Faktor kürzt sich weg.
+M Mit Summen :: r=\frac{n\sum x_iy_i-\sum x_i\sum y_i}{\sqrt{\left(n\sum x_i^2-(\sum x_i)^2\right)\left(n\sum y_i^2-(\sum y_i)^2\right)}} :: Praktisch, wenn nur Summen gegeben sind.
+B Vier Punkte :: Berechne $r$ für $(1 \mid 2)$, $(2 \mid 4)$, $(3 \mid 5)$, $(4 \mid 9)$. :: $r\approx 0{,}96$
+B> Mittelwerte. :: \bar x=2{,}5,\quad \bar y=5
+B> Abweichungen. :: -1{,}5;\,-0{,}5;\,0{,}5;\,1{,}5\quad\text{und}\quad -3;\,-1;\,0;\,4
+B> Summe der Produkte. :: 4{,}5+0{,}5+0+6=11
+B> Quadratsummen. :: 2{,}25+0{,}25+0{,}25+2{,}25=5,\quad 9+1+0+16=26
+B> Einsetzen. :: r=\frac{11}{\sqrt{5\cdot 26}}\approx 0{,}96
+S Schritt für Schritt
+N Punkte $(1 \mid 1)$, $(2 \mid 3)$, $(3 \mid 2)$: Beide Mittelwerte sind $2$. Die Produkte sind $(-1)(-1)=1$, $0\cdot 1=0$ und $1\cdot 0=0$, zusammen $1$.
+N Beide Quadratsummen sind $2$. Also $r=\frac{1}{\sqrt{2\cdot 2}}=$ **$0{,}5$**.
+Q# Die Summe der Produkte ist $12$, die Quadratsummen sind $9$ und $25$. Wie gross ist $r$? :: 0.8 ! $\frac{12}{\sqrt{225}}=\frac{12}{15}=0{,}8$.
+P# Berechne $r$ für $(1 \mid 5)$, $(2 \mid 3)$, $(3 \mid 1)$. :: -1 ! Produkte: $-2$, $0$, $-2$, Summe $-4$. Quadratsummen $2$ und $8$: $\frac{-4}{\sqrt{16}}=-1$.
+P# $s_{xy}=-6$, $s_x=3$, $s_y=4$. Wie gross ist $r$? :: -0.5 ! $\frac{-6}{12}=-0{,}5$.
+S Den Wert deuten
+N $r=0{,}3$ ist ein schwacher, $r=0{,}95$ ein starker Zusammenhang. $r=-0{,}95$ ist **gleich stark**, nur fallend.
+N $r$ sagt nichts über die Steigung der Geraden. Auch eine sehr flache steigende Gerade hat $r=1$, wenn alle Punkte genau darauf liegen.
+Q Welcher Wert zeigt den stärksten linearen Zusammenhang?
++ $r=-0{,}9$
+- $r=0{,}7$
+- $r=0{,}1$
+! Für die Stärke zählt der Betrag.
+P# $r=-0{,}6$. Wie gross ist das Bestimmtheitsmass $r^2$? :: 0.36 ! $(-0{,}6)^2=0{,}36$, also $36\,\%$.
+P Alle $x$-Werte werden von Metern in Zentimeter umgerechnet. Was passiert mit $r$?
++ $r$ bleibt gleich
+- $r$ wird hundertmal grösser
+- $r$ wechselt das Vorzeichen
+! Der Faktor $100$ steht oben und unten und kürzt sich weg.
+W Bei $r=-1$ liegen alle Punkte genau auf einer fallenden Geraden. :: Stärker geht es nicht.
+W $r$ hat keine Einheit. :: Die Einheiten in Zähler und Nenner kürzen sich.
+F $r=0$ bedeutet, dass es gar keinen Zusammenhang gibt. :: Ein Bogen kann $r=0$ haben und trotzdem ein klarer Zusammenhang sein.
+F $r=1{,}2$ zeigt einen besonders starken Zusammenhang. :: $r$ kann nicht grösser als $1$ sein. Da steckt ein Rechenfehler.
+C Das Quadrat des Korrelationskoeffizienten heisst ___. :: Bestimmtheitsmass :: Ein Mass dafür, wie gut $y$ durch $x$ bestimmt ist.
+Z Was sagt das Vorzeichen von $r$?
++ ob die Wolke steigt oder fällt
+- ob es Ausreisser gibt
+- ob $x$ die Ursache von $y$ ist
+! Die Stärke steht im Betrag, eine Ursache zeigt $r$ nie.
+X Summe der Produkte $-18$, Quadratsummen $12$ und $48$. Wie gross ist $r$?
++ $-0{,}75$
+- $-0{,}3$
+- $0{,}75$
+! $\sqrt{12\cdot 48}=\sqrt{576}=24$ und $\frac{-18}{24}=-0{,}75$.
+X Welches $r$ passt zu einer Punktwolke, die eng entlang einer fallenden Geraden liegt?
++ $-0{,}97$
+- $-0{,}2$
+- $0{,}97$
+! Fallend: negativ. Eng: Betrag nahe bei $1$.
+X $r=0{,}8$ zwischen Lernzeit und Punktzahl. Was ist richtig?
++ $64\,\%$ der Streuung sind linear erklärt
+- $80\,\%$ der Personen haben bestanden
+- Jede Stunde bringt $0{,}8$ Punkte
+! $r^2=0{,}64$. Die Steigung der Geraden ist eine andere Zahl.
+X Die Punkte $(-2 \mid 4)$, $(-1 \mid 1)$, $(0 \mid 0)$, $(1 \mid 1)$, $(2 \mid 4)$ haben $r=0$. Warum?
++ Der Zusammenhang ist nicht linear
+- Es gibt zu wenige Punkte
+- $y$ hängt nicht von $x$ ab
+! Es gilt $y=x^2$. Positive und negative Produkte heben sich auf.
+FIG 1.3 intro
+FIG 1.1 0
+FIG 1.2 1
+TPL {"id": "tx", "title": "r aus den Summen der Abweichungen", "skill": "Definitionsformel", "difficulty": 1, "text": "Gegeben: $\\sum (x_i-\\bar x)(y_i-\\bar y)={sxy}$, $\\sum (x_i-\\bar x)^2={sxx}$, $\\sum (y_i-\\bar y)^2={syy}$. Berechne $r$ auf 2 Dezimalen.", "params": [{"name": "sxx", "min": 4, "max": 40, "step": 1, "exclude": []}, {"name": "syy", "min": 4, "max": 40, "step": 1, "exclude": []}, {"name": "sxy", "min": -30, "max": 30, "step": 1, "exclude": [0]}], "derived": [{"name": "r", "expr": "round(sxy/sqrt(sxx*syy),2)"}], "constraints": ["sxy^2 < sxx*syy"], "answers": [{"label": "r", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}"}], "hint": "Multipliziere die beiden Quadratsummen und ziehe die Wurzel.", "steps": ["$r=\\frac{\\sum (x_i-\\bar x)(y_i-\\bar y)}{\\sqrt{\\sum (x_i-\\bar x)^2\\cdot\\sum (y_i-\\bar y)^2}}$.", "Nenner: $\\sqrt{{sxx}\\cdot{syy}}=\\sqrt{{=sxx*syy}}\\approx {=round(sqrt(sxx*syy),3)}$.", "$r=\\frac{{sxy}}{{=round(sqrt(sxx*syy),3)}}\\approx {r}$."]}
+TPL 1:t1
+TPL {"id": "tx", "title": "r für drei Punkte", "skill": "Tabelle der Abweichungen", "difficulty": 2, "text": "Berechne $r$ für die Punkte $(1;{a})$, $(2;{b})$, $(3;{c})$ auf 2 Dezimalen.", "params": [{"name": "a", "min": 1, "max": 9, "step": 1, "exclude": []}, {"name": "b", "min": 1, "max": 9, "step": 1, "exclude": []}, {"name": "c", "min": 1, "max": 9, "step": 1, "exclude": []}], "derived": [{"name": "m", "expr": "(a+b+c)/3"}, {"name": "syy", "expr": "(a-m)^2+(b-m)^2+(c-m)^2"}, {"name": "sxy", "expr": "c-a"}, {"name": "r", "expr": "round(sxy/sqrt(2*syy),2)"}], "constraints": ["isint(m)", "syy > 0", "sxy != 0"], "answers": [{"label": "r", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}"}], "hint": "Berechne zuerst $\\bar x$ und $\\bar y$.", "steps": ["$\\bar x=2$, $\\bar y=\\frac{{a}+{b}+{c}}{3}={m}$.", "$x_i-\\bar x=-1;\\ 0;\\ 1$; $y_i-\\bar y={=a-m};\\ {=b-m};\\ {=c-m}$.", "$\\sum (x_i-\\bar x)(y_i-\\bar y)=-({=a-m})+({=c-m})={sxy}$.", "$\\sum (x_i-\\bar x)^2=2$, $\\sum (y_i-\\bar y)^2={syy}$.", "$r=\\frac{{sxy}}{\\sqrt{2\\cdot {syy}}}\\approx {r}$."]}
+TPL {"id": "tx", "title": "r für vier Punkte", "skill": "Tabelle der Abweichungen", "difficulty": 3, "text": "Berechne $r$ für die Punkte $(1;{y1})$, $(2;{y2})$, $(3;{y3})$, $(4;{y4})$ auf 2 Dezimalen und deute das Ergebnis.", "params": [{"name": "y1", "min": 0, "max": 9, "step": 1, "exclude": []}, {"name": "y2", "min": 0, "max": 9, "step": 1, "exclude": []}, {"name": "y3", "min": 0, "max": 9, "step": 1, "exclude": []}, {"name": "y4", "min": 0, "max": 9, "step": 1, "exclude": []}], "derived": [{"name": "m", "expr": "(y1+y2+y3+y4)/4"}, {"name": "syy", "expr": "(y1-m)^2+(y2-m)^2+(y3-m)^2+(y4-m)^2"}, {"name": "sxy", "expr": "-1.5*y1-0.5*y2+0.5*y3+1.5*y4"}, {"name": "r", "expr": "round(sxy/sqrt(5*syy),2)"}], "constraints": ["isint(2*m)", "syy > 0", "sxy != 0"], "answers": [{"label": "r", "kind": "number", "exprs": ["r"], "vars": [], "display": "{r}"}], "hint": "$\\bar x=2.5$, also $x_i-\\bar x=-1.5;\\ -0.5;\\ 0.5;\\ 1.5$.", "steps": ["$\\bar x=2.5$, $\\bar y={m}$.", "$x_i-\\bar x=-1.5;\\ -0.5;\\ 0.5;\\ 1.5$, also $\\sum (x_i-\\bar x)^2=5$.", "$\\sum (x_i-\\bar x)(y_i-\\bar y)=-1.5\\cdot{y1}-0.5\\cdot{y2}+0.5\\cdot{y3}+1.5\\cdot{y4}={sxy}$ (die Mittelwerte fallen weg, weil $\\sum (x_i-\\bar x)=0$).", "$\\sum (y_i-\\bar y)^2={syy}$.", "$r=\\frac{{sxy}}{\\sqrt{5\\cdot {syy}}}\\approx {r}$.", "Vorzeichen = Richtung, Betrag nahe 1 = enge Gerade, nahe 0 = schwach."]}
+TPL 1:t5
+TPL {"id": "hx", "title": "Tippfehler in den Daten", "skill": "r aus Rohsummen berechnen und Summen korrigieren", "difficulty": 3, "text": "Zu {n} Wertepaaren sind nur die Summen notiert: $\\sum x_i = {X}$, $\\sum y_i = {Y}$, $\\sum x_iy_i = {P}$, $\\sum x_i^2 = {A}$, $\\sum y_i^2 = {B}$. a) Berechne $r$ (auf 2 Dezimalen). b) Danach fällt ein Tippfehler auf: Statt $({x5};{y5})$ hätte das Paar $({x5};{w})$ heissen müssen. Berechne den richtigen Wert von $r$ (auf 2 Dezimalen).", "params": [{"name": "n", "min": 5, "max": 5, "step": 1}, {"name": "x1", "min": 1, "max": 2, "step": 1}, {"name": "x2", "min": 3, "max": 4, "step": 1}, {"name": "x3", "min": 5, "max": 6, "step": 1}, {"name": "x4", "min": 7, "max": 8, "step": 1}, {"name": "x5", "min": 9, "max": 11, "step": 1}, {"name": "y1", "min": 2, "max": 6, "step": 1}, {"name": "y2", "min": 3, "max": 8, "step": 1}, {"name": "y3", "min": 5, "max": 10, "step": 1}, {"name": "y4", "min": 7, "max": 12, "step": 1}, {"name": "y5", "min": 1, "max": 5, "step": 1}, {"name": "w", "min": 11, "max": 16, "step": 1}], "derived": [{"name": "X", "expr": "x1+x2+x3+x4+x5"}, {"name": "Y", "expr": "y1+y2+y3+y4+y5"}, {"name": "P", "expr": "x1*y1+x2*y2+x3*y3+x4*y4+x5*y5"}, {"name": "A", "expr": "x1^2+x2^2+x3^2+x4^2+x5^2"}, {"name": "B", "expr": "y1^2+y2^2+y3^2+y4^2+y5^2"}, {"name": "Y2", "expr": "Y-y5+w"}, {"name": "P2", "expr": "P+x5*(w-y5)"}, {"name": "B2", "expr": "B-y5^2+w^2"}, {"name": "SP", "expr": "P-X*Y/n"}, {"name": "SA", "expr": "A-X^2/n"}, {"name": "SB", "expr": "B-Y^2/n"}, {"name": "SP2", "expr": "P2-X*Y2/n"}, {"name": "SB2", "expr": "B2-Y2^2/n"}, {"name": "r1", "expr": "SP/sqrt(SA*SB)"}, {"name": "r2", "expr": "SP2/sqrt(SA*SB2)"}], "constraints": ["SB>1", "r2>0.5", "abs(r1)>0.02"], "answers": [{"label": "a) r mit Tippfehler", "kind": "number", "exprs": ["r1"], "vars": [], "display": ""}, {"label": "b) r korrigiert", "kind": "number", "exprs": ["r2"], "vars": [], "display": ""}], "hint": "Es gilt $\\sum (x_i-\\bar x)(y_i-\\bar y) = \\sum x_iy_i - n\\,\\bar x\\,\\bar y$, und für die Quadrate geht es genauso. Für b) ziehst du bei jeder betroffenen Summe den falschen Beitrag ab und zählst den richtigen dazu.", "steps": ["Mittelwerte: $\\bar x = \\frac{ {X}}{ {n}} = {=X/n}$ und $\\bar y = \\frac{ {Y}}{ {n}} = {=Y/n}$.", "Zähler: ${P} - {n} \\cdot {=X/n} \\cdot {=Y/n} = {SP}$. Unter der Wurzel stehen ${A} - {n} \\cdot {=X/n}^2 = {SA}$ und ${B} - {n} \\cdot {=Y/n}^2 = {SB}$.", "$r = \\frac{ {SP}}{\\sqrt{ {SA} \\cdot {SB}}} \\approx {r1:.2}$.", "Der Tippfehler betrifft nur $y$. Neu: $\\sum y_i = {Y} - {y5} + {w} = {Y2}$ und $\\sum y_i^2 = {B} - {y5}^2 + {w}^2 = {B2}$.", "Neu: $\\sum x_iy_i = {P} - {x5} \\cdot {y5} + {x5} \\cdot {w} = {P2}$. Die Summen von $x$ bleiben gleich.", "Neuer Mittelwert $\\bar y = {=Y2/n}$. Neuer Zähler: {SP2}. Neue Summe für $y$: {SB2}.", "$r = \\frac{ {SP2}}{\\sqrt{ {SA} \\cdot {SB2}}} \\approx {r2:.2}$. Ein einziger falscher Punkt am Rand verändert $r$ stark."]}
+TPL 1:h2 1:h3
+TPL {"id": "hx", "title": "Vom Bestimmtheitsmass zurück", "skill": "Kennzahlen rückwärts aus r² bestimmen", "difficulty": 3, "text": "Bei {n} Autos wurden Alter $x$ (in Jahren) und Preis $y$ (in Tausend Fr.) erhoben. Bekannt sind $\\bar x = {u}$, $\\bar y = {v}$, $s_x = {s}$ und $s_y = {t}$ (Standardabweichungen und Kovarianz mit Faktor $\\frac{1}{n-1}$). Der lineare Zusammenhang erklärt {B} % der Streuung der Preise, und die Punktwolke fällt. a) Bestimme $r$. b) Bestimme die Kovarianz $s_{xy}$. c) Bestimme $\\sum x_iy_i$ (auf 2 Dezimalen).", "params": [{"name": "n", "min": 11, "max": 31, "step": 5}, {"name": "u", "min": 5, "max": 9, "step": 1}, {"name": "v", "min": 12, "max": 22, "step": 1}, {"name": "s", "min": 2, "max": 3, "step": 0.5}, {"name": "t", "min": 4, "max": 6, "step": 1}, {"name": "z", "min": 5, "max": 9, "step": 0.5}], "derived": [{"name": "r", "expr": "-z/10"}, {"name": "B", "expr": "z^2"}, {"name": "C", "expr": "r*s*t"}, {"name": "S", "expr": "(n-1)*C"}, {"name": "P", "expr": "S+n*u*v"}], "constraints": ["u>2*s", "v>3*t"], "answers": [{"label": "a) r", "kind": "number", "exprs": ["r"], "vars": [], "display": ""}, {"label": "b) Kovarianz", "kind": "number", "exprs": ["C"], "vars": [], "display": ""}, {"label": "c) Summe der Produkte", "kind": "number", "exprs": ["P"], "vars": [], "display": ""}], "hint": "Das Bestimmtheitsmass ist $r^2$. Das Vorzeichen von $r$ liest du an der Richtung der Punktwolke ab.", "steps": ["Aus $r^2 = {=B/100}$ folgt $|r| = \\sqrt{ {=B/100}} = {=z/10}$.", "Die Punktwolke fällt, also ist $r$ negativ: $r = {r}$.", "Aus $r = \\frac{s_{xy}}{s_x \\cdot s_y}$ folgt $s_{xy} = {r} \\cdot {s} \\cdot {t} = {C}$.", "Mit Faktor $\\frac{1}{n-1}$ gilt $\\sum (x_i - \\bar x)(y_i - \\bar y) = {=n-1} \\cdot ({C}) = {S}$.", "Multiplizierst du die Klammern aus, ist diese Summe gleich $\\sum x_iy_i - n\\,\\bar x\\,\\bar y$.", "Also ist $\\sum x_iy_i = {S} + {n} \\cdot {u} \\cdot {v} = {P:.2}$."]}

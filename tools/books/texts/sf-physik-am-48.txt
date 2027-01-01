@@ -1,0 +1,172 @@
+# Lineare Gleichungssysteme mit Gauss | 🧮
+SUM Unbekannte durch Linearkombination eliminieren, Systeme auf Stufenform bringen und die Anzahl der Lösungen erkennen.
+SRC Wikipedia – Gausssches Eliminationsverfahren | https://de.wikipedia.org/wiki/Gau%C3%9Fsches_Eliminationsverfahren
+LIC CC BY-SA 4.0
+
+== Eliminieren und rückwärts einsetzen
+FROM 1
+HOOK Drei Unbekannte auf einmal sind unübersichtlich. Also wirfst du eine nach der anderen hinaus.
+GOAL Du eliminierst Unbekannte durch Linearkombination und löst ein System mit drei Unbekannten nach Gauss.
+T Eine **Linearkombination** zweier Gleichungen entsteht, wenn du beide mit Zahlen multiplizierst und addierst, zum Beispiel $3\cdot(\text{I})+2\cdot(\text{II})$. Wählst du die Zahlen geschickt, fällt eine Unbekannte weg. Das heisst **Elimination**. Bei zwei Unbekannten kennst du das als Additionsverfahren.
+T Erlaubt ist alles, was die Lösungen nicht verändert: zwei Zeilen vertauschen, eine Zeile mit einer Zahl ungleich $0$ multiplizieren, ein Vielfaches einer Zeile zu einer **anderen** addieren.
+T Das **Gauss-Verfahren** macht daraus einen festen Plan. Zuerst eliminierst du $x$ aus der zweiten und dritten Zeile, mit Hilfe der ersten. Dann $y$ aus der dritten, mit Hilfe der zweiten. Übrig bleibt die **Stufenform**: Jede Zeile hat eine Unbekannte weniger.
+T In der letzten Zeile steht nur noch $z$. Ausrechnen, in die zweite Zeile einsetzen, dann in die erste. Das heisst **Rückwärtseinsetzen**.
+K Vielfache so wählen, dass sich eine Unbekannte aufhebt.
+K Zuerst $x$ aus II und III, dann $y$ aus III.
+K Von unten nach oben einsetzen, zum Schluss Probe.
+E Zwei Gleichungen :: $2x+3y=12$ und $5x-2y=11$: $2\cdot(\text{I})+3\cdot(\text{II})$ gibt $19x=57$, also $x=3$ und $y=2$.
+D Linearkombination :: Summe von Vielfachen mehrerer Gleichungen
+D Elimination :: Wegschaffen einer Unbekannten durch eine Linearkombination
+D Stufenform :: Form, in der jede Zeile weniger Unbekannte hat als die Zeile darüber
+D Rückwärtseinsetzen :: die Unbekannten von der untersten Zeile nach oben ausrechnen
+M Zeile ersetzen :: (\text{II}')=(\text{II})-k\cdot(\text{I}) :: $k$ ist der Koeffizient von $x$ in II geteilt durch den in I.
+M Stufenform mit drei Unbekannten :: \begin{aligned}a_1x+b_1y+c_1z&=d_1\\ b_2y+c_2z&=d_2\\ c_3z&=d_3\end{aligned} :: Unter der Treppe steht nichts mehr.
+B Ganzes Beispiel :: Löse (I) $x+y+z=6$, (II) $2x-y+z=3$, (III) $x+2y-z=2$. :: $x=1$, $y=2$, $z=3$
+B> $x$ aus II entfernen: (II) minus $2$-mal (I). :: -3y-z=-9
+B> $x$ aus III entfernen: (III) minus (I). :: y-2z=-4
+B> $y$ entfernen: $3$-mal die neue dritte plus die neue zweite. :: -7z=-21\ \Rightarrow\ z=3
+B> In $y-2z=-4$ einsetzen. :: y=-4+6=2
+B> In (I) einsetzen und am Schluss die Probe in allen Gleichungen machen. :: x=6-2-3=1
+S Mit Linearkombinationen eliminieren
+N (I) $3x+2y=16$, (II) $4x-3y=-7$. Damit $y$ wegfällt, nimmst du $3\cdot(\text{I})+2\cdot(\text{II})$: $17x=34$, also **$x=2$** und dann $y=5$.
+N Du kannst auch $x$ eliminieren: $4\cdot(\text{I})-3\cdot(\text{II})$ gibt $17y=85$. Das Ergebnis ist dasselbe.
+Q (I) $2x+5y=1$ und (II) $3x-4y=13$. Welche Linearkombination eliminiert $y$?
++ $4\cdot(\text{I})+5\cdot(\text{II})$
+- $5\cdot(\text{I})+4\cdot(\text{II})$
+- $3\cdot(\text{I})-2\cdot(\text{II})$
+! $4\cdot 5y+5\cdot(-4y)=0$. $3\cdot(\text{I})-2\cdot(\text{II})$ würde $x$ eliminieren.
+P# Löse $x+2y=8$ und $3x-2y=8$. Wie gross ist $x$? :: 4 ! Addieren gibt $4x=16$.
+P Welche Umformung ist nicht erlaubt?
++ eine Zeile mit $0$ multiplizieren
+- zwei Zeilen vertauschen
+- eine Zeile mit $-3$ multiplizieren
+! Dann wird die Zeile zu $0=0$, und ihre Information ist verloren.
+S Die Stufenform auflösen
+N Stufenform: $x+2y-z=3$, $y+z=5$, $2z=6$. Unten: $z=3$. Dann $y=5-3=2$. Oben: $x=3-4+3=$ **$2$**.
+N Immer von unten nach oben, denn nur die letzte Zeile hat eine einzige Unbekannte.
+Q# Stufenform: $x-y+2z=7$, $y-z=1$, $3z=6$. Wie gross ist $x$? :: 6 ! $z=2$, $y=3$, $x=7+3-4=6$.
+P# (I) $x+2y+z=4$ und (II) $3x+y-z=2$. Mit (II) minus $3$-mal (I) verschwindet $x$. Welcher Koeffizient steht danach vor $y$? :: -5 ! $1-3\cdot 2=-5$.
+P# Löse $x+y+z=2$, $y+2z=3$, $4z=8$. Wie gross ist $y$? :: -1 ! $z=2$, also $y=3-4$.
+S Aus einer Geschichte
+N Drei Unbekannte brauchen im Normalfall **drei Gleichungen**. Schreib zuerst auf, wofür $x$, $y$ und $z$ stehen und in welcher Einheit.
+N $2$ Kaffee und $1$ Gipfel kosten $12$ Fr., $1$ Kaffee und $2$ Gipfel $9$ Fr. Mit $2k+g=12$ und $k+2g=9$ wird $2\cdot(\text{I})-(\text{II})$: $3k=15$. Ein Kaffee kostet $5$ Fr., ein Gipfel $2$ Fr.
+Q# $3$ Hefte und $2$ Stifte kosten $16$ Fr., $1$ Heft und $2$ Stifte $8$ Fr. Wie viel kostet ein Heft in Fr.? :: 4 ! Subtrahieren: $2h=8$.
+P Eine Parabel $y=ax^2+bx+c$ geht durch $(1 \mid 6)$. Welche Gleichung ergibt das?
++ $a+b+c=6$
+- $a+b+c=1$
+- $6a+6b+c=1$
+! $x=1$ und $y=6$ einsetzen. Mit drei Punkten bekommst du drei Gleichungen für $a$, $b$, $c$.
+W Die Elimination verändert die Lösung des Systems nicht. :: Jede erlaubte Umformung lässt sich rückgängig machen.
+W Das Gauss-Verfahren funktioniert auch mit mehr als drei Unbekannten. :: Man eliminiert einfach eine nach der anderen.
+F In der Stufenform beginnt man mit der obersten Zeile. :: Man beginnt unten, dort steht nur eine Unbekannte.
+F Beim Multiplizieren einer Gleichung bleibt die rechte Seite unverändert. :: Alle Glieder auf beiden Seiten werden multipliziert.
+C Die Form, in der jede Zeile weniger Unbekannte hat als die darüber, heisst ___. :: Stufenform | Zeilenstufenform | Dreiecksform :: Sie sieht aus wie eine Treppe.
+O Ordne das Gauss-Verfahren bei drei Unbekannten :: $x$ aus der zweiten und dritten Zeile eliminieren :: $y$ aus der dritten Zeile eliminieren :: $z$ aus der letzten Zeile berechnen :: $y$ und dann $x$ durch Einsetzen berechnen :: Probe machen
+Z Was ist das Ziel des Gauss-Verfahrens?
++ eine Zeile mit nur einer Unbekannten
+- drei Zeilen mit denselben Unbekannten
+- eine Gleichung mit allen Unbekannten
+! Von dort aus rechnet man Zeile um Zeile nach oben.
+X (I) $4x+y=9$, (II) $x+y=3$. Was ergibt (I) minus (II)?
++ $3x=6$
+- $5x=12$
+- $3x+2y=6$
+! $y$ hebt sich weg, $9-3=6$.
+X Welche Lösung hat $x+y=10$, $x-y=4$?
++ $x=7,\ y=3$
+- $x=3,\ y=7$
+- $x=6,\ y=4$
+! Addieren: $2x=14$.
+X (I) $x-y+z=2$, (II) $4x+y+z=5$. Wie eliminierst du $x$ aus (II)?
++ (II) minus $4$-mal (I)
+- (II) plus $4$-mal (I)
+- (II) minus (I)
+! $4x-4\cdot x=0$.
+X Stufenform: letzte Zeile $-2z=8$, darüber $y+z=1$. Wie gross ist $y$?
++ $5$
+- $-3$
+- $3$
+! $z=-4$, also $y=1+4$.
+FIG 1.0 intro
+FIG 1.3 0
+FIG 1.2 1
+TPL 1:t1 1:t2 1:t3 1:t4 1:t5 1:h1 1:h2 1:h4
+
+== Keine, genau eine oder unendlich viele Lösungen
+FROM 1
+HOOK Am Ende steht da plötzlich $0=5$. Hast du dich verrechnet? Nicht unbedingt.
+GOAL Du erkennst an der Stufenform, wie viele Lösungen ein lineares System hat.
+T Bei zwei Unbekannten ist jede Gleichung eine Gerade. Zwei Geraden können sich schneiden, parallel sein oder aufeinander liegen. Darum hat ein lineares System **genau eine**, **keine** oder **unendlich viele** Lösungen. Andere Fälle gibt es nicht.
+T In der Stufenform siehst du es an der letzten Zeile. Steht dort $c\cdot z=d$ mit $c\ne 0$, gibt es genau eine Lösung (wenn auch die Stufen darüber ihre Unbekannte behalten haben).
+T Steht dort $0=d$ mit $d\ne 0$, ist das ein **Widerspruch**: keine Lösung. Die Gleichungen vertragen sich nicht.
+T Steht dort $0=0$, war eine Gleichung **überflüssig**. Dann fehlt eine Bedingung, und wenn kein Widerspruch da ist, darfst du eine Unbekannte frei wählen, zum Beispiel $z=t$. Die anderen drückst du durch $t$ aus.
+K $c\cdot z=d$ mit $c\ne 0$: genau eine Lösung.
+K $0=d$ mit $d\ne 0$: keine Lösung.
+K $0=0$: freie Unbekannte, unendlich viele Lösungen (ohne Widerspruch).
+E Zwei Geraden :: $x+y=2$ und $2x+2y=4$ sind dieselbe Gerade: unendlich viele Lösungen. Mit $2x+2y=5$ sind sie parallel: keine.
+D Widerspruch :: falsche Aussage wie $0=5$; das System hat dann keine Lösung
+D Parameter :: frei wählbare Zahl, oft $t$
+D Lösungsmenge :: Menge aller Lösungen des Systems
+M Fälle der letzten Zeile :: 0\cdot z=d :: Für $d\ne 0$ keine Lösung, für $d=0$ ist $z$ frei.
+B Unendlich viele Lösungen :: Löse (I) $x+y+z=4$, (II) $x+2y+3z=7$, (III) $2x+3y+4z=11$. :: $x=1+t$, $y=3-2t$, $z=t$ mit beliebigem $t$
+B> (II) minus (I). :: y+2z=3
+B> (III) minus $2$-mal (I). :: y+2z=3
+B> Differenz der beiden neuen Zeilen. :: 0=0
+B> $z=t$ frei wählen und $y$ berechnen. :: y=3-2t
+B> In (I) einsetzen. :: x=4-(3-2t)-t=1+t
+S Die letzte Zeile lesen
+N Ergibt die Rechnung **$0=3$**, gibt es keine Zahlen, die alle Gleichungen erfüllen. Zum Beispiel verlangen $x+y=1$ und $x+y=4$ etwas Unmögliches.
+N Ergibt sie $5z=0$, ist das kein Sonderfall: Dann ist einfach $z=0$, und es gibt genau eine Lösung.
+Q Die letzte Zeile der Stufenform lautet $0=-2$. Was gilt?
++ Es gibt keine Lösung
+- Es gibt unendlich viele Lösungen
+- Die Lösung ist $z=-2$
+! $0=-2$ ist immer falsch.
+P Die letzte Zeile lautet $7z=0$, und die Zeilen darüber sind in Ordnung. Was gilt?
++ Es gibt genau eine Lösung mit $z=0$
+- Es gibt unendlich viele Lösungen
+- Es gibt keine Lösung
+! $z=\frac07=0$ ist eindeutig bestimmt.
+P Wie liegen die Geraden zu $x-2y=3$ und $2x-4y=1$?
++ parallel, ohne gemeinsamen Punkt
+- aufeinander
+- sie schneiden sich in einem Punkt
+! (II) minus $2$-mal (I) gibt $0=-5$.
+S Systeme mit einem Parameter
+N (I) $x+2y=3$, (II) $2x+ay=b$. (II) minus $2$-mal (I): $(a-4)\,y=b-6$. Für $a\ne 4$ gibt es genau eine Lösung. Für **$a=4$** entscheidet $b$: bei $b=6$ unendlich viele, sonst keine.
+N Merke die Reihenfolge: zuerst schauen, wann der Koeffizient null wird, dann die rechte Seite ansehen.
+Q# (I) $x+3y=2$, (II) $2x+ay=7$. Für welches $a$ hat das System keine Lösung? :: 6 ! (II) minus $2$-mal (I): $(a-6)\,y=3$.
+P# (I) $x-y=4$, (II) $3x-3y=b$. Für welches $b$ hat das System unendlich viele Lösungen? :: 12 ! (II) muss das Dreifache von (I) sein.
+P# Die Lösungen sind $x=2+t$, $y=5-3t$, $z=t$. Wie gross ist $y$ in der Lösung mit $z=2$? :: -1 ! $t=2$, also $5-6=-1$.
+W Ein lineares Gleichungssystem kann nie genau zwei Lösungen haben. :: Hat es zwei, dann gleich unendlich viele.
+W $0=0$ bedeutet, dass eine Gleichung nichts Neues sagt. :: Sie war eine Linearkombination der anderen.
+F Steht am Ende $0=0$, ist $x=y=z=0$ die Lösung. :: Es gibt dann eine freie Unbekannte.
+F Drei Gleichungen mit drei Unbekannten haben immer genau eine Lösung. :: Es kann auch keine oder unendlich viele geben.
+C Eine falsche Aussage wie $0=5$ am Ende der Rechnung heisst ___. :: Widerspruch :: Die Gleichungen vertragen sich nicht.
+Z Woran erkennst du, dass ein System keine Lösung hat?
++ an einer Zeile wie $0=4$
+- an einer Zeile wie $0=0$
+- an einer Zeile wie $4z=0$
+! Nur $0=4$ ist für alle Zahlen falsch.
+X Wie viele Lösungen hat $x+y=3$, $3x+3y=9$?
++ unendlich viele
+- keine
+- genau eine
+! Die zweite Gleichung ist das Dreifache der ersten.
+X Wie viele Lösungen hat $x+y=3$, $x-y=3$?
++ genau eine
+- keine
+- unendlich viele
+! Addieren: $2x=6$, also $x=3$ und $y=0$.
+X $(a-2)\,z=5$ ist die letzte Zeile. Für welches $a$ gibt es keine Lösung?
++ $a=2$
+- $a=7$
+- $a=0$
+! Dann steht da $0=5$.
+X Wie schreibst du die Lösungen von $x+y=5$ mit dem Parameter $t$?
++ $x=5-t,\ y=t$
+- $x=t,\ y=t$
+- $x=5,\ y=t$
+! Für jedes $t$ ist die Summe $5$.
+FIG 1.1 intro :: Genau eine Lösung: Die Geraden $x+y=5$ und $x-y=1$ schneiden sich in einem einzigen Punkt, $(3 \mid 2)$.
+TPL 1:h3
