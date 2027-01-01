@@ -100,7 +100,7 @@ function normTask(t) {
   if (t.type === 'choice') { const q = normMC(t); return q && { type: 'choice', prompt, options: q.options, answer: q.answer, explain }; }
   if (t.type === 'gap') {
     const answers = arr(t.answers).map((x) => s(x)).filter(Boolean);
-    return answers.length && prompt.split('___').length === 2 ? { type: 'gap', prompt, answers, hint: s(t.hint), explain } : null;
+    return answers.length && prompt.split('___').length === 2 ? { type: 'gap', prompt, answers, hint: s(t.hint), explain, ...(t.exact === true && { exact: true }) } : null;
   }
   const spec = t.type === 'number' ? normSpec(t) : null;
   return spec && { type: 'number', prompt, ...spec, explain };
@@ -234,7 +234,7 @@ export function normalizeBlock(raw, extra = {}, { sourceCount = 1 } = {}) {
     terms: arr(r.terms).map((t) => ({ term: s(t?.term), definition: s(t?.definition) })).filter((t) => t.term && t.definition),
     facts: arr(r.facts).map((f) => ({ statement: s(f?.statement), isTrue: f?.isTrue === true || f?.isTrue === 'true', explain: s(f?.explain) })).filter((f) => f.statement),
     quiz: arr(r.quiz).map(normMC).filter(Boolean),
-    cloze: arr(r.cloze).map((c) => ({ sentence: s(c?.sentence), answer: s(c?.answer), hint: s(c?.hint) })).filter((c) => c.answer && c.sentence.includes('___')),
+    cloze: arr(r.cloze).map((c) => ({ sentence: s(c?.sentence), answer: s(c?.answer), hint: s(c?.hint), ...(c?.exact === true && { exact: true }) })).filter((c) => c.answer && c.sentence.includes('___')),
     sequences: arr(r.sequences).map((q) => ({ prompt: s(q?.prompt), items: arr(q?.items).map((x) => s(x)).filter(Boolean) })).filter((q) => q.items.length >= 3),
     exam: arr(r.exam).map(normMC).filter(Boolean),
     math: normMath(r.math),

@@ -2,6 +2,7 @@
 // back in later scenes, in the recall round at the end of a story and as echoes.
 //   choice  { prompt, options, answer, explain }
 //   gap     { prompt with one ___, answers: [right, other accepted forms], hint, explain }   the word is typed
+//           exact: true in language lessons: accents, endings and articles count
 //   number  { prompt, kind: number | set | expression, exprs, vars, explain }               the result is typed
 // The task disappears from view only after an answer: right, wrong, or "I don't know" — each shows the explanation.
 import { h, rich, feedback, shuffleOptions, vibrate } from './ui.js';
@@ -28,6 +29,22 @@ function editDistance(a, b) { // swapped neighbours count as one mistake
     if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
   }
   return d[a.length][b.length];
+}
+
+// Language lessons: short and long forms are the same (doesn't = does not), and so are the French spellings since 1990
+// (connaît = connait). Where the circumflex on u tells two words apart (dû, sûr, mûr), it stays.
+const exactWord = (s) => String(s || '').toLowerCase().normalize('NFC').replace(/[’‘`´]/g, "'").replace(/œ/g, 'oe').replace(/\s+/g, ' ').trim().replace(/[.!?]+$/, '').trim()
+  .replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/\bshan't\b/g, 'shall not').replace(/n't\b/g, ' not')
+  .replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ll\b/g, ' will').replace(/'ve\b/g, ' have')
+  .replace(/î/g, 'i').replace(/û/g, (u, i, all) => (/(^|[^\p{L}])(d|s|m)$/u.test(all.slice(0, i)) ? u : 'u'));
+
+/** As checkWord, for language lessons: the exact form counts. 'accent': only an accent is missing or wrong. */
+export function checkForm(typed, answers) {
+  const t = exactWord(typed), want = answers.map(exactWord), bare = (s) => s.normalize('NFD').replace(/\p{M}/gu, '');
+  if (!String(typed || '').trim()) return 'empty';
+  if (want.includes(t)) return 'right';
+  if (want.some((w) => bare(w) === bare(t))) return 'accent';
+  return checkWord(typed, answers) === 'wrong' ? 'wrong' : 'close';
 }
 
 /** 'right', 'close' (a typing mistake away) or 'wrong'. */
@@ -128,9 +145,14 @@ export function taskCard(t, { kicker, nextLabel = 'Next', lang, onNext, onAnswer
     let warned = false;
     function check() {
       if (done) return;
-      const r = checkWord(input.value, t.answers);
+      const r = (t.exact ? checkForm : checkWord)(input.value, t.answers);
       if (r === 'empty') { note.textContent = 'Type a word first.'; return input.focus(); }
-      if (r === 'close' && !warned) { warned = true; note.textContent = 'Very close. Look at your word again.'; return input.focus(); }
+      if (r !== 'right' && r !== 'wrong' && !warned) {
+        warned = true;
+        if (t.exact) sure = false; // in a language the small mistake is what you practise
+        note.textContent = r === 'accent' ? 'Almost. Check the accents.' : t.exact ? 'Very close. Check the ending and the spelling.' : 'Very close. Look at your word again.';
+        return input.focus();
+      }
       reveal(r === 'right', r === 'right' ? 'Right!' : 'Not quite. The answer is', r !== 'right');
     }
     showAnswer = (ok) => { input.disabled = true; input.classList.add(ok ? 'ok' : 'bad'); btn.remove(); row.remove(); note.remove(); if (!ok && !input.value) input.hidden = true; fillIn(); };

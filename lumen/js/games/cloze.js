@@ -1,7 +1,7 @@
 // Fill the gap: pick the missing word, or type it. Hints cost half a point.
 import { roundHead, feedbackBox, nextButton, bring, fitMath, focusOn, langFor, nameOf } from './frame.js';
 import { wrongOptions, sameMeaning } from './gaps.js';
-import { checkWord } from '../core/task.js';
+import { checkWord, checkForm } from '../core/task.js';
 import { recordAnswer, keyFor } from '../core/memory.js';
 
 const good = (el) => getComputedStyle(el).getPropertyValue('--good-hex').trim(); // KaTeX can't read CSS variables
@@ -31,7 +31,8 @@ export default {
       const asText = (x) => (inMath && !plainWord(x) && !x.includes('$') ? `$${x}$` : x);
       const blank = h('span', { class: 'blank' }, h('span', { 'aria-hidden': 'true' }, '?'), h('span', { class: 'sr-only' }, 'gap'));
       const sentence = h('div', { class: 'card gap-sentence', lang }, ...(inMath ? [rich(c.sentence)] : [rich(before), blank, rich(after ?? '')]));
-      const wrong = wrongOptions(lb, c.answer), word = /\p{L}{2}/u.test(c.answer) && !/[$\\^_=]/.test(c.answer) && !inMath;
+      // In a language lesson (exact) another word of the block may fit too, and the form is the point: there you always type.
+      const wrong = c.exact ? [] : wrongOptions(lb, c.answer), word = /\p{L}{2}/u.test(c.answer) && !/[$\\^_=]/.test(c.answer) && !inMath;
       const below = h('div', { class: 'stack' }), fb = h('div', { class: 'ex-fb', 'aria-live': 'polite' }), hintBox = h('div');
       let over = false, hinted = false;
 
@@ -74,19 +75,20 @@ export default {
         let warned = false;
         const input = h('input', { class: 'input', type: 'text', lang, 'aria-label': 'The missing word', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, enterkeyhint: 'done' });
         const check = h('button', { class: 'btn primary' }, 'Check');
-        const back = wrong.length > 1 ? h('button', { class: 'btn ghost', onclick: () => { typing = false; choose(); } }, 'Show choices') : null;
+        const back = wrong.length > 1 ? h('button', { class: 'btn ghost', onclick: () => { typing = false; choose(); } }, 'Show choices')
+          : c.exact ? h('button', { class: 'btn ghost', onclick: () => { if (!over) { input.disabled = true; row.remove(); answered(false, ''); } } }, 'I don’t know') : null;
         const row = h('div', { class: 'btn-row' }, back, check);
         const test = () => {
           if (over) return;
-          const r = checkWord(input.value, [c.answer]);
+          const r = (c.exact ? checkForm : checkWord)(input.value, [c.answer]);
           if (r === 'empty') { fb.replaceChildren(feedbackBox(null, '', 'Type a word first.')); return input.focus(); }
-          if (r === 'close' && !warned) { // a slip of the finger is no gap in what you know
+          if (r !== 'right' && r !== 'wrong' && !warned) { // a slip of the finger is no gap in what you know
             warned = true;
-            fb.replaceChildren(feedbackBox(null, 'Almost', 'Check the spelling, then check again.'));
+            fb.replaceChildren(feedbackBox(null, 'Almost', r === 'accent' ? 'Check the accents, then check again.' : 'Check the spelling, then check again.'));
             bring(fb); return input.focus();
           }
           input.disabled = true; row.remove();
-          answered(r !== 'wrong', '');
+          answered(c.exact ? r === 'right' : r !== 'wrong', '');
         };
         check.addEventListener('click', test);
         input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); test(); } });

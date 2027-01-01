@@ -31,7 +31,7 @@ function questionsFrom(lb, lang, { exam = Infinity, quiz = 0, facts = 0, cloze =
   sample(lb.quiz || [], quiz).forEach((q) => mc('q', q));
   sample(lb.facts || [], facts).forEach((f) => add({ prompt: f.statement, label: 'True or false?', options: ['True', 'False'], answer: f.isTrue ? 0 : 1, explain: f.explain, fixed: true, key: keyFor('f', f.statement) }));
   sample(lb.cloze || [], cloze).forEach((c) => {
-    const others = wrongOptions(lb, c.answer);
+    const others = c.exact ? [] : wrongOptions(lb, c.answer); // exact: another word of the block may fit too
     if (others.length >= 2) add({ prompt: c.sentence, label: 'Fill the gap', options: [c.answer, ...others], answer: 0, explain: c.hint, key: keyFor('c', c.sentence) });
   });
   return out;

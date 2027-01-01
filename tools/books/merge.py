@@ -6,7 +6,8 @@ keep = '--keep-exercises' in sys.argv
 option, figs, *nums = [a for a in sys.argv[1:] if a != '--keep-exercises']
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../..')
 data = os.path.join(root, 'lumen/js/data')
-mine = re.compile(rf'^(rm-)?{option}-{option}-({"|".join(nums)})-\d+$')
+goals = 'zweitsprache' if option in ('englisch', 'franzoesisch') else option  # these two share their Lernziele
+mine = re.compile(rf'^(rm-)?{option}-{goals}-({"|".join(nums)})-\d+$')
 load = lambda p: json.load(open(p, encoding='utf-8'))
 line = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':'))
 
@@ -14,8 +15,8 @@ p = f'{data}/figures/{option}.json'
 new = load(figs)
 blocks = {}
 for n in nums:
-    found = [b for g in load(f'{data}/found/{option}/{option}-{n}.json')['groups'] for b in g['blocks']]
-    blocks |= {f'rm-{option}-{option}-{n}-{i}': b for i, b in enumerate(found, 1)}
+    found = [b for g in load(f'{data}/found/{option}/{goals}-{n}.json')['groups'] for b in g['blocks']]
+    blocks |= {f'rm-{option}-{goals}-{n}-{i}': b for i, b in enumerate(found, 1)}
 for k, items in new.items():
     if k not in blocks: sys.exit(f'{k}: no such block')
     scenes = len(blocks[k]['story']['scenes'])

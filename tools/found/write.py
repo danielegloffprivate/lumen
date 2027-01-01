@@ -3,7 +3,8 @@
     python3 tools/found/write.py <text.txt> …          # → lumen/js/data/found/<option>/<lernziel>.json, then checks it
     python3 tools/found/write.py show <lernziel>       # number tasks and drawings of the lesson that is there now
 
-One text per Lernziel, named like it (mathematik-02.txt). LaTeX as it is, no doubled backslashes. One entry per line:
+One text per Lernziel, named like it (mathematik-02.txt). Where several options share the Lernziele, the option comes
+first: englisch--zweitsprache-05.txt (also for show). LaTeX as it is, no doubled backslashes. One entry per line:
 
     # Title | emoji                      SRC Serlo – Mitternachtsformel | https://…   (one line per source, before the first block)
     SUM one sentence                     LIC CC BY-SA 4.0
@@ -35,12 +36,26 @@ DATA = ROOT / 'lumen/js/data'
 OLD = 'e98b3cc'  # the last commit that has all the former lessons: TPL and FIG take from there
 
 
-def home(lz): return DATA / 'found' / lz.rsplit('-', 1)[0] / f'{lz}.json'
+LANGUAGES = ('englisch', 'franzoesisch')
 
 
-def old_pack(lz):
+def option_of(name):
+    """Option and Lernziel of a text: mathematik-02 → mathematik, mathematik-02; englisch--zweitsprache-05 → englisch, zweitsprache-05"""
+    option, two, lz = name.partition('--')
+    return (option, lz) if two else (name.rsplit('-', 1)[0], name)
+
+
+def home(name):
+    option, lz = option_of(name)
+    return DATA / 'found' / option / f'{lz}.json'
+
+
+def figure_key(name, block): return 'rm-{}-{}-{}'.format(*option_of(name), block)
+
+
+def old_pack(name):
     """The former lesson."""
-    r = subprocess.run(['git', 'show', f'{OLD}:{home(lz).relative_to(ROOT)}'], cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run(['git', 'show', f'{OLD}:{home(name).relative_to(ROOT)}'], cwd=ROOT, capture_output=True, text=True)
     return json.loads(r.stdout) if r.returncode == 0 else {'groups': []}
 
 
@@ -61,9 +76,9 @@ def expr_spec(text):
 
 
 def read(path):
-    lz = path.stem
-    old, errors, figs = blocks_of(old_pack(lz)), [], {}
-    drawn = drawings(lz)
+    _, lz = option_of(path.stem)
+    old, errors, figs = blocks_of(old_pack(path.stem)), [], {}
+    drawn = drawings(path.stem)
     topic = {'title': '', 'emoji': '', 'summary': '', 'sources': []}
     blocks, lic, b, scene, item, worked = [], '', None, None, None, None
 
@@ -130,7 +145,7 @@ def read(path):
         elif tag == 'B': n, q, r = split(s, 3)[:3]; worked = {'title': n, 'problem': q, 'result': r, 'steps': []}; b['math']['workedExamples'].append(worked)
         elif tag == 'B>' and worked: e, w = split(s, 2)[:2]; worked['steps'].append({'explain': e, 'work': w.strip('$')})
         elif tag == 'FIG' and s.startswith('{'):
-            try: figs.setdefault(f"rm-{lz.rsplit('-', 1)[0]}-{lz}-{len(blocks)}", []).append(json.loads(s))
+            try: figs.setdefault(figure_key(path.stem, len(blocks)), []).append(json.loads(s))
             except ValueError as e: errors.append(f'line {no}: {e}')
         elif tag == 'FIG':
             at, cap, swap = (split(s) + ['', ''])[:3]
@@ -144,7 +159,7 @@ def read(path):
                 if was not in text: errors.append(f'line {no}: «{was}» is not in the drawing')
                 text = text.replace(was, now)
             fig = json.loads(text)
-            figs.setdefault(f"rm-{lz.rsplit('-', 1)[0]}-{lz}-{len(blocks)}", []).append({**fig, 'scene': where if where == 'intro' else int(where), **({'cap': cap} if cap else {})})
+            figs.setdefault(figure_key(path.stem, len(blocks)), []).append({**fig, 'scene': where if where == 'intro' else int(where), **({'cap': cap} if cap else {})})
         elif tag == 'TPL':
             if s.startswith('{'):
                 try: t = json.loads(s)
@@ -189,22 +204,25 @@ def read(path):
         if total and long > total / 3: errors.append(f'{w}: the right answer is clearly the longest in {long} of {total} questions')
         for l, m in enumerate(('templates', 'hard')):
             for n, t in enumerate(b['math'][m], 1): t['id'] = f"{'th'[l]}{n}"
+    if option_of(path.stem)[0] in LANGUAGES: # typed words: accents, endings and articles count
+        for b in blocks:
+            for t in [*b['cloze'], *(t for sc in b['story']['scenes'] for t in sc['practice'] if t['type'] == 'gap')]: t['exact'] = True
     flat = json.dumps([topic, blocks], ensure_ascii=False)
     if 'ß' in flat: errors.append('ß: Swiss spelling has ss')
     if flat.replace('\\\\$', '').count('$') % 2: errors.append('an odd number of $')
     pack = {'format': 'lumen-pack', 'version': 2, 'topic': topic, 'groups': [{'title': topic['title'], 'blocks': blocks}]}
-    return lz, pack, errors, figs
+    return pack, errors, figs
 
 
-def drawings(lz):
-    o = lz.rsplit('-', 1)[0]
+def drawings(name):
+    o, lz = option_of(name)
     r = subprocess.run(['git', 'show', f'{OLD}:lumen/js/data/figures/{o}.json'], cwd=ROOT, capture_output=True, text=True)
     return {int(k.rsplit('-', 1)[1]): v for k, v in (json.loads(r.stdout) if r.returncode == 0 else {}).items() if k.startswith(f'rm-{o}-{lz}-')}
 
 
-def show(lz):
-    figs = drawings(lz)
-    for n, b in enumerate(blocks_of(old_pack(lz)), 1):
+def show(name):
+    figs = drawings(name)
+    for n, b in enumerate(blocks_of(old_pack(name)), 1):
         print(f'== {n} {b["title"]}')
         for t in [*b.get('math', {}).get('templates', []), *b.get('math', {}).get('hard', [])]:
             ps = ', '.join(f"{p['name']} {p['min']}…{p['max']}" for p in t['params'])
@@ -216,11 +234,12 @@ if __name__ == '__main__':
     if sys.argv[1] == 'show': show(sys.argv[2]); sys.exit()
     bad = 0
     for a in sys.argv[1:]:
-        lz, pack, errors, figs = read(pathlib.Path(a))
-        if errors: bad = 1; print(f'{lz}:'); print('\n'.join(f'  - {e}' for e in errors[:25])); continue
-        out = home(lz)
+        name = pathlib.Path(a).stem
+        pack, errors, figs = read(pathlib.Path(a))
+        if errors: bad = 1; print(f'{name}:'); print('\n'.join(f'  - {e}' for e in errors[:25])); continue
+        out = home(name)
         out.write_text(json.dumps(pack, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         pathlib.Path(a).with_suffix('.figs.json').write_text(json.dumps(figs, ensure_ascii=False), encoding='utf-8')
-        print(f'{lz}: {len(pack["groups"][0]["blocks"])} blocks')
+        print(f'{name}: {len(pack["groups"][0]["blocks"])} blocks')
         bad |= subprocess.run([sys.executable, str(ROOT / 'tools/found/check_pack.py'), str(out)]).returncode
     sys.exit(bad)

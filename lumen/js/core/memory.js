@@ -57,6 +57,7 @@ export function itemsOf(lb) {
   (lb.exam || []).forEach((q) => add('x', q.question, { prompt: q.question, options: q.options, answer: q.answer, explain: q.explain }));
   (lb.facts || []).forEach((f) => add('f', f.statement, { prompt: f.statement, options: ['True', 'False'], answer: f.isTrue ? 0 : 1, explain: f.explain, label: 'True or false?' }));
   (lb.cloze || []).forEach((c) => {
+    if (c.exact) return add('c', c.sentence, { prompt: c.sentence, explain: c.hint, task: { type: 'gap', prompt: c.sentence, answers: [c.answer], hint: c.hint, explain: c.hint, exact: true } });
     const options = gapOptions(lb, c);
     if (options) add('c', c.sentence, { prompt: c.sentence, options, answer: 0, explain: c.hint, label: 'Fill the gap' });
   });

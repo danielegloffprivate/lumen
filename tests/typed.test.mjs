@@ -101,3 +101,13 @@ test('the rounding rule of a task reaches every part it is meant for', () => {
   assert.deepEqual(places('Gib alle Ergebnisse auf 2 Dezimalen an, c) auf 3 Dezimalen.'), [2, 2, 3]);
   assert.deepEqual(places('Runde a) bis b) auf 2 Dezimalen, c) auf eine ganze Zahl.'), [2, 2, 0]);
 });
+
+test('in language lessons accents, endings and articles count', async () => {
+  const { checkForm } = await app('core/task.js');
+  const cases = [
+    ['mangé', 'mangé', 'right'], ['mange', 'mangé', 'accent'], ['J’ai', "j'ai", 'right'], ['connait', 'connaît', 'right'], ['du', 'dû', 'accent'], ['sur', 'sûr', 'accent'],
+    ['goût', 'gout', 'right'], ['la maison', 'le maison', 'close'], ['un', 'une', 'wrong'], ['le', 'la', 'wrong'], ['does not', "doesn't", 'right'], ["I'm doing", 'I am doing', 'right'],
+    ['can’t', 'cannot', 'right'], ["won't", 'will not', 'right'], ['work', 'works', 'close'], ['a apple', 'an apple', 'close'], ['', 'a', 'empty'], ['sœur', 'soeur', 'right'], ['go', 'went', 'wrong'],
+  ];
+  for (const [typed, answer, want] of cases) assert.equal(checkForm(typed, [answer]), want, `${typed} for ${answer}`);
+});
