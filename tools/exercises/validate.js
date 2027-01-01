@@ -22,7 +22,7 @@ const V = {
   keys: (t, e) => { str(t.goal) || e('goal'); const ok = (n) => Number.isInteger(n) && n >= 36 && n <= 96; if (t.type === 'play') list(t.notes, 1, 8, ok) || e('notes'); else if (t.type === 'hear') { list(t.notes, 1, 16, (b) => list(b, 1, 5, ok)) || e('notes'); list(t.o, 2, 4, (s) => str(s, 60)) || e('o'); } else if (t.type === 'rhythm') list(t.beats, 3, 12, (b) => b > 0) || e('beats'); else e('type'); },
 };
 const cache = {}, figs = (o) => (cache[o] ??= JSON.parse(fs.readFileSync(`${FIG}/${o}.json`)));
-let bad = 0, n = 0; const say = (...a) => { if (++bad <= 60) console.log('PROBLEM', ...a); };
+let bad = 0, n = 0; const say = (...a) => { if (++bad < 1e9) console.log('PROBLEM', ...a); };
 let long = 0, multi = 0;
 for (const f of process.argv.slice(2)) {
   const all = JSON.parse(fs.readFileSync(f)), opt0 = path.basename(f);
