@@ -1,0 +1,225 @@
+# Französisch und Deutsch vergleichen | 🪞
+SUM Wo Französisch anders baut als Deutsch, welche Verben täuschen und was die beiden Sprachen in der Schweiz über Identität sagen.
+SRC Wikipedia – Französische Grammatik | https://de.wikipedia.org/wiki/Französische_Grammatik
+SRC Wikipedia – Französische Sprache | https://de.wikipedia.org/wiki/Französische_Sprache
+SRC Wikipedia – Falscher Freund | https://de.wikipedia.org/wiki/Falscher_Freund
+SRC Wikipedia – Romandie | https://de.wikipedia.org/wiki/Romandie
+LIC CC BY-SA 4.0
+
+== Der Satz: Was steht wo?
+FROM 1 2
+HOOK «Morgen gehe ich» und «Demain, je vais»: Im Französischen bleibt das Subjekt vor dem Verb.
+GOAL Du kennst die wichtigsten Unterschiede im Satzbau und vermeidest typische Fehler.
+T Die Grundordnung im Französischen ist **Subjekt – Verb – Objekt**. Sie bleibt auch nach einer Zeitangabe: **Demain, je vais** à Berne. Im Deutschen steht das Verb an zweiter Stelle: Morgen **gehe ich** nach Bern.
+T Im **Nebensatz** wandert das Verb im Deutschen ans Ende. Im Französischen ändert sich nichts: parce que **je suis** malade (weil ich krank **bin**).
+T In zusammengesetzten Zeiten bleiben Hilfsverb und Partizip **nahe beisammen** (dazwischen stehen nur kurze Wörter wie pas, déjà, souvent): J’**ai vu** ce film hier. (Ich **habe** diesen Film gestern **gesehen**.)
+T **Zusammengesetzte Nomen** dreht das Französische um und verbindet sie meist mit de oder à: das Klassenzimmer: la salle **de** classe; die Sonnenbrille: les lunettes **de** soleil; die Kaffeetasse: la tasse **à** café.
+T **Gross** schreibt man nur Namen und Satzanfänge: la maison, lundi, le français. Nur die Person schreibt man gross: un **S**uisse. Das Adjektiv nicht: un vin **s**uisse.
+K Subjekt vor Verb, auch nach Zeitangabe und im Nebensatz
+K Zusammensetzung: zuerst das Wichtige, dann de oder à
+K Nomen klein schreiben
+E Umgekehrt gebaut :: le manuel d’histoire (das Geschichtsbuch)
+D l’ordre des mots :: die Wortstellung
+D la phrase principale :: der Hauptsatz
+D la phrase subordonnée :: der Nebensatz
+D la majuscule :: der Grossbuchstabe
+S Die Wortstellung
+N Ein typischer Fehler: «Hier suis-je allé au cinéma.» Richtig ist: «Hier, **je suis allé** au cinéma.»
+Q Übersetze: «Heute arbeite ich nicht.»
++ Aujourd’hui, je ne travaille pas.
+- Aujourd’hui travaille je ne pas.
+- Aujourd’hui ne travaille je pas.
+! Das Subjekt bleibt vor dem Verb.
+P Übersetze: «…, weil er keine Zeit hat.»
++ parce qu’il n’a pas le temps
+- parce qu’il pas le temps a
+- parce que n’a-t-il pas le temps
+! Im Nebensatz ist die Wortstellung gleich wie im Hauptsatz.
+S Zusammengesetzte Nomen und Grossschreibung
+N Das Deutsche klebt Wörter zusammen, das Französische stellt sie in eine Reihe: die Hausaufgabe, le devoir; die Bushaltestelle, l’arrêt **de** bus.
+Q Was heisst «die Zugfahrkarte»?
++ le billet de train
+- le train billet
+- le train de billet
+! Zuerst das Hauptwort billet, dann die nähere Bestimmung.
+G Die Sonnenbrille: les lunettes ___ soleil :: de :: Zwei Buchstaben ! Die beiden Nomen verbindet de.
+P Welcher Satz ist richtig geschrieben?
++ Ma voisine est une Italienne de Rome.
+- Ma Voisine est une italienne de Rome.
+- Ma voisine est une italienne de rome.
+! Gross stehen Namen von Orten und Personen nach ihrer Herkunft, nicht gewöhnliche Nomen.
+W Im französischen Nebensatz steht das Verb nicht am Ende. :: Die Ordnung Subjekt – Verb – Objekt bleibt.
+W «Un vin suisse» schreibt man mit kleinem s. :: Suisse ist hier ein Adjektiv.
+F Nach «demain» steht im Französischen zuerst das Verb. :: Es heisst: Demain, je pars.
+F Alle Nomen schreibt man auf Französisch gross. :: Nur Namen und Satzanfänge.
+C Das Schulbuch: le livre ___ classe (wörtlich: Klassenbuch) :: de :: Verbindet zwei Nomen
+C «Gestern hat sie gelacht»: Hier, ___ a ri. :: elle :: Das Subjekt steht vor dem Verb.
+Z Was ist im Französischen anders als im Deutschen?
++ Das Verb bleibt im Nebensatz nach dem Subjekt
+- Das Subjekt steht immer am Schluss des Satzes
+- Das Objekt steht immer vor dem Subjekt
+! Parce que je suis malade: gleiche Ordnung wie im Hauptsatz.
+X Übersetze: «Am Abend lesen wir.»
++ Le soir, nous lisons.
+- Le soir lisons-nous.
+- Le soir, lisons nous.
+! Auch nach einer Zeitangabe steht zuerst das Subjekt.
+X Was heisst «der Geschichtslehrer»?
++ le professeur d’histoire
+- l’histoire du professeur
+- le professeur histoire
+! Hauptwort zuerst, dann de. Vor stummem h wird de zu d’.
+X Welcher Satz ist richtig?
++ J’ai lu ce livre en mars.
+- J’ai ce livre en mars lu.
+- J’ai ce Livre en Mars lu.
+! Hilfsverb und Partizip bleiben zusammen, Monate schreibt man klein.
+X Welche Aussage stimmt für beide Sprachen?
++ Adjektive passen sich dem Nomen an
+- Alle Nomen beginnen gross
+- Es gibt genau drei Geschlechter
+! Ein kleines Haus, une petite maison. Die anderen zwei Aussagen gelten nur für das Deutsche.
+
+== Verben, die sich anders verhalten
+FROM 3
+HOOK «Ich folge dir» hat einen Dativ. «Je te suis» hat ein direktes Objekt.
+GOAL Du kennst häufige Verben, die ein anderes Objekt verlangen als im Deutschen.
+T Manche Verben haben im Deutschen einen Dativ, im Französischen aber ein **direktes Objekt**: **aider** quelqu’un (jemandem helfen), **suivre** quelqu’un (jemandem folgen), **croire** quelqu’un (jemandem glauben), **remercier** quelqu’un (sich bei jemandem bedanken).
+T Bei anderen ist es umgekehrt: **demander à** quelqu’un (jemanden fragen), **téléphoner à** quelqu’un (jemanden anrufen), **mentir à** quelqu’un (jemanden anlügen).
+T Einige sind nur in einer der Sprachen **reflexiv**. Französisch reflexiv: **se lever** (aufstehen), **se réveiller** (aufwachen), **s’endormir** (einschlafen), **s’appeler** (heissen). Deutsch reflexiv: sich ändern, **changer**; sich bedanken, **remercier**.
+T Auch die Präposition wechselt: **jouer à** un jeu (ein Spiel spielen), **jouer d’**un instrument (ein Instrument spielen), **profiter de** quelque chose (etwas ausnützen), **s’intéresser à** (sich interessieren für).
+K Verb immer mit quelqu’un oder à quelqu’un lernen
+K jouer à: Spiel; jouer de: Instrument
+K remercier quelqu’un de oder pour quelque chose
+E Spiel und Instrument :: Il joue au football et elle joue de la guitare.
+D suivre quelqu’un :: jemandem folgen
+D croire quelqu’un :: jemandem glauben
+D mentir à quelqu’un :: jemanden anlügen
+D s’endormir :: einschlafen
+D se réveiller :: aufwachen
+D profiter de :: ausnützen, geniessen
+S Direkt oder mit à?
+N Ils **le** suivent (Sie folgen **ihm**). Ils **lui** mentent (Sie lügen **ihn** an).
+Q Was heisst «Ich glaube ihr»?
++ Je la crois.
+- Je lui crois.
+- Je crois à la.
+! Croire quelqu’un: direktes Objekt, also la.
+G Nous ___ remercions de votre aide. (Ihnen) :: vous :: Höflichkeitsform ! Remercier quelqu’un: nous vous remercions.
+P Was ist richtig?
++ Elle demande au professeur s’il vient.
+- Elle demande le professeur s’il vient.
+- Elle demande du professeur s’il vient.
+! Jemanden fragen heisst demander à quelqu’un.
+S Reflexiv und mit Präposition
+N Les temps **changent** (Die Zeiten ändern **sich**). Il **s’endort** (Er schläft ein).
+Q Was heisst «Ich wache auf»?
++ Je me réveille.
+- Je réveille.
+- Je réveille à moi.
+! Se réveiller ist reflexiv. Ohne Pronomen heisst es «jemanden wecken».
+G Mon frère joue ___ piano. :: du :: Ein Instrument: de + le ! Jouer de + Instrument: du piano.
+G Elles jouent ___ cartes. :: aux :: Ein Spiel: à + les ! Jouer à + Spiel: aux cartes.
+W «Suivre» hat ein direktes Objekt. :: Suivre quelqu’un: je le suis.
+W «Changer» heisst auch «sich ändern». :: Le temps change.
+F Das Verb «heissen» ist reflexiv wie «s’appeler». :: Im Deutschen sagt man ohne «sich»: Ich heisse Anna.
+F Man sagt «aider à quelqu’un», wenn man jemandem hilft. :: Aider quelqu’un: direktes Objekt.
+C Je suis fatigué, je vais m’___. (einschlafen) :: endormir :: Reflexiv, Infinitiv
+C Il s’intéresse ___ la musique. (für Musik) :: à :: S’intéresser …
+Z Welches Verb hat im Französischen ein direktes Objekt?
++ aider
+- téléphoner
+- répondre
+! Aider quelqu’un. Die anderen zwei stehen mit à.
+X Was heisst «Sie folgen mir»?
++ Ils me suivent.
+- Ils suivent à moi.
+- Ils se suivent.
+! Suivre quelqu’un, das Pronomen me steht vor dem Verb.
+X Was passt? «Profitez ___ vacances!»
++ des
+- les
+- aux
+! Profiter de + les vacances: des vacances.
+X Was heisst «Das Wetter ändert sich»?
++ Le temps change.
+- Le temps se change.
+- Le temps se changera.
+! Changer ist hier nicht reflexiv. Se changer heisst sich umziehen.
+X Was passt? «Elle a menti ___ sa mère.»
++ à
+- de
+- avec
+! Mentir à quelqu’un: jemanden anlügen.
+
+== Zwei Sprachen, eine Schweiz: Identität vergleichen
+FROM 4 2
+HOOK Zwischen Bern und Freiburg verläuft eine Grenze, die auf keiner Strassentafel steht.
+GOAL Du vergleichst die sprachliche und kulturelle Identität von Deutsch- und Westschweiz und beurteilst sie.
+T Die **Romandie** ist die französischsprachige Schweiz: die Kantone Genf, Waadt, Neuenburg und Jura sowie Teile von Bern, Freiburg und Wallis. Rund ein Viertel der Bevölkerung lebt dort.
+T Die **Westschweizer** (les Romands) grenzen sich nach zwei Seiten ab: von der übrigen Schweiz und von den Franzosen. Viele fühlen sich zuerst ihrem **Kanton** zugehörig. Die unsichtbare Grenze zur Deutschschweiz heisst **Röstigraben** (le fossé des röstis).
+T In der Sprache gibt es einen grossen Unterschied. In der Deutschschweiz spricht man **Dialekt** und schreibt Hochdeutsch. In der Westschweiz spricht man ein Französisch nahe beim **Standard**. Die alten Dialekte (les patois) sind fast verschwunden.
+T Auch das Westschweizer Französisch hat eigene Wörter: septante, nonante, le dîner für das Mittagessen. Manche stammen aus dem Deutschen. Ein **Vergleich** ist gut, wenn er Gemeinsames und Unterschiede nennt und niemanden in eine Schublade steckt.
+K Gemeinsames nennen, Unterschiede nennen, dann beurteilen
+K Nicht «die Welschen sind …», sondern «viele sagen …»
+K Comme …, tandis que …, contrairement à …
+E Vergleich auf Französisch :: Contrairement aux Suisses alémaniques, les Romands parlent rarement un dialecte.
+D la Suisse romande :: die Westschweiz
+D la Suisse alémanique :: die Deutschschweiz
+D le fossé :: der Graben
+D le dialecte :: der Dialekt
+D la langue maternelle :: die Muttersprache
+D l’identité :: die Identität
+D contrairement à :: im Gegensatz zu
+S Ein Land, mehrere Identitäten
+N Jemand aus Lausanne kann sich gleichzeitig als Waadtländerin, als Romande und als Schweizerin fühlen. Identität ist **nicht nur eine** Sache.
+Q Wovon grenzen sich die Westschweizer nach zwei Seiten ab?
++ von der übrigen Schweiz und von Frankreich
+- von Italien und von Österreich
+- von den Kantonen Genf und Waadt
+! Sie teilen mit Frankreich die Sprache, mit der übrigen Schweiz den Staat.
+P Welcher Kanton gehört ganz zur Westschweiz?
++ Neuenburg
+- Wallis
+- Freiburg
+- Bern
+! Wallis, Freiburg und Bern sind zweisprachig.
+S Gut vergleichen
+N Ein Vergleich in drei Schritten: **Les deux régions** ont … **Mais** en Suisse alémanique … **tandis qu’**en Suisse romande … **À mon avis** …
+Q Welcher Satz vergleicht sachlich und ohne Vorurteil?
++ Comme les Alémaniques, beaucoup de Romands tiennent à leur canton.
+- Tous les Romands sont pareils et ne parlent jamais de dialecte.
+- Les Romands sont des Français qui habitent en Suisse.
+! «Comme» nennt etwas Gemeinsames, «beaucoup de» vermeidet eine falsche Verallgemeinerung.
+G Contrairement ___ Français, beaucoup de Romands disent «nonante». :: aux :: À + les ! Contrairement à + les Français: aux Français.
+W Nicht alle Kantone mit französischsprachigem Gebiet sind ganz französischsprachig. :: Bern, Freiburg und Wallis sind zweisprachig.
+W In der Westschweiz sind die alten Dialekte fast verschwunden. :: Die Patois sind vom Aussterben bedroht.
+F Die Romandie ist ein eigener politischer Teil der Schweiz mit einem Parlament. :: Sie ist durch Sprache und Kultur verbunden, nicht durch ein politisches Amt.
+F Alle Westschweizer fühlen sich als Franzosen. :: Sie grenzen sich auch von Frankreich ab.
+C En Suisse ___, on parle français. (in der Westschweiz) :: romande :: Die Westschweiz
+C Le suisse allemand est un ___. (Dialekt) :: dialecte :: Keine Schriftsprache
+Z Was ist der «Röstigraben»?
++ das Bild für die Grenze zwischen den Sprachregionen
+- ein Tal in den Berner Alpen mit vielen Kartoffeln
+- ein Streit über Rezepte in der Westschweiz
+! Man meint damit die Unterschiede zwischen Deutsch- und Westschweiz.
+X Was ist in der Deutschschweiz anders als in der Westschweiz?
++ Man spricht im Alltag Dialekt
+- Man spricht im Alltag Französisch
+- Man spricht im Alltag Hochdeutsch
+! In der Westschweiz liegt die gesprochene Sprache nahe beim Standard.
+X Welcher Ausdruck leitet einen Unterschied ein?
++ contrairement à
+- de la même manière
+- également
+! Contrairement à heisst «im Gegensatz zu».
+X Welches Wort ist typisch für die Westschweiz?
++ nonante
+- quatre-vingt-dix
+- soixante-dix
+! Nonante (90) sagt man in der Westschweiz und in Belgien.
+X Warum ist «Les Romands sont paresseux» kein guter Vergleich?
++ Es ist ein Vorurteil über eine ganze Gruppe
+- Der Satz ist zu kurz für einen Aufsatz
+- Das Adjektiv ist falsch geschrieben
+! Ein Vergleich braucht Beobachtungen, keine Urteile über alle.

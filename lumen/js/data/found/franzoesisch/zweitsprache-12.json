@@ -1,1 +1,487 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"S'exprimer clairement, de façon nuancée et correcte","emoji":"🗣️","summary":"Choisir le bon registre de langue et relier ses idées avec les bons connecteurs logiques, à l'oral comme à l'écrit.","sources":[{"kind":"url","name":"Registre de langue — Wikipédia","url":"https://fr.wikipedia.org/wiki/Registre_de_langue"},{"kind":"url","name":"Connecteur logique (linguistique) — Wikipédia","url":"https://fr.wikipedia.org/wiki/Connecteur_logique_(linguistique)"}]},"groups":[{"title":"Clarté, nuance et correction","blocks":[{"title":"Registres de langue et connecteurs logiques","emoji":"🧩","lernziele":["zweitsprache-12"],"sources":[{"source":1,"location":"Registres en linguistique française; Caractéristiques; Exemples"},{"source":2,"location":"Définition; Liste des connecteurs"}],"overview":["Bien parler, c'est d'abord **choisir le bon ton**. Ce ton s'appelle le **registre de langue**. On le choisit selon la personne à qui on parle et la situation.","Le français distingue surtout trois registres : **familier**, **courant** et **soutenu**. Ils forment un continuum. Il n'y a pas de frontière nette entre eux.","Le familier sert entre amis ou en famille. Les phrases sont courtes et le « ne » de la négation disparaît : « Tu sais pas ». Le courant est neutre et suit la norme. Le soutenu utilise un vocabulaire riche et des phrases complexes.","Pour être clair, il faut aussi **relier ses idées**. Les **connecteurs logiques** lient deux propositions. Ils rendent un texte plus fluide et mieux organisé.","Chaque connecteur exprime une relation précise : **cause** (parce que), **conséquence** (donc), **opposition** (mais), **concession** (bien que). Le bon connecteur rend ta pensée nuancée."],"intro":{"hook":"« J'en sais rien » ou « Je ne saurais vous le dire » ? Même idée, effet totalement différent.","why":"À la Matura, on évalue si tu t'exprimes de façon adaptée, structurée et correcte. Registre et connecteurs font une grande partie du travail.","goals":["Tu peux reconnaître et choisir le registre familier, courant ou soutenu.","Tu peux transformer une phrase d'un registre à l'autre.","Tu peux choisir le connecteur qui exprime la bonne relation logique."]},"keyPoints":["Le registre dépend du locuteur et de la situation de communication.","Familier : phrases courtes, « ne » omis, question par simple intonation (« Quand il vient ? »).","Courant : neutre, simple, conforme à la norme (« Quand est-ce qu'il vient ? »).","Soutenu : vocabulaire rare, phrases complexes, inversion (« Quand vient-il ? »).","Utiliser un registre inadapté est une maladresse sociale.","Les connecteurs logiques (adverbes, conjonctions) lient deux propositions et structurent le texte."],"examples":[{"concept":"Trois registres, un même sens","example":"« passer l'arme à gauche » (familier) — « mourir » (courant) — « trépasser » (soutenu)."},{"concept":"Négation selon le registre","example":"« J'en sais rien » (familier) — « Je ne sais pas » (courant) — « Je ne saurais vous le dire » (soutenu)."},{"concept":"Tournures soutenues","example":"« la liberté d'autrui » au lieu de « des autres » ; « les témoins, lesquels ont donné… » au lieu de « qui »."},{"concept":"Connecteurs et relations","example":"Cause : « parce que », « puisque ». Conséquence : « donc », « par conséquent ». Opposition : « mais », « en revanche ». Concession : « bien que », « même si »."}],"story":{"title":"Une semaine en Romandie","setting":"Tu fais un stage d'une semaine dans une entreprise à Lausanne. Tu dois parler et écrire en français avec des gens très différents.","ending":"À la fin du stage, ta tutrice te félicite : tu sais adapter ton ton et tes phrases sont bien construites.","scenes":[{"heading":"Lundi : le message à un ami","narration":["Le soir, tu écris à ton ami Luca. Tu veux lui raconter ta journée de façon détendue.","Le **registre** est le ton que tu choisis selon la personne à qui tu parles et selon la situation.","Entre amis, le registre familier est normal. On peut écrire « J'suis claqué ! »."],"challenge":{"prompt":"Quelle phrase est la plus familière ?","options":["Je suis épuisé.","J'suis vanné, j'te jure.","Je me trouve dans un état de grande fatigue."],"answer":1,"explain":"« vanné » est un mot familier pour « épuisé », et les élisions « j'suis » sont typiques de l'oral familier."},"practice":[]},{"heading":"Le petit « ne » qui tombe","narration":["En **familier**, les phrases sont courtes et le « ne » de la négation tombe souvent : « J'ai pas faim » au lieu de « Je n'ai pas faim ». La question se fait par l'intonation : « On mange quand ? », « Quand on mange ? ».","Ce registre s'écrit aussi : dans un message privé, ou dans un roman qui imite l'oral."],"challenge":{"prompt":"« Où est-ce que tu habites ? » Comment le demandes-tu en familier ?","options":["Où habites-tu ?","Tu habites où ?","Dans quel lieu habites-tu ?"],"answer":1,"explain":"En familier, la question se fait par l'intonation, sans inversion ni « est-ce que »."},"practice":[{"type":"gap","prompt":"Passe au registre courant : « J'ai pas compris. » → « Je ___ pas compris. »","answers":["n'ai"],"hint":"En familier, un petit mot de la négation est tombé.","explain":"Le registre courant garde le « ne » : je n'ai pas compris."},{"type":"choice","prompt":"Dans un roman, un personnage dit : « J'sais pas, moi. » Pourquoi l'auteur écrit-il ainsi ?","options":["Pour respecter la norme de l'écrit","Pour donner au texte un ton officiel","Pour montrer que tout le roman est sans règle","Pour imiter la façon de parler du personnage"],"answer":3,"explain":"Le registre familier s'écrit aussi : il rend le dialogue proche de l'oral."}]},{"heading":"Mardi : la question au guichet","narration":["Tu dois demander quand arrive le directeur. Tu parles à une secrétaire que tu ne connais pas.","Avec des inconnus, au travail ou au guichet, on utilise le registre courant.","C'est le registre des échanges quotidiens avec des gens qu'on ne connaît pas : au magasin, à l'administration, au travail. Il est neutre et suit la norme."],"challenge":{"prompt":"Quelle question convient le mieux ?","options":["Il vient quand, le chef ?","Quand vient-il donc, ce cher directeur ?","Quand est-ce que le directeur vient ?"],"answer":2,"explain":"« Quand est-ce que… ? » est la forme courante. Elle est neutre et correcte."},"practice":[{"type":"gap","prompt":"Au magasin ou à l'administration, avec des inconnus, on parle dans le registre ___.","answers":["courant","standard"],"hint":"Il est entre le familier et le soutenu.","explain":"Il est neutre et suit la norme."},{"type":"choice","prompt":"À la gare, tu demandes un renseignement à un employé. Quelle question convient le mieux ?","options":["Il va à Bâle, ton train, là ?","Est-ce que ce train va à Bâle ?","Daigneriez-vous m'indiquer où va ce train ?","Ce train, y va où, dis ?"],"answer":1,"explain":"Elle est neutre et correcte. « Daigneriez-vous » est trop recherché pour un guichet."}]},{"heading":"Mercredi : le courriel officiel","narration":["Tu écris à la directrice générale. Tu dois rester très poli.","Le **soutenu** suit strictement la norme et utilise des tournures recherchées, comme l'**inversion**.","L'inversion place le verbe avant le sujet : « Où allez-vous ? ». Ce registre convient aux lettres officielles, aux candidatures et aux discours : phrases complètes, « ne » présent, formules comme « Je vous prie de… ».","Mais attention à la situation. Parler ainsi à la cafétéria, où tout le monde parle en courant, peut sembler déplacé. Un registre inadapté est une maladresse sociale."],"challenge":{"prompt":"Quelle formule est soutenue ?","options":["Je ne saurais vous le dire.","J'en sais rien du tout, moi.","Je sais pas trop, franchement."],"answer":0,"explain":"« Je ne saurais vous le dire » est l'équivalent soutenu de « Je ne sais pas »."},"practice":[{"type":"gap","prompt":"Passe au soutenu avec l'inversion : « Vous partez quand ? » → « Quand ___ ? »","answers":["partez-vous","partez vous"],"hint":"Le verbe se place avant le sujet.","explain":"L'inversion est typique du registre soutenu."},{"type":"choice","prompt":"Tu termines une lettre officielle. Quelle formule convient ?","options":["Merci d'avance, et à plus tard !","Voilà, c'est tout, bonne journée à toi.","Je vous prie d'agréer mes salutations distinguées.","J'attends ta réponse, salut."],"answer":2,"explain":"Une lettre officielle demande le soutenu : phrase complète, « vous » et formule « Je vous prie de… »."}]},{"heading":"Un sens, trois registres","narration":["Ta tutrice t'aide à traduire d'un registre à l'autre. Première ligne : « passer l'arme à gauche » (familier), « mourir » (courant), « **trépasser** » (soutenu).","Autre ligne : « un bouquin » (familier), « un livre » (courant), « un ouvrage » (soutenu). Et pour « habiter », le soutenu connaît « demeurer » : « Où demeurez-vous ? »."],"challenge":{"prompt":"Un ami dit : « J'ai acheté un bouquin. » Comment l'écris-tu dans une lettre très soutenue ?","options":["J'ai acheté un ouvrage.","J'ai acheté un livre.","J'ai acheté un bouquin."],"answer":0,"explain":"« Ouvrage » est soutenu, « livre » est courant et « bouquin » est familier."},"practice":[]},{"heading":"Les mots et les formes du soutenu","narration":["Le soutenu a ses mots : « **autrui** » pour « les autres », « **ainsi que** » pour « comme » : « ainsi que je l'avais prévu ».","Il utilise aussi des formes verbales rares, comme le **subjonctif imparfait** : « qu'il parle » devient « qu'il parlât », « qu'elle finisse » devient « qu'elle finît »."],"challenge":{"prompt":"Comment dis-tu en soutenu : « Il faut penser aux autres » ?","options":["Faut penser aux autres.","Il faut songer à autrui.","Il faut penser aux gens."],"answer":1,"explain":"« Autrui » et « songer » appartiennent au vocabulaire soutenu.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Le mot soutenu « autrui » veut dire « les ___ » en registre courant.","answers":["autres"],"hint":"Les gens qui ne sont pas moi.","explain":"« Songer à autrui » = « penser aux autres »."},{"type":"choice","prompt":"Quelle phrase contient un subjonctif imparfait ?","options":["Il fallait qu'il parlât.","Il fallait qu'il parle.","Il disait qu'il parlait.","Il faudra qu'il parle."],"answer":0,"explain":"« Parlât » est cette forme rare du registre soutenu. « Parle » est un subjonctif présent."}]},{"heading":"Pas de frontière nette","narration":["Les registres forment un **continuum** : on passe de l'un à l'autre peu à peu, sans frontière nette. Classer un mot est souvent subjectif."],"challenge":{"prompt":"Un dictionnaire classe « bosser » comme familier, un autre comme populaire. Pourquoi ?","options":["L'un des deux a forcément tort","Ce verbe n'a aucun registre","Le classement est souvent subjectif"],"answer":2,"explain":"Entre les registres, il n'y a pas de frontière nette. Deux personnes peuvent donc classer un mot autrement."},"practice":[]},{"heading":"La faute qui se remarque","narration":["À la pause, un client lance : « Si j'aurais su, je serais pas venu. » Ta tutrice t'explique : c'est typique du registre **populaire**, qui s'écarte de la norme.","La règle : après « **si** » de condition, jamais de conditionnel. On dit : « Si j'**avais** su, je ne serais pas venu. » L'imparfait ou le plus-que-parfait va après « si », le conditionnel dans l'autre partie."],"challenge":{"prompt":"Quelle phrase respecte la norme ?","options":["Si elle aurait le temps, elle viendrait.","Si elle aurait le temps, elle venait.","Si elle avait le temps, elle viendrait."],"answer":2,"explain":"Après « si » : imparfait. Dans l'autre partie : conditionnel.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"« Si nous ___ une voiture, nous partirions ce soir. » (avoir)","answers":["avions"],"hint":"Après « si », jamais de conditionnel.","explain":"Imparfait après « si », conditionnel dans l'autre partie."},{"type":"gap","prompt":"« Si j'étais riche, j'___ un bateau. » (acheter)","answers":["achèterais"],"hint":"Cette partie de la phrase n'a pas « si ».","explain":"L'imparfait est après « si ». L'autre partie prend le conditionnel, avec -ais."}]},{"heading":"Jeudi : le rapport écrit","narration":["Tu rédiges un rapport. Tu écris : « Le projet est cher. Il est utile. »","Les deux idées s'opposent. Il manque un connecteur pour le montrer."],"challenge":{"prompt":"Quel connecteur exprime cette opposition ?","options":["donc","pourtant","parce que"],"answer":1,"explain":"« pourtant » marque l'opposition. « donc » marque la conséquence et « parce que » la cause.","guess":true},"practice":[{"type":"gap","prompt":"Ajoute un connecteur d'opposition : « Il neige ; ___, elle sort en t-shirt. »","answers":["pourtant","cependant","toutefois","néanmoins"],"hint":"Le résultat contredit ce qu'on attend.","explain":"Avec la neige, on attend un manteau. « Donc » serait illogique."},{"type":"choice","prompt":"Entre quelles deux phrases peux-tu placer « pourtant » ?","options":["Il est riche. Il achète un château.","Il a de la fièvre. Il reste au lit.","Il est riche. Il vit dans une petite chambre.","Il a faim. Il prépare un repas."],"answer":2,"explain":"Seule la première suite surprend : elle contredit ce qu'on attend. Les autres montrent une conséquence."}]},{"heading":"Cause et conséquence","narration":["Tu colles une liste à côté de ton écran. **Cause** (la raison) : « parce que », « puisque », « étant donné que », « vu que ». **Conséquence** (le résultat) : « donc », « par conséquent », « c'est pourquoi ». Ajoute encore « car » pour la cause."],"challenge":{"prompt":"« Le magasin est fermé, ___ je reviendrai demain. » Quel lien faut-il montrer ?","options":["Une conséquence : donc","Une cause : puisque","Une concession : bien que"],"answer":0,"explain":"Le retour demain est le résultat de la fermeture : c'est une conséquence.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[]},{"heading":"L'opposition","narration":["**Opposition** : « mais », « pourtant », « néanmoins », « en revanche », « alors que ». « J'ai bien dormi ; pourtant, je suis fatigué » : le résultat contredit ce qu'on attend. Ajoute encore « au contraire » pour l'opposition."],"challenge":{"prompt":"« Léo adore la ville ; ___, sa sœur préfère la campagne. »","options":["c'est pourquoi","en revanche","vu que"],"answer":1,"explain":"Les goûts de Léo et de sa sœur s'opposent. « C'est pourquoi » donne un résultat, « vu que » une cause."},"practice":[]},{"heading":"La concession","narration":["**Concession** : on admet un point avant de le nuancer. « **Certes**, le voyage est long, mais il est beau. » Ou avec « **bien que** » + subjonctif : « Bien qu'il pleuve, elle court. » « Malgré » s'emploie avec un nom.","Ajoute encore « même si » pour la concession. « Même si » prend l'indicatif : « Même s'il pleut, elle court. »"],"challenge":{"prompt":"« Certes, ce train est lent, mais il est direct. » Que fais-tu avec « certes » ?","options":["Tu admets un point avant de le nuancer","Tu donnes la cause du retard","Tu annonces le but du voyage"],"answer":0,"explain":"Tu reconnais que le train est lent, puis « mais » nuance ce point : c'est une concession."},"practice":[{"type":"gap","prompt":"Exprime la concession devant un nom : « Elle a réussi ___ sa fatigue. »","answers":["malgré"],"hint":"« Bien que » demande une phrase avec un verbe. Ici, il y a seulement un nom.","explain":"« Malgré » s'emploie avec un nom, « bien que » avec un verbe au subjonctif."},{"type":"choice","prompt":"Quelle phrase est correcte ?","options":["Même s'il est tard, je t'appelle.","Même s'il soit tard, je t'appelle.","Bien qu'il est tard, je t'appelle.","Malgré il est tard, je t'appelle."],"answer":0,"explain":"« Même si » prend l'indicatif, « bien que » le subjonctif, et « malgré » un nom."}]},{"heading":"But et exemple","narration":["**But** (ce qu'on veut obtenir) : « **afin que** », « pour que » + subjonctif. **Exemple** : « par exemple », « **notamment** »."],"challenge":{"prompt":"« Je t'envoie un plan ___ tu trouves la salle. »","options":["puisque","bien que","afin que"],"answer":2,"explain":"Trouver la salle est ce qu'on veut obtenir : c'est un but."},"practice":[]},{"heading":"Vendredi : la conclusion","narration":["Tu termines ton rapport. Tu veux annoncer clairement la fin de ton raisonnement.","Certains connecteurs servent à conclure et résumer. Par exemple « bref », « en résumé » ou « pour conclure » : ils rassemblent tout."],"challenge":{"prompt":"Lequel annonce une conclusion ?","options":["en revanche","à condition que","en somme"],"answer":2,"explain":"« en somme » sert à conclure. « en revanche » oppose, « à condition que » pose une condition."},"practice":[{"type":"gap","prompt":"Annonce la fin de ton rapport : « En ___, ce projet vaut son prix. »","answers":["somme","conclusion","résumé","bref","définitive"],"hint":"Le même mot désigne le résultat d'une addition.","explain":"« En somme » sert à conclure et à résumer."},{"type":"choice","prompt":"Quelle phrase peut terminer un rapport ?","options":["En revanche, le projet coûte cher à la ville.","En somme, le projet coûte cher, mais il est utile.","Par exemple, le projet coûte cher en hiver.","De plus, le projet pose un autre problème."],"answer":1,"explain":"« En somme » reprend l'essentiel. Les autres connecteurs opposent, illustrent ou ajoutent une idée."}]}]},"terms":[{"term":"Registre de langue","definition":"Variété de langue choisie selon le locuteur et la situation de communication. Aussi appelé « niveau de langue »."},{"term":"Registre familier","definition":"Registre informel, surtout oral, utilisé avec la famille et les amis. Phrases brèves, parfois elliptiques."},{"term":"Registre courant","definition":"Registre neutre des échanges quotidiens entre personnes qui se connaissent peu. Conforme à la norme."},{"term":"Registre soutenu","definition":"Registre soigné, sur modèle écrit : vocabulaire riche, phrases complexes, respect strict de la norme."},{"term":"Connecteur logique","definition":"Mot ou locution qui établit une liaison entre deux propositions."},{"term":"Concession","definition":"Relation où l'on admet un fait sans qu'il empêche l'autre : « bien que », « même si », « certes »."},{"term":"Inversion","definition":"Placement du sujet après le verbe dans une question, typique du soutenu : « Quand vient-il ? »."}],"facts":[{"statement":"Le choix du registre dépend notamment de la personne à qui l'on parle.","isTrue":true,"explain":"Le registre dépend du locuteur et de la situation, dont l'interlocuteur et la relation avec lui."},{"statement":"En registre familier, le « ne » de la négation est souvent omis.","isTrue":true,"explain":"Exemple : « Tu sais pas » au lieu de « Tu ne sais pas »."},{"statement":"Les registres sont séparés par des frontières nettes et objectives.","isTrue":false,"explain":"Les registres forment un continuum ; classer un mot est souvent subjectif."},{"statement":"« trépasser » appartient au registre familier.","isTrue":false,"explain":"« trépasser » est soutenu. Le familier serait « passer l'arme à gauche »."},{"statement":"« par conséquent » exprime une conséquence.","isTrue":true,"explain":"Il figure parmi les connecteurs de conséquence, comme « donc » et « c'est pourquoi »."},{"statement":"« puisque » exprime une opposition.","isTrue":false,"explain":"« puisque » exprime la cause."},{"statement":"Parler en soutenu parmi des gens qui parlent en courant peut paraître déplacé.","isTrue":true,"explain":"Un registre inadapté à la situation est une maladresse sociale."},{"statement":"Le registre familier n'apparaît jamais à l'écrit.","isTrue":false,"explain":"Il apparaît dans la correspondance privée et dans la littérature qui imite l'oral."}],"quiz":[{"question":"Quelle question est au registre soutenu ?","options":["Quand il vient ?","Quand vient-il ?","Quand est-ce qu'il vient ?","Il vient quand ?"],"answer":1,"explain":"L'inversion sujet-verbe caractérise le soutenu."},{"question":"Quel connecteur exprime la cause ?","options":["donc","malgré","étant donné que","en somme"],"answer":2,"explain":"« étant donné que » introduit une cause."},{"question":"Quel mot courant correspond à « trépasser » ?","options":["mourir","partir","dormir","tomber"],"answer":0,"explain":"Familier « passer l'arme à gauche », courant « mourir », soutenu « trépasser »."},{"question":"Dans quelle situation le registre courant est-il typique ?","options":["Une dispute entre frères","Un discours officiel","Un poème classique","Un achat dans un magasin"],"answer":3,"explain":"Le courant sert aux échanges quotidiens avec des inconnus : achats, administration, travail."},{"question":"Quel connecteur sert à donner un exemple ?","options":["notamment","néanmoins","puisque","afin que"],"answer":0,"explain":"« notamment » est un connecteur d'illustration."},{"question":"Quelle est la forme soutenue de « comme il l'avait toujours fait » ?","options":["vu qu'il l'avait toujours fait","ainsi qu'il l'avait toujours fait","car il l'avait toujours fait","bref il l'avait toujours fait"],"answer":1,"explain":"« ainsi que » remplace « comme » en registre soutenu."}],"cloze":[{"sentence":"En registre familier, on dit « Tu sais pas » au lieu de « Tu ___ sais pas ».","answer":"ne","hint":"Première partie de la négation"},{"sentence":"Il faut respecter la liberté d'___ (soutenu pour « des autres »).","answer":"autrui","hint":"Mot soutenu, six lettres"},{"sentence":"Il pleuvait, ___ nous sommes restés à la maison.","answer":"donc","hint":"Connecteur de conséquence très fréquent"},{"sentence":"Je l'ai fait ___ il fallait le faire.","answer":"parce que","hint":"cause : p…"},{"sentence":"___ qu'il soit fatigué, il continue à travailler.","answer":"Bien","hint":"Concession : « ___ que »"}],"sequences":[{"prompt":"Classe ces connecteurs d'énumération dans l'ordre d'un texte.","items":["Premièrement","Deuxièmement","En troisième lieu","En dernier lieu"]}],"exam":[{"question":"Tu écris une lettre de motivation. Quelle phrase est adaptée ?","options":["J'suis super chaud pour ce poste chez vous.","Je vous prie d'examiner ma candidature.","Salut, j'aimerais bien bosser chez vous.","Votre job, il m'intéresse vraiment grave."],"answer":1,"explain":"Une lettre officielle demande un registre soutenu, avec négation et syntaxe complètes."},{"question":"« Il a beaucoup travaillé. Il a échoué. » Quel connecteur rend la relation correcte ?","options":["Il a beaucoup travaillé, donc il a échoué.","Il a beaucoup travaillé, puisqu'il a échoué.","Il a beaucoup travaillé ; pourtant, il a échoué.","Il a beaucoup travaillé, par exemple il a échoué."],"answer":2,"explain":"Le résultat contredit l'attente : il faut une opposition comme « pourtant »."},{"question":"Quelle transformation passe correctement du courant au soutenu ?","options":["« qu'elle se disperse » → « qu'elle se dispersât »","« Je ne sais pas » → « J'en sais rien »","« mourir » → « passer l'arme à gauche »","« Quand vient-il ? » → « Il vient quand ? »"],"answer":0,"explain":"Le soutenu utilise des temps et modes plus variés, comme le subjonctif imparfait « dispersât ». Les autres vont vers le familier."},{"question":"Quelle phrase contient une erreur typique du registre populaire ?","options":["Si vous m'aviez appelé, je serais venu.","Je me suis blessé hier.","Vous dites la vérité.","Si vous m'auriez appelé, je serais venu."],"answer":3,"explain":"Après « si », la norme exige « aviez », pas « auriez »."},{"question":"Quel connecteur exprime le but ?","options":["afin que","bien que","alors que","vu que"],"answer":0,"explain":"« afin que » exprime le but. « bien que » : concession ; « vu que » : cause ; « alors que » : opposition ou temps."},{"question":"Dans une dissertation, tu veux admettre un argument adverse avant de le nuancer. Quel début convient ?","options":["Par conséquent, …","Certes, …","Afin que …","Lorsque …"],"answer":1,"explain":"« Certes » est un connecteur de concession : on admet un point avant de le nuancer."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "S’exprimer clairement et avec nuance",
+  "emoji": "🎯",
+  "summary": "Choisir le bon niveau de langue, trouver le mot précis et donner des nuances.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen",
+    "url": "https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Sprache",
+    "url": "https://de.wikipedia.org/wiki/Französische_Sprache"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Erörterung",
+    "url": "https://de.wikipedia.org/wiki/Erörterung"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "S’exprimer clairement et avec nuance",
+   "blocks": [
+    {
+     "title": "Le bon niveau de langue",
+     "lernziele": [
+      "zweitsprache-12"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Französische Sprache, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Le français a plusieurs **niveaux de langue** (registres). **Familier** (umgangssprachlich): avec les amis. **Courant** (Standard): avec tout le monde. **Soutenu** (gehoben): dans la littérature et les lettres officielles.",
+      "Exemples: une bagnole (familier), une voiture (courant). Un bouquin, un livre. Bosser, travailler. Un gars, un homme. Ces mots familiers sont utiles pour comprendre, mais **pas dans un devoir**.",
+      "À l’examen, utilise la langue **courante**, à l’écrit et à l’oral. Dis **vous** aux examinateurs. Écris la négation complète: **ne … pas**.",
+      "Entre **on** et **nous**: à l’oral, «on y va» est normal. À l’écrit, écris plutôt «nous y allons», ou «on» au sens de «les gens» (man)."
+     ],
+     "intro": {
+      "hook": "«Salut, t’as deux minutes?» À ton ami, oui. À ton examinateur, non.",
+      "why": "",
+      "goals": [
+       "Tu choisis entre la langue familière, courante et soutenue."
+      ]
+     },
+     "keyPoints": [
+      "Examen: langue courante et «vous»",
+      "Comprendre les mots familiers, ne pas les écrire",
+      "Négation complète: ne … pas"
+     ],
+     "examples": [
+      {
+       "concept": "Trois registres",
+       "example": "Il est crevé. (familier) Il est fatigué. (courant) Il est las. (soutenu)"
+      }
+     ],
+     "story": {
+      "title": "Le bon niveau de langue",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Un courriel au professeur",
+        "narration": [
+         "Texte d’élève, inventé: «Salut! J’ai pas pu venir hier, j’étais crevé (k. o.). Vous pouvez m’envoyer les trucs du cours? Ciao»"
+        ],
+        "challenge": {
+         "prompt": "Quel est le problème principal?",
+         "options": [
+          "Le ton est trop familier.",
+          "Le message est trop long.",
+          "Il n’y a aucune question."
+         ],
+         "answer": 0,
+         "explain": "«Salut», «crevé», «les trucs» et «ciao» vont bien entre amis, pas avec un professeur."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Tu écris à ton professeur. Quelle demande est polie et courante?",
+          "options": [
+           "Envoyez-moi les documents du cours, vite!",
+           "Tu m’envoies les documents du cours, s’te plaît?",
+           "Pourriez-vous m’envoyer les documents du cours?"
+          ],
+          "answer": 2,
+          "explain": "Le conditionnel et «vous» rendent la demande polie."
+         }
+        ]
+       },
+       {
+        "heading": "Traduire le familier",
+        "narration": [
+         "Un **boulot** est un travail. Un **gamin** est un enfant. Le **fric** est l’argent."
+        ],
+        "challenge": {
+         "prompt": "Comment dit-on «Il a trouvé un boulot» en langue courante?",
+         "options": [
+          "Il a trouvé un bouleau.",
+          "Il a trouvé un bulletin.",
+          "Il a trouvé un emploi."
+         ],
+         "answer": 2,
+         "explain": "Un emploi ou un travail. Un bouleau est un arbre (Birke)."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "En langue courante, un bouquin est un ___.",
+          "answers": [
+           "livre"
+          ],
+          "hint": "On le lit.",
+          "explain": "Bouquin est le mot familier pour livre.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "familier, familière",
+       "definition": "umgangssprachlich"
+      },
+      {
+       "term": "courant, courante",
+       "definition": "geläufig, Standard"
+      },
+      {
+       "term": "soutenu, soutenue",
+       "definition": "gehoben"
+      },
+      {
+       "term": "un bouquin",
+       "definition": "ein Buch (umgangssprachlich)"
+      },
+      {
+       "term": "bosser",
+       "definition": "arbeiten (umgangssprachlich)"
+      },
+      {
+       "term": "un truc",
+       "definition": "ein Ding (umgangssprachlich)"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "À l’examen oral, on dit «vous» aux examinateurs.",
+       "isTrue": true,
+       "explain": "C’est la forme polie."
+      },
+      {
+       "statement": "«On» peut avoir le sens de «nous» à l’oral.",
+       "isTrue": true,
+       "explain": "«On y va» veut dire «nous y allons»."
+      },
+      {
+       "statement": "«Un truc» est un mot précis pour un devoir.",
+       "isTrue": false,
+       "explain": "Il est familier et vague."
+      },
+      {
+       "statement": "La langue soutenue est nécessaire à l’examen.",
+       "isTrue": false,
+       "explain": "La langue courante suffit."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel mot est familier?",
+       "options": [
+        "l’argent",
+        "le fric",
+        "la monnaie"
+       ],
+       "answer": 1,
+       "explain": "Le fric est un mot familier pour l’argent. La monnaie: das Kleingeld."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "En langue courante, «bosser» se dit «___».",
+       "answer": "travailler",
+       "hint": "Verbe en -er",
+       "exact": true
+      },
+      {
+       "sentence": "Un mot qu’on utilise surtout entre amis est un mot ___. (umgangssprachlich)",
+       "answer": "familier",
+       "hint": "Contraire de soutenu",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Quelle phrase convient à l’examen?",
+       "options": [
+        "Je ne partage pas cet avis.",
+        "C’est nul, son idée à lui.",
+        "J’suis pas d’accord, moi."
+       ],
+       "answer": 0,
+       "explain": "Elle est polie et la négation est complète."
+      },
+      {
+       "question": "Comment finir un courriel à une professeure?",
+       "options": [
+        "Bisous et à plus",
+        "Meilleures salutations",
+        "Ciao ciao"
+       ],
+       "answer": 1,
+       "explain": "Cette formule est polie et fréquente en Suisse."
+      },
+      {
+       "question": "Quel mot courant remplace «un gars»?",
+       "options": [
+        "un homme",
+        "un garage",
+        "un regard"
+       ],
+       "answer": 0,
+       "explain": "Un gars est un homme ou un garçon, en langue familière."
+      },
+      {
+       "question": "Que veut dire «soutenu» quand on parle de la langue?",
+       "options": [
+        "gehoben",
+        "umgangssprachlich",
+        "leise"
+       ],
+       "answer": 0,
+       "explain": "On trouve cette langue dans la littérature et les lettres officielles."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Des mots précis et des nuances",
+     "lernziele": [
+      "zweitsprache-12"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Erörterung, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Au niveau B2, on s’exprime avec **clarté et nuance**. Une phrase trop absolue est facile à attaquer: «Les jeunes ne lisent plus.» Mieux: «**Beaucoup de** jeunes lisent **moins** de romans **qu’avant**.»",
+      "Pour **la quantité**: presque tous, la plupart des, beaucoup de, certains (einige), peu de, presque aucun. Pour **la fréquence**: en général, souvent, parfois, rarement.",
+      "Pour **la probabilité**: certainement (sicher), sans doute (wahrscheinlich), peut-être. Attention: **sans doute** veut dire «wahrscheinlich». «Ohne Zweifel» se dit **sans aucun doute**.",
+      "Pour **préciser**: c’est-à-dire, autrement dit (anders gesagt), en particulier (besonders), surtout."
+     ],
+     "intro": {
+      "hook": "Entre «tous» et «aucun», il y a beaucoup de place.",
+      "why": "",
+      "goals": [
+       "Tu rends tes phrases plus précises et plus prudentes."
+      ]
+     },
+     "keyPoints": [
+      "Éviter «tous», «toujours», «jamais» sans preuve",
+      "sans doute = wahrscheinlich",
+      "Autrement dit: je reformule."
+     ],
+     "examples": [
+      {
+       "concept": "Une phrase nuancée",
+       "example": "«L’argent fait le bonheur» devient «L’argent peut contribuer (beitragen) au bonheur»."
+      }
+     ],
+     "story": {
+      "title": "Des mots précis et des nuances",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Éviter les phrases absolues",
+        "narration": [
+         "«Les Suisses mangent tous du fromage.» Est-ce vrai? Non: une seule exception suffit."
+        ],
+        "challenge": {
+         "prompt": "Quelle phrase est la plus juste?",
+         "options": [
+          "Beaucoup de Suisses aiment le fromage.",
+          "Chaque Suisse aime le fromage.",
+          "Aucun Suisse ne déteste le fromage."
+         ],
+         "answer": 0,
+         "explain": "«Beaucoup de» laisse une place aux exceptions."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "La ___ des élèves viennent à pied. (Die meisten)",
+          "answers": [
+           "plupart"
+          ],
+          "hint": "Plus de la moitié",
+          "explain": "La plupart des + pluriel: die meisten.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Plus ou moins sûr",
+        "narration": [
+         "Certitude forte: **sans aucun doute**. Assez sûr: **sans doute**. Pas sûr: **peut-être**."
+        ],
+        "challenge": {
+         "prompt": "Que veut dire «Il viendra sans doute»?",
+         "options": [
+          "Er kommt wahrscheinlich.",
+          "Er kommt ganz sicher.",
+          "Er kommt ohne zu zögern."
+         ],
+         "answer": 0,
+         "explain": "Sans doute exprime une probabilité. La certitude se dit sans aucun doute."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Quelle phrase exprime une possibilité?",
+          "options": [
+           "Elle a certainement raté son train.",
+           "Elle a peut-être raté son train.",
+           "Elle n’a jamais raté son train."
+          ],
+          "answer": 1,
+          "explain": "Peut-être: vielleicht."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "la nuance",
+       "definition": "die Nuance"
+      },
+      {
+       "term": "certains, certaines",
+       "definition": "einige, manche"
+      },
+      {
+       "term": "sans doute",
+       "definition": "wahrscheinlich"
+      },
+      {
+       "term": "sans aucun doute",
+       "definition": "ohne jeden Zweifel"
+      },
+      {
+       "term": "autrement dit",
+       "definition": "anders gesagt"
+      },
+      {
+       "term": "en général",
+       "definition": "im Allgemeinen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Certains élèves» veut dire «einige Schüler».",
+       "isTrue": true,
+       "explain": "Devant le nom, certains donne une quantité."
+      },
+      {
+       "statement": "Une phrase nuancée est plus difficile à attaquer.",
+       "isTrue": true,
+       "explain": "Elle accepte les exceptions."
+      },
+      {
+       "statement": "«Sans doute» veut dire «ohne jeden Zweifel».",
+       "isTrue": false,
+       "explain": "Cela veut dire «wahrscheinlich»."
+      },
+      {
+       "statement": "Le mot «toujours» rend une phrase plus prudente.",
+       "isTrue": false,
+       "explain": "Il la rend absolue."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Quel mot indique la plus petite quantité?",
+       "options": [
+        "certains",
+        "beaucoup",
+        "peu"
+       ],
+       "answer": 2,
+       "explain": "Peu de gens: wenige Leute."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Il aime les fruits, en ___ les cerises. (besonders)",
+       "answer": "particulier",
+       "hint": "Presque le mot allemand «partikular»",
+       "exact": true
+      },
+      {
+       "sentence": "Il est bilingue, autrement ___, il parle deux langues. (anders gesagt)",
+       "answer": "dit",
+       "hint": "Participe de dire",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Nuance la phrase «Internet est dangereux».",
+       "options": [
+        "Internet peut être dangereux.",
+        "Internet est toujours dangereux.",
+        "Internet est le danger même."
+       ],
+       "answer": 0,
+       "explain": "«Peut être» montre que c’est possible, pas systématique."
+      },
+      {
+       "question": "Que fait la personne qui dit «autrement dit»?",
+       "options": [
+        "Elle reformule son idée.",
+        "Elle change de sujet.",
+        "Elle refuse de parler."
+       ],
+       "answer": 0,
+       "explain": "Autrement dit: anders gesagt."
+      },
+      {
+       "question": "Ordonne du plus sûr au moins sûr. Quelle série est juste?",
+       "options": [
+        "peut-être, sans doute, certainement",
+        "sans doute, peut-être, certainement",
+        "certainement, sans doute, peut-être"
+       ],
+       "answer": 2,
+       "explain": "Certainement est le plus fort, peut-être le plus faible."
+      },
+      {
+       "question": "Quel mot remplace «toujours» pour être plus prudent?",
+       "options": [
+        "jamais",
+        "souvent",
+        "absolument"
+       ],
+       "answer": 1,
+       "explain": "Souvent accepte des exceptions."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}

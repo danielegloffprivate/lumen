@@ -1,1 +1,1951 @@
-{"format":"lumen-pack","version":2,"topic":{"title":"Le vocabulaire de base du français","emoji":"📚","summary":"Ce qu'est un vocabulaire de base, comment on l'a établi pour le français (le français fondamental) et pourquoi quelques mots fréquents couvrent une grande partie de la langue (loi de Zipf).","sources":[{"kind":"url","name":"Français fondamental — Wikipédia","url":"https://fr.wikipedia.org/wiki/Fran%C3%A7ais_fondamental"},{"kind":"url","name":"Loi de Zipf — Wikipédia","url":"https://fr.wikipedia.org/wiki/Loi_de_Zipf"},{"kind":"url","name":"Collocation (linguistique) — Wikipédia","url":"https://fr.wikipedia.org/wiki/Collocation_(linguistique)"},{"kind":"url","name":"Wiktionary: Frequency lists/French wordlist opensubtitles 5000","url":"https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/French_wordlist_opensubtitles_5000"}]},"groups":[{"title":"Maîtriser le vocabulaire de base","blocks":[{"title":"Le vocabulaire de base : peu de mots, beaucoup d'effet","emoji":"🧱","lernziele":["zweitsprache-10"],"sources":[{"source":1,"location":"Définition, chiffres, historique"},{"source":2,"location":"Énoncé et exemples"}],"overview":["Un vocabulaire de base, c'est un **noyau de mots** qu'on utilise tout le temps. À l'oral comme à l'écrit. Dans presque toutes les situations.","Pour le français, ce noyau a un nom : le **français fondamental**. Il a été élaboré au début des années 1950 pour enseigner le français aux étrangers. Ses auteurs : Georges Gougenheim, René Michea, Paul Rivenc et Aurélien Sauvageot.","Le noyau compte environ **1 000 mots**. Dedans : 270 mots grammaticaux, 380 noms, 200 verbes, 100 adjectifs et 50 mots divers. Le premier degré (F.F.1) a moins de 1 500 mots. Le second (F.F.2) en a environ 1 700.","On distingue deux sortes de mots. Les mots **fréquents** reviennent sans cesse. Les mots **disponibles** surgissent quand le sujet l'exige, par exemple « fourchette » quand on parle de repas.","Pourquoi si peu de mots suffisent ? La **loi de Zipf** l'explique. Le mot le plus fréquent revient environ deux fois plus souvent que le 2e, trois fois plus que le 3e. Les premiers mots du classement font donc une énorme part du travail."],"intro":{"hook":"Un adulte connaît environ 20 000 mots. Pourtant, un noyau d'environ 1 000 mots suffit pour se débrouiller dans beaucoup de situations.","why":"Maîtriser la base, c'est comprendre l'essentiel d'un texte ou d'une conversation. Et c'est la condition pour bien utiliser ensuite les mots plus rares.","goals":["Tu peux expliquer ce qu'est le français fondamental et qui l'a créé.","Tu peux distinguer vocabulaire fréquent et vocabulaire disponible.","Tu peux expliquer avec la loi de Zipf pourquoi les mots fréquents sont si importants."]},"keyPoints":["Le français fondamental est une liste de mots et de règles pour enseigner le français aux étrangers.","Il date du début des années 1950 ; Gougenheim, Michea, Rivenc et Sauvageot en sont les auteurs.","Le noyau compte environ 1 000 mots, dont 270 mots grammaticaux.","Vocabulaire fréquent = mots d'usage constant ; vocabulaire disponible = mots mobilisés selon le besoin.","Loi de Zipf : fréquence d'un mot = K / rang. Le 1er mot revient environ deux fois plus que le 2e.","Conclusion pratique : apprendre d'abord les mots les plus fréquents rapporte le plus."],"examples":[{"concept":"Mots grammaticaux","example":"Des petits mots comme « le », « de », « et » ou « à » apparaissent dans presque chaque phrase. Ils forment 270 des 1 000 mots du noyau."},{"concept":"Vocabulaire disponible","example":"Tu ne dis pas « fourchette » tous les jours. Mais au restaurant, le mot te vient tout de suite. C'est un mot disponible."},{"concept":"Loi de Zipf","example":"Si le mot n° 1 d'un texte apparaît 8 000 fois, la loi prévoit environ 4 000 fois pour le n° 2 et environ 800 fois pour le n° 10."},{"concept":"Français facile","example":"RFI diffuse chaque jour un Journal en français facile de dix minutes. Il utilise environ 300 mots."}],"story":{"title":"Une semaine à Lausanne","setting":"Tu passes une semaine d'échange à Lausanne. Ton objectif : t'en sortir en français avec les mots de base.","ending":"Bilan : tu as compris presque tout ce qu'on te disait. Pas grâce à des mots rares, mais grâce à un noyau bien maîtrisé.","scenes":[{"heading":"Le premier matin","narration":["Ta famille d'accueil parle vite. Mais tu repères partout les mêmes petits mots : « le », « de », « et », « à ».","Ce sont des mots grammaticaux. Ils tiennent la phrase ensemble.","Ta prof t'a expliqué ce **noyau** d'environ 1 000 mots, ceux qu'on utilise partout. Il contient 270 mots grammaticaux, 380 noms, 200 verbes, 100 adjectifs et 50 mots divers. Les noms sont donc la plus grande catégorie.","Pourquoi autant de mots grammaticaux ? Parce que tu les trouves dans presque chaque phrase, à l'oral comme à l'écrit."],"challenge":{"prompt":"Combien de mots grammaticaux compte le noyau du français fondamental ?","options":["50","270","1 000"],"answer":1,"explain":"Le noyau d'environ 1 000 mots contient 270 mots grammaticaux."},"practice":[{"type":"number","prompt":"Le noyau du français fondamental compte environ 1000 mots : 270 mots grammaticaux, 200 verbes, 100 adjectifs, 50 mots divers et des noms. Combien de noms ?","kind":"number","exprs":["1000-270-200-100-50"],"vars":[],"explain":"1000 − 270 − 200 − 100 − 50 = 380. Les noms sont la plus grande catégorie."},{"type":"choice","prompt":"Quelle série contient seulement des mots grammaticaux ?","options":["le, pain, et, bleu","aller, dans, faire, à","maison, temps, vie, jour","le, dans, et, à"],"answer":3,"explain":"Ces petits mots tiennent la phrase ensemble. Les autres séries contiennent des noms, des verbes ou un adjectif."}]},{"heading":"Au restaurant","narration":["Le serveur te demande si tu veux une fourchette ou des baguettes.","Tu n'utilises presque jamais ce mot. Pourtant, ici, il te vient immédiatement.","On distingue deux sortes de mots. Les mots **fréquents** reviennent sans cesse, dans tous les contextes. Les mots **disponibles** surgissent seulement quand le sujet l'exige : « addition » au restaurant, « billet » à la gare.","Le noyau seul ne suffit donc pas : pour chaque situation, il te faut aussi un peu de vocabulaire disponible."],"challenge":{"prompt":"Quel type de vocabulaire est « fourchette » dans cette scène ?","options":["Vocabulaire grammatical","Vocabulaire disponible","Vocabulaire fréquent"],"answer":1,"explain":"Un mot disponible est mobilisé quand la situation l'exige, même s'il n'est pas fréquent."},"practice":[{"type":"gap","prompt":"Des mots comme « faire » ou « grand » reviennent sans cesse, dans tous les contextes. Ce sont des mots ___.","answers":["fréquents","fréquent"],"hint":"L'adjectif de la famille de « fréquence ».","explain":"Les mots disponibles, eux, surgissent seulement dans certaines situations."},{"type":"choice","prompt":"« Ciseaux » te vient tout de suite chez le coiffeur, mais il est bas dans les listes de fréquence. Pourquoi ?","options":["Il est un mot grammatical.","Il dépend d'une situation précise.","Il est trop difficile à prononcer.","Il n'existe pas à l'oral."],"answer":1,"explain":"C'est un mot disponible : il arrive quand le sujet l'exige, même s'il est rare en général."}]},{"heading":"Le cours de français","narration":["Ta prof parle d'une liste créée dans les années 1950 pour enseigner le français aux étrangers.","Elle cite quatre noms, dont celui de Georges Gougenheim.","La liste a deux niveaux. Le premier degré compte moins de 1 500 mots, le second environ 1 700. Dans les années 1970, avec de nouvelles méthodes, on a délaissé cette liste dans l'enseignement."],"challenge":{"prompt":"De quelle liste parle-t-elle ?","options":["La liste Swadesh","Le Lexique 3","Le français fondamental"],"answer":2,"explain":"Le français fondamental a été élaboré au début des années 1950 par Gougenheim, Michea, Rivenc et Sauvageot."},"practice":[{"type":"gap","prompt":"Le français fondamental a deux ___ : le premier compte moins de 1500 mots, le second environ 1700.","answers":["degrés","niveaux"],"hint":"Le même mot sert pour la température.","explain":"On apprend d'abord le premier degré, avec les mots les plus utiles."},{"type":"choice","prompt":"Pour qui a-t-on choisi les mots du français fondamental ?","options":["Pour des écrivains qui cherchent des mots rares","Pour des élèves français qui font des fautes","Pour des étrangers qui apprennent le français","Pour des traducteurs de textes scientifiques"],"answer":2,"explain":"La liste, créée dans les années 1950, devait donner les mots les plus utiles aux débutants étrangers."}]},{"heading":"Le comptage","narration":["En devoir, tu comptes les mots d'un long texte. Le mot n° 1 apparaît 600 fois.","Tu veux prévoir combien de fois apparaît le mot n° 3.","La **loi de Zipf** t'aide. George Kingsley Zipf l'a formulée en 1932. La fréquence d'un mot est égale à une constante $K$ divisée par son **rang**, sa place dans le classement : $f(n) = \\dfrac{K}{n}$."],"challenge":{"prompt":"Selon la loi de Zipf, environ combien de fois ?","options":["200 fois","300 fois","597 fois"],"answer":0,"explain":"f(n) = K/n : le 3e mot revient environ trois fois moins que le 1er, donc 600 / 3 = 200."},"practice":[]},{"heading":"Plus loin, plus rare","narration":["Le 2e mot revient donc environ deux fois moins que le 1er. Exemple : si le 1er mot apparaît 1 000 fois, le 5e apparaît environ $1000 : 5 = 200$ fois. Plus le rang est élevé, plus le mot est **rare**."],"challenge":{"prompt":"Compare le 10e mot au 5e. À quelle fréquence apparaît-il ?","options":["Environ cinq fois moins","Environ deux fois moins","Presque aussi souvent"],"answer":1,"explain":"$K/10$ est la moitié de $K/5$. Le rang double, donc la fréquence est divisée par deux."},"practice":[{"type":"number","prompt":"Dans un texte, le mot n° 1 apparaît 900 fois. Combien de fois apparaît environ le mot n° 6 selon la loi de Zipf ?","kind":"number","exprs":["900/6"],"vars":[],"explain":"f(n) = K/n, donc 900 : 6 = 150 fois."},{"type":"number","prompt":"Dans un texte, le mot n° 4 apparaît 250 fois. Combien de fois apparaît environ le mot n° 10 selon la loi de Zipf ?","kind":"number","exprs":["250*4/10"],"vars":[],"explain":"D'abord la constante : K = 250 · 4 = 1000. Puis 1000 : 10 = 100 fois."}]},{"heading":"Le soir, à la radio","narration":["Tu écoutes le Journal en français facile de RFI. Dix minutes, environ 300 mots.","Tu comprends presque tout.","La leçon pour tes études : apprends d'abord les mots les plus fréquents. Ils rapportent le plus, car ils reviennent partout."],"challenge":{"prompt":"Pourquoi comprends-tu autant avec si peu de mots ?","options":["Parce que les mots rares font la plus grande partie d'un texte","Parce que les mots les plus fréquents reviennent très souvent","Parce que la radio n'utilise que des noms"],"answer":1,"explain":"Selon la loi de Zipf, les premiers mots du classement reviennent beaucoup plus souvent que les autres."},"practice":[{"type":"gap","prompt":"Selon la loi de Zipf, plus le rang d'un mot est élevé, plus ce mot est ___.","answers":["rare","rares"],"hint":"Le contraire de « fréquent ».","explain":"Le rang 1 est le mot le plus fréquent. Le mot de rang 1000 revient mille fois moins."},{"type":"number","prompt":"Le mot n° 1 d'un texte apparaît 600 fois. Combien de fois apparaissent environ les trois premiers mots ensemble selon la loi de Zipf ?","kind":"number","exprs":["600+600/2+600/3"],"vars":[],"explain":"600 + 300 + 200 = 1100. Quelques mots très fréquents couvrent donc déjà une grande partie du texte."}]}]},"terms":[{"term":"Vocabulaire de base","definition":"Noyau de mots utilisés constamment, à l'oral comme à l'écrit, dans presque toutes les situations."},{"term":"Français fondamental","definition":"Liste de mots et d'indications grammaticales élaborée dans les années 1950 pour enseigner le français aux étrangers."},{"term":"Vocabulaire fréquent","definition":"Mots qui reviennent sans cesse, quel que soit le sujet."},{"term":"Vocabulaire disponible","definition":"Mots qu'on mobilise quand la situation ou le sujet l'exige."},{"term":"Mot grammatical","definition":"Petit mot qui structure la phrase, comme « le », « de » ou « et »."},{"term":"Loi de Zipf","definition":"Loi selon laquelle la fréquence d'un mot est inversement proportionnelle à son rang : f(n) = K/n."},{"term":"Rang","definition":"Place d'un mot dans le classement des mots d'un texte, du plus fréquent au moins fréquent."}],"facts":[{"statement":"Le français fondamental a été conçu pour enseigner le français aux étrangers.","isTrue":true,"explain":"C'était son but principal, notamment pour les populations de l'Union française."},{"statement":"Le noyau du français fondamental compte environ 1 000 mots.","isTrue":true,"explain":"Dont 270 mots grammaticaux, 380 noms, 200 verbes, 100 adjectifs et 50 mots divers."},{"statement":"Selon la loi de Zipf, le 2e mot le plus fréquent revient environ deux fois moins que le 1er.","isTrue":true,"explain":"f(n) = K/n : pour n = 2, la fréquence est divisée par deux."},{"statement":"George Kingsley Zipf a formulé sa loi en 1932.","isTrue":true,"explain":"Jean-Baptiste Estoup y avait déjà contribué en 1912."},{"statement":"Le français fondamental a été créé dans les années 1990.","isTrue":false,"explain":"Il a été élaboré au début des années 1950."},{"statement":"Les verbes forment la plus grande catégorie du noyau de 1 000 mots.","isTrue":false,"explain":"Ce sont les noms (380), devant les mots grammaticaux (270) et les verbes (200)."},{"statement":"Un mot disponible est un mot qu'on utilise dans chaque phrase.","isTrue":false,"explain":"Ça, c'est un mot fréquent. Un mot disponible vient seulement quand le sujet l'exige."},{"statement":"Le Journal en français facile de RFI utilise environ 3 000 mots.","isTrue":false,"explain":"Il utilise environ 300 mots."}],"quiz":[{"question":"Qui fait partie des auteurs du français fondamental ?","options":["George Kingsley Zipf","Georges Gougenheim","Claude Shannon","Benoît Mandelbrot"],"answer":1,"explain":"Les auteurs sont Gougenheim, Michea, Rivenc et Sauvageot."},{"question":"Combien de verbes compte le noyau d'environ 1 000 mots ?","options":["100","380","270","200"],"answer":3,"explain":"200 verbes, à côté de 380 noms et 100 adjectifs."},{"question":"Que dit la loi de Zipf ?","options":["La fréquence d'un mot est égale à K divisé par son rang","Tous les mots d'un texte ont la même fréquence","Les mots longs sont les plus fréquents","La fréquence augmente avec le rang"],"answer":0,"explain":"f(n) = K/n : plus le rang est élevé, plus le mot est rare."},{"question":"Quel est un exemple typique de vocabulaire disponible ?","options":["« avoir » dans tout contexte","« mais » dans un argument","« fourchette » au restaurant","« le » devant un nom"],"answer":2,"explain":"Un mot disponible est mobilisé selon la situation."},{"question":"Combien de mots compte environ le premier degré (F.F.1) selon la citation officielle ?","options":["Environ 300","Moins de 1 500","Environ 8 774","Environ 20 000"],"answer":1,"explain":"F.F.1 : moins de 1 500 mots ; F.F.2 : environ 1 700."},{"question":"Quand le français fondamental a-t-il été délaissé dans l'enseignement ?","options":["Dans les années 1930","Dans les années 1950","Dans les années 1970","Jamais"],"answer":2,"explain":"Il a été délaissé dans les années 1970, avec le renouvellement des méthodes, sans être remplacé par un outil équivalent."}],"cloze":[{"sentence":"Le noyau du français fondamental contient 270 mots ___.","answer":"grammaticaux","hint":"Les petits mots comme « le » ou « de »."},{"sentence":"Un mot qui vient seulement quand le sujet l'exige fait partie du vocabulaire ___.","answer":"disponible","hint":"Le contraire de « fréquent » dans ce modèle."},{"sentence":"Selon la loi de Zipf, f(n) = K divisé par le ___ du mot.","answer":"rang","hint":"Sa place dans le classement."},{"sentence":"Le français fondamental a été élaboré au début des années ___.","answer":"1950","hint":"Juste après la Seconde Guerre mondiale."},{"sentence":"Le Journal en français facile de RFI dure ___ minutes.","answer":"dix","hint":"Un nombre rond, en lettres."}],"sequences":[{"prompt":"Classe ces catégories du noyau de 1 000 mots, de la plus grande à la plus petite.","items":["Noms (380)","Mots grammaticaux (270)","Verbes (200)","Adjectifs (100)"]}],"exam":[{"question":"Dans un texte, le mot n° 1 apparaît 1 200 fois. Selon la loi de Zipf, environ combien de fois apparaît le mot n° 4 ?","options":["1 196 fois","400 fois","300 fois","4 800 fois"],"answer":2,"explain":"f(n) = K/n, donc 1 200 / 4 = 300."},{"question":"Tu as deux semaines avant un séjour en France. Quelle stratégie suit le mieux la logique du français fondamental ?","options":["Apprendre d'abord les mots les plus fréquents","Apprendre d'abord les mots les plus longs","Apprendre un dictionnaire de 135 000 mots dans l'ordre alphabétique","Apprendre seulement des mots techniques"],"answer":0,"explain":"Le français fondamental repose sur un noyau de mots fréquents ; la loi de Zipf montre qu'ils reviennent très souvent."},{"question":"Une élève dit : « Je connais les 1 000 mots du noyau, donc je n'ai pas besoin d'autres mots. » Quelle réponse est la plus juste ?","options":["Elle a raison : le noyau suffit pour tout dire","Elle a tort : le noyau ne contient aucun verbe","Elle a raison : le reste sert seulement à l'écrit","Elle a tort : il faut aussi un vocabulaire disponible"],"answer":3,"explain":"Le français fondamental combine noyau fréquent et lexique disponible ; un second ensemble d'environ 1 500 mots est mobilisé selon les besoins."},{"question":"Pourquoi les mots grammaticaux méritent-ils une place si grande dans le noyau ?","options":["Parce qu'ils sont rares et difficiles","Parce qu'ils sont dans presque chaque phrase","Parce qu'ils remplacent souvent les verbes","Parce qu'on ne les utilise qu'à l'écrit"],"answer":1,"explain":"Le noyau vise les mots d'usage constant ; les mots grammaticaux en sont une grande part (270 sur environ 1 000)."},{"question":"Selon la loi de Zipf, que se passe-t-il quand le rang d'un mot est multiplié par 10 ?","options":["Sa fréquence est environ divisée par 10","Sa fréquence est multipliée par 10","Sa fréquence ne change pas","Sa fréquence est divisée par 2"],"answer":0,"explain":"f(n) = K/n : si n est multiplié par 10, f est divisée par 10."},{"question":"Quel ensemble de mots correspond le mieux au vocabulaire disponible d'une visite chez le médecin ?","options":["« le », « de », « et »","« fièvre », « ordonnance », « douleur »","« être », « avoir », « faire »","« un », « à », « en »"],"answer":1,"explain":"Ces mots ne sont pas fréquents partout, mais ils viennent quand le sujet est la santé."}]},{"title":"Les mots de base en action : fréquence et collocations","emoji":"🧩","lernziele":["zweitsprache-10"],"sources":[{"source":4,"location":"Classement des mots 1–100 et rangs de mots de base choisis"},{"source":3,"location":"Définition, base et collocatif, exemples, collocation et expression figée"}],"overview":["Une liste de fréquence classe les mots selon **leur nombre d'apparitions**. Le Wiktionary en propose une pour le français, tirée de **sous-titres de films** (opensubtitles.org). C'est donc du français parlé.","Tout en haut, on trouve des **petits mots** : je (1), de (2), est (3), pas (4), le (5), vous (6). Puis tu, que, un, il, et, à. Les 20 premiers sont tous des petits mots grammaticaux : pronoms, articles, prépositions, mots de la négation (pas, ne) et formes de « être » et « avoir ».","La liste compte des **formes**, pas des mots du dictionnaire. « est » est au rang 3, « suis » au rang 40, mais l'infinitif « être » seulement au rang 50. « veux » est au rang 60, « vouloir » au rang 1133.","Les noms de base arrivent vite : chose (90), temps (110), vie (113), monde (120), homme (129), femme (137), gens (171), jour (173), maison (180), argent (182), nuit (187). Les adjectifs les plus courants : bon (81), petit (156), grand (219).","Connaître un mot ne suffit pas. Il faut savoir **avec quels mots** il se combine. C'est la **collocation** : deux mots qui vont souvent ensemble et expriment une idée précise, comme « courir vite » ou « entraîner des conséquences ».","Ces combinaisons sont **arbitraires** et changent d'une langue à l'autre. En français, on **fait** un pas ; en espagnol, on « donne » un pas (dar un paso). Le lait n'est pas « aigre » mais **tourné**."],"intro":{"hook":"Dans les sous-titres de films français, « ça » est au rang 20, devant « elle » (34) et « oui » (45). Le français de tous les jours n'est pas celui des dictionnaires.","why":"Utiliser le vocabulaire de base « de façon appropriée », c'est connaître les mots les plus fréquents ET les combiner comme un francophone. Une mauvaise combinaison se remarque tout de suite, même avec des mots simples.","goals":["Tu peux citer des mots très fréquents du français parlé et expliquer pourquoi les petits mots dominent.","Tu peux expliquer pourquoi une liste de fréquence classe « est » bien avant « être ».","Tu peux définir une collocation, sa base et son collocatif.","Tu peux éviter les traductions mot à mot comme « donner un pas » ou « lait aigre »."]},"keyPoints":["Les mots les plus fréquents sont des mots grammaticaux : je, de, est, pas, le, vous, la, tu, que, un.","Une liste de fréquence peut compter des formes : « est » (rang 3) passe avant « être » (rang 50).","La liste du Wiktionary vient de sous-titres de films : elle reflète le français parlé (ça, on, tu, oui, merci).","Noms de base fréquents : chose, temps, vie, monde, homme, femme, gens, jour, maison, argent, nuit.","Une collocation = deux mots souvent associés qui expriment une idée précise (« célibataire endurci »).","La base est choisie librement ; le collocatif lui est associé et son emploi est contraint.","Une collocation admet un peu de variation (« faim de loup » / « faim d'ogre ») ; sans aucune variation, c'est une expression figée (« passer son tour »).","Les collocations sont arbitraires et changent d'une langue à l'autre : faire un pas, lait tourné, vin piqué."],"examples":[{"concept":"Le top 10 du français parlé","example":"je, de, est, pas, le, vous, la, tu, que, un. Aucun nom, aucun adjectif : rien que des mots qui construisent la phrase."},{"concept":"Formes contre infinitif","example":"« sais » est au rang 58, « savoir » au rang 207. On dit bien plus souvent « je sais » que « savoir »."},{"concept":"Les verbes les plus utiles","example":"être (50), faire (51), dire (77), voir (89), avoir (101), aller (123), prendre (200). Ces infinitifs sont tous dans les 200 premiers rangs."},{"concept":"Base et collocatif","example":"Dans « célibataire endurci », « célibataire » est la base. « endurci » est le collocatif : c'est lui qui est imposé par l'usage."},{"concept":"Collocation avec un verbe","example":"On dit « plonger quelqu'un dans le désespoir » et « mettre quelqu'un en rage ». Le verbe change selon le nom, sans règle logique."},{"concept":"Piège de la traduction","example":"L'anglais dit « teach a course », le français « faire (un) cours ». Le russe dit littéralement « lire un cours »."}],"story":{"title":"Les sous-titres de Noé","setting":"Tu fais un stage dans une petite boîte de Genève qui sous-titre des films. Ton chef, Noé, te confie les dialogues d'une comédie française.","ending":"À la fin du stage, Noé relit tes sous-titres : naturels, sans calque. Tu as compris que la base, ce sont les mots fréquents… et les bonnes combinaisons.","scenes":[{"heading":"Le tableau du bureau","narration":["Au mur, Noé a affiché une **liste de fréquence** tirée de sous-titres de films.","En tête : je, de, est, pas, le, vous, la, tu, que, un."],"challenge":{"prompt":"Que remarques-tu dans ce top 10 ?","options":["Ce sont surtout des noms concrets du quotidien","Ce sont surtout des mots grammaticaux et des pronoms","Ce sont surtout des verbes à l'infinitif"],"answer":1,"explain":"Les premiers rangs sont occupés par des pronoms, articles, prépositions et formes verbales comme « est »."},"practice":[]},{"heading":"Des mots de dialogue","narration":["Le mot n° 1, « je », est suivi de « de » (2) et « est » (3). La liste vient du Wiktionary. Elle est faite à partir de sous-titres, donc de dialogues : elle montre surtout le **français parlé**.","C'est pourquoi des mots de conversation sont très haut : « tu » (8), « ça » (20), « oui » (45), « merci » (84). Dans des articles de presse, ils seraient plus bas."],"challenge":{"prompt":"Pourquoi « merci » est-il si bien classé dans cette liste ?","options":["C'est un mot grammatical, utile dans chaque phrase","Il est aussi très courant dans les journaux","Dans les films, les personnages se parlent"],"answer":2,"explain":"La liste vient de sous-titres, donc de dialogues. On y trouve beaucoup de mots de conversation comme « merci »."},"practice":[{"type":"gap","prompt":"Une liste de fréquence tirée de sous-titres de films montre surtout le français ___.","answers":["parlé","oral"],"hint":"Le contraire de « écrit ».","explain":"Les sous-titres sont des dialogues. C'est pourquoi « oui » et « merci » y sont très haut."},{"type":"choice","prompt":"On fait une nouvelle liste avec des articles de presse. Quel mot montera probablement dans le classement ?","options":["gouvernement","merci","oui","tu"],"answer":0,"explain":"La presse parle de politique, mais elle contient peu de dialogues. Les mots de conversation y descendent."}]},{"heading":"Un drôle de classement","narration":["Tu cherches « être » dans la liste. Il est au rang 50.","Pourtant « est » est au rang 3 et « suis » au rang 40.","Même chose ailleurs : « veux » est au rang 60, « vouloir » au rang 1133 ; « sais » au rang 58, « savoir » au rang 207. Les **formes conjuguées** passent devant leur **infinitif**. Pour parler, il faut donc apprendre les formes, pas seulement les infinitifs.","Parmi les verbes, « dire » fait exception : son infinitif est déjà au rang 77."],"challenge":{"prompt":"Comment expliquer cet écart ?","options":["La liste compte chaque forme séparément","Le verbe être est rare dans les films","La liste ne compte que les infinitifs"],"answer":0,"explain":"La liste classe des formes : « est », « suis » et « être » sont comptés séparément."},"practice":[{"type":"gap","prompt":"« Veux », « veut » et « vouloir » ont chacun leur rang, car la liste compte des ___ et non des verbes entiers.","answers":["formes","formes conjuguées"],"hint":"Un nom féminin : ce qui change quand on conjugue.","explain":"C'est pourquoi l'infinitif peut être loin derrière une forme conjuguée."},{"type":"number","prompt":"Dans la liste, « sais » est au rang 58 et « savoir » au rang 207. Selon la loi de Zipf ($f = K/n$), combien de fois « sais » est-il plus fréquent (une décimale) ?","kind":"number","exprs":["207/58"],"vars":[],"explain":"207 : 58 ≈ 3,6. Un rang plus petit veut dire une fréquence plus grande."}]},{"heading":"Les noms du quotidien","narration":["Dans le film, les personnages parlent de temps, de vie, d'argent et de maison.","Tu vérifies : temps (110), vie (113), maison (180), argent (182).","D'autres noms sont aussi dans **les 200 premiers** : chose (90), monde (120), homme (129), femme (137), gens (171), jour (173), nuit (187). « Eau » (317), « enfant » (364) et « année » (596) arrivent bien plus loin.","Noé ajoute les adjectifs : « bon » (81) devance « petit » (156), « grand » (219) et « nouveau » (305)."],"challenge":{"prompt":"Lequel de ces noms est le mieux classé dans la liste ?","options":["maison","argent","temps"],"answer":2,"explain":"« temps » est au rang 110, avant « vie » (113), « maison » (180) et « argent » (182)."},"practice":[{"type":"gap","prompt":"Plus un mot est fréquent, plus son ___ est petit : « temps » (110) devance « eau » (317).","answers":["rang","numéro"],"hint":"Sa place dans le classement.","explain":"Le rang 1 est la première place. « Eau » vient donc plus loin que « temps »."},{"type":"choice","prompt":"Dans la liste, « chose » est au rang 90 et « enfant » au rang 364. Que peux-tu en conclure ?","options":["« Enfant » est plus fréquent, car 364 est plus grand.","« Enfant » apparaît 364 fois dans les films.","« Chose » est plus fréquent dans les dialogues de films.","« Chose » est quatre fois plus long à apprendre."],"answer":2,"explain":"Le rang est une place, pas un nombre d'apparitions. Plus il est petit, plus le mot est fréquent."}]},{"heading":"Les mots qui vont ensemble","narration":["Noé t'explique son mot préféré : la **collocation**. C'est une association habituelle de mots qui exprime une idée précise : « courir vite », « commettre une erreur », « un célibataire endurci ».","Noé te dicte d'autres paires : « prendre une décision », « poser une question », « faire attention », « avoir peur ». Et dans un drame, une mauvaise nouvelle « plonge » quelqu'un dans le désespoir."],"challenge":{"prompt":"Un ami écrit : « Je veux faire une question. » Que lui réponds-tu ?","options":["On te comprend, mais en français on la « pose »","C'est juste, « faire » va avec tous les noms","C'est presque juste, en français on la « prend »"],"answer":0,"explain":"La collocation habituelle est « poser une question ». Avec un autre verbe, la phrase se comprend, mais elle sonne faux."},"practice":[{"type":"gap","prompt":"Complète la collocation : « Avant ce soir, je dois ___ une décision. »","answers":["prendre"],"hint":"Le même verbe va avec « peur » et avec « le train ».","explain":"On dit « prendre une décision ». « Faire une décision » est un calque de l'anglais."}]},{"heading":"Base et collocatif","narration":["Une collocation a deux parties. La **base** est choisie librement : « erreur ». Le **collocatif** lui est associé et son emploi est contraint : avec « erreur », on prend « commettre ».","Dans « une peur bleue », la base est donc « peur » et le collocatif « bleue ». Pourquoi bleue ? Aucune logique : c'est l'usage qui décide. On dit « tomber amoureux », mais « prendre peur »."],"challenge":{"prompt":"Dans « un froid glacial », quel mot est la base ?","options":["glacial","froid","les deux mots"],"answer":1,"explain":"On choisit librement « froid » ; « glacial » lui est associé par l'usage.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Dans « commettre une erreur », « erreur » est la base et « commettre » est le ___.","answers":["collocatif"],"hint":"Le mot ressemble à « collocation ».","explain":"On choisit librement la base. Le collocatif est imposé par l'usage."}]},{"heading":"Le premier pas","narration":["Une réplique espagnole dit « dar un paso ». Ton collègue propose « donner un pas ».","Noé fronce les sourcils. Son indice : c'est le même verbe qu'avec « attention »."],"challenge":{"prompt":"Que faut-il écrire en français ?","options":["faire un pas","donner un pas","prendre un pas"],"answer":0,"explain":"En français, la collocation est « faire un pas ». Le verbe ne se traduit pas mot à mot."},"practice":[{"type":"gap","prompt":"L'anglais dit « to ask a question ». Le français dit « ___ une question ».","answers":["poser"],"hint":"Le même verbe s'emploie pour un livre qu'on met sur la table.","explain":"On ne traduit pas le verbe seul. On apprend la paire « poser une question »."},{"type":"choice","prompt":"L'anglais dit « to take a walk ». Que dit le français ?","options":["faire une promenade","prendre une promenade","donner une promenade","marcher une promenade"],"answer":0,"explain":"Le verbe ne se traduit pas mot à mot : comme pour « faire un pas », le français choisit « faire »."}]},{"heading":"D'une langue à l'autre","narration":["Noé sourit : « Les collocations sont **arbitraires**. Elles changent d'une langue à l'autre, alors nous, les traducteurs, on les vérifie toujours. »","Il te montre sa liste de pièges. En anglais, on dit « teach a course », en russe « lire un cours ». En français, le professeur **fait cours** ou fait un cours.","Et le verbe varie même à l'intérieur du français : le nom impose son verbe, sans règle logique. Il faut apprendre les mots par paires."],"challenge":{"prompt":"L'anglais dit « heavy rain » (pluie lourde), le français « forte pluie ». Que montre cet exemple ?","options":["Le français n'a pas de collocations","L'anglais est plus logique","Le collocatif change selon la langue"],"answer":2,"explain":"La base est la même (pluie), mais chaque langue lui associe un autre adjectif.","exercise":{"kind":"none","exprs":[],"vars":[]}},"practice":[{"type":"gap","prompt":"Aucune logique n'explique pourquoi une peur est « bleue ». Les collocations sont ___.","answers":["arbitraires"],"hint":"L'adjectif commence par « arb- ».","explain":"C'est l'usage qui décide, et il change d'une langue à l'autre."},{"type":"choice","prompt":"Tu veux apprendre le nom « attention » pour bien parler. Que notes-tu dans ton cahier ?","options":["« attention », sans verbe","« faire attention »","« payer attention »","« donner attention »"],"answer":1,"explain":"Le nom impose son verbe, on apprend donc la paire. « Payer attention » copie l'anglais « pay attention »."}]},{"heading":"Le frigo du héros","narration":["Le héros ouvre le frigo et sent le lait. En anglais, on parlerait de « sour milk ».","Il te faut l'adjectif que le français associe au lait.","Pour chaque produit, le français a son adjectif : le lait tourne, le vin est « piqué » (« vino rancio » en espagnol), le beurre est « rance ». « Lait aigre » serait un **calque**, une traduction mot à mot."],"challenge":{"prompt":"Quelle collocation choisis-tu ?","options":["du lait aigre","du lait piqué","du lait tourné"],"answer":2,"explain":"Le français dit « lait tourné ». « piqué » s'emploie pour le vin."},"practice":[{"type":"gap","prompt":"« Lait aigre » copie l'anglais « sour milk » mot à mot. Une telle traduction s'appelle un ___.","answers":["calque"],"hint":"Le même mot désigne un papier transparent pour copier un dessin.","explain":"Le français a sa propre collocation : « lait tourné »."},{"type":"choice","prompt":"Le beurre est resté une semaine au soleil. Comment le décris-tu en français ?","options":["Il est tourné.","Il est piqué.","Il est aigre.","Il est rance."],"answer":3,"explain":"Chaque produit a son adjectif : beurre rance, lait tourné, vin piqué."}]},{"heading":"La faim du héros","narration":["Le héros s'écrie : « J'ai une faim de loup ! » Ta collègue propose « faim d'ogre ».","Noé accepte les deux, mais refuse « faim de dinosaure ».","Une combinaison qui n'accepte aucune variation est une **expression figée** : « passer son tour ». On ne dit pas « passer son moment ».","Parfois, plusieurs mots deviennent même une seule unité, qu'on apprend en bloc : « au fur et à mesure ». C'est la **lexicalisation**."],"challenge":{"prompt":"Pourquoi « faim de loup » est-elle une collocation et non une expression figée ?","options":["Parce qu'elle n'admet aucune variation","Parce qu'elle admet un peu de variation","Parce qu'elle n'a pas de sens précis"],"answer":1,"explain":"Une collocation admet une certaine variation (loup/ogre). Sans aucune variation, on parle d'expression figée."},"practice":[{"type":"gap","prompt":"Plusieurs mots deviennent une seule unité qu'on apprend en bloc, comme « au fur et à mesure » : c'est la ___.","answers":["lexicalisation"],"hint":"Le mot vient de « lexical ».","explain":"On n'analyse plus chaque mot, on retient le tout avec son sens."},{"type":"choice","prompt":"Comment vérifies-tu qu'une combinaison est une expression figée ?","options":["Je la traduis en anglais : si cela marche, elle est figée.","Je remplace un mot : si rien d'autre ne va, elle est figée.","Je compte ses mots : dès quatre mots, elle est figée.","Je cherche son rang : s'il est petit, elle est figée."],"answer":1,"explain":"Une expression figée n'accepte aucune variation. Une collocation comme « faim de loup » en accepte un peu."}]}]},"terms":[{"term":"Liste de fréquence","definition":"Classement des mots d'un corpus selon leur nombre d'apparitions."},{"term":"Corpus","definition":"Ensemble de textes réels dans lequel on compte les mots (par ex. des sous-titres de films)."},{"term":"Rang","definition":"Place d'un mot dans le classement : le rang 1 est le mot le plus fréquent."},{"term":"Forme (d'un mot)","definition":"Mot tel qu'il apparaît dans le texte : « est », « suis » et « être » sont trois formes du même verbe."},{"term":"Collocation","definition":"Association fréquente de deux mots qui exprime une idée précise, par ex. « entraîner des conséquences »."},{"term":"Base","definition":"Mot de la collocation choisi librement pour exprimer un concept (« célibataire » dans « célibataire endurci »)."},{"term":"Collocatif","definition":"Mot associé à la base, dont l'emploi est contraint par l'usage (« endurci »)."},{"term":"Expression figée","definition":"Combinaison qui n'admet aucune variation, par ex. « passer son tour »."},{"term":"Lexicalisation","definition":"Combinaison figée devenue une seule unité du lexique, par ex. « au fur et à mesure »."}],"facts":[{"statement":"Dans la liste du Wiktionary tirée de sous-titres, « je » est le mot le plus fréquent.","isTrue":true,"explain":"« je » occupe le rang 1, devant « de » (2) et « est » (3)."},{"statement":"Les dix mots les plus fréquents de cette liste sont surtout des noms concrets.","isTrue":false,"explain":"Le top 10 (je, de, est, pas, le, vous, la, tu, que, un) ne contient aucun nom."},{"statement":"Dans cette liste, l'infinitif « être » est mieux classé que la forme « est ».","isTrue":false,"explain":"« est » est au rang 3, « être » seulement au rang 50."},{"statement":"La liste reflète plutôt le français parlé, car elle vient de sous-titres de films.","isTrue":true,"explain":"Elle a été établie à partir de sous-titres téléchargés sur opensubtitles.org."},{"statement":"« merci » figure parmi les 100 mots les plus fréquents de la liste.","isTrue":true,"explain":"« merci » est au rang 84."},{"statement":"Dans une collocation, c'est la base dont l'emploi est contraint.","isTrue":false,"explain":"La base est choisie librement ; c'est le collocatif qui est contraint."},{"statement":"Une combinaison qui n'admet aucune variation est une expression figée.","isTrue":true,"explain":"Sans variation possible, la collocation devient une expression ou locution figée."},{"statement":"Les collocations sont les mêmes dans toutes les langues.","isTrue":false,"explain":"Elles sont arbitraires : « faire un pas » en français, « dar un paso » en espagnol."},{"statement":"En français, on dit « vin piqué » là où l'espagnol dit « vino rancio ».","isTrue":true,"explain":"C'est un exemple d'équivalence entre collocations de deux langues."},{"statement":"« au fur et à mesure » est un exemple de collocation libre et variable.","isTrue":false,"explain":"C'est un exemple de lexicalisation : la combinaison est devenue une unité figée."}],"quiz":[{"question":"Quel mot occupe le rang 1 de la liste de fréquence du Wiktionary tirée de sous-titres ?","options":["de","je","le","est"],"answer":1,"explain":"« je » est 1er, « de » 2e, « est » 3e, « le » 5e."},{"question":"Pourquoi « veux » (rang 60) est-il bien mieux classé que « vouloir » (rang 1133) ?","options":["Parce que la liste compte chaque forme séparément","Parce que « vouloir » est un mot littéraire rare","Parce que la liste ne retient que le présent","Parce que « veux » est aussi un nom courant"],"answer":0,"explain":"La liste classe des formes : « veux » et « vouloir » sont comptés à part."},{"question":"Lequel de ces adjectifs est le plus fréquent dans la liste ?","options":["grand","nouveau","petit","bon"],"answer":3,"explain":"bon (81) passe avant petit (156), grand (219) et nouveau (305)."},{"question":"Qu'est-ce qu'une collocation ?","options":["Un mot emprunté à une autre langue, comme « le week-end »","Une association habituelle de mots, comme « faire attention »","Un mot qui a plusieurs sens, comme « la glace »","Une expression figée et imagée, comme « coûter les yeux de la tête »"],"answer":1,"explain":"Une collocation est une association fréquente de mots qui exprime une idée précise."},{"question":"Dans « célibataire endurci », quel est le collocatif ?","options":["endurci","célibataire","les deux mots ensemble","aucun des deux mots"],"answer":0,"explain":"« célibataire » est la base, choisie librement ; « endurci » est le collocatif."},{"question":"Quelle est la bonne traduction de l'espagnol « dar un paso » ?","options":["donner un pas","mettre un pas","faire un pas","prendre un pas"],"answer":2,"explain":"La collocation française est « faire un pas »."},{"question":"Quel exemple est une expression figée plutôt qu'une collocation ?","options":["courir vite","voix suave","entraîner des conséquences","passer son tour"],"answer":3,"explain":"« passer son tour » n'admet pas de variation : c'est une expression figée."}],"cloze":[{"sentence":"Dans la liste tirée de sous-titres, le mot le plus fréquent est « ___ ».","answer":"je","hint":"Un pronom personnel, 1re personne."},{"sentence":"La liste classe des formes : « est » est au rang 3, mais « ___ » seulement au rang 50.","answer":"être","hint":"L'infinitif de « est »."},{"sentence":"Dans une collocation, le mot choisi librement s'appelle la ___.","answer":"base","hint":"Le contraire du collocatif."},{"sentence":"En français, on ne dit pas « donner un pas » mais « ___ un pas ».","answer":"faire","hint":"Un des verbes les plus fréquents (rang 51)."},{"sentence":"Le lait qui n'est plus bon est du lait ___.","answer":"tourné","hint":"Pas « aigre »."},{"sentence":"Une combinaison qui n'admet aucune variation est une expression ___.","answer":"figée","hint":"Comme « passer son tour »."},{"sentence":"« J'ai une faim de ___ ! » — on peut aussi dire « faim d'ogre ».","answer":"loup","hint":"Un animal sauvage."}],"sequences":[{"prompt":"Classe ces mots du plus fréquent au moins fréquent selon la liste du Wiktionary.","items":["je","être","temps","maison"]}],"exam":[{"question":"Un camarade dit : « Pour bien parler, j'apprends d'abord les infinitifs les plus fréquents. » Que lui montre la liste de sous-titres ?","options":["Que les infinitifs figurent toujours en tête de la liste","Que « est » et « sais » devancent nettement leurs infinitifs","Que les verbes sont absents des 100 premiers rangs","Que les noms sont plus fréquents que tous les verbes réunis"],"answer":1,"explain":"« est » (3) précède « être » (50), « sais » (58) précède « savoir » (207) : il faut maîtriser les formes conjuguées."},{"question":"Pourquoi « ça » (rang 20) et « tu » (rang 8) sont-ils si hauts dans cette liste ?","options":["Parce que le corpus est fait de dialogues de films","Parce que le corpus est fait d'articles de presse écrite","Parce que la liste ne classe que des pronoms personnels","Parce que la liste est triée par ordre alphabétique"],"answer":0,"explain":"Le corpus est fait de sous-titres : on y entend le registre de la conversation."},{"question":"Quelle série ne contient que des noms classés parmi les 200 premiers rangs ?","options":["temps, vie, monde, gens","enfant, famille, eau, main","année, travail, ami, eau","main, tête, enfant, année"],"answer":0,"explain":"temps 110, vie 113, monde 120, gens 171. Les autres séries contiennent des noms au-delà du rang 200 (enfant 364, eau 317, année 596…)."},{"question":"Dans « entraîner des conséquences », pourquoi parle-t-on de collocation ?","options":["Parce que les deux mots ne se rencontrent jamais ailleurs","Parce que l'association est fréquente et exprime une idée précise","Parce que le sens n'a rien à voir avec les mots","Parce que la combinaison ne varie jamais"],"answer":1,"explain":"Une collocation se définit par la fréquence de l'association et par l'idée précise qu'elle exprime."},{"question":"« plonger quelqu'un dans le désespoir » mais « mettre quelqu'un en rage ». Que montre cet exemple ?","options":["Que « plonger » et « mettre » sont synonymes dans tous les cas","Que le choix du verbe dépend de l'usage et non d'une règle logique","Qu'il s'agit de deux expressions figées sans variation","Que le nom s'adapte toujours au verbe choisi"],"answer":1,"explain":"C'est l'arbitraire des collocations à l'intérieur d'une même langue."},{"question":"Quelle différence y a-t-il entre « faim de loup » et « passer son tour » ?","options":["La première est une expression figée, la seconde une collocation","Les deux admettent librement n'importe quelle variation","La première admet un peu de variation, la seconde aucune","Les deux sont des emprunts à l'anglais"],"answer":2,"explain":"« faim de loup » peut devenir « faim d'ogre » ; « passer son tour » est figé."},{"question":"Un élève traduit « sour milk » par « lait aigre ». Quelle correction est la plus juste ?","options":["lait piqué, comme pour le vin","lait rance, comme pour le beurre","lait tourné, la collocation française","lait aigre est correct mot à mot"],"answer":2,"explain":"Le français dit « lait tourné ». Les collocations ne se traduisent pas mot à mot."},{"question":"Pourquoi les traducteurs sont-ils particulièrement attentifs aux collocations ?","options":["Parce que leur forme varie d'une langue à l'autre","Parce qu'elles sont toujours des mots rares","Parce qu'elles n'existent qu'en français","Parce qu'elles n'ont aucun sens précis"],"answer":0,"explain":"Le caractère arbitraire des collocations change d'une langue à l'autre : un calque produit une erreur."},{"question":"Quel exemple illustre une lexicalisation ?","options":["voix suave","courir vite","faim d'ogre","au fur et à mesure"],"answer":3,"explain":"« au fur et à mesure » est devenu une unité lexicale figée."},{"question":"L'anglais dit « teach a course ». Que dit le français ?","options":["enseigner une course","faire (un) cours","lire un cours","donner une course"],"answer":1,"explain":"Le français dit « faire (un) cours » ; « lire un cours » est la tournure russe."}]}]}]}
+{
+ "format": "lumen-pack",
+ "version": 2,
+ "topic": {
+  "title": "Grundwortschatz nach Themen",
+  "emoji": "🗂️",
+  "summary": "Die Wörter, die in Prüfungstexten und Gesprächen am häufigsten vorkommen, mit ihren festen Verbindungen.",
+  "sources": [
+   {
+    "kind": "url",
+    "name": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen",
+    "url": "https://de.wikipedia.org/wiki/Gemeinsamer_europäischer_Referenzrahmen_für_Sprachen"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Französische Grammatik",
+    "url": "https://de.wikipedia.org/wiki/Französische_Grammatik"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Romandie",
+    "url": "https://de.wikipedia.org/wiki/Romandie"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Liste falscher Freunde",
+    "url": "https://de.wikipedia.org/wiki/Liste_falscher_Freunde"
+   },
+   {
+    "kind": "url",
+    "name": "Wikipedia – Laizismus",
+    "url": "https://de.wikipedia.org/wiki/Laizismus"
+   }
+  ]
+ },
+ "groups": [
+  {
+   "title": "Grundwortschatz nach Themen",
+   "blocks": [
+    {
+     "title": "Wörter lernen, die bleiben: feste Verbindungen",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 2,
+       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Für das Niveau **B2** musst du klar über viele Themen sprechen können. Dafür brauchst du nicht seltene Wörter, sondern die häufigen, und zwar sicher.",
+      "Lerne Wörter immer **in Verbindungen**: nicht nur la décision, sondern **prendre une décision** (eine Entscheidung treffen). Das Verb ist oft anders als im Deutschen.",
+      "Lerne jeden Tag wenige Wörter und wiederhole sie. Schreibe zu jedem Wort einen eigenen Satz. Nomen lernst du mit Artikel, Verben mit Präposition.",
+      "Die vier Verben **avoir, faire, prendre, mettre** kommen in Hunderten von Wendungen vor. Mit ihnen beginnst du."
+     ],
+     "intro": {
+      "hook": "Ein Wort allein vergisst du schnell. Ein Paar bleibt hängen.",
+      "why": "",
+      "goals": [
+       "Du lernst Wörter zusammen mit ihrem Partner und kennst die häufigsten Wendungen mit avoir, faire, prendre und mettre."
+      ]
+     },
+     "keyPoints": [
+      "Verb + Nomen zusammen lernen",
+      "Nomen mit Artikel, Verb mit Präposition",
+      "Wenige Wörter, aber jeden Tag"
+     ],
+     "examples": [
+      {
+       "concept": "Anderes Verb als im Deutschen",
+       "example": "faire une promenade (einen Spaziergang machen), poser une question (eine Frage stellen)"
+      }
+     ],
+     "story": {
+      "title": "Wörter lernen, die bleiben: feste Verbindungen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Avoir und faire",
+        "narration": [
+         "La réunion **a lieu** lundi. J’**ai l’impression** qu’il ment (Ich habe den Eindruck, dass er lügt). Il **fait semblant de** dormir (Er tut so, als ob er schliefe)."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «Le concert a lieu dehors»?",
+         "options": [
+          "Das Konzert hat draussen Platz.",
+          "Das Konzert ist draussen zu Ende.",
+          "Das Konzert findet draussen statt."
+         ],
+         "answer": 2,
+         "explain": "Avoir lieu heisst stattfinden."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Genève ne fait pas ___ du canton de Vaud. (gehört nicht zu)",
+          "answers": [
+           "partie"
+          ],
+          "hint": "Faire … de",
+          "explain": "Faire partie de heisst «gehören zu».",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Tu as ___, la réponse est fausse. (Du hast unrecht)",
+          "answers": [
+           "tort"
+          ],
+          "hint": "Das Gegenteil von raison",
+          "explain": "Avoir raison: recht haben. Avoir tort: unrecht haben.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Prendre und mettre",
+        "narration": [
+         "**Prendre** du retard (sich verspäten), **prendre** l’habitude de (sich angewöhnen). **Mettre** la table (den Tisch decken), **mettre** fin à (beenden)."
+        ],
+        "challenge": {
+         "prompt": "Was passt? «Il a ___ une décision importante.»",
+         "options": [
+          "fait",
+          "pris",
+          "mis",
+          "posé"
+         ],
+         "answer": 1,
+         "explain": "Die Verbindung heisst prendre une décision."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Il faut ___ compte de l’âge des élèves. (berücksichtigen)",
+          "answers": [
+           "tenir"
+          ],
+          "hint": "Ein Verb wie venir",
+          "explain": "Tenir compte de heisst berücksichtigen.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Elle s’est ___ à pleurer. (Sie begann zu …)",
+          "answers": [
+           "mise"
+          ],
+          "hint": "Se mettre à, weiblich",
+          "explain": "Se mettre à heisst «anfangen zu»: Elle s’est mise à pleurer.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "avoir besoin de",
+       "definition": "brauchen"
+      },
+      {
+       "term": "avoir envie de",
+       "definition": "Lust haben auf"
+      },
+      {
+       "term": "avoir lieu",
+       "definition": "stattfinden"
+      },
+      {
+       "term": "avoir tort",
+       "definition": "unrecht haben"
+      },
+      {
+       "term": "faire attention à",
+       "definition": "aufpassen auf"
+      },
+      {
+       "term": "faire partie de",
+       "definition": "gehören zu"
+      },
+      {
+       "term": "prendre une décision",
+       "definition": "eine Entscheidung treffen"
+      },
+      {
+       "term": "prendre soin de",
+       "definition": "sich kümmern um"
+      },
+      {
+       "term": "mettre en danger",
+       "definition": "in Gefahr bringen"
+      },
+      {
+       "term": "se mettre à",
+       "definition": "anfangen zu"
+      },
+      {
+       "term": "tenir compte de",
+       "definition": "berücksichtigen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Avoir besoin de» heisst «brauchen».",
+       "isTrue": true,
+       "explain": "J’ai besoin d’aide."
+      },
+      {
+       "statement": "«Prendre soin de» heisst «sich kümmern um».",
+       "isTrue": true,
+       "explain": "Il prend soin de sa grand-mère."
+      },
+      {
+       "statement": "Man sagt «faire une question».",
+       "isTrue": false,
+       "explain": "Es heisst poser une question."
+      },
+      {
+       "statement": "«Se mettre à» heisst «aufhören».",
+       "isTrue": false,
+       "explain": "Es heisst «anfangen». Aufhören heisst arrêter de."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was heisst «Cela met la planète en danger»?",
+       "options": [
+        "Das rettet den Planeten.",
+        "Das bringt den Planeten in Gefahr.",
+        "Das macht den Planeten grösser."
+       ],
+       "answer": 1,
+       "explain": "Mettre en danger heisst gefährden."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Fais ___ à la marche! (Pass auf die Stufe auf)",
+       "answer": "attention",
+       "hint": "Faire … à",
+       "exact": true
+      },
+      {
+       "sentence": "J’ai ___ de vacances. (Ich habe Lust auf Ferien)",
+       "answer": "envie",
+       "hint": "Avoir … de",
+       "exact": true
+      },
+      {
+       "sentence": "Je voudrais ___ une question. (stellen)",
+       "answer": "poser",
+       "hint": "Infinitiv auf -er",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was passt? «Nous avons l’___ de manger tôt.»",
+       "options": [
+        "lieu",
+        "soin",
+        "habitude"
+       ],
+       "answer": 2,
+       "explain": "Avoir l’habitude de heisst «gewohnt sein»."
+      },
+      {
+       "question": "Was heisst «Elle fait semblant de comprendre»?",
+       "options": [
+        "Sie tut so, als ob sie verstehe.",
+        "Sie versucht zu verstehen.",
+        "Sie versteht fast alles sofort."
+       ],
+       "answer": 0,
+       "explain": "Faire semblant de heisst «so tun, als ob»."
+      },
+      {
+       "question": "Was passt? «Ce tableau ___ partie de la collection.»",
+       "options": [
+        "fait",
+        "a",
+        "prend"
+       ],
+       "answer": 0,
+       "explain": "Faire partie de: gehören zu."
+      },
+      {
+       "question": "Was heisst «mettre fin à un conflit»?",
+       "options": [
+        "einen Konflikt beenden",
+        "einen Konflikt beginnen",
+        "einen Konflikt erklären"
+       ],
+       "answer": 0,
+       "explain": "La fin ist das Ende."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Menschen, Familie und Beziehungen",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Person und Familie gehören zu den ersten Themen auf dem Weg zum freien Sprechen. In der Prüfung brauchst du sie für **Figuren** in Romanen und Theaterstücken.",
+      "Beziehungen: **s’entendre bien avec** (sich gut verstehen mit), **se disputer** (streiten), **se réconcilier** (sich versöhnen), **tomber amoureux de** (sich verlieben in), **se séparer** (sich trennen), **faire confiance à** (vertrauen).",
+      "Charakter: généreux (grosszügig), honnête (ehrlich), têtu (stur), timide (schüchtern), fier (stolz), jaloux (eifersüchtig), courageux (mutig), lâche (feige), égoïste (egoistisch), sensible (empfindsam)."
+     ],
+     "intro": {
+      "hook": "Fast jeder literarische Text erzählt von Menschen, die sich lieben, streiten oder trennen.",
+      "why": "",
+      "goals": [
+       "Du beschreibst Menschen, ihre Beziehungen und ihren Charakter."
+      ]
+     },
+     "keyPoints": [
+      "tomber amoureux de, faire confiance à, s’entendre avec",
+      "Den Charakter immer mit einem Beispiel belegen"
+     ],
+     "examples": [
+      {
+       "concept": "Eine Figur beschreiben",
+       "example": "C’est un homme timide, mais honnête. Il n’ose pas parler à son père."
+      }
+     ],
+     "story": {
+      "title": "Menschen, Familie und Beziehungen",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Beziehungen",
+        "narration": [
+         "Ils **se sont rencontrés** à l’école, **sont tombés amoureux** et **se sont mariés**. Plus tard, ils **ont divorcé** (sich scheiden lassen)."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «Elle s’entend bien avec son frère»?",
+         "options": [
+          "Sie versteht sich gut mit ihrem Bruder.",
+          "Sie hört ihren Bruder gut.",
+          "Sie spricht lange mit ihrem Bruder."
+         ],
+         "answer": 0,
+         "explain": "S’entendre avec heisst «sich verstehen mit». Entendre allein heisst «hören»."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Je lui fais ___, il ne ment jamais. (vertraue)",
+          "answers": [
+           "confiance"
+          ],
+          "hint": "Faire … à",
+          "explain": "Faire confiance à heisst vertrauen.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Après une longue dispute, ils se sont ___. (versöhnt)",
+          "answers": [
+           "réconciliés"
+          ],
+          "hint": "Se réconcilier, Plural",
+          "explain": "Se réconcilier: Ils se sont réconciliés.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Charakter",
+        "narration": [
+         "**Sensible** heisst empfindsam, nicht «vernünftig». **Sympa** ist Umgangssprache für sympathique. Im Aufsatz schreibst du das ganze Wort."
+        ],
+        "challenge": {
+         "prompt": "Welche Eigenschaft passt? «Il donne tout ce qu’il a aux autres.»",
+         "options": [
+          "avare",
+          "généreux",
+          "têtu",
+          "jaloux"
+         ],
+         "answer": 1,
+         "explain": "Wer gern gibt, ist généreux. Avare heisst geizig."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Welche Eigenschaft passt? «Elle ne change jamais d’avis, même quand elle a tort.»",
+          "options": [
+           "timide",
+           "têtue",
+           "honnête"
+          ],
+          "answer": 1,
+          "explain": "Wer nie die Meinung ändert, ist têtu (stur)."
+         },
+         {
+          "type": "gap",
+          "prompt": "Il a sauvé un enfant dans la rivière. Il est très ___. (mutig)",
+          "answers": [
+           "courageux"
+          ],
+          "hint": "Le courage",
+          "explain": "Le courage: courageux.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "le couple",
+       "definition": "das Paar"
+      },
+      {
+       "term": "l’époux, l’épouse",
+       "definition": "der Ehemann, die Ehefrau"
+      },
+      {
+       "term": "élever un enfant",
+       "definition": "ein Kind aufziehen"
+      },
+      {
+       "term": "grandir",
+       "definition": "aufwachsen"
+      },
+      {
+       "term": "s’entendre avec",
+       "definition": "sich verstehen mit"
+      },
+      {
+       "term": "se disputer",
+       "definition": "streiten"
+      },
+      {
+       "term": "faire confiance à",
+       "definition": "vertrauen"
+      },
+      {
+       "term": "têtu, têtue",
+       "definition": "stur"
+      },
+      {
+       "term": "jaloux, jalouse",
+       "definition": "eifersüchtig"
+      },
+      {
+       "term": "lâche",
+       "definition": "feige"
+      },
+      {
+       "term": "fier, fière",
+       "definition": "stolz"
+      },
+      {
+       "term": "le caractère",
+       "definition": "der Charakter"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Grandir» heisst «wachsen» und «aufwachsen».",
+       "isTrue": true,
+       "explain": "J’ai grandi à la campagne."
+      },
+      {
+       "statement": "«Fier de» heisst «stolz auf».",
+       "isTrue": true,
+       "explain": "Elle est fière de son fils."
+      },
+      {
+       "statement": "«Lâche» ist das Gegenteil von «têtu».",
+       "isTrue": false,
+       "explain": "Lâche (feige) ist das Gegenteil von courageux."
+      },
+      {
+       "statement": "Man sagt «tomber amoureux avec quelqu’un».",
+       "isTrue": false,
+       "explain": "Es heisst tomber amoureux de quelqu’un."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist das Gegenteil von «honnête»?",
+       "options": [
+        "timide",
+        "sensible",
+        "menteur"
+       ],
+       "answer": 2,
+       "explain": "Ein menteur ist ein Lügner, also unehrlich."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Ils se ___ souvent à cause de l’argent. (se disputer, Präsens)",
+       "answer": "disputent",
+       "hint": "Endung zu ils",
+       "exact": true
+      },
+      {
+       "sentence": "Elle a ___ ses trois enfants seule. (élever: aufgezogen)",
+       "answer": "élevé",
+       "hint": "Partizip",
+       "exact": true
+      },
+      {
+       "sentence": "Il est ___ de sa réussite. (stolz)",
+       "answer": "fier",
+       "hint": "Kurzes Wort",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was heisst «Ils ont divorcé»?",
+       "options": [
+        "Sie haben sich scheiden lassen.",
+        "Sie haben sich verlobt.",
+        "Sie haben sich versöhnt."
+       ],
+       "answer": 0,
+       "explain": "Divorcer heisst «sich scheiden lassen»."
+      },
+      {
+       "question": "Welcher Satz zeigt Eifersucht (la jalousie)?",
+       "options": [
+        "Il n’ose pas entrer dans la grande salle.",
+        "Il ne supporte pas qu’elle parle à un autre.",
+        "Il pardonne facilement à ses amis."
+       ],
+       "answer": 1,
+       "explain": "Er erträgt es nicht, dass sie mit einem anderen spricht."
+      },
+      {
+       "question": "Was passt? «Elle est tombée amoureuse ___ un musicien.»",
+       "options": [
+        "avec",
+        "à",
+        "en",
+        "d’"
+       ],
+       "answer": 3,
+       "explain": "Tomber amoureux de, vor Vokal d’."
+      },
+      {
+       "question": "Was heisst «un enfant sensible»?",
+       "options": [
+        "ein vernünftiges Kind",
+        "ein empfindsames Kind",
+        "ein sinnloses Kind"
+       ],
+       "answer": 1,
+       "explain": "Sensible heisst empfindsam, feinfühlig. Vernünftig heisst raisonnable."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Alltag, Wohnen, Zahlen und Zeit",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 2,
+       "location": "Wikipedia – Französische Grammatik, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Romandie, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "In Frankreich zählt man ab 70 in Zwanzigern: soixante-dix (70), quatre-vingts (80), quatre-vingt-dix (90). In der Westschweiz sagt man **septante** (70) und **nonante** (90). **Huitante** (80) sagt man in den Kantonen Waadt, Freiburg und Wallis. Beides ist richtig.",
+      "**Mengen**: une dizaine (etwa zehn), une centaine (etwa hundert), la moitié (die Hälfte), un tiers (ein Drittel), un quart (ein Viertel), la plupart des (die meisten).",
+      "**Häufigkeit**: toujours, souvent, parfois (manchmal), rarement, jamais. **Zeit**: avant-hier, hier, aujourd’hui, demain, autrefois (früher), de nos jours (heutzutage).",
+      "**Wohnen**: déménager (umziehen), le loyer (die Miete), le quartier, la campagne (das Land), le voisin. In der Westschweiz heisst das Mittagessen **le dîner**, in Frankreich **le déjeuner**."
+     ],
+     "intro": {
+      "hook": "Nonante oder quatre-vingt-dix? In der Schweiz zählt man einfacher.",
+      "why": "",
+      "goals": [
+       "Du nennst Zahlen und Zeiten und sprichst über Wohnen und Alltag."
+      ]
+     },
+     "keyPoints": [
+      "70, 80, 90: septante, huitante, nonante oder soixante-dix, quatre-vingts, quatre-vingt-dix",
+      "la plupart des gens + Verb im Plural",
+      "Autrefois und de nos jours: gut für Vergleiche"
+     ],
+     "examples": [
+      {
+       "concept": "Zahlen lesen",
+       "example": "1995: mille neuf cent nonante-cinq oder mille neuf cent quatre-vingt-quinze"
+      }
+     ],
+     "story": {
+      "title": "Alltag, Wohnen, Zahlen und Zeit",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Zahlen und Mengen",
+        "narration": [
+         "71: septante et un oder soixante et onze. 81: huitante et un oder quatre-vingt-un. 99: nonante-neuf oder quatre-vingt-dix-neuf."
+        ],
+        "challenge": {
+         "prompt": "Welche Zahl ist «quatre-vingt-douze»?",
+         "options": [
+          "92",
+          "82",
+          "72",
+          "412"
+         ],
+         "answer": 0,
+         "explain": "Quatre-vingts ist 80, dazu douze (12)."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "En Suisse romande, 75 se dit «___-cinq».",
+          "answers": [
+           "septante"
+          ],
+          "hint": "70",
+          "explain": "Siebzig heisst in der Westschweiz septante.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "___ des habitants sont venus: 500 sur 1000. (Die Hälfte)",
+          "answers": [
+           "La moitié"
+          ],
+          "hint": "50 Prozent",
+          "explain": "500 von 1000 ist die Hälfte: la moitié.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Zeit und Wohnen",
+        "narration": [
+         "**De nos jours**, beaucoup de gens vivent en ville. **Autrefois**, ils vivaient à la campagne."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «Nous avons déménagé l’an dernier»?",
+         "options": [
+          "Wir sind letztes Jahr umgezogen.",
+          "Wir haben letztes Jahr geputzt.",
+          "Wir haben letztes Jahr gemietet."
+         ],
+         "answer": 0,
+         "explain": "Déménager heisst umziehen. Putzen heisst nettoyer oder faire le ménage."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was passt? «Je vais ___ à la piscine, environ une fois par mois.»",
+          "options": [
+           "toujours",
+           "parfois",
+           "jamais"
+          ],
+          "answer": 1,
+          "explain": "Einmal im Monat ist manchmal: parfois."
+         },
+         {
+          "type": "gap",
+          "prompt": "Mon ___ coûte 1200 francs par mois. (Miete)",
+          "answers": [
+           "loyer"
+          ],
+          "hint": "Was man dem Vermieter zahlt",
+          "explain": "Le loyer ist die Miete.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "septante",
+       "definition": "siebzig (Schweiz, Belgien)"
+      },
+      {
+       "term": "nonante",
+       "definition": "neunzig (Schweiz, Belgien)"
+      },
+      {
+       "term": "la moitié",
+       "definition": "die Hälfte"
+      },
+      {
+       "term": "la plupart des",
+       "definition": "die meisten"
+      },
+      {
+       "term": "autrefois",
+       "definition": "früher"
+      },
+      {
+       "term": "de nos jours",
+       "definition": "heutzutage"
+      },
+      {
+       "term": "parfois",
+       "definition": "manchmal"
+      },
+      {
+       "term": "déménager",
+       "definition": "umziehen"
+      },
+      {
+       "term": "le loyer",
+       "definition": "die Miete"
+      },
+      {
+       "term": "la campagne",
+       "definition": "das Land (nicht die Stadt)"
+      },
+      {
+       "term": "la vie quotidienne",
+       "definition": "der Alltag"
+      },
+      {
+       "term": "faire les courses",
+       "definition": "einkaufen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "Nach «la plupart des gens» steht das Verb im Plural.",
+       "isTrue": true,
+       "explain": "La plupart des gens travaillent."
+      },
+      {
+       "statement": "«Huitante» sagt man nicht in der ganzen Westschweiz.",
+       "isTrue": true,
+       "explain": "Man sagt es in Waadt, Freiburg und Wallis."
+      },
+      {
+       "statement": "«Septante» ist an einer Schweizer Prüfung ein Fehler.",
+       "isTrue": false,
+       "explain": "Septante ist in der Schweiz das normale Wort."
+      },
+      {
+       "statement": "«La campagne» heisst «das Land» im Sinn von «der Staat».",
+       "isTrue": false,
+       "explain": "«Das Land» als Staat heisst le pays. La campagne liegt ausserhalb der Stadt."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welche Zahl heisst in der Westschweiz «nonante-six»?",
+       "options": [
+        "86",
+        "96",
+        "76"
+       ],
+       "answer": 1,
+       "explain": "Nonante ist 90."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Un ___ des élèves, soit 33 %, vient à vélo. (Drittel)",
+       "answer": "tiers",
+       "hint": "Verwandt mit «Terz»",
+       "exact": true
+      },
+      {
+       "sentence": "Il fait les ___ au supermarché. (einkaufen)",
+       "answer": "courses",
+       "hint": "Faire les …",
+       "exact": true
+      },
+      {
+       "sentence": "De nos ___, tout va plus vite. (Heutzutage)",
+       "answer": "jours",
+       "hint": "De nos …",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was ist «une dizaine de personnes»?",
+       "options": [
+        "genau zwölf Personen",
+        "etwa zehn Personen",
+        "jede zehnte Person"
+       ],
+       "answer": 1,
+       "explain": "Die Endung -aine heisst hier «ungefähr»."
+      },
+      {
+       "question": "In der Westschweiz sagt jemand: «On se voit pour le dîner.» Wann ist das?",
+       "options": [
+        "am Morgen",
+        "am späten Abend",
+        "am Mittag"
+       ],
+       "answer": 2,
+       "explain": "In der Westschweiz ist le dîner das Mittagessen. Das Abendessen heisst le souper."
+      },
+      {
+       "question": "Was heisst «la vie quotidienne»?",
+       "options": [
+        "der Alltag",
+        "das Leben von früher",
+        "das Wochenende"
+       ],
+       "answer": 0,
+       "explain": "Quotidien heisst täglich."
+      },
+      {
+       "question": "Ordne nach der Häufigkeit, von selten zu oft. Was stimmt?",
+       "options": [
+        "rarement, parfois, souvent",
+        "parfois, souvent, rarement",
+        "souvent, rarement, parfois"
+       ],
+       "answer": 0,
+       "explain": "Rarement ist selten, parfois manchmal, souvent oft."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Schule, Arbeit und Geld",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 3,
+       "location": "Wikipedia – Romandie, CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Liste falscher Freunde, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Ausbildung**: la formation, l’apprentissage (die Lehre), la maturité (die Matura, in Frankreich le baccalauréat), passer un examen (eine Prüfung **machen**), réussir un examen (eine Prüfung **bestehen**), échouer (durchfallen).",
+      "**Arbeit**: un métier (ein Beruf), un emploi oder un poste (eine Stelle), chercher du travail, engager (einstellen), licencier (entlassen), le chômage (die Arbeitslosigkeit), un collègue.",
+      "**Geld**: gagner sa vie (seinen Lebensunterhalt verdienen), le salaire, dépenser (ausgeben), économiser (sparen), cher (teuer), bon marché (billig), la pauvreté, la richesse."
+     ],
+     "intro": {
+      "hook": "Un examen, un métier, un salaire: drei Wörter aus deinem eigenen Leben.",
+      "why": "",
+      "goals": [
+       "Du sprichst über Ausbildung, Beruf und Geld."
+      ]
+     },
+     "keyPoints": [
+      "passer un examen = machen, réussir = bestehen",
+      "gagner heisst «verdienen» und «gewinnen»"
+     ],
+     "examples": [
+      {
+       "concept": "Feste Verbindungen",
+       "example": "suivre un cours (einen Kurs besuchen), faire des études de droit (Jura studieren)"
+      }
+     ],
+     "story": {
+      "title": "Schule, Arbeit und Geld",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Ausbildung",
+        "narration": [
+         "J’ai **passé** l’examen hier, mais je ne sais pas encore si je l’ai **réussi**."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «Elle passe son examen demain»?",
+         "options": [
+          "Sie besteht morgen ihre Prüfung.",
+          "Sie macht morgen ihre Prüfung.",
+          "Sie verpasst morgen ihre Prüfung."
+         ],
+         "answer": 1,
+         "explain": "Passer un examen heisst nur «eine Prüfung ablegen». Bestehen heisst réussir."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Il n’a pas assez travaillé et il a ___. (ist durchgefallen)",
+          "answers": [
+           "échoué"
+          ],
+          "hint": "Das Gegenteil von réussi",
+          "explain": "Échouer: durchfallen, scheitern.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Arbeit und Geld",
+        "narration": [
+         "L’usine **licencie** cent ouvriers. Ils sont maintenant **au chômage**. Ils doivent **dépenser** moins."
+        ],
+        "challenge": {
+         "prompt": "Was passiert? «L’entreprise engage dix personnes.»",
+         "options": [
+          "Sie entlässt zehn Leute.",
+          "Sie bildet zehn Leute weiter.",
+          "Sie stellt zehn Leute ein."
+         ],
+         "answer": 2,
+         "explain": "Engager heisst hier einstellen. Das Gegenteil ist licencier."
+        },
+        "practice": [
+         {
+          "type": "choice",
+          "prompt": "Was ist «un métier»?",
+          "options": [
+           "un travail qu’on a appris",
+           "un lieu où l’on dort",
+           "une personne qui cherche un emploi"
+          ],
+          "answer": 0,
+          "explain": "Ein Beruf ist eine gelernte Arbeit."
+         },
+         {
+          "type": "gap",
+          "prompt": "Elle ___ bien sa vie. (verdient)",
+          "answers": [
+           "gagne"
+          ],
+          "hint": "Auch «gewinnt»",
+          "explain": "Gagner sa vie: seinen Lebensunterhalt verdienen.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "passer un examen",
+       "definition": "eine Prüfung machen"
+      },
+      {
+       "term": "réussir un examen",
+       "definition": "eine Prüfung bestehen"
+      },
+      {
+       "term": "échouer",
+       "definition": "scheitern, durchfallen"
+      },
+      {
+       "term": "l’apprentissage",
+       "definition": "die Lehre, das Lernen"
+      },
+      {
+       "term": "le métier",
+       "definition": "der Beruf"
+      },
+      {
+       "term": "engager",
+       "definition": "einstellen"
+      },
+      {
+       "term": "licencier",
+       "definition": "entlassen"
+      },
+      {
+       "term": "le chômage",
+       "definition": "die Arbeitslosigkeit"
+      },
+      {
+       "term": "gagner sa vie",
+       "definition": "seinen Lebensunterhalt verdienen"
+      },
+      {
+       "term": "dépenser",
+       "definition": "ausgeben"
+      },
+      {
+       "term": "économiser",
+       "definition": "sparen"
+      },
+      {
+       "term": "l’entreprise",
+       "definition": "das Unternehmen"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Être au chômage» heisst «arbeitslos sein».",
+       "isTrue": true,
+       "explain": "Le chômage ist die Arbeitslosigkeit."
+      },
+      {
+       "statement": "«Gagner» heisst «gewinnen» und «verdienen».",
+       "isTrue": true,
+       "explain": "Gagner un match, gagner de l’argent."
+      },
+      {
+       "statement": "«Passer un examen» heisst «eine Prüfung bestehen».",
+       "isTrue": false,
+       "explain": "Es heisst sie machen. Bestehen heisst réussir."
+      },
+      {
+       "statement": "«Dépenser» ist ein Synonym von «économiser».",
+       "isTrue": false,
+       "explain": "Ausgeben ist das Gegenteil von sparen."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was ist das Gegenteil von «bon marché»?",
+       "options": [
+        "gratuit",
+        "cher",
+        "riche"
+       ],
+       "answer": 1,
+       "explain": "Bon marché heisst billig, cher teuer."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Elle ___ des études de médecine. (Sie studiert: faire, Präsens)",
+       "answer": "fait",
+       "hint": "Form zu elle",
+       "exact": true
+      },
+      {
+       "sentence": "Il ne dépense rien, il préfère ___. (sparen, Verb auf -iser)",
+       "answer": "économiser",
+       "hint": "Verwandt mit «Ökonomie»",
+       "exact": true
+      },
+      {
+       "sentence": "Le ___ touche surtout les jeunes. (Arbeitslosigkeit)",
+       "answer": "chômage",
+       "hint": "Ohne Arbeit",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was heisst «suivre un cours»?",
+       "options": [
+        "einem Kurs ausweichen",
+        "einen Kurs besuchen",
+        "einen Kurs geben"
+       ],
+       "answer": 1,
+       "explain": "Suivre un cours heisst einen Kurs besuchen."
+      },
+      {
+       "question": "Was passt? «Mon patron m’a ___ parce que l’entreprise va mal.»",
+       "options": [
+        "engagé",
+        "licencié",
+        "gagné",
+        "dépensé"
+       ],
+       "answer": 1,
+       "explain": "Wenn die Firma schlecht läuft, wird man entlassen: licencier."
+      },
+      {
+       "question": "Wie heisst die Matura in der Westschweiz?",
+       "options": [
+        "la maturité",
+        "la mature",
+        "l’examination"
+       ],
+       "answer": 0,
+       "explain": "La maturité gymnasiale. In Frankreich gibt es le baccalauréat."
+      },
+      {
+       "question": "Was heisst «un poste à mi-temps»?",
+       "options": [
+        "eine Halbtagsstelle",
+        "eine Stelle bei der Post",
+        "eine Stelle für kurze Zeit"
+       ],
+       "answer": 0,
+       "explain": "À mi-temps heisst halbtags. Un poste ist hier eine Stelle."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Denken, fühlen, sagen: Verben für Texte",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      },
+      {
+       "source": 4,
+       "location": "Wikipedia – Liste falscher Freunde, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "Für Antworten zu einem Text brauchst du genaue Verben. Statt «l’auteur dit» schreibst du: **affirme** (behauptet), **explique** (erklärt), **souligne** (betont), **critique**, **décrit** (beschreibt), **constate** (stellt fest), **compare**, **reproche à quelqu’un de** (wirft jemandem vor).",
+      "**Gefühle** als Nomen: la joie (Freude), la tristesse (Trauer), la colère (Wut), la peur (Angst), la honte (Scham), l’ennui (Langeweile), l’espoir (Hoffnung), la déception (Enttäuschung).",
+      "Mit avoir: avoir **peur** de, avoir **honte** de. Mit être: être **déçu** (enttäuscht), être **en colère** (wütend), être **surpris**.",
+      "**Meinen**: penser, croire, trouver que, estimer que (der Meinung sein), supposer (vermuten), douter de (zweifeln an)."
+     ],
+     "intro": {
+      "hook": "Nicht immer «il dit»: Der Autor behauptet, bedauert, kritisiert.",
+      "why": "",
+      "goals": [
+       "Du beschreibst Gefühle und gibst genau wieder, was ein Autor tut."
+      ]
+     },
+     "keyPoints": [
+      "souligner, affirmer, constater, critiquer statt immer dire",
+      "avoir peur, avoir honte; être déçu, être en colère"
+     ],
+     "examples": [
+      {
+       "concept": "Ein Satz über einen Text",
+       "example": "L’auteur souligne la solitude du personnage et critique l’indifférence des voisins."
+      }
+     ],
+     "story": {
+      "title": "Denken, fühlen, sagen: Verben für Texte",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Was macht der Autor?",
+        "narration": [
+         "«Les villes sont trop bruyantes, et personne ne fait rien!» Der Autor **critique** la situation et **reproche aux** autorités **de** ne rien faire."
+        ],
+        "challenge": {
+         "prompt": "Was tut der Autor? «En dix ans, le nombre de cafés a diminué de moitié.»",
+         "options": [
+          "Il exprime un espoir.",
+          "Il constate un fait.",
+          "Il donne un ordre."
+         ],
+         "answer": 1,
+         "explain": "Er nennt eine Tatsache: constater heisst feststellen."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "L’auteur ___ que la lecture est importante. (betont)",
+          "answers": [
+           "souligne"
+          ],
+          "hint": "Auch «unterstreicht»",
+          "explain": "Souligner heisst betonen.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Elle ___ à son ami d’avoir menti. (wirft vor)",
+          "answers": [
+           "reproche"
+          ],
+          "hint": "… à quelqu’un de",
+          "explain": "Reprocher à quelqu’un de faire quelque chose.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Gefühle",
+        "narration": [
+         "Il attendait une lettre. Rien n’est arrivé. Il est **déçu**. Elle a perdu son chien: elle ressent une grande **tristesse**."
+        ],
+        "challenge": {
+         "prompt": "Welches Gefühl passt? «Il rougit et baisse les yeux, car tout le monde connaît son mensonge.»",
+         "options": [
+          "la honte",
+          "la colère",
+          "l’espoir",
+          "l’ennui"
+         ],
+         "answer": 0,
+         "explain": "Wer rot wird und wegschaut, schämt sich: la honte."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "J’ai ___ du noir. (Angst)",
+          "answers": [
+           "peur"
+          ],
+          "hint": "Avoir … de",
+          "explain": "Avoir peur de heisst Angst haben vor.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Was passt? «Elle est ___ parce que personne n’est venu à sa fête.»",
+          "options": [
+           "fière",
+           "ravie",
+           "déçue"
+          ],
+          "answer": 2,
+          "explain": "Niemand ist gekommen: Sie ist enttäuscht. Ravi heisst sehr erfreut."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "affirmer",
+       "definition": "behaupten"
+      },
+      {
+       "term": "souligner",
+       "definition": "betonen, unterstreichen"
+      },
+      {
+       "term": "constater",
+       "definition": "feststellen"
+      },
+      {
+       "term": "reprocher à",
+       "definition": "vorwerfen"
+      },
+      {
+       "term": "supposer",
+       "definition": "vermuten"
+      },
+      {
+       "term": "décrire",
+       "definition": "beschreiben"
+      },
+      {
+       "term": "la colère",
+       "definition": "die Wut"
+      },
+      {
+       "term": "la honte",
+       "definition": "die Scham"
+      },
+      {
+       "term": "l’espoir",
+       "definition": "die Hoffnung"
+      },
+      {
+       "term": "la déception",
+       "definition": "die Enttäuschung"
+      },
+      {
+       "term": "déçu, déçue",
+       "definition": "enttäuscht"
+      },
+      {
+       "term": "l’ennui",
+       "definition": "die Langeweile"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«L’ennui» heisst «die Langeweile».",
+       "isTrue": true,
+       "explain": "S’ennuyer heisst sich langweilen."
+      },
+      {
+       "statement": "«Estimer que» drückt eine Meinung aus.",
+       "isTrue": true,
+       "explain": "J’estime que cette idée est bonne."
+      },
+      {
+       "statement": "Man sagt «être peur».",
+       "isTrue": false,
+       "explain": "Es heisst avoir peur."
+      },
+      {
+       "statement": "«Supposer» heisst «sicher wissen».",
+       "isTrue": false,
+       "explain": "Es heisst vermuten."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Verb heisst «behaupten»?",
+       "options": [
+        "affirmer",
+        "supposer",
+        "décrire"
+       ],
+       "answer": 0,
+       "explain": "Affirmer heisst behaupten, versichern."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Le premier chapitre ___ une petite ville au bord de la mer. (décrire: beschreibt)",
+       "answer": "décrit",
+       "hint": "Wie écrit",
+       "exact": true
+      },
+      {
+       "sentence": "Elle est en ___: elle crie et casse une assiette. (wütend)",
+       "answer": "colère",
+       "hint": "Ein Gefühl, weiblich",
+       "exact": true
+      },
+      {
+       "sentence": "Il ne perd pas l’___ de la revoir. (Hoffnung, männliches Nomen)",
+       "answer": "espoir",
+       "hint": "Verwandt mit espérer",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was drückt der Satz aus? «Je crains que tout soit perdu.»",
+       "options": [
+        "eine Befürchtung",
+        "eine Freude",
+        "einen Vorwurf"
+       ],
+       "answer": 0,
+       "explain": "Craindre heisst fürchten."
+      },
+      {
+       "question": "Welches Verb passt? «L’auteur ___ la vie en ville et la vie à la campagne.»",
+       "options": [
+        "reproche",
+        "compare",
+        "suppose"
+       ],
+       "answer": 1,
+       "explain": "Zwei Dinge nebeneinander: comparer."
+      },
+      {
+       "question": "Was heisst «Il doute de son talent»?",
+       "options": [
+        "Er zweifelt an seinem Talent.",
+        "Er deutet sein Talent an.",
+        "Er verdoppelt sein Talent."
+       ],
+       "answer": 0,
+       "explain": "Douter de heisst zweifeln an."
+      },
+      {
+       "question": "Welches Nomen gehört zu «déçu»?",
+       "options": [
+        "la décision",
+        "le danger",
+        "la déception"
+       ],
+       "answer": 2,
+       "explain": "Déçu (enttäuscht): la déception."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Gesellschaft und Politik",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 5,
+       "location": "Wikipedia – Laizismus, CC BY-SA 4.0"
+      },
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Staat**: l’État (der Staat, mit grossem É), le gouvernement (die Regierung), la loi (das Gesetz), le droit (das Recht), voter (abstimmen, wählen), le citoyen, la citoyenne (Bürger, Bürgerin).",
+      "**Werte**: la liberté, l’égalité (die Gleichheit), la solidarité, la tolérance, le respect, la justice. **Probleme**: l’inégalité, la violence, la pauvreté, le racisme, les préjugés (Vorurteile).",
+      "Ein Beispiel: In Frankreich gilt die **laïcité**, die Trennung von Religion und Staat: la séparation de l’Église et de l’État.",
+      "**Verben**: lutter contre (kämpfen gegen), défendre (verteidigen; auch: verbieten), soutenir (unterstützen), s’engager pour (sich einsetzen für), interdire (verbieten), exiger (verlangen)."
+     ],
+     "intro": {
+      "hook": "Viele Prüfungstexte handeln davon, wie Menschen zusammenleben.",
+      "why": "",
+      "goals": [
+       "Du verstehst und verwendest die Wörter für Staat, Recht und gesellschaftliche Fragen."
+      ]
+     },
+     "keyPoints": [
+      "lutter contre, s’engager pour, avoir le droit de",
+      "la loi = das Gesetz, le droit = das Recht"
+     ],
+     "examples": [
+      {
+       "concept": "Rechte und Pflichten",
+       "example": "Tout citoyen a le droit de voter et le devoir de respecter la loi."
+      }
+     ],
+     "story": {
+      "title": "Gesellschaft und Politik",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Staat und Recht",
+        "narration": [
+         "Le Parlement **vote une loi**. La loi **interdit** de fumer dans les écoles. On n’**a** pas **le droit de** fumer."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «avoir le droit de voter»?",
+         "options": [
+          "recht haben bei einer Wahl",
+          "rechts wählen",
+          "das Stimmrecht haben"
+         ],
+         "answer": 2,
+         "explain": "Avoir le droit de heisst das Recht haben. Recht haben heisst avoir raison."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Le Parlement vote une ___. (Gesetz)",
+          "answers": [
+           "loi"
+          ],
+          "hint": "Drei Buchstaben, la …",
+          "explain": "La loi ist das Gesetz.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "L’___ doit protéger les citoyens. (Staat)",
+          "answers": [
+           "État"
+          ],
+          "hint": "Mit grossem Anfangsbuchstaben",
+          "explain": "L’État mit grossem É ist der Staat. Un état mit kleinem é ist ein Zustand.",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Probleme und Einsatz",
+        "narration": [
+         "Cette association **lutte contre** la pauvreté et **s’engage pour** les enfants."
+        ],
+        "challenge": {
+         "prompt": "Was ist «un préjugé»?",
+         "options": [
+          "une décision prise par un juge",
+          "une règle écrite dans la loi",
+          "une opinion formée sans connaître"
+         ],
+         "answer": 2,
+         "explain": "Ein Vorurteil ist eine Meinung, bevor man jemanden kennt."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Beaucoup de jeunes luttent ___ le racisme.",
+          "answers": [
+           "contre"
+          ],
+          "hint": "Gegen",
+          "explain": "Lutter contre: kämpfen gegen.",
+          "exact": true
+         },
+         {
+          "type": "choice",
+          "prompt": "Was heisst «Ils soutiennent ce projet»?",
+          "options": [
+           "Sie unterstützen dieses Projekt.",
+           "Sie bekämpfen dieses Projekt.",
+           "Sie vergessen dieses Projekt."
+          ],
+          "answer": 0,
+          "explain": "Soutenir geht wie tenir und heisst unterstützen."
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "la société",
+       "definition": "die Gesellschaft"
+      },
+      {
+       "term": "la loi",
+       "definition": "das Gesetz"
+      },
+      {
+       "term": "avoir le droit de",
+       "definition": "das Recht haben zu, dürfen"
+      },
+      {
+       "term": "le citoyen",
+       "definition": "der Bürger"
+      },
+      {
+       "term": "l’égalité",
+       "definition": "die Gleichheit"
+      },
+      {
+       "term": "le préjugé",
+       "definition": "das Vorurteil"
+      },
+      {
+       "term": "lutter contre",
+       "definition": "kämpfen gegen"
+      },
+      {
+       "term": "soutenir",
+       "definition": "unterstützen"
+      },
+      {
+       "term": "exiger",
+       "definition": "verlangen"
+      },
+      {
+       "term": "s’engager pour",
+       "definition": "sich einsetzen für"
+      },
+      {
+       "term": "le pouvoir",
+       "definition": "die Macht"
+      },
+      {
+       "term": "la guerre",
+       "definition": "der Krieg"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Défendre» kann «verteidigen» und «verbieten» heissen.",
+       "isTrue": true,
+       "explain": "Défendre son pays; il est défendu de fumer."
+      },
+      {
+       "statement": "«L’égalité» ist das Gegenteil von «l’inégalité».",
+       "isTrue": true,
+       "explain": "Die Vorsilbe in- macht das Gegenteil."
+      },
+      {
+       "statement": "«Le droit» heisst «das Gesetz», «la loi» heisst «das Recht».",
+       "isTrue": false,
+       "explain": "Umgekehrt: la loi ist das Gesetz, le droit das Recht."
+      },
+      {
+       "statement": "«Exiger» heisst «erlauben».",
+       "isTrue": false,
+       "explain": "Es heisst verlangen, fordern."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Welches Wort ist ein Wert, kein Problem?",
+       "options": [
+        "la tolérance",
+        "la violence",
+        "le racisme"
+       ],
+       "answer": 0,
+       "explain": "Toleranz ist ein Wert."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Les femmes demandent l’___ des salaires. (Gleichheit)",
+       "answer": "égalité",
+       "hint": "Égal",
+       "exact": true
+      },
+      {
+       "sentence": "Il s’engage ___ l’environnement. (für)",
+       "answer": "pour",
+       "hint": "Das Gegenteil von contre",
+       "exact": true
+      },
+      {
+       "sentence": "Le roi a perdu tout son ___. (Macht)",
+       "answer": "pouvoir",
+       "hint": "Auch ein Verb",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was heisst «la séparation de l’Église et de l’État»?",
+       "options": [
+        "die Versöhnung von Kirche und Staat",
+        "die Trennung von Kirche und Staat",
+        "der Streit zweier Kirchen im Staat"
+       ],
+       "answer": 1,
+       "explain": "La séparation: die Trennung. Das ist der Kern der laïcité."
+      },
+      {
+       "question": "Was passt? «La loi ___ de vendre de l’alcool aux enfants.»",
+       "options": [
+        "soutient",
+        "interdit",
+        "lutte"
+       ],
+       "answer": 1,
+       "explain": "Interdire de heisst verbieten."
+      },
+      {
+       "question": "Was heisst «un citoyen engagé»?",
+       "options": [
+        "ein Bürger, der verlobt ist",
+        "ein Bürger, der sich einsetzt",
+        "ein Bürger ohne Stelle"
+       ],
+       "answer": 1,
+       "explain": "S’engager pour heisst sich einsetzen für."
+      },
+      {
+       "question": "Welches Nomen gehört zu «gouverner»?",
+       "options": [
+        "la gouvernation",
+        "le gouvernement",
+        "le gouvernage"
+       ],
+       "answer": 1,
+       "explain": "Le gouvernement ist die Regierung."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    },
+    {
+     "title": "Umwelt, Medien und Gesundheit",
+     "lernziele": [
+      "zweitsprache-10"
+     ],
+     "sources": [
+      {
+       "source": 1,
+       "location": "Wikipedia – Gemeinsamer europäischer Referenzrahmen für Sprachen, CC BY-SA 4.0"
+      }
+     ],
+     "overview": [
+      "**Umwelt**: l’environnement, le climat, le réchauffement climatique (die Klimaerwärmung), la pollution, les déchets (der Abfall), trier (trennen), protéger la nature, l’énergie, consommer (verbrauchen).",
+      "**Medien**: les médias, le journal, les réseaux sociaux (die sozialen Netzwerke), l’écran (der Bildschirm), une fausse nouvelle (eine Falschmeldung), l’information, publier, partager (teilen).",
+      "**Gesundheit**: la santé, être en bonne santé, la maladie, guérir (heilen, gesund werden), se sentir bien, le stress, le sommeil (der Schlaf), bouger (sich bewegen), nuire à (schaden).",
+      "Nützliche Muster: **avoir un effet sur** (eine Wirkung haben auf), **nuire à** (schaden), **être bon pour**, **dépendre de** (abhängen von), **éviter de** (vermeiden)."
+     ],
+     "intro": {
+      "hook": "Drei Themen, zu denen du an der Prüfung fast sicher etwas sagen kannst.",
+      "why": "",
+      "goals": [
+       "Du sprichst über Klima, Medien und Gesundheit mit den richtigen Verbindungen."
+      ]
+     },
+     "keyPoints": [
+      "avoir un effet sur, nuire à, dépendre de",
+      "les déchets, les médias: meist im Plural"
+     ],
+     "examples": [
+      {
+       "concept": "Ein Satz für jedes Thema",
+       "example": "La pollution nuit à la santé. Le sommeil a un effet sur la mémoire."
+      }
+     ],
+     "story": {
+      "title": "Umwelt, Medien und Gesundheit",
+      "setting": "",
+      "ending": "",
+      "scenes": [
+       {
+        "heading": "Umwelt",
+        "narration": [
+         "Pour **réduire** (verringern) les déchets, on peut réparer les objets au lieu de (statt) les **jeter** (wegwerfen)."
+        ],
+        "challenge": {
+         "prompt": "Was heisst «Il faut trier les déchets»?",
+         "options": [
+          "Man muss den Abfall trennen.",
+          "Man muss den Abfall verbrennen.",
+          "Man muss den Schaden bezahlen."
+         ],
+         "answer": 0,
+         "explain": "Les déchets ist der Abfall, trier heisst trennen, sortieren."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "L’avion ___ au climat. (schadet)",
+          "answers": [
+           "nuit"
+          ],
+          "hint": "Wie das Wort für «Nacht»",
+          "explain": "Nuire à: il nuit. Die Form sieht aus wie la nuit (die Nacht).",
+          "exact": true
+         }
+        ]
+       },
+       {
+        "heading": "Medien und Gesundheit",
+        "narration": [
+         "Beaucoup de jeunes **passent** des heures **devant un écran**. Cela peut **avoir un effet sur** leur sommeil."
+        ],
+        "challenge": {
+         "prompt": "Was ist «une fausse nouvelle»?",
+         "options": [
+          "eine schlechte Neuigkeit",
+          "eine Falschmeldung",
+          "eine misslungene Novelle"
+         ],
+         "answer": 1,
+         "explain": "Faux, fausse heisst falsch. Eine schlechte Neuigkeit ist une mauvaise nouvelle."
+        },
+        "practice": [
+         {
+          "type": "gap",
+          "prompt": "Cela ___ de la situation. (hängt ab)",
+          "answers": [
+           "dépend"
+          ],
+          "hint": "Endet auf -d",
+          "explain": "Dépendre de: cela dépend.",
+          "exact": true
+         },
+         {
+          "type": "gap",
+          "prompt": "Évite ___ manger trop de sucre.",
+          "answers": [
+           "de"
+          ],
+          "hint": "Nach éviter",
+          "explain": "Éviter de + Infinitiv.",
+          "exact": true
+         }
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "l’environnement",
+       "definition": "die Umwelt"
+      },
+      {
+       "term": "le réchauffement climatique",
+       "definition": "die Klimaerwärmung"
+      },
+      {
+       "term": "les déchets",
+       "definition": "der Abfall"
+      },
+      {
+       "term": "protéger",
+       "definition": "schützen"
+      },
+      {
+       "term": "les réseaux sociaux",
+       "definition": "die sozialen Netzwerke"
+      },
+      {
+       "term": "l’écran",
+       "definition": "der Bildschirm"
+      },
+      {
+       "term": "la santé",
+       "definition": "die Gesundheit"
+      },
+      {
+       "term": "guérir",
+       "definition": "heilen, gesund werden"
+      },
+      {
+       "term": "le sommeil",
+       "definition": "der Schlaf"
+      },
+      {
+       "term": "nuire à",
+       "definition": "schaden"
+      },
+      {
+       "term": "éviter de",
+       "definition": "vermeiden"
+      },
+      {
+       "term": "dépendre de",
+       "definition": "abhängen von"
+      }
+     ],
+     "facts": [
+      {
+       "statement": "«Guérir» heisst «heilen» und «gesund werden».",
+       "isTrue": true,
+       "explain": "Le médecin guérit le malade. Le malade guérit."
+      },
+      {
+       "statement": "«Partager» kann man ein Brot oder ein Foto.",
+       "isTrue": true,
+       "explain": "Teilen gilt für Essen und für Beiträge im Netz."
+      },
+      {
+       "statement": "«Nuire à» heisst «nützen».",
+       "isTrue": false,
+       "explain": "Es heisst schaden. Nützen heisst être utile à."
+      },
+      {
+       "statement": "«Le sommeil» heisst «der Sommer».",
+       "isTrue": false,
+       "explain": "Es heisst der Schlaf. Der Sommer ist l’été."
+      }
+     ],
+     "quiz": [
+      {
+       "question": "Was passt zu «les réseaux sociaux»?",
+       "options": [
+        "partager une photo",
+        "trier le verre",
+        "guérir une maladie"
+       ],
+       "answer": 0,
+       "explain": "In sozialen Netzwerken teilt man Bilder."
+      }
+     ],
+     "cloze": [
+      {
+       "sentence": "Il faut ___ les animaux menacés. (schützen)",
+       "answer": "protéger",
+       "hint": "Infinitiv",
+       "exact": true
+      },
+      {
+       "sentence": "Fumer est mauvais pour la ___. (Gesundheit)",
+       "answer": "santé",
+       "hint": "Auch ein Trinkspruch",
+       "exact": true
+      },
+      {
+       "sentence": "Le stress a un ___ sur le cœur. (Wirkung, beginnt mit e)",
+       "answer": "effet",
+       "hint": "Verwandt mit «Effekt»",
+       "exact": true
+      }
+     ],
+     "sequences": [],
+     "exam": [
+      {
+       "question": "Was heisst «réduire la consommation d’énergie»?",
+       "options": [
+        "den Energiepreis senken",
+        "den Energieverbrauch senken",
+        "die Energie neu erfinden"
+       ],
+       "answer": 1,
+       "explain": "Réduire heisst verringern, la consommation ist der Verbrauch."
+      },
+      {
+       "question": "Was passt? «Le résultat ___ de ton travail.»",
+       "options": [
+        "dépend",
+        "évite",
+        "nuit"
+       ],
+       "answer": 0,
+       "explain": "Dépendre de: abhängen von."
+      },
+      {
+       "question": "Was heisst «le réchauffement climatique»?",
+       "options": [
+        "der Klimaschutz",
+        "die Klimaanlage",
+        "die Klimaerwärmung"
+       ],
+       "answer": 2,
+       "explain": "Chaud steckt darin: wärmer werden."
+      },
+      {
+       "question": "Was passt? «Elle préfère marcher ___ de prendre la voiture.»",
+       "options": [
+        "à cause",
+        "au lieu",
+        "grâce"
+       ],
+       "answer": 1,
+       "explain": "Au lieu de heisst «statt»."
+      }
+     ],
+     "math": {
+      "formulas": [],
+      "workedExamples": [],
+      "templates": [],
+      "hard": []
+     }
+    }
+   ]
+  }
+ ]
+}
